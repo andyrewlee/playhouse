@@ -20,6 +20,7 @@ import { HtmlScene } from "effect/ui/html/testing"
 import { Locator } from "effect/ui/testing"
 import { Settings } from "./islands/atoms"
 import { SettingsPageNoDeps } from "./islands/settings/SettingsPage"
+import { stepLines } from "./parent/steps"
 
 /** Every level's practice games (the test preload adds every level's part first). */
 const levels = practiceLevels()
@@ -124,7 +125,7 @@ describe("screens render", () => {
 			{ level: l.id, unit: u.number, week: null },
 			withNotes(progress),
 		)
-		expect(unitHtml).toContain(escapeText(u.assessment[0]!.prompt))
+		expect(unitHtml).toContain(escapeText(stepLines(u.assessment[0]!.prompt)))
 		const levelHtml = await renderPage(
 			CheckPage,
 			{ level: l.id, unit: null, week: null },
