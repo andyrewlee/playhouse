@@ -6,6 +6,7 @@
  */
 import type { CourseLesson, LevelId, Screen } from "@playhouse/curriculum"
 import { isSpoken, SPOKEN_HINTS } from "../../engine/saymark"
+import { visualLabel } from "../shared/Pic"
 import { spellWithTiles } from "../../engine/phonics"
 import { soundsParentCard, soundTokens } from "../../engine/sounds"
 
@@ -244,6 +245,23 @@ export const withAnswer = (ns: ReadonlyArray<number>, answer: number): number[] 
 /** The most ticks in one row of a number line on a narrow phone. */
 export const LINE_ROW_MAX = 11
 
+/** A question that is answered by ear: rhymes, first and last sounds, claps in a word. */
+const BY_EAR =
+	/rhym|(start|begin|end)s? with|\b(has|with) (one|two|three|\d) (claps?|beats?|syllables?)\b/i
+
+/**
+ * The names of the pictures in a question answered by ear. A child who takes the mop for a broom would
+ * miss a sound they hear perfectly, so the names are said after the question. None when the question
+ * says them itself, or when an option isn't a picture.
+ */
+export function namesToSay(screen: Screen): string[] {
+	if (screen.type !== "choose" || !BY_EAR.test(screen.say)) return []
+	if (!screen.options.every((o) => o.picture && !o.text)) return []
+	const names = screen.options.map((o) => visualLabel(o))
+	const said = screen.say.toLowerCase()
+	return names.every((n) => said.includes(n.toLowerCase())) ? [] : names
+}
+
 /** What a screen says aloud: a story page's line, the done screen's goodbye, a build-word's word. */
 export function spokenLine(screen: Screen, page: number): string {
 	if (screen.type === "story") return screen.pages[page]?.say ?? screen.say
@@ -251,13 +269,24 @@ export function spokenLine(screen: Screen, page: number): string {
 		return `${screen.say} ${screen.offscreen ? `Now, away from the screen: ${screen.offscreen}` : ""}`
 	if (screen.type === "build-word" && !new RegExp(`\\b${screen.word}\\b`, "i").test(screen.say))
 		return `${screen.say} The word is ${screen.word}.`
+	const names = namesToSay(screen)
+	if (names.length > 0)
+		return `${screen.say} ${names.map((n) => `${n[0]!.toUpperCase()}${n.slice(1)}.`).join(" ")}`
 	return screen.say
 }
+
+/** What was tapped, said back: "That's 7." for a word or a number, "You picked: It gets louder." for a sentence. */
+const heardBack = (label: string) =>
+	/[.!?]["”']?$/.test(label)
+		? `You picked: ${label} `
+		: /^[A-Z]/.test(label) && label.split(" ").length > 4
+			? `You picked: ${label}. `
+			: `That's ${label}. `
 
 /** A step of the hint ladder, said after a wrong try: "That's <label>." then a smaller question. */
 export function ladderLine(screen: Screen, step: number, label?: string, lead?: string): string {
 	const h = screen.hints ?? []
-	const heard = lead ? `${lead} ` : label ? `That's ${label}. ` : ""
+	const heard = lead ? `${lead} ` : label ? heardBack(label) : ""
 	const narrow = NARROW_HINTS[screen.type]
 	if (step === 1) return `${heard}${h[0] ?? narrow?.[0] ?? `Let's try again. ${screen.say}`}`
 	if (step === 2) return `${heard}${h[1] ?? narrow?.[1] ?? "Let's make it easier."}`

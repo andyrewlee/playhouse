@@ -67,7 +67,7 @@ import {
 } from "../../parent/year"
 import { levelForAge, setupAges } from "../../parent/placement"
 import { askAgainToday, type AskAgain } from "../../parent/questions"
-import { reviewGame } from "../../parent/review"
+import { reviewGame, reviewedOn } from "../../parent/review"
 import { stepBacks } from "../../parent/stepback"
 import { placedFrom } from "../../parent/strands"
 import { setupOf, skipSetup, withSetup } from "../../state/setup"
@@ -340,7 +340,13 @@ export const TodayPageNoDeps = Html.component({
 				h,
 				day,
 				name,
-				reviewGame(attempts, level, today, { lessons: plan, seeds }) !== null,
+				reviewGame(attempts, level, today, { lessons: plan, seeds }) !== null
+					? "ready"
+					: attempts.length === 0
+						? "none yet"
+						: reviewedOn(attempts, played, today)
+							? "done"
+							: "not due",
 				new Set(Object.keys(played).filter((id) => played[id]?.last === today)),
 			),
 			sx(h.p, undefined, ps.small, ps.muted).children(
@@ -579,7 +585,7 @@ function DayList(
 	h: H,
 	day: SchoolDay,
 	name: string,
-	canReview: boolean,
+	review: ReviewNow,
 	playedIds: ReadonlySet<string>,
 ) {
 	const { blocks } = day.plan
@@ -627,7 +633,7 @@ function DayList(
 											),
 									sx(h.span, undefined, ps.small, ps.muted).children(`${about} · ${minutes} min`),
 								),
-								open ? NowPart(h, b, name, canReview, playedIds) : null,
+								open ? NowPart(h, b, name, review, playedIds) : null,
 							),
 						)
 				}),
@@ -666,15 +672,21 @@ const READY_ASKS: Readonly<Record<string, string>> = {
 	world: "science and history",
 }
 
+/** Whether there is a Review game now, and if not, why. */
+type ReviewNow = "ready" | "done" | "not due" | "none yet"
+const NO_REVIEW: Readonly<Record<Exclude<ReviewNow, "ready">, string>> = {
+	done: "Review is done for today. A round of math facts finishes this one; then tick the box.",
+	"not due":
+		"Nothing needs review today, so this is a round of math facts. Old lessons come back here when it's time.",
+	"none yet":
+		"A round of math facts. There are no old lessons to review yet: they join in here once you've taught a few.",
+}
+
 /** The open line: what it is for, its buttons and what to have ready. */
-function NowPart(h: H, b: Block, name: string, canReview: boolean, playedIds: ReadonlySet<string>) {
-	if (b.kind === "habit" && b.habit.id === "practice" && !canReview)
+function NowPart(h: H, b: Block, name: string, review: ReviewNow, playedIds: ReadonlySet<string>) {
+	if (b.kind === "habit" && b.habit.id === "practice" && review !== "ready")
 		return [
-			h.p
-				.key("text")
-				.children(
-					"A round of math facts. There are no old lessons to review yet: they join in here once you've taught a few.",
-				),
+			h.p.key("text").children(NO_REVIEW[review]),
 			sx(h.div, undefined, ps.actions, styles.actions)
 				.key("actions")
 				.children(pageButton(h, "Math facts", "facts")),

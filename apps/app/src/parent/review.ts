@@ -7,7 +7,8 @@
  */
 import type { CourseLesson, LevelId, Screen } from "@playhouse/curriculum"
 import { courseLesson } from "../course/data"
-import type { Attempt, Seed } from "../engine/mastery"
+import { dayOf, type Attempt, type Seed } from "../engine/mastery"
+import type { Played } from "../engine/played"
 import { reviewGame as chooseItems, type ReviewGame as ReviewPlan } from "../engine/review"
 import { levelSeeds, planOrder, REVIEW_NOTE } from "./plan"
 
@@ -27,6 +28,12 @@ export interface ReviewGameOptions {
 	/** Random seed for picking screens (default: the day, so the game is stable for a day). */
 	seed?: number
 }
+
+/** Whether the child has reviewed on a day: rows from the app on a lesson that wasn't itself played then. */
+export const reviewedOn = (attempts: readonly Attempt[], played: Played, day: string): boolean =>
+	attempts.some(
+		(a) => a.source === "app" && dayOf(a.timestamp) === day && played[a.skill_id]?.last !== day,
+	)
 
 /**
  * Today's Review game for `level`, or null when no lesson with a screen to play is due (then the

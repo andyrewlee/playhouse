@@ -1,0 +1,53 @@
+import { describe, expect, test } from "bun:test"
+import type { Screen } from "@playhouse/curriculum"
+import { COURSE } from "../../course/data"
+import { ladderLine, namesToSay, spokenLine } from "./rules"
+
+const choose = (say: string, ...pictures: string[]): Screen => ({
+	type: "choose",
+	say,
+	options: pictures.map((picture) => ({ picture })),
+	answer: 0,
+})
+
+describe("what the app says aloud", () => {
+	test("a question answered by ear names its pictures, so a mop can't pass for a broom", () => {
+		expect(spokenLine(choose("Which one starts with /m/?", "mop", "sun"), 0)).toBe(
+			"Which one starts with /m/? Mop. Sun.",
+		)
+		expect(spokenLine(choose("Which one has two claps?", "tiger", "car"), 0)).toContain(
+			"Tiger. Car.",
+		)
+		// not when the question already says them, and not when the picture is itself the question
+		expect(
+			namesToSay(choose("Mmmonkey or tiger? Which starts with mmm?", "monkey", "tiger")),
+		).toEqual([])
+		expect(namesToSay(choose("Which one is the cat?", "cat", "dog"))).toEqual([])
+	})
+
+	test("the course's rhyme and first-sound questions are all named", () => {
+		const screens = [...COURSE.lessons.values()].flatMap((l) => l.interactive?.screens ?? [])
+		const asked = screens.filter(
+			(s) =>
+				s.type === "choose" &&
+				/rhymes with|starts with \/|starts with the sound/.test(s.say) &&
+				s.options.every((o) => o.picture && !o.text),
+		)
+		expect(asked.length).toBeGreaterThan(80)
+		for (const s of asked) {
+			const line = spokenLine(s, 0).toLowerCase()
+			expect(line).not.toContain("picture.")
+			if (s.type === "choose")
+				expect(namesToSay(s).length === 0 || line.length > s.say.length).toBe(true)
+		}
+	})
+
+	test("a wrong answer is said back as a sentence, whether it is a word or a sentence", () => {
+		const s: Screen = { type: "listen", say: "Listen.", hints: ["Touch the bell."] }
+		expect(ladderLine(s, 1, "7")).toBe("That's 7. Touch the bell.")
+		expect(ladderLine(s, 1, "It gets louder.")).toBe("You picked: It gets louder. Touch the bell.")
+		expect(ladderLine(s, 1, "Nobody is ringing the bell")).toBe(
+			"You picked: Nobody is ringing the bell. Touch the bell.",
+		)
+	})
+})

@@ -143,12 +143,20 @@ export const UnitPage = Html.component({
 			SampleNote(h, unit.level),
 			WarmupCard(h, unit, warmups[unit.id]),
 			sx(h.h2, undefined, ps.sectionTitle).children("Lessons"),
+			sx(h.p, undefined, ps.small, ps.muted).children(
+				"Emerging: just begun. Developing: gets it with some help. Secure: gets it alone, on different days. Slipping: was secure, needs a refresher.",
+			),
 			sx(h.ul, undefined, ps.stack).children(
 				// Where reading and math take turns, week by week, as the plan does.
 				unit.lessons
 					.toSorted((a, b) => (a.week ?? 0) - (b.week ?? 0))
 					.map((l, i) => {
 						const st = reviewState(attempts, l.id, l.level, seeds[l.id])
+						// Review mixes in a question from lessons ahead: that isn't having been taught.
+						const onlyMet =
+							!played[l.id] &&
+							attempts.some((a) => a.skill_id === l.id) &&
+							attempts.every((a) => a.skill_id !== l.id || a.source === "app")
 						return sx(h.li, "lesson-link", ps.card, ps.lessonRow, styles.row)
 							.key(l.id)
 							.children(
@@ -170,7 +178,8 @@ export const UnitPage = Html.component({
 								sx(h.span, undefined, ps.small).children(
 									isExtra(l) && !isExtraUnit(unit) && ExtraChip(h),
 									played[l.id] ? sx(h.span, undefined, ps.muted).children("Played · ") : null,
-									MasteryChip(h, st.mastery),
+									onlyMet ? sx(h.span, undefined, ps.muted).children("Met in review · ") : null,
+									MasteryChip(h, onlyMet ? "not-started" : st.mastery),
 								),
 							)
 					}),

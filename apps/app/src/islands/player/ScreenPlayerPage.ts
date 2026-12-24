@@ -817,6 +817,8 @@ export const ScreenPlayerNoDeps = Html.component({
 		const offscreen = last?.type === "done" ? last.offscreen : undefined
 		const screen = screenOf(props, model.index)
 
+		// "All done" is the button's words; a screen whose heading and line say it already gets another.
+		const finish = props.lessonId.startsWith("review-") ? "Finish" : "All done"
 		const doneBox = (title: string, ...rest: ReadonlyArray<View.Input<ScreenPlayerMessage, any>>) =>
 			h.div
 				.class(...rootClass)
@@ -835,7 +837,7 @@ export const ScreenPlayerNoDeps = Html.component({
 								.class("btn btn-big")
 								.attr("type", "button")
 								.on("click", Msg.ClickedAllDone())
-								.children("All done"),
+								.children(finish),
 						),
 				)
 

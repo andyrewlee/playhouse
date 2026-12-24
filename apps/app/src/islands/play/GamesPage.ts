@@ -25,6 +25,7 @@ export const GamesMessage = UiSchema.TaggedEnum({
 	PickedLesson: { id: Schema.String },
 	ClickedGame: { id: Schema.String },
 	HeldGrownUps: {},
+	ClickedHome: {},
 	ClickedToday: {},
 })
 type GamesMessage = typeof GamesMessage.Type
@@ -67,6 +68,7 @@ export const GamesPage = Html.component({
 				}),
 			),
 		HeldGrownUps: ($) => $.emit(GamesEvents.RequestedPage({ path: "child" })),
+		ClickedHome: ($) => $.emit(GamesEvents.RequestedPage({ path: "child" })),
 		ClickedToday: ($) => $.emit(GamesEvents.RequestedPage({ path: "" })),
 	},
 	view: (h) => {
@@ -77,21 +79,28 @@ export const GamesPage = Html.component({
 		if (h.props.child)
 			return sx(h.div, "child-games", kid.screen).children(
 				KidTop(h, name, GamesMessage.HeldGrownUps()),
-				games.length === 0
-					? KidCalm(h, {
-							title: "No games for this lesson.",
-							line: "Let's play away from the screen!",
-						})
-					: KidTiles(
-							h,
-							games.map((game, i) => ({
-								key: game.id,
-								label: game.spec.title,
-								icon: iconOf(game),
-								color: COLORS[i % COLORS.length]!,
-								onPress: GamesMessage.ClickedGame({ id: game.id }),
-							})),
-						),
+				games.length === 0 &&
+					KidCalm(h, {
+						title: "No games for this lesson.",
+						line: "Let's play away from the screen!",
+					}),
+				KidTiles(h, [
+					...games.map((game, i) => ({
+						key: game.id,
+						label: game.spec.title,
+						icon: iconOf(game),
+						color: COLORS[i % COLORS.length]!,
+						onPress: GamesMessage.ClickedGame({ id: game.id }),
+					})),
+					// The child's own way back: "Grown-ups" takes a press and hold.
+					{
+						key: "home",
+						label: "Back to the start",
+						icon: "🏠",
+						color: COLORS[games.length % COLORS.length]!,
+						onPress: GamesMessage.ClickedHome(),
+					},
+				]),
 			)
 		const lessons = planOrder(lesson.level).filter((each) => each.id === lesson.id || canMove(each))
 		return sx(h.div, undefined, ps.page).children(

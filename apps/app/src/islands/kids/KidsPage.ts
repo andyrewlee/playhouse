@@ -16,7 +16,14 @@ import * as stylex from "@stylexjs/stylex"
 import { Effect, Layer, Schema } from "effect"
 import { Command, Component, UiSchema } from "effect/ui"
 import { Html } from "effect/ui/html"
-import { Account, accountLayer, addKid, removeKid, updateKid } from "../../account/Account"
+import {
+	Account,
+	accountLayer,
+	addKid,
+	removeKid,
+	switchKid,
+	updateKid,
+} from "../../account/Account"
 import { wordsFor } from "../../account/Client"
 import { ps } from "../../components/parentStyles"
 import { loadSettings } from "../../engine/settings"
@@ -42,6 +49,7 @@ export const KidsMessage = UiSchema.TaggedEnum({
 	ChangedInterests: { interests: Schema.Array(Schema.String) },
 	ChangedNotes: { notes: Schema.String },
 	Submitted: {},
+	ClickedTeach: { kid: Schema.String },
 	ClickedRemove: { kid: Schema.String },
 	CancelledRemove: {},
 	ConfirmedRemove: {},
@@ -71,6 +79,16 @@ export class SaveKid extends Command.Service<SaveKid>()("kids/Save", {
 				: updateKid(draft.kid, { name: name.trim(), level, interests, notes }),
 		).pipe(Effect.provide(accountLayer))
 	})
+}
+
+/** Takes up another kid's work, then starts the app again on their day. */
+export class TeachKid extends Command.Service<TeachKid>()("kids/Teach", {
+	args: { kid: Schema.String },
+	success: KidsMessage,
+}) {
+	static readonly layer = this.toLayer(({ kid }) =>
+		answered(switchKid(kid)).pipe(Effect.provide(accountLayer)),
+	)
 }
 
 export class RemoveKid extends Command.Service<RemoveKid>()("kids/Remove", {
@@ -158,6 +176,10 @@ export const KidsPageNoDeps = Html.component({
 				return { ...$.model, failed: "Give them a name or nickname first." }
 			return $.set({ ...$.model, busy: true, failed: null }).run(SaveKid.make({ draft }))
 		},
+		ClickedTeach: ($, { kid }) =>
+			$.model.busy
+				? $.model
+				: $.set({ ...$.model, busy: true, failed: null }).run(TeachKid.make({ kid })),
 		ClickedRemove: ($, { kid }) => ({ ...$.model, removing: kid, failed: null }),
 		CancelledRemove: ($) => ({ ...$.model, removing: null }),
 		ConfirmedRemove: ($) =>
@@ -252,10 +274,13 @@ function KidCard(h: H, kid: Kid, inUse: boolean) {
 		kid.interests.length > 0 &&
 			sx(h.p, undefined, styles.about).children(`Likes ${kid.interests.join(", ")}`),
 		kid.notes !== "" && sx(h.p, undefined, styles.about).children(kid.notes),
-		inUse &&
-			sx(h.p, undefined, styles.about).children(
-				ButtonLink(h, "#/today", { tone: "primary" }).children(`Go to ${kid.name}'s day`),
-			),
+		sx(h.p, undefined, styles.about).children(
+			inUse
+				? ButtonLink(h, "#/today", { tone: "primary" }).children(`Go to ${kid.name}'s day`)
+				: Button(h)
+						.on("click", KidsMessage.ClickedTeach({ kid: kid.id }))
+						.children(`Teach ${kid.name} now`),
+		),
 	)
 }
 
