@@ -186,13 +186,19 @@ describe("screens render", () => {
 
 	test("every visual in generated rounds renders", async () => {
 		const count = { counted: [], onCount: () => ProbeMessage.Noop() }
+		// Many rounds show the same picture: each different one is drawn once.
+		const drawn = new Set<string>()
+		const isNew = (place: string, visual: unknown) => {
+			const key = place + JSON.stringify(visual)
+			return drawn.has(key) ? false : drawn.add(key) !== undefined
+		}
 		for (const l of levels)
 			for (const u of l.units)
 				for (const w of u.weeks)
 					for (const { spec } of w.games) {
 						for (const r of generateRounds(spec, { pace: "stretch", seed: 2 })) {
 							const stimulus = r.stimulus
-							if (stimulus)
+							if (stimulus && isNew(`stimulus ${r.countable}`, stimulus))
 								expect(
 									(
 										await renderView((h) =>
@@ -203,11 +209,12 @@ describe("screens render", () => {
 										)
 									).length,
 								).toBeGreaterThan(10 + "<div></div>".length)
-							for (const c of r.choices)
+							for (const c of r.choices.filter((c) => isNew("choice", c.visual)))
 								expect(
 									(await renderView((h) => Art(h, c.visual, { place: "choice" }))).length,
 								).toBeGreaterThan(5 + "<div></div>".length)
 						}
 					}
-	})
+		expect(drawn.size).toBeGreaterThan(100)
+	}, 30_000)
 })

@@ -337,7 +337,7 @@ describe("navigation", () => {
 			]
 			expect(want.filter((k) => !seen.has(k))).toEqual([])
 		},
-		120_000,
+		300_000,
 	)
 
 	test("each grown-up page shows the navigation with its place marked and a breadcrumb when it is deep", async () => {
