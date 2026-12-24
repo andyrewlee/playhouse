@@ -356,6 +356,9 @@ export const ModelArt = <M>(
 		)
 }
 
+/** Up to this many letters a text is shown big, like a word card; longer ones are set as reading text. */
+const SHORT_TEXT = 14
+
 /** What a course Visual shows, without its frame. */
 const PicInner = <M>(h: Html.H<M>, v: Visual) => {
 	const scale = v.size !== undefined ? Math.max(0.4, Math.min(1, v.size)) : undefined
@@ -369,7 +372,8 @@ const PicInner = <M>(h: Html.H<M>, v: Visual) => {
 			: h.span.class("pic-word").children(v.shape)
 	if (v.model) return ModelArt(h, v.model)
 	if (v.token) return TokenArt(h, v.token)
-	if (v.text) return h.span.class("pic-text").children(v.text)
+	if (v.text)
+		return h.span.class("pic-text", v.text.length > SHORT_TEXT && "pic-line").children(v.text)
 	return h.span.class("pic-word").children("?")
 }
 

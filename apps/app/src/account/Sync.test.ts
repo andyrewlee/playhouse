@@ -146,7 +146,7 @@ describe("a kid's work", () => {
 			played: { a: { times: 1, last: "2026-12-01" } },
 		}
 		const { device: start } = await run(takeUp(device))
-		const laptop = { ...localStorage }
+		const laptop = Object.fromEntries(Object.entries(localStorage))
 		// the tablet: a new fact and a new lesson, sent
 		localStorage.setItem(
 			STORED.facts,

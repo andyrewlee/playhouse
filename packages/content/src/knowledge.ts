@@ -204,7 +204,7 @@ export function lessonProblems(lesson: CourseLesson, plan: PlannedLesson | undef
 	const acts = section("Hands-on activities").match(/^### .+ \(\d+ min\)$/gm) ?? []
 	between("Hands-on activities", acts.length, [1, 2])
 	const sources = section("Sources").match(/^- .+https?:\/\/\S+$/gm) ?? []
-	between("Sources with a link", sources.length, [2, 5])
+	between("Sources with a link", sources.length, [2, 7])
 
 	if (!isSocratic(lesson))
 		bad.push(

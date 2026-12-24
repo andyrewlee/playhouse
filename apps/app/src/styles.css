@@ -499,21 +499,6 @@
 		width: clamp(var(--tap), 20vw, 200px);
 		height: clamp(var(--tap), 20vw, 200px);
 	}
-	/* A number of two digits or more widens its tile: it never breaks across lines. */
-	.sp-choices .sp-choice:has(.pic-glyph) {
-		width: auto;
-		min-width: clamp(var(--tap), 20vw, 200px);
-		max-width: 100%;
-	}
-	/* Words get a tile as wide as they need, and taller when they wrap. */
-	.sp-choices .sp-choice:has(.pic-text, .pic-word) {
-		width: auto;
-		min-width: clamp(var(--tap), 20vw, 200px);
-		max-width: 100%;
-		height: auto;
-		min-height: clamp(var(--tap), 20vw, 200px);
-		padding-inline: 16px;
-	}
 	@media (max-width: 480px) {
 		/* The bar gets a line of its own, so a child can see how far there is to go. */
 		.sp-top {
@@ -577,6 +562,11 @@
 	}
 	.sp-show .pic {
 		width: clamp(100px, 22vw, 200px);
+	}
+	/* A text shown on its own keeps its line: "8 + 7 + 6 + ? = 30" wraps only at the screen's edge. */
+	.sp-show .pic:has(> .pic-text, > .pic-word) {
+		width: auto;
+		max-width: 100%;
 	}
 	.sp-show > .pic-emoji {
 		font-size: clamp(90px, 18vw, 170px);
@@ -759,7 +749,7 @@
 	}
 	.sp-build-plate {
 		grid-template-columns: repeat(auto-fit, var(--tap));
-		max-width: 720px;
+		max-width: min(720px, 100vw - 32px);
 		border-radius: 50%;
 		background: var(--muted);
 		padding: 24px;
@@ -990,6 +980,85 @@
 	.pic-many {
 		font-size: calc(var(--tap, 96px) * 0.36);
 		max-width: 100%;
+	}
+	/*
+	 * Tiles are square for pictures. One that holds words or a number is as wide and tall as those need,
+	 * never less than a tap and never more than the screen: words are never cut, broken or laid over
+	 * the next tile. A text longer than a word or two is set as reading text, not as a big card.
+	 */
+	.sp
+		:is(.sp-choice, .sp-step, .sp-spot, .sp-robot-item, .sp-cell):has(
+			.pic-text,
+			.pic-word,
+			.pic-glyph
+		) {
+		width: auto;
+		height: auto;
+		min-width: var(--tap);
+		min-height: var(--tap);
+		max-width: 100%;
+		padding-inline: 14px;
+	}
+	.sp .sp-choices .sp-choice:has(.pic-text, .pic-word, .pic-glyph) {
+		min-width: clamp(var(--tap), 20vw, 200px);
+		min-height: clamp(var(--tap), 20vw, 200px);
+	}
+	.sp .sp-choices .sp-choice:has(.pic-line) {
+		min-height: var(--tap);
+	}
+	.sp
+		:is(.sp-choice, .sp-spot, .sp-cell, .sp-bin, .sp-step, .sp-spot-placed)
+		.pic:has(> .pic-text, > .pic-word) {
+		width: auto;
+		height: auto;
+		max-width: 100%;
+	}
+	.sp .sp-spot:has(.pic-text, .pic-word) :is(.sp-spot-group, .sp-spot-guide, .sp-spot-placed) {
+		width: auto;
+		max-width: 100%;
+	}
+	.sp :is(.pic-text, .pic-word) {
+		text-align: center;
+	}
+	.sp .pic-line {
+		font-size: var(--child-font);
+		font-weight: 600;
+		line-height: 1.35;
+		max-width: 34ch;
+	}
+	/* One long text on a screen sets the size for all of them, so none looks more important. */
+	.sp:has(.pic-line) :is(.pic-text, .pic-word) {
+		font-size: var(--child-font);
+		font-weight: 600;
+		line-height: 1.35;
+	}
+	/* A place named in words looks like a box to put things in, not like one more card to move. */
+	.sp .sp-spot:has(> .pic > .pic-text, > .pic > .pic-word):not(.filled, .guide) {
+		background: var(--muted);
+		border: 4px dashed color-mix(in oklab, var(--foreground) 22%, transparent);
+		box-shadow: none;
+	}
+	.sp .sp-spot:has(> .pic > .pic-text, > .pic > .pic-word) {
+		min-width: calc(var(--tap) * 1.8);
+		min-height: calc(var(--tap) * 1.3);
+	}
+	/* What has been put in a box or on a spot: a small card, so several stay easy to tell apart. */
+	.sp :is(.sp-bin-items, .sp-spot-placed) .pic:has(> .pic-text, > .pic-word) {
+		padding: 4px 10px;
+		border-radius: 12px;
+		background: #fff;
+	}
+	.sp :is(.sp-bin-items, .sp-spot-placed) :is(.pic-text, .pic-word) {
+		font-size: var(--child-font);
+		font-weight: 600;
+	}
+	/* A spot with words shows what was put there under them, not on top. */
+	.sp .sp-spot:has(.sp-spot-placed .pic-text, .sp-spot-placed .pic-word) {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		justify-content: center;
+		gap: 8px;
 	}
 	.pic-flip {
 		transform: rotate(180deg);
@@ -1356,6 +1425,15 @@
 .sp-steps .sp-step {
 	width: clamp(var(--tap), 18vw, 160px);
 	height: clamp(var(--tap), 18vw, 160px);
+}
+/* A step written in words is as wide as they need. */
+.sp-steps .sp-step:has(.pic-text, .pic-word) {
+	width: auto;
+	max-width: 100%;
+	height: auto;
+	min-width: var(--tap);
+	min-height: var(--tap);
+	padding-inline: 14px;
 }
 .sp-steps li {
 	display: flex;
