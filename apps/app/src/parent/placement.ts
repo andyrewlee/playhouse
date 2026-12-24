@@ -9,7 +9,11 @@
  * after "Easily" and down two after a miss before anything has gone well; and it stops at the
  * child's limit: two misses in a row, a miss just above an item done easily, the top or bottom of
  * the list, or a few items. The strands take turns, so a child who tires early still has a little
- * of each. The grown-up can stop at any time, and the check stops itself at about 10 minutes.
+ * of each. The grown-up can stop at any time, and the check stops itself after a while (checkMinutes).
+ *
+ * Up to Kindergarten there is an item every few lessons. In the grades there is one per grade up to
+ * Grade 7, a few tasks from across that grade: doing them easily starts the strand at the next grade,
+ * and Grade 8 is the last place to start.
  *
  * The result is a starting lesson per strand: the lesson after the hardest item done easily. That
  * is a little easy on purpose. Lessons below it are not skipped for good: in the level the family
@@ -47,6 +51,8 @@ export interface PlacementItem {
 	strand: PlacementStrand
 	/** The course lesson whose check this comes from. Items run in course order within a strand. */
 	lessonId: string
+	/** Doing it easily shows the lesson's whole level is in hand, so the strand starts at the next one. */
+	wholeLevel?: true
 	ask: string
 	lookFor: string
 	/** What doing it easily shows, for the result ("counts 20 things"). */
@@ -138,9 +144,73 @@ const MATH: PlacementItem[] = [
 		id: "teen",
 		strand: "math",
 		lessonId: "k3-m09-l01",
+		wholeLevel: true,
 		ask: "Make a group of 10 things and put 4 more beside it. Ask: How many in all?",
 		lookFor: "Says 14, counting on from 10 or just knowing.",
 		can: "sees 10 and 4 more as 14",
+	},
+	{
+		id: "grade-1-math",
+		strand: "math",
+		lessonId: "g1-m04-l06",
+		wholeLevel: true,
+		ask: "Write 8 + 7, 14 − 6 and 35 + 20. Ask your child to work out each one. Fingers and drawings are fine.",
+		lookFor: "15, 8 and 55.",
+		can: "adds and takes away within 20, and adds tens",
+	},
+	{
+		id: "grade-2-math",
+		strand: "math",
+		lessonId: "g2-m05-l06",
+		wholeLevel: true,
+		ask: "Write 47 + 38, 82 − 45 and 326 + 258. Ask your child to work them out on paper.",
+		lookFor: "85, 37 and 584.",
+		can: "adds and subtracts bigger numbers",
+	},
+	{
+		id: "grade-3-math",
+		strand: "math",
+		lessonId: "g3-m06-l06",
+		wholeLevel: true,
+		ask: "Write 7 × 8 and 54 ÷ 6 for your child to work out. Then ask: Which is more, 3/4 of a pizza or 3/8 of the same pizza? How do you know?",
+		lookFor: "56 and 9. Then 3/4, because fourths are bigger pieces than eighths.",
+		can: "multiplies, divides and compares fractions",
+	},
+	{
+		id: "grade-4-math",
+		strand: "math",
+		lessonId: "g4-m08-l06",
+		wholeLevel: true,
+		ask: "Write 36 × 24, 745 ÷ 5 and 3/8 + 2/8. Ask your child to work them out on paper.",
+		lookFor: "864, 149 and 5/8.",
+		can: "multiplies and divides big numbers and adds fractions",
+	},
+	{
+		id: "grade-5-math",
+		strand: "math",
+		lessonId: "g5-m07-l06",
+		wholeLevel: true,
+		ask: "Write 2/3 + 1/4, 3.6 × 0.5 and 1/2 ÷ 4. Ask your child to work them out on paper.",
+		lookFor: "11/12, 1.8 and 1/8.",
+		can: "works with fractions and decimals",
+	},
+	{
+		id: "grade-6-math",
+		strand: "math",
+		lessonId: "g6-m09-l06",
+		wholeLevel: true,
+		ask: "Ask: 3 notebooks cost $12, so what do 7 cost? What is 25% of 80? Which is greater, −3 or −7? If 5x = 45, what is x?",
+		lookFor: "$28, 20, −3 and 9.",
+		can: "works with ratios, percents and negative numbers",
+	},
+	{
+		id: "grade-7-math",
+		strand: "math",
+		lessonId: "g7-m06-l06",
+		wholeLevel: true,
+		ask: "Write −8 + 3 and −6 × −4 for your child to work out. Then: Solve 2x + 5 = 17. A $40 jacket is 15% off, so what does it cost now?",
+		lookFor: "−5, 24, x = 6 and $34.",
+		can: "solves equations and works with negative numbers and percents",
 	},
 ]
 
@@ -229,9 +299,55 @@ const PHONICS: PlacementItem[] = [
 		id: "digraphs",
 		strand: "phonics",
 		lessonId: "k3-f10-l02",
+		wholeLevel: true,
 		ask: 'Write "shop", "chin" and "this". Ask your child to read them.',
 		lookFor: "Reads sh, ch and th as one sound each.",
 		can: "reads sh, ch and th",
+	},
+	{
+		id: "grade-1-reading",
+		strand: "phonics",
+		lessonId: "g1-f02-l06",
+		wholeLevel: true,
+		ask: 'Write "rain", "stone", "basket" and "jumped". Ask your child to read them.',
+		lookFor: "Reads all 4 without help.",
+		can: "reads long vowel words and two-part words",
+	},
+	{
+		id: "grade-2-reading",
+		strand: "phonics",
+		lessonId: "g2-f02-l06",
+		wholeLevel: true,
+		ask: 'Write "cloudy", "unhappy", "careless" and "because". Ask your child to read them.',
+		lookFor: "Reads all 4 without help.",
+		can: "reads words with beginnings and endings added",
+	},
+	{
+		id: "grade-3-reading",
+		strand: "phonics",
+		lessonId: "g3-f01-l07",
+		wholeLevel: true,
+		ask: 'Write "comfortable", "misunderstand" and "neighborhood". Ask your child to read them.',
+		lookFor: "Reads all 3, working through the parts if they need to.",
+		can: "reads long words part by part",
+	},
+	{
+		id: "grade-4-reading",
+		strand: "phonics",
+		lessonId: "g4-f01-l06",
+		wholeLevel: true,
+		ask: 'Write "transportation", "misinterpret" and "autograph". Ask your child to read them.',
+		lookFor: "Reads all 3 without much help.",
+		can: "reads long words with ease",
+	},
+	{
+		id: "grade-5-reading",
+		strand: "phonics",
+		lessonId: "g5-f01-l06",
+		wholeLevel: true,
+		ask: 'Write "photosynthesis", "circumference" and "unpredictable". Ask your child to read them.',
+		lookFor: "Reads all 3 without much help.",
+		can: "reads the long words in science and math books",
 	},
 ]
 
@@ -312,9 +428,76 @@ const LANGUAGE: PlacementItem[] = [
 		id: "opposites",
 		strand: "language",
 		lessonId: "k3-r08-l02",
+		wholeLevel: true,
 		ask: "Ask: What is the opposite of up? Of hot? Of full?",
 		lookFor: "Down, cold and empty.",
 		can: "knows opposites",
+	},
+	{
+		id: "grade-1-language",
+		strand: "language",
+		lessonId: "g1-w01-l06",
+		wholeLevel: true,
+		ask: "Ask your child to write 2 or 3 sentences about a pet or a toy, and why they like it.",
+		lookFor:
+			"Real sentences on one topic, with a capital to start, a mark at the end and a reason. Spelling by sound is fine.",
+		can: "writes a few sentences on one topic",
+	},
+	{
+		id: "grade-2-language",
+		strand: "language",
+		lessonId: "g2-r01-l07",
+		wholeLevel: true,
+		ask: `Write this for your child to read: "Mia's kite was stuck in a tree. She shook the branch, but it did not move. So she went to get her tall brother." Ask: What was the problem? What did Mia do about it?`,
+		lookFor: "The kite was stuck. She shook the branch, then went for her brother.",
+		can: "reads a short story and explains it",
+	},
+	{
+		id: "grade-3-language",
+		strand: "language",
+		lessonId: "g3-r01-l07",
+		wholeLevel: true,
+		ask: 'Write this for your child to read: "Rosa looked at the dry dirt around the plant, and then at the empty watering can. We had better hurry, she thought." Ask: What does Rosa need to do? Which words tell you?',
+		lookFor: "Get water for the plant. The clues are the dry dirt and the empty can.",
+		can: "works out what a story doesn't say, and points to the clues",
+	},
+	{
+		id: "grade-4-language",
+		strand: "language",
+		lessonId: "g4-r01-l07",
+		wholeLevel: true,
+		ask: 'Write this for your child to read: "Sam practiced the song every night for a month. On stage, his heart was a drum. Then his fingers found every note." Ask: What does "his heart was a drum" mean? What does this story teach?',
+		lookFor: "His heart was beating hard because he was nervous or excited. Practice pays off.",
+		can: "explains a comparison and a story's message",
+	},
+	{
+		id: "grade-5-language",
+		strand: "language",
+		lessonId: "g5-w01-l06",
+		wholeLevel: true,
+		ask: "Ask your child to write one paragraph: Should kids have homework?",
+		lookFor:
+			"Says what they think, gives at least 2 reasons with an example or fact, and ends with a closing sentence.",
+		can: "writes an opinion with good reasons",
+	},
+	{
+		id: "grade-6-language",
+		strand: "language",
+		lessonId: "g6-r02-l08",
+		wholeLevel: true,
+		ask: "Find a short news story for your child to read. Ask: What is the main point? Which details back it up? What does the writer seem to think?",
+		lookFor:
+			"Says the main point in their own words, finds 2 details, and backs up what they say about the writer with words from the story.",
+		can: "finds a writer's main point and how they back it up",
+	},
+	{
+		id: "grade-7-language",
+		strand: "language",
+		lessonId: "g7-w01-l07",
+		wholeLevel: true,
+		ask: "Ask your child to write one paragraph asking for a later bedtime. Then ask them to add the best reason against it, and answer it.",
+		lookFor: "A clear claim, reasons with facts or examples, and a fair answer to the other side.",
+		can: "argues a point and answers the other side",
 	},
 ]
 
@@ -323,8 +506,8 @@ export const PLACEMENT: PlacementItem[] = [...MATH, ...PHONICS, ...LANGUAGE]
 
 /** The most items one strand asks, so the whole check stays short. */
 export const MAX_PER_STRAND = 5
-/** The check stops itself after this long. */
-export const TIME_LIMIT_MS = 10 * 60_000
+/** The check stops itself after this many minutes: longer in the grades, where children write and work on paper. */
+export const checkMinutes = (level: LevelId): number => (isElementary(level) ? 25 : 10)
 
 /** One answer in the check. "skip" (can't try it now) ends that strand where it is. */
 export interface Given {
@@ -469,7 +652,7 @@ export interface StrandResult {
 	strand: PlacementStrand
 	/** False when nothing was tried for this strand: it starts at the beginning of each level. */
 	checked: boolean
-	/** The lesson this strand starts at. */
+	/** The lesson this strand starts at. None when the course has nothing left to teach in it. */
 	start?: CourseLesson | undefined
 	/** The hardest item done easily. */
 	best?: PlacementItem
@@ -478,8 +661,8 @@ export interface StrandResult {
 }
 
 /**
- * Where one strand starts: the lesson after the hardest item done easily, or the very first lesson
- * when nothing went well. With nothing tried, the strand is not placed.
+ * Where one strand starts: the lesson after the hardest item done easily (the next level, for an item
+ * that covers a whole one), or the very first lesson when nothing went well. With nothing tried, the strand is not placed.
  */
 export function strandResult(
 	strand: PlacementStrand,
@@ -494,8 +677,10 @@ export function strandResult(
 	const top = Math.max(-1, ...steps.filter((s) => s.pass).map((s) => s.at))
 	if (top < 0) return { strand, checked: true, start: lessons[0], tried: steps.length }
 	const best = list[top]!
-	const at = lessons.findIndex((l) => l.id === best.lessonId)
-	const start = lessons[Math.min(at + 1, lessons.length - 1)]
+	const from = lessons.find((l) => l.id === best.lessonId)!
+	const start = best.wholeLevel
+		? lessons.find((l) => compareLevels(l.level, from.level) > 0)
+		: lessons[lessons.indexOf(from) + 1]
 	return { strand, checked: true, start, best, tried: steps.length }
 }
 

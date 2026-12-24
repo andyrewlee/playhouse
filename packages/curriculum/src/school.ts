@@ -70,6 +70,8 @@ const PHONICS_DOMAINS = new Set([
 	"letters-sounds",
 	"phonological-awareness",
 	"Phonics and Word Reading",
+	// The grades' units on spelling patterns, word parts and reading smoothly.
+	"Foundations",
 ])
 
 /** The placement strand of a lesson, or null for lessons placement leaves alone (computing, world). */

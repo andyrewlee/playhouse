@@ -9,7 +9,7 @@ import { AtomRegistry } from "effect/reactivity"
 import { TestClock } from "effect/testing"
 import { HtmlLocator, HtmlPlay } from "effect/ui/html/testing"
 import { Locator, TestHost } from "effect/ui/testing"
-import { firstUnit, TIME_LIMIT_MS } from "../../parent/placement"
+import { firstUnit, checkMinutes } from "../../parent/placement"
 import { setupOf } from "../../state/setup"
 import { settingsAtom } from "../../state/atoms"
 import { SetupPage, SetupPageEvents } from "./SetupPage"
@@ -30,7 +30,7 @@ describe("Setup page on TestHost (HtmlPlay)", () => {
 				yield* play.click(button("Try the quick check"))
 				yield* play.click(button("Easily"))
 				yield* play.expect(Locator.text("2 tried so far", { exact: false })).toExist()
-				yield* TestClock.adjust(TIME_LIMIT_MS)
+				yield* TestClock.adjust(checkMinutes("k1") * 60_000)
 				// The time is up, but the item on screen still gets its answer.
 				yield* play.expect(Locator.text("2 tried so far", { exact: false })).toExist()
 				yield* play.click(button("Not yet"))

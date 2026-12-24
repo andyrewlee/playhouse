@@ -8,7 +8,7 @@
  * Model. The props are where it starts: today's date and what the settings already hold. Saving
  * writes the settings atom (shared with the app through ../atoms.ts) and asks the host for Today.
  * Each step and each new item moves focus to its heading, so keyboard and screen reader users
- * know the page moved on. The check stops itself at about 10 minutes: a Subscription on the clock
+ * know the page moved on. The check stops itself after a while (checkMinutes): a Subscription on the clock
  * marks the time as up, and the next answer ends the check.
  */
 import * as stylex from "@stylexjs/stylex"
@@ -30,7 +30,7 @@ import {
 	nextItem,
 	setupAges,
 	suggestPlacement,
-	TIME_LIMIT_MS,
+	checkMinutes,
 	type Given,
 	type StrandResult,
 } from "../../parent/placement"
@@ -120,6 +120,8 @@ export function unitName(unitId: string): string {
 
 /** One plain line per strand for the result. */
 export function strandLine(r: StrandResult, level: LevelId): string {
+	if (r.checked && !r.start && r.best)
+		return `Your child ${r.best.can}, so there's nothing more to teach here. Keep reading together.`
 	if (!r.checked || !r.start)
 		return `Not tried today, so it starts at the beginning of ${levelName(level)}.`
 	const lesson = `"${fillText(r.start.title, "")}" in ${unitName(r.start.unitId)}`
@@ -234,7 +236,9 @@ export const SetupPage = Html.component({
 			!model.timeUp &&
 			Subscription.make("time-limit", model.attempt, () =>
 				Stream.fromEffect(
-					Effect.sleep(TIME_LIMIT_MS).pipe(Effect.as(SetupPageMessage.ReachedTimeLimit())),
+					Effect.sleep(checkMinutes(model.level) * 60_000).pipe(
+						Effect.as(SetupPageMessage.ReachedTimeLimit()),
+					),
 				),
 			),
 	],
@@ -292,7 +296,7 @@ function LevelStep(h: Html.H<SetupPageMessage>, model: SetupPageModel) {
 			.children(
 				h.h2.id("start-q").children("Where should we start?"),
 				h.p(
-					"A short check you try together in play, one thing at a time: math, phonics and reading, and language. Each part gets a little harder and stops when your child reaches their edge, so it takes 5 to 10 minutes. You get a starting point for each part. Children grow unevenly, so that's normal.",
+					`A short check you do together, one thing at a time: math, phonics and reading, and language. Each part gets a little harder and stops when your child reaches their edge, so it takes ${checkMinutes(model.level) === 10 ? "5 to 10" : "10 to 25"} minutes. You get a starting point for each part. Children grow unevenly, so that's normal.`,
 				),
 				sx(h.div, undefined, ps.actions).children(
 					Button(h, { tone: "primary", size: "lg" })
@@ -317,11 +321,11 @@ function CheckStep(h: Html.H<SetupPageMessage>, model: SetupPageModel) {
 		.children(
 			h.h2.id("check-q").children("Where should we start?"),
 			sx(h.p, undefined, ps.muted).children(
-				"Try it in play, not as a test. Your child doesn't need to get them all: the check stops on its own when things get hard. Stop any time your child has had enough.",
+				"It's not a test, and your child doesn't need to get them all: the check stops on its own when things get hard. If only some of it goes well, choose Sometimes. Stop any time your child has had enough.",
 			),
 			sx(h.div, undefined, ps.card, s.item).children(
 				sx(h.p, undefined, ps.eyebrow).children(
-					`${strandLabel(item.strand)} · ${tried + 1} tried so far · from the lesson "${fillText(courseLesson(item.lessonId)?.title ?? "", "")}"`,
+					`${strandLabel(item.strand)} · ${tried + 1} tried so far · ${item.wholeLevel ? `the end of ${levelName(courseLesson(item.lessonId)!.level)}` : `from the lesson "${fillText(courseLesson(item.lessonId)?.title ?? "", "")}"`}`,
 				),
 				sx(h.h3, undefined, s.ask)
 					.ref(ItemHeading)
@@ -375,7 +379,9 @@ function ResultStep(h: Html.H<SetupPageMessage>, model: SetupPageModel) {
 				.attr("tabindex", "-1")
 				.children(`Start in ${levelName(result.level)}`),
 			model.stopped === "time" &&
-				h.p("That's about 10 minutes, a good place to stop. Here's what we saw."),
+				h.p(
+					`That's about ${checkMinutes(model.level)} minutes, a good place to stop. Here's what we saw.`,
+				),
 			model.stopped === "tired" && h.p("Good call to stop. Here's what we saw so far."),
 			sx(h.ul, "placement-results", s.results).children(
 				result.results.map((r) =>

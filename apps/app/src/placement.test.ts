@@ -4,6 +4,7 @@
  * child's limit; one start per strand; the plan and the review seeds that follow from it.
  */
 import { describe, expect, test } from "bun:test"
+import { LEVEL_IDS, type LevelId } from "@playhouse/curriculum"
 import { COURSE } from "./course/data"
 import { dayOf, reviewState } from "./engine/mastery"
 import { corePlan } from "./parent/extras"
@@ -24,6 +25,7 @@ import {
 import { levelSeeds, pickNext, planOrder } from "./parent/plan"
 import {
 	behindStrands,
+	compareLevels,
 	placedFrom,
 	placementSeeds,
 	STRANDS,
@@ -35,7 +37,7 @@ import { placementOf, setupOf, withSetup } from "./state/setup"
 
 /** Runs the check with a child who does everything up to `ability` (an index per strand) easily. */
 function run(
-	level: "k1" | "k2" | "k3",
+	level: LevelId,
 	ability: Partial<Record<PlacementStrand, number>>,
 	answerFor: (pass: boolean) => Answer = (pass) => (pass ? "easily" : "not-yet"),
 ): Given[] {
@@ -61,14 +63,17 @@ describe("the items", () => {
 		expect(new Set(PLACEMENT.map((i) => i.id)).size).toBe(PLACEMENT.length)
 	})
 
-	test("each strand runs easy to hard through all three levels", () => {
+	test("each strand runs easy to hard, from Pre-K 3 to the last grade before the end", () => {
 		for (const { id } of STRANDS) {
 			const lessons = strandLessons(id).map((l) => l.id)
 			const at = strandItems(id).map((i) => lessons.indexOf(i.lessonId))
 			expect(at.every((n) => n >= 0)).toBe(true)
 			expect([...at].sort((a, b) => a - b)).toEqual(at)
 			const levels = new Set(strandItems(id).map((i) => COURSE.lessons.get(i.lessonId)!.level))
-			expect([...levels]).toEqual(["k1", "k2", "k3"])
+			// Phonics is taught up to Grade 5. A Grade 8 item would have nowhere further to send a child.
+			expect([...levels]).toEqual(LEVEL_IDS.slice(0, id === "phonics" ? 8 : 10))
+			for (const lv of LEVEL_IDS.slice(3, id === "phonics" ? 8 : 10))
+				expect(strandItems(id).filter((i) => i.lessonId.startsWith(lv)).length).toBe(1)
 		}
 	})
 
@@ -213,6 +218,47 @@ describe("one start per strand", () => {
 		expect(p.results.find((r) => r.strand === "language")?.checked).toBe(false)
 		expect(p.level).toBe("k2")
 		expect(suggestPlacement([], "k3")).toMatchObject({ level: "k3", strands: {} })
+	})
+})
+
+describe("children in the grades", () => {
+	const all = { math: 99, phonics: 99, language: 99 }
+	const upTo = (level: LevelId): Partial<Record<PlacementStrand, number>> =>
+		Object.fromEntries(
+			STRANDS.map(({ id }) => [
+				id,
+				strandItems(id).findLastIndex(
+					(i) => compareLevels(COURSE.lessons.get(i.lessonId)!.level, level) <= 0,
+				),
+			]),
+		)
+
+	test("a child who finds the grade before easy, and their own hard, starts their own", () => {
+		for (const level of LEVEL_IDS.slice(3)) {
+			const before = LEVEL_IDS[LEVEL_IDS.indexOf(level) - 1]!
+			const p = suggestPlacement(run(level, upTo(before)), level)
+			expect(p.level, level).toBe(level)
+			expect(COURSE.lessons.get(p.strands.math!)!.level, level).toBe(level)
+			expect(p.unitId, level).toStartWith(level)
+		}
+	})
+
+	test("a child who finds everything easy is never sent back", () => {
+		for (const level of LEVEL_IDS) {
+			const p = suggestPlacement(run(level, all), level)
+			expect(LEVEL_IDS.indexOf(p.level), level).toBeGreaterThanOrEqual(LEVEL_IDS.indexOf(level))
+		}
+		const last = suggestPlacement(run("g8", all), "g8")
+		expect(last.level).toBe("g8")
+		// Past the last of the phonics there is nothing to start, and it doesn't hold English back.
+		expect(last.strands.phonics).toBeUndefined()
+		expect(last.results.find((r) => r.strand === "phonics")!.checked).toBe(true)
+	})
+
+	test("a child two grades behind is found, in a few tries", () => {
+		const given = run("g6", upTo("g3"))
+		expect(suggestPlacement(given, "g6").level).toBe("g4")
+		expect(given.length).toBeLessThanOrEqual(MAX_PER_STRAND * STRANDS.length)
 	})
 })
 
