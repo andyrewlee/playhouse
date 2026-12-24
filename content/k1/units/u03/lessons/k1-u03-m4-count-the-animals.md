@@ -4,7 +4,7 @@
 
 - Today we count the animals in a parade: one touch, one number.
 - Two 12-minute sessions: A (day 1) hook and screen; B (day 2) The Parade Grows, a take-turns counting game, and bear trains.
-- Gather: 5 toy animals, bear counters, the 5-circle mat, the printable, a small box.
+- Gather: 5 toy animals, bear counters, the five-box mat, the printable, a small box.
 - Your child already counts to 3 and says how many. Now the line grows to 5.
 
 ## Why this matters
@@ -16,7 +16,7 @@ The typical path is one-to-one counting of short lines at about 3, then counting
 ## Materials
 
 - 5 toy animals, or 5 spoons, blocks or shoes.
-- Bear counters (to print) and the 5-circle mat (to print).
+- Bear counters (to print) and the five-box mat (to print).
 - Printable (to print; Animal Train and Count the Line).
 - A small box; red and green paper circles; 4 feelings faces.
 

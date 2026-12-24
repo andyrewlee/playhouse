@@ -13,7 +13,7 @@
   "sessions": 2,
   "durationMin": 12,
   "materials": [
-    "6 toy cars or counters (to print)",
+    "8 toy cars or counters (to print)",
     "more-fewer cards (to print)",
     "6 paper \"garages\"",
     "5 counters or buttons for stars",
@@ -40,7 +40,7 @@
       {
         "title": "Cars and Garages",
         "skill_ids": ["cc-compare-groups"],
-        "instruction_for_parent": "Ask: Which side has more cars? Your child points. Then put one counter on each car and slide each into a garage together. No writing.",
+        "instruction_for_parent": "Ask: Which side has more? Your child points. Pictures in small groups are drawn bigger, so look at how many, not how big. Then put a counter on each picture and slide the counters into two rows, one under the other. The row with extras has more.",
         "layout": "pairs",
         "items": [
           {
@@ -115,15 +115,15 @@
       },
       {
         "type": "choose",
-        "say": "Help park the car in its garage.",
+        "say": "Last one. Which has more buses?",
         "hints": [
-          "Hmm, where does the car sleep?",
-          "The garage is right here.",
-          "Drag the car here, into the garage."
+          "Hmm, let's look again.",
+          "Two buses here. Lots of buses there.",
+          "These buses are more. Tap them."
         ],
-        "praise": "One car, one garage. You parked it.",
-        "parentCard": "Say together: one car in each garage.",
-        "options": [{"picture": "car"}, {"picture": "garage"}],
+        "praise": "You found more buses. You looked at both groups!",
+        "parentCard": "Ask: How could we check? Try it with real cars and garages.",
+        "options": [{"picture": "buses-2"}, {"picture": "buses-6"}],
         "answer": 1
       },
       {

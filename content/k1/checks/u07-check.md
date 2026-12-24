@@ -14,16 +14,16 @@ The cards named like `this` are on the unit page, under the cards to print.
 
 - **Skill:** Hears which of 2 pictures rhymes with a third word (odd one out of 3 is a stretch).
 - **Builds toward:** RF.K.2.a · **Skill ids:** pa-rhyme-recognize
-- **Materials:** `rhyme-cards`: cat with hat or dog; bee with tree or sock; frog with log or sun; goat with boat or egg; mouse with house or pig.
+- **Materials:** `rhyme-cards`: cat with hat or sun; bee with tree or fish; frog with log or cup; goat with boat or duck; mouse with house or ball.
 - **One try:** 4 sets, 2 pictures each time. Shuffle which side the rhyme is on.
 
 **Game: Rhyme twins.** Say both picture names before you ask, so your child hears them.
 
-1. **Say: "Hat, dog. Which one rhymes with cat?"** *Hat!*
+1. **Say: "Hat, sun. Which one rhymes with cat?"** *Hat!*
 2. **Say: "Cat, hat. They sound the same at the end!"**
 
-- **On their own:** 3 of 4 sets right. Picking the odd one out of 3 is Extend only, never part of the try (it is a K2 benchmark).
-- **A little help:** 3 of 4 after you say each picture with the target word ("cat, hat... cat, dog").
+- **On their own:** 3 of 4 sets right. Picking the odd one out of 3 is Extend only, never part of the try (it is a Pre-K 4 benchmark).
+- **A little help:** 3 of 4 after you say each picture with the target word ("cat, hat... cat, sun").
 - **Not yet:** picks at random or always the same side, even with the pairs said together.
 - **Formats:** App: tap the one that rhymes. Hands-on: Rhyme twins. Everyday: "Cat, hat, that rhymes!" on their own.
 - **What next:** Secure: play it in the car. Not yet twice: go back to thumbs up or down with one pair at a time (Rhyme or Not?).
@@ -60,7 +60,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 2. **Say: "Can you find an M?"**
 3. **Say: "You found M on the cereal box. M, /mmm/, moon!"**
 
-- **On their own:** finds and names 2 letters they know, and find the one you ask for.
+- **On their own:** finds and names 2 letters they know, and finds the one you ask for.
 - **A little help:** all three after you point to the line of print to look in.
 - **Not yet:** no letters found or named, even with a hint.
 - **Formats:** App: tap the letter you hear. Hands-on: Letter detectives. Everyday: names a letter on a shop sign on their own.
@@ -97,10 +97,10 @@ The cards named like `this` are on the unit page, under the cards to print.
 2. If your child stops: **"What did Goldilocks do?"** Your child can tell, show with props, or both.
 3. **Say: "You told Teddy that Goldilocks ate the porridge. That's what happened!"**
 
-- **On their own:** tells or acts out 1 or 2 things that happened in the story, with only an open prompt like "What happened?" Order doesn't matter: retelling 3 events in order is a K2 skill (Scope and sequence in the level guide, "Not in K1").
+- **On their own:** tells or acts out 1 or 2 things that happened in the story, with only an open prompt like "What happened?" Order doesn't matter: retelling 3 events in order is a Pre-K 4 skill (Scope and sequence in the level guide, "Not in Pre-K 3").
 - **A little help:** tells one thing after you show a picture or a prop from that part.
 - **Not yet:** names characters only, or tells a new story. Their own story is still great talk: note it.
-- **Formats:** App: tap a picture and tell what happened. Hands-on: Tell it to Teddy. Everyday: tells someone else about a story your child heard.
+- **Formats:** App: tap a picture and tell what happened. Hands-on: Tell it to Teddy. Everyday: tells someone else about a story they heard.
 - **What next:** Secure: ask "What happened?" after every story. Not yet twice: act the story out together, then ask about one picture.
 
 ## 6. Sort and Count (`k1-u07-m3`, week 27)
@@ -120,7 +120,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 - **On their own:** sorts right, counts both groups right and picks the one with more.
 - **A little help:** all three after you help line each group up to count.
 - **Not yet:** the sort or the counts fall apart, even with lining up.
-- **Formats:** App: sort, then tap which has more. Hands-on: Garden sort. Everyday: sorts and counts your child's cars or blocks and tells you which has more.
+- **Formats:** App: sort, then tap which has more. Hands-on: Garden sort. Everyday: sorts and counts their cars or blocks and tells you which has more.
 - **What next:** Secure: sort and count laundry or toys. Not yet twice: sort first, count on another day.
 
 ## 7. Fair Share Snack (`k1-u07-m5`, week 27)
@@ -156,10 +156,10 @@ The cards named like `this` are on the unit page, under the cards to print.
 2. **Say: "What should I write?"** Write your child's exact words, saying each word as you write it.
 3. Read it back with your finger under the words. **Say: "You drew it and told me the words. You made a story!"**
 
-- **On their own:** draws (any marks or picture they can tell about) and tell you at least a few words to write.
+- **On their own:** draws (any marks or picture they can tell about) and tells you at least a few words to write.
 - **A little help:** tells you words after a choice question ("Is it a flower or a tree?").
 - **Not yet:** no telling, even with a choice. Some days your child just wants to draw: that's fine.
-- **Formats:** App: draw, then tell. Hands-on: I draw, you write. Everyday: asks you to write something on your child's drawing.
+- **Formats:** App: draw, then tell. Hands-on: I draw, you write. Everyday: asks you to write something on their drawing.
 - **What next:** Secure: make it a weekly habit. Not yet twice: you draw and tell first, then take turns.
 
 ## 9. Count to 10, Touch to 5 (`k1-u07-m4`, week 28)
@@ -167,7 +167,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 - **Skill:** Says 1 to 10 in order and touch-counts up to 5 or 6 objects; 7 to 10 objects with you.
 - **Builds toward:** K.CC.A.1, K.CC.B.5 · **Skill ids:** cc-rote-count, cc-one-to-one
 - **Materials:** `counting-mats` (10-circle mat); 10 `counters`.
-- **One try:** 1 count aloud to 10, then 1 touch-count of 5 or 6. Counting 7 to 10 objects is done together with you (exposure: tick it, never score it). Never more than 10 objects in K1.
+- **One try:** 1 count aloud to 10, then 1 touch-count of 5 or 6. Counting 7 to 10 objects is done together with you (exposure: tick it, never score it). Never more than 10 objects in Pre-K 3.
 
 **Game: Seeds in a row.** Each counter is a seed in a garden row.
 
@@ -180,7 +180,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 - **A little help:** both after you start the count with your child, or slow their hand once.
 - **Not yet:** skips numbers before 10, or touches some seeds twice, even with help.
 - **Formats:** App: count-along and touch-count screens. Hands-on: Seeds in a row. Everyday: counts stairs to 10, touching or stepping on each.
-- **What next:** Secure: count to 10 every day and touch-count small sets. Not yet twice: one seed in each circle, and push each one as your child counts it.
+- **What next:** Secure: count to 10 every day and touch-count small sets. Not yet twice: one seed in each circle of the mat, and push each one as your child counts it.
 
 ## 10. Teach the Robot to Sort (`k1-u07-c1`, week 28)
 
@@ -256,14 +256,14 @@ These two games put two of this unit's skills together in one task. Play each on
 Once a week, tick **often**, **sometimes** or **not yet**. Every feelings answer is accepted. Use `feelings-faces` for the check-in and the book pause, `calm-cards` for the calm practice and `pose-cards` for the game.
 
 - **Feelings (all four):** in the check-in or the book's "How does she feel?" pause, does your child point to or name happy, sad, mad and scared?
-- **Calm practice:** does your child do the turtle with you while calm? do they go to a grown-up for help when stuck?
+- **Calm practice:** does your child do the turtle with you while calm? Do they go to a grown-up for help when stuck?
 - **Movement game (freeze dance with a pose card):** when the music stops, does your child freeze in the pose on the card? When they do it about 4 times in 5, make it a little harder: show the card only before the music starts, so they have to remember it.
 
 ## Ask the family
 
-- "Has she pointed to letters she knows on a sign, a box or a book?"
-- "Has she told you about a story or acted one out with toys?"
-- "Have you seen her share something fairly, one for you and one for her?"
+- "Have they pointed to letters they know on a sign, a box or a book?"
+- "Have they told you about a story or acted one out with toys?"
+- "Have you seen them share something fairly, one for you and one for them?"
 
 ## Record
 

@@ -48,7 +48,7 @@
             "pictures": ["flower", "sun", "sprout"],
             "task": "draw anything from the garden in the big box"
           },
-          {"pictures": [], "task": "grown-up writes your child's words", "caption_lines": 2}
+          {"pictures": [], "caption_lines": 2, "prompt": "My words"}
         ]
       }
     ]
@@ -59,10 +59,14 @@
     "screens": [
       {
         "type": "show",
-        "say": "Watch. She draws, then tells. Her grown-up writes.",
-        "hints": ["Let's watch again.", "First the picture.", "Then the grown-up writes her words."],
-        "praise": "You watched a girl tell about her picture.",
-        "parentCard": "Say: The words say what your child told.",
+        "say": "First you draw. Then you tell. Your grown-up writes your words.",
+        "hints": [
+          "Let's listen again.",
+          "First the picture.",
+          "Then the grown-up writes your words."
+        ],
+        "praise": "You listened. Draw, tell, write.",
+        "parentCard": "Say: The words say what you told me.",
         "show": [{"picture": "crayon"}, {"picture": "words"}]
       },
       {
@@ -83,24 +87,24 @@
         "say": "Tap the picture.",
         "hints": [
           "Hmm, let's look again.",
-          "Which part did she draw?",
-          "This is her picture. Tap the picture."
+          "Which part did someone draw?",
+          "The sunflower is the picture. Tap the picture."
         ],
-        "praise": "You found the picture. She drew a sunflower.",
+        "praise": "You found the picture. It is a sunflower.",
         "parentCard": "Ask: What would you draw?",
         "options": [{"picture": "sunflower"}, {"picture": "words"}],
         "answer": 0
       },
       {
         "type": "say-aloud",
-        "say": "Tell your grown-up about the sunflower.",
+        "say": "What would you draw? Tell your grown-up.",
         "hints": [
-          "Look at the picture.",
-          "What color is it? Is it big?",
-          "It's a big yellow flower. You tell it too."
+          "Think of a garden.",
+          "A flower, or a bug? What color is it?",
+          "I would draw a big yellow flower. Now you tell."
         ],
-        "praise": "You told about the picture!",
-        "parentCard": "Tap thumbs-up when your child tells one idea."
+        "praise": "You told your idea!",
+        "parentCard": "Tap Got it when your child tells one idea."
       },
       {
         "type": "choose",

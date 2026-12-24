@@ -2,13 +2,13 @@
 
 ## What this is for
 
-At the end of Grade 4, this check answers one question: is your child ready for 5th grade, and if a few things are still wobbly, what should you go back to? It looks at all 109 Common Core Grade 4 standards (34 math and 75 English language arts) in 135 short items, played one-on-one over 7 days. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal. Science and history aren't in it: each of those units ends with its own check.
+At the end of Grade 4, this check answers one question: is your child ready for 5th grade, and if a few things are still wobbly, what should you go back to? It looks at all 109 Common Core Grade 4 standards (34 math and 75 English language arts) in 135 short items, and at the big ideas of the year's science and history in 21 more. That makes 156 items, played one-on-one over 9 days. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal. The two science and history days don't decide whether your child moves on. They show what stuck and what's worth another look.
 
-**When:** after the last units, or whenever your child has finished Grade 4. Spread the 7 days over two weeks or so, one day of the check at a time.
+**When:** after the last units, or whenever your child has finished Grade 4. Spread the 9 days over two or three weeks, one day of the check at a time.
 
 ## How to split it
 
-Today gives this check 7 days: 3 for the math, after the last math unit, and 4 for the English, after the last English unit. Each day below takes about 40 minutes or less.
+Today gives this check 9 days: 3 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Each day below takes about 40 minutes or less.
 
 - **Math day 1:** items 1 to 18 (comparing, factors, patterns, place value and the four operations).
 - **Math day 2:** items 19 to 30 (fractions and decimals).
@@ -17,18 +17,21 @@ Today gives this check 7 days: 3 for the math, after the last math unit, and 4 f
 - **English day 2:** items 64 to 81 (four fact texts and mixed items).
 - **English day 3:** items 82 to 99 (writing and research).
 - **English day 4:** items 100 to 135 (speaking, listening, language and mixed items).
+- **Science day 1:** items 136 to 146 (energy, waves and light, plants and animals, the changing Earth and mixed items).
+- **History day 1:** items 147 to 156 (regions, the colonies, the Revolution, the Constitution and mixed items).
 
 Do the English days in order, because later days use texts and writing from earlier ones.
 
 The writing for English day 3 (items 82, 85, 88, 93, 95 and 96: an opinion piece, a piece that teaches about how water shapes the land, a story, a thank-you note and a notice, and a short research project) can be written ahead of time, during your usual writing time, and scored afterward. The piece about water is meant to take two days, and your child types it in item 94.
 
-Some items are mixed (42 to 49, 74 to 81 and 128 to 135). They put skills from different lessons together, such as reading a rain graph with decimals or listening to a story problem and then solving it, the way 5th grade will ask your child to.
+Some items are mixed (42 to 49, 74 to 81, 128 to 135, 145, 146, 155 and 156). They put skills from different lessons together, such as reading a rain graph with decimals or listening to a story problem and then solving it, the way 5th grade will ask your child to.
 
 ## What you need
 
 - **Math days:** paper and a pencil, grid paper, a paper rectangle and a square sheet of paper, about 20 toothpicks (or straws), a protractor, a ruler, a clock with hands, a few dimes and pennies, crayons and scissors.
 - **English, reading:** the texts at the end of this page, copied out or printed (with the diagram, the bar graph and the timeline drawn as described); sticky notes; paper and a pencil.
 - **English, writing, speaking and language:** paper, a pencil and crayons; poster paper; a computer or tablet with a keyboard and a simple writing program; a voice recorder on a phone or tablet that works without the internet; a children's dictionary and thesaurus, in print or as an app; the texts from English days 1 and 2.
+- **Science and history days:** paper and a pencil. Copy out the small tables in items 136, 138, 144 and 147, and draw the layers in item 143, before you start.
 
 ## How to run it
 
@@ -47,7 +50,7 @@ Some items are mixed (42 to 49, 74 to 81 and 128 to 135). They put skills from d
 - **Getting there:** some items marked Got it or Getting there, or Got it only today. Keep it in the summer plan and look again in 2 to 3 weeks.
 - **Not yet:** most of its items marked Not yet. This is information, not a verdict. Each item's "If not yet" names the Grade 4 unit and lesson to go back to and a short game to play. Use it for 10 to 15 minutes, 3 or 4 days a week, for 2 or 3 weeks, then try just those items again on a new day.
 
-Your child is ready for 5th grade when most standards are ready and the rest are getting there. A few Not yet marks don't mean waiting: start 5th grade and keep a short daily game for those skills beside it. Multiplying and dividing big numbers (items 16 to 18) and equal and comparing fractions (items 19 and 20) are worth a few minutes every day until they are smooth, because 5th grade builds on them all year.
+Your child is ready for 5th grade when most math and English standards are ready and the rest are getting there. For science and history, go back to any idea that's marked Not yet, but don't hold your child back for it. A few Not yet marks don't mean waiting: start 5th grade and keep a short daily game for those skills beside it. Multiplying and dividing big numbers (items 16 to 18) and equal and comparing fractions (items 19 and 20) are worth a few minutes every day until they are smooth, because 5th grade builds on them all year.
 
 ## The texts
 

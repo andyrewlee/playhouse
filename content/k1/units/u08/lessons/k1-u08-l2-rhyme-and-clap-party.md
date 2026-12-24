@@ -4,25 +4,25 @@
 
 - Today is a word party: "Do they rhyme? Clap it out!"
 - Your child pulls cards from a party bag for two games they know: rhyme or not, and clap the beats.
-- Session A (day 1): 4 short screens. Session B (day 2): the party bag game. Friday is for review.
+- Session A (day 1): a few short screens. Session B (day 2): the party bag game. Friday is for review.
 
 ## Why this matters
 
-Hearing sounds inside words is one of two early skills that best predict reading. This year your child climbed the first rungs of that ladder: listening, words, syllables (the beats in "mon-key") and rhyme. Today they use rhyme and beats in one game. In K2 they make their own rhymes and hear first sounds, and in K3 they blend and split sounds, the Common Core Kindergarten standards on rhymes and syllables (RF.K.2.a, RF.K.2.b).
+Hearing sounds inside words is one of two early skills that best predict reading. This year your child climbed the first rungs of that ladder: listening, words, syllables (the beats in "mon-key") and rhyme. Today they use rhyme and beats in one game. In Pre-K 4 they make their own rhymes and hear first sounds, and in Kindergarten they blend and split sounds, the Common Core Kindergarten standards on rhymes and syllables (RF.K.2.a, RF.K.2.b).
 
 Sound games work best with one or two skills at a time, so we use just these two, both played many times before. Your child judges rhymes and claps beats. They never have to make up a rhyme, and 3-beat words are just for fun with you. Remembering helps when they mostly succeed, so model freely.
 
 ## Materials
 
-- Rhyme cards (to print): cat/hat, bee/tree, goat/boat, cake/snake, plus dog, sun and cup as "no" cards.
-- Syllable cards (to print): dog, sun, monkey, apple, tiger. Set the 3-beat cards aside.
+- Rhyme cards (to print): cat/hat, bee/tree, goat/boat, cake/snake, plus sun and cup as "no" cards.
+- Syllable cards (to print): dog, sun, monkey, rabbit, turtle. Dog is a "no" card for rhymes too. Set the 3-beat cards aside.
 - For the dance warm-up: your child's red and green cards and the 4 feeling faces (happy, sad, mad, scared).
 - A gift bag or pillowcase for the party bag, a party hat or paper cup, a toy drum or a pot.
 - Printable (to print) and a crayon.
 
 ## Before you start
 
-- Put one card from each rhyme pair in the bag with the syllable cards. Keep the partners and "no" cards in your lap.
+- Put one card from each rhyme pair in the bag with the syllable cards (all but dog). Keep the partners and "no" cards in your lap.
 - Say each word as you show it, so your child uses your word ("cat," not "kitty").
 
 ## Teach it
@@ -43,7 +43,7 @@ Now pull out dog and hold it by cat. **Say: "Cat and dog. Do they rhyme?"** *Man
 
 ### 3. Screen time (3-5 min, never over 7)
 
-**Session A.** Sit beside your child for 4 short screens: two rhyme choices and two clapping screens. Clap with them. If they pause, the hint ladder says the words again, stretch the ends ("caaat, haaat"), then shows the answer and lets them tap it.
+**Session A.** Sit beside your child for 5 short screens: two rhyme choices and three clapping screens. Clap with them. If they pause, the hint ladder says the words again, stretches the ends ("caaat, haaat"), then shows the answer and lets them tap it.
 
 No screen? Use cards: **Say: "Which one rhymes with cat: hat or dog?"**
 
@@ -54,15 +54,15 @@ No screen? Use cards: **Say: "Which one rhymes with cat: hat or dog?"**
 **Session B. Party bag.** Take turns pulling a card. Whoever pulls the very last card leads the party parade.
 
 1. **Rhyme card:** the puller wears the hat. The other player holds up its partner or a "no" card and says both words. **Say: "Goat, boat. Thumbs up or down?"** *Thumbs up.* **Say: "Cake, cup?"** *Thumbs down.* On your child's turns as the tester, let them choose which of your two lap cards to hold up for you: they are deciding what to test.
-2. **Syllable card:** tap the drum. The puller says the word and stomps each beat. **Say: "Ti-ger. Two stomps!"** On your turns, stomp three for "tiger" now and then so your child can catch it.
+2. **Syllable card:** tap the drum. The puller says the word and stomps each beat. **Say: "Tur-tle. Two stomps!"** On your turns, stomp three for "turtle" now and then so your child can catch it.
 3. Every few cards, clap your child's name together, then finish a nursery rhyme: **Say: "Twinkle, twinkle, little star, how I wonder what you..."** *"Are!"*
 4. When the bag is empty, the last puller leads a lap around the room, clapping your child's name.
-5. Printable: your child claps each picture and colors one balloon per clap. On the rhyme page they color the hat when two pictures rhyme.
+5. Printable: your child claps each picture and colors one balloon per clap. On the rhyme page, say both words; they circle the thumb up if the words rhyme and the thumb down if not.
 6. End with real things: clap the names of two toys in the room, like "blocks" (one) and "teddy" (two).
 
 ### 5. Talk about it (1-2 min)
 
-**Session A and session B.** **Say: "Which was more fun, the hat cards or the drum cards? Why?"** *"The drum!"* **Say: "You stomped ti-ger with two beats, and you heard that goat and boat rhyme. Party's over. Bye, words!"**
+**Session A and session B.** **Say: "Which was more fun, the hat cards or the drum cards? Why?"** *"The drum!"* **Say: "You stomped tur-tle with two beats, and you heard that goat and boat rhyme. Party's over. Bye, words!"**
 
 ## Guided play
 
@@ -72,10 +72,10 @@ No screen? Use cards: **Say: "Which one rhymes with cat: hat or dog?"**
 
 ## Questions to ask
 
-- **Warm-up:** Before the bag comes out, say "bee, tree" and ask for a thumb, then stomp "apple" together. Whichever one wobbles gets more turns today.
+- **Warm-up:** Before the bag comes out, say "bee, tree" and ask for a thumb, then stomp "turtle" together. Whichever one wobbles gets more turns today.
 - **Ask, don't tell:** "Do you think snake and cake rhyme? How do you know?" "How many stomps do you think monkey gets?" "Why don't sun and goat rhyme?" Spot the mistake: Teddy says "goat and sun rhyme" and stomps monkey three times. "Is Teddy right?"
 - **If your child is stuck:** For a rhyme, cover the start with your hand as you say it: "...at, ...at." For a clap, say it in a slow robot voice: "mon... key." Show them, then let them do the next one themselves.
-- **When they get it right:** "How do you know tiger has two beats? Show me with your chin." Then try it at bedtime: "Bed, red. Thumbs up or down?"
+- **When they get it right:** "How do you know turtle has two beats? Show me with your chin." Then try it at bedtime: "Bed, red. Thumbs up or down?"
 - **Come back to it:** Two days later in the car, play one rhyme turn and one clap turn with no warning. A week later, clap the names of everyone at dinner.
 
 ## Scaffold
@@ -95,7 +95,7 @@ No screen? Use cards: **Say: "Which one rhymes with cat: hat or dog?"**
 
 ### Teach the rhyme robot (4 min)
 
-**You need:** the rhyme cards (cat, hat, bee, tree, goat, boat, cake, snake, dog, sun, cup), the party hat
+**You need:** the rhyme cards (cat, hat, bee, tree, goat, boat, cake, snake, sun, cup), the dog syllable card, the party hat
 
 Be a learning robot that doesn't know what a rhyme is. Your child holds up two cards, says both words and gives a thumbs up or down: "Cat, hat: yes. Cat, dog: no." After each one the robot says, "Beep. Learning." After four examples, they test the robot with a new pair, like goat and boat. Let the robot guess right once and wrong once ("Cake, cup: yes!"), so they check it and give it one more example.
 
@@ -108,7 +108,7 @@ Be a learning robot that doesn't know what a rhyme is. Your child holds up two c
 - **Your child says two words rhyme because they go together** (cat and dog, cake and cup). They are listening to meaning, not sound. Cover the first sound with a whisper and say only the ends: "...at, ...og. Same?"
 - **Your child says yes to every pair.** Put a "no" pair right after a rhyme so the difference is loud: "Bee, tree. Bee, cup."
 - **Your child claps once per word, or a clap for every sound ("t-i-g-er").** Put their hand under their chin: each chin drop is one beat.
-- **You score 3-beat words, ask for the odd one out of 3, or ask your child to make a rhyme.** Those wait for K2.
+- **You score 3-beat words, ask for the odd one out of 3, or ask your child to make a rhyme.** Those wait for Pre-K 4.
 
 ## Check for understanding
 

@@ -1,12 +1,12 @@
-# K1 checks for understanding: how they work
+# Pre-K 3 checks for understanding: how they work
 
-This folder holds the K1 checks: one log per unit (the unit check to the unit check), the end-of-level review (the end-of-level check) and a printable record sheet (`k1-record-sheets.pdf`, made by `../printables/src/checks_sheets.py`).
+This folder holds the Pre-K 3 checks: one log per unit, the end-of-level review and a printable record sheet (`k1-record-sheets.pdf`, made by `../printables/src/checks_sheets.py`).
 
 The app shows a short version of each numbered check item, kept in the unit's `units/uNN/unit.json` (`checks`) and, for the end-of-level review, in `level.json` (`readiness`). When you change a check item here, change it there too; `packages/content/tests/k1.test.ts` checks that the two list the same items.
 
 A check answers one question for you: **is this skill your child's yet, or do they need more play with it?** It is never a test, never a grade and never a reason to worry about a 3-year-old.
 
-## What a K1 check is (and is not)
+## What a Pre-K 3 check is (and is not)
 
 - **It is watching your child during normal play.** There is no separate check session. Every lesson, review session and everyday moment is a chance to notice what they do. When a skill comes up, you note one quick result. Experts advise watching everyday play, keeping work samples and asking the family, rather than testing preschoolers formally.
 - **It is one try, then on with the game.** A try is one short round of a game your child knows (about a minute). You note the result and keep playing. Never run a skill twice in a row just to score it.
@@ -38,13 +38,13 @@ Write down how the try happened. A skill is only secure when your child shows it
 | **Hands-on** | H | A printable, cards, counters, a game at the table or on the floor. |
 | **Everyday** | E | Something your child did in daily life without a game: spotting a circle on a road sign, counting stairs, a thumbs-up to a rhyme in the car, or something a grandparent saw. |
 
-At K1, two recognition formats are enough (for example the app and pointing in a book). Children understand before they can say.
+At Pre-K 3, two recognition formats are enough (for example the app and pointing in a book). Children understand before they can say.
 
 ## When skills come back: the review schedule
 
 About three-quarters of every session is review. Each skill comes back on an expanding schedule:
 
-**same day, then 1 day later, then 3 days, then 7 days, then 14 days.** At K1 the gap never grows past 14 days until the skill is secure, because young children forget fast.
+**same day, then 1 day later, then 3 days, then 7 days, then 14 days.** At Pre-K 3 the gap never grows past 14 days until the skill is secure, because young children forget fast.
 
 - **On their own:** the next try moves one step further out (for example from 3 days to 7 days).
 - **A little help:** stay on the same step and try again after the same gap.
@@ -77,7 +77,7 @@ The app keeps this list for you. On paper, the try boxes in each unit's record t
 
 **A secure skill that your child misses on 2 separate days goes back to developing.** That is normal: it rejoins review at the 3-day step.
 
-Why so careful? Young children's behaviour swings a lot from one day to the next, and one good afternoon or one format can make a skill look learned when it isn't. Calling a skill secure too early means K2 builds on sand.
+Why so careful? Young children's behaviour swings a lot from one day to the next, and one good afternoon or one format can make a skill look learned when it isn't. Calling a skill secure too early means Pre-K 4 builds on sand.
 
 **An example.** Counting Songs is taught in week 4 (not scored in unit 1). It comes back in review:
 
@@ -103,31 +103,31 @@ At 3 and 4, children learn from remembering only when they mostly get it right. 
 - **Shapes:** show turned shapes and non-examples in play, but note the try on shapes in their usual position (Scope and sequence in the level guide, "Shape and space").
 - **Letter sounds are never scored.** Say every letter as name, sound and keyword ("M, /mmm/, moon"). Only the letter name is noted.
 
-## On-your child-own lines
+## On-their-own lines
 
-Each skill in each unit check gives its **on-your child-own line** for one try. Where the research notes give a pass mark, the line uses it. Everything else is a program choice set so that a skill they have truly learned passes easily.
+Each skill in each unit check gives its **on-their-own line** for one try. Where the research notes give a pass mark, the line uses it. Everything else is a program choice set so that a skill they have truly learned passes easily.
 
 | Skill | On their own (one try) | Where it comes from |
 |---|---|---|
 | Rhyme or not | 4 of 5 word pairs in a unit try; 8 of 10 in the end-of-level game (about 7 of 10 is close) | research/early-reading.md, mastery checks |
-| Clap it (syllables) | 4 of 5 words: your child's name and 1- and 2-syllable words | research/early-reading.md, mastery checks; K1 benchmark in Scope and sequence in the level guide |
+| Clap it (syllables) | 4 of 5 words: your child's name and 1- and 2-syllable words | research/early-reading.md, mastery checks; Pre-K 3 benchmark in Scope and sequence in the level guide |
 | Rote counting | Reaches 10 with at most one slip your child fixes themselves | research/early-math.md, mastery checks |
 | Cardinality | Counts 5 toys, then answers "How many?" with the last number, without recounting | research/early-math.md, mastery checks |
-| Give-N | Gives exactly 3 and stops. 4 is noted as emerging | research/early-math.md, mastery checks; the K1 scope sets 3 with 4 emerging |
+| Give-N | Gives exactly 3 and stops. 4 is noted as emerging | research/early-math.md, mastery checks; the Pre-K 3 scope sets 3 with 4 emerging |
 | Subitizing (quick look) | Names 1 to 3 dots flashed for 1 to 2 seconds, without counting aloud | research/early-math.md, mastery checks |
 | Other math skills | Right on 2 of 2 items in the try | research/early-math.md, mastery checks (default) |
 | Everything else | Stated in each check, usually 3 of 4 | Program choice, aiming at "mostly succeeds" |
 
 ## Exposure items are logged, never scored
 
-Some K1 games are exposure on purpose: every unit 1 game, clapping along to words in a chant (`k1-u02-l3`), 3-syllable words (`k1-u06-l1`), the cross (`k1-u04-l4`), counting 7 to 10 objects with you (`k1-u07-m4`) and all letter sounds. For these, just tick that your child joined in. They never count toward secure, and a "no thanks" from them is fine.
+Some Pre-K 3 games are exposure on purpose: every unit 1 game, clapping along to words in a chant (`k1-u02-l3`), 3-syllable words (`k1-u06-l1`), the cross (`k1-u04-l4`), counting 7 to 10 objects with you (`k1-u07-m4`) and all letter sounds. For these, just tick that your child joined in. They never count toward secure, and a "no thanks" from them is fine.
 
 ## Feelings and the movement game: observed, not scored
 
 Each unit check has a short **observed** table for the feelings strand and the unit's movement game (each `units/uNN/unit.json` keeps them under `extra`: `feelingFocus` and `movementGame`). Once a week, tick **often**, **sometimes** or **not yet** for each line. These never get a secure status and are never practiced as a test.
 
 - **Feelings:** does your child point to and name the unit's feeling word in the warm-up faces, in the book's "How does she feel?" pause, or about themselves? Every check-in answer is accepted. Knowing feelings at 3 and 4 is a base for getting along with others later.
-- **Calm-down practice:** does your child do the flower-and-candle breath (units 1 and 2) or the turtle (from unit 3) with you, while calm? Practice it once a day, under a minute, when they are calm, not in the middle of a meltdown. Calming down alone in a big upset is not a K1 skill.
+- **Calm-down practice:** does your child do the flower-and-candle breath (units 1 and 2) or the turtle (from unit 3) with you, while calm? Practice it once a day, under a minute, when they are calm, not in the middle of a meltdown. Calming down alone in a big upset is not a Pre-K 3 skill.
 - **Movement game:** does your child stop, start or follow the cue? When they succeed about 4 times in 5, make the game a little harder, as the unit check describes. Self-control grows from practice that keeps getting a bit harder inside games children enjoy.
 
 ## "Not yet" is normal
@@ -137,8 +137,8 @@ Expect "not yet" often. These skills have typical ages, not deadlines, and child
 "Not yet" leads to **more play, not drills**:
 
 1. **Two "not yet" results on separate days:** open the lesson file and replay its `## Scaffold` ideas, smallest step first, for a few short review sessions. This is the "teach, check, correct, recheck" cycle of mastery learning, done as play.
-2. **Still not yet after that:** note it and keep going. Move on to the next unit anyway. Many K1 skills come back later in the year. If a sound skill is still not yet, step back one rung on the sound ladder for a week (rhyme back to clapping syllables), then try again.
-3. **At the end of K1,** anything not yet secure goes on the K2 carry list in the end-of-level check. K2's first unit opens with review anyway (`../../k2/Scope and sequence in the level guide`).
+2. **Still not yet after that:** note it and keep going. Move on to the next unit anyway. Many Pre-K 3 skills come back later in the year. If a sound skill is still not yet, step back one rung on the sound ladder for a week (rhyme back to clapping syllables), then try again.
+3. **At the end of Pre-K 3,** anything not yet secure goes on the Pre-K 4 carry list in the end-of-level check. Pre-K 4's first unit opens with review anyway (see Scope and sequence in the Pre-K 4 level guide).
 
 ## Ask the family
 
@@ -146,27 +146,27 @@ Others see your child in the bath, the car and the playground. Ask anyone who sp
 
 ## How to record
 
-- **When:** during normal sessions. Friday's games carry most of the tries. There is no check window: a unit's log stays open until each skill is secure or K1 ends.
+- **When:** during normal sessions. Friday's games carry most of the tries. There is no check window: a unit's log stays open until each skill is secure or Pre-K 3 ends.
 - **Where:** the record table at the end of each unit check, or `k1-record-sheets.pdf` (one page per unit, two for unit 1, three for the end-of-level review). The app logs its own tries.
 - **In each try box** write the date, the format (A, H or E) and the result (✓, ~ or ○). For example "3/12 H ✓".
 - **More than 5 tries?** Keep going on the back of the sheet. Secure always looks at the last 5.
 - **Status:** write emerging, developing or secure, with the date it became secure.
-- **Notes** are for anything useful: "Said 'two' before I finished flashing", "Grandma saw her count the stairs to 10", "Tired today".
-- **Work samples:** keep a folder with a page of rain lines, a circle, your child's name marks, a photo of a pattern or a block tower. By the end of K1 they show their growth better than any mark.
+- **Notes** are for anything useful: "Said 'two' before I finished flashing", "Grandma saw them count the stairs to 10", "Tired today".
+- **Work samples:** keep a folder with a page of rain lines, a circle, your child's name marks, a photo of a pattern or a block tower. By the end of Pre-K 3 they show their growth better than any mark.
 
 ## Files
 
 | File | What it covers | Weeks |
 |---|---|---|
-| the unit check | All About Me: exposure log, then tries from week 5 | 1 to 4 |
-| the unit check | Home and Family | 5 to 8 |
-| the unit check | Animal Friends | 9 to 12 |
-| the unit check | Yummy Food | 13 to 16 |
-| the unit check | Weather and Seasons | 17 to 20 |
-| the unit check | Things That Go | 21 to 24 |
-| the unit check | Garden and Growing | 25 to 28 |
-| the unit check | I Am Growing! | 29 to 32 |
-| the end-of-level check | Every K1 exit benchmark: read the logs, replay only what isn't secure, the ready-for-K2 guide | 33 to 35 |
+| [Unit 1 check](u01-check.md) | All About Me: exposure log, then tries from week 5 | 1 to 4 |
+| [Unit 2 check](u02-check.md) | Home and Family | 5 to 8 |
+| [Unit 3 check](u03-check.md) | Animal Friends | 9 to 12 |
+| [Unit 4 check](u04-check.md) | Yummy Food | 13 to 16 |
+| [Unit 5 check](u05-check.md) | Weather and Seasons | 17 to 20 |
+| [Unit 6 check](u06-check.md) | Things That Go | 21 to 24 |
+| [Unit 7 check](u07-check.md) | Garden and Growing | 25 to 28 |
+| [Unit 8 check](u08-check.md) | I Am Growing! | 29 to 32 |
+| [End-of-level check](k1-end-of-level.md) | Every Pre-K 3 exit benchmark: read the logs, replay only what isn't secure, the ready-for-Pre-K 4 guide | 33 to 35 |
 | `k1-record-sheets.pdf` | Printable record pages for all of the above | any |
 
 Manipulatives named in the checks use the fixed ids in the cards to print on the unit page. Each one is the file `manipulatives/<id>.pdf`.

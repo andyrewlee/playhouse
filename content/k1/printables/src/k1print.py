@@ -8,6 +8,7 @@ Usage:
     from k1print import *
     c = new_pdf("out.pdf", title="Big and Little")
     page_header(c, "Big and Little", "k1-u03-m2", parent_note="Point to each pair...")
+    footer(c, "k1-u03-m2")
     picture(c, "elephant", x, y, size)
     c.showPage(); c.save()
 """
@@ -89,12 +90,12 @@ def emoji_png(glyph):
     return path
 
 
-def new_pdf(path, title="K1", landscape_mode=False):
+def new_pdf(path, title="Pre-K 3", landscape_mode=False):
     os.makedirs(os.path.dirname(os.path.abspath(path)), exist_ok=True)
     size = landscape(letter) if landscape_mode else letter
     c = rl_canvas.Canvas(path, pagesize=size)
     c.setTitle(title)
-    c.setAuthor("Home learning program, K1")
+    c.setAuthor("Home learning program, Pre-K 3")
     return c
 
 
@@ -103,7 +104,7 @@ def page_size(c):
 
 
 def page_header(c, title, lesson_id, parent_note=None, child_line=None):
-    """Big friendly title, small parent note box, footer with id. Returns y below header."""
+    """Big friendly title, small parent note box. Returns y below header. Draw the footer with footer()."""
     w, h = page_size(c)
     c.setFillColor(INK)
     c.setFont("K1-Bold", 26)
@@ -114,7 +115,6 @@ def page_header(c, title, lesson_id, parent_note=None, child_line=None):
     y = h - MARGIN - (56 if child_line else 40)
     if parent_note:
         y = parent_box(c, parent_note, y)
-    footer(c, lesson_id)
     return y - 10
 
 
@@ -134,13 +134,22 @@ def parent_box(c, text, top_y):
     return top_y - bh - 6
 
 
+def foot_label(lesson_id):
+    return f"Pre-K 3 · {lesson_id}"
+
+
+def tally_x(lesson_id):
+    """Where the skill tally starts, clear of the lesson id."""
+    return MARGIN + max(90, pdfmetrics.stringWidth(foot_label(lesson_id), "K1", 8) + 12)
+
+
 def footer(c, lesson_id, text=None, skill_ids=None):
     """Footer with lesson id; with skill_ids, also a small 3-box tally per skill."""
     w, h = page_size(c)
     c.setFont("K1", 8); c.setFillColor(SOFT)
-    c.drawString(MARGIN, FOOT_Y, f"K1 · {lesson_id}")
+    c.drawString(MARGIN, FOOT_Y, foot_label(lesson_id))
     if skill_ids:
-        x = MARGIN + 90
+        x = tally_x(lesson_id)
         for sid in skill_ids[:2]:
             c.drawString(x, FOOT_Y, sid)
             x += pdfmetrics.stringWidth(sid, "K1", 8) + 6

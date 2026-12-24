@@ -4,13 +4,13 @@
 
 - Today your child is a Compare Detective: "Which one is bigger? Which group has more?"
 - Your child compares two things at a time: bigger, longer, heavier, and more or fewer when groups clearly differ.
-- Session A (day 1): 4 short screens. Session B (day 2): the detective basket. Friday is for review.
+- Session A (day 1): a few short screens. Session B (day 2): the detective basket. Friday is for review.
 
 ## Why this matters
 
-Comparing is how measuring and number sense begin. Your child looks at two things side by side and uses the right word, and spots which group has more when the difference is big. These build toward the Common Core Kindergarten standards for comparing two objects (K.MD.A.2) and for telling whether one group has more, fewer or the same (K.CC.C.6). In K2 they compare groups to 5 by matching, and in K3 groups to 10 by counting.
+Comparing is how measuring and number sense begin. Your child looks at two things side by side and uses the right word, and spots which group has more when the difference is big. These build toward the Common Core Kindergarten standards for comparing two objects (K.MD.A.2) and for telling whether one group has more, fewer or the same (K.CC.C.6). In Pre-K 4 they compare groups to 5 by matching, and in Kindergarten groups to 10 by counting.
 
-Children's math grows in a predictable order, and matching one to one to compare groups comes after K1. So your child picks "more" by looking, and matching is something you do together, with your help. Direct comparison comes before any measuring tool. Talking about amounts they can see is linked to knowing what number words mean.
+Children's math grows in a predictable order, and matching one to one to compare groups comes after Pre-K 3. So your child picks "more" by looking, and matching is something you do together, with your help. Direct comparison comes before any measuring tool. Talking about amounts they can see is linked to knowing what number words mean.
 
 ## Materials
 
@@ -43,7 +43,7 @@ Feelings check-in, 10 seconds. Lay out the 4 faces. **Say: "How do you feel righ
 
 ### 3. Screen time (3-5 min, never over 7)
 
-**Session A.** Sit beside your child for 4 short screens. If they pause, the hint ladder asks again, points out the difference ("look at the ends"), then shows them and lets them tap it.
+**Session A.** Sit beside your child for a few short screens. If they pause, the hint ladder asks again, points out the difference ("look at the ends"), then shows them and lets them tap it.
 
 No screen? Hold up your shoe and your child's. **Say: "Which one is longer?"**
 
@@ -62,7 +62,7 @@ No screen? Hold up your shoe and your child's. **Say: "Which one is longer?"**
 3. Say the full sentence back: **Say: "Yes, the snake is longer than the worm."**
 4. On your turns, answer one wrong with a straight face: **Say: "The sock is heavier!"** *Your child laughs: "No!"* **Say: "How can we check?"** They do the hand test.
 5. The case is closed when the basket is empty. The detective who solved the last pair stamps the table: "Case closed!"
-6. Printable: for each pair, your child colors the one that answers the question you read.
+6. Printable: for each pair, your child circles the one that answers the question you read.
 7. End with real things: compare two spoons, then two handfuls of blocks.
 
 ### 5. Talk about it (1-2 min)
@@ -115,7 +115,7 @@ Mix the pairs in the basket. This time you ask the question but don't say how to
 - **Your child thinks bigger always means heavier.** Hand them a big pillow and the small can of soup to hold. "Which hand goes down?"
 - **Your child compares length without a same start.** Line both ends against the wall or a book, then look only at the other end.
 - **Your child says "bigger" for everything.** Echo the right word: "Yes, it's longer. Long like a snake."
-- **You expect your child to match groups on their own.** At K1, matching is with your help. Only "more" for clearly different groups is checked.
+- **You expect your child to match groups on their own.** At Pre-K 3, matching is with your help. Only "more" for clearly different groups is checked.
 
 ## Check for understanding
 
@@ -131,5 +131,5 @@ Record each try as on their own, a little help or not yet. **Secure** means 4 of
 ## Everyday moments
 
 - **Laundry:** hold up your child's sock and yours. "Whose is bigger?"
-- **Snack:** "Which plate has more grapes?" Use 2 and 6, spread the 2 wide to see if your child is fooled.
+- **Snack:** "Which plate has more grapes?" (Cut each grape lengthwise into quarters.) Use 2 pieces and 6 pieces, spread the 2 wide to see if your child is fooled.
 - **Groceries:** your child holds the bread bag and the milk jug: "Which is heavier?"

@@ -4,11 +4,11 @@
 
 - Today your child leads a letter parade: "Here comes M!"
 - Your child names their name letters plus M, S, A, T, P and I when they march by mixed up.
-- Session A (day 1): 4 short screens. Session B (day 2): the floor parade. Friday is for review.
+- Session A (day 1): a few short screens. Session B (day 2): the floor parade. Friday is for review.
 
 ## Why this matters
 
-Knowing letter names and hearing sounds in words are the two early skills that best predict later reading. Today your child's letters come out mixed up, so they pull each name from memory. In K2 every letter gets its sound as a real skill, and by the end of K3 they name all 26 capital and small letters, the Common Core Kindergarten standard for naming letters (RF.K.1.d).
+Knowing letter names and hearing sounds in words are the two early skills that best predict later reading. Today your child's letters come out mixed up, so they pull each name from memory. In Pre-K 4 every letter gets its sound as a real skill, and by the end of Kindergarten they name all 26 capital and small letters, the Common Core Kindergarten standard for naming letters (RF.K.1.d).
 
 Children learn their own name letters earliest, so those lead and give easy wins. Saying a letter's name and sound together helps children learn both, so you say "M, /mmm/, moon," but only the name is checked. Remembering helps young children learn when they mostly succeed, so we mix only practiced letters and keep two-card choices ready.
 
@@ -45,7 +45,7 @@ Feelings check-in, 10 seconds. Lay out the 4 faces. **Say: "How do you feel righ
 
 ### 3. Screen time (3-5 min, never over 7)
 
-**Session A.** Sit beside your child for 4 short screens. You and the app say each letter three ways: **Say: "M, /mmm/, moon."** Never ask for the sound. If they pause, the hint ladder asks again, narrows the choice, then shows them and lets them tap it.
+**Session A.** Sit beside your child for a few short screens. You and the app say each letter three ways: **Say: "M, /mmm/, moon."** Never ask for the sound. If they pause, the hint ladder asks again, narrows the choice, then shows them and lets them tap it.
 
 No screen? Do the same with 2 cards on the table: **Say: "Which one is S?"**
 
@@ -56,11 +56,11 @@ No screen? Do the same with 2 cards on the table: **Say: "Which one is S?"**
 **Session B. Parade Stop.** Take turns: one drums, one marches.
 
 1. Lay 6 cards down the hall like a parade route (4 if your child is tired): 3 name letters and 3 of M, S, A, T, P, I. The float waits at the end.
-2. The drummer bangs the pot while the marcher marches. When the drum stops, the marcher names the card at your child's feet. **Say: "Stop! Who's at your feet?"** *"A!"* **Say: "A, /a/, apple. Climb on the float!"** On their turns they may step to any card they like; the ones they pick first are their sure letters.
+2. The drummer bangs the pot while the marcher marches. When the drum stops, the marcher names the card at the marcher's feet. **Say: "Stop! Who's at your feet?"** *"A!"* **Say: "A, /a/, apple. Climb on the float!"** On their turns they may step to any card they like; the ones they pick first are their sure letters.
 3. On your turns, name one wrong with full confidence: **Say: "This is... banana!"** *Your child giggles: "No, it's P!"* **Say: "You fixed me. P, /p/, pig."**
 4. Missed one? Name it, your child echoes it, and it rests in your pocket until the next round.
 5. The parade ends when the route is empty: the last marcher drives the float to the couch for a drum roll.
-6. Printable: call a letter; your child finds, names and colors its flag. On the name page they name each letter of their name and color its balloon.
+6. Printable: call a letter; your child finds its flag, names the letter and colors round it. On the name page, write their name in big, spread-out capitals in the box; they name each letter and put a crayon dot under it.
 7. End with real things: find one parade letter on a cereal box and name it together.
 
 ### 5. Talk about it (1-2 min)

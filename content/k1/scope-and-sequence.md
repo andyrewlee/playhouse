@@ -1,8 +1,8 @@
-# K1 scope and sequence (age 3 to 4)
+# Pre-K 3 scope and sequence (age 3 to 4)
 
-K1 is the first of three levels. It runs 36 weeks: 8 four-week units (weeks 1 to 32), then 4 flexible weeks (33 to 36) for review, the end-of-level checks and a celebration. Each week has **one new literacy target and one new math target** (three weeks add a second math target). They are taught in **one short sitting a day, 10 to 15 minutes, 4 or 5 days a week**, and much of every sitting is review. Every lesson builds toward a Common Core Kindergarten standard, listed by its official code; at K1 these are precursors, not the kindergarten skill itself. K2 picks up exactly where K1 ends (see "Where K1 ends" below).
+Pre-K 3 is the first of three levels. It runs 36 weeks: 8 four-week units (weeks 1 to 32), then 4 flexible weeks (33 to 36) for review, the end-of-level checks and a celebration. Each week has **one new literacy target and one new math target** (three weeks add a second math target). They are taught in **one short sitting a day, 10 to 15 minutes, 4 or 5 days a week**, and much of every sitting is review. Every lesson builds toward a Common Core Kindergarten standard, listed by its official code; at Pre-K 3 these are precursors, not the kindergarten skill itself. Pre-K 4 picks up exactly where Pre-K 3 ends (see "Where Pre-K 3 ends" below).
 
-## A K1 week
+## A Pre-K 3 week
 
 One short sitting a day, 10 to 15 minutes, Monday to Thursday, and a game on Friday. Each lesson takes two days, **session A** then **session B**.
 
@@ -14,7 +14,7 @@ One short sitting a day, 10 to 15 minutes, Monday to Thursday, and a game on Fri
 | A second sitting, only if your child wants more | Review games that are due. From week 6, the Number Road once or twice a week |
 | Every day | Read the book of the week together (same book at least 3 times a week), 2 to 5 minutes of drawing or scribbling in play, a song or rhyme, the unit's movement game, counting and shape talk in routines, about 3 hours of active play (1 hour of it energetic), a calm-down practice while calm |
 
-**Review is most of the work.** About three-quarters of each session is review. Items come back on an expanding schedule (same day, 1 day, 3 days, 7 days, then 14 days, never longer at K1 until secure), most overdue first, with at most one new item a session. The app keeps this list; on paper, use the review list in each unit guide and Review games in the level guide as the game pool.
+**Review is most of the work.** About three-quarters of each session is review. Items come back on an expanding schedule (same day, 1 day, 3 days, 7 days, then 14 days, never longer at Pre-K 3 until secure), most overdue first, with at most one new item a session. The app keeps this list; on paper, use the review list in each unit guide and Review games in the level guide as the game pool.
 
 **Secure means:** 4 of their last 5 tries on their own, across at least 3 days that span a week or more, in at least 2 formats (for example the app and pointing in a book), including one success a week or more after the try before. A secure skill they miss on 2 separate days goes back to "developing". Unit 1 is a settling-in month: exposure only, nothing scored.
 
@@ -28,7 +28,7 @@ Rules of thumb: stop at the first sign of frustration; your child should succeed
 
 - **Print and books:** book handling, print carries meaning, left to right.
 - **Sounds in words (phonological awareness), ladder steps 1 to 4:** listening, word awareness (exposure), syllables, rhyme recognition.
-- **Letters:** names are the K1 skill, uppercase emphasis: your child's name letters first, then M, S, A, T, P, I. Every letter is said as name, sound and keyword ("M, /mmm/, moon"); the sound is exposure and never scored.
+- **Letters:** names are the Pre-K 3 skill, uppercase emphasis: your child's name letters first, then M, S, A, T, P, I. Every letter is said as name, sound and keyword ("M, /mmm/, moon"); the sound is exposure and never scored.
 - **Stories and words:** a book of the week read 3 times with completion, open-ended and who/what/where prompts, 2 to 3 target words per book, telling or acting out what happened.
 - **Pre-writing and drawing:** big movement first, then finger, then crayon on big paper: vertical line, horizontal line, closed circle (the cross is exposure); daily mark-making; building your child's first letter with playdough and their body; their own marks for their name.
 - **Number:** rote counting to 10, one-to-one counting and cardinality to 5, give-N to 3 (4 emerging), subitizing 1 to 3 (4 emerging), numerals 1 to 5 by sight, more for clearly different groups, one more and one less with tiny sets, fair sharing, the linear Number Road game weekly.
@@ -53,7 +53,7 @@ Movement game: freeze dance: stop when the music stops. Feeling focus: happy. Bo
 | 4 | `k1-u01-l4` | Rain Lines | Makes top-to-bottom vertical lines with a crayon. | L.K.1.a |
 | 4 | `k1-u01-m4` | Counting Songs | Says the counting words 1 to 5 in order and touch-counts 3 objects. | K.CC.A.1, K.CC.B.4.a |
 
-Unit check: the unit check
+Unit check: the Unit 1 check, noted during normal play
 
 ## Unit 2: Home and Family (weeks 5 to 8)
 
@@ -70,7 +70,7 @@ Movement game: freeze dance in a named pose. Feeling focus: sad. Book of the wee
 | 8 | `k1-u02-l4` | Road Lines | Makes side-to-side horizontal lines with a crayon. | L.K.1.a |
 | 8 | `k1-u02-m4` | How Many? Up to 3 | Counts up to 3 objects and answers how many with the last number said. | K.CC.B.4.b, K.CC.B.5 |
 
-Unit check: the unit check
+Unit check: the Unit 2 check, noted during normal play
 
 ## Unit 3: Animal Friends (weeks 9 to 12)
 
@@ -88,7 +88,7 @@ Movement game: Red Light, Green Light with big red and green cards. Feeling focu
 | 12 | `k1-u03-l4` | Round and Round | Draws a closed circle after watching an adult draw one. | L.K.1.a |
 | 12 | `k1-u03-m4` | Count the Animals | Counts a line of up to 5 animals, touching each one once. | K.CC.B.4.a, K.CC.B.4.b |
 
-Unit check: the unit check
+Unit check: the Unit 3 check, noted during normal play
 
 ## Unit 4: Yummy Food (weeks 13 to 16)
 
@@ -104,8 +104,9 @@ Movement game: Red Light, Green Light plus slow and fast walking. Feeling focus:
 | 15 | `k1-u04-m3` | Snack Patterns | Copies an AB pattern with the model next to it. | MP7 |
 | 16 | `k1-u04-l4` | Plus Signs | Plays with crosses (exposure) while practicing lines and circles. | L.K.1.a |
 | 16 | `k1-u04-m4` | Give Me 3 | Counts out a set of 3, then 4, from a larger pile when asked. | K.CC.B.5 |
+| 16 | `k1-u04-c1` | Picture Recipe | Follows and puts in order a 3-step picture recipe, and spots a silly step. | PK.CS |
 
-Unit check: the unit check
+Unit check: the Unit 4 check, noted during normal play
 
 ## Unit 5: Weather and Seasons (weeks 17 to 20)
 
@@ -121,8 +122,9 @@ Movement game: counting-down song with motions (five little ducks or frogs). Fee
 | 19 | `k1-u05-m3` | What Comes Next? | Extends an AB pattern and fixes a missing piece. | MP7 |
 | 20 | `k1-u05-l4` | Build a Snowman | Combines circles and lines to draw a simple picture and tells about it. | W.K.2, SL.K.5 |
 | 20 | `k1-u05-m4` | Long and Short | Lines up two objects to tell which is longer and which is shorter. | K.MD.A.1, K.MD.A.2 |
+| 20 | `k1-u05-c1` | Guess the Next Word | Finishes a familiar rhyme by guessing the next word, and checks when a pretend talking robot guesses wrong. | PK.CS, RF.K.2.a |
 
-Unit check: the unit check
+Unit check: the Unit 5 check, noted during normal play
 
 ## Unit 6: Things That Go (weeks 21 to 24)
 
@@ -140,7 +142,7 @@ Movement game: 2-step directions (touch your nose, then jump). Feeling focus: al
 | 24 | `k1-u06-l4` | My First Letter | Builds the first letter of your child's name with playdough, sticks and their body, and finds it in print. | RF.K.1.d |
 | 24 | `k1-u06-m4` | Heavy and Light | Holds two objects to tell which is heavier and which is lighter. | K.MD.A.1, K.MD.A.2 |
 
-Unit check: the unit check
+Unit check: the Unit 6 check, noted during normal play
 
 ## Unit 7: Garden and Growing (weeks 25 to 28)
 
@@ -157,8 +159,9 @@ Movement game: freeze dance with a picture pose card. Feeling focus: all four fe
 | 27 | `k1-u07-m5` | Fair Share Snack | Shares 4 or 6 snacks between two plates one at a time and checks that both have the same. | K.CC.C.6 |
 | 28 | `k1-u07-l4` | Draw and Tell | Draws a picture and tells an adult what to write about it. | W.K.2, SL.K.5 |
 | 28 | `k1-u07-m4` | Count to 10, Touch to 5 | Says 1 to 10 in order and touch-counts up to 5 or 6 objects; 7 to 10 objects with you. | K.CC.A.1, K.CC.B.5 |
+| 28 | `k1-u07-c1` | Teach the Robot to Sort | Sorts things into two groups by one rule and shows a pretend robot more examples when it guesses wrong. | PK.CS, K.MD.B.3 |
 
-Unit check: the unit check
+Unit check: the Unit 7 check, noted during normal play
 
 ## Unit 8: I Am Growing! (weeks 29 to 32)
 
@@ -174,17 +177,18 @@ Movement game: Red Light, Green Light where your child holds the cards. Feeling 
 | 31 | `k1-u08-m3` | Pattern Maker | Makes up their own AB pattern with your help and chants it. | MP7 |
 | 32 | `k1-u08-l4` | My Name Marks | Makes their own marks to stand for their name, then names the letters on their name card. | RF.K.1.d, L.K.1.a |
 | 32 | `k1-u08-m4` | Compare It! | Compares groups and objects using more, fewer, bigger, longer and heavier. | K.CC.C.6, K.MD.A.2 |
+| 32 | `k1-u08-c1` | Find the Silly Step | Finds and fixes the silly step in a 3-step picture routine, like getting dressed or brushing teeth. | PK.CS |
 
-Unit check: the unit check
+Unit check: the Unit 8 check, noted during normal play
 
 ## Weeks 33 to 36: review, check and celebrate
 
 - Week 33: replay your child's favorite lessons and catch up review items.
-- Week 34: end-of-level check, literacy (the end-of-level check), as observation during play.
+- Week 34: end-of-level check, literacy, as observation during play.
 - Week 35: end-of-level check, math, the same way. Any "not yet" skill gets more play using the lesson's Scaffold ideas.
-- Week 36: finish "My Book About Me", show it to family, and celebrate. Your child moves to K2 when most K1 benchmarks are met; a few "not yet" items simply carry into K2's early review.
+- Week 36: finish "My Book About Me", show it to family, and celebrate. Your child moves to Pre-K 4 when most Pre-K 3 benchmarks are met; a few "not yet" items simply carry into Pre-K 4's early review.
 
-## Where K1 ends (K1 exit benchmarks, handed to K2)
+## Where Pre-K 3 ends (Pre-K 3 exit benchmarks, handed to Pre-K 4)
 
 Literacy
 - Stays engaged in a 5 to 10 minute shared book with talk; answers simple who, what and where questions about pictures.
@@ -214,4 +218,4 @@ Feelings and self-regulation (observed, not scored)
 - Takes a breath or does the turtle with a reminder; goes to a grown-up for help.
 - Follows a 2-step direction; stops when the music stops; waits a few seconds for a turn with a reminder.
 
-**Not in K1 (K2 owns these):** letter sounds as a scored skill, lowercase mastery, producing rhymes, odd one out of 3, counting words in a sentence, 3-syllable clapping as a benchmark, onset-rime, first-sound isolation, retelling 3 events in order, counting objects past 10, cardinality to 10, numerals 6 to 10, writing numerals, comparing by matching or counting on their own, naming the repeating unit, ABB and ABC patterns, writing letters or their whole name.
+**Not in Pre-K 3 (Pre-K 4 owns these):** letter sounds as a scored skill, lowercase mastery, producing rhymes, odd one out of 3, counting words in a sentence, 3-syllable clapping as a benchmark, onset-rime, first-sound isolation, retelling 3 events in order, counting objects past 10, cardinality to 10, numerals 6 to 10, writing numerals, comparing by matching or counting on their own, naming the repeating unit, ABB and ABC patterns, writing letters or their whole name.

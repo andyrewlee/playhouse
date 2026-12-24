@@ -18,9 +18,9 @@
     "dot cards (to print)",
     "a stuffed animal",
     "a red card and a green card",
-    "4 feeling faces"
+    "4 feelings faces (to print)"
   ],
-  "manipulatives": ["counters", "counting-mats", "numeral-cards", "dot-cards"],
+  "manipulatives": ["counters", "counting-mats", "numeral-cards", "dot-cards", "feelings-faces"],
   "vocabulary": ["how many", "give me", "count", "number"],
   "review": [
     "k1-u02-m4",
@@ -45,32 +45,47 @@
   "printableSpec": {
     "pages": [
       {
-        "title": "Count and Color",
+        "title": "Count and Circle",
         "skill_ids": ["cc-how-many", "cc-numeral-recognize"],
-        "instruction_for_parent": "Your child touch-counts each group, says how many, and colors the matching number of the two.",
+        "instruction_for_parent": "Your child touch-counts each group, says how many, and circles the matching number.",
         "layout": "grid",
         "items": [
-          {"picture": "apple", "count": 2, "numerals": [2, 5], "task": "count and color the number"},
-          {"picture": "star", "count": 4, "numerals": [1, 4], "task": "count and color the number"},
+          {
+            "picture": "apple",
+            "count": 2,
+            "numerals": [2, 5],
+            "task": "count and circle the number"
+          },
+          {
+            "picture": "star",
+            "count": 4,
+            "numerals": [1, 4],
+            "task": "count and circle the number"
+          },
           {
             "picture": "cupcake",
             "count": 3,
             "numerals": [3, 5],
-            "task": "count and color the number"
+            "task": "count and circle the number"
           },
-          {"picture": "duck", "count": 5, "numerals": [2, 5], "task": "count and color the number"}
+          {
+            "picture": "duck",
+            "count": 5,
+            "numerals": [2, 5],
+            "task": "count and circle the number"
+          }
         ]
       },
       {
         "title": "Teddy's Plates",
         "skill_ids": ["cc-count-out", "cc-numeral-recognize"],
-        "instruction_for_parent": "Read each plate's numeral together. Your child counts that many counters onto it.",
+        "instruction_for_parent": "Each box is one of Teddy's plates. Read its number together. Your child counts that many counters into the box.",
         "layout": "mat",
         "items": [
-          {"numeral": 2, "picture": "teddy", "task": "put 2 on the plate"},
-          {"numeral": 3, "picture": "teddy", "task": "put 3 on the plate"},
-          {"numeral": 1, "picture": "teddy", "task": "put 1 on the plate"},
-          {"numeral": 4, "picture": "teddy", "task": "put 4 on the plate"}
+          {"numeral": 2, "picture": "teddy", "task": "put 2 counters in this box"},
+          {"numeral": 3, "picture": "teddy", "task": "put 3 counters in this box"},
+          {"numeral": 1, "picture": "teddy", "task": "put 1 counter in this box"},
+          {"numeral": 4, "picture": "teddy", "task": "put 4 counters in this box"}
         ]
       }
     ]
@@ -79,56 +94,61 @@
     "screenMin": 4,
     "parentIntro": "Sit beside your child. They count, give Teddy cupcakes and match numbers. Touch-count with them.",
     "screens": [
-      {"type": "show", "say": "How many cupcakes?", "show": {"picture": "cupcakes-3"}},
       {
-        "type": "choose",
-        "say": "Tap the number.",
+        "type": "count",
+        "say": "How many cupcakes? Touch and count.",
         "hints": [
           "Hmm, let's look again.",
-          "Let's count them. Touch each one. What was the last number?",
-          "Three cupcakes. This is 3. Tap it."
+          "Touch each one. What was the last number?",
+          "One, two, three. Three cupcakes. Tap 3."
         ],
         "praise": "You counted 3 and found the 3.",
         "parentCard": "Ask: How did you know?",
-        "options": [{"numeral": 3}, {"numeral": 1}],
-        "answer": 0
+        "picture": "cupcake",
+        "count": 3,
+        "arrangement": "line",
+        "options": [3, 1],
+        "answer": 3
       },
       {
         "type": "build",
         "say": "Give Teddy 2 cupcakes. One at a time.",
         "hints": [
           "Let's listen again. Teddy wants 2.",
-          "Drag one. Count it. One!",
-          "Drag one more. Two! Stop. Two cupcakes."
+          "Slide one. Count it. One!",
+          "Slide one more. Two! Stop. Two cupcakes."
         ],
         "praise": "You counted 2 onto the plate and stopped.",
-        "parentCard": "Count each drag out loud.",
+        "parentCard": "Count each cupcake out loud together.",
         "target": 2,
         "container": "plate",
         "item": "cupcake"
       },
       {
-        "type": "show",
-        "say": "Count the apples. How many?",
+        "type": "count",
+        "say": "How many apples? Touch and count.",
         "hints": [
           "Let's touch each one.",
-          "One, two, three, four. So how many?",
-          "Four apples. You say four."
+          "One, two, three... what comes next?",
+          "One, two, three, four. Four apples. Tap 4."
         ],
-        "praise": "You counted and said four.",
-        "parentCard": "Thumbs-up when your child says the last number.",
-        "show": {"picture": "apples-4-line"}
+        "praise": "You counted 4 apples and found the 4.",
+        "parentCard": "Ask: What was the last number you said?",
+        "picture": "apple",
+        "count": 4,
+        "arrangement": "line",
+        "options": [2, 4],
+        "answer": 4
       },
-      {"type": "show", "say": "This is 4.", "show": {"numeral": 4}},
       {
         "type": "choose",
-        "say": "Tap the plate with 4.",
+        "say": "Teddy wants 4 apples. Tap the plate with 4.",
         "hints": [
           "Hmm, let's look again.",
           "Count each plate. Which has four?",
           "This plate has 1, 2, 3, 4. Tap it."
         ],
-        "praise": "You matched 4 apples to the 4.",
+        "praise": "You found the plate with 4 apples.",
         "parentCard": "Ask: How many on the other plate?",
         "options": [{"picture": "plate-4-apples"}, {"picture": "plate-1-apple"}],
         "answer": 0

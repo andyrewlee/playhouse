@@ -223,7 +223,7 @@ describe("a finished grade's readiness check", () => {
 		for (const g of COMPLETE_GRADES) expect(grades.map((l) => l.id as string)).toContain(`g${g}`)
 	})
 
-	test("covers every code of the grade, with only that grade's codes", () => {
+	test("covers every code of the grade, with only codes the grade teaches", () => {
 		for (const g of COMPLETE_GRADES) {
 			const level = grades.find((l) => l.id === `g${g}`)!
 			const have = new Set(level.readiness.flatMap((c) => c.standards))
@@ -231,8 +231,19 @@ describe("a finished grade's readiness check", () => {
 				.map((s) => s.code)
 				.filter((c) => !have.has(c as never))
 			expect(missing, `g${g}`).toEqual([])
-			const other = [...have].filter((c) => !/^MP[1-8]$/.test(c) && gradeOf(c) !== g)
+			const world = level.units.filter((u) => /-[sh]\d+$/.test(u.id))
+			const codesOf = (u: (typeof world)[number]) => [
+				...u.lessons.flatMap((l) => l.standards),
+				...u.checks.flatMap((c) => c.standards),
+			]
+			const taught = new Set<string>(world.flatMap(codesOf))
+			const other = [...have].filter(
+				(c) => !/^MP[1-8]$/.test(c) && gradeOf(c) !== g && !taught.has(c),
+			)
 			expect(other, `g${g}`).toEqual([])
+			// The look back at science and history leaves no unit out.
+			const back = world.filter((u) => !codesOf(u).some((c) => have.has(c))).map((u) => u.id)
+			expect(back, `g${g}`).toEqual([])
 		}
 	})
 

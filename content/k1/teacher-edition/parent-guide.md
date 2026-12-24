@@ -1,21 +1,21 @@
-# K1 Teacher's Edition: Start Here
+# Pre-K 3 Teacher's Edition: Start Here
 
-## About K1
+## About Pre-K 3
 
 _For the parent. Read this first._
 
-Welcome to K1, for ages 3 to 4. K1, K2 and K3 together end at Common Core Kindergarten reading and math, so {{child_name}} walks into 1st grade ready.
+Welcome to Pre-K 3, for ages 3 to 4. Pre-K 3, Pre-K 4 and Kindergarten together end at Common Core Kindergarten reading and math, so {{child_name}} walks into 1st grade ready.
 
 At 3, learning looks like play, and most of it happens with you. Every lesson file is a teacher's edition: what to do, what to say, why it matters, and what to do if it's too hard or too easy. This guide explains the ideas behind all of them.
 
 
 ---
 
-## How K1 works
+## How Pre-K 3 works
 
 ### Units
 
-K1 runs 36 weeks: 8 units of 4 weeks, then 4 flexible weeks. Each unit has a movement game and a feeling word.
+Pre-K 3 runs 36 weeks: 8 units of 4 weeks, then 4 flexible weeks. Each unit has a movement game and a feeling word.
 
 | Unit | Theme | Weeks | Movement game | Feeling focus |
 |---|---|---|---|---|
@@ -45,7 +45,7 @@ One short sitting a day, 10 to 15 minutes. The app's Today page gives you one pa
 
 Three weeks have a second math lesson, and each unit ends with a check, which is a few games. So the calendar runs a few days behind the week numbers by the end. That is what the flexible weeks are for.
 
-Short sessions on separate days beat one long one. In toddlers, the number of separate days of practice mattered more than the number of repetitions, so a little every day is the plan for K1.
+Short sessions on separate days beat one long one. In toddlers, the number of separate days of practice mattered more than the number of repetitions, so a little every day is the plan for Pre-K 3.
 
 ### The lesson shape
 
@@ -73,7 +73,7 @@ Each lesson file also has Why this matters, **Guided play** (your goal and quest
 
 ### Most of every session is review
 
-Young children forget fast, so about **three-quarters of each session is review** and only a little is new. Each skill comes back on a growing schedule: later the same day, then after 1 day, 3 days, 7 days and 14 days. At K1 the gap never goes past 14 days until a skill is secure. In 3-year-olds, gaps that started short and grew beat equal gaps, and the 14-day cap is there because young children forget quickly.
+Young children forget fast, so about **three-quarters of each session is review** and only a little is new. Each skill comes back on a growing schedule: later the same day, then after 1 day, 3 days, 7 days and 14 days. At Pre-K 3 the gap never goes past 14 days until a skill is secure. In 3-year-olds, gaps that started short and grew beat equal gaps, and the 14-day cap is there because young children forget quickly.
 
 The app keeps the review list for you and puts the most overdue items first. On paper, use the review list in each unit guide and the games in Review games in the level guide. At most one new item joins a session.
 
@@ -154,9 +154,9 @@ Use it on most pages once your child knows the book a little.
 > **You:** "Who is this?" **Your child:** *"Goat."*
 > **You:** "Yes, a goat! The littlest billy goat, going trip-trap over the bridge. Can you say 'the littlest billy goat'?"
 
-### The K1 prompt card
+### The Pre-K 3 prompt card
 
-Each book comes with a card of five prompts. K1 uses only the three easiest prompt types:
+Each book comes with a card of five prompts. Pre-K 3 uses only the three easiest prompt types:
 
 - **1 completion prompt.** Stop and let your child finish: "Who's that tripping over my ___?" *"Bridge!"*
 - **2 open-ended prompts.** "Tell me what's happening here." Any answer is a good answer.
@@ -185,14 +185,14 @@ Teaching words on purpose, plus meeting them in books and talk, works better tha
 
 ### Sounds in words
 
-K1 climbs the first four steps of the sound ladder, all by ear: listening for same and different sounds, clapping along to the words of a chant (just for fun), clapping syllables (your child's name and 2-syllable words, with 3-syllable words as a try), and hearing rhyme. Rhyme questions give 2 choices, and they are never asked to make up a rhyme.
+Pre-K 3 climbs the first four steps of the sound ladder, all by ear: listening for same and different sounds, clapping along to the words of a chant (just for fun), clapping syllables (your child's name and 2-syllable words, with 3-syllable words as a try), and hearing rhyme. Rhyme questions give 2 choices, and they are never asked to make up a rhyme.
 
 ### Letters: name, sound, keyword
 
 Every letter is said the same way, by you and by the app: **name, pure sound, keyword**. "M, /mmm/, moon." "S, /sss/, sun." Say the sound short and clean ("/mmm/", not "muh").
 
 - **The name is the skill.** The sound is exposure: your child hears it every time, and it is **never scored**.
-- **Uppercase first.** Lowercase waits for K2.
+- **Uppercase first.** Lowercase waits for Pre-K 4.
 - **The order:** the letters in your child's name first (first letter first), then **M, S, A, T, P, I**. O is taught only if it is in their name.
 
 Why this way: teaching letter names and sounds together helped preschoolers learn sounds more than sound-only teaching. Children learn their own name's letters first, and brief lessons with spread-out review help letters stick.
@@ -203,7 +203,7 @@ If your child asks about another letter's sound, answer happily. Just don't dril
 
 ## Math all day
 
-Early math skills at school entry were the strongest single predictor of later achievement in a large study. Most of K1 math is talk.
+Early math skills at school entry were the strongest single predictor of later achievement in a large study. Most of Pre-K 3 math is talk.
 
 - **Count real things your child can see, and say the total again.** "1, 2, 3. Three cars!" Parent counting of things the child can see is linked to understanding what number words mean.
 - **Use shape and position words.** Corner, side, round, on top, under, next to. Block-building at 3 already relates to math, and spatial skills can be trained.
@@ -230,7 +230,7 @@ Most days, give your child 2 to 5 minutes of drawing, scribbling or painting ins
 
 ### The order for every stroke
 
-K1 strokes come in the order they usually develop: **vertical line, horizontal line, closed circle**. The **cross is exposure**: your child plays with it, but it is not a K1 goal, since it usually arrives around 4.
+Pre-K 3 strokes come in the order they usually develop: **vertical line, horizontal line, closed circle**. The **cross is exposure**: your child plays with it, but it is not a Pre-K 3 goal, since it usually arrives around 4.
 
 Each stroke goes through the same four steps:
 
@@ -241,9 +241,9 @@ Each stroke goes through the same four steps:
 
 Say it as you draw: "Start at the top, pull down." Praise the try, not neatness.
 
-### No letter writing in K1
+### No letter writing in Pre-K 3
 
-Formal letter writing waits until after all nine pre-writing shapes, because kindergartners who could copy those shapes copied letters much better. So in K1:
+Formal letter writing waits until after all nine pre-writing shapes, because kindergartners who could copy those shapes copied letters much better. So in Pre-K 3:
 
 - **My First Letter** (week 24) builds the first letter of your child's name with playdough, sticks and their body, and finds it in print. No crayon.
 - **My Name Marks** (week 32) has your child make their own marks for their name. No copying, no correcting.
@@ -256,7 +256,7 @@ Formal letter writing waits until after all nine pre-writing shapes, because kin
 
 ## Feelings and calm
 
-How well children understand feelings at 3 to 4 predicts how well they get along with others in kindergarten. K1 teaches four: **happy, sad, mad, scared**. Units 1 to 4 each focus on one, in that order. Units 5 to 8 use all four.
+How well children understand feelings at 3 to 4 predicts how well they get along with others in kindergarten. Pre-K 3 teaches four: **happy, sad, mad, scared**. Units 1 to 4 each focus on one, in that order. Units 5 to 8 use all four.
 
 ### The feelings check-in
 
@@ -287,13 +287,13 @@ Practice **once a day, while your child is calm**, for under a minute. A move th
 
 The free *Tucker Turtle* home story teaches it. It comes from the Pyramid Model, which did well in randomized classroom trials of the whole model.
 
-**Be realistic.** At 3 your child handles small frustrations but still needs you for big feelings. Calming down alone in a meltdown is not a K1 skill. Stay close, use few words, keep them safe, and talk about it later.
+**Be realistic.** At 3 your child handles small frustrations but still needs you for big feelings. Calming down alone in a meltdown is not a Pre-K 3 skill. Stay close, use few words, keep them safe, and talk about it later.
 
 ---
 
 ## Movement games
 
-Each unit has one movement game (see the units table). It is the warm-up of every lesson in the unit, and the movement break when a session runs long. Stopping on a signal, waiting and remembering two steps are early self-control skills, and they change fastest from 3 to 5. Freeze dance, Red Light Green Light and songs with motions are the K1 games the notes recommend, and a circle-time version of Red Light, Green Light improved self-regulation in Head Start children.
+Each unit has one movement game (see the units table). It is the warm-up of every lesson in the unit, and the movement break when a session runs long. Stopping on a signal, waiting and remembering two steps are early self-control skills, and they change fastest from 3 to 5. Freeze dance, Red Light Green Light and songs with motions are the Pre-K 3 games the notes recommend, and a circle-time version of Red Light, Green Light improved self-regulation in Head Start children.
 
 **Make it harder only after about 4 successes in 5.** Steadily rising challenge is what made these games work. For freeze dance: first stop when the music stops; then stop in a pose; then hold the pose a little longer. If your child misses a lot, go back a step. Gains are real but modest and close to what was practiced, so play these games for fun, not to make them "smarter".
 
@@ -317,7 +317,7 @@ Use thanks, a high-five, shared delight and natural payoffs: the story goes on, 
 
 ## Screens
 
-The WHO says ages 3 to 4 should have no more than 1 hour a day of sitting screen time, and less is better. K1 uses a small slice of that on purpose:
+The WHO says ages 3 to 4 should have no more than 1 hour a day of sitting screen time, and less is better. Pre-K 3 uses a small slice of that on purpose:
 
 - **3 to 5 minutes of screen per lesson, never more than 7.**
 - **15 minutes a day or less** of program screen time.
@@ -335,7 +335,7 @@ Checks tell you what to play next. They are not tests, and your child should nev
 
 - **Every lesson** ends with a Check for understanding: a quick game you watch during normal play, with what "got it" and "not yet" look like and which format it counts as.
 - **Each unit** has an observation log in `checks/` (for example the unit check), filled in during normal play.
-- **End of K1** (the end-of-level check): in weeks 34 and 35 you look over each skill's logged status and replay only the not-secure ones as games.
+- **End of Pre-K 3** (the end-of-level check): in weeks 34 and 35 you look over each skill's logged status and replay only the not-secure ones as games.
 
 Make it a game: "Can the bear help me find the circles?" is a check; "Show me what you know" is a test. Pick a fed, rested moment.
 
@@ -356,9 +356,9 @@ Children vary by many months. Teach to where your child is, not to their age.
 
 Being slower on a skill is not, on its own, a sign that anything is wrong. If you notice missed milestones or lost skills, or you're simply worried, talk to your pediatrician: a reason to ask, not a diagnosis.
 
-**Racing ahead?** Go wider, not faster. Use the Extend section: new materials, new places, let your child teach a stuffed animal. **Hold these for K2**, even if they seem interested: letter sounds as a scored skill, lowercase, making up rhymes, first sounds of words, writing letters or numerals, counting objects past 10, and ABB patterns (Scope and sequence in the level guide, "Not in K1"). Sound-by-sound work goes best paired with letters, which K2 does.
+**Racing ahead?** Go wider, not faster. Use the Extend section: new materials, new places, let your child teach a stuffed animal. **Hold these for Pre-K 4**, even if they seem interested: letter sounds as a scored skill, lowercase, making up rhymes, first sounds of words, writing letters or numerals, counting objects past 10, and ABB patterns (Scope and sequence in the level guide, "Not in Pre-K 3"). Sound-by-sound work goes best paired with letters, which Pre-K 4 does.
 
-**Moving to K2.** Your child moves on when most K1 benchmarks are met. A few "not yet" items simply carry into K2's early review.
+**Moving to Pre-K 4.** Your child moves on when most Pre-K 3 benchmarks are met. A few "not yet" items simply carry into Pre-K 4's early review.
 
 ---
 

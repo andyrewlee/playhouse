@@ -18,9 +18,9 @@
     "scissors",
     "glue",
     "a red card and a green card",
-    "4 feeling faces"
+    "4 feelings faces (to print)"
   ],
-  "manipulatives": ["counters", "pattern-strips"],
+  "manipulatives": ["counters", "pattern-strips", "feelings-faces"],
   "vocabulary": ["pattern", "again", "next", "keep going"],
   "review": ["k1-u01-m2", "k1-u04-m1", "k1-u04-m3", "k1-u05-m3"],
   "prerequisites": ["k1-u04-m3", "k1-u05-m3"],
@@ -46,7 +46,7 @@
       {
         "title": "My Own Pattern",
         "skill_ids": ["pat-create"],
-        "instruction_for_parent": "Cut out the 4 suns and 4 moons. Your child glues them in the 8 boxes as their own AB pattern, then chants it.",
+        "instruction_for_parent": "You cut out the 4 suns and 4 moons, close around each picture. Your child glues them in the 8 boxes as their own AB pattern, then chants it.",
         "layout": "cut-out",
         "items": [
           {
@@ -71,16 +71,17 @@
         "show": {"picture": "body-pattern-clap-stomp"}
       },
       {
-        "type": "choose",
-        "say": "Keep it going! Drag the next one.",
+        "type": "pattern",
+        "say": "Apple, banana, apple. What comes next?",
         "hints": [
           "Let's chant it again. Apple, banana, apple...",
           "Look at the last one. It's an apple. Then?",
-          "Apple, then banana. Drag the banana."
+          "Apple, then banana. Now you put the banana in."
         ],
         "praise": "You kept the pattern going with banana.",
         "parentCard": "Chant it together from the start.",
-        "options": [{"picture": "banana"}, {"picture": "apple"}],
+        "sequence": ["apple", "banana", "apple", "?"],
+        "options": ["banana", "apple"],
         "answer": 0
       },
       {
@@ -92,7 +93,7 @@
           "Apple, banana, apple, banana. Your turn."
         ],
         "praise": "You chanted the whole pattern.",
-        "parentCard": "Thumbs-up when your child chants it with you.",
+        "parentCard": "Cheer when your child chants it with you.",
         "show": {"picture": "pattern-apple-banana-6"}
       },
       {
@@ -104,7 +105,7 @@
           "Watch your grown-up start. Now you."
         ],
         "praise": "You made your own pattern.",
-        "parentCard": "Your child builds an AB pattern with counters. Thumbs-up when they do."
+        "parentCard": "Your child builds an AB pattern with counters. Tap Got it when they do."
       },
       {
         "type": "pattern",
@@ -117,8 +118,8 @@
         "praise": "Apple! You kept it going.",
         "parentCard": "Chant it together from the start.",
         "sequence": ["apple", "banana", "apple", "banana", "?"],
-        "options": ["apple", "banana"],
-        "answer": 0
+        "options": ["banana", "apple"],
+        "answer": 1
       },
       {
         "type": "debug",

@@ -1262,6 +1262,214 @@
         "SL.4.2",
         "4.OA.A.2"
       ]
+    },
+    {
+      "id": "g4-ready-136",
+      "prompt": "Copy this table for your child: Roll 1: speed 1 meter per second, 2 blocks knocked down. Roll 2: 2 meters per second, 7 blocks. Roll 3: 3 meters per second, 15 blocks. 'Imagine a class rolled the same ball at the same wall of blocks three times. In which roll did the ball have the most energy? How do you know? What might happen at 4 meters per second?'",
+      "lookFor": "Roll 3. The ball was the same each time and only the speed changed, and the fastest ball knocked down the most blocks, so it had the most energy. At 4 meters per second, any number above 15 is a fair prediction. A child who only says 'it was the fastest' needs to add the blocks: they are the evidence.",
+      "ifNotYet": "Go back to unit S01, lesson 1 (Faster means more). Roll one ball gently and then fast at a few plastic cups, count the cups that fall, and say 'I know it had more energy because...'",
+      "standards": [
+        "4-PS3-1"
+      ]
+    },
+    {
+      "id": "g4-ready-137",
+      "prompt": "'A skater glides across the ice and bumps into a friend who is standing still. There's a thud. The friend slides away, and the first skater almost stops. Where did the first skater's energy go?' Then: 'Someone says the energy got used up. What would you tell them?'",
+      "lookFor": "Most of it passed to the friend, who started to move. Some went into the sound of the thud, and a little into warming and squashing their coats and bodies. It wasn't used up: it moved to other things or changed form. The usual wrong idea is that energy disappears when something stops.",
+      "ifNotYet": "Go back to unit S01, lessons 2 and 3 (Energy on the move; What happens in a crash?). Roll one ball into another on the floor and take turns naming every place the energy went.",
+      "standards": [
+        "4-PS3-2",
+        "4-PS3-3"
+      ]
+    },
+    {
+      "id": "g4-ready-138",
+      "prompt": "Copy this table: Wave A: amplitude 2 cm, wavelength 12 cm. Wave B: amplitude 5 cm, wavelength 12 cm. Wave C: amplitude 2 cm, wavelength 4 cm. 'These are three water waves in the same tank. Sketch all three. Which two have crests the same distance apart? Which is the tallest?' Then: 'When a wave crosses the tank, does the water at one end travel to the other end?'",
+      "lookFor": "A and B have the same wavelength, so their crests are the same distance apart. B is the tallest: its crests rise highest above the resting line. In the sketch, A is low and stretched out, B is just as stretched but taller, and C is as low as A with its crests close together. The water mostly moves up and down in its place, and the energy is what crosses the tank. Sketches don't need to be exact.",
+      "ifNotYet": "Go back to unit S02, lessons 1 and 2 (Making waves; Tall waves, long waves). Shake a rope on the floor to make a tall wave, then a low one, then crests close together, and name what changed each time.",
+      "standards": [
+        "4-PS4-1"
+      ]
+    },
+    {
+      "id": "g4-ready-139",
+      "prompt": "'You're reading in bed with a lamp on. Draw arrows to show how the light lets you see the page. Now the power goes out, and the room is completely dark. Your eyes are wide open. Why can't you see the page, even after you wait?'",
+      "lookFor": "The arrows go from the lamp to the page, then from the page to the eye. In complete dark no light reaches the page, so none can bounce off it into the eyes. Waiting helps only if there is a little light in the room. The usual wrong ideas are an arrow that starts at the eye, and that eyes can get used to complete darkness and see.",
+      "ifNotYet": "Go back to unit S02, lesson 3 (How light lets us see). At bedtime, point to things in the room and trace the light with a finger: source, object, eye.",
+      "standards": [
+        "4-PS4-2"
+      ]
+    },
+    {
+      "id": "g4-ready-140",
+      "prompt": "Read this aloud: 'A water lily grows in a pond. Its leaves are wide and flat and float on top of the water. Its long stems have air spaces inside. Its roots hold on in the mud at the bottom.' 'Choose two of these parts. How does each one help the plant live? What might go wrong without it?'",
+      "lookFor": "Any two, each tied to a job and to what would go wrong. The wide floating leaves catch sunlight so the plant can make its food; under muddy water they would get less light. The air spaces help hold the plant up and carry air down to the parts in the mud. The roots keep the plant from drifting away and take in what it needs from the mud. 'It needs them to live' isn't enough: ask what the part does.",
+      "ifNotYet": "Go back to unit S03, lesson 1 (Plant parts, inside and out). Pick one part of a plant outdoors each day and finish the sentence 'This part helps because..., and without it...'",
+      "standards": [
+        "4-LS1-1"
+      ]
+    },
+    {
+      "id": "g4-ready-141",
+      "prompt": "'A frog sees a small dark fly buzz past and snaps it up with its tongue. Tell the path the message took, from start to finish. Then a scientist wiggles a small dark bead on a string, and the frog snaps at that too. Were the frog's eyes broken? What happened?'",
+      "lookFor": "Light from the fly enters the eyes, a message goes to the brain, the brain works out that it's food, and a message goes to the muscles, which shoot out the tongue. The eyes worked fine both times. The bead looked and moved like a fly, so the brain made the wrong guess about it.",
+      "ifNotYet": "Go back to unit S03, lessons 3 and 4 (Senses, brain, action; Fooling your senses). Toss a soft ball back and forth and say the path aloud: eyes, brain, muscles.",
+      "standards": [
+        "4-LS1-2"
+      ]
+    },
+    {
+      "id": "g4-ready-142",
+      "prompt": "'High in the mountains, the stones in a river are big, with sharp corners. Many miles downstream, the stones are small, smooth and round. What happened to them on the way? Which part of your story is weathering, and which part is erosion?'",
+      "lookFor": "Ice, water and roots break pieces off the mountain rock. The moving water carries the stones along, and they knock and scrape against each other and the riverbed, which chips off the corners and makes them smaller. The breaking and wearing down is weathering. The carrying away is erosion. A child may mix up the two words but have the story right: mark that Getting there.",
+      "ifNotYet": "Go back to unit S04, lesson 1 (Breaking rock, moving sand). Shake a few sugar cubes in a closed jar for a minute, look at their corners, and talk about what a river does to stones.",
+      "standards": [
+        "4-ESS2-1"
+      ]
+    },
+    {
+      "id": "g4-ready-143",
+      "prompt": "Draw a tall box cut into three layers and label them. Top: clay with fish bones and pond snail shells. Middle: volcanic ash. Bottom: old soil with fern leaves and tree stumps. 'Imagine diggers found these layers, and nothing has flipped them over. Tell the story of this place from the oldest time to the newest. What is your evidence for each part?'",
+      "lookFor": "The bottom layer is oldest. First, land with trees and ferns (stumps and leaves). Next, a volcano erupted and ash covered the land (the ash layer). Last, the place was under a pond or lake (fish bones and pond snails). A child who starts at the top may have forgotten that new layers are laid on top of old ones.",
+      "ifNotYet": "Go back to unit S04, lesson 2 (Stories in rock layers). Pile up three days of laundry or newspapers and ask which is oldest and how you can tell.",
+      "standards": [
+        "4-ESS1-1"
+      ]
+    },
+    {
+      "id": "g4-ready-144",
+      "prompt": "Copy this table: West coast: 41 earthquakes, 6 volcanoes. Middle: 2 earthquakes, 0 volcanoes. East coast: 1 earthquake, 0 volcanoes. 'This is what happened in 50 years in an imaginary country. What pattern do you see? Where would you expect the next earthquake? Can you promise it won't be in the middle?'",
+      "lookFor": "Most earthquakes and all the volcanoes are along the west coast: they come together in the same area. The next earthquake is most likely there. You can't promise, because the middle has had 2. A pattern tells what is likely, not what is certain.",
+      "ifNotYet": "Go back to unit S04, lesson 3 (Where the Earth shakes). Look at the lesson's world map again and take turns finishing 'Most of them are...' and 'I'd expect another one near...'",
+      "standards": [
+        "4-ESS2-2"
+      ]
+    },
+    {
+      "id": "g4-ready-145",
+      "prompt": "'Two friends camp on opposite sides of a dark field. One turns the crank on a flashlight that has no batteries, and it lights up. They blink it: one long flash means come here, two short flashes mean good night.' Then: 'How did the energy change, from the hand to the light? How does the message get from the flashlight to the friend's legs? What could the friends do to make mistakes less likely?'",
+      "lookFor": "The moving hand turns the crank, the motion is changed into electric current, and the current is changed into light (and a little heat). The light travels to the friend's eyes, a message goes to the brain, the brain matches the pattern to the code, and a message goes to the leg muscles. Any sensible fix counts, such as sending it twice, flashing back what they saw, or making the long flash much longer.",
+      "ifNotYet": "Go back to unit S01, lesson 4 (Turn one kind into another), unit S02, lesson 4 (Codes that carry pictures) and unit S03, lesson 3 (Senses, brain, action). Make up a two-message flashlight code and use it across a dark room.",
+      "standards": [
+        "4-PS3-4",
+        "4-PS4-3",
+        "4-LS1-2"
+      ]
+    },
+    {
+      "id": "g4-ready-146",
+      "prompt": "'An earthquake starts deep underground, 60 miles from a town. Soon after, dishes rattle in the town. How did the energy get there? Did the rock travel 60 miles?' Then: 'A team tests two model houses. House A has slanted braces and is shaken gently. It stands. House B has no braces and is shaken hard. It falls. The team says braces work. Is that a fair test? What should they do next?'",
+      "lookFor": "The energy traveled through the ground as waves. The rock shook in place and passed the energy on, but it didn't travel to the town. The test isn't fair, because two things were different: the braces and the shaking. They should shake both houses the same way for the same time, and try it more than once. Braces may well help, but this test can't show it.",
+      "ifNotYet": "Go back to unit S02, lesson 1 (Making waves) and unit S04, lesson 4 (Ready for an earthquake). Build two small towers, change only one thing, and give both exactly the same shake.",
+      "standards": [
+        "4-PS4-1",
+        "4-ESS3-2",
+        "3-5-ETS1-3"
+      ]
+    },
+    {
+      "id": "g4-ready-147",
+      "prompt": "Copy this table: Bay County: flat land, a deep harbor, a river, 800,000 people. Ridge County: steep mountains, long snowy winters, 9,000 people. 'These two counties in an imaginary state are the same size. Why might so many more people live in Bay County? Why might some people choose Ridge County?' Then: 'You want to find one street in Bay County. Would you use a map of the whole state or a map of the town? Why?'",
+      "lookFor": "Bay County has flat land that is easy to build and farm on, and water for drinking, travel and trade, so there is more work, and work brings more people. People might choose Ridge County for the forests, mining, skiing, quiet or family. Use the town map: it shows a small area with lots of detail, while a state map shows a big area with little detail.",
+      "ifNotYet": "Go back to unit H01, lesson 1 (One country, many regions). Look at a map of your state together, find one crowded place and one empty one, and ask what the land has to do with it.",
+      "standards": [
+        "D2.Geo.3.3-5",
+        "D2.Geo.6.3-5"
+      ]
+    },
+    {
+      "id": "g4-ready-148",
+      "prompt": "'Imagine a small harbor town where people fish for a living. What does a fishing crew need? Name one natural resource, one thing people made, and one skill.' Then: 'A new road lets trucks full of ice reach a big city by morning. How might work in the town change?'",
+      "lookFor": "Natural: fish, the sea or wind. Made by people (physical capital): a boat, nets, an engine or an ice chest. Skill (human capital): knowing where fish are, steering, or mending nets. With the road, the crew can sell to many more people, so there may be more fishing, and new jobs such as driving trucks, making ice and packing fish. A child may also see a cost, such as too many fish being caught.",
+      "ifNotYet": "Go back to unit H01, lesson 2 (Resources and work). While you cook dinner, sort what you use into from nature, made by people, and skills, then ask how the food reached your town.",
+      "standards": [
+        "D2.Eco.3.3-5",
+        "D2.Geo.11.3-5"
+      ]
+    },
+    {
+      "id": "g4-ready-149",
+      "prompt": "Read this aloud: 'It is 1750. Our fields are wide and the soil is rich. We grow more wheat than we can eat, so it goes to the mill and then down the river to be sold as flour. Our neighbors came from several countries, and some speak German.' 'I made up this family. Did they live in New England, the Middle Colonies or the Southern Colonies? What are your clues? Why might they buy dried fish from New England instead of catching their own?'",
+      "lookFor": "The Middle Colonies. The clues are the rich soil, the wheat and flour, and neighbors from several countries. Their land is best for wheat, and New England is by good fishing waters, so each grows or catches what it does best and trades for the rest. Both can end up with more than if each tried to do everything.",
+      "ifNotYet": "Go back to unit H02, lesson 2 (Three kinds of colonies). Play Who Am I: one of you describes the land and work of a colonist, and the other names the region.",
+      "standards": [
+        "D2.Geo.4.3-5",
+        "D2.Eco.4.3-5"
+      ]
+    },
+    {
+      "id": "g4-ready-150",
+      "prompt": "Tell your child: 'In 1769, a man named Sandy escaped from slavery in Virginia. The man who enslaved him put a notice in the newspaper, offering money to anyone who brought Sandy back. It said Sandy was about 35, was a shoemaker who mostly used his left hand, and could do carpentry. It also called him sly and dishonest.' 'Who was the notice for, and what did its writer want? What can we learn about Sandy from it? What does it leave out, and why should we be careful with what it says?'",
+      "lookFor": "It was for newspaper readers, and the writer wanted Sandy caught. We learn that he was a skilled worker, and that he risked a lot to be free. It leaves out his own words: why he left, whom he loved, where he hoped to go. We should be careful because the writer wanted him back and was angry, so 'sly and dishonest' is one side's opinion. Sandy might have said he was brave.",
+      "ifNotYet": "Go back to unit H02, lessons 3 and 4 (Slavery in the colonies; Reading a colonial source). Take any notice or ad at home and ask: who made it, who is it for, what do they want, and what did they leave out?",
+      "standards": [
+        "D2.His.9.3-5",
+        "D2.His.10.3-5",
+        "D2.His.11.3-5"
+      ]
+    },
+    {
+      "id": "g4-ready-151",
+      "prompt": "'In 1767, Britain put new taxes on glass, paper, paint and tea sold in the colonies. Many colonists stopped buying British goods. For every 10 boxes of goods Britain sold them in 1768, it sold only about 6 in 1769. In 1770, Britain dropped all of those taxes except the one on tea.' 'Tell me this as a chain, using so. Why would shopkeepers in Britain want the taxes to end? Did the colonists get everything they wanted?'",
+      "lookFor": "Britain taxed the goods, so colonists stopped buying, so British sellers lost money, so they had a reason to ask Parliament to drop the taxes, so most were dropped. Not everything: the tea tax stayed, and colonists still had no vote in Parliament, which was their biggest complaint.",
+      "ifNotYet": "Go back to unit H03, lesson 1 (Taxes and anger). Write four events on slips of paper, mix them up, and put them in order with the word so between them.",
+      "standards": [
+        "D2.His.14.3-5",
+        "D2.Civ.12.3-5"
+      ]
+    },
+    {
+      "id": "g4-ready-152",
+      "prompt": "Tell your child: 'One night in 1770, soldiers in Boston fired into an angry crowd, and five people died. Later, a townsman named Daniel Calef said he looked the officer in the face and heard him give the word fire, twice. The officer, Captain Preston, wrote that he gave no such order, and that his words were don't fire. He said many people in the crowd were shouting fire.' 'What do the two reports agree on? Where do they clash? Give two reasons they might. What would you ask, or look for, to find out more?'",
+      "lookFor": "They agree that soldiers fired and that the word fire was heard. They clash on whether Captain Preston gave the order. Reasons: it was night, loud and confusing; Preston was in trouble and wanted to clear his name; the townsman may have been angry, or may have mixed up who shouted. Good next steps: ask people who took neither side, ask where each person stood, or compare many reports. If your child asks, a jury found Preston not guilty. Picking one side with no reason isn't enough.",
+      "ifNotYet": "Go back to unit H03, lesson 2 (One event, two reports). After a family event, have two people each tell what happened without listening to the other, then compare.",
+      "standards": [
+        "D2.His.10.3-5",
+        "D2.His.12.3-5"
+      ]
+    },
+    {
+      "id": "g4-ready-153",
+      "prompt": "'Imagine Congress passes a law that everyone in the country must go to the same church. The president could do something, and so could the courts. What could each one do? Which freedom does this law break? Why did the writers of the Constitution split the power among three branches?'",
+      "lookFor": "The president can veto the law, which means refusing to sign it. (Congress can still pass it if two-thirds of each house vote for it.) If it became a law, the courts could say it goes against the Constitution, and it would no longer count. It breaks freedom of religion, in the First Amendment. Power is split so that no one person or group can have too much, and each branch can stop the others.",
+      "ifNotYet": "Go back to unit H04, lessons 2 and 3 (Three branches; Rights and responsibilities). Make up a silly law and act it out: one of you is Congress, one is the president and one is the court.",
+      "standards": [
+        "D2.Civ.1.3-5",
+        "D2.Civ.4.3-5"
+      ]
+    },
+    {
+      "id": "g4-ready-154",
+      "prompt": "'A town turns off the lights at its ball field at 7 p.m. Ana's team can't practice after dinner and wants them on until 10. Mr. Reed lives next door and gets up at 4 a.m. for work. What does each of them care about? Make up a rule that is fair to both. Then tell me three things Ana could do to get the rule changed.'",
+      "lookFor": "Ana cares about playing with her team. Mr. Reed cares about sleep and quiet. A fair rule gives something to each, such as lights until 8:30, or until 9 on two nights a week. Ana could talk with neighbors, gather names on a petition, write to the town council, or speak at its meeting. She should ask the town, because a town field is run by the town, not by the president or Congress.",
+      "ifNotYet": "Go back to unit H04, lesson 4 (How people change laws). Pick a family rule someone doesn't like, let each side say what they care about, and write a new version together.",
+      "standards": [
+        "D2.Civ.10.3-5",
+        "D2.Civ.12.3-5",
+        "D2.Civ.14.3-5"
+      ]
+    },
+    {
+      "id": "g4-ready-155",
+      "prompt": "'Imagine a colony in New England, long ago. Settlers cut down a forest to build houses and ships. They build a dam across the river to turn a sawmill, and now fish can't swim up it. A Native village upstream has always fished there.' 'How did the settlers change the land? Why did they do it? Who was helped, and who was hurt?'",
+      "lookFor": "The forest is gone or smaller, and the river is blocked. They did it because they needed wood for homes and for ships to sell and trade with, and moving water could power the saw. Settlers, shipbuilders and the mill's owner were helped. The Native village was hurt, because it lost fish it depended on, and so were the animals of the forest and river. A child should see that the same change can help some people and hurt others.",
+      "ifNotYet": "Go back to unit H01, lesson 3 (How places change) and unit H02, lesson 2 (Three kinds of colonies). Choose something built near you and ask what was there before, who it helped and who it hurt.",
+      "standards": [
+        "D2.Geo.5.3-5",
+        "D2.Geo.4.3-5",
+        "D2.His.14.3-5"
+      ]
+    },
+    {
+      "id": "g4-ready-156",
+      "prompt": "'The colonists said the king had too much power. After the war, the states made a first government that had too little.' 'Give me an example of each. How did the Constitution try to fix both problems? The Declaration said all men are created equal. Name a group that was still left out, and tell me what they might have said about it.'",
+      "lookFor": "Too much: the king and Parliament taxed colonists who had no vote there, kept soldiers among them, or closed Boston's harbor. Too little: under the first plan, the Articles of Confederation, Congress couldn't make the states pay taxes or settle their fights. The Constitution gave the national government power to tax and make laws, but split that power among three branches that can stop each other. Left out: enslaved people, women, Native nations, or men without property, with a sensible reason, such as 'You say everyone is equal, but we aren't free.'",
+      "ifNotYet": "Go back to unit H03, lessons 3 and 4 (The Declaration of Independence; Who was left out?) and unit H04, lesson 1 (Why have a constitution?). Draw a seesaw with too much power on one end and too little on the other, and place the king, the Articles and the Constitution on it.",
+      "standards": [
+        "D2.Civ.3.3-5",
+        "D2.Civ.8.3-5",
+        "D2.His.4.3-5"
+      ]
     }
   ]
 }

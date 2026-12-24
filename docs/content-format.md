@@ -1,8 +1,8 @@
 # The content format
 
-How a level's lessons are written on disk, and how to add one by hand. All eight levels are written this way: K1, K2 and K3 (each adds its own rules in `content/<level>/FORMAT.md`) and the grade levels G1 to G5 (`content/g1` to `content/g5`, with the grade level rules in [elementary-format.md](elementary-format.md)).
+How a level's lessons are written on disk, and how to add one by hand. All eleven levels are written this way: K1, K2 and K3 (each adds its own rules in `content/<level>/FORMAT.md`) and the grade levels G1 to G8 (`content/g1` to `content/g8`, with the grade level rules in [elementary-format.md](elementary-format.md)).
 
-The level ids, in order, are `k1`, `k2`, `k3`, `g1`, `g2`, `g3`, `g4` and `g5` (`LEVEL_IDS` in `packages/curriculum/src/levels.ts`). The build imports each level whose `content/<id>/level.json` exists and quietly skips the rest, so a grade level appears in the course, the app and the printables as soon as its folder is added.
+The level ids, in order, are `k1`, `k2`, `k3`, `g1`, `g2`, `g3`, `g4`, `g5`, `g6`, `g7` and `g8` (`LEVEL_IDS` in `packages/curriculum/src/levels.ts`). The build imports each level whose `content/<id>/level.json` exists and quietly skips the rest, so a grade level appears in the course, the app and the printables as soon as its folder is added.
 
 Each lesson is two files side by side: a JSON file for everything the app, the printables and the standards maps read (standards, checks, screens), and a Markdown file for the teacher's edition you read as the parent. The build checks every JSON file against a schema, so a typo is reported with its file and field instead of quietly changing what your child sees.
 
@@ -35,7 +35,7 @@ Paths written inside the JSON files (`printablePdfs`, `manipulativePdfs`, the le
 
 - Plain JSON: double quotes, no comments, no trailing commas. A file that doesn't parse is skipped with a warning.
 - An unknown key is an error, so `"titel"` is caught. Leave a key out rather than writing `null`.
-- Ids use lower case letters, digits and dashes (`k2-u01-l02`), and are unique across the level. Grade levels name units by module, `m` and a number: unit `g1-m01`, lesson `g1-m01-l01`, unit check `g1-m01-check-01`, end-of-level check `g1-exit-01`.
+- Ids use lower case letters, digits and dashes (`k2-u01-l02`), and are unique across the level. Grade levels and Kindergarten name units by a letter and a number (`m` math, `f` phonics, `r` reading, `w` writing, `l` language, `s` science, `h` history, `c` computing): unit `g1-m01`, lesson `g1-m01-l01`, unit check `g1-m01-check-01`, end-of-level check `g1-exit-01`.
 - Standard codes are in canonical long form, as `packages/curriculum/src/standards.ts` writes them: `RF.K.1.d`, `K.CC.B.4.a`, `MP7`, `PK.CS`. Grade levels use their grade's codes the same way (`1.OA.A.1`, `RF.1.2.b`, `3.NF.A.1`). Another spelling is an error that names the right one (`write "RF.K.1d" as "RF.K.1.d"`). Pre-K codes are not written by hand: the build adds them from the Kindergarten codes.
 - Text never starts or ends with spaces, and required text is never empty.
 - Two-space indent, and short lists on one line, keeps diffs small. `packages/content/src/canonical/write.ts formatJson` writes files this way.
@@ -44,7 +44,7 @@ Paths written inside the JSON files (`printablePdfs`, `manipulativePdfs`, the le
 
 | Field | Required | What it is |
 | --- | --- | --- |
-| `id` | yes | `k1`, `k2`, `k3`, `g1`, `g2`, `g3`, `g4` or `g5`, the same as the folder name |
+| `id` | yes | `k1`, `k2`, `k3`, or `g1` to `g8`, the same as the folder name |
 | `name`, `ages` | yes | as the app shows them (`"K2"`, `"4 to 5"`; `"Grade 1"`, `"6 to 7"`) |
 | `summary` | yes | one paragraph about the level |
 | `guide` | yes | the level guide, in order (see [Guides](#guides)) |

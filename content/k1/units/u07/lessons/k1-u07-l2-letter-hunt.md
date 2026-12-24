@@ -9,13 +9,13 @@
 
 ## Why this matters
 
-{{child_name}} has met their name letters and M, S, A, T, P and I. Today they find them on boxes, labels, signs and book covers. They learn that a letter looks the same wherever it shows up, and that the letters on a box tell us something. This builds toward two Common Core Kindergarten standards: knowing that spoken words are written with letters (RF.K.1.b) and naming the upper and lowercase letters (RF.K.1.d). In K2 they learn many more letters and their sounds; in K3 they use them to read words.
+{{child_name}} has met their name letters and M, S, A, T, P and I. Today they find them on boxes, labels, signs and book covers. They learn that a letter looks the same wherever it shows up, and that the letters on a box tell us something. This builds toward two Common Core Kindergarten standards: knowing that spoken words are written with letters (RF.K.1.b) and naming the upper and lowercase letters (RF.K.1.d). In Pre-K 4 they learn many more letters and their sounds; in Kindergarten they use them to read words.
 
 Knowing letters is one of the two strongest early predictors of reading. Children know the letters of their own name best, so your child's first initial is always one of today's letters. Saying each letter's name and sound together helps children learn both, so you say "S, /sss/, sun" every time, but only the name is ever checked. Short lessons with spread-out review of old letters help them stick, and a hunt is review in disguise.
 
 ## Materials
 
-- Your child's name card (to print) and 2 letter cards (to print), like S and M.
+- Your child's name card (to print) and 3 letter cards (to print): your child's first letter, S and M. If their name starts with S or M, use A or T for the third card.
 - 2 or 3 boxes, plant labels or seed catalog pages with BIG, plain capital letters.
 - A picture book your child loves.
 - The printable (to print) and crayons.
@@ -25,7 +25,7 @@ Knowing letters is one of the two strongest early predictors of reading. Childre
 ## Before you start
 
 - Check your boxes. Pick ones where your child's letters are big and plain, not curly.
-- Choose 3 letters for today. Your child's first initial is always one.
+- Look for your 3 letters on the boxes before you start, so there is one of each to find.
 
 ## Teach it
 
@@ -53,7 +53,7 @@ Hold up a cereal box or seed packet, the busier the better.
 
 ### 3. Screen time (3-5 min, never over 7, session A)
 
-Sit beside your child. The app shows a letter card at the top and 2 letters on a box. No screen today? Lay a card next to a box and ask the same questions.
+Sit beside your child. The app says a letter and shows 2 to pick from. Hold the matching letter card beside the screen. No screen today? Lay a card next to a box and ask the same questions.
 
 **Say: "Let's find M. M, /mmm/, moon. Which one is M?"**
 
@@ -67,7 +67,7 @@ Show once, then let your child try. Let a hint play before you help.
 
 **Session A, first round (3 min).** Right after the screen, play one short round of this, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
 
-**House letter hunt.** Line up 3 boxes or labels on the floor. Fan 3 letter cards face down: your child's first letter, S and M.
+**House letter hunt.** Line up 3 boxes or labels on the floor. Fan your 3 letter cards face down.
 
 - **On each turn:** pick any card from the fan and turn it over. Say it the long way: "M, /mmm/, moon." Look through the spyglass, find that letter on any box, and lay the card right next to it.
 - **Your turn:** now and then lay your card next to the wrong letter, like T for S, and say "Found it!" proudly. Your child gets to move it to the right one.
@@ -75,7 +75,7 @@ Show once, then let your child try. Let a hint play before you help.
 
 *If your child grabs a lowercase letter,* that's fine: "That's little m. Can you find big M too?"
 
-**Printable.** Put the matching card at the top of each row. Your child colors every letter that matches.
+**Printable.** First write your child's name in capital letters in the dashed space. Hold the matching card beside each box. Your child circles every letter that matches.
 
 End with a book your child loves: **"Is your letter on the cover?"** Look only at the big title words.
 
@@ -120,7 +120,7 @@ Session B: **Say: "Where was your letter hiding today?"** *On the cereal!*
 
 ### Letter towers (5 min)
 
-**You need:** two letter cards (your child's first letter and S), two boxes or books with big print, about 10 blocks
+**You need:** two letter cards (your child's first letter and S, or T if their name starts with S), two boxes or books with big print, about 10 blocks
 
 Stand the two letter cards up as labels. Your child hunts the first box for both letters. Each time they find one, they add a block to that letter's tower. When the box is done, look at the towers together: which letter did they find more? Then ask them to guess before the next box: which tower will be taller this time? Hunt the second box, build new towers and check their guess.
 
@@ -138,7 +138,7 @@ Stand the two letter cards up as labels. Your child hunts the first box for both
 
 ## Check for understanding
 
-On a review day, make it part of a box hunt. Give your child a box and one card at a time: their first initial, then another K1 letter.
+On a review day, make it part of a box hunt. Give your child a box and one card at a time: their first initial, then another Pre-K 3 letter.
 
 **Say: "Can you find this letter on the box?"**
 

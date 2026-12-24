@@ -24,7 +24,7 @@ Experts recommend teaching measurement along a developmental path, alongside num
 
 - Check every pair yourself: the difference should be easy to feel, and the heavy one safe to lift.
 - Put the can of beans in one paper bag and the tissue in the other, and fold the tops shut.
-- Put the other pairs in a basket, and pick a spot across the room as the "dump."
+- Put the other pairs in a basket, each pair together in its own small bag or bowl, and pick a spot across the room as the "dump."
 
 ## Teach it
 
@@ -54,7 +54,7 @@ Hand your child the toy truck and the paper boat. **Say: Your turn. Which is hea
 
 *Session B.* **Load the Truck.** The dump truck only takes heavy things. Take turns.
 
-1. On your turn, reach into the basket without looking and pull out a pair. Hold one in each hand.
+1. On your turn, choose a pair from the basket. Hold one in each hand.
 2. **Say: Which one is heavier?** It rumbles into the truck. **And the lighter one?** It floats to the feather pile.
 3. On your own turns, now and then put the light one in the truck. **Say: Is the truck happy with that?** *Your child takes it out: "That's light!"*
 4. Whoever loads the last pair drives the full truck to the dump and tips it out. **Say: What a heavy load!** Then refill the basket and play again with your child picking the pairs.

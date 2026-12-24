@@ -40,7 +40,7 @@
       {
         "title": "What Comes Next?",
         "skill_ids": ["pat-extend", "pat-recognize-copy"],
-        "instruction_for_parent": "Point and chant each row together. Your child puts a loose piece on the empty box. Rows 1 and 2 need the next piece. Rows 3 and 4 have a missing piece in the middle.",
+        "instruction_for_parent": "Cut out the 6 small pieces ahead of time. Chant each row together. Your child puts a piece on the empty box. Rows 1 and 2 need the next piece. Rows 3 and 4 have a missing piece in the middle.",
         "layout": "sequence",
         "items": [
           {
@@ -63,32 +63,27 @@
             "answer": "boot",
             "task": "fix the missing piece"
           }
+        ],
+        "cut_outs": [
+          {"pictures": ["sun"]},
+          {"pictures": ["sun"]},
+          {"pictures": ["cloud"]},
+          {"pictures": ["umbrella"]},
+          {"pictures": ["boot"]},
+          {"pictures": ["boot"]}
         ]
       },
       {
         "title": "Loose Pieces",
         "skill_ids": ["pat-extend"],
-        "instruction_for_parent": "Cut these out ahead of time. Use them on page 1, and keep them in a cup for the wind game.",
+        "instruction_for_parent": "Cut these out ahead of time. Keep them in a cup for the wind game.",
         "layout": "cut-out",
         "items": [
-          {"pictures": ["sun"]},
-          {"pictures": ["sun"]},
-          {"pictures": ["sun"]},
-          {"pictures": ["sun"]},
-          {"pictures": ["cloud"]},
-          {"pictures": ["cloud"]},
-          {"pictures": ["cloud"]},
-          {"pictures": ["cloud"]},
-          {"pictures": ["umbrella"]},
-          {"pictures": ["umbrella"]},
-          {"pictures": ["umbrella"]},
-          {"pictures": ["umbrella"]},
-          {"pictures": ["boot"]},
-          {"pictures": ["boot"]},
-          {"pictures": ["boot"]},
-          {"pictures": ["boot"]}
-        ],
-        "columns": 4
+          {"pictures": ["sun"], "copies": 3},
+          {"pictures": ["cloud"], "copies": 3},
+          {"pictures": ["umbrella"], "copies": 3},
+          {"pictures": ["boot"], "copies": 3}
+        ]
       }
     ]
   },
@@ -122,7 +117,7 @@
         "say": "The wind blew one away! Fix it.",
         "hints": [
           "Hmm, let's say it again.",
-          "Sun, cloud, sun... what goes in the hole?",
+          "Sun, hmm, sun, cloud. What goes in the hole?",
           "Cloud goes here. Watch, then drag the cloud!"
         ],
         "praise": "You fixed the pattern. The cloud is back!",
@@ -130,11 +125,11 @@
         "items": [{"picture": "cloud", "name": "the cloud"}],
         "spots": [
           {"picture": "sun", "name": "the sun"},
-          {"picture": "cloud", "name": "the cloud"},
+          {"empty": true, "name": "the gap"},
           {"picture": "sun", "name": "the sun"},
-          {"empty": true, "name": "the gap"}
+          {"picture": "cloud", "name": "the cloud"}
         ],
-        "answer": [3]
+        "answer": [1]
       },
       {
         "type": "choose",
@@ -181,8 +176,8 @@
       },
       {
         "type": "done",
-        "say": "All done! Let's make a mitten pattern.",
-        "offscreen": "Mitten line pattern"
+        "say": "All done! Let's play Wind Blew It.",
+        "offscreen": "Wind Blew It"
       }
     ]
   }

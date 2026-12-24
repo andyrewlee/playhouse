@@ -21,7 +21,7 @@
   "checks": [
     {
       "id": "k1-u06-check-k1-u06-l1",
-      "prompt": "Game: Clap train. Each clap is a train car. Say: \"Rock-et. How many cars on this train? Clap it!\"",
+      "prompt": "Say 5 words one at a time: rocket, dog, monkey, fish, pizza. After each, say: \"Clap it!\" Don't clap along. Then clap butterfly together, just for fun; don't score it.",
       "lookFor": "On their own: 4 of 5 one- and two-syllable words. The Pre-K 3 benchmark is your child's name and 2-syllable words. A little help: 4 of 5 after you say the parts slowly.",
       "ifNotYet": "Not yet looks like: one clap per word, or many fast claps, even with slow parts. Secure: clap names at meals and keep 3-syllable words as fun. Not yet twice: stomp or jump the parts with your child. Clapping 3 syllables on their own is a Pre-K 4 benchmark.",
       "milestone": "Claps 2-syllable words and tries 3-syllable words with you.",
@@ -31,7 +31,7 @@
     },
     {
       "id": "k1-u06-check-k1-u06-m1",
-      "prompt": "Game: Parking cars. Each numeral is a parking spot; each dot card is a car. Say: \"This car has 4 dots. Which spot is 4?\"",
+      "prompt": "Put out number cards 3, 4 and 5 as parking spots, shuffled. Hand your child dot cards 3, 4 and 5 one at a time. Say: \"This car has 4 dots. Which spot is 4?\" For the other two, say: \"Where does this car park?\"",
       "lookFor": "On their own: 3 of 3 matches. Counting the dots to match is expected. A little help: 3 of 3 after you count one card's dots with your child.",
       "ifNotYet": "Not yet looks like: matches at random, even after counting together. Secure: spot numerals on walks. Not yet twice: just 4 and 5, with real cars on dot cards.",
       "milestone": "Matches the numerals 4 and 5 to groups of that many.",
@@ -41,7 +41,7 @@
     },
     {
       "id": "k1-u06-check-k1-u06-l2",
-      "prompt": "Game: Letter parking lot. Say each letter as name, sound and keyword: \"P, /p/, pig.\" \"I, /i/, itch\" (scratch your arm!). Say: \"Show me P.\"",
+      "prompt": "Put out 2 letter cards at a time and say: \"Show me P.\" Then: \"Show me I.\" Then hold up P, and later I, and say: \"What's this letter called?\"",
       "lookFor": "On their own: 2 of 2 finds and names both letters. If O is in your child's name, it is checked with their name letters, not here. A little help: names one after you give the keyword.",
       "ifNotYet": "Not yet looks like: mixes them up or names neither, even with the keyword. Secure: add P and I to letter hunts. Not yet twice: one letter a day, made with your child's body (I is easy: stand tall!).",
       "milestone": "Names the uppercase letters P and I and hears their sounds as play.",
@@ -51,7 +51,7 @@
     },
     {
       "id": "k1-u06-check-k1-u06-m2",
-      "prompt": "Game: Number road race. This is the \"harder road\" week: before your child moves, ask them where they will land. Say: \"Let's race to 10! Spin, move, and say the number you land on.\"",
+      "prompt": "Play one game of Number Road and watch your child's first 5 moves. On your own turn, show how: spin 2 from 3 and say \"4, 5. I'm on 5!\" On their turn, ask: \"Where will you land?\" They move and say the numbers. Then ask: \"Where did you land?\"",
       "lookFor": "On their own: says the right square number on at least 4 of your child's first 5 moves. Counting from \"1, 2\" each move is a slip, not a miss, if they end on the right number. Naming the number before they move is a stretch: note it, don't score it. A little help: 4 of 5 after you say the numbers with them as their pawn hops.",
       "ifNotYet": "Not yet looks like: says \"one, two\" for every move and never names the square, even together. Secure: keep the game in review once or twice a week. A few short games helped preschoolers' number sense in the research. Not yet twice: use only the 1 side of the spinner, and say the numbers together.",
       "milestone": "Plays a 1-to-10 linear board game, saying each number landed on.",
@@ -61,8 +61,8 @@
     },
     {
       "id": "k1-u06-check-k1-u06-l3",
-      "prompt": "Game: Puppet show. You are the audience. Say: \"Can you do the puppet show of the Three Billy Goats?\"",
-      "lookFor": "On their own: acts out at least 2 parts of the story in a sensible order and says some story words (their own words are fine), with only \"what happens next?\" prompts. A little help: 2 parts after you tell one part and hand them the right puppet.",
+      "prompt": "Set out the puppets for a story your child knows, told again the day before. Say: \"Can you do the puppet show of the Three Billy Goats?\" If they stop, say only: \"What happens next?\"",
+      "lookFor": "On their own: acts out 1 or 2 parts of the story and says some story words (their own words are fine), with only \"what happens next?\" prompts. A little help: 1 part after you tell one part and hand them the right puppet.",
       "ifNotYet": "Not yet looks like: plays a brand new story, names the characters only, or wants you to do it. Their own story is great pretend play: note it. Secure: leave the props out for free play. Not yet twice: do it together (you tell, they move the puppets), and tell the story 2 or 3 more times this week.",
       "milestone": "Acts out and tells a familiar story with toys or story props.",
       "skills": ["rc-retell", "sl-storytelling", "atl-imaginative-play"],
@@ -71,7 +71,7 @@
     },
     {
       "id": "k1-u06-check-k1-u06-m3",
-      "prompt": "Game: A driver for every car. 1. Say: \"Which has more, the cars or the drivers?\" Your child points.",
+      "prompt": "Make 2 pairs of groups that clearly differ: 2 drivers and 5 cars, then 1 car and 4 drivers. For each, say: \"Which has more, the cars or the drivers?\" Then put one driver in each car together to check. Don't score the matching.",
       "lookFor": "On their own: 2 of 2 \"more\" picks right. Matching with your help is the Pre-K 3 level; matching on their own to compare is Pre-K 4 (Scope and sequence in the level guide, \"Not in Pre-K 3\"). A little help: right after you spread the groups out.",
       "ifNotYet": "Not yet looks like: picks at random or always the same side. Secure: compare at meals (more forks or more spoons?). Not yet twice: use 1 and 5 only.",
       "milestone": "Picks the group with more when groups clearly differ, and matches one to one with your help to check.",
@@ -81,7 +81,7 @@
     },
     {
       "id": "k1-u06-check-k1-u06-m5",
-      "prompt": "Game: Tunnel. Count the cars together first, in full view. Say: \"More or fewer now?\"",
+      "prompt": "Play 3 rounds with toy cars, counting them together first: 2 cars and one more comes, 3 cars and one drives away, 1 car and one more comes. After each, say: \"More or fewer now?\"",
       "lookFor": "On their own: \"more\" or \"fewer\" right in at least 2 of the 3 rounds, with no help. Pointing, fingers or matching your line count. Your child doesn't need to say the new number. A little help: 2 of 3 after you do a round again slowly while they watch.",
       "ifNotYet": "Not yet looks like: guesses, or gives the same answer every time. Secure: ask \"one more?\" at snack time. Not yet twice: play with 1 and 2 cars in full view for a few days. Adding and taking with tiny sets is the first step toward addition.",
       "milestone": "Adds or takes away one toy from a set of 1 to 3 and says whether there are more or fewer now.",
@@ -91,7 +91,7 @@
     },
     {
       "id": "k1-u06-check-k1-u06-l4",
-      "prompt": "Game: Letter maker. 1. Say: \"Let's make your letter with sticks. Look at your card.\"",
+      "prompt": "Say: \"Let's make your letter with sticks. Look at your card.\" (Playdough or their body works too.) Then hold up a cereal box or book cover that has their letter. Say: \"Can you find your letter on this?\"",
       "lookFor": "On their own: your child's letter is recognizable to you in the material they used (mirror-image or wobbly is fine), and they find it in print. A little help: builds it after you place the first stick, or finds it after you point to the right line of print.",
       "ifNotYet": "Not yet looks like: pieces in any shape, or no find, even with help. Secure: hunt your child's letter everywhere. Not yet twice: build it on top of the playdough mat outline first.",
       "milestone": "Builds the first letter of their name with playdough, sticks and their body, and finds it in print.",
@@ -101,7 +101,7 @@
     },
     {
       "id": "k1-u06-check-k1-u06-m4",
-      "prompt": "Game: Strong arms. Your child holds one thing in each hand. Say: \"Which one pulls your arm down? Which is heavier?\"",
+      "prompt": "Use 2 pairs of things that differ a lot in weight. Your child holds one in each hand. With the first pair, say: \"Which is heavier?\" With the second pair, say: \"Which is lighter?\"",
       "lookFor": "On their own: 2 of 2 right. A little help: right after you hold them with your child and say \"Ooh, heavy!\"",
       "ifNotYet": "Not yet looks like: picks the bigger one each time (a big empty box is a good tricky pair to note, but don't score it). Secure: let your child carry light and heavy bags. Not yet twice: use only pairs with a huge difference.",
       "milestone": "Holds two objects to tell which is heavier and which is lighter.",
@@ -111,7 +111,7 @@
     },
     {
       "id": "k1-u06-check-x1",
-      "prompt": "Game: Letter parking lot. 1. Say: \"Which letter is driving this car?\" P! Say name, sound and keyword back. Only the name is noted.",
+      "prompt": "Put letter cards P and I on two toy cars, and lay out number cards 4 and 5. Say: \"Which letter is driving this car?\" (P). \"Park the P car on 4.\" Then the I car: \"Who's driving? Park it on 5.\"",
       "lookFor": "On their own: both letters named and both cars on the right numeral. A little help: after the keyword, or after you count the dots on the numeral card.",
       "ifNotYet": "Not yet looks like: no names, or parks anywhere, even with help. Secure alone but not mixed: play letter parking with a new letter and numeral each day for a week. Not yet: letters only one day, numerals only the next.",
       "milestone": "Names the letter on a car, then parks it on the numeral you say (4 or 5).",
@@ -120,7 +120,7 @@
     },
     {
       "id": "k1-u06-check-x2",
-      "prompt": "Game: Garage story. Tell a tiny story with the toys: \"The red car drove to the garage. Then the blue car came. They parked.\" Say: \"What happened in my story?\"",
+      "prompt": "Tell a tiny story with toys: \"The red car drove to the garage. Then the blue car came. They parked.\" Say: \"What happened in my story?\" Then count the 2 cars together and drive one more in. Say: \"More cars or fewer now?\"",
       "lookFor": "On their own: tells 1 or 2 things that happened and says \"more\". A little help: tells it after you show a toy from the story, or answers after you do the drive-in again slowly.",
       "ifNotYet": "Not yet looks like: no part of the story, or guesses more or fewer, even slowly. Secure alone but not mixed: end each toy story this week with one more or one less. Not yet: retell with toys only, and one more with cars only.",
       "milestone": "Tells what happened in a short toy story, then says if there are more or fewer after one more car joins.",

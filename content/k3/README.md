@@ -17,7 +17,7 @@ Kindergarten is written in the shared format ([docs/content-format.md](../../doc
 
 | Folder or file | What it holds |
 |---|---|
-| `level.json` | The level, its guide files and the end-of-K readiness check items (4 days, all 88 standards) |
+| `level.json` | The level, its guide files and the end-of-K readiness check items (6 days: all 88 standards, plus science and history) |
 | `scope-and-sequence.md`, `entry-skills.md` | The year at a glance and a typical day; what your child can do when Kindergarten starts |
 | `units/<code>-<slug>/` | 28 core units plus 1 optional extra unit (29 units, 172 lessons). Each has `unit.json` (weeks, lessons in order, unit check items), `unit-overview.md`, `check.md` (the printable unit check), `activities.md` and `lessons/`: each lesson's JSON (objectives, materials, vocabulary with meanings, app screens, quick checks, worksheet spec) and its teacher's edition in Markdown (purpose, why it matters with evidence, script with what to say, scaffold, extend, common mistakes, check for understanding, Questions to ask). Reading-writing lessons include an original read-aloud. |
 | `books/` | 8 decodable books (F03 to F10), JSON, and the story world |

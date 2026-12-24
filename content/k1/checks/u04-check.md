@@ -44,7 +44,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 3. Show a rectangle and a square. **Say: "This long one is a rectangle. Show me the rectangle."**
 4. **Say: "You put every triangle in the triangle house!"**
 
-- **On their own:** at least 5 of 6 in the right house, and they point to the rectangle. Saying "rectangle" is not needed yet: knowing the word is the K1 goal.
+- **On their own:** at least 5 of 6 in the right house, and they point to the rectangle. Saying "rectangle" is not needed yet: knowing the word is the Pre-K 3 goal.
 - **A little help:** 5 of 6 after you ask "How many corners?" about one card.
 - **Not yet:** sorts by color or size, or into one pile. A color sort is still a real sort: note it.
 - **Formats:** App: drag to the shape house. Hands-on: Shape houses. Everyday: sorts crackers or blocks by shape.
@@ -86,7 +86,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 - **A little help:** right after you spread the groups out so your child can see them clearly.
 - **Not yet:** picks the same side every time, or the plate with the bigger things.
 - **Formats:** App: tap the one with more. Hands-on: Which plate has more? Everyday: "I have more!" at snack time.
-- **What next:** Secure: ask "who has more?" at meals. Not yet twice: use 1 and 6 only, with the same-size objects. Matching one to one on their own is a K2 skill.
+- **What next:** Secure: ask "who has more?" at meals. Not yet twice: use 1 and 6 only, with the same-size objects. Matching one to one on their own is a Pre-K 4 skill.
 
 ## 5. First, Next, Last (`k1-u04-l3`, week 15)
 
@@ -160,7 +160,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 3. **Say: "Now Teddy wants 4."** Note what your child does.
 4. **Say: "You stopped right at 3. Teddy says thank you!"**
 
-- **On their own:** gives exactly 3 and stops, 2 of 2. The research check lists 4 for K1; this program's K1 benchmark is 3 with 4 emerging, so the 4 goes in the notes.
+- **On their own:** gives exactly 3 and stops, 2 of 2. The research check lists 4 for Pre-K 3; this program's Pre-K 3 benchmark is 3 with 4 emerging, so the 4 goes in the notes.
 - **A little help:** exactly 3 after you count with your child as they put each one down.
 - **Not yet:** grabs a handful or gives them all. That is a normal earlier level.
 - **Formats:** App: drag 3 to the plate. Hands-on: Feed the bear. Everyday: gives you 3 grapes or 3 spoons when asked.
@@ -245,9 +245,9 @@ Once a week, tick **often**, **sometimes** or **not yet**. Every feelings answer
 
 ## Ask the family
 
-- "Have you heard her say whether two words sound the same at the end?"
-- "Does she point out M or S, or the first letter of her name, anywhere?"
-- "Have you seen her give someone the right number of something, like 3 crackers?"
+- "Have you heard them say whether two words sound the same at the end?"
+- "Do they point out M or S, or the first letter of their name, anywhere?"
+- "Have you seen them give someone the right number of something, like 3 crackers?"
 
 ## Record
 

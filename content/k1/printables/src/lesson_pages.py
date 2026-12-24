@@ -14,7 +14,7 @@ import argparse, glob, json, math, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from k1print import (new_pdf, footer, picture, cut_box, dashed_line, start_dot,  # noqa: E402
+from k1print import (new_pdf, footer, tally_x, picture, cut_box, dashed_line, start_dot,  # noqa: E402
                      big_char, dots, shape, grid_cells, emoji_png, page_size,
                      PICTURES, COLORS, INK, SOFT, LIGHT, MARGIN)
 from reportlab.lib.colors import HexColor, white  # noqa: E402
@@ -42,6 +42,7 @@ CHILD, CHILD_B = "Child", "Child-Bold"
 CHILD_MIN = 24
 PARENT_MIN = 12      # gray lines for the grown-up on the activity area
 FOOT_ROW = 32   # baseline of k1print.footer (k1print.FOOT_Y)
+FOOT_LINE = 13  # a second tally line sits this far above it, and the activity area moves up as much
 # Picture names taken out of pictures-k1.json because the picture showed something else.
 # They are never drawn as a picture (not even from the K2 library): a labelled box instead.
 REMOVED_PICS = {"mat", "rug", "mop", "bun", "wagon", "watering-can", "watering can", "whistle", "man",
@@ -408,17 +409,17 @@ def tally_width(sid):
 
 def page_footer(c, lesson_id, text=None, skill_ids=None):
     """k1print.footer with the 3-box tally (on their own / a little help / not yet) for each skill.
-    Two skills that do not fit on one line go on two lines, the second just above the first."""
+    Two skills that do not fit on one line go on two lines. Returns the extra height that takes."""
     w, _ = page_size(c)
     sids = [str(s) for s in (skill_ids or []) if str(s).strip()][:2]
     right = pdfmetrics.stringWidth(text, "K1", 8) + 12 if text else 0
-    if len(sids) < 2 or MARGIN + 90 + sum(tally_width(s) for s in sids) <= w - MARGIN - right:
+    if len(sids) < 2 or tally_x(lesson_id) + sum(tally_width(s) for s in sids) <= w - MARGIN - right:
         footer(c, lesson_id, text, skill_ids=sids or None)
-        return
+        return 0
     # first skill on the upper line, second on the footer line, so they read top to bottom
     footer(c, lesson_id, text, skill_ids=sids[1:2])
-    y = FOOT_ROW + 11
-    x = MARGIN + 90
+    y = FOOT_ROW + FOOT_LINE
+    x = tally_x(lesson_id)
     c.setFont("K1", 8); c.setFillColor(SOFT); c.setStrokeColor(SOFT)
     c.drawString(x, y, sids[0])
     x += pdfmetrics.stringWidth(sids[0], "K1", 8) + 6
@@ -427,6 +428,7 @@ def page_footer(c, lesson_id, text=None, skill_ids=None):
         c.drawString(x + 9, y, lab)
         x += 13 + pdfmetrics.stringWidth(lab, "K1", 8)
     c.setFillColor(INK); c.setStrokeColor(INK)
+    return FOOT_LINE
 
 
 def soft_box(c, x, y, w, h, color=None, fill=None, width=1.5, radius=12, dash=None):
@@ -2059,7 +2061,7 @@ def draw_element(c, el, box, ctx, scale=1.0, bottom=False, item=None):
                 s *= 0.78
             py = (y + 4) if bottom else y + (h - s) / 2 - (s * 0.14 if hat else 0)
             draw_pic(c, name, x + (w - s) / 2, py, s, ctx, rot)
-            if hat:  # a hat of that shape sitting on the head, white so she can color it
+            if hat:  # a hat of that shape sitting on the head, white so your child can color it
                 hs = s * 0.42
                 draw_shape(c, hat, x + w / 2, py + s * 0.92 + hs * 0.32, hs, white, ctx, width=3)
     elif kind == "empty":
@@ -2300,9 +2302,14 @@ def draw_item(c, d, box, ctx, border=False, caption=True, task=True):
 
 # ----------------------------------------------------------------------------- layouts
 
+def foot_top():
+    """Lowest line the activity area may use: just above the footer, which has one or two lines."""
+    return MARGIN + 16 + getattr(area, "foot", 0)
+
+
 def area(c, top):
     w, h = page_size(c)
-    b = MARGIN + 16 + getattr(area, "extra", 0)
+    b = foot_top() + getattr(area, "extra", 0)
     return MARGIN, b, w - 2 * MARGIN, top - b
 
 
@@ -2312,7 +2319,7 @@ def cut_strip(c, cuts, ctx):
     cuts = cuts[:8]
     n = len(cuts)
     sh = 108
-    y0 = MARGIN + 16
+    y0 = foot_top()
     cw = (w - 2 * MARGIN - 8 * (n - 1)) / n
     s = min(cw, sh)
     for i, it in enumerate(cuts):
@@ -2555,7 +2562,7 @@ def lay_cutout(c, items, top, ctx, page):
     x, y, w, h = area(c, top)
     pw, _ = page_size(c)
     c.setFont("K1", 9); c.setFillColor(SOFT)
-    c.drawCentredString(pw / 2, MARGIN + 12, "\u2702 Grown-up cuts on the dashed lines. Cardstock works best.")
+    c.drawCentredString(pw / 2, foot_top() - 4, "\u2702 Grown-up cuts on the dashed lines. Cardstock works best.")
     c.setFillColor(INK)
     n = len(items)
     cols = page.get("columns") or page.get("cols")
@@ -2578,7 +2585,7 @@ def lay_cutout(c, items, top, ctx, page):
         draw_item(c, dict(it), (cx0 + 6, cy0 + 6, cw - 12, ch - 12), ctx, task=False)
     if tks:
         c.setFont("K1", 9); c.setFillColor(SOFT)
-        c.drawCentredString(pw / 2, MARGIN + 23, ("Then: " + "; ".join(tks))[:120]); c.setFillColor(INK)
+        c.drawCentredString(pw / 2, foot_top() + 7, ("Then: " + "; ".join(tks))[:120]); c.setFillColor(INK)
 
 
 def mat_text(c, text, x, y, w, h):
@@ -2632,7 +2639,7 @@ def mat_cell(c, it, box, ctx, idx=0):
             draw_side(c, {"color": col}, (x, y + h * 0.68, w, h * 0.3), ctx)
         return
     if set(keys) <= {"picture", "count"} and not sides and not text:
-        # a sorting zone: the picture(s) at the top, open space below for her objects
+        # a sorting zone: the picture(s) at the top, open space below for your child's objects
         hd = min(h * 0.32, 160)
         draw_side(c, hdr, (x, y + h - hd, w, hd), ctx)
         return
@@ -2941,7 +2948,7 @@ def lay_freedraw(c, items, top, ctx, page):
             st = it["stroke"][0] if isinstance(it["stroke"], list) and it["stroke"] else it["stroke"]
             ah = yy - fb - 6
             if it.get("model") or it.get("model_lines"):
-                # your model on the left, her own space with only a start dot on the right
+                # your model on the left, your child's own space with only a start dot on the right
                 bw2, bh2 = max(20, (w - 100) / 2), max(20, ah)
                 lx = x + w / 4 - bw2 / 2
                 rx = x + 3 * w / 4 - bw2 / 2
@@ -3099,10 +3106,10 @@ def render_lesson(lesson_id, spec, out_path, ctx, title_fallback="", meta=None):
         top = my_header(c, title, lesson_id, note=txt(note) if note else None,
                         child=txt(child) if child else None)
         ctx.bottom = 0
+        area.foot = page_footer(c, lesson_id, f"page {k} of {len(plan)}" if len(plan) > 1 else None, sk)
         cuts = page.get("cut_outs") or page.get("cutouts") or page.get("cut_pieces")
         if isinstance(cuts, list) and cuts:
             ctx.bottom = cut_strip(c, cuts, ctx)
-        page_footer(c, lesson_id, f"page {k} of {len(plan)}" if len(plan) > 1 else None, sk)
         try:
             if not ctx.bottom:
                 area.extra = 0
@@ -3114,7 +3121,7 @@ def render_lesson(lesson_id, spec, out_path, ctx, title_fallback="", meta=None):
             x, y, w, h = area(c, top)
             c.setFillColor(white); c.rect(x, y, w, h, stroke=0, fill=1); c.setFillColor(INK)
             fallback_box(c, x, y, w, h, f"{layout} page", ctx, f"error {e}")
-        area.extra = 0
+        area.extra = area.foot = 0
         c.showPage()
     c.save()
     return len(plan)

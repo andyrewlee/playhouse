@@ -9,14 +9,14 @@
 
 ## Why this matters
 
-When {{child_name}} deals out "one for you, one for me," they are matching one to one, and when they check the plates they are comparing two groups: same, or not the same. Emptying the bowl gives meaning to "none" and "all gone," the first step toward zero. This builds toward the Common Core Kindergarten standard to tell whether one group has more, fewer or the same as another (K.CC.C.6). Equal shares are a 1st grade standard. In K2 they share about 9 among two or more people.
+When {{child_name}} deals out "one for you, one for me," they are matching one to one, and when they check the plates they are comparing two groups: same, or not the same. Emptying the bowl gives meaning to "none" and "all gone," the first step toward zero. This builds toward the Common Core Kindergarten standard to tell whether one group has more, fewer or the same as another (K.CC.C.6). Equal shares are a 1st grade standard. In Pre-K 4 they share about 9 among two or more people.
 
-Adding and taking with tiny sets starts without words at age 3, and comparing starts with seeing "more" in very different groups, then matching one to one. Matching is a K2 step, so you do it together. Counting and naming real, visible things is the parent talk most linked to knowing what numbers mean, and family math ideas build it into cooking and meals.
+Adding and taking with tiny sets starts without words at age 3, and comparing starts with seeing "more" in very different groups, then matching one to one. Matching is a Pre-K 4 step, so you do it together. Counting and naming real, visible things is the parent talk most linked to knowing what numbers mean, and family math ideas build it into cooking and meals.
 
 ## Materials
 
 - 2 small plates and a bowl.
-- 4 or 6 snack pieces your child has eaten safely before. Good choices: pieces of a soft cracker, small soft fruit slices like banana, or dry cereal rings.
+- 4 or 6 snack pieces your child has eaten safely before. Good choices: pieces of a soft cracker, banana slices cut into small pieces, or dry cereal rings.
 - Practice version: apple counters (to print) or blocks.
 - A teddy as your child's sharing partner.
 - The printable (to print) and 4 to 6 counters to place on it.
@@ -78,7 +78,7 @@ Sit beside your child. No screen today? Do it again with the counters.
 
 When 4 is easy, play again with 6.
 
-**Printable.** Your child shares counters onto the plates, then checks each pair: same?
+**Printable.** In the top boxes, your child shares counters onto the plates, one here, one there. In the other two, they look at the plates and tell you: same, or not the same?
 
 ### 5. Talk about it (1-2 min, sessions A and B)
 

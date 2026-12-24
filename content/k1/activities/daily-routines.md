@@ -1,8 +1,8 @@
-# K1 daily routines (all year)
+# Pre-K 3 daily routines (all year)
 
-These routines run every day, all year, around the two short daily sessions (one literacy, one math). None of them needs a lesson plan. They are the small, repeated moments that do much of the teaching at age 3: the book of the week on the couch, counting socks, a few minutes of scribbling, a song in the car, the unit's movement game before dinner, and a calm breath when feelings get big.
+These routines run every day, all year, around the one short sitting a day. None of them needs a lesson plan. They are the small, repeated moments that do much of the teaching at age 3: the book of the week on the couch, counting socks, a few minutes of scribbling, a song in the car, the unit's movement game before dinner, and a calm breath when feelings get big.
 
-## The shape of a K1 day
+## The shape of a Pre-K 3 day
 
 **Move a lot.** For ages 3 to 4, the World Health Organization recommends at least 180 minutes of physical activity a day, spread through the day, with at least 60 minutes of energetic play, and not being strapped in or kept sitting for more than an hour at a time. US guidance for ages 3 to 5 is "active throughout the day". That sounds like a lot, but it adds up: a morning walk, park time, chasing games, dancing, helping carry the groceries.
 
@@ -18,10 +18,10 @@ This is one way a day can look. Move the pieces around to fit your family.
 |---|---|---|
 | Morning | Count spoons, berries or cereal at breakfast | 2 to 3 min |
 | Morning | Outdoor play: walk, park, yard, chasing games | 45 to 60 min, lots of it energetic |
-| Late morning | **Literacy session** (4 to 5 days a week): warm-up with the unit's movement game and the 10-second feelings check-in, then the lesson part or review games for today | 10 to 15 min |
+| Late morning | **The day's sitting** (4 to 5 days a week; reading and talking on Monday and Tuesday, math on Wednesday and Thursday): warm-up with the unit's movement game and the 10-second feelings check-in, then today's lesson part, or games on Friday | 10 to 15 min |
 | Before nap | Book of the week, then a calm song | 10 to 15 min |
 | Afternoon | Free play: blocks, puzzles, pretend play, art, with 2 to 5 minutes of drawing or scribbling | as long as your child likes |
-| Afternoon | **Math session** (4 to 5 days a week), same warm-up | 10 to 15 min |
+| Afternoon | A second sitting, only if your child wants more: two or three short review games | 10 to 15 min |
 | Late afternoon | More outdoor or active play; helping with chores (count socks, sort laundry) | 30 to 60 min |
 | Dinner | Shape and position talk while setting the table | woven in |
 | Bath | Counting songs and rhymes; cups for pouring | woven in |
@@ -56,11 +56,11 @@ On each page or two:
 3. **Expand:** say back what your child said, with a little more. They say "dog". You say "Yes, a big brown dog, running fast."
 4. **Repeat:** ask your child to say the longer version, or come back to it on the next read.
 
-### The K1 prompts (part of CROWD)
+### The Pre-K 3 prompts (part of CROWD)
 
-CROWD names five kinds of prompts. At K1, use the first three. Recall ("What happened in the story?") and distancing ("Remember when we...?") are mostly for age 4 and up, so they wait for K2.
+CROWD names five kinds of prompts. At Pre-K 3, use the first three. Recall ("What happened in the story?") and distancing ("Remember when we...?") are mostly for age 4 and up, so they wait for Pre-K 4.
 
-| Prompt | What it is | K1 example |
+| Prompt | What it is | Pre-K 3 example |
 |---|---|---|
 | **C**ompletion | Leave out a word at the end of a line and let your child fill it in | "Twinkle, twinkle, little star, how I wonder what you..." (your child says *are*) |
 | **O**pen-ended | Ask about the picture with no one right answer | "Tell me what's happening here." |
@@ -124,7 +124,7 @@ Once in each unit, on a page where a character's face shows a feeling, stop and 
 - Touch each thing as you count, and say the last number again: "1, 2, 3. Three apples." That last number is the "how many".
 - Keep it light. One or two counting moments at a meal is enough. If your child doesn't want to count, count yourself and move on.
 - Don't turn it into a quiz. "Let's count" works better than "How many are there? Come on, count."
-- Stop at 10 objects. Counting larger sets is for K2.
+- Stop at 10 objects. Counting larger sets is for Pre-K 4.
 
 ---
 
@@ -134,7 +134,7 @@ Once in each unit, on a page where a character's face shows a feeling, stop and 
 
 **Why:** Block building and other spatial play at age 3 go along with early math, and children whose parents used fewer spatial words did less well on these skills. Spatial skills can be trained, and the gains last. In guided play, you set up the play, follow your child's lead and nudge with questions, which helped preschoolers learn shapes better than being told.
 
-**K1 words to use often:**
+**Pre-K 3 words to use often:**
 - Shapes: circle, square, triangle, and the word rectangle. Point out corners, sides, round and pointy.
 - Position: in, on, under, next to, behind, in front of. Also up, down, top, bottom, over, around.
 - Size: big, little, bigger, smaller, long, short, tall, heavy, light.
@@ -214,7 +214,7 @@ Once in each unit, on a page where a character's face shows a feeling, stop and 
 - **Say: "Five little ducks went out one day. How many fingers? Five!"**
 - **Say: "You remembered the whole song!"**
 
-**Tip:** Rhymes are for enjoying and joining in. At K1 your child doesn't need to make up their own rhymes. If they do, delight in it, real words or silly ones.
+**Tip:** Rhymes are for enjoying and joining in. At Pre-K 3 your child doesn't need to make up their own rhymes. If they do, delight in it, real words or silly ones.
 
 ---
 
@@ -222,7 +222,7 @@ Once in each unit, on a page where a character's face shows a feeling, stop and 
 
 **What:** A few minutes of drawing, scribbling or painting in play, most days. This is separate from the pre-writing lessons and needs no plan.
 
-**Why:** The right dose at 3 is 2 to 5 minutes of mark-making inside play, most days. New strokes grow from big movements to small ones, in the order vertical line, horizontal line, circle, then cross around age 4, and scribbles are how your child gets there. Letter writing waits for K2.
+**Why:** The right dose at 3 is 2 to 5 minutes of mark-making inside play, most days. New strokes grow from big movements to small ones, in the order vertical line, horizontal line, circle, then cross around age 4, and scribbles are how your child gets there. Letter writing waits for Pre-K 4.
 
 **How:**
 - Use big paper (the back of wrapping paper, a paper grocery bag cut open) taped to a wall or the table, or chalk on the sidewalk. No lines on the paper.
@@ -263,7 +263,7 @@ Each unit has one movement game. Use it as the warm-up of every session in that 
 | 7 | 25 to 28 | freeze dance with a picture pose card | Show a picture pose card (pose-cards, or a stick figure you drew) before the music stops. | Change the card each round, show it while the music plays, then hide it: your child remembers the pose. |
 | 8 | 29 to 32 | Red Light, Green Light where your child holds the cards | Your child holds the red and green stop-go-cards and you are the walker. | Your child decides when to switch, and checks that you stop right away. Then swap back. |
 
-**The "about 4 of 5" rule.** Watch their last 5 rounds. If they got about 4 of them right, step up one small notch. If they miss 2 in a row, step back to the easier version and stay there for a while. Raising the challenge only after steady success is the part that matters. Swapping what a signal means partway through a game, and "do the opposite" games, are for K2.
+**The "about 4 of 5" rule.** Watch their last 5 rounds. If they got about 4 of them right, step up one small notch. If they miss 2 in a row, step back to the easier version and stay there for a while. Raising the challenge only after steady success is the part that matters. Swapping what a signal means partway through a game, and "do the opposite" games, are for Pre-K 4.
 
 
 ### Freeze Dance
@@ -286,7 +286,7 @@ Each unit has one movement game. Use it as the warm-up of every session in that 
 **Say: "Green light, go! Red light, stop!"** **Say: "You stopped right on red, even when you were running fast."**
 
 - **Easier:** Hold up a big green or red paper circle along with your words. Walk instead of run.
-- **Harder (later in the year):** Use new colors, which is the Red Light, Purple Light idea: "Purple means stop, orange means go." Swapping what the colors mean partway through is a K2 skill; at K1 keep the meanings the same for the whole game.
+- **Harder (later in the year):** Use new colors, which is the Red Light, Purple Light idea: "Purple means stop, orange means go." Swapping what the colors mean partway through is a Pre-K 4 skill; at Pre-K 3 keep the meanings the same for the whole game.
 
 ### Copy Me, then Simon Says
 
@@ -365,14 +365,14 @@ Don't say "don't cry" or "it's not a big deal". Feelings are allowed; some actio
 
 ### Flower-and-candle breathing (units 1 and 2)
 
-**What:** One slow breath you practice together, **once a day while your child is calm**, for less than a minute. It is the K1 belly-breathing move. The calm-cards set has a flower-and-candle card and the Turtle step cards.
+**What:** One slow breath you practice together, **once a day while your child is calm**, for less than a minute. It is the Pre-K 3 belly-breathing move. The calm-cards set has a flower-and-candle card and the Turtle step cards.
 
 **How:**
 1. Hold up one finger as a "flower". **Say: "Smell the flower."** Breathe in slowly through your nose.
 2. Hold up another finger as a "candle". **Say: "Blow out the candle."** Breathe out slowly through your mouth.
 3. Do 3 slow breaths together. Then go on with your day.
 
-Practice it at a calm time, like bedtime or after a story. A breath that is practiced calm is much easier to use upset. When your child is upset, do it with them; at K1 they won't do it alone yet, and that's expected.
+Practice it at a calm time, like bedtime or after a story. A breath that is practiced calm is much easier to use upset. When your child is upset, do it with them; at Pre-K 3 they won't do it alone yet, and that's expected.
 
 ### The Turtle Technique (from unit 3)
 
@@ -387,7 +387,7 @@ Practice it at a calm time, like bedtime or after a story. A breath that is prac
 **How to teach it:**
 - Tell the turtle story: a little turtle gets mad when his tower falls. He stops, tucks into his shell, takes 3 breaths, and comes out calm. Act it out with a stuffed animal.
 - **Practice when your child's calm, once a day, for less than a minute.** Play "turtle" at bedtime: tuck, three breaths, come out.
-- In a real upset, you do it with your child: name the feeling, then "Let's be a turtle." At K1 they won't do this alone yet, and that's expected: calming down alone in a meltdown is on the K1 "not yet" list.
+- In a real upset, you do it with your child: name the feeling, then "Let's be a turtle." At Pre-K 3 they won't do this alone yet, and that's expected: calming down alone in a meltdown is on the Pre-K 3 "not yet" list.
 
 **What to say:**
 - **Say: "Let's be turtles. Stop, tuck in, and take three big breaths."**
@@ -396,7 +396,7 @@ Practice it at a calm time, like bedtime or after a story. A breath that is prac
 
 **Make it easier:** Use only "smell the flower, blow out the candle" with a hug.
 
-**Make it harder:** After your child comes out of their shell, ask, "What's the problem?" and help them say it in words. Saying the problem in words is the second problem-solving step, and K1 uses only the first two steps, with you acting them out.
+**Make it harder:** After your child comes out of their shell, ask, "What's the problem?" and help them say it in words. Saying the problem in words is the second problem-solving step, and Pre-K 3 uses only the first two steps, with you acting them out.
 
 ---
 
@@ -408,4 +408,4 @@ Practice it at a calm time, like bedtime or after a story. A breath that is prac
 
 ## Watching your child grow
 
-Every 4 to 6 weeks, notice (don't test) whether your child can follow a 2-step direction, stop when the music stops, wait a few seconds for a turn with a reminder, stay with an activity for a few minutes, sort by one feature, and keep a pretend role for a little while. These come from the K1 observation checklist. Children vary a lot from day to day. If you are worried about their development, talk with their pediatrician; asking early is always fine.
+Every 4 to 6 weeks, notice (don't test) whether your child can follow a 2-step direction, stop when the music stops, wait a few seconds for a turn with a reminder, stay with an activity for a few minutes, sort by one feature, and keep a pretend role for a little while. These come from the Pre-K 3 observation checklist. Children vary a lot from day to day. If you are worried about their development, talk with their pediatrician; asking early is always fine.

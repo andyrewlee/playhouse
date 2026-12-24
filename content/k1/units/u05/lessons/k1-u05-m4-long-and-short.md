@@ -9,7 +9,7 @@
 
 ## Why this matters
 
-This is measurement: comparing how long things are. In Unit 3 your child compared big and little. Today they learn that "long" is its own kind of size, and that a fair comparison starts both things at the same line. Children usually notice length first, then learn to line two things up to compare them, then compare with a string, and later measure with units laid end to end. In Kindergarten this becomes the Common Core Kindergarten standards to describe things that can be measured, like length (K.MD.A.1), and to compare two objects directly (K.MD.A.2).
+This is measurement: comparing how long things are. In Unit 3 your child compared big and little. Today they learn that "long" is its own kind of size, and that a fair comparison starts both things at the same line. Children usually notice length first, then learn to line two things up to compare them, then compare with a string, and later measure with units laid end to end. In Kindergarten this becomes the Common Core standards to describe things that can be measured, like length (K.MD.A.1), and to compare two objects directly (K.MD.A.2).
 
 Children's math grows in a predictable order, so each activity is pitched at the next step. Play with a light adult nudge beat direct teaching for early math, with the grown-up setting up the play and asking questions without taking over. So today your child does the lining up themselves.
 
@@ -48,7 +48,7 @@ Hold up teddy, shivering, next to the scrunched-up pile of scarves.
 
 ### 3. Screen time (3-5 min, never over 7), session A
 
-Sit beside your child with two strips. Line up your real strips when the app lines up its pictures. If you skip the screen, give them two snake strips, not lined up. They push them to the snow line and say which is longer. Then try "the trick" from Play it.
+Sit beside your child with two strips. Line up your real strips at the snow line too. If you skip the screen, give them two snake strips, not lined up. They push them to the snow line and say which is longer. Then try "the trick" from Play it.
 
 ### 4. Play it (5-8 min, off screen), session B
 
@@ -65,7 +65,7 @@ When every customer is wrapped up, the shop closes and your child rings the bell
 
 **Long and short hunt.** Give your child a spoon. **Say: Can you find something longer than the spoon?** They bring things back and line each one up with the spoon at the snow line. **Say: Is it longer or shorter? How do you know?**
 
-**Long and Short page.** For each pair, your child runs their finger from the start line to the end of each picture and colors the longer one. End with real things: line up their shoe and yours. **Say: Whose shoe is longer?**
+**Long and Short page.** For each pair, your child runs their finger from the start line to the end of each picture and marks the longer one with a crayon. End with real things: line up their shoe and yours. **Say: Whose shoe is longer?**
 
 ### 5. Talk about it (1-2 min), sessions A and B
 

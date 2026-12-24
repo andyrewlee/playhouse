@@ -1,25 +1,27 @@
 # End-of-Kindergarten readiness check
-*Kindergarten · all 88 Common Core standards · 4 days · one-on-one*
+*Kindergarten · all 88 Common Core standards, plus science and history · 6 days · one-on-one*
 
-Child's name: ______________________   Dates: Math day 1 ______  Math day 2 ______  English day 1 ______  English day 2 ______
+Child's name: ______________________   Dates: Math day 1 ______  Math day 2 ______  English day 1 ______  English day 2 ______  Science day 1 ______  History day 1 ______
 
 ## What this is for
 This check looks at every one of the 88 Common Core Kindergarten standards (ELA and Math) in one friendly round of games at the end of Kindergarten. It answers one question: are they ready for 1st grade, and if a few things are still wobbly, what should you play over the summer? It is not a test and there is no pass or fail. Most children are secure on most standards and developing on a few, and that is completely normal.
 
-Science, history and Thinking Like a Computer are not in it. Each of those units ends with its own check. If one of them was a while ago, ask two or three of its unit check items again now and see what stuck.
+There is also one short day of science and one of history. These two days don't decide whether your child is ready for 1st grade. They show what stuck and what's worth another look. Thinking Like a Computer is extra, and it isn't in this check: its unit ends with its own.
 
-**When:** After the last units (around weeks 33 to 34), or whenever they have finished Kindergarten. Spread the 4 days over 1 to 2 weeks, one day of the check at a time.
+**When:** After the last units (around weeks 33 to 34), or whenever they have finished Kindergarten. Spread the 6 days over 2 weeks or so, one day of the check at a time.
 
 ## How to split it
 
-Today gives this check 4 days: 2 for the math, after the last math unit, and 2 for the English, after the last English unit. Each day below takes about 40 minutes or less. The sections mark good places to stop for a rest.
+Today gives this check 6 days: 2 for the math, after the last math unit, 2 for the English, after the last English unit, and 2 for science and history, after the last of those units. Each math and English day takes about 40 minutes or less. Science and history take about 15 minutes each. The sections mark good places to stop for a rest.
 
 - **Math day 1:** items 1.01 to 1.24, 1.M1 and 1.M2 (numbers, counting, adding and subtracting).
 - **Math day 2:** items 2.01 to 2.11, 2.M1 and 2.M2 (shapes, measuring and sorting).
 - **English day 1:** items 3.01 to 3.23, 3.M1, 3.M2, 4.01 to 4.13 and 4.M1 (letters, sounds and reading, then a story and a poem).
 - **English day 2:** items 2.12 to 2.21, 4.14 to 4.36 and 4.M2 (word play, fact texts, writing and talking).
+- **Science day 1:** items 5.01 to 5.06 (pushes, weather, sunshine and what living things need).
+- **History day 1:** items 5.07 to 5.12 (deciding together, maps, places, and then and now).
 
-Do the English days in order, so reading is fresh. The items below are in four sections, numbered 1 to 4. English day 1 and day 2 each use two of them.
+Do the English days in order, so reading is fresh. The items below are in five sections, numbered 1 to 5. English day 1 and day 2 each use two of them. Science and history share section 5.
 
 ## How to run it
 - Call each day a game day, never a test. Sit side by side. Have a snack and water handy. No stickers or prizes are needed: after each event, name what they did ('You touched each one as you counted!').
@@ -1252,6 +1254,156 @@ After reading Sea Turtles: 'Let's sort foods. If sea turtles eat it, put a count
   - ☐ **1**: Gets one of the two parts on their own, or both with one hint.
   - ☐ **0**: Not yet, even with a hint.
 
+## Section 5: Science and history
+*About 30 minutes in all: science about 15, history about 15. Play each part as a 'detective day'. Your child looks for clues, tells you what they think and shows you why.*
+
+**Break point:** Science (items 5.01 to 5.06) and history (5.07 to 5.12) are for two different days.
+
+These scores don't count toward 'ready for 1st grade'. They show what stuck and what's worth another look. Your child can tell, point, act or draw. Any answer with the same idea counts, in their own words.
+
+**What you need:**
+- ☐ Science: a plastic lid, a sheet of paper and a table with nothing on it
+- ☐ Science: a ball, a tray or big flat book, 3 more books and a towel or cloth
+- ☐ Science: paper with the two weather rows drawn on it (item 5.03)
+- ☐ History: 3 stuffed animals or toys
+- ☐ History: paper and crayons, with the drawings for items 5.09, 5.10 and 5.12 made before you start (quick sketches are fine)
+
+### Part A: science
+
+**5.01** `K-PS2-1`  
+Lay a sheet of paper flat on a table, about two hand-lengths from the edge where your child stands. Give them a plastic lid. 'Slide the lid with one push so it stops on the paper. You get four tries.' After each try: 'What will you change next time?' Then move the paper to the far side of the table: 'What kind of push now?'
+- *You need:* a plastic lid, a sheet of paper, a table with nothing on it
+- *Your child:* Changes the push to fit how far the lid must go.
+- *Answer:* Goes softer after the lid slides past the paper, and harder or straighter after it stops short or goes off to the side. For the far paper they say a bigger push. Landing on the paper isn't needed; what counts is that each miss changes the next push. The usual slip is to push as hard as they can every time.
+- *Score (tick one):*
+  - ☐ **2**: Changes the push to fit the miss, and says a bigger push for the far paper.
+  - ☐ **1**: Does one of the two, or both with one hint.
+  - ☐ **0**: Pushes the same way every time.
+- *If not yet:* Go back to Pushes and pulls, lesson 2, Big push, little push (k3-s01-l02). Then play for a few minutes most days: Lid shuffle: slide a lid to a new spot on the table, and say 'softer' or 'harder' before each push. Try this one again in about three weeks.
+
+**5.02** `K-PS2-2`  
+Prop one end of a tray or a big flat book on three books to make a slide. Let a ball roll down it and across the floor. 'This ball comes down too fast. Change the slide so the ball comes out slower. Then test it. How can you tell if your idea worked?'
+- *You need:* a tray or big flat book, 3 more books, a ball, a towel or cloth
+- *Your child:* Changes a slope to slow a ball, then tests the change.
+- *Answer:* Makes the slide less steep, such as by taking a book away, or puts something on it that slows the ball, such as a towel. Then they roll the ball again and tell what they saw: it took longer, or it didn't go as far. Catching the ball with a hand stops it, but it doesn't change the slide, so ask for another idea.
+- *Score (tick one):*
+  - ☐ **2**: Makes a change that fits, tests it and tells how they know if it worked.
+  - ☐ **1**: Makes a change but tells how it worked only after a hint.
+  - ☐ **0**: Doesn't change the slide, even with a hint.
+- *If not yet:* Go back to Pushes and pulls, lesson 4, Build a ball run (k3-s01-l04). Then play for a few minutes most days: Fast slide, slow slide: raise or lower the tray, guess which way will be faster, and try both. Try this one again in about three weeks.
+
+**5.03** `K-ESS2-1`  
+Draw two rows of five boxes. In the top row draw rain, rain, cloud, rain, rain. In the bottom row draw sun, sun, cloud, sun, rain. 'Imagine two towns. This row is five days of weather in Pim. This row is five days in Tolly. We want to go for a dry day at the park. Which town would you pick? How do you know? Will it be dry for sure?'
+- *You need:* paper, a pencil or crayons
+- *Your child:* Reads two weather charts and uses the pattern to choose.
+- *Answer:* Tolly, the bottom row. It had rain on only one day, and Pim had rain on four. It isn't sure to be dry: Tolly had one rainy day, so it could rain again. 'Tolly, because it's mostly sunny' is a full reason. Picking the name they like best isn't one.
+- *Score (tick one):*
+  - ☐ **2**: Picks Tolly, uses the boxes as the reason and says it might still rain.
+  - ☐ **1**: Picks Tolly with a reason from the boxes, but says it will be dry for sure.
+  - ☐ **0**: Picks without using the boxes.
+- *If not yet:* Go back to Sun and weather, lesson 1, Our weather chart (k3-s02-l01). Then play for a few minutes most days: Five-box week: draw the weather in a box each day for five days, then ask 'Which kind came most? What do you think comes next?' Try this one again in about three weeks.
+
+**5.04** `K-PS3-1` + `K-PS3-2`  
+'In the morning, the metal slide at the playground was cool. It was a sunny day, and by lunch the slide was too hot to sit on. Nobody had touched it. What happened? What could people build so the slide stays cooler? How could they find out if it helped?'
+- *You need:* nothing (paper and crayons if they want to draw the idea)
+- *Your child:* Explains warming by the sun and plans a way to block it.
+- *Answer:* The sun shone on the slide and warmed it. People could build something that gets between the sun and the slide, such as a roof or a big cloth on poles. To find out, feel the slide with the shade and without it at the same time of day, or feel a shady part and a sunny part. (A grown-up tests hot metal, carefully.) 'It got hot because it was lunchtime' needs one more question: 'What was shining on it?'
+- *Score (tick one):*
+  - ☐ **2**: Says the sun warmed it, has an idea that blocks the sun and has a way to compare.
+  - ☐ **1**: Two of the three, or all three with one hint.
+  - ☐ **0**: One or none, even with a hint.
+- *If not yet:* Go back to Sun and weather, lesson 2, What sunshine warms (k3-s02-l02) and lesson 3, Make some shade (k3-s02-l03). Then play for a few minutes most days: Shade walk: find a shady spot, point to what makes the shade, and feel the ground in the sun and out of it. Skip anything that looks hot. Try this one again in about three weeks.
+
+**5.05** `K-LS1-1`  
+'A flat board was left lying on some green grass for a week. When we lift it, the grass under it is pale and yellow. The ground there is damp, just like the ground all around. What didn't that grass get? What should we do for it?' Then: 'A worm was living under the board, and it was fine. What does a worm need that grass doesn't?'
+- *You need:* nothing
+- *Your child:* Works out from clues what a plant is missing, and how animals are different.
+- *Answer:* Light. The ground was damp, so the grass had water. Take the board away so that the sun can reach the grass. The worm needs food to eat; grass makes its own food with light. The usual first guess is water, so ask 'Was the ground dry?'
+- *Score (tick one):*
+  - ☐ **2**: Says light, says to take the board off and says the worm needs food.
+  - ☐ **1**: Two of the three, or all three with one hint.
+  - ☐ **0**: One or none, even with a hint.
+- *If not yet:* Go back to What living things need, lesson 2, What plants and animals need (k3-s03-l02). Then play for a few minutes most days: Room service: name a plant or an animal, and your child takes its order: water, air, food to eat, light. Try this one again in about three weeks.
+
+**5.06** `K-ESS3-2` + `K-ESS3-3`  
+'We're planning a picnic at the lake tomorrow. The forecast says sunny in the morning, and thunderstorms from three o'clock. When should we go? What will we do if we hear thunder early? And how can we leave the lake as nice for the ducks as we found it?'
+- *You need:* nothing
+- *Your child:* Puts two units together: uses a forecast to plan, and takes care of a place.
+- *Answer:* Go in the morning and be home before three. If there's thunder, go inside a building or a car right away, even if it isn't raining yet, and not under a tree. For the ducks: any real action, such as taking all our trash home. The usual unsafe idea is to wait under a tree, so talk that one over today.
+- *Score (tick one):*
+  - ☐ **2**: Picks the morning, goes inside for thunder and has one way to care for the lake.
+  - ☐ **1**: Two of the three, or all three with one hint.
+  - ☐ **0**: One or none, even with a hint.
+- *If not yet:* Go back to Sun and weather, lesson 4, Storm coming (k3-s02-l04) and What living things need, lesson 4, Taking care of our place (k3-s03-l04). Then play for a few minutes most days: Forecast captain: look at tomorrow's forecast together, and your child picks one thing to do and one thing to bring. Try this one again in about three weeks.
+
+### Part B: history
+
+**5.07** `D2.Civ.9.K-2` + `D2.Civ.11.K-2`  
+Sit three toys in a circle. 'Bear and Duck want to play hide-and-seek. Rabbit wants to play tag, because his long ears always stick out when he hides. Bear says, "Let's just start!" What should they do first? How could they decide? How can they make it good for Rabbit too?'
+- *You need:* 3 stuffed animals or toys
+- *Your child:* Helps a group listen, then decide together.
+- *Answer:* First everyone gets a turn to talk, and the others listen to Rabbit's reason. Then any fair way: a vote (hide-and-seek wins, 2 to 1), taking turns with both games, or a new game they all like. For Rabbit: play tag next, or find him a bigger hiding place. If they stop at 'Hide-and-seek won', ask 'And how does Rabbit feel?'
+- *Score (tick one):*
+  - ☐ **2**: Has them listen first, gives a fair way and thinks of something for Rabbit.
+  - ☐ **1**: Two of the three, or all three with one hint.
+  - ☐ **0**: One or none, such as 'Bear picks'.
+- *If not yet:* Go back to Rules and helpers, lesson 4, Deciding together (k3-h01-l04). Then play for a few minutes most days: Talking spoon supper: whoever holds the spoon says what they'd like to do tomorrow and why, the next person says it back, and then you decide together. Try this one again in about three weeks.
+
+**5.08** `D2.Geo.1.K-2`  
+Sit in your kitchen with paper and crayons. 'A visitor has never been here. Draw them a map of our kitchen, so they can find a spoon.' When it's done: 'Show me with your finger how they walk from the door to the spoons. There's a banana on the counter. Should it go on the map? Why?'
+- *You need:* paper, crayons, your kitchen
+- *Your child:* Draws a useful map of a place they know and chooses what goes on it.
+- *Answer:* The door, the spoon drawer and at least two more big things, such as the sink and the table, are about where they belong, and the finger goes a way you could really walk. The banana stays off, because it will move or be eaten and it doesn't help you find a spoon. Wobbly shapes are fine. If something is drawn from the side, with legs, ask 'What would a bird see?'
+- *Score (tick one):*
+  - ☐ **2**: Things are in about the right places, the path works and the banana stays off for a reason.
+  - ☐ **1**: The map works after one hint, or only the banana part is missing.
+  - ☐ **0**: The things on the map don't match the room, even with a hint.
+- *If not yet:* Go back to My place on the map, lesson 1, A map of my room (k3-h02-l01). Then play for a few minutes most days: X marks the spot: hide a toy, mark an X on a quick map of the room, and your child finds it. Then swap. Try this one again in about three weeks.
+
+**5.09** `D2.Geo.3.K-2` + `D2.Geo.6.K-2`  
+Draw a make-believe map: a wide blue river along the bottom, and brown mountains with white tops along the top. Put a red dot beside the river and a green dot up in the mountains. 'This is a map of a make-believe place. Each dot is a village. In one village the houses stand on tall legs. In the other, people keep a sled by the door. Which is which? What on the map tells you? What did people make, and what was there before them?'
+- *You need:* paper, and blue, brown, red and green crayons
+- *Your child:* Uses the colors on a map to work out what two places are like.
+- *Answer:* The houses on tall legs are at the red dot: the river can rise, and the legs keep the houses dry. The sleds are at the green dot: the white on top of the mountains shows snow or ice. People made the houses and the sleds. Nature made the river, the mountains and the snow. If they choose by the color of the dot, ask 'What's near this dot?'
+- *Score (tick one):*
+  - ☐ **2**: Matches both villages with a reason from the map, and tells one thing people made and one thing nature made.
+  - ☐ **1**: Matches both, but needs a hint for the reason or for people and nature.
+  - ☐ **0**: Guesses, even with a hint.
+- *If not yet:* Go back to My place on the map, lesson 3, What is this place like? (k3-h02-l03) and lesson 4, Land, water and the globe (k3-h02-l04). Then play for a few minutes most days: Dot village: put a finger on any map or globe, say what is near it, and guess one thing that people there might make or do. Try this one again in about three weeks.
+
+**5.10** `D2.His.1.K-2` + `D2.His.9.K-2`  
+Draw a tall door frame. Low on it, make a line and write 'Rosa, 4'. Higher up make a line for 'Rosa, 5', and higher still one for 'Rosa, 7'. Read them aloud. 'We find these lines in a very old house. What do you see? What do you think they are? Which line was made first, and how do you know? How could we find out if we're right?'
+- *You need:* paper, a pencil
+- *Your child:* Reads a clue about the past, puts it in order and thinks of another clue.
+- *Answer:* I see lines, a name and numbers. I think somebody marked how tall Rosa was at 4, 5 and 7. The lowest line came first, because Rosa was the youngest and shortest then. To be more sure, look for another clue, such as a photo or a letter, or ask Rosa or someone who knew her. If they start at the top because we read from the top, ask 'How old was Rosa here?'
+- *Score (tick one):*
+  - ☐ **2**: Works out that they show Rosa growing, picks the lowest line as first with a reason and names another clue.
+  - ☐ **1**: Two of the three, or all three with one hint.
+  - ☐ **0**: One or none, even with a hint.
+- *If not yet:* Go back to Then and now, lesson 1, My own timeline (k3-h03-l01) and lesson 3, Clues from old things (k3-h03-l03). Then play for a few minutes most days: I see, I think: pick one old thing or photo at home, and take turns with one 'I see' and one 'I think, because'. Try this one again in about three weeks.
+
+**5.11** `D2.His.2.K-2` + `D2.His.4.K-2`  
+'About a hundred years ago, many farm houses had no electric lights. After dark, the family lit an oil lamp, and everybody sat close to it to read, sew and tell stories. What is different about our evenings? What is the same? If a child from that house pressed our light switch, what might they think? Why don't we feel that way?'
+- *You need:* nothing
+- *Your child:* Compares then with now, and sees something ordinary through another child's eyes.
+- *Answer:* Different: we press a switch, and every room can be bright. The same: families still read, talk and tell stories. The child might be amazed or want to press it again and again, because it was new to them. We don't notice it, because we do it every day. 'They'd be sad all the time with no lights' is the usual slip: ask 'Would you miss something you'd never seen?'
+- *Score (tick one):*
+  - ☐ **2**: One thing different, one thing the same, and a feeling with a reason.
+  - ☐ **1**: Two of the three, or all three with one hint.
+  - ☐ **0**: One or none, even with a hint.
+- *If not yet:* Go back to Then and now, lesson 4, A day long ago (k3-h03-l04). Then play for a few minutes most days: Visitor from long ago: one of you is a child from a hundred years ago, and the other shows them one thing in the house. Try this one again in about three weeks.
+
+**5.12** `D2.Civ.3.K-2` + `D2.Geo.3.K-2` + `D2.His.2.K-2`  
+Draw two maps of one make-believe street. Map 1, long ago: a road, a big tree, one house and a field. Map 2, now: the same road, tree and house, with a school where the field was and lots of cars on the road. 'These maps show one street, long ago and now. What changed? What stayed the same? What rule might people need now that they didn't need then? What is it for?'
+- *You need:* 2 sheets of paper, crayons
+- *Your child:* Puts all three history units together: reads two maps, finds change and thinks of a rule.
+- *Answer:* Changed: the field is gone, there's a school, and there are many cars. The same: the road, the tree and the house. A rule that fits the new street, such as 'cars go slowly by the school' or 'stop and look before you cross', and what it's for: keeping people safe. A rule that has nothing to do with the maps, such as 'share your toys', isn't enough. Ask 'What's on the street now that could hurt someone?'
+- *Score (tick one):*
+  - ☐ **2**: One change, one thing that stayed the same, and a rule that fits with its reason.
+  - ☐ **1**: Two of the three, or all three with one hint.
+  - ☐ **0**: One or none, even with a hint.
+- *If not yet:* Go back to Rules and helpers, lesson 1, A game with no rules (k3-h01-l01), My place on the map, lesson 2, My street and my town (k3-h02-l02) and Then and now, lesson 2, When my grown-ups were little (k3-h03-l02). Then play for a few minutes most days: Then and now street: on a walk, point to one thing and guess, 'Was this here when Grandma was little?' Try this one again in about three weeks.
+
 ## Record sheet
 
 | Item | Standard | Score | Notes |
@@ -1368,10 +1520,22 @@ After reading Sea Turtles: 'Let's sort foods. If sea turtles eat it, put a count
 | 4.35 | W.K.8 | ☐ 2 ☐ 1 ☐ 0 | |
 | 4.36 | W.K.6 | ☐ 2 ☐ 1 ☐ 0 | |
 | 4.M2 | RI.K.1 + K.MD.B.3 | ☐ 2 ☐ 1 ☐ 0 | |
+| 5.01 | K-PS2-1 | ☐ 2 ☐ 1 ☐ 0 | |
+| 5.02 | K-PS2-2 | ☐ 2 ☐ 1 ☐ 0 | |
+| 5.03 | K-ESS2-1 | ☐ 2 ☐ 1 ☐ 0 | |
+| 5.04 | K-PS3-1 + K-PS3-2 | ☐ 2 ☐ 1 ☐ 0 | |
+| 5.05 | K-LS1-1 | ☐ 2 ☐ 1 ☐ 0 | |
+| 5.06 | K-ESS3-2 + K-ESS3-3 | ☐ 2 ☐ 1 ☐ 0 | |
+| 5.07 | D2.Civ.9.K-2 + D2.Civ.11.K-2 | ☐ 2 ☐ 1 ☐ 0 | |
+| 5.08 | D2.Geo.1.K-2 | ☐ 2 ☐ 1 ☐ 0 | |
+| 5.09 | D2.Geo.3.K-2 + D2.Geo.6.K-2 | ☐ 2 ☐ 1 ☐ 0 | |
+| 5.10 | D2.His.1.K-2 + D2.His.9.K-2 | ☐ 2 ☐ 1 ☐ 0 | |
+| 5.11 | D2.His.2.K-2 + D2.His.4.K-2 | ☐ 2 ☐ 1 ☐ 0 | |
+| 5.12 | D2.Civ.3.K-2 + D2.Geo.3.K-2 + D2.His.2.K-2 | ☐ 2 ☐ 1 ☐ 0 | |
 
 ## Standard summary and the ready-for-1st-grade decision
 
-Add up each standard's points. Tick 'seen before' if you have also seen them do it on another day. Then mark S (secure), D (developing) or N (not yet).
+Add up each standard's points. Tick 'seen before' if you have also seen them do it on another day. Then mark S (secure), D (developing) or N (not yet). The science and history items (5.01 to 5.12) have no summary here: for any item at 0 or 1, use the 'If not yet' line under it.
 
 ### Counting and Cardinality
 **Ready for 1st grade when:** Ready when the four must-haves are secure and the rest are secure or developing, with no 'not yet'. Counting objects accurately and knowing how many is what 1st grade adding is built on. *Must be secure:* K.CC.A.1, K.CC.B.4a, K.CC.B.4b, K.CC.B.5.
@@ -2093,5 +2257,28 @@ Ready for 1st grade: every domain meets its 'ready' rule. If one or two domains 
 | L.K.5c | 2.20 |
 | L.K.5d | 2.21 |
 | L.K.6 | 4.29 |
+
+Science and history items check these codes. They are not part of the 88.
+
+| Standard | Items |
+|---|---|
+| K-PS2-1 | 5.01 |
+| K-PS2-2 | 5.02 |
+| K-ESS2-1 | 5.03 |
+| K-PS3-1 | 5.04 |
+| K-PS3-2 | 5.04 |
+| K-LS1-1 | 5.05 |
+| K-ESS3-2 | 5.06 |
+| K-ESS3-3 | 5.06 |
+| D2.Civ.9.K-2 | 5.07 |
+| D2.Civ.11.K-2 | 5.07 |
+| D2.Geo.1.K-2 | 5.08 |
+| D2.Geo.3.K-2 | 5.09, 5.12 |
+| D2.Geo.6.K-2 | 5.09 |
+| D2.His.1.K-2 | 5.10 |
+| D2.His.9.K-2 | 5.10 |
+| D2.His.2.K-2 | 5.11, 5.12 |
+| D2.His.4.K-2 | 5.11 |
+| D2.Civ.3.K-2 | 5.12 |
 
 Keep the one-page checklist in `k3-readiness-quick-checklist.md`.

@@ -24,7 +24,7 @@ About three-quarters of every session is review. Items come back on an expanding
 
 **Secure means:** 4 of their last 5 tries on their own, across at least 3 days that span a week or more, in at least 2 formats (for example the app and pointing in a book), including one success a week or more after the try before. A secure skill they miss on 2 separate days goes back to "developing". Record each try as on their own / a little help / not yet.
 
-## The 8 lessons in teaching order
+## The 9 lessons in teaching order
 
 **Week 17**
 - `k1-u05-l1` **Rhyme Finish.** You start a familiar rhyme and pause; your child fills in the rhyming word ("Rain, rain, go away, come again another... day!").
@@ -130,7 +130,8 @@ If one is still "not yet" by week 20, that is fine. It stays on the review list 
 - An apple and a toy or picture tiger (A and T keywords)
 - Crackers or crunchy cereal, and a zip bag
 - A baking tray with a thin layer of flour or salt
-- 3 craft sticks or straws
+- 3 craft sticks or straws, a clean sock (a different one for the robot puppet) and a few paper scraps
+- A shoe, a bowl and a yellow lid
 - White playdough
 - Short chunky crayons and a big sheet of plain paper to tape on a wall
 - Mittens or gloves in 2 colors

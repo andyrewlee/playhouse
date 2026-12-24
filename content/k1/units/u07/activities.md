@@ -14,7 +14,7 @@ Hands-on games for the Unit 7 lessons. Spring is a good time to take learning ou
 | 28 | k1-u07-l4 Draw and Tell | k1-u07-m4 Count to 10, Touch to 5 | 07 Garden Draw and Tell | 08 Ten Seeds in a Row, or 09 Hop the Garden Path |
 | 25 to 28 | | Number Road, once or twice a week | | 13 Number Road: Garden Path |
 
-**Week 27 has two math lessons.** k1-u07-m3 as sessions A and B on days 1 and 2, k1-u07-m5 on the next two days (snack time works well), and a math review session on day 5.
+**Week 27 has two math lessons.** Sort and Count (k1-u07-m3) comes first as usual. Fair Share Snack (k1-u07-m5) takes two more days (snack time works well), so this week runs a little longer. That is fine.
 
 Lines in bold that start with Say: are things you can say out loud. Stop while your child still wants more.
 
@@ -30,7 +30,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 - **Where:** indoors or outdoors
 - **Manipulative:** rhyme-cards (rhyming pairs plus non-rhyme pictures)
 
-**Why:** Picking which of two words rhymes is still rhyme judging, not rhyme making, so it fits K1. Two choices is the K1 limit; picking the odd one out of three is a K2 skill. Pictures hold the words in view so your child doesn't have to remember them, so use only pictures they name exactly as you do (cat, hat, frog, log, cake, snake, goat, boat, bee, tree). Running to the answer adds the big movement 3-year-olds need.
+**Why:** Picking which of two words rhymes is still rhyme judging, not rhyme making, so it fits Pre-K 3. Two choices is the Pre-K 3 limit; picking the odd one out of three is a Pre-K 4 skill. Pictures hold the words in view so your child doesn't have to remember them, so use only pictures they name exactly as you do (cat, hat, frog, log, cake, snake, goat, boat, bee, tree). Running to the answer adds the big movement 3-year-olds need.
 
 **Materials:** rhyme-cards, a flower pot or cup to be the "garden". Household option: a toy cat, a hat and a ball.
 
@@ -49,9 +49,9 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 - **Say: "Frog, log. They sound alike at the end!"**
 - **Say: "You sent me back! Cake and sun don't rhyme."**
 
-**Make it easier:** Put the two flowers close together. Say each word twice and stretch the ends: "fr-OG, l-OG."
+**Make it easier:** Put the two flowers close together. Say each word twice and stretch the ends: "fr-og, l-og."
 
-**Make it harder:** Odd one out, as a stretch only: lay out 3 flowers (two that rhyme and one that doesn't) and ask which one doesn't belong. Don't check this one; it is a K2 skill. Your child still only picks; they don't make rhymes.
+**Make it harder:** Odd one out, as a stretch only: lay out 3 flowers (two that rhyme and one that doesn't) and ask which one doesn't belong. Don't check this one; it is a Pre-K 4 skill. Your child still only picks; they don't make rhymes.
 
 **Safety:** Clear the floor before the bees fly. Walk, don't run, on a slippery floor.
 
@@ -146,7 +146,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 **Setup:** Put the pebbles in a pile. Stand side by side so "in front" means the same for both of you.
 
 **How to play:**
-1. The hider hides the gnome next to, behind or in front of one of the 3 places while the seeker covers your child's eyes.
+1. The hider hides the gnome next to, behind or in front of one of the 3 places while the seeker covers their own eyes.
 2. The hider gives one clue in words only: "The gnome is behind something!"
 3. The seeker gets a slow count of 10 to find it. Found? Say where it was ("Behind the bush!") and take a pebble.
 4. Swap jobs. When you seek, go to the wrong side once: "In front of the pot? No gnome!" Your child tells you where to look.
@@ -175,7 +175,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 - **Where:** indoors or outdoors; gross motor
 - **Manipulative:** sequence-cards (planting a seed)
 
-**Why:** Acting out a story with your child's whole body lets them show what happened before they have all the words for it. At K1, telling 1 or 2 things or acting the story out is the goal; retelling 3 events in order is a K2 skill, and most recall questions are for age 4 and up.
+**Why:** Acting out a story with your child's whole body lets them show what happened before they have all the words for it. At Pre-K 3, telling 1 or 2 things or acting the story out is the goal; retelling 3 events in order is a Pre-K 4 skill, and most recall questions are for age 4 and up.
 
 **Materials:** the planting-a-seed sequence-cards, an empty watering can, a scarf or towel to be the dirt.
 
@@ -197,7 +197,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 
 **Make it harder:** Act out a book you've read many times with toys as props, and ask, "What happened to the bear?" Any one or two things your child tells you is a success.
 
-**Safety:** Use an empty watering can indoors. Leave your child face out from under the scarf.
+**Safety:** Use an empty watering can indoors. Leave your child's face out from under the scarf.
 
 ---
 
@@ -247,7 +247,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 - **Where:** indoors or outdoors (clipboard)
 - **Manipulative:** none
 
-**Why:** Adults writing down a child's words shows your child that talk can become print; this is early writing done the K1 way, by drawing and telling. Drawing something real in front of them gives them plenty to say.
+**Why:** Adults writing down a child's words shows your child that talk can become print; this is early writing done the Pre-K 3 way, by drawing and telling. Drawing something real in front of them gives them plenty to say.
 
 **Materials:** paper, crayons, a clipboard or a hard book to lean on, a marker for you.
 
@@ -283,11 +283,11 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 - **Where:** indoors or outdoors
 - **Manipulative:** optional: counting-mats (10-circle line)
 
-**Why:** Counting a line of objects while touching each one builds one-to-one counting. At K1 your child says the number words to 10 and touch-counts about 5 on their own; counting 7 to 10 things is something you do together, as exposure.
+**Why:** Counting a line of objects while touching each one builds one-to-one counting. At Pre-K 3 your child says the number words to 10 and touch-counts about 5 on their own; counting 7 to 10 things is something you do together, as exposure.
 
 **Materials:** a cardboard egg carton or a row of 10 paper cups, soil, 10 big seeds (beans or sunflower seeds). Indoors without soil: 10 big pasta pieces or blocks.
 
-**Setup:** Cut the egg carton so it's one row, or line up the cups. You hold the seed packet.
+**Setup:** Cut the egg carton into its two rows of 6, set them end to end and use 10 of the cups. Or line up 10 paper cups. You hold the seed packet.
 
 **How to play:**
 1. Fill each cup with soil together.
@@ -303,7 +303,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 
 **Make it easier:** Use 5 cups. Hold your child's finger and touch together.
 
-**Make it harder:** Your child touch-counts 6 on their own, then you count on together to 10. Stop at 10; more comes in K2.
+**Make it harder:** Your child touch-counts 6 on their own, then you count on together to 10. Stop at 10; more comes in Pre-K 4.
 
 **Safety:** Dried beans and seeds are choking hazards and some are not safe to eat. You hand them out one at a time and put the rest away. Wash hands after soil.
 
@@ -377,7 +377,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 
 **Make it harder:** Use 6 pieces, and on another day share between 3 plates if your child asks (you, them and Teddy). Keep the total at 6 or fewer.
 
-**Safety:** Cut round foods into small pieces, have your child sit to eat, and check for allergies.
+**Safety:** Cut round foods like grapes lengthwise into quarters and other food into small pieces, have your child sit to eat, and check for allergies.
 
 ---
 
@@ -505,7 +505,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 - **Where:** on the floor or a table
 - **Manipulative:** optional: counters
 
-**Why:** Sorting by one rule is K1 math. Teaching Teddy by showing examples, then fixing Teddy's mistakes with one more example, is like the way some computers learn to sort pictures from examples.
+**Why:** Sorting by one rule is Pre-K 3 math. Teaching Teddy by showing examples, then fixing Teddy's mistakes with one more example, is like the way some computers learn to sort pictures from examples.
 
 **Materials:** a basket and a box, a few pieces of fruit (an apple, a banana, an orange) and a few small toys (a block, a toy car, a ball), a pillowcase.
 

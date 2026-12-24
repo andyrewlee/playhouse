@@ -9,13 +9,13 @@
 
 ## Why this matters
 
-{{child_name}} can say the counting words and touch-count small rows. This week they firm up two things: saying 1 to 10 in order every time, and touching each object once as they count up to 5 or 6. Counting 7 to 10 objects happens with your finger on theirs, so the bigger numbers start to mean "this many." This builds toward two Common Core Kindergarten standards: counting to 100 by ones (K.CC.A.1) and counting to answer "how many?" (K.CC.B.5). In K2 they count 10 objects on their own, including scattered ones; in K3 they count to 100.
+{{child_name}} can say the counting words and touch-count small rows. This week they firm up two things: saying 1 to 10 in order every time, and touching each object once as they count up to 5 or 6. Counting 7 to 10 objects happens with your finger on theirs, so the bigger numbers start to mean "this many." This builds toward two Common Core Kindergarten standards: counting to 100 by ones (K.CC.A.1) and counting to answer "how many?" (K.CC.B.5). In Pre-K 4 they count 10 objects on their own, including scattered ones; in Kindergarten they count to 100.
 
 Typical 3-year-olds say the counting words to 10 and count small rows one to one; counting 5 objects and knowing the last number tells how many comes at about 4. Three-year-olds often skip or double-count even when they recite well, which is why touch-counting stays at 5 or 6. Your child should succeed most of the time; that is what makes practice work at this age. Counting real things they can see and saying the total is the number talk most linked to knowing what numbers mean.
 
 ## Materials
 
-- Counting mats (to print): the 5-circle row and the 10-circle row.
+- Counting mats (to print): the row of 5 boxes and the row of 10 circles (the 10 row prints on two pages; tape them together).
 - 10 apple counters (to print), toy blocks or big pinecones. Use nothing small enough to fit in your child's mouth.
 - A small pot or bucket to "plant" them in.
 - The printable (to print) and crayons.
@@ -23,8 +23,8 @@ Typical 3-year-olds say the counting words to 10 and count small rows one to one
 
 ## Before you start
 
-- Lay out the 5-circle mat with 4 apples on it and one circle empty, for the hook.
-- Put exactly 10 counters in the pot. No counting past 10 this year.
+- Lay out the 5-box mat with 4 apples on it and one box empty, for the hook.
+- Put the other 6 apples in the pot. For the game, all 10 go back in the pot. No counting past 10 this year.
 - Keep the 10-circle mat nearby, with a napkin over its right half.
 
 ## Teach it
@@ -43,17 +43,17 @@ Every answer is fine. If your child picks sad or mad, take a flower-and-candle b
 
 ### 2. Hook (2 min, off screen, session A)
 
-Point to the mat with its one empty circle.
+Point to the mat with its one empty box.
 
-**Say: "Uh oh, our garden row has a hole in it! How many apples do we need so every circle gets one?"**
+**Say: "Uh oh, our garden row has a hole in it! How many apples do we need so every box gets one?"**
 
 *Lots!* or *Two!* Guesses are fine. Your child drops one apple from the pot into the hole. **"Is it full now? Let's touch and count to check."** Count together: 1, 2, 3, 4, 5.
 
-**Say: "Five apples, one in every circle. Now let's count way past five, all the way to 10. March with me!"** March and count to 10, then again in a whisper.
+**Say: "Five apples, one in every box. Now let's count way past five, all the way to 10. March with me!"** March and count to 10, then again in a whisper.
 
 ### 3. Screen time (3-5 min, never over 7, session A)
 
-Sit beside your child. No screen today? Use the 5-circle mat and counters.
+Sit beside your child. No screen today? Use the 5-box mat and counters.
 
 **Say: "Touch each ladybug and say a number."** *One, two, three, four, five.*
 
@@ -67,7 +67,7 @@ Show once, then let your child try.
 
 **Session A, first round (3 min).** Right after the screen, play one short round of this, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
 
-**Plant a long row.** Two gardeners. Your child plants on the 5-circle mat. You plant on the uncovered half of the 10-circle mat.
+**Plant a long row.** Two gardeners. All 10 apples go in the pot. Your child plants on the 5-box mat. You plant on the uncovered half of the 10-circle mat.
 
 - **Each turn:** choose to pick 1 apple or 2 apples from the pot, plant them in your row, then touch-count your whole row out loud from 1.
 - **The choice:** a row must be full exactly. If you have 4 and take 2, one has nowhere to go, so it goes back in the pot. On your turn, take 2 when only 1 fits, so your child can tell you.
@@ -77,7 +77,7 @@ Show once, then let your child try.
 
 **Pick up and plant.** Your child drops each apple in the pot as you count together: "One, plop. Two, plop..." up to 10.
 
-**Printable.** Your child touch-counts the 5 ladybugs on their own, then you count the 10 flowers together as they color each one.
+**Printable.** Your child touch-counts the 5 ladybugs on their own, then you count the 10 flowers together as they put a crayon dot on each one.
 
 End with real things: **"Let's count the steps on the stairs, all the way to 10."**
 
@@ -122,7 +122,7 @@ End on a success: **"You touched each apple once and counted five. Bye-bye, gard
 
 ### The robot that won't stop counting (4 min)
 
-**You need:** the 5-circle and 10-circle mats, 10 apple counters
+**You need:** the 5-box and 10-circle mats, 10 apple counters
 
 Put 5 apples on the 5-mat. Be a counting robot: "Repeat: touch one apple, say the next number." Count the 5 apples, then keep going, tapping the empty table: "Six, seven, eight..." Your child stops you and gives the robot a stop rule: "Stop when there are no more apples." Run the robot again with their rule on 5, then on 6, then on the long row of 10, counting that one together.
 
@@ -133,7 +133,7 @@ Put 5 apples on the 5-mat. Be a counting robot: "Repeat: touch one apple, say th
 ## Common mistakes
 
 - **Your child says numbers faster than they touch.** Their mouth and their finger run at different speeds. Have them move each apple as they say its number.
-- **Your child skips one or touches one twice, often in a messy pile.** Counting things that aren't in a line is hard. Use the mat circles or "pick up and plant."
+- **Your child skips one or touches one twice, often in a messy pile.** Counting things that aren't in a line is hard. Use a counting mat or "pick up and plant."
 - **Your child counts again when you ask how many.** They don't yet know the last number is the answer. Say: "You said five at the end. So there are five."
 - **Your child jumps from 6 to 9, or says "eleventeen."** The words after 5 are still new. Sing or march to 10 every day; don't count objects past 6 on their own yet.
 - **Expecting the row of 10 to be perfect.** Counting 7 to 10 objects is together time, not a test.

@@ -9,14 +9,14 @@
 
 ## Why this matters
 
-{{child_name}} already knows circles, squares and triangles when they sit the usual way. Today they see that a shape keeps its name when it gets bigger, smaller or turns around, and that some look-alikes are not the shape at all. This builds toward the Common Core Kindergarten standards to name shapes whatever their size or turn (K.G.A.2) and to find shapes in the world around them (K.G.A.1). In K2 they sort odd-looking triangles; in K3 they count sides and corners.
+{{child_name}} already knows circles, squares and triangles when they sit the usual way. Today they see that a shape keeps its name when it gets bigger, smaller or turns around, and that some look-alikes are not the shape at all. This builds toward the Common Core Kindergarten standards to name shapes whatever their size or turn (K.G.A.2) and to find shapes in the world around them (K.G.A.1). In Pre-K 4 they sort odd-looking triangles; in Kindergarten they count sides and corners.
 
 Three-year-olds usually know only the "picture book" version of each shape; turned and odd triangles and squares come at about age 4. Seeing many sizes and turns, plus non-examples, keeps your child from learning that only flat-bottom triangles count. So you show turned shapes today, but the check only scores shapes in their usual position. Learning shapes through guided play, with an adult asking questions, beat both free play and direct teaching, and spatial skills grow with practice.
 
 ## Materials
 
 - Shape cards (to print): a big and a small of each shape, one turned triangle, one turned square, and an oval or rectangle as the impostor.
-- Real objects: a plate or jar lid (circle), a cracker or sticky note (square), toast cut corner to corner (triangle).
+- Real objects: a plate or jar lid (circle), a square cracker and a sticky note (square), toast cut corner to corner (triangle).
 - A basket for the hunt.
 - The printable (to print) and crayons.
 - Feelings faces (to print) and pose cards (to print) for the warm-up.
@@ -25,7 +25,7 @@ Three-year-olds usually know only the "picture book" version of each shape; turn
 
 - Lay 4 cards in a row for the hook: a big triangle, a small triangle, a turned triangle and the oval impostor.
 - Keep the other cards (big and little circles and squares, the turned square) in the basket for the game.
-- Stick a sticky note on a cupboard, turned like a diamond, and put one real object of each shape on the table.
+- Stick the sticky note on a cupboard, turned like a diamond, for the end of the game. Put one real object of each shape on the table.
 
 ## Teach it
 
@@ -79,9 +79,9 @@ Show once, then let your child try.
 
 *Your child may call a little triangle "a baby shape."* Agree, then ask: "A baby what? Count the corners."
 
-**Printable.** Your child colors the triangles yellow and the circles red, and leaves the impostor white.
+**Printable.** Your child colors the triangles yellow and the circles red, and leaves the impostor white. In the last box they find the picture that is a circle shape and trace round it with a finger.
 
-End with real things: **"Let's find one more circle in the kitchen. What is it?"**
+End with real things. Point to the sticky note on the cupboard: **"Is that still a square?"** Then: **"Let's find one more circle in the kitchen. What is it?"**
 
 ### 5. Talk about it (1-2 min, sessions A and B)
 
@@ -148,7 +148,7 @@ On a review day, set it up as a quick card game. Lay out 4 cards in their usual 
 - **Got it:** your child gives both triangles, big and small, on their own, and leaves the others.
 - **Not yet:** your child gives only the big one, or adds the square. Hunt only triangles for a week, counting corners together.
 - **Format:** the cards count as hands-on; the app counts as app; naming a round plate at dinner counts as everyday.
-- **Next:** turned shapes are shown and talked about, not scored at K1. Keep the skill in review at 1, 3, 7 and 14 days.
+- **Next:** turned shapes are shown and talked about, not scored at Pre-K 3. Keep the skill in review at 1, 3, 7 and 14 days.
 
 Record each try as on their own, a little help, or not yet. The skill is secure only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.
 

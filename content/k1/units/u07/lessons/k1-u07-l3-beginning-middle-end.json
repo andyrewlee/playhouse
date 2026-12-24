@@ -40,7 +40,7 @@
       {
         "title": "The Little Red Hen",
         "skill_ids": ["rc-retell", "rc-story-elements"],
-        "instruction_for_parent": "Point to each picture left to right: beginning, middle, end. Your child picks one and tells you what happened. They can color them. No writing.",
+        "instruction_for_parent": "Point to each picture left to right: beginning, middle, end. Your child picks one and tells you what happened. No writing.",
         "layout": "sequence",
         "items": [
           {"pictures": ["hen", "sprout"], "label": "Beginning", "task": "the hen plants the wheat"},
@@ -64,8 +64,8 @@
         ],
         "praise": "You found the hen. The story is about her.",
         "parentCard": "Ask: What color is the hen?",
-        "options": [{"picture": "hen"}, {"picture": "cat"}],
-        "answer": 0
+        "options": [{"picture": "cat"}, {"picture": "hen"}],
+        "answer": 1
       },
       {
         "type": "choose",
@@ -84,35 +84,23 @@
         "type": "say-aloud",
         "say": "Nobody helped. How does the hen feel?",
         "hints": [
-          "Look at her face.",
+          "Think of a hen doing all the work alone.",
           "Is she happy, sad, mad or scared?",
           "Maybe she feels mad. Can you show a mad face?"
         ],
         "praise": "You told how the hen feels.",
-        "parentCard": "Every feeling word counts. Tap thumbs-up when your child answers."
+        "parentCard": "Hold up the feelings faces. Every feeling word counts. Tap Got it when your child answers."
       },
       {
         "type": "say-aloud",
         "say": "Tell your grown-up one thing the hen did.",
         "hints": [
-          "Look at the pictures.",
+          "Look at a picture in your book.",
           "Did she plant, or bake, or eat?",
           "She baked bread. You say it too."
         ],
         "praise": "You told what happened in the story!",
-        "parentCard": "Tap thumbs-up when your child tells one thing in their words."
-      },
-      {
-        "type": "order",
-        "say": "Put the hen's story in order. First, next, last.",
-        "hints": [
-          "What did the hen do first, plant or bake?",
-          "After she planted the seed, what grew?",
-          "Seed, then sprout, then bread. Now you put them in order."
-        ],
-        "praise": "First seed, next sprout, last bread!",
-        "parentCard": "Ask: How do you know the bread comes last?",
-        "items": [{"picture": "seed"}, {"picture": "sprout"}, {"picture": "bread"}]
+        "parentCard": "Open the book. Tap Got it when your child tells one thing in their words."
       },
       {
         "type": "debug",

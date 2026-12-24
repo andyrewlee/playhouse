@@ -4,17 +4,17 @@
 
 - Today your child is the pattern maker: "Red, blue, red, blue!"
 - Your child picks two things, makes their own AB pattern with your help, keeps it going, and chants it.
-- Session A (day 1): 4 short screens. Session B (day 2): making patterns with counters and claps. Friday is for review.
+- Session A (day 1): a few short screens. Session B (day 2): making patterns with counters and claps. Friday is for review.
 
 ## Why this matters
 
-This year your child copied AB patterns, finished them and fixed them. Now they make their own. Patterns teach them to spot what stays the same and what comes next, which is the heart of the math practice "look for and use structure" (MP7). In K2 they make ABB patterns and rebuild a pattern with new things, and in K3 they say the part that repeats and turn a color pattern into a clap pattern.
+This year your child copied AB patterns, finished them and fixed them. Now they make their own. Patterns teach them to spot what stays the same and what comes next, which is the heart of the math practice "look for and use structure" (MP7). In Pre-K 4 they make ABB patterns and rebuild a pattern with new things, and in Kindergarten they say the part that repeats and turn a color pattern into a clap pattern.
 
 Early pattern skill predicts later math. Patterns grow in steps: copy and fill a gap, then extend and make, and only later name the repeating part. So today your child makes and chants. You may ask "What keeps coming again?" for fun, but naming it is not their job yet.
 
 ## Materials
 
-- Counters in 2 colors (to print), or two kinds of snack like crackers and grapes.
+- Counters in 2 colors (to print), or two kinds of snack like crackers and banana slices, cut into small pieces.
 - Pattern strips with loose pieces (to print).
 - For the step-hop warm-up: your child's red and green cards and the 4 feeling faces (happy, sad, mad, scared).
 - Printable (to print), two crayons of different colors, scissors and glue.
@@ -43,7 +43,7 @@ Feelings check-in, 10 seconds. Lay out the 4 faces. **Say: "How do you feel righ
 
 ### 3. Screen time (3-5 min, never over 7)
 
-**Session A.** Sit beside your child for 4 short screens: a clap-stomp pattern, a picture pattern to keep going, a chant, and then their own pattern with you. Chant with them on every screen. If they pause, the hint ladder chants it again, points to the last piece, then shows the next one and lets them drag it.
+**Session A.** Sit beside your child for a few short screens: a clap-stomp pattern, a picture pattern to keep going, a chant, and then their own pattern with you. Chant with them on every screen. If they pause, the hint ladder chants it again, points to the last piece, then shows the next one and lets them try.
 
 No screen? Start red, blue, red with counters. **Say: "What comes next?"**
 
@@ -53,17 +53,17 @@ No screen? Start red, blue, red with counters. **Say: "What comes next?"**
 
 **Session B. Copycat Patterns.** Take turns being the designer and the copycat.
 
-1. **Say: "You're the designer. Pick two colors."** *Your child picks yellow and green.* **Say: "One, then the other, again and again."** They build 6 pieces while you chant with them: **Say: "Yellow, green, yellow, green..."**
+1. **Say: "You're the designer. Pick two colors."** *Your child picks red and yellow.* **Say: "One, then the other, again and again."** They build 6 pieces while you chant with them: **Say: "Red, yellow, red, yellow..."**
 2. The copycat builds the same pattern right underneath, piece by piece. The designer checks: **Say: "Did I copy it right?"**
-3. On your designer turns, pick two new colors. On one copycat turn, slip in a mistake (yellow, green, green) and wait for your child to catch it. *"That's wrong! Green goes after yellow!"*
+3. On your designer turns, pick two new colors. On one copycat turn, slip in a mistake (red, yellow, yellow) and wait for your child to catch it. *"That's wrong! Red goes after yellow!"*
 4. Keep it going: the designer adds 2 more pieces to the end. **Say: "What comes next? How do you know?"**
-5. After you have each been the designer twice, push all the patterns into one long pattern train and chant the whole thing. Then turn it into a dance: yellow means clap, green means jump. You lead the moves.
-6. Printable: your child colors the pattern snake with two crayons, then cuts and glues sun and moon pieces into their own pattern.
+5. After you have each been the designer twice, push all the patterns into one long pattern train and chant the whole thing. Then turn it into a dance: red means clap, yellow means jump. You lead the moves.
+6. Printable: your child colors the pattern snake with two crayons, then you cut out the sun and moon pieces (close around each picture, so they fit the boxes) and your child glues them in their own pattern.
 7. End with real things: find stripes on your child's clothes or a towel and chant them.
 
 ### 5. Talk about it (1-2 min)
 
-**Session A and session B.** **Say: "Tell me about the pattern you designed."** Chant it once more together. **Say: "You made your own pattern, and you caught my green, green mistake. Bye, pattern!"**
+**Session A and session B.** **Say: "Tell me about the pattern you designed."** Chant it once more together. **Say: "You made your own pattern, and you caught my yellow, yellow mistake. Bye, pattern!"**
 
 ## Guided play
 
@@ -74,9 +74,9 @@ No screen? Start red, blue, red with counters. **Say: "What comes next?"**
 ## Questions to ask
 
 - **Warm-up:** Lay out red, blue, red and slide the counter pile to your child: "Your turn." If they keep it going, they can be the first designer; if not, chant it together first.
-- **Ask, don't tell:** "What do you think comes after this yellow?" "How do you know the copycat made a mistake?" "What will happen if we put two greens in a row?" Spot the mistake: Teddy makes cracker, grape, cracker, cracker. "Is Teddy right?"
-- **If your child is stuck:** "Let's chant it from the start: yellow, green, yellow..." Then point to the last piece: "What came after yellow last time?" Show them, then let them do the next one themselves.
-- **When they get it right:** "How do you know it's green next? Show me with claps and jumps." Then try it somewhere new: "Can you make a pattern with spoons and cups on the table?"
+- **Ask, don't tell:** "What do you think comes after this red?" "How do you know the copycat made a mistake?" "What will happen if we put two yellows in a row?" Spot the mistake: Teddy makes cracker, banana, cracker, cracker. "Is Teddy right?"
+- **If your child is stuck:** "Let's chant it from the start: red, yellow, red..." Then point to the last piece: "What came after red last time?" Show them, then let them do the next one themselves.
+- **When they get it right:** "How do you know it's yellow next? Show me with claps and jumps." Then try it somewhere new: "Can you make a pattern with spoons and cups on the table?"
 - **Come back to it:** Two days later, use the secret knock before snack and see if your child answers it. A week later, they make a snack pattern before eating it.
 
 ## Scaffold
@@ -99,19 +99,19 @@ No screen? Start red, blue, red with counters. **Say: "What comes next?"**
 
 **You need:** counters in 2 colors, paper with a row of 8 squares drawn on it
 
-Your child picks two colors and puts them on the first two squares as their plan: yellow, green. Point to the last square and ask what color will go there. They can guess, then chant along the empty squares with their finger to work it out: "yellow, green, yellow, green..." Then they build the row and check the last square against their guess. Try a new plan that starts with green, and see if the end changes.
+Your child picks two colors and puts them on the first two squares as their plan: red, yellow. Point to the last square and ask what color will go there. They can guess, then chant along the empty squares with their finger to work it out: "red, yellow, red, yellow..." Then they build the row and check the last square against their guess. Try a new plan that starts with green, and see if the end changes.
 
-> **Say:** “This is your plan: yellow, then green, again and again. What color do you think will be at the end? Let's build it and check.”
+> **Say:** “This is your plan: red, then yellow, again and again. What color do you think will be at the end? Let's build it and check.”
 
-**Look for:** Your child keeps the plan going all the way along, chants to work out the end before they build, and checks their guess. In a row of 8 that starts yellow, the last square is green; starting green, it is yellow.
+**Look for:** Your child keeps the plan going all the way along, chants to work out the end before they build, and checks their guess. In a row of 8 that starts red, the last square is yellow; starting yellow, it is red.
 
 ## Common mistakes
 
 - **Your child puts colors in any order and calls it a pattern.** They think "two colors" is the rule. Chant it with them, touching each piece: "Red, blue, blue? Let's check. One, then the other."
 - **Your child starts AB and drifts after four pieces (red, blue, red, blue, blue, red).** They lost their place. Chant from the beginning every time they add a piece.
 - **Your child makes a row of one color.** Hand them the other color: "Now this one."
-- **Your child can make it but can't say what repeats.** That's expected at K1. Chant it for them.
-- **You ask for ABB or ABC patterns, or to name the repeating part.** Those wait for K2 and K3.
+- **Your child can make it but can't say what repeats.** That's expected at Pre-K 3. Chant it for them.
+- **You ask for ABB or ABC patterns, or to name the repeating part.** Those wait for Pre-K 4 and Kindergarten.
 
 ## Check for understanding
 
@@ -126,6 +126,6 @@ Record each try as on their own, a little help or not yet. **Secure** means 4 of
 
 ## Everyday moments
 
-- **Snack:** line up cracker, grape, cracker, grape, and eat it from the end.
+- **Snack:** line up cracker, banana, cracker, banana (small, soft pieces), and eat it from the end.
 - **Getting dressed:** chant the stripes on your child's shirt: "Blue, white, blue, white."
 - **Walk:** step, hop, step, hop to the next tree, then your child picks the next two moves.

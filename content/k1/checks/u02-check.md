@@ -99,7 +99,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 **Game: Clap my words.** Clap together, slowly, one clap per word: "Dogs bark." "I see you." "Mom hugs me." Then at normal speed. Lots of happy clapping is good listening practice, whatever number of claps your child makes.
 
 - **Log:** the date, and "joined in" when your child claps along with you.
-- **What next:** keep it as a bedtime game ("Good night, Mom"). Counting words in a sentence is a K2 skill (Scope and sequence in the level guide, "Not in K1").
+- **What next:** keep it as a bedtime game ("Good night, Mom"). Counting words in a sentence is a Pre-K 4 skill (Scope and sequence in the level guide, "Not in Pre-K 3").
 
 ## 6. In, On, Under (`k1-u02-m3`, week 7)
 
@@ -219,9 +219,9 @@ Once a week, tick **often**, **sometimes** or **not yet**. Every feelings answer
 
 ## Ask the family
 
-- "Does she sing along to any songs or rhymes with you? Does she fill in words?"
-- "Have you heard her say 'in', 'on' or 'under' when she's playing?"
-- "Have you seen her count a small group and tell you how many?"
+- "Do they sing along to any songs or rhymes with you? Do they fill in words?"
+- "Have you heard them say 'in', 'on' or 'under' when they're playing?"
+- "Have you seen them count a small group and tell you how many?"
 
 ## Record
 

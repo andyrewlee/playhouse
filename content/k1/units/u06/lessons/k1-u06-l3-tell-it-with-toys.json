@@ -15,8 +15,9 @@
   "materials": [
     "goat and troll stick puppets (to print)",
     "The Three Billy Goats Gruff in any traditional picture-book version",
-    "a pretend bridge",
+    "a pretend bridge (a book between two pillows)",
     "a blue towel",
+    "a green cloth",
     "4 feeling faces",
     "the Bridge Story page (to print)"
   ],
@@ -39,37 +40,23 @@
       {
         "title": "The Bridge Story Stage",
         "skill_ids": ["rc-retell", "atl-imaginative-play"],
-        "instruction_for_parent": "Lay this flat. It shows a river, a bridge and a grassy hill. Your child walks the puppets across and tells the story.",
+        "instruction_for_parent": "Lay this flat. The goats start on the left. The blue drop marks the river: lay a strip of paper or a craft stick across it for a bridge. Your child walks the puppets to the flowers on the hill and tells the story.",
         "layout": "mat",
         "items": [
-          {
-            "pictures": ["goat", "water", "flower"],
-            "scene": "river, bridge and a grassy hill",
-            "task": "act out the story with the puppets"
-          }
+          {"pictures": ["goat"], "task": "the goats start here"},
+          {"pictures": ["water"], "task": "the river, with the troll under the bridge"},
+          {"pictures": ["flower"], "task": "the grassy hill"}
         ]
       },
       {
         "title": "Tell About the Picture",
         "skill_ids": ["rc-retell", "sl-storytelling"],
-        "instruction_for_parent": "Point to each picture. Ask: What is happening here? Your child tells it their way. Nothing to write.",
+        "instruction_for_parent": "Read the small line under each picture to yourself. Point and ask: What is happening here? Your child tells it their way. Nothing to write.",
         "layout": "sequence",
         "items": [
-          {
-            "pictures": ["goat"],
-            "scene": "Little Goat on the bridge, troll peeking out",
-            "task": "tell what happens"
-          },
-          {
-            "pictures": ["goat", "water"],
-            "scene": "Big Goat bumps the troll into the river",
-            "task": "tell what happens"
-          },
-          {
-            "pictures": ["goat", "flower"],
-            "scene": "three goats eat grass on the hill",
-            "task": "tell what happens"
-          }
+          {"pictures": ["goat"], "scene": "Little Goat trip-traps over the bridge."},
+          {"pictures": ["goat", "water"], "scene": "Big Goat bumps the troll into the river."},
+          {"pictures": ["goat", "flower"], "scene": "The goats eat on the hill."}
         ]
       }
     ]
@@ -83,14 +70,14 @@
         "say": "Trip, trap! Three goats and a troll.",
         "hints": [
           "Let's watch again.",
-          "Look at the goats on the bridge.",
+          "Look: a little goat, a middle goat, a big goat.",
           "Trip, trap! Say it with me."
         ],
         "praise": "Trip, trap! You know this story.",
-        "parentCard": "Tap the table: trip, trap.",
+        "parentCard": "Tap the table: trip, trap. Point to Little, Middle and Big Goat, then tap Next.",
         "show": [
-          {"picture": "goat", "size": 0.5},
-          {"picture": "goat"},
+          {"picture": "goat", "size": 0.4},
+          {"picture": "goat", "size": 0.7},
           {"picture": "goat", "size": 1},
           {"picture": "troll"}
         ]
@@ -130,7 +117,7 @@
           "Big Goat bumped the troll. Splash! You tell it."
         ],
         "praise": "You told what Big Goat did.",
-        "parentCard": "Thumbs-up for any telling or acting out.",
+        "parentCard": "Any telling or acting out is fine. Then tap Next.",
         "show": {"picture": "goat", "size": 1}
       },
       {

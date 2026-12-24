@@ -992,6 +992,207 @@
         "RF.2.3.b",
         "L.2.2.d"
       ]
+    },
+    {
+      "id": "g2-ready-106",
+      "prompt": "Write this table. Paper string: dry 4 books, wet 0 books. Yarn: dry 6 books, wet 5 books. Garden cord: dry 9 books, wet 9 books. 'I hung books from three kinds of string until each one broke. I did it dry, and then wet. Which would you use to hang a bird feeder outside? Which numbers tell you? What did I have to keep the same to make it fair?'",
+      "lookFor": "Garden cord. It held the most, 9 books, and it held just as many when it was wet, which matters outside in the rain. To be fair, only the kind of string should change: the same books, the same length of string, hung the same way. A child who picks yarn because 6 is a lot hasn't compared all the numbers yet.",
+      "ifNotYet": "Go back to unit S01, lesson 2 (The best stuff for the job). Test three kinds of paper with drops of water, count the drops until each one tears, and ask 'Which is best for a wet job? How do you know?'",
+      "standards": [
+        "2-PS1-2"
+      ]
+    },
+    {
+      "id": "g2-ready-107",
+      "prompt": "'A stick of lip balm melted in a hot car. Cake batter was baked in a hot oven. Heat changed both of them. Which one could you get back by cooling it down? How do you know?'",
+      "lookFor": "The lip balm. It only melted, so it turns solid again when it cools, though its shape may be different. The batter has turned into cake, something new, and cooling it only makes cold cake. A common wrong idea is that every change from heat can be undone, or that none can.",
+      "ifNotYet": "Go back to unit S01, lesson 4 (Can you change it back?). Melt an ice cube and toast some bread, put both in the freezer, and look at them together an hour later.",
+      "standards": [
+        "2-PS1-4"
+      ]
+    },
+    {
+      "id": "g2-ready-108",
+      "prompt": "Write this table. Pot 1: sunny window, watered, 9 cm, green. Pot 2: sunny window, no water, 2 cm, brown. 'These are two pots of radishes. What does this test show? My neighbor says it also shows that radishes need light. Is that right?'",
+      "lookFor": "It shows that radishes need water, because water was the only thing that was different. It doesn't show anything about light, because both pots had the same light. To find out about light, give two pots the same water and put one in the dark. Many children agree with the neighbor because it's true that plants need light. Ask, 'But did this test show it?'",
+      "ifNotYet": "Go back to unit S02, lesson 1 (What does a plant need?). Set up two cups of beans, and before you start ask 'What is the one thing that's different?'",
+      "standards": [
+        "2-LS2-1"
+      ]
+    },
+    {
+      "id": "g2-ready-109",
+      "prompt": "'Imagine two apple trees of the same kind, side by side. While they were in flower, a farmer put a fine net over one of them, so that no bees could get in. In the fall, the open tree had 80 apples and the tree with the net had 20. Why do you think that happened?'",
+      "lookFor": "Bees carry pollen from flower to flower, and a flower needs pollen to make seeds and fruit. The net kept the bees out, so fewer flowers got pollen and fewer apples grew. If your child says the net kept out sun or rain, that's a fair idea to test. Then ask, 'What else couldn't get in?'",
+      "ifNotYet": "Go back to unit S02, lesson 3 (Flowers and their helpers). Dust one paper flower with cocoa, let a gloved hand visit it and then another flower, and ask what would happen with a net in between.",
+      "standards": [
+        "2-LS2-2"
+      ]
+    },
+    {
+      "id": "g2-ready-110",
+      "prompt": "Write this table. Pool in the rocks: 3 crabs, 2 small fish, 5 snails, 1 sea star. Dry sand: 30 sand fleas, 1 gull. 'These are the animals we saw at the beach. Which place had more animals? Which place had more kinds of animals? Why might a fish live in one place and not in the other?'",
+      "lookFor": "The dry sand had more animals: 31 against 11. The pool had more kinds: 4 against 2. A fish needs water to breathe and move, and the dry sand has none. The usual slip is to say the sand has more kinds because 30 is a big number.",
+      "ifNotYet": "Go back to unit S02, lesson 4 (Life in two habitats). Put out 10 of one toy and 1 each of four other toys, and ask 'Which group has more toys? Which has more kinds?'",
+      "standards": [
+        "2-LS4-1"
+      ]
+    },
+    {
+      "id": "g2-ready-111",
+      "prompt": "Draw a simple map: three triangles on the left, a circle on the right, and a wavy line that joins them. Mark a dot A on the line near the triangles, and a dot B on the line near the circle. 'The triangles are mountains, the line is a river and the circle is a lake. An empty boat comes loose at A. Will the river carry it to B? Could a boat that comes loose at B float up to A? How do you know?' Then: 'Make a key for this map.'",
+      "lookFor": "The boat floats from A to B. A boat at B won't float to A, because water runs downhill, from the mountains to the lake. The key shows each sign with its meaning: triangle for mountain, wavy line for river, circle for lake. Some children think a river can flow either way, or that it flows toward the bottom of the page.",
+      "ifNotYet": "Go back to unit S03, lessons 1 and 4 (Shapes of the land; Make a model map). Crumple a sheet of foil into mountains, drip water at the top, and draw where it runs as a map from above.",
+      "standards": [
+        "2-ESS2-2"
+      ]
+    },
+    {
+      "id": "g2-ready-112",
+      "prompt": "'A ship is far out on the ocean, and its drinking water is almost gone. There is sea water all around, and a big iceberg floats nearby. Would the crew do better to boil some sea water, or to melt and boil some ice from the iceberg? Why?'",
+      "lookFor": "The ice. An iceberg is made of fresh water, because it began as snow that fell on land. Sea water is too salty to drink, and boiling it in a pot leaves the salt in. The usual wrong idea is that an iceberg is frozen sea water, because it floats in the sea.",
+      "ifNotYet": "Go back to unit S03, lessons 2 and 3 (Rivers, lakes and oceans; Solid water, liquid water). Look at a globe and take turns pointing to a place with water, saying 'salty or fresh?' and 'solid or liquid?'",
+      "standards": [
+        "2-ESS2-3"
+      ]
+    },
+    {
+      "id": "g2-ready-113",
+      "prompt": "'A stone statue has stood outside for 300 years. When it was new, its face had sharp eyes and a sharp nose. Now the face is almost smooth, and nobody saw it happen. What do you think did it? Was it a fast change or a slow one? Where could you look to check?'",
+      "lookFor": "Rain, wind or ice wore the stone away, a tiny bit at a time. It was slow, too slow for anyone to notice. To check, look for old pictures or writing about the statue, or compare it with stone that was kept indoors. Look for the idea that many small changes add up. 'Somebody broke it' could be true, but then ask 'Would that leave it smooth?'",
+      "ifNotYet": "Go back to unit S04, lesson 2 (Slow changes). Rub a piece of chalk on the sidewalk 20 times, look, then do 20 more, and ask 'Which rub made it smaller?'",
+      "standards": [
+        "2-ESS1-1"
+      ]
+    },
+    {
+      "id": "g2-ready-114",
+      "prompt": "Write this table of soil washed off a hill by rain. First month: bare part 10 buckets, part with logs 4, part with new bushes 9. One month, two years later: bare part 10 buckets, part with logs 5, part with bushes 1. 'The logs lie across the hill. The bushes were tiny when they were planted. Which way worked better at first? Which works better now? Why did that change?' Then: 'Draw how a log across the hill helps.'",
+      "lookFor": "The logs worked better at first, with 4 buckets lost against 9. The bushes work better now, with 1 against 5. The bushes grew, so their roots hold the soil and their leaves shelter it. The drawing shows water running down and slowing or dropping its soil at the log, because the log lies across its path. A good answer doesn't call the bushes a failure just because they were slow to help.",
+      "ifNotYet": "Go back to unit S04, lessons 3 and 4 (Wind and water at work; Hold back the water). Pour the same cup of water down two small piles of soil, one with a stick laid across it, and compare what washes off.",
+      "standards": [
+        "2-ESS2-1",
+        "K-2-ETS1-2"
+      ]
+    },
+    {
+      "id": "g2-ready-115",
+      "prompt": "'A landslide left a hill with no plants on it at all. Ten years later there are berry bushes and small oak trees there, but no person planted them. How could the seeds have got there? How do the plants help the hill now?'",
+      "lookFor": "Animals can bring seeds: birds eat berries and drop the seeds, squirrels bury acorns, and some seeds ride on fur. Wind can bring some seeds too. Now the roots hold the soil, and the leaves shelter it from rain, so less of it washes or slides away. Look for at least one way that seeds travel and one way that plants help.",
+      "ifNotYet": "If the seeds were hard, go back to unit S02, lesson 2 (Seeds on the move); if the hill was, go back to unit S04, lesson 3 (Wind and water at work). On a walk, find a plant that nobody planted and guess how its seed came.",
+      "standards": [
+        "2-LS2-2",
+        "2-ESS2-1"
+      ]
+    },
+    {
+      "id": "g2-ready-116",
+      "prompt": "'Snow falls high on a mountain all winter. In May it hardly rains, but the river at the bottom is much fuller than it was in winter. Where did the extra water come from? Could that water ever turn back into ice?'",
+      "lookFor": "The snow on the mountain got warm and melted, and the water ran downhill into the river. Yes: if it gets cold enough, water freezes into a solid again. This kind of change can go both ways. A child who says 'from the rain' should hear the question once more, because it hardly rained.",
+      "ifNotYet": "If the river was hard, go back to unit S03, lesson 3 (Solid water, liquid water); if changing back was, go back to unit S01, lesson 4 (Can you change it back?). Put ice at the top of a tilted tray, watch where the water goes, then freeze that water again.",
+      "standards": [
+        "2-PS1-4",
+        "2-ESS2-3"
+      ]
+    },
+    {
+      "id": "g2-ready-117",
+      "prompt": "'Imagine a town where the library is closed every Saturday. Many families would like it to be open. Who decides? Who would do the work if the answer is yes? What could the families do?'",
+      "lookFor": "The people chosen to decide for the town, such as the council, make the choice, because it takes town money. Librarians and other workers would do the work. Families can write, go to a meeting, get neighbors to join in, or vote. Look for three different jobs: deciding, doing and speaking up. The usual slip is to have the librarian or the mayor do everything.",
+      "ifNotYet": "Go back to unit H01, lesson 2 (Running a town). Pick something in your town, such as a park, and take turns saying 'Who decides? Who does it? Who can speak up?'",
+      "standards": [
+        "D2.Civ.6.K-2"
+      ]
+    },
+    {
+      "id": "g2-ready-118",
+      "prompt": "'Imagine a town that says: From now on, nobody has to pay any taxes. People cheer. What might the town be like a year later? Tell me one thing you can touch and one kind of work that might be missing.'",
+      "lookFor": "The town would have no tax money for shared things. Something to touch: such as new library books, road signs or a fire truck. Work: such as fixing roads, teaching, or putting out fires. A strong answer says that people kept their own money but lost things they share. If your child says 'Those are free', ask 'Who paid the workers before?'",
+      "ifNotYet": "Go back to unit H01, lesson 3 (Things we pay for together). Put 10 pennies in a jar as the town's money, buy a few things for the town, then empty the jar and ask what has to stop.",
+      "standards": [
+        "D2.Eco.12.K-2"
+      ]
+    },
+    {
+      "id": "g2-ready-119",
+      "prompt": "'Imagine a hot, wet valley beside a river. The river floods every spring. Tall, strong bamboo grows everywhere, and the river is full of fish. What would people there need their homes to do? What could they build with? What might they eat?'",
+      "lookFor": "Homes need to stay dry when the river floods, such as homes on tall legs or on high ground, and to keep out rain and let in air. They could build with bamboo, because it's right there. They might eat fish. Any answer is right if the reason comes from the place. A child who offers a tipi or a brick house should be asked 'What in this valley makes that a good idea?'",
+      "ifNotYet": "Go back to unit H02, lessons 1 and 2 (Many nations, many places; Homes that fit the land). Name a place, such as a snowy one, and take turns saying 'It is..., so people there...'",
+      "standards": [
+        "D2.Geo.4.K-2"
+      ]
+    },
+    {
+      "id": "g2-ready-120",
+      "prompt": "'Imagine you find a small wooden horse in an old box. A note with it says: Papa made this for me on the ship, the winter we came here. What two kinds of sources are these? What do they tell you? What do you still want to know?'",
+      "lookFor": "An object and a piece of writing. They tell you that a child came by ship, in winter, with their father, who could carve wood. They don't say who, when, where from or why, so good questions ask those things. Look for facts that really come from the horse or the note, kept apart from guesses such as 'They were poor'.",
+      "ifNotYet": "Go back to unit H02, lesson 3 (Stories and objects as sources). Take one old thing from a drawer each day, say two things it tells you, and ask one thing it can't tell.",
+      "standards": [
+        "D2.His.9.K-2",
+        "D2.His.12.K-2"
+      ]
+    },
+    {
+      "id": "g2-ready-121",
+      "prompt": "'Two people remember the night the old movie theater closed. The owner says: It was the saddest night of my life. I turned off the lights by myself. A boy who was there says: It was the best night ever! They gave away all the popcorn. What do they agree about? Why do they tell it so differently? Ask one big question about that night.'",
+      "lookFor": "Both tell about the same night, when the theater closed. They tell it differently because the owner was losing the theater, while the boy came for fun and got free popcorn. Neither one has to be lying. A big question needs a story to answer it, such as 'Why did the theater close?' A question such as 'What day was it?' is a small one.",
+      "ifNotYet": "Go back to unit H03, lessons 1 and 3 (Asking a big question about a life; Two tellings of one event). Ask two people in the family about the same day, then say what matches and what doesn't.",
+      "standards": [
+        "D2.His.6.K-2",
+        "D2.His.3.K-2"
+      ]
+    },
+    {
+      "id": "g2-ready-122",
+      "prompt": "'Imagine a town band that didn't let girls join. After two years, the rule changed. Here are three clues. 200 people signed a letter asking for a new rule. The band had only six players left and needed more. The band bought new hats. Which clues help to explain why the rule changed? Which one doesn't? Did one person do it alone?'",
+      "lookFor": "The letter and the need for players both help to explain it. The hats don't: nothing about hats would change who may join. It wasn't one person, because 200 people signed. A good answer gives a because for each clue. Some children choose only one reason, so ask 'Could two reasons both be true?'",
+      "ifNotYet": "Go back to unit H03, lesson 4 (Why did it change?). Choose a small change at home, think of three reasons, and look for a clue for each one.",
+      "standards": [
+        "D2.His.16.K-2"
+      ]
+    },
+    {
+      "id": "g2-ready-123",
+      "prompt": "'A neighbor makes jam to sell. For each jar, the berries cost $2, the sugar costs $1 and the empty jar costs $1. The neighbor sells it for $6. How much is left after those costs? Name one tool and one thing the neighbor has to know. A big store sells jam for $4. Why might it cost less there?'",
+      "lookFor": "The costs are $4, so $2 is left, and that has to pay for the work too. A tool: such as a pot or a spoon. Know-how: such as how long to cook the jam. The store's jam may cost less because a big factory makes a lot at once and buys berries and jars for less. Berries and sugar aren't tools, because they get used up.",
+      "ifNotYet": "Go back to unit H04, lesson 2 (From farm to store). Make a sandwich together, add up what each part cost, and sort what you used into 'used up', 'used again' and 'know-how'.",
+      "standards": [
+        "D2.Eco.7.K-2",
+        "D2.Eco.13.K-2",
+        "D2.Eco.5.K-2"
+      ]
+    },
+    {
+      "id": "g2-ready-124",
+      "prompt": "'Chocolate is made from cocoa beans. They grow in hot, wet places, such as Ghana in Africa. Most of the United States is too cold for them. When people in Ghana sell cocoa beans to a candy maker in the United States, are the beans an import or an export for the United States? What about for Ghana? What does each side get?' Then: 'Who are you joined to when you eat a chocolate bar?'",
+      "lookFor": "An import for the United States, because the beans come in. An export for Ghana, because they go out. People in Ghana get money, and the candy maker gets beans that don't grow well here. Your child is joined to people such as the farmer, a ship's crew, a truck driver and a factory worker. If import and export get mixed up, hint: 'Ex is like exit.'",
+      "ifNotYet": "Go back to unit H04, lessons 1 and 3 (Made here, made far away; Why countries trade). Read one food label a day, point to the place on a map, and say who got what in the trade.",
+      "standards": [
+        "D2.Eco.15.K-2",
+        "D2.Eco.14.K-2",
+        "D2.Geo.11.K-2"
+      ]
+    },
+    {
+      "id": "g2-ready-125",
+      "prompt": "'Imagine an old sign beside a river. It was put up 90 years ago, and it says: Indians once lived here. Now they are gone. But today a Native nation has its own government, a school and a clinic two miles down the river. What is wrong with the sign? Why might the people who made it have written that? What would you write on a new one?'",
+      "lookFor": "The people aren't gone: their nation is there now, with its own government. The sign also doesn't say which nation. The people who made it may not have asked the nation, or may have thought Native life was only in the past. A new sign gives the nation's name (leave a blank for it) and says that its people live there today. Look for 'live' and 'are', not only 'lived' and 'were'.",
+      "ifNotYet": "If the sign was hard, go back to unit H02, lesson 4 (Native nations today); if the reasons were, go back to unit H03, lesson 2 (Harriet Tubman leads the way). Find the website of a Native nation near you, and name one thing it is doing this year.",
+      "standards": [
+        "D2.His.4.K-2",
+        "D2.His.14.K-2"
+      ]
+    },
+    {
+      "id": "g2-ready-126",
+      "prompt": "'Imagine that a flood ruins a street and the bakery on it. The street needs fixing, and the baker needs money for a new oven. Who would pay to fix the street, and where does that money come from? How could a bank help the baker? What does the baker have to do later?' Then: 'Name one more way that the flood could change people's days.'",
+      "lookFor": "The town fixes the street with tax money, because everybody shares it. A bank can lend the baker money for the oven. The baker has to pay the loan back over time, with a little extra. One more change: such as no bread to buy, a longer way to school, or bakery workers with no work. The usual slip is to think that the bank gives the money away.",
+      "ifNotYet": "If the street was hard, go back to unit H01, lesson 3 (Things we pay for together); if the loan was, go back to unit H04, lesson 4 (Banks, money and a storm). Use a jar and coins to lend a toy baker 6, and have the baker pay back 7.",
+      "standards": [
+        "D2.Eco.12.K-2",
+        "D2.Eco.9.K-2",
+        "D2.Geo.12.K-2"
+      ]
     }
   ]
 }

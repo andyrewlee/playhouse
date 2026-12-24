@@ -5,11 +5,11 @@
 - Goal in kid words: "Leaves go here, rocks go there. Then we count them. Which bowl has more?"
 - Your child sorts things into 2 groups, counts each group (up to 5), and says which has more. The groups are always clearly different, like 2 and 5.
 - Two sessions of about 12 minutes: session A (day 1) with the screen, session B (day 2) with a nature walk sort.
-- Gather: 2 bowls, up to 5 leaves and 5 big rocks, a cloth bag, two 5-circle counting mats, the printable.
+- Gather: 2 bowls, up to 5 leaves and 5 big rocks, a cloth bag, two five-box counting mats, the printable.
 
 ## Why this matters
 
-{{child_name}} has sorted by color, counted lines of 5 and spotted "more" when groups were very different. Today they do all three in a row: sort, count, compare. This is their first taste of working with data. It builds toward the Common Core Kindergarten standard to sort objects into groups, count how many are in each, and sort the groups by count (K.MD.B.3). In K2 they re-sorts a new way and make picture graphs; in K3 they compare counts up to 10.
+{{child_name}} has sorted by color, counted lines of 5 and spotted "more" when groups were very different. Today they do all three in a row: sort, count, compare. This is their first taste of working with data. It builds toward the Common Core Kindergarten standard to sort objects into groups, count how many are in each, and sort the groups by count (K.MD.B.3). In Pre-K 4 they re-sort a new way and make picture graphs; in Kindergarten they compare counts up to 10.
 
 Sorting by one feature, then counting the groups, is the research path to K.MD.B.3. Comparing grows in steps: first seeing "more" when groups look very different, then matching one to one, then counting to compare. That is why today's groups are lopsided: your child can see "more" and also count it. Counting real things they can see and touch, then saying the total, is the kind of number talk most linked to knowing what numbers mean.
 
@@ -18,8 +18,8 @@ Sorting by one feature, then counting the groups, is the research path to K.MD.B
 - 2 small baskets, bowls or plates.
 - Up to 5 leaves and 5 rocks, all too big to fit in your child's mouth. Or apple and star counters (to print).
 - A cloth bag or pillowcase to be the "treasure bag."
-- Two 5-circle counting mats (to print).
-- The printable (to print) and crayons.
+- Two five-box counting mats (to print; print that page twice).
+- The printable (to print), crayons, and scissors for you.
 - Feelings faces (to print) and pose cards (to print) for the warm-up.
 
 ## Before you start
@@ -56,7 +56,7 @@ Dump the lopsided pile (5 leaves, 2 rocks) on the table, all jumbled.
 
 Sit beside your child. No screen today? Use the second pile and the mats.
 
-**Say: "Now let's count. One in each circle. One rock. One, two, three, four leaves!"**
+**Say: "Now let's count. One in each box. One rock. One, two, three, four leaves!"**
 
 **Say: "One rock and four leaves. Which has more?"**
 
@@ -68,18 +68,18 @@ Sit beside your child. No screen today? Use the second pile and the mats.
 
 **Session A, first round (3 min).** Right after the screen, play one short round of this, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
 
-**Nature walk sort.** Outside, your child picks up to 5 each of two kinds of treasure, like leaves and sticks, and drops them in the treasure bag. Back inside, set the two bowls and mats out.
+**Nature walk sort.** Outside, your child picks up to 5 each of two kinds of treasure, like leaves and sticks, all too big to fit in their mouth, and drops them in the treasure bag. Back inside, set the two bowls and mats out.
 
 - **Each turn:** reach into the bag without looking, pull out one treasure, name it and drop it in its bowl. Then the next player goes.
 - **Your turn:** once, drop a stick in the leaf bowl. Your child is the sorting boss and moves it.
 - **Guess time:** when the bag is empty, each of you guesses: "Which bowl has more?"
-- **The end:** put each group on a mat, one per circle, and touch-count together. Whoever guessed right tips the treasures back in the bag for the next round. Both right? You both shake the bag.
+- **The end:** put each group on a mat, one per box, and touch-count together. Whoever guessed right tips the treasures back in the bag for the next round. Both right? You both shake the bag.
 
 *Your child may count the bigger-looking pile as "more" before counting.* That's exactly why you count: **"Let's see what the mats say."**
 
 **Counter sort.** Mix 5 apples and 2 stars. Your child sorts, counts and compares.
 
-**Printable.** Your child colors the flowers red and the ladybugs blue, counts each color with you and circles the group with more.
+**Printable.** Page 1: your child puts a red crayon dot on each flower and a blue dot on each ladybug, counts each kind with you and circles a flower or a ladybug to show which has more. Page 2: you cut out the 4 cards; your child sorts them into your two bowls and counts each bowl.
 
 ### 5. Talk about it (1-2 min, sessions A and B)
 
@@ -134,9 +134,9 @@ Your child sorts and counts 4 leaves and 2 rocks, keeping the third rock aside. 
 ## Common mistakes
 
 - **Your child switches rules halfway** (kind, then color). Hold up the next item: "Leaf or rock?" and point to both bowls.
-- **Your child picks the pile that looks bigger** (3 big rocks over 5 little leaves). Big things fill more space. Put both groups on the mats, one per circle: the longer row has more.
+- **Your child picks the pile that looks bigger** (3 big rocks over 5 little leaves). Big things fill more space. Put both groups on the mats, one per box: the longer row has more.
 - **Your child counts again when asked how many.** Say: "You counted five. The last number tells us. So there are five!"
-- **You use close groups, like 3 and 4.** That is K2 work. Keep the groups clearly different.
+- **You use close groups, like 3 and 4.** That is Pre-K 4 work. Keep the groups clearly different.
 - **Asking "which has more?" right after a count.** Ask for a guess first, then count to check.
 
 ## Check for understanding
@@ -155,5 +155,5 @@ Record each try as on their own, a little help, or not yet. The skill is secure 
 ## Everyday moments
 
 - **Laundry:** sort socks and shirts. "How many shirts? Which pile has more?"
-- **Snack:** crackers and apple slices on your child's plate; they guess which has more, then count.
+- **Snack:** crackers and banana slices on your child's plate; they guess which has more, then count.
 - **Park:** collect a few leaves and stones in your child's pockets, then sort and count on the bench.

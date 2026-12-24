@@ -17,7 +17,7 @@ Children typically count 5 objects and know "that makes five" at about age 4, an
 - Numeral cards 1 to 5 (to print). The back shows a dot strip to check with.
 - Dot cards 4 and 5 in the dice and line patterns (to print).
 - 10 counters (to print) or small toy cars. Substitutes: blocks, bottle caps.
-- 5-circle counting mat (to print) and the Parking Lot page (to print).
+- Five-frame counting mat, a row of 5 boxes (to print) and the Parking Lot page (to print).
 - A cup, for parking tickets.
 - Your 4 feeling faces.
 
@@ -39,19 +39,19 @@ Feelings check-in, 10 seconds: show the 4 faces. **Say: Which face is you today?
 
 ### 2. Hook (2 min, off screen)
 
-*Session A.* Put the Parking Lot page out and point to the lot with the 4 sign. Line up 5 cars beside it. **Say: This sign says 4. Five cars want to park here. Uh oh. Will they all fit?** *"Yes!" is the usual guess.* **Say: Let's find out. One car in each spot.** Count as your child parks: *1, 2, 3, 4.* The fifth car has nowhere to go. **Say: Honk honk! The sign said 4, and only 4 fit.**
+*Session A.* Put the Parking Lot page out and point to the lot with the 4 sign. Line up 5 counters beside it; they are the cars. **Say: This sign says 4. Five cars want to park here. Uh oh. Will they all fit?** *"Yes!" is the usual guess.* **Say: Let's find out. One car in each spot.** Count as your child parks: *1, 2, 3, 4.* The fifth car has nowhere to go. **Say: Honk honk! The sign said 4, and only 4 fit.**
 
 ### 3. Screen time (3-5 min, never over 7)
 
 *Session A.* Sit beside your child. Show once, then let them try.
 
-Hold up the 4 card. **Say: This is 4. It means four things.** Park 4 cars on the mat, one per circle, counting aloud. **Say: Four cars. Do they match the 4? How do you know?** Wait. *"Because!" is a fine answer at 3.* **Say: We counted 1, 2, 3, 4. Four cars match the 4.** Hold up 5 and add one more car. **Say: 1, 2, 3, 4, 5. Five cars match the 5.**
+Hold up the 4 card. **Say: This is 4. It means four things.** Park 4 cars on the mat, one per box, counting aloud. **Say: Four cars. Do they match the 4? How do you know?** Wait. *"Because!" is a fine answer at 3.* **Say: We counted 1, 2, 3, 4. Four cars match the 4.** Hold up 5 and add one more car. **Say: 1, 2, 3, 4, 5. Five cars match the 5.**
 
 **Say: Your turn. Count these cars. Which number matches?** *Your child counts 5 and points to the 5.* **Say: You counted five and found the 5.** If they pick 4: **Say: Let's touch each car once and count again together.** Then let them pick again.
 
 ### 4. Play it (5-8 min, off screen)
 
-**Session A, first round (3 min).** Right after the screen, your child fills the 5 lot on the printable, one car per spot, counting aloud, and says how many.
+**Session A, first round (3 min).** Right after the screen, your child fills the 5 lot on the printable, one counter per spot, counting aloud, and says how many.
 
 *Session B.* **Parking Lot.** One of you is the parking helper and one is the driver. Swap every turn.
 
@@ -89,7 +89,7 @@ End by counting 4 or 5 real things, like shoes by the door.
 ## Scaffold
 
 - Use only 4 today. Add 5 another day.
-- Build groups on the counting mat so each car has its own circle.
+- Build groups on the counting mat so each car has its own box.
 - Put the dot card next to the numeral. Your child matches dots to dots first, then numeral to group.
 
 ## Extend
@@ -114,10 +114,10 @@ Your child picks the 4 or the 5 card, puts it in the envelope dot side down, and
 ## Common mistakes
 
 - **Your child says "five" after counting four.** The next word slips out by habit. Count again slowly, touching each one, and stop your voice on the last car.
-- **Your child counts one car twice or skips one.** Three-year-olds often miss one-to-one even when they can say the numbers. Have them push each car into a mat circle as they say its number.
+- **Your child counts one car twice or skips one.** Three-year-olds often miss one-to-one even when they can say the numbers. Have them push each car into a mat box as they say its number.
 - **Your child counts, then says a different number for "how many."** They don't yet know the last number tells the total. Say: "We said 4 last, so there are 4."
 - **Your child mixes up the 4 and 5 cards.** Show one at a time and say its name, and check with the dots on the back.
-- **Parent mistake: asking your child to write the 4.** Not yet. Writing numerals waits for Kindergarten.
+- **Parent mistake: asking your child to write the 4.** Not yet. Writing numerals waits for Pre-K 4 and Kindergarten.
 
 ## Check for understanding
 
@@ -125,12 +125,12 @@ In a review session next week, put out the 4 and 5 cards. Build 4 cars and ask, 
 
 - **Got it:** your child counts and picks the right numeral both times, with no help.
 - **Not yet:** your child picks the wrong card, or guesses without counting.
-- **Format:** hands-on. App taps count as app; matching 4 grapes to a 4 at snack counts as everyday.
+- **Format:** hands-on. App taps count as app; matching 4 crackers to a 4 at snack counts as everyday.
 - **Record** each try: on their own (got it), a little help, or not yet, with the hint level (0 to 3).
 - **Next:** if not yet, play Parking Lot with just 4 for a few days, then add 5. The skill is **secure** only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.
 
 ## Everyday moments
 
 - **Car rides:** point to 4 and 5 on signs and house numbers and say them.
-- **Meals:** put 4 or 5 grapes next to the numeral card. Count them as your child eats.
+- **Meals:** put 4 or 5 crackers next to the numeral card. Count them as your child eats.
 - **Getting dressed:** count 4 buttons or 5 toes, then show the card that matches.

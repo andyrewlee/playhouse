@@ -16,7 +16,7 @@ Hands-on games for the Unit 6 lessons. Cars, trains, trucks and boats carry the 
 
 **Week 22 is the "harder road" week.** Your child now says the number they will land on before they move (see 04 and 13). Keep that step only if they do the plain game about 4 times out of 5 on their own; if not, play the plain road and try again in a week or two.
 
-**Week 23 has two math lessons.** k1-u06-m3 as sessions A and B on days 1 and 2, k1-u06-m5 on the next two days, and a math review session on day 5.
+**Week 23 has two math lessons.** Same Number? comes on days 3 and 4 as usual, and One More, One Less takes the next two days, so the week runs over. That is planned.
 
 Lines in bold that start with Say: are things you can say out loud. Stop while your child still wants more.
 
@@ -78,7 +78,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 1. Point to each garage and read its sign. "Your garage holds 4 cars. Mine holds 5."
 2. On your turn, choose: drive 1 car or 2 cars from the pile into your garage, counting them as they park.
 3. A garage must end up exactly full. If 2 cars would make too many, you have to pick 1. Help your child check: "You have 3. If you park 2, how many?" Count it out together.
-4. When your garage matches its sign exactly, honk. The other player keeps going until your child's matches too.
+4. When your garage matches its sign exactly, honk. The other player keeps going until theirs matches too.
 5. Swap garages and play again, so your child fills the 5 next time.
 
 **What to say:**
@@ -114,7 +114,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 1. Show P and I first: "P, /p/, pig. A tall line with a bump on top." "I, /i/, itch." Scratch your arm when you say itch. (If the lesson used a different keyword, use that one.)
 2. Take turns driving your car around the room to hunt for a sign.
 3. The driver who spots one parks next to it and names it. Say the routine back: "I! I, /i/, itch."
-4. The finder takes the sign down and puts it in your child "glove box" (a bowl).
+4. The finder takes the sign down and puts it in their "glove box" (a bowl).
 5. The last sign found ends the hunt. The finder of the last sign gets to hide them all for the next round.
 
 **What to say:**
@@ -187,7 +187,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 2. Your child is the goats; you are the troll under the bridge.
 3. The little goat trip-traps across: "Trip, trap, trip, trap!" The troll roars, "Who's that walking on my bridge?"
 4. Let your child tell what the goats say. Prompt only if they're stuck: "What does the little goat say?"
-5. Swap: your child's the troll. End with the big goat tossing the troll in the "river" and everyone eats grass.
+5. Swap: your child is the troll. End with the big goat tossing the troll in the "river" and everyone eats grass.
 
 **What to say:**
 - **Say: "Who's that trip-trapping on my bridge?"**
@@ -214,7 +214,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 
 **Why:** Matching one to one is how children compare groups before they can count to compare.
 
-**Materials:** 3 to 5 toy cars and 3 to 5 small "drivers" (toy people, animals, blocks).
+**Materials:** 5 toy cars and 5 small "drivers" (toy people, animals, blocks).
 
 **Setup:** Line up 4 cars. Put 4 drivers in a pile.
 

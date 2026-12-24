@@ -29,7 +29,7 @@
   "checks": [
     {
       "id": "k1-u07-l2-check",
-      "prompt": "Run it during play on a review day. Give your child a box and one card at a time: their first initial, then another K1 letter. Say: \"Can you find this letter on the box?\"",
+      "prompt": "Run it during play on a review day. Give your child a box and one card at a time: their first initial, then another Pre-K 3 letter. Say: \"Can you find this letter on the box?\"",
       "lookFor": "your child finds both letters on their own, without your finger leading.",
       "ifNotYet": "Not yet looks like: your child points at random or needs you to show them. Hunt only their first initial, card beside the print, for a week. Keep the letters in review on the schedule (1, 3, 7, then 14 days).",
       "standards": ["RF.K.1.b", "RF.K.1.d"]
@@ -41,25 +41,25 @@
       {
         "title": "Letter Detective in the Garden",
         "skill_ids": ["abc-letter-names-upper", "print-meaning"],
-        "instruction_for_parent": "Show your child the matching letter card for each row. Say the letter, its sound and keyword. They color every letter that matches. No writing.",
+        "instruction_for_parent": "First write your child's name in capitals in the dashed space. Hold the matching letter card beside each box. Say the letter, its sound and keyword. Your child circles every letter that matches. No writing.",
         "layout": "grid",
         "items": [
           {
             "pictures": ["box"],
             "letters": ["{{name_letters}}"],
-            "task": "color the letters from your child's name on the box"
+            "task": "circle the letters from your child's name"
           },
           {
             "pictures": ["flower"],
             "letters": ["S", "M", "S"],
-            "task": "color every S on the flower sign"
+            "task": "circle every S by the flower"
           },
-          {"pictures": ["bucket"], "letters": ["A", "T", "I"], "task": "color the A on the bucket"},
           {
-            "pictures": ["sun"],
-            "letters": ["P", "I", "P"],
-            "task": "color every P on the garden sign"
-          }
+            "pictures": ["bucket"],
+            "letters": ["A", "T", "I"],
+            "task": "circle the A by the bucket"
+          },
+          {"pictures": ["sun"], "letters": ["P", "I", "P"], "task": "circle every P by the sun"}
         ]
       }
     ]
@@ -70,20 +70,20 @@
     "screens": [
       {
         "type": "choose",
-        "say": "S, {sound:s}, sun. Find S on the box.",
+        "say": "S, {sound:s}, sun. Tap the S.",
         "hints": [
           "Hmm, let's look again.",
-          "Look at the card. Which one looks the same?",
-          "This one is S. Same as the card. Tap S."
+          "S curves like a snake. Which one is curvy?",
+          "This one is S. Tap S."
         ],
-        "praise": "You matched S to the card.",
-        "parentCard": "Ask: How did you know it was S?",
+        "praise": "You found S. S, {sound:s}, sun.",
+        "parentCard": "Hold up the S card. Ask: Do they look the same?",
         "options": [{"letter": "S"}, {"letter": "T"}],
         "answer": 0
       },
       {
         "type": "choose",
-        "say": "M, {sound:m}, moon. Find M.",
+        "say": "M, {sound:m}, moon. Tap the M.",
         "hints": [
           "Hmm, let's look again.",
           "M has two tall mountains. Which one?",
@@ -96,15 +96,15 @@
       },
       {
         "type": "choose",
-        "say": "Find your letter on the sign.",
+        "say": "Which letter starts your name?",
         "hints": [
           "Hmm, let's look again.",
-          "Look at your name card. Which one matches?",
+          "Look at your name card. Which one is first?",
           "This is your letter. Tap it."
         ],
         "praise": "You found your very own letter.",
         "parentCard": "Say: That letter starts {{child_name}}!",
-        "options": [{"picture": "letter-first-initial"}, {"letter": "P"}],
+        "options": [{"picture": "letter-first-initial"}, {"picture": "letter-other-1"}],
         "answer": 0
       },
       {
@@ -116,7 +116,7 @@
           "Here are the letters. They tell us words. Tap them."
         ],
         "praise": "You found the letters. Letters tell us words.",
-        "parentCard": "Read the sign to your child, pointing to each word.",
+        "parentCard": "Read a real sign or box together, pointing to each word.",
         "options": [{"picture": "sign-letters"}, {"picture": "flower"}],
         "answer": 0
       },

@@ -22,16 +22,18 @@
     "a cup",
     "a toy or a spoon for the silly step",
     "Find the Silly Step page (to print)",
-    "crayons"
+    "crayons",
+    "a red card and a green card",
+    "4 feelings faces (to print)"
   ],
-  "manipulatives": ["sequence-cards"],
+  "manipulatives": ["sequence-cards", "feelings-faces"],
   "vocabulary": ["step", "silly", "fix", "first", "next", "last"],
   "review": ["k1-u04-c1", "k1-u04-l3"],
   "prerequisites": ["k1-u04-c1"],
   "checks": [
     {
       "id": "k1-u08-c1-check",
-      "prompt": "in play, lay out 3 steps of a routine your child knows (sock, shoe, jacket) with one step swapped for a silly thing. Say: Which step is silly? How do we fix it? Try again with a different routine.",
+      "prompt": "In play, lay out 3 steps of a routine your child knows (sock, shoe, jacket) with one step swapped for a silly thing. Say: Which step is silly? How do we fix it? Try again with a different routine.",
       "lookFor": "finds the silly step and says or shows the fix, both times, on their own.",
       "ifNotYet": "Not yet looks like: points anywhere, or finds the silly thing only after you name each step. If they got it, try a step in the wrong order. If not yet, use 2 steps and a very silly thing for a few days.",
       "standards": ["PK.CS"]
@@ -43,7 +45,7 @@
       {
         "title": "Find the Silly Step",
         "skill_ids": ["cs-debug-steps"],
-        "instruction_for_parent": "Read each row of steps left to right. Your child crosses out the silly step and tells you what should go there.",
+        "instruction_for_parent": "Read the steps in each box left to right. Your child crosses out the silly step and tells you what should go there.",
         "layout": "grid",
         "items": [
           {

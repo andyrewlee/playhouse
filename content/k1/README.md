@@ -1,11 +1,11 @@
-# K1: ages 3 to 4
+# Pre-K 3: ages 3 to 4
 
-K1 is the first level of the home learning program: 36 weeks, 8 four-week units and 71 lessons (67 literacy and math lessons plus 4 short computing lessons), built on play. Each day has one short sitting of 10 to 15 minutes. A lesson takes two days, session A and then session B, from Monday to Thursday; Friday and any second sitting are for review games. Weeks 33 to 36 are review and a gentle end-of-level look. K1 ends at the exit benchmarks in `scope-and-sequence.md`, where K2 picks up, and every lesson builds toward a Common Core Kindergarten standard.
+Pre-K 3 is the first level of the home learning program: 36 weeks, 8 four-week units and 71 lessons (67 literacy and math lessons plus 4 short computing lessons), built on play. Each day has one short sitting of 10 to 15 minutes. A lesson takes two days, session A and then session B, from Monday to Thursday; Friday and any second sitting are for review games. Weeks 33 to 36 are review and a gentle end-of-level look. Pre-K 3 ends at the exit benchmarks in `scope-and-sequence.md`, where Pre-K 4 picks up, and every lesson builds toward a Common Core Kindergarten standard.
 
 ## Start here
 
-1. `teacher-edition/parent-guide.md`: how K1 works, the two-session week, review, reading together, letters, math, mark-making, feelings, praise and screens.
-2. `scope-and-sequence.md`: the year at a glance, a sample week, the secure rule and where K1 ends.
+1. `teacher-edition/parent-guide.md`: how Pre-K 3 works, how a week runs, review, reading together, letters, math, mark-making, feelings, praise and screens.
+2. `scope-and-sequence.md`: the year at a glance, a sample week, the secure rule and where Pre-K 3 ends.
 3. `units/u01/README.md`: the first unit, with its book of the week and review list.
 
 ## What's in this folder
@@ -13,18 +13,18 @@ K1 is the first level of the home learning program: 36 weeks, 8 four-week units 
 | Path | What it is |
 |---|---|
 | `teacher-edition/parent-guide.md` | Teacher's edition introduction for the parent |
-| `scope-and-sequence.md` | Year plan, weekly rhythm, review schedule, secure rule, exit benchmarks, hand-off to K2 |
+| `scope-and-sequence.md` | Year plan, weekly rhythm, review schedule, secure rule, exit benchmarks, hand-off to Pre-K 4 |
 | `level.json` | The level: name, ages, summary, which files make up the level guide, the end-of-level check items, and the year's timings (`extra`) |
-| `standards-map.md` | Every Common Core K code K1 builds toward, with skill ids, ELOF goals and what K2 and K3 add |
-| `research-notes.md` | K1 developmental expectations and the research behind each design choice |
-| `FORMAT.md` | How K1 lessons are written, on top of the shared format in `docs/content-format.md` |
+| `standards-map.md` | Every Common Core K code Pre-K 3 builds toward, with skill ids, ELOF goals and what Pre-K 4 and Kindergarten add |
+| `research-notes.md` | Pre-K 3 developmental expectations and the research behind each design choice |
+| `FORMAT.md` | How Pre-K 3 lessons are written, on top of the shared format in `docs/content-format.md` |
 | `units/uNN/unit.json` | The unit: title, weeks, lesson order, check items, movement game and feeling focus (`extra`) |
 | `units/uNN/README.md` | Unit overview: lessons, the week, movement game, feelings focus, book of the week, review list |
 | `units/uNN/activities.md` | The unit's hands-on activities, one `##` section each |
 | `units/uNN/lessons/` | The 71 lessons: for each, a JSON file (standards, checks, app screens, printable spec) and a Markdown teacher's edition |
 | `printables/pdf/` | Student page PDF for every lesson (71) |
 | `manipulatives/` | 31 printable manipulatives (cards, mats, game boards, feelings and calm cards, prompt card) and how to prep them |
-| `activities/` | Daily routines and 16 review games for days 3 to 5 (each unit's own activities are in its folder) |
+| `activities/` | Daily routines and 16 review games for Fridays and second sittings (each unit's own activities are in its folder) |
 | `checks/` | Checks for understanding for every unit and the end of level, plus printable record sheets |
 | `printables/src/` | Python generators: `lesson_pages.py`, `manipulatives.py`, `checks_sheets.py`, shared `k1print.py` |
 
@@ -91,6 +91,7 @@ Movement game: Red Light, Green Light plus slow and fast walking. Feeling focus:
 | 15 | [Snack Patterns](units/u04/lessons/k1-u04-m3-snack-patterns.md) | math | MP7 | [pdf](printables/pdf/k1-u04-m3.pdf) |
 | 16 | [Plus Signs](units/u04/lessons/k1-u04-l4-plus-signs.md) | literacy | L.K.1.a | [pdf](printables/pdf/k1-u04-l4.pdf) |
 | 16 | [Give Me 3](units/u04/lessons/k1-u04-m4-give-me-3.md) | math | K.CC.B.5 | [pdf](printables/pdf/k1-u04-m4.pdf) |
+| 16 | [Picture Recipe](units/u04/lessons/k1-u04-c1-picture-recipe.md) | computing | PK.CS | [pdf](printables/pdf/k1-u04-c1.pdf) |
 
 ### Unit 5: Weather and Seasons (weeks 17 to 20), [overview](units/u05/README.md), [check](checks/u05-check.md)
 
@@ -106,6 +107,7 @@ Movement game: counting-down song with motions (five little ducks or frogs). Fee
 | 19 | [What Comes Next?](units/u05/lessons/k1-u05-m3-what-comes-next.md) | math | MP7 | [pdf](printables/pdf/k1-u05-m3.pdf) |
 | 20 | [Build a Snowman](units/u05/lessons/k1-u05-l4-build-a-snowman.md) | literacy | W.K.2, SL.K.5 | [pdf](printables/pdf/k1-u05-l4.pdf) |
 | 20 | [Long and Short](units/u05/lessons/k1-u05-m4-long-and-short.md) | math | K.MD.A.1, K.MD.A.2 | [pdf](printables/pdf/k1-u05-m4.pdf) |
+| 20 | [Guess the Next Word](units/u05/lessons/k1-u05-c1-guess-the-next-word.md) | computing | PK.CS, RF.K.2.a | [pdf](printables/pdf/k1-u05-c1.pdf) |
 
 ### Unit 6: Things That Go (weeks 21 to 24), [overview](units/u06/README.md), [check](checks/u06-check.md)
 
@@ -138,6 +140,7 @@ Movement game: freeze dance with a picture pose card. Feeling focus: all four fe
 | 27 | [Fair Share Snack](units/u07/lessons/k1-u07-m5-fair-share-snack.md) | math | K.CC.C.6 | [pdf](printables/pdf/k1-u07-m5.pdf) |
 | 28 | [Draw and Tell](units/u07/lessons/k1-u07-l4-draw-and-tell.md) | literacy | W.K.2, SL.K.5 | [pdf](printables/pdf/k1-u07-l4.pdf) |
 | 28 | [Count to 10, Touch to 5](units/u07/lessons/k1-u07-m4-count-to-10-touch-to-5.md) | math | K.CC.A.1, K.CC.B.5 | [pdf](printables/pdf/k1-u07-m4.pdf) |
+| 28 | [Teach the Robot to Sort](units/u07/lessons/k1-u07-c1-teach-the-robot-to-sort.md) | computing | PK.CS, K.MD.B.3 | [pdf](printables/pdf/k1-u07-c1.pdf) |
 
 ### Unit 8: I Am Growing! (weeks 29 to 32), [overview](units/u08/README.md), [check](checks/u08-check.md)
 
@@ -153,6 +156,7 @@ Movement game: Red Light, Green Light where your child holds the cards. Feeling 
 | 31 | [Pattern Maker](units/u08/lessons/k1-u08-m3-pattern-maker.md) | math | MP7 | [pdf](printables/pdf/k1-u08-m3.pdf) |
 | 32 | [My Name Marks](units/u08/lessons/k1-u08-l4-my-name-marks.md) | literacy | RF.K.1.d, L.K.1.a | [pdf](printables/pdf/k1-u08-l4.pdf) |
 | 32 | [Compare It!](units/u08/lessons/k1-u08-m4-compare-it.md) | math | K.CC.C.6, K.MD.A.2 | [pdf](printables/pdf/k1-u08-m4.pdf) |
+| 32 | [Find the Silly Step](units/u08/lessons/k1-u08-c1-find-the-silly-step.md) | computing | PK.CS | [pdf](printables/pdf/k1-u08-c1.pdf) |
 
 ### Weeks 33 to 36: review and end of level
 

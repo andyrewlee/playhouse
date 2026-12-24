@@ -7,7 +7,7 @@ Used by make_manipulatives.py. Pure Python 3 + reportlab + Pillow.
   Color Emoji font with Pillow to transparent PNGs (cached in the system temp
   folder), then drawn into the PDF.
 - Doc: a US Letter PDF with a page header, light gray dashed cut lines and a
-  footer "<id>  page n/N  K2" on every page.
+  footer "<id>  page n/N  Pre-K 4" on every page.
 """
 
 import json
@@ -27,7 +27,7 @@ K2 = os.path.dirname(HERE)
 FONT_DIR = os.path.join(HERE, "fonts")
 FONT_REG = os.path.join(FONT_DIR, "Andika-Regular.ttf")
 FONT_BOLD = os.path.join(FONT_DIR, "Andika-Bold.ttf")
-EMOJI_FONT = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
+EMOJI_FONT = os.environ.get("K2_EMOJI_FONT", "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf")
 LIBRARY = os.path.join(K2, "assets", "picture-library.json")
 CACHE = os.path.join(tempfile.gettempdir(), "k2-emoji-cache")
 
@@ -278,7 +278,7 @@ class _NumberedCanvas(rl_canvas.Canvas):
         # baseline FOOTER_Y keeps descenders >= 0.4 in from the paper edge
         self.drawString(0.5 * inch, FOOTER_Y, self._doc_id)
         self.drawCentredString(pw / 2, FOOTER_Y, "page %d/%d" % (i, n))
-        self.drawRightString(pw - 0.5 * inch, FOOTER_Y, "K2")
+        self.drawRightString(pw - 0.5 * inch, FOOTER_Y, "Pre-K 4")
         self.restoreState()
 
 
@@ -288,8 +288,8 @@ class Doc:
         self.title = title
         self.path = os.path.join(out_dir, doc_id + ".pdf")
         self.c = _NumberedCanvas(self.path, pagesize=PORTRAIT, doc_id=doc_id)
-        self.c.setTitle("K2 %s" % title)
-        self.c.setAuthor("K2 home learning program")
+        self.c.setTitle("Pre-K 4 %s" % title)
+        self.c.setAuthor("Home learning program, Pre-K 4")
         self.c.setSubject(doc_id)
         self.started = False
         self.size = PORTRAIT

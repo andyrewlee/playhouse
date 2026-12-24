@@ -18,9 +18,10 @@
     "a dish towel",
     "glue stick (optional)",
     "a red card and a green card",
-    "4 feeling faces"
+    "4 feelings faces (to print)",
+    "scissors (for the grown-up)"
   ],
-  "manipulatives": ["shape-pieces", "shape-cards"],
+  "manipulatives": ["shape-pieces", "shape-cards", "feelings-faces"],
   "vocabulary": ["circle", "square", "triangle", "rectangle", "turn", "fit", "picture"],
   "review": ["k1-u02-m1", "k1-u02-m2", "k1-u03-m1", "k1-u04-m1", "k1-u07-m1", "k1-u07-m2"],
   "prerequisites": ["k1-u04-m1", "k1-u07-m1"],
@@ -39,20 +40,11 @@
       {
         "title": "Build the Pictures",
         "skill_ids": ["geo-compose-shapes"],
-        "instruction_for_parent": "Cut out the shapes. Your child places or glues each one on its outline. One triangle is drawn turned on purpose.",
-        "layout": "cut-out",
+        "instruction_for_parent": "Print this page twice. You cut the shapes out of one copy. Your child places or glues each one on its outline on the other copy.",
+        "layout": "mat",
         "items": [
-          {
-            "picture": "house",
-            "shapes": ["square", "triangle", "rectangle"],
-            "task": "fit the shapes"
-          },
-          {
-            "picture": "rocket",
-            "shapes": ["rectangle", "triangle", "circle"],
-            "rotate": 30,
-            "task": "fit the shapes"
-          }
+          {"picture": "house", "shapes": ["square", "triangle"], "task": "fit the shapes"},
+          {"picture": "boat", "shapes": ["rectangle", "triangle"], "task": "fit the shapes"}
         ]
       },
       {
@@ -76,18 +68,25 @@
     "screens": [
       {
         "type": "choose",
-        "say": "Drag the triangle to the roof.",
+        "say": "A house needs a pointy roof. Tap the roof shape.",
         "hints": [
           "Hmm, let's look again.",
           "The roof has three points. Which one has points?",
-          "This is the triangle. Drag it to the roof."
+          "This is the triangle. Tap it."
         ],
-        "praise": "You put the triangle on the house. A roof!",
+        "praise": "You found the triangle. It makes a roof!",
         "parentCard": "Ask: What shape is under the roof?",
         "options": [{"shape": "triangle"}, {"shape": "circle"}],
         "answer": 0
       },
-      {"type": "show", "say": "Look.", "show": {"picture": "rocket-outline"}},
+      {
+        "type": "show",
+        "say": "Look! This rocket is made of shapes.",
+        "show": {"picture": "rocket-outline"},
+        "hints": ["Let's look again.", "Can you see a pointy part?", "The nose is a triangle."],
+        "praise": "You looked at all the shapes.",
+        "parentCard": "Point to the round window together."
+      },
       {
         "type": "choose",
         "say": "Which shape fits the rocket window?",
@@ -98,20 +97,20 @@
         ],
         "praise": "You picked the round circle for the round window.",
         "parentCard": "Trace the window with your finger together.",
-        "options": [{"shape": "circle"}, {"shape": "square"}],
-        "answer": 0
+        "options": [{"shape": "square"}, {"shape": "circle"}],
+        "answer": 1
       },
       {
         "type": "choose",
-        "say": "Turn it! Drag the triangle to the sail.",
+        "say": "This one is turned over. Which one is still a triangle?",
         "hints": [
           "Hmm, let's look again.",
-          "The sail has three points. Which one has points?",
-          "This triangle is turned. It still fits. Drag it."
+          "A triangle has three points. Which one has points?",
+          "This triangle is turned. It still has three points. Tap it."
         ],
-        "praise": "You fit the turned triangle. Still a triangle!",
-        "parentCard": "Ask: Why didn't the oval fit?",
-        "options": [{"token": "triangle-turned"}, {"shape": "oval"}],
+        "praise": "You found the turned triangle. Still a triangle!",
+        "parentCard": "Ask: Why isn't the oval a triangle?",
+        "options": [{"shape": "triangle", "rotate": 180}, {"shape": "oval"}],
         "answer": 0
       },
       {
@@ -123,7 +122,7 @@
           "Triangle ears, a circle face. You say one."
         ],
         "praise": "You named the shapes that made the cat.",
-        "parentCard": "Thumbs-up when your child names a shape.",
+        "parentCard": "Cheer when your child names a shape.",
         "show": {"picture": "cat-from-shapes"}
       },
       {

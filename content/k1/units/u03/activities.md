@@ -280,7 +280,7 @@ Seven of these are take-turns games with a clear finish, where you play too and 
 - **Time:** 10 min
 - **Mess:** low
 - **Where:** indoors
-- **Manipulative:** optional: counters, counting-mats (5-circle line)
+- **Manipulative:** optional: counters, counting-mats (the row of 5 boxes)
 
 **Why:** Three-year-olds often skip or double-count while reciting, so giving each animal one thing builds one-to-one counting.
 

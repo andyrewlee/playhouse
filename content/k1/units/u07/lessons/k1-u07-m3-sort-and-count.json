@@ -14,13 +14,14 @@
   "durationMin": 12,
   "materials": [
     "Counters (to print)",
-    "counting mats (to print)",
+    "2 five-box counting mats (to print, print the page twice)",
     "2 small baskets or bowls",
     "up to 5 leaves and 5 big rocks (or apple and star counters)",
     "a cloth bag or pillowcase",
     "feelings faces (to print)",
     "music and pose cards (to print)",
-    "crayons"
+    "crayons",
+    "scissors (for the grown-up)"
   ],
   "manipulatives": ["counters", "counting-mats", "pose-cards", "feelings-faces"],
   "vocabulary": ["sort", "group", "same", "count", "how many", "more"],
@@ -41,25 +42,25 @@
       {
         "title": "Garden Sort",
         "skill_ids": ["md-sort-classify", "md-data-represent"],
-        "instruction_for_parent": "Point to each picture. Your child colors the flowers red and the ladybugs blue. Count each color together. They circle the group with more.",
+        "instruction_for_parent": "Point to each picture. Your child puts a red crayon dot on each flower and a blue dot on each ladybug. Count each kind together. They circle a flower or a ladybug to show which has more.",
         "layout": "mat",
         "items": [
           {
             "pictures": ["flower", "ladybug", "flower", "flower", "ladybug", "flower", "flower"],
-            "task": "color flowers red and ladybugs blue, count each color, circle the color with more"
+            "task": "red dot on each flower, blue dot on each ladybug, count each kind, circle one of the kind with more"
           }
         ]
       },
       {
         "title": "Leaf or Rock?",
-        "skill_ids": ["md-sort-classify", "md-data-represent"],
-        "instruction_for_parent": "You cut out the cards. Your child sorts them onto the two baskets, counts each basket and tells you which has more.",
+        "skill_ids": ["md-sort-classify"],
+        "instruction_for_parent": "You cut out the 4 cards. Set out two bowls. Your child sorts the cards into a leaf bowl and a rock bowl, counts each bowl and tells you which has more.",
         "layout": "cut-out",
         "items": [
-          {
-            "pictures": ["leaf", "leaf", "leaf", "rock"],
-            "task": "cut out, sort into leaves and rocks, count each, say which has more"
-          }
+          {"pictures": ["leaf"]},
+          {"pictures": ["leaf"]},
+          {"pictures": ["leaf"]},
+          {"pictures": ["rock"]}
         ]
       }
     ]
@@ -73,13 +74,16 @@
         "say": "Put the leaf with the leaves.",
         "hints": [
           "Hmm, let's try again.",
-          "Which basket has leaves in it? Look there.",
+          "Which group has leaves in it? Look there.",
           "Watch. Leaf goes with leaves. Now you slide it."
         ],
         "praise": "You sorted the leaf with the other leaves.",
         "parentCard": "Ask: Why does it go there?",
         "items": [{"picture": "leaf", "name": "the leaf"}],
-        "spots": [{"picture": "leaf", "dots": 3, "name": "the leaves"}],
+        "spots": [
+          {"picture": "leaf", "dots": 3, "name": "the leaves"},
+          {"picture": "rock", "dots": 3, "name": "the rocks"}
+        ],
         "answer": [0]
       },
       {
@@ -87,25 +91,33 @@
         "say": "Put the rock with the rocks.",
         "hints": [
           "Hmm, let's try again.",
-          "Which basket has rocks in it? Look there.",
+          "Which group has rocks in it? Look there.",
           "Watch. Rock goes with rocks. Now you slide it."
         ],
         "praise": "You sorted the rock with the rocks.",
         "parentCard": "Sort a real leaf and rock now.",
         "items": [{"picture": "rock", "name": "the rock"}],
-        "spots": [{"picture": "rock", "dots": 3, "name": "the rocks"}],
-        "answer": [0]
+        "spots": [
+          {"picture": "leaf", "dots": 3, "name": "the leaves"},
+          {"picture": "rock", "dots": 3, "name": "the rocks"}
+        ],
+        "answer": [1]
       },
       {
-        "type": "say-aloud",
-        "say": "Count the flowers. Touch each one.",
+        "type": "count",
+        "say": "Touch each flower and count. How many?",
         "hints": [
           "One touch, one number.",
-          "Start here. Touch each flower once.",
-          "One, two, three, four. Four flowers! Now you count."
+          "Start at this end. Touch each flower once.",
+          "One, two, three, four. Four flowers! Tap 4."
         ],
-        "praise": "You touched each flower once and counted.",
-        "parentCard": "Tap thumbs-up when your child counts 4 and says four."
+        "praise": "You touched each flower once. Four flowers!",
+        "parentCard": "Ask your child to touch each flower as they count.",
+        "picture": "flower",
+        "count": 4,
+        "arrangement": "line",
+        "options": [3, 4],
+        "answer": 4
       },
       {
         "type": "choose",

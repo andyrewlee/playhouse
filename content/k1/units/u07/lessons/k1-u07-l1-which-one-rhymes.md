@@ -9,13 +9,13 @@
 
 ## Why this matters
 
-Rhyme is where {{child_name}} starts listening to the sound of a word, not just its meaning. Today they hold one word in their head and find its rhyming friend between two pictures. This builds toward the Common Core Kindergarten standard of recognizing and producing rhyming words (RF.K.2.a). At K1 the goal is to tell when two words rhyme with your support; picking the rhyme out of three comes in K2, and making their own rhymes after that.
+Rhyme is where {{child_name}} starts listening to the sound of a word, not just its meaning. Today they hold one word in their head and find its rhyming friend between two pictures. This builds toward the Common Core Kindergarten standard of recognizing and producing rhyming words (RF.K.2.a). At Pre-K 3 the goal is to tell when two words rhyme with your support; picking the rhyme out of three comes in Pre-K 4, and making their own rhymes after that.
 
 Hearing the sounds in words and knowing letters are the two early skills that best predict later reading. Rhyme is an early rung on that ladder; the sound skills that drive reading come later, at the level of single sounds. Short, spread-out practice that your child mostly gets right is what makes it stick.
 
 ## Materials
 
-- Rhyme cards (to print). Sets for today: bee with tree or worm; cake with snake or sun; goat with boat or carrot.
+- Rhyme cards (to print). Sets for today: bee with tree or worm; cake with snake or sun; goat with boat or carrot. There is no worm or carrot card in the set, so draw a wiggly worm and a carrot on two scraps of paper (a real carrot is fine too).
 - The printable (to print) and crayons.
 - A flower pot, cup or bowl to be the "garden".
 - Feelings faces (to print) and pose cards (to print) for the warm-up.
@@ -73,7 +73,7 @@ Show once, then let your child try. Let a hint play before you help.
 - **Your turn:** your child pulls a word for you, and now they hold the two friends. They get to choose which hand gets the rhyme, so they can try to trick you. Get one wrong on purpose with total confidence: **"Goat, carrot! Goats love carrots!"** Wait for them to catch you. A pair you get right goes in your row; a pair they catch goes in theirs.
 - **The end:** when the pot is empty, water both rows with a pretend watering can (your fist, a sprinkle sound). Whoever planted the last pair picks the next freeze dance song.
 
-**Printable.** Say each row together: the garden word, then the 2 pictures. Your child colors the one that rhymes.
+**Printable.** In each box, say the picture on the left, then the other two. Your child circles the one that rhymes with it.
 
 End with something real: **"Bee, tree. Can you see a tree out the window? Wave at it."**
 
@@ -109,7 +109,7 @@ End on one your child got right: **"You listened right to the end of the words. 
 
 ## Extend
 
-- Stretch only: lay out 3 cards (bee, tree, worm) and ask which one does not rhyme. Odd one out of 3 is a K2 skill, so keep it as a bonus.
+- Stretch only: lay out 3 cards (bee, tree, worm) and ask which one does not rhyme. Odd one out of 3 is a Pre-K 4 skill, so keep it as a bonus.
 - Play with no cards on a walk: "Rock. Clock or leaf?"
 - Use a made-up word: "Bee. Zee or frog?" Hearing the sound pattern is the point.
 
@@ -132,14 +132,14 @@ Be a garden robot. Put bee in the pot and offer tree or worm. The robot picks wo
 - **Your child picks by meaning ("worm lives in the garden").** That is real thinking, just not today's kind. Say: "Yes, they go together! Now let's listen to how they sound," and say both pairs glued to the garden word.
 - **Your child picks the last word they heard.** Change the order you say the two friends each round, and put the rhyme in your left hand sometimes.
 - **Your child hears a matching start as a rhyme (bee and bug).** Say: "Bee and bug start the same. A rhyme matches at the end. Beeee, treeee."
-- **You stretch the start of the word.** Lean on the end instead: "go-AT, bo-AT."
+- **You stretch the start of the word.** Lean on the end instead: "g-oat, b-oat."
 - **Asking your child to make up rhymes.** Making rhymes comes later. If they offer one, cheer it; never ask for one.
 
 ## Check for understanding
 
-On a review day, slip it into play, never as a test. Use 4 new sets: car with star or egg; moon with spoon or duck; mouse with house or leaf; pear with bear or corn. Move the rhyming picture to either side.
+On a review day, slip it into play, never as a test. Use 4 new sets, with rhyme cards or just your voice (car, star and egg have no card, so say them): car with star or egg; moon with spoon or duck; frog with log or cup; king with ring or duck. Move the rhyming picture to either side.
 
-**Say: "Car. Star or egg? Which one rhymes with car?"**
+**Say: "Moon. Spoon or duck? Which one rhymes with moon?"**
 
 - **Got it:** your child picks the rhyming picture in 3 of 4 sets on their own, on either side.
 - **Not yet:** your child picks one side every time or guesses. Play one-pair thumbs up or down for a week, then try again.

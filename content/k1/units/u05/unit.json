@@ -21,7 +21,7 @@
   "checks": [
     {
       "id": "k1-u05-check-k1-u05-l1",
-      "prompt": "Game: You finish it. 1. Read or sing as usual. Stop before the rhyming word with a \"what comes next?\" face. Say: \"Hickory, dickory, dock, the mouse ran up the...\"",
+      "prompt": "Read or sing a rhyme your child knows well. Stop before the rhyming word 4 times, with a \"what comes next?\" face. Say: \"Hickory, dickory, dock, the mouse ran up the...\" (clock). Do 3 more lines the same way.",
       "lookFor": "On their own: 3 of 4 filled in. A word that rhymes and fits, even if it's not the book's word, counts (and is a great sign). This is a completion prompt in a familiar text, the Pre-K 3 level; your child is never asked to make up a rhyme. A little help: 3 of 4 after you start the word (\"cl...\").",
       "ifNotYet": "Not yet looks like: stays quiet or fills in words that don't rhyme, even with a start. Secure: keep pausing in every rhyming book. Not yet twice: repeat one rhyme every day for a week before pausing in it.",
       "milestone": "Fills in the rhyming word at the end of a line in a familiar rhyme or book.",
@@ -31,7 +31,7 @@
     },
     {
       "id": "k1-u05-check-k1-u05-m1",
-      "prompt": "Game: Snowflake flash. Call the dots snowflakes. Say: \"Snowflakes are falling! Quick, how many?\"",
+      "prompt": "Flash 4 dot cards for 1 to 2 seconds each, then hide them: 2, 3, 1 and 4 in mixed order. Call the dots snowflakes. Say: \"Snowflakes are falling! Quick, how many?\"",
       "lookFor": "On their own: the 1, 2 and 3 right without counting aloud. The 4 is emerging: write \"4 at a glance\" or \"counted 4\" in the notes, but it doesn't change the result. A little help: 1 to 3 right after a second flash.",
       "ifNotYet": "Not yet looks like: guesses or counts each dot for 1 to 3. Secure: flash fingers at meals, including 4. Not yet twice: go back to 1 to 3 and leave the card up longer.",
       "milestone": "Names dot groups of up to 4 at a glance (4 is emerging).",
@@ -41,7 +41,7 @@
     },
     {
       "id": "k1-u05-check-k1-u05-l2",
-      "prompt": "Game: Letter friends, new friends. Say each letter as name, sound and keyword: \"A, /a/, apple.\" \"T, /t/, tiger.\" Then mix in M and S as old friends. Say: \"Show me A.\"",
+      "prompt": "Use the A, T, M and S cards. Put out 2 at a time and say: \"Show me A.\" Then: \"Show me T.\" Then hold up A, and later T, and say: \"What's this letter called?\"",
       "lookFor": "On their own: 2 of 2 finds and names both letters. A little help: names one after you give the keyword.",
       "ifNotYet": "Not yet looks like: mixes them up or names neither, even with the keyword. Secure: add A and T to letter hunts. Not yet twice: one letter a day, with your child's body and playdough.",
       "milestone": "Names the uppercase letters A and T.",
@@ -51,7 +51,7 @@
     },
     {
       "id": "k1-u05-check-k1-u05-m2",
-      "prompt": "Game: Find the number's family. Each numeral card looks for its dot card. Say: \"This is 3. Which dots go with 3?\"",
+      "prompt": "Put out dot cards 1, 2 and 3 and shuffle the number cards 1, 2 and 3. Say: \"This is 3. Which dots go with 3?\" Do the same for the other two numbers.",
       "lookFor": "On their own: 3 of 3 matches. Counting the dots to match is fine. No numeral writing is part of Pre-K 3. A little help: 3 of 3 after you count the dots on one card with your child.",
       "ifNotYet": "Not yet looks like: matches at random, even with counting together. Secure: spot numerals on walks. Not yet twice: use 1 and 2 only for a few days.",
       "milestone": "Matches the numerals 1, 2 and 3 to groups of that many.",
@@ -61,7 +61,7 @@
     },
     {
       "id": "k1-u05-check-k1-u05-l3",
-      "prompt": "Game: Word finder. 1. On the right page: Say: \"Where is the puddle in this picture? Show me.\" Your child points.",
+      "prompt": "While you read this week's book, stop at the right page for each target word. Say: \"Where are the tracks in this picture? Show me.\" Do the same for the other words, such as slide. Then say: \"Tell me about this picture,\" and listen for a target word.",
       "lookFor": "On their own: points to the right picture for every target word. If your child also uses one themselves in talk or play, write it in the notes: that is an everyday try. Understanding a word comes before saying it, so pointing is real evidence. A little help: points to all of them after you give the kid-friendly meaning again.",
       "ifNotYet": "Not yet looks like: points to the wrong pictures, even with the meaning. Secure: keep using the words in your day. Not yet twice: reread the book, act the words out, and use each word again that day.",
       "milestone": "Learns and uses 2 to 3 new words from a read-aloud book.",
@@ -71,7 +71,7 @@
     },
     {
       "id": "k1-u05-check-k1-u05-m3",
-      "prompt": "Game: Pattern train. 1. Make red, blue, red, blue. Say: \"The train goes red, blue, red, blue. What comes next?\" Red! Then the next one.",
+      "prompt": "Make red, blue, red, blue with counters. Say: \"What comes next?\" Your child adds 2 pieces (red, blue). Then make a pattern with a gap in it. Say: \"Oops, one fell off. Which one goes here?\"",
       "lookFor": "On their own: both right. Saying the pattern out loud while your child works is a good strategy: let them. A little help: both right after you chant the pattern with them.",
       "ifNotYet": "Not yet looks like: adds any piece, even with the chant. Secure: make patterns with snacks and claps. Not yet twice: go back to copying with the model next to your child.",
       "milestone": "Extends an AB pattern and fixes a missing piece.",
@@ -81,8 +81,8 @@
     },
     {
       "id": "k1-u05-check-k1-u05-l4",
-      "prompt": "Game: Draw and tell. Don't draw on your child's paper. Say: \"Let's draw a snowman. What shapes do we need?\"",
-      "lookFor": "On their own: at least 2 circles (closed or nearly) and 1 line, and your child tells you one thing about it. Neatness does not matter. A little help: draws after you build the snowman with shape-pieces first, or tells after a choice question (\"Is it a snowman or a sun?\").",
+      "prompt": "Give your child paper and crayons. Don't draw on their paper. Say: \"Let's draw a snowman. What shapes do we need?\" When they stop, say: \"Tell me about your picture,\" and write down their exact words.",
+      "lookFor": "On their own: at least 1 round shape (closed or nearly) and 1 line on purpose, and your child tells you one thing about it. Neatness does not matter. A little help: draws after you build the snowman with shape-pieces first, or tells after a choice question (\"Is it a snowman or a sun?\").",
       "ifNotYet": "Not yet looks like: only scribbles, or no telling even with a choice. Secure: offer drawing with \"tell me about it\" every week. Not yet twice: build with shape pieces first, then draw side by side.",
       "milestone": "Combines circles and lines to draw a simple picture and tells about it.",
       "skills": ["wr-informative", "wr-marks-with-meaning", "sl-add-visuals"],
@@ -91,7 +91,7 @@
     },
     {
       "id": "k1-u05-check-k1-u05-m4",
-      "prompt": "Game: Snake race. 1. Say: \"Line the snakes up at the start. Which snake is longer?\"",
+      "prompt": "Use 2 pairs of strips or real things. With the first pair, say: \"Line them up at the start. Which is longer?\" With the second pair, say: \"Line them up. Which is shorter?\"",
       "lookFor": "On their own: 2 of 2 right. With your reminder to line them up, that is the Pre-K 3 skill; lining them up without being told is a Pre-K 4 step, so note it if your child does. A little help: right after you line them up for them.",
       "ifNotYet": "Not yet looks like: picks at random, or by the one that looks thicker. Secure: compare lengths all day (spoons, shoes). Not yet twice: use pairs with a huge difference and line them up together.",
       "milestone": "Lines up two objects to tell which is longer and which is shorter.",
@@ -101,7 +101,7 @@
     },
     {
       "id": "k1-u05-check-k1-u05-c1",
-      "prompt": "Game: Check the robot. Robot says rhyme lines and sometimes guesses a silly last word. Say: \"One, two, buckle my...\"",
+      "prompt": "Say 3 rhyme lines your child knows and stop before the last word, like: \"One, two, buckle my...\" (shoe). Then let Robot say one with a silly ending: \"Three, four, shut the... cake!\" Say: \"Is Robot right?\"",
       "lookFor": "On their own: finishes 2 of 3 lines and says Robot is wrong, with no hints. A little help: finishes after you give the first sound, or catches Robot after you sing the line again.",
       "ifNotYet": "Not yet looks like: quiet on most lines, or agrees with the silly guess. Secure: pause in new rhyming books. Not yet twice: sing the rhymes daily for a week before checking Robot.",
       "milestone": "Finishes a familiar rhyme by guessing the next word, and checks when a pretend talking robot guesses wrong.",
@@ -111,7 +111,7 @@
     },
     {
       "id": "k1-u05-check-x1",
-      "prompt": "Game: Robot guesses. The robot is a toy that guesses. It can be wrong, so we check. Say: \"Twinkle, twinkle, little... car!\"",
+      "prompt": "A toy robot guesses, and it can be wrong. Robot says: \"Twinkle, twinkle, little... car!\" Ask: \"Is Robot right? What's the word?\" (star). Then make red, blue, red, blue. Robot puts red next. Ask: \"Is Robot right?\" (yes).",
       "lookFor": "On their own: says \"star\" (or another rhyming word that fits) and agrees with the right pattern guess. A little help: fixes the rhyme after you sing the line again, or checks the pattern after you chant it.",
       "ifNotYet": "Not yet looks like: agrees with every guess, or no word, even with help. Secure alone but not mixed: let Robot make one silly guess at story time each day. Not yet: rhyme finishes and patterns on different days.",
       "milestone": "Checks the robot's guess for the next word in a rhyme and for the next piece in a pattern, and fixes the wrong one.",
@@ -120,7 +120,7 @@
     },
     {
       "id": "k1-u05-check-x2",
-      "prompt": "Game: Snake numbers. 1. Say: \"Line the snakes up at the start. Which snake is longer?\" Your child points.",
+      "prompt": "Make 2 paper or playdough snakes, one clearly longer, with 3 dots on the long one. Lay out number cards 1, 2 and 3. Say: \"Line the snakes up at the start. Which snake is longer?\" Then: \"Count the spots on the long snake. Find its number card.\"",
       "lookFor": "On their own: picks the longer snake and the 3 card. A little help: picks after you line the snakes up, or finds 3 after you count the dots on the card with your child.",
       "ifNotYet": "Not yet looks like: picks at random, even lined up. Secure alone but not mixed: compare two things and count one of them at dinner for a week. Not yet: long and short only, then numerals only.",
       "milestone": "Picks the longer of two snakes, then counts its 3 spots and finds the numeral 3.",

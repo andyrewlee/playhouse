@@ -6,7 +6,7 @@ Everything here is meant to feel like a game, never a test. Each check is one-on
 
 1. **Week 1:** the [beginning of Kindergarten diagnostic](diagnostic/k3-beginning-diagnostic.md) (about 20 minutes, in two sittings) tells you whether to shorten, keep or stretch the warm-up units M01 and F01.
 2. **After each unit:** one session on that unit's check (10 to 15 minutes). Each standard taught in the unit has at least two items, a mastery rule (about 80%, no item at 0), and an 'if not yet' plan naming the lessons to revisit and games to play.
-3. **End of the year:** the [readiness check](readiness/k3-readiness-check.md) covers all 88 standards over 4 short days, with 'Ready for 1st grade' rules per domain and a summer plan. Keep the [quick-reference checklist](readiness/k3-readiness-quick-checklist.md).
+3. **End of the year:** the [readiness check](readiness/k3-readiness-check.md) covers all 88 standards over 4 short days, and science and history over 2 more, with 'Ready for 1st grade' rules per domain and a summer plan. Keep the [quick-reference checklist](readiness/k3-readiness-quick-checklist.md).
 4. **All year:** copy results into the [progress tracker](progress-tracker.md).
 
 ## How scoring works
@@ -55,7 +55,7 @@ Everything here is meant to feel like a game, never a test. Each check is one-on
 
 | File | What it is |
 |---|---|
-| [readiness/k3-readiness-check.md](readiness/k3-readiness-check.md) | End-of-Kindergarten readiness check: all 88 standards, 104 items, 4 days, ready-for-1st-grade rules, summer plan. |
+| [readiness/k3-readiness-check.md](readiness/k3-readiness-check.md) | End-of-Kindergarten readiness check: all 88 standards plus science and history, 116 items and 8 mixed games, 6 days, ready-for-1st-grade rules, summer plan. |
 | [readiness/k3-readiness-quick-checklist.md](readiness/k3-readiness-quick-checklist.md) | One-page checklist to keep. |
 | [diagnostic/k3-beginning-diagnostic.md](diagnostic/k3-beginning-diagnostic.md) | Beginning of Kindergarten diagnostic for the entry skills in entry-skills.md, with M01/F01 placement. |
 | [progress-tracker.md](progress-tracker.md) | Per-standard tracker: where each standard is introduced, unit check results, readiness result. |

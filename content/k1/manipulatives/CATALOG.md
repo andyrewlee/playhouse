@@ -1,11 +1,11 @@
-# K1 manipulatives catalog (fixed ids)
+# Pre-K 3 manipulatives catalog (fixed ids)
 
 Lessons, activities and checks refer to manipulatives by these ids. Each id becomes `manipulatives/<id>.pdf` (US Letter, print on cardstock, cut on dashed lines, laminate if you like). Picture names come from `printables/src/pictures-k1.json` and `../k2/assets/picture-library.json`.
 
 | id | What it is | Used for |
 |---|---|---|
 | name-cards | Your child's name in big uppercase plus 3 decoy names, editable via `{{child_name}}`, and one card with their name written the usual way (capital first letter, rest lowercase) for noticing only | Finding your child's name, name puzzle, noticing big and small letters |
-| letter-cards | Big uppercase A to Z cards in the Andika child font (K1 set letters M S A T P I starred; O is a plain card), plus M S A T P I set cards with a keyword picture on the back: moon, sun, apple, tiger, pig, itch | Letter names, letter hunt, letter parade; name + sound + keyword routine (sound is exposure) |
+| letter-cards | Big uppercase A to Z cards in the Andika child font (Pre-K 3 set letters M S A T P I starred; O is a plain card), plus M S A T P I set cards with a keyword picture on the back: moon, sun, apple, tiger, pig, itch | Letter names, letter hunt, letter parade; name + sound + keyword routine (sound is exposure) |
 | letter-tiles | Small uppercase tiles, 3 of each letter | Building your child's name from a model |
 | playdough-mats | Mats with a big outlined shape to cover with playdough: vertical line, horizontal line, circle, cross, and blank letter mat for your child's first initial | Pre-writing |
 | stroke-cards | Trace-with-finger cards: rain (vertical), road (horizontal), ball (circle), plus (cross), with green start dots | Pre-writing |

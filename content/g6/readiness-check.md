@@ -2,13 +2,13 @@
 
 ## What this is for
 
-At the end of Grade 6, this check answers one question: is your child ready for 7th grade, and if a few things are still wobbly, what should you go back to? It looks at all 121 Common Core Grade 6 standards (42 math and 79 English language arts, including 10 for reading history) in 151 short items, played one-on-one over 7 days. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal. Science and world history aren't in it: the check at the end of each of those units covers them.
+At the end of Grade 6, this check answers one question: is your child ready for 7th grade, and if a few things are still wobbly, what should you go back to? It looks at all 121 Common Core Grade 6 standards (42 math and 79 English language arts, including 10 for reading history) in 151 short items. Another 22 items look back at the year's five science units and four history units. That makes 173 items, played one-on-one over 9 days. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
 
-**When:** after the last units, or whenever your child has finished Grade 6. Spread the 7 days over two weeks or so, one day of the check at a time.
+**When:** after the last units, or whenever your child has finished Grade 6. Spread the 9 days over two or three weeks, one day of the check at a time.
 
 ## How to split it
 
-Today gives this check 7 days: 3 for the math, after the last math unit, and 4 for the English, after the last English unit. Each math day has about 20 items with drawing and graphing in many of them, so split it into two sittings of about 40 minutes, on the same day or the next. The English days hold more reading and writing, so split each one into two or three sittings of about 40 minutes.
+Today gives this check 9 days: 3 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Each math day has about 20 items with drawing and graphing in many of them, so split it into two sittings of about 40 minutes, on the same day or the next. The English days hold more reading and writing, so split each one into two or three sittings of about 40 minutes. The science day and the history day take about 40 minutes each.
 
 - **Math day 1:** items 1 to 17 (ratios, rates, percents, dividing fractions, decimals, factors and multiples).
 - **Math day 2:** items 18 to 38 (negative numbers, the coordinate plane, expressions and equations).
@@ -17,12 +17,16 @@ Today gives this check 7 days: 3 for the math, after the last math unit, and 4 f
 - **English day 2:** items 69 to 86 and 123 to 130 (four fact texts, mixed items and word meanings).
 - **English day 3:** items 87 to 105, 111 to 113 and 131 to 135 (writing and research, then presenting and polishing it).
 - **English day 4:** items 106 to 110 and 140 to 151 (a discussion, listening, and reading history).
+- **Science day 1:** items 152 to 164 (particles, chemical reactions, forces, energy, waves and signals).
+- **History day 1:** items 165 to 173 (early people and farming, Mesopotamia and Egypt, India and China, Greece and Rome).
+
+The science and history days don't decide whether your child moves on. They show what has stuck and what is worth another look. Most items use a made-up place or a new set of numbers, so your child has to use the idea and can't just remember the lesson.
 
 Do the English days in order, because later days use texts and writing from earlier ones. Item 106 asks your child to reread the day before, so tell them at the end of English day 3.
 
 The writing for English day 3 (items 87, 90, 94, 98 and 101: an argument, a piece that explains how a honeybee colony works as a team, a story, a sign for the garden and a short research project) can be written ahead of time, during your usual writing time, and talked through afterward. The colony piece and the research project are each meant to take two or three days, and your child types the colony piece in item 100, so it should run to about 750 words.
 
-Some items are mixed (51 to 59, 79 to 86, 131 to 139 and 150 to 151). They put skills from different lessons together, such as finding a discount and then adding tax to a decimal price, or checking a letter's numbers with a unit rate, the way 7th grade will ask your child to.
+Some items are mixed (51 to 59, 79 to 86, 131 to 139, 150 to 151, 162 to 164 and 173). They put skills from different lessons together, such as finding a discount and then adding tax to a decimal price, or checking a letter's numbers with a unit rate, the way 7th grade will ask your child to.
 
 ## What you need
 
@@ -30,6 +34,7 @@ Some items are mixed (51 to 59, 79 to 86, 131 to 139 and 150 to 151). They put s
 - **English, reading:** the texts at the end of this page, copied out or printed (with the table and the bar graph drawn as described); paper and a pencil. You'll read two parts in the play.
 - **English, any day (writing, speaking and language):** paper and a pencil; a computer or tablet with a keyboard and a simple writing program; a voice recorder on a phone or tablet that works without the internet; a dictionary and a thesaurus, in print or as an app that works without the internet; the texts from English days 1 and 2; for the research project, a library book about honeybees and a website you choose together; and the honey harvest graph for item 109, drawn as that item describes.
 - **English day 4:** Walking to Freedom, its timeline, the walker's diary and the newspaper column, from the end of this page, copied out or printed; your child's History reading log from unit R03; paper and a pencil.
+- **Science day and history day:** paper and a pencil. Copy the tables and lists in items 153, 155, 158, 164, 165, 170 and 172 onto paper first, without the answers, so your child can look at them. Write the formula in item 152 as you ask it. There is nothing to build or mix.
 
 ## How to run it
 
@@ -48,7 +53,7 @@ Some items are mixed (51 to 59, 79 to 86, 131 to 139 and 150 to 151). They put s
 - **Getting there:** some items marked Got it or Getting there, or Got it only today. Keep it in the summer plan and look again in 2 to 3 weeks.
 - **Not yet:** most of its items marked Not yet. This is information, not a verdict. Each item's "If not yet" names the Grade 6 unit and lesson to go back to and a short game or activity. Use it for 10 to 15 minutes, 3 or 4 days a week, for 2 or 3 weeks, then try just those items again on a new day.
 
-Your child is ready for 7th grade when most standards are ready and the rest are getting there. A few Not yet marks don't mean waiting: start 7th grade and keep a short daily game for those skills beside it. Ratios, rates and percents (items 1 to 9), negative numbers (items 18 to 26) and expressions and equations (items 27 to 36) are worth a few minutes every day until they are smooth, because 7th grade builds proportional relationships, adding, subtracting, multiplying and dividing negative numbers, and equations with more than one step on them.
+Your child is ready for 7th grade when most of the math and English standards are ready and the rest are getting there. A few Not yet marks don't mean waiting: start 7th grade and keep a short daily game for those skills beside it. Ratios, rates and percents (items 1 to 9), negative numbers (items 18 to 26) and expressions and equations (items 27 to 36) are worth a few minutes every day until they are smooth, because 7th grade builds proportional relationships, adding, subtracting, multiplying and dividing negative numbers, and equations with more than one step on them.
 
 ## The texts
 

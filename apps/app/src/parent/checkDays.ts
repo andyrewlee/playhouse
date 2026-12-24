@@ -18,7 +18,7 @@ export const itemNumber = (id: string): string | undefined => {
 	return tail.includes("-") ? tail.replace("-", ".").toUpperCase() : String(Number(tail))
 }
 
-const LINE = /^- \*\*((?:Math|English) day \d):\*\* items ([^(]+)\(([^)]*)\)/gm
+const LINE = /^- \*\*((?:Math|English|Science|History) day \d):\*\* items ([^(]+)\(([^)]*)\)/gm
 
 /** The check split into the guide's days, or nothing when the guide's list doesn't cover every item once. */
 export function checkDays(
@@ -28,7 +28,8 @@ export function checkDays(
 	const at = new Map(items.map((item, i) => [itemNumber(item.id), i]))
 	const days = guide.flatMap(({ markdown }) =>
 		[...markdown.matchAll(LINE)].map(([, name = "", ranges = "", about = ""]) => ({
-			name,
+			// Science and history have one day each, so "day 1" would promise another.
+			name: name.replace(/^(Science|History) day 1$/, "$1 day"),
 			about,
 			items: ranges
 				.split(/,| and /)

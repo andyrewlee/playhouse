@@ -36,7 +36,7 @@ describe("the days of a year-end check", () => {
 	test.each(parts)(
 		"$level: every item is on one of Today's days",
 		({ level, guide, readiness }) => {
-			expect(checkDays(guide, readiness)).toHaveLength(level === "k3" ? 4 : 7)
+			expect(checkDays(guide, readiness)).toHaveLength(level === "k3" ? 6 : 9)
 		},
 	)
 })

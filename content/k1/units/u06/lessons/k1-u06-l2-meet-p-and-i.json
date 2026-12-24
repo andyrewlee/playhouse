@@ -69,17 +69,16 @@
     "parentIntro": "Sit beside your child. Today: the letters P and I. Park a toy car at a P first.",
     "screens": [
       {
-        "type": "choose",
+        "type": "show",
         "say": "P. {sound:p}. Pig!",
         "hints": [
-          "Let's watch again.",
+          "Let's look again.",
           "P has a tall line and a bump.",
           "P, {sound:p}, pig. Say it with me!"
         ],
         "praise": "P, {sound:p}, pig!",
         "parentCard": "Say the routine with your child: P, /p/, pig.",
-        "options": [{"letter": "P"}, {"picture": "pig"}],
-        "answer": 0
+        "show": [{"letter": "P"}, {"picture": "pig"}]
       },
       {
         "type": "choose",
@@ -103,7 +102,7 @@
           "I, {sound:i}, itch. Scratch your arm!"
         ],
         "praise": "I, {sound:i}, itch!",
-        "parentCard": "Scratch your arms together for /i/.",
+        "parentCard": "Scratch your arms together for /i/. Then tap Next.",
         "show": {"letter": "I"}
       },
       {
@@ -120,6 +119,19 @@
         "answer": 1
       },
       {
+        "type": "choose",
+        "say": "Find the P again.",
+        "hints": [
+          "Hmm, let's look again.",
+          "M has two mountains. P has one bump.",
+          "This one is P. Tap the P."
+        ],
+        "praise": "You found P, even next to M!",
+        "parentCard": "Ask: Which one is M? You met M before.",
+        "options": [{"letter": "M"}, {"letter": "P"}],
+        "answer": 1
+      },
+      {
         "type": "show",
         "say": "What letter is this? Tell your grown-up.",
         "hints": [
@@ -128,7 +140,7 @@
           "It's P. Say P!"
         ],
         "praise": "P! You named the letter.",
-        "parentCard": "Thumbs-up for the name P. Sound is just for fun.",
+        "parentCard": "Wait for the name P, then tap Next. The sound is just for fun.",
         "show": {"letter": "P"}
       },
       {

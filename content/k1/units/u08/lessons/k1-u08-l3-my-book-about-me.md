@@ -4,11 +4,11 @@
 
 - Today your child starts their own book: "My Book About Me."
 - Your child draws, tells you what to write, and "reads" it back, finger under the words.
-- Session A (day 1): 4 short screens about where the words are. Session B (day 2): the cover and page 1. After that: one more page each day.
+- Session A (day 1): a few short screens about where the words are. Session B (day 2): the cover and page 1. After that: one more page each day.
 
 ## Why this matters
 
-When your child watches you write their words, they learn their own talk can become print. When they "read" it back, finger moving left to right, they practice how print works. This builds toward two Common Core Kindergarten standards: using drawing, dictating and writing to tell about a topic (W.K.2), and following words left to right (RF.K.1.a). In K3 they write words by their sounds.
+When your child watches you write their words, they learn their own talk can become print. When they "read" it back, finger moving left to right, they practice how print works. This builds toward two Common Core Kindergarten standards: using drawing, dictating and writing to tell about a topic (W.K.2), and following words left to right (RF.K.1.a). In Kindergarten they write words by their sounds.
 
 Early writing should be meaningful, with adults modeling it in play, and a book about themselves is as meaningful as it gets. The talk while they draw matters too: back-and-forth conversation is linked to language growth. Their drawings and their words are the writing. They do not write letters.
 
@@ -43,7 +43,7 @@ Hold the recent photo next to it. **Say: "What can you do now that baby you coul
 
 ### 3. Screen time (3-5 min, never over 7)
 
-**Session A.** Sit beside your child for 4 short screens about words, pictures and where reading starts. If they pause, the hint ladder asks again, points to the right part, then shows them and lets them tap it.
+**Session A.** Sit beside your child for a few short screens about words, pictures and where reading starts. If they pause, the hint ladder asks again, points to the right part, then shows them and lets them tap it.
 
 No screen? Open any picture book. **Say: "Show me the words. Where do we start?"** *Your child points.*
 
@@ -56,7 +56,7 @@ No screen? Open any picture book. **Say: "Show me the words. Where do we start?"
 1. Make the cover. **Say: "Every book has a cover with the author's name. You're the author."** Your child glues on their name card or makes their own name marks.
 2. Page 1 is "This is me." Your child draws themselves. Any marks count. **Say: "Tell me about your picture. What should the words say?"**
 3. Write your child's exact words big, saying each word as you write it. *"Me with my red shoes and my dog."* If they say a long story, write the first sentence and say, "That part can go on another page."
-4. Finger ride: your child's finger is a little car and the words are the road. **Say: "Drive your car along the words and read it to me."** *Often they drive straight onto the picture.* **Say: "Beep beep, that's the picture! The road is up here,"** and park their finger on the first word. *They sweep along and say their sentence, maybe with different words.* Pretend reading is exactly right.
+4. Finger ride: your child's finger is a little car and the words are the road. **Say: "Drive your car along the words and read it to me."** *Often they drive straight onto the picture.* **Say: "Beep beep, that's the picture! The road is down here,"** and park their finger on the first word. *They sweep along and say their sentence, maybe with different words.* Pretend reading is exactly right.
 5. Then one page a day on the days after: "When I was a baby" (glue or draw the baby photo), a drawing for the "Now I can" words, and "I like."
 6. End with real things: your child finds the words on the cover of one of their own books and drives their finger along the title.
 

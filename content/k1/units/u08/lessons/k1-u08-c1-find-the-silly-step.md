@@ -19,6 +19,7 @@ Debugging is also good thinking for life: stop, look at each step, find the one 
 - One silly thing, like a spoon or a toy banana.
 - Sequence cards (to print; the bath-time set), for an extra round.
 - Find the Silly Step page (to print), crayons.
+- For the warm-up: your child's red and green cards and the 4 feeling faces (happy, sad, mad, scared).
 
 ## Before you start
 
@@ -56,7 +57,7 @@ Then do the screens together. Your child puts steps in order, then finds the sil
 3. Your child fixes the row, and the robot tries again. When the robot is fully dressed, it does a victory robot dance with them.
 4. **Movement break (1 min).** Pretend to get dressed for snow: socks, boots, jacket, hat, mittens, in order, as fast as you can.
 5. **Brush-teeth steps.** Lay out toothbrush, brush teeth (a pretend brush in the air), rinse with the cup. Put a sock in the middle. **Say: "Is this right? How do you know?"**
-6. **Find the Silly Step page.** In each row, your child crosses out the silly step and tells you what should go there.
+6. **Find the Silly Step page.** In each box, your child crosses out the silly step and tells you what should go there.
 7. End with a real routine: **Say: "What are the steps for going to bed tonight? Can you catch me if I say a silly one?"**
 
 ### 5. Talk about it (1-2 min)
@@ -103,7 +104,7 @@ Then do the screens together. Your child puts steps in order, then finds the sil
 
 ## Check for understanding
 
-**What to do:** in play, lay out 3 steps of a routine your child knows (sock, shoe, jacket) with one step swapped for a silly thing. **Say: Which step is silly? How do we fix it?** Try again with a different routine.
+**What to do:** In play, lay out 3 steps of a routine your child knows (sock, shoe, jacket) with one step swapped for a silly thing. **Say: Which step is silly? How do we fix it?** Try again with a different routine.
 
 - **Got it:** finds the silly step and says or shows the fix, both times, on their own.
 - **Not yet:** points anywhere, or finds the silly thing only after you name each step.

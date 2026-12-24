@@ -26,7 +26,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 - **On their own:** 3 of 4 filled in. A word that rhymes and fits, even if it's not the book's word, counts (and is a great sign). This is a completion prompt in a familiar text, the Pre-K 3 level; they are never asked to make up a rhyme.
 - **A little help:** 3 of 4 after you start the word ("cl...").
 - **Not yet:** stays quiet or fills in words that don't rhyme, even with a start.
-- **Formats:** App: say screens with your thumbs-up. Hands-on: You finish it. Everyday: fills in a rhyme in a song in the car.
+- **Formats:** App: the "finish it" screens, where you tap Got it. Hands-on: You finish it. Everyday: fills in a rhyme in a song in the car.
 - **What next:** Secure: keep pausing in every rhyming book. Not yet twice: repeat one rhyme every day for a week before pausing in it.
 
 ## 2. Quick Look 4 (`k1-u05-m1`, week 17)
@@ -82,7 +82,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 - **On their own:** 3 of 3 matches. Counting the dots to match is fine. No numeral writing is part of Pre-K 3.
 - **A little help:** 3 of 3 after you count the dots on one card with your child.
 - **Not yet:** matches at random, even with counting together.
-- **Formats:** App: drag the dots to the numeral. Hands-on: number families. Everyday: points to a 1, 2 or 3 on a door or a clock and names it.
+- **Formats:** App: drag the number to its group. Hands-on: number families. Everyday: points to a 1, 2 or 3 on a door or a clock and names it.
 - **What next:** Secure: spot numerals on walks. Not yet twice: use 1 and 2 only for a few days.
 
 ## 5. Wonderful Words (`k1-u05-l3`, week 19)
@@ -101,7 +101,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 - **On their own:** points to the right picture for every target word. If they also use one themselves in talk or play, write it in the notes: that is an everyday try. Understanding a word comes before saying it, so pointing is real evidence.
 - **A little help:** points to all of them after you give the kid-friendly meaning again.
 - **Not yet:** points to the wrong pictures, even with the meaning.
-- **Formats:** App: tap the word's picture. Hands-on: Word finder. Everyday: uses the word in their own talk ("Big puddle!").
+- **Formats:** App: tap the word's picture. Hands-on: Word finder. Everyday: uses the word in their own talk ("Look, tracks!").
 - **What next:** Secure: keep using the words in your day. Not yet twice: reread the book, act the words out, and use each word again that day.
 
 ## 6. What Comes Next? (`k1-u05-m3`, week 19)
@@ -120,7 +120,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 - **On their own:** both right. Saying the pattern out loud while they work is a good strategy: let them.
 - **A little help:** both right after you chant the pattern with your child.
 - **Not yet:** adds any piece, even with the chant.
-- **Formats:** App: drag what comes next. Hands-on: Pattern train. Everyday: keeps a clap-stomp pattern going.
+- **Formats:** App: tap what comes next. Hands-on: Pattern train. Everyday: keeps a clap-stomp pattern going.
 - **What next:** Secure: make patterns with snacks and claps. Not yet twice: go back to copying with the model next to your child.
 
 ## 7. Build a Snowman (`k1-u05-l4`, week 20)
@@ -139,7 +139,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 - **On their own:** at least 1 round shape (closed or nearly) and 1 line on purpose, and they tell you one thing about it. Neatness does not matter.
 - **A little help:** draws after you build the snowman with `shape-pieces` first, or tells after a choice question ("Is it a snowman or a sun?").
 - **Not yet:** only scribbles, or no telling even with a choice.
-- **Formats:** App: tap shapes to build, then tell. Hands-on: drawing. Everyday: tells you about a drawing your child made on their own.
+- **Formats:** App: stack the snowballs, then tell. Hands-on: drawing. Everyday: tells you about a drawing your child made on their own.
 - **What next:** Secure: offer drawing with "tell me about it" every week. Not yet twice: build with shape pieces first, then draw side by side.
 
 ## 8. Long and Short (`k1-u05-m4`, week 20)
@@ -233,15 +233,15 @@ These two games put two of this unit's skills together in one task. Play each on
 
 Once a week, tick **often**, **sometimes** or **not yet**. Every feelings answer is accepted. Use `feelings-faces` for the check-in and the book pause and `calm-cards` for the calm practice.
 
-- **Feelings (all four):** in the check-in or the book's "How does she feel?" pause, does your child point to or name happy, sad, mad and scared? Which ones do they use about themselves?
-- **Calm practice:** does your child do the turtle with you while calm? do they go to a grown-up when they need help?
+- **Feelings (all four):** in the check-in or the book's "How does he feel?" pause, does your child point to or name happy, sad, mad and scared? Which ones do they use about themselves?
+- **Calm practice:** does your child do the turtle with you while calm? Do they go to a grown-up when they need help?
 - **Movement game (counting-down song):** does your child do the motions and hold up the right fingers as the ducks go away? When they do about 4 verses in 5, make it a little harder: sing it a bit faster, or let them lead the motions.
 
 ## Ask the family
 
-- "Does she finish lines of songs or books with you?"
-- "Have you heard her use a new word from a book?"
-- "Has she pointed out a number, like a 2 or a 3, on a door or a bus?"
+- "Do they finish lines of songs or books with you?"
+- "Have you heard them use a new word from a book?"
+- "Have they pointed out a number, like a 2 or a 3, on a door or a bus?"
 
 ## Record
 

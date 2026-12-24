@@ -15,8 +15,9 @@ Two details make it work. The road is straight with numbers going left to right;
 
 ## Materials
 
-- Number road (to print), printed with this unit's road-and-vehicles board: 10 squares numbered 1 to 10, a start spot left of 1, a garage after 10, a car and a truck as pawns, and a spinner with only 1 and 2.
-- Number Road page (to print), a spare copy, and your 4 feeling faces.
+- Number road (to print), the "Things That Go" board: a start spot, squares 1 to 10 in a straight line, a finish spot that is your garage, two pawns to cut out (a toy car and a toy truck work too), and a spinner with only 1 and 2.
+- Number Road page (to print): ten big number cards to cut apart for a floor road. Optional, for another day.
+- Your 4 feeling faces.
 
 ## Before you start
 
@@ -53,7 +54,7 @@ Your child's turn: their car is on 5 and they spin 1. **Say: Where will you land
 1. Spin. **Say: What did you spin?**
 2. **Say: Where will you land?** Your child's finger hops ahead, saying each number. They say the landing number out loud.
 3. Your child drives, saying the numbers again. Guess matched? Beep beep! **Say: You're on 7, just like you said!**
-4. The first one into the garage wins. The other keeps spinning until it's parked too, then race again.
+4. A spin that would go past 10 drives right into the garage. The first one in wins. The other keeps spinning until it's parked too, then race again.
 
 If your child's guess is off, just drive and read: "6, 7. You landed on 7." No beep, no fuss. Play 2 or 3 short races, then count 10 real steps on the stairs.
 
@@ -65,7 +66,7 @@ If your child's guess is off, just drive and read: "6, 7. You landed on 7." No b
 
 ## Guided play
 
-**Goal for you:** your child says the number on each square they drive onto, and start to say where they'll land before moving.
+**Goal for you:** your child says the number on each square they drive onto, and starts to say where they'll land before moving.
 
 **Ask:** "Where do you think you'll land?" "How did your finger know?" "Who is closer to the garage?"
 
@@ -88,6 +89,7 @@ If your child's guess is off, just drive and read: "6, 7. You landed on 7." No b
 ## Extend
 
 - Guess without the finger hop for spins of 1.
+- Tape the ten number cards to the floor in a straight line. Your child is the car: spin, say where they will land, then step and check.
 - Ask: **You're on 4. I'm on 7. Who is farther?** Then check by looking at the road.
 
 ## Computer science twist

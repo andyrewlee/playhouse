@@ -14,6 +14,7 @@
   "durationMin": 12,
   "materials": [
     "Rhyme cards (to print)",
+    "a worm and a carrot drawn on scraps of paper (the card set has none)",
     "feelings faces (to print)",
     "music and pose cards (to print)",
     "a flower pot or cup",
@@ -26,7 +27,7 @@
   "checks": [
     {
       "id": "k1-u07-l1-check",
-      "prompt": "Run it on a review day during play, not as a test. Use 4 new sets: car with star or egg; moon with spoon or duck; mouse with house or leaf; pear with bear or corn. Move the rhyming picture to either side. Say: \"Car. Star or egg? Which one rhymes with car?\"",
+      "prompt": "Run it on a review day during play, not as a test. Use 4 new sets, with rhyme cards or just your voice (car, star and egg have no card, so say them): car with star or egg; moon with spoon or duck; frog with log or cup; king with ring or duck. Move the rhyming picture to either side. Say: \"Moon. Spoon or duck? Which one rhymes with moon?\"",
       "lookFor": "your child picks the rhyming picture in 3 of 4 sets on their own, on either side.",
       "ifNotYet": "Not yet looks like: your child picks one side every time or guesses. Play one-pair thumbs up or down for a week, then try again. Keep the skill in review on the schedule (1, 3, 7, then 14 days).",
       "standards": ["RF.K.2.a"]
@@ -38,13 +39,13 @@
       {
         "title": "Rhyming Friends in the Garden",
         "skill_ids": ["pa-rhyme-recognize"],
-        "instruction_for_parent": "Say the first picture in each row, then the other two. Ask: Which one rhymes? Your child colors the rhyming friend.",
+        "instruction_for_parent": "In each box, say the picture on the left, then the other two. Ask: Which one rhymes with it? Your child circles the rhyming friend.",
         "layout": "grid",
         "items": [
-          {"pictures": ["pear", "bear", "corn"], "task": "color the one that rhymes with pear"},
-          {"pictures": ["mouse", "leaf", "house"], "task": "color the one that rhymes with mouse"},
-          {"pictures": ["rock", "clock", "flower"], "task": "color the one that rhymes with rock"},
-          {"pictures": ["cat", "ant", "hat"], "task": "color the one that rhymes with cat"}
+          {"pictures": ["pear", "bear", "corn"], "task": "circle the one that rhymes with pear"},
+          {"pictures": ["mouse", "leaf", "house"], "task": "circle the one that rhymes with mouse"},
+          {"pictures": ["rock", "clock", "flower"], "task": "circle the one that rhymes with rock"},
+          {"pictures": ["cat", "ant", "hat"], "task": "circle the one that rhymes with cat"}
         ]
       }
     ]
@@ -89,7 +90,7 @@
       },
       {
         "type": "choose",
-        "say": "Goat. Which one rhymes? Boat or carrot?",
+        "say": "Goat. Which one rhymes? Carrot or boat?",
         "hints": [
           "Hmm, let's listen again.",
           "Goat, boooat. Goat, carrot. Which sounds the same?",
@@ -97,8 +98,8 @@
         ],
         "praise": "You listened to the end and found boat.",
         "parentCard": "Ask: How do you know they rhyme?",
-        "options": [{"picture": "boat"}, {"picture": "carrot"}],
-        "answer": 0
+        "options": [{"picture": "carrot"}, {"picture": "boat"}],
+        "answer": 1
       },
       {
         "type": "done",

@@ -4,7 +4,7 @@ Weeks 29 to 32. Each skill comes back in review on the schedule (same day, 1, 3,
 
 **Movement game:** Red Light, Green Light where your child holds the cards. **Feeling focus:** all four feelings. **Calm practice:** the turtle, once a day while calm.
 
-**Gather for the whole unit:** `letter-cards`, `counters`, `counting-mats`, `numeral-cards`, `dot-cards`, `rhyme-cards`, `syllable-cards`, `shape-pieces`, your child My Book About Me, `pattern-strips`, `name-cards`, `more-fewer-cards`, `big-little-cards`, `long-short-strips`, paper and a fat crayon.
+**Gather for the whole unit:** `letter-cards`, `counters`, `counting-mats`, `numeral-cards`, `dot-cards`, `rhyme-cards`, `syllable-cards`, `shape-pieces`, your child's My Book About Me, `pattern-strips`, `name-cards`, `more-fewer-cards`, `big-little-cards`, `long-short-strips`, paper and a fat crayon.
 
 The cards named like `this` are on the unit page, under the cards to print.
 
@@ -23,9 +23,9 @@ The cards named like `this` are on the unit page, under the cards to print.
 2. A card your child doesn't know goes to the "say hello later" pile, with no fuss.
 3. **Say: "You named so many letters! Look at this pile!"**
 
-- **On their own:** names at least 6 letters, including the first letter of their name and at least 4 of M, S, A, T, P, I (the K1 benchmark is about 6 to 10 uppercase letters, Scope and sequence in the level guide`).
+- **On their own:** names at least 6 letters, including the first letter of their name and at least 4 of M, S, A, T, P, I (the Pre-K 3 benchmark is about 6 to 10 uppercase letters, Scope and sequence in the level guide).
 - **A little help:** reaches 6 after you give the keyword for one or two.
-- **Not yet:** fewer than 6, even with keywords. Write which letters your child knew: that is their starting list for K2.
+- **Not yet:** fewer than 6, even with keywords. Write which letters your child knew: that is their starting list for Pre-K 4.
 - **Formats:** App: hear and tap the letter. Hands-on: Letter parade. Everyday: names letters on signs, boxes and books.
 - **What next:** Secure: letter hunts everywhere. Not yet twice: parade only your child's name letters plus 2 others, and add one a week.
 
@@ -33,10 +33,10 @@ The cards named like `this` are on the unit page, under the cards to print.
 
 - **Skill:** Counts sets to 5, gives sets on request and matches numerals 1 to 5.
 - **Builds toward:** K.CC.A.3, K.CC.B.4.b, K.CC.B.5 · **Skill ids:** cc-how-many, cc-count-out, cc-numeral-recognize
-- **Materials:** `counters`; `counting-mats` (5-circle mat and plate mat); `numeral-cards` 1 to 5; `dot-cards` 1 to 5.
+- **Materials:** `counters`; `counting-mats` (the row of 5 boxes and the plate mat); `numeral-cards` 1 to 5; `dot-cards` 1 to 5.
 - **One try:** 1 count of 5 with "how many?", 1 "give me 3", and matching numerals 1 to 5 to dot cards. Note which part wasn't there: often it's just one.
 
-**Game: The number shop.** Your child's the shopkeeper.
+**Game: The number shop.** Your child is the shopkeeper.
 
 1. **Say: "Shopkeeper, how many apples do you have? Count them."** *1, 2, 3, 4, 5.* **Say: "So how many apples?"** *Five!*
 2. **Say: "I'd like 3 apples, please."** Then, for the notes only: **"Now 4, please."**
@@ -53,13 +53,13 @@ The cards named like `this` are on the unit page, under the cards to print.
 
 - **Skill:** Shows rhyme and syllable skills in a mixed game.
 - **Builds toward:** RF.K.2.a, RF.K.2.b · **Skill ids:** pa-rhyme-recognize, pa-syllable-count
-- **Materials:** `rhyme-cards` pairs; `syllable-cards`: sun, pumpkin, rocket, monkey, dog.
+- **Materials:** `rhyme-cards` pairs; `syllable-cards`: sun, turtle, rocket, monkey, dog. For the spinner, write "rhyme" on one side of a card and "clap" on the other.
 - **One try:** a turn-taking game: 5 rhyme-or-not pairs (bee-tree, cat-sun, goat-boat, frog-log, cake-dog) and 5 words to clap, mixed.
 
 **Game: Party spinner.** Flip a card each turn: one side is "rhyme time", the other is "clap time". Taking turns with you is part of the party.
 
 1. **Say: "Rhyme time! Goat, boat. Rhyme or not?"** *Thumbs up!*
-2. **Say: "Clap time! Pump-kin."** *Your child claps 2.*
+2. **Say: "Clap time! Tur-tle."** *Your child claps 2.*
 3. **Say: "You listened to the ends and clapped the parts. What a party!"**
 
 - **On their own:** 4 of 5 rhyme pairs and 4 of 5 clapped words. This is the program's unit-check mark, not a research figure; the research pass mark for rhyme is 8 of 10, and the full 10-pair rhyme game is in the end-of-level review.
@@ -81,17 +81,17 @@ The cards named like `this` are on the unit page, under the cards to print.
 2. **Say: "What shapes did you use?"** *A square and a triangle roof!*
 3. **Say: "You turned the triangle until it fit the roof!"**
 
-- **On their own:** fills the outline with the right pieces (a hint like "try turning it" counts as on their own here) and names one shape they used. Filling outlines piece by piece is the K1 level.
+- **On their own:** fills the outline with the right pieces (a hint like "try turning it" counts as on their own here) and names one shape they used. Filling outlines piece by piece is the Pre-K 3 level.
 - **A little help:** fills it after you hand your child the right piece to place.
 - **Not yet:** pieces near the outline but not on it, even with the right piece in hand.
 - **Formats:** App: drag the shapes into the outline. Hands-on: Build it. Everyday: makes a picture from blocks or shapes in free play.
-- **What next:** Secure: free-build with blocks and shape pieces. Not yet twice: start with the snowman (circles only, no turning). Spatial play is worth doing for its own sake.
+- **What next:** Secure: free-build with blocks and shape pieces. Not yet twice: start with the snowman (three circles, then the hat). Spatial play is worth doing for its own sake.
 
 ## 5. My Book About Me (`k1-u08-l3`, week 31)
 
 - **Skill:** Makes a book with drawings and dictated words and 'reads' it back, pointing to the print.
 - **Builds toward:** W.K.2, RF.K.1.a · **Skill ids:** wr-dictate, wr-informative, ph-emergent-reading, print-directionality
-- **Materials:** your child My Book About Me (drawings with their dictated words).
+- **Materials:** your child's My Book About Me (drawings with their dictated words).
 - **One try:** 1 reading of at least 3 pages.
 
 **Game: Author's reading.** Your child reads their book to you, or to Teddy.
@@ -101,10 +101,10 @@ The cards named like `this` are on the unit page, under the cards to print.
 3. **Say: "You read your own book, and your finger went along the words!"**
 
 - **On their own:** points to the words (not the picture) on most pages, moves their finger along them left to right on at least one page, and tells something about each page. Their words don't need to match the print: pretend reading is exactly right at 3 and 4.
-- **A little help:** points and tells after you put your finger under the words for your child's to "ride" on.
+- **A little help:** points and tells after you put your finger under the words for theirs to "ride" on.
 - **Not yet:** points to the pictures, or tells the pages without pointing.
-- **Formats:** App: tap the words and tell the page. Hands-on: Author's reading. Everyday: "reads" your child's book to someone else.
-- **What next:** Secure: your child shows it to family in week 36. Not yet twice: read each page to their first, finger under the words.
+- **Formats:** App: tap the words and tell the page. Hands-on: Author's reading. Everyday: "reads" their book to someone else.
+- **What next:** Secure: your child shows it to family in week 36. Not yet twice: read each page to them first, finger under the words.
 
 ## 6. Pattern Maker (`k1-u08-m3`, week 31)
 
@@ -117,7 +117,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 
 1. **Say: "You're the designer! Make a pattern for me to copy."**
 2. **Say: "Can you sing your pattern?"** *Red, blue, red, blue!*
-3. Ask, just for talk: **"What keeps happening?"** Any answer is fine; naming the repeating part is not a K1 goal.
+3. Ask, just for talk: **"What keeps happening?"** Any answer is fine; naming the repeating part is not a Pre-K 3 goal.
 4. **Say: "You made a red, blue pattern and sang it!"**
 
 - **On their own:** makes an AB pattern with at least 4 pieces (2 full repeats) and chants it.
@@ -140,10 +140,10 @@ The cards named like `this` are on the unit page, under the cards to print.
 3. Then show your child's name card. **Say: "Let's say the letters in your name."** They name them, pointing.
 4. **Say: "You signed your picture, and you know the letters in your name!"**
 
-- **On their own:** makes marks and says they are their name, and names most of the letters on their name card. Any marks count: writing their name correctly is a K2 goal (Scope and sequence in the level guide, "Not in K1").
+- **On their own:** makes marks and says they are their name, and names most of the letters on their name card. Any marks count: writing their name correctly is a Pre-K 4 goal (Scope and sequence in the level guide, "Not in Pre-K 3").
 - **A little help:** makes marks after you say "Any lines or circles you like", or names most letters after you start the first one.
-- **Not yet:** doesn't want to make marks for your child's name, or names few letters on their card even with a start. Note which letters they knew.
-- **Formats:** App: say the letters in your name. Hands-on: Sign your work. Everyday: "writes" your child's name on a card or drawing on their own.
+- **Not yet:** doesn't want to make marks for their name, or names few letters on their card even with a start. Note which letters they knew.
+- **Formats:** App: say the letters in your name. Hands-on: Sign your work. Everyday: "writes" their name on a card or drawing on their own.
 - **What next:** Secure: let your child sign every drawing. Keep this page in their folder. Not yet twice: sign drawings yourself and talk about it, and name their letters whenever you see them.
 
 ## 8. Compare It! (`k1-u08-m4`, week 32)
@@ -236,15 +236,15 @@ These two games put two of this unit's skills together in one task. Play each on
 
 Once a week, tick **often**, **sometimes** or **not yet**. Every feelings answer is accepted. Use `feelings-faces` for the check-in and the book pause, `calm-cards` for the calm practice and `stop-go-cards` for the game.
 
-- **Feelings (all four):** in the check-in or the book's "How does she feel?" pause, does your child point to or name happy, sad, mad and scared? do they name their own feelings sometimes?
-- **Calm practice:** does your child take a breath or do the turtle with a reminder? do they go to a grown-up for help?
-- **Movement game (Red Light, Green Light, your child holds the cards):** do they show the cards and wait for you to stop and go? do they take turns being the leader? When it goes well about 4 times in 5, make it a little harder: add a slow card, or swap leader every round.
+- **Feelings (all four):** in the check-in or the book's "How does she feel?" pause, does your child point to or name happy, sad, mad and scared? Do they name their own feelings sometimes?
+- **Calm practice:** does your child take a breath or do the turtle with a reminder? Do they go to a grown-up for help?
+- **Movement game (Red Light, Green Light, your child holds the cards):** Do they show the cards and wait for you to stop and go? Do they take turns being the leader? When it goes well about 4 times in 5, make it a little harder: add a slow card, or swap leader every round.
 
 ## Ask the family
 
-- "Has she named letters she knows, or 'signed' a drawing?"
-- "Has she made up a pattern, like clap, stomp, clap, stomp?"
-- "Has she told you something was bigger, longer or heavier?"
+- "Have they named letters they know, or 'signed' a drawing?"
+- "Have they made up a pattern, like clap, stomp, clap, stomp?"
+- "Have they told you something was bigger, longer or heavier?"
 
 ## Record
 

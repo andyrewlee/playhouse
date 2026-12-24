@@ -13,7 +13,7 @@
   "sessions": 2,
   "durationMin": 12,
   "materials": [
-    "Counting mats with 5 and 10 circles (to print)",
+    "Counting mats: 5 boxes and 10 circles (to print)",
     "apple counters (to print)",
     "10 toy blocks or big pinecones",
     "a small pot or bucket",
@@ -40,7 +40,7 @@
       {
         "title": "Garden Rows",
         "skill_ids": ["cc-one-to-one", "cc-rote-count"],
-        "instruction_for_parent": "Row 1: your child touches each ladybug and counts to 5, then says how many. Row 2: count the 10 flowers together as they color each one. No writing.",
+        "instruction_for_parent": "Top box: your child touches each ladybug and counts to 5, then says how many. Bottom box: count the 10 flowers together as they put a crayon dot on each one. No writing.",
         "layout": "sequence",
         "items": [
           {
@@ -60,7 +60,7 @@
               "flower",
               "flower"
             ],
-            "task": "color each flower as you count together to 10"
+            "task": "put a crayon dot on each flower as you count together to 10"
           }
         ]
       }
@@ -79,7 +79,7 @@
           "One to ten together. Now you say it."
         ],
         "praise": "You said the numbers all the way to ten!",
-        "parentCard": "Tap thumbs-up when your child says 1 to 10 in order."
+        "parentCard": "Tap Got it when your child says 1 to 10 in order."
       },
       {
         "type": "count",
@@ -90,7 +90,7 @@
           "One, two, three, four, five. Five ladybugs! Tap 5."
         ],
         "praise": "You touched each ladybug once. Five ladybugs!",
-        "parentCard": "Tap thumbs-up when your child counts 5 and says five.",
+        "parentCard": "Ask your child to touch each ladybug as they count.",
         "picture": "ladybug",
         "count": 5,
         "arrangement": "line",
@@ -99,7 +99,7 @@
       },
       {
         "type": "place",
-        "say": "Put one apple in the empty spot.",
+        "say": "One apple in every spot. Fill the empty one.",
         "hints": [
           "Hmm, let's try again.",
           "Find the spot with no apple. It's glowing.",
@@ -108,8 +108,13 @@
         "praise": "You put one apple in the empty spot. One in each!",
         "parentCard": "Ask: Does every spot have one apple now?",
         "items": [{"picture": "apple", "name": "the apple"}],
-        "spots": [{"empty": true, "name": "the empty spot"}],
-        "answer": [0]
+        "spots": [
+          {"picture": "apple", "name": "the first apple"},
+          {"picture": "apple", "name": "the next apple"},
+          {"picture": "apple", "name": "the last apple"},
+          {"empty": true, "name": "the empty spot"}
+        ],
+        "answer": [3]
       },
       {
         "type": "show",

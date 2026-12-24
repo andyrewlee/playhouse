@@ -41,32 +41,32 @@
       {
         "title": "Where Is the Bee?",
         "skill_ids": ["geo-position-words"],
-        "instruction_for_parent": "Each box shows the bee in two places. Say where the bee should be. Your child colors the bee in that place.",
+        "instruction_for_parent": "Each box shows the bee in two places. Say where the bee should be. Your child circles the bee in that place.",
         "layout": "grid",
         "items": [
           {
             "pictures": ["flower", "bee"],
             "mover": "bee",
             "positions": ["next to", "on top"],
-            "task": "color the bee next to the flower"
+            "task": "circle the bee next to the flower"
           },
           {
             "pictures": ["tree", "bee"],
             "mover": "bee",
             "positions": ["behind", "in front of"],
-            "task": "color the bee behind the tree"
+            "task": "circle the bee behind the tree"
           },
           {
             "pictures": ["bucket", "bee"],
             "mover": "bee",
             "positions": ["in front of", "next to"],
-            "task": "color the bee in front of the bucket"
+            "task": "circle the bee in front of the bucket"
           },
           {
             "pictures": ["house", "bee"],
             "mover": "bee",
             "positions": ["behind", "next to"],
-            "task": "color the bee next to the house"
+            "task": "circle the bee next to the house"
           }
         ]
       }
@@ -107,33 +107,28 @@
         "answer": 0
       },
       {
-        "type": "place",
-        "say": "Put Teddy in front of the pot.",
+        "type": "choose",
+        "say": "Which bunny is in front of the carrot?",
         "hints": [
-          "Hmm, let's try again.",
-          "In front means closer to you. Look at the glowing spot.",
-          "Watch. Closer to you. Now you slide Teddy there."
+          "Hmm, let's look again.",
+          "In front means we can see all of the bunny.",
+          "This bunny is in front. We see all of it. Tap it."
         ],
-        "praise": "You put Teddy in front. Now we can see all of Teddy.",
-        "parentCard": "Ask: Can you see all of Teddy?",
-        "items": [{"picture": "teddy", "name": "Teddy"}],
-        "spots": [
-          {"picture": "pot", "name": "the pot"},
-          {"empty": true, "name": "in front of the pot"}
-        ],
-        "answer": [1],
-        "layout": "column"
+        "praise": "You found the bunny in front of the carrot.",
+        "parentCard": "Put a toy in front of a cup. Ask: Can you see all of it?",
+        "options": [{"picture": "bunny-behind-carrot"}, {"picture": "bunny-in-front-carrot"}],
+        "answer": 1
       },
       {
         "type": "say-aloud",
-        "say": "Tell your grown-up where the bee is.",
+        "say": "Put a toy next to a cup. Where is it?",
         "hints": [
-          "Look at the bee.",
-          "Is the bee next to the flower, or behind it?",
-          "The bee is next to the flower. You say it."
+          "Look at your toy.",
+          "Is it next to the cup, or behind it?",
+          "It is next to the cup. You say it."
         ],
-        "praise": "You told where the bee is!",
-        "parentCard": "Tap thumbs-up when your child says any position word."
+        "praise": "You told where the toy is!",
+        "parentCard": "Help them set up a toy and a cup. Tap Got it when your child says any position word."
       },
       {
         "type": "done",

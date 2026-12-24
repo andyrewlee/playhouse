@@ -1413,6 +1413,224 @@
         "RH.6-8.7",
         "RH.6-8.2"
       ]
+    },
+    {
+      "id": "g6-ready-152",
+      "prompt": "Write C3H8. 'This is propane, the gas in many camping stoves. How many atoms are in one molecule? How many in two molecules? The gray graphite in a pencil is different. It is carbon atoms joined in flat sheets, in the same pattern over and over. Why can I ask how many atoms are in a molecule of propane, but not in a molecule of graphite?'",
+      "lookFor": "11 atoms in one molecule (3 carbon and 8 hydrogen) and 22 in two. Propane comes in separate groups, and every group has the same 11 atoms. Graphite has no separate groups: the pattern goes on to the edge of the piece, so a bigger piece just has more atoms. Salt is like that too. The usual slip is to add 3 and 8 but to think that any solid must be made of molecules.",
+      "ifNotYet": "Go back to Grade 6 unit S01, lesson 1 (Atoms and molecules). Build two water molecules and a small salt pattern from dough, and ask which one could go on growing.",
+      "standards": [
+        "MS-PS1-1"
+      ]
+    },
+    {
+      "id": "g6-ready-153",
+      "prompt": "Copy this list for your child. A clear liquid is put in a freezer: minute 0, 30 °C; minute 5, 19 °C; minute 10, 12 °C; minute 15, 12 °C; minute 20, 12 °C; minute 25, 4 °C. 'Sketch the graph. What was happening from minute 10 to minute 20? What were the particles doing at minute 0, and what are they doing at minute 25?'",
+      "lookFor": "The line falls, stays flat at 12 °C, then falls again. On the flat part the liquid was freezing: heat was still leaving, but the temperature held steady while the particles settled into place. At minute 0 they were sliding past each other. At minute 25 it is a solid, so they stay in their places and only jiggle, more slowly than before. A usual wrong idea is that the freezer stopped working, or that the particles stop moving altogether in a solid.",
+      "ifNotYet": "Go back to unit S01, lessons 2 and 3 (Solids, liquids and gases; Heating and cooling curves). Draw a cooling curve for water turning to ice, and act out the particles as a finger moves along the line.",
+      "standards": [
+        "MS-PS1-4"
+      ]
+    },
+    {
+      "id": "g6-ready-154",
+      "prompt": "'Imagine a cake. The batter weighs 900 grams when it goes into the oven. The baked cake weighs 810 grams. It is brown on top and has a new smell and taste. What is your evidence that new substances were made? Where did the 90 grams go? If we could catch and weigh everything that left the cake, what would the total be?'",
+      "lookFor": "Evidence: the new color, smell and taste, and the cake can't be turned back into batter. The 90 grams went into the air, mostly as steam from the water in the batter, with a little other gas. Everything together would still be 900 grams, because atoms are regrouped or moved, never destroyed. Losing weight isn't proof of a reaction by itself: a wet towel gets lighter too as it dries. The usual wrong idea is that the heat burned the 90 grams away to nothing.",
+      "ifNotYet": "Go back to unit S02, lessons 1 and 2 (Evidence of a reaction; Atoms are never lost). Next time you cook, list what is new and what only changed shape or dried, and ask where any missing weight went.",
+      "standards": [
+        "MS-PS1-2",
+        "MS-PS1-5"
+      ]
+    },
+    {
+      "id": "g6-ready-155",
+      "prompt": "Copy this table for your child. Three cold packs for a lunch box, all with the same kind of mixture. Pack A: 2 scoops, thin cloth, cools by 8 °C, stays cold 15 minutes. Pack B: 4 scoops, thin cloth, cools by 14 °C, stays cold 18 minutes. Pack C: 2 scoops, thick cloth, cools by 6 °C, stays cold 40 minutes. 'What did the extra scoops do? What did the thick cloth do? Design pack D, and tell me what you would do next. Which way does heat move when the pack is cooling the food?'",
+      "lookFor": "Compare A with B: extra scoops cooled it much more and made it last only a little longer. Compare A with C: thick cloth made it last much longer, but it cooled a bit less. Pack D could have 4 scoops and thick cloth. Then build it and test it more than once, because good parts don't always add up. Heat moves out of the food and into the pack. The usual wrong idea is that cold moves into the food.",
+      "ifNotYet": "Go back to unit S02, lessons 3 and 4 (Design a warmer or a cooler; Test and improve it). Make three paper airplanes with one change each, then combine the best parts and test that one too.",
+      "standards": [
+        "MS-PS1-6",
+        "MS-ETS1-3"
+      ]
+    },
+    {
+      "id": "g6-ready-156",
+      "prompt": "'Imagine two rafts floating on a still lake with a rope between them. Ana sits on one. Her dad, who has three times her mass, sits on the other. The rafts are the same. Only Dad pulls the rope, and Ana just holds on. Who moves? Who feels the bigger force? Who speeds up more, and why? Now you want to test whether more mass on Ana's raft makes it speed up less. What would you change, and what would you keep the same?'",
+      "lookFor": "Both rafts move toward each other. The rope pulls on both equally hard, in opposite directions, even though only Dad is pulling. Ana speeds up more, because she and her raft have less mass. For the test, change only the load on Ana's raft. Keep the pull, the rafts, the starting distance and the water the same, time how long she takes to cover a set distance, and try each load a few times. The usual wrong idea is that only the one who gets pulled moves.",
+      "ifNotYet": "Go back to unit S03, lessons 1 and 2 (Every push pushes back; Force, mass and motion). Sit on the floor and pull on a towel together, and name both forces and what each one acts on.",
+      "standards": [
+        "MS-PS2-1",
+        "MS-PS2-2"
+      ]
+    },
+    {
+      "id": "g6-ready-157",
+      "prompt": "'Imagine a closed cardboard box on a wooden table. I slide a compass toward it. At 40 centimeters the needle points north as usual. At 20 centimeters it turns a little toward the box. At 5 centimeters it points straight at the box. What might be in the box? How can it turn the needle without touching it? How would you make sure that it is the box, and not something else in the room? Then ask me a question we could test about what makes the pull stronger.'",
+      "lookFor": "Probably a magnet (a wire coil with a current, or a lump of iron, is a fair answer too). It has a field around it that reaches through the cardboard and the air, and the field is stronger closer in. To make sure, take the box away and see whether the needle goes back to north, or move the box to the other side and see whether the needle follows it. Any question that can be tested counts, such as 'What happens to the distance where the needle first turns if I use two magnets?'",
+      "ifNotYet": "Go back to unit S03, lesson 3 (Electric and magnetic forces). Map the field of a fridge magnet with a compass again, writing down the distance where the needle first moves.",
+      "standards": [
+        "MS-PS2-3",
+        "MS-PS2-5"
+      ]
+    },
+    {
+      "id": "g6-ready-158",
+      "prompt": "Copy this table for your child. The same sled slides into deep, even snow at different speeds. Speed 2: stops after 10 centimeters. Speed 4: stops after 40 centimeters. Speed 6: stops after ? 'What goes in the empty place, and how do you know? What would happen to the 10 centimeters if the sled had twice the mass but still went at speed 2? What does this tell you about driving fast?'",
+      "lookFor": "About 90 centimeters. From speed 2 to speed 4 the speed doubled and the distance became 4 times as long. Speed 6 is 3 times speed 2, so it is 3 × 3 = 9 times as long. With twice the mass, about 20 centimeters, because the energy only doubles. Going a bit faster takes a lot more energy to stop, so a car needs much more room. The usual wrong answer is 70, from adding 30 again.",
+      "ifNotYet": "Go back to unit S04, lesson 1 (Speed matters most). Roll a ball into a paper cup slowly, then about twice as fast, and measure how far the cup slides each time.",
+      "standards": [
+        "MS-PS3-1"
+      ]
+    },
+    {
+      "id": "g6-ready-159",
+      "prompt": "'Imagine two houses that are just alike, side by side, both heated to the same temperature inside. It snows all night. In the morning one roof is still white, and on the other roof the snow has melted. The sun isn't up yet. Which house is better at keeping its heat in? How do you know?' Then: 'The owner of the other house says, Make my house warmer. Turn that into a brief, with two goals we could measure and two limits.'",
+      "lookFor": "The house with the white roof keeps its heat in better. In the other one, heat is getting out through the ceiling and the roof, and it melted the snow. Many children choose the melted roof, because that roof is warmer, but that warmth has left the rooms. Goals need numbers, such as 'loses no more than 2 °C overnight with the heating off' or 'uses a quarter less fuel this winter'. Limits could be the cost, the time, or materials that are safe and won't burn easily.",
+      "ifNotYet": "Go back to unit S04, lesson 3 (Keep the heat in). Walk around your home and find three places where heat gets out in winter, then say what would slow it down in each.",
+      "standards": [
+        "MS-PS3-3",
+        "MS-ETS1-1"
+      ]
+    },
+    {
+      "id": "g6-ready-160",
+      "prompt": "'Ripples cross a pond. They are 3 centimeters from crest to crest, and 8 of them pass a reed every second. How fast are they going? A leaf is floating on the pond. Will the ripples carry it to the shore? Then I drop in a bigger stone, and the new ripples are twice as high. How does their energy compare?'",
+      "lookFor": "24 centimeters a second (3 × 8). The leaf bobs up and down and stays about where it was, because a wave carries energy and not the water (wind could still move it). Twice the amplitude carries 4 times the energy. The usual slips are dividing 8 by 3, and saying that the energy is only twice as much.",
+      "ifNotYet": "Go back to unit S05, lesson 1 (Describing a wave). Shake a rope to make small waves and then big ones, and watch a ribbon tied to the middle: which way does it move?",
+      "standards": [
+        "MS-PS4-1"
+      ]
+    },
+    {
+      "id": "g6-ready-161",
+      "prompt": "'Imagine a weather station on a lonely island. Its radio message is passed along by six other stations before it reaches us, and each one hears it and sends it on. Plan A sends a hum that gets higher as the air gets warmer. Plan B turns the temperature into a code of only two tones, high and low. Every step adds some crackle and wobble. Which plan would you trust, and why? What could still go wrong with your plan?'",
+      "lookFor": "Plan B, the digital one. Each station only has to decide between high and low, so it can send on a clean copy. With plan A nobody can tell a wobble from a real change in temperature, so small errors are passed on and add up. Plan B can still fail: if the noise is strong enough, a high can be taken for a low, or part of the message can be lost. Sending it twice would help. The usual wrong idea is that digital messages can never go wrong.",
+      "ifNotYet": "Go back to unit S05, lesson 3 (Analog or digital?). Whisper a hummed note down a line of family members, then a pattern of claps, and see which one arrives unchanged.",
+      "standards": [
+        "MS-PS4-3"
+      ]
+    },
+    {
+      "id": "g6-ready-162",
+      "prompt": "'Some fleece jackets are made from old drink bottles. The bottles began as oil or natural gas. They are washed, chopped up, melted and pulled into thin threads. When the plastic melts and is pulled into thread, is a new substance made? What makes a plastic different from the small molecules it was built from? Tell me one good thing and one bad thing about these jackets, and where you would check.'",
+      "lookFor": "No, not in that step: it is the same plastic in a new shape, like ice melting and freezing. The new substance was made earlier, when small molecules from oil or gas were joined into long chains (a polymer). Good: such as less waste, less new plastic to make, warm and light. Bad: such as tiny threads that come off in the wash and don't rot. A source that isn't selling jackets, and more than one of them.",
+      "ifNotYet": "Go back to unit S01, lesson 4 (Where plastic comes from) and unit S02, lesson 1 (Evidence of a reaction). Choose three things in the kitchen and ask of each one, 'New substance, or the same one in a new shape?'",
+      "standards": [
+        "MS-PS1-3",
+        "MS-PS1-2"
+      ]
+    },
+    {
+      "id": "g6-ready-163",
+      "prompt": "'Imagine two planets of the same size. Planet Big has 3 times the mass of Planet Small. On each one, an astronaut lifts the same ball 2 meters above some sand. Which planet pulls harder on the ball? Does the ball pull on the planet? On which planet has more energy been stored? Now both let go. Follow the energy until the ball is lying still.'",
+      "lookFor": "Planet Big pulls 3 times as hard, because it has more mass and the ball is just as far from its center. Yes, the ball pulls back on the planet equally hard, but the planet has so much mass that nobody would notice. More energy is stored on Planet Big, because lifting against a stronger pull takes more. As the ball falls, stored energy becomes moving energy. When it lands, the energy goes into pushing the sand aside, warmth and perhaps sound. It isn't destroyed. The usual wrong ideas are that small things don't pull, and that the energy is gone when the ball stops.",
+      "ifNotYet": "Go back to unit S03, lesson 4 (Gravity) and unit S04, lesson 2 (Stored energy). Drop a ball into a tray of rice from two heights, and tell the story of the energy each time: who gave, and who got?",
+      "standards": [
+        "MS-PS2-4",
+        "MS-PS3-2",
+        "MS-PS3-5"
+      ]
+    },
+    {
+      "id": "g6-ready-164",
+      "prompt": "Copy this table for your child. Three cloths for a tent in a hot, sunny desert. For every 100 units of sunlight, white cloth reflects 60 and lets 30 through. Black cloth reflects 5 and lets none through. Silver cloth reflects 85 and lets 5 through. 'How much does each cloth absorb? Which tent would be the darkest inside? Which would be the coolest? Why aren't they the same one?'",
+      "lookFor": "White absorbs 10, black 95 and silver 10, since the three parts must add up to 100. The black tent is the darkest, because no light gets through. The silver tent is the coolest, because it sends most of the sunlight away. Black cloth soaks up nearly all the light, gets hot, and passes that heat to the air and people inside. White lets in 30 units, which are absorbed inside and warm the tent. The usual wrong idea is that the darkest tent must be the coolest.",
+      "ifNotYet": "Go back to unit S05, lesson 2 (Reflect, absorb, pass through) and unit S04, lesson 3 (Keep the heat in). Put foil, white paper and black paper in the sun for ten minutes, then feel the air just under each one.",
+      "standards": [
+        "MS-PS4-2",
+        "MS-PS3-3"
+      ]
+    },
+    {
+      "id": "g6-ready-165",
+      "prompt": "Copy this for your child. Imagine a dig beside a lake. Top layer: clay pots, floors of houses, many sheep bones, burned wheat. Middle layer: flat stones for grinding, burned wild seeds, a few fish bones. Bottom layer: stone points, many fish bones and deer bones. 'Which layer is the oldest? Tell the story of how life changed here. What probably stayed the same? What might be missing from the ground? Which part of your story are you least sure of?'",
+      "lookFor": "The bottom is the oldest, as long as nobody has dug the layers up. People hunted and fished, then gathered and ground wild seeds, and later grew wheat, kept sheep and lived in houses. The same: they ate food from around the lake, and they ground or cooked seeds in both later layers. Missing: such as wood, skins, baskets, nets, songs and names. A fair doubt is enough, such as whether the sheep were kept or hunted, how long each change took, or whether new people had moved in. 'We can't be sure' with a reason is a strong answer.",
+      "ifNotYet": "Go back to unit H01, lessons 1 and 3 (How we know about people before writing; The farming revolution). Look into a wastebasket together, from the top down, and work out the story of the day and what the basket can't tell you.",
+      "standards": [
+        "D2.His.10.6-8",
+        "D2.His.11.6-8",
+        "D2.His.2.6-8"
+      ]
+    },
+    {
+      "id": "g6-ready-166",
+      "prompt": "'In the coldest part of the ice age the sea was about 125 meters lower than it is now. Imagine two islands. The sea between the mainland and Fern Island is 40 meters deep today. The sea between the mainland and Rock Island is 300 meters deep. Stone tools from the ice age are found on both. How could people have reached each one? What do the tools on Rock Island tell you about those people? What happened to Fern Island when the ice melted?'",
+      "lookFor": "Fern Island: they could walk, because the sea floor there was dry land when the sea was 125 meters lower. Rock Island: they had to cross water, because the gap was still deep. So its people had some kind of boat or raft, even if none has been found, and the skill to use it. When the ice melted the sea rose and cut Fern Island off, so its people could no longer walk to and fro, and ideas and goods needed boats too. The usual slip is to think that low seas joined every island to the land.",
+      "ifNotYet": "Go back to unit H01, lesson 2 (People spread across the world). Set two stones in a deep dish, one on a ridge of dough and one alone, add water, and take it away a cup at a time to see which one is joined first.",
+      "standards": [
+        "D2.Geo.8.6-8",
+        "D2.Geo.7.6-8"
+      ]
+    },
+    {
+      "id": "g6-ready-167",
+      "prompt": "Read this aloud. Imagine a clay tablet: 'Ilu has taken 60 baskets of barley from the temple. He will give back 70 after the harvest. If the river takes his field, he will give nothing this year. Three people saw this.' 'Why write this down, and why name people who saw it? Who does each part help? What can this tablet tell us about life there? Name something it can't tell us.'",
+      "lookFor": "Writing it down means that neither side can change the story later, and the three people can say what was agreed. The 70 baskets help the temple, which gets more back than it gave. The flood rule helps Ilu, who won't be ruined by bad luck. It tells us that temples stored and lent grain, that people farmed near a river that could flood, and that they counted and made agreements. It can't tell us such things as whether Ilu paid, whether he thought it was fair, or whether everybody got the same terms.",
+      "ifNotYet": "Go back to unit H02, lesson 2 (The first written laws). Write a short agreement about a real swap or chore at home, sign it, and talk about what each line protects.",
+      "standards": [
+        "D2.Civ.3.6-8",
+        "D2.His.13.6-8"
+      ]
+    },
+    {
+      "id": "g6-ready-168",
+      "prompt": "Read this aloud. Imagine two lands. The river land has mud, grain and a big army, but no metal. The hill land has copper and little soil. The river king's wall says, 'The hill people love me. Every year they bring me gifts of copper.' A hill song says, 'Stone by stone we carry our mountain down to him.' 'Why does the river king want this copper? What could the two lands have traded fairly? Why do the wall and the song tell it so differently? What would help you find out more?'",
+      "lookFor": "His land has no metal, and copper makes tools, weapons and fine things. The river land has grain to spare and the hills have copper, so grain for copper would suit both. The king wants to look loved and strong, and he gains. The hill people do the work and give up what they have, perhaps out of fear of the army. The word gifts may hide that they had no choice. To find out more: such as records of grain sent back, burned villages, letters or graves in the hills. The song has a side too, so your child shouldn't simply believe it.",
+      "ifNotYet": "Go back to unit H02, lesson 4 (Kush, trade and power). Take one event at home, such as a borrowed bike, and tell it from both sides, then say what each side left out.",
+      "standards": [
+        "D2.Geo.11.6-8",
+        "D2.His.4.6-8"
+      ]
+    },
+    {
+      "id": "g6-ready-169",
+      "prompt": "'Players on a team keep coming late. Coach A says: I will be first on the field every day, and they will learn from me. Coach B says: One clear rule for all. Late means no game on Saturday, whoever you are. Coach C says: Stop pushing. Drop half the rules and let the team find its own rhythm. Which coach sounds like a Confucian, which like a Legalist and which like a Daoist? What is good about each way, and what could go wrong? Which would you want for running a whole empire?'",
+      "lookFor": "A is Confucian (good example and duty), B is Legalist (clear laws with punishments) and C is Daoist (not forcing things). Any sensible good and bad side: a good example may be ignored; a strict rule is the same for everyone but can be harsh and make people angry; few rules can bring calm or a muddle. Any choice for the empire is fine with a reason. A strong answer mixes them, as the Han did when they kept offices and laws from the Qin and honored Confucian teaching.",
+      "ifNotYet": "Go back to unit H03, lesson 3 (Dynasties and big ideas in China). Take one small problem at home and give three pieces of advice for it, one in each voice, and let the others guess who is speaking.",
+      "standards": [
+        "D2.Civ.6.6-8"
+      ]
+    },
+    {
+      "id": "g6-ready-170",
+      "prompt": "Copy this for your child. Imagine towns on one trade road, in order, with the date of the oldest shrine of a new faith in each. Ames, 100. Bell, 250. Corr, 400. Dune, 600. Elm is a town far from the road, and it has no shrine. The same kind of coin is found in Ames, Bell, Corr and Dune, but not in Elm. 'What pattern do you see? How might the faith have traveled? How did the coins help the traders? What can't the list prove? What would you want to look for next?'",
+      "lookFor": "The shrines get later as you go along the road, so the faith probably began near Ames and spread from town to town with traders, teachers and travelers. With the same coins a trader can sell to one person and buy from another, without having to find someone who wants an exact swap, so more people travel and meet. The list doesn't prove who carried the faith or why people took it up, and older shrines may be lost or not yet found. Elm might have been missed too. Look for such things as letters, travelers' graves, older shrines, or copied books.",
+      "ifNotYet": "Go back to unit H03, lessons 1 and 4 (Cities of the Indus; The Silk Road). Choose a song, a word or a food your family likes, and trace how it reached you, one person at a time.",
+      "standards": [
+        "D2.Geo.7.6-8",
+        "D2.Eco.5.6-8",
+        "D2.His.12.6-8"
+      ]
+    },
+    {
+      "id": "g6-ready-171",
+      "prompt": "'Imagine a club with 300 members. The president makes all the rules, decides who has broken them, and has no end date. Give the club two limits on the president, and say what problem each one would prevent. Say whether each idea is like Athens, Rome or the United States. Then: the club needs a new name, someone to look after the money, and three people to clear up this week. How should each be chosen?'",
+      "lookFor": "Two real limits, each with a problem it prevents. Such as: a fixed term, so nobody stays forever (Rome and the United States); a second leader who can say no (Rome's two consuls); someone else to judge who broke the rules (separate courts in the United States); members voting on the rules themselves (Athens); a way to remove a bad president (impeachment in the United States). For the jobs: a vote for the name, someone with skill for the money (chosen by vote or by the leaders, and checked by others), and lots or turns for clearing up. Other choices are fine with a good reason.",
+      "ifNotYet": "Go back to unit H04, lessons 1 and 2 (Democracy in Athens; The Roman Republic). Draw the club as boxes, with an arrow for each person who can stop another, and look for a box that nobody can stop.",
+      "standards": [
+        "D2.Civ.4.6-8",
+        "D2.Civ.5.6-8",
+        "D2.Civ.11.6-8"
+      ]
+    },
+    {
+      "id": "g6-ready-172",
+      "prompt": "Copy this for your child. The end of an imagined empire. Year 1: poor harvests begin, and less tax comes in. Year 8: two generals fight each other to be ruler. Year 9: the border forts are left empty. Year 12: raiders take the silver mines. Year 15: the soldiers aren't paid, and many go home. Year 20: the last ruler leaves the capital. 'Which cause mattered most? Give me a claim, two facts and a reason. Show how one cause made another worse. Then tell me the best point against you, and answer it.'",
+      "lookFor": "Any cause is fine if it is argued. For example: the war between the generals mattered most, because it came just before the forts were left empty, and that let the raiders in. Without the mines there was no silver for the soldiers. A fair point against it is that the poor harvests came first and may have started the quarrel. An answer might be that empires can live through poor harvests if they stay united. The usual slip is to pick the last event because it is the last, or to list causes without joining them. Coming first or last doesn't make a cause the biggest.",
+      "ifNotYet": "Go back to unit H04, lesson 4 (Why did Rome fall?). Take something small that went wrong this week, write three causes on slips, and ask of each one, 'Would it still have happened without this?'",
+      "standards": [
+        "D2.His.15.6-8",
+        "D2.His.16.6-8"
+      ]
+    },
+    {
+      "id": "g6-ready-173",
+      "prompt": "'Someone says: Extra food made everything else possible, the cities, the writing, the rulers and the armies. Give me evidence for this from two places we studied this year. Then give me one thing that extra food can't explain on its own. Do you agree with the claim?'",
+      "lookFor": "Two of, for example: in Sumer, extra barley fed priests, builders and scribes, and early writing kept count of grain; in Egypt, stored grain fed pyramid crews and gave the pharaoh power; the rulers of China collected taxes to pay for officials; Rome needed grain from Egypt to feed the city. Not explained by food alone: such as canals that had to be planned together, trade for metal and wood, beliefs, good or bad leaders, or why places with plenty of grain still turned out so different. Also, some people settled in villages before they farmed. Yes, no or partly are all fine with a reason. A strong answer says that extra food made cities possible but didn't decide what they would be like.",
+      "ifNotYet": "Go back to unit H01, lesson 3 (The farming revolution) and unit H02, lessons 1 and 3 (Cities between two rivers; Egypt and the Nile). Write 'extra grain' in the middle of a page, draw arrows to what it led to, and add one other cause to each arrow.",
+      "standards": [
+        "D2.His.1.6-8",
+        "D2.His.14.6-8"
+      ]
     }
   ]
 }

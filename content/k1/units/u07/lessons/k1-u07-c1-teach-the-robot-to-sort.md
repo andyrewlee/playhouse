@@ -19,6 +19,7 @@ Some computers learn by looking at examples, not by being told rules. If we show
 - Counters (to print), for counting each group.
 - A box or paper bag with eyes drawn on it, to be the robot.
 - Teach the Robot page (to print), crayons.
+- Music and pose cards (to print) for the movement game.
 
 ## Before you start
 
@@ -54,11 +55,11 @@ Then do the screens together. Your child sorts fruit and toys, then teaches a pr
 - **Teaching turn:** your child shows the robot two examples for each basket. **Say: Robot, this is fruit. This is a toy.**
 - **Robot turn:** pull out a surprise. The robot only looks at color and shape, so it guesses. With the red ball: **Say (robot voice): Beep! Red and round. Fruit!** **Say: Is the robot right?** *No! It's a toy!*
 - **Fix-it turn:** your child moves it and chooses one more example to show the robot. **Say (robot voice): Beep! Now I know. A red ball can be a toy.**
-- **The end:** when nothing is left behind your back, the robot gets one last thing it has never seen, like a spoon or a toy truck, and sorts it right all by itself. Robot does a stiff-armed happy dance. Your child gets the last word: **Say: Did the robot learn?**
+- **The end:** when nothing is left behind your back, the robot gets one last thing it has never seen, like a pear or a toy truck, and sorts it right all by itself. Robot does a stiff-armed happy dance. Your child gets the last word: **Say: Did the robot learn?**
 
 **Count the groups.** Count each basket, moving one counter for each thing. **Say: Which basket has more?**
 
-**Teach the Robot page.** Your child draws a line from each picture to the fruit basket or the toy box.
+**Teach the Robot page.** Each box has a fruit and a toy. In the top two, your child circles the fruit. In the bottom two, they circle the toy.
 
 End by sorting something real: **Say: Can you sort the spoons and forks for me?**
 
@@ -106,7 +107,7 @@ End by sorting something real: **Say: Can you sort the spoons and forks for me?*
 
 ## Check for understanding
 
-**What to do:** in play, put a fruit and a toy in two baskets. Hand your child 4 more things, one at a time. Then let the box robot put one in the wrong basket. **Say: Is the robot right?**
+**What to do:** In play, put a fruit and a toy in two baskets. Hand your child 4 more things, one at a time. Then let the box robot put one in the wrong basket. **Say: Is the robot right?**
 
 - **Got it:** sorts at least 3 of 4 by the rule and says the robot is wrong and moves the thing, on their own.
 - **Not yet:** puts things anywhere, or agrees with the robot's mistake even after you ask "Can you eat it?"

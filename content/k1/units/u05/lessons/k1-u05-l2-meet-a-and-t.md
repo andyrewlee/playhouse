@@ -9,7 +9,7 @@
 
 ## Why this matters
 
-This is alphabet knowledge: knowing letters by name. Knowing letters is one of the two early skills that best predict later reading. At Pre-K 3 the names are the skill, uppercase first. Every letter is said the same three-part way, name, sound, keyword ("A, /a/, apple"), because teaching a letter's name and sound together helps children learn both. The sound is exposure only. You never score it. In Pre-K 4 their sounds are taught on purpose, and by the end of Kindergarten your child meets the Common Core Kindergarten standard to recognize and name all upper- and lowercase letters (RF.K.1.d).
+This is alphabet knowledge: knowing letters by name. Knowing letters is one of the two early skills that best predict later reading. At Pre-K 3 the names are the skill, uppercase first. Every letter is said the same three-part way, name, sound, keyword ("A, /a/, apple"), because teaching a letter's name and sound together helps children learn both. The sound is exposure only. You never score it. In Pre-K 4 their sounds are taught on purpose, and by the end of Kindergarten your child meets the Common Core standard to recognize and name all upper- and lowercase letters (RF.K.1.d).
 
 T's sound is right at the start of its name, and letters like that are learned more readily. A's name is not its sound, so say both every time. Brief lessons with spread-out review of earlier letters help alphabet learning, so M and S join today's games.
 

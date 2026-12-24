@@ -3,12 +3,12 @@
 ## At a glance
 
 - Today your child is Teddy's party helper: they count, give Teddy what he asks for and match number cards.
-- Session A (day 1): 4 short screens. Session B (day 2): the Party Helper game. Friday is for review and Number Road.
+- Session A (day 1): a few short screens. Session B (day 2): the Party Helper game. Friday is for review and Number Road.
 - Counting stays at 5 or under. Giving is 2 and 3, with 4 and 5 as tries.
 
 ## Why this matters
 
-Counting has three jobs: count a set to say how many, count out a set when asked ("Give me 3"), and match a numeral to an amount. Today they come together in one game. They build toward the Common Core Kindergarten standards for counting to tell how many (K.CC.B.4.b, K.CC.B.5) and for linking a written numeral to a set (K.CC.A.3). At K1 your child reads numerals 1 to 5 and never writes them.
+Counting has three jobs: count a set to say how many, count out a set when asked ("Give me 3"), and match a numeral to an amount. Today they come together in one game. They build toward the Common Core Kindergarten standards for counting to tell how many (K.CC.B.4.b, K.CC.B.5) and for linking a written numeral to a set (K.CC.A.3). At Pre-K 3 your child reads numerals 1 to 5 and never writes them.
 
 Children's number skills grow in a predictable order, so each part is pitched at your child's next step. Counting and naming small groups they can see is linked to knowing what number words mean. Apps help most when paired with real objects and talk, so the counters do most of the work.
 
@@ -42,7 +42,7 @@ Feelings check-in, 10 seconds. Lay out the 4 faces. **Say: "How do you feel righ
 
 ### 3. Screen time (3-5 min, never over 7)
 
-**Session A.** Sit beside your child for 4 short screens. Touch-count with them. If they pause, the hint ladder asks again, counts with them slowly, then shows them and lets them do it.
+**Session A.** Sit beside your child for a few short screens. Touch-count with them. If they pause, the hint ladder asks again, counts with them slowly, then shows them and lets them do it.
 
 No screen? Put out 3 counters. **Say: "How many? Find the number card."**
 
@@ -57,7 +57,7 @@ No screen? Put out 3 counters. **Say: "How many? Find the number card."**
 3. **Match it:** lay a numeral card by the plate. **Say: "This card says 2. Put that many on the plate."** Or make a set and your child finds the card.
 4. On your helper turns, give Teddy 4 when he asked for 3. **Say: "There you go, Teddy, three!"** *Your child shouts "That's four!"* **Say: "Oops. Can you fix it?"** They take one off.
 5. The party ends when every numeral card from 1 to 5 has been used. Teddy "eats" his cupcakes and your child leads one big "Happy Birthday" hum.
-6. Printable: your child counts each group and colors its number.
+6. Printable: your child counts each group and circles its number. On the second page each box is one of Teddy's plates: they read the number with you and put that many counters in the box.
 7. End with real things: count the spoons or cups on the table together.
 
 ### 5. Talk about it (1-2 min)
@@ -109,7 +109,7 @@ Lay the 4 card by Teddy's plate. Be a party robot and say your step first: "Put 
 - **Your child recounts when you ask how many.** They think "how many" means "count." Model the last number with a little punch: "One, two, three. Three!"
 - **Your child grabs a handful for "give me 3."** They haven't linked the number to stopping. Slow it down: "Count them onto the plate. Stop at 3."
 - **Your child touches one cupcake and says two numbers, or skips one.** Have them slide each cupcake onto the plate as they say its number, so every number gets one move.
-- **You quiz numerals 6 to 10 or ask your child to write them.** Those wait for K2.
+- **You quiz numerals 6 to 10 or ask your child to write them.** Those wait for Pre-K 4.
 
 ## Check for understanding
 

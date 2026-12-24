@@ -14,6 +14,7 @@
   "materials": [
     "2 small plates and 1 bowl",
     "4 or 6 safe snack pieces your child has eaten before (or apple counters (to print))",
+    "Fair Share Plates page (to print) and 4 to 6 counters to put on it",
     "a teddy or toy animal",
     "feelings faces (to print)",
     "music and pose cards (to print)"
@@ -37,15 +38,10 @@
       {
         "title": "Fair Share Plates",
         "skill_ids": ["oa-fair-share", "cc-compare-groups"],
-        "instruction_for_parent": "Your child shares 4 or 6 counters onto the plates, one here, one there. Ask: Is it fair? No writing.",
+        "instruction_for_parent": "Boxes 1 and 2: your child shares counters onto the plates, one here, one there. Boxes 3 and 4: ask, Is it fair? Same, or not the same? No writing.",
         "layout": "mat",
         "items": [
-          {
-            "plates": 2,
-            "snack": "cracker",
-            "count": 4,
-            "task": "share 4 crackers, one for each plate"
-          },
+          {"plates": 2, "snack": "cookie", "count": 4, "task": "share 4 cookies, one at a time"},
           {
             "plates": 2,
             "snack": "strawberry",
@@ -53,7 +49,7 @@
             "task": "share 6 strawberries, one at a time"
           },
           {"plates": [3, 3], "snack": "apple", "task": "same? point to each pair"},
-          {"plates": [2, 1], "snack": "cookie", "task": "not the same! who needs one more?"}
+          {"plates": [3, 2], "snack": "cookie", "task": "not the same! who needs one more?"}
         ]
       }
     ]
@@ -90,7 +86,10 @@
         "praise": "One for Teddy, one for you. Fair!",
         "parentCard": "Ask: Who gets the next one?",
         "items": [{"picture": "apple", "name": "the apple"}],
-        "spots": [{"picture": "plate", "name": "your plate"}],
+        "spots": [
+          {"picture": "plate", "name": "your plate"},
+          {"picture": "teddy", "name": "Teddy"}
+        ],
         "answer": [0]
       },
       {
@@ -103,8 +102,8 @@
         ],
         "praise": "You found the fair plates. Two and two are the same.",
         "parentCard": "Ask: How do you know they are the same?",
-        "options": [{"picture": "plates-2-and-2"}, {"picture": "plates-3-and-1"}],
-        "answer": 0
+        "options": [{"picture": "plates-3-and-1"}, {"picture": "plates-2-and-2"}],
+        "answer": 1
       },
       {
         "type": "show",

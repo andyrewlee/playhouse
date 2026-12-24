@@ -9,7 +9,7 @@
 
 ## Why this matters
 
-This is numeral recognition: knowing that the mark "3" means three things. Until now your child has said number words, counted small groups and seen 1 to 3 at a glance. Today they link those amounts to written numerals. In Unit 6 they add 4 and 5, and in Pre-K 4 they read numerals to 10. In Kindergarten they write numbers 0 to 20 and label a group with its numeral, the Common Core Kindergarten standard K.CC.A.3. Counting each thing once (K.CC.B.4.a) is how they check their match today.
+This is numeral recognition: knowing that the mark "3" means three things. Until now your child has said number words, counted small groups and seen 1 to 3 at a glance. Today they link those amounts to written numerals. In Unit 6 they add 4 and 5, and in Pre-K 4 they read numerals to 10. In Kindergarten they write numbers 0 to 20 and label a group with its numeral, the Common Core standard K.CC.A.3. Counting each thing once (K.CC.B.4.a) is how they check their match today.
 
 A few short sessions of a straight number board game improved counting, number reading and comparing, and the gains lasted weeks, which is why the Number Road comes back as a review game this unit. Parents counting and naming groups the child can see is linked to understanding what number words mean. Writing numerals waits for Pre-K 4 and Kindergarten, so today is all about matching, never writing.
 
@@ -19,6 +19,7 @@ A few short sessions of a straight number board game improved counting, number r
 - Counters (to print). Use 6 of one kind as "raindrops".
 - Dot cards 1 to 3 (to print).
 - Weather Station pages (to print). Cut out the number tiles at the bottom of page 1 ahead of time.
+- A bowl for the raindrops, and a yellow lid and 2 cotton balls for the weather chart.
 - Crayons. Substitutes: buttons or cereal for counters; 1, 2 and 3 written big on sticky notes for numeral cards.
 - The feelings card, by the weather chart.
 

@@ -16,6 +16,7 @@
     "heavy-light cards (to print)",
     "4 or 5 pairs of household objects that differ a lot in weight",
     "2 paper bags",
+    "a basket",
     "a toy dump truck or a bag",
     "4 feeling faces",
     "the Heavy or Light page (to print)"
@@ -102,11 +103,11 @@
       },
       {
         "type": "choose",
-        "say": "Put the heavy one in the truck.",
+        "say": "The truck wants the heavy one. Which one?",
         "hints": [
           "Hmm, let's look again.",
           "Which one would pull your arm down?",
-          "The rock is heavy. Drag it to the truck."
+          "The rock is heavy. Tap the rock."
         ],
         "praise": "You loaded the heavy rock into the truck.",
         "parentCard": "Find a real heavy thing to load next.",

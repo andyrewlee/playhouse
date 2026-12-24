@@ -2,7 +2,7 @@
 
 ## The big idea
 
-This is the last teaching unit of K1, and it is a celebration. There are no brand-new skill areas. Each lesson pulls together skills your child practiced in Units 1 to 7 and lets them use them in a fresh, mixed-up way: letters march out of order, rhymes and claps share one game, counting, giving and matching happen together, and every kind of comparing shows up at once. Two lessons are their own work: a book about themselves and their own marks for their name.
+This is the last teaching unit of Pre-K 3, and it is a celebration. There are no brand-new skill areas. Each lesson pulls together skills your child practiced in Units 1 to 7 and lets them use them in a fresh, mixed-up way: letters march out of order, rhymes and claps share one game, counting, giving and matching happen together, and every kind of comparing shows up at once. Two lessons are their own work: a book about themselves and their own marks for their name.
 
 Why mix and revisit? Practice spread over days beats piling it into one session, even for 3-year-olds. Pulling an answer from memory helps too, but only when your child mostly succeeds, so every lesson has two-choice help, a 3-step hint ladder and ends on a win. We mix only skills they have practiced many times, because the research on mixing comes from older children.
 
@@ -19,7 +19,7 @@ The theme is their own growth: baby photos, their baby sock next to their foot, 
 
 Extension (computing), week 32: [Find the Silly Step](lessons/k1-u08-c1-find-the-silly-step.md): finds and fixes the silly step in getting dressed, brushing teeth and bedtime, and plays "robot gets dressed" with you.
 
-Each lesson's JSON file has a `review` list of the earlier lessons it revisits. If one part feels shaky, open that earlier lesson and replay its "Play it" part. The unit check is the unit check, and the extra games are in the unit's Activities.
+Each lesson's JSON file has a `review` list of the earlier lessons it revisits. If one part feels shaky, open that earlier lesson and replay its "Play it" part. The unit check comes at the end of the unit, and the extra games are in the unit's Activities.
 
 ## A week in this unit
 
@@ -34,7 +34,7 @@ One short sitting a day, 10 to 15 minutes. The app's Today page gives you one pa
 
 Week numbers in this guide are the plan's pace, not dates. If a week slips, the app keeps your place and the unit still ends with its check.
 
-**Review is most of the work.** About three-quarters of each session is review. Items come back on an expanding schedule (same day, 1 day, 3 days, 7 days, then 14 days, never longer at K1 until secure), most overdue first, with at most one new item a session. The app keeps this list. On paper, use the review list below.
+**Review is most of the work.** About three-quarters of each session is review. Items come back on an expanding schedule (same day, 1 day, 3 days, 7 days, then 14 days, never longer at Pre-K 3 until secure), most overdue first, with at most one new item a session. The app keeps this list. On paper, use the review list below.
 
 **Every day:** read the book of the week, 2 to 5 minutes of drawing or scribbling in play on big or upright paper, a song or rhyme, the movement game, counting and shape talk in routines, about 3 hours of active play with 1 hour of it energetic, and one calm practice of the turtle while your child is calm. No screen part within an hour of bed.
 
@@ -54,14 +54,14 @@ Play Number Road (`number-road`: the straight 1 to 10 board, two pawns and the 1
 
 ## Book of the week
 
-Read the book of the week at least 3 times, and make at least 3 of those talking reads. For each target word: say it, give the kid meaning, point to the picture, and use it today. Use the PEER loop on the prompts: Prompt your child, Evaluate (accept their answer warmly), Expand (add a few words), Repeat (they say your longer version). At K1 use only completion, open-ended and who/what/where prompts; save recall and "has this happened to you" prompts for K2. Teaching words on purpose helps young children learn them, and hearing the same story again helps 3-year-olds keep new words.
+Read the book of the week at least 3 times, and make at least 3 of those talking reads. For each target word: say it, give the kid meaning, point to the picture, and use it today. Use the PEER loop on the prompts: Prompt your child, Evaluate (accept their answer warmly), Expand (add a few words), Repeat (they say your longer version). At Pre-K 3 use only completion, open-ended and who/what/where prompts; save recall and "has this happened to you" prompts for Pre-K 4. Teaching words on purpose helps young children learn them, and hearing the same story again helps 3-year-olds keep new words.
 
-| Week | Book | Target words | K1 prompt card |
+| Week | Book | Target words | Pre-K 3 prompt card |
 |---|---|---|---|
-| 29 | **Leo the Late Bloomer** by Robert Kraus | **bloom**: to grow and get ready, like a flower opening. **late**: after the usual time. **watch**: to keep looking at something. | Completion: "Then one day, in his own good time, Leo..." *bloomed!* Open-ended: "What is happening on this page?" "What do you think Leo will do next?" Who/what/where: "Who is watching Leo?" "Where is Leo now?" How does your child feel?: "Leo can't draw yet. How does Leo feel? Point to a face." |
-| 30 | **Is Your Mama a Llama?** by Deborah Guarino | **llama**: a furry animal with a long neck. **guess**: to say what you think when you're not sure. | Completion: "Is your mama a..." *llama?* Open-ended: "What do you see on this page?" "Who do you think his mama is?" Who/what/where: "Who is the little llama asking?" "Where does this animal live?" How does your child feel?: "The little llama finds his mama. How does he feel?" |
-| 31 | **Peter's Chair** by Ezra Jack Keats | **cradle**: a little rocking bed for a baby. **fit**: to be the right size to go in. **paint**: to color with a brush. | Completion: "Peter tried to sit in his chair, but he was too..." *big!* Open-ended: "What is Peter doing here?" "What do you think he will do with his chair?" Who/what/where: "Who is the new baby?" "Where did Peter take his chair?" How does your child feel?: "His old cradle is painted pink. How does Peter feel?" |
-| 32 | **Titch** by Pat Hutchins | **tiny**: very, very little. **pinwheel**: a toy that spins in the wind. **grew**: got bigger. | Completion: "Pete had a great big bike. Mary had a big bike. And Titch had a little..." *tricycle!* Open-ended: "What is happening here?" "What do you think the seed will do?" Who/what/where: "Who is the littlest?" "What did Titch hold?" How does your child feel?: "Titch has the littlest toy. How does Titch feel?" |
+| 29 | **Leo the Late Bloomer** by Robert Kraus | **bloom**: to grow and get ready, like a flower opening. **late**: after the usual time. **watch**: to keep looking at something. | Completion: "Then one day, in his own good time, Leo..." *bloomed!* Open-ended: "What is happening on this page?" "What do you think Leo will do next?" Who/what/where: "Who is watching Leo?" "Where is Leo now?" Feelings: "Leo can't draw yet. How does Leo feel? Point to a face." |
+| 30 | **Is Your Mama a Llama?** by Deborah Guarino | **llama**: a furry animal with a long neck. **guess**: to say what you think when you're not sure. | Completion: "Is your mama a..." *llama?* Open-ended: "What do you see on this page?" "Who do you think his mama is?" Who/what/where: "Who is the little llama asking?" "Where does this animal live?" Feelings: "The little llama finds his mama. How does he feel?" |
+| 31 | **Peter's Chair** by Ezra Jack Keats | **cradle**: a little rocking bed for a baby. **fit**: to be the right size to go in. **paint**: to color with a brush. | Completion: "Peter tried to sit in his chair, but he was too..." *big!* Open-ended: "What is Peter doing here?" "What do you think he will do with his chair?" Who/what/where: "Who is the new baby?" "Where did Peter take his chair?" Feelings: "His old cradle is painted pink. How does Peter feel?" |
+| 32 | **Titch** by Pat Hutchins | **tiny**: very, very little. **pinwheel**: a toy that spins in the wind. **grew**: got bigger. | Completion: "Pete had a great big bike. Mary had a big bike. And Titch had a little..." *tricycle!* Open-ended: "What is happening here?" "What do you think the seed will do?" Who/what/where: "Who is the littlest?" "What did Titch hold?" Feelings: "Titch has the littlest toy. How does Titch feel?" |
 
 Peter's Chair pairs well with My Book About Me (week 31), and Titch with Compare It! (week 32). Add the target words to the review list as vocabulary items. Their own My Book About Me joins the shelf in week 31 as a book they "read" to you.
 
@@ -90,9 +90,9 @@ Most of this you already have. All cards are in `manipulatives/`.
 - From home: a pot or toy drum, a gift bag, a stuffed animal, a shoebox or basket, a baby photo and a recent photo, something your child wore as a baby, a tray of salt or sand, short crayons, big paper, and a stapler or yarn for the book.
 - The lesson pages: each lesson has one to print, at the end of its own page here.
 
-## By the end of K1, your child can usually...
+## By the end of Pre-K 3, your child can usually...
 
-These are the K1 exit benchmarks from the scope and sequence. "Usually" means secure, as defined above, not once. A few "not yet" items are normal and simply carry into K2.
+These are the Pre-K 3 exit benchmarks from the scope and sequence. "Usually" means secure, as defined above, not once. A few "not yet" items are normal and simply carry into Pre-K 4.
 
 **Literacy**
 - Stays engaged in a 5 to 10 minute shared book with talk; answers simple who, what and where questions about pictures.
@@ -101,7 +101,7 @@ These are the K1 exit benchmarks from the scope and sequence. "Usually" means se
 - Claps the syllables in your child's name and in 2-syllable words (4 of 5).
 - Finds their name among 3 or 4 name cards; names the first letter of their name and about 6 to 10 uppercase letters, including their name letters and M, S, A, T, P, I.
 - Tells 1 or 2 things that happened in a familiar story, or acts it out with props.
-- Draws vertical and horizontal lines and a closed circle from a model; tells about your child's drawings; makes their own marks for their name.
+- Draws vertical and horizontal lines and a closed circle from a model; tells about their drawings; makes their own marks for their name.
 
 **Math**
 - Recites 1 to 10 reliably (toward 20).
@@ -122,7 +122,7 @@ These are the K1 exit benchmarks from the scope and sequence. "Usually" means se
 - Takes a breath or does the turtle with a reminder; goes to a grown-up for help.
 - Follows a 2-step direction; stops when the music stops; waits a few seconds for a turn with a reminder.
 
-**Not in K1 (K2 owns these):** letter sounds as a scored skill, lowercase mastery, producing rhymes, odd one out of 3, counting words in a sentence, 3-syllable clapping as a benchmark, onset-rime, first-sound isolation, retelling 3 events in order, counting objects past 10, cardinality to 10, numerals 6 to 10, writing numerals, comparing by matching or counting on their own, naming the repeating unit, ABB and ABC patterns, writing letters or their whole name.
+**Not in Pre-K 3 (Pre-K 4 owns these):** letter sounds as a scored skill, lowercase mastery, producing rhymes, odd one out of 3, counting words in a sentence, 3-syllable clapping as a benchmark, onset-rime, first-sound isolation, retelling 3 events in order, counting objects past 10, cardinality to 10, numerals 6 to 10, writing numerals, comparing by matching or counting on their own, naming the repeating unit, ABB and ABC patterns, writing letters or their whole name.
 
 ## Weeks 33 to 36: review, check and celebrate
 
@@ -136,4 +136,4 @@ After week 32 there are four flexible weeks and no new lessons. Keep one short s
 
 **Week 36: finish and celebrate.** Staple My Book About Me. Print the "My Name Marks" page again so your child makes a week 36 try, and put it next to their week 32 page and their very first drawings so you can both see the change. Let them "read" their book to family, in person or on a video call. Celebrate with time together, not prizes, and name what they did: "You made a whole book. You named your letters. You counted to 10."
 
-**Moving to K2.** Your child moves to K2 when most K1 benchmarks are met. A few "not yet" items simply carry into K2's early review. K2 adds letter sounds as a real skill, making rhymes, counting more objects and their first playful name writing. Nothing is lost by waiting: if they need another month of K1 games, take it.
+**Moving to Pre-K 4.** Your child moves to Pre-K 4 when most Pre-K 3 benchmarks are met. A few "not yet" items simply carry into Pre-K 4's early review. Pre-K 4 adds letter sounds as a real skill, making rhymes, counting more objects and their first playful name writing. Nothing is lost by waiting: if they need another month of Pre-K 3 games, take it.

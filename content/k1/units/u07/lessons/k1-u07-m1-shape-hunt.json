@@ -30,7 +30,7 @@
       "id": "k1-u07-m1-check",
       "prompt": "Run it during play on a review day. Lay out 4 cards in their usual position: a big triangle, a small triangle, a square and a circle. Say: \"Can you give me all the triangles?\" Another day, ask for the circles or the squares.",
       "lookFor": "your child gives both triangles, big and small, on their own, and leaves the others.",
-      "ifNotYet": "Not yet looks like: your child gives only the big one, or adds the square. Hunt only triangles for a week, counting corners together. Turned shapes are shown and talked about, not scored at K1. Keep the skill in review at 1, 3, 7 and 14 days.",
+      "ifNotYet": "Not yet looks like: your child gives only the big one, or adds the square. Hunt only triangles for a week, counting corners together. Turned shapes are shown and talked about, not scored at Pre-K 3. Keep the skill in review at 1, 3, 7 and 14 days.",
       "standards": ["K.G.A.1", "K.G.A.2"]
     }
   ],
@@ -40,13 +40,16 @@
       {
         "title": "Shapes in the Garden",
         "skill_ids": ["geo-shapes-in-world", "geo-shape-attributes"],
-        "instruction_for_parent": "Find the shapes in each box together. Your child colors the triangles yellow and the circles red. Leave the impostor white. Talk about big, little and turned.",
+        "instruction_for_parent": "Find the shapes in each box together. Your child colors the triangles yellow and the circles red. Leave the egg shape white. In the last box, they trace round the circle shape with a finger. Talk about big, little and turned.",
         "layout": "grid",
         "items": [
           {"pictures": ["triangle-big", "triangle-turned"], "task": "color both triangles"},
           {"pictures": ["circle-big", "circle-small"], "task": "color both circles"},
           {"pictures": ["circle", "oval"], "task": "color the circle, not the egg shape"},
-          {"pictures": ["clock", "box"], "task": "find the circle and color it red"}
+          {
+            "pictures": ["clock", "box"],
+            "task": "find the picture with a circle shape and trace round it with a finger"
+          }
         ]
       }
     ]
@@ -65,7 +68,7 @@
         ],
         "praise": "You found the little circle. Little circles are still circles.",
         "parentCard": "Ask: Is it big or little?",
-        "options": [{"token": "circle-small"}, {"token": "square-big"}],
+        "options": [{"shape": "circle", "size": 0.5}, {"shape": "square"}],
         "answer": 0
       },
       {
@@ -78,7 +81,7 @@
         ],
         "praise": "You found the triangle, even upside down.",
         "parentCard": "Ask: How many corners does it have?",
-        "options": [{"token": "square-big"}, {"token": "triangle-turned"}],
+        "options": [{"shape": "square"}, {"shape": "triangle", "rotate": 180}],
         "answer": 1
       },
       {
@@ -91,7 +94,7 @@
         ],
         "praise": "You spotted the real circle. The egg shape is stretched.",
         "parentCard": "Ask: Why is the egg shape not a circle?",
-        "options": [{"shape": "oval"}, {"token": "circle-big"}],
+        "options": [{"shape": "oval"}, {"shape": "circle"}],
         "answer": 1
       },
       {

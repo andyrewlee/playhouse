@@ -17,10 +17,10 @@
     "a baby photo of your child and a recent photo",
     "your child's name card (to print)",
     "a red card and a green card",
-    "4 feeling faces",
+    "4 feelings faces (to print)",
     "stapler or yarn"
   ],
-  "manipulatives": ["name-cards"],
+  "manipulatives": ["name-cards", "feelings-faces"],
   "vocabulary": ["book", "cover", "words", "author", "baby", "growing"],
   "review": ["k1-u01-l1", "k1-u01-l3", "k1-u02-l2", "k1-u05-l4", "k1-u07-l4"],
   "prerequisites": ["k1-u07-l4", "k1-u02-l2"],
@@ -50,7 +50,7 @@
         ]
       },
       {
-        "title": "Book Pages",
+        "title": "My Book About Me",
         "skill_ids": ["wr-dictate", "ph-emergent-reading"],
         "instruction_for_parent": "One page a day. Your child draws, you write their exact words, then they read it back with their finger under the words.",
         "layout": "free-draw",
@@ -60,20 +60,44 @@
             "picture_frame": true,
             "writing_lines_for_parent": 2,
             "task": "draw and tell"
-          },
+          }
+        ]
+      },
+      {
+        "title": "My Book About Me",
+        "skill_ids": ["wr-dictate", "ph-emergent-reading"],
+        "instruction_for_parent": "One page a day. Your child draws, you write their exact words, then they read it back with their finger under the words.",
+        "layout": "free-draw",
+        "items": [
           {
             "prompt": "When I was a baby...",
             "picture": "baby",
             "picture_frame": true,
             "writing_lines_for_parent": 2,
             "task": "glue a photo or draw, then tell"
-          },
+          }
+        ]
+      },
+      {
+        "title": "My Book About Me",
+        "skill_ids": ["wr-dictate", "ph-emergent-reading"],
+        "instruction_for_parent": "One page a day. Your child draws, you write their exact words, then they read it back with their finger under the words.",
+        "layout": "free-draw",
+        "items": [
           {
             "prompt": "Now I can...",
             "picture_frame": true,
             "writing_lines_for_parent": 2,
             "task": "draw and tell"
-          },
+          }
+        ]
+      },
+      {
+        "title": "My Book About Me",
+        "skill_ids": ["wr-dictate", "ph-emergent-reading"],
+        "instruction_for_parent": "One page a day. Your child draws, you write their exact words, then they read it back with their finger under the words.",
+        "layout": "free-draw",
+        "items": [
           {
             "prompt": "I like...",
             "picture_frame": true,
@@ -90,10 +114,15 @@
     "screens": [
       {
         "type": "show",
-        "say": "Watch the finger read the words.",
-        "praise": "You watched the finger go under each word.",
-        "parentCard": "Sweep your finger in the air the same way.",
-        "show": {"picture": "book-page-girl-with-ball"}
+        "say": "A book page has a picture and words.",
+        "praise": "You looked at the picture and the words.",
+        "parentCard": "Slide your finger under the words, left to right.",
+        "show": {"picture": "book-page-girl-with-ball"},
+        "hints": [
+          "Let's look again.",
+          "Where is the picture? Where are the words?",
+          "We read the words. We look at the picture."
+        ]
       },
       {
         "type": "choose",
@@ -130,7 +159,7 @@
           "I could draw me with my ball. What about you?"
         ],
         "praise": "What a great idea for your book.",
-        "parentCard": "Thumbs-up when your child tells you their idea."
+        "parentCard": "Tap Got it when your child tells you their idea."
       },
       {
         "type": "choose",

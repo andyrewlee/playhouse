@@ -53,7 +53,7 @@ Line up 3 cars. Drive one away. **Say: One drove away. Are there more or fewer n
 
 *Session B.* **What Changed?** Line up 3 cars. Take turns being the changer.
 
-1. **Say: Beep beep, eyes closed!** The other player covers your child's eyes.
+1. **Say: Beep beep, eyes closed!** The other player covers their own eyes.
 2. The changer chooses: add one car, or take one away. Never more than 4.
 3. **Say: Open! What changed?** Your child says or shows "one more," "one went away," "more" or "fewer." They can point, use fingers or fix their own line to match.
 4. Swap: you close your eyes and your child makes the change. When you guess, get one wrong so they can tell you.
@@ -113,7 +113,7 @@ Keep one spare car hidden behind the tunnel. Your child pushes 2 cars in one end
 - **Your child says "more" every time.** "More" is the word they know, so it's their answer to everything. Make the next three changes "one less" and say "fewer" with them each time. Accept "less."
 - **Your child says the old number.** They remember the cars they saw first. Lift the tunnel and line the cars up next to a second line of the old amount so they see the difference.
 - **Your child counts from 1 after each change.** That's fine, and it's the next step on the path.
-- **Parent mistake: adding numbers talk like "2 plus 1."** No sums or equations at Pre-K 3. "More" and "fewer" are the goal.
+- **Parent mistake: adding number talk like "2 plus 1."** No sums or equations at Pre-K 3. "More" and "fewer" are the goal.
 - **Parent mistake: bigger groups.** Above 3 your child has to count, and the idea gets lost.
 
 ## Check for understanding
@@ -128,6 +128,6 @@ In a review session next week, play three tunnel or What Changed? rounds: 2 and 
 
 ## Everyday moments
 
-- **Snack:** "You ate one grape. More or fewer now?"
+- **Snack:** "You ate one cracker. More or fewer now?"
 - **Bath time:** two ducks, one more swims in. One swims away. More or fewer ducks?
 - **Car rides:** at a red light, one more car pulls up behind you. More cars now?

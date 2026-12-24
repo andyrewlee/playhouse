@@ -2,7 +2,7 @@
 
 ## About Grade 8
 
-Grade 8 is for ages 13 to 14. It covers all 101 Common Core Grade 8 standards, plus the 18 grades 6 to 8 standards for writing in history, science and technical subjects, in 20 units: 12 math units and 8 reading, writing and language units. Beside them run 9 more units, 5 in science and 4 in history. Math, reading, writing and language lessons run over two days: day 1 teaches with a script for you, day 2 practices with a practice set, a hands-on activity and a game in the lessons app. Science and history lessons run over three days. The year ends with a readiness check.
+Grade 8 is for ages 13 to 14. It covers all 101 Common Core Grade 8 standards, plus the 18 grades 6 to 8 standards for writing in history, science and technical subjects, in 20 units: 12 math units and 8 reading, writing and language units. Beside them run 9 more units, 5 in science and 4 in history. Math, reading, writing and language lessons run over two days: day 1 teaches with a script for you, day 2 practices with a practice set, a hands-on activity and a game in the lessons app. Science and history lessons run over three days. The year ends with a readiness check in math and English, and a shorter look back at science and history.
 
 ## A typical day
 

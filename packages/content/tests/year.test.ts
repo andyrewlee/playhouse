@@ -139,8 +139,8 @@ describe("the year-end check", () => {
 				l.id === "k1" || l.id === "k2"
 					? [`${l.id}-ready:check`]
 					: l.id === "k3"
-						? [...days("math", 2), ...days("english", 2)]
-						: [...days("math", 3), ...days("english", 4)],
+						? [...days("math", 2), ...days("english", 2), ...days("world", 2)]
+						: [...days("math", 3), ...days("english", 4), ...days("world", 2)],
 			)
 			expect(l.readiness.length).toBeGreaterThan(0)
 			// Each part comes after the last lesson and check of its own subject.

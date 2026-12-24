@@ -1359,6 +1359,225 @@
         "WHST.6-8.1.b",
         "RI.8.8"
       ]
+    },
+    {
+      "id": "g8-ready-145",
+      "prompt": "Read this aloud: 'Imagine an old diary. May 3: Last night Earth's shadow crept over the moon. May 10: Today the moon covered the sun at noon.' Say: 'One of these two entries must be wrong. How can you tell? Draw the sun, Earth and moon for each day.'",
+      "lookFor": "The two eclipses can't be one week apart. Earth's shadow falls on the moon only at full moon, with Earth between the sun and the moon. The moon covers the sun only at new moon, with the moon between the sun and Earth. The moon takes about two weeks to go from full to new, so a week later it is only a quarter of the way around, off to one side. A usual wrong idea is that the moon's phases are made by Earth's shadow.",
+      "ifNotYet": "Go back to unit S01, lesson 1 (Phases, eclipses and seasons). Use a lamp and a ball, stop at full moon and at new moon, and count the weeks from one to the other.",
+      "standards": [
+        "MS-ESS1-1"
+      ]
+    },
+    {
+      "id": "g8-ready-146",
+      "prompt": "Put out paper and a ruler. Say: 'One satellite circles 400 kilometers above Earth and another circles 36,000 kilometers above it. Neither has an engine running. What keeps each one going around? Which one has to move faster? Then use this scale: Earth is about 12,800 kilometers wide, and you have a globe 32 centimeters wide. How far above the globe does each satellite go?'",
+      "lookFor": "Each one moves sideways while gravity keeps bending its path toward Earth, so it keeps falling around Earth. The low one must move faster, because gravity is stronger closer in. On the globe 1 centimeter stands for 400 kilometers (12,800 ÷ 32), so the low one is 1 centimeter up and the high one is 90 centimeters up. A usual wrong idea is that there is no gravity where satellites are.",
+      "ifNotYet": "Go back to unit S01, lesson 3 (Gravity holds it together) and lesson 4 (The solar system to scale). Roll the marble around the plate with the gap again, then shrink one real distance to fit a ball from your house.",
+      "standards": [
+        "MS-ESS1-2",
+        "MS-ESS1-3"
+      ]
+    },
+    {
+      "id": "g8-ready-147",
+      "prompt": "Show this: 'Imagine two drill holes a few miles apart. Hole 1, from the top down: sandstone, gray ash, shale with fossil ferns. Hole 2, from the top down: limestone, sandstone, gray ash. The ash in both is 120 million years old. In hole 1, a stripe of once-melted rock cuts through the shale and the ash, and stops at the bottom of the sandstone.' Say: 'Put all five kinds of rock in order from oldest to youngest. What can you say about the age of the ferns, and of the stripe?'",
+      "lookFor": "Shale with ferns, ash, the once-melted stripe, sandstone, limestone. The same ash in both holes lets you join them into one record. The ferns are older than 120 million years, because they lie under the ash. The stripe is younger than the ash it cuts and older than the sandstone it doesn't cut, so it is less than 120 million years old. Nobody can give an exact age for the ferns from this. None of the layers has been turned over.",
+      "ifNotYet": "Go back to unit S02, lesson 1 (Reading rock layers). Write the layers of each hole on a paper strip, slide the strips until the ash lines up, and say one rule for each step.",
+      "standards": [
+        "MS-ESS1-4"
+      ]
+    },
+    {
+      "id": "g8-ready-148",
+      "prompt": "Say: 'Imagine two islands, one on each side of a crack in the seafloor where new rock is made. Satellites show that they moved 80 centimeters farther apart in 20 years. They are now 400 kilometers apart. How many centimeters is that a year? If the speed never changed, how long have they been moving apart? Where between them is the seafloor youngest? Is this a fast change or a slow one?'",
+      "lookFor": "4 centimeters a year (80 ÷ 20). 400 kilometers is 40,000,000 centimeters, so about 10 million years. The youngest seafloor is at the crack between them, and it gets older toward each island. It is far too slow to see, but over millions of years it opens a sea. A strong answer adds that the speed may have changed, so 10 million is an estimate.",
+      "ifNotYet": "Go back to unit S02, lesson 3 (The case for moving plates) and lesson 4 (Fast and slow changes). Pull the paper seafloor out of its crack again and write an age on each stripe, then work out one speed from it.",
+      "standards": [
+        "MS-ESS2-3",
+        "MS-ESS2-2"
+      ]
+    },
+    {
+      "id": "g8-ready-149",
+      "prompt": "Say: 'Imagine that you are stuck on a sunny beach with only salty water. You dig a hole in the wet sand, stand a cup in it, stretch clear plastic over the top, seal the edges with sand and put a pebble on the plastic above the cup. By evening there is a little water in the cup. How did it get there? Is it salty? Which steps did the sun do, and which did gravity do? What would change on a cold, cloudy day?' This is only to think about. Don't drink water made this way.",
+      "lookFor": "The sun's energy warms the wet sand and water evaporates. The salt stays behind, so the water in the cup isn't salty. The vapor condenses on the cooler plastic. Gravity makes the drops run down to the lowest point, under the pebble, and fall into the cup. On a cold, cloudy day there is less energy, so less water evaporates and less is collected. A usual wrong idea is that the salty water soaked or leaked into the cup.",
+      "ifNotYet": "Go back to unit S03, lesson 1 (The water cycle's engine). Set up the warm and the cold bowl again and say sun or gravity for each thing the water does.",
+      "standards": [
+        "MS-ESS2-4"
+      ]
+    },
+    {
+      "id": "g8-ready-150",
+      "prompt": "Show this: 'Noon today, in three imagined towns in a line from west to east. Westfield: 46 degrees, northwest wind, pressure rising, clear. Midway: 60 degrees and dropping quickly, wind turning, heavy rain. Eastport: 75 degrees, south wind, pressure falling, clouds growing.' Say: 'What is happening, and where is it now? Eastport is 120 miles east of Midway, and the change is moving 30 miles an hour. Write a forecast for Eastport for the rest of today, with your reasons.'",
+      "lookFor": "A cold front is passing Midway now. Cold air is already over Westfield, and warm air is still over Eastport. It should reach Eastport in about 4 hours (120 ÷ 30), around 4 p.m. Forecast: rain and perhaps a storm, then a fast drop in temperature, wind turning to the northwest, rising pressure and clearing. The rain falls because the cold, dense air pushes the warm, damp air up. A strong answer says 'about' or 'likely', since fronts can speed up or slow down.",
+      "ifNotYet": "Go back to unit S03, lesson 2 (Air masses and fronts). Look up today's readings for three towns in a line, and find out whether a front lies between any two of them.",
+      "standards": [
+        "MS-ESS2-5"
+      ]
+    },
+    {
+      "id": "g8-ready-151",
+      "prompt": "Say: 'A mining company finds a lot of copper in some old, worn-down hills. The nearest active volcano is thousands of miles away. A friend says that can't be right, because copper comes from volcano country. Who is right? What must have happened there long ago? If the copper is all dug up, will more form in time for your grandchildren?'",
+      "lookFor": "Both have a point. Copper is mostly gathered by hot water around melted rock, often where one plate dives under another. That could have happened here many millions of years ago, and the volcanoes have since died out and worn away. So the copper is a clue to the past, not to today. More won't form in time, because it takes far longer than any human life. That makes copper nonrenewable.",
+      "ifNotYet": "Go back to unit S04, lesson 1 (Why resources are where they are). Say the recipe for copper, oil, salt and groundwater, and for each one ask, 'What was this place like when it formed?'",
+      "standards": [
+        "MS-ESS3-1"
+      ]
+    },
+    {
+      "id": "g8-ready-152",
+      "prompt": "Show this: 'Imagine a beach town where giant waves came in 1812, 1868, 1921 and 1977. After a strong quake close to shore, people have 20 minutes to get to safety. Two plans are scored from 1 to 5. Tall shelter by the beach: reached in time 5, room for people 3, low cost 2. Wide road to the hills: reached in time 2, room for people 5, low cost 5. Weights: reached in time 4, room 2, low cost 1.' Say: 'Which plan wins? Then scientists find that the big waves come from quakes far across the ocean, so the town will have 5 hours of warning, and the road now scores 5 for reached in time. Which wins now? A council member says, We're safe until 2032. What would you answer?'",
+      "lookFor": "First the shelter wins, 28 to 23 (20 + 6 + 2 against 8 + 10 + 5). With 5 hours of warning the road wins, 35 to 28 (20 + 10 + 5). A better warning can change which design is best. The gaps were 56, 53 and 56 years, about 55 on average, and that is where 2032 comes from. But an average gives a chance, not a date. The next wave could come sooner or much later, so the town should get ready now.",
+      "ifNotYet": "Go back to unit S04, lesson 2 (Predicting hazards) and lesson 3 (Design for a hazard). Score two real choices at home with weights you agree on first, then change one weight and see if the winner changes.",
+      "standards": [
+        "MS-ESS3-2",
+        "MS-ETS1-2"
+      ]
+    },
+    {
+      "id": "g8-ready-153",
+      "prompt": "Show this: 'Imagine an island. In 1980 it had 2,000 people, and each ate 50 kilograms of fish a year. Today it has 3,000 people, and each eats 80 kilograms. The sea around it can replace 180,000 kilograms of fish a year.' Say: 'Find the total eaten each year, then and now. What is happening to the fish? A man says the only problem is too many people. Is he right? Make an argument for one thing the island should do.'",
+      "lookFor": "Then 100,000 kilograms, now 240,000. In 1980 the sea could keep up. Now people take 60,000 more than it replaces, so the fish run down, and the animals that eat them suffer too. He is only partly right, because each person also eats more. A fair argument has a claim, a number and a reason, such as cutting to 60 kilograms each (180,000 ÷ 3,000), or closing part of the sea to fishing so the stock can recover. A usual slip is to look at the number of people and forget the use per person.",
+      "ifNotYet": "Go back to unit S04, lesson 4 (More people, more demand). Run the bowl of beans again, once with more people and once with more use for each person.",
+      "standards": [
+        "MS-ESS3-4"
+      ]
+    },
+    {
+      "id": "g8-ready-154",
+      "prompt": "Show this: 'Scientists on an imagined planet have 60 years of records. The air near the ground has warmed by 1 degree. The air high up has cooled. Their star's light has stayed the same. There have been no big volcanoes. A gas that slows heat on its way out to space has gone up by a third.' Say: 'Which suspect fits best? Which clue rules out the star? If a brighter star were the cause, what would you expect high up? What is one more question you would ask before you were sure?'",
+      "lookFor": "The gas that slows heat fits all the clues. The star is ruled out twice: its light hasn't changed, and a brighter star would have warmed the air high up as well. The question should be one that evidence could answer, such as where the extra gas came from, whether ice and seas show the warming too, who took the measurements, or what the temperature did before the records began. A usual wrong idea is that one thing going up at the same time as another is proof by itself.",
+      "ifNotYet": "Go back to unit S05, lesson 2 (What caused it?). Make a grid with the suspects down the side and the clues across the top, and mark each box fits or doesn't fit.",
+      "standards": [
+        "MS-ESS3-5"
+      ]
+    },
+    {
+      "id": "g8-ready-155",
+      "prompt": "Show this: 'A school garden on a slope loses soil into a creek when it rains. Students poured the same 2 liters of water over trays of soil and weighed the soil that washed off. Test 1, bare soil: 40 grams. Test 2, straw on top: 22 grams. Test 3, straw and a strip of grass at the bottom: 10 grams. Test 4, no straw and a wider strip of grass: 16 grams.' Say: 'Write the problem as a design problem with a number and limits. What do the tests show? What can't test 4 tell you? What would you do next, and how would you find out whether it works in the real creek?'",
+      "lookFor": "A design problem such as: cut the soil washed off by at least 70 percent by next spring, for under $50, without losing planting space. Any sensible number and two limits are fine. Test 3 is best, down 75 percent from bare soil (30 of the 40 grams). Test 4 changed two things at once, so it can't show whether losing the straw or widening the strip made the difference. Next: go back to test 3, change one thing, such as a wider strip with the straw kept, and test it the same way. In the real creek: measure how cloudy the water is, or how much soil is caught, after rains, before and after the change.",
+      "ifNotYet": "Go back to unit S05, lesson 3 (Measure our own effect) and lesson 4 (Design, test, improve). Take one small mess at home, write it as a problem with a number, and test two fixes, changing one thing at a time.",
+      "standards": [
+        "MS-ETS1-1",
+        "MS-ETS1-4",
+        "MS-ESS3-3"
+      ]
+    },
+    {
+      "id": "g8-ready-156",
+      "prompt": "Hold out a pinch of sand or salt and say: 'Imagine that this is sand from a river. It was once part of solid granite, high on a mountain near the coast. Tell me its story in two parts. How did the granite form and get up there? How did it get down here as sand? Tell me what gave the energy or the pull at each step. Damp wind blows from the sea onto one side of the mountain. On which side would you expect more sand to be washed down, and why?'",
+      "lookFor": "Part one: melted rock cooled slowly underground into granite, and moving plates lifted it, driven by heat from inside Earth. Part two: water, ice and weather broke it up. The sun's energy lifted the water from the sea, and gravity brought down the rain, the rivers and the sand. More is washed down on the side facing the sea. There the damp air is pushed up, cools and drops its rain, while the far side is in a dry rain shadow. A usual gap is to forget what lifted the rock in the first place.",
+      "ifNotYet": "Go back to unit S02, lesson 2 (The rock cycle) and unit S03, lesson 4 (Why climates differ). Draw the mountain with arrows for the rock and arrows for the water, and mark each one sun, gravity or inside heat.",
+      "standards": [
+        "MS-ESS2-1",
+        "MS-ESS2-4",
+        "MS-ESS2-6"
+      ]
+    },
+    {
+      "id": "g8-ready-157",
+      "prompt": "Show this table, copied out large: 'Town J: 16 hours of daylight in June, 8 in December. Average 40 degrees in January, 62 in July. Town K: 16 hours in June, 8 in December. Average 8 degrees in January, 74 in July. Town L: 9 hours in June, 15 in December. Average 68 degrees in January, 50 in July.' Say: 'All three are near sea level. Which half of the world is each one in? Two are the same distance from the equator, so why are their winters so different? What would the daylight in all three look like if Earth had no tilt?'",
+      "lookFor": "J and K are in the northern half, with their long days in June. L is in the southern half, with its long days and its summer in December and January. J is near the sea with wind off the water, which warms and cools slowly and keeps the year mild. K is far inland, where land heats and cools quickly. With no tilt, every town would have about 12 hours of daylight all year. A usual wrong idea is that K is farther from the equator: the daylight hours show that it isn't.",
+      "ifNotYet": "Go back to unit S01, lesson 2 (Seasons are not about distance) and unit S03, lesson 4 (Why climates differ). Look up June and January temperatures for two real cities at the same latitude, one on a west coast and one inland, and explain the difference.",
+      "standards": [
+        "MS-ESS1-1",
+        "MS-ESS2-6"
+      ]
+    },
+    {
+      "id": "g8-ready-158",
+      "prompt": "Show this: 'Imagine a new country called Norvia. Its constitution says: 1. The president makes the laws and picks the judges, and may fire any judge at any time. 2. Nothing in this constitution may change unless all 12 provinces agree.' Say: 'A judge rules that the president's brother broke the law, and is fired the next day. What is wrong with rule 1? How does the United States Constitution prevent that? Which rule is like one in the Articles of Confederation, and what trouble did it cause? Rewrite both rules.'",
+      "lookFor": "Rule 1 puts the powers of all three branches in one person's hands, so nobody can check the president, and the law doesn't apply to the president's family. That breaks the rule of law. In the United States Congress makes the laws, the Senate must approve judges, and a president can't fire a federal judge. Rule 2 is like the Articles, where one state could block a change that all the others wanted, such as a tax to pay the debts. A fair rewrite splits the powers and lets a large majority, such as 9 of the 12, make changes.",
+      "ifNotYet": "Go back to unit H01, lesson 1 (From revolution to a weak start) and lesson 3 (Powers and limits). Take one power a day, such as spending money or choosing judges, and say who holds it and who can stop them.",
+      "standards": [
+        "D2.Civ.4.6-8",
+        "D2.Civ.8.6-8",
+        "D2.Civ.3.6-8"
+      ]
+    },
+    {
+      "id": "g8-ready-159",
+      "prompt": "Say: 'After a storm blew some signs into a road, a town bans all signs in people's front yards, all year. A woman is fined for a small sign in her window box that says, Save our library. You are the judge. What is the town trying to fix? What right does she have? Does the rule fit the problem? Give your ruling, and the best point for the other side.'",
+      "lookFor": "The town wants safe roads, which is a fair goal. The woman has freedom of speech under the First Amendment, and the town is part of government, so the amendment limits it. The rule goes much too far: it bans every sign because a few blew away. A smaller rule would do, such as signs fixed down firmly, a size limit, or none beside the road. Most careful judges would side with her. The other side: loose signs can cause a crash, and one simple rule is easy to apply equally. Mark the reasons more than the ruling.",
+      "ifNotYet": "Go back to unit H01, lesson 4 (The Bill of Rights in real cases). Take one rule from your town or a club and ask what it is trying to fix, whose rights it touches, and whether a smaller rule would do.",
+      "standards": [
+        "D2.Civ.10.6-8",
+        "D2.Civ.12.6-8"
+      ]
+    },
+    {
+      "id": "g8-ready-160",
+      "prompt": "Read this aloud: 'In August 1865 Jourdon Anderson, who had been enslaved in Tennessee, was living in Ohio. The man who had enslaved him asked him to come back to work. Anderson sent a letter, which was printed in newspapers. He said he now earned twenty-five dollars a month and that his children went to school. Then he wrote: We have concluded to test your sincerity by asking you to send us our wages for the time we served you. I served you faithfully for thirty-two years, and Mandy twenty years.' Say: 'What is he really telling the man? What did freedom change for this family? How might the other man have told the story? What other source would you look for?'",
+      "lookFor": "He is saying that their work was worth pay and was stolen from them, and that he doesn't trust the offer. He probably doesn't expect the money. Freedom changed a lot: he is paid, he can choose where to live, he can say no, and his children can go to school. The other man wanted workers back and might have called himself kind and Anderson ungrateful. Each man's position shapes what he says and leaves out. Sources such as the man's own letter, census lists, pay records or other freed people's letters. A usual miss is to read it only as a polite request.",
+      "ifNotYet": "Go back to unit H02, lesson 2 (Slavery, resistance and abolition) and lesson 4 (Reconstruction). Take one letter or advertisement and ask who wrote it, what they wanted, and what they left out.",
+      "standards": [
+        "D2.His.6.6-8",
+        "D2.His.2.6-8"
+      ]
+    },
+    {
+      "id": "g8-ready-161",
+      "prompt": "Read this aloud: 'Alexander Stephens was vice president of the Confederacy. In March 1861, before the fighting began, he told a crowd that slavery and the place of Black people in society had been the immediate cause of the break with the Union. In 1868, after the war was lost and slavery had ended, he wrote a book. It said the war had really been about how much power the national government should have.' Say: 'Which of the two is stronger evidence about why the southern states left? Why might he have changed his story? Name one other piece of evidence that would help you decide.'",
+      "lookFor": "The 1861 speech is stronger. He said it at the time, to people who agreed with him, and had no reason to hide it. By 1868 slavery had been abolished and the cause was lost, so he had a reason to make it look better. The book is still useful as evidence of how people told the story afterward. Other evidence: the states' own statements on why they seceded, which name slavery. A strong answer adds that the quarrel over states' power was a quarrel over slavery. A usual wrong idea is that a later book must be truer because the writer had more time to think.",
+      "ifNotYet": "Go back to unit H02, lesson 3 (The Civil War). Take two accounts of one event at home, one told that day and one told weeks later, and ask what each teller wanted.",
+      "standards": [
+        "D2.His.15.6-8",
+        "D2.His.6.6-8"
+      ]
+    },
+    {
+      "id": "g8-ready-162",
+      "prompt": "Show this table: 'An imagined country, years 1 to 4. Unemployment: 6, 5, 4, 3 percent. Prices rose by: 2, 4, 7, 9 percent. The average pay rose by: 3, 4, 5, 5 percent.' Say: 'Tell me the story of these four years. Why might pay be going up? Is a worker with average pay better off in year 4 than the year before? Who is hurt most, and who might be glad?'",
+      "lookFor": "More and more people have work, and prices are rising faster and faster, which is inflation. Pay goes up because few people are looking for jobs, so employers compete for workers. In year 4 the worker is worse off: pay rose 5 percent but prices rose 9, so the pay buys less. Hurt most: people living on savings or on fixed pay. Someone with a big old loan may be glad, because the debt stays the same while prices and pay rise. A usual slip is to see higher pay and stop there.",
+      "ifNotYet": "Go back to unit H03, lesson 1 (Factories, cities and immigrants) and lesson 2 (Boom, crash and the New Deal). Pick one person a day, such as a renter, a saver or a borrower, and tell this table's story from their side.",
+      "standards": [
+        "D2.Eco.11.6-8",
+        "D2.Eco.12.6-8",
+        "D2.Eco.4.6-8"
+      ]
+    },
+    {
+      "id": "g8-ready-163",
+      "prompt": "Read this aloud: 'In September 1965 Filipino American grape pickers near Delano, California, went on strike for better pay. A mostly Mexican American union soon joined them. The law that protected most unions left out farm workers. The strikers asked shoppers far away to stop buying grapes. In 1970 the big growers there signed contracts with the union.' Say: 'How is this like the Montgomery bus boycott, and how is it different? Who did a shopper in New York put pressure on? You want to know whether life in the fields got better after 1970. What two sources would you look for?'",
+      "lookFor": "Alike: both refused to buy something, took more than a year of sticking together, needed planning, and joined several groups. Different: Montgomery was about segregation, its riders lived in one city, and it was helped by a court case. Delano was about pay and work, and needed strangers across the country. The shopper hurt the stores' sales, and through them the growers' income. Two fitting sources, such as pay records and contracts from before and after, interviews with workers, or inspectors' reports, with a word on what each might miss. The contract alone shows what was promised, not what happened.",
+      "ifNotYet": "Go back to unit H03, lesson 3 (World wars and the home front) and lesson 4 (The civil rights movement). Draw a chain from one shopper to the person who can say yes, and name who feels the push at each link.",
+      "standards": [
+        "D2.Civ.14.6-8",
+        "D2.His.12.6-8"
+      ]
+    },
+    {
+      "id": "g8-ready-164",
+      "prompt": "Say: 'A big new hospital opens in a small city and brings 2,000 workers from other places. Hardly any new homes are built. What happens to rents, and why? What happens to the pay offered by the cafes and shops? Now the council thinks about a law that no rent may be more than half of what it is today. Who gains, who loses, and what might happen that nobody planned? Name one other thing the city could do.'",
+      "lookFor": "Rents rise, because more people want the same number of homes: demand went up and supply didn't. Shops and cafes probably have to offer more, because they compete with the hospital for workers and have more customers. With the law, people who already rent gain. Owners lose, and people still looking may find nothing. Unplanned: owners may stop renting, skip repairs or build fewer homes. Other choices: make it easier to build, help people with low pay, or limit how fast rents may rise. Mark whether both sides are treated fairly, not which choice is made.",
+      "ifNotYet": "Go back to unit H04, lesson 3 (Markets, prices and wages) and lesson 4 (Trade-offs we argue about). Use the buyer and seller cards as renters and homes, add two renters, and find the new price.",
+      "standards": [
+        "D2.Eco.6.6-8",
+        "D2.Eco.4.6-8",
+        "D2.Eco.2.6-8"
+      ]
+    },
+    {
+      "id": "g8-ready-165",
+      "prompt": "Show this message: 'From Parents for Safe Play: A new study PROVES that plastic grass is better for our park. Tell the council to vote yes on Tuesday!' Say: 'What kind of group is probably talking, and what does it want? What would you do first, before you passed it on? What could you and the local newspaper each do before Tuesday? Suppose the council says yes. Name the purpose of its plan, and one result that nobody may have planned.'",
+      "lookFor": "Probably an interest group: it wants one thing and is pressing the council, and it isn't running candidates. First, leave the message and look up who runs and pays for the group, who did the study, and what others say about it. It could turn out to be a company that sells plastic grass. A teenager can speak at the meeting, write or start a petition. The newspaper can check the study and report both sides. Purpose: such as a field that can be used in all weather. Unplanned: such as a surface that gets very hot in summer, or bits of plastic in a stream. A usual miss is to judge the message by its name or by how it looks.",
+      "ifNotYet": "Go back to unit H04, lesson 1 (Voters, parties and the news) and lesson 2 (From problem to policy). Take one message a day that asks you to do something, and give yourselves two minutes to find out who sent it.",
+      "standards": [
+        "D2.Civ.1.6-8",
+        "D2.Civ.2.6-8",
+        "D2.Civ.13.6-8"
+      ]
+    },
+    {
+      "id": "g8-ready-166",
+      "prompt": "Show this: 'The Fifteenth Amendment of 1870 said that the vote could not be denied because of race. In Mississippi early in 1965, about 7 of every 100 Black adults were registered to vote. In August 1965 the Voting Rights Act banned the unfair tests and let the government send its own officials to sign up voters. By 1967 it was about 60 of every 100.' Say: 'Did the right to vote change in 1965, or something else? What does this show about what a law needs in order to work? How did the law of 1965 come about? What don't these numbers tell you?'",
+      "lookFor": "The right was already written down in 1870. What changed was enforcement: the tests were stopped, and officials came to make sure. After Reconstruction, states used tests and taxes to keep Black citizens from voting, and nobody made them stop. So a promise needs people and power behind it. The law of 1965 came after years of organizing, marches, court cases and attempts to register. The numbers don't show who then voted, what they risked, why 40 of every 100 were still not registered, or how many white adults were. A usual wrong idea is that a law works by itself once it is passed.",
+      "ifNotYet": "Go back to unit H02, lesson 4 (Reconstruction) and unit H03, lesson 4 (The civil rights movement). Take one rule at home or in town and ask who checks it, and what would happen if nobody did.",
+      "standards": [
+        "D2.His.2.6-8",
+        "D2.Civ.14.6-8"
+      ]
     }
   ]
 }

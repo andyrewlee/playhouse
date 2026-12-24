@@ -1289,6 +1289,210 @@
         "SL.5.2",
         "5.NBT.B.7"
       ]
+    },
+    {
+      "id": "g5-ready-139",
+      "prompt": "'A soft basketball weighs 600 grams. Somebody pumps it up until it is hard and weighs it again. Now it weighs 605 grams. Where did the 5 grams come from?' Then: 'Draw what you would see inside the soft ball and the hard ball if you could zoom in far enough.'",
+      "lookFor": "The 5 grams are the air that was pumped in. Air is matter, so it has weight. The drawing shows separate particles with empty space between them in both balls, and more particles, closer together, in the hard one. A usual wrong idea is that air weighs nothing, so the scale must be wrong.",
+      "ifNotYet": "Go back to unit S01, lesson 1 (Too small to see). Catch air in a plastic bag, squeeze it, and draw the particles pushing back on the sides.",
+      "standards": [
+        "5-PS1-1"
+      ]
+    },
+    {
+      "id": "g5-ready-140",
+      "prompt": "Say that this is a story to think about, not something to try. 'In a lab, a chemist mixes 56 grams of gray iron powder with 32 grams of yellow sulfur powder. A magnet still pulls the gray bits out. Then she heats the mix in a closed tube. It glows, and afterward there is one black solid. A magnet doesn't pull it, and nothing yellow is left.' Then: 'When did she make something new, before the heating or after? What is your evidence? Nothing got in or out of the tube. What does the black solid weigh?'",
+      "lookFor": "After the heating. Before it, the iron and the sulfur each kept their own properties, and the magnet could pull them apart. Afterward the color was new and the magnet didn't pull it, so its properties were different. It weighs 88 grams (56 + 32), because nothing got in or out. A usual wrong idea is that mixing by itself makes something new.",
+      "ifNotYet": "Go back to unit S01, lessons 2, 3 and 4 (Does it weigh the same?; Mystery powders; Did we make something new?). Stir salt into pepper, then watch a slice of apple turn brown, and ask each time, 'Does it still act the way it did before?'",
+      "standards": [
+        "5-PS1-2",
+        "5-PS1-3",
+        "5-PS1-4"
+      ]
+    },
+    {
+      "id": "g5-ready-141",
+      "prompt": "'Spanish moss is a plant that hangs from tree branches, and even from telephone wires. It has no roots in the soil, and it doesn't take food from the tree. Still, it grows longer every year. What does it build itself from? What does sunlight do for it? Other plants get a little of something from soil. What is it, and how might Spanish moss get it?'",
+      "lookFor": "It builds itself mostly from carbon dioxide in the air and from water, such as rain. Sunlight gives the energy to do the building, but no stuff to build with. Other plants get small amounts of minerals from soil. Spanish moss gets them from rain and dust. Any sensible idea about rain, dust or bits that land on it counts. A usual wrong idea is that all plants are made mostly of soil.",
+      "ifNotYet": "Go back to unit S02, lesson 1 (What a tree is made from). Look at any plant together and ask, 'Which part of this came from the air?'",
+      "standards": [
+        "5-LS1-1"
+      ]
+    },
+    {
+      "id": "g5-ready-142",
+      "prompt": "Write: 5,000 grass plants, 300 crickets, 20 lizards, 1 hawk. 'Imagine a small meadow with these living things. The crickets eat the grass, the lizards eat the crickets, and the hawk eats the lizards. Why are there fewer living things at each step?' Then: 'A sickness kills most of the lizards. What might happen to the crickets, the grass and the hawk?'",
+      "lookFor": "Each animal uses up most of the energy in its food to move, grow and stay warm, and that energy leaves as heat. Less is left for the next step, so it can feed fewer animals. With fewer lizards, there may be more crickets, and then less grass. The hawk has less to eat, so it may go hungry or move away. A usual wrong idea is that only the hawk would notice.",
+      "ifNotYet": "Go back to unit S02, lessons 2 and 3 (Energy from the sun; Food webs). Draw a small food web, cover one animal with your hand, and say what changes, one link at a time.",
+      "standards": [
+        "5-PS3-1",
+        "5-LS2-1"
+      ]
+    },
+    {
+      "id": "g5-ready-143",
+      "prompt": "'Beavers cut down trees and build a dam of sticks and mud across a stream. Behind the dam, the stream spreads out into a pond. Draw it. Then find Earth's four systems in your drawing, and tell me three ways that one of them changes another.'",
+      "lookFor": "Life: beavers, trees, frogs. Water: the stream and pond. Land: mud, banks, the stream bed. Air: the air above. Three true changes, such as: beavers (life) hold back the water; the slow water drops mud on the bottom (water changes land); standing water drowns some trees and gives ducks and frogs a home (water changes life); water from the wide pond evaporates (water changes air). Naming the four systems without saying what one does to another is only part of the answer.",
+      "ifNotYet": "Go back to unit S03, lesson 1 (Four systems, one planet). Look out of a window, choose two systems, and finish the sentence 'This one changes that one by...'",
+      "standards": [
+        "5-ESS2-1"
+      ]
+    },
+    {
+      "id": "g5-ready-144",
+      "prompt": "Write: salty water $975, ice $17.25, water under the ground $7.50, everything else $0.25. 'Imagine that all the water on Earth is $1,000. This is how it would be split. How much of the money is fresh water? Where is most of the fresh water? Lakes and rivers are part of the last amount.' Then: 'A sign says, Water covers most of the Earth, so we can never run short. What would you tell the person who made it? Use the numbers.'",
+      "lookFor": "$25 is fresh ($17.25 + $7.50 + $0.25). Most of it is ice. Most of Earth's water is salty, so people can't drink it or use it on most crops, and most of the fresh water is frozen. What people can use most easily is in the ground, lakes and rivers, and that is less than $8 out of $1,000. So a place can run short even though there is a lot of water on Earth.",
+      "ifNotYet": "Go back to unit S03, lesson 2 (Where the water is). Measure 1 liter of water, take out 5 teaspoons for the fresh water, and split those into ice, groundwater and the rest.",
+      "standards": [
+        "5-ESS2-2"
+      ]
+    },
+    {
+      "id": "g5-ready-145",
+      "prompt": "Write the results: before, 30 of 50; plan A, 48 of 50; plan B, 46 of 50. 'Imagine a beach town. Baby sea turtles hatch at night and should crawl to the sea, but many crawl toward the bright street lights. The town wants at least 45 of every 50 to reach the sea, and it has $10,000 to spend. Plan A turns off all the beach lights. It is free, but people say that the street is too dark. Plan B puts shades on the lights, and it costs $8,000. The town tried each plan and counted. Which plan would you choose, and why? What should the town do next year to be sure that it's still working?'",
+      "lookFor": "Both plans reach the goal (48 and 46 are more than 45) and both fit the money. Either choice is fine with a reason that uses the goal, the cost or the people, such as 'A saves the most turtles and is free' or 'B reaches the goal and people can still see'. Next year the town should count again in the same way. A choice with no numbers or no reason is only part of the answer.",
+      "ifNotYet": "Go back to unit S03, lessons 3 and 4 (Clean the water; Communities protecting Earth). Choose a small problem at home, set one goal and one limit, and compare two ways to fix it.",
+      "standards": [
+        "5-ESS3-1",
+        "3-5-ETS1-2"
+      ]
+    },
+    {
+      "id": "g5-ready-146",
+      "prompt": "'Kai digs a hole straight down in Norway. Lea digs a hole straight down in Argentina, far away on the other side of the equator. Draw the Earth as a circle, with both of them on it and an arrow for each hole. Are they digging the same way? If they could keep going, what would they both get closer to? What does that tell you about the word down?'",
+      "lookFor": "Both arrows start at the edge of the circle and point to its center. On the page the arrows point different ways, but both children are digging down, and both would get closer to the center of the Earth. Down means toward the center of the Earth, because that is the way gravity pulls. A usual wrong idea is that both arrows point to the bottom of the page.",
+      "ifNotYet": "Go back to unit S04, lesson 1 (Which way is down?). Stand small toy figures around a ball or an orange, and point from each one's feet to the middle.",
+      "standards": [
+        "5-PS2-1"
+      ]
+    },
+    {
+      "id": "g5-ready-147",
+      "prompt": "Draw three quick pictures of the same slide, or read these out: 'Picture 1: the shadow is short and points north. Picture 2: the shadow is long and points east. Picture 3: the shadow is long and points west. All three were taken on one sunny day at a playground in Ohio. Put them in order, and tell me about when each one was taken. What made the shadow change? What would you see at the same times tomorrow?'",
+      "lookFor": "Picture 3, then 1, then 2. Long and pointing west is early morning, because the sun is low in the east. Short and pointing north is around the middle of the day, when the sun is highest. Long and pointing east is late afternoon, because the sun is low in the west. The Earth's spin caused the change, not the sun moving around us. Tomorrow would be nearly the same. If your child has the reasons but mixes up east and west, mark it Getting there.",
+      "ifNotYet": "Go back to unit S04, lesson 3 (Shadows through the day). Trace the shadow of one toy in the morning, at noon and in the afternoon, and mark where the sun was each time. Never look straight at the sun.",
+      "standards": [
+        "5-ESS1-2"
+      ]
+    },
+    {
+      "id": "g5-ready-148",
+      "prompt": "Draw this table: Star X gives as much light as the sun and is 10 light-years away. Star Y gives as much light as the sun and is 50 light-years away. Star Z gives 100 times as much light as the sun and is 50 light-years away. 'These stars are made up. Which looks brighter from here, X or Y? Which looks brighter, Y or Z? Why?' Then: 'Why does our sun look so much brighter than all three?'",
+      "lookFor": "X looks brighter than Y, because they give the same light and X is closer. Z looks brighter than Y, because they are equally far away and Z gives more light. The sun looks brightest because it is far, far closer than any other star. A usual wrong idea is that the brightest-looking star must always be the closest or the biggest.",
+      "ifNotYet": "Go back to unit S04, lesson 2 (Why the sun looks so bright). In a dark hall, compare two flashlights of the same kind, one near and one far away.",
+      "standards": [
+        "5-ESS1-1"
+      ]
+    },
+    {
+      "id": "g5-ready-149",
+      "prompt": "'Imagine a big glass jar with damp soil, small plants, snails and tiny decomposers inside. The lid is sealed tight, and the whole jar weighs 900 grams. It stands in a bright window for six months. The plants grow, and some leaves die and rot. What does the jar weigh now, and why? What still gets into the jar?' Then: 'What would happen to the living things if the jar stood in a dark closet?'",
+      "lookFor": "It still weighs 900 grams. The lid is sealed, so no matter gets in or out. The matter only moves around, from air and water to plants, to snails and decomposers, and back to the air and soil. Light gets in and brings energy, and energy leaves as heat. In the dark, the plants couldn't make food, so they would die, and then the snails would go hungry. A usual wrong idea is that the jar gets heavier because the plants grew.",
+      "ifNotYet": "Go back to unit S01, lesson 2 (Does it weigh the same?) and unit S02, lessons 2 and 4 (Energy from the sun; The clean-up crew). Draw a loop for matter and a one-way arrow for energy, using a plant, a snail and a rotting leaf.",
+      "standards": [
+        "5-PS1-2",
+        "5-PS3-1",
+        "5-LS2-1"
+      ]
+    },
+    {
+      "id": "g5-ready-150",
+      "prompt": "Write these four lines: About 1100, thousands of people live in the city of Cahokia, beside the Mississippi River. About 1150, the great temple of Angkor Wat is finished in Cambodia, in Asia. 1163, builders start the cathedral of Notre-Dame in Paris, in Europe. 1325, the Mexica begin the city of Tenochtitlan. 'Put them on a timeline. Then someone says: While people in Europe and Asia were building great things, nobody in the Americas had a city until Columbus came in 1492. What does your timeline say?'",
+      "lookFor": "A line in order: 1100, 1150, 1163, 1325, with 1492 after them all. The person is wrong. Cahokia was a busy city at about the same time that Angkor Wat and Notre-Dame were being built, and Tenochtitlan began more than 150 years before Columbus. Your child may also bring up the Maya cities, which were older still. Look for dates used as evidence, not only 'That's not true.'",
+      "ifNotYet": "Go back to unit H01, lesson 1 (Maya cities and the calendar). Make a two-sided timeline, with the Americas above the line and the rest of the world below, and add one card a day.",
+      "standards": [
+        "D2.His.1.3-5"
+      ]
+    },
+    {
+      "id": "g5-ready-151",
+      "prompt": "'Chili peppers first grew in the Americas. Today cooks in India and Thailand use them every day. What must have happened, and about when did it start?' Then: 'Food was not all that changed. Tell me one way that the ships crossing the ocean after 1492 did terrible harm, and who was harmed.'",
+      "lookFor": "After 1492, ships began to carry plants, animals, people and diseases between the Americas and the rest of the world. Traders took chili peppers across the ocean, and people far away began to grow them. Harm: new diseases such as smallpox killed huge numbers of Native people, Native people lost land and were forced to work, or millions of Africans were captured and shipped across the ocean to work in slavery. Look for who was harmed and how.",
+      "ifNotYet": "Go back to unit H01, lesson 4 (Disease, conquest and exchange). Choose a food in your kitchen each day, find out where it first grew, and trace how it reached you.",
+      "standards": [
+        "D2.Geo.12.3-5"
+      ]
+    },
+    {
+      "id": "g5-ready-152",
+      "prompt": "Draw this table: In 1865, Millbrook had 900 people and Dry Fork had 40. In 1875, Millbrook had 500 and Dry Fork had 1,300. 'These towns are made up. Millbrook is on a river, where boats used to stop. Dry Fork is out on the plain. In 1870 a railroad was built through Dry Fork and not through Millbrook. What happened to each town, and why? What new kinds of work might you find in Dry Fork?' Then: 'Who might have lived on or used that plain before, and what could the railroad have meant for them?'",
+      "lookFor": "Millbrook lost 400 people and Dry Fork gained 1,260. Goods and travelers now went by train, so people and shops moved to the track. New work, such as at the station, in stores, hotels or cattle yards, or growing wheat to send far away. Native nations lived and hunted on the Plains. The railroad brought settlers and hunters, and they lost land and buffalo. A usual wrong idea is that the plain was empty.",
+      "ifNotYet": "Go back to unit H02, lesson 4 (Gold, rails and newcomers). Draw a place before and after a railroad, and write one kind of work on each picture.",
+      "standards": [
+        "D2.Geo.11.3-5"
+      ]
+    },
+    {
+      "id": "g5-ready-153",
+      "prompt": "Read both aloud. 'Here are two made-up sources from the 1850s. A land company's notice says: The valley lies empty, waiting for farmers. A leader of the nation that lives there writes: Our corn stands in this valley, and our grandparents are buried here. Why do they tell such different stories? What did each one want?' Then: 'Ask me two questions that would help you find out more about these two sources.'",
+      "lookFor": "The company wanted to sell land, so it had a reason to call the valley empty. The leader's people lived there and stood to lose their homes, so the leader wrote about the fields and graves. Two real questions about the sources or how they fit together, such as 'Did the company know that people lived there?', 'Was there a treaty for this valley?' or 'What happened to the people afterward?' Saying only that one of them lied is part of an answer. Ask what each one stood to gain or lose.",
+      "ifNotYet": "Go back to unit H02, lesson 3 (The Trail of Tears). Read two people's views of the same event and finish 'They saw it this way because...' for each one.",
+      "standards": [
+        "D2.His.5.3-5",
+        "D2.His.12.3-5"
+      ]
+    },
+    {
+      "id": "g5-ready-154",
+      "prompt": "'In the 1930s, the government paid writers to talk with more than 2,000 people who had been held in slavery. Slavery had ended about 70 years before, so most of them had been children then. Most of the writers were white people from the South. What are these interviews good for finding out? Why should a historian be careful with them? What other source could you look for?'",
+      "lookFor": "Good for: what daily life, family, work and feelings were like, in the words of people who lived through slavery. Careful because they were remembering things from long ago, when they were small, and they might not have felt safe telling a white writer everything. The writers also chose what to put down. Another source could be a book or letter by someone who escaped, a photograph or a record from the time. A usual wrong idea is that a source with problems is useless.",
+      "ifNotYet": "Go back to unit H03, lessons 1 and 3 (People held in slavery, and how they resisted; The war and emancipation). Pick any source and ask, 'What is it good for finding out? What can't it tell us?'",
+      "standards": [
+        "D2.His.6.3-5",
+        "D2.His.13.3-5"
+      ]
+    },
+    {
+      "id": "g5-ready-155",
+      "prompt": "Draw this table of Black adults in Mississippi who were signed up to vote: 1892, 6 of every 100. 1964, 7 of every 100. 1967, 60 of every 100. 'In 1868, soon after the Civil War, most Black men in Mississippi had signed up to vote. In 1890 the state made new voting rules. In 1965 Congress passed a law to protect voting. Someone says: Those numbers were low because people didn't want to vote. Make a claim that answers them, and back it up with the table and what you know.'",
+      "lookFor": "A claim such as 'People wanted to vote, but they were kept from it.' Evidence: most Black men signed up in 1868, when they could. The number was tiny after the 1890 rules, such as unfair reading tests and a tax on voting, and people were also threatened and attacked. It jumped from 7 to 60 of every 100 within three years, once the 1965 law protected them. Look for a claim with at least two facts.",
+      "ifNotYet": "Go back to unit H03, lesson 4 (Rebuilding, and broken promises). Write one claim about any subject, and put two facts under it that begin 'This shows that...'",
+      "standards": [
+        "D2.His.14.3-5",
+        "D2.His.16.3-5"
+      ]
+    },
+    {
+      "id": "g5-ready-156",
+      "prompt": "'Imagine an orchard that pays pickers $2 for each basket of cherries. Rae has 3 free hours. She could pick 5 baskets an hour, mow a lawn for $24, or read. She would choose mowing second. She picks cherries. How much does she earn, and what is her opportunity cost?' Then: 'What does paying by the basket push the pickers to do? What could go wrong for the orchard, and how would you change the rule?'",
+      "lookFor": "She earns $30 (5 × 3 = 15 baskets, and 15 × $2). Her opportunity cost is mowing the lawn, with the $24 she would have earned. It isn't the reading as well, because it is only the best thing she gave up. The pay pushes people to pick fast. They might pick unripe or squashed cherries, or leave baskets half full. A fair change pays for what the orchard really wants, such as $2 only for full baskets of ripe, whole cherries.",
+      "ifNotYet": "Go back to unit H04, lesson 1 (Costs, benefits and incentives). Name what you gave up in one choice each day, and look for the sneaky way around one rule that has a reward.",
+      "standards": [
+        "D2.Eco.1.3-5",
+        "D2.Eco.2.3-5"
+      ]
+    },
+    {
+      "id": "g5-ready-157",
+      "prompt": "'Ty makes 10 candles a day by hand. Each one costs $2 to make and sells for $5. What is Ty's profit in a day?' Then: 'Ty borrows $120 for a year at 10 percent interest to buy a mold. With the mold, Ty can make 14 candles a day. How much does Ty have to pay back? How many days until the extra profit covers it, if every candle sells? What kind of thing is the mold? What else could help Ty make more candles in a day?'",
+      "lookFor": "$3 on each candle, so $30 a day. Ty pays back $132 ($120 and $12 in interest). Four more candles a day earn $12 more, and $132 ÷ $12 = 11 days. The mold is a capital good, a thing used to make other things. Practice or training could help too, and that is human capital. A usual slip is to count $5 for each candle and forget the $2 it costs. If the ideas are right and one sum is wrong, mark it Getting there.",
+      "ifNotYet": "Go back to unit H04, lessons 3 and 4 (Run a small business; Banks, interest, prices and taxes). Make up a tiny shop, and work out what comes in, what goes out and what is left.",
+      "standards": [
+        "D2.Eco.7.3-5",
+        "D2.Eco.10.3-5",
+        "D2.Eco.13.3-5"
+      ]
+    },
+    {
+      "id": "g5-ready-158",
+      "prompt": "Read this aloud: 'Potatoes were first grown in the mountains of South America. By the 1840s, millions of poor families in Ireland lived mostly on potatoes, and most of them grew the same kind. From 1845 a plant disease ruined the crop, year after year. About a million people died, and more than a million left, many of them for the United States.' 'How did a plant from the Americas come to matter so much in Ireland? What is the danger of depending on one thing? What pushed people to leave, and what might have drawn them to the United States?'",
+      "lookFor": "Ships carried potatoes across the ocean after 1492, and they fed many people in Europe. When you depend on one thing and it fails, you have nothing to fall back on. The disease could ruin nearly every field, because the potatoes were so much alike. Hunger pushed people out. Work, land, or family already there drew them. Look for a link between events in different parts of the world.",
+      "ifNotYet": "Go back to unit H01, lesson 4 (Disease, conquest and exchange), unit H02, lesson 2 (Trails and new homes) and unit H04, lesson 2 (Money, trade and specializing). Trace one food or one family's move on a map, and say what pushed and what pulled.",
+      "standards": [
+        "D2.Geo.12.3-5",
+        "D2.Geo.7.3-5",
+        "D2.Eco.4.3-5"
+      ]
+    },
+    {
+      "id": "g5-ready-159",
+      "prompt": "Draw this table of people held in slavery in Mississippi: 1830, 66,000. 1840, 195,000. 1860, 437,000. 'In the 1830s, the Choctaw and Chickasaw nations were made to give up their land in Mississippi. It was sold, and much of it became cotton farms. What does the table show? How are the land and the numbers linked? Who gained, and who lost?' Then: 'How does this help explain why Mississippi's leaders left the Union in 1861?'",
+      "lookFor": "The number nearly tripled in ten years, and by 1860 it was more than six times as big as in 1830. Land taken from Native nations became cotton farms, and enslaved people were brought there and forced to do the work. Farm owners and people who sold land and cotton gained. The Choctaw and Chickasaw lost their homelands, and enslaved people lost their freedom, their pay and often their families. The leaders had grown rich from slavery, so they left the Union to protect it, and they said so in writing.",
+      "ifNotYet": "Go back to unit H02, lesson 3 (The Trail of Tears) and unit H03, lesson 2 (A country divided). Lay out cards for new land, cotton, slavery and war, and join each one to the next with the word 'so'.",
+      "standards": [
+        "D2.Geo.11.3-5",
+        "D2.His.14.3-5"
+      ]
     }
   ]
 }

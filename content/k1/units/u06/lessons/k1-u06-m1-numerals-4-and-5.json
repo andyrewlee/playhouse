@@ -16,7 +16,7 @@
     "numeral cards 1 to 5 (to print)",
     "dot cards 4 and 5 (to print)",
     "10 counters or toy cars (to print)",
-    "5-circle counting mat (to print)",
+    "five-frame counting mat (to print)",
     "a cup",
     "4 feeling faces",
     "the Parking Lot page (to print)"
@@ -74,56 +74,66 @@
     "parentIntro": "Sit beside your child. Today: the numbers 4 and 5. Park 4 toy cars together first.",
     "screens": [
       {
-        "type": "choose",
-        "say": "This is 5. 1, 2, 3, 4, 5!",
+        "type": "show",
+        "say": "This is 5. Five cars: 1, 2, 3, 4, 5!",
         "hints": [
-          "Let's watch again.",
+          "Let's look again.",
           "Count the cars with me.",
           "1, 2, 3, 4, 5. Five cars match the 5."
         ],
         "praise": "Five cars match the 5.",
         "parentCard": "Count aloud with the screen and show 5 fingers.",
-        "options": [{"numeral": 5}, {"picture": "cars-5"}],
-        "answer": 1
+        "show": [{"numeral": 5}, {"picture": "cars-5"}]
       },
       {
-        "type": "choose",
-        "say": "This is 4. Tap the group that matches.",
+        "type": "place",
+        "say": "Drag each number to its cars.",
         "hints": [
           "Hmm, let's look again.",
-          "Count each group. Which has four?",
-          "This group has 1, 2, 3, 4. Tap it."
+          "Count each group first. Then find its number.",
+          "1, 2, 3, 4. The 4 goes with four cars."
         ],
         "praise": "You counted four cars. They match the 4.",
         "parentCard": "Ask: How do you know it's four?",
-        "options": [{"picture": "cars-4"}, {"picture": "cars-2"}],
-        "answer": 0
+        "items": [{"numeral": 2, "name": "the 2"}, {"numeral": 4, "name": "the 4"}],
+        "spots": [
+          {"picture": "cars-4", "name": "the first group"},
+          {"picture": "cars-2", "name": "the second group"}
+        ],
+        "answer": [1, 0]
       },
       {
-        "type": "choose",
-        "say": "This is 5. Tap the group that matches.",
+        "type": "place",
+        "say": "Drag each number to its boats.",
         "hints": [
           "Hmm, let's look again.",
-          "Count each group. Which has five?",
-          "This group has five. Tap it."
+          "Count each group first. Then find its number.",
+          "1, 2, 3, 4, 5. The 5 goes with five boats."
         ],
         "praise": "You found five boats to match the 5.",
         "parentCard": "Touch each boat with your child as they count.",
-        "options": [{"picture": "boats-2"}, {"picture": "boats-5"}],
-        "answer": 1
+        "items": [{"numeral": 5, "name": "the 5"}, {"numeral": 3, "name": "the 3"}],
+        "spots": [
+          {"picture": "boats-3", "name": "the first group"},
+          {"picture": "boats-5", "name": "the second group"}
+        ],
+        "answer": [1, 0]
       },
       {
-        "type": "choose",
-        "say": "Five buses. Tap the number 5.",
+        "type": "count",
+        "say": "How many buses? Count them, then tap the number.",
         "hints": [
           "Hmm, let's look again.",
-          "Count the buses. Then find that number.",
-          "Five buses. Here is the 5. Tap it."
+          "Touch each bus: 1, 2, 3, 4... and one more.",
+          "Here is the 5. Tap it."
         ],
         "praise": "Five buses, number 5. You matched them.",
         "parentCard": "Ask: Can you find a 5 in our house?",
-        "options": [{"numeral": 4}, {"numeral": 5}],
-        "answer": 1
+        "picture": "bus",
+        "count": 5,
+        "arrangement": "line",
+        "options": [4, 5],
+        "answer": 5
       },
       {
         "type": "done",

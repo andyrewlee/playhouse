@@ -1,12 +1,12 @@
-# Review games (K1)
+# Review games (Pre-K 3)
 
 New lessons run Monday to Thursday, one short sitting a day. These 16 games, plus each unit's Activities, are what you play on Friday, and in a second sitting on any day your child wants more.
 
 ## Why review on an expanding schedule
 
 - **Spacing beats cramming.** Young children remember better when practice is spread over separate days, and the number of different days matters more than the number of repeats.
-- **Short gaps first, then longer ones.** In 3-year-olds, gaps that grew longer beat equal gaps on a next-day test, and expanding practice roughly doubled preschoolers' recall of new names. The day-by-day gaps below are a design choice taken from research with older learners, not a tested K1 recipe.
-- **Keep the gaps short at K1.** Young children forget fast, so no gap is longer than 14 days until a skill is secure.
+- **Short gaps first, then longer ones.** In 3-year-olds, gaps that grew longer beat equal gaps on a next-day test, and expanding practice roughly doubled preschoolers' recall of new names. The day-by-day gaps below are a design choice taken from research with older learners, not a tested Pre-K 3 recipe.
+- **Keep the gaps short at Pre-K 3.** Young children forget fast, so no gap is longer than 14 days until a skill is secure.
 - **Your child should mostly succeed.** Remembering helps young children only when it works, so give cues and choices, and model the answer before they get stuck. Aim for them getting about 85 to 90 percent right with your help (a program target, not a research number).
 - **One good day isn't proof.** Behaviour and self-control can swing day to day, which is why "secure" asks for several days and a week-later check.
 
@@ -21,7 +21,7 @@ Each skill (one lesson, or one part of it) moves along these steps. The app keep
 | 3 days | 3 days later | a review session on day 4 or 5 of the same week |
 | 7 days | a week later | a review session the next week |
 | 14 days | two weeks later | a review session 3 weeks after the lesson |
-| 14 days again | every two weeks until secure (the K1 cap) | 5 weeks, 7 weeks after the lesson, and so on |
+| 14 days again | every two weeks until secure (the Pre-K 3 cap) | 5 weeks, 7 weeks after the lesson, and so on |
 
 How your child's answer moves a skill:
 - **On their own:** move to the next, longer gap.
@@ -70,13 +70,13 @@ From week 6 on, one or two of the week's math review sessions are a game of Numb
 
 This week's new lessons are k1-u04-l2 Meet M and S and k1-u04-m2 More or Fewer?.
 
-| Day | Literacy session | Math session |
+| Day | The day's sitting | A second sitting, only if your child wants more |
 |---|---|---|
-| 1 | k1-u04-l2, session A | k1-u04-m2, session A |
-| 2 | k1-u04-l2, session B | k1-u04-m2, session B |
-| 3 | Game 03 Rhyme Thumbs Relay for k1-u04-l1 (7 days); game 05 Story Mix-Up for k1-u03-l3 (14 days) | Game 08 Sort It Out Relay, shape version, for k1-u04-m1 (7 days, shape); game 09 Flash and Jump for k1-u03-m3 (14 days) |
-| 4 | M and S Kitchen Hunt (k1-act-u04-05) for this week's lesson (3 days); game 02 Ears On for k1-u03-l1 if it isn't secure yet | Number Road: Picnic Road (k1-act-u04-11); game 13 Where's Bear?, block tower version, for k1-u03-m5 (14 days, spatial) |
-| 5 | Game 04 Letter Fishing with M, S and your child's name letters; anything you moved from day 3 or 4 | More Please Snack Bowls (k1-act-u04-06) for this week's lesson (3 days); game 16 Giant or Tiny Olympics for k1-u03-m2 (measuring) |
+| 1 | k1-u04-l2, session A | Game 08 Sort It Out Relay, shape version, for k1-u04-m1 (7 days, shape) |
+| 2 | k1-u04-l2, session B | Number Road: Picnic Road (k1-act-u04-11) |
+| 3 | k1-u04-m2, session A | Game 03 Rhyme Thumbs Relay for k1-u04-l1 (7 days); game 09 Flash and Jump for k1-u03-m3 (14 days) |
+| 4 | k1-u04-m2, session B | M and S Kitchen Hunt (k1-act-u04-05) for this week's letters (3 days); game 05 Story Mix-Up for k1-u03-l3 (14 days) |
+| 5 | Game 04 Letter Fishing with M, S and your child's name letters, then the most overdue game left on your list | More Please Snack Bowls (k1-act-u04-06); game 13 Where's Bear?, block tower version, for k1-u03-m5 (14 days, spatial) |
 
 ## The 16 games
 
@@ -94,7 +94,7 @@ Each game says which lessons it reviews. Many games have a version for each less
 **Materials:** a picture book your child knows, a teddy, a magnifying glass (or a paper tube "spyglass").
 
 **How to play:**
-1. Your child's the book detective. Hand them the book upside down and back to front. "Something's wrong with this book!" They fix it and find the front cover.
+1. Your child is the book detective. Hand them the book upside down and back to front. "Something's wrong with this book!" They fix it and find the front cover.
 2. For Book Buddies: your child turns pages one at a time to "investigate" each page.
 3. For Print Says Something: your child uses the spyglass to find the words on a page. "Where does it tell the story?" Run your finger left to right as you read one line.
 4. For My Book About Me: your child "reads" their own book to Teddy, pointing to the words you wrote.
@@ -160,7 +160,7 @@ Each game says which lessons it reviews. Many games have a version for each less
 
 **Make it easier:** Use the most familiar rhymes and say each word twice. Show your thumb with your child's.
 
-**Make it harder:** Use pairs that start alike but don't rhyme (cat, cap). Your child only judges; making rhymes is for K2.
+**Make it harder:** Use pairs that start alike but don't rhyme (cat, cap). Your child only judges; making rhymes is for Pre-K 4.
 
 ---
 
@@ -454,7 +454,7 @@ Each game says which lessons it reviews. Many games have a version for each less
 **How to play:**
 1. Make two groups. For More or Fewer, make them very different (2 and 6).
 2. Your child says which has more by looking.
-3. Check by matching together: line them up in pairs. The group with leftovers has more. At K1 you do the matching with your child.
+3. Check by matching together: line them up in pairs. The group with leftovers has more. At Pre-K 3 you do the matching with your child.
 4. Same Number version: make groups that are the same or clearly different. Your child picks the one with more, then you match together to see: same, more or fewer?
 5. Sort and Count or Compare It versions: count each group too, and say which has more.
 6. Fair Share version: give your child 4 or 6 pieces and the two plates. They share them "one for you, one for me", then you line them up together to check that both plates have the same.
@@ -468,7 +468,7 @@ Each game says which lessons it reviews. Many games have a version for each less
 
 **Make it harder:** Spread the smaller group out wide so it looks bigger. Matching shows the truth.
 
-**Safety:** Cut round snack foods into small pieces.
+**Safety:** Cut round foods like grapes lengthwise into quarters, and other snacks into small pieces.
 
 ---
 
@@ -495,7 +495,7 @@ Each game says which lessons it reviews. Many games have a version for each less
 
 **Make it easier:** Say the pattern out loud as you touch each car. Use the pattern-strips with one missing piece.
 
-**Make it harder:** Make the train longer. Keep it AB; ABB patterns are for K2.
+**Make it harder:** Make the train longer. Keep it AB; ABB patterns are for Pre-K 4.
 
 ---
 
@@ -603,7 +603,7 @@ Every lesson has at least one review game here. The unit files have more games f
 
 ## What is likely due each week (weeks 2 to 32)
 
-If your child gets things "on her own", this is roughly what comes back each week on the gap table: last week's lessons (the 7-day step), the lessons from 3 weeks ago (the 14-day step), and, if they aren't secure yet, the lessons from 5 weeks ago (14 days again). This week's own lessons are also due on day 4 or 5. Anything they needed help with comes back sooner, so your due list wins over this table. Game numbers are the k1-fri games above.
+If your child gets things "on their own", this is roughly what comes back each week on the gap table: last week's lessons (the 7-day step), the lessons from 3 weeks ago (the 14-day step), and, if they aren't secure yet, the lessons from 5 weeks ago (14 days again). This week's own lessons are also due on day 4 or 5. Anything they needed help with comes back sooner, so your due list wins over this table. Game numbers are the k1-fri games above.
 
 | Week | From last week (7 days) | From 3 weeks ago (14 days) | From 5 weeks ago, if not secure yet |
 |---|---|---|---|
@@ -650,4 +650,4 @@ Notes:
 
 Week 33 is for your child's favorite lessons and for any skill on the due list that isn't secure yet, most overdue first. Lessons from weeks 30 to 32 haven't had their 14-day step yet, so give them their turn: k1-u08-l2 Rhyme and Clap Party (games 02 and 03), k1-u08-m2 Shape Pictures (game 12), k1-u08-l3 My Book About Me (game 01), k1-u08-m3 Pattern Maker (game 15), k1-u08-l4 My Name Marks (game 06) and k1-u08-m4 Compare It! (games 14 and 16). Keep the sittings short.
 
-Weeks 34 and 35 are the end-of-level checks, done as observation during play. Look at what your due list already shows: a skill that is secure is done, and only the skills that aren't secure yet get a game to check them. Use these games as the warm-ups. Any "not yet" skill gets a week of its game plus the lesson's Scaffold ideas, or simply carries into K2's early review.
+Weeks 34 and 35 are the end-of-level checks, done as observation during play. Look at what your due list already shows: a skill that is secure is done, and only the skills that aren't secure yet get a game to check them. Use these games as the warm-ups. Any "not yet" skill gets a week of its game plus the lesson's Scaffold ideas, or simply carries into Pre-K 4's early review.

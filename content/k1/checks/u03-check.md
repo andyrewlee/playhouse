@@ -44,7 +44,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 4. Show the not-triangle. **Say: "Is this a triangle?"** Accept *"No, it's round there"* or *"It's broken"*. This part is play, not scored.
 5. **Say: "You counted the corners. One, two, three!"**
 
-- **On their own:** 2 of 2 finds and names it once (usual position, as the K1 benchmark asks).
+- **On their own:** 2 of 2 finds and names it once (usual position, as the Pre-K 3 benchmark asks).
 - **A little help:** right after you touch the corners with your child.
 - **Not yet:** picks any shape, or calls every pointy shape "triangle".
 - **Formats:** App: tap the triangle. Hands-on: Three pointy corners. Everyday: spots a roof, a sandwich half or a sign and says "triangle".
@@ -168,7 +168,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 
 - **Skill:** Counts a line of up to 5 animals, touching each one once.
 - **Builds toward:** K.CC.B.4.a, K.CC.B.4.b · **Skill ids:** cc-one-to-one, cc-cardinality
-- **Materials:** 5 small toy animals or bear `counters`; `counting-mats` (5-circle mat).
+- **Materials:** 5 small toy animals or bear `counters`; `counting-mats` (the row of 5 boxes).
 - **One try:** 2 lines: 4 animals, then 5.
 
 **Game: Animals on the bus.**
@@ -181,7 +181,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 - **A little help:** right after you slow down and count the first two with your child.
 - **Not yet:** skips or double-touches even with help. Saying the words faster than your child touches is common.
 - **Formats:** App: touch-count screens. Hands-on: Animals on the bus. Everyday: counts stairs or grapes touching each one.
-- **What next:** Secure: count to 5 in daily life. Not yet twice: one animal in each circle, and move each one as your child counts it.
+- **What next:** Secure: count to 5 in daily life. Not yet twice: one animal in each box, and move each one as your child counts it.
 
 ---
 
@@ -243,9 +243,9 @@ Once a week, tick **often**, **sometimes** or **not yet**. Every feelings answer
 
 ## Ask the family
 
-- "Have you heard her clap or chant the parts of a word or name?"
-- "Have you seen her build with blocks or do a puzzle? What did she make?"
-- "Does she ever say 'big' or 'little' about things she sees?"
+- "Have you heard them clap or chant the parts of a word or name?"
+- "Have you seen them build with blocks or do a puzzle? What did they make?"
+- "Do they ever say 'big' or 'little' about things they see?"
 
 ## Record
 

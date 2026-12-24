@@ -46,7 +46,7 @@ UNITS = os.path.join(K2, "units")
 OUT = os.path.join(K2, "printables")
 FONT_REG = os.path.join(TOOLS, "fonts", "Andika-Regular.ttf")
 FONT_BOLD = os.path.join(TOOLS, "fonts", "Andika-Bold.ttf")
-EMOJI_FONT = "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf"
+EMOJI_FONT = os.environ.get("K2_EMOJI_FONT", "/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf")
 PICS = json.load(open(os.path.join(K2, "assets", "picture-library.json"), encoding="utf-8"))
 
 pdfmetrics.registerFont(TTFont("Andika", FONT_REG))
@@ -1362,7 +1362,7 @@ def draw_header(c, spec, first, page_no, npages):
 def draw_footer(c, lesson_id, page_no, npages, answers):
     c.setFont(F, 9)
     c.setFillColor(SOFT)
-    c.drawString(M, FOOTER_Y, f"{lesson_id}   ·   K2")
+    c.drawString(M, FOOTER_Y, f"{lesson_id}   ·   Pre-K 4")
     c.drawRightString(PAGE_W - M, FOOTER_Y, f"page {page_no} of {npages}")
     if answers:
         txt = "Answers for grown-ups:  " + ";   ".join(answers)
@@ -1447,7 +1447,7 @@ def render(spec, lesson_id, out_path, seed_base=None):
     os.makedirs(os.path.dirname(out_path), exist_ok=True)
     c = rl_canvas.Canvas(out_path, pagesize=letter)
     c.setTitle(f"{lesson_id}: {spec['page_title']}")
-    c.setAuthor("K2 home learning program")
+    c.setAuthor("Home learning program, Pre-K 4")
     c.setSubject("Printable student page")
     num_of = {id(b): num for (_, _, num, b) in blocks}
     for pi, page in enumerate(pages):

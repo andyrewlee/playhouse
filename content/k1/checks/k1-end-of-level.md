@@ -1,6 +1,6 @@
-# K1 end-of-level review
+# Pre-K 3 end-of-level review
 
-Weeks 33 to 35. This is the last look at K1, built on every K1 exit benchmark in Scope and sequence in the level guide (the section "Where K1 ends"). It is **not a test week**. All year, the unit logs have been collecting tries during normal play. Now you read those logs, mark which benchmarks are already **secure**, and play games only for the ones that aren't, as observation during normal review sessions. Week 36 is for finishing My Book About Me and celebrating, whatever the results.
+Weeks 33 to 35. This is the last look at Pre-K 3, built on every Pre-K 3 exit benchmark in Scope and sequence in the level guide (the section "Where Pre-K 3 ends"). It is **not a test week**. All year, the unit logs have been collecting tries during normal play. Now you read those logs, mark which benchmarks are already **secure**, and play games only for the ones that aren't, as observation during normal review sessions. Week 36 is for finishing My Book About Me and celebrating, whatever the results.
 
 Read `README.md` again if it has been a while. The same rules hold:
 
@@ -8,7 +8,7 @@ Read `README.md` again if it has been a while. The same rules hold:
 - Each try is noted as on their own (✓), a little help (~) or not yet (○), with its format (A, H or E).
 - It's play. Cues and choices are part of the game, and your child should mostly win. One miss on an item means that item is done for today.
 - Everyday sightings and what the family has seen count as tries in the everyday format.
-- No single result labels your child or holds their back.
+- No single result labels your child or holds them back.
 
 Manipulative ids are from the cards to print on the unit page; each is `manipulatives/<id>.pdf`.
 
@@ -21,7 +21,7 @@ Manipulative ids are from the cards to print on the unit page; each is `manipula
 | **Week 35** | Math: play each not-yet-secure math game on 2 different days. Literacy: the delayed try, a week or more after that row's last try. |
 | **Week 36** | Celebrate. A math row that needs only its delayed try can have it early in the week, as a game. Then finish My Book About Me together. |
 
-Two or three short games a day, between other play, is plenty. Mornings or after a nap are best. Earlier tries in the unit logs still count toward "the last 5", so many rows only need one or two more good days. If a game is "not yet" twice, use that lesson's `## Scaffold` for a few sessions and then let it go: it goes on the K2 carry list.
+Two or three short games a day, between other play, is plenty. Mornings or after a nap are best. Earlier tries in the unit logs still count toward "the last 5", so many rows only need one or two more good days. If a game is "not yet" twice, use that lesson's `## Scaffold` for a few sessions and then let it go: it goes on the Pre-K 4 carry list.
 
 ---
 
@@ -59,7 +59,7 @@ Two or three short games a day, between other play, is plenty. Mornings or after
 - **L3b on their own:** 3 of 4 rhyming words filled in. A rhyming word that fits counts.
 - **A little help:** after slow repeats, or after you start the word. **Not yet:** thumbs up for everything, or quiet at the pauses, even with help.
 - **Formats:** hands-on, app (rhyme or not screens), everyday (says "that rhymes!" or fills in a song line).
-- Picking the odd one out of 3 and making up rhymes are K2 skills: they are not checked here.
+- Picking the odd one out of 3 and making up rhymes are Pre-K 4 skills: they are not checked here.
 
 ## L4. Clap it: syllables
 
@@ -70,7 +70,7 @@ Two or three short games a day, between other play, is plenty. Mornings or after
 - **On their own:** 4 of 5 with the right number of claps, including their name.
 - **A little help:** after you say the parts slowly. **Not yet:** one clap per word or many fast claps, even with slow parts.
 - **Formats:** hands-on, app (clap-along screens), everyday (claps family names at dinner).
-- 3-syllable words are fun to clap together, but they are a K2 benchmark.
+- 3-syllable words are fun to clap together, but they are a Pre-K 4 benchmark.
 
 ## L5. Your child's name and letters
 
@@ -80,7 +80,7 @@ Two or three short games a day, between other play, is plenty. Mornings or after
 - **Game: Name hunt, then letter parade.** Your child's name among 4 cards. **Say: "Which one says {{child_name}}?"** Then point to their first letter: **"What's this letter called?"** Then the parade of their name letters and M, S, A, T, P, I, shuffled. Say name, sound and keyword back to them; only the name is noted.
 - **L5a on their own:** finds their name among 4 cards, 3 of 3 times (shuffled).
 - **L5b on their own:** names their first letter.
-- **L5c on their own:** names at least 6 letters, including their first letter and at least 4 of M, S, A, T, P, I. Write down every letter they knew: that list goes to K2.
+- **L5c on their own:** names at least 6 letters, including their first letter and at least 4 of M, S, A, T, P, I. Write down every letter they knew: that list goes to Pre-K 4.
 - **A little help:** with the keyword ("the moon letter"). **Not yet:** fewer letters, or picks a decoy name, even with a hint.
 - **Formats:** hands-on, app (tap the letter you hear), everyday (names letters on signs and boxes).
 
@@ -90,13 +90,13 @@ Two or three short games a day, between other play, is plenty. Mornings or after
 - **Builds toward:** RL.K.2, RL.K.3, SL.K.2, SL.K.4
 - **Draws on:** `k1-u04-l3` First, Next, Last, `k1-u06-l3` Tell It With Toys, `k1-u07-l3` Beginning, Middle, End
 - **Game: Tell it to Teddy.** Use the story your child knows best, with `story-props`. Tell it the day before. **Say: "Teddy missed the story! What happened?"**
-- **On their own:** tells or acts out 1 or 2 things that happened, with only an open prompt. Order doesn't matter at K1.
+- **On their own:** tells or acts out 1 or 2 things that happened, with only an open prompt. Order doesn't matter at Pre-K 3.
 - **A little help:** after you show a prop or picture from that part. **Not yet:** names characters only, even with a prop.
-- **Formats:** hands-on, app (tap a picture and tell), everyday (tells someone about a story your child heard).
+- **Formats:** hands-on, app (tap a picture and tell), everyday (tells someone about a story they heard).
 
 ## L7. Drawing, telling and your child's name marks
 
-- **Benchmark:** Draws vertical and horizontal lines and a closed circle from a model; tells about your child's drawings; makes their own marks for their name.
+- **Benchmark:** Draws vertical and horizontal lines and a closed circle from a model; tells about their drawings; makes their own marks for their name.
 - **Builds toward:** L.K.1.a (supports), W.K.2, SL.K.5
 - **Draws on:** `k1-u01-l4` Rain Lines, `k1-u02-l4` Road Lines, `k1-u03-l4` Round and Round, `k1-u04-l4` Plus Signs, `k1-u05-l4` Build a Snowman, `k1-u07-l4` Draw and Tell, `k1-u08-l4` My Name Marks
 - **Game: Picture and signature.** On big paper: you make rain, a road and a ball; your child makes theirs next to yours. Then they draw anything and tell you about it. Then they sign it their way.
@@ -129,7 +129,7 @@ Two or three short games a day, between other play, is plenty. Mornings or after
 - **M2a on their own:** touches each of the 5 once with one number per touch.
 - **M2b on their own:** says "five" without counting again.
 - **A little help:** after you slow your child's hand once, or say the last number big. **Not yet:** skips or recounts, even with help.
-- **Formats:** hands-on, app (touch-count screens), everyday (counts 5 grapes and tells you "five").
+- **Formats:** hands-on, app (touch-count screens), everyday (counts 5 grape pieces and tells you "five").
 
 ## M3. Give 3
 
@@ -137,7 +137,7 @@ Two or three short games a day, between other play, is plenty. Mornings or after
 - **Builds toward:** K.CC.B.5
 - **Draws on:** `k1-u04-m4` Give Me 3, `k1-u08-m1` Count and Show
 - **Game: Feed the bear.** A pile of about 10 counters. **Say: "Teddy wants 3 apples."** Then, for the notes: **"Now 4."**
-- **On their own:** gives exactly 3 and stops. Write down what they did for 4: it is emerging at K1.
+- **On their own:** gives exactly 3 and stops. Write down what they did for 4: it is emerging at Pre-K 3.
 - **A little help:** after you count along as your child places them. **Not yet:** grabs a handful or gives them all.
 - **Formats:** hands-on, app (drag 3), everyday (gives you 3 spoons when asked).
 
@@ -213,7 +213,7 @@ Two or three short games a day, between other play, is plenty. Mornings or after
 - **M10b on their own:** an exact copy (fixes they make themselves count).
 - **M10c on their own:** adds the next 2 correctly.
 - **M10d on their own:** fills the gap correctly.
-- **A little help:** after you chant the pattern with your child. **Not yet:** a pile or a random row, even with the chant. Naming the repeating part is not a K1 goal.
+- **A little help:** after you chant the pattern with your child. **Not yet:** a pile or a random row, even with the chant. Naming the repeating part is not a Pre-K 3 goal.
 - **Formats:** hands-on, app, everyday (sorts laundry; claps a pattern).
 
 ## M11. Comparing two objects
@@ -241,14 +241,14 @@ Two or three short games a day, between other play, is plenty. Mornings or after
 
 # Mixed review
 
-The rows above check one benchmark at a time. The mixed review checks that your child's skills hold up when they come **mixed together and unannounced**, the way they will in K2. Each game puts two or three K1 skills into one task, across reading, talking, drawing, numbers, shapes and patterns, and together the ten games touch every New York pre-K standard that K1 teaches.
+The rows above check one benchmark at a time. The mixed review checks that your child's skills hold up when they come **mixed together and unannounced**, the way they will in Pre-K 4. Each game puts two or three Pre-K 3 skills into one task, across reading, talking, drawing, numbers, shapes and patterns, and together the ten games touch every New York pre-K standard that Pre-K 3 teaches.
 
 ## How to play the mixed review
 
 - **When:** weeks 34 and 35, in **three short sittings** of about 10 minutes on three different days. Sitting 1 is X1 to X3, sitting 2 is X4 to X7, sitting 3 is X8 to X10. Mornings or after a nap are best.
-- **How:** play each game once, as part of normal play. Don't tell your child it is a check, and don't practice the games the day before. Cues and choices are fine, as in every K1 game.
+- **How:** play each game once, as part of normal play. Don't tell your child it is a check, and don't practice the games the day before. Cues and choices are fine, as in every Pre-K 3 game.
 - **Marks:** note each game as on their own (✓), a little help (~) or not yet (○) in the mixed review table at the end.
-- **What it tells you:** these games are not added to the 35 rows. A skill that is secure in its row but slips in a mixed game is not lost: it just needs a week of mixed review (two skills side by side in one game) before K2. Put it on the K2 carry list as "secure alone, not yet mixed".
+- **What it tells you:** these games are not added to the 35 rows. A skill that is secure in its row but slips in a mixed game is not lost: it just needs a week of mixed review (two skills side by side in one game) before Pre-K 4. Put it on the Pre-K 4 carry list as "secure alone, not yet mixed".
 
 ## X1. Book Count (sitting 1)
 
@@ -273,7 +273,7 @@ The rows above check one benchmark at a time. The mixed review checks that your 
 - **Builds toward:** RL.K.4, L.K.5.c, L.K.6, K.G.A.1, L.K.1.e · **Skill ids:** rc-unknown-words, lv-real-life-words, lv-vocabulary-growth, geo-position-words, lv-prepositions
 - **Draws on:** `k1-u05-l3` Wonderful Words, `k1-u02-m3` In, On, Under, `k1-u07-m2` Next To, Behind, In Front
 
-**Game: Puddle word.** Use a book with a word your child learned this year (puddle, umbrella, nest, seed). Have a small toy and a cup ready.
+**Game: Puddle word.** Use a book with a word your child learned this year (puddle, umbrella, nest, seed). Have a small toy and a cup big enough to hide it ready.
 
 1. **Say: "Here's the word puddle. What's a puddle?"** *Water on the ground!* Any way of telling or showing counts.
 2. **Say: "Where have we seen a puddle?"** *By the slide!*
@@ -342,14 +342,14 @@ The rows above check one benchmark at a time. The mixed review checks that your 
 - **Builds toward:** MP7, K.OA.A.1, K.CC.B.4.c · **Skill ids:** pat-extend, oa-add-subtract-meaning, cc-one-more
 - **Draws on:** `k1-u05-m3` What Comes Next?, `k1-u08-m3` Pattern Maker, `k1-u06-m5` One More, One Less
 
-**Game: Snack train.** Crackers and grapes.
+**Game: Snack train.** Crackers and grape pieces. Cut each grape lengthwise into quarters.
 
-1. Make cracker, grape, cracker, grape. **Say: "What comes next? And next?"** *Your child adds a cracker and a grape.*
-2. Put 2 grapes on a plate. **Say: "One more grape comes. More or fewer now?"** *More!*
+1. Make cracker, grape, cracker, grape. **Say: "What comes next? And next?"** *Your child adds a cracker and a grape piece.*
+2. Put 2 grape pieces on a plate. **Say: "One more piece comes. More or fewer now?"** *More!*
 3. **Say: "How many now?"** *Three!*
 
 - **On their own:** adds the next 2 right, says more, and says three.
-- **A little help:** after you chant the pattern with your child, or after you add the grape again slowly.
+- **A little help:** after you chant the pattern with your child, or after you add the grape piece again slowly.
 - **Not yet:** a random row, or guesses more or fewer.
 - **Formats:** hands-on, everyday (lines up snacks in a pattern).
 
@@ -372,7 +372,7 @@ The rows above check one benchmark at a time. The mixed review checks that your 
 
 ## X8. Draw, Tell, Read It Back, Count (sitting 3)
 
-- **Benchmark:** Draws about something your child did, tells about it, "reads" it back to you, and counts the things they drew.
+- **Benchmark:** Draws about something they did, tells about it, "reads" it back to you, and counts the things they drew.
 - **Builds toward:** W.K.2, SL.K.5, SL.K.4, K.CC.B.5 · **Skill ids:** wr-informative, sl-add-visuals, ph-emergent-reading, cc-how-many
 - **Draws on:** `k1-u05-l4` Build a Snowman, `k1-u07-l4` Draw and Tell, `k1-u08-l3` My Book About Me
 
@@ -385,7 +385,7 @@ The rows above check one benchmark at a time. The mixed review checks that your 
 - **On their own:** tells at least one thing, "reads" it back about the same way, and counts what they drew.
 - **A little help:** after a choice question, or after you point to the picture, or slow your child's hand.
 - **Not yet:** no telling, no reading back, or skips when counting. Keep the page in your child's folder either way.
-- **Formats:** hands-on, everyday ("reads" your child's drawings to family).
+- **Formats:** hands-on, everyday ("reads" their drawings to family).
 
 ## X9. Shape Picture: Where Does It Go? (sitting 3)
 
@@ -428,7 +428,7 @@ The rows above check one benchmark at a time. The mixed review checks that your 
 These are not tried, scored or made secure. Read the "Observed" tables of the unit logs, and keep watching during weeks 33 to 35. Tick **often**, **sometimes** or **not yet** for each line. Children vary a lot here, and hard days are normal.
 
 - **F1 Feelings words:** points to and names happy, sad, mad and scared in faces and books.
-- **F2 Calm-down move:** takes a breath or does the turtle with a reminder. Calming down alone in a big upset is not a K1 skill.
+- **F2 Calm-down move:** takes a breath or does the turtle with a reminder. Calming down alone in a big upset is not a Pre-K 3 skill.
 - **F3 Help:** goes to a grown-up for help.
 - **S1 Directions:** follows a 2-step direction ("touch your nose, then jump").
 - **S2 Stop:** stops when the music stops in freeze dance.
@@ -456,7 +456,7 @@ Fill "Logs say" in week 33 from the unit records: secure, developing, emerging o
 | L5c | Names uppercase letters | 6+ incl. first letter and 4 of M S A T P I | `k1-u04-l2` to `k1-u08-l1` | | | |
 | L6 | Tells 1 or 2 things or acts out a story | 1 or 2 things | `k1-u06-l3`, `k1-u07-l3` | | | |
 | L7a | Vertical, horizontal, closed circle | all 3 from a model | `k1-u01-l4` to `k1-u04-l4` | | | |
-| L7b | Tells about your child drawing | 1+ thing | `k1-u05-l4`, `k1-u07-l4` | | | |
+| L7b | Tells about their drawing | 1+ thing | `k1-u05-l4`, `k1-u07-l4` | | | |
 | L7c | Their own marks for their name | marks your child says are their name | `k1-u08-l4` | | | |
 | M1 | Counts aloud to 10 | 1 to 10, one self-fix at most | `k1-u01-m4`, `k1-u07-m4` | | | |
 | M2a | Touch-counts 5 in a line | each once | `k1-u03-m4`, `k1-u07-m4` | | | |
@@ -509,27 +509,27 @@ Totals: literacy ____ of 14 secure. Math ____ of 21 secure. All ____ of 35.
 
 ---
 
-# Ready for K2?
+# Ready for Pre-K 4?
 
-The K1 scope says your child moves to K2 when **most** K1 benchmarks are met, and a few "not yet" items simply carry into K2's early review (Scope and sequence in the level guide, weeks 33 to 36). The cut-offs below are this program's rules of thumb, not research numbers: the research is clear only that one check should never be used to label a young child or hold them back.
+The Pre-K 3 scope says your child moves to Pre-K 4 when **most** Pre-K 3 benchmarks are met, and a few "not yet" items simply carry into Pre-K 4's early review (Scope and sequence in the level guide, weeks 33 to 36). The cut-offs below are this program's rules of thumb, not research numbers: the research is clear only that one check should never be used to label a young child or hold them back.
 
 **Count the rows marked secure, out of 35.** The feelings and self-regulation lines are not counted.
 
 | Result | What it means | What to do |
 |---|---|---|
-| **26 or more** (about three-quarters) | Ready for K2. | Celebrate in week 36. Put every row that isn't secure on the K2 carry list with its status. Start K2. |
-| **18 to 25** | Ready for K2, with a plan. | Start K2. Its first unit reviews rhyme, counting, quick looks and sorting anyway (`../../k2/Scope and sequence in the level guide`). Keep each carry-list skill in K2's review list from its current step, and log it the same way. |
-| **17 or fewer** | Your child needs more time with K1 play, which is completely fine. | Replay your child's favorite K1 units for 4 to 6 weeks, short and fun, using the Scaffold ideas, and keep logging tries. Then read the logs again. Skill ages are typical ranges, not deadlines. |
+| **26 or more** (about three-quarters) | Ready for Pre-K 4. | Celebrate in week 36. Put every row that isn't secure on the Pre-K 4 carry list with its status. Start Pre-K 4. |
+| **18 to 25** | Ready for Pre-K 4, with a plan. | Start Pre-K 4. Its first unit reviews rhyme, counting, quick looks and sorting anyway (see Scope and sequence in the Pre-K 4 level guide). Keep each carry-list skill in Pre-K 4's review list from its current step, and log it the same way. |
+| **17 or fewer** | Your child needs more time with Pre-K 3 play, which is completely fine. | Replay your child's favorite Pre-K 3 units for 4 to 6 weeks, short and fun, using the Scaffold ideas, and keep logging tries. Then read the logs again. Skill ages are typical ranges, not deadlines. |
 
 **Reading the result**
 
-- **Developing is real progress.** A skill that is developing or emerging is on its way. Write its status on the carry list so K2 starts there, not at the beginning.
-- **Look at the pattern, not the number.** Several rows not yet secure in one area (for example all the rhyme rows) tell you where K2's early weeks should lean. In the sounds strand, step back one rung of the ladder (rhyme back to syllables) before moving up.
-- **Some K1 skills often arrive late.** Give 4, quick look 4 and 3-syllable clapping often come right around age 4. They are noted, not counted.
+- **Developing is real progress.** A skill that is developing or emerging is on its way. Write its status on the carry list so Pre-K 4 starts there, not at the beginning.
+- **Look at the pattern, not the number.** Several rows not yet secure in one area (for example all the rhyme rows) tell you where Pre-K 4's early weeks should lean. In the sounds strand, step back one rung of the ladder (rhyme back to syllables) before moving up.
+- **Some Pre-K 3 skills often arrive late.** Give 4, quick look 4 and 3-syllable clapping often come right around age 4. They are noted, not counted.
 - **Don't drill.** A skill that isn't secure gets play, not practice sheets or quiz rounds.
 - **Tell your child what they can do,** never what they can't. "You can count to 10 and clap long words!"
 
-**K2 carry list** (copy into the K2 notes)
+**Pre-K 4 carry list** (copy into the Pre-K 4 notes)
 
 | Skill | Status (developing / emerging / not started) | What helped most | Notes |
 |---|---|---|---|
@@ -538,4 +538,4 @@ The K1 scope says your child moves to K2 when **most** K1 benchmarks are met, an
 | | | | |
 | | | | |
 
-**Week 36: celebrate.** Finish My Book About Me together, let your child "read" it to family, and look back through their folder of work samples: their first rain lines, their first circle, their name marks, a photo of a block tower. That folder is the best record of K1.
+**Week 36: celebrate.** Finish My Book About Me together, let your child "read" it to family, and look back through their folder of work samples: their first rain lines, their first circle, their name marks, a photo of a block tower. That folder is the best record of Pre-K 3.

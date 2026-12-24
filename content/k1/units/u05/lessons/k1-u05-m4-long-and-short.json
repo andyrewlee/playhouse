@@ -42,32 +42,32 @@
       {
         "title": "Long and Short",
         "skill_ids": ["md-compare-direct"],
-        "instruction_for_parent": "Each pair starts at the same snow line on the left. Your child runs their finger from the line to the end of each picture. Ask: Which one is longer? They color the longer one.",
+        "instruction_for_parent": "Each pair starts at the same snow line on the left. Your child runs their finger from the line to the end of each picture. Ask: Which one is longer? They mark the longer one with a crayon.",
         "layout": "pairs",
         "items": [
           {
             "pictures": ["snake", "snake"],
             "lengths": ["long", "short"],
             "aligned": true,
-            "task": "color the long one"
+            "task": "mark the long one"
           },
           {
             "pictures": ["train", "train"],
             "lengths": ["short", "long"],
             "aligned": true,
-            "task": "color the long one"
+            "task": "mark the long one"
           },
           {
             "pictures": ["pencil", "pencil"],
             "lengths": ["long", "short"],
             "aligned": true,
-            "task": "color the long one"
+            "task": "mark the long one"
           },
           {
             "pictures": ["worm", "worm"],
             "lengths": ["short", "long"],
             "aligned": true,
-            "task": "color the long one"
+            "task": "mark the long one"
           }
         ]
       }
@@ -79,9 +79,9 @@
     "screens": [
       {
         "type": "show",
-        "say": "Watch! Both scarves start at the snow line.",
+        "say": "Two scarves. One goes farther across. It is longer!",
         "hints": [
-          "Watch the ends slide to the line.",
+          "Look at one end of each scarf.",
           "Now look at the other ends.",
           "This one goes farther. It's longer."
         ],
@@ -104,28 +104,28 @@
       },
       {
         "type": "place",
-        "say": "Slide the train to the snow line.",
+        "say": "Drag the short train to the empty box.",
         "hints": [
           "Hmm, let's look again.",
-          "The train needs to start at the line.",
-          "Watch me. Now drag it here, to the snow line!"
+          "The empty box is waiting for the train.",
+          "Watch me. Now drag it here, to the box!"
         ],
-        "praise": "You lined up the train. Now we can compare fairly!",
-        "parentCard": "Say: Now both trains start at the same line.",
+        "praise": "You parked the train. Now let's compare!",
+        "parentCard": "Line up two real strips at your snow line. Ask: Which one is longer?",
         "items": [{"picture": "train", "size": 0.5, "name": "the short train"}],
-        "spots": [{"empty": true, "name": "the start line"}],
+        "spots": [{"empty": true, "name": "the empty box"}],
         "answer": [0]
       },
       {
         "type": "choose",
-        "say": "Which train is longer now?",
+        "say": "Which train is longer?",
         "hints": [
           "Hmm, let's look again.",
           "Look at the ends. Which goes farther?",
           "This train is longer. Tap it!"
         ],
-        "praise": "You found the longer train after lining them up!",
-        "parentCard": "Ask: Was it tricky before we lined them up?",
+        "praise": "You found the longer train!",
+        "parentCard": "Ask: How do we make it fair with real things? Line them up!",
         "options": [{"picture": "train", "size": 0.5}, {"picture": "train", "size": 1}],
         "answer": 1
       },
@@ -145,7 +145,7 @@
       {
         "type": "done",
         "say": "All done! Let's open the scarf shop for teddy.",
-        "offscreen": "Scarf shop length game"
+        "offscreen": "Scarf Shop"
       }
     ]
   }

@@ -4,21 +4,21 @@
 
 - Today your child is a shape builder: a triangle on a square makes a house!
 - Your child fits pieces onto picture outlines, turning them to fit, then builds their own picture.
-- Session A (day 1): 4 short screens. Session B (day 2): building on the mats. Friday is for review.
+- Session A (day 1): a few short screens. Session B (day 2): building on the mats. Friday is for review.
 
 ## Why this matters
 
-Putting shapes together to make a picture is the first step in composing shapes. Your child learns that a shape is still a triangle when it is turned, and that shapes can be parts of something bigger. In K2 they fill pattern block puzzles, and in K3 they join shapes to make bigger shapes (two triangles make a square), the Common Core Kindergarten standard for composing shapes (K.G.B.6).
+Putting shapes together to make a picture is the first step in composing shapes. Your child learns that a shape is still a triangle when it is turned, and that shapes can be parts of something bigger. In Pre-K 4 they fill pattern block puzzles, and in Kindergarten they join shapes to make bigger shapes (two triangles make a square), the Common Core Kindergarten standard for composing shapes (K.G.B.6).
 
 Spatial skills can be trained, the gains last, and spatial practice also helps math. Shape learning goes wrong when children only see upright "perfect" shapes, so we show turned shapes and a shape that is not one. Play with a light adult nudge beat both free play and direct teaching for shape learning.
 
 ## Materials
 
 - Shape pieces with outline mats (to print): house, rocket, snowman, cat.
-- Shape cards (to print): a turned triangle. Draw an oval on card for the not-a-circle.
+- Shape cards (to print): a turned triangle, and the oval for the not-a-circle.
 - A tray or baking sheet so pieces don't slide, and a dish towel to hide the hook picture.
 - For the shape-walk warm-up: your child's red and green cards and the 4 feeling faces (happy, sad, mad, scared).
-- Printable (to print), optional glue stick. No printer? Cut shapes from a cereal box.
+- Printable (to print; print the first page twice), scissors for you, optional glue stick. No printer? Cut shapes from a cereal box.
 
 ## Before you start
 
@@ -43,7 +43,7 @@ Now tip the roof on its side. **Say: "Is it still a triangle? Count the points."
 
 ### 3. Screen time (3-5 min, never over 7)
 
-**Session A.** Sit beside your child for 4 short screens. If they pause, the hint ladder asks again, points to the outline ("round or pointy?"), then shows them and lets them do it.
+**Session A.** Sit beside your child for a few short screens. If they pause, the hint ladder asks again, points to the outline ("round or pointy?"), then shows them and lets them do it.
 
 No screen? Use the house mat: **Say: "The roof has three points. Which piece fits?"**
 
@@ -58,7 +58,7 @@ No screen? Use the house mat: **Say: "The roof has three points. Which piece fit
 3. On your builder turns, try the wrong piece on purpose (the circle on the rocket's nose) and wait for the inspector to catch it.
 4. A picture is finished when every space is covered. The builder makes it come alive: the rocket blasts off the table, the cat meows, the snowman melts with a slow "ahhh."
 5. Last turn: your child builds their own picture on the empty tray, with no mat. **Say: "Tell me about your picture. Which shapes did you use?"**
-6. Printable: your child places or glues shapes on the outline page, then makes their own picture on the free page.
+6. Printable: you cut the shapes out of one copy of the outline page; your child places or glues them on the other copy. Then they make their own picture on the free page.
 7. End with real things: find one thing in the room that has the same shape as part of your child's picture.
 
 ### 5. Talk about it (1-2 min)
@@ -110,7 +110,7 @@ Stand the book up between your two trays so neither of you can see the other's. 
 - **Your child flips a piece face down instead of turning it.** Show "spin it" with the piece flat on the tray, like turning a steering wheel.
 - **Your child says a turned triangle is not a triangle.** Count the points together: "Three points, three sides. Still a triangle."
 - **You place the pieces for your child.** Show once, then let them try. Turning it is the learning.
-- **You quiz turned shapes as a test.** Show turned shapes every time, but only check shapes in the usual position at K1.
+- **You quiz turned shapes as a test.** Show turned shapes every time, but only check shapes in the usual position at Pre-K 3.
 
 ## Check for understanding
 

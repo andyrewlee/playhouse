@@ -68,14 +68,14 @@
     "screens": [
       {
         "type": "show",
-        "say": "Rock-et. Watch the hands. Two claps!",
+        "say": "Rock... et. Clap it with me: rock, et. Two claps!",
         "hints": [
           "Let's watch again.",
           "Rock... et. Two beats.",
           "Rock (clap) et (clap). Clap with me!"
         ],
         "praise": "Rock-et. Two beats, two claps.",
-        "parentCard": "Clap along with the hands on screen.",
+        "parentCard": "Clap once for rock and once for et. Do it twice, then tap Next.",
         "show": {"picture": "rocket"}
       },
       {
@@ -87,7 +87,7 @@
           "Mon (clap) key (clap). Now you clap it!"
         ],
         "praise": "Mon-key. You clapped two beats.",
-        "parentCard": "Tap thumbs-up when your child claps twice.",
+        "parentCard": "Wait for two claps, then tap Next.",
         "show": {"picture": "monkey"}
       },
       {
@@ -112,7 +112,7 @@
           "But, ter, fly. Three! Clap it together."
         ],
         "praise": "But-ter-fly. You tried a long word!",
-        "parentCard": "A try together. Thumbs-up for any clapping.",
+        "parentCard": "A try together. Any clapping is fine.",
         "show": {"picture": "butterfly"}
       },
       {

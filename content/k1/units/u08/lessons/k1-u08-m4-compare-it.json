@@ -23,14 +23,15 @@
     "a can of soup",
     "a sock",
     "a red card and a green card",
-    "4 feeling faces"
+    "4 feelings faces (to print)"
   ],
   "manipulatives": [
     "more-fewer-cards",
     "big-little-cards",
     "long-short-strips",
     "heavy-light-cards",
-    "counters"
+    "counters",
+    "feelings-faces"
   ],
   "vocabulary": ["more", "fewer", "bigger", "longer", "heavier", "compare"],
   "review": ["k1-u03-m2", "k1-u04-m2", "k1-u05-m4", "k1-u06-m3", "k1-u06-m4", "k1-u07-m3"],
@@ -50,29 +51,31 @@
       {
         "title": "Compare Detective",
         "skill_ids": ["md-compare-direct", "cc-compare-groups"],
-        "instruction_for_parent": "Read each question. Your child colors the one that answers it.",
+        "instruction_for_parent": "Read each question. Your child circles the one that answers it. The 2 stars are printed big on purpose: count to check which group has more.",
         "layout": "pairs",
         "items": [
           {
             "pictures": ["elephant", "mouse"],
             "sizes": ["large", "small"],
-            "task": "color the bigger one"
+            "task": "circle the bigger one"
           },
           {
             "pictures": ["snake", "worm"],
             "lengths": ["long", "short"],
-            "task": "color the longer one"
+            "task": "circle the longer one"
           },
-          {"pictures": ["rock", "feather"], "task": "color the heavier one"},
-          {"pictures": ["star", "star"], "counts": [6, 2], "task": "color the group with more"}
+          {"pictures": ["rock", "feather"], "task": "circle the heavier one"},
+          {"pictures": ["star", "star"], "counts": [6, 2], "task": "circle the group with more"}
         ]
       },
       {
         "title": "Then and Now",
         "skill_ids": ["md-compare-direct"],
-        "instruction_for_parent": "Your child stands on the page while you trace around their foot. Draw or glue their baby sock beside it. Ask: Which is bigger?",
+        "instruction_for_parent": "Your child stands on the page while you trace around their foot. Lay their baby sock beside it. Ask: Which is bigger?",
         "layout": "free-draw",
-        "items": [{"picture": "sock", "task": "trace your child's foot next to the baby sock and compare"}]
+        "items": [
+          {"picture": "sock", "task": "trace your child's foot next to the baby sock and compare"}
+        ]
       }
     ]
   },
@@ -98,13 +101,13 @@
         "say": "Tap the longer snake.",
         "hints": [
           "Hmm, let's look again.",
-          "They start together. Look at the ends.",
+          "Look from nose to tail. Which one goes farther?",
           "This snake goes farther. Tap the longer one."
         ],
         "praise": "You looked at the ends and found the longer snake.",
         "parentCard": "Compare two spoons side by side.",
-        "options": [{"picture": "snake", "size": 1}, {"picture": "snake", "size": 0.5}],
-        "answer": 0
+        "options": [{"picture": "snake", "size": 0.5}, {"picture": "snake", "size": 1}],
+        "answer": 1
       },
       {
         "type": "choose",
@@ -129,8 +132,8 @@
         ],
         "praise": "You found the bigger one. You grew!",
         "parentCard": "Hold your child's baby sock next to their foot.",
-        "options": [{"picture": "foot"}, {"picture": "sock"}],
-        "answer": 0
+        "options": [{"picture": "sock", "size": 0.5}, {"picture": "foot"}],
+        "answer": 1
       },
       {
         "type": "done",

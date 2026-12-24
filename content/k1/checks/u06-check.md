@@ -14,7 +14,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 
 - **Skill:** Claps 2-syllable words and tries 3-syllable words with you.
 - **Builds toward:** RF.K.2.b · **Skill ids:** pa-syllable-count
-- **Materials:** `syllable-cards`: rocket, monkey, pumpkin, bus, dog, plus butterfly, banana, elephant for the 3-syllable tries.
+- **Materials:** `syllable-cards`: rocket, monkey, pizza, fish, dog, plus butterfly, banana, elephant for the 3-syllable tries.
 - **One try:** 5 words of 1 and 2 syllables, clapped on their own. Then 1 or 2 three-syllable words clapped together with you (exposure: tick it, never score it).
 
 **Game: Clap train.** Each clap is a train car.
@@ -24,7 +24,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 3. Then together: **"But-ter-fly! A long train!"**
 4. **Say: "You clapped rock-et. Two cars!"**
 
-- **On their own:** 4 of 5 one- and two-syllable words. The Pre-K 3 benchmark is their name and 2-syllable words (Scope and sequence in the level guide`).
+- **On their own:** 4 of 5 one- and two-syllable words. The Pre-K 3 benchmark is their name and 2-syllable words.
 - **A little help:** 4 of 5 after you say the parts slowly.
 - **Not yet:** one clap per word, or many fast claps, even with slow parts.
 - **Formats:** App: clap-along screens. Hands-on: Clap train. Everyday: claps names or foods at dinner.
@@ -46,7 +46,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 - **On their own:** 3 of 3 matches. Counting the dots to match is expected.
 - **A little help:** 3 of 3 after you count one card's dots with your child.
 - **Not yet:** matches at random, even after counting together.
-- **Formats:** App: drag the car to the spot. Hands-on: Parking cars. Everyday: names a 4 or 5 on a bus, door or the Number Road.
+- **Formats:** App: drag the number to its group. Hands-on: Parking cars. Everyday: names a 4 or 5 on a bus, door or the Number Road.
 - **What next:** Secure: spot numerals on walks. Not yet twice: just 4 and 5, with real cars on dot cards.
 
 ## 3. Meet P and I (`k1-u06-l2`, week 22)
@@ -85,7 +85,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 - **On their own:** says the right square number on at least 4 of their first 5 moves. Counting from "1, 2" each move is a slip, not a miss, if they end on the right number. Naming the number before they move is a stretch: note it, don't score it.
 - **A little help:** 4 of 5 after you say the numbers with your child as their pawn hops.
 - **Not yet:** says "one, two" for every move and never names the square, even together.
-- **Formats:** App: hop and say screens. Hands-on: the board game. Everyday: says "3, 4, 5!" hopping up stairs or on a hopscotch.
+- **Formats:** App: "where will it land?" screens. Hands-on: the board game. Everyday: says "3, 4, 5!" hopping up stairs or on a hopscotch.
 - **What next:** Secure: keep the game in review once or twice a week. A few short games helped preschoolers' number sense in the research. Not yet twice: use only the 1 side of the spinner, and say the numbers together.
 
 ## 5. Tell It With Toys (`k1-u06-l3`, week 23)
@@ -101,10 +101,10 @@ The cards named like `this` are on the unit page, under the cards to print.
 2. If your child stops: **"What happens next?"** or **"What did the troll say?"** *Trip trap! Who's that on my bridge?*
 3. **Say: "You made the goats cross the bridge, and the troll said 'Who's that?' That's the story!"**
 
-- **On their own:** acts out at least 2 parts of the story in a sensible order and says some story words (their own words are fine), with only "what happens next?" prompts.
-- **A little help:** 2 parts after you tell one part and hand your child the right puppet.
+- **On their own:** acts out 1 or 2 parts of the story and says some story words (their own words are fine), with only "what happens next?" prompts.
+- **A little help:** 1 part after you tell one part and hand your child the right puppet.
 - **Not yet:** plays a brand new story, names the characters only, or wants you to do it. Their own story is great pretend play: note it.
-- **Formats:** App: tap who comes next and tell it. Hands-on: Puppet show. Everyday: acts out a story with your child's toys in free play.
+- **Formats:** App: tap who crossed the bridge, then tell it. Hands-on: Puppet show. Everyday: acts out a story with your child's toys in free play.
 - **What next:** Secure: leave the props out for free play. Not yet twice: do it together (you tell, your child moves the puppets), and tell the story 2 or 3 more times this week.
 
 ## 6. Same Number? (`k1-u06-m3`, week 23)
@@ -150,7 +150,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 
 - **Skill:** Builds the first letter of your child's name with playdough, sticks and their body, and finds it in print.
 - **Builds toward:** RF.K.1.d · **Skill ids:** abc-letter-names-upper, print-own-name
-- **Materials:** `playdough-mats` (blank letter mat with your child's first initial); playdough; 4 craft sticks; them `name-cards` card as a model; a cereal box or book cover.
+- **Materials:** `playdough-mats` (blank letter mat, with your child's first letter written on it); playdough; 4 craft sticks; their `name-cards` card as a model; a cereal box or book cover.
 - **One try:** builds your child's letter in one material (playdough, sticks or their body) and finds it once in print. No crayon: letter writing waits for Pre-K 4.
 
 **Game: Letter maker.**
@@ -163,7 +163,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 - **On their own:** their letter is recognizable to you in the material they used (mirror-image or wobbly is fine), and they find it in print.
 - **A little help:** builds it after you place the first stick, or finds it after you point to the right line of print.
 - **Not yet:** pieces in any shape, or no find, even with help.
-- **Formats:** App: drag the sticks to make the letter. Hands-on: sticks, playdough, body. Everyday: spots your child's letter on a sign and says "That's mine!"
+- **Formats:** App: tap your letter and say its name. Hands-on: sticks, playdough, body. Everyday: spots your child's letter on a sign and says "That's mine!"
 - **What next:** Secure: hunt your child's letter everywhere. Not yet twice: build it on top of the playdough mat outline first.
 
 ## 9. Heavy and Light (`k1-u06-m4`, week 24)
@@ -238,15 +238,15 @@ These two games put two of this unit's skills together in one task. Play each on
 
 Once a week, tick **often**, **sometimes** or **not yet**. Every feelings answer is accepted. Use `feelings-faces` for the check-in and the book pause and `calm-cards` for the calm practice.
 
-- **Feelings (all four):** in the check-in or the book's "How does she feel?" pause, does your child point to or name happy, sad, mad and scared?
-- **Calm practice:** does your child do the turtle with you while calm? do they take a turn and wait a few seconds in the Number Road game with a reminder?
+- **Feelings (all four):** in the check-in or the book's "How do they feel?" pause, does your child point to or name happy, sad, mad and scared?
+- **Calm practice:** does your child do the turtle with you while calm? Do they take a turn and wait a few seconds in the Number Road game with a reminder?
 - **Movement game (2-step directions):** does your child do both steps in order ("touch your nose, then jump")? When they do about 4 in 5, make it a little harder: use new pairs they haven't heard, or wait for "go!" before they start.
 
 ## Ask the family
 
-- "Have you heard her clap or chant the parts of a long word?"
-- "Has she played a board game or a turn-taking game with you?"
-- "Has she spotted her first letter, or a 4 or a 5, out and about?"
+- "Have you heard them clap or chant the parts of a long word?"
+- "Have they played a board game or a turn-taking game with you?"
+- "Have they spotted their first letter, or a 4 or a 5, out and about?"
 
 ## Record
 

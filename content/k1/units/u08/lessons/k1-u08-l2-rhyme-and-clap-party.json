@@ -15,12 +15,12 @@
     "Rhyme cards (to print)",
     "syllable cards (to print)",
     "a red card and a green card",
-    "4 feeling faces",
+    "4 feelings faces (to print)",
     "a gift bag or pillowcase",
     "a party hat or paper cup",
     "a toy drum or pot"
   ],
-  "manipulatives": ["rhyme-cards", "syllable-cards"],
+  "manipulatives": ["rhyme-cards", "syllable-cards", "feelings-faces"],
   "vocabulary": ["rhyme", "clap", "beat", "party"],
   "review": [
     "k1-u02-l1",
@@ -50,22 +50,22 @@
         "instruction_for_parent": "Each picture has 2 balloons. Say its name and clap it together. Your child colors one balloon per clap.",
         "layout": "grid",
         "items": [
-          {"picture": "dog", "task": "clap, color 1 balloon"},
-          {"picture": "monkey", "task": "clap, color 2 balloons"},
-          {"picture": "sun", "task": "clap, color 1 balloon"},
-          {"picture": "apple", "task": "clap, color 2 balloons"}
+          {"picture": "dog", "task": "clap, color 1 balloon", "balloons": 2},
+          {"picture": "monkey", "task": "clap, color 2 balloons", "balloons": 2},
+          {"picture": "sun", "task": "clap, color 1 balloon", "balloons": 2},
+          {"picture": "apple", "task": "clap, color 2 balloons", "balloons": 2}
         ]
       },
       {
         "title": "Rhyme or Not?",
         "skill_ids": ["pa-rhyme-recognize"],
-        "instruction_for_parent": "Say both picture names. If they rhyme, your child colors the party hat. If not, they leave it white.",
+        "instruction_for_parent": "Say both picture names. If they rhyme, your child circles the thumb up. If not, they circle the thumb down.",
         "layout": "pairs",
         "items": [
-          {"pictures": ["cat", "hat"], "task": "color the hat if they rhyme"},
-          {"pictures": ["bee", "tree"], "task": "color the hat if they rhyme"},
-          {"pictures": ["cake", "cup"], "task": "color the hat if they rhyme"},
-          {"pictures": ["goat", "boat"], "task": "color the hat if they rhyme"}
+          {"pictures": ["cat", "hat"], "task": "do they rhyme? circle a thumb", "thumbs": true},
+          {"pictures": ["bee", "tree"], "task": "do they rhyme? circle a thumb", "thumbs": true},
+          {"pictures": ["cake", "cup"], "task": "do they rhyme? circle a thumb", "thumbs": true},
+          {"pictures": ["goat", "boat"], "task": "do they rhyme? circle a thumb", "thumbs": true}
         ]
       }
     ]
@@ -74,10 +74,9 @@
     "screenMin": 4,
     "parentIntro": "Sit beside your child. Clap along with them.",
     "screens": [
-      {"type": "show", "say": "Cat.", "show": {"picture": "cat"}},
       {
         "type": "choose",
-        "say": "Which one rhymes with cat?",
+        "say": "Cat. Which one rhymes with cat? Hat or dog?",
         "hints": [
           "Hmm, let's listen again. Cat, hat, dog.",
           "Caaat, haaat. Do they end the same?",
@@ -97,13 +96,12 @@
           "Mon-key. Clap, clap! Now you."
         ],
         "praise": "You clapped two beats for monkey.",
-        "parentCard": "Thumbs-up when your child claps two beats.",
+        "parentCard": "Clap along. Cheer when your child claps two beats.",
         "show": {"picture": "monkey"}
       },
-      {"type": "show", "say": "Goat.", "show": {"picture": "goat"}},
       {
         "type": "choose",
-        "say": "Which one rhymes with goat?",
+        "say": "Goat. Which one rhymes with goat? Sun or boat?",
         "hints": [
           "Hmm, let's listen again. Goat, sun, boat.",
           "Gooat, booat. Do they end the same?",
@@ -123,7 +121,7 @@
           "Say it and clap it together. Now you."
         ],
         "praise": "You clapped the beats in your name.",
-        "parentCard": "Clap your child's name together. Thumbs-up when they clap.",
+        "parentCard": "Clap your child's name together. Cheer when they clap.",
         "show": {"picture": "girl"}
       },
       {

@@ -34,20 +34,21 @@
   "printableSpec": {
     "pages": [
       {
-        "title": "Number Road: Things That Go",
+        "title": "Floor Number Road",
         "skill_ids": ["cc-rote-count", "cc-numeral-recognize"],
-        "instruction_for_parent": "Lay it flat with 1 on your child's left. Pawns start left of 1. Spinner shows only 1 and 2. Before moving they say where they will land, then drive and say each number.",
-        "layout": "board",
+        "instruction_for_parent": "Cut the ten cards apart and tape them to the floor in one straight line, 1 on your child's left and 10 on their right. Spin the 1-2 spinner. Your child is the car: say where they will land, then step and say each number.",
+        "layout": "cut-out",
         "items": [
-          {
-            "path": "straight road, left to right",
-            "squares": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
-            "start": "left of 1",
-            "finish": "garage after 10",
-            "pictures": ["car", "truck", "bus", "bike"],
-            "spinner": [1, 2],
-            "task": "spin, guess, drive, say the numbers"
-          }
+          {"numeral": 1},
+          {"numeral": 2},
+          {"numeral": 3},
+          {"numeral": 4},
+          {"numeral": 5},
+          {"numeral": 6},
+          {"numeral": 7},
+          {"numeral": 8},
+          {"numeral": 9},
+          {"numeral": 10}
         ]
       }
     ]
@@ -58,11 +59,11 @@
     "screens": [
       {
         "type": "show",
-        "say": "Drive with me. Say each number.",
-        "hints": ["Let's read it again.", "1, 2, 3. Keep going!", "1, 2, 3, 4, 5, 6, 7, 8, 9, 10!"],
-        "praise": "You read the whole road, 1 to 10.",
-        "parentCard": "Say the numbers out loud with the car.",
-        "show": {"picture": "road-1-to-10"}
+        "say": "Read the road with me. 1, 2, 3, 4, 5!",
+        "hints": ["Let's read it again.", "1, 2, 3. Keep going!", "1, 2, 3, 4, 5!"],
+        "praise": "You read the road!",
+        "parentCard": "Then read 6 to 10 on your printed road.",
+        "show": [{"numeral": 1}, {"numeral": 2}, {"numeral": 3}, {"numeral": 4}, {"numeral": 5}]
       },
       {
         "type": "choose",
@@ -73,7 +74,7 @@
           "After 3 comes 4. Tap 4."
         ],
         "praise": "3, then 4. You said it before the car moved.",
-        "parentCard": "Have your child say the number out loud too.",
+        "parentCard": "Put a real car on 3 of your road. Let their finger hop, then tap.",
         "options": [{"picture": "square-4"}, {"picture": "square-2"}],
         "answer": 0
       },
@@ -86,16 +87,16 @@
           "6, 7. It lands on 7. Tap 7."
         ],
         "praise": "6, 7. You read the road and found 7.",
-        "parentCard": "Listen: your child should say 6, 7, not 1, 2.",
+        "parentCard": "Real car on 5. Listen: your child should say 6, 7, not 1, 2.",
         "options": [{"picture": "square-6"}, {"picture": "square-7"}],
         "answer": 1
       },
       {
         "type": "show",
-        "say": "The car landed. Say the number!",
-        "hints": ["Look at the car's square.", "It comes after 7.", "It's 8. Say 8!"],
+        "say": "The car landed here. Say the number!",
+        "hints": ["Look at the number on the square.", "It comes after 7.", "It's 8. Say 8!"],
         "praise": "8! You read the number you landed on.",
-        "parentCard": "Thumbs-up when your child says 8.",
+        "parentCard": "Wait for your child to say 8.",
         "show": {"picture": "square-8"}
       },
       {
@@ -107,7 +108,7 @@
           "7, then 8. Tap 8."
         ],
         "praise": "One more than 7 is 8. You knew before it moved!",
-        "parentCard": "Ask: How did you know?",
+        "parentCard": "Real car on 7. Ask: How did you know?",
         "options": [{"numeral": 8}, {"numeral": 6}],
         "answer": 0
       },

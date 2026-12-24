@@ -18,6 +18,8 @@
     "dot cards 1 to 3 (to print)",
     "Weather Station pages (to print)",
     "scissors for you",
+    "a bowl",
+    "a yellow lid and 2 cotton balls",
     "crayons",
     "a 4-face feelings card (happy, sad, mad, scared)"
   ],
@@ -68,7 +70,7 @@
     "screens": [
       {
         "type": "show",
-        "say": "Watch! The number 3 means three raindrops.",
+        "say": "This is 3. It means three raindrops. One, two, three!",
         "hints": [
           "Watch the raindrops fall again.",
           "Count them with me. One, two, three.",
@@ -141,8 +143,8 @@
       },
       {
         "type": "done",
-        "say": "All done! Let's play weather station with real raindrops.",
-        "offscreen": "Weather station counting"
+        "say": "All done! Let's fill the clouds with raindrops.",
+        "offscreen": "Fill the Clouds"
       }
     ]
   }

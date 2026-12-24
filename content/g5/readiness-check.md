@@ -2,13 +2,13 @@
 
 ## What this is for
 
-At the end of Grade 5, this check answers one question: is your child ready for 6th grade and middle school, and if a few things are still wobbly, what should you go back to? It looks at all 107 Common Core Grade 5 standards (34 math and 73 English language arts) in 138 short items, played one-on-one over 7 days. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal. Science and history aren't in it: each of those units ends with its own check.
+At the end of Grade 5, this check answers one question: is your child ready for 6th grade and middle school, and if a few things are still wobbly, what should you go back to? It looks at all 107 Common Core Grade 5 standards (34 math and 73 English language arts) in 138 short items, and then at the big ideas of the year's science and history in 21 more. That makes 159 items, played one-on-one over 9 days. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal. Science and history aren't in it: each of those units ends with its own check.
 
-**When:** after the last units, or whenever your child has finished Grade 5. Spread the 7 days over two weeks or so, one day of the check at a time.
+**When:** after the last units, or whenever your child has finished Grade 5. Spread the 9 days over two or three weeks, one day of the check at a time.
 
 ## How to split it
 
-Today gives this check 7 days: 3 for the math, after the last math unit, and 4 for the English, after the last English unit. Each math day takes about 40 minutes or less. The English days take longer, often an hour or more with the reading and talking, so play each one in two sittings, such as morning and afternoon.
+Today gives this check 9 days: 3 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Each math, science and history day takes about 40 minutes or less. The English days take longer, often an hour or more with the reading and talking, so play each one in two sittings, such as morning and afternoon.
 
 - **Math day 1:** items 1 to 19 (expressions, patterns, place value, and multiplying and dividing whole numbers and decimals).
 - **Math day 2:** items 20 to 35 (fractions, converting measurements and line plots).
@@ -17,16 +17,21 @@ Today gives this check 7 days: 3 for the math, after the last math unit, and 4 f
 - **English day 2:** items 68 to 85 (five fact texts, a poem and mixed items).
 - **English day 3:** items 86 to 103 (writing and research).
 - **English day 4:** items 104 to 138 (speaking, listening, language and mixed items).
+- **Science day 1:** items 139 to 149 (matter, food and energy, Earth's systems and water, the sun and stars).
+- **History day 1:** items 150 to 159 (the Americas before and after 1492, the growing nation, slavery and the Civil War, and how an economy works).
+
+The science and history days don't decide whether your child moves on to 6th grade. They show what stuck from the year and what is worth another look. A few of these items talk about slavery, hunger and people forced from their land, so read them first and choose a calm time.
 
 Do the English days in order, because later days use texts and writing from earlier ones. Item 104 asks your child to reread the day before, so tell them at the end of English day 3.
 
 The writing for English day 3 (items 86, 89, 92, 96 and 99: an opinion piece, a piece that teaches how lighthouses help sailors, a mystery story, a museum sign and a short research project) can be written ahead of time, during your usual writing time, and scored afterward. The lighthouse piece is meant to take two days, and your child types it in item 98.
 
-Some items are mixed (47 to 54, 78 to 85 and 131 to 138). They put skills from different lessons together, such as working out volume and then a cost in dollars and cents, or reading a table and subtracting decimals from it, the way 6th grade will ask your child to.
+Some items are mixed (47 to 54, 78 to 85, 131 to 138, 149, 158 and 159). They put skills from different lessons together, such as working out volume and then a cost in dollars and cents, or reading a table and subtracting decimals from it, the way 6th grade will ask your child to.
 
 ## What you need
 
 - **Math days:** paper and a pencil, grid paper, a hundredths grid (a 10 by 10 square drawn on grid paper), paper strips, 12 small cubes of the same size (centimeter cubes, sugar cubes or building blocks), a small box, and a ruler.
+- **Science and history days:** paper and a pencil. Some items ask you to copy a small table or a few lines onto paper first. Have a world map or globe near for the history day.
 - **English, reading:** the texts at the end of this page, copied out or printed (with the diagram, the timeline, the bar graph, the table and the three comic panels drawn as described); paper and a pencil.
 - **English, writing, speaking and language:** paper, a pencil and crayons; a computer or tablet with a keyboard and a simple writing program; a voice recorder on a phone or tablet that works without the internet; a children's dictionary and thesaurus, in print or as an app that works without the internet; the texts from English days 1 and 2.
 
@@ -47,7 +52,7 @@ Some items are mixed (47 to 54, 78 to 85 and 131 to 138). They put skills from d
 - **Getting there:** some items marked Got it or Getting there, or Got it only today. Keep it in the summer plan and look again in 2 to 3 weeks.
 - **Not yet:** most of its items marked Not yet. This is information, not a verdict. Each item's "If not yet" names the Grade 5 unit and lesson to go back to and a short game to play. Use it for 10 to 15 minutes, 3 or 4 days a week, for 2 or 3 weeks, then try just those items again on a new day.
 
-Your child is ready for 6th grade when most standards are ready and the rest are getting there. A few Not yet marks don't mean waiting: start 6th grade and keep a short daily game for those skills beside it. Fractions (items 20 to 31) and decimals (items 10 to 12 and 17 to 19) are worth a few minutes every day until they are smooth, because ratios, rates and the beginnings of algebra in 6th grade are built on them.
+Your child is ready for 6th grade when most math and English standards are ready and the rest are getting there. A few Not yet marks don't mean waiting: start 6th grade and keep a short daily game for those skills beside it. Fractions (items 20 to 31) and decimals (items 10 to 12 and 17 to 19) are worth a few minutes every day until they are smooth, because ratios, rates and the beginnings of algebra in 6th grade are built on them.
 
 ## The texts
 

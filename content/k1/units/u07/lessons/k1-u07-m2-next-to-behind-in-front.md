@@ -9,9 +9,9 @@
 
 ## Why this matters
 
-{{child_name}} already knows in, on and under. Today they add next to, behind and in front of. This builds toward the Common Core Kindergarten standard to describe where objects are using words like behind, in front of and next to (K.G.A.1). In K2 they add between, near and far and use these words themselves; in K3 they describe block buildings with them.
+{{child_name}} already knows in, on and under. Today they add next to, behind and in front of. This builds toward the Common Core Kindergarten standard to describe where objects are using words like behind, in front of and next to (K.G.A.1). In Pre-K 4 they add between, near and far and use these words themselves; in Kindergarten they describe block buildings with them.
 
-At K1 the core goal is in, on and under; next to, behind and in front of are a stretch, so expect to help. Spatial skill grows with practice, and the gains last; spatial practice also helps math. At age 3, children whose parents used fewer spatial words were already behind. Behind and in front of are trickiest, because both depend on where you look from.
+At Pre-K 3 the core goal is in, on and under; next to, behind and in front of are a stretch, so expect to help. Spatial skill grows with practice, and the gains last; spatial practice also helps math. At age 3, children whose parents used fewer spatial words were already behind. Behind and in front of are trickiest, because both depend on where you look from.
 
 ## Materials
 
@@ -77,7 +77,7 @@ Sit beside your child. No screen today? Do the same with the real toy and pot.
 
 **Body game.** Stand up. **"Stand next to the chair. Now behind the chair. Now in front of the chair!"** Then your child gives you the orders.
 
-**Printable.** You say where the bee should be. Your child colors the bee in that spot.
+**Printable.** You say where the bee should be. Your child circles the bee in that spot.
 
 ### 5. Talk about it (1-2 min, sessions A and B)
 
@@ -132,7 +132,7 @@ Sit side by side facing the pot, so "in front" and "behind" mean the same for bo
 
 - **Your child mixes up behind and in front.** These depend on where you look from, so they come last. Sit beside them and ask "Can you see all of it?" In front, yes; behind, it hides.
 - **Your child puts Teddy on top of or inside the pot.** They know on and in from earlier units, and they're easier. Say: "That's on! Now try next to, right beside."
-- **You sit across from your child.** Then your "in front" is them "behind." Sit side by side.
+- **You sit across from your child.** Then your "in front" is their "behind." Sit side by side.
 - **Correcting your child's words too much.** If they say "back side," repeat it back with the word: "Yes, Teddy is behind the pot."
 
 ## Check for understanding

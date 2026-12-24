@@ -19,9 +19,9 @@
     "one of your child's drawings with no name on it",
     "big paper taped to a wall or table",
     "a red card and a green card",
-    "4 feeling faces"
+    "4 feelings faces (to print)"
   ],
-  "manipulatives": ["name-cards", "letter-tiles"],
+  "manipulatives": ["name-cards", "letter-tiles", "feelings-faces"],
   "vocabulary": ["name", "marks", "letter", "my"],
   "review": [
     "k1-u01-l3",
@@ -62,14 +62,10 @@
       {
         "title": "My Name Letters",
         "skill_ids": ["abc-letter-names-upper"],
-        "instruction_for_parent": "Your child's name is printed big with a balloon over each letter. They name each letter and color its balloon.",
+        "instruction_for_parent": "Write your child's name in the box in big capitals, spread out. They name each letter and put a crayon dot under it.",
         "layout": "sequence",
         "items": [
-          {
-            "letters": "{{name_letters}}",
-            "picture": "star",
-            "task": "name each letter and color its balloon"
-          }
+          {"letters": "{{name_letters}}", "task": "name each letter and put a crayon dot under it"}
         ]
       }
     ]
@@ -80,8 +76,8 @@
     "screens": [
       {
         "type": "show",
-        "say": "Watch her make marks for her name.",
-        "praise": "She made her own name marks. You can too!",
+        "say": "This says your name. Your marks can say it too.",
+        "praise": "You looked at your name.",
         "parentCard": "Say: Any marks can be your name marks.",
         "show": {"text": "{{child_name}}"}
       },
@@ -90,25 +86,25 @@
         "say": "Tap the letter that starts your name.",
         "hints": [
           "Hmm, let's look again.",
-          "Which one starts your name?",
+          "Look at your name card. Which letter comes first?",
           "This one starts your name. Tap it!"
         ],
         "praise": "You found the first letter of your name.",
         "parentCard": "Ask: What is that letter called?",
-        "options": [{"text": "{{child_name}}"}, {"picture": "letter-other-1"}],
+        "options": [{"picture": "letter-first-initial"}, {"picture": "letter-other-1"}],
         "answer": 0
       },
       {
         "type": "show",
-        "say": "What letter is this in your name?",
+        "say": "What is this letter? Tell your grown-up.",
         "hints": [
           "Let's look again. What letter is this?",
-          "It's in your name. Is it this or that?",
-          "This letter is in your name. Say it with me."
+          "It starts your name. Say it with me.",
+          "Your grown-up can say it. Now you."
         ],
-        "praise": "You named a letter in your name.",
-        "parentCard": "Thumbs-up when your child says the letter name.",
-        "show": {"text": "{{child_name}}"}
+        "praise": "You named the first letter of your name.",
+        "parentCard": "Say the letter's name together if they need it. Cheer when they say it.",
+        "show": {"picture": "letter-first-initial"}
       },
       {
         "type": "say-aloud",
@@ -119,7 +115,7 @@
           "Watch your grown-up, then make yours."
         ],
         "praise": "You made big name marks in the air.",
-        "parentCard": "Thumbs-up when your child tries."
+        "parentCard": "Tap Got it when your child tries."
       },
       {
         "type": "choose",
@@ -131,7 +127,7 @@
         ],
         "praise": "You found your name.",
         "parentCard": "Ask: How do you know it's yours?",
-        "options": [{"picture": "decoy-letter"}, {"text": "{{child_name}}"}],
+        "options": [{"text": "Zelda"}, {"text": "{{child_name}}"}],
         "answer": 1
       },
       {
@@ -144,7 +140,7 @@
         ],
         "praise": "You found the first letter of your name.",
         "parentCard": "Ask: What is its name?",
-        "options": [{"picture": "letter-other-1"}, {"text": "{{child_name}}"}],
+        "options": [{"picture": "decoy-letter"}, {"picture": "letter-first-initial"}],
         "answer": 1
       },
       {

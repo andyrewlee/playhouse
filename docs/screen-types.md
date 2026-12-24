@@ -77,7 +77,7 @@ Shows one visual or a row of them.
 
 ### listen
 
-Plays the spoken line, with an optional word to repeat.
+Speaks `say`. An optional `word` is shown as a picture or text and isn't spoken, so anything the child should hear goes in `say`.
 
 ```json
 { "type": "listen", "say": "Listen: moon.", "word": "moon" }

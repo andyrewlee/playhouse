@@ -9,7 +9,7 @@
 
 ## Why this matters
 
-This is rhyme, the fourth rung on the sound ladder that runs from listening, to words, to syllables, to rhyme. Filling in the last word of a line your child knows is the gentlest kind of rhyme work, because the beat and their memory both help. In Unit 2 they joined in nursery rhymes and in Unit 4 they gave a thumbs up or down for "rhyme or not". Today they finish the line. In Pre-K 4 they make their own rhymes ("What rhymes with log?"), and by the end of Kindergarten they meet the Common Core Kindergarten standard to recognize and produce rhyming words (RF.K.2.a).
+This is rhyme, the fourth rung on the sound ladder that runs from listening, to words, to syllables, to rhyme. Filling in the last word of a line your child knows is the gentlest kind of rhyme work, because the beat and their memory both help. In Unit 2 they joined in nursery rhymes and in Unit 4 they gave a thumbs up or down for "rhyme or not". Today they finish the line. In Pre-K 4 they make their own rhymes ("What rhymes with log?"), and by the end of Kindergarten they meet the Common Core standard to recognize and produce rhyming words (RF.K.2.a).
 
 Hearing the sounds inside words is one of the two early skills that best predict later reading. Pausing for your child to finish a line is a completion prompt, one of the dialogic reading prompts that suit age 3, and reading that gets a child talking grows vocabulary most at ages 2 to 4. Hearing the same rhymes again and again helps 3-year-olds keep them.
 
@@ -125,7 +125,7 @@ Be a talking computer with a beepy voice. Say a weather line and stop, then offe
 ## Common mistakes
 
 - **Your child says a word that makes sense but does not rhyme**, like "come again another time". They are listening for meaning, which is great. Say: "Time works! Listen: away, day. Those sound the same."
-- **Your child picks the card for the thing they like best** (the cat, every time). They are choosing pictures, not sounds. Say the line slowly and touch each card as you say its word: "hat... cup. Which one sounds like cat?"
+- **Your child picks the card for the thing they like best** (the house, every time). They are choosing pictures, not sounds. Say the line slowly and touch each card as you say its word: "hat... cup. Which one sounds like cat?"
 - **Your child says nothing.** They may not know the line yet. Sing it together a few more days before you pause.
 - **Your child shouts the word before you stop.** They know it well. Laugh and try a new line.
 - **Parent mistake: asking "What rhymes with day?"** That asks your child to make a rhyme, which is Pre-K 4 work. Keep to pausing and waiting, count to five silently, and praise what they did: "You finished it!"

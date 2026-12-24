@@ -1,7 +1,9 @@
 # K2 tools
 
 Scripts that check K2 lesson files and turn them into printable PDFs. They need only Python 3 with
-`reportlab` and `Pillow`. Run them with `python3 -I` from any folder. Paths below are relative to `k2/`.
+`reportlab` and `Pillow`. Run them with `python3 -I` from any folder.
+Pictures come from the Noto Color Emoji font: set `K2_EMOJI_FONT` to the path of `NotoColorEmoji.ttf` if it is
+not in `/usr/share/fonts/truetype/noto/`, and use the same file for every page so the pictures match. Paths below are relative to `k2/`.
 Each lesson is two files, `lessons/<id>-<slug>.json` and the `.md` beside it (see `FORMAT.md` and
 `docs/content-format.md`).
 
@@ -59,7 +61,7 @@ A lesson with errors gets no PDF; the other lessons still render.
 - **For grown-ups box** (page 1 only): `instructions_for_parent` in small print in a yellow box.
 - **Sections** in order, each with a colored number badge (1, 2, 3 ...) so you can say "now number
   2", and its prompt in large print for you to read aloud. A `text` section has no number.
-- **Footer:** lesson id, "K2", and "page 1 of 2". Just above it, in tiny gray print, an
+- **Footer:** lesson id, "Pre-K 4", and "page 1 of 2". Just above it, in tiny gray print, an
   **answer key for grown-ups** for the sections on that page (pictures to circle, counts, missing
   numbers, the next items in a pattern, the right order of sequence cards).
 - Sections flow onto a second page when the first page is full; a section is never split across

@@ -141,15 +141,15 @@
       },
       {
         "type": "choose",
-        "say": "Tap the window with 4 snowflakes.",
+        "say": "Tap the card with 4 dots.",
         "hints": [
           "Hmm, let's look again.",
-          "Which window has lots of snowflakes?",
+          "Look for two on top and two below.",
           "This one has 4, two on top, two below. Tap it!"
         ],
         "praise": "You found 4. Two on top and two on the bottom!",
-        "parentCard": "Touch the 4 snowflakes together: 1, 2, 3, 4.",
-        "options": [{"dots": 4}, {"dots": 1}],
+        "parentCard": "Touch the 4 dots together: 1, 2, 3, 4.",
+        "options": [{"dots": 4}, {"dots": 2}],
         "answer": 0
       },
       {

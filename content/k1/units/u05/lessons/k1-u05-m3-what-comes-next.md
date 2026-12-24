@@ -18,13 +18,13 @@ Early pattern skill predicts later math. Play with a light adult nudge beat dire
 - Pattern strips (to print), with their loose pieces.
 - Counters in 2 colors (to print).
 - 3 or 4 mittens or gloves of one color and 3 or 4 of another. No mittens? Use the counters in 2 colors.
-- What Comes Next pages (to print). Cut out the loose pieces on page 2 ahead of time. They fit the empty boxes on page 1.
+- What Comes Next pages (to print). Cut out the small pieces at the bottom of page 1 and the big loose pieces on the pages after it ahead of time.
 - Crayons. Substitutes: two kinds of snacks (crackers and cheese cubes), or two kinds of blocks.
 - The feelings card.
 
 ## Before you start
 
-- Cut out the sun, cloud, umbrella and boot pieces on page 2.
+- Cut out the small pieces on page 1 (for the page) and the big sun, cloud, umbrella and boot pieces (for the wind game).
 - Lay out a sun, cloud, sun, cloud row on the table, with loose pieces in a pile nearby.
 
 ## Teach it

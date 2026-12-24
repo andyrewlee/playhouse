@@ -37,7 +37,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 **How to play:**
 1. Play music. The Dancer dances around the circle of letters.
 2. The Freezer pauses the music, picks any card from the fan and holds it up: "Freeze on M!" The Dancer runs to the twin on the floor and freezes there.
-3. If the Dancer finds it and names it, your child keeps the Freezer's card. If not, say the name together and the card goes back in the fan.
+3. If the Dancer finds it and names it, the Dancer keeps that card. If not, say the name together and the card goes back in the fan.
 4. Swap jobs every 3 rounds. When your child is the Freezer, they must say the letter's name out loud to call it, and they get to choose which card to call.
 5. When the fan is empty, line up each player's kept cards side by side. Whoever has the longer line picks the last song for a victory dance.
 
@@ -100,7 +100,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 - **Where:** indoors or outdoors; gross motor
 - **Manipulative:** rhyme-cards, syllable-cards
 
-**Why:** Mixing rhyme and syllable jobs is a review of both skills your child's practiced across the year, on a new day in a new way.
+**Why:** Mixing rhyme and syllable jobs is a review of both skills your child practiced across the year, on a new day in a new way.
 
 **Materials:** a bag or pillowcase, about 4 rhyme pairs and 4 syllable cards (1- and 2-beat words), 8 to 10 cushions or towels, two small toys as players.
 
@@ -114,13 +114,13 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 5. Play again if your child asks. They will soon notice that 2-beat words get there faster, so let them choose to pull again when they get a 1-beat word, once a game.
 
 **What to say:**
-- **Say: "A clapping card! Ti-ger. Two claps, two hops!"**
+- **Say: "A clapping card! Tur-tle. Two claps, two hops!"**
 - **Say: "Goat, boat. Thumbs up or down?"**
 - **Say: "You clapped mon-key and hopped two. You're almost at the party!"**
 
 **Make it easier:** Use only syllable cards one day and only rhyme cards another day.
 
-**Make it harder:** Say a word and show 2 pictures; your child picks the one that rhymes with your word. Picking the odd one out of 3 is a stretch to try only for fun, and it isn't checked at K1.
+**Make it harder:** Say a word and show 2 pictures; your child picks the one that rhymes with your word. Picking the odd one out of 3 is a stretch to try only for fun, and it isn't checked at Pre-K 3.
 
 **Safety:** Use flat cushions or towels so nobody slips. The toys hop, not the people.
 
@@ -146,7 +146,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 1. On your turn, reach into the bag without looking and pull out one piece.
 2. Name it: "A triangle!" If your mat has an empty space it fits, place it. You may turn it as much as you like. If it doesn't fit anywhere on your mat, offer it to the other player.
 3. If nobody can use it, it goes back in the bag.
-4. The first builder to fill every space on your child's mat makes it come alive (the rocket blasts off, the house's door opens with a creak) and wins the round.
+4. The first builder to fill every space on their mat makes it come alive (the rocket blasts off, the house's door opens with a creak) and wins the round.
 5. Swap mats and play again, then let your child build anything they want from the leftover pieces and tell you what it is.
 
 **What to say:**
@@ -154,7 +154,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 - **Say: "Turn it, turn it... it fits!"**
 - **Say: "You put a triangle on a square and finished your house first!"**
 
-**Make it easier:** Give your child the snowman (just circles) and you take the cat, so they win with easy fits.
+**Make it easier:** Give your child the snowman (three circles and a hat) and you take the cat, so they win with easy fits.
 
 **Make it harder:** Build without the mat, just looking at a finished picture beside you. Or make a picture outdoors from sticks and leaves.
 
@@ -172,7 +172,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 - **Where:** indoors
 - **Manipulative:** none
 
-**Why:** Drawing and telling, then watching you write your child's words, is early writing at K1, and pointing at the words while reading back builds print concepts.
+**Why:** Drawing and telling, then watching you write your child's words, is early writing at Pre-K 3, and pointing at the words while reading back builds print concepts.
 
 **Materials:** a baby photo and a recent photo of your child (prints or drawings), a baby item of theirs (a rattle, a tiny sock, a bib), paper, a glue stick, crayons, a marker for you.
 
@@ -183,7 +183,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 2. Glue the baby photo on one page. Ask, "What should we write?" Write your child's words while they watch, saying each one.
 3. On the facing page, your child draws themselves now, doing something they couldn't do as a baby: jumping, pouring, climbing. Write what they tell you: "I can jump."
 4. Read the pages back with your finger under each word. Then your child "reads" them, pointing.
-5. Show the two pages to someone in the family and let your child be the one who tells which page is "then" and which is "now." These pages can go into them My Book About Me.
+5. Show the two pages to someone in the family and let your child be the one who tells which page is "then" and which is "now." These pages can go into their My Book About Me.
 
 **What to say:**
 - **Say: "When you were a baby, what could you do?"**
@@ -208,7 +208,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 - **Where:** indoors or outdoors; gross motor
 - **Manipulative:** optional: pattern-strips
 
-**Why:** Making their own pattern takes them a step past copying, and repeating-pattern knowledge predicts later math. Naming the part that repeats comes later, after copying and extending, so at K1 "What repeats?" is just a question you wonder about together.
+**Why:** Making their own pattern takes them a step past copying, and repeating-pattern knowledge predicts later math. Naming the part that repeats comes later, after copying and extending, so at Pre-K 3 "What repeats?" is just a question you wonder about together.
 
 **Materials:** none. Optional: two kinds of toys or blocks, and music.
 
@@ -230,7 +230,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 
 **Make it harder:** Make the same pattern with sounds (clap, pat) and then with toys. Keep it AB.
 
-**Safety:** Spinning can make your child's dizzy; keep spins slow and near something soft.
+**Safety:** Spinning can make your child dizzy; keep spins slow and near something soft.
 
 ---
 
@@ -244,7 +244,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 - **Where:** indoors or outdoors
 - **Manipulative:** name-cards, optional: letter-tiles
 
-**Why:** At K1 the goal is that your child makes marks that stand for their name, their way. Copying letters comes after the basic strokes are easy, so writing letters waits for K2. Their marks still matter: name writing and letter knowledge grow together at this age.
+**Why:** At Pre-K 3 the goal is that your child makes marks that stand for their name, their way. Copying letters comes after the basic strokes are easy, so writing letters waits for Pre-K 4. Their marks still matter: name writing and letter knowledge grow together at this age.
 
 **Materials:** your child's name card, a tray of sand or salt, sidewalk chalk or crayons and big paper, a paintbrush and a cup of water, letter tiles.
 
@@ -316,7 +316,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 - **Where:** indoors (rainy day) or outdoors; gross motor, energetic
 - **Manipulative:** optional: numeral-cards (1 to 5)
 
-**Why:** Running a course mixes old skills into new play, and following a 2-step direction is a K1 self-regulation target.
+**Why:** Running a course mixes old skills into new play, and following a 2-step direction is a Pre-K 3 self-regulation target.
 
 **Materials:** cushions, a box, a chair, a table, numeral cards.
 
@@ -396,14 +396,14 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 
 **Why:** Finding and fixing a mistake in a list of steps is called debugging. At this age it works best with a real, silly routine your child already knows well.
 
-**Materials:** a teddy or doll, a pair of baby socks, a scarf, a hat, a spoon for the silly step.
+**Materials:** a teddy or doll, a baby sock and shoe, a hat, a spoon for the silly step. A scarf and a toothbrush for the harder round.
 
 **Setup:** Teddy is getting ready to go out and needs help. Lay his clothes in a row on the floor, left to right, in the order he will put them on.
 
 **How to play:**
-1. Take turns being the dresser. The dresser lays out Teddy's steps (socks, scarf, hat) with one silly step hidden in the row: the spoon where the hat should be, or the hat first and the socks last. The other player covers their eyes while the row is made.
-2. The dresser dresses Teddy exactly as the row says, very seriously. A spoon goes on his head; socks go on his ears if they come after the hat.
-3. The catcher shouts "Silly step!" and points to it. If the catcher finds and fixes the step, your child gets to take Teddy for a walk around the room.
+1. Take turns being the dresser. The dresser lays out Teddy's steps (sock, shoe, hat) with one silly step hidden in the row: the spoon where the hat should be, or the shoe before the sock. The other player covers their eyes while the row is made.
+2. The dresser dresses Teddy exactly as the row says, very seriously. A spoon goes on his head; a sock goes on over his shoe if it comes after it.
+3. The catcher shouts "Silly step!" and points to it. If the catcher finds and fixes the step, the catcher gets to take Teddy for a walk around the room.
 4. Swap and play again. Your child will love hiding silly steps for you; take a long time "thinking" before you find them.
 5. End by dressing Teddy the right way, saying first, next, last.
 

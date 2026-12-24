@@ -113,7 +113,7 @@
           "It's T. Say T!"
         ],
         "praise": "You said T. You know its name!",
-        "parentCard": "Wait for your child to say it. Only the name counts, not the sound.",
+        "parentCard": "Wait for your child to say it, then tap Next. Only the name counts, not the sound.",
         "show": {"letter": "T"}
       },
       {
@@ -132,7 +132,7 @@
       {
         "type": "done",
         "say": "All done! Let's dig for letters in the snow.",
-        "offscreen": "Snow dig letter game"
+        "offscreen": "Snow Rescue"
       }
     ]
   }

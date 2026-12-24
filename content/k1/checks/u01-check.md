@@ -26,7 +26,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 3. **Say: "You turn the pages for Teddy."** Read a line on each of 3 pages.
 4. **Say: "You turned it right side up and found the front. Teddy can read now!"**
 
-- **In weeks 1 to 4, notice:** does your child like holding books? do they turn pages, even several at once?
+- **In weeks 1 to 4, notice:** does your child like holding books? Do they turn pages, even several at once?
 - **On their own:** all 3 moves without help (one stuck page they fix is fine).
 - **A little help:** all 3 moves after you point ("Where's the front?").
 - **Not yet:** opens from the back, leaves it upside down, or flips many pages at a time even with a hint.
@@ -47,7 +47,7 @@ The cards named like `this` are on the unit page, under the cards to print.
    **Say: "This is my card. Its twin is hiding here. Which one is exactly the same?"** *Your child points to the match.*
 3. **Say: "You looked at both and found the same one."**
 
-- **In weeks 1 to 4, notice:** does your child enjoy matching? do they match real things too (two socks, two spoons)?
+- **In weeks 1 to 4, notice:** does your child enjoy matching? Do they match real things too (two socks, two spoons)?
 - **On their own:** 4 of 4 matches.
 - **A little help:** 3 or 4 matches after you say "Look again" or point to the two cards.
 - **Not yet:** picks the closest card or a favorite card each time, even with a hint.
@@ -163,21 +163,21 @@ The cards named like `this` are on the unit page, under the cards to print.
 
 - **Skill:** Says the counting words 1 to 5 in order and touch-counts 3 objects.
 - **Builds toward:** K.CC.A.1, K.CC.B.4.a · **Skill ids:** cc-rote-count, cc-one-to-one
-- **Materials:** `counting-mats` (5-circle mat); 3 `counters`.
+- **Materials:** `counting-mats` (the row of 5 boxes); 3 `counters`.
 - **One try (from week 5):** one count from 1 to 5, then one touch-count of 3 bears.
 
 **Game: Rocket count and bear count.**
 
 1. Crouch down together. **Say: "Let's blast off! Count with me... now you: 1..."** *2, 3, 4, 5, blast off!*
-2. Put 3 bears on the circles. **Say: "Let's count the bears. Touch each one."**
+2. Put 3 bears in the boxes, one in each. **Say: "Let's count the bears. Touch each one."**
 3. **Say: "You touched each bear one time. One, two, three!"**
 
-- **In weeks 1 to 4, notice:** does your child join in counting songs? do they touch while they count?
-- **On their own:** says 1 to 5 in order with at most one slip they fix themselves, and touch each of 3 bears once with one number per touch.
+- **In weeks 1 to 4, notice:** does your child join in counting songs? Do they touch while they count?
+- **On their own:** says 1 to 5 in order with at most one slip they fix themselves, and touches each of 3 bears once with one number per touch.
 - **A little help:** gets there after you count the first number with your child or guide their hand once.
 - **Not yet:** skips numbers or touches one bear twice, even with help. Saying the words faster than your child touches is very common at 3.
 - **Formats:** App: touch-count screens. Hands-on: bears on the mat. Everyday: counts stairs, grapes or buttons.
-- **What next:** Secure: count everything all day. Not yet twice: hold your child's hand and touch together, one bear in each circle, counting songs daily.
+- **What next:** Secure: count everything all day. Not yet twice: hold your child's hand and touch together, one bear in each box, counting songs daily.
 
 ---
 
@@ -231,15 +231,15 @@ From week 5, these two games put two unit 1 skills together in one task. In week
 
 Once a week, tick **often**, **sometimes** or **not yet**. Every feelings answer is accepted. Use `feelings-faces` for the check-in and the book pause and `calm-cards` for the calm practice.
 
-- **Feelings (happy):** in the 10-second check-in, does your child point to the happy face? In the book of the week, when you pause and ask "How does she feel?", do they point to or say happy? do they say "I'm happy"?
+- **Feelings (happy):** in the 10-second check-in, does your child point to the happy face? In the book of the week, when you pause and ask "How does she feel?", do they point to or say happy? Do they say "I'm happy"?
 - **Calm practice:** does your child smell the flower and blow out the candle with you, while calm?
 - **Movement game (freeze dance):** does your child stop when the music stops? When they freeze about 4 times in 5, make it a little harder: shorter bursts of music, or hold the freeze while you count to 3.
 
 ## Ask the family
 
-- "Have you seen her turn pages in a book, or point to her name on something?"
-- "Does she count anything with you, like stairs or snacks? How far does she get?"
-- "Have you noticed her sorting things, like putting all the red cars together?"
+- "Have you seen them turn pages in a book, or point to their name on something?"
+- "Do they count anything with you, like stairs or snacks? How far do they get?"
+- "Have you noticed them sorting things, like putting all the red cars together?"
 
 Write what they say in the notes. From week 5, an everyday sighting counts as one try in the everyday format.
 

@@ -21,7 +21,7 @@
   "checks": [
     {
       "id": "k1-u04-check-k1-u04-l1",
-      "prompt": "Game: Teddy's rhyme game. Teddy says two words; thumbs up if they rhyme, thumbs down if they don't. Say: \"Teddy says... frog, sun. Do they rhyme?\"",
+      "prompt": "You need: rhyme cards (to show after each pair); a teddy. One try: 5 word pairs, mixed, for example cat-hat, frog-sun, cake-snake, mouse-fish, goat-boat. Change the pairs each try. Game: Teddy's rhyme game. Teddy says two words; thumbs up if they rhyme, thumbs down if they don't. 1. Warm up together: \"Cat, hat. They sound the same at the end! Thumbs up.\" 2. Say: \"Teddy says... frog, sun. Do they rhyme?\" (Thumbs down.) 3. After each pair, show the cards and say both words again. 4. Say: \"You listened to the ends. Cake and snake rhyme!\"",
       "lookFor": "On their own: 4 of 5 pairs. The research pass mark is 8 of 10; the end-of-level game uses 10 pairs. A little help: 4 of 5 after you say a pair again slowly, stretching the ends.",
       "ifNotYet": "Not yet looks like: thumbs up for everything, or random thumbs, even with slow repeats. Secure: play it in the car. Not yet twice: use only pairs that are very different for \"not\" (cat, banana) and say the rhyming pairs in a sing-song. If still not yet, step back to clapping syllables for a week.",
       "milestone": "Says whether two spoken words rhyme with a thumbs up or down.",
@@ -31,7 +31,7 @@
     },
     {
       "id": "k1-u04-check-k1-u04-m1",
-      "prompt": "Game: Shape houses. Put one of each shape down as the \"house\". Say: \"Every shape wants to go home. Where does this one live?\"",
+      "prompt": "You need: shape cards: 2 circles, 2 squares, 2 triangles (usual positions, mixed sizes and colors), 2 rectangles, plus one turned triangle and one not-triangle for play. One try: 6 cards into 3 shape houses, then \"Show me the rectangle\" with 2 cards. Game: Shape houses. Put one of each shape down as the \"house\". 1. Say: \"Every shape wants to go home. Where does this one live?\" Let your child sort without correcting. 2. Say: \"Let's check each house.\" Strays your child moves themselves count. 3. Show a rectangle and a square. Say: \"This long one is a rectangle. Show me the rectangle.\" 4. Say: \"You put every triangle in the triangle house!\"",
       "lookFor": "On their own: at least 5 of 6 in the right house, and your child points to the rectangle. Saying \"rectangle\" is not needed yet: knowing the word is the K1 goal. A little help: 5 of 6 after you ask \"How many corners?\" about one card.",
       "ifNotYet": "Not yet looks like: sorts by color or size, or into one pile. A color sort is still a real sort: note it. Secure: sort snacks by shape. Not yet twice: sort 2 shapes only (circles and squares), same color.",
       "milestone": "Sorts circles, squares and triangles into groups and meets the rectangle.",
@@ -41,7 +41,7 @@
     },
     {
       "id": "k1-u04-check-k1-u04-l2",
-      "prompt": "Game: Letter friends. Say each letter as name, sound and keyword: \"M, /mmm/, moon.\" \"S, /sss/, sun.\" Say: \"Show me M.\"",
+      "prompt": "You need: letter cards: M, S, and your child's first letter. One try: 2 finds (\"Show me M\", \"Show me S\", 2 cards each time) and 2 names. Sounds are played, never noted. Game: Letter friends. Say each letter as name, sound and keyword: \"M, /mmm/, moon.\" \"S, /sss/, sun.\" 1. Lay out M and S. Say: \"Show me M.\" Then \"Show me S.\" Shuffle between. 2. Hold one up. Say: \"What's this letter called?\" (M!) 3. Say: \"You know M! M, /mmm/, moon.\"",
       "lookFor": "On their own: 2 of 2 finds and names both letters. A little help: names one after you give the keyword (\"It's the moon letter...\").",
       "ifNotYet": "Not yet looks like: mixes them up or doesn't name either, even with the keyword. Secure: hunt M and S in print. Not yet twice: one letter a day, made with your child's body and playdough.",
       "milestone": "Names the uppercase letters M and S and plays with their sounds.",
@@ -51,7 +51,7 @@
     },
     {
       "id": "k1-u04-check-k1-u04-m2",
-      "prompt": "Game: Which plate has more?. 1. Say: \"Which plate has more strawberries?\" Your child points.",
+      "prompt": "You need: more fewer cards (pairs that clearly differ: 1 and 5, 2 and 6); counters. One try: 2 \"which has more?\" pairs. Matching to check is done with your help and is not scored. Game: Which plate has more? 1. Say: \"Which plate has more strawberries?\" (Your child points.) 2. Do a second pair. 3. With your help, put a bear next to each one on both plates. Say: \"Look, this one has extras. It has more!\"",
       "lookFor": "On their own: 2 of 2 \"more\" picks right. A little help: right after you spread the groups out so your child can see them clearly.",
       "ifNotYet": "Not yet looks like: picks the same side every time, or the plate with the bigger things. Secure: ask \"who has more?\" at meals. Not yet twice: use 1 and 6 only, with the same-size objects. Matching one to one on their own is a K2 skill.",
       "milestone": "Tells which of two groups has more when the groups are clearly different, then checks by matching.",
@@ -61,7 +61,7 @@
     },
     {
       "id": "k1-u04-check-k1-u04-l3",
-      "prompt": "Game: Fix the mixed-up story. 1. Lay the set out in the wrong order. Say: \"Oh no, the story got mixed up! What happens first?\"",
+      "prompt": "You need: sequence cards your child has played with (making a sandwich, bath time). One try: 1 set of 3 cards. Game: Fix the mixed-up story. 1. Lay the set out in the wrong order. Say: \"Oh no, the story got mixed up! What happens first?\" 2. Say: \"What happens next? And last?\" Your child puts them in a row, left to right. 3. Say: \"Tell me the story.\" (First the bread, then the cheese, then eat it!) 4. Say: \"You put it in order and told me what happened.\"",
       "lookFor": "On their own: all 3 in order (fixes your child makes themselves count) and they say something about at least one card. A little help: in order after you ask \"What do we do first when we make a sandwich?\"",
       "ifNotYet": "Not yet looks like: any order, or only names the pictures. Secure: talk through your day (\"First we ate, next we walked\"). Not yet twice: use only first and last, and act the steps out for real.",
       "milestone": "Puts 3 picture cards from a familiar story in order and tells what happened.",
@@ -71,7 +71,7 @@
     },
     {
       "id": "k1-u04-check-k1-u04-m3",
-      "prompt": "Game: Make one like mine. 1. Make a row: cracker, grape, cracker, grape, cracker, grape. Say: \"Can you make one just like mine, right under it?\"",
+      "prompt": "You need: pattern strips (loose pieces), counters in 2 colors, or two kinds of snack. One try: 1 copy of a 6-piece AB pattern, model next to it. Game: Make one like mine. 1. Make a row: cracker, cheese, cracker, cheese, cracker, cheese. Say: \"Can you make one just like mine, right under it?\" 2. Chant it together: \"Cracker, cheese, cracker, cheese!\" 3. Say: \"Yours goes cracker, cheese, just like mine!\"",
       "lookFor": "On their own: the copy matches all the way (fixes your child makes themselves count). A little help: matches after you point to the next piece in your row (\"What's next in mine?\").",
       "ifNotYet": "Not yet looks like: makes a pile or their own design, even with pointing. Secure: patterns at snack time. Not yet twice: 4 pieces only, and place each piece of yours as they place theirs.",
       "milestone": "Copies an AB pattern with the model next to it.",
@@ -81,7 +81,7 @@
     },
     {
       "id": "k1-u04-check-k1-u04-l4",
-      "prompt": "Game: Make a picture. Big movement first: arms down, across, round. Then fingers on the cards. Then the crayon: rain, a road, a ball. Then, for fun, a kite frame (one line down, one across). Say: \"Can you make rain? A road? A ball?\"",
+      "prompt": "You need: stroke cards (rain, road, ball and plus cards); big paper; a fat crayon. One try: a line down, a line across and a circle after you make each one. The cross is exposure: tick it if your child tries, never score it. Game: Make a picture. Big movement first: arms down, across, round. Then fingers on the cards. Then the crayon: rain, a road, a ball. Then, for fun, a kite frame (one line down, one across). 1. Say: \"Can you make rain? A road? A ball?\" 2. Say: \"Now a kite. Down... and across!\" Any marks are fine. 3. Say: \"You made rain, a road and a ball!\"",
       "lookFor": "On their own: a mostly vertical line, a mostly horizontal line and a closed circle, after your model. A little help: all three after a finger trace on the card first.",
       "ifNotYet": "Not yet looks like: not all three, even after a finger trace. The cross usually comes around age 4, so it is never a \"not yet\". Secure: keep a sample in your child's folder. Not yet twice: go back to big movement, sand and an easel.",
       "milestone": "Plays with crosses (exposure) while practicing lines and circles.",
@@ -91,7 +91,7 @@
     },
     {
       "id": "k1-u04-check-k1-u04-m4",
-      "prompt": "Game: Feed the bear. 1. Say: \"Teddy is hungry. Can you put 3 apples on Teddy's plate?\" Your child counts out 3 and stops.",
+      "prompt": "You need: counters (a pile of about 10); counting mats plate mat; a teddy. One try: 2 \"give me 3\" asks. Then 1 \"give me 4\" for the notes (emerging). Game: Feed the bear. 1. Say: \"Teddy is hungry. Can you put 3 apples on Teddy's plate?\" (Your child counts out 3 and stops.) 2. Put them back and ask once more. 3. Say: \"Now Teddy wants 4.\" Note what your child does. 4. Say: \"You stopped right at 3. Teddy says thank you!\"",
       "lookFor": "On their own: gives exactly 3 and stops, 2 of 2. The research check lists 4 for K1; this program's K1 benchmark is 3 with 4 emerging, so the 4 goes in the notes. A little help: exactly 3 after you count with your child as they put each one down.",
       "ifNotYet": "Not yet looks like: grabs a handful or gives them all. That is a normal earlier level. Secure: ask for 3 things at the table. Not yet twice: ask for 2 first, and draw 3 circles on the plate to fill.",
       "milestone": "Counts out a set of 3, then 4, from a larger pile when asked.",
@@ -101,7 +101,7 @@
     },
     {
       "id": "k1-u04-check-k1-u04-c1",
-      "prompt": "Game: Robot cook. You are a robot that only does what the cards say. Say: \"Beep! Put my recipe in order.\"",
+      "prompt": "You need: sequence cards (the making-a-sandwich set); one sock for the silly step. One try: 1 recipe put in order, then 1 silly step to find. Extension only: note it, but it does not hold up the unit. Game: Robot cook. You are a robot that only does what the cards say. 1. Mix the 3 sandwich cards. Say: \"Beep! Put my recipe in order.\" (Bread, spread, eat.) 2. Say: \"Beep! Tell me the steps.\" (First... next... last...) 3. Swap the middle card for the sock. Say: \"Beep! Which step is silly?\" 4. Say: \"You found the silly step and fixed my recipe!\"",
       "lookFor": "On their own: 3 cards in order and the silly step found, with no hints. A little help: in order after you ask \"What do we need before the spread?\", or finds the silly step after you name each card.",
       "ifNotYet": "Not yet looks like: cards in any order, or no silly step noticed. Secure: try the bath-time set. Not yet twice: make the snack for real, then match each card to a step.",
       "milestone": "Follows and puts in order a 3-step picture recipe, and spots a silly step.",
@@ -111,7 +111,7 @@
     },
     {
       "id": "k1-u04-check-x1",
-      "prompt": "Game: Robot cook. You are a robot that only does what the cards say. Say: \"Robot wants a snack. Put the pictures in order: first, next, last.\"",
+      "prompt": "You need: the 3 picture recipe cards from the lesson; a plate; about 8 crackers or counters. One try: 1 order of 3 steps, then 1 \"give me 3\". Game: Robot cook. You are a robot that only does what the cards say. 1. Mix up the cards. Say: \"Robot wants a snack. Put the pictures in order: first, next, last.\" 2. Follow the cards exactly, like a robot. 3. Say: \"Beep. The plate needs 3 crackers. Give me 3.\" (Your child puts 3 and stops.) 4. Say: \"Your steps worked, and you gave exactly 3. Robot is happy!\"",
       "lookFor": "On their own: steps in the right order and exactly 3 crackers. A little help: orders the steps after you ask \"What comes first?\", or gives 3 after you count along.",
       "ifNotYet": "Not yet looks like: steps in any order, or a handful of crackers, even with help. Secure alone but not mixed: let your child be the cook and you the robot for a week, always with a count. Not yet: 2 steps only, and \"give me 2\".",
       "milestone": "Puts 3 picture steps of a snack in order for the robot, then gives the robot exactly 3 crackers.",
@@ -120,7 +120,7 @@
     },
     {
       "id": "k1-u04-check-x2",
-      "prompt": "Game: Letter lunch. Put 5 M cards on one plate and 1 S card on the other. Say: \"What letter is this? And this one?\"",
+      "prompt": "You need: 5 M cards and 1 S card (write the letters big on scraps of paper); 2 plates. One try: 2 letter names and 1 \"which has more?\" Game: Letter lunch. Put 5 M cards on one plate and 1 S card on the other. 1. Point to one card on each plate. Say: \"What letter is this? And this one?\" Say each one back as name, sound and keyword. Only the name is noted. 2. Say: \"Which plate has more letters?\" (The M plate!) 3. Say: \"You named M and S, and you found the plate with more!\"",
       "lookFor": "On their own: names both letters and picks the plate with more. A little help: names them after the keyword (\"the moon letter\"), or picks after you spread the cards out.",
       "ifNotYet": "Not yet looks like: no letter names yet, or picks a plate at random, even spread out. Secure alone but not mixed: play letter lunch with real snacks for a week. Not yet: name M and S on their own, and compare snack plates on another day.",
       "milestone": "Names M and S, then tells which plate has more letter cards.",

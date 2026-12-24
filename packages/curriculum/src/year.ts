@@ -104,24 +104,29 @@ function byTurns<A>(a: readonly A[], b: readonly A[]): A[] {
 }
 
 const CHECK_MINUTES = 30
-/** The year-end check is long, so it takes days: this many for math, then for English, each after its last unit. */
-const READY_DAYS = { k3: { math: 2, english: 2 }, grades: { math: 3, english: 4 } } as const
+/** The year-end check is long, so it takes days: this many for math, for English, and for science and history, each after its last unit. */
+const READY_DAYS = {
+	k3: { math: 2, english: 2, world: 2 },
+	grades: { math: 3, english: 4, world: 2 },
+} as const
+type ReadyTrack = keyof (typeof READY_DAYS)["grades"]
 const READY_MINUTES = 40
 /**
  * How long each day of the year-end check takes where it isn't about 40 minutes, as the level's guide says. One
  * number is for every day of it. The guide splits a long day into sittings.
  */
 const LONG_READY: Partial<
-	Record<LevelId, Partial<Record<"math" | "english", number | readonly number[]>>>
+	Record<LevelId, Partial<Record<ReadyTrack, number | readonly number[]>>>
 > = {
+	k3: { world: 20 },
 	g2: { english: [80, 40, 80, 80] },
 	g3: { english: [40, 40, 40, 80] },
 	g5: { english: 80 },
 	g6: { math: 80, english: 100 },
-	g7: { math: 60, english: 120 },
-	g8: { math: 60, english: 60 },
+	g7: { math: 60, english: 120, world: 60 },
+	g8: { math: 60, english: 60, world: 60 },
 }
-const readyMinutes = (level: LevelId, track: "math" | "english", day: number): number => {
+const readyMinutes = (level: LevelId, track: ReadyTrack, day: number): number => {
 	const long = LONG_READY[level]?.[track] ?? READY_MINUTES
 	return typeof long === "number" ? long : (long[day - 1] ?? READY_MINUTES)
 }
@@ -222,7 +227,7 @@ export function tracksOf(level: CourseLevel, options: TracksOptions = {}): Track
 			minutes,
 		})
 		if (play) steps.push(ready(`${level.id}-ready:check`, 1, 1, PLAY_CHECK_MINUTES * 2))
-		if (id === "math" || id === "english") {
+		if (id === "math" || id === "english" || id === "world") {
 			const days = READY_DAYS[level.id === "k3" ? "k3" : "grades"][id]
 			for (let day = 1; day <= days; day++)
 				steps.push(
@@ -768,10 +773,16 @@ export function schoolYearOf(day: string): { from: string; to: string; name: str
 	return { from: `${start}-07-01`, to: `${start + 1}-06-30`, name: `${start} to ${start + 1}` }
 }
 
+const READY_PARTS: Readonly<Record<string, string>> = {
+	math: ": math",
+	english: ": English",
+	world: ": science and history",
+}
+
 /** "Ready for Grade 4? The year-end check" */
 const readyName = (level: string, subject?: string): string => {
 	const next = LEVEL_IDS[(LEVEL_IDS as readonly string[]).indexOf(level) + 1]
-	return `Ready for ${next ? LEVEL_NAMES[next] : "high school"}? The year-end check${subject === "math" ? ": math" : subject === "english" ? ": English" : ""}`
+	return `Ready for ${next ? LEVEL_NAMES[next] : "high school"}? The year-end check${READY_PARTS[subject ?? ""] ?? ""}`
 }
 
 /** What a step is called: "Unit fractions: one equal part · day 1 of 2" or "Unit check: Fractions". */

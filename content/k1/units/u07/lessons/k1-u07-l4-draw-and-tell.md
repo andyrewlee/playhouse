@@ -9,9 +9,9 @@
 
 ## Why this matters
 
-Today {{child_name}} becomes an author: they draw, they tell, and you write their exact words. They learn that their ideas can be written down and read later, which is why writing exists. This builds toward two Common Core Kindergarten standards: using drawing, dictating and writing to tell about a topic or an event (W.K.2) and adding drawings to give more detail (SL.K.5). In K2 they dictate two or three ideas in order; in K3 they add their own labels and short sentences.
+Today {{child_name}} becomes an author: they draw, they tell, and you write their exact words. They learn that their ideas can be written down and read later, which is why writing exists. This builds toward two Common Core Kindergarten standards: using drawing, dictating and writing to tell about a topic or an event (W.K.2) and adding drawings to give more detail (SL.K.5). In Pre-K 4 they dictate two or three ideas in order; in Kindergarten they add their own labels and short sentences.
 
-Telling an adult what to write about a drawing is the expected K1 step on the way to writing. Early writing works best when adults model it and build it into meaningful play. When you write while your child watches and read it back, they see that print, not the picture, carry the words. Their drawing and marks are their writing at this age. Playful letter making starts in K2, so there is no pressure to form letters now.
+Telling an adult what to write about a drawing is the expected Pre-K 3 step on the way to writing. Early writing works best when adults model it and build it into meaningful play. When you write while your child watches and read it back, they see that print, not the picture, carry the words. Their drawing and marks are their writing at this age. Playful letter making starts in Pre-K 4, so there is no pressure to form letters now.
 
 ## Materials
 
@@ -56,7 +56,7 @@ Write "It smells nice," saying each word as you write. Then read it back wrong, 
 
 ### 3. Screen time (3-5 min, never over 7, session A)
 
-Sit beside your child. The app shows a child's drawing and the words their grown-up wrote. No screen today? Ask the same questions with a picture book page.
+Sit beside your child. The app shows a picture and some words, and asks which is which. No screen today? Ask the same questions with a picture book page.
 
 **Say: "Where are the words? Where is the picture?"**
 
@@ -97,7 +97,7 @@ End on what your child did: **"You drew a bee and told me what it was doing. Bye
 ## Questions to ask
 
 - **Warm-up:** Show a book page and ask "Where is the picture? Where are the words?" If your child points to both, start drawing; if not, play "find the words" on two more pages first.
-- **Ask, don't tell:** "What should we write about your bee?" "How do you know those are words and not picture?" "Why do we write words down?" Spot the mistake: Teddy points at the flower and says "These are the words!" "Is Teddy right?"
+- **Ask, don't tell:** "What should we write about your bee?" "How do you know those are words and not a picture?" "Why do we write words down?" Spot the mistake: Teddy points at the flower and says "These are the words!" "Is Teddy right?"
 - **If your child is stuck:** "Find the little black marks. Are they in the picture or under it?" Then: "Tell me one thing about your drawing, and I'll write it." Show them, then let them do the next one themselves.
 - **When they get it right:** "How do you know I read your words right this time? Show me where they are." Then take it somewhere new: "Where are the words on this card from Grandma?"
 - **Come back to it:** Two days later, read your child's garden mail back to them and ask "What does this say?" A week later, make one more page.

@@ -19,14 +19,14 @@ No stickers, prizes, points or streaks. Praise what your child did: "You clapped
 | Week | Days | Lesson | In one line |
 |---|---|---|---|
 | 21 | 1 and 2 | [Clap 3 Syllables](lessons/k1-u06-l1-clap-3-syllables.md) | Clap 2-beat words like rock-et on the Word Train, and try but-ter-fly together. |
-| 21 | 1 and 2 | [Numerals 4 and 5](lessons/k1-u06-m1-numerals-4-and-5.md) | Park 4 or 5 cars in a lot with a number sign. |
+| 21 | 3 and 4 | [Numerals 4 and 5](lessons/k1-u06-m1-numerals-4-and-5.md) | Park 4 or 5 cars in a lot with a number sign. |
 | 22 | 1 and 2 | [Meet P and I](lessons/k1-u06-l2-meet-p-and-i.md) | "P, /p/, pig" and "I, /i/, itch." Drive the Letter Road and park at P. |
-| 22 | 1 and 2 | [Number Road Game](lessons/k1-u06-m2-number-road-game.md) | The harder road: say where the car will land, then drive and check. |
+| 22 | 3 and 4 | [Number Road Game](lessons/k1-u06-m2-number-road-game.md) | The harder road: say where the car will land, then drive and check. |
 | 23 | 1 and 2 | [Tell It With Toys](lessons/k1-u06-l3-tell-it-with-toys.md) | Act out The Three Billy Goats Gruff with stick puppets and a pillow bridge. |
-| 23 | 1 and 2 | [Same Number?](lessons/k1-u06-m3-same-number.md) | Pick the lot with more cars, then match cars to garages together to check. |
-| 23 | 3 and 4 | [One More, One Less](lessons/k1-u06-m5-one-more-one-less.md) | One more car drives into the tunnel, one drives away: more or fewer now? |
+| 23 | 3 and 4 | [Same Number?](lessons/k1-u06-m3-same-number.md) | Pick the lot with more cars, then match cars to garages together to check. |
+| 23 | the next 2 days | [One More, One Less](lessons/k1-u06-m5-one-more-one-less.md) | One more car drives into the tunnel, one drives away: more or fewer now? |
 | 24 | 1 and 2 | [My First Letter](lessons/k1-u06-l4-my-first-letter.md) | Build your child's letter with their body, playdough and sticks, then find it in print. |
-| 24 | 1 and 2 | [Heavy and Light](lessons/k1-u06-m4-heavy-and-light.md) | Use your child's arms as a scale and load a toy truck with the heavy things. |
+| 24 | 3 and 4 | [Heavy and Light](lessons/k1-u06-m4-heavy-and-light.md) | Use your child's arms as a scale and load a toy truck with the heavy things. |
 
 ## A week in this unit
 
@@ -40,11 +40,11 @@ One short sitting a day, 10 to 15 minutes. The app's Today page gives you one pa
 | A second sitting, only if your child wants more | Two or three short games for older skills, or the Number Road (once or twice a week) |
 | Every day | The book of the week, 2 to 5 minutes of drawing or scribbling in play, Two-Step Drive, counting and shape talk in routines, lots of active play, and the Turtle while calm |
 
-Week numbers in this guide are the plan's pace, not dates. If a week slips, the app keeps your place and the unit still ends with its check. Week 23 has a second math lesson, One More, One Less, so it runs a little long.
+Week numbers in this guide are the plan's pace, not dates. If a week slips, the app keeps your place and the unit still ends with its check. Week 23 has a second math lesson, One More, One Less, so it runs two days into the next week. That is planned; the app moves the rest along.
 
 ## Number Road this unit
 
-Your child has played Number Road once or twice a week since week 6. This unit's board is **road and vehicles**: print the `number-road` template as a gray road with a dashed middle line, squares 1 to 10 from left to right, a small car, bus, truck or bike drawn on some squares, a start spot left of 1 and a garage after 10. Pawns are a toy car and a toy truck. Keep the 1-2 spinner and the straight road; a round board did not help children in the research.
+Your child has played Number Road once or twice a week since week 6. This unit's board is **road and vehicles**: print the things-that-go road from `number-road` (squares 1 to 10 from left to right, a start spot left of 1), and draw a garage after 10 if you like. Pawns are a toy car and a toy truck. Keep the 1-2 spinner and the straight road; a round board did not help children in the research.
 
 Play it as a review session once or twice a week in weeks 21, 23 and 24. In week 22 it is the lesson, and your child starts saying where they will land before they move. They always say the numbers on the squares ("5, 6"), never "1, 2" for the hops.
 
@@ -74,7 +74,7 @@ Target words go on the review list as vocabulary items. Other good reads for the
 - Hold two very different objects and tell which is heavier and which is lighter.
 - Follow a 2-step direction, and point to and name the 4 feeling faces.
 
-A skill is **secure** only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats (for example the app and the toys), including one success a week or more after the try before. A secure skill they miss on 2 separate days goes back to "developing." Some "not yet" skills are expected; they come back on the review list and in the end-of-level review. The unit check is in the unit check, run as observation during normal play.
+A skill is **secure** only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats (for example the app and the toys), including one success a week or more after the try before. A secure skill they miss on 2 separate days goes back to "developing." Some "not yet" skills are expected; they come back on the review list and in the end-of-level review. The unit check, on the unit's page, is run as observation during normal play.
 
 ## Review list
 
@@ -91,7 +91,7 @@ Items come back on an expanding schedule: the same day, then 1, 3, 7 and 14 days
 
 Printed manipulatives (print on cardstock, cut on dashed lines):
 
-- syllable-cards, letter-cards, name-cards, playdough-mats (blank letter mat with your child's first letter)
+- syllable-cards, letter-cards, name-cards, playdough-mats (the blank letter mat; write your child's first letter on it)
 - story-props (Three Billy Goats Gruff stick puppets)
 - numeral-cards (1 to 10), dot-cards, counters, counting-mats
 - number-road (road-and-vehicles board, two pawns and the 1-2 spinner)
@@ -102,7 +102,7 @@ The lesson pages: each lesson has one to print, at the end of its own page here.
 From around the house:
 
 - your 4 feeling faces (happy, sad, mad, scared)
-- 6 small toy cars and a toy truck, plus a toy dump truck or a bag
+- 8 small toy cars (blocks can stand in for some) and a toy truck, plus a toy dump truck or a bag
 - 6 paper "garages" (index cards) and a shoebox or towel for a tunnel
 - playdough, 6 to 8 craft sticks or straws, a cereal box or picture book
 - a "bridge" (a book between two pillows), a blue towel river and a green cloth hill

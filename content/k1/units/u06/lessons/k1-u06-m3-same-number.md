@@ -15,7 +15,7 @@ Children move from judging "more" by looks for very different groups (Pre-K 3), 
 
 ## Materials
 
-- Up to 6 toy cars. Substitute: counters (to print) or blocks.
+- 8 toy cars. Substitute: counters (to print) or blocks, mixed in with the cars you have.
 - 6 "garages": index cards or squares of paper.
 - 5 counters or buttons, for stars, and a sheet of paper for the night sky.
 - More-fewer cards (to print).
@@ -24,7 +24,7 @@ Children move from judging "more" by looks for very different groups (Pre-K 3), 
 ## Before you start
 
 - Plan groups that are clearly different: 1 and 4, 2 and 5, 2 and 6. Avoid close pairs like 4 and 5.
-- Use cars about the same size. Size tricks come in Pre-K 4. For 2 and 6 you need 8 cars, so add blocks as extra cars.
+- Use cars about the same size. Size tricks come in Pre-K 4. For 2 and 6 you need all 8.
 - Lay a sheet of paper on the floor as the night sky for the stars.
 
 ## Teach it
@@ -49,7 +49,7 @@ Feelings check-in, 10 seconds: show the 4 faces. **Say: Which face is you today?
 
 **Say: Your turn. Which has more?** Show 1 car and 4 cars. *Your child points to the 4.* Or they point to the single car, since it is closest. **Say: Let's check.** Lay one garage for each of the 4 cars, then park the 1 car. **Are any garages empty?** Talk it through together.
 
-The app asks your child to pick "more" and then helps them park a car. No app? Use the toy cars.
+The app asks your child to pick "more" and shows cars matched to garages. No app? Use the toy cars.
 
 ### 4. Play it (5-8 min, off screen)
 
@@ -106,7 +106,7 @@ Then the printable: your child points to the group with more, and you match with
 
 ### Car chart (4 min)
 
-**You need:** up to 6 toy cars in two kinds (two colors, or cars and trucks), paper with two long rows drawn on it, a crayon
+**You need:** 7 or 8 toy cars in two kinds (two colors, or cars and trucks), paper with two long rows drawn on it, a crayon
 
 Set out two groups, such as 2 trucks and 5 cars. For each truck your child makes one big dot in the top row, and for each car one big dot in the bottom row, both rows starting at the left edge. Help them keep the dots the same size apart, one under the other. Then put the cars away and look only at the chart. They point to the row with more. Bring the cars back and park them in garages to check that the chart told the truth.
 
@@ -128,7 +128,7 @@ In a review session next week, set out three pairs of groups: 2 and 5, 6 and 2, 
 
 - **Got it:** your child points to the group with more in at least 2 of the 3 pairs, with no help.
 - **Not yet:** your child picks at random or always picks the same side.
-- **Format:** hands-on. The app's tap screens count as app; "who has more grapes?" at snack counts as everyday.
+- **Format:** hands-on. The app's tap screens count as app; "who has more crackers?" at snack counts as everyday.
 - **Record** each try: on their own (got it), a little help, or not yet, with the hint level (0 to 3). Don't record the matching.
 - **Next:** if not yet, play Parking Night with huge differences (1 and 5) for a few days. The skill is **secure** only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.
 

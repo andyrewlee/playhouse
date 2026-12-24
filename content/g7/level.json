@@ -1383,6 +1383,227 @@
         "RST.6-8.3",
         "RST.6-8.7"
       ]
+    },
+    {
+      "id": "g7-ready-149",
+      "prompt": "Read this aloud, or write out the numbers. 'Imagine you find two kinds of speck in a rain puddle. You put 30 of each in a jar of sugar water and 30 of each in a jar of plain water. After two days there are 120 of speck A in the sugar water and 32 in the plain water. There are still 30 of speck B in both jars, though each one got a little bigger as the water dried up. Through a microscope, A has a thin edge with jelly inside. B is clear and solid, with sharp corners. Which speck is alive? Give your evidence. Is one single speck A a whole living thing?'",
+      "lookFor": "A is alive. It uses food (many more with sugar than without), it makes more of itself, and it has the edge and inside of a cell. B is a crystal: it got bigger only because more stuff settled on it, it never made new ones, and food made no difference. One speck A is a whole living thing, made of one cell that does every job itself. The usual wrong idea is that anything that gets bigger must be alive.",
+      "ifNotYet": "Go back to Grade 7 unit S01, lessons 1 and 2 (Living things are made of cells; One cell or many?). Put out a grain of sugar, a pinch of dry yeast and a leaf. For each one ask 'Does it use food? Does it make more of itself? Is it made of cells?'",
+      "standards": [
+        "MS-LS1-1"
+      ]
+    },
+    {
+      "id": "g7-ready-150",
+      "prompt": "Write this table. Cell 1: chloroplasts, many; mitochondria, some; ribosomes, some; wall, yes. Cell 2: chloroplasts, none; mitochondria, a huge number; ribosomes, some; wall, no. Cell 3: chloroplasts, none; mitochondria, some; ribosomes, a huge number; wall, no. 'One is from a leaf, one is from a hummingbird's wing muscle, and one is from the part of a spider that makes silk. Silk is a protein. Which is which, and how do you know? Now suppose the membrane of the silk cell stops letting in the small pieces that proteins are built from. Nothing else is broken. What happens, step by step?'",
+      "lookFor": "Cell 1 is the leaf: chloroplasts make food from light, and plant cells have a wall. Cell 2 is the wing muscle: beating wings take a lot of energy, which mitochondria release from food. Cell 3 makes silk: ribosomes link small pieces into proteins. If the pieces can't get in, the ribosomes soon have nothing to link, so no new silk is made, even though the nucleus still has the instructions and the mitochondria still release energy. Each part depends on the others.",
+      "ifNotYet": "Go back to unit S01, lessons 3 and 4 (Parts of a cell; A cell is a system). Write the names of six cell parts on slips. Pull out one slip at a time and ask 'If this one stops, which part has to stop next?'",
+      "standards": [
+        "MS-LS1-2"
+      ]
+    },
+    {
+      "id": "g7-ready-151",
+      "prompt": "'An illness has damaged the lining of a person's small intestine. They eat plenty, their lungs and heart are fine, and their legs are not hurt. But they are losing weight and their legs tire quickly. Explain why. Start at the intestine and finish inside one cell of a leg muscle. What does that cell need besides food, and what does it make?'",
+      "lookFor": "Digested food passes through the lining of the small intestine into the blood. If the lining is damaged, less sugar and other small pieces get in, however much the person eats. The blood then brings less to the muscle cells. In a cell, sugar reacts with oxygen (from the lungs) to make carbon dioxide and water, and that releases energy. Less sugar means less energy, so the legs tire. The body also has fewer pieces to build with and uses up its own stores, so it loses weight. A good answer joins at least three systems: digestion, blood and heart, lungs, muscles.",
+      "ifNotYet": "Go back to unit S02, lessons 1 and 2 (Cells to systems; Food becomes energy). Draw an outline of a body and trace one bite of bread with a finger: mouth, stomach, intestine, blood, muscle cell. At each stop ask 'What if this part didn't work?'",
+      "standards": [
+        "MS-LS1-3",
+        "MS-LS1-7"
+      ]
+    },
+    {
+      "id": "g7-ready-152",
+      "prompt": "'A dentist numbs your lip. The medicine stops the nerves in your lip from passing on signals. On the way home you bite your lip and don't notice, until you see it in a mirror. Which part of the signal's path was blocked the first time? What path did the news take in the end? What might your brain do with it today, and what might it keep for next time?'",
+      "lookFor": "The bite pressed on the lip, but the nerves there couldn't carry the signal, so nothing reached the brain and there was no feeling. (For you: the lip isn't where we feel. The feeling happens when the brain gets the signal.) The mirror gave another path: light went to receptors in the eyes, along nerves to the brain, and the brain worked out what it meant. Today the brain can send a signal to stop biting. It may also store a memory, such as 'don't chew until the numbness wears off'.",
+      "ifNotYet": "Go back to unit S02, lesson 3 (Signals to the brain). Do three things, such as hearing a clap, smelling an orange and touching ice. For each one say the path aloud: receptor, nerves, brain, then 'act on it', 'remember it' or both.",
+      "standards": [
+        "MS-LS1-8"
+      ]
+    },
+    {
+      "id": "g7-ready-153",
+      "prompt": "'In the fall a family makes a heap of dead leaves and kitchen scraps that weighs 100 kilograms. By summer it weighs 40. Nobody took any away. On cold mornings the middle was warm. Where did the other 60 kilograms go? Why was it warm? Then a tomato seed sprouts in the heap and grows into a plant that weighs 3 kilograms. Where did most of its matter come from, and where did its energy come from?'",
+      "lookFor": "Living things such as bacteria and fungi fed on the heap. Most of the missing matter left as carbon dioxide and water, which went into the air (some water also dried up or drained away). Nothing was destroyed. As they used the food, some of its energy was given off as heat. The tomato plant built itself mostly from carbon dioxide in the air and from water, with only a little from the heap. Its energy came from sunlight, not from the heat. Watch for two wrong ideas: 'the leaves turned into heat' and 'the plant is made of soil'.",
+      "ifNotYet": "Go back to unit S03, lessons 1 and 2 (Plants make food from light; Matter cycles, energy flows). Draw a heap, a plant, the sun and the air. Use one color for where the matter goes and another for where the energy goes. Ask of each arrow 'Does this ever come back?'",
+      "standards": [
+        "MS-LS1-6",
+        "MS-LS2-3"
+      ]
+    },
+    {
+      "id": "g7-ready-154",
+      "prompt": "Write this table. Week 1: 200 aphids, 5 ladybugs. Week 3: 900 aphids, 10 ladybugs. Week 5: 1,500 aphids, 40 ladybugs. Week 7: 500 aphids, 60 ladybugs. Week 9: 150 aphids, 20 ladybugs. 'Imagine these are counts from one bean patch. Aphids suck juice from the beans, and ladybugs eat aphids. What is the relationship between ladybugs and aphids? Why does the ladybug number peak after the aphid number? Suppose a spray in week 5 had killed only the ladybugs. What would you expect after that, for the aphids and for the beans?'",
+      "lookFor": "Predator and prey. When there are many aphids, ladybugs have plenty of food, so more come and more young live, but that takes time. Then many ladybugs eat the aphids down, food runs short, and the ladybugs drop too. With no ladybugs, the aphids would probably go on growing in number, and the beans would be harmed. The aphids wouldn't grow for ever: when the beans gave out they would run short of food. A strong answer uses numbers from the table and says it is a prediction.",
+      "ifNotYet": "Go back to unit S03, lesson 3 (Resources and populations). Draw the two lines on one graph. Put a finger on each week and ask 'Who has plenty to eat now? So what happens next?'",
+      "standards": [
+        "MS-LS2-1",
+        "MS-LS2-2"
+      ]
+    },
+    {
+      "id": "g7-ready-155",
+      "prompt": "'In an imagined kind of lizard, S is the gene for stripes and s is the gene for a plain back. One S is enough to give stripes. Two striped parents have a plain baby. What genes must each parent have? Draw the square. If they have 8 more babies, about how many would you expect to be plain, and could it turn out differently?' Then: 'In one real kind of lizard, the New Mexico whiptail, there are no males. The young get all their genes from their mother. How would you expect those young to compare with her, and what could be a risk of that?'",
+      "lookFor": "Both parents are Ss. The plain baby is ss, so it got one s from each parent. The square gives SS, Ss, Ss and ss, so 1 in 4 is expected to be plain: about 2 of the 8. It could turn out differently, because each baby is a new chance. The whiptail's young have only their mother's genes, so you'd expect them to be very like her. The risk is that if a new disease or change harms one, it may harm nearly all of them, because there is little variety. The usual wrong idea is that a plain baby can't come from two striped parents.",
+      "ifNotYet": "Go back to unit S04, lesson 1 (One parent or two?). Mark two coins S on one side and s on the other. Toss both 20 times, write each pair and count the ss babies. Ask 'Why wasn't it exactly 5?'",
+      "standards": [
+        "MS-LS3-2"
+      ]
+    },
+    {
+      "id": "g7-ready-156",
+      "prompt": "'Imagine a grower with two gardens. Her hollyhocks grow about 200 centimeters tall in the valley and 120 on a windy mountain. She plants seeds from the mountain plants in the valley, and they grow to about 198. What does that tell you about why the mountain plants are short? Now she wants a kind that stays short in the valley. A few of her valley plants reach only 150. Should she start with seeds from the mountain plants or from those few, and what should she do next?'",
+      "lookFor": "The mountain plants are short mostly because of the place (wind, cold, poor soil), not their genes: the same family of seeds grew tall in the valley. So their seeds won't give short plants there. She should start with the short plants in the valley. They grew in the same place as the tall ones, so their shortness is more likely to come from their genes. She lets the shortest ones breed together, plants their seeds in the valley, picks the shortest again and repeats for several years. It will only work if genes cause at least some of the difference.",
+      "ifNotYet": "Go back to unit S04, lessons 3 and 4 (Genes and the environment; People choosing traits). Name five differences between plants or pets you know. For each one ask 'If its young grew up somewhere else, would they still have it?'",
+      "standards": [
+        "MS-LS1-5",
+        "MS-LS4-5"
+      ]
+    },
+    {
+      "id": "g7-ready-157",
+      "prompt": "Write this table of real fossils of the horse family. About 55 million years old: 4 toes on each front foot. About 35 million: 3 toes. About 15 million: 3 toes, the middle one much bigger and doing most of the work. About 1 million: 1 toe. 'If the rocks lie undisturbed, which fossil would be in the lowest layer? What pattern do you see? What would you expect the front foot of a fossil about 25 million years old to look like? A friend says, \"Horses saw that one toe was faster, so they got rid of the others.\" What would you tell them?'",
+      "lookFor": "The 55-million-year-old one is lowest, because lower layers were laid down first. Over time there were fewer toes, and the middle one took over. At 25 million years you'd expect 3 toes, with the middle one somewhat bigger than the side ones. That is a prediction someone could test by looking in rocks of that age. Horses didn't choose. In each generation feet varied a little, and animals whose feet suited the place better left more young, who inherited those feet. (For you: the real family has many branches, not one straight line, and some kinds with three toes lived on beside the others.)",
+      "ifNotYet": "Go back to unit S05, lessons 1 to 3 (The fossil record; Bones that match; Natural selection). Draw four layers of rock and put one foot from the table in each. Then tell the story from the bottom up without using 'wanted', 'needed' or 'tried'.",
+      "standards": [
+        "MS-LS4-1",
+        "MS-LS4-2",
+        "MS-LS4-4"
+      ]
+    },
+    {
+      "id": "g7-ready-158",
+      "prompt": "Write this table. Year 1: 20%. Year 4: 35%. Year 8: 60%. Year 12: 85%. 'Imagine a meadow that is cut for hay in the last week of June every year. The table shows what part of one kind of wildflower drops its seeds before the cut. The others are cut down before their seeds are ripe. Explain the change. Did any single plant learn to hurry? What might happen if the farmer began to cut in September? What would have happened if no plant had ever been early?'",
+      "lookFor": "At first a few plants were early because of differences they inherited. Only early plants left many seeds, so more of the next year's plants were early, and so on, from 20% to 85%. No single plant learned anything: the mix of plants in the meadow changed. With a September cut, both early and late plants could drop their seeds, so being early would no longer be a help. The share would probably stop rising and might fall. With no early plants there would have been nothing to select, and the flower might have died out in that meadow. Watch for 'they changed because they needed to'.",
+      "ifNotYet": "Go back to unit S05, lessons 3 and 4 (Natural selection; Counting change). Lay out 16 dry beans and 4 pasta pieces. Take away most of the beans, then let each piece left 'have' one more like itself. Repeat 3 times and work out the percent of pasta each time.",
+      "standards": [
+        "MS-LS4-4",
+        "MS-LS4-6"
+      ]
+    },
+    {
+      "id": "g7-ready-159",
+      "prompt": "'This really happened. On the Hawaiian island of Kauai, male field crickets sing by rubbing their wings, and females find them by the song. A fly that had been brought to Hawaii finds them by the song too. Its young burrow into a cricket and kill it. In 2003 scientists found that most of the males there were silent. A changed gene had given them flat wings that can't sing. How could that change have spread so quickly? Is the changed gene helpful or harmful? What might happen to the silent males if the fly disappeared?'",
+      "lookFor": "The change in the gene is a mutation. It came about by chance, not because the crickets needed it. The fly found and killed many singers, while silent males were often missed. They lived to have young, who got the gene, so in a few generations most males had it. It is helpful where the fly lives, because it hides them. It is harmful in another way, since females find a mate by his song. If the fly disappeared, singers would probably do better again and could become common, if any were left. The full answer joins three things: an enemy, a mutation, and who leaves more young. (For you: the change took fewer than 20 generations. Silent males often find females by waiting near a male that sings.)",
+      "ifNotYet": "Go back to unit S03, lesson 3 (Resources and populations), unit S04, lesson 2 (Genes, proteins and mutations) and unit S05, lesson 3 (Natural selection). Make a chain of four cards: a gene changes, a body changes, an enemy misses it, more young have the gene. Mix them up and have your child put them in order and explain each link.",
+      "standards": [
+        "MS-LS2-2",
+        "MS-LS3-1",
+        "MS-LS4-4"
+      ]
+    },
+    {
+      "id": "g7-ready-160",
+      "prompt": "Write the two plans. Plan A, tunnels under the road: $40,000 to build and $500 a year to keep clear. In another town, 85 of every 100 frogs got across. Plan B, helpers with buckets: $1,000 a year. When helpers are there, 90 of every 100 frogs get across. But they can come on only 3 of every 4 rainy nights, and with no help hardly any frogs live. 'Imagine a town where frogs cross a busy road every spring to lay their eggs in a pond. The town can spend $50,000 over ten years, and wants at least 80 of every 100 frogs to get across. What is the goal and what is the limit? Which plan would you choose, and why? What would you count to find out if it worked? Why might people who don't care about frogs care about this?'",
+      "lookFor": "The goal is at least 80 of 100 frogs across. The limit is $50,000 in ten years. Plan A costs $45,000 (40,000 + 10 × 500) and gets about 85 across, so it meets both. Plan B costs only $10,000, but 3/4 of 90 is about 68 of every 100, so it misses the goal unless helpers come every rainy night. Your child may choose B if they say how they would fix that. Count the frogs that reach the pond and the dead frogs on the road, before and after, for several years. Frogs eat insects and are food for birds and other animals, so losing them could change the rest of the pond.",
+      "ifNotYet": "Go back to unit S03, lesson 4 (When one piece changes) and unit S04, lesson 4 (People choosing traits). Pick a small problem at home, such as birds eating the berries. Write one goal with a number and one limit, then score two ideas against both.",
+      "standards": [
+        "MS-LS2-5",
+        "MS-ETS1-1"
+      ]
+    },
+    {
+      "id": "g7-ready-161",
+      "prompt": "Put out a world map, and write this list of when paper was being made in each place. China: by about 100. Samarkand, in Central Asia: by about 750. Baghdad: by about 800. Spain: by about 1150. Italy: by about 1270. Germany: 1390. 'Point to the places in order. Who or what could have carried the skill from one to the next? Spain is farther from Baghdad than Germany is. Why might it have had paper first? In the 1450s Gutenberg printed his Bible in Germany. How is this list part of that story?'",
+      "lookFor": "The skill moved west along trade routes, carried by merchants, craftspeople and governments that needed to write. Baghdad and much of Spain belonged to the Muslim world, which shared a language, travelers and scholars, so they were closely linked although they were far apart. Christian Europe got it later, by way of Spain and Italy. Printing many copies cheaply needs a lot of cheap paper, since animal skins cost far more. So Gutenberg's press depended on an idea from China that had been passed along for more than a thousand years. Any map distance is fine as evidence. The big idea is that links matter more than miles.",
+      "ifNotYet": "Go back to Grade 7 unit H01, lesson 1 (The rise of Islam and its scholars). On a map, lay a string from China to Baghdad to Spain. At each stop ask 'Who would want this here, and who could have brought it?'",
+      "standards": [
+        "D2.His.1.6-8"
+      ]
+    },
+    {
+      "id": "g7-ready-162",
+      "prompt": "'Imagine a mountain kingdom with almost no coins. Its queen needs guards for the high passes. She gives each captain the right to take fish from one stretch of river. In return each captain swears to bring ten guards whenever she calls. The villagers catch the fish and keep half. How is this like the way lords, knights and samurai lived in Europe and Japan? Who does the work, and what do they get? Name one weak spot in the deal. Then name one way that Europe and Japan were different from each other, and give a reason.'",
+      "lookFor": "It is like both because the ruler pays with a living, not with cash: something that feeds people is given in return for loyal fighting service. The villagers do the work and hand over a share, as peasants did, and may get some safety in return. A weak spot might be that a captain takes the river and doesn't come, or grows stronger than the queen, or dies and leaves a quarrel. A true difference with a reason counts, such as: rice in flooded fields in Japan and wheat in big open fields in much of Europe, because the land and rain are different; or oaths on Christian relics in Europe, because the Church was strong there; or a shogun ruling while an emperor reigned in Japan.",
+      "ifNotYet": "Go back to unit H01, lesson 3 (Feudal Europe and Japan). Draw a triangle with ruler, fighter and farmer at the corners. On each side write what goes one way and what comes back the other way. Do it once for Europe and once for Japan.",
+      "standards": [
+        "D2.Civ.6.6-8",
+        "D2.Geo.5.6-8"
+      ]
+    },
+    {
+      "id": "g7-ready-163",
+      "prompt": "Tell your child that these diary lines are made up, but the events around them are real. If they have forgotten, say that an indulgence was a paper from the Church, said to lessen the punishment for sins, and often given for money. Read the lines slowly. '1518. I paid for an indulgence for my dead mother, and slept well. 1521. The printer's boy sold me a little book by Doctor Luther, in German, so I could read it myself. He says God's forgiveness can't be bought. I am angry about my money. 1525. My nephew marched with the farmers. He said the new teaching made all people free. The lords' men killed him, and Luther wrote against the farmers. I go to the old church again, but I have kept the little book.' Then ask: 'How did this baker's views change, and what caused each change? What part did printing play? Why might she still have kept the book?'",
+      "lookFor": "In 1518 she trusts the Church's teaching about indulgences. By 1521 she doubts it, because she has read Luther's argument in her own language. By 1525 she turns back, out of grief and anger, because Luther took the lords' side. Printing made the book cheap and quick to spread, and printing in German meant that people who knew no Latin could read it. She may have kept it because she still agrees with part of it, or can't decide. Any reason that fits her words counts. A strong answer sees that people's views come from money, family, fear and safety as well as from ideas, and that they can change more than once.",
+      "ifNotYet": "Go back to unit H02, lessons 1 and 2 (The Renaissance and the printing press; The Reformation). Draw a line with three dates on it. Above each date write what one person believed, and below it write what had just happened to them.",
+      "standards": [
+        "D2.His.4.6-8",
+        "D2.His.5.6-8",
+        "D2.Geo.7.6-8"
+      ]
+    },
+    {
+      "id": "g7-ready-164",
+      "prompt": "Tell your child that this newspaper notice from the 1770s is made up, but thousands of real ones were very like it. It treats a person as property, and reading it may be upsetting. Read it aloud. 'RAN AWAY on Sunday night, a man called Daniel, about 22 years old. He is a very good carpenter, reads well, and speaks English and some French. He has scars on his back. He has run away before, and will say that he is free. It is thought that he has gone to his wife, on a farm across the river. Ten dollars reward.' Then ask: 'Who wrote this, and what did they want? What does it show about Daniel that the writer didn't mean to praise? What does it show about slavery? What can't we learn from it? Make one claim and back it with two details.'",
+      "lookFor": "The man who enslaved Daniel wrote it, to get him caught. But it shows a skilled, educated person who loved his wife and had tried more than once to be free. The scars suggest that he had been badly beaten. It shows that slavery kept families apart and was held in place by violence, and that people resisted. We can't learn Daniel's own words, his feelings, what he called himself or whether he got away. A sample claim: 'Enslaved people did not accept slavery. Daniel had run away before, and he told people he was free.' The usual mistake is to throw the notice out because the writer was unfair. A one-sided source can still give good evidence if you ask what it shows by accident.",
+      "ifNotYet": "Go back to unit H02, lessons 3 and 4 (Two worlds collide; The Atlantic slave trade). Take any source from those lessons and make three columns: what the writer wanted, what the source shows anyway, what is missing.",
+      "standards": [
+        "D2.His.6.6-8",
+        "D2.His.16.6-8"
+      ]
+    },
+    {
+      "id": "g7-ready-165",
+      "prompt": "'Imagine a port town whose law begins, \"All people of this town are born equal.\" But only shipowners can vote. For thirty years they have paid hardly any tax while dock workers paid a lot. People have begun reading books that say rulers need the people's consent. Then a storm ruins the wheat, and bread doubles in price. One morning guards fire on a crowd that is asking for bread. By night the council has fled. What were the slow causes? What set it off? Which cause mattered most, in your view? How could the dock workers use the town's own law in their argument? Where have you met something like this in real history?'",
+      "lookFor": "Slow causes: unfair taxes, no vote, and new ideas about consent. Quick causes: the ruined wheat, the price of bread, and then the shots, which set it off. Your child can choose any cause as the most important if they give a reason, such as 'without the years of unfair tax, people would have been hungry but not ready to throw out the council'. The law says all are born equal, so by the town's own words workers should have the vote and fair taxes. It is most like the French Revolution. Haiti also fits, because enslaved people there claimed the freedom that France had declared, and so does Olympe de Gouges, who used the Declaration's words to argue for women. The usual mistake is to name the last event as the only cause.",
+      "ifNotYet": "Go back to unit H03, lessons 1 and 2 (The Enlightenment and the French Revolution; Haiti wins its freedom). Stack five books as slow causes and drop a small ball on top as the last straw. Ask 'Would the ball alone have done it? Would the books alone?'",
+      "standards": [
+        "D2.Civ.8.6-8",
+        "D2.His.14.6-8",
+        "D2.His.15.6-8"
+      ]
+    },
+    {
+      "id": "g7-ready-166",
+      "prompt": "Write these numbers. Before: 12 workers make 240 candles a day, sold at 30 cents each. After a new machine: 4 workers make 1,200 candles a day, sold at 10 cents each. 'Imagine this workshop. How many candles does each worker make in a day, before and after? How much money do a day's candles bring in, before and after? Who is better off, and who is worse off? Will the workers who are left be paid more? What would have to happen for the whole town to live better?'",
+      "lookFor": "Before: 20 candles each. After: 300 each, 15 times as many. A day's candles brought in $72 before and $120 after. Better off: people who buy candles, since they cost a third as much, and probably the owner. Worse off: the 8 workers who lost their places, and candle makers nearby who work by hand. Higher pay isn't automatic. The owner may keep the gain unless workers are scarce, join together or are protected by laws. Making more with the same work can raise how well a whole town lives, over time, if prices fall, wages go up and people who lost work find other work. The usual wrong idea is that if each worker makes 15 times as much, each is paid 15 times as much.",
+      "ifNotYet": "Go back to unit H03, lesson 3 (The Industrial Revolution). Think of a machine your family uses. Ask 'What did it replace? Who gained? Who lost? How long did it take?' Then work out one 'per worker' number together.",
+      "standards": [
+        "D2.Eco.1.6-8",
+        "D2.Eco.13.6-8"
+      ]
+    },
+    {
+      "id": "g7-ready-167",
+      "prompt": "Write out these four sources about one made-up battle in World War I. A: a newspaper, the next day. 'Our brave troops have taken the hill. Losses were light.' B: a soldier's letter home that week. An army officer had to read it before it could be sent. 'I am well. I can't say much. Several of my friends are not with me now.' C: the record book of an army hospital: 412 wounded men brought in over two days. D: a history book from 2010 that uses A, B and C and lists where each fact came from. Then ask: 'Which are primary sources and which is secondary? Which would you use to find out how many were hurt? Which tells you most about how it felt? Why might A and C disagree? How would you judge whether D is worth trusting?'",
+      "lookFor": "A, B and C are primary, made at the time. D is secondary, made later from other sources. C is best for how many were hurt, but it counts only the wounded who reached that hospital, so the true number was at least that. B is best for how it felt, and what it leaves out matters too: he knew that an officer would read it. A wanted to keep people hopeful, and may not have been allowed to say more, so 'light' is a claim to check. D can be trusted more if it names its sources, uses more than one kind and says where they disagree. The usual wrong idea is that primary always means true.",
+      "ifNotYet": "Go back to unit H04, lessons 1 and 2 (World War I; World War II and the Holocaust). Pick one event from your own family's year. List three things that would show what happened, and say what each shows well and what it leaves out.",
+      "standards": [
+        "D2.His.9.6-8",
+        "D2.His.13.6-8"
+      ]
+    },
+    {
+      "id": "g7-ready-168",
+      "prompt": "Write this table. 1980: 50 boats caught 40,000 tons. 2000: 300 boats caught 90,000 tons. 2020: 300 boats caught 12,000 tons. Then: 'Imagine a shallow part of the sea between two countries. Both fish there, and the fish swim back and forth. Pictures from space show the boats' lights at night. How much did one boat catch, on average, in each year? What do you think happened? What can the pictures show, and what can't they? Each country blames the other. Write an agreement with two rules, and say how each side could check that it was being kept.'",
+      "lookFor": "800 tons a boat in 1980, 300 in 2000 and 40 in 2020. More boats caught more at first, but probably faster than the fish could breed, until few were left. Pictures can show how many boats there are, where and when. They can't show what was caught, who decided or who is out of work. Fair rules might be a limit on tons or boats for each side, months with no fishing, or an area left alone. Checks might be counting lights from space, weighing the catch at the ports or sending inspectors from both sides. A strong answer sees that one country can't fix it alone, because the fish cross the line. The usual mistake is to look only at the total for 2000 and think that all was well.",
+      "ifNotYet": "Go back to unit H04, lesson 4 (A connected planet). Reread The Sea That Split in Two together. Ask 'What did people change? Who was hurt who had no say? What did the countries have to agree on?'",
+      "standards": [
+        "D2.Geo.2.6-8",
+        "D2.Geo.9.6-8"
+      ]
+    },
+    {
+      "id": "g7-ready-169",
+      "prompt": "Write this list. Where it grows: 2 silver coins a sack. After a sea crossing: 6. After a desert crossing by camel: 15. In a city far to the north: 30. 'Imagine this is the price of pepper, long ago. Why does the same sack cost so much more at each stop? Now sailors from the northern city find a way to go by sea all the way, and bring home five times as many sacks. What happens to the price in the city, and why? Who gains and who loses along the old road? Name two things besides pepper that could travel on the new ships, one good and one terrible.'",
+      "lookFor": "At each stop someone has to be paid for ships, camels, guides, danger and taxes, and pepper gets scarcer the farther it is from where it grows. With five times as many sacks and about the same number of buyers, sellers have to lower the price, so it falls. City shoppers gain, and so do the shipowners. The desert guides and traders, and the towns along the old road, lose business. Good things could be crops, books, tools, skills or ideas. Terrible things could be disease, such as plague or smallpox, or soldiers, or people carried off to be enslaved. A strong answer says that new routes don't only move goods.",
+      "ifNotYet": "Go back to unit H01, lesson 2 (Mali, gold and salt), unit H02, lesson 1 (The Renaissance and the printing press) and unit H02, lesson 3 (Two worlds collide). Hold an auction for 3 grapes with 10 beans each to spend, then for 15 grapes with the same beans. Ask 'What changed, and why?'",
+      "standards": [
+        "D2.Eco.6.6-8",
+        "D2.Geo.11.6-8",
+        "D2.Geo.7.6-8"
+      ]
+    },
+    {
+      "id": "g7-ready-170",
+      "prompt": "'Imagine an island ruled by an empire across the sea. Farmers there once grew many foods. Now the empire makes them grow tea and sell it only to the empire's own ships, at a low price. The empire also puts a high tariff on cups made on the island, so that its own potters sell more. What has this done to the land, and to the people? Who gains from the tariff and who loses? Now the islanders want to rule themselves, without fighting. What does the empire need from them? Plan two actions, and say how each would put pressure on it. What could go wrong?'",
+      "lookFor": "Land that fed people now grows one crop to sell, so islanders must buy food and can go hungry if the price of tea falls. A tariff is a tax on goods brought in from another place. It makes island cups dear in the empire, so the empire's potters gain, while the island's potters lose buyers and the empire's shoppers pay more. The empire needs the islanders to pick tea, load ships, pay taxes and obey. Actions might be refusing to pick or load tea, not buying the empire's goods, a march, a petition, or telling newspapers abroad. Each should come with a reason it would hurt or shame the empire. What could go wrong: arrests, violence, hunger while wages stop, or islanders who don't agree. Your child may compare it with the Salt March in India or with Ghana.",
+      "ifNotYet": "Go back to unit H03, lesson 4 (Empires and colonies) and unit H04, lesson 3 (Independence movements and the Cold War). Draw arrows for everything the empire takes from the island and everything it sends. Then cross out one arrow at a time and ask 'Who notices first?'",
+      "standards": [
+        "D2.Geo.4.6-8",
+        "D2.Eco.14.6-8",
+        "D2.Civ.14.6-8"
+      ]
     }
   ]
 }

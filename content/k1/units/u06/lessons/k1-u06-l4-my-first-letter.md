@@ -3,7 +3,7 @@
 ## At a glance
 
 - Kid words: "Your name starts with a special letter. Let's build it and find it!"
-- Your child makes the first letter of their name (the first of {{name_letters}}, "her letter") with their body, playdough and sticks, then finds it in print. No crayons today.
+- Your child makes the first letter of their name (the first of {{name_letters}}) with their body, playdough and sticks, then finds it in print. No crayons today.
 - Two sessions of 10 to 12 minutes; 4 minutes on screen in session A.
 
 ## Why this matters
@@ -14,9 +14,9 @@ At Pre-K 3, letters on paper wait; the motor targets are lines, circles and play
 
 ## Materials
 
-- Blank letter mat (to print), printed with your child's first letter and a green start dot.
+- Blank letter mat (to print). Write your child's first letter on it, as big as the page, and put a green dot where the letter starts.
 - Your child's name card (to print).
-- Playdough, and 6 to 8 craft sticks. Substitutes: straws, pretzel sticks, pipe cleaners (they bend for curves).
+- Playdough, and 6 to 8 craft sticks. Substitutes: straws, pretzel sticks, or pipe cleaners (they bend for curves; fold the sharp tips over).
 - 2 envelopes (or folded paper) and a marker.
 - A toy car, a cereal box or picture book, and the Find My Letter page (to print).
 - Your 4 feeling faces.
@@ -24,6 +24,7 @@ At Pre-K 3, letters on paper wait; the motor targets are lines, circles and play
 ## Before you start
 
 - Break your child's letter into parts. If it has slants or curves (A, K, M, B, S), you make those and they add the straight lines.
+- Write the letters on the printed mat and on the Find My Letter page.
 - Roll a few playdough snakes.
 - Write your child's letter big on one envelope and a letter that looks very different on the other (O for a T, T for an O). Tuck their name card in their envelope.
 - Check that the cereal box and book together show your child's letter at least as many times as it has parts (T has 2, E has 4).
@@ -46,7 +47,7 @@ Draw it in the air with your child's whole arm, then lie on the floor together a
 
 ### 3. Screen time (3-5 min, never over 7)
 
-*Session A.* Sit beside your child. The app shows a car driving their letter. **Say: Watch. The car starts at the top.** Then they find their letter, find their name, and say their letter's name. *They may say their own name when you ask the letter's name.* **Say: Yes, it starts your name. The letter's name is...** and say it.
+*Session A.* Sit beside your child. The app shows their letter. **Say: Let's drive your letter. Start at the top.** Drive it with a finger together. Then they find their letter, find their name, and say their letter's name. *They may say their own name when you ask the letter's name.* **Say: Yes, it starts your name. The letter's name is...** and say it.
 
 No app? Drive your child's finger along their letter on the name card.
 

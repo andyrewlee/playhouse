@@ -20,7 +20,7 @@
   "checks": [
     {
       "id": "k1-u01-check-k1-u01-l1",
-      "prompt": "Game: Silly Teddy reads. Teddy holds the book upside down and back to front. Say: \"Uh oh. Teddy wants to read, but something is silly. Can you help Teddy?\"",
+      "prompt": "You need: a favorite board book; a teddy. One try (from week 5): 3 moves: right side up, front cover, 3 single page turns. Game: Silly Teddy reads. Teddy holds the book upside down and back to front. 1. Say: \"Uh oh. Teddy wants to read, but something is silly. Can you help Teddy?\" (Your child turns it the right way up.) 2. Say: \"Where does the story start? Show Teddy the front.\" (Your child turns to the front cover.) 3. Say: \"You turn the pages for Teddy.\" Read a line on each of 3 pages. 4. Say: \"You turned it right side up and found the front. Teddy can read now!\"",
       "lookFor": "On their own: all 3 moves without help (one stuck page your child fixes is fine). A little help: all 3 moves after you point (\"Where's the front?\").",
       "ifNotYet": "Not yet looks like: opens from the back, leaves it upside down, or flips many pages at a time even with a hint. Secure: let your child be the page turner at every read-aloud. Not yet twice: replay the lesson's Scaffold (thick board books, hand them the book upside down at bedtime to fix).",
       "milestone": "Holds a book right side up, finds the front cover and turns pages one at a time.",
@@ -30,7 +30,7 @@
     },
     {
       "id": "k1-u01-check-k1-u01-m1",
-      "prompt": "Game: Find my twin. 1. Warm up with one pair your child knows well. Say: \"This is my card. Its twin is hiding here. Which one is exactly the same?\"",
+      "prompt": "You need: same different cards. One try (from week 5): 4 matches, choosing from 2 cards each time. Game: Find my twin. 1. Warm up with one pair your child knows well. 2. Show your card and lay out 2 cards: its twin and one different card. Shuffle each round. Say: \"This is my card. Its twin is hiding here. Which one is exactly the same?\" (Your child points to the match.) 3. Say: \"You looked at both and found the same one.\"",
       "lookFor": "On their own: 4 of 4 matches. A little help: 3 or 4 matches after you say \"Look again\" or point to the two cards.",
       "ifNotYet": "Not yet looks like: picks the closest card or a favorite card each time, even with a hint. Secure: play memory-style matching in review. Not yet twice: make the wrong card very different (a ball and a banana) and match real things.",
       "milestone": "Matches two pictures or objects that are exactly the same.",
@@ -40,7 +40,7 @@
     },
     {
       "id": "k1-u01-check-k1-u01-l2",
-      "prompt": "Game: Sound detective. You make two sounds behind a cushion. Say: \"Clap, clap. Same or different?\"",
+      "prompt": "You need: sound cards; keys, a pot and spoon, a bell, a clap. One try (from week 5): 4 sound pairs, 2 the same and 2 different, mixed. Game: Sound detective. You make two sounds behind a cushion. 1. Warm up where your child can see: Say: \"Clap, clap. Same or different?\" (Same!) 2. Hide your hands. Say: \"Detective ears on! Sound one... sound two. Same or different?\" (Your child says \"same\" or \"different\", or gives a thumbs up for same.) 3. Pairs: keys and keys, clap and pot, bell and bell, keys and clap. 4. Show your child what made each sound and its sound cards picture. Say: \"You heard keys and keys. Same!\"",
       "lookFor": "On their own: 4 of 4 pairs. A little help: 3 or 4 pairs after you play a pair again.",
       "ifNotYet": "Not yet looks like: says \"same\" every time, or names the sounds but not same or different. Secure: keep it as a car game. Not yet twice: let your child watch you make the sounds, then hide them; use very different sounds for \"different\".",
       "milestone": "Tells whether two everyday sounds are the same or different.",
@@ -50,7 +50,7 @@
     },
     {
       "id": "k1-u01-check-k1-u01-m2",
-      "prompt": "Game: Help the animals tidy up. 1. Put one red and one blue thing on the mat to show the rule. Say: \"Red things go with red. Blue things go with blue. Can you put these away?\"",
+      "prompt": "You need: color sort mats and 8 cards, or 8 counters in 2 colors. One try (from week 5): 8 objects, 4 of each color, mixed in a pile. Game: Help the animals tidy up. 1. Put one red and one blue thing on the mat to show the rule. Say: \"Red things go with red. Blue things go with blue. Can you put these away?\" 2. Let your child sort. Don't correct as they go. 3. Say: \"Let's check. Are all the red ones together?\" A stray your child moves themselves counts as right. 4. Say: \"You put every red one here and every blue one there.\"",
       "lookFor": "On their own: at least 7 of 8 in the right group at the end. A little help: 7 of 8 after you hand them one at a time and ask \"Red or blue?\"",
       "ifNotYet": "Not yet looks like: puts them all on one side or in a line, even with a hint. Secure: sort laundry together. Not yet twice: sort only 4 things in two very different colors.",
       "milestone": "Sorts objects into two groups by color.",
@@ -60,7 +60,7 @@
     },
     {
       "id": "k1-u01-check-k1-u01-l3",
-      "prompt": "Game: Where's my name?. 1. Warm up with 2 cards: your child's name and a very different decoy. Say: \"One of these says {{child_name}}. Can you find your name?\"",
+      "prompt": "You need: name cards ({{child_name}} plus decoy names). One try (from week 5): 3 finds among 3 cards (your child's name and 2 decoys, shuffled). Game: Where's my name? 1. Warm up with 2 cards: your child's name and a very different decoy. 2. Lay out 3 cards. Say: \"One of these says {{child_name}}. Can you find your name?\" 3. Say: \"How did you know?\" Say back what your child noticed: \"Yes, it starts with your first letter.\" 4. Tape your child's name on their chair or cup.",
       "lookFor": "On their own: 3 of 3 finds among 3 cards. A little help: 3 of 3 after you point to your child's first letter, or with 2 cards only.",
       "ifNotYet": "Not yet looks like: picks the first or the longest card, even with a hint. Secure: try 4 cards for fun. Not yet twice: go back to 2 cards and point to your child's first letter whenever you see it.",
       "milestone": "Finds own written name among 2 to 4 name cards.",
@@ -70,7 +70,7 @@
     },
     {
       "id": "k1-u01-check-k1-u01-m3",
-      "prompt": "Game: Peek-a-boo dots. 1. Flip a card up for about 2 seconds, then hide it. Say: \"Peek-a-boo! How many dots?\" Your child says \"one\" or \"two\", or holds up fingers.",
+      "prompt": "You need: dot cards 1 and 2 (dice arrangement); 2 counters. One try (from week 5): 2 quick looks (one 1, one 2, in mixed order) and 1 count of 2 bears. Game: Peek-a-boo dots. 1. Flip a card up for about 2 seconds, then hide it. Say: \"Peek-a-boo! How many dots?\" (Your child says \"one\" or \"two\", or holds up fingers.) 2. Put 2 bears in front of your child. Say: \"Count the bears. Touch each one.\" (One, two.) Say: \"How many bears?\" (Two.) 3. Say: \"You saw two dots fast, like a flash!\"",
       "lookFor": "On their own: both quick looks right without counting aloud, and counts the 2 bears and says \"two\". A little help: right after you leave the card up longer, or after \"Let's touch them.\"",
       "ifNotYet": "Not yet looks like: says a random number, or \"two\" for everything. Secure: flash fingers at meals. Not yet twice: show 1 and 2 with real things (one cup, two cups) and leave the card up longer.",
       "milestone": "Names groups of 1 and 2 at a glance and counts 2 objects.",
@@ -80,7 +80,7 @@
     },
     {
       "id": "k1-u01-check-k1-u01-l4",
-      "prompt": "Game: Make it rain. Big movement first: rain falls from your child's raised arms down to their toes. Then a finger down the rain card from the green dot. Then the crayon. Say: \"My cloud is raining. Can your crayon make rain come down too?\"",
+      "prompt": "You need: stroke cards (rain card); big paper (lines at least 5 to 8 cm, no printed lines); a fat crayon. One try (from week 5): 3 lines after you make one first. Game: Make it rain. Big movement first: rain falls from your child's raised arms down to their toes. Then a finger down the rain card from the green dot. Then the crayon. 1. Draw a cloud at the top of the paper and one rain line down. Say: \"My cloud is raining. Can your crayon make rain come down too?\" 2. Say: \"Your rain goes from the cloud all the way down!\"",
       "lookFor": "On their own: 3 lines that go mostly top to bottom. Wobbly, slanted or short is fine. A fist grip is normal at 3. A little help: 3 lines after you make one more beside your child's, or after a finger trace first.",
       "ifNotYet": "Not yet looks like: only scribbles or dots (dots are fine \"rain drops\": still mark making). Secure: keep a sample in your child's folder. Not yet twice: tape paper to the wall (going down is easier there) and use sand and foam. Vertical lines usually come around age 2 to 3.",
       "milestone": "Makes top-to-bottom vertical lines with a crayon.",
@@ -90,9 +90,9 @@
     },
     {
       "id": "k1-u01-check-k1-u01-m4",
-      "prompt": "Game: Rocket count and bear count. 1. Crouch down together. Say: \"Let's blast off! Count with me... now you: 1...\" 2, 3, 4, 5, blast off!",
+      "prompt": "You need: counting mats (the row of 5 boxes); 3 counters. One try (from week 5): one count from 1 to 5, then one touch-count of 3 bears. Game: Rocket count and bear count. 1. Crouch down together. Say: \"Let's blast off! Count with me... now you: 1...\" (2, 3, 4, 5, blast off!) 2. Put 3 bears in the boxes, one in each. Say: \"Let's count the bears. Touch each one.\" 3. Say: \"You touched each bear one time. One, two, three!\"",
       "lookFor": "On their own: says 1 to 5 in order with at most one slip your child fixes themselves, and touches each of 3 bears once with one number per touch. A little help: gets there after you count the first number with them or guide their hand once.",
-      "ifNotYet": "Not yet looks like: skips numbers or touches one bear twice, even with help. Saying the words faster than your child touches is very common at 3. Secure: count everything all day. Not yet twice: hold their hand and touch together, one bear in each circle, counting songs daily.",
+      "ifNotYet": "Not yet looks like: skips numbers or touches one bear twice, even with help. Saying the words faster than your child touches is very common at 3. Secure: count everything all day. Not yet twice: hold their hand and touch together, one bear in each box, counting songs daily.",
       "milestone": "Says the counting words 1 to 5 in order and touch-counts 3 objects.",
       "skills": ["cc-rote-count", "cc-one-to-one"],
       "standards": ["K.CC.A.1", "K.CC.B.4.a"],
@@ -100,7 +100,7 @@
     },
     {
       "id": "k1-u01-check-x1",
-      "prompt": "Game: Laundry helper. Mix the 5 things in a heap. Say: \"Can you help me tidy? Red ones here, blue ones there.\"",
+      "prompt": "You need: color sort mats; 3 red and 2 blue things (socks, blocks or cups). One try: 1 sort of 5 things, then 1 \"how many?\" for a pile of 2. Game: Laundry helper. Mix the 5 things in a heap. 1. Say: \"Can you help me tidy? Red ones here, blue ones there.\" (Your child sorts.) 2. Point to the blue pile. Say: \"How many blue socks?\" (Two!) Counting \"one, two\" counts too. 3. Say: \"You sorted the colors, and you knew there were two!\"",
       "lookFor": "On their own: all 5 in the right piles, and says \"two\" for the blue pile. A little help: sorts after you put the first one down, or says how many after you count the first one with your child.",
       "ifNotYet": "Not yet looks like: one pile of everything, or no number even with help. In weeks 1 to 4 that is expected. Secure in both rows but not here: play sort-then-count at tidy-up for a week. Not yet: sort only, then count only, on different days.",
       "milestone": "Sorts things by color into two piles, then says how many are in a small pile (1 or 2) at a glance or by counting.",
@@ -109,7 +109,7 @@
     },
     {
       "id": "k1-u01-check-x2",
-      "prompt": "Game: Bears visit my name. 1. Say: \"Which card says {{child_name}}?\" They point to theirs.",
+      "prompt": "You need: name cards (your child's and one very different name); 5 bear counters. One try: 1 name find, then 1 \"give me 2\". Game: Bears visit my name. 1. Say: \"Which card says {{child_name}}?\" (They point to theirs.) 2. Say: \"Two bears want to sit on your name. Put two bears on it.\" (Your child puts 2 bears on the card.) 3. Say: \"You found your name and gave it two bears. Not one, not three!\"",
       "lookFor": "On their own: finds your child's name and puts exactly 2 bears, then stops. A little help: finds it after you say \"Look at the first letter\", or gives 2 after you count the first bear with them.",
       "ifNotYet": "Not yet looks like: picks either card, or puts down a handful. Secure in both rows but not here: play it again at snack time with your child's name on a napkin. Not yet: name finding and \"give me 2\" on different days for a week.",
       "milestone": "Finds their name card among 2 cards, then puts exactly 2 bears on it.",

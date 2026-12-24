@@ -2,13 +2,13 @@
 
 ## What this is for
 
-At the end of Grade 7, this check answers one question: is your child ready for 8th grade, and if a few things are still wobbly, what should you go back to? It looks at all 113 Common Core Grade 7 standards (37 math, 66 English language arts and 10 for reading in science and technical subjects) in 148 short items, done one-on-one over 7 days. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal. Science and history aren't in it: each of those units ends with its own check.
+At the end of Grade 7, this check answers one question: is your child ready for 8th grade, and if a few things are still wobbly, what should you go back to? It looks at all 113 Common Core Grade 7 standards (37 math, 66 English language arts and 10 for reading in science and technical subjects), and at the big ideas of this year's science and history, in 170 short items, done one-on-one over 9 days. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
 
-**When:** after the last units, or whenever your child has finished Grade 7. Spread the 7 days over two weeks or so, one day of the check at a time. If you need another day or two, take it.
+**When:** after the last units, or whenever your child has finished Grade 7. Spread the 9 days over two or three weeks, one day of the check at a time. If you need another day or two, take it.
 
 ## How to split it
 
-Today gives this check 7 days: 3 for the math, after the last math unit, and 4 for the English, after the last English unit. Most items at this grade take 2 to 4 minutes, because your child shows how they know, so plan on about an hour for a math day, and up to two hours for an English day, which has long texts to read as well. Split any day over two or three sittings: stop after 40 minutes and finish that day's items the next day.
+Today gives this check 9 days: 3 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Most items at this grade take 2 to 4 minutes, because your child shows how they know, so plan on about an hour for a math, science or history day, and up to two hours for an English day, which has long texts to read as well. Split any day over two or three sittings: stop after 40 minutes and finish that day's items the next day.
 
 - **Math day 1:** items 1 to 20 (unit rates, percents, and positive and negative numbers).
 - **Math day 2:** items 21 to 37 (expressions, equations, inequalities and geometry).
@@ -17,12 +17,16 @@ Today gives this check 7 days: 3 for the math, after the last math unit, and 4 f
 - **English day 2:** items 69 to 86, 122 to 127, 134 and 135 (articles, opinion pieces, mixed items and word meanings).
 - **English day 3:** items 87 to 105 (writing and research).
 - **English day 4:** items 106 to 113, 128 to 133 and 136 to 148 (speaking, listening, polishing the writing, and science reading).
+- **Science day 1:** items 149 to 160 (cells, body systems, ecosystems, genes, and how life changes).
+- **History day 1:** items 161 to 170 (the medieval world, new ideas and an ocean crossed, revolutions, and the modern world).
+
+The science and history days don't decide whether your child moves on. They show what has stuck since the units, and what is worth another look. Every item is a new situation, so your child has to use the ideas, not remember a page.
 
 Do the English days in order, because later days use texts and writing from earlier ones. Item 106 asks your child to reread the day before, so tell them at the end of English day 3.
 
 The longer writing for English day 3 (items 87, 90, 94, 101, 103 and 104: an argument, a piece explaining how the telegraph worked and what it changed, a story, a short research project and two written analyses) can be done ahead of time, during your usual writing time, and looked at afterward. The telegraph piece is meant to take two days, and your child types it in item 100.
 
-Some items are mixed (49 to 58, 79 to 86, 128 to 137 and 148). They put skills from different lessons together, such as finding the scale of a plan and then the area of a circle on it, or reading a table and working out a percent change from it, the way 8th grade will ask your child to.
+Some items are mixed (49 to 58, 79 to 86, 128 to 137, 148, 159, 160, 169 and 170). They put skills from different lessons together, such as finding the scale of a plan and then the area of a circle on it, or reading a table and working out a percent change from it, the way 8th grade will ask your child to.
 
 ## What you need
 
@@ -30,6 +34,7 @@ Some items are mixed (49 to 58, 79 to 86, 128 to 137 and 148). They put skills f
 - **English, reading:** the texts at the end of this page, copied out or printed (with the diagram drawn as described and the lines of the sonnet numbered); paper and a pencil; a pencil to tap for the radio program.
 - **English, any day (writing, speaking and language):** paper and a pencil; a computer or tablet with a keyboard and a writing program; a dictionary and a thesaurus, in print or online; a library book or two about the Pony Express or the telegraph, if you can get them; a voice recorder on a phone or tablet that works without the internet; note cards; the texts from English days 1 and 2.
 - **English day 4:** Tap It Out (with its code chart) and Morse Code Today, copied out or printed; How the Wire Talked and its diagram from English day 2; a stopwatch or a phone timer; two slips of paper; paper and a pencil.
+- **Science day and history day:** paper and a pencil; a world map or globe; the tables, lists and short sources in the items, copied out beforehand so that your child can look back at them.
 
 ## How to run it
 
@@ -48,7 +53,9 @@ Some items are mixed (49 to 58, 79 to 86, 128 to 137 and 148). They put skills f
 - **Getting there:** some items marked Got it or Getting there, or Got it only today. Keep it in the summer plan and look again in 2 to 3 weeks.
 - **Not yet:** most of its items marked Not yet. This is information, not a verdict. Each item's "If not yet" names the Grade 7 unit and lesson to go back to and a short activity to try. Use it for 15 to 20 minutes, 3 or 4 days a week, for 2 or 3 weeks, then try just those items again on a new day.
 
-Your child is ready for 8th grade when most standards are ready and the rest are getting there. A few Not yet marks don't mean waiting: start 8th grade and keep a short daily practice for those skills beside it. Proportional relationships and percents (items 1 to 9), positive and negative numbers (items 10 to 20) and solving equations (items 21 to 28) are worth a few minutes every day until they are smooth, because 8th grade's slope, linear equations and functions are built on them.
+For science and history, a Not yet is only a pointer to a lesson worth another look. Do the short activity over the summer, or leave it: 8th grade's science and history can start either way.
+
+Your child is ready for 8th grade when most of the math and English standards are ready and the rest are getting there. A few Not yet marks don't mean waiting: start 8th grade and keep a short daily practice for those skills beside it. Proportional relationships and percents (items 1 to 9), positive and negative numbers (items 10 to 20) and solving equations (items 21 to 28) are worth a few minutes every day until they are smooth, because 8th grade's slope, linear equations and functions are built on them.
 
 ## The texts
 

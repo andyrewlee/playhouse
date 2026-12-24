@@ -44,7 +44,7 @@ describe("content/k1 in the canonical format", () => {
 
 	test("level has a guide, a summary and readiness checks", () => {
 		expect(k1.summary.length).toBeGreaterThan(20)
-		expect(k1.guide.map((s) => s.heading)).toContain("About K1")
+		expect(k1.guide.map((s) => s.heading)).toContain("About Pre-K 3")
 		expect(k1.guide.slice(-2).map((s) => s.heading)).toEqual([
 			"Scope and sequence",
 			"Standards map",

@@ -2,13 +2,13 @@
 
 ## What this is for
 
-At the end of Grade 8, this check answers one question: is your child ready for 9th grade and high school, and if a few things are still wobbly, what should you go back to? It looks at all 101 Common Core Grade 8 standards (33 math and 68 English language arts), plus the 18 grades 6 to 8 standards for writing in history, science and technical subjects, in 144 short items, played one-on-one over 7 days. It is not a test and there is no pass or fail. Most teenagers are solid on most standards and still growing on a few, and that is normal. Science and history aren't in it: each of those units ends with its own check.
+At the end of Grade 8, this check answers one question: is your child ready for 9th grade and high school, and if a few things are still wobbly, what should you go back to? It looks at all 101 Common Core Grade 8 standards (33 math and 68 English language arts), plus the 18 grades 6 to 8 standards for writing in history, science and technical subjects, in 144 short items. Another 22 items look at the big ideas of the year's science and history. All 166 are played one-on-one over 9 days. It is not a test and there is no pass or fail. Most teenagers are solid on most standards and still growing on a few, and that is normal. Science and history aren't in it: each of those units ends with its own check.
 
-**When:** after the last units, or whenever your child has finished Grade 8. Spread the 7 days over two weeks or so, one day of the check at a time. If you need another day or two, take it.
+**When:** after the last units, or whenever your child has finished Grade 8. Spread the 9 days over two or three weeks, one day of the check at a time. If you need another day or two, take it.
 
 ## How to split it
 
-Today gives this check 7 days: 3 for the math, after the last math unit, and 4 for the English, after the last English unit. Most items at this grade take 2 to 4 minutes, because your child shows how they know, so plan on an hour or a little more a day. If that is too long, stop after 40 minutes and finish that day's items the next day.
+Today gives this check 9 days: 3 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Most items at this grade take 2 to 4 minutes, because your child shows how they know, so plan on an hour or a little more a day. If that is too long, stop after 40 minutes and finish that day's items the next day.
 
 - **Math day 1:** items 1 to 19 (irrational numbers, exponents, scientific notation, slope and linear equations).
 - **Math day 2:** items 20 to 38 (systems, functions, transformations, similarity and angles).
@@ -17,6 +17,10 @@ Today gives this check 7 days: 3 for the math, after the last math unit, and 4 f
 - **English day 2:** items 65 to 82, 104, 105, 116 to 119, 125, 126 and 129 (four fact texts, mixed items, judging speeches and word meanings).
 - **English day 3:** items 83 to 101, 124, 128 and 130 (writing and research, then polishing it).
 - **English day 4:** items 102, 103, 106, 107, 127 and 131 to 144 (speaking and listening, and writing in history and science).
+- **Science day 1:** items 145 to 157 (space, rocks and plates, weather and climate, resources and hazards, and people and the planet).
+- **History day 1:** items 158 to 166 (the Constitution and rights, slavery and the Civil War, jobs and movements, and citizens and the economy today).
+
+The science and history days don't decide whether your child moves on. They show what stuck and what is worth another look. Nobody needs names or dates by heart for them: every fact your child needs is in the item. Science and history items take 4 or 5 minutes each.
 
 Do the English days in order, because later days use texts and writing from earlier ones. Item 102 asks your child to reread the day before, so tell them at the end of English day 3.
 
@@ -24,7 +28,7 @@ The writing for English day 3 (items 83 to 101: an argument, an informative piec
 
 Most of the writing for English day 4 (items 131 to 141) can also be written ahead and scored afterward; the research project in item 139 takes two or three days, and item 142 looks back at two weeks of writing, so mark it at the end.
 
-Some items are mixed (48 to 55, 75 to 82, 123 to 130 and 143 to 144). They put skills from different lessons together, such as working out a tank's volume and then writing it in scientific notation, or plotting a speaker's data before judging the speech, the way 9th grade will ask your child to.
+Some items are mixed (48 to 55, 75 to 82, 123 to 130, 143 to 144, 156, 157 and 166). They put skills from different lessons together, such as working out a tank's volume and then writing it in scientific notation, or plotting a speaker's data before judging the speech, the way 9th grade will ask your child to.
 
 ## What you need
 
@@ -32,6 +36,7 @@ Some items are mixed (48 to 55, 75 to 82, 123 to 130 and 143 to 144). They put s
 - **English, reading:** the texts at the end of this page, copied out or printed; paper and a pencil.
 - **English, any day (writing, speaking and language):** paper and a pencil; a computer or tablet with a keyboard and a writing program; a dictionary and thesaurus, in print or as an app that works without the internet; index cards for speaking notes; a few library books or websites you choose together for the research project; grid paper for item 129; the texts from English days 1 and 2. A third person for the discussion in items 102 and 103 helps but is not needed.
 - **English day 4:** paper and a pencil; a white paper, a black paper and a piece of foil for the sunny spot test in items 134 and 135; a computer with a writing program; a library book or websites you choose together for the research project; a short newspaper or magazine article on a science or history topic for item 141.
+- **Science and history days:** paper and a pencil, a ruler, a pinch of sand or salt for item 156, and the tables and short texts from items 147, 150, 152 to 155, 157, 158 and 160 to 166, copied out large or shown on the screen. A calculator is fine for the sums.
 
 ## How to run it
 
@@ -50,7 +55,7 @@ Some items are mixed (48 to 55, 75 to 82, 123 to 130 and 143 to 144). They put s
 - **Getting there:** some items marked Got it or Getting there, or Got it only today. Keep it in the summer plan and look again in 2 to 3 weeks.
 - **Not yet:** most of its items marked Not yet. This is information, not a verdict. Each item's "If not yet" names the Grade 8 unit and lesson to go back to and a short activity. Use it for 15 to 20 minutes, 3 or 4 days a week, for 2 or 3 weeks, then try just those items again on a new day.
 
-Your child is ready for 9th grade when most standards are ready and the rest are getting there. A few Not yet marks don't mean waiting: start 9th grade and keep a short daily practice for those skills beside it. Linear equations, systems and functions (items 12 to 30) and exponents and square roots (items 4 to 11) are worth a few minutes every day until they are smooth, because Algebra 1 in 9th grade is built on them. In English, citing the strongest evidence (items 57, 66 and 82) and judging an argument (items 73, 100 and 105) matter most, because high school classes ask for them in almost every essay.
+Your child is ready for 9th grade when most math and English standards are ready and the rest are getting there. A few Not yet marks don't mean waiting: start 9th grade and keep a short daily practice for those skills beside it. Linear equations, systems and functions (items 12 to 30) and exponents and square roots (items 4 to 11) are worth a few minutes every day until they are smooth, because Algebra 1 in 9th grade is built on them. In English, citing the strongest evidence (items 57, 66 and 82) and judging an argument (items 73, 100 and 105) matter most, because high school classes ask for them in almost every essay.
 
 ## The texts
 

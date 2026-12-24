@@ -389,8 +389,8 @@ def end_page(c, rows, strand, weeks, total_line):
     note = ("Week 33: read the unit logs and tick what they show. A secure row is done. For every "
             "other row, play its game in normal review and log new tries here (date, A/H/E, "
             "✓/~/○). " + SECURE)
-    y = start_page(c, f"End of K1: {strand}", "checks/k1-end-of-level.md",
-                   f"{weeks}  ·  every K1 exit benchmark, using the secure rule", note)
+    y = start_page(c, f"End of Pre-K 3: {strand}", "checks/k1-end-of-level.md",
+                   f"{weeks}  ·  every Pre-K 3 exit benchmark, using the secure rule", note)
     bottom = draw_table(c, END_COLS, rows, y, MARGIN + 30, end_text,
                         [circle_cell(("secure", "developing", "emerging"))]
                         + [try_cell] * 3 + [tick_list(("yes, on:", "not yet"), 8, 10)],
@@ -402,10 +402,10 @@ def end_page(c, rows, strand, weeks, total_line):
 
 def end_observed_page(c, obs, n_lit, n_math):
     note = ("These lines are observed during weeks 33 to 35 and read from the unit logs. They are "
-            "never scored and don't count toward the ready-for-K2 total. Then fill in the K2 carry "
+            "never scored and don't count toward the ready-for-Pre-K 4 total. Then fill in the Pre-K 4 carry "
             "list: every row that isn't secure, with its status.")
-    y = start_page(c, "End of K1: feelings and games", "checks/k1-end-of-level.md",
-                   "Observed, not scored  ·  then the K2 carry list", note)
+    y = start_page(c, "End of Pre-K 3: feelings and games", "checks/k1-end-of-level.md",
+                   "Observed, not scored  ·  then the Pre-K 4 carry list", note)
     cols = [("Observed (not scored)", 250), ("Often", 60), ("Sometimes", 70), ("Not yet", 60),
             ("Notes", 100)]
     tick = lambda c, r, x, yy, w, h: (c.setStrokeColor(SOFT), c.setLineWidth(0.8),
@@ -418,11 +418,11 @@ def end_observed_page(c, obs, n_lit, n_math):
     c.drawString(MARGIN, bottom - 18,
                  f"Secure: literacy ____ of {n_lit}   math ____ of {n_math}   all ____ of {n_lit + n_math}")
     c.setFont("K1", 8.5); c.setFillColor(SOFT)
-    c.drawString(MARGIN, bottom - 31, f"{int(round(0.75 * (n_lit + n_math)))} or more: ready for K2.  "
-                 "18 or more: ready for K2, with a plan.  Fewer: more K1 play (see the guide).")
+    c.drawString(MARGIN, bottom - 31, f"{int(round(0.75 * (n_lit + n_math)))} or more: ready for Pre-K 4.  "
+                 "18 or more: ready for Pre-K 4, with a plan.  Fewer: more Pre-K 3 play (see the guide).")
     carry_top = bottom - 46
     c.setFillColor(INK); c.setFont("K1-Bold", 11)
-    c.drawString(MARGIN, carry_top - 4, "K2 carry list")
+    c.drawString(MARGIN, carry_top - 4, "Pre-K 4 carry list")
     cols = [("Skill", 180), ("Status", 110), ("What helped most", 140), ("Notes", 110)]
     blanks = [{} for _ in range(8)]
     draw_table(c, cols, blanks, carry_top - 12, MARGIN + 16, lambda r, w: [],
@@ -441,7 +441,7 @@ def main():
         raise SystemExit("u01-check.md: no '## Exposure log' table")
     lit, math, obs = parse_end()
 
-    c = new_pdf(OUT, title="K1 check record sheets")
+    c = new_pdf(OUT, title="Pre-K 3 check record sheets")
     pages = 0
     for u, p in zip(units, parsed):
         if u["number"] == 1:

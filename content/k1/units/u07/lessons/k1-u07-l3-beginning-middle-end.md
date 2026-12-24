@@ -9,13 +9,13 @@
 
 ## Why this matters
 
-{{child_name}} has answered who and where questions and acted stories out with toys. Today they tell you something that happened, in their own words, or show it with toys. This builds toward three Common Core Kindergarten standards: retelling familiar stories (RL.K.2), naming characters and major events (RL.K.3), and answering questions about a read-aloud (SL.K.2). At K1 the goal is one or two key events or acting it out; telling 2 or 3 events in order comes in K2.
+{{child_name}} has answered who and where questions and acted stories out with toys. Today they tell you something that happened, in their own words, or show it with toys. This builds toward three Common Core Kindergarten standards: retelling familiar stories (RL.K.2), naming characters and major events (RL.K.3), and answering questions about a read-aloud (SL.K.2). At Pre-K 3 the goal is one or two key events or acting it out; telling 2 or 3 events in order comes in Pre-K 4.
 
 Reading together and getting your child talking grows vocabulary more than reading aloud alone, and the gain is biggest at ages 2 to 4. Pure recall questions fit better from age 4, so the pictures and toys do the remembering and they do the telling. Hearing the same story several times helped 3-year-olds keep new words, which is why this is the book of the week. The unit's "How does she feel?" pause is in this story too: understanding feelings at 3 to 4 predicts getting along with others later.
 
 ## Materials
 
-- The Little Red Hen, any version. The hen finds wheat, asks for help to plant, cut and bake it, and everyone says "Not I!" Your child does it all and eats the bread themselves. Animals vary by version.
+- The Little Red Hen, any version. The hen finds wheat, asks for help to plant, cut and bake it, and everyone says "Not I!" She does it all and eats the bread herself. Animals vary by version.
 - A toy hen or bird, plus 3 toy animals (any you have).
 - A teddy, who "missed the story" and needs to hear it.
 - Sequence cards (to print), the planting set, for the Extend.
@@ -24,7 +24,7 @@ Reading together and getting your child talking grows vocabulary more than readi
 
 ## Before you start
 
-- Read the story twice earlier in the week, with lots of loud "Not I!"
+- Read the story twice in the days before session A, with lots of loud "Not I!"
 - Hide the 3 toy animals behind your back or in a bag. The hen sits on the floor in front of your child.
 - Sit Teddy facing the book, looking a bit lost.
 
@@ -50,11 +50,11 @@ Make Teddy rub his eyes and yawn.
 
 *The hen!* Your child may just name the hen, or show you the book. That's a start. **Say: "Yes, it was about the hen. What did the hen do, Teddy wants to know?"**
 
-*Your child made bread.* Any answer counts. Add a little: **"She baked bread! Teddy, did you hear that?"** Teddy nods hard.
+*She made bread.* Any answer counts. Add a little: **"She baked bread! Teddy, did you hear that?"** Teddy nods hard.
 
 ### 3. Screen time (3-5 min, never over 7, session A)
 
-Sit beside your child. The app shows story pictures and asks short questions. No screen today? Ask the same questions with the book open.
+Sit beside your child. The app shows story pictures and asks short questions. Keep the book open beside you. No screen today? Ask the same questions with the book open.
 
 **Say: "Nobody helped the hen. How does she feel?"**
 
@@ -66,11 +66,11 @@ Sit beside your child. The app shows story pictures and asks short questions. No
 
 **Act it out.** Your child is the hen. The other animals are a surprise behind your back.
 
-- **Each turn:** your child picks the hen's job: plant, cut or bake. Then you bring out one animal they can't see yet. **"Who will help me plant the wheat?"** they ask. The animal shouts **"Not I!"** They say **"Then I'll do it myself!"** and acts it: pat the dirt, chop chop, open a pretend oven.
+- **Each turn:** your child picks the hen's job: plant, cut or bake. Then you bring out one animal they can't see yet. **"Who will help me plant the wheat?"** they ask. The animal shouts **"Not I!"** They say **"Then I'll do it myself!"** and act it: pat the dirt, chop chop, open a pretend oven.
 - **Swap once:** you are the hen and your child makes the animals shout. Then borrow the dog for one turn and make it say "I'll help!" They will tell you that's not what the dog said.
 - **The end:** when all three jobs are done, the hen eats the bread. Then Teddy wakes up again: **"What happened? I missed it!"** Your child tells Teddy one thing, or acts it with the toys.
 
-**Printable.** You point to the 3 pictures, left to right, and say "beginning, middle, end." Your child picks one and tells you about it. Then they color.
+**Printable.** You point to the 3 pictures, left to right, and say "beginning, middle, end." Your child picks one and tells you about it.
 
 End with something real: at snack, **"The hen made bread. What's on your plate today?"**
 
@@ -118,7 +118,7 @@ End on something your child told you: **"You told Teddy the hen baked the bread 
 
 **You need:** the toy hen and the 3 animals, a box or block to be a machine
 
-First your child acts out one job the hen did by hand: cutting the wheat, chop, chop, chop, all by hand. Then bring out the box: "This is a wheat-cutting machine. It has a little computer inside." They tell that part again with the machine. What does the hen do now? Is it faster? do they still need the other animals? Wonder together: if a machine did some of the work, did the hen still make the bread herself?
+First your child acts out one job the hen did by hand: cutting the wheat, chop, chop, chop, all by hand. Then bring out the box: "This is a wheat-cutting machine. It has a little computer inside." They tell that part again with the machine. What does the hen do now? Is it faster? Does she still need the other animals? Wonder together: if a machine did some of the work, did the hen still make the bread herself?
 
 > **Say:** “Long ago, people cut wheat by hand, like the hen. Now big machines help. What does the hen do now that she has a machine? What is the same, and what is different?”
 

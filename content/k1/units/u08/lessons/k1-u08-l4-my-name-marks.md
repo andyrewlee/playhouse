@@ -4,14 +4,14 @@
 
 - Today your child makes their own marks that stand for their name: "This says me!"
 - Then your child names the letters on their name card with you.
-- Session A (day 1): 4 short screens. Session B (day 2): name marks in the air, in salt and on big paper, then a letter game. Friday is for review.
+- Session A (day 1): a few short screens. Session B (day 2): name marks in the air, in salt and on big paper, then a letter game. Friday is for review.
 - No copying, tracing or correcting. Any marks count.
 
 ## Why this matters
 
-Making marks that "say" your child's name is how name writing begins, and it is the K1 goal; writing their name nearly right waits for K2. It grows toward the Common Core Kindergarten standards on naming letters (RF.K.1.d) and on printing letters (L.K.1.a), which comes much later. Name writing and letter knowledge grow together in preschoolers, so the marks come first and the naming comes after, from their name card.
+Making marks that "say" your child's name is how name writing begins, and it is the Pre-K 3 goal; writing their name nearly right waits for Pre-K 4. It grows toward the Common Core Kindergarten standards on naming letters (RF.K.1.d) and on printing letters (L.K.1.a), which comes much later. Name writing and letter knowledge grow together in preschoolers, so the marks come first and the naming comes after, from their name card.
 
-Children copy letters better once they can copy the basic shapes, and at K1 those are still lines and circles, so we don't ask for letter forms. Early writing should be meaningful and playful. Children know their own name letters best, which makes naming them an easy win.
+Children copy letters better once they can copy the basic shapes, and at Pre-K 3 those are still lines and circles, so we don't ask for letter forms. Early writing should be meaningful and playful. Children know their own name letters best, which makes naming them an easy win.
 
 ## Materials
 
@@ -46,7 +46,7 @@ Then lay out the 3 name cards. **Say: "One of these says your name. Can you find
 
 ### 3. Screen time (3-5 min, never over 7)
 
-**Session A.** Sit beside your child for 4 short screens about name marks and name letters. If they pause, the hint ladder asks again, narrows the choice, then shows them and lets them tap it.
+**Session A.** Sit beside your child for a few short screens about name marks and name letters. If they pause, the hint ladder asks again, narrows the choice, then shows them and lets them tap it.
 
 No screen? Make air name marks together, then name your child's first letter on the card.
 
@@ -60,7 +60,7 @@ No screen? Make air name marks together, then name your child's first letter on 
 2. **Crayon:** **Say: "Make marks that say your name, your way."** Stay quiet and keep your hands in your lap. Then **Say: "Read it to me."** *"That says me!"* Describe what you see: **Say: "You made a tall line and a round one."** Write the date in the corner.
 3. **Tile Knock:** now turn the name card over and lay your child's name tiles face down in a row under it. Take turns: knock on any tile you choose, flip it, and name it. If the flipper names it, they slide it under its twin on the card; if not, name it together and turn it back over for a later knock. **Say: "Knock knock! Who's there?"** *"E!"* On your turns, name one wrong ("This is a... pizza!") so they can fix you.
 4. The game ends when the whole name is lined up under the card. Your child runs their finger along the tiles and says their name as loud as they like.
-5. Printable: name marks in the big box, then your child names each name letter and colors its balloon.
+5. Printable: name marks in the big box, then, on the second page, write their name in big, spread-out capitals in the box; they name each letter and put a crayon dot under it.
 6. End with real things: hunt for your child's first letter on something in the house and name it.
 
 ### 5. Talk about it (1-2 min)

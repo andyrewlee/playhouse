@@ -2,13 +2,13 @@
 
 ## What this is for
 
-At the end of Grade 3, this check answers one question: is your child ready for 4th grade, and if a few things are still wobbly, what should you go back to? It looks at all 112 Common Core Grade 3 standards (33 math and 79 English language arts) in 136 short items, played one-on-one over 7 days. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal. Science and history aren't in it: each of those units ends with its own check.
+At the end of Grade 3, this check answers one question: is your child ready for 4th grade, and if a few things are still wobbly, what should you go back to? It looks at all 112 Common Core Grade 3 standards (33 math and 79 English language arts) in items 1 to 136, and then at the big ideas of the year in science and history in items 137 to 156. That makes 156 short items, played one-on-one over 9 days. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
 
-**When:** after the last units, or whenever your child has finished Grade 3. Spread the 7 days over two weeks or so, one day of the check at a time.
+**When:** after the last units, or whenever your child has finished Grade 3. Spread the 9 days over two or three weeks, one day of the check at a time.
 
 ## How to split it
 
-Today gives this check 7 days: 3 for the math, after the last math unit, and 4 for the English, after the last English unit. Most days take about 40 minutes. English day 4 takes about twice that, so do items 96 to 116 in one sitting and 117 to 136 in another, later that day or the next day.
+Today gives this check 9 days: 3 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Most days take about 40 minutes. English day 4 takes about twice that, so do items 96 to 116 in one sitting and 117 to 136 in another, later that day or the next day.
 
 - **Math day 1:** items 1 to 16 (multiplying and dividing, two-step problems, rounding and adding to 1,000).
 - **Math day 2:** items 17 to 30 (fractions, time, mass, liquid volume and graphs).
@@ -17,18 +17,21 @@ Today gives this check 7 days: 3 for the math, after the last math unit, and 4 f
 - **English day 2:** items 65 to 81 (two fact texts and mixed items).
 - **English day 3:** items 82 to 95 (writing and research).
 - **English day 4:** items 96 to 136 (speaking, listening, language and mixed items).
+- **Science day 1:** items 137 to 146 (forces, life cycles and traits, living in groups, fossils, weather, and mixed items).
+- **History day 1:** items 147 to 156 (photos from space and climate, Greece and Rome, Native nations and newcomers, community, and mixed items).
 
-Do the English days in order, because later days use texts and writing from earlier ones.
+Do the English days in order, because later days use texts and writing from earlier ones. The science and history days can go in either order.
 
 The writing for English day 3 (items 82, 84, 87, 91 and 94: an opinion piece, a piece that teaches about bees, a story, a sign and a note, and a short research answer) should be written ahead of time, during your usual writing time, over the week or so before. On the day, you only look at them together. The piece about bees is meant to take two days. Keep the Garden Harvest bar graph from the math days for item 133.
 
-Some items are mixed (41 to 47, 75 to 81 and 130 to 136). They put skills from different lessons together, such as using a fraction to read a map or listening to a story problem and then solving it, the way 4th grade will ask your child to.
+Some items are mixed (41 to 47, 75 to 81, 130 to 136, 145, 146, 155 and 156). They put skills from different lessons together, such as using a fraction to read a map or listening to a story problem and then solving it, the way 4th grade will ask your child to.
 
 ## What you need
 
 - **Math days:** paper and a pencil, about 25 counters (beans, buttons or coins) and 4 small plates, a few paper strips, a clock with hands (a real one or a paper plate clock), a kitchen scale, an apple, a paper clip, a ruler marked in quarter inches, six paper strips cut ahead of time (2 1/2, 3, 3 1/4, 3 1/4, 3 3/4 and 4 1/2 inches long), a paper rectangle 3 inches by 5 inches, at least 24 paper squares 1 inch on each side, centimeter grid paper (or squared paper), two paper squares of the same size, crayons and scissors.
 - **English, reading:** the texts at the end of this page, copied out or printed (the web page and the map drawn as described); one picture storybook your child knows; paper and a pencil.
 - **English, writing, speaking and language:** paper, a pencil and crayons; a computer or tablet with a writing app that doesn't need the internet; a voice recorder on a phone or tablet that works without the internet; a beginning dictionary for children; the texts from English day 2; the Garden Harvest bar graph from math day 2 (item 29).
+- **Science and history:** paper and a pencil, and three slips of paper. Copy the small tables (items 138, 140, 141, 143 and 148) and draw the map (item 155) before you start. These two days are mostly talk, and you can write down what your child says.
 
 ## How to run it
 
@@ -46,7 +49,9 @@ Some items are mixed (41 to 47, 75 to 81 and 130 to 136). They put skills from d
 - **Getting there:** some items marked Got it or Getting there, or Got it only today. Keep it in the summer plan and look again in 2 to 3 weeks.
 - **Not yet:** most of its items marked Not yet. This is information, not a verdict. Each item's "If not yet" names the Grade 3 unit and lesson to go back to and a short game to play. Use it for 10 to 15 minutes, 3 or 4 days a week, for 2 or 3 weeks, then try just those items again on a new day.
 
-Your child is ready for 4th grade when most standards are ready and the rest are getting there. A few Not yet marks don't mean waiting: start 4th grade and keep a short daily game for those skills beside it. The times facts (items 8 and 9) are worth a few minutes every day until they are quick, because 4th grade builds on them all year.
+The science and history days don't decide whether your child moves on. They show what stuck and what is worth another look. The items use new stories and not the ones from the lessons, so listen for the idea and the reason more than for the exact words.
+
+Your child is ready for 4th grade when most math and English standards are ready and the rest are getting there. A few Not yet marks don't mean waiting: start 4th grade and keep a short daily game for those skills beside it. The times facts (items 8 and 9) are worth a few minutes every day until they are quick, because 4th grade builds on them all year.
 
 ## The texts
 

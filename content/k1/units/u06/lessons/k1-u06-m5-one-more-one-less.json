@@ -36,7 +36,7 @@
       {
         "title": "One More, One Less",
         "skill_ids": ["oa-add-subtract-meaning", "cc-one-more"],
-        "instruction_for_parent": "Each box shows a few vehicles. Your child adds one counter or takes one away, as you say, then tells you: more or fewer?",
+        "instruction_for_parent": "Your child puts a counter on each vehicle, then adds one or takes one away, as the arrow says. Slide the counters to the ? box. More or fewer now?",
         "layout": "sequence",
         "items": [
           {"pictures": ["car"], "start": 2, "change": "one more", "task": "add one, say more"},
@@ -88,7 +88,7 @@
       },
       {
         "type": "choose",
-        "say": "One boat sailed away. Tap the boats now.",
+        "say": "Three boats. One sailed away. Tap the boats now.",
         "hints": [
           "Hmm, let's watch again.",
           "One went away, so there are fewer.",
@@ -101,10 +101,10 @@
       },
       {
         "type": "show",
-        "say": "More or fewer now? Tell your grown-up.",
+        "say": "One bus. One more came. More or fewer now?",
         "hints": ["Let's watch again.", "One more bus came.", "One more makes more. Say more!"],
         "praise": "More! You saw one more bus come.",
-        "parentCard": "Thumbs-up for more, or for showing it.",
+        "parentCard": "Wait for more, or for your child to show it. Then tap Next.",
         "show": {"picture": "bus-1-plus-1"}
       },
       {

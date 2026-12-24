@@ -16,12 +16,12 @@
     "your child's name card (to print)",
     "letter tiles (to print)",
     "a red card and a green card",
-    "4 feeling faces",
+    "4 feelings faces (to print)",
     "a pot and spoon or toy drum",
     "a shoebox",
     "crayons"
   ],
-  "manipulatives": ["letter-cards", "name-cards", "letter-tiles"],
+  "manipulatives": ["letter-cards", "name-cards", "letter-tiles", "feelings-faces"],
   "vocabulary": ["letter", "parade", "leader", "mixed up"],
   "review": ["k1-u01-l3", "k1-u03-l2", "k1-u04-l2", "k1-u05-l2", "k1-u06-l2", "k1-u07-l2"],
   "prerequisites": ["k1-u03-l2", "k1-u06-l2"],
@@ -40,7 +40,7 @@
       {
         "title": "Letter Parade Flags",
         "skill_ids": ["abc-letter-names-upper"],
-        "instruction_for_parent": "Call one letter at a time in mixed order. Your child finds that flag, names the letter and colors the flag.",
+        "instruction_for_parent": "Each box is a parade flag. Call one letter at a time in mixed order. Your child finds that flag, names the letter and colors the white part around it.",
         "layout": "grid",
         "items": [
           {"letter": "M", "task": "name it and color the flag"},
@@ -52,14 +52,10 @@
       {
         "title": "My Name Parade",
         "skill_ids": ["abc-letter-names-upper"],
-        "instruction_for_parent": "Your child's name is printed big with a balloon over each letter. They name each letter left to right and color its balloon.",
+        "instruction_for_parent": "Write your child's name in the box in big capitals, spread out. They name each letter from left to right and put a crayon dot under it.",
         "layout": "sequence",
         "items": [
-          {
-            "letters": "{{name_letters}}",
-            "picture": "star",
-            "task": "name each letter and color its balloon"
-          }
+          {"letters": "{{name_letters}}", "task": "name each letter and put a crayon dot under it"}
         ]
       }
     ]
@@ -73,12 +69,12 @@
         "say": "Tap the letter that starts your name.",
         "hints": [
           "Hmm, let's look again.",
-          "Which one starts your name?",
+          "Look at your name card. Which letter comes first?",
           "This one starts your name. Tap it!"
         ],
         "praise": "You found the letter that starts your name.",
         "parentCard": "Ask: Where else is that letter in your name?",
-        "options": [{"text": "{{child_name}}"}, {"picture": "letter-other-1"}],
+        "options": [{"picture": "letter-first-initial"}, {"picture": "letter-other-1"}],
         "answer": 0
       },
       {
@@ -91,8 +87,8 @@
         ],
         "praise": "You found M, with its two pointy hills.",
         "parentCard": "Draw an M in the air together.",
-        "options": [{"letter": "M"}, {"letter": "I"}],
-        "answer": 0
+        "options": [{"letter": "I"}, {"letter": "M"}],
+        "answer": 1
       },
       {
         "type": "show",
@@ -103,7 +99,7 @@
           "This is S, {sound:s}, sun. You say S."
         ],
         "praise": "You said S. S is curvy like a snake.",
-        "parentCard": "Thumbs-up when your child says the name.",
+        "parentCard": "Cheer when your child says the name. Needs help? Say it together: S.",
         "show": {"letter": "S"}
       },
       {

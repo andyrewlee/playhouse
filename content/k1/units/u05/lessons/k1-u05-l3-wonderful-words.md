@@ -9,7 +9,7 @@
 
 ## Why this matters
 
-This is vocabulary: learning new words from books and using them in real life. In Pre-K 4 your child starts asking what new words mean, and in Kindergarten they meet the Common Core Kindergarten standards to ask and answer questions about unknown words in a story (RL.K.4), connect words to real life (L.K.5.c) and use words learned from reading and talk (L.K.6).
+This is vocabulary: learning new words from books and using them in real life. In Pre-K 4 your child starts asking what new words mean, and in Kindergarten they meet the Common Core standards to ask and answer questions about unknown words in a story (RL.K.4), connect words to real life (L.K.5.c) and use words learned from reading and talk (L.K.6).
 
 Teaching new words on purpose helps young children learn them, most of all when it is paired with meeting the words in books and talk. Back-and-forth turns matter more than how many words your child hears. Three-year-olds kept new words a week later when they heard the same story again, which is why this is the book of the week. Today's book also has this unit's "How does he feel?" pause, because naming feelings at 3 to 4 predicts getting along with others in kindergarten.
 

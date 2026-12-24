@@ -939,6 +939,196 @@
         "RF.1.2.d",
         "L.1.2.e"
       ]
+    },
+    {
+      "id": "g1-ready-100",
+      "prompt": "'Imagine you are watching a parade. You set your cup of water on a wall. A big drum comes by. Boom! Tiny rings run across the water each time, but nobody touches the cup. What makes the water move? What will happen to the rings as the drum marches far away?'",
+      "lookFor": "The drum shakes when it is hit. Its sound makes other things shake, even from a distance, so the water shakes too. The rings get smaller and then stop, because the sound is weaker far away. If your child says only 'the drum did it', ask 'How, with no touching?' Wind is the usual wrong idea: wind would not come with each boom.",
+      "ifNotYet": "Go back to Grade 1 unit S01, lesson 1 (Shake makes sound) and lesson 2 (Sound makes things shake). Make rice hop on plastic wrap over a bowl by humming, first close and then from across the room.",
+      "standards": [
+        "1-PS4-1"
+      ]
+    },
+    {
+      "id": "g1-ready-101",
+      "prompt": "'You are making a play tent from three things: clear plastic, waxed paper and a thick blanket. You want a window you can look out of, a wall that lets in a soft glow but hides you, and a roof that keeps the sun out. Which thing goes where? Tell me what the light does at each one.'",
+      "lookFor": "Window: clear plastic, because nearly all the light goes through. Glowing wall: waxed paper, because some light goes through but you can't see a clear picture. Roof: the blanket, because it stops the light and makes a shadow. All three places with a reason for at least two is Got it.",
+      "ifNotYet": "Go back to unit S01, lesson 4 (What lets light through?). Hold five things from the kitchen in front of a flashlight. Guess first, then sort them: lots of light, a little, none.",
+      "standards": [
+        "1-PS4-3"
+      ]
+    },
+    {
+      "id": "g1-ready-102",
+      "prompt": "Write this on paper: Whistle: 5 sent, 2 understood. Flashlight: 5 sent, 5 understood. 'Two friends live across a street from each other. One loud, windy night they tried two ways to send the message come over. This shows what happened. Which way worked better that night? How do you know? What had they agreed on before they started? When might the whistle be the better one?'",
+      "lookFor": "The flashlight, because all 5 messages were understood and only 2 of the whistles were. They had agreed on a code: what each signal means. The whistle is better when the friend can't see the light, such as when a curtain is shut, in thick fog or when they are looking the other way. Any case like that counts.",
+      "ifNotYet": "Go back to unit S02, lesson 1 (Messages without words) and lesson 3 (A light code). Agree on two signals, send each one 5 times from another room, and keep count of how many get through.",
+      "standards": [
+        "1-PS4-4"
+      ]
+    },
+    {
+      "id": "g1-ready-103",
+      "prompt": "'Draw a dustpan, or another tool for picking up crumbs from the floor. Show me two parts of its shape that help it do its job. Then: I made a new one, and I say it's better than the old one. How could we test them fairly?' Put out a real dustpan if you have one.",
+      "lookFor": "A drawing with two parts and their jobs, such as a flat, thin front edge that crumbs can slide over, sides that keep them in, or a handle to hold. For the test: use both in the same way, on the same floor with the same amount of crumbs, and see which picks up more. 'Just look at them' is not a test.",
+      "ifNotYet": "Go back to unit S02, lesson 4 (Make it better). Pick one kitchen tool a day, draw it, and ask 'Which part of its shape does the job?' Then test two spoons with the same pile of rice.",
+      "standards": [
+        "K-2-ETS1-2"
+      ]
+    },
+    {
+      "id": "g1-ready-104",
+      "prompt": "'A pea plant has a long, weak stem. It has thin, curly parts, like little springs, that wrap around a fence. What job do the curly parts do? How does that help the plant stay alive? What do people make or use that does the same kind of job?'",
+      "lookFor": "The curly parts hold on, so the weak stem can climb and not lie on the ground. Up high, the leaves get more light. (These parts are called tendrils. Your child doesn't need the word.) People's things that hold on: a rope, a hook, a clip, a twist tie, a hand strap on a bus. Any fair match counts.",
+      "ifNotYet": "Go back to unit S03, lesson 1 (Parts that do a job) and lesson 2 (Copy an animal's idea). On a walk, find one plant part and one animal part a day and ask 'What job does it do? What do we use for that job?'",
+      "standards": [
+        "1-LS1-1"
+      ]
+    },
+    {
+      "id": "g1-ready-105",
+      "prompt": "Write this on paper: Mother rabbit: gray. Babies: 3 gray, 1 white, 1 brown. 'A friend sees this and says, The white one and the brown one can't be her babies. Is the friend right? Why? What will all five babies have that is like their mother?'",
+      "lookFor": "No. Babies are like their parents, but not just the same, so color can be different. All five have a rabbit's body: long ears, fur, strong back legs. Two shared things are enough. The usual wrong idea is that a baby must be a copy of its mother.",
+      "ifNotYet": "Go back to unit S03, lesson 4 (Alike but not the same). Look at a photo of a cat, dog or hen with its young. Name two things that are the same and one that isn't.",
+      "standards": [
+        "1-LS3-1"
+      ]
+    },
+    {
+      "id": "g1-ready-106",
+      "prompt": "Write this on paper: Hours of daylight. January: 9. April: 13. July: 15. October: 11. 'This is from a town like ours, on four days in one year. Which day has the most light? Which day is in winter? Are the days getting longer or shorter from July to October? What do you think it will say next January? Why?'",
+      "lookFor": "July has the most, 15 hours. January is in winter: it has the fewest, 9. From July to October the days get shorter. Next January it will be 9 again, or very close, because the pattern comes back each year. If you live south of the equator, ask about 'a town in the north'.",
+      "ifNotYet": "Go back to unit S04, lesson 4 (Long days and short days). Color a strip of 24 boxes for today's hours of daylight, and make a new one in a month. Put the two side by side.",
+      "standards": [
+        "1-ESS1-2"
+      ]
+    },
+    {
+      "id": "g1-ready-107",
+      "prompt": "'Tonight the moon is full. Grandpa says, Let's have a moon party when it is full again. We can do it one week from now! Will that work? What will the moon look like in a week? When should we have the party?'",
+      "lookFor": "No. In a week it will be about half, because after a full moon we see a little less each night. The next full moon is about a month away (29 or 30 days). 'About four weeks' is right too. If your child says only 'later', ask 'How much later? How do you know?'",
+      "ifNotYet": "Go back to unit S04, lesson 2 (The changing moon). Draw the moon every clear night for two weeks and guess the next picture before you look. Some nights it comes up after bedtime, so look in the morning too.",
+      "standards": [
+        "1-ESS1-1"
+      ]
+    },
+    {
+      "id": "g1-ready-108",
+      "prompt": "'You turn on a flashlight outdoors at noon and shine it on the grass. You can hardly see its light. After dark, the same flashlight makes a bright spot. Did the flashlight change? What in the sky is like that? Now: a white shirt and a lit candle are in a room. I put out the candle, and there is no other light at all. Can you see the shirt? Why?'",
+      "lookFor": "The flashlight is the same; in the day everything around it is so bright that its light is hard to see. The stars are like that: they are still there in the day, but the bright sky hides them. You can't see the shirt in a room with no light. It makes no light of its own, and there is none to shine on it. 'My eyes will get used to it' is the usual wrong idea.",
+      "ifNotYet": "Go back to unit S04, lesson 3 (Stars at night) and unit S01, lesson 3 (Can you see in the dark?). Shine a flashlight on a wall with the lamp on, then with the lamp off, and ask 'Which one changed, the flashlight or the room?'",
+      "standards": [
+        "1-ESS1-1",
+        "1-PS4-2"
+      ]
+    },
+    {
+      "id": "g1-ready-109",
+      "prompt": "'A mother sheep and her lamb are in a big field with lots of other sheep. Thick fog rolls in, and the lamb can't see her. What can the lamb do? What can the mother do? Why does that work in the fog when looking doesn't? How does it help the lamb stay alive?'",
+      "lookFor": "The lamb calls, and the mother calls back. Each knows the other's voice. The fog hides things from their eyes, but sound still gets through. Once they are together, the mother can feed the lamb and keep it safe. Saying that the lamb should stay still while its mother comes to it is a good extra.",
+      "ifNotYet": "Go back to unit S03, lesson 3 (How parents keep babies alive) and unit S02, lesson 1 (Messages without words). Play lost lamb: your child shuts their eyes and stands still, and you call to each other as you walk to them.",
+      "standards": [
+        "1-LS1-2",
+        "1-PS4-4"
+      ]
+    },
+    {
+      "id": "g1-ready-110",
+      "prompt": "'A swimming teacher calls out all the rules from the side of the pool. Ben hears very little, so he misses them. The teacher says, I told everyone the same way, so it's fair. Is it fair? What could the teacher do? Why does everyone need to know the rules?'",
+      "lookFor": "The same for everyone isn't fair here, because Ben doesn't get what the others get. The teacher could show the rules with pictures or hand signs, or stand close and show him. Everyone needs the rules because they keep all the swimmers safe. Any plan that lets Ben know the rules counts.",
+      "ifNotYet": "Go back to Grade 1 unit H01, lesson 2 (Fair and equal). When a rule comes up at home, ask 'Does this work for everyone? Who might need something different?'",
+      "standards": [
+        "D2.Civ.8.K-2"
+      ]
+    },
+    {
+      "id": "g1-ready-111",
+      "prompt": "'Some people want to keep cars off a street every Sunday, so children can play there. Tell me what a child on that street might think, and why. Tell me what a baker who brings bread to a shop there might think, and why. Then tell me one plan that both might like.'",
+      "lookFor": "The child might like it: room to play, and no cars to watch for. The baker might not: how will the bread get to the shop? Each side needs a reason. A plan could be bread first and playing later, or another way in for the van. A plan that gives something to only one side isn't there yet.",
+      "ifNotYet": "Go back to unit H01, lesson 3 (Two sides of a story). In a story or an argument, stop and say 'Now be the other one. What do you want, and why?'",
+      "standards": [
+        "D2.Civ.10.K-2"
+      ]
+    },
+    {
+      "id": "g1-ready-112",
+      "prompt": "Draw a map: a big oval at the top, three squares at the bottom, a line of dots from the squares to the oval, and two triangles on the right. Write a key: oval = lake, square = cabin, dots = path, triangle = hill. 'What is this place like? How do people get from the cabins to the lake? What could they do here? My friend has another map, and he says the triangles must be hills on it too. Is he right?'",
+      "lookFor": "A place with a lake, hills and three cabins. People follow the path up the map to the lake. They could swim, fish, go out in a boat or climb the hills. The friend can't be sure: he has to look at the key on his own map, because each map has its own.",
+      "ifNotYet": "Go back to unit H02, lesson 1 (Reading a map key). Hide a small thing, draw a map of the room with a key, and use new symbols each time.",
+      "standards": [
+        "D2.Geo.2.K-2"
+      ]
+    },
+    {
+      "id": "g1-ready-113",
+      "prompt": "'Dana's family moves from a farm to a tall building in a big city. Tell me two things that will change about how they get what they need, and one thing that will stay the same. The old farm still grows beans. How could those beans get to Dana's plate in the city?'",
+      "lookFor": "Changes, such as no vegetables or eggs from the yard, water from city pipes and not a well, or walking or taking a bus to a shop and not driving a long way. The same: they still need food, water and a home. The beans are picked, taken by truck to a store or market, and bought there. Two changes, one thing the same and a trip that makes sense is Got it.",
+      "ifNotYet": "Go back to unit H02, lesson 3 (City, suburb and farm). Take three things from the kitchen and tell the trip each one made, backward from your table.",
+      "standards": [
+        "D2.Geo.8.K-2"
+      ]
+    },
+    {
+      "id": "g1-ready-114",
+      "prompt": "Read this aloud, and say that it's made up: 'Town Fair, June 4, 1931. Big wheel, 5 cents a ride. Printed by Hill and Sons, Elm Town.' 'You find this old paper in a box. Who made it? When? Where? Tell me one thing it tells us about life then. What is one question it can't answer?'",
+      "lookFor": "Hill and Sons printed it, by June 4, 1931, in Elm Town. It tells us that people went to a fair, or that a ride cost only 5 cents. A question it can't answer: 'Did it rain that day?', 'Who came?', 'Was the wheel scary?' You may read the paper again as often as your child likes. The date on it is the day of the fair; saying 1931 is enough.",
+      "ifNotYet": "Go back to unit H03, lesson 3 (Pictures that are words) and lesson 4 (What the pyramids tell us). Take one thing from the mail each day and ask 'Who, when, where? What doesn't it say?'",
+      "standards": [
+        "D2.His.10.K-2",
+        "D2.His.11.K-2",
+        "D2.His.12.K-2"
+      ]
+    },
+    {
+      "id": "g1-ready-115",
+      "prompt": "'In Egypt there is a pyramid that was started long ago and never finished. Give me two possible reasons why the work stopped. What could diggers look for to help them find out? Then tell me: how was building a pyramid different from building something big today?'",
+      "lookFor": "Two reasons that fit that time, such as the king died, there wasn't enough grain to pay the workers, or many workers were sick. Clues: writing, a tomb with or without a burial, empty bread pots, bones. A difference: no trucks or cranes, or pay in grain. 'The truck broke down' doesn't fit that time. (Many experts think that the king died after only a few years, but no one is sure.)",
+      "ifNotYet": "Go back to unit H03, lesson 2 (Farmers, builders and kings). When something puzzling happens at home, ask for two possible reasons, then for a clue that would help you choose.",
+      "standards": [
+        "D2.His.14.K-2",
+        "D2.His.2.K-2"
+      ]
+    },
+    {
+      "id": "g1-ready-116",
+      "prompt": "'A town has enough money for just one thing this year: a slide for the park, or a roof for the bus stop. Why does the town have to choose? Pick one. What would be good about it? What would it cost? I don't only mean money.'",
+      "lookFor": "There isn't enough money for both. Either choice is fine. What is good about it: fun for children, or people stay dry while they wait. The cost is the thing they give up: if they pick the slide, people still get wet at the bus stop. If your child answers with a number of dollars, ask 'And what won't the town have?'",
+      "ifNotYet": "Go back to unit H04, lesson 1 (You can't have everything) and lesson 2 (Choosing has a cost). Offer one small 'this or that' each day and ask 'What did you give up?'",
+      "standards": [
+        "D2.Eco.1.K-2",
+        "D2.Eco.2.K-2"
+      ]
+    },
+    {
+      "id": "g1-ready-117",
+      "prompt": "'Ms. Ito has a small bike shop. She sells new bikes, and she fixes old ones. Which is a good and which is a service? What does she have to know to fix a bike? How could she have learned it? Each week she puts some money away, even when nothing is wrong. Why might she do that?'",
+      "lookFor": "The bikes are goods: you can take one home. Fixing is a service: she does something for you. She needs to know such things as how brakes and wheels work and how to use the tools, learned by practice or from someone who knew. She may save for a surprise, such as a broken window, for slow weeks, or for something that costs a lot. One good reason is enough.",
+      "ifNotYet": "Go back to unit H04, lesson 3 (Jobs and earning) and lesson 4 (Saving for something). In a shop, ask 'Is that a good or a service? What did that worker have to learn?'",
+      "standards": [
+        "D2.Eco.6.K-2",
+        "D2.Eco.3.K-2",
+        "D2.Eco.10.K-2"
+      ]
+    },
+    {
+      "id": "g1-ready-118",
+      "prompt": "'Imagine a place called Dry Hills. It has steep hills with grass, very little rain, and no lake or river. A family moves there. Which work fits best: catching fish, raising sheep, or growing pumpkins that need lots of water? Why don't the others fit? What would the family have to learn to do the work well?'",
+      "lookFor": "Raising sheep. There is grass for them to eat, and they can walk on steep hills. There is no lake or river for fish, and not enough water for the pumpkins. The family would have to learn such things as what sheep eat, how to keep them well, or how to cut their wool. If your child says 'They could bring water in pipes', that's good thinking: ask 'What would that cost them?'",
+      "ifNotYet": "Go back to unit H02, lesson 4 (Work that fits the land) and unit H04, lesson 3 (Jobs and earning). Look at a photo of any place and ask 'What work could people do here? What would they have to know?'",
+      "standards": [
+        "D2.Geo.9.K-2",
+        "D2.Eco.3.K-2"
+      ]
+    },
+    {
+      "id": "g1-ready-119",
+      "prompt": "Say that these two notes are made up, and read them aloud: 'The king's man wrote, It was a fine harvest! The king's storehouse is full.' 'A farmer wrote, The king's men took a lot of our grain. We may be hungry this winter.' 'Both notes are about the same harvest by the Nile. Why do they sound so different? Is one of them lying? What would you ask to find out more?'",
+      "lookFor": "They see it from two places. The king's man thinks about the full storehouse; the farmer thinks about the food that is left at home. Both can be telling the truth. A good question is one that the notes don't answer, such as 'How much grain did the farmer have left?' or 'What did other farmers say?' The usual slip is to say that one must be lying: ask 'Could both be true?'",
+      "ifNotYet": "Go back to unit H01, lesson 3 (Two sides of a story) and unit H03, lesson 4 (What the pyramids tell us). After something happens at home, have two people tell it, and find one thing that only one of them said.",
+      "standards": [
+        "D2.Civ.10.K-2",
+        "D2.His.12.K-2"
+      ]
     }
   ]
 }

@@ -47,4 +47,4 @@ Some lessons ask for a talk in a group. Two people are enough: you take the othe
 
 Every lesson ends with a quick check and a mastery rule, and every unit ends with a unit check that mixes its skills. If a check shows "not yet", the lesson's support ideas and the unit's activities say what to do next.
 
-At the end of the year, the readiness check (the Readiness check section of this guide, and the Readiness check button on the level page in the lessons app) looks at all 90 standards over 7 days and answers "Is my child ready for 3rd grade?" Each item that isn't there yet names the Grade 2 unit and lesson to go back to.
+At the end of the year, the readiness check (the Readiness check section of this guide, and the Readiness check button on the level page in the lessons app) looks at all 90 standards, and at science and history, over 9 days and answers "Is my child ready for 3rd grade?" Each item that isn't there yet names the Grade 2 unit and lesson to go back to.

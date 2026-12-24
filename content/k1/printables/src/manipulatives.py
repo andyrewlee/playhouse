@@ -201,7 +201,7 @@ class Page:
 
 def write(mid, pages, name=None, outdir=None):
     path = os.path.join(outdir or OUT, (name or mid) + ".pdf")
-    c = new_pdf(path, title=f"K1 manipulative: {mid}")
+    c = new_pdf(path, title=f"Pre-K 3 manipulative: {mid}")
     n = len(pages)
     for i, p in enumerate(pages):
         c.setPageSize(landscape(letter) if p.land else letter)
@@ -273,20 +273,20 @@ def build_name_cards(child=None):
             c.setStrokeColor(LIGHT); c.setLineWidth(1.5)
             c.line(x + 30, y + 0.45 * inch, x + w - 30, y + 0.45 * inch)
             c.setLineWidth(1)
-            label(c, "WRITE HER NAME HERE IN BIG UPPERCASE LETTERS", x + w / 2, y + 14, 9, SOFT, "K1")
+            label(c, "WRITE YOUR CHILD'S NAME HERE IN BIG UPPERCASE LETTERS", x + w / 2, y + 14, 9, SOFT, "K1")
             name_strip(c, *s[2], DECOYS[0])
             name_strip(c, *s[3], DECOYS[1])
 
         def p2(c, top):
             s = strips(c, top, 4)
             name_strip(c, *s[0], DECOYS[2])
-            # name puzzle strip: blank, you write her name then cut between letters
+            # name puzzle strip: blank, you write your child's name then cut between letters
             x, y, w, h = s[1]
             cut_box(c, x, y, w, h)
             c.setStrokeColor(LIGHT); c.setLineWidth(1.5)
             c.line(x + 30, y + 0.45 * inch, x + w - 30, y + 0.45 * inch)
             c.setLineWidth(1)
-            label(c, "NAME PUZZLE: WRITE HER NAME, THEN CUT BETWEEN THE LETTERS", x + w / 2, y + 14, 9, SOFT, "K1")
+            label(c, "NAME PUZZLE: WRITE YOUR CHILD'S NAME, THEN CUT BETWEEN THE LETTERS", x + w / 2, y + 14, 9, SOFT, "K1")
             x, y, w, h = s[2]
             cut_box(c, x, y, w, h)
             c.setStrokeColor(LIGHT); c.setLineWidth(1.5)
@@ -363,7 +363,7 @@ def build_name_cards(child=None):
              "the usual way. Your child can notice big and small letters; we don't teach lowercase yet.", q2),
         Page("Name Letter Tiles", "Two sets of your child's letters for building their name from a model. "
              "Name each letter as your child places it, left to right.", q3),
-        Page("My First Letter", "A playdough mat for the first letter of her name: she rolls "
+        Page("My First Letter", "A playdough mat for the first letter of your child's name: your child rolls "
              "snakes and lays them on the outline. Laminate it or slide it into a page protector.", q4, cut=False),
     ]
 
@@ -410,7 +410,7 @@ def build_letter_cards():
                 if ch in TAUGHT:
                     c.setFillColor(COLORS["yellow"])
                     shape(c, "star", x + w - 22, y + h - 22, 22, fill="yellow", width=1)
-        note = ("Uppercase only. A small star marks the K1 set letters M, S, A, T, P, I; your child's name letters "
+        note = ("Uppercase only. A small star marks the Pre-K 3 letters M, S, A, T, P, I; your child's name letters "
                 "come first. O is a plain card (use it as a name letter if it is in their name). Use only a few "
                 "cards at a time, never the whole deck.") if p == 0 else \
             "Use only the cards for letters your child is working on, plus your child's name letters."
@@ -444,8 +444,8 @@ def build_letter_cards():
 
     for chunk in (KEYWORDS[:4], KEYWORDS[4:]):
         tag = " ".join(k[0] for k in chunk)
-        pages.append(Page(f"K1 Set Letters {tag}",
-                          "The K1 set letters, with a keyword picture on the back. Print this page and the next "
+        pages.append(Page(f"Pre-K 3 Letters {tag}",
+                          "The six Pre-K 3 letters, with a keyword picture on the back. Print this page and the next "
                           "double-sided (flip on the long edge), or glue the next page on the back. Say the name, "
                           "the sound and the keyword together: M, /mmm/, moon. Only the letter name is ever checked.",
                           lambda c, top, chunk=chunk: set_front(c, top, chunk)))
@@ -554,7 +554,7 @@ def build_playdough_mats():
         c.setStrokeColor(LIGHT); c.setDash(10, 8); c.setLineWidth(2)
         c.roundRect(x + 0.6 * inch, y + 0.6 * inch, w - 1.2 * inch, h - 1.2 * inch, 20)
         c.setDash(); c.setLineWidth(1)
-        label(c, "HER FIRST LETTER", x + w / 2, y + h / 2 + 10, 22, LIGHT)
+        label(c, "YOUR CHILD'S FIRST LETTER", x + w / 2, y + h / 2 + 10, 22, LIGHT)
         label(c, "WRITE IT HERE, VERY BIG", x + w / 2, y + h / 2 - 20, 16, LIGHT)
 
     return [
@@ -1004,7 +1004,7 @@ def build_numeral_cards():
                 cut_box(c, x, y, w, h)
                 ten_frame(c, n, x + w / 2, y + h / 2)
         pages.append(Page(f"Numeral Cards {chunk[0]}-{chunk[-1]}",
-                          "Look and say only: your child does not write numerals in K1. Your child needs 1 to 5 by sight; "
+                          "Look and say only: your child does not write numerals in Pre-K 3. Your child needs 1 to 5 by sight; "
                           "6 to 10 are for the number road. Print the next page on the back.", front))
         pages.append(Page(f"Dots for {chunk[0]}-{chunk[-1]} (back)",
                           "Print double-sided, flip on the long edge, so each numeral has its dots on the back. "
@@ -1115,7 +1115,7 @@ def build_counting_mats():
     return [
         Page("Five Frame", "One counter in each box, left to right from the green dot. Touch and count each one "
              "once, then ask: How many? The last number tells how many. This one-row frame is the same model as "
-             "the ten frame your child will use in K2 and K3.", five, cut=False, land=True),
+             "the ten frame your child will use in Pre-K 4 and Kindergarten.", five, cut=False, land=True),
         Page("Counting Line: 10 (part 1)", "For lesson Count to 10. Trim this page on the dashed line at the right "
              "and tape it to part 2 so the 10 circles make one long line.", ten_a, cut=False, land=True),
         Page("Counting Line: 10 (part 2)", "Tape part 1 along the left edge here. Keep the circles in one straight "
@@ -1441,7 +1441,7 @@ def build_shape_cards():
              "**How to use them**",
              "Start with 2 shapes. Add one turned card and one NOT card each time you play.",
              "Ask: Is this a triangle? How do you know? Help them count sides and touch corners.",
-             "K1 checks use the usual upright shapes only. Turned and NOT cards are for looking and talking.",
+             "Pre-K 3 checks use the usual upright shapes only. Turned and NOT cards are for looking and talking.",
              "Bring out only the NOT cards for the shape you are on, so your child is never guessing at everything."]
     pages.append(list_page("Shape Card Guide", "Keep this page with the cards. It says why each NOT card is "
                            "not that shape, in words you can use with them.", lines, 12.5))
@@ -2261,8 +2261,8 @@ def build_dialogic_prompt_card():
         return draw
 
     return [Page("Book Prompt Cards", "One card for each book of the week. Fill it in before the first read and "
-                 "tuck it in the book. K1 uses only these prompts: finish my line, open-ended, and who, what, "
-                 "where. Recall and life-link questions wait for K2.", page([None, None])),
+                 "tuck it in the book. Pre-K 3 uses only these prompts: finish my line, open-ended, and who, what, "
+                 "where. Recall and life-link questions wait for Pre-K 4.", page([None, None])),
             Page("Example Prompt Card", "A filled-in example for a traditional tale, and one more blank. "
                  "Ask one prompt every page or two, not every line. Your child's words count, even one word.",
                  page([EXAMPLE, None]))]

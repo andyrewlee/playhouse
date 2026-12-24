@@ -138,9 +138,9 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 
 **Why:** Building letters from parts gets your child looking closely at their shapes. Say each letter as name, sound and keyword ("A, /a/, apple"): teaching names and sounds together worked better than sounds alone. At Pre-K 3 the name is the skill; the sound is play and is never checked.
 
-**Materials:** the A and T letter-cards, 5 sticks or straws.
+**Materials:** the A and T letter-cards, 10 sticks or straws, 5 for each of you.
 
-**Setup:** Go on a stick hunt and collect 5 straight sticks.
+**Setup:** Go on a stick hunt and collect 10 straight sticks.
 
 **How to play:**
 1. Show the T card. "T, /t/, tiger." Look at it: a tall line and a line across the top. (If the lesson used a different keyword, use that one.)
@@ -187,7 +187,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 
 **What to say:**
 - **Say: "This card has 3 dots. Jump to the puddle that says 3!"**
-- **Say: "Listen to my claps. How many? Jump there!"**
+- **Say: "Uh oh, I jumped on 1. Is that right?"**
 - **Say: "You matched 2 dots with the 2."**
 
 **Make it easier:** Use only 1 and 2. Put the matching dot card right next to each puddle as a helper.

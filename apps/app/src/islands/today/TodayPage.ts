@@ -600,6 +600,12 @@ function DayList(h: H, day: SchoolDay, name: string) {
 		)
 }
 
+/** Which questions of the year-end check a day in this track asks. */
+const READY_ASKS: Readonly<Record<string, string>> = {
+	math: "math",
+	world: "science and history",
+}
+
 /** The open line: what it is for, its buttons and what to have ready. */
 function NowPart(h: H, b: Block, name: string) {
 	if (b.kind !== "step") {
@@ -628,7 +634,7 @@ function NowPart(h: H, b: Block, name: string) {
 				.key("text")
 				.children(
 					step.ready && step.sessions > 1
-						? `See what stuck from the whole year. Ask only the ${step.track === "math" ? "math" : "reading, writing and language"} questions, split over ${step.sessions} days, and don't help. The page shows them a day at a time. Your answers are kept as you go.`
+						? `See what stuck from the whole year. Ask only the ${READY_ASKS[step.track] ?? "reading, writing and language"} questions, split over ${step.sessions} days, and don't help. The page shows them a day at a time. Your answers are kept as you go.`
 						: "See what stuck. Ask the questions as they are written, and don't help. What your child misses tells you what to go back to.",
 				),
 			sx(h.div, undefined, ps.actions, styles.actions)

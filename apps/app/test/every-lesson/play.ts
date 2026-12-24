@@ -35,7 +35,7 @@ export async function everyLessonOf(level: LevelId): Promise<void> {
 		T = await import("../../src/shell/testing")
 		act = T.act
 		P = await import("../../src/shell/pages")
-	})
+	}, 240_000)
 	afterAll(async () => {
 		await GlobalRegistrator.unregister()
 	})
@@ -128,6 +128,7 @@ export async function everyLessonOf(level: LevelId): Promise<void> {
 			}
 			expect(stuck).toEqual([])
 		},
-		120_000,
+		// Long, for a busy computer. A stuck lesson is caught by the guard above, not by this.
+		480_000,
 	)
 }

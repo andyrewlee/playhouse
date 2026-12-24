@@ -15,13 +15,13 @@ How you talk matters. Parents' counting of sets the child can see, then saying t
 ## Materials
 
 - 3 cups or spoons from your kitchen.
-- 3 counters and the 5-circle counting mat (both to print), with the last 2 circles covered.
+- 3 counters and the five-box counting mat (both to print), with the last 2 boxes covered.
 - How Many page (to print).
 - A small basket, 3 small toys (3 stuffed animals are perfect as the three bears), music and the 4 feeling faces.
 
 ## Before you start
 
-- Cover 2 circles on the counting mat so it shows 3.
+- Cover 2 boxes on the counting mat so it shows 3.
 - Sit the 3 toy "bears" at the table and put out only 2 cups. Keep the third cup out of sight.
 
 ## Teach it

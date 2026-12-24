@@ -19,16 +19,17 @@
     "counters (to print)",
     "a box or paper bag to be the robot",
     "Teach the Robot page (to print)",
-    "crayons"
+    "crayons",
+    "music and pose cards (to print)"
   ],
-  "manipulatives": ["counters"],
+  "manipulatives": ["counters", "pose-cards"],
   "vocabulary": ["sort", "group", "rule", "example", "robot", "learn"],
   "review": ["k1-u01-m2", "k1-u07-m3"],
   "prerequisites": ["k1-u07-m3"],
   "checks": [
     {
       "id": "k1-u07-c1-check",
-      "prompt": "in play, put a fruit and a toy in two baskets. Hand your child 4 more things, one at a time. Then let the box robot put one in the wrong basket. Say: Is the robot right?",
+      "prompt": "In play, put a fruit and a toy in two baskets. Hand your child 4 more things, one at a time. Then let the box robot put one in the wrong basket. Say: Is the robot right?",
       "lookFor": "sorts at least 3 of 4 by the rule and says the robot is wrong and moves the thing, on their own.",
       "ifNotYet": "Not yet looks like: puts things anywhere, or agrees with the robot's mistake even after you ask \"Can you eat it?\" If they got it, try a new rule, like things that grow and things that don't. If not yet, sort with 2 very different groups for a few days.",
       "standards": ["PK.CS", "K.MD.B.3"]
@@ -40,11 +41,11 @@
       {
         "title": "Teach the Robot",
         "skill_ids": ["cs-teach-robot", "md-sort-classify"],
-        "instruction_for_parent": "Point to each picture. Your child says fruit or toy and draws a line to the right group, as if teaching a robot. Ask: What might a silly robot guess for the red ball?",
+        "instruction_for_parent": "Each box has a fruit and a toy. Ask for the fruit in boxes 1 and 2, and the toy in boxes 3 and 4. Your child circles it, as if teaching a robot. Then ask: The apple and the car are both red. Could a silly robot mix them up?",
         "layout": "pairs",
         "items": [
-          {"pictures": ["apple", "car"], "task": "which one is fruit? color it"},
-          {"pictures": ["teddy", "banana"], "task": "which one is fruit? color it"},
+          {"pictures": ["apple", "car"], "task": "which one is fruit? circle it"},
+          {"pictures": ["teddy", "banana"], "task": "which one is fruit? circle it"},
           {"pictures": ["ball", "strawberry"], "task": "which one is a toy? circle it"},
           {"pictures": ["grapes", "kite"], "task": "which one is a toy? circle it"}
         ]
@@ -84,7 +85,11 @@
       {
         "type": "choose",
         "say": "Which one goes with the fruit?",
-        "hints": ["Which one can you eat?", "Is a teddy fruit?", "The strawberry is fruit. Tap it."],
+        "hints": [
+          "Which one can you eat?",
+          "Is a teddy fruit?",
+          "The strawberry is fruit. Tap it."
+        ],
         "praise": "A strawberry is fruit.",
         "parentCard": "Ask: How do you know?",
         "options": [{"picture": "teddy"}, {"picture": "strawberry"}],
@@ -99,7 +104,7 @@
           "A ball is a toy. Show the robot the toy box."
         ],
         "praise": "You taught the robot. One more example helped it learn!",
-        "parentCard": "Ask: Why did the robot think the ball was fruit?",
+        "parentCard": "Ask: Why did the robot think the ball was fruit? (It is round, like the apple.)",
         "groups": [{"picture": "basket", "text": "Fruit"}, {"picture": "box", "text": "Toys"}],
         "examples": [
           {"picture": "apple", "group": 0, "looks": ["red", "round"]},
@@ -109,7 +114,7 @@
         ],
         "tests": [
           {"picture": "strawberry", "group": 0, "looks": ["red", "small"]},
-          {"picture": "ball", "group": 1, "looks": ["red", "round"]}
+          {"picture": "ball", "group": 1, "looks": ["round", "smooth"]}
         ]
       },
       {

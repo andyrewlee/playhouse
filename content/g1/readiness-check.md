@@ -2,13 +2,13 @@
 
 ## What this is for
 
-At the end of Grade 1, this check answers one question: is your child ready for 2nd grade, and if a few things are still wobbly, what should you go back to? It looks at all 95 Common Core Grade 1 standards (23 math and 72 English language arts) in 99 short items, played one-on-one over 7 days. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal. Science and history aren't in it: each of those units ends with its own check.
+At the end of Grade 1, this check answers one question: is your child ready for 2nd grade, and if a few things are still wobbly, what should you go back to? It looks at all 95 Common Core Grade 1 standards (23 math and 72 English language arts) and at the big ideas from the science and history units, in 119 short items, played one-on-one over 9 days. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
 
-**When:** after the last units, or whenever your child has finished Grade 1. Spread the 7 days over two weeks or so, one day of the check at a time.
+**When:** after the last units, or whenever your child has finished Grade 1. Spread the 9 days over two or three weeks, one day of the check at a time.
 
 ## How to split it
 
-Today gives this check 7 days: 3 for the math, after the last math unit, and 4 for the English, after the last English unit. Each day below takes about 40 minutes or less.
+Today gives this check 9 days: 3 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Each day below takes about 40 minutes or less.
 
 - **Math day 1:** items 1 to 10 (adding and subtracting).
 - **Math day 2:** items 11 to 20 (tens and ones, measuring and time).
@@ -17,18 +17,23 @@ Today gives this check 7 days: 3 for the math, after the last math unit, and 4 f
 - **English day 2:** items 51 to 65 (two fact texts and mixed items).
 - **English day 3:** items 66 to 72 (writing).
 - **English day 4:** items 73 to 99 (speaking, listening, language and mixed items).
+- **Science day 1:** items 100 to 109 (sound, light, messages, plant and animal families, sun, moon and stars).
+- **History day 1:** items 110 to 119 (fair rules, two sides, maps, long ago on the Nile, needs, wants and work).
 
 Do the English days in order, because later days use texts and writing from earlier ones.
 
+The science and history days don't decide whether your child moves on to 2nd grade. They show what stuck, and what's worth another look. Your child can talk, point or draw, and nothing has to be written.
+
 The three writing pieces for English day 3 (items 66, 68 and 69: an opinion, a true story and a piece that teaches facts) can be written ahead of time, during your usual writing time, and scored afterward.
 
-Some items are mixed (25 to 28, 61 to 65 and 94 to 99). They put skills from different lessons together, such as reading a story problem and then solving it, the way 2nd grade will ask your child to.
+Some items are mixed (25 to 28, 61 to 65, 94 to 99, 108, 109, 118 and 119). They put skills from different lessons together, such as reading a story problem and then solving it, or using what they know about light to explain the stars, the way 2nd grade will ask your child to.
 
 ## What you need
 
 - **Math days:** paper and a pencil, about 20 counters (beans, buttons or coins), 30 craft sticks or straws and 3 rubber bands, a clock with hands (a real one or a paper plate clock), a box of paper clips that are all the same size, a book, a spoon, a fork, a pencil and a crayon, a paper square and 2 paper rectangles of the same size, scissors, and 2 dice or blocks.
 - **English, reading:** the texts at the end of this page, copied out or printed; one picture storybook and one nonfiction book with photos or drawings, both ones your child knows; paper and a pencil for writing words.
 - **English, writing, speaking and language:** paper, a pencil and crayons; a computer or tablet with a writing app that doesn't need the internet; the clock with hands; a spoon and a cup.
+- **Science day and history day:** paper, a pencil and crayons, and a dustpan if you have one. Before you start, copy out the small tables for items 102, 105 and 106 and the map for item 112. Everything else is in the questions.
 
 ## How to run it
 
@@ -46,7 +51,7 @@ Some items are mixed (25 to 28, 61 to 65 and 94 to 99). They put skills from dif
 - **Getting there:** some items marked Got it or Getting there, or Got it only today. Keep it in the summer plan and look again in 2 to 3 weeks.
 - **Not yet:** most of its items marked Not yet. This is information, not a verdict. Each item's "If not yet" names the Grade 1 unit and lesson to go back to and a short game to play. Use it for 10 minutes, 3 or 4 days a week, for 2 or 3 weeks, then try just those items again on a new day.
 
-Your child is ready for 2nd grade when most standards are ready and the rest are getting there. A few Not yet marks don't mean waiting: start 2nd grade and keep a short daily game for those skills beside it.
+Your child is ready for 2nd grade when most math and English standards are ready and the rest are getting there. A few Not yet marks don't mean waiting: start 2nd grade and keep a short daily game for those skills beside it.
 
 ## The texts
 
