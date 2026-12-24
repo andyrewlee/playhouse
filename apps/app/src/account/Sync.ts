@@ -3,13 +3,13 @@
  *
  * `takeUp` brings a kid's work here, `send` sends what changed here, `version` brings the course as
  * their agent last left it. Each part is compared with what the server last had, so work done
- * offline is sent whenever the server is next in reach, however long that takes.
+ * offline is sent whenever the server is next in reach, however long that takes. Both ends join two
+ * copies the same way (@playhouse/family work.ts), so devices never write over each other's.
  */
-import { cleanLog, mergeLogs } from "@playhouse/curriculum"
 import type { StateKey } from "@playhouse/family/api"
+import { mergeWork } from "@playhouse/family/work"
 import { Effect, Schema } from "effect"
-import { mergeRounds } from "../engine/compare"
-import { mergeFacts } from "../engine/facts"
+import { cleared, clearedIsSent } from "../engine/cleared"
 import { loadSettings, saveSettings } from "../engine/settings"
 import { skipSetup } from "../state/setup"
 import { FamilyClient } from "./Client"
@@ -62,53 +62,41 @@ export const nameKid = (device: Device): void => {
 }
 
 /**
- * Brings the kid's work to this device. Answers from both sides are kept. Any other part changed
- * here since it was last sent stays (and is sent next); otherwise the server's is newer.
+ * Brings the kid's work to this device. A part that hasn't changed here since it was sent is the
+ * server's; one that has is both together, and is sent next. Gives back the parts that are now
+ * different here. `still` is asked once the server has answered: false leaves this device alone.
  */
-export const takeUp = (device: Device) =>
+export const takeUp = (device: Device, still: () => boolean = () => true) =>
 	Effect.gen(function* () {
 		const client = yield* FamilyClient
-		if (device.kid === null) return device
+		const changed: StateKey[] = []
+		if (device.kid === null) return { device, changed }
 		const there = yield* client.state({ params: { kid: device.kid } })
+		if (!still()) return { device, changed }
 		const sent: Record<string, string> = { ...device.sent }
 		for (const [key, store] of Object.entries(STORED) as Array<[StateKey, string]>) {
 			const value = there[key]
-			if (value === undefined) continue
+			if (value === undefined || (cleared() as readonly string[]).includes(key)) continue
 			const raw = localStorage.getItem(store)
 			const theirs = JSON.stringify(value)
-			if (key === "attempts") {
-				const merged = JSON.stringify(mergeAttempts(parse(raw), value))
-				localStorage.setItem(store, merged)
-				if (mergeAttempts([], value).length === mergeAttempts(parse(raw), value).length)
-					sent[key] = fingerprint(merged)
-				continue
+			const here = parse(raw)
+			const sentBefore = raw !== null && sent[key] === fingerprint(raw)
+			// before the first time, the device's settings are only the ones it came with
+			const now =
+				key === "attempts"
+					? JSON.stringify(mergeAttempts(here, value))
+					: here === undefined || sentBefore || (key === "settings" && sent[key] === undefined)
+						? theirs
+						: JSON.stringify(mergeWork(key, value, here))
+			if (now !== raw) {
+				localStorage.setItem(store, now)
+				changed.push(key)
 			}
-			if (key === "compare") {
-				const merged = JSON.stringify(mergeRounds(value, parse(raw)))
-				localStorage.setItem(store, merged)
-				if (merged === JSON.stringify(mergeRounds(value))) sent[key] = fingerprint(merged)
-				continue
-			}
-			if (key === "facts") {
-				const merged = JSON.stringify(mergeFacts(value, parse(raw)))
-				localStorage.setItem(store, merged)
-				if (merged === JSON.stringify(mergeFacts(value))) sent[key] = fingerprint(merged)
-				continue
-			}
-			if (key === "log") {
-				// Two grown-ups can teach the same day on two devices, and their agent can too.
-				const merged = JSON.stringify(mergeLogs(value, parse(raw)))
-				localStorage.setItem(store, merged)
-				if (merged === JSON.stringify(cleanLog(value))) sent[key] = fingerprint(merged)
-				continue
-			}
-			const changedHere = raw !== null && sent[key] !== undefined && sent[key] !== fingerprint(raw)
-			if (changedHere) continue
-			localStorage.setItem(store, theirs)
-			sent[key] = fingerprint(theirs)
+			if (now === (key === "attempts" ? JSON.stringify(mergeAttempts([], value)) : theirs))
+				sent[key] = fingerprint(now)
 		}
 		nameKid(device)
-		return { ...device, sent }
+		return { device: { ...device, sent }, changed }
 	})
 
 /** Sends what changed here. Fails with the parts already sent kept, so nothing is sent twice. */
@@ -116,17 +104,24 @@ export const send = (device: Device, keep: (device: Device) => void) =>
 	Effect.gen(function* () {
 		const client = yield* FamilyClient
 		if (device.kid === null) return device
+		const { kid } = device
 		let now = device
-		for (const [key, raw] of unsent(device)) {
-			const value = parse(raw)
-			if (value === undefined) continue
-			yield* client.putState({
-				params: { kid: device.kid, key },
-				payload: { value: value as Schema.Json },
+		const put = (key: StateKey, raw: string, replace: boolean) =>
+			Effect.gen(function* () {
+				const value = parse(raw)
+				if (value === undefined) return
+				yield* client.putState({
+					params: { kid, key },
+					payload: { value: value as Schema.Json, ...(replace ? { replace: true as const } : {}) },
+				})
+				now = { ...now, sent: { ...now.sent, [key]: fingerprint(raw) } }
+				keep(now)
 			})
-			now = { ...now, sent: { ...now.sent, [key]: fingerprint(raw) } }
-			keep(now)
+		for (const key of cleared()) {
+			yield* put(key, localStorage.getItem(STORED[key]) ?? "{}", true)
+			clearedIsSent(key)
 		}
+		for (const [key, raw] of unsent(now)) yield* put(key, raw, false)
 		return now
 	})
 

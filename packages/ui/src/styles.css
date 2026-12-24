@@ -119,4 +119,11 @@
 		max-height: none;
 		overflow: visible;
 	}
+	/* The frame sizes itself from its container in both directions, which leaves it no height on paper. */
+	#root :has([data-shell-region="main"]) {
+		container-type: inline-size;
+	}
+	[data-shell-region]:not([data-shell-region="main"]) {
+		display: none;
+	}
 }

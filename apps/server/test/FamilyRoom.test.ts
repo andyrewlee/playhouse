@@ -108,6 +108,67 @@ describe("a family", () => {
 		expect(kept.played).toEqual({ x: 2 })
 		expect((await ask(`${state}/nonsense`, "PUT", { value: 1 })).status).toBe(400)
 	})
+
+	test("two devices that both send their own copy lose nothing, and a list cleared on purpose stays clear", async () => {
+		const { json, ask } = await family()
+		const { id } = (await json("/api/kids", "POST", mia)).kids[0]
+		const state = `/api/kids/${id}/state`
+		const put = async (key: string, value: unknown, replace?: true) =>
+			expect(
+				(await ask(`${state}/${key}`, "PUT", { value, ...(replace ? { replace } : {}) })).status,
+			).toBeLessThan(300)
+		const fact = (box: number, at: number) => ({ box, last: "2026-12-02", at })
+		const read = (n: string) => ({ id: n, day: "2026-12-02", wcpm: 40 })
+		const note = (source: string, status: string, at: string) => ({
+			date: "2026-12-02",
+			at,
+			source,
+			status,
+			milestones: [],
+		})
+		const notes = (entries: unknown[], checks: object) => ({
+			level: "k2",
+			currentUnit: 1,
+			currentWeek: 1,
+			entries,
+			milestones: {},
+			checks,
+		})
+		const [early, late] = ["2026-12-02T09:00:00.000Z", "2026-12-02T10:00:00.000Z"]
+		// the tablet
+		await put("facts", { "3+3": fact(3, 2) })
+		await put("played", { a: { times: 2, last: "2026-12-02" } })
+		await put("done", { "k2/1/1/0": 2 })
+		await put("fluency", [read("r1")])
+		await put("progress", notes([note("check:x", "got-it", late)], { x: "got-it" }))
+		// the laptop, which never heard of any of it, or has it as it was before
+		await put("facts", { "3+3": fact(0, 1), "4+4": fact(1, 1) })
+		await put("played", {
+			a: { times: 1, last: "2026-12-01" },
+			b: { times: 1, last: "2026-12-02" },
+		})
+		await put("done", { "k2/1/1/0": 1, "k2/1/1/1": 1 })
+		await put("fluency", [read("r2")])
+		await put(
+			"progress",
+			notes([note("check:x", "not-yet", early), note("check:y", "emerging", early)], {
+				x: "not-yet",
+				y: "emerging",
+			}),
+		)
+		const kept = await json(state)
+		expect(kept.facts).toEqual({ "3+3": fact(3, 2), "4+4": fact(1, 1) })
+		expect(kept.played).toEqual({
+			a: { times: 2, last: "2026-12-02" },
+			b: { times: 1, last: "2026-12-02" },
+		})
+		expect(kept.done).toEqual({ "k2/1/1/0": 2, "k2/1/1/1": 1 })
+		expect(kept.fluency.map((r: any) => r.id).sort()).toEqual(["r1", "r2"])
+		expect(kept.progress.checks).toEqual({ x: "got-it", y: "emerging" })
+		expect(kept.progress.entries).toHaveLength(2)
+		await put("done", {}, true)
+		expect((await json(state)).done).toEqual({})
+	})
 })
 
 describe("sign-in codes", () => {

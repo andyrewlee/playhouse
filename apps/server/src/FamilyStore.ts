@@ -1,5 +1,5 @@
 import type { FamilyEdits } from "@playhouse/curriculum"
-import { emptyFamily, mergeLogs } from "@playhouse/curriculum"
+import { emptyFamily } from "@playhouse/curriculum"
 import type {
 	Agent,
 	Change,
@@ -9,9 +9,11 @@ import type {
 	Level,
 	NewKid,
 	Picture,
+	StateKey,
 } from "@playhouse/family/api"
 import { familyPicturesIn, NotSaved } from "@playhouse/family/session"
 import type { EditStore, HistoryEntry, OwnerEdit, OwnerKind } from "@playhouse/family/store"
+import { mergeWork } from "@playhouse/family/work"
 import type { Bind, Sql } from "./Sql.ts"
 
 /** The most of each a family may keep: far past real use, and it bounds what a loop can write. */
@@ -350,7 +352,7 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 				? all
 				: { ...all, attempts: attempts.map((each) => JSON.parse(each.row) as unknown) }
 		},
-		putState: (kid: string, key: string, value: unknown) => {
+		putState: (kid: string, key: StateKey, value: unknown, replace = false) => {
 			// answers are added one by one, so two devices never write over each other's
 			if (key === "attempts") {
 				const given = Array.isArray(value) ? value.filter(isAttempt) : []
@@ -373,13 +375,13 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 				})
 				return
 			}
-			// the app and an agent both tick the school log, so what is here and what comes are put together
+			// two devices and an agent all write, each from its own copy, so what is here and what comes are put together
 			sql.run(
 				`INSERT INTO state (kid, key, value) VALUES (?, ?, ?)
 				ON CONFLICT (kid, key) DO UPDATE SET value = excluded.value`,
 				kid,
 				key,
-				JSON.stringify(key === "log" ? mergeLogs(stateOf(kid, key), value) : value),
+				JSON.stringify(replace ? value : mergeWork(key, stateOf(kid, key), value)),
 			)
 		},
 

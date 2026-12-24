@@ -12,6 +12,7 @@ import {
 	type Family as FamilyValue,
 } from "@playhouse/family/api"
 import { Option, Schema } from "effect"
+import { CLEARED_KEY } from "../engine/cleared"
 
 export const DEVICE_KEY = "playhouse-account-v1"
 
@@ -34,8 +35,8 @@ export const STORED: Readonly<Record<StateKey, string>> = {
  * loads: nothing the account needs may load that before the version has been fetched (main.ts).
  */
 export const FAMILY_STORE_KEY = "playhouse-family-v1"
-/** Kept on the device only, but still one kid's: today's screen time. */
-const LOCAL_ONLY = ["playhouse-screen-time-v1"]
+/** Kept on the device only, but still one kid's: today's screen time, and what was cleared here. */
+const LOCAL_ONLY = ["playhouse-screen-time-v1", CLEARED_KEY]
 
 export const Device = Schema.Struct({
 	person: Schema.String,

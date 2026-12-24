@@ -1,4 +1,5 @@
 import type { LevelId } from "@playhouse/curriculum"
+import { noteCleared } from "./cleared"
 import type { Pace } from "./types"
 
 /** Saved only in this browser's localStorage. Nothing is sent anywhere. */
@@ -25,6 +26,8 @@ export interface Settings {
 	letterCues: boolean
 	/** The "keep your voice on" line on blending screens (islands/player/VoiceMeter.ts). Off until the grown-up turns it on. */
 	voiceMeter: boolean
+	/** Camera games are played in a chair: leaning is stepping, both hands up is jumping. */
+	seated: boolean
 	current: { level: LevelId; unit: number; week: number }
 }
 
@@ -42,6 +45,7 @@ export const DEFAULT_SETTINGS: Settings = {
 	selfCheck: true,
 	letterCues: true,
 	voiceMeter: false,
+	seated: false,
 	current: { level: "k1", unit: 1, week: 1 },
 }
 
@@ -94,4 +98,5 @@ export function markDone(key: string): Record<string, number> {
 
 export function clearDone(): void {
 	store()?.removeItem(DONE_KEY)
+	noteCleared("done")
 }

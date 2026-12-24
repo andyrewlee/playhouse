@@ -139,7 +139,14 @@ export const familyFetch = (sql: Sql, files: FamilyFiles, source: Source) =>
 				state: ({ params }) =>
 					asking(() => store.state(store.kidOf(params.kid).id) as Record<string, Schema.Json>),
 				putState: ({ params, payload }) =>
-					asking(() => store.putState(store.kidOf(params.kid).id, params.key, payload.value)),
+					asking(() =>
+						store.putState(
+							store.kidOf(params.kid).id,
+							params.key,
+							payload.value,
+							payload.replace === true,
+						),
+					),
 				disconnect: ({ params }) =>
 					Effect.andThen(
 						Effect.sync(() => store.disconnect(params.agent)),

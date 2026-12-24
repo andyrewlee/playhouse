@@ -96,6 +96,11 @@ describe("lessons in a simulated browser", () => {
 	test("Today shows the course, and practice games are one tap away", async () => {
 		await goTo("today")
 		expect(document.body.textContent).toContain("Playhouse")
+		// A first visit opens with the welcome; the day's list is behind it.
+		const skip = [...document.querySelectorAll("button")].find(
+			(b) => b.textContent?.trim() === "Skip for now",
+		)!
+		await act(async () => skip.click())
 		expect(document.body.textContent).toContain("Practice games")
 		await goTo("practice")
 		expect(document.body.textContent).toContain("Start child mode")

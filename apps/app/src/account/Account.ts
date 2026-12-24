@@ -6,7 +6,7 @@
  * storage at once, so lessons open offline; `keepUp` then follows the server while the page is open.
  * A new kid, or a version an agent has changed, starts the page again.
  */
-import type { Family, KidChange, NewKid } from "@playhouse/family/api"
+import type { Family, KidChange, NewKid, StateKey } from "@playhouse/family/api"
 import { Effect, Layer, Schedule } from "effect"
 import { Atom } from "effect/reactivity"
 import { UiAtom } from "effect/ui"
@@ -20,6 +20,7 @@ import {
 	unsent,
 	type Device,
 } from "./Device"
+import { cleared, clearedIsSent } from "../engine/cleared"
 import { loadSettings } from "../engine/settings"
 import { nameKid, send, takeUp, version } from "./Sync"
 
@@ -65,11 +66,38 @@ const deviceNow = (): Device | null => (state._tag === "SignedIn" ? state.device
 /** Makes a kid the one in use, with their work and their version of the course on this device. */
 const activate = (device: Device, kid: string | null) =>
 	Effect.gen(function* () {
+		moving = true
+		// what was cleared here before this kid was in use says nothing about their work
+		for (const key of cleared()) clearedIsSent(key)
 		const chosen: Device = { ...device, kid, mark: "", pictures: [], sent: {} }
-		const taken = yield* takeUp(chosen)
+		const { device: taken } = yield* takeUp(chosen)
 		const { device: ready } = yield* version(taken)
 		settle(ready)
-	})
+	}).pipe(
+		Effect.ensuring(
+			Effect.sync(() => {
+				moving = false
+			}),
+		),
+	)
+
+/**
+ * One kid's work is being put away and another's taken up: until that is done, what is on this device
+ * isn't the work of the kid the device's record names, so nothing is sent and nothing is brought.
+ */
+let moving = false
+const putAway = (): void => {
+	moving = true
+	mayBeOld = true
+	forgetKid()
+}
+
+const workListeners = new Set<(changed: readonly StateKey[]) => void>()
+/** Calls `listener` with the parts of the kid's work another device changed, once they are here. */
+export const onWork = (listener: (changed: readonly StateKey[]) => void): (() => void) => {
+	workListeners.add(listener)
+	return () => void workListeners.delete(listener)
+}
 
 /** What this page was opened with has changed since. */
 let behind = false
@@ -95,7 +123,7 @@ const refresh = Effect.gen(function* () {
 		: newDevice(me.person, me.mcp, family)
 	const kid = pickKid(family, device.kid)
 	if (kid !== device.kid) {
-		if (device.kid !== null) forgetKid()
+		if (device.kid !== null) putAway()
 		yield* activate(device, kid)
 		return
 	}
@@ -147,9 +175,26 @@ const sendLevel = Effect.gen(function* () {
 
 const sendWork = Effect.gen(function* () {
 	const device = deviceNow()
-	if (!device || device.kid === null || unsent(device).length === 0) return
+	if (moving || !device || device.kid === null) return
+	if (unsent(device).length === 0 && cleared().length === 0) return
 	yield* sendLevel
 	yield* send(deviceNow() ?? device, settle)
+})
+
+/** Another device may have added to the kid's work since this page last looked. */
+let mayBeOld = true
+
+/** Brings what other devices did, unless a child is in the middle of something. */
+const bringWork = Effect.gen(function* () {
+	const device = deviceNow()
+	if (!mayBeOld || moving || busy() || !device || device.kid === null) return
+	const still = () => !moving && !busy() && deviceNow()?.kid === device.kid
+	const taken = yield* takeUp(device, still)
+	const now = deviceNow()
+	if (!still() || !now) return
+	mayBeOld = false
+	settle({ ...now, sent: taken.device.sent })
+	if (taken.changed.length > 0) for (const listener of workListeners) listener(taken.changed)
 })
 
 const catchUp = Effect.gen(function* () {
@@ -166,6 +211,7 @@ const catchUp = Effect.gen(function* () {
 		settle(latest.device)
 		behind = true
 	}
+	yield* bringWork
 })
 
 const showLatest = Effect.suspend(() => (behind && !busy() ? reload : Effect.void))
@@ -188,6 +234,7 @@ export const keepUp = (): void => {
 	)
 	void live(everySoOften)
 	document.addEventListener("visibilitychange", () => {
+		if (document.visibilityState === "visible") mayBeOld = true
 		void live((document.visibilityState === "visible" ? catchUp : sendWork).pipe(Effect.ignore))
 	})
 }
@@ -240,7 +287,7 @@ export const removeKid = (id: string) =>
 		const family = yield* client.removeKid({ params: { kid: id } })
 		const device = yield* signedIn
 		if (id !== device.kid) return settle({ ...device, family })
-		forgetKid()
+		putAway()
 		yield* activate({ ...device, family }, pickKid(family, null))
 		yield* reload
 	})
@@ -252,7 +299,7 @@ export const switchKid = (id: string) =>
 		const client = yield* FamilyClient
 		yield* client.family()
 		const device = yield* signedIn
-		forgetKid()
+		putAway()
 		yield* activate(device, id)
 		yield* Effect.sync(() => {
 			location.hash = "#/today"

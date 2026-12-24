@@ -210,7 +210,11 @@ export class FamilyGroup extends HttpApiGroup.make("family", { topLevel: true })
 	}),
 	HttpApiEndpoint.put("putState", "/api/kids/:kid/state/:key", {
 		params: { ...kid, key: Schema.Literals(STATE_KEYS) },
-		payload: Schema.Struct({ value: Schema.Json }),
+		payload: Schema.Struct({
+			value: Schema.Json,
+			/** The parent cleared this on purpose: keep this copy alone, and don't join it with the server's. */
+			replace: Schema.optionalKey(Schema.Literal(true)),
+		}),
 		error: Refused,
 	}),
 	HttpApiEndpoint.delete("disconnect", "/api/agents/:agent", {

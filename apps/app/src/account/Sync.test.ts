@@ -5,7 +5,8 @@
  */
 import { GlobalRegistrator } from "@happy-dom/global-registrator"
 import { afterAll, beforeEach, describe, expect, test } from "bun:test"
-import type { Kid, Version } from "@playhouse/family/api"
+import type { Kid, StateKey, Version } from "@playhouse/family/api"
+import { mergeWork } from "@playhouse/family/work"
 import { Effect, Layer } from "effect"
 import type { FamilyClient as FamilyClientId } from "./Client"
 
@@ -13,8 +14,17 @@ GlobalRegistrator.register({ url: "http://localhost/" })
 afterAll(() => GlobalRegistrator.unregister())
 
 const { FamilyClient } = await import("./Client")
-const { FAMILY_STORE_KEY, forgetKid, newDevice, readDevice, keepDevice, STORED, unsent } =
-	await import("./Device")
+const {
+	FAMILY_STORE_KEY,
+	fingerprint,
+	forgetKid,
+	newDevice,
+	readDevice,
+	keepDevice,
+	STORED,
+	unsent,
+} = await import("./Device")
+const { clearDone } = await import("../engine/settings")
 const { mergeAttempts, send, takeUp, version } = await import("./Sync")
 
 const MIA: Kid = { id: "kid1", name: "Mia", level: "k2", interests: [], notes: "", changes: 0 }
@@ -43,11 +53,23 @@ let latest: typeof Version.Type = {
 const offline = Effect.fail("offline")
 const client = Layer.succeed(FamilyClient, {
 	state: () => (reachable ? Effect.sync(() => ({ ...kept }) as never) : offline),
-	putState: ({ params, payload }: { params: { key: string }; payload: { value: unknown } }) =>
+	putState: ({
+		params,
+		payload,
+	}: {
+		params: { key: StateKey }
+		payload: { value: unknown; replace?: true }
+	}) =>
 		reachable
 			? Effect.sync(() => {
 					puts.push(params.key)
-					kept[params.key] = payload.value
+					// answers are kept one by one there; the rest is joined as the server's store does
+					kept[params.key] =
+						params.key === "attempts"
+							? mergeAttempts(payload.value, kept.attempts)
+							: payload.replace
+								? payload.value
+								: mergeWork(params.key, kept[params.key], payload.value)
 				})
 			: offline,
 	version: () => Effect.sync(() => latest),
@@ -73,7 +95,7 @@ describe("a kid's work", () => {
 	test("answers given here before signing in are kept beside the server's, then sent", async () => {
 		kept = { attempts: [row("there", 1)] }
 		localStorage.setItem(STORED.attempts, JSON.stringify([row("here", 2)]))
-		const taken = await run(takeUp(device))
+		const { device: taken } = await run(takeUp(device))
 		expect(JSON.parse(localStorage.getItem(STORED.attempts)!)).toHaveLength(2)
 		expect(unsent(taken).map(([key]) => key)).toContain("attempts")
 		await run(send(taken, () => {}))
@@ -92,7 +114,7 @@ describe("a kid's work", () => {
 
 	test("work done offline waits, is sent once, and isn't overwritten meanwhile", async () => {
 		kept = { played: { a: { times: 1 } } }
-		let now = await run(takeUp(device))
+		let { device: now } = await run(takeUp(device))
 		now = await run(send(now, () => {}))
 		puts = []
 		localStorage.setItem(STORED.played, JSON.stringify({ a: { times: 2 } }))
@@ -108,12 +130,74 @@ describe("a kid's work", () => {
 			)._tag,
 		).toBe("Failure")
 		reachable = true
-		now = await run(takeUp(now))
+		now = (await run(takeUp(now))).device
 		expect(JSON.parse(localStorage.getItem(STORED.played)!)).toEqual({ a: { times: 2 } })
 		now = await run(send(now, () => {}))
 		expect(kept.played).toEqual({ a: { times: 2 } })
 		await run(send(now, () => {}))
 		expect(puts.filter((key) => key === "played")).toHaveLength(1)
+	})
+
+	test("two devices that stay signed in keep each other's work", async () => {
+		// the tablet and the laptop both have the same start
+		const fact = (box: number, last: string) => ({ box, last })
+		kept = {
+			facts: { "2+2": fact(1, "2026-12-01") },
+			played: { a: { times: 1, last: "2026-12-01" } },
+		}
+		const { device: start } = await run(takeUp(device))
+		const laptop = { ...localStorage }
+		// the tablet: a new fact and a new lesson, sent
+		localStorage.setItem(
+			STORED.facts,
+			JSON.stringify({ "2+2": fact(1, "2026-12-01"), "3+3": fact(3, "2026-12-02") }),
+		)
+		localStorage.setItem(
+			STORED.played,
+			JSON.stringify({ a: { times: 1, last: "2026-12-01" }, b: { times: 1, last: "2026-12-02" } }),
+		)
+		await run(send(start, () => {}))
+		// the laptop never heard of it, and sends its own
+		localStorage.clear()
+		for (const [key, value] of Object.entries(laptop)) localStorage.setItem(key, value as string)
+		localStorage.setItem(
+			STORED.facts,
+			JSON.stringify({ "2+2": fact(1, "2026-12-01"), "4+4": fact(3, "2026-12-02") }),
+		)
+		localStorage.setItem(
+			STORED.played,
+			JSON.stringify({ a: { times: 1, last: "2026-12-01" }, c: { times: 1, last: "2026-12-02" } }),
+		)
+		await run(send(start, () => {}))
+		expect(Object.keys(kept.facts as object).sort()).toEqual(["2+2", "3+3", "4+4"])
+		expect(Object.keys(kept.played as object).sort()).toEqual(["a", "b", "c"])
+		// and once it looks, it has all of it, with nothing more to send
+		const { device: laptopNow, changed } = await run(takeUp(start))
+		expect(changed.sort()).toEqual(["facts", "played"])
+		expect(localStorage.getItem(STORED.played)).toBe(JSON.stringify(kept.played))
+		expect(unsent(laptopNow).filter(([key]) => key !== "settings")).toEqual([])
+	})
+
+	test("a list cleared here is cleared everywhere, and stays so", async () => {
+		kept = { done: { "k2/1/1/0": 3 } }
+		let { device: now } = await run(takeUp(device))
+		clearDone()
+		now = (await run(takeUp(now))).device
+		expect(localStorage.getItem(STORED.done)).toBeNull()
+		now = await run(send(now, () => {}))
+		expect(kept.done).toEqual({})
+		// the other device, which hasn't changed it, clears too
+		localStorage.setItem(STORED.done, JSON.stringify({ "k2/1/1/0": 3 }))
+		const other = { ...now, sent: { ...now.sent, done: fingerprint('{"k2/1/1/0":3}') } }
+		await run(takeUp(other))
+		expect(localStorage.getItem(STORED.done)).toBe("{}")
+	})
+
+	test("an answer from the server that comes too late changes nothing here", async () => {
+		kept = { played: { a: { times: 1, last: "2026-12-01" } } }
+		const { changed } = await run(takeUp(device, () => false))
+		expect(changed).toEqual([])
+		expect(localStorage.getItem(STORED.played)).toBeNull()
 	})
 
 	test("a version an agent changed is brought here, and an unchanged one isn't", async () => {

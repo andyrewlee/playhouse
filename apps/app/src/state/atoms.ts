@@ -5,6 +5,7 @@
  * saved shapes (and the progress.local.json export) are unchanged. Nothing leaves the device.
  */
 import type { CheckItem, LessonSpec, LevelId, LogEntry } from "@playhouse/curriculum"
+import type { StateKey } from "@playhouse/family/api"
 import { Atom } from "effect/reactivity"
 import { loadAttempts, saveAttempts, stampBoxes, type Attempt } from "../engine/mastery"
 import { loadFacts, saveFacts, type FactsKept } from "../engine/facts"
@@ -134,7 +135,10 @@ export const progressAtom = persisted<Progress>(loadProgress, saveProgress)
 
 export const recordCheckAtom = action<{ place: CheckPlace; item: CheckItem; status: Status }>(
 	(ctx, { place, item, status }) =>
-		ctx.set(progressAtom, recordCheck(ctx.get(progressAtom), place, item, status)),
+		ctx.set(
+			progressAtom,
+			recordCheck(ctx.get(progressAtom), place, item, status, undefined, new Date().toISOString()),
+		),
 )
 
 export const recordLessonCheckAtom = action<{
@@ -143,7 +147,18 @@ export const recordLessonCheckAtom = action<{
 	correct: number
 	total: number
 }>((ctx, { place, lesson, correct, total }) =>
-	ctx.set(progressAtom, recordLessonCheck(ctx.get(progressAtom), place, lesson, correct, total)),
+	ctx.set(
+		progressAtom,
+		recordLessonCheck(
+			ctx.get(progressAtom),
+			place,
+			lesson,
+			correct,
+			total,
+			undefined,
+			new Date().toISOString(),
+		),
+	),
 )
 
 export const clearProgressAtom = action<LevelId>((ctx, level) => {
@@ -154,6 +169,21 @@ export const clearProgressAtom = action<LevelId>((ctx, level) => {
 // ---- the weekly one-minute read (engine/fluency.ts)
 
 export const fluencyAtom = persisted<FluencyRead[]>(loadReads, saveReads)
+
+/** The atom that shows each part of a kid's work, for when another device has added to it. */
+export const WORK_ATOMS = {
+	settings: settingsAtom,
+	attempts: attemptsAtom,
+	played: playedAtom,
+	done: doneAtom,
+	progress: progressAtom,
+	warmup: warmupsAtom,
+	selfcheck: selfChecksAtom,
+	fluency: fluencyAtom,
+	log: logAtom,
+	compare: roundsAtom,
+	facts: factsAtom,
+} as const satisfies Record<StateKey, Atom.Atom<unknown>>
 
 // ---- screen time (today's minutes on screen; the caps are in engine/screentime)
 

@@ -6,6 +6,7 @@
  * quick an answer was only decides when the fact comes back. Pure functions over what is kept.
  */
 import { gradeOfLevel, type LevelId } from "@playhouse/curriculum"
+import { mergeWork } from "@playhouse/family/work"
 
 export const FACTS_KEY = "playhouse-facts-v1"
 
@@ -30,6 +31,8 @@ export interface FactSet {
 export interface FactKept {
 	readonly box: number
 	readonly last: string
+	/** The moment it changed, in milliseconds, so the later of two answers in a day can be told on two devices. */
+	readonly at?: number | undefined
 }
 export type FactsKept = Readonly<Record<string, FactKept>>
 
@@ -482,18 +485,22 @@ export const learningNow = (level: LevelId, kept: FactsKept): FactSet | undefine
 
 // ---------------------------------------------------------------- what is kept
 
-/** What two devices kept, together: the later word on each fact. */
+/** The facts that can be read, of one copy or more: the later word on each. */
 export function mergeFacts(...lists: readonly unknown[]): FactsKept {
-	const out: Record<string, FactKept> = {}
+	let out: FactsKept = {}
 	for (const list of lists) {
 		if (typeof list !== "object" || list === null) continue
+		const good: Record<string, FactKept> = {}
 		for (const [id, k] of Object.entries(list as Record<string, Partial<FactKept> | null>)) {
 			if (!BY_ID.has(id) || !k || typeof k.last !== "string") continue
 			if (!Number.isInteger(k.box) || k.box! < 0 || k.box! > 5) continue
-			const old = out[id]
-			if (!old || k.last > old.last || (k.last === old.last && k.box! > old.box))
-				out[id] = { box: k.box!, last: k.last }
+			good[id] = {
+				box: k.box!,
+				last: k.last,
+				...(typeof k.at === "number" ? { at: k.at } : {}),
+			}
 		}
+		out = mergeWork("facts", out, good) as FactsKept
 	}
 	return Object.fromEntries(Object.entries(out).sort(([a], [b]) => (a < b ? -1 : 1)))
 }
@@ -506,8 +513,22 @@ export function loadFacts(): FactsKept {
 	}
 }
 
-export function saveFacts(facts: FactsKept): FactsKept {
-	const kept = mergeFacts(facts)
+/**
+ * Keeps what a round changed, over what is here now: another device's work may have come in meanwhile.
+ * `learned` gives a fact no moment, so one without it that differs from what is here is new.
+ */
+export function saveFacts(facts: FactsKept, now: number = Date.now()): FactsKept {
+	const here = loadFacts()
+	const same = (a: FactKept, b: FactKept | undefined) => a.box === b?.box && a.last === b?.last
+	const kept = mergeFacts(
+		here,
+		Object.fromEntries(
+			Object.entries(facts).map(([id, k]) => [
+				id,
+				k.at === undefined && !same(k, here[id]) ? { ...k, at: now } : k,
+			]),
+		),
+	)
 	try {
 		localStorage.setItem(FACTS_KEY, JSON.stringify(kept))
 	} catch {

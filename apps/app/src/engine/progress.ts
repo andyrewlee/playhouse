@@ -1,4 +1,5 @@
 import type { CheckItem, LevelId, StandardCode } from "@playhouse/curriculum"
+import { noteCleared } from "./cleared"
 import { loadAttempts, type Attempt } from "./mastery"
 
 /**
@@ -17,6 +18,8 @@ export interface ProgressEntry {
 	milestones: string[]
 	standards: StandardCode[]
 	status: Status
+	/** The moment, as an ISO string, so the latest of two answers in a day can be told on two devices. */
+	at?: string
 	/** Which check or lesson the entry came from (extra field the skill ignores). */
 	source?: string
 }
@@ -75,6 +78,7 @@ export function saveProgress(p: Progress): void {
 
 export function clearProgress(): void {
 	store()?.removeItem(KEY)
+	noteCleared("progress")
 }
 
 export function today(): string {
@@ -106,6 +110,7 @@ export function recordCheck(
 	item: CheckItem,
 	status: Status,
 	date = today(),
+	at?: string,
 ): Progress {
 	const key = checkKey(place, item.id)
 	const milestones = { ...p.milestones }
@@ -121,6 +126,7 @@ export function recordCheck(
 		standards: [...item.standards],
 		status,
 		source: `check:${key}`,
+		...(at === undefined ? {} : { at }),
 	}
 	// Replace today's entry for the same check rather than piling up repeats.
 	const entries = p.entries.filter((e) => !(e.source === entry.source && e.date === date))
@@ -158,6 +164,7 @@ export function recordLessonCheck(
 	correct: number,
 	total: number,
 	date = today(),
+	at?: string,
 ): Progress {
 	const status = statusFromScore(correct, total)
 	const entry: ProgressEntry = {
@@ -170,6 +177,7 @@ export function recordLessonCheck(
 		standards: [...lesson.standards],
 		status,
 		source: `lesson:${lesson.key}`,
+		...(at === undefined ? {} : { at }),
 	}
 	return { ...p, ...where(place), entries: [...p.entries, entry] }
 }

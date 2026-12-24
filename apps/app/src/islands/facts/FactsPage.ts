@@ -53,7 +53,11 @@ export class ReadTime extends Command.Service<ReadTime>()("facts/ReadTime", {
 const Asked = Schema.Struct({ id: Schema.String, right: Schema.Boolean, ms: Schema.Finite })
 const Kept = Schema.Record(
 	Schema.String,
-	Schema.Struct({ box: Schema.Finite, last: Schema.String }),
+	Schema.Struct({
+		box: Schema.Finite,
+		last: Schema.String,
+		at: Schema.optional(Schema.Finite),
+	}),
 )
 const Model = Schema.Struct({
 	round: Schema.NullOr(
