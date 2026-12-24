@@ -70,7 +70,7 @@ A moving game is data, never code: a `PlaySpec` (`packages/curriculum/src/play.t
 
 `PLAY_STYLES` are nine ready mixes, and each plays any lesson that has questions. `problemsWith` says in words what doesn't go together. In `apps/app/src/play`, `questions.ts` turns `ask` into rounds, `engine.ts` is the whole game as a pure simulation (`step(dt, input)`), `stage.ts` draws it, and touch, mouse, keys and the camera all become the same `Input`. **To add a block's choice**, add it to `play.ts` (its list, what it goes with, and its line in `PLAY_BLOCKS`, which is what agents read) and to `engine.ts`; `engine.test.ts` then plays it with every other block to the end.
 
-The camera (`camera.ts`, `bodies.ts`) runs a pose model kept in `apps/app/public/pose` on the device. No frame is recorded or sent. It loads only when someone turns the camera on, and every game also plays without it.
+The camera (`camera.ts`, `bodies.ts`) runs a pose model kept in `apps/app/public/pose` on the device. No frame is recorded or sent. It loads only when someone turns the camera on, goes off the moment they leave, and every game also plays without it. `bodies.ts` measures everybody by their own size and counts only what is meant: a resting, folded or scratching arm answers nothing, and neither does standing still. `motion.test.ts` plays drawn-up bodies through it, so add a case there with every change to it. Before a camera game the player is helped to a good spot, out loud; a raised hand or the button starts it. Played sitting down (`Settings.seated`), leaning, raised hands and ducking stand in for stepping, jumping and squatting.
 
 ## Data flow in detail
 

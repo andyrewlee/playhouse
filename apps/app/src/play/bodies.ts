@@ -2,9 +2,14 @@
  * From where people's joints are to what a game understands (engine.ts `Input`): hands, heroes and
  * whole moves. Pure, so it is tested with drawn-up bodies and no camera.
  *
- * Points are 0 to 1 across and down the camera's picture, not mirrored; the game is, like a mirror.
- * Each person is measured by their own size (shoulder to hip), so a small child near and a tall one
- * further off do the same moves.
+ * Joints come as 0 to 1 across and down the camera's picture, not mirrored; the game is, like a
+ * mirror. Everything here is measured in the person's own size (shoulders to hips), whatever the
+ * picture's shape, so a small child far off and a tall one close by do the same moves and reach the
+ * same places.
+ *
+ * Nothing counts unless it is meant. Arms that hang, rest on hips or a table, are folded or scratch a
+ * nose are not reaching; swaying is not stepping; hands that pass each other are not a clap; standing
+ * up is not a jump. `motion.test.ts` holds a case for each.
  */
 import type { Move, You } from "@playhouse/curriculum"
 import { HEIGHT, type Hand, type Input } from "./engine"
@@ -25,167 +30,336 @@ const LEFT_WRIST = 9
 const RIGHT_WRIST = 10
 const LEFT_HIP = 11
 const RIGHT_HIP = 12
+const LEFT_ANKLE = 15
+const RIGHT_ANKLE = 16
 
 const SURE = 0.3
 export const MOST_PLAYERS = 4
 /** A person may go unseen this long and still be the same player. */
 const FORGET_SECONDS = 1.5
 
+// Distances from here on are in body sizes, speeds in body sizes a second.
+
+/** How far a hand goes from the shoulders to reach each side, the top and the bottom of the game. */
+const REACH = { side: 1.15, up: 0.85, down: 0.65 }
+/** A hand this near its own hip is resting. It has to come a little further out to count again. */
+const AT_REST = { in: 0.55, out: 0.66 }
+/**
+ * In front of the body a hand may be pointing or may be fidgeting, so it has to stay longer, in
+ * seconds; and longer still at the face, where noses get scratched.
+ */
+const IN_FRONT = { side: 0.4, up: 0.75, down: 0.8, stay: 0.75 }
+const AT_FACE = { below: 0.12, near: 0.3, stay: 1.6 }
+const SWIPE_SPEED = 2.4
+/** A step to the side that takes the hero to the edge, and how much swaying is no step at all. */
+const STEP = { edge: 1.3, sway: 0.2 }
+const LEAN = { edge: 0.55, sway: 0.12 }
+/** Somebody who has stayed out of place this long stands there now. */
+const NEW_PLACE_SECONDS = 6
+const CLAP = { apart: 0.9, together: 0.42, speed: 3 }
+
+/** How well the camera sees the players, for the set-up check: what to do about it, or "good". */
+export type Fit = "nobody" | "back" | "closer" | "middle" | "hands" | "good"
+
 const clamp = (v: number, lo: number, hi: number) => Math.max(lo, Math.min(hi, v))
-/** The middle of the picture fills the screen: nobody can reach its very edges. */
-const spread = (v: number, from: number, to: number) => clamp((v - from) / (to - from), 0, 1)
+const away = (a: Point, b: Point) => Math.hypot(a.x - b.x, a.y - b.y)
+
+interface Point {
+	readonly x: number
+	readonly y: number
+}
+
+interface Arm {
+	/** From the middle of the shoulders, in body sizes, and right is the screen's right. */
+	x: number
+	y: number
+	speed: number
+	resting: boolean
+	/** How far it has swung out in the open since it was last slow. */
+	swing: number
+}
 
 interface Body {
 	readonly player: number
 	seen: number
-	/** The middle of the shoulders, smoothed. */
+	/** The middle of the shoulders, smoothed, in picture heights, and how fast it goes. */
 	x: number
 	y: number
+	vx: number
+	/** Up is more, in body sizes a second. */
+	rising: number
+	/** When it last went up fast. */
+	rose: number
+	/** Where they stood when the game began. */
+	home: number
 	/** Where they stand when nothing is happening. */
 	restX: number
 	restY: number
-	/** Shoulders to hips. */
+	/** The lower ankle, when standing. */
+	floor: number | null
+	/** When the feet were last well apart, one up and one down, as in running. */
+	strode: number
+	landed: number
 	size: number
-	hands: Map<string, { x: number; y: number; speed: number }>
+	arms: Map<"l" | "r", Arm>
+	/** Up and down for flying: kept while the hands are only passing. */
+	height: number
 	/** The moves they are in the middle of: each counts once, until they come back from it. */
 	doing: Set<Move>
-	/** Hands have been apart since the last clap. */
-	apart: boolean
+	/** The hands on their way together: which way apart they were, and how fast they have closed. */
+	clap: { readonly from: Point; fastest: number; gap: number; middle: Point } | null
 	lowSince: number | null
+	busySince: number | null
+	headUp: number
+	raisedSince: number | null
+}
+
+export interface BodiesOptions {
+	readonly you: You
+	readonly most?: number
+	/** Playing in a chair: leaning is stepping, both hands up is jumping, ducking is squatting. */
+	readonly seated?: boolean
 }
 
 export class Bodies {
+	/** How well the players can be seen. */
+	fit: Fit = "nobody"
+	/** Seconds that somebody has held a hand up high. */
+	raised = 0
 	private bodies: Body[] = []
 	private last: number | null = null
+	private readonly you: You
+	private readonly most: number
+	private readonly seated: boolean
 
-	constructor(
-		private readonly you: You,
-		private readonly most = MOST_PLAYERS,
-	) {}
+	constructor({ you, most = MOST_PLAYERS, seated = false }: BodiesOptions) {
+		this.you = you
+		this.most = most
+		this.seated = seated
+	}
 
 	get players(): number {
 		return this.bodies.length
 	}
 
-	/** What everybody in the picture is doing at `time` (seconds). `width` is the game's. */
-	read(poses: readonly Pose[], time: number, width: number): Input {
+	/** Where everybody is now is where they start from. */
+	settle(): void {
+		for (const body of this.bodies) {
+			body.home = body.restX = body.x
+			body.restY = body.y
+		}
+	}
+
+	/**
+	 * What everybody in the picture is doing at `time` (seconds). `width` is the game's, and `aspect`
+	 * the picture's width over its height.
+	 */
+	read(poses: readonly Pose[], time: number, width: number, aspect = 4 / 3): Input {
 		const dt = clamp(this.last === null ? 1 / 30 : time - this.last, 1 / 120, 0.25)
 		this.last = time
 		const hands: Hand[] = []
 		const heroes: Input["heroes"][number][] = []
 		const moves: Move[] = []
-		const free = new Set(this.bodies)
-		for (const pose of poses) {
-			const torso = measure(pose)
-			if (torso === undefined) continue
-			const body = this.match(torso, free, time)
-			if (body === undefined) continue
-			free.delete(body)
-			body.seen = time
-			const near = 1 - Math.exp(-dt * 14)
-			body.x += (torso.x - body.x) * near
-			body.y += (torso.y - body.y) * near
-			body.size += (torso.size - body.size) * (1 - Math.exp(-dt * 3))
-			const found = this.moves(body, pose, time)
-			// where they rest follows them slowly, and not at all in the middle of a move
-			const settle = found.busy ? 0 : 1 - Math.exp(-dt * 0.7)
-			body.restX += (body.x - body.restX) * settle
-			body.restY += (body.y - body.restY) * (body.y > body.restY ? settle : settle * 0.5)
-			moves.push(...found.fresh)
-			for (const [name, index] of [
-				["l", LEFT_WRIST],
-				["r", RIGHT_WRIST],
-			] as const) {
-				const wrist = pose[index]
-				const id = `${body.player}${name}`
-				if (wrist === undefined || wrist.score < SURE) {
-					body.hands.delete(id)
-					continue
-				}
-				const to = {
-					x: spread(1 - wrist.x, 0.08, 0.92) * width,
-					y: spread(wrist.y, 0.06, 0.8) * HEIGHT,
-				}
-				const had = body.hands.get(id)
-				const hand = had ?? { ...to, speed: 0 }
-				const follow = 1 - Math.exp(-dt * 20)
-				const next = {
-					x: hand.x + (to.x - hand.x) * follow,
-					y: hand.y + (to.y - hand.y) * follow,
-				}
-				const speed = Math.hypot(next.x - hand.x, next.y - hand.y) / dt
-				body.hands.set(id, { ...next, speed })
-				if (this.you === "hands") hands.push({ id, ...next, speed, by: "body", tap: false })
+		const fits: Fit[] = []
+		this.raised = 0
+		const people = poses.flatMap((pose) => {
+			const person = measure(pose, aspect)
+			return person === undefined ? [] : [person]
+		})
+		for (const [person, body] of this.match(people, time)) {
+			this.follow(body, person, dt, time)
+			const room = {
+				left: (aspect - body.x) / body.size,
+				right: body.x / body.size,
+				up: (body.y - 0.02) / body.size,
+				down: (0.98 - body.y) / body.size,
 			}
-			if (this.you === "slide")
-				heroes.push({ player: body.player, x: spread(1 - body.x, 0.18, 0.82) })
-			else if (this.you === "steer") heroes.push({ player: body.player, ...steering(body, pose) })
+			for (const side of ["l", "r"] as const) {
+				const was = body.arms.get(side)
+				const arm = this.arm(body, person, side, dt)
+				if (arm === undefined || this.you !== "hands") continue
+				const front = inFront(arm)
+				// both in front of the body: folded, clasped, or behind the head
+				const other = body.arms.get(side === "l" ? "r" : "l")
+				if (arm.resting || (front && other !== undefined && !other.resting && inFront(other)))
+					continue
+				const at = (p: Point) => onScreen(p, room, width)
+				const here = at(arm)
+				hands.push({
+					id: `${body.player}${side}`,
+					...here,
+					from: was === undefined ? here : at(was),
+					speed: arm.speed * (width / (2 * REACH.side)),
+					by: "body",
+					tap: false,
+					swipe: arm.speed > SWIPE_SPEED && (!front || arm.swing > 0.5),
+					stay: atFace(arm, person) ? AT_FACE.stay : front ? IN_FRONT.stay : undefined,
+				})
+			}
+			const fresh = this.moves(body, person, time, dt)
+			moves.push(...fresh)
+			if (this.you === "slide") heroes.push({ player: body.player, x: this.across(body, room) })
+			else if (this.you === "steer")
+				heroes.push({ player: body.player, x: this.across(body, room), y: flying(body) })
 			else if (this.you === "hop")
-				heroes.push({ player: body.player, jump: found.fresh.includes("jump") })
+				heroes.push({
+					player: body.player,
+					jump: fresh.includes(this.seated ? "hands-up" : "jump"),
+				})
+			fits.push(this.fitOf(body, person, room))
+			if (body.raisedSince !== null) this.raised = Math.max(this.raised, time - body.raisedSince)
 		}
 		this.bodies = this.bodies.filter((body) => time - body.seen < FORGET_SECONDS)
+		// one person in a good place is enough to play
+		this.fit = fits.includes("good") ? "good" : (fits[0] ?? "nobody")
 		return { hands, heroes, moves: this.you === "body" ? moves : [] }
 	}
 
-	/** The player this is, by where they were; or a new one, while there is room. */
-	private match(torso: Torso, free: ReadonlySet<Body>, time: number): Body | undefined {
-		let best: Body | undefined
-		let near = 0.3
-		for (const body of free) {
-			const away = Math.hypot(body.x - torso.x, body.y - torso.y)
-			if (away < near) {
-				best = body
-				near = away
+	/** Who is who: each person is the player nearest to where that player was going, or a new one. */
+	private match(people: readonly Person[], time: number): [Person, Body][] {
+		const pairs = people
+			.flatMap((person) =>
+				this.bodies.map((body) => {
+					const gone = Math.min(time - body.seen, 0.4)
+					const far = away(person, { x: body.x + body.vx * gone, y: body.y })
+					return { person, body, far }
+				}),
+			)
+			.filter(({ body, far }) => far < Math.max(0.15, body.size * 2))
+			.toSorted((a, b) => a.far - b.far)
+		const out = new Map<Person, Body>()
+		const taken = new Set<Body>()
+		for (const { person, body } of pairs) {
+			if (out.has(person) || taken.has(body)) continue
+			out.set(person, body)
+			taken.add(body)
+		}
+		for (const person of people) {
+			if (out.has(person) || this.bodies.length >= this.most) continue
+			const numbers = new Set(this.bodies.map((body) => body.player))
+			const player = Array.from({ length: this.most }, (_, i) => i).find((i) => !numbers.has(i))!
+			const { x, y, size } = person
+			const body: Body = {
+				player,
+				seen: time,
+				x,
+				y,
+				size,
+				vx: 0,
+				rising: 0,
+				rose: -Infinity,
+				home: x,
+				restX: x,
+				restY: y,
+				floor: person.ankles === null ? null : Math.max(...person.ankles),
+				strode: -Infinity,
+				landed: -Infinity,
+				arms: new Map(),
+				height: 1,
+				doing: new Set(),
+				clap: null,
+				lowSince: null,
+				busySince: null,
+				headUp: person.head,
+				raisedSince: null,
 			}
+			this.bodies.push(body)
+			out.set(person, body)
 		}
-		if (best) return best
-		if (this.bodies.length >= this.most) return undefined
-		const taken = new Set(this.bodies.map((body) => body.player))
-		const player = Array.from({ length: this.most }, (_, i) => i).find((i) => !taken.has(i))!
-		const body: Body = {
-			player,
-			seen: time,
-			...torso,
-			restX: torso.x,
-			restY: torso.y,
-			hands: new Map(),
-			doing: new Set(),
-			apart: false,
-			lowSince: null,
-		}
-		this.bodies.push(body)
-		return body
+		return [...out]
 	}
 
-	private moves(body: Body, pose: Pose, time: number): { fresh: Move[]; busy: boolean } {
+	private follow(body: Body, person: Person, dt: number, time: number): void {
+		body.seen = time
+		const near = 1 - Math.exp(-dt * 18)
+		const [x, y] = [body.x, body.y]
+		body.x += (person.x - x) * near
+		body.y += (person.y - y) * near
+		body.vx = (body.x - x) / dt
+		body.rising = (y - body.y) / body.size / dt
+		if (body.rising > 1) body.rose = time
+		// bending over makes somebody look shorter for a while; they are as big as when they stand
+		const low = body.lowSince !== null || (body.restY - body.y) / body.size < -0.12
+		const rate = person.size > body.size ? 3 : low ? 0 : 0.6
+		body.size += (person.size - body.size) * (1 - Math.exp(-dt * rate))
+	}
+
+	private arm(body: Body, person: Person, side: "l" | "r", dt: number): Arm | undefined {
+		const wrist = person.wrists[side]
+		if (wrist === null) {
+			body.arms.delete(side)
+			return undefined
+		}
+		const to = { x: (body.x - wrist.x) / body.size, y: (wrist.y - body.y) / body.size }
+		const hip = { x: side === "l" ? -0.22 : 0.22, y: 1 }
+		const had = body.arms.get(side)
+		// steady when slow, quick when quick
+		const fast = had === undefined ? 0 : away(to, had) / dt
+		const near = 1 - Math.exp(-dt * clamp(10 + fast * 4, 10, 45))
+		const x = had === undefined ? to.x : had.x + (to.x - had.x) * near
+		const y = had === undefined ? to.y : had.y + (to.y - had.y) * near
+		const speed = had === undefined ? 0 : away({ x, y }, had) / dt
+		const resting =
+			away({ x, y }, hip) < (had?.resting === false ? AT_REST.in : AT_REST.out) || y > 0.85
+		const open = !resting && !inFront({ x, y })
+		const swing = speed < 1 ? 0 : (had?.swing ?? 0) + (open ? speed * dt : 0)
+		const arm = { x, y, speed, resting, swing }
+		body.arms.set(side, arm)
+		return arm
+	}
+
+	/** Where stepping (or leaning) has taken the hero, 0 to 1. The edges are never out of the picture. */
+	private across(body: Body, room: Room): number {
+		const { edge, sway } = this.seated ? LEAN : STEP
+		const right = (body.home - body.x) / body.size
+		const far = right > 0 ? room.right + right : room.left - right
+		const reach = clamp(far - 0.5, sway + 0.25, edge)
+		const gone = clamp((Math.abs(right) - sway) / (reach - sway), 0, 1)
+		return 0.5 + (Math.sign(right) * gone) / 2
+	}
+
+	private fitOf(body: Body, person: Person, room: Room): Fit {
+		const standing = !this.seated && (this.you === "hop" || this.you === "body")
+		if (body.size > 0.38 || room.up < 0.95 || (standing && !person.hips)) return "back"
+		if (body.size < 0.06) return "closer"
+		if (Math.min(room.left, room.right) < 0.9) return "middle"
+		if (person.wrists.l === null && person.wrists.r === null) return "hands"
+		return "good"
+	}
+
+	/** The whole moves that have just been made. */
+	private moves(body: Body, person: Person, time: number, dt: number): Move[] {
+		const { l, r } = person.wrists
+		const above = (wrist: Point | null) =>
+			wrist !== null && (person.nose.y - wrist.y) / body.size > 0.12
+		if (above(l) || above(r)) body.raisedSince ??= time
+		else body.raisedSince = null
+
 		const up = (body.restY - body.y) / body.size
 		// mirrored: the child's own right is the screen's right
 		const right = (body.restX - body.x) / body.size
-		const left = pose[LEFT_WRIST]
-		const other = pose[RIGHT_WRIST]
-		const nose = pose[NOSE]
-		const wrists = sure(left) && sure(other)
-		const high = wrists && sure(nose) && left.y < nose.y && other.y < nose.y
-		const gap = wrists ? Math.hypot(left.x - other.x, left.y - other.y) / body.size : Infinity
-		if (wrists && gap > 0.9) body.apart = true
-		const clapped = body.apart && gap < 0.4 && !high
-		if (clapped) body.apart = false
-		if (up < -0.38) body.lowSince ??= time
-		else if (up > -0.2) body.lowSince = null
+		const [far, home] = this.seated ? [0.35, 0.18] : [0.6, 0.35]
+		// landing bends the knees a little, which is no squat
+		if (body.doing.has("jump")) body.landed = time
+		const deep = time - body.landed < 0.5 ? 0.55 : 0.36
+		const duck = body.headUp - person.head
+		if (this.seated ? duck > 0.16 || up < -0.25 : up < -deep) body.lowSince ??= time
+		else if (this.seated ? duck < 0.08 && up > -0.12 : up > -0.2) body.lowSince = null
+		const high = above(l) && above(r)
 		const now: Partial<Record<Move, boolean>> = {
-			jump: up > 0.2,
+			jump: !this.seated && this.jumping(body, person, up, time),
 			squat: body.lowSince !== null && time - body.lowSince > 0.2,
-			left: right < -0.6,
-			right: right > 0.6,
+			left: right < -far,
+			right: right > far,
 			"hands-up": high,
-			clap: clapped,
+			clap: this.clapping(body, person, dt),
 		}
 		// come back most of the way before the same move counts again
 		const over: Partial<Record<Move, boolean>> = {
 			jump: up < 0.08,
-			squat: up > -0.2,
-			left: right > -0.35,
-			right: right < 0.35,
+			squat: body.lowSince === null,
+			left: right > -home,
+			right: right < home,
 			"hands-up": !high,
 			clap: true,
 		}
@@ -198,38 +372,152 @@ export class Bodies {
 				fresh.push(move)
 			}
 		}
-		const busy = up > 0.08 || up < -0.2 || Math.abs(right) > 0.35
-		return { fresh, busy }
+
+		// where they rest follows them slowly, and not at all in the middle of a move
+		const busy = up > 0.08 || up < -0.15 || Math.abs(right) > home || body.lowSince !== null
+		if (busy) body.busySince ??= time
+		else body.busySince = null
+		const moved = body.busySince !== null && time - body.busySince > NEW_PLACE_SECONDS
+		const settle = moved ? 1 - Math.exp(-dt * 4) : busy ? 0 : 1 - Math.exp(-dt * 0.7)
+		body.restX += (body.x - body.restX) * settle
+		// down slowly, or a slow squat would take the resting place with it
+		body.restY += (body.y - body.restY) * (body.y > body.restY && !moved ? settle * 0.3 : settle)
+		if (!busy || moved) body.headUp += (person.head - body.headUp) * settle
+		if (person.ankles !== null) {
+			const floor = Math.max(...person.ankles)
+			body.floor =
+				body.floor === null ? floor : body.floor + (floor - body.floor) * (up > 0.08 ? 0 : 0.15)
+		}
+		return fresh
+	}
+
+	/** Up fast, and both feet with it. Standing up, tiptoes, waving and running are none of them. */
+	private jumping(body: Body, person: Person, up: number, time: number): boolean {
+		if (person.ankles !== null) {
+			const [a, b] = person.ankles
+			if (Math.abs(a - b) / body.size > 0.25) body.strode = time
+		}
+		if (time - body.rose > 0.25 || time - body.strode < 0.35) return false
+		if (person.ankles === null || body.floor === null) return up > 0.3
+		const [a, b] = person.ankles
+		const lifted = (body.floor - Math.max(a, b)) / body.size
+		return up > 0.17 && lifted > 0.07
+	}
+
+	/** Hands that were apart come together fast and stop there, the same way round as they were. */
+	private clapping(body: Body, person: Person, dt: number): boolean {
+		const { l, r } = person.wrists
+		if (l === null || r === null) {
+			body.clap = null
+			return false
+		}
+		const gap = away(l, r) / body.size
+		const way = { x: (r.x - l.x) / body.size, y: (r.y - l.y) / body.size }
+		const middle = { x: (l.x + r.x) / 2, y: (l.y + r.y) / 2 }
+		if (gap > CLAP.apart) {
+			body.clap = { from: { x: way.x / gap, y: way.y / gap }, fastest: 0, gap, middle }
+			return false
+		}
+		const { clap } = body
+		if (clap === null) return false
+		const closing = (clap.gap - gap) / dt
+		const going = away(middle, clap.middle) / body.size / dt
+		clap.gap = gap
+		clap.middle = middle
+		clap.fastest = Math.max(clap.fastest, closing)
+		if (gap > CLAP.together) return false
+		const same = way.x * clap.from.x + way.y * clap.from.y > gap * 0.5
+		// on their way past each other, not together
+		if (!same && gap > 0.12) {
+			body.clap = null
+			return false
+		}
+		if (closing > Math.max(0.8, clap.fastest * 0.3) || going > 2) return false
+		body.clap = null
+		// beside the body or over the head, hands only pass
+		const at = (middle.y - body.y) / body.size
+		return clap.fastest > CLAP.speed && at > -0.5 && at < 0.75
 	}
 }
 
-interface Torso {
-	readonly x: number
-	readonly y: number
-	readonly size: number
+interface Room {
+	readonly left: number
+	readonly right: number
+	readonly up: number
+	readonly down: number
 }
 
-const sure = (joint: Joint | undefined): joint is Joint =>
-	joint !== undefined && joint.score >= SURE
+/** Where a hand is in the game. Somebody too near the edge of the picture need not reach out of it. */
+function onScreen(arm: Point, room: Room, width: number): Point {
+	const far = (want: number, have: number) => clamp(have - 0.05, want / 2, want)
+	const side = far(REACH.side, arm.x < 0 ? room.left : room.right)
+	const up = far(REACH.up, room.up)
+	const down = far(REACH.down, room.down)
+	return {
+		x: clamp(0.5 + arm.x / (2 * side), 0, 1) * width,
+		y: clamp((arm.y + up) / (up + down), 0, 1) * HEIGHT,
+	}
+}
 
-function measure(pose: Pose): Torso | undefined {
-	const [ls, rs, lh, rh] = [LEFT_SHOULDER, RIGHT_SHOULDER, LEFT_HIP, RIGHT_HIP].map((i) => pose[i])
-	if (!sure(ls) || !sure(rs)) return undefined
+const inFront = (arm: Point) =>
+	Math.abs(arm.x) < IN_FRONT.side && arm.y > -IN_FRONT.up && arm.y < IN_FRONT.down
+
+/** The wrist is a little below the fingers that scratch the nose. */
+const atFace = (arm: Point, { face }: Person) =>
+	away(arm, { x: face.x, y: face.y + AT_FACE.below }) < AT_FACE.near
+
+/** Flying up and down: as high as the hands that are held out, and down when none is. */
+function flying(body: Body): number {
+	const arms = [...body.arms.values()]
+	const out = arms.filter((arm) => !arm.resting && !inFront(arm))
+	if (out.length > 0)
+		body.height = clamp((sum(out.map((arm) => arm.y)) / out.length + 0.95) / 1.6, 0, 1)
+	else if (arms.every((arm) => arm.resting)) body.height = 1
+	return body.height
+}
+const sum = (all: readonly number[]) => all.reduce((a, b) => a + b, 0)
+
+/** One person's joints, in picture heights. */
+interface Person extends Point {
+	/** Shoulders to hips. */
+	readonly size: number
+	readonly wrists: { readonly l: Point | null; readonly r: Point | null }
+	readonly nose: Point
+	/** The nose from the shoulders, in body sizes, mirrored as arms are. */
+	readonly face: Point
+	/** How far the nose is above the shoulders, in body sizes. */
+	readonly head: number
+	readonly hips: boolean
+	readonly ankles: readonly [number, number] | null
+}
+
+function measure(pose: Pose, aspect: number): Person | undefined {
+	const joint = (index: number): Point | null => {
+		const found = pose[index]
+		return found !== undefined && found.score >= SURE ? { x: found.x * aspect, y: found.y } : null
+	}
+	const [ls, rs] = [joint(LEFT_SHOULDER), joint(RIGHT_SHOULDER)]
+	if (ls === null || rs === null) return undefined
+	const [lh, rh] = [joint(LEFT_HIP), joint(RIGHT_HIP)]
 	const x = (ls.x + rs.x) / 2
 	const y = (ls.y + rs.y) / 2
 	// hips can be under a table: shoulders alone give a size good enough
-	const size =
-		sure(lh) && sure(rh)
-			? Math.hypot((lh.x + rh.x) / 2 - x, (lh.y + rh.y) / 2 - y)
-			: Math.hypot(ls.x - rs.x, ls.y - rs.y) * 1.3
-	return size < 0.04 ? undefined : { x, y, size }
-}
-
-/** Flying: step to the side to go across, raise your arms to go up. */
-function steering(body: Body, pose: Pose): { x: number; y?: number } {
-	const wrists = [pose[LEFT_WRIST], pose[RIGHT_WRIST]].filter(sure)
-	const x = spread(1 - body.x, 0.18, 0.82)
-	if (wrists.length === 0) return { x }
-	const y = wrists.reduce((sum, wrist) => sum + wrist.y, 0) / wrists.length
-	return { x, y: spread((y - body.y) / body.size, -1, 0.9) }
+	const hips = lh !== null && rh !== null
+	const size = hips
+		? away({ x: (lh.x + rh.x) / 2, y: (lh.y + rh.y) / 2 }, { x, y })
+		: away(ls, rs) * 1.4
+	if (size < 0.03) return undefined
+	const nose = joint(NOSE) ?? { x, y: y - size * 0.5 }
+	const [la, ra] = [joint(LEFT_ANKLE), joint(RIGHT_ANKLE)]
+	return {
+		x,
+		y,
+		size,
+		wrists: { l: joint(LEFT_WRIST), r: joint(RIGHT_WRIST) },
+		nose,
+		face: { x: (x - nose.x) / size, y: (nose.y - y) / size },
+		head: (y - nose.y) / size,
+		hips,
+		ankles: la !== null && ra !== null ? [la.y, ra.y] : null,
+	}
 }

@@ -63,9 +63,10 @@ export async function look(
 }
 
 export interface Seeing {
-	/** The people in the newest picture, once there is a new one. */
+	/** The people in the newest picture, once there is a new one. Fails when the camera is taken away. */
 	readonly next: () => Promise<Pose[]>
-	readonly stop: () => void
+	/** The picture's width over its height, which changes when a tablet is turned. */
+	readonly aspect: () => number
 }
 
 export type CameraTrouble = "none" | "no" | "slow"
@@ -78,8 +79,13 @@ const soon = <A>(work: Promise<A>): Promise<A> =>
 		new Promise<never>((_, reject) => setTimeout(() => reject(new Error("slow")), PATIENCE_MS)),
 	])
 
-/** Turns the camera on into `video` and gets the tracker ready. Fails with a `CameraTrouble`. */
-export async function openCamera(video: HTMLVideoElement): Promise<Seeing> {
+/**
+ * Turns the camera on into `video` and gets the tracker ready. Fails with a `CameraTrouble`.
+ *
+ * The camera goes off the moment `leave` says so, even while the tracker is still loading: nobody
+ * who has left a game should find its light on.
+ */
+export async function openCamera(video: HTMLVideoElement, leave: AbortSignal): Promise<Seeing> {
 	const devices = navigator.mediaDevices as MediaDevices | undefined
 	if (devices?.getUserMedia === undefined) throw new Error("none" satisfies CameraTrouble)
 	const media = await devices
@@ -92,21 +98,33 @@ export async function openCamera(video: HTMLVideoElement): Promise<Seeing> {
 		for (const track of media.getTracks()) track.stop()
 		video.srcObject = null
 	}
+	if (leave.aborted) {
+		stop()
+		throw new Error("none" satisfies CameraTrouble)
+	}
+	leave.addEventListener("abort", stop, { once: true })
+	const gone = new Promise<never>((_, reject) => {
+		const end = () => reject(new Error("none" satisfies CameraTrouble))
+		for (const track of media.getTracks()) track.addEventListener("ended", end, { once: true })
+		leave.addEventListener("abort", end, { once: true })
+	})
+	gone.catch(() => {})
 	try {
 		video.srcObject = media
 		await video.play()
-		const model = await soon(tracker())
+		const model = await Promise.race([gone, soon(tracker())])
 		// the first look is slow (the tracker sets itself up), so it is done before the game starts
 		await soon(look(model, video, video.videoWidth, video.videoHeight))
 		return {
 			next: async () => {
-				await new Promise<void>((resolve) => {
+				const drawn = new Promise<void>((resolve) => {
 					if ("requestVideoFrameCallback" in video) video.requestVideoFrameCallback(() => resolve())
 					else requestAnimationFrame(() => resolve())
 				})
+				await Promise.race([gone, drawn])
 				return look(model, video, video.videoWidth, video.videoHeight)
 			},
-			stop,
+			aspect: () => (video.videoHeight > 0 ? video.videoWidth / video.videoHeight : 4 / 3),
 		}
 	} catch {
 		stop()

@@ -94,6 +94,7 @@ function choose(game: Play, tick: number, by: "pointer" | "body"): Input {
 					y: goal.y,
 					by,
 					speed: 1500,
+					swipe: true,
 					tap: by === "pointer" && tick % 20 === 0,
 				},
 			],

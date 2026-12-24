@@ -11,8 +11,8 @@ import type { Move, PlaySpec } from "@playhouse/curriculum"
 import { Effect, Queue, Schema, Stream } from "effect"
 import { Mount } from "effect/ui"
 import type { Visual } from "../engine/types"
-import { Bodies } from "./bodies"
-import type { CameraTrouble, Seeing } from "./camera"
+import { Bodies, type Fit } from "./bodies"
+import type { CameraTrouble } from "./camera"
 import { HEIGHT, Play, type Hand, type Input, type PlayEvent } from "./engine"
 import type { Question } from "./questions"
 
@@ -56,6 +56,10 @@ export type StageReport =
 	| { readonly _tag: "Happened"; readonly event: PlayEvent }
 	/** With the camera: whether anybody is in the picture. */
 	| { readonly _tag: "Saw"; readonly anybody: boolean }
+	/** Before a camera game: how well the players can be seen. */
+	| { readonly _tag: "Fitted"; readonly fit: Fit }
+	/** The check is over, and the game begins. */
+	| { readonly _tag: "Began" }
 	| { readonly _tag: "Trouble"; readonly trouble: CameraTrouble }
 
 export const snapOf = (play: Play): Snap => {
@@ -101,12 +105,21 @@ const ARROWS: Readonly<Record<string, readonly [number, number]>> = {
 	ArrowUp: [0, -1],
 	ArrowDown: [0, 1],
 }
-const KEY_MOVES: Readonly<Record<string, Move>> = {
-	ArrowLeft: "left",
-	ArrowRight: "right",
-	ArrowUp: "jump",
-	ArrowDown: "squat",
+/** The moves a key stands for: the first of them that the question has. */
+const KEY_MOVES: Readonly<Record<string, readonly Move[]>> = {
+	ArrowLeft: ["left"],
+	ArrowRight: ["right"],
+	ArrowUp: ["jump", "hands-up"],
+	ArrowDown: ["squat", "clap"],
 }
+/** A look this old says nothing about where anybody is now. */
+const STALE_SECONDS = 0.6
+/** How long a place in front of the camera must be good, or not, before the check says so. */
+const SURE_SECONDS = 0.7
+const RAISED_SECONDS = 0.6
+const TELL_AGAIN_SECONDS = 9
+/** A game played by touch goes on this long after a touch, whoever the camera sees. */
+const TOUCHED_SECONDS = 20
 
 export const Stage = Mount.makeStream(
 	"play/Stage",
@@ -117,9 +130,13 @@ export const Stage = Mount.makeStream(
 			seed: Schema.Finite,
 			calm: Schema.Boolean,
 			camera: Schema.Boolean,
+			/** Played in a chair. */
+			seated: Schema.Boolean,
+			/** With the camera: the players have been checked already, in the game before. */
+			checked: Schema.Boolean,
 		},
 	},
-	(node: HTMLElement, { spec, questions, seed, calm, camera }) =>
+	(node: HTMLElement, { spec, questions, seed, calm, camera, seated, checked }) =>
 		Stream.callback<StageReport>(
 			Effect.fnUntraced(function* (queue) {
 				const send = (report: StageReport) => {
@@ -130,7 +147,7 @@ export const Stage = Mount.makeStream(
 					return box.height > 0 ? Math.max(420, (HEIGHT * box.width) / box.height) : 1600
 				}
 				const still = globalThis.matchMedia?.("(prefers-reduced-motion: reduce)").matches ?? false
-				const play = new Play({ spec, questions, seed, width: wide(), calm: calm || still })
+				const play = new Play({ spec, questions, seed, width: wide(), calm: calm || still, seated })
 
 				// ---- touch, mouse and keys
 				type Finger = Hand & { at: number; done: boolean }
@@ -156,7 +173,10 @@ export const Stage = Mount.makeStream(
 					return true
 				}
 				const down = (e: PointerEvent) => {
-					if (e.button > 0 || press(e)) return
+					if (e.button > 0) return
+					touched = performance.now() / 1000
+					// the button that skips the check is the page's to press
+					if (!began || press(e)) return
 					const at = point(e)
 					aimed = at
 					if (play.you === "hop") jump = true
@@ -195,22 +215,29 @@ export const Stage = Mount.makeStream(
 				}
 				/** Pressed without a pointer: a keyboard, a switch or a screen reader. */
 				const click = (e: MouseEvent) => {
+					if (named(e, "data-begin") !== null) return begin()
 					if (e.detail !== 0) return
+					touched = performance.now() / 1000
 					const key = named(e, "data-act")
 					if (key !== null) play.act(key)
 					else press(e)
 				}
 				const keydown = (e: KeyboardEvent) => {
 					const typed = (e.target as Element | null)?.closest?.("input, textarea, select")
-					if (typed || e.metaKey || e.ctrlKey || e.altKey) return
+					if (!began || typed || e.metaKey || e.ctrlKey || e.altKey) return
 					const onButton = (e.target as Element | null)?.closest?.("button") != null
 					const jumps = e.key === "ArrowUp" || (e.key === " " && !onButton)
 					if (play.you === "hop" && jumps) jump = true
 					else if (play.you === "body" && e.key in KEY_MOVES && !e.repeat)
-						moves.push(KEY_MOVES[e.key]!)
+						moves.push(
+							KEY_MOVES[e.key]!.find((each) =>
+								play.options.some((option) => option.move === each),
+							) ?? KEY_MOVES[e.key]![0]!,
+						)
 					else if ((play.you === "slide" || play.you === "steer") && e.key in ARROWS)
 						keys.add(e.key)
 					else return
+					touched = performance.now() / 1000
 					e.preventDefault()
 				}
 				const keyup = (e: KeyboardEvent) => {
@@ -218,39 +245,77 @@ export const Stage = Mount.makeStream(
 				}
 
 				// ---- the camera
-				let seeing: Seeing | null = null
+				const leave = yield* Effect.abortSignal
+				const bodies = new Bodies({ you: play.you, seated })
 				let seen: Input | null = null
+				let seenAt = 0
 				let anybody: boolean | null = null
+				let touched = -Infinity
 				let over = false
+
+				// ---- the check before a camera game: can everybody be seen, and is somebody ready?
+				let began = !camera
+				let fit: Fit | null = null
+				let told = 0
+				let next: { fit: Fit; since: number } = { fit: "nobody", since: 0 }
+				const begin = () => {
+					if (began) return
+					began = true
+					bodies.settle()
+					send({ _tag: "Began" })
+				}
+				const check = (time: number) => {
+					if (bodies.fit !== next.fit) next = { fit: bodies.fit, since: time }
+					const sure = time - next.since > SURE_SECONDS
+					if (checked ? sure && next.fit === "good" : bodies.raised > RAISED_SECONDS) return begin()
+					if (sure && (next.fit !== fit || time - told > TELL_AGAIN_SECONDS)) {
+						fit = next.fit
+						told = time
+						send({ _tag: "Fitted", fit })
+					}
+				}
+				const saw = (now: boolean) => {
+					if (now === anybody) return
+					anybody = now
+					send({ _tag: "Saw", anybody: now })
+				}
 				const watch = async () => {
 					const video = node.querySelector<HTMLVideoElement>("video[data-camera]")
 					if (!video) throw new Error("none")
 					const { openCamera } = await import("./camera")
-					const opened = await openCamera(video)
-					if (over) return opened.stop()
-					seeing = opened
-					const bodies = new Bodies(play.you)
-					let alone = 0
+					const opened = await openCamera(video, leave)
 					while (!over) {
+						const poses = await opened.next()
 						const time = performance.now() / 1000
-						const input = bodies.read(await opened.next(), time, play.width)
-						if (bodies.players > 0) alone = time
-						if (seen === null || time - alone < 1) {
-							const waiting = seen?.moves ?? []
-							const jumped = new Set(seen?.heroes.filter((h) => h.jump).map((h) => h.player))
-							// a move made since the last frame isn't lost to a newer look
-							seen = {
-								hands: input.hands,
-								moves: [...waiting, ...input.moves],
-								heroes: input.heroes.map((h) => (jumped.has(h.player) ? { ...h, jump: true } : h)),
-							}
-						} else seen = { hands: [], heroes: [], moves: [] }
-						const now = bodies.players > 0
-						if (now !== anybody) {
-							anybody = now
-							send({ _tag: "Saw", anybody: now })
+						const input = bodies.read(poses, time, play.width, opened.aspect())
+						const waiting = seen?.moves ?? []
+						const jumped = new Set(seen?.heroes.filter((h) => h.jump).map((h) => h.player))
+						// a move made since the last frame isn't lost to a newer look
+						seen = {
+							hands: input.hands,
+							moves: [...waiting, ...input.moves],
+							heroes: input.heroes.map((h) => (jumped.has(h.player) ? { ...h, jump: true } : h)),
 						}
+						seenAt = time
+						saw(bodies.players > 0)
+						if (!began) check(time)
 					}
+				}
+
+				// ---- the screen stays on: nobody touches it in a camera game
+				let awake: WakeLockSentinel | null = null
+				const stayAwake = () => {
+					if (!camera || over || document.visibilityState === "hidden") return
+					const lock = (navigator as { wakeLock?: WakeLock }).wakeLock
+					lock
+						?.request("screen")
+						.then((held) => {
+							if (over) return held.release()
+							awake = held
+							return undefined
+						})
+						// it is only a kindness: a device that says no plays the same
+						.catch(() => {})
 				}
 
 				// ---- the frames
@@ -316,8 +381,15 @@ export const Stage = Mount.makeStream(
 					frame = requestAnimationFrame(tick)
 					const dt = Math.max(0, (now - before) / 1000)
 					before = now
+					const time = now / 1000
+					if (camera && seen !== null && time - seenAt > STALE_SECONDS) {
+						// the camera has stopped sending: nobody's hands are still where they were
+						seen = null
+						saw(false)
+						place([])
+					}
 					// with the camera, the game waits until somebody is there to play it
-					if (camera && !anybody && fingers.size === 0) return
+					if (!began || (camera && !anybody && time - touched > TOUCHED_SECONDS)) return
 					play.resize(wide())
 					const input = inputNow(dt)
 					for (const event of play.step(dt, input)) send({ _tag: "Happened", event })
@@ -338,6 +410,8 @@ export const Stage = Mount.makeStream(
 						window.addEventListener("keydown", keydown)
 						window.addEventListener("keyup", keyup)
 						frame = requestAnimationFrame(tick)
+						document.addEventListener("visibilitychange", stayAwake)
+						stayAwake()
 						if (camera)
 							watch().catch((cause: unknown) => {
 								if (over) return
@@ -352,7 +426,8 @@ export const Stage = Mount.makeStream(
 						Effect.sync(() => {
 							over = true
 							cancelAnimationFrame(frame)
-							seeing?.stop()
+							document.removeEventListener("visibilitychange", stayAwake)
+							void awake?.release().catch(() => {})
 							node.removeEventListener("pointerdown", down)
 							node.removeEventListener("pointermove", move)
 							node.removeEventListener("pointerup", up)

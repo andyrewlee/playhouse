@@ -34,6 +34,12 @@ export interface Hand {
 	readonly by: "pointer" | "body"
 	/** Just put down. */
 	readonly tap: boolean
+	/** Where it was at the last look: a fast hand gets what it went through. */
+	readonly from?: { readonly x: number; readonly y: number } | undefined
+	/** A body's hand: swung fast, by the body's own size. */
+	readonly swipe?: boolean | undefined
+	/** How long a body's hand has to stay on a thing to get it, when it may only be fidgeting. */
+	readonly stay?: number | undefined
 }
 
 export interface Input {
@@ -69,6 +75,11 @@ export interface Thing {
 	born: number
 	wrongUntil: number
 	heldBy: string | null
+	by: Hand["by"]
+	/** How long the hand that carries it has been out of sight. */
+	unheld: number
+	/** The place it is over, and for how long. */
+	over: { bin: number; seconds: number }
 }
 
 export interface Bin {
@@ -86,8 +97,9 @@ export interface Hero {
 	y: number
 	/** Up speed while in the air, else null. */
 	air: number | null
-	/** How far it has gone lately: a hero that hasn't moved didn't choose anything. */
-	travel: number
+	/** When it last went somewhere, and from where: a hero that hasn't moved didn't choose anything. */
+	moved: number
+	from: { readonly x: number; readonly y: number }
 }
 
 /** One answer of a whole-body question: the move that gives it. */
@@ -135,9 +147,16 @@ const CHEER_SECONDS = 1.5
 const NUDGE_SECONDS = 14
 /** How long a thing must be held for each thing done to it. */
 const HOLD_SECONDS = 0.8
-const BODY_TOUCH_SECONDS = 0.15
+/** For a body's hand: long enough that one on its way elsewhere gets nothing. */
+const BODY_TOUCH_SECONDS = 0.3
+const LOST_HAND_SECONDS = 0.5
+const PLACE_SECONDS = 0.3
 const HERO_TOUCH_SECONDS = 0.2
 const SLICE_SPEED = 900
+/** How far a hero goes, of the screen's width, for it to have moved. */
+const HERO_MOVED = 0.06
+/** How long after moving a hero still gets what is right, and what is wrong. */
+const MOVED_SECONDS = { right: 12, wrong: 2 } as const
 
 const clamp = (v: number, lo: number, hi: number) => Math.max(lo, Math.min(hi, v))
 const words = (value: number) => String(Number(value.toFixed(3)))
@@ -149,12 +168,22 @@ const number = (value: number): Item => ({
 const YES: Item = { visual: { t: "text", text: "yes" }, label: "yes" }
 const NO: Item = { visual: { t: "text", text: "no" }, label: "no" }
 
-/** The moves that give the 2, 3 or 4 answers of a whole-body question. */
-const MOVES_FOR: Readonly<Record<number, readonly Move[]>> = {
-	1: ["jump"],
-	2: ["left", "right"],
-	3: ["left", "jump", "right"],
-	4: ["left", "jump", "hands-up", "right"],
+/** The moves that give the 2, 3 or 4 answers of a whole-body question, on foot and in a chair. */
+const MOVES_FOR: Readonly<
+	Record<"standing" | "seated", Readonly<Record<number, readonly Move[]>>>
+> = {
+	standing: {
+		1: ["jump"],
+		2: ["left", "right"],
+		3: ["left", "jump", "right"],
+		4: ["left", "jump", "hands-up", "right"],
+	},
+	seated: {
+		1: ["hands-up"],
+		2: ["left", "right"],
+		3: ["left", "hands-up", "right"],
+		4: ["left", "clap", "hands-up", "right"],
+	},
 }
 
 export interface PlayOptions {
@@ -164,6 +193,8 @@ export interface PlayOptions {
 	readonly width?: number
 	/** Slower, for "reduce motion" and the gentle pace. */
 	readonly calm?: boolean
+	/** In a chair: no answer needs a jump. */
+	readonly seated?: boolean
 }
 
 export class Play {
@@ -203,8 +234,12 @@ export class Play {
 	private made = 0
 	private slots = 1
 	private waveSpent = false
+	/** When this wave began, and the one before it. */
+	private waveAt = { now: 0, before: 0 }
+	private readonly seated: boolean
 
-	constructor({ spec, questions, seed, width = 1600, calm = false }: PlayOptions) {
+	constructor({ spec, questions, seed, width = 1600, calm = false, seated = false }: PlayOptions) {
+		this.seated = seated
 		this.you = spec.you
 		this.does = spec.do ?? "touch"
 		this.path = spec.things?.path ?? PATHS_FOR[spec.you][0]!
@@ -414,8 +449,8 @@ export class Play {
 				q?.aim === "every"
 					? (["hands-up", "squat"] as const)
 					: q?.aim === "do"
-						? [q.move]
-						: MOVES_FOR[Math.min(4, offers.length)]!
+						? [this.seated && q.move === "jump" ? ("hands-up" as const) : q.move]
+						: MOVES_FOR[this.seated ? "seated" : "standing"][Math.min(4, offers.length)]!
 			this.options = this.some(offers, moves.length).map((offer, i) => ({
 				...offer,
 				move: moves[i]!,
@@ -428,6 +463,7 @@ export class Play {
 			if (this.things.length === 0) {
 				const chosen = shuffle(this.rng, this.some(offers, this.slots))
 				this.things = chosen.map((offer, slot) => this.thing(offer.key, offer, slot))
+				this.waveAt = { now: this.time, before: this.waveAt.now }
 			}
 			return
 		}
@@ -490,6 +526,9 @@ export class Play {
 			born: this.time,
 			wrongUntil: 0,
 			heldBy: null,
+			by: "body",
+			unheld: 0,
+			over: { bin: -1, seconds: 0 },
 		}
 	}
 
@@ -632,32 +671,32 @@ export class Play {
 		if (this.phase !== "cheer" && this.waves && (past || this.things.length === 0)) {
 			this.things = []
 			this.waveSpent = false
-			for (const hero of this.heroes) hero.travel = 0
 			this.fill()
 			for (const thing of this.things) Object.assign(thing, this.placeAt(thing))
 			this.version++
 		}
 	}
 
-	private hero(player: number): Hero {
+	/** The player's hero. A new one starts where its player already is, so getting there is no move. */
+	private hero(player: number, want?: { x?: number | undefined; y?: number | undefined }): Hero {
 		const had = this.heroes.find((hero) => hero.player === player)
 		if (had) return had
-		const hero: Hero = {
-			player,
-			x: this.you === "hop" ? this.width * (0.24 + 0.12 * player) : this.width / 2,
-			y:
-				this.you === "hop"
-					? GROUND
-					: this.you === "slide"
-						? this.path === "rise"
-							? 170
-							: 860
-						: this.bins.length > 0
-							? 650
-							: 860,
-			air: null,
-			travel: 0,
-		}
+		const x =
+			this.you === "hop"
+				? this.width * (0.24 + 0.12 * player)
+				: clamp(want?.x ?? 0.5, 0, 1) * this.width
+		const usual =
+			this.you === "hop"
+				? GROUND
+				: this.you === "slide"
+					? this.path === "rise"
+						? 170
+						: 860
+					: this.bins.length > 0
+						? 650
+						: 860
+		const y = this.you === "steer" && want?.y !== undefined ? clamp(want.y, 0, 1) * HEIGHT : usual
+		const hero: Hero = { player, x, y, air: null, moved: -Infinity, from: { x, y } }
 		this.heroes.push(hero)
 		this.version++
 		return hero
@@ -665,10 +704,8 @@ export class Play {
 
 	private moveHeroes(dt: number, input: Input): void {
 		if (this.you === "hands" || this.you === "body") return
-		this.hero(0)
 		for (const want of input.heroes) {
-			const hero = this.hero(want.player)
-			const before = { x: hero.x, y: hero.y }
+			const hero = this.hero(want.player, want)
 			if (this.you === "hop") {
 				if (want.jump && hero.air === null) hero.air = JUMP_UP
 			} else {
@@ -683,11 +720,14 @@ export class Play {
 					hero.y += ((to.y - hero.y) / away) * go
 				}
 			}
-			hero.travel += Math.hypot(hero.x - before.x, hero.y - before.y)
+			if (Math.hypot(hero.x - hero.from.x, hero.y - hero.from.y) > this.width * HERO_MOVED) {
+				hero.moved = this.time
+				hero.from = { x: hero.x, y: hero.y }
+			}
 		}
+		this.hero(0)
 		for (const hero of this.heroes) {
 			hero.x = clamp(hero.x, HERO_R * 0.6, this.width - HERO_R * 0.6)
-			if (!this.waves) hero.travel *= Math.exp(-dt / 1.2)
 			if (hero.air === null) continue
 			hero.y -= hero.air * dt
 			hero.air -= GRAVITY * dt
@@ -698,14 +738,19 @@ export class Play {
 		}
 	}
 
-	private at(x: number, y: number, extra = 0): Thing | undefined {
+	/** The thing nearest to a place, or to the way there from `from`. */
+	private at(x: number, y: number, extra = 0, from = { x, y }): Thing | undefined {
+		const [dx, dy] = [x - from.x, y - from.y]
+		const long = dx * dx + dy * dy
 		let best: Thing | undefined
 		let near = Infinity
 		for (const thing of this.things) {
 			if (thing.wrong || thing.carried) continue
 			// one that is still far away can't be reached yet
 			if (this.path === "come" && this.you === "hands" && thing.r < 45) continue
-			const away = Math.hypot(thing.x - x, thing.y - y)
+			const along =
+				long === 0 ? 1 : clamp(((thing.x - from.x) * dx + (thing.y - from.y) * dy) / long, 0, 1)
+			const away = Math.hypot(thing.x - from.x - along * dx, thing.y - from.y - along * dy)
 			if (away <= thing.r + extra && away < near) {
 				best = thing
 				near = away
@@ -723,14 +768,18 @@ export class Play {
 	private reachHands(dt: number, hands: readonly Hand[]): void {
 		const touched = new Set<string>()
 		for (const thing of this.things)
-			if (thing.carried && !hands.some((hand) => hand.id === thing.heldBy)) this.letGo(thing)
+			if (thing.carried) {
+				const held = hands.some((hand) => hand.id === thing.heldBy)
+				thing.unheld = held ? 0 : thing.unheld + dt
+				// a finger lifts at once; a hand the camera loses for a moment still has it
+				if (!held && (thing.by === "pointer" || thing.unheld > LOST_HAND_SECONDS)) this.letGo(thing)
+			}
 		for (const hand of hands) {
 			const carried = this.things.find((thing) => thing.heldBy === hand.id && thing.carried)
 			if (carried) {
 				carried.x = hand.x
 				carried.y = hand.y
-				const bin = this.binAt(hand.x, hand.y)
-				if (bin >= 0) this.place(carried, bin)
+				this.over(carried, this.binAt(hand.x, hand.y), dt)
 				continue
 			}
 			if (hand.tap && this.selected !== null) {
@@ -741,20 +790,25 @@ export class Play {
 					continue
 				}
 			}
-			const thing = this.at(hand.x, hand.y, hand.by === "body" ? 25 : 14)
+			const swipe = hand.by === "body" ? hand.swipe === true : hand.speed >= SLICE_SPEED
+			const slicing = this.does === "slice" && this.bins.length === 0
+			const from = slicing && swipe ? hand.from : undefined
+			const thing = this.at(hand.x, hand.y, hand.by === "body" ? 25 : 14, from)
 			if (thing === undefined) continue
+			const stay = hand.stay ?? BODY_TOUCH_SECONDS
 			if (this.bins.length > 0) {
-				if (hand.by === "pointer" ? hand.tap : this.holding(thing, dt, HERO_TOUCH_SECONDS, touched))
-					this.pickUp(thing, hand.id)
+				if (hand.by === "pointer" ? hand.tap : this.holding(thing, dt, stay, touched))
+					this.pickUp(thing, hand.id, hand.by)
 				continue
 			}
 			if (this.does === "slice") {
-				if (hand.speed >= SLICE_SPEED || hand.tap) this.get(thing.key)
+				if (swipe || hand.tap) this.get(thing.key)
 			} else if (this.does === "hold") {
-				if (this.holding(thing, dt, HOLD_SECONDS, touched)) this.get(thing.key)
+				if (this.holding(thing, dt, Math.max(HOLD_SECONDS, hand.stay ?? 0), touched))
+					this.get(thing.key)
 			} else if (hand.by === "pointer") {
 				if (hand.tap) this.get(thing.key)
-			} else if (this.holding(thing, dt, BODY_TOUCH_SECONDS, touched)) this.get(thing.key)
+			} else if (this.holding(thing, dt, stay, touched)) this.get(thing.key)
 		}
 		this.release(dt, touched)
 	}
@@ -778,13 +832,13 @@ export class Play {
 			if (carried) {
 				carried.x = hero.x
 				carried.y = hero.y - HERO_R
-				const bin = this.binAt(hero.x, hero.y)
-				if (bin >= 0) this.place(carried, bin)
+				this.over(carried, this.binAt(hero.x, hero.y), dt)
 				continue
 			}
 			const extra = HERO_R * (this.you === "hop" ? 0.75 : 0.5)
 			const thing = this.at(hero.x, hero.y, extra)
 			if (thing === undefined) continue
+			if (this.you !== "hop" && !this.chose(hero, thing)) continue
 			if (this.you === "steer") {
 				const seconds = this.does === "hold" ? HOLD_SECONDS : HERO_TOUCH_SECONDS
 				if (!this.holding(thing, dt, seconds, touched)) continue
@@ -794,8 +848,6 @@ export class Play {
 				if (hero.air !== null) this.get(thing.key)
 			} else {
 				if (this.waves && this.waveSpent) continue
-				// standing still under a wrong one is not choosing it
-				if (!this.isRight(thing.key) && hero.travel < this.width * 0.06) continue
 				this.waveSpent = true
 				this.get(thing.key)
 			}
@@ -803,18 +855,43 @@ export class Play {
 		this.release(dt, touched)
 	}
 
+	/**
+	 * Whether a hero is at a thing because it went there. One that stays where it is gets nothing wrong.
+	 * It may wait a while for what is right, but not for ever, or standing still would win every game.
+	 */
+	private chose(hero: Hero, thing: Thing): boolean {
+		const right = this.isRight(thing.key)
+		if (this.waves)
+			return (
+				(right && this.things.length === 1) ||
+				hero.moved >= (right ? this.waveAt.before : this.waveAt.now)
+			)
+		const { right: long, wrong: short } = MOVED_SECONDS
+		return this.time - hero.moved < (right ? long / Math.min(1, this.pace) : short)
+	}
+
 	private move(move: Move): void {
 		const option = this.options.find((each) => each.move === move)
 		if (option && this.quiet > 0.35) this.get(option.key)
 	}
 
-	private pickUp(thing: Thing, by: string): void {
+	private pickUp(thing: Thing, by: string, kind: Hand["by"] = "body"): void {
+		thing.by = kind
+		thing.unheld = 0
+		thing.over = { bin: -1, seconds: 0 }
 		thing.carried = true
 		thing.heldBy = by
 		thing.held = 0
 		this.selected = thing.key
 		this.quiet = 0
 		this.version++
+	}
+
+	/** Carried over a place, or none. A body may be on its way to another, so it has to stay a moment. */
+	private over(thing: Thing, bin: number, dt: number): void {
+		thing.over = { bin, seconds: thing.over.bin === bin ? thing.over.seconds + dt : 0 }
+		if (bin >= 0 && (thing.by === "pointer" || thing.over.seconds >= PLACE_SECONDS))
+			this.place(thing, bin)
 	}
 
 	/** Put down short of a place: it goes back to its path, still the one picked. */
@@ -916,6 +993,8 @@ export class Play {
 			y: thing?.y ?? HEIGHT / 2,
 		})
 		const q = this.question!
+		// the same thing may come back where the hero is, and staying for it is the game
+		if (this.endless) for (const hero of this.heroes) if (hero.moved > 0) hero.moved = this.time
 		if (q.aim === "every" && this.you === "body") this.gone.add(`j${this.gone.size}`)
 		else if (q.aim === "sort" && this.serial) this.gone.add(`s${this.gone.size}`)
 		else if (!this.endless) this.gone.add(key)

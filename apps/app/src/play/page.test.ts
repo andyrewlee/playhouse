@@ -3,7 +3,8 @@
  * route, the page and the engine together. The frames are turned by hand, so a game takes no time.
  */
 import { GlobalRegistrator } from "@happy-dom/global-registrator"
-import { afterAll, beforeAll, describe, expect, test } from "bun:test"
+import { afterAll, beforeAll, describe, expect, mock, test } from "bun:test"
+import type { Pose } from "./bodies"
 
 GlobalRegistrator.register({ url: "http://localhost/" })
 const said: string[] = []
@@ -20,6 +21,37 @@ Object.defineProperty(window, "speechSynthesis", {
 		speak: (line: { text: string }) => void said.push(line.text),
 	},
 })
+
+/** Who the camera sees, in place of the camera and its tracker. */
+let seeing: Pose[] = []
+let left = false
+void mock.module("./camera", () => ({
+	openCamera: async (_: HTMLVideoElement, leave: AbortSignal) => {
+		left = false
+		leave.addEventListener("abort", () => (left = true))
+		return {
+			aspect: () => 4 / 3,
+			next: () => new Promise<Pose[]>((resolve) => setTimeout(() => resolve(seeing), 15)),
+		}
+	},
+}))
+/** Somebody standing (or, near the bottom, sitting) with their right hand somewhere. */
+const somebody = (hand: readonly [number, number] = [0.42, 1.1]): Pose =>
+	Array.from({ length: 17 }, (_, i) => {
+		const places: Record<number, readonly [number, number]> = {
+			0: [0, -0.5],
+			5: [-0.35, 0],
+			6: [0.35, 0],
+			9: [-0.42, 1.1],
+			10: hand,
+			11: [-0.22, 1],
+			12: [0.22, 1],
+			15: [-0.22, 2.4],
+			16: [0.22, 2.4],
+		}
+		const [x, y] = places[i] ?? [0, 0]
+		return { x: 0.5 - (x * 0.18) / (4 / 3), y: 0.4 + y * 0.18, score: places[i] ? 0.9 : 0 }
+	})
 
 let T: typeof import("../shell/testing")
 let root: import("../shell/testing").Mounted | null = null
@@ -99,6 +131,53 @@ describe("the moving games", () => {
 			expect(said.at(-1)).toContain(`You played ${name}`)
 		}
 	}, 60_000)
+
+	/** Real time, for the camera. */
+	const wait = (ms: number) =>
+		T.act(async () => {
+			await new Promise((resolve) => setTimeout(resolve, ms))
+		})
+	const check = () => host().querySelector(".play-check")
+
+	test("with the camera, everybody is helped to a good spot, and a raised hand starts the game", async () => {
+		seeing = []
+		await open(`game/pop/${lesson}`)
+		said.length = 0
+		await T.act(async () => named("Play with the camera")!.click())
+		await wait(1100)
+		expect(said).toEqual(["Come where the camera can see you."])
+		expect(named("Start now")).toBeDefined()
+		seeing = [somebody()]
+		await wait(1100)
+		expect(said.at(-1)).toBe("Good spot! Put a hand up high to start.")
+		expect(host().querySelector(".play-thing")).toBeNull()
+		seeing = [somebody([0.4, -0.95])]
+		await wait(1100)
+		expect(check()).toBeNull()
+		expect(host().querySelector(".play-thing")).not.toBeNull()
+		expect(left).toBe(false)
+		await open("games")
+		expect(left).toBe(true)
+	}, 20_000)
+
+	test("the check can be skipped, and a game played sitting down says so", async () => {
+		seeing = []
+		await open(`game/moves/${lesson}`)
+		const sitting = () => all("[role=switch]")[0]!
+		expect(sitting().getAttribute("aria-checked")).toBe("false")
+		await T.act(async () => sitting().click())
+		expect(sitting().getAttribute("aria-checked")).toBe("true")
+		await T.act(async () => named("Play with the camera")!.click())
+		await wait(200)
+		await T.act(async () => named("Start now")!.click())
+		expect(check()).toBeNull()
+		seeing = [somebody()]
+		await wait(500)
+		const moves = all("[data-move]").map((option) => option.textContent ?? "")
+		expect(moves.length).toBeGreaterThan(1)
+		expect(moves.join()).toContain("Lean left")
+		expect(moves.join()).not.toMatch(/Step|Jump/)
+	}, 20_000)
 
 	test("the Games page offers every style for the lesson, and so does the child's", async () => {
 		await open(`games/${lesson}`)

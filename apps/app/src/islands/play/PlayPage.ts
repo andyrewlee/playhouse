@@ -2,7 +2,8 @@
  * A moving game on the whole screen: any `PlaySpec` (curriculum play.ts), whatever its mix of blocks.
  *
  * Three moments: before (what to do, and whether to play by touch or with the camera), the game, and
- * the end. The game itself runs in the Stage mount (src/play/stage.ts), which says what is there now
+ * the end. A camera game starts by helping everybody find a good place to play from, out loud; a hand
+ * up high starts it, and so does the button. The game itself runs in the Stage mount (src/play/stage.ts), which says what is there now
  * (`Drew`) and what happened (`Happened`); this page draws the one and says the other aloud. It never
  * asks which game it is: a new mix of blocks needs nothing here.
  */
@@ -15,10 +16,11 @@ import { courseLesson } from "../../course/data"
 import { askFrom } from "../../course/movinggames"
 import { ofLesson } from "../../course/practice"
 import type { Visual } from "../../engine/types"
+import type { Fit } from "../../play/bodies"
 import type { PlayEvent } from "../../play/engine"
 import { questionsFor, type Question } from "../../play/questions"
 import { Snap, Stage, type StageReport } from "../../play/stage"
-import { MarkDone } from "../atoms"
+import { MarkDone, Settings } from "../atoms"
 import {
 	hushOnClose,
 	PlayCue,
@@ -55,6 +57,11 @@ export const PlayModel = Schema.Struct({
 	camera: Schema.Boolean,
 	/** With the camera: whether anybody has been seen yet, and is seen now. */
 	seen: Schema.NullOr(Schema.Boolean),
+	/** With the camera: whether the check before the game is over, and what it says to do. */
+	began: Schema.Boolean,
+	fit: Schema.NullOr(Schema.String),
+	/** The players were checked for the game before this one. */
+	checked: Schema.Boolean,
 	snap: Schema.NullOr(Snap),
 	/** What was said back, also shown. */
 	caption: Schema.String,
@@ -80,6 +87,7 @@ export const PlayMessage = UiSchema.TaggedEnum({
 	Reported: { report: Schema.Unknown as unknown as Schema.Codec<StageReport> },
 	ClickedSayAgain: {},
 	ClickedPlayAgain: {},
+	ToggledSeated: {},
 	ClickedLeave: {},
 })
 type PlayMessage = typeof PlayMessage.Type
@@ -119,8 +127,46 @@ const MOVE_SIGNS: Readonly<Record<Move, string>> = {
 	clap: "👏",
 }
 
+/** The same moves in a chair (bodies.ts `seated`). */
+const SEATED_WORDS: Readonly<Record<Move, string>> = {
+	...MOVE_WORDS,
+	left: "Lean left",
+	right: "Lean right",
+	jump: "Hands up",
+	squat: "Duck down",
+}
+
+/** What the check before a camera game says to do. */
+const FIT_WORDS: Readonly<Record<Fit, string>> = {
+	nobody: "Come where the camera can see you.",
+	back: "Move back a little.",
+	closer: "Come a little closer.",
+	middle: "Move to the middle.",
+	hands: "Show your hands.",
+	good: "Good spot! Put a hand up high to start.",
+}
+
 /** What to do, by touch and in front of the camera, from the blocks. */
-export function howTo(spec: PlaySpec): { readonly touch: string; readonly camera: string } {
+export function howTo(
+	spec: PlaySpec,
+	seated = false,
+): { readonly touch: string; readonly camera: string } {
+	const how = standing(spec)
+	if (!seated) return how
+	switch (spec.you) {
+		case "slide":
+			return { ...how, camera: "Lean side to side to get under the right one." }
+		case "steer":
+			return { ...how, camera: "Lean to the side to fly across. Raise your arms to fly up." }
+		case "hop":
+			return { ...how, camera: "Put both hands up when the right one is overhead." }
+		case "hands":
+		case "body":
+			return how
+	}
+}
+
+function standing(spec: PlaySpec): { readonly touch: string; readonly camera: string } {
 	switch (spec.you) {
 		case "hands": {
 			const does = spec.do ?? "touch"
@@ -167,6 +213,9 @@ const fresh = (seed: number): PlayModel => ({
 	seed,
 	camera: false,
 	seen: null,
+	began: false,
+	fit: null,
+	checked: false,
 	snap: null,
 	caption: "",
 	trouble: "",
@@ -200,6 +249,7 @@ export const PlayPageNoDeps = Html.component({
 	model: PlayModel,
 	message: PlayMessage,
 	events: PlayEvents,
+	reads: { settings: Settings },
 }).make({
 	init: ($) => fresh($.props.seed),
 	update: {
@@ -213,6 +263,10 @@ export const PlayPageNoDeps = Html.component({
 					return $.evolve({ snap: report.snap })
 				case "Saw":
 					return $.evolve({ seen: report.anybody })
+				case "Fitted":
+					return $.evolve({ fit: report.fit }).run(say(FIT_WORDS[report.fit]))
+				case "Began":
+					return $.evolve({ began: true })
 				case "Trouble":
 					return $.set({ ...fresh(model.seed), trouble: TROUBLE[report.trouble] })
 				case "Happened": {
@@ -246,10 +300,20 @@ export const PlayPageNoDeps = Html.component({
 				}
 			}
 		},
-		ClickedSayAgain: ($) =>
-			$.model.snap ? $.run(SayLine.make({ text: $.model.snap.say, rate: $.props.rate })) : $.model,
+		ClickedSayAgain: ($) => {
+			const { snap, fit } = $.model
+			const text = snap?.say ?? (fit === null ? "" : FIT_WORDS[fit as Fit])
+			return text === "" ? $.model : $.run(SayLine.make({ text, rate: $.props.rate }))
+		},
 		ClickedPlayAgain: ($) =>
-			$.set({ ...fresh($.model.seed + 1), at: "playing", camera: $.model.camera }),
+			$.set({
+				...fresh($.model.seed + 1),
+				at: "playing",
+				camera: $.model.camera,
+				checked: $.model.began,
+			}),
+		ToggledSeated: ($) =>
+			$.run(Settings.set({ ...$.reads.settings, seated: !$.reads.settings.seated })),
 		ClickedLeave: ($) =>
 			$.run(StopSpeaking.make()).emit(PlayEvents.RequestedPage({ path: $.props.back })),
 	},
@@ -258,9 +322,13 @@ export const PlayPageNoDeps = Html.component({
 		const { props } = h
 		const questions = playQuestions(props, model.seed)
 		if (questions.length === 0) return Nothing(h)
-		if (model.at === "ready") return Ready(h, props, model)
+		const { seated, reduceMotion } = h.reads.settings
+		if (model.at === "ready") return Ready(h, props, model, seated)
 		if (model.at === "over") return Over(h, props, model)
-		return Game(h, props, model, questions)
+		return Game(h, props, model, questions, {
+			seated,
+			calm: reduceMotion || props.pace === "gentle",
+		})
 	},
 })
 
@@ -282,41 +350,41 @@ const Nothing = (h: H) =>
 			h.div.class("celebrate-actions").children(big(h, "Go back", PlayMessage.ClickedLeave())),
 		)
 
-function Ready(h: H, props: PlayProps, model: PlayModel) {
+function Ready(h: H, props: PlayProps, model: PlayModel, seated: boolean) {
 	const { spec } = props
-	const how = howTo(spec)
-	return h.div
-		.class("celebrate")
-		.children(
-			spec.look?.hero &&
-				sx(h.div, undefined, s.readyHero)
-					.attr("aria-hidden", "true")
-					.children(PictureArt(h, spec.look.hero)),
-			h.h1(spec.title),
-			sx(h.p, undefined, s.how).children(how.touch),
-			model.trouble !== "" &&
-				h.p.class("parent-note").attr("role", "alert").children(model.trouble),
-			h.div
-				.class("celebrate-actions")
-				.children(
-					big(h, "Play", PlayMessage.ClickedPlay({ camera: false })),
-					big(h, "Play with the camera", PlayMessage.ClickedPlay({ camera: true }), true),
-				),
-			h.p
-				.class("parent-note")
-				.children(
-					`With the camera: ${how.camera} Stand back so your whole body shows, with room around you. The picture is never recorded or sent anywhere.`,
-				),
-			h.div
-				.class("celebrate-actions")
-				.children(
-					h.button
-						.class("btn btn-soft")
-						.attr("type", "button")
-						.on("click", PlayMessage.ClickedLeave())
-						.children("Back"),
-				),
-		)
+	const how = howTo(spec, seated)
+	return h.div.class("celebrate").children(
+		spec.look?.hero &&
+			sx(h.div, undefined, s.readyHero)
+				.attr("aria-hidden", "true")
+				.children(PictureArt(h, spec.look.hero)),
+		h.h1(spec.title),
+		sx(h.p, undefined, s.how).children(how.touch),
+		model.trouble !== "" && h.p.class("parent-note").attr("role", "alert").children(model.trouble),
+		h.div
+			.class("celebrate-actions")
+			.children(
+				big(h, "Play", PlayMessage.ClickedPlay({ camera: false })),
+				big(h, "Play with the camera", PlayMessage.ClickedPlay({ camera: true }), true),
+			),
+		h.p
+			.class("parent-note")
+			.children(
+				`With the camera: ${how.camera} The game helps you find a good spot first. Clear some space, and stay close by. The picture is never recorded or sent anywhere.`,
+			),
+		h.div.class("celebrate-actions").children(
+			h.button
+				.class("btn btn-soft")
+				.attr("type", "button")
+				.on("click", PlayMessage.ClickedLeave())
+				.children("Back"),
+			h.button
+				.class("btn btn-soft")
+				.attrs({ type: "button", role: "switch", "aria-checked": seated ? "true" : "false" })
+				.on("click", PlayMessage.ToggledSeated())
+				.children(`${seated ? "☑" : "☐"} Play the camera games sitting down`),
+		),
+	)
 }
 
 const Over = (h: H, props: PlayProps, model: PlayModel) =>
@@ -362,13 +430,20 @@ const Face = (h: H, visual: Visual, unit = "var(--r)") => {
 				.children(words)
 }
 
-function Game(h: H, props: PlayProps, model: PlayModel, questions: readonly Question[]) {
+function Game(
+	h: H,
+	props: PlayProps,
+	model: PlayModel,
+	questions: readonly Question[],
+	{ seated, calm }: { readonly seated: boolean; readonly calm: boolean },
+) {
 	const { spec } = props
 	const { snap } = model
 	const look = spec.look ?? {}
 	const on: Holder = look.on ?? "card"
 	const place: PlayPlace = look.place ?? "sky"
-	const waiting = model.camera && model.seen !== true
+	const checking = model.camera && !model.began
+	const waiting = model.camera && model.began && model.seen !== true
 	return sx(h.div, "play", s.page).children(
 		sx(h.div, undefined, s.top).children(
 			HoldButton(h, {
@@ -411,8 +486,10 @@ function Game(h: H, props: PlayProps, model: PlayModel, questions: readonly Ques
 					spec,
 					questions,
 					seed: model.seed,
-					calm: props.pace === "gentle",
+					calm,
 					camera: model.camera,
+					seated: seated && model.camera,
+					checked: model.checked,
 				}).pipe(Mount.map((report) => PlayMessage.Reported({ report }))),
 			)
 			.children(
@@ -421,7 +498,7 @@ function Game(h: H, props: PlayProps, model: PlayModel, questions: readonly Ques
 					h.video
 						.key("camera")
 						.attrs({ "data-camera": "", muted: "", playsinline: "", "aria-hidden": "true" })
-						.class(stylex.props(s.mirror).className ?? ""),
+						.class(stylex.props(s.mirror, checking && s.mirrorBig).className ?? ""),
 				look.decor?.map((name, i) =>
 					sx(h.span, undefined, s.decor)
 						.key(`decor-${i}`)
@@ -436,7 +513,9 @@ function Game(h: H, props: PlayProps, model: PlayModel, questions: readonly Ques
 						.style({ left: `${bin.left * 100}%`, width: `${bin.width * 100}%` })
 						.children(Face(h, bin.visual, "4.4vh")),
 				),
-				snap && snap.options.length > 0 && Options(h, snap),
+				snap &&
+					snap.options.length > 0 &&
+					Options(h, snap, seated && model.camera ? SEATED_WORDS : MOVE_WORDS),
 				snap?.things.map((thing) =>
 					sx(
 						h.button,
@@ -485,14 +564,22 @@ function Game(h: H, props: PlayProps, model: PlayModel, questions: readonly Ques
 							.attrs({ "data-hand": "", "aria-hidden": "true" })
 							.children("🖐️"),
 					),
+				checking &&
+					sx(h.div, "play-check", s.check).children(
+						sx(h.p, undefined, s.checkWords)
+							.attr("role", "status")
+							.children(
+								model.fit === null ? "Getting the camera ready..." : FIT_WORDS[model.fit as Fit],
+							),
+						h.button
+							.class("btn btn-big")
+							.attrs({ type: "button", "data-begin": "" })
+							.children("Start now"),
+					),
 				waiting &&
 					sx(h.p, undefined, s.waiting)
 						.attr("role", "status")
-						.children(
-							model.seen === null
-								? "Getting the camera ready..."
-								: "Step back until your whole body shows.",
-						),
+						.children(`${FIT_WORDS.nobody} You can touch the screen too.`),
 			),
 		sx(h.p, "play-caption", s.caption).attr("role", "status").children(model.caption),
 		spec.you === "hop" &&
@@ -501,7 +588,7 @@ function Game(h: H, props: PlayProps, model: PlayModel, questions: readonly Ques
 }
 
 /** The answers of a whole-body game: each a card with its move, which can be tapped too. */
-const Options = (h: H, snap: Snap) =>
+const Options = (h: H, snap: Snap, moveWords: Readonly<Record<Move, string>>) =>
 	sx(h.div, undefined, s.options).children(
 		snap.options.map((option) =>
 			sx(
@@ -516,13 +603,13 @@ const Options = (h: H, snap: Snap) =>
 				.attrs({
 					type: "button",
 					"data-move": option.move,
-					"aria-label": `${option.label}: ${MOVE_WORDS[option.move as Move]}`,
+					"aria-label": `${option.label}: ${moveWords[option.move as Move]}`,
 				})
 				.children(
 					sx(h.span, undefined, s.optionFace).children(Face(h, option.visual, "4.4rem")),
 					sx(h.span, undefined, s.moveSign)
 						.attr("aria-hidden", "true")
-						.children(`${MOVE_SIGNS[option.move as Move]} ${MOVE_WORDS[option.move as Move]}`),
+						.children(`${MOVE_SIGNS[option.move as Move]} ${moveWords[option.move as Move]}`),
 				),
 		),
 	)
@@ -754,6 +841,41 @@ const s = stylex.create({
 		transform: "scaleX(-1)",
 		opacity: 0.8,
 		pointerEvents: "none",
+	},
+	/** While finding a good spot, everybody can see themselves. */
+	mirrorBig: {
+		left: 0,
+		right: 0,
+		bottom: 0,
+		top: 0,
+		width: "100%",
+		height: "100%",
+		borderRadius: 0,
+		objectFit: "contain",
+		opacity: 1,
+	},
+	check: {
+		position: "absolute",
+		left: 0,
+		right: 0,
+		bottom: 0,
+		padding: 16,
+		display: "flex",
+		flexWrap: "wrap",
+		gap: 16,
+		alignItems: "center",
+		justifyContent: "center",
+	},
+	checkWords: {
+		margin: 0,
+		paddingBlock: 16,
+		paddingInline: 24,
+		borderRadius: 24,
+		backgroundColor: "#fff",
+		color: "#1f2b2d",
+		fontSize: "clamp(1.4rem, 4vw, 2.2rem)",
+		fontWeight: 800,
+		textAlign: "center",
 	},
 	hand: {
 		position: "absolute",
