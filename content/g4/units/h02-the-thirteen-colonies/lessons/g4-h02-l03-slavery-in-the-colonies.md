@@ -159,7 +159,7 @@ Put the sources, table and passage away. Read the questions together, then give 
 ## If your child is ready for more
 
 - Find out whether slavery existed where you live, and what sources tell about it: a museum, a street name, a cemetery. Who is named, and who isn't?
--Look at a page about the African Burial Ground National Monument together. What can people learn about a life from what was buried with it?
+- Look at a page about the African Burial Ground National Monument together. What can people learn about a life from what was buried with it?
 
 ## Common mistakes and fixes
 

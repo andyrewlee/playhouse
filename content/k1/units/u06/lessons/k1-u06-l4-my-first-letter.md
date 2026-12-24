@@ -8,9 +8,9 @@
 
 ## Why this matters
 
-Children know the first letter of their own name better than other letters, so your child's letter is the natural one to build first. In K2 they write their first name in uppercase, and in K3 they name and print all upper and lowercase letters; naming them is the Common Core kindergarten standard.
+Children know the first letter of their own name better than other letters, so your child's letter is the natural one to build first. In Pre-K 4 they write their first name in uppercase, and in Kindergarten they name and print all upper and lowercase letters; naming them is the Common Core kindergarten standard.
 
-At K1, letters on paper wait; the motor targets are lines, circles and playdough play. We go big body first, then fingers, the program's motor order. Hand-strength play alone does not teach letters, so the playdough here always makes your child's letter, and you always say its name.
+At Pre-K 3, letters on paper wait; the motor targets are lines, circles and playdough play. We go big body first, then fingers, the program's motor order. Hand-strength play alone does not teach letters, so the playdough here always makes your child's letter, and you always say its name.
 
 ## Materials
 
@@ -118,7 +118,7 @@ Be a builder robot and build your child's letter with sticks next to the mat, wi
 - **Your child calls the letter by their name.** To them, the letter and the name are one thing. Say: "Yes, it starts your name. The letter's name is..." and say it.
 - **Your child says "mine!" for every letter on the box.** Any letter can look like theirs at first. Hold their name card right next to it: "Is it the same shape? Let's look."
 - **Your child builds a jumble.** Accept it warmly, then build one together right on the mat outline.
-- **Parent mistake: adding a crayon, a tracing sheet or fixing neatness.** Writing letters starts as play in K2.
+- **Parent mistake: adding a crayon, a tracing sheet or fixing neatness.** Writing letters starts as play in Pre-K 4.
 
 ## Check for understanding
 

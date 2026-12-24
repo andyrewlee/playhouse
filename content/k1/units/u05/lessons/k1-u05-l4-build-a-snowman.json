@@ -47,30 +47,10 @@
         "instruction_for_parent": "Use this to show your child the steps. Draw each step big on the wall paper while they watch and say it out loud. They do not need to copy it exactly.",
         "layout": "sequence",
         "items": [
-          {
-            "step": 1,
-            "pictures": ["snowman"],
-            "stroke": "circle",
-            "task": "a big circle for the tummy"
-          },
-          {
-            "step": 2,
-            "pictures": ["snowman"],
-            "stroke": "circle",
-            "task": "a smaller circle on top for the head"
-          },
-          {
-            "step": 3,
-            "pictures": ["snowman"],
-            "stroke": "horizontal",
-            "task": "a line out each side for arms"
-          },
-          {
-            "step": 4,
-            "pictures": ["snowman"],
-            "stroke": "dots",
-            "task": "dots for eyes and buttons"
-          }
+          {"step": 1, "stroke": "circle", "task": "a big circle for the tummy"},
+          {"step": 2, "stroke": "circle", "task": "a smaller circle on top for the head"},
+          {"step": 3, "stroke": "horizontal", "task": "a line out each side for arms"},
+          {"step": 4, "stroke": "dots", "task": "dots for eyes and buttons"}
         ]
       },
       {
@@ -128,7 +108,7 @@
         "answer": 0
       },
       {
-        "type": "say-aloud",
+        "type": "show",
         "say": "Tell your grown-up about this snowman.",
         "hints": [
           "Look at the snowman. What do you see?",
@@ -136,7 +116,8 @@
           "I see a big tummy. Now you tell one thing."
         ],
         "praise": "You told about the snowman. You used your words!",
-        "parentCard": "Listen, say your child's words back and add one more. Tap thumbs-up when they have talked."
+        "parentCard": "Listen, say your child's words back and add one more.",
+        "show": {"picture": "snowman"}
       },
       {
         "type": "choose",

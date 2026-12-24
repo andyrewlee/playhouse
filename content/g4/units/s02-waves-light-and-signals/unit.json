@@ -45,8 +45,8 @@
     },
     {
       "id": "g4-s02-check-03",
-      "prompt": "Say: 'It's night, and you're reading under a lamp. Draw how the light lets you see the page.'",
-      "lookFor": "Arrows go from the lamp to the page and from the page to the eye.",
+      "prompt": "Say: 'The power is out, and you're eating soup by the light of one candle. Draw how the light lets you see your spoon.'",
+      "lookFor": "Arrows go from the candle to the spoon and from the spoon to the eye.",
       "ifNotYet": "Revisit g4-s02-l03. Stretch the yarn from lamp to page to cheek and add the arrows by hand, then draw it.",
       "standards": [
         "4-PS4-2"

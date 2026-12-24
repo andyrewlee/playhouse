@@ -24,7 +24,7 @@ Do the check a few days after lesson 4, once the newspaper has been delivered. I
 9. **Mixed: boycotts then and now (D2.His.14.3-5, D2.Civ.12.3-5).** "How did a boycott help get the Stamp Act canceled? Then tell me something a boycott might change today." **Answer:** Sellers lost money and asked Parliament to repeal it; any sensible example now
 10. **Mixed: Lexington (D2.His.10.3-5, D2.His.12.3-5).** "What did Captain Parker and Major Pitcairn disagree about? What would you still want to ask to learn more?" **Answer:** Who fired first; a question that points to more evidence
 11. **Mixed: living up to it (D2.His.16.3-5, D2.Civ.8.3-5).** "Did the country live up to all men are created equal in 1776? Make a claim, and prove it with one idea and one person." **Answer:** A clear claim, with equality or rights and a real person or group as proof
-12. **Mixed: same words (D2.His.4.3-5, D2.His.3.3-5).** "John Ashley and Elizabeth Freeman heard the same words about freedom. Why did they see them differently? What would you ask her?" **Answer:** He would lose her unpaid work, she wanted to be free; a why or how question
+12. **Mixed: remember the ladies (D2.His.4.3-5, D2.His.3.3-5).** "Abigail Adams asked her husband to remember the ladies in the new laws, and he laughed. Why did they see it differently? What would you ask her?" **Answer:** She had no say in the laws, he had power and would have to share it; a why or how question
 
 ## Record sheet
 

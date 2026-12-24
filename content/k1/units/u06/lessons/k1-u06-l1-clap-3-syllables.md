@@ -8,9 +8,9 @@
 
 ## Why this matters
 
-Hearing that a word breaks into beats is a rung on the sounds-in-words ladder: listening, words, syllables, then rhyme. In K2 your child claps 1- to 3-beat words, and in K3 they count, say, blend and split syllables, which is the Common Core kindergarten standard. Later they hear single sounds (c-a-t), which reading and spelling use.
+Hearing that a word breaks into beats is a rung on the sounds-in-words ladder: listening, words, syllables, then rhyme. In Pre-K 4 your child claps 1- to 3-beat words, and in Kindergarten they count, say, blend and split syllables, which is the Common Core kindergarten standard. Later they hear single sounds (c-a-t), which reading and spelling use.
 
-Sound games work best when they focus on one or two skills at a time, so today is only beats. The K1 benchmark is clapping your child's name and 2-beat words, so 3-beat words stay a shared try. Practice on separate days matters more than many repeats at once, so this comes back in short review games.
+Sound games work best when they focus on one or two skills at a time, so today is only beats. The Pre-K 3 benchmark is clapping your child's name and 2-beat words, so 3-beat words stay a shared try. Practice on separate days matters more than many repeats at once, so this comes back in short review games.
 
 ## Materials
 
@@ -116,7 +116,7 @@ Lay out two cards, such as rocket and monkey. In a slow robot voice, say one wor
 - **Your child claps a steady stream, five or six claps.** They hear clapping as the game, not the word. Put your hands over theirs, say the word slowly and clap only on each part, then pause with hands still.
 - **Your child claps once for every word.** They hear one word, so one clap. Say it in robot pieces with a big gap, "mon... key," and let them clap each piece as you say it.
 - **Your child claps three for every long-sounding word.** Long words feel like "lots." Mix in "car" and "bus" so one clap gets a turn too.
-- **Parent mistake: checking the 3-beat words.** At K1 they are a try together. Only 2-beat words count.
+- **Parent mistake: checking the 3-beat words.** At Pre-K 3 they are a try together. Only 2-beat words count.
 - **Parent mistake: saying "No, wrong."** Clap it again together. The train never goes backward.
 
 ## Check for understanding

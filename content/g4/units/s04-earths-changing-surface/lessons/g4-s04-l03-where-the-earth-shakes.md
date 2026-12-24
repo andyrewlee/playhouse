@@ -172,7 +172,7 @@ The world map stays shut today. Problems 3 to 5 use a map of a made-up planet ca
 
 ## Common mistakes and fixes
 
-- **"Earthquakes happen where it's hot."**Point at Alaska and Iceland.
+- **"Earthquakes happen where it's hot."** Volcanoes are hot, so the two get joined up. Point at Alaska and Iceland.
 - **"Earthquakes are caused by the sea."** So many dots are near coasts. Point to the coast of Brazil or West Africa. "Lots of sea. Where are the dots?"
 - **"If you aren't on the line, you're completely safe."** The pattern is so clear that it feels like a law. Say "most" and "fewer" yourself, and gently change *never* to *not often*.
 

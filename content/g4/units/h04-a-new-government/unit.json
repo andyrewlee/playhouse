@@ -100,9 +100,9 @@
     },
     {
       "id": "g4-h04-check-m4",
-      "prompt": "Say: 'When the disabilities law was being written, some business owners were worried. Why? How did that change the law?'",
-      "lookFor": "They thought changes would cost too much. The law said a business needn't make a change that was too hard or costly for it.",
-      "ifNotYet": "Revisit g4-h04-l04. Reread the paragraph about business owners, and ask what each side needed.",
+      "prompt": "Say: 'A town wants to stop shops from giving out plastic bags. The owner of a tiny corner shop is worried. Why might that be? How could the council change the rule to help, and still keep its main promise?'",
+      "lookFor": "A real worry, such as paper bags costing more or customers going elsewhere. A change that answers it but keeps the rule, such as more time for small shops or help with the cost.",
+      "ifNotYet": "Revisit g4-h04-l04. Reread the paragraph about business owners and the disabilities law, and ask what each side needed and how the law answered both.",
       "standards": ["D2.Civ.10.3-5", "D2.Civ.12.3-5"],
       "lessons": ["g4-h04-l04"]
     }

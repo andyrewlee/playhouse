@@ -11,7 +11,7 @@
 
 This is your child's first step into adding and taking away. Addition starts nonverbal at about age 3: a child sees one more go in and knows there are more, before they can say a sum. Next comes counting all for sums to 3 (about 4), then join and take-away stories with objects (about 5). The first composing level is exactly today's game, adding or taking 1 with tiny sets.
 
-In K2 your child acts out join and take-away stories to 5 with toys, and in K3 they show adding and taking away with objects, fingers and acting out, the Common Core kindergarten standard. It also grows the idea that each next number is one more. Seeing 1 to 3 at a glance supports early adding, and naming small groups they can see is the kind of number talk that counts most.
+In Pre-K 4 your child acts out join and take-away stories to 5 with toys, and in Kindergarten they show adding and taking away with objects, fingers and acting out, the Common Core kindergarten standard. It also grows the idea that each next number is one more. Seeing 1 to 3 at a glance supports early adding, and naming small groups they can see is the kind of number talk that counts most.
 
 ## Materials
 
@@ -113,7 +113,7 @@ Keep one spare car hidden behind the tunnel. Your child pushes 2 cars in one end
 - **Your child says "more" every time.** "More" is the word they know, so it's their answer to everything. Make the next three changes "one less" and say "fewer" with them each time. Accept "less."
 - **Your child says the old number.** They remember the cars they saw first. Lift the tunnel and line the cars up next to a second line of the old amount so they see the difference.
 - **Your child counts from 1 after each change.** That's fine, and it's the next step on the path.
-- **Parent mistake: adding numbers talk like "2 plus 1."** No sums or equations at K1. "More" and "fewer" are the goal.
+- **Parent mistake: adding numbers talk like "2 plus 1."** No sums or equations at Pre-K 3. "More" and "fewer" are the goal.
 - **Parent mistake: bigger groups.** Above 3 your child has to count, and the idea gets lost.
 
 ## Check for understanding

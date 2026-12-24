@@ -38,32 +38,32 @@
       {
         "title": "Rhyme Finish",
         "skill_ids": ["pa-rhyme-produce"],
-        "instruction_for_parent": "Read the line in each box and stop before the last word. Your child points to the picture that finishes the rhyme, says it if they like, and color it.",
+        "instruction_for_parent": "Read the line in each box and stop before the last word. Your child points to the picture that finishes the rhyme, says it if they like, and circles it.",
         "layout": "pairs",
         "items": [
           {
             "line": "The wind blew and blew and took off the cat's ...",
             "pictures": ["hat", "mitten"],
             "answer": "hat",
-            "task": "color the picture that finishes the rhyme"
+            "task": "circle the picture that finishes the rhyme"
           },
           {
             "line": "A cold little mouse ran into her ...",
             "pictures": ["boot", "house"],
             "answer": "house",
-            "task": "color the picture that finishes the rhyme"
+            "task": "circle the picture that finishes the rhyme"
           },
           {
             "line": "A bee in the sun buzzed up in a ...",
             "pictures": ["tree", "car"],
             "answer": "tree",
-            "task": "color the picture that finishes the rhyme"
+            "task": "circle the picture that finishes the rhyme"
           },
           {
             "line": "Snow is fun! Now out comes the ...",
             "pictures": ["cup", "sun"],
             "answer": "sun",
-            "task": "color the picture that finishes the rhyme"
+            "task": "circle the picture that finishes the rhyme"
           }
         ]
       }
@@ -75,15 +75,15 @@
     "screens": [
       {
         "type": "listen",
-        "say": "Listen! Here is a rain song.",
+        "say": "Listen! Rain, rain, go away. Come again another day.",
         "hints": [
           "Tap the big button to hear it again.",
-          "Listen for away and day.",
+          "Listen: away, day.",
           "Let's sing it together now."
         ],
         "praise": "You listened to the whole rain song.",
         "parentCard": "Sing it with the app. Bounce on the word day.",
-        "word": "Rain, rain, go away, come again another day."
+        "word": "umbrella"
       },
       {
         "type": "say-aloud",
@@ -94,7 +94,7 @@
           "Day! Say day with me."
         ],
         "praise": "You said day. Day sounds like away!",
-        "parentCard": "Wait five seconds before helping. Tap thumbs-up when your child says day."
+        "parentCard": "Wait five seconds before helping. Tap Got it when your child says day."
       },
       {
         "type": "choose",
@@ -131,7 +131,7 @@
           "Are! Star, are. Sing it with me."
         ],
         "praise": "You finished the star song. Star and are sound the same!",
-        "parentCard": "Sing it softly together. Tap thumbs-up when your child finishes it."
+        "parentCard": "Sing it softly together. Tap Got it when your child finishes it."
       },
       {
         "type": "next-word",
@@ -149,8 +149,8 @@
       },
       {
         "type": "done",
-        "say": "All done! Let's sing a rain song with the umbrella.",
-        "offscreen": "Weather reporter rhyme game"
+        "say": "All done! Let's catch rhymes in the umbrella.",
+        "offscreen": "Fill the Umbrella"
       }
     ]
   }

@@ -83,7 +83,7 @@ About 10 minutes.
 
 ### The Rock That Dug a Hole in Arizona
 
-In the desert of northern Arizona there is a giant hole. It is more than 4,000 feet across and about 550 feet deep. If you stood on the rim, people at the bottom would look like crumbs.
+In the desert of northern Arizona there is a giant hole. It is about 4,000 feet across and about 550 feet deep. If you stood on the rim, people at the bottom would look like crumbs.
 
 What dug it? The answer came from the sky about 50,000 years ago.
 
@@ -179,6 +179,7 @@ Put the table and passage out of sight. Let your child try each one alone before
 **You need:** the ramp, marble and cup, sticky tape, paper for scores
 
 Tape three parking spaces on the table beyond the cup, each as long as the cup is wide: Near (1 point), Middle (2 points) and Far (3 points). On your turn, call the space you want, choose your starting mark on the ramp, and let go. If the cup stops touching your space, you score its points. If it stops in a different space, you score nothing. You may take 1 practice roll in the whole game. First to 8 points wins.
+
 ### Flour Craters (12 min)
 
 **You need:** a deep pan, flour 3 centimeters deep, the marble, a ruler

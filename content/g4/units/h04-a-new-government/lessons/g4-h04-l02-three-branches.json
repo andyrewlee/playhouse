@@ -108,12 +108,12 @@
         "say": "Which government would you ask?",
         "bins": [{ "text": "Town or city" }, { "text": "State" }, { "text": "Country" }],
         "items": [
-          { "text": "Broken swing in the town park", "bin": 0 },
-          { "text": "Rules for driver's licenses", "bin": 1 },
-          { "text": "An agreement with another country", "bin": 2 },
+          { "text": "A new slide for the town playground", "bin": 0 },
+          { "text": "The speed limit on a state highway", "bin": 1 },
+          { "text": "Printing the money we all use", "bin": 2 },
           { "text": "A pothole on a side street in town", "bin": 0 }
         ],
-        "hints": ["How far does each problem reach?", "The name of your state is printed on a driver's license."]
+        "hints": ["How far does each problem reach?", "A state highway runs through many towns. The same dollar bills work everywhere."]
       },
       {
         "type": "choose",

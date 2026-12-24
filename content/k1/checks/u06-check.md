@@ -24,11 +24,11 @@ The cards named like `this` are on the unit page, under the cards to print.
 3. Then together: **"But-ter-fly! A long train!"**
 4. **Say: "You clapped rock-et. Two cars!"**
 
-- **On their own:** 4 of 5 one- and two-syllable words. The K1 benchmark is their name and 2-syllable words (Scope and sequence in the level guide`).
+- **On their own:** 4 of 5 one- and two-syllable words. The Pre-K 3 benchmark is their name and 2-syllable words (Scope and sequence in the level guide`).
 - **A little help:** 4 of 5 after you say the parts slowly.
 - **Not yet:** one clap per word, or many fast claps, even with slow parts.
 - **Formats:** App: clap-along screens. Hands-on: Clap train. Everyday: claps names or foods at dinner.
-- **What next:** Secure: clap names at meals and keep 3-syllable words as fun. Not yet twice: stomp or jump the parts with your child. Clapping 3 syllables on their own is a K2 benchmark.
+- **What next:** Secure: clap names at meals and keep 3-syllable words as fun. Not yet twice: stomp or jump the parts with your child. Clapping 3 syllables on their own is a Pre-K 4 benchmark.
 
 ## 2. Numerals 4 and 5 (`k1-u06-m1`, week 21)
 
@@ -120,7 +120,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 2. With your help, put one driver in each car. **Say: "Look, some cars have no driver. There are more cars!"**
 3. **Say: "You checked with a driver in each car!"**
 
-- **On their own:** 2 of 2 "more" picks right. Matching with your help is the K1 level; matching on their own to compare is K2 (Scope and sequence in the level guide, "Not in K1").
+- **On their own:** 2 of 2 "more" picks right. Matching with your help is the Pre-K 3 level; matching on their own to compare is Pre-K 4 (Scope and sequence in the level guide, "Not in Pre-K 3").
 - **A little help:** right after you spread the groups out.
 - **Not yet:** picks at random or always the same side.
 - **Formats:** App: tap the group with more. Hands-on: cars and drivers. Everyday: "There are more cookies than plates!"
@@ -151,7 +151,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 - **Skill:** Builds the first letter of your child's name with playdough, sticks and their body, and finds it in print.
 - **Builds toward:** RF.K.1.d · **Skill ids:** abc-letter-names-upper, print-own-name
 - **Materials:** `playdough-mats` (blank letter mat with your child's first initial); playdough; 4 craft sticks; them `name-cards` card as a model; a cereal box or book cover.
-- **One try:** builds your child's letter in one material (playdough, sticks or their body) and finds it once in print. No crayon: letter writing waits for K2.
+- **One try:** builds your child's letter in one material (playdough, sticks or their body) and finds it once in print. No crayon: letter writing waits for Pre-K 4.
 
 **Game: Letter maker.**
 

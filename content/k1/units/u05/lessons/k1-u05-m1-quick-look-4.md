@@ -4,12 +4,12 @@
 
 - Kid words: "Peek! How many snowballs did you see? No time to count. Just look!"
 - Time: 12 peeking minutes on day 1 and day 2, with 4 minutes of snowflake screens on day 1.
-- Gather: dot cards 1 to 4 (dice and line only), 4 cotton balls, a dish towel, the Snowflake Windows pages, sticky notes, crayons, the feelings card.
+- Gather: dot cards 1 to 4 (dice and line only), 4 cotton balls, a dish towel, the Snowflake Windows pages, a sheet of paper, crayons, the feelings card.
 - Big idea: your child already sees 1, 2 and 3 in a flash. Today they meet 4. Most turns stay on 1, 2 and 3, so they win most of the time.
 
 ## Why this matters
 
-This is subitizing: seeing how many in a small group instantly, without counting. In Unit 3 your child saw 1, 2 and 3 at a glance. Seeing 4 usually comes a little later, so today 4 is a new friend, not a test. In K2 they see 5 on dice and fingers, and in K3 bigger amounts in groups, like 4 and 4 on a ten-frame. That builds toward the Common Core Kindergarten standards on connecting counting to how many (K.CC.B.4) and counting to answer "how many?" (K.CC.B.5).
+This is subitizing: seeing how many in a small group instantly, without counting. In Unit 3 your child saw 1, 2 and 3 at a glance. Seeing 4 usually comes a little later, so today 4 is a new friend, not a test. In Pre-K 4 they see 5 on dice and fingers, and in Kindergarten bigger amounts in groups, like 4 and 4 on a ten-frame. That builds toward the Common Core Kindergarten standards on connecting counting to how many (K.CC.B.4) and counting to answer "how many?" (K.CC.B.5).
 
 Math skills at school entry were the strongest single predictor of later achievement in a large study, and children's math grows in a predictable order, so each step is pitched at the next one. That order matters here: use dice and line arrangements before scattered ones, and flash for only 1 to 2 seconds, so your child looks instead of counts. Recalling something helps young children remember it, as long as they mostly succeed, which is why 1 to 3 stay the success base.
 
@@ -17,13 +17,13 @@ Math skills at school entry were the strongest single predictor of later achieve
 
 - Dot cards (to print). Use only 1 to 4 in the dice and line arrangements. Put the 5s and the scattered cards away for now.
 - 4 cotton balls, pom-poms or crumpled paper "snowballs", and a dish towel to hide them.
-- Snowflake Windows pages (to print), with sticky notes to cover the windows.
+- Snowflake Windows pages (to print), with a folded sheet of paper to cover each window.
 - Crayons. Substitute for dot cards: big dots on sticky notes, in a square or a row.
 - The feelings card, for the frog song.
 
 ## Before you start
 
-- Make a game pile of about 12 cards: three each of 1, 2 and 3, and three 4s (two in the square dice pattern, one in a line).
+- Make a game pile of 8 cards: 1, 2, 3 and 4 as dice dots, and 1, 2, 3 and 4 in a line. Put a small number after each 4, so an easy one always comes next.
 - Practice the flash: show a card for 1 to 2 seconds ("one-Mississippi"), then flip it down. Too short to count one by one.
 
 ## Teach it
@@ -50,7 +50,7 @@ While your child watches, drape the towel over your hand like a cloud. Under it,
 
 ### 3. Screen time (3-5 min, never over 7), session A
 
-Sit beside your child. Snowflakes flash on a window for 1 to 2 seconds and they say how many. If you skip the screen, flash dot cards from the game pile in this order: 2, 3, 4 in a square, 2, 4 in a line, 3.
+Sit beside your child. Dots flash like snowflakes for 1 to 2 seconds and they say how many. They haven't met written numbers yet, so you help them tap the number they said. If you skip the screen, flash dot cards from the game pile in this order: 2, 3, 4 in a square, 2, 4 in a line, 3.
 
 ### 4. Play it (5-8 min, off screen), session B
 
@@ -68,7 +68,7 @@ Now and then (not every time) ask: **Say: How did you see it?** *"Two and two!"*
 
 **Card flash.** Go through the game pile. Follow every 4 with a 1, 2 or 3, so the game always comes back to something easy.
 
-**Snowflake Windows pages.** Cover each window with a sticky note. Lift it for a quick look. Your child says how many snowflakes, then colors that window's frame. End by counting real snowballs back into the cloud together: 1, 2, 3, 4.
+**Snowflake Windows pages.** Cover each window with a folded sheet of paper. Lift it for a quick look. Your child says how many snowflakes, then colors that window's frame. End by counting real snowballs back into the cloud together: 1, 2, 3, 4.
 
 ### 5. Talk about it (1-2 min), sessions A and B
 
@@ -92,7 +92,7 @@ Now and then (not every time) ask: **Say: How did you see it?** *"Two and two!"*
 
 ## Scaffold
 
-- Go back to 1, 2 and 3 only for a few days. That is still the main K1 goal.
+- Go back to 1, 2 and 3 only for a few days. That is still the main Pre-K 3 goal.
 - Show the card a little longer, up to 3 seconds, then shorten it again.
 - Use real snowballs in the square pattern instead of dots.
 - For 4, say "2 and 2" as you flash it, and let your child say "4".
@@ -101,7 +101,7 @@ Now and then (not every time) ask: **Say: How did you see it?** *"Two and two!"*
 
 - Flash 4 in a line as well as in the square.
 - Show 4 fingers quickly and hide your hand: "How many fingers?"
-- Only once dice and line cards are easy, try one scattered 3. Scattered 4 can wait for K2.
+- Only once dice and line cards are easy, try one scattered 3. Scattered 4 can wait for Pre-K 4.
 
 ## Computer science twist
 
@@ -123,7 +123,7 @@ Be a slow robot. Flash 4 snowballs in a square, and have the robot count them on
 - **Your child says 3 for a 4.** Normal while 4 is emerging. Show it slowly: "2 on top, 2 on the bottom. Four."
 - **Your child calls a line of 4 "three" but gets the square.** Lines are harder to see at a glance. Put a finger between the middle two: "Two and two. Four."
 - **Parent mistake: leaving the card up too long, or using scattered cards.** Both turn quick looking into counting.
-- **Parent mistake: drilling 4 or adding rewards.** Keep 4 to about one card in four, skip stickers, and praise your child's looking: "You saw two and two!"
+- **Parent mistake: drilling 4 or adding rewards.** Keep to two 4s in a game, skip stickers, and praise your child's looking: "You saw two and two!"
 
 ## Check for understanding
 

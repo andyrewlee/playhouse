@@ -41,7 +41,7 @@
       {
         "title": "Snow on A and T",
         "skill_ids": ["abc-letter-names-upper", "ph-letter-sound-concept"],
-        "instruction_for_parent": "Say: A, /a/, apple (or T, /t/, tiger). Your child covers the big letter with cotton balls, cereal or buttons, saying the name with you. No tracing or writing.",
+        "instruction_for_parent": "Say: A, /a/, apple (or T, /t/, tiger). Your child covers the big letter with cotton balls or cereal, saying the name with you. No tracing or writing.",
         "layout": "mat",
         "items": [
           {"letter": "A", "pictures": ["apple"], "task": "cover the big A with snow"},
@@ -51,13 +51,13 @@
       {
         "title": "Find the Letter",
         "skill_ids": ["abc-letter-names-upper"],
-        "instruction_for_parent": "Point to each box and say: Find the A (or T). Your child points to it and colors it any way they like.",
+        "instruction_for_parent": "Point to each box and say: Find the A (or T). Your child points to it, says its name and circles it with a crayon.",
         "layout": "grid",
         "items": [
-          {"letters": ["A", "T"], "answer": "A", "task": "color the A"},
-          {"letters": ["S", "T"], "answer": "T", "task": "color the T"},
-          {"letters": ["A", "M"], "answer": "A", "task": "color the A"},
-          {"letters": ["T", "A"], "answer": "T", "task": "color the T"}
+          {"letters": ["A", "T"], "answer": "A", "task": "circle the A"},
+          {"letters": ["S", "T"], "answer": "T", "task": "circle the T"},
+          {"letters": ["A", "M"], "answer": "A", "task": "circle the A"},
+          {"letters": ["T", "A"], "answer": "T", "task": "circle the T"}
         ]
       }
     ]
@@ -113,7 +113,7 @@
           "It's T. Say T!"
         ],
         "praise": "You said T. You know its name!",
-        "parentCard": "Tap thumbs-up when your child says T. Only the name counts, not the sound.",
+        "parentCard": "Wait for your child to say it. Only the name counts, not the sound.",
         "show": {"letter": "T"}
       },
       {

@@ -273,10 +273,8 @@ Every lesson is two files in `units/uNN-*/lessons/`:
 | [research/k2-developmental-expectations.md] | What 4-to-5-year-olds typically do, the normal range, when to ask the pediatrician |
 | [manipulatives/](manipulatives/) | 25 print-ready PDFs: letter cards and tiles, picture/rhyme/syllable cards, sound boxes, numeral and dot cards, five and ten frames, counters, number paths, race board games, shape cards and nets, pattern tiles, position cards, part-whole mat, measuring strips, graph and sort mats, story cards, name card, alphabet chart, handwriting paper |
 | [printables/](printables/) | 79 student pages (PDF), one per lesson |
-| [teachers-edition/](teachers-edition/) | Printable Teacher's Edition: a year guide plus one book per unit (PDF and Word) |
 | [FORMAT.md](FORMAT.md) | How K2 lessons are written (lesson files, student page and app screens); the shared format is in [docs/content-format.md](../../docs/content-format.md) |
 | [assets/picture-library.json](assets/picture-library.json) | Picture keys used by printables and the app |
-| [tools/](tools/README.md) | `validate_lessons.py`, `render_printables.py`, `make_manipulatives.py`, `build_teachers_edition.py`; Andika font (SIL Open Font License) |
 
 ## Rebuilding
 
@@ -284,7 +282,6 @@ Every lesson is two files in `units/uNN-*/lessons/`:
 python3 -I tools/validate_lessons.py          # check every lesson against FORMAT.md
 python3 -I tools/render_printables.py         # student pages -> printables/
 python3 -I tools/make_manipulatives.py        # manipulatives -> manipulatives/
-python3 -I tools/build_teachers_edition.py    # Teacher's Edition PDFs -> teachers-edition/
 ```
 
 QA: `python3 -I ../qa/checks/lesson_checks.py --root units` reports 0 errors for K2 (4 warnings: Math-Practice-only pattern tags, one 7-section numeral page); `pdf_checks.py` reports 0 errors for printables and manipulatives.

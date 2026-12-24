@@ -232,7 +232,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 
 **Make it easier:** Use 2 or 3 cars and the same number of drivers first.
 
-**Make it harder:** Use 5 cars and 4 drivers so the difference is just one. Do the matching together; matching on their own is a K2 skill.
+**Make it harder:** Use 5 cars and 4 drivers so the difference is just one. Do the matching together; matching on their own is a Pre-K 4 skill.
 
 **Safety:** Use toys bigger than a toilet paper tube is wide.
 
@@ -248,7 +248,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 - **Where:** indoors or outdoors (sticks)
 - **Manipulative:** playdough-mats (blank letter mat for your child's first letter), letter-cards (their first letter)
 
-**Why:** Your child's first letter is the letter they know best. Building it with their hands and body gets them looking closely at its shape, without asking their hand to write a letter yet: copying letters comes after the basic strokes, so letter writing waits for K2.
+**Why:** Your child's first letter is the letter they know best. Building it with their hands and body gets them looking closely at its shape, without asking their hand to write a letter yet: copying letters comes after the basic strokes, so letter writing waits for Pre-K 4.
 
 **Materials:** your child's first letter card, playdough, a few sticks or straws, a cereal box or a book with that letter on it.
 
@@ -320,7 +320,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 - **Where:** outdoors or a big room; gross motor, energetic
 - **Manipulative:** none
 
-**Why:** Stopping and going on a signal is the K1 version of games like Red Light, Purple Light, which improved self-regulation in Head Start children.
+**Why:** Stopping and going on a signal is the Pre-K 3 version of games like Red Light, Purple Light, which improved self-regulation in Head Start children.
 
 **Materials:** a red paper circle and a green paper circle (or just your voice), a paper plate "steering wheel" for each driver.
 
@@ -340,7 +340,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 
 **Make it easier:** Just play stop and go. Add the claps another day.
 
-**Make it harder:** Make the stops come quickly and unexpectedly. Switching what the colors mean is a K2 game, so keep red as stop.
+**Make it harder:** Make the stops come quickly and unexpectedly. Switching what the colors mean is a Pre-K 4 game, so keep red as stop.
 
 **Safety:** Play away from real roads and driveways in use.
 
@@ -392,7 +392,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 - **Where:** indoors, table or floor
 - **Manipulative:** none
 
-**Why:** Young children can tell that a small hidden group changed before they can count it out, and this "nonverbal adding and taking away" with tiny sets is where early math operations start at K1.
+**Why:** Young children can tell that a small hidden group changed before they can count it out, and this "nonverbal adding and taking away" with tiny sets is where early math operations start at Pre-K 3.
 
 **Materials:** 3 or 4 toy cars, a "tunnel" (a cereal box with both ends open, or a dish towel over your hand).
 
@@ -428,7 +428,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 - **Where:** indoors or outdoors; gross motor
 - **Manipulative:** none
 
-**Why:** Making one more or one less with their own body and things they can see gives the same idea a second format, which helps it stick; the sets stay tiny, as fits K1.
+**Why:** Making one more or one less with their own body and things they can see gives the same idea a second format, which helps it stick; the sets stay tiny, as fits Pre-K 3.
 
 **Materials:** 4 cushions or paper plates as "parking spaces", 4 stuffed animals as cars.
 

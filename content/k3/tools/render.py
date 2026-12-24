@@ -76,6 +76,7 @@ def write_if_changed(path, data):
     fd, tmp = tempfile.mkstemp(dir=os.path.dirname(path), prefix=".tmp-", suffix=os.path.basename(path))
     with os.fdopen(fd, "wb") as f:
         f.write(data)
+    os.chmod(tmp, 0o644)  # mkstemp makes files only their owner can read
     os.replace(tmp, path)
     return True
 

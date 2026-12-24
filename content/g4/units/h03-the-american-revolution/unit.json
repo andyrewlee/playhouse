@@ -100,8 +100,8 @@
     },
     {
       "id": "g4-h03-check-m4",
-      "prompt": "Say: 'John Ashley and Elizabeth Freeman heard the same words about freedom. Why did they see them differently? What would you ask her?'",
-      "lookFor": "He used her unpaid work and would lose it; she wanted to be free. A why or how question for her.",
+      "prompt": "Say: 'Abigail Adams asked her husband to remember the ladies in the new laws, and he laughed. Why did they see it differently? What would you ask her?'",
+      "lookFor": "She couldn't vote or help choose the lawmakers, and married women had little control of property. He was one of the men with the power, and would have to share it. A why or how question for her.",
       "ifNotYet": "Revisit g4-h03-l04. Fold a page in two, one side for each person, and write what each could gain or lose.",
       "standards": ["D2.His.4.3-5", "D2.His.3.3-5"],
       "lessons": ["g4-h03-l04"]

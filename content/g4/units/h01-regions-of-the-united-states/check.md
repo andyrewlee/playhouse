@@ -15,10 +15,10 @@ Do the check a few days after lesson 4. It takes about 25 minutes, just the two 
 
 1. **Two maps for a trip (D2.Geo.3.3-5).** "You are planning a trip. You need to choose which state to visit, and then find the hotel. Which kind of map do you need for each job? Why?" **Answer:** Country or large-area map, then a town map; each scale shows different things
 2. **At the dentist (D2.Eco.3.3-5).** "What are the three kinds of resources? Give me one of each that a dentist uses." **Answer:** Natural: water; physical capital: a drill or chair; human capital: training
-3. **Pittsburgh, then and now (D2.Geo.5.3-5).** "Tell me how Pittsburgh changed. Give me one thing about the environment and one thing about how people live." **Answer:** Such as clearer air or fish returning; steel jobs giving way to hospitals and universities
-4. **Two deep questions (D2.His.3.3-5).** "A new railroad once came through a town. Ask me two deep questions about the people in that story." **Answer:** Such as who wanted it, who built it, whose land it crossed
+3. **The valley, then and now (D2.Geo.5.3-5).** "In 1900 a valley had orchards and a clear stream. By 1960 it had a highway and hundreds of houses. Today it has offices, and the stream runs through a pipe. Give me one change in the environment, one in how people live, and what might have caused one of them." **Answer:** Such as orchards gone or the stream in a pipe; farm work giving way to offices; the highway brought people
+4. **Two deep questions (D2.His.3.3-5).** "A big airport was once built beside a small farm town. Ask me two deep questions about the people in that story." **Answer:** Such as who wanted it, who lost their farms, how the noise changed people's lives
 5. **Crowded and empty (D2.Geo.6.3-5).** "The Northeast is small but crowded. A big part of the West has few people. Why do people end up living where they do?" **Answer:** Land reasons such as water or harbors; people reasons such as jobs, family or language
-6. **Wheat from Ohio (D2.Geo.11.3-5).** "When the Erie Canal opened, farmers in Ohio could send wheat to New York City. How did that change work for farmers in western New York?" **Answer:** Wheat paid them less, so many turned to fruit, milk, vegetables or nursery plants
+6. **The new ferry (D2.Geo.11.3-5).** "Farmers on an island sell milk to their neighbors. Then a daily ferry starts to run from a big city, and it brings visitors and cheaper milk. How might work on the island change?" **Answer:** Milk pays less, so some farmers switch; visitors bring new work
 7. **The mill closes (D2.Geo.5.3-5).** "A mill has just closed in a river town. Make up a likely change in the river, and a likely change in people's lives." **Answer:** Such as cleaner water; lost jobs, families moving, new work
 8. **The school bus (D2.Eco.3.3-5).** "Which kind of resource is a school bus? Which kind is a driver who knows the roads? Which kind is the metal the bus was made from?" **Answer:** Physical capital; human capital; natural resource
 9. **Mixed: our state's map (D2.Geo.3.3-5, D2.Geo.6.3-5).** Show a map of your state. "Where do most people here live? How can you tell from this map? Why do you think they live there?" **Answer:** Points to clusters of cities, and gives a land or people reason
@@ -33,10 +33,10 @@ Date: ____________
 | --- | --- | --- | --- | --- |
 | 1 | D2.Geo.3.3-5 | Large area, then town | | |
 | 2 | D2.Eco.3.3-5 | One of each kind | | |
-| 3 | D2.Geo.5.3-5 | One environment, one culture | | |
+| 3 | D2.Geo.5.3-5 | One environment, one culture, a cause | | |
 | 4 | D2.His.3.3-5 | Two questions about people | | |
 | 5 | D2.Geo.6.3-5 | Land reasons, people reasons | | |
-| 6 | D2.Geo.11.3-5 | Switched from wheat | | |
+| 6 | D2.Geo.11.3-5 | Farmers switch; new work | | |
 | 7 | D2.Geo.5.3-5 | River change, life change | | |
 | 8 | D2.Eco.3.3-5 | Physical, human, natural | | |
 | 9 | D2.Geo.3.3-5, D2.Geo.6.3-5 | Reads the map, gives a reason | | |

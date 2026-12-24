@@ -22,7 +22,7 @@
     {
       "id": "k1-u05-check-k1-u05-l1",
       "prompt": "Game: You finish it. 1. Read or sing as usual. Stop before the rhyming word with a \"what comes next?\" face. Say: \"Hickory, dickory, dock, the mouse ran up the...\"",
-      "lookFor": "On their own: 3 of 4 filled in. A word that rhymes and fits, even if it's not the book's word, counts (and is a great sign). This is a completion prompt in a familiar text, the K1 level; your child is never asked to make up a rhyme. A little help: 3 of 4 after you start the word (\"cl...\").",
+      "lookFor": "On their own: 3 of 4 filled in. A word that rhymes and fits, even if it's not the book's word, counts (and is a great sign). This is a completion prompt in a familiar text, the Pre-K 3 level; your child is never asked to make up a rhyme. A little help: 3 of 4 after you start the word (\"cl...\").",
       "ifNotYet": "Not yet looks like: stays quiet or fills in words that don't rhyme, even with a start. Secure: keep pausing in every rhyming book. Not yet twice: repeat one rhyme every day for a week before pausing in it.",
       "milestone": "Fills in the rhyming word at the end of a line in a familiar rhyme or book.",
       "skills": ["pa-rhyme-produce"],
@@ -52,7 +52,7 @@
     {
       "id": "k1-u05-check-k1-u05-m2",
       "prompt": "Game: Find the number's family. Each numeral card looks for its dot card. Say: \"This is 3. Which dots go with 3?\"",
-      "lookFor": "On their own: 3 of 3 matches. Counting the dots to match is fine. No numeral writing is part of K1. A little help: 3 of 3 after you count the dots on one card with your child.",
+      "lookFor": "On their own: 3 of 3 matches. Counting the dots to match is fine. No numeral writing is part of Pre-K 3. A little help: 3 of 3 after you count the dots on one card with your child.",
       "ifNotYet": "Not yet looks like: matches at random, even with counting together. Secure: spot numerals on walks. Not yet twice: use 1 and 2 only for a few days.",
       "milestone": "Matches the numerals 1, 2 and 3 to groups of that many.",
       "skills": ["cc-numeral-recognize"],
@@ -92,7 +92,7 @@
     {
       "id": "k1-u05-check-k1-u05-m4",
       "prompt": "Game: Snake race. 1. Say: \"Line the snakes up at the start. Which snake is longer?\"",
-      "lookFor": "On their own: 2 of 2 right. With your reminder to line them up, that is the K1 skill; lining them up without being told is a K2 step, so note it if your child does. A little help: right after you line them up for them.",
+      "lookFor": "On their own: 2 of 2 right. With your reminder to line them up, that is the Pre-K 3 skill; lining them up without being told is a Pre-K 4 step, so note it if your child does. A little help: right after you line them up for them.",
       "ifNotYet": "Not yet looks like: picks at random, or by the one that looks thicker. Secure: compare lengths all day (spoons, shoes). Not yet twice: use pairs with a huge difference and line them up together.",
       "milestone": "Lines up two objects to tell which is longer and which is shorter.",
       "skills": ["md-compare-direct"],

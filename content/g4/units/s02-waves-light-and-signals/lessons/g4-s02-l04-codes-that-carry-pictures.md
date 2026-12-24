@@ -64,7 +64,7 @@ About 10 minutes.
 
 ### Step 4. Predict and test: a fair race (12 min)
 
-**Do:** Your child predicts which code is faster and which makes fewer errors. Send one 12-dark picture with code A and the other with code B. Then swap the pictures between codes and send again. Time each one and count the wrong squares.
+**Do:** Your child predicts which code is faster and which makes fewer errors. Send one 12-dark picture with code A and the other with code B. Then put those copies out of sight, swap the pictures between codes and send again. Time each one and count the wrong squares.
 
 **Say:** "Why shouldn't we use an easy picture for one code and a hard one for the other?"
 

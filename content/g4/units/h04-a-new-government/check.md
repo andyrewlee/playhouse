@@ -24,7 +24,7 @@ Do the check a few days after lesson 4 or after the project. It takes about 25 m
 9. **Mixed: why a constitution? (D2.Civ.3.3-5, D2.Civ.5.3-5).** "Why do we have a constitution at all, and why does it split up power?" **Answer:** It sets who decides and the limits; so no one can control everything
 10. **Mixed: a bad rule (D2.Civ.1.3-5, D2.Civ.4.3-5).** "A city council makes a rule that no one may criticize the mayor. Which job is the council doing? What is wrong with the rule? Who could stop it?" **Answer:** Making local laws; it breaks freedom of speech; a court, or voters
 11. **Mixed: the crosswalk (D2.Civ.14.3-5, D2.Civ.2.3-5).** "Your street needs a crosswalk. Tell me three things people could do to get one. Why would it matter if nobody joined in?" **Answer:** Such as a petition, a letter, speaking at a meeting; leaders may not know or act
-12. **Mixed: a worry heard (D2.Civ.10.3-5, D2.Civ.12.3-5).** "When the disabilities law was being written, some business owners were worried. Why? How did that change the law?" **Answer:** The cost; a business needn't make a change that is too hard or costly for it
+12. **Mixed: the corner shop (D2.Civ.10.3-5, D2.Civ.12.3-5).** "A town wants to stop shops from giving out plastic bags. The owner of a tiny corner shop is worried. Why might that be? How could the council change the rule to help, and still keep its main promise?" **Answer:** Such as the cost of paper bags; more time or help for small shops, with the rule kept
 
 ## Record sheet
 
@@ -43,6 +43,6 @@ Date: ____________
 | 9 | D2.Civ.3.3-5, D2.Civ.5.3-5 | Sets limits, splits power | | |
 | 10 | D2.Civ.1.3-5, D2.Civ.4.3-5 | Council, speech, court | | |
 | 11 | D2.Civ.14.3-5, D2.Civ.2.3-5 | Three tools and a reason | | |
-| 12 | D2.Civ.10.3-5, D2.Civ.12.3-5 | Cost; a limit in the law | | |
+| 12 | D2.Civ.10.3-5, D2.Civ.12.3-5 | A real worry; a change that keeps the rule | | |
 
 **Total Got it:** ______ of 12

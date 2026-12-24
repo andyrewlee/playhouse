@@ -15,7 +15,7 @@ Do this about a week after lesson 4, once the taps and claps have stopped. It ta
 
 1. **The beach ball (4-PS4-1).** "A beach ball floats far from shore, where the waves don't break. Wave after wave goes past. What does the ball do? What do the waves carry?" **Answer:** Bobs near the same place; energy
 2. **Draw and label (4-PS4-1).** "Draw a wave with its resting line. Label an amplitude and a wavelength. Now draw another with the same wavelength and a bigger amplitude." **Answer:** Line to crest; crest to crest; the second is taller with crests equally far apart
-3. **Reading at night (4-PS4-2).** "It's night, and you're reading under a lamp. Draw how the light lets you see the page." **Answer:** Lamp to page, page to eye
+3. **Soup by candlelight (4-PS4-2).** "The power is out, and you're eating soup by the light of one candle. Draw how the light lets you see your spoon." **Answer:** Candle to spoon, spoon to eye
 4. **Send a row (4-PS4-3).** "Clap means dark and tap means white. Send me this row: dark, white, white, dark, dark. Now tell me a shorter way to send a row that has 10 white squares." **Answer:** Clap, tap, tap, clap, clap; say "10 white"
 5. **Plan the test (3-5-ETS1-3).** "You made a code with a flashlight. How would you find out if long flashes or short flashes make fewer mistakes? Tell me your whole test." **Answer:** Change only the flash length; same picture, people and place; repeat; count mistakes
 6. **The hidden cat (4-PS4-2).** "My cat hides behind the couch. The room is bright. Why can't I see her? Tell me two ways I could, without moving the couch." **Answer:** The couch blocks light from the cat; move, or use a mirror
@@ -32,7 +32,7 @@ Date: ____________
 | --- | --- | --- | --- | --- |
 | 1 | 4-PS4-1 | Bobs in place; energy | | |
 | 2 | 4-PS4-1 | Labels right; second one taller | | |
-| 3 | 4-PS4-2 | Lamp, page, eye | | |
+| 3 | 4-PS4-2 | Candle, spoon, eye | | |
 | 4 | 4-PS4-3 | Right signals; count the run | | |
 | 5 | 3-5-ETS1-3 | One change, repeat, count | | |
 | 6 | 4-PS4-2 | Light blocked; move or mirror | | |

@@ -15,13 +15,14 @@ The most important part is the checking. A talking computer can sound sure and s
 
 ## Materials
 
-- Rhyme cards (to print; shoe, door, moon and others), or real things: a shoe, a door.
+- Rhyme cards (to print). Pull out moon, spoon, boat, log, cake and hat. A real shoe and a door.
 - A clean sock to make a puppet called Robot. Draw two eyes if you like.
 - Guess the Next Word page (to print), crayons.
 
 ## Before you start
 
 - Pick 3 rhymes your child knows well, like "One, two, buckle my shoe" and "Hey diddle diddle."
+- Say these five lines once. Each ends on one of your cards: "The cow jumped over the... **moon**." "The dish ran away with the... **spoon**." "Row, row, row your... **boat**." "Five green and speckled frogs sat on a speckled... **log**." "Pat-a-cake, pat-a-cake, baker's man, bake me a... **cake**."
 - Practice Robot's beep voice once. Robot will make a few silly guesses on purpose.
 
 ## Teach it
@@ -48,9 +49,9 @@ Then do the screens together. The app says a rhyme and stops. Your child picks t
 
 **Session A, first round (3 min).** Right after the screen, Robot says one rhyme line and stops. Your child finishes it. Stop while they still want more.
 
-**Session B.** **Check the robot.** Lay the rhyme cards face up between you. Robot and your child take turns.
+**Session B.** **Check the robot.** Lay the moon, spoon, boat, log and cake cards face up between you. Robot and your child take turns.
 
-- **Robot's turn:** Robot says a rhyme line and guesses the last word. Sometimes Robot is right ("Hey diddle diddle, the cow jumped over the moon"), sometimes silly ("...over the spoon"). Your child gives a thumbs up or down. Thumbs down? Your child finds the right rhyme card and teaches Robot, and that card goes in their pile.
+- **Robot's turn:** Robot says a rhyme line and guesses the last word. Sometimes Robot is right ("Hey diddle diddle, the cow jumped over the moon"), sometimes silly ("...over the cake"). Your child gives a thumbs up or down. Thumbs down? Your child finds the right rhyme card and teaches Robot, and that card goes in their pile.
 - **Your child's turn:** they choose a card and start its rhyme for Robot to finish. Robot usually gets it, but not always.
 
 After five lines, count the cards in your child's pile: that's how many times they caught Robot. Robot says, **"Beep. Thank you for checking me."**
@@ -81,14 +82,14 @@ End by finishing real things: **Say: Time for... bed! Wash your... hands!**
 
 - **Warm-up:** Say "One, two, buckle my..." and stop. If your child says "shoe" fast, go straight to checking Robot; if not, sing the whole rhyme together first, then pause.
 - **Ask, don't tell:** "What word do you think comes next?" "How do you know it is shoe and not hat?" "Why do we check what Robot says?" Spot the mistake: Teddy says "Row, row, row your... car!" "Is Teddy right?"
-- **If your child is stuck:** "Listen to the start: sh... What could it be?" Then hold up two rhyme cards: "Is it shoe, or hat?" Show them, then let them do the next one themselves.
-- **When they get it right:** "How did you know Robot's spoon was silly? Sing the line again for me." Then try it somewhere new: pause at the last word of a line in a bedtime book.
+- **If your child is stuck:** "Listen to the start: sh... What could it be?" Then hold up the real shoe and the hat card: "Is it shoe, or hat?" Show them, then let them do the next one themselves.
+- **When they get it right:** "How did you know Robot's cake was silly? Sing the line again for me." Then try it somewhere new: pause at the last word of a line in a bedtime book.
 - **Come back to it:** A day or two later, in the car or at bath time, let Robot (or Teddy) finish a rhyme with a silly word and see if your child catches it with no warning.
 
 ## Scaffold
 
 - Sing the whole rhyme twice before you pause.
-- Hold up the two rhyme cards before the pause, so your child picks instead of saying.
+- Hold up two cards before the pause, the right one and a silly one, so your child picks instead of saying.
 - Say the first sound of the word: "buckle my sh..."
 
 ## Extend

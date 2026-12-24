@@ -9,16 +9,16 @@
 
 ## Why this matters
 
-This is numeral recognition: knowing that the mark "3" means three things. Until now your child has said number words, counted small groups and seen 1 to 3 at a glance. Today they link those amounts to written numerals. In Unit 6 they add 4 and 5, and in K2 they read numerals to 10. In K3 they write numbers 0 to 20 and label a group with its numeral, the Common Core Kindergarten standard K.CC.A.3. Counting each thing once (K.CC.B.4.a) is how they check their match today.
+This is numeral recognition: knowing that the mark "3" means three things. Until now your child has said number words, counted small groups and seen 1 to 3 at a glance. Today they link those amounts to written numerals. In Unit 6 they add 4 and 5, and in Pre-K 4 they read numerals to 10. In Kindergarten they write numbers 0 to 20 and label a group with its numeral, the Common Core Kindergarten standard K.CC.A.3. Counting each thing once (K.CC.B.4.a) is how they check their match today.
 
-A few short sessions of a straight number board game improved counting, number reading and comparing, and the gains lasted weeks, which is why the Number Road comes back as a review game this unit. Parents counting and naming groups the child can see is linked to understanding what number words mean. Writing numerals waits for K2 and K3, so today is all about matching, never writing.
+A few short sessions of a straight number board game improved counting, number reading and comparing, and the gains lasted weeks, which is why the Number Road comes back as a review game this unit. Parents counting and naming groups the child can see is linked to understanding what number words mean. Writing numerals waits for Pre-K 4 and Kindergarten, so today is all about matching, never writing.
 
 ## Materials
 
 - Numeral cards (to print). Use only 1, 2 and 3. The dot strip on the back lets your child check their match.
 - Counters (to print). Use 6 of one kind as "raindrops".
 - Dot cards 1 to 3 (to print).
-- Weather Station pages (to print). Cut out the number tiles on page 1 ahead of time.
+- Weather Station pages (to print). Cut out the number tiles at the bottom of page 1 ahead of time.
 - Crayons. Substitutes: buttons or cereal for counters; 1, 2 and 3 written big on sticky notes for numeral cards.
 - The feelings card, by the weather chart.
 
@@ -63,7 +63,7 @@ Sit beside your child with the 1, 2 and 3 cards. Touch-count the groups on scree
 
 Whoever drops the last raindrop that fills the last cloud shouts "Rain!" and sweeps the drops back into the bowl. Play again with the clouds in a new order.
 
-**Match it.** On page 1, your child places each number tile on the group with that many: 1 sun, 2 mittens, 3 umbrellas. After each one, flip a numeral card and check with the dots.
+**Match it.** On page 1, your child places each number tile on the group with that many: 1 sun, 2 boots, 3 umbrellas. After each one, flip a numeral card and check with the dots.
 
 **Quick look and match.** Flash a dot card from last week. Your child says how many, then finds the numeral card that matches. End by counting real things: **Say: Show me 3 fingers. Now find the card that says 3.**
 
@@ -119,7 +119,7 @@ Hold up a numeral card with the dot side hidden. The code says how many raindrop
 - **Your child calls every card "three".** They may be saying their favorite counting word. Count the group together, then say the card's name.
 - **Your child mixes up 2 and 3.** The closest pair. Say: "Let's check with the dots!" and flip the card.
 - **Your child counts the group right but puts down the wrong card.** They know the amount, not yet the numeral. Hold the right card next to the group: "This one says 3. Three raindrops."
-- **Parent mistake: asking your child to write the numbers.** Writing numerals waits until K2 and K3.
+- **Parent mistake: asking your child to write the numbers.** Writing numerals waits until Pre-K 4 and Kindergarten.
 - **Parent mistake: moving on too fast, or rewarding.** Stay at 1 to 3 until it's easy, skip stickers, and praise what your child did: "You checked with the dots!"
 
 ## Check for understanding

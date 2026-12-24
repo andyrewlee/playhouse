@@ -23,7 +23,7 @@ The cards named like `this` are on the unit page, under the cards to print.
    **Say: "Hickory, dickory, dock, the mouse ran up the..."** *clock!*
 2. **Say: "You finished it! Dock and clock rhyme."**
 
-- **On their own:** 3 of 4 filled in. A word that rhymes and fits, even if it's not the book's word, counts (and is a great sign). This is a completion prompt in a familiar text, the K1 level; they are never asked to make up a rhyme.
+- **On their own:** 3 of 4 filled in. A word that rhymes and fits, even if it's not the book's word, counts (and is a great sign). This is a completion prompt in a familiar text, the Pre-K 3 level; they are never asked to make up a rhyme.
 - **A little help:** 3 of 4 after you start the word ("cl...").
 - **Not yet:** stays quiet or fills in words that don't rhyme, even with a start.
 - **Formats:** App: say screens with your thumbs-up. Hands-on: You finish it. Everyday: fills in a rhyme in a song in the car.
@@ -79,7 +79,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 2. Do all three.
 3. **Say: "You matched 3 with three dots!"**
 
-- **On their own:** 3 of 3 matches. Counting the dots to match is fine. No numeral writing is part of K1.
+- **On their own:** 3 of 3 matches. Counting the dots to match is fine. No numeral writing is part of Pre-K 3.
 - **A little help:** 3 of 3 after you count the dots on one card with your child.
 - **Not yet:** matches at random, even with counting together.
 - **Formats:** App: drag the dots to the numeral. Hands-on: number families. Everyday: points to a 1, 2 or 3 on a door or a clock and names it.
@@ -94,9 +94,9 @@ The cards named like `this` are on the unit page, under the cards to print.
 
 **Game: Word finder.**
 
-1. On the right page: **Say: "Where is the puddle in this picture? Show me."** *Your child points.*
+1. On the right page: **Say: "Where are the tracks in this picture? Show me."** *Your child points.*
 2. **Say: "Tell me about this picture."** Listen for a target word.
-3. **Say: "You remembered puddle! You learned a new word."**
+3. **Say: "You remembered tracks! You learned a new word."**
 
 - **On their own:** points to the right picture for every target word. If they also use one themselves in talk or play, write it in the notes: that is an everyday try. Understanding a word comes before saying it, so pointing is real evidence.
 - **A little help:** points to all of them after you give the kid-friendly meaning again.
@@ -136,7 +136,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 2. **Say: "Tell me about your picture."** Write your child's words on it exactly as they say them.
 3. **Say: "You used circles and lines, and you told me all about it!"**
 
-- **On their own:** at least 2 circles (closed or nearly) and 1 line, and they tell you one thing about it. Neatness does not matter.
+- **On their own:** at least 1 round shape (closed or nearly) and 1 line on purpose, and they tell you one thing about it. Neatness does not matter.
 - **A little help:** draws after you build the snowman with `shape-pieces` first, or tells after a choice question ("Is it a snowman or a sun?").
 - **Not yet:** only scribbles, or no telling even with a choice.
 - **Formats:** App: tap shapes to build, then tell. Hands-on: drawing. Everyday: tells you about a drawing your child made on their own.
@@ -155,7 +155,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 2. **Say: "Which one is shorter?"**
 3. **Say: "You lined them up to check!"**
 
-- **On their own:** 2 of 2 right. With your reminder to line them up, that is the K1 skill; lining them up without being told is a K2 step, so note it if they do.
+- **On their own:** 2 of 2 right. With your reminder to line them up, that is the Pre-K 3 skill; lining them up without being told is a Pre-K 4 step, so note it if they do.
 - **A little help:** right after you line them up for your child.
 - **Not yet:** picks at random, or by the one that looks thicker.
 - **Formats:** App: tap the longer one. Hands-on: strips or real things. Everyday: "My scarf is longer!"

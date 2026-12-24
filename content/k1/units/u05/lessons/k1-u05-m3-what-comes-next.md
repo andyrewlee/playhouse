@@ -9,7 +9,7 @@
 
 ## Why this matters
 
-This is patterning: noticing what repeats and using it to predict what comes next. An AB pattern, like sun, cloud, sun, cloud, is the simplest kind. Filling a missing piece and extending an AB pattern are the next steps after copying. In K2 your child copies patterns in new places and tries ABB patterns, and in K3 they name the part that repeats and turn a color pattern into a clap pattern. Patterns have no Kindergarten content standard of their own; they build the Common Core habit of looking for structure (Mathematical Practice 7), which later helps with counting by tens and number patterns.
+This is patterning: noticing what repeats and using it to predict what comes next. An AB pattern, like sun, cloud, sun, cloud, is the simplest kind. Filling a missing piece and extending an AB pattern are the next steps after copying. In Pre-K 4 your child copies patterns in new places and tries ABB patterns, and in Kindergarten they name the part that repeats and turn a color pattern into a clap pattern. Patterns have no Kindergarten content standard of their own; they build the Common Core habit of looking for structure (Mathematical Practice 7), which later helps with counting by tens and number patterns.
 
 Early pattern skill predicts later math. Play with a light adult nudge beat direct teaching for early math, and the grown-up's job is to set up the play and ask questions without taking over. So you set up the patterns and chant them, and your child does the fixing.
 
@@ -17,9 +17,9 @@ Early pattern skill predicts later math. Play with a light adult nudge beat dire
 
 - Pattern strips (to print), with their loose pieces.
 - Counters in 2 colors (to print).
-- 3 or 4 mittens or gloves of one color and 3 or 4 of another.
-- What Comes Next pages (to print). Cut out the loose pieces on page 2 ahead of time.
-- Crayons. Substitutes: two kinds of snacks (crackers and grapes), or two kinds of blocks.
+- 3 or 4 mittens or gloves of one color and 3 or 4 of another. No mittens? Use the counters in 2 colors.
+- What Comes Next pages (to print). Cut out the loose pieces on page 2 ahead of time. They fit the empty boxes on page 1.
+- Crayons. Substitutes: two kinds of snacks (crackers and cheese cubes), or two kinds of blocks.
 - The feelings card.
 
 ## Before you start
@@ -59,15 +59,15 @@ Sit beside your child and chant each pattern out loud together. If you skip the 
 
 **Wind Blew It.** Lay out a pattern strip of 6 pieces. Take turns being the wind and the fixer.
 
-- **The wind** blows ("whoosh!") while the fixer covers your child's eyes, and chooses one piece to blow away. The end piece is easiest to fix; a middle piece is tricky.
-- **The fixer** opens your child's eyes, chants the pattern from the start and puts the right piece in the gap. The chant is their best tool.
+- **The wind** blows ("whoosh!") while the fixer hides their eyes, and chooses one piece to blow away. The end piece is easiest to fix; a middle piece is tricky.
+- **The fixer** looks, chants the pattern from the start and puts the right piece in the gap. The chant is their best tool.
 - **Each fixed gap** earns the fixer a mitten from the pile, and the fixer picks red or blue. Each of you lays your mittens in your own line.
 
 When the mitten pile is gone, chant both mitten lines. Did anyone pick red, blue, red, blue? When your child is the wind, they will usually blow away the end piece. On your turn, take a middle one.
 
 **Silly weather.** Make a pattern and put the wrong piece at the end on purpose. **Say: Sun, cloud, sun, cloud, cloud. Uh oh. Does that look right?** Let your child catch it and fix it.
 
-**What Comes Next page.** Chant each row together. Your child puts a loose piece on the empty box, then colors it. End with a real pattern they can eat: cracker, grape, cracker, grape.
+**What Comes Next page.** Chant each row together. Your child puts a loose piece on each empty box. End with a real pattern they can eat: cracker, cheese, cracker, cheese.
 
 ### 5. Talk about it (1-2 min), sessions A and B
 
@@ -121,7 +121,7 @@ On the card, put one red and one blue counter (or draw a red and a blue mitten),
 - **Your child adds their favorite piece every time.** Chant together and stop just before their turn, so the rhythm tells them.
 - **Your child repeats the last piece: sun, cloud, cloud, cloud.** They are copying the end, not the pattern. Point and chant from the start.
 - **Your child can extend but can't fix a middle gap.** Middle gaps are harder. Chant from the beginning and stop at the gap.
-- **Parent mistake: patterns that are too long or tricky.** Stick to AB. Patterns like sun, sun, cloud wait for K2.
+- **Parent mistake: patterns that are too long or tricky.** Stick to AB. Patterns like sun, sun, cloud wait for Pre-K 4.
 - **Parent mistake: fixing it for your child, or rewarding.** Chant first, then wait. Skip stickers and praise what they did: "You listened to the pattern!"
 
 ## Check for understanding
@@ -137,5 +137,5 @@ During Wind Blew It on another day, lay out sun, cloud, sun, cloud, sun, then an
 ## Everyday moments
 
 - **Laundry:** lay mittens or gloves in a pattern on the bed. "Big, little, big, little. What's next?"
-- **Snack:** cracker, grape, cracker, grape. Your child adds the next snack before they eat it.
+- **Snack:** cracker, cheese, cracker, cheese. Your child adds the next snack before they eat it.
 - **Walks:** step, jump, step, jump on the sidewalk.

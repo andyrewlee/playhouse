@@ -20,7 +20,7 @@ One short sitting a day, 10 to 15 minutes. The app's Today page gives you one pa
 
 Week numbers in this guide are the plan's pace, not dates. If a week slips, the app keeps your place and the unit still ends with its check.
 
-About three-quarters of every session is review. Items come back on an expanding schedule: same day, 1 day, 3 days, 7 days, then 14 days, never longer at K1 until secure, most overdue first, with at most one new item a session. The app keeps this list for you; on paper, use the review list below.
+About three-quarters of every session is review. Items come back on an expanding schedule: same day, 1 day, 3 days, 7 days, then 14 days, never longer at Pre-K 3 until secure, most overdue first, with at most one new item a session. The app keeps this list for you; on paper, use the review list below.
 
 **Secure means:** 4 of their last 5 tries on their own, across at least 3 days that span a week or more, in at least 2 formats (for example the app and pointing in a book), including one success a week or more after the try before. A secure skill they miss on 2 separate days goes back to "developing". Record each try as on their own / a little help / not yet.
 
@@ -55,7 +55,7 @@ Levels. Move up a level only after your child does the current one smoothly abou
 
 1. Your child sings and does the motions with you.
 2. Your child holds up the right number of fingers at the end of each verse, by themselves.
-3. Your child crouches on them "log" and stays frozen until the words "jumped into the pool", then jumps. Waiting for the cue is the self-control part.
+3. Your child crouches on a pretend "log" and stays frozen until the words "jumped into the pool", then jumps. Waiting for the cue is the self-control part.
 
 If a level gets hard on a tired day, drop back one. That is normal.
 
@@ -65,7 +65,7 @@ Units 1 to 4 each gave your child one feeling word: happy, sad, mad and scared. 
 
 - **Every warm-up:** a 10-second check-in with a 4-face card (happy, sad, mad, scared). **Say: How do you feel right now?** Every answer is accepted. If your child picks sad or mad, offer a turtle breath or "Tell me about it."
 - **Once a day, while your child is calm:** practice the Turtle Technique for under a minute: stop, tuck into your shell, take 3 breaths, come out. Bedtime works well. It is far easier to use upset once it has been practiced calm.
-- **In real upsets:** coach the feeling. Notice it, name it ("You look mad. The tower fell."), accept it, then set a limit on behavior if needed. At K1 your child will not calm down alone yet, and that is expected.
+- **In real upsets:** coach the feeling. Notice it, name it ("You look mad. The tower fell."), accept it, then set a limit on behavior if needed. At Pre-K 3 your child will not calm down alone yet, and that is expected.
 - **Feelings in books:** each book of the week below has one "How does she (or he) feel?" pause. Point to the character's face, then hold up the 4-face card.
 - **Feelings hunt this unit:** weather has moods too. "The sky looks grumpy today. How do you feel when it rains?" Accept any answer; some children love rain.
 
@@ -75,7 +75,7 @@ Read the book at least 3 times that week, and make it a talking time (dialogic r
 
 Use the PEER loop with every prompt: **P**rompt your child, **E**valuate (say "yes!" or gently fix it), **E**xpand (add a few words to what they said), **R**epeat (they say the longer version if they want to).
 
-| Week | Book | Target words (kid meaning) | K1 prompt card |
+| Week | Book | Target words (kid meaning) | Pre-K 3 prompt card |
 |---|---|---|---|
 | 17 | The Mitten by Jan Brett | **mitten:** a warm hand cover with one spot for your fingers and one for your thumb. **squeeze:** push into a tight little space. **stretch:** pull something so it gets bigger. | Completion: "Nicki dropped his white..." (*mitten*). Open-ended: "What is happening on this page?" and "What do you think will happen next?" Who/what/where: "Who is crawling into the mitten now?" and "Where is the mitten?" Feelings pause: "Look at all the animals squished inside. How do they feel?" |
 | 18 | Mushroom in the Rain by Mirra Ginsburg | **shelter:** a place that keeps you dry and safe. **soaked:** very, very wet. **crowded:** so many in one spot there's hardly any room. | Completion: "The rain came down and the ant got all..." (*wet*). Open-ended: "What do you see on this page?" and "How can they all fit?" Who/what/where: "Who came to the mushroom next?" and "Where is the rabbit hiding?" Feelings pause: when the fox comes, "How does the rabbit feel?" |
@@ -88,7 +88,7 @@ If you can't find a book, any snow, rain or cloud picture book works: pick 2 or 
 
 Play the Number Road game once or twice a week in a math review session, 5 to 10 minutes. A short, straight 1-to-10 board game improved counting, number reading and comparing, and the gains lasted weeks; round boards did not work.
 
-**This unit's board: Puddle Road.** Print the `number-road` board (to print) and decorate it for weather: a rain cloud at the start, a puddle drawn around each number 1 to 10 from left to right, and a sun at the end. Your child's pawn is a small toy frog or a raindrop counter; yours is a boot.
+**This unit's board: Puddle Road.** Print the weather road from `number-road` (to print), or decorate the plain one: a rain cloud at the start, a puddle drawn around each number 1 to 10 from left to right, and a sun at the end. Your child's pawn is a small toy frog or a raindrop counter; yours is a boot.
 
 How to play: take turns with the 1-2 spinner. Hop that many puddles, saying each number you land on as you go ("5, 6!"). The first one to the sun calls out the weather: "Sunny!" Keep the board in a straight line, left to right, every time.
 
@@ -121,7 +121,7 @@ If one is still "not yet" by week 20, that is fine. It stays on the review list 
 - long-short-strips (Long and Short)
 - number-road (Puddle Road review game)
 
-**Lesson pages:** each lesson has one page to print, at the end of its own page here. A few need cutting ahead of time (number tiles in m2, loose pattern pieces in m3).
+**Lesson pages:** each lesson has one page to print, at the end of its own page here. Two need cutting ahead of time: the number tiles in Numerals 1, 2, 3 and the loose pieces in What Comes Next?
 
 **From around the house:**
 - A 4-face feelings card: draw happy, sad, mad and scared faces on an index card
@@ -163,7 +163,7 @@ Use this on Friday or in a second sitting if you are not using the app. Pick the
 - Plus Signs (`k1-u04-l4`): crosses in the flour tray, exposure only.
 - Shape Sort (`k1-u04-m1`): round snowballs, square windows, a turned triangle.
 - More or Fewer? (`k1-u04-m2`): which cloud has more raindrops, 2 or 6?
-- Snack Patterns (`k1-u04-m3`): copy a cracker, grape pattern.
+- Snack Patterns (`k1-u04-m3`): copy a cracker, cheese pattern.
 - Give Me 3 (`k1-u04-m4`): "Give teddy 3 snowballs."
 
 **From Units 1 to 3 (when they come due)**

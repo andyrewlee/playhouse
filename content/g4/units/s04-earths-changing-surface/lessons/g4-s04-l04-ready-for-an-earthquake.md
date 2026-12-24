@@ -24,7 +24,7 @@ To *compare* solutions, a scientist asks the same questions of each. What does i
 10 minutes.
 
 - Shake table: a baking tray with a rim, about 15 marbles of one size, and a smaller tray or stiff piece of cardboard that lies on the marbles with room to slide.
-- About 40 pieces of dry spaghetti, broken into 10 centimeter lengths, and 30 mini marshmallows or small balls of clay.
+- About 50 pieces of dry spaghetti, broken into 10 centimeter lengths, and 35 mini marshmallows or small balls of clay. Keep 10 whole strands too. A slanted brace has to be longer than the sides, about 14 centimeters, so break those off as you need them.
 - Tape, a ruler, a timer, 4 coins for weights and a piece of card.
 - Know where your sturdy table is, and which tall things in your home aren't fixed to a wall.
 - Clean up marbles as you go, because they're slippery underfoot and dangerous for small children to swallow.
@@ -182,7 +182,7 @@ Put the towers and the table away. There isn't one perfect answer to 6 or 8. Wha
 
 ### How High Dare You Go? (18 min)
 
-**You need:** the shake table, 25 pieces of spaghetti and 15 marshmallows for each player, a ruler, a timer
+**You need:** the shake table, 25 whole strands of spaghetti (break them to any length) and 15 marshmallows for each player, a ruler, a timer
 
 Players have 6 minutes to build. Before the shaking, each one *bets* on how hard a shake their tower can take: gentle (2 centimeters), strong (4) or wild (6), for 10 seconds. If it's standing at the end, score its height in centimeters times 1 for gentle, 2 for strong or 3 for wild. If it falls, score 0. Rebuild with whatever isn't broken, and play again. Highest total after two rounds wins. Is it better to be tall and gentle, or short and wild?
 

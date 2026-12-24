@@ -22,8 +22,8 @@
     {
       "id": "k1-u06-check-k1-u06-l1",
       "prompt": "Game: Clap train. Each clap is a train car. Say: \"Rock-et. How many cars on this train? Clap it!\"",
-      "lookFor": "On their own: 4 of 5 one- and two-syllable words. The K1 benchmark is your child's name and 2-syllable words. A little help: 4 of 5 after you say the parts slowly.",
-      "ifNotYet": "Not yet looks like: one clap per word, or many fast claps, even with slow parts. Secure: clap names at meals and keep 3-syllable words as fun. Not yet twice: stomp or jump the parts with your child. Clapping 3 syllables on their own is a K2 benchmark.",
+      "lookFor": "On their own: 4 of 5 one- and two-syllable words. The Pre-K 3 benchmark is your child's name and 2-syllable words. A little help: 4 of 5 after you say the parts slowly.",
+      "ifNotYet": "Not yet looks like: one clap per word, or many fast claps, even with slow parts. Secure: clap names at meals and keep 3-syllable words as fun. Not yet twice: stomp or jump the parts with your child. Clapping 3 syllables on their own is a Pre-K 4 benchmark.",
       "milestone": "Claps 2-syllable words and tries 3-syllable words with you.",
       "skills": ["pa-syllable-count"],
       "standards": ["RF.K.2.b"],
@@ -72,7 +72,7 @@
     {
       "id": "k1-u06-check-k1-u06-m3",
       "prompt": "Game: A driver for every car. 1. Say: \"Which has more, the cars or the drivers?\" Your child points.",
-      "lookFor": "On their own: 2 of 2 \"more\" picks right. Matching with your help is the K1 level; matching on their own to compare is K2 (Scope and sequence in the level guide, \"Not in K1\"). A little help: right after you spread the groups out.",
+      "lookFor": "On their own: 2 of 2 \"more\" picks right. Matching with your help is the Pre-K 3 level; matching on their own to compare is Pre-K 4 (Scope and sequence in the level guide, \"Not in Pre-K 3\"). A little help: right after you spread the groups out.",
       "ifNotYet": "Not yet looks like: picks at random or always the same side. Secure: compare at meals (more forks or more spoons?). Not yet twice: use 1 and 5 only.",
       "milestone": "Picks the group with more when groups clearly differ, and matches one to one with your help to check.",
       "skills": ["cc-compare-groups"],

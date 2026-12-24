@@ -22,7 +22,7 @@ The two are separate dials. You can have tall and long, tall and short, low and 
 
 About 10 minutes.
 
-- 6 long strips of paper, about 10 centimeters wide. Cut sheets the long way and tape two or three end to end, or use a roll of receipt or shelf paper.
+- 9 long strips of paper, about 10 centimeters wide: 1 to practice on, 6 for Day 1 and 2 for the drawing on Day 2. Cut sheets the long way and tape two or three end to end, or use a roll of receipt or shelf paper.
 - A marker or soft pencil, a ruler with centimeters and a book.
 - The rope from last lesson.
 - Practice once: one person moves the marker away and back over the same 4 centimeters, again and again, at a steady beat, always along the same line. The other person pulls the paper strip under it, at a right angle, smoothly. You get a wavy line. A book beside the marker keeps the hand from wandering.

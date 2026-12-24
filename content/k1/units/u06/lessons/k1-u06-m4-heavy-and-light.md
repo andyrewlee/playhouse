@@ -8,9 +8,9 @@
 
 ## Why this matters
 
-Your child has compared big and little, and long and short. Now they add heavy and light, comparing by feel. In K2 they compare weight and capacity more carefully, and in K3 they describe what can be measured and say which of two objects has "more of" or "less of" an attribute. Those are the Common Core kindergarten measurement standards.
+Your child has compared big and little, and long and short. Now they add heavy and light, comparing by feel. In Pre-K 4 they compare weight and capacity more carefully, and in Kindergarten they describe what can be measured and say which of two objects has "more of" or "less of" an attribute. Those are the Common Core kindergarten measurement standards.
 
-Experts recommend teaching measurement along a developmental path, alongside number, with lots of words to describe the world. Measurement starts with noticing an attribute and comparing two objects directly, long before tools or units, so very different pairs and your words do the work at K1. Guided play, where you set it up and ask questions, suits a goal like this.
+Experts recommend teaching measurement along a developmental path, alongside number, with lots of words to describe the world. Measurement starts with noticing an attribute and comparing two objects directly, long before tools or units, so very different pairs and your words do the work at Pre-K 3. Guided play, where you set it up and ask questions, suits a goal like this.
 
 ## Materials
 
@@ -114,7 +114,7 @@ Be a robot with a camera but no hands. Look at each pair and guess out loud with
 - **Your child judges by looking and won't lift.** Put one thing in each of their hands before you ask anything.
 - **Your child says "big" instead of heavy.** Say it back: "Yes, and it is heavy too. It pulls your arm down."
 - **Your child mixes up "lighter."** "Light" also means a lamp. Say: "Lighter means easy to lift," and float the light one up.
-- **Parent mistake: pairs that are too close.** At K1 the difference should be easy to feel.
+- **Parent mistake: pairs that are too close.** At Pre-K 3 the difference should be easy to feel.
 
 ## Check for understanding
 

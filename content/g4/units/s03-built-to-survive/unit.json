@@ -33,8 +33,8 @@
     },
     {
       "id": "g4-s03-check-02",
-      "prompt": "Say: 'A walrus has a thick layer of fat. What does it do for the walrus? How could you prove it with two gloves and a bowl of ice water?'",
-      "lookFor": "It slows heat leaving the body (and stores energy). Test one glove with fat and one the same without it, for the same time in the same water.",
+      "prompt": "Say: 'A sea otter has no blubber. It has very thick fur that traps a layer of air. What does the air do for the otter in cold water? How could you prove it with zip bags and a bowl of ice water?'",
+      "lookFor": "It slows heat leaving the body, as blubber does. Make one bag glove with air or something fluffy between the bags and one the same with nothing, and test both for the same time in the same water.",
       "ifNotYet": "Revisit g4-s03-l02. Set up both gloves for 30 seconds and have your child explain why there are two.",
       "standards": [
         "4-LS1-1"
@@ -57,7 +57,7 @@
     },
     {
       "id": "g4-s03-check-04",
-      "prompt": "Say: 'I've been outside in the snow, and this cool room feels hot to me. You've been in here all day, and it feels chilly to you. Whose senses are broken?'",
+      "prompt": "Say: 'I've just come in from a hot, sunny yard, and this room feels cold to me. You've just climbed out of a cold pool, and it feels warm to you. Whose senses are broken?'",
       "lookFor": "Nobody's. Skin reports a change or a difference, and each brain compares it with what came before.",
       "ifNotYet": "Revisit g4-s03-l04. Do the three bowls again and fill in 'My skin noticed ___, so my brain guessed ___'.",
       "standards": [
@@ -105,8 +105,8 @@
     },
     {
       "id": "g4-s03-check-08",
-      "prompt": "Say: 'A harmless snake looks almost like a dangerous one. A hawk leaves it alone. Explain that, using eyes and brain.'",
-      "lookFor": "The hawk's eyes sense the snake's colors. Its brain matches them with danger and decides not to attack. The brain's guess is wrong, and the snake lives.",
+      "prompt": "Say: 'A butterfly opens its wings, and two big round spots on them look like an owl's eyes. A small bird darts away. Explain that, using eyes and brain.'",
+      "lookFor": "The bird's eyes sense the spots. Its brain matches them with an owl and decides on danger, so it flees. The brain's guess is wrong, and the butterfly lives.",
       "ifNotYet": "Revisit g4-s03-l04. Read about the tiger moth again and ask 'Which part worked, and which part was fooled?'",
       "standards": [
         "4-LS1-2"

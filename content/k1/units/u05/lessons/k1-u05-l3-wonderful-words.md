@@ -9,7 +9,7 @@
 
 ## Why this matters
 
-This is vocabulary: learning new words from books and using them in real life. In K2 your child starts asking what new words mean, and in K3 they meet the Common Core Kindergarten standards to ask and answer questions about unknown words in a story (RL.K.4), connect words to real life (L.K.5.c) and use words learned from reading and talk (L.K.6).
+This is vocabulary: learning new words from books and using them in real life. In Pre-K 4 your child starts asking what new words mean, and in Kindergarten they meet the Common Core Kindergarten standards to ask and answer questions about unknown words in a story (RL.K.4), connect words to real life (L.K.5.c) and use words learned from reading and talk (L.K.6).
 
 Teaching new words on purpose helps young children learn them, most of all when it is paired with meeting the words in books and talk. Back-and-forth turns matter more than how many words your child hears. Three-year-olds kept new words a week later when they heard the same story again, which is why this is the book of the week. Today's book also has this unit's "How does he feel?" pause, because naming feelings at 3 to 4 predicts getting along with others in kindergarten.
 
@@ -18,7 +18,7 @@ Teaching new words on purpose helps young children learn them, most of all when 
 - The Snowy Day by Ezra Jack Keats (library or shelf). Any snow or rain picture book works. If yours lacks these words, pick 2 or 3 that are in it (for rain: puddle, drip, soaked).
 - A few crackers or a bag of crunchy cereal.
 - A baking tray with a thin layer of flour or salt, for making tracks. Real snow, mud or sand is even better.
-- Socks for sliding on a smooth floor.
+- Socks for sliding on a smooth floor, with hard edges out of the way. Walk between the spots; socks are slippery.
 - Wonderful Words pages (to print). Crayons.
 - The feelings card, for the Peter pause too.
 
@@ -62,13 +62,13 @@ Sit beside your child with the book open. Act out each word as the app says it. 
 
 **Call My Word.** Set up three word spots: the flour tray (tracks), a cracker on a plate (crunch) and a smooth patch of floor (slide, in socks). Put two empty plates on the table, one for each of you.
 
-- **You call first.** **Say: Tracks!** Your child runs to the tray, walks their fingers or a toy across the flour and says the word: "Tracks!" They put a cracker on their plate.
+- **You call first.** **Say: Tracks!** Your child goes to the tray, walks their fingers or a toy across the flour and says the word: "Tracks!" They put a cracker on their plate.
 - **Your child calls for you.** They choose the word. Now and then do the wrong one: they call "Slide!" and you crunch a cracker. **Say: Did I do it right?** They send you to the right spot.
 - **Keep taking turns** until each of you has done all three words. Then the last word is everyone's: crunch the crackers on your plates together.
 
 *Your child may call "Crunch!" every time, because it ends in a snack.* That's fine. On your turn, call the one they skip.
 
-**Wonderful Words pages.** On page 1, say each word and its meaning. Your child colors the picture and tells you one thing about it. On page 2 they tap crayon dots across the snowy hill to make tracks. End by naming real things: **Say: What made tracks today? What went crunch?**
+**Wonderful Words pages.** On page 1, say each word and its meaning. Your child traces the word's picture with a finger and tells you one thing about it. On page 2 they tap crayon dots across the snowy hill to make tracks. End by naming real things: **Say: What made tracks today? What went crunch?**
 
 ### 5. Talk about it (1-2 min), sessions A and B
 

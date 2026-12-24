@@ -9,7 +9,7 @@
 
 ## Why this matters
 
-This is alphabet knowledge: knowing letters by name. Knowing letters is one of the two early skills that best predict later reading. At K1 the names are the skill, uppercase first. Every letter is said the same three-part way, name, sound, keyword ("A, /a/, apple"), because teaching a letter's name and sound together helps children learn both. The sound is exposure only. You never score it. In K2 their sounds are taught on purpose, and by the end of K3 your child meets the Common Core Kindergarten standard to recognize and name all upper- and lowercase letters (RF.K.1.d).
+This is alphabet knowledge: knowing letters by name. Knowing letters is one of the two early skills that best predict later reading. At Pre-K 3 the names are the skill, uppercase first. Every letter is said the same three-part way, name, sound, keyword ("A, /a/, apple"), because teaching a letter's name and sound together helps children learn both. The sound is exposure only. You never score it. In Pre-K 4 their sounds are taught on purpose, and by the end of Kindergarten your child meets the Common Core Kindergarten standard to recognize and name all upper- and lowercase letters (RF.K.1.d).
 
 T's sound is right at the start of its name, and letters like that are learned more readily. A's name is not its sound, so say both every time. Brief lessons with spread-out review of earlier letters help alphabet learning, so M and S join today's games.
 
@@ -69,7 +69,7 @@ Sit beside your child with the A and T cards in your lap. Hold up the matching c
 
 When A and T are both under the blanket, the storm is over: shout "Snow day!" and play again. Two or three rounds is plenty.
 
-**Meet A and T pages.** On page 1 your child covers the big A and T with cotton balls while you say "A, /a/, apple" and "T, /t/, tiger". On page 2 they color the A or the T in each box. End by naming one real thing: bite the apple together. **Say: A, /a/, apple!**
+**Meet A and T pages.** On page 1 your child covers the big A and T with cotton balls while you say "A, /a/, apple" and "T, /t/, tiger". On page 2 they circle the A or the T in each box. End by naming one real thing: bite the apple together. **Say: A, /a/, apple!**
 
 ### 5. Talk about it (1-2 min), sessions A and B
 
@@ -81,7 +81,7 @@ When A and T are both under the blanket, the storm is over: shout "Snow day!" an
 
 **Goal for you:** your child says the letter name at the end of every turn, with or without your help.
 **Ask:** "What do you notice about T?" "How is A different from M?" "Where should we bury that one so I can't find it?"
-**Then:** let your child's bury letters for you to find, and fade from naming the letter, to giving the keyword, to just waiting.
+**Then:** let your child bury letters for you to find, and fade from naming the letter, to giving the keyword, to just waiting.
 
 ## Questions to ask
 
@@ -122,7 +122,7 @@ Make a snow fort with pillows or a towel and put the toy at the door as the guar
 - **Your child calls T "plus" or "cross".** A great connection. Say: "It does look like a plus! When the line goes across the top, it's T."
 - **Your child calls A "M".** Both have pointy tops. Hold them side by side: "M has two mountains. A has one mountain and a line across."
 - **Your child says the sound instead of the name, or no sound at all.** Both are fine. The sound is play; only the name counts.
-- **Parent mistake: flashcard drilling, rewards or writing.** Keep letters inside games, skip stickers, and do not ask your child to write A or T. At K1 the only letters they write are their own name marks.
+- **Parent mistake: flashcard drilling, rewards or writing.** Keep letters inside games, skip stickers, and do not ask your child to write A or T. At Pre-K 3 the only letters they write are their own name marks.
 
 ## Check for understanding
 

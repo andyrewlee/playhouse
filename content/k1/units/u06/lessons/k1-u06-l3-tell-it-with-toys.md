@@ -9,7 +9,7 @@
 
 ## Why this matters
 
-Retelling shows your child understood a story: who was in it and what happened. In K2 they retell two or three events in order, and in K3 they retell familiar stories with key details, which is the Common Core kindergarten standard.
+Retelling shows your child understood a story: who was in it and what happened. In Pre-K 4 they retell two or three events in order, and in Kindergarten they retell familiar stories with key details, which is the Common Core kindergarten standard.
 
 Children this age gain most when they talk during reading and you prompt, praise and add a little. Recall questions are hard at 3, so most of them wait until age 4; props do the remembering for your child. Hearing the same story again and again helps 3-year-olds keep its words. Pretend play may support storytelling, and guided play, where you set it up and gently steer, fits this goal.
 

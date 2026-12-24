@@ -33,8 +33,8 @@
     },
     {
       "id": "g4-s04-check-02",
-      "prompt": "Draw a cliff with three layers. From the top down: sand with lizard tracks, clam shells, tree roots and leaves. Say: 'Tell me the history of this place, and how you know the order.'",
-      "lookFor": "First a forest, then a sea, then dry sand with land animals. The bottom layer is the oldest because it had to be there first.",
+      "prompt": "Draw a cliff with three layers. From the top down: tree roots and pinecones, coral and fish bones, sand in sloping stripes with scorpion tracks. Say: 'Tell me the history of this place, and how you know the order.'",
+      "lookFor": "First a desert with dunes, then a sea, then a forest. The bottom layer is the oldest because it had to be there first.",
       "ifNotYet": "Revisit g4-s04-l02. Build a new three-layer glass and read it from the bottom.",
       "standards": [
         "4-ESS1-1"
@@ -81,8 +81,8 @@
     },
     {
       "id": "g4-s04-check-06",
-      "prompt": "Say: 'A river has cut a deep valley. High on both sides there's the same layer, full of coral. What can you work out?'",
-      "lookFor": "The place was once under a sea. The layer was there first and stretched across, and the river cut through it later. The land is now above the sea.",
+      "prompt": "Say: 'Two cliffs stand 5 miles apart, with a valley in between. Both show the same layers, from the bottom up: coral, then dune sand, then fern leaves. What can you work out about this land?'",
+      "lookFor": "It was a sea, then a desert, then damp land with ferns. The layers once stretched all the way across, and the valley was cut through them later.",
       "ifNotYet": "Revisit g4-s04-l02. Slice through a layered sandwich or towel stack and match up the two sides.",
       "standards": [
         "4-ESS1-1"
@@ -131,8 +131,8 @@
     },
     {
       "id": "g4-s04-check-m2",
-      "prompt": "Say: 'You're choosing between two places for a new hospital: one on the coast of Chile, and one in the middle of Brazil. What does the map tell you about each? If it has to be in Chile, compare two ways to make it safer.'",
-      "lookFor": "Chile is on the line of earthquakes and volcanoes, and Brazil's middle is far from it. Compares two ideas, such as braces, springy pads, fastening equipment or alerts, with what each can and can't do.",
+      "prompt": "Say: 'You're choosing between two places for a new hospital: one on the west coast of Mexico, and one in the middle of Canada. What does the map tell you about each? If it has to be in Mexico, compare two ways to make it safer.'",
+      "lookFor": "Mexico's west coast is on the line of earthquakes and volcanoes, and the middle of Canada is far from it. Compares two ideas, such as braces, springy pads, fastening equipment or alerts, with what each can and can't do.",
       "ifNotYet": "Revisit g4-s04-l03 and g4-s04-l04. Find both places on the map, then make a two-row comparison table.",
       "standards": [
         "4-ESS2-2",

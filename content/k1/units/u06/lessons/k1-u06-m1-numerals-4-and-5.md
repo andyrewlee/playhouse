@@ -8,7 +8,7 @@
 
 ## Why this matters
 
-A numeral is the written sign for an amount. Last unit your child matched 1, 2 and 3 to groups; now they add 4 and 5. In K2 they match numerals to groups up to 10, and in K3 they write 0 to 20 and label a count with its numeral, which is the Common Core kindergarten standard.
+A numeral is the written sign for an amount. Last unit your child matched 1, 2 and 3 to groups; now they add 4 and 5. In Pre-K 4 they match numerals to groups up to 10, and in Kindergarten they write 0 to 20 and label a count with its numeral, which is the Common Core kindergarten standard.
 
 Children typically count 5 objects and know "that makes five" at about age 4, and see 4 at a glance around then too, so 4 and 5 sit right at your child's edge. Counting things they can see and saying the total is the kind of number talk that predicts knowing what number words mean. Apps help most with narrow skills like this, paired with real objects and your talk.
 
@@ -117,7 +117,7 @@ Your child picks the 4 or the 5 card, puts it in the envelope dot side down, and
 - **Your child counts one car twice or skips one.** Three-year-olds often miss one-to-one even when they can say the numbers. Have them push each car into a mat circle as they say its number.
 - **Your child counts, then says a different number for "how many."** They don't yet know the last number tells the total. Say: "We said 4 last, so there are 4."
 - **Your child mixes up the 4 and 5 cards.** Show one at a time and say its name, and check with the dots on the back.
-- **Parent mistake: asking your child to write the 4.** Not yet. Writing numerals waits for K3.
+- **Parent mistake: asking your child to write the 4.** Not yet. Writing numerals waits for Kindergarten.
 
 ## Check for understanding
 

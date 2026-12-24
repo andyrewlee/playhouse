@@ -9,9 +9,9 @@
 
 ## Why this matters
 
-This is drawing to share an idea, the first form of writing. Today your child puts circles and lines together to make something that means something, and they "write" by telling you about it while you print their words. In K2 they draw and tell two facts about a topic, and in K3 they meet the Common Core Kindergarten standard to use drawing, dictating and writing to name a topic and tell about it (W.K.2), and to add drawings to descriptions (SL.K.5).
+This is drawing to share an idea, the first form of writing. Today your child puts circles and lines together to make something that means something, and they "write" by telling you about it while you print their words. In Pre-K 4 they draw and tell two facts about a topic, and in Kindergarten they meet the Common Core Kindergarten standard to use drawing, dictating and writing to name a topic and tell about it (W.K.2), and to add drawings to descriptions (SL.K.5).
 
-Pre-writing shapes come in a typical order (vertical, horizontal, circle, cross), and children who can copy the basic shapes copy letters better. Most 3-year-olds draw a circle when shown how. The K1 way is big movement first, then a finger, then a crayon on big paper with shapes at least 5 to 8 cm and no lines, then copying from a model. Early writing should be meaningful, with adults modeling and supporting your child's tries, which is why you write down their words.
+Pre-writing shapes come in a typical order (vertical, horizontal, circle, cross), and children who can copy the basic shapes copy letters better. Most 3-year-olds draw a circle when shown how. The Pre-K 3 way is big movement first, then a finger, then a crayon on big paper with shapes at least 5 to 8 cm and no lines, then copying from a model. Early writing should be meaningful, with adults modeling and supporting your child's tries, which is why you write down their words.
 
 ## Materials
 

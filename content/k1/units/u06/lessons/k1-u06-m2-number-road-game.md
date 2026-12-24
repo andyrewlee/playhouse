@@ -11,7 +11,7 @@
 
 This is one of the best-tested activities in early math. Low-income preschoolers who played a straight 1 to 10 board game for about four 15-minute sessions got better at counting, naming numerals, comparing numbers and placing numbers on a line, and the gains held 9 weeks later. It builds toward the Common Core kindergarten standards for counting, reading numerals and knowing each next number means one more.
 
-Two details make it work. The road is straight with numbers going left to right; a circular board did not help. And your child says the numbers on the squares ("5, 6"), not "1, 2" for the hops. Naming the number after a number without starting at 1 is usually a K2 skill, so today's guess is a stretch with help: their finger hops ahead, then the car checks.
+Two details make it work. The road is straight with numbers going left to right; a circular board did not help. And your child says the numbers on the squares ("5, 6"), not "1, 2" for the hops. Naming the number after a number without starting at 1 is usually a Pre-K 4 skill, so today's guess is a stretch with help: their finger hops ahead, then the car checks.
 
 ## Materials
 

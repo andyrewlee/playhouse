@@ -57,7 +57,7 @@ About 15 minutes.
 
 ### Step 3. Test: break it three ways (10 min)
 
-**Do:** Shine the flashlight through the flap. Your child names the toy. Then try each break, one at a time: (1) switch off the light; (2) keep the light on, but slide the card in so that it shades the toy; (3) light the toy, but stand the card between the toy and the peephole.
+**Do:** Shine the flashlight through the flap. Your child names the toy. Then try each break, one at a time: (1) switch off the light; (2) keep the light on, but hold the card flat over the opening, so that no light gets in to the toy; (3) take the card away, lift the lid, stand the card up inside between the toy and the peephole (a bit of tape holds it), put the lid back and light the toy again.
 
 **Say:** "In the third one, the toy is lit up. So why can't you see it?"
 
@@ -83,7 +83,7 @@ About 15 minutes.
 
 ### The Scholar in the Dark Room
 
-A thousand years ago, some of the cleverest people who had ever lived were wrong about your eyes.
+For more than a thousand years, some of the cleverest people who ever lived were wrong about your eyes.
 
 The Greek mathematician Euclid thought that rays shoot out of our eyes and feel their way to the things around us, the way you might explore a dark room with a stick. The great astronomer Ptolemy agreed. For hundreds of years, many scholars believed them. It isn't a silly idea. It really does *feel* as if looking is something you send out.
 

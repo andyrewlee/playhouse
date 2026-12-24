@@ -17,7 +17,7 @@
     "4 cotton balls or white pom-poms",
     "a dish towel",
     "Snowflake Windows pages (to print)",
-    "sticky notes",
+    "a sheet of paper to cover the windows",
     "crayons",
     "a 4-face feelings card (happy, sad, mad, scared)"
   ],
@@ -28,9 +28,9 @@
   "checks": [
     {
       "id": "k1-u05-m1-check",
-      "prompt": "On a calm day, during Snowball Peek, flash 6 cards for 1 to 2 seconds each, dice and line only: 1, 3, 4, 2, 4, 3.",
+      "prompt": "On a calm day, during Snow Cloud Swap, flash 6 cards for 1 to 2 seconds each, dice and line only: 1, 3, 4, 2, 4, 3.",
       "lookFor": "your child names all four of the 1 to 3 cards right away without counting out loud. Naming one or both 4s shows 4 is emerging, a bonus.",
-      "ifNotYet": "Not yet looks like: your child counts out loud or misses some of the 1 to 3 cards. If not yet, play Snowball Peek with only 1 to 3 for a few days, then check again.",
+      "ifNotYet": "Not yet looks like: your child counts out loud or misses some of the 1 to 3 cards. If not yet, play Snow Cloud Swap with only 1 to 3 for a few days, then check again.",
       "standards": ["K.CC.B.4.b", "K.CC.B.5"]
     }
   ],
@@ -40,7 +40,7 @@
       {
         "title": "Snowflake Windows",
         "skill_ids": ["cc-subitize"],
-        "instruction_for_parent": "Cover each window with a sticky note. Lift it for 1 to 2 seconds and cover it again. Ask: How many snowflakes? Your child says the number, then colors that window's frame.",
+        "instruction_for_parent": "Cover each window with a folded sheet of paper. Lift it for 1 to 2 seconds and cover it again. Ask: How many snowflakes? Your child says the number, then colors that window's frame.",
         "layout": "grid",
         "items": [
           {
@@ -105,18 +105,18 @@
   },
   "interactive": {
     "screenMin": 4,
-    "parentIntro": "Sit beside your child. Snowflakes flash on a window for 1 to 2 seconds. They say how many and you tap thumbs-up.",
+    "parentIntro": "Sit beside your child. Dots flash like snowflakes for 1 to 2 seconds. They say how many, and you help them tap that number.",
     "screens": [
       {
         "type": "flash",
-        "say": "Quick look! How many snowflakes?",
+        "say": "These dots are snowflakes. Quick look! How many?",
         "hints": [
           "Let's peek again. How many?",
           "Look at both sides. One and one.",
           "Two! Say two with me."
         ],
         "praise": "You saw 2 in one quick look!",
-        "parentCard": "Tap thumbs-up when your child says the number. No counting needed.",
+        "parentCard": "Your child says the number. You help them tap it. No counting needed.",
         "dots": 2,
         "layout": "dice",
         "flashMs": 1500,
@@ -128,10 +128,10 @@
         "say": "Peek! How many snowflakes now?",
         "hints": [
           "Let's peek again. How many?",
-          "They are in a row. Look again.",
+          "Look at the corners and the middle.",
           "Three! One, two, three. Say three."
         ],
-        "praise": "You saw 3 in a row so fast!",
+        "praise": "You saw 3 so fast!",
         "parentCard": "Ask: How did you see it?",
         "dots": 3,
         "layout": "dice",
@@ -177,7 +177,7 @@
           "Three! Say three with me."
         ],
         "praise": "You saw 3. You looked so carefully!",
-        "parentCard": "Tap thumbs-up. This one ends on an easy win.",
+        "parentCard": "This one ends on an easy win. Help them tap the 3.",
         "dots": 3,
         "layout": "dice",
         "flashMs": 1500,
@@ -186,8 +186,8 @@
       },
       {
         "type": "done",
-        "say": "All done! Let's play Snowball Peek with real snowballs.",
-        "offscreen": "Snowball Peek"
+        "say": "All done! Let's hide real snowballs under a cloud.",
+        "offscreen": "Snow Cloud Swap"
       }
     ]
   }

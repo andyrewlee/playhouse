@@ -31,9 +31,9 @@
   "checks": [
     {
       "id": "g4-s01-l02-c1",
-      "prompt": "Stretch plastic wrap over a bowl with a few grains of rice on top, and bang a pot nearby. Say: 'Where did the energy start? How did it travel? How do you know it arrived?'",
-      "lookFor": "It started with the shaking pot, traveled through the air as sound, and made the rice jump.",
-      "ifNotYet": "Do it again with a finger on the pot, so your child feels the shaking. Say 'from, by, to' together, then try it with a different noise tomorrow.",
+      "prompt": "Say: 'A neighbor plays a drum, and a glass on your shelf buzzes. Where did the energy start? How did it travel? How do you know it arrived?'",
+      "lookFor": "It started with the shaking drum, traveled through the air (and the walls) as sound, and made the glass shake.",
+      "ifNotYet": "Bang a pot near the rice drum again, with a finger on the pot so your child feels the shaking. Say 'from, by, to' together, then try it with a different noise tomorrow.",
       "standards": ["4-PS3-2"],
       "milestone": "Traces energy as it moves by sound, light, heat or electric current."
     },

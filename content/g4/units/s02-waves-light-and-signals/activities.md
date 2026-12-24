@@ -26,7 +26,7 @@ One player is the conductor and draws 3 cards in secret. The conductor chooses t
 
 **Standards:** 4-PS4-2
 
-**You need:** a small mirror, a chair for each player, sticky notes
+**You need:** a small mirror, tape, a chair for each player, sticky notes, yarn
 
 Tape the mirror to a wall at eye height. Each player picks a place in the room to sit where they think they'll see another player's face in the mirror, but not their own. Everyone writes down whom they'll see, then sits and checks. You get 2 points for a right prediction and 1 bonus point if the person you see can't tell where you are until they look. (Can that ever happen? If you see their eyes in the mirror, what can they see?) After each round, use yarn to show the path of light from face to mirror to eye.
 

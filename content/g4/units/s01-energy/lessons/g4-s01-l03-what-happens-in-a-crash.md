@@ -54,7 +54,7 @@ About 5 minutes.
 
 **Say:** "Before you do it: how many will leave at the other end? What if you send three?"
 
-**Your child:** Finds the pattern: two in, two out.They may say the first coin "goes through" the others. Mark the coins with a dot of tape and look: "Did that coin travel, or did something else?"
+**Your child:** Finds the pattern: two in, two out. They may say the first coin "goes through" the others. Mark the coins with a dot of tape and look: "Did that coin travel, or did something else?"
 
 ### Step 3. Notice: use your ears (4 min)
 

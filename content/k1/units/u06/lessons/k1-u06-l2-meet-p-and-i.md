@@ -8,7 +8,7 @@
 
 ## Why this matters
 
-Knowing letter names is one of the strongest early predictors of later reading. P and I finish the K1 set (your child's name letters, then M, S, A, T, P, I). In K2 they learn letter sounds as a skill, and by K3 they name all 26 letters, upper and lowercase: the Common Core kindergarten standard.
+Knowing letter names is one of the strongest early predictors of later reading. P and I finish the Pre-K 3 set (your child's name letters, then M, S, A, T, P, I). In Pre-K 4 they learn letter sounds as a skill, and by Kindergarten they name all 26 letters, upper and lowercase: the Common Core kindergarten standard.
 
 We say every letter as name, sound and keyword. Teaching names and sounds together helped preschoolers learn sounds better than sounds alone, and letters whose names hold their sound, like P ("pee"), are learned more easily. Brief lessons with spaced review of old letters work well, so M and S come along today.
 
@@ -114,7 +114,7 @@ The row of cards is the keyboard. Your child presses a key, and you are the spea
 - **Your child calls P "B" or "D."** All three have a tall line and a bump. Run their finger along P and say "one bump, at the top. That's P." Don't bring out B to compare; it adds a new letter.
 - **Your child calls I "a line" or "one."** A single stick looks like a number or a mark to them. Stand up tall together: "When it has a hat and shoes, it's the letter I."
 - **Your child says the sound instead of the name.** Say: "Yes, P says /p/. Its name is P." Both are good; only the name is checked.
-- **Parent mistake: correcting the sound.** At K1 the sound is play. A "puh" from your child is fine.
+- **Parent mistake: correcting the sound.** At Pre-K 3 the sound is play. A "puh" from your child is fine.
 
 ## Check for understanding
 

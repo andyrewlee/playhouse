@@ -115,7 +115,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 
 **What to say:**
 - **Say: "Peek in! How many snowballs?"**
-- **Say: "You threw 3, and 3 went in!"**
+- **Say: "You threw 4, and 3 went in!"**
 - **Say: "You looked and knew. That was quick."**
 
 **Make it easier:** Each of you throws only 2 snowballs a turn.
@@ -136,7 +136,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 - **Where:** outdoors (stick hunt) or indoors (straws); gross motor for the hunt
 - **Manipulative:** letter-cards (A and T)
 
-**Why:** Building letters from parts gets your child looking closely at their shapes. Say each letter as name, sound and keyword ("A, /a/, apple"): teaching names and sounds together worked better than sounds alone. At K1 the name is the skill; the sound is play and is never checked.
+**Why:** Building letters from parts gets your child looking closely at their shapes. Say each letter as name, sound and keyword ("A, /a/, apple"): teaching names and sounds together worked better than sounds alone. At Pre-K 3 the name is the skill; the sound is play and is never checked.
 
 **Materials:** the A and T letter-cards, 5 sticks or straws.
 
@@ -172,7 +172,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 - **Where:** indoors or outdoors; gross motor
 - **Manipulative:** numeral-cards (1 to 3), dot-cards (1 to 3)
 
-**Why:** Linking a numeral your child can see to an amount they can see is the K1 step toward the Kindergarten standard on numerals. They do not write numerals yet.
+**Why:** Linking a numeral your child can see to an amount they can see is the Pre-K 3 step toward the Kindergarten standard on numerals. They do not write numerals yet.
 
 **Materials:** numeral cards 1, 2, 3 (or the numerals drawn big on blue paper "puddles"), dot cards 1 to 3.
 
@@ -210,9 +210,9 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 
 **Why:** Explicit word teaching plus meeting the word again in real life works better than either alone, and using the same words on several days helps them stick.
 
-**Materials:** a hairbrush or spoon "microphone", the weather book from the lesson.
+**Materials:** a hairbrush or spoon "microphone", this week's book.
 
-**Setup:** Pick 2 or 3 weather words from the lesson book, such as chilly, drizzle, breezy.
+**Setup:** Pick 2 or 3 words: the ones from this week's book (tracks, crunch, slide), or weather words such as chilly, drizzle, breezy.
 
 **How to play:**
 1. Remind your child of the words with your kid-friendly meaning: "Drizzle is tiny, soft rain."
@@ -244,7 +244,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 - **Where:** indoors
 - **Manipulative:** optional: pattern-strips
 
-**Why:** Filling in a missing piece and extending AB patterns are the K1 pattern steps, and pinching clothespins is good hand work too.
+**Why:** Filling in a missing piece and extending AB patterns are the Pre-K 3 pattern steps, and pinching clothespins is good hand work too.
 
 **Materials:** a piece of string tied between two chairs, clothespins, mittens and socks (or paper cut-outs of suns and clouds), a laundry basket.
 

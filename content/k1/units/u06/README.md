@@ -2,13 +2,13 @@
 
 ## The big idea
 
-Cars, trucks, buses, boats and trains are everywhere in a 3-year-old's day, so this unit uses them to carry real skills. In literacy your child claps 2-beat words (and tries 3-beat ones with you), meets the last two K1 letters, P and I, tells a story with puppets, and builds the first letter of their name. In math they match the numerals 4 and 5 to groups, play the harder Number Road, pick the group with more, see one more and one less, and feel heavy and light.
+Cars, trucks, buses, boats and trains are everywhere in a 3-year-old's day, so this unit uses them to carry real skills. In literacy your child claps 2-beat words (and tries 3-beat ones with you), meets the last two Pre-K 3 letters, P and I, tells a story with puppets, and builds the first letter of their name. In math they match the numerals 4 and 5 to groups, play the harder Number Road, pick the group with more, see one more and one less, and feel heavy and light.
 
 Every session is short and mostly off screen, and about three-quarters of each session is review. You sit beside your child for the few minutes on screen. They should succeed most of the time; stop at the first sign of frustration.
 
 ## Movement game and feelings
 
-**Two-Step Drive** is this unit's movement game. Use it as the warm-up of every session and as the 1-minute break when a session runs over 10 minutes. Give two steps at a time: "Touch your nose, then beep your horn!" "Stomp like a truck, then sit down." Do them with your child at first. When they get about 4 of 5 right on their own for a few days, make it a little harder: steps that don't belong together ("pat your head, then zoom to the door"), or a short wait before "Go!" Stay at two steps; three steps are a K2 game.
+**Two-Step Drive** is this unit's movement game. Use it as the warm-up of every session and as the 1-minute break when a session runs over 10 minutes. Give two steps at a time: "Touch your nose, then beep your horn!" "Stomp like a truck, then sit down." Do them with your child at first. When they get about 4 of 5 right on their own for a few days, make it a little harder: steps that don't belong together ("pat your head, then zoom to the door"), or a short wait before "Go!" Stay at two steps; three steps are a Pre-K 4 game.
 
 **Feelings focus: all four feelings** (happy, sad, mad, scared). Every warm-up has a 10-second check-in with the 4 faces: "Which face is you today?" Every answer is accepted. Sad or mad gets a turtle (tuck in and take 3 slow breaths) or "tell your grown-up." Practice the Turtle once a day while your child is calm, in under a minute. Each book of the week below has one "How does she feel?" pause, and Tell It With Toys has one in the story itself.
 
@@ -52,7 +52,7 @@ Play it as a review session once or twice a week in weeks 21, 23 and 24. In week
 
 Read the same book at least 3 times that week, with talk. Teach each target word in 4 steps: say it, give the kid-friendly meaning, show it in the picture, and use it today. Use the PEER loop with every prompt: prompt your child, praise or gently fix their answer, expand it by a few words, and have them say it again. Hearing the same story again and again helps 3-year-olds keep new words, and talking during reading helps most at this age.
 
-| Week | Book | Target words | K1 prompt card |
+| Week | Book | Target words | Pre-K 3 prompt card |
 |---|---|---|---|
 | 21 | *The Little Engine That Could* by Watty Piper | **engine**: the front of a train that pulls it. **mountain**: a giant, giant hill. **pull**: tug something along behind you. | Complete: "I think I can, I think I..." (can!) Open: "What is happening on this page?" "What do you see on the train?" Who and where: "Who will carry the toys?" "Where does the train need to go?" Feelings pause: "The little engine made it over the mountain. How does the engine feel?" |
 | 22 | *Little Blue Truck* by Alice Schertle | **stuck**: can't move, no matter how hard you try. **mud**: wet, squishy dirt. **push**: press hard to make something move. | Complete: "Beep, beep..." (beep!) Open: "What is happening here?" "What do you think the animals will do?" Who and where: "Who got stuck?" "Where did they get stuck?" Feelings pause: "The big truck is stuck in the mud. How does the truck feel?" |

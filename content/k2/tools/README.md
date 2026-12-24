@@ -116,7 +116,3 @@ python3 -I tools/make_manipulatives.py
 Makes the printable manipulatives that lessons list in `manipulatives` (letter cards, picture cards,
 ten frames, number paths and so on) as PDFs in `manipulatives/`. Written by the manipulatives author;
 see the top of the script for options.
-
-## build_teachers_edition.py
-
-`python3 -I build_teachers_edition.py [unit numbers]` builds the printable Teacher's Edition into `k2/teachers-edition/`: `K2-Year-Guide.pdf` (README, scope and sequence, developmental expectations, evidence) and one `K2-Unit-NN-Teachers-Edition.pdf` per unit (unit guide, every lesson's teacher's edition with a facts box from its JSON, activities, check for understanding). It reads each unit's lesson order from `unit.json`, uses pandoc (Markdown to Word) and LibreOffice (Word to PDF), and keeps the .docx so a parent can edit.

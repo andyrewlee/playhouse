@@ -9,9 +9,9 @@
 
 ## Why this matters
 
-In Unit 4 your child picked "more" when two groups looked very different. Now they keep doing that and see, with you, how matching proves it: give each car one garage and look for extras. In K2 they match and count to compare, even when the bigger group has smaller things, and in K3 they say whether one group is greater than, less than or equal to another, up to 10. That is the Common Core kindergarten standard.
+In Unit 4 your child picked "more" when two groups looked very different. Now they keep doing that and see, with you, how matching proves it: give each car one garage and look for extras. In Pre-K 4 they match and count to compare, even when the bigger group has smaller things, and in Kindergarten they say whether one group is greater than, less than or equal to another, up to 10. That is the Common Core kindergarten standard.
 
-Children move from judging "more" by looks for very different groups (K1), to matching one to one (K2), to counting to compare. So matching today is something you model and your child helps with, not a test. The K1 benchmark is picking "more" when groups differ clearly, such as 2 and 6. Three-year-olds are still learning that each thing gets exactly one partner, so the garages give them a clear one-to-one picture.
+Children move from judging "more" by looks for very different groups (Pre-K 3), to matching one to one (Pre-K 4), to counting to compare. So matching today is something you model and your child helps with, not a test. The Pre-K 3 benchmark is picking "more" when groups differ clearly, such as 2 and 6. Three-year-olds are still learning that each thing gets exactly one partner, so the garages give them a clear one-to-one picture.
 
 ## Materials
 
@@ -24,7 +24,7 @@ Children move from judging "more" by looks for very different groups (K1), to ma
 ## Before you start
 
 - Plan groups that are clearly different: 1 and 4, 2 and 5, 2 and 6. Avoid close pairs like 4 and 5.
-- Use cars about the same size. Size tricks come in K2. For 2 and 6 you need 8 cars, so add blocks as extra cars.
+- Use cars about the same size. Size tricks come in Pre-K 4. For 2 and 6 you need 8 cars, so add blocks as extra cars.
 - Lay a sheet of paper on the floor as the night sky for the stars.
 
 ## Teach it
@@ -120,7 +120,7 @@ Set out two groups, such as 2 trucks and 5 cars. For each truck your child makes
 - **Your child picks whichever lot is closest or theirs.** "Mine!" feels like "more." Swap the lots' places and ask again.
 - **Your child parks two cars in one garage.** They want to use up the cars. Say: "Only one car fits in each garage," and hold the garage card up to show it's full.
 - **Your child says "more" for both.** "Fewer" and "same" are new words. Use them often, but only check "more."
-- **Parent mistake: testing the matching.** Matching is K2. Today you lead it together.
+- **Parent mistake: testing the matching.** Matching is Pre-K 4. Today you lead it together.
 
 ## Check for understanding
 

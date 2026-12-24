@@ -30,7 +30,7 @@
       "id": "k1-u05-m2-check",
       "prompt": "During play on another day, put out three groups of toys: 1, 2 and 3. Give your child the numeral cards in a mixed order. Say: Can you put each number with its group?",
       "lookFor": "your child matches all three, then does it again after you shuffle the groups.",
-      "ifNotYet": "Not yet looks like: your child matches 1 but mixes 2 and 3, or puts cards down at random. If not yet, play the weather station with only 1 and 3 for a few days, then add 2 back.",
+      "ifNotYet": "Not yet looks like: your child matches 1 but mixes 2 and 3, or puts cards down at random. If not yet, play Fill the Clouds with only the 1 and 3 clouds for a few days, then add 2 back.",
       "standards": ["K.CC.A.3", "K.CC.B.4.a"]
     }
   ],
@@ -41,28 +41,13 @@
         "title": "Match the Weather",
         "skill_ids": ["cc-numeral-recognize"],
         "instruction_for_parent": "Cut out the 1, 2 and 3 tiles ahead of time. Point to a group and count it together, touching each picture. Your child puts the matching number tile on it. No writing.",
-        "layout": "cut-out",
+        "layout": "pairs",
         "items": [
-          {
-            "pictures": ["sun"],
-            "count": 1,
-            "numeral": "1",
-            "task": "place the matching number tile"
-          },
-          {
-            "pictures": ["mitten"],
-            "count": 2,
-            "numeral": "2",
-            "task": "place the matching number tile"
-          },
-          {
-            "pictures": ["umbrella"],
-            "count": 3,
-            "numeral": "3",
-            "task": "place the matching number tile"
-          },
-          {"tiles": ["1", "2", "3"], "task": "number tiles to cut out"}
-        ]
+          {"pictures": ["sun"], "count": 1, "task": "place the matching number tile"},
+          {"pictures": ["boot"], "count": 2, "task": "place the matching number tile"},
+          {"pictures": ["umbrella"], "count": 3, "task": "place the matching number tile"}
+        ],
+        "cut_outs": [{"numeral": "1"}, {"numeral": "2"}, {"numeral": "3"}]
       },
       {
         "title": "Weather Station Clouds",
@@ -113,17 +98,20 @@
       },
       {
         "type": "place",
-        "say": "Drag the 2 to the two clouds.",
+        "say": "Drag each number to its clouds.",
         "hints": [
           "Hmm, let's look again.",
-          "Count the clouds. One, two.",
-          "Two clouds. Watch, then drag the 2 here!"
+          "Count the clouds. One cloud here. One, two there.",
+          "The 2 goes with two clouds. The 1 goes with one."
         ],
-        "praise": "You put 2 with two clouds. They match!",
+        "praise": "You matched 1 and 2 to the clouds!",
         "parentCard": "Touch and count the clouds on screen together.",
-        "items": [{"numeral": 2, "name": "the 2"}],
-        "spots": [{"picture": "cloud", "dots": 2, "name": "the two clouds"}],
-        "answer": [0]
+        "items": [{"numeral": 2, "name": "the 2"}, {"numeral": 1, "name": "the 1"}],
+        "spots": [
+          {"picture": "cloud-1", "name": "the one cloud"},
+          {"picture": "cloud-2", "name": "the two clouds"}
+        ],
+        "answer": [1, 0]
       },
       {
         "type": "choose",

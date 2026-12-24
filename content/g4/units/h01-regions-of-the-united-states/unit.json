@@ -28,16 +28,16 @@
     },
     {
       "id": "g4-h01-check-03",
-      "prompt": "Say: 'Tell me how Pittsburgh changed. Give me one thing about the environment and one thing about how people live.'",
-      "lookFor": "Such as air that was dark with smoke and is now clearer, or fish back in the rivers; and steel jobs giving way to hospitals and universities.",
-      "ifNotYet": "Revisit g4-h01-l03. Lay two of the four sheets side by side each day and find what changed between them.",
+      "prompt": "Say: 'In 1900 a valley had orchards and a clear stream. By 1960 it had a highway and hundreds of houses. Today it has offices, and the stream runs through a pipe. Give me one change in the environment, one in how people live, and what might have caused one of them.'",
+      "lookFor": "Environment: the orchards are gone, or the stream is buried in a pipe. People: from farm work to office work, or many more families. A cause that fits, such as the highway bringing people who needed houses.",
+      "ifNotYet": "Revisit g4-h01-l03. Lay two of the four Pittsburgh sheets side by side each day and find what changed between them, and why.",
       "standards": ["D2.Geo.5.3-5"],
       "lessons": ["g4-h01-l03"]
     },
     {
       "id": "g4-h01-check-04",
-      "prompt": "Say: 'A new railroad once came through a town. Ask me two deep questions about the people in that story.'",
-      "lookFor": "Questions about people that need more than one fact, such as who wanted it, who built it, or whose land it crossed.",
+      "prompt": "Say: 'A big airport was once built beside a small farm town. Ask me two deep questions about the people in that story.'",
+      "lookFor": "Questions about people that need more than one fact, such as who wanted it, who lost their farms, or how the noise changed people's lives.",
       "ifNotYet": "Revisit g4-h01-l04. Turn one quick question a day into a deep one by putting a person in it.",
       "standards": ["D2.His.3.3-5"],
       "lessons": ["g4-h01-l04"]
@@ -52,8 +52,8 @@
     },
     {
       "id": "g4-h01-check-06",
-      "prompt": "Say: 'When the Erie Canal opened, farmers in Ohio could send wheat to New York City. How did that change work for farmers in western New York?'",
-      "lookFor": "There was so much cheap western wheat that wheat paid them less, so many changed to fruit, milk, vegetables or nursery plants.",
+      "prompt": "Say: 'Farmers on an island sell milk to their neighbors. Then a daily ferry starts to run from a big city, and it brings visitors and cheaper milk. How might work on the island change?'",
+      "lookFor": "Milk pays the farmers less, so some switch to something else, such as cheese or vegetables to send to the city. Visitors bring new work, such as rooms, meals and boat trips.",
       "ifNotYet": "Revisit g4-h01-l02. Tell the canal story again with the slips, and turn over each slip when that person's work changes.",
       "standards": ["D2.Geo.11.3-5"],
       "lessons": ["g4-h01-l02"]

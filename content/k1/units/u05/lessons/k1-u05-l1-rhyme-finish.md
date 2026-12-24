@@ -9,14 +9,14 @@
 
 ## Why this matters
 
-This is rhyme, the fourth rung on the sound ladder that runs from listening, to words, to syllables, to rhyme. Filling in the last word of a line your child knows is the gentlest kind of rhyme work, because the beat and their memory both help. In Unit 2 they joined in nursery rhymes and in Unit 4 they gave a thumbs up or down for "rhyme or not". Today they finish the line. In K2 they make their own rhymes ("What rhymes with log?"), and by the end of K3 they meet the Common Core Kindergarten standard to recognize and produce rhyming words (RF.K.2.a).
+This is rhyme, the fourth rung on the sound ladder that runs from listening, to words, to syllables, to rhyme. Filling in the last word of a line your child knows is the gentlest kind of rhyme work, because the beat and their memory both help. In Unit 2 they joined in nursery rhymes and in Unit 4 they gave a thumbs up or down for "rhyme or not". Today they finish the line. In Pre-K 4 they make their own rhymes ("What rhymes with log?"), and by the end of Kindergarten they meet the Common Core Kindergarten standard to recognize and produce rhyming words (RF.K.2.a).
 
 Hearing the sounds inside words is one of the two early skills that best predict later reading. Pausing for your child to finish a line is a completion prompt, one of the dialogic reading prompts that suit age 3, and reading that gets a child talking grows vocabulary most at ages 2 to 4. Hearing the same rhymes again and again helps 3-year-olds keep them.
 
 ## Materials
 
 - An umbrella. Substitute: a big mixing bowl as the pretend umbrella.
-- Rhyme cards (to print). Pull out cat, hat, mouse, house, bee and tree, plus a few non-rhyme cards (car, boot, cup, mitten).
+- Rhyme cards (to print). Pull out hat, house and tree, plus three no-rhyme cards (cup, apple, ball).
 - Rhyme Finish page (to print). Crayons.
 - The feelings card, for the warm-up.
 
@@ -27,7 +27,7 @@ Hearing the sounds inside words is one of the two early skills that best predict
   2. It's raining, it's pouring, the old man is **snoring**.
   3. Twinkle, twinkle, little star, how I wonder what you **are**.
   4. Up above the world so high, like a diamond in the **sky**.
-- For session B, sort the rhyme cards into pairs: each rhyming card with one that does not rhyme, like hat with mitten.
+- For session B, sort the rhyme cards into pairs: each rhyming card with one that does not rhyme, like hat with cup.
 
 ## Teach it
 
@@ -65,33 +65,33 @@ Sit beside your child and read each parent card. When the app pauses, wait befor
 
 **Your child's turn.** You say a line and stop. They pick the card that finishes it and drop it in the umbrella with a "splash!"
 
-- **Say: The wind blew and blew and took off the cat's...** (hat or mitten?)
-- **Say: A cold little mouse ran into her...** (house or boot?)
-- **Say: A bee in the sun buzzed up in a...** (tree or car?)
+- **Say: The wind blew and blew and took off the cat's...** (hat or cup?)
+- **Say: A cold little mouse ran into her...** (house or apple?)
+- **Say: A bee in the sun buzzed up in a...** (tree or ball?)
 
-**Your turn.** Your child chooses which two cards to hold up for you. You say the line and pick, and now and then you pick the wrong one ("...the cat's mitten!"). They get to shout "No splash!" and drop the right one in for you.
+**Your turn.** Your child chooses which two cards to hold up for you. You say the line and pick, and now and then you pick the wrong one ("...the cat's cup!"). They get to shout "No splash!" and drop the right one in for you.
 
 When the last rhyming card lands in the umbrella, the rain is over: your child flips the umbrella up and shouts "Sunny!"
 
-**Rhyme Finish page.** Read each line and pause. Your child points to the picture that finishes it and colors it any way they like. End by singing "Twinkle, Twinkle" and letting them finish "are" and "sky".
+**Rhyme Finish page.** Read each line and pause. Your child points to the picture that finishes it and circles it. End by singing "Twinkle, Twinkle" and letting them finish "are" and "sky".
 
 ### 5. Talk about it (1-2 min), sessions A and B
 
-**Say: Which rhyme opened the umbrella today?** Sing your child pick together one more time, pausing at the end for them.
+**Say: Which rhyme opened the umbrella today?** Sing the one your child picks together one more time, pausing at the end for them.
 
 **Say: You listened for the words that sound the same, and you finished the rhymes. The rain song is done. Let's hang the umbrella up to dry.**
 
 ## Guided play
 
 **Goal for you:** pause before the last word and wait, so your child's ear does the work.
-**Ask:** "Which card sounds like cat?" "How did you know it was hat and not mitten?" "Should I try one? Catch me if I'm wrong."
+**Ask:** "Which card sounds like cat?" "How did you know it was hat and not cup?" "Should I try one? Catch me if I'm wrong."
 **Then:** follow your child's lead if they want to hold up the cards every turn, and say less each round, until they finish the lines with no hint.
 
 ## Questions to ask
 
 - **Warm-up:** Say "The cat wore a..." and stop. If your child says "hat," go straight to new weather lines; if not, start with "Rain, rain, go away," which they know best.
-- **Ask, don't tell:** "Which card do you think will finish my line?" "How do you know it's house and not boot?" "Why does tree fit better than car?" Spot the mistake: Teddy sings "Rain, rain, go away, come again another... cake!" "Is Teddy right?"
-- **If your child is stuck:** "Listen to the start: h... What could it be?" Then hold the two cards right by your mouth as you say the line: "Hat, or mitten?" Show them, then let them do the next one themselves.
+- **Ask, don't tell:** "Which card do you think will finish my line?" "How do you know it's house and not apple?" "Why does tree fit better than ball?" Spot the mistake: Teddy sings "Rain, rain, go away, come again another... cake!" "Is Teddy right?"
+- **If your child is stuck:** "Listen to the start: h... What could it be?" Then hold the two cards right by your mouth as you say the line: "Hat, or cup?" Show them, then let them do the next one themselves.
 - **When they get it right:** "How did you know the mouse went in the house? Say the line again with me." Then try it somewhere new: pause at the end of a line in a bedtime book.
 - **Come back to it:** A day or two later, at bath time, sing "It's raining, it's pouring" and stop before "snoring."
 
@@ -106,7 +106,7 @@ When the last rhyming card lands in the umbrella, the rain is over: your child f
 
 - Do two lines in a row: "Twinkle, twinkle, little star, how I wonder what you... are! Up above the world so high, like a diamond in the... sky!"
 - Play Fill the Umbrella with three cards face up, only one of them a rhyme.
-- If your child makes up a silly rhyme on their own, enjoy it. Do not ask them to make rhymes yet. That is a K2 skill.
+- If your child makes up a silly rhyme on their own, enjoy it. Do not ask them to make rhymes yet. That is a Pre-K 4 skill.
 
 ## Computer science twist
 
@@ -125,10 +125,10 @@ Be a talking computer with a beepy voice. Say a weather line and stop, then offe
 ## Common mistakes
 
 - **Your child says a word that makes sense but does not rhyme**, like "come again another time". They are listening for meaning, which is great. Say: "Time works! Listen: away, day. Those sound the same."
-- **Your child picks the card for the thing they like best** (the cat, every time). They are choosing pictures, not sounds. Say the line slowly and touch each card as you say its word: "hat... mitten. Which one sounds like cat?"
+- **Your child picks the card for the thing they like best** (the cat, every time). They are choosing pictures, not sounds. Say the line slowly and touch each card as you say its word: "hat... cup. Which one sounds like cat?"
 - **Your child says nothing.** They may not know the line yet. Sing it together a few more days before you pause.
 - **Your child shouts the word before you stop.** They know it well. Laugh and try a new line.
-- **Parent mistake: asking "What rhymes with day?"** That asks your child to make a rhyme, which is K2 work. Keep to pausing and waiting, count to five silently, and praise what they did: "You finished it!"
+- **Parent mistake: asking "What rhymes with day?"** That asks your child to make a rhyme, which is Pre-K 4 work. Keep to pausing and waiting, count to five silently, and praise what they did: "You finished it!"
 
 ## Check for understanding
 
