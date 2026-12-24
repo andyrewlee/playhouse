@@ -315,9 +315,10 @@
 	body {
 		overflow-x: hidden;
 	}
+	/* break-word, not anywhere: a word that fits stays whole, however narrow the box beside it. */
 	.page,
 	.sp {
-		overflow-wrap: anywhere;
+		overflow-wrap: break-word;
 	}
 	.mastery {
 		display: inline-block;
@@ -503,6 +504,25 @@
 		width: auto;
 		min-width: clamp(var(--tap), 20vw, 200px);
 		max-width: 100%;
+	}
+	/* Words get a tile as wide as they need, and taller when they wrap. */
+	.sp-choices .sp-choice:has(.pic-text, .pic-word) {
+		width: auto;
+		min-width: clamp(var(--tap), 20vw, 200px);
+		max-width: 100%;
+		height: auto;
+		min-height: clamp(var(--tap), 20vw, 200px);
+		padding-inline: 16px;
+	}
+	@media (max-width: 480px) {
+		/* The bar gets a line of its own, so a child can see how far there is to go. */
+		.sp-top {
+			justify-content: space-between;
+		}
+		.sp-progress {
+			order: 5;
+			flex: 1 0 100%;
+		}
 	}
 	.sp-choice.dim {
 		opacity: 0.4;

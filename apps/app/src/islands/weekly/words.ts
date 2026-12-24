@@ -30,7 +30,7 @@ const Story = <M>(h: Html.H<M>, story: NonNullable<WordWeek["story"]>) => [
 ]
 
 /** The five days of a week, each with what to do and what to look at. */
-function days<M>(h: Html.H<M>, w: WordWeek) {
+function days<M>(h: Html.H<M>, w: WordWeek, first: boolean) {
 	return [
 		{
 			title: "Meet it",
@@ -96,7 +96,7 @@ function days<M>(h: Html.H<M>, w: WordWeek) {
 			body: [
 				Text(
 					h,
-					"Hide the list. Say day 3's eight words out of order, each one alone, then in a sentence, then alone again, because some words sound the same. Add three from an earlier week. Six or more of the eight right? Go on. Fewer? Do this week again. That's how it sticks, and it isn't falling behind.",
+					`Hide the list. Say day 3's eight words out of order, each one alone, then in a sentence, then alone again, because some words sound the same. ${first ? "" : "Add three from an earlier week. "}Six or more of the eight right? Go on. Fewer? Do this week again. That's how it sticks, and it isn't falling behind.`,
 				),
 				Text(h, `Then this sentence: “${w.sentences[1] ?? w.sentences[0] ?? ""}”`),
 			],
@@ -105,9 +105,14 @@ function days<M>(h: Html.H<M>, w: WordWeek) {
 }
 
 /** The week, with today's day marked when it is the child's own. */
-export const WordsWeek = <M>(h: Html.H<M>, w: WordWeek, today: number | undefined) => [
+export const WordsWeek = <M>(
+	h: Html.H<M>,
+	w: WordWeek,
+	today: number | undefined,
+	first = false,
+) => [
 	sx(h.ol, undefined, styles.days).children(
-		days(h, w).map((d, i) =>
+		days(h, w, first).map((d, i) =>
 			sx(h.li, undefined, styles.day)
 				.key(d.title)
 				.children(

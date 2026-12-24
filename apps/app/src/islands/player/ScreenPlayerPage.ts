@@ -139,6 +139,8 @@ export const ScreenPlayerProps = Schema.Struct({
 	record: RecordTo,
 	/** The page to go back to. */
 	back: Schema.String,
+	/** Where "All done" goes, when it isn't `back`: Today, for a lesson on today's list. */
+	finished: Schema.optional(Schema.String),
 })
 export type ScreenPlayerProps = typeof ScreenPlayerProps.Type
 
@@ -793,7 +795,8 @@ export const ScreenPlayerNoDeps = Html.component({
 			$.run(FinishPlay.make({ how: "left" }), StopSpeaking.make()).emit(
 				ScreenPlayerEvents.RequestedPage({ path: $.props.back }),
 			),
-		ClickedAllDone: ($) => $.emit(ScreenPlayerEvents.RequestedPage({ path: $.props.back })),
+		ClickedAllDone: ($) =>
+			$.emit(ScreenPlayerEvents.RequestedPage({ path: $.props.finished ?? $.props.back })),
 		Recorded: ($, { ids }) => $.evolve({ recorded: [...ids] }),
 		Noted: ($) => $.model,
 	},

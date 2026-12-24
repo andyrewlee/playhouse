@@ -28,6 +28,7 @@ import { Icon } from "../../components/Icon"
 import { SLOW_READING_HEADING } from "../../parent/slowReading"
 import { sx } from "../sx"
 import { Markdown } from "../shared/Markdown"
+import { answerRuns } from "../../parent/steps"
 import { CheckGuide, CodeChip } from "../shared/TeachersEdition"
 
 export const enc = encodeURIComponent
@@ -217,6 +218,7 @@ export const Chips = <M>(h: Html.H<M>, items: ReadonlyArray<string>, label: stri
 export const sectionId = (heading: string): string | undefined => {
 	const day = /^Day (\d)\b/.exec(heading)
 	if (day) return `day-${day[1]}`
+	if (/^prep\b/i.test(heading)) return "prep"
 	if (heading === SLOW_READING_HEADING) return "slow-reading"
 	if (heading === "Readiness check" || heading === "How to split it") return "year-end"
 	if (heading === "How to run the check" || heading === "Unit check: How to run it") return "check"
@@ -239,7 +241,7 @@ export const Sections = <M>(
 						.attrs({ id: sectionId(s.heading), open: open || i === 0 ? "" : undefined })
 						.children(
 							sx(h.summary, undefined, styles.summary).children(s.heading),
-							Markdown(h, fillText(s.markdown, name), level),
+							Markdown(h, answerRuns(fillText(s.markdown, name)), level),
 						),
 				),
 			)
@@ -345,10 +347,7 @@ export const Checks = <M>(h: Html.H<M>, items: ReadonlyArray<CheckItem>, name: s
 				items.map((c) =>
 					sx(h.div, undefined, ps.card, styles.checkItem)
 						.key(c.id)
-						.children(
-							h.p.children(h.b.children(fillText(c.prompt, name))),
-							CheckGuide(h, personalize(c, name, "parent")),
-						),
+						.children(CheckGuide(h, personalize(c, name, "parent"))),
 				),
 			)
 

@@ -49,6 +49,7 @@ import { StandardsPage } from "../islands/standards/StandardsPage"
 import { Attempts, CustomLesson, Log, Played, SelfChecks, Settings } from "../islands/atoms"
 import { isStrand, strandsOf } from "../parent/skillmap"
 import { planOrder } from "../parent/plan"
+import { schoolDay } from "../parent/year"
 import { reviewGame } from "../parent/review"
 import { ParentGate, gateSum, passedGate } from "./ParentGate"
 import {
@@ -185,11 +186,20 @@ function lessonPlay(id: string, reads: Reads, once: Once): Opened {
 				level: lesson.level,
 				settings: reads.settings,
 				back: lessonPath(id),
+				...(onToday(id, reads) ? { finished: "today" } : {}),
 				record: { _tag: "Lesson", id },
 				selfCheck: offer,
 			}),
 		),
 	)
+}
+
+/** Whether a lesson is on today's list, so its screens lead back there to tick it off. */
+function onToday(id: string, reads: Reads): boolean {
+	const { settings, attempts, played, log } = reads
+	if (!setupOf(settings).done) return false
+	const { plan } = schoolDay({ settings, attempts, played, log }, dayOf(new Date().toISOString()))
+	return plan.blocks.some((b) => b.kind === "step" && b.step.lessonId === id)
 }
 
 /** /practice/level/<level>[/unit/<n>[/week/<n>]]. */

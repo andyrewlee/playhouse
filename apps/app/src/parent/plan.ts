@@ -136,7 +136,7 @@ export function upcoming(
 // ---------------------------------------------------------------- what the lesson needs
 
 /** The lesson's materials, short, without the file paths of its printables. */
-export function needsFor(lesson: CourseLesson, name = "", max = 5): string[] {
+export function needsFor(lesson: CourseLesson, name = "", max = 12): string[] {
 	return lesson.materials
 		.map((m) =>
 			fillText(m, name)

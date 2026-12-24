@@ -155,8 +155,10 @@ export function schoolWeek(family: Family, today: string, name = ""): PlannedDay
 	const link = (step: Step) => ({ title: stepTitle(step, name), path: stepPath(step) })
 	return schoolWeekOf(level, childFor(family), today).map((d, i) => {
 		const seen = new Map(d.done.map((s) => [s.lessonId ?? s.key, link(s)] as const))
+		const planned = new Set(d.planned.map((s) => s.lessonId))
 		for (const [id, p] of Object.entries(family.played)) {
-			const lesson = p.last === d.day && !seen.has(id) ? courseLesson(id) : undefined
+			const lesson =
+				p.last === d.day && !seen.has(id) && !planned.has(id) ? courseLesson(id) : undefined
 			if (lesson?.level === level.id)
 				seen.set(id, {
 					title: fillText(lesson.title, name),

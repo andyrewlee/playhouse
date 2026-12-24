@@ -27,7 +27,7 @@ const TITLE = "Playhouse"
  * On every new page: name it in the browser tab and (after the first page) start at the top and
  * move focus to its heading. It runs once the router has settled, so the new page is in place.
  */
-export function onPageShown(moved: boolean): void {
+export function onPageShown(moved: boolean, place = 0): void {
 	const main = document.getElementById("main")
 	const h1 = main?.querySelector("h1")
 	const title = h1?.textContent?.trim()
@@ -45,7 +45,20 @@ export function onPageShown(moved: boolean): void {
 	const target = part ?? h1 ?? main
 	if (target !== main && !target.hasAttribute("tabindex")) target.setAttribute("tabindex", "-1")
 	target.focus({ preventScroll: true })
-	part?.scrollIntoView?.()
+	if (place > 0) keepPlace(place)
+	else part?.scrollIntoView?.()
+}
+
+const scroller = () =>
+	document.getElementById("main")?.closest<HTMLElement>('[data-shell-region="main"]') ?? null
+
+/** Going back returns to where the page was left, once enough of it is there to scroll that far. */
+function keepPlace(top: number, tries = 40): void {
+	const box = scroller()
+	if (!box) return
+	box.scrollTop = top
+	if (Math.abs(box.scrollTop - top) > 2 && tries > 0)
+		requestAnimationFrame(() => keepPlace(top, tries - 1))
 }
 
 /** The page title and focus after each navigation, the hash followed, and `go()` wired up. */
@@ -53,9 +66,33 @@ const ShellDuties = Layer.effectDiscard(
 	Effect.gen(function* () {
 		const router = yield* Router.Router
 		const run = Effect.runForkWith(yield* Effect.context<never>())
+		// Where each page of this visit was left, by its place in the history: a page is left by a
+		// press on it, or by the browser's own back and forward buttons.
+		const places = new Map<number, number>()
+		const leaving = () => {
+			const box = scroller()
+			if (box) places.set(router.location().index, box.scrollTop)
+		}
+		yield* Effect.acquireRelease(
+			Effect.sync(() => {
+				document.addEventListener("click", leaving, true)
+				window.addEventListener("popstate", leaving, true)
+			}),
+			() =>
+				Effect.sync(() => {
+					document.removeEventListener("click", leaving, true)
+					window.removeEventListener("popstate", leaving, true)
+				}),
+		)
 		yield* router.settled.pipe(
 			Stream.runForEach((settled) =>
-				Effect.sync(() => onPageShown(settled.location.action !== "initial" && !settled.quiet)),
+				Effect.sync(() => {
+					const { action, index } = settled.location
+					onPageShown(
+						action !== "initial" && !settled.quiet,
+						action === "pop" ? places.get(index) : 0,
+					)
+				}),
 			),
 			Effect.forkScoped,
 		)

@@ -321,7 +321,7 @@ export const LessonPageNoDeps = Html.component({
 					),
 				sx(h.p, undefined, styles.meta).children(
 					Icon(h, "clock", { size: 18 }),
-					`About ${lesson.durationMin} minutes${lesson.sessions && lesson.sessions > 1 ? ` over ${lesson.sessions} sessions` : ""}${lesson.interactive?.screenMin ? `, with ${lesson.interactive.screenMin} on screen` : ""}.`,
+					`About ${lesson.durationMin} minutes${lesson.sessions && lesson.sessions > 1 ? ` a day for ${lesson.sessions} days` : ""}${lesson.interactive?.screenMin ? `, with ${lesson.interactive.screenMin} on screen in all` : ""}, plus getting ready.`,
 				),
 			),
 			SampleNote(h, lesson.level),

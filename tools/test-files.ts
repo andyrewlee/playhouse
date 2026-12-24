@@ -28,7 +28,8 @@ const queue = [...files]
 const work = async () => {
 	for (let file = queue.shift(); file !== undefined; file = queue.shift()) {
 		const start = performance.now()
-		const run = Bun.spawn([process.execPath, "test", `./${file}`], {
+		// Starting the app in a simulated browser can pass Bun's 5 seconds when the computer is busy.
+		const run = Bun.spawn([process.execPath, "test", "--timeout", "30000", `./${file}`], {
 			stdout: "pipe",
 			stderr: "pipe",
 		})

@@ -64,7 +64,7 @@ export const DEFAULT_PRAISE: Partial<Record<Screen["type"], string>> = {
 	blend: "You put the sounds together into a word!",
 	"build-word": "You listened for each sound and built the word!",
 	"read-word": "You sounded out the word!",
-	equation: "You put the numbers together and counted!",
+	equation: "You worked out the number that fits!",
 	"number-line": "You counted along the line!",
 	model: "You showed it with a model!",
 	place: "You moved it to just the right spot!",

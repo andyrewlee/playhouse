@@ -14,6 +14,7 @@
  */
 import * as stylex from "@stylexjs/stylex"
 import {
+	isElementary,
 	LEVEL_NAMES,
 	minutesOf,
 	SUBJECT_NAMES,
@@ -335,7 +336,13 @@ export const TodayPageNoDeps = Html.component({
 						]).attr("role", "note"),
 					)
 				: null,
-			DayList(h, day, name, reviewGame(attempts, level, today, { lessons: plan, seeds }) !== null),
+			DayList(
+				h,
+				day,
+				name,
+				reviewGame(attempts, level, today, { lessons: plan, seeds }) !== null,
+				new Set(Object.keys(played).filter((id) => played[id]?.last === today)),
+			),
 			sx(h.p, undefined, ps.small, ps.muted).children(
 				'Tears, a sick day or "I\'m not doing it"? ',
 				h.a.attr("href", "#/help?at=help-stuck").children("What to do on a hard day"),
@@ -543,6 +550,14 @@ const HABIT_PAGES: Readonly<Record<string, string>> = {
 	move: "together",
 }
 
+/** What the button to that page says. */
+const PAGE_BUTTONS: Readonly<Record<string, string>> = {
+	review: "Play the Review game",
+	words: "Open this week's words",
+	mix: "Open the math mix",
+	book: "Open the book page",
+}
+
 /** What a line of the day is called, what it says under its name, and the page it opens. */
 function line(b: Block, name: string): { title: string; about: string; path?: string | undefined } {
 	if (b.kind === "step")
@@ -560,7 +575,13 @@ function line(b: Block, name: string): { title: string; about: string; path?: st
 }
 
 /** The day's list: a box to tick for each thing, the next one open and the rest one line each. */
-function DayList(h: H, day: SchoolDay, name: string, canReview: boolean) {
+function DayList(
+	h: H,
+	day: SchoolDay,
+	name: string,
+	canReview: boolean,
+	playedIds: ReadonlySet<string>,
+) {
 	const { blocks } = day.plan
 	const done = blocks.filter((b) => b.done).length
 	const all = done === blocks.length
@@ -606,7 +627,7 @@ function DayList(h: H, day: SchoolDay, name: string, canReview: boolean) {
 											),
 									sx(h.span, undefined, ps.small, ps.muted).children(`${about} · ${minutes} min`),
 								),
-								open ? NowPart(h, b, name, canReview) : null,
+								open ? NowPart(h, b, name, canReview, playedIds) : null,
 							),
 						)
 				}),
@@ -646,7 +667,7 @@ const READY_ASKS: Readonly<Record<string, string>> = {
 }
 
 /** The open line: what it is for, its buttons and what to have ready. */
-function NowPart(h: H, b: Block, name: string, canReview: boolean) {
+function NowPart(h: H, b: Block, name: string, canReview: boolean, playedIds: ReadonlySet<string>) {
 	if (b.kind === "habit" && b.habit.id === "practice" && !canReview)
 		return [
 			h.p
@@ -666,11 +687,7 @@ function NowPart(h: H, b: Block, name: string, canReview: boolean) {
 				? sx(h.div, undefined, ps.actions, styles.actions)
 						.key("actions")
 						.children(
-							pageButton(
-								h,
-								path === "review" ? "Play the Review game" : "This week's ideas and books",
-								path,
-							),
+							pageButton(h, PAGE_BUTTONS[path] ?? "This week's ideas and books", path),
 							path === "review" ? pageButton(h, "Math facts", "facts") : null,
 						)
 				: null,
@@ -701,6 +718,7 @@ function NowPart(h: H, b: Block, name: string, canReview: boolean) {
 				),
 		]
 	const needs = needsFor(lesson, name)
+	const playedToday = playedIds.has(lesson.id)
 	const screens = hasScreens(step)
 	return [
 		step.session === 1
@@ -714,15 +732,23 @@ function NowPart(h: H, b: Block, name: string, canReview: boolean) {
 				Button(h, { tone: "primary" })
 					.on("click", page(stepPath(step)))
 					.children(step.sessions > 1 ? `Teach day ${step.session}` : "Open today's lesson"),
+				step.session === 1 && isElementary(lesson.level)
+					? pageButton(h, "Get ready first", `${lessonPath(lesson.id)}?at=prep`)
+					: null,
 				screens
 					? Button(h, { tone: "primary", emphasis: "soft" })
 							.on("click", page(`${lessonPath(lesson.id)}/play`))
 							.children(
 								sx(h.span, undefined, styles.btnIcon).children(Icon(h, "play", { size: 16 })),
-								"Start the screen part",
+								playedToday ? "Play the screen part again" : "Start the screen part",
 							)
 					: null,
 			),
+		playedToday
+			? sx(h.p, undefined, ps.m0)
+					.key("played")
+					.children("The screen part is done for today. Tick the box when you've taught the rest.")
+			: null,
 		sx(h.p, undefined, ps.small, ps.muted)
 			.key("needs")
 			.children(

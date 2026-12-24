@@ -87,7 +87,7 @@ const PARTS: Readonly<Record<WeeklyKind, Part>> = {
 				now: now.week,
 				show: (h, week) => ({
 					title: words[week - 1]!.focus,
-					body: WordsWeek(h, words[week - 1]!, week === now.week ? now.day : undefined),
+					body: WordsWeek(h, words[week - 1]!, week === now.week ? now.day : undefined, week === 1),
 				}),
 			}
 		},

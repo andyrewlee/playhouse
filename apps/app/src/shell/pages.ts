@@ -212,6 +212,8 @@ export interface PlayerOptions extends ScreenPlayerOptions {
 	settings: PlayerSettings
 	/** Where "All done" and the way out go. */
 	back?: string | undefined
+	/** Where "All done" goes when it isn't `back`. */
+	finished?: string | undefined
 	/** Where the rows are saved when the play ends; nothing is saved by default. */
 	record?: RecordTo | undefined
 	mode?: "lesson" | "warmup" | undefined
@@ -264,6 +266,7 @@ export function playerProps(p: PlayerOptions): ScreenPlayerProps {
 		selfCheck: p.selfCheck ? { lesson: raw.id, day: dayOf(new Date().toISOString()) } : null,
 		record: p.record ?? { _tag: "Nothing" },
 		back: p.back ?? "",
+		...(p.finished === undefined ? {} : { finished: p.finished }),
 	}
 }
 

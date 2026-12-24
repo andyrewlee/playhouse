@@ -383,7 +383,7 @@ const WRITING: readonly string[] = [
 	"A few lines about something that really happened. Drawing first is fine. Don't fix the spelling: ask one question about it.",
 	"What did science or history show? Your child explains it in their own words, with a labeled drawing.",
 	"Something for somebody: a letter, a list, a sign, a card, the rules of a game.",
-	"The long piece that goes with this season's book, one step more. In Grade 1, whatever they like.",
+	"The long piece that goes with this season's book, one step more.",
 	"Pick the best page of the week, make one part better, and read it out loud to someone.",
 ]
 const WRITING_OLDER: readonly string[] = [
@@ -398,7 +398,10 @@ const writing = (grade: number, weekday: number): Habit => ({
 	title: "Write something",
 	minutes: grade <= 1 ? 10 : grade <= 2 ? 15 : grade <= 5 ? 20 : 25,
 	subject: "english",
-	text: (grade <= 5 ? WRITING : WRITING_OLDER)[weekday % 5]!,
+	text:
+		grade <= 1 && weekday === 3
+			? "Whatever they like: a story, a list of favorite things, or a page about an animal. A picture and a few sentences."
+			: (grade <= 5 ? WRITING : WRITING_OLDER)[weekday % 5]!,
 })
 
 /** The habits of a level's day. What the research on reading, practice and memory asks for, kept short. */

@@ -116,6 +116,11 @@ function byName(name: string): HTMLButtonElement | undefined {
 beforeAll(async () => {
 	localStorage.clear()
 	sessionStorage.clear()
+	// A family that has started: a first visit only gets the welcome (navigation.test.ts).
+	localStorage.setItem(
+		"playhouse-settings-v1",
+		JSON.stringify({ setup: { done: true, starts: {} } }),
+	)
 	T = await import("./shell/testing")
 	act = T.act
 	const el = document.createElement("div")
@@ -195,7 +200,7 @@ describe("course routes", () => {
 		expect(document.body.textContent).toContain("<script>alert('x')</script> stays plain text.")
 	})
 
-	test("#/lesson/<id>/play opens the screen player, and All done returns to the lesson page", async () => {
+	test("#/lesson/<id>/play opens the screen player, and holding Back returns to the lesson page", async () => {
 		const lesson = playable()
 		await goTo(`lesson/${encodeURIComponent(lesson.id)}/play`)
 		expect(document.querySelector(".sp")).not.toBeNull()

@@ -144,7 +144,7 @@ export const KidsPageNoDeps = Html.component({
 		},
 		ClickedCancel: ($) => ({ ...$.model, draft: null, failed: null }),
 		ChangedName: ($, { name }) =>
-			$.model.draft ? { ...$.model, draft: { ...$.model.draft, name } } : $.model,
+			$.model.draft ? { ...$.model, failed: null, draft: { ...$.model.draft, name } } : $.model,
 		PickedLevel: ($, { level }) =>
 			$.model.draft ? { ...$.model, draft: { ...$.model.draft, level } } : $.model,
 		ChangedInterests: ($, { interests }) =>
@@ -252,6 +252,10 @@ function KidCard(h: H, kid: Kid, inUse: boolean) {
 		kid.interests.length > 0 &&
 			sx(h.p, undefined, styles.about).children(`Likes ${kid.interests.join(", ")}`),
 		kid.notes !== "" && sx(h.p, undefined, styles.about).children(kid.notes),
+		inUse &&
+			sx(h.p, undefined, styles.about).children(
+				ButtonLink(h, "#/today", { tone: "primary" }).children(`Go to ${kid.name}'s day`),
+			),
 	)
 }
 
@@ -289,7 +293,7 @@ function Form(h: H, draft: Draft, busy: boolean) {
 			),
 			TagInput(h, {
 				props: {
-					label: "What they like",
+					label: "What they like (press Enter or comma after each)",
 					tags: draft.interests,
 					suggestions: ["dinosaurs", "trains", "horses", "space", "soccer", "baking", "bugs"],
 				},
