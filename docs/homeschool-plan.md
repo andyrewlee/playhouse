@@ -65,5 +65,5 @@ A parent has to bring some things that no website can: other children to play an
 - The weekly math mix was solved a second time from the questions alone, and the answers compared. So were the science and history questions in the year-end checks. The books a family has to borrow were checked against guides and summaries, not the books themselves. Some word origins and real-world facts in problems were not looked up.
 - The health and safety ideas were checked against official pages, a few of them not at all. No doctor or safety expert has reviewed them.
 - How long lessons take is an estimate. So is whether the experiments work with what is in a family's kitchen: they were worked out on paper.
-- The camera games have not been tried by a child, and nothing has been deployed.
+- The camera games have not been tried by a child, and nothing has been deployed. A real Claude Code has personalized a lesson on a local copy: the pictures, numbers, guide, screens and worksheets changed together. Signing it in through its own browser window has not been tried.
 - The national questions show how a child compares on twenty questions. They are not a full test, and a state that asks for one wants its own.
