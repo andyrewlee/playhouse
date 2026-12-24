@@ -64,7 +64,7 @@ I know whose eyes found that star first.
 
 *A short biography written for this lesson.*
 
-In the 1890s, a young college graduate named Henrietta Swan Leavitt went to work at the Harvard College Observatory in Cambridge, Massachusetts. She was not hired to look through a telescope. She was hired to look at glass.
+In the 1890s, a young college graduate named Henrietta Swan Leavitt began work at the Harvard College Observatory in Cambridge, Massachusetts, at first without pay. Her job was not to look through a telescope. Her job was to look at glass.
 
 Photography had given the observatory a new problem. On clear nights, its telescopes, including one in Peru that could see the southern sky, took pictures of the stars on glass plates. The plates piled up by the thousands. Each one held a single night, and on it the stars showed as black dots on clear glass. Someone had to study every plate: find the stars, measure how bright each one looked, and record it all by hand. The observatory's director hired a team of women for the job, and they were paid little for it. They were called computers, because computing was the work.
 

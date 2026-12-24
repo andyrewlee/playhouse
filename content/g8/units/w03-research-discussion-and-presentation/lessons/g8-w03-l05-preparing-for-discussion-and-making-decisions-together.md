@@ -35,9 +35,9 @@ About 15 minutes.
 
 2. Daylight saving time was first widely used during World War I, when countries hoped that moving an hour of daylight to the evening would save fuel. The United States has changed its rules many times since. In January 1974, during an energy crisis, the country tried staying on daylight saving time all winter. Many people disliked the dark winter mornings, with children walking to school before sunrise, and Congress ended the experiment before the year was over.
 
-3. Today there are three main choices: keep switching twice a year, stay on daylight saving time all year (lighter evenings), or stay on standard time all year (lighter mornings). In 2022, the United States Senate passed a bill to make daylight saving time permanent, but the House of Representatives never voted on it, so it did not become law.
+3. Today there are three main choices: keep switching twice a year, stay on daylight saving time all year (lighter evenings), or stay on standard time all year (lighter mornings). In 2022, the United States Senate passed a bill to make daylight saving time permanent, but the House of Representatives never voted on it, so it did not become law. In July 2026, the House passed its own bill to do the same thing, but by late December 2026 the Senate had not voted on it. For now, a state may choose standard time all year on its own, as Hawaii did, but it needs Congress to act before it can stay on daylight saving time all year. About 19 states have passed laws to do that if Congress ever allows it.
 
-4. Researchers have studied what happens when the clocks change. One study of hospitals in Michigan found that heart attacks rose about 24 percent on the Monday after the spring change. A 2020 study found that fatal car crashes in the United States rose about 6 percent in the week after the spring change. Scientists think the lost hour of sleep plays a part.
+4. Researchers have studied what happens when the clocks change. One study of hospitals in Michigan found that heart attacks rose about 24 percent on the Monday after the spring change, though the total for the whole week did not go up. A much larger study in 2025, using hospitals across the country, found no clear rise at all, so that question is not settled. A 2020 study found that fatal car crashes in the United States rose about 6 percent in the week after the spring change. Scientists think the lost hour of sleep plays a part in the crashes.
 
 5. People who want permanent daylight saving time say that more light in the evening encourages people to exercise and play outside after school and work, and helps stores and restaurants. Some also argue that more daylight during the evening rush hour could mean fewer evening crashes.
 
@@ -63,7 +63,7 @@ About 15 minutes.
 
 **Say:** "Prepare for every side, not just yours. Then write questions that dig under an idea: what does it assume, what supports it, what if it were wrong?"
 
-**Your child:** Fills a card such as: Position, permanent standard time. For standard: paragraphs 6 and 2 (morning light, the 1974 dark mornings). For daylight: paragraphs 5 and 7 (evening light, small energy savings). The common wrong move is a yes or no question like "Do you like dark mornings?" Ask "How could you ask that so the answer needs a reason?" Watch for the big discovery: paragraph 4's heart attacks and crashes come from the switch itself, so they support stopping the switch, not one choice. If your child finds it, make a fuss.
+**Your child:** Fills a card such as: Position, permanent standard time. For standard: paragraphs 6 and 2 (morning light, the 1974 dark mornings). For daylight: paragraphs 5 and 7 (evening light, small energy savings). The common wrong move is a yes or no question like "Do you like dark mornings?" Ask "How could you ask that so the answer needs a reason?" Watch for the big discovery: paragraph 4's crashes come from the switch itself, so they support stopping the switch, not one choice. (The two heart attack studies disagree, so they are weak evidence for anyone.) If your child finds it, make a fuss.
 
 ### Step 3. Set up: rules, goals and roles (7 min)
 
@@ -94,7 +94,7 @@ About 15 minutes.
 Your child answers on the printed page, with the article beside them. Items 7 and 8 use the article you found for day 2; item 8 is a real discussion.
 
 1. Turn each into a probing question: (a) "Do you like daylight saving time?" (b) "The 1974 experiment ended."
-2. Paragraph 4 says heart attacks rose about 24 percent on the Monday after the spring change. Does that evidence support permanent daylight time, permanent standard time, or neither? Explain.
+2. Paragraph 4 says fatal car crashes rose about 6 percent in the week after the spring change. Does that evidence support permanent daylight time, permanent standard time, or neither? Explain.
 3. Write two rules for respectful discussion and one rule for making a decision when the group disagrees.
 4. Thandiwe's student council wrote these goals for a meeting about the school dance. Rewrite each goal so it is specific and has a deadline: (a) "Talk about safety." (b) "Decide eventually."
 5. Kwame's book club planned a 20 minute discussion: 6 minutes for positions, 7 minutes for the strongest point against each view and 5 minutes to decide. How many minutes are left for wrapping up? If positions take 9 minutes instead, what should the tracker suggest?

@@ -40,7 +40,7 @@ This is a game about news, not sickness. Draw ten towns as circles. The first pl
 
 **You need:** a large sheet of paper or four taped together, colored pencils, index cards, the notes from the unit
 
-In 1375 a mapmaker on Majorca drew the known world and put Mansa Musa in the middle of West Africa. Your child makes their own atlas page that answers: how did trade and belief connect the world?
+About 1375 a mapmaker on Majorca drew the known world and put Mansa Musa in the middle of West Africa. Your child makes their own atlas page that answers: how did trade and belief connect the world?
 
 - **Day 1: Draw.** Sketch Africa, Europe and Asia. Mark at least six places from the unit and three routes, with a key.
 - **Day 2: Explain.** Write a card for each route: what moved along it, why, and one effect far away. At least one card is about something harmful. At least one card is about farmers, diggers or others who did the work.

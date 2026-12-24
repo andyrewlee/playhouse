@@ -99,7 +99,7 @@ About 10 minutes.
 
 In 1781, William Herschel found a new planet with a telescope he had built himself. It was Uranus, the first planet discovered since ancient times. Astronomers were delighted. They used Isaac Newton's law of gravity to work out its path, counting the pull of the sun and the smaller tugs of Jupiter and Saturn. Then they sat back to watch Uranus follow the line they had drawn for it.
 
-It wouldn't. Year after year, the planet drifted a little away from its place in the tables. The error was tiny, far too small to see with your own eyes. But it was real, and it grew.
+It wouldn't. Year after year, the planet drifted a little away from its place in the tables. The error was tiny, too small to notice without a telescope. But it was real, and it grew.
 
 What do you do when a planet breaks the rules? There were two choices. Perhaps Newton's law was a bit wrong so far from the sun. Or perhaps the law was fine, and something that nobody had seen was pulling on Uranus.
 

@@ -124,7 +124,7 @@ He flew home and told his church about it. They, too, had been learning what a g
 
 ### Step 3. Connect: the same events, sixty years apart (12 min)
 
-**Do:** In the 1950s Britain's government called the Kenyan fighters terrorists and mostly denied reports of abuse in its camps. Survivors, some of them past eighty, took Britain to court. Historians testified, and files that had been kept hidden came out. Read what the British foreign secretary told Parliament on June 6, 2013: "The British Government recognises that Kenyans were subject to torture and other forms of ill treatment at the hands of the colonial administration. The British government sincerely regrets that these abuses took place."
+**Do:** In the 1950s Britain's government called the Kenyan fighters terrorists and mostly denied reports of abuse in its camps. Survivors, some of them past eighty, took Britain to court. Historians testified, and files that had been kept hidden came out. Read what the British foreign secretary told Parliament on June 6, 2013: "The British Government recognises that Kenyans were subject to torture and other forms of ill treatment at the hands of the colonial administration. The British government sincerely regrets that these abuses took place ..."
 
 **Say:** "What changed? Did the events change?"
 

@@ -206,7 +206,7 @@ Pick a claim that has nothing to do with this lesson, such as *Our town should h
 
 **You need:** a computer or library, a map
 
-Between 1865 and 1900, freed people helped to found colleges that still teach today, among them Howard, Fisk and Hampton. Choose one. Find out who started it, who built the first building, and one person who studied there. Put a mark on the map. Then tell it to someone in three sentences that use the word *continuity*.
+Between 1865 and 1900, colleges opened to teach freed people and their children. Some still teach today, among them Howard, Fisk and Hampton. Choose one. Find out who started it, who built the first building, and one person who studied there. Put a mark on the map. Then tell it to someone in three sentences that use the word *continuity*.
 
 ## Connect to life
 
@@ -216,6 +216,7 @@ Winning something and keeping it are two different jobs. A rule against phones a
 
 - Committee of Freedmen on Edisto Island to the Freedmen's Bureau Commissioner, October 1865, Freedmen and Southern Society Project, University of Maryland, http://www.freedmen.umd.edu/Edisto%20petitions.htm
 - Robert Smalls, History, Art and Archives, U.S. House of Representatives, https://history.house.gov/People/Detail/21764
+- Robert Smalls (his house in Beaufort), National Park Service, https://www.nps.gov/people/robert-smalls.htm
 - "The Fifteenth Amendment in Flesh and Blood", 1870 to 1901, History, Art and Archives, U.S. House of Representatives, https://history.house.gov/Exhibitions-and-Publications/BAIC/Historical-Essays/Fifteenth-Amendment/Introduction/
 - Louisiana Constitution of 1898, 64 Parishes (5,320 voters in 1900), https://64parishes.org/entry/louisiana-constitution-of-1898
 - Louisiana v. Voting Rights, Then and Now, The Historic New Orleans Collection (130,344 voters in 1896), https://hnoc.org/publishing/first-draft/louisiana-v-voting-rights-then-and-now

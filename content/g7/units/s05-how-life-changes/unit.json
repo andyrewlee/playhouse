@@ -28,7 +28,7 @@
     },
     {
       "id": "g7-s05-check-03",
-      "prompt": "Show this table. Early embryo: snake, tiny leg buds; lizard, leg buds; chick, leg buds. Adult: snake, no legs; lizard, four legs; chick, two legs and two wings. Say: 'What do you notice? What do the embryos tell you that the adults don't?'",
+      "prompt": "Show this table. Early embryo: python (a snake), tiny leg buds; lizard, leg buds; chick, leg buds. Adult: python, no walking legs; lizard, four legs; chick, two legs and two wings. Say: 'What do you notice? What do the embryos tell you that the adults don't?'",
       "lookFor": "All three start with buds, and look more alike early on. It's a clue that snakes' ancestors had legs and that the three are related.",
       "ifNotYet": "Revisit g7-s05-l02. Look at the dolphin embryos again, early and late, and list what's there in each.",
       "standards": ["MS-LS4-3"],
@@ -61,7 +61,7 @@
     {
       "id": "g7-s05-check-m1",
       "prompt": "Say: 'Somebody claims that snakes are descended from lizards with legs. What would you hope to find in rocks, in skeletons and in embryos? What find would make you doubt it?'",
-      "lookFor": "Fossil snakes with small legs, of the right age; small hip or leg bones in some living snakes; leg buds in embryos. Doubt: snakes older than any lizard, or no bones that match.",
+      "lookFor": "Fossil snakes with small legs, of the right age; small hip or leg bones in some living snakes; leg buds in some embryos. Doubt: snakes older than any lizard, or no bones that match.",
       "ifNotYet": "Go back to the whales and make three columns, rocks, bones and embryos. Fill them for whales, then for snakes.",
       "standards": ["MS-LS4-1", "MS-LS4-2", "MS-LS4-3"],
       "lessons": ["g7-s05-l01", "g7-s05-l02"]

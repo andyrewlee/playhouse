@@ -200,4 +200,4 @@ Sooner or later somebody will offer your child credit: a store card, a phone on 
 - Average price of a dozen large eggs, U.S. city average, Bureau of Labor Statistics data at the Federal Reserve Bank of St. Louis, https://fred.stlouisfed.org/series/APU0000708111
 - U.S. Egg Production and Retail Prices, Congressional Research Service, July 2025, https://www.everycrsreport.com/reports/IF12949.html
 - Charts of Note on avian influenza and egg prices, USDA Economic Research Service, https://ers.usda.gov/data-products/charts-of-note/112677
-- How is credit card interest calculated?, Consumer Financial Protection Bureau, https://www.consumerfinance.gov/ask-cfpb/what-is-interest-en-51/
+- How does my credit card company calculate the amount of interest I owe?, Consumer Financial Protection Bureau, https://www.consumerfinance.gov/ask-cfpb/what-is-interest-en-51/

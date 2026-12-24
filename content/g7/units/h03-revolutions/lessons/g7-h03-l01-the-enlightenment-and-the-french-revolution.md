@@ -6,7 +6,7 @@ Your child will match ideas from the American and French declarations and explai
 
 ## Understand it first
 
-In the 1700s a group of writers in Europe asked a daring question: if reason can explain how planets move, can it explain how people should be ruled? We call the movement the **Enlightenment**. John Locke argued that people are born with rights and that a government needs their consent. Montesquieu said that power should be split so that nobody has all of it. Rousseau said that a government is fair only if it follows the will of the people as a whole.
+In the 1700s a group of writers in Europe asked a daring question: if reason can explain how planets move, can it explain how people should be ruled? We call the movement the **Enlightenment**. John Locke, writing a little earlier, had argued that people are born with rights and that a government needs their consent. Montesquieu said that power should be split so that nobody has all of it. Rousseau said that a government is fair only if it follows the will of the people as a whole.
 
 These ideas crossed the ocean in books. In 1776 American colonists put them into the **Declaration of Independence**, and later split up power in their Constitution. In 1789 the French wrote a **Declaration of the Rights of Man and of the Citizen**.
 
@@ -103,7 +103,7 @@ So in 1791 she wrote her own version, article by article. "Woman is born free an
 
 The Revolution was moving fast by then. In 1792 France was at war, and it threw out its monarchy and became a republic. In January 1793 the king was executed. Enemies pressed in from outside, there were risings inside, and food was short. A small committee took power to save the Revolution. It fixed the price of bread, and in 1794 the national Convention abolished slavery in the colonies. The committee also decided that anyone who criticized it might be a traitor. In what is called the Terror, some 300,000 people were jailed and about 17,000 were sentenced to death and executed, often with barely a trial.
 
-Olympe de Gouges had put up a poster proposing that the people should vote on what kind of government they wanted. For that she was arrested, and in November 1793 she was put to death. The government that killed her still had the Declaration of the Rights of Man on its walls.
+Olympe de Gouges had put up a poster proposing that the people should vote on what kind of government they wanted. For that she was arrested, and in November 1793 she was put to death. The government that killed her still said that it stood for the rights of man.
 
 In 1799 a general named Napoleon Bonaparte took over. Five years later he made himself emperor.
 

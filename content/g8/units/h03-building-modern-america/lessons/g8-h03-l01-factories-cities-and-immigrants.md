@@ -88,7 +88,7 @@ The speeches went on and on. On November 22, 1909, thousands of garment workers 
 
 They made shirtwaists, the blouses that every fashionable woman wore. Hundreds of small shops and a few big ones fought each other for the business. A shop that sold for a few cents less won the order. So the owners saved where they could. They charged workers for needles and thread. They took money from their pay for a spoiled piece of cloth. A worker who complained by herself could be replaced by the next morning. There was always another ship coming in.
 
-Clara Lemlich was in her twenties and had come from what is now Ukraine. She asked to speak. "I am one of those who suffers from the abuses described here," she said, "and I move that we go on a general strike."
+Clara Lemlich was in her twenties and had come from what is now Ukraine. She asked to speak, and she spoke in Yiddish. In one English version she said, "I am one of those who suffers from the abuses described here, and I move that we go on a general strike."
 
 The hall roared. Over the next few weeks more than twenty thousand people walked out. It was winter. Strikers on the picket lines were shoved, beaten and arrested. The owners had thought that girls wouldn't last. They lasted until February.
 
@@ -204,4 +204,5 @@ Most teenagers meet a job market soon. When a store has a sign offering more tha
 - Clara Lemlich Shavelson, Jewish Women's Archive, https://jwa.org/encyclopedia/article/shavelson-clara-lemlich
 - The 1909 strike of shirtwaist makers, Samuel Gompers Papers, University of Maryland, https://gompers.umd.edu/1909%20ILG%20strike.htm
 - Legislative reform after the Triangle fire, Kheel Center, Cornell University, https://trianglefire.ilr.cornell.edu/legacy/legislativeReform.html
+- Fourth Report of the Factory Investigating Commission, 1915 (the laws on fire drills, sprinklers and hours), Kheel Center, Cornell University, https://trianglefire.ilr.cornell.edu/primary/reports/FourthReportOfFIC.html
 - Hull-House, National Park Service, https://www.nps.gov/places/hull-house.htm

@@ -32,7 +32,7 @@ About 15 minutes.
 
 ## Questions to ask
 
-- **Warm-up:** "Why are so few animals in the snow brown in winter?"
+- **Warm-up:** "Why are so many animals in the snowy Arctic white in winter?"
 - **Ask, don't tell:** "Did any bug change its color?" "So what did change?" "Where did the new dark ones come from?"
 - **If your child is stuck:** Tell the story of one color. "There were five yellow ones. What happened to them? How many young could they have?"
 - **When they get it right:** "What if there had been no green ones at the start?" "What if the hunter were color-blind?"

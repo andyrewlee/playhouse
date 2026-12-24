@@ -23,7 +23,7 @@ How do we know that something else isn't doing it? The way a detective does: eac
 
 About 10 minutes.
 
-- A clear plastic bottle with the top cut off. **Adult only:** cut the bottle, and make a hole about as wide as a pencil lead (3 or 4 millimeters) in its side, 2 centimeters from the bottom.
+- A clear plastic bottle with the top cut off. **Adult only:** cut the bottle, and make a hole 3 or 4 millimeters wide in its side, 2 centimeters from the bottom.
 - Waterproof tape, a marker, and a sink with a faucet that can run in a thin, steady stream.
 - Copy the five evidence cards from Step 4 onto slips of paper.
 - Graph paper, if you want to graph card A.
@@ -42,7 +42,7 @@ About 10 minutes.
 
 **Do:** Put the graph from last time on the table. On a sheet of paper, write four names: The Sun, Volcanoes, Natural Cycles, Burning Fuel.
 
-**Say:** "Something raised this planet's temperature by about a degree in a century. These are the suspects. Before we look at any evidence, who do you suspect, and how sure are you?"
+**Say:** "Something raised this planet's temperature by more than a degree Celsius in about a century. These are the suspects. Before we look at any evidence, who do you suspect, and how sure are you?"
 
 **Your child:** Probably says burning fuel, since they've heard it. "Good. Now suppose that I don't believe you. Being right isn't enough today. You've got to rule out the other three."
 

@@ -97,9 +97,9 @@ They had reasoned like this. In rocks about 385 million years old, there are ple
 
 They studied what geologists had already mapped, and they found a place that had all three. It just happened to be in the Arctic.
 
-Then came the hard part, which was years of cold feet. Rock after rock had only scraps, or fish that were already known. Then, in that summer of 2004, they saw a skull sticking out of a cliff. It was flat, like a crocodile's. Fish don't have flat heads like that.
+Then came the hard part, which was years of cold feet. Rock after rock had only scraps, or fish that were already known. Then, in that summer of 2004, they saw a skull sticking out of a cliff. It was flat, like a crocodile's. Hardly any fish have flat heads like that.
 
-It took a long time to dig it out and longer to clean it, back in the lab, grain by grain. What came out of the stone was more than a meter long, and it was the strangest mixture. It had scales, like a fish. It had gills, like a fish, and fins with thin rays. But it had a neck, so that it could turn its head without turning its whole body. No fish can do that. It had strong ribs. And when they opened up the front fins, they found a shoulder, an elbow and the bones of a simple wrist. It could have done a push-up.
+It took a long time to dig it out and longer to clean it, back in the lab, grain by grain. What came out of the stone was more than a meter long, and it was the strangest mixture. It had scales, like a fish. It had gills, like a fish, and fins with thin rays. But it had a neck, so that it could turn its head without turning its whole body. Hardly any fish can do that. It had strong ribs. And when they opened up the front fins, they found a shoulder, an elbow and the bones of a simple wrist. It could have done a push-up.
 
 They wanted the people of the Arctic, on whose land it was found, to choose the name. The Inuit elders suggested *Tiktaalik*. It's their word for a large freshwater fish.
 
@@ -154,7 +154,7 @@ But what matters most is the way it was found. Anybody can explain a fossil afte
 The string and the strips are packed away. A ruler is allowed.
 
 1. In a stack of flat layers, which is the oldest? Name one thing that could upset this rule.
-2. Cliff A has, from the bottom: snails, crabs, sharks. Cliff B has crabs, sharks, turtles. Write one order for all four.
+2. Cliff A has, from the bottom: snails, sea scorpions, sharks. Cliff B has sea scorpions, sharks, turtles. Write one order for all four.
 3. On a string where 1 millimeter is 1 million years, how far from today are the last big dinosaurs, 66 million years ago? How far is the oldest fossil, 3,500 million years ago, in meters?
 4. The Earth is 4,500 million years old. Animals with hard parts go back 540 million. What percent of Earth's history is that?
 5. Give two reasons why most living things never become fossils.
@@ -162,7 +162,7 @@ The string and the strips are packed away. A ruler is allowed.
 7. Rosa finds a layer with no fossils in it. She says, "Nothing was alive then." Is she right? Explain.
 8. A scientist claims to have found a horse in rock that's 500 million years old. What questions should other scientists ask? If it proved true, what would it do to the pattern?
 
-**Answer key:** 1. The bottom one. The layers could have been folded, tipped or broken by movements of the Earth, or something could have been buried in a later hole. 2. Snails, crabs, sharks, turtles. 3. 66 mm; 3.5 m. 4. 12% (540 ÷ 4,500). 5. They're eaten or rot; they have no hard parts; they aren't buried quickly; the rock wears away. 6. The right age, the right kind of rock (rivers and streams), and that it should have a mixture of fish and land-animal features. 7. No. Fossils may not have formed there, or haven't been found. Look at other places with rocks of the same age. 8. Is the rock dated correctly? Has it been disturbed? Could the bones have been buried later? Did others check? If it held up, it would be a serious problem for the pattern, since no animals with backbones like that are known from anywhere near that time.
+**Answer key:** 1. The bottom one. The layers could have been folded, tipped or broken by movements of the Earth, or something could have been buried in a later hole. 2. Snails, sea scorpions, sharks, turtles. 3. 66 mm; 3.5 m. 4. 12% (540 ÷ 4,500). 5. They're eaten or rot; they have no hard parts; they aren't buried quickly; the rock wears away. 6. The right age, the right kind of rock (rivers and streams), and that it should have a mixture of fish and land-animal features. 7. No. Fossils may not have formed there, or haven't been found. Look at other places with rocks of the same age. 8. Is the rock dated correctly? Has it been disturbed? Could the bones have been buried later? Did others check? If it held up, it would be a serious problem for the pattern, since no animals with backbones like that are known from anywhere near that time.
 
 ## If your child needs more support
 

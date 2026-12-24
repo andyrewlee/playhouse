@@ -91,7 +91,7 @@ This explains some odd things that cat owners notice. Siamese kittens are born a
 
 It explains an odder story, too. A cat with this pattern had a patch of fur shaved off its shoulder and wore a warm little jacket while the fur grew back. When it did, it was not the color that it had been. It was white, like the cat's belly. Had something gone wrong with its genes? No. The jacket had kept the skin warm, and the protein had stopped working there. Later, when new hair grew without the jacket, the old color came back.
 
-So ask the question that everyone asks: is the color of a Siamese cat genetic? Of course it is. It has a gene that other cats don't have, and it passes that gene on to its kittens. An ordinary black cat can sit in a hot room all its life and stay black.
+So ask the question that everyone asks: is the color of a Siamese cat genetic? Of course it is. It has a version of a gene that most other cats don't have, and it passes that version on to its kittens. An ordinary black cat can sit in a hot room all its life and stay black.
 
 Is it the environment? Of course it is. The very same cat, with the very same genes in every cell, has white fur on its side and dark fur on its ears, and the only difference between those two places is a few degrees.
 

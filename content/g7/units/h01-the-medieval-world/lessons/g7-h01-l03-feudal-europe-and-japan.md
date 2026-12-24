@@ -8,11 +8,11 @@ Your child will explain the bargain at the heart of feudal life, land for loyalt
 
 Imagine you rule a wide valley. You have land and hardly any cash. Raiders come most summers, and there is no police force, no army and no phone. How do you get men with horses to come when you call?
 
-In much of western Europe, and in Japan, rulers came to similar answers: give fighters a living from the land, and get their service in return. In Europe the land was a **fief**, the fighter who took it was a **vassal**, and the many who farmed it were often **serfs**. A serf wasn't owned and couldn't be sold away like an enslaved person, but couldn't leave or even marry without the lord's permission. In return, the lord owed protection and a court to settle quarrels. We call this way of running things **feudalism**.
+In much of western Europe, and in Japan, rulers came to similar answers: give fighters a living from the land, and get their service in return. In Europe the land was a **fief**, the fighter who took it was a **vassal**, and the many who farmed it were often **serfs**. A serf wasn't owned and usually couldn't be sold away like an enslaved person, but couldn't leave or even marry without the lord's permission. In return, the lord owed protection and a court to settle quarrels. We call this way of running things **feudalism**.
 
 In Japan, from the 1180s, a military commander called the **shogun** held the real power, while an emperor went on reigning in Kyoto. The shogun's vassals were **samurai**. He often rewarded them with a steward's job on an estate, with the right to collect a share of its rice.
 
-Neither copied the other. There is no sign that they even knew of each other. Similar problems can grow similar answers in different soil.
+Neither copied the other. There is no sign that they even knew of each other when these customs grew. Similar problems can grow similar answers in different soil.
 
 Government was only one part of life. Churches and temples ran schools, cared for the poor, owned huge estates and gave the year its holy days. In European towns, **guilds**, which were associations of people in one craft, set prices, checked quality and trained the young.
 
@@ -104,7 +104,7 @@ So he sold his horses and saddles to pay for the journey, and set out for Kamaku
 
 He was so proud, and so grateful, that he had the whole tale painted on long scrolls: the arrows, the exploding bomb, and himself, kneeling in an office and making his case. The scrolls still exist, in the imperial collections in Tokyo. They are among the best pictures we have of those battles. They are also, of course, his own version.
 
-Suenaga would have understood something that a clerk wrote down in Flanders, on the other side of the world, a century and a half before. In April 1127, one after another, men came before a new count. "Are you willing to become completely my man?" the count asked. "I am willing," said each one. The count closed his hands around theirs. Then he touched them with a small rod, and their lands were theirs again.
+Suenaga would have understood something that a clerk wrote down in Flanders, on the other side of the world, a century and a half before. In April 1127, one after another, men came before a new count. The count asked each one if he was willing to become completely his man. "I am willing," said each one. The count closed his hands around theirs. Then he touched them with a small rod, and their lands were theirs again.
 
 It was the same bargain, but it was wrapped in different things. In Flanders the men swore on the relics of Christian saints, whom they believed were watching. Suenaga gave thanks to a Shinto god. In Europe land mostly meant wheat fields and pasture; in Japan it meant rice in flooded paddies, squeezed between mountains and sea. European kings and lords competed with the pope for power. In Japan an emperor stayed on his throne in Kyoto while a general, the shogun, gave the orders.
 

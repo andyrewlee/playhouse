@@ -1,6 +1,6 @@
 # Learn it yourself first
 
-This unit covers about sixty years, from the 1820s to the 1890s, when the United States spread across a continent, tore itself apart over slavery and then fought over what freedom meant. You may know the battles. This unit is about the reasons, and about how we know.
+This unit covers about seventy years, from the 1820s to the 1890s, when the United States spread across a continent, tore itself apart over slavery and then fought over what freedom meant. You may know the battles. This unit is about the reasons, and about how we know.
 
 ## The big idea in plain words
 

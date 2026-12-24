@@ -2,7 +2,7 @@
 
 ## What this is for
 
-At the end of Grade 8, this check answers one question: is your child ready for 9th grade and high school, and if a few things are still wobbly, what should you go back to? It looks at all 101 Common Core Grade 8 standards (33 math and 68 English language arts), plus the 18 grades 6 to 8 standards for writing in history, science and technical subjects, in 144 short items. Another 22 items look at the big ideas of the year's science and history. All 166 are played one-on-one over 9 days. It is not a test and there is no pass or fail. Most teenagers are solid on most standards and still growing on a few, and that is normal. Science and history aren't in it: each of those units ends with its own check.
+At the end of Grade 8, this check answers one question: is your child ready for 9th grade and high school, and if a few things are still wobbly, what should you go back to? It looks at all 101 Common Core Grade 8 standards (33 math and 68 English language arts), plus the 18 grades 6 to 8 standards for writing in history, science and technical subjects, in 144 short items. Another 22 items look at the big ideas of the year's science and history. All 166 are played one-on-one over 9 days. It is not a test and there is no pass or fail. Most teenagers are solid on most standards and still growing on a few, and that is normal.
 
 **When:** after the last units, or whenever your child has finished Grade 8. Spread the 9 days over two or three weeks, one day of the check at a time. If you need another day or two, take it.
 

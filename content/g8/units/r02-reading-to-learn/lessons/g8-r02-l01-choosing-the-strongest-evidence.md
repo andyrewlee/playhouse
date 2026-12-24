@@ -49,7 +49,7 @@ Scientists still debate some details. Some argue the object was a rocky asteroid
 
 #### A warning from 1908
 
-The Tunguska event was the largest impact of a space object on Earth in recorded history. Many estimates put its energy at hundreds of times that of the atomic bomb dropped on Hiroshima in 1945. Because the forest was so thinly settled, no human deaths were ever confirmed, though herders reported that reindeer were killed. Had the same object exploded over a city, the damage would have been enormous.
+The Tunguska event was the largest impact of a space object on Earth in recorded history. Many estimates put its energy at hundreds of times that of the atomic bomb dropped on Hiroshima in 1945. Because the forest was so thinly settled, very few people were hurt or killed, though herders reported that many reindeer died. Had the same object exploded over a city, the damage would have been enormous.
 
 A much smaller airburst in 2013 showed what that could mean. A space rock about 20 meters across exploded high above the city of Chelyabinsk, Russia, and its blast shattered windows across the city. About 1,500 people were hurt, most of them by flying glass. Today, astronomers search the sky for asteroids that cross Earth's path, hoping to spot dangerous ones years before they arrive.
 

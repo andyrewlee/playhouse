@@ -55,7 +55,7 @@ Hubble went on to change astronomy. It photographed thousands of galaxies in a p
 
 [PICTURE: The shuttle rises on a column of smoke. MUSIC: hopeful, building.]
 
-NARRATOR: April 1990. After years of work, the most powerful telescope ever built rises into space.
+NARRATOR: April 1990. After years of work, a telescope the size of a school bus rises into space.
 
 [PICTURE: A star in an early Hubble image, blurred by a cloudy halo.]
 

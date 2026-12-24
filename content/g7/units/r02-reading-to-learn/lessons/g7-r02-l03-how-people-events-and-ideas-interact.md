@@ -47,9 +47,9 @@ Today, a test like Jenner's would never be allowed. He experimented on a child, 
 
 #### From one arm to the world
 
-Vaccination spread much faster than variolation had, because it was far safer: cowpox did not kill, and vaccinated people could not pass smallpox to others. Not everyone trusted it. Cartoonists drew vaccinated people sprouting little cows from their arms and faces. Still, within a few years doctors across Europe and the Americas had taken it up. There was no way to keep the vaccine fresh on long voyages, so a Spanish expedition that set sail in 1803 carried it across the ocean in living bodies: 22 orphaned boys were vaccinated one or two at a time, arm to arm, keeping the cowpox alive during the trip.
+Vaccination spread much faster than variolation had, because it was far safer: cowpox almost never killed, and vaccinated people could not pass smallpox to others. Not everyone trusted it. Cartoonists drew vaccinated people sprouting little cows from their arms and faces. Still, within a few years doctors across Europe and the Americas had taken it up. There was no way to keep the vaccine fresh on long voyages, so a Spanish expedition that set sail in 1803 carried it across the ocean in living bodies: 22 orphaned boys were vaccinated one or two at a time, arm to arm, keeping the cowpox alive during the trip.
 
-Over the next 150 years, many countries made vaccination common or even required, and smallpox disappeared from much of the world. In 1967, the World Health Organization began a worldwide campaign to wipe it out. Teams tracked down every case they could find and vaccinated everyone around it, so the virus had nowhere left to go. The last natural case was found in Somalia in 1977, and in 1980 smallpox was declared gone: the first human disease ever wiped out.
+Over the next 150 years, many countries made vaccination common or even required, and smallpox disappeared from much of the world. In 1967, the World Health Organization stepped up its worldwide campaign to wipe it out. Teams tracked down every case they could find and vaccinated everyone around it, so the virus had nowhere left to go. The last natural case was found in Somalia in 1977, and in 1980 smallpox was declared gone: the first human disease ever wiped out.
 
 ## Day 1: Teach
 
@@ -83,7 +83,7 @@ Over the next 150 years, many countries made vaccination common or even required
 
 **Say:** "A tent only gets to stand in the line if you can prove it knocks over the next one. Show me the words."
 
-**Your child:** Links are strong early ("people had turned that fact into a practice") and get vague later ("then vaccination happened"). Ask "Why did vaccination spread faster than variolation? Read me the because." They find "because it was far safer: cowpox did not kill, and vaccinated people could not pass smallpox to others."
+**Your child:** Links are strong early ("people had turned that fact into a practice") and get vague later ("then vaccination happened"). Ask "Why did vaccination spread faster than variolation? Read me the because." They find "because it was far safer: cowpox almost never killed, and vaccinated people could not pass smallpox to others."
 
 ### Step 5. Pull one: what if Onesimus had stayed silent? (6 min)
 
@@ -124,7 +124,7 @@ Reread the article, with your child reading From one arm to the world aloud on t
 4. "Many people were furious, and someone threw a lit bomb through Mather's window." A new idea can frighten people and lead to anger, even violence, before it is accepted.
 5. Not quite. The text states that Jenner was variolated at eight ("One of the children variolated in England was an eight-year-old boy named Edward Jenner") and that he "grew up to be a doctor," but it never says the first caused the second. That link is an inference.
 6. The saying that milkmaids who had caught cowpox did not catch smallpox. Others had heard it, but no one "had tested the idea carefully and reported the results." Jenner vaccinated James Phipps, then exposed him to smallpox, repeated the test and published a book in 1798.
-7. "because it was far safer: cowpox did not kill, and vaccinated people could not pass smallpox to others."
+7. "because it was far safer: cowpox almost never killed, and vaccinated people could not pass smallpox to others."
 8. "There was no way to keep the vaccine fresh on long voyages," so the expedition carried it in 22 orphaned boys, vaccinated "arm to arm" one or two at a time.
 9. For example: Jenner's test (event) changed what people believed about cowpox; fear of the new method (belief) led to the bomb in Boston or to mocking cartoons. Other pairs with evidence are fine.
 10. Answers vary. Look for a chain such as: the observation led to variolation; Montagu, Onesimus and Mather spread it; Jenner tested the milkmaid saying in 1796; vaccination spread because it was safer; the 1803 expedition carried it abroad; the campaign from 1967 ended smallpox by 1980. At least two people, two events and quotes.

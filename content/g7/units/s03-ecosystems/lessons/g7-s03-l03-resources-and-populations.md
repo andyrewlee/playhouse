@@ -107,15 +107,15 @@ It ought to be simple. Wolves eat moose, so more wolves should mean fewer moose.
 | 2019 | 15 | 2,060 |
 | 2024 | 30 | 840 |
 
-Look at the first two rows. In just two years, the wolves fell from 50 to 14. It wasn't hunger. A disease that kills dogs had reached the island, and the wolves had no defense against it. With so few wolves left, the moose did what you might expect. Over the next 13 years, with a few dips on the way, they climbed to 2,400.
+Look at the first two rows. In just two years, the wolves fell from 50 to 14. It wasn't only hunger. A disease that kills dogs had reached the island, and the wolves had no defense against it. With so few wolves left, the moose did what you might expect. Over the next 13 years, with a few dips on the way, they climbed to 2,400.
 
 Now look at the next step, from 1995 to 1997. The moose fell from 2,400 to 500 in two years. Did the wolves do that? Do the sum: there were about two dozen wolves. They couldn't have eaten 1,900 moose. What happened was that there were far too many moose for the food. They had stripped the young fir trees. Then came a terrible winter with deep snow, and swarms of ticks that sucked their blood. Weak and hungry, most of them died.
 
 So who controls the moose: the wolves, the trees, the snow or the ticks? The honest answer is all of them, but not always in the same share. In some years one matters most, and in some years another. That's the lesson of the island. For a long time scientists thought that if they counted for a few years, they'd find the rule. Each time they thought they had it, something new happened.
 
-The wolves were in trouble again soon enough. They were cut off on their island, and with so few of them, they were all closely related. Their young were often born weak. By 2016 there were only two wolves left, and the moose were climbing again and eating the forest. People argued. Some said that a wild place should be left to itself. Others said that people had already changed it: winters are warmer now, so the ice bridge that wolves once used to walk across the lake hardly ever forms. In the end the National Park Service decided to act. From 2018 it brought new wolves to the island. By 2024 there were 30. The moose had fallen from around 2,000 to 840.
+The wolves were in trouble again soon enough. They were cut off on their island, and with so few of them, they were all closely related. Their young were often born weak. By 2016 there were only two wolves left, and the moose were climbing again and eating the forest. People argued. Some said that a wild place should be left to itself. Others said that people had already changed it: winters are warmer now, so the ice bridge that wolves once used to walk across the lake hardly ever forms. In the end the National Park Service decided to act. From 2018 it brought new wolves to the island. By 2024 there were 30. The moose had fallen from around 2,000 to 840. At first hunger was the main reason, because there were too many again. By 2023 it was the wolves.
 
-And the fir trees? In many places young ones are getting their chance to grow.
+And the fir trees? Years of hungry moose left the young ones short and stunted. Now that there are fewer moose, scientists are watching to see whether they can grow at last.
 
 The scientists are still there nearly every winter, flying low over the snow in a small plane, counting. They don't know what next year's number will be. After more than 65 years, that is exactly why they go.
 
@@ -212,4 +212,5 @@ You can run a real version with a bird feeder. Put out one kind of seed and coun
 - Wolf and Moose Populations, Isle Royale National Park, National Park Service, https://www.nps.gov/isro/learn/nature/wolf-moose-populations.htm
 - The Population Biology of Isle Royale Wolves and Moose, Michigan Technological University, https://www.isleroyalewolf.org/population-dynamics
 - Predator and Prey Relationships on Isle Royale, National Park Service, https://www.nps.gov/articles/000/predator-prey-relationships-on-isle-royale.htm
+- Wolf Population Stabilizes, Moose Decline Slows, Michigan Technological University, 2024, https://mtu.edu/news/2024/04/wolf-population-stabilizes-moose-decline-slows.html
 - Species Interactions, Michigan State University Libraries, https://openbooks.lib.msu.edu/isb202/chapter/species-interactions

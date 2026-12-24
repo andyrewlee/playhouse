@@ -30,7 +30,7 @@ About 10 minutes.
 
 A mug of hot cocoa never stays hot for long. Where does the heat go, and what slows it down?
 
-Heat always moves from something warmer to something cooler, until both are the same temperature. Cocoa at 70°C in a kitchen at 21°C loses heat in four main ways. In conduction, heat passes through materials that touch: from the cocoa into the mug's walls, and from the walls into the table and the air. In convection, air warmed by the mug rises and drifts away, and cooler air moves in to take its place. In radiation, every warm object gives off invisible infrared rays that carry heat away. In evaporation, some of the water at the open surface escapes as vapor, the steam you see rising, and the escaping water carries heat with it. For an uncovered hot drink, evaporation takes away a large share of the heat.
+Heat always moves from something warmer to something cooler, until both are the same temperature. Cocoa at 70°C in a kitchen at 21°C loses heat in four main ways. In conduction, heat passes through materials that touch: from the cocoa into the mug's walls, and from the walls into the table and the air. In convection, air warmed by the mug rises and drifts away, and cooler air moves in to take its place. In radiation, every warm object gives off invisible infrared rays that carry heat away. In evaporation, some of the water at the open surface escapes as vapor, which makes the steam you see rising, and the escaping water carries heat with it. For an uncovered hot drink, evaporation takes away a large share of the heat.
 
 #### The test
 

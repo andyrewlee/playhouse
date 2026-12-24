@@ -27,7 +27,7 @@ About 10 minutes.
 
 ## Reading passage
 
-*The author, Cedar Hollow and the vote date are made up for this lesson. The facts about time zones, the 1974 change, the sleep doctors' position and the research studies are real.*
+*The author, Cedar Hollow and the vote date are made up for this lesson. The facts about time zones, the 1974 change, the sleep doctors' position and the research studies are real. As of late December 2026, the federal rule she describes still stood: the House of Representatives had passed a bill in July 2026 to make daylight saving time permanent, but the Senate had not voted on it.*
 
 ### Set Our Clocks by the Sun
 
@@ -39,7 +39,7 @@ My first reason is health. Our bodies run on an internal clock that is set each 
 
 My second reason is safety. The switch itself is dangerous: one study of more than twenty years of United States crash records found that fatal car crashes rose about 6 percent in the week after the spring change, when people lose an hour of sleep. Permanent daylight time would also mean dark winter mornings every day. In parts of our state, the sun would not rise until after 8:30 in January, so many students would wait for buses and walk to school in the dark.
 
-My third reason is that we have tried this before. In January 1974, during an energy crisis, the United States put the whole country on daylight saving time for the winter. At first most Americans supported the change. But as families sent children out into the dark morning after morning, support collapsed, and by October Congress had voted to return to standard time.
+My third reason is that we have tried this before. In January 1974, during an energy crisis, the United States put nearly the whole country on daylight saving time for the winter. At first most Americans supported the change. But as families sent children out into the dark morning after morning, support collapsed, and by October Congress had voted to return to standard time.
 
 Supporters of permanent daylight time make some fair points, and I want to answer them honestly. They point out that an extra hour of evening light is good for businesses, after-school sports and families who want to be outdoors after work. They also cite research finding that robberies drop when evenings are lighter. I do not dismiss those findings. But in winter, that extra hour of evening light is paid for with an hour of morning darkness, just when our children are heading to school. And standard time already gives us long, bright evenings in summer; the real question is only what happens in winter.
 

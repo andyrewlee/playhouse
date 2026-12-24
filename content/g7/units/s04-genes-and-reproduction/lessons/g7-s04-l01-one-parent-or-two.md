@@ -203,7 +203,7 @@ A zib here is a slip with its letters written on it, no drawing needed. Each pla
 
 ## Connect to life
 
-Have a look at how things in your kitchen were made. Garlic, potatoes, bananas and many apples are copies. Peas, tomatoes from a packet of seeds and wheat had two parents' worth of genes. If you know a gardener, ask whether you may take a cutting, and what they would never try to grow from seed. "Why not?" is a very good question for them.
+Have a look at how things in your kitchen were made. Garlic, potatoes, bananas and many apples are copies. Peas, tomatoes from a packet of seeds and wheat grew from seeds, each one made when pollen met an egg. If you know a gardener, ask whether you may take a cutting, and what they would never try to grow from seed. "Why not?" is a very good question for them.
 
 ## Sources
 

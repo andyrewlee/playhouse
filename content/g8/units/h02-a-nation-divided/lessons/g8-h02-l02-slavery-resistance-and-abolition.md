@@ -93,7 +93,7 @@ Harriet Jacobs could sew, and she could read, because a woman who had owned her 
 
 As she grew up, he wouldn't leave her alone. He was her enslaver, and no law protected her from him. When she had two children, he threatened to send them to a plantation. She came to believe that if she disappeared, he would lose interest in keeping them and might sell them to someone kinder. So in 1835 she ran. She didn't go far. Family and friends hid her, and then she climbed into a space above a storeroom at her grandmother's house.
 
-It was nine feet long, seven feet wide, and three feet high at its tallest. It had no window. In summer it baked, and in winter it froze. With a small hand tool that had been left there, she bored holes in the wall, and then she could see the street, and her children in it. They didn't know she was there.
+It was nine feet long, seven feet wide, and three feet high at its tallest. It had no window. In summer it baked, and in winter it froze. With a small hand tool that had been left there, she bored holes in the wall, and then she could see the street, and her children in it. Nobody had told them she was there.
 
 Norcom put his advertisement in the newspaper and traveled to New York to look for her. She helped to fool him. She wrote letters, and friends carried them north and mailed them from there. All the while she was within a short walk of his house.
 
@@ -103,7 +103,7 @@ She decided to write it all down. It took her years, working at night after her 
 
 Then something happened that tells us a good deal about how history gets made. People stopped believing it. The book was too well written, some said. It read like a novel. Nobody could survive seven years in such a space. By the twentieth century, many scholars were calling it fiction and saying that Child must have made it up.
 
-In the 1980s a scholar named Jean Fagan Yellin went looking. She found letters in Jacobs's own hand. She matched the made-up names in the book to real people in Edenton, in wills, letters and court papers. She found that Dr. Flint, the villain of the story, was James Norcom. His letters survive as well. In them he appears as a devoted father and husband, a serious doctor, and a man with a terrible temper. Nobody had ever needed convincing that *he* was real.
+In the 1980s a scholar named Jean Fagan Yellin went looking. She found letters in Jacobs's own hand. She matched the made-up names in the book to real people in Edenton, in wills, letters and court papers. She found that Dr. Flint, the villain of the story, was James Norcom. His letters survive as well. In them he appears as a loving but domineering father and husband, a serious doctor, and a man with a terrible temper. Nobody had ever needed convincing that *he* was real.
 
 Think about what we would have if Jacobs hadn't written, or if Yellin hadn't searched. We'd have an advertisement. It would tell us that a clever young woman with nice clothes ran away one day, "without any known cause or provocation."
 
@@ -210,4 +210,5 @@ Who gets believed? It comes up at every age: two children with a broken lamp, a 
 - Runaway notice for Harriet Jacobs, 1835, Africans in America, PBS, https://www.pbs.org/wgbh/aia/part4/4h1541t.html
 - Harriet Jacobs, Incidents in the Life of a Slave Girl, 1861, Documenting the American South, University of North Carolina, https://docsouth.unc.edu/fpn/jacobs/jacobs.html
 - Harriet Jacobs of Edenton and Her Compelling Life Story, North Carolina Department of Natural and Cultural Resources, https://www.dncr.nc.gov/blog/2014/02/11/harriet-jacobs-of-edenton-and-her-compelling-life-story
+- Incidents in the Life of a Slave Girl (Jean Fagan Yellin's research and Norcom's letters), Wikipedia, https://en.wikipedia.org/wiki/Incidents_in_the_Life_of_a_Slave_Girl
 - What is the Underground Railroad?, National Park Service, https://www.nps.gov/subjects/undergroundrailroad/what-is-the-underground-railroad.htm

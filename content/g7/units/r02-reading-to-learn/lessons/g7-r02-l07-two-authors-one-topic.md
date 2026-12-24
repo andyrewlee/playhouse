@@ -49,7 +49,7 @@ Apollo cost about $25 billion at the time, equal to well over $200 billion today
 
 At home, the country faced serious problems. The day before Apollo 11 lifted off, the civil rights leader Ralph Abernathy led a protest near the launch site, with poor families and mule-drawn wagons, to ask why the nation could afford the Moon but not an end to hunger. Polls taken during the 1960s found that many Americans thought the government was spending too much on space.
 
-Many inventions credited to Apollo were not its creations. Velcro was invented by a Swiss engineer in the 1950s, and the orange drink Tang was sold in stores before any astronaut drank it. Computer chips would have improved without the Moon race, because businesses and the military wanted them too.
+Many inventions credited to Apollo were not its creations. Velcro was invented by a Swiss engineer years before Apollo began, and the orange drink Tang was sold in stores before any astronaut drank it. Computer chips would have improved without the Moon race, because businesses and the military wanted them too.
 
 Even the science could have been done for less. Soviet robot probes brought back Moon samples without risking a single human life. Robots cost far less than people, and they need no air, no food and no ride home.
 

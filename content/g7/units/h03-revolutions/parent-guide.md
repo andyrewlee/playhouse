@@ -4,7 +4,7 @@ Four big changes in four weeks may sound like a lot. They're really one story to
 
 ## The big idea in plain words
 
-**The first tune is about rights.** In the 1700s, writers such as John Locke said that a government must have the consent of the people. In 1776 American colonists used that idea to break with Britain. In 1789 the French used it to break with their king's old order. Both said "all" and "every", and both left most people out. In Saint-Domingue, a French colony where nearly nine in ten people were enslaved, people rose up in 1791, beat every army sent against them and in 1804 founded Haiti.
+**The first tune is about rights.** From the late 1600s on, writers such as John Locke said that a government must have the consent of the people. In 1776 American colonists used that idea to break with Britain. In 1789 the French used it to break with their king's old order. Both said "all" and "every", and both left most people out. In Saint-Domingue, a French colony where nearly nine in ten people were enslaved, people rose up in 1791, beat every army sent against them and in 1804 founded Haiti.
 
 **The second tune is about work.** In Britain, machines began to spin and weave. One worker could suddenly make as much as dozens had. That's called higher productivity, and in the long run it's the reason that ordinary people can own twenty shirts. In the short run, the gains went mostly to owners, while children worked fourteen-hour days.
 

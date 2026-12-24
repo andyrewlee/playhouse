@@ -72,7 +72,7 @@ About 15 minutes.
 
 **Do:** Read both. Your child fills in a small table for each: who made it, for whom, what they wanted, what's missing.
 
-Columbus, in his journal, October 1492, about the Taíno: "It appears to me, that the people are ingenious, and would be good servants." He goes on: "I intend at my return to carry home six of them to your Highnesses, that they may learn our language."
+Columbus, in his journal, October 1492, about the Taíno: "It appears to me, that the people are ingenious, and would be good servants ..." He goes on: "I intend at my return to carry home six of them to your Highnesses, that they may learn our language."
 
 Nahua writers in Mexico, about the sickness of 1520, written down decades later: "They could no longer walk about, but lay in their dwellings and sleeping places, no longer able to move or stir."
 
@@ -84,7 +84,7 @@ Nahua writers in Mexico, about the sickness of 1520, written down decades later:
 
 ### The Book That Took Thirty Years
 
-In the 1550s, in a school beside Mexico City, a Spanish friar named Bernardino de Sahagún began asking questions. He wanted to know everything about the people we often call the Aztecs, who called themselves Mexica, and who spoke Nahuatl. What did they call each bird? How did they pray? What did a mother say to her newborn child?
+In the 1550s a Spanish friar named Bernardino de Sahagún, who had taught at a school beside Mexico City, began asking questions. He wanted to know everything about the people we often call the Aztecs, who called themselves Mexica, and who spoke Nahuatl. What did they call each bird? How did they pray? What did a mother say to her newborn child?
 
 He had his own purpose. He was a missionary, and he thought that priests couldn't change a religion they didn't understand. But he couldn't write the book alone. He needed men who knew the language from the inside. So the real work was done by a team of Nahua scholars and painters. Many had been his students. We know some of their names: Antonio Valeriano, Alonso Vegerano, Martín Jacobita, Pedro de San Buenaventura. They could write Nahuatl, Spanish and Latin. They went to the elders, asked, listened and wrote.
 
@@ -92,13 +92,13 @@ It took about thirty years. The result was twelve books with nearly 2,500 pictur
 
 The last book tells how the Spanish came. When Hernán Cortés marched inland in 1519, the Mexica ruled an empire from Tenochtitlan, an island city in a lake that amazed the Spaniards. The Mexica had enemies, too, and thousands of warriors from Tlaxcala and other cities joined the newcomers. In 1520 the people of Tenochtitlan drove them out. Then, the Nahua writers say, came "the great rash". It was smallpox. "Very many people died of them," they wrote of the sores. Others starved, because no one was well enough to bring food. When it had passed, the warriors were greatly weakened. That was when the Spanish and their allies came back. The city fell in 1521.
 
-Set that beside the letters Cortés sent to his king. They were written to win favor from a ruler he had disobeyed, so they are full of his own skill and courage. He names his allies, but as helpers in a story about himself. A long letter he sent in October 1520, while smallpox was reaching the city, doesn't mention the disease at all. He was there, and he saw a great deal. He also needed something from his reader. For centuries his was the version that most of the world knew.
+Set that beside the letters Cortés sent to his king. They were written to win favor from a king whose governor he had disobeyed, so they are full of his own skill and courage. He names his allies, but as helpers in a story about himself. A long letter he sent in October 1520, while smallpox was reaching the city, doesn't mention the disease at all. He was in Mexico, and he saw a great deal. He also needed something from his reader. For centuries his was the version that most of the world knew.
 
 The Nahua team had their limits as well. They wrote thirty years and more after the war. They worked under a Spanish friar, in a colony where saying too much could be dangerous. Many came from Tlatelolco, the city's northern half, and in their telling the Tlatelolcans fight most bravely of all.
 
 While they were painting the last pictures, in 1576, another terrible epidemic struck central Mexico. The team worked on in the school. But sickness had cut off supplies, and in several of the books the colors run out. The pictures there are only black ink.
 
-The finished book went to Europe. In time it came to a library in Florence, and it is called the Florentine Codex today. For a long time hardly anyone could read it. Now it is online, in Nahuatl, Spanish and English, with Nahuatl speakers of our own time helping to explain it. When you eat chocolate, or tomatoes, or an avocado, you are using their words: *chocolatl*, *tomatl*, *ahuacatl*. The language went around the world as well. We just didn't always notice who was speaking.
+The finished book went to Europe. In time it came to a library in Florence, and it is called the Florentine Codex today. For a long time hardly anyone could read it. Now it is online, in Nahuatl, Spanish and English, with Nahuatl speakers of our own time helping to explain it. When you eat tomatoes, or chili, or an avocado, you are using their words: *tomatl*, *chilli*, *ahuacatl*. The language went around the world as well. We just didn't always notice who was speaking.
 
 ## Day 2: Read and explain
 

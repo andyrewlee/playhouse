@@ -77,7 +77,7 @@
     {
       "id": "g8-h01-check-m1",
       "prompt": "Say: 'The Articles needed every state to agree to a change. The Constitution needed nine of thirteen to begin, and three quarters of the states to change it today. What experience made them pick a different number? What does the new number risk?'",
-      "lookFor": "One state had blocked a tax that the others wanted, so needing everybody froze the country. The risk is that some states are ruled by a change they voted against.",
+      "lookFor": "One state had blocked a tax that nearly all the others wanted, so needing everybody froze the country. The risk is that some states are ruled by a change they voted against.",
       "ifNotYet": "Revisit g8-h01-l01 and g8-h01-l02. Play Thirteen Votes again and compare the three rules.",
       "standards": ["D2.His.1.6-8", "D2.Civ.5.6-8"],
       "lessons": ["g8-h01-l01", "g8-h01-l02"]

@@ -94,7 +94,7 @@ And the forest did just what you'd now expect. With fewer otters, the urchins mu
 
 Why did the whales begin to eat otters? Here scientists don't all agree. Some think that the bigger animals the whales used to hunt had become scarce. The evidence for that is still being argued about.
 
-Can a forest like that be helped? People have tried several ways. Where otters are protected, they can do the work for free, but they come back slowly, they also eat crabs and shellfish that people fish for, and they often ignore the thin, starving urchins on bare rock because there is hardly any food in them. Divers can go down and clear away urchins by hand. In California that has brought kelp back within months in some places. But it costs money, it takes many dives, and the urchins return if nothing keeps them down. Some people collect the starving urchins, fatten them up and sell them to restaurants.
+Can a forest like that be helped? People have tried several ways. Where otters are protected, they can do the work for free, but they come back slowly, they also eat crabs and shellfish that people fish for, and they often ignore the thin, starving urchins on bare rock because there is hardly any food in them. Divers can go down and clear away urchins by hand. In California that has brought kelp back within months in some places. But it costs money, it takes many dives, and the urchins can return if nothing keeps them down. Some people collect the starving urchins, fatten them up and sell them to restaurants.
 
 None of these is perfect. The best answer may be more than one of them at once, and it may be different on different coasts. But everybody who works on it starts from the same place, which is a drawing with arrows: who eats whom, who shelters whom, and what happens to all the others when one of them is gone.
 
@@ -192,4 +192,5 @@ Look for the free work that nature does near you: the tree that shades the kitch
 - Report on the killer whale and sea otter study, University of California, Santa Cruz, https://news.ucsc.edu/?p=61427
 - Kelp Forest Restoration in Greater Farallones, NOAA National Marine Sanctuaries, https://sanctuaries.noaa.gov/news/jan20/kelp-forest-restoration-greater-farallones-national-marine-sanctuary.html
 - Removal of Sea Urchins Helps Kelp Forest Ecosystems, USC Sea Grant, https://dornsife.usc.edu/uscseagrant/2021/04/30/new-findings-suggest-that-the-removal-of-sea-urchins-result-in-helping-kelp-forest-ecosystems/
+- Palos Verdes kelp forest restoration, NOAA Office of Response and Restoration, https://response.restoration.noaa.gov/node/1009
 - Buffers and sediment, USDA National Agroforestry Center, https://fs.usda.gov/nac/assets/documents/research/publications/2008bufferwidth.pdf

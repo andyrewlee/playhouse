@@ -210,5 +210,6 @@ Your phone holds hundreds of pictures, and so do the newspapers. Next time a pho
 - Children of the Mochida family wearing tags, May 8, 1942, photograph by Dorothea Lange, DocsTeach, National Archives, https://docsteach.org/document/mochida-children/
 - Executive Order 9066, National Archives, https://www.archives.gov/milestone-documents/executive-order-9066
 - Executive Order 8802, National Archives, https://www.archives.gov/milestone-documents/executive-order-8802
+- James Gratz Thompson, Originator of the Double V Campaign, National Park Service, https://www.nps.gov/people/james-gratz-thompson-originator-of-the-double-v-campaign.htm
 - Internment Without Charges, Linda Gordon, Asia-Pacific Journal, https://apjjf.org/linda-gordon/2260/article
 - The Role of World War II in the Rise of Women's Work, Claudia Goldin, National Bureau of Economic Research, https://www.nber.org/papers/w3203

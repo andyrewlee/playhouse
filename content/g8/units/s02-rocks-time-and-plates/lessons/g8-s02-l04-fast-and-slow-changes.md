@@ -101,7 +101,7 @@ About 15 minutes. Do this outside, or in a bathtub or sink that you can rinse wi
 
 ### The Flood on the Wrong Page
 
-In the eastern part of Washington state there is a landscape that looks as though something went wrong. Most of it is soft, rolling hills of deep soil, good for wheat. But cutting through the hills are great bare channels where the soil is gone and the black rock shows. There are holes in the rock as big as houses. There are boulders of a kind of stone that doesn't belong there. And there is a cliff called Dry Falls, more than 400 feet high and about three miles wide, with no waterfall anywhere near it.
+In the eastern part of Washington state there is a landscape that looks as though something went wrong. Most of it is soft, rolling hills of deep soil, good for wheat. But cutting through the hills are great bare channels where the soil is gone and the black rock shows. There are holes in the rock as big as houses. There are boulders of a kind of stone that doesn't belong there. And there is a cliff called Dry Falls, more than 400 feet high and about three and a half miles wide, with no waterfall anywhere near it.
 
 In the early 1920s a geologist named J Harlen Bretz walked this country for several summers, and he gave it a name, the Channeled Scablands. He asked himself what could have carved it. A river? The channels were far too big, and they split and joined again, as water does when it runs over everything at once. A glacier? He found none of the marks that ice leaves.
 

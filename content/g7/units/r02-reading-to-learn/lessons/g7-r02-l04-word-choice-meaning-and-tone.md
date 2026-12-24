@@ -50,7 +50,7 @@ The giant tube worm shows how far this partnership can go. An adult tube worm ha
 
 #### Rewriting the rules
 
-The discovery forced scientists to rethink where life can exist. If whole communities can live on chemical energy in total darkness, then perhaps life on Earth began not in a sunny pond but around vents like these, a possibility scientists are still testing. It also widened the search for life beyond Earth. Europa, a moon of Jupiter, and Enceladus, a moon of Saturn, hide oceans of liquid water beneath their icy crusts. In 2017, scientists studying data from the Cassini spacecraft reported chemicals in the spray from Enceladus that could come from hydrothermal vents on its hidden seafloor.
+The discovery forced scientists to rethink where life can exist. If whole communities can live on chemical energy in total darkness, then perhaps life on Earth began not in a sunny pond but around vents like these, a possibility scientists are still testing. It also widened the search for life beyond Earth. Scientists have strong evidence that Europa, a moon of Jupiter, and Enceladus, a moon of Saturn, hide oceans of liquid water beneath their icy crusts. In 2017, scientists studying data from the Cassini spacecraft reported chemicals in the spray from Enceladus that could come from hydrothermal vents on its hidden seafloor.
 
 Since 1977, scientists have found hundreds of vent fields in oceans around the world, along with hundreds of kinds of animals that no one had ever seen. The geologists who went looking for hot water found something far stranger: proof that life does not always need the sun.
 

@@ -159,7 +159,7 @@ The map of arrows stays hidden until the end. Then your child compares it with w
 ## If your child is ready for more
 
 - Find out why the oldest seafloor is less than about 200 million years old, when some continents have rocks of 4 billion. Which part of the rock cycle is eating the seafloor?
-- Compare the slow and fast chocolate, then try it with sugar or salt: dissolve as much as you can in hot water (**Adult only:** pouring hot water), and cool one jar quickly and one slowly. Which grows bigger crystals?
+- Compare the slow and fast chocolate, then try it with Epsom salt (table salt won't work, because it dissolves almost as well in cold water as in hot): dissolve as much as you can in hot water (**Adult only:** pouring hot water), and cool one jar quickly and one slowly. Which grows bigger crystals?
 - "Mars has almost no plate movement now. What does its rock cycle look like?" Draw it, and defend it.
 
 ## Common mistakes and fixes

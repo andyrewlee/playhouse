@@ -40,7 +40,7 @@ About 10 minutes.
 
 ### Step 1. Hook: the gift that backfired (5 min)
 
-**Do:** Tell the story, and stop at the question. In July 1324 a king rode into Cairo with thousands of people and about a hundred camels loaded with gold. He was generous. He gave gold to officials, to holy places and to the poor, and his people bought everything in sight. Years later, a writer named al-Umari visited, and people in Cairo were still talking about it.
+**Do:** Tell the story, and stop at the question. In July 1324 a king rode into Cairo with thousands of people and, it was said, about a hundred camels loaded with gold. He was generous. He gave gold to officials, to holy places and to the poor, and his people bought everything in sight. Years later, a writer named al-Umari visited, and people in Cairo were still talking about it.
 
 **Say:** "They loved him, and they also said he had caused a problem that hadn't gone away. How could giving people gold cause a problem?"
 
@@ -102,9 +102,9 @@ Why pay so much? Think of what each step cost. There were camels, guides, and st
 
 Gold was what the rest of the world knew Mali for, and that was partly one man's doing. Mansa Musa (*mansa* means ruler) was a Muslim. In 1324 he stopped in Cairo on his pilgrimage to Mecca, with thousands of people in his train. Many of them were enslaved. About twelve years later a scholar named al-Umari asked around and wrote down what people remembered. One official told him how he had begged the king to call on the sultan. Mansa Musa refused at first, because a visitor was expected to kiss the ground. "I came for the Pilgrimage and nothing else," he said. In the end he went, bowed down, and announced that he was bowing to God.
 
-Everyone remembered the gold. He gave it, al-Umari heard, to every officer of the court. Before he came, a mithqal of gold in Egypt was worth at least 25 silver coins called dirhams. Afterward it was worth 22 or less, and al-Umari says it was still low twelve years on. Some modern historians, looking at other records of prices, doubt that it lasted so long. Gold prices went up and down for many reasons. But they agree that people felt it at the time.
+Everyone remembered the gold. He gave it, al-Umari heard, to every officer of the court. Before he came, a mithqal of gold in Egypt was worth at least 25 silver coins called dirhams. Afterward it was worth 22 or less, and al-Umari says it was still low twelve years on. Some modern historians, looking at other records of prices, doubt that it lasted so long. Gold prices went up and down for many reasons. But people in Cairo were sure that they had felt it.
 
-News of such a king travels. In 1375, on the island of Majorca, a mapmaker drew a great map of the known world. In the middle of West Africa sits a man on a throne with a gold crown, holding up a round piece of gold. He is Mansa Musa. The people who bought that map had never seen Mali. But they knew where the gold in their own coins began.
+News of such a king travels. About 1375, on the island of Majorca, a mapmaker drew a great map of the known world. In the middle of West Africa sits a man on a throne with a gold crown, holding up a round piece of gold. He is Mansa Musa. The people who bought that map had never seen Mali. But they knew where the gold in their own coins began.
 
 ## Day 2: Read and explain
 

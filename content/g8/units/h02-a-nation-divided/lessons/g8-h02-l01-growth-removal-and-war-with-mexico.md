@@ -16,7 +16,7 @@ All this fed the next crisis. Each new piece of land forced the same question: w
 
 Think of a house where the family moves out and a car repair shop moves in. The building is the same. What it's *for* has changed, and you can tell that by looking at the yard.
 
-**What many adults get wrong:** that the land in the West was empty. Jackson himself described it as home to "a few savage hunters". In fact the nations he wanted moved had farms, towns, schools and, among the Cherokee, a newspaper. "Empty" was an argument, made by people who wanted it to be true.
+**What many adults get wrong:** that the land settlers wanted was empty. Jackson himself described it as "occupied by a few savage hunters". In fact the nations he wanted moved had farms, towns, schools and, among the Cherokee, a newspaper. "Empty" was an argument, made by people who wanted it to be true.
 
 ## Prep
 
@@ -209,5 +209,7 @@ Places change their job all the time. A factory becomes apartments, a field beco
 - Antebellum Mississippi, Mississippi History Now, Mississippi Department of Archives and History, https://www.mshistorynow.mdah.ms.gov/issue/antebellum-mississippi
 - Letter from Chief John Ross, Africans in America, PBS, https://www.pbs.org/wgbh/aia/part4/4h3083t.html
 - Milestone documents: Jackson's Message on Indian Removal (1830) and the Treaty of Guadalupe Hidalgo (1848), National Archives, https://www.archives.gov/milestone-documents/treaty-of-guadalupe-hidalgo
+- President Andrew Jackson's Message to Congress on Indian Removal, National Archives, https://www.archives.gov/milestone-documents/jacksons-message-to-congress-on-indian-removal
 - Mariano Guadalupe Vallejo (the Bear Flag, his malaria and his own words), Wikipedia, https://en.wikipedia.org/wiki/Mariano_Guadalupe_Vallejo
 - California Native Population Plummets After Gold Rush, Native Voices, National Library of Medicine, https://nlm.nih.gov/nativevoices/timeline/328.html
+- It's time to acknowledge the genocide of California's Indians, Benjamin Madley, UCLA Newsroom (150,000 people in 1846, 30,000 in 1870), https://newsroom.ucla.edu/stories/ucla-faculty-voice-its-time-to-acknowledge-the-genocide-of-californias-indians

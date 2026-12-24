@@ -34,7 +34,7 @@ Drop a hammer and a feather, and the hammer hits the ground long before the feat
 
 A famous story says that the Italian scientist Galileo Galilei dropped two balls of different weights from the Leaning Tower of Pisa, around 1590, and saw them land together. The story comes from a biography written by one of his students, and many historians doubt that the drop ever happened. Galileo's real experiments were quieter. Falling objects move too fast to time with the clocks of his day, so he slowed the motion down by rolling balls down long, gently sloping ramps. By timing the balls, he found that a rolling ball speeds up in a steady way, and that its weight makes no difference.
 
-Others did drop things from towers. In 1586, the Dutch engineer Simon Stevin and a friend dropped two lead balls, one ten times heavier than the other, from a church tower about 30 feet high. The balls hit a board below so close together that the two thumps sounded like one.
+Others did drop things from towers. In 1586, the Dutch engineer Simon Stevin and a friend dropped two lead balls, one ten times heavier than the other, from a church tower. The balls fell about 30 feet and hit a board below so close together that the two thumps sounded like one.
 
 #### The real reason for the feather
 

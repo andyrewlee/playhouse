@@ -80,7 +80,7 @@ About 10 minutes.
 
 ### The Papaya Problem
 
-In a part of Hawaii called Puna, nearly everyone knew somebody who grew papayas. The soft, orange-fleshed fruit did well there, and Puna grew almost all of the state's crop. Then, in 1992, trees with yellowing leaves and shrinking fruit were found in a field.
+In a part of Hawaii called Puna, nearly everyone knew somebody who grew papayas. The soft, yellow-fleshed fruit did well there, and Puna grew almost all of the state's crop. Then, in 1992, trees with yellowing leaves and shrinking fruit were found in a field.
 
 People knew what it was, and they were afraid. It was the papaya ringspot virus. It's carried by aphids, tiny insects that need only a few seconds on a leaf to pass it on. A tree that has caught it never recovers. Within two years the virus had reached every papaya-growing part of Puna. Farmers were told to cut down sick trees, and they did, but it went on spreading. In 1992 Hawaii grew about 56 million pounds of fresh papayas. By 1997 it was down to about 36 million. Many families gave up their farms.
 

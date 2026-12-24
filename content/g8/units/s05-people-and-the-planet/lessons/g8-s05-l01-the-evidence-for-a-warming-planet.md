@@ -6,7 +6,7 @@ Your child will catch a misleading graph, draw an honest one from 140 years of t
 
 ## Understand it first
 
-Since the 1880s, the average temperature at Earth's surface has gone up by a little over 1 degree Celsius, or about 2 degrees Fahrenheit. That is measured. Thousands of weather stations, ships and buoys record it, and separate teams in different countries work it out and get nearly the same answer.
+Since the 1880s, the average temperature at Earth's surface has gone up by well over 1 degree Celsius, or more than 2 degrees Fahrenheit. That is measured. Thousands of weather stations, ships and buoys record it, and separate teams in different countries work it out and get nearly the same answer.
 
 Two degrees sounds like nothing, and it's fair for a child to say so. But this is an average for the whole planet, all year. Think of your own body. A room that is two degrees warmer doesn't matter. A body that is two degrees warmer has a fever.
 

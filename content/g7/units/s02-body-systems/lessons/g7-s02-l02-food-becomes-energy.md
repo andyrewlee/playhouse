@@ -86,7 +86,7 @@ About 15 minutes.
 
 ### The Window in Alexis St. Martin
 
-Until 200 years ago, nobody knew what a stomach did. Some doctors thought it ground food up, like a mill. Others thought food rotted in there, or cooked. How would you find out? You couldn't look.
+Until 200 years ago, doctors still argued about what a stomach did. Some doctors thought it ground food up, like a mill. Others thought food rotted in there, or cooked. How would you find out? You couldn't look.
 
 Then, on June 6, 1822, a gun went off by accident in a trading post on Mackinac Island, in the Great Lakes. It hit a young Canadian fur trader named Alexis St. Martin from less than a yard away. An army doctor, William Beaumont, did what he could and expected him to die. He didn't. But his wound healed in a way no one had seen before. The edge of the hole in his stomach grew to the edge of the hole in his side. For the rest of his life there was a small opening there, covered by a flap, and a person could push it aside and look in.
 

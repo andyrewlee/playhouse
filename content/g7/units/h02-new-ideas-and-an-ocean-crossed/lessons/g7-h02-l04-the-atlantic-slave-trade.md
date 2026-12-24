@@ -90,11 +90,11 @@ About 20 minutes, most of it for you.
 
 ### The Man Who Wrote It Down
 
-In the spring of 1789 a book went on sale in London. On the title page the author gave two names, *Olaudah Equiano, or Gustavus Vassa, the African*. The first was the name he said his parents had given him. The second was one a naval officer had forced on him. Then came four words that mattered as much as the names: *Written by Himself*.
+In the spring of 1789 a book went on sale in London. On the title page the author gave two names, *Olaudah Equiano, or Gustavus Vassa, the African*. The first was the name he said his parents had given him. The second was one a naval officer had forced on him. Then came three words that mattered as much as the names: *Written by Himself*.
 
 There was a reason for that line. The people who made money from slavery said that Africans couldn't write such a book. The people buying it had read a great deal about Africans, nearly all of it by somebody else.
 
-Equiano told his story from the start. He remembered his home and his sister, and being kidnapped with her as a child, and being parted from her. He described the coast. "The first object which saluted my eyes when I arrived on the coast was the sea, and a slave ship," he wrote. "These filled me with astonishment, which was soon converted into terror when I was carried on board."
+Equiano told his story from the start. He remembered his home and his sister, and being kidnapped with her as a child, and being parted from her. He described the coast. "The first object which saluted my eyes when I arrived on the coast was the sea, and a slave ship ..." he wrote. "These filled me with astonishment, which was soon converted into terror when I was carried on board."
 
 Below deck, he said, it was so crowded and hot that people could hardly breathe. He was a boy who had never seen the ocean, and he feared that the strange men meant to eat him. A trader's report wouldn't tell you that.
 
@@ -203,4 +203,5 @@ Sugar was once rare in Europe. Enslaved people's work made it cheap. Pick up som
 - Introductory Maps to the Transatlantic Slave Trade, David Eltis and David Richardson, SlaveVoyages, https://legacy.slavevoyages.org/blog/all-intro-maps
 - The Interesting Narrative of the Life of Olaudah Equiano, Documenting the American South, University of North Carolina, https://docsouth.unc.edu/neh/equiano1/equiano1.html
 - Wilberforce's speech of 12 May 1789, with Robert Norris's evidence, Brycchan Carey, https://www.brycchancarey.com/abolition/wilberforce2.htm
+- Excerpt of Letter from Nzinga Mbemba (King Afonso) to Portuguese King João III, 1526, World History Commons, https://worldhistorycommons.org/node/2382
 - Plan and Sections of a Slave Ship, Royal Museums Greenwich, https://www.rmg.co.uk/collections/objects/rmgc-object-254967

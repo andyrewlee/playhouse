@@ -10,7 +10,7 @@ Your body is built in levels, each made out of the one below.
 
 - **Cells** of the same kind work side by side. A muscle cell can shorten.
 - A **tissue** is a group of like cells doing one job. Muscle tissue pulls. Fat tissue stores energy and keeps heat in.
-- An **organ** is made of several tissues that together do something bigger. Your heart has muscle to pump, nerves to set its pace, and tough tissue for its valves.
+- An **organ** is made of several tissues that together do something bigger. Your heart has muscle to pump, nerves to speed it up or slow it down, and tough tissue for its valves.
 - An **organ system** is a set of organs that share a job, such as the heart and blood vessels moving blood.
 - All the systems together make one living thing: an **organism**.
 

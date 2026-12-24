@@ -145,7 +145,7 @@
     },
     {
       "id": "g7-h03-check-m3",
-      "prompt": "Say: 'By the 1830s British machine-made cloth was cheap, and Britain also put high tariffs on Indian cloth. How did each of these hurt Indian weavers?'",
+      "prompt": "Say: 'By the 1830s British machine-made cloth was cheap, and for years Britain had also put high tariffs on Indian cloth. How did each of these hurt Indian weavers?'",
       "lookFor": "Machines raised output per worker, so British cloth could sell for less. Tariffs made Indian cloth dearer in Britain. Weavers lost buyers in both places.",
       "ifNotYet": "Revisit g7-h03-l03 and l04. Do the London price twice: once with only the tariff, and once with only the cheaper British cloth.",
       "standards": [

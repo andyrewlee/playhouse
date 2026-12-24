@@ -36,13 +36,13 @@ About 10 minutes.
 
 ## Day 1: Explore
 
-### Step 1. Hook: twelve out of thirteen (6 min)
+### Step 1. Hook: eleven to one (6 min)
 
-**Do:** Lay out the 13 state slips. Put a coin on every one except Rhode Island.
+**Do:** Lay out the 13 state slips. Put a coin on every one except Rhode Island and Georgia.
 
-**Say:** "It's 1782. Congress owes money for the war and wants a small tax on goods arriving by ship. Twelve states have said yes. Rhode Island says no. Should the tax happen?"
+**Say:** "It's 1782. Congress owes money for the war and wants a small tax on goods arriving by ship. Eleven states have said yes. Georgia hasn't answered. Rhode Island says no. Should the tax happen?"
 
-**Your child:** Usually "Yes, twelve is way more than one." Ask, "What if you were Rhode Island, and nearly everything you sold came by ship?" Then tell them: it didn't happen. One no was enough. Weeks later Virginia took back its yes as well.
+**Your child:** Usually "Yes, eleven is way more than one." Ask, "What if you were Rhode Island, and nearly everything you sold came by ship?" Then tell them: it didn't happen. One no was enough. Weeks later Virginia took back its yes as well.
 
 ### Step 2. Predict: a country that has just fired its king (6 min)
 
@@ -209,6 +209,8 @@ Look for confederations around you: a sports league, a group chat planning a tri
 
 - Articles of Confederation, Avalon Project, Yale Law School, https://avalon.law.yale.edu/18th_century/artconf.asp
 - America's First Proposed Federal Tariff: The Imposts of 1781 and 1783, Center for the Study of the American Constitution, https://csac.history.wisc.edu/2025/04/08/americas-first-proposed-federal-tariff-the-imposts-of-1781-and-1783/
+- The Papers of Alexander Hamilton, volume 3 (note on Rhode Island and Georgia in 1782), Founders Online, National Archives, https://founders.archives.gov/documents/Hamilton/01-03-02-0117
 - Shays' Rebellion, American Battlefield Trust, https://www.battlefields.org/learn/articles/shays-rebellion
+- Shays' Rebellion (the sprigs of evergreen), City Journal, https://www.city-journal.org/html/shays-rebellion-16041.html
 - Constitution of the United States: A History, National Archives, https://www.archives.gov/founding-docs/more-perfect-union
 - George Washington to Henry Lee, Jr., 31 October 1786, Founders Online, National Archives, https://founders.archives.gov/documents/Washington/04-04-02-0286

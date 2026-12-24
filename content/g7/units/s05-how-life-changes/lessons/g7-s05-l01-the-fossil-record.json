@@ -49,7 +49,7 @@
         "instructions_parent": "Pack away the string and the strips. A ruler is fine for 3.",
         "items": [
           { "type": "problem", "text": "In a stack of flat layers, which is the oldest? Name one thing that could upset this rule.", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Here are two cliffs. Write one order, from oldest to youngest, for all four fossils.", "visual": { "kind": "table", "rows": [["", "Cliff A", "Cliff B"], ["top", "sharks", "turtles"], ["middle", "crabs", "sharks"], ["bottom", "snails", "crabs"]] }, "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "Here are two cliffs. Write one order, from oldest to youngest, for all four fossils.", "visual": { "kind": "table", "rows": [["", "Cliff A", "Cliff B"], ["top", "sharks", "turtles"], ["middle", "sea scorpions", "sharks"], ["bottom", "snails", "sea scorpions"]] }, "answer": "lines", "lines": 1 },
           { "type": "problem", "text": "On a string where 1 millimeter is 1 million years, how far from today are the last big dinosaurs, 66 million years ago? How far is the oldest fossil, 3,500 million years ago, in meters?", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "The Earth is 4,500 million years old. Animals with hard parts go back 540 million. What percent of Earth's history is that?", "answer": "space", "space": 1.0 },
           { "type": "problem", "text": "Give two reasons why most living things never become fossils.", "answer": "lines", "lines": 2 },

@@ -45,7 +45,7 @@ About 15 minutes, plus 10 minutes once to set up the shared document.
 
 ### Step 3. Build: the published story (12 min)
 
-**Do:** Read this model author's note for Swarm aloud: "Kai, Nana Ruth and Mr. Dale are made up, but the bees behave like real honeybees. When a hive gets crowded, the old queen leaves with about half the workers, and with bellies full of honey and no home to defend, a swarm is usually calm." Sketch its table on paper: In the story, and Real or invented, with rows for the characters (invented) and the crowded hive swarming (real). Your child types the final unit story with a title and first name only, an author's note of two to four sentences, a small table or a timeline, one link on descriptive words and a citation for each source. They save it with a clear name.
+**Do:** Read this model author's note for Swarm aloud: "Kai, Nana Ruth and Mr. Dale are made up, but the bees behave like real honeybees. When a hive gets crowded, the old queen leaves with more than half of the workers, and with bellies full of honey and no home to defend, a swarm is usually calm." Sketch its table on paper: In the story, and Real or invented, with rows for the characters (invented) and the crowded hive swarming (real). Your child types the final unit story with a title and first name only, an author's note of two to four sentences, a small table or a timeline, one link on descriptive words and a citation for each source. They save it with a clear name.
 
 **Say:** "What does your note tell a reader that the story can't? Read only your table. Can I get it in five seconds? Which words should hold the link?"
 

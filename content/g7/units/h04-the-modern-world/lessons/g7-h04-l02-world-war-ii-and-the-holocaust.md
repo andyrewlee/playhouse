@@ -94,7 +94,7 @@ Give yourself 30 minutes, most of it for reading.
 
 *The small numbers show where each part of the story comes from. The list is at the end.*
 
-In the autumn of 1940 the Germans built a wall around a part of Warsaw, Poland, and forced the city's Jewish people to live behind it. More than 400,000 people were shut into it. They had too little food, and typhus spread. Leaving without permission was punished by death.
+In the autumn of 1940 the Germans walled off a part of Warsaw, Poland, and forced the city's Jewish people to live behind it. More than 400,000 people were shut into it. They had too little food, and typhus spread. From 1941 on, leaving without permission was punished by death.
 
 One of them was a historian, Emanuel Ringelblum. He had taught high school and organized help for the poor, and he was used to asking questions and writing down the answers. Since the first weeks of the war he had been keeping notes. [1] Now he saw that one person's notes weren't enough. If the Germans won, only the Germans would tell the story.
 

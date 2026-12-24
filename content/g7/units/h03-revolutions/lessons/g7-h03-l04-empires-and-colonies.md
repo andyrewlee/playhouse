@@ -98,7 +98,7 @@ The news went around the world. In the Caribbean, in the United States and in So
 
 It would be wrong to end the story as if everybody could have done the same. The Asante, the Zulu, the Herero, the Filipinos and many others also fought, with courage and skill, and were defeated by armies that had machine guns. Some leaders made deals to save what they could. Some people resisted by hiding their harvest, by moving away, or by teaching their children the old songs at night. Menelik himself was an emperor who had conquered his neighbors. Ethiopia had an army, mountains, new rifles and time to prepare, and few others had all four.
 
-Every year on March 2, Ethiopians celebrate the victory at Adwa. People dress in white and carry the green, yellow and red. They still tell each other about Article 17. Read both copies, they say, before you sign.
+Every year on March 2, Ethiopians celebrate the victory at Adwa. People dress in white and carry the green, yellow and red. The story of Article 17 is still worth telling. Read both copies before you sign.
 
 ## Day 2: Read and explain
 
@@ -170,7 +170,7 @@ Maps from Day 1 go face down. Numbers 2 and 8 have some arithmetic in them, so s
 ## Quick check
 
 1. "How can a tariff help a local maker and hurt a local shopper?" **Answer:** It raises the price of the foreign goods, so the maker sells more and the shopper pays more
-2. "Why was trade between Britain and India unfair in the 1800s?" **Answer:** Britain ruled India and set both tariffs: high on Indian cloth, and low on its own
+2. "Why was trade between Britain and India unfair in the early 1800s?" **Answer:** Britain ruled India and set both tariffs: high on Indian cloth, and low on its own
 3. "A company far away wants more cotton from a valley. How might that change the land and what people eat?" **Answer:** Cotton replaces food crops, forest may be cut and canals dug; people must buy food and may go hungry if prices change
 4. "Name one way in which people resisted colonial rule." **Answer:** Such as fighting, as at Adwa; refusing, hiding harvests or fleeing; keeping language and customs; testifying
 

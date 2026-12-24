@@ -204,5 +204,6 @@ Somebody in your town organized the last blood drive, school fair or clean-up. F
 - Jo Ann Robinson on the leaflets, Historical Thinking Matters, Roy Rosenzweig Center for History and New Media, https://historicalthinkingmatters.org/rosaparks/1/sources/21/fulltext/index.html
 - Montgomery Bus Boycott, The Martin Luther King, Jr. Research and Education Institute, Stanford University, https://kinginstitute.stanford.edu/montgomery-bus-boycott
 - Women's Political Council, The Martin Luther King, Jr. Research and Education Institute, Stanford University, https://kinginstitute.stanford.edu/womens-political-council-wpc-montgomery
+- The Origins of the Montgomery Bus Boycott (Claudette Colvin's arrest and the doubts about it), David J. Garrow, Southern Changes, https://southernchanges.digitalscholarship.emory.edu/sc07-5_001/sc07-5_006
 - The Arrest Records of Rosa Parks, National Archives, https://www.archives.gov/education/lessons/rosa-parks
 - 504 Protest: Disability, Community, and Civil Rights, National Park Service, https://www.nps.gov/articles/000/504-protest-disability-community-and-civil-rights.htm

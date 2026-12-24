@@ -8,7 +8,7 @@ You don't have to be a climate scientist to teach this unit, and you don't have 
 
 Some gases in the air, mostly water vapor and carbon dioxide, make the drain a little narrower. This is natural, and we need it, or Earth would be frozen. But when we burn coal, oil and gas, we add more carbon dioxide than plants and oceans can take up. The drain gets narrower still. The tap hasn't changed, but the level creeps up, until the extra depth pushes out enough to balance it again.
 
-How do we know? First, **it is warming**: thermometers all over the world show a rise of a little over 1 degree Celsius since the 1880s. Ice, seas and seasons agree. Second, **we know what's doing it**: the sun hasn't grown brighter, the air high up has cooled (which a brighter sun wouldn't do), volcanoes give off far too little gas, and the extra carbon in the air carries the mark of ancient plants. Keep those two questions apart, and most arguments get easier.
+How do we know? First, **it is warming**: thermometers all over the world show a rise of well over 1 degree Celsius since the 1880s. Ice, seas and seasons agree. Second, **we know what's doing it**: the sun hasn't grown brighter, the air high up has cooled (which a brighter sun wouldn't do), volcanoes give off far too little gas, and the extra carbon in the air carries the mark of ancient plants. Keep those two questions apart, and most arguments get easier.
 
 **The second picture.** When you want to make something better, go around a loop. Measure how things are now. Say exactly what should change, by how much and by when, and what limits you have. Try something. Measure again. Change one thing. Go around again. It works for a river, a school and a kitchen bin.
 

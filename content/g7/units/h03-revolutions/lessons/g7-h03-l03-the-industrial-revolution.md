@@ -88,11 +88,11 @@ The cotton arrived in bales from the South. Enslaved people had planted it and p
 
 Then, in 1836, the company told the workers that their pay would, in effect, be cut. It was charging more for their room and board. In the big spinning rooms people whispered. They would "turn out", which was their word for a strike. The upstairs rooms went first. In Harriet's room the older girls stood about, asking one another, "Would you?" Nobody moved.
 
-Harriet was eleven. Many years later she wrote down what she'd said: "I don't care what you do, *I* am going to turn out, whether any one else does or not." She marched out, and the others followed. "As I looked back at the long line that followed me," she wrote, "I was more proud than I have ever been since at any success I may have achieved."
+Harriet was eleven. Many years later she wrote down what she'd said: "I don't care what you do, *I* am going to turn out, whether any one else does or not." She marched out, and the others followed. "As I looked back at the long line that followed me," she wrote, "I was more proud than I have ever been since at any success I may have achieved ..."
 
 By her own account, the strike did no good. The workers went back. Her mother was put out of her job at the boardinghouse. She was told that she couldn't have stopped the older girls, but that Harriet was a child, and *her* she could have controlled.
 
-In England, children had it worse. In 1832 a blanket maker of twenty-two named Matthew Crabtree told a committee of Parliament that he'd started in a factory at eight. In ordinary times he worked from six in the morning to eight at night. When business was good, it was from five to nine. The mill was about two miles from his home. His parents often lifted him out of bed asleep. If he was late, he said, he was "most commonly beaten".
+In England, children had it worse. In 1832 a blanket maker of twenty-two named Matthew Crabtree told a committee of Parliament that he'd started in a factory at eight. In ordinary times he worked from six in the morning to eight at night. When business was good, it was from five to nine. The mill was about two miles from his home. Most days his parents had to wake him or lift him out of bed, sometimes still asleep. If he was late, he said, he was "most commonly beaten".
 
 The committee's report was printed, and people were shocked. Some mill owners answered that it was unfair, and that shorter days would ruin them. But in 1833 Parliament passed a law. In most textile mills no child under nine could work, those from nine to twelve were limited to about eight hours a day, and inspectors were hired to check. It was a small beginning. In time there were stronger laws, unions and schools for all, and as output kept growing, wages in Britain grew too.
 
@@ -194,6 +194,7 @@ Look at the label in your shirt and find the country. Somewhere there, someone m
 ## Sources
 
 - Harriet Robinson, The Lowell Mill Girls Go on Strike, 1836, History Matters, George Mason University, https://historymatters.gmu.edu/d/5714.html
+- Harriet Robinson, Lowell Mill Girls, Internet History Sourcebooks, Fordham University, https://sourcebooks.web.fordham.edu/mod/robinson-lowell.asp
 - The Life of the Industrial Worker in Nineteenth-Century England, evidence given before the Sadler Committee, The Victorian Web, https://www.victorianweb.org/history/workers1.html
 - Robert C. Allen, Engels' Pause, Nuffield College, University of Oxford, https://www.nuffield.ox.ac.uk/Users/Allen/engelspause.pdf
 - The Mill Girls of Lowell, National Park Service, https://www.nps.gov/lowe/learn/historyculture/the-mill-girls-of-lowell.htm

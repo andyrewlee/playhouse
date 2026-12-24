@@ -96,7 +96,7 @@ They were standing in air from the Gulf of Mexico. For days, south winds had bee
 
 But far to the north a different kind of air had been getting ready. Over Canada, where the sun was already low and the nights were long, a vast pool of air had been growing colder and heavier. Now it was moving south, close to the ground, as fast as a train. Between the two was a line that you could almost have drawn with a pencil. On one side of it was October. On the other was January.
 
-People on the plains have a name for a wall of cold like that. They call it a blue norther, because of the dark blue sky that comes in behind it.
+People on the plains have a name for a wall of cold like that. They call it a blue norther, perhaps because of the dark blue sky that comes with it.
 
 It is easy to guess what the thermometers did, but hard to believe it. When the line reached a town, the wind swung around from the south to the northwest. Then the temperature fell, and went on falling. In some places it dropped 60 degrees and more by the next morning. In Oklahoma City it was 17 degrees at midnight. In one single day the city had set its record high for that date and its record low as well. More than a hundred years later, both still stand.
 

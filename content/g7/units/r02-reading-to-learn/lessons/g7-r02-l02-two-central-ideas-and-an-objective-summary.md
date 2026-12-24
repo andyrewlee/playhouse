@@ -19,7 +19,7 @@ About 10 minutes.
 
 ## Questions to ask
 
-- **Warm-up:** "Once the stink reached Parliament, how many days do you think lawmakers took to pass a law? Why that number?"
+- **Warm-up:** "Once a new plan for the sewers came before Parliament that summer, how many days do you think lawmakers took to pass it into law? Why that number?"
 - **Ask, don't tell:** "What is this section mostly about, in five words?" "What two things does the article keep coming back to?" "Where is this idea planted, and where does it pay off? Show me on the string." "Why does this sticky note go where the strings twist?" "Is that sentence the text, or is that you?"
 - **If your child is stuck:** "Read only the section headings. What story do they tell?" "What did most doctors think caused cholera? Were they right? Which section tells you?" Still stuck? Clip the first idea onto its string yourself and let them hunt for the second.
 - **When they get it right:** "Could the article have one idea without the other? How are they tied?" "If you could keep only one sticky note on each string, which would you keep?"
@@ -39,7 +39,7 @@ The city was also suffering from cholera, a disease that causes severe diarrhea 
 
 #### Parliament holds its nose
 
-For years, engineers had drawn up plans to fix London's sewers, and for years the plans had stalled over the cost and over arguments about who should pay. The Great Stink changed that. Lawmakers soaked the curtains of Parliament in chloride of lime, a chemical meant to cover the smell, and some talked of moving out of the building. Because the smell itself was believed to carry disease, many feared that the stink was not just unpleasant but deadly. In about eighteen days, Parliament passed a law that gave the city the power and the money to rebuild its sewers.
+For years, engineers had drawn up plans to fix London's sewers, and for years the plans had stalled over the cost and over arguments about who should pay. The Great Stink changed that. Lawmakers soaked the curtains of Parliament in chloride of lime, a chemical meant to cover the smell, and some talked of moving out of the building. Because the smell itself was believed to carry disease, many feared that the stink was not just unpleasant but deadly. In July a new plan for the sewers came before Parliament. In about eighteen days, Parliament passed a law that gave the city the power and the money to rebuild its sewers.
 
 #### Bazalgette's plan
 
@@ -93,7 +93,7 @@ Bazalgette's tunnels still carry much of London's waste today. But the city has 
 
 **Say:** "Objective means a reader can't tell what you think. Words like disgusting, brilliant or should have are your fingerprints. Would the author agree that every sentence is accurate?"
 
-**Your child:** A fingerprint usually slips in: "The foolish lawmakers finally woke up." Ask "Is foolish in the text, or is that you?" Rewrite together: "Lawmakers passed a law in about eighteen days once the smell reached Parliament."
+**Your child:** A fingerprint usually slips in: "The foolish lawmakers finally woke up." Ask "Is foolish in the text, or is that you?" Rewrite together: "After years of delay, lawmakers passed a law in about eighteen days."
 
 ## Day 2: Practice
 
@@ -103,7 +103,7 @@ Reread the article, with your child reading Parliament holds its nose and An une
 2. Why had the sewers been emptying into the Thames?
 3. What is the miasma theory, according to the article?
 4. What did John Snow find in 1854, and what did he conclude?
-5. Quote the sentence that shows how fast Parliament acted once the smell reached it.
+5. Quote the sentence that shows how fast Parliament acted in the end.
 6. Name one central idea of the article. Give two details, from two different sections, that develop it.
 7. Hiroshi tells his class that the article has only one central idea: London fixed its sewers. Name the second central idea, and explain where the article first plants it and where it pays off.
 8. Which section develops both central ideas at once? Explain how.
@@ -144,7 +144,7 @@ The app game for this lesson (about 8 minutes) is the strings on a screen: your 
 
 **You need:** 14 index cards, a pencil, a sheet of paper
 
-On 13 cards write a made-up record: "A death at a house nearest the ___ pump," with Broad Street on 9 cards, Rupert Street on 2 and Warwick Street on 2. On the last card write: "Brewery workers on Broad Street, who drank only from the brewery's own well: no deaths." Shuffle and hand over the pile. Your child turns it into a tally table, one row per pump, then reads the brewery card.
+On 13 cards write a made-up record: "A death at a house nearest the ___ pump," with Broad Street on 9 cards, Rupert Street on 2 and Warwick Street on 2. On the last card write: "Brewery workers on Broad Street, who drank beer or the brewery's own water, never the pump's: no deaths." Shuffle and hand over the pile. Your child turns it into a tally table, one row per pump, then reads the brewery card.
 
 > **Say:** "The pile and the table hold the same data. Why is the table more useful? The brewery workers breathed Broad Street air. Does their card fit Snow's idea or the miasma theory?"
 

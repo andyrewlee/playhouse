@@ -31,7 +31,7 @@ About 10 minutes.
 
 An incandescent bulb makes light by heating a thin wire until it glows. Most of the energy it uses becomes heat, not light. An LED (light-emitting diode) bulb makes light from a small electronic part that wastes far less energy as heat. According to the U.S. Department of Energy, LED bulbs use at least 75 percent less energy than incandescent bulbs and can last up to 25 times longer.
 
-The numbers below are an example for one lamp, so they are easy to work with.
+Since August 2023, a federal rule has kept most ordinary incandescent bulbs out of stores in the United States, but many homes still have old ones. The numbers below are an example for one lamp, so they are easy to work with.
 
 | | Incandescent | LED |
 | --- | --- | --- |

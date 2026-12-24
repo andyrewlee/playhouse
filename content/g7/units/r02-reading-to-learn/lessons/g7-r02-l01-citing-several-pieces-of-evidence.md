@@ -39,7 +39,7 @@ At the time, almost nobody knew why the weather had gone so wrong. Some people b
 
 The real cause lay half a world away, on the island of Sumbawa in what is now Indonesia. In April 1815, more than a year before the June snow, a volcano called Mount Tambora erupted. It was the largest volcanic eruption in recorded history. The explosions were heard on islands more than 1,000 miles away. Ash buried farms and villages, and tens of thousands of people on Sumbawa and nearby islands died, many of them from the hunger that followed. The mountain itself lost about a third of its height.
 
-Tambora did more than bury nearby islands in ash. The eruption blasted huge amounts of sulfur gas into the stratosphere, the calm upper layer of the atmosphere far above the clouds. There the gas formed a thin haze of tiny droplets that spread around the planet. The haze reflected some sunlight back into space before it could reach the ground. Rain washes ash out of the lower air within days or weeks, but there is no rain in the stratosphere, so the haze lingered for months. Average temperatures around the world dropped by less than one degree Celsius. That sounds small, but a small drop in the average meant that some places had stretches of weather far colder than normal, at exactly the time crops needed warmth to grow.
+Tambora did more than bury nearby islands in ash. The eruption blasted huge amounts of sulfur gas into the stratosphere, the calm upper layer of the atmosphere far above the clouds. There the gas formed a thin haze of tiny droplets that spread around the planet. The haze reflected some sunlight back into space before it could reach the ground. Rain washes ash out of the lower air within days or weeks, but there is no rain in the stratosphere, so the haze lingered for more than a year. Average temperatures around the world dropped by less than one degree Celsius. That sounds small, but a small drop in the average meant that some places had stretches of weather far colder than normal, at exactly the time crops needed warmth to grow.
 
 #### Ripples through history
 
@@ -106,7 +106,7 @@ Reread the article, with your child reading Solving the mystery and the first se
 1. ★ What nickname did people in New England give the year 1816?
 2. ★ Where is Mount Tambora?
 3. ★ What is the stratosphere, according to the article?
-4. ★ Why did the haze stay in the air for months instead of washing out?
+4. ★ Why did the haze stay in the air for so long instead of washing out?
 5. How long after the eruption did the June snow fall in New England? Which two dates in the text let you work it out?
 6. Your cousin Kofi says 1816 was cold only in New England. Is Kofi right? Give two pieces of evidence from two different places in the article.
 7. Why didn't people in 1816 blame the volcano? Give three pieces of evidence.
@@ -119,7 +119,7 @@ Reread the article, with your child reading Solving the mystery and the first se
 1. "Eighteen Hundred and Froze to Death."
 2. "on the island of Sumbawa in what is now Indonesia."
 3. "the calm upper layer of the atmosphere far above the clouds."
-4. "there is no rain in the stratosphere, so the haze lingered for months."
+4. "there is no rain in the stratosphere, so the haze lingered for more than a year."
 5. About 14 months. The text gives "In April 1815" for the eruption and "June 6, 1816" for the snow; it also says "more than a year before the June snow."
 6. No. Any two: "In Europe the summer was not as frozen, but it was cold and soaked with rain"; the haze "spread around the planet"; "Average temperatures around the world dropped"; "In Britain and France, hungry crowds rioted over the price of food."
 7. Any three: "almost nobody knew why the weather had gone so wrong"; "News traveled slowly"; "Sumbawa was far from Europe and North America"; scientists "did not yet understand how gases high in the atmosphere could change the weather below"; some "blamed dark spots."
