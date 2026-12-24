@@ -89,7 +89,7 @@ They didn't have paper to spare. But Athens was full of potters, and wherever th
 
 This was called ostracism. We still say someone is "ostracized" when a whole group shuts them out.
 
-There is a story about a man named Aristides, whom people called "the Just" because he was so fair. The writer Plutarch told it, hundreds of years later. On voting day a man who couldn't write held out his ostrakon to a stranger and asked for help. He wanted the name Aristides on it. "What did Aristides do to you?" asked the stranger. Nothing, said the man. He was just tired of hearing him called "the Just" everywhere. The stranger wrote the name and gave the piece back. He was Aristides. We can't be sure it really happened, but Athenians did send Aristides away.
+There is a story about a man named Aristides, whom people called "the Just" because he was so fair. The writer Plutarch told it, hundreds of years later. On voting day a man who couldn't write held out his ostrakon to a stranger and asked for help. He wanted the name Aristides on it. The stranger asked if Aristides had ever done him any wrong. None at all, said the man. He didn't even know him. He was just tired of hearing him called "the Just" everywhere. The stranger said nothing. He wrote the name and gave the piece back. He was Aristides. We can't be sure it really happened, but Athenians did send Aristides away.
 
 Now for a mystery that is certainly real. Near the hill called the Acropolis, archaeologists emptied an old well. In it were 190 pieces of pottery, and all of them had the same name, Themistocles. He was a famous leader in a war against Persia. So 190 people voted against him? No. When experts studied the handwriting, they found that only fourteen people had written them all.
 
@@ -193,4 +193,5 @@ Juries are picked by a kind of lot. If someone in your family has ever had a let
 - Athenian Democracy, World History Encyclopedia, https://www.worldhistory.org/Athenian_Democracy/
 - Athenian Law Lectures: Allotment and the Courts, Center for Hellenic Studies, Harvard University, https://chs.harvard.edu/discussion-series-athenian-law-lectures-5/
 - Ostraka of Themistocles, Dickinson College Commentaries, https://dcc.dickinson.edu/node/31753
+- Life of Aristides, Plutarch, translated by John Dryden, The Internet Classics Archive, https://classics.mit.edu/Plutarch/aristide.html
 - Ostracism, Wikipedia, with references to Plutarch and the pottery votes, https://en.wikipedia.org/wiki/Ostracism

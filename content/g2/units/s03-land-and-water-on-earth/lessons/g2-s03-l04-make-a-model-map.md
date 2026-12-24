@@ -77,7 +77,7 @@ In the 1950s, nobody knew what most of the bottom of the sea looked like. Many p
 
 Marie Tharp was a mapmaker in New York. The scientists she worked with went out on ships. They sent sounds down through the water and timed how long the echo took to come back. A long wait meant deep water. A short wait meant that something tall was down there. They came home with long lists of numbers.
 
-Marie didn't go with them. It would be 1968 before she was allowed on a trip. She stayed at her desk and turned the numbers into pictures. Dot by dot, line by line, she drew the floor of the sea.
+Marie didn't go with them. It would be many years before she was allowed on a trip. She stayed at her desk and turned the numbers into pictures. Dot by dot, line by line, she drew the floor of the sea.
 
 It wasn't flat at all. There were huge mountains in a long row. And down the middle of the mountains, Marie saw something strange: a deep valley.
 

@@ -28,7 +28,7 @@ One sentence fixed, and you used the two best tools in this unit: *which nation?
 
 - **nation**: a people with its own government and ways; many also say *tribe*
 - **Haudenosaunee** (ho-dee-no-SHOW-nee): "people of the longhouse", a union of nations also called the Iroquois
-- **Klallam** (KLAH-lum): a nation of the Washington coast
+- **Klallam**: a nation of the Washington coast; you can hear their language spoken at elwha.org
 - **adobe**: dried earth, water and straw
 - **longhouse**: a long bark home for many related families
 - **oral tradition**: history taught and passed on by speaking

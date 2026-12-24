@@ -32,7 +32,7 @@ About 10 minutes.
 
 ### Pond Builders (page 12 of a library book by Lena, written for this lesson)
 
-Beavers are the largest rodents in North America. Like all rodents, they have big front teeth. A beaver's front teeth never stop growing, so chewing on wood keeps them from getting too long. The teeth look orange because their outer layer has iron in it, which makes them strong.
+Beavers are the largest rodents in North America. Like all rodents, they have big front teeth. A beaver's front teeth never stop growing, so chewing on wood keeps them from getting too long. The teeth are orange, and iron in their outer layer helps to make them strong.
 
 Beavers are famous builders. A family of beavers builds a dam across a stream with sticks, mud and stones. The dam holds back the water and makes a deep, quiet pond. In the pond, the beavers build their home, called a lodge. A lodge is a dome of sticks and mud with a dry room inside. Its doors are underwater, so it is hard for hungry animals like wolves to get in.
 

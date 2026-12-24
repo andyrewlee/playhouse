@@ -202,7 +202,7 @@ Touch your child's fingertip very gently with either one end or two while they l
 
 ## Connect to life
 
-A batter decides whether to swing before the ball is halfway there. When you're driving, point out that the space to the car in front is there because a message takes time to travel through a person. With a pet, watch the ears: "What did it just sense? What did it decide?"
+A batter has to decide whether to swing while the ball is still well out in front of the plate. When you're driving, point out that the space to the car in front is there because a message takes time to travel through a person. With a pet, watch the ears: "What did it just sense? What did it decide?"
 
 ## Sources
 
