@@ -89,7 +89,7 @@ The pickles lasted three weeks. On May 2 she wrote, "Threw away several jars, so
 
 Her diary is short, plain and often funny. It tells us things a guidebook never would. The guidebook says how much flour to pack. Amelia Knight says that her tents blew down, that everyone was cross, and that her daughter Almira wished she was home, "and I say ditto."
 
-It also lets us watch her mind change, a little. When the family first saw Native people, two of the girls ran into the wagon to hide. Three days later she noted that the children were getting used to them. At one camp in July she lay awake all night, sure that they would all be killed. In the morning everyone was fine. She had heard so many frightening stories that a quiet night surprised her.
+It also lets us watch her mind change, a little. When the family first saw Native people, two of the girls ran into the wagon to hide. Three days later she noted that the children were getting used to them. At one camp in July she lay awake all night, sure that they would all be killed. She wrote that people were killed there every year, and that a man traveling ahead had lost all his horses. In the morning everyone in her camp was fine. She had heard so many frightening stories that a quiet night surprised her.
 
 A month later, near the mountains of eastern Oregon, she bought fresh salmon from some Native people. It was "quite a treat to us", she wrote.
 
@@ -113,7 +113,7 @@ After that the family crossed the Columbia. Her husband traded two pairs of oxen
 
 **Do:** Write *1853 Amelia Knight goes to Oregon* on your last slip and hang it on the timeline. Take turns reading. Stop after "a quiet night surprised her."
 
-**Say:** "Why was she so frightened, when nothing happened? Where do fears like that come from?"
+**Say:** "Why was she so frightened, when nothing happened to her camp? Where do fears like that come from?"
 
 **Your child:** May say "Because it was dangerous." "It was. What was the biggest danger?" (Sickness.) "Did anyone tell stories about that?"
 

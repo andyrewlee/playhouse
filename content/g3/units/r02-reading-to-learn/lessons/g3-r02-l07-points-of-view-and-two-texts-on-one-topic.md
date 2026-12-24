@@ -35,7 +35,7 @@ Most fish have skeletons made of bone. A shark's skeleton is made of cartilage, 
 
 Then there are the teeth. A shark has rows and rows of teeth. When a front tooth breaks or falls out, a tooth from the row behind it moves forward to take its place. A shark can lose thousands of teeth in its lifetime and never run out.
 
-Sharks also have powerful senses. Many sharks can smell a tiny amount of blood in the water from far away. Sharks can even sense the weak electric signals that every living animal's muscles make, so they can find a fish hiding in the sand.
+Sharks also have powerful senses. Many sharks can smell a tiny amount of blood in the water. Sharks can even sense the weak electric signals that every living animal's muscles make, so they can find a fish hiding in the sand.
 
 Not every shark hunts big animals. The whale shark is the biggest fish in the world, but it eats tiny ocean animals and plants called plankton, which it strains from the water.
 

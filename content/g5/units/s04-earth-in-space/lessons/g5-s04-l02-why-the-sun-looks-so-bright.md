@@ -183,7 +183,7 @@ One player is the sky. In the dark, they set the two lights at any two distances
 
 ### Sun and Speck (8 min)
 
-**You need:** a ball as wide as your hand, a peppercorn, a big yard or park
+**You need:** a ball as wide as your hand, a poppy seed, a big yard or park
 
 If the sun is a ball 10 centimeters wide, the Earth is a speck about 1 millimeter wide, almost 11 meters away. Pace it out. Then ask, "On this scale, how far off is the next star?" (Nearly 3,000 kilometers, about as far as from Los Angeles to Chicago.)
 

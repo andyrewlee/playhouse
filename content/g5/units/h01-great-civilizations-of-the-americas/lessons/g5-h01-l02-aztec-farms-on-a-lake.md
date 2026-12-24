@@ -14,7 +14,7 @@ The shape is the clever part. Stand a strip of paper towel in water and the wate
 
 The Mexica didn't invent this. People in Xochimilco (so-chee-MEEL-koh) were farming this way before them. The Mexica took over Xochimilco and spread the method across the lakes.
 
-**What many adults get wrong:** that these were "floating gardens". The name has stuck, but the fields don't float. They are built up from the lake bed and rooted there. Nor are they all in the past. The Spanish drained most of the lakes and a giant city grew over them, but some families in Xochimilco still farm chinampas and go to work by boat.
+**What many adults get wrong:** that these were "floating gardens". The name has stuck, but the fields don't float. They are built up from the lake bed and rooted there. Nor are they all in the past. The Spanish began draining the lakes, the work went on for centuries, and a giant city grew over them, but some families in Xochimilco still farm chinampas and go to work by boat.
 
 ## Prep
 

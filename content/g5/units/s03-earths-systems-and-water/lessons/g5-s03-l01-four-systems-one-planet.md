@@ -93,13 +93,13 @@ Now look at the other side of the Atlantic Ocean. The Amazon rain forest is the 
 
 So why hasn't the forest run out?
 
-Watch the wind. It races across the dried-up lake and lifts the dust high into the sky. Then it carries the dust west, over the whole width of the ocean, for days. Some of it falls into the sea. Some of it is washed out of the air by rain, and lands on the Amazon.
+Watch the wind. It races across the dried-up lake, and across other bare parts of the Sahara, and lifts dust high into the sky. Then it carries dust west, over the whole width of the ocean, for days. Some of it falls into the sea. Some of it is washed out of the air by rain, and lands on the Amazon.
 
 For several years, a NASA satellite used a laser to measure that river of dust in the sky. Scientists worked out that about 28 million tons of dust come down on the Amazon in an average year. In it are roughly 22,000 tons of phosphorus. That is just about as much as the forest loses in the same time to rain and floods.
 
-Think about who took part. A lake full of living things made the dust. Rock and soil kept it for thousands of years. The air picked it up and carried it. Rain brought it down. A forest used it to grow. Water, land, air and life all did some of the work, and none of them could have done it alone.
+Think about who took part. Living things in an old lake made some of the dust. Rock and soil kept it for thousands of years. The air picked it up and carried it. Rain brought it down. A forest used it to grow. Water, land, air and life all did some of the work, and none of them could have done it alone.
 
-It doesn't happen the same way every year. In some years the wind carries nearly twice as much dust as in others. Scientists think it depends on how much rain fell at the edge of the desert the year before, but they are still working out why.
+It doesn't happen the same way every year. In some years the wind carries nearly twice as much dust as in others. Scientists think it depends on how much rain fell at the edge of the desert the year before, but they are still working out why. They're still working out where the dust starts, too. For years, most of them pointed to the Bodélé. A newer study says that more of the Amazon's dust comes from another part of the Sahara, farther west.
 
 A leaf in Brazil may hold a speck of a lake that vanished from Africa long before anybody wrote its name down.
 
@@ -150,7 +150,7 @@ Empty the bowl and wipe it dry before you start. The four names are worth rememb
 7. A forest on a hillside is cut down. Then a heavy rain comes. What might happen to the soil, and to the stream below?
 8. A volcano erupts and fills the sky with ash. Explain how that one event could change all four systems.
 
-**Answer key:** 1. Geosphere (land), hydrosphere (water), atmosphere (air), biosphere (life), with an example of each. 2. Glacier: hydrosphere. Worm: biosphere. Cliff: geosphere. Wind: atmosphere. 3. It evaporated into the air, cooled near the ice, turned back into drops, and fell. 4. Any true one, such as "The atmosphere pushes the water into waves." 5. Wind (atmosphere) lifts dust from the dry lake bed (geosphere) and carries it over the ocean; rain (hydrosphere) washes it down, and trees (biosphere) use the phosphorus. 6. For example waves *wear down* rock, wind *pushes* waves, grass *holds* sand. 7. With no roots to hold it, the soil may wash away and make the stream muddy. 8. For example: lava makes new land; ash darkens the air; ash falls into rivers; plants are buried, and later grow well in the new soil.
+**Answer key:** 1. Geosphere (land), hydrosphere (water), atmosphere (air), biosphere (life), with an example of each. 2. Glacier: hydrosphere. Worm: biosphere. Cliff: geosphere. Wind: atmosphere. 3. It evaporated into the air, cooled near the ice, turned back into drops, and fell. 4. Any true one, such as "The atmosphere pushes the water into waves." 5. Wind (atmosphere) lifts dust from the desert (geosphere) and carries it over the ocean; rain (hydrosphere) washes it down, and trees (biosphere) use the phosphorus. 6. For example waves *wear down* rock, wind *pushes* waves, grass *holds* sand. 7. With no roots to hold it, the soil may wash away and make the stream muddy. 8. For example: lava makes new land; ash darkens the air; ash falls into rivers; plants are buried, and later grow well in the new soil.
 
 ## If your child needs more support
 
@@ -200,5 +200,6 @@ Weather reports are stories about systems meeting: warm sea, moist air, high gro
 ## Sources
 
 - NASA Satellite Reveals How Much Saharan Dust Feeds Amazon's Plants, NASA, https://www.nasa.gov/centers-and-facilities/goddard/nasa-satellite-reveals-how-much-saharan-dust-feeds-amazons-plants/
+- Saharan Dust Reaching the Americas Comes from El Djouf, Eos, American Geophysical Union, https://eos.org/editor-highlights/saharan-dust-reaching-the-americas-comes-from-el-djouf
 - Earth's Systems, National Geographic Education, https://education.nationalgeographic.org/resource/earths-systems/
 - Interactions, Exploring Earth's Systems, UC Museum of Paleontology, Berkeley, https://ucmp.berkeley.edu/education/dynamic/session4/sess4_interactions.htm

@@ -94,7 +94,7 @@ Both sides were clever, and both sides had pages of arguments. What they needed 
 
 In the Netherlands, Willem 's Gravesande had been dropping brass balls into clay. The clay kept a record. A gentle landing left a shallow dent, and a hard one left a deep one. Émilie du Châtelet read about his work, saw how important it was and followed it up with heavy lead balls.
 
-Suppose that Newton's followers were right. A ball that lands twice as fast should go twice as deep. But it didn't. It went *four* times as deep. A ball that landed three times as fast went nine times as deep. The clay had voted, and it had voted for multiplying by the speed twice.
+Suppose that Newton's followers were right. A ball that lands twice as fast should make a dent twice as big. But it didn't. The dent was *four* times as big. A ball that landed three times as fast made one nine times as big. The clay had voted, and it had voted for multiplying by the speed twice.
 
 She was a great admirer of Newton. She would later translate his most famous book, the *Principia*, into French, and add her own notes to explain the hard parts. But admiring someone doesn't mean agreeing with everything that is said in their name. She had looked at the evidence, and she said what it showed.
 
@@ -192,7 +192,7 @@ Tape a line across the floor for a target. Roll one die and multiply by 10: that
 
 **You need:** soft dough or clay 5 centimeters thick, a marble, a ruler, a toothpick
 
-Drop the marble from 20 centimeters and from 80 centimeters. (The second one lands twice as fast.) Measure each dent with a toothpick. Is the second about four times as deep? If not, what might your dough be doing that du Châtelet's clay didn't?
+Drop the marble from 20 centimeters and from 80 centimeters. (The second one lands twice as fast.) Measure how deep and how wide each dent is with a toothpick. The second marble has four times the energy, so it pushes aside about four times as much dough. Is the dent four times as deep? Why might it not be? (A round dent gets wider as it gets deeper, so the extra dough is shared between the two.)
 
 ## Connect to life
 

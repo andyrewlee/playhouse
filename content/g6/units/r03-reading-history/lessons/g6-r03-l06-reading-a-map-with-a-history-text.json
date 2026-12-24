@@ -57,7 +57,7 @@
     {
       "id": "g6-r03-l06-c2",
       "prompt": "Ask: 'Prove that the Corps depended on Native nations. Give two pieces of evidence, quote the text at least once, and name each source.'",
-      "lookFor": "Two pieces such as \"The Shoshone traded them horses and a guide\" (text), \"the Nez Perce people fed them and showed them how to make canoes\" (text), the Mandan and Hidatsa villages beside Fort Mandan (map), or the six-month winter beside the villages (table).",
+      "lookFor": "Two pieces such as \"The Shoshone traded them horses and a guide\" (text), \"the Nez Perce people fed them and showed them how to make canoes\" (text), the Mandan and Hidatsa villages beside Fort Mandan (map), or the five-month winter beside the villages (table).",
       "ifNotYet": "Write Text, Map and Table at the top of three columns and look for the Native nations in each source, one at a time. Then choose the two strongest pieces together.",
       "standards": ["RH.6-8.1", "RH.6-8.7"],
       "milestone": "Cites specific evidence from a text and its visuals to support an analysis."
@@ -273,7 +273,7 @@
           },
           {
             "type": "problem",
-            "text": "Using the text and the table, explain why the Corps stayed at the Great Falls for almost a month.",
+            "text": "Using the text and the table, explain why the Corps stayed at the Great Falls for about a month.",
             "answer": "lines",
             "lines": 2
           },
@@ -337,13 +337,13 @@
       {
         "type": "choose",
         "say": "Using the table, how many months did the Corps spend at Fort Mandan?",
-        "options": [{"text": "About 2"}, {"text": "About 6"}, {"text": "About 12"}],
+        "options": [{"text": "About 2"}, {"text": "About 5"}, {"text": "About 12"}],
         "answer": 1,
         "hints": [
           "Find the Fort Mandan row. When did the Corps arrive and leave?",
-          "Count the months from October to April."
+          "Count the months from November to April."
         ],
-        "praise": "Right. October to April is about six months."
+        "praise": "Right. November to April is about five months."
       },
       {
         "type": "sort",

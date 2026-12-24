@@ -197,5 +197,4 @@ Look for magnets that already have jobs: the strip around the fridge door, a kni
 
 - Standard 3-PS2-4, with example magnet problems, Next Generation Science Standards, https://www.nextgenscience.org/pe/3-ps2-4-motion-and-stability-forces-and-interactions
 - Hardware Disease in Cattle, University of Missouri Extension, https://extension.missouri.edu/g7700
-- Hardware Disease, Colorado State University, https://vivo.colostate.edu/livestock/hardware.html
 - Magnet safety alert, U.S. Consumer Product Safety Commission, https://www.cpsc.gov/s3fs-public/5221.pdf

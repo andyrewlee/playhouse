@@ -84,7 +84,7 @@ The company made billiard balls. Billiards was becoming hugely popular, and the 
 
 Hyatt was not a chemist. He tried mixing things, over and over. One mixture began with cotton. When cotton is treated with strong acids, its long chains of cellulose change, and it can be dissolved and shaped. The trouble is that it also burns fiercely. Hyatt added camphor, a strong-smelling substance from a tree that grows in Asia, then squeezed and heated the mixture. It came out hard, light and smooth, and it could be made in any color. It was patented in 1870. His brother gave it a name: celluloid.
 
-It was one of the first plastics that people really used. It didn't make a good billiard ball, though. The balls didn't bounce off each other properly. Even so, celluloid was soon everywhere: in combs, collars, dolls, dice and, later on, the film for movies. Ordinary people could buy things that only the rich had owned before. It also caught fire easily, and the workers who made it were in the most danger.
+It was one of the first plastics that people really used. Hyatt made billiard balls with it, too, though none that fully took the place of ivory. But celluloid was soon everywhere: in combs, collars, dolls, dice and, later on, the film for movies. Ordinary people could buy things that only the rich had owned before. It also caught fire easily, and the workers who made it were in the most danger.
 
 Celluloid came from plants. The next big step did not. In 1907 Leo Baekeland made a plastic from chemicals that came from coal and wood. He called it Bakelite. It didn't melt or burn easily, so it was perfect for the new world of telephones and radios. And, at last, it made a proper billiard ball.
 

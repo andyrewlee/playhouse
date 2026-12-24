@@ -26,7 +26,7 @@ About 10 minutes.
 - Two more mugs of about the same size, a dish towel, foil and rubber bands.
 - A timer, and last week's drawing and brief.
 - A table with a column for each version, and rows for *what I changed*, *start*, *1 minute*, *3 minutes*, *5 minutes*, *10 minutes* and *total change*.
-- **Adult only:** you pour the peroxide. Safety glasses on. A foil lid may only rest on top with a gap for the gas. **Never seal it.**
+- **Adult only:** you pour the peroxide. Safety glasses on. A foil lid may only rest on top with a gap for the gas. **Never seal it,** and never mix the peroxide with vinegar.
 
 ## Questions to ask
 

@@ -41,7 +41,7 @@
     {
       "id": "g6-h04-check-04",
       "prompt": "Say: 'People in the city of Rome wanted silver coins and cheap bread. Describe one change that each wish caused far away.'",
-      "lookFor": "Silver: mines in Spain worked by enslaved people, hillsides dug away, lead in Greenland's ice. Bread: wheat fields in Egypt, more ships and ports.",
+      "lookFor": "Silver: mines in Spain worked by enslaved people, lead in Greenland's ice. Bread: wheat fields in Egypt, more ships and ports.",
       "ifNotYet": "Revisit g6-h04-l03. Lay one decision card and two effect cards on the map each day.",
       "standards": ["D2.Geo.4.6-8"],
       "lessons": ["g6-h04-l03"]

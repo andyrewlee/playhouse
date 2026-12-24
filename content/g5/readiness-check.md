@@ -2,7 +2,7 @@
 
 ## What this is for
 
-At the end of Grade 5, this check answers one question: is your child ready for 6th grade and middle school, and if a few things are still wobbly, what should you go back to? It looks at all 107 Common Core Grade 5 standards (34 math and 73 English language arts) in 138 short items, and then at the big ideas of the year's science and history in 21 more. That makes 159 items, played one-on-one over 9 days. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal. Science and history aren't in it: each of those units ends with its own check.
+At the end of Grade 5, this check answers one question: is your child ready for 6th grade and middle school, and if a few things are still wobbly, what should you go back to? It looks at all 107 Common Core Grade 5 standards (34 math and 73 English language arts) in 138 short items, and then at the big ideas of the year's science and history in 21 more. That makes 159 items, played one-on-one over 9 days. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
 
 **When:** after the last units, or whenever your child has finished Grade 5. Spread the 9 days over two or three weeks, one day of the check at a time.
 

@@ -62,7 +62,7 @@
     },
     {
       "id": "g6-r02-check-07",
-      "prompt": "Show the diagram of Fleming's dish and the timeline. Ask: 'Using the diagram and the text, what did the clear ring mean, and why did it matter? Using the timeline, how many years passed between Fleming's discovery and the first human patient?'",
+      "prompt": "Show the diagram of Fleming's dish and the timeline. Ask: 'Using the diagram and the text, what did the clear ring mean, and why did it matter? Using the timeline, how many years passed between Fleming's discovery and the Oxford team's first patient?'",
       "lookFor": "The ring was where the bacteria had died, because the mold released a substance, penicillin, that killed them; it was the first clue to a new medicine. 13 years (1941 minus 1928).",
       "ifNotYet": "Revisit g6-r02-l05. Ask one question that needs both a picture or table and the words, and have your child point to where each part of the answer comes from. Then redo this standard's items on a new day.",
       "standards": ["RI.6.7"],

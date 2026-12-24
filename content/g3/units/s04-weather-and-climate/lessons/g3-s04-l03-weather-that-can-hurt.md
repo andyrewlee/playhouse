@@ -194,4 +194,4 @@ Make a family plan tonight. It takes ten minutes. Which hazards does our climate
 - Galveston Seawall and Grade Raising, American Society of Civil Engineers, https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/galveston-seawall-and-grade-raising
 - 1915 Storm, Galveston and Texas History Center, Rosenberg Library, https://www.galvestonhistorycenter.org/research/1915-storm
 - Galveston, in Coasts in Crisis, U.S. Geological Survey, https://pubs.usgs.gov/circ/c1075/galveston.html
-- Flood Safety Tips and Resources, National Weather Service, https://www.weather.gov/safety/flood
+- Turn Around Don't Drown, National Weather Service, https://www.weather.gov/safety/flood-turn-around-dont-drown

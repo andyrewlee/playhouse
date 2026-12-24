@@ -30,7 +30,7 @@ About 10 minutes, outdoors or at the sink.
 
 ### The Dust Bowl: When the Soil Blew Away
 
-On the afternoon of April 14, 1935, the sky over the Oklahoma Panhandle was clear and the air was warm. Then a black wall of dust, thousands of feet high, rolled in from the north. Birds flew ahead of it. Within minutes, the afternoon turned as dark as midnight, and people caught outside could not see their own hands. The day became known as Black Sunday. It was one of the worst of hundreds of dust storms that struck the southern Great Plains during the 1930s, in a region that came to be called the Dust Bowl. A long drought set off the storms, but drought alone does not explain them. People had changed the land in ways that left it unprotected.
+On the afternoon of April 14, 1935, the sky over the Oklahoma Panhandle was clear and the air was warm. Then a black wall of dust, more than a thousand feet high, rolled in from the north. Birds flew ahead of it. Within minutes, the afternoon turned as dark as midnight, and people caught outside could not see their own hands. The day became known as Black Sunday. It was one of the worst of hundreds of dust storms that struck the southern Great Plains during the 1930s, in a region that came to be called the Dust Bowl. A long drought set off the storms, but drought alone does not explain them. People had changed the land in ways that left it unprotected.
 
 #### The grassland and the plow
 
@@ -115,7 +115,7 @@ Reread the article, with your child reading Drought and dust aloud on their own.
 
 **Answer key:**
 
-1. A huge dust storm turned the afternoon dark; for example, "a black wall of dust, thousands of feet high, rolled in from the north" or "the afternoon turned as dark as midnight."
+1. A huge dust storm turned the afternoon dark; for example, "a black wall of dust, more than a thousand feet high, rolled in from the north" or "the afternoon turned as dark as midnight."
 2. The deep, tangled roots of prairie grasses.
 3. Wheat sold for high prices, partly because of World War I, and new gasoline tractors let a farmer plow far more land.
 4. A long drought left the plowed fields bare, the wind blew the dry soil away in huge dust storms, and many families suffered and left.

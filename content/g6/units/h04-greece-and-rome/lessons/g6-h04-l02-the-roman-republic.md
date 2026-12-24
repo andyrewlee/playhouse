@@ -175,7 +175,7 @@ The map, table and passage go away. Your child may draw boxes and arrows for any
 
 ## If your child is ready for more
 
-- In an emergency, Romans could name a **dictator** for up to six months. Is it wise to have an emergency switch? What would you write on the box?
+- In an emergency, Romans could name a **dictator**, usually for no more than six months. Is it wise to have an emergency switch? What would you write on the box?
 - Find a time when a U.S. president vetoed a law and Congress overrode it. What was it about?
 - What does the map look like after Augustus became the first emperor? He kept nearly all the offices. What changed?
 

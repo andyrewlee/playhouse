@@ -91,7 +91,7 @@ Long, long ago, a palm tree made a sweet brown fruit called a date. Inside the d
 
 The seed lay in a dry, hot place in the desert. Years went by, then hundreds of years. The seed didn't grow. It didn't do anything at all.
 
-Then people came to dig for old things, and they found it. They put it away safely, and it waited forty years more.
+Then people came to dig for old things, and they found it. They put it away safely, and it waited many more years.
 
 One day, some scientists wondered. Could it still be alive? It was about two thousand years old!
 

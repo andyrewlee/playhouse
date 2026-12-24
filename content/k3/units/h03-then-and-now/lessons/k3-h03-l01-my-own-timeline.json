@@ -74,7 +74,7 @@
       },
       {
         "type": "choose",
-        "say": "Which one did you do first in your life?",
+        "say": "Which one do most children do first?",
         "options": [{ "text": "ride a bike" }, { "text": "crawl" }, { "text": "read a word" }],
         "answer": 1,
         "hints": ["Which one can a baby do?", "Think about before you could walk."]

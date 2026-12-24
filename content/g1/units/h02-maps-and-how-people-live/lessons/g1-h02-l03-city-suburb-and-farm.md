@@ -179,5 +179,6 @@ Pick one ordinary supper and thank everybody in it: the grower, the driver, the 
 - Rural Area, National Geographic Education, https://education.nationalgeographic.org/resource/rural-area/
 - Urban Area, National Geographic Education, https://education.nationalgeographic.org/resource/urban-area/
 - A Farm, Tended by Tweens, Grows on a Brooklyn Rooftop, National Geographic, https://www.nationalgeographic.com/culture/article/a-farm-tended-by-tweens-grows-on-a-brooklyn-rooftop
+- Water Supply (as far as 125 miles), NYC Environmental Protection, https://www.nyc.gov/site/dep/water/water-supply.page
 - History of New York City's Drinking Water, NYC Environmental Protection, https://www.nyc.gov/site/dep/water/history-of-new-york-citys-drinking-water.page
 - Domestic (Private) Supply Wells, U.S. Geological Survey, https://www.usgs.gov/mission-areas/water-resources/science/domestic-private-supply-wells

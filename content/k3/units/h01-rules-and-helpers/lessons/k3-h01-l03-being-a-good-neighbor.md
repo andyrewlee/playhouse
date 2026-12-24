@@ -88,7 +88,7 @@ The books were free. Take one! Leave one!
 
 His neighbors stopped to look. They took books home, and they brought other books back.
 
-Then people in other towns wanted a box like that too. Today there are more than 100,000 of them, in many countries.
+Then people in other towns wanted a box like that too. Today there are more than 200,000 of them, in many countries.
 
 Nobody has to put a book back. But people do, and so there's something good inside for the next person who opens the door.
 

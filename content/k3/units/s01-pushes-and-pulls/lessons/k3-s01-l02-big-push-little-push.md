@@ -92,7 +92,7 @@ A push, and whoosh! It slides.
 
 Another push. Whoosh! It slides some more.
 
-What does it do with its flippers? It uses them to help steer, and to slow down too.
+What does it do with its flippers? It uses them to help steer.
 
 Look! A whole line of penguins is sliding now, one behind another, like sleds with beaks.
 

@@ -85,7 +85,7 @@ Themistocles was the cleverest politician in Athens. When the huge Persian army 
 
 The city had a way to deal with that. Once a year the citizens were asked whether they wanted to send someone away. If they said yes, a day was fixed. On that day each man took a piece of pot, an *ostrakon*, had a name scratched on it and handed it in, face down. The man with the most votes had ten days to pack. He would be gone for ten years. He kept his house and his money. He hadn't been found guilty of anything. There was simply more of him than the city could stand.
 
-You can see the point of it. A man who might make himself a tyrant could be stopped before he started, without a war. You can see the danger as well. People vote for all kinds of reasons, and not all of them are good. There's an old story that a voter who couldn't write asked a stranger to put down the name Aristides for him. "What has he done to you?" the stranger asked. "Nothing," the man said. "I'm just tired of hearing him called 'the Just'." The stranger was Aristides. He wrote it down. It may never have happened, but Athenians thought that it sounded right.
+You can see the point of it. A man who might make himself a tyrant could be stopped before he started, without a war. You can see the danger as well. People vote for all kinds of reasons, and not all of them are good. There's an old story that a voter who couldn't write asked a stranger to put down the name Aristides for him. The stranger asked what wrong Aristides had done him. "None whatever," the man said. "I don't even know the fellow, but I am tired of hearing him everywhere called 'The Just.'" The stranger was Aristides. He wrote it down. It may never have happened, but Athenians thought that it sounded right.
 
 Now look at the pieces from the well again. If 190 voters had each scratched their own, there should be 190 kinds of handwriting. There aren't. Scholars who compared the letters decided that only 14 people had written the lot. Somebody had sat down with a heap of broken cups and made votes, dozens of them, all ready to hand out.
 
@@ -192,4 +192,5 @@ Watch how people decide this week. A committee votes. A coach picks. A raffle is
 - Ancient Greece, World History Volume 1, OpenStax, https://openstax.org/books/world-history-volume-1/pages/6-2-ancient-greece
 - Athenian democracy, Wikipedia, https://en.wikipedia.org/wiki/Athenian_democracy
 - Ostracism, Wikipedia, https://en.wikipedia.org/wiki/Ostracism
+- Life of Aristides, Plutarch, translated by Bernadotte Perrin, https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Lives/Aristides*.html
 - Ancient Athenians voted to kick politicians out, Smithsonian Magazine, https://www.smithsonianmag.com/history/ancient-athenians-voted-kick-politicians-out-if-enough-people-didnt-them-180976138/

@@ -39,7 +39,7 @@ For a long time, nobody knew. Beekeepers had noticed for centuries that bees som
 
 Von Frisch built hives with glass walls so he could watch what happened inside. He set out dishes of sugar water for bees to find, and he marked the visiting bees with tiny dots of paint so he could tell them apart. When a marked bee returned to the hive, he watched what she did. Often she began to dance, and soon other bees left the hive and arrived at his dish.
 
-By moving the dish nearer and farther, and in different directions, von Frisch discovered that bees perform two main kinds of dances. When food is close to the hive, a forager does a round dance, running in small circles, first one way and then the other. The round dance tells other bees that food is nearby, but not which direction to fly. They search the area around the hive, guided by the scent of the flowers that clings to the dancer's body.
+By moving the dish nearer and farther, and in different directions, von Frisch discovered that bees perform two main kinds of dances. When food is close to the hive, a forager does a round dance, running in small circles, first one way and then the other. The round dance tells other bees that food is nearby, but not clearly which direction to fly. They search the area around the hive, guided by the scent of the flowers that clings to the dancer's body.
 
 When food is farther away, the forager does a waggle dance. She runs straight forward while shaking her body from side to side, then circles back to her starting point and does it again, tracing a pattern shaped like a figure eight. The straight part of the dance, called the waggle run, carries two pieces of information.
 

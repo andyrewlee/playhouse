@@ -25,7 +25,7 @@ About 10 minutes. You'll need these things again next week, so buy enough for bo
 - A tall mug or jar, a tray or pan to catch the foam, and a kitchen thermometer.
 - A small metal measuring cup (a quarter cup) that fits inside the mug.
 - Measuring spoons, a timer, paper and safety glasses.
-- **Adult only:** you pour the peroxide. It can sting eyes and bleach clothes. **Never seal any of these mixtures in a bag, jar or bottle.** They make gas.
+- **Adult only:** you pour the peroxide. It can sting eyes and bleach clothes. **Never seal any of these mixtures in a bag, jar or bottle.** They make gas. **Never mix the peroxide with the vinegar.** Together they can make an acid that irritates eyes, skin and lungs, so rinse the mug, cup and spoon well between mixtures.
 
 ## Questions to ask
 
@@ -47,7 +47,7 @@ About 10 minutes. You'll need these things again next week, so buy enough for bo
 
 ### Step 2. Test: three mixtures (18 min)
 
-**Do:** Your child writes a table: *Mixture*, *Start*, *After 1, 3 and 5 minutes*, *Change*. Fill in the yeast row from what you just did (or run it again). Then test two more in a rinsed mug: (B) half a cup of vinegar with 2 teaspoons of baking soda, added a bit at a time, and (C) half a cup of water with 3 tablespoons of Epsom salt, stirred. Predict each one first.
+**Do:** Your child writes a table: *Mixture*, *Start*, *After 1, 3 and 5 minutes*, *Change*. Fill in the yeast row from what you just did (or run it again). Then test two more in a well-rinsed mug: (B) half a cup of vinegar with 2 teaspoons of baking soda, added a bit at a time, and (C) half a cup of water with 3 tablespoons of Epsom salt, stirred. Predict each one first.
 
 **Say:** "Warmer, colder or no change? What makes you think so?"
 
@@ -193,6 +193,7 @@ Your own body is the best warmer in the house. It runs slow, careful reactions b
 
 ## Sources
 
+- Peracetic acid (why peroxide and vinegar are kept apart), Wikipedia, https://en.wikipedia.org/wiki/Peracetic_acid
 - Flameless ration heater, Wikipedia (with links to the Army's own reports), https://en.wikipedia.org/wiki/Flameless_ration_heater
 - Development of the Flameless Ration Heater for the Meal, Ready-to-Eat, U.S. Army Natick, Defense Technical Information Center, https://apps.dtic.mil/sti/tr/pdf/ADA265693.pdf
 - Lesson 6.7: Energy Changes in Chemical Reactions, American Chemical Society, https://www.acs.org/middleschoolchemistry/lessonplans/chapter6/lesson7.html

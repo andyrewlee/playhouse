@@ -93,7 +93,7 @@ So now they had a key. If you know what it *says*, you can work out how it says 
 
 It was still very hard. It took more than 20 years! In 1822, a man named Champollion (*sham-POH-lee-on*) worked out how the signs work. Many of them stand for sounds.
 
-The stone could also tell people about itself. It gives the name of the king. It tells the day it was made. It tells where: Memphis, a city by the Nile. And it tells who had it made: the priests of Egypt.
+The stone could also tell people about itself. It gives the name of the king. It tells the day when the priests of Egypt met. It tells where they met: Memphis, a city by the Nile. And it tells who had it made: those same priests.
 
 Not bad, for a rock.
 

@@ -14,7 +14,7 @@ Think about meeting someone at a party. "Where do you live?" gets you a word. "H
 
 Wangari Maathai is good to practice on. She grew up in Kenya, beside a stream full of frogs' eggs. When she was grown, the stream had dried up. Women in the countryside told her they had to walk farther and farther for firewood and clean water. Her answer was trees. In 1977 she and others planted seven. The Green Belt Movement she began has now planted more than 51 million. In 2004 she won the Nobel Peace Prize.
 
-A good question also asks about the *group*. Wangari didn't plant 51 million trees. Women in thousands of villages did.
+A good question also asks about the *group*. Wangari didn't plant 51 million trees. Women at thousands of small tree nurseries did.
 
 **What many adults get wrong:** believing that change is made by special people who were born different. That idea lets the rest of us off the hook. Looking closely, you usually find someone who noticed something, started small and wasn't alone for long.
 

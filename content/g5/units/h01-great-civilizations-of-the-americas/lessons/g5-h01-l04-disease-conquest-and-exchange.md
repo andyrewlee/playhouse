@@ -83,7 +83,7 @@ About 10 minutes.
 
 In August 1576, twenty-two Native artists and a Spanish friar locked themselves inside a school in Tlatelolco, once part of the Mexica capital. A plague was raging outside. They were making a book.
 
-It was a huge one: twelve volumes, some 2,500 pages and more than 2,000 pictures. The friar, Bernardino de Sahagún, had led the work for years. But the people who knew the answers were Nahua elders, writers and painters, and they wrote in Nahuatl, the language of the Mexica. They put in everything they could: gods, medicines, birds, feathers, the right way to give a speech. In the last volume they told how their city fell.
+It was a huge one: twelve parts, some 2,500 pages and more than 2,000 pictures. The friar, Bernardino de Sahagún, had led the work for years. But the people who knew the answers were Nahua elders, writers and painters, and they wrote in Nahuatl, the language of the Mexica. They put in everything they could: gods, medicines, birds, feathers, the right way to give a speech. In the last part they told how their city fell.
 
 They remembered the smallpox of 1520. It arrived with the Spanish, and it went through the capital for sixty days. Then it moved on to other towns. People who had never been near a Spaniard died of it.
 

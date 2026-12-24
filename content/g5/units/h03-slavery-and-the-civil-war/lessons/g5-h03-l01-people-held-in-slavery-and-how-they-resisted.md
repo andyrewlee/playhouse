@@ -45,7 +45,7 @@ About 15 minutes. Read the passage and both papers alone first.
 
 ### Step 2. Compare: her own words (8 min)
 
-**Do:** Read Paper B, from the book that Harriet Jacobs wrote in 1861 about her hiding place. "It seemed horrible to sit or lie in a cramped position day after day, without one gleam of light. Yet I would have chosen this, rather than my lot as a slave." Put the papers next to each other.
+**Do:** Read Paper B, from the book that Harriet Jacobs wrote in 1861 about her hiding place. "It seemed horrible to sit or lie in a cramped position day after day, without one gleam of light. Yet I would have chosen this, rather than my lot as a slave..." Put the papers next to each other.
 
 **Say:** "He says there was no cause. What does she say? Why would he write that in a newspaper?"
 

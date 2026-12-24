@@ -191,7 +191,7 @@ Ask two relatives about the same day. If your family keeps Thanksgiving, your ch
 
 ## Sources
 
-- Tribal timeline, Mashpee Wampanoag Tribe, https://mashpeewampanoagtribe-nsn.gov/timeline
+- Home page, Mashpee Wampanoag Tribe, https://mashpeewampanoagtribe-nsn.gov/
 - A Closer Look at the Thanksgiving Tale, National Museum of the American Indian magazine, https://www.americanindianmagazine.org/story/a-closer-look-at-the-thanksgiving-tale
 - Eyewitness Account of the 1621 Harvest Celebration, Plimoth Patuxet Museums, https://plimoth.org/yath/unit-4/eye-witness-account-of-the-1621-harvest-celebration
 - Battiste Good, Lakota Winter Counts, U.S. Department of the Interior, Indian Arts and Crafts Board, https://www.doi.gov/iacb/TreasuresBattiste

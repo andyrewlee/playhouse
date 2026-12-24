@@ -95,7 +95,7 @@ In time, slavery was legal in all thirteen colonies, not only the southern ones.
 
 Laws made slavery harder and harder to escape. In 1640 a Black servant named John Punch ran away in Virginia. He was caught, and made to serve for the rest of his life. In 1662 a new law said that the child of an enslaved mother was enslaved too. In 1680 another law said enslaved people could not leave a plantation without a written pass. A law like that is a clue. People must have been leaving.
 
-Not everyone who was free agreed with slavery. In 1688, four men in Germantown, Pennsylvania, wrote to their fellow Quakers. Pennsylvania was proud of its liberty of conscience, which means freedom to believe. The men wrote, "here ought to be liberty of the body" as well. (The spelling is modern here.) The Quaker meetings called it too weighty a matter, and passed it along. The slave trade went on.
+Not everyone who was free agreed with slavery. In 1688, four men in Germantown, Pennsylvania, wrote to their fellow Quakers. Pennsylvania was proud of its liberty of conscience, which means freedom to believe. The men wrote, "here ought to be likewise liberty of the body." (The spelling is modern here.) The Quaker meetings called it too weighty a matter, and passed it along. The slave trade went on.
 
 A century later, Olaudah Equiano wrote a book about his life. He said he had been kidnapped in Africa as a boy, along with his sister, and sold across the ocean. He had even spent some weeks in Virginia, with nobody near who could speak his language. Some historians think he may have been born in Carolina, and others believe his own account. All agree that he had been enslaved, and that he bought his freedom. His book asked its readers a question: "Is it not enough that we are torn from our country and friends?"
 
@@ -201,5 +201,6 @@ Notice who gets named. On plaques and in photo captions, some people have a name
 - Angela (fl. 1619-1625), Encyclopedia Virginia, https://encyclopediavirginia.org/entries/angela-fl-1619-1625/
 - African Americans at Jamestown, National Park Service, https://www.nps.gov/jame/learn/historyculture/african-americans-at-jamestown.htm
 - A Minute Against Slavery, Addressed to Germantown Monthly Meeting, 1688, Ashbrook Center, https://www.religioninamerica.org/?p=2443
+- Germantown Friends' Protest Against Slavery, 1688, National Park Service, https://www.nps.gov/articles/000/inde-germantown-friends-protest-slavery-1688.htm
 - The Interesting Narrative of the Life of Olaudah Equiano, chapter 2, Standard Ebooks, https://standardebooks.org/ebooks/olaudah-equiano/the-interesting-narrative-of-the-life-of-olaudah-equiano/text/chapter-2
 - African Burial Ground: History and Culture, National Park Service, https://www.nps.gov/afbg/learn/historyculture/index.htm

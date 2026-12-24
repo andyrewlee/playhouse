@@ -80,7 +80,7 @@ About 10 minutes.
 
 ### An Empty Seat in the Senate
 
-On February 25, 1870, people crowded into the gallery of the United States Senate. Black men and women had come to watch, and they leaned forward to see.
+On February 25, 1870, people packed the galleries above the United States Senate until there was no room left to sit or stand. When the great moment came, they rose to their feet to see.
 
 Two of the desks below had been empty for years. They belonged to the senators from Mississippi, who had walked out in 1861 when their state left the Union. Now one of those seats was about to be filled by Hiram Revels, a minister and a teacher. He would be the first Black senator in the history of the country.
 
@@ -195,6 +195,7 @@ If you vote, take your child with you next time, and tell them who couldn't. Sho
 ## Sources
 
 - Hiram Rhodes Revels, National Park Service, https://www.nps.gov/articles/000/hiram-rhodes-revels.htm
+- The Colored Member Admitted to His Seat in the Senate, The New York Times, February 26, 1870, https://www.acsu.buffalo.edu/~zarembka/revels.htm
 - Jourdon Anderson Writes His Former Enslaver, 1865, The American Yawp Reader, Stanford University Press, https://www.americanyawp.com/reader/reconstruction/jourdon-anderson-writes-his-former-master-1865/
 - The First Black Legislators in Mississippi, Mississippi History Now, https://mshistorynow.mdah.ms.gov/issue/first-black-legislators-mississippi
 - Voting Rights Act (1965), National Archives, https://www.archives.gov/milestone-documents/voting-rights-act

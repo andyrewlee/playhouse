@@ -89,7 +89,7 @@ From the outside, the giraffe seems to be all neck. You might guess that a neck 
 
 At the top is another useful tool: a dark tongue about 20 inches long. It can curl around a branch, reach between sharp thorns and pull the leaves off.
 
-But a long neck makes trouble. The brain is far above the heart, and blood is heavy. To push it all that way, the giraffe needs a mighty pump. Its heart can weigh as much as 25 pounds, with thick, strong walls. The giraffe's blood pressure, which is how hard the blood pushes on the tubes that carry it, is about twice as high as yours.
+But a long neck makes trouble. The brain is far above the heart, and blood is heavy. To push it all that way, the giraffe needs a mighty pump. Its heart has extra-thick, strong walls that squeeze hard. The giraffe's blood pressure, which is how hard the blood pushes on the tubes that carry it, is about twice as high as yours.
 
 So think about what ought to happen when the giraffe puts its head down. That powerful heart is now *above* the brain. Blood should come rushing down the neck. When the giraffe jerks its head up again, the blood should drain away, and the animal should faint.
 

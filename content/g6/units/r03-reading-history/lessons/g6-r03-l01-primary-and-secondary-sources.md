@@ -32,7 +32,7 @@ About 10 minutes.
 
 *An article written for this lesson. It is a secondary source: it was written long after the events, using many other sources.*
 
-In the 1850s, getting from New York to California took months. Travelers could sail around the tip of South America, cross the jungles of Panama by boat and mule and then sail again, or ride a covered wagon across the plains and mountains. Many Americans dreamed of a railroad that would cross the whole continent.
+In the 1850s, getting from New York to California could take months. Travelers could sail around the tip of South America, cross the jungles of Panama by boat and mule and then sail again, or ride a covered wagon across the plains and mountains. Many Americans dreamed of a railroad that would cross the whole continent.
 
 #### A law and two companies
 
@@ -42,7 +42,7 @@ In 1862, in the middle of the Civil War, President Abraham Lincoln signed the Pa
 
 The Central Pacific faced the hardest ground first: the Sierra Nevada, a range of granite mountains. Workers blasted tunnels through solid rock, and winter snow buried their camps. Progress was painfully slow. The company had trouble finding enough workers, so it hired immigrants from China, and by the later years of the building most of its workers were Chinese. They were paid less than white workers for the same work. In 1867, thousands of them went on strike for better pay and shorter hours. The strike ended after about a week without the raise they wanted.
 
-The Union Pacific crossed the Great Plains, where the ground was flatter. Many of its workers were Irish immigrants and soldiers who had fought in the Civil War. The line ran through the homelands of Native nations such as the Lakota and the Cheyenne, who had never agreed to it, and some of them fought to stop it.
+The Union Pacific crossed the Great Plains, where the ground was flatter. Many of its workers were Irish immigrants and soldiers who had fought in the Civil War. The line ran through the homelands of Native nations such as the Lakota and the Cheyenne. Some of them fought to stop it, and the treaties that promised to let it pass were signed only after the building had begun.
 
 #### The last spike
 
@@ -138,8 +138,8 @@ Your child reads The last spike and the letter aloud on their own, then answers 
 5. "The more miles a company laid, the more land and money it received."
 6. For example: the date and place, the golden spike, the telegraph word ("a one-word message across the country: DONE" and "the telegraph clicked out the word 'done'"), and a trip of about a week ("about a week instead of months" and "in about a week").
 7. For example: "Men climbed onto them, waving bottles and hats," "A band played" or the crowd's roar.
-8. Two of: the low pay and the 1867 strike, the Native nations who never agreed to the railroad, the bison nearly gone, the Irish workers and veterans, the photograph that leaves out the Chinese workers, the Pacific Railway Act.
-9. The article shows the railroad's costs as well as its success: workers paid less "for the same work," Native nations who "had never agreed to it," and bison herds "nearly gone."
+8. Two of: the low pay and the 1867 strike, the Native nations whose homelands the railroad crossed, the bison nearly gone, the Irish workers and veterans, the photograph that leaves out the Chinese workers, the Pacific Railway Act.
+9. The article shows the railroad's costs as well as its success: workers paid less "for the same work," Native nations who saw it cross their homelands and "fought to stop it," and bison herds "nearly gone."
 10. Historians "have also found almost no letters or diaries written by those workers," so they study "company pay records, newspaper reports and objects dug up at old work camps."
 
 **In the app:** after the page, the railroad game asks your child to sort sources into made-at-the-time and made-later, pick the quote that proves a claim, and choose what the article adds to the eyewitness letter.

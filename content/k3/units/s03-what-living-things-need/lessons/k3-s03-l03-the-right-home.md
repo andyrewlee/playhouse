@@ -90,7 +90,7 @@ Behind the dam the water is wide and deep. Out in the middle there's a big heap 
 
 Under the water! The beavers dive down and swim in. A wolf can't do that.
 
-And look who else has come. Frogs sing at the edge. A heron is hunting for its supper. A moose wades in to munch on the water plants. There's even a duck's nest on top of the lodge!
+And look who else has come. Frogs sing at the edge. A heron is hunting for its supper. A moose wades in to munch on the water plants. There's even a goose's nest on top of the lodge!
 
 There was no pond here before. The beavers made one.
 

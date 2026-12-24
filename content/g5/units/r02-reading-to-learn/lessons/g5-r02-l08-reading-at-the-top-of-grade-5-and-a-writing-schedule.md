@@ -55,7 +55,7 @@ rides close beside my heart.
 
 In 1860, people in California were a long way from the rest of the country. California had become a state in 1850, but no railroad crossed the West, and no telegraph line carried messages there. A letter from the East went by stagecoach or by ship, and it often took three weeks or more to arrive.
 
-On April 3, 1860, a company tried something faster: the Pony Express. One rider left St. Joseph, Missouri, heading west, and another left Sacramento, California, heading east. The trail between them stretched about 1,900 miles, across prairies, deserts and mountains.
+On April 3, 1860, a company tried something faster: the Pony Express. One rider left St. Joseph, Missouri, heading west, while mail from California started east. The trail between St. Joseph and Sacramento, California, stretched about 1,900 miles, across prairies, deserts and mountains.
 
 The secret was the relay. The company built stations along the trail, about 10 to 15 miles apart. At each one, a rider jumped onto a fresh horse, so no horse had to run until it was worn out. After about 75 to 100 miles, the rider handed the mail to a new rider, who carried it on. Riders rode day and night, through heat, snow and storms. Because every ounce slowed a horse down, riders were small and light, and people wrote their letters on very thin paper.
 

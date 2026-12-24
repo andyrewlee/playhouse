@@ -876,7 +876,7 @@ Snowflakes, stay with me all day!
 ### Read-aloud: Sea Turtles
 *Nonfiction. Original nonfiction for Section 4, Part B.*
 
-Sea turtles live in the ocean. They have a hard shell to protect their bodies. Instead of feet, they have flippers: flat legs that work like paddles for swimming.
+Sea turtles live in the ocean. Most kinds have a hard shell to protect their bodies. Instead of feet, they have flippers: flat legs that work like paddles for swimming.
 
 Sea turtles eat different foods. Some eat sea grass. Some eat jellyfish.
 

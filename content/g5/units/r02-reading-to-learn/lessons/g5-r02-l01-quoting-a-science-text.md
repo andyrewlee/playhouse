@@ -38,7 +38,7 @@ Milkweed has a bitter poison in its sap. The poison does not hurt the caterpilla
 
 #### The Great-Great-Grandchildren
 
-Most monarchs live only two to six weeks as butterflies. In spring and summer, one generation after another hatches, lays eggs and dies, spreading farther north each time. But the butterflies that hatch at the end of summer are different. They do not lay eggs right away. Instead, they fly south and live for as long as eight months.
+Most monarchs live only two to six weeks as butterflies. In spring and summer, one generation after another hatches, lays eggs and dies, spreading farther north each time. But the butterflies that hatch at the end of summer are different. They do not lay eggs right away. Instead, they fly south and live for as long as eight or nine months.
 
 In the spring, these same butterflies leave Mexico, fly north and lay eggs on fresh milkweed in the southern United States. Their children, grandchildren and great-grandchildren carry on the journey north. So the monarchs that fly south the next fall have never made the trip before. Not one of them has ever seen the forests in Mexico.
 

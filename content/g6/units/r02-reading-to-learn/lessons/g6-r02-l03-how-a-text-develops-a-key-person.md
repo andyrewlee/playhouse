@@ -47,7 +47,7 @@ In 1823, Mary found the first complete skeleton of a plesiosaur, a sea reptile w
 
 #### Left out
 
-Even so, Mary was often left out. As a woman, she could not join the Geological Society of London or study at a university. Wealthy collectors bought her fossils, and scientists described them in their papers, often without mentioning her name. She struggled for money much of her life. In 1838, a group of scientists who respected her raised money to give her a yearly income. She died in 1847, at the age of 47. The next year, the president of the Geological Society honored her in a speech, the first time the society had honored a woman in that way. In 2010, the Royal Society named her one of the ten British women who most influenced the history of science.
+Even so, Mary was often left out. As a woman, she could not join the Geological Society of London or study at a university. Wealthy collectors bought her fossils, and scientists described them in their papers, often without mentioning her name. She struggled for money much of her life. In the 1830s, scientists who respected her raised money, and the government added more, to give her a yearly income. She died in 1847, at the age of 47. The next year, the president of the Geological Society honored her in a speech, the first time the society had honored a woman in that way. In 2010, the Royal Society named her one of the ten British women who most influenced the history of science.
 
 The girl on the winter beach had become a scientist, even though the scientists of her own day rarely called her one.
 

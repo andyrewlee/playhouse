@@ -36,7 +36,7 @@ About 10 minutes.
 
 Every weekday at 6:15 in the morning, alarm clocks ring in hundreds of Maple Grove homes, and middle schoolers drag themselves out of bed in the dark. Our middle school starts at 7:30. I believe it should start no earlier than 8:30, and I urge the school board to vote for that change this spring.
 
-My first reason is that the bodies of young teenagers are built to sleep later. During puberty, the brain starts releasing melatonin, the chemical that makes us feel sleepy, later at night than it did in childhood. As a result, many 12- and 13-year-olds cannot fall asleep before about 11 at night, no matter how early they go to bed. This is biology, not laziness.
+My first reason is that the bodies of young teenagers are built to sleep later. During puberty, the brain starts releasing melatonin, the chemical that makes us feel sleepy, later at night than it did in childhood. As a result, many teenagers have trouble falling asleep before about 11 at night, even when they go to bed early. This is biology, not laziness.
 
 My second reason is that our students are not getting the sleep they need. The American Academy of Sleep Medicine reports that children ages 6 to 12 need 9 to 12 hours of sleep a night, and teenagers ages 13 to 18 need 8 to 10 hours. A student who falls asleep at 11 and wakes at 6:15 gets just over 7 hours. In my office, I see the results every week: students who nod off in class, who drink energy drinks to stay awake, who feel anxious and short-tempered.
 
@@ -120,7 +120,7 @@ Reread the piece, with your child reading it all aloud on their own. Then answer
 3. Any two, such as "drag themselves out of bed in the dark" (shows the mornings are hard and sad), "This is biology, not laziness" (defends teens against being called lazy), "Sleep is not a luxury" (shows she thinks it is a need, not a treat), "let them sleep" (a plea, showing she cares).
 4. Maple Grove Middle School should start no earlier than 8:30.
 5. Teen bodies are built to sleep later; students are not getting the sleep they need; later start times work where they have been tried.
-6. During puberty the brain releases melatonin later at night, so many 12- and 13-year-olds cannot fall asleep before about 11.
+6. During puberty the brain releases melatonin later at night, so many teenagers have trouble falling asleep before about 11.
 7. 7 hours and 15 minutes. That is less than the 9 to 12 hours the academy reports for children ages 6 to 12, by at least 1 hour and 45 minutes.
 8. Any two: "A later start would make every student happier, healthier and more successful" (no evidence, and "every" is too big to prove); "Everyone knows that early mornings are the main reason teenagers are grumpy" (popular belief, not evidence); "Tired kids are miserable kids" (no proof given, even if it sounds true); "no one can learn while feeling like a zombie" (exaggeration); "our teams will adjust just fine" (no reason given).
 9. Buses (other districts changed the order of their bus routes) and parents (the library could open at 7:30) are supported with reasons; sports is not.

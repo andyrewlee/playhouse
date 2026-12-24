@@ -53,7 +53,7 @@ The amendment did not mean that every woman could vote. In many Southern states,
 
 ### Primary source 1: from the Declaration of Sentiments, 1848
 
-"We hold these truths to be self-evident: that all men and women are created equal; that they are endowed by their Creator with certain inalienable rights; that among these are life, liberty, and the pursuit of happiness"
+"We hold these truths to be self-evident: that all men and women are created equal; that they are endowed by their Creator with certain inalienable rights; that among these are life, liberty, and the pursuit of happiness ..."
 
 ### Primary source 2: the Nineteenth Amendment, 1920
 

@@ -34,7 +34,7 @@ In the early 1800s, the United States was growing west, but moving things across
 
 Some people had an idea: dig a canal, a river made by people, across New York State. Boats could then float goods from Lake Erie all the way to the Hudson River, and down the Hudson to New York City. Many people laughed at the plan. The canal would have to be about 363 miles long, through thick forests and swamps, at a time when there were no engines to dig it.
 
-Digging began in 1817. Thousands of workers, many of them newcomers from Ireland, dug the canal mostly by hand with shovels and picks, with help from horses and mules. They invented new tools as they went, such as a machine for pulling up tree stumps. In 1825, the whole canal opened, linking Buffalo on Lake Erie to Albany on the Hudson River.
+Digging began in 1817. Thousands of workers, some of them newcomers from Ireland, dug the canal mostly by hand with shovels and picks, with help from horses and mules. They invented new tools as they went, such as a machine for pulling up tree stumps. In 1825, the whole canal opened, linking Buffalo on Lake Erie to Albany on the Hudson River.
 
 #### Climbing a Hill of Water
 

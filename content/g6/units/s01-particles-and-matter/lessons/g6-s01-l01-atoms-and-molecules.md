@@ -80,7 +80,7 @@ About 10 minutes.
 
 ### The Smallest Movie Star
 
-Adam is a stick figure. He finds a ball, dances with it, bounces on a trampoline and plays catch. The whole film lasts about a minute and a half, and the drawing is not very good. You could do better with a pencil.
+Adam is a stick figure. He finds a ball, dances with it, bounces on a trampoline and plays catch. The whole film lasts only a minute or so, and the drawing is not very good. You could do better with a pencil.
 
 But Adam wasn't made with a pencil. He was made with molecules, moved one at a time. In 2013, Guinness World Records named *A Boy and His Atom* the smallest stop-motion film in the world.
 

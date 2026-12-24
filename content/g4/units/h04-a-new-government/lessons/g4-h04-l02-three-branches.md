@@ -97,7 +97,7 @@ So Congress went to work. In 1972 it passed a bill, now called the Clean Water A
 
 President Richard Nixon said no. He wanted clean water too, he said, but the price was far too high. He vetoed the bill.
 
-That could have been the end. But the Constitution gives Congress one more turn. If two thirds of the members in both houses vote yes, a bill becomes law even though the president has said no. The Senate voted 52 to 12. The House voted 247 to 23. It was a law.
+That could have been the end. But the Constitution gives Congress one more turn. If two thirds of the members who vote in each house say yes, a bill becomes law even though the president has said no. The Senate voted 52 to 12. The House voted 247 to 23. It was a law.
 
 It still wasn't finished. The president's branch had the job of handing out the money, and Nixon ordered it to hold much of it back. New York City needed that money. It went to court.
 

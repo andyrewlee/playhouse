@@ -204,5 +204,5 @@ Give your child one real, small choice each day with a true "or" in it, and let 
 ## Sources
 
 - Real-Life Examples of Opportunity Cost, Federal Reserve Bank of St. Louis, https://www.stlouisfed.org/open-vault/2020/january/real-life-examples-opportunity-cost
-- Scarcity and Opportunity Cost, Federal Reserve Bank of St. Louis, https://www.stlouisfed.org/education/tortilla-factory
+- Tortilla Factory (a lesson about scarcity), Federal Reserve Education, https://www.federalreserveeducation.org/teaching-resources/economics/scarcity/tortilla-factory
 - Money as You Grow, Consumer Financial Protection Bureau, https://www.consumerfinance.gov/consumer-tools/money-as-you-grow/

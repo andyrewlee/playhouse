@@ -89,7 +89,7 @@ So one meerkat isn't eating. It has climbed onto a dead branch, and it stands th
 
 If the lookout spots danger, the call changes. Everyone runs.
 
-After a while the lookout climbs down to eat, and another may go up. Being the lookout isn't free. It costs time that could be spent on breakfast, and it can put the guard in plain sight.
+After a while the lookout climbs down to eat, and another may go up. Being the lookout isn't free. It costs time that could be spent on breakfast. But the guard is often the first to see danger, and so the first to get away.
 
 Meerkats share other jobs too. A group can have as few as two animals or as many as fifty, and usually just one pair has most of the pups. The rest are helpers. Some babysit at the burrow while the others look for food. Some bring food back.
 
@@ -148,7 +148,7 @@ Put the slips, the cups and the passage away. Several of these have more than on
 7. A leopard hunts by hiding and creeping close. Would it help a leopard to live in a group of twenty? Give a reason.
 8. A kind of bird eats seeds that are spread thin, a few here and a few there, and few animals hunt it. Would you expect it to live in big flocks or alone? Make an argument.
 
-**Answer key:** 1. Any two, such as more eyes to spot danger, less chance of being the one caught, hunting together, keeping warm, or sharing the care of young. 2. Any two, such as more mouths for the same food, sickness passing around, being easier to notice, or fights. 3. Warm cups were all around it, so it lost less heat; the lone cup had cool air on every side. 4. The group can eat while someone watches for danger; the lookout loses eating time and may be easier to see. 5. One of the 200, because only 1 in 200 was caught there, but 1 in 3 was caught among the others. 6. A drawing with a label that names how the group helps, such as many eyes or a ring around the young. 7. Probably not, because a big group is easy to see and hear, so its prey would run. 8. Alone or in small groups is the stronger case, because a big flock would soon run out of seeds and there is little danger to guard against; accept another answer with a sensible reason.
+**Answer key:** 1. Any two, such as more eyes to spot danger, less chance of being the one caught, hunting together, keeping warm, or sharing the care of young. 2. Any two, such as more mouths for the same food, sickness passing around, being easier to notice, or fights. 3. Warm cups were all around it, so it lost less heat; the lone cup had cool air on every side. 4. The group can eat while someone watches for danger; the lookout loses time it could spend eating. 5. One of the 200, because only 1 in 200 was caught there, but 1 in 3 was caught among the others. 6. A drawing with a label that names how the group helps, such as many eyes or a ring around the young. 7. Probably not, because a big group is easy to see and hear, so its prey would run. 8. Alone or in small groups is the stronger case, because a big flock would soon run out of seeds and there is little danger to guard against; accept another answer with a sensible reason.
 
 ## If your child needs more support
 

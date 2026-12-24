@@ -96,7 +96,7 @@ Merer kept a logbook. A logbook tells what you did each day. Here is what it say
 
 And then they did it again. And again!
 
-Where was the stone going? To the Great Pyramid! They were building it for the king, Khufu. The stone was white, and it went on the outside, so that the pyramid would shine in the sun.
+Where was the stone going? To the Great Pyramid! They were building it for the king, Khufu. The stone was white. It was most likely for the outside, so that the pyramid would shine in the sun.
 
 One day, Merer's book was left behind, near a cave by the sea. The sand hid it. No one read it for more than 4,000 years.
 

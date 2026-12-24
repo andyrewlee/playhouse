@@ -154,7 +154,7 @@ Put the bricks away, except for problem 8. Ask for the count and the reason, not
 
 - Write building instructions for their thing, in pictures. Give someone else the 12 pieces and the page. Does the same thing come out?
 - How many different towers can they make with just 3 different bricks, one on top of another? How will they know they've found them all? (6.)
-- "If you swapped every piece of a toy for a new one, a piece at a time, would it still be the same toy?" People have argued about this for more than two thousand years.
+- "If you swapped every piece of a toy for a new one, a piece at a time, would it still be the same toy?" People have argued about this for about two thousand years.
 
 ## Common mistakes and fixes
 

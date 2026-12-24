@@ -37,7 +37,7 @@ In Europe in the early 1400s, every book was copied by hand. Scribes, people who
 
 #### Gutenberg's workshop
 
-In the 1440s, a metalworker from the German city of Mainz named Johannes Gutenberg began experimenting with a new way to make books. First, he cast single letters in metal, using a mold so that every copy of a letter came out the same. Next, he mixed an oil-based ink that would stick to metal. Then he adapted a screw press, like the ones used to squeeze grapes for wine, to press paper evenly onto the inked letters. A worker set the letters in a frame to make a page, printed as many copies as were needed, then took the letters apart to use again for the next page. This was movable type: letters that could be moved and reused. Around 1455, Gutenberg's workshop in Mainz finished its most famous book, a Bible in Latin. About 180 copies were printed, and fewer than 50 survive today.
+In the 1440s, a metalworker from the German city of Mainz named Johannes Gutenberg was experimenting with a new way to make books. First, he cast single letters in metal, using a mold so that every copy of a letter came out the same. Next, he mixed an oil-based ink that would stick to metal. Then he adapted a screw press, like the ones used to squeeze grapes for wine, to press paper evenly onto the inked letters. A worker set the letters in a frame to make a page, printed as many copies as were needed, then took the letters apart to use again for the next page. This was movable type: letters that could be moved and reused. Around 1455, Gutenberg's workshop in Mainz finished its most famous book, a Bible in Latin. About 180 copies were printed, and fewer than 50 survive today.
 
 #### East and West
 

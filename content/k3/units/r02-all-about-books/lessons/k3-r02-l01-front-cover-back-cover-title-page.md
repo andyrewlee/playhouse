@@ -91,7 +91,7 @@ On day 2, reread Poppy Makes a Book and play Book Part Hunt (below). Then your c
 
 ## Computer science twist
 
-*An optional harder version for a day your child names the front cover, back cover and title page with ease. No screen needed. Computers changed how people get and read books. Before tablets, every book was paper, and a new one meant a trip to the library or a shop; now many people also read books on a tablet, where a new book can arrive in a minute. Here they make a pretend tablet version of a book, find its parts as they swipe, and compare it with the paper book. It builds toward CSTA K-2 standard 1A-IC-16: how life changed before and after a new technology.*
+*An optional harder version for a day your child names the front cover, back cover and title page with ease. No screen needed. Computers changed how people get and read books. Before computers, nearly every book was paper, and a new one meant a trip to the library or a shop; now many people also read books on a tablet, where a new book can arrive in a minute. Here they make a pretend tablet version of a book, find its parts as they swipe, and compare it with the paper book. It builds toward CSTA K-2 standard 1A-IC-16: how life changed before and after a new technology.*
 
 ### Paper book, tablet book (6 min)
 
@@ -99,7 +99,7 @@ On day 2, reread Poppy Makes a Book and play Book Part Hunt (below). Then your c
 
 On the paper squares your child draws the book's front cover, title page (you write the title lightly for them to trace), one story page and back cover. They stack them on the cardboard tablet and "swipe" to read, sliding the top square off and naming each part. Then talk: a tablet holds lots of books and needs charging; a paper book needs no battery and can be lent.
 
-> **Say:** “Before tablets, every book was paper. Does the tablet book still have a front cover? Where is the title page? What is different, and which way do you like better?”
+> **Say:** “Before computers, nearly every book was paper. Does the tablet book still have a front cover? Where is the title page? What is different, and which way do you like better?”
 
 **Look for:** The three parts in the right places, named as your child swipes, plus one thing that changed (swiping) and one that stayed (the title page).
 

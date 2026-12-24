@@ -8,7 +8,7 @@ In the last two lessons they become an engineer. They pick a job, warming or coo
 
 Lessons 3 and 4 are one project that is spread over two weeks, so keep the drawings and tables from lesson 3 somewhere safe. At one lesson a week, with three days of about 45 minutes each, the unit takes four weeks, plus a few days for the project and the check.
 
-**Safety for the whole unit.** Use only ordinary 3 percent hydrogen peroxide, white vinegar, baking soda, yeast and Epsom salt, in the amounts given. An adult pours the peroxide. Wear safety glasses. Never seal a mixture that makes gas in a bottle, jar or bag. Never mix cleaning products with each other or with anything here.
+**Safety for the whole unit.** Use only ordinary 3 percent hydrogen peroxide, white vinegar, baking soda, yeast and Epsom salt, in the amounts given. An adult pours the peroxide. Wear safety glasses. Never seal a mixture that makes gas in a bottle, jar or bag. Never mix the peroxide with the vinegar, and rinse mugs and spoons well between them: together they can make an acid that irritates eyes, skin and lungs. Never mix cleaning products with each other or with anything here.
 
 ## Lessons at a glance
 

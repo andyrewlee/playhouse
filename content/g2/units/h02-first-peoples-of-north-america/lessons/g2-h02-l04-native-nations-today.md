@@ -196,7 +196,7 @@ Look for Native nations around you in the present: a powwow open to visitors, a 
 
 ## Sources
 
-- Elwha River Restoration, Olympic National Park, National Park Service, https://www.nps.gov/olym/learn/nature/elwha-ecosystem-restoration.htm
+- History of the Elwha, Olympic National Park, National Park Service, https://www.nps.gov/olym/learn/nature/history-of-the-elwha.htm
 - Dam Removal Spurs the Return of Salmon, Columbia Climate School, with Vanessa Castle of the Lower Elwha Klallam Tribe, https://news.climate.columbia.edu/2024/03/22/dam-removal-spurs-the-return-of-salmon-and-a-local-tribes-hopes-of-sustainable-fishing/
 - Sacred tribal land exposed, with tribal chairwoman Frances Charles, The Spokesman-Review, https://www.spokesman.com/stories/2012/aug/12/sacred-tribal-land-exposed/
 - 575 federally recognized tribes, Bureau of Indian Affairs, https://www.bia.gov/news/lumbee-tribe-added-official-list-federally-recognized-tribes

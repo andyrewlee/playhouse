@@ -130,7 +130,7 @@ For a very long time people asked how anybody could have built the pyramids. Som
 
 ### Step 4. Write: gift of the river? (14 min)
 
-**Do:** Tell your child that the Greek writer Herodotus called Egypt "the gift of the Nile". They write a paragraph: *Was he right?* It needs a claim, two effects of the river, and one thing that came from people and not from water.
+**Do:** Tell your child that the Greek writer Herodotus called Egypt "a gift of the river". They write a paragraph: *Was he right?* It needs a claim, two effects of the river, and one thing that came from people and not from water.
 
 **Say:** "What did the Nile give? What did it leave for the Egyptians to do?"
 
@@ -202,4 +202,5 @@ Your place has shaped you more than you may notice. What do you call yourselves,
 - Who Built the Pyramids?, Harvard Magazine, https://www.harvardmagazine.com/2003/07/who-built-the-pyramids-html
 - These ancient scrolls reveal how the pyramids were built, National Geographic, https://www.nationalgeographic.com/premium/article/red-sea-scrolls-pyramids-egypt
 - Diary of Merer, Wikipedia (with quotations from Pierre Tallet's translation), https://en.wikipedia.org/wiki/Diary_of_Merer
+- The History of Herodotus, Book 2, translated by G. C. Macaulay, Project Gutenberg, https://www.gutenberg.org/ebooks/2707
 - Telling Time in Ancient Egypt, Metropolitan Museum of Art, https://www.metmuseum.org/essays/telling-time-in-ancient-egypt

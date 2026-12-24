@@ -102,7 +102,7 @@ There was a bit of room left in the margin. Their daughter, Shayn, used it. She 
 
 The letters were folded up and sent off with others. One was from a merchant to his business partners back in Samarkand. He wrote about linen and musk, and about money that he had left with them. He also had terrible news. The Chinese capital had been burned. There was famine, and a group of Indians and Sogdians there had starved. He didn't expect to live long himself.
 
-They never got to Samarkand. Somehow they were left behind in a watchtower on the frontier, in the dry sand west of Dunhuang. Perhaps guards had taken them from the courier. They lay there for almost 1,600 years, until an archaeologist named Aurel Stein came upon them in 1907.
+They never got where they were going. Somehow they were left behind in a watchtower on the frontier, in the dry sand west of Dunhuang. Perhaps guards had taken them from the courier. They lay there for almost 1,600 years, until an archaeologist named Aurel Stein came upon them in 1907.
 
 When people talk about the Silk Road, they talk about camels against the sunset, and emperors, and silk. All that is true enough. But a road is also a place where you can get stuck. It worked because of trust: a partner who paid his debts, a cousin who'd speak up for you, a stranger who would carry your letter. When the trust broke, there was a woman with a pen and no money, and a girl squeezing her words into the last bit of space.
 

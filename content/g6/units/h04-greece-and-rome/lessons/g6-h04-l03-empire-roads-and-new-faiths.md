@@ -45,7 +45,7 @@ About 10 minutes.
 
 ### Step 2. Measure: how fast was news? (9 min)
 
-**Do:** When Pertinax became emperor in Rome on January 1, 193, the news was announced in Egypt on March 6. Another message is known to have covered about 1,345 miles in 36 days. Your child first predicts the daily distance, then divides. Ordinary travelers did about 23 miles from one night stop to the next.
+**Do:** When Pertinax became emperor in Rome on January 1, 193, the news was announced in Egypt on March 6. Another message is known to have covered about 1,345 miles in 36 days. Your child first predicts the daily distance, then divides. Night stops on the main roads were about 23 miles apart, so count 23 miles as a day for an ordinary traveler.
 
 **Say:** "How long would that same trip take an ordinary traveler? What does the difference tell you?"
 
@@ -56,7 +56,7 @@ About 10 minutes.
 **Do:** Your child lays out the four decisions and gives each two effects.
 
 - *Decisions:* Rome gives free grain to many of its citizens. Rome wants silver coins. The army wants to march quickly. Governors want towns to look Roman.
-- *Effects:* Egyptian fields grow wheat for ships. Ship owners get contracts. Hillsides in Spain are dug away by enslaved miners. Lead dust falls on Greenland. Forests are cut and bridges built. Inns and markets open at crossroads. Baths and theaters go up in Africa and Syria. More people learn Latin or Greek.
+- *Effects:* Egyptian fields grow wheat for ships. Ship owners get contracts. Enslaved miners dig for silver in Spain. Lead dust falls on Greenland. Forests are cut and bridges built. Inns and markets open at crossroads. Baths and theaters go up in Africa and Syria. More people learn Latin or Greek.
 
 **Say:** "Did anyone in Rome know about the ice in Greenland? Who gained from each decision? Who paid?"
 

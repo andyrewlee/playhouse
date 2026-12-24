@@ -53,7 +53,7 @@
           { "type": "problem", "text": "What is a habitat?", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "Which leaf lost its water first: flat, rolled, or rolled in waxed paper? What does that tell you about a cactus?", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "How does a spadefoot toad survive in a desert when its skin dries out so easily?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Leopard frog tadpoles take a year or more to grow up. Why can these frogs live only in a few places in the desert?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Leopard frog tadpoles need three to nine months in the water. Why can these frogs live only in a few places in the desert?", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "Name one animal that couldn't survive in the desert. Say what it needs that it couldn't get.", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "Draw a plant that would do well on a cold, windy mountaintop. Label two features and say how each helps.", "answer": "space", "space": 2 },
           { "type": "problem", "text": "A pond has clear water, a muddy bottom and a few reeds. For each one, write **does well**, **gets by** or **can't survive**, with a reason: a cactus, a duck, a squirrel.", "answer": "lines", "lines": 3 },
@@ -87,10 +87,10 @@
       },
       {
         "type": "choose",
-        "say": "A frog's tadpoles need a whole year in water. Where in a desert could that frog live?",
+        "say": "A frog's tadpoles need many months in water. Where in a desert could that frog live?",
         "options": [{ "text": "anywhere it rains once" }, { "text": "nowhere at all" }, { "text": "only by a pool that never dries up" }],
         "answer": 2,
-        "hints": ["How long does a puddle last in the desert?", "Its young need water for a year. Which spot has that?"]
+        "hints": ["How long does a puddle last in the desert?", "Its young need water for many months. Which spot has that?"]
       },
       {
         "type": "choose",

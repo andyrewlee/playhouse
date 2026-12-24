@@ -10,7 +10,7 @@ Your child will find out how the climate of a place shapes homes, clothes and da
 
 People everywhere need the same things: a body that's not too hot or too cold, dry clothes, water, food. The climate sets the puzzle, and people work out an answer from what they have.
 
-Coober Pedy is a mining town in the Australian desert, where summer days can go above 120 degrees Fahrenheit. About half of its people live in homes dug into the rock. Rock warms and cools so slowly that, inside, it stays about 73 degrees all year long. No machine does that. The ground does.
+Coober Pedy is a mining town in the Australian desert, where the hottest summer days get close to 120 degrees Fahrenheit. About half of its people live in homes dug into the rock. Rock warms and cools so slowly that, inside, it stays about 73 degrees all year long. No machine does that. The ground does.
 
 Utqiagvik, in the far north of Alaska, has the opposite puzzle. The ground there is frozen for hundreds of feet down. A warm house set flat on it could melt the ice below, and the house would sink and tilt. So buildings are raised up on posts, and cold air blows underneath. The Iñupiat have lived on that coast for many centuries, and the town is their home today, with a school, stores and snowmobiles.
 
@@ -73,7 +73,7 @@ About 5 minutes.
 
 ### One Town Down, One Town Up
 
-It is a hot day in Coober Pedy, a town in Australia. How hot? Some days it is over 120 degrees! There are hardly any trees. So where is everyone?
+It is a hot day in Coober Pedy, a town in Australia. How hot? On the hottest days, it gets close to 120 degrees! There are hardly any trees. So where is everyone?
 
 Under your feet!
 
@@ -180,6 +180,7 @@ Your home already answers the weather where you live. Look for the answers toget
 ## Sources
 
 - Keeping It Cool in the Outback, NASA Earth Observatory, https://science.nasa.gov/earth/earth-observatory/keeping-it-cool-in-the-outback-152094/
+- Coober Pedy (record temperatures from the Bureau of Meteorology), Wikipedia, https://en.wikipedia.org/wiki/Coober_Pedy
 - Permafrost: A Building Problem in Alaska, University of Alaska Fairbanks Cooperative Extension Service, https://www.uaf.edu/ces/publications/database/housing/permafrost-building-problem.php
 - Alaska Town Prepares to Plunge into 65 Days of Darkness, FOX Weather, https://www.foxweather.com/lifestyle/alaska-town-prepares-65-days-darkness-final-sunset
 - Iñupiat Heritage Center, National Park Service, https://www.nps.gov/inup/

@@ -79,7 +79,7 @@ On day 2, play Guess It Early (below). Then your child guesses the topic of your
 **What is on the page (with answers):**
 
 1. Clues: It has a very long neck. It eats leaves from tall trees. It has brown spots. Circle the main topic. (pictures: giraffe, tree, leaf) Answer: giraffe.
-2. Clues: It is cold and white. It falls from the clouds in winter. Every one has six points. Circle the main topic. (pictures: cloud, snowflake, snowman) Answer: snowflake.
+2. Clues: It is cold and white. It falls from the clouds in winter. Many have six points. Circle the main topic. (pictures: cloud, snowflake, snowman) Answer: snowflake.
 3. Clues: It has eight legs. It spins a web. It catches bugs in the web. Circle the main topic. (pictures: spider, web, bug) Answer: spider.
 4. Draw a line from each topic to a picture that belongs in its book. (left: penguin (picture), bee (picture), tree (picture); right: flower (picture), leaf (picture), fish (picture)) Answer: penguin to fish, bee to flower, tree to leaf.
 5. Draw the main topic of our book: penguins. Add one fact you learned. Tell me your fact and I will write it.
@@ -156,7 +156,7 @@ Spread the books face up. Your child looks only at a cover and says, "I think th
 
 > Penguins are birds. Like all birds, penguins have feathers and a beak, and they hatch from eggs. But penguins cannot fly! Their wings are stiff and flat, like flippers. Penguins use their flippers to swim fast under the water.
 >
-> Most penguins live in the cold, icy south part of the world. A few kinds of penguins live on warm, sunny beaches. All penguins live near the ocean, because the ocean is where they find their food. Penguins eat fish, squid and tiny shrimp-like animals called krill.
+> Almost all penguins live in the south half of the world. Some live where it is cold and icy. Others live where it is warmer, and a few kinds even live on hot, sunny beaches. All penguins live near the ocean, because the ocean is where they find their food. Penguins eat fish, squid and tiny shrimp-like animals called krill.
 >
 > How do penguins stay warm in icy water? They have lots of short feathers packed close together, like a snug coat. Under their skin is a thick layer of fat called blubber. It keeps the cold out.
 >

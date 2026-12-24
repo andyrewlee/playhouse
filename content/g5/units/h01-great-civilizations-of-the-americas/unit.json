@@ -82,7 +82,7 @@
     {
       "id": "g5-h01-check-06",
       "prompt": "Say: 'Cieza de León was a Spanish soldier who saw the Inca road in the 1540s and wrote a book for readers in Spain. How useful is it for finding out what the road was like? How useful for how the workers felt?'",
-      "lookFor": "Very useful for the road, since he saw it. Much less for feelings, since he came with the conquerors, after it was built, and wrote for Spain.",
+      "lookFor": "Very useful for the road, since he saw it. Much less for feelings, since he was on the conquerors' side, came after it was built, and wrote for Spain.",
       "ifNotYet": "Revisit g5-h01-l03. Give stars to one source a day for one question, and say why.",
       "standards": [
         "D2.His.13.3-5"

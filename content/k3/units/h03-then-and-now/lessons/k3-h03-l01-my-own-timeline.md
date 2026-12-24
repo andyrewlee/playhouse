@@ -125,7 +125,7 @@ Ask your child to take someone on a tour of the timeline. Then turn away from it
 
 ## Quick check
 
-1. "What came first, crawling or running? How do you know?" **Answer:** Crawling; babies crawl before they can run
+1. "What came first, crawling or running? How do you know?" **Answer:** Crawling; most babies crawl before they can run (some skip crawling, and that's fine)
 2. "Tell me something that happened to you before your last birthday, and something that happened after it." **Answer:** Any two true things in the right order
 3. "Here's a photo of you. Where does it go on your timeline? Why?" **Answer:** Puts it about right, and gives a clue such as size or what they could do
 

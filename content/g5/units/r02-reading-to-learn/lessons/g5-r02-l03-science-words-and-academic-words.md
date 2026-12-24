@@ -43,7 +43,7 @@ Scientists sort volcanoes into three groups. An active volcano is erupting now, 
 
 #### Building New Land
 
-Volcanoes destroy, but they also create. The Hawaiian Islands were formed by volcanoes on the ocean floor. Over a very long time, eruption after eruption piled up lava until the mountains rose above the waves. Lava is still adding new land to the island of Hawaii today. In time, the hard lava breaks down into rich soil where plants grow well.
+Volcanoes destroy, but they also create. The Hawaiian Islands were formed by volcanoes on the ocean floor. Over a very long time, eruption after eruption piled up lava until the mountains rose above the waves. In 2018, lava poured into the sea and added new land to the island of Hawaii. In time, the hard lava breaks down into rich soil where plants grow well.
 
 #### Watching for Warning Signs
 

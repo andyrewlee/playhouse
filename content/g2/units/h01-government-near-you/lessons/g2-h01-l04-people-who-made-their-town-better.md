@@ -88,7 +88,7 @@ Ed Roberts couldn't. He had been very sick with polio as a teenager, and afterwa
 
 Until he came to a corner. In those days, most sidewalks ended in a sharp step. Ed's chair couldn't get down it, or up the one across the street.
 
-Ed wasn't the only one. Other students in Berkeley used wheelchairs too, and they had become friends. They called themselves the Rolling Quads. One of them, Hale Zukas, couldn't speak clearly, so he pointed at a board of words with a stick fixed to a headband. He had plenty to say.
+Ed wasn't the only one. Other students in Berkeley used wheelchairs too, and they had become friends. They called themselves the Rolling Quads. One of them, Hale Zukas, couldn't speak clearly, so he pointed at a board of words with a pointer strapped to his head. He had plenty to say.
 
 The friends wanted small ramps, called curb cuts, cut into the corners. In 1971 a group of them went to a meeting of the Berkeley city council and asked. They didn't ask for one ramp. They wanted the whole city to be a place they could get around.
 

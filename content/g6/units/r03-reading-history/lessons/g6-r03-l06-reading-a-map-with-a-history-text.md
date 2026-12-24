@@ -20,7 +20,7 @@ About 12 minutes.
 
 - **Warm-up:** Before reading, show only the map. "What do you notice? What do you wonder?"
 - **Ask, don't tell:** "Where on the map is this happening? Put your finger on it." "What does the map show that the words don't? What do the words tell that the map can't?" "Why does the line change from solid to dashed here? How do you know?" "Which source did that answer come from: the text, the map or the table?" "Why do you think the mapmaker labeled the Native nations?"
-- **If your child is stuck:** "Read the key first. What does a solid line mean? A dashed one?" "Find the place name in the text, then find it on the map." "Put one finger on the row in the table and one on the map." If those don't help, answer one question yourself, tapping each source as you use it ("The table says October. The map shows the villages."), and hand over the next one.
+- **If your child is stuck:** "Read the key first. What does a solid line mean? A dashed one?" "Find the place name in the text, then find it on the map." "Put one finger on the row in the table and one on the map." If those don't help, answer one question yourself, tapping each source as you use it ("The table says November. The map shows the villages."), and hand over the next one.
 - **When they get it right:** "What does this map leave out that you would add? Why?" "If you only had the table, what could you still answer? What couldn't you?"
 - **Come back to it:** When your child's history book has a map, chart or photograph, ask "What does it add? Show me one thing you learn only from the picture."
 
@@ -42,7 +42,7 @@ By late October the Corps reached the villages of the Mandan and Hidatsa peoples
 
 #### The mountain wall
 
-In spring the Corps continued up the Missouri. At the Great Falls, in present-day Montana, they had to carry their boats and supplies around a series of waterfalls, which took almost a month. Farther on, the river grew too shallow for boats, and the Rocky Mountains rose ahead. They needed horses. In August 1805 they met a band of Shoshone, and Sacagawea recognized its leader, Cameahwait, as her brother. The Shoshone traded them horses and a guide.
+In spring the Corps continued up the Missouri. At the Great Falls, in present-day Montana, they had to carry their boats and supplies around a series of waterfalls, which took about a month. Farther on, the river grew too shallow for boats, and the Rocky Mountains rose ahead. They needed horses. In August 1805 they met a band of Shoshone, and Sacagawea recognized its leader, Cameahwait, as her brother. The Shoshone traded them horses and a guide.
 
 Crossing the Bitterroot Mountains in September was the hardest part of the journey. Snow fell, there was little to hunt, and the travelers grew weak with hunger. When they came down from the mountains, the Nez Perce people fed them and showed them how to make canoes.
 
@@ -65,7 +65,7 @@ Draw an outline of the western half of the United States, with an arrow pointing
 | When | Where | What happened |
 | --- | --- | --- |
 | May 1804 | Camp near St. Louis | Set out up the Missouri by boat |
-| Oct 1804 to Apr 1805 | Fort Mandan | Winter camp beside the Mandan and Hidatsa villages |
+| Nov 1804 to Apr 1805 | Fort Mandan | Winter camp beside the Mandan and Hidatsa villages |
 | June to July 1805 | Great Falls of the Missouri | Carried boats around the falls |
 | Aug 1805 | Shoshone lands, at the edge of the Rockies | Traded for horses |
 | Sept 1805 | Bitterroot Mountains | Crossed on foot and horseback, near starving |
@@ -104,7 +104,7 @@ Draw an outline of the western half of the United States, with an arrow pointing
 
 **Say:** "How many months did the Corps spend at Fort Mandan? Which way was the Columbia flowing, and how do you know? Why was crossing the Bitterroots the hardest part?"
 
-**Your child:** For Fort Mandan many see 1804 and 1805 and say "a year." Count the months on fingers together, October to April. "About six months, from October to April: the table. West, toward the Pacific: the map shows it, and the text says the rivers 'flowed west, the way the Corps was going.' The Bitterroots: snow and hunger from the text, and the map shows they had no river there, just the dashes."
+**Your child:** For Fort Mandan many see 1804 and 1805 and say "a year." Count the months on fingers together, November to April. "About five months, from November to April: the table. West, toward the Pacific: the map shows it, and the text says the rivers 'flowed west, the way the Corps was going.' The Bitterroots: snow and hunger from the text, and the map shows they had no river there, just the dashes."
 
 ### Step 5. Prove: one claim, three kinds of evidence (8 min)
 
@@ -112,7 +112,7 @@ Draw an outline of the western half of the United States, with an arrow pointing
 
 **Say:** "Prove it like a historian. Every piece of evidence needs its source."
 
-**Your child:** "Text: 'The Shoshone traded them horses and a guide.' Text: 'the Nez Perce people fed them and showed them how to make canoes.' Map: the Mandan and Hidatsa villages are right beside Fort Mandan. Table: they wintered beside the villages for six months." If a quote gets the label Map, ask "Can you point to those words on the map? Then where did they come from?"
+**Your child:** "Text: 'The Shoshone traded them horses and a guide.' Text: 'the Nez Perce people fed them and showed them how to make canoes.' Map: the Mandan and Hidatsa villages are right beside Fort Mandan. Table: they wintered beside the villages for five months." If a quote gets the label Map, ask "Can you point to those words on the map? Then where did they come from?"
 
 ## Day 2: Practice
 
@@ -122,7 +122,7 @@ Your child reads A winter with the Mandan and Home again aloud on their own, wit
 2. Chidi's family will visit the rebuilt Fort Clatsop in Oregon this summer. Using the table, how long did the Corps spend at the real fort?
 3. What does the dashed line on the map mean? Which part of the text explains why the route changes there?
 4. According to the text and the map, which Native nation did the Corps meet just west of the mountains, and how did they help?
-5. Using the text and the table, explain why the Corps stayed at the Great Falls for almost a month.
+5. Using the text and the table, explain why the Corps stayed at the Great Falls for about a month.
 6. In which direction did the Corps travel on the Columbia River? Give evidence from the map and from the text.
 7. Esperanza is making a poster of the expedition with only the map on it. What information from the table would her poster be missing?
 8. What does the text tell about Sacagawea that the map and table do not show?
@@ -135,7 +135,7 @@ Your child reads A winter with the Mandan and Home again aloud on their own, wit
 2. About four months, from December 1805 to March 1806.
 3. Traveling on foot and horseback. The Mountain wall section: the river "grew too shallow for boats, and the Rocky Mountains rose ahead. They needed horses."
 4. The Nez Perce; they fed the starving travelers and showed them how to make canoes.
-5. The table says they "carried boats around the falls," and the text says they had to carry their boats and supplies around a series of waterfalls, which "took almost a month."
+5. The table says they "carried boats around the falls," and the text says they had to carry their boats and supplies around a series of waterfalls, which "took about a month."
 6. West, to the Pacific. The map shows the Columbia running to the Pacific Ocean on the left (west); the text says "the rivers flowed west, the way the Corps was going."
 7. Dates and how long they stayed at each place (or what happened at each stop).
 8. For example: she was Shoshone, had been captured as a girl, had a son in February 1805 who traveled with the Corps, and recognized the Shoshone leader as her brother.
@@ -166,9 +166,9 @@ Your child reads A winter with the Mandan and Home again aloud on their own, wit
 
 Your child designs a record for one stop using clearly named variables: place_name (words), month_arrived and month_left (numbers 1 to 12), travel_mode (words: boat or land), helped_by (words, or none). They fill one record each for Fort Mandan and Fort Clatsop, then write an operation to find how long each stay lasted, such as months_stayed = month_left - month_arrived, and test it.
 
-> **Say:** "Fort Mandan runs from October to April. What does your formula give? Why is it wrong, and how could you fix it?"
+> **Say:** "Fort Mandan runs from November to April. What does your formula give? Why is it wrong, and how could you fix it?"
 
-**Look for:** Clear, specific variable names with the right kind of data, and the bug noticed: 4 - 10 gives a negative number because the stay crosses into a new year. A fix might add 12 when the answer is negative, or store the year too.
+**Look for:** Clear, specific variable names with the right kind of data, and the bug noticed: 4 - 11 gives a negative number because the stay crosses into a new year. A fix might add 12 when the answer is negative, or store the year too.
 
 ## Common mistakes and fixes
 
@@ -180,7 +180,7 @@ Your child designs a record for one stop using clearly named variables: place_na
 ## Quick check
 
 1. "What does the dashed line on the map stand for?" **Answer:** Travel on foot and horseback, across the mountains.
-2. "Using the table, how many months did the Corps spend at Fort Mandan?" **Answer:** About six, October 1804 to April 1805.
+2. "Using the table, how many months did the Corps spend at Fort Mandan?" **Answer:** About five, November 1804 to April 1805.
 3. "Using the text and the map, why did the Corps need horses from the Shoshone?" **Answer:** The Missouri grew too shallow for boats and the Rocky Mountains were ahead (text), and the map shows the route leaving the river to cross the mountains on land.
 4. "Give one piece of evidence that the Corps depended on Native nations, and name its source." **Answer:** For example, "the Nez Perce people fed them and showed them how to make canoes" (text), or the Mandan and Hidatsa villages beside Fort Mandan (map).
 

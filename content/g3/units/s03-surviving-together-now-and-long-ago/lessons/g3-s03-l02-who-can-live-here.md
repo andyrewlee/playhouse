@@ -93,7 +93,7 @@ The spadefoot hears it. With the hard little spades on its back feet, it has dug
 
 Now it's a race. The puddle is already drying. The eggs hatch in about 15 hours. The tadpoles eat and grow, and in as few as 9 days they can be tiny toads, ready to dig. When the rains stop, down they go again.
 
-There is another kind of frog in this desert, the lowland leopard frog. Its tadpoles need a year or more to grow up. A puddle is no use to it at all. It can live only where water stays all year, in a few streams and canyon pools. In long dry times, some of those pools have vanished, and so have the frogs that lived in them.
+There is another kind of frog in this desert, the lowland leopard frog. Its tadpoles need three to nine months in the water before they turn into frogs. A puddle is no use to it at all. It can live only where water stays all year, in a few streams and canyon pools. In long dry times, some of those pools have vanished, and so have the frogs that lived in them.
 
 Two animals, much the same size, in the same desert. One does well by hiding and hurrying. One hangs on in a few wet corners. And a fish dropped on that hot sand would have no chance at all.
 
@@ -140,13 +140,13 @@ Put the slips, the leaves and the passage away. Encourage your child to use the 
 1. What is a habitat?
 2. Which leaf lost its water first: flat, rolled, or rolled in waxed paper? What does that tell you about a cactus?
 3. How does a spadefoot toad survive in a desert when its skin dries out so easily?
-4. Leopard frog tadpoles take a year or more to grow up. Why can these frogs live only in a few places in the desert?
+4. Leopard frog tadpoles need three to nine months in the water. Why can these frogs live only in a few places in the desert?
 5. Name one animal that couldn't survive in the desert. Say what it needs that it couldn't get.
 6. Draw a plant that would do well on a cold, windy mountaintop. Label two features and say how each helps.
 7. A pond has clear water, a muddy bottom and a few reeds. For each one, write *does well*, *gets by* or *can't survive*, with a reason: a cactus, a duck, a squirrel.
 8. Mia says, "If a polar bear moved to the desert, it would get used to it and lose its fur." What would you tell her?
 
-**Answer key:** 1. The place where a living thing finds what it needs, such as water, food and shelter. 2. The flat one; a cactus keeps its water because it has thick, waxy skin and no big flat leaves. 3. It stays underground most of the year, comes up when it rains, and has its young very fast in puddles. 4. They need water that lasts all year, and only a few streams and pools do. 5. Any true example with a need, such as a trout, which needs water to breathe. 6. A plant with two labeled features that fit wind and cold, such as growing low to the ground or having fuzzy leaves. 7. Cactus: can't survive, too wet for it. Duck: does well, food and water. Squirrel: gets by near the edge if there are trees, or can't survive in the water; accept a sound reason. 8. One bear can't change its body like that. It has thick fur and fat and hunts from sea ice, so it would overheat and starve.
+**Answer key:** 1. The place where a living thing finds what it needs, such as water, food and shelter. 2. The flat one; a cactus keeps its water because it has thick, waxy skin and no big flat leaves. 3. It stays underground most of the year, comes up when it rains, and has its young very fast in puddles. 4. They need water that lasts for many months, and only a few streams and pools do. 5. Any true example with a need, such as a trout, which needs water to breathe. 6. A plant with two labeled features that fit wind and cold, such as growing low to the ground or having fuzzy leaves. 7. Cactus: can't survive, too wet for it. Duck: does well, food and water. Squirrel: gets by near the edge if there are trees, or can't survive in the water; accept a sound reason. 8. One bear can't change its body like that. It has thick fur and fat and hunts from sea ice, so it would overheat and starve.
 
 ## If your child needs more support
 
@@ -192,6 +192,7 @@ Your street is a habitat too. Moss likes the shady side of a wall. Dandelions do
 ## Sources
 
 - Amphibians, Saguaro National Park, U.S. National Park Service, https://www.nps.gov/sagu/learn/nature/amphibians.htm
+- Lowland Leopard Frog, Animal Diversity Web, University of Michigan, https://animaldiversity.org/accounts/Lithobates_yavapaiensis
 - Kangaroo Rat, Organ Pipe Cactus National Monument, U.S. National Park Service, https://www.nps.gov/orpi/learn/nature/kangaroo-rat.htm
 - Saguaros, Tonto National Monument, U.S. National Park Service, https://www.nps.gov/tont/learn/nature/saguaro.htm
 - Desert riparian plants, University of Edinburgh, https://archive.bio.ed.ac.uk/jdeacon/desertecology/riparian.htm

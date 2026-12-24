@@ -79,7 +79,7 @@ About 10 minutes.
 
 **Do:** Explain that Ashoka ruled most of India about 2,300 years ago. He conquered a land called Kalinga and later had this carved on rocks, calling himself Beloved-of-the-Gods. Read it slowly:
 
-- "One hundred and fifty thousand were deported, one hundred thousand were killed and many more died."
+- "One hundred and fifty thousand were deported, one hundred thousand were killed and many more died..."
 - "Now Beloved-of-the-Gods feels deep remorse for having conquered the Kalingas."
 - On religions: "One should listen to and respect the doctrines professed by others."
 

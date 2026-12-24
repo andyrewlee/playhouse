@@ -94,7 +94,7 @@ They didn't have to wait. Along the coast, the railway had put instruments that 
 
 So the instrument felt the shaking and sent a warning down the line. The electric power to the trains was shut off, and their brakes went on. No person had to decide anything. When the hardest shaking came, the trains were already slowing down.
 
-All nineteen of them stopped safely. One empty train, out on a test run, came off its rails. But no passenger on a bullet train was hurt that day.
+All nineteen of them stopped safely. One train out on a test run, with only railway workers on board, came off its rails. But no passenger on a bullet train was hurt that day.
 
 It was still a terrible day for Japan. The earthquake pushed up a giant wave from the sea, a tsunami, and about 18,000 people lost their lives. A warning system for trains can't stop a wave, and sea walls that people had trusted were not high enough. Engineers there have been working on better answers ever since.
 
@@ -202,3 +202,4 @@ Look for braces and straps when you're out: big X shapes on the front of a build
 - Evaluating Earthquake Protection, U.S. Geological Survey, https://pubs.usgs.gov/fs/2003/fs068-03/eval.html
 - Lessons from Disasters, Highlighting Japan, Government of Japan, https://gov-online.go.jp/eng/publicity/book/hlj/html/201303/201303_03.html
 - How Japan keeps its trains safe from earthquakes, The World, https://theworld.org/stories/2025/02/06/how-japan-keeps-its-trains-safe-from-earthquakes
+- Railway Accident Investigation Report RA2013-1-1 (the test train), Japan Transport Safety Board, https://jtsb.mlit.go.jp/eng-rail_report/English/RA2013-1-1e.pdf

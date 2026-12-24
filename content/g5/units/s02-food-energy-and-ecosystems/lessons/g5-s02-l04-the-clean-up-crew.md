@@ -73,7 +73,7 @@ About 10 minutes.
 
 ### The Country With Too Much Dung
 
-In 1951, a scientist named George Bornemissza moved from Hungary to Australia. He studied insects, and he soon noticed something odd in the cattle fields. They were covered in old dung.
+Around New Year's Day in 1951, a scientist from Hungary named George Bornemissza arrived in Australia. He studied insects, and he soon noticed something odd in the cattle fields. They were covered in old dung.
 
 One cow can drop as many as 12 pats in a day. In Europe, he knew, beetles would be at work on each one within hours. But in Australia the pats just sat there and baked in the sun, for months and sometimes for years. Grass couldn't grow under them, and cows wouldn't eat the grass around them. Flies laid their eggs in them, and the flies were everywhere.
 

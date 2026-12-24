@@ -36,7 +36,7 @@ Two thousand years ago, wealthy Romans prized a soft, shining cloth that came fr
 
 #### Not one road
 
-The name is a little misleading. It was given in 1877 by a German geographer, Ferdinand von Richthofen, long after the routes were busiest. The Silk Road was never a single road. It was a web of paths across deserts, mountains and grasslands, linking China with Central Asia, India, Persia and the lands around the Mediterranean Sea. Ships crossing the Indian Ocean carried goods too.
+The name is a little misleading. It was made popular in 1877 by a German geographer, Ferdinand von Richthofen, long after the routes were busiest. The Silk Road was never a single road. It was a web of paths across deserts, mountains and grasslands, linking China with Central Asia, India, Persia and the lands around the Mediterranean Sea. Ships crossing the Indian Ocean carried goods too.
 
 Few traders traveled the whole way. A merchant might carry goods from one oasis city to the next, sell them and head home. Cities such as Kashgar and Samarkand grew rich as meeting places where goods changed hands. Caravans of two-humped camels, which can go for days without water, carried loads across the Taklamakan and Gobi deserts.
 
@@ -48,7 +48,7 @@ From China came silk and, in later centuries, paper and porcelain. From Central 
 
 The routes carried ideas as well as goods. Buddhism, which began in India, spread into China along the trade routes, carried by monks and merchants. Later, Islam spread along them too. The skill of making paper, invented in China, moved west and eventually reached Europe. Travelers also carried stories, music, foods and ways of farming.
 
-Letters traveled with the merchants. In 1907, an explorer found a bundle of letters in an abandoned watchtower near the Chinese town of Dunhuang. They had been written in the early 300s by merchants from Sogdiana, a region around Samarkand, and had never been delivered. They tell of trade, debts and family troubles.
+Letters traveled with the merchants. In 1907, an explorer found a bundle of letters in an abandoned watchtower near the Chinese town of Dunhuang. They had been written in the early 300s by people from Sogdiana, a region around Samarkand, and had never been delivered. They tell of trade, debts and family troubles.
 
 #### Danger on the road
 

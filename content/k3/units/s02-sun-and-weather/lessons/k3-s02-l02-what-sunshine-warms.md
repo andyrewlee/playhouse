@@ -59,7 +59,7 @@ You need a day with real sun. If it's freezing outside, use a sunny windowsill a
 
 **Say:** "Same or different? Which hand is warmer? Now, which of the sun things is the warmest?"
 
-**Your child:** Will feel it at once in the stone, the paper and the sand. The water often feels nearly the same as before. "Hm! It was in the sun too. So does the sun warm everything the same?" If a cloud came over and nothing changed, that's a result: "What was missing?"
+**Your child:** Will feel it at once in the stone, the paper and the sand. The water may feel only a little warmer, or nearly the same as before. "Hm! It was in the sun too. So does the sun warm everything the same?" If a cloud came over and nothing changed, that's a result: "What was missing?"
 
 ### Step 4. Explore: a warm walk (3 min)
 

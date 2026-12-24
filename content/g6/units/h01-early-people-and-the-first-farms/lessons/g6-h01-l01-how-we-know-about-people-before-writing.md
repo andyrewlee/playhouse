@@ -65,7 +65,7 @@ About 10 minutes.
 2. Tests on that layer give an age of at least 35,000 years, and perhaps 40,000.
 3. The bone comes from the wing of a griffon vulture, a very large bird.
 4. Around the holes are fine cut lines, as if someone had measured first.
-5. Pieces of seven more tubes, in bone and ivory, have come from other caves in the same part of Germany.
+5. Pieces of seven more tubes, in bone and ivory, have come from this cave and others in the same part of Germany.
 6. People like us were settling in this region about 40,000 years ago.
 
 **Say:** After each card: "Who made it? When? Where? For whom? What changed?"

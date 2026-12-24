@@ -120,7 +120,7 @@
         "say": "Is each claim supported by reasons or evidence in the piece?",
         "bins": [{"text": "Supported"}, {"text": "Not supported"}],
         "items": [
-          {"text": "Many 12- and 13-year-olds cannot fall asleep before about 11 at night.", "bin": 0},
+          {"text": "Many teenagers have trouble falling asleep before about 11 at night.", "bin": 0},
           {"text": "Later start times work where they have been tried.", "bin": 0},
           {"text": "Everyone knows early mornings are the main reason teenagers are grumpy.", "bin": 1},
           {"text": "Our sports teams will adjust just fine.", "bin": 1}

@@ -87,7 +87,7 @@ So she did. The valley was still there.
 
 Then they looked at another map, one that showed where there had been earthquakes under the sea. They laid the two together. The earthquakes were in the same place as Marie's valley. It was real. It is a place where the Earth is slowly splitting apart.
 
-In 1977, she and Bruce finished a map of the whole ocean floor, painted by an artist named Heinrich Berann. For the first time, anybody could look at the land under the sea.
+In 1977, she and Bruce finished a map of the whole ocean floor, painted by an artist named Heinrich Berann. For the first time, anybody could look at all the land under the sea.
 
 ## Day 2: Read and explain
 

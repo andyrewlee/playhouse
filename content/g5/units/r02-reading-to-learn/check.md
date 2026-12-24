@@ -21,7 +21,7 @@ Do the check after lesson 8, over two sittings of about 25 minutes and a third s
 
 ### The check text: Beavers: Builders of the Wetland
 
-Beavers are the largest rodents in North America, and many adults weigh 40 pounds or more. Like all rodents, they have front teeth that never stop growing. A beaver's front teeth are orange, because their outer layer contains iron, which makes them extra strong.
+Beavers are the largest rodents in North America, and many adults weigh 40 pounds or more. Like all rodents, they have front teeth that never stop growing. A beaver's front teeth are orange, and their outer layer contains iron, which makes them extra strong.
 
 #### How a Beaver Pond Is Made
 

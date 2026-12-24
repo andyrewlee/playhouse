@@ -101,7 +101,7 @@ In about ten years, Samsø built 21 tall turbines, 11 on land and 10 standing in
 
 Before long, the island was making more energy from wind, sun and plants than its people used. On windy days, extra current flowed out through the same cable that used to bring it in.
 
-Samsø didn't solve everything. When the wind drops, current flows back the other way, and some of it has come from coal. The ferry to the mainland burned thousands of liters of diesel fuel a day. Many cars and tractors still ran on oil. And straw makes smoke when it burns, so the heating plants have to be carefully run.
+Samsø didn't solve everything. When the wind drops, current flows back the other way, and some of it has come from coal. The ferries to the mainland still burned fossil fuel. Many cars and tractors still ran on oil. And straw makes smoke when it burns, so the heating plants have to be carefully run.
 
 Visitors come from all over the world to look at the turbines. But engineers in many places know how to build a turbine. What visitors really want to know is how a whole island, with all its arguments, agreed to do it. Part of the answer is simple. People kept holding meetings, and more and more of them came.
 

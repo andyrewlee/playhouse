@@ -95,7 +95,7 @@ Then I saw it. Hanging from a low branch was a dark lump the size of a football,
 
 I backed up so fast I tripped over the bucket. "Mrs. Whitcomb!"
 
-She was already walking toward the tree, carrying an empty white box and a bedsheet. "A swarm," she said, and she sounded pleased. "Half of hive three packed up with their old queen and left home this morning. They're resting here while their scouts look for a new place to live."
+She was already walking toward the tree, carrying an empty white box and a bedsheet. "A swarm," she said, and she sounded pleased. "More than half of hive three packed up with their old queen and left home this morning. They're resting here while their scouts look for a new place to live."
 
 "Aren't they angry?"
 
@@ -229,7 +229,7 @@ The brood must stay at about 93 to 95 degrees Fahrenheit (34 to 35 degrees Celsi
 
 #### Why Bees Swarm
 
-In late spring or early summer, a crowded colony may split in two. Workers raise several new queens. Before the first new queen comes out, the old queen leaves with about half of the workers. This group, called a **swarm**, hangs in a cluster on a branch or a fence while scout bees search for a new home. A swarm can look frightening, but swarming bees are usually gentle: they have filled up on honey and have no home or brood to defend. Swarming is how one colony becomes two, the way a plant makes seeds.
+In late spring or early summer, a crowded colony may split in two. Workers raise several new queens. Before the first new queen comes out, the old queen leaves with more than half of the workers. This group, called a **swarm**, hangs in a cluster on a branch or a fence while scout bees search for a new home. A swarm can look frightening, but swarming bees are usually gentle: they have filled up on honey and have no home or brood to defend. Swarming is how one colony becomes two, the way a plant makes seeds.
 
 **Glossary**
 

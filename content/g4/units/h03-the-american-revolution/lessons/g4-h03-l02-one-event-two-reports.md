@@ -96,7 +96,7 @@ After Lexington, the soldiers marched on to Concord. By then men were pouring in
 
 General Gage, the British commander in Boston, wrote his report. In it he said that some of the colonists had been the first to fire. On April 24, he sent it off on a ship named the Sukey. She was big, slow and full of cargo.
 
-The colonists were busy too. In three days, a committee questioned 97 people. There were militiamen, neighbors and even some captured British soldiers. Each one told what they had seen and swore that it was true. One was Captain Parker. The committee wanted these papers in English newspapers before Gage could say a word. They needed a very fast boat.
+The colonists were busy too. In three days, a committee questioned about a hundred people. There were militiamen, neighbors and even some captured British soldiers. Each one told what they had seen and swore that it was true. One was Captain Parker. The committee wanted these papers in English newspapers before Gage could say a word. They needed a very fast boat.
 
 A Salem captain, John Derby, had one. She was called the Quero. She took no cargo at all, only enough weight to keep her steady. On the night of April 28, four days behind the Sukey, she slipped out to sea. Derby had been ordered to keep his trip a secret from everybody on earth. His crew found out where they were going only when they were well on their way.
 

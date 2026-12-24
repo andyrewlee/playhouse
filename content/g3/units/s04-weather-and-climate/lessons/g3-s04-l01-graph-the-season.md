@@ -91,7 +91,7 @@ In 1930, an 18-year-old farmer named Richard Hendrickson went outside at his far
 
 The next day he did it again.
 
-His family raised cows and thousands of chickens, and weather matters to a farmer. A writer who had a weather station of his own had shown him how to take the measurements. He was a volunteer, which means that nobody paid him. At 8 in the morning and 8 at night he would go out, look at the sky, read the temperature, and check the wind and the rain. Then he sent in what he had seen.
+His family raised cows and thousands of chickens, and weather matters to a farmer. A writer who had a weather station of his own had shown him how to take the measurements. He was a volunteer, which means that nobody paid him. Twice a day he would go out, look at the sky, read the temperature, and check the wind and the rain. Then he sent in what he had seen.
 
 He did this in snow and in heat waves. He did it through 14 presidents. He grew old, and still he went out to look. Nearly every day, for more than 80 years, he wrote it down.
 

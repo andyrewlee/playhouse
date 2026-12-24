@@ -199,3 +199,4 @@ Your home is full of slow reactions: bike chains rusting, bananas browning, silv
 - Frequently Asked Questions, Statue of Liberty National Monument, National Park Service, https://www.nps.gov/stli/faqs.htm
 - The Statue of Liberty Still Stands Tall, Thanks to Science, National Institute of Standards and Technology, https://www.nist.gov/nist-time-capsule/fixed-life-nist-help/statue-liberty-still-stands-tall-thanks-science
 - Rusted Out and Blown Up, American Physical Society, https://www.aps.org/learning-resources/rusted-out-blown-up
+- Why the Statue of Liberty Is Green, History, https://www.history.com/articles/statue-of-liberty-green-color-change

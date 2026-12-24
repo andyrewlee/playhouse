@@ -22,7 +22,7 @@ Do the check after lesson 7, over two sittings of about 30 minutes. Sit side by 
 
 *An article written for this check. It is a secondary source.*
 
-For centuries, a ship sailing from New York to San Francisco had to go all the way around the southern tip of South America. Yet at Panama, the Atlantic and Pacific oceans are separated only by an isthmus, a narrow strip of land that joins two larger pieces of land. There it is only about 50 miles wide. People had long dreamed of cutting a canal through it.
+Until 1914, a ship sailing from New York to San Francisco had to go all the way around the southern tip of South America. Yet at Panama, the Atlantic and Pacific oceans are separated only by an isthmus, a narrow strip of land that joins two larger pieces of land. There it is only about 50 miles wide. People had long dreamed of cutting a canal through it.
 
 #### Two tries
 
@@ -52,7 +52,7 @@ Making a treaty takes several steps. First, the leaders of the two countries agr
 
 ### Table: New York to San Francisco by sea
 
-| Route | About how far |
+| Route | About how far (in nautical miles, the miles used at sea) |
 | --- | --- |
 | Around the southern tip of South America | 13,000 miles |
 | Through the Panama Canal | 5,200 miles |
