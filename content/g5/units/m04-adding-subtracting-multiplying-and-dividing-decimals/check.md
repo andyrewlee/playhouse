@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 6, on a day when your child is rested. It takes about 25 minutes, one-on-one, and can be split over two days.
+Do the check after lesson 6, on a day when your child is rested. It takes about 35 minutes, one-on-one, and works well split over two days (items 1 to 5, then items 6 to 10).
 
 - Call it a game: "Let's see how well you can work with decimals now."
 - Have grid paper, a pencil, two hundredths grids, the place-value disks and some coins on the table. Write each problem on paper for your child, across the page, so that lining up the places is part of the job. Your child may use disks, coins, a grid or a drawing for any item.
