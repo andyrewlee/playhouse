@@ -105,7 +105,7 @@
       {
         "type": "choose",
         "say": "Which detail best develops this fact: a frog's back legs are strong?",
-        "options": [{"text": "They help a frog jump far and swim fast."}, {"text": "Ponds can be muddy."}, {"text": "Some people keep fish as pets."}],
+        "options": [{"text": "They help a frog jump far and swim fast."}, {"text": "Frogs lay their eggs in water."}, {"text": "Most frogs have smooth, wet skin."}],
         "answer": 0,
         "hints": [
           "A detail tells more about the same fact. Which one is about a frog's legs?",
@@ -115,8 +115,8 @@
       },
       {
         "type": "choose",
-        "say": "The sentence is: the tadpole goes through metamorphosis. Which word should the writer define for the reader?",
-        "options": [{"text": "the"}, {"text": "goes"}, {"text": "metamorphosis"}],
+        "say": "The sentence is: a young frog goes through metamorphosis as it grows. Which word should the writer define for the reader?",
+        "options": [{"text": "young"}, {"text": "grows"}, {"text": "metamorphosis"}],
         "answer": 2,
         "hints": [
           "Which word would a reader who is new to frogs not know?",

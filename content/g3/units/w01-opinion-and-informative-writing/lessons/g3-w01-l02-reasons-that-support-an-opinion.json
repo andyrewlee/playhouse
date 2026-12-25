@@ -81,7 +81,7 @@
       {
         "type": "choose",
         "say": "The opinion is: our family should walk to the park on Saturdays. Which is the strongest reason?",
-        "options": [{"text": "Because I want to."}, {"text": "The park has a name."}, {"text": "Walking gives us exercise and fresh air."}],
+        "options": [{"text": "Because I want to."}, {"text": "The park is a great place."}, {"text": "Walking gives us exercise and fresh air."}],
         "answer": 2,
         "hints": [
           "A strong reason would make sense to someone else, not just to you. Which one would convince a grown-up?",
@@ -142,7 +142,7 @@
       {
         "type": "choose",
         "say": "The opinion is: every kid should learn to ride a bike. Which example best backs up the reason that biking is good exercise?",
-        "options": [{"text": "A ride around the block gets your heart pumping and your legs working."}, {"text": "Bikes come in many colors."}, {"text": "My cousin has a bike."}],
+        "options": [{"text": "A ride around the block gets your heart pumping and your legs working."}, {"text": "A bike is faster than walking."}, {"text": "My cousin has a bike."}],
         "answer": 0,
         "hints": [
           "The reason is about exercise. Which example is about your body?",

@@ -137,18 +137,18 @@
       {
         "type": "choose",
         "say": "Which plan fits the opinion: our class should get a fish tank?",
-        "options": [{"text": "Fish are calm to watch. We would learn to care for animals. A tank is quiet."}, {"text": "I like the color blue. The playground is big. Lunch is at noon."}, {"text": "Fish need water."}],
+        "options": [{"text": "Fish are calm to watch. We would learn to care for animals. A tank is quiet."}, {"text": "Fish are the best. Fish are great. A fish tank is a good idea."}, {"text": "Fish live in water. Some fish are orange. Fish have fins."}],
         "answer": 0,
         "hints": [
-          "A plan lists reasons that tell why. Which list is all about the fish tank?",
-          "Read each list after the words: we should get a fish tank because. Which one makes sense?"
+          "A plan lists reasons that tell why. One list only says the opinion again, and one only gives facts about fish.",
+          "Read each list after the words: we should get a fish tank because. Which one would convince a teacher?"
         ],
         "praise": "Yes. Each bullet is a reason about the fish tank, and each one can become its own paragraph."
       },
       {
         "type": "choose",
         "say": "Which sentence introduces a book and states an opinion about it?",
-        "options": [{"text": "I read a book last week."}, {"text": "Cats like to sleep in the sun."}, {"text": "In Pip and the Storm, a shy cat helps save a boat, and I think it's the best story about courage I have read."}],
+        "options": [{"text": "I read a book last week."}, {"text": "This book is about a cat and a storm."}, {"text": "In Pip and the Storm, a shy cat helps save a boat, and I think it's the best story about courage I have read."}],
         "answer": 2,
         "hints": [
           "An introduction about a text names the book. Which sentence gives a title?",

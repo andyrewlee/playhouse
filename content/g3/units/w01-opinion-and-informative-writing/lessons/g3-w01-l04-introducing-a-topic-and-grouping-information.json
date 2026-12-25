@@ -126,7 +126,7 @@
       {
         "type": "choose",
         "say": "You are writing about the parts of a plant. Which illustration would help your reader most?",
-        "options": [{"text": "A drawing of a plant with the roots, stem, leaves and flower labeled"}, {"text": "A drawing of your best friend"}, {"text": "A drawing of a race car"}],
+        "options": [{"text": "A drawing of a plant with the roots, stem, leaves and flower labeled"}, {"text": "A drawing of a smiling flower with no labels"}, {"text": "A drawing of a big garden full of flowers"}],
         "answer": 0,
         "hints": [
           "A helpful picture shows what the words teach. What is the piece about?",

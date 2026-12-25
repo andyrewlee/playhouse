@@ -146,7 +146,7 @@
       {
         "type": "choose",
         "say": "Which is the best concluding section for a piece about an octopus's body and how it stays safe?",
-        "options": [{"text": "Also, sharks have lots of teeth."}, {"text": "Octopuses have eight arms."}, {"text": "With their soft bodies, three hearts and clever tricks for hiding, octopuses are some of the most surprising animals in the sea."}],
+        "options": [{"text": "Also, some octopuses can open a jar."}, {"text": "Octopuses have eight arms."}, {"text": "With their soft bodies, three hearts and clever tricks for hiding, octopuses are some of the most surprising animals in the sea."}],
         "answer": 2,
         "hints": [
           "A conclusion wraps up the main ideas. Which one talks about both the body and staying safe?",
