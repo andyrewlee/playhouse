@@ -20,6 +20,10 @@ describe("guides shared between levels", () => {
 			expect(read(level, file)).toContain("Word work")
 		}
 	})
+	test("When reading is slow to come is another page from Grade 4 on, the same to Grade 8", () => {
+		const file = "when-reading-is-slow.md"
+		for (const level of ["g5", "g6", "g7", "g8"]) expect(read(level, file)).toBe(read("g4", file))
+	})
 	test("Handwriting and typing is the same in Grades 1 to 5", () => {
 		const file = "handwriting-and-typing.md"
 		for (const level of ["g2", "g3", "g4", "g5"]) expect(read(level, file)).toBe(read("g1", file))

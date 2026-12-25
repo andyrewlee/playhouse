@@ -36,6 +36,8 @@ Few children are in the same grade in everything. In Settings, under "Each subje
 
 - **Ahead.** Don't skip units because the work looks easy. Give the unit check first. If your child gets nearly all of it, go on to the next unit. When this year's units are done, move that subject up a grade.
 - **Behind.** Moving one subject down a grade is not a failure, and your child doesn't need to be told a number. Find the last thing that feels easy, start there, and go every day.
+- **Behind in reading.** Before you move anything, look at "When reading is slow to come" in this guide. It helps you find out which part is hard, and what to do about that part.
+- **Ahead in reading.** Often only the reading is ahead, not the writing. Then keep this grade's lessons, and put the extra time into longer and harder books: the ones on the Books, art and music page without "Start here", and after those, whatever a librarian suggests. Read the note beside a book first. A book can be easy to read and still be too old for them.
 
 ## Other children
 
