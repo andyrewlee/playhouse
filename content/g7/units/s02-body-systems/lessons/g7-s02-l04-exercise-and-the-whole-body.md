@@ -28,14 +28,14 @@ About 5 minutes.
 - A clear space for exercise, a timer, water to drink, and comfortable clothes.
 - Paper with a table: rest, just after, 1 minute, 2, 3, 4 and 5 minutes; and two columns, beats and breaths.
 - Practice finding a pulse: two fingers (not the thumb) on the inside of the wrist below the thumb, or gently on one side of the neck. If you lose it, press more lightly, or put a flat hand or an ear on the left side of the chest and count there.
-- **Safety:** anyone with a heart or breathing problem, or who is unwell, should follow their doctor's advice. Walking on the spot gives good data too. Stop at once for chest pain, dizziness or trouble breathing.
+- **Safety:** anyone with a heart or breathing problem, or who is unwell, should follow their doctor's advice. Walking on the spot, or fast arm circles in a chair, gives good data too. So does your own body, with your child taking every number. Stop at once for chest pain, dizziness or trouble breathing.
 
 ## Questions to ask
 
 - **Warm-up:** "Put a hand on your chest. What is it doing, and who is it doing it for?"
 - **Ask, don't tell:** "What do you think will change most: your heartbeat or your breathing?" "Why doesn't everything go back to normal the moment you stop?" "Which systems are we *not* measuring?"
 - **If your child is stuck:** Start from one muscle cell. "What does it need more of right now? Who brings that? Who tells them to hurry?"
-- **When they get it right:** "What if the heart sped up but the lungs didn't?" "Show me on the graph where your body is still paying for the run."
+- **When they get it right:** "What if the heart sped up but the lungs didn't?" "Show me on the graph where the body is still paying for the exercise."
 - **Come back to it:** After a climb or a race: "What's your pulse? What was it in our test? What does that tell you?"
 
 ## Day 1: Explore
@@ -66,11 +66,11 @@ About 5 minutes.
 
 ### Step 4. Test: two minutes flat out (15 min)
 
-**Do:** Your child does jumping jacks or runs on the spot for 2 minutes, as hard as they safely can. Count the pulse for 15 seconds straight away, then at 1, 2, 3, 4 and 5 minutes. You count breaths for the other half of each minute. Write down any sweat, how warm the skin feels and how the legs feel.
+**Do:** Your child does jumping jacks, runs on the spot or makes fast, big arm circles in a chair for 2 minutes, as hard as they safely can. Count the pulse for 15 seconds straight away, then at 1, 2, 3, 4 and 5 minutes. You count breaths for the other half of each minute. Write down any sweat, how warm the skin feels and how the muscles feel.
 
 **Say:** "Don't tell me you're tired. Tell me what you can *see and feel* changing."
 
-**Your child:** The pulse often reaches 140 to 180, drops fast in the first minute, then more slowly. If they lose count, write a gap and carry on. A gap is better than an invented number.
+**Your child:** The pulse often reaches 140 to 180, drops fast in the first minute, then more slowly. With the arms alone it often climbs less, and the line has the same shape. If they lose count, write a gap and carry on. A gap is better than an invented number.
 
 ### Step 5. Record: the real line (12 min)
 
@@ -104,7 +104,7 @@ It was a study of only five people, all of them young men, and so small a group 
 
 There is one place where people live almost as if they were in bed, and that is in space. On the International Space Station the legs have no weight to hold up, and the heart doesn't have to push blood uphill, so the results are similar to those in Dallas. Muscles weaken, and bones that carry weight on Earth lose about 1 percent of their density each month if nothing is done. To prevent this, astronauts exercise for about two hours a day, strapped to a treadmill or pulling against a machine.
 
-A bed in Texas and a station in orbit seem to have little in common, and yet they lead to the same conclusion. Your heart, your muscles and your bones aren't finished objects. A steel beam doesn't become stronger because it carries a load, but living organs are made of cells that build more when there is work to do and less when there isn't. This can look like a weakness, although it is also what makes training possible. When you ran on the spot this week, every system in you sped up to serve the muscles, and if you do that often, those systems adapt, so that next time they will be ready.
+A bed in Texas and a station in orbit seem to have little in common, and yet they lead to the same conclusion. Your heart, your muscles and your bones aren't finished objects. A steel beam doesn't become stronger because it carries a load, but living organs are made of cells that build more when there is work to do and less when there isn't. This can look like a weakness, although it is also what makes training possible. When you exercised this week, every system in you sped up to serve the muscles, and if you do that often, those systems adapt, so that next time they will be ready.
 
 ## Day 2: Read and explain
 
@@ -138,13 +138,13 @@ A bed in Texas and a station in orbit seem to have little in common, and yet the
 
 **Say:** "Convince someone who thinks exercise is only about muscles."
 
-**Your child:** May list numbers without saying what they show. Ask, "Your pulse went from 80 to 160. So what? What did that do for your legs?"
+**Your child:** May list numbers without saying what they show. Ask, "Your pulse went from 80 to 160. So what? What did that do for your muscles?"
 
 ## Day 3: Show what you know
 
 Put the graph and the web of arrows away. Your child may measure their pulse again if they want to check something.
 
-1. Name three body systems that change when you run, and say what each one does differently.
+1. Name three body systems that change when you exercise, and say what each one does differently.
 2. Why do muscle cells need more blood when you exercise? Name two things that the blood brings and one that it takes away.
 3. Here is Sami's pulse in beats per minute: rest 76; just after exercise 164; 1 minute 128; 2 minutes 106; 3 minutes 94; 4 minutes 86; 5 minutes 80. Graph it.
 4. In which minute did Sami's pulse fall most? By how much?
@@ -188,7 +188,7 @@ Put the graph and the web of arrows away. Your child may measure their pulse aga
 
 **You need:** a timer, 10 coins each, 6 slips of paper
 
-Write a 30-second challenge on each slip: *star jumps; stand on one leg; wall sit; slow deep breaths; march on the spot; sit and imagine a race*. Everyone measures and writes down their resting pulse. On your turn, draw a slip, then predict your pulse just afterward and bet 1 to 4 coins that you'll be within 8 beats of it. Do the challenge. The others count your pulse. If you're within 8, you win the same number of coins from the middle (start with 20 there). If not, you pay. Rest until you're back near your resting pulse before the next round. After three turns each, most coins wins. Betting high only makes sense if you know your own body.
+Write a 30-second challenge on each slip: *star jumps; stand on one leg; wall sit; slow deep breaths; march on the spot; sit and imagine a race*. Everyone measures and writes down their resting pulse. On your turn, draw a slip, then predict your pulse just afterward and bet 1 to 4 coins that you'll be within 8 beats of it. Do the challenge, on your feet or with your arms in a chair. The others count your pulse. If you're within 8, you win the same number of coins from the middle (start with 20 there). If not, you pay. Rest until you're back near your resting pulse before the next round. After three turns each, most coins wins. Betting high only makes sense if you know your own body.
 
 ## Connect to life
 

@@ -11,7 +11,7 @@
   "sessions": 3,
   "materials": [
     "A timer or clock that shows seconds",
-    "Space to jump or run on the spot, and water to drink",
+    "Space to move, a chair, and water to drink",
     "Graph paper or ruled paper and two colors of pencil",
     "Coins (10 each and 20 for the middle) and 6 slips of paper"
   ],
@@ -26,9 +26,9 @@
   "checks": [
     {
       "id": "g7-s02-l04-c1",
-      "prompt": "Say: 'You ran up the stairs. Tell me what your lungs, heart, nerves and skin each did for your leg muscles.'",
+      "prompt": "Say: 'Pretend someone has just run up the stairs. Tell me what their lungs, heart, nerves and skin each did for their leg muscles.'",
       "lookFor": "Lungs took in more oxygen and let out carbon dioxide; the heart moved blood faster; nerves signaled the muscles and sped things up; the skin got rid of heat.",
-      "ifNotYet": "Run up the stairs together, then draw the web of arrows with 'muscle cell' in the middle. Label every arrow with what is passed on.",
+      "ifNotYet": "Do something together that makes you both breathe hard, then draw the web of arrows with 'muscle cell' in the middle. Label every arrow with what is passed on.",
       "standards": ["MS-LS1-3"],
       "milestone": "Argues with evidence that the body is a system of smaller systems."
     },
@@ -48,7 +48,7 @@
         "title": "Exercise and the whole body",
         "instructions_parent": "Put the graph and the web of arrows away. In 6, every arrow should have a label.",
         "items": [
-          { "type": "problem", "text": "Name three body systems that change when you run, and say what each one does differently.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Name three body systems that change when you exercise, and say what each one does differently.", "answer": "lines", "lines": 3 },
           { "type": "problem", "text": "Why do muscle cells need more blood when you exercise? Name two things that the blood brings and one that it takes away.", "answer": "lines", "lines": 3 },
           { "type": "problem", "text": "Here is Sami's pulse in beats per minute. Graph it.", "visual": [{"kind": "table", "rows": [["Rest", "Just after", "1 min", "2 min", "3 min", "4 min", "5 min"], ["76", "164", "128", "106", "94", "86", "80"]]}, {"kind": "grid", "rows": 10, "cols": 14, "cell": 0.27}], "answer": "none" },
           { "type": "problem", "text": "In which minute did Sami's pulse fall most? By how much?", "answer": "lines", "lines": 1 },
@@ -63,7 +63,7 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      { "type": "show", "say": "When you run, your whole body changes what it's doing. Who does what?", "show": [{ "text": "heart" }, { "text": "lungs" }, { "text": "nerves" }, { "text": "skin" }] },
+      { "type": "show", "say": "When you exercise, your whole body changes what it's doing. Who does what?", "show": [{ "text": "heart" }, { "text": "lungs" }, { "text": "nerves" }, { "text": "skin" }] },
       {
         "type": "place",
         "say": "What does each one do for a hard-working leg muscle?",
@@ -82,12 +82,12 @@
       },
       {
         "type": "choose",
-        "say": "Your pulse goes from 80 to 160 when you run. What does that do for a muscle cell?",
+        "say": "Your pulse goes from 80 to 160 when you exercise. What does that do for a muscle cell?",
         "options": [{"text": "It gives the cell twice as much blood, and the cell stores it for later."}, {"text": "It makes the cell twice as big."}, {"text": "It brings sugar and oxygen, and takes carbon dioxide away, more often."}, {"text": "It cools the cell so that it can rest."}],
         "answer": 2,
         "hints": [
           "What does blood carry to a cell, and what does it carry off?",
-          "What does the cell use up faster when you run?"
+          "What does the cell use up faster when you exercise?"
         ]
       },
       {

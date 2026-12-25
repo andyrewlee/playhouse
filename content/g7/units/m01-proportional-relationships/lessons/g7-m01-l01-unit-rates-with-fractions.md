@@ -158,7 +158,7 @@ Write these 12 runner cards, without the speeds in brackets, which are for you: 
 
 **You need:** a school running track (one lap is about 1/4 mile) or a measured sidewalk, a phone stopwatch, paper
 
-At the track, your child walks half a lap (about 1/8 mile) while you time it, then jogs half a lap. They write each trial as a fraction rate, such as 1/8 mile in 2 1/2 minutes, then find miles per minute ((1/8) ÷ (5/2) = 1/20) and multiply by 60 for miles per hour (3). Compare the walk and the jog, then predict how long a full mile would take at the jogging speed and check the prediction on the next visit.
+At the track, your child walks or rolls half a lap (about 1/8 mile) while you time it, then does half a lap faster. Or you go, and they time you. They write each trial as a fraction rate, such as 1/8 mile in 2 1/2 minutes, then find miles per minute ((1/8) ÷ (5/2) = 1/20) and multiply by 60 for miles per hour (3). Compare the slow half lap and the fast one, then predict how long a full mile would take at the fast speed and check the prediction on the next visit.
 
 ## Connect to life
 
