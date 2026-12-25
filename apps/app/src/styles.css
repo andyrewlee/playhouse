@@ -2133,6 +2133,10 @@
 		border-radius: 0 !important;
 		box-shadow: none !important;
 	}
+	/* School records: the Remove column isn't printed, so its empty heading isn't either */
+	main thead th:empty:last-child {
+		display: none;
+	}
 }
 
 /* The three answers to a check are tapped with a child on the other arm: tall enough for a thumb. */
