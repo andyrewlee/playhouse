@@ -23,7 +23,7 @@ People change places, too. The Haudenosaunee cleared forest for fields of corn, 
 About 10 minutes.
 
 - 8 straws, chopsticks or thin sticks, and rubber bands or tape.
-- A dish towel, a paper bag to tear, scissors.
+- A dish towel.
 - A small toy to live in the home.
 - A fan, or something to wave for wind.
 - Two paper cups, two ice cubes, a thick towel and one sheet of paper.
@@ -175,7 +175,7 @@ Take away the slips, sticks and drawings. If your child wants to sketch while th
 
 **You need:** 15 cards, a die
 
-Make 6 material cards: *hides, elm bark, clay, cedar boards, snow, grass*. Make 5 need cards: *stay cool, stay warm, move often, keep out rain, fit many cousins*. Make 4 place cards: *grassland, forest, dry valley, rainy coast*. Put a place in the middle. Each player gets 2 material cards and 1 need card, and the rest wait in two piles. On your turn, either swap one card, or lay down a material and a need and say how they make a good home in this place. The other player rolls the die and names a problem: *1 or 2, a storm; 3 or 4, a heat wave; 5 or 6, more family comes*. If you can answer it with what you've laid down, score 2. If not, score 1. Replace the cards you used and change the place. First to 6 wins. Is it better to wait for the right card, or make the most of the ones you have?
+Make 6 material cards: *hides, elm bark, clay, cedar boards, snow, grass*. Make 5 need cards: *stay cool, stay warm, move often, keep out rain, fit many cousins*. Make 4 place cards: *grassland, forest, dry valley, rainy coast*. Put a place in the middle. Each player gets 2 material cards and 1 need card, and the rest wait in two piles. On your turn, either swap one card, or lay down a material and a need and say how they make a good home in this place. The other player rolls the die and names a problem: *1 or 2, a storm; 3 or 4, a heat wave; 5 or 6, more family comes*. If you can answer it with what you've laid down, score 2. If not, score 1. Put the cards you used at the bottom of their piles, draw new ones and change the place. First to 6 wins. Is it better to wait for the right card, or make the most of the ones you have?
 
 ### Mud Works (10 min)
 

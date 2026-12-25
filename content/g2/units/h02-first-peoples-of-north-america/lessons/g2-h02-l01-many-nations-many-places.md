@@ -178,7 +178,7 @@ Put the jar, map and passage away. Let your child look out the window and think 
 
 ### Wise About This Place (15 min)
 
-**You need:** 12 cards, a die, paper, a pencil
+**You need:** 12 cards, paper, a pencil
 
 Write six place cards: *dry sand, thick forest, seacoast, grassland, frozen north, river valley*. Write six skill cards: *finding water, building boats, storing food, following animals, planting seeds, staying warm*. Lay the skill cards face up and the places face down. On your turn, flip a place, then take one skill you'd most want there and say why. If nobody doubts you, you get 1 point. But the other player may say "Doubt it!" and give a better reason for a different skill. If you both agree the challenger's reason is stronger, they get the point; if not, you get 2. After six turns, the higher score wins. The choice is between a safe reason and a surprising one worth arguing for.
 
