@@ -111,8 +111,8 @@
         "options": [{"picture": "hat"}, {"picture": "cap"}, {"picture": "cat"}],
         "answer": 0,
         "hints": [
-          "What sound does the vowel make?",
-          "Can you start at the first letter and slide the sounds together?"
+          "What sound does the first letter make?",
+          "Start at the first letter and slide the sounds together."
         ]
       },
       {
@@ -122,8 +122,8 @@
         "options": [{"picture": "can"}, {"picture": "fan"}, {"picture": "pan"}],
         "answer": 2,
         "hints": [
-          "What sound does the vowel make?",
-          "Can you start at the first letter and slide the sounds together?"
+          "What sound does the first letter make?",
+          "Start at the first letter and slide the sounds together."
         ]
       },
       {
@@ -134,7 +134,7 @@
         "answer": 1,
         "hints": [
           "What is the first letter of each word?",
-          "Can you look for t at the start and e at the end?"
+          "Look for t at the start and e at the end."
         ]
       },
       {
@@ -145,7 +145,7 @@
         "answer": 3,
         "hints": [
           "What is the first letter of each word?",
-          "Can you look for s at the start and e at the end?"
+          "Look for s at the start and e at the end."
         ]
       },
       {
@@ -154,7 +154,7 @@
         "word": "I",
         "options": [{"text": "a"}, {"text": "I"}, {"text": "the"}, {"text": "see"}],
         "answer": 1,
-        "hints": ["How many letters does the word have?", "Can you find the word that is just one big letter?"]
+        "hints": ["How many letters does the word have?", "Find the word that is just one big letter."]
       },
       {
         "type": "read-word",
@@ -162,7 +162,7 @@
         "word": "a",
         "options": [{"text": "I"}, {"text": "a"}, {"text": "at"}, {"text": "the"}],
         "answer": 1,
-        "hints": ["How many letters does the word have?", "Can you find the word that is just one small letter?"]
+        "hints": ["How many letters does the word have?", "Find the word that is just one small letter."]
       },
       {
         "type": "sort",
@@ -171,7 +171,7 @@
         "items": [{"text": "The", "bin": 0}, {"text": "See", "bin": 1}, {"letter": "A", "bin": 2}],
         "hints": [
           "What letters come after the first one?",
-          "Can you find the word with the same letters in the same order?"
+          "Find the word with the same letters in the same order."
         ]
       },
       {
@@ -181,7 +181,7 @@
         "items": [{"text": "Cat", "bin": 0}, {"text": "The", "bin": 1}, {"text": "Map", "bin": 2}],
         "hints": [
           "What letters come after the first one?",
-          "Can you find the word with the same letters in the same order?"
+          "Find the word with the same letters in the same order."
         ]
       },
       {
@@ -191,7 +191,7 @@
         "items": [{"text": "See", "bin": 0}, {"text": "Hat", "bin": 1}, {"letter": "A", "bin": 2}],
         "hints": [
           "What letters come after the first one?",
-          "Can you find the word with the same letters in the same order?"
+          "Find the word with the same letters in the same order."
         ]
       },
       {
@@ -206,7 +206,7 @@
         "answer": 0,
         "hints": [
           "What did you see?",
-          "Can you read the last word of each sentence?"
+          "Read the last word of each sentence."
         ]
       },
       {
@@ -221,7 +221,7 @@
         "answer": 1,
         "hints": [
           "What did you see?",
-          "Can you read the last word of each sentence?"
+          "Read the last word of each sentence."
         ]
       },
       {
@@ -240,7 +240,7 @@
         "answer": 2,
         "hints": [
           "What did you see?",
-          "Can you read the last word of each sentence?"
+          "Read the last word of each sentence."
         ]
       },
       {
@@ -255,7 +255,7 @@
         "answer": 0,
         "hints": [
           "What did you see?",
-          "Can you read the last word of each sentence?"
+          "Read the last word of each sentence."
         ]
       },
       {
@@ -266,7 +266,7 @@
         "answer": 1,
         "hints": [
           "What is the first letter of each word?",
-          "Can you look for t at the start and e at the end?"
+          "Look for t at the start and e at the end."
         ]
       },
       {
@@ -277,7 +277,7 @@
         "answer": 3,
         "hints": [
           "What is the first letter of each word?",
-          "Can you look for s at the start and e at the end?"
+          "Look for s at the start and e at the end."
         ]
       },
       {

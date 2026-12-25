@@ -101,7 +101,7 @@
         "answer": 1,
         "hints": [
           "What is the first letter of each word?",
-          "Can you look for l at the start and e at the end?"
+          "Look for l at the start and e at the end."
         ]
       },
       {
@@ -112,7 +112,7 @@
         "answer": 1,
         "hints": [
           "What is the first letter of each word?",
-          "Can you look for i at the start and s at the end?"
+          "Look for i at the start and s at the end."
         ]
       },
       {
@@ -122,8 +122,8 @@
         "options": [{"picture": "pig"}, {"picture": "pin"}, {"picture": "bag"}],
         "answer": 0,
         "hints": [
-          "What sound does the vowel make?",
-          "Can you start at the first letter and slide the sounds together?"
+          "What sound does the first letter make?",
+          "Start at the first letter and slide the sounds together."
         ]
       },
       {
@@ -133,8 +133,8 @@
         "options": [{"picture": "dog"}, {"picture": "dig"}, {"picture": "sit"}],
         "answer": 1,
         "hints": [
-          "What sound does the vowel make?",
-          "Can you start at the first letter and slide the sounds together?"
+          "What sound does the first letter make?",
+          "Start at the first letter and slide the sounds together."
         ]
       },
       {
@@ -144,8 +144,8 @@
         "options": [{"picture": "map"}, {"picture": "nap"}, {"picture": "cap"}],
         "answer": 1,
         "hints": [
-          "What sound does the vowel make?",
-          "Can you start at the first letter and slide the sounds together?"
+          "What sound does the first letter make?",
+          "Start at the first letter and slide the sounds together."
         ]
       },
       {
@@ -155,8 +155,8 @@
         "options": [{"picture": "sit"}, {"picture": "six"}, {"picture": "sad"}],
         "answer": 0,
         "hints": [
-          "What sound does the vowel make?",
-          "Can you start at the first letter and slide the sounds together?"
+          "What sound does the middle letter make?",
+          "Start at the first letter and slide the sounds together."
         ]
       },
       {
@@ -166,8 +166,8 @@
         "options": [{"picture": "cap"}, {"picture": "bat"}, {"picture": "cat"}],
         "answer": 2,
         "hints": [
-          "What sound does the vowel make?",
-          "Can you start at the first letter and slide the sounds together?"
+          "What sound does the first letter make?",
+          "Start at the first letter and slide the sounds together."
         ]
       },
       {
@@ -226,8 +226,8 @@
         "options": [{"text": "a pit"}, {"text": "a cat"}, {"text": "a map"}],
         "answer": 0,
         "hints": [
-          "What happened in that part of the book?",
-          "Can you find that page and read it again?"
+          "Which page of the book tells about that?",
+          "Find that page and read it again."
         ]
       },
       {
@@ -236,8 +236,8 @@
         "options": [{"picture": "dog"}, {"picture": "cat"}, {"picture": "pig"}],
         "answer": 1,
         "hints": [
-          "What happened in that part of the book?",
-          "Can you find that page and read it again?"
+          "Which page of the book tells about that?",
+          "Find that page and read it again."
         ]
       },
       {
@@ -246,8 +246,8 @@
         "options": [{"picture": "run"}, {"picture": "nap"}, {"picture": "swim"}],
         "answer": 1,
         "hints": [
-          "What happened in that part of the book?",
-          "Can you find that page and read it again?"
+          "Which page of the book tells about that?",
+          "Find that page and read it again."
         ]
       },
       {

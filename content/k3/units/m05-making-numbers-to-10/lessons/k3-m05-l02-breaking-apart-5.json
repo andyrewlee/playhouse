@@ -90,8 +90,8 @@
         "item": "counter",
         "twoColor": true,
         "hints": [
-          "How many red did you put in?",
-          "Can you add yellow, and stop when you say 5?"
+          "How many red and yellow are there in all?",
+          "Count the red first, then add yellow until you say 5."
         ]
       },
       {
@@ -107,7 +107,7 @@
         "picture": "teddy",
         "hints": [
           "How many are there in all?",
-          "Can you hold up 3 fingers and count on to 5, one finger for each number?"
+          "Hold up 3 fingers, then put up more until you have 5."
         ]
       },
       {
@@ -123,7 +123,7 @@
         "picture": "teddy",
         "hints": [
           "How many are there in all?",
-          "Can you hold up 4 fingers and count on to 5, one finger for each number?"
+          "Hold up 4 fingers, then put up more until you have 5."
         ]
       },
       {
@@ -139,7 +139,7 @@
         "picture": "teddy",
         "hints": [
           "How many are there in all?",
-          "Zero means no fingers yet, so can you count up to 5?"
+          "Zero means no fingers yet, so put up fingers until you have 5."
         ]
       },
       {
@@ -155,7 +155,7 @@
         "picture": "teddy",
         "hints": [
           "How many are there in all?",
-          "Can you hold up 2 fingers and count on to 5, one finger for each number?"
+          "Hold up 2 fingers, then put up more until you have 5."
         ]
       },
       {
@@ -165,7 +165,7 @@
         "answer": 0,
         "hints": [
           "How many does the first pair make?",
-          "Can you show each pair on your fingers and count them all?"
+          "Show each pair on your fingers and count them all."
         ]
       },
       {
@@ -175,7 +175,7 @@
         "answer": 1,
         "hints": [
           "How many does the first pair make?",
-          "Can you show each pair on your fingers and count them all?"
+          "Show each pair on your fingers and count them all."
         ]
       },
       {

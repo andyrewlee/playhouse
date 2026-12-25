@@ -171,7 +171,7 @@
         "grid": {"size": 3, "start": {"row": 0, "col": 0}, "goal": {"row": 2, "col": 0}},
         "hints": [
           "Which way is the carrot from the bunny?",
-          "Can you count the squares from the bunny to the carrot?"
+          "Count the squares from the bunny to the carrot."
         ]
       },
       {
@@ -185,7 +185,7 @@
         },
         "hints": [
           "Where is the rock?",
-          "Can you leave the bunny's row before the rock, and come back to it at the end?"
+          "Leave the bunny's row before the rock, and come back to it at the end."
         ]
       },
       {

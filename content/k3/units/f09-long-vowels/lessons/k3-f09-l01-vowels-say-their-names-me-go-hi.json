@@ -97,8 +97,8 @@
         "options": [{"picture": "bed"}, {"picture": "wig"}, {"picture": "web"}],
         "answer": 2,
         "hints": [
-          "What sound does the vowel make?",
-          "Can you start at the first letter and slide the sounds together?"
+          "What sound does the first letter make?",
+          "Start at the first letter and slide the sounds together."
         ]
       },
       {
@@ -108,8 +108,8 @@
         "options": [{"picture": "mop"}, {"picture": "map"}, {"picture": "top"}],
         "answer": 0,
         "hints": [
-          "What sound does the vowel make?",
-          "Can you start at the first letter and slide the sounds together?"
+          "What sound does the first letter make?",
+          "Start at the first letter and slide the sounds together."
         ]
       },
       {
@@ -118,8 +118,8 @@
         "options": [{"text": "got"}, {"text": "go"}, {"text": "dog"}],
         "answer": 1,
         "hints": [
-          "Is the vowel at the very end of the word?",
-          "What does a vowel say when it is last?"
+          "Which word has its vowel at the very end?",
+          "Find the word where the vowel is last and says its name."
         ]
       },
       {
@@ -128,8 +128,8 @@
         "options": [{"text": "he"}, {"text": "hen"}, {"text": "hot"}],
         "answer": 0,
         "hints": [
-          "Is the vowel at the very end of the word?",
-          "What does a vowel say when it is last?"
+          "Which word has its vowel at the very end?",
+          "Find the word where the vowel is last and says its name."
         ]
       },
       {
@@ -138,8 +138,8 @@
         "options": [{"text": "him"}, {"text": "hit"}, {"text": "hi"}],
         "answer": 2,
         "hints": [
-          "Is the vowel at the very end of the word?",
-          "What does a vowel say when it is last?"
+          "Which word has its vowel at the very end?",
+          "Find the word where the vowel is last and says its name."
         ]
       },
       {
@@ -148,8 +148,8 @@
         "options": [{"text": "sun"}, {"text": "so"}, {"text": "sit"}],
         "answer": 1,
         "hints": [
-          "Is the vowel at the very end of the word?",
-          "What does a vowel say when it is last?"
+          "Which word has its vowel at the very end?",
+          "Find the word where the vowel is last and says its name."
         ]
       },
       {
@@ -209,7 +209,7 @@
         "answer": 0,
         "hints": [
           "Is the vowel at the very end of the word?",
-          "What does a vowel say when it is last?"
+          "The vowel is last, so let it say its name."
         ]
       },
       {
@@ -219,8 +219,8 @@
         "options": [{"picture": "wave"}, {"picture": "hen"}, {"picture": "bed"}],
         "answer": 1,
         "hints": [
-          "What sound does the vowel make?",
-          "Can you start at the first letter and slide the sounds together?"
+          "What sound does the first letter make?",
+          "Start at the first letter and slide the sounds together."
         ]
       },
       {
@@ -231,7 +231,7 @@
         "answer": 0,
         "hints": [
           "Is the vowel at the very end of the word?",
-          "What does a vowel say when it is last?"
+          "The vowel is last, so let it say its name."
         ]
       },
       {
@@ -242,7 +242,7 @@
         "answer": 1,
         "hints": [
           "Is the vowel at the very end of the word?",
-          "What does a vowel say when it is last?"
+          "The vowel is last, so let it say its name."
         ]
       },
       {
@@ -253,7 +253,7 @@
         "answer": 0,
         "hints": [
           "Is the vowel at the very end of the word?",
-          "What does a vowel say when it is last?"
+          "The vowel is last, so let it say its name."
         ]
       },
       {

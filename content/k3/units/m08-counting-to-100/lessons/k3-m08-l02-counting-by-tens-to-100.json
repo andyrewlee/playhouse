@@ -118,7 +118,7 @@
         "options": [29, 30, 31],
         "hints": [
           "How much bigger is each number than the one before?",
-          "What is ten more than 20?"
+          "Count by tens out loud: what do you say after 20?"
         ]
       },
       {
@@ -131,7 +131,7 @@
         "options": [60, 61, 70],
         "hints": [
           "How much bigger is each number than the one before?",
-          "What is ten more than 50?"
+          "Count by tens out loud: what do you say after 50?"
         ]
       },
       {
@@ -144,7 +144,7 @@
         "options": [69, 70, 71],
         "hints": [
           "How much bigger is each number than the one before?",
-          "What is ten more than 60?"
+          "Count by tens out loud: what do you say after 60?"
         ]
       },
       {
@@ -157,7 +157,7 @@
         "options": [100, 101, 110],
         "hints": [
           "How much bigger is each number than the one before?",
-          "What is ten more than 90?"
+          "Count by tens out loud: what do you say after 90?"
         ]
       },
       {
@@ -170,7 +170,7 @@
         "options": [0, 10, 11],
         "hints": [
           "How much bigger is each number than the one before?",
-          "What is ten less than 20?"
+          "Count by tens out loud: what do you say just before 20?"
         ]
       },
       {
@@ -179,7 +179,7 @@
         "items": [{"numeral": 10}, {"numeral": 20}, {"numeral": 30}],
         "hints": [
           "Which one do you say first when you count by tens?",
-          "Can you count by tens out loud, and find each card as you say it?"
+          "Count by tens out loud, and find each card as you say it."
         ]
       },
       {
@@ -188,7 +188,7 @@
         "items": [{"numeral": 40}, {"numeral": 50}, {"numeral": 60}, {"numeral": 70}],
         "hints": [
           "Which one do you say first when you count by tens?",
-          "Can you count by tens out loud, and find each card as you say it?"
+          "Count by tens out loud, and find each card as you say it."
         ]
       },
       {
@@ -197,7 +197,7 @@
         "items": [{"numeral": 80}, {"numeral": 90}, {"numeral": 100}],
         "hints": [
           "Which one do you say first when you count by tens?",
-          "Can you count by tens out loud, and find each card as you say it?"
+          "Count by tens out loud, and find each card as you say it."
         ]
       },
       {
@@ -207,7 +207,7 @@
         "answer": 1,
         "hints": [
           "How many groups of ten are there?",
-          "Can you put up one finger for each group as you count by tens?"
+          "Put up one finger for each group as you count by tens."
         ]
       },
       {
@@ -217,7 +217,7 @@
         "answer": 0,
         "hints": [
           "How many groups of ten are there?",
-          "Can you put up one finger for each group as you count by tens?"
+          "Put up one finger for each group as you count by tens."
         ]
       },
       {
@@ -227,7 +227,7 @@
         "answer": 2,
         "hints": [
           "How many groups of ten are there?",
-          "Can you put up one finger for each group as you count by tens?"
+          "Put up one finger for each group as you count by tens."
         ]
       },
       {
@@ -237,7 +237,7 @@
         "loops": true,
         "hints": [
           "How many squares is it to the carrot?",
-          "Can you use a repeat block to do the same arrow 2 or 3 times?"
+          "Use a repeat block to do the same arrow 2 or 3 times."
         ]
       },
       {

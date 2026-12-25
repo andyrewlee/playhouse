@@ -100,7 +100,7 @@
         "arrangement": "scatter",
         "hints": [
           "Where will you start counting?",
-          "Can you touch each one once, starting on one side?"
+          "Touch each one once, starting on one side."
         ]
       },
       {
@@ -128,7 +128,7 @@
         "arrangement": "line",
         "hints": [
           "Can you touch each one once as you count?",
-          "Can you start at the first one and stop at the last one?"
+          "Start at the first one and keep counting until the last one."
         ]
       },
       {
@@ -156,7 +156,7 @@
         "arrangement": "dice",
         "hints": [
           "How many stars are in the corners?",
-          "Can you count the corners, then count on one more in the middle?"
+          "Count the corners, then count on one more in the middle."
         ]
       },
       {
@@ -203,8 +203,8 @@
         "missing": [0],
         "options": [0, 1, 2],
         "hints": [
-          "What number comes just before 1?",
-          "Can you count up out loud and stop just before 1?"
+          "What number do we say when there are none?",
+          "Count down from 3 like a rocket: what do you say last?"
         ]
       },
       {

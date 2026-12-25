@@ -100,7 +100,7 @@
         "word": "I",
         "options": [{"text": "a"}, {"text": "I"}, {"text": "the"}, {"text": "see"}],
         "answer": 1,
-        "hints": ["How many letters does the word have?", "Can you find the word that is just one big letter?"]
+        "hints": ["How many letters does the word have?", "Find the word that is just one big letter."]
       },
       {
         "type": "read-word",
@@ -108,7 +108,7 @@
         "word": "a",
         "options": [{"text": "I"}, {"text": "a"}, {"text": "at"}, {"text": "the"}],
         "answer": 1,
-        "hints": ["How many letters does the word have?", "Can you find the word that is just one small letter?"]
+        "hints": ["How many letters does the word have?", "Find the word that is just one small letter."]
       },
       {
         "type": "read-word",
@@ -118,7 +118,7 @@
         "answer": 1,
         "hints": [
           "What is the first letter of each word?",
-          "Can you look for l at the start and e at the end?"
+          "Look for l at the start and e at the end."
         ]
       },
       {
@@ -129,7 +129,7 @@
         "answer": 1,
         "hints": [
           "What is the first letter of each word?",
-          "Can you look for i at the start and s at the end?"
+          "Look for i at the start and s at the end."
         ]
       },
       {
@@ -140,7 +140,7 @@
         "answer": 2,
         "hints": [
           "What is the first letter of each word?",
-          "Can you look for t at the start and o at the end?"
+          "Look for t at the start and o at the end."
         ]
       },
       {
@@ -155,7 +155,7 @@
         ],
         "hints": [
           "What is the first letter of the word?",
-          "Can you find the word with all the same letters?"
+          "Find the word with all the same letters."
         ]
       },
       {
@@ -175,7 +175,7 @@
         "answer": 0,
         "hints": [
           "Which word names an animal or a thing?",
-          "Can you read that word again, sound by sound?"
+          "Read that word again, sound by sound."
         ]
       },
       {
@@ -186,7 +186,7 @@
         "answer": 1,
         "hints": [
           "Which word names an animal or a thing?",
-          "Can you read that word again, sound by sound?"
+          "Read that word again, sound by sound."
         ]
       },
       {
@@ -197,7 +197,7 @@
         "answer": 2,
         "hints": [
           "Which word names an animal or a thing?",
-          "Can you read that word again, sound by sound?"
+          "Read that word again, sound by sound."
         ]
       },
       {
@@ -208,7 +208,7 @@
         "answer": 1,
         "hints": [
           "What is the first letter of each word?",
-          "Can you look for a at the start and d at the end?"
+          "Look for a at the start and d at the end."
         ]
       },
       {
@@ -219,7 +219,7 @@
         "answer": 0,
         "hints": [
           "What is the first letter of each word?",
-          "Can you look for t at the start and e at the end?"
+          "Look for t at the start and e at the end."
         ]
       },
       {

@@ -97,7 +97,7 @@
         "answer": 1,
         "hints": [
           "Which group has some left over when you match them up?",
-          "Count each group: which number comes later?"
+          "Count each group: which number is bigger?"
         ]
       },
       {
@@ -107,7 +107,7 @@
         "answer": 1,
         "hints": [
           "Which group has some left over when you match them up?",
-          "Count each group: which number comes later?"
+          "Count each group: which number is bigger?"
         ]
       },
       {
@@ -117,7 +117,7 @@
         "answer": 0,
         "hints": [
           "Which group has some left over when you match them up?",
-          "Count each group: which number comes later?"
+          "Count each group: which number is bigger?"
         ]
       },
       {
@@ -127,7 +127,7 @@
         "answer": 1,
         "hints": [
           "Which group has some left over when you match them up?",
-          "Count each group: which number comes later?"
+          "Count each group: which number is bigger?"
         ]
       },
       {
@@ -141,7 +141,7 @@
         "answer": 1,
         "hints": [
           "Which group runs out first when you match them up?",
-          "Count each group: which number comes first?"
+          "Count each group: which number is smaller?"
         ]
       },
       {
@@ -155,7 +155,7 @@
         "answer": 0,
         "hints": [
           "Which group runs out first when you match them up?",
-          "Count each group: which number comes first?"
+          "Count each group: which number is smaller?"
         ]
       },
       {
@@ -183,7 +183,7 @@
         "answer": 0,
         "hints": [
           "Which group runs out first when you match them up?",
-          "Count each group: which number comes first?"
+          "Count each group: which number is smaller?"
         ]
       },
       {
@@ -212,8 +212,8 @@
         "options": [{"numeral": 5}, {"numeral": 8}],
         "answer": 1,
         "hints": [
-          "Count up out loud: which number do you say later?",
-          "If you matched them up, who would have some left over?"
+          "Can you count up from 1 out loud?",
+          "Count up again and listen for both numbers: which one came last?"
         ]
       },
       {

@@ -64,12 +64,14 @@ describe("K3 foundations meet the Socratic bar", () => {
 		for (const l of found) expect(scoredScreens(l), l.id).toBeGreaterThanOrEqual(3)
 	})
 
-	test("every scored screen has two narrower-question hints", () => {
+	test("every scored screen has two hints: the first asks, the last asks or shows the way", () => {
 		for (const l of found)
 			for (const s of l.interactive?.screens ?? []) {
 				if (UNSCORED.has(s.type)) continue
 				expect(s.hints?.length, `${l.id} ${s.type}`).toBeGreaterThanOrEqual(2)
-				for (const h of s.hints!) expect(h, l.id).toMatch(/\?/)
+				expect(s.hints![0], l.id).toMatch(/\?$/)
+				for (const h of s.hints!) expect(h, l.id).toMatch(/^[^.?]+[.?]$/)
+				expect(s.hints!.at(-1), l.id).not.toMatch(/^Can you/)
 			}
 	})
 

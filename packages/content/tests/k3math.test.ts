@@ -83,13 +83,14 @@ describe("K3 math lessons (m01 to m10)", () => {
 		expect(math.filter((l) => scoredScreens(l) < MIN_SCORED_SCREENS).map((l) => l.id)).toEqual([])
 	})
 
-	test("every scored screen has two narrower-question hints", () => {
+	test("every scored screen has two hints: the first asks, the last asks or shows the way", () => {
 		const bad: string[] = []
 		for (const l of math)
 			screens(l).forEach((s, i) => {
 				if (UNSCORED.has(s.type)) return
 				const h = s.hints ?? []
-				if (h.length < 2 || !h.every((x) => typeof x === "string" && x.includes("?")))
+				const spoken = h.every((x) => /^[^.?]+[.?]$/.test(x)) && !/^Can you/.test(h.at(-1) ?? "")
+				if (h.length < 2 || !h[0]!.endsWith("?") || !spoken)
 					bad.push(`${l.id} screen ${i + 1}`)
 			})
 		expect(bad).toEqual([])

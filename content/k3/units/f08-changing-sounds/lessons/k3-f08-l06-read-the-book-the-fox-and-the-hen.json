@@ -108,7 +108,7 @@
         "answer": 0,
         "hints": [
           "What is the first letter of each word?",
-          "Can you look for p at the start and y at the end?"
+          "Look for p at the start and y at the end."
         ]
       },
       {
@@ -129,8 +129,8 @@
         "options": [{"picture": "box"}, {"picture": "fox"}, {"picture": "dog"}],
         "answer": 1,
         "hints": [
-          "What sound does the vowel make?",
-          "Can you start at the first letter and slide the sounds together?"
+          "What sound does the first letter make?",
+          "Start at the first letter and slide the sounds together."
         ]
       },
       {
@@ -140,8 +140,8 @@
         "options": [{"picture": "log"}, {"picture": "dog"}, {"picture": "leg"}],
         "answer": 0,
         "hints": [
-          "What sound does the vowel make?",
-          "Can you start at the first letter and slide the sounds together?"
+          "What sound does the first letter make?",
+          "Start at the first letter and slide the sounds together."
         ]
       },
       {
@@ -151,8 +151,8 @@
         "options": [{"picture": "bun"}, {"picture": "sun"}, {"picture": "bus"}],
         "answer": 1,
         "hints": [
-          "What sound does the vowel make?",
-          "Can you start at the first letter and slide the sounds together?"
+          "What sound does the first letter make?",
+          "Start at the first letter and slide the sounds together."
         ]
       },
       {
@@ -162,8 +162,8 @@
         "options": [{"picture": "hen"}, {"picture": "pen"}, {"picture": "ten"}],
         "answer": 0,
         "hints": [
-          "What sound does the vowel make?",
-          "Can you start at the first letter and slide the sounds together?"
+          "What sound does the first letter make?",
+          "Start at the first letter and slide the sounds together."
         ]
       },
       {
@@ -231,8 +231,8 @@
         "options": [{"picture": "box"}, {"picture": "log"}, {"picture": "bed"}],
         "answer": 0,
         "hints": [
-          "What happened in that part of the book?",
-          "Can you find that page and read it again?"
+          "Which page of the book tells about that?",
+          "Find that page and read it again."
         ]
       },
       {
@@ -241,8 +241,8 @@
         "options": [{"picture": "happy"}, {"picture": "sad"}, {"picture": "angry"}],
         "answer": 1,
         "hints": [
-          "What happened in that part of the book?",
-          "Can you find that page and read it again?"
+          "Which page of the book tells about that?",
+          "Find that page and read it again."
         ]
       },
       {
@@ -251,8 +251,8 @@
         "options": [{"text": "hop"}, {"text": "dig"}, {"text": "tag"}],
         "answer": 2,
         "hints": [
-          "What happened in that part of the book?",
-          "Can you find that page and read it again?"
+          "Which page of the book tells about that?",
+          "Find that page and read it again."
         ]
       },
       {

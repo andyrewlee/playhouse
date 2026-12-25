@@ -113,7 +113,7 @@
         "phoneme": "b",
         "hints": [
           "What sound does each picture name start with?",
-          "Can you say the sound again, then say each picture name?"
+          "Say the sound again, then say each picture name."
         ]
       },
       {
@@ -124,7 +124,7 @@
         "phoneme": "h",
         "hints": [
           "What sound does each picture name start with?",
-          "Can you say the sound again, then say each picture name?"
+          "Say the sound again, then say each picture name."
         ]
       },
       {
@@ -134,7 +134,7 @@
         "answer": 1,
         "hints": [
           "Can you put up a finger for each word?",
-          "Can you say it slowly and tap once for each word?"
+          "Say it slowly and tap once for each word."
         ]
       },
       {
@@ -144,7 +144,7 @@
         "answer": 0,
         "hints": [
           "Can you put up a finger for each word?",
-          "Can you say it slowly and tap once for each word?"
+          "Say it slowly and tap once for each word."
         ]
       },
       {
@@ -154,7 +154,7 @@
         "answer": 2,
         "hints": [
           "Can you put up a finger for each word?",
-          "Can you say it slowly and tap once for each word?"
+          "Say it slowly and tap once for each word."
         ]
       },
       {
@@ -164,7 +164,7 @@
         "answer": 0,
         "hints": [
           "Can you put up a finger for each word?",
-          "Can you say it slowly and tap once for each word?"
+          "Say it slowly and tap once for each word."
         ]
       },
       {
@@ -174,7 +174,7 @@
         "items": [{"text": "cat", "bin": 0}, {"text": "dog", "bin": 1}, {"text": "sun", "bin": 2}],
         "hints": [
           "What is the first letter of the word?",
-          "Can you find the word with all the same letters?"
+          "Find the word with all the same letters."
         ]
       },
       {
@@ -184,7 +184,7 @@
         "items": [{"text": "map", "bin": 0}, {"text": "pam", "bin": 1}, {"text": "amp", "bin": 2}],
         "hints": [
           "What is the first letter of the word?",
-          "Can you find the word with all the same letters?"
+          "Find the word with all the same letters."
         ]
       },
       {
@@ -194,7 +194,7 @@
         "items": [{"text": "bed", "bin": 0}, {"text": "deb", "bin": 1}, {"text": "hen", "bin": 2}],
         "hints": [
           "What is the first letter of the word?",
-          "Can you find the word with all the same letters?"
+          "Find the word with all the same letters."
         ]
       },
       {
@@ -214,7 +214,7 @@
         "answer": 0,
         "hints": [
           "Is it a long word or a short word?",
-          "Which word has more letters?"
+          "Which word has only a few letters?"
         ]
       },
       {
@@ -234,7 +234,7 @@
         "answer": 1,
         "hints": [
           "Is it a long word or a short word?",
-          "Which word has more letters?"
+          "Which word has only a few letters?"
         ]
       },
       {

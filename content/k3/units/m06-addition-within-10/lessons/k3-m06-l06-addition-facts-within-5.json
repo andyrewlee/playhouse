@@ -116,8 +116,8 @@
         "item": "counter",
         "twoColor": true,
         "hints": [
-          "How many red did you put in?",
-          "Can you add yellow, and stop when you say 4?"
+          "How many red and yellow are there in all?",
+          "Count the red first, then add yellow until you say 4."
         ]
       },
       {
@@ -128,8 +128,8 @@
         "item": "counter",
         "twoColor": true,
         "hints": [
-          "How many red did you put in?",
-          "Can you add yellow, and stop when you say 5?"
+          "How many red and yellow are there in all?",
+          "Count the red first, then add yellow until you say 5."
         ]
       },
       {
@@ -140,8 +140,8 @@
         "item": "counter",
         "twoColor": true,
         "hints": [
-          "How many red did you put in?",
-          "Can you add yellow, and stop when you say 3?"
+          "How many red and yellow are there in all?",
+          "Count the red first, then add yellow until you say 3."
         ]
       },
       {
@@ -153,8 +153,8 @@
         "options": [4, 5, 6],
         "answer": 5,
         "hints": [
-          "What does plus one mean?",
-          "Can you hold up 4 fingers, then put up one more?"
+          "What number comes right after 4?",
+          "Hold up 4 fingers, then put up one more."
         ]
       },
       {
@@ -167,7 +167,7 @@
         "answer": 4,
         "hints": [
           "Are the two numbers the same?",
-          "Can you show 2 fingers on each hand and count them all?"
+          "Show 2 fingers on each hand and count them all."
         ]
       },
       {
@@ -179,7 +179,7 @@
         "options": [2, 3, 4],
         "answer": 3,
         "hints": [
-          "What does plus zero mean?",
+          "When we add zero, do any more come?",
           "If no more come, does the number change?"
         ]
       },
@@ -193,7 +193,7 @@
         "answer": 4,
         "hints": [
           "What is the first number?",
-          "Can you hold up 1 finger, then put up 3 more?"
+          "Hold up 1 finger, then put up 3 more."
         ]
       },
       {
@@ -206,7 +206,7 @@
         "answer": 5,
         "hints": [
           "What are the two parts?",
-          "Can you hold up 3 fingers, then put up 2 more?"
+          "Hold up 3 fingers, then put up 2 more."
         ]
       },
       {
@@ -218,8 +218,8 @@
         "options": [2, 3, 4],
         "answer": 3,
         "hints": [
-          "What does plus one mean?",
-          "Can you hold up 2 fingers, then put up one more?"
+          "What number comes right after 2?",
+          "Hold up 2 fingers, then put up one more."
         ]
       },
       {
@@ -235,7 +235,7 @@
         ],
         "hints": [
           "Are the two numbers the same?",
-          "If they are not the same, is one of them 0 or 1?"
+          "If they are not the same, is one of them a 1?"
         ]
       },
       {
@@ -250,8 +250,8 @@
           {"text": "5 + 0", "bin": 0}
         ],
         "hints": [
-          "Are the two numbers the same?",
-          "If they are not the same, is one of them 0 or 1?"
+          "Is one of the numbers a zero?",
+          "If there is no zero, can you find a 1?"
         ]
       },
       {
@@ -277,7 +277,7 @@
         "answer": 1,
         "hints": [
           "How many does the first one make?",
-          "Can you try each one on your fingers?"
+          "Try each one on your fingers."
         ]
       },
       {
@@ -287,7 +287,7 @@
         "answer": 0,
         "hints": [
           "How many does the first one make?",
-          "Can you try each one on your fingers?"
+          "Try each one on your fingers."
         ]
       },
       {
@@ -297,7 +297,7 @@
         "answer": 2,
         "hints": [
           "How many does the first one make?",
-          "Can you try each one on your fingers?"
+          "Try each one on your fingers."
         ]
       },
       {

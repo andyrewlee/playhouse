@@ -125,8 +125,8 @@
         "options": [{"picture": "pan"}, {"picture": "pen"}, {"picture": "pin"}],
         "answer": 1,
         "hints": [
-          "What sound does the vowel make?",
-          "Can you start at the first letter and slide the sounds together?"
+          "What sound does the middle letter make?",
+          "Start at the first letter and slide the sounds together."
         ]
       },
       {
@@ -136,8 +136,8 @@
         "options": [{"picture": "pin"}, {"picture": "pen"}, {"picture": "pan"}],
         "answer": 0,
         "hints": [
-          "What sound does the vowel make?",
-          "Can you start at the first letter and slide the sounds together?"
+          "What sound does the middle letter make?",
+          "Start at the first letter and slide the sounds together."
         ]
       },
       {
@@ -147,8 +147,8 @@
         "options": [{"picture": "hen"}, {"picture": "pen"}, {"picture": "hat"}],
         "answer": 0,
         "hints": [
-          "What do you hear when you say the parts closer together?",
-          "Can you say the parts fast, with no stop in the middle?"
+          "Can you say the parts a little closer together?",
+          "Say them fast, like one word."
         ]
       },
       {
@@ -158,8 +158,8 @@
         "options": [{"picture": "net"}, {"picture": "jet"}, {"picture": "vet"}],
         "answer": 1,
         "hints": [
-          "What do you hear when you say the parts closer together?",
-          "Can you say the parts fast, with no stop in the middle?"
+          "Can you say the parts a little closer together?",
+          "Say them fast, like one word."
         ]
       },
       {
@@ -169,8 +169,8 @@
         "options": [{"picture": "red"}, {"picture": "web"}, {"picture": "bed"}],
         "answer": 2,
         "hints": [
-          "What do you hear when you say the parts closer together?",
-          "Can you say the parts fast, with no stop in the middle?"
+          "Can you say the parts a little closer together?",
+          "Say them fast, like one word."
         ]
       },
       {
@@ -180,8 +180,8 @@
         "options": [{"picture": "ten"}, {"picture": "net"}, {"picture": "pen"}],
         "answer": 0,
         "hints": [
-          "What do you hear when you say the parts closer together?",
-          "Can you say the parts fast, with no stop in the middle?"
+          "Can you say the parts a little closer together?",
+          "Say them fast, like one word."
         ]
       },
       {
@@ -238,7 +238,7 @@
         "answer": 1,
         "hints": [
           "Where do you sleep at night?",
-          "Can you listen for the same middle sound as ten and wet?"
+          "Listen for the same middle sound as ten and wet."
         ]
       },
       {
@@ -247,7 +247,7 @@
         "words": "A red hen sat in a",
         "options": [{"text": "pen"}, {"text": "pet"}, {"text": "pin"}],
         "answer": 0,
-        "hints": ["Which word rhymes with hen?", "Can you listen for -en at the end?"]
+        "hints": ["Which word rhymes with hen?", "Listen for -en at the end."]
       },
       {
         "type": "sort",

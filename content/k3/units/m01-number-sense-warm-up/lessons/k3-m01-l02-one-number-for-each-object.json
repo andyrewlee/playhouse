@@ -107,7 +107,7 @@
         "arrangement": "line",
         "hints": [
           "Can you touch each one once as you count?",
-          "Can you start at the first one and stop at the last one?"
+          "Start at the first one and keep counting until the last one."
         ]
       },
       {
@@ -120,7 +120,7 @@
         "arrangement": "line",
         "hints": [
           "Can you touch each one once as you count?",
-          "Can you start at the first one and stop at the last one?"
+          "Start at the first one and keep counting until the last one."
         ]
       },
       {
@@ -133,7 +133,7 @@
         "arrangement": "line",
         "hints": [
           "Can you touch each one once as you count?",
-          "Can you start at the first one and stop at the last one?"
+          "Start at the first one and keep counting until the last one."
         ]
       },
       {
@@ -146,7 +146,7 @@
         "arrangement": "line",
         "hints": [
           "Can you touch each one once as you count?",
-          "Can you start at the first one and stop at the last one?"
+          "Start at the first one and keep counting until the last one."
         ]
       },
       {
@@ -159,7 +159,7 @@
         "arrangement": "scatter",
         "hints": [
           "Where will you start counting?",
-          "Can you touch each one once, starting on one side?"
+          "Touch each one once, starting on one side."
         ]
       },
       {
@@ -172,7 +172,7 @@
         "arrangement": "scatter",
         "hints": [
           "Where will you start counting?",
-          "Can you touch each one once, starting on one side?"
+          "Touch each one once, starting on one side."
         ]
       },
       {
@@ -185,7 +185,7 @@
         "arrangement": "scatter",
         "hints": [
           "Where will you start counting?",
-          "Can you touch each one once, starting on one side?"
+          "Touch each one once, starting on one side."
         ]
       },
       {
@@ -196,7 +196,7 @@
         "item": "counter",
         "hints": [
           "How many are in the boxes so far?",
-          "Can you count each one as you put it in, and stop when you say 4?"
+          "Count each one as you put it in, and stop when you say 4."
         ]
       },
       {
@@ -207,7 +207,7 @@
         "item": "counter",
         "hints": [
           "How many fill the top row?",
-          "Can you start at 5 and count on in the bottom row until you say 7?"
+          "Start at 5 and count on in the bottom row until you say 7."
         ]
       },
       {
@@ -218,7 +218,7 @@
         "item": "counter",
         "hints": [
           "How many fill the top row?",
-          "Can you start at 5 and count on in the bottom row until you say 10?"
+          "Start at 5 and count on in the bottom row until you say 10."
         ]
       },
       {
@@ -230,7 +230,7 @@
         "fix": {"numeral": 3},
         "hints": [
           "What number comes after 2?",
-          "Can you count the ducks and stop where the robot is different?"
+          "Count the ducks and stop where the robot is different."
         ]
       },
       {
