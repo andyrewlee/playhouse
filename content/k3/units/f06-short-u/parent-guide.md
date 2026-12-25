@@ -40,6 +40,20 @@ You never told them how to spell it. You showed them a way to check for themselv
 - **Reading *said* as "sad" or "say-id".** They sounded it out, which is what you taught. "Those letters try to trick us. In this word, a-i says /e/." Then use it in a sentence straight away.
 - **Mixing up *u* and *n* on paper.** One is the other turned over. Say the path while writing: *u* goes down, around, up, down. It stays open at the top, like a cup.
 
+## What a good answer sounds like
+
+They write *cup*.
+
+- **Good:** *cup* or *kup*. Every sound has a letter that fits.
+- **Nearly:** *cp*. One sound is missing. Bring out the three boxes.
+- **Not yet:** *c*, or *cat* because it's a word they know. Say the sounds one at a time, and they write one letter for each.
+
+They meet *said* on a card.
+
+- **Good:** "Said," within about three seconds.
+- **Nearly:** "S... sad... said!" They fixed it. Show the card twice more today.
+- **Not yet:** "Sad," or silence. Tell them the word, look at the odd *ai* together, and use it in a sentence. Waiting longer won't help, because this one can't be worked out.
+
 ## Try it yourself
 
 1. Put a, i, o and u into *b_g*. Which are real words?

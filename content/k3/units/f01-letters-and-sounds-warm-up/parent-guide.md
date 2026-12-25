@@ -44,6 +44,20 @@ Four cards on, you turn up *e*. "/i/?" Now you're looking at the most common mix
 - **Finding a letter only by singing up to it.** The song is one long string in their memory, and they can't reach into the middle. Shuffle the cards so each letter has to stand alone.
 - **Clapping three times for *cat*.** They're clapping sounds, which is an advanced thing to notice in the wrong game. "My chin dropped once, so one beat."
 
+## What a good answer sounds like
+
+You hold up *m* and ask, "What does it say?"
+
+- **Good:** "Mmm." The sound is clean, and it comes within about three seconds.
+- **Nearly:** "Em... mmm," or "muh". They know it. Say the clean sound once and have them copy you.
+- **Not yet:** "Em," and nothing more, or a guess. Tell them the sound and its picture word, "/m/, moon", and put the card in tomorrow's game.
+
+You ask, "What rhymes with *cat*?"
+
+- **Good:** "Hat!" or "Zat!" A made-up word counts.
+- **Nearly:** "Cap." The middle matches and the end doesn't. Say both slowly: "...at, ...ap."
+- **Not yet:** "Kitten." They're thinking about what a cat is. Give two choices: "Which one rhymes with *cat*: *hat* or *sock*?"
+
 ## Try it yourself
 
 1. Which of these can you hold for three seconds: /s/, /t/, /m/, /p/, /f/?

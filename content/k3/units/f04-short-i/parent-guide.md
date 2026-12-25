@@ -40,6 +40,20 @@ What's on the paper now may have wobbly letters running uphill. It's a true sent
 - **Thinking *pig* and *pin* rhyme.** They look and sound so alike! But a rhyme needs the same ending. Say only the ends: "...ig, ...in." Those are different.
 - **Writing capitals inside words, as in *piG*.** Capitals were often the first letters they learned to write. Practice the one small letter that keeps getting swapped, and leave the rest alone.
 
+## What a good answer sounds like
+
+They read *pin*.
+
+- **Good:** "Pin," or "p-iii-n, pin."
+- **Nearly:** "Pan... no, pin!" They caught it themselves. Praise that more than a quick right answer.
+- **Not yet:** "Pan," and on they go. Point to the *i* and ask for its sound.
+
+They write *I see a pig.*
+
+- **Good:** *I see a pig*, with a capital *I* and gaps between the words. A backward *g* or a missing period doesn't matter yet.
+- **Nearly:** *i see a pg*. The words are all there. Ask about one thing only: "What's in the middle of *pig*?"
+- **Not yet:** *Iseapg*, or a row of letters. Say the sentence, count the words on fingers and draw a line for each word. Then they fill the lines.
+
 ## Try it yourself
 
 1. Change one letter each time to get from *hat* to *hit* to *sit* to *sip*. Which place changed each time?

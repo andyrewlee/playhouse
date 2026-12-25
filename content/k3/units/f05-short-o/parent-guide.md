@@ -43,6 +43,20 @@ Finish with the meaning: "Why is Dot hopping in?" There's no single right answer
 - **Reading *go* as "gah".** They have been told that o says /o/, and they're applying it faithfully. "Good try with /o/! Here it says its name. That's the heart part."
 - **Putting a period at the end of every line.** On many pages, a line and a sentence end at the same place, so it's a fair guess. Read it aloud and ask, "Is the idea finished?" If it isn't, there's no stop yet.
 
+## What a good answer sounds like
+
+They read *Is Dot hot?*
+
+- **Good:** "Is... Dot... hot?" The words are right, and the voice goes up by the second try.
+- **Nearly:** Every word is right, in a flat voice. Point to the question mark and ask for it once more.
+- **Not yet:** "Is dog hat?" They're guessing from the first letter. Go back to single words, *hot* and *hat*, side by side.
+
+They write a sentence about the dog.
+
+- **Good:** *My dog can hop.*
+- **Nearly:** *My dog can hop*, with no mark. Ask, "Is it telling or asking? What goes at the end?"
+- **Not yet:** *dog hop*. Ask them to say the whole idea aloud first, then count its words.
+
 ## Try it yourself
 
 1. Write three real words by putting a, i and o into *c_t* and *t_p*. Which gap doesn't give three?

@@ -44,6 +44,20 @@ Notice that you did very little: one hint about a team, one finger sweeping. By 
 - **Reading *do* as "doe".** They've just learned that *go* and *so* say "oh", and are using the rule. "In this one, the o plays a trick." The number words *one* and *two* are tricksters too.
 - **Leaving off the *s*.** They know the word and rush on. Ask about the meaning, not the letter: "How many ships are in this story?" They'll look back.
 
+## What a good answer sounds like
+
+They read *The fish is in the ship.*
+
+- **Good:** "The fish... is in... the ship." The words are right, and a second reading sounds like talking.
+- **Nearly:** "The f-is-h... fish!" They split the team and then fixed it. That's normal here.
+- **Not yet:** "The fis is in the sip." They don't hear that it makes no sense. Lay one finger under *sh*: "One team, one sound."
+
+Then you ask, "What happened on this page?"
+
+- **Good:** "The fish got in the ship!"
+- **Nearly:** "Something about a ship." Read it again together, then ask.
+- **Not yet:** A shrug. The words took all their effort. Read the page to them once, and choose an easier book tomorrow.
+
 ## Try it yourself
 
 1. How many sounds are in *chip*, *with* and *fish*?

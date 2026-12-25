@@ -43,6 +43,22 @@ And there's **printing**. Every letter starts at the top, apart from a few such 
 - **Mixing up *to* and *from*.** Both have a card and Grandma in them. Act it out and walk the card across the room: *from* Grandma, *to* you.
 - **Answering "At the park" to every *when*.** *When* and *where* sound alike and often come together. Offer a choice: "*When* wants a time. Was it this morning, or yesterday?"
 
+## What a good answer sounds like
+
+You show a picture and say, "Tell me a whole sentence."
+
+- **Good:** "The dog is sleeping under the table." Who, and what they're doing. "The dog sleeps" is just as complete.
+- **Nearly:** "Sleeping under the table." The action is there. Ask, "Who is?" Then ask for it all together.
+- **Not yet:** "Dog." Ask, "What about the dog?"
+
+You ask for more than one *box*.
+
+- **Good:** "Boxes."
+- **Nearly:** "Box-es-es," or "boxs". They know something is added. Clap the two beats.
+- **Not yet:** "Two box." Put two in front of them and say it in a sentence for them to repeat.
+
+You ask, "*When* do we eat lunch?" "After music" is good, even without a clock time. "In the kitchen" answers *where*.
+
 ## Try it yourself
 
 1. Which are complete sentences? *The red truck. Birds sing. Ran down the hill.*

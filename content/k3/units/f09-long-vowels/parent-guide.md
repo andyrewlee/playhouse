@@ -44,6 +44,22 @@ They read every letter, just as you taught them. Cover the *e* with your thumb. 
 - **Reading *kite* as "kit".** They read until they had a word, and stopped. Cover the beginning so the final *e* is what they notice first, then show the whole word.
 - **Thinking any *e* does the job.** In *bed*, the *e* is the vowel in the middle, so it says /e/. The silent one sits at the very end, one letter after the vowel.
 
+## What a good answer sounds like
+
+They read *cape*.
+
+- **Good:** "Cape," or "Cap... no, there's an *e*. Cape!"
+- **Nearly:** "Cape-eh." The *a* is right and the *e* isn't quiet yet. Cover it with your thumb.
+- **Not yet:** "Cap," with no look at the end. Ask, "What's the last letter? What does it do?"
+
+You ask, "How do you know the *o* in *go* is long?"
+
+- **Good:** "Nothing comes after it, so it says its name."
+- **Nearly:** "It says oh." That's true, and it's what they hear. Ask, "What do you *see* that tells you?"
+- **Not yet:** "Because it's a long word." Put *go* beside *got* and listen to both.
+
+This is an early taste, so "nearly" is a fine place to stop.
+
 ## Try it yourself
 
 1. Long or short: *me, met, bike, big, so*?

@@ -47,6 +47,20 @@ Now the connection: "The dam holds back the water, *so*..." Wait. "So there's a 
 - **Answering from what they already believe.** "Bees are mean!" They may have been stung. "I see why you'd say that. What did *this book* say?" Then read the sentence again.
 - **Giving their own reason instead of the author's.** "Worms are important because I like them." That's a fine opinion, and it's theirs. "What reason did the author give?"
 
+## What a good answer sounds like
+
+After the beaver lines, you ask, "What's it mostly about, and how do you know?"
+
+- **Good:** "Beavers. It kept talking about them." It's the right size, with a reason.
+- **Nearly:** "Beavers," with no reason, or "beaver teeth", which is too small. Ask, "Was that on every page?"
+- **Not yet:** "Animals," or "I saw a beaver once." Read it again, and have them put up a finger each time they hear *beaver* or *they*.
+
+You ask, "Why does a pond form?"
+
+- **Good:** "Because the dam stops the water."
+- **Nearly:** "The dam." The right fact, not yet joined up. Say, "The dam does what?"
+- **Not yet:** "Because it rained." That's a sensible idea, but it isn't in the lines. Read that sentence once more.
+
 ## Try it yourself
 
 1. A book has pages on shark teeth, shark skin and what sharks eat. What's too big for a topic, what's too small and what fits?

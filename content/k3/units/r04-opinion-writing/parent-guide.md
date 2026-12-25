@@ -45,6 +45,22 @@ They want to write it. Count the words on fingers: eight. That's a lot for one s
 - **Refusing to write until you spell it.** They've noticed that grown-up spelling is different and don't want to be wrong. "Tell me the first sound you hear. What letter makes it?" Then the next one.
 - **Taking your question as criticism.** "It's already good!" Begin with something you truly like. Then: "I'm asking because I want to know more."
 
+## What a good answer sounds like
+
+You ask, "What do you like, and why?"
+
+- **Good:** "I like dogs because they lick me." It has an opinion and a reason about dogs.
+- **Nearly:** "I like dogs because I like them." The reason goes in a circle. Ask, "What do dogs *do* that you like?"
+- **Not yet:** "Dogs." That's a topic. Ask, "What do you think about dogs?"
+
+On paper:
+
+- **Good:** *I like dogz bcz tha lik me.*
+- **Nearly:** *I like dogz*, with a drawing. They tell you the reason, and you write it down.
+- **Not yet:** a drawing alone. That's still a beginning. Write what they say about it underneath and read it back together.
+
+To mark it, ask two things. Can I tell what they think? Can I tell why? Spelling isn't part of the mark.
+
 ## Try it yourself
 
 1. Which are opinions? *Snow is cold. Snow days are the best. My boots are red.*

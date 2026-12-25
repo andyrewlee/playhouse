@@ -79,6 +79,7 @@ Every unit, in every subject, has `parent-guide.md`, listed first in `unit.json`
 - **Words you'll hear**: 5 to 9 bullets, `- **word**: meaning`, for the parent. Include any teaching term the lessons use.
 - **What children get wrong, and why**: 3 bullets. The wrong idea makes sense to a child; say why.
 - **When your child does it another way** (math guides only, where it helps; the guide may then run to 1,200 words): other right methods, ones that only look right, and a quick way to tell them apart.
+- **What a good answer sounds like** (English guides only; the guide may then run to 1,200 words): a child's real answer or sentence shown as good, nearly and not yet, with what to say next, and in writing units how to mark a piece.
 - **Try it yourself**: 3 numbered questions, then `**Answers:**`.
 - **Where this fits**: 2 or 3 sentences. What came before, what it leads to, and what to do if the earlier part is shaky.
 

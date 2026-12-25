@@ -43,6 +43,20 @@ Somebody chose that word. Somebody decided the wolf should be blue. A child who 
 - **"A duck is a bird, so *duck* can't mean anything else."** One thing, one name has worked very well so far. Toss a soft sock over their head and shout "Duck!" Now they've felt the second meaning.
 - **Saying two characters aren't the same because one is a bear.** They think "same" has to mean the same in every way. "Same in *one* way is enough. Were they both lost?"
 
+## What a good answer sounds like
+
+You ask, "How are Fern and Otto the same, and how are they different?"
+
+- **Good:** "They both got scared. She doesn't like the dark, and he doesn't like the sun." One thing the same and one different, both from the stories.
+- **Nearly:** "They're both animals." True, but it's about what they are, not what happened to them. Ask, "How did they both feel?"
+- **Not yet:** "I like Otto." Ask about one story at a time: "What was Fern scared of? What was Otto scared of?" Then ask, "Is that the same?"
+
+You ask, "What does an illustrator do?"
+
+- **Good:** "Makes the pictures."
+- **Nearly:** "Makes the book." Ask, "Which part of it?"
+- **Not yet:** "Reads it." Point to the name, then to a picture.
+
 ## Try it yourself
 
 1. A book rhymes on every page and tells how a bear loses his hat and finds it. Storybook or poem?

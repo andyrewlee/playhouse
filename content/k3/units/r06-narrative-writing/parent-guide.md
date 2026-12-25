@@ -46,6 +46,20 @@ Put it on fingers. *First*: I sat on the slide. *Next*: it was hot. *Last*: I ra
 - **Starting every sentence with "and then".** That's how we all tell stories out loud. Point to the sketch box and say its order word: "Next..."
 - **Adding a dragon.** Pretend is more exciting. "I love him! He gets his own story tomorrow. What *really* happened next?"
 
+## What a good answer sounds like
+
+You ask, "What happened at the slide?"
+
+- **Good:** "First I sat on the slide. Next it was hot! Last I ran to the grass. I was mad." One moment, in order, with a feeling.
+- **Nearly:** "I ran to the grass because it was hot." The best part is there, but not how it began. Ask, "What did you do first?"
+- **Not yet:** "We went to the park and had a snack and went home." It's a whole day. Ask, "Which part would you tell Grandpa?"
+
+On paper:
+
+- **Good:** *I sat on the slid. It was hot.*
+- **Nearly:** *I sat on the slid it was hot*. Read it aloud and ask where your voice stops.
+- **Not yet:** *slid*. They say the sentence, you count the words, and you share the writing.
+
 ## Try it yourself
 
 1. Which makes the better small moment: "my summer", "the day we moved" or "when I dropped my ice cream"?

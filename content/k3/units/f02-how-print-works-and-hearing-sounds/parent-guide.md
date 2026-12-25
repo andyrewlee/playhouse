@@ -40,6 +40,20 @@ Why is the middle so hard? Because sounds aren't said one after another like bea
 - **Expecting *bear* to be a longer word than *caterpillar*.** A bear is bigger! They are thinking about the thing, not the word. Write both, one under the other, and let them look. Long words have more sounds in them.
 - **Giving "at" for the middle sound of *cat*.** They've just learned that *at* is what comes after /k/. Whisper the outside sounds and sing the inside one: "c-AAA-t."
 
+## What a good answer sounds like
+
+You ask, "What sounds are in *sun*?"
+
+- **Good:** "/s/, /u/, /n/." Three sounds, in order.
+- **Nearly:** "/s/... un." They've pulled away the first sound, and the other two are still stuck together. Use the boxes.
+- **Not yet:** "Sun," said again, or "It's hot!" Go back to one question: "What's the very first sound?"
+
+You ask them to touch each word in *I see a cat.*
+
+- **Good:** Four touches, and the last one lands on *cat*.
+- **Nearly:** The finger gets lost, and they go back and start again by themselves. That's a very good sign.
+- **Not yet:** The finger slides along while they talk. Hold their finger and do it together, slowly.
+
 ## Try it yourself
 
 1. What are the three sounds in *fish*?

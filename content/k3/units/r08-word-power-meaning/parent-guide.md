@@ -43,6 +43,20 @@ Now try *uncle*. Cover the *un*. "Cle? That isn't a word." "So here *un* isn't a
 - **Putting the toy cow with the clothes because it's soft.** They picked a true feature, but not the one that makes the group. Ask the group's own question: "Do you wear a cow?"
 - **Mixing up *-ful* and *-less*.** Both are attached to the same words. Hold a full cup and an empty one: careful, full of care; careless, no care.
 
+## What a good answer sounds like
+
+You ask, "What does *stomp* mean?"
+
+- **Good:** "Walking really hard, like when you're mad." It says the kind of walking and what's special about it. Showing you is good, too.
+- **Nearly:** "Walking." Right group, but it would fit *tiptoe* as well. Ask, "What kind of walking?"
+- **Not yet:** "My shoes." Do it together, first a stomp, then a tiptoe, and ask what changed.
+
+You ask, "Why do *apple*, *plum* and *grape* go together?"
+
+- **Good:** "They're all fruit."
+- **Nearly:** "You can eat them." True, but so can you eat bread. Ask, "Would a sandwich go in?"
+- **Not yet:** "They're mine." Offer two group names, *fruit* and *toys*, and let them choose.
+
 ## Try it yourself
 
 1. Give a group word for *hammer, saw, wrench*. Does *nail* belong?

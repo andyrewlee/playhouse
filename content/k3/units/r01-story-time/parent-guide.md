@@ -48,6 +48,20 @@ Now a retelling: "He had a button for Gran, and it rolled down. He fixed the str
 - **Telling only the end.** It's the latest and often the most exciting part. Start them off: "At first, Tuck wanted..."
 - **Giving a person when you asked where.** Question words are easy to blur together. Say what kind of answer you want: "*Where* means a place."
 
+## What a good answer sounds like
+
+You ask, "Can you tell me Tuck's story?"
+
+- **Good:** "Tuck had a button for Gran. The string broke and the cart rolled down. He tied it, and Gran got her button." It has who, the problem and the ending, in order.
+- **Nearly:** "The cart rolled down! And he tied it." The problem is there, but you'd wonder who and why. Ask, "Who was it? What did he want?"
+- **Not yet:** "There was a mouse. I like mice." Look at the pictures together and ask, "What happened first?"
+
+You ask, "Why did he tie a knot?"
+
+- **Good:** "So he could pull the cart."
+- **Nearly:** "Because it broke." Right, and one step short. Ask, "And then what could he do?"
+- **Not yet:** "Because he's nice." Read that sentence again.
+
 ## Try it yourself
 
 1. In Tuck's story, name the characters, the setting and the problem.

@@ -44,6 +44,20 @@ It takes four moves, and your child learns them one at a time.
 - **"I saw that robins lay blue eggs."** They saw it in the book, and pictures feel like seeing. "Were we outside, or on the couch?" Let them decide which mark it gets.
 - **Reading to the page instead of to the people.** All their effort goes into the words. Show them how to read, turn the picture around, and count to three before going on.
 
+## What a good answer sounds like
+
+You ask for a page in a book about birds.
+
+- **Good:** *Brdz et wrmz.* It's a true fact about birds, it can be read, and the drawing matches.
+- **Nearly:** *Brdz r nis.* It's on the topic, but it's what they think, not a fact. Ask, "What do birds *do*?"
+- **Not yet:** *I hav a dog.* It's a good sentence for another book. Go back to the question card and choose one fact to draw.
+
+You ask, "How do you know birds eat worms?"
+
+- **Good:** "I saw one pull a worm up," or "The book said."
+- **Nearly:** "I just know." Ask, "Did you see it, or did we read it?"
+- **Not yet:** A new fact, or a shrug. Turn back to the page and find it together.
+
 ## Try it yourself
 
 1. Which of these belongs in a book about cats? *Cats have whiskers. I want a cat. Cats can see well in dim light.*

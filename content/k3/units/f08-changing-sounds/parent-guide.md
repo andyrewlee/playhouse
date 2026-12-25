@@ -45,6 +45,22 @@ Two minutes of this is worth more than twenty. Stop while they're still laughing
 - **Reading *was* as "saw".** The same three letters are there, in the other order. A small green dot under the *w* says where to begin.
 - **Reading *fip* as "fin".** Real words feel right, and *fip* feels like a mistake. Tell them beforehand: "This one's silly. Read just what's there."
 
+## What a good answer sounds like
+
+You say, "Say *hat*. Change the /a/ to /o/."
+
+- **Good:** "Hot." A pause first is fine.
+- **Nearly:** "/h/, /o/, /t/... hat?" They changed the right sound, then lost it. Ask them to join it again, holding the /o/.
+- **Not yet:** "Cat," or "hat" again. Use three blocks and swap only the middle one.
+
+You say, "Say *at*. Add /k/ to the front."
+
+- **Good:** "Cat."
+- **Nearly:** "Kuh... at." The parts are right. Say them closer together.
+- **Not yet:** "Kit." They're guessing a word with /k/ in it. Go back to two blocks, and bring a third.
+
+They read *fip* as "fip": good, though it means nothing. "Fip... fin?" is nearly. A real word such as "fish" isn't there yet.
+
 ## Try it yourself
 
 1. Say *map*. Change the last sound to /t/. Then change the first sound to /s/.

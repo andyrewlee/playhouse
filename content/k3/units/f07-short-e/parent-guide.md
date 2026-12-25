@@ -38,6 +38,16 @@ The job now is choosing. Reading a page of *e* words is one thing. Reading *bag,
 - **Reading *van* as "car".** The story was about driving, so they used the meaning and stopped looking. "Car makes sense! Would *car* start with this letter?" Let them fix it.
 - **Reading *come* as "can" or "comb".** The letters really don't fit. Cover it, uncover it a letter at a time, and learn the odd part by heart: here the o says /u/, and the e is silent.
 
+## What a good answer sounds like
+
+They've drawn a hen on a bed. You say, "Write me a sentence about it."
+
+- **Good:** *The hen is on my bed.* So is *The hen iz on mi bed.* It's a whole idea, with gaps, a capital, a stop and a letter for each sound.
+- **Nearly:** *the hn is on my bed*. Anyone can read it. Choose one thing to mend: the missing sound in *hen*. Leave the rest for tomorrow.
+- **Not yet:** *hen*. That's a label. Ask, "What about the hen?" and write down what they say. They copy or fill in one word.
+
+When they read *bed*, "bid" that they fix after a chin check is nearly there. "Bad", with no second look, means it's time for tiles again.
+
 ## Try it yourself
 
 1. Which vowel goes in each, if the words are an animal and something you sleep in: *h_n*, *b_d*?

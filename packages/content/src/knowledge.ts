@@ -244,8 +244,11 @@ export function lessonProblems(lesson: CourseLesson, plan: PlannedLesson | undef
 	return bad
 }
 
-/** A part some math guides have after the mistakes: right methods that differ from the page's. */
-const ANOTHER_WAY = "When your child does it another way"
+/**
+ * One more part a guide may have after the mistakes. Math: right methods that differ from the page's.
+ * English: a child's answer shown as good, nearly and not yet.
+ */
+const EXTRA_PARTS = ["When your child does it another way", "What a good answer sounds like"]
 
 /** What is wrong with a unit's parent guide (every subject has one). */
 export function parentGuideProblems(unit: CourseUnit): string[] {
@@ -254,8 +257,8 @@ export function parentGuideProblems(unit: CourseUnit): string[] {
 	const bad: string[] = []
 	const md = guide.markdown
 	const parts = [...md.matchAll(/^### (.+)$/gm)].map((m) => m[1])
-	const more = parts.includes(ANOTHER_WAY)
-	const due = PARENT_PARTS.flatMap((p, i) => (more && i === 3 ? [p, ANOTHER_WAY] : [p]))
+	const more = EXTRA_PARTS.find((p) => parts.includes(p))
+	const due = PARENT_PARTS.flatMap((p, i) => (more && i === 3 ? [p, more] : [p]))
 	if (parts.join("|") !== due.join("|")) bad.push(`parent guide parts: ${parts.join(", ")}`)
 	const n = words(md)
 	if (n < 500 || n > (more ? 1250 : 1050))

@@ -42,6 +42,22 @@ And if they'd said "kitty" for *cat*, because it makes sense? "It could be a kit
 - **Spelling *map* as *mp*.** To their ear, the vowel is hardly there. Draw three boxes and stretch the middle until the empty box asks for a letter.
 - **Reading *tap* as "pat".** The right sounds in the wrong direction. Put a green dot under the first letter for a few days: "Start on green."
 
+## What a good answer sounds like
+
+They read *map*.
+
+- **Good:** "Mmmaaap. Map!" Slow is fine.
+- **Nearly:** "/m/, /a/, /p/... mat?" All three sounds were right, and they were lost in the joining. Have them do it again without stopping.
+- **Not yet:** "Hat," or a look at the picture. Cover all but the first letter and start from there.
+
+They write *map*.
+
+- **Good:** *map*, even with wobbly letters.
+- **Nearly:** *mp*. Two sounds of the three. Stretch the middle.
+- **Not yet:** *m*, or letters that don't match. Build it with tiles before trying the pencil again.
+
+To check any spelling, count the sounds, then count the letters. A letter that fits each sound is a good spelling for now, so *kat* passes.
+
 ## Try it yourself
 
 1. Read *sab* aloud. Why might the lessons use a word that isn't real?
