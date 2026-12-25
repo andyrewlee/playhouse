@@ -42,7 +42,7 @@ About 10 minutes.
 
 ### Step 2. Cut: one whole into tenths, hundredths and thousandths (8 min)
 
-**Do:** Your child cuts one grid square into 10 strips, then one strip into 10 small squares. In one small square they draw 9 lines to make 10 thin slivers and shade one.
+**Do:** Your child cuts one grid square into 10 strips, then one strip into 10 small squares. A small square is too tiny to cut again, so they draw one as if under a magnifying glass, about as wide as a hand. They draw 9 lines in it to make 10 thin slivers and shade one.
 
 **Say:** "Every cut makes 10 pieces. So what part of the whole square is one sliver?"
 
@@ -50,7 +50,7 @@ About 10 minutes.
 
 ### Step 3. Match: the same 5, four different sizes (7 min)
 
-**Do:** Put the uncut square below the ones column of the chart, a strip below the tenths, a small square below the hundredths and the sliver below the thousandths, with a 5 card in each column. Your child lays 5 strips beside 5 small squares.
+**Do:** Put the uncut square below the ones column of the chart, a strip below the tenths, a small square below the hundredths and the drawing with its shaded sliver below the thousandths, with a 5 card in each column. Your child lays 5 strips beside 5 small squares.
 
 **Say:** "Each 5 means five of the piece below it. Which pile is bigger, 5 strips or 5 small squares? How many times bigger?"
 
@@ -141,7 +141,7 @@ Write on the card: "Start with 0.003. Repeat 4 times: multiply by 10." Your chil
 
 **You need:** the place value chart with a second row drawn under it, one digit card for each player, the penny, scraps of paper
 
-Write the place names on scraps and mix them face down: thousands, hundreds, tens, tenths, hundredths, thousandths. Each player puts their digit card in the ones column of their own row. Turn over a target place. On your turn, flip the penny: heads, you slide one place; tails, two places. You choose left or right, or you pass. After you slide, say a sentence with "10 times" or "1/10 of", such as "My 6 was 0.6. Now it's 0.06, which is 1/10 of 0.6." A wrong sentence slides you back. If you land in the same column as the other player, their card goes back to the ones. The first to land exactly on the target wins the round. Play to three rounds. 
+Write the place names on scraps and mix them face down: thousands, hundreds, tens, tenths, hundredths, thousandths. Each player puts their digit card in the ones column of their own row. Turn over a target place. On your turn, flip the penny: heads, you slide one place; tails, two places. You choose left or right, or you pass. After you slide, say a sentence with "10 times" or "1/10 of", such as "My 6 was 0.6. Now it's 0.06, which is 1/10 of 0.6." A wrong sentence slides you back. If you land in the same column as the other player, their card goes back to the ones. The first to land exactly on the target wins the round. Play until someone has won three rounds.
 
 ### Twin Digit Hunt (8 min)
 

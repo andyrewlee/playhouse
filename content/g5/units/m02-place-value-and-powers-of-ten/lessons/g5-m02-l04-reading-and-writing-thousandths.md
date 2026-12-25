@@ -13,7 +13,7 @@ A decimal said out loud has to be written down exactly, whether it is a race tim
 About 10 minutes.
 
 - The place value chart, the digit cards and the coin for the decimal point.
-- The paper pieces from lesson 1: strips (tenths), small squares (hundredths) and the square split into slivers (thousandths). If they're gone, cut a few new ones from grid paper.
+- The paper pieces from lesson 1: strips (tenths), small squares (hundredths) and the big drawing of a small square split into slivers (thousandths). If they're gone, cut and draw new ones from grid paper.
 - 18 index cards for Three Ways Memory, made as the game describes. Your child can help write them.
 - Paper and a pencil.
 
@@ -37,7 +37,7 @@ About 10 minutes.
 
 ### Step 2. Build: the decimal part in paper pieces (7 min)
 
-**Do:** Write a 4 on paper for the whole number. Then your child shows fifty-six thousandths with paper pieces: since 56 thousandths is 5 hundredths and 6 thousandths, that's 5 small squares and 6 slivers, and no strips at all. Put the same number on the chart with cards.
+**Do:** Write a 4 on paper for the whole number. Then your child shows fifty-six thousandths with paper pieces: since 56 thousandths is 5 hundredths and 6 thousandths, that's 5 small squares and 6 shaded slivers in the drawing, and no strips at all. Put the same number on the chart with cards.
 
 **Say:** "How many strips did we use? So what digit goes in the tenths place?"
 

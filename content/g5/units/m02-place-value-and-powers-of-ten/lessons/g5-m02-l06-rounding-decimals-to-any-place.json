@@ -93,6 +93,15 @@
         ]
       },
       {
+        "type": "model",
+        "say": "3.76 sits between two tenths. Put the point on the tenth it rounds to.",
+        "model": {"kind": "number-line", "from": 3, "to": 4, "parts": 10, "point": 3.8},
+        "hints": [
+          "Which two tenths is 3.76 between? Each small step on the line is one tenth.",
+          "Halfway between 3.7 and 3.8 is 3.75. Is 3.76 before halfway or past it?"
+        ]
+      },
+      {
         "type": "choose",
         "say": "Round 0.836 to the nearest hundredth.",
         "options": [{"text": "0.84"}, {"text": "0.83"}, {"text": "0.8"}],

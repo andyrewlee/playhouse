@@ -75,7 +75,7 @@
       {
         "type": "choose",
         "say": "Which numeral is four and fifty-six thousandths?",
-        "options": [{"text": "4.056"}, {"text": "4.56"}, {"text": "456.4"}],
+        "options": [{"text": "4.056"}, {"text": "4.56"}, {"text": "4.0056"}],
         "answer": 0,
         "hints": [
           "The last digit of fifty-six thousandths must sit in which place?",
