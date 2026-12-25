@@ -140,7 +140,7 @@ Your child writes test cases for the claim "every rigid motion keeps angle measu
 3. "A 40° angle is rotated 40° clockwise. A friend says the image is 80°. What would you say?" **Answer:** It is still 40°; the whole angle turns, so the opening doesn't change
 4. "A rectangle is reflected across a slanted line. Is its image a rectangle? How do you know?" **Answer:** Yes; its four 90° angles stay 90°, and its opposite sides stay parallel and the same length
 
-**Mastery:** 3 of 4 correct, including item 3 or item 4 with a reason.
+**Mastery:** 3 of 4 correct, including item 3 or item 4 with a reason. If not yet, hold two pencils together at one end as an angle, turn them as one piece and ask, "Did the gap open up?" Measure before and after. Play Spot the Impostor and ask item 3 again.
 
 ## Hands-on activities
 

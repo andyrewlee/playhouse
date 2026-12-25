@@ -128,7 +128,7 @@ Your child writes one card for each part of the job, with what goes in and what 
 3. "A triangle with corners (1, 0), (4, 0) and (1, 2) lands on a triangle with corners (1, 0), (4, 0) and (1, −2). Describe the move." **Answer:** A reflection across the x-axis
 4. "A 2 by 8 rectangle and a 4 by 4 square both have an area of 16. Are they congruent? Explain." **Answer:** No; rigid motions keep lengths, and the sides don't match
 
-**Mastery:** 3 of 4 correct, including item 4 with a reason.
+**Mastery:** 3 of 4 correct, including item 4 with a reason. If not yet, cut both shapes out and try to lay one exactly on the other, flips allowed: "What hangs over?" Play Prove It in Three this week and ask item 4 again.
 
 ## Hands-on activities
 

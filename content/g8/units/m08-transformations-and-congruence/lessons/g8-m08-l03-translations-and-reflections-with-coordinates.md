@@ -134,7 +134,7 @@ Your child writes two procedure cards: "translate(point, a, b): return (x + a, y
 3. "Write the rule for a translation 2 units left and 5 units up." **Answer:** (x, y) → (x − 2, y + 5)
 4. "What does the rule (x, y) → (x, −y) do to a figure? Is the image the same size?" **Answer:** It reflects the figure across the x-axis; yes, a reflection keeps every length and angle
 
-**Mastery:** 3 of 4 correct, including item 3 or item 4.
+**Mastery:** 3 of 4 correct, including item 3 or item 4. If not yet, fold the grid along the axis, poke through the corner and ask, "Did it move sideways, or up and down?" Only that number changes. Play Tug of the Token and ask items 2 and 4 again.
 
 ## Hands-on activities
 

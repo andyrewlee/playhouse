@@ -145,7 +145,7 @@ Your child draws a flowchart: "Read the move", then a diamond "Which kind?", the
 3. "What is missing from 'Rotate the flag 90° clockwise'?" **Answer:** The center of rotation
 4. "Point B is 4 cm from point O. After a rotation around O, how far is B' from O? Why?" **Answer:** 4 cm, because points move along a circle around the center
 
-**Mastery:** 3 of 4 correct, including item 4 with a reason.
+**Mastery:** 3 of 4 correct, including item 4 with a reason. If not yet, do each move with tracing paper, saying the whole order aloud: how far and which way, which line, or which center and turn. Play Dock the Boat and ask item 3 again.
 
 ## Hands-on activities
 

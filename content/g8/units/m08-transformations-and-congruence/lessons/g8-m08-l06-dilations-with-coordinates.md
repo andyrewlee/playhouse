@@ -126,7 +126,7 @@ Draw a "screen" from (0, 0) to (8, 6) with icons (dots) at (1, 1), (5, 4), (5, 2
 3. "A triangle with a 50° angle and a 6 cm side is dilated by a scale factor of 2. What are the matching angle and side in the image?" **Answer:** 50° and 12 cm
 4. "Is a figure congruent to its image after a dilation by a scale factor of 3? Why?" **Answer:** No; every length is tripled, and congruent figures need equal lengths
 
-**Mastery:** 3 of 4 correct, including item 4 with a reason.
+**Mastery:** 3 of 4 correct, including item 4 with a reason. If not yet, draw a line from the origin through the point and mark three times the distance along it. That shows why both numbers are multiplied. Play Zoom to the Target and ask items 1 and 4 again.
 
 ## Hands-on activities
 

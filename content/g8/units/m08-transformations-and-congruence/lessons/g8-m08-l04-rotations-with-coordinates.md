@@ -126,7 +126,7 @@ Draw an L-shaped dot picture with dots at (1, 0), (2, 0), (3, 0), (1, 1) and (1,
 3. "Rotate (2, 7) 90° clockwise around the origin." **Answer:** (7, −2)
 4. "Which rotation around the origin takes (4, −3) to (3, 4)? How do you know?" **Answer:** 90° counterclockwise; the rule (x, y) → (−y, x) turns (4, −3) into (3, 4)
 
-**Mastery:** 3 of 4 correct, including item 4 with a reason.
+**Mastery:** 3 of 4 correct, including item 4 with a reason. If not yet, draw the steps from the origin to the point on tracing paper, pin the origin and turn it. Read where the point lands. Play Spin to Score and ask items 2 and 3 again.
 
 ## Hands-on activities
 
