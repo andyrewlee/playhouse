@@ -52,6 +52,16 @@ And start with the frog, not the capitals. Say what you liked in the writing bef
 - **Putting 's on anything with more than one, as in "two cat's".** Both kinds of s sound the same. Ask, "Does the cat own something, or are there just two cats?"
 - **Turning b and d around.** Everything else in a child's world keeps its name when it's flipped. A cup is a cup. Letters are the odd ones out, so it takes time and practice.
 
+## What a good answer sounds like
+
+You ask for two sentences about a pet.
+
+- **Good:** *My dog Rex runs fast. He likes his red ball.* It has capitals, end marks, a name with a capital, and verbs that match.
+- **Nearly:** *My dog rex run fast. He likes his red ball.* It's easy to read, with two things to mend. Choose one: "One dog. Do we say *run* or *runs*?"
+- **Not yet:** *my dog rex and he run and he has a ball*. The ideas are there with no stops. Read it aloud and ask where each sentence ends.
+
+**To mark a piece**, first say what you liked. Then look for one kind of thing: this week capitals, next week end marks. Put a small dot in the margin beside a line that needs another look, and let your child find what it is. Fixing everything yourself teaches them that you're good at grammar.
+
 ## Try it yourself
 
 1. Which end mark: "Where are my socks"? "Please feed the cat"?

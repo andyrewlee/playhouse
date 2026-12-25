@@ -58,6 +58,22 @@ The words all came from the child. The grown-up only asked twice.
 - **Beginning every sentence with "And then".** It's how they talk, and in talk it works well. Give them four cards with *first, next, then* and *finally*, and use each one once.
 - **Saying "It's done!" when you ask for more.** A question can sound like a complaint, and writing is tiring for small hands. Ask for one more detail, not five, and offer to be the scribe for it.
 
+## What a good answer sounds like
+
+Here is one true story, written three ways.
+
+- **Good:** *Last week I lost my toth. First it was wigly. Then I bit an apple and it came out! I felt proud.* It has order, a detail and an ending with a feeling.
+- **Nearly:** *I lost my tooth. I bit an apple. It was fun.* The events are there. Ask one question: "What did you do when you saw it?" Add that answer.
+- **Not yet:** *I lost my tooth and I like apples and my dog is big.* It wanders. Have them tell you only about the tooth, and touch a finger for each part.
+
+**To mark a piece**, ask:
+
+1. Can I tell what it's about?
+2. Does the middle give me something: a reason, two facts, or two events in order?
+3. Does it end, or just stop?
+
+Three yeses is a good piece. The first no is what to work on. Notice that the good one has two misspelled words, and they cost it nothing.
+
 ## Try it yourself
 
 1. Fact or opinion: "Winter is colder than summer where we live"? "Winter is better than summer"?

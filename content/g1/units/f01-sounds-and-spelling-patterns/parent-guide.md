@@ -52,6 +52,22 @@ Think out loud: "Both have four letters, but I'm listening, not looking. *Ship*.
 - **Reading *ship* as "s-hip".** They have learned one letter, one sound, and are sticking to it. Lay one finger across both letters: one finger, one sound.
 - **Mixing up short e and short i.** The two are made close together in the mouth, and in some accents *pen* and *pin* sound alike. Use *egg* and *itch* as anchors: "egg, bed" and "itch, bid". If they're the same in your own speech, don't worry. Just show your child how each word is spelled.
 
+## What a good answer sounds like
+
+You ask, "What sounds do you hear in *frog*?"
+
+- **Good:** "/f/ /r/ /o/ /g/." Four sounds, in order.
+- **Nearly:** "/fr/ /o/ /g/." The blend is still in one lump. Say "fr" slowly and ask, "Is that one sound or two?"
+- **Not yet:** "F, r, o, g," as letter names. Turn the paper over and use only your mouths.
+
+They read *The ship can stop.*
+
+- **Good:** "The ship can s-top, stop." Slow, and every sound is there.
+- **Nearly:** "The s-hip... ship can sop." One team fixed, one blend short. Go back to *stop* only.
+- **Not yet:** "The shop can stop." Point to the *i* and ask for its sound.
+
+They write *chest*: *chest* is good, *chet* is nearly (one sound of the blend is missing), and *hst* isn't there yet.
+
 ## Try it yourself
 
 1. How many sounds are in *lamp*? In *bath*?

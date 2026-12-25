@@ -49,6 +49,26 @@ Think out loud: "It's long, so I'll look for the vowels. There's u, there's i, a
 - **Counting two beats in *cake* or *seat*.** They were told "one beat for each vowel" and counted letters. Say "vowel *sound*" every time, and let the chin settle it.
 - **Reading *jumped* as "jump-ed".** They see e and d, and say both. Read it both ways and ask which one people actually say. Their ear already knows.
 
+## What a good answer sounds like
+
+They read *hope*.
+
+- **Good:** "Hope," or "Hop... no, there's an e. Hope!"
+- **Nearly:** "Hop," fixed when you ask, "What's at the end?"
+- **Not yet:** "Hop-eh." Cover the e, and remind them it's silent but busy.
+
+They read *rabbit*.
+
+- **Good:** "Rab... bit. Rabbit!"
+- **Nearly:** "Rab-bite." They split it in the right place. Ask, "Is that a word you know?"
+- **Not yet:** "Rain," from the first letters. Help them find the two vowels first.
+
+They write *rain*.
+
+- **Good:** *rain*.
+- **Nearly:** *rane*. They know a long vowel needs a signal, and chose the other one. Say so, then show the team.
+- **Not yet:** *ran*. Read back exactly what they wrote, and ask what would make the *a* say its name.
+
 ## Try it yourself
 
 1. What does the e do in *bike*?

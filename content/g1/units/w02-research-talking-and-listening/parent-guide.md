@@ -52,6 +52,22 @@ Notice that the answer comes with where it came from.
 - **Nodding when they're lost.** They've noticed that nodding makes people happy. Agree on a quiet signal, such as a sideways thumb for "sort of", and thank them each time they use it.
 - **Calling a guess a memory.** "Frogs live a hundred years, I remember!" To them, a strong feeling and a memory are much the same. Ask, "Did you see it, hear it, or guess it?" All three are allowed, as long as we say which.
 
+## What a good answer sounds like
+
+You say, "I saw a goose at the pond today."
+
+- **Good:** "Was it chasing anybody?" It uses what you said.
+- **Nearly:** "I saw a dog today." It's a turn, and it's about animals, but it starts again with them. Say, "Ask me one thing about the goose first."
+- **Not yet:** "Can I have a snack?" Tell them you'll come back to it, then offer a start: "Where...?"
+
+You ask, "Do worms like wet soil? How do you know?"
+
+- **Good:** "Yes. The book said their skin has to stay wet."
+- **Nearly:** "Yes, I just know." Ask, "Did we see it or read it?"
+- **Not yet:** "Worms are gross." Go back to the question, and find the line together.
+
+For how-to steps, try following them exactly as written. If you can do it, they're good. If you get stuck, show them where.
+
 ## Try it yourself
 
 1. Your child says, "Grandma's cat had kittens." Give one question that clears something up and one that finds out more.

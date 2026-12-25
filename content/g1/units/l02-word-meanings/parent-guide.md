@@ -51,6 +51,22 @@ Think out loud: "I don't know *slick*. What happened? Leo slid. What makes peopl
 - **Seeing word parts everywhere.** Having learned that *un* means not, they decide that *uncle* is "not cle". It's a sensible test of the rule. Show them the check: is what's left a real word that fits?
 - **Reaching for the biggest word every time.** If *gigantic* is a better word than *big*, then surely the ant is gigantic. Ask, "Is that true of an ant?" The best word is the one that fits.
 
+## What a good answer sounds like
+
+You ask, "What does *drowsy* mean? *Nora was so drowsy that her eyes kept closing.*"
+
+- **Good:** "Sleepy, because her eyes kept closing." A meaning, and the clue.
+- **Nearly:** "Sleepy," with no clue, or "Her eyes were closing," with no meaning. Ask for the other half.
+- **Not yet:** "Drowning?" They went by the sound. Cover the word and ask what could go there.
+
+You ask, "What's a duck?"
+
+- **Good:** "A bird that swims."
+- **Nearly:** "A bird." Ask, "How is it different from a robin?"
+- **Not yet:** "It says quack." It's a true feature. Ask, "What kind of thing is it?"
+
+You ask for a sentence with *cozy*. "My bed is cozy with the big blanket" is good, because it shows the meaning. "It is cozy" is nearly there: ask, "What is, and why?"
+
 ## Try it yourself
 
 1. "The kitten was timid, so it hid behind the sofa." What might *timid* mean, and what's the clue?

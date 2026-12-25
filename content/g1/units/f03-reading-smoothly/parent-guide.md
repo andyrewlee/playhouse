@@ -48,6 +48,22 @@ Think out loud: "There are marks around *Is it snowing?*, so that's Meg talking.
 - **Racing through a third reading.** We praise children for getting quicker, so quick starts to look like the goal. Say, "Try it as if you're telling it to me." Then ask what happened.
 - **Leaving off endings, reading *looked* as *look*.** Once they recognize a word, their eyes move on. Cover the ending, read the word, then uncover it.
 
+## What a good answer sounds like
+
+They read: *Meg put on her coat. "Is it snowing?" she asked.*
+
+- **Good:** Every word is right, there's a stop at the period, and Meg's voice goes up. A slip that they fix alone still counts as good.
+- **Nearly:** The words are right, but it's flat, or it runs straight past the period. Read it to them once, then have them copy your voice.
+- **Not yet:** They stop to sound out most of the words. That page is for later. Choose an easier one.
+
+You ask, "What happened?"
+
+- **Good:** "Meg put her coat on, and she wants to know if it's snowing."
+- **Nearly:** "It's snowing." Close. Ask, "Does she know that yet?"
+- **Not yet:** "I don't know." Read it again for the meaning, and don't mention speed.
+
+As a rough guide, if more than one word in ten is hard, the page is too hard for smooth reading.
+
 ## Try it yourself
 
 1. The page says *The dog ran down the path.* Your child reads *The dog ran down the road.* What was right, and what was missed?

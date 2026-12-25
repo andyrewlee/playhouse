@@ -54,6 +54,22 @@ Here is a short text.
 - **Answering from memory.** They know that squirrels love peanuts, so in it goes. True or not, it isn't an answer about this text. Try, "Interesting! Does it say so here?"
 - **Swapping *because* and *so*.** Both words join a cause to a result, so they feel alike. "It rained, so I'm wet" and "I'm wet because it rained" tell the same story from opposite ends. Say both, and act them out.
 
+## What a good answer sounds like
+
+You ask, "What's the text mostly about?"
+
+- **Good:** "How a snail's shell helps it." "Snails and their shells" is just as good.
+- **Nearly:** "Snails." True, but wide. Ask, "What about snails?"
+- **Not yet:** "Rain." It's one detail from the end. Point to each sentence and ask, "Is this one about rain?"
+
+You ask, "Why does a snail seal itself inside?"
+
+- **Good:** "Because it's dry, and it has to stay wet."
+- **Nearly:** "To be safe." The shell does do that, but it's the answer to another question. Read the sentence about dry weather again.
+- **Not yet:** "Because it's shy." Ask, "Where does it say so?" Then look together.
+
+"It doesn't say" is a good answer when it's true. Ask a question like that now and then, so they get used to checking.
+
 ## Try it yourself
 
 1. A text has parts called *What foxes eat*, *Fox dens* and *Fox cubs*. What's the main topic?

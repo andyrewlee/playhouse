@@ -52,6 +52,22 @@ Here is a tiny story.
 - **Giving an event as the lesson.** What happened is on the page, and the lesson isn't. Ask, "What should you do next time something like that happens to you?"
 - **Thinking whoever is speaking is telling the story.** A voice is a voice, to a six-year-old. Point to "said Omar" and ask, "Who's telling us that Omar said it?"
 
+## What a good answer sounds like
+
+You ask, "How does Omar feel in the middle, and how do you know?"
+
+- **Good:** "Mad. He threw his kite and called it stupid." An answer, and proof from the story.
+- **Nearly:** "Mad," or "He threw it." Each is half. Ask, "What makes you think so?" or "So how did he feel?"
+- **Not yet:** "Happy." He is, but at the end. Read the middle again and ask what he *did*.
+
+You ask, "What's the lesson?"
+
+- **Good:** "If it doesn't work, find out what's wrong."
+- **Nearly:** "Fix your kite." It's advice, but only about kites. Ask, "What if it was a bike?"
+- **Not yet:** "They put a ribbon on." That's an event. Say, "That's what happened. What did Omar learn?"
+
+A lesson that isn't yours can still be right. "Let people help you" fits this story, too, because his sister did.
+
 ## Try it yourself
 
 1. In the kite story, what is the problem and how is it solved?
