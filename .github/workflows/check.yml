@@ -1,0 +1,57 @@
+# The whole of `bun run check`, in parts side by side. It only reads and never deploys.
+name: Check
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# One run at a time: while it runs, only the newest push waits, so quick pushes don't stop each other.
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  part:
+    name: ${{ matrix.name }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: format, run: bun run format:check }
+          - { name: lint, run: bun run lint }
+          - { name: types, run: bun run typecheck }
+          - name: maps
+            run: bun run --cwd packages/content standards-map && git diff --exit-code
+          - { name: content, run: cd packages/content && bun test --timeout 60000 }
+          - { name: printables, run: cd packages/printables && bun test --timeout 120000 }
+          - { name: curriculum, run: bun run --cwd packages/curriculum test }
+          - name: small packages
+            run: |
+              status=0
+              for p in packages/family packages/art packages/ui packages/uicontext apps/server infra; do
+                echo "== $p"; bun run --cwd "$p" test || status=1
+              done
+              exit $status
+          - name: worksheets
+            run: |
+              uv run -q --no-project --with reportlab==5.0.0 python -I tools/worksheets/test_render.py
+              cd content/k3 && uv run -q --no-project --with reportlab==5.0.0 python -I tools/test_render.py
+          - { name: app 1, run: cd apps/app && bun ../../tools/test-files.ts --jobs 3 --shard 1/4 }
+          - { name: app 2, run: cd apps/app && bun ../../tools/test-files.ts --jobs 3 --shard 2/4 }
+          - { name: app 3, run: cd apps/app && bun ../../tools/test-files.ts --jobs 3 --shard 3/4 }
+          - { name: app 4, run: cd apps/app && bun ../../tools/test-files.ts --jobs 3 --shard 4/4 }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+        with: { bun-version: 1.4.2 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - uses: astral-sh/setup-uv@v6
+      - run: bun install --frozen-lockfile
+      - run: bun run --cwd packages/content build
+      - run: ${{ matrix.run }}
