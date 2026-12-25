@@ -10,7 +10,7 @@ Your child will name the four sentence types by counting clauses: simple (one in
 
 ## Prep
 
-About 10 minutes.
+About 15 minutes. Your child can tape and label the bricks for you.
 
 - LEGO or other building bricks in two sizes: five long bricks and three short ones. A long brick is an independent clause; a short brick is a dependent clause. No bricks? Cut long and short rectangles from cereal-box cardboard.
 - Masking tape and a marker. Put a strip of tape on each brick and write on it. Long bricks: "we swam", "we ate lunch", "the fog rolled in", "the keeper lit the lamp", "we watched from the beach". Short bricks: "after we swam", "when the fog rolled in", "because the fog was thick".

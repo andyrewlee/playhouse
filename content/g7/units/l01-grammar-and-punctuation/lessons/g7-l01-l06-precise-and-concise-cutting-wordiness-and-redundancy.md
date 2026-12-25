@@ -10,7 +10,7 @@ This lesson brings the unit together: once your child can build, punctuate and s
 
 ## Prep
 
-About 10 minutes.
+About 20 minutes, or 10 if your child writes the padding cards and the five labels as you read them out, and you both read the two wordy notes from this page, pointing to the wasted words instead of highlighting them.
 
 - Sugar, a teaspoon, a tablespoon and a 1-cup measure on the kitchen counter.
 - Copy or print the article The Mission Lost to a Mix-Up of Units from the reading passage below. It's on the practice page, paragraphs numbered.

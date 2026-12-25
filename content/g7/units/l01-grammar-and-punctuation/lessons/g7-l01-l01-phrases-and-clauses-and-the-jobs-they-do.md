@@ -10,7 +10,7 @@ In grade 6, your child added openers and joined ideas with when and because. Thi
 
 ## Prep
 
-About 10 minutes.
+About 15 minutes.
 
 - Sticky notes (or index cards and tape) and a marker. For the hook, write three notes as if they were texts: "after the game", "after the game ended", "The game ended."
 - For the sort, write eight more notes, one per note: "with a red scarf", "who wore a red scarf", "to win the race", "because the bus was late", "during the storm", "when the storm hit", "the storm hit", "covered in mud".
