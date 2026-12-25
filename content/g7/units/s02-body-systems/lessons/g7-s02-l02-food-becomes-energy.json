@@ -104,8 +104,8 @@
       },
       {
         "type": "choose",
-        "say": "Someone loses 5 kilograms of body fat over a year. Where did most of that mass go?",
-        "options": [{"text": "It turned into energy."}, {"text": "It turned into muscle."}, {"text": "It was breathed out as carbon dioxide, or left as water."}, {"text": "It left as solid waste."}],
+        "say": "A bird flies over the sea for three days without food and lands much lighter. Where did most of its stored fat go?",
+        "options": [{"text": "It turned into energy."}, {"text": "It turned into feathers."}, {"text": "It was breathed out as carbon dioxide, or left as water."}, {"text": "It dropped into the sea as solid waste."}],
         "answer": 2,
         "hints": [
           "What does stored fat react with in cells?",
