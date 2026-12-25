@@ -22,7 +22,7 @@ Plants work both ways. Roots can break rock, but they also hold soil in place, a
 
 10 minutes the day before, 10 on the day. Work outside or in a bathtub.
 
-- The day before: fill a small **plastic** bottle to the very brim with water, screw on the lid and freeze it standing up. Never use glass, because it can shatter.
+- The day before: fill a small **plastic** bottle to the very brim with water, screw on the lid and freeze it standing up. Never use glass, because it can shatter. Stand it in a bag or a bowl, in case the plastic splits.
 - Two shallow trays or foil baking pans of the same size, with one short edge cut or bent down so that water can run off.
 - Damp sand or garden soil, enough for a layer 3 centimeters deep in both.
 - A handful of grass, moss or small leaves and 10 toothpicks.

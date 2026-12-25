@@ -24,7 +24,7 @@ To *compare* solutions, a scientist asks the same questions of each. What does i
 10 minutes.
 
 - Shake table: a baking tray with a rim, about 15 marbles of one size, and a smaller tray or stiff piece of cardboard that lies on the marbles with room to slide.
-- About 50 pieces of dry spaghetti, broken into 10 centimeter lengths, and 35 mini marshmallows or small balls of clay. Keep 10 whole strands too. A slanted brace has to be longer than the sides, about 14 centimeters, so break those off as you need them.
+- About 50 pieces of dry spaghetti, broken into 10 centimeter lengths, and 35 mini marshmallows or small balls of clay. Keep 10 whole strands too. A slanted brace has to be longer than the sides, about 14 centimeters, so break those off as you need them. Leave the marshmallows out of their bag overnight. Fresh ones are so soft that a tower can sag before you shake it.
 - Tape, a ruler, a timer, 4 coins for weights and a piece of card.
 - Know where your sturdy table is, and which tall things in your home aren't fixed to a wall.
 - Clean up marbles as you go, because they're slippery underfoot and dangerous for small children to swallow.
