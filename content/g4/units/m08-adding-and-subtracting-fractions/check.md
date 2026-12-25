@@ -28,7 +28,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 10. **A milk story (4.NF.B.3.d).** "A recipe needs 3 1/3 cups of milk. Gina has poured 2/3 cup. How much more does she need? Write an equation with a box." **Answer:** 2/3 + ? = 3 1/3, so 2 2/3 cups
 11. **Mixed: a tape story (4.NF.B.3.c, 4.NF.B.3.d).** "A roll of tape had 6 1/4 yards. Ali used 1 2/4 yards, then 2 3/4 yards. How much tape is left?" **Answer:** 2 yards (6 1/4 - 1 2/4 = 4 3/4; 4 3/4 - 2 3/4 = 2)
 12. **Mixed: join, then break apart (4.NF.B.3.a, 4.NF.B.3.b).** "Show with a strip why 2/10 + 5/10 = 7/10. Then break 7/10 into three parts a different way." **Answer:** Same-size tenths counted; any three-part sum in tenths, such as 1/10 + 2/10 + 4/10
-13. **On your own: a subtraction to fix (4.NF.B.3.c).** For your child to work alone, in writing. "Ty works out 5 1/8 − 2 3/8 and gets 3 2/8. Ty says, 'I took the small fraction from the big one.' A. Add to show that Ty's answer is wrong. B. Find the right answer. C. Write a different subtraction of mixed numbers that has the same right answer and needs no trading." **Answer:** A: 3 2/8 + 2 3/8 = 5 5/8, not 5 1/8. B: 5 1/8 = 4 9/8, and 4 9/8 − 2 3/8 = 2 6/8 (or 2 3/4). C: Any that works, such as 4 7/8 − 2 1/8.
+13. **On your own: a subtraction to fix (4.NF.B.3.c).** For your child to work alone, in writing. "Ty works out 5 1/8 - 2 3/8 and gets 3 2/8. Ty says, 'I took the small fraction from the big one.' A. Add to show that Ty's answer is wrong. B. Find the right answer. C. Write a different subtraction of mixed numbers that has the same right answer and needs no trading." **Answer:** A: 3 2/8 + 2 3/8 = 5 5/8, not 5 1/8. B: 5 1/8 = 4 9/8, and 4 9/8 - 2 3/8 = 2 6/8 (or 2 3/4). C: Any that works, such as 4 7/8 - 2 1/8.
 
 ## Record sheet
 
@@ -48,6 +48,6 @@ Date: ____________
 | 10 | 4.NF.B.3.d | 2 2/3 cups | | |
 | 11 | 4.NF.B.3.c, 4.NF.B.3.d | 2 yards | | |
 | 12 | 4.NF.B.3.a, 4.NF.B.3.b | 7/10 in three parts | | |
-| 13 | 4.NF.B.3.c | 5 5/8 is not 5 1/8; 2 6/8; such as 4 7/8 − 2 1/8 | | |
+| 13 | 4.NF.B.3.c | 5 5/8 is not 5 1/8; 2 6/8; such as 4 7/8 - 2 1/8 | | |
 
 **Total Got it:** ______ of 12 (items 1 to 12)

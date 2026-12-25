@@ -29,7 +29,7 @@
     {
       "id": "g7-s01-l04-c1",
       "prompt": "Say: 'A drug stops oxygen from getting into a cell. Nothing else is touched. Tell me what happens next, and after that, and after that.'",
-      "lookFor": "Mitochondria can't make much energy, so the ribosomes can't link pieces into proteins, so the cell can't do its work or repair itself and it may die.",
+      "lookFor": "Mitochondria can't get much energy out of sugar, so the ribosomes can't link pieces into proteins, so the cell can't do its work or repair itself and it may die.",
       "ifNotYet": "Run the paper cell with no oxygen slips. At each stall ask 'What are you waiting for? Who makes that?' and draw an arrow for every answer.",
       "standards": ["MS-LS1-2"],
       "milestone": "Explains how the parts of a cell work together as a system."
@@ -83,7 +83,7 @@
       {
         "type": "choose",
         "say": "A poison blocks oxygen. The recipe, the ribosomes and the pieces are all fine. Why does protein building stop?",
-        "options": [{"text": "Ribosomes breathe oxygen themselves."}, {"text": "The recipe in the nucleus falls apart when there is no oxygen."}, {"text": "The membrane closes for good."}, {"text": "Mitochondria can't make enough energy to link the pieces."}],
+        "options": [{"text": "Ribosomes breathe oxygen themselves."}, {"text": "The recipe in the nucleus falls apart when there is no oxygen."}, {"text": "The membrane closes for good."}, {"text": "Mitochondria can't release enough energy to link the pieces."}],
         "answer": 3,
         "hints": [
           "Which part of the paper cell used the oxygen slips?",
@@ -129,7 +129,7 @@
       {
         "type": "choose",
         "say": "After a meal, a beta cell lets out insulin. What tells it to?",
-        "options": [{"text": "The brain counts the bites and sends the pancreas an order for insulin."}, {"text": "The stomach sends it a protein recipe."}, {"text": "The nucleus sees the food."}, {"text": "More sugar comes in, so its mitochondria make more energy."}],
+        "options": [{"text": "The brain counts the bites and sends the pancreas an order for insulin."}, {"text": "The stomach sends it a protein recipe."}, {"text": "The nucleus sees the food."}, {"text": "More sugar comes in, so its mitochondria release more energy."}],
         "answer": 3,
         "hints": [
           "What reaches the blood after you eat?",

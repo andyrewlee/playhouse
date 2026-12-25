@@ -8,7 +8,7 @@ These three problems are for a child who finds this unit easy and likes to think
 
 ## The problems
 
-**1. The torn price tag** (after lesson 4)
+**1. The torn price tag** (after lesson 6)
 
 A number has two digits before the decimal point and three after it. Here is all that is left of the tag:
 

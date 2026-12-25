@@ -83,13 +83,13 @@
       },
       {
         "type": "sort",
-        "say": "What does each line of the advertisement do?",
+        "say": "Here is the advertisement in today's words. What does each part do?",
         "bins": [{"text": "It says so on purpose"}, {"text": "It admits something by accident"}],
         "items": [
           {"text": "She is about 5 feet 4 inches high.", "bin": 0},
           {"text": "There is a $100 reward.", "bin": 0},
           {"text": "She probably has a plan to reach the North.", "bin": 1},
-          {"text": "She speaks easily and well, and she is a good seamstress.", "bin": 1}
+          {"text": "She speaks easily, and she is a good seamstress.", "bin": 1}
         ],
         "hints": [
           "What did he need readers to know so that they could catch her?",

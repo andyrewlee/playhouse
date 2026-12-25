@@ -37,8 +37,8 @@
     },
     {
       "id": "g7-m10-check-04",
-      "prompt": "Say: 'A bottle cap was tossed 80 times. It landed top up 28 times and top down 52 times. Make a probability model from the data. Do the two outcomes seem equally likely? Predict the number of top-up landings in 400 tosses.'",
-      "lookFor": "Top up 28/80 = 0.35, top down 52/80 = 0.65, which add to 1. They don't seem equally likely: equally likely would give about 40 each. About 140 top-up landings in 400 tosses (0.35 × 400).",
+      "prompt": "Say: 'A chess pawn was dropped 60 times. It landed standing up 12 times and on its side 48 times. Make a probability model from the data. Do the two outcomes seem equally likely? Predict how many times it would land standing up in 300 drops.'",
+      "lookFor": "Standing up 12/60 = 0.2, on its side 48/60 = 0.8, which add to 1. They don't seem equally likely: equally likely would give about 30 each. About 60 standing landings in 300 drops (0.2 × 300).",
       "ifNotYet": "Revisit g7-m10-l04. Toss a bottle cap 20 times together, write each count over 20, and add the two to check for 1. Ask 'If they were equally likely, how many would each get?' Build one model a day for a week.",
       "standards": ["7.SP.C.7.b"],
       "lessons": ["g7-m10-l04"]
@@ -101,9 +101,9 @@
     },
     {
       "id": "g7-m10-check-12",
-      "prompt": "Say: 'Make a table of outcomes for rolling a red number cube and a blue number cube. Which outcomes make a sum of 6? How many outcomes show at least one 5?'",
-      "lookFor": "A 6 by 6 table of 36 outcomes. A sum of 6: (1, 5), (2, 4), (3, 3), (4, 2), (5, 1). At least one 5: the 5 row and the 5 column, 11 outcomes, because (5, 5) is counted only once.",
-      "ifNotYet": "Revisit g7-m10-l05. Fill in the table together one row at a time, then color the event. Ask 'Did you count (5, 5) twice?' Do one table event a day for a week, then ask again.",
+      "prompt": "Say: 'Make a table of outcomes for rolling a red number cube and a blue number cube. Which outcomes have two numbers that multiply to 12? How many outcomes show exactly one 2?'",
+      "lookFor": "A 6 by 6 table of 36 outcomes. Multiply to 12: (2, 6), (3, 4), (4, 3), (6, 2). Exactly one 2: the 2 row and the 2 column without (2, 2), so 10 outcomes, because (2, 2) has two 2s.",
+      "ifNotYet": "Revisit g7-m10-l05. Fill in the table together one row at a time, then color the event. Ask 'Does (2, 2) have exactly one 2?' Do one table event a day for a week, then ask again.",
       "standards": ["7.SP.C.8.b"],
       "lessons": ["g7-m10-l05"]
     },

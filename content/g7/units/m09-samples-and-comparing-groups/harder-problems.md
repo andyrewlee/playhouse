@@ -8,7 +8,7 @@ These three problems are for a child who finds this unit easy and likes to think
 
 ## The problems
 
-**1. Two polls** (after lesson 3)
+**1. Two polls** (after lesson 4)
 
 Two people ask the same question in the same town. Ada asks a random sample of 20 people, and 60% say yes. Ben asks another random sample of 80 people, and 45% say yes.
 

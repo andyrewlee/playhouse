@@ -16,7 +16,7 @@ None of the energy is gone. Add up the motion, the sound, the bending and the wa
 
 It is also why cars are built the way they are. A car in motion has a lot of energy, and in a crash all of it has to go somewhere fast. A clever car sends most of it into folding up its own front end, so that less of it reaches the people.
 
-**What many adults get wrong:** that a car that crumples is badly made. Older cars look tough because they were stiff. In a crash, though, a stiff front end doesn't use up much of the energy by bending, so more of it reaches the seats. The crumpled hood is doing its job.
+**What many adults get wrong:** that a car that crumples is badly made. Older cars look tough because they were stiff. In a crash, though, a stiff front end doesn't take in much of the energy by bending, so more of it reaches the seats. The crumpled hood is doing its job.
 
 ## Prep
 

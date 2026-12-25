@@ -13,8 +13,8 @@
   "checks": [
     {
       "id": "g2-m04-check-01",
-      "prompt": "Write 52 + 34. Say: 'Solve it. Tell me what you did with the tens and the ones.'",
-      "lookFor": "86, with a reason such as '50 and 30 is 80, 2 and 4 is 6'. No counting on by ones.",
+      "prompt": "Write 52 + 34. Say: 'Solve it. Tell me what you did with the tens and the ones. Did you make a new ten?'",
+      "lookFor": "86, and no new ten, because 6 ones aren't enough, with a reason such as '50 and 30 is 80, 2 and 4 is 6'. No counting on by ones.",
       "ifNotYet": "Revisit g2-m04-l01. Play Strip Snap a few times a week, saying the tens sum and the ones sum aloud, then ask this item again on a new day.",
       "standards": ["2.NBT.B.5"],
       "lessons": ["g2-m04-l01"]
@@ -45,8 +45,8 @@
     },
     {
       "id": "g2-m04-check-05",
-      "prompt": "Write 96 - 43. Say: 'Solve it, then check it by adding.'",
-      "lookFor": "53, then 53 + 43 = 96.",
+      "prompt": "Write 96 - 43. Say: 'Solve it, then check it by adding. Did you need to break a ten?'",
+      "lookFor": "53, then 53 + 43 = 96. No ten to break, because 6 ones are enough to take 3.",
       "ifNotYet": "Revisit g2-m04-l03. Play Take It Back for a week, adding back after every subtraction, then ask again.",
       "standards": ["2.NBT.B.5"],
       "lessons": ["g2-m04-l03"]

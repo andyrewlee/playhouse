@@ -17,7 +17,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 1. **10 more and 10 less (1.NBT.C.5).** Write 83. "What is 10 more than 83? What is 10 less? How do you know?" **Answer:** 93 and 73; one ten more or less, and the ones stay
 2. **Add tens (1.NBT.C.4).** Write 43 + 30. "Solve it. Show me with bundles or a drawing." **Answer:** 73
 3. **Subtract tens (1.NBT.C.6).** Write 60 - 40. "Solve it. Show me how you know." **Answer:** 20
-4. **Add ones (1.NBT.C.4).** Write 71 + 6. "Solve it. Which digits did you add?" **Answer:** 77; the 6 and the 1 one
+4. **Add ones (1.NBT.C.4).** Write 71 + 6. "Solve it. Which digits did you add? Did you make a new ten?" **Answer:** 77; the 6 and the 1 one; no, 7 ones aren't enough
 5. **10 more and 10 less at the edges (1.NBT.C.5).** "What is 10 more than 90? What is 10 less than 17?" **Answer:** 100 and 7
 6. **Make a new ten (1.NBT.C.4).** Write 58 + 4. "Solve it. Did you make a new ten?" **Answer:** 62; yes
 7. **Subtract tens, with zero (1.NBT.C.6).** "What is 30 - 30? What is 90 - 50?" **Answer:** 0 and 40
@@ -43,7 +43,7 @@ Date: ____________
 | 1 | 1.NBT.C.5 | 93 and 73 | | |
 | 2 | 1.NBT.C.4 | 73 | | |
 | 3 | 1.NBT.C.6 | 20 | | |
-| 4 | 1.NBT.C.4 | 77 | | |
+| 4 | 1.NBT.C.4 | 77; no new ten | | |
 | 5 | 1.NBT.C.5 | 100 and 7 | | |
 | 6 | 1.NBT.C.4 | 62 | | |
 | 7 | 1.NBT.C.6 | 0 and 40 | | |

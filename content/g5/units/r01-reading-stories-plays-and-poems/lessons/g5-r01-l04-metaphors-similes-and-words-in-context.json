@@ -103,9 +103,9 @@
         "say": "Is each line from Snow Day a simile or a metaphor?",
         "bins": [{"text": "Simile"}, {"text": "Metaphor"}],
         "items": [
-          {"text": "The world was as quiet as a library at closing time.", "bin": 0},
+          {"text": "The world was hushed, as quiet as a library at closing time.", "bin": 0},
           {"text": "The cars on Maple Street were lumps of sugar.", "bin": 1},
-          {"text": "She stood on her porch, glowing like a lamp.", "bin": 0},
+          {"text": "Mrs. Kowalski stood on her porch, glowing like a lamp.", "bin": 0},
           {"text": "Omar's arms were wet noodles.", "bin": 1}
         ],
         "hints": [

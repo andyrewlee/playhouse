@@ -36,8 +36,8 @@
     },
     {
       "id": "g1-m04-check-04",
-      "prompt": "Write 71 + 6. Say: 'Solve it. Which digits did you add?'",
-      "lookFor": "77, adding 6 to the 1 one and keeping the 7 tens. Not 131.",
+      "prompt": "Write 71 + 6. Say: 'Solve it. Which digits did you add? Did you make a new ten?'",
+      "lookFor": "77, adding 6 to the 1 one and keeping the 7 tens. No new ten, because 7 ones aren't enough. Not 131.",
       "ifNotYet": "Revisit g1-m04-l04. Play Roll and Add with the tens and ones mat for a week, then ask again.",
       "standards": ["1.NBT.C.4"],
       "lessons": ["g1-m04-l04"]

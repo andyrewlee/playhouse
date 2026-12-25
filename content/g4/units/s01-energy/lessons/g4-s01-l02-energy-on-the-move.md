@@ -18,7 +18,7 @@ Last lesson, energy rode along with a marble. But energy can cross a room when n
 
 A handy way to follow any of these is to ask three questions, like tracking a parcel. Where did it come from? How did it travel? What changed where it arrived?
 
-**What many adults get wrong:** that cold moves. We say "shut the door, you're letting the cold in" and "the ice made my drink cold". What really moves is energy, and it goes the other way: out of the warm drink and into the ice. The drink cools because it is losing energy. Your hand on a cold window feels the same thing, energy leaving you.
+**What many adults get wrong:** that cold moves. We say "shut the door, you're letting the cold in" and "the ice made my drink cold". What really moves is energy, and it goes the other way: out of the warm drink and into the ice. The drink cools because energy is leaving it. Your hand on a cold window feels the same thing, energy leaving you.
 
 ## Prep
 

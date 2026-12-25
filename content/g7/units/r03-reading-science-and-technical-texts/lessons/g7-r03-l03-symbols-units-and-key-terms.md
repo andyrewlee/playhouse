@@ -46,7 +46,7 @@ Current is the amount of electric charge flowing through a circuit each second. 
 
 #### mAh: how long it can last
 
-A power bank's biggest number is usually its capacity in milliamp-hours, mAh. A 10,000 mAh power bank could, in theory, supply a current of 1,000 mA for 10 hours, or 2,000 mA for 5 hours. In practice it gives somewhat less, because some energy is lost as heat. Capacity is about how much a battery holds, not how hard it pushes.
+A power bank's biggest number is usually its capacity in milliamp-hours, mAh. A 10,000 mAh power bank could, in theory, supply a current of 1,000 mA for 10 hours, or 2,000 mA for 5 hours. In practice it gives somewhat less, because some of the energy turns into heat. Capacity is about how much a battery holds, not how hard it pushes.
 
 #### W and Wh: power and energy
 
@@ -130,7 +130,7 @@ Your child rereads the article on their own and keeps the decoder chart nearby. 
 3. "inside are six small 1.5-volt cells joined end to end, and their pushes add up to 9 volts." 6 × 1.5 = 9.
 4. One thousandth. Millimeter and milliliter (also milliamp-hour).
 5. 5 × 3 = 15 W.
-6. A: 6,000 ÷ 300 = 20 hours. B: 15,000 ÷ 300 = 50 hours. In practice a little less, because some energy is lost as heat.
+6. A: 6,000 ÷ 300 = 20 hours. B: 15,000 ÷ 300 = 50 hours. In practice a little less, because some of the energy turns into heat.
 7. In this article, a cell is a single unit that makes electricity, like one AA ("a single AA is a cell"). In biology, a cell is the smallest living unit of a living thing. Clue: "The word battery first meant a group of cells joined together."
 8. ~ means alternating current, the kind from a home outlet. Hz, hertz, means cycles per second: the current goes back and forth 50 or 60 times a second. So the charger works with outlets in different countries.
 9. 26,800 mAh = 26.8 amp-hours. 26.8 × 3.7 = 99.16, about 99 Wh. Yes: it is under 100 watt-hours.
@@ -147,7 +147,7 @@ Your child rereads the article on their own and keeps the decoder chart nearby. 
 ## If your child is ready for more
 
 - Your child decodes a food label's units and symbols (g, mg, %, kcal) and writes a short decoder chart for it.
-- Your child explains in writing why a power bank never delivers all of its rated mAh, using the words capacity, current and energy lost as heat.
+- Your child explains in writing why a power bank never delivers all of its rated mAh, using the words capacity, current and heat.
 - With a grown-up, your child reads the specification table in a manual for a device at home and decodes five lines.
 
 ## Computer science twist

@@ -10,7 +10,7 @@ You are warm. You're using energy right now to stay that way, to breathe, and to
 
 Go back a step at a time. Say you had eggs. The hen got her energy from corn. The corn plant got its energy from sunlight, and stored it by building sugar and starch, as your child saw in the last lesson. Try cheese, tuna or toast. The path may be longer, but it always leads to a green thing standing in the light. Your breakfast is packed sunshine.
 
-It helps to keep two things apart: **matter** and **energy**. Matter is the stuff. Energy is what makes things happen: moving, warming, growing, mending. Think of a wind-up toy. The spring is the stuff, and it's still there when the toy stops. The winding is the energy, and it gets used up as the toy goes.
+It helps to keep two things apart: **matter** and **energy**. Matter is the stuff. Energy is what makes things happen: moving, warming, growing, mending. Think of a wind-up toy. The spring is the stuff, and it's still there when the toy stops. The winding is the energy, and it leaves the spring as the toy goes: it turns into movement, sound and a little heat.
 
 Food carries both. Your body keeps some of the matter to build with. It uses the energy for four big jobs: growing, repairing, moving and staying warm. Each time energy is used, it ends up as warmth, and the warmth drifts off. That is why life needs a fresh supply from the sun every day.
 
@@ -63,7 +63,7 @@ About 10 minutes.
 
 ### Step 4. Model: pass the beans (7 min)
 
-**Do:** Put 40 beans in the sun cup. Your child moves 20 to *grass*. Growing uses 10 of those, so put them on the table: they've left as heat. Pass 10 to *grasshopper*. Hopping and growing use up 7. Pass 3 to *bird*.
+**Do:** Put 40 beans in the sun cup. Your child moves 20 to *grass*. Growing uses 10 of those, so put them on the table: they've left as heat. Pass 10 to *grasshopper*. Hopping and growing use 7, and those go on the table too. Pass 3 to *bird*.
 
 **Say:** "What do you think happens if a cat eats the bird?"
 
@@ -91,7 +91,7 @@ Krill feed on living things so small that one drop of sea water can hold thousan
 
 So the whale's lunch works like this. Sunlight falls on the sea. Phytoplankton catch it and store its energy. Krill eat the phytoplankton. The whale takes a huge gulp of water, pushes it out through the bristles in its mouth, and swallows the krill that are left behind. It takes only three steps to get from sunshine to the largest animal on Earth.
 
-That short chain is part of the secret. Krill spend energy swimming, growing and staying alive, and so does every other animal. The energy they spend can't be passed on. If the whale ate big fish, which ate small fish, which ate krill, much of the sun's energy would be used up on the way. By eating close to the start of the chain, the whale gets its share before too many others have spent it.
+That short chain is part of the secret. Krill spend energy swimming, growing and staying alive, and so does every other animal. The energy they spend leaves as heat, so it can't be passed on. If the whale ate big fish, which ate small fish, which ate krill, much of the sun's energy would leave as heat on the way. By eating close to the start of the chain, the whale gets its share before too many others have spent it.
 
 The whale spends its share too. It swims, it sings, it grows, it keeps its huge body warm in cold water. And when it's finished with its meal, its droppings float near the surface. They hold iron, which phytoplankton need. So the biggest animal helps to feed the smallest ones, and tomorrow the sun will rise and start it all again.
 
@@ -142,7 +142,7 @@ Put the chains, the beans and the passage out of reach. If your child wants to d
 7. Raj says, "I ate a burger, so my energy came from a cow, not from the sun." How is he right, and what has he left out?
 8. A big volcano fills the sky with ash, and for months the sunlight is dim. Lions don't eat plants. Would the lions be all right? Explain.
 
-**Answer key:** 1. Growing, repairing its body, moving and staying warm. 2. Sun, seeds, mouse, hawk. 3. From the eaten to the eater; they show which way energy moves. 4. Sun to plant to animal to person, with labeled arrows and the legs moving. 5. From food stored in its white part, which it had made earlier in sunlight. 6. At each step most of the energy is used up, so there's less left for the foxes than there was for the rabbits. 7. The energy did come to him from the cow, but the cow got it from plants, and the plants got it from the sun. 8. No. Plants would make less food, so plant-eaters would have less to eat, and then the lions would too.
+**Answer key:** 1. Growing, repairing its body, moving and staying warm. 2. Sun, seeds, mouse, hawk. 3. From the eaten to the eater; they show which way energy moves. 4. Sun to plant to animal to person, with labeled arrows and the legs moving. 5. From food stored in its white part, which it had made earlier in sunlight. 6. At each step most of the energy leaves as heat, so there's less left for the foxes than there was for the rabbits. 7. The energy did come to him from the cow, but the cow got it from plants, and the plants got it from the sun. 8. No. Plants would make less food, so plant-eaters would have less to eat, and then the lions would too.
 
 ## If your child needs more support
 

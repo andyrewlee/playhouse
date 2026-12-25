@@ -49,7 +49,7 @@
     {
       "id": "g5-s02-check-06",
       "prompt": "Put 20 beans in a pile for the energy in some seeds. Say: 'A mouse eats these seeds. Later an owl eats the mouse. Use the beans to show me what happens to the energy.'",
-      "lookFor": "Most of the beans are used up by the mouse (moving, growing, staying warm) and leave as heat. Only a few go on to the owl.",
+      "lookFor": "The mouse uses most of the beans (moving, growing, staying warm), and they leave as heat. Only a few go on to the owl.",
       "ifNotYet": "Revisit g5-s02-l02. Do the bean model again with new animals, naming a use for each bean that leaves.",
       "standards": ["5-PS3-1"],
       "lessons": ["g5-s02-l02"]

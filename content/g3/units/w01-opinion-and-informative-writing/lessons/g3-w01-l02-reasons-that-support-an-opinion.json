@@ -91,7 +91,7 @@
       },
       {
         "type": "sort",
-        "say": "The opinion is: Pip is brave. Sort the sentences from the story. Which ones support the opinion, and which don't?",
+        "say": "The opinion is: Pip is brave. Sort these facts from the story. Which ones support the opinion, and which don't?",
         "bins": [{"text": "Supports the opinion"}, {"text": "Does not support it"}],
         "items": [
           {"text": "Pip climbs to the top room even though it scares Pip most.", "bin": 0},

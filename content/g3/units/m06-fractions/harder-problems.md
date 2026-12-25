@@ -22,7 +22,7 @@ Use only halves, thirds, fourths, sixths and eighths. Find every different fract
 
 Then put them in order, from smallest to biggest.
 
-**3. The frog and the toad** (after lesson 4)
+**3. The frog and the toad** (after lesson 5)
 
 A frog and a toad start at 0 on a number line. Every jump of the frog is 1/4 long. Every jump of the toad is 1/6 long. They both jump until they get to 2.
 

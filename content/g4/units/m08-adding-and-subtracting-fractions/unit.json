@@ -109,8 +109,8 @@
     },
     {
       "id": "g4-m08-check-m3",
-      "prompt": "For your child to work alone, in writing, with no hints: Ty works out 5 1/8 − 2 3/8 and gets 3 2/8. Ty says, 'I took the small fraction from the big one.' A. Add to show that Ty's answer is wrong. B. Find the right answer. C. Write a different subtraction of mixed numbers that has the same right answer and needs no trading.",
-      "lookFor": "A: 3 2/8 + 2 3/8 = 5 5/8, not 5 1/8. B: 5 1/8 = 4 9/8, and 4 9/8 − 2 3/8 = 2 6/8 (or 2 3/4). C: Any that works, such as 4 7/8 − 2 1/8.",
+      "prompt": "For your child to work alone, in writing, with no hints: Ty works out 5 1/8 - 2 3/8 and gets 3 2/8. Ty says, 'I took the small fraction from the big one.' A. Add to show that Ty's answer is wrong. B. Find the right answer. C. Write a different subtraction of mixed numbers that has the same right answer and needs no trading.",
+      "lookFor": "A: 3 2/8 + 2 3/8 = 5 5/8, not 5 1/8. B: 5 1/8 = 4 9/8, and 4 9/8 - 2 3/8 = 2 6/8 (or 2 3/4). C: Any that works, such as 4 7/8 - 2 1/8.",
       "ifNotYet": "Revisit g4-m08-l04 and g4-m08-l05. Do one subtraction a day with paper circles cut in eighths, and trade one whole for 8 eighths when you run short.",
       "standards": ["4.NF.B.3.c"],
       "lessons": ["g4-m08-l04", "g4-m08-l05"]

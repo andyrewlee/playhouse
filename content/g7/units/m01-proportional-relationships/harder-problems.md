@@ -36,7 +36,7 @@ Which tests can you trust? For each bad test, make a table that passes it but is
 
 y is proportional to x, and z is proportional to x. Say y = 3x and z = 5x.
 
-Is y + z proportional to x? Is y − z? Is y × z?
+Is y + z proportional to x? Is z − y? Is y × z?
 
 Decide for these, and then explain why it's true for any two constants. Can you think of a real situation for each?
 
@@ -74,7 +74,7 @@ Ben's test passes x = 1, 2, 3 with y = 3, 6, 10. One pair isn't enough. Repair: 
 - **Hint 2:** Look at y + z. What do you multiply x by to get it?
 - **Hint 3:** For y × z, what happens when x doubles?
 
-**Answer:** y + z = 3x + 5x = 8x, so it is proportional with constant 8. y − z = −2x is too, with constant −2. For any constants a and b, ax + bx = (a + b)x and ax − bx = (a − b)x.
+**Answer:** y + z = 3x + 5x = 8x, so it is proportional with constant 8. z − y = 5x − 3x = 2x is too, with constant 2. For any constants a and b, ax + bx = (a + b)x and bx − ax = (b − a)x.
 
 y × z isn't. 3x × 5x is 15 times x times x. For x = 1, 2, 3 it is 15, 60, 135. When x doubles, both parts double, so the product is 4 times as big.
 
