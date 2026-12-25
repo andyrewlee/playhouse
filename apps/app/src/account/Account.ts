@@ -22,6 +22,7 @@ import {
 	type Device,
 } from "./Device"
 import { cleared, clearedIsSent } from "../engine/cleared"
+import { clearClips } from "../engine/clips"
 import { loadSettings } from "../engine/settings"
 import { askVersion, layVersion, nameKid, send, takeUp, version } from "./Sync"
 
@@ -174,10 +175,14 @@ const pickKid = (family: Family, before: string | null): string | null =>
 	family.kids.find((k) => k.id === before)?.id ?? family.kids[0]?.id ?? null
 
 /** Takes the family's work off this device, with everything that says whose it was. */
-const wipeDevice = Effect.sync(() => {
-	forgetKid()
-	dropAside()
-	localStorage.removeItem(DEVICE_KEY)
+const wipeDevice = Effect.gen(function* () {
+	yield* Effect.sync(() => {
+		forgetKid()
+		dropAside()
+		localStorage.removeItem(DEVICE_KEY)
+	})
+	// the grown-up's own voice too; a browser that won't answer must not hold up the rest
+	yield* Effect.tryPromise(clearClips).pipe(Effect.timeout("3 seconds"), Effect.ignore)
 })
 
 /**

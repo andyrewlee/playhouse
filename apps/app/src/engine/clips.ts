@@ -147,6 +147,15 @@ export async function deleteClip(id: string): Promise<void> {
 	changed()
 }
 
+/** Takes every recording off this device: the family's account was deleted. */
+export async function clearClips(): Promise<void> {
+	const s = currentStore()
+	if (!s) return
+	await Promise.all((await s.list()).map((id) => s.delete(id)))
+	clips = new Map()
+	changed()
+}
+
 /** Calls `listener` after every clip saved or deleted (and once the saved ones are loaded). */
 export function onClipsChanged(listener: () => void): () => void {
 	listeners.add(listener)

@@ -142,8 +142,10 @@ Everything reads the built course through `src/course/data.ts`, which bundles it
 
 ## Privacy
 
+Parents read the short version in the app, under "Your family's data" on the How to teach page (`src/islands/help/HelpPage.ts`). Change both together.
+
 - **Signed in:** each kid's name or nickname, level, interests, notes, settings, progress and personalized lessons are kept in the family's own database on the server, so they follow the family between devices. The agents a parent connects can read them, and can change lessons only if the parent allowed it. The family's time zone is kept too, so an agent knows what day it is for them. "Delete my account" on the Kids page deletes all of it, once the parent has typed their email: the family's database, their sign-ins on every device, a code or an agent's sign-in still waiting, and their agents' grants and tokens. A device that still has a copy clears it the next time it is open and online, and sends nothing. Two things stay: the time it was deleted, in the family's empty database (named by the email), so that a sign-in from before can't bring anything back; and Cloudflare's own point-in-time recovery of that database and log of the emails sent, for about 30 days. An app that registered itself to connect stays registered for up to 90 days, with nothing in it about the parent.
-- **On the device:** the same settings and progress are kept in this browser's `localStorage`, so lessons work offline.
+- **On the device:** the same settings and progress are kept in this browser's `localStorage`, so lessons work offline. Letter sounds a grown-up records are kept in its IndexedDB and never uploaded. They stay after signing out, and go when the account is deleted.
 - **Not collected:** birthdates, last names and photos aren't asked for. There are no analytics or ads.
 - **Camera:** off until someone turns it on in a moving game. The pose model runs in the browser, and no picture is kept or sent anywhere.
 - **Missed questions:** the attempt log keeps what a question asked and what the child chose first, so a parent's agent can help with it.

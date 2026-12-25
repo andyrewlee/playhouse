@@ -1,7 +1,8 @@
 /**
  * "How to teach" in Effect UI: the short course for a grown-up who has never taught (its words are
  * TEACHING in @playhouse/curriculum, which a family's agent reads too), then how the app's screen
- * time and progress work, and where the printables are for the chosen level.
+ * time and progress work, where the printables are for the chosen level, and what is kept about the
+ * family (the long version is Privacy in apps/app/README.md).
  *
  * The level comes from the shared settings atom (../atoms.ts), so the Model is empty. The one
  * message is a press on a link in "On this page": it scrolls to that section and moves focus to
@@ -26,6 +27,7 @@ const APP_SECTIONS = [
 	["screens", "Screen time"],
 	["progress", "Checks, reviews and progress"],
 	["printables", "Printables"],
+	["data", "Your family's data"],
 ] as const
 export const HELP_SECTIONS: ReadonlyArray<readonly [string, string]> = [
 	...TEACHING.map((c) => [c.id, c.title] as const),
@@ -159,7 +161,7 @@ export const HelpPage = Html.component({
 					a("#/progress", "Progress"),
 					" shows it all, and you can export it as ",
 					code("progress.local.json"),
-					". Only your family and the agents you connect can see it.",
+					". Other families can't see it. The agents you connect can.",
 				),
 			),
 
@@ -189,6 +191,55 @@ export const HelpPage = Html.component({
 								)
 						}),
 					),
+			),
+
+			section(
+				"data",
+				list(
+					[
+						b("Without signing in, "),
+						"your child's progress and settings stay in this browser. Clearing the browser's data erases them.",
+					],
+					[
+						b("Signed in, "),
+						"we keep your email, your time zone and, for each child, a first name or nickname, level, interests, notes, settings, progress, answers and changed lessons. We also keep the pictures you or your agent add. That is how your other devices can show the same work.",
+					],
+					[
+						b("Leave out "),
+						"last names, birthdates, photos of your child and anything private. Playhouse doesn't ask for them, and it can't tell if you type them in a note. Your data isn't locked with a key only you have, so whoever runs this site could open it.",
+					],
+					[
+						b("Agents you connect "),
+						"can read all your children's names, notes and progress, and the company behind the agent receives what it reads. You choose whether an agent may make changes or only look. You can disconnect it on ",
+						a("#/connect", "Connect your agent"),
+						", but that doesn't erase what it has already read.",
+					],
+					[
+						b("Camera and microphone "),
+						"are off until a game or a recording needs them. Camera pictures aren't saved or sent. The letter sounds you record stay on this device, even after you sign out. You can delete them on ",
+						a("#/sounds", "Record the letter sounds"),
+						".",
+					],
+					[
+						b("Reading aloud "),
+						"uses your browser's voice. If your device has no voice of its own, the browser may send the words to its maker to be spoken.",
+					],
+					["There are no ads, and nothing tracks you across other sites."],
+					[
+						b("On a shared device, sign out "),
+						"when you finish. If a device is lost, disconnecting your agents doesn't sign it out. A sign-in lasts up to 90 days, and for now the only way to end it from another device is to delete the account.",
+					],
+					[
+						b("To delete everything, "),
+						"go to ",
+						a("#/kids", "Kids"),
+						" and press Delete my account. It can't be undone, so print any school records you need first. Other devices clear themselves the next time Playhouse is open there and online, if they are still signed in. If you aren't sure one is, clear this site's data in its browser.",
+					],
+					[
+						b("After you delete, "),
+						"we keep only the time you did it, so an old sign-in can't bring anything back. Cloudflare, which runs our servers and sends our email, can hold recovery copies and a record of emails sent for about 30 days. Pages you printed or saved, and anything an agent already read, are not erased.",
+					],
+				),
 			),
 		)
 	},

@@ -288,7 +288,9 @@ export const KidsPageNoDeps = Html.component({
 				.attr("aria-label", "Your account")
 				.children(
 					sx(h.p, undefined, styles.about).children(
-						`Signed in as ${account.device.person}. Leaving Playhouse? You can delete everything it keeps about your family.`,
+						`Signed in as ${account.device.person}. Leaving Playhouse? You can delete everything it keeps about your family. `,
+						h.a.attr("href", "#/help?at=help-data").children("What it keeps, in plain words"),
+						".",
 					),
 					Button(h, { size: "sm", emphasis: "ghost" })
 						.disabled(model.busy)
@@ -300,7 +302,7 @@ export const KidsPageNoDeps = Html.component({
 				open: model.deleting,
 				title: "Delete your account?",
 				description:
-					"Every child's progress, school records and changes go for good, with your own pictures, your sign-in and your agents' access. Other devices signed in to it clear themselves the next time Playhouse is open there and online. Print each child's school records first if you may need them. This can't be undone.",
+					"Every child's progress, school records and changes go for good, with your own pictures, the letter sounds you recorded, your sign-in and your agents' access. Other devices signed in to it clear themselves the next time Playhouse is open there and online. Print each child's school records first if you may need them. This can't be undone.",
 				confirmLabel: "Delete everything",
 				confirmDisabled: emailOf(model.confirm) !== account.device.person,
 				body: [

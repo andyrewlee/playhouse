@@ -14,6 +14,7 @@ const { accountLayer, accountNow, catchUp, openAccount, pretendAccount, sendWork
 const { keepDevice, newDevice, readDevice, STORED } = await import("./Device")
 const { ASIDE_KEY } = await import("./Aside")
 const { saveAttempts } = await import("../engine/mastery")
+const { loadClips, memoryClipStore, recordedIds, setClipStore } = await import("../engine/clips")
 
 const kid = (id: string, name: string) => ({
 	id,
@@ -145,9 +146,14 @@ describe("when the account was deleted on another device", () => {
 		localStorage.setItem(STORED.log, JSON.stringify([...logOf("wren"), ...logOf("new")]))
 		localStorage.setItem(ASIDE_KEY, JSON.stringify({ person: family.person, parts: {} }))
 		gone = true
+		const sounds = memoryClipStore({ m: new Blob(["mmm"]), s: new Blob(["sss"]) })
+		setClipStore(sounds)
+		await loadClips()
 		await run(sendWork.pipe(Effect.provide(accountLayer)))
 		await run(catchUp.pipe(Effect.provide(accountLayer)))
 		nothingLeft()
+		// the parent's recorded letter sounds go too
+		expect([await sounds.list(), recordedIds().size]).toEqual([[], 0])
 		await openAccount()
 		expect(puts).toEqual([])
 	})
