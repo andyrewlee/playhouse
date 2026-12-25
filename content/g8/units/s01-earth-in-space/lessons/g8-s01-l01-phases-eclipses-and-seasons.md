@@ -55,7 +55,7 @@ About 10 minutes.
 
 ### Step 3. Test: one trip around (12 min)
 
-**Do:** Your child holds the ball out at arm's length toward the lamp, a little above their head, and turns slowly to the left, watching only the ball. Stop at every eighth of a turn. You stand to one side and call out what you see from there.
+**Do:** Your child holds the ball out at arm's length toward the lamp, a little above their head, and turns slowly to the left, watching only the ball. (In a chair with wheels, you turn the chair, so both their hands are free for the ball.) Stop at every eighth of a turn. You stand to one side and call out what you see from there.
 
 **Say:** "What part of the ball is lit for you now? From where I stand, exactly half is lit. How can we both be right?"
 

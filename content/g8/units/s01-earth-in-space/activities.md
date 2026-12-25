@@ -28,7 +28,7 @@ On your turn, take a slip and choose how to answer. **Say it** for 1 point, or *
 
 **You need:** a clear evening, a place with an open view, a pencil taped to a stick, a blanket, paper
 
-Start while it is still light and the sun has already set. Find the moon, if it's up, and work out from its lit side where the sun has gone. Then lie down and line up the tip of the stick with a bright star or the edge of the moon. Keep your head and the stick still, and watch for five minutes. It slides away. Which one of you is moving?
+Start while it is still light and the sun has already set. Find the moon, if it's up, and work out from its lit side where the sun has gone. Then lie down or lean back, and line up the tip of the stick with a bright star or the edge of the moon. Keep your head and the stick still, and watch for five minutes. It slides away. Which one of you is moving?
 
 Then take turns. Each player points at something in the sky and asks a question that starts with "How do we know...?" The other gives the evidence, or says "I don't know, but we could find out by..." Both are good answers. Write down the best question of the night.
 

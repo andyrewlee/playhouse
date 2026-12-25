@@ -12,7 +12,7 @@ These three problems are for a child who finds this unit easy and likes to think
 
 Take two sheets of paper, each 8 1/2 by 11 inches. Roll one the long way and one the short way, to make a tall thin tube and a short fat one. Neither has a top or a bottom.
 
-Do they hold the same amount? Guess, then find out. How many times as much does one hold as the other?
+Do they hold the same amount? Guess, then find out. (If you rolled the tubes in lesson 1, you know which one wins. The new question is why it wins by exactly this much.) How many times as much does one hold as the other?
 
 Explain why the answer comes from the two sides of the sheet, without any π in it.
 
@@ -26,7 +26,7 @@ What if you turn the full cone upside down and let out water until it is at half
 
 **3. The ball in the glass** (after lesson 5)
 
-A glass is a cylinder with a radius of 4 cm. It has water in it to a height of 10 cm. You put in a steel ball with a radius of 3 cm, and it sinks and is covered. How much does the water rise?
+A glass is a cylinder with a radius of 5 cm. It has water in it to a height of 10 cm. You put in a steel ball with a radius of 3 cm, and it sinks and is covered. How much does the water rise?
 
 A second glass is twice as wide. How much does the water rise there?
 
@@ -64,12 +64,12 @@ Upside down, the empty part is the small cone at the top. It is 1/8 of the cone,
 
 - **Hint 1:** The water goes up because the ball takes up room. How much room?
 - **Hint 2:** The extra water level is a thin cylinder with the same volume as the ball.
-- **Hint 3:** 36π = 16π × rise. For the wide glass, how many times as big is the bottom?
+- **Hint 3:** 36π = 25π × rise. For the wide glass, how many times as big is the bottom?
 
-**Answer:** The ball is 4/3 × π × 27 = 36π cubic cm. The bottom of the glass is 16π square cm. The rise is 36π ÷ 16π = 2.25 cm.
+**Answer:** The ball is 4/3 × π × 27 = 36π cubic cm. The bottom of the glass is 25π square cm. The rise is 36π ÷ 25π = 1.44 cm.
 
-A glass twice as wide has a bottom 4 times as big, so the rise is 2.25 ÷ 4 = 0.5625 cm.
+A glass twice as wide has a bottom 4 times as big, so the rise is 1.44 ÷ 4 = 0.36 cm.
 
-The small ball has 1/2 × 1/2 × 1/2 = 1/8 of the volume, so the rise is 2.25 ÷ 8, about 0.28 cm. You need 8 small balls.
+The small ball has 1/2 × 1/2 × 1/2 = 1/8 of the volume, so the rise is 1.44 ÷ 8 = 0.18 cm. You need 8 small balls.
 
 **What good thinking sounds like:** "The water has to go somewhere." The π cancels, which is a good sign. The height of the water at the start doesn't matter for the rise.

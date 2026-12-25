@@ -12,7 +12,7 @@ Scatter plots work for measurements, like temperatures and heights. Many questio
 
 About 10 minutes.
 
-- Make a 2 by 2 grid on the floor near the front door with masking tape, each square big enough for a few pairs of shoes. Label the rows "Laces" and "No laces" and the columns "Grown-up's" and "Kid's" on sticky notes.
+- Make a 2 by 2 grid with masking tape on the floor near the front door, or on a table covered with newspaper, each square big enough for a few pairs of shoes. Label the rows "Laces" and "No laces" and the columns "Grown-up's" and "Kid's" on sticky notes.
 - Write 20 survey cards, one per adult on a street, each with two answers: "Has a dog?" and "Walks at least 30 minutes most days?". Use these 20 pairs (dog, walks): yes yes, yes yes, no no, yes no, yes yes, no no, no yes, yes yes, no no, yes yes, no no, yes no, yes yes, no no, no yes, yes yes, no no, yes yes, no no, yes yes.
 - On paper, draw an empty two-way table with rows "Has a dog", "No dog", "Total" and columns "Walks most days", "Doesn't", "Total".
 - Write a card with this table, blanks included. Rows: Lives within 1 mile, Lives over 1 mile, Total. Columns: Walks or bikes, Car or bus, Total. Within 1 mile: 24, blank, 30. Over 1 mile: blank, 42, blank. Total: 32, blank, 80.
@@ -109,7 +109,7 @@ The app game has your child drop answers into cells and fill blanks, like Steps 
 ## If your child needs more support
 
 - Write all four cell names in words before tallying ("dog and walks", "dog, doesn't walk").
-- Deal the 20 cards into four piles on the taped floor grid first, the way the shoes went, then count each pile into its cell.
+- Deal the 20 cards into four piles on the taped grid first, the way the shoes went, then count each pile into its cell.
 - For missing cells, fill only rows and columns with exactly one blank, one at a time, ticking each as it's done.
 
 ## If your child is ready for more

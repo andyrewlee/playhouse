@@ -163,4 +163,4 @@ TVs, laptops, tablets and phones are sold by their diagonal in inches. Your chil
 
 ## Connect to life
 
-Missing sides turn up all week: how far out to set a ladder to clean the gutters, how much string a kite needs, whether a long board fits diagonally through the car's back door. When you cut across the corner of a parking lot or a park, ask your child how much walking the shortcut saved, then pace both routes to check.
+Missing sides turn up all week: how far out to set a ladder to clean the gutters, how much string a kite needs, whether a long board fits diagonally through the car's back door. When you cut across the corner of a parking lot or a park, ask your child how much shorter the shortcut was, then measure both ways on a map app to check.

@@ -159,11 +159,11 @@ Your child plots the pairs, spots the strange dot at the left edge and writes a 
 
 Each player secretly writes a data card: a story ("hours of practice and free throws made out of 20") and 7 pairs. Six follow a clear pattern, straight or curved. The seventh can be a planted outlier, or can follow the pattern too. On your turn, hand your card over. The other player plots it and calls the direction, the form, and either "outlier at (__, __)" or "no outlier". They score 1 point for each right call. You score 1 point if they miss your outlier, but if they can show your "outlier" sits no farther from the pattern than the other dots do, they get your point instead. First to 10 points wins. The real choice is how sneaky to make your outlier.
 
-### Stride Survey (15 min)
+### Handful Survey (15 min)
 
-**You need:** a tape measure, a hallway or sidewalk, graph paper, a pencil
+**You need:** a big bowl of dry pasta or beans, a ruler, graph paper, a pencil
 
-Measure the height of each person who wants to join and how far they go in 5 ordinary steps, and plot the pairs. Then have one person take 5 giant steps and add that dot in a different color. Ask "Describe the pattern with all five words. Which dot is an outlier, and why? What would you do with it?"
+Measure each person's hand, from the wrist to the tip of the middle finger, and count how many pieces they can lift in one grab. Plot the pairs. Then have one person grab with both hands and add that dot in a different color. Ask "Describe the pattern with all five words. Which dot is an outlier, and why? What would you do with it?"
 
 ## Connect to life
 

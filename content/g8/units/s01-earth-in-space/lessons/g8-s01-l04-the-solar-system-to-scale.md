@@ -83,7 +83,7 @@ About 10 minutes.
 
 ### Step 5. Walk: sun to Neptune (12 min)
 
-**Do:** Measure one of your child's steps. Put the sun down and walk out, counting steps, and stop at each planet. At Earth, turn and look back at the sun.
+**Do:** Measure one of your child's steps, or one full turn of a wheel (a bike's or a wheelchair's, with a bit of tape on the tire to count by). Put the sun down and set out, counting, and stop at each planet. At Earth, turn and look back at the sun.
 
 **Say:** "Hold up your thumb. Does our little sun look about as big as the real one does?" (Don't look at the real sun to compare. Trust the arithmetic.)
 

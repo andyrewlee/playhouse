@@ -63,11 +63,11 @@ About 10 minutes.
 
 ### Step 4. Model: be the sun (7 min)
 
-**Do:** Your child walks past you in a straight line. As they pass, hold out your hand, and they hold on. Both keep walking and holding, and they swing around you. Then let go.
+**Do:** Your child walks past you in a straight line. As they pass, hold out your hand, and they hold on. Both keep walking and holding, and they swing around you. Then let go. Or do it on the table: your child slides a toy past you on a string, and you pin the end of the string with a finger, then lift it.
 
-**Say:** "Who was doing the turning? Which way did you go when I let go? If I'm the sun, what is my arm?"
+**Say:** "Who was doing the turning? Which way did you go when I let go? If I'm the sun, what is my arm (or the string)?"
 
-**Your child:** "Gravity." Ask a little more. "What's wrong with this model? How is gravity not like an arm?" It doesn't touch, and it gets weaker as you move away.
+**Your child:** "Gravity." Ask a little more. "What's wrong with this model? How is gravity not like an arm or a string?" It doesn't touch, and it gets weaker as you move away.
 
 ### Step 5. Find the pattern: slow outer planets (10 min)
 

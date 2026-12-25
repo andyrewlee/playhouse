@@ -12,7 +12,7 @@ A line on graph paper can only be read roughly. An equation turns it into a tool
 
 About 10 minutes.
 
-- 8 or more identical plastic or paper cups that nest, a ruler marked in cm, and a clear spot on the table.
+- 8 or more identical plastic or paper cups that nest, a ruler marked in cm, and a clear spot on the table. If you stacked cups in an earlier unit, use a different kind, or bowls, so the numbers are new.
 - On graph paper, draw axes for the cups: number of cups across from 0 to 8, height in cm up from 0 to 20.
 - Write a card. "Crickets: Chirps per minute 80, 100, 120, 140, 160, 180, 200. Temperature (°F) 61, 64, 71, 74, 81, 84, 89." On graph paper, draw its axes: chirps across from 0 to 220 by 20, temperature up from 0 to 100 by 10.
 - Write three model cards. "Femur: height = 2.5 × femur + 70 (cm), from adults with femurs of 36 to 50 cm." "Used bikes: price = −15 × age + 240 (dollars, years), from bikes 0 to 8 years old." "Summer camp water: gallons a day = 12 × campers + 150, from days with 20 to 80 campers."

@@ -76,9 +76,9 @@ About 10 minutes.
 
 ### Step 5. Test: your own leg, and a curve (9 min)
 
-**Do:** Measure your child's thigh from the bony bump on the outside of the hip to the outside of the knee joint. Read Line A at that length, then measure their real height.
+**Do:** Measure your child's thigh, or yours if they'd rather, from the bony bump on the outside of the hip to the outside of the knee joint. Read Line A at that length, then measure their real height.
 
-**Say:** "How far off was Line A for you? Why might it miss more for you than for the adults on the card?"
+**Say:** "How far off was Line A? Why might it miss by more here than for the adults on the card?"
 
 **Your child:** "It said 175 and I'm 163, so it missed by 12. I'm still growing, and I measured through my skin." Say "The typical 1.5 cm miss is for adults like the ones on the card."
 
