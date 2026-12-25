@@ -79,102 +79,88 @@
         "show": {"text": "Claim. Reasons. Evidence. Sound? Relevant? Sufficient?"}
       },
       {
-        "type": "choose",
-        "say": "What is Mateo's main claim?",
-        "options": [
-          {"text": "The blacktop measured 128 degrees."},
-          {"text": "Mateo's grandmother has a peach orchard."},
-          {"text": "Ridgeway should turn the empty corner of the field into a schoolyard forest of at least thirty native trees."}
+        "type": "sort",
+        "say": "What part of the argument is each sentence?",
+        "bins": [{"text": "Claim"}, {"text": "Reason"}, {"text": "Evidence"}],
+        "items": [
+          {"text": "Our town should close Oak Street to cars on Sundays.", "bin": 0},
+          {"text": "Families would have a safe place to ride bikes.", "bin": 1},
+          {"text": "Shops would get more people walking by.", "bin": 1},
+          {"text": "On a trial Sunday, 214 people walked past the bakery.", "bin": 2},
+          {"text": "Three riders were hurt by cars there last year.", "bin": 2}
         ],
-        "answer": 2,
         "hints": [
-          "The main claim is what the whole essay is trying to convince the reader to do.",
-          "Two choices are details from inside the essay. What does Mateo ask the school to do?"
-        ],
-        "praise": "Yes. Every reason in the essay is there to hold up that claim."
+          "Which one says what the writer wants?",
+          "Of the rest, which could be counted or looked up? Which say why?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Sort each piece of reasoning from the essay and the speech: sound, or flawed?",
-        "bins": [{"text": "Sound reasoning"}, {"text": "Flawed reasoning"}],
+        "say": "Which flaw is in each argument?",
+        "bins": [{"text": "Together isn't cause"}, {"text": "Only two choices"}, {"text": "Chain of disasters"}, {"text": "Popularity"}],
         "items": [
-          {"text": "The shade was more than 35 degrees cooler than the blacktop on four sunny days, so trees would cool the schoolyard.", "bin": 0},
-          {"text": "Schools with more trees have higher scores, so planting trees will raise our scores.", "bin": 1},
-          {"text": "Either we plant a forest or students will keep getting heat stroke.", "bin": 1},
-          {"text": "Pine Valley's scores rose the year after it switched, so the four-day week made students smarter.", "bin": 1},
-          {"text": "Free trees and volunteer planters would keep the cost of planting low.", "bin": 0},
-          {"text": "If we keep five days, teachers will all quit and our schools will close.", "bin": 1}
+          {"text": "Schools with more trees have higher scores, so trees raise scores.", "bin": 0},
+          {"text": "We buy tablets, or our children will never learn.", "bin": 1},
+          {"text": "If one student eats in class, soon nobody will learn and the school will close.", "bin": 2},
+          {"text": "Everyone on my bus agrees, so it's right.", "bin": 3},
+          {"text": "A million people bought it, so it must work.", "bin": 3}
         ],
         "hints": [
-          "Check each one against the flaw card: two things together treated as cause, only two choices, or a chain of disasters with no evidence.",
-          "Measurements on four days and free trees with volunteers really lead to their conclusions. Higher scores, heat stroke and teachers quitting each use a flaw."
+          "Does it leap from two things that go together, or from one step to a disaster?",
+          "Does it count heads, or leave out other choices?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which part of Mateo's essay is NOT relevant to his claim?",
-        "options": [
-          {"text": "The science club's temperature measurements"},
-          {"text": "His grandmother's peach orchard being his favorite place"},
-          {"text": "Ms. Delgado's ideas for an outdoor lab"}
-        ],
+        "say": "A club says shade cools the playground. Which evidence would be strongest?",
+        "options": [{"text": "One reading, on one hot day"}, {"text": "A student who feels cooler in the shade"}, {"text": "Readings in shade and sun, at noon, on eight days"}, {"text": "A picture of a tree in summer"}],
+        "answer": 2,
+        "hints": [
+          "Which ones compare shade with sun?",
+          "Which one shows it wasn't a lucky day?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Leah says a district saved 1.5 percent of its budget. The district spends $20 million a year. Which judgment is fair?",
+        "options": [{"text": "It proves that every district would save money."}, {"text": "It is relevant, but it is a small saving in only one place."}, {"text": "It isn't relevant, because it is about money."}, {"text": "It is false, because 1.5 percent is small."}],
         "answer": 1,
         "hints": [
-          "Relevant evidence proves that the school should plant a forest. Which one only shows that Mateo likes trees?",
-          "The measurements and the lab are about the schoolyard. Is the orchard?"
-        ],
-        "praise": "Right. It may be true and lovely, but it proves nothing about Ridgeway's schoolyard."
+          "Is the evidence about the thing Leah claims?",
+          "How far can one district's number reach?"
+        ]
       },
       {
         "type": "choose",
-        "say": "What is wrong with the reasoning that more trees mean higher test scores?",
-        "options": [
-          {"text": "Two things happening together doesn't prove one causes the other. Schools with more trees may be different in other ways, like money or class size."},
-          {"text": "Test scores are always wrong, so they never count as evidence."},
-          {"text": "Nothing is wrong with it. If scores and trees go together, trees must cause the scores."}
-        ],
+        "say": "In 2020 a town added a skate park. In 2021 fewer windows were broken. What would best show that the park made the difference?",
+        "options": [{"text": "The mayor says the park is popular."}, {"text": "Broken windows cost $200 each."}, {"text": "The park has six ramps."}, {"text": "Similar towns with no new park saw no drop."}],
+        "answer": 3,
+        "hints": [
+          "What else might have changed in that year?",
+          "How could you see what would have happened without a park?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence judges an argument instead of retelling it?",
+        "options": [{"text": "Mateo gives four reasons for planting trees."}, {"text": "Mateo ends by asking for support."}, {"text": "The heat reason is strong, because the club measured it on four days."}, {"text": "Mateo's school has two trees."}],
+        "answer": 2,
+        "hints": [
+          "Which ones could you write without deciding anything?",
+          "Which one says how good a reason is, and why?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "\"Either we plant a forest, or students will keep getting sick at recess.\" Which change makes this fair?",
+        "options": [{"text": "\"A forest is one of several ways to give students shade.\""}, {"text": "\"We must plant a forest, or else!\""}, {"text": "\"Everyone agrees that we should plant a forest.\""}, {"text": "\"Without a forest, the school will have to close.\""}],
         "answer": 0,
         "hints": [
-          "Think about correlation. If two things rise together, is there another explanation?",
-          "Scores can be useful evidence, and going together is not the same as causing. Which choice names another explanation?"
-        ],
-        "praise": "Yes. Correlation is not cause. A careful reader asks what else could explain the pattern."
+          "What other ways are there to keep students cool?",
+          "Which version leaves room for them?"
+        ]
       },
-      {
-        "type": "choose",
-        "say": "Leah says the Pine Valley district saved about 1.5 percent of its budget. How strong is that evidence?",
-        "options": [
-          {"text": "Relevant and specific, but it is a small savings from one district, so it supports some savings, not a big one."},
-          {"text": "Useless, because it is about money."},
-          {"text": "Perfect proof that every district would save a lot of money."}
-        ],
-        "answer": 0,
-        "hints": [
-          "The claim is about saving money, so the evidence is relevant. But how much does 1.5 percent from one district prove?",
-          "Money evidence isn't useless, and one district can't prove what every district would save."
-        ],
-        "praise": "Right. Relevant, specific and honest, and a careful listener notices how small it is."
-      },
-      {
-        "type": "choose",
-        "say": "Which sentence evaluates Leah's argument instead of just listing it?",
-        "options": [
-          {"text": "Leah gives four reasons and then says thank you."},
-          {"text": "Leah's test score claim is unsound, because one district's scores rising after a change doesn't prove the change caused it."},
-          {"text": "Leah talks about a four-day school week."}
-        ],
-        "answer": 1,
-        "hints": [
-          "Evaluating means judging: sound or flawed, and because.",
-          "Two choices describe the speech without judging anything. Which one says what is wrong, and why?"
-        ],
-        "praise": "Exactly. It judges the reasoning and explains the flaw."
-      },
-      {
-        "type": "done",
-        "say": "You judged reasoning and evidence like a debate coach, on paper and by ear!",
-        "offscreen": "Next time you hear an ad, tell a grown-up its claim and whether its reasoning is sound or uses a flaw."
-      }
+      {"type": "done", "say": "You judged reasoning and evidence like a debate coach, on paper and by ear.", "offscreen": "Next time you hear an ad, tell a grown-up its claim and whether its reasoning is sound or uses a flaw."}
     ]
   }
 }

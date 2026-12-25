@@ -65,7 +65,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read Black Sunday and The Dust Bowl and Black Sunday together before this game. Keep them nearby, so your child can look back. Your child sorts details by text, picks what the story adds, picks what the history adds, finds where the story changes history, chooses a reason for the change and orders the parts of a comparison paragraph.",
     "screens": [
       {
@@ -75,102 +75,82 @@
       },
       {
         "type": "sort",
-        "say": "Where does each detail appear: the story, the history account, or both?",
-        "bins": [{"text": "Story only"}, {"text": "History only"}, {"text": "Both"}],
+        "say": "Check each detail from the story against the history account.",
+        "bins": [{"text": "Matches history"}, {"text": "Changed"}, {"text": "Invented"}, {"text": "History doesn't say"}],
         "items": [
-          {"text": "A blue spark jumps from Papa's fingers to the truck door", "bin": 0},
-          {"text": "Farmers plowed up the grassland when wheat prices were high", "bin": 1},
-          {"text": "A clear, calm morning before the storm", "bin": 2},
-          {"text": "Mama wipes the dust off the window with a wet rag", "bin": 0},
-          {"text": "The government created the Soil Conservation Service", "bin": 1},
-          {"text": "Day turns into night", "bin": 2}
+          {"text": "The morning is calm and clear.", "bin": 0},
+          {"text": "Families hang wet sheets on windows.", "bin": 0},
+          {"text": "The radio says \"Dust Bowl\" that same night.", "bin": 1},
+          {"text": "The Hendersons have a new calf.", "bin": 2},
+          {"text": "Della lies awake that night.", "bin": 2},
+          {"text": "Birds fly ahead of the storm.", "bin": 3}
         ],
         "hints": [
-          "The story follows one family. The history explains causes and what the government did. A few details are in both.",
-          "Papa's spark and Mama's rag belong to the invented family. Plowing and the Soil Conservation Service are only in the history. The clear morning and the darkness are in both."
+          "Can you find the same detail in the history, or different words about it?",
+          "If the history is silent, is it one family's private moment, or something witnesses could have reported?"
         ]
       },
       {
         "type": "choose",
-        "say": "What does the story show that the history account does not?",
-        "options": [
-          {"text": "How it felt for one family to be caught in the storm, like Della holding up a hand she cannot see"},
-          {"text": "Which states were hit hardest by the dust storms"},
-          {"text": "Why the soil began to blow away in the first place"}
-        ],
-        "answer": 0,
+        "say": "The history account never mentions birds. What should you conclude?",
+        "options": [{"text": "The author made a mistake."}, {"text": "Birds did not fly that day."}, {"text": "The history account is wrong."}, {"text": "You need another source to know."}],
+        "answer": 3,
         "hints": [
-          "Fiction can put you inside one person's experience. Which choice is about what a character saw and felt?",
-          "States and causes are facts the history account gives. Which choice is left?"
-        ],
-        "praise": "Yes. The story makes the event personal. A history account rarely tells you what one girl saw in the dark."
+          "Does leaving something out mean it didn't happen?",
+          "Who might have seen it and written it down?"
+        ]
       },
       {
         "type": "choose",
-        "say": "What does the history account show that the story does not?",
-        "options": [
-          {"text": "That Della's family went to see a neighbor's calf"},
-          {"text": "The causes of the Dust Bowl, how big it was and what happened in the years after"},
-          {"text": "What the radio sounded like that night"}
-        ],
-        "answer": 1,
-        "hints": [
-          "A historical account explains the big picture. Which choice is about causes and years, not one afternoon?",
-          "The calf and the radio are parts of the story. Which choice is left?"
-        ],
-        "praise": "Right. The account gives the plowing, the drought, the area hit and the years of recovery."
-      },
-      {
-        "type": "choose",
-        "say": "Where does the story change history?",
-        "options": [
-          {"text": "The storm comes on a Sunday in April."},
-          {"text": "Birds fly ahead of the storm."},
-          {"text": "A man on the radio calls it the Dust Bowl that same night, but the history traces the name to a report written the next day."}
-        ],
+        "say": "The story moves the name \"Dust Bowl\" one day early. What does the scene gain?",
+        "options": [{"text": "Readers learn the correct date of the news report."}, {"text": "The storm seems less serious."}, {"text": "Della hears the name just when it fits what she lived through."}, {"text": "The author avoids having to do research."}],
         "answer": 2,
         "hints": [
-          "Look for a detail where the two texts disagree, not one where they match.",
-          "The history says the name Dust Bowl is usually traced to a news report written the day after Black Sunday. What does the story's radio do?"
-        ],
-        "praise": "Yes. The story borrows the name a day early. Catching that takes careful reading of both texts."
-      },
-      {
-        "type": "choose",
-        "say": "Why might the author have the radio use the name Dust Bowl that night?",
-        "options": [
-          {"text": "Because authors of fiction are not allowed to use real dates"},
-          {"text": "To give Della a moment where the famous name matches what she just lived through"},
-          {"text": "Because the history account must be wrong"}
-        ],
-        "answer": 1,
-        "hints": [
-          "Think about what the change does in the story. What does Della think when she hears the name?",
-          "Authors can use real dates, and a small change in a story doesn't make the history wrong. Which reason is about the story's effect?"
-        ],
-        "praise": "Right. Authors sometimes bend a fact to make a scene hit harder. A careful reader notices and asks why."
-      },
-      {
-        "type": "order",
-        "say": "Put the parts of a comparison paragraph in order.",
-        "items": [
-          {"text": "A claim about how the story and the history portray the period"},
-          {"text": "Evidence from the story"},
-          {"text": "What the story evidence shows"},
-          {"text": "Evidence from the history account"},
-          {"text": "What the history evidence shows"},
-          {"text": "Where the author kept or changed history, and why"}
-        ],
-        "hints": [
-          "Start with the claim. Each piece of evidence is followed by its explanation.",
-          "The story comes first, then the history, and the paragraph ends with the author's choices."
+          "What has Della just seen when the radio speaks?",
+          "What would be lost if she heard the name the next morning?"
         ]
       },
       {
-        "type": "done",
-        "say": "You compared fiction with history like a real literary historian!",
-        "offscreen": "Next time you read or watch a story set in the past, find one detail and check with a grown-up whether it really happened."
-      }
+        "type": "choose",
+        "say": "Which question can only the history account answer?",
+        "options": [{"text": "Why did the soil have nothing to hold it?"}, {"text": "What was it like to lose sight of your own hand?"}, {"text": "What did Mama do to the window?"}, {"text": "What did Papa say about California?"}],
+        "answer": 0,
+        "hints": [
+          "Which questions are about one family's evening?",
+          "Which one asks for a cause that took years?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Papa wants to go to California, and Mama wants to stay. A reader says, \"So most families left.\" What would you show that reader?",
+        "options": [{"text": "The part where Papa turns his hat"}, {"text": "The part where the truck sparks"}, {"text": "The date of the storm"}, {"text": "The history's line that most families did not leave"}],
+        "answer": 3,
+        "hints": [
+          "Can one made-up family show what most people did?",
+          "Which text would have counted many families?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence best begins a comparison of the two texts?",
+        "options": [{"text": "Black Sunday is a story about Della."}, {"text": "Both texts show the storm's power, but the story makes you feel it and the history explains it."}, {"text": "The history account has many facts."}, {"text": "I liked the story better than the history."}],
+        "answer": 1,
+        "hints": [
+          "Which sentences are about only one text?",
+          "Which one says how the two are alike and how they differ?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A film about the first flight shows a rainstorm. Weather records show a cold, windy, dry day. What do you call the rain?",
+        "options": [{"text": "a change the filmmakers made"}, {"text": "a detail that matches history"}, {"text": "something history doesn't say"}, {"text": "proof that the records are wrong"}],
+        "answer": 0,
+        "hints": [
+          "Do the records say something about that day's weather?",
+          "Do they say the same as the film, or something different?"
+        ]
+      },
+      {"type": "done", "say": "You compared fiction with history like a real literary historian.", "offscreen": "Next time you read or watch a story set in the past, find one detail and check with a grown-up whether it really happened."}
     ]
   }
 }

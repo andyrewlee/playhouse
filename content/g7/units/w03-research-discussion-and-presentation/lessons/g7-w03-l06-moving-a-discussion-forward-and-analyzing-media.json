@@ -84,101 +84,82 @@
       },
       {
         "type": "choose",
-        "say": "Which question would draw out the most elaboration from Mr. Hutchins?",
-        "options": [
-          {"text": "Do you like beavers?"},
-          {"text": "Is your farm big?"},
-          {"text": "What happened to your hayfield, and what would you need to see before you'd trust a pond leveler?"}
-        ],
-        "answer": 2,
+        "say": "Mill Creek had 0.8 inches of rain and 18 dry days in 2021. In 2023 it had 3 beaver dams, 0.9 inches of rain and no dry days. Why is this a useful pair of years?",
+        "options": [{"text": "The bird counts are the same."}, {"text": "Both years had beavers."}, {"text": "It rained far more in 2023."}, {"text": "The rain was nearly equal, so rain doesn't explain the change."}],
+        "answer": 3,
         "hints": [
-          "A question that draws out elaboration can't be answered with yes or no, and it asks for reasons or details.",
-          "Two choices can be answered in one word. Which one asks what happened and what he would need?"
-        ],
-        "praise": "Yes. He'd have to explain his story and his reasons, which is exactly what you want."
-      },
-      {
-        "type": "sort",
-        "say": "Which format does each detail come from?",
-        "bins": [{"text": "Interview"}, {"text": "Table"}, {"text": "Diagram"}],
-        "items": [
-          {"text": "0 days dry in August 2023", "bin": 1},
-          {"text": "An ecologist explaining how ponds soak water into the ground", "bin": 0},
-          {"text": "A pipe through the dam with a cage at the upstream end", "bin": 2},
-          {"text": "11 bird species counted in 2021", "bin": 1},
-          {"text": "A farmer describing his flooded hayfield", "bin": 0},
-          {"text": "A label showing that the pipe's height sets the pond level", "bin": 2}
-        ],
-        "hints": [
-          "The interview is people talking, the table is numbers by year, and the diagram is a labeled picture.",
-          "Days and species counts are in the table. A pipe, a cage and a label are in the diagram. Explaining and describing are in the interview."
+          "What stayed almost the same in the two years?",
+          "What was different?"
         ]
       },
       {
         "type": "choose",
-        "say": "What does comparing 2021 and 2023 in the table show?",
-        "options": [
-          {"text": "It rained much more in 2023, so of course the creek kept flowing."},
-          {"text": "Both Augusts were almost equally dry, yet the creek ran dry for 18 days in 2021 and 0 days in 2023, so rain alone doesn't explain the change."},
-          {"text": "Beavers count birds."}
-        ],
-        "answer": 1,
+        "say": "In 2022 there was 1 dam, 1.9 inches of rain and 6 dry days. Why can't 2022 alone show that the dam helped?",
+        "options": [{"text": "One dam is too small to count."}, {"text": "Six dry days is too many."}, {"text": "The extra rain could have kept the creek flowing."}, {"text": "The volunteers skipped that year."}],
+        "answer": 2,
         "hints": [
-          "Look at the rain column first. Were 2021 and 2023 wet or dry?",
-          "0.8 inches and 0.9 inches are almost the same. So what else changed between those two years?"
-        ],
-        "praise": "Exactly. Comparing two dry years rules out rain as the reason. That's careful analysis."
+          "Compare the rain with 0.8 inches the year before. What changed?",
+          "How many things changed at once?"
+        ]
       },
       {
         "type": "choose",
-        "say": "In the discussion, someone starts talking about a beaver cartoon. Which response brings the talk back on topic?",
-        "options": [
-          {"text": "Ha, I love that one. Getting back to our question, what should the county do about the flooding?"},
-          {"text": "That cartoon is dumb."},
-          {"text": "Say nothing and let the talk drift."}
-        ],
+        "say": "What can the table NOT prove, even with all three years?",
+        "options": [{"text": "That beavers would do the same for other creeks"}, {"text": "That more birds were counted in 2023 than in 2021"}, {"text": "That there were no dams in 2021"}, {"text": "That August 2022 was the wettest of the three"}],
         "answer": 0,
         "hints": [
-          "Bringing a talk back on topic should be kind and should name the question again.",
-          "Calling it dumb breaks a rule, and silence lets the talk drift. Which choice is friendly and steers back?"
+          "Which ones can you read straight from the numbers?",
+          "Where was every measurement taken?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Which format would show each thing best?",
+        "bins": [{"text": "Interview"}, {"text": "Table"}, {"text": "Diagram"}],
+        "items": [
+          {"text": "How a farmer feels about a flooded field", "bin": 0},
+          {"text": "Why a scientist thinks the pond helps", "bin": 0},
+          {"text": "Dry days in each of three years", "bin": 1},
+          {"text": "Which year had the most birds", "bin": 1},
+          {"text": "Where a pipe runs through a dam", "bin": 2},
+          {"text": "How high the pond can rise next to a field", "bin": 2}
         ],
-        "praise": "Right. Friendly, quick, and the question is back on the table."
+        "hints": [
+          "Do you need to hear a person, compare numbers or see where things are?",
+          "Which would take a long time to explain in words alone?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Mr. Hutchins says the pond flooded his hayfield. Which response is a relevant observation?",
-        "options": [
-          {"text": "I went to a farm once."},
-          {"text": "Building on that, the diagram shows the pipe's height sets the pond level, so the county could set it low enough to keep his field dry."},
-          {"text": "Beavers have orange teeth."}
-        ],
+        "say": "Your aunt says, \"Beavers are just trouble.\" Which question would get the most out of her?",
+        "options": [{"text": "Do you hate beavers?"}, {"text": "Aren't they cute, though?"}, {"text": "Is trouble bad?"}, {"text": "What have they done near you, and what would fix it?"}],
+        "answer": 3,
+        "hints": [
+          "Which ones can she answer with yes or no?",
+          "Which one asks for a story and a reason?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The group is discussing whether beavers may stay. Someone tells a long story about a cartoon. What is the best reply?",
+        "options": [{"text": "\"That has nothing to do with this. Stop.\""}, {"text": "\"Ha! Back to our question: what would keep the field dry?\""}, {"text": "\"I love that one too! Which cartoon is your favorite?\""}, {"text": "\"Let's vote now so that we can finish.\""}],
         "answer": 1,
         "hints": [
-          "A relevant observation connects to what was just said and adds something useful.",
-          "Which choice is about the flooding, and adds a fact that could help?"
-        ],
-        "praise": "Yes. You connected to his worry and added evidence that answers it."
+          "Which replies are kind?",
+          "Of those, which one names the question again?"
+        ]
       },
       {
         "type": "choose",
-        "say": "New information: last week, beavers plugged the road culvert and the road flooded. You wanted the beavers to stay. Which response acknowledges it and changes your view for a good reason?",
-        "options": [
-          {"text": "That's new to me. I still want them to stay, but now I think the county must protect the culvert first, so I'm changing my position to keep them with protections."},
-          {"text": "That doesn't matter. I'm still right."},
-          {"text": "Okay, then I agree with whatever you say."}
-        ],
+        "say": "You want the beavers to stay. Then you learn that they blocked a pipe and flooded a road. Which reply weighs the news best?",
+        "options": [{"text": "\"I didn't know that. I still say stay, but someone must guard that pipe.\""}, {"text": "\"That doesn't matter. They should stay.\""}, {"text": "\"Then you're right about everything.\""}, {"text": "\"I don't believe it.\""}],
         "answer": 0,
         "hints": [
-          "Acknowledging means saying out loud that you heard the new information. Changing a view should be based on the evidence, not on giving in.",
-          "One choice ignores the news, and one gives up completely. Which one weighs it and changes just as much as the evidence warrants?"
-        ],
-        "praise": "Yes. You took the evidence seriously and changed your view exactly as much as it warranted."
+          "Which reply says out loud that the news is new?",
+          "Does the view change by as much as the news deserves, or by too much or too little?"
+        ]
       },
-      {
-        "type": "done",
-        "say": "You analyzed three formats and moved a discussion forward like a pro!",
-        "offscreen": "Watch a short news story with a chart or map with a grown-up. Tell them the main idea of the chart and one thing it can't prove."
-      }
+      {"type": "done", "say": "You analyzed three formats and moved a discussion forward like a pro.", "offscreen": "Watch a short news story with a chart or map with a grown-up. Tell them the main idea of the chart and one thing it can't prove."}
     ]
   }
 }

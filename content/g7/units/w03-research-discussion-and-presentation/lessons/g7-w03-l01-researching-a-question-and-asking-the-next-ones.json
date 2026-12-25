@@ -71,7 +71,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read the three sources about the Great Stink together before this game. Keep them nearby, so your child can look back. Your child picks a question several sources can answer, picks an answer that pulls sources together, sorts further questions, picks the question that grows from a surprise, orders the steps of a research project and picks the most focused next question.",
     "screens": [
       {
@@ -81,102 +81,87 @@
       },
       {
         "type": "choose",
-        "say": "Which question is ready for a short research project with several sources?",
-        "options": [
-          {"text": "How did London end the Great Stink of 1858?"},
-          {"text": "What is the history of cities?"},
-          {"text": "In what month did the Great Stink begin?"}
-        ],
-        "answer": 0,
-        "hints": [
-          "A research question needs several sources but must still have a clear answer. Which one fits both?",
-          "One choice covers every city in history, and one is answered by a single month. Which one is left?"
-        ],
-        "praise": "Yes. It names one city, one event and one year, and it takes more than one source to answer."
-      },
-      {
-        "type": "choose",
-        "say": "Which answer to the Great Stink question pulls facts from more than one source?",
-        "options": [
-          {"text": "The Great Stink was very smelly."},
-          {"text": "Bazalgette used hundreds of millions of bricks."},
-          {"text": "After the smell reached Parliament in 1858, lawmakers paid for Joseph Bazalgette's plan, and his workers built intercepting sewers that carried waste east, away from the city."}
-        ],
+        "say": "Which question fits a two-week research project?",
+        "options": [{"text": "When was the Eiffel Tower built?"}, {"text": "How have bridges changed since ancient times all over the world?"}, {"text": "Why did engineers replace our town's old bridge?"}, {"text": "Are bridges nice to look at?"}],
         "answer": 2,
         "hints": [
-          "A strong answer joins facts from the encyclopedia page and the museum page. Which choice mentions both Parliament and the sewers?",
-          "One choice is a single fact from one source, and one has no facts at all."
-        ],
-        "praise": "Right. Parliament and the law come from Source 1, and the sewers and where they went come from Source 2."
-      },
-      {
-        "type": "sort",
-        "say": "Sort each question for further research: related and focused, or not ready?",
-        "bins": [{"text": "Related and focused"}, {"text": "Not ready"}],
-        "items": [
-          {"text": "Did the sewage released at the outfalls harm the river east of London?", "bin": 0},
-          {"text": "Did the new sewers help end cholera in London?", "bin": 0},
-          {"text": "How do Bazalgette's old tunnels cope with London's population today?", "bin": 0},
-          {"text": "What is the history of every disease?", "bin": 1},
-          {"text": "What was Bazalgette's favorite food?", "bin": 1},
-          {"text": "Is London a fun place to visit?", "bin": 1}
-        ],
-        "hints": [
-          "Ask two things about each: does it grow out of what the sources said, and could a few sources answer it?",
-          "Every disease is far too broad. Favorite food and fun to visit have nothing to do with the sewers. The other three each start from something a source said."
+          "Which one could you answer with a single fact?",
+          "Which one could a few sources answer, without filling a library?"
         ]
       },
       {
         "type": "choose",
-        "say": "Source 3 says the sewers were built to stop a smell, yet cholera faded after they were built. Which further question grows from that surprise?",
-        "options": [
-          {"text": "Who invented the flush toilet?"},
-          {"text": "How did keeping sewage out of the water help end cholera in London?"},
-          {"text": "Why do people dislike bad smells?"}
-        ],
+        "say": "Source 1 says a town's bees vanished in 2010. Source 2 says a farm nearby changed its weed spray that year. Which sentence puts the two together honestly?",
+        "options": [{"text": "Source 1 is about bees. Source 2 is about spray."}, {"text": "The bees vanished in 2010 [1], the year a nearby farm changed its spray [2]."}, {"text": "The new spray killed the town's bees."}, {"text": "Bees are important to farms."}],
         "answer": 1,
         "hints": [
-          "The surprise is about the sewers and a disease. Which question is about both?",
-          "Toilets and smells in general drift away from the surprise. Which choice asks about cholera and the water?"
+          "Which ones use facts from both sources?",
+          "Does either source say that one thing caused the other?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "You researched how London built its sewers. What is wrong or right with each next question?",
+        "bins": [{"text": "Ready to research"}, {"text": "Too big"}, {"text": "One small fact"}, {"text": "Off the topic"}],
+        "items": [
+          {"text": "How did the outfalls change the river downstream?", "bin": 0},
+          {"text": "How do the old tunnels cope with heavy rain today?", "bin": 0},
+          {"text": "What is the history of disease?", "bin": 1},
+          {"text": "In what year did the system open?", "bin": 2},
+          {"text": "Why is London a good place for a holiday?", "bin": 3},
+          {"text": "Who invented the umbrella?", "bin": 3}
         ],
-        "praise": "Yes. A good next question starts exactly where your sources surprised you."
+        "hints": [
+          "Did something in the sources lead to it?",
+          "If so, could one line answer it, or would it take a hundred books?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The new sewers were built to stop a smell, yet a disease faded. Which question grows best from that surprise?",
+        "options": [{"text": "What do bad smells do to people's moods?"}, {"text": "How many bricks are in a sewer?"}, {"text": "Which cities have rivers?"}, {"text": "How did cleaner water help end the disease?"}],
+        "answer": 3,
+        "hints": [
+          "What two things does the surprise connect?",
+          "Which question asks about the link between them?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "\"How did trains change America?\" is too big. Which version is the right size?",
+        "options": [{"text": "How did trains change the world?"}, {"text": "What color was the first train in Kansas?"}, {"text": "How did the first railroad change farming in Kansas in the 1870s?"}, {"text": "Did trains change America?"}],
+        "answer": 2,
+        "hints": [
+          "What can you name to make a question smaller: a place, a time, a part?",
+          "Did any version shrink until one fact would answer it?"
+        ]
       },
       {
         "type": "order",
         "say": "Put the steps of a short research project in order.",
         "items": [
-          {"text": "Ask a focused research question"},
-          {"text": "Gather facts from several sources"},
-          {"text": "Answer the question by pulling the sources together"},
-          {"text": "Notice what surprised you or was left open"},
-          {"text": "Write related, focused questions for further research"},
-          {"text": "Choose the next question and explain why"}
+          {"text": "Ask a focused question."},
+          {"text": "Gather facts from several sources."},
+          {"text": "Join the facts into an answer in your own words."},
+          {"text": "List what the sources left open."},
+          {"text": "Pick one open question and say why it comes next."}
         ],
         "hints": [
-          "You can't answer before you gather, and you can't ask what's next before you have an answer.",
-          "Question, gather, answer. Then look back at what was left open, turn it into questions, and pick one."
+          "What must you have before you can look for facts?",
+          "Can you see what is missing before you have an answer?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which question for further research is the most focused?",
-        "options": [
-          {"text": "How did the sewage released at the outfalls affect the Thames east of London in the 1870s?"},
-          {"text": "What about water?"},
-          {"text": "Tell me everything about the 1800s."}
-        ],
+        "say": "You have read three sources, and none of them says where the waste went. What does that tell you?",
+        "options": [{"text": "You have found an open question to look into."}, {"text": "Your question was a bad one."}, {"text": "The sources can't be trusted."}, {"text": "It isn't important."}],
         "answer": 0,
         "hints": [
-          "A focused question names one thing, one place and often one time.",
-          "Two choices could fill a whole library. Which one names a place and a decade?"
-        ],
-        "praise": "Right. It names what, where and when, so a few sources could answer it."
+          "Is a gap in a source the same as a mistake?",
+          "What would a curious researcher write down?"
+        ]
       },
-      {
-        "type": "done",
-        "say": "You answered a question from several sources and found the next questions to ask, like a real researcher!",
-        "offscreen": "After you learn something new today, tell a grown-up one related question it makes you want to research next."
-      }
+      {"type": "done", "say": "You answered a question from several sources and found the next ones to ask, like a real researcher.", "offscreen": "After you learn something new today, tell a grown-up one related question it makes you want to research next."}
     ]
   }
 }

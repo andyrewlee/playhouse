@@ -80,118 +80,88 @@
       },
       {
         "type": "choose",
-        "say": "What is the claim of the model presentation?",
-        "options": [
-          {"text": "London built its sewers to get rid of a smell, but they ended up saving the city from a deadly disease."},
-          {"text": "Parliament hung curtains soaked in chemicals."},
-          {"text": "Rivers are important to cities."}
-        ],
-        "answer": 0,
-        "hints": [
-          "The claim is the one big finding the whole presentation proves.",
-          "One choice is a single detail, and one is too general to need research. Which one names both the smell and the disease?"
-        ],
-        "praise": "Yes. Every section of the talk comes back to that claim."
-      },
-      {
-        "type": "choose",
-        "say": "Which detail should the presenter cut to keep the talk focused on the claim?",
-        "options": [
-          {"text": "Cholera deaths fell from about 14,000 to about 5,600."},
-          {"text": "The sewers kept sewage out of the drinking water."},
-          {"text": "The Victoria Embankment also has a railway tunnel inside it."}
-        ],
+        "say": "Claim: London's sewers were built for a smell but stopped a disease. Which true fact should be cut from the talk?",
+        "options": [{"text": "Cholera deaths fell after the sewers opened."}, {"text": "Leaders in 1858 thought bad air caused disease."}, {"text": "A railway runs beside one of the sewers."}, {"text": "In 1866 most deaths were where the sewers weren't finished."}],
         "answer": 2,
         "hints": [
-          "A focused talk keeps details that support the claim about the smell and the disease. Which one is interesting but off the claim?",
-          "The death counts and the clean water both prove the claim. Does the railway tunnel?"
-        ],
-        "praise": "Right. It's true and interesting, but it doesn't help prove the claim, so it can go."
+          "Does each fact help prove the smell part or the disease part?",
+          "Which one is interesting but proves neither?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Sort each move: does it emphasize a key point, or not?",
-        "bins": [{"text": "Emphasizes the key point"}, {"text": "Doesn't help"}],
+        "say": "Which moves make one key point stand out?",
+        "bins": [{"text": "Makes it stand out"}, {"text": "Doesn't"}],
         "items": [
-          {"text": "Pause before the most important sentence", "bin": 0},
-          {"text": "Slow down and stress the key words", "bin": 0},
-          {"text": "Color the most important bar on a chart differently", "bin": 0},
-          {"text": "Repeat the claim in the conclusion", "bin": 0},
-          {"text": "Put a funny animation on every slide", "bin": 1},
-          {"text": "Read every word on the slide as fast as possible", "bin": 1}
+          {"text": "Stop for two seconds before you say it.", "bin": 0},
+          {"text": "Color one bar red and leave the rest gray.", "bin": 0},
+          {"text": "Say it at the start and again at the end.", "bin": 0},
+          {"text": "Put a moving picture on each slide.", "bin": 1},
+          {"text": "Say everything louder.", "bin": 1},
+          {"text": "Read the slide word for word.", "bin": 1}
         ],
         "hints": [
-          "Emphasis makes the audience notice one thing more than the others. Does the move point at the key point, or distract from it?",
-          "Pausing, slowing down, a different color and repeating all point at the key idea. Animations everywhere and fast reading pull attention away."
+          "If you do it all the time, does any one part stand out?",
+          "Where will the audience look or listen harder?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which visual best emphasizes that cholera deaths fell, and that the 1866 deaths were where the sewers weren't finished?",
-        "options": [
-          {"text": "A photo of a modern London bus"},
-          {"text": "A bar chart of deaths in each outbreak, with the 1866 bar in a different color and a label about East London"},
-          {"text": "A slide with a long paragraph about cholera in small print"}
-        ],
+        "say": "You want people to see that deaths fell from 14,000 to 5,600. Which visual works best?",
+        "options": [{"text": "a photo of a sewer"}, {"text": "a bar chart with the last bar in a second color"}, {"text": "a page of text with all the dates"}, {"text": "a table with 40 numbers in it"}],
         "answer": 1,
         "hints": [
-          "A visual that emphasizes shows the key finding at a glance and points at the most important part.",
-          "The bus has nothing to do with cholera, and a paragraph of small print is hard to read. Which visual shows numbers and highlights 1866?"
-        ],
-        "praise": "Yes. The bars show the drop, and the color and label make the key point jump out."
+          "Which one could someone understand in five seconds?",
+          "Which one shows a drop and points at it?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which is the formal English version of: so, like, the sewers basically fixed the whole sick thing kind of by accident?",
-        "options": [
-          {"text": "The sewers kind of fixed the sickness thing by accident, you know?"},
-          {"text": "The sewers helped end cholera in London, even though that was not their purpose."},
-          {"text": "Sewers. Sickness. Accident."}
-        ],
-        "answer": 1,
+        "say": "\"The sewers basically fixed the whole sick thing, like, by accident.\" Which version is formal and still says the same?",
+        "options": [{"text": "The sewers fixed the sickness thing by accident."}, {"text": "The sewers were a remarkable triumph of the human spirit."}, {"text": "The sewers ended all disease in London on purpose."}, {"text": "The sewers helped to end cholera, although that was not their purpose."}],
+        "answer": 3,
         "hints": [
-          "Formal English uses a complete sentence, precise words and no fillers or slang.",
-          "One choice still says kind of and thing, and one isn't a sentence. Which one names cholera and London?"
-        ],
-        "praise": "Right. A complete sentence with precise words: the sewers, cholera, London."
+          "Which ones still have chatty or vague words?",
+          "Did any version change the facts?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which explanation fits a 6-year-old and is still true?",
-        "options": [
-          {"text": "Long ago, London's river was full of dirty waste that made people sick. Workers built giant pipes to carry it away, and far fewer people got sick."},
-          {"text": "Intercepting sewers diverted effluent to outfalls east of the metropolis."},
-          {"text": "Bad smells make people sick, so the city got rid of the smell."}
-        ],
-        "answer": 0,
+        "say": "You explain the sewers to a six-year-old. Which version is simple and true?",
+        "options": [{"text": "Bad smells made people sick, so workers got rid of the smell."}, {"text": "Intercepting tunnels diverted effluent downstream."}, {"text": "Dirty water made people sick, so workers built big pipes to carry it away."}, {"text": "Magic pipes killed all the germs."}],
+        "answer": 2,
         "hints": [
-          "Adapting for a young child means simple words, but it must stay true.",
-          "One choice uses words a young child won't know. One is simple but false, because smells don't spread cholera. Which one is simple and true?"
-        ],
-        "praise": "Yes. Simple words, and every part of it is true."
+          "Which ones would a six-year-old understand?",
+          "Of those, which would a scientist agree with?"
+        ]
       },
       {
         "type": "order",
-        "say": "Put the parts of the model presentation in order.",
+        "say": "Put the parts of this talk in order.",
         "items": [
-          {"text": "A hook that puts the audience in Parliament in 1858"},
-          {"text": "The research question, the claim and a preview"},
-          {"text": "The problem and the solution"},
-          {"text": "The surprise about cholera"},
-          {"text": "What it means today"},
-          {"text": "A conclusion that repeats the claim"},
-          {"text": "Works Cited, thank you and questions"}
+          {"text": "Imagine a river so smelly that lawmakers can't work."},
+          {"text": "I found that sewers built for a smell stopped a disease."},
+          {"text": "First, here is how the sewers worked."},
+          {"text": "Second, and most important, here is what happened to cholera."},
+          {"text": "So a fix for a smell became a fix for a disease."},
+          {"text": "Here are my sources. Any questions?"}
         ],
         "hints": [
-          "The hook comes first and the sources come last. The claim comes right after the hook.",
-          "The middle follows the preview: first the problem and solution, then the surprise, then today."
+          "Which part makes people want to listen? Which tells them what you found?",
+          "Which part says the main idea again, before the sources?"
         ]
       },
       {
-        "type": "done",
-        "say": "You're ready to present findings that people will remember!",
-        "offscreen": "Tell a grown-up the one most important thing from your research. Practice saying it with a pause before it and your voice slowing down."
-      }
+        "type": "choose",
+        "say": "After your talk, everyone remembers the smelly curtains but not the disease. What should you change first?",
+        "options": [{"text": "Pause before the disease finding, and repeat it at the end."}, {"text": "Add more facts about curtains."}, {"text": "Speak faster, so there is time for more."}, {"text": "Take out the main finding, since nobody remembers it."}],
+        "answer": 0,
+        "hints": [
+          "What did you want them to leave with?",
+          "Which moves make a point easier to remember?"
+        ]
+      },
+      {"type": "done", "say": "You're ready to present findings that people will remember.", "offscreen": "Tell a grown-up the one most important thing from your research. Practice saying it with a pause before it and your voice slowing down."}
     ]
   }
 }

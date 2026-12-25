@@ -80,103 +80,88 @@
       },
       {
         "type": "choose",
-        "say": "Which prep note will help most in the discussion?",
-        "options": [
-          {"text": "Paragraph 6: plow tracks from 1989 were still visible about 26 years later. Question: if recovery takes that long, how could a company prove its mining is safe?"},
-          {"text": "The ocean is deep."},
-          {"text": "I think mining is bad."}
+        "say": "Tomorrow's talk is about deep-sea mining. Which prep note will help you most?",
+        "options": [{"text": "Mining seems bad."}, {"text": "The article has nine paragraphs."}, {"text": "Ask people what they think."}, {"text": "Paragraph 6: tracks from 1989 still showed 26 years later. How could a mine prove it is safe?"}],
+        "answer": 3,
+        "hints": [
+          "Which note has something you can point to?",
+          "Which one would start people thinking, not just say yes or no?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which question is probing?",
+        "options": [{"text": "Is mining good or bad?"}, {"text": "If recycling could supply the metal, why mine at all?"}, {"text": "How deep is the ocean there?"}, {"text": "Did you like the article?"}],
+        "answer": 1,
+        "hints": [
+          "Which ones could be answered in one word or one number?",
+          "Which one makes someone weigh two ideas?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "It is a 15 minute talk. Can the group check each goal off?",
+        "bins": [{"text": "Yes, we can check it"}, {"text": "No, it's too fuzzy"}],
+        "items": [
+          {"text": "By minute 5, name the best reason on each side.", "bin": 0},
+          {"text": "By minute 10, vote on one question for an expert.", "bin": 0},
+          {"text": "By minute 14, each person states a position.", "bin": 0},
+          {"text": "Talk about the ocean for a while.", "bin": 1},
+          {"text": "Have a really good discussion.", "bin": 1},
+          {"text": "Try to finish early.", "bin": 1}
         ],
+        "hints": [
+          "At the deadline, how would you know it was done?",
+          "Is there a minute and a thing to finish?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "At minute 5, the group has the best reason for one side only. What should the progress tracker say?",
+        "options": [{"text": "\"That goal is partly done. Two more minutes for the other side, then we move on?\""}, {"text": "\"We failed. Let's stop.\""}, {"text": "\"Never mind, keep going on whatever you like.\""}, {"text": "Nothing, so as not to interrupt"}],
         "answer": 0,
         "hints": [
-          "A useful prep note has evidence you can point to and a question that digs deeper.",
-          "One choice is a fact everyone knows, and one is only an opinion. Which one has a paragraph number and a question?"
-        ],
-        "praise": "Yes. Evidence with its paragraph, and a question that pushes at a weak spot."
+          "Which choices help the group decide what to do?",
+          "Which one says where the goal stands and offers a plan?"
+        ]
       },
       {
-        "type": "sort",
-        "say": "Sort each one: a specific goal with a deadline, or not a goal you can track?",
-        "bins": [{"text": "Trackable goal"}, {"text": "Not trackable"}],
+        "type": "place",
+        "say": "Match each thing said in the talk with the role of the person saying it.",
         "items": [
-          {"text": "By minute 5, list the strongest reason on each side.", "bin": 0},
-          {"text": "Have a great talk.", "bin": 1},
-          {"text": "By minute 10, agree on the one question scientists most need to answer.", "bin": 0},
-          {"text": "Talk about the ocean.", "bin": 1},
-          {"text": "By minute 14, each person names the evidence that mattered most.", "bin": 0},
-          {"text": "Try hard.", "bin": 1}
+          {"text": "\"Which paragraph says that?\""},
+          {"text": "\"Four minutes left for this goal.\""},
+          {"text": "\"Rosa, we haven't heard from you yet.\""},
+          {"text": "\"I wrote down both reasons. Here they are.\""}
         ],
+        "spots": [{"text": "evidence checker"}, {"text": "facilitator"}, {"text": "progress tracker"}, {"text": "recorder"}],
+        "answer": [0, 2, 1, 3],
         "hints": [
-          "A trackable goal says exactly what to get done and by what minute, so you can check it off.",
-          "Look for a minute and a task you could mark done. The other three have neither."
+          "Who watches the clock? Who watches the text?",
+          "Who makes sure all voices are heard? Who keeps the notes?"
         ]
       },
       {
         "type": "choose",
-        "say": "It's minute 5, and the group hasn't finished its first goal. What should the progress tracker do?",
-        "options": [
-          {"text": "Say nothing and hope the group catches up."},
-          {"text": "End the whole discussion early."},
-          {"text": "Call the deadline, say what's left, and ask the group to finish in 2 minutes or move on."}
-        ],
+        "say": "You strongly support mining. Why should you prepare evidence against it?",
+        "options": [{"text": "So you can hide it from the group"}, {"text": "Because you should always change your mind"}, {"text": "So you can answer the other side, or change your mind if it is strong"}, {"text": "Because the other side is always right"}],
         "answer": 2,
         "hints": [
-          "Tracking progress means noticing when the group is behind and helping it decide what to do.",
-          "Staying silent doesn't track anything, and quitting doesn't reach the goals. Which choice helps the group catch up?"
-        ],
-        "praise": "Right. Name the deadline, name what's left and let the group choose a fix."
-      },
-      {
-        "type": "sort",
-        "say": "Which role does each job belong to?",
-        "bins": [{"text": "Facilitator"}, {"text": "Evidence checker"}, {"text": "Progress tracker"}],
-        "items": [
-          {"text": "Opens with the question and invites everyone in", "bin": 0},
-          {"text": "Asks which paragraph says that", "bin": 1},
-          {"text": "Marks goal 1 as Partly done at minute 5", "bin": 2},
-          {"text": "Brings the talk back to the question", "bin": 0},
-          {"text": "Checks a quotation against the article", "bin": 1},
-          {"text": "Says we have 3 minutes left for goal 2", "bin": 2}
-        ],
-        "hints": [
-          "The facilitator runs the talk, the checker looks at the article, and the progress tracker watches the clock and the goals.",
-          "Anything about the question or inviting people is the facilitator's. Anything about paragraphs or quotations is the checker's. Anything about minutes or goals is the tracker's."
+          "What will people who disagree bring up?",
+          "What could happen to your view if you had never seen their best evidence?"
         ]
       },
       {
         "type": "choose",
-        "say": "Only two people are in the discussion. Which plan defines the roles best?",
-        "options": [
-          {"text": "Nobody takes a role, because there are only two of us."},
-          {"text": "One person is facilitator and progress tracker, and the other is evidence checker and recorder."},
-          {"text": "One person takes all four roles, and the other only listens."}
-        ],
+        "say": "Which comment uses preparation to answer Omar? Omar says, \"Careful rules will keep the seafloor safe.\"",
+        "options": [{"text": "\"Rules are boring.\""}, {"text": "\"Paragraph 7 says clouds of mud can drift for miles. What rule would stop that?\""}, {"text": "\"You're wrong, Omar.\""}, {"text": "\"I read the whole article twice.\""}],
         "answer": 1,
         "hints": [
-          "Defining roles as needed means fitting the roles to the size of the group and sharing the work.",
-          "With no roles, nobody tracks anything. With all the roles on one person, the other does nothing. Which plan shares the jobs?"
-        ],
-        "praise": "Yes. You fit the roles to the group, and both people have real jobs."
+          "Which ones answer Omar's idea, not Omar?",
+          "Which one brings something from the text?"
+        ]
       },
-      {
-        "type": "choose",
-        "say": "Which comment draws on preparation to probe an idea?",
-        "options": [
-          {"text": "Robots are cool."},
-          {"text": "Paragraph 3 says nodules could replace some mining on land, but paragraph 5 says animals live on the nodules. Is trading one habitat for another really better?"},
-          {"text": "I read the whole article."}
-        ],
-        "answer": 1,
-        "hints": [
-          "Probing means using evidence to dig deeper, often with a question.",
-          "Which choice points to paragraphs and then asks something that pushes the idea further?"
-        ],
-        "praise": "Yes. Two paragraphs side by side, and a question that makes everyone think harder."
-      },
-      {
-        "type": "done",
-        "say": "You're ready to prepare for, set up and steer a discussion that gets somewhere!",
-        "offscreen": "Before your next family decision, suggest three goals with deadlines and offer to be the progress tracker."
-      }
+      {"type": "done", "say": "You're ready to prepare for, set up and steer a discussion that gets somewhere.", "offscreen": "Before your next family decision, suggest three goals with deadlines and offer to be the progress tracker."}
     ]
   }
 }

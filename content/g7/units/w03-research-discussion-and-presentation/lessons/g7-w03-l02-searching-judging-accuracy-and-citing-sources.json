@@ -69,7 +69,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read the four Great Stink sources together before this game. Keep them nearby, so your child can look back. Your child sorts strong and weak search terms, finds the credible source with an inaccurate detail, explains why the trivia page is inaccurate, spots patchwriting that hides behind a citation, puts a Works Cited entry in order and picks the right in-text citation.",
     "screens": [
       {
@@ -78,101 +78,88 @@
         "show": {"text": "Search. Credible? Accurate? Quote or paraphrase. Cite."}
       },
       {
+        "type": "choose",
+        "say": "You need facts about a flood in Johnstown in 1889. Which search is strongest?",
+        "options": [{"text": "what was that really bad flood a long time ago"}, {"text": "flood"}, {"text": "why do floods happen to towns"}, {"text": "\"Johnstown Flood\" 1889 cause dam"}],
+        "answer": 3,
+        "hints": [
+          "Which words would appear on a good page about it?",
+          "Which searches would bring back thousands of pages about other floods?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Match each stamp to what you found when you checked the fact.",
+        "items": [
+          {"text": "Confirmed"},
+          {"text": "Contradicted"},
+          {"text": "Can't find"}
+        ],
+        "spots": [{"text": "No good source mentions it at all."}, {"text": "Two good sources give a different date."}, {"text": "A museum and a book both give the same date."}],
+        "answer": [2, 1, 0],
+        "hints": [
+          "What does it mean if other sources agree?",
+          "Is \"nobody else says it\" the same as \"others say it's wrong\"?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A well-known newspaper says a stadium opened in 1994. The city's records say 1996. What is true of the newspaper?",
+        "options": [{"text": "It is not credible, so throw it out."}, {"text": "It is credible, but this fact needs another check."}, {"text": "It must be right, because it is well known."}, {"text": "The two dates average to 1995, so use that."}],
+        "answer": 1,
+        "hints": [
+          "Is trusting a source the same as trusting each fact in it?",
+          "What would settle which date is right?"
+        ]
+      },
+      {
         "type": "sort",
-        "say": "Sort each search: strong search terms, or weak?",
-        "bins": [{"text": "Strong"}, {"text": "Weak"}],
+        "say": "Original: \"The city had ignored the river for decades.\" What is each version?",
+        "bins": [{"text": "Honest paraphrase"}, {"text": "Honest quotation"}, {"text": "Plagiarism"}],
         "items": [
-          {"text": "Bazalgette sewers cholera 1866", "bin": 0},
-          {"text": "\"Great Stink\" 1858 Parliament", "bin": 0},
-          {"text": "John Snow Broad Street pump map", "bin": 0},
-          {"text": "why was london smelly a long time ago", "bin": 1},
-          {"text": "sewers", "bin": 1},
-          {"text": "what is the answer to my history homework", "bin": 1}
+          {"text": "For many years, leaders did nothing about the water (Cole).", "bin": 0},
+          {"text": "Cole says the river's problems were left alone a long time.", "bin": 0},
+          {"text": "The city \"had ignored the river for decades\" (Cole).", "bin": 1},
+          {"text": "Cole writes that the river was \"ignored\" for years.", "bin": 1},
+          {"text": "The town had ignored the river for tens of years (Cole).", "bin": 2},
+          {"text": "The city had ignored the river for decades (Cole).", "bin": 2}
         ],
         "hints": [
-          "Strong searches use specific names, places, dates and key nouns. Weak ones are vague or full of filler words.",
-          "Look for a person's name, a year or an exact phrase in quotation marks. One-word searches and whole chatty sentences are weak."
+          "Which ones have the writer's own words inside marks?",
+          "In the others, is the whole sentence new, or were only a word or two swapped?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which source is credible but has one inaccurate fact?",
-        "options": [
-          {"text": "The trivia page, 10 GROSS Facts About Victorian London"},
-          {"text": "The Daily Courier article, which says the system was completed in 1865"},
-          {"text": "Thomas Adeyemi's book from a university press"}
-        ],
-        "answer": 1,
-        "hints": [
-          "Credible means we can trust who wrote it and why. Accurate means its facts check out. Which source has a named reporter but one date that other sources disagree with?",
-          "The museum page says the system opened in 1865 but work went on for about ten more years. Which source says it was completed in 1865?"
-        ],
-        "praise": "Yes. A credible source can still slip. Checking facts against other good sources catches it."
-      },
-      {
-        "type": "choose",
-        "say": "Why is the trivia page inaccurate, not just weak-looking?",
-        "options": [
-          {"text": "Because it is on the internet."},
-          {"text": "Because it says Bazalgette knew germs caused cholera and nobody in London caught it after 1858, and the museum page and the book show both are false."},
-          {"text": "Because it uses capital letters."}
-        ],
-        "answer": 1,
-        "hints": [
-          "Accuracy is about the facts. Which choice names facts and checks them against other sources?",
-          "Being online or shouting in capitals doesn't make a fact false. What did the credible sources say about germs, and about the year 1866?"
-        ],
-        "praise": "Exactly. You checked its claims against credible sources, and they failed."
-      },
-      {
-        "type": "choose",
-        "say": "Original from Adeyemi, page 113: The problem had not disappeared; it had moved downstream. Which version is plagiarism, even with a citation?",
-        "options": [
-          {"text": "The problem had not vanished; it had moved down the river (Adeyemi 113)."},
-          {"text": "Adeyemi points out that the sewage was still in the Thames, just farther from the city (113)."},
-          {"text": "As Adeyemi puts it, the problem \"had moved downstream\" (113)."}
-        ],
+        "say": "Which Works Cited entry for a book is in the right order?",
+        "options": [{"text": "Adeyemi, Thomas. The River and the City. Northgate University Press, 2018."}, {"text": "The River and the City. Adeyemi, Thomas. 2018. Northgate University Press."}, {"text": "Thomas Adeyemi. 2018. The River and the City. Northgate University Press."}, {"text": "Northgate University Press, 2018. Adeyemi, Thomas. The River and the City."}],
         "answer": 0,
         "hints": [
-          "A citation says where an idea came from, but copied wording still needs quotation marks. Compare each choice with the original, word by word.",
-          "One choice keeps Adeyemi's sentence and swaps two words. Which one?"
-        ],
-        "praise": "Right. Swapping vanished for disappeared is patchwriting. The citation doesn't make copied wording your own."
-      },
-      {
-        "type": "order",
-        "say": "Put this Works Cited entry in MLA order.",
-        "items": [
-          {"text": "Adeyemi, Thomas."},
-          {"text": "The River and the City: London's Water, 1800 to 1900."},
-          {"text": "Northgate University Press,"},
-          {"text": "2018."}
-        ],
-        "hints": [
-          "An MLA entry goes author, title, publisher, date.",
-          "The author comes first, last name then first name. The year comes last."
+          "The list is in ABC order. By which name?",
+          "After the author, what does a reader look for next: the book or its maker?"
         ]
       },
       {
         "type": "choose",
-        "say": "You used a number from page 112 of Adeyemi's book. Which in-text citation follows MLA format?",
-        "options": [
-          {"text": "(Adeyemi 112)"},
-          {"text": "(Thomas, page one hundred twelve)"},
-          {"text": "(The River and the City, a book)"}
-        ],
-        "answer": 0,
+        "say": "A book says cholera killed about 10,700 people in one outbreak and 5,600 in the next. Which sentence needs no fix?",
+        "options": [{"text": "Deaths fell by about half between the two outbreaks."}, {"text": "Exactly 10,700 people died (somebody's book)."}, {"text": "Deaths fell from about 10,700 to about 5,600 (Adeyemi 112)."}, {"text": "Deaths fell a lot (Thomas, page 112)."}],
+        "answer": 2,
         "hints": [
-          "An MLA in-text citation gives the author's last name and the page number, with no comma between them.",
-          "Thomas is his first name, and a title alone doesn't give the page. Which choice has a last name and a page?"
-        ],
-        "praise": "Yes. Last name and page number, short enough to fit in a sentence."
+          "Do borrowed numbers need credit, as borrowed words do?",
+          "Which one names the author the way a citation should, and keeps \"about\"?"
+        ]
       },
       {
-        "type": "done",
-        "say": "You searched, fact-checked and cited like a real researcher!",
-        "offscreen": "With a grown-up, search for one question you have using two different sets of search terms, and compare which search found better sources."
-      }
+        "type": "choose",
+        "say": "A page has no author, ends every line with \"!!!\" and says a germ was known in 1858. Two museums say nobody knew yet. What is the best reason not to use that fact?",
+        "options": [{"text": "The page uses too many exclamation marks."}, {"text": "Two credible sources contradict it."}, {"text": "The page is on the internet."}, {"text": "The page is too short."}],
+        "answer": 1,
+        "hints": [
+          "Which reasons are about how the page looks?",
+          "Which one is about whether the fact is true?"
+        ]
+      },
+      {"type": "done", "say": "You searched, fact-checked and cited like a real researcher.", "offscreen": "With a grown-up, search for one question you have using two different sets of search terms, and compare which search found better sources."}
     ]
   }
 }
