@@ -17,7 +17,7 @@ About 10 minutes.
 - Three cereal bowls with a sticky note on each: "Noun job," "Adjective job," "Adverb job." Set a mug beside them labeled "Real verb, not a verbal."
 - Eight index cards for Step 3, one sentence each: "Painting the fence took all day." "Ikaika hates waiting." "The broken window rattled." "Grinning, Zara held up the trophy." "I need a pencil to borrow." "To sleep late is my weekend plan." "We came early to get good seats." "Rafael is painting the fence."
 - Lined paper, a pencil and a colored pencil.
-- A family photo, printed or on a phone, for Step 5.
+- A photo with people in it, printed or on a phone, for Step 5.
 
 ## Questions to ask
 
@@ -49,7 +49,7 @@ About 10 minutes.
 
 ### Step 3. Sort: three bowls and a mug (12 min)
 
-**Do:** Shuffle the eight cards. For each, your child boxes the real verb in pencil, drops the card in the bowl for the verbal's job (or in the mug if the -ing word is part of the real verb) and names the verbal.
+**Do:** Shuffle the eight cards. For each, your child boxes the real verb in pencil, drops the card in the bowl for the verbal's job (or in the mug if the -ing word is part of the real verb) and names the verbal. (Noun: painting the fence, waiting, to sleep late. Adjective: broken, grinning, to borrow. Adverb: to get good seats. Mug: Rafael.)
 
 **Say:** "Verb first, every time. Then the job, then prove it with a swap or a question."
 
@@ -71,7 +71,7 @@ About 10 minutes.
 
 ### Step 5. Write: a caption with all three (8 min)
 
-**Do:** Pull up the family photo. Your child writes one caption sentence with a gerund, a participle and an infinitive, and labels each.
+**Do:** Pull up the photo. Your child writes one caption sentence with a gerund, a participle and an infinitive, and labels each.
 
 **Say:** "Write a caption we'd actually post. Three verbals, one sentence. Does your opening phrase describe the right person?"
 

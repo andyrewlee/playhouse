@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-- Do the check after the last lesson, on days when your child is rested. There are 18 items, so run it over three sittings of about 15 minutes each: items 1 to 6 on one day, items 7 to 12 on the next and items 13 to 18 on a third.
+- Do the check after the last lesson, on days when your child is rested. There are 18 items, so run it over three sittings of about 30 minutes each: items 1 to 6 on one day, items 7 to 12 on the next and items 13 to 18 on a third. Copy out that day's sentences before you call your child.
 - Call it a challenge, not a test: "Let's see how many of these editor's jobs you can do." Sit side by side.
 - You need: lined paper and a pencil for your child, a second sheet for the sentences you write out, and the article The Bridge That Danced in the Wind from lesson 7 for items 6 and 18.
 - Read each item in your normal voice. Items that say "Say each word" are dictation: read the words aloud and your child writes them. Items that say "Write" mean you write the sentence on paper for your child to see.

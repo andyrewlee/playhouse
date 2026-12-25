@@ -30,7 +30,7 @@ About 10 minutes.
 
 ### Step 1. Hook: will the phone catch it? (4 min)
 
-**Do:** Open a blank note or text on the phone. Your child guesses which of these the spell checker will flag, then you type each one: "The accident occured at noon." "I would of called you."
+**Do:** Open a blank note or text on the phone. Your child guesses which of these the spell checker will flag, then you type each one: "The accident occured at noon." "I would of called you." Some phones fix the first one as you type, and some newer ones catch both. If yours does, ask, "How could it know that *of* is wrong?" It has to look at the words around it.
 
 **Say:** "One got a red line and one didn't. Why would a computer miss would of?"
 

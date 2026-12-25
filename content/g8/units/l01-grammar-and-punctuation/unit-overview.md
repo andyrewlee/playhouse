@@ -6,7 +6,7 @@ This unit is mostly about verbs: what they can become, how they can be turned ar
 
 One note on dashes: since this program's files use plain keyboard characters, a dash is shown as two hyphens with no spaces (like--this), as in grades 6 and 7; by hand, your child draws one long line. An ellipsis is three periods (...).
 
-Each lesson runs over two days of about 40 minutes: day 1 teaches, day 2 practices. Each one has a short game in the app, a computer science twist for a day your child finds it easy, and hands-on activities away from the screen. Your child does much of the explaining ("Prove it," "Convince me," "What effect does that have?"), and a lot of the practice uses your child's own writing, the book they are reading, and real directions, headlines and ads from around the house. The grade 7 unit taught phrases and clauses, sentence types, modifiers, adjective commas and precise language; this unit builds on all of it. The next unit is "Word meanings".
+Each lesson runs over two days of about 40 minutes: day 1 teaches, day 2 practices. If your quiet time is half an hour, stop at the end of any step and go on from there tomorrow. Each one has a short game in the app, a computer science twist for a day your child finds it easy, and hands-on activities away from the screen. Your child does much of the explaining ("Prove it," "Convince me," "What effect does that have?"), and a lot of the practice uses your child's own writing, the book they are reading, and real directions, headlines and ads from around the house. The grade 7 unit taught phrases and clauses, sentence types, modifiers, adjective commas and precise language; this unit builds on all of it. The next unit is "Word meanings".
 
 ## Lessons at a glance
 

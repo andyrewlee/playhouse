@@ -16,7 +16,7 @@ About 8 minutes.
 - A toy car or a ball, and a tower of six or so blocks, plastic cups or paperback books, for Step 2.
 - Index cards and a marker. For Step 3, write "The puppy" "chewed" "my sneaker" on three cards, and keep blank cards handy.
 - Eight index cards for Step 4, one sentence each: "The bread was baked at dawn." "The baker was tired." "The baker was slicing bread." "The cookies have been eaten." "The door was open." "The door was opened by the wind." "The puppy is being trained." "The puppy is learning tricks."
-- A short news article (print or online) with at least two passive sentences, for Step 5. Weather, rescue and science stories usually have several.
+- A short news article (print or online) with at least two passive sentences, for Step 5. Weather, rescue and science stories usually have several, and so does the reading page of a science lesson.
 - Two colored pencils and lined paper.
 
 ## Questions to ask
