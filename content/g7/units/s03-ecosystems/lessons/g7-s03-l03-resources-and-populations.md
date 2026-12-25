@@ -69,7 +69,7 @@ Run it for 5 seasons.
 
 **Say:** "Which one do you think hurts the mice most in the long run? Why?"
 
-**Your child:** Many choose the owl, because it kills. Write their reasons down.
+**Your child:** Many choose the owl, because it kills. Write their reasons down. If yours works out all three on paper, ask "What is the most mice an owl could take every season without wiping them out?" (5. With 6, they are gone in three seasons.)
 
 ### Step 4. Test: three changes (13 min)
 

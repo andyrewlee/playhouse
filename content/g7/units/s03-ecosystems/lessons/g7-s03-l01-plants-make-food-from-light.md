@@ -6,7 +6,7 @@ Your child will catch a leaf in the act of making oxygen, by turning sunken circ
 
 ## Understand it first
 
-Last month your child followed sugar into a muscle cell, where it met oxygen and became carbon dioxide and water. This lesson runs that film backward.
+In the last unit your child followed sugar into a muscle cell, where it met oxygen and became carbon dioxide and water. This lesson runs that film backward.
 
 In a leaf, chloroplasts catch light. They use its energy to take apart water and carbon dioxide and put the atoms together in a new way:
 
@@ -147,8 +147,8 @@ No graph, no reading. If your child wants the beans and rice for problem 3, they
 1. What three things does a leaf need to make sugar? Where does each come from?
 2. In our test, why did the circles in the light rise?
 3. Fill in the missing number: 6 carbon dioxide + 6 water → 1 sugar + ____ oxygen. How do you know?
-4. Here are another family's results, out of 10 circles. Light: 0 at the start, 2 after 5 minutes, 6 after 10, 9 after 15 and 10 after 20. Dark: 0 every time. What claim can they make? Use two numbers.
-5. After 20 minutes they moved the floating circles into the dark. An hour later, most had sunk again. What were the leaf cells doing with the oxygen?
+4. Here are example results, out of 10 circles. Light: 0 at the start, 2 after 5 minutes, 6 after 10, 9 after 15 and 10 after 20. Dark: 0 every time. What claim can you make? Use two numbers.
+5. After 20 minutes the floating circles were moved into the dark. An hour later, most had sunk again. What were the leaf cells doing with the oxygen?
 6. Draw a leaf. Use one color of arrow for matter going in and out, and another for energy.
 7. Hana says, "Fertilizer is plant food, so that's where plants get their energy." What is right in what she says, and what's wrong?
 8. Smoke from a huge volcano dims the sunlight over a region for a year. Predict what happens to the plants and to the animals that eat them, and use both matter and energy in your answer.

@@ -58,7 +58,7 @@ About 10 minutes.
 
 **Say:** "Energy shrank to 20 drops. What about carbon?"
 
-**Your child:** Many expect the beans to run out as well. Write it down.
+**Your child:** Many expect the beans to run out as well. Write it down. If yours says 12, the real guess is where most of them will be.
 
 ### Step 4. Move: twelve carbon atoms (15 min)
 
