@@ -37,7 +37,7 @@ Feelings check-in, 10 seconds, with 4 faces (happy, sad, mad, scared). **Say: Ho
 
 **Session A.** Pick up *From Head to Toe* upside down and start to "read" in a puzzled voice. Tip your head lower and lower to see the pictures. **Say: Hmm. This gorilla is standing on his head. And my neck hurts! What is wrong with this book?**
 
-*Your child laughs, points, or grabs it and flips it.* **Say: You fixed it! Now the gorilla's feet are on the ground.** If they only stare, lie back on the couch with your head hanging down: **Say: Should I read like this?** That usually gets a giggle and a fix.
+*Your child laughs, points, or grabs it and flips it.* **Say: You fixed it! Now the gorilla's feet are on the ground.** If they only stare, stand Teddy on his head: **Say: Should Teddy read like this?** That usually gets a giggle and a fix.
 
 ### 3. Screen time (3-5 min, never over 7)
 

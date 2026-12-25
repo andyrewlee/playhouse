@@ -95,7 +95,7 @@ Past 10 minutes? Play one minute of Red Light, Green Light.
 
 ## Extend
 
-- Clap family names and the pet's name at dinner: who has one beat, who has two?
+- Clap family names and the pet's name at dinner: who has one beat, who has two? Speak another language? Clap the animals' names in that one too.
 - "Guess my animal": you say "ze... bra" in robot voice and your child finds it in a book.
 - Your child runs the knock-knock pile and claps first; you are the checker.
 

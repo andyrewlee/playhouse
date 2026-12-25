@@ -121,8 +121,8 @@ You are a picture-telling machine. On each page, say who and where in a robot vo
 
 On a later day, open a book your child knows. On two pages, ask one who and one where question about the pictures.
 
-- **Got it:** your child answers at least 3 of the 4 on their own with a word or short phrase.
-- **Not yet:** your child answers who but not where, or only points.
+- **Got it:** your child answers at least 3 of the 4 on their own, with a word, a short phrase or a clear point. Say the words for a pointer: "Yes, in the tree."
+- **Not yet:** your child answers who but not where, or points anywhere on the page.
 - **Format:** everyday (book reading); the app and the mini book count as app and hands-on.
 - **Next:** a week of choice-of-two questions, then try again.
 

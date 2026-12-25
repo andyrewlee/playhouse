@@ -16,7 +16,7 @@ Shared reading helps print knowledge most when it is frequent and interactive, s
 ## Materials
 
 - A real card or note with writing and a picture on it (a birthday card is perfect), in an envelope.
-- Picture and Words page (to print). No printer? Draw Mom and write I LOVE MOM under it in big capitals.
+- Picture and Words page (to print). No printer? Draw a teddy and write I LOVE TEDDY under it in big capitals.
 - Your child's name card (to print) or their name in big capitals.
 - A green crayon, a marker, paper, crayons and tape.
 - Music and the 4 feeling faces (happy, sad, mad, scared).
@@ -43,9 +43,9 @@ A story with a problem. Walk your child to the door. **Say: Somebody left us mai
 
 ### 3. Screen time (3-5 min, session A)
 
-Show once off screen: on the Picture and Words page, cover the words with your hand. **Say: Can I read it now? What do you think?** Wait. *No!* **Say: No words, so I can't.** Uncover the words and cover the picture. **Say: Now I can. I LOVE MOM. The words tell me.**
+Show once off screen: on the Picture and Words page, cover the words with your hand. **Say: Can I read it now? What do you think?** Wait. *No!* **Say: No words, so I can't.** Uncover the words and cover the picture. **Say: Now I can. I LOVE TEDDY. The words tell me.**
 
-*If your child says "It says Mom!" with the words covered,* **Say: That's a picture of Mom. Is there anything to read?**
+*If your child says "It says Teddy!" with the words covered,* **Say: That's a picture of Teddy. Is there anything to read?**
 
 Then open the app beside your child. They tap the words, not the picture, and drag the ladybug to the green dot where reading starts.
 

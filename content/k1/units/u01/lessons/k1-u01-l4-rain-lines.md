@@ -91,6 +91,7 @@ End by counting your child's raindrops together on the wall: "One, two, three, l
 ## Scaffold
 
 - Stay with body rain, the salt tray and playdough for a few days before crayons.
+- If your child hates gritty or sticky hands, let them draw in the salt with a dry paintbrush, and lay a piece of yarn on the line mat instead of dough.
 - Put your hand lightly over your child's on the crayon for one line, then let go.
 - Make the start dot bigger and draw a thick green "ground" at the bottom as a finish spot.
 - Use a fat marker or a paintbrush with water on the wall paper; it slides more easily than crayon.

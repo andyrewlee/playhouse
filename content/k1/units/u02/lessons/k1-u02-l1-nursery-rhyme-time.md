@@ -27,6 +27,7 @@ Your pause is a "completion prompt," a dialogic reading prompt that gets your ch
   - Hickory, dickory, DOCK. The mouse ran up the CLOCK. The clock struck one, the mouse ran down. Hickory, dickory, DOCK.
   - Humpty Dumpty sat on a WALL. Humpty Dumpty had a great FALL.
   - Pat-a-cake, pat-a-cake, baker's MAN. Bake me a cake as fast as you CAN.
+- Did you grow up with other rhymes, in any language? Play with those too: stop before the last word in just the same way.
 - Cut the picture cards apart and lay them face down in a row. Hide the sock in your pocket.
 
 ## Teach it
@@ -120,7 +121,7 @@ The toy guards the blanket door. The password is the two end words of Twinkle, T
 
 - **Your child says a word that makes sense but does not rhyme** ("ran up the wall"). They are listening for meaning, which is a good thing. **Say: Up the... clock! Dock, clock.** Move on, no correction needed.
 - **Your child says a word from a different rhyme** ("little star... cake!"). The rhymes blur together in the first week. Hold up the star card while you say Twinkle, so the picture keeps the rhymes apart.
-- **Your child stays quiet.** Many 3-year-olds listen for days first. That still counts; keep pausing and fill the word in with a smile.
+- **Your child stays quiet.** Many 3-year-olds listen for days first. That still counts; keep pausing and fill the word in with a smile, or lay out two cards and let them touch the one that ends the line.
 - **Parent mistake: quizzing.** "What rhymes with clock?" asks for a skill your child does not have yet. Just pause in rhymes they know.
 - **Parent mistake: new rhymes daily, or a treat for each word.** Keep these four, skip prizes, and praise what your child did: "You finished the line!"
 

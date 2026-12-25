@@ -58,7 +58,7 @@ No screen today? Use your child's name card and letter cards.
 **Session A, first round (3 min).** Right after the screen, hide only the first-letter card somewhere easy. Your child finds it, says its name, and puts its tile in the first box of the Build My Name mat. Leave the engine there for tomorrow. **Session B** plays the whole game.
 
 - **Engine Hunt (the game).** While your child hides their eyes, tuck the 3 letter cards around the room: under a cushion, behind a book, in a shoe. Take turns hunting, one card per turn, and the hunter chooses where to look. Found their first letter? It's the engine: the finder says its name (on your turn, say it and they echo), and they put the matching engine tile in the first box of the Build My Name mat. Found another letter? It's a visitor: you say its name and it waits on the side. Once the engine is home, take turns pulling a tile from the bowl and matching it to the model, left to right like train cars. Whoever places the last car drives the train: a finger along the name, "Choo choo, {{child_name}}!"
-- **My Letter page.** Your child presses playdough balls along their big first letter, saying its name each time they press.
+- **My Letter page.** Your child presses playdough balls (or lays torn paper, if they don't like dough) along their big first letter, saying its name each time.
 - End by finding your child's letter on a real cereal box or book cover.
 
 Past 10 minutes? Play one minute of Red Light, Green Light.

@@ -51,14 +51,14 @@ No screen today? Finger-trace the ball stroke card.
 
 ### 4. Play it (5-8 min, off screen): session B
 
-**Session A, first round (3 min).** Right after the screen, bring out the salt tray for sand ponds. Your child draws three or four ponds with one finger, and shakes the tray smooth after each. Crayons wait for tomorrow. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, bring out the salt tray for sand ponds. Your child draws three or four ponds with one finger (or a dry paintbrush, if they don't like the feel), and shakes the tray smooth after each. Crayons wait for tomorrow. **Session B** plays the whole game.
 
 Big body first, then smaller, a minute or two each:
 
 - **Big body.** At the wall, your child's whole arm goes round with the scarf, starting and stopping at the green dot.
 - **Sand ponds.** Your child draws circles with a finger in the salt tray. Shake to erase.
 - **Playdough snake.** Your child lays a snake on the circle mat and pinches its head to its tail.
-- **Ducks in the Ponds (the game).** Roll 6 thumb-sized playdough balls: they are the ducks. Take turns on the wall paper. On your turn, draw one pond, starting at a green dot: **Say: I start at the dot. Round, and home!** Then the drawer puts a duck in it. A closed pond keeps its duck. A pond with a gap? The other player gets to say "Quack, quack, it swam away!" and pull the duck out until the gap is closed. Leave a gap on one of your turns so your child can catch it. When all 6 ducks are safe in ponds, they all quack goodnight together. Then they draw one more pond for Duck on page 2 of the printable.
+- **Ducks in the Ponds (the game).** Roll 6 thumb-sized playdough balls: they are the ducks (small pieces of sticky note work too). Take turns on the wall paper. On your turn, draw one pond, starting at a green dot: **Say: I start at the dot. Round, and home!** Then the drawer puts a duck in it. A closed pond keeps its duck. A pond with a gap? The other player gets to say "Quack, quack, it swam away!" and pull the duck out until the gap is closed. Leave a gap on one of your turns so your child can catch it. When all 6 ducks are safe in ponds, they all quack goodnight together. Then they draw one more pond for Duck on page 2 of the printable.
 - End by naming round things in the room: a plate, a clock, a ball.
 
 Past 10 minutes? Play one minute of Red Light, Green Light.

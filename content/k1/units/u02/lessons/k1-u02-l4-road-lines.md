@@ -50,7 +50,7 @@ Sit beside your child. On the app, they find the line that goes across like a ro
 
 **Session A, first round (3 min).** Right after the screen, play finger roads: one arm sweep, then two or three roads in the salt tray. Save the crayons for tomorrow. **Session B** plays the whole game.
 
-1. **Finger roads.** One arm sweep, then your child drags a finger across the salt tray from left to right. **Say: Did the car make it?** Shake the tray smooth and go again, 3 or 4 times.
+1. **Finger roads.** One arm sweep, then your child drags a finger, or the wheels of the toy car, across the salt tray from left to right. **Say: Did the car make it?** Shake the tray smooth and go again, 3 or 4 times.
 2. **Crayon roads.** At the wall paper, take turns. On your turn, choose one house, draw a road from its green dot all the way across (about a hand long or more), and your child drives the car on it. On their turn, they choose the next house and draw the road with a short crayon, and you drive. **Say: Whose house gets a road next?**
 3. **Road Trip page.** Rows 1 and 2 have a dotted road; rows 3 and 4 have only the dot and the house. That is the fade.
 

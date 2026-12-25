@@ -76,9 +76,18 @@ If they clearly don't know, don't make them guess. Show them, and try again anot
 
 **Too easy?** Go wider, not faster: new materials, new places, or let your child teach Teddy. The lesson's Extend section has ideas. Letter sounds as a skill, lowercase letters, writing letters, and counting past 10 wait for Pre-K 4.
 
+## Make it fit your child, and you
+
+- **You speak another language at home?** Teach in the one you speak best. Counting, sorting, shapes, feelings and stories work in any language, and most of what your child learns in one helps in the other. Only rhymes don't translate: play those games with rhymes from your own language, and sing the English ones for fun. Ask the library for books in your language too.
+- **Your child hardly talks yet?** Pointing, nodding, holding up fingers and moving a toy are all answers, here and on the screen's "Got it". Wait, then say the word for them: "Yes, two!" Don't make them repeat it. If a check needs a word they don't say yet, mark "a little help" and carry on.
+- **Your child wants to be the boss?** Let them hide the things, hold the cards or be the one who catches Teddy's mistakes.
+- **They hate sticky or gritty hands?** Never make them touch it. A paintbrush, a spoon, or dough inside a closed zip bag does the same job.
+- **You're tired, or moving is hard?** Lead from a chair: you call and clap, your child jumps. One part of a lesson is a good day.
+- **Two children?** One sets up the puzzle, the other solves it, then they swap. Give the quiet one the first turn. Each has their own turn on the screen and their own marks, and you never compare them out loud.
+
 ## If something worries you
 
-Children this age differ by many months, and being slower on a skill is not, on its own, a sign that anything is wrong. The CDC, the US health agency, has a short list of what most children do by 3 and by 4 at [cdc.gov/act-early](https://www.cdc.gov/act-early/milestones/index.html). If your child isn't doing something on it, loses a skill they had, or you're simply worried, talk to your pediatrician. You don't need to wait.
+Children this age differ by many months, and being slower on a skill is not, on its own, a sign that anything is wrong. The CDC, the US health agency, has a short list of what most children do by 3 and by 4 at [cdc.gov/act-early](https://www.cdc.gov/act-early/milestones/index.html). If your child isn't doing something on it, loses a skill they had, or you're simply worried, talk to your pediatrician. You don't need to wait. If your child is 3 and rarely puts words together, ask for a hearing and speech check now. In the US, your public school district does one free from age 3, even if your child isn't in school.
 
 ## Books, letters and drawing
 

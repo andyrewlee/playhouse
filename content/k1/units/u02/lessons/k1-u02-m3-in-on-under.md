@@ -52,7 +52,7 @@ Open the app beside your child. They tap the teddy in or under the box, put a ca
 
 **Teddy Hide and Seek.** Take turns being the hider and the seeker. The seeker covers their eyes. The hider puts Teddy in, on or under something and gives one clue word: **Say: Ready! Teddy is UNDER something.** The seeker chooses where to look, one spot at a time. When Teddy turns up, the seeker says where he was: *"Under the pillow!"*
 
-*On your child's clue turn they may say "Teddy is there!"* Whisper the word in their ear: **Say: Is he in it, on it or under it?** Then they shout the clue. When you are the seeker, look in a silly wrong place first: **Say: Under? Is he under the lamp?** *"Nooo!"*
+*On your child's clue turn they may say "Teddy is there!"* Whisper the word in their ear: **Say: Is he in it, on it or under it?** Then they shout the clue, or hold up the position card that shows it. When you are the seeker, look in a silly wrong place first: **Say: Under? Is he under the lamp?** *"Nooo!"*
 
 *Likely mix-up: your child hides him on the table and says "under."* Go and look: **Say: I see him on top! On the table.** They can move him to match their clue or change the clue.
 

@@ -91,7 +91,7 @@ End by naming each real sound maker as it goes back in the basket: spoons, rice,
 ## Scaffold
 
 - Let your child watch you make the sounds for a few days before hiding them.
-- Use only 2 sound makers that sound nothing alike (pot lid and rice), and let your child hold one in each hand.
+- Use only 2 sound makers that sound nothing alike (pot lid and rice), and let your child hold one in each hand. If they cover their ears, swap the lid for crinkly paper.
 - Say the answer with your child as they do the hand sign: "Same!" Then let them say it alone.
 
 ## Extend

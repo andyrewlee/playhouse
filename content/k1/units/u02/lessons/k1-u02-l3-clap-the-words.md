@@ -24,6 +24,7 @@ Sound awareness teaching helps preschoolers most when it targets one or two skil
 - Learn the two chants, all one-beat words:
   - Family chant: Hi, Mom! Hi, Dad! I love you!
   - Animal chant: Dog says woof. Duck says quack. Cow says moo.
+- Put in the people your child lives with. Short names work best (Nan, Pop, Sam), and the Mom and Dad cards can be any two grown-ups you like.
 - Set the 3 counters to the left of the Word Train. Hide the bear behind a door or under a table.
 
 ## Teach it
