@@ -176,7 +176,7 @@ Put the map, globe and passage away. The grid for problems 4 and 5 is on the pri
 ## Quick check
 
 1. "Which two numbers would I need to find one exact spot on Earth?" **Answer:** Its latitude and its longitude
-2. "Point to the Pacific Ocean, Asia and South America on a map with no names." **Answer:** All three are right
+2. Cover the names on your child's map with small pieces of paper. "Point to the Pacific Ocean, Asia and South America." **Answer:** All three are right
 3. "Show me about where 60°N, 90°W is on our grid." **Answer:** Two lines above the equator, three lines to the left of the prime meridian
 4. "What was wrong with the orange before we drew on it?" **Answer:** It had nothing to measure from
 

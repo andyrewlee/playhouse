@@ -105,7 +105,7 @@
       {
         "type": "choose",
         "say": "Farm fields stop suddenly, and there is only sand on the other side. What is the most likely reason?",
-        "options": [{ "text": "Farmers can't get water any farther" }, { "text": "It rains on one side only" }, { "text": "Sand is a kind of crop" }],
+        "options": [{ "text": "Farmers can't get water any farther" }, { "text": "It rains on one side only" }, { "text": "That is where the desert begins by itself" }],
         "answer": 0,
         "hints": ["What do the plants need that sand doesn't have?", "The water comes from a river or a well. How far can people carry it?"]
       },
@@ -120,7 +120,7 @@
       {
         "type": "choose",
         "say": "Old water deep under a desert is pumped up, and almost no rain falls. What will happen to that water over time?",
-        "options": [{ "text": "It will fill up again each year" }, { "text": "There will be less and less" }, { "text": "It will turn into sand" }],
+        "options": [{ "text": "It will fill up again each year" }, { "text": "There will be less and less" }, { "text": "It will stay about the same" }],
         "answer": 1,
         "hints": ["What would have to fall from the sky to fill it again?", "Think of a jug that you pour from but never refill."]
       },

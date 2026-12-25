@@ -68,7 +68,7 @@
       {
         "type": "choose",
         "say": "A mountain sits right on the equator, and its top is covered in ice. Why?",
-        "options": [{ "text": "The sun never shines there" }, { "text": "The air is colder high up" }, { "text": "It is close to the North Pole" }],
+        "options": [{ "text": "The sun never shines there" }, { "text": "The air is colder high up" }, { "text": "The wind blows the ice there from the poles" }],
         "answer": 1,
         "hints": ["What happens to the air as you climb?", "The bottom of the mountain is hot. What is different about the top?"]
       },
@@ -100,14 +100,14 @@
       {
         "type": "choose",
         "say": "Two cities are the same distance from the equator, but one is wet and one is dry. What could be the reason?",
-        "options": [{ "text": "One gets longer years" }, { "text": "One is farther from the moon" }, { "text": "One is behind a mountain range" }],
+        "options": [{ "text": "One is closer to the sun" }, { "text": "One is in a bigger country" }, { "text": "One is behind a mountain range" }],
         "answer": 2,
         "hints": ["What could stop the rain from getting to a city?", "Air loses its water when it climbs. Which city gets the leftover air?"]
       },
       {
         "type": "choose",
         "say": "Why are the poles so cold?",
-        "options": [{ "text": "Sunlight reaches them at a slant and is spread out" }, { "text": "The ice there makes the sun weaker" }, { "text": "They are much closer to space" }],
+        "options": [{ "text": "Sunlight reaches them at a slant and is spread out" }, { "text": "The ice there makes the sun weaker" }, { "text": "They are much farther from the sun" }],
         "answer": 0,
         "hints": ["When you tip a flashlight, what happens to its spot of light?", "The same light covers more ground, so each bit of ground gets less."]
       },
