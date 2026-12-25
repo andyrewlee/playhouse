@@ -16,6 +16,7 @@ About 8 minutes.
 - Your child's true story from lesson 3, or a copy or photo of it if it was mailed.
 - If the lesson 3 letter went to a relative, ask them by text or call for one question about it. A real reader's question is the best kind.
 - Write four endings on 4 index cards: "The end." / "I fell asleep in the car and dreamed about the big wave." / "We went home." / "I can't wait to go back!"
+- On a 5th card, the details menu: Who? Where? Looks like? Sounds like? Feels like?
 - Sticky notes, a pencil and a colored pencil.
 - For the games: 6 paper slips, a hat or bowl, a cloth bag or pillowcase, and a few household objects to hide in it.
 
@@ -157,7 +158,7 @@ Pick the most exciting sentence in the story, such as "I jumped in the pool." Yo
 
 **You need:** 6 paper slips, a hat or bowl
 
-Write one reader question on each slip: Who was there? Where were you? What did it look like? What did it sound like? How did you feel? What happened at the end? For 2 or more players. On your turn, tell a two-sentence true story ("I went to the park. I went on the swings."). The listener draws two slips, picks one and asks it. You answer with one detail sentence. The listener gives 1 point for an answer they can picture, or 2 points if it uses a sound, smell or feel. Then switch. First to 8 points wins. The choice: as the listener, ask the easy question, or the hard one your opponent might fumble?
+Write one reader question on each slip: Who was there? Where were you? What did it look like? What did it sound like? How did you feel? What happened at the end? For 2 or more players. On your turn, tell a two-sentence true story ("I went to the park. I went on the swings."). The listener draws two slips, picks one and asks it. You answer with one detail sentence. The listener gives 1 point for an answer they can picture, or 2 points if it uses a sound, smell or feel. Put both slips back in the hat and switch. First to 8 points wins. The choice: as the listener, ask the easy question, or the hard one your opponent might fumble?
 
 ### Detail detective (8 min)
 

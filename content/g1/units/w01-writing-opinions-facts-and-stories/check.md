@@ -27,7 +27,7 @@ Do the check after lesson 6, over two or three short sittings of about 15 minute
 
 ### Mixed items
 
-M1. (W.1.2 and W.1.5) Your child reads you the animal piece from item 2. "What does it eat? Maybe add that. Add a new fact that answers my question, and check that every sentence is about the animal." **Answer:** A new true fact that answers the question, put before the closing, and every sentence on the topic. Watch for: does your child keep it a fact piece, with no opinion added?
+M1. (W.1.2 and W.1.5) Your child reads you the animal piece from item 2. "What does it eat? Maybe add that." (If the piece already says so, ask where it sleeps.) "Add a new fact that answers my question, and check that every sentence is about the animal." **Answer:** A new true fact that answers the question, put before the closing, and every sentence on the topic. Watch for: does your child keep it a fact piece, with no opinion added?
 
 M2. (W.1.1 and W.1.6) At the computer or tablet: "Type your opinion about your favorite food, with one reason and a closing. Then check it before we print it." **Answer:** A typed opinion, a reason that fits and a closing, with spaces, capitals and periods, read back on the screen to check. Watch for: does the opinion piece keep all its parts when typing slows your child down?
 

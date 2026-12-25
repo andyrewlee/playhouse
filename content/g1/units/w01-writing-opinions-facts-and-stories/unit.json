@@ -109,7 +109,7 @@
     },
     {
       "id": "g1-w01-check-m1",
-      "prompt": "Your child reads you the animal piece from item 2. Ask a question and make a suggestion: 'What does it eat? Maybe add that.' Say: 'Add a new fact that answers my question, and check that every sentence is about the animal.'",
+      "prompt": "Your child reads you the animal piece from item 2. Ask a question and make a suggestion: 'What does it eat? Maybe add that.' (If the piece already says so, ask where it sleeps.) Say: 'Add a new fact that answers my question, and check that every sentence is about the animal.'",
       "lookFor": "A new true fact that answers the question, put before the closing, and every sentence about the animal. Watch for: does your child keep it a fact piece, with no opinion added?",
       "ifNotYet": "Revisit g1-w01-l02 and g1-w01-l05. Make a mini fact book, then play the Kind reader game with it: one question, one new fact. Play this for about a week, then try the mixed item again on a new day.",
       "standards": ["W.1.2", "W.1.5"],

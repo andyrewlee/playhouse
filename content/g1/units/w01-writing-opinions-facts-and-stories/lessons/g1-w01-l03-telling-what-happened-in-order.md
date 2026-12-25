@@ -163,7 +163,7 @@ Your child plans a story for the toy like a program: a number, a time word and a
 
 **You need:** 8 index cards, a pencil
 
-For 2 players. Each player secretly writes (or tells you to write) four cards for a routine they know, one step per card: making a sandwich, feeding the cat, getting ready for bed. Shuffle your cards and hand them to the other player, who lays them in order and reads them aloud, starting each with a time word. Score 1 point for every card in the right place and 1 point for adding a good ending sentence. Play three rounds; the most points wins. The choice when you write: make it tricky, but there must be only one right order. If two orders could both work, the sorter gets full points.
+For 2 players. Each player secretly writes (or tells you to write) four cards for a routine they know, one step per card: making a sandwich, feeding the cat, getting ready for bed. Shuffle your cards and hand them to the other player, who lays them in order and reads them aloud, starting each with a time word. Score 1 point for every card in the right place and 1 point for adding a good ending sentence. Then write a second routine on the backs of the cards and play again; the most points over both rounds wins. The choice when you write: make it tricky, but there must be only one right order. If two orders could both work, the sorter gets full points.
 
 ### Story strip (8 min)
 
