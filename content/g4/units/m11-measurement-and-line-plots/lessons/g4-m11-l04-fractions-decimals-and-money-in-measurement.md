@@ -62,9 +62,9 @@ About 10 minutes.
 
 ### Step 5. Hop: half kilometers to school (6 min)
 
-**Do:** Tell the story: "Your cousin walks 1/2 km to school and 1/2 km home, 5 days a week." Your child draws a number line from 0 to 5 km and makes two hops of 1/2 km for each day.
+**Do:** Tell the story: "Leah walks 1/2 km to school and 1/2 km home, 5 days a week." Your child draws a number line from 0 to 5 km and makes two hops of 1/2 km for each day.
 
-**Say:** "How far does your cousin walk in one day? In meters? In 5 days?"
+**Say:** "How far does Leah walk in one day? In meters? In 5 days?"
 
 **Your child:** "Two halves make 1 km, which is 1,000 m. 5 days is 5 km, 5,000 m."
 

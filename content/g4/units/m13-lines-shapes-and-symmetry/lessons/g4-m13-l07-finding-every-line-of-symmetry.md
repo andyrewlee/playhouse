@@ -29,7 +29,7 @@ About 10 minutes.
 
 ### Step 1. Story: the birthday napkins (5 min)
 
-**Do:** Tell the story: "Grandma is coming for her birthday. She wants every napkin folded a different way, and each fold must make two halves that match exactly." Your child writes a guess, then folds the napkin every way they can, opening it after each fold and creasing only the ones that match.
+**Do:** Tell the story: "Suppose a queen is coming to dinner. She wants every napkin folded a different way, and each fold must make two halves that match exactly." Your child writes a guess, then folds the napkin every way they can, opening it after each fold and creasing only the ones that match.
 
 **Say:** "How many different matching folds did you find? Was your guess too high, too low or just right?"
 

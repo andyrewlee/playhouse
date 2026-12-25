@@ -81,7 +81,7 @@
     },
     {
       "id": "g4-s02-check-06",
-      "prompt": "Say: 'My cat hides behind the couch. The room is bright. Why can't I see her? Tell me two ways I could, without moving the couch.'",
+      "prompt": "Say: 'Suppose a cat hides behind the couch. The room is bright. Why can't you see her? Tell me two ways you could, without moving the couch.'",
       "lookFor": "Light bouncing off the cat is blocked by the couch. Move to where the path is clear, or use a mirror to send the light to the eye.",
       "ifNotYet": "Revisit g4-s02-l03. Hide a toy behind a book and find it with a mirror, saying the path of the light each time.",
       "standards": [

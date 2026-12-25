@@ -10,7 +10,7 @@ Factors are the building blocks of multiplication. Knowing that 24 can be 1 × 2
 
 ## Prep
 
-About 5 minutes.
+About 10 minutes if you cut the squares, 3 with square crackers.
 
 - An egg carton (empty is fine). A muffin tin works if you have no carton.
 - Cut 36 small paper squares, all the same size, or use square crackers.

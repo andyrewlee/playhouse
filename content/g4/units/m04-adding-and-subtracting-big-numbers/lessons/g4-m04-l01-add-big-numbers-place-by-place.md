@@ -136,7 +136,7 @@ Your child adds 26,354 + 41,783 two ways. Way 1, expanded form: write each numbe
 
 **You need:** a place-value mat and disks for each player, three dice, grid paper, a pencil
 
-Each player starts at 0. On your turn, roll three dice and arrange them into any three-digit number, such as 6, 2 and 5 into 652 or 256. Build that number with disks under your total, push the columns together and make every trade you can, saying each one out loud ("10 tens for 1 hundred"). Then write the same addition in columns on grid paper, while the other player checks that the paper matches the disks. After five turns each, the player closest to 3,000 without going over wins. Early on, a big digit in the hundreds gets you there fast; near the end, a small number may be safer.
+Each player starts at 0. On your turn, roll three dice and arrange them into any three-digit number, such as 6, 2 and 5 into 652 or 256. Build that number with disks under your total, push the columns together and make every trade you can, saying each one out loud ("10 tens for 1 hundred"). Then write the same addition in columns on grid paper, while the other player checks that the paper matches the disks. With one set of disks, share the mat: write your total down and clear it for the next player. After five turns each, the player closest to 3,000 without going over wins. Early on, a big digit in the hundreds gets you there fast; near the end, a small number may be safer.
 
 **Make it harder:** Roll four dice and play to 30,000 in six turns.
 

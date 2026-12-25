@@ -145,7 +145,7 @@
     },
     {
       "id": "g4-s01-check-m2",
-      "prompt": "Say: 'Your cousins live on a farm with no power lines. They want light at night. What machine could they build or buy? Tell me how the energy would change, and one good thing and one problem.'",
+      "prompt": "Say: 'Suppose a family lives on a farm with no power lines. They want light at night. What machine could they build or buy? Tell me how the energy would change, and one good thing and one problem.'",
       "lookFor": "A sensible source and chain, such as wind to spinning to current to light, with something true on each side (no smoke; no light when it's calm unless energy is stored).",
       "ifNotYet": "Revisit g4-s01-l04. Follow the energy along the windmill again, then add a generator and a lamp on paper.",
       "standards": [

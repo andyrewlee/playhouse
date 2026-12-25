@@ -10,7 +10,7 @@ Comparing is how we use big numbers in real life: which car costs less, which ci
 
 ## Prep
 
-About 10 minutes, once.
+About 3 minutes if you print the cards, 8 if you write them, once.
 
 - **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m03-l04-cards-to-cut.pdf), or write them by hand.
 - Have the place-value chart and two sets of digit cards, so you can build two numbers one above the other. For Steps 2 and 3, sketch the six columns on scrap paper and write the digits in, because two sets of cards don't have enough 9s.
@@ -20,7 +20,7 @@ About 10 minutes, once.
 
 ## Questions to ask
 
-- **Warm-up:** Tell the used-car story from Step 1 and ask "Who's right, Grandpa or your cousin?"
+- **Warm-up:** Tell the used-car story from Step 1 and ask "Is Omar right?"
 - **Ask, don't tell:** "Where should we start comparing, the left or the right? Why?" "These two numbers start the same. Where do they first become different?" "What if one number has more digits than the other? Do we even need to look at the digits?"
 - **If your child is stuck:** Build both numbers on the chart, one on top of the other. "Put your finger on the greatest place. Same digit? Slide one place right. Stop when they're different. Which digit is worth more?"
 - **When they get it right:** "Which place decided it? How do you know the places after it can't change the answer?" Then a new setting: "Make me a number with these cards that beats mine by as little as you can."
@@ -32,9 +32,9 @@ About 10 minutes, once.
 
 **Do:** Write 89,999 and 98,000 on paper, one above the other but lined up on the left, the way people often write them.
 
-**Say:** "Grandpa wants the used car with fewer miles. The blue car has 89,999 miles and the red car has 98,000. Your cousin says the blue one has more miles because it has way more 9s. Who's right?"
+**Say:** "Omar's grandpa wants the used car with fewer miles. The blue car has 89,999 miles and the red car has 98,000. Omar says the blue one has more miles because it has way more 9s. Is Omar right?"
 
-**Your child:** Many children side with the cousin. Don't correct yet: "Let's put both on the chart and find out."
+**Your child:** Many children side with Omar. Don't correct yet: "Let's put both on the chart and find out."
 
 ### Step 2. Stack: one number over the other (7 min)
 
@@ -42,7 +42,7 @@ About 10 minutes, once.
 
 **Say:** "Ten thousands: 8 and 9. Different already! Which is worth more, 8 ten thousands or 9 ten thousands? Do the 9s after it matter now?"
 
-**Your child:** "9 ten thousands is more, so 98,000 is greater. The blue car has fewer miles, so Grandpa wants it." For 352,140 and 352,410 they slide past three matching places and stop at the hundreds: 4 hundreds is more.
+**Your child:** "9 ten thousands is more, so 98,000 is greater. The blue car has fewer miles, so that's the one to buy." For 352,140 and 352,410 they slide past three matching places and stop at the hundreds: 4 hundreds is more.
 
 **Tip:** Every place to the right of the highlighted pair is worth less than one of that place, so it can never change the answer.
 

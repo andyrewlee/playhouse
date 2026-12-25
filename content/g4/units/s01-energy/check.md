@@ -23,7 +23,7 @@ Leave a few days between lesson 4 and this check, so that you find out what last
 8. **Bounce or splat (4-PS3-3).** Drop the clay and the ball. "Where did the energy go in each one?" **Answer:** Ball: back into motion; clay: into squashing; both: some sound and heat
 9. **In and out (4-PS3-4).** "Pick one: a doorbell, a hair dryer or a blender. What kind of energy goes in? What comes out? Is any of it energy that nobody wanted?" **Answer:** Current in; sound, heat and moving air, or motion out; unwanted noise or warmth
 10. **Mixed: the hill and the bell (4-PS3-1, 4-PS3-2, 4-PS3-3).** "A ball rolls down a hill and hits a bell. Tell me the whole story of the energy. Then the same ball rolls down a much higher hill. What changes?" **Answer:** Stored, then motion, then the bell shakes and sends sound; higher hill, faster, more energy, louder
-11. **Mixed: light on the farm (4-PS3-4, 4-ESS3-1).** "Your cousins live on a farm with no power lines. They want light at night. What machine could they build or buy? Tell me how the energy would change, and one good thing and one problem." **Answer:** A chain that works, such as wind, spin, current, light; one true good thing and one true problem
+11. **Mixed: light on the farm (4-PS3-4, 4-ESS3-1).** "Suppose a family lives on a farm with no power lines. They want light at night. What machine could they build or buy? Tell me how the energy would change, and one good thing and one problem." **Answer:** A chain that works, such as wind, spin, current, light; one true good thing and one true problem
 
 ## Record sheet
 

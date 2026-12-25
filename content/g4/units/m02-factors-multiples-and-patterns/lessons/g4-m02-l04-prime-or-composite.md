@@ -13,7 +13,7 @@ Prime numbers are the building blocks of every whole number: each composite numb
 About 5 minutes if you print the cards, 10 if your child numbers them by hand.
 
 - **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m02-l04-cards-to-cut.pdf), or write them by hand.
-- Cut 30 small paper squares, all the same size.
+- 30 of the small paper squares from lesson 1.
 - A fresh hundred chart (10 rows of 10, 1 to 100). There is one to print on the unit's page.
 - Colored pencils in 4 colors.
 - Index cards numbered 1 to 60, one number on each. Make 39 and 51 easy to find for Step 5.
@@ -39,7 +39,7 @@ About 5 minutes if you print the cards, 10 if your child numbers them by hand.
 
 ### Step 2. Build: one rectangle or more? (8 min)
 
-**Do:** Your child builds every number from 2 to 13 with squares and sorts them onto two papers: "only the line" and "more than one rectangle". They write the factor pairs for each.
+**Do:** Your child builds every number from 2 to 13 with squares and sorts them onto two papers: "only the line" and "more than one rectangle". They write the factor pairs for each. If it drags, share the numbers out between you.
 
 **Say:** "Which numbers are loners? What do the others have that the loners don't?"
 

@@ -12,7 +12,7 @@ Rounding is how people talk about big numbers in daily life: "about 5,000 people
 
 About 10 minutes, once.
 
-- Clear a stretch of floor about 10 big steps long, such as a hallway. Lay a line of masking tape (or a long string) down it, with a short tape mark at each end. You'll label the ends with sticky notes.
+- Clear a stretch of floor about 10 big steps long, such as a hallway. Lay a line of masking tape (or a long string) down it, with a short tape mark at each end. You'll label the ends with sticky notes. No room? Tape the line on a table and walk a toy along it.
 - On a sheet of paper, write a pretend headline in big letters: "ABOUT 23,000 FANS PACK THE STADIUM". Under it, small: "Ticket office count: 23,481".
 - Have small sticky notes, the place-value chart, digit cards, paper and a pencil.
 
