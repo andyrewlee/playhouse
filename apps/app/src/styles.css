@@ -458,20 +458,6 @@
 		gap: var(--child-gap);
 		flex-wrap: wrap;
 	}
-	/* Opened again partway: small and quiet, but still a full tap. */
-	.sp-reopened {
-		display: flex;
-		flex-wrap: wrap;
-		align-items: center;
-		justify-content: center;
-		gap: 4px 12px;
-		font-size: 1rem;
-		color: var(--muted-foreground);
-	}
-	.sp-reopened .btn {
-		min-height: 48px;
-		font-size: 1rem;
-	}
 	/* Next stays in sight however long the screen is, so a child who has answered can always go on. */
 	.sp-actions:has(.sp-next) {
 		position: sticky;
@@ -487,6 +473,27 @@
 		min-height: var(--tap);
 		min-width: calc(var(--tap) * 1.6);
 		font-size: var(--child-font);
+	}
+	/* Opened again partway: small and quiet, but still a full tap. Under Help or Next, and beside it on a short screen. */
+	.sp-reopened {
+		display: flex;
+		flex: 1 0 100%;
+		flex-wrap: wrap;
+		align-items: center;
+		justify-content: center;
+		gap: 4px 12px;
+		font-size: 1rem;
+		color: var(--muted-foreground);
+	}
+	.sp-actions .sp-reopened .btn {
+		min-width: 0;
+		min-height: 48px;
+		font-size: 1rem;
+	}
+	@media (max-height: 500px) {
+		.sp-reopened {
+			flex: 0 1 auto;
+		}
 	}
 	.sp-choices {
 		display: flex;

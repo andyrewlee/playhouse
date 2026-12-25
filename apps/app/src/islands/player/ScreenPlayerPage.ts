@@ -1138,18 +1138,6 @@ export const ScreenPlayerNoDeps = Html.component({
 								.on("click", Msg.ClickedWhyDone())
 								.children("Done"),
 						),
-				model.reopened &&
-					h.div
-						.key("reopened")
-						.class("sp-reopened")
-						.children(
-							h.span.children("You're back where you stopped."),
-							h.button
-								.class("btn btn-soft")
-								.attr("type", "button")
-								.on("click", Msg.ClickedStartOver())
-								.children("Start over"),
-						),
 				h.div
 					.key("actions")
 					.class("sp-actions")
@@ -1170,6 +1158,18 @@ export const ScreenPlayerNoDeps = Html.component({
 									screen.type === "story" && model.page + 1 < screen.pages.length
 										? "Next page"
 										: "Next",
+								),
+						model.reopened &&
+							h.div
+								.key("reopened")
+								.class("sp-reopened")
+								.children(
+									h.span.children("You're back where you stopped."),
+									h.button
+										.class("btn btn-soft")
+										.attr("type", "button")
+										.on("click", Msg.ClickedStartOver())
+										.children("Start over"),
 								),
 					),
 			)
