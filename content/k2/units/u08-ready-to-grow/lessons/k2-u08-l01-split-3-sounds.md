@@ -139,5 +139,5 @@ Record what you saw on the unit check sheet. Do this during the game; never as a
 
 ## Off-screen and everyday
 
-- **Snack splitting:** "Do you want ham? Split it for me first!" (/h/ /a/ /m/). Your child gets the snack either way; the splitting is the fun part.
+- **Snack splitting:** "Do you want a bun? Split it for me first!" (/b/ /u/ /n/). Your child gets the snack either way; the splitting is the fun part.
 - **Stair hops:** going upstairs, step once per sound: "c-u-p, cup!" Three steps, three sounds.

@@ -11,6 +11,7 @@ This page has two parts, and a third page goes with them:
 - **Watch, then write.** Write what you saw right after the game, not during it.
 - **One try is enough.** If your child is tired, hungry or not in the mood, stop and try another day. Young children's performance changes a lot from day to day, so one off day tells you very little.
 - **Help is allowed.** If your child is stuck, help them, finish the game happily, and mark "almost" or "not yet". Every check should end with success.
+- **Another language at home?** Ask for letters and their sounds in English. Play everything else in the language your child speaks best: a rhyme, a first sound, a count or a story in it is a real "got it". Write down which language it was.
 - **Three marks:** **Got it** (does it on their own, maybe with one small slip they fix), **Almost** (does it with a hint or part of it), **Not yet** (needs a lot of help). "Not yet" is not a failure; it just tells you which game to play more.
 - **Secure means more than once.** A skill is secure when your child has shown it on 2 different days in 2 different kinds of play (for example the lesson game and this check). If you saw it clearly during the lesson days, that counts.
 
@@ -142,7 +143,7 @@ Only the 21 Secure skills count. Part 2 skills never hold back Kindergarten.
 - **Start Kindergarten with warm-ups** when the letters, sounds and counting games are all "got it" or "almost", but there are fewer got-its than that, or one or two other skills are "not yet". Begin Kindergarten, and for the first 2 to 3 weeks play the Day 2 game of each lesson listed for those skills as a 5-minute warm-up before the Kindergarten lesson.
 - **Repeat first** when a letters, sounds or counting game is clearly "not yet", or when 3 or more skills are "not yet". Take 2 to 3 weeks to replay the lessons named for those skills (Day 1, Day 2 and Day 3 each, a little every day). Then play just those games again, on 2 different days. It's fine to start Kindergarten math while repeating Pre-K 4 letters, or the other way round. Mastery decides, not the calendar.
 - A skill is ready once it is "got it" on 2 different days.
-- If a skill is still very hard after repeating its lessons, and especially if your child has lost a skill they once had, talk to their doctor and ask about a developmental screening. Most of the time, a skill that isn't clicking just needs more time and play.
+- If a skill is still very hard after repeating its lessons, and especially if your child has lost a skill they once had, talk to their doctor and ask about a hearing test and a developmental screening. Most of the time, a skill that isn't clicking just needs more time and play.
 
 ### Part 1, Day 1: letters and counting
 

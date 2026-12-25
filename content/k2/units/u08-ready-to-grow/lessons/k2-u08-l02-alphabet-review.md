@@ -74,7 +74,7 @@ Knowing letter names and sounds is one of the strongest early predictors of late
 
 **Big and Little Partners, plus Flashlight Hunt.**
 1. **Partner match (6 min).** Choose 6 pairs: the still-growing letters plus a few easy ones, including a vowel. Lay the 6 lowercase cards face up. Hand your child one uppercase card at a time. **Say:** "Big G lost its little partner. Which one is little g? What sound do they both make?" Then mix all 12 face down and play memory: a big and little pair is a match, and your child says the sound to keep it. Use 6 different pairs in round 2. Then hold up the other big letters one at a time for a quick name, so every big letter gets a look across the 2 days.
-2. **Red letter club (2 min).** Pull the 5 vowel cards. **Say:** "Let's make the vowel faces. A, aaa, like at the doctor. E, ehh. I, iii, like itch. O, ooo, octopus. U, uuu, umbrella." Make a silly face for each.
+2. **Red letter club (2 min).** Pull the 5 vowel cards. **Say:** "Let's make the vowel faces. A, aaa, apple. E, ehh. I, iii, like itch. O, ooo, octopus. U, uuu, umbrella." Make a silly face for each.
 3. **Flashlight hunt (3 min).** Dim the lights. **Say:** "Shine on the letter that says /h/... now /y/." Then swap: your child shines, you say the sound, and sometimes you say the wrong one.
 
 **Day 3:** play **Alphabet Treasure Hunt** or **Robot Bug Says** from the unit's Activities.
