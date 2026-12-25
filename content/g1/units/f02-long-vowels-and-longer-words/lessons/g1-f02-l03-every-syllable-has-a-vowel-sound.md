@@ -16,7 +16,7 @@ About 5 minutes.
 - Two more cards for the hook, written big: splash and banana.
 - A crayon or highlighter, and a small bowl of buttons or dry beans.
 - Teddy or any stuffed animal, and a sheet of paper with Teddy's answers on it: seat 2, cake 2, rabbit 2, fish 1.
-- Try the chin trick yourself: put the back of your hand flat under your chin and say "picnic". Your chin drops once for each vowel sound.
+- Try the chin trick yourself: put the back of your hand flat under your chin and say "picnic". Your chin drops once for each vowel sound. The drop is tiny in words like picnic and feet, so if your child can't feel it, clap the word instead.
 
 ## Questions to ask
 

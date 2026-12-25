@@ -99,6 +99,7 @@ In the app game, your child picks where a word splits. Have them say the two pie
 - Try words with a blend or team in one syllable: chipmunk, sandwich, raincoat, seaweed.
 - Write made-up two-syllable words (napmit, bostep, kinlat) and have your child split and read them, which shows they are using the plan, not memory.
 - Try three-syllable words that follow the same split: fantastic (fan | tas | tic).
+- If they ask where robot or lemon splits, with only one consonant in the middle, say, "Good catch. Try it both ways, and see which one makes a word you know."
 
 ## Computer science twist
 

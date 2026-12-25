@@ -102,7 +102,7 @@ The app game shows a word and two pictures, like cape and cap. Before your child
 
 - Mix in words that start with a blend or a letter team: shape, slide, white, those, stripe.
 - Write made-up words and have your child read them by the rule: zake, mipe, roke, fute. Reading these right shows they're using the pattern, not memory.
-- Hand them a picture book and a sticky note: find five silent e words and sort them by vowel.
+- Hand them a picture book and a sticky note: find five silent e words and sort them by vowel. If they bring you *have* or *come* and say, "This one doesn't do it!", they're right. A few common words break the rule, and the last lesson of this unit is about those.
 
 ## Computer science twist
 
