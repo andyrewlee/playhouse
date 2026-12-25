@@ -547,11 +547,29 @@
 		text-align: center;
 		text-wrap: balance;
 	}
-	.sp :is(.sp-choices, .sp-tray) .sp-choice:has(.pic-caption) {
+	/* All of them the same width, so the one with words doesn't stand out as the answer. */
+	.sp :is(.sp-choices, .sp-tray):has(.pic-caption) .sp-choice {
 		width: clamp(130px, 42vw, 230px);
 		height: auto;
 		min-height: var(--tap);
 		padding: 8px 10px;
+	}
+	.sp :is(.sp-choices, .sp-tray):has(.pic-caption) .pic > .pic-svg {
+		width: min(100%, 104px);
+	}
+	/* On a phone, pictures to choose from fill the width: two or four in pairs, others in threes. */
+	@media (max-width: 480px) {
+		.sp-choices:has(> .sp-choice > .pic > .pic-svg:not(.pic-model)) {
+			gap: 12px;
+		}
+		.sp-choices .sp-choice:has(> .pic > .pic-svg:not(.pic-model)) {
+			width: min(27vw, 20vh);
+			height: min(27vw, 20vh);
+		}
+		.sp-choices:is(.sp-n2, .sp-n4) .sp-choice:has(> .pic > .pic-svg:not(.pic-model)) {
+			width: min(40vw, 22vh);
+			height: min(40vw, 22vh);
+		}
 	}
 	.sp :is(.sp-bin, .sp-spot, .sp-step, .sp-robot-item) > .pic:has(> .pic-captioned) {
 		width: 100%;
