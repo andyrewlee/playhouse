@@ -43,7 +43,7 @@
     },
     {
       "id": "k2-u01-c02",
-      "prompt": "Day 1: spread out 8 letter cards face up, mixed: M, m, S, s, A, a, T, t. Point to each one in a mixed order. Say: 'What's this letter's name?'\n\nAnother day: put the same 8 cards on the floor. Say: 'Hop to little t. Hop to big S. Hop to little a. Hop to big M.' Then point to each of the other 4 cards (T, s, A, m) and say: 'What's this one?'",
+      "prompt": "Day 1: spread out 8 letter cards face up, mixed: M, m, S, s, A, a, T, t. Point to each one in a mixed order. Say: 'What's this letter's name?'\n\nAnother day: put the same 8 cards on the floor. Your child hops beside a card, not on it, because cards slide. Say: 'Hop to little t. Hop to big S. Hop to little a. Hop to big M.' Then point to each of the other 4 cards (T, s, A, m) and say: 'What's this one?'",
       "lookFor": "Names wanted: M, S, A and T, for the big and the little letters. Got it: at least 7 of the 8 cards right on both days.",
       "ifNotYet": "Go back to Meet M and S (k2-u01-l02) for M and S, or Meet A and T (k2-u01-l03) for A and T. Do one letter a day, and play Letter Hop with only 2 letters on the floor.",
       "standards": ["RF.K.1.d"],

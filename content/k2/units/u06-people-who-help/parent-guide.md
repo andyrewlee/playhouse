@@ -58,4 +58,4 @@ Two is a true number in the story: it's how many *left*. The question was about 
 
 ## Where this fits
 
-Last unit your child slid sounds together and split five things into two groups. Both are turned around here. Next come the final two letters and the first real words. If number stories are confusing, keep the totals to three and let your child *be* one of the people in the story.
+Last unit your child slid sounds together and split five things into two groups. Both are turned around here. Next come the final two letters and pushing three separate sounds together into a word. If number stories are confusing, keep the totals to three and let your child *be* one of the people in the story.
