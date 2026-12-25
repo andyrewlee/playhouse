@@ -225,9 +225,16 @@ export const openDesk = (parts: DeskParts, caller: Caller): FamilyDesk => {
 					change.timers !== timers &&
 					`timers: ${timers ? "on" : "off"}`,
 			].filter((each) => each !== false)
-			if (was.length > 0)
-				return `Saved for ${kid.name}. undo puts back what was there before:\n- ${was.join("\n- ")}`
-			return `Saved for ${kid.name}.`
+			return [
+				was.length > 0
+					? `Saved for ${kid.name}. undo puts back what was there before:\n- ${was.join("\n- ")}`
+					: `Saved for ${kid.name}.`,
+				...(change.timers === false
+					? [
+							'Timers are off: the math mix is never timed, and a lesson or unit page that uses a timer tells the parent to play without it. The lessons themselves still say "timer" where they did. To take it out of the ones coming up, find them with list_lessons (a level, and anywhere: "timer").',
+						]
+					: []),
+			].join("\n")
 		},
 		progress: async (asked) => {
 			const kid = store.kidOf(asked)

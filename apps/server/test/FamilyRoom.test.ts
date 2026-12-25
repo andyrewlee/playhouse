@@ -479,6 +479,20 @@ describe("an agent", () => {
 		expect((await json(`/api/kids/${second.id}/state`)).settings).toBeUndefined()
 	})
 
+	test("finds a word anywhere in a level's lessons, and refuses a parameter it doesn't know", async () => {
+		const { json, tool } = await withAgent()
+		await json("/api/kids", "POST", leo)
+		const found = JSON.parse(
+			(await tool("list_lessons", { level: "g3", anywhere: "Timer" })).text,
+		) as { count: number; lessons: Array<{ id: string }> }
+		expect(found.count).toBeGreaterThan(10)
+		const one = (await tool("get_lesson", { id: found.lessons[0]!.id })).text
+		expect(one.toLowerCase()).toContain("timer")
+		expect((await tool("list_lessons", { anywhere: "timer" })).text).toContain("a level or a unit")
+		const slip = await tool("list_lessons", { level: "g3", words: "timer" })
+		expect([slip.failed, slip.text]).toEqual([true, expect.stringContaining("words")])
+	})
+
 	test("reads every kind of thing, for a family with two kids too", async () => {
 		const { json, tool } = await withAgent()
 		await json("/api/kids", "POST", mia)
@@ -785,6 +799,7 @@ describe("an agent", () => {
 		wait(1000)
 		const said = await tool("update_kid", { subjects: { english: "g5" }, timers: false })
 		expect(said.text).toContain("timers: on")
+		expect(said.text).toContain('anywhere: "timer"')
 		await ask(`/api/kids/${id}/state/settings`, "PUT", { value: { ...older, rate: 0.9 } })
 		expect(await settings()).toMatchObject({
 			rate: 0.9,

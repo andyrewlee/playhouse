@@ -27,7 +27,7 @@ The parent teaches, usually with no training and maybe without knowing what Comm
 Lessons belong to units, and units to levels: k1 (pre-K, age 3 to 4), k2 (pre-K, age 4 to 5), k3 (Kindergarten), g1 to g8 (Grades 1 to 8).
 Each kid has their own version. Your changes go only into that kid's version, never into the shared library, and each one can be undone.
 
-Start with list_kids: it says who the kids are, their level and what they like. With more than one kid, pass kid on every call.
+Start with list_kids: it says who the kids are, their level and what they like. With more than one kid, pass kid on every call that takes it.
 get_progress says what a kid has tried and found hard, with the questions they missed and what they chose. Use it before making something easier or harder.
 
 get_plan is the day's list, the week and the year; mark_done ticks things off; get_records is the school record. For "what do we do today", "are we on track" or "what do I need for my state", start there.
@@ -64,6 +64,9 @@ const text = Schema.String
 /** A refused or failed call: the tool result is marked as an error, and nothing was saved. */
 const Problem = Schema.Struct({ problem: Schema.String })
 const opt = Schema.optionalKey
+/** A tool that refuses a parameter it doesn't know: passed over in silence, a slip looks like an answer. */
+const tool = ((name: string, options: object) =>
+	Tool.make(name, options).annotate(Tool.Strict, true)) as unknown as typeof Tool.make
 const note = opt(
 	Schema.String.annotate({
 		description: `Why the family changed it, in a few words (shown to the parent). ${KEEP_OUT}`,
@@ -90,7 +93,7 @@ const coursePages = opt(
 	}),
 )
 
-const ListLevels = Tool.make("list_levels", {
+const ListLevels = tool("list_levels", {
 	description:
 		"List the program's levels, with their unit and lesson counts and how many lessons this family changed.",
 	parameters: Schema.Struct({ kid }),
@@ -98,27 +101,28 @@ const ListLevels = Tool.make("list_levels", {
 	failure: Problem,
 }).annotate(Tool.Readonly, true)
 
-const ListUnits = Tool.make("list_units", {
+const ListUnits = tool("list_units", {
 	description: "List a level's units in order.",
 	parameters: Schema.Struct({ kid, level: levelId }),
 	success: text,
 	failure: Problem,
 }).annotate(Tool.Readonly, true)
 
-const ListLessons = Tool.make("list_lessons", {
+const ListLessons = tool("list_lessons", {
 	description:
-		"List lessons in teaching order, by level, unit, or words in the title, goal or standards (all optional, combined). At most 200.",
+		'List lessons in teaching order: by level, by unit, by search (words in the title, goal or standards), or by anywhere (a word or phrase in any part of the lesson, its guide, activities, screens and materials too, such as "timer"; it needs a level or a unit). All optional, and combined. At most 200.',
 	parameters: Schema.Struct({
 		kid,
 		level: opt(Schema.String),
 		unit: opt(Schema.String),
 		search: opt(Schema.String),
+		anywhere: opt(Schema.String),
 	}),
 	success: text,
 	failure: Problem,
 }).annotate(Tool.Readonly, true)
 
-const GetLesson = Tool.make("get_lesson", {
+const GetLesson = tool("get_lesson", {
 	description:
 		"Read one lesson as this family sees it: goal, materials, words, the on-screen screens, the course's worksheet pages as written (coursePages), the teacher's edition and checks, what the family changed and the course's own values for those.",
 	parameters: Schema.Struct({ kid, id: lessonId }),
@@ -126,7 +130,7 @@ const GetLesson = Tool.make("get_lesson", {
 	failure: Problem,
 }).annotate(Tool.Readonly, true)
 
-const GetUnit = Tool.make("get_unit", {
+const GetUnit = tool("get_unit", {
 	description:
 		"Read a unit as this family sees it: its lessons, guide, hands-on activities, checks and manipulatives (the course's and the family's own).",
 	parameters: Schema.Struct({ kid, id: unitId }),
@@ -134,7 +138,7 @@ const GetUnit = Tool.make("get_unit", {
 	failure: Problem,
 }).annotate(Tool.Readonly, true)
 
-const GetLevel = Tool.make("get_level", {
+const GetLevel = tool("get_level", {
 	description:
 		"Read a level as this family sees it: its guide for the grown-up and its readiness checks.",
 	parameters: Schema.Struct({ kid, level: levelId }),
@@ -142,7 +146,7 @@ const GetLevel = Tool.make("get_level", {
 	failure: Problem,
 }).annotate(Tool.Readonly, true)
 
-const GetMaterialKinds = Tool.make("get_material_kinds", {
+const GetMaterialKinds = tool("get_material_kinds", {
 	description:
 		"The worksheet kinds (for set_worksheets and set_unit_pages), the building blocks of moving games and the practice game kinds (for set_games), and the math tools (fraction bars, number lines, arrays, clocks...), each with an example to copy, and the pictures, colors, shapes and other words their fields take.",
 	parameters: Schema.Struct({
@@ -157,7 +161,7 @@ const GetMaterialKinds = Tool.make("get_material_kinds", {
 	failure: Problem,
 }).annotate(Tool.Readonly, true)
 
-const GetScreenTypes = Tool.make("get_screen_types", {
+const GetScreenTypes = tool("get_screen_types", {
 	description:
 		"The on-screen screen types (choose, count, trace, story...) with their fields and rules. Read before set_lesson_screens.",
 	parameters: Schema.Struct({ kid }),
@@ -165,7 +169,7 @@ const GetScreenTypes = Tool.make("get_screen_types", {
 	failure: Problem,
 }).annotate(Tool.Readonly, true)
 
-const PreviewLesson = Tool.make("preview_lesson", {
+const PreviewLesson = tool("preview_lesson", {
 	description:
 		"Show a lesson the way the grown-up and the child will meet it, screen by screen, with anything that breaks the program's rules.",
 	parameters: Schema.Struct({ kid, id: lessonId }),
@@ -173,7 +177,7 @@ const PreviewLesson = Tool.make("preview_lesson", {
 	failure: Problem,
 }).annotate(Tool.Readonly, true)
 
-const ListChanges = Tool.make("list_changes", {
+const ListChanges = tool("list_changes", {
 	description:
 		"List everything this family changed, and the last 30 saved changes, newest first, with who made each and why.",
 	parameters: Schema.Struct({ kid }),
@@ -181,7 +185,7 @@ const ListChanges = Tool.make("list_changes", {
 	failure: Problem,
 }).annotate(Tool.Readonly, true)
 
-const EditLesson = Tool.make("edit_lesson", {
+const EditLesson = tool("edit_lesson", {
 	description:
 		"Change a lesson's title, goal, the child's \"I can\" line, minutes, sessions, materials, manipulatives, vocabulary or the note the grown-up reads before the screens. Give only the fields to change.",
 	parameters: Schema.Struct({
@@ -218,7 +222,7 @@ const EditLesson = Tool.make("edit_lesson", {
 	.annotate(Tool.Destructive, false)
 	.annotate(Tool.Idempotent, true)
 
-const SetLessonScreens = Tool.make("set_lesson_screens", {
+const SetLessonScreens = tool("set_lesson_screens", {
 	description:
 		"Replace a lesson's on-screen part with these screens, in order, written exactly as get_lesson shows them (see get_screen_types). Checked with the course's own rules before saving.",
 	parameters: Schema.Struct({
@@ -235,7 +239,7 @@ const SetLessonScreens = Tool.make("set_lesson_screens", {
 	.annotate(Tool.Destructive, false)
 	.annotate(Tool.Idempotent, true)
 
-const SetLessonSection = Tool.make("set_lesson_section", {
+const SetLessonSection = tool("set_lesson_section", {
 	description:
 		'Rewrite, add or leave out a section of a lesson\'s teacher\'s edition (Markdown), by its heading, such as "Hands-on" or "Questions to ask". A new heading is added after the lesson\'s own sections.',
 	parameters: Schema.Struct({
@@ -258,7 +262,7 @@ const SetLessonSection = Tool.make("set_lesson_section", {
 	.annotate(Tool.Destructive, false)
 	.annotate(Tool.Idempotent, true)
 
-const SetActivity = Tool.make("set_activity", {
+const SetActivity = tool("set_activity", {
 	description:
 		"Rewrite, add or leave out one of a unit's hands-on activities, by its heading (its name). Write it like the unit's own: Skill, Time, You need, How to play, Make it easier, Make it harder.",
 	parameters: Schema.Struct({
@@ -275,7 +279,7 @@ const SetActivity = Tool.make("set_activity", {
 	.annotate(Tool.Destructive, false)
 	.annotate(Tool.Idempotent, true)
 
-const SetCheck = Tool.make("set_check", {
+const SetCheck = tool("set_check", {
 	description:
 		"Reword one check for understanding: a lesson's, a unit's, or a level's readiness check. The check keeps its id and standards; give only the parts to change.",
 	parameters: Schema.Struct({
@@ -302,7 +306,7 @@ const SetCheck = Tool.make("set_check", {
 	.annotate(Tool.Destructive, false)
 	.annotate(Tool.Idempotent, true)
 
-const SetWorksheets = Tool.make("set_worksheets", {
+const SetWorksheets = tool("set_worksheets", {
 	description:
 		"Give a lesson the family's own worksheet pages (see get_material_kinds), printed from the lesson's page, after or instead of the course's printables. Each page is checked and drawn before it is saved. Replaces the family's earlier worksheets for that lesson.",
 	parameters: Schema.Struct({
@@ -320,7 +324,7 @@ const SetWorksheets = Tool.make("set_worksheets", {
 	.annotate(Tool.Destructive, false)
 	.annotate(Tool.Idempotent, true)
 
-const SetUnitPages = Tool.make("set_unit_pages", {
+const SetUnitPages = tool("set_unit_pages", {
 	description:
 		"Give a unit the family's own manipulatives and cut-outs (worksheet kinds such as manipulative and flashcards, see get_material_kinds), printed after or instead of the course's manipulatives.",
 	parameters: Schema.Struct({
@@ -336,7 +340,7 @@ const SetUnitPages = Tool.make("set_unit_pages", {
 	.annotate(Tool.Destructive, false)
 	.annotate(Tool.Idempotent, true)
 
-const SetGames = Tool.make("set_games", {
+const SetGames = tool("set_games", {
 	description:
 		'Give a lesson the family\'s own games (see get_material_kinds): moving games put together from blocks (kind "play"), or practice games, in place of the practice games the app makes from the lesson. revert with "games" goes back.',
 	parameters: Schema.Struct({
@@ -353,7 +357,7 @@ const SetGames = Tool.make("set_games", {
 	.annotate(Tool.Destructive, false)
 	.annotate(Tool.Idempotent, true)
 
-const EditUnit = Tool.make("edit_unit", {
+const EditUnit = tool("edit_unit", {
 	description: "Change a unit's title or theme. Give only the fields to change.",
 	parameters: Schema.Struct({
 		kid,
@@ -368,7 +372,7 @@ const EditUnit = Tool.make("edit_unit", {
 	.annotate(Tool.Destructive, false)
 	.annotate(Tool.Idempotent, true)
 
-const SetUnitGuideSection = Tool.make("set_unit_guide_section", {
+const SetUnitGuideSection = tool("set_unit_guide_section", {
 	description:
 		"Rewrite, add or leave out a section of a unit's guide for the grown-up (Markdown), by its heading. A new heading is added after the guide's own sections.",
 	parameters: Schema.Struct({
@@ -387,7 +391,7 @@ const SetUnitGuideSection = Tool.make("set_unit_guide_section", {
 
 const week = Schema.Finite.annotate({ description: "The week of the year, 1 to 36" })
 
-const GetWeek = Tool.make("get_week", {
+const GetWeek = tool("get_week", {
 	description:
 		"One week beside the lessons, as this kid has it: the art, music and moving ideas, from Grade 1 the week's word work (words to read and spell, tricky words, sentences, a story or meanings), and from Grade 2 the weekly math mix and the week's part of a whole book (what to read, questions with what to listen for, words, and a step of a long piece of writing). Read it before set_week.",
 	parameters: Schema.Struct({ kid, level: levelId, week }),
@@ -395,7 +399,7 @@ const GetWeek = Tool.make("get_week", {
 	failure: Problem,
 }).annotate(Tool.Readonly, true)
 
-const SetWeek = Tool.make("set_week", {
+const SetWeek = tool("set_week", {
 	description:
 		"Change a week's art, music or moving idea (body), its word work (a story about what the kid loves, easier words, another spelling), its math mix, or its book talk. An idea is given whole, and so is a mix: work every answer out twice. For another book, give instead with its title and author, and new read, talk and words for each of its weeks. In words and book, give only the fields to change. A word to read or spell must really have the week's spelling; one that breaks the pattern goes in tricky, and a Grade 1 story should use only spellings taught by that week. revert with the level's id and \"week 12\" goes back.",
 	parameters: Schema.Struct({ kid, level: levelId, week, ...WeekEditSchema.fields, note }),
@@ -405,7 +409,7 @@ const SetWeek = Tool.make("set_week", {
 	.annotate(Tool.Destructive, false)
 	.annotate(Tool.Idempotent, true)
 
-const SetLevelGuideSection = Tool.make("set_level_guide_section", {
+const SetLevelGuideSection = tool("set_level_guide_section", {
 	description:
 		'Rewrite, add or leave out a section of a level\'s guide for the grown-up (Markdown), such as "A typical day", by its heading.',
 	parameters: Schema.Struct({
@@ -422,7 +426,7 @@ const SetLevelGuideSection = Tool.make("set_level_guide_section", {
 	.annotate(Tool.Destructive, false)
 	.annotate(Tool.Idempotent, true)
 
-const Revert = Tool.make("revert", {
+const Revert = tool("revert", {
 	description:
 		'Put back the course\'s own version of a lesson, unit or level, whatever else was changed since: all of the family\'s changes to it, or just one field ("screens", "title", "worksheets", "games", "pages"...), a section or activity heading, or a check id.',
 	parameters: Schema.Struct({
@@ -434,7 +438,7 @@ const Revert = Tool.make("revert", {
 	failure: Problem,
 }).annotate(Tool.Destructive, false)
 
-const Undo = Tool.make("undo", {
+const Undo = tool("undo", {
 	description:
 		"Undo the kid's last saved change, whoever made it. It takes back one change at a time: when one request was saved as several, call it once for each. The answer says which change came before. It reaches lessons, units, levels, update_kid and the family's pictures (a picture comes back, or goes, for every kid; what update_kid or a picture replaced can be put back for 30 days). It doesn't reach set_days_off or mark_done: take those back with their own remove: true.",
 	parameters: Schema.Struct({ kid }),
@@ -442,14 +446,14 @@ const Undo = Tool.make("undo", {
 	failure: Problem,
 }).annotate(Tool.Destructive, false)
 
-const ListKids = Tool.make("list_kids", {
+const ListKids = tool("list_kids", {
 	description:
 		"The family's kids: each one's name, level, any subject taken from another grade, whether timers are off, what they like and the parent's notes, and the family's own pictures. Call this first.",
 	success: text,
 	failure: Problem,
 }).annotate(Tool.Readonly, true)
 
-const UpdateKid = Tool.make("update_kid", {
+const UpdateKid = tool("update_kid", {
 	description: `Keep what the parent tells you about a kid, so every later session knows it: what they like, notes on how they learn, the level they are on, or a grade for one subject when they are ahead or behind in it, from Kindergarten up. The subjects are math; english, which is reading, writing, grammar, spelling and the whole books together (reading can't move alone, so say so); and world, science and history. A subject given the kid's own level goes back to it. timers: false keeps clocks off their work. Give only what changed. Interests and notes replace what is there (an empty list or text clears them), so read them in list_kids first and keep the parent's own words. Notes tell you and other agents how to work: they change no lesson by themselves. undo puts back what was there, and the answer says what that was. ${KEEP_OUT}`,
 	parameters: Schema.Struct({
 		kid,
@@ -472,7 +476,7 @@ const UpdateKid = Tool.make("update_kid", {
 	.annotate(Tool.Destructive, false)
 	.annotate(Tool.Idempotent, true)
 
-const GetProgress = Tool.make("get_progress", {
+const GetProgress = tool("get_progress", {
 	description:
 		"What a kid has tried lately and struggled with, lesson by lesson: how many answers were right on the first try, when, and the latest questions they missed with what they chose first (gotThere says whether they had it right in the end). Read it before making something easier or harder.",
 	parameters: Schema.Struct({ kid }),
@@ -483,9 +487,9 @@ const GetProgress = Tool.make("get_progress", {
 const dayParam = (what: string) =>
 	opt(Schema.String.annotate({ description: `${what}, as YYYY-MM-DD, where the family is.` }))
 
-const GetPlan = Tool.make("get_plan", {
+const GetPlan = tool("get_plan", {
 	description:
-		"What a kid does today, in order, with what is done; the week, day by day, with the lessons planned and the days off; how far each subject's year has got; what the parent should read tonight; and this week's art, music and moving ideas. Books to read come only when no day is given. The plan works itself out from what was marked done, so nothing is ever late.",
+		"What a kid does today, in order, with what is done; the week, day by day, with the lessons planned and the days off; how far each subject's year has got; what the parent should read tonight; and this week's art, music and moving ideas. Books to read come only when no day is given. The plan works itself out from what was marked done, so nothing is ever late: after days missed it goes on from there. A lesson tried on screen on an earlier day counts as done too, even if it went badly (get_progress says how it went); to do it again, open it, for nothing puts it back on the list. The year is 36 school weeks for each subject, so a subject in week 2 has about 34 to go.",
 	parameters: Schema.Struct({
 		kid,
 		day: dayParam("The day to plan, today unless given. For next week, give its Monday"),
@@ -494,7 +498,7 @@ const GetPlan = Tool.make("get_plan", {
 	failure: Problem,
 }).annotate(Tool.Readonly, true)
 
-const SetDaysOff = Tool.make("set_days_off", {
+const SetDaysOff = tool("set_days_off", {
 	description:
 		"Take days off school in the plan, for a trip, visitors, a holiday or a rest: nothing is planned on them, and the lessons wait for the next school day. The parent sees them on Today. Give every day, with what they are for in a few words. remove: true makes them school days again. To plan a week around a trip, use this first, then get_plan for that Monday.",
 	parameters: Schema.Struct({
@@ -515,7 +519,7 @@ const SetDaysOff = Tool.make("set_days_off", {
 	.annotate(Tool.Destructive, false)
 	.annotate(Tool.Idempotent, true)
 
-const MarkDone = Tool.make("mark_done", {
+const MarkDone = tool("mark_done", {
 	description:
 		"Mark something done in the school log, when the parent says it was. Give a key from get_plan, or a title, subject and minutes for something of the family's own (a museum trip, a swimming lesson). remove: true takes a mark off, by its key from get_records. Only mark what the parent says happened: this is a school record.",
 	parameters: Schema.Struct({
@@ -533,7 +537,7 @@ const MarkDone = Tool.make("mark_done", {
 	.annotate(Tool.Destructive, false)
 	.annotate(Tool.Idempotent, false)
 
-const GetRecords = Tool.make("get_records", {
+const GetRecords = tool("get_records", {
 	description:
 		"The school record: days taught, hours by subject and what was done, for this school year (July to June) or between two dates. Use it to help a parent with what their state asks for. Send them to their state's own education site for the rules.",
 	parameters: Schema.Struct({
@@ -545,7 +549,7 @@ const GetRecords = Tool.make("get_records", {
 	failure: Problem,
 }).annotate(Tool.Readonly, true)
 
-const GetTeachingGuide = Tool.make("get_teaching_guide", {
+const GetTeachingGuide = tool("get_teaching_guide", {
 	description:
 		"How to teach, for a parent who has never done it: what Common Core is, how a day runs, asking instead of telling, what to do when a child is stuck or upset, whether a child is behind or ahead, the law and records. Read the chapter that fits before you give teaching advice.",
 	parameters: Schema.Struct({
@@ -555,7 +559,7 @@ const GetTeachingGuide = Tool.make("get_teaching_guide", {
 	failure: Problem,
 }).annotate(Tool.Readonly, true)
 
-const AddPicture = Tool.make("add_picture", {
+const AddPicture = tool("add_picture", {
 	description:
 		'Keep one of the family\'s own pictures, to use as "my:<name>" wherever a picture key goes in screens, moving games and "questions" worksheets (which print SVG, PNG and JPEG, not WebP). Give an SVG as text, or a PNG, JPEG or WebP as base64. At most 256 KB, and 2048 dots each way. A drawing, a pet or a thing, never a photo of a child; no last name or birthdate in it either. A name already used is refused, unless replace is true: then the new picture shows in the lessons of every kid, and undo brings the old one back.',
 	parameters: Schema.Struct({
@@ -580,7 +584,7 @@ const AddPicture = Tool.make("add_picture", {
 	.annotate(Tool.Destructive, false)
 	.annotate(Tool.Idempotent, true)
 
-const RemovePicture = Tool.make("remove_picture", {
+const RemovePicture = tool("remove_picture", {
 	description:
 		"Take away one of the family's own pictures. undo brings it back, for 30 days. Refused while a lesson still shows it.",
 	parameters: Schema.Struct({ name: Schema.String }),
@@ -739,7 +743,11 @@ export function familyHandlers(open: OpenDesk) {
 		remove_picture: ({ name }) => at((desk) => desk.removePicture(name)),
 		list_levels: reading<Given<"list_levels">>(none, (s) => s.levels()),
 		list_units: reading<Given<"list_units">>(byLevel, (s, p) => s.listUnits(p.level)),
-		list_lessons: reading<Given<"list_lessons">>(none, (s, p) => s.listLessons(p)),
+		list_lessons: reading<Given<"list_lessons">>(
+			// all of a lesson's words are only in its whole level
+			(p) => (p.anywhere === undefined ? [] : [p.unit ?? p.level ?? ""]),
+			(s, p) => s.listLessons(p),
+		),
 		get_lesson: ({ kid, id }) =>
 			at(async (desk) => {
 				const [session, pages] = await Promise.all([

@@ -348,6 +348,7 @@ export class FamilySession {
 		level?: string | undefined
 		unit?: string | undefined
 		search?: string | undefined
+		anywhere?: string | undefined
 	}): object {
 		const edits = this.edits()
 		const course = applyFamily(this.course, edits)
@@ -356,6 +357,10 @@ export class FamilySession {
 		const words = [
 			...new Set((options.search ?? "").slice(0, 200).toLowerCase().split(/\s+/).filter(Boolean)),
 		]
+		const phrase = options.anywhere?.trim().toLowerCase()
+		if (phrase === "") throw new NotSaved("Give a word or a phrase to look for.")
+		if (phrase !== undefined && inLevel === undefined && inUnit === undefined)
+			throw new NotSaved("To look anywhere in the lessons, give a level or a unit too.")
 		const out: object[] = []
 		for (const level of course.levels) {
 			if (inLevel !== undefined && level.id !== inLevel) continue
@@ -367,6 +372,7 @@ export class FamilySession {
 					const hay =
 						`${l.id} ${l.title} ${l.objective} ${l.standards.join(" ")} ${u.title}`.toLowerCase()
 					if (words.some((w) => !hay.includes(w))) continue
+					if (phrase !== undefined && !JSON.stringify(l).toLowerCase().includes(phrase)) continue
 					out.push({
 						id: l.id,
 						unit: u.id,
@@ -1121,9 +1127,14 @@ export class FamilySession {
 				`Warnings (saved anyway; the program's own lessons keep these rules):\n- ${warnings.join("\n- ")}`,
 			)
 		lines.push(`See it with preview_lesson, or in the app at ${this.link("lesson", base.id)}.`)
-		lines.push(
-			"If you changed the story or the numbers, preview_lesson also lists the parts that still have the course's.",
+		// a part added to the course's own leaves nothing of it to change
+		const reworded = base.teacherEdition.some((part) =>
+			Object.keys(next.sections ?? {}).some((h) => headingKey(h) === headingKey(part.heading)),
 		)
+		if (reworded || next.screens || next.worksheets || next.games || next.title || next.objective)
+			lines.push(
+				"If you changed the story or the numbers, preview_lesson also lists the parts that still have the course's.",
+			)
 		return lines.join("\n")
 	}
 
