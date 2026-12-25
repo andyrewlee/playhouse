@@ -7,6 +7,8 @@ Two rules hold for every routine:
 - **Stop on a success, before your child is tired.** A 2-minute routine that ends well beats a 5-minute one that ends in tears.
 - **No sticker charts or prizes for learning.** Your attention, your child's growing skill and the game itself are the reward. Promised rewards tend to lower children's later interest in an activity (Deci, Koestner & Ryan, 1999). Praise what they did: "You started at the top!" (Gunderson et al., 2013).
 
+**Two grown-ups sharing the teaching?** Tick each day of a lesson on Today once it's taught, and leave it unticked if you stopped partway. The app has no place for a note, so write the step you stopped at on paper and keep it in the lesson box. If your child has two homes, [How to teach](#/help?at=help-homes) says how both can use one list.
+
 ## At a glance
 
 | Routine | When | Minutes | You need |

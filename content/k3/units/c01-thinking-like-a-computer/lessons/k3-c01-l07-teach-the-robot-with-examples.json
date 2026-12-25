@@ -117,7 +117,7 @@
       },
       {
         "type": "teach-robot",
-        "say": "Teach the robot with examples. Teach the robot: fruit or toys? Sort the examples. Then check the robot's guesses.",
+        "say": "Teach the robot with examples. Teach the robot: fruit or toys? This robot only has a few words for each thing, like red, round and sweet. Sort the examples. Then check the robot's guesses.",
         "groups": [{"picture": "pear", "text": "Fruit"}, {"picture": "block", "text": "Toys"}],
         "examples": [
           {"picture": "apple", "group": 0, "looks": ["red", "round", "sweet"]},

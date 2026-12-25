@@ -68,7 +68,7 @@ Five minutes. Make the robot: a toy robot, or a cardboard box with a face drawn 
 
 ## Day 2: Practice
 
-On day 2, play Robot Sorting Teacher (below). Then do the worksheet. The app's teach-robot screens work like the bowls: your child sorts the examples, watches the robot guess, and adds one more example when it gets one wrong.
+On day 2, play Robot Sorting Teacher (below). Then do the worksheet. The app's teach-robot screens work like the bowls: your child sorts the examples, watches the robot guess, and adds one more example when it gets one wrong. The robot in the app has a few more words to match than yours, such as *sweet* or *wheels*, but it still doesn't understand what fruit is.
 
 ### Worksheet: Teach the Robot
 

@@ -251,7 +251,7 @@
       {"type": "say-aloud", "say": "Pick a group and name everything you can think of in it."},
       {
         "type": "teach-robot",
-        "say": "Teach the robot to sort fruits and clothes. Show it some first.",
+        "say": "Teach the robot to sort fruits and clothes. It only has a few words for each thing, like red, round and soft. Show it some first.",
         "groups": [{"picture": "bowl", "text": "Fruits"}, {"picture": "box", "text": "Clothes"}],
         "examples": [
           {"picture": "apple", "group": 0, "looks": ["red", "round", "sweet"]},
@@ -267,7 +267,7 @@
         ],
         "hints": [
           "Can you eat it, or do you wear it?",
-          "If the robot only looks at color and shape, does that tell it the group?"
+          "If the robot only goes by red and round, what could it mix up a cap with?"
         ]
       },
       {
