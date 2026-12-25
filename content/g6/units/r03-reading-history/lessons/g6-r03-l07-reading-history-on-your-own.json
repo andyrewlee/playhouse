@@ -141,87 +141,117 @@
         "show": {"text": "Read. Stop. Say. Reread."}
       },
       {
-        "type": "choose",
-        "say": "You finish a paragraph and can't say what it was about. What should a strong reader do first?",
-        "options": [
-          {"text": "Skip to the next section."},
-          {"text": "Reread the paragraph once, slowly."},
-          {"text": "Close the book."}
-        ],
-        "answer": 1,
-        "hints": [
-          "Look at step 4 on your routine card.",
-          "Most confusion clears on a second, slower read."
-        ],
-        "praise": "Yes. Rereading first is what independent readers do."
-      },
-      {
         "type": "order",
-        "say": "Put these events in time order, from earliest to latest.",
+        "say": "Put these events in time order.",
         "items": [
           {"text": "The convention at Seneca Falls"},
           {"text": "Wyoming Territory gives women the vote."},
-          {"text": "Susan B. Anthony is arrested for voting."},
+          {"text": "Susan B. Anthony votes and is arrested."},
           {"text": "Ida B. Wells refuses to march at the back."},
-          {"text": "Tennessee approves the Nineteenth Amendment."}
+          {"text": "Women stand silently outside the White House."},
+          {"text": "Tennessee approves the amendment."}
         ],
-        "hints": ["Find the year for each event.", "1848, 1869, 1872, 1913, 1920."],
-        "praise": "Well done. You kept seventy years of events straight."
+        "hints": [
+          "The section headings aren't all in time order. What year goes with each event?",
+          "Wyoming is in a later section than Anthony. Which year is smaller?"
+        ]
       },
       {
         "type": "choose",
-        "say": "The article says an amendment must be ratified by three-fourths of the states. What does ratified mean?",
-        "options": [{"text": "Written"}, {"text": "Rejected"}, {"text": "Approved"}],
-        "answer": 2,
-        "hints": [
-          "Read the words right after ratified in Victory in Tennessee.",
-          "The author gives the meaning after a comma and the word or."
-        ],
-        "praise": "Right. Ratified, or approved: the text told you."
-      },
-      {
-        "type": "sort",
-        "say": "Primary source or secondary source?",
-        "bins": [{"text": "Primary"}, {"text": "Secondary"}],
-        "items": [
-          {"text": "The Declaration of Sentiments, 1848", "bin": 0},
-          {"text": "The Nineteenth Amendment, 1920", "bin": 0},
-          {"text": "The article Votes for Women", "bin": 1},
-          {"text": "A museum exhibit about the vote, made in 2020", "bin": 1}
-        ],
-        "hints": [
-          "Ask: was it made at the time, by the people involved?",
-          "A text that tells the whole story later is secondary."
-        ],
-        "praise": "Nice sorting. You checked who made each one, and when."
-      },
-      {
-        "type": "choose",
-        "say": "What does the article tell you that the amendment's words cannot?",
+        "say": "In the section Victory in Tennessee, what does ratified mean, and how can you tell?",
         "options": [
-          {
-            "text": "That many Black and Native American women were still kept from voting after 1920"
-          },
-          {"text": "That the vote cannot be denied on account of sex"},
-          {"text": "That Congress can enforce the amendment"}
+          {"text": "Written, because lawyers wrote it"},
+          {"text": "Approved, because the article says \"ratified, or approved\""},
+          {"text": "Rejected, because many states voted no"},
+          {"text": "Counted, because the article counts 36 states"},
+          {"text": "Signed, because the President signed it"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Read the words right after ratified. What does the comma tell you?",
+          "Does your meaning still work in \"35 had ratified it\"?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "35 states had approved the amendment. Why did Tennessee matter so much?",
+        "options": [
+          {"text": "Three-fourths of 48 is 36, so one more state was enough."},
+          {"text": "It was the largest state."},
+          {"text": "All 48 states had to approve it, and Tennessee was last."},
+          {"text": "It was the first state in the South to vote."},
+          {"text": "Half of the states had to approve it."}
         ],
         "answer": 0,
         "hints": [
-          "Two of these are in the amendment itself.",
-          "Look at the last section of the article, Not every woman."
+          "What share of the states has to approve an amendment?",
+          "What is 48 ÷ 4? What are three of those parts?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Primary or secondary?",
+        "bins": [{"text": "Primary"}, {"text": "Secondary"}],
+        "items": [
+          {"text": "the Declaration of Sentiments, 1848", "bin": 0},
+          {"text": "the article Votes for Women", "bin": 1},
+          {"text": "the Nineteenth Amendment, 1920", "bin": 0},
+          {"text": "a museum exhibit about the vote, made in 2020", "bin": 1},
+          {"text": "the letter Harry Burn's mother wrote him in 1920", "bin": 0},
+          {"text": "a book about Ida B. Wells written last year", "bin": 1}
         ],
-        "praise": "Exactly. The secondary source shows what happened after the words were written."
+        "hints": [
+          "Was it made at the time, by someone who was part of it?",
+          "Does quoting an old document make a new text old?"
+        ]
       },
       {
         "type": "choose",
-        "say": "How many states had to ratify the amendment in 1920?",
-        "options": [{"text": "24 of 48"}, {"text": "48 of 48"}, {"text": "36 of 48"}],
+        "say": "The Declaration of Sentiments says \"all men and women are created equal.\" Why does the article call this a bold change?",
+        "options": [
+          {"text": "It copied the Declaration of Independence word for word."},
+          {"text": "It said that women should rule the country."},
+          {"text": "It claimed that women were equal when they couldn't even vote."},
+          {"text": "It changed the Constitution."},
+          {"text": "It took the word men out."}
+        ],
         "answer": 2,
         "hints": [
-          "The article says three-fourths of the states.",
-          "Three-fourths of 48 is 48 divided by 4, times 3."
+          "What did the famous words say before the change?",
+          "What could women not do in 1848?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What does the article tell you that the amendment's words can't? Choose every one.",
+        "options": [
+          {"text": "Many Black women were still kept from voting until 1965."},
+          {"text": "The vote can't be denied on account of sex."},
+          {"text": "Tennessee was the state that decided it."},
+          {"text": "Congress has power to enforce the amendment."},
+          {"text": "The movement had painful splits."}
         ],
-        "praise": "Yes. 36 states, and Tennessee was the 36th."
+        "answer": [0, 2, 4],
+        "hints": [
+          "Read the amendment's two sentences. Which choices are in them?",
+          "Which choices tell what happened before or after the words were written?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You read a section and can't say what it was about. You reread it slowly and still can't. What does the routine say to do now?",
+        "options": [
+          {"text": "Skip the rest of the article."},
+          {"text": "Ask a grown-up to read it to you."},
+          {"text": "Reread it five more times."},
+          {"text": "Put a ? sticky note there and keep going."},
+          {"text": "Pretend it wasn't there."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Which step of the card did you just do?",
+          "What will help you find the spot again later?"
+        ]
       },
       {
         "type": "done",

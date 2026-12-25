@@ -81,31 +81,33 @@
         "say": "Which sentence states the central idea of the whole article?",
         "options": [
           {"text": "The Silk Road traded silk from China to Rome."},
-          {"text": "Camels can go for days without water."},
-          {"text": "A web of routes connected distant peoples for over a thousand years, carrying ideas, inventions and disease along with goods."}
+          {"text": "Two-humped camels carried goods across the deserts of Central Asia."},
+          {"text": "The Black Death reached Europe along the Silk Road in the 1340s."},
+          {"text": "The name Silk Road was made popular in 1877."},
+          {"text": "For over a thousand years, a web of routes linked distant peoples and carried goods, ideas and disease."}
         ],
-        "answer": 2,
+        "answer": 4,
         "hints": [
-          "A central idea has to fit every section, from Not one road to The routes fade.",
-          "Which choice includes what traveled in Ideas on the move and Danger on the road?"
-        ],
-        "praise": "Yes. That sentence covers the whole article, not just one section."
+          "Which choice still fits when you reach Ideas on the move and Danger on the road?",
+          "Which ones are true but cover only one section?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Where does each sentence come from: the article, outside knowledge, or an opinion?",
+        "say": "Where does each sentence come from?",
         "bins": [{"text": "In the article"}, {"text": "Outside knowledge"}, {"text": "Opinion"}],
         "items": [
-          {"text": "Buddhism spread into China along the trade routes.", "bin": 0},
           {"text": "Few traders traveled the whole way.", "bin": 0},
           {"text": "Marco Polo traveled to China in the 1270s.", "bin": 1},
-          {"text": "Trading silk was a clever way to get rich.", "bin": 2}
+          {"text": "Trading silk was a clever way to get rich.", "bin": 2},
+          {"text": "Paper-making moved west from China.", "bin": 0},
+          {"text": "Silk is spun by silkworms.", "bin": 1},
+          {"text": "Crossing the desert must have been thrilling.", "bin": 2}
         ],
         "hints": [
-          "For each sentence, ask: can I point to it in the article?",
-          "If it isn't in the article, ask: is it a fact someone could check, or what a person thinks?"
-        ],
-        "praise": "Good thinking. Only the first two belong in a summary of this source."
+          "Can you put a finger on it in the article?",
+          "If it isn't there, could someone check it, or is it how a person feels?"
+        ]
       },
       {
         "type": "choose",
@@ -113,45 +115,78 @@
         "options": [
           {"text": "A merchant reports a hard, costly journey and plans to wait for spring."},
           {"text": "Camels are bad at crossing deserts."},
-          {"text": "The merchant's mother worries too much."}
+          {"text": "The glass seller owes the family money, and his brother must collect it."},
+          {"text": "The merchant's mother worries too much."},
+          {"text": "Silk is very costly this year."}
         ],
         "answer": 0,
         "hints": [
-          "What is the whole letter about, not just one line?",
-          "Think about the journey, the price of silk and the plan for winter."
-        ],
-        "praise": "Right. A primary source has a central idea too."
+          "Which choice covers the whole letter, not just one line?",
+          "What has happened to him so far, and what will he do next?"
+        ]
       },
       {
         "type": "choose",
         "say": "Which is the best objective summary of the section Danger on the road?",
         "options": [
-          {"text": "The Black Death was the scariest thing in history, and the Silk Road was to blame."},
-          {"text": "In the 1340s the Black Death spread from Asia to Europe, most likely with traders, and killed perhaps a third or more of Europe's people."},
-          {"text": "Germs are everywhere, so always wash your hands."}
+          {"text": "The Black Death was the scariest thing in all of history, and the greedy traders on the Silk Road were to blame for it."},
+          {"text": "Traders carried many things along the Silk Road."},
+          {"text": "The Black Death spread from Asia to Europe in the 1340s, probably with traders, and killed perhaps a third or more of Europe's people."},
+          {"text": "The Black Death was spread by fleas on rats and killed many people in the 1340s."},
+          {"text": "Travelers should have stayed at home when the plague came."}
         ],
-        "answer": 1,
+        "answer": 2,
         "hints": [
-          "Which choices add a feeling or advice that the section doesn't give?",
-          "The best summary keeps the section's facts and adds nothing."
+          "Which choices add a feeling, advice or something you learned somewhere else?",
+          "Does the section talk about rats? Does it say how many people died?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why was silk so costly in Rome, according to the article?",
+        "options": [
+          {"text": "It was rare and costly in China too."},
+          {"text": "The Romans had to pay the Chinese army."},
+          {"text": "Camels ate part of every load."},
+          {"text": "Each trader along the way added to the price."},
+          {"text": "Ships were too slow to carry it."}
         ],
-        "praise": "Exactly. Accurate, short and only what the source says."
+        "answer": 3,
+        "hints": [
+          "How many hands did the silk pass through?",
+          "What did each trader need to do to earn a living when selling it on?"
+        ]
       },
       {
         "type": "order",
-        "say": "Put the article's ideas in the order the sections give them.",
+        "say": "Put the article's ideas in the order its sections give them.",
         "items": [
-          {"text": "It was a web of routes, not one road."},
-          {"text": "Goods went both ways and grew costly along the way."},
-          {"text": "Religions and paper-making spread along the routes."},
-          {"text": "The Black Death traveled the routes."},
-          {"text": "Ships around Africa made the routes less important."}
+          {"text": "The Silk Road was a web of routes."},
+          {"text": "Many goods traveled, and prices grew along the way."},
+          {"text": "Religions and paper-making spread."},
+          {"text": "A plague spread with traders and their goods."},
+          {"text": "Ships made the land routes less important."}
         ],
         "hints": [
-          "Use the section headings: Not one road, More than silk, Ideas on the move, Danger on the road, The routes fade.",
-          "Match each idea to its heading first."
+          "Which section heading goes with each idea?",
+          "The opening sections tell what the routes were and what goods they carried. What came after goods?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tomasz's summary says: \"The Silk Road linked China with the Mediterranean. Goods and religions moved along it. It was amazing. Ships later replaced it.\" What is the best way to improve it?",
+        "options": [
+          {"text": "Add that Marco Polo traveled on it."},
+          {"text": "Cut the sentence about ships."},
+          {"text": "Add how long each camel could go without water."},
+          {"text": "Change \"amazing\" to \"incredible.\""},
+          {"text": "Cut \"It was amazing\" and add that disease spread too."}
         ],
-        "praise": "Well done. That order is the skeleton of a good summary."
+        "answer": 4,
+        "hints": [
+          "Is there a sentence nobody could point to in the article?",
+          "Check it against the section headings. Which section is missing?"
+        ]
       },
       {
         "type": "done",

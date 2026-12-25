@@ -80,80 +80,116 @@
       },
       {
         "type": "choose",
-        "say": "Which word in Telling A is loaded, chosen to make you angry at the soldiers?",
+        "say": "Which words in Telling A are loaded? Choose every one.",
         "options": [
-          {"text": "evening"},
           {"text": "bloodthirsty"},
-          {"text": "town"}
+          {"text": "evening"},
+          {"text": "ruffians"},
+          {"text": "soldiers"},
+          {"text": "murdered"}
         ],
-        "answer": 1,
+        "answer": [0, 2, 4],
         "hints": [
-          "Which word tells you how to feel about someone, not just what happened?",
-          "Swap each word for a plain one. Which swap changes the feeling most?"
-        ],
-        "praise": "Yes. Bloodthirsty makes the soldiers sound cruel before you know any facts."
+          "Which words tell you how to feel about someone?",
+          "Try to swap in a calmer word that means the same. For which ones can you do it?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which fact from the historian's account does Telling A leave out?",
+        "say": "Which fact does Telling A leave out that would make the crowd look less innocent?",
         "options": [
-          {"text": "The event happened on March 5."},
+          {"text": "People threw snowballs, ice and sticks."},
+          {"text": "It happened on March 5."},
           {"text": "Five people died."},
-          {"text": "People in the crowd threw snowballs, ice and sticks."}
-        ],
-        "answer": 2,
-        "hints": [
-          "Two of these are in Telling A. Check each one.",
-          "Which fact would make the crowd look less peaceful?"
-        ],
-        "praise": "Right. Leaving it out makes the crowd look completely innocent."
-      },
-      {
-        "type": "choose",
-        "say": "What is the purpose of Telling B, the Loyalist's letter?",
-        "options": [
-          {"text": "To convince his brother that the crowd, not the soldiers, was to blame"},
-          {"text": "To give a neutral list of facts"},
-          {"text": "To make readers sad for the people who died"}
+          {"text": "Soldiers fired."},
+          {"text": "It happened on King Street."}
         ],
         "answer": 0,
         "hints": [
-          "Who does the letter blame? Look at the words mob and rioters.",
-          "He writes: Do not believe it. Believe what?"
-        ],
-        "praise": "Exactly. His loaded words point the blame at the crowd."
-      },
-      {
-        "type": "sort",
-        "say": "Is each sentence a fact, an opinion or a reasoned judgment?",
-        "bins": [{"text": "Fact"}, {"text": "Opinion"}, {"text": "Reasoned judgment"}],
-        "items": [
-          {"text": "John Adams defended the soldiers in court.", "bin": 0},
-          {"text": "Five men died.", "bin": 0},
-          {"text": "They brought it upon themselves.", "bin": 1},
-          {"text": "Revere's engraving is the most powerful picture in American history.", "bin": 1},
-          {"text": "Because witnesses disagreed, we will probably never know for certain whether Preston ordered his men to fire.", "bin": 2}
-        ],
-        "hints": [
-          "First ask: could someone check it in a record?",
-          "If it can't be checked, ask: does the writer give evidence and a reason for it?"
-        ],
-        "praise": "Great sorting. A reasoned judgment shows its reasons; an opinion doesn't."
+          "Check each one in Telling A. Which ones did the printer put in?",
+          "What would a Patriot printer not want readers to know?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which telling avoids saying how many people died?",
+        "say": "Neither Telling A nor Telling B mentions the trial. What does that tell you?",
         "options": [
-          {"text": "Telling A, the handbill"},
-          {"text": "Telling B, the Loyalist's letter"},
-          {"text": "Telling C, the historian's account"}
+          {"text": "Both writers were hiding it."},
+          {"text": "Nothing about slant: it hadn't happened yet."},
+          {"text": "The historian made up the trial."},
+          {"text": "Both writers thought that it was unfair."},
+          {"text": "Both writers agreed with the jury."}
         ],
         "answer": 1,
         "hints": [
-          "Look for the number five in each telling.",
-          "Which telling says only some of the rioters were killed?"
+          "When does each line in italics say the text was written?",
+          "Can someone leave out a thing that hasn't happened yet?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Fact, opinion or reasoned judgment?",
+        "bins": [{"text": "Fact"}, {"text": "Opinion"}, {"text": "Reasoned judgment"}],
+        "items": [
+          {"text": "John Adams defended the soldiers in court.", "bin": 0},
+          {"text": "They brought it upon themselves.", "bin": 1},
+          {"text": "Because their stories conflict, we will probably never know for certain.", "bin": 2},
+          {"text": "Two soldiers were found guilty of manslaughter.", "bin": 0},
+          {"text": "It is the most powerful picture in American history.", "bin": 1},
+          {"text": "The verdicts suggest the jury believed it was partly self-defense.", "bin": 2}
         ],
-        "praise": "Yes. Saying some instead of five makes the deaths sound smaller."
+        "hints": [
+          "Could someone check it in a record from the time?",
+          "If not, does the writer show the evidence behind it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Telling B says that \"some of the rioters were killed.\" What two things does the writer do there?",
+        "options": [
+          {"text": "Gives the exact number and a calm word"},
+          {"text": "Uses a fact from the trial and a fact from the jury"},
+          {"text": "Blames the soldiers and praises the crowd"},
+          {"text": "Hides the number of dead and uses a loaded word for the crowd"},
+          {"text": "Tells about Crispus Attucks and Captain Preston"}
+        ],
+        "answer": 3,
+        "hints": [
+          "How many people died? Does he say so?",
+          "What calmer word than rioters could he have used?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence would be fairest on a museum sign?",
+        "options": [
+          {"text": "Cruel soldiers gunned down helpless townspeople."},
+          {"text": "A wild mob got what it deserved."},
+          {"text": "Brave soldiers defended themselves from rioters."},
+          {"text": "Innocent colonists were murdered in cold blood."},
+          {"text": "Soldiers fired into a crowd, and five men died."}
+        ],
+        "answer": 4,
+        "hints": [
+          "Which sentence could a Patriot and a Loyalist both check and accept?",
+          "Look for words like cruel, wild and brave. Which sentence has none?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Diego says, \"A historian's account has no opinions in it.\" Which sentence from Telling C proves Diego wrong?",
+        "options": [
+          {"text": "\"Five men died\""},
+          {"text": "\"British soldiers had been stationed in Boston since 1768\""},
+          {"text": "\"Revere's engraving is the most powerful picture in American history.\""},
+          {"text": "\"Preston and six of the soldiers were found not guilty.\""},
+          {"text": "\"Because their stories conflict, we will probably never know for certain.\""}
+        ],
+        "answer": 2,
+        "hints": [
+          "Which one could never be checked in a record?",
+          "One choice gives a reason from the evidence. Is that the same as an opinion?"
+        ]
       },
       {
         "type": "done",

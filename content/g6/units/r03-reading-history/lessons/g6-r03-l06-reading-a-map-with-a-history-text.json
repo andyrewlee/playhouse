@@ -321,77 +321,68 @@
       },
       {
         "type": "choose",
-        "say": "Look at the map's key. What does the dashed part of the route mean?",
+        "say": "The line on the map turns dashed at the Shoshone lands. Which sentence from the article explains why?",
         "options": [
-          {"text": "The Corps traveled by boat."},
-          {"text": "The Corps traveled on foot and horseback."},
-          {"text": "No one knows where the Corps went."}
+          {"text": "\"The Corps set out in May 1804.\""},
+          {"text": "\"The river grew too shallow for boats, and the Rocky Mountains rose ahead.\""},
+          {"text": "\"The purchase roughly doubled the size of the country.\""},
+          {"text": "\"The rivers flowed west.\""},
+          {"text": "\"They built Fort Mandan nearby.\""}
         ],
         "answer": 1,
         "hints": [
-          "Find the key in the corner of the map.",
-          "Where on the map does the dashed line start?"
-        ],
-        "praise": "Yes. The key tells you what every line means."
+          "What does the map's key say a dashed line means?",
+          "What stopped them from going on by boat?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Using the table, how many months did the Corps spend at Fort Mandan?",
-        "options": [{"text": "About 2"}, {"text": "About 5"}, {"text": "About 12"}],
-        "answer": 1,
-        "hints": [
-          "Find the Fort Mandan row. When did the Corps arrive and leave?",
-          "Count the months from November to April."
-        ],
-        "praise": "Right. November to April is about five months."
-      },
-      {
-        "type": "sort",
-        "say": "Where would you find the answer: the text, the map or the table?",
-        "bins": [{"text": "Text"}, {"text": "Map"}, {"text": "Table"}],
-        "items": [
-          {"text": "Who Cameahwait was", "bin": 0},
-          {"text": "Which side of the Rockies the Nez Perce lived on", "bin": 1},
-          {"text": "Which months the Corps spent at Fort Clatsop", "bin": 2},
-          {"text": "Why Sergeant Floyd died", "bin": 0}
-        ],
-        "hints": [
-          "Names and reasons are usually in the words. Places are on the map. Dates line up in the table.",
-          "Ask: is it a who or why, a where, or a when?"
-        ],
-        "praise": "Nice work. Knowing which source to check saves time."
-      },
-      {
-        "type": "choose",
-        "say": "Why did the Corps need horses? Choose the answer that uses the text and the map together.",
+        "say": "Using the table, about how long did the Corps stay at Fort Mandan?",
         "options": [
-          {
-            "text": "The text says the Missouri got too shallow and the Rockies rose ahead, and the map shows the route leaving the river to cross the mountains."
-          },
-          {"text": "The map shows lots of rivers."},
-          {"text": "The table says they were near starving."}
+          {"text": "about 5 months"},
+          {"text": "about 2 months"},
+          {"text": "about 7 months"},
+          {"text": "about 12 months"},
+          {"text": "about 2 years"}
         ],
         "answer": 0,
         "hints": [
-          "Which choice uses two sources?",
-          "Read The mountain wall, then look at where the dashed line begins."
+          "Which months does the Fort Mandan row give?",
+          "Count on your fingers from November to April. Did you cross into a new year?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Where would you look first for the answer?",
+        "bins": [{"text": "Text"}, {"text": "Map"}, {"text": "Table"}],
+        "items": [
+          {"text": "Who was Cameahwait?", "bin": 0},
+          {"text": "Which side of the Rockies did the Nez Perce live on?", "bin": 1},
+          {"text": "Which months did the Corps spend at Fort Clatsop?", "bin": 2},
+          {"text": "What did Jefferson hope to find?", "bin": 0},
+          {"text": "Which river's mouth is Fort Clatsop on?", "bin": 1},
+          {"text": "Which came first, the Great Falls or the Shoshone lands, and in what month?", "bin": 2}
         ],
-        "praise": "Exactly. Words explain why; the map shows where."
+        "hints": [
+          "Is it a who or why, a where, or a when?",
+          "Dates line up in rows. Reasons need sentences. Which one shows places at a glance?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which way did the Columbia River carry the Corps?",
+        "say": "Which answer uses the text and the map together to explain why the Corps needed horses?",
         "options": [
-          {"text": "East, toward St. Louis"},
-          {"text": "North, toward Canada"},
-          {"text": "West, toward the Pacific Ocean"}
+          {"text": "The table says they were near starving in September."},
+          {"text": "The map shows many rivers and one ocean."},
+          {"text": "The text says the Shoshone traded them horses and a guide."},
+          {"text": "The text says the river grew too shallow, and the map shows the route leaving it."},
+          {"text": "The map shows mountains and rivers, and the table gives the month of each stop."}
         ],
-        "answer": 2,
+        "answer": 3,
         "hints": [
-          "On the map, where does the Columbia end?",
-          "The text says the rivers flowed the way the Corps was going."
-        ],
-        "praise": "Yes. Both the map and the text show it."
+          "Which choices use only one source?",
+          "Which one gives a reason in words and also points to a place where you can see it?"
+        ]
       },
       {
         "type": "order",
@@ -401,13 +392,45 @@
           {"text": "Fort Mandan"},
           {"text": "Great Falls"},
           {"text": "Shoshone lands"},
+          {"text": "Bitterroot Mountains"},
           {"text": "Fort Clatsop"}
         ],
         "hints": [
-          "Use the table's dates, from May 1804 on.",
-          "Or follow the line on the map from right to left."
+          "Which row of the table comes first?",
+          "Follow the line on the map from right to left. Where are the horses traded, and where are they needed?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Claim: The Corps depended on the Native nations it met. Which are strong evidence? Choose every one.",
+        "options": [
+          {"text": "Text: \"The Shoshone traded them horses and a guide.\""},
+          {"text": "Text: \"They paddled down the Clearwater, Snake and Columbia rivers.\""},
+          {"text": "Text: \"the Nez Perce people fed them and showed them how to make canoes\""},
+          {"text": "Table: They wintered beside the Mandan and Hidatsa villages."},
+          {"text": "Table: They set out up the Missouri by boat."}
         ],
-        "praise": "Well done. The map and the table agree."
+        "answer": [0, 2, 3],
+        "hints": [
+          "Which pieces show the Corps getting something it needed from other people?",
+          "Which ones only tell how the Corps traveled?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Mina measures this lesson's map with a ruler to find how many miles the Corps traveled. Why won't that work?",
+        "options": [
+          {"text": "The map has no colors."},
+          {"text": "The Corps didn't travel in a straight line in the mountains."},
+          {"text": "The table gives months, not miles."},
+          {"text": "Rivers can't be measured."},
+          {"text": "The map is not drawn to scale, so its distances don't match real ones."}
+        ],
+        "answer": 4,
+        "hints": [
+          "What does the line in italics under the map's title say?",
+          "Does an inch on this map always stand for the same number of miles? Which source does give the miles?"
+        ]
       },
       {
         "type": "done",

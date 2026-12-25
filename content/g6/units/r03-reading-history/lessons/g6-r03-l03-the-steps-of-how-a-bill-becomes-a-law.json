@@ -78,95 +78,117 @@
       },
       {
         "type": "order",
-        "say": "Put the steps in order for a bill that starts in the House and becomes a law.",
+        "say": "Put the steps in order for a bill that starts in the House.",
         "items": [
           {"text": "A representative drops the bill in the hopper."},
-          {"text": "A House committee studies the bill and votes."},
+          {"text": "A House committee studies it and votes."},
           {"text": "The whole House debates and votes."},
-          {"text": "The Senate studies the bill and votes."},
-          {"text": "The President signs the bill."}
+          {"text": "A Senate committee and the whole Senate vote."},
+          {"text": "Both chambers agree on exactly the same words."},
+          {"text": "The President signs it."}
         ],
         "hints": [
-          "Which chamber does this bill start in?",
-          "Every chamber sends a bill to a committee before the whole chamber votes."
-        ],
-        "praise": "Yes. Two chambers, each with a committee, then the President."
+          "Which chamber does this bill start in? Who sees it first there?",
+          "What must be true about the two chambers' versions before the President gets one?"
+        ]
       },
       {
         "type": "choose",
-        "say": "The House and the Senate pass versions of the bill that differ by one word. What happens next?",
+        "say": "The House passes a fine of $500 for dumping. The Senate passes a fine of $1,000. What happens next?",
         "options": [
-          {"text": "Members from both chambers agree on one version, and both chambers vote again."},
-          {"text": "The President picks the version he or she likes."},
-          {"text": "The bill becomes law anyway."}
+          {"text": "The President picks one."},
+          {"text": "The higher fine wins."},
+          {"text": "A conference committee agrees on one version, and both chambers vote again."},
+          {"text": "The bill becomes law with two fines."},
+          {"text": "The House version wins, because the bill started there."}
         ],
-        "answer": 0,
+        "answer": 2,
         "hints": [
           "What does the article say both chambers must pass?",
-          "Look for the conference committee in the section The other chamber."
-        ],
-        "praise": "Right. Both chambers must pass exactly the same words."
+          "Who could meet to settle it? Who would still have to say yes after that?"
+        ]
       },
       {
         "type": "choose",
         "say": "The President vetoes a bill. The House votes 300 to 135 to override, and the Senate votes 60 to 40. What happens?",
         "options": [
-          {"text": "The bill becomes law, because both chambers had a majority."},
-          {"text": "The bill goes back to committee."},
-          {"text": "The veto stands, because the Senate did not reach two-thirds."}
+          {"text": "The bill becomes law, because both chambers voted yes."},
+          {"text": "The veto stands, because the Senate didn't reach two-thirds."},
+          {"text": "The veto stands, because the House didn't reach two-thirds."},
+          {"text": "The bill goes back to the committee."},
+          {"text": "The bill becomes law after ten days."}
         ],
-        "answer": 2,
+        "answer": 1,
         "hints": [
-          "An override takes two-thirds of both chambers. Is 60 out of 100 two-thirds?",
-          "Two-thirds of 100 is about 67."
-        ],
-        "praise": "Exactly. A majority is not enough to override."
+          "What share of each chamber does an override need?",
+          "Divide 435 by 3 and double it. Now do the same with 100."
+        ]
       },
       {
         "type": "sort",
-        "say": "Does the bill become a law, or does it die?",
-        "bins": [{"text": "Becomes law"}, {"text": "Bill dies"}],
+        "say": "Does the bill become a law, or die?",
+        "bins": [{"text": "Becomes law"}, {"text": "Dies"}],
         "items": [
-          {"text": "The committee never votes on it.", "bin": 1},
           {"text": "The President signs it.", "bin": 0},
+          {"text": "The committee never votes on it.", "bin": 1},
           {"text": "The President does nothing for ten days while Congress is in session.", "bin": 0},
-          {"text": "The President does nothing, and Congress adjourns during the ten days.", "bin": 1}
+          {"text": "The President does nothing, and Congress adjourns on day six.", "bin": 1},
+          {"text": "After a veto, both chambers vote yes by more than two-thirds.", "bin": 0},
+          {"text": "It gets fewer than half of the votes on the House floor.", "bin": 1}
         ],
         "hints": [
-          "Find each situation in the article. Most are in The President decides.",
-          "A pocket veto happens when Congress is no longer in session."
+          "Find each situation in the article. Which section is it in?",
+          "What does the article call it when the session ends during the ten days?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Match each word to its meaning in this article.",
+        "items": [
+          {"text": "floor"},
+          {"text": "chamber"},
+          {"text": "amend"},
+          {"text": "session"}
         ],
-        "praise": "Well sorted. You followed every fork in the path."
+        "spots": [{"text": "change the wording"}, {"text": "the time when Congress is meeting"}, {"text": "the whole House"}, {"text": "one of the two parts of Congress"}],
+        "answer": [2, 3, 0, 1],
+        "layout": "column",
+        "hints": [
+          "Swap each meaning into the article's sentence. Does it still make sense?",
+          "Look for the words right after a comma or the word meaning."
+        ]
       },
       {
         "type": "choose",
-        "say": "In the article, the bill goes to the floor. What does floor mean here?",
+        "say": "Senator Haddad writes a bill to raise a tax. What does the article say about it?",
         "options": [
-          {"text": "The ground of the Capitol building"},
-          {"text": "The whole House"},
-          {"text": "The lowest number of votes"}
+          {"text": "It must start in the House."},
+          {"text": "It can start in the Senate like any other bill."},
+          {"text": "It must start with the President."},
+          {"text": "It needs a two-thirds vote."},
+          {"text": "It doesn't need a committee."}
         ],
-        "answer": 1,
+        "answer": 0,
         "hints": [
-          "Does the everyday meaning make sense in that sentence?",
-          "Read the words right after floor in the article."
-        ],
-        "praise": "Yes. The text tells you: meaning the whole House."
+          "Can every kind of bill start in either chamber?",
+          "Read the words in parentheses in the section The other chamber."
+        ]
       },
       {
         "type": "choose",
-        "say": "The article says members can amend the bill. What does amend mean?",
+        "say": "How does Congress check the President?",
         "options": [
-          {"text": "Vote against it"},
-          {"text": "Change its wording"},
-          {"text": "Throw it away"}
+          {"text": "By vetoing bills the President likes"},
+          {"text": "By sending bills to a committee"},
+          {"text": "By waiting ten days"},
+          {"text": "By overriding a veto with two-thirds of both chambers"},
+          {"text": "By choosing the President's advisers"}
         ],
-        "answer": 1,
+        "answer": 3,
         "hints": [
-          "Look at the words right after amend the bill.",
-          "The text explains the word after a comma."
-        ],
-        "praise": "Right. The author put the meaning right after the word."
+          "What can the President do to stop a bill? Can Congress answer back?",
+          "Who has the power to veto, and who has the power to undo it?"
+        ]
       },
       {
         "type": "done",

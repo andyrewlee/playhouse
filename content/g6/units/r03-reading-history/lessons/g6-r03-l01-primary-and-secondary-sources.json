@@ -81,92 +81,114 @@
         "say": "Was each source made at the time of the railroad, or later?",
         "bins": [{"text": "Primary: made at the time"}, {"text": "Secondary: made later"}],
         "items": [
-          {"text": "A Central Pacific pay record from 1867", "bin": 0},
+          {"text": "a Central Pacific pay record from 1867", "bin": 0},
+          {"text": "a schoolbook chapter about the railroad from the 1950s", "bin": 1},
+          {"text": "a rice bowl dug up at a workers' camp", "bin": 0},
+          {"text": "the article Joining a Continent", "bin": 1},
           {"text": "Russell's photograph of the last spike", "bin": 0},
-          {"text": "A rice bowl dug up at a workers' camp", "bin": 0},
-          {"text": "A schoolbook chapter about the railroad written in the 1950s", "bin": 1},
-          {"text": "The article Joining a Continent", "bin": 1}
+          {"text": "a museum sign from 2019 beside an 1869 train ticket", "bin": 1}
         ],
         "hints": [
-          "For each one, ask: was the maker there, in the 1860s?",
-          "An old book can still be secondary. Objects and photos can be primary."
-        ],
-        "praise": "Nice sorting. You asked who made each source and when, not just how old it looks."
+          "Was the maker there, in the 1860s?",
+          "The sign and the ticket sit side by side. Which one are you being asked about, and when was it made?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which quote from the letter shows that the reporter did not see everything?",
+        "say": "Which quotes show that the reporter did not see everything for themselves? Choose every one.",
         "options": [
-          {"text": "I have just seen history made."},
-          {"text": "I did not see them, for I was pressed close to the speeches."},
-          {"text": "A band played."}
+          {"text": "\"I was told that a crew of Chinese workers laid the final rails\""},
+          {"text": "\"I have just seen history made.\""},
+          {"text": "\"I did not see them, for I was pressed close to the speeches.\""},
+          {"text": "\"A band played.\""},
+          {"text": "\"their noses touched\""}
         ],
-        "answer": 1,
+        "answer": [0, 2],
         "hints": [
-          "Which sentence talks about something the reporter missed?",
-          "Look in the paragraph about the Chinese crew."
-        ],
-        "praise": "Yes. An eyewitness sees only part of an event, and this sentence admits it."
+          "Which things did the reporter hear from someone else, or miss?",
+          "Read the paragraph about the final rails. How does the reporter know what happened?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which quote from the article best supports the claim that the Chinese workers were treated unfairly?",
+        "say": "Which quote best proves that the Chinese workers were treated unfairly?",
         "options": [
-          {"text": "The company had trouble finding enough workers."},
-          {"text": "Workers blasted tunnels through solid rock."},
-          {"text": "They were paid less than white workers for the same work."}
+          {"text": "\"The company had trouble finding enough workers.\""},
+          {"text": "\"Workers blasted tunnels through solid rock.\""},
+          {"text": "\"They were paid less than white workers for the same work.\""},
+          {"text": "\"Thousands of them went on strike.\""},
+          {"text": "\"Most of its workers were Chinese.\""}
         ],
         "answer": 2,
         "hints": [
-          "Unfair means some people got worse treatment than others. Which quote compares two groups?",
-          "Look for the sentence about pay."
+          "Hard work and unfair treatment aren't the same. Which quote compares two groups?",
+          "A strike shows they were unhappy. Which quote shows what was unfair?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Who tells you: the letter, the article, or both?",
+        "bins": [{"text": "Only the letter"}, {"text": "Only the article"}, {"text": "Both"}],
+        "items": [
+          {"text": "The crowd let out a roar.", "bin": 0},
+          {"text": "Workers went on strike in 1867.", "bin": 1},
+          {"text": "The telegraph sent the word DONE.", "bin": 2},
+          {"text": "The bison herds were nearly gone within decades.", "bin": 1},
+          {"text": "Men waved bottles and hats on the engines.", "bin": 0},
+          {"text": "The trip now took about a week.", "bin": 2}
         ],
-        "praise": "Right. That quote compares the pay of two groups doing the same work."
+        "hints": [
+          "Check each one in both texts before you choose.",
+          "Could the reporter have known this on May 10, 1869?"
+        ]
       },
       {
         "type": "choose",
-        "say": "What does the article add that the reporter's letter leaves out?",
+        "say": "The reporter writes, \"I can think of no greater work in all the world.\" What can a historian use this sentence for?",
         "options": [
-          {"text": "The 1867 strike and the Native nations who fought to stop the railroad"},
-          {"text": "The word DONE sent by telegraph"},
-          {"text": "A trip across the country of about a week"}
+          {"text": "To show how excited some people felt on that day"},
+          {"text": "To prove that the railroad was the greatest work in the world"},
+          {"text": "To show what the Chinese workers thought"},
+          {"text": "To find out how long the railroad was"},
+          {"text": "Nothing, because it is only an opinion"}
         ],
         "answer": 0,
         "hints": [
-          "Two of these are in both texts. Check each one in the letter.",
-          "Does the letter say anything about a strike or about Native nations?"
-        ],
-        "praise": "Exactly. The later writer could study many sources and show the costs as well as the cheering."
-      },
-      {
-        "type": "order",
-        "say": "Put these events in the order the article tells them.",
-        "items": [
-          {"text": "Lincoln signs the Pacific Railway Act."},
-          {"text": "Chinese workers on the Central Pacific go on strike."},
-          {"text": "The two lines meet at Promontory Summit."},
-          {"text": "The bison herds are nearly gone."}
-        ],
-        "hints": [
-          "Find the year next to each event in the article.",
-          "1862 comes first. The last one happened over the next few decades."
-        ],
-        "praise": "Well done. You used the dates in the text to put the events in order."
+          "Is this a fact you can check, or how one person felt?",
+          "If you want to know how people felt that day, who could tell you?"
+        ]
       },
       {
         "type": "choose",
-        "say": "How do the letter and the article relate to each other?",
+        "say": "Historians have found almost no letters by the Chinese workers. What does the article say they do about it?",
         "options": [
-          {"text": "They disagree about the date of the last spike."},
-          {"text": "The letter gives the feeling of the day, and the article checks it against other sources and adds what the eyewitness missed."},
-          {"text": "The article copies the letter word for word."}
+          {"text": "They leave the workers out of the story."},
+          {"text": "They make up letters that sound right."},
+          {"text": "They ask the families of the railroad leaders instead."},
+          {"text": "They study pay records and objects from the camps."},
+          {"text": "They use only Russell's photograph."}
+        ],
+        "answer": 3,
+        "hints": [
+          "What else did the workers leave behind besides letters?",
+          "Look at the section about the photograph. What was dug up?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Farida says, \"The letter is primary, so it must be truer than the article.\" What is the best answer?",
+        "options": [
+          {"text": "Farida is right. A person who was there always knows best."},
+          {"text": "The letter shows one person's view; the article checks many."},
+          {"text": "The article is truer because it is longer."},
+          {"text": "The two texts disagree about everything."},
+          {"text": "Neither one can be used."}
         ],
         "answer": 1,
         "hints": [
-          "Do the two texts give the same date?",
-          "What does each text give that the other one can't?"
-        ],
-        "praise": "Yes. A primary source and a secondary source work best together."
+          "What did the reporter miss, even while standing there?",
+          "What can a writer do many years later that the reporter couldn't? What can't that writer do?"
+        ]
       },
       {
         "type": "done",

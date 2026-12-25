@@ -82,78 +82,111 @@
         "say": "How does each sentence present information?",
         "bins": [{"text": "Time order"}, {"text": "Comparison"}, {"text": "Cause and effect"}],
         "items": [
-          {"text": "First, he cast single letters in metal. Next, he mixed an ink.", "bin": 0},
+          {"text": "Next, he mixed an oil-based ink.", "bin": 0},
           {"text": "However, Chinese writing used thousands of characters.", "bin": 1},
-          {"text": "Because printed books were cheaper, more people could buy them.", "bin": 2},
-          {"text": "His ideas led to the Protestant Reformation.", "bin": 2},
-          {"text": "European languages, on the other hand, used an alphabet.", "bin": 1}
+          {"text": "As books became cheaper, more people could buy them.", "bin": 2},
+          {"text": "Around 1455, the workshop finished a Bible.", "bin": 0},
+          {"text": "European languages, on the other hand, used an alphabet.", "bin": 1},
+          {"text": "His ideas led to a split in the church.", "bin": 2}
         ],
         "hints": [
-          "Find the signal word in each sentence first.",
-          "First and next show order. However and on the other hand show contrast. Because and led to show why."
-        ],
-        "praise": "Nice work. The signal words gave each sentence away."
+          "Does the sentence tell when, how things differ, or why?",
+          "Which little words show it? Say them aloud."
+        ]
       },
       {
         "type": "choose",
-        "say": "Which structure does the section East and West mostly use?",
+        "say": "East and West has dates in it: the 1040s and 1377. Why isn't it a time-order section?",
         "options": [
-          {"text": "Time order"},
-          {"text": "Cause and effect"},
-          {"text": "Comparison"}
+          {"text": "The dates are wrong."},
+          {"text": "Time-order sections never have dates."},
+          {"text": "It tells what Gutenberg did step by step."},
+          {"text": "It explains why scribes lost their work."},
+          {"text": "It mostly shows how printing in Asia and Europe differed."}
         ],
-        "answer": 2,
+        "answer": 4,
         "hints": [
-          "What two things does the section set side by side?",
-          "Asia and Europe: is the section about when, or about how they differ?"
-        ],
-        "praise": "Right. It compares printing in Asia and in Europe."
+          "What question does the section mostly answer: what came next, or how were they different?",
+          "What two places does it set side by side?"
+        ]
       },
       {
         "type": "order",
         "say": "Put Gutenberg's steps in the order the article gives them.",
         "items": [
-          {"text": "Cast single letters in metal with a mold"},
-          {"text": "Mix an oil-based ink"},
-          {"text": "Adapt a screw press"},
-          {"text": "Set the letters in a frame and print"},
-          {"text": "Take the letters apart to use again"}
+          {"text": "Cast single letters in metal."},
+          {"text": "Mix an oil-based ink."},
+          {"text": "Adapt a screw press."},
+          {"text": "Set the letters in a frame and print."},
+          {"text": "Take the letters apart to use again."}
         ],
         "hints": [
-          "Look for first, next and then in Gutenberg's workshop.",
-          "The letters had to exist before they could be set in a frame."
+          "Which words tell you the order: first, next, then?",
+          "What had to exist before a worker could set a page?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Build the chain of causes in What changed.",
+        "items": [
+          {"text": "Printing makes books faster and cheaper to make."},
+          {"text": "More people buy books and learn to read."},
+          {"text": "Luther's list is printed and read across Germany."},
+          {"text": "The church in western Europe splits."}
         ],
-        "praise": "Yes. A time-order section gives you the steps ready to list."
+        "hints": [
+          "What was the first thing the press changed about books?",
+          "Could the split have come before anyone read Luther's list?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which is an effect of cheaper books, according to What changed?",
+        "say": "Why did many printers in Asia carve whole wooden blocks?",
         "options": [
-          {"text": "More people learned to read."},
-          {"text": "Bi Sheng made type from baked clay."},
-          {"text": "Scribes wrote with quill pens."}
-        ],
-        "answer": 0,
-        "hints": [
-          "An effect comes after its cause and because of it.",
-          "Find the sentence that begins As books became cheaper."
-        ],
-        "praise": "Exactly. Cheaper books led to more readers."
-      },
-      {
-        "type": "choose",
-        "say": "What does scribe mean in the article?",
-        "options": [
-          {"text": "A tool for scratching letters into metal"},
-          {"text": "A person whose job was copying texts by hand"},
-          {"text": "A kind of printing press"}
+          {"text": "Nobody in Asia had ever thought of making movable type."},
+          {"text": "Their writing had thousands of characters, too many to cast."},
+          {"text": "They had no metal."},
+          {"text": "They only printed pictures."},
+          {"text": "Wood was the only thing that held ink."}
         ],
         "answer": 1,
         "hints": [
-          "Read the words right after Scribes in the first section.",
-          "The author explains it between two commas."
+          "What did Bi Sheng make in the 1040s?",
+          "How many different pieces would a printer need for an alphabet? For thousands of characters?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Match each word to its meaning in the article.",
+        "items": [
+          {"text": "scribe"},
+          {"text": "manuscript"},
+          {"text": "movable type"},
+          {"text": "censor"}
         ],
-        "praise": "Right. The author defined it for you."
+        "spots": [{"text": "letters that can be rearranged and reused"}, {"text": "decide what may not be printed"}, {"text": "a person who copied texts for a living"}, {"text": "a book written by hand"}],
+        "answer": [2, 3, 0, 1],
+        "layout": "column",
+        "hints": [
+          "Find the word. Does the author explain it right beside it?",
+          "Which two are about the time before the press?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Read: \"The printers bought more paper. Then a new king was crowned.\" Is this cause and effect?",
+        "options": [
+          {"text": "Yes, because the word then always shows a cause."},
+          {"text": "Yes, because the king came second."},
+          {"text": "No. It tells only what came next; nothing says the paper led to the king."},
+          {"text": "No, because it has no dates."},
+          {"text": "Yes, because both sentences are true."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Put because between the two sentences. Does it make sense?",
+          "Does coming first always mean making the next thing happen?"
+        ]
       },
       {
         "type": "done",
