@@ -2061,8 +2061,28 @@ def paginate(blocks, first_avail, avail, item_gap=GAP):
     return pages or [[]]
 
 
-# A little smaller and closer together, tried in turn when that saves a nearly empty last page.
-TIGHTER = ((1, 0.75), (0.97, 0.75), (0.94, 0.7), (0.91, 0.65))
+# A little smaller and closer together, tried in turn when that saves a nearly empty last page. Past 91% only
+# where the words stay at least SMALLEST points, which is Grades 1 to 3.
+TIGHTER = ((1, 0.75), (0.97, 0.75), (0.94, 0.7), (0.91, 0.65), (0.91, 0.5), (0.89, 0.5), (0.87, 0.5))
+SMALLEST = 12
+# When nothing saves the last page, items move onto it from the page before until it is this full.
+LAST_PAGE = 0.33
+
+
+def fill_last(blocks, pages, avail, item_gap):
+    """Move whole items from the page before the last one onto it, while it is nearly empty and the page before
+    stays the fuller of the two."""
+    before, last = list(pages[-2]), list(pages[-1])
+    height = lambda idx: sum(blocks[i].h + item_gap for i in idx)
+    while height(last) < LAST_PAGE * avail:
+        k = len(before) - 1                 # back to the start of the last numbered item that nothing leads into
+        while k > 0 and (blocks[before[k]].number is None or blocks[before[k - 1]].keep_next):
+            k -= 1
+        moved = before[k:]
+        if k == 0 or height(moved + last) > height(before[:k]):
+            break
+        before, last = before[:k], moved + last
+    return pages[:-2] + [before, last]
 
 
 def true_size(ws):
@@ -2085,11 +2105,14 @@ def lay_out(L, ws, w, foot_top, body_top):
         return blocks, paginate(blocks, (body_top - foot_top) / scale, (body_top - FOOT_TOP) / scale, item_gap)
     blocks, pages = at(1, GAP)
     last = sum(blocks[i].h + GAP for i in pages[-1])
-    if len(pages) > 1 and last < 0.3 * (body_top - FOOT_TOP) and not true_size(ws):
-        for scale, k in TIGHTER:
+    if len(pages) > 1 and last < 0.3 * (body_top - FOOT_TOP):
+        for scale, k in () if true_size(ws) else TIGHTER:
+            if scale < 0.91 and SIZES[g]["text"] * scale < SMALLEST:
+                break
             b, p = at(scale, GAP * k)
             if len(p) < len(pages):
                 return b, p, scale, GAP * k
+        pages = fill_last(blocks, pages, body_top - FOOT_TOP, GAP)
     return blocks, pages, 1, GAP
 
 
