@@ -19,7 +19,7 @@ Early pattern skill predicts later math. Play with a light adult nudge beat dire
 - Counters in 2 colors (to print).
 - 3 or 4 mittens or gloves of one color and 3 or 4 of another. No mittens? Use the counters in 2 colors.
 - What Comes Next pages (to print). Cut out the small pieces at the bottom of page 1 and the big loose pieces on the pages after it ahead of time.
-- Crayons. Substitutes: two kinds of snacks (crackers and cheese cubes), or two kinds of blocks.
+- Crayons. Substitutes: two kinds of snacks (crackers and thin cheese slices), or two kinds of blocks.
 - The feelings card.
 
 ## Before you start
@@ -55,7 +55,7 @@ Sit beside your child and chant each pattern out loud together. If you skip the 
 
 ### 4. Play it (5-8 min, off screen), session B
 
-**Session A, first round (3 min).** Right after the screen, play one short round of this, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, be the wind twice: blow away the end piece of your sun, cloud row, then a middle piece. Your child chants the row and fixes it each time. **Session B** plays the whole game.
 
 **Wind Blew It.** Lay out a pattern strip of 6 pieces. Take turns being the wind and the fixer.
 

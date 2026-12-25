@@ -19,6 +19,7 @@ Children's math grows in a predictable order, so each activity is pitched at the
 - 2 scarves, one clearly long and one clearly short. Substitutes: ribbons, belts, jump ropes.
 - Painter's tape, a ribbon or the edge of a rug as the "snow line".
 - A teddy or doll, plus 2 or 3 other toys as shop customers.
+- Scarves and ribbons go on the toys, never around your child's neck, and get put away afterwards.
 - Household pairs: a big spoon and a teaspoon, a long and a short pencil, a long and a short carrot.
 - Long and Short page (to print). Crayons.
 - The feelings card, next to teddy.
@@ -52,7 +53,7 @@ Sit beside your child with two strips. Line up your real strips at the snow line
 
 ### 4. Play it (5-8 min, off screen), session B
 
-**Session A, first round (3 min).** Right after the screen, play one short round of this, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, serve one customer in the Scarf Shop. Teddy asks for "a longer one, please!" and your child lines up two strips at the snow line and hands it over. **Session B** plays the whole game.
 
 **The trick.** Put the short train strip a little ahead of the long one, so its end sticks out farther. **Say: Look, this train sticks out more. Is it longer? Hmm, is that fair?** Let your child slide both back to the snow line. **Say: Now we can see. This train is really the longer one.**
 

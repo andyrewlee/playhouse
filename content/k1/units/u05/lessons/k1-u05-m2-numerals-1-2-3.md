@@ -19,7 +19,7 @@ A few short sessions of a straight number board game improved counting, number r
 - Counters (to print). Use 6 of one kind as "raindrops".
 - Dot cards 1 to 3 (to print).
 - Weather Station pages (to print). Cut out the number tiles at the bottom of page 1 ahead of time.
-- A bowl for the raindrops, and a yellow lid and 2 cotton balls for the weather chart.
+- A bowl for the raindrops, and a yellow lid and 3 cotton balls for the weather chart and the odd-one-out row.
 - Crayons. Substitutes: small blocks or cereal for counters; 1, 2 and 3 written big on sticky notes for numeral cards.
 - The feelings card, by the weather chart.
 
@@ -54,7 +54,7 @@ Sit beside your child with the 1, 2 and 3 cards. Touch-count the groups on scree
 
 ### 4. Play it (5-8 min, off screen), session B
 
-**Session A, first round (3 min).** Right after the screen, play one short round of this, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, fill just the 1 cloud and the 3 cloud. Take turns dropping raindrops, and count the 3 cloud together when it is full. **Session B** plays the whole game.
 
 **Fill the Clouds.** Put page 2 (three clouds with 1, 2 and 3 on them) between you, with a bowl of 6 raindrops.
 

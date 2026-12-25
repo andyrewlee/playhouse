@@ -55,7 +55,7 @@ Sit beside your child and draw circles in the air while the app draws. If you sk
 
 ### 4. Play it (5-8 min, off screen), session B
 
-**Session A, first round (3 min).** Right after the screen, play one short round of this, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, draw one snowman together on the wall paper: you say each part (tummy, head, arm, arm, eyes) and your child draws it. The grab bag waits for tomorrow. **Session B** plays the whole game.
 
 **Snowman Grab Bag.** On paper scraps, draw four picture slips: a big circle, a little circle, a line (one arm) and two dots (eyes). Put them in a sock. You each have your own half of the big wall paper.
 
@@ -137,4 +137,4 @@ On another day, during drawing time, give your child big paper and crayons. **Sa
 
 - **Bath:** draw circles and lines on the tile with a soapy finger. "Can we make a snowman on the wall?"
 - **Outside:** draw big snowmen with chalk, or build a real one when it snows.
-- **Meals:** make a snack snowman from two round crackers and pretzel stick arms. "Tell me about your snowman!"
+- **Meals:** make a snack snowman from two round crackers and thin cheese-strip arms. "Tell me about your snowman!"

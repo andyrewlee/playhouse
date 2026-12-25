@@ -59,7 +59,7 @@ Sit beside your child with the A and T cards in your lap. Hold up the matching c
 
 ### 4. Play it (5-8 min, off screen), session B
 
-**Session A, first round (3 min).** Right after the screen, play one short round of this, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, bury just A, T and M. Your child digs out each one and says its name, and A and T go under the blanket. **Session B** plays the whole game.
 
 **Snow Rescue.** Bury A, T, M and S in the snow. You two are the rescue team, and the dish towel is the warm blanket. Take turns digging.
 

@@ -16,7 +16,7 @@ Math skills at school entry were the strongest single predictor of later achieve
 ## Materials
 
 - Dot cards (to print). Use only 1 to 4 in the dice and line arrangements. Put the 5s and the scattered cards away for now.
-- 4 cotton balls, pom-poms or crumpled paper "snowballs", and a dish towel to hide them.
+- 4 cotton balls or crumpled paper "snowballs", and a dish towel to hide them.
 - Snowflake Windows pages (to print), with a folded sheet of paper to cover each window.
 - Crayons. Substitute for dot cards: big dots on sticky notes, in a square or a row.
 - The feelings card, for the frog song.
@@ -54,7 +54,7 @@ Sit beside your child. Dots flash like snowflakes for 1 to 2 seconds and they sa
 
 ### 4. Play it (5-8 min, off screen), session B
 
-**Session A, first round (3 min).** Right after the screen, play one short round of this, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, be the cloud three times: hide 2 snowballs, then 4 in a square, then 3. Then let your child be the cloud once. **Session B** plays the whole game.
 
 **Snow Cloud Swap.** Take turns being the cloud and the peeker.
 

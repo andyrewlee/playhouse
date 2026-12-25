@@ -59,7 +59,7 @@ Sit beside your child and read each parent card. When the app pauses, wait befor
 
 ### 4. Play it (5-8 min, off screen), session B
 
-**Session A, first round (3 min).** Right after the screen, play one short round of this, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, open Fill the Umbrella with two cards at a time: say the hat line, then the house line, and your child drops in the card that finishes each one. **Session B** plays the whole game.
 
 **Fill the Umbrella.** Turn the open umbrella upside down on the floor: it is a big bowl that catches raindrops. Lay out two cards at a time, face up: one that rhymes and one that doesn't.
 

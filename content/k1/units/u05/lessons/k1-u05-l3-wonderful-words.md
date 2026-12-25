@@ -58,7 +58,7 @@ Sit beside your child with the book open. Act out each word as the app says it. 
 
 ### 4. Play it (5-8 min, off screen), session B
 
-**Session A, first round (3 min).** Right after the screen, play one short round of this, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, play the tray spot of Call My Word: you call "Tracks!" and your child makes some and says the word. Then crunch one cracker together, saying "crunch". Sliding waits for tomorrow. **Session B** plays the whole game.
 
 **Call My Word.** Set up three word spots: the salt tray (tracks), a cracker on a plate (crunch) and a smooth patch of floor (slide, in socks). Put two empty plates on the table, one for each of you.
 
