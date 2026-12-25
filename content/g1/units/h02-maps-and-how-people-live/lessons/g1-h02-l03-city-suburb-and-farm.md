@@ -23,7 +23,7 @@ About 6 minutes.
 - 3 sheets of paper. Write *City*, *Suburb* and *Farm* at the top.
 - 8 things from your kitchen that say where they come from, such as a banana with a sticker, milk, rice, an egg box, a can.
 - A small toy person, or a coin with a face on it.
-- Crayons and 12 slips of paper.
+- Crayons and about 18 slips of paper: 6 for the arrows on Day 2, and 12 for the game.
 - For the game: a die and 12 beans.
 
 ## Questions to ask
