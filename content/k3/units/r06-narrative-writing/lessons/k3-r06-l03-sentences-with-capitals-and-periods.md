@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. Write a note "from Teddy" with no capitals and no periods: "i see a cat the cat can run". Cut out the sentence builder cards for "the dog can run" and "I see a cat", plus the capital T, period, question mark and exclamation point cards. Have a green crayon (Big Cap) and a red one (Dot), and your child's lesson 2 sketches and sticky notes. For day 2, draw a big . ? and ! on three cards and find 10 dry beans or buttons. Read The Sentence Train once to yourself.
+Five minutes. Write a note "from Teddy" with no capitals and no periods: "i see a cat the cat can run". Cut out the sentence builder cards for "the dog can run" and "I see a cat", the card "go", plus the capital "The" and "We" cards and the period, question mark and exclamation point cards. Have a green crayon (Big Cap) and a red one (Dot), and your child's lesson 2 sketches and sticky notes. For day 2, draw a big . ? and ! on three cards and find 10 dry beans or buttons. Read The Sentence Train once to yourself.
 
 ## Day 1: Teach, step by step (about 15 minutes)
 

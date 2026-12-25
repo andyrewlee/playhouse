@@ -26,7 +26,7 @@ This check covers: **W.K.3** (Use drawing, dictating and writing to narrate an e
 ## Unit check: What you need
 
 - ☐ Plain paper folded into three boxes (the printed frame already has the capitals of First, Next and Last on it)
-- ☐ Primary writing paper and crayons (printable `k3-pr-writing-paper`)
+- ☐ Primary writing paper, a pencil and crayons (printable `k3-pr-writing-paper`)
 - ☐ Sentence builder strips with . ? ! cards (printable `k3-pr-sentence-builder`)
 - ☐ A picture book
 
