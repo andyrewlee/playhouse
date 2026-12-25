@@ -81,76 +81,92 @@
       {"type": "show", "say": "Jo saves 5 dollars a week, so s = 5w. Each row of the table is a point: weeks go across and savings go up.", "show": [{"text": "(0, 0)  (1, 5)  (2, 10)  (3, 15)"}, {"text": "across: weeks w"}, {"text": "up: savings s"}]},
       {
         "type": "choose",
-        "say": "Jo's savings s depend on the weeks w. Which variable goes on the horizontal axis?",
-        "options": [{"text": "w, the weeks"}, {"text": "s, the savings"}],
+        "say": "Jo's savings s depend on the weeks w. Which point means \"after 4 weeks Jo has 20 dollars\"?",
+        "options": [{"text": "(4, 20)"}, {"text": "(20, 4)"}, {"text": "(4, 5)"}, {"text": "(5, 20)"}, {"text": "(24, 0)"}],
         "answer": 0,
         "hints": [
-          "Which variable is independent, the one that changes on its own?",
-          "The independent variable goes across the bottom of the graph."
+          "Which variable is independent? Which way does it go on the graph?",
+          "The first number is how far across. Is that the weeks or the dollars?"
         ]
       },
       {
-        "type": "choose",
-        "say": "Which point is on the graph of s = 5w?",
-        "options": [{"text": "(20, 4)"}, {"text": "(4, 9)"}, {"text": "(4, 20)"}],
-        "answer": 2,
+        "type": "model",
+        "say": "The rule is y = 2x. Plot the points for x = 1, 2, 3 and 5.",
+        "model": {"kind": "coordinate-plane", "min": 0, "max": 12, "points": [{"x": 1, "y": 2}, {"x": 2, "y": 4}, {"x": 3, "y": 6}, {"x": 5, "y": 10}]},
         "hints": [
-          "The first number is w and the second is s. Put each first number into s = 5w.",
-          "5 × 4 is 20. Which point has 4 first and 20 second?"
+          "Make the table first. What is y in each row?",
+          "Go across to x, then up to y. Do your points make a straight line?"
         ]
       },
       {
-        "type": "choose",
-        "say": "A plant is 4 centimeters tall and grows 1 centimeter a day, so h = d + 4. Where does its graph start, on day 0?",
-        "options": [{"text": "(0, 0)"}, {"text": "(0, 4)"}, {"text": "(4, 0)"}],
-        "answer": 1,
+        "type": "model",
+        "say": "A seedling is 4 centimeters tall and grows 1 centimeter a day, so h = d + 4. Plot days 0, 2, 4 and 6.",
+        "model": {"kind": "coordinate-plane", "min": 0, "max": 12, "points": [{"x": 0, "y": 4}, {"x": 2, "y": 6}, {"x": 4, "y": 8}, {"x": 6, "y": 10}]},
         "hints": [
-          "On day 0, how tall is the plant?",
-          "The point is (days, height). Put d = 0 into h = d + 4."
+          "How tall is the seedling on day 0? Where does that point go?",
+          "Days go across and height goes up. Put each day into h = d + 4."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Where does each graph start, when x is 0?",
+        "bins": [{"text": "At (0, 0)"}, {"text": "At (0, 6)"}],
+        "items": [
+          {"text": "y = 6x", "bin": 0},
+          {"text": "y = x + 6", "bin": 1},
+          {"text": "y = 2x", "bin": 0},
+          {"text": "y = 6 − x", "bin": 1},
+          {"text": "y = 3x + 6", "bin": 1},
+          {"text": "y = (1/2)x", "bin": 0}
+        ],
+        "hints": [
+          "Put 0 in for x in each equation. What is y?",
+          "What is any number times 0? What is left after that?"
         ]
       },
       {
         "type": "order",
-        "say": "Put the steps for graphing a relationship in order.",
+        "say": "Put the lines in order from the least steep to the steepest.",
         "items": [
-          {"text": "Make a table from the equation"},
-          {"text": "Draw and label two axes that fit the numbers in the table"},
-          {"text": "Plot each row as a point"},
-          {"text": "Read a new value from the graph"}
+          {"text": "y = (1/2)x"},
+          {"text": "y = 2x"},
+          {"text": "y = 5x"},
+          {"text": "y = 12x"}
         ],
         "hints": [
-          "What do you need before you have anything to plot?",
-          "You need axes before you can plot, and points before you can read the graph."
+          "Go 1 step across on each line. How far up does each one go?",
+          "Which line hardly climbs at all?"
         ]
       },
       {
         "type": "choose",
-        "say": "On the graph of y = 3x, you move 1 to the right. How far up do you move to reach the next point?",
-        "options": [{"text": "3 up"}, {"text": "1 up"}, {"text": "4 up"}],
-        "answer": 0,
-        "hints": [
-          "Find y when x is 1 and when x is 2. How much did y change?",
-          "Each time x goes up by 1, you add one more 3."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Two lines start at (0, 0): y = 2x and y = 5x. Which line is steeper?",
-        "options": [{"text": "y = 2x"}, {"text": "y = 5x"}, {"text": "they are equally steep"}],
-        "answer": 1,
-        "hints": [
-          "Find y for x = 1 on each line. Which one climbs higher?",
-          "The line that goes up more for each step across is steeper."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Use s = 5w. After how many weeks will Jo have saved 35 dollars?",
-        "options": [{"text": "30 weeks"}, {"text": "40 weeks"}, {"text": "7 weeks"}],
+        "say": "Kim marks the savings axis 0, 5, 10, 20, 40, with the same space between marks. The points of s = 5w don't make a straight line. What went wrong?",
+        "options": [
+          {"text": "Kim should have put savings across the bottom."},
+          {"text": "The rule s = 5w doesn't make a straight line."},
+          {"text": "The marks are equal steps apart, but they don't go up by equal amounts."},
+          {"text": "Kim should have started the axis at 5."}
+        ],
         "answer": 2,
         "hints": [
-          "On the graph, find 35 on the savings axis and go across to the line. Then look down.",
-          "5 times what number makes 35?"
+          "How much does each step up the axis stand for? Is it always the same?",
+          "What would a ruler look like if one space was 5 and the next one was 20?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tickets cost $9 each, so c = 9t. Which are true about the graph? Choose every one.",
+        "options": [
+          {"text": "(3, 27) means 3 tickets cost $27."},
+          {"text": "(18, 2) means 2 tickets cost $18."},
+          {"text": "It goes up 9 for every 1 across."},
+          {"text": "It starts at (0, 9)."},
+          {"text": "You can't buy 2 and a half tickets, so the points should not be joined."}
+        ],
+        "answer": [0, 2, 4],
+        "hints": [
+          "Tickets go across and dollars go up. Which number comes first in each point?",
+          "How much do 0 tickets cost? What would a point between 2 and 3 tickets mean?"
         ]
       },
       {

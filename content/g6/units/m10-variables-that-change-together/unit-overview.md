@@ -13,7 +13,7 @@ The unit runs about five weeks at one lesson a week, each over two days (day 1 t
 | Lesson | What your child learns | Codes |
 | --- | --- | --- |
 | g6-m10-l01 Independent and dependent variables | Tell which quantity depends on the other, name both with letters, say a "depends on" sentence, make a table from a rule in words and write it as an equation (m = 8w). | 6.EE.C.9, MP2 |
-| g6-m10-l02 Writing equations from tables | Find the rule in a table (y = 6x, y = x + 27, y = 30 − x), test it on every row, make a table from an equation and find a missing value either way. | 6.EE.C.9, MP7 |
+| g6-m10-l02 Writing equations from tables | Find the rule in a table (y = 6x, y = x + 7, y = 30 − x), test it on every row, make a table from an equation and find a missing value either way. | 6.EE.C.9, MP7 |
 | g6-m10-l03 Graphing two variables | Graph a relationship with labeled axes and a fitting scale, explain what a point means, see where times and plus rules start, read new values and compare steepness. | 6.EE.C.9, MP4 |
 | g6-m10-l04 Distance, time and constant speed | Write and use d = 65t with a table and a graph, find a time from a distance, find a speed from a story, and compare two speeds. | 6.EE.C.9, MP1 |
 | g6-m10-l05 Tables, graphs and equations together | Match a story, a table, an equation and a graph, compare two relationships and find where they meet, argue with evidence, and choose the best representation for a question. | 6.EE.C.9, MP3 |

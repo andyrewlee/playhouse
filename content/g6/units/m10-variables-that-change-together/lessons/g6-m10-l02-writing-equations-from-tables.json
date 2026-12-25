@@ -79,86 +79,100 @@
       {"type": "show", "say": "In this table, every y is 6 times its x. So the equation is y equals 6x, and it works for every row.", "show": [{"text": "x: 1, 2, 3, 4"}, {"text": "y: 6, 12, 18, 24"}, {"text": "y = 6x"}]},
       {
         "type": "choose",
-        "say": "A table has x: 1, 2, 3, 4 and y: 5, 10, 15, 20. Which equation fits every row?",
-        "options": [{"text": "y = x + 4"}, {"text": "y = 5x"}, {"text": "y = x + 5"}],
+        "say": "A rule box turns x into y. In go 1, 2, 3, 4 and out come 5, 10, 15, 20. Which equation is the rule?",
+        "options": [{"text": "y = x + 4"}, {"text": "y = 5x"}, {"text": "y = x + 5"}, {"text": "y = 4x + 1"}, {"text": "x = 5y"}],
         "answer": 1,
         "hints": [
-          "Test each equation with the second row, x = 2 and y = 10. Which ones still work?",
-          "What do you multiply 2 by to get 10? Does the same number work for 3 and 15?"
+          "Which equations work for the first row? Do they still work for the second?",
+          "Put x = 3 into each equation that is left. Which one gives 15?"
         ]
       },
       {
         "type": "choose",
-        "say": "A table has x: 2, 3, 4, 5 and y: 9, 10, 11, 12. Which equation fits every row?",
-        "options": [{"text": "y = x + 7"}, {"text": "y = x + 9"}, {"text": "y = 3x"}],
-        "answer": 0,
+        "say": "In go 2, 3, 5, 9 and out come 9, 10, 12, 16. Which equation is the rule?",
+        "options": [
+          {"text": "y = 4x + 1"},
+          {"text": "y = x + 9"},
+          {"text": "y = 3x"},
+          {"text": "y = x + 7"},
+          {"text": "y = x + 1"}
+        ],
+        "answer": 3,
         "hints": [
-          "Subtract x from y in each row. What do you get each time?",
-          "y is always the same amount more than x. How much more is 9 than 2?"
+          "What happens to y when x goes from 2 to 3? What about from 3 to 5?",
+          "Compare y with x in every row, not with the y above it. What stays the same?"
         ]
       },
       {
         "type": "choose",
-        "say": "Someone says the table x: 1, 2, 3 and y: 3, 6, 9 fits y = x + 2. Which row shows the equation is wrong?",
-        "options": [{"text": "the row x = 1, y = 3"}, {"text": "no row: the equation fits"}, {"text": "the row x = 2, y = 6"}],
-        "answer": 2,
+        "say": "A table has x: 1, 2, 3, 4 and y: 3, 6, 9, 12. Ravi says the rule is y = x + 2. Which rows prove Ravi wrong? Choose every one.",
+        "options": [{"text": "x = 1, y = 3"}, {"text": "x = 2, y = 6"}, {"text": "x = 3, y = 9"}, {"text": "x = 4, y = 12"}],
+        "answer": [1, 2, 3],
         "hints": [
-          "Put x = 1 into y = x + 2. Do you get 3? Now try x = 2.",
-          "2 + 2 is 4. Is 4 the y in that row?"
+          "Put each x into Ravi's rule. Do you get the y in that row?",
+          "Can a wrong rule still work for one row? Which row fooled Ravi?"
         ]
       },
       {
         "type": "sort",
-        "say": "Which pairs (x, y) fit the equation y = 4x? Sort them.",
-        "bins": [{"text": "Fits y = 4x"}, {"text": "Does not fit"}],
+        "say": "Which rule does each pair (x, y) fit?",
+        "bins": [{"text": "y = 4x"}, {"text": "y = x + 12"}, {"text": "Fits both"}],
         "items": [
           {"text": "(3, 12)", "bin": 0},
+          {"text": "(3, 15)", "bin": 1},
+          {"text": "(4, 16)", "bin": 2},
           {"text": "(5, 20)", "bin": 0},
-          {"text": "(0, 0)", "bin": 0},
-          {"text": "(6, 10)", "bin": 1},
-          {"text": "(2, 6)", "bin": 1},
-          {"text": "(7, 11)", "bin": 1}
+          {"text": "(0, 12)", "bin": 1},
+          {"text": "(10, 22)", "bin": 1}
         ],
         "hints": [
-          "For each pair, multiply the first number by 4. Do you get the second number?",
-          "4 × 6 is 24, so does (6, 10) fit? Check 4 × 2 and 4 × 7 the same way."
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "The rule is y = 6x. When x is 9, what is y?",
-        "a": 6,
-        "b": 9,
-        "op": "×",
-        "options": [15, 54, 69],
-        "answer": 54,
-        "hints": [
-          "6x means 6 times x. What number goes in for x?",
-          "Count by 6 nine times, or use 9 × 6."
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "The rule is y = 6x, and y is 48. What is x?",
-        "a": 6,
-        "b": 8,
-        "op": "×",
-        "unknown": "b",
-        "options": [6, 8, 42],
-        "answer": 8,
-        "hints": [
-          "6 times what number makes 48?",
-          "Count by 6 until you reach 48. How many sixes did you count?"
+          "Test each pair in both rules. What do you get for 4 times x? For x plus 12?",
+          "Is there a pair where the two rules agree?"
         ]
       },
       {
         "type": "choose",
-        "say": "A table has x: 4, 6, 10 and y: 28, 42, 70. Which equation fits every row?",
-        "options": [{"text": "y = x + 24"}, {"text": "y = 6x"}, {"text": "y = 7x"}],
+        "say": "A table has x: 0, 5, 10, 25 and y: 30, 25, 20, 5. Which equation fits every row?",
+        "options": [
+          {"text": "y = x + 30"},
+          {"text": "y = 30 − x"},
+          {"text": "y = x − 30"},
+          {"text": "y = 5x"},
+          {"text": "y = x + 20"}
+        ],
+        "answer": 1,
+        "hints": [
+          "What happens to y as x gets bigger?",
+          "Add x and y in each row. What do you notice?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "The rule is y = 6x. The box gives out 84. What number went in?",
+        "a": 84,
+        "b": 6,
+        "op": "÷",
+        "options": [12, 14, 16, 78, 90],
+        "answer": 14,
+        "hints": [
+          "You know y this time. What did the box do to x, and what undoes it?",
+          "How many sixes are in 60? How many more sixes make up the other 24?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A table has x: 4, 6, 10 and y: 28, 42, 70. Eva says the rule is y = x + 14, because y goes up by 14. What is right?",
+        "options": [
+          {"text": "Eva is right: 28 + 14 = 42."},
+          {"text": "The rule is y = x + 24, because 4 + 24 = 28."},
+          {"text": "The rule is y = 7x, because it works in every row."},
+          {"text": "The rule is y = 14x, because y goes up by 14."},
+          {"text": "No rule fits, because x skips numbers."}
+        ],
         "answer": 2,
         "hints": [
-          "The x values skip some numbers, so look at each row on its own. What times 4 is 28?",
-          "Test that rule on 6 and 10. Does it give 42 and 70?"
+          "Eva looked down the y column. What must a rule connect?",
+          "Test each equation with x = 6 and with x = 10. Which one is right both times?"
         ]
       },
       {

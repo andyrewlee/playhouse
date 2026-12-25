@@ -80,82 +80,106 @@
     "screens": [
       {"type": "show", "say": "A car drives at a steady 65 miles per hour. Every hour it goes 65 more miles, so the distance is d equals 65t.", "show": [{"text": "t (hours): 0, 1, 2, 3"}, {"text": "d (miles): 0, 65, 130, 195"}, {"text": "d = 65t"}]},
       {
-        "type": "equation",
-        "say": "The car goes 65 miles each hour, for 3 hours. How many miles is that in all?",
-        "a": 65,
-        "b": 3,
-        "op": "×",
-        "options": [68, 195, 205],
-        "answer": 195,
+        "type": "sort",
+        "say": "Don't work it out yet. Is the answer a distance, a time or a speed?",
+        "bins": [{"text": "Distance"}, {"text": "Time"}, {"text": "Speed"}],
+        "items": [
+          {"text": "How long does 260 miles take at 65 miles per hour?", "bin": 1},
+          {"text": "How far do you get in 3 hours at 65 miles per hour?", "bin": 0},
+          {"text": "A train goes 240 miles in 4 hours. How fast is it?", "bin": 2},
+          {"text": "You walk 1.4 meters each second for 20 seconds. Where are you?", "bin": 0},
+          {"text": "A walker does 3 miles an hour. When will the 12-mile hike be over?", "bin": 1},
+          {"text": "10 meters took 7 seconds. How many meters is that each second?", "bin": 2}
+        ],
         "hints": [
-          "Use d = 65t with t = 3. What do you multiply?",
-          "60 × 3 is 180 and 5 × 3 is 15. Put them together."
+          "What unit would the answer have: miles, hours, or miles per hour?",
+          "Which two of the three do you already know? What is missing?"
         ]
       },
       {
         "type": "equation",
-        "say": "The car drives 260 miles, going 65 miles each hour. How many hours does it take?",
-        "a": 260,
+        "say": "The car goes 65 miles each hour. How many hours does it take to go 455 miles?",
+        "a": 455,
         "b": 65,
         "op": "÷",
-        "options": [4, 5, 195],
-        "answer": 4,
+        "options": [6, 7, 8, 390, 520],
+        "answer": 7,
         "hints": [
-          "How many 65s fit into 260? Count up by 65.",
-          "65, 130, 195, 260. How many 65s did you count?"
+          "Is the answer a time or a distance? About how big should it be?",
+          "Two hours is 130 miles. How far is 4 hours? Keep going until you reach 455."
         ]
       },
       {
         "type": "choose",
         "say": "A train goes 240 miles in 4 hours at a steady speed. Which equation gives its distance d after t hours?",
-        "options": [{"text": "d = 240t"}, {"text": "d = 4t"}, {"text": "d = 60t"}],
+        "options": [{"text": "d = 60t"}, {"text": "d = 240t"}, {"text": "d = 4t"}, {"text": "d = 960t"}, {"text": "t = 60d"}],
+        "answer": 0,
+        "hints": [
+          "How far does the train go in just 1 hour?",
+          "Put 4 in for t in each equation. Which one gives 240 miles?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A drone flies 9 meters each second. How far does it fly in 1 minute?",
+        "options": [
+          {"text": "9 meters"},
+          {"text": "54 meters"},
+          {"text": "69 meters"},
+          {"text": "540 meters"},
+          {"text": "900 meters"}
+        ],
+        "answer": 3,
+        "hints": [
+          "The speed is in meters each second. Is 1 minute the right unit to put in?",
+          "How many seconds are in 1 minute? Now what do you multiply?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The car goes 65 miles each hour. How far does it go in 2 and a half hours?",
+        "options": [
+          {"text": "67.5 miles"},
+          {"text": "130.5 miles"},
+          {"text": "155 miles"},
+          {"text": "162.5 miles"},
+          {"text": "195 miles"}
+        ],
+        "answer": 3,
+        "hints": [
+          "The answer is between the distances for 2 hours and 3 hours. What are they?",
+          "How far does the car go in half an hour? Is it half a mile, or half of something else?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is fastest?",
+        "options": [
+          {"text": "A car with d = 45t, in miles and hours"},
+          {"text": "A car that goes 200 miles in 4 hours"},
+          {"text": "A car that goes 90 miles in 1 and a half hours"},
+          {"text": "A car that goes 110 miles in 2 hours"}
+        ],
         "answer": 2,
         "hints": [
-          "First find the speed: how far does the train go in 1 hour?",
-          "240 miles shared over 4 hours. What is 240 ÷ 4?"
-        ]
-      },
-      {
-        "type": "number-line",
-        "say": "A cyclist rides 12 miles each hour. The line shows the miles after each hour. Which distances are missing?",
-        "from": 0,
-        "to": 60,
-        "step": 12,
-        "missing": [24, 48],
-        "options": [24, 30, 48],
-        "hints": [
-          "Count by 12 from 0. What comes after 12?",
-          "36 is on the line. What is 36 plus 12?"
+          "Find how far each one goes in 1 hour.",
+          "For 1 and a half hours, think of 3 half hours. How far is each half hour? How far is an hour?"
         ]
       },
       {
         "type": "choose",
-        "say": "Kai walks with d = 3t and Lee walks with d = 4t. On a graph of distance and time, whose line is steeper?",
-        "options": [{"text": "Kai's line"}, {"text": "Lee's line"}, {"text": "they are equally steep"}],
-        "answer": 1,
+        "say": "A walker goes d = 3t and a cyclist goes d = 12t, in miles and hours. They start together. Which are true? Choose every one.",
+        "options": [
+          {"text": "The cyclist's line is steeper."},
+          {"text": "The walker's line is steeper, because walking takes longer."},
+          {"text": "After 3 hours they are 27 miles apart."},
+          {"text": "After 3 hours they are 9 miles apart."},
+          {"text": "Both lines start at (0, 0)."}
+        ],
+        "answer": [0, 2, 4],
         "hints": [
-          "Who goes farther in 1 hour?",
-          "The faster walker's line climbs more for each hour across."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "The car goes 65 miles each hour. How far does it go in half an hour?",
-        "options": [{"text": "32.5 miles"}, {"text": "130 miles"}, {"text": "65.5 miles"}],
-        "answer": 0,
-        "hints": [
-          "Half an hour is t = 0.5. Is the distance more or less than 65 miles?",
-          "Half of 64 is 32, and half of 1 more mile is 0.5."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Sound travels about 340 meters each second. You count 3 seconds between a lightning flash and its thunder. About how far away is the lightning?",
-        "options": [{"text": "about 1,020 meters"}, {"text": "about 343 meters"}, {"text": "about 113 meters"}],
-        "answer": 0,
-        "hints": [
-          "The distance is d = 340t. What is t here?",
-          "Multiply 340 by 3: 300 × 3 and 40 × 3."
+          "How far has each one gone after 1 hour? What about after 0 hours?",
+          "Find both distances at 3 hours. Then compare them."
         ]
       },
       {

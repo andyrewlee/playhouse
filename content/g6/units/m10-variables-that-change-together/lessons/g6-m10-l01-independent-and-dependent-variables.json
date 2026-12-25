@@ -75,76 +75,110 @@
     "screens": [
       {"type": "show", "say": "Sam earns 8 dollars for each dog walk. The money depends on the number of walks, so walks is the independent variable and money is the dependent variable.", "show": [{"text": "walks w: 0, 1, 2, 3"}, {"text": "money m: $0, $8, $16, $24"}, {"text": "m = 8w"}]},
       {
-        "type": "choose",
-        "say": "A hose fills a pool. Which quantity is the dependent variable?",
-        "options": [{"text": "the minutes the hose runs"}, {"text": "the gallons of water in the pool"}],
-        "answer": 1,
-        "hints": [
-          "Which one could you decide on before you turn the hose on?",
-          "The one you decide on is independent. The other one changes because of it."
-        ]
-      },
-      {
         "type": "sort",
         "say": "Each pair of quantities changes together. Put each quantity in its place: independent or dependent.",
         "bins": [{"text": "Independent"}, {"text": "Dependent"}],
         "items": [
           {"text": "number of tickets bought", "bin": 0},
           {"text": "total cost of the tickets", "bin": 1},
-          {"text": "hours of driving", "bin": 0},
-          {"text": "miles driven", "bin": 1},
-          {"text": "days since planting", "bin": 0},
-          {"text": "height of the plant", "bin": 1}
+          {"text": "miles left on a trip", "bin": 1},
+          {"text": "hours driven so far", "bin": 0},
+          {"text": "minutes the oven has been on", "bin": 0},
+          {"text": "temperature inside the oven", "bin": 1}
         ],
         "hints": [
-          "For each pair, ask: which one could I choose first?",
-          "The cost, the miles and the height each change because of the other quantity in their pair."
+          "In each pair, which one could you choose, or which one moves along by itself?",
+          "Say it as a sentence: this depends on that. Which way round makes sense?"
         ]
       },
       {
         "type": "choose",
-        "say": "Sam earns 8 dollars for each walk. Which equation gives the money m for w walks?",
-        "options": [{"text": "m = 8w"}, {"text": "w = 8m"}, {"text": "m = w + 8"}],
-        "answer": 0,
+        "say": "A phone starts full, and its battery drops as you watch videos. Which is the dependent variable?",
+        "options": [
+          {"text": "The minutes of video, because they go up"},
+          {"text": "The minutes of video, because you watch them first"},
+          {"text": "The battery level, because it changes when the minutes change"},
+          {"text": "The battery level, because it is the smaller number"},
+          {"text": "Neither, because one goes up and the other goes down"}
+        ],
+        "answer": 2,
         "hints": [
-          "Try 2 walks in each equation. Sam should get 16 dollars. Which equation gives that?",
-          "The money is 8 times the number of walks, and the money goes alone on one side."
+          "Which one do you decide, and which one do you find out?",
+          "Does a quantity have to go up to depend on another? Which one changes because of the other?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which sentence is true about Sam's walks and money?",
-        "options": [{"text": "The money depends on the number of walks."}, {"text": "The number of walks depends on the money."}],
-        "answer": 0,
+        "say": "Sam earns 8 dollars for each walk. Lee writes w = 8m, with w for walks and m for money. How can you show Lee what is wrong?",
+        "options": [
+          {"text": "Nothing is wrong. It is the same as m = 8w."},
+          {"text": "Try 2 walks: 8 times $16 is not 2."},
+          {"text": "The letters should be x and y."},
+          {"text": "It should be m = w + 8."}
+        ],
+        "answer": 1,
         "hints": [
-          "Does Sam choose how many dogs to walk, or choose how much money to get?",
-          "The money is worked out from the walks, so which one depends on the other?"
+          "How much money does Sam get for 2 walks?",
+          "Put real numbers for the walks and the money into Lee's equation. Are the two sides equal?"
         ]
       },
       {
         "type": "number-line",
-        "say": "Sam's money goes up by 8 dollars with every walk. Which amounts are missing?",
+        "say": "Sam's money goes up by 8 dollars with every walk. The line shows the money after each walk. Which amounts are missing?",
         "from": 0,
-        "to": 40,
+        "to": 64,
         "step": 8,
-        "missing": [24, 32],
-        "options": [24, 30, 32],
+        "missing": [24, 48],
+        "options": [20, 24, 42, 48, 54],
         "hints": [
-          "Count by 8 from 0: 8, 16, and then?",
-          "16 plus 8 is the first missing number. Add 8 again for the second."
+          "What does Sam have after 2 walks? What comes one walk later?",
+          "Count on by the same amount each time. What is one walk more than 40?"
         ]
       },
       {
         "type": "equation",
-        "say": "Sam gets 8 dollars a walk, times 7 walks. How many dollars is that?",
-        "a": 8,
-        "b": 7,
-        "op": "×",
-        "options": [15, 56, 64],
-        "answer": 56,
+        "say": "Sam gets 8 dollars a walk and wants 96 dollars for a skateboard. How many walks is that?",
+        "a": 96,
+        "b": 8,
+        "op": "÷",
+        "options": [11, 12, 14, 88, 104],
+        "answer": 12,
         "hints": [
-          "Use m = 8w with w = 7. What do you multiply?",
-          "8 × 7 is the same as 7 × 8. Count by 8 seven times."
+          "In m = 8w, which letter do you know this time?",
+          "How much is 10 walks worth? How many more walks reach 96?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Match each story to its equation. The dependent variable stands alone.",
+        "items": [
+          {"text": "Each bike has 2 wheels: b bikes, w wheels"},
+          {"text": "Ana is 2 years older than Ben: Ben is b, Ana is a"},
+          {"text": "24 stickers, x given away, y left"},
+          {"text": "24 eggs in every tray: t trays, e eggs"}
+        ],
+        "spots": [{"text": "y = 24 − x"}, {"text": "e = 24t"}, {"text": "w = 2b"}, {"text": "a = b + 2"}],
+        "answer": [2, 3, 0, 1],
+        "layout": "column",
+        "hints": [
+          "Try a small number in each story. What would 3 bikes, or a Ben who is 3, give you?",
+          "Which stories repeat the same group? Which one adds, and which one takes away?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentences name the variables the right way round? Choose every one.",
+        "options": [
+          {"text": "The cost depends on the pounds of apples."},
+          {"text": "The hours of rain depend on the water in the bucket."},
+          {"text": "The height of a candle depends on how long it has burned."},
+          {"text": "The number of guests depends on the slices of pizza each one gets."},
+          {"text": "The taxi fare depends on the miles."}
+        ],
+        "answer": [0, 2, 4],
+        "hints": [
+          "For each one, ask: if the second thing changes, does the first thing change because of it?",
+          "Does a bucket decide how long it rains? Do slices decide how many guests come?"
         ]
       },
       {
