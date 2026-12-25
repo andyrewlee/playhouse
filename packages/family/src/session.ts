@@ -64,7 +64,12 @@ import {
 } from "@playhouse/curriculum"
 import { officialText } from "@playhouse/curriculum/official"
 import { GameSpecSchema, ScreenSchema } from "@playhouse/curriculum/schema"
-import { isSocratic, MIN_SCORED_SCREENS, scoredScreens } from "@playhouse/content/coverage"
+import {
+	isSocratic,
+	MIN_SCORED_SCREENS,
+	scoredScreens,
+	UNSCORED_SCREENS,
+} from "@playhouse/content/coverage"
 import { screenProblems } from "@playhouse/content/screens"
 import type { EditStore, HistoryEntry, OwnerEdit } from "./store"
 
@@ -577,12 +582,13 @@ export class FamilySession {
 		}
 		if (Object.keys(next).length === 0)
 			throw new NotSaved("Nothing to change: give at least one field.")
-		return this.saveLesson(
+		const out = this.saveLesson(
 			base,
 			(e) => ({ ...e, ...next }),
 			`Changed ${listed(Object.keys(next).map((key) => PLAIN_FIELDS[key] ?? key))} of ${base.id}`,
 			note,
 		)
+		return next.objective === undefined ? out : `${out}\n${mustTeach(base)}`
 	}
 
 	setScreens(id: string, screens: readonly unknown[], note?: string): string {
@@ -604,7 +610,7 @@ export class FamilySession {
 				return
 			}
 			const s = exit.value as Screen
-			const p = [...screenProblems(s), ...this.missingPictures(s)]
+			const p = [...screenProblems(s), ...unanswerable(s), ...this.missingPictures(s)]
 			if (p.length) errors.push(`screen ${i + 1} (${s.type}): ${p.join("; ")}`)
 			decoded.push(s)
 		})
@@ -612,12 +618,19 @@ export class FamilySession {
 			throw new NotSaved(
 				`These screens weren't saved:\n- ${errors.join("\n- ")}\nget_screen_types lists every type and its fields.`,
 			)
-		return this.saveLesson(
+		const course = askingScreens(base.interactive?.screens ?? [])
+		const own = askingScreens(decoded)
+		if (own.length === 0 && course.length > 0)
+			throw new NotSaved(
+				`These screens weren't saved: none of them asks your child anything, so the lesson can't teach or show the skill. The course's ask ${course.length}. Keep at least one question (choose, sort, order, count, equation...).`,
+			)
+		const out = this.saveLesson(
 			base,
 			(e) => ({ ...e, screens: decoded }),
 			`Replaced the screens of ${base.id} (${decoded.length})`,
 			note,
 		)
+		return `${out}\n${mustTeach(base)}\n${comparedWith(base, course, own)}`
 	}
 
 	/** Family pictures a screen names ("my:rex") that the family doesn't have. */
@@ -722,7 +735,11 @@ export class FamilySession {
 			summary,
 			note,
 		)
-		return `${out}\nThe parent can print them from the page in the app.`
+		return [
+			out,
+			"The parent can print them from the page in the app.",
+			...(decoded.length > 0 ? [mustTeach(base), WORK_IT_OUT] : []),
+		].join("\n")
 	}
 
 	/** The family's own manipulatives for a unit, after or instead of the course's. */
@@ -785,7 +802,7 @@ export class FamilySession {
 			isElementary(base.level) && decoded.some((game) => game.kind !== "play")
 				? "\nNote: in the grades the app's own games use the lesson's facts and words; these take their place for this lesson."
 				: ""
-		return out + grade
+		return `${out}${grade}\n${mustTeach(base)}\n${WORK_IT_OUT}`
 	}
 
 	/** A game can ask another lesson's questions, of the same level (the app holds one level at a time). */
@@ -1162,6 +1179,82 @@ export class FamilySession {
 /** A change as the parent reads it in the list of changes, with why it was made. */
 const withNote = (summary: string, note: string | undefined): string =>
 	note?.trim() ? `${summary}: ${note.trim()}` : summary
+
+// ---- does a changed lesson still teach the same thing? What is plainly broken is refused; the rest is for the agent to judge
+
+const askingScreens = (screens: readonly Screen[]) =>
+	screens.filter((s) => !UNSCORED_SCREENS.includes(s.type))
+
+/** A question nobody could answer rightly, or get wrong. The course has none of these. */
+function unanswerable(s: Screen): string[] {
+	if (s.type === "count" && s.answer !== s.count)
+		return [`it draws ${s.count} but the answer is ${s.answer}`]
+	if (s.type === "flash" && s.answer !== s.dots)
+		return [`it shows ${s.dots} dots but the answer is ${s.answer}`]
+	if (!("options" in s) || !Array.isArray(s.options)) return []
+	const options = (s.options as readonly unknown[]).map((each) => JSON.stringify(each))
+	const numbers = s.type === "count" || s.type === "flash" || s.type === "equation"
+	if (numbers) return new Set(options).size < options.length ? ["a choice is there twice"] : []
+	const right = new Set<unknown>(Array.isArray(s.answer) ? s.answer : [s.answer])
+	const rights = new Set(options.filter((_, i) => right.has(i)))
+	const wrongs = options.filter((_, i) => !right.has(i))
+	if (wrongs.length === 0) return ["every choice is right, so it asks nothing"]
+	return wrongs.some((each) => rights.has(each))
+		? ["a wrong choice is the same as the right one"]
+		: []
+}
+
+const WORK_IT_OUT =
+	"Check that each question needs that skill, and work every answer out again. If one doesn't fit, change it now or use undo."
+
+/** The goal and standards a lesson keeps, whatever it is dressed in. */
+function mustTeach(base: CourseLesson): string {
+	return [
+		`This lesson must still teach: ${base.objective}`,
+		...base.standards
+			// the practices (MP4) say how to work, not what is taught
+			.filter((code) => !/^MP\d/u.test(code))
+			.map((code) => `- ${code}: ${PARENT_WORDING.get(code) ?? officialText(code) ?? ""}`),
+	].join("\n")
+}
+
+const kindsOf = (screens: readonly Screen[]): string => {
+	const kinds = new Map<string, number>()
+	for (const { type } of screens) kinds.set(type, (kinds.get(type) ?? 0) + 1)
+	return [...kinds].map(([type, n]) => `${n} ${type}`).join(", ")
+}
+
+/** Not part of what is asked: names of drawings, sizes, and help that comes after. */
+const NOT_ASKED = new Set(
+	"type picture hints praise parentCard answer size rotate phoneme item container".split(" "),
+)
+/** The largest number a child meets in these questions. */
+function largestIn(value: unknown): number {
+	if (typeof value === "number") return value
+	if (typeof value === "string")
+		return Math.max(
+			0,
+			...(value.match(/\d[\d,]*(?:\.\d+)?/gu) ?? []).map((n) => Number(n.replaceAll(",", ""))),
+		)
+	if (value === null || typeof value !== "object") return 0
+	return Math.max(
+		0,
+		...Object.entries(value).map(([key, inner]) => (NOT_ASKED.has(key) ? 0 : largestIn(inner))),
+	)
+}
+
+/** The course's questions beside the family's own, and what to look for in each. */
+function comparedWith(base: CourseLesson, course: Screen[], own: Screen[]): string {
+	const [was, is] = [largestIn(course), largestIn(own)]
+	return [
+		`Compare: the course asks ${course.length} questions (${kindsOf(course)}), yours ${own.length} (${kindsOf(own)}).${
+			base.strand === "math" && was !== is
+				? ` The largest number in the course's is ${was}, in yours ${is}.`
+				: ""
+		}`,
+		"Read each of your questions as the child meets it, from what is said and drawn alone: does it need the skill above, is only one answer right, and does nothing give it away? Fix what fails now, or use undo.",
+	].join("\n")
+}
 
 /** What a picture key starts with when it is one of the family's own: "my:rex". */
 export const PICTURE_PREFIX = "my:"

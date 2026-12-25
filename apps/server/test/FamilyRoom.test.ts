@@ -543,6 +543,12 @@ describe("an agent", () => {
 			id: LESSON.id,
 			screens: [
 				{ type: "show", say: "Look, Rex!", show: { picture: "my:rex" } },
+				{
+					type: "choose",
+					say: "Which is a dog?",
+					options: [{ picture: "dog" }, { picture: "cat" }],
+					answer: 0,
+				},
 				{ type: "done", say: "Bye!" },
 			],
 		})

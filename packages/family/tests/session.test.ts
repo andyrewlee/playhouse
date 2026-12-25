@@ -126,6 +126,47 @@ describe("FamilySession", () => {
 		expect(s.preview(LESSON.id)).toContain('2. choose: "Which one rhymes with cat?"')
 	})
 
+	test("after new screens, says what the lesson must still teach and how the questions compare", () => {
+		const division = COURSE.levels
+			.flatMap((l) => l.units.flatMap((u) => u.lessons))
+			.find((l) => l.id === "g3-m02-l01")!
+		const ask = (say: string, options: string[], answer: number | number[]) => ({
+			type: "choose",
+			say,
+			options: options.map((text) => ({ text })),
+			answer,
+		})
+		const trains = [
+			ask("900 trains share 3 tracks equally. How many on each?", ["300", "30", "3"], 0),
+			{ type: "done", say: "Choo choo!" },
+		]
+		const out = s.setScreens(division.id, trains)
+		expect(out).toContain(`must still teach: ${division.objective}`)
+		expect(out).toContain("- 3.OA.A.2: ")
+		expect(out).not.toContain("- MP4")
+		expect(out).toContain("yours 1 (1 choose). The largest number in the course's is ")
+		expect(out).toContain("in yours 900")
+		expect(s.setGames(division.id, [{ kind: "subtract", within: 10 }])).toContain(
+			"must still teach",
+		)
+		expect(s.editLesson(division.id, { title: "Trains" })).not.toContain("must still teach")
+		expect(s.editLesson(division.id, { objective: "Your child shares trains." })).toContain(
+			division.objective,
+		)
+
+		// what nobody could answer, or that asks nothing, is refused
+		for (const [bad, why] of [
+			[[ask("Which?", ["5", "5"], 0)], "same as the right one"],
+			[[ask("Which?", ["5", "6"], [0, 1])], "every choice is right"],
+			[
+				[{ type: "count", say: "How many?", picture: "cat", count: 3, options: [3, 4], answer: 4 }],
+				"draws 3 but the answer is 4",
+			],
+			[[{ type: "done", say: "Bye!" }], "asks your child anything"],
+		] as const)
+			expect(() => s.setScreens(division.id, bad)).toThrow(why)
+	})
+
 	test("rewrites, adds and leaves out sections and activities", () => {
 		const heading = LESSON.teacherEdition[0]!.heading
 		s.setSection(LESSON.id, heading, "Count toy dinosaurs.")
@@ -501,6 +542,12 @@ describe("FamilySession", () => {
 	test("shows the family's own pictures, and only ones it has", () => {
 		const screens = (picture: string) => [
 			{ type: "show", say: "Look, it's Rex!", show: { picture } },
+			{
+				type: "choose",
+				say: "Which is a dog?",
+				options: [{ picture: "dog" }, { picture: "cat" }],
+				answer: 0,
+			},
 			{ type: "done", say: "Bye!" },
 		]
 		expect(() => s.setScreens(LESSON.id, screens("my:max"))).toThrow(/my:max/)
@@ -517,7 +564,12 @@ describe("FamilySession", () => {
 		const { id } = LESSON.checks[0]!
 		expect(still()![1]).toContain(`check: ${id}`)
 		s.setScreens(LESSON.id, [
-			{ type: "show", say: "Look!", show: { picture: "dog" } },
+			{
+				type: "choose",
+				say: "Which is a dog?",
+				options: [{ picture: "dog" }, { picture: "cat" }],
+				answer: 0,
+			},
 			{ type: "done", say: "Bye!" },
 		])
 		expect(still()![1]).not.toContain("screens")
