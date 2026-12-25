@@ -125,6 +125,6 @@ Record each try as on their own, a little help or not yet. **Secure** means 4 of
 
 ## Everyday moments
 
-- **Snack:** a round cracker face with triangle cheese ears and a rectangle pretzel mouth.
+- **Snack:** a round cracker face with triangle cheese ears and a rectangle cracker mouth.
 - **Blocks:** build a house with a square block and a triangle block, then a garage next to it.
 - **Walk:** count triangle roofs on your street.

@@ -16,7 +16,7 @@ Sound games work best when they focus on one or two skills at a time, so today i
 
 - Syllable cards (to print): dog, cat, fish, duck (1 beat); rocket, monkey, turtle, pizza (2 beats); butterfly, elephant, banana (3 beats).
 - A toy train or car, and a basket or box for the "station."
-- Counters (to print). Substitute: coins or dry pasta.
+- Counters (to print). Substitute: small blocks or crackers.
 - Clap the Things That Go page (to print).
 - Your 4 feeling faces (happy, sad, mad, scared).
 

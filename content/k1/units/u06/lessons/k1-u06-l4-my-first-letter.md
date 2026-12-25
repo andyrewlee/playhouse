@@ -16,7 +16,7 @@ At Pre-K 3, letters on paper wait; the motor targets are lines, circles and play
 
 - Blank letter mat (to print). Write your child's first letter on it, as big as the page, and put a green dot where the letter starts.
 - Your child's name card (to print).
-- Playdough, and 6 to 8 craft sticks. Substitutes: straws, pretzel sticks, or pipe cleaners (they bend for curves; fold the sharp tips over).
+- Playdough, and 6 to 8 craft sticks. Substitutes: straws or pipe cleaners (they bend for curves; fold the sharp tips over).
 - 2 envelopes (or folded paper) and a marker.
 - A toy car, a cereal box or picture book, and the Find My Letter page (to print).
 - Your 4 feeling faces.
@@ -134,5 +134,5 @@ In a review session next week, show a book cover or box that has your child's le
 ## Everyday moments
 
 - **Car rides:** spot your child's letter on signs and license plates. "There's your letter!"
-- **Meals:** make it with pretzel sticks on your child's plate, then eat it part by part.
+- **Meals:** make it with thin cheese strips on your child's plate, then eat it part by part.
 - **Bath time:** build your child's letter with foam pieces on the tile.

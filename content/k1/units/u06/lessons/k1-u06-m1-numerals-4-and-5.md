@@ -16,7 +16,7 @@ Children typically count 5 objects and know "that makes five" at about age 4, an
 
 - Numeral cards 1 to 5 (to print). The back shows a dot strip to check with.
 - Dot cards 4 and 5 in the dice and line patterns (to print).
-- 10 counters (to print) or small toy cars. Substitutes: blocks, bottle caps.
+- 10 counters (to print) or small toy cars. Substitutes: blocks or crackers.
 - Five-frame counting mat, a row of 5 boxes (to print) and the Parking Lot page (to print).
 - A cup, for parking tickets.
 - Your 4 feeling faces.

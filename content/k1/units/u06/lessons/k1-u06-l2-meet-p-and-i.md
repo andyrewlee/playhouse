@@ -129,5 +129,5 @@ In a review session next week, lay out P, I and S. Point to P and ask, **What le
 ## Everyday moments
 
 - **Car rides:** spot P on parking signs. **Say: P, /p/, pig!**
-- **Meals:** make an I with three pretzel sticks, then eat its hat.
+- **Meals:** make an I with three thin cheese strips, then eat its hat.
 - **Bath time:** draw a big P and I on the steamy mirror and let your child wipe away the one you name.

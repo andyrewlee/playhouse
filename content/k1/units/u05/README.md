@@ -126,7 +126,7 @@ If one is still "not yet" by week 20, that is fine. It stays on the review list 
 **From around the house:**
 - A 4-face feelings card: draw happy, sad, mad and scared faces on an index card
 - An umbrella
-- Cotton balls or white pom-poms (pretend snow and snowballs), a tub and a dish towel
+- Cotton balls (pretend snow and snowballs), a tub and a dish towel
 - An apple and a toy or picture tiger (A and T keywords)
 - Crackers or crunchy cereal, and a zip bag
 - A baking tray with a thin layer of salt or sugar

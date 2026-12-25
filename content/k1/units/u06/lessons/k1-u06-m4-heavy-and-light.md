@@ -106,7 +106,7 @@ Be a robot with a camera but no hands. Look at each pair and guess out loud with
 
 > **Say:** “Beep. My camera sees the pillow is bigger, so it must be heavier. Is the robot right? What does the robot need so it can tell?”
 
-**Look for:** Your child lifts both before they agree, say the can is heavier even though it is smaller, and say the robot needs hands or a scale to feel heavy.
+**Look for:** Your child lifts both before they agree, says the can is heavier even though it is smaller, and says the robot needs hands or a scale to feel heavy.
 
 ## Common mistakes
 
