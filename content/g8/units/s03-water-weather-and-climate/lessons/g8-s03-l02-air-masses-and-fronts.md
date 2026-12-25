@@ -31,7 +31,7 @@ About 10 minutes. Freeze some ice cubes with a lot of blue food coloring the nig
 ## Questions to ask
 
 - **Warm-up:** "Think of a day when the weather changed fast. What did you notice first?"
-- **Ask, don't tell:** "Which color goes under? Why?" "Which number changed first?" "What would you tell a farmer to expect tonight, and how sure are you?"
+- **Ask, don't tell:** "Which goes under, the blue or the red? Why?" "Which number changed first?" "What would you tell a farmer to expect tonight, and how sure are you?"
 - **If your child is stuck:** "Put your finger on the time when the wind changed direction. What else changed in that row?"
 - **When they get it right:** "What would these numbers look like for a warm front?"
 - **Come back to it:** Next time a front is in the forecast: "Write down what you expect the temperature, the wind and the pressure to do. We'll check tomorrow."

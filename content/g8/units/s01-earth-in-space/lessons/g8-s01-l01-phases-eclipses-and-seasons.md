@@ -21,7 +21,7 @@ An **eclipse** is different. It needs a shadow. In a **lunar eclipse**, Earth's 
 About 10 minutes.
 
 - A lamp with the shade off, at about your child's head height. **Adult only:** set it up on a steady table, tell your child that the bulb gets hot, and don't stare at it.
-- A room you can make dark. This matters more than anything else on the list.
+- A room you can make dark, with the floor clear. This matters more than anything else on the list. The lamp stays on all the way through, so nobody has to move in the dark. If your child would still rather have more light, the half-colored ball under "If your child needs more support" shows the same thing.
 - A light-colored ball, 2 to 4 inches across (a tennis ball, a foam ball or a ball of foil), pushed onto a pencil.
 - An orange with a pencil or skewer through it from top to bottom, and a pen to mark it.
 - Paper and a pencil.
