@@ -16,7 +16,9 @@ Writing it on one line raises a question: which part goes first? Everyone has ag
 
 Then your child checks: is the answer about the right size? Rounding gives a quick rough answer to compare with.
 
-The last lessons look at **patterns** in the addition and multiplication tables. Spotting them is fun, but explaining them is the real work. For example, 4 times any whole number is even. You could try ten numbers and never be sure about the eleventh. Or you could picture 4 equal rows. Match row 1 with row 2, and row 3 with row 4. Everything has a partner, however long the rows are. Now you know it's *always* true.
+The last lessons look at **patterns** in two tables. Each table is a grid with numbers along the top and down the side. In each square you write their sum, or in the other table their product. Look along the 2s row of the times table: 2, 4, 6, 8. Now the 4s row: 4, 8, 12, 16. Every number has doubled, because 4 groups are 2 groups and 2 groups again.
+
+Spotting patterns is fun, but explaining them is the real work. Take **even** numbers, the ones that split into pairs with nothing left over. 4 times any whole number is even. You could try ten numbers and never be sure about the eleventh. Or you could picture 4 equal rows. Match row 1 with row 2, and row 3 with row 4. Everything has a partner, however long the rows are. Now you know it's *always* true.
 
 ## See it worked
 
@@ -39,6 +41,7 @@ Think out loud: "The question is what's left. To find that, I need what she spen
 - **bar model**: a drawing with a box for each amount
 - **unknown**: the number you're looking for, often written as a letter
 - **parentheses**: ( ), which mean "do this part first"
+- **even and odd**: an even number makes pairs with none left over; an odd number has one left over
 - **estimate**: a quick answer that's close enough to check against
 - **reasonable**: about the right size to be true
 - **counterexample**: one case that proves a claim wrong

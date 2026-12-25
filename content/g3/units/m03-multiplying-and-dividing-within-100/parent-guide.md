@@ -21,7 +21,7 @@ At first your child will work these out. With practice, the working out gets sho
 
 Division comes along free: 56 ÷ 7 asks "7 times what is 56?"
 
-The second half puts the facts to work. For **4 × 30**, think of the 30 as 3 tens. Four groups of 3 tens is 12 tens, and 12 tens is 120. This is better than "add a zero", because your child knows *why* the zero is there.
+The second half puts the facts to work. For **4 × 30**, think of the 30 as 3 tens. Four groups of 3 tens is 12 tens. Ten of those tens make 100 and the other 2 make 20, so that's 120. This is better than "add a zero", because your child knows *why* the zero is there.
 
 Last come equations with a hole in them, such as 8 × ? = 48 or 5 = ? ÷ 3. The equal sign means "both sides are the same amount", so the hole can be anywhere.
 
@@ -38,6 +38,10 @@ Think out loud: "10 groups of 6 is 60. I only want 9 groups, so I take away one 
 **What is 5 × 80?**
 
 "5 × 8 is 40. But these are tens, so it's 40 tens, and 40 tens is 400. One zero came from the 40, and the other is there because I was counting tens."
+
+**"54 chairs stand in rows of 9. How many rows are there?"**
+
+"I'll draw one row and write 9 beside it. I know the total and the size of a row, but not how many rows. So ? × 9 = 54. 5 rows is 45, and one more row is 54. That's 6 rows."
 
 ## Words you'll hear
 

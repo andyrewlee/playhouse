@@ -28,6 +28,10 @@ Think out loud: "Key first: one picture is 10. Monday is 4 tens, 40 cans. Tuesda
 
 "What's the last whole inch it passed? 3. Then I count spaces, not lines: one quarter, two quarters. It's a tiny bit past that, but much nearer to it than to three quarters. To the nearest quarter inch, it's 3 2/4, which is 3 1/2 inches."
 
+**The same graph shows 35 cans on Wednesday. How many more came in on Monday and Tuesday together than on Wednesday?**
+
+"First I need Monday and Tuesday together: 40 + 25 = 65. Then the gap: 65 - 35 = 30 cans more."
+
 ## Words you'll hear
 
 - **data**: facts you collect, such as counts or lengths

@@ -35,6 +35,10 @@ Think out loud: "If one long side is 9, the opposite side is 9 as well. That's 1
 
 "Four straight sides: it's a quadrilateral. Four equal sides: it's a rhombus. Square corners? No. So it's not a rectangle, and it can't be a square. Turning it to stand on a point doesn't change any of that."
 
+**Draw a shape with 4 sides that isn't a rectangle, a rhombus or a square.**
+
+"I need 4 straight sides, but I have to break both rules. I'll make the bottom 6 long and the top 3, so the sides aren't all equal. I'll slant one end, so the corners aren't all square. It's still a quadrilateral, because it has 4 sides and it's closed."
+
 ## Words you'll hear
 
 - **perimeter**: the distance around the outside of a shape

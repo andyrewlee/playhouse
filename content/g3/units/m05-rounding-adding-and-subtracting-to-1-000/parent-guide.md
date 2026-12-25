@@ -16,9 +16,17 @@ The tricky case is a zero in the middle. In 503 there are no loose tens to cut, 
 
 Rounding is useful because it gives you a quick guess *before* you calculate. That guess catches big mistakes.
 
-Finally, not every problem needs columns. For 498 + 267, move 2 from the second number to the first and you have 500 + 265. Your child learns to look first, then choose.
+Finally, not every problem needs columns. For 498 + 267, move 2 from the second number to the first and you have 500 + 265, which is 765. Your child learns to look first, then choose.
 
 ## See it worked
+
+**347 + 285**
+
+Think out loud: "Ones: 7 + 5 is 12. That's 1 ten and 2 ones. I write the 2 and put a small 1 above the tens."
+
+"Tens: 4 + 8 is 12, and the traded one makes 13 tens. That's 1 hundred and 3 tens. I write the 3 and put a small 1 above the hundreds."
+
+"Hundreds: 3 + 2 is 5, and 1 more is 6. The answer is 632. My guess was 300 + 300 = 600, so that fits."
 
 **503 - 268**
 

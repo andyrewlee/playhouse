@@ -30,6 +30,14 @@ Think out loud: "Both have a 2 on top, so I have 2 pieces either way. Thirds or 
 
 Notice there was no trick and no cross-multiplying. If your child can say those two paragraphs in their own words, they understand comparing fractions.
 
+**Where does 5/4 go on a number line?**
+
+"I draw a line with 0, 1 and 2, evenly spaced. The bottom number is 4, so I cut the space from 0 to 1 into 4 equal parts, and the space from 1 to 2 as well. Then I start at 0 and hop 5 parts. Four hops land on 1. One more hop is 5/4."
+
+**Can you write 3 as a fraction?**
+
+"3 wholes, not cut at all, is 3/1. If I cut each whole into 2 halves, I have 6 halves. So 3 is also 6/2."
+
 ## Words you'll hear
 
 - **whole**: the one full thing being cut up. Always ask "of what?"
