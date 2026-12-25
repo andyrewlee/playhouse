@@ -14,7 +14,7 @@ Ice has an odd habit. Nearly everything shrinks when it goes from liquid to soli
 
 It's a lucky habit for fish. Lakes freeze from the top, and the ice makes a roof. The water under it stays liquid, and the fish live through the winter.
 
-**What many adults get wrong:** that icebergs are frozen sea water. Most began as snow that fell on land and turned into glacier ice, so they are fresh water floating in a salty sea. It's also common to think that the North Pole and the South Pole are the same sort of place. At the North Pole, the ice floats on an ocean. At the South Pole, thick ice lies on top of land.
+**What many adults get wrong:** that icebergs are frozen sea water. Most began as snow that fell on land and turned into glacier ice, so they are fresh water floating in a salty sea. Many also think the two poles are the same sort of place. At the North Pole, the ice floats on an ocean. At the South Pole, thick ice lies on land.
 
 ## Prep
 
