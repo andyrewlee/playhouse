@@ -41,7 +41,7 @@ About 5 minutes.
 
 **Say:** "A line that folds a figure into two halves that land exactly on each other is a line of symmetry. The halves are mirror images. What does the mirror show?"
 
-**Your child:** "The whole house, even though half is behind the mirror." Hold up your right hand to the mirror: "A mirror image is flipped. That's why the door on the left becomes a door on the right."
+**Your child:** "The whole house, even though half is behind the mirror." Now your child holds up their right hand to the mirror. "A mirror image is flipped. That's why the roof goes up on one side and comes down on the other."
 
 ### Step 3. Fold test: three ways to fold a rectangle (7 min)
 
