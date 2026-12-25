@@ -61,7 +61,7 @@ const close = async () => {
 /** The browser shuts the page: it hears so, and nothing after that is saved. */
 const reload = async (screens?: Screen[], warmup?: boolean) => {
 	window.dispatchEvent(new Event("pagehide"))
-	const kept = Object.entries({ ...localStorage })
+	const kept = Object.entries(localStorage)
 	await close()
 	localStorage.clear()
 	for (const [key, value] of kept) localStorage.setItem(key, value)
