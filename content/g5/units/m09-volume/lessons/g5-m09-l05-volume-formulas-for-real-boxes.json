@@ -124,7 +124,7 @@
       },
       {
         "type": "choose",
-        "say": "Which box holds the most?",
+        "say": "Which box holds the most? In feet, the first is 6 by 5 by 4, the second is 10 by 3 by 3, and the third is 4 by 5 by 5.",
         "options": [
           {"model": {"kind": "solid", "as": "box", "size": [6, 5, 4], "labels": ["6 ft", "5 ft", "4 ft"]}},
           {"model": {"kind": "solid", "as": "box", "size": [10, 3, 3], "labels": ["10 ft", "3 ft", "3 ft"]}},

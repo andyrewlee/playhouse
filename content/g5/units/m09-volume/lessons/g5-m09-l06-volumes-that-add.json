@@ -74,7 +74,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "To find the volume of a solid made of two boxes that don't overlap, find the volume of each box and add. A box of 30 cubic units with a box of 12 on top makes 42 cubic units.", "show": [{"model": {"kind": "solid", "as": "box", "size": [5, 3, 2], "cubes": true}}, {"model": {"kind": "solid", "as": "box", "size": [3, 2, 2], "cubes": true}}, {"text": "30 + 12 = 42"}]},
+      {"type": "show", "say": "To find the volume of a solid made of two boxes that don't overlap, find the volume of each box and add. The first box here has 30 cubic units and the second has 8. Put together, they make a solid of 38 cubic units.", "show": [{"model": {"kind": "solid", "as": "box", "size": [5, 3, 2], "cubes": true}}, {"model": {"kind": "solid", "as": "box", "size": [2, 2, 2], "cubes": true}}, {"text": "30 + 8 = 38"}]},
       {
         "type": "equation",
         "say": "The first part of a solid has a volume of 24 cubic feet and the second part has a volume of 18 cubic feet. What is the volume of the whole solid?",
