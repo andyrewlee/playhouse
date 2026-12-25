@@ -78,4 +78,4 @@ A lesson that isn't yours can still be right. "Let people help you" fits this st
 
 ## Where this fits
 
-In kindergarten your child answered questions about stories with your help. This year they find proof and name the lesson, and in Grade 2 they'll look at how characters respond and compare two versions of one tale. If reading the words takes all their strength, read the story to them. This unit is about thinking, and that works just as well by ear.
+In kindergarten your child answered questions about stories with your help. This year they find proof and name the lesson, and in Grade 2 they'll look at how characters respond and compare two versions of one tale. If reading the words takes all their strength, or reading aloud is the part they dread, read the story to them, or read it together in one voice. This unit is about thinking, and that works just as well by ear. If they're newer to English than to another language, let them retell in the one that comes easiest first. A retell in order is a good retell in any language. Then try it again in English.

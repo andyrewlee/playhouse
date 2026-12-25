@@ -4,7 +4,7 @@
 
 Do the check after lesson 7, over one or two sittings of about 15 minutes. Sit side by side and call it a reading game, not a test.
 
-- **Before you start:** read Bo and the Paper Boat and the poem Rain (below) yourself. Draw the check picture on a sheet of paper: Bo in a raincoat with the hood up and yellow boots, crouching by a little stream beside a garden path; Grandma beside Bo holding a big umbrella; a paper boat with a star on its side floating in the stream; puddles on the path. Gather 4 books you haven't used in this unit: 2 stories and 2 information books.
+- **Before you start:** read Bo and the Paper Boat and the poem Rain (below) yourself. Draw the check picture on a sheet of paper: Bo in a raincoat with the hood up and yellow boots, crouching by a little stream beside a garden path; Grandma beside Bo holding a big umbrella; a paper boat with a star on its side floating in the stream; puddles on the path. Stick figures are fine if all of those are there. Gather 4 books you haven't used in this unit: 2 stories and 2 information books.
 - **Read together first:** read Bo and the Paper Boat aloud to your child once, showing the picture, then read the poem Rain aloud. Your child reads parts themselves only in items 9 and 18.
 - **Ask each item once.** You may repeat it once. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.
 - **Don't say "wrong".** Say "Thanks!" or "Nice thinking!" after each answer.
