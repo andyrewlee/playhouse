@@ -142,8 +142,14 @@ class Faults(unittest.TestCase):
         render.WARNINGS.clear()
 
     def test_a_short_sum_stays_on_one_line_for_new_readers(self):
-        text = render.keep_sums({"text": "Dmitri says the columns are 5 + 5 + 5. Now 13 - 6 = ___"})["text"]
+        text = render.for_new_readers({"text": "Dmitri says the columns are 5 + 5 + 5. Now 13 - 6 = ___"})["text"]
         self.assertEqual([z[1] for z in render.tokens(text) if z[0] == "word"][5:], ["5 + 5 + 5.", "Now", "13 \u2212 6 = "])
+
+    def test_a_blank_for_a_word_is_longer_for_new_readers(self):
+        said = lambda text: render.for_new_readers({"text": text})["text"]
+        self.assertEqual(said("The dogs ___ at night. (bark, barks)"), "The dogs ____ at night. (bark, barks)")
+        for text in ("8 + ___ = 14", "___ (a) A sentence to mark", "The dogs _____ at night."):
+            self.assertEqual(said(text).replace(render.GLUE, " "), text)
 
     def test_words_that_point_at_a_drawing_need_one(self):
         ask = {"type": "problem", "text": "What is this shape called?"}

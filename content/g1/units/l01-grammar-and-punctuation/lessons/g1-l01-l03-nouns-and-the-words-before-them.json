@@ -63,7 +63,7 @@
           {"type": "problem", "text": "Write two words to show the coat belongs to Mom.", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Fill in a or the: I saw ___ moon last night.", "answer": "none"},
           {"type": "problem", "text": "Fill in a or the: Any grape is fine. May I have ___ grape?", "answer": "none"},
-          {"type": "problem", "text": "You are holding a pencil. Fill in this or that: ___ pencil is sharp.", "answer": "none"},
+          {"type": "problem", "text": "You are holding a pencil. Fill in this or that: ____ pencil is sharp.", "answer": "none"},
           {"type": "problem", "text": "A plane is high in the sky. Fill in this or that: Look at ___ plane!", "answer": "none"},
           {"type": "problem", "text": "Fix the sentence: we walked to maple park with nikos dog.", "answer": "lines", "lines": 2}
         ]

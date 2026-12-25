@@ -2463,22 +2463,25 @@ def lay_out(L, ws, w, foot_top, body_top):
 
 
 SUM = re.compile(r"(?<![\w.])\d{1,3}(?: [-+] \d{1,3})+(?: = (?:\d{1,3}(?!\d)|_{3,6}(?!_)))?")
+# the shortest blank, where a word goes: not in a sum, by a number or a money sign, or before a choice to mark
+WORD_BLANK = re.compile(r"(?<![_\d=+$/:\u2212-])(?<![\d=+/:<>\u00d7\u2212-] )___(?!_)(?! ?[\d=+/:<>%\u00d7\u00a2\u2212-])(?! +(?:\([a-z0-9]\)|[A-Ha-h][.)]))")
 
 
-def keep_sums(z):
-    """The same item with each short sum, such as 5 + 5 + 5 or 7 + 8 = ___, held on one line for a new reader."""
+def for_new_readers(z):
+    """The same item with each short sum, such as 5 + 5 + 5 or 7 + 8 = ___, held on one line, and with room for
+    large letters in the shortest blank a word goes in."""
     if isinstance(z, list):
-        return [keep_sums(q) for q in z]
+        return [for_new_readers(q) for q in z]
     if not isinstance(z, dict):
         return z
     held = lambda m: m.group(0).replace(" ", GLUE).replace("-", "\u2212") if len(m.group(0)) <= 24 else m.group(0)
-    return {**z, "text": SUM.sub(held, z["text"])} if isinstance(z.get("text"), str) else z
+    return {**z, "text": WORD_BLANK.sub("____", SUM.sub(held, z["text"]))} if isinstance(z.get("text"), str) else z
 
 
 def draw_worksheet(c, L, ws):
     g = L["grade"]
     if g <= YOUNG:
-        ws = {**ws, "items": keep_sums(ws.get("items") or [])}
+        ws = {**ws, "items": for_new_readers(ws.get("items") or [])}
     code = L["unit_code"][0].lower()
     color = COLOR[code]
     x0, x1 = MARGIN_X, PAGE_W - MARGIN_X
