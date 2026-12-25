@@ -56,7 +56,7 @@ Some items are mixed (41 to 45, 145, 146, 155 and 156). They put skills from dif
 
 - **Ready on a standard:** Got it on its items here, and you have seen your child do it on another day too (in a unit check, a lesson or everyday life).
 - **Getting there:** some items marked Got it or Getting there, or Got it only today. Keep it in the summer plan and look again in 2 to 3 weeks.
-- **Not yet:** most of its items marked Not yet. This is information, not a verdict. Each item's "If not yet" names the Grade 3 unit and lesson to go back to and a short game to play. Use it for 10 to 15 minutes, 3 or 4 days a week, for 2 or 3 weeks, then try just those items again on a new day.
+- **Not yet:** most of its items marked Not yet. This is information, not a verdict. Each item's "If not yet" names the Grade 3 unit and lesson to go back to and a short game to play. Use it for 10 to 15 minutes, 3 or 4 days a week, for 2 or 3 weeks, then try just those items again on a new day. If short words are still hard work, start with [When reading is slow to come](#/level/g3?at=slow-reading). "Catching up" in [Settings](#/settings) can add a daily word lesson from a lower grade.
 
 The science and history days don't decide whether your child moves on. They show what stuck and what is worth another look. The items use new stories and not the ones from the lessons, so listen for the idea and the reason more than for the exact words.
 
