@@ -203,12 +203,12 @@
       },
       {
         "type": "show",
-        "say": "Say the word slowly. Which spelling has every sound?",
+        "say": "What is this? Say the word slowly and listen for every sound.",
         "show": {"picture": "map"}
       },
       {
         "type": "choose",
-        "say": "Which spelling is right for this picture?",
+        "say": "Which spelling is right for map?",
         "options": [{"text": "mp"}, {"text": "map"}, {"text": "pam"}],
         "answer": 1,
         "hints": [
@@ -218,12 +218,12 @@
       },
       {
         "type": "show",
-        "say": "Say the word slowly. Which spelling has every sound?",
+        "say": "What is this? Say the word slowly and listen for every sound.",
         "show": {"picture": "fan"}
       },
       {
         "type": "choose",
-        "say": "Which spelling is right for this picture?",
+        "say": "Which spelling is right for fan?",
         "options": [{"text": "fan"}, {"text": "fn"}, {"text": "naf"}],
         "answer": 0,
         "hints": [
@@ -233,12 +233,12 @@
       },
       {
         "type": "show",
-        "say": "Say the word slowly. Which spelling has every sound?",
+        "say": "What is this? Say the word slowly and listen for every sound.",
         "show": {"picture": "bag"}
       },
       {
         "type": "choose",
-        "say": "Which spelling is right for this picture?",
+        "say": "Which spelling is right for bag?",
         "options": [{"text": "gab"}, {"text": "bg"}, {"text": "bag"}],
         "answer": 2,
         "hints": [
@@ -248,12 +248,12 @@
       },
       {
         "type": "show",
-        "say": "Say the word slowly. Which spelling has every sound?",
+        "say": "What is this? Say the word slowly and listen for every sound.",
         "show": {"picture": "van"}
       },
       {
         "type": "choose",
-        "say": "Which spelling is right for this picture?",
+        "say": "Which spelling is right for van?",
         "options": [{"text": "van"}, {"text": "fan"}, {"text": "vn"}],
         "answer": 0,
         "hints": [

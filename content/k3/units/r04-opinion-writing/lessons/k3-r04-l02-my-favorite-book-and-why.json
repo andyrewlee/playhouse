@@ -158,7 +158,7 @@
       {"type": "trace", "say": "Trace T.", "glyph": "T", "case": "upper"},
       {
         "type": "say-aloud",
-        "say": "Tell about your favorite book. Then listen to yourself. Say: My favorite book is... and tell the title."
+        "say": "Tell about your favorite book. Say: My favorite book is... and tell the title."
       },
       {"type": "say-aloud", "say": "Tell why you like it. Start with: I like it because..."},
       {

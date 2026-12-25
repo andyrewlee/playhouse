@@ -224,7 +224,10 @@
           {"picture": "turtle", "text": "Dad and the turtle"}
         ],
         "answer": 2,
-        "hints": ["How did each story end?", "Did that happen to both Poppy and Benny?"]
+        "hints": [
+          "Benny was at the lake. Who was there with him?",
+          "Who showed Benny how to blow bubbles?"
+        ]
       },
       {
         "type": "say-aloud",

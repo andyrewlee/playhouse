@@ -126,8 +126,8 @@
         ],
         "answer": 1,
         "hints": [
-          "What would help the other person hear you?",
-          "Is that how you would want someone to act when you talk?"
+          "You want to know what they meant. How can you find out?",
+          "Which one asks the other person to tell you more?"
         ]
       },
       {
@@ -140,8 +140,8 @@
         ],
         "answer": 2,
         "hints": [
-          "What would help the other person hear you?",
-          "Is that how you would want someone to act when you talk?"
+          "What is your grown-up talking about?",
+          "Which answer stays on the strawberry story and gives a reason?"
         ]
       },
       {
@@ -156,14 +156,17 @@
         "say": "Grandma did not pick a winner. She asked, what could you do? Who asked the friends what they could do?",
         "options": [{"picture": "grandma"}, {"picture": "dog"}, {"picture": "teacher"}],
         "answer": 0,
-        "hints": ["Show me that face. How does it feel?", "Is that a happy face or a cross face?"]
+        "hints": ["Who was helping Poppy and Ollie?", "Which one is part of Poppy's family?"]
       },
       {
         "type": "choose",
         "say": "Grandma cut the big strawberry right down the middle. What did Grandma cut?",
         "options": [{"picture": "apple"}, {"picture": "cake"}, {"picture": "strawberry"}],
         "answer": 2,
-        "hints": ["Show me that face. How does it feel?", "Is that a happy face or a cross face?"]
+        "hints": [
+          "What did both friends want?",
+          "The story is called The Last Strawberry. What did they share?"
+        ]
       },
       {
         "type": "choose",

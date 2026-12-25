@@ -165,8 +165,8 @@
         ],
         "answer": 1,
         "hints": [
-          "How many sticks did you hear? Each stick is one side.",
-          "Which shape has that many sides? Count the sides on each one."
+          "Sticks are straight. Are all the sides of each shape straight?",
+          "Which shape is round all the way?"
         ]
       },
       {
@@ -205,8 +205,8 @@
         "options": [{"text": "yes"}, {"text": "no"}],
         "answer": 1,
         "hints": [
-          "Picture the shape. How many sides or corners does it have?",
-          "Each side needs one stick, and each corner needs one clay ball. How many does that make?"
+          "Run your finger around the shape. Can your finger fall out at the gap?",
+          "A closed shape has no gaps. Does this one have a gap?"
         ]
       },
       {

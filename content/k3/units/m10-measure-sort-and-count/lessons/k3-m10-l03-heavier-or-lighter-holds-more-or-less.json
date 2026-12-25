@@ -121,8 +121,8 @@
         "options": [{"picture": "elephant"}, {"picture": "mouse"}],
         "answer": 1,
         "hints": [
-          "Picture holding each thing in your hands. Which one pulls your hand down?",
-          "Which would be harder to lift or carry?"
+          "Lighter means not as heavy. Which one could you lift?",
+          "Picture holding each one. Which one would hardly push your hand down?"
         ]
       },
       {
@@ -131,8 +131,8 @@
         "options": [{"picture": "cup"}, {"picture": "tub"}],
         "answer": 1,
         "hints": [
-          "Picture holding each thing in your hands. Which one pulls your hand down?",
-          "Which would be harder to lift or carry?"
+          "Picture filling each one with water. Which one takes longer to fill?",
+          "Which one is big enough to sit in?"
         ]
       },
       {
@@ -141,8 +141,8 @@
         "options": [{"picture": "spoon"}, {"picture": "bucket"}],
         "answer": 0,
         "hints": [
-          "Picture holding each thing in your hands. Which one pulls your hand down?",
-          "Which would be harder to lift or carry?"
+          "Picture filling each one with water. Which one is full first?",
+          "Which one holds only a sip?"
         ]
       },
       {
@@ -161,8 +161,8 @@
         "options": [{"text": "The side that goes down"}, {"text": "The side that goes up"}],
         "answer": 0,
         "hints": [
-          "On a balance, which way does the heavy side move? For pouring, is the second thing full yet?",
-          "Can you tell how heavy something is just by looking? What could you do instead?"
+          "Hold something heavy in one hand. Does that hand want to go up or down?",
+          "The heavier thing pulls its side the same way. Which side is that?"
         ]
       },
       {
@@ -175,8 +175,8 @@
         ],
         "answer": 1,
         "hints": [
-          "On a balance, which way does the heavy side move? For pouring, is the second thing full yet?",
-          "Can you tell how heavy something is just by looking? What could you do instead?"
+          "All the water from the cup is in the jar now. Is there still room in the jar?",
+          "The one with room left can hold more. Which one is it?"
         ]
       },
       {
@@ -189,8 +189,8 @@
         ],
         "answer": 2,
         "hints": [
-          "On a balance, which way does the heavy side move? For pouring, is the second thing full yet?",
-          "Can you tell how heavy something is just by looking? What could you do instead?"
+          "Can you tell how heavy something is just by looking?",
+          "What could you do with your hands to find out?"
         ]
       },
       {

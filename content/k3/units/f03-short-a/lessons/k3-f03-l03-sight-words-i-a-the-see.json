@@ -196,42 +196,42 @@
       },
       {
         "type": "show",
-        "say": "Look at the picture. Tap the sentence that goes with it.",
+        "say": "Look at the picture. What do you see?",
         "show": {"picture": "hat"}
       },
       {
         "type": "choose",
-        "say": "Which sentence goes with the picture?",
+        "say": "You saw a hat. Which sentence goes with that?",
         "options": [{"text": "I see a hat."}, {"text": "I see a cat."}, {"text": "I see a map."}],
         "answer": 0,
         "hints": [
-          "What do you see in the picture?",
-          "Read the last word of each sentence. Which one names the picture?"
+          "What did you see in the picture?",
+          "Read the last word of each sentence. Which one says hat?"
         ]
       },
       {
         "type": "show",
-        "say": "Look at the picture. Tap the sentence that goes with it.",
+        "say": "Look at the picture. What do you see?",
         "show": {"picture": "fan"}
       },
       {
         "type": "choose",
-        "say": "Which sentence goes with the picture?",
+        "say": "You saw a fan. Which sentence goes with that?",
         "options": [{"text": "I see a man."}, {"text": "I see a fan."}, {"text": "I see a van."}],
         "answer": 1,
         "hints": [
-          "What do you see in the picture?",
-          "Read the last word of each sentence. Which one names the picture?"
+          "What did you see in the picture?",
+          "Read the last word of each sentence. Which one says fan?"
         ]
       },
       {
         "type": "show",
-        "say": "Look at the picture. Tap the sentence that goes with it.",
+        "say": "Look at the picture. What do you see?",
         "show": {"picture": "rat"}
       },
       {
         "type": "choose",
-        "say": "Which sentence goes with the picture?",
+        "say": "You saw a rat. Which sentence goes with that?",
         "options": [
           {"text": "I see the bat."},
           {"text": "I see the cat."},
@@ -239,23 +239,23 @@
         ],
         "answer": 2,
         "hints": [
-          "What do you see in the picture?",
-          "Read the last word of each sentence. Which one names the picture?"
+          "What did you see in the picture?",
+          "Read the last word of each sentence. Which one says rat?"
         ]
       },
       {
         "type": "show",
-        "say": "Look at the picture. Tap the sentence that goes with it.",
+        "say": "Look at the picture. What do you see?",
         "show": {"picture": "pan"}
       },
       {
         "type": "choose",
-        "say": "Which sentence goes with the picture?",
+        "say": "You saw a pan. Which sentence goes with that?",
         "options": [{"text": "I see a pan."}, {"text": "I see a can."}, {"text": "I see a cap."}],
         "answer": 0,
         "hints": [
-          "What do you see in the picture?",
-          "Read the last word of each sentence. Which one names the picture?"
+          "What did you see in the picture?",
+          "Read the last word of each sentence. Which one says pan?"
         ]
       },
       {

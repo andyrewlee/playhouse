@@ -97,7 +97,7 @@
     "screens": [
       {
         "type": "equation",
-        "say": "Some are hiding. How many are under the bowl?",
+        "say": "There are 7 teddies. Some are hiding. How many are under the bowl?",
         "a": 4,
         "b": 3,
         "op": "+",
@@ -113,7 +113,7 @@
       },
       {
         "type": "equation",
-        "say": "Some are hiding. How many are under the bowl?",
+        "say": "There are 9 teddies. Some are hiding. How many are under the bowl?",
         "a": 5,
         "b": 4,
         "op": "+",
@@ -129,7 +129,7 @@
       },
       {
         "type": "equation",
-        "say": "Some are hiding. How many are under the bowl?",
+        "say": "There are 6 teddies. Some are hiding. How many are under the bowl?",
         "a": 4,
         "b": 2,
         "op": "+",
@@ -145,7 +145,7 @@
       },
       {
         "type": "equation",
-        "say": "Some are hiding. How many are under the bowl?",
+        "say": "There are 10 teddies. Some are hiding. How many are under the bowl?",
         "a": 7,
         "b": 3,
         "op": "+",
@@ -161,7 +161,7 @@
       },
       {
         "type": "equation",
-        "say": "This one is tricky! How many are under the bowl?",
+        "say": "This one is tricky! There are 8 teddies. How many are under the bowl?",
         "a": 8,
         "b": 0,
         "op": "+",

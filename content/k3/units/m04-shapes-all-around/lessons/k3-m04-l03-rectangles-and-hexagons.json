@@ -233,8 +233,8 @@
         "options": [{"numeral": 4}, {"numeral": 3}, {"numeral": 6}],
         "answer": 0,
         "hints": [
-          "Picture the shape in your head. Trace it in the air. How many sides did you count?",
-          "Think of a real thing with that shape, like a door or a honeycomb. How many sides does it have?"
+          "Picture a door. It is a rectangle. Can you point to each corner?",
+          "Count the door's corners: two at the top and two at the bottom. How many is that?"
         ]
       },
       {
@@ -243,8 +243,8 @@
         "options": [{"picture": "door"}, {"picture": "ball"}, {"picture": "pizza"}],
         "answer": 0,
         "hints": [
-          "Picture the shape in your head. Trace it in the air. How many sides did you count?",
-          "Think of a real thing with that shape, like a door or a honeycomb. How many sides does it have?"
+          "Which thing has straight sides?",
+          "Which thing has square corners, like the corner of a book?"
         ]
       },
       {
@@ -253,8 +253,8 @@
         "options": [{"text": "yes"}, {"text": "no"}],
         "answer": 0,
         "hints": [
-          "Picture the shape in your head. Trace it in the air. How many sides did you count?",
-          "Think of a real thing with that shape, like a door or a honeycomb. How many sides does it have?"
+          "When I turned it, did any sides or corners go away?",
+          "It still has 4 straight sides and 4 square corners. So what shape is it?"
         ]
       },
       {

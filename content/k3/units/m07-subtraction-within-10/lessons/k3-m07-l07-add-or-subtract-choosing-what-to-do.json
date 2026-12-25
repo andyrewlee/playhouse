@@ -168,7 +168,7 @@
         "op": "+",
         "options": [7, 8, 9],
         "answer": 8,
-        "picture": "bus",
+        "picture": "kid",
         "hints": [
           "Count the pictures. How many are in the first group? Hold up 6 fingers.",
           "Now put up 2 more and count on from 6. How many fingers are up?"
@@ -218,7 +218,7 @@
       },
       {
         "type": "equation",
-        "say": "There were 10 bubbles. 7 popped. How many bubbles are left?",
+        "say": "There were 10 balloons. 7 popped. How many balloons are left?",
         "a": 10,
         "b": 7,
         "op": "-",

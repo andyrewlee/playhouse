@@ -229,7 +229,7 @@
           "Count by tens until you pass the number. Which ten-word comes right after it?"
         ]
       },
-      {"type": "say-aloud", "say": "Record your counting! Count from 1 to 50."},
+      {"type": "say-aloud", "say": "Now a long count! Count from 1 to 50."},
       {"type": "say-aloud", "say": "Count from 50 to 100."},
       {"type": "say-aloud", "say": "Count from 85 to 100 as fast as a race car."},
       {

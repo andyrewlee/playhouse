@@ -6,13 +6,13 @@
   "domain": "Reading, Writing, Speaking and Language",
   "week": 16,
   "standards": ["W.K.6", "SL.K.6"],
-  "objective": "With guidance, your child uses a digital tool to publish one of their opinion pieces: they make their picture in the app's draw activity or a simple tablet drawing app (or you photograph their paper drawing), then record themselves reading or telling their opinion and reason with the app's speak-and-record activity or a voice-recording app. They speak audibly and clearly, listen back, decide whether to record again, and choose a family member to share it with.",
+  "objective": "With guidance, your child uses a digital tool to publish one of their opinion pieces: they make their picture in the app's draw activity or a simple tablet drawing app (or you photograph their paper drawing), then record themselves reading or telling their opinion and reason with a voice-recording app. They speak audibly and clearly, listen back, decide whether to record again, and choose a family member to share it with.",
   "objectiveChild": "I can share my writing using a tablet or computer, and read it in a clear, strong voice.",
   "durationMin": 15,
   "sessions": 2,
   "materials": [
     "The read-aloud 'How Writers Share' (in this lesson)",
-    "A tablet, phone or computer with the program app (draw and speak-and-record), or any simple drawing app and voice-recording app",
+    "A tablet or phone with a voice recorder, for the recording",
     "Your child's best opinion piece from their writing folder (the revised one from lesson 4 is ideal)",
     "A pretend microphone (a hairbrush or spoon)",
     "5 topic pictures drawn on scrap paper (snow, broccoli, puppies, rain, the bath)",
@@ -101,7 +101,7 @@
       {"type": "draw", "say": "Draw the person who will be your audience."},
       {
         "type": "say-aloud",
-        "say": "Use your speaker voice. Listen back. Try again if you want. Read or tell your opinion piece in your speaker voice."
+        "say": "Practice before you record. Read or tell your opinion piece in your speaker voice."
       },
       {"type": "say-aloud", "say": "Tell why you chose this piece to publish."},
       {
@@ -120,7 +120,10 @@
         "say": "Which tool can take a picture of your drawing?",
         "options": [{"picture": "fork"}, {"picture": "camera"}, {"picture": "sock"}],
         "answer": 1,
-        "hints": ["What can you talk into?", "Which one could you use to call Grandma?"]
+        "hints": [
+          "Which one do you point at something to get a picture of it?",
+          "Which one goes click?"
+        ]
       },
       {
         "type": "choose",
@@ -131,7 +134,10 @@
           {"picture": "happy", "text": "A clear speaker voice"}
         ],
         "answer": 2,
-        "hints": ["What can you talk into?", "Which one could you use to call Grandma?"]
+        "hints": [
+          "Can people hear a tiny whisper? Is it nice to listen to a scream?",
+          "Which voice lets people hear every word?"
+        ]
       },
       {
         "type": "choose",
@@ -142,7 +148,10 @@
           {"picture": "cookie", "text": "Eat a snack"}
         ],
         "answer": 0,
-        "hints": ["What can you talk into?", "Which one could you use to call Grandma?"]
+        "hints": [
+          "How can you find out if every word was clear?",
+          "What do your ears do when the recording plays?"
+        ]
       },
       {
         "type": "order",

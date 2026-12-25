@@ -167,8 +167,8 @@
         "options": [{"picture": "tree"}, {"picture": "bus"}, {"picture": "house"}],
         "answer": 0,
         "hints": [
-          "Listen again. What things did you hear in that part?",
-          "Would you find those things at a beach, on a hill or at a school?"
+          "Listen again. What was Ollie sitting on?",
+          "What has high branches where a bird can make a nest?"
         ]
       },
       {
@@ -187,8 +187,8 @@
         "options": [{"picture": "farm"}, {"picture": "lake"}, {"picture": "school"}],
         "answer": 0,
         "hints": [
-          "Listen again. What things did you hear in that part?",
-          "Would you find those things at a beach, on a hill or at a school?"
+          "Listen again. Which animals did you hear?",
+          "Where would you see cows, pigs and a tractor by a barn?"
         ]
       },
       {
@@ -214,7 +214,10 @@
           {"picture": "school", "text": "at school"}
         ],
         "answer": 1,
-        "hints": ["Who played in the snow?", "Was that animal in Poppy's snowy story?"]
+        "hints": [
+          "Think about the last part of the story. Were they outside, or in from the cold?",
+          "Where did the friends sit by the fire?"
+        ]
       },
       {
         "type": "done",

@@ -116,8 +116,8 @@
         "options": [{"picture": "turtle"}, {"picture": "ant"}, {"picture": "horse"}],
         "answer": 1,
         "hints": [
-          "Act it out. Was it loud and heavy, or quiet?",
-          "Which animal is big and heavy? Which is small and quiet?"
+          "March in place: left, right, left, right. Who walks in a line like that?",
+          "Which one walks in a long line with its friends?"
         ]
       },
       {
@@ -126,8 +126,8 @@
         "options": [{"picture": "turtle"}, {"picture": "fox"}, {"picture": "elephant"}],
         "answer": 0,
         "hints": [
-          "Act it out. Was it loud and heavy, or quiet?",
-          "Which animal is big and heavy? Which is small and quiet?"
+          "Strolling is slow and easy. Which animal is slow?",
+          "Which one carries its house and never hurries?"
         ]
       },
       {
@@ -159,7 +159,10 @@
         "say": "The mouse takes tiny little bites of cheese. The mouse...",
         "options": [{"text": "gobbles"}, {"text": "nibbles"}, {"text": "munches"}],
         "answer": 1,
-        "hints": ["Should it be loud or quiet?", "Should it be fast or slow?"]
+        "hints": [
+          "Are the bites big or tiny?",
+          "Gobbling is fast, with big bites. Which word is for tiny bites?"
+        ]
       },
       {
         "type": "choose",

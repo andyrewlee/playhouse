@@ -113,8 +113,8 @@
         "options": [{"numeral": 1}, {"numeral": 3}, {"numeral": 8}],
         "answer": 1,
         "hints": [
-          "What does the author keep talking about?",
-          "What did the author say right after 'Here is why'?"
+          "Think about the part on hearts. Did it have just one, like you?",
+          "It has more hearts than you, but not as many hearts as arms. How many is that?"
         ]
       },
       {
@@ -123,18 +123,18 @@
         "options": [{"picture": "rock"}, {"picture": "cake"}, {"picture": "car"}],
         "answer": 0,
         "hints": [
-          "What does the author keep talking about?",
-          "What did the author say right after 'Here is why'?"
+          "What could an octopus hide next to at the bottom of the sea?",
+          "Which of these would you find under the water?"
         ]
       },
       {
         "type": "choose",
         "say": "What can a clever octopus open to get a snack?",
-        "options": [{"picture": "tree"}, {"picture": "cloud"}, {"picture": "jug"}],
+        "options": [{"picture": "tree"}, {"picture": "cloud"}, {"picture": "jar"}],
         "answer": 2,
         "hints": [
-          "What does the author keep talking about?",
-          "What did the author say right after 'Here is why'?"
+          "Which one could have a snack inside?",
+          "Which one can you open and close?"
         ]
       },
       {
@@ -153,8 +153,8 @@
         "options": [{"picture": "apple"}, {"picture": "pizza"}, {"picture": "ball"}],
         "answer": 0,
         "hints": [
-          "Does that picture show something fun about winter?",
-          "Could you do that in winter, or in summer?"
+          "Where do bees fly? What do they help the plants make?",
+          "Which one grows on a tree after a bee visits the flowers?"
         ]
       },
       {
@@ -163,8 +163,8 @@
         "options": [{"picture": "hot-face"}, {"picture": "cold"}, {"picture": "happy"}],
         "answer": 1,
         "hints": [
-          "Does that picture show something fun about winter?",
-          "Could you do that in winter, or in summer?"
+          "What is it like outside when you need a coat?",
+          "Which picture shows someone who needs to warm up?"
         ]
       },
       {
@@ -173,8 +173,8 @@
         "options": [{"picture": "read"}, {"picture": "sleep"}, {"picture": "cry"}],
         "answer": 0,
         "hints": [
-          "Does that picture show something fun about winter?",
-          "Could you do that in winter, or in summer?"
+          "What do you do with a book?",
+          "Which picture shows someone enjoying a book?"
         ]
       },
       {

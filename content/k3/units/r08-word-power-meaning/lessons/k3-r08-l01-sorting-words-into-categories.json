@@ -175,7 +175,10 @@
           {"picture": "airplane"}
         ],
         "answer": 1,
-        "hints": ["Name each picture. Which three go together?", "Can you eat it, or wear it?"]
+        "hints": [
+          "Name each picture. Which three go together?",
+          "Which three can take you for a ride?"
+        ]
       },
       {
         "type": "choose",
@@ -199,7 +202,10 @@
           {"picture": "cup"}
         ],
         "answer": 2,
-        "hints": ["Name each picture. Which three go together?", "Can you eat it, or wear it?"]
+        "hints": [
+          "Name each picture. Which three go together?",
+          "Which three do you use at the table?"
+        ]
       },
       {
         "type": "choose",

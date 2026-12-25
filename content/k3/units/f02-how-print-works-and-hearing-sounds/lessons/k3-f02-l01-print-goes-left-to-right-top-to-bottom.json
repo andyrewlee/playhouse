@@ -140,8 +140,8 @@
         "options": [{"text": "↑"}, {"text": "↙"}, {"text": "→"}],
         "answer": 1,
         "hints": [
-          "Put your finger where we start reading. Where is it?",
-          "Now move your finger the way we read. Which arrow goes that way?"
+          "This line is finished. Which side does the next line start on?",
+          "The next line is lower, and it starts back on the left. Which arrow goes down and to the left?"
         ]
       },
       {
@@ -195,8 +195,8 @@
         "options": [{"text": "↑"}, {"text": "←"}, {"text": "↓"}],
         "answer": 2,
         "hints": [
-          "Put your finger where we start reading. Where is it?",
-          "Now move your finger the way we read. Which arrow goes that way?"
+          "Put your finger on the first line. Now find the last line. Is it higher or lower?",
+          "The first line is at the top, and the last line is at the bottom. Which arrow goes that way?"
         ]
       },
       {
@@ -205,8 +205,8 @@
         "options": [{"text": "←"}, {"text": "↓"}, {"text": "↑"}],
         "answer": 0,
         "hints": [
-          "Put your finger where we start reading. Where is it?",
-          "Now move your finger the way we read. Which arrow goes that way?"
+          "Turn a page in a real book. Which way does the page move?",
+          "The page on the right moves over to the other side. Which arrow shows that?"
         ]
       },
       {

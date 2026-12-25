@@ -175,21 +175,30 @@
         "say": "What is a baby bird called?",
         "options": [{"picture": "pup"}, {"picture": "chick"}, {"picture": "cub"}],
         "answer": 1,
-        "hints": ["Think about the nest book. What did it say?", "Which picture shows that place?"]
+        "hints": [
+          "A baby dog is a pup. What do we call a baby bird?",
+          "Which one hatches out of an egg and says cheep?"
+        ]
       },
       {
         "type": "choose",
         "say": "What do the parents bring to the babies?",
         "options": [{"picture": "cake"}, {"picture": "apple"}, {"picture": "worm"}],
         "answer": 2,
-        "hints": ["Think about the nest book. What did it say?", "Which picture shows that place?"]
+        "hints": [
+          "What does a robin pull out of the ground?",
+          "Which one can a bird find in the dirt?"
+        ]
       },
       {
         "type": "choose",
         "say": "What color are robin eggs?",
         "options": [{"text": "sky blue"}, {"text": "red"}, {"text": "black"}],
         "answer": 0,
-        "hints": ["Think about the nest book. What did it say?", "Which picture shows that place?"]
+        "hints": [
+          "Think about the nest book. What color did it say?",
+          "Look up on a sunny day. What color do you see?"
+        ]
       },
       {"type": "say-aloud", "say": "Remember and tell! Tell how a bird builds a nest."},
       {"type": "say-aloud", "say": "Tell how a baby bird grows. Start with the egg."},

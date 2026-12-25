@@ -160,7 +160,10 @@
           {"picture": "car", "text": "car"}
         ],
         "answer": 0,
-        "hints": ["Which one can you do with your body?", "Can you cup? Can you run? Can you tree?"]
+        "hints": [
+          "Which one can you do with your body?",
+          "Try each one. Can you clap? Can you hat? Can you car?"
+        ]
       },
       {
         "type": "choose",
@@ -171,7 +174,10 @@
           {"picture": "apple", "text": "apple"}
         ],
         "answer": 2,
-        "hints": ["Which one can you do with your body?", "Can you cup? Can you run? Can you tree?"]
+        "hints": [
+          "Two of these are things you do. Which one is a thing?",
+          "Which one can you hold in your hand and point to?"
+        ]
       },
       {
         "type": "choose",
@@ -182,7 +188,10 @@
           {"picture": "climb", "text": "climb"}
         ],
         "answer": 0,
-        "hints": ["Which one can you do with your body?", "Can you cup? Can you run? Can you tree?"]
+        "hints": [
+          "Two of these are things you do. Which one is a person?",
+          "Which one could you point to and say hello?"
+        ]
       },
       {
         "type": "sort",

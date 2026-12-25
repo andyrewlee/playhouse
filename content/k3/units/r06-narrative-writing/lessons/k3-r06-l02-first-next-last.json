@@ -148,7 +148,7 @@
         "say": "Which sentence helps you picture it more?",
         "options": [{"text": "I ate."}, {"text": "I ate a red apple at lunch."}],
         "answer": 1,
-        "hints": ["Does it tell who and what they did?", "Read both. Which one tells a whole idea?"]
+        "hints": ["Which one tells you more?", "Which one tells what was eaten and when?"]
       },
       {
         "type": "say-aloud",

@@ -207,18 +207,18 @@
         "say": "One book tells how puppies grow. Another book tells how to take care of a pet that barks. What topic are both books about?",
         "options": [{"picture": "dog"}, {"picture": "cat"}, {"picture": "horse"}],
         "answer": 0,
-        "hints": ["What animal were both books about?", "Tadpoles grow into what?"]
+        "hints": ["What does each book tell about?", "Puppies grow up. Which pet barks?"]
       },
       {
         "type": "choose",
         "say": "One book tells how snowflakes are made. Another book tells fun things to do on a snowy day. What topic are both books about?",
         "options": [{"picture": "sun"}, {"picture": "rain"}, {"picture": "snowflake"}],
         "answer": 2,
-        "hints": ["What animal were both books about?", "Tadpoles grow into what?"]
+        "hints": ["What are both books about?", "What falls from the sky on a snowy day?"]
       },
       {
         "type": "say-aloud",
-        "say": "Talk about the two frog books. Then listen to yourself. Tell one way the two frog books are the same."
+        "say": "Talk about the two frog books. Tell one way the two frog books are the same."
       },
       {"type": "say-aloud", "say": "Tell one thing that only the second book taught you."},
       {"type": "say-aloud", "say": "Ask a question about frogs that neither book answered."},

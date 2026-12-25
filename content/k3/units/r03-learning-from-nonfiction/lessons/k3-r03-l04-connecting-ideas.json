@@ -156,21 +156,30 @@
         "say": "What is a cloud made of?",
         "options": [{"picture": "rock"}, {"picture": "water"}, {"picture": "feather"}],
         "answer": 1,
-        "hints": ["What makes water warm?", "Think about a sunny day. What happens to a puddle?"]
+        "hints": [
+          "What falls out of a cloud when it rains?",
+          "A cloud is lots and lots of tiny drops. What are the drops made of?"
+        ]
       },
       {
         "type": "choose",
         "say": "The drops got too heavy to float. What happened next?",
         "options": [{"picture": "star"}, {"picture": "moon"}, {"picture": "umbrella-rain"}],
         "answer": 2,
-        "hints": ["What makes water warm?", "Think about a sunny day. What happens to a puddle?"]
+        "hints": [
+          "What do heavy things do when nothing holds them up?",
+          "What falls from a cloud and makes you want an umbrella?"
+        ]
       },
       {
         "type": "choose",
         "say": "The air was very, very cold. What fell from the cloud?",
         "options": [{"picture": "snowflake"}, {"picture": "fire"}, {"picture": "flower"}],
         "answer": 0,
-        "hints": ["What makes water warm?", "Think about a sunny day. What happens to a puddle?"]
+        "hints": [
+          "What happens to water when it gets very, very cold?",
+          "What is cold and white and lands on your mittens?"
+        ]
       },
       {
         "type": "sort",
@@ -213,7 +222,7 @@
       },
       {
         "type": "say-aloud",
-        "say": "Finish the sentence out loud. Then listen to yourself. The sun warms the puddle, so..."
+        "say": "Finish the sentence out loud. The sun warms the puddle, so..."
       },
       {"type": "say-aloud", "say": "The drops in the cloud got big and heavy, so..."},
       {"type": "say-aloud", "say": "Tell the whole water cycle. Start with: First the sun..."},

@@ -211,7 +211,7 @@
       },
       {
         "type": "number-line",
-        "say": "Hundred chart numbers go down by tens. What is missing?",
+        "say": "Go down the hundred chart. Each number is ten more. What is missing?",
         "from": 3,
         "to": 33,
         "missing": [
@@ -230,7 +230,7 @@
       },
       {
         "type": "number-line",
-        "say": "Hundred chart numbers go down by tens. What is missing?",
+        "say": "Go down the hundred chart. Each number is ten more. What is missing?",
         "from": 15,
         "to": 45,
         "missing": [
@@ -249,7 +249,7 @@
       },
       {
         "type": "number-line",
-        "say": "Hundred chart numbers go down by tens. What is missing?",
+        "say": "Go down the hundred chart. Each number is ten more. What is missing?",
         "from": 40,
         "to": 70,
         "missing": [
@@ -268,7 +268,7 @@
       },
       {
         "type": "number-line",
-        "say": "Hundred chart numbers go down by tens. What is missing?",
+        "say": "Go down the hundred chart. Each number is ten more. What is missing?",
         "from": 8,
         "to": 38,
         "missing": [
@@ -341,8 +341,8 @@
         ],
         "answer": 2,
         "hints": [
-          "Picture the chart. Numbers go across a row by ones. Where is the number in the question?",
-          "Going down one row adds ten. Going across one box adds one. Which way does this question go?"
+          "The chart starts at 1. If you count down the side by tens, where do you stop?",
+          "What number comes right after 99?"
         ]
       },
       {

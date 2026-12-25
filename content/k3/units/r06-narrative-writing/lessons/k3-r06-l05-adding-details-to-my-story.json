@@ -134,7 +134,7 @@
         "say": "Which one tells a feeling?",
         "options": [{"text": "I went home."}, {"text": "I felt proud and happy."}],
         "answer": 1,
-        "hints": ["Which one tells who, what or where?", "Which one can you picture in your head?"]
+        "hints": ["Which one tells how someone felt inside?", "Which words could go with a smile?"]
       },
       {
         "type": "choose",
@@ -152,8 +152,8 @@
         "options": [{"picture": "rain"}, {"picture": "sun"}, {"picture": "snowflake"}],
         "answer": 0,
         "hints": [
-          "Think about Ben's puddle story. What did he add?",
-          "Which one is big enough to sit in?"
+          "There was a new puddle. Where do puddles come from?",
+          "What falls from the clouds?"
         ]
       },
       {
@@ -162,8 +162,8 @@
         "options": [{"picture": "happy"}, {"picture": "sad"}, {"picture": "sleepy"}],
         "answer": 0,
         "hints": [
-          "Think about Ben's puddle story. What did he add?",
-          "Which one is big enough to sit in?"
+          "Pretend to jump in a puddle. What does your face do?",
+          "Is a big splash fun for Ben?"
         ]
       },
       {

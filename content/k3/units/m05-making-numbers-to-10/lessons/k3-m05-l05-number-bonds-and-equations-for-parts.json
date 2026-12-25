@@ -103,7 +103,7 @@
     "screens": [
       {
         "type": "equation",
-        "say": "Find the missing part. Listen for the whole.",
+        "say": "The whole is 7. Find the missing part.",
         "a": 4,
         "b": 3,
         "op": "+",
@@ -119,7 +119,7 @@
       },
       {
         "type": "equation",
-        "say": "Find the missing part. Listen for the whole.",
+        "say": "The whole is 9. Find the missing part.",
         "a": 4,
         "b": 5,
         "op": "+",
@@ -135,7 +135,7 @@
       },
       {
         "type": "equation",
-        "say": "Find the missing part. Listen for the whole.",
+        "say": "The whole is 6. Find the missing part.",
         "a": 3,
         "b": 3,
         "op": "+",
@@ -150,7 +150,7 @@
       },
       {
         "type": "equation",
-        "say": "Find the missing part. Listen for the whole.",
+        "say": "The whole is 10. Find the missing part.",
         "a": 8,
         "b": 2,
         "op": "+",
