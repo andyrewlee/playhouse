@@ -70,6 +70,21 @@ const dot = <M>(h: Html.H<M>, x: number, y: number, r: number, fill: string, str
 
 /** Letters are about this wide, of their height. */
 const LETTER = 0.62
+/** The name of a place, white on the marker's color, so that it reads anywhere. */
+const tag = <M>(h: Html.H<M>, x: number, top: number, size: number, name: string) => {
+	const wide = Math.max(90, name.length * LETTER * size + 44)
+	return h.g.children(
+		h.rect.attrs({
+			x: n(x - wide / 2),
+			y: n(top),
+			width: n(wide),
+			height: n(size * 1.4),
+			rx: "26",
+			fill: MARKER,
+		}),
+		words(h, x, top + size * 0.7, size, name, "#fff"),
+	)
+}
 /** The size at which the longest of some labels has room. */
 const fitting = (labels: readonly string[], room: number, most: number) =>
 	Math.min(most, room / (Math.max(1, ...labels.map((label) => label.length)) * LETTER))
@@ -105,18 +120,7 @@ function NumberLine<M>(h: Html.H<M>, { board, spot, width }: BoardNow) {
 				)
 		}),
 		// what it stands on is told under the line, where no hero is in the way
-		name !== "" &&
-			h.g.children(
-				h.rect.attrs({
-					x: n(middle - wide / 2),
-					y: n(cy + 150),
-					width: n(wide),
-					height: n(big * 1.4),
-					rx: "26",
-					fill: MARKER,
-				}),
-				words(h, middle, cy + 150 + big * 0.7, big, name, "#fff"),
-			),
+		name !== "" && tag(h, middle, cy + 150, big, name),
 		line(h, at.x, cy + 120, at.x, cy + 146, MARKER, 10),
 		dot(h, at.x, cy, 22, MARKER),
 	]
@@ -260,8 +264,20 @@ function Grid<M>(h: Html.H<M>, { board, spot, width }: BoardNow) {
 					h.g.key(`given-${key}`).children(dot(h, x, up, Math.min(20, cell * 0.36), GIVEN)),
 				)),
 		dot(h, at.x, at.y, Math.min(24, cell * 0.42), MARKER),
-		name !== "" && words(h, (left + right) / 2, FOOT - 18, 50, name, MARKER),
+		name !== "" && beside(h, name, { right, bottom: Math.max(bottom, origin.y + 2 * size), width }),
 	]
+}
+
+/** Under the grid and its numbers where there is room, and to the right of it otherwise. */
+function beside<M>(
+	h: Html.H<M>,
+	name: string,
+	{ right, bottom, width }: { right: number; bottom: number; width: number },
+) {
+	if (bottom + 80 < FOOT) return tag(h, width / 2, FOOT - 76, 50, name)
+	const room = width - right
+	const size = Math.min(60, (room - 60) / (name.length * LETTER))
+	return tag(h, right + room / 2, 400, size, name)
 }
 
 const DRAWN = { line: NumberLine, clock: Clock, angle: Angle, grid: Grid, area: Grid } as const
@@ -415,6 +431,8 @@ export function ScaleView<M>(h: Html.H<M>, { said, has }: ScaleNow) {
 		)
 }
 
+const SIDEWAYS = "@media (orientation: landscape) and (max-height: 560px)"
+
 const s = stylex.create({
 	board: { position: "absolute", inset: 0 },
 	drawing: { position: "absolute", inset: 0, width: "100%", height: "100%", pointerEvents: "none" },
@@ -427,13 +445,15 @@ const s = stylex.create({
 		height: "14%",
 		display: "flex",
 		justifyContent: "center",
-		alignItems: "stretch",
+		// taller than its place on a low stage, and then it grows upward
+		alignItems: "flex-end",
 		gap: 10,
 		paddingInline: 10,
 	},
 	step: {
 		minWidth: 60,
-		minHeight: 52,
+		height: "100%",
+		minHeight: { default: 52, [SIDEWAYS]: 44 },
 		flexGrow: 1,
 		flexBasis: 0,
 		maxWidth: 150,
@@ -457,6 +477,6 @@ const s = stylex.create({
 		clipPath: "inset(50%)",
 		whiteSpace: "nowrap",
 	},
-	scale: { display: "flex", justifyContent: "center", height: "clamp(72px, 15vh, 120px)" },
+	scale: { display: "flex", justifyContent: "center", height: "clamp(64px, 11vh, 120px)" },
 	drawnScale: { height: "100%", width: "auto", maxWidth: "100%" },
 })

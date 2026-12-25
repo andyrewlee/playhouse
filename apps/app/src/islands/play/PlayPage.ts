@@ -904,7 +904,13 @@ function Game(
 					h.video
 						.key("camera")
 						.attrs({ "data-camera": "", muted: "", playsinline: "", "aria-hidden": "true" })
-						.class(stylex.props(s.mirror, checking && s.mirrorBig).className ?? ""),
+						.class(
+							stylex.props(
+								s.mirror,
+								!checking && snap?.board && s.mirrorLow,
+								checking && s.mirrorBig,
+							).className ?? "",
+						),
 				look.decor?.map((name, i) =>
 					sx(h.span, undefined, s.decor)
 						.key(`decor-${i}`)
@@ -1332,6 +1338,8 @@ const s = stylex.create({
 		opacity: 0.8,
 		pointerEvents: "none",
 	},
+	/** Under a board there is less room. */
+	mirrorLow: { height: "16%", bottom: 6 },
 	/** While finding a good spot, everybody can see themselves. */
 	mirrorBig: {
 		left: 0,

@@ -157,10 +157,7 @@ export const snapOf = (play: Play): Snap => {
 		})),
 		heroes: play.heroes.map((hero) => hero.player),
 		board: boardOf(play),
-		scale:
-			play.question?.aim === "weigh"
-				? { said: play.weighed, has: play.tally.split(" on ")[0]! }
-				: null,
+		scale: play.question?.aim === "weigh" ? { said: play.weighed, has: play.onScale } : null,
 	}
 }
 

@@ -414,7 +414,8 @@ export function inForm(
 	rng: Rng,
 	want: number,
 ): Question[] {
-	const steps = spec.you === "body" || spec.you === "hop"
+	// a whole body can't stand on one of twenty marks: only a hand or a finger is that exact
+	const steps = spec.you !== "hands"
 	switch (form) {
 		case "line":
 		case "weigh": {

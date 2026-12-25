@@ -78,7 +78,7 @@ function toPlace(spec: PlaySpec, seated: boolean): How {
 			if (spec.do === "march") {
 				const march = seated ? "March your arms" : "March"
 				return {
-					touch: `${march} and tap March to go along. Tap Freeze on the right spot.`,
+					touch: `${march} and tap the footprints to go along. Stop on the right spot and tap Here.`,
 					camera: `${march} to go along. Freeze on the right spot.`,
 				}
 			}

@@ -112,9 +112,11 @@ export function layoutOf(board: Board, width: number): Layout {
 		return { left: cx - r, right: cx + r, top: y - r, bottom: y + r, cx, cy: y, r }
 	}
 	const [nx, ny] = [stepsIn(board.x), stepsIn(board.y!)]
-	const cell = Math.min((width - 130) / nx, (FOOT - TOP - 60) / ny)
+	// what the marker stands on is told beside a wide board, and under one that has no room beside it
+	const high = FOOT - TOP - (width < 1300 ? 175 : 60)
+	const cell = Math.min((width - 130) / nx, high / ny)
 	const [w, h] = [cell * nx, cell * ny]
-	const top = TOP + (FOOT - TOP - 60 - h) / 2
+	const top = TOP + (high - h) / 2
 	return { left: cx - w / 2, right: cx + w / 2, top, bottom: top + h, cx, cy: top + h / 2, r: 0 }
 }
 

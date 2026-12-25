@@ -267,6 +267,29 @@ describe("going to a place", () => {
 		}
 	})
 
+	test("a body that sways is standing still, and after a wrong answer it has to go somewhere again", () => {
+		const made = new Play({
+			spec: { you: "slide" },
+			questions: [
+				fromRound({ aim: "place", say: "?", on: "line", x: { min: 0, max: 20 }, at: [[3]] }),
+			],
+			seed: 5,
+		})
+		const stand = (at: number, seconds: number, sway = 0.03) =>
+			Array.from({ length: seconds * 30 }, (_, i) =>
+				made.step(1 / 30, { ...STILL, heroes: [{ player: 0, x: at + sway * Math.sin(i / 25) }] }),
+			)
+				.flat()
+				.filter(({ t }) => t === "wrong" || t === "right")
+		expect(stand(0.5, 30)).toEqual([])
+		expect(made.sure).toBe(0)
+		// it goes to the far side and stays: that is an answer, and only one
+		expect(stand(0.8, 30).map(({ t }) => t)).toEqual(["wrong"])
+		expect(stand(placeOf(made.question as never, [3, 0], 1).x, 6, 0.01).map(({ t }) => t)).toEqual([
+			"right",
+		])
+	})
+
 	test("a finger may rest anywhere: only the button says here", () => {
 		const made = game("line", "hands")
 		for (let i = 0; i < 300; i++)
@@ -328,7 +351,10 @@ describe("weighing", () => {
 		expect(take(made, "Weigh it!").map(({ t }) => t)).toEqual(["nudge"])
 		for (const label of ["10", "10", "10"]) expect(take(made, label)[0]?.t).toBe("right")
 		expect(made.weighed).toBe(null)
+		expect(made.onScale).toBe("30")
 		expect(take(made, "Weigh it!")[0]).toMatchObject({ t: "wrong", say: "Too heavy. Start again." })
+		// what was too heavy is still there to be seen, until the next weight
+		expect(made.onScale).toBe("30")
 		for (const label of ["10", "10"]) take(made, label)
 		expect(take(made, "Weigh it!")[0]).toMatchObject({ say: "Too light. Add some more." })
 		for (let i = 0; i < 4; i++) take(made, "1")

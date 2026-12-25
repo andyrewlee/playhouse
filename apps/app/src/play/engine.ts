@@ -302,6 +302,8 @@ const HERO_TOUCH_SECONDS = 0.2
 const SLICE_SPEED = 900
 /** How far a hero goes, of the screen's width, for it to have moved. */
 const HERO_MOVED = 0.06
+/** How far a body goes from where it was, of the same, before staying somewhere says "here". */
+const BODY_MOVED = 0.07
 /** How long after moving a hero still gets what is right, and what is wrong. */
 const MOVED_SECONDS = { right: 12, wrong: 2 } as const
 /** How long somebody marches past one thing before the next comes by. */
@@ -460,7 +462,7 @@ export class Play {
 	spot: Spot = [0, 0]
 	private stayed = 0
 	/** Where a body was when the question came (null for nowhere), and whether it has left there. */
-	private entry: Spot | null | undefined
+	private entry: { readonly x: number; readonly y: number } | null | undefined
 	private moved = false
 	/** The last place that was wrong. */
 	private refused = ""
@@ -610,11 +612,18 @@ export class Play {
 			const used = q.fewest !== undefined && this.used > 0 ? `, with ${this.used}` : ""
 			return `${amount(this.sum, q.parts, q.base)} so far${used}`
 		}
-		if (q.aim === "weigh") return `${amount(this.sum, q.parts)} on the scale`
+		if (q.aim === "weigh") return `${this.onScale} on the scale`
 		if (q.aim === "solve")
 			return this.used > 0 ? `${this.used} ${this.used === 1 ? "step" : "steps"} so far` : ""
 		const { got, need } = this.progress
 		return need > 1 ? `${got} of ${need}` : ""
+	}
+
+	/** What is on the scale: too much stays there to be seen until the next weight. */
+	get onScale(): string {
+		const q = this.question
+		if (q?.aim !== "weigh") return ""
+		return (this.weighed === "heavy" && this.wrongs.at(-1)) || amount(this.sum, q.parts)
 	}
 
 	/** Whose turn it is in a race: a player's, or null for the game's own. */
@@ -642,10 +651,10 @@ export class Play {
 		if (q?.aim === "place" || q?.aim === "weigh") return q.show
 		if (q?.aim === "solve") return { t: "text", text: equationText(this.equation) }
 		if (q?.aim === "pattern") {
-			// one whole turn of it is always given, and then what has been done
+			// it is given twice, for a pattern is what comes again, and then what has been done
 			const { unit } = q
 			const all = Array.from(
-				{ length: unit.length + this.count },
+				{ length: 2 * unit.length + this.count },
 				(_, i) => wordsOf(MOVE_ITEMS[unit[i % unit.length]!].visual) ?? "",
 			)
 			const next = this.phase === "cheer" ? [] : ["❓"]
@@ -1110,6 +1119,9 @@ export class Play {
 			return
 		}
 		this.refused = this.spot.join()
+		// the next answer takes going somewhere again
+		this.entry = undefined
+		this.moved = false
 		this.wrongs.push(label)
 		this.miss("here", label, this.misses > 0 ? hintFor(q, this.spot) : "")
 	}
@@ -1122,11 +1134,11 @@ export class Play {
 			return
 		}
 		const at = (x: number, y: number) => spotNear(q, this.spot, x, y, this.width)
-		const wants: { spot: Spot; body: boolean }[] = []
+		const wants: { spot: Spot; body: boolean; x: number; y: number }[] = []
 		if (this.you === "hands")
 			for (const hand of input.hands) {
 				const spot = at(hand.x, hand.y)
-				if (spot !== null) wants.push({ spot, body: hand.by === "body" })
+				if (spot !== null) wants.push({ spot, body: hand.by === "body", x: hand.x, y: hand.y })
 			}
 		else
 			for (const { x, y, by } of input.heroes) {
@@ -1137,20 +1149,29 @@ export class Play {
 					this.you === "slide" && !line
 						? ([Math.round(clamp(x, 0, 1) * most), 0] as const)
 						: at(clamp(x, 0, 1) * this.width, line ? placeOf(q, [0, 0], 1).y : (y ?? 0.5) * HEIGHT)
-				if (spot !== null) wants.push({ spot, body: by !== "pointer" })
+				if (spot !== null)
+					wants.push({
+						spot,
+						body: by !== "pointer",
+						x: x * this.width,
+						y: line || this.you === "slide" ? 0 : (y ?? 0.5) * HEIGHT,
+					})
 			}
 		// a finger says more than a body in front of the camera
 		const want = wants.find(({ body }) => !body) ?? wants[0]
 		// a hand that comes from somewhere else has chosen; somebody who just stands there hasn't yet
 		if (this.entry === undefined && (want !== undefined || this.you === "hands"))
-			this.entry = want?.spot ?? null
+			this.entry = want ? { x: want.x, y: want.y } : null
 		if (want === undefined) {
 			this.stayed = Math.max(0, this.stayed - dt * 2)
 			return
 		}
 		this.goTo(want.spot)
 		if (!want.body || this.isRefused) return
-		if (this.entry === null || this.entry?.join() !== want.spot.join()) this.moved = true
+		// nobody stands quite still, and on a line of many marks a sway is a mark or two
+		const from = this.entry
+		if (!from || Math.hypot(want.x - from.x, want.y - from.y) > this.width * BODY_MOVED)
+			this.moved = true
 		this.stayed += dt
 		if (
 			this.stayed >= HERE_SECONDS &&
@@ -1495,10 +1516,28 @@ export class Play {
 						? 650
 						: 860
 		const y = this.you === "steer" && want?.y !== undefined ? clamp(want.y, 0, 1) * HEIGHT : usual
-		const hero: Hero = { player, x, y, air: null, moved: -Infinity, from: { x, y } }
+		const at = this.you === "steer" && want?.x === undefined ? this.clearOf(x, y) : { x, y }
+		const hero: Hero = { player, ...at, air: null, moved: -Infinity, from: at }
 		this.heroes.push(hero)
 		this.version++
 		return hero
+	}
+
+	/** A place to start that is on nothing: whatever it starts on would look chosen. */
+	private clearOf(x: number, y: number): { x: number; y: number } {
+		const room = (at: { x: number; y: number }) =>
+			Math.min(...this.things.map((thing) => Math.hypot(thing.x - at.x, thing.y - at.y) - thing.r))
+		const most = this.bins.length > 0 ? 650 : HEIGHT - HERO_R
+		let best = { x, y }
+		for (let i = 0; i <= 8; i++)
+			for (let j = 0; j <= 8 && room(best) < HERO_R; j++) {
+				const at = {
+					x: HERO_R + ((this.width - 2 * HERO_R) * i) / 8,
+					y: most - ((most - HERO_R) * j) / 8,
+				}
+				if (room(at) > room(best)) best = at
+			}
+		return best
 	}
 
 	private moveHeroes(dt: number, input: Input): void {
@@ -1539,7 +1578,11 @@ export class Play {
 		}
 		this.hero(0)
 		for (const hero of this.heroes) {
-			hero.x = clamp(hero.x, HERO_R * 0.6, this.width - HERO_R * 0.6)
+			// on a line it goes no further than the last mark
+			const q = this.question
+			const edge =
+				q?.aim === "place" && q.on === "line" ? placeOf(q, [0, 0], this.width).x : HERO_R * 0.6
+			hero.x = clamp(hero.x, edge, this.width - edge)
 			if (hero.air === null) continue
 			hero.y -= hero.air * dt
 			hero.air -= GRAVITY * dt
