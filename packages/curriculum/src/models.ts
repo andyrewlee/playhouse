@@ -23,6 +23,19 @@ export type Model =
 	| { kind: "base-ten"; hundreds?: number; tens: number; ones: number }
 	/** Seen, not set: an angle of so many degrees. */
 	| { kind: "angle"; degrees: number }
+	/** Seen, not set: a line, part of one, or two together, turned `turn` degrees (default 0). */
+	| { kind: "lines"; show: LinesShown; turn?: number }
+
+export const LINES_SHOWN = [
+	"point",
+	"line",
+	"segment",
+	"ray",
+	"parallel",
+	"perpendicular",
+	"intersecting",
+] as const
+export type LinesShown = (typeof LINES_SHOWN)[number]
 
 export const MODEL_KINDS = [
 	"fraction",
@@ -32,6 +45,7 @@ export const MODEL_KINDS = [
 	"clock",
 	"base-ten",
 	"angle",
+	"lines",
 ] as const
 
 /** What each math tool shows, with an example: for agents. */
@@ -62,6 +76,10 @@ export const MODEL_TOOLS: { readonly [K in Model["kind"]]: { about: string; exam
 		example: { kind: "base-ten", hundreds: 1, tens: 2, ones: 4 },
 	},
 	angle: { about: "An angle of so many degrees.", example: { kind: "angle", degrees: 60 } },
+	lines: {
+		about: `A drawing for geometry, to look at. show: ${LINES_SHOWN.map((s) => `"${s}"`).join(", ")}. Give turn, in degrees, to tilt it.`,
+		example: { kind: "lines", show: "ray", turn: 30 },
+	},
 }
 
 const opt = Schema.optionalKey
@@ -104,6 +122,11 @@ export const ModelSchema = Schema.Union([
 		ones: whole(0, 19),
 	}),
 	Schema.Struct({ kind: Schema.Literal("angle"), degrees: whole(1, 359) }),
+	Schema.Struct({
+		kind: Schema.Literal("lines"),
+		show: Schema.Literals(LINES_SHOWN),
+		turn: opt(whole(0, 359)),
+	}),
 ])
 
 const TICKS = 40
@@ -136,6 +159,17 @@ export function modelProblem(model: Model): string | undefined {
 	}
 }
 
+/** What each drawing of lines looks like, without its name. */
+const LINES_LOOK: Readonly<Record<LinesShown, string>> = {
+	point: "one dot",
+	line: "a straight path with an arrow at both ends",
+	segment: "a straight path with a dot at both ends",
+	ray: "a straight path with a dot at one end and an arrow at the other",
+	parallel: "two straight paths side by side, the same distance apart all the way",
+	perpendicular: "two straight paths that cross and make square corners",
+	intersecting: "two straight paths that cross, with no square corners",
+}
+
 const plural = (n: number, one: string) => `${n} ${one}${n === 1 ? "" : "s"}`
 
 /** What a mark of a number line is called: "3", "1/4", "3 1/2". */
@@ -164,6 +198,7 @@ export function modelLabel(model: Model): string {
 		case "array":
 			return `${plural(model.rows, "row")} of ${model.columns}`
 		case "coordinate-plane":
+			if (model.points.length === 0) return "a grid with no points on it"
 			return `a grid with ${model.points.length === 1 ? "a point" : "points"} at ${model.points.map((p) => `(${p.x}, ${p.y})`).join(" and ")}`
 		case "clock":
 			return `a clock, short hand by ${model.hour}, long hand at ${model.minute} minutes`
@@ -177,6 +212,8 @@ export function modelLabel(model: Model): string {
 				.join(", ")
 		case "angle":
 			return `an angle of ${model.degrees} degrees`
+		case "lines":
+			return LINES_LOOK[model.show]
 	}
 }
 
@@ -201,6 +238,7 @@ export function blankModel(model: Model): Model {
 				ones: 0,
 			}
 		case "angle":
+		case "lines":
 			return model
 	}
 }

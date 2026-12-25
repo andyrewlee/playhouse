@@ -2,6 +2,7 @@
 import { describe, expect, test } from "bun:test"
 import {
 	blankModel,
+	LINES_SHOWN,
 	modelArt,
 	modelLabel,
 	modelMatches,
@@ -61,6 +62,20 @@ describe("math tools", () => {
 			const moves = reach(tool)
 			expect([tool.kind, moves > 0 && moves <= 12]).toEqual([tool.kind, true])
 		}
+	})
+
+	test("lines, rays and segments are drawn inside the box however they are turned, and never named", () => {
+		for (const show of LINES_SHOWN)
+			for (const turn of [0, 35, 90, 215]) {
+				const model = { kind: "lines", show, turn } as const
+				const numbers = JSON.stringify(modelArt(model).prims).match(/-?\d+(\.\d+)?/g)!
+				expect(numbers.map(Number).every((n) => n >= 0 && n <= 100)).toBe(true)
+				expect(modelLabel(model)).not.toMatch(/ray|segment|parallel|perpendicular|intersect/)
+				expect(modelSteps(model)).toEqual([])
+			}
+		expect(modelLabel({ kind: "coordinate-plane", max: 5, points: [] })).toBe(
+			"a grid with no points on it",
+		)
 	})
 
 	test("each is drawn inside its box, with nothing that isn't a number", () => {

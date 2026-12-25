@@ -61,6 +61,12 @@ export const DrawPad = Html.component({
 		const strokes = letter?.strokes.map((stroke) => stroke.map(place)) ?? []
 		const start = strokes[strokesDrawn(strokes, model.paths.map(pointsOf), REACH)]?.[0]
 		return h.div.class("sp-draw").children(
+			// Above the pad, so Next, which stays at the bottom of the window, can never cover it.
+			h.button
+				.class("btn btn-soft")
+				.attr("type", "button")
+				.on("click", DrawPadMessage.ClickedClear())
+				.children("Clear"),
 			h.svg
 				.class("sp-draw-pad")
 				.attrs({ viewBox: "0 0 200 200", role: "img", "aria-label": label })
@@ -144,11 +150,6 @@ export const DrawPad = Html.component({
 								"aria-hidden": "true",
 							}),
 				),
-			h.button
-				.class("btn btn-soft")
-				.attr("type", "button")
-				.on("click", DrawPadMessage.ClickedClear())
-				.children("Clear"),
 		)
 	},
 })

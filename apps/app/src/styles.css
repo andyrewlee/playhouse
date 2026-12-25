@@ -791,6 +791,13 @@
 		flex-direction: column;
 		gap: 8px;
 	}
+	/* On a phone two boxes fit side by side, so a child sees both before choosing. */
+	@media (max-width: 640px) {
+		.sp-bin {
+			flex-basis: 130px;
+			min-height: calc(var(--tap) * 1.5);
+		}
+	}
 	.sp-bin > .pic {
 		width: var(--tap);
 		height: var(--tap);
@@ -987,7 +994,7 @@
 		gap: 12px;
 	}
 	.sp-draw-pad {
-		width: min(78vw, 56vh, 480px);
+		width: min(78vw, 50vh, 480px);
 		height: auto;
 		aspect-ratio: 1;
 		background: #fff;
@@ -1510,6 +1517,24 @@
 	align-items: center;
 	gap: var(--child-gap);
 	width: 100%;
+}
+/* On a wide, low window the grid goes beside the arrows, so Go is in sight without scrolling. */
+@media (min-width: 900px) and (max-height: 900px) {
+	.sp-program-task {
+		display: grid;
+		grid-template-columns: auto minmax(300px, 420px);
+		grid-template-rows: repeat(5, auto) 1fr;
+		justify-content: center;
+		justify-items: center;
+		column-gap: 40px;
+	}
+	.sp-program-task > :first-child {
+		grid-row: 1 / -1;
+		align-self: center;
+	}
+	.sp-program-task > :not(:first-child) {
+		grid-column: 2;
+	}
 }
 .sp-program,
 .sp-steps {

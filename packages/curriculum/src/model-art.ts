@@ -242,6 +242,44 @@ export function modelArt(m: Model, spare?: { rows: number; columns: number }): M
 				],
 			}
 		}
+		case "lines": {
+			const a = ((m.turn ?? 0) * Math.PI) / 180
+			const at = (x: number, y: number) =>
+				[
+					n2(50 + x * Math.cos(a) + y * Math.sin(a)),
+					n2(50 - x * Math.sin(a) + y * Math.cos(a)),
+				] as const
+			const stroke = (from: readonly [number, number], to: readonly [number, number]) =>
+				line(...at(...from), ...at(...to), 3)
+			/** An arrow head at `tip`, pointing away from `tail`. */
+			const arrow = (tip: readonly [number, number], tail: readonly [number, number]) => {
+				const long = Math.hypot(tip[0] - tail[0], tip[1] - tail[1])
+				const [ux, uy] = [(tip[0] - tail[0]) / long, (tip[1] - tail[1]) / long]
+				const side = (s: number) =>
+					at(tip[0] - 9 * ux - s * 5 * uy, tip[1] - 9 * uy + s * 5 * ux).join(" ")
+				return path(`M${at(...tip).join(" ")} L${side(1)} L${side(-1)} Z`, "ink", 1)
+			}
+			const point = (x: number, y: number) => dot(...at(x, y), 4, "ink", 1)
+			const both = (from: readonly [number, number], to: readonly [number, number]) => [
+				stroke(from, to),
+				arrow(from, to),
+				arrow(to, from),
+			]
+			const drawn: Readonly<Record<typeof m.show, () => Prim[]>> = {
+				point: () => [point(0, 0)],
+				line: () => both([-42, 0], [42, 0]),
+				segment: () => [stroke([-34, 0], [34, 0]), point(-34, 0), point(34, 0)],
+				ray: () => [stroke([-34, 0], [42, 0]), arrow([42, 0], [-34, 0]), point(-34, 0)],
+				parallel: () => [...both([-38, -13], [38, -13]), ...both([-38, 13], [38, 13])],
+				perpendicular: () => [
+					path(`M${at(9, 0).join(" ")} L${at(9, -9).join(" ")} L${at(0, -9).join(" ")}`, "none", 2),
+					...both([-42, 0], [42, 0]),
+					...both([0, -42], [0, 42]),
+				],
+				intersecting: () => [...both([-40, -13], [40, 13]), ...both([-28, 31], [28, -31])],
+			}
+			return { w: 100, h: 100, texts: [], prims: drawn[m.show]() }
+		}
 	}
 }
 
@@ -387,6 +425,7 @@ export function modelSteps(m: Model): ModelStep[] {
 			return [
 				step("One hour back", "−1 hour", at(-60), true),
 				step("One hour on", "+1 hour", at(60), true),
+				step("Five minutes back", "−5 min", at(-5), true),
 				step("Five minutes on", "+5 min", at(5), true),
 				step("One minute on", "+1 min", at(1), true),
 			]

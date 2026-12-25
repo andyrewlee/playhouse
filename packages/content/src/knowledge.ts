@@ -234,7 +234,7 @@ export function lessonProblems(lesson: CourseLesson, plan: PlannedLesson | undef
 	for (const [i, s] of scored.entries())
 		if ((s.hints?.length ?? 0) !== 2) bad.push(`scored screen ${i + 1} (${s.type}) needs 2 hints`)
 	const min = lesson.interactive?.screenMin ?? 0
-	between("screenMin", min, [5, 8])
+	between("screenMin", min, [5, g >= 6 ? 10 : 8])
 	// The right answer shouldn't always sit in the same place.
 	const places = scored.flatMap((s) =>
 		s.type === "choose" && typeof s.answer === "number" ? [s.answer] : [],
