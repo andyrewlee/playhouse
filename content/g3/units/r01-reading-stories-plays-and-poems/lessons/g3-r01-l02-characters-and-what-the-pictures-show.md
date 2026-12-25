@@ -10,10 +10,10 @@ Grade 3 readers look underneath what a character does: why do they act, and what
 
 ## Prep
 
-About 15 minutes, most of it drawing.
+About 10 minutes.
 
 - Read Lucy and the Tangled Duckling yourself once.
-- Draw the two story pictures described after the story, one on each sheet of paper. Stick figures are fine; the details matter, not the art. Turn both face down.
+- Print the lesson's page. Its first sheet has the two story pictures: cut between them and turn both face down. No printer? Draw them as described after the story; stick figures are fine.
 - Write Trait, Wants and Feels on three index cards.
 - Write these on eight more index cards, one each: stubborn, caring, frustrated, scared, sorry, to prove she is old enough, stomped to her room, stuffed the line in her pocket.
 - Write the six events from Step 4 on six paper strips.
@@ -61,11 +61,11 @@ Lucy picked up the tangled line and stuffed it in her pocket so no other duck wo
 
 That evening, Grandma made a deal. Lucy could walk to the pond on Saturdays, as long as Marcus went too and she told Grandma before she left.
 
-### Picture 1 (draw this to go with the pond)
+### Picture 1 (goes with the pond; it is on the printed page)
 
 Lucy stands knee-deep in brown water among tall, dark reeds, both arms stretched out and her face scrunched up. The duckling is far beyond her hands, with fishing line wrapped around one foot. The mother duck has her wings spread wide. The sky is gray, with heavy clouds hanging low. On the shore behind Lucy, a wooden sign on a post says NO SWIMMING ALONE.
 
-### Picture 2 (draw this to go with the evening deal)
+### Picture 2 (goes with the evening deal; it is on the printed page)
 
 A kitchen table under a warm yellow lamp. Lucy grins and holds up a calendar with every Saturday circled. Next to her, Marcus rolls his eyes but is smiling. Grandma pours three cups of cocoa. In the trash can by the door, the tangled fishing line sticks out over the rim.
 
