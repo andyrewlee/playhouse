@@ -66,7 +66,7 @@ About 15 minutes, plus cooling time.
 
 ### Step 4. Melt and cool: start again (10 min)
 
-**Do:** Put what is left in the small bowl and set it in the hot tap water. Stir until it is smooth. Spoon half onto foil and put it in the freezer. Leave the other half on the counter to cool slowly.
+**Do:** Put what is left in the small bowl and set it in the hot tap water. Stir with a dry spoon until it is smooth. Keep the water out, because even a few drops turn melted chocolate stiff and lumpy. If it won't melt, change the hot water. Spoon half onto foil and put it in the freezer. Leave the other half on the counter to cool slowly.
 
 **Say:** "Where did the layers go? What could make rock do this?"
 
