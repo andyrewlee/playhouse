@@ -32,9 +32,9 @@ About 10 minutes.
 
 **Do:** Put the tortilla on the plate. Hand your child the knife (or let them draw cut lines on it with a finger).
 
-**Say:** "You, me and Grandma are sharing this tortilla. Make three pieces so nobody complains."
+**Say:** "You, me and a friend are sharing this tortilla. Make three pieces so nobody complains."
 
-**Your child:** Often cuts one line across and one small chunk off the end, so the pieces are clearly different. Don't fix it. Ask, "Which piece would you take? Would you trade with Grandma?" Then: "So is each piece one third?"
+**Your child:** Often cuts one line across and one small chunk off the end, so the pieces are clearly different. Don't fix it. Ask, "Which piece would you take? Would you trade with our friend?" Then: "So is each piece one third?"
 
 **Say:** "A third has to be one of 3 pieces that are all the same size. Let's make some pieces that really are fair."
 

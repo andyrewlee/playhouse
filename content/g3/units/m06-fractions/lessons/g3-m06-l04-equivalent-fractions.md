@@ -87,7 +87,7 @@ Your child works the printed page and may check any answer with the strips or th
 9. Name three fractions that are equivalent to 1/2.
 10. Amara says 1/3 and 1/6 are equivalent because they both have a 1 on top. Is Amara right? Explain.
 
-**Answer key:** 1. 2. 2. 4. 3. 2. 4. 4. 5. 6. 6. 3. 7. 1. 8. Yes; a strip in eighths with 2 shaded covers the same length as a strip in fourths with 1 shaded, so they ate the same amount. 9. 2/4, 3/6 and 4/8. 10. No; 1/6 is a smaller part than 1/3. It takes 2/6 to equal 1/3.
+**Answer key:** 1. 2. 2. 4. 3. 2. 4. 4. 5. 6. 6. 3. 7. 1. 8. Yes; a strip in eighths with 2 shaded covers the same length as a strip in fourths with 1 shaded, so they ate the same amount. 9. 2/4, 3/6 and 4/8, or any others where the top is half of the bottom, such as 5/10 or 50/100. 10. No; 1/6 is a smaller part than 1/3. It takes 2/6 to equal 1/3.
 
 The app game shows pairs like the ones your child folded. Before each answer, ask "Would those two end at the same place on your strips?"
 
