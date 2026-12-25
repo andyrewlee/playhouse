@@ -10,8 +10,9 @@ Intensive pronouns have one real job: they tell the reader "pay attention to thi
 
 ## Prep
 
-About 8 minutes.
+About 4 minutes if you print the cards, 11 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-l01-l02-cards-to-cut.pdf), or write them by hand.
 - Stack 15 plastic cups (or paper cups) on the table.
 - On a sticky note or index card, write the party invitation for Step 1: "Aunt Rosalind's 50th! Saturday at 3. Please RSVP to Uncle Kofi or myself by Friday."
 - Write the eight -self words on index cards with a marker: myself, yourself, himself, herself, itself, ourselves, yourselves, themselves. On four more cards write hisself, theirselves, ourself, themself.

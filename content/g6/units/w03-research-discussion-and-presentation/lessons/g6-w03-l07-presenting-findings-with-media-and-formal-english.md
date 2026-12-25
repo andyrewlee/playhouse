@@ -12,6 +12,7 @@ In grade 5 your child gave an organized report with helpful media. Grade 6 build
 
 About 20 minutes, most of it making the model's slides.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-w03-l07-cards-to-cut.pdf), or write them by hand.
 - Read Saving Winter for Summer (below) aloud to yourself once, so you can perform it.
 - Make five paper "slides": a sketch of workers cutting ice, an icehouse diagram, a map with arrows from Boston to the southern United States, the Caribbean, South America and India, a sketch of an icebox, and a sources page.
 - Make the ice card: a square of cardboard with 25, 50, 75 and 100 written along its four edges. Keep it hidden until Step 1.

@@ -12,6 +12,7 @@ In the last lesson your child read the signs of an ordered pair to find its quad
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m07-l02-cards-to-cut.pdf), or write them by hand.
 - On three sheets of thin graph paper (printer paper with a grid drawn on it works if you can see a dot through it), draw axes along grid lines that cross in the exact middle, numbered from −6 to 6.
 - A sharp pencil, a ruler, colored pencils and a small mirror.
 - A paper snowflake or heart cut from folded paper, if you have one, or make a quick one: fold a sheet in half and snip a notch.

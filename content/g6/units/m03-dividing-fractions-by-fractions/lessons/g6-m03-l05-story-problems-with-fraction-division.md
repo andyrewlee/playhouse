@@ -10,8 +10,9 @@ The skill isn't finished until your child can use it where nobody labels it "div
 
 ## Prep
 
-About 10 minutes.
+About 3 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m03-l05-cards-to-cut.pdf), or write them by hand.
 - Find a container whose label gives a serving of 3/4 cup, or stick a note saying "Serving size: 3/4 cup" on any yogurt cup. Set out a 1 cup measure with fraction lines, a glass and water.
 - Write each story on its own index card: "How many 3/4-cup servings are in 2/3 cup of yogurt?" "A garden bed has an area of 1/2 square meter. It is 3/4 meter long. How wide is it?" "Wanjiru has 5 1/4 yards of ribbon. Each bow uses 3/4 yard. How many bows?" "You have 2 cups of flour. A batch of muffins needs 3/4 cup. How many full batches?" "A recipe needs 3/4 cup of milk. You make 2/3 of the recipe. How much milk?" "How many 1/2-cup scoops are in 3 cups?" "What is 1/2 of 3 cups?" "A 2/3-liter bottle fills 4/5 of a vase. How much does the vase hold?"
 - Write the five steps on a sheet for the table: "1. Read: what is the whole, what is the group? 2. Picture it. 3. Estimate. 4. Write the equation and solve. 5. Check, and answer in a sentence."

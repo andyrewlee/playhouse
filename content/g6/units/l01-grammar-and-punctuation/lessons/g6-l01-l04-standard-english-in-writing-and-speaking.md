@@ -10,8 +10,9 @@ Everyone speaks more than one way. How your child talks with friends or in their
 
 ## Prep
 
-About 10 minutes.
+About 4 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-l01-l04-cards-to-cut.pdf), or write them by hand.
 - On one sheet, write a text message as if from your child to a friend: "we was SO close today lol. coach said we should of won. me and bao didnt score nothing tho". On a second sheet, write the same news as an email to the principal: "Our team came very close to winning today. Coach Delgado said we played well enough to win, although Bao and I did not score."
 - On lined paper, write this paragraph for Step 4: "Me and Bao was supposed to meet at the library. I seen him at the corner, but he didn't see nobody. The stack of library books he carried were huge. We should of called first, but it worked out real good."
 - Write these strategy names on index cards, one per card: Read it aloud slowly. Cross out the middle to find the subject. Count the negatives. Check the helper verb. Ask how a news anchor would say it. Look it up.

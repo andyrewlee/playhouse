@@ -10,8 +10,9 @@ Every history book is built from letters, records, photographs and objects. A mi
 
 ## Prep
 
-About 10 minutes.
+About 4 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-r03-l01-cards-to-cut.pdf), or write them by hand.
 - Read both texts yourself once. (5 min)
 - Copy or print them in large type. They're on the practice page, paragraphs numbered. (2 min)
 - Dig out one family object from a few years back, the older the better: a birthday card with writing inside, a ticket stub, a postcard or a printed photo. (2 min)

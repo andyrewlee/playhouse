@@ -10,8 +10,9 @@ Until now, every number your child has worked with has been 0 or more. Negative 
 
 ## Prep
 
-About 10 minutes.
+About 5 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m06-l01-cards-to-cut.pdf), or write them by hand.
 - Open a weather app or site that lists several cities, set to Celsius (this lesson uses Celsius because its 0 is where water freezes; in Fahrenheit that is 32), or write this December morning list on paper: Fairbanks, Alaska −24 °C; Toronto −6 °C; Oslo −4 °C; London 7 °C; Sydney 26 °C.
 - Have a strip of masking tape about 1 meter long, a ruler and a marker ready by a door frame. Your child will put it up in Step 2.
 - Write four sticky-note labels for 0: "water freezes", "sea level", "ground floor", "no money in or out".

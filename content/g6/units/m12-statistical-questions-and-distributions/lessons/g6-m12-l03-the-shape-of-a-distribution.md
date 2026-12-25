@@ -10,8 +10,9 @@ The shape of a distribution tells a story about how the data came to be. Two clu
 
 ## Prep
 
-About 12 minutes.
+About 11 minutes if you print the cards, 12 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m12-l03-cards-to-cut.pdf), or write them by hand.
 - Two dice and a cup to roll them in.
 - Three paper strips: one marked 1 to 6 and labeled "Bigger number", one marked 1 to 6 labeled "Smaller number", and one marked 2 to 12 labeled "Sum".
 - A fourth strip from 0 to 90 with a mark every 5 years, for family ages.

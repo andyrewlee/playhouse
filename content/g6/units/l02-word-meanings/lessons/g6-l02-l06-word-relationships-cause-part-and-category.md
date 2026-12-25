@@ -10,8 +10,9 @@ Words live in networks. When a science book says "erosion can cause landslides,"
 
 ## Prep
 
-About 10 minutes.
+About 6 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-l02-l06-cards-to-cut.pdf), or write them by hand.
 - Gather from around the house: a pen with its cap, an apple and a bowl of fruit (or any fruit and a picture of others), and an ice cube on a small plate.
 - Write three test sentences on three sticky notes: "A can cause B." "A is part of B." "A is a kind of B."
 - Make pair cards in one color, one pair per card: pollen and sneezing; flood and damage; practice and improvement; earthquake and tsunami; lens and camera; chapter and novel; petal and flower; keyboard and laptop; falcon and bird; trumpet and brass instrument; granite and rock; molar and tooth; enamel and tooth.

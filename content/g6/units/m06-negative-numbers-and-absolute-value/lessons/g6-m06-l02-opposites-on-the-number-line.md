@@ -10,8 +10,9 @@ In the last lesson your child used signs to show direction. Now the number line 
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m06-l02-cards-to-cut.pdf), or write them by hand.
 - Make a paper number line about 1 meter long from a strip of paper (or tape four sheets of printer paper end to end, short sides together). Mark 0 in the middle with a bold line, then 1 to 10 to the right and −1 to −10 to the left, each 5 cm apart, using a ruler.
 - Find a small hand mirror or a compact mirror that can stand on its edge (lean it against a mug).
 - Have 2 coins, a pencil and paper.

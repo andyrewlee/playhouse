@@ -22,7 +22,7 @@ tag=blue (a small mark in the corner); numbers (number cards, which a page may g
 Cards are printed in a mixed order, so a sheet never shows how a sort or an order comes out. The words
 are checked against the lesson's page (test_cards.py), so the two can't drift apart.
 """
-import argparse, glob, hashlib, os, random, re, sys
+import argparse, functools, glob, hashlib, os, random, re, sys
 from xml.sax.saxutils import escape
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -51,6 +51,7 @@ SIZES = [40, 34, 30, 26, 23, 20, 18, 16, 15, 14]
 NOTE = 8.5
 UNDER = re.compile(r"(?<!_)_([A-Za-z\d][^_]*)_(?!_)")
 BLANK = "[blank]"
+MARK = 10.0      # the room beside a mark in the corner
 
 
 class Bad(ValueError):
@@ -127,11 +128,13 @@ def shown(text):
     if re.fullmatch(r"[01689]*[69][01689]*", text):
         return f"_{text}_"
     if re.search(r"\d", text) and not re.search(r"[A-Za-z]{2}", text):
-        return re.sub(r"(?<=[\d)?]) - (?=[\d(?])", " \u2212 ", text).replace(" ", "\u00a0")
-    return text
+        return " // ".join(re.sub(r"(?<=[\d)?]) - (?=[\d(?])", " \u2212 ", z).replace(" ", "\u00a0") for z in text.split(" // "))
+    text = re.sub(r"(?<=\d) (?=\d+/\d)", "\u00a0", text)      # 3 1/2 stays together, and so does 2 ft
+    return re.sub(r"(?<=\d) (?=(?:ft|yd|mi|mm|cm|m|km|lb|oz|g|kg|mL|L)\b)", "\u00a0", text)
 
 
 def markup(text):
+    text = re.sub(r"(^|[\s(\"])'", "\\1\u2018", text)
     text = re.sub(r'(^|[\s(])"', "\\1\u201c", text).replace('"', "\u201d").replace("'", "\u2019")
     return UNDER.sub(r"<u>\1</u>", escape(text)).replace(" // ", "<br/>")
 
@@ -141,6 +144,7 @@ def para(text, size, bold=False):
                                                  leading=size * 1.28, alignment=TA_CENTER, textColor=R.INK))
 
 
+@functools.cache
 def fits(text, size, w, bold=False):
     """The text's height at this size, or None when a word is wider than the card."""
     if not text:
@@ -183,8 +187,9 @@ def plan(one, k=1.0):
         return 1, max(46, got[1] + 16), got[0], None
     cols = one["cols"] or (4 if longest <= 5 and len(fronts) > 6 and not pics else 3 if longest <= 24 else 2 if longest <= 230 else 1)
     extra = 62 if pics or one.get("tall") else 0
+    aside = MARK if one["tag"] and not one["tag"][0].isalpha() else 0
     for c in range(cols, 0, -1):
-        w = W / c - 2 * PAD
+        w = W / c - 2 * PAD - aside
         for h in [z * k for z in (78, 92, 110, 130, 155, 185, 225, 300)]:
             got = largest(fronts, w, h - 2 * PAD - (6 if one["tag"] else 0), SIZES)
             if got and (got[0] >= 20 or longest > 24 and got[0] >= 16):
@@ -226,7 +231,7 @@ def draw_card(c, one, card, x, top, w, h, size, back):
     if card["picture"] or one.get("tall"):
         draw_text(c, card["front"], size, x, top - 62, w, room - 62)
     else:
-        aside = 10 if one["tag"] and not one["tag"][0].isalpha() else 0      # clear of the mark in the corner
+        aside = MARK if one["tag"] and not one["tag"][0].isalpha() else 0      # clear of the mark in the corner
         draw_text(c, card["front"], size, x + aside, top, w - aside, room)
 
 
@@ -252,7 +257,7 @@ def best_scale(lesson, sets):
     best = None
     for k in (1.5, 1.35, 1.2, 1.1, 1.0, 0.94, 0.88, 0.82):
         try:
-            n = draw_pages(rl_canvas.Canvas(os.devnull, pagesize=R.letter), lesson, sets, k)
+            n = draw_pages(rl_canvas.Canvas(os.devnull, pagesize=R.letter), lesson, sets, k, dry=True)
         except Bad:
             if k == 1.0:
                 raise
@@ -262,8 +267,8 @@ def best_scale(lesson, sets):
     return best[1]
 
 
-def draw_pages(c, lesson, sets, scale):
-    """Draws the sheet and gives its number of pages."""
+def draw_pages(c, lesson, sets, scale, dry=False):
+    """Draws the sheet and gives its number of pages. A dry run only counts them."""
     pages, y = 0, None
     title = f"{NAMES[lesson['level']]} · {lesson['title']}"
 
@@ -301,7 +306,7 @@ def draw_pages(c, lesson, sets, scale):
             if y - h < FOOT:
                 new_page()
                 y -= draw_strip(c, strip_lines(one, True), y)
-            for k, card in enumerate(row):
+            for k, card in enumerate([] if dry else row):
                 draw_card(c, one, card, X0 + k * w, y, w, h, size, back)
             y -= h
         y -= 10

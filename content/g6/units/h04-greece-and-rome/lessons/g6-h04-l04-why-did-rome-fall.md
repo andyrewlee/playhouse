@@ -18,8 +18,9 @@ A good argument in history has a **claim**, the best evidence, a reason why this
 
 ## Prep
 
-About 10 minutes.
+About 6 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-h04-l04-cards-to-cut.pdf), or write them by hand.
 - Six cause cards from Day 1, Step 4.
 - 20 coins or beans, 9 slips marked *province*, 6 toy soldiers or buttons for armies, a die.
 - Eight date cards from Step 2.

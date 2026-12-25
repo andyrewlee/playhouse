@@ -10,8 +10,9 @@ Your child will interpret figures of speech in context, with a focus on personif
 
 ## Prep
 
-About 10 minutes.
+About 5 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-l02-l05-cards-to-cut.pdf), or write them by hand.
 - Find something in the house that makes a human-sounding noise: a creaky door or cupboard, a squeaky chair, a dripping tap, a humming fridge or a kettle.
 - Write these on index cards, one per card: "The wind whispered through the pine trees." "The old floorboards groaned under Grandpa's heavy boots." "After two weeks of rain, the sun smiled down on our picnic." "The sun glared down on the road crew, who had no shade all afternoon." "The alarm clock screamed at six in the morning." "The lake was as smooth as glass." "After the fire drill, the classroom was a zoo." "My backpack weighs a ton."
 - Copy this paragraph onto paper: *Winter crept into the valley on silent feet. It breathed frost onto every window and wrapped its cold arms around the farmhouse. By morning the river had stopped talking; it lay frozen and still under the gray sky. Only the chimney kept working, puffing out smoke like it had somewhere to be.*

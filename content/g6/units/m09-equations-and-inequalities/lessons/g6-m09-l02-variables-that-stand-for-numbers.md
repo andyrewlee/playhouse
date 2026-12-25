@@ -10,8 +10,9 @@ In the last lesson your child tested values in sentences someone else wrote. Now
 
 ## Prep
 
-About 10 minutes.
+About 6 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m09-l02-cards-to-cut.pdf), or write them by hand.
 - A paper plate and about 10 dry beans or cereal pieces to be pizza toppings.
 - A pizza sign on paper: "Large cheese pizza $12. Each topping $1.50."
 - A card that says "Wanjiru's pizza cost $18."

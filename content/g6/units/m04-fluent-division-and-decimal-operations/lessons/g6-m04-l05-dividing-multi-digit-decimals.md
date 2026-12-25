@@ -10,8 +10,9 @@ This lesson brings the whole unit together: it is the long division from lessons
 
 ## Prep
 
-About 5 minutes.
+About 3 minutes if you print the cards, 5 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m04-l05-cards-to-cut.pdf), or write them by hand.
 - Gather coins: at least 15 nickels and 12 dimes, from a coin jar or a wallet.
 - Put grid paper, a pencil and the four-steps sticky note on the table, plus 5 envelopes or sticky notes for sharing.
 - On scrap paper, write four divisions in a 2 by 2 square: 6 ÷ 2, 60 ÷ 20, 0.6 ÷ 0.2 and 6 ÷ 0.2.

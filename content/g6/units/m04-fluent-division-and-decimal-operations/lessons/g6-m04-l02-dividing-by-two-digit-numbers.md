@@ -10,8 +10,9 @@ The four steps are the same as in the last lesson, but nobody knows the multiple
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m04-l02-cards-to-cut.pdf), or write them by hand.
 - Count out 100 dried beans (or pieces of dry pasta) into a bowl, and set out a muffin tin or 8 small cups. Each cup is a van that seats 14.
 - Cut a long strip of paper, about 3 cm wide, for a ladder of multiples.
 - Put grid paper, a pencil and last lesson's four-steps sticky note on the table.

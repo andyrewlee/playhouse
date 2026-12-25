@@ -10,8 +10,9 @@ In grade 5 your child backed up reasons with facts. Grade 6 asks for evidence fr
 
 ## Prep
 
-About 30 minutes.
+About 25 minutes if you print the cards, 30 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-w01-l02-cards-to-cut.pdf), or write them by hand.
 - Print Ridgeview Middle School Should Start at 8:30 (below) in large type. It's on the practice page, paragraphs numbered.
 - Grab a food package with a claim on the front: a cereal box, juice bottle or granola bar wrapper.
 - Write the four source questions on an index card: Who wrote it? How do they know? Why did they publish it? When was it published?

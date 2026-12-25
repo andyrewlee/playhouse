@@ -1,0 +1,30 @@
+# Two ads | cols=1
+Ad A: "Cozy studio with a charming city view. Lively neighborhood!"
+Ad B: "Cramped studio. Window faces a brick wall. Noisy street."
+# Labels for the tape
+Negative
+Neutral
+Positive
+# Words from the story | cols=4
+cramped
+cozy
+closet
+wailed
+snarled
+drifted
+hum
+loud
+alive
+glittering
+# Moods for the game | tag=mood cols=4
+lonely
+cheerful
+spooky
+angry
+# Plain sentences for the game | tag=game
+The dog walked down the street.
+Rain fell on the roof.
++ She opened the door.
++ The bus came around the corner.
++ He put the box on the table.
++ They looked at the house.

@@ -10,8 +10,9 @@ Your child knows two measures of center and three of variation. The last skill i
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m13-l06-cards-to-cut.pdf), or write them by hand.
 - Write on index cards: "Allowances in dollars, 10 kids: 5, 5, 6, 8, 8, 10, 10, 10, 12, 56" and "Points in 8 basketball games: 46, 48, 49, 49, 51, 51, 52, 54".
 - A tape measure at least 8 feet long, laid flat on the floor and held down with masking tape at the ends. 1 inch stands for 1 dollar.
 - 10 coins and a sticky note for each allowance, so you can write the amount and stick it beside its coin.

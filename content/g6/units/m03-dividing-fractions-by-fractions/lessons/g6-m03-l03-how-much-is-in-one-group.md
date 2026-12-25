@@ -12,6 +12,7 @@ Whole-number division has two meanings: 12 ÷ 3 asks how many 3s are in 12, or h
 
 About 15 minutes, most of it making the mystery jar.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m03-l03-cards-to-cut.pdf), or write them by hand.
 - Make the mystery jar. Run masking tape up the side of a straight-sided clear jar. Pour in exactly 3/4 cup of water and mark the level. Mark the point halfway between the bottom and that line, then measure that same distance once more above the line and mark it. The tape now shows 3 equal parts, and the water fills 2. Leave the water in.
 - Set out a 1/4 cup measure, a tablespoon, a jug of water and a towel. (1/8 cup is 2 tablespoons.)
 - Cut 3 paper strips, each 24 centimeters long, for tape diagrams.

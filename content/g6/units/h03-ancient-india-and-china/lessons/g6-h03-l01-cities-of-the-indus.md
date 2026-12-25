@@ -16,8 +16,9 @@ So this is the best place in ancient history to learn an honest habit: saying "w
 
 ## Prep
 
-About 10 minutes.
+About 7 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-h03-l01-cards-to-cut.pdf), or write them by hand.
 - Write a short message in made-up signs, one sign for each word, such as "Please feed the brown cat today." Don't keep a key within sight.
 - Copy the eight evidence cards from Day 1, Step 2.
 - A ruler, scissors and some cardboard. A brick or a box, if you have one handy.

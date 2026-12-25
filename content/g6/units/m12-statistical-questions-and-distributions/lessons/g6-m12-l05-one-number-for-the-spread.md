@@ -10,8 +10,9 @@ A center alone never tells the whole story. In one town with a mean high of 70 y
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m12-l05-cards-to-cut.pdf), or write them by hand.
 - A pair of socks rolled into a ball (or a beanbag).
 - Masking tape: a throw line on the floor, and a target line 8 feet (96 inches) away.
 - A tape measure.

@@ -10,8 +10,9 @@ Context and word parts give a smart guess, but some words need more. Grade 6 boo
 
 ## Prep
 
-About 12 minutes.
+About 4 minutes if you print the cards, 12 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-l02-l03-cards-to-cut.pdf), or write them by hand.
 - Copy this entry onto an index card: **con·duct** 1. (KON-dukt) *noun:* the way a person behaves. *The team was praised for its good conduct.* 2. (kuhn-DUKT) *verb:* to lead or direct. *She will conduct the school orchestra.* 3. (kuhn-DUKT) *verb:* to let heat or electricity pass through. *Metals conduct heat well.* 4. (kuhn-DUKT) *verb:* to carry out or do. *We will conduct a survey of our neighbors.*
 - Copy this entry onto a second card: **min·ute** 1. (MIN-it) *noun:* a unit of time equal to sixty seconds. *Wait one minute.* 2. (my-NOOT) *adjective:* extremely small. *A minute crack let the water drip out.*
 - Copy this thesaurus entry onto a third card: **important** (adjective): significant (having a big effect or meaning), essential (absolutely needed), major (bigger or more serious than others), crucial (deciding whether something succeeds or fails), valuable (worth a lot), prominent (well known and easy to notice)

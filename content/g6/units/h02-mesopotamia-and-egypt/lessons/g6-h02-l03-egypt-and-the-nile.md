@@ -18,8 +18,9 @@ Place shaped belief as well. Hot, dry sand can preserve a body for thousands of 
 
 ## Prep
 
-About 10 minutes.
+About 7 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-h02-l03-cards-to-cut.pdf), or write them by hand.
 - Graph paper, or draw a square of 10 by 10 boxes.
 - 10 slips of paper for flood cards: 5 say *good, harvest 6*; 3 say *too low, harvest 2*; 2 say *too high, harvest 3*.
 - 30 beans or buttons for grain and a small bowl for the storehouse.

@@ -10,8 +10,9 @@ This lesson pulls the unit together: with clear pronouns, standard English, punc
 
 ## Prep
 
-About 10 minutes.
+About 7 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-l01-l07-cards-to-cut.pdf), or write them by hand.
 - Copy or print the article The Lens That Lit the Coast from the reading passage below. It's on the practice page, paragraphs numbered.
 - Write this museum sign draft on lined paper for Step 1: "Fresnel was a scientist. He was French. He studied light. The old lighthouse lamps were kind of lame. They used mirrors. A lot of light got wasted. Fresnel had an idea. It was super cool, honestly. He used rings of glass. The light got way brighter."
 - On paper strips, one per strip, write two short sentences for Step 4: "The fog rolled in." "The keeper lit the lamp."

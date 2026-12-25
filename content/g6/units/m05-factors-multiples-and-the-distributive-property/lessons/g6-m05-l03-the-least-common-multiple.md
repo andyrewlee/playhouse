@@ -10,8 +10,9 @@ The LCM is the first place two counting patterns meet. Your child used it in gra
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m05-l03-cards-to-cut.pdf), or write them by hand.
 - On a wall calendar or a printed month page, pretend today is the 1st. Put a penny on every 4th day after it (the 5th, 9th, 13th, 17th, 21st, 25th and 29th) and a dime on every 6th day (the 7th, 13th, 19th, 25th and 31st, or skip the 31st in a shorter month).
 - Tape paper into a long strip and draw a number line from 0 to 54 with a tick at every whole number (1 centimeter per number works well).
 - For the game, write each number from 2 to 12 on two index cards (22 cards). Two more index cards and a pencil let each player write a secret number for Clap and Stomp.

@@ -12,6 +12,7 @@ A plan with good headings is a skeleton; this lesson puts muscle on it. Grade 6 
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-w01-l05-cards-to-cut.pdf), or write them by hand.
 - Print both of Kai's drafts (below) in large type. They're on the practice page, paragraphs numbered.
 - Set a metal spoon by the table for tapping.
 - Write five labels on index cards: Fact, Definition, Concrete detail, Example, Quotation.

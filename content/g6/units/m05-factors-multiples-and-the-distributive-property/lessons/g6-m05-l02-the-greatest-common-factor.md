@@ -10,8 +10,9 @@ The GCF is the biggest piece two numbers have in common. Your child has already 
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m05-l02-cards-to-cut.pdf), or write them by hand.
 - Count 30 dry beans into one bowl and 42 pieces of dry pasta into another. Beans are the "crackers" and pasta the "grapes" for Step 1. Set 6 small cups beside them.
 - On grid paper, draw a rectangle 18 squares long and 12 squares wide. Cut three paper squares the size of 3 by 3, 4 by 4 and 6 by 6 grid squares.
 - For the game, write these numbers on index cards, one per card: 12, 14, 15, 16, 18, 20, 21, 24, 25, 27, 28, 30, 32, 35, 36, 40, 42, 45, 48.

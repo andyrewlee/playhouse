@@ -10,8 +10,9 @@ In grade 5 your child found clues right beside a word, after signal words like b
 
 ## Prep
 
-About 10 minutes.
+About 6 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-l02-l01-cards-to-cut.pdf), or write them by hand.
 - Write a pretend postcard on an index card: "Greetings from the coast! The ferry ride was so choppy that the whole boat tipped up and down, two people got seasick, and my cocoa sloshed all over my lap. Next time I'm taking the bridge." Cover choppy with a sticky note.
 - In a chapter book your child is reading, cover four harder words on one page with small sticky notes. Pick words whose clue is in a nearby sentence.
 - On two index cards, write and underline: "Mrs. Ortiz's garden had been **parched** all August. The soil cracked, the leaves curled, and the tomatoes shriveled on the vine. When rain finally came, the plants seemed to sigh with relief." and "At first the new student seemed **aloof**. She sat alone at lunch, didn't answer when people said hello, and kept her eyes on her book. Later we learned she was just nervous and missed her old school."

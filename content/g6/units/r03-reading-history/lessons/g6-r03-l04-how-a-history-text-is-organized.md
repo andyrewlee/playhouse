@@ -10,8 +10,9 @@ History writers don't just list facts; they arrange them to answer a question. A
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-r03-l04-cards-to-cut.pdf), or write them by hand.
 - Read the article yourself once. (4 min)
 - Copy or print it in large type. It's on the practice page, paragraphs numbered. (2 min)
 - Highlighters or colored pencils in three colors (yellow, blue and pink are ideal), a timer, a pad of sticky notes and a large sheet of paper. (2 min)

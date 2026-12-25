@@ -10,8 +10,9 @@ Grade 5 swapped vague words for concrete ones and added sensory details. Grade 6
 
 ## Prep
 
-About 6 minutes.
+About 5 minutes if you print the cards, 6 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-w02-l03-cards-to-cut.pdf), or write them by hand.
 - In a paper bag, put 4 or 5 kitchen things with strong smells, sounds or textures: a lemon, a zip bag of dry rice, a cinnamon stick, a sponge and a jar of coins work well. Keep a lemon or an orange of your own hidden for Step 1.
 - Have Blackout, The Bridge Test and the unit story draft ready.
 - Set up a quick write notebook, a calendar page, a timer, lined paper, a pencil and a colored pencil.

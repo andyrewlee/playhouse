@@ -12,6 +12,7 @@ Every polygon, from a kite to a floor plan, can be cut into triangles. In the ne
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m11-l02-cards-to-cut.pdf), or write them by hand.
 - On grid paper, draw a right triangle with legs of 8 squares and 6 squares. Leave the rest of the rectangle around it blank for now.
 - Cut a sheet of plain paper into a rectangle about 8 inches by 6 inches (trim a letter-size sheet), for cutting in half.
 - On plain paper, draw an acute triangle (every angle is smaller than a square corner) with a base of 10 cm and a height of 7 cm (put the top corner above a point 3 cm from the left end of the base). Stack two sheets and cut, so you have two copies.

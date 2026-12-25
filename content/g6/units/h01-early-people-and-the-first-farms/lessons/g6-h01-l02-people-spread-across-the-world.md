@@ -20,6 +20,7 @@ How and when people first came to the Americas is one of the liveliest arguments
 
 About 15 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-h01-l02-cards-to-cut.pdf), or write them by hand.
 - A clear baking dish, modeling clay or play dough, a jug of water, a spoon and an empty cup.
 - A world map to draw on: print one, or trace one from a screen. A globe helps too.
 - Copy the seven place cards from Day 1, Step 3 onto slips.

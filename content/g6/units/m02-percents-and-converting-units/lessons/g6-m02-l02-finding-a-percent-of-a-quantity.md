@@ -10,8 +10,9 @@ Last lesson your child learned what a percent is. Now they use it: "15% off", "a
 
 ## Prep
 
-About 10 minutes.
+About 7 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m02-l02-cards-to-cut.pdf), or write them by hand.
 - A bowl of 60 dried beans (or pasta pieces, or cereal), plus about 30 more in a cup.
 - Four index cards for the hook: "50% of 30", "30% of 50", "10% of 150", "25% of 80".
 - A strip of paper about 60 cm long (two sheets taped end to end works), with a line drawn along each long edge.

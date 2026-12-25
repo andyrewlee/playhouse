@@ -12,6 +12,7 @@ The last two lessons were about the plane itself: quadrants, signs and reflectio
 
 About 15 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m07-l03-cards-to-cut.pdf), or write them by hand.
 - Make a tabletop town: on a flattened cardboard box, a poster board or four sheets of paper taped together, draw two axes from −6 to 6 with squares about 1 1/4 inches (3 cm) wide, or wider if your box is big enough. Put sticky notes at the ends: E at the right, W at the left, N at the top and S at the bottom.
 - Gather 6 small household objects to stand in for buildings: a salt shaker for town hall, plus things like a book, a cup, a box of tea, a spool of thread and a block. A toy car.
 - Graph paper with axes from −8 to 8, a ruler, colored pencils and a pencil.

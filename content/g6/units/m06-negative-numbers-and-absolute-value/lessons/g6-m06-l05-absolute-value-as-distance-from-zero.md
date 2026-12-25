@@ -12,6 +12,7 @@ A negative number carries two pieces of information: a direction (the sign) and 
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m06-l05-cards-to-cut.pdf), or write them by hand.
 - Tape a number line on the floor from −10 to 10, with marks about 10 cm apart, or use the paper number line from earlier lessons.
 - Cut a piece of string a little longer than half the line, and have a marker or a clothespin to pinch it at a length.
 - Write two story cards: "Kwame's balance: −40 dollars" and "Badwater Basin, Death Valley: −282 feet".

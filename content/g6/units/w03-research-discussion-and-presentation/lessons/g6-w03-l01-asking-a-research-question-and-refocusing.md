@@ -10,8 +10,9 @@ In grade 5 your child gathered from several sources on a topic. Grade 6 research
 
 ## Prep
 
-About 15 minutes.
+About 12 minutes if you print the cards, 15 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-w03-l01-cards-to-cut.pdf), or write them by hand.
 - Print or copy the three sources below (Harvesting Ice, The Icebox: A Cold Cupboard and Talking with Grandpa Walt) in large type. They're on the practice page, paragraphs numbered.
 - Pour a small glass of milk and set it on the counter, away from the fridge.
 - Set out three bowls. Label sticky notes "Too big", "Too small" and "Just right" and stick one on each bowl.

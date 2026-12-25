@@ -10,8 +10,9 @@ The last lesson changed one unit into another. This lesson finishes the grade 6 
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m02-l05-cards-to-cut.pdf), or write them by hand.
 - With painter's tape, mark a straight 10-meter path in a hallway, driveway or sidewalk (about 33 feet), measured with a tape measure.
 - Tape a square on the floor 3 feet on each side (1 square yard). Keep the roll of tape and a 12-inch ruler next to it.
 - A stopwatch or phone timer, paper, a pencil and a calculator.
@@ -31,7 +32,7 @@ About 10 minutes.
 
 **Do:** Say it with total confidence, writing as you go: 60 × 30 = 1,800.
 
-**Say:** "Grandma's house is 30 minutes away, and we drive at 60 miles per hour. 60 times 30 is 1,800. So Grandma lives 1,800 miles away. We'd better pack a lot of snacks!"
+**Say:** "Pretend Grandma's house is 30 minutes away, and we drive at 60 miles per hour. 60 times 30 is 1,800. So Grandma lives 1,800 miles away. We'd better pack a lot of snacks!"
 
 **Your child:** Usually laughter, then "That's way too far!" Ask "I multiplied the speed by the time. What did I do wrong?" Many children can feel it's wrong but can't say why yet. Say "Let's find out. We'll come back to Grandma."
 

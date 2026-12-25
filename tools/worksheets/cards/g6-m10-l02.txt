@@ -1,0 +1,11 @@
+# Rules for the game | cols=4
+y = 2x
+y = 3x
+y = 4x
+y = 6x
+y = x + 2
+y = x + 4
+y = x + 6
+y = 12 − x
+# Cards for the rule box: numbers go in and come out | cols=5
+[blank] *20

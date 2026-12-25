@@ -18,8 +18,9 @@ Think of a detective. Bubbles, a color change, heat or cold with no stove, a new
 
 ## Prep
 
-About 10 minutes, plus one step two days ahead.
+About 9 minutes if you print the cards, 10 if you write them, plus one step two days ahead.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-s02-l01-cards-to-cut.pdf), or write them by hand.
 - **Two days ahead:** **Adult only:** with gloves on, pull apart a plain steel wool pad (no soap), because it can leave splinters. Keep it away from batteries, sparks and flames: steel wool can catch fire, even when it's wet. Dip half in vinegar, shake it off and leave it on a plate. Keep the other half dry.
 - Baking soda, white vinegar, sugar, salt, water and food coloring (blue and yellow).
 - A small bottle of plain soda water, freshly opened.

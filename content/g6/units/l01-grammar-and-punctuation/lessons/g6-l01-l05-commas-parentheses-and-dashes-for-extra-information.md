@@ -12,8 +12,9 @@ Middle school writing packs more into each sentence, and these marks tell the re
 
 ## Prep
 
-About 10 minutes.
+About 5 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-l01-l05-cards-to-cut.pdf), or write them by hand.
 - On a folded index card, write a birthday card message for Step 1: "To my grandson who plays the trumpet: happy 12th birthday! Love, Grandma"
 - Set four mugs on the table, one with a chip, a sticker or a stain your child can spot. Keep a dish towel nearby.
 - Write these sentences on paper strips, one per strip, with no commas: "Ms. Abernathy our coach blew the whistle." "Students who finish early may read quietly." "Mount Everest which is the tallest mountain above sea level sits on the border of Nepal and China." "The dog that bit the mail carrier lives on our street." "My grandfather a retired pilot still loves airports."

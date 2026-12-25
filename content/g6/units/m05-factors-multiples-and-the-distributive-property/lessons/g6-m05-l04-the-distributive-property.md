@@ -10,8 +10,9 @@ Your child has used this idea since grade 3, when they split 7 × 8 into 7 × 5 
 
 ## Prep
 
-About 10 minutes.
+About 6 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m05-l04-cards-to-cut.pdf), or write them by hand.
 - Gather 14 dimes and 21 pennies. If you are short, cut paper slips and write 10¢ or 1¢ on each.
 - Have grid paper, colored pencils in two colors, scissors, tape, paper and a pencil.
 - For the game, write these on index cards, one per card: 3 × 42, 5 × 23, 7 × 19, 4 × 65, 9 × 21, 6 × 99, 8 × 51, 4 × 98, 6 × 35, 3 × 199.

@@ -10,8 +10,9 @@ In grade 5 your child found volumes by packing boxes with unit cubes and learned
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m11-l06-cards-to-cut.pdf), or write them by hand.
 - Gather about 30 dice, sugar cubes or same-size building blocks. In this lesson each one stands for a cube 1/2 inch on every edge.
 - Write on index cards: "This whole cube is 1 inch on every edge"; "1 1/2 in by 1 in by 2 1/2 in"; "2 1/2 ft by 1 1/2 ft by 2 ft"; "Garden bed: 4 ft by 2 1/2 ft, 15 cubic ft of soil."
 - A deck of playing cards, a small box such as a tea box, a ruler marked in half inches, grid paper, colored pencils, a pencil.

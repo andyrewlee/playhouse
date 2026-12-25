@@ -12,6 +12,7 @@ Real life often hands you the part and the percent and hides the whole: "I've sa
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m02-l03-cards-to-cut.pdf), or write them by hand.
 - A piece of string, yarn or ribbon exactly 40 inches long, and a kitchen towel. Before your child comes to the table, lay the string under the towel with exactly 12 inches poking out.
 - A strip of paper cut to exactly 12 inches, a ruler or tape measure, and a pencil you can use to mark the table edge (or a few small sticky notes).
 - Write on index cards: "9 is 25% of what?", "$45 is 75% of the price", "60 is 120% of what?", and three find-the-part cards: "What is 20% of 50?", "What is 75% of 40?", "What is 10% of 90?"

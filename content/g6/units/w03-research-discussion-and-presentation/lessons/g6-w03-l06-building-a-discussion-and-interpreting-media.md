@@ -12,6 +12,7 @@ In grade 5 your child summarized information from talks, tables and maps. Grade 
 
 About 15 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-w03-l06-cards-to-cut.pdf), or write them by hand.
 - Read Where Did the Stars Go? to yourself once so you can read it aloud in two voices, the host and the guest. Don't show the transcript yet.
 - Copy the table Stars Counted in Orion onto a sheet of paper, and fold it so it stays hidden until Step 4.
 - An LED flashlight that can stand on its end (LEDs stay cool), a white paper or foam cup that fits over its head, and a metal mixing bowl or a bowl lined with foil. Test it in a dark room: stand the flashlight on the table pointing up, with the cup upside down over it, and the ceiling lights up. Hold the bowl upside down just above the cup, and the ceiling goes dark while the table around the light stays lit.

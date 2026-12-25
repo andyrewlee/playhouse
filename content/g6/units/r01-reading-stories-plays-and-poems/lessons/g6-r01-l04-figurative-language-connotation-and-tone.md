@@ -10,8 +10,9 @@ In grade 5 your child explained similes and metaphors. Grade 6 asks why the auth
 
 ## Prep
 
-About 12 minutes.
+About 9 minutes if you print the cards, 12 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-r01-l04-cards-to-cut.pdf), or write them by hand.
 - Read Twelve Floors Up yourself once. Circle three words you think were chosen with care. (5 min)
 - Print the story in large type. It's on the practice page, paragraphs numbered. (2 min)
 - Write two apartment ads on one index card each. Ad A: "Cozy studio with a charming city view. Lively neighborhood!" Ad B: "Cramped studio. Window faces a brick wall. Noisy street." (2 min)

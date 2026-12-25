@@ -10,8 +10,9 @@ The last lesson undid addition with subtraction. This lesson undoes multiplicati
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m09-l04-cards-to-cut.pdf), or write them by hand.
 - A 1/4-cup measure, a 1/2-cup measure, a 2-cup liquid measuring cup (or any jar marked at 2 cups) and about 3 cups of dry rice or lentils in a bowl. A tray or baking sheet underneath catches spills.
 - A long paper strip for tape diagrams, and a pencil to fold and mark it.
 - Two cards: "The park loop is 0.4 kilometer. How many laps make 2 kilometers?" and "Grapes cost $2.40 a pound. Mei paid $6."

@@ -20,8 +20,9 @@ Ancient Indian society was ranked by birth, and religion was used to defend that
 
 ## Prep
 
-About 10 minutes.
+About 5 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-h03-l02-cards-to-cut.pdf), or write them by hand.
 - Copy the 12 statements in Day 1, Step 2 onto slips.
 - Make three large circles of string, or draw two that overlap.
 - A map of India, on paper or a screen.

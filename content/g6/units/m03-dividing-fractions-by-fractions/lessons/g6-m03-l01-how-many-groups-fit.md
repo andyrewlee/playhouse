@@ -10,8 +10,9 @@ In grade 5 your child found that 4 ÷ (1/5) = 20 because 20 fifths fit in 4. Gra
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m03-l01-cards-to-cut.pdf), or write them by hand.
 - Measure 3 cups of dry rice into a big mixing bowl. Next to it put a 1/4 cup measure, a 1 cup measure with a 3/4 line (or a 3/4 cup measure) and an empty bowl.
 - Cut 3 paper strips, each 24 centimeters long, and mark them in fourths (a line every 6 centimeters). Cut 2 more strips and leave them blank.
 - On a sheet of paper, write three equations for the last step: 3 ÷ (3/4) = 4, (3/4) ÷ 3 = 1/4 and 3 × (3/4) = 2 1/4.

@@ -10,8 +10,9 @@ To talk about an expression, change it or check it, your child needs names for i
 
 ## Prep
 
-About 10 minutes.
+About 7 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m08-l04-cards-to-cut.pdf), or write them by hand.
 - On a sheet of paper, write the scoring rule for a basketball game: Points = 2t + 3h + f.
 - Cut 4 long strips of paper (about 2 inches by 11 inches). Write one expression on each in big letters with wide spaces: 2t + 3h + f, 25 + 10g, 4a − b, 5(n + 2) + 3n.
 - Write on index cards: 2(8 + 7), 3 + 4 × 2, (n + 6)/3, 7xy, 4(m + 6), y + 9.

@@ -10,8 +10,9 @@ A list of numbers is hard to read. Drawn as a dot plot, the same numbers show a 
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m12-l02-cards-to-cut.pdf), or write them by hand.
 - A 30-centimeter ruler (a 12-inch school ruler with centimeters on one edge).
 - A long strip of paper (tape two sheets end to end) with a number line from 0 to 30, a mark every centimeter and a number every 5.
 - About 20 coins or dried beans for dots, and a marker.

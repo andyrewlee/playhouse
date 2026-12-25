@@ -10,8 +10,9 @@ This lesson puts the whole unit together: prime factorization finds the GCF, the
 
 ## Prep
 
-About 10 minutes.
+About 7 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m05-l05-cards-to-cut.pdf), or write them by hand.
 - Write four cards for the opening: 2 × (18 + 4), 4 × (9 + 2), 1 × (36 + 8) and 44.
 - Count 12 dry beans and 18 pieces of dry pasta, and set out 6 small cups.
 - Write Mia's work on a card: 24 + 36 = 6 × (4 + 6).

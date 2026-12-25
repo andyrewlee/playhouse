@@ -10,8 +10,9 @@ Most real divisions don't come out even, and the leftover is where the most comm
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m03-l02-cards-to-cut.pdf), or write them by hand.
 - Measure 2 cups of dry rice into a bowl. Set out the 1 cup measure with fraction lines (or a 3/4 cup measure), a 1/4 cup measure, a 1/2 cup measure and a second bowl.
 - Mark a clear glass at 1/4, 2/4 and 3/4 cup: pour in water 1/4 cup at a time and mark each level. Pour it out and dry the glass.
 - Cut 4 paper strips, each 24 centimeters long. Mark two in fourths (every 6 centimeters) and two in twelfths (every 2 centimeters).

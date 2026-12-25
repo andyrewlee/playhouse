@@ -10,8 +10,9 @@ Pronouns are shortcuts, and a shortcut only works if the reader knows where it l
 
 ## Prep
 
-About 10 minutes.
+About 6 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-l01-l03-cards-to-cut.pdf), or write them by hand.
 - On the kitchen counter, set a mug and a drinking glass side by side, with a spoon. Stick a note on the counter: "Put the spoon in the mug and wash it."
 - Gather for Step 2: a book, a shoebox, a sock and a cereal box.
 - Draw a person chart on paper with three rows: First person (I, me, my, we, us, our), Second person (you, your), Third person (he, him, his, she, her, it, its, they, them, their, one).

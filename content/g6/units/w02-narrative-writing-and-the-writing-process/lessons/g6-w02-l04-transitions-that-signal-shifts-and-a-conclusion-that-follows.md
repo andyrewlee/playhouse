@@ -10,8 +10,9 @@ Grade 6 stories jump back to a memory, forward to that night or across town, and
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-w02-l04-cards-to-cut.pdf), or write them by hand.
 - Find one old photo of yourself as a child, or any family photo from years ago.
 - Cut index cards in half to make 15 small cards, and write five transitions for each of three jobs, in three marker colors, with O, T or P in the corner. O, order of events: first, a second later, as soon as the bell rang, by the time we got there, the next morning. T, shifts in time: when I was six, years earlier, back then, back in the present, three years later. P, shifts in place: across town, meanwhile at the school, upstairs, back in the kitchen, at the same moment in the gym.
 - Lay the string from lesson 1 in a straight line on the floor, with a sticky note saying "Today" at one end.

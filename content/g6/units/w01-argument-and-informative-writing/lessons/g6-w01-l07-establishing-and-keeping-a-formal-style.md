@@ -10,8 +10,9 @@ Formal style is new in grade 6 and shows up in reports, lab write-ups, letters t
 
 ## Prep
 
-About 15 minutes.
+About 8 minutes if you print the cards, 15 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-w01-l07-cards-to-cut.pdf), or write them by hand.
 - Print both of Nia's drafts (below) in large type. They're on the practice page, paragraphs numbered.
 - On four index cards, write four ways to ask for the same thing. A text to a friend: "can u drive me 2 the library??" A note to Grandma: "Dear Grandma, could you take me to the library on Saturday? Love, me." An email: "Dear Ms. Reyes, I am writing to ask whether the library could stay open until 8 p.m. on Saturdays." A sticky note to a sibling: "Library. Saturday. You're driving."
 - Write the formal style checklist on an index card: 1. No slang or filler (basically, like, totally). 2. No contractions. 3. No text-speak, emoji, ALL CAPS or extra punctuation. 4. Precise numbers instead of exaggeration (literally, forever, tons). 5. A respectful tone, no "you guys." 6. Evidence, not feelings (no "trust me"). 7. In informative writing, no opinions or chatty questions.

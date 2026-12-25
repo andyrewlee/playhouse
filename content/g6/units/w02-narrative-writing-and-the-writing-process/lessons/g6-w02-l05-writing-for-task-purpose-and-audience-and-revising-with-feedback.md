@@ -10,8 +10,9 @@ Grade 5 used TAP (task, audience and purpose) and a praise, a question and a pol
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-w02-l05-cards-to-cut.pdf), or write them by hand.
 - Gather four real pieces of writing from around the house: a letter or bill from a company or school, a birthday or thank-you card, a text message on your phone, and a recipe card or appliance manual.
 - Make a TAP card: an index card with four lines labeled Task, Audience, Purpose and Style.
 - Make an editing checklist on a second card: 1. Capitals. 2. Usage (I and me, your and you're). 3. Punctuation. 4. Spelling. 5. Complete sentences.

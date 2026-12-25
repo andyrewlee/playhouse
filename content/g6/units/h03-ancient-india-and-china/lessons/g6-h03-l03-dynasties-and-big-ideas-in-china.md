@@ -18,8 +18,9 @@ Qin chose Legalism and conquered the rest. Its king became the First Emperor. He
 
 ## Prep
 
-About 15 minutes.
+About 9 minutes if you print the cards, 15 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-h03-l03-cards-to-cut.pdf), or write them by hand.
 - A string or tape 1 m long, 4 sticky notes, a ruler.
 - Copy the nine sayings from Day 1, Step 3 onto slips and mix them.
 - Copy the *kept or changed* table from Step 4, with the last column empty.

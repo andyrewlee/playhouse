@@ -10,8 +10,9 @@ Equivalent expressions are the heart of algebra. Every time your child simplifie
 
 ## Prep
 
-About 10 minutes.
+About 7 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m08-l06-cards-to-cut.pdf), or write them by hand.
 - 8 small paper cups (or mugs and bowls), about 30 dry beans, and 4 sandwich bags.
 - Grid paper and colored pencils in two colors.
 - Write on index cards: 2(x + 3), 2x + 3, 2x + 6, x², x.

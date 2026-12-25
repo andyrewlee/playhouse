@@ -10,8 +10,9 @@ Middle school science and history texts are full of new words and familiar words
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-r02-l04-cards-to-cut.pdf), or write them by hand.
 - Read How GPS Knows Where You Are once, and print it in large type. It's on the practice page, paragraphs numbered.
 - Write four words on an index card: heartbeat, orbit, broadcast, spy on.
 - Three cups (the "satellites"), a ball of string or a tape measure, and a hallway or room with some open floor.

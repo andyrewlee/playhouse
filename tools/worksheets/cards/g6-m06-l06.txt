@@ -1,0 +1,41 @@
+# IOU slips | cols=4
+I owe 10 dollars *12
+# Balance cards
+−40 dollars
+−20 dollars
+−70 dollars
+−120 dollars
+30 dollars
+# Statements
+It is colder today than yesterday
+The debt is greater than 30 dollars
+The balance dropped below −30 dollars
+The diver is more than 20 meters below the surface
+The basement is lower than the garage
+The submarine is deeper than the shipwreck
+# Labels | cols=2
+Where is it? (order)
+How far from 0? (absolute value)
+# Balances for the game | numbers tag=game cols=4
+−150
+−120
+−90
+−75
+−60
+−45
+−30
+−20
+−10
+−5
+0
+10
+20
+35
+45
+50
+# Calls for the game | tag=call
+lowest balance *2
+highest balance *2
+biggest debt *2
+smallest debt *2
+closest to 0 *2

@@ -12,6 +12,7 @@ The range uses only the two most extreme values, so one strange value can make a
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m13-l03-cards-to-cut.pdf), or write them by hand.
 - A 30 cm ruler (a wooden or plastic school ruler works best).
 - A score sheet: two columns headed "Your catches (cm)" and "My catches (cm)", with 9 numbered rows.
 - 18 small sticky notes and a long paper strip with a number line from 0 to 30, a mark at every whole number and a label every 5.

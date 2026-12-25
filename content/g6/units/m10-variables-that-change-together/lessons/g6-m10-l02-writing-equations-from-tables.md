@@ -10,8 +10,9 @@ A table is often the first thing you have: an experiment's results, a price list
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m10-l02-cards-to-cut.pdf), or write them by hand.
 - Make a rule box: an empty cereal box or shoebox with a slot cut in the front, big enough for an index card, and the back left open so you can sit behind it and see the cards.
 - On a sticky note inside the box, write your three secret rules in order: "x + 10", "7x", "30 − x". Your child must not see it.
 - About 20 blank index cards and a marker, for the numbers that go in and come out.

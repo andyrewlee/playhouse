@@ -10,8 +10,9 @@ In lesson 3 your child linked claims and reasons. Informative writing needs tran
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-w01-l06-cards-to-cut.pdf), or write them by hand.
 - Print From River to Faucet (below) in large type. It's on the practice page, paragraphs numbered.
 - Fill a clear jar or glass about three-quarters with tap water, and set a spoonful of garden soil or dirt beside it, with a lid or a plate to cover it.
 - Make transition cards in five piles. Order: first, next, then, after that, finally. Cause and effect: because, as a result, so, therefore. Alike: similarly, likewise, both. Different: in contrast, however, unlike, while. Example: for example, for instance.

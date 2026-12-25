@@ -12,6 +12,7 @@ In grade 5 your child explained how scenes fit together. Grade 6 zooms in: why i
 
 About 12 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-r01-l05-cards-to-cut.pdf), or write them by hand.
 - Read Lights Out yourself once. (5 min)
 - Print two copies of the play in large type, one to read and one to cut into its three scenes. Have scissors and sticky notes ready. The practice page under Printables has the play. (3 min)
 - Find a flashlight, a deck of playing cards for Grandpa Oscar and a room you can make dim. Battery tea lights are a nice extra; skip real candles. (2 min)

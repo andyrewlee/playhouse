@@ -12,6 +12,7 @@ Grade 5 grouped information under headings. Grade 6 asks your child to choose ho
 
 About 25 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-w01-l04-cards-to-cut.pdf), or write them by hand.
 - Print Volcanoes: How Earth Builds Mountains of Fire (below) in large type. It's on the practice page, paragraphs numbered.
 - Pick a kitchen drawer with a jumble in it (the utensil drawer or the junk drawer) and set a tray or towel beside it.
 - Make four structure cards, each with its question and signal words. Definition: What is it? (is, means, is called). Classification: What kinds are there? (kinds, types, groups). Comparison and contrast: How are they alike and different? (both, like, unlike, in contrast). Cause and effect: Why does it happen, and what happens next? (because, as a result, causes).

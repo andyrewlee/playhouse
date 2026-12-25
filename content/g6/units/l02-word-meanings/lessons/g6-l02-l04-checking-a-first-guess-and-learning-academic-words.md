@@ -10,8 +10,9 @@ The first three lessons gave your child three ways to make a smart guess: contex
 
 ## Prep
 
-About 12 minutes.
+About 10 minutes if you print the cards, 12 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-l02-l04-cards-to-cut.pdf), or write them by hand.
 - Sketch a street map: four or five crossing streets, a dot labeled "pump" on Broad Street, about 20 small X's crowded around it, three or four X's farther away, and a box labeled "brewery" near the pump with no X's.
 - Print or copy the reading passage, and set out two highlighters. It's on the practice page, paragraphs numbered.
 - Draw a guess-and-check chart with five columns: Word, My first guess, Clues I used, Check in the text, Final meaning. Leave six rows.

@@ -20,6 +20,7 @@ That explains the everyday facts. You can't squash water, because its particles 
 
 About 12 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-s01-l02-cards-to-cut.pdf), or write them by hand.
 - Two empty plastic drink bottles with caps, the same kind. Fill one to the very brim with water and cap it. Cap the other with only air inside.
 - Two clear glasses, food coloring, ice water and hot tap water, no hotter than you can hold your hand in. **Adult only:** test it and pour it.
 - A balloon that you've blown up once and let go flat, and one more empty bottle. Keep balloons and broken pieces away from children under 8, who can choke on them.

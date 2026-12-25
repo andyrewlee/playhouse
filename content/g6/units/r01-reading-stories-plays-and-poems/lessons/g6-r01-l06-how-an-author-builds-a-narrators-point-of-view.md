@@ -10,8 +10,9 @@ In grade 5 your child described how a narrator's point of view shapes a story. G
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-r01-l06-cards-to-cut.pdf), or write them by hand.
 - Read Off the Lawn and The Window yourself once. Notice what you figure out before Owen does. (5 min)
 - Print both in large type. They're on the practice page, paragraphs numbered. (2 min)
 - Fold a sheet of paper into three columns and label them What Owen says, What it shows about Owen, What the reader figures out. Find two colors of highlighter. (2 min)

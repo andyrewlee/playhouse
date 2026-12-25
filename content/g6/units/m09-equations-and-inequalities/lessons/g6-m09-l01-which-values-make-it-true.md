@@ -10,8 +10,9 @@ Last unit your child wrote expressions with letters. This lesson turns them into
 
 ## Prep
 
-About 10 minutes.
+About 5 minutes if you print the cards, 11 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m09-l01-cards-to-cut.pdf), or write them by hand.
 - On a sheet of paper, write four sentences for the opening puzzle: 18 ÷ 3 = 5 + 1; 4 × 6 = 20; x + 7 = 12; 15 > 3 × 4.
 - Make five "lock" cards. On each index card write one sentence, with the letter written big: x + 7 = 12; 3x + 1 = 19; 2y > 9; n + 4 = 4; 4x = 2.
 - Make "keys": small sticky notes, each with one number, big enough to cover the letter on a lock card. Write 1, 2, 3, 4, 5, 6, 7, 8, 1/4, 1/2 and a second 2, and keep a few blank.

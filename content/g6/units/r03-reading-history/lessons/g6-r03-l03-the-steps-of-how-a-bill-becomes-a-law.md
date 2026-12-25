@@ -12,6 +12,7 @@ History and civics texts often describe a process: how a law is made, how a pres
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-r03-l03-cards-to-cut.pdf), or write them by hand.
 - Read the article yourself once. (4 min)
 - Copy or print it in large type. It's on the practice page, paragraphs numbered. (2 min)
 - Write each of these on its own index card: Idea, Introduced, Committee, House vote, Senate committee and vote, Same words in both chambers, President signs, Veto, Override vote, Ten days with no action, Becomes law, Bill dies. (4 min)

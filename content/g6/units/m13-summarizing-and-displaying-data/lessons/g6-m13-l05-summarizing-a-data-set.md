@@ -10,8 +10,9 @@ A number on its own ("the median was 51") means nothing until you know how many 
 
 ## Prep
 
-About 10 minutes.
+About 3 minutes if you print the cards, 11 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m13-l05-cards-to-cut.pdf), or write them by hand.
 - Write the gardener's card, and don't show it: "Leo's tomato plants. Six weeks after planting, Leo measured each plant's height from the soil to the top of its tallest stem with a tape measure, in centimeters, all on the same morning. Heights: 52, 47, 55, 18, 50, 53, 48, 58, 45, 52, 51, 42, 56, 48, 54." On the back: "A rabbit ate one seedling, so I planted a new one 2 weeks late."
 - On a long paper strip, draw a number line from 15 to 60 with a mark at every whole number and a label every 5.
 - Make the four-heading sheet: a sheet of paper with "How many?", "What, how and in what units?", "Center and variation" and "Pattern and departures", with space under each.

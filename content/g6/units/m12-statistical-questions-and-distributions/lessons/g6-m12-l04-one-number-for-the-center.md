@@ -12,6 +12,7 @@ In the last two lessons your child described the center of a distribution by eye
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m12-l04-cards-to-cut.pdf), or write them by hand.
 - About 40 small things to share: wrapped candies, crackers or pennies.
 - Six small plates or paper cups. Put 3, 7, 4, 6 and 5 candies on five of them, in that order in a row. Keep the rest in a bowl.
 - Small sticky notes, paper, a pencil and a calculator for checking.

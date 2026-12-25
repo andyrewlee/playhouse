@@ -10,8 +10,9 @@ In grade 5 your child divided with partial quotients (taking out easy chunks and
 
 ## Prep
 
-About 10 minutes.
+About 6 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m04-l01-cards-to-cut.pdf), or write them by hand.
 - Make play money: cut index cards or scrap paper into about 50 slips and label them with a marker: 6 slips "$1,000", 12 slips "$100", 10 slips "$10" and 20 slips "$1". Play money from a board game works too if it has these bills.
 - Set out 4 small plates (the grandkids) and one bowl (the bank) for the extra slips.
 - Put grid paper and a pencil on the table, and write "Divide, Multiply, Subtract, Bring down" on a sticky note.

@@ -10,8 +10,9 @@ A reader should never have to guess whether a sentence is a new reason, a result
 
 ## Prep
 
-About 15 minutes.
+About 11 minutes if you print the cards, 15 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-w01-l03-cards-to-cut.pdf), or write them by hand.
 - Print Our School Should Plant a Pollinator Garden (below) in large type. It's on the practice page, paragraphs numbered.
 - Make the linking chart: each transition on its own index card, plus a job label card for each pile. Another reason: in addition, furthermore, also. Result: as a result, consequently, therefore. Example: for example, for instance. Reason: because, since. Doubt or contrast: although, however, even though. Importance: most importantly, above all. Explaining: this shows that, in other words. Concluding: for all these reasons. Shuffle the small cards.
 - Write the pool paragraph from step 4 on paper, one sentence per line, and cut the lines apart into strips.

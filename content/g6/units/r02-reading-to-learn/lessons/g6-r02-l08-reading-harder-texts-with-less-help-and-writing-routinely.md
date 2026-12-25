@@ -10,8 +10,9 @@ The grade 6 reading standards end with a promise: by June, your child reads lite
 
 ## Prep
 
-About 12 minutes.
+About 8 minutes if you print the cards, 12 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-r02-l08-cards-to-cut.pdf), or write them by hand.
 - Read both texts yourself, then print them in large type. They're on the practice page. (6 min)
 - Copy the scaffold ladder onto an index card (it is in Step 3). (2 min)
 - Make a reading log with columns for Date, Title, Kind, Minutes, Rung and What it never says outright. If your child already keeps a History reading log, add the new columns to that one. (2 min)

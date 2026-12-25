@@ -20,8 +20,9 @@ Here is the puzzle for historians. The stone reads like a lawbook, but it leaves
 
 ## Prep
 
-About 10 minutes.
+About 3 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-h02-l02-cards-to-cut.pdf), or write them by hand.
 - Copy the six case cards from Day 1, Step 2 onto cards, with the ruling on the back.
 - Copy the two quotations from Day 2, Step 3 onto a page.
 - Read the cards first. Two of them say in plain words that enslaved people counted for less. Decide how you'd like to talk about that.

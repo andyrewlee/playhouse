@@ -1,0 +1,46 @@
+# Roots | fold cols=3
+aud | hear
+spect | look
+port | carry
+rupt | break
+dict | say
+struct | build
+tract | pull
+chron | time
+graph | write
+therm | heat
+bio | life
+vis | see
+# Prefixes | fold cols=3 tag=pre
+in- or im- | not, or into
+re- | again or back
+pre- | before
+inter- | between
+trans- | across
+ex- or e- | out
+sub- | under
+tele- | far
+auto- | self
+un- | not
+# Suffixes | fold cols=3 tag=suf
+-able or -ible | can be
+-ion or -ation | the act of
+-er or -or | one who
+-logy | the study of
+-ive | tending to
+-ure | the result of
+# Four words for the hook | cols=4
+audience
+audible
+audition
+audacious
+# Long words to cut | strip
+transportation
+unpredictable
+interruption
+construction
+inspector
+portable
+# Two sentences | cols=2
+The volunteers' help was invaluable; we could never have finished the playground without them.
+Dry pine needles are highly inflammable, so no campfires are allowed this week.

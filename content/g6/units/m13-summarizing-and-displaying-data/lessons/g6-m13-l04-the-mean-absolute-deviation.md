@@ -12,6 +12,7 @@ The IQR measures variation around the median using only the middle half of the d
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m13-l04-cards-to-cut.pdf), or write them by hand.
 - Two paper strips, each with a number line from 0 to 10 with the whole numbers 2 cm apart (use a ruler). Label one "Bus A" and the other "Bus B".
 - Write on index cards: "Bus A, minutes late on 6 school days: 3, 7, 5, 5, 4, 6" and "Bus B, minutes late on 6 school days: 0, 10, 1, 9, 5, 5".
 - 12 coins, two pencils, scrap paper, scissors, tape and a ruler.

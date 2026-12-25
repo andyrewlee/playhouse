@@ -12,6 +12,7 @@ With positive numbers, "bigger digits means bigger number" mostly works. With ne
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m06-l04-cards-to-cut.pdf), or write them by hand.
 - Tape a line about 2 meters long on the floor (a hallway works well). Mark 0 in the middle and every 10 cm from −10 to 10.
 - Put up a vertical tape on a door frame, 0 at shoulder height, marked every 5 cm from −15 to 5. If the door-frame thermometer from lesson 1 is still up, extend it.
 - Write three weather cards: cabin −4 °C, lake −9 °C, mountain top −12.5 °C. Write two dive cards: diver A −30 feet, diver B −45 feet.

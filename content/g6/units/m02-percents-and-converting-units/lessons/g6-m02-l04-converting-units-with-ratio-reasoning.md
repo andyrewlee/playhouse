@@ -10,8 +10,9 @@ In grade 5 your child converted within one system by multiplying or dividing. Gr
 
 ## Prep
 
-About 10 minutes.
+About 7 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m02-l04-cards-to-cut.pdf), or write them by hand.
 - A tape measure with inches on one edge and centimeters on the other, and a sticky note.
 - One package with two units on its label, such as a water bottle ("16.9 FL OZ (500 mL)") or a cereal box ("NET WT 12 OZ (340 g)").
 - Write a conversion card to keep on the table: 1 ft = 12 in, 1 yd = 3 ft, 1 mi = 5,280 ft, 1 lb = 16 oz, 1 c = 8 fl oz, 1 pt = 2 c, 1 qt = 2 pt, 1 gal = 4 qt, 1 hr = 60 min, 1 m = 100 cm, 1 km = 1,000 m, 1 kg = 1,000 g, 1 L = 1,000 mL, 1 in = 2.54 cm.

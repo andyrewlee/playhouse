@@ -10,8 +10,9 @@ A large share of the long words in grade 6 science, history and math books come 
 
 ## Prep
 
-About 12 minutes.
+About 7 minutes if you print the cards, 12 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-l02-l02-cards-to-cut.pdf), or write them by hand.
 - Make part cards in three colors (or white cards with three marker colors), part on the front, meaning on the back. Write a small R (root), P (prefix) or S (suffix) in a corner of both sides, so the piles can be told apart without the color.
 - Root cards: aud (hear), spect (look), port (carry), rupt (break), dict (say), struct (build), tract (pull), chron (time), graph (write), therm (heat), bio (life), vis (see).
 - Prefix cards: in- or im- (not, or into), re- (again or back), pre- (before), inter- (between), trans- (across), ex- or e- (out), sub- (under), tele- (far), auto- (self), un- (not).

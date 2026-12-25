@@ -10,8 +10,9 @@ A dot plot shows every value, so it falls apart when values are spread out (ever
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m13-l01-cards-to-cut.pdf), or write them by hand.
 - At least 20 coins with the year stamped on them, from a jar or a wallet.
 - No coins handy? Write these 20 years on 20 small sticky notes and use them as "coins": 1985, 1994, 1998, 2000, 2003, 2006, 2008, 2010, 2012, 2013, 2015, 2016, 2017, 2019, 2019, 2020, 2021, 2022, 2023, 2024. The Say lines below use these years as the example.
 - A long paper strip marked as a timeline from 1980 to 2030, with a mark every year and a label every 10 years. Leave about 2 centimeters between marks so the coins fit side by side; the strip comes out about a meter long, so tape sheets end to end.

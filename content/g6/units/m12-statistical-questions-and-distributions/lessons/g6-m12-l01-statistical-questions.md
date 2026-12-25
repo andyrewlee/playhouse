@@ -10,8 +10,9 @@ Statistics starts with a good question. Every survey, science experiment and new
 
 ## Prep
 
-About 10 minutes.
+About 6 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m12-l01-cards-to-cut.pdf), or write them by hand.
 - A kitchen scale and a bag of 5 to 8 apples, potatoes or onions, on the counter. No scale? Wrap a tape measure around the fattest part of each one instead.
 - Write these 10 questions on index cards, one per card:
   1. How old am I?

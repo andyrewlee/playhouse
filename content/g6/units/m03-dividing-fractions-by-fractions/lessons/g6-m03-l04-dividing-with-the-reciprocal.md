@@ -10,8 +10,9 @@ Diagrams explain what a division means but get slow with numbers like 3 1/2 ÷ 1
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m03-l04-cards-to-cut.pdf), or write them by hand.
 - Cut 3 paper strips, each 24 centimeters long, and mark them in fourths. Cut 2 more and mark them in thirds (every 8 centimeters). Your child will tear these apart.
 - Write four cards for the opening puzzle: 3 ÷ (3/4), 3 × (4/3), 12 ÷ 3, 3 × (3/4).
 - Draw a 3-column table on paper with the headings "Division", "Answer from paper" and "Multiplication that gives the same answer".

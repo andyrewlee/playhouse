@@ -10,8 +10,9 @@ Your child will choose the right case of a pronoun for its job in a sentence: su
 
 ## Prep
 
-About 10 minutes.
+About 4 minutes if you print the cards, 11 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-l01-l01-cards-to-cut.pdf), or write them by hand.
 - Write these pronouns on index cards with a marker, one per card: I, me, my, mine, you, it, we, us, our, ours, they, them, their, theirs, who, whom, whose, its, she, her, hers. Set she, her, hers and they aside for Step 1.
 - Label three sheets of paper Subject, Object and Owner and lay them in a row on the table.
 - Roll a pair of socks into a ball.

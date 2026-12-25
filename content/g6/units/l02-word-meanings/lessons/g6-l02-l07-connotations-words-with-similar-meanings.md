@@ -10,8 +10,9 @@ Two words can mean nearly the same thing and land very differently. Calling a fr
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-l02-l07-cards-to-cut.pdf), or write them by hand.
 - Write the standard's set on five index cards: stingy, scrimping, economical, unwasteful, thrifty.
 - Write these sets on more cards, one word per card: smell, odor, aroma, stench; inquisitive, curious, nosy; determined, persistent, stubborn; confident, self-assured, arrogant; relaxed, calm, lazy; cozy, small, cramped; crowd, group, mob.
 - Write Positive, Neutral and Negative on three sticky notes.

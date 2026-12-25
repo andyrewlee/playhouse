@@ -10,8 +10,9 @@ Grade 6 adds two hard jobs to research. The first is judging credibility: a page
 
 ## Prep
 
-About 12 minutes.
+About 11 minutes if you print the cards, 12 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-w03-l02-cards-to-cut.pdf), or write them by hand.
 - Print or copy the four sources below and cut them apart, one source per piece of paper. They're on the practice page, paragraphs numbered.
 - Stick a long strip of masking tape across the kitchen table (or lay a piece of string). Put a sticky note at the left end, "Wouldn't trust", and one at the right end, "Would trust".
 - On an index card, write the five source questions: Who wrote it? Why was it written? When? Can I check it? Does it help answer my question?

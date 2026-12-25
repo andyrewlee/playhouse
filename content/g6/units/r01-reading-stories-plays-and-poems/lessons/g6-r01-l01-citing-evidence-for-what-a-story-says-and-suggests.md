@@ -10,8 +10,9 @@ In grade 5 your child learned to quote a text accurately. Grade 6 asks for analy
 
 ## Prep
 
-About 12 minutes.
+About 10 minutes if you print the cards, 12 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-r01-l01-cards-to-cut.pdf), or write them by hand.
 - Read Field Notes yourself once and decide what you think happened to Dana's father. (5 min)
 - Print the story from the practice page. Its paragraphs are numbered 1 to 19. (4 min)
 - Set out on the counter: a grocery receipt, shoes with a little sand or dirt on them, and a wet umbrella. (2 min)

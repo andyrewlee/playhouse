@@ -10,8 +10,9 @@ This is where the unit comes together, and it trips up many adults too. Everyday
 
 ## Prep
 
-About 10 minutes.
+About 5 minutes if you print the cards, 12 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m06-l06-cards-to-cut.pdf), or write them by hand.
 - Tape a number line on the floor from −120 to 40, with a mark every 10 dollars about 10 cm apart, or relabel the floor line from lesson 4 with sticky notes.
 - Write IOU slips: on paper squares write "I owe 10 dollars". Make 12 of them.
 - Write balance cards: −40 dollars, −20 dollars, −70 dollars, −120 dollars, 30 dollars.

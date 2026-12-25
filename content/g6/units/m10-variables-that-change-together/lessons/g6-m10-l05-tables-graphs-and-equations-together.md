@@ -10,8 +10,9 @@ This is where the unit's pieces meet. An equation finds y for any x, a table sho
 
 ## Prep
 
-About 15 minutes.
+About 12 minutes if you print the cards, 15 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m10-l05-cards-to-cut.pdf), or write them by hand.
 - Two tall clear glasses or vases of the same shape, at least 16 centimeters tall. Stick masking tape up the side of each and mark it every centimeter from the bottom.
 - A pitcher of water, a tray or the sink, and a towel.
 - For the game, make four sets of four index cards (a story, a table, an equation and a graph sketch):

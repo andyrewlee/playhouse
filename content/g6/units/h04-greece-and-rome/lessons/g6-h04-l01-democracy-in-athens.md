@@ -18,8 +18,9 @@ And who were "the people"? Free men whose families were Athenian. Women couldn't
 
 ## Prep
 
-About 10 minutes.
+About 4 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-h04-l01-cards-to-cut.pdf), or write them by hand.
 - Graph paper, or a 10 by 10 grid.
 - 10 slips with made-up names. Mark one with a star: that's Kallias, rich and known to everybody.
 - 6 slips with jobs, as in Day 1, Step 4.

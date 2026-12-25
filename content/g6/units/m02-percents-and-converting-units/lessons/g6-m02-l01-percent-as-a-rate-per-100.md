@@ -10,8 +10,9 @@ Percents are on battery icons, juice cartons, report cards, sale signs and weath
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m02-l01-cards-to-cut.pdf), or write them by hand.
 - About 130 pennies (or dried beans, with 25 pennies kept for Step 4, which uses heads and tails), and a baking sheet or tray to lay them out on.
 - Draw a 10 by 10 grid with a ruler on a sheet of paper, with squares about the size of a penny. Draw two more small 10 by 10 grids for later.
 - A sticky note with the hook written on it: "Kofi made 18 of 25 free throws. Lucía made 34 of 50. Who is the better shooter?"

@@ -20,6 +20,7 @@ Chemists write a reaction as a kind of balance sheet. Burning natural gas looks 
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-s02-l02-cards-to-cut.pdf), or write them by hand.
 - A wide mixing bowl and a small paper cup, for the weighing.
 - A clean, empty 16-ounce plastic water bottle **with no cap**, a balloon and a funnel, for catching the gas. Use an ordinary party balloon, 11 or 12 inches. Stretch it with your hands: blowing it up makes the inside damp, and the powder sticks. If anyone has a latex allergy, use one that isn't latex.
 - Ordinary white vinegar for cooking (5 percent, not the stronger cleaning kind): 1 cup for the bowl and half a cup for the bottle.

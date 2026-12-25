@@ -20,8 +20,9 @@ Was farming a good thing? It fed far more people and made towns possible. But ma
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-h01-l03-cards-to-cut.pdf), or write them by hand.
 - 30 pennies, or any coins with two different sides, 50 dry beans, a cup and a large plate for the field.
 - Copy the 8 cards from Day 1, Step 5 onto slips.
 - The world map from the last lesson.
