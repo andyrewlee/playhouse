@@ -2,9 +2,9 @@
 
 ## How to run the check
 
-Do the check after lesson 7, over two sittings of about 15 minutes. Sit side by side and call it a reading game, not a test.
+Do the check after lesson 7, over two sittings of about 25 minutes, or four short ones. Sit side by side and call it a reading game, not a test.
 
-- **Before you start:** read The Kite Contest, the poem Windy Day and the tale Nail Soup (below) yourself. Draw the check picture on a sheet of paper: a grassy hill with a lake at the bottom; trees bending to one side in the wind; Max holding the kite string; a small diamond kite with a long rainbow tail flying high; Zoe beside Max, smiling and pointing up, with a blue ribbon on her jacket; a few other kites in the sky, and one stuck in a tree.
+- **Before you start:** read The Kite Contest, the poem Windy Day and the tale Nail Soup (below) yourself. Draw the check picture on a sheet of paper: a grassy hill with a lake at the bottom; trees bending to one side in the wind; Max holding the kite string; a small diamond kite with a long rainbow tail flying high; Zoe beside Max, smiling and pointing up, with a blue ribbon on her jacket; a few other kites in the sky, and one stuck in a tree. Stick figures are fine.
 - **Sitting 1 (items 1 to 9):** read The Kite Contest aloud to your child once, showing the picture, then read the poem Windy Day aloud. Before item 8, read Nail Soup aloud. Your child reads by themselves only in item 9.
 - **Sitting 2 (items 10 to 18 and the mixed items):** reread The Kite Contest together first. Your child reads by themselves in items 12 and 18. Items 8 and 17 ask about Stone Soup, Cinderella and Yeh-Shen from lessons 6 and 7; you may remind your child of each tale's title, but don't retell it.
 - **Ask each item once.** You may repeat it once. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.

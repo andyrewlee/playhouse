@@ -2,9 +2,9 @@
 
 ## How to run the check
 
-Do the check after lesson 7, over one or two sittings of about 15 minutes. Sit side by side and call it a reading game, not a test.
+Do the check after lesson 7, over two sittings of about 25 minutes (items 1 to 10, then the rest), or four short ones. Sit side by side and call it a reading game, not a test.
 
-- **Before you start:** read All About Sea Turtles and Lights Out for Sea Turtles! (below) yourself. Copy All About Sea Turtles as a small booklet with its subheadings, bold words, glossary and index, the way you made the teeth mini-book. Draw the check diagram on a sheet of paper: a beach at night with the sea on one side; a round nest under the sand with eggs in it, labeled "nest"; three small turtles on the sand labeled "hatchlings", with arrows pointing from the nest toward the water; a moon above the sea with a shiny stripe on the water labeled "moonlight on the water". Under it, write the caption: "Hatchlings crawl from the nest toward the brightest light, the moonlight on the sea."
+- **Before you start:** read All About Sea Turtles and Lights Out for Sea Turtles! (below) yourself. Copy All About Sea Turtles as a small booklet with its subheadings, bold words, glossary and index, the way you made the teeth mini-book, or print this page and cut the text into its parts. Draw the check diagram on a sheet of paper (simple shapes are fine): a beach at night with the sea on one side; a round nest under the sand with eggs in it, labeled "nest"; three small turtles on the sand labeled "hatchlings", with arrows pointing from the nest toward the water; a moon above the sea with a shiny stripe on the water labeled "moonlight on the water". Under it, write the caption: "Hatchlings crawl from the nest toward the brightest light, the moonlight on the sea."
 - **Read together first:** read All About Sea Turtles aloud to your child once, showing the diagram. Read Lights Out for Sea Turtles! aloud before item 7. Your child reads parts themselves only in items 10 and 20.
 - **Ask each item once.** You may repeat it once. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.
 - **Don't say "wrong".** Say "Thanks!" or "Nice thinking!" after each answer.

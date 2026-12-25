@@ -71,9 +71,9 @@ I felt happy and tired. I want to go back in the fall next year!
 
 ### Step 4. Tell: from across the room (7 min)
 
-**Do:** Your child stands across the room and tells the outing, object or photo in hand. Interrupt twice with questions that need detail or clearing up: "Wait, who is Kemal?" "What did the goat do, exactly?"
+**Do:** Your child stands across the room and tells the outing, object or photo in hand. Twice, at a pause, ask a question that needs detail or clearing up: "Wait, who is Kemal?" "What did the goat do, exactly?"
 
-**Say:** "Tell it so I can hear every word from here. When I ask, answer in a whole sentence, because I wasn't there."
+**Say:** "Tell it so I can hear every word from here. I'll stop you two times to ask something. When I ask, answer in a whole sentence, because I wasn't there."
 
 **Your child:** The common slip is a one-word answer: "My friend." Say "I still don't know who. Tell me in a whole sentence," and wait for "Kemal is my friend from swimming." If the voice drops, cup your ear. Afterward, take one plain sentence of theirs ("The slide was fun") and make it describing together: "The slide was so steep my stomach flipped."
 

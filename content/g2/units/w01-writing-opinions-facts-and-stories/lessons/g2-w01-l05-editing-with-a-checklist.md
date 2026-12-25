@@ -12,7 +12,7 @@ Editing is the last step before a reader sees the writing, and it is a kindness 
 
 About 10 minutes.
 
-- A sticky note on the fridge that says, in your writing, "we can have ice cream after dinner" with no capital and no end mark.
+- A sticky note on the fridge that says, in your writing, "we can have ice cream after dinner" with no capital and no end mark. Your child will hold you to it, so name a treat you really have.
 - Copy or print both versions of Frogs (below) in large type. Keep the edited version face down until Step 4.
 - An index card, scissors and a marker for the editor's window.
 - Your child's teaching card from lesson 2.

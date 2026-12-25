@@ -66,7 +66,7 @@ About 5 minutes.
 
 **Say:** "A real prefix has a real word hiding behind it. Cover the un. Is cle a word?"
 
-**Your child:** "No, so uncle has no prefix." Real often fools them: "It starts with re!" Cover the re: "Al? Is al a word you'd say? Then re is just part of the word here."
+**Your child:** "No, so uncle has no prefix." Real often fools them: "It starts with re!" Cover the re: "Al? Does real mean al again? No, so re is just part of the word here." That also settles it if they say Al is a name.
 
 ## Day 2: Practice
 

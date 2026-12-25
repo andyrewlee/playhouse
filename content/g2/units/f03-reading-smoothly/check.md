@@ -9,6 +9,7 @@
 - When your child misreads a word, wait until the end of the sentence before doing anything. A word your child fixes on their own counts as right.
 - Wait about five seconds before helping. If your child is stuck, give one light hint, note it, and move on cheerfully.
 - Don't say "wrong". After each answer, say "Thank you" or "Nice reading" and go on.
+- Some children read in a level voice even when they understand. If the words are right, ask, "How does this person feel? What on the page tells you?" A right answer counts as **Almost** for the expression items.
 - Play the items in the order below, which mixes the skills. If your child gets tired, stop and finish another day; the results still count.
 - Mark each item on the record sheet: **Got it** (right with no help), **Almost** (right after one hint) or **Not yet**. For each standard, two "Got it" items mean secure. Any "Not yet" tells you which lesson to revisit; the unit check in the app lists a game to play for about a week before you check that standard again.
 

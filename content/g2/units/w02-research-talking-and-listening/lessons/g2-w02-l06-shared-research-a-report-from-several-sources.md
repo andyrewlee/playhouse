@@ -78,7 +78,7 @@ In the worst winter storms, emperor penguins stand close together in a big crowd
 
 **Say:** "How does your bare hand feel? And the glove hand? What will happen if you leave the glove hand in longer?"
 
-**Your child:** "The bare hand hurt right away. The glove hand felt okay." Some say "Because of the bag." Ask "What's between the bags? Which source told us about fat?"
+**Your child:** "The bare hand hurt right away. The glove hand felt okay." Some say "Because of the bag." Ask "What's between the bags? Which source told us about fat?" If your child doesn't like the squish or the cold, you be the hands. They ask how each one feels and tell you what to write.
 
 ### Step 5. Answer: count the ways (3 min)
 

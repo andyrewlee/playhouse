@@ -15,7 +15,7 @@ About 10 minutes.
 - Read both tales yourself once.
 - Lay two hula hoops or loops of yarn on the floor so they overlap. Label the left loop Cinderella, the right loop Yeh-Shen and the middle Both.
 - Put one shoe from the closet on the table, and have sticky notes and a pencil ready.
-- For the game, draw two bingo cards, each a grid of 3 by 3 boxes, and write a detail from the tales in every box (see Hands-on activities). Write 18 call slips: 6 say Only Cinderella, 6 say Only Yeh-Shen, 6 say Both. Find a handful of dried beans or pennies for markers.
+- For the game, on day 2 and with your child's help, draw two bingo cards, each a grid of 3 by 3 boxes, and write a detail from the tales in every box (see Hands-on activities). Write 18 call slips: 6 say Only Cinderella, 6 say Only Yeh-Shen, 6 say Both. Find a handful of dried beans or pennies for markers.
 
 ## Questions to ask
 

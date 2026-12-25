@@ -43,7 +43,7 @@ About 6 minutes.
 
 **Say:** "These are our rules, so we all agree to them. How does someone get a turn? What do listeners do?"
 
-**Your child:** May offer only "No interrupting." Ask "Then how do you get in? What do you do while you wait?" If their words differ from yours but mean the same thing, write theirs.
+**Your child:** May offer only "No interrupting." Ask "Then how do you get in? What do you do while you wait?" If their words differ from yours but mean the same thing, write theirs. If looking at faces makes it harder for your child to listen, write "Listen, with quiet hands and a quiet mouth" instead. Looking away can still be listening, and what they say next will show it.
 
 ### Step 3. Try it: link two voices (4 min)
 
@@ -90,7 +90,7 @@ Read each item aloud for an out-loud answer. Items 7 and 8 are a real discussion
 4. Answers vary. For example, "I agree with Mom, because apples are juicy too."
 5. Answers vary. For example, "I agree with Dad and Mei. We could get books and see the puppet show."
 6. Answers vary. For example, "I disagree with Isabela, because in winter we can build a snow fort and drink cocoa."
-7. Answers vary. Your child waits for turns, looks at the talker and stays on class pets.
+7. Answers vary. Your child waits for turns, listens to the talker and stays on class pets.
 8. Answers vary. A comment that names two people's ideas, such as "Mom said a fish and Arjun said a hamster. A fish is easier, because it doesn't need to be held."
 
 **In the app:** The game is the breakfast talk on a screen: your child picks the polite way in, sorts rule keepers from rule breakers and finds the comment that links two people. Play it after the practice, with the rules card in sight.

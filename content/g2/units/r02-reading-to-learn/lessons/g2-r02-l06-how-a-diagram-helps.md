@@ -14,7 +14,7 @@ About 10 minutes.
 
 - Print the lesson's page. Its second sheet has the flagpole diagram: keep that sheet face down. No printer? Draw the diagram on a sheet of paper, as described after the texts, with big dark arrows.
 - For the hook: a mug that won't break, with a few coins in it, a piece of string about 6 feet long, and a kitchen chair.
-- For the spool pulley: an empty thread spool, a pencil that fits through its hole, a second piece of string about 3 feet long, a small paper cup with a hole poked near the rim, and a few coins.
+- For the spool pulley: an empty thread spool, a pencil that fits through its hole (no spool? a toilet paper tube on the handle of a wooden spoon works, with the string in the middle of the tube), a second piece of string about 3 feet long, a small paper cup with a hole poked near the rim, and a few coins.
 - A red crayon.
 
 ## Questions to ask

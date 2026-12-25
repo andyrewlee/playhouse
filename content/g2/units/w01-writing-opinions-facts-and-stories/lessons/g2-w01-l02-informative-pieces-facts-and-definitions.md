@@ -68,7 +68,7 @@ Honeybees make honey, and they help plants grow many of the fruits we eat. The n
 
 **Do:** Read Honeybees aloud while your child follows along. Your child colors every definition sentence with one colored pencil, and the introduction and conclusion with the other.
 
-**Say:** "A definition tells what a word means. It often goes: the word, then is, then the meaning. How many can you find?"
+**Say:** "You know bees by now. This time, watch how Maya teaches. A definition tells what a word means. It often goes: the word, then is, then the meaning. How many can you find?"
 
 **Your child:** Finds insect, beekeeper, nectar and pollen. A common slip is coloring "Honeybees are busy insects that do important jobs." Ask "Does that tell what a honeybee is, or what it does?"
 

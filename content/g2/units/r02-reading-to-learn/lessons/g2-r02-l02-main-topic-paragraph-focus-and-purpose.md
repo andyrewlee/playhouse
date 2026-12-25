@@ -60,7 +60,7 @@ Changing color, squeezing, squirting ink and using its arms: an octopus has many
 
 **Your child:** Often grabs one detail, such as "sharks" for paragraph 1 or "balloon" for paragraph 4. Ask "Is every sentence about a balloon? What's the octopus doing in every sentence?"
 
-**Tip:** First, Second, Third and Last each start a new focus here.
+**Tip:** First, Second, Third and Last each start a new focus here. If they say "We already read about octopuses", good: ask what this author tells that the other one left out.
 
 ### Step 3. Umbrella: the topic over everything (4 min)
 

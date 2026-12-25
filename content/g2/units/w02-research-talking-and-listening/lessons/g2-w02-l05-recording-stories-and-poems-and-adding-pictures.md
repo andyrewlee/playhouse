@@ -79,7 +79,7 @@ Nora giggled. "Goodnight, tree," she said. She climbed back into bed, and this t
 
 **Do:** Start the recorder and point to your child to begin. They say the title and read the poem. Play it back. Together, name one thing that went well and one thing to fix. Record take two.
 
-**Say:** "Let's listen like an audience. What sounded great? What is one thing to make even better?"
+**Say:** "Practice, record, listen, fix: those are the four steps. Now we listen, like an audience. What sounded great? What is one thing to make even better?"
 
 **Your child:** Often names a fix that isn't real ("It was bad") or wants to start over five times. Ask for one exact change: "Slower, louder, or more feeling on one word?" Agree before you start that there are two takes, and keep the better one.
 
@@ -93,7 +93,7 @@ Nora giggled. "Goodnight, tree," she said. She climbed back into bed, and this t
 
 ### Step 5. Decide: who gets to hear it (2 min)
 
-**Do:** Go back to the wonder from step 1 if you wrote one, then talk about where the recording goes.
+**Do:** Go back to the wonder from step 1 if you wrote one. (Why it sounds different: when you talk, you hear your voice through the air and also through the bones of your head. The recorder only gets the part in the air.) Then talk about where the recording goes.
 
 **Say:** "Who should hear your recording? Who sends it? What should we never say in a recording?"
 

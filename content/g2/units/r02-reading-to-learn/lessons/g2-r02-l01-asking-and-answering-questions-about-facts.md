@@ -58,7 +58,7 @@ Bees help plants, too. When a bee visits a flower, some pollen sticks to its bod
 
 **Your child:** Moves "How do bees make honey?" to the nectar paragraph. If they stick it on the paragraph about the queen, ask "Does that part say anything about honey? Read it again with me."
 
-**Tip:** A question the text never answers ("Do bees sting?") stays at the top. That's a real finding.
+**Tip:** A question the text never answers ("Do bees sting?") stays at the top. That's a real finding. If your child has already read Busy Bees in "Reading smoothly", ask, "What does this text tell us that the other one didn't?"
 
 ### Step 3. Sort: what each question word wants (4 min)
 

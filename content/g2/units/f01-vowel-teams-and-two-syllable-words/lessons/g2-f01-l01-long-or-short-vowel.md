@@ -51,7 +51,7 @@ About 10 minutes.
 
 **Say:** "Look after the vowel first, then read. What's the clue for this one?"
 
-**Your child:** "She. Open. Long plate." Many children read she as "sheh". Cover the s and h: "What does e say all alone at the end, like in me?"
+**Your child:** "She. Open. Long plate." Many children read she as "sheh". Cover the s and h: "What does e say all alone at the end, like in me?" If your child asks about do or have, they're right: a few common words break the rule. Start a list of rule breakers on the fridge.
 
 ### Step 4. Catch: the grown-up reads it wrong (3 min)
 

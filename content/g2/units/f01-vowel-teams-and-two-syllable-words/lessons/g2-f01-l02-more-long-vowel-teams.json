@@ -100,7 +100,7 @@
           {"text": "blue", "bin": 2},
           {"text": "new", "bin": 2}
         ],
-        "hints": ["Which vowel team is in the word?", "Say the word and listen for the name of i, o or u."]
+        "hints": ["Which vowel team is in the word?", "Say the word and listen for the name of i or o. Long u can sound like the oo in moon."]
       },
       {
         "type": "choose",

@@ -14,7 +14,7 @@ About 10 minutes.
 
 - Write four sentences on paper strips, one per strip: "We packed peanut butter sandwiches." "My cousin likes trucks." "The water was so cold my toes went numb!" "And then we went home."
 - Copy or print both versions of The Snow Fort (below) in large type.
-- Your child's true story from lesson 3. To keep it whole, copy it onto a fresh sheet first.
+- Your child's true story from lesson 3. Copy it onto a fresh sheet, starting each sentence on a new line, so it can be cut into strips and the real one stays whole.
 - 4 index cards. With a marker, write one word on each: Add, Take out, Move, Swap.
 - 4 more paper strips with these changes on them: "Add what the water felt like." "Fix a capital letter." "Take out the truck sentence." "Fix the spelling of a word."
 - Sticky notes, a colored pencil, scissors, tape and a blank sheet of paper to tape onto.

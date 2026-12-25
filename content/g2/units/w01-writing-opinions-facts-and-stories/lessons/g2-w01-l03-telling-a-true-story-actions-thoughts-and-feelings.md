@@ -78,7 +78,7 @@ Finally, we sat down to eat. I put extra syrup on my lopsided pancake, and it ta
 
 **Say:** "Zoom in like a camera. Not the whole beach day, just the minute this shell came into your hand."
 
-**Your child:** Starts with breakfast. Say "Fast-forward. Where does the shell part start?" A good plan: digging near the water, "I thought it was a rock"; a wave almost took it, heart pounding; it's on my shelf, proud.
+**Your child:** Starts with breakfast. Say "Fast-forward. Where does the shell part start?" A good plan: digging near the water, "I thought it was a rock"; a wave almost took it, heart pounding; it's on my shelf, proud. If they say "I didn't think anything," don't make one up, because it's a true story. Ask "What did you want to happen?" "I wanted it to be a big one" is a thought.
 
 ### Step 5. Write: the museum label story (7 min)
 

@@ -97,7 +97,7 @@ When the soup was ready, there was enough for everyone. The whole village sat do
 
 **Say:** "Look in the pot. What is this whole story trying to teach?"
 
-**Your child:** A common answer is "They made soup from a stone." Say "That's what happened. What does it teach us to do?" Look for "When everyone shares a little, there's plenty for all."
+**Your child:** A common answer is "They made soup from a stone." Say "That's what happened. What does it teach us to do?" Look for "When everyone shares a little, there's plenty for all." If they say "He tricked them!", agree: "He did. Was anybody worse off at the end? What did they find out?"
 
 ## Day 2: Practice
 

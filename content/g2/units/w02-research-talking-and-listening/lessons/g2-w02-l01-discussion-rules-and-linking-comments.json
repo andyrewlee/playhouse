@@ -30,7 +30,7 @@
     {
       "id": "g2-w02-l01-c1",
       "prompt": "At a meal with at least two other people, start a talk: 'What should we do on the next rainy day?' Watch for about 4 minutes without reminders.",
-      "lookFor": "Your child waits for a pause or raises a hand before speaking, looks at whoever is talking, doesn't talk over anyone and keeps every comment on rainy days.",
+      "lookFor": "Your child waits for a pause or raises a hand before speaking, listens to whoever is talking (looking at them is one way to show it), doesn't talk over anyone and keeps every comment on rainy days.",
       "ifNotYet": "Read the talk rules card aloud before the next meal and use the talking object for a week. Praise each rule you see your child follow by naming it.",
       "standards": ["SL.2.1.a"],
       "milestone": "Follows all four talk rules for a 4-minute discussion without reminders."
@@ -88,7 +88,7 @@
         "say": "Sort them. Which ones follow our talk rules, and which ones break them?",
         "bins": [{"text": "Follows the rules"}, {"text": "Breaks the rules"}],
         "items": [
-          {"text": "Looking at the person who is talking", "bin": 0},
+          {"text": "Listening to the person who is talking", "bin": 0},
           {"text": "Talking while someone else talks", "bin": 1},
           {"text": "Waiting for a pause to speak", "bin": 0},
           {"text": "Changing to a new topic in the middle", "bin": 1}
