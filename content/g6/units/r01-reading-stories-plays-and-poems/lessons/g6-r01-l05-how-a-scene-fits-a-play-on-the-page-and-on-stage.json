@@ -71,11 +71,7 @@
     "screenMin": 8,
     "parentIntro": "Read Lights Out together and perform Scene 2 before this game. Keep it nearby, so your child can look back.",
     "screens": [
-      {
-        "type": "show",
-        "say": "Every scene in a play has a job in the whole. And a play read on the page is not the same as a play performed.",
-        "show": {"text": "Scene 1: set up. Scene 2: turn. Scene 3: resolve."}
-      },
+      {"type": "show", "say": "Every scene in a play has a job in the whole. And a play read on the page is not the same as a play performed.", "show": {"text": "Ask of each scene: what would the play lose without it?"}},
       {
         "type": "place",
         "say": "Match each scene to its job in the play.",

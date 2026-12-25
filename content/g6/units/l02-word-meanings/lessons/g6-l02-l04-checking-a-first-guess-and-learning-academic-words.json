@@ -80,7 +80,7 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "A first guess is a smart start, not the finish line. Check it in the sentence, check it everywhere the word is used, then check a reference.", "show": {"text": "1. Guess from clues. 2. Put the guess in the sentence and reread. 3. Try it in other places the word is used. 4. Look it up. 5. Keep it or change it."}},
+      {"type": "show", "say": "A first guess is a smart start, not the finish line. Good readers check a guess more than once before they trust it.", "show": {"text": "Guess. Check. Keep it or change it."}},
       {
         "type": "order",
         "say": "Put the steps for checking a first guess in order.",

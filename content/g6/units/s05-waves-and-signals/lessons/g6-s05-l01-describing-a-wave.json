@@ -246,7 +246,7 @@
       },
       {
         "type": "choose",
-        "say": "A harbor wall is built for waves with an amplitude of 1 meter. Storms may bring 2 meter waves. The builders plan to make it twice as strong. What would you say?",
+        "say": "A harbor wall is built for waves with an amplitude of 1 meter. Storms may bring waves with an amplitude of 2 meters. The builders plan to make it twice as strong. What would you say?",
         "options": [
           {"text": "It may be far too weak, because those waves carry 4 times the energy."},
           {"text": "That's right, because the waves are twice as high."},

@@ -158,24 +158,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {
-        "type": "show",
-        "say": "Decide how you'll decide before you look at the choices.",
-        "show": [
-          {
-            "text": "criteria"
-          },
-          {
-            "text": "weights"
-          },
-          {
-            "text": "test"
-          },
-          {
-            "text": "score"
-          }
-        ]
-      },
+      {"type": "show", "say": "Decide how you'll decide before you look at the choices.", "show": [{"text": "Is it bright?"}, {"text": "Is it cheap?"}, {"text": "Does it last?"}]},
       {
         "type": "order",
         "say": "Put the steps of a fair choice in order.",

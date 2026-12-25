@@ -80,7 +80,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "Words can share a denotation, a dictionary meaning, and still carry different connotations, or feelings. Thrifty is a compliment. Stingy is not.", "show": {"text": "Not spending much: stingy, scrimping, economical, unwasteful, thrifty. Same basic meaning, different feelings."}},
+      {"type": "show", "say": "Words can share a denotation, a dictionary meaning, and still carry different connotations, or feelings. Curious is a compliment. Snooping is not.", "show": {"text": "Wanting to know things: curious, inquiring, snooping. Same basic meaning, different feelings."}},
       {
         "type": "choose",
         "say": "Chuckle, giggle and cackle share a denotation. What is it?",
