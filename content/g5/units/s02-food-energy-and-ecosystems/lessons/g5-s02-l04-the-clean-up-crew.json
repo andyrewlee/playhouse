@@ -151,8 +151,8 @@
         "say": "Why does food last longer in the refrigerator?",
         "options": [
           { "text": "The cold slows down the living things that eat it" },
-          { "text": "The dark hides it" },
-          { "text": "The cold turns it to plastic" }
+          { "text": "The dark keeps it fresh" },
+          { "text": "The cold kills everything that could eat it" }
         ],
         "answer": 0,
         "hints": ["What is rotting, really?", "Molds and bacteria grow much more slowly when it's cold."]

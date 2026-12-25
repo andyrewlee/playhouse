@@ -143,7 +143,7 @@
         "type": "choose",
         "say": "Why can a field feed more mice than owls?",
         "options": [
-          { "text": "Owls don't like fields" },
+          { "text": "Mice are good at hiding from owls" },
           { "text": "Mice use up most of the energy before owls get any" },
           { "text": "Owls need less energy" }
         ],
