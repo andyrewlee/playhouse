@@ -74,11 +74,7 @@
             "frame": "double-ten",
             "prompt": "Color 13. Write: 10 + __ = 13"
           },
-          {
-            "type": "draw-box",
-            "prompt": "Draw 10 balloons and 5 more. Write the equation: 10 + __ = __",
-            "lines": 1
-          }
+          {"type": "draw-box", "prompt": "Draw 10 balloons and 5 more. Write the equation: 10 + __ = __", "lines": 0}
         ]
       }
     ],

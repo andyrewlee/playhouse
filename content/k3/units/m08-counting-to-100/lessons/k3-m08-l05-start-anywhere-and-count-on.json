@@ -96,7 +96,8 @@
           },
           {
             "type": "free-text",
-            "text": "Grown-up: say 'Start at 27 and count to 33.' Then 'Start at 68 and count to 72.' Check a box for each one your child does: [ ] [ ]"
+            "text": "For the grown-up. Say 'Start at 27 and count to 33.' Then 'Start at 68 and count to 72.' Check a box for each one your child does: ☐  ☐",
+            "grown_up": true
           }
         ]
       }

@@ -83,10 +83,7 @@
             "prompt": "Clap, jump, clap, jump, clap... What comes next? Circle it.",
             "pictures": ["jump", "clap", "sleep"]
           },
-          {
-            "type": "free-text",
-            "text": "Loop: jump 3 times.  Draw a line for each jump: ____________"
-          },
+          {"type": "free-text", "text": "Loop: jump 3 times. Draw a line for each jump.", "read": "__ __ __"},
           {
             "type": "draw-box",
             "prompt": "Draw a pattern: circle, square. Repeat it 3 times.",

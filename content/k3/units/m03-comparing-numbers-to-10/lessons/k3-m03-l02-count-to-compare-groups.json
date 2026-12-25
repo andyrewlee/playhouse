@@ -67,16 +67,21 @@
     "worksheets": [
       {
         "title": "Count and Compare",
-        "instructions_parent": "Read each line to your child. Rows come in pairs. They count each group (crossing off as they go) and write how many. Then ask which group in the pair has more, and they circle the bigger number. Remind them: big pictures don't mean more; count!",
+        "instructions_parent": "Read each line to your child. Rows come in pairs. They count each group (crossing off as they go) and write how many. Then ask which group in the pair has more, and they circle its picture. Remind them: big pictures don't mean more; count!",
         "items": [
           {"type": "count-write", "picture": "elephant", "count": 3},
           {"type": "count-write", "picture": "mouse", "count": 7},
           {"type": "count-write", "picture": "truck", "count": 8},
           {"type": "count-write", "picture": "car", "count": 5},
           {
-            "type": "free-text",
-            "text": "Circle the group with more: elephants or mice? Then trucks or cars?",
-            "choices": ["elephants", "mice", "trucks", "cars"]
+            "type": "circle-picture",
+            "prompt": "Were there more elephants or more mice? Circle it.",
+            "pictures": ["elephant", "mouse"]
+          },
+          {
+            "type": "circle-picture",
+            "prompt": "Were there more trucks or more cars? Circle it.",
+            "pictures": ["truck", "car"]
           },
           {
             "type": "draw-box",

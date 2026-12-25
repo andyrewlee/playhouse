@@ -90,12 +90,14 @@
           },
           {
             "type": "free-text",
-            "text": "Fix it! the cat is big.  (Write it again with a capital at the start.)",
+            "text": "Fix it! Write it again with a capital at the start.",
+            "read": "the cat is big.",
             "lines": 1
           },
           {
             "type": "free-text",
-            "text": "Fix it! Tim and i sit.  (Write it again with a capital I.)",
+            "text": "Fix it! Write it again with a capital I.",
+            "read": "Tim and i sit.",
             "lines": 1
           },
           {

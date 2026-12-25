@@ -85,9 +85,9 @@
           {"type": "count-circle", "picture": "elephant", "count": 3, "choices": [3, 4, 5]},
           {"type": "count-circle", "picture": "mouse", "count": 6, "choices": [5, 6, 7]},
           {
-            "type": "free-text",
-            "text": "Which had more, the elephants or the mice? Circle it.",
-            "choices": ["elephants", "mice"]
+            "type": "circle-picture",
+            "prompt": "Which had more, the elephants or the mice? Circle it.",
+            "pictures": ["elephant", "mouse"]
           },
           {
             "type": "draw-box",

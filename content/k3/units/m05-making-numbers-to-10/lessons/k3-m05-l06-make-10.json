@@ -95,11 +95,7 @@
           },
           {"type": "equation-blanks", "expression": "5 + __ = 10", "picture": "star"},
           {"type": "equation-blanks", "expression": "10 = 2 + __", "picture": "star"},
-          {
-            "type": "draw-box",
-            "prompt": "Draw 6 apples. Draw more apples to make 10. Write: 6 + __ = 10",
-            "lines": 1
-          }
+          {"type": "draw-box", "prompt": "Draw 6 apples. Draw more apples to make 10. Write: 6 + __ = 10", "lines": 0}
         ]
       }
     ],

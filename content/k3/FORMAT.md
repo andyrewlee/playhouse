@@ -63,7 +63,7 @@ Each unit's check items are in `unit.json` under `checks`: each standard the uni
 
 ## Worksheet spec (`printableSpec`)
 
-`{"worksheets": [{"title", "instructions_parent", "items": [...]}]}`: one one-page worksheet with 4 to 6 items. `instructions_parent` tells the parent how to run it (she cannot read yet at the start of the year). Item types (`tools/render.py` draws exactly these; `tools/render-README.md` says how):
+`{"worksheets": [{"title", "instructions_parent", "items": [...]}]}`: one worksheet with 4 to 6 items, on one page or two. `instructions_parent` tells the parent how to run it (she cannot read yet at the start of the year). Item types (`tools/render.py` draws exactly these; `tools/render-README.md` says how):
 
 - `trace-write`: `{"glyphs": ["a","a","a"], "prompt"?}` trace gray glyphs then write
 - `count-circle`: `{"picture", "count", "choices": [n,n,n]}` circle how many
@@ -72,7 +72,7 @@ Each unit's check items are in `unit.json` under `checks`: each standard the uni
 - `match-lines`: `{"prompt", "left": [...], "right": [...]}` strings, or "pic:cat" for pictures
 - `fill-frame`: `{"number", "frame": "five|ten|double-ten", "prompt"}`
 - `equation-blanks`: `{"expression": "3 + 2 = __", "picture"?}` (`__` is a blank)
-- `draw-box`: `{"prompt", "lines": 0-3}` drawing box with optional writing lines
+- `draw-box`: `{"prompt", "lines": 0-3, "start_dots"?}` drawing box with optional writing lines; `start_dots` leaves out the box and starts each line with a green dot
 - `word-boxes`: `{"picture", "boxes": 3}` write one letter per sound box
 - `cut-sort`: `{"prompt", "categories": [...], "cards": [{"text"?, "picture"?}]}`
 - `number-line`: `{"from", "to", "prompt"}`
@@ -80,7 +80,9 @@ Each unit's check items are in `unit.json` under `checks`: each standard the uni
 - `shapes`: `{"prompt", "shapes": [{"shape", "rotation", "size"}]}`
 - `compare-numbers`: `{"left", "right", "prompt"}`
 - `missing-number`: `{"sequence": [1, 2, null, 4], "prompt"?}`
-- `free-text`: `{"text", "choices"?, "lines"?}` with words to circle, and lines to write on (a number)
+- `free-text`: `{"text", "read"?, "choices"?, "checks"?, "lines"?, "grown_up"?}`. `text` is said by the grown-up. `read` is printed large, for the child: `\n` starts a line, two spaces leave a wide gap, `pic:cat` is a picture and `__` a box. `choices` are words to circle, `checks` a list with boxes to tick, `lines` a number of rows to write on. `grown_up` puts the item on a gray tint: it is the grown-up's to do
+
+In a prompt, `__` (two underscores) prints a box for a number. Three or more print a line, for words said aloud.
 
 Picture keys come from `assets/picture-words.json`. Printable ids come from `printables/catalog.json`.
 

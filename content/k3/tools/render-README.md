@@ -14,7 +14,7 @@ Testing options: `--units-dir DIR` reads lessons from `DIR/<unit>/lessons/*.json
 
 A full run takes about 5 seconds. A file is rewritten only when its content changes, and PDFs are built in reportlab's invariant mode with pictures named by their content (not their path), so a second run, on any machine and from any folder, changes nothing and reports `unchanged`. A lesson file that fails to parse is skipped with a warning. The exit code is 1 when a lesson could not be rendered.
 
-Each worksheet is one page with a Name/Date line, a big title in ink beside a short bar in the strand's color (from the unit code: M, F, R or C; the same header as the grade 1 to 8 worksheets) and numbered items. `instructions_parent` is printed at the bottom (9 pt), with a 12 pt key that names the pictures for each item (emoji can be ambiguous). The footer reads `Kindergarten · <subject> · <unit code> Lesson <order> · <title>` and the lesson id.
+Each worksheet is one page, or two, with a Name/Date line, a big title in ink beside a short bar in the strand's color (from the unit code: M, F, R or C; the same header as the grade 1 to 8 worksheets) and numbered items. `instructions_parent` is printed at the bottom (9 pt), with a 12 pt key that names the pictures for each item (emoji can be ambiguous). The footer reads `Kindergarten · <subject> · <unit code> Lesson <order> · <title>` and the lesson id.
 
 ## Print rules (US Letter, home printers)
 
@@ -27,22 +27,22 @@ All 16 types in [../FORMAT.md](../FORMAT.md) are drawn:
 
 - **trace-write**: gray dashed letters on primary-ruled lines, with space to write. Tall letters reach the top line and small letters reach the dashed line (DejaVu Sans proportions).
 - **count-circle**: the pictures in rows of 5 or 10, with large numbers to circle.
-- **count-write**: the pictures, plus a box with a primary-ruled writing line.
+- **count-write**: the pictures (or, for a count of 0, an empty box), plus a box with a primary-ruled writing line.
 - **circle-picture**, **word-boxes**: word-boxes are sound boxes with a dashed midline and a baseline.
 - **match-lines**: two columns with dots. With 4 or more pairs, it switches to a top row and a bottom row. `"pic:key"` entries show pictures.
 - **fill-frame**: a five, ten or double-ten frame next to the target number. Circles to color are printed when the prompt says "color", or when the page's instructions say it and the number fills the frame exactly.
 - **equation-blanks**: `__` (or `?`) becomes a box to write in. An optional picture is shown at the left.
-- **draw-box**: a box with 0 to 3 primary-ruled lines under it.
-- **cut-sort**: a sort mat with one column per category, and dashed cut-out cards with a scissors note. Each column is tall enough to hold its share of the cards.
+- **draw-box**: a box with 0 to 3 primary-ruled lines under it (30 points from line to line at least). With `start_dots`, only the lines, each with a green dot where it starts.
+- **cut-sort**: a sort mat with one column per category, and dashed cut-out cards with a scissors note. All the words of one set are the same size. A card whose `text` says more than its picture's name prints both, picture above words. Each column is tall enough to hold its share of the cards.
 - **number-line**: ticks and numbers, with arrows at both ends.
 - **read-sentence**: the sentence on primary lines, with a box to draw in, or `stars` to color, one for each reading.
 - **shapes**: all 2D and 3D shapes in the guide, drawn at the given rotation and size. 3D shapes show hidden edges as dashed lines.
 - **compare-numbers**, **missing-number**: a missing number is an empty highlighted box.
-- **free-text**: plain text, with optional `choices` (words to circle) and `lines` to write on.
+- **free-text**: plain text, with optional `read` (26 pt words for the child, with pictures, wide gaps and boxes), `checks`, `choices` and `lines`; `grown_up` items sit on a gray tint.
 
 An unknown item type prints only its prompt, with a warning.
 
-Items share the page. Each item has a preferred size, a comfortable minimum and a hard floor. Stretchy items (drawing boxes, sort mats) give up space first. If the items cannot fit even at their floors, the worksheet continues on a second page, titled "(continued)", rather than printing too small for a 5-year-old. A drawing box is never under 0.8 in tall (`DRAW_MIN`), so about 20 of the 173 lessons take a second page.
+Items share the page. Each item has a preferred size, a comfortable minimum and a hard floor. Stretchy items (drawing boxes, sort mats) give up space first. If the items cannot fit even at their floors, the worksheet continues on a second page, titled "(continued)", rather than printing too small for a 5-year-old. A drawing box is never under 1 in tall (`DRAW_MIN`), a writing row never under 44 pt (`LINE_MIN`) and a sentence to read never under 23 pt (`READ_MIN`), so about 85 of the 173 lessons take a second page. A page with room to spare gives it to the boxes to draw in and to one more row under the letters to trace.
 
 ## Pictures
 

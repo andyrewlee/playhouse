@@ -77,9 +77,9 @@
     "worksheets": [
       {
         "title": "My Favorite Book",
-        "instructions_parent": "Read each line to your child. Write the book title they tell you in the first box (or they copy it from the cover). They draw their favorite part and tell you their reason; write it on the lines, leaving the capital I for them. They trace the capital I row and match each small letter to its capital.",
+        "instructions_parent": "Read each line to your child. Write the book title they tell you on the first line (or they copy it from the cover). They draw their favorite part and tell you their reason; write it on the lines, leaving the capital I for them. They trace the capital I row and match each small letter to its capital.",
         "items": [
-          {"type": "free-text", "text": "My favorite book is ______________________."},
+          {"type": "free-text", "text": "My favorite book is", "lines": 1},
           {
             "type": "draw-box",
             "prompt": "Draw your favorite part. I like it because ___.",

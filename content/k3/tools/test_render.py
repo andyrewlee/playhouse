@@ -49,6 +49,22 @@ class Faults(unittest.TestCase):
         self.assertEqual(render.item_faults({"type": "count-write", "picture": "apple", "count": 3}), [])
 
 
+class Sizes(unittest.TestCase):
+    def test_a_number_sentence_with_boxes_stays_on_one_line(self):
+        rows = render.prompt_rows("Draw 6 flowers. Color some pink and some blue. Write: 6 = __ + __", 505)
+        self.assertEqual(rows[-1], ["6", "=", None, "+", None])
+        self.assertTrue(render.has_boxes("7 = 5 + __"))
+        self.assertFalse(render.has_boxes("Write: I like ___."))
+
+    def test_rows_to_write_on_and_boxes_to_draw_in_are_never_too_small(self):
+        item = {"type": "draw-box", "prompt": "Draw it.", "lines": 2}
+        least = render.item_floor_height(item, 505, render.item_min_height(item, 505, render.item_pref_height(item, 505)))
+        self.assertGreaterEqual(least - render.prompt_height("Draw it.", 505), 72 + 2 * 44)
+
+    def test_a_line_to_read_keeps_its_wide_gaps_boxes_and_pictures(self):
+        self.assertEqual(render.read_tokens("I  see pic:cat __"), [["I"], ["see", "pic:cat", None]])
+
+
 class EveryWorksheet(unittest.TestCase):
     def test_every_spec_prints_all_it_says(self):
         faults = [f"{lid} item {i}: {fault}"

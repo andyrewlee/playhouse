@@ -87,11 +87,7 @@
             "prompt": "Which group had the fewest? Circle it.",
             "pictures": ["star", "heart", "moon"]
           },
-          {
-            "type": "draw-box",
-            "prompt": "Write the groups in order from fewest to most: __ __ __",
-            "lines": 1
-          }
+          {"type": "draw-box", "prompt": "Draw the groups in order, from fewest to most.", "lines": 0}
         ]
       }
     ],

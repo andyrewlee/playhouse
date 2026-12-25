@@ -126,7 +126,8 @@
           },
           {
             "type": "free-text",
-            "text": "Grown-up: point to any number on the hundred chart. Your child says its name and the number after it. Do 3 numbers."
+            "text": "For the grown-up. Point to any number on the hundred chart. Your child says its name and the number after it. Do 3 numbers.",
+            "grown_up": true
           }
         ]
       }

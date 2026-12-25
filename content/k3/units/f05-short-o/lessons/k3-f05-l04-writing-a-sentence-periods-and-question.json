@@ -79,14 +79,8 @@
             "glyphs": [".", "?", ".", "?"],
             "prompt": "Trace and write a period and a question mark."
           },
-          {
-            "type": "free-text",
-            "text": "Write . or ? at the end:   The cat is big ___     Is the cat big ___"
-          },
-          {
-            "type": "free-text",
-            "text": "Write . or ? at the end:   Can we go ___     We can go ___"
-          },
+          {"type": "free-text", "text": "Write . or ? at the end.", "read": "The cat is big __\nIs the cat big __"},
+          {"type": "free-text", "text": "Write . or ? at the end.", "read": "Can we go __\nWe can go __"},
           {
             "type": "read-sentence",
             "sentence": "Can the dog hop?",

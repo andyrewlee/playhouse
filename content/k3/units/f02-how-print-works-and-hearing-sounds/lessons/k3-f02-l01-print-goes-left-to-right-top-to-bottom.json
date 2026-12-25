@@ -73,7 +73,7 @@
     "worksheets": [
       {
         "title": "Left to Right",
-        "instructions_parent": "Before your child starts, put a green dot at the left of each row and line. For the matching row, they start at each picture on the left and draw a line across to the same picture on the right. For the short poem, read it aloud slowly while they sweep their finger under each line, starting at the green dot, and swoosh back at the end. On the writing lines, they draw a row of small circles from left to right, like reading.",
+        "instructions_parent": "For the matching row, they start at each picture on the left and draw a line across to the same picture on the right. For the short poem, read it aloud slowly while they sweep their finger under each line and swoosh back at the end. On the lines at number 3, they start at the green dot and draw a row of small circles from left to right, like reading.",
         "items": [
           {
             "type": "match-lines",
@@ -83,12 +83,14 @@
           },
           {
             "type": "free-text",
-            "text": "The sun is up.\nThe cat can run.\nThe dog can play\nin the sun all day."
+            "text": "Read with your finger. Go across, then down.",
+            "read": "The sun is up.\nThe cat can run.\nThe dog can play\nin the sun all day."
           },
           {
             "type": "draw-box",
             "prompt": "Start at the green dot on each line. Draw circles going this way →",
-            "lines": 3
+            "lines": 3,
+            "start_dots": true
           },
           {
             "type": "draw-box",

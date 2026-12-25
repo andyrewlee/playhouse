@@ -68,12 +68,17 @@
         "title": "Space Detective",
         "instructions_parent": "Read each sentence aloud to your child, pointing to each word. They color each space with a crayon dot (or draw a small star in it), then count the words and you write the number next to the sentence. On the last part, write a short sentence about them together on the lines ('[Name] can jump.'): they write their name and make a finger space, and you write the rest.",
         "items": [
-          {"type": "free-text", "text": "I see a cat.    (How many words? ___)"},
-          {"type": "free-text", "text": "The dog can run.    (How many words? ___)"},
-          {"type": "free-text", "text": "We like the big red bus.    (How many words? ___)"},
+          {"type": "free-text", "text": "Color each space. How many words? __", "read": "I  see  a  cat."},
+          {"type": "free-text", "text": "Color each space. How many words? __", "read": "The  dog  can  run."},
           {
             "type": "free-text",
-            "text": "Uh oh! No spaces: Icanhop.  Draw a line where each space should go."
+            "text": "Color each space. How many words? __",
+            "read": "We  like  the  big  red  bus."
+          },
+          {
+            "type": "free-text",
+            "text": "Uh oh! No spaces. Draw a line where each space should go.",
+            "read": "Icanhop."
           },
           {
             "type": "draw-box",

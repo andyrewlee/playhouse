@@ -156,7 +156,8 @@
           },
           {
             "type": "free-text",
-            "text": "For the parent: Highest number your child counted to with no help. Day 1: ______  Day 2: ______  Numbers they skipped: ______"
+            "text": "For the grown-up. Highest number your child counted to with no help. Day 1: ______  Day 2: ______  Numbers they skipped: ______",
+            "grown_up": true
           }
         ]
       }

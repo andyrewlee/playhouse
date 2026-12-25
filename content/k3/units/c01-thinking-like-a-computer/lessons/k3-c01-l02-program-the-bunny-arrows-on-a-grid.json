@@ -75,8 +75,8 @@
             "left": ["↑", "→", "↓", "←"],
             "right": ["right", "up", "left", "down"]
           },
-          {"type": "free-text", "text": "Bunny path: → → ↓   How many steps? ____"},
-          {"type": "free-text", "text": "Bunny path: ↑ ↑ ↑ → →   How many steps? ____"},
+          {"type": "free-text", "text": "Follow the bunny path. How many steps?", "read": "→ → ↓  __"},
+          {"type": "free-text", "text": "Follow the bunny path. How many steps?", "read": "↑ ↑ ↑ → →  __"},
           {
             "type": "draw-box",
             "prompt": "Draw 3 squares in a row: bunny, empty, carrot. Draw the arrows.",

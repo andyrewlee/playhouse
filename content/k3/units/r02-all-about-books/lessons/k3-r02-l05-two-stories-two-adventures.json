@@ -81,12 +81,12 @@
           {
             "type": "circle-picture",
             "prompt": "Circle where Poppy's adventure happened.",
-            "pictures": ["lake", "park", "school"]
+            "pictures": ["lake", "slide", "school"]
           },
           {
             "type": "circle-picture",
             "prompt": "Circle where Benny's adventure happened.",
-            "pictures": ["park", "farm", "lake"]
+            "pictures": ["slide", "farm", "lake"]
           },
           {
             "type": "cut-sort",

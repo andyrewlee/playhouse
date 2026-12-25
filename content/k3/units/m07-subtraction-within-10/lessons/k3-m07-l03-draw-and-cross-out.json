@@ -62,19 +62,11 @@
           {
             "type": "draw-box",
             "prompt": "6 fish are in a tank. 2 swim behind a rock and hide. How many fish can you see? __",
-            "lines": 1
+            "lines": 0
           },
-          {"type": "draw-box", "prompt": "8 balloons. 3 pop. How many are left? __", "lines": 1},
-          {
-            "type": "draw-box",
-            "prompt": "5 bugs on a leaf. 5 crawl away. How many are left? __",
-            "lines": 1
-          },
-          {
-            "type": "draw-box",
-            "prompt": "10 cookies in a jar. Dad takes 4. How many are left? __",
-            "lines": 1
-          },
+          {"type": "draw-box", "prompt": "8 balloons. 3 pop. How many are left? __", "lines": 0},
+          {"type": "draw-box", "prompt": "5 bugs on a leaf. 5 crawl away. How many are left? __", "lines": 0},
+          {"type": "draw-box", "prompt": "10 cookies in a jar. Dad takes 4. How many are left? __", "lines": 0},
           {"type": "count-circle", "picture": "balloon", "count": 4, "choices": [3, 4, 5]}
         ]
       }

@@ -127,7 +127,8 @@
           },
           {
             "type": "free-text",
-            "text": "Grown-up: your child points to the top three rows of the hundred chart and counts from 1 to 30 out loud. Check when done: [ ]"
+            "text": "For the grown-up. Your child points to the top three rows of the hundred chart and counts from 1 to 30 out loud. Check when done: ☐",
+            "grown_up": true
           }
         ]
       }

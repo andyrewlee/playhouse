@@ -92,7 +92,8 @@
         "items": [
           {
             "type": "free-text",
-            "text": "I am a reader! This year I learned 34 heart words and read 8 books."
+            "text": "This year I learned 34 heart words and read 8 books.",
+            "read": "I am a reader!"
           },
           {
             "type": "read-sentence",

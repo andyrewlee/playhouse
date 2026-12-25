@@ -87,7 +87,7 @@
           {"type": "word-boxes", "picture": "cat", "boxes": 3},
           {"type": "word-boxes", "picture": "map", "boxes": 3},
           {"type": "word-boxes", "picture": "fan", "boxes": 3},
-          {"type": "free-text", "text": "sat  →  mat  →  map  →  cap  →  can"},
+          {"type": "free-text", "text": "Read each word. What changed?", "read": "sat → mat → map → cap → can"},
           {
             "type": "match-lines",
             "prompt": "Read the word. Draw a line to its picture.",

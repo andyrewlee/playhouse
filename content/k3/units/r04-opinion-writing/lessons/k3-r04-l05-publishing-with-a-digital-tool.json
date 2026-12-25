@@ -68,10 +68,10 @@
     "worksheets": [
       {
         "title": "Ready to Publish!",
-        "instructions_parent": "Read each line to your child. In the first box they draw the picture they will publish. Write their opinion and reason on the second line as they tell it. They circle the tools you used. Go through the speaker voice checklist together after their recording and let them check each one. In the last box they draw their audience.",
+        "instructions_parent": "Read each line to your child. In the first box they draw the picture they will publish. Write their opinion and reason on the lines as they tell it. They circle the tools you used. Go through the speaker voice checklist together after their recording and let them check each one. In the last box they draw their audience.",
         "items": [
           {"type": "draw-box", "prompt": "Draw the picture you will publish.", "lines": 0},
-          {"type": "free-text", "text": "My opinion: I like ______________ because ______________."},
+          {"type": "free-text", "text": "My opinion: I like ... because ...", "lines": 2},
           {
             "type": "circle-picture",
             "prompt": "Circle the tools we used to publish.",
@@ -79,7 +79,8 @@
           },
           {
             "type": "free-text",
-            "text": "Speaker voice checklist:  Loud enough?   Slow and clear?   Faced the microphone?   Smiled?"
+            "text": "Speaker voice checklist",
+            "checks": ["Loud enough", "Slow and clear", "Faced the microphone", "Smiled"]
           },
           {
             "type": "draw-box",

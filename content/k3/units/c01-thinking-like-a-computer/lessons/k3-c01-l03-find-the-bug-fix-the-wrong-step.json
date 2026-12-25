@@ -64,7 +64,7 @@
     "worksheets": [
       {
         "title": "Bug Hunt",
-        "instructions_parent": "Read each row to your child. In the first two rows, they circle the picture that is the silly step (the bug). For the arrows, read the path aloud; they circle the wrong arrow and draw the right one above it. In the box, they draw the fix for the first row.",
+        "instructions_parent": "Read each row to your child. In the first two rows, they circle the picture that is the silly step (the bug). For the arrows, read the path aloud; they circle the wrong arrow and draw the right one in the last box. In the box, they draw the fix for the first row.",
         "items": [
           {
             "type": "circle-picture",
@@ -78,7 +78,8 @@
           },
           {
             "type": "free-text",
-            "text": "The carrot is 2 squares to the right. Bunny path: →  ↓   Circle the bug. Draw the right arrow."
+            "text": "The bunny wants the carrot, 2 squares to the right. Circle the bug in the path. Write the right arrow in the box.",
+            "read": "pic:rabbit __ pic:carrot  → ↓  __"
           },
           {"type": "draw-box", "prompt": "Draw the fix: what does a seed really need?", "lines": 0}
         ]

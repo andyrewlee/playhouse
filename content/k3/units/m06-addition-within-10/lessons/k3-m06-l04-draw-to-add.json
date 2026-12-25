@@ -64,18 +64,10 @@
           {
             "type": "draw-box",
             "prompt": "2 fish are in a bowl. 3 more fish are put in. How many fish now? __",
-            "lines": 1
+            "lines": 0
           },
-          {
-            "type": "draw-box",
-            "prompt": "There are 5 red cars and 3 blue cars. How many cars in all? __",
-            "lines": 1
-          },
-          {
-            "type": "draw-box",
-            "prompt": "6 ants are on a log. 1 more ant comes. How many ants now? __",
-            "lines": 1
-          }
+          {"type": "draw-box", "prompt": "There are 5 red cars and 3 blue cars. How many cars in all? __", "lines": 0},
+          {"type": "draw-box", "prompt": "6 ants are on a log. 1 more ant comes. How many ants now? __", "lines": 0}
         ]
       }
     ],

@@ -142,7 +142,9 @@
           },
           {
             "type": "free-text",
-            "text": "Grown-up: hold up a spoon. Ask your child to tell you 2 things they could measure about it. Write their words here: ________"
+            "text": "For the grown-up. Hold up a spoon. Ask your child to tell you 2 things they could measure about it. Write their words here.",
+            "lines": 1,
+            "grown_up": true
           }
         ]
       }

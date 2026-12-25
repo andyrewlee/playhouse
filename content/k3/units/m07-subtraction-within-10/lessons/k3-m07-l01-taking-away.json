@@ -80,11 +80,7 @@
             "prompt": "Color 4. Put an X on all 4. How many are left? __"
           },
           {"type": "count-circle", "picture": "cookie", "count": 3, "choices": [2, 3, 4]},
-          {
-            "type": "draw-box",
-            "prompt": "Draw 6 balls. Put an X on 1. How many are left? __",
-            "lines": 1
-          }
+          {"type": "draw-box", "prompt": "Draw 6 balls. Put an X on 1. How many are left? __", "lines": 0}
         ]
       }
     ],

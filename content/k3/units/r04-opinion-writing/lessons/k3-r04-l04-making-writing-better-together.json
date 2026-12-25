@@ -70,13 +70,13 @@
         "title": "Make It Better",
         "instructions_parent": "Read each line to your child. For the short sentences, ask them the question in the box, they answer out loud in a full sentence, and draw the new detail; you write their new, longer sentence on the lines (or they write some words by sounds). For the last box, they pick a page from their writing folder and draw one thing they would add to it.",
         "items": [
-          {"type": "free-text", "text": "Before: I like dogs."},
+          {"type": "free-text", "text": "Before:", "read": "I like dogs."},
           {
             "type": "draw-box",
             "prompt": "Make it better: What kind of dog? What does it do? Draw it. Tell me your new sentence.",
             "lines": 2
           },
-          {"type": "free-text", "text": "Before: I see a cat."},
+          {"type": "free-text", "text": "Before:", "read": "I see a cat."},
           {
             "type": "draw-box",
             "prompt": "Make it better: What color is the cat? What is it doing? Draw it. Tell me your new sentence.",

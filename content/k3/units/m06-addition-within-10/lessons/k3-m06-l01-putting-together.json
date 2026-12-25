@@ -87,7 +87,7 @@
           {
             "type": "draw-box",
             "prompt": "Draw 2 balls and 4 more balls next to them. How many balls in all? Write it: __ and __ make __",
-            "lines": 1
+            "lines": 0
           }
         ]
       }

@@ -73,9 +73,20 @@
             "glyphs": ["0", "0", "0", "0"],
             "prompt": "Trace, then write. Start at the top and curve around."
           },
-          {"type": "count-circle", "picture": "cat", "count": 0, "choices": [0, 1, 2]},
+          {
+            "type": "count-circle",
+            "picture": "cat",
+            "count": 0,
+            "choices": [0, 1, 2],
+            "prompt": "How many cats are in the box? Circle the number."
+          },
           {"type": "count-write", "picture": "apple", "count": 3},
-          {"type": "count-write", "picture": "fish", "count": 0},
+          {
+            "type": "count-write",
+            "picture": "fish",
+            "count": 0,
+            "prompt": "How many fish are in the tank? Write the number."
+          },
           {
             "type": "missing-number",
             "sequence": [3, 2, 1, null],

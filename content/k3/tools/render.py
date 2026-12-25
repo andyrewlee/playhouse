@@ -285,6 +285,11 @@ def draw_block(c, text, cx, cy, font, size, max_w, max_h, min_size=CHILD_MIN_PT,
     return fs, len(lines)
 
 
+def says_more(card):
+    """Is the text of a card with a picture more than the picture's name (a story event, a fact)?"""
+    return bool(card.get("text")) and str(card["text"]).strip().lower() != str(card["picture"]).lower()
+
+
 def label_text(label):
     """The words of a text label, or '' for a picture label."""
     if isinstance(label, dict):
@@ -365,7 +370,63 @@ def wrap_lines(text, font, size, w):
 PROMPT_FONT, PROMPT_SIZE, PROMPT_LEAD = "Sans-Bold", 14, 18
 
 
+BOX_W, BOX_H, BOX_LEAD = 40, 32, 38      # a box for a number inside a prompt: room for a five-year-old's numeral
+
+
+def prompt_rows(text, w):
+    """A prompt with `__` boxes, as rows of words and None (a box). A number sentence is never cut in two."""
+    units = []
+    for word in text.split():
+        box = re.fullmatch(r"__([.,]?)", word)
+        kind = "box" if box else ("math" if re.fullmatch(r"[\d+=-]+", word) else "word")
+        tokens = ([None] + ([box[1]] if box[1] else [])) if box else [word]
+        math = {"box", "math"}
+        if units and kind in math and units[-1][0] in math and not (kind == "box" and units[-1][1][-1] is None):
+            units[-1][1].extend(tokens)
+            units[-1][0] = kind
+        else:
+            units.append([kind, tokens])
+    space = pdfmetrics.stringWidth(" ", PROMPT_FONT, PROMPT_SIZE)
+
+    def width(tokens):
+        return sum(BOX_W if t is None else pdfmetrics.stringWidth(t, PROMPT_FONT, PROMPT_SIZE)
+                   for t in tokens) + space * (len(tokens) - 1)
+    rows, used = [[]], 0
+    for _, tokens in units:
+        wide = width(tokens)
+        if rows[-1] and used + space + wide > w:
+            rows.append([])
+            used = 0
+        used += (space if rows[-1] else 0) + wide
+        rows[-1].extend(tokens)
+    return rows
+
+
+def has_boxes(text):
+    return bool(re.search(r"(?<!_)__(?!_)", text or ""))
+
+
 def draw_prompt(c, text, x, ytop, w):
+    if has_boxes(text):
+        y = ytop
+        for row in prompt_rows(text, w):
+            boxed = None in row
+            lead = BOX_LEAD if boxed else PROMPT_LEAD
+            base = y - (lead + PROMPT_SIZE * CAP_H) / 2 + (2 if boxed else 0) if boxed else y - PROMPT_SIZE
+            cx = x
+            c.setFont(PROMPT_FONT, PROMPT_SIZE)
+            c.setFillColor(INK)
+            for k, tok in enumerate(row):
+                if k and tok not in (".", ","):
+                    cx += pdfmetrics.stringWidth(" ", PROMPT_FONT, PROMPT_SIZE)
+                if tok is None:
+                    big_box(c, cx, y - lead + 3, BOX_W, BOX_H, lw=1.6)
+                    cx += BOX_W
+                else:
+                    c.drawString(cx, base, tok)
+                    cx += pdfmetrics.stringWidth(tok, PROMPT_FONT, PROMPT_SIZE)
+            y -= lead
+        return ytop - y + 6
     lines = wrap_lines(text, PROMPT_FONT, PROMPT_SIZE, w)
     c.setFont(PROMPT_FONT, PROMPT_SIZE)
     c.setFillColor(INK)
@@ -377,6 +438,8 @@ def draw_prompt(c, text, x, ytop, w):
 
 
 def prompt_height(text, w):
+    if has_boxes(text):
+        return sum(BOX_LEAD if None in row else PROMPT_LEAD for row in prompt_rows(text, w)) + 6
     n = len(wrap_lines(text, PROMPT_FONT, PROMPT_SIZE, w))
     return n * PROMPT_LEAD + (6 if n else 0)
 
@@ -398,7 +461,9 @@ def draw_picture_group(c, key, n, x, y, w, h, max_size=70):
     except (TypeError, ValueError):
         n = 0
     n = min(n, 30)
-    if n <= 0:
+    if n <= 0:                  # none: an empty box, so that it is plain there is nothing in it
+        size = min(h - 6, 90)
+        big_box(c, x + (w - size * 1.6) / 2, y + (h - size) / 2, size * 1.6, size, lw=1.8)
         return
     # rows of 5 read best for counting; fall back to the best grid when 5 per row will not fit
     cols = 5 if n > 5 else n
@@ -432,10 +497,31 @@ def big_box(c, x, y, w, h, fill=None, dash=False, lw=2):
     c.restoreState()
 
 
-def draw_label(c, label, cx, cy, size, max_w, max_h=None):
+PHRASE_PT = 12       # a phrase on a card, which the grown-up reads aloud
+
+
+def words_size(labels, size, max_w, max_h):
+    """One size for all the words on a set of cards or in a matching, so none looks more important."""
+    texts = [t for t in map(label_text, labels) if t]
+    return min([fit_block(t, "Sans-Bold", min(size * (0.75 if len(t) <= 2 else 0.55), 30), max_w, max_h)[0]
+                for t in texts] or [30])
+
+
+def draw_label(c, label, cx, cy, size, max_w, max_h=None, fs=None):
     """Text or 'pic:key' label centred at (cx, cy). Text she reads is never under CHILD_MIN_PT: it wraps
     onto more lines instead of shrinking (the layouts size cards and columns for that)."""
     if isinstance(label, dict):
+        if label.get("picture") and says_more(label):
+            # an event or a fact: the grown-up reads the words, and the picture lets the child tell the card
+            lines = simpleSplit(s(label["text"]), "Sans-Bold", PHRASE_PT, max_w)
+            words_h = len(lines) * PHRASE_PT * 1.15
+            pic = min(size, (max_h if max_h is not None else size) - words_h - 4)
+            top = cy + (pic + words_h + 4) / 2
+            draw_picture(c, label["picture"], cx, top - pic / 2, pic)
+            c.setFillColor(INK)
+            draw_block(c, s(label["text"]), cx, top - pic - 4 - words_h / 2, "Sans-Bold", PHRASE_PT, max_w, words_h + 2,
+                       min_size=PHRASE_PT)
+            return
         if label.get("picture"):
             draw_picture(c, label["picture"], cx, cy, size)
             return
@@ -445,11 +531,7 @@ def draw_label(c, label, cx, cy, size, max_w, max_h=None):
         return
     t = s(label)
     c.setFillColor(INK)
-    if len(t.split()) > 3:
-        # a phrase or sentence the grown-up reads aloud (story events, facts): smaller, wraps inside the card
-        draw_block(c, t, cx, cy, "Sans-Bold", 12, max_w, max_h if max_h is not None else size, min_size=9)
-        return
-    draw_block(c, t, cx, cy, "Sans-Bold", min(size * (0.75 if len(t) <= 2 else 0.55), 30), max_w,
+    draw_block(c, t, cx, cy, "Sans-Bold", fs or min(size * (0.75 if len(t) <= 2 else 0.55), 30), max_w,
                max_h if max_h is not None else size)
 
 
@@ -583,16 +665,22 @@ def match_layout(it, w):
 def cut_layout(it, w):
     """Cards per row, card rows, the smallest card-row height and the smallest mat heading height that keep
     cut-sort words at CHILD_MIN_PT. Returns (per, rows, row_need, head_need)."""
-    caption_cards(it)
     cards, cats = lst(it.get("cards")), lst(it.get("categories"))
     n = len(cards)
+    phrases = [cd for cd in cards if isinstance(cd, dict) and cd.get("picture") and says_more(cd)]
     per = 6 if n > 4 else max(n, 1)
+    if phrases:
+        per = 3 if n in (3, 5, 6) else min(per, 4)
     while per > 1 and w / per - 10 < max([word_w(cd) for cd in cards] or [0]):
         per -= 1
     rows = -(-n // per) if n else 0
     cw = w / max(len(cats), 1)
     lines = max([text_lines(cd, min(w / per, cw - 14) - 10) for cd in cards] or [0])
     row_need = lines * LABEL_LINE + 4 if lines else 0
+    if phrases:
+        inside = min(w / per, cw - 14) - 10
+        row_need = max(len(simpleSplit(s(cd["text"]), "Sans-Bold", PHRASE_PT, inside)) for cd in phrases) \
+            * PHRASE_PT * 1.15 + 4 + 40 + 6
     head_lines = max([text_lines(ct, cw - 24) for ct in cats] or [0])
     return per, rows, row_need, max(26, head_lines * LABEL_LINE + 4)
 
@@ -605,6 +693,9 @@ def cut_size(it, w, row_h):
     k = max(len(lst(it.get("categories"))), 1)
     inside = w / k - 14
     widest = min(w / per, inside)
+    if any(isinstance(cd, dict) and cd.get("picture") and says_more(cd) for cd in cards):
+        row_h = max(row_h, row_need)
+        return widest, head_need + -(-(-(-len(cards) // k)) // max(1, int(inside // widest))) * row_h + 36 + rows * row_h
     cwid = min(widest, max(row_h * 1.25, max([word_w(cd) for cd in cards] or [0]) + 12))
     while cwid < widest and max([text_lines(cd, cwid - 10) for cd in cards] or [0]) * LABEL_LINE + 4 > row_h:
         cwid = min(widest, cwid + 4)
@@ -655,7 +746,7 @@ def item_pref_height(it, w):
         return 80 + (ph if it.get("prompt") else 0)
     if t == "draw-box":
         lines = it.get("lines", 0) if isinstance(it.get("lines"), int) else 0
-        return ph + 170 + lines * 56
+        return ph + (170 if not it.get("start_dots") else 0) + lines * 56
     if t == "word-boxes":
         return ph + 90
     if t == "cut-sort":
@@ -674,8 +765,7 @@ def item_pref_height(it, w):
     if t == "missing-number":
         return ph + 76
     if t == "free-text":
-        return (len(simpleSplit(s(it.get("text")), "Sans", 15, w)) * 20 + 8
-                + (it.get("lines") or 0) * 50 + (36 if it.get("choices") else 0))
+        return free_text_height(it, w)
     return ph + 60
 
 
@@ -686,7 +776,7 @@ def item_min_height(it, w, pref):
     ph = prompt_height(s(it.get("prompt")) or WS_DEFAULT_PROMPT.get(t, ""), w)
     if t == "draw-box":
         lines = it.get("lines", 0) if isinstance(it.get("lines"), int) else 0
-        m = ph + 80 + min(lines, 3) * 40
+        m = ph + (90 + min(lines, 3) * 48 if not it.get("start_dots") else lines * 48)
     elif t == "read-sentence":
         nl = len(simpleSplit(s(it.get("sentence")), "Sans", 26, w)) or 1
         m = ph + nl * 44 + (48 if it.get("stars") else 100)
@@ -724,7 +814,9 @@ def item_min_height(it, w, pref):
     return min(pref, m)
 
 
-DRAW_MIN = 58      # a box to draw in is never shorter than this (points): five-year-olds draw big
+READ_MIN = 23      # a sentence the child reads alone is never smaller than this
+LINE_MIN = 44      # a writing row under a drawing box: 30 points from line to line, and room for tails
+DRAW_MIN = 72      # a box to draw in is never shorter than this (points): five-year-olds draw big
 
 
 def item_floor_height(it, w, mn):
@@ -735,11 +827,11 @@ def item_floor_height(it, w, mn):
     if t == "trace-write":
         f = ph + len(trace_rows(it, w, 46)) * 38
     elif t == "read-sentence":
-        nl = len(simpleSplit(s(it.get("sentence")), "Sans", 19, w)) or 1
-        f = ph + nl * 34 + 8 + (36 if it.get("stars") else DRAW_MIN)
+        nl = len(simpleSplit(s(it.get("sentence")), "Sans", READ_MIN, w - 10)) or 1
+        f = ph + nl * READ_MIN * 1.8 + 8 + (36 if it.get("stars") else DRAW_MIN)
     elif t == "draw-box":
         lines = it.get("lines", 0) if isinstance(it.get("lines"), int) else 0
-        f = ph + DRAW_MIN + min(lines, 3) * 30
+        f = ph + (DRAW_MIN if not it.get("start_dots") else 0) + min(lines, 3) * LINE_MIN
     elif t == "free-text":
         f = mn
     elif t == "number-line":
@@ -748,12 +840,116 @@ def item_floor_height(it, w, mn):
         # her words stay at CHILD_MIN_PT, so a row never gets shorter than its words
         n = max(len(lst(it.get("left"))), len(lst(it.get("right"))), 1)
         two, _, _, need = match_layout(it, w)
-        f = max(ph + (mn - ph) * 0.6, ph + (n * need if not two else 40 + 2 * need))
+        f = ph + (n * max(need, 36) if not two else 40 + 2 * max(need, 36))
     elif t == "cut-sort":
         f = ph + cut_size(it, w, max(44, cut_layout(it, w)[2]))[1]
+    elif t in ("count-circle", "count-write", "circle-picture", "word-boxes", "equation-blanks", "missing-number"):
+        f = ph + (mn - ph) * 0.8       # things to count, circle or write in stay large
     else:
-        f = ph + (mn - ph) * 0.6
+        f = ph + (mn - ph) * 0.7
     return min(mn, f)
+
+
+def item_room(it, w, pref):
+    """How much more than its preferred height an item can use, when the page has room to spare: a
+    larger box to draw in, or one more row to write on."""
+    t = it.get("type")
+    if t == "draw-box" and not it.get("start_dots"):
+        return 130
+    if t == "read-sentence" and not it.get("stars"):
+        return 90
+    if t == "trace-write":
+        return 62
+    return 0
+
+
+FREE_PT, FREE_LEAD, READ_PT = 15, 20, 26
+CHECK_LEAD = 26
+
+
+def read_tokens(line):
+    """A line the child reads: words, `pic:key` pictures, and None for a `__` box. Two spaces in the
+    text keep a wide gap (to color, or to put a mark in)."""
+    return [[None if tok == "__" else tok for tok in part.split()] for part in re.split(r" {2,}", line.strip())]
+
+
+def read_width(tok, fs):
+    if tok is None:
+        return fs * 1.5
+    if tok.startswith("pic:"):
+        return fs * 1.7
+    return pdfmetrics.stringWidth(tok, "Sans", fs)
+
+
+def read_line_width(line, fs):
+    return sum(sum(read_width(tok, fs) for tok in part) + fs * 0.32 * (len(part) - 1) for part in line) \
+        + fs * 1.05 * (len(line) - 1)
+
+
+def free_layout(it, w):
+    """(lines of the direction, lines to read, their size, their lead)."""
+    w -= 20 if it.get("grown_up") else 0
+    said = [] if it.get("read") else simpleSplit(s(it.get("text")), "Sans", FREE_PT, w)
+    read = [read_tokens(ln) for ln in it["read"].split("\n")] if it.get("read") else []
+    fs = READ_PT
+    while read and fs > CHILD_MIN_PT and max(read_line_width(ln, fs) for ln in read) > w:
+        fs -= 0.5
+    if read and max(read_line_width(ln, fs) for ln in read) > w:
+        warn(f"a line to read is too long at {CHILD_MIN_PT} pt: {it.get('read')!r}")
+    return said, read, fs, fs * 1.75
+
+
+def free_text_height(it, w):
+    said, read, fs, lead = free_layout(it, w)
+    return ((prompt_height(s(it.get("text")), w) if read else len(said) * FREE_LEAD) + 8 + len(read) * lead + len(lst(it.get("checks"))) * CHECK_LEAD
+            + (4 if it.get("checks") else 0)
+            + (it.get("lines") or 0) * 50 + (36 if it.get("choices") else 0))
+
+
+def draw_free_text(c, it, x, ytop, w, h):
+    said, read, fs, lead = free_layout(it, w)
+    if it.get("grown_up"):       # a job for the grown-up, on a tint so it is not taken for the child's
+        c.setFillColor(colors.HexColor("#f1f1f1"))
+        c.roundRect(x - 2, ytop - h, w + 2, h, 6, stroke=0, fill=1)
+        x, w = x + 8, w - 20
+        ytop -= 3
+    c.setFillColor(INK)
+    y = ytop - (draw_prompt(c, s(it.get("text")), x, ytop, w) if read else 0) - FREE_PT
+    for ln in said:
+        c.setFont("Sans", FREE_PT)
+        c.drawString(x, y, ln)
+        y -= FREE_LEAD
+    for ln in read:
+        base = y + FREE_PT - lead + fs * 0.5
+        cx = x + 4
+        for part in ln:
+            for tok in part:
+                wide = read_width(tok, fs)
+                if tok is None:
+                    big_box(c, cx, base - fs * 0.3, wide, fs * 1.35, lw=1.8)
+                elif tok.startswith("pic:"):
+                    draw_picture(c, tok, cx + wide / 2, base + fs * 0.36, wide)
+                else:
+                    c.setFont("Sans", fs)
+                    c.setFillColor(INK)
+                    c.drawString(cx, base, tok)
+                cx += wide + fs * 0.32
+            cx += fs * 0.73
+        y -= lead
+    for ln in lst(it.get("checks")):
+        c.setStrokeColor(INK)
+        c.setLineWidth(1.6)
+        c.rect(x + 2, y - 7, 17, 17, stroke=1, fill=0)
+        c.setFillColor(INK)
+        c.setFont("Sans", FREE_PT)
+        c.drawString(x + 28, y - 4, s(ln))
+        y -= CHECK_LEAD
+    choices = lst(it.get("choices"))
+    for i, ch in enumerate(choices):     # words to circle, big and well apart
+        c.setFont("Sans-Bold", CHILD_MIN_PT)
+        c.drawCentredString(x + w * (i + 0.5) / len(choices), y - 6, s(ch))
+    for i in range(it.get("lines") or 0):
+        primary_lines(c, x, y - 34 - i * 50 - (36 if choices else 0), w, 31)
 
 
 def trace_rows(it, w, cap):
@@ -779,18 +975,7 @@ def draw_item(c, it, x, ytop, w, h, color):
     t = it.get("type")
     prompt = s(it.get("prompt")) or WS_DEFAULT_PROMPT.get(t, "")
     if t == "free-text":
-        c.setFont("Sans", 15)
-        c.setFillColor(INK)
-        y = ytop - 15
-        for ln in simpleSplit(s(it.get("text")), "Sans", 15, w):
-            c.drawString(x, y, ln)
-            y -= 20
-        choices = lst(it.get("choices"))
-        for i, ch in enumerate(choices):     # words to circle, big and well apart
-            c.setFont("Sans-Bold", CHILD_MIN_PT)
-            c.drawCentredString(x + w * (i + 0.5) / len(choices), y - 6, s(ch))
-        for i in range(it.get("lines") or 0):
-            primary_lines(c, x, y - 34 - i * 50 - (36 if choices else 0), w, 31)
+        draw_free_text(c, it, x, ytop, w, h)
         return
     if t == "equation-blanks" and not it.get("prompt"):
         ph = 0
@@ -807,11 +992,14 @@ def draw_item(c, it, x, ytop, w, h, color):
 
 def d_trace_write(c, it, x, top, w, h, color):
     rows_n = len(trace_rows(it, w, 46))
-    row_h = h / max(rows_n, 1)
+    spare = h - rows_n * 62 >= 56             # room for one empty row to write on
+    row_h = h / max(rows_n + spare, 1)
     cap = max(18, min(46, row_h * 0.74))
     size = cap / CAP_H
     rows = trace_rows(it, w, cap)
-    row_h = h / max(len(rows), 1)
+    row_h = h / max(len(rows) + spare, 1)
+    if spare:
+        primary_lines(c, x, top - len(rows) * row_h - (row_h - cap) * 0.3 - cap, w, cap, mid=X_H / CAP_H)
     gap = size * 0.55
     for i, row in enumerate(rows):
         base = top - i * row_h - (row_h - cap) * 0.3 - cap
@@ -877,11 +1065,12 @@ def d_match_lines(c, it, x, top, w, h, color):
         colw = w / n
         size = min(56, colw * 0.8, (h - 40) / 2 * 0.95)
         size = max(size, need - 4)       # her words keep CHILD_MIN_PT
+        fs = words_size(left + right, size, colw - 8, size)
         for row, items in ((0, left), (1, right)):
             for i, lab in enumerate(items):
                 cx = x + colw * (i + 0.5)
                 cy = top - size / 2 - 2 if row == 0 else top - h + size / 2 + 2
-                draw_label(c, lab, cx, cy, size, colw - 8)
+                draw_label(c, lab, cx, cy, size, colw - 8, fs=fs)
                 dy = cy - size / 2 - 9 if row == 0 else cy + size / 2 + 9
                 c.setFillColor(INK)
                 c.circle(cx, dy, 4.5, stroke=0, fill=1)
@@ -890,10 +1079,11 @@ def d_match_lines(c, it, x, top, w, h, color):
     size = min(62, row_h * 0.9)
     for side, items in ((0, left), (1, right)):
         colw = colw_l if side == 0 else colw_r
+        fs = words_size(items, size, colw - 10, row_h - 4)
         for i, lab in enumerate(items):
             cy = top - row_h * (i + 0.5)
             cx = x + colw / 2 if side == 0 else x + w - colw / 2
-            draw_label(c, lab, cx, cy, size, colw - 10, max_h=row_h - 4)
+            draw_label(c, lab, cx, cy, size, colw - 10, max_h=row_h - 4, fs=fs)
             dx = x + colw + 8 if side == 0 else x + w - colw - 8
             c.setFillColor(INK)
             c.circle(dx, cy, 4.5, stroke=0, fill=1)
@@ -992,13 +1182,20 @@ def d_equation_blanks(c, it, x, top, w, h, color):
 def d_draw_box(c, it, x, top, w, h, color):
     lines = it.get("lines", 0) if isinstance(it.get("lines"), int) else 0
     lines = max(0, min(lines, 3))
-    line_h = max(min(50, h * 0.25), 30) if lines else 0
-    box_h = h - lines * line_h - (6 if lines else 0)
-    big_box(c, x, top - box_h, w, box_h, lw=1.8)
-    cap = line_h * 0.62
+    line_h = max(min(52, h * 0.25), LINE_MIN) if lines else 0
+    dots = it.get("start_dots")
+    if dots:                    # only rows to draw along, each with a green dot where it starts
+        line_h, box_h = h / max(lines, 1), -6
+    else:
+        box_h = h - lines * line_h - (6 if lines else 0)
+        big_box(c, x, top - box_h, w, box_h, lw=1.8)
+    cap = min(line_h * 0.69, 38)
     for i in range(lines):
         base = top - box_h - 6 - (i + 1) * line_h + (line_h - cap) * 0.45
         primary_lines(c, x, base, w, cap)
+        if dots:
+            c.setFillColor(colors.HexColor("#2e8b57"))
+            c.circle(x + 7, base + cap / 2, 6, stroke=0, fill=1)
 
 
 def d_word_boxes(c, it, x, top, w, h, color):
@@ -1028,19 +1225,7 @@ def d_word_boxes(c, it, x, top, w, h, color):
         c.restoreState()
 
 
-def caption_cards(it):
-    """Cut-sort cards whose text says more than the picture (story events, facts) print as text."""
-    cards = it.get("cards")
-    if isinstance(cards, list):
-        for cd in cards:
-            if isinstance(cd, dict) and cd.get("picture") and cd.get("text") and \
-                    str(cd["text"]).strip().lower() != str(cd["picture"]).lower():
-                cd.pop("picture", None)
-    return it
-
-
 def d_cut_sort(c, it, x, top, w, h, color):
-    caption_cards(it)
     cats = lst(it.get("categories"))
     cards = lst(it.get("cards"))
     n = len(cards)
@@ -1075,6 +1260,7 @@ def d_cut_sort(c, it, x, top, w, h, color):
     c.restoreState()
     rows_top = ytop - 20
     x0 = x + (w - cwid * min(per, n)) / 2
+    fs = words_size(cards, min(cwid, row_h) * 0.72, cwid - 10, row_h - 6)
     for i, card in enumerate(cards):
         r, col = divmod(i, per)
         bx = x0 + col * cwid
@@ -1085,7 +1271,7 @@ def d_cut_sort(c, it, x, top, w, h, color):
         c.setLineWidth(1)
         c.rect(bx, by, cwid, row_h, stroke=1, fill=0)
         c.restoreState()
-        draw_label(c, card, bx + cwid / 2, by + row_h / 2, min(cwid, row_h) * 0.72, cwid - 10, max_h=row_h - 6)
+        draw_label(c, card, bx + cwid / 2, by + row_h / 2, min(cwid, row_h) * 0.72, cwid - 10, max_h=row_h - 6, fs=fs)
 
 
 def d_number_line(c, it, x, top, w, h, color):
@@ -1143,7 +1329,7 @@ def d_read_sentence(c, it, x, top, w, h, color):
     fs = 30
     while True:
         lines = simpleSplit(sent, "Sans", fs, w - 10) or [""]
-        if fs <= CHILD_MIN_PT or len(lines) * fs * 1.8 <= max(h - 90, h * 0.5) \
+        if fs <= READ_MIN or len(lines) * fs * 1.8 <= max(h - 90, h * 0.5) \
                 and (it.get("stars") or h - len(lines) * fs * 1.8 - 8 >= DRAW_MIN):
             break
         fs -= 1
@@ -1229,6 +1415,7 @@ def item_pictures(it):
         for v in lst(it.get(side)):
             if isinstance(v, str) and v.startswith("pic:"):
                 keys.append(v[4:])
+    keys += re.findall(r"pic:([\w-]+)", it.get("read") or "")
     for cd in lst(it.get("cards")):
         if isinstance(cd, dict) and cd.get("picture"):
             keys.append(pic_key(cd["picture"]))
@@ -1247,13 +1434,14 @@ def item_pictures(it):
 ITEM_FIELDS = {
     "trace-write": "glyphs", "count-circle": "picture count choices", "count-write": "picture count",
     "circle-picture": "pictures", "match-lines": "left right", "fill-frame": "number frame",
-    "equation-blanks": "expression picture", "draw-box": "lines", "word-boxes": "picture boxes",
+    "equation-blanks": "expression picture", "draw-box": "lines start_dots", "word-boxes": "picture boxes",
     "cut-sort": "categories cards", "number-line": "from to", "read-sentence": "sentence stars",
     "shapes": "shapes", "compare-numbers": "left right", "missing-number": "sequence",
-    "free-text": "text choices lines",
+    "free-text": "text read checks choices lines grown_up",
 }
 OPTIONAL = {"picture": ("equation-blanks",), "lines": ("draw-box", "free-text"), "choices": ("free-text",),
-            "stars": ("read-sentence",)}
+            "stars": ("read-sentence",), "start_dots": ("draw-box",), "read": ("free-text",), "checks": ("free-text",),
+            "grown_up": ("free-text",)}
 FRAME_SIZE = {"five": 5, "ten": 10, "double-ten": 20}
 SHAPE_NAMES = {"circle", "square", "rectangle", "triangle", "hexagon", "rhombus", "trapezoid", "cube", "sphere",
                "cylinder", "cone", "rectangular-prism"}
@@ -1315,6 +1503,8 @@ def _footer_parts(ws, items, numbers, W):
     keys = []
     for i, it in zip(numbers, items):
         ks = item_pictures(it)
+        if it.get("count") == 0 or any(isinstance(cd, dict) and cd.get("picture") and says_more(cd) for cd in lst(it.get("cards"))):
+            continue             # nothing is shown, or the words are on the card
         if ks:
             keys.append(f"{i}. " + ", ".join(ks))
     key_lines = simpleSplit("Pictures: " + "   ".join(keys), "Sans", KEY_PT, W) if keys else []
@@ -1366,7 +1556,7 @@ def _ws_header(c, L, ws, color, x0, x1, cont=False):
     c.line(x0 + 388, y - 2, x1, y - 2)
     title = (s(ws.get("title")) or s(L.get("title"))) + (" (continued)" if cont else "")
     tx = x0 + TITLE_BAR_W + 10
-    fs = fit_font(title, "Sans-Bold", 26, x1 - tx, min_size=CHILD_MIN_PT)
+    fs = fit_font(title, "Sans-Bold", 26, x1 - tx, min_size=13 if cont else CHILD_MIN_PT)
     base = PAGE_H - 82
     c.setFillColor(color)
     c.roundRect(x0, base - 2, TITLE_BAR_W, fs * CAP_H + 4, TITLE_BAR_W / 2, stroke=0, fill=1)
@@ -1376,6 +1566,23 @@ def _ws_header(c, L, ws, color, x0, x1, cont=False):
 
 
 SPLIT_BELOW = 1.0    # if items would have to go below their hard floor, continue on a second page
+
+
+def _use_room(items, w, heights, gap, avail, usual_gap=22):
+    """A page with room to spare gives it to what the child draws and writes, before the gaps."""
+    spare = avail - sum(heights) - usual_gap * max(len(heights) - 1, 0)
+    room = [item_room(it, w, hgt) for it, hgt in zip(items, heights)]
+    for k, it in enumerate(items):       # a whole row to write on, or none
+        if it.get("type") == "trace-write":
+            if spare >= room[k]:
+                heights[k] += room[k]
+                spare -= room[k]
+            room[k] = 0
+    total = sum(room)
+    if spare > 0 and total:
+        heights = [hgt + rm * min(1, spare / total) for hgt, rm in zip(heights, room)]
+    left = (avail - sum(heights)) / max(len(heights) - 1, 1)
+    return heights, max(10, min(58, left)) if len(heights) > 1 else gap
 
 
 def _fit_heights(prefs, mins, floors, avail, min_gap=10):
@@ -1420,8 +1627,10 @@ def draw_worksheet(c, L, ws):
         n = len(items)
         if n >= 2 and all(_fit_heights(prefs[a:b], mins[a:b], floors[a:b], est_avail)[2]
                           for a, b in ((0, n // 2), (n // 2, n))):
-            # two pages, split where the two halves are most even
-            best = min(range(1, n), key=lambda i: max(sum(mins[:i]), sum(mins[i:])))
+            # two pages, split where the two halves are most even, and never between a story and its question
+            def leads_on(it):
+                return it.get("type") == "free-text" and bool(re.match(r"(Story|Before)\b", s(it.get("text"))))
+            best = min(range(1, n), key=lambda i: (leads_on(items[i - 1]), max(sum(mins[:i]), sum(mins[i:]))))
             pages = [list(range(best)), list(range(best, n))]
         else:
             pages, cur, used = [], [], 0
@@ -1440,6 +1649,7 @@ def draw_worksheet(c, L, ws):
         foot_h = _ws_footer(c, L, ws, [items[i] for i in idx], [i + 1 for i in idx], x0, x1)
         avail = top - (foot_h + 10)
         heights, gap, _ = _fit_heights([prefs[i] for i in idx], [mins[i] for i in idx], [floors[i] for i in idx], avail)
+        heights, gap = _use_room([items[i] for i in idx], iw, heights, gap, avail)
         y = top
         for j, (i, hgt) in enumerate(zip(idx, heights)):
             it = items[i]

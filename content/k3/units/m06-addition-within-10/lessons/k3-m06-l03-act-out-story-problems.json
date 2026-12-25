@@ -74,9 +74,9 @@
             "type": "free-text",
             "text": "Story 1: 4 kids are on the bus. 3 more get on. How many kids now?"
           },
-          {"type": "draw-box", "prompt": "Show the bus story. Answer: __ kids", "lines": 1},
+          {"type": "draw-box", "prompt": "Show the bus story. Answer: __ kids", "lines": 0},
           {"type": "free-text", "text": "Story 2: There are 2 cats and 4 dogs. How many pets in all?"},
-          {"type": "draw-box", "prompt": "Show the pet story. Answer: __ pets", "lines": 1},
+          {"type": "draw-box", "prompt": "Show the pet story. Answer: __ pets", "lines": 0},
           {
             "type": "equation-blanks",
             "prompt": "Story 3: 5 frogs. Some are in the water and some are on a log. Show one way, or two.",

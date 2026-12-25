@@ -87,12 +87,14 @@
           },
           {
             "type": "free-text",
-            "text": "Fix it! Make the first letter a capital and add a period:   i like my cat",
+            "text": "Fix it! Make the first letter a capital and add a period.",
+            "read": "i like my cat",
             "lines": 1
           },
           {
             "type": "free-text",
-            "text": "Fix it! Make the first letter a capital and add a period:   my dog can run",
+            "text": "Fix it! Make the first letter a capital and add a period.",
+            "read": "my dog can run",
             "lines": 1
           },
           {

@@ -71,7 +71,7 @@
         "title": "My Presentation Plan",
         "instructions_parent": "Read each item aloud. Your child draws and circles; you write any words they tell you. Do the match together: read a part on the left, then the jobs on the right, and they draw a line. Fill in the last box after the presentation.",
         "items": [
-          {"type": "free-text", "text": "I will start by saying: This is all about ________."},
+          {"type": "free-text", "text": "I will start by saying: This is all about", "lines": 1},
           {
             "type": "circle-picture",
             "prompt": "Who will you present to? Circle them.",

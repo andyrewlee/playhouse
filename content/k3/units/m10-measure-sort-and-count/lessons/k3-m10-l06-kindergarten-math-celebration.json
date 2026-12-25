@@ -106,7 +106,8 @@
           {"type": "draw-box", "prompt": "My favorite math this year was...", "lines": 2},
           {
             "type": "free-text",
-            "text": "I can count to 100, add and take away, and name shapes! Name: ______________ Date: ______"
+            "text": "This year I learned to count to 100, add, take away and name shapes.",
+            "read": "I can do math!"
           }
         ]
       }

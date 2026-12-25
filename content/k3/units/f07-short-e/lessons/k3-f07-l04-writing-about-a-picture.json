@@ -92,7 +92,8 @@
           },
           {
             "type": "free-text",
-            "text": "Check it: Capital at the start? Spaces between words? Period at the end?"
+            "text": "Check your sentence.",
+            "checks": ["A capital at the start", "Spaces between the words", "A period at the end"]
           }
         ]
       }

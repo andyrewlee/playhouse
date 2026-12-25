@@ -86,7 +86,7 @@
           {
             "type": "draw-box",
             "prompt": "Draw 6 bugs. Some are on a leaf and some are on a flower. Write: 6 = __ + __",
-            "lines": 1
+            "lines": 0
           }
         ]
       }

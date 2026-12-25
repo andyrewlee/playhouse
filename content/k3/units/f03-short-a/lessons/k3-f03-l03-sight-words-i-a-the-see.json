@@ -93,7 +93,8 @@
           },
           {
             "type": "free-text",
-            "text": "the   cat   see   a   the   man   I   see   the   map   see"
+            "text": "Color every 'the' yellow. Color every 'see' blue.",
+            "read": "the  cat  see  a  the  man\nI  see  the  map  see"
           },
           {"type": "read-sentence", "sentence": "I see a cat.", "prompt": "Read it. Draw it."},
           {"type": "read-sentence", "sentence": "I see the map.", "prompt": "Read it. Draw it."}
