@@ -31,24 +31,24 @@
   "checks": [
     {
       "id": "g1-m02-l06-c1",
-      "prompt": "Write 14 - ? = 6. Say: 'What number makes this true? What addition fact helps?'",
-      "lookFor": "8, because 6 + 8 = 14. Your child reads 14 - 8 = 6 to check.",
-      "ifNotYet": "Put 14 counters out, cover some with the cup until 6 are left showing, and count the hidden ones. Then say the addition fact. Do a few a day for a week.",
+      "prompt": "Write 15 - ? = 8. Say: 'What number makes this true? What addition fact helps?'",
+      "lookFor": "7, because 8 + 7 = 15. Your child reads 15 - 7 = 8 to check.",
+      "ifNotYet": "Put 15 counters out, cover some with the cup until 8 are left showing, and count the hidden ones. Then say the addition fact. Do a few a day for a week.",
       "standards": ["1.OA.D.8"],
       "milestone": "3 of 3 checks right on one day."
     },
     {
       "id": "g1-m02-l06-c2",
-      "prompt": "Write 5 = ? - 3. Say: 'What number goes where the ? is?'",
-      "lookFor": "8, because if you put the 3 back, 5 + 3 = 8. Your child reads it as '5 is the same as 8 take away 3'.",
-      "ifNotYet": "Put 5 counters out and 3 more under the cup. Say 'These 3 were taken away. How many were there before?' Lift the cup and count.",
+      "prompt": "Write 6 = ? - 4. Say: 'What number goes where the ? is?'",
+      "lookFor": "10, because if you put the 4 back, 6 + 4 = 10. Your child reads it as '6 is the same as 10 take away 4'.",
+      "ifNotYet": "Put 6 counters out and 4 more under the cup. Say 'These 4 were taken away. How many were there before?' Lift the cup and count.",
       "standards": ["1.OA.D.8"],
       "milestone": "3 of 3 checks right on one day."
     },
     {
       "id": "g1-m02-l06-c3",
-      "prompt": "Write ? = 12 - 5 and 11 - ? = 4. Say: 'Find each missing number.'",
-      "lookFor": "7, then 7. Your child explains with 5 + 7 = 12 and 4 + 7 = 11, or by counting up.",
+      "prompt": "Write ? = 14 - 9 and 13 - ? = 6. Say: 'Find each missing number.'",
+      "lookFor": "5, then 7. Your child explains with 9 + 5 = 14 and 6 + 7 = 13, or by counting up.",
       "ifNotYet": "Use the number path: put a finger on the smaller number and hop up to the bigger one, counting the hops.",
       "standards": ["1.OA.D.8"],
       "milestone": "3 of 3 checks right on one day."

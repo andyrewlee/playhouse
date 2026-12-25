@@ -26,24 +26,24 @@
   "checks": [
     {
       "id": "g1-m02-l02-c1",
-      "prompt": "Say: 'Pia has 6 shells, 7 rocks and 4 sticks. How many things does Pia have in all? Which two numbers did you add first?'",
-      "lookFor": "17, adding 6 and 4 first to make 10, then 7 more.",
+      "prompt": "Say: 'Rae has 9 shells, 6 rocks and 1 stick. How many things does Rae have in all? Which two numbers did you add first?'",
+      "lookFor": "16, adding 9 and 1 first to make 10, then 6 more.",
       "ifNotYet": "Play Ten Partner Hunt: lay out three number cards and find the two that make 10 before adding. Do five rounds a day for a week.",
       "standards": ["1.OA.A.2"],
       "milestone": "3 of 3 checks right on one day."
     },
     {
       "id": "g1-m02-l02-c2",
-      "prompt": "Say: 'Ben reads 5 pages, then 6 pages, then 5 pages. How many pages does Ben read? Write an equation.'",
-      "lookFor": "16, with 5 + 6 + 5 = 16 and the double 5 + 5 added first.",
+      "prompt": "Say: 'Ben reads 3 pages, then 8 pages, then 3 pages. How many pages does Ben read? Write an equation.'",
+      "lookFor": "14, with 3 + 8 + 3 = 14 and the double 3 + 3 added first.",
       "ifNotYet": "Practice doubles to 10 + 10 with fingers and counters for a week, then tell stories with a double hidden in them.",
       "standards": ["1.OA.A.2"],
       "milestone": "3 of 3 checks right on one day."
     },
     {
       "id": "g1-m02-l02-c3",
-      "prompt": "Write 3 + 8 + 7 and 3 + 7 + 8. Say: 'Do these have the same total? How do you know without adding?'",
-      "lookFor": "Yes, both are 18, because they are the same three numbers in a different order.",
+      "prompt": "Write 2 + 5 + 8 and 2 + 8 + 5. Say: 'Do these have the same total? How do you know without adding?'",
+      "lookFor": "Yes, both are 15, because they are the same three numbers in a different order.",
       "ifNotYet": "Make the three groups with counters, add them in one order, then slide the groups into a new order and count again.",
       "standards": ["1.OA.A.2"],
       "milestone": "3 of 3 checks right on one day."
@@ -118,7 +118,7 @@
       },
       {
         "type": "choose",
-        "say": "A tower has 2 red cubes, 9 blue cubes and 8 yellow cubes. Which pair would you add first?",
+        "say": "A tower has 2 red cubes, 9 blue cubes and 8 yellow cubes. Which pair makes 10, so you can add it first?",
         "options": [{"text": "2 + 9"}, {"text": "9 + 8"}, {"text": "2 + 8"}],
         "answer": 2,
         "hints": [

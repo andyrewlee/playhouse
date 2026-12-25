@@ -120,8 +120,8 @@ Your child measures with string and writes two fact cards, such as "bed longer t
 ## Quick check
 
 1. "We can't move the bed. How can you find out if it is longer than the rug?" **Answer:** make a string as long as the bed and hold it along the rug
-2. "The string is as long as the table and doesn't reach across the door. Which is longer?" **Answer:** the door
-3. "The rope is longer than the scarf. The scarf is longer than the sock. Which is longer, the rope or the sock?" **Answer:** the rope
+2. "The string is as long as the bench and doesn't reach across the rug. Which is longer, the bench or the rug?" **Answer:** the rug
+3. "The broom is longer than the ruler. The ruler is longer than the pen. Which is longer, the broom or the pen?" **Answer:** the broom
 4. "My spoon is shorter than your fork. Your fork is shorter than the ladle. Which is the shortest?" **Answer:** my spoon
 
 **Mastery:** 3 of 4 correct, with a reason that names the string or the middle thing. If not yet, play String Snake for a few days, saying each string sentence out loud.

@@ -86,7 +86,7 @@ The chart: Dalia kept track of the weather for 15 days. Sunny 8, Cloudy 5, Rainy
 
 **Answer key:** 1. 5. 2. Sunny. 3. 3. 4. 3. 5. 6. 6. 7. 7. 15. 8. 8 - 5 = 3 or 5 + 3 = 8. 9. 0, they are the same. 10. 3.
 
-The app game asks "how many more" and "how many fewer" as number sentences. Keep beans on the table so your child can build two rows and partner them before tapping an answer.
+The app game shows small charts and asks "how many more" and "how many fewer". Keep beans on the table so your child can build two rows and partner them before tapping an answer.
 
 ## If your child needs more support
 

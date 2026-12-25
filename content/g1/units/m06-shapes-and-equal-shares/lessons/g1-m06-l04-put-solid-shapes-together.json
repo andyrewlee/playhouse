@@ -95,11 +95,11 @@
       {
         "type": "choose",
         "say": "Put 2 cubes together in a row. What solid shape do they make?",
-        "options": [{"shape": "cone"}, {"text": "a rectangular prism"}, {"shape": "cylinder"}],
+        "options": [{"shape": "cone"}, {"shape": "rectangular-prism"}, {"shape": "cylinder"}],
         "answer": 1,
         "hints": [
           "Two cubes in a row make a long box shape. Does it have any curved parts?",
-          "A cereal box is a long box shape with flat faces. What is that shape called?"
+          "A cereal box is a rectangular prism: a box shape with flat faces. Which picture shows one?"
         ]
       },
       {

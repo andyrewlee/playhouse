@@ -27,25 +27,25 @@
   "checks": [
     {
       "id": "g1-m02-l05-c1",
-      "prompt": "Write 8 + ? = 11. Say: 'What number makes this true? How do you know?'",
-      "lookFor": "3, by counting on from 8 to 11 or thinking '8 and 2 is 10, and 1 more'. Your child reads 8 + 3 = 11 to check.",
-      "ifNotYet": "Play Sneaky Mug (in this lesson's hands-on activities) with 8 buttons showing and 11 in all. Count on from 8 to 11 and lift the mug to check. Do a few each day for a week.",
+      "prompt": "Write 9 + ? = 12. Say: 'What number makes this true? How do you know?'",
+      "lookFor": "3, by counting on from 9 to 12 or thinking '9 and 1 is 10, and 2 more'. Your child reads 9 + 3 = 12 to check.",
+      "ifNotYet": "Play Sneaky Mug (in this lesson's hands-on activities) with 9 buttons showing and 12 in all. Count on from 9 to 12 and lift the mug to check. Do a few each day for a week.",
       "standards": ["1.OA.D.8"],
       "milestone": "3 of 3 checks right on one day."
     },
     {
       "id": "g1-m02-l05-c2",
-      "prompt": "Write 6 + 6 = ? and then ? + 4 = 9. Say: 'What is the missing number in each?'",
-      "lookFor": "12, then 5. Your child does not answer 13 for the second one by adding 4 and 9.",
-      "ifNotYet": "For ? + 4 = 9, put 4 counters out and add counters one at a time until there are 9. Ask 'Is the 9 a part or the total?'",
+      "prompt": "Write 7 + 7 = ? and then ? + 3 = 8. Say: 'What is the missing number in each?'",
+      "lookFor": "14, then 5. Your child does not answer 11 for the second one by adding 3 and 8.",
+      "ifNotYet": "For ? + 3 = 8, put 3 counters out and add counters one at a time until there are 8. Ask 'Is the 8 a part or the total?'",
       "standards": ["1.OA.D.8"],
       "milestone": "3 of 3 checks right on one day."
     },
     {
       "id": "g1-m02-l05-c3",
-      "prompt": "Write 15 = 9 + ?. Say: 'What number goes where the ? is?'",
-      "lookFor": "6, because 9 + 6 is 15. Your child reads the total first without getting confused.",
-      "ifNotYet": "Read it aloud as '15 is the same as 9 plus what?' and model it on the balance or two plates. Then try 10 = 7 + ? and 12 = 8 + ?.",
+      "prompt": "Write 13 = 8 + ?. Say: 'What number goes where the ? is?'",
+      "lookFor": "5, because 8 + 5 is 13. Your child reads the total first without getting confused.",
+      "ifNotYet": "Read it aloud as '13 is the same as 8 plus what?' and model it on the balance or two plates. Then try 10 = 7 + ? and 12 = 8 + ?.",
       "standards": ["1.OA.D.8"],
       "milestone": "3 of 3 checks right on one day."
     }

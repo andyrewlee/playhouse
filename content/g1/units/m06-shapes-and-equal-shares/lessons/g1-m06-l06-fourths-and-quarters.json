@@ -81,7 +81,8 @@
       {"type": "show", "say": "Cut a shape into 4 equal shares. Each share is a fourth. Another name for a fourth is a quarter.", "show": [{"model": {"kind": "fraction", "parts": 4, "shaded": 1, "as": "circle"}}, {"text": "4 equal shares = 4 fourths = 4 quarters"}]},
       {
         "type": "choose",
-        "say": "A pizza is cut into 4 equal shares. What is each share called?",
+        "say": "This pizza is cut into equal shares. What is each share called?",
+        "look": {"model": {"kind": "fraction", "parts": 4, "shaded": 0, "as": "circle"}},
         "options": [{"text": "a half"}, {"text": "a fourth"}, {"text": "a whole"}],
         "answer": 1,
         "hints": [

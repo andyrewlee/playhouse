@@ -89,7 +89,7 @@ Your child solves these on the printed page, with the number path across the top
 
 **Answer key:** 1. 7. 2. 13. 3. 12. 4. 18. 5. 7. 6. 10. 7. 12. 8. 9. 9. 15. 10. 12 (14, then back to 12).
 
-The lessons app has a hopping game on the same 0 to 20 path. Before each tap, ask your child to whisper the numbers they would hop, the way they did on the stones.
+The lessons app has a hopping game on pieces of the same path, with a dot on the start number. Before each tap, ask your child to whisper the numbers they would hop, the way they did on the stones.
 
 ## If your child needs more support
 
@@ -126,8 +126,8 @@ Write a program on a card: "Start on 9. Repeat 3 times: hop forward 1." Your chi
 
 ## Quick check
 
-1. "What is 9 + 3? Count on." **Answer:** 12
-2. "What is 15 - 2? Count back." **Answer:** 13
+1. "What is 12 + 2? Count on." **Answer:** 14
+2. "What is 17 - 2? Count back." **Answer:** 15
 3. "We're on page 14 and read 3 more pages. What page do we stop on?" **Answer:** 17
 4. "What is 11 - 3?" **Answer:** 8
 5. Bonus: "Start at 18. Count back 3, then on 1. Where are you?" **Answer:** 16

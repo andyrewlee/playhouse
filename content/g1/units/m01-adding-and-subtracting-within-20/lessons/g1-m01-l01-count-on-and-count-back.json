@@ -32,16 +32,16 @@
   "checks": [
     {
       "id": "g1-m01-l01-c1",
-      "prompt": "Say: 'Put 9 in your head. Count on 3. What number do you land on?'",
-      "lookFor": "12, said as '10, 11, 12' without starting from 1 and without saying 9 again.",
+      "prompt": "Say: 'Put 13 in your head. Count on 3. What number do you land on?'",
+      "lookFor": "16, said as '14, 15, 16' without starting from 1 and without saying 13 again.",
       "ifNotYet": "Go back to the floor number line for two days. Stand on 9, then hop and say one number for each hop, with fingers up for each hop.",
       "standards": ["1.OA.C.5", "1.OA.C.6"],
       "milestone": "2 of 2 checks right on one day, with the first counted number being the one after the start."
     },
     {
       "id": "g1-m01-l01-c2",
-      "prompt": "Say: 'What is 15 - 2? Count back.'",
-      "lookFor": "13, said as '14, 13'.",
+      "prompt": "Say: 'What is 16 - 2? Count back.'",
+      "lookFor": "14, said as '15, 14'.",
       "ifNotYet": "Play Page Jumper (in this lesson's hands-on activities) with jumps of 1 and 2 until the first number back comes easily.",
       "standards": ["1.OA.C.5", "1.OA.C.6"],
       "milestone": "2 of 2 checks right on one day, with the first counted number being the one after the start."
@@ -74,12 +74,11 @@
     "screens": [
       {"type": "show", "say": "Today we count on to add and count back to take away.", "show": {"text": "9 + 3"}},
       {
-        "type": "number-line",
-        "say": "Start on 9. Hop 3 forward.",
-        "from": 0,
-        "to": 20,
-        "missing": [12],
-        "options": [11, 12, 13],
+        "type": "choose",
+        "say": "The dot is on 9. Hop 3 forward. Where do you land?",
+        "look": {"model": {"kind": "number-line", "from": 8, "to": 16, "point": 9}},
+        "options": [{"numeral": 11}, {"numeral": 12}, {"numeral": 13}],
+        "answer": 1,
         "hints": [
           "Put your finger on 9. Your first hop lands on the next number. Which number is that?",
           "Hold up a finger for each hop as you say the numbers. Where are you after 3 hops?"
@@ -87,36 +86,33 @@
         "praise": "You started on 9 and counted only the hops."
       },
       {
-        "type": "number-line",
-        "say": "Start on 14. Hop 2 forward.",
-        "from": 0,
-        "to": 20,
-        "missing": [16],
-        "options": [15, 16, 17],
+        "type": "choose",
+        "say": "The dot is on 14. Hop 2 forward. Where do you land?",
+        "look": {"model": {"kind": "number-line", "from": 10, "to": 18, "point": 14}},
+        "options": [{"numeral": 16}, {"numeral": 15}, {"numeral": 17}],
+        "answer": 0,
         "hints": [
           "Put your finger on 14. Don't count 14 again. Where does the first hop land?",
           "Say the numbers you land on, with a finger up for each. Stop after 2 hops."
         ]
       },
       {
-        "type": "number-line",
-        "say": "Start on 15. Hop 3 back.",
-        "from": 0,
-        "to": 20,
-        "missing": [12],
-        "options": [12, 13, 18],
+        "type": "choose",
+        "say": "The dot is on 15. Hop 3 back. Where do you land?",
+        "look": {"model": {"kind": "number-line", "from": 10, "to": 18, "point": 15}},
+        "options": [{"numeral": 18}, {"numeral": 13}, {"numeral": 12}],
+        "answer": 2,
         "hints": [
           "Going back means the numbers get smaller. Which number comes just before 15?",
           "That was the first hop back. Keep going, a finger for each hop, until you have hopped 3 times."
         ]
       },
       {
-        "type": "number-line",
-        "say": "Start on 11. Hop 2 back.",
-        "from": 0,
-        "to": 20,
-        "missing": [9],
-        "options": [8, 9, 10],
+        "type": "choose",
+        "say": "The dot is on 11. Hop 2 back. Where do you land?",
+        "look": {"model": {"kind": "number-line", "from": 5, "to": 13, "point": 11}},
+        "options": [{"numeral": 9}, {"numeral": 8}, {"numeral": 10}],
+        "answer": 0,
         "hints": [
           "Which number comes just before 11?",
           "That was the first hop back. Where does the second hop land?"

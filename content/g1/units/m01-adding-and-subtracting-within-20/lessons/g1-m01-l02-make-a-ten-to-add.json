@@ -34,8 +34,8 @@
     },
     {
       "id": "g1-m01-l02-c2",
-      "prompt": "Say: 'What is 8 + 5? Show me how you make a ten on the ten frames.'",
-      "lookFor": "13. Your child moves 2 of the 5 counters to fill the first frame and says '10 and 3 is 13'.",
+      "prompt": "Say: 'What is 8 + 4? Show me how you make a ten on the ten frames.'",
+      "lookFor": "12. Your child moves 2 of the 4 counters to fill the first frame and says '10 and 2 is 12'.",
       "ifNotYet": "Do the ten frame move with 9 + something for a few days, where only 1 counter has to move, then try 8 + something.",
       "standards": ["1.OA.C.6"],
       "milestone": "3 of 3 checks right on one day."
@@ -74,7 +74,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "Ten partners make 10. 8 and 2 make 10.", "show": {"text": "8 + 2 = 10"}},
+      {"type": "show", "say": "Ten partners make 10. 5 and 5 make 10.", "show": {"text": "5 + 5 = 10"}},
       {
         "type": "equation",
         "say": "8 plus what makes 10?",

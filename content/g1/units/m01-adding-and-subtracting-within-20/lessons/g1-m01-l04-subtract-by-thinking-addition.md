@@ -69,7 +69,7 @@ About 5 minutes.
 
 ## Day 2: Practice
 
-Your child works the printed page. For each take-away, they say the helping addition fact out loud first ("9 and 1 make 10"), then write the answer. Problems 1 to 5 are within 10 and should become quick.
+Your child works the printed page. For each take-away, they say the helping addition fact out loud first (for 10 - 5, "5 and 5 make 10"), then write the answer. Problems 1 to 5 are within 10 and should become quick.
 
 1. Ravi needs 10 forks for the table. 9 are out. How many more forks does Ravi need? (10 - 9)
 2. 10 - 7

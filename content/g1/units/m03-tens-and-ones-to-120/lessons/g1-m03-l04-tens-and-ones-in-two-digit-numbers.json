@@ -67,7 +67,7 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "47 is 4 tens and 7 ones.", "show": {"text": "47 = 40 + 7"}},
+      {"type": "show", "say": "35 is 3 tens and 5 ones.", "show": {"text": "35 = 30 + 5"}},
       {
         "type": "equation",
         "say": "40 and 7 more makes what number?",

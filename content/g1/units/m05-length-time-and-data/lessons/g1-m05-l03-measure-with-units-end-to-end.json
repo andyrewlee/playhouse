@@ -120,7 +120,7 @@
       {
         "type": "choose",
         "say": "Rosa measured her desk with big blocks and little blocks mixed together. Is that a fair way to measure?",
-        "options": [{"text": "Yes, any blocks work"}, {"text": "No, the units should all be the same size"}],
+        "options": [{"text": "Yes, big and little blocks each count as 1"}, {"text": "No, the blocks should all be the same size"}],
         "answer": 1,
         "hints": [
           "If one block is big and one is little, does each one count for the same length?",

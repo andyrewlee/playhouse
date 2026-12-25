@@ -79,7 +79,7 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "Flat shapes can go together to make a new shape. 2 triangles can make a square.", "show": [{"shape": "triangle"}, {"shape": "triangle", "rotate": 180}, {"text": "make"}, {"shape": "square"}]},
+      {"type": "show", "say": "Flat shapes can go together to make a new shape. 2 triangles can make a square.", "show": {"model": {"kind": "fraction", "as": "triangles", "parts": 2, "shaded": 1}}},
       {
         "type": "choose",
         "say": "Put 2 half-circles together, flat side to flat side. What shape do they make?",
@@ -112,7 +112,8 @@
       },
       {
         "type": "choose",
-        "say": "Put 2 trapezoids together, long side to long side. How many sides does the new shape have?",
+        "say": "This is a trapezoid. Put 2 of them together, long side to long side. How many sides does the new shape have?",
+        "look": {"shape": "trapezoid"},
         "options": [{"numeral": 4}, {"numeral": 6}, {"numeral": 8}],
         "answer": 1,
         "hints": [
@@ -135,12 +136,12 @@
       },
       {
         "type": "choose",
-        "say": "A house picture has a triangle roof sitting on a square. Which 2 shapes make the house?",
+        "say": "A house picture has a roof with 3 sides. Under it is a wall with 4 sides, all the same length. Which 2 shapes make the house?",
         "options": [{"text": "a triangle and a square"}, {"text": "a circle and a square"}, {"text": "2 triangles"}],
         "answer": 0,
         "hints": [
-          "What shape is the roof? It has 3 sides.",
-          "The roof is a triangle. What shape is under the roof?"
+          "The roof has 3 sides. What shape is that?",
+          "The wall has 4 sides, all the same length. What shape is that?"
         ]
       },
       {

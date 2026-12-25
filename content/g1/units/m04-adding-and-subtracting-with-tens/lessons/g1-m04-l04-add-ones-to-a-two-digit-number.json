@@ -69,7 +69,7 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "42 plus 5. Add ones to ones: 2 and 5 make 7. The tens stay.", "show": {"text": "42 + 5 = 47"}},
+      {"type": "show", "say": "23 plus 6. Add ones to ones: 3 and 6 make 9. The tens stay.", "show": {"text": "23 + 6 = 29"}},
       {
         "type": "equation",
         "say": "42 plus 5 is what number?",

@@ -29,24 +29,24 @@
   "checks": [
     {
       "id": "g1-m01-l05-c1",
-      "prompt": "Say: '7 birds sit on a fence. 5 more birds come. How many birds now? Write an equation.'",
-      "lookFor": "12, with an equation such as 7 + 5 = 12.",
+      "prompt": "Say: '8 frogs sit on a log. 6 more frogs come. How many frogs now? Write an equation.'",
+      "lookFor": "14, with an equation such as 8 + 6 = 14.",
       "ifNotYet": "Act out three add-to stories a day with toys for a week, then draw them.",
       "standards": ["1.OA.A.1"],
       "milestone": "3 of 3 checks right on one day."
     },
     {
       "id": "g1-m01-l05-c2",
-      "prompt": "Say: '9 ducks are in a pond. Some more ducks swim over. Now there are 13. How many swam over?'",
-      "lookFor": "4, with a reason such as '9 + 4 = 13' or counting up from 9 to 13.",
-      "ifNotYet": "Act it out with the bus: 9 toys on it, add toys one at a time until there are 13, and count only the added ones.",
+      "prompt": "Say: '7 goats are in a field. Some more goats walk in. Now there are 11. How many walked in?'",
+      "lookFor": "4, with a reason such as '7 + 4 = 11' or counting up from 7 to 11.",
+      "ifNotYet": "Act it out with the bus: 7 toys on it, add toys one at a time until there are 11, and count only the added ones.",
       "standards": ["1.OA.A.1"],
       "milestone": "3 of 3 checks right on one day."
     },
     {
       "id": "g1-m01-l05-c3",
-      "prompt": "Say: 'Some kids are at the park. 3 go home. Now 9 are left. How many kids were there at first?'",
-      "lookFor": "12, with a reason such as 'put the 3 back: 9 + 3 = 12'.",
+      "prompt": "Say: 'Some dogs are at the park. 5 go home. Now 8 are left. How many dogs were there at first?'",
+      "lookFor": "13, with a reason such as 'put the 5 back: 8 + 5 = 13'.",
       "ifNotYet": "Act out start-unknown stories with the start group hidden under the towel, then lift the towel to check.",
       "standards": ["1.OA.A.1"],
       "milestone": "3 of 3 checks right on one day."
@@ -97,7 +97,6 @@
         "op": "-",
         "options": [7, 8, 9],
         "answer": 8,
-        "picture": "apple",
         "hints": [
           "Does the group get bigger or smaller?",
           "Think addition: 6 plus what makes 14?"
@@ -112,7 +111,6 @@
         "unknown": "b",
         "options": [3, 4, 5],
         "answer": 4,
-        "picture": "duck",
         "hints": [
           "Which number is at the start of the story? Which is at the end?",
           "Say 9, then put up a finger for each number up to 13. How many fingers?"
@@ -142,7 +140,6 @@
         "unknown": "a",
         "options": [5, 6, 7],
         "answer": 6,
-        "picture": "cookie",
         "hints": [
           "What do you know: how many were added, and how many at the end?",
           "Think: 5 plus what makes 11? Count up from 5."
@@ -157,7 +154,6 @@
         "unknown": "a",
         "options": [11, 12, 13],
         "answer": 12,
-        "picture": "kid",
         "hints": [
           "If the 3 kids came back, would there be more kids or fewer?",
           "Put 9 in your head and count on 3."
@@ -171,7 +167,6 @@
         "op": "-",
         "options": [8, 9, 10],
         "answer": 9,
-        "picture": "shell",
         "hints": [
           "Does the group get bigger or smaller?",
           "Think addition: 7 plus what makes 16?"

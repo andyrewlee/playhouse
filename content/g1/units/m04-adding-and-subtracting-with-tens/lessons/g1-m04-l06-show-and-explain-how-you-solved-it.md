@@ -122,8 +122,8 @@ Your child picks a card and tells every step and choice in order while you write
 
 ## Quick check
 
-1. "Solve 45 + 30 and 36 + 7. Show me with a drawing and tell me what you did." **Answer:** 75 (added 3 tens); 43 (made a new ten)
-2. "Kenji had 70 beads and used 40. How many are left? Write the equation and show how you know." **Answer:** 70 - 40 = 30, taking 4 tens from 7 tens
+1. "Solve 54 + 20 and 48 + 6. Show me with a drawing and tell me what you did." **Answer:** 74 (added 2 tens); 54 (made a new ten)
+2. "Kenji had 80 beads and used 60. How many are left? Write the equation and show how you know." **Answer:** 80 - 60 = 20, taking 6 tens from 8 tens
 3. "Is 52 + 6 a tens, ones or new-ten problem? Solve it." **Answer:** ones; 58
 4. "Check my answer: 68 + 5 = 63. Am I right?" **Answer:** no; 73, the new ten was missed
 5. Bonus: "Solve 90 - 30 + 8." **Answer:** 68

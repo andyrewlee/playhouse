@@ -113,12 +113,13 @@
       },
       {
         "type": "choose",
-        "say": "Ava sees the long hand on 6 and the short hand between 7 and 8. Ava says it is 8:30. What time is it really?",
-        "options": [{"text": "7:30"}, {"text": "8:30"}],
+        "say": "Ava looks at this clock and says it is 6:30. What time is it really?",
+        "look": {"model": {"kind": "clock", "hour": 5, "minute": 30}},
+        "options": [{"text": "5:30"}, {"text": "6:30"}],
         "answer": 0,
         "hints": [
-          "Has the short hand reached 8 yet?",
-          "The short hand has passed 7 and is on its way to 8. So which hour is it still?"
+          "Look at the short hand. Has it reached 6 yet?",
+          "The short hand has passed 5 and is on its way to 6. So which hour is it still?"
         ],
         "praise": "You caught Ava's mix-up. The hour is the number the short hand has passed."
       },

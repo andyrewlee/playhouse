@@ -35,8 +35,8 @@
     },
     {
       "id": "g1-m02-l03-c2",
-      "prompt": "Write 4 + 2 = 3 + 3. Say: 'There's no answer by itself after the equal sign. Can this still be true? How do you know?'",
-      "lookFor": "Yes, because 4 + 2 is 6 and 3 + 3 is 6, so both sides are the same amount.",
+      "prompt": "Write 3 + 5 = 6 + 2. Say: 'There's no answer by itself after the equal sign. Can this still be true? How do you know?'",
+      "lookFor": "Yes, because 3 + 5 is 8 and 6 + 2 is 8, so both sides are the same amount.",
       "ifNotYet": "Build both sides with counters on two plates and count each plate. Then try 5 + 1 = 2 + 4 the same way.",
       "standards": ["1.OA.D.7"],
       "milestone": "3 of 3 checks right on one day."

@@ -122,8 +122,8 @@ Show how 47 + 6 breaks into tiny steps, one per card: "Split 6 into 3 and 3." "4
 
 ## Quick check
 
-1. "Solve 47 + 6. Show me with sticks." **Answer:** 53, with 10 ones banded into a new ten
-2. "Solve 29 + 4 and tell me how you did it." **Answer:** 33; 29 + 1 = 30, then 3 more
+1. "Solve 46 + 8. Show me with sticks." **Answer:** 54, with 10 ones banded into a new ten
+2. "Solve 39 + 5 and tell me how you did it." **Answer:** 44; 39 + 1 = 40, then 4 more
 3. "Does 63 + 5 make a new ten? What is it?" **Answer:** no; 68
 4. "A class has 36 crayons in the box and finds 7 more on the floor. How many crayons?" **Answer:** 43
 5. Bonus: "What is 95 + 8?" **Answer:** 103

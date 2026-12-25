@@ -69,7 +69,7 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "26 plus 30. Add the tens: 2 tens and 3 tens make 5 tens. The 6 ones stay.", "show": {"text": "26 + 30 = 56"}},
+      {"type": "show", "say": "64 plus 20. Add the tens: 6 tens and 2 tens make 8 tens. The 4 ones stay.", "show": {"text": "64 + 20 = 84"}},
       {
         "type": "equation",
         "say": "30 plus 40 is what number?",

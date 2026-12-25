@@ -26,8 +26,8 @@
   "checks": [
     {
       "id": "g1-m01-l03-c1",
-      "prompt": "Say: '4 + 9 is 13. What is 9 + 4? How do you know?'",
-      "lookFor": "13 right away, with a reason like 'it's the same numbers, just turned around'. No counting.",
+      "prompt": "Say: '5 + 7 is 12. What is 7 + 5? How do you know?'",
+      "lookFor": "12 right away, with a reason like 'it's the same numbers, just turned around'. No counting.",
       "ifNotYet": "Spend two more days on Kitchen Drawer Totals (in this lesson's hands-on activities), adding the groups in both orders.",
       "standards": ["1.OA.B.3"],
       "milestone": "3 of 3 checks right on one day."
@@ -42,8 +42,8 @@
     },
     {
       "id": "g1-m01-l03-c3",
-      "prompt": "Say: 'What is 3 + 8? Which number did you start from?'",
-      "lookFor": "11, counting on 3 from 8.",
+      "prompt": "Say: 'What is 4 + 7? Which number did you start from?'",
+      "lookFor": "11, counting on 4 from 7.",
       "ifNotYet": "Before each fact, ask 'Which number is bigger?' and have your child put a finger on it first.",
       "standards": ["1.OA.B.3", "1.OA.C.6"],
       "milestone": "3 of 3 checks right on one day."

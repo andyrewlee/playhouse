@@ -28,17 +28,17 @@
   "checks": [
     {
       "id": "g1-m04-l06-c1",
-      "prompt": "Write 45 + 30 and 36 + 7. Say: 'Solve each one. Show me how with a drawing, and tell me what you did.'",
-      "lookFor": "75 (4 tens and 3 tens, 5 ones stay) and 43 (6 ones and 7 ones make a new ten, or 36 + 4 = 40 and 3 more). The drawing matches what your child says.",
+      "prompt": "Write 54 + 20 and 48 + 6. Say: 'Solve each one. Show me how with a drawing, and tell me what you did.'",
+      "lookFor": "74 (5 tens and 2 tens, 4 ones stay) and 54 (8 ones and 6 ones make a new ten, or 48 + 2 = 50 and 4 more). The drawing matches what your child says.",
       "ifNotYet": "Play Which Way? (in this lesson's hands-on activities) for a week, asking your child to say 'tens or ones?' before every problem.",
       "standards": ["1.NBT.C.4"],
       "milestone": "Both checks right on one day, with an explanation that matches the drawing."
     },
     {
       "id": "g1-m04-l06-c2",
-      "prompt": "Say: 'Sam had 70 beads and used 40. How many are left? Write the equation and show how you know.'",
-      "lookFor": "70 - 40 = 30, shown with bundles, crossed-out long lines or jumps back on the chart, and a reason such as '7 tens take away 4 tens is 3 tens'.",
-      "ifNotYet": "Revisit g1-m04-l03 and play Bundle Takeaway for a week, writing the equation for each round. Then ask again.",
+      "prompt": "Say: 'Sam had 80 beads and used 60. How many are left? Write the equation and show how you know.'",
+      "lookFor": "80 - 60 = 20, shown with bundles, crossed-out long lines or jumps back on the chart, and a reason such as '8 tens take away 6 tens is 2 tens'.",
+      "ifNotYet": "Go back to lesson 3 of this unit and play Bundle Takeaway for a week, writing the equation for each round. Then ask again.",
       "standards": ["1.NBT.C.6"],
       "milestone": "Both checks right on one day, with an explanation that matches the drawing."
     }
@@ -67,7 +67,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "Tens go with tens. Ones go with ones.", "show": {"text": "45 + 30 = 75"}},
+      {"type": "show", "say": "Tens go with tens. Ones go with ones.", "show": {"text": "32 + 40 = 72"}},
       {
         "type": "equation",
         "say": "45 plus 30 is what number?",

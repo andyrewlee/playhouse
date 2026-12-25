@@ -54,7 +54,7 @@
     "worksheets": [
       {
         "title": "Compare numbers: greater than, less than, equal to",
-        "instructions_parent": "Your child writes >, = or < in each box and reads the sentence aloud (\"40 is greater than 20\"). For 9 they write both numbers and a sign; for 10, any number greater than 64 is right.",
+        "instructions_parent": "Your child writes >, = or < in each box and reads the sentence aloud (\"50 is greater than 30\"). For 9 they write both numbers and a sign; for 10, any number greater than 64 is right.",
         "items": [
           {"type": "equation", "expression": "40 ___ 20", "text": "Hiro jumped rope 40 times. Amara jumped 20 times."},
           {"type": "equation", "expression": "35 ___ 53", "text": "Amara has 35 stickers. Hiro has 53 stickers."},
@@ -73,7 +73,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "To compare, look at the tens first. 47 is less than 52.", "show": {"text": "47 < 52"}},
+      {"type": "show", "say": "To compare, look at the tens first. 31 is less than 58.", "show": {"text": "31 < 58"}},
       {
         "type": "choose",
         "say": "Which number is greater, 47 or 52?",

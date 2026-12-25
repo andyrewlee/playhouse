@@ -28,16 +28,16 @@
   "checks": [
     {
       "id": "g1-m04-l05-c1",
-      "prompt": "Write 47 + 6. Say: 'Solve it. Show me with bundles and loose sticks.'",
-      "lookFor": "53. Your child sees 13 loose sticks, bands 10 of them into a new bundle, and reads 5 tens and 3 ones.",
+      "prompt": "Write 46 + 8. Say: 'Solve it. Show me with bundles and loose sticks.'",
+      "lookFor": "54. Your child sees 14 loose sticks, bands 10 of them into a new bundle, and reads 5 tens and 4 ones.",
       "ifNotYet": "Play Bundle Up (in this lesson's hands-on activities) for a week, banding a new ten as soon as there are 10 loose sticks.",
       "standards": ["1.NBT.C.4"],
       "milestone": "Both checks right on one day, making the new ten on their own."
     },
     {
       "id": "g1-m04-l05-c2",
-      "prompt": "Write 29 + 4. Say: 'Solve it and tell me how you did it.'",
-      "lookFor": "33, with a reason such as '29 and 1 makes 30, and 3 more is 33' or '9 and 4 is 13 ones, that's a new ten'.",
+      "prompt": "Write 39 + 5. Say: 'Solve it and tell me how you did it.'",
+      "lookFor": "44, with a reason such as '39 and 1 makes 40, and 4 more is 44' or '9 and 5 is 14 ones, that's a new ten'.",
       "ifNotYet": "Each day for a week, solve two problems by first asking 'How many to the next ten?' on the 120 chart. Then ask again.",
       "standards": ["1.NBT.C.4"],
       "milestone": "Both checks right on one day, making the new ten on their own."
@@ -67,7 +67,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "38 plus 5. 8 ones and 5 ones make 13 ones. That is a new ten and 3 ones.", "show": {"text": "38 + 5 = 43"}},
+      {"type": "show", "say": "28 plus 6. 8 ones and 6 ones make 14 ones. That is a new ten and 4 ones.", "show": {"text": "28 + 6 = 34"}},
       {
         "type": "equation",
         "say": "38 plus 5 is what number?",

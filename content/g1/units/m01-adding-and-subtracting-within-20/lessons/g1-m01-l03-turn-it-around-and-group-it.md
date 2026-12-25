@@ -121,8 +121,8 @@ Together, write a recipe, one line per step: "1. Look for two numbers that make 
 
 ## Quick check
 
-1. "4 + 9 is 13. What is 9 + 4?" **Answer:** 13
-2. "What is 2 + 9? Which number did you start with?" **Answer:** 11, starting with 9
+1. "6 + 8 is 14. What is 8 + 6?" **Answer:** 14
+2. "What is 2 + 7? Which number did you start with?" **Answer:** 9, starting with 7
 3. "You have 6 red grapes, 7 green grapes and 4 purple grapes. How many grapes?" **Answer:** 17 (6 + 4 first)
 4. "What is 5 + 8 + 2?" **Answer:** 15 (8 + 2 first)
 

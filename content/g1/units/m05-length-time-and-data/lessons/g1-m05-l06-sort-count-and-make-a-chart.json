@@ -103,17 +103,19 @@
       },
       {
         "type": "choose",
-        "say": "The chart shows 3 apples, 2 bananas and 4 pears. Which fruit is there the most of?",
+        "say": "Look at the chart. Which fruit is there the most of?",
+        "look": {"model": {"kind": "graph", "as": "picture", "title": "Our fruit", "bars": [{"label": "apples", "value": 3}, {"label": "bananas", "value": 2}, {"label": "pears", "value": 4}]}},
         "options": [{"text": "Pears"}, {"text": "Apples"}, {"text": "Bananas"}],
         "answer": 0,
         "hints": [
-          "Which number is biggest: 3, 2 or 4?",
-          "Find the fruit that goes with the biggest number."
+          "Which row of the chart is the longest?",
+          "Read the name beside the longest row. Which fruit is it?"
         ]
       },
       {
         "type": "choose",
-        "say": "The chart shows 3 apples, 2 bananas and 4 pears. How many fruits are there in all?",
+        "say": "How many fruits are in the chart in all?",
+        "look": {"model": {"kind": "graph", "as": "picture", "title": "Our fruit", "bars": [{"label": "apples", "value": 3}, {"label": "bananas", "value": 2}, {"label": "pears", "value": 4}]}},
         "options": [{"text": "7"}, {"text": "8"}, {"text": "9"}],
         "answer": 2,
         "hints": [

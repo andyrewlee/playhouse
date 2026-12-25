@@ -114,7 +114,8 @@
       },
       {
         "type": "choose",
-        "say": "Ben sees the long hand on 12 and the short hand on 3. Ben says it is 12 o'clock. What time is it really?",
+        "say": "Ben looks at this clock and says it is 12 o'clock. What time is it really?",
+        "look": {"model": {"kind": "clock", "hour": 3, "minute": 0}},
         "options": [{"text": "3 o'clock"}, {"text": "12 o'clock"}],
         "answer": 0,
         "hints": [

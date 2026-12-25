@@ -27,25 +27,25 @@
   "checks": [
     {
       "id": "g1-m01-l06-c1",
-      "prompt": "Say: 'There are 15 crayons. 9 are blue and the rest are red. How many are red?'",
-      "lookFor": "6, with a reason such as '9 + 6 = 15'.",
+      "prompt": "Say: 'There are 14 beads. 8 are green and the rest are yellow. How many are yellow?'",
+      "lookFor": "6, with a reason such as '8 + 6 = 14'.",
       "ifNotYet": "Act out part-part-whole stories with two colors of counters for a few days, always saying the whole first.",
       "standards": ["1.OA.A.1", "1.OA.B.4"],
       "milestone": "3 of 3 checks right on one day."
     },
     {
       "id": "g1-m01-l06-c2",
-      "prompt": "Say: 'Leo has 14 cars. Ana has 9 cars. How many more cars does Leo have?'",
-      "lookFor": "5, by lining up the two groups or by thinking '9 + 5 = 14'.",
+      "prompt": "Say: 'Kai has 13 marbles. Mina has 6 marbles. How many more marbles does Kai have?'",
+      "lookFor": "7, by lining up the two groups or by thinking '6 + 7 = 13'.",
       "ifNotYet": "Build two cube towers for every compare story and snap off the extra cubes on the taller tower.",
       "standards": ["1.OA.A.1", "1.OA.B.4"],
       "milestone": "3 of 3 checks right on one day."
     },
     {
       "id": "g1-m01-l06-c3",
-      "prompt": "Say: 'Rosa has 13 beads. Jay has 5 fewer beads than Rosa. How many beads does Jay have?'",
-      "lookFor": "8, with a drawing or a reason such as '13 - 5 = 8'.",
-      "ifNotYet": "Draw Rosa's bar of 13 squares and Jay's bar 5 squares shorter, then count Jay's squares.",
+      "prompt": "Say: 'Luz has 12 shells. Omar has 3 fewer shells than Luz. How many shells does Omar have?'",
+      "lookFor": "9, with a drawing or a reason such as '12 - 3 = 9'.",
+      "ifNotYet": "Draw Luz's bar of 12 squares and Omar's bar 3 squares shorter, then count Omar's squares.",
       "standards": ["1.OA.A.1"],
       "milestone": "3 of 3 checks right on one day."
     }
@@ -81,7 +81,6 @@
         "op": "+",
         "options": [12, 13, 14],
         "answer": 13,
-        "picture": "apple",
         "hints": [
           "What are the two parts? Do you add them or take away?",
           "6 needs 4 to make 10. Take 4 from the 7. What do you add to 10?"
@@ -96,7 +95,6 @@
         "unknown": "b",
         "options": [5, 6, 7],
         "answer": 6,
-        "picture": "crayon",
         "hints": [
           "You know the whole and the blue part. Which part is missing?",
           "Think: 9 plus what makes 15? Count up from 9."
@@ -110,7 +108,6 @@
         "op": "-",
         "options": [6, 7, 8],
         "answer": 7,
-        "picture": "coin",
         "hints": [
           "You know the whole and the coins in the left hand. What is missing?",
           "Think: 4 plus what makes 11?"
@@ -124,7 +121,6 @@
         "op": "-",
         "options": [4, 5, 6],
         "answer": 5,
-        "picture": "car",
         "hints": [
           "Picture the cars in two lines, Leo's cars next to Ana's. How many of Leo's cars have no partner?",
           "Think: 9 plus what makes 14?"

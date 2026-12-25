@@ -80,10 +80,10 @@ Read each problem aloud and keep the sticks and dough nearby. Your child builds,
 6. Draw a rectangle on the dot paper that is long and thin.
 7. Yuna drew 4 straight lines but left a gap. Is it a rectangle? What should Yuna fix?
 8. Emeka builds 2 triangle roofs for two birdhouses. How many sticks does he use?
-9. You have 6 sticks. Build one shape that uses all of them. What is it?
+9. You have 6 sticks. Build one closed shape, with each stick as one side. What is it?
 10. Draw two triangles that look very different. Tell why both are triangles.
 
-**Answer key:** 1. 3. 2. 4. 3. All 4. 4. 6. 5. 3 corners. 6. Any closed shape with 4 straight sides and 4 square corners, longer than it is tall. 7. No, it isn't closed; join the lines. 8. 6. 9. A hexagon (or two triangles if your child builds two shapes; ask for one shape). 10. Any two closed shapes with 3 straight sides each.
+**Answer key:** 1. 3. 2. 4. 3. All 4. 4. 6. 5. 3 corners. 6. Any closed shape with 4 straight sides and 4 square corners, longer than it is tall. 7. No, it isn't closed; join the lines. 8. 6. 9. A hexagon. If your child builds two triangles, ask for one shape. 10. Any two closed shapes with 3 straight sides each.
 
 The app game asks how many sticks each shape needs. If your child taps too fast, have them build it with real sticks first and count.
 

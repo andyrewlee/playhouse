@@ -29,17 +29,17 @@
   "checks": [
     {
       "id": "g1-m01-l04-c1",
-      "prompt": "Say: 'What is 10 - 8? What addition fact helps you?'",
-      "lookFor": "2, because 8 + 2 = 10.",
+      "prompt": "Say: 'What is 10 - 4? What addition fact helps you?'",
+      "lookFor": "6, because 4 + 6 = 10.",
       "ifNotYet": "Play Bottle Pin Take-Away (in this lesson's hands-on activities) with totals of 10 for a few days.",
       "standards": ["1.OA.B.4"],
       "milestone": "3 of 3 checks right on one day."
     },
     {
       "id": "g1-m01-l04-c2",
-      "prompt": "Say: 'What is 14 - 6? Tell me how you know.'",
-      "lookFor": "8, with a think-addition reason such as '6 + 4 is 10 and 4 more is 14, so 8'.",
-      "ifNotYet": "Use the ten frames: build 6, add counters to make 14, and count the counters you added.",
+      "prompt": "Say: 'What is 13 - 7? Tell me how you know.'",
+      "lookFor": "6, with a think-addition reason such as '7 + 3 is 10 and 3 more is 13, so 6'.",
+      "ifNotYet": "Use the ten frames: build 7, add counters to make 13, and count the counters you added.",
       "standards": ["1.OA.B.4", "1.OA.C.6"],
       "milestone": "3 of 3 checks right on one day."
     },
@@ -57,7 +57,7 @@
     "worksheets": [
       {
         "title": "Subtract by thinking addition",
-        "instructions_parent": "For each take-away, your child says the helping addition fact aloud first (for 10 - 9, \"9 and 1 make 10\"), then writes the answer. Problems 1 to 5 should become quick. For 10 they write all four facts.",
+        "instructions_parent": "For each take-away, your child says the helping addition fact aloud first (for 10 - 5, \"5 and 5 make 10\"), then writes the answer. Problems 1 to 5 should become quick. For 10 they write all four facts.",
         "items": [
           {"type": "equation", "text": "Ravi needs 10 forks for the table. 9 are out. How many more forks does Ravi need?", "expression": "10 - 9 = ___"},
           {"type": "equation", "expression": "10 - 7 = ___"},

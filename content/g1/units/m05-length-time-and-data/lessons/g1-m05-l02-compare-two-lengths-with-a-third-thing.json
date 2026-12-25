@@ -69,7 +69,7 @@
       {
         "type": "choose",
         "say": "Ana wants to know if the couch is longer than the doorway is wide. The couch is too heavy to move. What can Ana use?",
-        "options": [{"text": "A guess"}, {"text": "A string as long as the couch"}, {"text": "A song"}],
+        "options": [{"text": "A small drawing of the couch"}, {"text": "A string as long as the couch"}, {"text": "A cushion from the couch"}],
         "answer": 1,
         "hints": [
           "Ana can't move the couch. What could she carry to the doorway instead?",
