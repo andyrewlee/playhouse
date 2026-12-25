@@ -17,6 +17,7 @@ About 10 minutes.
 - With a marker, draw a real-size paper keyboard: the three letter rows.
 - The revised unit story from lesson 4, and crayons for a cover.
 - Plan a private way to publish: print copies, or email it yourself to family you choose.
+- No computer at home? Practice on the paper keyboard, then type at a public library. A neatly handwritten book counts as published too.
 - For day 2: a writing partner, a timer and 6 index cards. Keep device time to 15 to 20 minutes a day.
 
 ## Questions to ask

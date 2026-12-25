@@ -165,7 +165,7 @@ Add a card: "Penguins live on fish, squid and krill." (To live on something mean
 
 **You need:** two sets of the same 9 fact cards (copy the penguin cards, or make new ones from a nonfiction page), 6 sticky notes, a timer, a pencil
 
-Each player gets a shuffled set of cards and three sticky notes. Say "Go!" and both players race to sort their cards into three groups and write a heading for each. The first to finish shouts "Sorted!" and the other player stops. Then check each other's groups. Each player starts with 10 points. A card in a group where it doesn't fit costs 1, a heading that doesn't name its group costs 1, and the finisher gets 2 bonus points. The higher score wins, so racing only pays if you sort carefully. Talk about any card you placed differently.
+Read the 9 cards aloud together once, so nobody loses because of the reading. Each player gets a shuffled set and three sticky notes. Say "Go!" and both players race to sort their cards into three groups and write a heading for each. The first to finish shouts "Sorted!" and the other player stops. Then check each other's groups. Each player starts with 10 points. A card in a group where it doesn't fit costs 1, a heading that doesn't name its group costs 1, and the finisher gets 2 bonus points. The higher score wins, so racing only pays if you sort carefully. Talk about any card you placed differently.
 
 ### Label it (10 min)
 

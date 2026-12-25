@@ -72,6 +72,8 @@ Cooking teaches math, helps kids take care of themselves and brings families tog
 
 **Say:** "Strongest reason first or last? Why?"
 
+**Tip:** If your child says "I don't need a plan," let them write first. Afterward they fill in the box and bullets from what they wrote. If it fits, the plan was in their head. If a bullet is empty or doubled, they've found what to fix.
+
 ### Step 4. Write: turn the plan into an introduction (8 min)
 
 **Do:** Your child writes an introduction of two to four sentences on lined paper: a hook, the opinion, and one sentence that lists the reasons in the bullets' order.
@@ -98,7 +100,7 @@ Your child works the printed page. Read any item aloud. Item 8 needs a book your
 4. Which introduction lists the reasons? (a) "I think kids should have a pet." (b) "I think kids should have a pet because pets teach responsibility, keep you active and make you laugh."
 5. Amara's plan has a problem. Box: "Bikes are the best way to get to the library." Bullets: "they are fast"; "my bike is red"; "they don't need gas." Which bullet is not a reason?
 6. Put Lucía's introduction in order: (a) "I think every school should have a garden." (b) "Have you ever eaten a tomato you grew yourself?" (c) "A garden teaches science, gets kids outside and gives the cafeteria fresh food."
-7. Make a boxes-and-bullets plan for "Is it better to have a big family or a small family?" with three reasons.
+7. Make a boxes-and-bullets plan for "Is it better to live in a city or in the country?" with three reasons.
 8. Write an introduction for an opinion piece about a book you have read: name the book, tell what it's about in one sentence, state your opinion and list two or three reasons.
 
 **Answer key:**
@@ -109,7 +111,7 @@ Your child works the printed page. Read any item aloud. Item 8 needs a book your
 4. (b). It lists three reasons after because.
 5. "my bike is red." It tells about one bike, not why bikes are the best way to get to the library.
 6. (b), (a), (c): hook, opinion, then the reasons.
-7. Answers vary. Look for an opinion in the box and three different reasons, such as "always someone to play with; more help with chores; big holidays."
+7. Answers vary. Look for an opinion in the box and three different reasons, such as, for the country, "room to run around; stars at night; animals close by."
 8. Answers vary. Look for the title, a one-sentence summary, an opinion and a list of reasons.
 
 **In the app:** The game asks your child to spot opinions, pick introductions that list their reasons and order a hook, an opinion and a reasons sentence, the same three moves as the Saturday pitch. Keep the sticky-note plan beside the screen.

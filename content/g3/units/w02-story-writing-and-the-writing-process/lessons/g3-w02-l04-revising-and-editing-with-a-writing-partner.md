@@ -140,6 +140,7 @@ Your child works the printed page, with the ARMS and CUPS cards on the table. Re
 
 - Revise with two ARMS letters at a time: add and remove today, move and swap another day.
 - Write the partner's wish as a question on a sticky note and stick it right where the answer should go.
+- If reading their own draft aloud is hard, you read it to the partner, exactly as written, while your child listens for places to change.
 - Edit with just C and P (capitals and punctuation) for now, and do usage and spelling together.
 
 ## If your child is ready for more
