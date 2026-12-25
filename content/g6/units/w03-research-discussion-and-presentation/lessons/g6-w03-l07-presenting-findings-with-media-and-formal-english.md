@@ -177,7 +177,7 @@ Your child imagines three audience members: one who is blind, one who is deaf an
 4. "Say this in formal English: 'The ice dudes were, like, super smart.'" **Answer:** For example: "The ice harvesters found clever ways to keep ice frozen for months."
 5. "You're calling the library to ask if a book is in. Formal or relaxed, and why?" **Answer:** Formal (polite and clear), because you're speaking to an adult you don't know about a request.
 
-**Mastery:** 4 of 5 correct, including item 2.
+**Mastery:** 4 of 5 correct, including item 2. If not yet, hide one visual and give that part of the talk again: "What did we miss?" If nothing, leave it out. Play Show it or say it? and rehearse once more.
 
 ## Hands-on activities
 

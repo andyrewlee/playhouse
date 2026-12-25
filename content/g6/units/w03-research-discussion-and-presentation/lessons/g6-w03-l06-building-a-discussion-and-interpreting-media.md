@@ -185,7 +185,7 @@ Write these city center star counts from five nights: Monday 4, Tuesday 5, Wedne
 4. "Paraphrase Dr. Haddad's and Mr. Fisher's views fairly." **Answer:** For example: Dr. Haddad thinks shielded, well-aimed lights can keep streets safe and still protect the night sky and animals. Mr. Fisher worries that less light will make walking at night harder and less safe.
 5. Bonus: "How many times as many stars did the student count on the farm as in the city?" **Answer:** 37 ÷ 4 is 9 with 1 left over, so a little more than 9 times as many.
 
-**Mastery:** 3 of 4 correct, including item 4.
+**Mastery:** 3 of 4 correct, including item 4. If not yet, say a view your child disagrees with and have them say it back until you'd nod. Do one a day at dinner with Paraphrase relay, then ask item 4 again.
 
 ## Hands-on activities
 

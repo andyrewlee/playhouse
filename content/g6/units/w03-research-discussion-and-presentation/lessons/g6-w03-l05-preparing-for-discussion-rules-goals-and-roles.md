@@ -171,7 +171,7 @@ The project: a 3 minute family "podcast" (just talking, no recording needed) abo
 4. "Your soccer team has 20 minutes to plan the end-of-season party. Write one specific goal with a deadline." **Answer:** For example: "By minute 10, choose the date and the place."
 5. "Name two discussion roles and one job for each." **Answer:** Any two, such as facilitator (opens and steers back to the question), evidence checker (asks where it says that), recorder (writes key ideas), timekeeper (calls deadlines).
 
-**Mastery:** 4 of 5 correct, including item 2.
+**Mastery:** 4 of 5 correct, including item 2. If not yet, have your child star one line of their notes and promise to say it, paragraph number and all, in the next talk. Hold a Dinner table seminar this week and ask again.
 
 ## Hands-on activities
 

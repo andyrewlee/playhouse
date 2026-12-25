@@ -181,7 +181,7 @@ Your child runs each claim through the rule out loud, one test at a time: the fo
 4. "A shoe ad says 'Run faster in Zoomers! Olympic sprinter Kai Reed wears them.' Is that relevant evidence that the shoes make you faster?" **Answer:** No: it shows a fast runner wears them (and is likely paid to), not that the shoes made anyone faster.
 5. "In one or two sentences, lay out Malik's argument." **Answer:** For example: "Malik wants school to start at 8:30 because teenagers' bodies are built to stay up later, students aren't sleeping enough and doctors recommend it, though his claim about bullying has no support."
 
-**Mastery:** 4 of 5 correct, including item 3.
+**Mastery:** 4 of 5 correct, including item 3. If not yet, put a finger on one piece of evidence and ask, "It's true, but does it prove this reason?" Then, "Would it convince someone who disagrees?" Play Editor's red pen and ask again.
 
 ## Hands-on activities
 

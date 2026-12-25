@@ -166,7 +166,7 @@ Your child draws the research process: boxes for "Write a question", "Gather fro
 3. "What does it mean to refocus a research question, and when should you do it?" **Answer:** To change the question on purpose, for example when the sources show it is too broad or too narrow, or point to something more useful.
 4. "Answer 'How did the ice trade help American families keep food cold?' in two sentences with two sources." **Answer:** For example: "Workers cut ice from frozen ponds and kept it in icehouses packed with sawdust [1]. Icemen delivered blocks to town families, who kept food cool in iceboxes [2]."
 
-**Mastery:** 3 of 4 correct, including item 3.
+**Mastery:** 3 of 4 correct, including item 3. If not yet, take a broad question and ask, "Which place? Which years? Whose?" until two sources could answer it. If one fact answers it, start again with How or Why. Play Question ladder.
 
 ## Hands-on activities
 

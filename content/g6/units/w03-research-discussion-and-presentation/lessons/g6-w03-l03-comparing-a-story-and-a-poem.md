@@ -194,7 +194,7 @@ The robot's rule: "If two texts share at least 10 important words (not little wo
 3. "Name one tool the poem uses and one the story uses to show the theme." **Answer:** Poem: images, repetition, line breaks or a turn at "But tonight". Story: characters, dialogue, events or the tape as a symbol.
 4. "A fable says slow and steady wins; a song says keep going even when you're tired. How might each get to its message differently?" **Answer:** For example: the fable uses characters and a race with an ending, while the song uses repeated lines and a feeling instead of a plot.
 
-**Mastery:** 3 of 4 correct, including item 3.
+**Mastery:** 3 of 4 correct, including item 3. If not yet, fill in this frame together: "Both show ____. The story does it with ____. The poem does it with ____." Play Same theme, two forms and ask item 3 again.
 
 ## Hands-on activities
 

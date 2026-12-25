@@ -185,7 +185,7 @@ Your child adds comment lines at the top that start with `#` and credit who made
 4. "Paraphrase this with credit: 'What it gave ordinary families was time: a few extra days to use what they bought.'" **Answer:** For example: "Helen Marsh says the icebox bought families a few more days before their food went bad."
 5. "Write a source list entry for Helen Marsh's book." **Answer:** Marsh, Helen. Cold Comfort: How Americans Kept Food Fresh. Lakeview University Press, 2015.
 
-**Mastery:** 4 of 5 correct, including item 3.
+**Mastery:** 4 of 5 correct, including item 3. If not yet, read the sentence, cover it, say it to someone and write what you said. Then mark any four words in a row that match. Play Paraphrase pass and ask again.
 
 ## Hands-on activities
 
