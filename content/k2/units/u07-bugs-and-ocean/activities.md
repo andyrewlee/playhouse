@@ -9,7 +9,7 @@ Hands-on games for Day 3 of each lesson, the week 4 review days, and any time yo
 **You need:** Robot Bug (any puppet or stuffed animal), 6 to 8 small objects or picture cards whose names have 3 sounds (a cup, a pen, a sock, a toy bus, a toy cat, a map, a nut, a fan), a blanket, a basket for each player
 **How to play:**
 1. While your child covers their eyes, hide the objects under the blanket so each one makes a lump.
-2. Your child and Robot Bug take turns. On a turn, the player taps one lump. You peek under it and say its name in robot sounds: "c... uuu... p."
+2. Your child and Robot Bug take turns. On a turn, the player taps one lump. You peek under it, look up at the player, and say its name in robot sounds: "c... uuu... p."
 3. The player blends and says the word. Right? Pull it out and put it in that player's basket. Your child chooses which lump to tap, so a big lump or a lumpy one can be a guess worth making.
 4. On Robot Bug's turns, Robot Bug sometimes blends only the first sound: "c... uuu... p... CAT!" If your child shouts the right word, your child steals the treasure for their basket.
 5. When the blanket is flat, count the baskets. The player with more treasures rings the bell and hides them for the next round, saying the first sound of each as they hide it.

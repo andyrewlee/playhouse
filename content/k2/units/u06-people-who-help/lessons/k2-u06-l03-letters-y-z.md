@@ -34,7 +34,7 @@ Kindergarten asks children to name all upper- and lowercase letters (RF.K.1d) an
 ### Warm-up: quick review (2 min)
 **Do:** Hide the zipped jacket behind your back. Unzip and zip it slowly, out of sight.
 **Say:** "Close your eyes. Listen. What's making that sound? It's a helper that keeps you warm."
-**Listen for:** "A zipper!" or "your coat!" Show it: "Yes! Hold on to that sound. It's our new letter today."
+**Listen for:** "A zipper!" or "your coat!" No idea? Do it again right beside them, with their fingertip on the zipper so they feel it too. Show it: "Yes! Hold on to that sound. It's our new letter today."
 **Do:** Flash w, v, b, u, g, h, n and c, one at a time. **Say:** "First, letter flash! Name and sound."
 **Listen for:** "W, /w/. V, vvv." (k2-u06-l02) "B, /b/. U, /u/." (k2-u05-l02) "G, /g/. H, /h/." (k2-u03-l03) "N, nnn. C, /k/." (k2-u02-l03). Say /b/, /g/, /k/ and /h/ short and crisp, with no "uh."
 

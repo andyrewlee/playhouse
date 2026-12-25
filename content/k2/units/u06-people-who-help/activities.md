@@ -29,7 +29,7 @@ Hands-on games for Day 3 of each lesson, the review days in week 24, and any tim
 **How to play:**
 1. Line up the patients in a "waiting room." **Say:** "Every patient has a word stuck inside. Doctors take turns. Cure a patient and you get a bandage to put on it."
 2. On your turn, choose a patient and choose its job. **Easy patient:** pull the word apart ("sss ... /un/"), pushing a token into each box. One bandage. **Hard patient:** pull it apart AND say the last sound ("/n/!"). Two bandages.
-3. The other doctor whispers the patient's word (sun, map, dog, fan, hat, pig, bus, moon, cup, van). The doctor on duty listens through the tube and answers.
+3. The other doctor says the patient's word, face to face (sun, map, dog, fan, hat, pig, bus, moon, cup, van). The doctor on duty listens through the tube and answers.
 4. Right? Stick on the bandages and send the patient home to that doctor's side of the room. Not yet? The patient stays in the waiting room for the next turn.
 5. Take your turns too, and get one wrong now and then ("Sun ends with /s/!") so your child can call "Not cured!" and take that patient as a hard one.
 6. When the waiting room is empty, count bandages. Most bandages wins, and the winner gets to listen to everybody's heartbeat.
@@ -103,7 +103,7 @@ Hands-on games for Day 3 of each lesson, the review days in week 24, and any tim
 2. Take turns being the caller. The caller says a word: van, fan, vest, fish, zoo, sun, zip, sock, violin, fork, zebra, seal.
 3. The mover buzzes around like a bee for a buzzy first sound, or tiptoes and whispers "shh" for a quiet one, then holds up the matching letter card.
 4. Right move? The mover takes a bee. Wrong move? Put hands on throats, say the word together and move again. The bee waits for the next word.
-5. The caller chooses words to try to trick the mover: two quiet ones in a row, or a buzzy word said very softly. When you are the mover, buzz on a quiet word once so they can catch you.
+5. The caller chooses words to try to trick the mover: two quiet ones in a row, or a buzzy word and its quiet twin (van, fan). When you are the mover, buzz on a quiet word once so they can catch you.
 6. First to 5 bees wins and gets to call the last 3 words.
 
 **Make it easier:** Play with one pair (v and f) and say the first sound long before the word: "vvvvvan."

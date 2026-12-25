@@ -70,7 +70,7 @@ With q and x your child has met all 26 letters, the Kindergarten goal of naming 
 - **Ask, don't tell:** "If Q goes somewhere, who do you think goes with it?" and "Why do you think x likes the end of words?" Then hold up the sun card and say, very sure of yourself, "Sun ends with x. Is that right? How do you know?"
 - **If your child is stuck:** "Say fox slowly with me. What's the very last sound?" Then a choice of two: "Queen or fox: which one starts with /kw/?" Do the fox card together, then hand your child the box card alone.
 - **When they get it right:** "How do you know this is q and not p?" (q starts like a c). Then hunt for a real X: on an EXIT sign, a shipping box, a toy box. Say "box" and "six" there and hiss the end.
-- **Come back to it:** In a day or two, rattle a toy in a closed box and ask "What ends with /ks/?" with no warm-up. Later in the week, whisper "quiet" and ask "Which two letters hold hands to start quiet?"
+- **Come back to it:** In a day or two, rattle a toy in a closed box and ask "What ends with /ks/?" with no warm-up. Later in the week, say "quiet, quick, queen" and ask "Which two letters hold hands to start those words?"
 
 ## Day 2: practice in a new format
 

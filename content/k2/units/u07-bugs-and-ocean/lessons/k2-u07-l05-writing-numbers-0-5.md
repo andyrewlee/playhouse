@@ -122,6 +122,7 @@ Put bugs under 4 cups while your child watches: 3, 1, 5 and 0. **Store:** your c
 | Starts at the bottom | Building up from the bottom feels natural, like a tower | Put a green dot at the top of each line: "Start at the green dot." Say the chant's first words, "Start at the top." |
 | Goes round to the right for 0 | Many children circle clockwise | Write 0 together: "Round like a c... keep going to the top." Clockwise zeros are fine for now; keep modeling. |
 | Writes the wrong numeral for the count (counts 4, writes 5) | Writing takes so much attention that the number slips | "How many did you count? Find that card." Copy the numeral from the card. |
+| Calls 0 "five", or another numeral by a surprising name | Your family may use other numerals too; in Arabic writing a small circle is five | "There it's five. Here it's zero." Both are right in their own place. |
 | Leaves the empty cup blank | Nothing there feels like nothing to write | "The visitor will think we forgot. Zero means we checked and there are none." |
 
 ## Check for understanding
