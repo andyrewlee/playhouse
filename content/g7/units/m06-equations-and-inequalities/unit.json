@@ -121,6 +121,14 @@
       "ifNotYet": "Revisit g7-m06-l04 and g7-m06-l06. For a week, take one story a day and ask two questions about it: an 'exactly' question (an equation) and an 'at least' or 'at most' question (an inequality). Then try the item again.",
       "standards": ["7.EE.B.3", "7.EE.B.4.a", "7.EE.B.4.b"],
       "lessons": ["g7-m06-l04", "g7-m06-l06"]
+    },
+    {
+      "id": "g7-m06-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: Nia solves 4(x − 3) = 20. Nia writes 4x − 3 = 20 and gets x = 5.75. A. Show that 5.75 is wrong without solving the equation. B. Find the mistake and solve it correctly. C. Solve −4(x − 3) < 20. Test one number to check the direction of your answer.",
+      "lookFor": "A: 4(5.75 − 3) = 11, not 20. B: The 4 has to multiply the 3 as well: 4x − 12 = 20, so x = 8. (Or divide by 4 first: x − 3 = 5.) C: Dividing by −4 turns the sign around: x − 3 > −5, so x > −2. Test 0: −4(−3) = 12, and 12 < 20.",
+      "ifNotYet": "Revisit g7-m06-l03 and g7-m06-l05. After every equation or inequality this week, put one number back into the first line.",
+      "standards": ["7.EE.B.4.a", "7.EE.B.4.b"],
+      "lessons": ["g7-m06-l03", "g7-m06-l05"]
     }
   ]
 }

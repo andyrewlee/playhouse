@@ -101,6 +101,14 @@
       "ifNotYet": "Revisit g8-m02-l03 and g8-m02-l04. For a week, find the side of one square a day from an area written with a power of 10 (check by squaring), and compare two of them with the two-box method. Then try the item again.",
       "standards": ["8.EE.A.2", "8.EE.A.3"],
       "lessons": ["g8-m02-l03", "g8-m02-l04"]
+    },
+    {
+      "id": "g8-m02-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: A. Put these in order from least to greatest without a calculator: 2⁻³, (1/2)², 3⁰, (−2)³. B. Ivo says 2⁻³ = −8. Use the pattern 2², 2¹, 2⁰, 2⁻¹ to show Ivo what it really is. C. Write 1/8 as a power of 2 and as a power of 1/2.",
+      "lookFor": "A: (−2)³ = −8, 2⁻³ = 1/8, (1/2)² = 1/4, 3⁰ = 1. B: 4, 2, 1, 1/2: each one is half of the one before, so the next are 1/4 and 1/8. A negative exponent doesn't make a negative number. C: 2⁻³ and (1/2)³.",
+      "ifNotYet": "Revisit g8-m02-l01 and g8-m02-l02. Write the powers of 3 from 3³ down to 3⁻³ in a column, dividing by 3 each time.",
+      "standards": ["8.EE.A.1"],
+      "lessons": ["g8-m02-l01", "g8-m02-l02"]
     }
   ]
 }

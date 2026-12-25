@@ -85,6 +85,14 @@
       "ifNotYet": "Revisit g5-m04-l03 and g5-m04-l05. For a week, act out one 'buy, then split' story a day with paper money: build the total, then share it onto plates. Then try the item again.",
       "standards": ["5.NBT.B.7", "MP8", "MP3"],
       "lessons": ["g5-m04-l03", "g5-m04-l05"]
+    },
+    {
+      "id": "g5-m04-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: A. Without working them out, choose every one that is less than 3.6 and say how you know: 3.6 × 0.9, 3.6 × 1.05, 3.6 ÷ 0.5, 3.6 ÷ 1.2. B. Work out all four to check. C. Al says 0.3 × 0.4 = 1.2. Show Al why that can't be right, and fix it.",
+      "lookFor": "A: 3.6 × 0.9 (less than 1 times 3.6) and 3.6 ÷ 1.2 (more than 1 in each group, so fewer groups than 3.6). B: 3.24, 3.78, 7.2 and 3. C: 0.3 of something less than 1 has to be less than 1. 3 tenths of 4 tenths is 12 hundredths, 0.12.",
+      "ifNotYet": "Revisit g5-m04-l04 and g5-m04-l06. Before each decimal sum this week, say 'more than' or 'less than' the first number, and why.",
+      "standards": ["5.NBT.B.7"],
+      "lessons": ["g5-m04-l04", "g5-m04-l06"]
     }
   ]
 }

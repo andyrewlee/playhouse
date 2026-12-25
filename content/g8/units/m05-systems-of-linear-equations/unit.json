@@ -101,6 +101,14 @@
       "ifNotYet": "Revisit g8-m05-l02 and g8-m05-l06. For a week, make a table of heights for each hour for one pair of candles or tanks, graph it, and say what the crossing means in the story. Then try the item again.",
       "standards": ["8.EE.C.8.a", "8.EE.C.8.c"],
       "lessons": ["g8-m05-l02", "g8-m05-l06"]
+    },
+    {
+      "id": "g8-m05-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: Al solves 2x + 3y = 12 and 2x − y = 4 by subtracting. Al gets 2y = 8, then y = 4 and x = 0. A. Show that Al's answer is wrong. B. Find the mistake and solve the system. C. Write a second equation so that, together with 2x + 3y = 12, there is no solution. How do you know?",
+      "lookFor": "A: (0, 4) fits the first equation, but 2 × 0 − 4 = −4, not 4. B: 3y − (−y) is 4y, not 2y. So 4y = 8, y = 2 and x = 3. C: Any line with the same slope and a different intercept, such as 2x + 3y = 5 or 4x + 6y = 10. The left sides match and the right sides don't.",
+      "ifNotYet": "Revisit g8-m05-l04 and g8-m05-l05. Before you subtract, rewrite the second equation with every sign changed, and then add.",
+      "standards": ["8.EE.C.8.b"],
+      "lessons": ["g8-m05-l04", "g8-m05-l05"]
     }
   ]
 }

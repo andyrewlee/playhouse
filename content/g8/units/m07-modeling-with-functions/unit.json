@@ -101,6 +101,14 @@
       "ifNotYet": "Revisit g8-m07-l02 and g8-m07-l04. For a week, describe one graph a day piece by piece, then find the rate of change of one piece from its two end points. Then try the item again.",
       "standards": ["8.F.B.4", "8.F.B.5"],
       "lessons": ["g8-m07-l02", "g8-m07-l04"]
+    },
+    {
+      "id": "g8-m07-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: Plant A grows steadily. It is 12 centimeters tall on day 3 and 21 centimeters tall on day 9. Plant B is 3 centimeters tall on day 0 and grows 2 centimeters a day. A. Write a function for each plant. B. On what day are they the same height? How tall are they? C. Why shouldn't you use these functions for day 1,000?",
+      "lookFor": "A: Plant A grows 9 centimeters in 6 days, 1.5 a day, and starts at 12 − 4.5 = 7.5: y = 1.5x + 7.5. Plant B: y = 2x + 3. B: 1.5x + 7.5 = 2x + 3 gives x = 9. Both are 21 centimeters. C: A plant doesn't grow at one rate forever. The functions would give more than 15 meters.",
+      "ifNotYet": "Revisit g8-m07-l01 and g8-m07-l02. Find the starting value in a table that doesn't show 0 by walking back one step at a time.",
+      "standards": ["8.F.B.4"],
+      "lessons": ["g8-m07-l01", "g8-m07-l02"]
     }
   ]
 }

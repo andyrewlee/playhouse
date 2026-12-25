@@ -101,6 +101,14 @@
       "ifNotYet": "Revisit g8-m11-l03 and g8-m11-l04. For a week, drop a different object into a glass of water each day, mark the rise, and match the rise with the object's volume divided by the glass's base area. Then try the item again.",
       "standards": ["8.G.C.9", "MP8", "MP2"],
       "lessons": ["g8-m11-l03", "g8-m11-l04"]
+    },
+    {
+      "id": "g8-m11-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: A cylinder has a radius of 3 centimeters and a height of 10 centimeters. A. Ben says doubling the radius does the same to the volume as doubling the height. Test it. Leave π in your answers. B. What happens if you double both? C. A cone has the same volume as the first cylinder and the same radius. How tall is it?",
+      "lookFor": "A: The first volume is 90π cubic centimeters. Double the height: 180π, 2 times. Double the radius: 360π, 4 times, because the radius is squared. Ben is wrong. B: π × 36 × 20 = 720π, 8 times. C: 30 centimeters. A cone holds a third as much, so it has to be 3 times as tall.",
+      "ifNotYet": "Revisit g8-m11-l01 and g8-m11-l04. Compare a wide low glass and a tall thin one: guess which holds more, then calculate, then pour.",
+      "standards": ["8.G.C.9"],
+      "lessons": ["g8-m11-l01", "g8-m11-l04"]
     }
   ]
 }

@@ -133,6 +133,14 @@
       "ifNotYet": "Revisit g6-m06-l01, g6-m06-l05 and g6-m06-l06. For a week, tell one money story a day and ask three questions: what does 0 mean, how big is the debt, and which balance is lower. Then try the item again.",
       "standards": ["6.NS.C.5", "6.NS.C.7.c", "6.NS.C.7.d", "MP3"],
       "lessons": ["g6-m06-l01", "g6-m06-l05", "g6-m06-l06"]
+    },
+    {
+      "id": "g6-m06-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: a is a negative number and b is a positive number. The absolute value of a is greater than the absolute value of b. A. Choose numbers for a and b that fit. B. Put these in order from least to greatest: a, b, 0, −a, −b. C. Pat says −a has to be negative, because it has a minus sign. What would you tell Pat?",
+      "lookFor": "A: Such as a = −5 and b = 2. B: a, −b, 0, b, −a. With those numbers: −5, −2, 0, 2, 5. The order is the same for any numbers that fit. C: −a means the opposite of a. a is negative, so its opposite is positive.",
+      "ifNotYet": "Revisit g6-m06-l02 and g6-m06-l05. Fold a number line at 0 and see which numbers land on each other. Name each pair as a number and its opposite.",
+      "standards": ["6.NS.C.6.a", "6.NS.C.7.c"],
+      "lessons": ["g6-m06-l02", "g6-m06-l05"]
     }
   ]
 }

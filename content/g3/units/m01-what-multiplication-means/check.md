@@ -11,7 +11,8 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down what your child says about how they solved it; that tells you more than the score.
 - Play the items in the order below. It mixes the skills on purpose.
 - This unit is about meaning and strategies, not speed. Knowing all the facts from memory comes in unit 3, so a slow but correct product with a good strategy is Got it.
-- **Ready to move on:** 8 or more of 10 marked Got it, and no more than one Not yet for either standard. For a standard that isn't there yet, use its items' "If not yet" games (they are with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Ready to move on:** 8 or more of items 1 to 10 marked Got it, and no more than one Not yet for either standard. For a standard that isn't there yet, use its items' "If not yet" games (they are with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Item 11 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -25,6 +26,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 8. **Use known facts (3.OA.B.5).** "8 × 5 is 40 and 8 × 2 is 16. Use those to find 8 × 7." **Answer:** 56 (40 + 16)
 9. **Mixed: stories and turn-arounds (3.OA.A.1, 3.OA.B.5).** "Tell me a story for 4 × 9 and a story for 9 × 4. Are the stories the same? Are the products the same?" **Answer:** Different stories, same product, 36
 10. **Mixed: array meaning and break apart (3.OA.A.1, 3.OA.B.5).** "Draw an array for 7 × 8. Tell me what the 7 and the 8 mean in your array. Then break it apart to find the product." **Answer:** 7 rows of 8; 56 (for example 7 × 5 + 7 × 3 = 35 + 21)
+11. **On your own: see it without multiplying (3.OA.A.1, 3.OA.B.5).** For your child to work alone, in writing. "Sam says, 'I can see that 3 × 8 and 6 × 4 have the same product without finding it.' Draw 3 rows of 8 and show how Sam can see it. Then make one more times fact from the same dots." **Answer:** Cut the 3 rows of 8 down the middle and put one half under the other: now there are 6 rows of 4, and no dot was added. One more fact could be 12 × 2 (cut again), 8 × 3 (turn it) or 2 × 12.
 
 ## Record sheet
 
@@ -42,5 +44,6 @@ Date: ____________
 | 8 | 3.OA.B.5 | 56 | | |
 | 9 | 3.OA.A.1, 3.OA.B.5 | Different stories, both 36 | | |
 | 10 | 3.OA.A.1, 3.OA.B.5 | 7 rows of 8, 56 | | |
+| 11 | 3.OA.A.1, 3.OA.B.5 | 6 rows of 4; another such as 12 × 2 | | |
 
-**Total Got it:** ______ of 10
+**Total Got it:** ______ of 10 (items 1 to 10)

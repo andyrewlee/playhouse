@@ -133,6 +133,14 @@
       "ifNotYet": "Revisit g6-m08-l02 and g6-m08-l06. For a week, evaluate one pair a day where one expression squares a sum and the other adds squares, and talk about whether one matching value is enough. Then try the item again.",
       "standards": ["6.EE.A.1", "6.EE.A.4", "MP3"],
       "lessons": ["g6-m08-l02", "g6-m08-l06"]
+    },
+    {
+      "id": "g6-m08-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: Al evaluates 2x² for x = 3 and gets 36. A. What did Al do wrong? What is the right value? B. Add parentheses to 2x² so that 36 is right. C. Is there a value of x that makes both expressions equal? Find one.",
+      "lookFor": "A: Al doubled 3 first and then squared 6. The exponent belongs only to the x: 2 × 9 = 18. B: (2x)². C: x = 0 makes both 0. It is the only one: for any other x, (2x)² is 4x², which is twice as much as 2x².",
+      "ifNotYet": "Revisit g6-m08-l02 and g6-m08-l05. Read each expression aloud slowly: 'two times, x squared' or 'two x, all squared.' Then evaluate.",
+      "standards": ["6.EE.A.1", "6.EE.A.2.c"],
+      "lessons": ["g6-m08-l02", "g6-m08-l05"]
     }
   ]
 }

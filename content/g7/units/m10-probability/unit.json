@@ -137,6 +137,14 @@
       "ifNotYet": "Revisit g7-m10-l03 and g7-m10-l06. For a week, find one two-cube probability a day from the table and use it to predict a count for 36, 72 and 360 rolls. Then try the item again.",
       "standards": ["7.SP.C.8.a", "7.SP.C.6", "MP1"],
       "lessons": ["g7-m10-l03", "g7-m10-l06"]
+    },
+    {
+      "id": "g7-m10-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: A spinner has 5 equal parts. 2 are blue and 3 are white. You spin it twice. A. Ty says, '2/5 + 2/5 = 4/5, so the chance of at least one blue is 4/5.' Make a table of all the outcomes and test it. B. What is the probability of blue both times? Of no blue? Of exactly one blue? C. What do your three answers in B add up to? Why?",
+      "lookFor": "A: There are 5 × 5 = 25 outcomes, and 16 have at least one blue, so 16/25, not 4/5. Ty counted the outcomes with two blues twice. B: 4/25, 9/25 and 12/25. C: 1. One of the three always happens, and never two at once.",
+      "ifNotYet": "Revisit g7-m10-l05 and g7-m10-l06. Draw a 5 by 5 grid, color the blue rows and columns, and point to the squares where they cross.",
+      "standards": ["7.SP.C.8.a", "7.SP.C.8.b"],
+      "lessons": ["g7-m10-l05", "g7-m10-l06"]
     }
   ]
 }

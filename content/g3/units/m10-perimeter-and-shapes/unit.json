@@ -97,6 +97,14 @@
       "ifNotYet": "Revisit g3-m10-l01 and g3-m10-l06. Draw the garden on grid paper, trace the fence in one color and split the inside in another. Practice one 'fence and fair share' problem a day for a week. Try the item again in a week.",
       "standards": ["3.MD.D.8", "3.G.A.2"],
       "lessons": ["g3-m10-l01", "g3-m10-l06"]
+    },
+    {
+      "id": "g3-m10-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: A rectangle has a perimeter of 20 centimeters, and its sides are whole numbers of centimeters. A. Find all the rectangles it could be. B. Which one has the most area? Which has the least? C. Lee says the one with 4 equal sides doesn't count, because it's a square. Is Lee right?",
+      "lookFor": "A: 1 by 9, 2 by 8, 3 by 7, 4 by 6 and 5 by 5. The two sides add up to 10. B: 5 by 5 has the most, 25 square centimeters, and 1 by 9 has the least, 9. C: No. A square has 4 sides and 4 square corners, so it is a rectangle too.",
+      "ifNotYet": "Revisit g3-m10-l03 and g3-m10-l04. Bend a 20-centimeter loop of string into rectangles on grid paper, and write each side and area in a table.",
+      "standards": ["3.MD.D.8", "3.G.A.1"],
+      "lessons": ["g3-m10-l03", "g3-m10-l04"]
     }
   ]
 }

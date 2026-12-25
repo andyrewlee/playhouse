@@ -101,6 +101,14 @@
       "ifNotYet": "Revisit g6-m04-l02 and g6-m04-l04. For a week, do one rate story a day that divides whole numbers and then multiplies by a decimal, with an estimate for each step. Then try the item again.",
       "standards": ["6.NS.B.2", "6.NS.B.3", "MP2"],
       "lessons": ["g6-m04-l02", "g6-m04-l04"]
+    },
+    {
+      "id": "g6-m04-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: A. Explain why 12.6 ÷ 0.3 has the same answer as 126 ÷ 3. What is it? B. Which of these have that answer too: 1.26 ÷ 0.03, 12.6 ÷ 3, 1,260 ÷ 30? C. Tia says 5.04 × 2.5 = 126. Use an estimate to show that can't be right, and find the answer.",
+      "lookFor": "A: Both numbers are multiplied by 10, so the same number of groups fits. It is 42. B: 1.26 ÷ 0.03 and 1,260 ÷ 30. 12.6 ÷ 3 is 4.2. C: 5 × 2.5 is 12.5, so 126 is about 10 times too big. The answer is 12.6.",
+      "ifNotYet": "Revisit g6-m04-l04 and g6-m04-l05. Write one whole-number division, then make three decimal divisions with the same answer.",
+      "standards": ["6.NS.B.3"],
+      "lessons": ["g6-m04-l04", "g6-m04-l05"]
     }
   ]
 }

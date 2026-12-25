@@ -101,6 +101,14 @@
       "ifNotYet": "Revisit g8-m06-l03 and g8-m06-l05. For a week, rewrite one equation a day as y = mx + b, then compare it with a table using a 'rate' and 'start' chart. Then try the item again.",
       "standards": ["8.F.A.3", "8.F.A.2"],
       "lessons": ["g8-m06-l03", "g8-m06-l05"]
+    },
+    {
+      "id": "g8-m06-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: Function A has the table x: 1, 2, 3, 4 and y: 2, 5, 10, 17. A. Rey says it is linear, because y goes up every time. Is Rey right? B. Function B is linear and goes through (1, 2) and (4, 17). Write its equation. C. Which function is greater at x = 2? At x = 5, if A keeps following y = x² + 1?",
+      "lookFor": "A: No. y goes up by 3, then 5, then 7. A linear function changes by the same amount for each step. B: The slope is 15 ÷ 3 = 5, so y = 5x − 3. C: At x = 2, B is greater: 7 compared with 5. At x = 5, A is greater: 26 compared with 22.",
+      "ifNotYet": "Revisit g8-m06-l04 and g8-m06-l05. Make a table for one linear rule and one rule with x², and write the change between rows beside each.",
+      "standards": ["8.F.A.3", "8.F.A.2"],
+      "lessons": ["g8-m06-l04", "g8-m06-l05"]
     }
   ]
 }

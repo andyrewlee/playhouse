@@ -11,7 +11,8 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down what your child says about how they solved it; the explanation tells you more than the score.
 - Play the items in the order below. It mixes the kinds of problems on purpose.
 - An answer like 4 2/6 instead of 4 1/3 is right. This unit doesn't ask for the simplest form. A sum left as an improper fraction when the item asks for a mixed number is Almost.
-- **Ready to move on:** 8 or more of 10 marked Got it, and no more than two Not yet. For a kind of problem that isn't there yet, use its item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Ready to move on:** 8 or more of items 1 to 10 marked Got it, and no more than two Not yet. For a kind of problem that isn't there yet, use its item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Item 11 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -25,6 +26,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 8. **Estimate, then exact (5.NF.A.2, MP3).** "Estimate 7/8 + 4/5. More or less than 1? More or less than 2? Then find it exactly." **Answer:** Between 1 and 2, close to 2; 67/40 = 1 27/40
 9. **Mixed: Gus's subtraction (5.NF.A.1, 5.NF.A.2, MP1, MP3).** "Gus says 5 1/3 - 2 3/4 = 3 5/12. Is that reasonable? Find the exact answer." **Answer:** Not reasonable, the answer should be a little more than 2; exactly 2 7/12
 10. **Mixed: painting the fence (5.NF.A.1, 5.NF.A.2, MP4).** "Ana painted 1/3 of a fence on Saturday and 2/5 of the same fence on Sunday. How much is painted? How much is left? Is your answer reasonable?" **Answer:** 11/15 painted, 4/15 left; reasonable, since each part is a bit less than 1/2
+11. **On your own: sharing a job (5.NF.A.1, 5.NF.A.2).** For your child to work alone, in writing. "Rob paints 1/2 of a wall and Mia paints 1/3 of it. Ana paints the rest. A. Rob says that Rob and Mia painted 2/5 of it together. How can you tell that is wrong without adding? B. What fraction does Ana paint? C. Find two fractions with different denominators that add up to 3/4. Don't use 1/2." **Answer:** A: 2/5 is less than 1/2, and Rob alone painted 1/2. B: 1/2 + 1/3 = 5/6, so Ana paints 1/6. C: Any that works, such as 2/3 + 1/12 or 1/3 + 5/12.
 
 ## Record sheet
 
@@ -42,5 +44,6 @@ Date: ____________
 | 8 | 5.NF.A.2, MP3 | Close to 2; 1 27/40 | | |
 | 9 | 5.NF.A.1, 5.NF.A.2, MP1, MP3 | Not reasonable; 2 7/12 | | |
 | 10 | 5.NF.A.1, 5.NF.A.2, MP4 | 11/15 and 4/15 | | |
+| 11 | 5.NF.A.1, 5.NF.A.2 | 2/5 < 1/2; 1/6; such as 2/3 + 1/12 | | |
 
-**Total Got it:** ______ of 10
+**Total Got it:** ______ of 10 (items 1 to 10)

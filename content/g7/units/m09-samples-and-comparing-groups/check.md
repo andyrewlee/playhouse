@@ -11,7 +11,8 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the reason, steps or careful wording the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; whether they ask how a sample was chosen, say "about" and "tend to", and compare a gap with the spread tells you more than the numbers alone.
 - Play the items in the order below. It mixes the lessons on purpose.
-- **Ready to move on:** 12 or more of 14 marked Got it, and no lesson with all of its items marked Not yet. (If a lesson has only one item here and that is the one missed, move on, and use its "if not yet" idea along the way.) For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Ready to move on:** 12 or more of items 1 to 14 marked Got it, and no lesson with all of its items marked Not yet. (If a lesson has only one item here and that is the one missed, move on, and use its "if not yet" idea along the way.) For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Item 15 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -29,6 +30,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 12. **Not enough evidence (7.SP.B.4).** "Five pairs of random samples of two battery brands: X higher in 3 pairs, Y in 2, every gap under half a MAD. Does Brand X last longer?" **Answer:** The samples show no real difference
 13. **Mixed: choose the sample, then estimate (7.SP.A.1, 7.SP.A.2).** "School of 480. Sam asked 30 students in the pizza line: 21 want pizza Fridays. Mai drew 30 names at random: 12 do. Which sample should the school use? Estimate the number who want pizza Fridays." **Answer:** Mai's; about 192 (40% of 480); Sam's is biased toward pizza fans
 14. **Mixed: overlap, then a conclusion about populations (7.SP.B.3, 7.SP.B.4).** "Puzzle minutes, random samples. Seventh graders: 10, 12, 13, 15, 15, 17, 18, 20. Adults: 14, 17, 19, 20, 20, 21, 23, 26. Find each mean and MAD and the gap in MADs. What can you say in general? What would make you more confident?" **Answer:** Means 15 and 20, MADs 2.5 and 2.5; 2 MADs; seventh graders tend to finish faster, with some overlap; more or bigger samples showing the same gap
+15. **On your own: tagged fish (7.SP.A.2, 7.SP.A.1).** For your child to work alone, in writing. "Scientists catch 40 fish in a lake, tag them and let them go. A week later they catch 50 fish at random, and 8 have tags. A. Estimate how many fish are in the lake. B. Why is it only an estimate? C. Suppose tagged fish learn to stay away from nets. Would the estimate be too high or too low? Explain." **Answer:** A: 8 out of 50 is 16%. 40 is 16% of 250, so about 250 fish. B: Another random catch could have 6 or 10 tags. A sample varies. C: Too high. Fewer tags would turn up, so the 40 tagged fish would look like a smaller part of a bigger number.
 
 ## Record sheet
 
@@ -50,5 +52,6 @@ Date: ____________
 | 12 | g7-m09-l06 | No real difference | | |
 | 13 | g7-m09-l01, g7-m09-l03 | Mai's; about 192 | | |
 | 14 | g7-m09-l05, g7-m09-l06 | 2 MADs; seventh graders faster | | |
+| 15 | g7-m09-l02, g7-m09-l03 | About 250; samples vary; too high | | |
 
-**Total Got it:** ______ of 14
+**Total Got it:** ______ of 14 (items 1 to 14)

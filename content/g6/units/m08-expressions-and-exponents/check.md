@@ -10,7 +10,8 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the step, property or proof the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; how they write steps and prove things tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.
-- **Ready to move on:** 13 or more of 16 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Ready to move on:** 13 or more of items 1 to 16 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Item 17 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -30,6 +31,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 14. **Like terms (6.EE.A.3).** "Write 3m + 5 + 4m + 1 as simply as you can." **Answer:** 7m + 6
 15. **Mixed: write, then evaluate (6.EE.A.2.a, 6.EE.A.2.c, MP4).** "A plumber charges $45 plus $30 an hour. Write the cost for h hours, then find it for 2.5 hours." **Answer:** 45 + 30h; 120 dollars
 16. **Mixed: exponents and equivalence (6.EE.A.1, 6.EE.A.4, MP3).** "Evaluate (x + 3)² and x² + 9 when x = 0 and x = 1. Are they equivalent?" **Answer:** 9 and 9, then 16 and 10; not equivalent
+17. **On your own: where does the 2 go? (6.EE.A.1, 6.EE.A.2.c).** For your child to work alone, in writing. "Al evaluates 2x² for x = 3 and gets 36. A. What did Al do wrong? What is the right value? B. Add parentheses to 2x² so that 36 is right. C. Is there a value of x that makes both expressions equal? Find one." **Answer:** A: Al doubled 3 first and then squared 6. The exponent belongs only to the x: 2 × 9 = 18. B: (2x)². C: x = 0 makes both 0. It is the only one: for any other x, (2x)² is 4x², which is twice as much as 2x².
 
 ## Record sheet
 
@@ -53,5 +55,6 @@ Date: ____________
 | 14 | g6-m08-l06 | 7m + 6 | | |
 | 15 | g6-m08-l03, g6-m08-l05 | 45 + 30h; 120 dollars | | |
 | 16 | g6-m08-l02, g6-m08-l06 | Not equivalent | | |
+| 17 | g6-m08-l02, g6-m08-l05 | 18; (2x)²; x = 0 | | |
 
-**Total Got it:** ______ of 16
+**Total Got it:** ______ of 16 (items 1 to 16)

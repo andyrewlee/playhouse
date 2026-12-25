@@ -10,7 +10,8 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the reason or description the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; the words they use for center, spread and shape tell you more than the numbers alone.
 - Play the items in the order below. It mixes the lessons on purpose.
-- **Ready to move on:** 10 or more of 12 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Ready to move on:** 10 or more of items 1 to 12 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Item 13 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -26,6 +27,7 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 10. **Center and variation (6.SP.A.3).** "For 5, 7, 7, 9, 12, give one measure of center and one of variation, and say what each describes." **Answer:** Mean 8 or median 7 (what is typical); range 7 (how much the values vary)
 11. **Mixed: question and distribution (6.SP.A.1, 6.SP.A.2, 6.SP.B.4).** "Is 'How many minutes does it take me to walk the dog?' statistical? Data for 9 days: 20, 15, 22, 40, 18, 21, 24, 20, 22. Make a dot plot and describe the distribution." **Answer:** Yes, it varies from day to day; center about 21 (or the mean, about 22), from 15 to 40, most from 18 to 24, outlier at 40
 12. **Mixed: shape and center (6.SP.A.2, 6.SP.A.3, MP3).** "Pumpkins: 8, 9, 9, 10, 10, 11, 12, 31 pounds. Describe the shape, find the mean and median, and choose the better one." **Answer:** One cluster from 8 to 12 with an outlier at 31; mean 12.5, median 10; the median, because of the outlier
+13. **On your own: make the data (6.SP.A.3).** For your child to work alone, in writing. "A. Make a set of 5 whole numbers with a mean of 10, a median of 8 and a range of 12. Show that it works. B. Add a sixth number so that the mean stays the same. Which number is it, and why?" **Answer:** A: The five numbers add up to 50, the middle one is 8, and the greatest is 12 more than the least. One set is 5, 7, 8, 13, 17. Another is 4, 8, 8, 14, 16. B: 10. A number equal to the mean doesn't pull it up or down: 60 ÷ 6 = 10.
 
 ## Record sheet
 
@@ -45,5 +47,6 @@ Date: ____________
 | 10 | g6-m12-l04, g6-m12-l05 | Mean 8 or median 7; range 7 | | |
 | 11 | g6-m12-l01, g6-m12-l02 | Statistical; center 21, outlier 40 | | |
 | 12 | g6-m12-l03, g6-m12-l04 | Mean 12.5, median 10; median | | |
+| 13 | g6-m12-l04, g6-m12-l05 | Such as 5, 7, 8, 13, 17; add 10 | | |
 
-**Total Got it:** ______ of 12
+**Total Got it:** ______ of 12 (items 1 to 12)

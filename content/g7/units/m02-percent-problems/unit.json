@@ -105,6 +105,14 @@
       "ifNotYet": "Revisit g7-m02-l04 and g7-m02-l05. For a week, do one savings problem a day: find the balance with a year-by-year table, then find the percent increase from the principal. Then try the item again.",
       "standards": ["7.RP.A.3", "MP3", "MP6"],
       "lessons": ["g7-m02-l04", "g7-m02-l05"]
+    },
+    {
+      "id": "g7-m02-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: A store buys a coat for $40 and marks it up 60%. Later it puts the coat on sale for 25% off. A. What is the sale price? B. The manager says, '60% minus 25% is 35%, so we still sell it for 35% more than we paid.' Is that right? Find the real percent. C. What is the biggest percent off the store could give without losing money?",
+      "lookFor": "A: 1.6 × 40 = $64, and 0.75 × 64 = $48. B: No. $48 is $8 more than $40, which is 20%. The 25% is taken from $64, not from $40. C: From $64 down to $40 is $24, and 24 ÷ 64 = 37.5%.",
+      "ifNotYet": "Revisit g7-m02-l03 and g7-m02-l04. For each percent, write 'of ___' beside it with the amount it is taken from.",
+      "standards": ["7.RP.A.3"],
+      "lessons": ["g7-m02-l03", "g7-m02-l04"]
     }
   ]
 }

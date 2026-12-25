@@ -117,6 +117,14 @@
       "ifNotYet": "Revisit g6-m09-l01 and g6-m09-l04. For a week, give one equation a day with two claimed answers; your child tests both by substitution, then solves it. Then try the item again.",
       "standards": ["6.EE.B.5", "6.EE.B.7", "MP3"],
       "lessons": ["g6-m09-l01", "g6-m09-l04"]
+    },
+    {
+      "id": "g6-m09-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: To go on a ride you have to be taller than 48 inches. A. Write an inequality for the height h of a person who can ride. B. Dee is exactly 48 inches tall. Can Dee ride? How would the number line show it? C. If Mo grows 3.5 inches, Mo will be 50.25 inches tall. Write and solve an equation for Mo's height now. Can Mo ride now?",
+      "lookFor": "A: h > 48. B: No. 48 isn't greater than 48. The number line has an open circle at 48. C: m + 3.5 = 50.25, so m = 46.75 inches. No, not yet.",
+      "ifNotYet": "Revisit g6-m09-l03 and g6-m09-l06. Find signs with limits around town. For each one, ask 'Does the number itself count?'",
+      "standards": ["6.EE.B.8", "6.EE.B.7", "6.EE.B.5"],
+      "lessons": ["g6-m09-l03", "g6-m09-l06"]
     }
   ]
 }

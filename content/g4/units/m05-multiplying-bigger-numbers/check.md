@@ -11,7 +11,8 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down what your child says about how they solved it; the explanation tells you more than the score.
 - Play the items in the order below. It mixes the kinds of products on purpose.
 - This standard asks your child to explain, so an answer without a model, equation or reason, when the item asks for one, is Almost.
-- **Ready to move on:** 8 or more of 10 marked Got it, and no more than two Not yet. For a kind of product that isn't there yet, use its item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Ready to move on:** 8 or more of items 1 to 10 marked Got it, and no more than two Not yet. For a kind of product that isn't there yet, use its item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Item 11 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -25,6 +26,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 8. **Kai's mistake (4.NBT.B.5).** "Kai says 7 × 6,000 = 4,200. Is Kai right?" **Answer:** No, 42,000; 7 × 6 thousands is 42 thousands
 9. **Mixed: theater seats (4.NBT.B.5, MP4, MP3).** "A theater has 32 rows with 28 seats in each row. Estimate first, then find the exact number with an area model. Is your answer reasonable?" **Answer:** About 900; exactly 896; reasonable
 10. **Mixed: Theo's way (4.NBT.B.5, MP7, MP3).** "Theo says 19 × 40 = 760, because 20 × 40 = 800 and 800 - 40 = 760. Is Theo's way right? Check it another way." **Answer:** Yes; 400 + 360 = 760
+11. **On your own: two parts are missing (4.NBT.B.5).** For your child to work alone, in writing. "Ria works out 36 × 24 like this: 30 × 20 = 600 and 6 × 4 = 24, so the answer is 624. A. Without finding the exact answer, show that 624 is too small. B. Draw an area model. Which parts did Ria leave out? C. What is 36 × 24?" **Answer:** A: 30 × 24 is already 720, which is more than 624. (30 × 25 = 750 works too.) B: 30 × 4 = 120 and 6 × 20 = 120. C: 600 + 120 + 120 + 24 = 864.
 
 ## Record sheet
 
@@ -42,5 +44,6 @@ Date: ____________
 | 8 | 4.NBT.B.5 | No, 42,000 | | |
 | 9 | 4.NBT.B.5, MP4, MP3 | About 900; 896 | | |
 | 10 | 4.NBT.B.5, MP7, MP3 | Yes, 760 | | |
+| 11 | 4.NBT.B.5 | Too small; 30 × 4 and 6 × 20; 864 | | |
 
-**Total Got it:** ______ of 10
+**Total Got it:** ______ of 10 (items 1 to 10)

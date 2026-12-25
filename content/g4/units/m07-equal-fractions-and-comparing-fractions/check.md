@@ -10,7 +10,8 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help, with a reason), **Almost** (right with one hint, or right with no reason) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child worked each one out; the way they chose tells you as much as the answer.
 - Play the items in the order below. It mixes the skills on purpose.
-- **Ready to move on:** 10 or more of 12 marked Got it, and no standard with two of its items marked Not yet. For any standard that is not there yet, use that item's "If not yet" game (it is with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Ready to move on:** 10 or more of items 1 to 12 marked Got it, and no standard with two of its items marked Not yet. For any standard that is not there yet, use that item's "If not yet" game (it is with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Item 13 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -26,6 +27,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 10. **Catch Teddy (4.NF.A.1).** "Teddy says 2/4 = 4/6 because Teddy added 2 to the top and the bottom. Is Teddy right?" **Answer:** No; 2/4 is half and 4/6 is more than half; multiply instead: 2/4 = 4/8
 11. **Mixed: hundredths, then compare (4.NF.A.1, 4.NF.A.2).** "Write 3/10 as hundredths. Then which is greater, 3/10 or 32/100?" **Answer:** 30/100; 3/10 < 32/100
 12. **Mixed: two gardens (4.NF.A.1, 4.NF.A.2).** "Two gardens are the same size. One has 4 equal beds with 3 of carrots. The other has 12 equal beds with 8 of beans. Draw both. Which crop covers more of its garden?" **Answer:** Carrots; 3/4 = 9/12 > 8/12
+13. **On your own: closest to one half (4.NF.A.2, 4.NF.A.1).** For your child to work alone, in writing. "Here are three fractions of the same whole: 3/8, 5/12 and 4/6. A. How far is each one from 1/2? B. Put them in order from closest to 1/2 to farthest from it. C. Dot says 5/12 is farthest because 12 is the biggest number. What would you tell Dot?" **Answer:** A: 1/2 is 4/8, so 3/8 is 1/8 away. 1/2 is 6/12, so 5/12 is 1/12 away. 1/2 is 3/6, so 4/6 is 1/6 away. B: 5/12, 3/8, 4/6, because 1/12 < 1/8 < 1/6. C: The more parts there are, the smaller each part is, so one twelfth is the smallest gap.
 
 ## Record sheet
 
@@ -45,5 +47,6 @@ Date: ____________
 | 10 | 4.NF.A.1 | No; 2/4 = 4/8 | | |
 | 11 | 4.NF.A.1, 4.NF.A.2 | 30/100; 3/10 < 32/100 | | |
 | 12 | 4.NF.A.1, 4.NF.A.2 | Carrots; 9/12 > 8/12 | | |
+| 13 | 4.NF.A.2, 4.NF.A.1 | 1/8, 1/12, 1/6; 5/12, 3/8, 4/6 | | |
 
-**Total Got it:** ______ of 12
+**Total Got it:** ______ of 12 (items 1 to 12)

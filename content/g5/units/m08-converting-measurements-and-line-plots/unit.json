@@ -101,6 +101,14 @@
       "ifNotYet": "Revisit g5-m08-l01 and g5-m08-l05. Pour real water into cups, find each fair share, and say it in both units. Do one a day for a week, then ask again.",
       "standards": ["5.MD.A.1", "5.MD.B.2"],
       "lessons": ["g5-m08-l01", "g5-m08-l05"]
+    },
+    {
+      "id": "g5-m08-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: A line plot shows 5 jugs of water: 2 Xs at 1/2 liter and 3 Xs at 3/4 liter. A. How much water is there in all? Write it in liters and in milliliters. B. If all 5 jugs held the same amount, how many milliliters would each hold? C. Kai says, 'It's halfway between 1/2 and 3/4 liter, so 625 milliliters.' Why isn't that right?",
+      "lookFor": "A: 2 × 1/2 + 3 × 3/4 = 1 + 2 1/4 = 3 1/4 liters, or 3,250 milliliters. B: 3,250 ÷ 5 = 650 milliliters. C: There are more jugs with 3/4 liter than with 1/2 liter, so the even share is closer to 3/4 than halfway.",
+      "ifNotYet": "Revisit g5-m08-l01 and g5-m08-l05. Pour different amounts into 3 cups, guess the even share, then pour them together and share the water out again.",
+      "standards": ["5.MD.B.2", "5.MD.A.1"],
+      "lessons": ["g5-m08-l01", "g5-m08-l05"]
     }
   ]
 }

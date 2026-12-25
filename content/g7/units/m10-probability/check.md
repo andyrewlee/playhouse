@@ -10,7 +10,8 @@ Do the check after lesson 7, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the outcomes, model or reason the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; whether they list equally likely outcomes and say "about" for predictions tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.
-- **Ready to move on:** 13 or more of 16 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Ready to move on:** 13 or more of items 1 to 16 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Item 17 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -30,6 +31,7 @@ Do the check after lesson 7, on a day when your child is rested. It takes about 
 14. **A coin simulation (7.SP.C.8.c).** "Guessing on a 3-question true-or-false quiz. Design a coin simulation. Estimate at least 2 right from: HTH, TTT, HHH, THT, HHT, TTH, HTT, THH, TTT, HHT." **Answer:** One trial is 3 flips, heads is right; 5/10 = 0.5
 15. **Mixed: a bag of marbles (7.SP.C.5, 7.SP.C.7.a, MP2).** "3 red, 5 blue, 2 green. Probability of green? Likely or unlikely? Not green? Which color is exactly 1/2?" **Answer:** 1/5, unlikely; 4/5; blue
 16. **Mixed: predicting with two cubes (7.SP.C.8.a, 7.SP.C.6, MP1).** "Two cubes rolled 360 times. About how many sums of 7? Doubles? What would 120 sevens tell you?" **Answer:** About 60; about 60; the cubes may not be fair, or the count is wrong
+17. **On your own: at least once (7.SP.C.8.a, 7.SP.C.8.b).** For your child to work alone, in writing. "A spinner has 5 equal parts. 2 are blue and 3 are white. You spin it twice. A. Ty says, '2/5 + 2/5 = 4/5, so the chance of at least one blue is 4/5.' Make a table of all the outcomes and test it. B. What is the probability of blue both times? Of no blue? Of exactly one blue? C. What do your three answers in B add up to? Why?" **Answer:** A: There are 5 × 5 = 25 outcomes, and 16 have at least one blue, so 16/25, not 4/5. Ty counted the outcomes with two blues twice. B: 4/25, 9/25 and 12/25. C: 1. One of the three always happens, and never two at once.
 
 ## Record sheet
 
@@ -53,5 +55,6 @@ Date: ____________
 | 14 | g7-m10-l07 | 0.5 | | |
 | 15 | g7-m10-l01, g7-m10-l02 | 1/5; 4/5; blue | | |
 | 16 | g7-m10-l03, g7-m10-l06 | About 60 each | | |
+| 17 | g7-m10-l05, g7-m10-l06 | 16/25; 4/25, 9/25, 12/25; 1 | | |
 
-**Total Got it:** ______ of 16
+**Total Got it:** ______ of 16 (items 1 to 16)

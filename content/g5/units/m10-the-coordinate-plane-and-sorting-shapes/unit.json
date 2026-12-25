@@ -101,6 +101,14 @@
       "ifNotYet": "Revisit g5-m10-l03 and g5-m10-l05. Find each side from the coordinates, then lay a rectangle card and a square card side by side and list what the rectangle has. Practice one map shape a day for a week. Try the item again in a week.",
       "standards": ["5.G.A.2", "5.G.B.3"],
       "lessons": ["g5-m10-l03", "g5-m10-l05"]
+    },
+    {
+      "id": "g5-m10-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: Three corners of a rectangle are at (2, 1), (2, 5) and (8, 5). A. Where is the fourth corner? B. How far is it around the rectangle, in units? C. Mel says (5, 2) and (2, 5) are the same point. Is Mel right? Say where each one is: inside the rectangle, outside it or on it. D. Is this shape a parallelogram? Why?",
+      "lookFor": "A: (8, 1). B: The sides are 6 and 4 units, so 20 units. C: No. (5, 2) is 5 across and 2 up, inside the rectangle. (2, 5) is 2 across and 5 up, at a corner. D: Yes. It has two pairs of parallel sides, as every rectangle does.",
+      "ifNotYet": "Revisit g5-m10-l02, g5-m10-l03 and g5-m10-l05. Play a hiding game on grid paper: one player names a pair, and the other says where it is before plotting it.",
+      "standards": ["5.G.A.1", "5.G.A.2", "5.G.B.3"],
+      "lessons": ["g5-m10-l02", "g5-m10-l03", "g5-m10-l05"]
     }
   ]
 }

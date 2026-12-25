@@ -101,6 +101,14 @@
       "ifNotYet": "Revisit g5-m07-l05 and g5-m07-l06. Act out both parts with a 1/4 cup and rice, and sort the two questions into 'how many fit' and 'sharing'. Ask again on a new day.",
       "standards": ["5.NF.B.7.a", "5.NF.B.7.b", "5.NF.B.7.c"],
       "lessons": ["g5-m07-l05", "g5-m07-l06"]
+    },
+    {
+      "id": "g5-m07-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: A. 1/2 gallon of paint is shared equally by some jars. Each jar gets exactly 1/20 gallon. How many jars are there? B. What is the fewest jars you could use so that each gets less than 1/20 gallon? How do you know? C. 4 gallons of paint are poured into jars that hold 1/8 gallon each. How many jars fill up?",
+      "lookFor": "A: 10 jars, because 1/2 ÷ 10 = 1/20. B: 11. More jars mean less in each, and 1/2 ÷ 11 = 1/22, which is less than 1/20. C: 4 ÷ 1/8 = 32 jars.",
+      "ifNotYet": "Revisit g5-m07-l05 and g5-m07-l06. Share half a cup of water into 2, 3 and 4 glasses, and write the division and the size of each share.",
+      "standards": ["5.NF.B.7.a", "5.NF.B.7.b", "5.NF.B.7.c"],
+      "lessons": ["g5-m07-l05", "g5-m07-l06"]
     }
   ]
 }

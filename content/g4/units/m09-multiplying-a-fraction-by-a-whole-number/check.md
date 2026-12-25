@@ -11,7 +11,8 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Any fraction or mixed number equal to the answer is right too: 2 2/5 is as good as 12/5.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child worked each one out; whether they drew, counted unit fractions or used the rule tells you as much as the answer.
 - Play the items in the order below. It mixes the skills on purpose.
-- **Ready to move on:** 11 or more of 14 marked Got it, and no standard with two of its items marked Not yet. For any standard that is not there yet, use that item's "If not yet" game (it is with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Ready to move on:** 11 or more of items 1 to 14 marked Got it, and no standard with two of its items marked Not yet. For any standard that is not there yet, use that item's "If not yet" game (it is with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Item 15 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -29,6 +30,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 12. **Is it enough? (4.NF.B.4.c).** "A vase holds 2/3 of a liter. Nina fills 7 vases. Is a 5 liter jug enough?" **Answer:** 7 × 2/3 = 14/3 liters; 5 liters is 15/3, so yes
 13. **Mixed: build it and multiply (4.NF.B.4.a, 4.NF.B.4.b).** Give your child the 1/5 pieces. "Show 4 × 3/5. Write it as a multiple of 1/5. How many wholes, and how much left over?" **Answer:** 4 × 3/5 = 12 × 1/5 = 12/5; 2 wholes and 2/5
 14. **Mixed: the snail (4.NF.B.4.b, 4.NF.B.4.c).** "A snail crawls 5/12 of a meter each hour. Does it crawl more than 2 meters in 6 hours? Show the multiplying." **Answer:** 6 × 5/12 = 30/12 meters; 2 meters is 24/12, so yes
+15. **On your own: laps (4.NF.B.4.b, 4.NF.B.4.c).** For your child to work alone, in writing. "One lap of a path is 3/5 mile. A. How far is 4 laps? B. How many laps make exactly 3 miles? C. Max ran some whole laps and says, 'I ran exactly 2 miles.' Can that be right? Prove it." **Answer:** A: 4 × 3/5 = 12/5 = 2 2/5 miles. B: 5 laps, because 5 × 3/5 = 15/5 = 3. C: No. 2 miles is 10/5. 3 laps are 9/5 and 4 laps are 12/5, so it falls between them.
 
 ## Record sheet
 
@@ -50,5 +52,6 @@ Date: ____________
 | 12 | 4.NF.B.4.c | 14/3 liters, yes | | |
 | 13 | 4.NF.B.4.a, 4.NF.B.4.b | 12/5, 2 wholes and 2/5 | | |
 | 14 | 4.NF.B.4.b, 4.NF.B.4.c | 30/12 meters, yes | | |
+| 15 | 4.NF.B.4.b, 4.NF.B.4.c | 2 2/5 miles; 5 laps; no | | |
 
-**Total Got it:** ______ of 14
+**Total Got it:** ______ of 14 (items 1 to 14)

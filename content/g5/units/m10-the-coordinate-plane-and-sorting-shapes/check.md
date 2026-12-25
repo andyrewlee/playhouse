@@ -10,7 +10,8 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer with no reason when one is asked) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; a reason about the axes or about a shape family tells you more than the answer alone.
 - Play the items in the order below. It mixes the skills on purpose.
-- **Ready to move on:** 10 or more of 12 marked Got it, and no more than one Not yet for any standard. For a standard that isn't there yet, use its items' "If not yet" games (they are with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Ready to move on:** 10 or more of items 1 to 12 marked Got it, and no more than one Not yet for any standard. For a standard that isn't there yet, use its items' "If not yet" games (they are with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Item 13 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -26,6 +27,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 10. **Distance in a line (5.G.A.1).** "Plot (3, 8) and (3, 2). How far apart are they? How can you tell without counting squares?" **Answer:** 6 units; same x-coordinate, and 8 - 2 = 6
 11. **Mixed: plot and name (5.G.A.1, 5.G.B.4).** "Plot (1, 1), (5, 1), (5, 4) and (1, 4), and join them in order. What shape did you make? Give every name that fits it and the most exact one." **Answer:** A rectangle 4 units by 3 units: quadrilateral, trapezoid, parallelogram, rectangle; rectangle is the most exact, not a square
 12. **Mixed: the flower bed (5.G.A.2, 5.G.B.3).** "On a garden map, each unit is 1 meter. A flower bed has corners at (2, 3), (6, 3), (6, 7) and (2, 7). Plot it. How long is each side, in meters? The gardener says it's a square. Name two properties it must have because every square is a rectangle." **Answer:** Each side is 4 meters; for example 4 right angles and 2 pairs of parallel sides
+13. **On your own: corners and points (5.G.A.1, 5.G.A.2, 5.G.B.3).** For your child to work alone, in writing. "Three corners of a rectangle are at (2, 1), (2, 5) and (8, 5). A. Where is the fourth corner? B. How far is it around the rectangle, in units? C. Mel says (5, 2) and (2, 5) are the same point. Is Mel right? Say where each one is: inside the rectangle, outside it or on it. D. Is this shape a parallelogram? Why?" **Answer:** A: (8, 1). B: The sides are 6 and 4 units, so 20 units. C: No. (5, 2) is 5 across and 2 up, inside the rectangle. (2, 5) is 2 across and 5 up, at a corner. D: Yes. It has two pairs of parallel sides, as every rectangle does.
 
 ## Record sheet
 
@@ -45,5 +47,6 @@ Date: ____________
 | 10 | 5.G.A.1 | 6 units | | |
 | 11 | 5.G.A.1, 5.G.B.4 | Rectangle (and its other names) | | |
 | 12 | 5.G.A.2, 5.G.B.3 | 4 m sides; 4 right angles, parallel sides | | |
+| 13 | 5.G.A.1, 5.G.A.2, 5.G.B.3 | (8, 1); 20 units; no, inside and a corner; yes | | |
 
-**Total Got it:** ______ of 12
+**Total Got it:** ______ of 12 (items 1 to 12)

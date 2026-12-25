@@ -73,6 +73,14 @@
       "ifNotYet": "Revisit g4-m02-l04 and g4-m02-l06. Test each number by trying 2, 3, 5 and 7, and build the first terms with counters in pairs. Practice with one new rule a day for a week, then try the item again.",
       "standards": ["4.OA.B.4", "4.OA.C.5"],
       "lessons": ["g4-m02-l04", "g4-m02-l06"]
+    },
+    {
+      "id": "g4-m02-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: I am thinking of a number less than 50. It is a multiple of 6. 4 is one of its factors. If you add 1, you get a prime number. A. Find every number it could be. B. Write one more clue that leaves only one of them.",
+      "lookFor": "A: 12 and 36. Multiples of 6 with 4 as a factor are 12, 24, 36 and 48. Adding 1 gives 13, 25, 37 and 49, and only 13 and 37 are prime. (0 + 1 = 1 isn't prime.) B: Any clue that fits only one, such as 'It is more than 20.'",
+      "ifNotYet": "Revisit g4-m02-l03 and g4-m02-l04. Take turns making three-clue puzzles with the words factor, multiple and prime. Check each other's lists.",
+      "standards": ["4.OA.B.4"],
+      "lessons": ["g4-m02-l03", "g4-m02-l04"]
     }
   ]
 }

@@ -121,6 +121,14 @@
       "ifNotYet": "Revisit g4-m09-l04 and g4-m09-l06. Multiply one fraction a day with the rule, then use it in an 'is it enough?' story, for a week. Try the item again in a week.",
       "standards": ["4.NF.B.4.b", "4.NF.B.4.c"],
       "lessons": ["g4-m09-l04", "g4-m09-l06"]
+    },
+    {
+      "id": "g4-m09-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: One lap of a path is 3/5 mile. A. How far is 4 laps? B. How many laps make exactly 3 miles? C. Max ran some whole laps and says, 'I ran exactly 2 miles.' Can that be right? Prove it.",
+      "lookFor": "A: 4 × 3/5 = 12/5 = 2 2/5 miles. B: 5 laps, because 5 × 3/5 = 15/5 = 3. C: No. 2 miles is 10/5. 3 laps are 9/5 and 4 laps are 12/5, so it falls between them.",
+      "ifNotYet": "Revisit g4-m09-l04 and g4-m09-l05. Hop along a number line in jumps of 3/5 (or 2/3), writing where each jump lands, and see which whole numbers you hit.",
+      "standards": ["4.NF.B.4.b", "4.NF.B.4.c"],
+      "lessons": ["g4-m09-l04", "g4-m09-l05"]
     }
   ]
 }

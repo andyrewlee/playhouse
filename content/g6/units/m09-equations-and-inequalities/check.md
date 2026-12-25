@@ -10,7 +10,8 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the check, definition or graph the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; how they define variables, check by substitution and test edge values tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.
-- **Ready to move on:** 11 or more of 14 marked Got it, and no lesson with all of its items marked Not yet. (If a lesson has only one item here and that is the one missed, move on, and use its "if not yet" idea along the way.) For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Ready to move on:** 11 or more of items 1 to 14 marked Got it, and no lesson with all of its items marked Not yet. (If a lesson has only one item here and that is the one missed, move on, and use its "if not yet" idea along the way.) For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Item 15 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -28,6 +29,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 12. **Check by substitution (6.EE.B.5).** "Is 2/3 a solution of 3x = 2? Is 0.5 a solution of 4x = 3?" **Answer:** Yes (3 × 2/3 = 2); no (4 × 0.5 = 2)
 13. **Mixed: solve, then graph (6.EE.B.7, 6.EE.B.8).** "Solve 2.5n = 20. Draw n > 7.5. Is your answer a solution of n > 7.5?" **Answer:** n = 8; open circle at 7.5, arrow to the right; yes
 14. **Mixed: test the claims, then solve (6.EE.B.5, 6.EE.B.7).** "Jada says (2/3)y = 8 has the solution 12; Omar says 16/3. Who is right? Then solve it." **Answer:** Jada; 2/3 × 12 = 8, but 2/3 × 16/3 = 32/9; y = 12
+15. **On your own: tall enough? (6.EE.B.8, 6.EE.B.7, 6.EE.B.5).** For your child to work alone, in writing. "To go on a ride you have to be taller than 48 inches. A. Write an inequality for the height h of a person who can ride. B. Dee is exactly 48 inches tall. Can Dee ride? How would the number line show it? C. If Mo grows 3.5 inches, Mo will be 50.25 inches tall. Write and solve an equation for Mo's height now. Can Mo ride now?" **Answer:** A: h > 48. B: No. 48 isn't greater than 48. The number line has an open circle at 48. C: m + 3.5 = 50.25, so m = 46.75 inches. No, not yet.
 
 ## Record sheet
 
@@ -49,5 +51,6 @@ Date: ____________
 | 12 | g6-m09-l01 | Yes; no | | |
 | 13 | g6-m09-l04, g6-m09-l06 | n = 8; yes | | |
 | 14 | g6-m09-l01, g6-m09-l04 | Jada; y = 12 | | |
+| 15 | g6-m09-l03, g6-m09-l06 | h > 48; no, open circle; 46.75, no | | |
 
-**Total Got it:** ______ of 14
+**Total Got it:** ______ of 14 (items 1 to 14)

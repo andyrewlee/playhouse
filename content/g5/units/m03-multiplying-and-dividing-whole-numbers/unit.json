@@ -85,6 +85,14 @@
       "ifNotYet": "Revisit g5-m03-l03 and g5-m03-l06. For a week, solve one two-step story a day that multiplies and then divides, and say what the remainder means. Then try the item again.",
       "standards": ["5.NBT.B.5", "5.NBT.B.6"],
       "lessons": ["g5-m03-l03", "g5-m03-l06"]
+    },
+    {
+      "id": "g5-m03-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: 1,150 students are going on a trip. Each bus has 48 seats and costs $385. A. How many buses do they need? How many seats are empty? B. What do the buses cost? C. If each student pays $8, is that enough? How much is left over or missing?",
+      "lookFor": "A: 1,150 ÷ 48 = 23 R46, so 24 buses. 24 × 48 = 1,152, so 2 seats are empty. B: 24 × $385 = $9,240. C: 1,150 × $8 = $9,200, which is $40 too little.",
+      "ifNotYet": "Revisit g5-m03-l02 and g5-m03-l06. Take one real group and one real price, and ask three questions in a row, using each answer in the next question.",
+      "standards": ["5.NBT.B.5", "5.NBT.B.6"],
+      "lessons": ["g5-m03-l02", "g5-m03-l06"]
     }
   ]
 }

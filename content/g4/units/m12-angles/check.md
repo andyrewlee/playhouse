@@ -12,7 +12,8 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - For measuring, count an answer within 1° of the true measure as right; for drawing with a protractor, within 2°; for a freehand sketch, within about 10°.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down what your child says about how they solved it; that tells you more than the score.
 - Play the items in the order below. It mixes the skills on purpose.
-- **Ready to move on:** 8 or more of 10 marked Got it, and no more than one Not yet for any standard. For a standard that isn't there yet, use its items' "If not yet" games (they are with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Ready to move on:** 8 or more of items 1 to 10 marked Got it, and no more than one Not yet for any standard. For a standard that isn't there yet, use its items' "If not yet" games (they are with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Item 11 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -26,6 +27,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 8. **Unknown angle (4.MD.C.7).** "A straight angle is split into two angles. One is 72°. Write an equation with a letter for the other angle, and solve it." **Answer:** 72 + a = 180, a = 108°
 9. **Mixed: measure and count degrees (4.MD.C.5.b, 4.MD.C.6).** Show the 80° angle. "Measure this angle. How many one-degree angles does it turn through? How many more would it need to make a right angle?" **Answer:** 80°; 80; 10 more
 10. **Mixed: solve and measure to check (4.MD.C.6, 4.MD.C.7).** Show the right angle with the 33° part. "Find the unlabeled part with an equation. Then measure it with the protractor to check." **Answer:** 33 + x = 90, x = 57°, and it measures about 57°
+11. **On your own: slices of a turn (4.MD.C.5.a, 4.MD.C.7).** For your child to work alone, in writing. "A round pizza is cut from the center into 8 equal slices. A. What is the angle at the tip of each slice? B. Kim takes slices that make an angle of 225 degrees altogether. How many slices is that? C. Lou says a bigger pizza cut the same way has bigger angles. Is Lou right? Explain." **Answer:** A: 360 ÷ 8 = 45 degrees. B: 5 slices, because 45 + 45 + 45 + 45 + 45 = 225. C: No. The slices would be longer, but each one is still 1/8 of a full turn, which is 45 degrees.
 
 ## Record sheet
 
@@ -43,5 +45,6 @@ Date: ____________
 | 8 | 4.MD.C.7 | a = 108° | | |
 | 9 | 4.MD.C.5.b, 4.MD.C.6 | 80°; 80; 10 more | | |
 | 10 | 4.MD.C.6, 4.MD.C.7 | x = 57° | | |
+| 11 | 4.MD.C.5.a, 4.MD.C.7 | 45 degrees; 5 slices; no | | |
 
-**Total Got it:** ______ of 10
+**Total Got it:** ______ of 10 (items 1 to 10)

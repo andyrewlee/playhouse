@@ -11,7 +11,8 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down what your child says about how they solved it; that tells you more than the score.
 - Play the items in the order below. It mixes the skills on purpose.
 - The times facts in these items are all within 10 × 10. A slow but correct fact is fine; this check is about choosing what to do and making sense of the answer.
-- **Ready to move on:** 8 or more of 10 marked Got it, and no more than one Not yet for any standard. For a standard that isn't there yet, use its items' "If not yet" games (they are with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Ready to move on:** 8 or more of items 1 to 10 marked Got it, and no more than one Not yet for any standard. For a standard that isn't there yet, use its items' "If not yet" games (they are with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Item 11 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -25,6 +26,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 8. **Is it reasonable? (4.OA.A.3).** "A store had 623 pears. It sold 278 on Monday and 189 on Tuesday. Leo says 356 pears are left. Estimate: is Leo's answer reasonable? Then find the exact answer." **Answer:** No, the estimate is about 100; exact answer 156
 9. **Mixed: comparison inside a multi-step problem (4.OA.A.2, 4.OA.A.3).** "Ella saved 7 dollars. Her brother saved 4 times as much. Together they want a game that costs 50 dollars. How much more money do they need? Write equations with letters as you go." **Answer:** Brother 28, together 35, they need 15 dollars more
 10. **Mixed: comparison and a remainder (4.OA.A.1, 4.OA.A.3).** "On a trip there are 6 times as many students as teachers. There are 8 teachers. Write the comparison as an equation and find the number of students. Each van holds 9 people, students and teachers. How many vans do they need?" **Answer:** s = 6 × 8 = 48 students; 56 people; 56 ÷ 9 = 6 R2, so 7 vans
+11. **On your own: three ropes (4.OA.A.2, 4.OA.A.3).** For your child to work alone, in writing. "Rope A is 8 meters long. Rope B is 3 times as long as Rope A. Rope C is 6 meters longer than Rope B. A. Rae says Rope B is 11 meters long. What did Rae mix up? B. How long are all three together? C. Rope C is cut into pieces 7 meters long. How many pieces are there, and what is left?" **Answer:** A: 3 times as long is 3 × 8 = 24 meters. Rae found 3 meters longer. B: 8 + 24 + 30 = 62 meters. C: 30 ÷ 7 = 4 R2, so 4 pieces and 2 meters left over.
 
 ## Record sheet
 
@@ -42,5 +44,6 @@ Date: ____________
 | 8 | 4.OA.A.3 | Not reasonable; 156 | | |
 | 9 | 4.OA.A.2, 4.OA.A.3 | 15 dollars | | |
 | 10 | 4.OA.A.1, 4.OA.A.3 | 48 students, 7 vans | | |
+| 11 | 4.OA.A.2, 4.OA.A.3 | 24 m, not 11; 62 m; 4 pieces, 2 m left | | |
 
-**Total Got it:** ______ of 10
+**Total Got it:** ______ of 10 (items 1 to 10)

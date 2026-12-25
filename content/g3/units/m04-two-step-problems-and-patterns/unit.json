@@ -89,6 +89,14 @@
       "ifNotYet": "Revisit g3-m04-l04 and g3-m04-l07. For a week, check one answer a day both ways, with an estimate and with even and odd, and talk about which check caught the mistake. Then try the item again.",
       "standards": ["3.OA.D.8", "3.OA.D.9"],
       "lessons": ["g3-m04-l04", "g3-m04-l07"]
+    },
+    {
+      "id": "g3-m04-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: Ben thinks of a number. Ben multiplies it by 6 and then adds 8. The answer is 50. A. Write an equation with n for Ben's number. B. Find the number and check it. C. Mia starts with 50 ÷ 6. Why doesn't that work?",
+      "lookFor": "A: 6 × n + 8 = 50. B: 50 - 8 = 42 and 42 ÷ 6 = 7. Check: 6 × 7 + 8 = 50. C: The 8 was added last, so it has to come off first. 50 isn't 6 equal groups. Only 42 of it is.",
+      "ifNotYet": "Revisit g3-m04-l03 and g3-m04-l04. Play Think of a Number with two steps. Let your child undo it with counters: take off what was added, then share what is left.",
+      "standards": ["3.OA.D.8"],
+      "lessons": ["g3-m04-l03", "g3-m04-l04"]
     }
   ]
 }

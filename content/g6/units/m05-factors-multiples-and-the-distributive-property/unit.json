@@ -133,6 +133,14 @@
       "ifNotYet": "Revisit g6-m05-l01 and g6-m05-l05. For a week, do one sum a day in two stages: first both factor trees with shared primes circled, then the factoring. Then try the item again.",
       "standards": ["6.NS.B.4", "MP7", "MP3"],
       "lessons": ["g6-m05-l01", "g6-m05-l05"]
+    },
+    {
+      "id": "g6-m05-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: One bell rings every 8 minutes and another every 12 minutes. They ring together at 3:00. A. When do they next ring together? B. How many more times do they ring together by 5:00, counting 5:00? C. Sue says, '8 × 12 = 96, so the next time is 4:36.' What did Sue find? D. A third bell rings every 10 minutes and also rang at 3:00. When do all three ring together next?",
+      "lookFor": "A: 3:24, because the least common multiple of 8 and 12 is 24. B: 5 times: 3:24, 3:48, 4:12, 4:36 and 5:00. C: 96 is a common multiple, but not the least. They do ring together at 4:36, but it isn't the next time. D: The least common multiple of 24 and 10 is 120, so 5:00.",
+      "ifNotYet": "Revisit g6-m05-l03. Clap a pattern together: one person every 3 beats, one every 4. When do you clap at the same time? Predict it first.",
+      "standards": ["6.NS.B.4"],
+      "lessons": ["g6-m05-l03"]
     }
   ]
 }

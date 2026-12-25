@@ -121,6 +121,14 @@
       "ifNotYet": "Revisit g7-m05-l03 and g7-m05-l04. For a week, do one 'expand, combine, then factor' chain a day, writing one step per line and checking the first and last lines with a test value. Then try the item again.",
       "standards": ["7.EE.A.1", "MP3", "MP7"],
       "lessons": ["g7-m05-l03", "g7-m05-l04"]
+    },
+    {
+      "id": "g7-m05-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: Think of a number. Add 4. Double it. Subtract 6. Take half. Subtract the number you started with. A. Try it with two numbers, one of them negative. What happens? B. Use n to prove that it always happens. C. Change one step so that the answer is always 3.",
+      "lookFor": "A: You always get 1. B: 2(n + 4) − 6 = 2n + 2. Half of that is n + 1, and n + 1 − n = 1. C: Such as 'Subtract 2' in place of 'Subtract 6': (2n + 8 − 2) ÷ 2 = n + 3. ('Add 6' at the start works too.) Two examples show a pattern. Only the letters prove it.",
+      "ifNotYet": "Revisit g7-m05-l03 and g7-m05-l05. Invent a trick with three steps, write it with n, and simplify it to see what it always gives.",
+      "standards": ["7.EE.A.1", "7.EE.A.2"],
+      "lessons": ["g7-m05-l03", "g7-m05-l05"]
     }
   ]
 }

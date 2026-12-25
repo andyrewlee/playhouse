@@ -89,6 +89,14 @@
       "ifNotYet": "Revisit g3-m08-l02 and g3-m08-l06. Count the Xs on each mark and write the counts, then divide by the key to get the pictures. Try one plot a day for a week, then ask the item again.",
       "standards": ["3.MD.B.3", "3.MD.B.4"],
       "lessons": ["g3-m08-l02", "g3-m08-l06"]
+    },
+    {
+      "id": "g3-m08-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: A shelter has 12 dogs, 8 cats, 6 rabbits and 2 birds. A. Draw a picture graph with a key you choose. Say why your key is a good one. B. Sam wants each picture to stand for 5 animals. Why is that hard here? C. How many more dogs are there than cats and birds together?",
+      "lookFor": "A: A key of 2 works well: 6, 4, 3 and 1 pictures. A key of 4 works too, with half pictures for rabbits and birds. The graph needs a title, names and the key. B: 12, 8, 6 and 2 aren't groups of 5, so there would be odd bits of pictures. C: 8 + 2 = 10, and 12 - 10 = 2 more.",
+      "ifNotYet": "Revisit g3-m08-l02 and g3-m08-l04. Count something at home and draw it twice with two different keys. Which one is easier to read?",
+      "standards": ["3.MD.B.3"],
+      "lessons": ["g3-m08-l02", "g3-m08-l04"]
     }
   ]
 }

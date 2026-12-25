@@ -10,7 +10,8 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the rule, reason or check the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; whether they predict before tracing, name each move fully and check with a second method tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.
-- **Ready to move on:** 12 or more of 14 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Ready to move on:** 12 or more of items 1 to 14 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Item 15 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -28,6 +29,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 12. **A reflected parallelogram (8.G.A.1.c).** "Reflect a parallelogram. Is the image a parallelogram? Why?" **Answer:** Yes; reflections take parallel sides to parallel sides
 13. **Mixed: proving congruence with rules (8.G.A.3, 8.G.A.2, MP3).** "Describe a sequence that takes A(2, 1), B(6, 1), C(2, 3) onto D(3, −2), E(3, 2), F(1, −2). Which side matches AB?" **Answer:** For example, rotate 90° counterclockwise around the origin, then translate 4 right and 4 down; DE, 4 units
 14. **Mixed: rigid motion or not (8.G.A.3, 8.G.A.1.a, MP6).** "Move the segment from (2, 1) to (2, 4) with (x + 3, y − 2) and with (2x, 2y). Which image is congruent?" **Answer:** (5, −1) to (5, 2), 3 units, congruent; (4, 2) to (4, 8), 6 units, not congruent
+15. **On your own: does the order matter? (8.G.A.3).** For your child to work alone, in writing. "Start with the point (3, 2) each time. A. Reflect it across the x-axis, and then across the y-axis. Then do it in the other order. What do you notice? Which single move does the same thing? B. Move it 4 units right, then reflect it across the y-axis. Then do it in the other order. What do you notice?" **Answer:** A: Both orders give (−3, −2). A rotation of 180° around (0, 0) does the same. B: Right first: (7, 2), then (−7, 2). Reflection first: (−3, 2), then (1, 2). Here the order matters.
 
 ## Record sheet
 
@@ -49,5 +51,6 @@ Date: ____________
 | 12 | g8-m08-l02 | Yes, still a parallelogram | | |
 | 13 | g8-m08-l04, g8-m08-l05 | Rotate, then translate; DE is 4 | | |
 | 14 | g8-m08-l06, g8-m08-l01 | Translation image congruent; dilation not | | |
+| 15 | g8-m08-l03, g8-m08-l04 | (−3, −2) both ways, a 180° rotation; (−7, 2) and (1, 2) | | |
 
-**Total Got it:** ______ of 14
+**Total Got it:** ______ of 14 (items 1 to 14)

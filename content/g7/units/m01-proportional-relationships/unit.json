@@ -105,6 +105,14 @@
       "ifNotYet": "Revisit g7-m01-l02 and g7-m01-l05. For a week, test one graph a day with the two tests, and if it passes, read its (0, 0) and (1, r) points in a sentence. Then try the item again.",
       "standards": ["7.RP.A.2.a", "7.RP.A.2.d", "MP3"],
       "lessons": ["g7-m01-l02", "g7-m01-l05"]
+    },
+    {
+      "id": "g7-m01-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: A recipe uses 2/3 cup of rice for every 1 1/2 cups of water. A. How much water goes with 1 cup of rice? B. Write an equation for the water w that goes with r cups of rice. C. Al wants more, so Al adds 1 cup to both: 1 2/3 cups of rice and 2 1/2 cups of water. Is that still the same recipe? Prove it.",
+      "lookFor": "A: 1 1/2 ÷ 2/3 = 2 1/4 cups. B: w = 2.25r. C: No. 1 2/3 cups of rice need 5/3 × 9/4 = 3 3/4 cups of water. Adding the same amount to both changes the ratio.",
+      "ifNotYet": "Revisit g7-m01-l01 and g7-m01-l04. Double a real recipe, then try adding one cup to everything on paper, and compare the unit rates.",
+      "standards": ["7.RP.A.1", "7.RP.A.2.c"],
+      "lessons": ["g7-m01-l01", "g7-m01-l04"]
     }
   ]
 }

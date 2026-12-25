@@ -11,7 +11,8 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the reason, units or careful wording the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; whether they say "tend to", give slopes with units, check that a pattern is linear and compare percents instead of counts tells you more than the numbers alone.
 - Play the items in the order below. It mixes the lessons on purpose.
-- **Ready to move on:** 12 or more of 14 marked Got it, and no lesson with all of its items marked Not yet. (If a lesson has only one item here and that is the one missed, move on, and use its "if not yet" idea along the way.) For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Ready to move on:** 12 or more of items 1 to 14 marked Got it, and no lesson with all of its items marked Not yet. (If a lesson has only one item here and that is the one missed, move on, and use its "if not yet" idea along the way.) For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Item 15 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -29,6 +30,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 12. **Intercept and extrapolation (8.SP.A.3).** "Pops = 1.1 × temperature − 55, from 70 to 100 °F. Meaning of 1.1 and −55? Predict at 90 °F and at 30 °F." **Answer:** About 1.1 more pops per degree; −55 makes no sense (outside the data); about 44 pops; −22 is impossible, so the model can't be used at 30 °F
 13. **Mixed: describe, then fit (8.SP.A.1, 8.SP.A.2).** "Practice hours 2, 3, 4, 5, 5, 6, 7, 8 and swim times 96, 92, 88, 87, 104, 82, 81, 76 seconds. Describe the plot. The line through (2, 95) and (8, 77): misses for the swimmers who fit the pattern? Good line? Should the 104 pull it up?" **Answer:** Negative, linear, strong, outlier (5, 104); misses +1, 0, −1, +1, −1, +1, −1; a good fit; no, describe the outlier separately
 14. **Mixed: model and table (8.SP.A.3, 8.SP.A.4).** "Score = 6 × hours of sleep + 30. Meaning of 6? Score at 9 hours? Table: 8 or more hours 12 scored 80 or more, 4 less; under 8 hours 3 and 11. Row percents? Same story?" **Answer:** About 6 more points per extra hour; 84; 75% against about 21%; yes, more sleep tended to go with higher scores (not proof of cause)
+15. **On your own: counts or percents? (8.SP.A.4).** For your child to work alone, in writing. "In a school of 200 students, 80 play a sport. 32 of those 80 also play an instrument. Of the students who don't play a sport, 30 play an instrument. A. Make a two-way table with totals. B. Ira says, '32 and 30 are about the same, so sport and music have nothing to do with each other.' What did Ira forget? Use percents. C. Does this show that playing a sport makes students take up music?" **Answer:** A: Sport: 32 with an instrument, 48 without, 80 in all. No sport: 30, 90, 120. Totals: 62, 138, 200. B: The groups aren't the same size. 32 out of 80 is 40%, and 30 out of 120 is 25%. So there is an association. C: No. It shows that they go together, not that one causes the other.
 
 ## Record sheet
 
@@ -50,5 +52,6 @@ Date: ____________
 | 12 | g8-m12-l04 | 44 pops; 30 °F outside the data | | |
 | 13 | g8-m12-l02, g8-m12-l03 | Outlier (5, 104); good line | | |
 | 14 | g8-m12-l04, g8-m12-l06 | 84; 75% and 21%; same story | | |
+| 15 | g8-m12-l05, g8-m12-l06 | 32, 48; 30, 90; 40% and 25%; no | | |
 
-**Total Got it:** ______ of 14
+**Total Got it:** ______ of 14 (items 1 to 14)

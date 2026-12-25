@@ -77,6 +77,14 @@
       "ifNotYet": "Revisit g5-m02-l01 and g5-m02-l05. Build both numbers with the paper wholes, strips, squares and slivers and compare them piece by piece. Practice with one pair a day for a week, then try the item again.",
       "standards": ["5.NBT.A.1", "5.NBT.A.3.b"],
       "lessons": ["g5-m02-l01", "g5-m02-l05"]
+    },
+    {
+      "id": "g5-m02-check-m4",
+      "prompt": "For your child to work alone, in writing, with no hints: A number with three digits after the decimal point rounds to 4.3 when you round it to the nearest tenth. A. What is the least it can be? What is the greatest? B. Finn says 4.249 rounds to 4.3, because it rounds to 4.25 and that rounds to 4.3. What is wrong? C. In 4.349, how many times as much is the first 4 worth as the second 4?",
+      "lookFor": "A: 4.250 and 4.349. B: You round once, from the number itself. 4.249 is less than 4.25, which is halfway, so it is closer to 4.2. C: 100 times: 4 ones and 4 hundredths.",
+      "ifNotYet": "Revisit g5-m02-l01 and g5-m02-l06. Draw a number line from 4.2 to 4.4, mark the halfway points, and place five numbers on it before you round them.",
+      "standards": ["5.NBT.A.4", "5.NBT.A.1"],
+      "lessons": ["g5-m02-l01", "g5-m02-l06"]
     }
   ]
 }

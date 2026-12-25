@@ -10,7 +10,8 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the units, reason or explanation the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; whether they name units, signs and reasons tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.
-- **Ready to move on:** 10 or more of 12 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Ready to move on:** 10 or more of items 1 to 12 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Item 13 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -26,6 +27,7 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 10. **Convince me (8.EE.B.6, MP3).** The line through (0, −2) and (4, 6). "Leah says it is y = 2x + 2. Is Leah right?" **Answer:** No: the slope is 2 but b is −2, so y = 2x − 2
 11. **Mixed: graph a rate and derive its equation (8.EE.B.5, 8.EE.B.6, MP4).** "A scooter goes 3 kilometers every 10 minutes. Graph it, find the slope, write and explain its equation, and find the distance in 45 minutes." **Answer:** Slope 0.3 kilometers per minute; y = 0.3x; 13.5 kilometers
 12. **Mixed: compare, then add a head start (8.EE.B.5, 8.EE.B.6, MP2).** Hose A: a line from (0, 0) through (4, 30), minutes and liters. Hose B: y = 6x. "Which is faster? Hose B's barrel starts with 9 liters: write its new equation and explain its slope. Which barrel has more after 6 minutes?" **Answer:** Hose A (7.5 against 6); y = 6x + 9, the slope is still 6; the same, 45 liters each
+13. **On your own: up over across (8.EE.B.6).** For your child to work alone, in writing. "A line goes through (2, 5) and (6, 13). A. Nat says the slope is 4/8 = 1/2. How can you tell that is wrong before you find the slope? B. Find the slope and the equation of the line. C. Is (10, 21) on the line? D. Is this a proportional relationship? Why?" **Answer:** A: The line goes up 8 while it goes across 4, so it rises more than it runs and the slope is more than 1. Nat divided across by up. B: 8/4 = 2, and 5 = 2 × 2 + b gives b = 1: y = 2x + 1. C: Yes: 2 × 10 + 1 = 21. D: No. It crosses the y-axis at 1, not at 0.
 
 ## Record sheet
 
@@ -45,5 +47,6 @@ Date: ____________
 | 10 | g8-m03-l05 | No; y = 2x − 2 | | |
 | 11 | g8-m03-l01, g8-m03-l04 | y = 0.3x; 13.5 km | | |
 | 12 | g8-m03-l02, g8-m03-l05 | Hose A; y = 6x + 9; same | | |
+| 13 | g8-m03-l03, g8-m03-l05 | Up 8, across 4; y = 2x + 1; yes; no | | |
 
-**Total Got it:** ______ of 12
+**Total Got it:** ______ of 12 (items 1 to 12)

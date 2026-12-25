@@ -101,6 +101,14 @@
       "ifNotYet": "Revisit g6-m03-l01, g6-m03-l03 and g6-m03-l05. For a week, take one division a day and write both kinds of story for it, using the frames 'How many ___ of ___ are in ___?' and '___ is ___ of what?' Then try the item again.",
       "standards": ["6.NS.A.1", "MP2", "MP1"],
       "lessons": ["g6-m03-l01", "g6-m03-l03", "g6-m03-l05"]
+    },
+    {
+      "id": "g6-m03-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: Rob works out (3/4) ÷ (2/3) by flipping the first fraction: 4/3 × 2/3 = 8/9. A. Without dividing, how can you tell that the answer has to be more than 1? B. Find the right answer. C. Write a division of two fractions whose answer is 1/2.",
+      "lookFor": "A: 2/3 is less than 3/4, so more than one 2/3 fits in 3/4. B: 3/4 × 3/2 = 9/8 = 1 1/8. C: Any where the first fraction is half of the second, such as (1/4) ÷ (1/2).",
+      "ifNotYet": "Revisit g6-m03-l02 and g6-m03-l04. Before each division, say 'More than 1' or 'Less than 1' by comparing the two fractions.",
+      "standards": ["6.NS.A.1"],
+      "lessons": ["g6-m03-l02", "g6-m03-l04"]
     }
   ]
 }

@@ -10,7 +10,8 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the explanation the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains their thinking.
 - Play the items in the order below. It mixes the skills on purpose.
-- **Ready to move on:** 7 or more of 9 marked Got it, and no standard with two or more of its items marked Not yet. For any standard that is not there yet, use that item's "If not yet" game (it is with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Ready to move on:** 7 or more of items 1 to 9 marked Got it, and no standard with two or more of its items marked Not yet. For any standard that is not there yet, use that item's "If not yet" game (it is with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Item 10 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -23,6 +24,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 7. **Mixed: multiply, then write it three ways (5.NBT.A.2, 5.NBT.A.3.a).** "Start with 2.07. Multiply it by 10. Write the answer as a numeral, in words and in expanded form." **Answer:** 20.7; twenty and seven tenths; 2 × 10 + 7 × (1/10), or 20 + 0.7
 8. **Mixed: compare, then round (5.NBT.A.3.b, 5.NBT.A.4).** Write 3.649 and 3.65. "Which is greater? Now round both to the nearest tenth. What do you notice?" **Answer:** 3.65 > 3.649; they round to 3.7 and 3.6, because 3.65 is exactly halfway and 3.649 is just before it
 9. **Mixed: digit values decide a comparison (5.NBT.A.1, 5.NBT.A.3.b).** "In 0.44, compare the two 4s. Then tell me which is greater, 0.404 or 0.44, and use the values of the digits to explain." **Answer:** the 4 in the tenths is 10 times the 4 in the hundredths; 0.44 > 0.404, because both have 4 tenths, then 4 hundredths beats 0 hundredths
+10. **On your own: what rounds to 4.3? (5.NBT.A.4, 5.NBT.A.1).** For your child to work alone, in writing. "A number with three digits after the decimal point rounds to 4.3 when you round it to the nearest tenth. A. What is the least it can be? What is the greatest? B. Finn says 4.249 rounds to 4.3, because it rounds to 4.25 and that rounds to 4.3. What is wrong? C. In 4.349, how many times as much is the first 4 worth as the second 4?" **Answer:** A: 4.250 and 4.349. B: You round once, from the number itself. 4.249 is less than 4.25, which is halfway, so it is closer to 4.2. C: 100 times: 4 ones and 4 hundredths.
 
 ## Record sheet
 
@@ -39,5 +41,6 @@ Date: ____________
 | 7 | 5.NBT.A.2, 5.NBT.A.3.a | 20.7 three ways | | |
 | 8 | 5.NBT.A.3.b, 5.NBT.A.4 | 3.65 greater; 3.6 and 3.7 | | |
 | 9 | 5.NBT.A.1, 5.NBT.A.3.b | 10 times; 0.44 greater | | |
+| 10 | 5.NBT.A.4, 5.NBT.A.1 | 4.250 and 4.349; 4.249 rounds to 4.2; 100 times | | |
 
-**Total Got it:** ______ of 9
+**Total Got it:** ______ of 9 (items 1 to 9)

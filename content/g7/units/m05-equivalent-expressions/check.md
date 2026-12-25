@@ -10,7 +10,8 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the step, check or explanation the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; how they handle the signs and what they say each form means tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.
-- **Ready to move on:** 12 or more of 14 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Ready to move on:** 12 or more of items 1 to 14 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Item 15 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -28,6 +29,7 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 12. **A number pattern (7.EE.A.2).** "Three even numbers in a row are n, n + 2 and n + 4. Write their sum and rewrite it to show what it always equals." **Answer:** 3n + 6 = 3(n + 2), 3 times the middle number
 13. **Mixed: subtract, then read the forms (7.EE.A.1, 7.EE.A.2, MP2).** "Plan A costs 25 + 0.10m dollars and plan B costs 10 + 0.15m. Write and simplify B − A, factor out 0.05, and say what it shows." **Answer:** 0.05m − 15 = 0.05(m − 300); B costs 5 cents more a minute but starts $15 lower, and the plans cost the same at 300 minutes
 14. **Mixed: expand, combine, factor (7.EE.A.1, MP3, MP7).** "Simplify 6(x + 2) − 2(x − 3), factor the result, and check with x = 1." **Answer:** 4x + 18 = 2(2x + 9); both give 22 when x = 1
+15. **On your own: a number trick (7.EE.A.1, 7.EE.A.2).** For your child to work alone, in writing. "Think of a number. Add 4. Double it. Subtract 6. Take half. Subtract the number you started with. A. Try it with two numbers, one of them negative. What happens? B. Use n to prove that it always happens. C. Change one step so that the answer is always 3." **Answer:** A: You always get 1. B: 2(n + 4) − 6 = 2n + 2. Half of that is n + 1, and n + 1 − n = 1. C: Such as 'Subtract 2' in place of 'Subtract 6': (2n + 8 − 2) ÷ 2 = n + 3. ('Add 6' at the start works too.) Two examples show a pattern. Only the letters prove it.
 
 ## Record sheet
 
@@ -49,5 +51,6 @@ Date: ____________
 | 12 | g7-m05-l05 | 3(n + 2) | | |
 | 13 | g7-m05-l03, g7-m05-l04, g7-m05-l05 | 0.05(m − 300) | | |
 | 14 | g7-m05-l03, g7-m05-l04 | 2(2x + 9) | | |
+| 15 | g7-m05-l03, g7-m05-l05 | Always 1; n + 1 − n; such as subtract 2 | | |
 
-**Total Got it:** ______ of 14
+**Total Got it:** ______ of 14 (items 1 to 14)

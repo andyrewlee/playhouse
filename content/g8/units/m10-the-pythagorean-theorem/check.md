@@ -10,7 +10,8 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the sketch, reason or check the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; whether they mark the square corner, decide to add or subtract, and keep the squares exact tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.
-- **Ready to move on:** 11 or more of 13 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Ready to move on:** 11 or more of items 1 to 13 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Item 14 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -27,6 +28,7 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 11. **Which is closer? (8.G.B.8).** "Which point is closer to (1, 1): (7, 9) or (−5, 4)?" **Answer:** (−5, 4), about 6.7 away, compared with 10
 12. **Mixed: a triangle on the grid (8.G.B.8, 8.G.B.6, MP3).** "A(−2, 1), B(4, 3) and C(2, 9). Find each side. Is it a right triangle? Where is the right angle?" **Answer:** √40, √40 and √80; 40 + 40 = 80, so it is a right triangle with the right angle at B
 13. **Mixed: a drone flight (8.G.B.8, 8.G.B.7, MP4).** "On a grid with 1 unit = 4 m, a drone flies from the ground at (−1, −2) to the top of a 21 m pole at (2, 2). How far does it fly?" **Answer:** 20 m along the ground, so the flight is 29 m
+14. **On your own: the sliding ladder (8.G.B.7).** For your child to work alone, in writing. "A 13-foot ladder leans against a wall. Its foot is 5 feet from the wall. A. How high does it reach? B. The foot slides 2 more feet away from the wall. Ed says, 'Then the top slides down 2 feet too.' Is Ed right? About how far does it slide?" **Answer:** A: 13² − 5² = 169 − 25 = 144, so 12 feet. B: No. Now the foot is 7 feet away: 169 − 49 = 120, and √120 is about 10.95 feet. The top slides down only about 1 foot.
 
 ## Record sheet
 
@@ -47,5 +49,6 @@ Date: ____________
 | 11 | g8-m10-l05 | (−5, 4) | | |
 | 12 | g8-m10-l05, g8-m10-l02 | √40, √40, √80; right angle at B | | |
 | 13 | g8-m10-l05, g8-m10-l04 | 29 m | | |
+| 14 | g8-m10-l03 | 12 feet; no, about 1 foot | | |
 
-**Total Got it:** ______ of 13
+**Total Got it:** ______ of 13 (items 1 to 13)

@@ -10,7 +10,8 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the reason or proof the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; a reason such as "the input 1 has two outputs" or "the changes are 3, then 5" tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.
-- **Ready to move on:** 10 or more of 12 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Ready to move on:** 10 or more of items 1 to 12 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Item 13 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -26,6 +27,7 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 10. **Convince me (8.F.A.3, MP3).** "Is the table x 0, 1, 2, 3 and y 1, 3, 9, 27 linear? Is y = 4(x + 1) − x linear?" **Answer:** No (changes 2, 6, 18); yes, it is y = 3x + 4
 11. **Mixed: function first, then linear (8.F.A.1, 8.F.A.3, MP3).** List 1: (−2, 4), (−1, 1), (0, 0), (1, 1), (2, 4). List 2: (1, 1), (1, −1), (4, 2), (4, −2). "Function? Linear?" **Answer:** List 1 is a function but not linear; List 2 is not a function, so not a linear function
 12. **Mixed: rewrite and compare (8.F.A.3, 8.F.A.2).** A: 2x + y = 10. B: x 0, 1, 2 and y −3, 0, 3. "Write A as y = mx + b, decide whether B is linear, compare, and say which is greater at x = 1 and at x = 4." **Answer:** y = −2x + 10; B is y = 3x − 3; B has the greater rate, A the greater initial value; A at x = 1 (8 against 0), B at x = 4 (9 against 2)
+13. **On your own: always going up (8.F.A.3, 8.F.A.2).** For your child to work alone, in writing. "Function A has the table x: 1, 2, 3, 4 and y: 2, 5, 10, 17. A. Rey says it is linear, because y goes up every time. Is Rey right? B. Function B is linear and goes through (1, 2) and (4, 17). Write its equation. C. Which function is greater at x = 2? At x = 5, if A keeps following y = x² + 1?" **Answer:** A: No. y goes up by 3, then 5, then 7. A linear function changes by the same amount for each step. B: The slope is 15 ÷ 3 = 5, so y = 5x − 3. C: At x = 2, B is greater: 7 compared with 5. At x = 5, A is greater: 26 compared with 22.
 
 ## Record sheet
 
@@ -45,5 +47,6 @@ Date: ____________
 | 10 | g8-m06-l04 | No; yes | | |
 | 11 | g8-m06-l01, g8-m06-l04 | Function, not linear; not a function | | |
 | 12 | g8-m06-l03, g8-m06-l05 | A at x = 1, B at x = 4 | | |
+| 13 | g8-m06-l04, g8-m06-l05 | No, 3, 5, 7; y = 5x − 3; B, then A | | |
 
-**Total Got it:** ______ of 12
+**Total Got it:** ______ of 12 (items 1 to 12)

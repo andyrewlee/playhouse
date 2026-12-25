@@ -89,6 +89,14 @@
       "ifNotYet": "Revisit g4-m03-l02 and g4-m03-l05. For a week, slide one number a day on the place-value chart with × 10, then round the new number on a paper number line. Then try the item again.",
       "standards": ["4.NBT.A.1", "4.NBT.A.3"],
       "lessons": ["g4-m03-l02", "g4-m03-l05"]
+    },
+    {
+      "id": "g4-m03-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: Use the digits 0, 1, 3, 4, 7 and 9, each one once, to make a six-digit number that doesn't start with 0. A. What is the greatest number you can make? B. What is the least? C. Which number is closest to 400,000? D. In your answer to A, the 4 is in the thousands place. How many times as much would it be worth in the hundred thousands place?",
+      "lookFor": "A: 974,310. B: 103,479. C: 401,379, which is 1,379 away. The closest one below, 397,410, is 2,590 away. D: 100 times, because it moves two places and each place is worth 10 times the one to its right.",
+      "ifNotYet": "Revisit g4-m03-l02 and g4-m03-l04. Deal six digit cards each day, make the greatest and the least number, and read both aloud.",
+      "standards": ["4.NBT.A.1", "4.NBT.A.2"],
+      "lessons": ["g4-m03-l02", "g4-m03-l04"]
     }
   ]
 }

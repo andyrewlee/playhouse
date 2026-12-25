@@ -10,7 +10,8 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the explanation or meaning the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; whether they reason with moves on the number line, zero pairs and adding the opposite tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.
-- **Ready to move on:** 12 or more of 14 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Ready to move on:** 12 or more of items 1 to 14 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Item 15 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -28,6 +29,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 12. **A real distance (7.NS.A.1.c).** "The low was −17 °F and the high was 26 °F. How many degrees apart?" **Answer:** |26 − (−17)| = 43 degrees
 13. **Mixed: a bank account (7.NS.A.1.b, 7.NS.A.1.c, MP2).** "A balance of −15 dollars, a deposit of 40 dollars, then a withdrawal of 32.50 dollars. Write one expression, find it, and say what it means." **Answer:** −15 + 40 − 32.50 = −7.50 dollars: the account owes 7.50 dollars
 14. **Mixed: rewrite, regroup, tell a story (7.NS.A.1.a, 7.NS.A.1.c, 7.NS.A.1.d, MP7).** "Find −4.5 + 7 − (−4.5) − 7 with the properties and make up a situation it could describe." **Answer:** 0, from (−4.5 + 4.5) + (7 + (−7)); a story with two pairs of opposite amounts
+15. **On your own: distance is never negative (7.NS.A.1.c, 7.NS.A.1.b).** For your child to work alone, in writing. "A. Find two negative numbers a and b so that a − b = −7. B. Cal wants the distance between −3.5 and 2.25 on a number line. Cal writes 2.25 + (−3.5) = −1.25. Give two reasons that can't be right. C. Find the distance." **Answer:** A: Such as a = −10 and b = −3: −10 − (−3) = −7. a has to be 7 less than b. B: A distance can't be negative. And the points are on opposite sides of 0, so they are more than 2.25 apart. C: |2.25 − (−3.5)| = 5.75.
 
 ## Record sheet
 
@@ -49,5 +51,6 @@ Date: ____________
 | 12 | g7-m03-l05 | 43 degrees | | |
 | 13 | g7-m03-l03, g7-m03-l04 | −7.50 dollars | | |
 | 14 | g7-m03-l01, g7-m03-l04, g7-m03-l06 | 0, with a story | | |
+| 15 | g7-m03-l04, g7-m03-l05 | Such as −10 and −3; not negative, too small; 5.75 | | |
 
-**Total Got it:** ______ of 14
+**Total Got it:** ______ of 14 (items 1 to 14)

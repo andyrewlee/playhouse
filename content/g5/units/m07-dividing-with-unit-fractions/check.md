@@ -10,7 +10,8 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help, with a model, a check or a reason), **Almost** (right with one hint, or right with no reason) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child worked each one out; whether they drew, counted or used a check tells you as much as the answer.
 - Play the items in the order below. It mixes the skills on purpose.
-- **Ready to move on:** 10 or more of 12 marked Got it, and no standard with two of its items marked Not yet. For any standard that is not there yet, use that item's "If not yet" game (it is with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Ready to move on:** 10 or more of items 1 to 12 marked Got it, and no standard with two of its items marked Not yet. For any standard that is not there yet, use that item's "If not yet" game (it is with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Item 13 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -26,6 +27,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 10. **Write a story (5.NF.B.7.c, 5.NF.B.7.b).** "Make up a story for 4 ÷ (1/3). Solve it and answer in words." **Answer:** Any how-many-fit story, such as 1/3 cup scoops in 4 cups of flour; 12 scoops
 11. **Mixed: small and big (5.NF.B.7.a, 5.NF.B.7.b).** "Find (1/4) ÷ 2 and 2 ÷ (1/4). Why is one so small and the other so big?" **Answer:** 1/8 and 8; the first splits a small piece smaller, the second counts how many small pieces fit in 2
 12. **Mixed: trail mix (5.NF.B.7.a, 5.NF.B.7.b, 5.NF.B.7.c).** "Nia pours 2 cups of trail mix into bags that hold 1/4 cup each. How many bags? Then Nia shares one bag equally with a friend. How much does each get?" **Answer:** 2 ÷ (1/4) = 8 bags; (1/4) ÷ 2 = 1/8 cup each
+13. **On your own: filling jars (5.NF.B.7.a, 5.NF.B.7.b, 5.NF.B.7.c).** For your child to work alone, in writing. "A. 1/2 gallon of paint is shared equally by some jars. Each jar gets exactly 1/20 gallon. How many jars are there? B. What is the fewest jars you could use so that each gets less than 1/20 gallon? How do you know? C. 4 gallons of paint are poured into jars that hold 1/8 gallon each. How many jars fill up?" **Answer:** A: 10 jars, because 1/2 ÷ 10 = 1/20. B: 11. More jars mean less in each, and 1/2 ÷ 11 = 1/22, which is less than 1/20. C: 4 ÷ 1/8 = 32 jars.
 
 ## Record sheet
 
@@ -45,5 +47,6 @@ Date: ____________
 | 10 | 5.NF.B.7.c, 5.NF.B.7.b | A story; 12 | | |
 | 11 | 5.NF.B.7.a, 5.NF.B.7.b | 1/8 and 8 | | |
 | 12 | 5.NF.B.7.a, 5.NF.B.7.b, 5.NF.B.7.c | 8 bags; 1/8 cup each | | |
+| 13 | 5.NF.B.7.a, 5.NF.B.7.b, 5.NF.B.7.c | 10 jars; 11 jars; 32 jars | | |
 
-**Total Got it:** ______ of 12
+**Total Got it:** ______ of 12 (items 1 to 12)

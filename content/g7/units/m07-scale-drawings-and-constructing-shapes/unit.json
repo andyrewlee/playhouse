@@ -121,6 +121,14 @@
       "ifNotYet": "Revisit g7-m07-l06 and g7-m07-l03. For a week, measure one real box a day, name a slice, draw it to scale and find its area both on paper and in real life. Then try the item again.",
       "standards": ["7.G.A.3", "7.G.A.1", "MP6"],
       "lessons": ["g7-m07-l06", "g7-m07-l03"]
+    },
+    {
+      "id": "g7-m07-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: On Map A, 1 inch stands for 12 miles. On Map B, 1 inch stands for 8 miles. A. A road is 3.5 inches long on Map A. How long is the real road? B. How long is the same road on Map B? C. Which map shows things larger? Why? D. A park covers 2 square inches on Map A. What is its real area?",
+      "lookFor": "A: 3.5 × 12 = 42 miles. B: 42 ÷ 8 = 5.25 inches. C: Map B. Each inch stands for fewer miles, so the same road takes more inches. D: 1 square inch stands for 12 × 12 = 144 square miles, so 288 square miles.",
+      "ifNotYet": "Revisit g7-m07-l02 and g7-m07-l03. Find one place on two maps with different scales, and measure the same road on both.",
+      "standards": ["7.G.A.1"],
+      "lessons": ["g7-m07-l02", "g7-m07-l03"]
     }
   ]
 }

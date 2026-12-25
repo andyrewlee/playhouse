@@ -89,6 +89,14 @@
       "ifNotYet": "Revisit g4-m04-l05 and g4-m04-l06. For a week, solve one two-step story a day: estimate first, draw the bar model, solve, then check one step with the inverse. Then try the item again.",
       "standards": ["4.NBT.B.4", "MP3", "MP4"],
       "lessons": ["g4-m04-l05", "g4-m04-l06"]
+    },
+    {
+      "id": "g4-m04-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: Someone spilled ink on an addition problem. The boxes are missing digits: 4□,6□7 + □8,□45 = 73,012. A. Find the four missing digits. B. Explain how you found the one in the hundreds place. C. Check it with subtraction.",
+      "lookFor": "A: 44,667 + 28,345 = 73,012. B: The tens give 6 + 4 + 1 = 11, so 1 hundred is carried. Then 6 hundreds, 1 carried hundred and the missing digit have to make 10, so the digit is 3. C: 73,012 - 28,345 = 44,667.",
+      "ifNotYet": "Revisit g4-m04-l02 and g4-m04-l05. Make an addition problem, cover three digits with counters, and trade puzzles. Start with three-digit numbers.",
+      "standards": ["4.NBT.B.4"],
+      "lessons": ["g4-m04-l02", "g4-m04-l05"]
     }
   ]
 }

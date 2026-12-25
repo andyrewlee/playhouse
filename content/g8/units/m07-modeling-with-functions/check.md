@@ -10,7 +10,8 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the meaning, units, check or reason the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; whether they say what the numbers mean and give reasons tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.
-- **Ready to move on:** 10 or more of 12 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Ready to move on:** 10 or more of items 1 to 12 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Item 13 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -26,6 +27,7 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 10. **Convince me (8.F.B.5, MP3).** "Soup at 90 degrees cools in a room at 20 degrees. Mia sketches a straight line down to 0. What is wrong?" **Answer:** It should curve, cooling fast and then slowly, and level off at 20 degrees, not 0
 11. **Mixed: build and sketch (8.F.B.4, 8.F.B.5).** "A bathtub has 10 cm of water and fills 3 cm a minute for 10 minutes; the tap goes off; 5 minutes later the plug is pulled and it drains to empty in 8 minutes. Write the filling function, then sketch and describe the whole graph." **Answer:** d = 3t + 10; straight rise from (0, 10) to (10, 40), flat to 15 minutes, down to 0 at 23 minutes
 12. **Mixed: describe and find a rate (8.F.B.4, 8.F.B.5).** A hiker's elevation joining (0, 400), (2, 1000), (3, 1000), (6, 250). "Describe the graph, write the first piece's function, and say whether the climb or the descent was faster." **Answer:** Up, flat, down; e = 300t + 400; the climb (300 m an hour against 250 m an hour coming down)
+13. **On your own: two plants (8.F.B.4).** For your child to work alone, in writing. "Plant A grows steadily. It is 12 centimeters tall on day 3 and 21 centimeters tall on day 9. Plant B is 3 centimeters tall on day 0 and grows 2 centimeters a day. A. Write a function for each plant. B. On what day are they the same height? How tall are they? C. Why shouldn't you use these functions for day 1,000?" **Answer:** A: Plant A grows 9 centimeters in 6 days, 1.5 a day, and starts at 12 − 4.5 = 7.5: y = 1.5x + 7.5. Plant B: y = 2x + 3. B: 1.5x + 7.5 = 2x + 3 gives x = 9. Both are 21 centimeters. C: A plant doesn't grow at one rate forever. The functions would give more than 15 meters.
 
 ## Record sheet
 
@@ -45,5 +47,6 @@ Date: ____________
 | 10 | g8-m07-l05 | Curve leveling off at 20 | | |
 | 11 | g8-m07-l01, g8-m07-l05 | d = 3t + 10; rise, flat, fall | | |
 | 12 | g8-m07-l02, g8-m07-l04 | e = 300t + 400; the climb | | |
+| 13 | g8-m07-l01, g8-m07-l02 | y = 1.5x + 7.5 and y = 2x + 3; day 9, 21 cm; growth stops | | |
 
-**Total Got it:** ______ of 12
+**Total Got it:** ______ of 12 (items 1 to 12)

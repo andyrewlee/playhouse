@@ -89,6 +89,14 @@
       "ifNotYet": "Revisit g4-m13-l04 and g4-m13-l07. Use the Symmetry Sorting Mat with these four shapes, saying their parallel sides each time, for a week. Try the item again in a week.",
       "standards": ["4.G.A.2", "4.G.A.3"],
       "lessons": ["g4-m13-l04", "g4-m13-l07"]
+    },
+    {
+      "id": "g4-m13-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: A. I have 4 sides, 4 right angles and exactly 2 lines of symmetry. What am I? B. I have 4 sides, no right angles and exactly 2 lines of symmetry. What am I? C. Teo draws a leaning parallelogram with two long sides and two short sides. Teo says the line from corner to corner is a line of symmetry, because both halves are the same size. Is Teo right?",
+      "lookFor": "A: A rectangle that isn't a square. B: A rhombus that isn't a square. Its lines go from corner to corner. C: No. The two halves are the same size and shape, but when you fold on that line they don't land on each other.",
+      "ifNotYet": "Revisit g4-m13-l04 and g4-m13-l07. Cut out the three shapes and fold each one every way you can. Keep only the folds where the edges match.",
+      "standards": ["4.G.A.3", "4.G.A.2"],
+      "lessons": ["g4-m13-l04", "g4-m13-l07"]
     }
   ]
 }

@@ -109,6 +109,14 @@
       "ifNotYet": "Revisit g8-m10-l05 and g8-m10-l04. For a week, do one two-step problem a day: a distance on a map grid, changed to real units, then a height added with a second right triangle, sketching both triangles. Then try the item again.",
       "standards": ["8.G.B.8", "8.G.B.7", "MP4"],
       "lessons": ["g8-m10-l05", "g8-m10-l04"]
+    },
+    {
+      "id": "g8-m10-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: A 13-foot ladder leans against a wall. Its foot is 5 feet from the wall. A. How high does it reach? B. The foot slides 2 more feet away from the wall. Ed says, 'Then the top slides down 2 feet too.' Is Ed right? About how far does it slide?",
+      "lookFor": "A: 13² − 5² = 169 − 25 = 144, so 12 feet. B: No. Now the foot is 7 feet away: 169 − 49 = 120, and √120 is about 10.95 feet. The top slides down only about 1 foot.",
+      "ifNotYet": "Revisit g8-m10-l03. Lean a ruler against a wall, slide its foot 1 centimeter at a time, and write both distances in a table.",
+      "standards": ["8.G.B.7"],
+      "lessons": ["g8-m10-l03"]
     }
   ]
 }

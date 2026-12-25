@@ -105,6 +105,14 @@
       "ifNotYet": "Revisit g4-m07-l01 and g4-m07-l06. Draw two same-size rectangles together and split the first one's fourths into thirds. Tell one 'same whole' story a day for a week, then ask again.",
       "standards": ["4.NF.A.1", "4.NF.A.2"],
       "lessons": ["g4-m07-l01", "g4-m07-l06"]
+    },
+    {
+      "id": "g4-m07-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: Here are three fractions of the same whole: 3/8, 5/12 and 4/6. A. How far is each one from 1/2? B. Put them in order from closest to 1/2 to farthest from it. C. Dot says 5/12 is farthest because 12 is the biggest number. What would you tell Dot?",
+      "lookFor": "A: 1/2 is 4/8, so 3/8 is 1/8 away. 1/2 is 6/12, so 5/12 is 1/12 away. 1/2 is 3/6, so 4/6 is 1/6 away. B: 5/12, 3/8, 4/6, because 1/12 < 1/8 < 1/6. C: The more parts there are, the smaller each part is, so one twelfth is the smallest gap.",
+      "ifNotYet": "Revisit g4-m07-l03 and g4-m07-l05. Fold strips into sixths, eighths and twelfths. Mark one half on each, and see how big one part more or less is.",
+      "standards": ["4.NF.A.2", "4.NF.A.1"],
+      "lessons": ["g4-m07-l03", "g4-m07-l05"]
     }
   ]
 }

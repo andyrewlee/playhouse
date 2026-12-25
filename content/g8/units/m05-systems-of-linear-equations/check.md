@@ -10,7 +10,8 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the check, ordered pair or explanation the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; whether they check in both equations, define variables and explain answers in the story tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.
-- **Ready to move on:** 10 or more of 12 marked Got it, and no lesson with all of its items marked Not yet. (If a lesson has only one item here and that is the one missed, move on, and use its "if not yet" idea along the way.) For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Ready to move on:** 10 or more of items 1 to 12 marked Got it, and no lesson with all of its items marked Not yet. (If a lesson has only one item here and that is the one missed, move on, and use its "if not yet" idea along the way.) For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Item 13 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -26,6 +27,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 10. **Substitution with parentheses (8.EE.C.8.b).** "Solve x = 2y − 1 and 3x − 4y = 7." **Answer:** (9, 5)
 11. **Mixed: inspection and a real problem (8.EE.C.8.b, 8.EE.C.8.c).** "Plans A ($30 + $2 a GB) and B ($20 + $2 a GB): ever equal? Plans B and C ($10 + $4 a GB): when equal?" **Answer:** A and B never (parallel, B always $10 less); B and C at 5 GB, both $30
 12. **Mixed: graph and a real problem (8.EE.C.8.a, 8.EE.C.8.c).** "Candle A: 20 cm, burns 2 cm an hour. Candle B: 14 cm, burns 1 cm an hour. Where do the lines cross, and what does it mean?" **Answer:** (6, 8): after 6 hours both are 8 cm tall
+13. **On your own: subtracting a negative (8.EE.C.8.b).** For your child to work alone, in writing. "Al solves 2x + 3y = 12 and 2x − y = 4 by subtracting. Al gets 2y = 8, then y = 4 and x = 0. A. Show that Al's answer is wrong. B. Find the mistake and solve the system. C. Write a second equation so that, together with 2x + 3y = 12, there is no solution. How do you know?" **Answer:** A: (0, 4) fits the first equation, but 2 × 0 − 4 = −4, not 4. B: 3y − (−y) is 4y, not 2y. So 4y = 8, y = 2 and x = 3. C: Any line with the same slope and a different intercept, such as 2x + 3y = 5 or 4x + 6y = 10. The left sides match and the right sides don't.
 
 ## Record sheet
 
@@ -45,5 +47,6 @@ Date: ____________
 | 10 | g8-m05-l03 | (9, 5) | | |
 | 11 | g8-m05-l05, g8-m05-l06 | Never; 5 GB | | |
 | 12 | g8-m05-l02, g8-m05-l06 | (6, 8) | | |
+| 13 | g8-m05-l04, g8-m05-l05 | (0, 4) fails the second; (3, 2); such as 2x + 3y = 5 | | |
 
-**Total Got it:** ______ of 12
+**Total Got it:** ______ of 12 (items 1 to 12)

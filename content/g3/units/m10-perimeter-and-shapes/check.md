@@ -10,7 +10,8 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer with no reason when one is asked) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; a reason about sides, corners or counted squares tells you more than the answer alone.
 - Play the items in the order below. It mixes the skills on purpose.
-- **Ready to move on:** 9 or more of 11 marked Got it, and no more than one Not yet for any standard. For a standard that isn't there yet, use its items' "If not yet" games (they are with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Ready to move on:** 9 or more of items 1 to 11 marked Got it, and no more than one Not yet for any standard. For a standard that isn't there yet, use its items' "If not yet" games (they are with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Item 12 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -25,6 +26,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 9. **The shared attribute (3.G.A.1).** Lay out a rhombus with no square corners, a rectangle that is not a square and a quadrilateral with 4 different side lengths. "What attribute do all three share? What is the big group they all belong to?" **Answer:** 4 straight sides; quadrilaterals
 10. **Mixed: perimeter of a rhombus (3.MD.D.8, 3.G.A.1).** "A rhombus has one side that is 7 cm long. What is its perimeter? How do you know without measuring the other sides?" **Answer:** 28 cm; a rhombus has 4 equal sides, so 4 × 7 = 28
 11. **Mixed: fence and fair shares (3.MD.D.8, 3.G.A.2).** "A square garden is 6 meters on each side. How much fence goes around it? Then draw it and split it into 4 parts with equal areas. What fraction of the garden is each part?" **Answer:** 24 meters; each part is 1/4
+12. **On your own: twenty around (3.MD.D.8, 3.G.A.1).** For your child to work alone, in writing. "A rectangle has a perimeter of 20 centimeters, and its sides are whole numbers of centimeters. A. Find all the rectangles it could be. B. Which one has the most area? Which has the least? C. Lee says the one with 4 equal sides doesn't count, because it's a square. Is Lee right?" **Answer:** A: 1 by 9, 2 by 8, 3 by 7, 4 by 6 and 5 by 5. The two sides add up to 10. B: 5 by 5 has the most, 25 square centimeters, and 1 by 9 has the least, 9. C: No. A square has 4 sides and 4 square corners, so it is a rectangle too.
 
 ## Record sheet
 
@@ -43,5 +45,6 @@ Date: ____________
 | 9 | 3.G.A.1 | 4 sides; quadrilaterals | | |
 | 10 | 3.MD.D.8, 3.G.A.1 | 28 cm | | |
 | 11 | 3.MD.D.8, 3.G.A.2 | 24 meters; 1/4 | | |
+| 12 | 3.MD.D.8, 3.G.A.1 | Five rectangles; most 5 by 5; squares count | | |
 
-**Total Got it:** ______ of 11
+**Total Got it:** ______ of 11 (items 1 to 11)

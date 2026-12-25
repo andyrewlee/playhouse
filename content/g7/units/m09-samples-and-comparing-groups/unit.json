@@ -121,6 +121,14 @@
       "ifNotYet": "Revisit g7-m09-l05 and g7-m09-l06. For a week, compare one pair of small samples a day: first the gap in MADs, then one careful sentence with \"tend to\". Then try the item again.",
       "standards": ["7.SP.B.3", "7.SP.B.4"],
       "lessons": ["g7-m09-l05", "g7-m09-l06"]
+    },
+    {
+      "id": "g7-m09-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: Scientists catch 40 fish in a lake, tag them and let them go. A week later they catch 50 fish at random, and 8 have tags. A. Estimate how many fish are in the lake. B. Why is it only an estimate? C. Suppose tagged fish learn to stay away from nets. Would the estimate be too high or too low? Explain.",
+      "lookFor": "A: 8 out of 50 is 16%. 40 is 16% of 250, so about 250 fish. B: Another random catch could have 6 or 10 tags. A sample varies. C: Too high. Fewer tags would turn up, so the 40 tagged fish would look like a smaller part of a bigger number.",
+      "ifNotYet": "Revisit g7-m09-l02 and g7-m09-l03. Do it with a jar of dried beans: mark 20, mix them in, scoop out 30, and estimate. Then count.",
+      "standards": ["7.SP.A.2", "7.SP.A.1"],
+      "lessons": ["g7-m09-l02", "g7-m09-l03"]
     }
   ]
 }

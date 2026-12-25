@@ -121,6 +121,14 @@
       "ifNotYet": "Revisit g7-m08-l05 and g7-m08-l03. For a week, fold a paper circle along two crossing lines each day, label the angles, write the equation, and then find what fraction of the circle each section is. Then try the item again.",
       "standards": ["7.G.B.5", "7.G.B.4", "MP2"],
       "lessons": ["g7-m08-l05", "g7-m08-l03"]
+    },
+    {
+      "id": "g7-m08-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: A round pizza 12 inches across costs $9. One 16 inches across costs $14. A. Find both areas. Leave π in your answers. B. Which one gives you more pizza for each dollar? C. Zed says, '16 is only 4 more than 12, so the big one is about a third bigger.' How much bigger is it really? D. Are two small ones more pizza than one big one?",
+      "lookFor": "A: 36π and 64π square inches. B: The big one: 64π ÷ 14 is about 4.6π for a dollar, and 36π ÷ 9 is 4π. C: 64 ÷ 36 is about 1.78, so about 78% bigger. The area grows with the radius times itself. D: Yes: 72π compared with 64π, but they cost $18.",
+      "ifNotYet": "Revisit g7-m08-l02 and g7-m08-l03. Compare two round things from the kitchen: guess how many times as large one is, then use the radii.",
+      "standards": ["7.G.B.4"],
+      "lessons": ["g7-m08-l02", "g7-m08-l03"]
     }
   ]
 }

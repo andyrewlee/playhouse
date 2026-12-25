@@ -10,7 +10,8 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the units, table, graph or reason the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; whether they name the units and check their work tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.
-- **Ready to move on:** 11 or more of 14 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Ready to move on:** 11 or more of items 1 to 14 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Item 15 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -28,6 +29,7 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 12. **Two unit rates in use (6.RP.A.2).** "A hose fills a 12-gallon tub in 4 minutes. What are the two unit rates? How long for 30 gallons?" **Answer:** 3 gallons per minute and 1/3 minute per gallon; 10 minutes
 13. **Mixed: part to whole and a table (6.RP.A.1, 6.RP.A.3.a, MP2).** "Trail mix is 3 cups of peanuts for every 2 cups of raisins. What is raisins to the whole mix? How much of each is in 15 cups of mix?" **Answer:** 2:5; 9 cups of peanuts and 6 cups of raisins
 14. **Mixed: unit price and using it (6.RP.A.2, 6.RP.A.3.b, MP1).** "A 3-pound bag of rice costs $4.50 and a 5-pound bag costs $7.00. Find each unit price with per. Which is the better buy, and what would 12 pounds cost at that unit price?" **Answer:** $1.50 and $1.40 per pound; the 5-pound bag; $16.80
+15. **On your own: who is faster? (6.RP.A.2, 6.RP.A.3.b).** For your child to work alone, in writing. "Ari walks 3 miles in 45 minutes. Bo walks 5 miles in 80 minutes. Both walk at a steady speed. A. Lu says Bo is faster, because 5 miles is more than 3. What did Lu forget? B. Find each speed in miles per hour. C. They start together. How far apart are they after 2 hours?" **Answer:** A: The time. A distance alone doesn't tell you a speed. B: Ari walks 1 mile in 15 minutes, which is 4 miles per hour. Bo walks 1 mile in 16 minutes, which is 3.75 miles per hour. C: 8 miles and 7.5 miles, so half a mile.
 
 ## Record sheet
 
@@ -49,5 +51,6 @@ Date: ____________
 | 12 | g6-m01-l02 | 3 gallons per minute; 10 minutes | | |
 | 13 | g6-m01-l01, g6-m01-l03 | 2:5; 9 and 6 cups | | |
 | 14 | g6-m01-l02, g6-m01-l05 | 5-pound bag; $16.80 | | |
+| 15 | g6-m01-l02, g6-m01-l05 | The time; 4 and 3.75 miles per hour; 0.5 mile | | |
 
-**Total Got it:** ______ of 14
+**Total Got it:** ______ of 14 (items 1 to 14)

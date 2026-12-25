@@ -117,6 +117,14 @@
       "ifNotYet": "Revisit g6-m11-l05 and g6-m11-l06. For a week, measure one real box a day and find both its volume and its surface area, saying 'filling' or 'covering' each time. Then try the item again.",
       "standards": ["6.G.A.4", "6.G.A.2", "MP4"],
       "lessons": ["g6-m11-l05", "g6-m11-l06"]
+    },
+    {
+      "id": "g6-m11-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: A parallelogram has a base of 9 centimeters, a slanted side of 5 centimeters and a height of 4 centimeters. A. Gia says the area is 9 × 5 = 45 square centimeters. Draw it and show why that is too big. B. Find the area. C. It is cut from corner to corner. What is the area of each triangle? D. Another triangle has the same area as one of these, but its base is 12 centimeters. How tall is it?",
+      "lookFor": "A: Cut off a triangle at one end and slide it to the other end. The rectangle is 9 by 4, not 9 by 5. B: 36 square centimeters. C: 18 square centimeters. D: 1/2 × 12 × h = 18, so h = 3 centimeters.",
+      "ifNotYet": "Revisit g6-m11-l01 and g6-m11-l02. Push a cardboard rectangle over so it leans. The sides stay the same. What happens to the height and the area?",
+      "standards": ["6.G.A.1"],
+      "lessons": ["g6-m11-l01", "g6-m11-l02"]
     }
   ]
 }

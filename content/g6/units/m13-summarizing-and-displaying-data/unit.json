@@ -133,6 +133,14 @@
       "ifNotYet": "Revisit g6-m13-l01 and g6-m13-l05. For a week, read one histogram a day: first the count, then the median's interval, then one sentence about the pattern and one about anything unusual. Then try the item again.",
       "standards": ["6.SP.B.4", "6.SP.B.5.a", "6.SP.B.5.c"],
       "lessons": ["g6-m13-l01", "g6-m13-l05"]
+    },
+    {
+      "id": "g6-m13-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: Two classes count the books they read. Five-number summary for Class A: 2, 5, 8, 9, 20. For Class B: 4, 6, 8, 14, 15. A. Find the range and the interquartile range of each. B. Jay says Class A is more spread out. Kit says Class B is. How can each of them be right? C. In Class B, the part of the box from 8 to 14 is longer than the part from 6 to 8. Kit says more students are in the longer part. Is that right?",
+      "lookFor": "A: Class A: range 18, IQR 4. Class B: range 11, IQR 8. B: Jay looks at the range: one student or a few read far more. Kit looks at the middle half, which is more spread out in Class B. C: No. Each part holds about a quarter of the students. A longer part means they are more spread out.",
+      "ifNotYet": "Revisit g6-m13-l02 and g6-m13-l03. Draw a box plot of 12 numbers on cards, lay the cards above it, and count how many are over each part.",
+      "standards": ["6.SP.B.4", "6.SP.B.5.c"],
+      "lessons": ["g6-m13-l02", "g6-m13-l03"]
     }
   ]
 }

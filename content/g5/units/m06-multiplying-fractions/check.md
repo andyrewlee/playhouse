@@ -10,7 +10,8 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the drawing, estimate or reason the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; how they draw, estimate and reason about size tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.
-- **Ready to move on:** 13 or more of 16 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Ready to move on:** 13 or more of items 1 to 16 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Item 17 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -30,6 +31,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 14. **Order without multiplying (5.NF.B.5.a).** "Order 12 × 3/2, 12 × 2/3 and 12 × 1 from least to greatest." **Answer:** 12 × 2/3, 12 × 1, 12 × 3/2
 15. **Mixed: predict, then solve (5.NF.B.5.a, 5.NF.B.6, MP1).** "A puppy weighs 12 pounds. A kitten weighs 3/4 as much and a dog 2 1/2 times as much. Which weighs more than the puppy, which less? Then find both." **Answer:** Kitten less, 9 pounds; dog more, 30 pounds
 16. **Mixed: division and area (5.NF.B.3, 5.NF.B.4.b, MP4).** "A rectangle has an area of 3 square meters and a length of 4 meters. How wide is it? Check by multiplying the sides." **Answer:** 3 ÷ 4 = 3/4 meter; 4 × 3/4 = 3
+17. **On your own: four pieces of a garden (5.NF.B.4.b, 5.NF.B.6).** For your child to work alone, in writing. "A garden is 2 1/2 meters long and 1 1/3 meters wide. Bea says the area is 2 × 1 + 1/2 × 1/3 = 2 1/6 square meters. A. Draw the garden and cut it into four pieces, at 2 meters and at 1 meter. B. Which pieces did Bea leave out? C. What is the area?" **Answer:** A: The pieces are 2 by 1, 1/2 by 1, 2 by 1/3 and 1/2 by 1/3. B: 1/2 × 1 = 1/2 and 2 × 1/3 = 2/3. C: 2 + 1/2 + 2/3 + 1/6 = 3 1/3 square meters. Or 5/2 × 4/3 = 20/6 = 3 1/3.
 
 ## Record sheet
 
@@ -53,5 +55,6 @@ Date: ____________
 | 14 | g5-m06-l05 | 12 × 2/3, 12, 12 × 3/2 | | |
 | 15 | g5-m06-l05, g5-m06-l06 | 9 and 30 pounds | | |
 | 16 | g5-m06-l01, g5-m06-l04 | 3/4 meter | | |
+| 17 | g5-m06-l04, g5-m06-l06 | 1/2 and 2/3 left out; 3 1/3 square meters | | |
 
-**Total Got it:** ______ of 16
+**Total Got it:** ______ of 16 (items 1 to 16)

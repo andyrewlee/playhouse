@@ -10,7 +10,8 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the units, reason or check the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; whether they name the units and give reasons tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.
-- **Ready to move on:** 10 or more of 12 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Ready to move on:** 10 or more of items 1 to 12 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Item 13 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -26,6 +27,7 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 10. **Convince me (7.RP.A.2.d).** A line from (0, 0) through (5, 30), seconds on x and meters on y. "Sam says (0, 0) means the runner stood still all race and (1, 5) is the speed. Is Sam right?" **Answer:** No: (0, 0) is the start (0 meters at 0 seconds), and the unit rate point is (1, 6), 6 meters per second
 11. **Mixed: fraction rate and equation (7.RP.A.1, 7.RP.A.2.c, MP6).** "Zoe jogs 3/4 mile every 1/8 hour. Find her speed, write an equation for d in h hours, and find how far she jogs in 1/2 hour." **Answer:** 6 miles per hour; d = 6h; 3 miles
 12. **Mixed: test a graph and read it (7.RP.A.2.a, 7.RP.A.2.d, MP3).** Plan A from (0, 0) through (2, 30); Plan B from (0, 10) through (2, 30); months on x and dollars on y. "Which plan is proportional? What do its (0, 0) and (1, r) mean? What does (0, 10) mean for the other plan?" **Answer:** Plan A; 0 months cost $0, and (1, 15) is $15 per month; Plan B has a $10 fee before any months
+13. **On your own: add one to both? (7.RP.A.1, 7.RP.A.2.c).** For your child to work alone, in writing. "A recipe uses 2/3 cup of rice for every 1 1/2 cups of water. A. How much water goes with 1 cup of rice? B. Write an equation for the water w that goes with r cups of rice. C. Al wants more, so Al adds 1 cup to both: 1 2/3 cups of rice and 2 1/2 cups of water. Is that still the same recipe? Prove it." **Answer:** A: 1 1/2 ÷ 2/3 = 2 1/4 cups. B: w = 2.25r. C: No. 1 2/3 cups of rice need 5/3 × 9/4 = 3 3/4 cups of water. Adding the same amount to both changes the ratio.
 
 ## Record sheet
 
@@ -45,5 +47,6 @@ Date: ____________
 | 10 | g7-m01-l05 | No; (1, 6) | | |
 | 11 | g7-m01-l01, g7-m01-l04 | 6 miles per hour; d = 6h; 3 miles | | |
 | 12 | g7-m01-l02, g7-m01-l05 | Plan A; $15 per month | | |
+| 13 | g7-m01-l01, g7-m01-l04 | 2 1/4 cups; w = 2.25r; no, 3 3/4 cups | | |
 
-**Total Got it:** ______ of 12
+**Total Got it:** ______ of 12 (items 1 to 12)

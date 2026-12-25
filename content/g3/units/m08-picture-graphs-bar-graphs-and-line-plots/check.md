@@ -11,7 +11,8 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a graph missing only its title or labels) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down what your child says about their steps; that tells you more than the score.
 - Play the items in the order below. It mixes the skills on purpose.
-- **Ready to move on:** 8 or more of 10 marked Got it, and no standard with two of its items marked Not yet. For any standard that is not there yet, use that item's "If not yet" game (it is with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Ready to move on:** 8 or more of items 1 to 10 marked Got it, and no standard with two of its items marked Not yet. For any standard that is not there yet, use that item's "If not yet" game (it is with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Item 11 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -25,6 +26,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 8. **Read a line plot (3.MD.B.4).** Shell line plot: 1 X at 1, 2 at 1 1/4, 4 at 1 1/2, 2 at 1 3/4, 1 at 2. "How many shells? Which length is most common? How many are longer than 1 1/2 inches?" **Answer:** 10; 1 1/2 inches; 3
 9. **Mixed: line plot to bar graph (3.MD.B.3, 3.MD.B.4).** Leaf line plot: 1 X at 2, 2 at 2 1/2, 3 at 3, 1 at 3 1/2, 1 at 4. "Draw a bar graph with bars for shorter than 3 inches, exactly 3 inches and longer than 3 inches, with a scale that counts by 2s. How many more leaves are 3 inches or longer than shorter than 3 inches?" **Answer:** Bars at 3, 3 and 2; 2 more
 10. **Mixed: line plot to picture graph (3.MD.B.3, 3.MD.B.4).** Worm line plot: 2 Xs at 1 1/2, 4 at 2, 4 at 2 1/2, 2 at 3. "Draw a picture graph of how many worms are each length, with each picture = 2 worms. How many more worms are 2 or 2 1/2 inches long than 1 1/2 or 3 inches long?" **Answer:** Rows of 1, 2, 2 and 1 pictures; 4 more
+11. **On your own: choose the key (3.MD.B.3).** For your child to work alone, in writing. "A shelter has 12 dogs, 8 cats, 6 rabbits and 2 birds. A. Draw a picture graph with a key you choose. Say why your key is a good one. B. Sam wants each picture to stand for 5 animals. Why is that hard here? C. How many more dogs are there than cats and birds together?" **Answer:** A: A key of 2 works well: 6, 4, 3 and 1 pictures. A key of 4 works too, with half pictures for rabbits and birds. The graph needs a title, names and the key. B: 12, 8, 6 and 2 aren't groups of 5, so there would be odd bits of pictures. C: 8 + 2 = 10, and 12 - 10 = 2 more.
 
 ## Record sheet
 
@@ -42,5 +44,6 @@ Date: ____________
 | 8 | 3.MD.B.4 | 10; 1 1/2 inches; 3 | | |
 | 9 | 3.MD.B.3, 3.MD.B.4 | bars 3, 3, 2; 2 more | | |
 | 10 | 3.MD.B.3, 3.MD.B.4 | 1, 2, 2, 1 pictures; 4 more | | |
+| 11 | 3.MD.B.3 | A key of 2 or 4; not groups of 5; 2 more | | |
 
-**Total Got it:** ______ of 10
+**Total Got it:** ______ of 10 (items 1 to 10)

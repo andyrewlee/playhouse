@@ -10,7 +10,8 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the explanation the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; whether they can give a reason for a sign, show their remainders and estimate first tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.
-- **Ready to move on:** 11 or more of 13 marked Got it, and no lesson with all of its items marked Not yet. (If a lesson has only one item here and that is the one missed, move on, and use its "if not yet" idea along the way.) For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Ready to move on:** 11 or more of items 1 to 13 marked Got it, and no lesson with all of its items marked Not yet. (If a lesson has only one item here and that is the one missed, move on, and use its "if not yet" idea along the way.) For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Item 14 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -27,6 +28,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 11. **Long products (7.NS.A.2.a).** "Find (−1)(−2)(−3)(−4)(−5). How many negative factors could a positive product of 6 nonzero numbers have?" **Answer:** −120; 0, 2, 4 or 6
 12. **Mixed: negative fractions as decimals (7.NS.A.2.b, 7.NS.A.2.d).** "Write −(5/8) two other ways and as a decimal. Is −13 ÷ 6 rational? Write it as a decimal." **Answer:** (−5)/8 and 5/(−8), −0.625; yes, −2.1666..., repeating
 13. **Mixed: past and future changes (7.NS.A.2.a, 7.NS.A.2.c, 7.NS.A.3).** "Leo's account changes by −12.75 dollars a week. Find the change over 4 weeks with the distributive property. How did the balance 3 weeks ago compare with today?" **Answer:** 4(−12) + 4(−0.75) = −51 dollars; (−12.75)(−3) = 38.25, so 38.25 dollars higher
+14. **On your own: the diver (7.NS.A.2.a, 7.NS.A.3).** For your child to work alone, in writing. "A. Without multiplying, say whether each is positive or negative, and why: (−4)(−0.5)(−6)(−1) and (−4)(0.5)(−6)(−1). B. A diver goes down 2.5 meters every minute and is at −40 meters now. Where was the diver 6 minutes ago? Show it with a product of two negative numbers. C. If the diver keeps going, when is the diver at −60 meters?" **Answer:** A: The first is positive, with four negative factors, which make two pairs. The second is negative, with three. B: (−2.5)(−6) = 15, and −40 + 15 = −25 meters. C: 20 meters more at 2.5 meters a minute: in 8 minutes.
 
 ## Record sheet
 
@@ -47,5 +49,6 @@ Date: ____________
 | 11 | g7-m04-l02 | −120; an even number | | |
 | 12 | g7-m04-l03, g7-m04-l05 | −0.625; −2.1666... | | |
 | 13 | g7-m04-l02, g7-m04-l04, g7-m04-l06 | −51 dollars; 38.25 dollars higher | | |
+| 14 | g7-m04-l02, g7-m04-l06 | Positive; negative; −25 m; 8 minutes | | |
 
-**Total Got it:** ______ of 13
+**Total Got it:** ______ of 13 (items 1 to 13)

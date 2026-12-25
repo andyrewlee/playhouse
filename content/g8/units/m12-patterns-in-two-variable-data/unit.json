@@ -117,6 +117,14 @@
       "ifNotYet": "Revisit g8-m12-l04 and g8-m12-l06. For a week, take one data set a day and describe it both ways: one sentence about a model's slope and one about a table's row percents. Then try the item again.",
       "standards": ["8.SP.A.3", "8.SP.A.4"],
       "lessons": ["g8-m12-l04", "g8-m12-l06"]
+    },
+    {
+      "id": "g8-m12-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: In a school of 200 students, 80 play a sport. 32 of those 80 also play an instrument. Of the students who don't play a sport, 30 play an instrument. A. Make a two-way table with totals. B. Ira says, '32 and 30 are about the same, so sport and music have nothing to do with each other.' What did Ira forget? Use percents. C. Does this show that playing a sport makes students take up music?",
+      "lookFor": "A: Sport: 32 with an instrument, 48 without, 80 in all. No sport: 30, 90, 120. Totals: 62, 138, 200. B: The groups aren't the same size. 32 out of 80 is 40%, and 30 out of 120 is 25%. So there is an association. C: No. It shows that they go together, not that one causes the other.",
+      "ifNotYet": "Revisit g8-m12-l05 and g8-m12-l06. Ask 10 or more people two yes-or-no questions, make a table, and compare percents instead of counts.",
+      "standards": ["8.SP.A.4"],
+      "lessons": ["g8-m12-l05", "g8-m12-l06"]
     }
   ]
 }

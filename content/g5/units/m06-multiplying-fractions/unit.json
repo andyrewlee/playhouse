@@ -133,6 +133,14 @@
       "ifNotYet": "Revisit g5-m06-l01 and g5-m06-l04. For a week, draw one rectangle a day with a whole-number area and length, find the width as a fraction, and check it with length times width. Then try the item again.",
       "standards": ["5.NF.B.3", "5.NF.B.4.b", "MP4"],
       "lessons": ["g5-m06-l01", "g5-m06-l04"]
+    },
+    {
+      "id": "g5-m06-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: A garden is 2 1/2 meters long and 1 1/3 meters wide. Bea says the area is 2 × 1 + 1/2 × 1/3 = 2 1/6 square meters. A. Draw the garden and cut it into four pieces, at 2 meters and at 1 meter. B. Which pieces did Bea leave out? C. What is the area?",
+      "lookFor": "A: The pieces are 2 by 1, 1/2 by 1, 2 by 1/3 and 1/2 by 1/3. B: 1/2 × 1 = 1/2 and 2 × 1/3 = 2/3. C: 2 + 1/2 + 2/3 + 1/6 = 3 1/3 square meters. Or 5/2 × 4/3 = 20/6 = 3 1/3.",
+      "ifNotYet": "Revisit g5-m06-l04 and g5-m06-l06. Draw one rectangle with mixed-number sides a day, cut it into four pieces, and write each area in its piece.",
+      "standards": ["5.NF.B.4.b", "5.NF.B.6"],
+      "lessons": ["g5-m06-l04", "g5-m06-l06"]
     }
   ]
 }

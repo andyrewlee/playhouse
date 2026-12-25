@@ -101,6 +101,14 @@
       "ifNotYet": "Revisit g6-m07-l01, g6-m07-l02 and g6-m07-l05. For a week, do one 'mystery point' a day: give the quadrant and the distances from each axis, have your child find the point, reflect it, and walk the toy from the point to its image. Then try the item again.",
       "standards": ["6.NS.C.6.b", "6.NS.C.8", "MP1"],
       "lessons": ["g6-m07-l01", "g6-m07-l02", "g6-m07-l05"]
+    },
+    {
+      "id": "g6-m07-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: One side of a square goes from (−2, 1) to (3, 1). A. There are two squares with this side. Find the other two corners of each. B. Which of the squares crosses the x-axis? How can you tell from the coordinates alone? C. How far is it around each square?",
+      "lookFor": "A: The side is 5 units. One square has (−2, 6) and (3, 6). The other has (−2, −4) and (3, −4). B: The second. Its y-coordinates go from 1 to −4, so they change sign. C: 20 units each.",
+      "ifNotYet": "Revisit g6-m07-l04 and g6-m07-l05. Choose two points on one grid line and draw a shape on each side of it. Read the corners without counting.",
+      "standards": ["6.NS.C.8", "6.NS.C.6.b"],
+      "lessons": ["g6-m07-l04", "g6-m07-l05"]
     }
   ]
 }

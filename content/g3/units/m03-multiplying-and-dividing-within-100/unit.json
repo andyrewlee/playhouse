@@ -89,6 +89,14 @@
       "ifNotYet": "Revisit g3-m03-l04 and g3-m03-l06. For a week, turn one story a day into an equation with a ? before solving it, and say what the ? stands for. Then try the item again.",
       "standards": ["3.OA.A.3", "3.OA.A.4"],
       "lessons": ["g3-m03-l04", "g3-m03-l06"]
+    },
+    {
+      "id": "g3-m03-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: Markers come in boxes of 8. A class needs 60 markers. A. Kim says 7 boxes are enough, because 7 × 8 is close to 60. Is Kim right? B. What is the fewest boxes the class can buy? How many markers are extra? C. Another class needs 30 boxes. How many markers is that?",
+      "lookFor": "A: No. 7 × 8 = 56, which is 4 short. B: 8 boxes, because 8 × 8 = 64. 4 markers are extra. C: 30 × 8 = 240.",
+      "ifNotYet": "Revisit g3-m03-l05 and g3-m03-l06. Ask 'Is that enough?' about real packs at home: eggs, rolls or batteries. Let your child prove it with a times fact.",
+      "standards": ["3.OA.C.7", "3.OA.A.3", "3.NBT.A.3"],
+      "lessons": ["g3-m03-l05", "g3-m03-l06"]
     }
   ]
 }

@@ -11,7 +11,8 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Any fraction equal to the answer is right too: 2 1/2 is as good as 2 3/6, and 3/4 is as good as 9/12.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child worked each one out: whether they traded a whole, renamed as fractions or counted up tells you as much as the answer.
 - Play the items in the order below. It mixes the skills on purpose.
-- **Ready to move on:** 10 or more of 12 marked Got it, and no standard with two of its items marked Not yet. For any standard that is not there yet, use that item's "If not yet" game (it is with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Ready to move on:** 10 or more of items 1 to 12 marked Got it, and no standard with two of its items marked Not yet. For any standard that is not there yet, use that item's "If not yet" game (it is with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Item 13 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -27,6 +28,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 10. **A milk story (4.NF.B.3.d).** "A recipe needs 2 1/4 cups of milk. Gina has poured 3/4 cup. How much more does she need? Write an equation with a box." **Answer:** 3/4 + ? = 2 1/4, so 1 2/4 cups
 11. **Mixed: a tape story (4.NF.B.3.c, 4.NF.B.3.d).** "A roll of tape had 6 1/4 yards. Ali used 1 2/4 yards, then 2 3/4 yards. How much tape is left?" **Answer:** 2 yards (6 1/4 - 1 2/4 = 4 3/4; 4 3/4 - 2 3/4 = 2)
 12. **Mixed: join, then break apart (4.NF.B.3.a, 4.NF.B.3.b).** "Show with a strip why 2/8 + 5/8 = 7/8. Then break 7/8 into three parts a different way." **Answer:** Same-size eighths counted; any three-part sum in eighths, such as 1/8 + 2/8 + 4/8
+13. **On your own: a subtraction to fix (4.NF.B.3.c).** For your child to work alone, in writing. "Ty works out 5 1/8 − 2 3/8 and gets 3 2/8. Ty says, 'I took the small fraction from the big one.' A. Add to show that Ty's answer is wrong. B. Find the right answer. C. Write a different subtraction of mixed numbers that has the same right answer and needs no trading." **Answer:** A: 3 2/8 + 2 3/8 = 5 5/8, not 5 1/8. B: 5 1/8 = 4 9/8, and 4 9/8 − 2 3/8 = 2 6/8 (or 2 3/4). C: Any that works, such as 4 7/8 − 2 1/8.
 
 ## Record sheet
 
@@ -46,5 +48,6 @@ Date: ____________
 | 10 | 4.NF.B.3.d | 1 2/4 cups | | |
 | 11 | 4.NF.B.3.c, 4.NF.B.3.d | 2 yards | | |
 | 12 | 4.NF.B.3.a, 4.NF.B.3.b | 7/8 in three parts | | |
+| 13 | 4.NF.B.3.c | 5 5/8 is not 5 1/8; 2 6/8; such as 4 7/8 − 2 1/8 | | |
 
-**Total Got it:** ______ of 12
+**Total Got it:** ______ of 12 (items 1 to 12)

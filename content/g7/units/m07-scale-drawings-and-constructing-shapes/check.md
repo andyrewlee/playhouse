@@ -10,7 +10,8 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the drawing, check or reason the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; whether they predict first, name units and draw accurately tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.
-- **Ready to move on:** 12 or more of 14 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Ready to move on:** 12 or more of items 1 to 14 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Item 15 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -28,6 +29,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 12. **Pyramid slices (7.G.A.3).** "Can a slice of a square pyramid be a triangle, a square, a trapezoid, a hexagon?" **Answer:** Yes, yes, yes; no hexagon (only 5 faces)
 13. **Mixed: a garden to scale (7.G.A.1, 7.G.A.2, MP5).** "A garden has sides of 6, 8 and 10 m. Is it a triangle? Construct it at 1 cm represents 2 m. Could another drawing be different?" **Answer:** Yes; 3, 4 and 5 cm; no, three sides fix one triangle
 14. **Mixed: a slice to scale (7.G.A.3, 7.G.A.1, MP6).** "A box 60 by 40 by 30 cm is sliced parallel to its 60 by 40 bottom. Draw the slice at 1:10 and find its area on paper and in real life." **Answer:** A 60 by 40 cm rectangle; 6 cm by 4 cm on paper; 24 square cm on paper, 2,400 square cm real
+15. **On your own: two maps (7.G.A.1).** For your child to work alone, in writing. "On Map A, 1 inch stands for 12 miles. On Map B, 1 inch stands for 8 miles. A. A road is 3.5 inches long on Map A. How long is the real road? B. How long is the same road on Map B? C. Which map shows things larger? Why? D. A park covers 2 square inches on Map A. What is its real area?" **Answer:** A: 3.5 × 12 = 42 miles. B: 42 ÷ 8 = 5.25 inches. C: Map B. Each inch stands for fewer miles, so the same road takes more inches. D: 1 square inch stands for 12 × 12 = 144 square miles, so 288 square miles.
 
 ## Record sheet
 
@@ -49,5 +51,6 @@ Date: ____________
 | 12 | g7-m07-l06 | Triangle, square, trapezoid; no hexagon | | |
 | 13 | g7-m07-l02, g7-m07-l04 | 3, 4 and 5 cm; one triangle | | |
 | 14 | g7-m07-l06, g7-m07-l03 | 24 square cm; 2,400 square cm | | |
+| 15 | g7-m07-l02, g7-m07-l03 | 42 miles; 5.25 inches; Map B; 288 square miles | | |
 
-**Total Got it:** ______ of 14
+**Total Got it:** ______ of 14 (items 1 to 14)

@@ -10,7 +10,8 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, with a sensible explanation, without help), **Almost** (right with one hint, or a small slip your child finds and fixes alone) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Keep your child's written work: where the decimal point and the zeros went shows exactly where any trouble is.
 - Play the items in the order below. It mixes the four operations on purpose.
-- **Ready to move on:** 8 or more of 10 marked Got it, and no two Not yet items from the same lesson. For any lesson that is not there yet, use that item's "If not yet" game (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Ready to move on:** 8 or more of items 1 to 10 marked Got it, and no two Not yet items from the same lesson. For any lesson that is not there yet, use that item's "If not yet" game (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Item 11 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -24,6 +25,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 8. **Multiply decimals (5.NBT.B.7).** "Multiply 2.4 × 1.5. Estimate first, then explain where the decimal point goes." **Answer:** 3.6; estimate about 4
 9. **Mixed: add, then subtract (5.NBT.B.7).** "You have $10. You buy a book for $4.85 and a pen for $1.30. How much is left?" **Answer:** $4.85 + $1.30 = $6.15, then $10.00 - $6.15 = $3.85 (or take away one price at a time: $5.15, then $3.85)
 10. **Mixed: multiply, then divide (5.NBT.B.7).** "4 friends buy 3 sandwiches at $4.20 each and split the cost equally. How much does each pay?" **Answer:** 3 × $4.20 = $12.60, then $12.60 ÷ 4 = $3.15 (or $4.20 ÷ 4 = $1.05, then 3 × $1.05)
+11. **On your own: more or less than 3.6? (5.NBT.B.7).** For your child to work alone, in writing. "A. Without working them out, choose every one that is less than 3.6 and say how you know: 3.6 × 0.9, 3.6 × 1.05, 3.6 ÷ 0.5, 3.6 ÷ 1.2. B. Work out all four to check. C. Al says 0.3 × 0.4 = 1.2. Show Al why that can't be right, and fix it." **Answer:** A: 3.6 × 0.9 (less than 1 times 3.6) and 3.6 ÷ 1.2 (more than 1 in each group, so fewer groups than 3.6). B: 3.24, 3.78, 7.2 and 3. C: 0.3 of something less than 1 has to be less than 1. 3 tenths of 4 tenths is 12 hundredths, 0.12.
 
 ## Record sheet
 
@@ -41,5 +43,6 @@ Date: ____________
 | 8 | g5-m04-l04 | 3.6 | | |
 | 9 | g5-m04-l01, g5-m04-l02 | $3.85 | | |
 | 10 | g5-m04-l03, g5-m04-l05 | $3.15 | | |
+| 11 | g5-m04-l04, g5-m04-l06 | 3.6 × 0.9 and 3.6 ÷ 1.2; 3.24, 3.78, 7.2, 3; 0.12 | | |
 
-**Total Got it:** ______ of 10
+**Total Got it:** ______ of 10 (items 1 to 10)

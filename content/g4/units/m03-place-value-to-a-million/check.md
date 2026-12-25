@@ -10,7 +10,8 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or the right answer but no reason when a reason is asked) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down what your child says about how they found each answer; that tells you more than the score.
 - Play the items in the order below. It mixes the skills on purpose.
-- **Ready to move on:** 8 or more of 10 marked Got it, and no standard with both of its items marked Not yet. For any standard that is not there yet, use that item's "If not yet" game (it is with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Ready to move on:** 8 or more of items 1 to 10 marked Got it, and no standard with both of its items marked Not yet. For any standard that is not there yet, use that item's "If not yet" game (it is with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Item 11 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -24,6 +25,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 8. **One number, two places (4.NBT.A.3).** "A concert series sold 84,730 tickets. Round that to the nearest ten thousand, and then to the nearest thousand." **Answer:** 80,000; 85,000
 9. **Mixed: round and compare (4.NBT.A.2, 4.NBT.A.3).** "Round 46,820 and 45,190 to the nearest thousand, and compare the rounded numbers with > or <. Then compare the exact numbers." **Answer:** 47,000 > 45,000; 46,820 > 45,190
 10. **Mixed: times 10, then round (4.NBT.A.1, 4.NBT.A.3).** "What is 3,700 × 10? Explain how the digits moved. Then round your answer to the nearest ten thousand." **Answer:** 37,000, each digit one place to the left; 40,000
+11. **On your own: six digits (4.NBT.A.1, 4.NBT.A.2).** For your child to work alone, in writing. "Use the digits 0, 1, 3, 4, 7 and 9, each one once, to make a six-digit number that doesn't start with 0. A. What is the greatest number you can make? B. What is the least? C. Which number is closest to 400,000? D. In your answer to A, the 4 is in the thousands place. How many times as much would it be worth in the hundred thousands place?" **Answer:** A: 974,310. B: 103,479. C: 401,379, which is 1,379 away. The closest one below, 397,410, is 2,590 away. D: 100 times, because it moves two places and each place is worth 10 times the one to its right.
 
 ## Record sheet
 
@@ -41,5 +43,6 @@ Date: ____________
 | 8 | 4.NBT.A.3 | 80,000; 85,000 | | |
 | 9 | 4.NBT.A.2, 4.NBT.A.3 | 47,000 > 45,000; 46,820 > 45,190 | | |
 | 10 | 4.NBT.A.1, 4.NBT.A.3 | 37,000; 40,000 | | |
+| 11 | 4.NBT.A.1, 4.NBT.A.2 | 974,310; 103,479; 401,379; 100 times | | |
 
-**Total Got it:** ______ of 10
+**Total Got it:** ______ of 10 (items 1 to 10)

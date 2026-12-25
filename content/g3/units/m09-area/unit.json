@@ -121,6 +121,14 @@
       "ifNotYet": "Revisit g3-m09-l04 and g3-m09-l06. Design one Dream Room a day for a week, multiplying the sides of each part before adding. Try the item again in a week.",
       "standards": ["3.MD.C.7.b", "3.MD.C.7.d"],
       "lessons": ["g3-m09-l04", "g3-m09-l06"]
+    },
+    {
+      "id": "g3-m09-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: A room is 10 feet long and 9 feet wide. A rug that is 8 feet long and 6 feet wide lies on the floor. A. How many square feet of floor can you still see? B. Jo says, '10 - 8 = 2 and 9 - 6 = 3, so you can see 2 × 3 = 6 square feet.' What is wrong? Draw it.",
+      "lookFor": "A: 10 × 9 = 90 and 8 × 6 = 48, so 90 - 48 = 42 square feet. B: 2 by 3 is only the piece in one corner. A drawing shows floor all along two sides of the rug as well.",
+      "ifNotYet": "Revisit g3-m09-l04 and g3-m09-l06. Put a book on a tray, draw both on grid paper, and count the squares that show. Then find the same number with two areas.",
+      "standards": ["3.MD.C.7.b", "3.MD.C.7.d"],
+      "lessons": ["g3-m09-l04", "g3-m09-l06"]
     }
   ]
 }

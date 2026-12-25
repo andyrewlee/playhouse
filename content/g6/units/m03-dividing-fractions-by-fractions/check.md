@@ -10,7 +10,8 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the diagram, estimate, check or meaning the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; whether they can say what the division means tells you more than the number alone.
 - Play the items in the order below. It mixes the lessons on purpose.
-- **Ready to move on:** 10 or more of 12 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Ready to move on:** 10 or more of items 1 to 12 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Item 13 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -26,6 +27,7 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 10. **Missing side (6.NS.A.1, MP1).** "A rectangle has an area of 2 1/4 square feet and a width of 3/4 foot. How long is it?" **Answer:** 3 feet
 11. **Mixed: model and rule (6.NS.A.1, MP4, MP8).** "Show 2 ÷ (2/5) on a number line, then solve it with the reciprocal. Why do both give the same answer?" **Answer:** 5; 10 fifths in groups of 2 is × 5 then ÷ 2, which is × 5/2
 12. **Mixed: two stories (6.NS.A.1, MP2, MP1).** "Write a how-many-groups story and a whole-from-a-part story for (3/4) ÷ (1/2). Solve both." **Answer:** Both 1 1/2, such as 1 1/2 scoops of 1/2 cup in 3/4 cup, and a trail of 1 1/2 miles when 3/4 mile is half of it
+13. **On your own: which one gets flipped? (6.NS.A.1).** For your child to work alone, in writing. "Rob works out (3/4) ÷ (2/3) by flipping the first fraction: 4/3 × 2/3 = 8/9. A. Without dividing, how can you tell that the answer has to be more than 1? B. Find the right answer. C. Write a division of two fractions whose answer is 1/2." **Answer:** A: 2/3 is less than 3/4, so more than one 2/3 fits in 3/4. B: 3/4 × 3/2 = 9/8 = 1 1/8. C: Any where the first fraction is half of the second, such as (1/4) ÷ (1/2).
 
 ## Record sheet
 
@@ -45,5 +47,6 @@ Date: ____________
 | 10 | g6-m03-l05 | 3 feet | | |
 | 11 | g6-m03-l01, g6-m03-l04 | 5, with a reason | | |
 | 12 | g6-m03-l01, g6-m03-l03, g6-m03-l05 | 1 1/2 in two stories | | |
+| 13 | g6-m03-l02, g6-m03-l04 | 2/3 < 3/4; 1 1/8; such as (1/4) ÷ (1/2) | | |
 
-**Total Got it:** ______ of 12
+**Total Got it:** ______ of 12 (items 1 to 12)

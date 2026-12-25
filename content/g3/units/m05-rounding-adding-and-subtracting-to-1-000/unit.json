@@ -89,6 +89,14 @@
       "ifNotYet": "Revisit g3-m05-l01, g3-m05-l04 and g3-m05-l06. Play Estimate Store from lesson 6 for a week, rounding to the nearest ten. Then try the item again.",
       "standards": ["3.NBT.A.1", "3.NBT.A.2"],
       "lessons": ["g3-m05-l01", "g3-m05-l04", "g3-m05-l06"]
+    },
+    {
+      "id": "g3-m05-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: Use the digits 2, 5 and 8, each one once, to make three-digit numbers. A. Which one is closest to 500? How far away is it? B. Which ones round to 300 when you round to the nearest hundred? C. What is the biggest difference you can get between two of your numbers?",
+      "lookFor": "The numbers are 258, 285, 528, 582, 825 and 852. A: 528, which is 28 away. B: 258 and 285. C: 852 - 258 = 594. Making all six in order first is a good plan.",
+      "ifNotYet": "Revisit g3-m05-l02 and g3-m05-l04. Pull three digit cards each day, list every number they make, and round each one to the nearest hundred.",
+      "standards": ["3.NBT.A.1", "3.NBT.A.2"],
+      "lessons": ["g3-m05-l02", "g3-m05-l04"]
     }
   ]
 }

@@ -117,6 +117,14 @@
       "ifNotYet": "Revisit g8-m08-l01 and g8-m08-l06. For a week, take one segment a day, apply one rigid motion rule and one dilation rule, plot both images and count their lengths. Then try the item again.",
       "standards": ["8.G.A.3", "8.G.A.1.a", "MP6"],
       "lessons": ["g8-m08-l06", "g8-m08-l01"]
+    },
+    {
+      "id": "g8-m08-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: Start with the point (3, 2) each time. A. Reflect it across the x-axis, and then across the y-axis. Then do it in the other order. What do you notice? Which single move does the same thing? B. Move it 4 units right, then reflect it across the y-axis. Then do it in the other order. What do you notice?",
+      "lookFor": "A: Both orders give (−3, −2). A rotation of 180° around (0, 0) does the same. B: Right first: (7, 2), then (−7, 2). Reflection first: (−3, 2), then (1, 2). Here the order matters.",
+      "ifNotYet": "Revisit g8-m08-l03 and g8-m08-l04. Try two moves in both orders with a cut-out triangle on grid paper. Collect pairs that match and pairs that don't.",
+      "standards": ["8.G.A.3"],
+      "lessons": ["g8-m08-l03", "g8-m08-l04"]
     }
   ]
 }

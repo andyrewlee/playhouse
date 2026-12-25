@@ -93,6 +93,14 @@
       "ifNotYet": "Revisit g8-m01-l03 and g8-m01-l04. For a week, pick one whole number a day that isn't a perfect square, say whether its square root is rational, then squeeze it to the tenths and compare with the calculator display. Then try the item again.",
       "standards": ["8.NS.A.1", "8.NS.A.2"],
       "lessons": ["g8-m01-l03", "g8-m01-l04"]
+    },
+    {
+      "id": "g8-m01-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: A. Write one rational and one irrational number between 4 and 5. Say how you know. B. Which is closer to 4.5: √20 or √21? Show it without a calculator. C. Vi says, 'If you add two irrational numbers, you always get an irrational number.' Find an example that shows Vi is wrong.",
+      "lookFor": "A: Such as 4.5 and √17. 17 isn't a perfect square, and it is between 16 and 25. B: √20. 4.5 × 4.5 = 20.25, which is much closer to 20 than to 21. (√20 is about 4.47 and √21 about 4.58.) C: Such as √2 + (−√2) = 0, or √5 + (3 − √5) = 3.",
+      "ifNotYet": "Revisit g8-m01-l03 and g8-m01-l04. Take a square root each day, square the number halfway between its two whole-number neighbors, and decide which half it is in.",
+      "standards": ["8.NS.A.1", "8.NS.A.2"],
+      "lessons": ["g8-m01-l03", "g8-m01-l04"]
     }
   ]
 }

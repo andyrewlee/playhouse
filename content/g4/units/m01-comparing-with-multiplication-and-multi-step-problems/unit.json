@@ -89,6 +89,14 @@
       "ifNotYet": "Revisit g4-m01-l01 and g4-m01-l05. Read the comparison as strips, then act out the vans with beans and cups. Try one comparison and one remainder story a day for a week, then try the item again.",
       "standards": ["4.OA.A.1", "4.OA.A.3"],
       "lessons": ["g4-m01-l01", "g4-m01-l05"]
+    },
+    {
+      "id": "g4-m01-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: Rope A is 8 meters long. Rope B is 3 times as long as Rope A. Rope C is 6 meters longer than Rope B. A. Rae says Rope B is 11 meters long. What did Rae mix up? B. How long are all three together? C. Rope C is cut into pieces 7 meters long. How many pieces are there, and what is left?",
+      "lookFor": "A: 3 times as long is 3 × 8 = 24 meters. Rae found 3 meters longer. B: 8 + 24 + 30 = 62 meters. C: 30 ÷ 7 = 4 R2, so 4 pieces and 2 meters left over.",
+      "ifNotYet": "Revisit g4-m01-l03 and g4-m01-l05. Compare two real lengths each day in both ways: how many times as long, and how much longer.",
+      "standards": ["4.OA.A.2", "4.OA.A.3"],
+      "lessons": ["g4-m01-l03", "g4-m01-l05"]
     }
   ]
 }

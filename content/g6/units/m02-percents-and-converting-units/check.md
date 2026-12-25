@@ -10,7 +10,8 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the check, units or model the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; the way they reason about the whole and the units tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.
-- **Ready to move on:** 10 or more of 12 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Ready to move on:** 10 or more of items 1 to 12 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Item 13 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -26,6 +27,7 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 10. **Original price (6.RP.A.3.c).** "A jacket costs $42 on sale, which is 70% of the original price. What was the original price?" **Answer:** $60
 11. **Mixed: convert, then percent (6.RP.A.3.c, 6.RP.A.3.d).** "A 2 liter bottle of fruit drink is 15% real juice. How many milliliters of real juice?" **Answer:** 300 milliliters
 12. **Mixed: whole, then rate (6.RP.A.3.c, 6.RP.A.3.d).** "A hiker walked 6 miles in 2 hours, which is 40% of the trail. How long is the trail, and how many hours will the whole hike take at the same speed?" **Answer:** 15 miles; 5 hours
+13. **On your own: three times 10% (6.RP.A.3.c).** For your child to work alone, in writing. "A sweater costs $60. A. What does it cost with 30% off? B. Kay says, 'Taking 10% off, then 10% off the new price, then 10% off again is the same as 30% off.' Test it. Is Kay right? Why? C. $42 is 30% of a different price. What is that price?" **Answer:** A: 30% of 60 is 18, so $42. B: $60, $54, $48.60, $43.74. It isn't the same. The second and third 10% are taken from smaller prices, so less comes off. C: 10% is $14, so 100% is $140.
 
 ## Record sheet
 
@@ -45,5 +47,6 @@ Date: ____________
 | 10 | g6-m02-l03 | $60 | | |
 | 11 | g6-m02-l02, g6-m02-l04 | 300 milliliters | | |
 | 12 | g6-m02-l03, g6-m02-l05 | 15 miles; 5 hours | | |
+| 13 | g6-m02-l02, g6-m02-l03 | $42; no, $43.74; $140 | | |
 
-**Total Got it:** ______ of 12
+**Total Got it:** ______ of 12 (items 1 to 12)

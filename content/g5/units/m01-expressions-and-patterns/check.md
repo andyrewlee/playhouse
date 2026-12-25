@@ -11,7 +11,8 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down what your child says about how they solved it; that tells you more than the score.
 - Play the items in the order below. It mixes the skills on purpose.
 - For items 2, 5, 8 and 10 the point is to answer without working the expression out. If your child calculates first and then compares, mark it Almost and ask "Could you tell without the numbers?"
-- **Ready to move on:** 8 or more of 10 marked Got it, and no more than one Not yet for any standard. For a standard that isn't there yet, use its items' "If not yet" games (they are with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Ready to move on:** 8 or more of items 1 to 10 marked Got it, and no more than one Not yet for any standard. For a standard that isn't there yet, use its items' "If not yet" games (they are with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Item 11 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -25,6 +26,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 8. **Compare without working out (5.OA.A.2).** Write (816 - 248) ÷ 4 and (816 - 248) ÷ 2. "Which is greater? Don't work them out. How do you know?" **Answer:** (816 - 248) ÷ 2, twice as large, because the same amount is split into fewer parts
 9. **Mixed: write and evaluate a nested expression (5.OA.A.1, 5.OA.A.2).** "Add 3 and 5, multiply the sum by 4, then subtract that from 50. Write one expression for this, using parentheses and brackets, then evaluate it." **Answer:** 50 - [4 × (3 + 5)] = 18, or 50 - [(3 + 5) × 4] = 18
 10. **Mixed: an expression for a pattern term and its point (5.OA.A.2, 5.OA.B.3).** "Rule A is add 5 and Rule B is add 15, both starting at 0. One A term is 20. Write an expression for the matching B term without working it out. Then work it out and plot the ordered pair on a grid." **Answer:** 3 × 20 (or 20 × 3) = 60; the point (20, 60)
+11. **On your own: match the story (5.OA.A.1, 5.OA.A.2).** For your child to work alone, in writing. "6 friends each buy a ticket for $9 and a snack for $4. A coupon takes $10 off the total. A. Write one expression for the cost and find it. B. Jo writes 6 × 9 + 4 − 10. What story would that fit? C. Write a second expression that is right and looks different from yours." **Answer:** A: 6 × (9 + 4) − 10 = 68 dollars. B: 6 tickets but only one snack for everybody, which costs $48. C: Such as 6 × 9 + 6 × 4 − 10.
 
 ## Record sheet
 
@@ -42,5 +44,6 @@ Date: ____________
 | 8 | 5.OA.A.2 | (816 - 248) ÷ 2 is greater | | |
 | 9 | 5.OA.A.1, 5.OA.A.2 | 50 - [4 × (3 + 5)] = 18 | | |
 | 10 | 5.OA.A.2, 5.OA.B.3 | 3 × 20 = 60; (20, 60) | | |
+| 11 | 5.OA.A.1, 5.OA.A.2 | 6 × (9 + 4) − 10 = 68; one snack | | |
 
-**Total Got it:** ______ of 10
+**Total Got it:** ______ of 10 (items 1 to 10)

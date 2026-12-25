@@ -10,7 +10,8 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer with no reason when one is asked) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; a reason about the size or number of parts tells you more than the answer alone.
 - Play the items in the order below. It mixes the skills on purpose.
-- **Ready to move on:** 13 or more of 16 marked Got it, and no standard with two of its items marked Not yet. For any standard that is not there yet, use that item's "If not yet" game (it is with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Ready to move on:** 13 or more of items 1 to 16 marked Got it, and no standard with two of its items marked Not yet. For any standard that is not there yet, use that item's "If not yet" game (it is with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Item 17 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -30,6 +31,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 14. **Explain an equivalence (3.NF.A.3.b).** "Ava says 3/4 = 6/8. Is Ava right? Draw a picture to explain." **Answer:** Yes; same-sized wholes in fourths and eighths, with 3 and 6 parts shaded, the same size
 15. **Mixed: a whole on the number line (3.NF.A.2.a, 3.NF.A.3.c).** Draw a line from 0 to 1. "Split it into fourths and label every mark, including 1. Is there another name for 1? Why?" **Answer:** 1/4, 2/4, 3/4 and 4/4 = 1; four lengths of 1/4 land on 1
 16. **Mixed: build and compare (3.NF.A.1, 3.NF.A.3.d).** Hand over two sixths strips. "Shade 2/6 on one and 5/6 on the other. What does each number in 5/6 mean? Which is greater? Write it with a sign." **Answer:** 5 parts of size 1/6; 2/6 < 5/6
+17. **On your own: a line with one clue (3.NF.A.2.b, 3.NF.A.3.c).** For your child to work alone, in writing. "Draw a line. Mark 0 at the left, and mark 3/4 exactly 3 inches to the right of it. A. How many inches from 0 is 1/4? B. Where is 1? C. Where is 6/4? D. What number is 8 inches from 0? Tell how you know each one." **Answer:** A: 1 inch, because 3/4 is three jumps of 1/4 and they take 3 inches. B: 4 inches from 0, because 1 is 4/4. C: 6 inches. D: 8/4, which is 2. A usual slip is to put 1 at 3 inches because it looks like the end.
 
 ## Record sheet
 
@@ -53,5 +55,6 @@ Date: ____________
 | 14 | 3.NF.A.3.b | Yes, with a drawing | | |
 | 15 | 3.NF.A.2.a, 3.NF.A.3.c | 4/4 = 1 | | |
 | 16 | 3.NF.A.1, 3.NF.A.3.d | 2/6 < 5/6 | | |
+| 17 | 3.NF.A.2.b, 3.NF.A.3.c | 1 inch; 4 inches; 6 inches; 8/4 = 2 | | |
 
-**Total Got it:** ______ of 16
+**Total Got it:** ______ of 16 (items 1 to 16)

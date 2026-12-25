@@ -11,7 +11,8 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the steps, display or reason the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; how they talk about outliers, quarters and averages of distances tells you more than the numbers alone.
 - Play the items in the order below. It mixes the lessons on purpose.
-- **Ready to move on:** 13 or more of 16 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Ready to move on:** 13 or more of items 1 to 16 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Item 17 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -31,6 +32,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 14. **Read a box plot (6.SP.B.4).** "Bus rides: least 12, Q1 18, median 22, Q3 30, greatest 45 minutes. About what fraction took more than 30 minutes? From 18 to 30? Which quarter is most spread out?" **Answer:** About a quarter; about half; the top quarter, 30 to 45
 15. **Mixed: box plot, then choose (6.SP.B.4, 6.SP.B.5.d, MP3).** "Texts sent by 10 friends: 5, 8, 10, 12, 12, 14, 15, 18, 20, 96. Draw a box plot, then choose mean and MAD or median and IQR." **Answer:** 5, 10, 13, 18, 96; median 13 and IQR 8, because the 96 pulls the mean up to 21
 16. **Mixed: read and describe a histogram (6.SP.B.4, 6.SP.B.5.a, 6.SP.B.5.c).** "Shelter dogs' weights: 0 to 19: 6, 20 to 39: 12, 40 to 59: 8, 60 to 79: 3, 80 to 99: 1. How many observations? Which interval holds the median? Describe the pattern and any departure." **Answer:** 30; 20 to 39; most 20 to 59 pounds, skewed right, one heavy dog from 80 to 99 pounds
+17. **On your own: which class is more spread out? (6.SP.B.4, 6.SP.B.5.c).** For your child to work alone, in writing. "Two classes count the books they read. Five-number summary for Class A: 2, 5, 8, 9, 20. For Class B: 4, 6, 8, 14, 15. A. Find the range and the interquartile range of each. B. Jay says Class A is more spread out. Kit says Class B is. How can each of them be right? C. In Class B, the part of the box from 8 to 14 is longer than the part from 6 to 8. Kit says more students are in the longer part. Is that right?" **Answer:** A: Class A: range 18, IQR 4. Class B: range 11, IQR 8. B: Jay looks at the range: one student or a few read far more. Kit looks at the middle half, which is more spread out in Class B. C: No. Each part holds about a quarter of the students. A longer part means they are more spread out.
 
 ## Record sheet
 
@@ -54,5 +56,6 @@ Date: ____________
 | 14 | g6-m13-l02 | A quarter; half; 30 to 45 | | |
 | 15 | g6-m13-l02, g6-m13-l06 | Median 13, IQR 8 | | |
 | 16 | g6-m13-l01, g6-m13-l05 | 30; 20 to 39; skewed right | | |
+| 17 | g6-m13-l02, g6-m13-l03 | 18 and 4; 11 and 8; range or IQR; no | | |
 
-**Total Got it:** ______ of 16
+**Total Got it:** ______ of 16 (items 1 to 16)

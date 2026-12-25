@@ -85,6 +85,14 @@
       "ifNotYet": "Revisit g5-m01-l04 and g5-m01-l06. List both patterns side by side and write 'times 3' between each pair, then plot the first few pairs. Do one pair of rules a day for a week, then try the item again.",
       "standards": ["5.OA.A.2", "5.OA.B.3"],
       "lessons": ["g5-m01-l04", "g5-m01-l06"]
+    },
+    {
+      "id": "g5-m01-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: 6 friends each buy a ticket for $9 and a snack for $4. A coupon takes $10 off the total. A. Write one expression for the cost and find it. B. Jo writes 6 × 9 + 4 − 10. What story would that fit? C. Write a second expression that is right and looks different from yours.",
+      "lookFor": "A: 6 × (9 + 4) − 10 = 68 dollars. B: 6 tickets but only one snack for everybody, which costs $48. C: Such as 6 × 9 + 6 × 4 − 10.",
+      "ifNotYet": "Revisit g5-m01-l01 and g5-m01-l03. Write an expression, take out its parentheses, and tell a new story that fits what is left.",
+      "standards": ["5.OA.A.1", "5.OA.A.2"],
+      "lessons": ["g5-m01-l01", "g5-m01-l03"]
     }
   ]
 }

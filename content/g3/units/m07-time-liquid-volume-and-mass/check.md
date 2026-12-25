@@ -10,7 +10,8 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help, with the unit), **Almost** (right with one hint, or right but missing the unit) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child worked each one out; hops on a number line or a benchmark tell you more than the answer alone.
 - Play the items in the order below. It mixes the skills on purpose.
-- **Ready to move on:** 10 or more of 12 marked Got it, and no standard with two of its items marked Not yet. For any standard that is not there yet, use that item's "If not yet" game (it is with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Ready to move on:** 10 or more of items 1 to 12 marked Got it, and no standard with two of its items marked Not yet. For any standard that is not there yet, use that item's "If not yet" game (it is with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Item 13 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -26,6 +27,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 10. **Take away grams (3.MD.A.2).** "A box of books has a mass of 850 grams. You take out a 300-gram book. What is the mass now?" **Answer:** 550 grams
 11. **Mixed: minutes and liters (3.MD.A.1, 3.MD.A.2).** "A hose fills a tub with 30 liters of water. It starts at 3:48 and stops at 4:15. How many minutes did it take? Then 18 liters are used to water the garden. How many liters are left?" **Answer:** 27 minutes; 12 liters
 12. **Mixed: clock, cooking time and grams (3.MD.A.1, 3.MD.A.2).** Set the clock to 5:27. "Cookies go in at this time and bake for 12 minutes. What time is it now, and when are they done? The recipe uses 3 bags of chocolate chips of 200 grams each. How many grams of chips?" **Answer:** 5:27; 5:39; 600 grams
+13. **On your own: home in time? (3.MD.A.1).** For your child to work alone, in writing. "Swim practice starts at 3:35 and lasts 45 minutes. The walk home takes 20 minutes. A. Eli says practice ends at 3:80. What is mixed up? When does it end? B. Eli has to be home by 4:45. Will Eli make it? How many minutes early or late?" **Answer:** A: An hour has only 60 minutes. 25 minutes take you from 3:35 to 4:00, and 20 more make 4:20. B: 4:20 and 20 minutes is 4:40, so Eli is 5 minutes early.
 
 ## Record sheet
 
@@ -45,5 +47,6 @@ Date: ____________
 | 10 | 3.MD.A.2 | 550 grams | | |
 | 11 | 3.MD.A.1, 3.MD.A.2 | 27 minutes; 12 liters | | |
 | 12 | 3.MD.A.1, 3.MD.A.2 | 5:27; 5:39; 600 grams | | |
+| 13 | 3.MD.A.1 | 4:20; yes, 5 minutes early | | |
 
-**Total Got it:** ______ of 12
+**Total Got it:** ______ of 12 (items 1 to 12)

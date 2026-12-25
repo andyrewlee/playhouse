@@ -10,7 +10,8 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the reason, check or named relationship the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; whether they name the angle relationship and check every vertex tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.
-- **Ready to move on:** 10 or more of 12 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Ready to move on:** 10 or more of items 1 to 12 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Item 13 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -26,6 +27,7 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 10. **Angle-angle (8.G.A.5).** "Triangle PQR has angles of 42° and 63°, and XYZ has angles of 63° and 75°. Similar? Is a triangle with 42° and 70° similar to PQR?" **Answer:** Yes, both are 42°, 63°, 75°; no, it is 42°, 70°, 68°
 11. **Mixed: a parallel segment (8.G.A.5, 8.G.A.4, MP3).** "In A(0, 0), B(6, 0), C(0, 9), DE runs from D(2, 0) to E(0, 3), parallel to BC. Prove ADE is similar to ABC with angles, then describe one transformation that turns ADE into ABC." **Answer:** Shared angle A and corresponding angles ADE and ABC (angle-angle); a dilation about the origin by 3
 12. **Mixed: dilating a triangle's angles (8.G.A.4, 8.G.A.5, MP6).** "A triangle with angles of 35° and 65° and a 4 cm shortest side is dilated by 2.5. Give the new angles, the new shortest side and the exterior angle at the largest angle." **Answer:** 35°, 65° and 80°; 10 cm; 100°
+13. **On your own: the height of a tree (8.G.A.5, 8.G.A.4).** For your child to work alone, in writing. "At the same time of day, a stick 1 meter tall has a shadow 1.5 meters long, and a tree has a shadow 12 meters long. Both stand straight up on flat ground. A. Explain why the stick and its shadow make a triangle similar to the one the tree makes. B. How tall is the tree? C. Tim says, 'The tree's shadow is 10.5 meters longer, so the tree is 10.5 meters taller than the stick.' What is wrong?" **Answer:** A: Both have a right angle at the ground, and the sun's rays come down at the same angle. Two pairs of equal angles are enough. B: 12 ÷ 1.5 = 8, so the tree is 8 × 1 = 8 meters tall. C: Similar triangles grow by multiplying, not by adding. Tim's tree would be 11.5 meters tall.
 
 ## Record sheet
 
@@ -45,5 +47,6 @@ Date: ____________
 | 10 | g8-m09-l05 | yes; no | | |
 | 11 | g8-m09-l05, g8-m09-l02 | angle-angle; dilate by 3 | | |
 | 12 | g8-m09-l01, g8-m09-l04 | 35°, 65°, 80°; 10 cm; 100° | | |
+| 13 | g8-m09-l01, g8-m09-l05 | Two equal angles; 8 m; multiply, not add | | |
 
-**Total Got it:** ______ of 12
+**Total Got it:** ______ of 12 (items 1 to 12)

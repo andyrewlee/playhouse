@@ -89,6 +89,14 @@
       "ifNotYet": "Revisit g4-m12-l03 and g4-m12-l06. Solve one right-angle diagram a day for a week, first with an equation and then by measuring. Try the item again in a week.",
       "standards": ["4.MD.C.6", "4.MD.C.7"],
       "lessons": ["g4-m12-l03", "g4-m12-l06"]
+    },
+    {
+      "id": "g4-m12-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: A round pizza is cut from the center into 8 equal slices. A. What is the angle at the tip of each slice? B. Kim takes slices that make an angle of 225 degrees altogether. How many slices is that? C. Lou says a bigger pizza cut the same way has bigger angles. Is Lou right? Explain.",
+      "lookFor": "A: 360 ÷ 8 = 45 degrees. B: 5 slices, because 45 + 45 + 45 + 45 + 45 = 225. C: No. The slices would be longer, but each one is still 1/8 of a full turn, which is 45 degrees.",
+      "ifNotYet": "Revisit g4-m12-l01 and g4-m12-l05. Fold a small paper circle and a large one into eighths, and lay one slice on top of the other to compare the tips.",
+      "standards": ["4.MD.C.5.a", "4.MD.C.7"],
+      "lessons": ["g4-m12-l01", "g4-m12-l05"]
     }
   ]
 }

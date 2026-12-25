@@ -10,7 +10,8 @@ Do the check after lesson 7, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or right answer but no reason when a reason is asked) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child solved each one and what reasons they gave; that tells you more than the score.
 - Play the items in the order below. It mixes the skills on purpose.
-- **Ready to move on:** 8 or more of 10 marked Got it, and no standard with two of its items marked Not yet. For any standard that is not there yet, use that item's "If not yet" game (it is with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Ready to move on:** 8 or more of items 1 to 10 marked Got it, and no standard with two of its items marked Not yet. For any standard that is not there yet, use that item's "If not yet" game (it is with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Item 11 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -24,6 +25,7 @@ Do the check after lesson 7, on a day when your child is rested. It takes about 
 8. **Same-sum pattern (3.OA.D.9).** Point to 7 + 5 = 12 in the addition table. "Name two other facts with a sum of 12. Why do they all make 12?" **Answer:** such as 6 + 6 and 8 + 4; one number goes up 1 and the other goes down 1
 9. **Mixed: a two-step story and a table pattern (3.OA.D.8, 3.OA.D.9).** "Ivy has 9 boxes with 6 pencils in each box. She gives 20 pencils to her class. How many are left? Use a pattern to explain how you found 9 × 6." **Answer:** 34; 9 × 6 = 54 (10 × 6 = 60, take away 6), then 54 - 20 = 34
 10. **Mixed: check with even and odd and an estimate (3.OA.D.8, 3.OA.D.9).** "Teddy says 7 boxes of 5 crayons, plus 8 more crayons, is 44 crayons. Use even and odd, and an estimate, to check Teddy. What is the right answer?" **Answer:** 7 × 5 is odd and odd plus 8 is odd, so 44 (even) is wrong; the estimate of about 45 is too close to catch it; the right answer is 43
+11. **On your own: work backward (3.OA.D.8).** For your child to work alone, in writing. "Ben thinks of a number. Ben multiplies it by 6 and then adds 8. The answer is 50. A. Write an equation with n for Ben's number. B. Find the number and check it. C. Mia starts with 50 ÷ 6. Why doesn't that work?" **Answer:** A: 6 × n + 8 = 50. B: 50 - 8 = 42 and 42 ÷ 6 = 7. Check: 6 × 7 + 8 = 50. C: The 8 was added last, so it has to come off first. 50 isn't 6 equal groups. Only 42 of it is.
 
 ## Record sheet
 
@@ -41,5 +43,6 @@ Date: ____________
 | 8 | 3.OA.D.9 | 6 + 6, 8 + 4 | | |
 | 9 | 3.OA.D.8, 3.OA.D.9 | 34 | | |
 | 10 | 3.OA.D.8, 3.OA.D.9 | 43 | | |
+| 11 | 3.OA.D.8 | 6 × n + 8 = 50; n = 7 | | |
 
-**Total Got it:** ______ of 10
+**Total Got it:** ______ of 10 (items 1 to 10)

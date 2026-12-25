@@ -121,6 +121,14 @@
       "ifNotYet": "Revisit g7-m03-l01, g7-m03-l04 and g7-m03-l06. For a week, give one four-number problem a day: rewrite every subtraction first, then hunt for opposites. Then try the item again.",
       "standards": ["7.NS.A.1.a", "7.NS.A.1.c", "7.NS.A.1.d", "MP7"],
       "lessons": ["g7-m03-l01", "g7-m03-l04", "g7-m03-l06"]
+    },
+    {
+      "id": "g7-m03-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: A. Find two negative numbers a and b so that a − b = −7. B. Cal wants the distance between −3.5 and 2.25 on a number line. Cal writes 2.25 + (−3.5) = −1.25. Give two reasons that can't be right. C. Find the distance.",
+      "lookFor": "A: Such as a = −10 and b = −3: −10 − (−3) = −7. a has to be 7 less than b. B: A distance can't be negative. And the points are on opposite sides of 0, so they are more than 2.25 apart. C: |2.25 − (−3.5)| = 5.75.",
+      "ifNotYet": "Revisit g7-m03-l04 and g7-m03-l05. Mark two numbers on a number line, say the distance by counting through 0, then write the subtraction that gives it.",
+      "standards": ["7.NS.A.1.c", "7.NS.A.1.b"],
+      "lessons": ["g7-m03-l04", "g7-m03-l05"]
     }
   ]
 }

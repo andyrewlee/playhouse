@@ -10,7 +10,8 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the explanation or meaning the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; whether they reason with position, distance from 0 and the meaning of 0 tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.
-- **Ready to move on:** 13 or more of 16 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Ready to move on:** 13 or more of items 1 to 16 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Item 17 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -30,6 +31,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 14. **Deeper or greater (6.NS.C.7.d).** "Riley says −60 feet is greater than −20 feet because 60 is bigger. What does Riley mean, and how should Riley say it?" **Answer:** −60 feet is deeper: |−60| > |−20|, but −60 < −20
 15. **Mixed: place, then compare (6.NS.C.6.c, 6.NS.C.7.b, MP6).** "Mark −4.5 °C, −1 °C, 2.5 °C and −6 °C on a vertical line from −8 to 4. Compare the two coldest. Which is warmer?" **Answer:** Each placed correctly; −4.5 > −6, so −4.5 °C is warmer
 16. **Mixed: zero, size and order (6.NS.C.5, 6.NS.C.7.c, 6.NS.C.7.d, MP3).** "Balances: Ava −25 dollars, Ben −60 dollars, Cy 40 dollars. What does 0 mean? Who owes the most, and how much? Whose balance is lowest? Write an order and an absolute value statement for Ava and Ben." **Answer:** 0 means no money and no debt; Ben owes 60 dollars and has the lowest balance; −60 < −25 and |−60| > |−25|
+17. **On your own: two mystery numbers (6.NS.C.6.a, 6.NS.C.7.c).** For your child to work alone, in writing. "a is a negative number and b is a positive number. The absolute value of a is greater than the absolute value of b. A. Choose numbers for a and b that fit. B. Put these in order from least to greatest: a, b, 0, −a, −b. C. Pat says −a has to be negative, because it has a minus sign. What would you tell Pat?" **Answer:** A: Such as a = −5 and b = 2. B: a, −b, 0, b, −a. With those numbers: −5, −2, 0, 2, 5. The order is the same for any numbers that fit. C: −a means the opposite of a. a is negative, so its opposite is positive.
 
 ## Record sheet
 
@@ -53,5 +55,6 @@ Date: ____________
 | 14 | g6-m06-l06 | Both statements | | |
 | 15 | g6-m06-l03, g6-m06-l04 | −4.5 °C is warmer | | |
 | 16 | g6-m06-l01, g6-m06-l05, g6-m06-l06 | Ben, 60 dollars | | |
+| 17 | g6-m06-l02, g6-m06-l05 | a, −b, 0, b, −a; −a is positive | | |
 
-**Total Got it:** ______ of 16
+**Total Got it:** ______ of 16 (items 1 to 16)

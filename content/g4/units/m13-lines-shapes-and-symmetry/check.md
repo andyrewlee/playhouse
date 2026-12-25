@@ -11,7 +11,8 @@ Do the check after lesson 7, on a day when your child is rested. It takes about 
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down what your child says and how they checked; that tells you more than the score.
 - Play the items in the order below. It mixes the skills on purpose.
 - Drawings should be made with a ruler. A careful drawing with the right properties counts as Got it even if it isn't perfectly neat.
-- **Ready to move on:** 8 or more of 10 marked Got it, and no more than one Not yet for any standard. For a standard that isn't there yet, use its items' "If not yet" games (they are with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Ready to move on:** 8 or more of items 1 to 10 marked Got it, and no more than one Not yet for any standard. For a standard that isn't there yet, use its items' "If not yet" games (they are with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Item 11 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -25,6 +26,7 @@ Do the check after lesson 7, on a day when your child is rested. It takes about 
 8. **Draw a shape for a rule (4.G.A.2).** "Draw a shape that has a right angle but no parallel sides. Then draw a shape that has parallel sides but no right angles." **Answer:** For example, a right triangle; a leaning rhombus or parallelogram
 9. **Mixed: perpendicular sides and right triangles (4.G.A.1, 4.G.A.2).** "Draw a right triangle and mark its right angle. Which two sides are perpendicular? Could this triangle have a second right angle? Why or why not?" **Answer:** The two sides that make the square corner; no, the sides from two square corners would be parallel and never meet
 10. **Mixed: parallel sides and symmetry (4.G.A.2, 4.G.A.3).** Show the square, the rectangle, the leaning rhombus and the leaning parallelogram. "Which of these have 2 pairs of parallel sides? Now find every line of symmetry on each one." **Answer:** All four; square 4, rectangle 2, rhombus 2, parallelogram none
+11. **On your own: fold and prove (4.G.A.3, 4.G.A.2).** For your child to work alone, in writing. "A. I have 4 sides, 4 right angles and exactly 2 lines of symmetry. What am I? B. I have 4 sides, no right angles and exactly 2 lines of symmetry. What am I? C. Teo draws a leaning parallelogram with two long sides and two short sides. Teo says the line from corner to corner is a line of symmetry, because both halves are the same size. Is Teo right?" **Answer:** A: A rectangle that isn't a square. B: A rhombus that isn't a square. Its lines go from corner to corner. C: No. The two halves are the same size and shape, but when you fold on that line they don't land on each other.
 
 ## Record sheet
 
@@ -42,5 +44,6 @@ Date: ____________
 | 8 | 4.G.A.2 | Right triangle; leaning rhombus or parallelogram | | |
 | 9 | 4.G.A.1, 4.G.A.2 | Perpendicular legs; no second right angle | | |
 | 10 | 4.G.A.2, 4.G.A.3 | All four; 4, 2, 2, none | | |
+| 11 | 4.G.A.3, 4.G.A.2 | Rectangle; rhombus; no | | |
 
-**Total Got it:** ______ of 10
+**Total Got it:** ______ of 10 (items 1 to 10)

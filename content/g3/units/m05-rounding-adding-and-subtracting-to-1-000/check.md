@@ -11,7 +11,8 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down what your child says about how they solved it; the explanation tells you more than the score.
 - Play the items in the order below. It mixes the skills on purpose.
 - This unit asks for fluency, so notice speed as well as accuracy: a right answer that took several minutes of counting by ones is Almost. Note it, and keep practicing that skill a little each day.
-- **Ready to move on:** 8 or more of 10 marked Got it, and no more than one Not yet for either standard. For a standard that isn't there yet, use its items' "If not yet" games (they are with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Ready to move on:** 8 or more of items 1 to 10 marked Got it, and no more than one Not yet for either standard. For a standard that isn't there yet, use its items' "If not yet" games (they are with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Item 11 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -25,6 +26,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 8. **Fact family (3.NBT.A.2).** "You know 475 + 325 = 800. What is 800 - 325? 800 - 475? How do you know?" **Answer:** 475; 325; the two parts make the whole, so taking one away leaves the other
 9. **Mixed: estimate, then solve (3.NBT.A.1, 3.NBT.A.2).** Write 389 + 426. "Estimate by rounding to the nearest hundred, then solve. Is your answer reasonable?" **Answer:** About 800; exactly 815, which is reasonable
 10. **Mixed: library books (3.NBT.A.1, 3.NBT.A.2).** "A library has 812 books and 345 are checked out. About how many are on the shelves, rounding to the nearest ten? Now find the exact number and compare." **Answer:** About 810 - 350 = 460; exactly 467, which is close
+11. **On your own: three digits (3.NBT.A.1, 3.NBT.A.2).** For your child to work alone, in writing. "Use the digits 2, 5 and 8, each one once, to make three-digit numbers. A. Which one is closest to 500? How far away is it? B. Which ones round to 300 when you round to the nearest hundred? C. What is the biggest difference you can get between two of your numbers?" **Answer:** The numbers are 258, 285, 528, 582, 825 and 852. A: 528, which is 28 away. B: 258 and 285. C: 852 - 258 = 594. Making all six in order first is a good plan.
 
 ## Record sheet
 
@@ -42,5 +44,6 @@ Date: ____________
 | 8 | 3.NBT.A.2 | 475; 325; reason | | |
 | 9 | 3.NBT.A.1, 3.NBT.A.2 | About 800; 815; reasonable | | |
 | 10 | 3.NBT.A.1, 3.NBT.A.2 | About 460; 467 | | |
+| 11 | 3.NBT.A.1, 3.NBT.A.2 | 528, 28 away; 258 and 285; 594 | | |
 
-**Total Got it:** ______ of 10
+**Total Got it:** ______ of 10 (items 1 to 10)

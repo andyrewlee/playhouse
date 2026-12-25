@@ -10,7 +10,8 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, right but slow on a fact item, or right answer but no reason when a reason is asked) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down what your child says about how they found each answer; that tells you more than the score.
 - Play the items in the order below. It mixes the skills on purpose.
-- **Ready to move on:** 8 or more of 10 marked Got it, and no standard with both of its items marked Not yet. For any standard that is not there yet, use that item's "If not yet" game (it is with the unit check in the app) for about a week, then check just that standard again on a new day. Fact practice continues all year either way.
+- **Ready to move on:** 8 or more of items 1 to 10 marked Got it, and no standard with both of its items marked Not yet. For any standard that is not there yet, use that item's "If not yet" game (it is with the unit check in the app) for about a week, then check just that standard again on a new day. Fact practice continues all year either way.
+- **Item 11 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -24,6 +25,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 8. **Two zeros (3.NBT.A.3).** "What is 8 × 50? Why does the answer have two zeros?" **Answer:** 400; 8 × 5 = 40, so 40 tens, which is 400
 9. **Mixed: a fact and its tens (3.OA.C.7, 3.NBT.A.3).** "What is 6 × 7?" Then "Use that fact to find 6 × 70. Tell me how you know." **Answer:** 42; 420, because 6 × 7 tens is 42 tens
 10. **Mixed: a story with an unknown (3.OA.A.3, 3.OA.A.4).** "72 crayons are packed in boxes of 8. Write an equation with a ? for the number of boxes, then find the ?." **Answer:** 72 ÷ 8 = ? or 8 × ? = 72; ? = 9, so 9 boxes
+11. **On your own: enough markers? (3.OA.C.7, 3.OA.A.3, 3.NBT.A.3).** For your child to work alone, in writing. "Markers come in boxes of 8. A class needs 60 markers. A. Kim says 7 boxes are enough, because 7 × 8 is close to 60. Is Kim right? B. What is the fewest boxes the class can buy? How many markers are extra? C. Another class needs 30 boxes. How many markers is that?" **Answer:** A: No. 7 × 8 = 56, which is 4 short. B: 8 boxes, because 8 × 8 = 64. 4 markers are extra. C: 30 × 8 = 240.
 
 ## Record sheet
 
@@ -41,5 +43,6 @@ Date: ____________
 | 8 | 3.NBT.A.3 | 400 | | |
 | 9 | 3.OA.C.7, 3.NBT.A.3 | 42; 420 | | |
 | 10 | 3.OA.A.3, 3.OA.A.4 | 9 boxes | | |
+| 11 | 3.OA.C.7, 3.OA.A.3, 3.NBT.A.3 | No, 56; 8 boxes, 4 extra; 240 | | |
 
-**Total Got it:** ______ of 10
+**Total Got it:** ______ of 10 (items 1 to 10)

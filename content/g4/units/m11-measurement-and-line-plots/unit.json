@@ -89,6 +89,14 @@
       "ifNotYet": "Revisit g4-m11-l04 and g4-m11-l06. Make a small plot of water poured into cups each day for a week, find one difference from the plot and change it into milliliters. Try the item again in a week.",
       "standards": ["4.MD.A.2", "4.MD.B.4"],
       "lessons": ["g4-m11-l04", "g4-m11-l06"]
+    },
+    {
+      "id": "g4-m11-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: A poster is a rectangle 60 centimeters long. Its area is 2,400 square centimeters. A. How wide is it? B. Ribbon goes once around the edge. It costs $0.75 a meter. How much does the ribbon cost? C. A second poster is twice as long and twice as wide. Does it need twice as much ribbon? Is its area twice as big?",
+      "lookFor": "A: 60 × 40 = 2,400, so 40 centimeters. B: 60 + 40 + 60 + 40 = 200 centimeters, which is 2 meters, so $1.50. C: It is 120 by 80. The ribbon is 400 centimeters, twice as much. The area is 9,600 square centimeters, 4 times as big, not twice.",
+      "ifNotYet": "Revisit g4-m11-l01, g4-m11-l04 and g4-m11-l05. Draw a 2 by 3 rectangle, then one twice as long and twice as wide, and count both the edge and the squares inside.",
+      "standards": ["4.MD.A.3", "4.MD.A.1", "4.MD.A.2"],
+      "lessons": ["g4-m11-l01", "g4-m11-l04", "g4-m11-l05"]
     }
   ]
 }

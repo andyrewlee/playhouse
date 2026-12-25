@@ -117,6 +117,14 @@
       "ifNotYet": "Revisit g6-m10-l04 and g6-m10-l05. For a week, compare two moving things a day with side-by-side tables, marking who is ahead in each row and where they meet. Then try the item again.",
       "standards": ["6.EE.C.9", "MP1", "MP3"],
       "lessons": ["g6-m10-l04", "g6-m10-l05"]
+    },
+    {
+      "id": "g6-m10-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: A table has x values 1, 2 and 4, and y values 5, 10 and 20. Sam says, 'The rule is y = x + 4, because 1 + 4 = 5.' A. Show that Sam's rule is wrong. B. Write the right equation. C. Find x when y is 62.5. D. For which x do the two rules give the same y?",
+      "lookFor": "A: For x = 2 it gives 6, not 10. B: y = 5x. C: 62.5 ÷ 5 = 12.5. D: Only x = 1, where both give 5. A rule has to fit every row, not just one.",
+      "ifNotYet": "Revisit g6-m10-l02 and g6-m10-l05. Make up a rule, show one row, and list two rules that could fit. Then show a second row and cross one out.",
+      "standards": ["6.EE.C.9"],
+      "lessons": ["g6-m10-l02", "g6-m10-l05"]
     }
   ]
 }

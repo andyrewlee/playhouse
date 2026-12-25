@@ -10,7 +10,8 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the explanation, equation or check the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; whether they write the radius first, square or cube it, and take a third or a half at the right moment tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.
-- **Ready to move on:** 10 or more of 12 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Ready to move on:** 10 or more of items 1 to 12 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Item 13 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -26,6 +27,7 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 10. **Rain barrel (8.G.C.9, MP4).** "A cylinder with a radius of 1.5 m and a height of 2 m, filled at 30 liters a minute. How long does it take?" **Answer:** About 14,130 liters; 471 minutes, about 7 hours and 51 minutes
 11. **Mixed: a silo with a cone roof (8.G.C.9, MP7, MP3).** "A cylinder with a radius of 4 m and a height of 9 m, with a cone roof 3 m tall. How much grain fills it, and how much of that is in the roof?" **Answer:** 160π, about 502.4 cubic meters; the roof is 16π, about 50.24 cubic meters
 12. **Mixed: a ball in a glass (8.G.C.9, MP8, MP2).** "A glass with a radius of 4 cm is 10 cm tall with water 8 cm deep. A ball with a radius of 3 cm sinks in it. How far does the water rise? Does it spill?" **Answer:** It rises 2.25 cm, to 10.25 cm, so it spills over
+13. **On your own: double what? (8.G.C.9).** For your child to work alone, in writing. "A cylinder has a radius of 3 centimeters and a height of 10 centimeters. A. Ben says doubling the radius does the same to the volume as doubling the height. Test it. Leave π in your answers. B. What happens if you double both? C. A cone has the same volume as the first cylinder and the same radius. How tall is it?" **Answer:** A: The first volume is 90π cubic centimeters. Double the height: 180π, 2 times. Double the radius: 360π, 4 times, because the radius is squared. Ben is wrong. B: π × 36 × 20 = 720π, 8 times. C: 30 centimeters. A cone holds a third as much, so it has to be 3 times as tall.
 
 ## Record sheet
 
@@ -45,5 +47,6 @@ Date: ____________
 | 10 | g8-m11-l05 | 471 minutes | | |
 | 11 | g8-m11-l01, g8-m11-l02 | about 502.4 cubic m, roof about 50.24 | | |
 | 12 | g8-m11-l03, g8-m11-l04 | 2.25 cm, it spills | | |
+| 13 | g8-m11-l01, g8-m11-l04 | 180π and 360π; 720π, 8 times; 30 cm | | |
 
-**Total Got it:** ______ of 12
+**Total Got it:** ______ of 12 (items 1 to 12)

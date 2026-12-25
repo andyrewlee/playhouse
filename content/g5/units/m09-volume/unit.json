@@ -117,6 +117,14 @@
       "ifNotYet": "Revisit g5-m09-l03 and g5-m09-l06. Build two-part shapes from cubes for a week, naming the unit each time before adding. Try the item again in a week.",
       "standards": ["5.MD.C.4", "5.MD.C.5.c"],
       "lessons": ["g5-m09-l03", "g5-m09-l06"]
+    },
+    {
+      "id": "g5-m09-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: A small box is 6 inches long, 4 inches wide and 3 inches tall. A big box is twice as long, twice as wide and twice as tall. A. Find both volumes. B. Tia says the big box holds twice as much. Is Tia right? C. Draw or explain how the small boxes would fit in the big one.",
+      "lookFor": "A: 6 × 4 × 3 = 72 cubic inches, and 12 × 8 × 6 = 576 cubic inches. B: No. It holds 8 times as much, because 576 ÷ 72 = 8. C: 2 along the length, 2 across the width and 2 layers: 2 × 2 × 2 = 8 small boxes.",
+      "ifNotYet": "Revisit g5-m09-l04 and g5-m09-l05. Build a cube from 1 block, then from blocks twice as long each way. Count, and guess the next size.",
+      "standards": ["5.MD.C.5.a", "5.MD.C.5.b"],
+      "lessons": ["g5-m09-l04", "g5-m09-l05"]
     }
   ]
 }

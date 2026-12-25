@@ -101,6 +101,14 @@
       "ifNotYet": "Revisit g6-m12-l03 and g6-m12-l04. For a week, plot one small data set a day, name its shape first, then find the mean and median and say whether the shape explains why they differ. Then try the item again.",
       "standards": ["6.SP.A.2", "6.SP.A.3", "MP3"],
       "lessons": ["g6-m12-l03", "g6-m12-l04"]
+    },
+    {
+      "id": "g6-m12-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: A. Make a set of 5 whole numbers with a mean of 10, a median of 8 and a range of 12. Show that it works. B. Add a sixth number so that the mean stays the same. Which number is it, and why?",
+      "lookFor": "A: The five numbers add up to 50, the middle one is 8, and the greatest is 12 more than the least. One set is 5, 7, 8, 13, 17. Another is 4, 8, 8, 14, 16. B: 10. A number equal to the mean doesn't pull it up or down: 60 ÷ 6 = 10.",
+      "ifNotYet": "Revisit g6-m12-l04 and g6-m12-l05. Start with 5 stacks of 10 coins. Move coins between stacks, and see which numbers change and which don't.",
+      "standards": ["6.SP.A.3"],
+      "lessons": ["g6-m12-l04", "g6-m12-l05"]
     }
   ]
 }

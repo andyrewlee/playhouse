@@ -113,6 +113,14 @@
       "ifNotYet": "Revisit g7-m04-l02, g7-m04-l04 and g7-m04-l06. For a week, tell one 'steady change' story a day and ask for the change in the future and in the past, splitting the decimal with the distributive property. Then try the item again.",
       "standards": ["7.NS.A.2.a", "7.NS.A.2.c", "7.NS.A.3"],
       "lessons": ["g7-m04-l02", "g7-m04-l04", "g7-m04-l06"]
+    },
+    {
+      "id": "g7-m04-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: A. Without multiplying, say whether each is positive or negative, and why: (−4)(−0.5)(−6)(−1) and (−4)(0.5)(−6)(−1). B. A diver goes down 2.5 meters every minute and is at −40 meters now. Where was the diver 6 minutes ago? Show it with a product of two negative numbers. C. If the diver keeps going, when is the diver at −60 meters?",
+      "lookFor": "A: The first is positive, with four negative factors, which make two pairs. The second is negative, with three. B: (−2.5)(−6) = 15, and −40 + 15 = −25 meters. C: 20 meters more at 2.5 meters a minute: in 8 minutes.",
+      "ifNotYet": "Revisit g7-m04-l02 and g7-m04-l06. Tell a story about something that goes down steadily, and ask both 'in 3 minutes?' and '3 minutes ago?'",
+      "standards": ["7.NS.A.2.a", "7.NS.A.3"],
+      "lessons": ["g7-m04-l02", "g7-m04-l06"]
     }
   ]
 }

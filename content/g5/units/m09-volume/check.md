@@ -10,7 +10,8 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help, with the cubic unit or a reason where the item asks for one), **Almost** (right with one hint, or right with the unit or reason missing) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child worked each one out; whether they counted cubes one by one, counted layers or used a formula tells you as much as the answer.
 - Play the items in the order below. It mixes the skills on purpose.
-- **Ready to move on:** 11 or more of 14 marked Got it, and no standard with two or more of its items marked Not yet. For any standard that is not there yet, use that item's "If not yet" game (it is with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Ready to move on:** 11 or more of items 1 to 14 marked Got it, and no standard with two or more of its items marked Not yet. For any standard that is not there yet, use that item's "If not yet" game (it is with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Item 15 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -28,6 +29,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 12. **The pool (5.MD.C.5.c).** "A pool has a deep part 12 by 8 by 6 feet and a shallow part 12 by 8 by 3 feet. How much water fills it?" **Answer:** 576 + 288 = 864 cubic feet
 13. **Mixed: unit cubes and the formula (5.MD.C.3.a, 5.MD.C.5.b).** "A box is 5 cm by 4 cm by 3 cm. How many cubes with 1 cm edges pack it? What is its volume, and why is the unit called a cubic centimeter?" **Answer:** 60 cubes, 60 cm³; each cube with 1 cm edges has a volume of 1 cubic centimeter
 14. **Mixed: units and two parts (5.MD.C.4, 5.MD.C.5.c).** "An L-shaped bench is packed with foot cubes: one part holds 2 layers of 6, the other 2 layers of 3. What is its volume? Would cubic inches be sensible?" **Answer:** 12 + 6 = 18 cubic feet; cubic inches would give a huge number, so cubic feet suits it better
+15. **On your own: twice as big? (5.MD.C.5.a, 5.MD.C.5.b).** For your child to work alone, in writing. "A small box is 6 inches long, 4 inches wide and 3 inches tall. A big box is twice as long, twice as wide and twice as tall. A. Find both volumes. B. Tia says the big box holds twice as much. Is Tia right? C. Draw or explain how the small boxes would fit in the big one." **Answer:** A: 6 × 4 × 3 = 72 cubic inches, and 12 × 8 × 6 = 576 cubic inches. B: No. It holds 8 times as much, because 576 ÷ 72 = 8. C: 2 along the length, 2 across the width and 2 layers: 2 × 2 × 2 = 8 small boxes.
 
 ## Record sheet
 
@@ -49,5 +51,6 @@ Date: ____________
 | 12 | 5.MD.C.5.c | 864 ft³ | | |
 | 13 | 5.MD.C.3.a, 5.MD.C.5.b | 60 cm³ | | |
 | 14 | 5.MD.C.4, 5.MD.C.5.c | 18 ft³; cubic feet | | |
+| 15 | 5.MD.C.5.a, 5.MD.C.5.b | 72 and 576; 8 times; 2 × 2 × 2 | | |
 
-**Total Got it:** ______ of 14
+**Total Got it:** ______ of 14 (items 1 to 14)

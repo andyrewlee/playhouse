@@ -10,7 +10,8 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the equation, multiplier or check the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; which amount they compare a change with tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.
-- **Ready to move on:** 10 or more of 12 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Ready to move on:** 10 or more of items 1 to 12 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Item 13 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -26,6 +27,7 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 10. **Percent error (7.RP.A.3).** "You estimated 90 minutes. It took 75. What is the percent error?" **Answer:** 20%
 11. **Mixed: discount, then tax (7.RP.A.3, lessons 2 and 3).** "A $40 jacket is 25% off, then 8% sales tax is added to the sale price. What is the total?" **Answer:** $32.40
 12. **Mixed: interest, then percent increase (7.RP.A.3, lessons 4 and 5).** "$500 at 4% simple interest a year for 3 years. What is the balance, and by what percent did it increase?" **Answer:** $560; 12%
+13. **On your own: what did the store earn? (7.RP.A.3).** For your child to work alone, in writing. "A store buys a coat for $40 and marks it up 60%. Later it puts the coat on sale for 25% off. A. What is the sale price? B. The manager says, '60% minus 25% is 35%, so we still sell it for 35% more than we paid.' Is that right? Find the real percent. C. What is the biggest percent off the store could give without losing money?" **Answer:** A: 1.6 × 40 = $64, and 0.75 × 64 = $48. B: No. $48 is $8 more than $40, which is 20%. The 25% is taken from $64, not from $40. C: From $64 down to $40 is $24, and 24 ÷ 64 = 37.5%.
 
 ## Record sheet
 
@@ -45,5 +47,6 @@ Date: ____________
 | 10 | g7-m02-l05 | 20% | | |
 | 11 | g7-m02-l02, g7-m02-l03 | $32.40 | | |
 | 12 | g7-m02-l04, g7-m02-l05 | $560; 12% | | |
+| 13 | g7-m02-l03, g7-m02-l04 | $48; no, 20%; 37.5% | | |
 
-**Total Got it:** ______ of 12
+**Total Got it:** ______ of 12 (items 1 to 12)

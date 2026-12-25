@@ -89,6 +89,14 @@
       "ifNotYet": "Revisit g4-m05-l01, g4-m05-l05 and g4-m05-l06. Build 19 rows of 4 tens with a drawing, then cross out one row from 20 rows. Do one such product a day for a week, then try the item again.",
       "standards": ["4.NBT.B.5", "MP7", "MP3"],
       "lessons": ["g4-m05-l01", "g4-m05-l05", "g4-m05-l06"]
+    },
+    {
+      "id": "g4-m05-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: Ria works out 36 × 24 like this: 30 × 20 = 600 and 6 × 4 = 24, so the answer is 624. A. Without finding the exact answer, show that 624 is too small. B. Draw an area model. Which parts did Ria leave out? C. What is 36 × 24?",
+      "lookFor": "A: 30 × 24 is already 720, which is more than 624. (30 × 25 = 750 works too.) B: 30 × 4 = 120 and 6 × 20 = 120. C: 600 + 120 + 120 + 24 = 864.",
+      "ifNotYet": "Revisit g4-m05-l04 and g4-m05-l06. Draw one area model a day with all four boxes, and write the product in each box before adding.",
+      "standards": ["4.NBT.B.5"],
+      "lessons": ["g4-m05-l04", "g4-m05-l06"]
     }
   ]
 }

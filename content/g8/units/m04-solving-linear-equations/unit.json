@@ -101,6 +101,14 @@
       "ifNotYet": "Revisit g8-m04-l04 and g8-m04-l05. For a week, take one two-price story a day, predict 'once, never or always' before writing the equation, then solve or classify it and compare with the prediction.",
       "standards": ["8.EE.C.7.a", "8.EE.C.7.b", "MP4"],
       "lessons": ["g8-m04-l04", "g8-m04-l05"]
+    },
+    {
+      "id": "g8-m04-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: A rectangle is 2x + 1 centimeters long and x + 3 centimeters wide. A. A square has sides of 2x − 1 centimeters and the same perimeter as the rectangle. Find x and the perimeter. B. A triangle has three sides of 2x + 4 centimeters. Can it ever have the same perimeter as the rectangle? How do you know?",
+      "lookFor": "A: 2(2x + 1) + 2(x + 3) = 6x + 8, and 4(2x − 1) = 8x − 4. So 2x = 12 and x = 6. The rectangle is 13 by 9 and the square's side is 11: both perimeters are 44 centimeters. B: No. 6x + 12 = 6x + 8 would mean 12 = 8. The triangle's is always 4 centimeters more.",
+      "ifNotYet": "Revisit g8-m04-l04 and g8-m04-l05. Write the perimeter of two shapes with x, set them equal, and check your answer by drawing both.",
+      "standards": ["8.EE.C.7.b", "8.EE.C.7.a"],
+      "lessons": ["g8-m04-l04", "g8-m04-l05"]
     }
   ]
 }

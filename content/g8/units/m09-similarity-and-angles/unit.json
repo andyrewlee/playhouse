@@ -101,6 +101,14 @@
       "ifNotYet": "Revisit g8-m09-l01 and g8-m09-l04. For a week, draw one triangle a day, label two angles and one side, find the third angle, then dilate it on grid paper and measure to see that the angles stay and the side is multiplied. Then try the item again.",
       "standards": ["8.G.A.4", "8.G.A.5", "MP6"],
       "lessons": ["g8-m09-l01", "g8-m09-l04"]
+    },
+    {
+      "id": "g8-m09-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: At the same time of day, a stick 1 meter tall has a shadow 1.5 meters long, and a tree has a shadow 12 meters long. Both stand straight up on flat ground. A. Explain why the stick and its shadow make a triangle similar to the one the tree makes. B. How tall is the tree? C. Tim says, 'The tree's shadow is 10.5 meters longer, so the tree is 10.5 meters taller than the stick.' What is wrong?",
+      "lookFor": "A: Both have a right angle at the ground, and the sun's rays come down at the same angle. Two pairs of equal angles are enough. B: 12 ÷ 1.5 = 8, so the tree is 8 × 1 = 8 meters tall. C: Similar triangles grow by multiplying, not by adding. Tim's tree would be 11.5 meters tall.",
+      "ifNotYet": "Revisit g8-m09-l01 and g8-m09-l05. Measure a stick, its shadow and a tree's shadow on a sunny day, and find the tree's height.",
+      "standards": ["8.G.A.5", "8.G.A.4"],
+      "lessons": ["g8-m09-l01", "g8-m09-l05"]
     }
   ]
 }

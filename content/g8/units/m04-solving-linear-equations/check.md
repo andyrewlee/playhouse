@@ -10,7 +10,8 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the check, proof or explanation the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; whether they simplify each side first, check in the original equation and explain what an answer means in a story tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.
-- **Ready to move on:** 10 or more of 12 marked Got it, and no lesson with all of its items marked Not yet. (If a lesson has only one item here and that is the one missed, move on, and use its "if not yet" idea along the way.) For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Ready to move on:** 10 or more of items 1 to 12 marked Got it, and no lesson with all of its items marked Not yet. (If a lesson has only one item here and that is the one missed, move on, and use its "if not yet" idea along the way.) For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Item 13 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -26,6 +27,7 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 10. **Two tanks (8.EE.C.7.b).** "Tank A has 750 liters and drains 25 liters a minute. Tank B has 150 liters and fills 15 liters a minute. When do they hold the same amount?" **Answer:** 750 − 25t = 150 + 15t, t = 15 minutes, 375 liters each
 11. **Mixed: same left side (8.EE.C.7.a, 8.EE.C.7.b).** "Solve each, or say why it can't be solved: 2(3x − 4) − (x − 3) = 5x − 5 and 2(3x − 4) − (x − 3) = 4x + 1." **Answer:** The first has infinitely many solutions (5x − 5 = 5x − 5); the second has x = 6
 12. **Mixed: two bakeries (8.EE.C.7.a, 8.EE.C.7.b).** "Bakery A: $1.25 a bagel plus a $3 box fee. Bakery B: $1.25 a bagel plus $4.50 delivery. When do they cost the same? Then B lowers its price to $1 a bagel: when now?" **Answer:** Never at first (3 = 4.5 is false); then at 6 bagels, $10.50 each
+13. **On your own: same distance around (8.EE.C.7.b, 8.EE.C.7.a).** For your child to work alone, in writing. "A rectangle is 2x + 1 centimeters long and x + 3 centimeters wide. A. A square has sides of 2x − 1 centimeters and the same perimeter as the rectangle. Find x and the perimeter. B. A triangle has three sides of 2x + 4 centimeters. Can it ever have the same perimeter as the rectangle? How do you know?" **Answer:** A: 2(2x + 1) + 2(x + 3) = 6x + 8, and 4(2x − 1) = 8x − 4. So 2x = 12 and x = 6. The rectangle is 13 by 9 and the square's side is 11: both perimeters are 44 centimeters. B: No. 6x + 12 = 6x + 8 would mean 12 = 8. The triangle's is always 4 centimeters more.
 
 ## Record sheet
 
@@ -45,5 +47,6 @@ Date: ____________
 | 10 | g8-m04-l05 | 15 minutes, 375 liters | | |
 | 11 | g8-m04-l02, g8-m04-l04 | Infinitely many; x = 6 | | |
 | 12 | g8-m04-l04, g8-m04-l05 | Never; then 6 bagels | | |
+| 13 | g8-m04-l04, g8-m04-l05 | x = 6, 44 cm; no, always 4 cm more | | |
 
-**Total Got it:** ______ of 12
+**Total Got it:** ______ of 12 (items 1 to 12)

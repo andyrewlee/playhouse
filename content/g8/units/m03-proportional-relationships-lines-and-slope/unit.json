@@ -101,6 +101,14 @@
       "ifNotYet": "Revisit g8-m03-l02 and g8-m03-l05. For a week, compare one pair of rates a day, then give the slower one a head start and write its y = mx + b equation. Then try the item again.",
       "standards": ["8.EE.B.5", "8.EE.B.6", "MP2"],
       "lessons": ["g8-m03-l02", "g8-m03-l05"]
+    },
+    {
+      "id": "g8-m03-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: A line goes through (2, 5) and (6, 13). A. Nat says the slope is 4/8 = 1/2. How can you tell that is wrong before you find the slope? B. Find the slope and the equation of the line. C. Is (10, 21) on the line? D. Is this a proportional relationship? Why?",
+      "lookFor": "A: The line goes up 8 while it goes across 4, so it rises more than it runs and the slope is more than 1. Nat divided across by up. B: 8/4 = 2, and 5 = 2 × 2 + b gives b = 1: y = 2x + 1. C: Yes: 2 × 10 + 1 = 21. D: No. It crosses the y-axis at 1, not at 0.",
+      "ifNotYet": "Revisit g8-m03-l03 and g8-m03-l05. Draw a slope triangle for each line, label up and across, and say 'more than 1' or 'less than 1' first.",
+      "standards": ["8.EE.B.6"],
+      "lessons": ["g8-m03-l03", "g8-m03-l05"]
     }
   ]
 }

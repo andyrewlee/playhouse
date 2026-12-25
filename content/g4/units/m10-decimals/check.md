@@ -10,7 +10,8 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer with no reason when one is asked) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; a reason about tenths, hundredths or the whole tells you more than the answer alone.
 - Play the items in the order below. It mixes the skills on purpose.
-- **Ready to move on:** 9 or more of 11 marked Got it, and no more than one Not yet for any standard. For a standard that isn't there yet, use its items' "If not yet" games (they are with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Ready to move on:** 9 or more of items 1 to 11 marked Got it, and no more than one Not yet for any standard. For a standard that isn't there yet, use its items' "If not yet" games (they are with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Item 12 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -25,6 +26,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 9. **Order (4.NF.C.7).** "Put 0.4, 0.04, 0.44 and 0.14 in order from least to greatest. Explain the hardest step." **Answer:** 0.04, 0.14, 0.4, 0.44
 10. **Mixed: coins three ways (4.NF.C.5, 4.NF.C.6).** Put down 5 dimes and 3 pennies. "Write this part of a dollar as tenths plus hundredths, then as one fraction, then as a decimal." **Answer:** 5/10 + 3/100 = 53/100 = 0.53
 11. **Mixed: who has more (4.NF.C.5, 4.NF.C.6, 4.NF.C.7).** "Mia has 2/10 of a dollar and 7/100 of a dollar more. Ben has 0.3 of a dollar. Who has more money? Write it with >, = or < and explain." **Answer:** Ben; Mia has 0.27 of a dollar and 0.27 < 0.3
+12. **On your own: between 0.3 and 0.4 (4.NF.C.5, 4.NF.C.6, 4.NF.C.7).** For your child to work alone, in writing. "Uma says, 'There are no decimals between 0.3 and 0.4, because 4 comes right after 3.' A. Show Uma one. B. How many are there with two digits after the decimal point? C. Is 3/10 + 8/100 between them? Write it as a decimal." **Answer:** A: Any one, such as 0.35. 0.3 is 0.30 and 0.4 is 0.40, so there is room. B: Nine: 0.31 to 0.39. C: Yes. 30/100 + 8/100 = 38/100 = 0.38.
 
 ## Record sheet
 
@@ -43,5 +45,6 @@ Date: ____________
 | 9 | 4.NF.C.7 | 0.04, 0.14, 0.4, 0.44 | | |
 | 10 | 4.NF.C.5, 4.NF.C.6 | 53/100 = 0.53 | | |
 | 11 | 4.NF.C.5, 4.NF.C.6, 4.NF.C.7 | Ben; 0.27 < 0.3 | | |
+| 12 | 4.NF.C.5, 4.NF.C.6, 4.NF.C.7 | Such as 0.35; nine; yes, 0.38 | | |
 
-**Total Got it:** ______ of 11
+**Total Got it:** ______ of 11 (items 1 to 11)

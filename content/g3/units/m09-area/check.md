@@ -11,7 +11,8 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down what your child says about how they solved it; that tells you more than the score.
 - Play the items in the order below. It mixes the skills on purpose.
 - Speed doesn't matter. A child who breaks apart 9 × 8 to get 72 has it, even if it takes a moment.
-- **Ready to move on:** 11 or more of 14 marked Got it, and no more than one Not yet for any one standard. For a standard that isn't there yet, use its items' "If not yet" games (they are with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Ready to move on:** 11 or more of items 1 to 14 marked Got it, and no more than one Not yet for any one standard. For a standard that isn't there yet, use its items' "If not yet" games (they are with the unit check in the app) for about a week, then check just that standard again on a new day.
+- **Item 15 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -29,6 +30,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 12. **Use two products (3.MD.C.7.c).** "5 × 4 = 20 and 5 × 3 = 15. Use those to find the area of a 5 by 7 rectangle. Draw a picture to show why it works." **Answer:** 35 square units, from a 5 by 7 rectangle split into 5 by 4 and 5 by 3
 13. **Mixed: tile and multiply (3.MD.C.5.b, 3.MD.C.7.a).** Give your child 12 paper squares. "Use all 12, with no gaps and no overlaps, to make a rectangle. What is its area? Write a times fact for it." **Answer:** 12 square units, with a matching fact such as 3 × 4 = 12, 2 × 6 = 12 or 1 × 12 = 12
 14. **Mixed: floor plan (3.MD.C.7.b, 3.MD.C.7.d).** Draw a room 10 by 4 with a closet 3 by 5 on one side. "Each square is 1 square foot. How many square feet of flooring does the whole room need?" **Answer:** 40 + 15 = 55 square feet
+15. **On your own: floor and rug (3.MD.C.7.b, 3.MD.C.7.d).** For your child to work alone, in writing. "A room is 10 feet long and 9 feet wide. A rug that is 8 feet long and 6 feet wide lies on the floor. A. How many square feet of floor can you still see? B. Jo says, '10 - 8 = 2 and 9 - 6 = 3, so you can see 2 × 3 = 6 square feet.' What is wrong? Draw it." **Answer:** A: 10 × 9 = 90 and 8 × 6 = 48, so 90 - 48 = 42 square feet. B: 2 by 3 is only the piece in one corner. A drawing shows floor all along two sides of the rug as well.
 
 ## Record sheet
 
@@ -50,5 +52,6 @@ Date: ____________
 | 12 | 3.MD.C.7.c | 35 square units | | |
 | 13 | 3.MD.C.5.b, 3.MD.C.7.a | 12 square units, matching fact | | |
 | 14 | 3.MD.C.7.b, 3.MD.C.7.d | 55 square feet | | |
+| 15 | 3.MD.C.7.b, 3.MD.C.7.d | 42 square feet; only a corner piece | | |
 
-**Total Got it:** ______ of 14
+**Total Got it:** ______ of 14 (items 1 to 14)

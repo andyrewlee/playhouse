@@ -10,7 +10,8 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the reason or work the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; whether they show their remainders, line up their multiples and give bounds tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.
-- **Ready to move on:** 9 or more of 11 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Ready to move on:** 9 or more of items 1 to 11 marked Got it, and no lesson with all of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
+- **Item 12 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
@@ -25,6 +26,7 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 9. **Squeezing √2 (8.NS.A.2, MP6).** "Squeeze √2 between two hundredths. Which is it closer to?" **Answer:** 1.41 and 1.42 (1.9881 and 2.0164); closer to 1.41
 10. **Mixed: a repeating decimal near π (8.NS.A.1, 8.NS.A.2).** "Write 3.1414... as a fraction. Is it rational? Is it more or less than π?" **Answer:** 311/99; rational; less than π (3.14141... < 3.14159...)
 11. **Mixed: √40 (8.NS.A.1, 8.NS.A.2).** "Is √40 rational? Between which two tenths is it? Does a calculator display of 6.32455532 prove it is rational?" **Answer:** Irrational; between 6.3 and 6.4; no, the display is rounded
+12. **On your own: between 4 and 5 (8.NS.A.1, 8.NS.A.2).** For your child to work alone, in writing. "A. Write one rational and one irrational number between 4 and 5. Say how you know. B. Which is closer to 4.5: √20 or √21? Show it without a calculator. C. Vi says, 'If you add two irrational numbers, you always get an irrational number.' Find an example that shows Vi is wrong." **Answer:** A: Such as 4.5 and √17. 17 isn't a perfect square, and it is between 16 and 25. B: √20. 4.5 × 4.5 = 20.25, which is much closer to 20 than to 21. (√20 is about 4.47 and √21 about 4.58.) C: Such as √2 + (−√2) = 0, or √5 + (3 − √5) = 3.
 
 ## Record sheet
 
@@ -43,5 +45,6 @@ Date: ____________
 | 9 | g8-m01-l04 | 1.41 and 1.42; closer to 1.41 | | |
 | 10 | g8-m01-l02, g8-m01-l05 | 311/99; less than π | | |
 | 11 | g8-m01-l03, g8-m01-l04 | Irrational; 6.3 and 6.4 | | |
+| 12 | g8-m01-l03, g8-m01-l04 | Such as 4.5 and √17; √20; √2 + (−√2) = 0 | | |
 
-**Total Got it:** ______ of 11
+**Total Got it:** ______ of 11 (items 1 to 11)

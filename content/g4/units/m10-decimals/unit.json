@@ -97,6 +97,14 @@
       "ifNotYet": "Revisit g4-m10-l02, g4-m10-l03 and g4-m10-l05. Build both amounts with dimes and pennies, write each as a decimal and compare. Practice one 'who has more' money story a day for a week. Try the item again in a week.",
       "standards": ["4.NF.C.5", "4.NF.C.6", "4.NF.C.7"],
       "lessons": ["g4-m10-l02", "g4-m10-l03", "g4-m10-l05"]
+    },
+    {
+      "id": "g4-m10-check-m3",
+      "prompt": "For your child to work alone, in writing, with no hints: Uma says, 'There are no decimals between 0.3 and 0.4, because 4 comes right after 3.' A. Show Uma one. B. How many are there with two digits after the decimal point? C. Is 3/10 + 8/100 between them? Write it as a decimal.",
+      "lookFor": "A: Any one, such as 0.35. 0.3 is 0.30 and 0.4 is 0.40, so there is room. B: Nine: 0.31 to 0.39. C: Yes. 30/100 + 8/100 = 38/100 = 0.38.",
+      "ifNotYet": "Revisit g4-m10-l02, g4-m10-l04 and g4-m10-l05. Zoom in on a number line: draw 0.3 to 0.4 as a long line, split it into 10 parts, and name each mark.",
+      "standards": ["4.NF.C.5", "4.NF.C.6", "4.NF.C.7"],
+      "lessons": ["g4-m10-l02", "g4-m10-l04", "g4-m10-l05"]
     }
   ]
 }
