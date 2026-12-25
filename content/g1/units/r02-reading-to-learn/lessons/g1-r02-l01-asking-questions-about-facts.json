@@ -25,7 +25,8 @@
     {"word": "fact", "meaning": "Something true that you can check."},
     {"word": "key detail", "meaning": "An important fact in a text, like what an animal does and why."},
     {"word": "gather", "meaning": "Pick things up and bring them together in one place."},
-    {"word": "bury", "meaning": "Put something in a hole in the ground and cover it up."}
+    {"word": "bury", "meaning": "Put something in a hole in the ground and cover it up."},
+    {"word": "paragraph", "meaning": "A group of sentences about one thing. Each new paragraph starts on a new line."}
   ],
   "prerequisites": ["g1-r01-l01", "g1-r01-l06"],
   "checks": [
