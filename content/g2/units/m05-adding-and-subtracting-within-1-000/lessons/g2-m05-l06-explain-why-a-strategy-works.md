@@ -145,7 +145,7 @@ Turn over a problem card. Each player secretly picks a strategy card, then both 
 
 **You need:** paper, a pencil, sticky notes
 
-Write four wrong answers on separate sheets, each a different kind of mistake: 247 + 135 = 3712, 452 - 128 = 336, 312 + 45 = 762 and 298 + 145 = 300 + 147. Tape them on a wall as exhibits. Your child is the museum guide and writes a sticky note for each one saying what went wrong and the right answer. Then they give a tour to another family member.
+Write four wrong answers on separate sheets, each a different kind of mistake: 247 + 135 = 3712, 452 - 128 = 336, 312 + 45 = 762 and 298 + 145 = 300 + 147. Stand them along a sofa or a shelf as exhibits. Your child is the museum guide and writes a sticky note for each one saying what went wrong and the right answer. Then they give a tour to another family member.
 
 ## Connect to life
 

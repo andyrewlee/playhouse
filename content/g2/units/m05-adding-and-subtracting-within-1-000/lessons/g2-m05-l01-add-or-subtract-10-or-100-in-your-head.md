@@ -14,7 +14,7 @@ About 10 minutes, once.
 
 - Raid the coin jar: about 10 one-dollar bills (or paper slips marked $1), 15 dimes and 10 pennies. If you are short on dimes, cut paper circles and write 10¢ on them.
 - Put 3 dollars, 4 dimes and 5 pennies in a bowl before your child sits down. That is 345 cents.
-- Write these numbers on index cards, one per card: 345, 462, 538, 650, 750, 821, 298, 395, 803, 907.
+- Write these numbers on index cards, one per card: 345, 462, 538, 650, 750, 821, 298, 395, 803, 607.
 - Make eight action cards: two each of +10, -10, +100 and -100.
 - Keep the paper place-value pieces nearby for checking, plus paper and a pencil.
 
