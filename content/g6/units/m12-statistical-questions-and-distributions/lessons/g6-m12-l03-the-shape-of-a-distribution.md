@@ -143,7 +143,7 @@ The pretend computer "learns" from the garden pumpkins without the 31 (8 to 12 p
 4. "In 22, 24, 25, 25, 26, 27, 70, which value is an outlier?" **Answer:** 70
 5. Bonus: "Sketch a distribution that is skewed left and tell what data might make it." **Answer:** For example, ages of people when they first need reading glasses: most in their 40s, a few much younger
 
-**Mastery:** 3 of 4 correct, with a reason for each.
+**Mastery:** 3 of 4 correct, with a reason for each. If not yet, have your child put a finger on the long thin tail before naming anything: the tail gives the skew its name, not the tall side. Play Shape Charades and ask again.
 
 ## Hands-on activities
 

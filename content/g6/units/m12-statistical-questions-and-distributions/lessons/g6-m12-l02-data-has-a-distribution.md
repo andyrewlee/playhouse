@@ -141,7 +141,7 @@ Write what 8 cousins typed into an online form for "How many centimeters did the
 4. "Two data sets both have a center of 10. One goes from 9 to 11, the other from 2 to 18. What is different?" **Answer:** The spread; the second is much more spread out
 5. Bonus: "Make a list of 5 values with a center of 20 and a spread from 10 to 30." **Answer:** For example, 10, 15, 20, 25, 30
 
-**Mastery:** 3 of 4 correct.
+**Mastery:** 3 of 4 correct. If not yet, stack coins on a number line again and ask one thing at a time: "Where is the middle? What are the ends? Where is it tall?" Then play Target Plot and check again.
 
 ## Hands-on activities
 

@@ -146,7 +146,7 @@ The grown-up "runs" a program that says: "range = the last number in the list mi
 4. "The data 3, 4, 4, 5, 25 has a range of 22. Why might that be misleading?" **Answer:** One outlier, 25; the other four values have a range of only 2
 5. Bonus: "A data set has a mean of 20 and a range of 0. What are its values?" **Answer:** Every value is 20
 
-**Mastery:** 3 of 4 correct.
+**Mastery:** 3 of 4 correct. If not yet, put the values in order on a number line and lay a ruler from the first coin to the last: its length is the range. Then cover the 25 and measure again. Play Tight or Wide this week.
 
 ## Hands-on activities
 

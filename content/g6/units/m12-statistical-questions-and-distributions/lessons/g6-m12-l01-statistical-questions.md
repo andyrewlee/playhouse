@@ -144,7 +144,7 @@ Your child draws a paper "app screen" for a family question, such as "How long d
 4. "What data and units would answer 'How far do the people in our family live from where they were born?'" **Answer:** The distance for each person, in miles or kilometers
 5. Bonus: "Write a statistical question about one thing measured over many days." **Answer:** For example, "How many steps did I walk each day last week?"
 
-**Mastery:** 3 of 4 correct, with a reason for each.
+**Mastery:** 3 of 4 correct, with a reason for each. If not yet, ask of each question, "Would we write down one number or a whole list? Would the numbers differ?" Turn one question a day from one to many, play Flip It to Many and ask again.
 
 ## Hands-on activities
 

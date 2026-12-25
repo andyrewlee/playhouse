@@ -141,7 +141,7 @@ Your child draws boxes and arrows: "Start", "Sort the list from least to greates
 4. "Points in 5 games: 2, 3, 3, 4, 18. The mean is 6 and the median is 3. Which better describes a typical game? Why?" **Answer:** The median, because the 18 is an outlier that pulls the mean up
 5. Bonus: "Three values have a mean of 9. Two of them are 4 and 10. What is the third?" **Answer:** 13 (the total is 27)
 
-**Mastery:** 3 of 4 correct.
+**Mastery:** 3 of 4 correct. If not yet, write each value on a sticky note. For the median, line them up in order first. For the mean, share them out over one plate for each value. Then play Level the Stacks.
 
 ## Hands-on activities
 
