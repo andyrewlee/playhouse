@@ -177,7 +177,7 @@ Close the computer and put away the notes and the passage. For the last two ques
 
 **You need:** paper, a pencil, 3 coins for each player, one or two other people if you can get them
 
-Name an invented town, and a problem with its river. Each player takes one job: farmer, fisher, mayor, factory owner or scientist. Everybody writes down one thing that person needs. You have 10 minutes to agree on a plan. Each player spends coins to back ideas on the table, and an idea needs 4 coins to pass. You may trade: "I'll back your fish ladder if you back my clean-up day." At the end, you score 2 if what you wrote down is in the plan, and everybody scores 3 more if the river gets better. So is it worth standing firm?
+Name an invented town, and a problem with its river. Each player takes one job: farmer, fisher, mayor, factory owner or scientist. Everybody writes down one thing that person needs. You have 10 minutes to agree on a plan. Each player spends coins to back ideas on the table, and an idea needs 4 coins to pass. (With only two players, it needs 3, with at least one from each of you.) You may trade: "I'll back your fish ladder if you back my clean-up day." At the end, you score 2 if what you wrote down is in the plan, and everybody scores 3 more if the river gets better. So is it worth standing firm?
 
 ### Drip Race (10 min)
 

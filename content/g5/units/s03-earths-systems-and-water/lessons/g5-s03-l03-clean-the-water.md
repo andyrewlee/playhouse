@@ -74,7 +74,7 @@ About 15 minutes.
 
 **Say:** "Your winner is the one that did best on *what*?"
 
-**Your child:** May choose the one they liked building. Point to the goals: "Show me the number."
+**Your child:** May choose the one they liked building. Point to the goals: "Show me the number." If neither filter passed the word test, that's a true result, and a common one. "Which came closer? What would you change?"
 
 ## Reading passage
 

@@ -177,7 +177,7 @@ The cards and string go back in the box. If your child gets stuck on a predictio
 
 **You need:** the 10 cards, 2 slips of paper, a coin
 
-Lay out the eight cards that are alive. Each player secretly writes down one animal to keep safe. On your turn, remove any one card. Then check the web together: any animal with nothing left to eat goes out as well. Once in the game, instead of taking a turn, you may flip the coin. On heads, you put one card back. If your secret animal goes out, you say so, and the other player wins. Will you cut off the other player's food, and risk giving away who you are?
+Lay out the eight cards that are alive. Each player secretly writes down one animal to keep safe. On your turn, remove any one card. Then check the web together: any animal with nothing left to eat goes out as well. Once in the game, instead of taking a turn, you may flip the coin. On heads, you put one card back. If your secret animal goes out, you say so, and the other player wins. If both go out at once, whoever took the last card loses. Will you cut off the other player's food, and risk giving away who you are?
 
 ### Lunch Web (10 min)
 

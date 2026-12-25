@@ -179,7 +179,7 @@ Pour the salt water down the drain and cover the graphs. Your child will need a 
 
 **You need:** 20 slips of paper, a die, 10 beans for each player
 
-Write *ocean* on 10 slips, *ice* on 5, *groundwater* on 3, *river* on 1 and *lake* on 1. Mix them face down. Each player starts with 10 beans of thirst to get rid of. On your turn, take one slip. *Lake* or *river*: roll the die and get rid of that many beans. *Groundwater*: decide how much to pump, from 1 to 6. If you pump more than 3, the slip is used up and goes out of the game; otherwise it goes back. *Ice* and *ocean*: you can't use it, so put it back. Whoever gets rid of all their beans first wins. Afterward, talk about it: "What happened to the groundwater when we were both in a hurry?"
+Write *ocean* on 10 slips, *ice* on 5, *groundwater* on 3, *river* on 1 and *lake* on 1. Mix them face down. Each player starts with 10 beans of thirst to get rid of. On your turn, take one slip. *Lake* or *river*: roll the die, get rid of that many beans, and put the slip back. *Groundwater*: decide how much to pump, from 1 to 6. If you pump more than 3, the slip is used up and goes out of the game; otherwise it goes back. *Ice* and *ocean*: you can't use it, so put it back. Whoever gets rid of all their beans first wins. Afterward, talk about it: "What happened to the groundwater when we were both in a hurry?"
 
 ### Jar Well (10 min)
 
