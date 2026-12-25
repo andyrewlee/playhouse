@@ -83,7 +83,7 @@ Some octopuses make homes, called dens, in empty shells or between rocks. So an 
 
 **Say:** "Did that make sense? When something sounds wrong, good readers go back, look at the word again and try a word that fits. Record can be said two ways. Here it tells what scientists do, so which way do we say it? Now, what does camouflage mean? Which words around it help?"
 
-**Your child:** "Squirts, not squares. And re-CORD, because they're doing it." For camouflage, many guess "a green army pattern". Say "That's one kind. What does this article say it means?" and have them read the sentence before it.
+**Your child:** "Squirts, not squares. And re-CORD, because they're doing it." For camouflage, many guess "a green army pattern". Say "That's one kind. What does this article say it means?" and have them read that sentence and the one before it.
 
 ### Step 5. Prove: build the answer from the flags (6 min)
 

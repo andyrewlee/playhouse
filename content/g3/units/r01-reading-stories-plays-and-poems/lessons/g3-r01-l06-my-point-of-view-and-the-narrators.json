@@ -97,8 +97,8 @@
         "say": "How does the narrator see Ben at the start?",
         "options": [
           {"text": "As a brother who ruins everything"},
-          {"text": "As a helper who saves the day"},
-          {"text": "As a great scientist"}
+          {"text": "As a baby who doesn't know any better"},
+          {"text": "As a kind boy who is trying to help"}
         ],
         "answer": 0,
         "hints": [
@@ -145,7 +145,7 @@
         "options": [
           {"text": "Ivy is angrier than ever."},
           {"text": "Ivy's view of Ben is starting to soften."},
-          {"text": "Ivy forgot what happened."}
+          {"text": "Ivy thinks Ben never does anything wrong now."}
         ],
         "answer": 1,
         "hints": [

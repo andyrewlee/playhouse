@@ -82,7 +82,7 @@
       {
         "type": "choose",
         "say": "Max read: The octopus squared a cloud of ink. What tells Max he read a word wrong?",
-        "options": [{"text": "There is a period at the end."}, {"text": "Octopus is a long word."}, {"text": "The sentence doesn't make sense."}],
+        "options": [{"text": "He had to read it slowly."}, {"text": "Octopus is a long word."}, {"text": "The sentence doesn't make sense."}],
         "answer": 2,
         "hints": ["Read the sentence again. Can an octopus square a cloud?", "A good reader listens to what they read. When it sounds strange, that is the clue."]
       },
@@ -110,7 +110,7 @@
       {
         "type": "choose",
         "say": "You finish a part of the article, but you can't say what it was about. What should you do?",
-        "options": [{"text": "read the next part faster"}, {"text": "close the book"}, {"text": "reread the part slowly"}],
+        "options": [{"text": "read the next part faster"}, {"text": "guess from the heading"}, {"text": "reread the part slowly"}],
         "answer": 2,
         "hints": ["If you missed something, will reading on help you find it?", "Good readers go back. Which choice goes back?"]
       },

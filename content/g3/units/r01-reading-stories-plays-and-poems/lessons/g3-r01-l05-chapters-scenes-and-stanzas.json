@@ -123,7 +123,7 @@
         "say": "How does Scene 2 build on Scene 1?",
         "options": [
           {"text": "It shows what happens because Noah forgot the yeast."},
-          {"text": "It starts a brand new story in a different town."},
+          {"text": "It moves to a new place and starts a new story."},
           {"text": "It tells Scene 1 again in the same words."}
         ],
         "answer": 0,
@@ -167,7 +167,7 @@
         "say": "If you were writing the next scene of the play, which one would build best on Scene 2?",
         "options": [
           {"text": "Scene 3: At the picnic, everyone tries the flatbread pizzas."},
-          {"text": "Scene 3: Kira goes to the moon."},
+          {"text": "Scene 3: A week later, Kira gets a new bike."},
           {"text": "Scene 3: Noah and Aunt Bea start Scene 1 over again."}
         ],
         "answer": 0,

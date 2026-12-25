@@ -15,7 +15,7 @@ About 10 minutes.
 - 7 suffix cards (half index cards): ful, less, ness, ly, er, or, y. On the back, write the meaning: full of, without, being, in a way, a person who, a person who, full of or having.
 - Base word cards: care, help, hope, fear, kind, dark, sad, quick, brave, sail, act, visit, rain, dirt, happy, easy, play, teach. Add the un card from lesson 1.
 - Write helpful, helpless, helper and hello on four cards.
-- Cut 8 strips of paper about the width of a ruler, for the word tower. Have tape, a pencil with an eraser, and two colors of crayon.
+- Cut 10 strips of paper about the width of a ruler, for the word tower (more if you'll play Word family towers). Have tape, a pencil with an eraser, and two colors of crayon.
 
 ## Questions to ask
 

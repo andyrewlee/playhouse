@@ -139,8 +139,8 @@
         "type": "choose",
         "say": "What is the central message of How Tortoise Got His Cracked Shell?",
         "options": [
-          {"text": "Birds are better than tortoises."},
-          {"text": "It is fun to go to a feast in the sky."},
+          {"text": "Tortoise's shell cracked when he landed."},
+          {"text": "Always be kind to animals."},
           {"text": "Greed and tricks can come back to hurt you."}
         ],
         "answer": 2,
@@ -156,7 +156,7 @@
         "options": [
           {"text": "Midas turned a twig and a stone into gold."},
           {"text": "His bread and his water turned to gold, so he could not eat or drink."},
-          {"text": "Midas lived in a great palace."}
+          {"text": "Midas loved gold more than anything."}
         ],
         "answer": 1,
         "hints": [

@@ -117,7 +117,7 @@ Everyone in the play ran. A few people in the audience jumped. And Lena, for the
 
 **Say:** "Poems have a rhythm, like a train on its track. But a line break isn't always a stop. If the sentence keeps going, your voice keeps going too. Where does the first sentence end?"
 
-**Your child:** Most stop hard after "yawn". Read it their way, then the right way: "Which one sounds like it makes sense?" "It ends at stills." Then: "How should the owl's question sound?" ("Going up at the end.")
+**Your child:** Most stop hard after "yawn". Read it their way, then the right way: "Which one sounds like it makes sense?" "It ends at stills." Then: "How should the owl's question sound?" ("Curious, like it really wants to know.")
 
 ### Step 5. Time it: the first bar on the chart (8 min)
 
@@ -143,7 +143,7 @@ Your child does these tasks in order. Read each one aloud to your child.
 8. Tell what The Night Train is about, from the start of the trip to the end.
 9. Perform The Night Train at bedtime for someone at home, or on a video call with a grandparent.
 
-**Answer key:** 1. any smooth practice reading 2. slashes after "track" and after "hills", or at the commas; an arrow after "yawn" (the sentence runs on to "and a windmill turns and stills") 3. a rising, curious voice, maybe a hooting one 4. warm on "Nice", then teasing on the question, with the voice going up at the end 5. any honest count 6. usually higher than reading 2; any growth counts 7. answers will vary, such as knowing the words or practicing Lena's voices 8. a night train travels through hills, past farms, through a tunnel and along a river, and stops at a quiet town where it says good night 9. smooth, with rhythm and expression
+**Answer key:** 1. any smooth practice reading 2. slashes after "track" and after "hills", or at the commas; an arrow after "yawn" (the sentence runs on to "and a windmill turns and stills") 3. a curious, asking voice, maybe a hooting one 4. warm on "Nice", then teasing on the question, with the voice going up at the end 5. any honest count 6. usually higher than reading 2; any growth counts 7. answers will vary, such as knowing the words or practicing Lena's voices 8. a night train travels through hills, past farms, through a tunnel and along a river, and stops at a quiet town where it says good night 9. smooth, with rhythm and expression
 
 In the app, your child reads each line on the screen aloud the way it should sound before choosing.
 

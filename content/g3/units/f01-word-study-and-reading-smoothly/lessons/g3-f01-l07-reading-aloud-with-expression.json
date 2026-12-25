@@ -35,7 +35,7 @@
     {
       "id": "g3-f01-l07-c2",
       "prompt": "Your child reads The Night Train aloud. Then ask: 'What is the poem about? How did you decide how to read the owl's line?'",
-      "lookFor": "Your child reads with the poem's rhythm, carries on where a sentence runs on to the next line, and reads the owl's question with a rising voice. Your child says the poem is about a train's trip through the night until it gets home, and links the voice to the meaning.",
+      "lookFor": "Your child reads with the poem's rhythm, carries on where a sentence runs on to the next line, and reads the owl's question in a curious, asking voice. Your child says the poem is about a train's trip through the night until it gets home, and links the voice to the meaning.",
       "ifNotYet": "Clap the rhythm of one stanza together, then read it with the claps. Draw an arrow at the end of each line where the sentence keeps going. Practice one stanza a day.",
       "standards": ["RF.3.4.b", "RF.3.4.a"],
       "milestone": "Secure: read with rhythm and expression, and the poem told back correctly."
@@ -89,10 +89,10 @@
       },
       {
         "type": "choose",
-        "say": "The owl asks: Who's that rushing by? How should your voice sound at the end?",
-        "options": [{"text": "it goes up, like a question"}, {"text": "it gets very loud"}, {"text": "it stops in the middle"}],
+        "say": "The owl asks: Who's that rushing by? How should your voice sound?",
+        "options": [{"text": "curious, like you really want to know"}, {"text": "flat, like reading a list"}, {"text": "angry and very loud"}],
         "answer": 0,
-        "hints": ["What end mark is after by?", "Ask someone a question out loud. Listen to your voice at the end."]
+        "hints": ["What end mark is after by?", "The owl hears a train and wonders what it is. Ask someone, Who's that? How does your voice sound when you want the answer?"]
       },
       {
         "type": "sort",
@@ -118,7 +118,7 @@
       {
         "type": "choose",
         "say": "Lena's dad asked her, What is your character feeling? Why did that help Lena read her line?",
-        "options": [{"text": "It made the line shorter."}, {"text": "She knew how to make her voice sound."}, {"text": "She learned new words."}],
+        "options": [{"text": "It helped her remember the words."}, {"text": "She knew how to make her voice sound."}, {"text": "She learned new words."}],
         "answer": 1,
         "hints": ["After she knew her character was scared, what did Lena change?", "Lena's words stayed the same. What changed was how she said them. Which choice is about that?"]
       },

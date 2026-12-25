@@ -12,7 +12,7 @@
   "materials": [
     "The base word cards and the un card from lesson 1",
     "Index cards for suffix cards and new base word cards, about 30",
-    "Paper strips, about 8",
+    "Paper strips, about 10, plus more for the tower game",
     "Tape",
     "A pencil with an eraser",
     "Two colors of crayon"
@@ -104,7 +104,7 @@
       {
         "type": "choose",
         "say": "Read the word happiness. What is its base word?",
-        "options": [{"text": "happen"}, {"text": "happy"}, {"text": "hip"}],
+        "options": [{"text": "happen"}, {"text": "happy"}, {"text": "happi"}],
         "answer": 1,
         "hints": ["Take off the suffix ness. What letters are left?", "Before a suffix, a y at the end of a word often changes to i. Change the i back to y."]
       },
