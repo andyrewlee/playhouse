@@ -80,7 +80,7 @@
       {
         "type": "show",
         "say": "Some books tell stories. Some books give information, true facts about real things.",
-        "show": [{"picture": "frog", "text": "Story"}, {"picture": "frog", "text": "Information"}]
+        "show": [{"picture": "unicorn", "text": "Story"}, {"picture": "frog", "text": "Information"}]
       },
       {
         "type": "sort",

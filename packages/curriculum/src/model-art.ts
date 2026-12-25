@@ -258,6 +258,9 @@ export function modelArt(m: Model, spare?: { rows: number; columns: number }): M
 			const y = LINE.y + (m.xs ? Math.max(0, ...m.xs) * 13 - 12 : 0)
 			const prims: Prim[] = [line(LINE.x - 9, y, LINE.w - LINE.x + 9, y, 2.5)]
 			const texts: ModelText[] = []
+			// a fraction too wide for its place beside the last one goes on a second row
+			let taken = -Infinity
+			let low = false
 			for (let i = 0; i <= ticks; i++) {
 				const whole = i % parts === 0
 				const value = m.from + i / parts
@@ -267,7 +270,14 @@ export function modelArt(m: Model, spare?: { rows: number; columns: number }): M
 					if (i !== ticks || units % every === 0 || every < units)
 						texts.push({ x, y: y + 22, size: 12, text: String(value) })
 				if (!m.xs) continue
-				if (!whole && m.xs[i]) texts.push({ x, y: y + 21, size: 9, text: markName(m, i) })
+				if (whole || m.xs[i]) {
+					const text = markName(m, i)
+					const half = (text.length * (whole ? 7 : 5)) / 2
+					const second = !whole && x - half < taken + 3
+					if (!whole) texts.push({ x, y: y + (second ? 32 : 21), size: 9, text })
+					if (second) low = true
+					else taken = x + half
+				}
 				for (let n = 0; n < (m.xs[i] ?? 0); n++) {
 					const at = y - 16 - n * 13
 					prims.push(
@@ -277,7 +287,7 @@ export function modelArt(m: Model, spare?: { rows: number; columns: number }): M
 				}
 			}
 			if (!m.xs) prims.push(dot(onLine(m, m.point), y, 5.5, "red"))
-			return { w: LINE.w, h: LINE.h + y - LINE.y, prims, texts }
+			return { w: LINE.w, h: LINE.h + y - LINE.y + (low ? 10 : 0), prims, texts }
 		}
 		case "array": {
 			const rows = Math.max(m.rows, spare?.rows ?? 0)

@@ -740,6 +740,10 @@
 		height: auto;
 		max-height: 34vh;
 	}
+	/* A graph to read above one to work on leaves room for the work, Done and Help. */
+	.sp:has(.sp-model) .sp-look .pic > .pic-model {
+		max-height: 22vh;
+	}
 	/* The one short line a screen teaches is the biggest thing on it. */
 	.sp .sp-show-one :is(.pic-text, .pic-word) {
 		font-size: clamp(1.7rem, 6vw, 3.4rem);
@@ -934,6 +938,13 @@
 		.sp-bin {
 			flex-basis: 130px;
 			min-height: calc(var(--tap) * 1.5);
+		}
+		.sp-bins:has(> :nth-child(3):last-child) {
+			gap: 8px;
+			.sp-bin {
+				flex-basis: 96px;
+				padding-inline: 4px;
+			}
 		}
 	}
 	.sp-bin > .pic {
@@ -1840,6 +1851,31 @@
 	width: calc(var(--tap) * 1.1);
 	display: grid;
 	place-items: center;
+}
+/* On a phone or a low window the robot is smaller, so both boxes and Help stay in sight. */
+@media (max-width: 480px), (max-height: 800px) {
+	.sp-robot {
+		gap: 10px;
+		.sp-robot-head {
+			flex-wrap: nowrap;
+		}
+		.sp-robot-pic {
+			flex: none;
+			width: 64px;
+		}
+		.sp-robot-item {
+			width: var(--tap);
+			height: var(--tap);
+		}
+		.sp-bin {
+			min-height: var(--tap);
+			gap: 4px;
+		}
+		.sp-bin > .pic {
+			width: 64px;
+			height: 64px;
+		}
+	}
 }
 .sp-bubble {
 	margin: 0;
