@@ -149,7 +149,7 @@ Use the mini-book and the app page. Read each item aloud. Your child shows you w
 
 - Use two features a day: contents and headings on Day 1, the glossary and the app page on Day 2.
 - Color code: trace each heading and its line on the contents in the same crayon color.
-- Your child finds the heading, and you read the paragraph aloud together.
+- If they can't read the headings yet, draw a small picture beside each one, and the same picture on its line in the contents: a bowl, a ball, a brush, a heart. They match pictures and page numbers, you read the paragraph aloud, and the timer stays off.
 
 ## If your child is ready for more
 

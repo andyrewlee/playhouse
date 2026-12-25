@@ -159,7 +159,7 @@ You are a robot that does exactly what it is told. Your child reads the program 
 ## Quick check
 
 1. "What is the author's point in Wash Your Hands!?" **Answer:** Always wash your hands before you eat.
-2. "Tell me two reasons the author gives." **Answer:** Any two: hands touch lots of things and pick up germs; germs are too small to see; some germs can make you sick if they get into your mouth.
+2. "Tell me two reasons the author gives." **Answer:** Any two: hands touch lots of things and pick up germs; germs are too small to see; some germs can make you sick if they get into your mouth. "Soap and water wash germs away" counts too.
 3. "How are the two texts the same?" **Answer:** Both are about washing hands, and both say soap and water.
 4. "A sign at the pool says 'Walk, don't run: the floor is wet and slippery.' What is the point, and what is the reason?" **Answer:** Point: walk, don't run. Reason: the floor is wet and slippery.
 

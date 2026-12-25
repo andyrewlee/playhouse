@@ -2,11 +2,12 @@
 
 ## How to run the check
 
-Do the check after lesson 7, over one or two sittings of about 15 minutes. Sit side by side and call it a reading game, not a test.
+Do the check after lesson 7, over two sittings of about 20 minutes: items 1 to 10 on one day, then read both texts again and do items 11 to 20 and the mixed items on another. Sit side by side and call it a reading game, not a test.
 
 - **Before you start:** read All About Snails and How to Watch a Snail (below) yourself. Copy All About Snails with its contents, headings, bold words and glossary, the way you made the dog mini-book. Draw the check picture on a sheet of paper: a snail on a green leaf, with a brown shell that has darker stripes curling round it; four feelers on its head, the two long ones with a black dot (an eye) on each tip; a shiny line of slime trailing behind it; a few raindrops on the leaf.
 - **Read together first:** read All About Snails aloud to your child once, showing the picture. Read How to Watch a Snail aloud before item 9. Your child reads parts themselves only in items 10 and 20.
 - **Ask each item once.** You may repeat it once. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.
+- **If your child isn't reading much yet:** for "show me the words", read the part again slowly and let them stop you at the right place. That counts as Got it. For items 2, 13 and M1, read the contents and headings aloud when they point. In items 10 and 20, read a line and let them read it back with a finger under the words, and mark With help.
 - **Don't say "wrong".** Say "Thanks!" or "Nice thinking!" after each answer.
 - **Scoring:** each item is Got it (right without help), With help, or Not yet. When your child reads aloud in items 10 and 20, help with a few words still counts as Got it, and so does a word they get stuck on or repeat but say right in the end. A standard is secure when both its items are Got it. The two mixed items at the end (M1 and M2) put two skills together; they show whether your child can use the skills at once, and they don't count toward any one standard.
 - **Stop rule:** stop as soon as your child is tired or upset, and finish another day. The scores still count.

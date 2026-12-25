@@ -142,7 +142,7 @@ Lay the cards in a row as a "program" with two bugs: swap the flower and the gre
 
 - **Listing steps without linking them ("seed, vine, flower").** Use the yarn rule all week: no yarn, and no next card, until the link is said with a connector.
 - **Mixing up because and so.** Lay two cards down and say it both ways while pointing: "Bees carried pollen (point left), so a pumpkin grew (point right). A pumpkin grew (right) because bees carried pollen (left)." Because points back to the reason; so points ahead to what happened.
-- **Thinking "then" means "made it happen".** Ask "The pumpkin turned orange, then we picked it. Did turning orange make us pick it? The rain fell, then the seed sprouted. Did the rain help?" Some links are only order; some are cause.
+- **Thinking "then" means "made it happen".** Ask "The seed sprouted, then a truck drove by. Did the sprout make the truck come? The rain fell, then the seed sprouted. Did the rain help?" Some links are only order; some are cause.
 - **Putting the pumpkin before the flower.** Reread "at the bottom of a flower", and if you can, look at a squash flower at a market or in a garden.
 
 ## Quick check
