@@ -35,8 +35,15 @@ describe.each(LEVELS)("%s", (level) => {
 	math.steps.forEach((s, i) => {
 		if (s.lessonId) taught.set(s.lessonId, Math.floor(i / math.perWeek) + 1)
 	})
+	/** The math lessons of the year before, all of them taught. */
+	const levels = (course as unknown as Course).levels
+	const lastYear = new Set(
+		levels[levels.findIndex((l) => l.id === level) - 1]!.units.flatMap((u) =>
+			u.lessons.flatMap((l) => (l.strand === "math" ? l.id : [])),
+		),
+	)
 
-	test("36 weeks of mixed math, each from lessons already taught, and every sum is right", () => {
+	test("36 weeks of mixed math, each from lessons already taught, two from the year before, and every sum is right", () => {
 		const mix = read(MixSchema, "mix", level)
 		expect(mix).toBeDefined()
 		expect(mix!.weeks).toHaveLength(36)
@@ -49,9 +56,11 @@ describe.each(LEVELS)("%s", (level) => {
 			if (w.problems.length < least) bad.push(`week ${week}: ${w.problems.length} problems`)
 			if (week > 3 && new Set(w.problems.map((p) => p.from.slice(0, 6))).size < 2)
 				bad.push(`week ${week}: one unit only`)
+			let old = 0
 			for (const p of w.problems) {
 				const at = `week ${week}, ${p.ask}`
-				if (!taught.has(p.from)) bad.push(`${at}: no lesson ${p.from}`)
+				if (lastYear.has(p.from)) old++
+				else if (!taught.has(p.from)) bad.push(`${at}: no lesson ${p.from}`)
 				else if (taught.get(p.from)! > week) bad.push(`${at}: ${p.from} is not taught yet`)
 				if (asked.has(p.ask)) bad.push(`${at}: asked twice`)
 				asked.add(p.ask)
@@ -61,6 +70,7 @@ describe.each(LEVELS)("%s", (level) => {
 					if (Math.abs(work(sum!) - work(value!)) > 1e-6) bad.push(`${at}: ${p.check}`)
 				}
 			}
+			if (old !== 2) bad.push(`week ${week}: ${old} from the year before`)
 			const checked = w.problems.filter((p) => p.check).length
 			if (checked * 2 < w.problems.length) bad.push(`week ${week}: only ${checked} sums to check`)
 		})

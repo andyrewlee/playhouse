@@ -4,11 +4,11 @@
 		{
 			"problems": [
 				{
-					"ask": "A sloth crosses 3/5 of a yard of branch in 1/10 of a minute. What is its speed in yards per minute?",
-					"answer": "6 yards per minute",
-					"from": "g7-m01-l01",
-					"how": "3/5 ÷ 1/10 = 3/5 × 10.",
-					"check": "(3/5)/(1/10) = 6"
+					"ask": "Divide: (3/4) ÷ (2/5) = ?",
+					"answer": "15/8, or 1 7/8",
+					"from": "g6-m03-l04",
+					"how": "3/4 × 5/2.",
+					"check": "3/4/(2/5) = 1.875"
 				},
 				{
 					"ask": "A graph shows the points (0, 0), (2, 3), (4, 6) and (6, 9). Is it a proportional relationship?",
@@ -46,10 +46,10 @@
 					"check": "(4+3*2)/2 = 5"
 				},
 				{
-					"ask": "Always, sometimes or never true: \"If y goes up by the same amount each time x goes up by 1, then y is proportional to x.\"",
-					"answer": "Sometimes. y = 3x works. y = 3x + 2 also goes up by 3 each time, but y ÷ x isn't the same in every row.",
-					"from": "g7-m01-l02",
-					"how": "Try one table that starts at (0, 0) and one that starts somewhere else, then divide y by x."
+					"ask": "A car goes 150 miles on 6 gallons of gas. How many miles is that per gallon?",
+					"answer": "25 miles per gallon",
+					"from": "g6-m01-l02",
+					"check": "150/6 = 25"
 				},
 				{
 					"ask": "Lola works out (3/4) ÷ (1/2) and gets 3/8. Without dividing, how can you tell that 3/8 is wrong? Then give the right answer.",
@@ -160,17 +160,17 @@
 					"how": "x/4 is the same as (1/4)x, so k is 1/4."
 				},
 				{
-					"ask": "Make up a table with three rows that is NOT proportional, but where the first two rows look proportional. Explain why it fails.",
-					"answer": "Any table where two rows share y ÷ x and the third doesn't, such as x 1, 2, 3 and y 5, 10, 16.",
-					"from": "g7-m01-l02",
-					"how": "This shows why you check every row: 5, 5 and then 16 ÷ 3, which is about 5.3."
+					"ask": "What is 35% of 80?",
+					"answer": "28",
+					"from": "g6-m02-l02",
+					"check": "0.35*80 = 28"
 				},
 				{
-					"ask": "Always, sometimes or never: \"When you divide a positive number by a fraction between 0 and 1, the answer is bigger than the number you started with.\" Explain.",
-					"answer": "Always. You are counting how many small pieces fit, and more than one fits in every whole.",
-					"from": "g7-m01-l01",
-					"how": "Try 3 ÷ 1/2 = 6 and 1/4 ÷ 2/3 = 3/8. Both answers are bigger than the first number.",
-					"check": "(1/4)/(2/3) = 3/8"
+					"ask": "Put these in order from least to greatest: −3, 2, −5, 0.",
+					"answer": "−5, −3, 0, 2",
+					"from": "g6-m06-l04",
+					"how": "−5 is the furthest to the left.",
+					"check": "-3-(-5) = 2"
 				},
 				{
 					"ask": "A hummingbird feeder uses 1/4 cup of sugar for each cup of water. With water as x and sugar as y, what is k? What is k if you switch them?",
@@ -289,17 +289,16 @@
 		{
 			"problems": [
 				{
-					"ask": "Trail mix A costs $3 for 3/4 pound. Trail mix B costs $2.50 for 1/2 pound. Which is cheaper per pound, and by how much?",
-					"answer": "Mix A, by $1 per pound",
-					"from": "g7-m01-l01",
-					"how": "A: 3 ÷ 3/4 = $4. B: 2.50 ÷ 1/2 = $5.",
-					"check": "2.5/0.5-3/0.75 = 1"
+					"ask": "Paint is mixed with 2 parts blue to 5 parts white. How much white goes with 8 cups of blue?",
+					"answer": "20 cups",
+					"from": "g6-m01-l03",
+					"check": "8/2*5 = 20"
 				},
 				{
-					"ask": "Always, sometimes or never: \"The graph of a proportional relationship goes through (0, 0).\" Explain.",
-					"answer": "Always. y = kx, so when x is 0, y is k × 0 = 0.",
-					"from": "g7-m01-l02",
-					"how": "Think of any price per pound: 0 pounds cost $0."
+					"ask": "Divide: 9,072 ÷ 36 = ?",
+					"answer": "252",
+					"from": "g6-m04-l02",
+					"check": "9072/36 = 252"
 				},
 				{
 					"ask": "A proportional graph of pounds of cherries (x) and dollars (y) goes through (4, 18). Is (7, 31.5) on the same line?",
@@ -438,11 +437,10 @@
 					"check": "18.5*1.06 = 19.61"
 				},
 				{
-					"ask": "A leaky boat takes in 2/3 of a gallon of water every 1/9 hour. How many gallons is that per hour?",
-					"answer": "6 gallons per hour",
-					"from": "g7-m01-l01",
-					"how": "2/3 × 9.",
-					"check": "(2/3)/(1/9) = 6"
+					"ask": "Solve x + 17 = 42.",
+					"answer": "x = 25",
+					"from": "g6-m09-l03",
+					"check": "42-17 = 25"
 				},
 				{
 					"ask": "Baba's tea mix has k = 3/2 cups of milk per cup of tea. What is the constant in cups of tea per cup of milk?",
@@ -487,11 +485,11 @@
 					"check": "0.7*340 = 238"
 				},
 				{
-					"ask": "The first 3 miles of a scooter ride cost $6. Every ride has a $1.50 unlocking fee inside that price. Is the cost proportional to the miles?",
-					"answer": "No. A ride of 0 miles would already cost $1.50, so the graph doesn't go through (0, 0).",
-					"from": "g7-m01-l02",
-					"how": "3 miles cost $1.50 + $4.50, so the miles alone are $1.50 each. 6 miles would cost $10.50, not $12.",
-					"check": "1.5+1.5*6 = 10.5"
+					"ask": "What is the absolute value of −14? What is it for 9?",
+					"answer": "14 and 9",
+					"from": "g6-m06-l05",
+					"how": "How far each one is from 0.",
+					"check": "14-9 = 5"
 				},
 				{
 					"ask": "54 is what percent of 72?",
@@ -589,11 +587,10 @@
 					"check": "9/0.45 = 20"
 				},
 				{
-					"ask": "A bread machine uses 5/6 cup of water for 1 1/4 loaves. How much water is that per loaf?",
-					"answer": "2/3 cup",
-					"from": "g7-m01-l01",
-					"how": "5/6 ÷ 5/4 = 5/6 × 4/5 = 20/30.",
-					"check": "(5/6)/1.25 = 2/3"
+					"ask": "Write 6(x + 4) without parentheses.",
+					"answer": "6x + 24",
+					"from": "g6-m08-l06",
+					"check": "6*(2+4) = 6*2+24"
 				},
 				{
 					"ask": "Make up a story for y = 12x. Say what x, y and 12 mean, and use it to answer one question.",
@@ -610,11 +607,11 @@
 					"check": "(14-8)/8 = 0.75"
 				},
 				{
-					"ask": "Tell whether the points (0, 0), (3, 4.5) and (10, 15) could be from a proportional relationship.",
-					"answer": "Yes. y ÷ x is 1.5 for both points, and (0, 0) is there.",
-					"from": "g7-m01-l02",
-					"how": "4.5 ÷ 3 and 15 ÷ 10.",
-					"check": "4.5/3 = 15/10"
+					"ask": "12 is 40% of what number?",
+					"answer": "30",
+					"from": "g6-m02-l03",
+					"how": "10% is 3, so 100% is 30.",
+					"check": "12/0.4 = 30"
 				},
 				{
 					"ask": "A store pays $24 for a lamp and marks it up 65%. What is the price?",
@@ -732,11 +729,10 @@
 					"check": "52*1.25 = 65"
 				},
 				{
-					"ask": "Does this table show a proportional relationship: x 3, 5, 9 and y 7.5, 12.5, 21? If not, change one number so it does.",
-					"answer": "No: 7.5 ÷ 3 and 12.5 ÷ 5 are 2.5, but 21 ÷ 9 isn't. Change 21 to 22.5.",
-					"from": "g7-m01-l02",
-					"how": "2.5 × 9 = 22.5.",
-					"check": "2.5*9 = 22.5"
+					"ask": "Subtract: 30.2 − 8.756 = ?",
+					"answer": "21.444",
+					"from": "g6-m04-l03",
+					"check": "30.2-8.756 = 21.444"
 				},
 				{
 					"ask": "After a 12% increase, a stadium holds 56,000 people. How many did it hold before?",
@@ -759,11 +755,10 @@
 					"check": "100/80 = 1.25"
 				},
 				{
-					"ask": "Work out (9/10) ÷ (3/5).",
-					"answer": "1 1/2",
-					"from": "g7-m01-l01",
-					"how": "9/10 × 5/3 = 45/30.",
-					"check": "0.9/0.6 = 1.5"
+					"ask": "What is the greatest common factor of 36 and 60?",
+					"answer": "12",
+					"from": "g6-m05-l02",
+					"check": "36/12+60/12 = 8"
 				},
 				{
 					"ask": "A phone costs $0 to set up and $0.08 per minute to call abroad. Is the cost proportional to the minutes?",
@@ -889,11 +884,11 @@
 					"check": "34/8 = 4.25"
 				},
 				{
-					"ask": "In a basketball game, Malik made 9 of 24 shots. What percent is that? How many more in a row must he make to reach 50%?",
-					"answer": "37.5%; 6 more in a row",
-					"from": "g7-m02-l01",
-					"how": "9 ÷ 24 = 0.375. After 6 more makes he has 15 of 30.",
-					"check": "(9+6)/(24+6) = 0.5"
+					"ask": "How far apart are (−3, 4) and (5, 4)?",
+					"answer": "8 units",
+					"from": "g6-m07-l04",
+					"how": "3 units to the y-axis and 5 more.",
+					"check": "3+5 = 8"
 				},
 				{
 					"ask": "A bank account is at −25 dollars. Then 25 dollars is put in, and 8 dollars is spent. What is the balance?",
@@ -910,11 +905,10 @@
 					"check": "94.5/3/900 = 0.035"
 				},
 				{
-					"ask": "A proportional graph shows hours on the x-axis and centimeters of snow on the y-axis. It goes through (6, 9). How much snow falls in 1 hour, and which point shows it?",
-					"answer": "1.5 cm; the point (1, 1.5)",
-					"from": "g7-m01-l05",
-					"how": "9 ÷ 6.",
-					"check": "9/6 = 1.5"
+					"ask": "Solve 7n = 91.",
+					"answer": "n = 13",
+					"from": "g6-m09-l04",
+					"check": "91/7 = 13"
 				},
 				{
 					"ask": "From 16 to 10, what is the percent decrease?",
@@ -1019,11 +1013,10 @@
 					"check": "60/2.4 = 25"
 				},
 				{
-					"ask": "Chidi borrows $300 at 5% simple interest a year and pays it back after 8 months. How much interest is that?",
-					"answer": "$10",
-					"from": "g7-m02-l05",
-					"how": "8 months is 8/12 of a year: 300 × 0.05 × 2/3.",
-					"check": "300*0.05*8/12 = 10"
+					"ask": "A triangle has a base of 14 cm and a height of 9 cm. What is its area?",
+					"answer": "63 square centimeters",
+					"from": "g6-m11-l02",
+					"check": "14*9/2 = 63"
 				},
 				{
 					"ask": "Dilnoza says 3 − (−4) = −1. What is the mistake, and what is the right answer?",
@@ -1033,11 +1026,11 @@
 					"check": "3-(-4) = 7"
 				},
 				{
-					"ask": "After 15% off, a pair of goggles costs $20.40. What was the original price?",
-					"answer": "$24",
-					"from": "g7-m02-l03",
-					"how": "20.40 ÷ 0.85.",
-					"check": "20.4/0.85 = 24"
+					"ask": "Six oranges cost $4.50. At that price, how much do 10 cost?",
+					"answer": "$7.50",
+					"from": "g6-m01-l05",
+					"how": "75 cents each.",
+					"check": "4.5/6*10 = 7.5"
 				},
 				{
 					"ask": "An atom has 11 protons (+1 each) and 10 electrons (−1 each). What is its charge?",
@@ -1199,11 +1192,11 @@
 					"check": "30*2*0.5 = 30"
 				},
 				{
-					"ask": "A printer makes 7/10 of a poster in 1/5 of a minute. How many posters per minute?",
-					"answer": "3 1/2 posters per minute",
-					"from": "g7-m01-l01",
-					"how": "7/10 × 5.",
-					"check": "0.7/0.2 = 3.5"
+					"ask": "Find 5 + 2 × 3².",
+					"answer": "23",
+					"from": "g6-m08-l02",
+					"how": "The exponent first, then times, then plus.",
+					"check": "5+2*3**2 = 23"
 				},
 				{
 					"ask": "Always, sometimes or never: \"The sum of two negative numbers is less than each of them.\" Explain.",
@@ -1213,11 +1206,10 @@
 					"check": "-1.5-0.5 = -2"
 				},
 				{
-					"ask": "A choir has 32 singers and 12 of them sing alto. What percent sing alto?",
-					"answer": "37.5%",
-					"from": "g7-m02-l01",
-					"how": "12 ÷ 32.",
-					"check": "12/32 = 0.375"
+					"ask": "Write 9/20 as a percent.",
+					"answer": "45%",
+					"from": "g6-m02-l01",
+					"check": "9/20*100 = 45"
 				},
 				{
 					"ask": "A cliff diver stands 21 meters above the sea and dives to 4 meters below it. How far is it from the top to the bottom?",
@@ -1371,11 +1363,10 @@
 					"check": "-1.8+3.5 = 1.7"
 				},
 				{
-					"ask": "A jar of 60 vitamins lasts 24 days. What is the constant in vitamins per day?",
-					"answer": "2.5 vitamins per day",
-					"from": "g7-m01-l03",
-					"how": "60 ÷ 24.",
-					"check": "60/24 = 2.5"
+					"ask": "What is the opposite of −7? What is the opposite of the opposite of −7?",
+					"answer": "7, and −7",
+					"from": "g6-m06-l02",
+					"check": "-(-7) = 7"
 				},
 				{
 					"ask": "Explain why the distance between −8 and −3 is 5 and not −5 or 11.",
@@ -1469,11 +1460,10 @@
 					"check": "85/1.25 = 68"
 				},
 				{
-					"ask": "Write the equation for a proportional line through (5, 1). Then find x when y is 12.",
-					"answer": "y = x/5, or y = 0.2x; x = 60",
-					"from": "g7-m01-l04",
-					"how": "k = 1/5, and 12 ÷ 1/5 = 60.",
-					"check": "12*5 = 60"
+					"ask": "A board is 5/6 yard long. How many pieces of 1/12 yard can you cut from it?",
+					"answer": "10 pieces",
+					"from": "g6-m03-l05",
+					"check": "5/6/(1/12) = 10"
 				},
 				{
 					"ask": "A flower shop order is $55. There is a 10% service fee on the order and a flat $7 delivery fee. What is the total?",
@@ -1564,11 +1554,10 @@
 					"check": "120-75 = 45"
 				},
 				{
-					"ask": "What is 140% of 45?",
-					"answer": "63",
-					"from": "g7-m02-l01",
-					"how": "1.4 × 45.",
-					"check": "1.4*45 = 63"
+					"ask": "You must be at least 48 inches tall to ride. Write an inequality for the height h.",
+					"answer": "h ≥ 48",
+					"from": "g6-m09-l06",
+					"how": "At least means 48 counts too."
 				},
 				{
 					"ask": "Find −3/4 − 2 1/2.",
@@ -1585,11 +1574,10 @@
 					"check": "1000*0.045*4-1000*0.03*4 = 60"
 				},
 				{
-					"ask": "Two streaming stars show follower graphs that go through (0, 0). Star A's goes through (3, 420) and Star B's through (5, 650), days and followers. Who gains faster each day?",
-					"answer": "Star A, 140 a day against 130",
-					"from": "g7-m01-l05",
-					"how": "420 ÷ 3 and 650 ÷ 5.",
-					"check": "420/3-650/5 = 10"
+					"ask": "Multiply: 6.25 × 4.8 = ?",
+					"answer": "30",
+					"from": "g6-m04-l04",
+					"check": "6.25*4.8 = 30"
 				},
 				{
 					"ask": "Find (−5/6) × 12.",
@@ -1645,11 +1633,10 @@
 					"check": "(-5/6)/(-10/9) = 0.75"
 				},
 				{
-					"ask": "A store raises a price by 10% in May and 10% in June. Is that 20% in all? Use $200.",
-					"answer": "No. $200 becomes $220, then $242, which is 21%.",
-					"from": "g7-m02-l03",
-					"how": "June's 10% is taken of the higher price.",
-					"check": "200*1.1*1.1 = 242"
+					"ask": "Find the mean of 6, 9, 11 and 14.",
+					"answer": "10",
+					"from": "g6-m12-l04",
+					"check": "(6+9+11+14)/4 = 10"
 				},
 				{
 					"ask": "Ravi says (−2)/3 and 2/(−3) are different numbers, and that −(2/3) is a third one. What would you tell him?",
@@ -1671,11 +1658,10 @@
 					"how": "Dividing 7 by 9 leaves a remainder of 7 every time, so 7 repeats."
 				},
 				{
-					"ask": "3 out of every 8 seats on a bus are empty. What percent are empty? If the bus has 56 seats, how many are taken?",
-					"answer": "37.5% are empty; 35 seats are taken",
-					"from": "g7-m02-l01",
-					"how": "3 ÷ 8 = 0.375. Taken: 5/8 of 56.",
-					"check": "56*5/8 = 35"
+					"ask": "Write an expression for 5 less than 3 times a number n.",
+					"answer": "3n − 5",
+					"from": "g6-m08-l03",
+					"how": "Start with 3n, then take 5 away."
 				},
 				{
 					"ask": "Find 0 − (−19) and −19 − 0. Explain why they aren't the same.",
@@ -1808,11 +1794,10 @@
 					"check": "-7/6+4/6 = -0.5"
 				},
 				{
-					"ask": "A band pays a manager 12% of what it earns. The manager got $210 last month. What did the band earn, and what was left for the band?",
-					"answer": "$1,750 earned; $1,540 left",
-					"from": "g7-m02-l02",
-					"how": "210 ÷ 0.12 = 1,750.",
-					"check": "210/0.12-210 = 1540"
+					"ask": "A class has 12 boys and 16 girls. Write the ratio of boys to girls in its smallest numbers.",
+					"answer": "3:4",
+					"from": "g6-m01-l01",
+					"check": "12/16 = 3/4"
 				},
 				{
 					"ask": "A carton holds 12 eggs and 7 are left. Write 7/12 as a decimal. Which digits repeat?",
@@ -1862,11 +1847,10 @@
 					"check": "(-3.5+2-1.5+0-7)/5 = -2"
 				},
 				{
-					"ask": "A swimmer cuts a time from 80 seconds to 74 seconds. What is the percent decrease?",
-					"answer": "7.5%",
-					"from": "g7-m02-l04",
-					"how": "6 ÷ 80.",
-					"check": "6/80 = 0.075"
+					"ask": "Write 24 + 36 as a common factor times a sum.",
+					"answer": "12(2 + 3)",
+					"from": "g6-m05-l05",
+					"check": "12*(2+3) = 24+36"
 				},
 				{
 					"ask": "Three partners share a loss of $1,050 equally. Write each share as a signed number.",
@@ -1929,11 +1913,10 @@
 					"check": "20*(1+0.2/5) = 20.8"
 				},
 				{
-					"ask": "Expand −4(3y − 2).",
-					"answer": "−12y + 8",
-					"from": "g7-m05-l02",
-					"how": "Multiply each term by −4: −4 × (−2) = 8.",
-					"check": "-4*(3*5-2) = -12*5+8"
+					"ask": "A box is 1/2 foot by 3/4 foot by 2 feet. What is its volume?",
+					"answer": "3/4 cubic foot",
+					"from": "g6-m11-l06",
+					"check": "1/2*3/4*2 = 3/4"
 				},
 				{
 					"ask": "A cave explorer is at −64 meters. They climb 4.5 meters every 10 minutes for 1 hour, then slip down 2 meters. Where are they?",
@@ -2019,11 +2002,10 @@
 					"check": "5*(-2)-(-5+1-4+0) = -2"
 				},
 				{
-					"ask": "Simplify 7x − 3 − 9x + 10.",
-					"answer": "−2x + 7",
-					"from": "g7-m05-l01",
-					"how": "7x − 9x = −2x and −3 + 10 = 7.",
-					"check": "7*2-3-9*2+10 = -2*2+7"
+					"ask": "Which quadrant is (−4, 6) in?",
+					"answer": "Quadrant II",
+					"from": "g6-m07-l01",
+					"how": "Left of the y-axis and above the x-axis."
 				},
 				{
 					"ask": "A stock changes by −0.35 dollars a day for 8 days. What is the total change?",
@@ -2065,11 +2047,11 @@
 		{
 			"problems": [
 				{
-					"ask": "Simplify (5m + 2) − (8m − 6).",
-					"answer": "−3m + 8",
-					"from": "g7-m05-l03",
-					"how": "5m + 2 − 8m + 6. Both signs in the second group change.",
-					"check": "(5*2+2)-(8*2-6) = -3*2+8"
+					"ask": "Which of these make x + 6 > 10 true: 3, 4, 5?",
+					"answer": "Only 5",
+					"from": "g6-m09-l01",
+					"how": "4 + 6 is exactly 10, which isn't greater than 10.",
+					"check": "5+6 = 11"
 				},
 				{
 					"ask": "A diver's tank holds 2,400 liters of air. It loses 18.5 liters a minute for 40 minutes. What fraction of the air is left, to the nearest percent?",
@@ -2079,11 +2061,10 @@
 					"check": "2400-18.5*40 = 1660"
 				},
 				{
-					"ask": "Sunil factors 24x + 36 as 4(6x + 9). Is that equal to 24x + 36? Has Sunil pulled out the most he can? Explain.",
-					"answer": "It is equal, but 6x + 9 can still be divided by 3. The most is 12(2x + 3).",
-					"from": "g7-m05-l04",
-					"how": "The biggest number that goes into 24 and 36 is 12.",
-					"check": "24*2+36 = 12*(2*2+3)"
+					"ask": "How many inches are in 6.5 feet?",
+					"answer": "78 inches",
+					"from": "g6-m02-l04",
+					"check": "6.5*12 = 78"
 				},
 				{
 					"ask": "Find (−2.7) ÷ 0.09.",
@@ -2215,11 +2196,11 @@
 					"check": "-8*6.25-8*3.75 = -80"
 				},
 				{
-					"ask": "Ten people split a boat rental of b dollars and a $30 cleaning fee, so each pays (1/10)b + 3. Factor out 1/10. What does the part in parentheses mean?",
-					"answer": "(1/10)(b + 30): the whole bill, rental plus cleaning.",
-					"from": "g7-m05-l04",
-					"how": "3 is 1/10 of 30.",
-					"check": "0.1*50+3 = 0.1*(50+30)"
+					"ask": "Divide: 8.19 ÷ 0.7 = ?",
+					"answer": "11.7",
+					"from": "g6-m04-l05",
+					"how": "The same as 81.9 ÷ 7.",
+					"check": "8.19/0.7 = 11.7"
 				},
 				{
 					"ask": "A game show scoreboard reads −350. What single amount brings it to 200?",
@@ -2271,11 +2252,10 @@
 					"check": "-7*2+35 = -7*(2-5)"
 				},
 				{
-					"ask": "Make up an expression with four terms that simplifies to 2x − 5.",
-					"answer": "Any with x terms adding to 2x and numbers adding to −5, such as 6x − 1 − 4x − 4.",
-					"from": "g7-m05-l01",
-					"how": "Test with x = 3: both should be 1.",
-					"check": "6*3-1-4*3-4 = 2*3-5"
+					"ask": "A table shows x = 1, 2, 3 and y = 4, 8, 12. Write the equation.",
+					"answer": "y = 4x",
+					"from": "g6-m10-l02",
+					"check": "12/3 = 4"
 				},
 				{
 					"ask": "Find 5 1/6 + (−8 2/3).",
@@ -2379,11 +2359,10 @@
 					"check": "2/3*6-5/6*6+4 = -1/6*6+4"
 				},
 				{
-					"ask": "A 10 1/2 foot rope is cut into pieces 1 3/4 feet long. How many pieces are there?",
-					"answer": "6 pieces",
-					"from": "g7-m06-l01",
-					"how": "21/2 ÷ 7/4 = 21/2 × 4/7.",
-					"check": "10.5/1.75 = 6"
+					"ask": "A diver is 20 feet below the surface, and a bird is 15 feet above it. Write both as numbers.",
+					"answer": "−20 and 15",
+					"from": "g6-m06-l01",
+					"check": "15-(-20) = 35"
 				},
 				{
 					"ask": "Find −0.65 − 1.4 − (−2.05).",
@@ -2414,11 +2393,10 @@
 					"check": "-1.25*9*(-8) = 90"
 				},
 				{
-					"ask": "A price goes down 30% and then up 30%. Write the final price as one term. Is it the original price?",
-					"answer": "0.91p. No, it is 9% less.",
-					"from": "g7-m05-l05",
-					"how": "1.3 × 0.7 = 0.91.",
-					"check": "1.3*0.7 = 0.91"
+					"ask": "What is 2⁵?",
+					"answer": "32",
+					"from": "g6-m08-l01",
+					"check": "2**5 = 32"
 				},
 				{
 					"ask": "A debt of $84 is paid off in equal payments of $10.50. How many payments is that? Write it with signed numbers.",
@@ -2524,11 +2502,11 @@
 					"check": "0.4*20+3 = 11"
 				},
 				{
-					"ask": "Explain why adding 8% tax to a price p gives 1.08p.",
-					"answer": "You pay all of the price, 1p, and 0.08p more. Together that is 1.08p.",
-					"from": "g7-m05-l05",
-					"how": "p + 0.08p are like terms.",
-					"check": "1+0.08 = 1.08"
+					"ask": "2/3 of a tank is 8 gallons. How much does the full tank hold?",
+					"answer": "12 gallons",
+					"from": "g6-m03-l03",
+					"how": "One third is 4 gallons.",
+					"check": "8/(2/3) = 12"
 				},
 				{
 					"ask": "Solve −(3/4)y − 2 = 7.",
@@ -2544,11 +2522,10 @@
 					"how": "The remainders go 9, 2, 9, 2."
 				},
 				{
-					"ask": "At a fruit stand Rosalind buys 2 1/2 pounds of plums at $3.20 a pound and pays with a $20 bill. How much change does she get?",
-					"answer": "$12",
-					"from": "g7-m06-l01",
-					"how": "2.5 × 3.20 = 8.",
-					"check": "20-2.5*3.2 = 12"
+					"ask": "What is the range of 3, 8, 8, 12 and 21?",
+					"answer": "18",
+					"from": "g6-m12-l05",
+					"check": "21-3 = 18"
 				},
 				{
 					"ask": "A guitar is $180 after a 25% markdown. What was the original price?",
@@ -2723,11 +2700,10 @@
 					"check": "8+9+10+11+12 = 5*10"
 				},
 				{
-					"ask": "Solve 3x − 4 > 11 and say how to draw it on a number line.",
-					"answer": "x > 5: an open circle at 5 with an arrow to the right",
-					"from": "g7-m06-l05",
-					"how": "3x > 15. The circle is open because 5 doesn't count.",
-					"check": "3*5-4 = 11"
+					"ask": "What is the least common multiple of 8 and 12?",
+					"answer": "24",
+					"from": "g6-m05-l03",
+					"check": "24/8+24/12 = 5"
 				},
 				{
 					"ask": "What is the reciprocal of −2 1/3?",
@@ -2758,11 +2734,10 @@
 					"check": "0.25*(20-8) = 3"
 				},
 				{
-					"ask": "A choir must sell at least $600 of cookies. It has sold $210. Boxes are $6.50. How many more boxes must it sell?",
-					"answer": "At least 60 boxes",
-					"from": "g7-m06-l06",
-					"how": "6.5b + 210 ≥ 600, so 6.5b ≥ 390.",
-					"check": "6.5*60+210 = 600"
+					"ask": "Find 4a + b² when a is 3 and b is 5.",
+					"answer": "37",
+					"from": "g6-m08-l05",
+					"check": "4*3+5**2 = 37"
 				},
 				{
 					"ask": "Find 15 ÷ (−2/3).",
@@ -2852,11 +2827,10 @@
 					"check": "4*(5-1.5) = 4*5-6"
 				},
 				{
-					"ask": "A lake is 9 °C and cools 0.75 degree each day. When will it be below 3 °C?",
-					"answer": "After more than 8 days",
-					"from": "g7-m06-l06",
-					"how": "9 − 0.75d < 3, so −0.75d < −6 and d > 8.",
-					"check": "9-0.75*8 = 3"
+					"ask": "Points for a ratio are (2, 3), (4, 6) and (6, 9). What is the next one?",
+					"answer": "(8, 12)",
+					"from": "g6-m01-l04",
+					"check": "9/6 = 12/8"
 				},
 				{
 					"ask": "A flag is 3 ft by 5 ft. A shop offers a \"bigger copy\" that is 5 ft by 7 ft. Is it a scaled copy?",
@@ -2970,10 +2944,11 @@
 					"check": "(3*4-7)+(-2*4+9) = 4+2"
 				},
 				{
-					"ask": "Always, sometimes or never: \"When you solve an inequality, you reverse the sign.\" Explain.",
-					"answer": "Sometimes: only when you multiply or divide both sides by a negative number.",
-					"from": "g7-m06-l05",
-					"how": "Check with numbers: 2 < 5, but −2 > −5."
+					"ask": "A parallelogram has a base of 11 inches, a height of 6 inches and a slanted side of 7 inches. What is its area?",
+					"answer": "66 square inches",
+					"from": "g6-m11-l01",
+					"how": "The slanted side isn't the height.",
+					"check": "11*6 = 66"
 				}
 			]
 		},
@@ -2987,11 +2962,10 @@
 					"check": "5*(11.5-2) = 47.5"
 				},
 				{
-					"ask": "A drawing has an area of 12 square inches. It is enlarged with a scale factor of 5. What is the new area?",
-					"answer": "300 square inches",
-					"from": "g7-m07-l03",
-					"how": "Area grows by 5 × 5 = 25.",
-					"check": "12*25 = 300"
+					"ask": "Four tickets cost $58 in all. Write an equation for the price t and solve it.",
+					"answer": "4t = 58, so t = $14.50",
+					"from": "g6-m09-l05",
+					"check": "58/4 = 14.5"
 				},
 				{
 					"ask": "A deposit earns $36 of simple interest in 18 months at 3% a year. How much was deposited?",
@@ -3029,11 +3003,11 @@
 					"check": "-0.25*4+2*4-0.5-3 = 1.75*4-3.5"
 				},
 				{
-					"ask": "A blue whale can be about 30 m long. How long is it in a drawing with the scale 1:200?",
-					"answer": "15 cm",
-					"from": "g7-m07-l02",
-					"how": "30 m is 3,000 cm, and 3,000 ÷ 200 = 15.",
-					"check": "3000/200 = 15"
+					"ask": "One account is at −$30 and another is at −$12. Which one owes more?",
+					"answer": "The one at −$30",
+					"from": "g6-m06-l06",
+					"how": "Owing is the size of the number: 30 is more than 12.",
+					"check": "30-12 = 18"
 				},
 				{
 					"ask": "Make up a story for 15h + 40 ≤ 130. Solve it and say what the answer means in your story.",
@@ -3124,11 +3098,10 @@
 		{
 			"problems": [
 				{
-					"ask": "Write \"1 inch represents 6 feet\" as a scale without units.",
-					"answer": "1:72",
-					"from": "g7-m07-l02",
-					"how": "6 feet is 72 inches.",
-					"check": "6*12 = 72"
+					"ask": "The first quartile is 14 and the third quartile is 23. What is the interquartile range?",
+					"answer": "9",
+					"from": "g6-m13-l03",
+					"check": "23-14 = 9"
 				},
 				{
 					"ask": "Can sides of 6 cm, 9 cm and 16 cm make a triangle?",
@@ -3208,10 +3181,10 @@
 					"check": "(1.2*7-3)-2*(0.6*7+1) = -5"
 				},
 				{
-					"ask": "Always, sometimes or never: \"Two squares are scaled copies of each other.\" Explain.",
-					"answer": "Always. All four sides of a square are equal, so one scale factor fits every side, and all the angles are 90°.",
-					"from": "g7-m07-l01",
-					"how": "From a 3 cm square to a 5 cm square, the scale factor is 5/3 for each side."
+					"ask": "A pump moves 12 gallons per minute. How long does it take to move 300 gallons?",
+					"answer": "25 minutes",
+					"from": "g6-m02-l05",
+					"check": "300/12 = 25"
 				},
 				{
 					"ask": "A stack of 9 identical books on a 4.5 cm board is 36 cm high in all. How thick is each book?",
@@ -3344,10 +3317,10 @@
 					"check": "-4*(-3+1) = 8"
 				},
 				{
-					"ask": "You know a triangle has sides of 5 cm and 9 cm with a 40° angle between them. How many different triangles fit? How do you know?",
-					"answer": "Exactly one. Draw the 40° angle, mark 5 cm and 9 cm on its arms, and there is only one way to join the ends.",
-					"from": "g7-m07-l05",
-					"how": "Two sides and the angle between them fix a triangle."
+					"ask": "Divide: 5,238 ÷ 6 = ?",
+					"answer": "873",
+					"from": "g6-m04-l01",
+					"check": "5238/6 = 873"
 				},
 				{
 					"ask": "A kitten weighs 1 3/8 pounds and gains 3/16 pound a week. How much does it weigh after 6 weeks?",
@@ -3371,10 +3344,10 @@
 					"check": "10.5/3*2/4 = 1.75"
 				},
 				{
-					"ask": "A stick of butter is a box 12 cm by 4 cm by 4 cm. You slice it straight across, parallel to its small end. What shape is the cut face, and how big is it?",
-					"answer": "A 4 cm by 4 cm square",
-					"from": "g7-m07-l06",
-					"how": "A slice parallel to a face matches that face."
+					"ask": "Reflect (3, −5) across the x-axis. Where does it land?",
+					"answer": "(3, 5)",
+					"from": "g6-m07-l02",
+					"how": "The first number stays, and the second changes sign."
 				},
 				{
 					"ask": "Finn is 3 years older than twice his sister's age. Finn is 17. Write an equation for the sister's age s and solve it.",
@@ -3444,10 +3417,10 @@
 					"check": "3.14*20 = 62.8"
 				},
 				{
-					"ask": "Can one straight cut through a cube make a triangle? A square? A circle?",
-					"answer": "A triangle, yes (cut off a corner). A square, yes (cut parallel to a face). A circle, no: a cube's faces are flat, so every edge of a slice is straight.",
-					"from": "g7-m07-l06",
-					"how": "Each side of the slice lies on one flat face."
+					"ask": "How many 3/8s are in 3?",
+					"answer": "8",
+					"from": "g6-m03-l01",
+					"check": "3/(3/8) = 8"
 				},
 				{
 					"ask": "A round rug has a diameter of 8 feet. What is its area? Use 3.14 for π.",
@@ -3527,10 +3500,9 @@
 					"check": "78.5/3.14/2 = 12.5"
 				},
 				{
-					"ask": "Four sticks of 6 cm make a square. Bo pushes one corner and the shape leans. Three sticks of 6 cm don't move at all. Why?",
-					"answer": "Three side lengths fix a triangle's angles. Four sides don't, so a square can lean into many rhombuses.",
-					"from": "g7-m07-l04",
-					"how": "This is why roofs and bridges use triangles."
+					"ask": "In 7x + 12, what is the coefficient, and what is the constant?",
+					"answer": "7 is the coefficient, and 12 is the constant",
+					"from": "g6-m08-l04"
 				},
 				{
 					"ask": "Wen says a circle with a radius of 5 cm has an area of 31.4 square cm. What did Wen find, and what is the area?",
@@ -3656,16 +3628,16 @@
 					"check": "0.4*85 = 34"
 				},
 				{
-					"ask": "Do bigger circles have a bigger pi? Explain using a coin and a round table.",
-					"answer": "No. The table's circumference and diameter are both bigger, but circumference ÷ diameter is the same number, about 3.14, for both.",
-					"from": "g7-m08-l01",
-					"how": "Every circle is a scaled copy of every other circle."
+					"ask": "A train goes 65 miles per hour. Write an equation for the distance d after t hours, and find d when t is 4.",
+					"answer": "d = 65t, and d is 260 miles",
+					"from": "g6-m10-l04",
+					"check": "65*4 = 260"
 				},
 				{
-					"ask": "Always, sometimes or never: \"A slice of a cube has 7 sides.\" Explain.",
-					"answer": "Never. Each side of the slice lies on a different face, and a cube has only 6 faces.",
-					"from": "g7-m07-l06",
-					"how": "The most is a hexagon, with 6."
+					"ask": "Use the distributive property to find 8 × 97 in your head.",
+					"answer": "776",
+					"from": "g6-m05-l04",
+					"check": "8*100-8*3 = 776"
 				},
 				{
 					"ask": "A lawn is a 12 m by 9 m rectangle with a round pond 4 m across in it. How much grass is there? Use 3.14 for π.",
@@ -3693,11 +3665,10 @@
 		{
 			"problems": [
 				{
-					"ask": "Two vertical angles are (7x − 4)° and 80°. Find x.",
-					"answer": "x = 12",
-					"from": "g7-m08-l05",
-					"how": "7x − 4 = 80, so 7x = 84.",
-					"check": "7*12-4 = 80"
+					"ask": "A trapezoid has parallel sides of 6 and 10 meters and a height of 5 meters. What is its area?",
+					"answer": "40 square meters",
+					"from": "g6-m11-l03",
+					"check": "(6+10)/2*5 = 40"
 				},
 				{
 					"ask": "A sewing machine makes 45 stitches in 3/5 of a second. What is the constant in stitches per second?",
@@ -3742,11 +3713,10 @@
 					"check": "14/3.5 = 4"
 				},
 				{
-					"ask": "How much glass is in a fish tank with no lid that is 60 cm long, 30 cm wide and 40 cm tall?",
-					"answer": "9,000 square cm",
-					"from": "g7-m08-l06",
-					"how": "Bottom 1,800, two sides of 2,400 and two of 1,200.",
-					"check": "60*30+2*60*40+2*30*40 = 9000"
+					"ask": "A $60 coat is 25% off. How much do you save, and how much do you pay?",
+					"answer": "You save $15 and pay $45",
+					"from": "g6-m02-l02",
+					"check": "60*0.75 = 45"
 				},
 				{
 					"ask": "Make up two facts about a triangle that no triangle can have both of. Explain why.",
@@ -3877,11 +3847,9 @@
 					"check": "64*1.125 = 72"
 				},
 				{
-					"ask": "A wedge of cheese is a prism with a right triangle base with legs of 6 cm and 7 cm. It is 5 cm tall. What is its volume?",
-					"answer": "105 cubic cm",
-					"from": "g7-m08-l07",
-					"how": "B = 21, times 5.",
-					"check": "0.5*6*7*5 = 105"
+					"ask": "Let c be the cost of one pen in dollars. What does 5c mean?",
+					"answer": "The cost of 5 pens, in dollars",
+					"from": "g6-m09-l02"
 				},
 				{
 					"ask": "Two similar badges have sides in the ratio 2 : 3. The small one uses 20 square cm of cloth. How much does the big one use?",
@@ -3926,10 +3894,9 @@
 					"check": "28/8 = 3.5"
 				},
 				{
-					"ask": "Which pair must be equal? A) complementary angles, B) vertical angles, C) adjacent angles, D) supplementary angles. Explain.",
-					"answer": "B) vertical angles. Each one is 180° minus the same angle between them.",
-					"from": "g7-m08-l04",
-					"how": "The others only have to add up to something, or sit side by side."
+					"ask": "Two sets of scores have the same center, but one is much more spread out. What does that tell you?",
+					"answer": "The usual score is about the same, but the scores in one set vary more",
+					"from": "g6-m12-l02"
 				},
 				{
 					"ask": "The minute hand of a clock is 9 cm long. How far does its tip move in 20 minutes? Use 3.14 for π.",
@@ -4041,16 +4008,17 @@
 					"check": "2*36-18 = 54"
 				},
 				{
-					"ask": "Design a fair way to choose 5 of the 26 letters of the alphabet at random.",
-					"answer": "For example, write each letter on equal slips, mix them in a bag and draw 5. Or number them 01 to 26 and use random digits, skipping repeats and other numbers.",
-					"from": "g7-m09-l02",
-					"how": "Every letter must have the same chance."
+					"ask": "Which is faster: 90 words in 2 minutes, or 200 words in 5 minutes?",
+					"answer": "90 words in 2 minutes, at 45 words a minute",
+					"from": "g6-m01-l02",
+					"how": "The other is 40 words a minute.",
+					"check": "90/2-200/5 = 5"
 				},
 				{
-					"ask": "Decide volume or surface area: (a) sand for a sandbox, (b) wrapping a drum case shaped like a box, (c) air in a tent, (d) painting a crate. Explain one.",
-					"answer": "(a) volume, (b) surface area, (c) volume, (d) surface area. Filling is volume, covering is surface area.",
-					"from": "g7-m08-l07",
-					"how": "Ask \"fill or cover?\""
+					"ask": "What number is halfway between −2 and −1?",
+					"answer": "−1.5, or −1 1/2",
+					"from": "g6-m06-l03",
+					"check": "(-2-1)/2 = -1.5"
 				},
 				{
 					"ask": "There are 85 campers, numbered 01 to 85. Read these random digits two at a time and pick 4 campers: 9037 6212 3788 0541.",
@@ -4213,10 +4181,11 @@
 					"check": "(12/2)**2 = 36"
 				},
 				{
-					"ask": "Shay picks 5 books \"at random\" by grabbing the ones that catch the eye. Why isn't that random?",
-					"answer": "Bright, big or familiar books get picked more, so the books don't all have the same chance.",
-					"from": "g7-m09-l02",
-					"how": "People are bad at choosing at random. Use slips, dice or random digits."
+					"ask": "A cube has edges of 4 inches. What is its surface area?",
+					"answer": "96 square inches",
+					"from": "g6-m11-l05",
+					"how": "6 faces, each 16 square inches.",
+					"check": "6*4*4 = 96"
 				},
 				{
 					"ask": "A robot part is 3.2 cm long. A scaled copy is 0.8 cm long. What is the scale factor, and is the copy bigger or smaller?",
@@ -4253,10 +4222,10 @@
 					"check": "(180-55)/2 = 62.5"
 				},
 				{
-					"ask": "To check a truck of 900 melons, a buyer cuts open the 6 on top. Name the population and the sample, and say how the sample could mislead.",
-					"answer": "Population: 900 melons. Sample: the 6 on top. The seller may have put the best on top, or the bottom ones may be squashed.",
-					"from": "g7-m09-l01",
-					"how": "A random pick from all over the truck would be fairer."
+					"ask": "Are 3x + 2x and 5x always equal? How do you know?",
+					"answer": "Yes. 3 of a number and 2 more of it make 5 of it.",
+					"from": "g6-m08-l06",
+					"check": "3*7+2*7 = 5*7"
 				},
 				{
 					"ask": "Angles of (x − 9)° and (2x)° are complementary. Which is larger, and by how much?",
@@ -4352,10 +4321,10 @@
 					"check": "3/125*5000 = 120"
 				},
 				{
-					"ask": "One store's prices have a few very expensive items. Would you compare stores with the mean or the median? Why?",
-					"answer": "The median. A few huge prices pull the mean up but hardly move the median.",
-					"from": "g7-m09-l06",
-					"how": "Pair the median with the IQR, and the mean with the MAD."
+					"ask": "Write 84 as a product of prime numbers.",
+					"answer": "2 × 2 × 3 × 7",
+					"from": "g6-m05-l01",
+					"check": "2*2*3*7 = 84"
 				},
 				{
 					"ask": "A quarter circle of cloth has a radius of 40 cm. How much ribbon goes all the way around it? Use 3.14 for π.",
@@ -4365,10 +4334,10 @@
 					"check": "3.14*80/4+80 = 142.8"
 				},
 				{
-					"ask": "Why do two honest people who take random samples from the same bag of beans get different percents?",
-					"answer": "Random samples vary by chance. Each one happens to pick different beans.",
-					"from": "g7-m09-l04",
-					"how": "Their results should still cluster around the true percent."
+					"ask": "Three scores are 4, 7 and 10. The mean is 7. What is the mean distance from the mean?",
+					"answer": "2",
+					"from": "g6-m13-l04",
+					"check": "(3+0+3)/3 = 2"
 				},
 				{
 					"ask": "Explain in your own words why the area of a circle is π × r × r, using wedges.",
@@ -4484,10 +4453,10 @@
 					"check": "180/12*5 = 75"
 				},
 				{
-					"ask": "Four pairs of random samples all show that hens on Farm X lay more eggs than on Farm Y. Why is that stronger evidence than one pair?",
-					"answer": "One pair could differ by luck. Four pairs that agree are much less likely to be luck.",
-					"from": "g7-m09-l06",
-					"how": "Repeated samples show whether a gap keeps coming back."
+					"ask": "Divide: 7,488 ÷ 24 = ?",
+					"answer": "312",
+					"from": "g6-m04-l02",
+					"check": "7488/24 = 312"
 				},
 				{
 					"ask": "Put in order from least to most likely: 5/8, 0.6, 58%, 2/3.",
@@ -4517,11 +4486,10 @@
 					"check": "30+60 = 90"
 				},
 				{
-					"ask": "A random sample of 40 eggs from a farm includes 3 brown ones. The farm sells eggs in boxes of 12. In 50 boxes, about how many brown eggs are there?",
-					"answer": "About 45",
-					"from": "g7-m09-l03",
-					"how": "50 boxes are 600 eggs, and 3 ÷ 40 of 600 is 45.",
-					"check": "3/40*50*12 = 45"
+					"ask": "How many 2/3-cup scoops fill 3 cups?",
+					"answer": "4 1/2 scoops",
+					"from": "g6-m03-l02",
+					"check": "3/(2/3) = 4.5"
 				},
 				{
 					"ask": "A shed's four walls are painted, but not its flat roof. It is 4 m by 3 m and 2.5 m tall, with a door of 2 square meters. What area is painted?",
@@ -4611,10 +4579,9 @@
 					"how": "Bigger samples vary less."
 				},
 				{
-					"ask": "Give a real event with a probability of 0, one close to 1/2 and one of 1.",
-					"answer": "For example: rolling a 9 on a number cube (0), a coin landing heads (1/2), rolling a number less than 7 (1).",
-					"from": "g7-m10-l01",
-					"how": "0 is impossible and 1 is certain."
+					"ask": "You earn more when you work more hours. Which is the independent variable, hours or pay?",
+					"answer": "Hours. The pay depends on them.",
+					"from": "g6-m10-l01"
 				},
 				{
 					"ask": "Hens weigh a mean of 2.4 kg and ducks a mean of 3.2 kg. Both MADs are 0.4 kg. How many MADs apart are they?",
@@ -4631,10 +4598,11 @@
 					"check": "2.5*(-2-4) = -15"
 				},
 				{
-					"ask": "Always, sometimes or never: \"If two groups' means are different, the groups don't overlap.\" Explain.",
-					"answer": "Sometimes. If the gap is many MADs they may not overlap, but with a small gap they overlap a lot.",
-					"from": "g7-m09-l05",
-					"how": "Groups 1, 2, 3 and 2, 3, 4 have different means and share values."
+					"ask": "A rectangle has corners (−2, 1), (4, 1), (4, −3) and (−2, −3). What is its perimeter?",
+					"answer": "20 units",
+					"from": "g6-m07-l05",
+					"how": "It is 6 units wide and 4 units tall.",
+					"check": "2*(6+4) = 20"
 				},
 				{
 					"ask": "A penguin dives from an ice shelf 1.5 m above the water to 28.5 m below it in 12 seconds, at a steady rate. What was its change in height each second?",
@@ -4762,10 +4730,10 @@
 					"check": "0.5*2*1.5*3 = 4.5"
 				},
 				{
-					"ask": "A spinner has 12 equal parts numbered 1 to 12. What is the probability of a prime number?",
-					"answer": "5/12",
-					"from": "g7-m10-l02",
-					"how": "The primes are 2, 3, 5, 7 and 11."
+					"ask": "Solve y − 3.5 = 9.",
+					"answer": "y = 12.5",
+					"from": "g6-m09-l03",
+					"check": "9+3.5 = 12.5"
 				},
 				{
 					"ask": "Make up two small data sets where the medians are the same but one is much more spread out. Give the median and the range of each.",
@@ -4775,11 +4743,10 @@
 					"check": "18-2 = 16"
 				},
 				{
-					"ask": "A weather app says 35% chance of rain. What is the chance of no rain? Which is more likely?",
-					"answer": "65%; no rain",
-					"from": "g7-m10-l01",
-					"how": "100% − 35%.",
-					"check": "1-0.35 = 0.65"
+					"ask": "Which is a statistical question: \"How tall am I?\" or \"How tall are the kids on my team?\"",
+					"answer": "\"How tall are the kids on my team?\"",
+					"from": "g6-m12-l01",
+					"how": "You expect the answers to vary."
 				},
 				{
 					"ask": "A cube has 6 cm edges. A slice goes straight down through two opposite corners of the top. What shape is it, and is it bigger or smaller than a face of the cube?",
@@ -4868,11 +4835,10 @@
 		{
 			"problems": [
 				{
-					"ask": "You flip a coin and roll a number cube. What is the probability of heads and a number less than 3?",
-					"answer": "1/6",
-					"from": "g7-m10-l06",
-					"how": "H1 and H2, out of 12 outcomes.",
-					"check": "2/12 = 1/6"
+					"ask": "A histogram has bars of 3, 7, 6 and 4. How many values are in the data?",
+					"answer": "20 values",
+					"from": "g6-m13-l01",
+					"check": "3+7+6+4 = 20"
 				},
 				{
 					"ask": "You write the 26 letters on equal cards and draw one. What is the probability that the letter is in the word PLANET?",
@@ -4910,10 +4876,10 @@
 					"check": "10/200*1000 = 50"
 				},
 				{
-					"ask": "A cookie shop puts 1 of 4 stickers in each bag. Design a simulation for \"How many bags until I get the cat sticker?\"",
-					"answer": "For example, use a spinner with 4 equal parts, or flip two coins, with one result for the cat. One trial: go until the cat comes up and count the tries. Repeat many times and average.",
-					"from": "g7-m10-l07",
-					"how": "The tool needs a 1/4 chance each time."
+					"ask": "9 students are 15% of a grade. How many students are in the grade?",
+					"answer": "60 students",
+					"from": "g6-m02-l03",
+					"check": "9/0.15 = 60"
 				},
 				{
 					"ask": "Solve −8x − 3 < 21. Then check a number from your answer.",
@@ -5077,11 +5043,11 @@
 					"check": "(3+2+1)/36 = 1/6"
 				},
 				{
-					"ask": "A snail crosses 5/6 of a foot of leaf in 2 1/2 minutes. What is its speed in feet per minute?",
-					"answer": "1/3 foot per minute",
-					"from": "g7-m01-l01",
-					"how": "5/6 ÷ 5/2 = 5/6 × 2/5.",
-					"check": "(5/6)/2.5 = 1/3"
+					"ask": "Which goes through (0, 0): y = 5x or y = x + 5?",
+					"answer": "y = 5x",
+					"from": "g6-m10-l05",
+					"how": "When x is 0, y = x + 5 gives 5.",
+					"check": "5*0 = 0"
 				},
 				{
 					"ask": "A game gives a rare card in 10% of packs. Design a simulation to estimate the chance of getting at least one rare card in 6 packs.",
@@ -5133,11 +5099,11 @@
 					"check": "2/8 = 1/4"
 				},
 				{
-					"ask": "A photographer charges $25 for the first 5 photos and $3 for each one after that. Is the cost proportional to the number of photos? Test 5 and 10.",
-					"answer": "No. 5 photos cost $5 each, and 10 cost $40, which is $4 each.",
-					"from": "g7-m01-l02",
-					"how": "25 + 5 × 3 = 40.",
-					"check": "(25+5*3)/10 = 4"
+					"ask": "Find the median of 5, 8, 8, 13, 15 and 20.",
+					"answer": "10.5",
+					"from": "g6-m13-l02",
+					"how": "Halfway between the two middle values.",
+					"check": "(8+13)/2 = 10.5"
 				},
 				{
 					"ask": "A spinner's model is red 0.3, blue 0.3, gold x and white 2x. What are x and the chance of white?",
@@ -5208,11 +5174,10 @@
 					"check": "300/6 = 50"
 				},
 				{
-					"ask": "A graph of a proportional relationship passes (0.4, 5). What is the constant?",
-					"answer": "12.5",
-					"from": "g7-m01-l03",
-					"how": "5 ÷ 0.4.",
-					"check": "5/0.4 = 12.5"
+					"ask": "The area of a square is s². What is the area when s is 0.6 meter?",
+					"answer": "0.36 square meter",
+					"from": "g6-m08-l05",
+					"check": "0.6**2 = 0.36"
 				},
 				{
 					"ask": "How many square feet of wood are in a closed box 3 ft by 2 ft by 1.5 ft?",
@@ -5306,11 +5271,10 @@
 					"check": "63/150*50 = 21"
 				},
 				{
-					"ask": "Work out (3/7) ÷ (9/14).",
-					"answer": "2/3",
-					"from": "g7-m01-l01",
-					"how": "3/7 × 14/9 = 42/63.",
-					"check": "(3/7)/(9/14) = 2/3"
+					"ask": "A point is 3 units to the left of (1, −2). What is it?",
+					"answer": "(−2, −2)",
+					"from": "g6-m07-l03",
+					"check": "1-3 = -2"
 				},
 				{
 					"ask": "A pattern is 16 cm wide and 10 cm tall. A scaled copy is 24 cm wide. How tall is it?",

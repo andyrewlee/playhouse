@@ -4,18 +4,17 @@
 		{
 			"problems": [
 				{
-					"ask": "Yan says 5 × 3 is 8. What did Yan do? What is the right answer?",
-					"answer": "Yan added. 5 × 3 is 5 groups of 3, which is 15.",
-					"from": "g3-m01-l01",
-					"how": "Draw 5 circles with 3 dots in each and count by 3s.",
-					"check": "5*3 = 15"
+					"ask": "An array has 4 rows with 5 dots in each row. Add the rows to find how many dots.",
+					"answer": "20 dots",
+					"from": "g2-m02-l04",
+					"check": "5+5+5+5 = 20"
 				},
 				{
-					"ask": "Draw two different arrays that each have 12 dots.",
-					"answer": "Any two, such as 3 rows of 4 and 2 rows of 6",
-					"from": "g3-m01-l02",
-					"how": "1 row of 12, 4 rows of 3 and 6 rows of 2 work too.",
-					"check": "3*4 = 12"
+					"ask": "47 + 36 = ?",
+					"answer": "83",
+					"from": "g2-m04-l02",
+					"how": "7 + 6 = 13, so make a new ten.",
+					"check": "47+36 = 83"
 				},
 				{
 					"ask": "6 × 2 = ?",
@@ -139,10 +138,10 @@
 		{
 			"problems": [
 				{
-					"ask": "8 × 5 = ?",
-					"answer": "40",
-					"from": "g3-m01-l01",
-					"check": "8*5 = 40"
+					"ask": "Is 13 odd or even? How do you know?",
+					"answer": "Odd. You can make 6 pairs, and 1 is left over.",
+					"from": "g2-m02-l01",
+					"check": "6*2+1 = 13"
 				},
 				{
 					"ask": "10 × 4 = ? Turn it around if that is easier.",
@@ -190,10 +189,10 @@
 					"check": "3*6 = 18"
 				},
 				{
-					"ask": "A baseball card album shows 3 rows of 3 cards on a page. How many cards are on a page?",
-					"answer": "9 cards",
-					"from": "g3-m01-l02",
-					"check": "3*3 = 9"
+					"ask": "15 - 7 = ?",
+					"answer": "8",
+					"from": "g2-m01-l02",
+					"check": "15-7 = 8"
 				},
 				{
 					"ask": "Tell a story for 5 × 9 and solve it.",
@@ -271,18 +270,17 @@
 		{
 			"problems": [
 				{
-					"ask": "A soccer coach lines up 7 rows of 8 cones. Break apart the array to find how many cones.",
-					"answer": "56 cones",
-					"from": "g3-m01-l06",
-					"how": "7 × 5 = 35 and 7 × 3 = 21.",
-					"check": "7*5+7*3 = 56"
+					"ask": "Write 468 as hundreds, tens and ones added together.",
+					"answer": "400 + 60 + 8",
+					"from": "g2-m03-l05",
+					"check": "400+60+8 = 468"
 				},
 				{
-					"ask": "4 × 7 = 2 × 2 × 7. Use double 14 to find it.",
-					"answer": "28",
-					"from": "g3-m01-l05",
-					"how": "2 × 7 = 14, and double 14 is 28.",
-					"check": "2*2*7 = 28"
+					"ask": "62 - 28 = ?",
+					"answer": "34",
+					"from": "g2-m04-l04",
+					"how": "Break a ten: 12 - 8 = 4 and 5 tens - 2 tens = 3 tens.",
+					"check": "62-28 = 34"
 				},
 				{
 					"ask": "6 × 7 = 6 × 5 + 6 × 2 = ?",
@@ -452,17 +450,16 @@
 					"check": "18/2 = 9"
 				},
 				{
-					"ask": "5 × 9 × 2 = ?",
-					"answer": "90",
-					"from": "g3-m01-l05",
-					"how": "5 × 2 = 10, then 10 × 9.",
-					"check": "5*9*2 = 90"
+					"ask": "There are 9 birds in a tree. 6 fly away, and then 8 more come. How many birds are there now?",
+					"answer": "11 birds",
+					"from": "g2-m01-l06",
+					"check": "9-6+8 = 11"
 				},
 				{
-					"ask": "A mail room has 5 rows of 9 mailboxes. How many mailboxes?",
-					"answer": "45 mailboxes",
-					"from": "g3-m01-l02",
-					"check": "5*9 = 45"
+					"ask": "How much is 2 quarters, 1 dime and 3 pennies?",
+					"answer": "63 cents",
+					"from": "g2-m07-l03",
+					"check": "25+25+10+3 = 63"
 				},
 				{
 					"ask": "5 friends share 35 grapes equally. How many grapes does each friend get?",
@@ -566,11 +563,10 @@
 					"check": "28/4 = 7"
 				},
 				{
-					"ask": "A farmer fills 3 trucks. Each truck has 2 layers of 8 crates. How many crates is that?",
-					"answer": "48 crates",
-					"from": "g3-m01-l05",
-					"how": "3 × 2 = 6 layers, and 6 × 8 = 48.",
-					"check": "3*2*8 = 48"
+					"ask": "A muffin pan has 3 rows of 4 cups. How many muffins fit?",
+					"answer": "12 muffins",
+					"from": "g2-m02-l06",
+					"check": "4+4+4 = 12"
 				},
 				{
 					"ask": "You have 24 stickers. Will you fill more bags with 3 in each bag or with 4 in each bag? Why?",
@@ -586,10 +582,11 @@
 					"check": "7*7 = 49"
 				},
 				{
-					"ask": "50 shared equally into 5 groups. How many in each group?",
-					"answer": "10",
-					"from": "g3-m02-l01",
-					"check": "50/5 = 10"
+					"ask": "256 + 178 = ?",
+					"answer": "434",
+					"from": "g2-m05-l03",
+					"how": "Make a new ten and a new hundred.",
+					"check": "256+178 = 434"
 				},
 				{
 					"ask": "Each tent holds 4 campers. There are 6 tents, and 24 campers have come. Is there a place for everyone?",
@@ -671,17 +668,17 @@
 		{
 			"problems": [
 				{
-					"ask": "Take away 9 again and again from 36 until you reach 0. How many times did you do it?",
-					"answer": "4 times",
-					"from": "g3-m02-l02",
-					"how": "36, 27, 18, 9, 0.",
-					"check": "36/9 = 4"
+					"ask": "Skip-count by 5s: 85, 90, 95, ___, ___.",
+					"answer": "100, 105",
+					"from": "g2-m03-l03",
+					"check": "95+5+5 = 105"
 				},
 				{
-					"ask": "40 ÷ 8 = ? Write the times fact with a missing factor.",
-					"answer": "8 × ? = 40, so 5",
-					"from": "g3-m02-l04",
-					"check": "40/8 = 5"
+					"ask": "Use adding to find 71 - 68.",
+					"answer": "3",
+					"from": "g2-m04-l05",
+					"how": "Count up from 68: 69, 70, 71.",
+					"check": "71-68 = 3"
 				},
 				{
 					"ask": "4 × 2 × 9 = ?",
@@ -805,17 +802,17 @@
 		{
 			"problems": [
 				{
-					"ask": "A ferry has 72 bikes on 8 racks, the same number on each rack. How many bikes are on a rack?",
-					"answer": "9 bikes",
-					"from": "g3-m02-l04",
-					"how": "8 × ? = 72.",
-					"check": "72/8 = 9"
+					"ask": "Sam had some marbles. Sam lost 8 and has 25 left. How many were there at first?",
+					"answer": "33 marbles",
+					"from": "g2-m01-l04",
+					"how": "Put the 8 back.",
+					"check": "25+8 = 33"
 				},
 				{
-					"ask": "Write a sharing story for 64 ÷ 8.",
-					"answer": "A good story shares 64 things equally among 8. Each gets 8.",
-					"from": "g3-m02-l06",
-					"check": "64/8 = 8"
+					"ask": "A rectangle is cut into 3 rows of 5 same-size squares. How many squares are there?",
+					"answer": "15 squares",
+					"from": "g2-m08-l04",
+					"check": "5+5+5 = 15"
 				},
 				{
 					"ask": "8 × 9 = ? Break it into two easier facts.",
@@ -960,10 +957,11 @@
 					"check": "5*7+2*7 = 49"
 				},
 				{
-					"ask": "A hiking club has 40 people. Each guide leads 8 people. How many guides are needed?",
-					"answer": "5 guides",
-					"from": "g3-m02-l06",
-					"check": "40/8 = 5"
+					"ask": "The short hand is just past 7 and the long hand points at 4. What time is it?",
+					"answer": "7:20",
+					"from": "g2-m07-l01",
+					"how": "Count by fives to the 4: 5, 10, 15, 20.",
+					"check": "4*5 = 20"
 				},
 				{
 					"ask": "32 ÷ 8 = ?",
@@ -1030,10 +1028,10 @@
 					"check": "5*7+7 = 42"
 				},
 				{
-					"ask": "Tell a story for 6 × 10 about money.",
-					"answer": "A good story has 6 groups of 10, such as 6 dimes worth 10 cents each, 60 cents.",
-					"from": "g3-m01-l03",
-					"check": "6*10 = 60"
+					"ask": "What is 100 less than 640?",
+					"answer": "540",
+					"from": "g2-m05-l01",
+					"check": "640-100 = 540"
 				},
 				{
 					"ask": "81 dancers line up in 9 equal rows. How many dancers are in each row?",
@@ -1082,11 +1080,10 @@
 					"check": "5*8*2 = 80"
 				},
 				{
-					"ask": "A bus trip is 50 miles each way. The bus makes 7 one-way trips. How many miles does it drive?",
-					"answer": "350 miles",
-					"from": "g3-m03-l05",
-					"how": "7 × 5 tens is 35 tens.",
-					"check": "7*50 = 350"
+					"ask": "Write 14 as a double.",
+					"answer": "7 + 7",
+					"from": "g2-m02-l03",
+					"check": "7+7 = 14"
 				},
 				{
 					"ask": "9 × 9 = ?",
@@ -1095,10 +1092,11 @@
 					"check": "9*9 = 81"
 				},
 				{
-					"ask": "A coach shares 30 tennis balls equally among 6 baskets. How many balls are in each basket?",
-					"answer": "5 balls",
-					"from": "g3-m02-l06",
-					"check": "30/6 = 5"
+					"ask": "28 + 35 + 12 = ?",
+					"answer": "75",
+					"from": "g2-m04-l06",
+					"how": "28 and 12 make 40.",
+					"check": "28+35+12 = 75"
 				},
 				{
 					"ask": "A cabinet has 7 rows of 5 drawers. How many drawers?",
@@ -1267,10 +1265,10 @@
 					"check": "35/5 = 7"
 				},
 				{
-					"ask": "A ribbon maker cuts 7 bows from each roll. How many rolls does she need for 49 bows?",
-					"answer": "7 rolls",
-					"from": "g3-m03-l06",
-					"check": "49/7 = 7"
+					"ask": "A ribbon is 50 inches long. You cut off 18 inches. How long is the rest?",
+					"answer": "32 inches",
+					"from": "g2-m06-l06",
+					"check": "50-18 = 32"
 				},
 				{
 					"ask": "8 × 7 = ? Tell how you broke it apart.",
@@ -1291,10 +1289,11 @@
 					"check": "36/9 = 4"
 				},
 				{
-					"ask": "3 × 80 = ?",
-					"answer": "240",
-					"from": "g3-m03-l05",
-					"check": "3*80 = 240"
+					"ask": "Write >, = or <: 509 ___ 590.",
+					"answer": "509 < 590",
+					"from": "g2-m03-l06",
+					"how": "The hundreds match, so look at the tens.",
+					"check": "590-509 = 81"
 				},
 				{
 					"ask": "\"42 chairs are in 6 equal rows. How many are in each row?\" Lars writes 42 × 6 = ?. Is that right? Fix it.",
@@ -1391,10 +1390,10 @@
 		{
 			"problems": [
 				{
-					"ask": "How many tens are in 6 × 70? What is the product?",
-					"answer": "42 tens, 420",
-					"from": "g3-m03-l05",
-					"check": "6*70 = 420"
+					"ask": "Ivy has 90 cents. She buys an eraser for 45 cents. How much is left?",
+					"answer": "45 cents",
+					"from": "g2-m07-l04",
+					"check": "90-45 = 45"
 				},
 				{
 					"ask": "A plane has 96 seats. 47 people sit down, then 29 more. How many seats are still empty?",
@@ -1404,11 +1403,11 @@
 					"check": "96-47-29 = 20"
 				},
 				{
-					"ask": "5 kids share 40 stickers equally. Then each kid finds 4 more. How many does each kid have?",
-					"answer": "12 stickers",
-					"from": "g3-m04-l02",
-					"how": "40 ÷ 5 = 8, then 8 + 4 = 12.",
-					"check": "40/5+4 = 12"
+					"ask": "503 - 267 = ?",
+					"answer": "236",
+					"from": "g2-m05-l04",
+					"how": "There are no tens, so break a hundred first.",
+					"check": "503-267 = 236"
 				},
 				{
 					"ask": "A gardener plants 72 bulbs in 8 equal rows. How many bulbs are in a row?",
@@ -1526,11 +1525,9 @@
 		{
 			"problems": [
 				{
-					"ask": "7 × 4 + 5 = n. What is n?",
-					"answer": "33",
-					"from": "g3-m04-l03",
-					"how": "Multiply first: 28. Then add 5.",
-					"check": "7*4+5 = 33"
+					"ask": "A rectangle is cut into 3 equal shares. What is one share called? How many make the whole?",
+					"answer": "A third. 3 thirds make the whole.",
+					"from": "g2-m08-l05"
 				},
 				{
 					"ask": "Paul has 84 cents. He buys a stamp for 55 cents and then finds a dime. How much does he have?",
@@ -1546,11 +1543,11 @@
 					"check": "18/2 = 9"
 				},
 				{
-					"ask": "A dragon in a story has 5 rows of 8 scales on its tail and 13 scales on its nose. How many scales is that?",
-					"answer": "53 scales",
-					"from": "g3-m04-l02",
-					"how": "5 × 8 = 40, then 40 + 13.",
-					"check": "5*8+13 = 53"
+					"ask": "A tower has 17 blocks. That is 8 more than a wall has. How many blocks does the wall have?",
+					"answer": "9 blocks",
+					"from": "g2-m01-l05",
+					"how": "The wall has fewer.",
+					"check": "17-8 = 9"
 				},
 				{
 					"ask": "(14 + 10) ÷ 4 = n. What is n?",
@@ -1669,11 +1666,11 @@
 					"check": "9+5 = 14"
 				},
 				{
-					"ask": "p + 4 × 5 = 29. What is p?",
-					"answer": "9",
-					"from": "g3-m04-l03",
-					"how": "4 × 5 = 20 first. Then p + 20 = 29.",
-					"check": "29-4*5 = 9"
+					"ask": "How many tens are in 300?",
+					"answer": "30 tens",
+					"from": "g2-m03-l01",
+					"how": "10 tens are in each hundred.",
+					"check": "30*10 = 300"
 				},
 				{
 					"ask": "Without adding, is 18 + 27 even or odd? How do you know?",
@@ -1755,11 +1752,10 @@
 					"check": "9*8 = 72"
 				},
 				{
-					"ask": "3 friends each pick 8 apples. They put all the apples into 4 equal pies. How many apples go in each pie?",
-					"answer": "6 apples",
-					"from": "g3-m04-l02",
-					"how": "3 × 8 = 24, then 24 ÷ 4 = 6.",
-					"check": "3*8/4 = 6"
+					"ask": "80 - 43 = ?",
+					"answer": "37",
+					"from": "g2-m04-l04",
+					"check": "80-43 = 37"
 				},
 				{
 					"ask": "9 painters share 63 tubes of paint equally. How many tubes does each painter get?",
@@ -1805,11 +1801,11 @@
 					"check": "800-795 = 5"
 				},
 				{
-					"ask": "Ike says 6 × 9 = 55. How can even and odd catch the mistake?",
-					"answer": "6 is even, so the product must be even. 55 is odd. The answer is 54.",
-					"from": "g3-m04-l07",
-					"how": "If either factor is even, everything can be put in pairs.",
-					"check": "6*9 = 54"
+					"ask": "An array has 5 rows and 3 columns. Add by columns to find how many.",
+					"answer": "15",
+					"from": "g2-m02-l05",
+					"how": "Each of the 3 columns has 5.",
+					"check": "5+5+5 = 15"
 				},
 				{
 					"ask": "A snowflake has 6 arms. How many arms do 8 snowflakes have?",
@@ -1851,11 +1847,10 @@
 					"check": "6+9 = 15"
 				},
 				{
-					"ask": "Write one equation with a letter for this story: \"Vida had some coins. She found 8 and spent 5. Now she has 21.\" Solve it.",
-					"answer": "c + 8 - 5 = 21, and c = 18 coins",
-					"from": "g3-m04-l03",
-					"how": "Undo it from the end: 21 + 5 = 26, then 26 - 8 = 18.",
-					"check": "21+5-8 = 18"
+					"ask": "One worm is 14 centimeters long. Another is 9 centimeters long. How much longer is the first one?",
+					"answer": "5 centimeters",
+					"from": "g2-m06-l05",
+					"check": "14-9 = 5"
 				},
 				{
 					"ask": "Without multiplying, is 7 × 9 even or odd? How do you know?",
@@ -1958,11 +1953,9 @@
 					"check": "24/3 = 8"
 				},
 				{
-					"ask": "Round 271 to the nearest hundred.",
-					"answer": "300",
-					"from": "g3-m05-l02",
-					"how": "271 is past the halfway point, 250.",
-					"check": "300-271 = 29"
+					"ask": "Is 10:30 a.m. in the morning or at night?",
+					"answer": "In the morning",
+					"from": "g2-m07-l02"
 				},
 				{
 					"ask": "Ola had 88 trading cards. She gave 19 to a friend and lost 32. She says 57 are left. Estimate to see if that makes sense, then fix it.",
@@ -1992,11 +1985,10 @@
 					"check": "169+204+158 = 531"
 				},
 				{
-					"ask": "A baker makes 6 trays of 9 pretzels. She sells 25. How many are left?",
-					"answer": "29 pretzels",
-					"from": "g3-m04-l02",
-					"how": "54 - 25 = 29.",
-					"check": "6*9-25 = 29"
+					"ask": "340 + 225 = ?",
+					"answer": "565",
+					"from": "g2-m05-l02",
+					"check": "340+225 = 565"
 				},
 				{
 					"ask": "A stadium has 405 blue seats and 388 red seats. How many seats?",
@@ -2119,10 +2111,10 @@
 					"check": "645-283 = 362"
 				},
 				{
-					"ask": "A hexagon-shaped table seats 6 people. How many tables do 54 people need?",
-					"answer": "9 tables",
-					"from": "g3-m03-l06",
-					"check": "54/6 = 9"
+					"ask": "A bar graph shows 12 votes for soccer, 7 for tag and 5 for chess. How many more votes did soccer get than tag and chess together?",
+					"answer": "None. Tag and chess together also have 12 votes.",
+					"from": "g2-m07-l07",
+					"check": "12-7-5 = 0"
 				},
 				{
 					"ask": "Fay says 700 - 368 = 442. Check by adding. What did Fay forget?",
@@ -2164,11 +2156,10 @@
 					"check": "532-148 = 384"
 				},
 				{
-					"ask": "Amrit packs 4 lunches with 5 crackers in each, then sneaks out 2 of the crackers and eats them. Write one equation with a letter for the crackers still packed. Solve it.",
-					"answer": "4 × 5 - 2 = c, and c = 18 crackers",
-					"from": "g3-m04-l03",
-					"how": "20 - 2 = 18.",
-					"check": "4*5-2 = 18"
+					"ask": "79 - 34 = ?",
+					"answer": "45",
+					"from": "g2-m04-l03",
+					"check": "79-34 = 45"
 				},
 				{
 					"ask": "804 - 326 = ?",
@@ -2234,18 +2225,15 @@
 					"check": "330-59 = 271"
 				},
 				{
-					"ask": "A pet store has 5 tanks with 7 fish in each and 1 tank with 12 fish. How many fish?",
-					"answer": "47 fish",
-					"from": "g3-m04-l02",
-					"how": "35 + 12.",
-					"check": "5*7+12 = 47"
+					"ask": "Dot has 3 packs of 5 pens and gives away 4 pens. How many pens are left?",
+					"answer": "11 pens",
+					"from": "g2-m01-l06",
+					"check": "5+5+5-4 = 11"
 				},
 				{
-					"ask": "Estimate 285 + 412 by rounding to the nearest hundred.",
-					"answer": "About 300 + 400 = 700",
-					"from": "g3-m05-l06",
-					"how": "The exact sum is 697.",
-					"check": "300+400 = 700"
+					"ask": "A shape has 6 sides. How many corners does it have, and what is its name?",
+					"answer": "6 corners. It is a hexagon.",
+					"from": "g2-m08-l01"
 				},
 				{
 					"ask": "A phone battery lasts 9 hours. How many hours do 6 full batteries last, one after another?",
@@ -2346,9 +2334,10 @@
 			"timed": 40,
 			"problems": [
 				{
-					"ask": "How many pieces of size 1/8 make 6/8?",
-					"answer": "6",
-					"from": "g3-m06-l02"
+					"ask": "720 - 385 = ?",
+					"answer": "335",
+					"from": "g2-m05-l04",
+					"check": "720-385 = 335"
 				},
 				{
 					"ask": "Which number rounds to 240: 234, 238 or 246?",
@@ -2476,10 +2465,11 @@
 					"check": "277+465 = 742"
 				},
 				{
-					"ask": "Which is the best estimate for 612 + 189: 700, 800 or 900?",
-					"answer": "800",
-					"from": "g3-m05-l06",
-					"check": "600+200 = 800"
+					"ask": "Write seven hundred four as a number.",
+					"answer": "704",
+					"from": "g2-m03-l04",
+					"how": "There are no tens, so write a 0 there.",
+					"check": "700+4 = 704"
 				},
 				{
 					"ask": "6 × 9 = ?",
@@ -2521,9 +2511,11 @@
 		{
 			"problems": [
 				{
-					"ask": "How many lengths of 1/8 do you mark off from 0 to land on 7/8?",
-					"answer": "7",
-					"from": "g3-m06-l03"
+					"ask": "14 + 23 + 16 + 7 = ?",
+					"answer": "60",
+					"from": "g2-m04-l07",
+					"how": "14 and 16 make 30. 23 and 7 make 30.",
+					"check": "14+23+16+7 = 60"
 				},
 				{
 					"ask": "750 - 482 = ?",
@@ -2589,10 +2581,9 @@
 					"check": "4-1 = 3"
 				},
 				{
-					"ask": "Tom says 3/4 = 4/5, because he added 1 to the top and the bottom. Why is that wrong?",
-					"answer": "Adding the same number changes the size. 3/4 is 1/4 away from 1, and 4/5 is only 1/5 away.",
-					"from": "g3-m06-l04",
-					"how": "Equal fractions cover the same length on a strip. 3/4 is equal to 6/8."
+					"ask": "You measure a desk in inches and then in feet. Which number is smaller?",
+					"answer": "The number of feet, because a foot is longer than an inch",
+					"from": "g2-m06-l03"
 				},
 				{
 					"ask": "Count by sixths from 1/6 to 5/6.",
@@ -2649,10 +2640,10 @@
 		{
 			"problems": [
 				{
-					"ask": "Put these in order from least to greatest: 3/4, 3/8, 3/6.",
-					"answer": "3/8, 3/6, 3/4",
-					"from": "g3-m06-l06",
-					"how": "All have 3 parts. Eighths are the smallest parts and fourths are the biggest."
+					"ask": "You have 1 quarter, 3 dimes and 2 nickels. How many cents is that?",
+					"answer": "65 cents",
+					"from": "g2-m07-l03",
+					"check": "25+30+10 = 65"
 				},
 				{
 					"ask": "Mo says 8/8 is greater than 2/2 because the numbers are bigger. Is Mo right?",
@@ -2703,11 +2694,10 @@
 					"check": "2/3-2/6 = 1/3"
 				},
 				{
-					"ask": "A recipe needs 4/6 cup of milk, but the only scoop holds 1/3 cup. How many scoops do you need?",
-					"answer": "2 scoops",
-					"from": "g3-m06-l04",
-					"how": "2/3 is the same amount as 4/6.",
-					"check": "4/6 = 2/3"
+					"ask": "Count by 2s from 36 to 44. Are those numbers odd or even?",
+					"answer": "36, 38, 40, 42, 44. They are even.",
+					"from": "g2-m02-l02",
+					"check": "36+2*4 = 44"
 				},
 				{
 					"ask": "Write 5 as a fraction with 1 on the bottom.",
@@ -2808,11 +2798,11 @@
 					"check": "56/8 = 7"
 				},
 				{
-					"ask": "Which of these are whole numbers: 3/3, 3/1, 1/3, 6/2?",
-					"answer": "3/3, 3/1 and 6/2",
-					"from": "g3-m06-l05",
-					"how": "3/3 is 1, 3/1 is 3 and 6/2 is 3.",
-					"check": "6/2 = 3"
+					"ask": "8 + 6 = ? 14 - 6 = ?",
+					"answer": "14 and 8",
+					"from": "g2-m01-l03",
+					"how": "One fact gives you the other.",
+					"check": "14-6 = 8"
 				},
 				{
 					"ask": "It is 9 minutes after 2. Lena writes 2:9. What should she write, and why?",
@@ -2867,10 +2857,11 @@
 					"check": "10+20 = 30"
 				},
 				{
-					"ask": "Two friends paint fences of the same size. Bea has painted 3/6 of hers. Cy has painted 3/4 of his. Who has painted more?",
-					"answer": "Cy, because fourths are bigger than sixths",
-					"from": "g3-m06-l06",
-					"check": "3/4-3/6 = 1/4"
+					"ask": "What is 430 + 210? Jump by hundreds, then by tens.",
+					"answer": "640",
+					"from": "g2-m05-l05",
+					"how": "430, 530, 630, 640.",
+					"check": "430+210 = 640"
 				},
 				{
 					"ask": "Mirko says it is 80 minutes from 6:30 to 7:10, because 710 - 630 = 80. What went wrong?",
@@ -2942,16 +2933,15 @@
 					"check": "7*9 = 63"
 				},
 				{
-					"ask": "Ravi leaves home at 9:10. He walks for 12 minutes, then rides a bus for 25 minutes. When does he arrive?",
-					"answer": "9:47",
-					"from": "g3-m07-l03",
-					"how": "12 + 25 = 37 minutes in all, and 9:10 plus 37 minutes is 9:47.",
-					"check": "10+12+25 = 47"
+					"ask": "A number line goes 0, 10, 20 and on to 100. You start at 30 and jump 25. Where do you land?",
+					"answer": "55",
+					"from": "g2-m06-l07",
+					"check": "30+25 = 55"
 				},
 				{
-					"ask": "Which is the best estimate for a bowling ball: 6 grams, 6 kilograms or 60 kilograms?",
-					"answer": "6 kilograms",
-					"from": "g3-m07-l04"
+					"ask": "Two kids each get half of the same size sandwich. One half is a triangle and one is a rectangle. Did they get the same amount?",
+					"answer": "Yes. Equal shares of the same whole are the same amount, even with different shapes.",
+					"from": "g2-m08-l06"
 				},
 				{
 					"ask": "Always, sometimes or never: a number of fourths can also be written as eighths. Explain.",
@@ -3049,10 +3039,10 @@
 		{
 			"problems": [
 				{
-					"ask": "One watermelon has a mass of 7 kilograms. What is the mass of 6 watermelons like it?",
-					"answer": "42 kilograms",
-					"from": "g3-m07-l06",
-					"check": "6*7 = 42"
+					"ask": "How many hundreds make 900?",
+					"answer": "9 hundreds",
+					"from": "g2-m03-l02",
+					"check": "9*100 = 900"
 				},
 				{
 					"ask": "Which is later: 3:09 p.m. or 3:51 a.m.?",
@@ -3143,9 +3133,10 @@
 					"from": "g3-m07-l05"
 				},
 				{
-					"ask": "Would you measure a refrigerator in grams or kilograms?",
-					"answer": "Kilograms",
-					"from": "g3-m07-l04"
+					"ask": "A baker makes 38 rolls in the morning and 45 after lunch. How many rolls is that?",
+					"answer": "83 rolls",
+					"from": "g2-m04-l02",
+					"check": "38+45 = 83"
 				},
 				{
 					"ask": "Which is greater: 7/8 or 5/8? How do you know?",
@@ -3194,10 +3185,10 @@
 					"check": "22+22 = 44"
 				},
 				{
-					"ask": "30 kilograms of rice fill 5 equal bags. What is the mass of each bag?",
-					"answer": "6 kilograms",
-					"from": "g3-m07-l06",
-					"check": "30/5 = 6"
+					"ask": "A school has 367 books on one wall and 254 on another. How many books is that?",
+					"answer": "621 books",
+					"from": "g2-m05-l03",
+					"check": "367+254 = 621"
 				},
 				{
 					"ask": "In a picture graph, each star = 5 books. A row has 6 stars. How many books?",
@@ -3213,11 +3204,10 @@
 					"check": "4/1-4/4 = 3"
 				},
 				{
-					"ask": "Dara wants to be done with chores at 6:20. They take 35 minutes. When should Dara start?",
-					"answer": "5:45",
-					"from": "g3-m07-l03",
-					"how": "Back 20 minutes to 6:00, then 15 more.",
-					"check": "60+20-35 = 45"
+					"ask": "In a picture graph, each star is 1 book. Ray has 8 stars and Bea has 5. How many books did they read together?",
+					"answer": "13 books",
+					"from": "g2-m07-l06",
+					"check": "8+5 = 13"
 				},
 				{
 					"ask": "Each drop = 2 liters. A row shows 9 liters. How many drops are in the row?",
@@ -3308,10 +3298,10 @@
 		{
 			"problems": [
 				{
-					"ask": "A bar graph's scale counts by 5s. A bar ends on the third line above 0. What does it show?",
-					"answer": "15",
-					"from": "g3-m08-l03",
-					"check": "3*5 = 15"
+					"ask": "Pat has 40 beads. After buying more, Pat has 72. How many did Pat buy?",
+					"answer": "32 beads",
+					"from": "g2-m01-l04",
+					"check": "72-40 = 32"
 				},
 				{
 					"ask": "Jess rounds only one number to estimate 385 + 214: 400 + 214 = 614. Is there a quicker way?",
@@ -3334,10 +3324,11 @@
 					"check": "1000-450-275 = 275"
 				},
 				{
-					"ask": "The key says each picture = 5. How many pictures show 45?",
-					"answer": "9 pictures",
-					"from": "g3-m08-l02",
-					"check": "45/5 = 9"
+					"ask": "A crayon starts at the 2 on an inch ruler and ends at the 6. How long is it?",
+					"answer": "4 inches",
+					"from": "g2-m06-l01",
+					"how": "Count the inches between, not the last number.",
+					"check": "6-2 = 4"
 				},
 				{
 					"ask": "A swim race starts at 1:48 and lasts 26 minutes. When does it end?",
@@ -3465,11 +3456,10 @@
 					"check": "13/4-1 = 9/4"
 				},
 				{
-					"ask": "A picture graph has a key of 5 votes. Pasta has 7 pictures, rice has 4 and soup has 2. How many more votes does pasta have than rice and soup together?",
-					"answer": "5 more votes",
-					"from": "g3-m08-l04",
-					"how": "Pasta: 35. Rice and soup: 20 + 10 = 30.",
-					"check": "7*5-(4*5+2*5) = 5"
+					"ask": "What is 10 more than 395?",
+					"answer": "405",
+					"from": "g2-m05-l01",
+					"check": "395+10 = 405"
 				},
 				{
 					"ask": "A panda will eat 14 kilograms of bamboo today. It has eaten 9 kilograms so far. How many kilograms are left to eat?",
@@ -3503,9 +3493,9 @@
 					"check": "12-7+9-6 = 8"
 				},
 				{
-					"ask": "A leaf ends between 2 1/2 and 2 3/4 inches, but closer to 2 3/4. How long is it to the nearest quarter inch?",
-					"answer": "2 3/4 inches",
-					"from": "g3-m08-l05"
+					"ask": "How many faces does a cube have? What shape is each one?",
+					"answer": "6 faces, and each one is a square",
+					"from": "g2-m08-l03"
 				},
 				{
 					"ask": "A bar graph shows shells found: Ama 35, Bo 20, Cruz 50. How many fewer did Cruz find than Ama and Bo together?",
@@ -3572,9 +3562,10 @@
 			"timed": 40,
 			"problems": [
 				{
-					"ask": "A line plot shows these fish lengths in inches: 2, 2 1/2, 2 1/2, 3, 2 1/2, 3 1/2. How many X's go above 2 1/2?",
-					"answer": "3",
-					"from": "g3-m08-l06"
+					"ask": "It is 11:45. Where does the long hand point?",
+					"answer": "At the 9",
+					"from": "g2-m07-l01",
+					"check": "9*5 = 45"
 				},
 				{
 					"ask": "Without multiplying, say if 7 × 6 × 5 is even or odd. How do you know?",
@@ -3634,9 +3625,10 @@
 					"check": "700-400 = 300"
 				},
 				{
-					"ask": "A shape is covered by 14 unit squares with no gaps and no overlaps. What is its area?",
-					"answer": "14 square units",
-					"from": "g3-m09-l01"
+					"ask": "A shop had 91 apples and sold 57. How many are left?",
+					"answer": "34 apples",
+					"from": "g2-m04-l04",
+					"check": "91-57 = 34"
 				},
 				{
 					"ask": "830 - 467 = ?",
@@ -3756,10 +3748,10 @@
 					"check": "45+30-70 = 5"
 				},
 				{
-					"ask": "Is an area of 20 square centimeters the same as an area of 20 square inches? Explain.",
-					"answer": "No. A square inch is bigger than a square centimeter, so 20 square inches is more space.",
-					"from": "g3-m09-l02",
-					"how": "The number is only half of the answer. The unit is the other half."
+					"ask": "Write an adding sum for 2 rows of 8 chairs.",
+					"answer": "8 + 8 = 16",
+					"from": "g2-m02-l04",
+					"check": "8+8 = 16"
 				},
 				{
 					"ask": "Each bucket holds 6 liters. A pool needs 60 liters, and you have already poured in 24. How many more buckets do you need?",
@@ -3836,9 +3828,10 @@
 					"check": "3*8 = 24"
 				},
 				{
-					"ask": "Twigs measure 3 1/4, 3 1/2, 3 1/4, 4, 3 1/4 and 3 3/4 inches. Which length is the most common?",
-					"answer": "3 1/4 inches",
-					"from": "g3-m08-l06"
+					"ask": "A pen costs $4 and a book costs $13. You pay with a $20 bill. How much do you get back?",
+					"answer": "$3",
+					"from": "g2-m07-l04",
+					"check": "20-4-13 = 3"
 				},
 				{
 					"ask": "The moon rises at 7:35 p.m. one night. It rises about 50 minutes later the next night. About when is that?",
@@ -3875,10 +3868,10 @@
 		{
 			"problems": [
 				{
-					"ask": "Half of a volleyball court is a square 9 meters on each side. What is the area of that half?",
-					"answer": "81 square meters",
-					"from": "g3-m09-l04",
-					"check": "9*9 = 81"
+					"ask": "Put these in order from least to greatest: 632, 623, 263.",
+					"answer": "263, 623, 632",
+					"from": "g2-m03-l06",
+					"check": "632-623 = 9"
 				},
 				{
 					"ask": "Write >, = or <: 2/3 __ 2/4.",
@@ -3888,11 +3881,10 @@
 					"check": "2/3-2/4 = 1/6"
 				},
 				{
-					"ask": "Cam splits an 8 by 7 rectangle into 8 × 5 and 8 × 3. Why will the area come out wrong?",
-					"answer": "5 + 3 is 8, not 7. It should be 8 × 5 + 8 × 2 = 56.",
-					"from": "g3-m09-l05",
-					"how": "The two parts of the side must add up to the whole side.",
-					"check": "8*5+8*2 = 56"
+					"ask": "Is a door closer to 2 meters tall or 20 meters tall?",
+					"answer": "2 meters",
+					"from": "g2-m06-l04",
+					"how": "A meter is about one big step."
 				},
 				{
 					"ask": "A phone game gives 395 points for level 1 and 214 for level 2. You need 1,000. Estimate how many more you need, then find out.",
@@ -4013,10 +4005,10 @@
 					"check": "9*5+9*3 = 72"
 				},
 				{
-					"ask": "Sam splits an L shape into two rectangles that both include the corner. What will go wrong?",
-					"answer": "The corner gets counted twice, so the area comes out too big.",
-					"from": "g3-m09-l06",
-					"how": "The parts can touch, but they cannot overlap."
+					"ask": "600 - 148 = ?",
+					"answer": "452",
+					"from": "g2-m05-l04",
+					"check": "600-148 = 452"
 				},
 				{
 					"ask": "A hat costs 9 dollars. Mai buys some hats and a 12-dollar scarf. She spends 48 dollars. Solve h × 9 + 12 = 48. How many hats?",
@@ -4085,10 +4077,9 @@
 					"how": "If the totals differ, one of you has a gap, an overlap or a wrong side."
 				},
 				{
-					"ask": "A square rug has an area of 36 square feet. How long is each side?",
-					"answer": "6 feet",
-					"from": "g3-m09-l04",
-					"check": "6*6 = 36"
+					"ask": "Draw a shape with 4 equal sides and 4 square corners. What did you draw?",
+					"answer": "A square",
+					"from": "g2-m08-l02"
 				},
 				{
 					"ask": "How many lengths of 1/3 do you mark off from 0 to reach 1?",
@@ -4151,11 +4142,11 @@
 					"check": "8*4-27 = 5"
 				},
 				{
-					"ask": "A swimming pool is 50 meters long and 25 meters wide. How far is it to walk all the way around the edge?",
-					"answer": "150 meters",
-					"from": "g3-m10-l01",
-					"how": "50 + 25 = 75, and there are two of those.",
-					"check": "50+25+50+25 = 150"
+					"ask": "Use 7 + 7 to find 7 + 8.",
+					"answer": "15",
+					"from": "g2-m01-l01",
+					"how": "One more than the double.",
+					"check": "7+7+1 = 15"
 				},
 				{
 					"ask": "7 × 6 = 7 × 5 + 7 × __ = ?",
@@ -4170,10 +4161,10 @@
 					"check": "3*3-2*4 = 1"
 				},
 				{
-					"ask": "A square has a perimeter of 28 feet. How long is one side?",
-					"answer": "7 feet",
-					"from": "g3-m10-l02",
-					"check": "28/4 = 7"
+					"ask": "Five leaves measure 3, 4, 4, 5 and 4 inches. On a line plot, how many Xs go above the 4?",
+					"answer": "3 Xs",
+					"from": "g2-m07-l05",
+					"how": "One X for each leaf that is 4 inches long."
 				},
 				{
 					"ask": "A swimming pool is an L shape: a 10 by 5 meter part and a 4 by 4 meter part. What is its area?",
@@ -4269,16 +4260,15 @@
 		{
 			"problems": [
 				{
-					"ask": "A shape has 4 square corners. Its sides are 8 cm, 3 cm, 8 cm and 3 cm. Give it two names.",
-					"answer": "Rectangle and quadrilateral",
-					"from": "g3-m10-l04"
+					"ask": "Lee finds 199 + 46 by adding 200 + 45. Does that work? Why?",
+					"answer": "Yes. It moves 1 from the 46 to the 199, so the total stays 245.",
+					"from": "g2-m05-l06",
+					"check": "199+46 = 200+45"
 				},
 				{
-					"ask": "Find two rectangles that both have a perimeter of 18 units. Which has more area?",
-					"answer": "Any two of 1 by 8 (area 8), 2 by 7 (14), 3 by 6 (18) and 4 by 5 (20). The one closer to a square has more.",
-					"from": "g3-m10-l03",
-					"how": "The length and width must add to 9.",
-					"check": "4*5 = 20"
+					"ask": "What would you use to measure around a tree: a ruler or a measuring tape?",
+					"answer": "A measuring tape, because it bends",
+					"from": "g2-m06-l02"
 				},
 				{
 					"ask": "7 × ? = 56. Which division does it solve?",
@@ -4410,9 +4400,11 @@
 					"check": "1+3 = 4"
 				},
 				{
-					"ask": "Always, sometimes or never: a square is a quadrilateral.",
-					"answer": "Always, because it has 4 sides",
-					"from": "g3-m10-l05"
+					"ask": "93 - 88 = ?",
+					"answer": "5",
+					"from": "g2-m04-l05",
+					"how": "Count up from 88.",
+					"check": "93-88 = 5"
 				},
 				{
 					"ask": "A lasagna is cut into 24 squares for 8 people to share equally. How many squares does each person get? What fraction of the lasagna is that?",
@@ -4434,9 +4426,10 @@
 					"check": "8*6-2*3 = 42"
 				},
 				{
-					"ask": "A square is split into 3 parts with equal areas. What fraction of the area is each part?",
-					"answer": "1/3",
-					"from": "g3-m10-l06"
+					"ask": "A graph shows 14 sunny days, 9 rainy days and 7 cloudy days. How many days is that in all?",
+					"answer": "30 days",
+					"from": "g2-m07-l07",
+					"check": "14+9+7 = 30"
 				},
 				{
 					"ask": "A playing card is about 3 inches by 4 inches. What is its area?",
@@ -4529,11 +4522,10 @@
 					"check": "60-1 = 59"
 				},
 				{
-					"ask": "4 × 5 × 4 = ?",
-					"answer": "80",
-					"from": "g3-m01-l05",
-					"how": "20 × 4 is 8 tens.",
-					"check": "4*5*4 = 80"
+					"ask": "Can you share 18 stickers equally between 2 kids? How many does each get?",
+					"answer": "Yes, 9 each",
+					"from": "g2-m02-l03",
+					"check": "9+9 = 18"
 				},
 				{
 					"ask": "What fraction is 5 lengths of 1/8 from 0?",
@@ -4592,10 +4584,10 @@
 					"check": "56/7 = 8"
 				},
 				{
-					"ask": "Joon cuts a circle into 4 pieces. Two are big and two are small. Joon calls each one 1/4. Is that right?",
-					"answer": "No. For fourths, all 4 parts must have equal areas.",
-					"from": "g3-m10-l06",
-					"how": "4 pieces are not always fourths."
+					"ask": "What number is 900 + 7?",
+					"answer": "907",
+					"from": "g2-m03-l05",
+					"check": "900+7 = 907"
 				},
 				{
 					"ask": "A farm has 455 sheep. Round to the nearest ten.",
@@ -4690,10 +4682,10 @@
 					"check": "5*10+5*3 = 65"
 				},
 				{
-					"ask": "Write >, = or <: 6/8 __ 6/6.",
-					"answer": "6/8 < 6/6",
-					"from": "g3-m06-l06",
-					"check": "6/6-6/8 = 1/4"
+					"ask": "A circle is cut into 4 equal shares, and you color 2. Is that half of the circle?",
+					"answer": "Yes. 2 fourths cover the same amount as 1 half.",
+					"from": "g2-m08-l05",
+					"check": "2/4 = 1/2"
 				},
 				{
 					"ask": "20 kids and 4 parents ride in rafts that hold 6 people. How many rafts do they need?",
@@ -4753,11 +4745,10 @@
 					"check": "1-3/4 = 1/4"
 				},
 				{
-					"ask": "3 × 9 + 4 × 2 = n. What is n?",
-					"answer": "35",
-					"from": "g3-m04-l03",
-					"how": "Do both multiplications first: 27 + 8.",
-					"check": "3*9+4*2 = 35"
+					"ask": "785 - 442 = ?",
+					"answer": "343",
+					"from": "g2-m05-l02",
+					"check": "785-442 = 343"
 				},
 				{
 					"ask": "You have 20 feet of fence for a rectangle chicken yard. What sides give the most room? How do you know?",
@@ -4790,10 +4781,10 @@
 					"from": "g3-m10-l05"
 				},
 				{
-					"ask": "9 × 70 = ?",
-					"answer": "630",
-					"from": "g3-m03-l05",
-					"check": "9*70 = 630"
+					"ask": "A red rope is 36 feet long. A blue rope is 15 feet shorter. How long is the blue rope?",
+					"answer": "21 feet",
+					"from": "g2-m06-l06",
+					"check": "36-15 = 21"
 				},
 				{
 					"ask": "A phone screen is 6 inches by 3 inches. What is its area?",
@@ -4815,11 +4806,11 @@
 					"check": "700-682 = 18"
 				},
 				{
-					"ask": "A choir buys 7 boxes of 8 candles. 50 people each get 1 candle. How many candles are left?",
-					"answer": "6 candles",
-					"from": "g3-m04-l02",
-					"how": "56 - 50.",
-					"check": "7*8-50 = 6"
+					"ask": "50 + 27 + 13 = ?",
+					"answer": "90",
+					"from": "g2-m04-l06",
+					"how": "27 and 13 make 40.",
+					"check": "50+27+13 = 90"
 				},
 				{
 					"ask": "Fill in: 6/8 = ?/4",

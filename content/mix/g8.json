@@ -4,17 +4,17 @@
 		{
 			"problems": [
 				{
-					"ask": "A player makes 0.7272... of 33 free throws (72 repeats). Write the fraction in lowest terms. How many went in?",
-					"answer": "8/11; 24 free throws",
-					"from": "g8-m01-l02",
-					"how": "72/99 = 8/11, and 8/11 of 33 is 24.",
-					"check": "72/99*33 = 24"
+					"ask": "Solve 3x + 7 = 28.",
+					"answer": "x = 7",
+					"from": "g7-m06-l02",
+					"how": "Take away 7, then divide by 3.",
+					"check": "3*7+7 = 28"
 				},
 				{
-					"ask": "A 3-meter ribbon is cut into 7 equal pieces. What is the longest that the repeating block of 3/7 could be? Explain without dividing.",
-					"answer": "6 digits. The remainders can only be 1 to 6 (0 would end it), so one must come back within 6 steps.",
-					"from": "g8-m01-l01",
-					"how": "In fact 3/7 = 0.428571..., a block of exactly 6."
+					"ask": "Find −9 + 4.",
+					"answer": "−5",
+					"from": "g7-m03-l02",
+					"check": "-9+4 = -5"
 				},
 				{
 					"ask": "A calculator shows a bus ride as 0.1666... hour (only the 6 repeats). What fraction of an hour is that? How many minutes?",
@@ -152,11 +152,11 @@
 					"check": "4.1**2 = 16.81"
 				},
 				{
-					"ask": "Kiri's telescope notes say a star's brightness changes every 2.8333... days (only the 3 repeats). Write the number as a mixed number.",
-					"answer": "2 5/6 days",
-					"from": "g8-m01-l02",
-					"how": "0.8333...: 100x − 10x = 75, so x = 75/90 = 5/6.",
-					"check": "2+75/90 = 17/6"
+					"ask": "A price goes from $40 to $50. What percent increase is that?",
+					"answer": "25%",
+					"from": "g7-m02-l04",
+					"how": "Compare the change with the old price.",
+					"check": "(50-40)/40*100 = 25"
 				},
 				{
 					"ask": "Always, sometimes or never: \"The square root of a whole number is irrational.\" Give examples.",
@@ -201,11 +201,10 @@
 					"check": "15**2 = 225"
 				},
 				{
-					"ask": "Write 7/22 as a decimal. Where does the repeating start?",
-					"answer": "0.31818...; the block 18 starts after the 3",
-					"from": "g8-m01-l01",
-					"how": "The remainders go 4, 18, 4, 18.",
-					"check": "3/10+18/990 = 7/22"
+					"ask": "Write 5/8 as a decimal.",
+					"answer": "0.625",
+					"from": "g7-m04-l05",
+					"check": "5/8 = 0.625"
 				},
 				{
 					"ask": "Write 0.00999... (only the 9 repeats) in a shorter way. Explain.",
@@ -288,11 +287,10 @@
 		{
 			"problems": [
 				{
-					"ask": "Write 0.8181... as a fraction in lowest terms.",
-					"answer": "9/11",
-					"from": "g8-m01-l02",
-					"how": "81/99.",
-					"check": "81/99 = 9/11"
+					"ask": "Simplify 5x − 8 − 2x + 3.",
+					"answer": "3x − 5",
+					"from": "g7-m05-l01",
+					"check": "5*4-8-2*4+3 = 3*4-5"
 				},
 				{
 					"ask": "Is √2 × √2 rational? Is √2 + √2?",
@@ -397,10 +395,11 @@
 					"how": "3.14 and 22/7 are only close to π."
 				},
 				{
-					"ask": "A cat sleeps 0.6 of the day and a dog 7/12. Who sleeps more? Compare decimals.",
-					"answer": "The cat: 0.6 is more than 0.5833....",
-					"from": "g8-m01-l01",
-					"how": "7 ÷ 12 = 0.58333..., with only the 3 repeating."
+					"ask": "Find 6 − (−11).",
+					"answer": "17",
+					"from": "g7-m03-l04",
+					"how": "Subtracting −11 is adding 11.",
+					"check": "6-(-11) = 17"
 				},
 				{
 					"ask": "Which are irrational: √(4/25), √2, −√36, 2π, 0.0505...?",
@@ -462,11 +461,10 @@
 					"check": "6*10**8/(2*10**5) = 3000"
 				},
 				{
-					"ask": "A lion rests about 5/6 of a day. How many hours is that? Is 5/6 a decimal that ends?",
-					"answer": "20 hours. No, 5/6 = 0.8333....",
-					"from": "g8-m01-l01",
-					"how": "5/6 × 24.",
-					"check": "5/6*24 = 20"
+					"ask": "Find (−7)(6).",
+					"answer": "−42",
+					"from": "g7-m04-l01",
+					"check": "-7*6 = -42"
 				},
 				{
 					"ask": "Write 6³ ÷ 6³ in two ways to show why 6⁰ must be 1.",
@@ -476,11 +474,10 @@
 					"check": "6**3/6**3 = 1"
 				},
 				{
-					"ask": "Write 0.0454545... (45 repeats after one 0) as a fraction in lowest terms.",
-					"answer": "1/22",
-					"from": "g8-m01-l02",
-					"how": "1000x − 10x = 45.45... − 0.45... = 45, so x = 45/990.",
-					"check": "45/990 = 1/22"
+					"ask": "A line through (0, 0) also goes through (4, 10). What is the constant of proportionality?",
+					"answer": "2.5",
+					"from": "g7-m01-l03",
+					"check": "10/4 = 2.5"
 				},
 				{
 					"ask": "A bead maker has 7⁹ tiny beads and packs 7⁶ of them in each crate. How many crates is that? Write one power, then its value.",
@@ -578,10 +575,11 @@
 					"check": "4*10**6*7/100 = 280000"
 				},
 				{
-					"ask": "Write 11/15 as a decimal. What repeats?",
-					"answer": "0.7333...; only the 3",
-					"from": "g8-m01-l01",
-					"how": "11 ÷ 15: after 0.7 the remainder is 5 every time."
+					"ask": "Solve 4(x − 3) = 20.",
+					"answer": "x = 8",
+					"from": "g7-m06-l03",
+					"how": "Divide by 4 first: x − 3 = 5.",
+					"check": "4*(8-3) = 20"
 				},
 				{
 					"ask": "Write 0.00052 and 6,130,000 in scientific notation.",
@@ -681,11 +679,10 @@
 					"check": "4**5/4**3/4**2 = 1"
 				},
 				{
-					"ask": "A quiz team got 0.9090... of its questions right (90 repeats). Write the fraction in lowest terms.",
-					"answer": "10/11",
-					"from": "g8-m01-l02",
-					"how": "90/99.",
-					"check": "90/99 = 10/11"
+					"ask": "A circle has a diameter of 10 inches. About how far is it around? Use 3.14.",
+					"answer": "About 31.4 inches",
+					"from": "g7-m08-l01",
+					"check": "3.14*10 = 31.4"
 				},
 				{
 					"ask": "Estimate 2√10 to the nearest tenth, and say whether it is more than 2π.",
@@ -720,11 +717,10 @@
 					"check": "9**2*3**3 = 3**7"
 				},
 				{
-					"ask": "Is √9 + √16 the same as √25? Work out both.",
-					"answer": "No. 3 + 4 = 7, but √25 = 5.",
-					"from": "g8-m01-l05",
-					"how": "You can't add under the root sign piece by piece.",
-					"check": "9**0.5+16**0.5 = 7"
+					"ask": "A meal costs $32. You leave a 20% tip. How much do you pay in all?",
+					"answer": "$38.40",
+					"from": "g7-m02-l02",
+					"check": "32*1.2 = 38.4"
 				},
 				{
 					"ask": "Rosa solves x² = 64 and writes x = 8. What is missing?",
@@ -748,10 +744,10 @@
 					"check": "0.0072/900 = 0.000008"
 				},
 				{
-					"ask": "The sides of a square are √18 cm. Is its area rational? Is its side?",
-					"answer": "The area is 18 square cm, rational. The side is irrational, because 18 isn't a perfect square.",
-					"from": "g8-m01-l03",
-					"how": "Squaring √18 gives 18."
+					"ask": "Find −54 ÷ (−9).",
+					"answer": "6",
+					"from": "g7-m04-l03",
+					"check": "-54/(-9) = 6"
 				},
 				{
 					"ask": "A phone screen has about 2.6 × 10⁶ dots. A stadium screen has about 9 × 10⁶. About how many times as many dots does the stadium screen have, using single digits?",
@@ -862,11 +858,10 @@
 					"check": "6.8**2 = 46.24"
 				},
 				{
-					"ask": "Write 8⁻² × 8³ ÷ 8² as one power and as a fraction.",
-					"answer": "8⁻¹ = 1/8",
-					"from": "g8-m02-l02",
-					"how": "−2 + 3 − 2 = −1.",
-					"check": "8**3/8**2/8**2 = 1/8"
+					"ask": "Expand −3(2x − 5).",
+					"answer": "−6x + 15",
+					"from": "g7-m05-l02",
+					"check": "-3*(2*4-5) = -6*4+15"
 				},
 				{
 					"ask": "Find the slope of the line through (−2, 5) and (4, −4).",
@@ -945,10 +940,10 @@
 					"check": "5000/0.025 = 200000"
 				},
 				{
-					"ask": "Two lines go up from (0, 0) on the same grid. Always, sometimes or never: \"The steeper line has the greater unit rate.\" Explain.",
-					"answer": "Always. A steeper line rises more for each 1 it runs.",
-					"from": "g8-m03-l01",
-					"how": "On two grids with different scales, looks can fool you."
+					"ask": "A snail goes 3/4 of a foot in 1/2 minute. How fast is that per minute?",
+					"answer": "1 1/2 feet per minute",
+					"from": "g7-m01-l01",
+					"check": "3/4/(1/2) = 1.5"
 				},
 				{
 					"ask": "A square tablecloth has an area of 42 square feet. Squeeze its side between two tenths of a foot.",
@@ -1060,11 +1055,10 @@
 					"check": "1.5*10**3*4*10**4 = 60000000"
 				},
 				{
-					"ask": "Points (1, 2), (4, 8) and (6, 13): are they all on one line? Use slopes.",
-					"answer": "No. From (1, 2) to (4, 8) the slope is 2. From (4, 8) to (6, 13) it is 2.5.",
-					"from": "g8-m03-l03",
-					"how": "On a line every slope triangle gives the same number.",
-					"check": "(13-8)/(6-4) = 2.5"
+					"ask": "On a map, 1 inch is 25 miles. Two towns are 3.5 inches apart. How far is that?",
+					"answer": "87.5 miles",
+					"from": "g7-m07-l02",
+					"check": "3.5*25 = 87.5"
 				},
 				{
 					"ask": "Two climbing robots: one starts at 40 cm and climbs 6 cm a second. The other starts at 12 cm and climbs 10 cm a second. When are they level, and how high?",
@@ -1074,11 +1068,10 @@
 					"check": "40+6*7 = 12+10*7"
 				},
 				{
-					"ask": "A lemonade recipe uses 5 scoops of mix for 8 cups of water. Write the equation for scoops y from cups x. How many cups go with 15 scoops?",
-					"answer": "y = (5/8)x; 24 cups",
-					"from": "g8-m03-l04",
-					"how": "15 ÷ 5/8 = 24.",
-					"check": "15/(5/8) = 24"
+					"ask": "Find −2.4 + 5.1.",
+					"answer": "2.7",
+					"from": "g7-m03-l03",
+					"check": "-2.4+5.1 = 2.7"
 				},
 				{
 					"ask": "Put these in order: 3.2 × 10⁴, 9.9 × 10³, 3.15 × 10⁴. Then add the largest and the smallest.",
@@ -1240,11 +1233,11 @@
 					"check": "7/4 = 1.75"
 				},
 				{
-					"ask": "A museum wall is made of 3.6 × 10⁵ tiny tiles. They cover 9 × 10² square feet. How many tiles is that per square foot?",
-					"answer": "4 × 10² = 400",
-					"from": "g8-m02-l05",
-					"how": "3.6 ÷ 9 = 0.4 and 10⁵ ÷ 10² = 10³.",
-					"check": "360000/900 = 400"
+					"ask": "Is (−3)(−4)(−2) positive or negative? Find it.",
+					"answer": "Negative. It is −24.",
+					"from": "g7-m04-l02",
+					"how": "Three negative factors make a negative.",
+					"check": "-3*(-4)*(-2) = -24"
 				},
 				{
 					"ask": "Solve 0.8y + 1.1 = 0.3y + 4.6.",
@@ -1310,10 +1303,10 @@
 					"check": "2*10**12/(5*10**6) = 400000"
 				},
 				{
-					"ask": "Sela runs 3 laps in 7 minutes and graphs minutes across, laps up. She says the slope is 7/3. What is wrong?",
-					"answer": "Slope is laps ÷ minutes: 3/7 lap per minute. 7/3 is minutes per lap.",
-					"from": "g8-m03-l01",
-					"how": "Rise over run: laps go up, minutes go across."
+					"ask": "A gym costs $25 to join and $15 a month. You have paid $145. How many months is that?",
+					"answer": "8 months",
+					"from": "g7-m06-l04",
+					"check": "(145-25)/15 = 8"
 				},
 				{
 					"ask": "Write (6⁵ × 6⁴) ÷ (6³)² as one power, and find its value.",
@@ -1390,17 +1383,16 @@
 					"check": "130-7*6 = 40+8*6"
 				},
 				{
-					"ask": "Is 2⁶ × 3⁶ the same as 6⁶, 6¹² or 5⁶? Show why.",
-					"answer": "6⁶. Pair each 2 with a 3: six pairs of 2 × 3.",
-					"from": "g8-m02-l01",
-					"how": "(2 × 3)⁶ = 2⁶ × 3⁶.",
-					"check": "2**6*3**6 = 6**6"
+					"ask": "A circle has a radius of 6 cm. Find its area with 3.14.",
+					"answer": "113.04 square centimeters",
+					"from": "g7-m08-l02",
+					"check": "3.14*6**2 = 113.04"
 				},
 				{
-					"ask": "Always, sometimes or never: \"A line with a negative slope goes through the point (0, 0).\" Explain.",
-					"answer": "Sometimes. y = −2x does, but y = −2x + 5 doesn't.",
-					"from": "g8-m03-l03",
-					"how": "Slope tells how a line tilts, not where it sits."
+					"ask": "Factor 12x + 18.",
+					"answer": "6(2x + 3)",
+					"from": "g7-m05-l04",
+					"check": "12*5+18 = 6*(2*5+3)"
 				},
 				{
 					"ask": "Sound travels about 3.4 × 10² meters in a second. Thunder comes 6 seconds after the flash. How far away was the lightning, in scientific notation?",
@@ -1491,11 +1483,11 @@
 					"check": "4*11+3 = 2*11+25"
 				},
 				{
-					"ask": "Between which two whole numbers is ∛100? How do you know?",
-					"answer": "4 and 5, because 4³ = 64 and 5³ = 125.",
-					"from": "g8-m02-l03",
-					"how": "Cube whole numbers until you pass 100.",
-					"check": "4**3 = 64"
+					"ask": "You roll a fair number cube. What is the probability of a number greater than 4?",
+					"answer": "2/6, or 1/3",
+					"from": "g7-m10-l02",
+					"how": "5 and 6 work.",
+					"check": "2/6 = 1/3"
 				},
 				{
 					"ask": "A long rectangle is 3 times as long as it is wide. A square's side is 6 cm more than the rectangle's width. They have the same perimeter. Find the width.",
@@ -1574,10 +1566,10 @@
 					"check": "5*4-3*(4+1) = 2*4-3"
 				},
 				{
-					"ask": "Explain why every line through the origin with slope m has the equation y = mx.",
-					"answer": "The slope triangle from (0, 0) to (x, y) has a rise of y and a run of x, so y ÷ x = m, and y = mx.",
-					"from": "g8-m03-l04",
-					"how": "It works for any point on the line."
+					"ask": "Lemons cost $0.60 each. Write an equation for the cost c of n lemons.",
+					"answer": "c = 0.6n",
+					"from": "g7-m01-l04",
+					"check": "0.6*5 = 3"
 				},
 				{
 					"ask": "Solve 0.25(x + 8) = 0.5x − 1.",
@@ -1654,11 +1646,10 @@
 					"check": "2*(-2)+6 = 2"
 				},
 				{
-					"ask": "Write 12⁰ + 2⁻¹ + 4⁻¹ as one number.",
-					"answer": "1 3/4",
-					"from": "g8-m02-l02",
-					"how": "1 + 1/2 + 1/4.",
-					"check": "1+1/2+1/4 = 1.75"
+					"ask": "How far apart are −3.5 and 2 on a number line?",
+					"answer": "5.5 units",
+					"from": "g7-m03-l05",
+					"check": "2-(-3.5) = 5.5"
 				},
 				{
 					"ask": "Tarek checks (4, 1) in x + y = 5 and says it solves the system x + y = 5 and x − y = 2. What did Tarek miss?",
@@ -1696,11 +1687,11 @@
 					"check": "-3*4+2-(-3*4-7) = 9"
 				},
 				{
-					"ask": "A mountain hut is at 2,400 meters. Walkers go down 300 meters each hour. Write an equation for their height y after x hours. When are they at 900 meters?",
-					"answer": "y = −300x + 2,400; after 5 hours",
-					"from": "g8-m03-l05",
-					"how": "1,500 ÷ 300 = 5.",
-					"check": "-300*5+2400 = 900"
+					"ask": "Solve −2x < 10.",
+					"answer": "x > −5",
+					"from": "g7-m06-l05",
+					"how": "Dividing by a negative flips the sign.",
+					"check": "-2*(-5) = 10"
 				},
 				{
 					"ask": "A blue candle is 30 cm tall and loses 2 cm an hour. A red one is 21 cm tall and loses 0.5 cm an hour. When are they the same height, and how tall?",
@@ -1805,11 +1796,10 @@
 					"check": "2*5+3*6 = 28"
 				},
 				{
-					"ask": "About how many times as heavy is a 6 × 10³ kg elephant as a 3 × 10⁻³ kg hummingbird?",
-					"answer": "About 2 × 10⁶, or 2 million times",
-					"from": "g8-m02-l04",
-					"how": "6 ÷ 3 = 2 and 10³ ÷ 10⁻³ = 10⁶.",
-					"check": "6000/0.003 = 2000000"
+					"ask": "What percent of 80 is 52?",
+					"answer": "65%",
+					"from": "g7-m02-l01",
+					"check": "52/80*100 = 65"
 				},
 				{
 					"ask": "Solve 9 − 4x = −x + 21.",
@@ -1861,11 +1851,10 @@
 					"check": "2*5+3*1 = 13"
 				},
 				{
-					"ask": "A cube of ice has 343 cubic cm. It melts to a cube of 125 cubic cm. How much shorter is each edge?",
-					"answer": "2 cm",
-					"from": "g8-m02-l03",
-					"how": "∛343 = 7 and ∛125 = 5.",
-					"check": "7**3-5**3 = 343-125"
+					"ask": "A 4 by 6 photo is made bigger by a scale factor of 2.5. What are its new sides?",
+					"answer": "10 by 15",
+					"from": "g7-m07-l01",
+					"check": "4*2.5 = 15/1.5"
 				},
 				{
 					"ask": "One, none or infinitely many: y = 4x − 1 and 8x − 2y = 2?",
@@ -1935,10 +1924,11 @@
 					"check": "4*8+2*13 = 58"
 				},
 				{
-					"ask": "A graph has the points (1, 4), (3, 4) and (5, 4). Kai says it isn't a function, because 4 repeats. Is Kai right?",
-					"answer": "No. An output can repeat. What can't happen is one input with two outputs.",
-					"from": "g8-m06-l02",
-					"how": "Use the vertical line test: each vertical line hits at most one point."
+					"ask": "Find (−2.5)(7)(4) in an easy order.",
+					"answer": "−70",
+					"from": "g7-m04-l04",
+					"how": "−2.5 × 4 = −10.",
+					"check": "-2.5*4*7 = -70"
 				},
 				{
 					"ask": "Solve by elimination: 5x + 2y = 16 and 3x − 2y = 0.",
@@ -1961,10 +1951,11 @@
 					"how": "The crossing may be far off your grid paper."
 				},
 				{
-					"ask": "Is it a function? Input: any day of this year. Output: its high temperature in your town. What about the other way, temperature to day?",
-					"answer": "Yes: each day has one high. The other way, no: many days can share a temperature.",
-					"from": "g8-m06-l01",
-					"how": "Each input must have exactly one output."
+					"ask": "Subtract: (7x + 2) − (3x − 4).",
+					"answer": "4x + 6",
+					"from": "g7-m05-l03",
+					"how": "Taking away −4 adds 4.",
+					"check": "7*5+2-(3*5-4) = 4*5+6"
 				},
 				{
 					"ask": "Think of a number. Double it and add 9. You get the same as when you triple it and take away 4. What is the number?",
@@ -2089,10 +2080,10 @@
 					"check": "2*7 = 14"
 				},
 				{
-					"ask": "Make a table that is not a function, with 4 pairs. Then change one number to make it one.",
-					"answer": "Any table where an input repeats with different outputs, such as x 1, 2, 2, 3 and y 5, 6, 7, 8. Change one of the 2s to 4.",
-					"from": "g8-m06-l01",
-					"how": "Only the inputs matter for this test."
+					"ask": "Two angles are complementary. One is 38°. What is the other?",
+					"answer": "52°",
+					"from": "g7-m08-l04",
+					"check": "90-38 = 52"
 				},
 				{
 					"ask": "Write a linear function where the output goes down by 4 each time the input goes up by 1, and the output is 9 when the input is 0. What is the output for 6?",
@@ -2143,10 +2134,10 @@
 					"check": "6-(2-5) = 3*(1+2)"
 				},
 				{
-					"ask": "A vertical line at x = 2 crosses a graph at (2, 1) and (2, −3). What does that tell you?",
-					"answer": "The graph doesn't show y as a function of x: the input 2 has two outputs.",
-					"from": "g8-m06-l02",
-					"how": "This is the vertical line test."
+					"ask": "A table shows (2, 5), (4, 10) and (6, 16). Is it proportional?",
+					"answer": "No. 5 ÷ 2 and 10 ÷ 4 are 2.5, but 16 ÷ 6 is not.",
+					"from": "g7-m01-l02",
+					"check": "5/2 = 10/4"
 				},
 				{
 					"ask": "Mina solves a system and gets 4 = 4. Omar solves another and gets 4 = 9. What do their graphs look like?",
@@ -2193,11 +2184,10 @@
 		{
 			"problems": [
 				{
-					"ask": "A table shows people 3, 5, 9 and the cost of a boat trip in dollars 71, 105, 173. Write the function and find the fixed fee.",
-					"answer": "c = 17p + 20; the fee is $20.",
-					"from": "g8-m07-l01",
-					"how": "(105 − 71) ÷ 2 = 17, and 71 − 51 = 20.",
-					"check": "17*9+20 = 173"
+					"ask": "A recipe needs 2 1/4 cups of milk. You have 60% of that. How much milk do you have?",
+					"answer": "1.35 cups",
+					"from": "g7-m06-l01",
+					"check": "2.25*0.6 = 1.35"
 				},
 				{
 					"ask": "A coffee cart mixes beans at $9 a pound with beans at $15 a pound to make 12 pounds worth $11 a pound. How many pounds of each?",
@@ -2221,11 +2211,11 @@
 					"check": "80+45*2.4 = 50+57.5*2.4"
 				},
 				{
-					"ask": "An online shop charges $19 to ship 2 kg and $31 to ship 6 kg, in a straight-line pattern. What does it charge for 10 kg? What is the charge \"for 0 kg\"?",
-					"answer": "$43; $13",
-					"from": "g8-m07-l02",
-					"how": "$12 more for 4 kg is $3 a kg. 19 − 6 = 13.",
-					"check": "3*10+13 = 43"
+					"ask": "Find −17 + 25 + 17 − 5.",
+					"answer": "20",
+					"from": "g7-m03-l06",
+					"how": "−17 and 17 make zero.",
+					"check": "-17+25+17-5 = 20"
 				},
 				{
 					"ask": "Always, sometimes or never: \"The graph of y = mx + b is a straight line.\" Explain with m = 0.",
@@ -2377,11 +2367,10 @@
 					"check": "4*2+3*(-1) = 5"
 				},
 				{
-					"ask": "Zeb divides y by x at one point, (4, 30), and says the rate is 7.5. The line also goes through (0, 10). What is the real rate, and why did Zeb's way fail?",
-					"answer": "5. Dividing y by x only works for lines through (0, 0).",
-					"from": "g8-m07-l02",
-					"how": "(30 − 10) ÷ 4.",
-					"check": "(30-10)/4 = 5"
+					"ask": "A shop buys a lamp for $24 and marks it up 50%. What is the price?",
+					"answer": "$36",
+					"from": "g7-m02-l03",
+					"check": "24*1.5 = 36"
 				},
 				{
 					"ask": "Rae says 3x + y = 7 and 6x + 2y = 10 are the same line, because 6 and 2 are double 3 and 1. Is Rae right?",
@@ -2439,10 +2428,10 @@
 					"check": "2**3 = 8"
 				},
 				{
-					"ask": "A graph of noise in a stadium: flat, then a sudden jump up, then falling slowly to flat again. Describe it with increasing, decreasing and constant, and guess what happened.",
-					"answer": "Constant, then increasing very fast, then decreasing slowly, then constant. Maybe a goal was scored.",
-					"from": "g8-m07-l04",
-					"how": "Say what each part of the graph does, in order."
+					"ask": "In a random sample of 50 students, 18 walk to school. About how many of the 600 students in the school walk?",
+					"answer": "About 216 students",
+					"from": "g7-m09-l03",
+					"check": "18/50*600 = 216"
 				},
 				{
 					"ask": "Five tacos and 2 drinks cost $21. Three tacos and 4 drinks cost $21 too. What does each cost?",
@@ -2485,10 +2474,10 @@
 					"check": "-2/3*3+6 = 4"
 				},
 				{
-					"ask": "A letter F is turned a quarter turn around a point, then slid 6 cm. The long stroke was 9 cm. How long is it now?",
-					"answer": "9 cm",
-					"from": "g8-m08-l01",
-					"how": "Slides and turns never change lengths."
+					"ask": "A submarine sinks 12.5 meters a minute. What is its change in depth after 6 minutes?",
+					"answer": "−75 meters",
+					"from": "g7-m04-l06",
+					"check": "-12.5*6 = -75"
 				},
 				{
 					"ask": "Which is linear? A) y = x² − x², B) y = 3/x, C) y = x³, D) y = x(x + 2) Explain your choice.",
@@ -2526,10 +2515,11 @@
 					"check": "-3*(-4)+2 = 14"
 				},
 				{
-					"ask": "Alma sketches \"the car speeds up from a stop\" as a flat line on a graph of speed against time. What would you tell Alma?",
-					"answer": "Flat means the speed isn't changing. It should start at 0 and go up.",
-					"from": "g8-m07-l05",
-					"how": "Check what the up axis measures before you draw."
+					"ask": "A room is drawn at 1 inch for 4 feet. In the drawing it is 3 inches by 5 inches. What is the real area?",
+					"answer": "240 square feet",
+					"from": "g7-m07-l03",
+					"how": "It is really 12 feet by 20 feet.",
+					"check": "3*4*5*4 = 240"
 				},
 				{
 					"ask": "Solve (1/4)(x − 8) = (1/8)x + 1.",
@@ -2687,10 +2677,10 @@
 					"check": "1.5*4+6 = 12"
 				},
 				{
-					"ask": "Always, sometimes or never: \"A rotated line is parallel to where it started.\" Explain.",
-					"answer": "Sometimes. A 180° turn gives a parallel line (or the same line). A 30° turn doesn't.",
-					"from": "g8-m08-l02",
-					"how": "Try it with a pencil on lined paper."
+					"ask": "A price p goes up 8%. Write the new price as one term.",
+					"answer": "1.08p",
+					"from": "g7-m05-l05",
+					"check": "1+0.08 = 1.08"
 				},
 				{
 					"ask": "A path of tiles: design 1 has 3 tiles, design 2 has 6, design 3 has 11, design 4 has 18. Is the number a linear function of the design? Can you find a rule?",
@@ -2700,10 +2690,10 @@
 					"check": "4**2+2 = 18"
 				},
 				{
-					"ask": "\"Reflect the arrow 5 cm.\" What is missing from this instruction? Rewrite it.",
-					"answer": "A reflection needs a mirror line, not a distance: \"Reflect the arrow across the line m.\"",
-					"from": "g8-m08-l01",
-					"how": "A slide needs a distance and a direction. A turn needs a center, an angle and a direction."
+					"ask": "Two angles make a straight line. They measure 3x and 2x + 30 degrees. Find x.",
+					"answer": "x = 30",
+					"from": "g7-m08-l05",
+					"check": "3*30+2*30+30 = 180"
 				},
 				{
 					"ask": "The rule is y = x² + 2x. Find the outputs for −4, −1 and 2. Can two inputs share an output here?",
@@ -2839,10 +2829,10 @@
 					"check": "0.25*120+0.2 = 30.2"
 				},
 				{
-					"ask": "Joana says the rule (x, y) → (x + 3, y + 3) makes a shape 3 times as big. What does it really do?",
-					"answer": "It slides the shape 3 right and 3 up, with no change in size.",
-					"from": "g8-m08-l06",
-					"how": "A dilation multiplies: (x, y) → (3x, 3y)."
+					"ask": "What do you add to −12 to get 0?",
+					"answer": "12",
+					"from": "g7-m03-l01",
+					"check": "-12+12 = 0"
 				},
 				{
 					"ask": "The area of a circle is πr². Compare the areas for r = 2, 4 and 6. Do equal steps in r give equal changes?",
@@ -2878,10 +2868,11 @@
 					"how": "Any other straight line passes the vertical line test."
 				},
 				{
-					"ask": "Rotate (−3, 8) by 180° around the origin.",
-					"answer": "(3, −8)",
-					"from": "g8-m08-l04",
-					"how": "A half turn changes both signs."
+					"ask": "You have $50 and spend $6 on each ride. How many rides can you take and still have at least $10?",
+					"answer": "6 rides",
+					"from": "g7-m06-l06",
+					"how": "50 − 6r ≥ 10, so r ≤ 6 2/3.",
+					"check": "50-6*6 = 14"
 				},
 				{
 					"ask": "A linear function has f = 20 when x = 0 and f = 5 when x = 6. What is its rate of change, and when is it 0?",
@@ -2996,10 +2987,9 @@
 					"check": "-4*5+48 = 28"
 				},
 				{
-					"ask": "Two triangles each have a side of 5 cm, a side of 7 cm and a 30° angle somewhere. Must they be congruent? Explain.",
-					"answer": "No. The 30° angle could be between the two sides in one and not in the other.",
-					"from": "g8-m08-l05",
-					"how": "Matching parts must be in matching places."
+					"ask": "A weather app says the chance of rain is 0.9. Is rain likely or unlikely?",
+					"answer": "Likely, because 0.9 is close to 1",
+					"from": "g7-m10-l01"
 				},
 				{
 					"ask": "One pool line is y = −x + 5 and another is y = 2x − 7. Graph them. Where do they cross?",
@@ -3016,10 +3006,10 @@
 					"check": "-4+2 = -2"
 				},
 				{
-					"ask": "Always, sometimes or never: \"Two rhombuses are similar.\" Explain.",
-					"answer": "Sometimes. The sides always scale evenly, but the angles may differ, such as a square and a thin rhombus.",
-					"from": "g8-m09-l01",
-					"how": "Similar needs equal angles AND one scale factor."
+					"ask": "You put $500 in an account with 4% simple interest a year. How much interest is that after 3 years?",
+					"answer": "$60",
+					"from": "g7-m02-l05",
+					"check": "500*0.04*3 = 60"
 				},
 				{
 					"ask": "A point lands on (−5, 4) after a 90° counterclockwise turn around the origin. Where did it start?",
@@ -3086,11 +3076,10 @@
 		{
 			"problems": [
 				{
-					"ask": "Tamar says a triangle can have angles of 91°, 60° and 30°. What would you tell Tamar?",
-					"answer": "They add to 181°, so no. Every triangle's angles add to exactly 180°.",
-					"from": "g8-m09-l04",
-					"how": "One degree too many and the sides won't close.",
-					"check": "91+60+30 = 181"
+					"ask": "Write 2/3 as a decimal.",
+					"answer": "0.666..., with the 6 repeating",
+					"from": "g7-m04-l05",
+					"how": "2 ÷ 3 leaves 2 every time."
 				},
 				{
 					"ask": "A jacket costs $4 less than 3 times a cap. Together they cost $64. Write a system and solve it by substitution.",
@@ -3174,11 +3163,10 @@
 					"how": "Check both ends: (−1, 1) → (−1, 3) and (−4, 1) → (−4, 3)."
 				},
 				{
-					"ask": "Two parallel shelves are cut by a slanted board. One angle is 128°. What two sizes do all eight angles have, and how many of each?",
-					"answer": "Four are 128° and four are 52°.",
-					"from": "g8-m09-l03",
-					"how": "180 − 128 = 52.",
-					"check": "180-128 = 52"
+					"ask": "A graph of hours and dollars goes through (1, 14). What does that point mean?",
+					"answer": "The pay is $14 for 1 hour",
+					"from": "g7-m01-l05",
+					"how": "At x = 1 you read the unit rate."
 				},
 				{
 					"ask": "What single rotation around the origin takes (2, 9) to (9, −2)?",
@@ -3231,10 +3219,10 @@
 					"check": "2*3 = 6"
 				},
 				{
-					"ask": "Shape A has angles 80°, 100°, 80°, 100° and shape B has the same angles. Can you be sure they are similar?",
-					"answer": "No. The sides might not share one scale factor, such as a long parallelogram and a short one.",
-					"from": "g8-m09-l01",
-					"how": "For four sides, equal angles aren't enough."
+					"ask": "Can sides of 3, 4 and 9 inches make a triangle?",
+					"answer": "No. 3 + 4 is only 7, less than 9.",
+					"from": "g7-m07-l04",
+					"check": "3+4 = 7"
 				},
 				{
 					"ask": "A slow leak empties a tire: it loses air quickly at first and then more and more slowly. Is its graph a line or a curve? Which way does it bend?",
@@ -3297,10 +3285,10 @@
 					"how": "(x, y) → (−y, x)."
 				},
 				{
-					"ask": "Always, sometimes or never: \"When a line crosses two other lines, corresponding angles are equal.\" Explain.",
-					"answer": "Sometimes: only when the two lines are parallel.",
-					"from": "g8-m09-l03",
-					"how": "This is a good way to test for parallel lines."
+					"ask": "Simplify (1/2)x + (3/4)x.",
+					"answer": "(5/4)x",
+					"from": "g7-m05-l01",
+					"check": "1/2+3/4 = 5/4"
 				},
 				{
 					"ask": "A game piece at (−3, −3) is reflected across the y-axis and then moves by (x, y) → (x − 1, y + 8). Where is it?",
@@ -3367,11 +3355,10 @@
 					"check": "0-(-6) = 6"
 				},
 				{
-					"ask": "A garden bed has two sides of 7 and 24 feet, and its diagonal measures 25 feet. Is the corner square?",
-					"answer": "Yes: 49 + 576 = 625 = 25².",
-					"from": "g8-m10-l02",
-					"how": "This uses the converse of the Pythagorean theorem.",
-					"check": "7**2+24**2 = 25**2"
+					"ask": "A prism has a base of 18 square inches and a height of 5 inches. What is its volume?",
+					"answer": "90 cubic inches",
+					"from": "g7-m08-l07",
+					"check": "18*5 = 90"
 				},
 				{
 					"ask": "A line has a y-intercept of −1 and passes through (6, 2). Write its equation. Is (10, 4) on it?",
@@ -3409,11 +3396,10 @@
 					"check": "18*5/3 = 30"
 				},
 				{
-					"ask": "A TV is 48 inches wide and 27 inches tall. What is its diagonal, to the nearest inch?",
-					"answer": "About 55 inches",
-					"from": "g8-m10-l03",
-					"how": "2,304 + 729 = 3,033, and 55² = 3,025.",
-					"check": "48**2+27**2 = 3033"
+					"ask": "The temperature was −6 °C and dropped 9 degrees. What is it now?",
+					"answer": "−15 °C",
+					"from": "g7-m03-l04",
+					"check": "-6-9 = -15"
 				},
 				{
 					"ask": "A gardener's graph goes through (4, 26) and (9, 41), weeks and cm. Find the rate, the starting height and the function.",
@@ -3524,11 +3510,9 @@
 					"check": "5*13-2*5 = 55"
 				},
 				{
-					"ask": "On a map where 1 unit is 1 km, camp is at (1, 2) and a waterfall is at (5, 9). A guide says, \"It is only 7 km in a straight line.\" Is the guide right?",
-					"answer": "No. It is √65, about 8.1 km.",
-					"from": "g8-m10-l05",
-					"how": "Across 4, up 7: 16 + 49 = 65.",
-					"check": "4**2+7**2 = 65"
+					"ask": "You ask the first 20 people leaving a gym how often they exercise. Is that a fair sample of the town?",
+					"answer": "No. People at a gym exercise more than most.",
+					"from": "g7-m09-l01"
 				},
 				{
 					"ask": "In a parallelogram, one angle is 71°. Use parallel lines to find the other three.",
@@ -3538,11 +3522,10 @@
 					"check": "180-71 = 109"
 				},
 				{
-					"ask": "A square pyramid is 12 m tall and its base is 10 m on each side. What is its slant height?",
-					"answer": "13 m",
-					"from": "g8-m10-l04",
-					"how": "The right triangle inside has legs of 12 and half the base, 5.",
-					"check": "12**2+5**2 = 13**2"
+					"ask": "Solve (x/5) − 4 = 2.",
+					"answer": "x = 30",
+					"from": "g7-m06-l02",
+					"check": "30/5-4 = 2"
 				},
 				{
 					"ask": "Rotate (5, −3) by 180° and then by 90° counterclockwise, both around the origin. What single rotation does the same?",
@@ -3653,11 +3636,11 @@
 					"check": "14/10 = 1.4"
 				},
 				{
-					"ask": "An attic room is 6 m by 3 m and 2 m high. A spider stretches one straight thread from a floor corner to the opposite ceiling corner. How long is the thread?",
-					"answer": "7 m",
-					"from": "g8-m10-l04",
-					"how": "36 + 9 + 4 = 49.",
-					"check": "6**2+3**2+2**2 = 7**2"
+					"ask": "You flip a coin twice. What is the probability of two heads?",
+					"answer": "1/4",
+					"from": "g7-m10-l06",
+					"how": "HH is one of 4 equal outcomes.",
+					"check": "1/2*1/2 = 1/4"
 				},
 				{
 					"ask": "Which makes a figure bigger than it was at the start: \"dilate by 3, then by 1/4\", or \"dilate by 1/2, then by 5/2\"?",
@@ -3673,11 +3656,10 @@
 					"how": "Label the axes: hours across, energy up."
 				},
 				{
-					"ask": "Two glasses: one is 6 cm across and 10 cm tall, the other is 10 cm across and 6 cm tall. Before you work it out, which holds more? Then check.",
-					"answer": "The wide one: 150π against 90π cubic cm.",
-					"from": "g8-m11-l01",
-					"how": "The radius counts twice, so width matters more than height.",
-					"check": "5**2*6-3**2*10 = 60"
+					"ask": "Find 4.8 ÷ (−0.6).",
+					"answer": "−8",
+					"from": "g7-m04-l03",
+					"check": "4.8/(-0.6) = -8"
 				},
 				{
 					"ask": "A carpenter's trick: mark 3 feet on one wall and 4 feet on the other. The marks are 4.8 feet apart. Is the corner less than 90° or more?",
@@ -3795,11 +3777,10 @@
 					"how": "Only a flip changes which way a figure faces."
 				},
 				{
-					"ask": "Find the volume of a sphere with a radius of 6 cm, in terms of π.",
-					"answer": "288π cubic cm",
-					"from": "g8-m11-l03",
-					"how": "4/3 × 216.",
-					"check": "4/3*6**3 = 288"
+					"ask": "A town shrinks from 2,000 people to 1,700. What percent decrease is that?",
+					"answer": "15%",
+					"from": "g7-m02-l04",
+					"check": "(2000-1700)/2000*100 = 15"
 				},
 				{
 					"ask": "A straight river path crosses two parallel roads. One angle is 5 times the angle beside it. Find both.",
@@ -3809,11 +3790,10 @@
 					"check": "5*30+30 = 180"
 				},
 				{
-					"ask": "A volcano model is a cone 30 cm across and 20 cm high. How much clay does it use? Use 3.14 for π.",
-					"answer": "1,500π, about 4,710 cubic cm",
-					"from": "g8-m11-l02",
-					"how": "225 × 20 ÷ 3.",
-					"check": "3.14*15**2*20/3 = 4710"
+					"ask": "Expand (2/3)(9x − 6).",
+					"answer": "6x − 4",
+					"from": "g7-m05-l02",
+					"check": "2/3*(9*4-6) = 6*4-4"
 				},
 				{
 					"ask": "A square pyramid has a slant height of 17 cm and is 15 cm tall. How long is one side of its base?",
@@ -4000,10 +3980,9 @@
 					"check": "6**2+2**2+2**2+6**2 = 4**2+8**2"
 				},
 				{
-					"ask": "A scatter plot has the points (minutes of practice, wrong notes): (5, 14), (10, 11), (15, 11), (20, 8), (30, 4). What does (20, 8) mean? Is the association positive or negative?",
-					"answer": "Someone who practiced 20 minutes played 8 wrong notes. Negative: more practice tends to go with fewer wrong notes.",
-					"from": "g8-m12-l01",
-					"how": "Read x first, then y."
+					"ask": "You slice a rectangular prism straight down. What shape is the new face?",
+					"answer": "A rectangle",
+					"from": "g7-m07-l06"
 				},
 				{
 					"ask": "A rain barrel is 60 cm across and 90 cm tall. It is two thirds full. How many liters is that, to the nearest liter? Use 3.14 for π.",
@@ -4019,11 +3998,10 @@
 					"how": "Positive means that both tend to grow together."
 				},
 				{
-					"ask": "A pencil is a cylinder 16 cm long with a cone tip 2 cm long. Both have a radius of 0.4 cm. What is its volume in terms of π?",
-					"answer": "8/3 π, about 2.67π cubic cm",
-					"from": "g8-m11-l05",
-					"how": "Cylinder 0.16 × 16 = 2.56, and cone 0.16 × 2 ÷ 3, about 0.107.",
-					"check": "0.4**2*(16+2/3) = 8/3"
+					"ask": "A hiker starts at −40 feet and climbs 65 feet. Where is the hiker now?",
+					"answer": "25 feet, above sea level",
+					"from": "g7-m03-l02",
+					"check": "-40+65 = 25"
 				},
 				{
 					"ask": "Is a triangle with sides of 7, 8 and 9 right, acute or obtuse?",
@@ -4173,10 +4151,10 @@
 					"check": "15**2+20**2 = 25**2"
 				},
 				{
-					"ask": "Always, sometimes or never: \"A line of fit goes through at least one of the dots.\" Explain.",
-					"answer": "Sometimes. A good line follows the middle of the dots and may miss them all.",
-					"from": "g8-m12-l03",
-					"how": "What counts is small misses, with about as many above as below."
+					"ask": "A round table is 4 feet across. Is 13 feet of ribbon enough to go around it?",
+					"answer": "Yes. Around it is about 12.57 feet.",
+					"from": "g7-m08-l03",
+					"check": "3.1416*4 = 12.5664"
 				},
 				{
 					"ask": "A wheel of cheese is a cylinder 30 cm across and 8 cm high. One cubic cm weighs 1.1 grams. What does it weigh, to the nearest tenth of a kilogram? Use 3.14 for π.",
@@ -4193,10 +4171,10 @@
 					"check": "(12**2+5**2)**0.5*10 = 130"
 				},
 				{
-					"ask": "Shoe sizes and prices: most dots sit in two bunches, one near $30 and one near $120. What are the bunches called, and what might explain them?",
-					"answer": "Clusters. For example, plain sneakers and famous-brand sneakers.",
-					"from": "g8-m12-l02",
-					"how": "Look for groups with a gap between them."
+					"ask": "Solve −5(x + 2) = 35.",
+					"answer": "x = −9",
+					"from": "g7-m06-l03",
+					"check": "-5*(-9+2) = 35"
 				},
 				{
 					"ask": "The system y = 2x and x + y = 15 has the solution (5, 10). Make up a story it fits.",
@@ -4266,11 +4244,10 @@
 		{
 			"problems": [
 				{
-					"ask": "A line of fit for a lake is T = −0.6d + 21 (meters deep, °C). What do −0.6 and 21 mean? Predict T at 15 meters.",
-					"answer": "It is 0.6 °C colder for each meter down, from about 21 °C at the top. At 15 m: 12 °C.",
-					"from": "g8-m12-l04",
-					"how": "−0.6 × 15 + 21.",
-					"check": "-0.6*15+21 = 12"
+					"ask": "A recipe uses 2/3 cup of sugar for 1/2 batch. How much is that for a whole batch?",
+					"answer": "1 1/3 cups",
+					"from": "g7-m01-l01",
+					"check": "2/3/(1/2) = 4/3"
 				},
 				{
 					"ask": "Name two points with whole-number coordinates that are exactly 5 apart but not level or straight above each other.",
@@ -4343,10 +4320,10 @@
 					"check": "120/3*2 = 80"
 				},
 				{
-					"ask": "Categorical or numerical: (a) type of pet, (b) weight of pet, (c) zip code, (d) minutes on a bus. Explain (c).",
-					"answer": "(a) categorical, (b) numerical, (c) categorical, (d) numerical. A zip code is a label, and adding zip codes means nothing.",
-					"from": "g8-m12-l05",
-					"how": "Ask whether an average would make sense."
+					"ask": "You pick one of 3 shirts and one of 4 hats. How many outfits are there?",
+					"answer": "12 outfits",
+					"from": "g7-m10-l05",
+					"check": "3*4 = 12"
 				},
 				{
 					"ask": "Seven bikes: age in years 1, 2, 3, 4, 5, 6, 7 and price in dollars 310, 280, 260, 215, 190, 150, 130. Describe the association in one sentence with units.",
@@ -4415,10 +4392,10 @@
 					"check": "2**2*2 = 8"
 				},
 				{
-					"ask": "A plot of students' heights and their reading scores looks like a round cloud. What would you say? If a plot of ages 5 to 14 showed taller children reading better, what might be behind it?",
-					"answer": "The cloud shows no association. Among ages 5 to 14, age may be behind it: older children are taller and read more.",
-					"from": "g8-m12-l02",
-					"how": "Two things can rise together because of a third."
+					"ask": "One team's mean height is 60 inches and another's is 66. Each has a mean absolute deviation of 3. How many of those deviations apart are the means?",
+					"answer": "2",
+					"from": "g7-m09-l05",
+					"check": "(66-60)/3 = 2"
 				},
 				{
 					"ask": "An airplane wing is a triangle with angles of (2x + 5)°, (3x − 10)° and (x + 5)°. Find x and the biggest angle.",
@@ -4456,10 +4433,10 @@
 					"check": "3.14*2**2*1.5*1000/157 = 120"
 				},
 				{
-					"ask": "Two lines for the same six dots: line A's misses add to 9 in size, and line B's to 5. All of B's dots are above B, though. Which would you improve, and how?",
-					"answer": "B follows the dots closely but sits too low. Move it up a little, and its misses get even smaller.",
-					"from": "g8-m12-l03",
-					"how": "A good line has dots on both sides."
+					"ask": "A stock drops $1.25 a day for 6 days. What is the total change?",
+					"answer": "−$7.50",
+					"from": "g7-m04-l01",
+					"check": "-1.25*6 = -7.5"
 				},
 				{
 					"ask": "A river's graph goes through (2, 3.4) and (7, 5.9), days of rain and depth in meters. Write the function.",
@@ -4562,11 +4539,10 @@
 					"check": "15-6*3.5 = -2*3.5+1"
 				},
 				{
-					"ask": "Complete the sentence with a column percent: 20 dogs and 30 cats were adopted, 50 in all. 8 of the dogs and 24 of the cats were young. \"Of the young animals, ___% were cats.\"",
-					"answer": "75%",
-					"from": "g8-m12-l06",
-					"how": "32 were young, and 24 ÷ 32 = 0.75.",
-					"check": "24/(8+24) = 0.75"
+					"ask": "A seller earns 6% commission. How much is that on sales of $1,500?",
+					"answer": "$90",
+					"from": "g7-m02-l02",
+					"check": "0.06*1500 = 90"
 				},
 				{
 					"ask": "A soap bubble's radius goes from 2 cm to 4 cm. How many cubic cm of air were added, in terms of π?",
@@ -4597,11 +4573,10 @@
 					"check": "4+2+2+2 = 10"
 				},
 				{
-					"ask": "A model of ice cream sales is S = 14T − 160 (T in °C). About how warm is it when 190 are sold? What does 14 mean?",
-					"answer": "25 °C. About 14 more are sold for each degree warmer.",
-					"from": "g8-m12-l04",
-					"how": "350 ÷ 14.",
-					"check": "14*25-160 = 190"
+					"ask": "Do three angles of 50°, 60° and 70° make only one triangle?",
+					"answer": "No. They make many triangles, all the same shape in different sizes.",
+					"from": "g7-m07-l05",
+					"check": "50+60+70 = 180"
 				},
 				{
 					"ask": "On a plot of cars, x is speed and y is miles per gallon. The dots rise until 50 miles an hour and then fall. Is the association positive, negative or neither?",
@@ -4690,11 +4665,10 @@
 		{
 			"problems": [
 				{
-					"ask": "Write 0.9444... (only the 4 repeats) as a fraction in lowest terms.",
-					"answer": "17/18",
-					"from": "g8-m01-l02",
-					"how": "100x − 10x = 94.44... − 9.44... = 85, so x = 85/90.",
-					"check": "85/90 = 17/18"
+					"ask": "Factor −4x + 20 by taking out −4.",
+					"answer": "−4(x − 5)",
+					"from": "g7-m05-l04",
+					"check": "-4*3+20 = -4*(3-5)"
 				},
 				{
 					"ask": "A shop sold 3 lamps and 4 chairs for $250, and 2 lamps and 4 chairs for $220. What does a lamp cost? A chair?",
@@ -4792,11 +4766,10 @@
 					"check": "1.2**2+0.8**2+0.5**2 = 2.33"
 				},
 				{
-					"ask": "Write (2⁵)² × 8 as one power of 2, and find its value.",
-					"answer": "2¹³ = 8,192",
-					"from": "g8-m02-l01",
-					"how": "8 = 2³, and 10 + 3 = 13.",
-					"check": "(2**5)**2*8 = 8192"
+					"ask": "A box is 5 by 4 by 3 feet. What is its surface area?",
+					"answer": "94 square feet",
+					"from": "g7-m08-l06",
+					"check": "2*(5*4+5*3+4*3) = 94"
 				},
 				{
 					"ask": "Points show books read and hours of screen time a week: (1, 20), (2, 17), (3, 18), (5, 11), (6, 9). Describe the association, and find one pair that goes against it.",
@@ -4893,17 +4866,16 @@
 					"check": "0.05*50 = 2.5"
 				},
 				{
-					"ask": "A plant grew 19/20 of an inch in one week and 0.94 inch in the next. In which did it grow more?",
-					"answer": "The first: 19/20 = 0.95.",
-					"from": "g8-m01-l01",
-					"how": "19 ÷ 20.",
-					"check": "19/20 = 0.95"
+					"ask": "You flip a coin 200 times and get 94 heads. Is that a sign that the coin is unfair?",
+					"answer": "No. 94 out of 200 is 47%, close to half.",
+					"from": "g7-m10-l03",
+					"check": "94/200 = 0.47"
 				},
 				{
-					"ask": "A graph has points (0, 8), (1, 5), (2, 4), (3, 5), (4, 8). What is the output for 1? Which inputs give 8? Is it a function?",
-					"answer": "5; 0 and 4; yes",
-					"from": "g8-m06-l02",
-					"how": "Every input has one output."
+					"ask": "Three friends split a bill. Each pays $4 more for dessert, and each pays $19 in all. How much was the bill without dessert?",
+					"answer": "$45",
+					"from": "g7-m06-l04",
+					"check": "3*(19-4) = 45"
 				},
 				{
 					"ask": "A garden hose is 15 m long and 2 cm wide inside. How many liters of water are in it when it is full, to the nearest tenth? Use 3.14 for π.",
@@ -4972,11 +4944,10 @@
 		{
 			"problems": [
 				{
-					"ask": "Write (2/3)⁻³ as a fraction, and 5⁰ + 5⁻¹ as a decimal.",
-					"answer": "27/8 and 1.2",
-					"from": "g8-m02-l02",
-					"how": "Flip and cube: (3/2)³.",
-					"check": "1/(2/3)**3 = 27/8"
+					"ask": "How could you choose 10 students from a list of 200 at random?",
+					"answer": "Number the names from 1 to 200, and let a random number tool pick 10",
+					"from": "g7-m09-l02",
+					"how": "Every name must have the same chance."
 				},
 				{
 					"ask": "The line of fit p = −0.4t + 96 gives a tablet's battery (%) after t minutes of video. What does it say about 90 minutes? About when does it hit 20%?",
@@ -5102,11 +5073,10 @@
 					"check": "90-28 = 62"
 				},
 				{
-					"ask": "Two sides of a right triangle are both √2. Is the third side, the hypotenuse, rational?",
-					"answer": "Yes: √(2 + 2) = √4 = 2.",
-					"from": "g8-m01-l03",
-					"how": "Irrational sides can give a rational one.",
-					"check": "(2+2)**0.5 = 2"
+					"ask": "Find 1/2 − 3/4 + (−1/4).",
+					"answer": "−1/2",
+					"from": "g7-m03-l03",
+					"check": "1/2-3/4-1/4 = -1/2"
 				}
 			]
 		},
@@ -5142,11 +5112,10 @@
 					"check": "4**2*6/3 = 32"
 				},
 				{
-					"ask": "Which list goes from least to greatest? A) √3, 1.7, 9/5, B) 1.7, √3, 9/5, C) 9/5, √3, 1.7, D) 1.7, 9/5, √3",
-					"answer": "B)",
-					"from": "g8-m01-l05",
-					"how": "1.7² = 2.89, and (9/5)² = 3.24.",
-					"check": "1.7**2 = 2.89"
+					"ask": "18 is 30% of what number? Write an equation.",
+					"answer": "18 = 0.3n, so n = 60",
+					"from": "g7-m02-l01",
+					"check": "18/0.3 = 60"
 				},
 				{
 					"ask": "Solve 0.6x − 1.4 = (1/2)x + 0.1.",
@@ -5163,11 +5132,10 @@
 					"check": "45*3*2 = 270"
 				},
 				{
-					"ask": "Which is closest to √75? A) 7.5, B) 8.7, C) 25, D) 37.5",
-					"answer": "B) 8.7",
-					"from": "g8-m01-l04",
-					"how": "8.7² = 75.69.",
-					"check": "8.7**2 = 75.69"
+					"ask": "A spinner landed on red 30 times out of 120. Use that to estimate the probability of red.",
+					"answer": "1/4",
+					"from": "g7-m10-l04",
+					"check": "30/120 = 1/4"
 				},
 				{
 					"ask": "A box 12 cm by 9 cm by 8 cm: what is the longest straight stick that fits?",
