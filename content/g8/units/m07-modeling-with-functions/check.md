@@ -15,7 +15,7 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 
 ## The check
 
-1. **A function from words (8.F.B.4).** "A taxi charges $3.50 to start plus $2 a mile. Write the function, say what the rate of change and the initial value mean, and find the cost of 12 miles." **Answer:** c = 2m + 3.5; $2 per mile and a $3.50 starting fee; $27.50
+1. **A function from words (8.F.B.4).** "Renting a paddle boat costs $6.50 to start plus $5 an hour. Write the function, say what the rate of change and the initial value mean, and find the cost of 7 hours." **Answer:** c = 5h + 6.5; $5 per hour and a $6.50 starting fee; $41.50
 2. **Describe a graph (8.F.B.5).** Museum visitors over hours, joining (0, 0), (2, 60), (5, 90), (7, 90), (9, 0). "Where is it increasing, constant, decreasing? Where is the change fastest?" **Answer:** Increasing 0 to 5 hours (faster 0 to 2), constant 5 to 7, decreasing 7 to 9; fastest is the decrease, 45 people an hour
 3. **A function from two points (8.F.B.4).** "3 months at a gym cost $135 and 7 months cost $255. Write the function." **Answer:** c = 30m + 45 ($30 a month and a $45 joining fee)
 4. **Sketch a story (8.F.B.5).** "A swimmer swims away from the dock steadily for 4 minutes, floats for 2, then swims back faster. Sketch the distance from the dock." **Answer:** Straight rise, flat piece, then a steeper straight fall back to 0
@@ -35,7 +35,7 @@ Date: ____________
 
 | Item | Lesson | Answer | Got it, Almost or Not yet | Notes |
 | --- | --- | --- | --- | --- |
-| 1 | g8-m07-l01 | c = 2m + 3.5; $27.50 | | |
+| 1 | g8-m07-l01 | c = 5h + 6.5; $41.50 | | |
 | 2 | g8-m07-l04 | Fastest: the decrease, 7 to 9 hours | | |
 | 3 | g8-m07-l02 | c = 30m + 45 | | |
 | 4 | g8-m07-l05 | Rise, flat, steeper fall | | |

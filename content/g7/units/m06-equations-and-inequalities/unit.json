@@ -13,8 +13,8 @@
   "checks": [
     {
       "id": "g7-m06-check-01",
-      "prompt": "Say: 'A $64 jacket is 30% off, and then 8% sales tax is added to the sale price. Estimate the final cost first, then find it exactly.'",
-      "lookFor": "An estimate such as 'about $45 plus about $3.60, so about $48'. Exact: 30% of $64 is $19.20, so the sale price is $44.80; 8% of $44.80 is $3.584, so the cost is $48.38 to the nearest cent. Your child explains the friendly forms used (30% as 3 × 10%).",
+      "prompt": "Say: 'A $78 jacket is 30% off, and then 8% sales tax is added to the sale price. Estimate the final cost first, then find it exactly.'",
+      "lookFor": "An estimate such as 'about $55 plus about $4.40, so about $59'. Exact: 30% of $78 is $23.40, so the sale price is $54.60; 8% of $54.60 is $4.368, so the cost is $58.97 to the nearest cent. Your child explains the friendly forms used (30% as 3 × 10%).",
       "ifNotYet": "Revisit g7-m06-l01. Do the discount and the tax as two separate steps, each with its own estimate, using 10% as the building block. Do one sale-and-tax problem a day for a week, then ask again.",
       "standards": ["7.EE.B.3", "MP1"],
       "lessons": ["g7-m06-l01"]

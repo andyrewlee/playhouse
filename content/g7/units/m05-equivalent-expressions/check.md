@@ -26,7 +26,7 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 9. **What a factored form shows (7.EE.A.2).** "A square frame has a perimeter of 4x + 20 inches. Rewrite it to show one side." **Answer:** 4(x + 5); each side is x + 5 inches
 10. **Expand and subtract (7.EE.A.1).** "Simplify 3(2k + 1) − 2(k − 5), then check with k = 1." **Answer:** 4k + 13 (both give 17 when k = 1)
 11. **Fraction and decimal factors (7.EE.A.1).** "Factor (1/2)x − 5 by pulling out 1/2, and 0.2y + 1.4 by pulling out 0.2." **Answer:** (1/2)(x − 10) and 0.2(y + 7)
-12. **A number pattern (7.EE.A.2).** "Three even numbers in a row are n, n + 2 and n + 4. Write their sum and rewrite it to show what it always equals." **Answer:** 3n + 6 = 3(n + 2), 3 times the middle number
+12. **A number pattern (7.EE.A.2).** "Three dates one below the other on a calendar are n, n + 7 and n + 14. Write their sum and rewrite it to show what it always equals." **Answer:** 3n + 21 = 3(n + 7), 3 times the middle date
 13. **Mixed: subtract, then read the forms (7.EE.A.1, 7.EE.A.2, MP2).** "Plan A costs 25 + 0.10m dollars and plan B costs 10 + 0.15m. Write and simplify B − A, factor out 0.05, and say what it shows." **Answer:** 0.05m − 15 = 0.05(m − 300); B costs 5 cents more a minute but starts $15 lower, and the plans cost the same at 300 minutes
 14. **Mixed: expand, combine, factor (7.EE.A.1, MP3, MP7).** "Simplify 6(x + 2) − 2(x − 3), factor the result, and check with x = 1." **Answer:** 4x + 18 = 2(2x + 9); both give 22 when x = 1
 15. **On your own: a number trick (7.EE.A.1, 7.EE.A.2).** For your child to work alone, in writing. "Think of a number. Add 4. Double it. Subtract 6. Take half. Subtract the number you started with. A. Try it with two numbers, one of them negative. What happens? B. Use n to prove that it always happens. C. Change one step so that the answer is always 3." **Answer:** A: You always get 1. B: 2(n + 4) − 6 = 2n + 2. Half of that is n + 1, and n + 1 − n = 1. C: Such as 'Subtract 2' in place of 'Subtract 6': (2n + 8 − 2) ÷ 2 = n + 3. ('Add 6' at the start works too.) Two examples show a pattern. Only the letters prove it.
@@ -48,7 +48,7 @@ Date: ____________
 | 9 | g7-m05-l04 | 4(x + 5), side x + 5 | | |
 | 10 | g7-m05-l03 | 4k + 13 | | |
 | 11 | g7-m05-l04 | (1/2)(x − 10), 0.2(y + 7) | | |
-| 12 | g7-m05-l05 | 3(n + 2) | | |
+| 12 | g7-m05-l05 | 3(n + 7) | | |
 | 13 | g7-m05-l03, g7-m05-l04, g7-m05-l05 | 0.05(m − 300) | | |
 | 14 | g7-m05-l03, g7-m05-l04 | 2(2x + 9) | | |
 | 15 | g7-m05-l03, g7-m05-l05 | Always 1; n + 1 − n; such as subtract 2 | | |

@@ -101,9 +101,9 @@
     },
     {
       "id": "g7-m05-check-12",
-      "prompt": "Say: 'Three even numbers in a row are n, n + 2 and n + 4. Write their sum and rewrite it to show what it always equals.'",
-      "lookFor": "3n + 6 = 3(n + 2). The sum is always 3 times the middle number. A check: 4 + 6 + 8 = 18 = 3 × 6.",
-      "ifNotYet": "Revisit g7-m05-l05. Add a few sets of three even numbers in a row first and ask 'What do you notice about the total and the middle number?' Then write and factor the sum. Try one pattern a day for a week, then ask again.",
+      "prompt": "Say: 'Three dates one below the other on a calendar are n, n + 7 and n + 14. Write their sum and rewrite it to show what it always equals.'",
+      "lookFor": "3n + 21 = 3(n + 7). The sum is always 3 times the middle date. A check: 3 + 10 + 17 = 30 = 3 × 10.",
+      "ifNotYet": "Revisit g7-m05-l05. Add a few sets of three dates one below the other first and ask 'What do you notice about the total and the middle date?' Then write and factor the sum. Try one pattern a day for a week, then ask again.",
       "standards": ["7.EE.A.2"],
       "lessons": ["g7-m05-l05"]
     },

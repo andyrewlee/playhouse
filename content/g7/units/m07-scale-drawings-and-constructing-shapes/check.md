@@ -17,9 +17,9 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 
 1. **Scale factor (7.G.A.1).** "A triangle has sides of 6, 9 and 12 cm. In a scaled copy, the shortest side is 10 cm. What is the scale factor, what are the other sides, and what happens to the angles?" **Answer:** 5/3; 15 cm and 20 cm; the angles stay the same
 2. **Three sides (7.G.A.2).** "Can sides of 5, 9 and 15 cm make a triangle? 6, 9 and 14 cm? Construct the one that works." **Answer:** No (5 + 9 = 14 < 15); yes (6 + 9 = 15 > 14), constructed with a ruler and compass
-3. **Slicing a box (7.G.A.3).** "A box is 12 by 7 by 4 cm. Describe the slice parallel to the 7 by 4 end, and a slice that cuts off a corner." **Answer:** A 7 cm by 4 cm rectangle; a triangle
+3. **Slicing a box (7.G.A.3).** "A box is 15 by 8 by 6 cm. Describe the slice parallel to the 8 by 6 end, and a slice that cuts off a corner." **Answer:** An 8 cm by 6 cm rectangle; a triangle
 4. **Map distances (7.G.A.1).** "1 inch represents 40 miles. How far is 2 3/4 inches? How long on the map is a 260 mile road?" **Answer:** 110 miles; 6.5 inches
-5. **Three angles (7.G.A.2).** "How many triangles have angles of 45°, 45° and 90°? Of 45°, 55° and 90°?" **Answer:** Many (scaled copies); none (190°)
+5. **Three angles (7.G.A.2).** "How many triangles have angles of 20°, 70° and 90°? Of 30°, 70° and 90°?" **Answer:** Many (scaled copies); none (190°)
 6. **Real area (7.G.A.1).** "At 1 cm represents 4 m, a playground is 5 cm by 3.5 cm. What is its real area? Check a second way." **Answer:** 280 square m
 7. **Slicing a pyramid (7.G.A.3).** "A pyramid's base is 10 cm by 6 cm. Describe the slice parallel to the base halfway up, and a slice straight down through the top point." **Answer:** A 5 cm by 3 cm rectangle; a triangle
 8. **New scale (7.G.A.1).** "A plan at 1 cm represents 3 m shows a room 4 cm by 3 cm. Redraw it at 1 cm represents 2 m." **Answer:** 6 cm by 4.5 cm; bigger
@@ -39,7 +39,7 @@ Date: ____________
 | --- | --- | --- | --- | --- |
 | 1 | g7-m07-l01 | 5/3; 15 cm and 20 cm | | |
 | 2 | g7-m07-l04 | No; yes, constructed | | |
-| 3 | g7-m07-l06 | 7 by 4 rectangle; triangle | | |
+| 3 | g7-m07-l06 | 8 by 6 rectangle; triangle | | |
 | 4 | g7-m07-l02 | 110 miles; 6.5 in | | |
 | 5 | g7-m07-l05 | Many; none | | |
 | 6 | g7-m07-l03 | 280 square m | | |

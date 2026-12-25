@@ -18,8 +18,8 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 1. **A ladder (8.G.B.7).** "A 25 foot ladder leans against a wall with its foot 7 feet from the wall. How high does it reach?" **Answer:** 625 − 49 = 576, so 24 feet
 2. **The proof (8.G.B.6, MP3).** "Use the four triangles and the big square to prove a² + b² = c² for every right triangle." **Answer:** One arrangement leaves c², the other leaves a² + b²; same big square and same triangles, so the leftovers are equal
 3. **Distance (8.G.B.8).** "Find the distance between (−3, −6) and (5, 9)." **Answer:** Across 8, up 15, so 17
-4. **Testing sides (8.G.B.6).** "Is 16, 30, 34 a right triangle? Is 10, 11, 15? If not, acute or obtuse?" **Answer:** 16, 30, 34 is right; 10, 11, 15 is obtuse (221 is less than 225)
-5. **Box diagonal (8.G.B.7, MP4).** "A box is 8 by 9 by 12 inches. What is the longest straight line inside? Will a 16 inch rod fit? An 18 inch rod?" **Answer:** 17 inches; the 16 inch rod fits, the 18 inch rod does not
+4. **Testing sides (8.G.B.6).** "Is 24, 32, 40 a right triangle? Is 10, 11, 15? If not, acute or obtuse?" **Answer:** 24, 32, 40 is right; 10, 11, 15 is obtuse (221 is less than 225)
+5. **Box diagonal (8.G.B.7, MP4).** "A box is 6 by 10 by 15 inches. What is the longest straight line inside? Will an 18 inch rod fit? A 20 inch rod?" **Answer:** 19 inches; the 18 inch rod fits, the 20 inch rod does not
 6. **Triangle on the grid (8.G.B.8, MP1).** "A triangle has corners (−4, −2), (8, −2) and (8, 3). Find each side and the perimeter." **Answer:** 12, 5 and 13; perimeter 30
 7. **Tilted square (8.G.B.6).** "Draw a right triangle with legs 3 and 5 on grid paper and find the area of the square on the hypotenuse by boxing it in." **Answer:** 64 − 30 = 34, which matches 9 + 25
 8. **A gate brace (8.G.B.7, MP6).** "A gate is 6 feet wide and 4 feet tall. How long is the diagonal board, exactly and to the nearest tenth?" **Answer:** √52, about 7.2 feet
@@ -40,7 +40,7 @@ Date: ____________
 | 2 | g8-m10-l01 | c² left one way, a² + b² the other | | |
 | 3 | g8-m10-l05 | 17 | | |
 | 4 | g8-m10-l02 | right; obtuse | | |
-| 5 | g8-m10-l04 | 17 inches; 16 fits, 18 does not | | |
+| 5 | g8-m10-l04 | 19 inches; 18 fits, 20 does not | | |
 | 6 | g8-m10-l05 | 12, 5, 13; perimeter 30 | | |
 | 7 | g8-m10-l01 | 34 square units | | |
 | 8 | g8-m10-l03 | √52, about 7.2 feet | | |

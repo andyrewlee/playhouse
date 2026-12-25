@@ -15,7 +15,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 
 ## The check
 
-1. **Discount, then tax (7.EE.B.3).** "A $64 jacket is 30% off, and then 8% tax is added to the sale price. Estimate, then find the exact cost." **Answer:** About $48; exactly $44.80 + $3.58 = $48.38
+1. **Discount, then tax (7.EE.B.3).** "A $78 jacket is 30% off, and then 8% tax is added to the sale price. Estimate, then find the exact cost." **Answer:** About $59; exactly $54.60 + $4.37 = $58.97
 2. **A two-step equation (7.EE.B.4.a).** "Solve −5x + 8 = −17 and check." **Answer:** x = 5
 3. **Solve and graph (7.EE.B.4.b).** "Solve 2x − 9 > 3, graph it and test a value." **Answer:** x > 6; open circle at 6, arrow to the right
 4. **Perimeter, two ways (7.EE.B.4.a).** "A rectangle has a perimeter of 42 cm and a length of 12.5 cm. Write and solve an equation for the width, then use arithmetic only." **Answer:** 2(w + 12.5) = 42, w = 8.5 cm; 42 ÷ 2 = 21 and 21 − 12.5 = 8.5
@@ -37,7 +37,7 @@ Date: ____________
 
 | Item | Lesson | Answer | Got it, Almost or Not yet | Notes |
 | --- | --- | --- | --- | --- |
-| 1 | g7-m06-l01 | $48.38 | | |
+| 1 | g7-m06-l01 | $58.97 | | |
 | 2 | g7-m06-l02 | x = 5 | | |
 | 3 | g7-m06-l05 | x > 6 and its graph | | |
 | 4 | g7-m06-l03 | w = 8.5 cm, two ways | | |

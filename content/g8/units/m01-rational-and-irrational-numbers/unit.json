@@ -32,8 +32,8 @@
     },
     {
       "id": "g8-m01-check-04",
-      "prompt": "Write √49, √50, 0.5050050005... (one more 0 each time), −11/4 and 0.505050.... Say: 'Sort these into rational and irrational, with a reason for each.'",
-      "lookFor": "Rational: √49 = 7, −11/4 (a fraction of integers) and 0.505050... (the block 50 repeats, so it is 50/99). Irrational: √50 (50 is not a perfect square) and 0.5050050005... (the strings of 0s grow, so it never ends and never repeats).",
+      "prompt": "Write √144, √145, 0.7070070007... (one more 0 each time), −9/5 and 0.707070.... Say: 'Sort these into rational and irrational, with a reason for each.'",
+      "lookFor": "Rational: √144 = 12, −9/5 (a fraction of integers) and 0.707070... (the block 70 repeats, so it is 70/99). Irrational: √145 (145 is not a perfect square) and 0.7070070007... (the strings of 0s grow, so it never ends and never repeats).",
       "ifNotYet": "Revisit g8-m01-l03. For each number ask two questions: 'Can I write it as a fraction?' and 'Does its decimal end, repeat or neither?' Sort five new number cards a day for a week.",
       "standards": ["8.NS.A.1", "MP3"],
       "lessons": ["g8-m01-l03"]
@@ -56,9 +56,9 @@
     },
     {
       "id": "g8-m01-check-07",
-      "prompt": "Say: 'π is between 3.14 and 3.15. Use that to estimate π² to one decimal place. Is π² more or less than 10?'",
-      "lookFor": "3.14² = 9.8596 and 3.15² = 9.9225, so π² is between them, about 9.9, and less than 10. Your child uses both bounds, not just one rounded value.",
-      "ifNotYet": "Revisit g8-m01-l05. Estimate one expression a day with bounds: first with whole numbers (3² and 4²), then tenths, then hundredths, writing each pair. Try 2π, π² and √2 + √3.",
+      "prompt": "Say: '√6 is between 2.44 and 2.45. Use that to estimate 3√6, which means 3 × √6, to one decimal place. Is 3√6 more or less than 7.4?'",
+      "lookFor": "3 × 2.44 = 7.32 and 3 × 2.45 = 7.35, so 3√6 is between them, about 7.3, and less than 7.4. Your child uses both bounds, not just one rounded value.",
+      "ifNotYet": "Revisit g8-m01-l05. Estimate one expression a day with bounds: first with whole numbers (3 × 2 and 3 × 3), then tenths, then hundredths, writing each pair. Try 2π, π² and √2 + √3.",
       "standards": ["8.NS.A.2", "MP2"],
       "lessons": ["g8-m01-l05"]
     },

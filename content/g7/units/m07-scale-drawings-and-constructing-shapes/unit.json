@@ -29,8 +29,8 @@
     },
     {
       "id": "g7-m07-check-03",
-      "prompt": "Say: 'A box is 12 cm long, 7 cm wide and 4 cm tall. Describe the slice parallel to the 7 cm by 4 cm end. Then describe a slice that cuts off one corner.'",
-      "lookFor": "A 7 cm by 4 cm rectangle, the same as the end. A triangle, because the corner cut passes through the three faces that meet at that corner.",
+      "prompt": "Say: 'A box is 15 cm long, 8 cm wide and 6 cm tall. Describe the slice parallel to the 8 cm by 6 cm end. Then describe a slice that cuts off one corner.'",
+      "lookFor": "An 8 cm by 6 cm rectangle, the same as the end. A triangle, because the corner cut passes through the three faces that meet at that corner.",
       "ifNotYet": "Revisit g7-m07-l06. Make a clay block, predict each slice, cut with floss and trace the cut face. Do one slice a day for a week, then ask again.",
       "standards": ["7.G.A.3"],
       "lessons": ["g7-m07-l06"]
@@ -45,8 +45,8 @@
     },
     {
       "id": "g7-m07-check-05",
-      "prompt": "Say: 'How many triangles have angles of 45°, 45° and 90°? How many have angles of 45°, 55° and 90°? Explain both.'",
-      "lookFor": "Many with 45°, 45° and 90°: they add to 180°, so the shape is set but any size works, and the triangles are scaled copies of each other. None with 45°, 55° and 90°: they add to 190°.",
+      "prompt": "Say: 'How many triangles have angles of 20°, 70° and 90°? How many have angles of 30°, 70° and 90°? Explain both.'",
+      "lookFor": "Many with 20°, 70° and 90°: they add to 180°, so the shape is set but any size works, and the triangles are scaled copies of each other. None with 30°, 70° and 90°: they add to 190°.",
       "ifNotYet": "Revisit g7-m07-l05. Draw the first set on a 4 cm base and an 8 cm base and compare, then tear the corners off a paper triangle to see the 180°. Try one set of angles a day for a week, then ask again.",
       "standards": ["7.G.A.2", "MP3"],
       "lessons": ["g7-m07-l05"]

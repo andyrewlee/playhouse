@@ -68,8 +68,8 @@
     },
     {
       "id": "g2-h02-check-08",
-      "prompt": "Say: 'How did many townspeople see the dam in 1913? How do many people see it now?'",
-      "lookFor": "Then, as light and progress. Now, as something that hurt the salmon and the Klallam.",
+      "prompt": "Say: 'Here are two things people in the town by the dam might have said. One: Now every house can have electric light! Two: We should have asked the families who fish here. Which one would you more likely hear in 1913? Which one today? Why?'",
+      "lookFor": "The first in 1913, when many townspeople saw the dam as light and progress. The second today, because many people now see that it hurt the salmon and the Klallam. Your child gives a reason for each.",
       "ifNotYet": "Revisit g2-h02-l04. Fill in the two speech clouds again, one a day.",
       "standards": ["D2.His.4.K-2"],
       "lessons": ["g2-h02-l04"]

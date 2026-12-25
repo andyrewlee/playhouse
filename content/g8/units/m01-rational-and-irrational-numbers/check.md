@@ -18,10 +18,10 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 1. **Ends or repeats (8.NS.A.1).** "Write 7/16 and 5/6 as decimals by long division. Which ends and which repeats? How could you predict it from the denominators?" **Answer:** 0.4375 ends (16 is only 2s); 0.8333... repeats (6 = 2 × 3)
 2. **Trapping a square root (8.NS.A.2).** "Between which two whole numbers is √60, and which is it closer to? Squeeze it between two tenths." **Answer:** 7 and 8, closer to 8; between 7.7 and 7.8 (59.29 and 60.84)
 3. **Repeating decimals as fractions (8.NS.A.1).** "Write 0.3636... and 0.2777... (only the 7 repeats) as fractions in lowest terms." **Answer:** 36/99 = 4/11 and 25/90 = 5/18
-4. **Rational or irrational (8.NS.A.1, MP3).** "Sort √49, √50, 0.5050050005..., −11/4 and 0.505050... with a reason for each." **Answer:** Rational: √49, −11/4, 0.505050...; irrational: √50, 0.5050050005...
+4. **Rational or irrational (8.NS.A.1, MP3).** "Sort √144, √145, 0.7070070007..., −9/5 and 0.707070... with a reason for each." **Answer:** Rational: √144, −9/5, 0.707070...; irrational: √145, 0.7070070007...
 5. **Ordering (8.NS.A.2).** "Put √15, 3.9, 35/9 and 3.8 in order from least to greatest." **Answer:** 3.8, √15, 35/9, 3.9
 6. **Predicting from the denominator (8.NS.A.1, MP8).** "Which of 3/40, 7/15 and 12/75 end? How long could the repeating block of 1/23 be?" **Answer:** 3/40 and 12/75 end, 7/15 repeats; at most 22 digits
-7. **Estimating π² (8.NS.A.2, MP2).** "Use 3.14 < π < 3.15 to estimate π² to one decimal place. Is it more or less than 10?" **Answer:** Between 9.8596 and 9.9225, so about 9.9; less than 10
+7. **Estimating 3√6 (8.NS.A.2, MP2).** "Use 2.44 < √6 < 2.45 to estimate 3√6 to one decimal place. Is it more or less than 7.4?" **Answer:** Between 7.32 and 7.35, so about 7.3; less than 7.4
 8. **Never-ending decimals and 22/7 (8.NS.A.1, MP3).** "Is every decimal that never ends irrational? Does 22/7 equal π?" **Answer:** No, 1/3 = 0.333... is rational; no, 22/7 = 3.142857... repeats and π = 3.14159... doesn't
 9. **Squeezing √2 (8.NS.A.2, MP6).** "Squeeze √2 between two hundredths. Which is it closer to?" **Answer:** 1.41 and 1.42 (1.9881 and 2.0164); closer to 1.41
 10. **Mixed: a repeating decimal near π (8.NS.A.1, 8.NS.A.2).** "Write 3.1414... as a fraction. Is it rational? Is it more or less than π?" **Answer:** 311/99; rational; less than π (3.14141... < 3.14159...)
@@ -37,10 +37,10 @@ Date: ____________
 | 1 | g8-m01-l01 | 0.4375 ends; 0.8333... repeats | | |
 | 2 | g8-m01-l04 | 7 and 8; 7.7 and 7.8 | | |
 | 3 | g8-m01-l02 | 4/11 and 5/18 | | |
-| 4 | g8-m01-l03 | Irrational: √50 and 0.5050050005... | | |
+| 4 | g8-m01-l03 | Irrational: √145 and 0.7070070007... | | |
 | 5 | g8-m01-l05 | 3.8, √15, 35/9, 3.9 | | |
 | 6 | g8-m01-l01 | 3/40 and 12/75 end; at most 22 digits | | |
-| 7 | g8-m01-l05 | About 9.9; less than 10 | | |
+| 7 | g8-m01-l05 | About 7.3; less than 7.4 | | |
 | 8 | g8-m01-l03 | No (1/3); no | | |
 | 9 | g8-m01-l04 | 1.41 and 1.42; closer to 1.41 | | |
 | 10 | g8-m01-l02, g8-m01-l05 | 311/99; less than π | | |

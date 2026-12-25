@@ -16,8 +16,8 @@
     },
     {
       "id": "g8-m11-check-02",
-      "prompt": "Say: 'A cone has a radius of 4 cm and a height of 6 cm. What is its volume? What is the volume of a cylinder with the same base and height, and how do the two compare?'",
-      "lookFor": "Cone: 1/3 × 16π × 6 = 32π, about 100.48 cubic cm. Cylinder: 96π, about 301.44 cubic cm. The cylinder holds 3 times as much, which is why the cone formula has the one third.",
+      "prompt": "Say: 'A cone has a radius of 6 cm and a height of 7 cm. What is its volume? What is the volume of a cylinder with the same base and height, and how do the two compare?'",
+      "lookFor": "Cone: 1/3 × 36π × 7 = 84π, about 263.76 cubic cm. Cylinder: 252π, about 791.28 cubic cm. The cylinder holds 3 times as much, which is why the cone formula has the one third.",
       "ifNotYet": "Revisit g8-m11-l02. Pour rice from the paper cone into the paper cylinder again and count. Find the matching cylinder first and then take a third, one cone a day for a week, then ask again.",
       "standards": ["8.G.C.9", "MP3"],
       "lessons": ["g8-m11-l02"]

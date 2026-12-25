@@ -32,16 +32,16 @@
     },
     {
       "id": "g8-m10-check-04",
-      "prompt": "Say: 'Is a triangle with sides 16, 30 and 34 a right triangle? What about one with sides 10, 11 and 15? If it isn't right, is it acute or obtuse?'",
-      "lookFor": "256 + 900 = 1,156 = 34², so the first is a right triangle. For the second, 100 + 121 = 221 but 15² = 225; 225 is more, so it is obtuse. Your child squares the longest side by itself.",
+      "prompt": "Say: 'Is a triangle with sides 24, 32 and 40 a right triangle? What about one with sides 10, 11 and 15? If it isn't right, is it acute or obtuse?'",
+      "lookFor": "576 + 1,024 = 1,600 = 40², so the first is a right triangle. For the second, 100 + 121 = 221 but 15² = 225; 225 is more, so it is obtuse. Your child squares the longest side by itself.",
       "ifNotYet": "Revisit g8-m10-l02. Use a three-column table: 'a² + b²', 'c²', 'right, acute or obtuse', and build one set with straws. Test one set of lengths a day for a week, then ask again.",
       "standards": ["8.G.B.6"],
       "lessons": ["g8-m10-l02"]
     },
     {
       "id": "g8-m10-check-05",
-      "prompt": "Say: 'A box is 8 inches long, 9 inches wide and 12 inches tall. What is the longest straight line that fits inside it? Will a 16 inch rod fit lying straight? An 18 inch rod?'",
-      "lookFor": "The bottom diagonal squared is 64 + 81 = 145. Then 145 + 144 = 289, so the longest line is 17 inches. The 16 inch rod fits and the 18 inch rod does not. Your child names the two right triangles (or adds all three squares).",
+      "prompt": "Say: 'A box is 6 inches long, 10 inches wide and 15 inches tall. What is the longest straight line that fits inside it? Will an 18 inch rod fit lying straight? A 20 inch rod?'",
+      "lookFor": "The bottom diagonal squared is 36 + 100 = 136. Then 136 + 225 = 361, so the longest line is 19 inches. The 18 inch rod fits and the 20 inch rod does not. Your child names the two right triangles (or adds all three squares).",
       "ifNotYet": "Revisit g8-m10-l04. Use a real box and two strings, one across the bottom and one up through the box, and point to the square corner between them. Find one box diagonal a day for a week, then ask again.",
       "standards": ["8.G.B.7", "MP4"],
       "lessons": ["g8-m10-l04"]

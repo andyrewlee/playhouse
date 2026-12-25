@@ -53,8 +53,8 @@
     },
     {
       "id": "g7-m10-check-06",
-      "prompt": "Say: 'You roll two number cubes. What is the probability of a sum of 9? Of doubles? Show me the outcomes you counted.'",
-      "lookFor": "A sum of 9: (3, 6), (4, 5), (5, 4), (6, 3), so 4/36 = 1/9. Doubles: (1, 1) through (6, 6), so 6/36 = 1/6. Your child uses the 36 equally likely outcomes.",
+      "prompt": "Say: 'You roll two number cubes. What is the probability of a sum of 11? Of two even numbers? Show me the outcomes you counted.'",
+      "lookFor": "A sum of 11: (5, 6) and (6, 5), so 2/36 = 1/18. Two even numbers: 3 choices on each cube, (2, 2) through (6, 6), so 9/36 = 1/4. Your child uses the 36 equally likely outcomes.",
       "ifNotYet": "Revisit g7-m10-l06. Color the event's boxes in the two-cube table, count them and write the count over 36. Do one two-cube event a day for a week, then ask again.",
       "standards": ["7.SP.C.8.a"],
       "lessons": ["g7-m10-l06"]
@@ -109,9 +109,9 @@
     },
     {
       "id": "g7-m10-check-13",
-      "prompt": "Say: 'You flip a coin three times. What is the probability of exactly one head? Of at least one head? Which is more likely?'",
-      "lookFor": "Exactly one head: HTT, THT, TTH, so 3/8. At least one head: every outcome except TTT, so 7/8. At least one head is more likely. Your child shows the 8 outcomes.",
-      "ifNotYet": "Revisit g7-m10-l06. Draw the three-flip tree, then circle the paths for each event in a different color. Ask 'Does HHT have at least one head? Exactly one?' Ask again in a few days.",
+      "prompt": "Say: 'A spinner is half red and half blue. You spin it three times. What is the probability of exactly one blue? Of more blues than reds? Which is more likely?'",
+      "lookFor": "Exactly one blue: BRR, RBR, RRB, so 3/8. More blues than reds: BBB, BBR, BRB, RBB, so 4/8 = 1/2. More blues than reds is more likely. Your child shows the 8 outcomes.",
+      "ifNotYet": "Revisit g7-m10-l06. Draw a tree for the three spins, then circle the paths for each event in a different color. Ask 'Does BBR have more blues than reds? Exactly one blue?' Ask again in a few days.",
       "standards": ["7.SP.C.8.a"],
       "lessons": ["g7-m10-l06"]
     },

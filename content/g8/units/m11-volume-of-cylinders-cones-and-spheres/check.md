@@ -16,7 +16,7 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 ## The check
 
 1. **Cake pan (8.G.C.9, MP7).** "A round cake pan has a diameter of 9 in and is 2 in deep. How much batter fills it? Why is a cylinder's volume π × r × r × h?" **Answer:** 40.5π, about 127.17 cubic inches; a cylinder is a stack of circle layers, base area times height
-2. **Cone and cylinder (8.G.C.9, MP3).** "A cone has a radius of 4 cm and a height of 6 cm. Find its volume and the volume of the cylinder with the same base and height." **Answer:** Cone 32π, about 100.48 cubic cm; cylinder 96π, about 301.44 cubic cm, 3 times as much
+2. **Cone and cylinder (8.G.C.9, MP3).** "A cone has a radius of 6 cm and a height of 7 cm. Find its volume and the volume of the cylinder with the same base and height." **Answer:** Cone 84π, about 263.76 cubic cm; cylinder 252π, about 791.28 cubic cm, 3 times as much
 3. **Soccer ball (8.G.C.9, MP8).** "A soccer ball has a diameter of 22 cm. About how much air is inside?" **Answer:** About 1,774.67π, about 5,572.45 cubic cm
 4. **Cup height (8.G.C.9, MP2).** "A cone-shaped cup holds 27π cubic cm and has a radius of 3 cm. How tall is it?" **Answer:** 3h = 27, so 9 cm
 5. **Propane tank (8.G.C.9, MP4).** "A cylinder with a radius of 1 ft and a length of 4 ft, with a hemisphere on each end. How much gas does it hold?" **Answer:** About 5.33π, about 16.75 cubic feet
@@ -36,7 +36,7 @@ Date: ____________
 | Item | Lesson | Answer | Got it, Almost or Not yet | Notes |
 | --- | --- | --- | --- | --- |
 | 1 | g8-m11-l01 | about 127.17 cubic in | | |
-| 2 | g8-m11-l02 | about 100.48 and 301.44 cubic cm | | |
+| 2 | g8-m11-l02 | about 263.76 and 791.28 cubic cm | | |
 | 3 | g8-m11-l03 | about 5,572.45 cubic cm | | |
 | 4 | g8-m11-l04 | 9 cm | | |
 | 5 | g8-m11-l05 | about 16.75 cubic ft | | |

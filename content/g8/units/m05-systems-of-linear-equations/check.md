@@ -15,12 +15,12 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 
 ## The check
 
-1. **Is it a solution? (8.EE.C.8.a).** "Is (4, −1) a solution of x + y = 3 and 2x − y = 9? Where is it on the graphs?" **Answer:** Yes: 4 + (−1) = 3 and 8 + 1 = 9; it is where the lines cross
+1. **Is it a solution? (8.EE.C.8.a).** "Is (5, −2) a solution of x + y = 3 and 2x − y = 12? Where is it on the graphs?" **Answer:** Yes: 5 + (−2) = 3 and 10 + 2 = 12; it is where the lines cross
 2. **Substitution (8.EE.C.8.b).** "Solve y = 4x − 3 and y = x + 9 and check." **Answer:** (4, 13)
 3. **Tickets (8.EE.C.8.c).** "120 tickets sold for $810, adults $8 and students $5. How many of each?" **Answer:** a + s = 120 and 8a + 5s = 810: 70 adult and 50 student tickets
 4. **Graph and estimate (8.EE.C.8.a, 8.EE.C.8.b).** "Graph y = x + 2 and y = −x + 5, estimate the crossing and check it." **Answer:** About (1.5, 3.5), which checks exactly
 5. **By inspection (8.EE.C.8.b).** "How many solutions: 2x + 5y = 7 and 2x + 5y = 10? y = 3x − 4 and 6x − 2y = 8?" **Answer:** No solution; infinitely many
-6. **Elimination (8.EE.C.8.b).** "Solve 3x + y = 14 and 5x − y = 18." **Answer:** (4, 2)
+6. **Elimination (8.EE.C.8.b).** "Solve 4x + y = 23 and 3x − y = 5." **Answer:** (4, 7)
 7. **Break-even (8.EE.C.8.c).** "Pool A: $48 pass plus $3 a visit. Pool B: $6 a visit. When are they equal? Which is cheaper for 20 visits?" **Answer:** 16 visits, both $96; pool A for 20 visits ($108 compared with $120)
 8. **Tables and the crossing (8.EE.C.8.a).** "Dana has $35 and saves $5 a week; Eli has $5 and saves $11 a week. When are they equal, and what is that point on a graph?" **Answer:** Week 5, $60: the crossing point (5, 60)
 9. **Two pairs of points (8.EE.C.8.c).** "Does the line through (0, −2) and (2, 2) cross the line through (−1, 8) and (1, 6)?" **Answer:** Yes, y = 2x − 2 and y = −x + 7 cross at (3, 4)
@@ -35,12 +35,12 @@ Date: ____________
 
 | Item | Lesson | Answer | Got it, Almost or Not yet | Notes |
 | --- | --- | --- | --- | --- |
-| 1 | g8-m05-l01 | Yes, (4, −1) solves both | | |
+| 1 | g8-m05-l01 | Yes, (5, −2) solves both | | |
 | 2 | g8-m05-l03 | (4, 13) | | |
 | 3 | g8-m05-l06 | 70 adult, 50 student | | |
 | 4 | g8-m05-l02 | About (1.5, 3.5) | | |
 | 5 | g8-m05-l05 | None; infinitely many | | |
-| 6 | g8-m05-l04 | (4, 2) | | |
+| 6 | g8-m05-l04 | (4, 7) | | |
 | 7 | g8-m05-l06 | 16 visits; pool A for 20 | | |
 | 8 | g8-m05-l01 | (5, 60) | | |
 | 9 | g8-m05-l06 | Cross at (3, 4) | | |

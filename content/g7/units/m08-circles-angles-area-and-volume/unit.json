@@ -53,8 +53,8 @@
     },
     {
       "id": "g7-m08-check-06",
-      "prompt": "Say: 'A trough has trapezoid ends with parallel sides of 20 cm and 30 cm and a depth of 12 cm. It is 100 cm long. How many liters of water does it hold?'",
-      "lookFor": "B = (20 + 30) ÷ 2 × 12 = 300 square cm. V = 300 × 100 = 30,000 cubic cm, which is 30 liters.",
+      "prompt": "Say: 'A trough has trapezoid ends with parallel sides of 40 cm and 60 cm and a depth of 30 cm. It is 120 cm long. How many liters of water does it hold?'",
+      "lookFor": "B = (40 + 60) ÷ 2 × 30 = 1,500 square cm. V = 1,500 × 120 = 180,000 cubic cm, which is 180 liters.",
       "ifNotYet": "Revisit g7-m08-l07. Shade the trapezoid end and write B = ___ before multiplying by the length. Practice 1,000 cubic cm = 1 liter. Do one prism a day for a week, then ask again.",
       "standards": ["7.G.B.6", "MP4"],
       "lessons": ["g7-m08-l07"]
@@ -77,8 +77,8 @@
     },
     {
       "id": "g7-m08-check-09",
-      "prompt": "Say: 'A box with no lid is 12 inches long, 8 inches wide and 5 inches tall. How much cardboard does it take?'",
-      "lookFor": "296 square inches. A closed box is 2 × (96 + 60 + 40) = 392, and the missing lid is 96. Or the bottom (96) plus four sides (60 + 60 + 40 + 40).",
+      "prompt": "Say: 'A box with no lid is 14 inches long, 9 inches wide and 4 inches tall. How much cardboard does it take?'",
+      "lookFor": "310 square inches. A closed box is 2 × (126 + 56 + 36) = 436, and the missing lid is 126. Or the bottom (126) plus four sides (56 + 56 + 36 + 36).",
       "ifNotYet": "Revisit g7-m08-l06. Use a real box with its lid flaps cut off and label each face on the cardboard. Do one open box or tent a day for a week, then ask again.",
       "standards": ["7.G.B.6", "MP1"],
       "lessons": ["g7-m08-l06"]
@@ -93,8 +93,8 @@
     },
     {
       "id": "g7-m08-check-11",
-      "prompt": "Draw three angles side by side along a straight line: 48°, 90° and x. Say: 'Find x. Then name a pair of complementary angles in your drawing.'",
-      "lookFor": "x = 180 − 48 − 90 = 42°. The 48° and 42° angles are complementary (they add to 90), even though they don't touch.",
+      "prompt": "Draw three angles side by side along a straight line: 57°, 90° and x. Say: 'Find x. Then name a pair of complementary angles in your drawing.'",
+      "lookFor": "x = 180 − 57 − 90 = 33°. The 57° and 33° angles are complementary (they add to 90), even though they don't touch.",
       "ifNotYet": "Revisit g7-m08-l04. Keep a card with 'Corner: 90. Straight line: 180. All the way around: 360.' and name the fact before each problem. Do one figure a day for a week, then ask again.",
       "standards": ["7.G.B.5", "MP6"],
       "lessons": ["g7-m08-l04"]

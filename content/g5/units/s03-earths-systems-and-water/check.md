@@ -19,7 +19,7 @@ Leave a few days between lesson 4 and the check. It takes about 40 minutes with 
 3. **Pick a plan (3-5-ETS1-2).** Say: 'A garden needs rain barrels. The red one holds 50 gallons and costs 60 dollars. The blue one holds 30 gallons and costs 20 dollars. The garden needs at least 80 gallons, and you have 100 dollars. Give me two plans and tell me which is better.' **Answer:** Two plans that work, such as 1 red and 1 blue, or 3 blue; 3 blue cost less and hold more; 2 red cost too much
 4. **People who fixed it (5-ESS3-1).** Say: 'Tell me the story of a community that helped its water or wildlife. What did they notice, and how do they know whether it worked?' **Answer:** A true example, with what was noticed and what was counted
 5. **Up the mountain (5-ESS2-1).** Say: 'Wet wind blows in from the sea and hits a mountain. Tell me what happens to the air, the water, the land and the living things.' **Answer:** Air rises and cools; it rains; rain wears the rock; plants grow
-6. **Graph the fresh (5-ESS2-2).** Give out squared paper. Say: 'Fresh water: ice 69 percent, groundwater 30 percent, everything else 1 percent. Make a bar graph. What does 100 percent stand for here?' **Answer:** Three correct bars; all the fresh water
+6. **Graph the fresh (5-ESS2-2).** Give out squared paper. Say: 'Fresh water: ice 69 percent, groundwater 30 percent, everything else 1 percent. Make a bar graph. Your friend wants to add a bar for the oceans to it. Would that be right? Why?' **Answer:** Three correct bars; no, because 100 percent here is only the fresh water, and the oceans are salty
 7. **Clear but not safe (5-ESS3-1).** Say: 'Hikers pour pond water through a clean sock and some sand. It comes out clear. What did the filter do, what didn't it do, and how do towns deal with that?' **Answer:** Caught the mud but not germs; towns also treat the water to kill germs
 8. **Two sources (5-ESS3-1).** Say: 'A company says its new road won't hurt the frogs in a marsh. What two other sources would you look for, and what would you ask them?' **Answer:** Two sources that don't depend on the company, with a good question
 9. **Mixed: the thirsty town (5-ESS2-2, 3-5-ETS1-2).** Say: 'A town on the coast gets all its water from wells. More people move in, and the wells are dropping. Explain why the sea can't simply replace the wells. Then give me two solutions, and compare them.' **Answer:** Sea water is salty; two solutions compared with a goal or a limit
@@ -36,7 +36,7 @@ Date: ____________
 | 3 | 3-5-ETS1-2 | Two plans that work, such as 1 red and 1 blue, or 3 blue; 3 blue cost less and hold more; 2 red cost too much | | |
 | 4 | 5-ESS3-1 | A true example, with what was noticed and what was counted | | |
 | 5 | 5-ESS2-1 | Air rises and cools; it rains; rain wears the rock; plants grow | | |
-| 6 | 5-ESS2-2 | Three correct bars; all the fresh water | | |
+| 6 | 5-ESS2-2 | Three correct bars; no, only fresh water | | |
 | 7 | 5-ESS3-1 | Caught the mud but not germs; towns also treat the water to kill germs | | |
 | 8 | 5-ESS3-1 | Two sources that don't depend on the company, with a good question | | |
 | 9 | 5-ESS2-2, 3-5-ETS1-2 | Sea water is salty; two solutions compared with a goal or a limit | | |

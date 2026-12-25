@@ -72,7 +72,7 @@
     },
     {
       "id": "g8-m08-check-09",
-      "prompt": "Say: 'One triangle has sides of 3, 4 and 5 cm, and another has sides of 6, 8 and 10 cm. Their angles match. Are they congruent? Two other triangles both have sides of 5, 5 and 8 cm, but one is flipped over. Are those congruent?'",
+      "prompt": "Say: 'One triangle has sides of 5, 12 and 13 cm, and another has sides of 10, 24 and 26 cm. Their angles match. Are they congruent? Two other triangles both have sides of 7, 7 and 10 cm, but one is flipped over. Are those congruent?'",
       "lookFor": "The first pair is not congruent: their sides are different lengths, and rigid motions keep lengths. The second pair is congruent: a sequence that includes a reflection can move one exactly onto the other.",
       "ifNotYet": "Revisit g8-m08-l05. Cut out each pair and try to lay one on the other, flipping when needed. Test one pair of figures a day for a week, then ask again.",
       "standards": ["8.G.A.2", "MP3"],

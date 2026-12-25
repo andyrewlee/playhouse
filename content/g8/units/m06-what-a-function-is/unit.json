@@ -32,16 +32,16 @@
     },
     {
       "id": "g8-m06-check-04",
-      "prompt": "Say: 'Is the point (−2, 7) on the graph of y = 1 − 3x? Is (3, −10)?' Then draw a U shape lying on its side, through (0, 0), (1, 1), (1, −1), (4, 2) and (4, −2), and say: 'Does this graph show y as a function of x?'",
-      "lookFor": "(−2, 7) is on the graph, because 1 − 3 × (−2) = 7. (3, −10) is not, because the input 3 gives −8. The sideways U is not a function: an up-and-down line through x = 1 touches (1, 1) and (1, −1).",
+      "prompt": "Say: 'Is the point (−2, 7) on the graph of y = 1 − 3x? Is (3, −10)?' Then draw a V lying on its side, with straight arms from (1, 0) through (3, 2) and (5, 4) and from (1, 0) through (3, −2) and (5, −4), and say: 'Does this graph show y as a function of x?'",
+      "lookFor": "(−2, 7) is on the graph, because 1 − 3 × (−2) = 7. (3, −10) is not, because the input 3 gives −8. The sideways V is not a function: an up-and-down line through x = 3 touches (3, 2) and (3, −2).",
       "ifNotYet": "Revisit g8-m06-l02. Check each point by putting its input into the rule, and slide a ruler held straight up and down across each graph. Do two points and one graph a day for a week, then ask again.",
       "standards": ["8.F.A.1", "MP2"],
       "lessons": ["g8-m06-l02"]
     },
     {
       "id": "g8-m06-check-05",
-      "prompt": "Write four functions: V = s³, P = 4s, y = 10/x and y = 2(x − 5). Say: 'Which are not linear? Prove it for one of them with three points.'",
-      "lookFor": "V = s³ and y = 10/x are not linear. P = 4s is linear, and y = 2(x − 5) is y = 2x − 10, also linear. A proof such as (1, 1), (2, 8) and (3, 27) for V = s³, where the changes 7 and 19 are not equal.",
+      "prompt": "Write four functions: A = 6s², P = 3s, y = 8/x and y = 3(x − 4). Say: 'Which are not linear? Prove it for one of them with three points.'",
+      "lookFor": "A = 6s² and y = 8/x are not linear. P = 3s is linear, and y = 3(x − 4) is y = 3x − 12, also linear. A proof such as (1, 6), (2, 24) and (3, 54) for A = 6s², where the changes 18 and 30 are not equal.",
       "ifNotYet": "Revisit g8-m06-l04. Try to rewrite each equation as y = mx + b first; for the ones that fail, make a table for 1, 2 and 3 and compare the changes. Sort two equations a day for a week, then ask again.",
       "standards": ["8.F.A.3"],
       "lessons": ["g8-m06-l04"]
@@ -88,8 +88,8 @@
     },
     {
       "id": "g8-m06-check-m1",
-      "prompt": "Write two lists of points. List 1: (−2, 4), (−1, 1), (0, 0), (1, 1), (2, 4). List 2: (1, 1), (1, −1), (4, 2), (4, −2). Say: 'Is each list a function? For any that is a function, is it a linear function? Convince me.'",
-      "lookFor": "List 1 is a function, since each input has one output, but it is not linear: from x = 0 to 1, y goes up 1, and from 1 to 2 it goes up 3 (it is y = x²). List 2 is not a function at all, since 1 and 4 each have two outputs, so it cannot be a linear function.",
+      "prompt": "Write two lists of points. List 1: (−2, 0), (−1, −3), (0, −4), (1, −3), (2, 0). List 2: (2, 1), (2, −1), (5, 2), (5, −2). Say: 'Is each list a function? For any that is a function, is it a linear function? Convince me.'",
+      "lookFor": "List 1 is a function, since each input has one output, but it is not linear: from x = 0 to 1, y goes up 1, and from 1 to 2 it goes up 3 (it is y = x² − 4). List 2 is not a function at all, since 2 and 5 each have two outputs, so it cannot be a linear function.",
       "ifNotYet": "Revisit g8-m06-l01 and g8-m06-l04. For a week, test one list a day in two steps: first 'does any input have two outputs?', then, if it is a function, 'are the changes in y equal for equal steps in x?' Then try the item again.",
       "standards": ["8.F.A.1", "8.F.A.3", "MP3"],
       "lessons": ["g8-m06-l01", "g8-m06-l04"]
@@ -104,8 +104,8 @@
     },
     {
       "id": "g8-m06-check-m3",
-      "prompt": "For your child to work alone, in writing, with no hints: Function A has the table x: 1, 2, 3, 4 and y: 2, 5, 10, 17. A. Rey says it is linear, because y goes up every time. Is Rey right? B. Function B is linear and goes through (1, 2) and (4, 17). Write its equation. C. Which function is greater at x = 2? At x = 5, if A keeps following y = x² + 1?",
-      "lookFor": "A: No. y goes up by 3, then 5, then 7. A linear function changes by the same amount for each step. B: The slope is 15 ÷ 3 = 5, so y = 5x − 3. C: At x = 2, B is greater: 7 compared with 5. At x = 5, A is greater: 26 compared with 22.",
+      "prompt": "For your child to work alone, in writing, with no hints: Function A has the table x: 1, 2, 3, 4 and y: 4, 7, 12, 19. A. Rey says it is linear, because y goes up every time. Is Rey right? B. Function B is linear and goes through (1, 4) and (4, 19). Write its equation. C. Which function is greater at x = 2? At x = 5, if A keeps following y = x² + 3?",
+      "lookFor": "A: No. y goes up by 3, then 5, then 7. A linear function changes by the same amount for each step. B: The slope is 15 ÷ 3 = 5, so y = 5x − 1. C: At x = 2, B is greater: 9 compared with 7. At x = 5, A is greater: 28 compared with 24.",
       "ifNotYet": "Revisit g8-m06-l04 and g8-m06-l05. Make a table for one linear rule and one rule with x², and write the change between rows beside each.",
       "standards": ["8.F.A.3", "8.F.A.2"],
       "lessons": ["g8-m06-l04", "g8-m06-l05"]

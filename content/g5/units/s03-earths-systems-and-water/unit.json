@@ -48,8 +48,8 @@
     },
     {
       "id": "g5-s03-check-06",
-      "prompt": "Give out squared paper. Say: 'Fresh water: ice 69 percent, groundwater 30 percent, everything else 1 percent. Make a bar graph. What does 100 percent stand for here?'",
-      "lookFor": "Three labeled bars that match the numbers. 100 percent is all of the fresh water, not all of Earth's water.",
+      "prompt": "Give out squared paper. Say: 'Fresh water: ice 69 percent, groundwater 30 percent, everything else 1 percent. Make a bar graph. Your friend wants to add a bar for the oceans to it. Would that be right? Why?'",
+      "lookFor": "Three labeled bars that match the numbers. No bar for the oceans: the 100 percent in this graph is all of the fresh water, and the oceans are salty.",
       "ifNotYet": "Revisit g5-s03-l02. Draw both graphs side by side and ask 'A hundred percent of what?' about each.",
       "standards": ["5-ESS2-2"],
       "lessons": ["g5-s03-l02"]

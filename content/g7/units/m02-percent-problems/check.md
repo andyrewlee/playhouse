@@ -26,7 +26,7 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 9. **Markup, then markdown (7.RP.A.3).** "A store pays $45 for a jacket and marks it up 80%, then takes 30% off. Store price and sale price?" **Answer:** $81; $56.70
 10. **Percent error (7.RP.A.3).** "You estimated 90 minutes. It took 75. What is the percent error?" **Answer:** 20%
 11. **Mixed: discount, then tax (7.RP.A.3, lessons 2 and 3).** "A $40 jacket is 25% off, then 8% sales tax is added to the sale price. What is the total?" **Answer:** $32.40
-12. **Mixed: interest, then percent increase (7.RP.A.3, lessons 4 and 5).** "$500 at 4% simple interest a year for 3 years. What is the balance, and by what percent did it increase?" **Answer:** $560; 12%
+12. **Mixed: interest, then percent increase (7.RP.A.3, lessons 4 and 5).** "$300 at 5% simple interest a year for 3 years. What is the balance, and by what percent did it increase?" **Answer:** $345; 15%
 13. **On your own: what did the store earn? (7.RP.A.3).** For your child to work alone, in writing. "A store buys a coat for $40 and marks it up 60%. Later it puts the coat on sale for 25% off. A. What is the sale price? B. The manager says, '60% minus 25% is 35%, so we still sell it for 35% more than we paid.' Is that right? Find the real percent. C. What is the biggest percent off the store could give without losing money?" **Answer:** A: 1.6 × 40 = $64, and 0.75 × 64 = $48. B: No. $48 is $8 more than $40, which is 20%. The 25% is taken from $64, not from $40. C: From $64 down to $40 is $24, and 24 ÷ 64 = 37.5%.
 
 ## Record sheet
@@ -46,7 +46,7 @@ Date: ____________
 | 9 | g7-m02-l03 | $81; $56.70 | | |
 | 10 | g7-m02-l05 | 20% | | |
 | 11 | g7-m02-l02, g7-m02-l03 | $32.40 | | |
-| 12 | g7-m02-l04, g7-m02-l05 | $560; 12% | | |
+| 12 | g7-m02-l04, g7-m02-l05 | $345; 15% | | |
 | 13 | g7-m02-l03, g7-m02-l04 | $48; no, 20%; 37.5% | | |
 
 **Total Got it:** ______ of 12 (items 1 to 12)

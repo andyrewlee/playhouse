@@ -101,8 +101,8 @@
     },
     {
       "id": "g7-m02-check-m2",
-      "prompt": "Say: 'You save $500 at 4% simple interest a year for 3 years. What is the balance at the end? By what percent did the balance increase from the start?'",
-      "lookFor": "The interest is 500 × 0.04 × 3 = $60, so the balance is $560. The increase is 60 ÷ 500 = 0.12, a 12% increase. Does your child find the balance and then compare the change with the original $500?",
+      "prompt": "Say: 'You save $300 at 5% simple interest a year for 3 years. What is the balance at the end? By what percent did the balance increase from the start?'",
+      "lookFor": "The interest is 300 × 0.05 × 3 = $45, so the balance is $345. The increase is 45 ÷ 300 = 0.15, a 15% increase. Does your child find the balance and then compare the change with the original $300?",
       "ifNotYet": "Revisit g7-m02-l04 and g7-m02-l05. For a week, do one savings problem a day: find the balance with a year-by-year table, then find the percent increase from the principal. Then try the item again.",
       "standards": ["7.RP.A.3", "MP3", "MP6"],
       "lessons": ["g7-m02-l04", "g7-m02-l05"]

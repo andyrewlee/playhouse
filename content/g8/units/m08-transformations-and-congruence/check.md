@@ -23,7 +23,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 6. **Rotate with coordinates (8.G.A.3).** "Rotate (5, −2) around the origin 90° counterclockwise, 180° and 90° clockwise." **Answer:** (2, 5); (−5, 2); (−2, −5)
 7. **A rotation can't stretch (8.G.A.1.a).** "Dariela rotated a 6 cm segment and got 9 cm. What would you tell her?" **Answer:** The image must be 6 cm; rotations keep lengths, so she measured wrong or did a different move
 8. **Dilate with coordinates (8.G.A.3).** "Dilate (2, 1), (4, 1), (4, 3) by 3 and by 1/2, centered at the origin. Is either image congruent?" **Answer:** (6, 3), (12, 3), (12, 9); (1, 0.5), (2, 0.5), (2, 1.5); neither is congruent
-9. **Congruent or not (8.G.A.2).** "Are triangles with sides 3, 4, 5 cm and 6, 8, 10 cm congruent? Two 5, 5, 8 cm triangles, one flipped?" **Answer:** No; yes, with a sequence that includes a reflection
+9. **Congruent or not (8.G.A.2).** "Are triangles with sides 5, 12, 13 cm and 10, 24, 26 cm congruent? Two 7, 7, 10 cm triangles, one flipped?" **Answer:** No; yes, with a sequence that includes a reflection
 10. **Angles of a triangle (8.G.A.1.b).** "A 40°, 60°, 80° triangle is reflected and translated. What are the image's angles?" **Answer:** 40°, 60° and 80°, with 80° at the image of the 80° corner
 11. **Read a rule (8.G.A.3).** "What do (x, y) → (−x, y) and (x, y) → (x + 5, y − 1) do? Where does each send (−3, 7)?" **Answer:** A reflection across the y-axis, to (3, 7); a translation 5 right and 1 down, to (2, 6)
 12. **A reflected parallelogram (8.G.A.1.c).** "Reflect a parallelogram. Is the image a parallelogram? Why?" **Answer:** Yes; reflections take parallel sides to parallel sides

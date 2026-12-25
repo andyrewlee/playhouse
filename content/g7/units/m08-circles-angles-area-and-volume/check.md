@@ -20,12 +20,12 @@ Do the check after lesson 7, on a day when your child is rested. It takes about 
 3. **Triangular prism (7.G.B.6).** "Right triangle bases with sides of 6, 8 and 10 cm, 15 cm long. Find the surface area." **Answer:** 408 square cm
 4. **Circle area (7.G.B.4).** "A circle has a radius of 9 cm. Find its area and show why A = π × r × r with wedges." **Answer:** 81π, about 254.34 square cm; wedges make a parallelogram with base πr and height r
 5. **Supplementary equation (7.G.B.5).** "Angles of (2x + 14)° and 96° make a straight line. Find the unknown angle." **Answer:** x = 35, the angle is 84°
-6. **Trough (7.G.B.6).** "Trapezoid ends with parallel sides of 20 cm and 30 cm and a depth of 12 cm, 100 cm long. How many liters?" **Answer:** 30,000 cubic cm = 30 liters
+6. **Trough (7.G.B.6).** "Trapezoid ends with parallel sides of 40 cm and 60 cm and a depth of 30 cm, 120 cm long. How many liters?" **Answer:** 180,000 cubic cm = 180 liters
 7. **Semicircle garden (7.G.B.4).** "A semicircle with a straight side of 8 m. How much fence around it, and how much soil?" **Answer:** About 20.56 m of fence; about 25.12 square m of soil
 8. **Split right angle (7.G.B.5).** "A right angle is split into (x + 12)° and (3x − 2)°. Find both angles." **Answer:** x = 20; 32° and 58°
-9. **Open box (7.G.B.6).** "A box with no lid is 12 in by 8 in by 5 in. How much cardboard?" **Answer:** 296 square in
+9. **Open box (7.G.B.6).** "A box with no lid is 14 in by 9 in by 4 in. How much cardboard?" **Answer:** 310 square in
 10. **Circumference to area (7.G.B.4).** "A circle's circumference is 25.12 cm. Find its radius and area, and check with 1/2 × C × r." **Answer:** Radius 4 cm; about 50.24 square cm
-11. **Straight line (7.G.B.5).** "Angles of 48°, 90° and x sit side by side along a straight line. Find x and a pair of complementary angles." **Answer:** x = 42°; 48° and 42° are complementary
+11. **Straight line (7.G.B.5).** "Angles of 57°, 90° and x sit side by side along a straight line. Find x and a pair of complementary angles." **Answer:** x = 33°; 57° and 33° are complementary
 12. **Tent volume (7.G.B.6).** "Triangle ends with a base of 8 ft and a height of 6 ft, 10 ft long. How much space inside? How long is a tent with the same ends that holds 360 cubic feet?" **Answer:** 240 cubic ft; 15 ft long
 13. **Mixed: an arched window (7.G.B.4, 7.G.B.6, MP4).** "A 6 ft by 4 ft rectangle with a semicircle on the 6 ft top edge. How much glass, and how long is the frame around the outside?" **Answer:** About 38.13 square ft of glass; about 23.42 ft of frame
 14. **Mixed: a round table (7.G.B.5, 7.G.B.4, MP2).** "Two lines cross at the center of a table with a radius of 3 ft. Neighboring sections have angles of x° and 2x°. Find all four angles and the area of the smallest section." **Answer:** x = 60; 60°, 120°, 60°, 120°; about 4.71 square ft
@@ -42,12 +42,12 @@ Date: ____________
 | 3 | g7-m08-l06 | 408 square cm | | |
 | 4 | g7-m08-l02 | about 254.34 square cm | | |
 | 5 | g7-m08-l05 | x = 35, 84° | | |
-| 6 | g7-m08-l07 | 30 liters | | |
+| 6 | g7-m08-l07 | 180 liters | | |
 | 7 | g7-m08-l03 | about 20.56 m, about 25.12 square m | | |
 | 8 | g7-m08-l05 | 32° and 58° | | |
-| 9 | g7-m08-l06 | 296 square in | | |
+| 9 | g7-m08-l06 | 310 square in | | |
 | 10 | g7-m08-l02 | radius 4 cm, about 50.24 square cm | | |
-| 11 | g7-m08-l04 | x = 42° | | |
+| 11 | g7-m08-l04 | x = 33° | | |
 | 12 | g7-m08-l07 | 240 cubic ft, 15 ft | | |
 | 13 | g7-m08-l03, g7-m08-l06 | about 38.13 square ft, about 23.42 ft | | |
 | 14 | g7-m08-l05, g7-m08-l03 | 60° and 120°, about 4.71 square ft | | |
