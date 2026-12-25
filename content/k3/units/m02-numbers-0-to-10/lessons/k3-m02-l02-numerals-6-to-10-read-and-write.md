@@ -159,4 +159,4 @@ Lay the cards in order from 0 to 10 and read them together. One player closes th
 
 ## Connect to life
 
-Read the numbers on the microwave while popcorn pops, the phone keypad, and the house numbers on a walk. At dinner, your child writes how many plates go on the table and then counts them out to check.
+Read the numbers on the microwave while the soup heats, the phone keypad, and the house numbers on a walk. At dinner, your child writes how many plates go on the table and then counts them out to check.

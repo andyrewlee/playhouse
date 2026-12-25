@@ -108,14 +108,14 @@
     "screens": [
       {
         "type": "number-line",
-        "say": "Start on the number. Hop and count. Where are you? Start on 3. Hop 2 forward.",
+        "say": "Start on the number. Hop and say each number. Where are you? Start on 3. Hop 2 forward.",
         "from": 0,
         "to": 10,
         "missing": [5],
         "options": [4, 5, 6],
         "hints": [
           "Put your finger on 3: where does your first hop land?",
-          "Hop forward 2 times and count each hop."
+          "Hop forward 2 times and say each number you land on."
         ]
       },
       {
@@ -127,7 +127,7 @@
         "options": [7, 8, 9],
         "hints": [
           "Put your finger on 5: where does your first hop land?",
-          "Hop forward 3 times and count each hop."
+          "Hop forward 3 times and say each number you land on."
         ]
       },
       {
@@ -139,7 +139,7 @@
         "options": [8, 9, 10],
         "hints": [
           "Put your finger on 7: where does your first hop land?",
-          "Hop forward 3 times and count each hop."
+          "Hop forward 3 times and say each number you land on."
         ]
       },
       {
@@ -151,7 +151,7 @@
         "options": [13, 14, 15],
         "hints": [
           "Put your finger on 12: where does your first hop land?",
-          "Hop forward 2 times and count each hop."
+          "Hop forward 2 times and say each number you land on."
         ]
       },
       {

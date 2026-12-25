@@ -139,7 +139,7 @@
     {
       "id": "k3-m02-check-m1",
       "prompt": "Put 15 counters in a pile. 'Count out 7 counters for the cookie plate. Then write the number on a note for the plate.'",
-      "lookFor": "Exactly 7 counters and a 7 your child can read. Do they stop at 7? Note a backward 7, but score it as written.",
+      "lookFor": "Exactly 7 counters and a 7 your child can read. Do they stop at 7? A backward 7 still counts. Note it and practice it another day.",
       "ifNotYet": "Revisit k3-m02-l01, k3-m02-l02, k3-m02-l03, k3-m02-l05, k3-m02-l06. Play: Snack orders: your child writes a number on a slip, then counts out that many crackers. Swap jobs: you write, they fill the order. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
       "standards": ["K.CC.B.5", "K.CC.A.3"],
       "lessons": ["k3-m02-l01", "k3-m02-l02", "k3-m02-l03", "k3-m02-l05", "k3-m02-l06"]

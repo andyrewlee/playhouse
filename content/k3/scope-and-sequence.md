@@ -16,6 +16,8 @@ In the first two weeks, along with the diagnostic, do the fall look in "Three qu
 
 By the end of this year your child has met every line of the Kindergarten part of the **Common Core**, the list most US states use for what children learn in reading and math in each grade. You need no teaching background: every lesson gives you the words to say. Each unit's page has its lessons, its weeks and what it teaches.
 
+**Did you dislike math at school?** Many parents did, and this math starts at one. Before each math unit, read "Learn it yourself first" on its page. It takes about 10 minutes and nobody checks you. If you lose count or say it wrong in front of your child, say "Let me check," and count again. That is just what you want them to learn. Only keep "I was never any good at math" to yourself, because children copy that too.
+
 ## A typical day (about 75 to 90 minutes in short blocks, and then play)
 
 Today, in the app, makes this list for you. It also counts the play and the hour outside, so the total it shows is longer.
@@ -36,11 +38,15 @@ Teaching more than one child? [How to fit two or three into one day](#/help?at=h
 
 After each unit, spend one session on the unit check, on the unit's page. The year ends with the readiness check.
 
-## If your child won't, or can't
+## If your child won't, can't, or already knows it
 
 **Won't.** Ask once, warmly. If it's still no, play the game yourself with Teddy, make a mistake, and let your child catch it. If that doesn't work, put it away cheerfully and offer it at another time of day. When the answer is no several days running, the lesson is usually too long or too hard: do only the first two steps, or go back to one they like.
 
+**Can't sit that long.** Many 5-year-olds last about five minutes. A lesson is made of short steps, so stop after any of them: two now, and the rest after a run outside or tomorrow. Let them stand, kneel or lie on the floor. They can listen that way too.
+
 **Can't.** Give one hint. If that isn't enough, show them, do one together, and let them do an easy one to finish. Then use "If your child needs more support" in the lesson. "If not yet", near its end, tells you whether to repeat it or go on.
+
+**Already knows it.** Play the lesson's "Quick check" first. If they get all of it on their own, skip the steps, play one of the lesson's games or an idea from "If your child is ready for more", and take the next lesson tomorrow.
 
 **Stop** when your child is silly, upset or staring out of the window, even in the middle of a step. A steady ten minutes beats a tired thirty. On a bad day, read a story and call it done.
 

@@ -172,7 +172,7 @@ Tick the score as you go.
 - *You need:* 15 counters, paper and pencil
 - *Your child:* Counts out 7 and writes 7.
 - *Answer:* Exactly 7 counters and a 7 your child can read.
-- *Watch for:* Does your child stop at 7? Note a backward 7, but score it as written.
+- *Watch for:* Does your child stop at 7? A backward 7 still counts. Note it and practice it another day.
 - *Puts together:* K.CC.B.5 and K.CC.A.3 (from k3-m02-l01, k3-m02-l02, k3-m02-l03, k3-m02-l05, k3-m02-l06)
 - *Score (tick one):*
   - ☐ **2**: Gives exactly 7 and writes a 7 you can read.

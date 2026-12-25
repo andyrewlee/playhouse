@@ -18,7 +18,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Ten minutes. Make a slice of toast (or use a square sticky note) and cut it corner to corner into 2 triangles. Print the pattern blocks on cardstock and cut out at least 12 green triangles, 6 blue rhombuses, 4 red trapezoids, 2 yellow hexagons and 4 orange squares. Trace the yellow hexagon twice on a sheet of paper for the game. Print one outline puzzle. Have a die and a pencil ready.
+Fifteen minutes, mostly cutting, and much less if you own wooden or plastic pattern blocks. Make a slice of toast (or use a square sticky note) and cut it corner to corner into 2 triangles. Print the pattern blocks on cardstock and cut out at least 12 green triangles, 6 blue rhombuses, 4 red trapezoids, 2 yellow hexagons and 4 orange squares. Trace the yellow hexagon twice on a sheet of paper for the game. Print one outline puzzle. Have a die and a pencil ready.
 
 ## Questions to ask
 

@@ -97,6 +97,7 @@ On day 2, play Number Card Match (below), then do the page. The app's tracing sc
 - Do only 1, 4 and 0 on the first day, and add the other curvy numerals the next day.
 - Put your child's finger under yours in the salt for one round of each numeral, then let them go alone.
 - For the plates, use cards 0 to 3 so every group is small enough to see at a glance.
+- If the numbers are easy but the pencil is hard work, let them write one good numeral with a fat marker or a finger in the salt, and lay number cards everywhere else. Weak fingers shouldn't slow down the math.
 
 ## If your child is ready for more
 
