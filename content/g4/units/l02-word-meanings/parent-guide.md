@@ -1,6 +1,6 @@
 # Learn it yourself first
 
-"It's raining cats and dogs, so don't put all your eggs in one basket, and break a leg." Imagine learning English and hearing that. Your child is in a similar spot with thousands of words and sayings, and you're the native guide. This unit helps you explain what you already understand.
+"It's raining cats and dogs, so don't put all your eggs in one basket, and break a leg." Imagine learning English and hearing that. (Perhaps you did.) Your child is in a similar spot with thousands of words and sayings, and you're the guide. This unit helps you explain what you already understand, and gives you the meaning of anything you don't.
 
 ## The big idea in plain words
 
@@ -78,4 +78,4 @@ They swap *walked* for another word. *He trudged home through the mud* is good, 
 
 ## Where this fits
 
-Grade 3 used simple clues and easy prefixes, and sorted literal from nonliteral phrases. Grade 5 adds more Greek and Latin and asks how a comparison changes the feel of a passage. If your child has met only a few sayings, just use more of them yourself, and stop to laugh at what they'd look like if they were true.
+Grade 3 used simple clues and easy prefixes, and sorted literal from nonliteral phrases. Grade 5 adds more Greek and Latin and asks how a comparison changes the feel of a passage. If your child has met only a few sayings, just use more of them yourself, and stop to laugh at what they'd look like if they were true. Sayings from another language you know count too. Translate one word for word and let your child guess what it means.
