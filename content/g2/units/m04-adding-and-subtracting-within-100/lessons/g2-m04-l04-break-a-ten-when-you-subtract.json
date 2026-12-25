@@ -21,7 +21,7 @@
   ],
   "vocabulary": [
     {"word": "break a ten", "meaning": "Trade 1 ten for 10 ones so you have enough ones to take away."},
-    {"word": "regroup", "meaning": "Change how a number is grouped without changing how much it is. 52 can be 5 tens and 2 ones, or 4 tens and 12 ones."}
+    {"word": "regroup", "meaning": "Trade tens and ones but keep the same amount: 5 tens 2 ones is also 4 tens 12 ones."}
   ],
   "prerequisites": ["g2-m04-l03", "g2-m03-l01"],
   "checks": [

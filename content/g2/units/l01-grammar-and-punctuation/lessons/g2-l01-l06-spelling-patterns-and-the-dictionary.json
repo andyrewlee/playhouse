@@ -19,7 +19,7 @@
   "vocabulary": [
     {"word": "spelling pattern", "meaning": "A way of spelling a sound that shows up in many words, like ay at the end of day, play and stay."},
     {"word": "dictionary", "meaning": "A book of words in ABC order that shows how to spell each word and what it means."},
-    {"word": "ABC order", "meaning": "Putting words in the order of the alphabet, by the first letter, then the second letter if the first ones match."},
+    {"word": "ABC order", "meaning": "How words are lined up in a dictionary: apple, then bat, then cat."},
     {"word": "guide words", "meaning": "The two words at the top of a dictionary page: the first and last words on that page."}
   ],
   "prerequisites": ["g2-l01-l05", "g2-f01-l04"],

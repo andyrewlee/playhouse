@@ -17,10 +17,10 @@
     "A pencil and paper"
   ],
   "vocabulary": [
-    {"word": "cent", "meaning": "The smallest amount of money in the United States. A penny is 1 cent."},
+    {"word": "cent", "meaning": "How much money one penny is worth."},
     {"word": "¢", "meaning": "The cent sign. It goes after the number: 25¢ means 25 cents."},
     {"word": "value", "meaning": "How much a coin or a group of coins is worth."},
-    {"word": "count on", "meaning": "Start from the number you have and keep counting from there."}
+    {"word": "count on", "meaning": "Start from the number you have and keep going, like 25, 30, 35."}
   ],
   "prerequisites": ["g2-m07-l01", "g2-m03-l03"],
   "checks": [

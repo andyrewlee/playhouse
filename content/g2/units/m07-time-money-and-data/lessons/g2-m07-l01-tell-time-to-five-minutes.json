@@ -19,9 +19,9 @@
     "A pencil and paper"
   ],
   "vocabulary": [
-    {"word": "hour hand", "meaning": "The short hand. It tells the hour."},
-    {"word": "minute hand", "meaning": "The long hand. It tells how many minutes after the hour."},
-    {"word": "minute", "meaning": "A short bit of time. There are 60 minutes in one hour."},
+    {"word": "hour hand", "meaning": "The short pointer on a clock. At 3:00 it points to the 3."},
+    {"word": "minute hand", "meaning": "The long pointer on a clock. At 3:00 it points to the 12."},
+    {"word": "minute", "meaning": "A short bit of time. It takes 60 of them to make one hour."},
     {"word": "digital clock", "meaning": "A clock that shows the time with numbers only, like 4:35."}
   ],
   "prerequisites": ["g1-m05-l05", "g2-m03-l03"],

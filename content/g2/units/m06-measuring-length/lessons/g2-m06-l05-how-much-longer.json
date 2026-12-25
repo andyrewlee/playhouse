@@ -25,8 +25,8 @@
   ],
   "vocabulary": [
     {"word": "difference", "meaning": "How much longer one length is than another."},
-    {"word": "longer than", "meaning": "Reaching farther. 7 inches is 4 inches longer than 3 inches."},
-    {"word": "shorter than", "meaning": "Not reaching as far. 3 inches is 4 inches shorter than 7 inches."},
+    {"word": "longer than", "meaning": "Reaching farther, like 7 inches next to 3 inches."},
+    {"word": "shorter than", "meaning": "Not reaching as far, like 3 inches next to 7 inches."},
     {"word": "same unit", "meaning": "Both lengths measured in inches, or both in centimeters, so they can be compared."}
   ],
   "prerequisites": ["g2-m06-l04", "g2-m01-l05"],

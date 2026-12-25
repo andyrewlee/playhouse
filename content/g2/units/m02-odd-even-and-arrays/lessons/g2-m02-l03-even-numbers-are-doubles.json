@@ -19,7 +19,7 @@
   ],
   "vocabulary": [
     {"word": "double", "meaning": "A number added to itself, like 6 + 6."},
-    {"word": "addend", "meaning": "A number you add. In 7 + 7 = 14, each 7 is an addend."},
+    {"word": "addend", "meaning": "A number you add to another, like each 7 in 7 + 7 = 14."},
     {"word": "equal addends", "meaning": "Two addends that are the same number."}
   ],
   "prerequisites": ["g2-m02-l02", "g2-m02-l01"],

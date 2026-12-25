@@ -23,8 +23,8 @@
   "vocabulary": [
     {"word": "root word", "meaning": "The main word inside a longer word, like add inside addition."},
     {"word": "word family", "meaning": "A group of words built on the same root, like help, helper, helpful and helpless."},
-    {"word": "addition", "meaning": "Adding numbers, or something that is added."},
-    {"word": "additional", "meaning": "Extra, added on: two additional chairs are two more chairs."},
+    {"word": "addition", "meaning": "Putting numbers together to find how many in all, like 5 + 3."},
+    {"word": "additional", "meaning": "Extra, or more, like two chairs brought in when friends come."},
     {"word": "-less", "meaning": "An ending that means without: careless is without care."}
   ],
   "prerequisites": ["g2-l02-l02", "g2-f02-l03"],

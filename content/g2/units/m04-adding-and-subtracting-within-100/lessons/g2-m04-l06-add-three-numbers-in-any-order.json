@@ -20,9 +20,9 @@
     "A pencil and paper"
   ],
   "vocabulary": [
-    {"word": "any order", "meaning": "You can add numbers in any order and the total stays the same. 26 + 35 + 14 is the same as 26 + 14 + 35."},
+    {"word": "any order", "meaning": "How you can add three numbers and still get the same total, so you can start with an easy pair."},
     {"word": "partners", "meaning": "Two numbers that are easy to add together, like 26 and 14, which make 40."},
-    {"word": "total", "meaning": "How many there are in all after you add."}
+    {"word": "total", "meaning": "All of it together, however many numbers you put in."}
   ],
   "prerequisites": ["g2-m04-l05", "g2-m04-l02"],
   "checks": [

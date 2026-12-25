@@ -25,11 +25,11 @@
     {"word": "mentally", "meaning": "In your head, without writing it down or counting on fingers."},
     {
       "word": "digit",
-      "meaning": "One of the signs 0 to 9 that we use to write numbers. 345 has three digits."
+      "meaning": "One of the signs 0 to 9 that we use to write numbers. The number 345 has three."
     },
     {
       "word": "tens digit",
-      "meaning": "The middle digit of a three-digit number. It tells how many tens."
+      "meaning": "The middle one in a number like 345. Here it is the 4."
     }
   ],
   "prerequisites": ["g2-m03-l03", "g2-m03-l05"],

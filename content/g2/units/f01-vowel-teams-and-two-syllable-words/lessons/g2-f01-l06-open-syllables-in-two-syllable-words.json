@@ -22,7 +22,7 @@
   "vocabulary": [
     {"word": "open syllable", "meaning": "A syllable that ends with its vowel, so the vowel says its name, like ro in robot."},
     {"word": "closed syllable", "meaning": "A syllable where a consonant comes after the vowel and shuts it in, so the vowel is short, like cam in camel."},
-    {"word": "flex", "meaning": "To try a word one way, then the other way, until it makes a real word."}
+    {"word": "flex", "meaning": "To say the vowel long, then short, until you hear a real word."}
   ],
   "prerequisites": ["g2-f01-l05", "g2-f01-l01"],
   "checks": [

@@ -21,7 +21,7 @@
   ],
   "vocabulary": [
     {"word": "hundreds number", "meaning": "A number made only of hundreds, such as 100, 200 or 700. It has 0 tens and 0 ones."},
-    {"word": "zero", "meaning": "The digit 0. In 400 the zeros say there are no tens and no ones."}
+    {"word": "zero", "meaning": "The digit that means none. The number 400 has two of them."}
   ],
   "prerequisites": ["g2-m03-l01"],
   "checks": [

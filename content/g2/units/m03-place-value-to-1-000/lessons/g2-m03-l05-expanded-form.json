@@ -20,7 +20,7 @@
   ],
   "vocabulary": [
     {"word": "expanded form", "meaning": "A number written as the sum of what each digit is worth. 362 = 300 + 60 + 2."},
-    {"word": "value", "meaning": "What a digit is worth in its place. In 362 the 6 has a value of 60."}
+    {"word": "value", "meaning": "What a digit is worth in its place. For the 6 in 362, it is 60."}
   ],
   "prerequisites": ["g2-m03-l04", "g2-m03-l01"],
   "checks": [

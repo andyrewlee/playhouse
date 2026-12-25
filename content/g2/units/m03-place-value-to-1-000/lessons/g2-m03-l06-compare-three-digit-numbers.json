@@ -21,8 +21,8 @@
   ],
   "vocabulary": [
     {"word": "compare", "meaning": "Look at two numbers to find which is greater, which is less, or whether they are equal."},
-    {"word": "greater than", "meaning": "More. 512 > 498 says 512 is greater than 498."},
-    {"word": "less than", "meaning": "Fewer. 618 < 681 says 618 is less than 681."}
+    {"word": "greater than", "meaning": "Worth more. The sign > says this."},
+    {"word": "less than", "meaning": "Not worth as much. The sign < says this."}
   ],
   "prerequisites": ["g2-m03-l05", "g1-m03-l06"],
   "checks": [

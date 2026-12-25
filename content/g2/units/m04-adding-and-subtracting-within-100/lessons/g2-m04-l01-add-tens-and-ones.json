@@ -20,8 +20,8 @@
     "A pencil"
   ],
   "vocabulary": [
-    {"word": "sum", "meaning": "The answer when you add. In 34 + 25 = 59, the sum is 59."},
-    {"word": "break apart", "meaning": "Split a number into its tens and ones. 34 breaks apart into 30 and 4."},
+    {"word": "sum", "meaning": "The answer when you add. In 34 + 25 = 59, it is the 59."},
+    {"word": "break apart", "meaning": "Split a number into its tens and ones, like 34 into 30 and 4."},
     {"word": "open number line", "meaning": "A line you draw with no numbers on it yet. You write numbers on it as you jump."}
   ],
   "prerequisites": ["g2-m03-l05", "g2-m01-l01"],

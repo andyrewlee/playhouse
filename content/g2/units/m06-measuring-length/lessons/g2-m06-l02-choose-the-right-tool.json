@@ -22,11 +22,11 @@
     "Sticky notes"
   ],
   "vocabulary": [
-    {"word": "foot", "meaning": "A unit of length that is 12 inches. Many rulers are 1 foot long."},
-    {"word": "yard", "meaning": "A unit of length that is 3 feet, or 36 inches. A yardstick is 1 yard long."},
-    {"word": "meter", "meaning": "A unit of length that is 100 centimeters. A meter stick is 1 meter long, a little longer than a yardstick."},
+    {"word": "foot", "meaning": "A unit of length that is 12 inches, as long as many rulers."},
+    {"word": "yard", "meaning": "A unit of length that is 3 feet, or 36 inches."},
+    {"word": "meter", "meaning": "A unit of length that is 100 centimeters, a little longer than a yard."},
     {"word": "measuring tape", "meaning": "A long tool for measuring that can bend around round things."},
-    {"word": "tool", "meaning": "Something you use to do a job. Rulers and tapes are measuring tools."}
+    {"word": "tool", "meaning": "Something you use to do a job, such as a ruler for measuring."}
   ],
   "prerequisites": ["g2-m06-l01"],
   "checks": [

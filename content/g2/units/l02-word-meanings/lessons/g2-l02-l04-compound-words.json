@@ -22,8 +22,8 @@
   "vocabulary": [
     {"word": "compound word", "meaning": "One word made by joining two smaller words, like bird and house in birdhouse."},
     {"word": "predict", "meaning": "Make a smart guess about something before you know for sure."},
-    {"word": "lighthouse", "meaning": "A tall tower by the sea with a bright light that warns ships."},
-    {"word": "bookshelf", "meaning": "A shelf for keeping books."}
+    {"word": "lighthouse", "meaning": "A tall tower by the sea with a bright lamp that warns ships."},
+    {"word": "bookshelf", "meaning": "A flat board on a wall where you stand the things you read, side by side."}
   ],
   "prerequisites": ["g2-l02-l03"],
   "checks": [

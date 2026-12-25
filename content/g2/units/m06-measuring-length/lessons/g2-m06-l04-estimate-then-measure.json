@@ -23,8 +23,8 @@
   "vocabulary": [
     {"word": "estimate", "meaning": "A smart guess about a number, made by thinking about something you already know."},
     {"word": "benchmark", "meaning": "Something whose length you know, used to help you estimate, like a sheet of paper that is about 1 foot long."},
-    {"word": "close", "meaning": "Not far off. An estimate of 8 inches is close to a real length of 9 inches."},
-    {"word": "about", "meaning": "Near, but not exactly."}
+    {"word": "close", "meaning": "Not far off, the way a guess of 8 inches is when the real length is 9."},
+    {"word": "about", "meaning": "A word that tells you a number is not exact."}
   ],
   "prerequisites": ["g2-m06-l03"],
   "checks": [

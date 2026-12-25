@@ -24,7 +24,7 @@
     {"word": "category", "meaning": "One group in your data, like 'red' or 'dogs'."},
     {"word": "tally table", "meaning": "A table where you make one mark for each answer, in bundles of 5."},
     {"word": "picture graph", "meaning": "A graph that uses one picture for each thing counted."},
-    {"word": "bar graph", "meaning": "A graph that uses bars. The number where a bar stops tells how many."},
+    {"word": "bar graph", "meaning": "A chart with a long box for each group. Where a box stops tells how many."},
     {"word": "scale", "meaning": "The numbers along the side of a bar graph. Here they count by ones."}
   ],
   "prerequisites": ["g2-m07-l05", "g1-m05-l06"],

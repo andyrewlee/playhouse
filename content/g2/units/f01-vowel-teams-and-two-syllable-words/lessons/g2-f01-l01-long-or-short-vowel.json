@@ -24,8 +24,8 @@
   "vocabulary": [
     {"word": "long vowel", "meaning": "A vowel sound that says the letter's own name, like the o in hope."},
     {"word": "short vowel", "meaning": "A vowel's other sound, like the o in hop or the e in bed."},
-    {"word": "closed", "meaning": "A vowel with a consonant right after it, shutting it in. A closed vowel is usually short: hop, shelf."},
-    {"word": "open", "meaning": "A vowel at the very end of a word or part, with nothing after it. An open vowel is usually long: go, she."}
+    {"word": "closed", "meaning": "A kind of vowel with a consonant right after it, shutting it in. It is usually short: hop, shelf."},
+    {"word": "open", "meaning": "A kind of vowel at the very end of a word or part. It is usually long: go, she."}
   ],
   "prerequisites": ["g1-f02-l01", "g1-f02-l02"],
   "checks": [

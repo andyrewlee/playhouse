@@ -19,8 +19,8 @@
   "vocabulary": [
     {"word": "compare", "meaning": "Look at two amounts to see which is bigger and by how much."},
     {"word": "difference", "meaning": "How much more one amount is than the other."},
-    {"word": "more than", "meaning": "Bigger by some amount: 9 more than 17 is 26."},
-    {"word": "fewer than", "meaning": "Smaller by some amount: 5 fewer than 28 is 23."}
+    {"word": "more than", "meaning": "Bigger by some amount, like 26 next to 17."},
+    {"word": "fewer than", "meaning": "Smaller by some amount, like 23 next to 28."}
   ],
   "prerequisites": ["g2-m01-l04"],
   "checks": [

@@ -21,8 +21,8 @@
   ],
   "vocabulary": [
     {"word": "skip-count", "meaning": "Count by jumping the same amount each time, such as 5, 10, 15, 20."},
-    {"word": "thousand", "meaning": "Ten hundreds. One thousand is written 1,000."},
-    {"word": "count on", "meaning": "Start at a number and keep counting from there instead of starting at 1."}
+    {"word": "thousand", "meaning": "Ten hundreds, written 1,000."},
+    {"word": "count on", "meaning": "Start at a number and keep going from there, like 58, 59, 60, instead of starting at 1."}
   ],
   "prerequisites": ["g2-m03-l02", "g1-m03-l01"],
   "checks": [

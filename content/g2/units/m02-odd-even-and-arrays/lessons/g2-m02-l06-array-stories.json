@@ -19,8 +19,8 @@
   ],
   "vocabulary": [
     {"word": "array", "meaning": "Things set out in equal rows and columns."},
-    {"word": "equation", "meaning": "A number sentence with an equal sign, like 4 + 4 + 4 = 12."},
-    {"word": "in all", "meaning": "All of them counted together."}
+    {"word": "equation", "meaning": "A number sentence that says two sides are the same, like 4 + 4 + 4 = 12."},
+    {"word": "in all", "meaning": "With every single one counted together."}
   ],
   "prerequisites": ["g2-m02-l05", "g2-m02-l04"],
   "checks": [
