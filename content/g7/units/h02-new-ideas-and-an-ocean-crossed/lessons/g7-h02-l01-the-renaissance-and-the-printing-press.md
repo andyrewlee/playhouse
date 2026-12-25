@@ -80,25 +80,23 @@ About 15 minutes.
 
 ### The Business of Ten Thousand Letters
 
-In November 1455 a money-lender named Johann Fust went to court in the German city of Mainz. He had lent a large sum to an inventor. The inventor had spent it on what the court record calls "the work of the books", and now Fust wanted it back with interest. The court found against the inventor. His name was Johannes Gutenberg, and he had just finished, or nearly finished, the most famous printed book in the world.
+*Words to know: interest is the extra money paid for a loan; an investor puts money into a business and hopes to earn more; a scribe copied books by hand; classics are great works from long ago; to imitate is to copy; an entrepreneur starts a business and takes the risk; to distribute is to spread or deliver widely.*
 
-His Bible ran to more than a thousand pages. He printed about 180 copies, some on paper and some on animal skin. For each page somebody had to pick out a couple of thousand small metal letters, one by one, and set them backward. But once that was done, the page could be printed again and again before the letters were washed and sorted for the next. No one in Europe had made so many large books so alike.
+In November 1455 a money-lender named Johann Fust went to court in the German city of Mainz. He had lent a large sum to an inventor, who had spent it on what the court record calls "the work of the books", and Fust now demanded repayment with interest. The court decided in his favor. The inventor was Johannes Gutenberg, who had just finished, or almost finished, the most famous printed book in the world.
 
-It was a triumph, and it wasn't enough to save him. Type, paper, a press and workers all had to be paid for before the first copy was sold. Fust carried on in the same trade, with Gutenberg's best workman for a partner, and did well.
+Gutenberg's Bible had more than a thousand pages, and he printed about 180 copies. For each page, a worker had to select a couple of thousand small metal letters, one at a time, and arrange them backward. This was slow, but it had to be done only once. The page could then be printed again and again, after which the letters were separated and used for the next one.
 
-The idea was too good to stay in one town. Workers who knew how to do it packed up and moved on. By 1500 there were presses in more than 200 towns from Portugal to Poland, and they had printed millions of books. That is more than all the scribes of Europe could have copied in the same years.
+The same feature that made printing powerful also made it risky. A scribe needed little more than a pen, ink and something to write on. A printer had to pay for type, paper, a press and workers before a single copy could be sold. If buyers were slow to appear, the debt came due first. Something of this kind happened to Gutenberg. Fust, who had taken Gutenberg's best workman as his partner, continued in the trade and prospered. The invention had succeeded even though the inventor's business had not.
 
-What did people want to read? In Italy, many wanted the ancient world. Cities such as Florence and Venice had grown rich on trade and banking, and wealthy families spent money on painting, sculpture and libraries. Scholars hunted through old monasteries for forgotten Latin books. After the Ottoman Turks took Constantinople in 1453, more Greek scholars came west, with Greek books in their bags. Some of the learning came by way of Arabic, too, through the translators of Baghdad and Spain.
+Knowledge of the technique could not be kept in one town, because it traveled with the workers who possessed it. By 1500 there were presses in more than 200 towns from Portugal to Poland, and they had produced millions of books, more than all the scribes in Europe could have copied in the same period.
 
-In Venice, a teacher named Aldus Manutius saw a chance. He was over forty, and he opened a print shop in 1495 with a wealthy partner behind him. His plan was to print the Greek classics, though hardly anyone could cut Greek type and not so many could read it. Then in 1501 he tried something else: great authors in small books, with no long notes, that you could hold in one hand. Printers had made small books before, mostly prayer books. Aldus used the shape for poetry and history that people could take on a journey.
+What did people want to read? In Italy, many were interested in the ancient world. Cities such as Florence and Venice had grown rich through trade and banking, and wealthy families spent money on art, sculpture and libraries. Scholars searched monasteries for forgotten Latin works. After the Ottoman Turks captured Constantinople in 1453, more Greek scholars moved west and brought Greek books with them. Other ancient learning arrived through Arabic, by way of the translators of Baghdad and Spain.
 
-He didn't love everything he sold. In the front of one book he told the reader that he couldn't remember ever reading anything worse. He printed it anyway. It was already paid for.
+In Venice a teacher named Aldus Manutius recognized an opportunity in this interest. In 1495, when he was over forty, he opened a print shop, with a wealthy partner to supply the money. At first he concentrated on the Greek classics, although few people could read them. Then, in 1501, he began to publish great authors in small volumes, without long notes, that could be held in one hand. Small books were not new, since printers had used the format for prayer books. What was new was using it for poetry and history that people could carry on a journey. Aldus was a businessman as well as a scholar. In the front of one book he informed the reader that he could not remember ever having read anything worse. He sold it nevertheless. It was already paid for. His success attracted imitators, who copied his books, including the mistakes, and he complained about them loudly.
 
-His books carried a sign: a dolphin curled around an anchor, one fast and one slow. Copycats in other cities soon printed imitations, mistakes and all, and he complained loudly.
+The most important effect of printing was not that any single book was better. It was that hundreds of copies were the same. A student in Kraków and a doctor in Lisbon could now consult an identical page, with the same diagram in the same position, and write to each other about it. An error noticed by one reader could be reported to the others and corrected in the next edition. Scholarship had become something that people in distant cities could do together.
 
-Notice what had changed. A student in Kraków and a doctor in Lisbon could now read the same page, with the same diagram in the same place, and write to each other about it. An error could be spotted by hundreds of eyes. A new idea no longer had to wait for one more tired scribe. It could be in fifty towns before anybody decided whether it was allowed.
-
-That last part worried some people. They were right to think it mattered. In 1517 a professor in a small German town would find out how fast a printed page could run.
+Printing also weakened the control that authorities had over ideas. A book copied by hand spread slowly, and there was time to decide whether it should be permitted. A printed text could be distributed to fifty towns before anyone had made that decision. This worried some people, and they were right to regard it as important. In 1517 a professor in a small German town would discover how rapidly a printed page could travel.
 
 ## Day 2: Read and explain
 
@@ -112,11 +110,11 @@ That last part worried some people. They were right to think it mattered. In 151
 
 ### Step 2. Read: The Business of Ten Thousand Letters (16 min)
 
-**Do:** Take turns by paragraph. Stop after "It was already paid for."
+**Do:** This text is harder than most, so read it twice. Take turns by paragraph. Stop after "It was already paid for." After the end, your child rereads the paragraph that begins "The same feature that made printing powerful" alone and says why printing was riskier than copying by hand.
 
-**Say:** "Gutenberg had the great invention and lost his money. Aldus had a small idea and did well. What did each one bring that was new, and who took the risk?"
+**Say:** "Gutenberg had the great invention and lost his money. Aldus had a small idea and did well. What did each one bring that was new, and who took the risk?" Later: "The text says the main effect was that hundreds of copies were the same. Why does that matter more than one beautiful book?"
 
-**Your child:** Often says that Gutenberg was "bad at business". Ask, "Who had paid before a single Bible was sold?" An invention, the money behind it, and knowing your buyers are three different things.
+**Your child:** Often says that Gutenberg was "bad at business". Ask, "Who had paid before a single Bible was sold?" An invention, the money behind it, and knowing your buyers are three different things. A printer had to pay for everything first and hope to sell later. When all the copies are alike, readers far apart can talk about the same page, find mistakes and build on each other's work.
 
 ### Step 3. Connect: the map gets smaller (10 min)
 

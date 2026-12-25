@@ -86,23 +86,23 @@ About 15 minutes.
 
 ### A Pinch of Salt
 
-Everybody thought it was a strange idea, even his friends. In 1930 the leaders of India's independence movement wanted to begin a great campaign against British rule, and they had asked Mohandas Gandhi to choose how. He chose salt.
+*Words to know: a campaign is a planned set of actions with one goal; a viceroy ruled India for the British king; discipline is control over what you do; civil disobedience is breaking an unfair law openly and peacefully, and accepting the punishment; a boycott is refusing to buy or use something; to partition is to divide a country into parts.*
 
-There were bigger wrongs. But salt was in every kitchen, Hindu and Muslim, rich and poor, and in that heat nobody could live without it. The law said that Indians couldn't make their own, even where it lay white on the beach. They had to buy it, with the tax. Gandhi wrote to the British viceroy, addressing him as "Dear Friend", and told him exactly what he was going to do. The viceroy didn't stop him.
+In 1930 the leaders of India's independence movement decided to begin a major campaign against British rule, and they asked Mohandas Gandhi to choose how it should start. He chose salt. Even his friends were puzzled, since India had suffered much greater wrongs.
 
-On March 12 Gandhi, who was sixty, walked out of his home at Sabarmati with 78 companions, chosen for their discipline. No women were among them, and several women told him what they thought of that. They walked for 24 days, some ten miles a day, about 240 miles in all. At village after village he stopped and spoke. By the time they reached the sea at Dandi there were thousands, and reporters from all over the world.
+There was, however, a careful logic behind the choice. Everybody needed salt, whether they were Hindu or Muslim, rich or poor. The law did not allow Indians to make their own, even where it lay on the beach. They were obliged to buy it and to pay the tax on it. This was therefore a law that everyone understood, that affected every household, and that anyone could break without hurting another person. Gandhi wrote to the British viceroy, whom he addressed as "Dear Friend", and told him exactly what he intended to do. The viceroy did not stop him.
 
-On the morning of April 6 he bent down and picked up a small lump of salty mud. It was such a little thing, and it was a crime. Within days people were making salt in pans on beaches, on rooftops and in city streets all over India, and buying it from one another. The government arrested Gandhi, and then thousands and thousands more. By the end of the year about 60,000 people had been put in jail. The jails were full, and the salt was still being made.
+On March 12 Gandhi, who was sixty, set out from Sabarmati with 78 companions who had been chosen for their discipline. No women had been included, and several women told him that they objected. The group walked about 240 miles in 24 days. At village after village Gandhi stopped to speak, and by the time he reached the sea at Dandi, thousands of people were with him, along with reporters from many countries. On the morning of April 6 he picked up a small lump of salty mud. It was a crime, and it was meant to be one.
 
-In May the poet Sarojini Naidu led about 2,500 people to a government salt works at Dharasana. She told them that they'd be beaten, and that they mustn't raise a hand, even to protect their heads. They walked forward. Police struck them down with clubs. The next ones walked forward. An American reporter, Webb Miller, saw it, and his account was printed in newspapers around the world. For years Britain had said that it ruled India for India's own good. Now people in London and New York read about that, and looked at their breakfast tables.
+Within days people all over India were making and selling salt. The government now faced a difficult choice. If it did nothing, it would show that its laws could be ignored. If it punished everyone, it would have to imprison enormous numbers of peaceful people while the world watched. It arrested Gandhi, and by the end of the year about 60,000 people had been jailed.
 
-The salt law wasn't ended, and India didn't become free for another seventeen years. So what had it done? It taught millions of ordinary people, who had never thought of themselves as political, that the government needed them to obey. And it changed what the world saw.
+In May the poet Sarojini Naidu led about 2,500 people to a government salt works at Dharasana. She warned them that they would be beaten and told them not to raise a hand, even to protect themselves. They walked forward, and the police struck them down with clubs. The next ones walked forward. Webb Miller, an American reporter, described the scene in an article that was printed around the world. Britain had long claimed that it ruled India for India's own benefit, and that claim was now much harder to believe.
 
-Freedom came in August 1947, with great joy and great grief. British India was divided into two countries, India and Pakistan, largely by religion, and the borders were drawn in a hurry. As many as fifteen million people left their homes to cross them. In the violence between neighbors, hundreds of thousands were killed, perhaps more than a million. Gandhi went from village to village, pleading for it to stop. In January 1948 he was shot by a man who thought that he'd been too kind to Muslims.
+The salt law was not ended, and India did not become independent for another seventeen years. So what had it done? Its most important results could not be measured in laws. It showed millions of people, many of whom had never considered themselves political, that the government depended on their obedience. It also changed how people in other countries saw British rule.
 
-Far away, others had been watching. In the Gold Coast in West Africa, Kwame Nkrumah had studied Gandhi's methods, and he called his own plan "Positive Action": newspapers, boycotts, strikes. On March 6, 1957, his country became Ghana. Among the guests was a young minister from Alabama named Martin Luther King Jr. He and thousands of others had just spent a year walking to work rather than ride on buses that made them sit at the back.
+Independence, when it came in August 1947, brought both joy and disaster. British India was partitioned into two countries, India and Pakistan, largely according to religion, and the borders were drawn in haste. As many as fifteen million people left their homes to cross them, and in the violence that followed, hundreds of thousands were killed, perhaps more than a million. Gandhi traveled from village to village, pleading for it to stop. In January 1948 he was murdered by a man who believed that he had been too generous to Muslims. Methods that had been powerful against a foreign government had not been able to prevent neighbors from turning on one another.
 
-He flew home and told his church about it. They, too, had been learning what a government can't do without you.
+The methods nevertheless spread. In the Gold Coast, in West Africa, Kwame Nkrumah studied Gandhi's campaigns and developed a plan of his own that relied on newspapers, boycotts and strikes. On March 6, 1957, his country became independent as Ghana. One of the guests at the celebration was a young minister from Alabama, Martin Luther King Jr. He and thousands of others had recently spent a year walking to work rather than ride on buses that forced them to sit at the back. In each of these places the problem was different, but the reasoning was the same. A government, or a bus company, needs the cooperation of ordinary people, and what people have been giving they can also refuse to give.
 
 ## Day 2: Read and explain
 
@@ -116,11 +116,11 @@ He flew home and told his church about it. They, too, had been learning what a g
 
 ### Step 2. Read: A Pinch of Salt (16 min)
 
-**Do:** Take turns by paragraph. Stop after "The next ones walked forward", and at "So what had it done?"
+**Do:** This text is harder than most, so read it twice. Take turns by paragraph. Stop after "The next ones walked forward", and at "So what had it done?" After the end, your child rereads the paragraph that begins "Within days people all over India" alone and explains the choice that the government faced.
 
-**Say:** "The law didn't change. Was it a failure?"
+**Say:** "The law didn't change. Was it a failure?" Later: "What does the last sentence mean? Who needed whom?"
 
-**Your child:** May say yes. "What did people know in December that they hadn't known in March?"
+**Your child:** May say yes. "What did people know in December that they hadn't known in March?" If the government did nothing, its laws looked empty. If it jailed everyone, the world saw peaceful people in prison. The last sentence says that rulers and bus companies need people to go along, so people have power when they stop together.
 
 ### Step 3. Connect: the same events, sixty years apart (12 min)
 

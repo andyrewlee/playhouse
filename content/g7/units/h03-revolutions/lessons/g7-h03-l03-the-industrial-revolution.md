@@ -78,25 +78,25 @@ About 10 minutes.
 
 ### Fifteen Minutes in Every Hour
 
-Harriet Hanson was ten when she went to work in a cotton mill. It was 1834 or so, in Lowell, Massachusetts, a new town built around its factories. Her father was dead, and her mother ran a boardinghouse for mill workers. Harriet was a doffer. Her job was to take full bobbins of thread off the spinning machines and put on empty ones.
+*Words to know: a mill is a factory that makes thread or cloth; an overseer watches over workers; a bale is a large, tightly packed bundle; a strike is when workers stop working to make a demand; Parliament is the body that makes Britain's laws; productivity is how much each worker makes in a certain time; to testify is to tell what you know, officially.*
 
-It took about fifteen minutes in every hour. The rest of the time, if the overseer was kind, the doffers could read or knit or play in the mill yard. She was paid two dollars a week. But she had to be there from five in the morning until seven at night, with half an hour for breakfast and half an hour for dinner.
+Harriet Hanson was ten years old when she began to work in a cotton mill. This was in about 1834 in Lowell, Massachusetts, a new town that had been built around its factories. Her father had died, and her mother managed a boardinghouse for mill workers. Harriet was a doffer, which meant that she removed full bobbins of thread from the spinning machines and replaced them with empty ones.
 
-Farmers' daughters came to Lowell from all over New England. For many, it was the first money of their own that they had ever had. They went to lectures, borrowed books and sent money home. One machine, watched by one young woman, could spin more thread than a whole village of hand spinners. The cloth was cheap, and ordinary families could buy more of it.
+The task occupied about fifteen minutes in every hour. For the remaining time, if the overseer was kind, the doffers were allowed to read, knit or play outside. She earned two dollars a week. She was required, however, to be at the mill from five in the morning until seven in the evening, with half an hour for breakfast and half an hour for dinner. The machines set the hours, and even a child who was needed for a quarter of the time had to be present for all of it.
 
-The cotton arrived in bales from the South. Enslaved people had planted it and picked it, and they were paid nothing. The mill's thread began in their hands.
+The mills changed many lives, and not all in the same direction. Farmers' daughters came to Lowell from all over New England, and for many of them the wages were the first money of their own that they had ever had. They attended lectures, borrowed books and sent money home. Because one machine, watched by one worker, could spin more thread than a whole village of hand spinners, cloth became cheap enough for ordinary families to buy more of it. But the cotton came from the South, where enslaved people had planted and picked it without being paid anything. The low price of the cloth depended partly on the machines and partly on them.
 
-Then, in 1836, the company told the workers that their pay would, in effect, be cut. It was charging more for their room and board. In the big spinning rooms people whispered. They would "turn out", which was their word for a strike. The upstairs rooms went first. In Harriet's room the older girls stood about, asking one another, "Would you?" Nobody moved.
+In 1836 the company announced that it would charge its workers more for room and board, which had the same effect as cutting their pay. The workers discussed whether to "turn out", their expression for a strike. In Harriet's room the older girls hesitated, each waiting for somebody else to begin. Harriet was eleven. "I don't care what you do," she remembered saying, "*I* am going to turn out, whether any one else does or not." She walked out, and the others followed her. Many years later she wrote that she had been prouder at that moment than at any success since.
 
-Harriet was eleven. Many years later she wrote down what she'd said: "I don't care what you do, *I* am going to turn out, whether any one else does or not." She marched out, and the others followed. "As I looked back at the long line that followed me," she wrote, "I was more proud than I have ever been since at any success I may have achieved ..."
+By her own account, the strike achieved nothing. The workers returned, and her mother lost her position at the boardinghouse, on the grounds that she should have controlled her daughter.
 
-By her own account, the strike did no good. The workers went back. Her mother was put out of her job at the boardinghouse. She was told that she couldn't have stopped the older girls, but that Harriet was a child, and *her* she could have controlled.
+In England, conditions for children were often worse. In 1832 a blanket maker named Matthew Crabtree, who was twenty-two, testified to a committee of Parliament that he had started in a factory at the age of eight. He normally worked from six in the morning until eight at night, and longer when business was good. The mill was about two miles from his home, and on most days his parents had to lift him out of bed, sometimes still asleep. If he was late, he said, he was "most commonly beaten".
 
-In England, children had it worse. In 1832 a blanket maker of twenty-two named Matthew Crabtree told a committee of Parliament that he'd started in a factory at eight. In ordinary times he worked from six in the morning to eight at night. When business was good, it was from five to nine. The mill was about two miles from his home. Most days his parents had to wake him or lift him out of bed, sometimes still asleep. If he was late, he said, he was "most commonly beaten".
+When the committee's report was published, the public was shocked. Some mill owners objected that the report was unfair and that shorter hours would ruin them. In 1833, nevertheless, Parliament passed a law. In most textile mills, children under nine could no longer be employed, those from nine to twelve were limited to about eight hours a day, and inspectors were appointed to enforce the rules. The inspectors mattered, because a law that nobody checks is easily ignored.
 
-The committee's report was printed, and people were shocked. Some mill owners answered that it was unfair, and that shorter days would ruin them. But in 1833 Parliament passed a law. In most textile mills no child under nine could work, those from nine to twelve were limited to about eight hours a day, and inspectors were hired to check. It was a small beginning. In time there were stronger laws, unions and schools for all, and as output kept growing, wages in Britain grew too.
+Higher productivity did not automatically improve workers' lives. It made improvement possible, because there was more to share, but how it was shared depended on decisions made by owners, by lawmakers, and by the workers themselves. For several decades in Britain, output per worker rose much faster than pay. Later, as output continued to grow, wages rose too, and stronger laws, unions and schools changed the lives of working families.
 
-Harriet Hanson Robinson grew up to be a writer who fought for women's right to vote. Late in life she wrote a book about the mills. She didn't call them a paradise or a prison. She remembered the noise, the friends, the long, long days, and the morning when an eleven-year-old went first.
+Harriet Hanson Robinson became a writer who fought for women's right to vote, and late in life she published a book about the mills. She described neither a paradise nor a prison. She remembered the noise, the friendships and the very long days, as well as the morning when an eleven-year-old had been the first to walk out.
 
 ## Day 2: Read and explain
 
@@ -110,11 +110,11 @@ Harriet Hanson Robinson grew up to be a writer who fought for women's right to v
 
 ### Step 2. Read: Fifteen Minutes in Every Hour (16 min)
 
-**Do:** Take turns by paragraph. Stop after the paragraph about cotton from the South, and after the law of 1833.
+**Do:** This text is harder than most, so read it twice. Take turns by paragraph. Stop after the paragraph about cotton from the South, and after the law of 1833. After the end, your child rereads the paragraph that begins "Higher productivity did not automatically" alone and says who decided how the gains were shared.
 
-**Say:** "List everyone who gained from cheap cloth. Now list everyone who paid for it in some way."
+**Say:** "List everyone who gained from cheap cloth. Now list everyone who paid for it in some way." Later: "Why did the law of 1833 need inspectors?"
 
-**Your child:** Finds that some people are on both lists, like Harriet. Leave them there.
+**Your child:** Finds that some people are on both lists, like Harriet. Leave them there. Owners, lawmakers and the workers decided. More was being made, but nothing made anyone share it. Without inspectors, an owner could simply ignore the law.
 
 ### Step 3. Connect: did the gains get shared? (11 min)
 

@@ -88,25 +88,23 @@ About 10 minutes.
 
 ### Thirty-Seven Days
 
-By the evening of June 28, 1914, the news had gone all over Europe by telegraph: the heir to the throne of Austria-Hungary and his wife had been shot in their car in Sarajevo. People were shocked, but few were frightened. It was summer. Several leaders went ahead with their vacations as if nothing much had happened.
+*Words to know: an heir is the person who will rule next; a crisis is a time of great danger when things may change quickly; a diplomat speaks for one country to another; to mobilize is to get an army ready and move it; artillery means large guns; an ultimatum is a final demand with a threat behind it; inevitable means impossible to avoid.*
 
-For more than three weeks it looked like one of those crises that pass. Behind closed doors, it was already something else. The leaders of Austria-Hungary had decided to crush Serbia, which they blamed for helping the killers. They asked Germany if it would stand by them. The Kaiser said yes, without asking what they planned. Later people called it a "blank check". Then he went off on a cruise.
+On the evening of June 28, 1914, news spread across Europe by telegraph that the heir to the throne of Austria-Hungary and his wife had been shot in their car in Sarajevo. People were shocked, but few were frightened. Several leaders left for their summer vacations as they had planned. Thirty-seven days later, most of the great powers of Europe were at war. The question that historians have argued about ever since is how the first event led to the second.
 
-On July 23 the demands were handed to Serbia, with two days to reply. Diplomats who read them could hardly believe their eyes. Serbia agreed to nearly everything. It didn't matter. On July 28 Austria-Hungary declared war.
+For more than three weeks, the public saw only one more crisis that would probably pass. In private, the leaders of Austria-Hungary had already decided to crush Serbia, which they blamed for helping the killers. They asked Germany whether it would support them. The Kaiser agreed without asking what they intended to do, a promise that was later called a "blank check". On July 23 Austria-Hungary presented Serbia with an ultimatum and allowed two days for a reply. The demands were so severe that diplomats who read them were astonished. Serbia accepted nearly all of them. On July 28 Austria-Hungary declared war in spite of this, which suggests that it had wanted a war more than it had wanted an answer.
 
-Now the clocks took over. Every great power had a plan for getting millions of men onto trains, and every plan assumed that whoever was slower would lose. Russia's army needed weeks to gather, so Russia had to begin early. Germany's plan was to beat France fast, before Russia was ready, so Germany couldn't let Russia begin. The German Kaiser and the Russian Tsar were cousins. They sent each other telegrams in English, signed *Willy* and *Nicky*, each begging the other to stop. Neither would go first.
+At this point the armies' own plans began to limit what the leaders could do. Every great power had a detailed plan for mobilizing millions of men by train, and every plan assumed that the slower side would lose. Russia needed weeks to gather its army, so it had to begin early. Germany planned to defeat France quickly, before Russia was ready, so it could not allow Russia to begin. Each government could describe its own preparations as defense, while its neighbors saw them as a threat. The German Kaiser and the Russian Tsar, who were cousins, exchanged telegrams signed *Willy* and *Nicky*, in which each begged the other to stop. Neither would go first.
 
-In Paris a famous speaker for peace, Jean Jaurès, was working day and night against the war. On July 31 a young man shot him dead as he sat at dinner in a café. Three days later France and Germany were at war. On August 4 German troops crossed into Belgium, which had promised to stay out of everyone's wars, and Britain came in.
+By August 3 France and Germany were at war. On August 4 German troops entered Belgium, which had promised to remain neutral, and Britain joined the war as well. Crowds cheered in some cities, while in many villages people wept. Many soldiers expected to be home by Christmas.
 
-Crowds cheered in some cities. In many villages, people wept. It was harvest time, and the horses were being taken too. Many soldiers thought they'd be home by Christmas.
+They were mistaken. Machine guns and heavy artillery could kill men faster than they could advance, so the armies dug trenches for protection. By winter a line of trenches extended from the sea to Switzerland, and for more than three years it hardly moved.
 
-They weren't. Machine guns and heavy artillery could kill faster than men could run, so the armies dug in. By winter a line of trenches stretched from the sea to Switzerland, and for more than three years it hardly moved.
+The war did not remain in Europe, because the empires did not. Britain sent more than a million Indian soldiers and laborers overseas, and France brought men from Senegal, Algeria and Vietnam. In East Africa hundreds of thousands of people were forced to carry supplies, and a great many of them died. Few had been asked for their opinion. Some of them drew a conclusion of their own: the countries that claimed the right to rule others because they were more civilized were now destroying one another.
 
-It didn't stay in Europe, because the empires didn't. Britain brought more than a million Indian soldiers and laborers overseas. France brought men from Senegal, Algeria and Vietnam. In East Africa hundreds of thousands were made to carry supplies, and a great many of them died. Most had never been asked what they thought about Serbia. Some of them noticed something else as well: the countries that had said they ruled because they were more civilized were tearing one another to pieces.
+By the time the fighting ended, on November 11, 1918, four empires had collapsed or were collapsing: the Russian, the German, the Austro-Hungarian and the Ottoman. New countries appeared, some of them with borders that would lead to later wars. An epidemic of flu, which traveled with the troops, killed tens of millions. In 1919, at Versailles, the winners required Germany to accept the blame, to give up land and to pay an enormous sum. Representatives of colonized peoples had come to Paris hoping to speak about their own freedom, and few of the leaders would listen.
 
-The guns stopped on November 11, 1918. By then four empires were gone or going: the Russian, the German, the Austro-Hungarian and the Ottoman. Russia had had a revolution. New countries appeared on the map, some with borders that would cause new wars. A flu that traveled with the troops killed tens of millions. In 1919, at Versailles, the winners made Germany take the blame, give up land and pay an enormous sum. Men from the colonies had come to Paris hoping to speak about freedom for their own peoples. Few would listen.
-
-Gavrilo Princip saw almost none of it. He was too young to be executed, so he was sent to prison, and he died there of tuberculosis in April 1918. A prison doctor had asked him about the war. He couldn't believe, he said, that it had come about because of what he did. Was he right?
+Gavrilo Princip, who had fired the shots, was too young to be executed. He died in prison of tuberculosis in April 1918. He had told a prison doctor that he could not believe the war had come about because of what he did. In one sense he was right, since a single shooting does not mobilize millions of men. That required alliances, plans, rivalries, and leaders who were willing to take enormous risks. Yet those conditions had existed for years without producing a general war, so they had not made one inevitable in the summer of 1914. A full explanation has to account for both: why Europe was ready to burn, and why it caught fire then.
 
 ## Day 2: Read and explain
 
@@ -120,11 +118,11 @@ Gavrilo Princip saw almost none of it. He was too young to be executed, so he wa
 
 ### Step 2. Read: Thirty-Seven Days (17 min)
 
-**Do:** Take turns by paragraph. Stop after "Neither would go first", and at the last question.
+**Do:** This text is harder than most, so read it twice. Take turns by paragraph. Stop after "Neither would go first", and before the last paragraph. Ask your child whether Princip was to blame, and then read on. After the end, your child rereads the paragraph that begins "At this point the armies' own plans" alone and tells you why each side thought that waiting was dangerous.
 
-**Say:** "The Tsar and the Kaiser both said that they didn't want war. What did they want more?"
+**Say:** "The Tsar and the Kaiser both said that they didn't want war. What did they want more?" Later: "What does the last sentence mean by *ready to burn* and *caught fire*?"
 
-**Your child:** Might say that they were trapped by their plans. "Who made the plans? Could a plan be stopped?"
+**Your child:** Might say that they were trapped by their plans. "Who made the plans? Could a plan be stopped?" Each plan needed a head start, so one side's defense looked like an attack to the other. *Ready to burn* stands for the deep causes: alliances, plans and rivalries. *Caught fire* stands for the shooting and the choices made in those 37 days.
 
 ### Step 3. Connect: ripples (10 min)
 

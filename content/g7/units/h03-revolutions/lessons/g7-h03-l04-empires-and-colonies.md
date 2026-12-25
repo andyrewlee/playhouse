@@ -80,25 +80,23 @@ About 15 minutes.
 
 ### One Treaty, Two Languages
 
-In May 1889 two men put their names to a treaty in a place called Wuchale, in Ethiopia. One was Menelik, who would soon be emperor. The other was Count Pietro Antonelli, who spoke for Italy. The treaty promised friendship. Italy got land in the north by the Red Sea, and Menelik got a loan and guns. It was written in two languages, Amharic and Italian. Both men signed both copies.
+*Words to know: a treaty is a written agreement between countries; a monarch is a king, queen or emperor; to negotiate is to talk in order to reach an agreement; to recruit is to sign people up, often for an army; sovereign means ruling itself; a colony is a land ruled by another country; to resist is to fight against or refuse.*
 
-The trouble was in Article 17. In Amharic, it said that the emperor *could* use the Italian government to help him deal with other countries. It was an offer. In Italian, it said that he *agreed to* do so. It was a leash. If Ethiopia had to speak to the world through Italy, then Ethiopia belonged to Italy, and that is just what Italy told the other powers of Europe.
+In May 1889, at a place called Wuchale in Ethiopia, two men signed a treaty. One was Menelik, who would soon be emperor. The other was Count Pietro Antonelli, who represented Italy. The treaty promised friendship between the two countries. Italy received land in the north, beside the Red Sea, and Menelik received a loan and weapons. The text was written in two languages, Amharic and Italian, and both men signed both versions.
 
-Menelik found out when he wrote to European rulers as one monarch to another, and was told that he ought to have written through Rome.
+The versions did not agree. According to the Amharic text of Article 17, the emperor *could* use the Italian government to help him deal with other countries. According to the Italian text, he *agreed to* do so. The difference was a single verb, but its consequences were enormous. A country that may communicate with others only through a foreign government is not sovereign. If the Italian version was correct, Ethiopia had given up control of its relations with the rest of the world, and that is precisely what Italy announced to the other European powers. Menelik discovered the problem when he wrote to European rulers, as one monarch to another, and was informed that he should have written through Rome.
 
-Was it a mistake in translation? Some people have said so. A historian who compared the texts closely decided that Antonelli knew very well that they were different. Whatever the reason, Menelik wouldn't accept it. He wrote, argued and waited, and then he canceled the treaty. His wife, the Empress Taytu Betul, had never trusted the Italians, and she urged him not to give way.
+Some people have explained the difference as a mistake in translation. A historian who compared the texts closely concluded that Antonelli had known very well that they were different. In either case, Menelik refused to accept the Italian version. He objected, he negotiated, and finally he canceled the treaty. His wife, the Empress Taytu Betul, had never trusted the Italians and urged him not to give way.
 
-He also got ready. He bought modern rifles from France, from Russia and even from Italy itself. When Italian troops marched in from the north in 1895, he sent a drum through the land and called on every region to come. Rulers who had been his rivals came. So did farmers, priests, cooks and mule drivers. Perhaps eighty or a hundred thousand people walked north for months. Taytu came with soldiers of her own.
+While he negotiated, he also prepared. He bought modern rifles from France, from Russia, and even from Italy. When Italian troops advanced from the north in 1895, he called on every region of the country to send people, and rulers who had been his rivals responded. Perhaps eighty to a hundred thousand people marched north, including farmers, priests and cooks, and Taytu brought soldiers of her own.
 
-On March 1, 1896, near the town of Adwa, the Italian army moved forward in the dark, in separate columns. Their maps were poor, and in the mountains the columns lost each other. By noon it was over. About six thousand of the Italian side had been killed, including many Eritreans who had been recruited to fight for Italy. Many Ethiopians died as well.
+On March 1, 1896, near the town of Adwa, the Italian army advanced in the dark in separate columns. Its maps were inaccurate, and in the mountains the columns lost contact with one another. By noon the Italians had been defeated. About six thousand people on their side had been killed, including many Eritreans who had been recruited to fight for Italy, and many Ethiopians had died as well. In Rome there were riots, and the government fell. A new treaty, signed in October, stated that Ethiopia was independent, in words that could not be read in two ways.
 
-In Rome crowds rioted, and the government fell. In October a new treaty was signed. It said, in words that nobody could read in two ways, that Ethiopia was independent.
+News of the victory spread around the world, and for years Black newspapers and churches in the Caribbean, the United States and South Africa continued to discuss it. An African country had been told that it had surrendered its independence, had refused to accept this, and had won. Decades later, when African colonies became free, many of them chose green, yellow and red for their flags, the colors of Ethiopia.
 
-The news went around the world. In the Caribbean, in the United States and in South Africa, Black newspapers and churches spoke of it for years. Here was an African country that had read the small print, said no, and won. When Africa's colonies became free, decades later, many of them chose green, yellow and red for their flags, the colors of Ethiopia.
+Why did Ethiopia succeed when so many others did not? It would be wrong to conclude that the others lacked courage. The Asante, the Zulu, the Herero, the Filipinos and many more also fought, with great skill, and were defeated by armies equipped with machine guns. Some leaders made agreements in order to save what they could, and some people resisted in quieter ways, by hiding their harvest or by continuing to teach their children the old songs. Ethiopia had an army, mountains, modern rifles, and time to prepare, and few others had all four. It is also important to remember that Menelik was himself an emperor who had conquered his neighbors. A ruler can defend the freedom of one people while denying it to another.
 
-It would be wrong to end the story as if everybody could have done the same. The Asante, the Zulu, the Herero, the Filipinos and many others also fought, with courage and skill, and were defeated by armies that had machine guns. Some leaders made deals to save what they could. Some people resisted by hiding their harvest, by moving away, or by teaching their children the old songs at night. Menelik himself was an emperor who had conquered his neighbors. Ethiopia had an army, mountains, new rifles and time to prepare, and few others had all four.
-
-Every year on March 2, Ethiopians celebrate the victory at Adwa. People dress in white and carry the green, yellow and red. The story of Article 17 is still worth telling. Read both copies before you sign.
+Ethiopians still celebrate the victory every year on March 2. The dispute over Article 17 also has a more general lesson. The words of a treaty are a form of power, and the side that writes the version other countries read has an advantage before any army has moved.
 
 ## Day 2: Read and explain
 
@@ -112,11 +110,11 @@ Every year on March 2, Ethiopians celebrate the victory at Adwa. People dress in
 
 ### Step 2. Read: One Treaty, Two Languages (17 min)
 
-**Do:** Take turns by paragraph. Stop after Article 17, and after "few others had all four".
+**Do:** This text is harder than most, so read it twice. Take turns by paragraph. Stop after Article 17, and after "few others had all four". After the end, your child rereads the paragraph that begins "Why did Ethiopia succeed" alone and lists what Ethiopia had that others didn't.
 
-**Say:** "Why was one verb worth a war?"
+**Say:** "Why was one verb worth a war?" Later: "What does 'A ruler can defend the freedom of one people while denying it to another' mean here?"
 
-**Your child:** Might say that Italy cheated. "What makes you think so? What would a careful historian need, to be sure?"
+**Your child:** Might say that Italy cheated. "What makes you think so? What would a careful historian need, to be sure?" An army, mountains, modern rifles and time to prepare. Menelik kept Ethiopia free of Italy, but he had conquered his own neighbors. The text admires what he did at Adwa and still tells you that.
 
 ### Step 3. Connect: rubber and a bicycle (11 min)
 

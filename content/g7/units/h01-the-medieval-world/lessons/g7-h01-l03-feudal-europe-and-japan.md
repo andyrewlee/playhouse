@@ -94,23 +94,23 @@ About 15 minutes.
 
 ### The Samurai Who Sold His Horses
 
-In 1274 a fleet sent by Khubilai Khan, the Mongol ruler of China, appeared off the coast of southern Japan. Among the warriors who rushed to meet it was a man of 29 named Takezaki Suenaga. He didn't have much, only a few followers and a great wish to be noticed. Told to hold back and wait, he refused. He wanted to be first.
+*Words to know: a warrior is a trained fighter; to confirm is to say officially that something is true; an obligation is something you must do for someone; a relic is an object kept because it belonged to a holy person; a steward manages land for someone else; an estate is a large area of land with one owner.*
 
-He nearly died of it. Arrows brought down his horse, and something exploded in the air near him: the Mongols had bombs. Other samurai galloped in just in time. Before long the fleet was gone.
+In 1274 a fleet sent by Khubilai Khan, the Mongol ruler of China, appeared off the coast of southern Japan. Among the warriors who hurried to meet it was Takezaki Suenaga, a man of 29 with only a few followers and a strong desire to be noticed. When he was ordered to wait, he refused, because he wanted to be the first to attack. Arrows brought down his horse, and a Mongol bomb exploded in the air near him. He survived only because other samurai arrived in time. Before long the fleet had gone.
 
-Now came the part that worried Suenaga more than bombs. A samurai served, and the shogun rewarded him. That was the bargain. But rewards went only to deeds that had been reported, and nobody had reported his. As far as the government was concerned, he hadn't done anything.
+Suenaga now faced a different kind of danger. The relationship between a samurai and the shogun was a bargain: the samurai served, and the shogun rewarded him. Rewards, however, were given only for deeds that had been officially reported, and nobody had reported his. As far as the government was concerned, he hadn't done anything.
 
-So he sold his horses and saddles to pay for the journey, and set out for Kamakura, the shogun's headquarters, hundreds of miles away. Official after official turned him down. At last a powerful man named Adachi Yasumori listened. Suenaga walked out with a letter that confirmed his service, rights to land in his home province, and a horse.
+He therefore sold his horses and saddles to pay for a journey of hundreds of miles to Kamakura, the shogun's headquarters. One official after another dismissed him, until a powerful man named Adachi Yasumori agreed to listen. Suenaga left with a letter confirming his service, rights to land in his home province, and a horse. In gratitude, and with considerable pride, he had the whole story painted on long scrolls. They still exist, and they are among the best pictures of those battles that we have. They are also his own version of events, made by a man who had every reason to present himself as brave.
 
-He was so proud, and so grateful, that he had the whole tale painted on long scrolls: the arrows, the exploding bomb, and himself, kneeling in an office and making his case. The scrolls still exist, in the imperial collections in Tokyo. They are among the best pictures we have of those battles. They are also, of course, his own version.
+A century and a half earlier, on the other side of the world, a clerk in Flanders had described a similar bargain. In April 1127 a series of men came before a new count. He asked each of them whether he was willing to become completely his man, and each replied, "I am willing." The count closed his hands around theirs. Then he touched them with a small rod, and their lands were confirmed as theirs.
 
-Suenaga would have understood something that a clerk wrote down in Flanders, on the other side of the world, a century and a half before. In April 1127, one after another, men came before a new count. The count asked each one if he was willing to become completely his man. "I am willing," said each one. The count closed his hands around theirs. Then he touched them with a small rod, and their lands were theirs again.
+Europe and Japan had not copied each other. They had developed similar arrangements because they faced a similar problem. A ruler needed fighters, but he had little money with which to pay them. What he did control was land, and land could support a fighter year after year. In each society, therefore, warriors received land, or income from it, in return for loyalty and military service.
 
-It was the same bargain, but it was wrapped in different things. In Flanders the men swore on the relics of Christian saints, whom they believed were watching. Suenaga gave thanks to a Shinto god. In Europe land mostly meant wheat fields and pasture; in Japan it meant rice in flooded paddies, squeezed between mountains and sea. European kings and lords competed with the pope for power. In Japan an emperor stayed on his throne in Kyoto while a general, the shogun, gave the orders.
+The details differed. In Flanders the men swore on the relics of Christian saints, while Suenaga gave thanks to a Shinto god. European land was mostly wheat fields and pasture, whereas in Japan it was rice grown in flooded fields between mountains and sea. In Europe, kings and lords competed with the pope for authority. In Japan an emperor remained on the throne in Kyoto, but a general, the shogun, gave the orders.
 
-And under both bargains stood the people who paid for them. In Europe a serf worked the lord's fields for a set number of days each year, gave about a tenth of the harvest to the Church, and couldn't move away or marry without the lord's leave. On a Japanese estate, farmers might owe a share to a noble or a temple far away, and another to the samurai steward down the road. When stewards took too much, the owners complained to the shogun's courts. Many of those complaints survive.
+Beneath both arrangements were the people whose work paid for them. A European serf worked on the lord's land for a fixed number of days each year, gave about a tenth of the harvest to the Church, and could not move away or marry without permission. Farmers on a Japanese estate might owe one share of the crop to a distant noble or temple and another to the local samurai steward. When stewards demanded too much, the owners complained to the shogun's courts, and many of those complaints survive. The fighters' bargain was made between two sides, but the farmers who supported it were not asked.
 
-Yet people weren't only ruled. The village church or temple was where you marked a birth, begged for rain and buried your parents. In European towns a girl or boy might be sent to learn a trade, and the guild made sure bread weighed what it should. Nobody in that world stood alone. Everybody was somebody's man, somebody's tenant, somebody's apprentice. It gave them a place, and it told them to stay there.
+It would be inaccurate, though, to describe these societies only in terms of power. The village church or temple was where people marked births, prayed for rain and buried their parents. In European towns, a guild trained the young and made certain that bread weighed what it should. Almost everyone was connected to others by obligations, as somebody's vassal, tenant or apprentice. Those connections gave people protection and a place in the world, and the same connections made it very difficult for them to leave that place.
 
 ## Day 2: Read and explain
 
@@ -124,11 +124,11 @@ Yet people weren't only ruled. The village church or temple was where you marked
 
 ### Step 2. Read: The Samurai Who Sold His Horses (17 min)
 
-**Do:** Take turns by paragraph. Stop after "he hadn't done anything".
+**Do:** This text is harder than most, so read it twice. Take turns by paragraph. Stop after "he hadn't done anything". After the end, your child rereads the paragraph that begins "Europe and Japan had not copied each other" alone and explains the problem that both rulers had.
 
-**Say:** "He risked his life and has nothing to show for it. If you were the shogun, what would you worry about if he went home angry?"
+**Say:** "He risked his life and has nothing to show for it. If you were the shogun, what would you worry about if he went home angry?" Later: "The last sentence says that the same connections protected people and held them in place. Give me an example of each."
 
-**Your child:** Might say "he'd quit". Follow it: "And if thousands felt that way?" The system lived on rewards. When the Mongols were beaten there was no new land to hand out, and that did weaken the shogunate.
+**Your child:** Might say "he'd quit". Follow it: "And if thousands felt that way?" The system lived on rewards. When the Mongols were beaten there was no new land to hand out, and that did weaken the shogunate. Both rulers needed fighters, had little money and did control land. For the last question: a lord protected a serf, and the serf couldn't leave; a guild trained an apprentice, and it decided who could work.
 
 ### Step 3. Connect: who does what for you? (10 min)
 

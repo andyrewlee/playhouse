@@ -70,35 +70,37 @@ About 15 minutes.
 
 ### Step 5. Read: two witnesses (13 min)
 
-**Do:** Read both. Your child fills in a small table for each: who made it, for whom, what they wanted, what's missing.
+**Do:** This text is harder than most, so read it twice. Read both. Your child fills in a small table for each: who made it, for whom, what they wanted, what's missing.
 
 Columbus, in his journal, October 1492, about the Taíno: "It appears to me, that the people are ingenious, and would be good servants ..." He goes on: "I intend at my return to carry home six of them to your Highnesses, that they may learn our language."
 
-Nahua writers in Mexico, about the sickness of 1520, written down decades later: "They could no longer walk about, but lay in their dwellings and sleeping places, no longer able to move or stir."
+Nahua writers in Mexico, about the sickness of 1520, written down decades later: "They could no longer walk about, but lay in their dwellings and sleeping places, no longer able to move or stir." After the end, your child rereads the paragraph that begins "It does not follow" alone and says when two accounts together are strong evidence.
 
-**Say:** "What did Columbus notice? What did he not ask?"
+**Say:** "What did Columbus notice? What did he not ask?" Later: "How can a writer mislead you without one false statement?"
 
-**Your child:** Usually spots "servants". Go further: "Who were 'your Highnesses', and what were they paying for?" For the second, ask, "How might these writers know?"
+**Your child:** Usually spots "servants". Go further: "Who were 'your Highnesses', and what were they paying for?" For the second, ask, "How might these writers know?" By what they leave out: Cortés never mentions smallpox. When two sides that wanted different things agree, the evidence is strong. When only one mentions something, ask why the other kept quiet.
 
 ## Reading passage
 
 ### The Book That Took Thirty Years
 
-In the 1550s a Spanish friar named Bernardino de Sahagún, who had taught at a school beside Mexico City, began asking questions. He wanted to know everything about the people we often call the Aztecs, who called themselves Mexica, and who spoke Nahuatl. What did they call each bird? How did they pray? What did a mother say to her newborn child?
+*Words to know: a friar is a member of a Christian order who lives simply and teaches; a missionary tries to bring others to a religion; an elder is a respected older person; an ally fights on the same side; an epidemic is a disease that spreads to many people at once; a perspective is the position from which someone sees events.*
 
-He had his own purpose. He was a missionary, and he thought that priests couldn't change a religion they didn't understand. But he couldn't write the book alone. He needed men who knew the language from the inside. So the real work was done by a team of Nahua scholars and painters. Many had been his students. We know some of their names: Antonio Valeriano, Alonso Vegerano, Martín Jacobita, Pedro de San Buenaventura. They could write Nahuatl, Spanish and Latin. They went to the elders, asked, listened and wrote.
+In the 1550s a Spanish friar named Bernardino de Sahagún, who had taught at a school beside Mexico City, began a remarkable investigation. He wanted to record everything he could about the people we often call the Aztecs, who called themselves Mexica and spoke a language called Nahuatl. He asked what they called each bird, how they prayed, and what a mother said to her newborn child.
 
-It took about thirty years. The result was twelve books with nearly 2,500 pictures. Each page has two columns, one in Nahuatl and one in Spanish. You might expect them to say the same thing. They don't always. Sometimes the Spanish is short, and there's more in the Nahuatl, for readers who could read it.
+His purpose was not simply curiosity. As a missionary, he believed that priests could not change a religion that they did not understand. Nor did he do the work alone. Much of it was carried out by Nahua scholars and painters, many of whom had been his students. Several of their names are known: Antonio Valeriano, Alonso Vegerano, Martín Jacobita, Pedro de San Buenaventura. They could write Nahuatl, Spanish and Latin, and they questioned the elders and recorded their answers. After about thirty years, the result was twelve books with nearly 2,500 pictures. Every page has two columns, one in Nahuatl and one in Spanish. They do not always say the same thing. In some places the Spanish is brief, while the Nahuatl contains details that only readers of that language would have found.
 
-The last book tells how the Spanish came. When Hernán Cortés marched inland in 1519, the Mexica ruled an empire from Tenochtitlan, an island city in a lake that amazed the Spaniards. The Mexica had enemies, too, and thousands of warriors from Tlaxcala and other cities joined the newcomers. In 1520 the people of Tenochtitlan drove them out. Then, the Nahua writers say, came "the great rash". It was smallpox. "Very many people died of them," they wrote of the sores. Others starved, because no one was well enough to bring food. When it had passed, the warriors were greatly weakened. That was when the Spanish and their allies came back. The city fell in 1521.
+The last book describes the arrival of the Spanish. When Hernán Cortés marched inland in 1519, the Mexica ruled an empire from Tenochtitlan, a city on an island in a lake. They also had enemies, and thousands of warriors from Tlaxcala and other cities joined the Spanish. In 1520 the people of Tenochtitlan drove the invaders out. Then, the Nahua authors report, came "the great rash", which was smallpox. "Very many people died of them," they wrote of the sores, and others starved because nobody was well enough to bring food. By the time the epidemic had passed, the city's warriors were seriously weakened. The Spanish and their allies returned, and in 1521 the city fell.
 
-Set that beside the letters Cortés sent to his king. They were written to win favor from a king whose governor he had disobeyed, so they are full of his own skill and courage. He names his allies, but as helpers in a story about himself. A long letter he sent in October 1520, while smallpox was reaching the city, doesn't mention the disease at all. He was in Mexico, and he saw a great deal. He also needed something from his reader. For centuries his was the version that most of the world knew.
+The letters that Cortés sent to his king tell this story differently. Cortés had disobeyed the king's governor, so he needed the king's favor, and his letters emphasize his own skill and courage. He mentions his allies, but presents them as helpers. A long letter dated October 1520, when smallpox was reaching the city, does not mention the disease at all. None of this proves that he lied. A writer can mislead readers without a single false statement, simply by choosing what to leave out. For centuries, his account was the one that most of the world knew.
 
-The Nahua team had their limits as well. They wrote thirty years and more after the war. They worked under a Spanish friar, in a colony where saying too much could be dangerous. Many came from Tlatelolco, the city's northern half, and in their telling the Tlatelolcans fight most bravely of all.
+The Nahua account must be read with equal care. It was written more than thirty years after the war, from the memories of old people. Its authors worked under the direction of a Spanish friar, in a colony where it could be dangerous to say too much. Many of them came from Tlatelolco, the northern half of the city, and in their version the warriors of Tlatelolco fight most bravely of all.
 
-While they were painting the last pictures, in 1576, another terrible epidemic struck central Mexico. The team worked on in the school. But sickness had cut off supplies, and in several of the books the colors run out. The pictures there are only black ink.
+It does not follow that both accounts are worthless, or that the truth lies exactly halfway between them. Each author had a perspective, and once a historian has identified it, the account becomes more useful rather than less. Where Cortés and the Nahua authors agree although their interests were opposed, the evidence is strong. Where only one of them mentions something, as with the epidemic, the historian has to ask why the other was silent.
 
-The finished book went to Europe. In time it came to a library in Florence, and it is called the Florentine Codex today. For a long time hardly anyone could read it. Now it is online, in Nahuatl, Spanish and English, with Nahuatl speakers of our own time helping to explain it. When you eat tomatoes, or chili, or an avocado, you are using their words: *tomatl*, *chilli*, *ahuacatl*. The language went around the world as well. We just didn't always notice who was speaking.
+The conditions in which the book was made are visible in the book itself. In 1576, while the last pictures were being painted, another epidemic struck central Mexico. It interrupted the supply of materials, and in several of the books the colors come to an end, leaving pictures in black ink alone.
+
+The finished work was taken to Europe and eventually reached a library in Florence, which is why it is called the Florentine Codex. For a long time hardly anyone could read it. It is now available online in Nahuatl, Spanish and English, and Nahuatl speakers of our own time are helping to explain it. Their language has traveled as well. Anyone who says *tomato*, *chili* or *avocado* is using a word that comes from Nahuatl.
 
 ## Day 2: Read and explain
 
