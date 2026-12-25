@@ -130,9 +130,9 @@
         "type": "choose",
         "say": "Why is power split into three branches?",
         "options": [
-          { "text": "So the president has less work to do" },
+          { "text": "So the president has less work to do every day" },
           { "text": "So no one person or group can control everything" },
-          { "text": "So laws can be made faster" }
+          { "text": "So new laws can be made faster than before" }
         ],
         "answer": 1,
         "hints": ["What went wrong when one person cut the banana and chose first?", "Does passing everything around make it faster, or safer?"]

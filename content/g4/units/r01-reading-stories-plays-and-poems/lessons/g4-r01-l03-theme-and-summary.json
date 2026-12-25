@@ -91,7 +91,7 @@
         "say": "Which sentence states a theme of The Corner Garden?",
         "options": [
           {"text": "Beans can climb strings up a fence and make a green wall."},
-          {"text": "One person can start a change, and people working together make it grow."},
+          {"text": "One person can start a change that others help to grow."},
           {"text": "Empty lots are full of broken glass, cans and tall weeds."}
         ],
         "answer": 1,
@@ -103,16 +103,16 @@
       },
       {
         "type": "choose",
-        "say": "Which detail best supports that theme?",
+        "say": "One theme of The Corner Garden is that one person can start a change that others help to grow. Which detail best supports it?",
         "options": [
-          {"text": "The empty lot was mostly broken glass and weeds."},
-          {"text": "Tomatoes hung like red lanterns, and beans climbed to the top of the fence."},
-          {"text": "Dev carried water, Mrs. Kim brought tomato plants, and neighbors began to trade recipes."}
+          {"text": "The lot was mostly broken glass and weeds, and people complained."},
+          {"text": "Tomatoes hung like red lanterns, and beans climbed up the fence."},
+          {"text": "Mrs. Kim brought plants, and neighbors began to trade recipes."}
         ],
         "answer": 2,
         "hints": [
-          "The theme is about people joining in. Which detail is about people joining in?",
-          "Look at what happened on the second and third Saturdays."
+          "Say the theme in your own words. Which detail shows it happening?",
+          "Is each detail about the place, about the plants, or about what people did together?"
         ],
         "praise": "Right. That detail shows others joining what one person started."
       },
@@ -128,7 +128,7 @@
         ],
         "hints": [
           "Who was in the lot first, before anyone else came?",
-          "His explanation comes on an evening in August, at the very end."
+          "Look for the months in the story: April, June and August. What happens in each one?"
         ],
         "praise": "Yes. Those are the key events, in order."
       },
@@ -136,14 +136,14 @@
         "type": "choose",
         "say": "Which sentence does NOT belong in a summary of the story?",
         "options": [
-          {"text": "I think this is the best story ever."},
+          {"text": "Mr. Ortiz is the nicest neighbor any street could have."},
           {"text": "Neighbors join in, and the garden brings the street together."},
           {"text": "Mr. Ortiz starts a garden in an empty lot."}
         ],
         "answer": 0,
         "hints": [
           "A summary tells what happened in the story. Does every choice tell what happened?",
-          "Which sentence tells what someone thinks about the story, instead of what happens in it?"
+          "Try to point to each sentence happening in the story. Which one is somebody's opinion?"
         ],
         "praise": "Right. Opinions don't go in a summary."
       },
@@ -152,7 +152,7 @@
         "say": "What is a theme of the poem Small Things?",
         "options": [
           {"text": "A bird needs many sticks before its nest is finished."},
-          {"text": "Small efforts add up to something big when they are joined together."},
+          {"text": "Small efforts, joined together, add up to something big."},
           {"text": "A single raindrop is too small to fill a pail."}
         ],
         "answer": 1,

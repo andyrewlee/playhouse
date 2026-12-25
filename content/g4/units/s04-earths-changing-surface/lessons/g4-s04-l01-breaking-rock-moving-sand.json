@@ -80,7 +80,7 @@
           { "text": "wind blows sand off a dune", "bin": 1 },
           { "text": "rain washes soil downhill", "bin": 1 }
         ],
-        "hints": ["Did the pieces go somewhere, or did something only come apart?", "Splitting and cracking are breaking. Moving, blowing and washing are carrying."]
+        "hints": ["Did the pieces go somewhere, or did something only come apart?", "Look at where the rock is at the end. Is it still in the same place?"]
       },
       {
         "type": "choose",
@@ -105,9 +105,9 @@
       {
         "type": "choose",
         "say": "You want to know if grass slows erosion. What should be different about your two hills?",
-        "options": [{ "text": "The slope and the grass" }, { "text": "Only the grass" }, { "text": "The grass and the amount of rain" }],
+        "options": [{ "text": "How steep they are" }, { "text": "Whether they have grass" }, { "text": "How much rain falls on them" }],
         "answer": 1,
-        "hints": ["How many things may change in a fair test?", "Keep the soil, the slope and the rain the same."]
+        "hints": ["How many things may change in a fair test?", "Which one thing are you asking about? Everything else has to stay the same."]
       },
       {
         "type": "choose",

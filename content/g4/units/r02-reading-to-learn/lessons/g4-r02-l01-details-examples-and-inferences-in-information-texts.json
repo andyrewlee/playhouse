@@ -95,7 +95,7 @@
         "answer": 0,
         "hints": [
           "Look in the part Workers Do Everything Else.",
-          "Find the sentence that starts with A young worker. What two jobs does it name?"
+          "Find the sentence that starts with A young worker. What does it say she does?"
         ],
         "praise": "Yes. You went back to the exact sentence."
       },
@@ -121,12 +121,12 @@
         "options": [
           {"text": "To save the stored food, because drones don't gather any."},
           {"text": "Because winter is too cold for the drones to fly."},
-          {"text": "Because the drones are lazy and sleep all day."}
+          {"text": "To make room for all the eggs the queen lays in the fall."}
         ],
         "answer": 0,
         "hints": [
           "Read what the text says drones do and don't do.",
-          "The drones go out when food runs short. What would the bees want to save?"
+          "What does the text say is running short when this happens? What do drones do about that?"
         ],
         "praise": "Right. You put two details together to make a strong inference."
       },
@@ -134,14 +134,14 @@
         "type": "choose",
         "say": "Which detail best supports the inference that bees store honey to get through the winter?",
         "options": [
-          {"text": "Pollen is a powder full of protein."},
+          {"text": "They shiver the muscles they use for flying, which makes heat."},
           {"text": "All winter long, they eat the honey they stored."},
-          {"text": "Each hive has just one queen."}
+          {"text": "The bees seal each full cell of honey with a cap of wax."}
         ],
         "answer": 1,
         "hints": [
-          "Which detail is about winter?",
-          "Look in the part A Winter Without Flowers. What do the bees eat?"
+          "The inference has two parts: honey and winter. Which detail is about both?",
+          "Look in the part A Winter Without Flowers. How do the bees stay alive until spring?"
         ],
         "praise": "Yes. That detail ties the honey to the winter."
       },
@@ -164,14 +164,14 @@
         "type": "choose",
         "say": "The text says the jobs in a hive fit together like the parts of a machine. Which answer explains that with an example from the text?",
         "options": [
-          {"text": "Every bee in the hive is very busy all summer."},
-          {"text": "The queen is longer than the other bees in the hive."},
-          {"text": "Young workers feed the larvae while older workers bring food home."}
+          {"text": "Every bee in the hive is very busy all summer long."},
+          {"text": "The queen is longer than all the other bees in the hive."},
+          {"text": "Young workers feed the larvae while older ones find food."}
         ],
         "answer": 2,
         "hints": [
-          "An example shows two jobs that help each other.",
-          "Which answer names two different bees doing two different jobs?"
+          "Each part of a machine does something different. What would that look like in a hive?",
+          "Check each answer: which bees are in it, and what is each one doing?"
         ],
         "praise": "Yes. An example from the text makes your explanation clear."
       },

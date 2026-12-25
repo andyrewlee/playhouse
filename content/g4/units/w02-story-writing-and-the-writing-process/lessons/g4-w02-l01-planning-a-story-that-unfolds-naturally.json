@@ -92,15 +92,15 @@
         "say": "Which opening sets up a situation for the reader?",
         "options": [
           {"text": "This is a story about a sleepover. It is a good story, and I hope you like it when you read it."},
-          {"text": "Nadia had waited all year for her first sleepover at Grandma's, but when she unzipped her bag, her stuffed owl was missing."},
-          {"text": "Sleepovers are fun, and lots of kids have them on weekends with their friends."}
+          {"text": "Nadia had waited all year to sleep over at Grandma's, but now her stuffed owl was not in her bag."},
+          {"text": "Sleepovers are fun, and lots of kids have them on weekends with their friends from school."}
         ],
         "answer": 1,
         "hints": [
           "A situation tells who, where, what is going on and what the character wants. Which opening tells those things?",
-          "Which opening names a character, a place and a problem?"
+          "After which opening do you already want to know what happens next?"
         ],
-        "praise": "Yes! It tells who (Nadia), where (Grandma's), what she wants (a great sleepover) and what is wrong (the owl is missing)."
+        "praise": "Yes! It tells who (Nadia), where (Grandma's), what she wants (her sleepover) and what is wrong (the owl is missing)."
       },
       {
         "type": "sort",
@@ -138,7 +138,7 @@
         "options": [
           {"text": "Maya runs outside and calls Pepper's name."},
           {"text": "Maya goes home and finishes her pancakes."},
-          {"text": "Leo tells Maya about a movie he saw."}
+          {"text": "Maya gives Pepper a bath in the yard."}
         ],
         "answer": 0,
         "hints": [
@@ -158,7 +158,7 @@
         "answer": 1,
         "hints": [
           "Put so or but in front of each event. Which one has nothing to do with the broken chain?",
-          "Does baking bread help or get in the way of Eli getting to the race?"
+          "Which one doesn't help Eli get to the race and doesn't get in the way either?"
         ],
         "praise": "Yes. Baking bread has nothing to do with the chain, so it doesn't unfold naturally from the problem."
       },
@@ -168,12 +168,12 @@
         "options": [
           {"text": "How many pages will it be, and will it have pictures?"},
           {"text": "Is it finished yet, or do you need more time?"},
-          {"text": "Why does your character care so much about getting the map back?"}
+          {"text": "Why does your character want that map back so badly?"}
         ],
         "answer": 2,
         "hints": [
           "A helpful question makes the writer think more about the story. Which one does that?",
-          "Which question is about the character and what they want?"
+          "Which question would give you new ideas to write when you answer it?"
         ],
         "praise": "Yes. Answering that question gives a reason for everything your character does."
       },

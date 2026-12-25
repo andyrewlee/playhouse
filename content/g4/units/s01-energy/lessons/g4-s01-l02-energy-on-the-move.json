@@ -82,7 +82,7 @@
         "say": "You drop ice into warm lemonade. Which way does the energy move?",
         "options": [{ "text": "Cold moves from the ice to the lemonade" }, { "text": "Energy moves from the lemonade to the ice" }, { "text": "Nothing moves" }],
         "answer": 1,
-        "hints": ["What happens to the ice? What does it need for that?", "Energy goes from the warmer thing to the cooler thing."]
+        "hints": ["What happens to the ice? What does it need for that?", "Which one is warmer to begin with? What happens to it after a while?"]
       },
       {
         "type": "choose",

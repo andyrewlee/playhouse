@@ -83,17 +83,17 @@
       {
         "type": "choose",
         "say": "A meteorologist, a scientist who studies weather, said a big storm was on its way. What is a meteorologist?",
-        "options": [{"text": "a scientist who studies weather"}, {"text": "a person who reads the news"}, {"text": "a scientist who studies rocks"}],
+        "options": [{"text": "someone who studies the weather"}, {"text": "someone who reads the news on TV"}, {"text": "someone who studies rocks and soil"}],
         "answer": 0,
-        "hints": ["Look between the two commas right after the word. What does the author tell you there?", "The words between the commas say what kind of scientist. Which choice matches them?"],
+        "hints": ["Look between the two commas right after the word. What does the author tell you there?", "Say the words between the commas aloud. Which choice means the same thing?"],
         "praise": "Yes. The meaning sat right between the commas. That's a definition clue."
       },
       {
         "type": "choose",
         "say": "Grandpa grows legumes, such as peas, green beans and peanuts. What are legumes?",
-        "options": [{"text": "trees with sweet fruit, like apples and plums"}, {"text": "plants with seeds in pods, like peas and beans"}, {"text": "leafy plants, like lettuce and spinach"}],
+        "options": [{"text": "trees that grow sweet fruit"}, {"text": "plants whose seeds grow in pods"}, {"text": "plants whose leaves we eat"}],
         "answer": 1,
-        "hints": ["The words such as bring examples. What are the examples?", "Peas, green beans and peanuts all grow inside a pod. Which choice fits all three?"],
+        "hints": ["The words such as bring examples. What are the examples?", "How are peas, green beans and peanuts alike? Think about what you open to get to them."],
         "praise": "Right. The examples showed you what legumes have in common."
       },
       {
@@ -143,7 +143,7 @@
         "hints": ["Which words sit right after ladle, between two commas?", "Serving soup tells what a ladle is for. Which words tell what it is?"],
         "praise": "Right. The words between the commas are the definition."
       },
-      {"type": "done", "say": "You used definitions, examples and restatements like a real word detective!", "offscreen": "In your next read-aloud, stop at one new word. Your child finds the clue, names its kind and tests the meaning in the sentence."}
+      {"type": "done", "say": "You used definitions, examples and restatements like a real word detective!", "offscreen": "Next time you read together, stop at one new word. Find the clue, name its kind and test the meaning in the sentence."}
     ]
   }
 }

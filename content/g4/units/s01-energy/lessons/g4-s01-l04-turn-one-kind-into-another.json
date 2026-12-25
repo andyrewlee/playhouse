@@ -88,9 +88,9 @@
       {
         "type": "choose",
         "say": "Your windmill is too slow. What is the best next step?",
-        "options": [{ "text": "Change one thing, then test it the same way" }, { "text": "Change everything at once" }, { "text": "Fan harder and call it fixed" }],
+        "options": [{ "text": "Change one thing, then test it the same way" }, { "text": "Change everything about it at the same time" }, { "text": "Fan it harder, and call the problem fixed" }],
         "answer": 0,
-        "hints": ["If it gets better, will you know why?", "A fair test has one change. Which choice has just one?"]
+        "hints": ["If it gets better, will you know why?", "Could you compare the new time with the old one?"]
       },
       {
         "type": "sort",
@@ -110,7 +110,7 @@
         "say": "Which is a true problem with wind turbines?",
         "options": [{ "text": "They fill the air with smoke" }, { "text": "They use up the wind" }, { "text": "They make no current when it is calm" }],
         "answer": 2,
-        "hints": ["What does a windmill need so that it can turn?", "Nothing burns in a turbine, and the wind comes back. What happens on a still day?"]
+        "hints": ["What does a windmill need so that it can turn?", "Think of your own windmill. What happened when you stopped fanning it?"]
       },
       {
         "type": "choose",

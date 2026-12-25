@@ -106,7 +106,7 @@
       },
       {
         "type": "choose",
-        "say": "In the play, what is this line? (DAD switches on the flashlight. SAM is hiding under the table.)",
+        "say": "In the play, what is this line? (DAD enters and switches on the flashlight. SAM is hiding under the table.)",
         "options": [
           {"text": "Dialogue"},
           {"text": "A stage direction"},
@@ -114,7 +114,7 @@
         ],
         "answer": 1,
         "hints": [
-          "Is anyone speaking in this line, or is it telling actors what happens?",
+          "Would an actor on the stage say these words out loud?",
           "Look at the parentheses around it. What do they mean in a play?"
         ],
         "praise": "Right. It tells the actors what to do, so it's a stage direction."
@@ -123,14 +123,14 @@
         "type": "choose",
         "say": "How does the play show how Sam feels, without a narrator?",
         "options": [
-          {"text": "Through a narrator who tells what he is thinking."},
-          {"text": "Through rhyming lines with a beat."},
-          {"text": "Through his dialogue and stage directions like (in a tiny voice)."}
+          {"text": "Through a cast list that says he is easily scared."},
+          {"text": "Through paragraphs that describe what he is thinking."},
+          {"text": "Through his words and the stage directions beside them."}
         ],
         "answer": 2,
         "hints": [
-          "A play has no narrator. What two things do actors read in a script?",
-          "What does Sam say, and how is he told to say it?"
+          "Find the first line Sam says in the play. How do you know how he feels?",
+          "What does an actor playing Sam read in the script to know what to say and how to say it?"
         ],
         "praise": "Yes. In a play, dialogue and stage directions do the narrator's job."
       },

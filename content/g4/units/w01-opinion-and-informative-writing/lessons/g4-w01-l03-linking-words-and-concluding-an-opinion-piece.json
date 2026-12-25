@@ -136,7 +136,7 @@
           {"text": "For these reasons, every kid should have the chance to learn chess.", "bin": 0},
           {"text": "Ask someone in your family to teach you.", "bin": 0},
           {"text": "Chess pieces can be made of wood or plastic.", "bin": 1},
-          {"text": "Here's a new reason: chess helps you learn to read.", "bin": 1}
+          {"text": "Chess also helps you become a better reader.", "bin": 1}
         ],
         "hints": [
           "A conclusion goes back to the opinion and wraps up. Does the sentence add something new?",
@@ -146,7 +146,7 @@
       {
         "type": "choose",
         "say": "Which is the best concluding statement for Marcus's piece?",
-        "options": [{"text": "A chessboard has 64 squares, and each player starts with 16 pieces."}, {"text": "Planning ahead, patience and time with people you love are three great reasons for every kid to learn chess."}, {"text": "Chess can also make you better at math, so every kid should learn it."}],
+        "options": [{"text": "A chessboard has 64 squares, and each player starts the game with 16 pieces to move."}, {"text": "Planning, patience and time together are three great reasons for every kid to learn chess."}, {"text": "Chess can also make you better at math and reading, so every kid should learn to play it."}],
         "answer": 1,
         "hints": [
           "A concluding statement goes back to the opinion. Which one mentions the opinion?",

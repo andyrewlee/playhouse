@@ -127,9 +127,9 @@
         "type": "choose",
         "say": "Massachusetts wrote a constitution in 1780. Hawaii, one of the newest states, has one too. Which governments in the United States have a constitution?",
         "options": [
-          { "text": "Only the national government" },
+          { "text": "Only the national government in Washington" },
           { "text": "The national government and every state" },
-          { "text": "Only the oldest states" }
+          { "text": "Only the states that joined the country first" }
         ],
         "answer": 1,
         "hints": ["You read the first sentence of another one. Whose was it?", "States run governments too. What would they need?"]

@@ -125,12 +125,12 @@
         "options": [
           {"text": "The bus stop becomes a puddle after big storms."},
           {"text": "We saw squirrels every day for a week."},
-          {"text": "The sidewalk in the sun was much hotter than the sidewalk in the shade."}
+          {"text": "The sunny sidewalk was hotter than the shady one."}
         ],
         "answer": 2,
         "hints": [
           "Cooler is about temperature.",
-          "Which choice gives something the class measured with a thermometer?"
+          "Find the paragraph that starts with First. What did the class do to prove their reason?"
         ],
         "praise": "Right. The measurements back up that reason."
       },
@@ -145,28 +145,25 @@
         "answer": 0,
         "hints": [
           "For each sentence, ask: how do the authors know?",
-          "Did the class ask every person in town?"
+          "Which ones could the class show you by measuring or counting?"
         ],
         "praise": "Yes. A careful reader notices a claim with nothing to back it up."
       },
       {
-        "type": "equation",
-        "say": "Use the bar graph. The sunny sidewalk measured 120 degrees, and the shaded sidewalk measured 90 degrees. How many degrees cooler was the shade?",
-        "a": 120,
-        "b": 90,
-        "op": "-",
+        "type": "choose",
+        "say": "Use the bar graph. How many degrees cooler was the sidewalk in the shade than the sidewalk in the sun?",
         "look": {"model": {"kind": "graph", "as": "bar", "title": "Front Street, hot June day", "bars": [{"label": "sunny sidewalk", "value": 120}, {"label": "shady sidewalk", "value": 90}, {"label": "sunny grass", "value": 100}, {"label": "shady grass", "value": 85}], "step": 20}},
-        "options": [20, 30, 40],
-        "answer": 30,
+        "options": [{"numeral": 20}, {"numeral": 30}, {"numeral": 40}],
+        "answer": 1,
         "hints": [
           "Find the two sidewalk bars on the graph.",
-          "Take the shade number away from the sun number."
+          "Read the number for each one. How far apart are they?"
         ],
         "praise": "Yes. The graph shows that difference at a glance."
       },
       {
         "type": "choose",
-        "say": "A tree's roots soak up rain and hold the soil. Which reason do the roots help explain?",
+        "say": "The letter tells what a tree's roots do. Which reason do the roots help explain?",
         "options": [
           {"text": "Trees help when it rains hard."},
           {"text": "Trees are homes for animals."},
@@ -174,10 +171,10 @@
         ],
         "answer": 0,
         "hints": [
-          "Look at what the roots do with water.",
-          "Which reason in the letter is about storms and flooding?"
+          "Find the word roots in the letter. What does it say they do?",
+          "Look at the start of that same paragraph. What is it about?"
         ],
-        "praise": "Right. The roots are the part of the tree where that reason happens."
+        "praise": "Right. The roots are the part of the tree that does that job."
       },
       {
         "type": "done",

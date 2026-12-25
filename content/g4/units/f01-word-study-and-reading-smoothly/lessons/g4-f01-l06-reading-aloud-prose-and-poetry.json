@@ -81,14 +81,14 @@
       {
         "type": "choose",
         "say": "Coach Dale says: That last lap was the best running I've seen all year. The story says he said it quietly. How should your voice sound?",
-        "options": [{"text": "soft and proud"}, {"text": "a loud shout"}],
+        "options": [{"text": "soft and proud"}, {"text": "a loud shout"}, {"text": "flat and bored"}],
         "answer": 0,
         "hints": ["Which word in the story tells how Coach Dale said it?", "Quietly means not loud. Is he happy or upset about the race?"]
       },
       {
         "type": "choose",
         "say": "In The Thunderstorm, one line ends with the word line, with no comma or period, and the next line goes on: of silver light. What should you do at the end of that line?",
-        "options": [{"text": "Keep going, because the sentence continues."}, {"text": "Take a long stop at the end of every line."}],
+        "options": [{"text": "Keep going, because the sentence continues."}, {"text": "Take a long stop at the end of every line."}, {"text": "Take a breath, because the next line starts a new sentence."}],
         "answer": 0,
         "hints": ["Does the idea finish at line, or does it keep going?", "Read the two lines together: a line of silver light. Where does the sentence really end?"]
       },
@@ -116,21 +116,21 @@
       {
         "type": "choose",
         "say": "Jordan read the same story three times. Jordan read 98 words right in one minute, then 112, then 121. What does that show?",
-        "options": [{"text": "The reading got slower each time."}, {"text": "The reading got smoother each time."}],
+        "options": [{"text": "The reading got slower each time."}, {"text": "The reading got smoother each time."}, {"text": "Jordan skipped more words each time."}],
         "answer": 1,
         "hints": ["Are the numbers getting bigger or smaller?", "More words right in the same minute means the reading is faster and more accurate. Which choice says that?"]
       },
       {
         "type": "choose",
         "say": "In The Last Lap, why did Priya almost laugh in the middle of the race?",
-        "options": [{"text": "She tripped and fell on the track."}, {"text": "Her little brother was standing on a bench, yelling."}, {"text": "The race was already over."}],
+        "options": [{"text": "She had tripped over her own feet on the track."}, {"text": "Her little brother was standing on a bench, yelling."}, {"text": "She could see that the race was already over."}],
         "answer": 1,
         "hints": ["Find the part where someone shouts from the bleachers.", "The story says Dev was supposed to be sitting down. What was he doing instead?"]
       },
       {
         "type": "choose",
         "say": "How should the words Then CRACK! sound in The Thunderstorm?",
-        "options": [{"text": "sudden and loud, like thunder"}, {"text": "hushed, like the first line of the poem"}],
+        "options": [{"text": "sudden and loud, like thunder"}, {"text": "hushed, like the first line of the poem"}, {"text": "slow and sleepy, like the clouds going away"}],
         "answer": 0,
         "hints": ["What makes a crack sound in a storm?", "The word is in capital letters with an exclamation point. What do those tell your voice?"]
       },

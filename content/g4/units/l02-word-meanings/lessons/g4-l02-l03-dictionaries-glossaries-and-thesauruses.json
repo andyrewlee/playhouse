@@ -94,7 +94,7 @@
         "say": "The dictionary says desert is DEZ-ert when it means a dry, sandy place, and di-ZURT when it means to leave someone who needs you. The captain would never desert the crew. How do you say desert here?",
         "options": [{"text": "di-ZURT"}, {"text": "DEZ-ert"}],
         "answer": 0,
-        "hints": ["Is the sentence about a dry, sandy place, or about leaving someone?", "The captain would never leave the crew. Which respelling goes with that meaning?"],
+        "hints": ["Is the sentence about a dry, sandy place, or about leaving someone?", "Put each meaning in place of desert and read the sentence again. Which one makes sense?"],
         "praise": "Right. The meaning told you which way to say it."
       },
       {
@@ -116,7 +116,7 @@
       {
         "type": "choose",
         "say": "Many bats are nocturnal. They sleep during the day and hunt at night. What does nocturnal mean?",
-        "options": [{"text": "able to fly"}, {"text": "eating only fruit"}, {"text": "awake and active at night"}],
+        "options": [{"text": "able to see in the dark"}, {"text": "awake and active in daylight"}, {"text": "awake and active at night"}],
         "answer": 2,
         "hints": ["Read the second sentence. When do the bats sleep, and when do they hunt?", "Which choice is about the time of day an animal is awake?"],
         "praise": "Yes. The restatement in the next sentence told you."
@@ -124,9 +124,9 @@
       {
         "type": "choose",
         "say": "A bat makes high sounds and listens for the echoes that bounce back from a moth. This is called echolocation. What is echolocation?",
-        "options": [{"text": "finding things by listening to echoes of your own sounds"}, {"text": "seeing well in the dark with very big eyes"}, {"text": "smelling food that is still a long way away"}],
+        "options": [{"text": "finding things by the echoes of your own sounds"}, {"text": "making loud sounds that scare other animals away"}, {"text": "hearing the sounds that a moth makes as it flies"}],
         "answer": 0,
-        "hints": ["What does the bat send out, and what comes back?", "The word has echo in it. Which choice is about echoes?"],
+        "hints": ["What does the bat send out, and what comes back?", "The word has two parts, echo and location. What does location mean?"],
         "praise": "Right. Echo plus location: finding where things are with echoes."
       },
       {

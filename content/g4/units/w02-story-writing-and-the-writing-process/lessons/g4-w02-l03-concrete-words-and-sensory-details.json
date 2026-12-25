@@ -87,22 +87,22 @@
       {
         "type": "choose",
         "say": "Which is the most concrete way to say a dog?",
-        "options": [{"text": "an animal"}, {"text": "a dog"}, {"text": "a muddy beagle puppy"}],
+        "options": [{"text": "an animal"}, {"text": "a friendly dog"}, {"text": "a muddy beagle puppy"}],
         "answer": 2,
         "hints": [
           "A concrete word lets the reader picture exactly one thing. Which choice is most exact?",
-          "Which choice tells what kind of dog and what it looks like?"
+          "If ten people drew each one, which ten drawings would look the most alike?"
         ],
         "praise": "Yes! A muddy beagle puppy is a picture the reader can see."
       },
       {
         "type": "choose",
         "say": "The tired hiker ___ up the steep hill. Which verb is most precise?",
-        "options": [{"text": "went"}, {"text": "trudged"}, {"text": "did"}, {"text": "got"}],
+        "options": [{"text": "walked"}, {"text": "trudged"}, {"text": "raced"}, {"text": "went"}],
         "answer": 1,
         "hints": [
           "A precise verb shows how the hiker moved. Which one shows slow, heavy steps?",
-          "Went, did and got could mean almost anything. Which word is left?"
+          "Went and walked could be any speed. What are a tired person's steps like on a steep hill?"
         ],
         "praise": "Right. Trudged shows slow, tired steps, so the reader feels how hard the hill is."
       },
@@ -160,7 +160,7 @@
         "answer": 0,
         "hints": [
           "Touch is what you feel with your skin. Which detail is about pressing something?",
-          "Plinked is a sound, and basil is a smell. Which one is left?"
+          "For each detail, ask: would you need your ears, your nose or your skin?"
         ],
         "praise": "Right. Feeling the peach give under a thumb is a touch detail."
       },

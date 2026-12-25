@@ -91,11 +91,11 @@
       {
         "type": "choose",
         "say": "Maya's reason is: Saturdays are too crowded. Which evidence supports it?",
-        "options": [{"text": "On an average Saturday 300 people came in, and about 110 on a weekday."}, {"text": "Sunday is a great day for families to read together."}, {"text": "The library is for everyone."}],
+        "options": [{"text": "On an average Saturday 300 people came in, and about 110 on a weekday."}, {"text": "Of the 120 families asked, 74 could come only on a Saturday or a Sunday."}, {"text": "Another day would cost money, but the town paid for a new fountain."}],
         "answer": 0,
         "hints": [
-          "Evidence for crowding would show how many people come. Which option has numbers?",
-          "Two of these are ideas or feelings. Which one is something the librarian counted?"
+          "Evidence for crowding would show how many people come on each day.",
+          "Find each one in the article. Which reason is it next to?"
         ],
         "praise": "Right. Numbers someone counted are strong evidence for the crowding reason."
       },
@@ -123,25 +123,25 @@
         "answer": 2,
         "hints": [
           "Look for the reason that has no numbers, no examples and no quotation behind it.",
-          "The first two reasons have a survey and a visitor count. What does the third reason have?"
+          "Find each reason in the article. What comes right after it?"
         ],
         "praise": "Yes. The only support for that reason is Maya's feeling, so it is the weakest."
       },
       {
         "type": "choose",
         "say": "In his speech, Leo says the playground gets too hot. Which evidence did he give?",
-        "options": [{"text": "His class measured 120 degrees on the blacktop in the sun and 85 degrees under the tree."}, {"text": "Trees are homes for birds and squirrels."}, {"text": "Twenty-two students signed up to rake leaves."}],
+        "options": [{"text": "It was 120 degrees in the sun and 85 degrees in the shade."}, {"text": "His class counted 14 birds near the tree and 2 on the blacktop."}, {"text": "Twenty-two students signed up to rake the leaves every fall."}],
         "answer": 0,
         "hints": [
           "Which evidence is about heat?",
-          "Birds and raking support other points. Which evidence uses a thermometer?"
+          "What did his class carry out to recess? What did they find out with it?"
         ],
         "praise": "Right. Leo backed his point about heat with measurements his class took."
       },
       {
         "type": "choose",
         "say": "Which sentence best explains how Maya uses evidence?",
-        "options": [{"text": "Maya wrote about the library, gave three reasons and used clear words."}, {"text": "Maya supports her second reason with a visitor count and a quotation from the librarian, which a reader could check."}, {"text": "Maya's article is good, because I agree with her about Sundays."}],
+        "options": [{"text": "She wrote about the library, gave three reasons and used clear, careful words."}, {"text": "She backs her second reason with a visitor count, which a reader could check."}, {"text": "Her article is good, because I agree with her about Sundays at the library."}],
         "answer": 1,
         "hints": [
           "A good explanation names the reason, the evidence and why it works.",

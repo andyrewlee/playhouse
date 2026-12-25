@@ -72,7 +72,7 @@
         "say": "Your hand was in ice water. Now you put it in cool water. How will it feel?",
         "options": [{ "text": "Even colder" }, { "text": "Warm" }, { "text": "Just as cool as it really is" }],
         "answer": 1,
-        "hints": ["What is your skin comparing it with?", "The cool water is warmer than the ice was. Skin notices the change."]
+        "hints": ["What is your skin comparing it with?", "Which one was warmer, the ice water or the cool water?"]
       },
       {
         "type": "choose",
@@ -104,7 +104,7 @@
       {
         "type": "choose",
         "say": "A moth clicks as a bat swoops in, and the bat misses. Why?",
-        "options": [{ "text": "The clicks mix with the echoes and spoil the bat's timing" }, { "text": "The bat goes deaf" }, { "text": "The clicks scare the bat, so it flies away" }],
+        "options": [{ "text": "The clicks mix with the echoes and spoil the bat's timing" }, { "text": "The bat goes deaf" }, { "text": "The clicks scare the bat, so it turns and flies away" }],
         "answer": 0,
         "hints": ["What is the bat listening for as it gets close?", "The bat's ears work fine. What can't its brain sort out?"]
       },

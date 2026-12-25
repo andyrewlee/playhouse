@@ -87,7 +87,7 @@
         "say": "Which sentence has the capitals right?",
         "options": [{"text": "We visited Aunt Rosa in Chicago last July."}, {"text": "We visited aunt Rosa in Chicago last july."}, {"text": "We Visited Aunt Rosa in Chicago Last July."}],
         "answer": 0,
-        "hints": ["Which words are names of a particular person, place or month?", "Visited and last are ordinary words. Which choice keeps them lowercase but capitalizes every name?"]
+        "hints": ["Which words are names of a particular person, place or month?", "Check each capital letter. Is it for the name of one person, place or month, or for an ordinary word?"]
       },
       {
         "type": "choose",
@@ -122,14 +122,14 @@
         "say": "Which split quotation is punctuated correctly?",
         "options": [{"text": "\"After dinner,\" said Dad, \"We can play a game.\""}, {"text": "\"After dinner\" said Dad \"we can play a game.\""}, {"text": "\"After dinner,\" said Dad, \"we can play a game.\""}],
         "answer": 2,
-        "hints": ["Dad says one sentence, broken in two. Does the second part start a new sentence?", "A sentence that keeps going after the tag starts with a small letter. Which choice also has both commas?"]
+        "hints": ["Dad says one sentence, broken in two. Does the second part start a new sentence?", "Check two things: the commas around said Dad, and the letter that starts the second part."]
       },
       {
         "type": "choose",
         "say": "Which sentence quotes the story's exact words?",
-        "options": [{"text": "The story says the first bridge was kind of shaky."}, {"text": "The story says, \"The first bridge wobbled like jelly.\""}],
+        "options": [{"text": "The story says the first bridge was kind of shaky."}, {"text": "The story says, \"The first bridge wobbled like jelly.\""}, {"text": "The story says, \"The first bridge was as wobbly as jelly.\""}],
         "answer": 1,
-        "hints": ["Which one uses quotation marks?", "A quotation copies the author's words exactly. Which one does that?"]
+        "hints": ["Find the sentence about the first bridge in the story.", "Check each choice against the story, word by word."]
       },
       {"type": "done", "say": "You used capitals and quotation marks like a real author.", "offscreen": "Write down one thing someone in your family said today, with quotation marks and a speaker tag."}
     ]

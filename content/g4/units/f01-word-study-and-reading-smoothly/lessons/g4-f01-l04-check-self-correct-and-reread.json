@@ -70,14 +70,14 @@
         "say": "Read: The wind blew the leaves off the trees. How do you say wind in this sentence?",
         "options": [{"text": "wind, like turning a key in a clock"}, {"text": "wind, like the air that blows"}],
         "answer": 1,
-        "hints": ["What is the wind doing in this sentence?", "Something that blows leaves off trees is moving air. Which way of saying it means that?"]
+        "hints": ["What is the wind doing in this sentence?", "Put each meaning in the sentence. Which one could blow leaves around?"]
       },
       {
         "type": "choose",
         "say": "Read: Grandma had to wind the old clock every night. How do you say wind in this sentence?",
         "options": [{"text": "wind, like turning a key in a clock"}, {"text": "wind, like the air that blows"}],
         "answer": 0,
-        "hints": ["What does Grandma do to the clock?", "To wind a clock, you turn its key. Which way of saying it means that?"]
+        "hints": ["What does Grandma do to the clock?", "Put each meaning in the sentence. Which one could a person do to a clock?"]
       },
       {
         "type": "choose",
@@ -89,7 +89,7 @@
       {
         "type": "choose",
         "say": "A reader read: The boat turned its bow toward the harbor, and said bow like the bow in your hair. What should the reader do?",
-        "options": [{"text": "Reread it. A boat's bow is its front, said to rhyme with cow."}, {"text": "Keep going. A boat can have a ribbon tied in a bow on it."}],
+        "options": [{"text": "Reread it. A boat's bow is its front, said to rhyme with cow."}, {"text": "Keep going. A boat can have a ribbon tied in a bow on it."}, {"text": "Reread it. A boat's bow is its back, said to rhyme with go."}],
         "answer": 0,
         "hints": ["Can a boat turn a hair bow toward the harbor?", "Bow can be said two ways. Which way means the front of a boat?"]
       },
@@ -119,7 +119,7 @@
         "say": "Read: A tear rolled down Theo's cheek. How do you say tear here?",
         "options": [{"text": "tear, rhyming with bear: a rip"}, {"text": "tear, rhyming with deer: a drop from your eye"}],
         "answer": 1,
-        "hints": ["What rolls down a cheek?", "A rip can't roll. Which way of saying it means a drop of water from your eye?"]
+        "hints": ["What rolls down a cheek?", "Put each meaning in the sentence. Which one could roll?"]
       },
       {"type": "done", "say": "You can check your reading and fix it! Now let's play away from the screen.", "offscreen": "Reading detective: read two pages of your book. Put a sticky note anywhere you went back to fix a word or reread a part."}
     ]

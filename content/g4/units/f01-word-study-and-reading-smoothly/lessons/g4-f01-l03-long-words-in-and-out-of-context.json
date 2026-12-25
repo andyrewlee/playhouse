@@ -103,16 +103,16 @@
       {
         "type": "choose",
         "say": "Read: The superhero flew over the city to save the day. A reader said super-hair-o. That isn't a word. What should the reader do?",
-        "options": [{"text": "keep going, because it doesn't matter"}, {"text": "skip the whole sentence"}, {"text": "flex the vowel and try super-hero, which fits"}],
+        "options": [{"text": "say super-hair-o again, only a little faster"}, {"text": "skip that word and go on with the sentence"}, {"text": "try another sound for the e and see if it fits"}],
         "answer": 2,
         "hints": ["Does super-hair-o make sense with flew over the city?", "When a word isn't real, a good reader tries the vowel another way and checks it against the sentence."]
       },
       {
         "type": "choose",
         "say": "A reader read: There is a strong possible of snow. The sentence says possibility. What went wrong?",
-        "options": [{"text": "The reader left off the end of the word."}, {"text": "The reader read the prefix wrong."}],
+        "options": [{"text": "The reader left off the end of the word."}, {"text": "The reader read the prefix wrong."}, {"text": "The reader left out the vowel in the middle."}],
         "answer": 0,
-        "hints": ["Compare possible and possibility. Which part is missing?", "Possibility has the suffix ity at the end. Did the reader say it?"]
+        "hints": ["Put possible and possibility side by side. Where are they different?", "Which suffix does the word in the sentence have? Listen for it in what the reader said."]
       },
       {
         "type": "build-word",

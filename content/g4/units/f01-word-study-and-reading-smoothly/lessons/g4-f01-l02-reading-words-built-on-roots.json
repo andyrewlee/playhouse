@@ -111,7 +111,7 @@
       {
         "type": "choose",
         "say": "Read this word: audible. Which split helps you read it?",
-        "options": [{"text": "aud | i | ble"}, {"text": "a | udi | ble"}],
+        "options": [{"text": "aud | i | ble"}, {"text": "a | udi | ble"}, {"text": "au | dib | le"}],
         "answer": 0,
         "hints": ["Look for a root you know at the start of the word.", "Aud is the root in audience and audio. Keep it together as one chunk."]
       },
@@ -125,7 +125,7 @@
       {
         "type": "choose",
         "say": "Read: The spectators cheered as the runners crossed the line. Spect means look. Who are the spectators?",
-        "options": [{"text": "the people running"}, {"text": "the people watching"}],
+        "options": [{"text": "the people running"}, {"text": "the people watching"}, {"text": "the people giving out the prizes"}],
         "answer": 1,
         "hints": ["Find the root in spectators. What does it mean?", "The runners are already in the sentence. Who else is there, looking on?"]
       },

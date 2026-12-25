@@ -112,8 +112,8 @@
         "type": "choose",
         "say": "One source says Virginia is full of deer. A servant says he never saw one. What should a historian do first?",
         "options": [
-          { "text": "Throw both away" },
-          { "text": "Believe the older one" },
+          { "text": "Throw both of them away" },
+          { "text": "Believe the older of the two" },
           { "text": "Ask who made each one, and why" }
         ],
         "answer": 2,

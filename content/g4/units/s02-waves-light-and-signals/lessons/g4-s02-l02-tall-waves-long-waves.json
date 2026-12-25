@@ -104,16 +104,16 @@
       {
         "type": "choose",
         "say": "A tsunami is far out in the deep ocean. What is it like there?",
-        "options": [{ "text": "Very tall and very short" }, { "text": "Low, with crests very far apart" }, { "text": "Tall, and easy to see from a ship" }],
+        "options": [{ "text": "Tall, with crests close together" }, { "text": "Low, with crests very far apart" }, { "text": "Tall, and easy to see from a ship" }],
         "answer": 1,
-        "hints": ["Would a ship's crew notice it?", "It rises only a foot or two. What about the distance to the next crest?"]
+        "hints": ["Would a ship's crew notice it?", "Think of the fishing boats that night. What went under them?"]
       },
       {
         "type": "choose",
         "say": "Wave A rises 3 cm and its crests are 12 cm apart. Wave B rises 3 cm and its crests are 6 cm apart. What is different?",
         "options": [{ "text": "Only the wavelength" }, { "text": "Only the amplitude" }, { "text": "Both" }],
         "answer": 0,
-        "hints": ["Compare the first number in each wave, then the second.", "Both rise 3 cm. So which measurement changed?"]
+        "hints": ["Compare the first number in each wave, then the second.", "Write the two numbers for wave A above the two for wave B. Which pair doesn't match?"]
       },
       { "type": "done", "say": "You can describe any wave with two words!", "offscreen": "Draw a wave for a mouse and a wave for an elephant. Which has the bigger amplitude? Tell someone why." }
     ]

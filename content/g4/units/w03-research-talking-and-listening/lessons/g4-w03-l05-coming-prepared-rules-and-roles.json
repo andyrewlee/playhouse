@@ -82,14 +82,14 @@
         "answer": 0,
         "hints": [
           "Being prepared means you have read and thought about it. Which option has thinking written down?",
-          "Which choice gives you something to bring to the discussion: marked parts, a question and an idea?"
+          "For each choice, what would you have in your hand when the talk starts?"
         ],
         "praise": "Yes! With marked parts and notes, you have something real to add."
       },
       {
         "type": "choose",
         "say": "The question is: Was Ben a good partner? Which comment uses preparation from the text?",
-        "options": [{"text": "Yes, because Ben seems nice, and I would like to be his friend."}, {"text": "Not at first. The story says he tested one towel, ate four cookies and went home early."}, {"text": "No, because partners should always share the work."}],
+        "options": [{"text": "Yes, because Ben seems nice, and I would like to be his friend."}, {"text": "Not at first. The story says he tested one towel, ate four cookies and went home early."}, {"text": "No, because good partners should always share all of the work between them."}],
         "answer": 1,
         "hints": [
           "Which comment points to something that happened in the story?",
@@ -100,7 +100,7 @@
       {
         "type": "choose",
         "say": "Someone else is talking, and you have a great idea. What should you do?",
-        "options": [{"text": "Say it loudly right now so you don't forget."}, {"text": "Give up on it, because someone else is already talking."}, {"text": "Jot it on a sticky note, wait for a pause, then say: Can I add something?"}],
+        "options": [{"text": "Say it loudly right now so you don't forget."}, {"text": "Give up on it, because someone else is already talking."}, {"text": "Jot it down, wait for a pause, then ask to add something."}],
         "answer": 2,
         "hints": [
           "Our rules say one speaker at a time. How can you keep your idea safe while you wait?",
@@ -122,7 +122,7 @@
         ],
         "hints": [
           "Is the person asking or inviting, pointing to the text, or wrapping up what the group said?",
-          "Leaders ask questions and invite people in. Evidence finders quote the story. Summarizers start with words like so far or to sum up."
+          "Listen to how each one starts. What job is that person doing?"
         ]
       },
       {

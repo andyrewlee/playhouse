@@ -94,14 +94,14 @@
       {
         "type": "choose",
         "say": "Which word fits? ___ going to love this game!",
-        "options": [{"text": "You're"}, {"text": "Your"}],
+        "options": [{"text": "You're"}, {"text": "Your"}, {"text": "Youre"}],
         "answer": 0,
         "hints": ["Try saying you are in the blank. Does it make sense?", "Which spelling is the short way to write you are?"]
       },
       {
         "type": "choose",
         "say": "Which word fits? The dog wagged ___ tail.",
-        "options": [{"text": "it's"}, {"text": "its"}],
+        "options": [{"text": "it's"}, {"text": "its"}, {"text": "its'"}],
         "answer": 1,
         "hints": ["Try saying it is in the blank. The dog wagged it is tail. Does that make sense?", "Which spelling shows belonging with no apostrophe?"]
       },
@@ -131,7 +131,7 @@
         "say": "A dictionary page has the guide words sense and shark. Which word is on that page?",
         "options": [{"text": "sheep"}, {"text": "salad"}, {"text": "separate"}],
         "answer": 2,
-        "hints": ["Look at the second letter of each word. Which ones could come after se?", "Sheep starts with she, which comes after sha. Which word fits between sense and shark?"]
+        "hints": ["All three start with s. Compare the letters that come next with the ones in sense and shark.", "Say where each word goes: before sense, after shark or in between."]
       },
       {"type": "done", "say": "You chose the right sound-alike words and checked spellings like a careful editor.", "offscreen": "Find one sound-alike word on a sign or a package today and tell someone how you know it is the right spelling."}
     ]

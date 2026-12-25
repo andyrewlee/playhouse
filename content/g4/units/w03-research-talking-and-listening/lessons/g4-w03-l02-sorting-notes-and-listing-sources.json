@@ -82,11 +82,11 @@
       {
         "type": "choose",
         "say": "These notes belong together: dam of sticks and mud, lodge has a dry room, doors underwater. What is the best name for this category?",
-        "options": [{"text": "Food"}, {"text": "Fun facts"}, {"text": "Homes and building"}],
+        "options": [{"text": "Life in the water"}, {"text": "Fun facts"}, {"text": "Homes and building"}],
         "answer": 2,
         "hints": [
           "What do a dam, a lodge and doors have in common?",
-          "Fun facts could hold anything, so it doesn't tell a reader much. Which name says what all three notes are about?"
+          "Say each name, then read the three notes. Does the name fit all three, and only notes like them?"
         ],
         "praise": "Yes! A good category name tells exactly what the notes have in common."
       },
@@ -104,7 +104,7 @@
         ],
         "hints": [
           "Ask about each note: is it about a body part, something a beaver eats, or who lives together?",
-          "Teeth are a body part even though beavers chew with them. Branches stored for winter are a meal. Kits and young are family."
+          "Beavers chew with their teeth. Is that note about a meal, or about the teeth themselves?"
         ]
       },
       {
@@ -114,7 +114,7 @@
         "answer": 0,
         "hints": [
           "Check each note against the three categories. Which one is not about a body, food or a home?",
-          "Kits are babies. Is that about a body, food or a home, or does it need a new category?"
+          "Write Body, Food or Homes beside each note. Which note is left without a label?"
         ],
         "praise": "Right. A note that fits nowhere tells you that you may need a new category, such as Family."
       },
@@ -125,7 +125,7 @@
         "answer": 1,
         "hints": [
           "Which category has the fewest notes?",
-          "A category with only one note is a gap. Which one is it?"
+          "A gap is a part you know too little about. Which part of the report would be the shortest?"
         ],
         "praise": "Yes. Filling the gap makes every part of your report strong."
       },
@@ -143,11 +143,11 @@
       {
         "type": "choose",
         "say": "A section of a report says: Beavers eat bark, leaves and water plants. In the fall they store branches in the pond mud for winter. Which heading fits it best?",
-        "options": [{"text": "Beaver Ponds"}, {"text": "Amazing Animals"}, {"text": "What Beavers Eat"}],
+        "options": [{"text": "Beaver Ponds"}, {"text": "Beavers in Winter"}, {"text": "What Beavers Eat"}],
         "answer": 2,
         "hints": [
           "Both sentences are about the same thing. What is it?",
-          "The pond is mentioned, but the section is about meals. Which heading says that?"
+          "Check each heading against both sentences. Does it fit both, or only one?"
         ],
         "praise": "Yes. The heading matches the category the notes came from."
       },

@@ -91,8 +91,9 @@
         "type": "choose",
         "say": "Which text is a firsthand account of a total solar eclipse?",
         "options": [
-          {"text": "The Day the Sun Went Out, Maya's journal"},
-          {"text": "Total Solar Eclipses"}
+          {"text": "The Day the Sun Went Out"},
+          {"text": "Total Solar Eclipses"},
+          {"text": "Both of them"}
         ],
         "answer": 0,
         "hints": [
@@ -123,12 +124,12 @@
         "options": [
           {"text": "It tells what one person saw, heard and felt on one day."},
           {"text": "It tells where to stand to get the best view of the next eclipse."},
-          {"text": "It explains how all total eclipses work, how often they happen and how to watch safely."}
+          {"text": "It explains how total eclipses work and how to watch them safely."}
         ],
         "answer": 2,
         "hints": [
           "A secondhand account usually covers more than one day or one place.",
-          "Which choice is about every eclipse, not just Maya's?"
+          "What did you learn from the article that Maya could not have seen from her field?"
         ],
         "praise": "Right. The article's focus is the facts, not one person's day."
       },
@@ -136,9 +137,9 @@
         "type": "choose",
         "say": "Why did Maya's family drive two hours? Use both texts.",
         "options": [
-          {"text": "Only people in a narrow path see a total eclipse, and at home they would see just part of it."},
+          {"text": "A total eclipse is seen only in a narrow path, and home was outside it."},
           {"text": "The sky is darker in the country, so an eclipse is easier to see there."},
-          {"text": "Clouds were going to cover the Sun all day at home."}
+          {"text": "Clouds were going to cover the Sun at home for the whole day."}
         ],
         "answer": 0,
         "hints": [
@@ -166,14 +167,14 @@
         "type": "choose",
         "say": "Which sentence uses information from both texts?",
         "options": [
-          {"text": "Maya put on her sweatshirt because the air felt cooler."},
-          {"text": "Maya saw about two and a half minutes of totality, and totality never lasts more than about seven and a half minutes."},
-          {"text": "The Sun is about 400 times wider than the Moon, but it is also farther away."}
+          {"text": "Maya put on her sweatshirt in the dim light because the air around her felt cooler."},
+          {"text": "Maya saw about two and a half minutes of totality, out of at most seven and a half."},
+          {"text": "The Sun is about 400 times wider than the Moon, and about 400 times farther away."}
         ],
         "answer": 1,
         "hints": [
           "Look for a sentence with a detail from Maya and a fact from the article.",
-          "Which sentence has a number from each text?"
+          "Take each sentence in two halves. Which text does each half come from?"
         ],
         "praise": "Yes. Combining texts makes you sound like an expert."
       },

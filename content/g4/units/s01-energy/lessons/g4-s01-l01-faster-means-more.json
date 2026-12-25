@@ -87,14 +87,14 @@
         "say": "A marble is held still at the top of a ramp. What is true about it?",
         "options": [{ "text": "It has stored energy" }, { "text": "It has no energy until it moves" }, { "text": "It has the most motion energy" }],
         "answer": 0,
-        "hints": ["What will happen when you let go?", "It isn't moving yet, but it could push a cup. That energy is waiting."]
+        "hints": ["What will happen when you let go?", "It could push a cup as soon as you let go. Where is the energy for that right now?"]
       },
       {
         "type": "choose",
         "say": "You want to know if a faster marble has more energy. What should you change?",
-        "options": [{ "text": "The marble and the cup" }, { "text": "The table and the start" }, { "text": "Only where the marble starts" }],
+        "options": [{ "text": "How heavy the marble is" }, { "text": "How heavy the cup is" }, { "text": "How high the marble starts" }],
         "answer": 2,
-        "hints": ["What makes the marble faster or slower?", "In a fair test you change one thing. Pick the choice that has just one."]
+        "hints": ["What makes the marble faster or slower?", "In a fair test you change one thing. Which one of these changes the speed?"]
       },
       {
         "type": "sort",
@@ -113,7 +113,7 @@
         "say": "Kai's cup slid 6 cm from the 10 mark and 18 cm from the 30 mark. Which is the best guess for the 20 mark?",
         "options": [{ "text": "about 3 cm" }, { "text": "about 12 cm" }, { "text": "about 25 cm" }],
         "answer": 1,
-        "hints": ["Is 20 lower than 10, higher than 30, or between them?", "The slide should be between 6 and 18."]
+        "hints": ["Is 20 lower than 10, higher than 30, or between them?", "Would the cup slide less than it did from 10, more than it did from 30, or neither?"]
       },
       { "type": "done", "say": "You know how speed and energy go together!", "offscreen": "Find a rule at home or on the road that is there because fast things have more energy." }
     ]

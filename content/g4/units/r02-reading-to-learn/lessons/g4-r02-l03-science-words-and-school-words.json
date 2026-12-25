@@ -121,14 +121,14 @@
         "say": "Is each word mostly a science word, or a school word you could use in any subject?",
         "bins": [{"text": "Science word"}, {"text": "School word"}],
         "items": [
-          {"text": "condensation", "bin": 0},
+          {"text": "groundwater", "bin": 0},
           {"text": "precipitation", "bin": 0},
-          {"text": "process", "bin": 1},
-          {"text": "release", "bin": 1}
+          {"text": "stage", "bin": 1},
+          {"text": "limited", "bin": 1}
         ],
         "hints": [
           "Could you use the word in math or history, too?",
-          "You could talk about a process in math or release a fish in a story. Could you use condensation the same way?"
+          "Try each word in a sentence about a game, a story or a trip. Which ones fit there easily?"
         ],
         "praise": "Good sorting. Knowing which kind of word it is helps you learn it."
       },
@@ -152,13 +152,13 @@
         "say": "Which is an example of condensation?",
         "options": [
           {"text": "A puddle drying up on a sunny day"},
-          {"text": "Drops of water forming on a cold glass of ice water"},
-          {"text": "Rain falling from a cloud"}
+          {"text": "Drops forming on a glass of ice water"},
+          {"text": "Heavy rain falling from a gray cloud"}
         ],
         "answer": 1,
         "hints": [
           "Condensation is water vapor cooling and turning back into liquid.",
-          "Which choice shows liquid drops appearing out of the air?"
+          "What happens to the water in each choice? Does it turn into gas, turn into liquid or only move?"
         ],
         "praise": "Right. The cold glass cools the water vapor, and it condenses."
       },

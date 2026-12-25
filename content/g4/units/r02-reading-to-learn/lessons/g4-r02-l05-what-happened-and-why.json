@@ -174,8 +174,8 @@
         "type": "choose",
         "say": "Why did towns along the canal grow into cities?",
         "options": [
-          {"text": "The canal made shipping goods faster and cheaper, so trade and work came to those towns."},
-          {"text": "The workers who dug the canal never stopped digging there."},
+          {"text": "Shipping got faster and cheaper, which brought trade and work."},
+          {"text": "The workers who dug the canal stayed there and kept on digging."},
           {"text": "Railroads had already brought people to those towns before the canal."}
         ],
         "answer": 0,

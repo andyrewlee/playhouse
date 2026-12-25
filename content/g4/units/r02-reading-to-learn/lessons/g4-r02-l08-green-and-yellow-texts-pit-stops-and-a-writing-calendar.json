@@ -90,13 +90,13 @@
         "say": "Theo can read every word of a book about volcanoes, but he has never heard of magma or a crater. What light is the book for Theo?",
         "options": [
           {"text": "Green: he can read every word, so nothing in it will be hard."},
-          {"text": "Yellow: he can read it, but he doesn't know enough about the topic yet."},
+          {"text": "Yellow: he can read it, but he doesn't know the topic yet."},
           {"text": "Red: he doesn't know two words, so he should never read it."}
         ],
         "answer": 1,
         "hints": [
           "Which of the three questions would Theo answer not sure?",
-          "One not sure answer makes a text a stretch, not impossible."
+          "Can he read the words? Does he know enough about the topic? What light do you give one yes and one not sure?"
         ],
         "praise": "Yes. Not knowing the topic makes a text yellow, even when the words are easy to say."
       },
@@ -104,9 +104,9 @@
         "type": "choose",
         "say": "You lose track in this sentence: There, a chemical called luciferin mixes with oxygen, helped along by another chemical called luciferase. What should you try first?",
         "options": [
-          {"text": "Back up, reread it slowly, and say it plain: two chemicals and oxygen mix to make light."},
-          {"text": "Ask a grown-up to read the whole article to you."},
-          {"text": "Skip the whole section and start the next one, because it's too hard."}
+          {"text": "Back up, reread it slowly, and say it in plain words."},
+          {"text": "Ask a grown-up to read the whole article out loud to you."},
+          {"text": "Skip the whole section and start on the next one."}
         ],
         "answer": 0,
         "hints": [
@@ -119,9 +119,9 @@
         "type": "choose",
         "say": "In Two Chairs, why does Grandpa sit alone on the step every night?",
         "options": [
-          {"text": "He is grumpy and doesn't like his family."},
-          {"text": "He wants to learn the fireflies' code."},
-          {"text": "He misses the farm and the fireflies there, and maybe Grandma too."}
+          {"text": "He is grumpy and wants to get away from the family."},
+          {"text": "He wants to learn the code that the fireflies use."},
+          {"text": "He misses the farm, and maybe he misses Grandma too."}
         ],
         "answer": 2,
         "hints": [
@@ -134,9 +134,9 @@
         "type": "choose",
         "say": "Grandpa says, She answered him. Use the article. Who answered?",
         "options": [
-          {"text": "Grandma, calling from the house."},
-          {"text": "A firefly answering Grandpa's flashlight code."},
-          {"text": "A female firefly on the grass, flashing back at a male in the air."}
+          {"text": "Grandma, calling to him from inside the house."},
+          {"text": "A firefly, answering the code from his flashlight."},
+          {"text": "A female firefly, flashing back at a male in the air."}
         ],
         "answer": 2,
         "hints": [
@@ -148,7 +148,7 @@
       {
         "type": "sort",
         "say": "Is each writing job quick, or is it a long haul?",
-        "bins": [{"text": "Quick: one sitting or a day or two"}, {"text": "Long haul: weeks, with research and revision"}],
+        "bins": [{"text": "Quick: a day or two at most"}, {"text": "Long haul: weeks"}],
         "items": [
           {"text": "A note to a neighbor about a porch light", "bin": 0},
           {"text": "Tonight's firefly count in a science journal", "bin": 0},

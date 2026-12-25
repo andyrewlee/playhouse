@@ -86,7 +86,7 @@
       {
         "type": "choose",
         "say": "Grandpa's hands were as rough as sandpaper after a day in the garden. What does this simile tell you?",
-        "options": [{"text": "his hands felt very rough and scratchy"}, {"text": "his hands were made of paper"}, {"text": "his hands were clean and soft"}],
+        "options": [{"text": "his hands felt scratchy to touch"}, {"text": "his hands were made of paper"}, {"text": "his hands were clean and soft"}],
         "answer": 0,
         "hints": ["Two things are compared: Grandpa's hands and sandpaper. How does sandpaper feel?", "Were his hands really made of sandpaper, or did they feel like it?"],
         "praise": "Yes. Sandpaper is rough, so his hands felt very rough."
@@ -117,7 +117,7 @@
       {
         "type": "choose",
         "say": "Which sentence has a simile?",
-        "options": [{"text": "I like my bike a lot and ride it daily."}, {"text": "Dad's snoring was as loud as a lawn mower."}, {"text": "The bus was late again on Monday."}],
+        "options": [{"text": "I like my bike a lot and ride it daily."}, {"text": "Dad's snoring was as loud as a lawn mower."}, {"text": "The bus was late, as usual, on Monday."}],
         "answer": 1,
         "hints": ["A simile compares two different things. Which sentence compares two things?", "In I like my bike, like means enjoy. Which sentence puts two different things side by side with like or as?"],
         "praise": "Yes. Dad's snoring is compared to a lawn mower."
@@ -133,7 +133,7 @@
       {
         "type": "choose",
         "say": "Lena's backpack was as heavy as a sack of bricks. What does this simile tell you?",
-        "options": [{"text": "her backpack was full of bricks"}, {"text": "her backpack was bright red"}, {"text": "her backpack was very heavy"}],
+        "options": [{"text": "her backpack was full of bricks"}, {"text": "her backpack was bright red"}, {"text": "her backpack was hard to lift"}],
         "answer": 2,
         "hints": ["What two things are being compared?", "What is a sack of bricks like when you try to lift it?"],
         "praise": "Yes. It was so heavy it felt like bricks, even though it wasn't full of them."
@@ -143,7 +143,7 @@
         "say": "The stars were diamonds scattered across the dark sky. Which two things does this metaphor compare?",
         "options": [{"text": "stars and diamonds"}, {"text": "diamonds and the dark"}, {"text": "the sky and the ground"}],
         "answer": 0,
-        "hints": ["A metaphor says one thing is another. Find the word were.", "Look at the words just before were. What is being called diamonds?"],
+        "hints": ["A metaphor says one thing is another. Find the word were.", "What is really up there in the sky? What does the sentence call them?"],
         "praise": "Right. Stars and diamonds both sparkle and shine."
       },
       {"type": "done", "say": "You explained similes and metaphors like a real reader!", "offscreen": "Fold a paper in half. Draw the silly literal picture of a simile or metaphor on one side, like a classroom full of zoo animals, and what it really means on the other."}

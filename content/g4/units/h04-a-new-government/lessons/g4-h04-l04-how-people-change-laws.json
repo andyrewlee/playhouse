@@ -124,8 +124,8 @@
         "type": "choose",
         "say": "A dog knocked Mr. Ortiz down last year. He wants dogs kept on a leash in the park. Dee lives in a small apartment with a big, bouncy dog. Dee wants dogs to run free there. What best explains it?",
         "options": [
-          { "text": "Mr. Ortiz is mean to animals" },
-          { "text": "Dee doesn't care about people" },
+          { "text": "Mr. Ortiz doesn't like animals of any kind" },
+          { "text": "Dee doesn't care about the people in the park" },
           { "text": "They have had different experiences with dogs" }
         ],
         "answer": 2,

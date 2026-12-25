@@ -114,7 +114,7 @@
       {
         "type": "choose",
         "say": "A reader read reptile as rep, till. That isn't a word. What did the reader miss?",
-        "options": [{"text": "tile ends in a silent e, so the i is long"}, {"text": "rep ends in a vowel, so the e is long"}],
+        "options": [{"text": "tile ends in a silent e, so the i is long"}, {"text": "rep ends in a vowel, so the e is long"}, {"text": "tile ends in a consonant, so the i is short"}],
         "answer": 0,
         "hints": ["Look at the second syllable. What letter is at the end of it?", "A silent e at the end of a syllable makes the vowel before it say its name, as in tile and bike."]
       },

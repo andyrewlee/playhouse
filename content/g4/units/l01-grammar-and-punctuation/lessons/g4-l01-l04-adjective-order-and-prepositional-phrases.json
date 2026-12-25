@@ -84,7 +84,7 @@
       {
         "type": "choose",
         "say": "Which one sounds right?",
-        "options": [{"text": "a small red bag"}, {"text": "a red small bag"}],
+        "options": [{"text": "a small red bag"}, {"text": "a red small bag"}, {"text": "a red bag small"}],
         "answer": 0,
         "hints": ["Read both aloud. Which one sounds like how people talk?", "Which comes first in the usual order, size or color?"]
       },
@@ -104,7 +104,7 @@
       {
         "type": "choose",
         "say": "Which words are the prepositional phrase? The cat slept under the warm blanket.",
-        "options": [{"text": "The cat slept"}, {"text": "warm"}, {"text": "under the warm blanket"}],
+        "options": [{"text": "The cat slept"}, {"text": "the warm blanket"}, {"text": "under the warm blanket"}],
         "answer": 2,
         "hints": ["Find the word that shows where the cat slept. What is it?", "A prepositional phrase starts with a preposition and ends with a noun. Which choice does that?"]
       },
@@ -113,14 +113,14 @@
         "say": "Sort the words: preposition or not a preposition?",
         "bins": [{"text": "Preposition"}, {"text": "Not a preposition"}],
         "items": [{"text": "under", "bin": 0}, {"text": "quickly", "bin": 1}, {"text": "during", "bin": 0}, {"text": "happy", "bin": 1}, {"text": "across", "bin": 0}, {"text": "jumped", "bin": 1}, {"text": "without", "bin": 0}],
-        "hints": ["Try putting each word before the box: under the box, quickly the box. Which ones make a phrase?", "Prepositions show place, time or how. Which words describe or show an action instead?"]
+        "hints": ["Put each word before the storm, as in after the storm. Which ones make a phrase?", "Prepositions show place, time or how. Which words describe or show an action instead?"]
       },
       {
         "type": "choose",
         "say": "Which prepositional phrase tells when?",
         "options": [{"text": "behind the shed"}, {"text": "with a smile"}, {"text": "after the storm"}],
         "answer": 2,
-        "hints": ["Which phrase could answer the question: When did it happen?", "Behind the shed tells where. With a smile tells how. What is left?"]
+        "hints": ["Which phrase could answer the question: When did it happen?", "Ask each phrase three questions: where, how and when. Which question does each one answer?"]
       },
       {
         "type": "choose",

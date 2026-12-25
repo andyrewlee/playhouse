@@ -92,7 +92,7 @@
         "say": "Sort them: complete sentence or fragment?",
         "bins": [{"text": "Complete sentence"}, {"text": "Fragment"}],
         "items": [{"text": "The bus was late.", "bin": 0}, {"text": "Under the big oak tree.", "bin": 1}, {"text": "Close the door.", "bin": 0}, {"text": "After we ate lunch.", "bin": 1}, {"text": "My brother and his friend.", "bin": 1}, {"text": "We waited.", "bin": 0}],
-        "hints": ["For each one, ask: does it have a verb, and is the thought finished?", "Close the door is a command. The subject you is hidden, so it counts as complete."]
+        "hints": ["For each one, ask: does it have a verb, and is the thought finished?", "In a command, the subject you is hidden, but the sentence is still complete. Which one is a command?"]
       },
       {
         "type": "choose",

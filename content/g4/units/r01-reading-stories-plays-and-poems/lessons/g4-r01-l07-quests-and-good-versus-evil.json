@@ -122,9 +122,9 @@
         "type": "choose",
         "say": "How do both tales treat good and evil?",
         "options": [
-          {"text": "The evil ones say they are sorry, and everyone goes free."},
-          {"text": "A brave, good hero stands up to an evil that hurts innocent people, and good wins."},
-          {"text": "The heroes set out mostly to win treasure and fame."}
+          {"text": "The evil ones say they are sorry, and nobody has to fight."},
+          {"text": "A brave hero stands up to an evil that hurts people, and wins."},
+          {"text": "The hero sets out mostly to win treasure and become famous."}
         ],
         "answer": 1,
         "hints": [
@@ -137,9 +137,9 @@
         "type": "choose",
         "say": "What is one big difference in how the two heroes win?",
         "options": [
-          {"text": "Theseus has animal friends, and Momotaro has a thread."},
-          {"text": "Theseus wins by sharing his food, while Momotaro wins with a clever trick."},
-          {"text": "Theseus goes into the maze alone with a thread, while Momotaro wins with a team of friends he earned by sharing."}
+          {"text": "Theseus has animal friends to help him, and Momotaro has a thread."},
+          {"text": "Theseus wins by sharing his food, and Momotaro by a clever trick."},
+          {"text": "Theseus goes into the maze alone, and Momotaro fights with friends."}
         ],
         "answer": 2,
         "hints": [

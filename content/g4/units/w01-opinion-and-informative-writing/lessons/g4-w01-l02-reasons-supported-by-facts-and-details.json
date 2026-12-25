@@ -86,11 +86,11 @@
       {
         "type": "choose",
         "say": "Priya's reason is: active play makes your body stronger. Which sentence is a fact that supports it?",
-        "options": [{"text": "Running is the most fun thing ever."}, {"text": "Your heart is a muscle, and it gets stronger when it works."}, {"text": "Everybody knows active play is good for you."}],
+        "options": [{"text": "Running is the most fun thing a kid can ever do."}, {"text": "Your heart is a muscle that gets stronger when it works."}, {"text": "Everybody knows that active play is really good for you."}],
         "answer": 1,
         "hints": [
           "A fact can be checked in a trusted book. Which sentence could you check?",
-          "Which sentence is about the body getting stronger?"
+          "Read the reason again. Which sentence tells how that happens?"
         ],
         "praise": "Yes! You could check it in a science book, and it proves the body gets stronger."
       },
@@ -116,7 +116,7 @@
         "answer": 0,
         "hints": [
           "A specific detail tells exactly what, when or how much. Which one could you picture?",
-          "Which sentence has a game, a time and a number?"
+          "After each sentence, what could you still ask? Which one leaves you the fewest questions?"
         ],
         "praise": "Right. It names the game, the time and how long, so the reader can picture it."
       },
@@ -145,13 +145,13 @@
       {
         "type": "choose",
         "say": "Which sentence is a fact you could check with a doctor or a trusted health book?",
-        "options": [{"text": "Soccer is a better sport for kids than basketball."}, {"text": "Rainy days are the worst days to be a kid."}, {"text": "Doctors say kids should be active for at least an hour every day."}],
+        "options": [{"text": "Soccer is a better sport for kids than basketball."}, {"text": "Rainy days are the worst days to be a kid."}, {"text": "Jumping is one way to help your bones grow strong."}],
         "answer": 2,
         "hints": [
           "Two of these are opinions. Could someone disagree with them?",
-          "Which sentence tells what doctors say, so you could look it up?"
+          "Say I think before each one. Which sentences are somebody's feeling, and which could be looked up?"
         ],
-        "praise": "Yes. It names a source, doctors, and you can check it. The other two are opinions."
+        "praise": "Yes. A doctor or a health book could tell you if it is true. The other two are opinions."
       },
       {
         "type": "done",

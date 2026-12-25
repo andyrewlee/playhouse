@@ -91,12 +91,12 @@
         "say": "Which sentence shows that Ana is nervous, without using the word nervous?",
         "options": [
           {"text": "The sheet music in Ana's hands rattled like a leaf."},
-          {"text": "Ana was very nervous."},
-          {"text": "Ana felt nervous about the concert."}
+          {"text": "Ana was scared that something would go wrong."},
+          {"text": "Ana felt worse than she had ever felt before."}
         ],
         "answer": 0,
         "hints": [
-          "Showing lets the reader figure out the feeling. Which sentence doesn't name the feeling?",
+          "Showing lets the reader work out the feeling from clues. Telling just says how someone feels.",
           "Which sentence gives you something you could see?"
         ],
         "praise": "Yes! A rattling page shows shaking hands, so the reader knows Ana is nervous."
@@ -126,8 +126,8 @@
         ],
         "answer": 2,
         "hints": [
-          "Dialogue that moves the story forward changes what happens next. Which line gives Ana a way to solve her problem?",
-          "Which line leads to something Ana does later in the story?"
+          "Dialogue that moves the story forward changes what happens next. What does Ana do later in the story?",
+          "Say each line, then ask: so what does Ana do because of it?"
         ],
         "praise": "Right. Marcus's idea about the clock is what helps Ana sing, so it moves the story forward."
       },

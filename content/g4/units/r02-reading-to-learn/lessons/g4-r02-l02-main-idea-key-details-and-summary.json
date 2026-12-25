@@ -91,7 +91,7 @@
         "say": "What is the main idea of the whole earthworm text?",
         "options": [
           {"text": "Earthworms have no eyes and no lungs, but their skin can sense light."},
-          {"text": "Earthworms are small animals that do important work keeping soil healthy for plants."},
+          {"text": "Earthworms are small animals that help keep soil healthy for plants."},
           {"text": "Some gardeners keep worms in bins to turn kitchen scraps into rich soil."}
         ],
         "answer": 1,
@@ -105,14 +105,14 @@
         "type": "choose",
         "say": "What is the main idea of the part Tunnel Diggers?",
         "options": [
-          {"text": "Worm tunnels let air and water into the soil, which helps plant roots grow."},
-          {"text": "Rain runs off soil that is packed tight."},
+          {"text": "Worm tunnels let in air and water, so roots grow better."},
+          {"text": "Rain runs off the top of soil that is packed tight."},
           {"text": "Worms push forward by stretching and squeezing their muscles."}
         ],
         "answer": 0,
         "hints": [
-          "Which choice is about tunnels and what they do?",
-          "One choice is only a small detail from the end of the part. Which choice sums up the whole part?"
+          "Read the whole part again. What does every sentence have to do with?",
+          "Test each choice: does it cover the whole part, or only one sentence?"
         ],
         "praise": "Right. You found what the whole part is mostly about."
       },
@@ -136,14 +136,14 @@
         "type": "choose",
         "say": "Which is the best summary of the part Recyclers of the Soil?",
         "options": [
-          {"text": "Worms eat dirt, which is pretty gross, but I like them anyway."},
-          {"text": "Earthworms eat soil and dead leaves and leave castings full of nutrients, so they turn dead plants into food for living plants."},
-          {"text": "Some kinds of worms pull leaves into their tunnels at night to eat later, and food passes through their bodies."}
+          {"text": "Worms eat dirt and dead leaves, which is gross, but I like them anyway."},
+          {"text": "Earthworms eat soil and dead leaves and turn them into food for plants."},
+          {"text": "Some worms pull fallen leaves into their tunnels at night to eat later."}
         ],
         "answer": 1,
         "hints": [
           "A summary has no opinions and leaves out small details.",
-          "Which choice gives the main idea of the part: turning dead plants into food for living ones?"
+          "Read the last sentence of the part. Which choice says that idea and how it happens?"
         ],
         "praise": "Yes. Short, in order, and no opinions. That's a summary."
       },
@@ -153,12 +153,12 @@
         "options": [
           {"text": "Worm tunnels let air and water into the soil."},
           {"text": "Worms turn dead leaves into nutrients."},
-          {"text": "I think worms are the best animals in the garden."}
+          {"text": "Worms are the best animals in any garden."}
         ],
         "answer": 2,
         "hints": [
           "A summary tells what the text says, not what the reader thinks.",
-          "Which sentence tells someone's opinion?"
+          "Look for each one in the text. Which one is something people could disagree about?"
         ],
         "praise": "Right. Opinions stay out of a summary."
       },
@@ -173,7 +173,7 @@
         ],
         "hints": [
           "Look at the order of the headings in the text.",
-          "The text starts with the worm's body and ends with healthy soil. What comes in the middle?"
+          "Match each sentence to one of the headings. Which heading comes first?"
         ],
         "praise": "You kept the summary in the text's order. Nice work."
       },

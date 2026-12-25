@@ -80,22 +80,22 @@
       {
         "type": "choose",
         "say": "Which detail from The Lantern shows that Jonah is scared?",
-        "options": [{"text": "He pulled on Grandma's big yellow raincoat."}, {"text": "Grandma's ankle was propped on a pillow."}, {"text": "Jonah counted his steps out loud to keep his voice steady."}],
+        "options": [{"text": "He pulled on Grandma's big yellow raincoat to go outside."}, {"text": "He raised his voice to finish the card game with Grandma."}, {"text": "He counted his steps out loud to keep his voice steady."}],
         "answer": 2,
         "hints": [
           "Which detail is about Jonah's feelings, not just what he wore or about Grandma?",
-          "Why would someone need to keep their voice steady? Which detail says that?"
+          "What do people do when they are trying not to be afraid?"
         ],
         "praise": "Yes! Counting out loud to keep his voice steady shows he was trying hard not to be afraid."
       },
       {
         "type": "choose",
         "say": "Your point is: Jonah is brave. Which detail is the strongest evidence?",
-        "options": [{"text": "Jonah looked at the black window, swallowed hard and said, I'll go."}, {"text": "Jonah was playing a card game after supper."}, {"text": "Jonah set the lantern on the table."}],
+        "options": [{"text": "Jonah looked at the black window, swallowed hard and said, I'll go."}, {"text": "Jonah noticed the smell of the wet grass on the way back to the house."}, {"text": "Jonah had to raise his voice to finish the card game with his grandma."}],
         "answer": 0,
         "hints": [
           "Brave means doing something even when you are afraid. Which detail shows fear and action together?",
-          "Playing cards and setting down a lantern don't take courage. Which detail shows him choosing to face the dark?"
+          "For each detail, ask: would it take courage to do that?"
         ],
         "praise": "Right. He was afraid and offered to go anyway, which is exactly what brave means."
       },
@@ -113,28 +113,28 @@
         ],
         "hints": [
           "Is the detail about the place and the storm, or about what Jonah did and felt?",
-          "Rain, mud and the apple tree are part of the place. Shaking fingers, swallowing and counting are Jonah."
+          "Does the detail help you picture the place, or know how Jonah feels?"
         ]
       },
       {
         "type": "choose",
         "say": "A writer quotes: On the way back, Jonah didn't count. Which explanation best shows what this detail means?",
-        "options": [{"text": "This shows that Jonah forgot how to count."}, {"text": "This shows that Jonah was less afraid after he faced the dark."}, {"text": "This shows that the barn was close to the house."}],
+        "options": [{"text": "This shows that Jonah forgot how many steps there were."}, {"text": "This shows that Jonah was less afraid after he faced the dark."}, {"text": "This shows that the barn was close to Grandma's house."}],
         "answer": 1,
         "hints": [
           "Why did Jonah count on the way out?",
-          "He counted to keep his voice steady because he was scared. What does it mean that he stopped?"
+          "Find the part where he counts his steps. How did he feel then? What has changed since?"
         ],
         "praise": "Yes. A good explanation tells what the detail reveals, not just what it says."
       },
       {
         "type": "choose",
         "say": "Which sentence describes the setting in depth instead of just naming it?",
-        "options": [{"text": "The story happens at a farm, and some people live there."}, {"text": "There is a barn, a yard, a house and an apple tree at the farm."}, {"text": "The farm at night is dark and stormy, with rain stinging Jonah's cheeks and mud pulling at his boots."}],
+        "options": [{"text": "The story happens at a farm in the country, and some people live there."}, {"text": "There is a barn, a yard, a house and an apple tree at the farm."}, {"text": "The farm at night is dark and stormy, with stinging rain and deep mud."}],
         "answer": 2,
         "hints": [
           "In depth means more than naming the place. Which sentence tells what it looks and feels like?",
-          "Which sentence uses details from the story, such as rain and mud?"
+          "From which sentence could you draw the scene and the weather?"
         ],
         "praise": "Right. Specific details make the reader feel like they are there."
       },

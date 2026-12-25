@@ -103,7 +103,7 @@
         "answer": 2,
         "hints": [
           "The part talks about two worlds.",
-          "Look for the words but, while, both and however. Are they showing alike and different?"
+          "Find the words but, while, both and however. What does each one do with the two worlds?"
         ],
         "praise": "Right. The author compares two worlds."
       },
@@ -127,14 +127,14 @@
         "type": "choose",
         "say": "Why does the Moon's shape seem to change? Use the cause and effect part.",
         "options": [
-          {"text": "We see different amounts of the Moon's sunlit half as it travels around Earth."},
+          {"text": "We see more or less of its sunlit half as it moves."},
           {"text": "Earth's shadow covers part of the Moon every night."},
           {"text": "The Moon grows bigger and then smaller each month."}
         ],
         "answer": 0,
         "hints": [
           "Read Why the Moon Seems to Change. What always lights up half of the Moon?",
-          "As the Moon travels around Earth, what changes: the Moon, or how much of its lit half we see?"
+          "Does the Moon itself change? Read the last sentence of that part again."
         ],
         "praise": "Yes. You followed the cause to the effect."
       },
@@ -148,8 +148,8 @@
         ],
         "answer": 1,
         "hints": [
-          "The part says the astronauts had to solve something.",
-          "Find the words problem and solution. What do they tell you?"
+          "What could go wrong for a person standing on the Moon? What did people do about it?",
+          "Does the part tell you about two worlds, about step after step in time, or about fixing something that is wrong?"
         ],
         "praise": "Right. No air and deadly temperatures were the problem, and the spacesuit was the solution."
       },

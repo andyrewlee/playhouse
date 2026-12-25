@@ -96,8 +96,8 @@
         "say": "Which one breaks the First Amendment?",
         "options": [
           { "text": "A town jails a writer for criticizing the mayor" },
-          { "text": "A dad says no shouting at dinner" },
-          { "text": "A friend won't listen to your joke" }
+          { "text": "A dad says there is no shouting at dinner" },
+          { "text": "A friend won't listen to your joke at lunch" }
         ],
         "answer": 0,
         "hints": ["Which of these people is the government?", "Look for someone punished by a government for their opinion."]
@@ -108,7 +108,7 @@
         "options": [
           { "text": "Students may do anything at school" },
           { "text": "It was quiet speech that didn't stop anyone from learning" },
-          { "text": "Most people in the city agreed with them" }
+          { "text": "Most people in the city agreed with the students" }
         ],
         "answer": 1,
         "hints": ["Did the armbands say something without words?", "The justices asked whether anyone's learning was stopped. Was it?"]

@@ -121,7 +121,7 @@
         "say": "Your cousin wrote the next part of your shared story. Which comment is kind and helpful?",
         "options": [
           {"text": "This part is boring. My part was better, so let's use more of mine."},
-          {"text": "I love the talking parrot! Could the parrot say something that gives the kids a clue?"},
+          {"text": "I love the parrot! Could it say something that gives the kids a clue?"},
           {"text": "You spelled three words wrong, and your letters are messy."}
         ],
         "answer": 1,
@@ -135,8 +135,8 @@
         "type": "choose",
         "say": "A comment shows up in your story from a name you don't know. It says, 'Click here for free game coins!' What do you do?",
         "options": [
-          {"text": "Click the link to see what it is"},
-          {"text": "Reply and ask who they are"},
+          {"text": "Click the link to see what the free coins are"},
+          {"text": "Reply and ask who they are and what they want"},
           {"text": "Don't click or reply, and tell a grown-up right away"}
         ],
         "answer": 2,

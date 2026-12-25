@@ -106,7 +106,7 @@
         "say": "Which one shows a wave making something move?",
         "options": [{ "text": "A rock sitting on a beach" }, { "text": "A leaf falling from a tree" }, { "text": "Thunder rattling a window" }],
         "answer": 2,
-        "hints": ["Sound is a kind of wave. Which one has a sound in it?", "Look for something moving because energy came to it from far away."]
+        "hints": ["Waves can go through water, along a rope and through the air.", "Look for something moving because energy came to it from far away."]
       },
       { "type": "done", "say": "You know what a wave really carries!", "offscreen": "Send a wave along a rope, a towel or a line of people. Tell someone what travels and what stays." }
     ]

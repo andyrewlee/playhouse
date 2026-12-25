@@ -96,8 +96,8 @@
           {"text": "I decided snow might not be so bad after all.", "bin": 0}
         ],
         "hints": [
-          "Words in quotation marks are spoken out loud. Which ones did Theo say?",
-          "Carrying is an action. Pounding hearts and decisions happen inside his head."
+          "Find each one in the story. Which ones have quotation marks around them there?",
+          "For each one, ask: could Bea hear it, could Bea see it, or does only Theo know it?"
         ],
         "praise": "Yes. Thoughts, words and actions all tell us about Theo."
       },
@@ -121,8 +121,8 @@
         "say": "Which details best describe the setting the morning after the storm?",
         "options": [
           {"text": "Bea wore an orange hat and was bossing everyone around."},
-          {"text": "Mom bought new boots with a price tag on one heel."},
-          {"text": "The car was a white lump, the street had disappeared and every sound was muffled."}
+          {"text": "Theo's stiff new boots still had a price tag on one heel."},
+          {"text": "The car was a white lump, and every sound was muffled."}
         ],
         "answer": 2,
         "hints": [
@@ -135,9 +135,9 @@
         "type": "choose",
         "say": "Why is the fort caving in a key event in the story?",
         "options": [
-          {"text": "It shows that Bea never knew how to build a fort."},
+          {"text": "It shows that Bea never really knew how to build a strong fort."},
           {"text": "It gives Theo a chance to be kind, and Bea starts to respect him."},
-          {"text": "It ends the building, and everyone goes inside."}
+          {"text": "It ends the building, and everyone goes inside for hot chocolate."}
         ],
         "answer": 1,
         "hints": [
@@ -157,7 +157,7 @@
         "answer": 0,
         "hints": [
           "At first Bea is the boss. Look for a moment when she follows someone else's idea.",
-          "What does Bea say to her brother after Theo's idea?"
+          "Find each line in the story and see what was said just before it. When is Bea using somebody else's idea?"
         ],
         "praise": "Yes. She repeats Theo's idea to her brother, so now she trusts him."
       },

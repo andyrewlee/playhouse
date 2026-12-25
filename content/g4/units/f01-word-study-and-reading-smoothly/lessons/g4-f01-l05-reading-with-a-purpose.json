@@ -71,14 +71,14 @@
         "say": "Which is a good purpose question for an article called Inside a Honeybee Hive?",
         "options": [{"text": "Do I like honey on my toast?"}, {"text": "How do bees in a hive work together?"}, {"text": "How do wasps build their nests?"}],
         "answer": 1,
-        "hints": ["A purpose question is something the article could answer. Which question fits the title?", "One question you could answer without reading, and one is about a different insect. Which is left?"]
+        "hints": ["A purpose question is something the article could answer. Which question fits the title?", "Could the article answer each question? Is each one about the right insect?"]
       },
       {
         "type": "choose",
         "say": "You want to know how bees make honey. Which part should you read closely?",
         "options": [{"text": "The Queen, the Workers and the Drones"}, {"text": "Dancing Directions"}, {"text": "From Flower to Honey"}],
         "answer": 2,
-        "hints": ["Skim the headings. Which one has the word honey in it?", "Honey starts as nectar from flowers. Which heading goes from flowers to honey?"]
+        "hints": ["Skim the headings. What do bees start with, and what does it turn into?", "Honey is made from something bees collect. Where do they collect it?"]
       },
       {
         "type": "sort",
@@ -116,9 +116,9 @@
       {
         "type": "choose",
         "say": "Your purpose question was: How do so many bees work together? Which sentence is the best proof?",
-        "options": [{"text": "From the outside it can look quiet, but inside it is one of the busiest places in nature."}, {"text": "Thousands of bees live together in one group, called a colony, and every bee has a job."}],
+        "options": [{"text": "From the outside it can look quiet, but inside it is one of the busiest places in nature."}, {"text": "Thousands of bees live together in one group, called a colony, and every bee has a job."}, {"text": "Pollen sticks to the tiny hairs on a bee's body, and some rubs off on the next flower she visits."}],
         "answer": 1,
-        "hints": ["Which sentence tells something about working together?", "What a hive looks like doesn't explain how the bees work. Which sentence talks about jobs?"]
+        "hints": ["Which sentence tells something about working together?", "Try answering the question out loud with each sentence. Which one really answers it?"]
       },
       {"type": "done", "say": "You can read with a purpose and prove your answer! Now let's play away from the screen.", "offscreen": "Purpose match: find a recipe, a comic and a nonfiction book at home. Say why you would read each one and how you would read it."}
     ]

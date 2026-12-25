@@ -83,16 +83,16 @@
       {
         "type": "choose",
         "say": "You drop a lump of clay. It lands with a thud and stays there. What did its energy do?",
-        "options": [{ "text": "Ran out before it landed" }, { "text": "Squashed the clay and made sound and a little heat" }, { "text": "Nothing, because clay has no energy" }],
+        "options": [{ "text": "Ran out before it landed" }, { "text": "Squashed the clay and made a sound" }, { "text": "Nothing, because clay has no energy" }],
         "answer": 1,
-        "hints": ["What does the clay look like after it lands?", "You heard a thud and you can see a flat side. Both took energy."]
+        "hints": ["What does the clay look like after it lands?", "What did you hear when it landed? What does its bottom look like?"]
       },
       {
         "type": "sort",
         "say": "What is each one made to do with energy in a crash?",
         "bins": [{ "text": "Pass it on" }, { "text": "Soak it up" }],
         "items": [
-          { "text": "a cue ball in pool", "bin": 0 },
+          { "text": "a bowling ball hitting pins", "bin": 0 },
           { "text": "foam in a bike helmet", "bin": 1 },
           { "text": "a bat hitting a baseball", "bin": 0 },
           { "text": "a crumple zone", "bin": 1 },

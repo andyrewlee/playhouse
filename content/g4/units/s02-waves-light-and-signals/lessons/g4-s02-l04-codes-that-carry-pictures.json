@@ -108,7 +108,7 @@
       {
         "type": "choose",
         "say": "After each row you also send how many squares are dark. What is that for?",
-        "options": [{ "text": "It makes the picture darker" }, { "text": "It makes sending faster" }, { "text": "It helps the receiver spot a mistake" }],
+        "options": [{ "text": "It makes the finished picture darker" }, { "text": "It makes the sending go much faster" }, { "text": "It helps the receiver spot a mistake" }],
         "answer": 2,
         "hints": ["What if the receiver counts a different number?", "If the numbers don't match, that row has something wrong in it."]
       },

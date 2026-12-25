@@ -105,14 +105,14 @@
         "type": "choose",
         "say": "Why doesn't Jada's version tell us that Marcus read the library book at home?",
         "options": [
-          {"text": "Jada saw the book but forgot to mention it."},
-          {"text": "Jada wasn't there, and a first-person narrator only knows what they see, hear and think."},
+          {"text": "Jada saw the book, but she forgot to mention it."},
+          {"text": "Jada wasn't there, so she can't tell us about it."},
           {"text": "The book isn't important, so the author left it out."}
         ],
         "answer": 1,
         "hints": [
           "Where was Marcus when he read the book? Where was Jada?",
-          "Can Jada tell us about something she didn't see?"
+          "Who is telling this version? How does she know the things she tells us?"
         ],
         "praise": "Right. A first-person narrator can only tell what they know."
       },
@@ -122,7 +122,7 @@
         "options": [
           {"text": "He didn't care about the project at all."},
           {"text": "He was tired after mixing his paints until midnight."},
-          {"text": "He was worried he had ruined everything and didn't trust himself to speak."}
+          {"text": "He was worried that he had ruined everything."}
         ],
         "answer": 2,
         "hints": [
@@ -136,7 +136,8 @@
         "say": "Which version lets you know what both Jada and Marcus are thinking?",
         "options": [
           {"text": "The third-person version"},
-          {"text": "The first-person version told by Jada"}
+          {"text": "The first-person version told by Jada"},
+          {"text": "Both versions"}
         ],
         "answer": 0,
         "hints": [
@@ -149,14 +150,14 @@
         "type": "choose",
         "say": "Jada says, I should have asked him why. Why might the author tell the story in first person?",
         "options": [
-          {"text": "So we feel Jada's anger and surprise from the inside, and learn the truth when she does."},
-          {"text": "So we know everything Marcus is thinking from the start."},
-          {"text": "So the story can have a cast of characters and stage directions."}
+          {"text": "So we share her anger, and learn the truth when she does."},
+          {"text": "So we know what Marcus is thinking right from the start."},
+          {"text": "So we can see what Marcus does at home with his paints."}
         ],
         "answer": 0,
         "hints": [
           "In first person, we only know what Jada knows. When does she find out why Marcus painted it that way?",
-          "When do we find out? Is it at the same moment?"
+          "Read the end of Version 1 again. What does Jada find out, and when do you find it out?"
         ],
         "praise": "Yes. First person lets us live inside one character and be surprised along with her."
       },

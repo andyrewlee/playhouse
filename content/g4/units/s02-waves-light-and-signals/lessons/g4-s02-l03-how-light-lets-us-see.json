@@ -93,12 +93,12 @@
           { "text": "a mirror", "bin": 1 },
           { "text": "a white wall", "bin": 1 }
         ],
-        "hints": ["Would you see it if there were no other light anywhere?", "The moon and a mirror both send back light that came from somewhere else."]
+        "hints": ["Would you see it if there were no other light anywhere?", "Moonlight reaches your eye at night. Where did that light start?"]
       },
       {
         "type": "choose",
         "say": "A toy is lit up, but a card is between it and your eye. Why can't you see the toy?",
-        "options": [{ "text": "Light from the toy can't reach your eye" }, { "text": "The toy stopped reflecting" }, { "text": "The lamp is too weak" }],
+        "options": [{ "text": "Light from the toy can't reach your eye" }, { "text": "The toy stopped reflecting any light" }, { "text": "The lamp is too weak to light the toy" }],
         "answer": 0,
         "hints": ["Is light still hitting the toy?", "The toy still bounces light. Where does that light get stopped?"]
       },

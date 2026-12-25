@@ -99,16 +99,16 @@
         ],
         "hints": [
           "Revising changes what the writing says. Editing fixes how it is written.",
-          "Capitals and spelling are editing. Adding or cutting ideas is revising."
+          "Read the story aloud in your head. Would a listener hear something new after the change?"
         ]
       },
       {
         "type": "choose",
         "say": "Which feedback from a writing partner is most helpful?",
         "options": [
-          {"text": "It's good. I liked it, and I think you're done."},
+          {"text": "It's good. I liked all of it, and I think you're already done."},
           {"text": "The part at the top goes by fast. What did you see and feel up there?"},
-          {"text": "I don't like Ferris wheels, so I'd pick another ride."}
+          {"text": "I don't like Ferris wheels, so I'd pick another ride at the fair."}
         ],
         "answer": 1,
         "hints": [

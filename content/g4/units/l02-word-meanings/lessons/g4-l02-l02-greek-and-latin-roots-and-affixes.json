@@ -98,9 +98,9 @@
       {
         "type": "choose",
         "say": "Micro means small and scope means see. Which word names a tool for seeing very small things?",
-        "options": [{"text": "thermometer"}, {"text": "telephone"}, {"text": "microscope"}],
+        "options": [{"text": "microphone"}, {"text": "telescope"}, {"text": "microscope"}],
         "answer": 2,
-        "hints": ["Which word has the part micro in it?", "Look for a word with both small and see in it."],
+        "hints": ["Which words have the part micro in them?", "The word needs two parts, one for small and one for see. Check each word for both."],
         "praise": "Yes. Micro plus scope: small plus see."
       },
       {
@@ -115,7 +115,7 @@
           {"text": "portable", "bin": 2},
           {"text": "transport", "bin": 2}
         ],
-        "hints": ["Find the root in each word: spect, vis, aud, phon or port.", "Spect and vis mean see, aud and phon are about hearing and sound, and port means carry."],
+        "hints": ["Find the root in each word: spect, vis, aud, phon or port.", "You inspect a bug with your eyes. An audio book is for your ears. What would you do with a portable game?"],
         "praise": "Nice sorting. You found the root inside each long word."
       },
       {
@@ -147,7 +147,7 @@
         "say": "Auto means self. Which word does NOT really have the root auto in it?",
         "options": [{"text": "autobiography"}, {"text": "autumn"}, {"text": "automatic"}],
         "answer": 1,
-        "hints": ["Try the meaning self in each word. Which one makes no sense?", "An autobiography is a life story you write about yourself. Does a season have anything to do with self?"],
+        "hints": ["Try the meaning self in each word. Which one makes no sense?", "Say what each word means. Is it about yourself, or about something working by itself?"],
         "praise": "Yes. Autumn only looks like auto. Always check that the meaning fits."
       },
       {"type": "done", "say": "You used Greek and Latin parts to unlock long words!", "offscreen": "Hunt for words with tele, graph, scope, port or spect on cereal boxes, signs and book covers, and explain one to your grown-up."}

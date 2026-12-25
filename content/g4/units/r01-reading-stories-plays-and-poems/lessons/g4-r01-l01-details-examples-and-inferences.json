@@ -104,14 +104,14 @@
         "type": "choose",
         "say": "Grandma Lou stops pouring and sets the coffee pot down carefully. What can you infer?",
         "options": [
-          {"text": "The coffee is too hot to drink."},
+          {"text": "The coffee is too hot, and she is afraid of spilling it."},
           {"text": "Seeing the key surprises her and stirs up strong feelings."},
-          {"text": "She wants Nora to finish the drawer faster."}
+          {"text": "She is cross that Nora has not finished the whole drawer."}
         ],
         "answer": 1,
         "hints": [
           "Think about when people suddenly stop what they are doing and go quiet.",
-          "Right after this, she asks softly where Nora found it. Does she sound upset about coffee, or moved by the key?"
+          "Right after this, she asks softly where Nora found it. What would make a person's voice go soft?"
         ],
         "praise": "Right. You put her actions together with what you know about people to infer her feelings."
       },
@@ -119,14 +119,14 @@
         "type": "choose",
         "say": "Which detail best supports the inference that the lighthouse matters a lot to Grandma Lou?",
         "options": [
-          {"text": "The town closed it when the new automatic light went in."},
-          {"text": "The lighthouse door was swollen with damp, and the key stuck."},
-          {"text": "She remembers climbing the stairs every night as a child and counting every step."}
+          {"text": "The town closed it when the new automatic light went in on the jetty."},
+          {"text": "The lighthouse door was swollen with damp, and the old brass key stuck."},
+          {"text": "At Nora's age she climbed the stairs every night and counted each step."}
         ],
         "answer": 2,
         "hints": [
           "Evidence for this inference has to be about Grandma Lou and the lighthouse.",
-          "Which detail shows a memory she has kept for many years?"
+          "Take each detail in turn. Does it tell about Grandma Lou, or only about the building?"
         ],
         "praise": "Yes. Remembering the exact number of steps shows how much those nights meant to her."
       },

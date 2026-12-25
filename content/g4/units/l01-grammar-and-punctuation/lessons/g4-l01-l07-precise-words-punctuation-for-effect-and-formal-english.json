@@ -91,23 +91,23 @@
       {
         "type": "choose",
         "say": "Which sentence gives a clearer picture?",
-        "options": [{"text": "We ate warm cinnamon pancakes with blueberries."}, {"text": "We ate some good stuff for breakfast."}],
+        "options": [{"text": "We ate warm cinnamon pancakes with blueberries."}, {"text": "We ate some good stuff for breakfast."}, {"text": "We had a really nice breakfast, and it was so good."}],
         "answer": 0,
         "hints": ["Which sentence lets you picture the food?", "Good and stuff are vague words. Which sentence uses exact words instead?"]
       },
       {
         "type": "choose",
         "say": "Which word gives the most exact meaning? The baby ___ softly in the crib.",
-        "options": [{"text": "made a noise"}, {"text": "did something"}, {"text": "whimpered"}],
+        "options": [{"text": "made a noise"}, {"text": "cried"}, {"text": "whimpered"}],
         "answer": 2,
-        "hints": ["Which choice tells you exactly what sound the baby made?", "Made a noise and did something are vague. Which one is a single exact verb?"]
+        "hints": ["Which choice tells you exactly what sound the baby made?", "Which choice tells you what the sound was like, and not only that there was one?"]
       },
       {
         "type": "choose",
         "say": "Which sentence makes the reader wait for a surprise?",
-        "options": [{"text": "I opened the box and saw... a kitten!"}, {"text": "I opened the box and saw a kitten."}],
+        "options": [{"text": "I opened the box and saw... a kitten!"}, {"text": "I opened the box and saw a kitten."}, {"text": "I opened the box and saw a kitten!"}],
         "answer": 0,
-        "hints": ["Read both aloud. In which one does your voice pause before the surprise?", "Which punctuation makes a pause: three dots or a plain period?"]
+        "hints": ["Read both aloud. In which one does your voice pause before the surprise?", "Which punctuation mark makes your voice stop and wait?"]
       },
       {
         "type": "choose",
@@ -121,12 +121,12 @@
         "say": "Sort each moment: formal English or informal talk?",
         "bins": [{"text": "Formal"}, {"text": "Informal"}],
         "items": [{"text": "Giving a report to the class", "bin": 0}, {"text": "Joking with your cousin", "bin": 1}, {"text": "Writing to a museum to ask a question", "bin": 0}, {"text": "Planning a game with friends", "bin": 1}, {"text": "Presenting a project to judges", "bin": 0}, {"text": "Chatting in a small group at lunch", "bin": 1}],
-        "hints": ["Who is listening? Friends and family, or a group or people you don't know well?", "Presenting and writing to people you don't know call for careful language. Which ones are those?"]
+        "hints": ["Who is listening? Friends and family, or a group or people you don't know well?", "Would you plan your words first, or just start talking?"]
       },
       {
         "type": "choose",
         "say": "Which is the better way to begin a talk in front of a group?",
-        "options": [{"text": "Hey guys, so like, bats are super cool."}, {"text": "Good morning. Today I will tell you about bats."}],
+        "options": [{"text": "Hey guys, so like, bats are super cool."}, {"text": "Good morning. Today I will tell you about bats."}, {"text": "Hi, um, I guess my talk is about bats and stuff."}],
         "answer": 1,
         "hints": ["Which one sounds like chatting with a friend, and which sounds like presenting?", "A presentation uses complete sentences and no fillers like so and like. Which one does that?"]
       },

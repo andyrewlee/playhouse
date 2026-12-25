@@ -88,7 +88,7 @@
       {
         "type": "choose",
         "say": "Which introduction introduces the topic clearly and tells what the reader will learn?",
-        "options": [{"text": "Bees. This is my report, and bees are what I am going to write about in it."}, {"text": "I got stung by a bee once, and it hurt a lot. I cried, and my brother got me some ice."}, {"text": "Honeybees are insects that live together in large groups and make honey. You will learn how a colony works, what bees do all day and why they matter."}],
+        "options": [{"text": "Bees. This is my report, and bees are what I am going to write about in it. I hope you like my report on bees."}, {"text": "I got stung by a bee once, and it hurt a lot. I cried, and my brother ran to the kitchen and got me some ice."}, {"text": "Honeybees are insects that live in large groups. You will learn how they live, what they do and why they matter."}],
         "answer": 2,
         "hints": [
           "Which one tells a new reader what a honeybee is?",
@@ -108,7 +108,7 @@
         ],
         "hints": [
           "Is the fact about the inside of the hive, or about how bees help plants and people?",
-          "Honeycomb and the queen are in the hive. Pollen and apples are about helping plants."
+          "If a reader wanted that fact, which heading would they look under?"
         ]
       },
       {
@@ -129,29 +129,29 @@
         "answer": 0,
         "hints": [
           "Read each sentence and ask: is it about a kind of bee?",
-          "Two sentences name a kind of bee. Which one is about food instead?"
+          "Say in a word or two what each sentence is about. Which one doesn't match the others?"
         ],
         "praise": "Yes. Making honey is a different main idea, so it belongs in another paragraph."
       },
       {
         "type": "choose",
         "say": "Which illustration would help a reader most in the section Life in the Hive?",
-        "options": [{"text": "A labeled drawing of honeycomb, with honey in some cells and eggs in others"}, {"text": "A drawing of a flower with no labels"}, {"text": "A map of the places where apples and cherries grow"}],
+        "options": [{"text": "A drawing of honeycomb with the honey and the eggs labeled"}, {"text": "A drawing of a flower with the petals and the stem labeled"}, {"text": "A map of the places where apples and cherries are grown"}],
         "answer": 0,
         "hints": [
           "Which picture shows something from inside the hive?",
-          "Which picture has labels that teach the reader something new?"
+          "What does the section Life in the Hive teach about?"
         ],
         "praise": "Right. It shows what's inside the hive, and the labels teach."
       },
       {
         "type": "choose",
         "say": "Which multimedia would best help a reader understand the waggle dance?",
-        "options": [{"text": "A recording of bees buzzing"}, {"text": "A photo of a bee on a flower"}, {"text": "A short video of bees doing the waggle dance"}],
+        "options": [{"text": "A recording of the buzzing sound a dancing bee makes"}, {"text": "A photo of a bee in the middle of its waggle dance"}, {"text": "A short video of a bee dancing on the honeycomb"}],
         "answer": 2,
         "hints": [
           "The waggle dance is a way of moving. What kind of media shows movement?",
-          "Which choice is about the dance itself?"
+          "From which one could a reader copy the dance?"
         ],
         "praise": "Yes. A dance is easier to understand when you can watch it move."
       },

@@ -126,8 +126,8 @@
         "type": "choose",
         "say": "What was true on July 5, 1776?",
         "options": [
-          { "text": "The war was over" },
-          { "text": "Everyone in America was free" },
+          { "text": "The war was over, and the colonies had won" },
+          { "text": "Everyone in America was free from that day on" },
           { "text": "Independence was declared, but not yet won" }
         ],
         "answer": 2,

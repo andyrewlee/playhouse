@@ -106,7 +106,7 @@
         "say": "Sort the words: relative pronoun or relative adverb?",
         "bins": [{"text": "Relative pronoun"}, {"text": "Relative adverb"}],
         "items": [{"text": "who", "bin": 0}, {"text": "where", "bin": 1}, {"text": "which", "bin": 0}, {"text": "when", "bin": 1}, {"text": "whose", "bin": 0}, {"text": "why", "bin": 1}, {"text": "that", "bin": 0}],
-        "hints": ["The adverbs tell about a place, a time or a reason. Which words do that?", "There are only three relative adverbs, and they all start with wh. Which three tell where, when and why?"]
+        "hints": ["The adverbs tell about a place, a time or a reason. Which words do that?", "There are only three relative adverbs: one for a place, one for a time and one for a reason."]
       },
       {
         "type": "choose",
@@ -118,23 +118,23 @@
       {
         "type": "choose",
         "say": "Which word fits? The coach, to ___ we gave the card, smiled.",
-        "options": [{"text": "who"}, {"text": "whom"}],
+        "options": [{"text": "who"}, {"text": "whom"}, {"text": "whose"}],
         "answer": 1,
         "hints": ["Try the he or him test: we gave the card to he, or to him?", "When him fits, which form do we use?"]
       },
       {
         "type": "choose",
         "say": "Which one combines these sentences correctly? I read a book. It was about volcanoes.",
-        "options": [{"text": "I read a book who was about volcanoes."}, {"text": "I read a book that was about volcanoes."}, {"text": "I read a book where was about volcanoes."}],
+        "options": [{"text": "I read a book who was about volcanoes."}, {"text": "I read a book that was about volcanoes."}, {"text": "I read a book it was about volcanoes."}],
         "answer": 1,
-        "hints": ["A book is a thing. Which words can we use for things?", "Who is for people and where is for places. Which choice is left?"]
+        "hints": ["A book is a thing. Which words can we use for things?", "Read each one aloud. Which joining word can stand for a thing, and which choice has none at all?"]
       },
       {
         "type": "choose",
         "say": "Which word fits? Nobody knows the reason ___ the cat hid under the bed.",
         "options": [{"text": "why"}, {"text": "where"}, {"text": "whose"}],
         "answer": 0,
-        "hints": ["The sentence talks about a reason. Which word goes with a reason?", "Where is for a place and whose is for belonging. What is left?"]
+        "hints": ["The sentence talks about a reason. Which word goes with a reason?", "Try three starts: the place ___, the girl ___ hat blew off, the reason ___. Which word belongs in each?"]
       },
       {"type": "done", "say": "You used relative words to pack more information into one sentence.", "offscreen": "Describe someone in your family in one sentence with who and one sentence with whose."}
     ]

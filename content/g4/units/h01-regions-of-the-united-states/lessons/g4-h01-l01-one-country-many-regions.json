@@ -79,9 +79,9 @@
       {
         "type": "choose",
         "say": "You want to know which towns are near the ocean. Which map helps most?",
-        "options": [{ "text": "a map of one street" }, { "text": "a map of one park" }, { "text": "a map of the state" }],
+        "options": [{ "text": "a map of one street" }, { "text": "a map of the whole world" }, { "text": "a map of the state" }],
         "answer": 2,
-        "hints": ["Which map would show both the coast and the towns?", "You need to see a large area, not small details."]
+        "hints": ["Which map would show both the coast and the towns?", "On which map could you read the names of small towns and see the coast, too?"]
       },
       {
         "type": "sort",

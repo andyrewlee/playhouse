@@ -98,14 +98,14 @@
         "say": "Is each one an idiom or a proverb? Sort them.",
         "bins": [{"text": "Idiom: a phrase with a hidden meaning"}, {"text": "Proverb: a saying that gives advice"}],
         "items": [
-          {"text": "break the ice", "bin": 0},
+          {"text": "Break the ice.", "bin": 0},
           {"text": "Practice makes perfect.", "bin": 1},
-          {"text": "a piece of cake", "bin": 0},
+          {"text": "A piece of cake.", "bin": 0},
           {"text": "Look before you leap.", "bin": 1},
-          {"text": "hold your horses", "bin": 0},
+          {"text": "Cost an arm and a leg.", "bin": 0},
           {"text": "Don't judge a book by its cover.", "bin": 1}
         ],
-        "hints": ["Proverbs are whole sayings that tell you what to do or what is true.", "Does it give advice you could follow, or is it a phrase that means something like easy or wait?"],
+        "hints": ["Proverbs are whole sayings that tell you what to do or what is true.", "Could you follow it as advice, or is it a phrase that means something like easy or expensive?"],
         "praise": "Great sorting. You can tell a phrase with a hidden meaning from a saying with advice."
       },
       {
@@ -119,7 +119,7 @@
       {
         "type": "choose",
         "say": "Don't count your chickens before they hatch. When would someone say this?",
-        "options": [{"text": "when a friend plans how to spend lemonade money before the stand has even opened"}, {"text": "when someone is buying a dozen eggs at the store and one is cracked"}, {"text": "when a farmer is feeding the hens early in the morning"}],
+        "options": [{"text": "when a friend spends lemonade money before the stand has opened"}, {"text": "when someone buys a dozen eggs at the store and one is cracked"}, {"text": "when a farmer is feeding the hens early in the morning"}],
         "answer": 0,
         "hints": ["The proverb isn't really about chickens. It's about counting on something before it happens.", "Which friend is counting on something that hasn't happened yet?"],
         "praise": "Right. Don't count on something until it really happens."
@@ -127,9 +127,9 @@
       {
         "type": "choose",
         "say": "Grandma said, 'Many hands make light work,' and the whole family helped clear the table. What does she mean?",
-        "options": [{"text": "the dishes are not heavy"}, {"text": "a job is easier when lots of people help"}, {"text": "wash your hands before dinner"}],
+        "options": [{"text": "the dishes are not heavy"}, {"text": "a job is easier with many helpers"}, {"text": "wash your hands before dinner"}],
         "answer": 1,
-        "hints": ["What did the whole family do after she said it?", "Light here means easy. What makes a job easy?"],
+        "hints": ["What did the whole family do after she said it?", "Clearing a big table alone takes a long time. What changed when everybody came?"],
         "praise": "Yes. With many helpers, the job feels easy."
       },
       {

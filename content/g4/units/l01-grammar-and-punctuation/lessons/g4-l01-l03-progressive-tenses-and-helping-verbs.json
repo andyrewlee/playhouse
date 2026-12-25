@@ -96,7 +96,7 @@
       {
         "type": "choose",
         "say": "Which one fits? At this time tomorrow, we ___ on an airplane.",
-        "options": [{"text": "were flying"}, {"text": "are flew"}, {"text": "will be flying"}],
+        "options": [{"text": "were flying"}, {"text": "have been flying"}, {"text": "will be flying"}],
         "answer": 2,
         "hints": ["Tomorrow means past, present or future?", "Which choice uses will be with the -ing verb?"]
       },
@@ -110,7 +110,7 @@
       {
         "type": "choose",
         "say": "Which one is written correctly?",
-        "options": [{"text": "She was ride her bike."}, {"text": "She riding her bike."}, {"text": "She was riding her bike."}],
+        "options": [{"text": "She was ride her bike."}, {"text": "She riding her bike."}, {"text": "She was riding her bike."}, {"text": "She was rideing her bike."}],
         "answer": 2,
         "hints": ["A progressive verb needs two parts. Which ones have a helping verb and an -ing verb?", "Ride ends in e. What happens to the e when we add -ing?"]
       },
@@ -124,7 +124,7 @@
       {
         "type": "choose",
         "say": "Which helping verb fits? Dad says we ___ stay up late tonight. We have his permission.",
-        "options": [{"text": "may"}, {"text": "must"}],
+        "options": [{"text": "may"}, {"text": "must"}, {"text": "should"}],
         "answer": 0,
         "hints": ["Does permission mean you have to, or that you are allowed to?", "Which helping verb means allowed to?"]
       },

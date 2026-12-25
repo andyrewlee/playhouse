@@ -80,7 +80,7 @@
       {
         "type": "choose",
         "say": "Which is the best opening for a report to the family about beavers?",
-        "options": [{"text": "So, um, this is my report, and it's about beavers, I guess."}, {"text": "Have you ever seen a tree stump chewed into a point? Today I will tell you how beavers live, from their bodies to their homes."}, {"text": "Beavers eat the bark of trees, and they also eat leaves, twigs and water plants."}],
+        "options": [{"text": "So, um, this is my report, and it's about beavers, I guess, so here it is."}, {"text": "Have you ever seen a tree chewed to a point? Today I will tell you how beavers live."}, {"text": "Beavers eat the bark of trees, and they also eat leaves, twigs and water plants."}],
         "answer": 1,
         "hints": [
           "A good opening catches the listener's interest and names the topic. Which one does both?",
@@ -106,22 +106,22 @@
       {
         "type": "choose",
         "say": "Your main idea is that a lodge keeps beavers safe because its doors are underwater. Which visual helps most?",
-        "options": [{"text": "A sticker of a smiling cartoon beaver holding a stick"}, {"text": "A photo of the whole pond, taken from far away"}, {"text": "A labeled drawing of a lodge, cut in half to show the dry room and the underwater doors"}],
+        "options": [{"text": "A sticker of a smiling cartoon beaver holding a stick"}, {"text": "A photo of the whole pond, taken from far away"}, {"text": "A drawing of a lodge cut in half, with its doors labeled"}],
         "answer": 2,
         "hints": [
           "A helpful visual shows something about the main idea that is hard to picture from words alone.",
-          "Which visual shows where the doors are?"
+          "What would be hard for listeners to imagine from your words alone?"
         ],
         "praise": "Right. The diagram shows what words can't, so it develops your main idea."
       },
       {
         "type": "choose",
         "say": "You could add one audio recording to your beaver report. Which one would help a main idea?",
-        "options": [{"text": "A short interview with Grandpa telling what he saw when he watched beavers build a dam"}, {"text": "Your favorite song, playing the whole time"}, {"text": "A recording of you saying your full name and home address"}],
+        "options": [{"text": "A short interview with Grandpa, who watched beavers build"}, {"text": "Your favorite song, playing softly during the whole report"}, {"text": "A recording of you saying your full name and home address"}],
         "answer": 0,
         "hints": [
           "Which recording is about beavers and adds something your talk doesn't?",
-          "A song distracts, and your address is private information that never goes in a recording. Which one helps?"
+          "What would the listeners learn from each one? Is each one safe to share?"
         ],
         "praise": "Yes. A real eyewitness adds to your main idea about building, and it keeps private information out."
       },
@@ -139,17 +139,17 @@
         ],
         "hints": [
           "Are you presenting ideas to an audience, or chatting with people close to you?",
-          "Presentations, speeches and recorded reports are formal. Chats, jokes and small-group talk can be informal."
+          "Would you plan and practice your words first, or just talk?"
         ]
       },
       {
         "type": "choose",
         "say": "Which sentence uses formal English for a presentation?",
-        "options": [{"text": "Beavers are, like, super good at building stuff."}, {"text": "Beavers are skilled builders who make dams out of sticks, mud and stones."}, {"text": "Beavers build stuff, it's awesome."}],
+        "options": [{"text": "Beavers are, like, super good at building stuff out of sticks and mud."}, {"text": "Beavers are skilled builders who make dams out of sticks, mud and stones."}, {"text": "Beavers build all kinds of stuff in the pond, and it's totally awesome."}],
         "answer": 1,
         "hints": [
           "Formal English uses complete sentences and careful words, with no slang.",
-          "Which sentence leaves out words like like, super, stuff and awesome?"
+          "Which one would sound right coming from a museum guide?"
         ],
         "praise": "Right. Careful words and a complete sentence make it formal."
       },

@@ -83,7 +83,7 @@
       {
         "type": "choose",
         "say": "Which introduction gives a new reader enough to understand the topic?",
-        "options": [{"text": "Trees are good. I think we need them because they are so good, and everyone should like them as much as I do."}, {"text": "Our block on Maple Street has only two small trees, and in July the sidewalk is too hot to walk on. The town should plant more trees here."}, {"text": "I like trees and I like my dog. My dog likes trees too, and we go for a walk every day."}],
+        "options": [{"text": "Trees are good. I think we need them because they are so good, and everyone should like them as much as I do."}, {"text": "Our block on Maple Street has two small trees, and the July sidewalk is too hot to walk on. We need more trees."}, {"text": "I like trees and I like my dog. My dog likes trees too, and we go for a long walk together every single day."}],
         "answer": 1,
         "hints": [
           "Pretend you have never been to Maple Street. Which one tells you where and what the problem is?",
@@ -94,11 +94,11 @@
       {
         "type": "choose",
         "say": "Which sentence states Jordan's opinion clearly?",
-        "options": [{"text": "Maple Street is close to the highway."}, {"text": "Some trees lose their leaves in the fall."}, {"text": "The town should plant more trees on Maple Street."}],
+        "options": [{"text": "Maple Street has only two trees on the whole block."}, {"text": "The leaves of a tree can trap some dust from the air."}, {"text": "The town should plant more trees on Maple Street."}],
         "answer": 2,
         "hints": [
           "An opinion is something a person could disagree with. Which sentence could someone argue about?",
-          "Which sentence says what should happen?"
+          "Which one is Jordan asking the town council to agree with?"
         ],
         "praise": "Right. Someone could disagree with it, and it tells the reader exactly what Jordan wants."
       },
@@ -114,7 +114,7 @@
         ],
         "hints": [
           "Read the idea, then ask: is this about heat, or about animals?",
-          "Shade and air conditioning are about heat. Nests and beetles are about animals."
+          "What does a big tree do on a hot day? Who might move into it?"
         ]
       },
       {
@@ -146,13 +146,13 @@
       {
         "type": "choose",
         "say": "Which introduction introduces a story clearly for someone who has never read it?",
-        "options": [{"text": "This book is good and you should read it. My friend read it, my cousin read it, and they both told me that it was good too."}, {"text": "I read this book last week, and I finished it in two days. It was so good."}, {"text": "In the story Rosa and the River Robot, a girl builds a robot to clean up her town's river. I think it is the best book on my shelf because it is funny, it is exciting and it made me want to build things."}],
+        "options": [{"text": "This book is good and you should read it. My friend read it, my cousin read it, and they both told me it was good too."}, {"text": "I read this book last week, and I finished it in only two days. It was so good that I told everyone in my family."}, {"text": "In Rosa and the River Robot, a girl builds a robot to clean a river. It is my favorite book because it is funny and exciting."}],
         "answer": 2,
         "hints": [
           "Which one tells you the title and what the story is about?",
           "Which one also gives an opinion and previews the reasons?"
         ],
-        "praise": "Right! It names the story, tells what it's about, gives an opinion and previews three reasons."
+        "praise": "Right! It names the story, tells what it's about, gives an opinion and previews the reasons."
       },
       {
         "type": "done",

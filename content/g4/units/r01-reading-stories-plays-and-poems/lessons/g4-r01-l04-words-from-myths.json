@@ -119,7 +119,7 @@
         "options": [
           {"text": "He found a box full of feathers."},
           {"text": "His idea let loose a whole string of problems at once."},
-          {"text": "He opened a box he was told to keep shut."}
+          {"text": "He opened a box he had been told to keep shut."}
         ],
         "answer": 1,
         "hints": [
@@ -132,14 +132,14 @@
         "type": "choose",
         "say": "Rosa seemed to have the Midas touch. Which sentence shows what that means in this story?",
         "options": [
-          {"text": "She told Gabe to pace himself."},
-          {"text": "She picked a feather out of her hair."},
+          {"text": "She told Gabe to pace himself on the stairs."},
+          {"text": "She said Gabe had opened a Pandora's box."},
           {"text": "Everything she lifted got where it was going."}
         ],
         "answer": 2,
         "hints": [
-          "In the myth, everything Midas touched turned to gold. In the story, does Rosa make things turn to gold, or turn out well?",
-          "Look for the sentence right after the Midas touch that tells what happened to everything she carried."
+          "In the myth, everything Midas touched turned to gold. What would be like that on a moving day?",
+          "Find the words Midas touch in the story, and read the sentence right after them."
         ],
         "praise": "Right. In the story the phrase means everything she tries works out."
       },

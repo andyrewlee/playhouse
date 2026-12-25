@@ -88,7 +88,7 @@
         "answer": 0,
         "hints": [
           "An aspect is one part of the same topic. Which list stays on beavers and has different parts?",
-          "One list only puts a new describing word on beavers, and one jumps to other animals. Which list has four different parts of a beaver's life?"
+          "Take the words on each list one at a time. Is each one a part of a beaver's life?"
         ],
         "praise": "Yes! Each aspect is a different part of the same topic, so together they build a full picture."
       },
@@ -112,29 +112,29 @@
       {
         "type": "choose",
         "say": "The source says: A beaver can stay underwater for up to about 15 minutes before it needs a breath. Which is the best brief note in your own words?",
-        "options": [{"text": "A beaver can stay underwater for up to about 15 minutes before it needs a breath."}, {"text": "underwater up to 15 min, then breathes"}, {"text": "beavers swim"}],
+        "options": [{"text": "A beaver can stay underwater for up to about 15 minutes before it needs a breath."}, {"text": "underwater up to 15 min, then breathes"}, {"text": "beavers swim and breathe air"}],
         "answer": 1,
         "hints": [
           "A good note is short and keeps the fact. Which one is shorter than the sentence but still has the number?",
-          "One copies every word, and one loses the fact. Which one keeps the fact in a few words of your own?"
+          "From which note could you tell someone the whole fact tomorrow, in your own words?"
         ],
         "praise": "Right. A few key words in your own words keep the fact and keep the writing yours."
       },
       {
         "type": "choose",
-        "say": "Your aspects are body, homes and food. Which aspect does this note belong to: branches stored in pond mud for winter meals?",
+        "say": "Your aspects are body, homes and food. Which aspect does this note belong to: branches pushed into pond mud in the fall?",
         "options": [{"text": "Body"}, {"text": "Homes"}, {"text": "Food"}],
         "answer": 2,
         "hints": [
-          "What are the branches for? Read the last two words of the note again.",
-          "The branches are stored in the pond, but what are they used for in winter?"
+          "Why do beavers do that? Find the part about the fall in Pond Builders.",
+          "What do the beavers do with the branches when the pond is frozen?"
         ],
         "praise": "Yes. The note mentions the pond, but it answers a question about food."
       },
       {
         "type": "choose",
         "say": "You are searching for beaver facts with a grown-up. A page says: Enter your name, age and school to unlock more facts. What should you do?",
-        "options": [{"text": "Fill it in, because it is only for facts."}, {"text": "Stop, don't type anything, and find another source with your grown-up."}, {"text": "Fill in a friend's name instead."}],
+        "options": [{"text": "Fill it in, because it is only for beaver facts."}, {"text": "Stop typing, and find another source with your grown-up."}, {"text": "Fill in the name, age and school of a friend instead."}],
         "answer": 1,
         "hints": [
           "Your name, age and school are private information. Should a website get them just to show you facts?",
