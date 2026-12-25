@@ -65,7 +65,7 @@ Tess laughed and pulled. I pulled back. Squeak! went my squeaky bone under the b
 
 **Say:** "'My name is Tess.' So who is the I in this part?"
 
-**Your child:** "Tess." They stick the Tess note beside Part 1. Some children say "You are, you're reading it." Say, "I'm reading it out loud, but whose words are these? Who says 'My name is'?"
+**Your child:** "Tess." They stick the Tess note beside Part 1. Some children say "You are, you're reading it." Say, "I'm reading it out loud, but whose words are these? Who says 'My name is'?" If they say "the writer," say, "Yes, a writer made it up. Who is the writer pretending to be here?"
 
 ### Step 3. Highlight: whose words are in the quotation marks? (4 min)
 

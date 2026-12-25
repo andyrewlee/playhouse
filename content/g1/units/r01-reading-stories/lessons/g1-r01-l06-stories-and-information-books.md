@@ -86,7 +86,7 @@ Many frogs eat insects. A frog catches an insect with its long, sticky tongue.
 
 **Say:** "Which one has a character with a name? A problem and an ending? Things that couldn't really happen? True facts? Headings? Which one can you jump around in?"
 
-**Your child:** Fills in: the story has a named character, a problem, an ending and made-up things like a talking frog; the information text has true facts, headings and parts you can read in any order. A common slip is "Frogs is a story, because it's about frogs too." Ask, "Is there one frog with a name and a problem? Or facts about all frogs?"
+**Your child:** Fills in: the story has a named character, a problem, an ending and made-up things like a talking frog; the information text has true facts, headings and parts you can read in any order. A common slip is "Frogs is a story, because it's about frogs too." Ask, "Is there one frog with a name and a problem? Or facts about all frogs?" A child who knows chapter books may say stories have headings too. They do: chapter titles. Ask, "Could you read chapter 5 first and still follow it?"
 
 ### Step 5. Sort: the real pile, then check the guess (5 min)
 

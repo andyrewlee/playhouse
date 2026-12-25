@@ -119,7 +119,7 @@ Reread the story together, taking turns by paragraph (or you read a sentence and
 5. The bottom was only one block wide. A tall tower needs a strong, wide bottom.
 6. He puts four big blocks on the bottom and builds slowly and carefully.
 7. The tower is taller than Sam, and he wants to build one taller than June next time.
-8. No. Building fast is what made the tower crash. The lesson is don't give up; if something doesn't work, try a new way.
+8. No. Building fast is what made the tower crash. The lesson is don't give up; if something doesn't work, try a new way. "Take your time" and "Let someone help" are right too, if your child can show the part that proves it.
 9. Answers vary. It should include the crash, June's help, the wide bottom and the tall tower, in order.
 10. Answers vary.
 

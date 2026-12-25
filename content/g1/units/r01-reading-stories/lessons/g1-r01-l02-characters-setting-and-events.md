@@ -85,7 +85,7 @@ These are on the first printed sheet.
 
 **Say:** "Is Biscuit a character, a place, or something that happened? Where does 'Sunday' go?"
 
-**Your child:** The most common slip is putting "the fort" under Setting and leaving the living room out. Say, "The fort is something they built. That's an event. Where were they when they built it?" Another slip is an empty When box. Ask, "What day was it? What was the weather doing?"
+**Your child:** The most common slip is putting "the fort" under Setting and leaving the living room out. Say, "The fort is something they built. That's an event. Where were they when they built it?" If they say "But then they're in it," they're right: for the middle of the story the fort is where they are, so it can have a note on Setting too, next to the living room. Another slip is an empty When box. Ask, "What day was it? What was the weather doing?"
 
 ### Step 4. Prove it: one word and one reason for each character (4 min)
 
@@ -160,7 +160,7 @@ Your child is the robot, and the robot may only say what its camera sees, not wh
 ## Common mistakes and fixes
 
 - **Naming the setting as a place only ("home") and leaving out when.** The split Setting sheet fixes this: an empty When box is easy to see. Ask "What day? What weather?"
-- **Calling the fort the setting.** Ask "Was the fort there when the story started?" The fort is something they built, so it is an event; the living room is where it happened.
+- **Naming only the fort as the setting.** Ask "Was the fort there when the story started?" Building it is an event, and the living room is where that happened. Once they crawl in, the fort is part of the setting too.
 - **A describing word with no proof, or a vague one ("nice").** Ask "What did they do or say that shows it?" and look back together. Offer two exact words to pick from.
 - **Skipping the pictures, as if they only repeat the words.** Cover the words on a page and ask "What can you learn from the picture alone?" The soccer ball tells you what Leo wanted; the words never say "soccer".
 
