@@ -224,6 +224,13 @@ const clock = (all: number): string => {
 	const t = (((all - 60) % 720) + 720) % 720
 	return `${Math.floor(t / 60) + 1}:${String(t % 60).padStart(2, "0")}`
 }
+/** √v to the nearest tenth, by squaring the halfway marks; a root that is whole needs no rounding. */
+const tenthRoot = (v: R): R => {
+	let k = 0
+	while (new R(2 * k + 1, 20).power(2).cmp(v) < 0) k++
+	need(k % 10 !== 0, "a whole root, asked for in tenths")
+	return new R(k, 10)
+}
 const slope = (x: R, y: R, z: R, w: R) => w.minus(y).over(z.minus(x))
 const through = (x: R, y: R, z: R, w: R): Solved => {
 	const m = slope(x, y, z, w)
@@ -470,6 +477,9 @@ const STORIES: readonly (readonly [RegExp, Rule])[] = [
 	[/^A triangle has two equal angles/, (a) => new R(180).minus(a!).over(2)],
 	[/^An exterior angle/, less],
 	[/Is it a right triangle/, (...n) => { const [a, b, c] = n.sort((x, y) => x.cmp(y)) as [R, R, R]; triangle(a, b, c); return a.power(2).plus(b.power(2)).is(c.power(2)) ? "yes" : "no" }],
+	[/^A right triangle has legs .* nearest tenth/, (a, b) => tenthRoot(a!.power(2).plus(b!.power(2)))],
+	[/^A right triangle has a hypotenuse .* nearest tenth/, (c, a) => tenthRoot(c!.power(2).minus(a!.power(2)))],
+	[/^What is the distance between .* nearest tenth/, (a, b, c, d) => tenthRoot(a!.minus(c!).power(2).plus(b!.minus(d!).power(2)))],
 	[/^A right triangle has legs/, (a, b) => a!.power(2).plus(b!.power(2)).root(2)],
 	[/^A right triangle has a hypotenuse/, (c, a) => c!.power(2).minus(a!.power(2)).root(2)],
 	[/^What is the distance between \(/, (a, b, c, d) => a!.minus(c!).power(2).plus(b!.minus(d!).power(2)).root(2)],

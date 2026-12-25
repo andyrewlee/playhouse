@@ -50,6 +50,13 @@ const triple = (r: Dice, step: Step): readonly [number, number, number] => {
 	return r.coin() ? [a * k, b * k, c * k] : [b * k, a * k, c * k]
 }
 
+/** √n in tenths, rounded. A whole number under the root is never exactly halfway between two tenths. */
+const rootTenths = (n: number): number => Math.round(Math.sqrt(n) * 10)
+const TENTH = "Round to the nearest tenth."
+/** Two whole sides whose third side, √n, is not whole, even after rounding. */
+const unevenSides = (roll: () => readonly [number, number, number], r: Dice) =>
+	r.until(roll, ([, , n]) => rootTenths(n) % 10 !== 0)
+
 const bothSides = (r: Dice, step: Step, turn: number): FreshProblem => {
 	const v = r.pick(LETTERS)
 	const x = step === 1 ? r.int(1, 10) : int(r, 12)
@@ -619,30 +626,74 @@ export const GRADE8 = [
 		"g8-m10-l03",
 		(r, step, turn) => {
 			const [a, b, c] = triple(r, step)
-			return story(r, turn, [
+			const whole = [
 				() => num(`A right triangle has legs of ${a} and ${b}. How long is the hypotenuse?`, c),
 				() =>
 					num(
 						`A right triangle has a hypotenuse of ${c} and one leg of ${a}. How long is the other leg?`,
 						b,
 					),
+			]
+			if (step < 3) return story(r, turn, whole)
+			return story(r, turn, [
+				whole[0]!,
+				() => {
+					const [long, leg, n] = unevenSides(() => {
+						const long = r.int(4, 20)
+						const leg = r.int(2, long - 1)
+						return [long, leg, long ** 2 - leg ** 2]
+					}, r)
+					return num(
+						`A right triangle has a hypotenuse of ${long} and one leg of ${leg}. How long is the other leg? ${TENTH}`,
+						q(rootTenths(n), 10),
+					)
+				},
+				() => {
+					const [one, two, n] = unevenSides(() => {
+						const [one, two] = [r.int(2, 15), r.int(2, 15)]
+						return [one, two, one ** 2 + two ** 2]
+					}, r)
+					return num(
+						`A right triangle has legs of ${one} and ${two}. How long is the hypotenuse? ${TENTH}`,
+						q(rootTenths(n), 10),
+					)
+				},
+				whole[1]!,
 			])
 		},
 	),
-	skill("g8-point-distance", "Distance between two points", "8.G.B.8", "g8-m10-l05", (r, step) => {
-		const [a, b, c] = r.until(
-			() => triple(r, step),
-			([, , c]) => c <= by(step, 15, 26, 41),
-		)
-		const [x, y] = step === 1 ? [r.int(0, 6), r.int(0, 6)] : [r.int(-12, 6), r.int(-12, 6)]
-		const [p, s] = [
-			step === 1 ? a : a * (r.coin() ? 1 : -1),
-			step === 1 ? b : b * (r.coin() ? 1 : -1),
-		]
-		return num(`What is the distance between ${at(x, y)} and ${at(x + p, y + s)}?`, c, {
-			unit: "units",
-		})
-	}),
+	skill(
+		"g8-point-distance",
+		"Distance between two points",
+		"8.G.B.8",
+		"g8-m10-l05",
+		(r, step, turn) => {
+			if (step === 3 && turn % 2 === 1) {
+				const [across, up, n] = unevenSides(() => {
+					const [across, up] = [int(r, 12), int(r, 12)]
+					return [across, up, across ** 2 + up ** 2]
+				}, r)
+				const [x, y] = [r.int(-8, 8), r.int(-8, 8)]
+				return num(
+					`What is the distance between ${at(x, y)} and ${at(x + across, y + up)}? ${TENTH}`,
+					q(rootTenths(n), 10),
+					{ unit: "units" },
+				)
+			}
+			const [a, b, c] = r.until(
+				() => triple(r, step),
+				([, , c]) => c <= by(step, 15, 26, 41),
+			)
+			const [x, y] = step === 1 ? [r.int(0, 6), r.int(0, 6)] : [r.int(-12, 6), r.int(-12, 6)]
+			const [p, s] = [
+				step === 1 ? a : a * (r.coin() ? 1 : -1),
+				step === 1 ? b : b * (r.coin() ? 1 : -1),
+			]
+			return num(`What is the distance between ${at(x, y)} and ${at(x + p, y + s)}?`, c, {
+				unit: "units",
+			})
+		},
+	),
 	skill("g8-cylinders", "Volume of cylinders", "8.G.C.9", "g8-m11-l01", solid("cylinder")),
 	skill("g8-cones", "Volume of cones", "8.G.C.9", "g8-m11-l02", solid("cone")),
 	skill("g8-spheres", "Volume of spheres", "8.G.C.9", "g8-m11-l03", (r, step, turn) => {
