@@ -95,7 +95,7 @@ Under the menu, the page says: "Welcome to Pet Care! Tap a choice on the menu to
 
 **Do:** Set the timer for 30 seconds per question. Your child goes contents, page number, heading, sentence, and puts a finger on the answer before the beep.
 
-**Say:** "How can you help a dog with tangles? Go! What does a vet listen to? Go! What game can you play with a dog? Go!"
+**Say:** "How can you help a dog with tangles? Go! What does a vet look at? Go! What game can you play with a dog? Go!"
 
 **Your child:** Finds Grooming, Visiting the Vet and Exercise. The common slip is choosing a heading by one word in the question, like Food and Water for "What does a vet look at?" because teeth eat food. Ask "Is that part mostly about vets? Read the heading again."
 

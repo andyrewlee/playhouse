@@ -78,7 +78,7 @@ These pictures show a monarch butterfly, one kind of butterfly.
 
 **Say:** "Where did this fact come from? How do you know? Check before you stick it."
 
-**Your child:** Usually puts colors and looks on Pictures and changes over time on Words. The common slip is putting everything on Words "because you read it to me." Turn the pictures over and reread the stripes sentence: "Did you hear stripes?" When they reach "The caterpillar eats leaves", let them discover it fits both. That note goes in the gap.
+**Your child:** Usually puts colors and looks on Pictures and changes over time on Words. The common slip is putting everything on Words "because you read it to me." Turn the pictures over and reread the paragraph about the caterpillar: "Did you hear stripes?" When they reach "The caterpillar eats leaves", let them discover it fits both. That note goes in the gap.
 
 ### Step 5. Describe: one fact from each (4 min)
 

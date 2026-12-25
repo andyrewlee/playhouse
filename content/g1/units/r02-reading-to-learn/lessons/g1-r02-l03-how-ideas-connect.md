@@ -13,7 +13,7 @@ Facts stick when you see how they link. Knowing that bees carry pollen is one fa
 About 10 minutes.
 
 - Copy or print From Seed to Pumpkin (below) in large type.
-- Draw one quick picture on each of 6 index cards: a flat seed, a little sprout, a vine with big leaves, a yellow flower, a small green pumpkin, a big orange pumpkin. Scribbles are fine. Keep a 7th card blank.
+- Draw one quick picture on each of 6 index cards: a flat seed, a little sprout, a vine with big leaves, a yellow flower, a small green pumpkin, a big orange pumpkin. Scribbles are fine. Keep a 7th card blank, and an 8th for the computer science twist.
 - Cut a piece of yarn about as long as your arm into 6 short pieces.
 - If you have one, set out a real seed from an apple, a squash or a pumpkin.
 
