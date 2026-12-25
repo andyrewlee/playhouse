@@ -77,7 +77,7 @@ About 10 minutes.
 
 **Say:** "What do the rules let Congress do? Show me the words."
 
-**Your child:** Finds that problem 4 is already solved, one state one vote, and that 5 works because the states agree. "So when does this government work, and when does it break?"
+**Your child:** Finds that on 1 and 2 Congress can only ask, and on 3 it can't (clause 4). Problem 4 is already solved, one state one vote, and 5 works because the states agree. "So when does this government work, and when does it break?"
 
 ### Step 5. Record: the chain (9 min)
 

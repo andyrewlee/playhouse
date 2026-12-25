@@ -6,7 +6,7 @@ What makes a government legitimate? Your child has met the American Revolution b
 
 Then they sit down with the numbers behind the Constitution. Who gets how many votes? Who is counted, and who is asked? The deal over slavery is taught as what it was: more power for slaveholders, agreed to by men who knew better and men who didn't care. In lesson 3 your child searches the Constitution itself to learn who can do what, and follows a president who was told to stop. In lesson 4 they become the judge, in cases about people their age.
 
-The unit takes about four weeks at one lesson a week, with three days of about 45 minutes for each lesson. Your child reads real documents throughout, in short pieces and with the odd words explained. Begin with "Learn it yourself first".
+The unit takes about four weeks at one lesson a week, with three days of about 45 minutes for each lesson. If your quiet time is half an hour, stop at the end of any step and go on from there tomorrow. Your child reads real documents throughout, in short pieces and with the odd words explained. Begin with "Learn it yourself first".
 
 ## Lessons at a glance
 
