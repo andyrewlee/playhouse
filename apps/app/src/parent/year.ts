@@ -192,7 +192,7 @@ export const daysOf = (
 	return { done: days.filter((key) => marked.has(key)).length, of }
 }
 
-/** Lessons with something played or answered before `day`, outside the Review game. */
+/** Lessons played to the end or marked by a grown-up before `day`, outside the Review game. */
 export const touchedBefore = (
 	attempts: readonly Attempt[],
 	played: Played,

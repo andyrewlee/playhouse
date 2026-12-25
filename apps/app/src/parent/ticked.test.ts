@@ -13,7 +13,7 @@ import { DEFAULT_SETTINGS } from "../engine/settings"
 import { withSetup } from "../state/setup"
 import { levelSeeds, masteryMap, planOrder } from "./plan"
 import { reviewGame } from "./review"
-import { childLessons, schoolDay, taughtLessons } from "./year"
+import { childLessons, schoolDay, taughtLessons, touchedBefore } from "./year"
 
 const settings = withSetup(DEFAULT_SETTINGS, { level: "g3" })
 const plan = childLessons(settings)
@@ -187,4 +187,36 @@ describe("lessons a family only ticked", () => {
 			)
 		expect(dayOf(new Date(`${today}T12:00:00`).toISOString())).toBe(today)
 	})
+})
+
+describe("a lesson with nothing ticked yet", () => {
+	const mathOn = (
+		day: string,
+		attempts: Attempt[],
+		played: Record<string, { times: number; last: string }>,
+	) =>
+		schoolDay({ settings, attempts, played, log: [] }, day).plan.blocks.flatMap((b) =>
+			b.kind === "step" && b.track.id === "math" ? [b.step] : [],
+		)[0]!
+	const [monday, tuesday] = ["2026-09-14", "2026-09-15"]
+	const first = mathOn(monday, [], {})
+	const id = first.lessonId!
+	const screens = { ...answer(id, monday, true), note: "screen 1 (choose)" }
+
+	test("screens left halfway don't take it off the next day's list", () => {
+		expect(mathOn(tuesday, [screens], {}).key).toBe(first.key)
+		// finished once before, and begun again since: still only halfway
+		const before = { [id]: { times: 1, last: "2026-09-11" } }
+		expect(standingIn([screens], before).get(id)?.slice(0, 10)).toBe("2026-09-11")
+	})
+
+	test("a game played to the end, or a check a grown-up marked, does", () => {
+		expect(mathOn(tuesday, [screens], { [id]: { times: 1, last: monday } }).lessonId).not.toBe(id)
+		expect(mathOn(tuesday, [{ ...screens, source: "hands_on" }], {}).lessonId).not.toBe(id)
+	})
+
+	const standingIn = (
+		attempts: Attempt[],
+		played: Record<string, { times: number; last: string }>,
+	) => touchedBefore(attempts, played, tuesday)
 })

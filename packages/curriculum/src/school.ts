@@ -192,7 +192,7 @@ export interface Child {
 	readonly log: readonly LogEntry[]
 	/** Days with no school (a trip, a visit), and what each is for. */
 	readonly off?: DaysOff | undefined
-	/** Lessons with something played or answered before a day, outside the Review game, and when last. */
+	/** Lessons played to the end or marked by a grown-up before a day, outside the Review game, and when last. */
 	readonly touchedBefore: (day: string) => ReadonlyMap<string, string>
 }
 
@@ -556,14 +556,17 @@ export function childOf(
 			const add = (id: string, when: string) => {
 				if ((out.get(id) ?? "") < when) out.set(id, when)
 			}
-			for (const [id, p] of Object.entries(object(state.played)))
+			const played = object(state.played) as Record<string, { last?: unknown } | null>
+			for (const [id, p] of Object.entries(played))
 				if (typeof p?.last === "string" && p.last < day) add(id, momentOf({ day: p.last }))
 			for (const a of Array.isArray(state.attempts) ? state.attempts : [])
 				if (
 					typeof a?.skill_id === "string" &&
 					typeof a.timestamp === "string" &&
 					!String(a.note ?? "").startsWith("review") &&
-					dayOf(a.timestamp) < day
+					dayOf(a.timestamp) < day &&
+					// screens left halfway are not a lesson done: the game has to have been finished since
+					(a.source !== "app" || String(played[a.skill_id]?.last ?? "") >= dayOf(a.timestamp))
 				)
 					add(a.skill_id, momentOf({ day: dayOf(a.timestamp), at: a.timestamp }))
 			return out
