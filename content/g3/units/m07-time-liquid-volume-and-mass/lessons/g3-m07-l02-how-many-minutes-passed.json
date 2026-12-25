@@ -75,7 +75,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "To find how many minutes passed, hop on a number line. From 2:40 to 3:00 is 20 minutes. From 3:00 to 3:15 is 15 more. That is 35 minutes in all.", "show": [{"text": "2:40"}, {"text": "3:00"}, {"text": "3:15"}]},
+      {"type": "show", "say": "To find how many minutes passed, hop on a number line. From 2:50 to 3:00 is 10 minutes. From 3:00 to 3:12 is 12 more. That is 22 minutes in all.", "show": [{"text": "2:50"}, {"text": "3:00"}, {"text": "3:12"}]},
       {
         "type": "choose",
         "say": "Start at 4:10. End at 4:35. How many minutes passed?",
