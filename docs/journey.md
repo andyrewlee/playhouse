@@ -4,6 +4,8 @@ This is a simulation. One reader (an AI agent working on Playhouse) played both 
 
 Each year says how many lessons were played right through (every line said aloud on paper, wrong answers tried, the practice page worked, the screens gone through in order), how many were read, and how many were only opened by a script that checks them. There are 1,542 lessons. Most of them were not played in this story. A later pass read every one of them whole and worked its questions.
 
+The next day [22 other pretend families](journey/families.md) went through every lesson.
+
 ## The family
 
 **Dana** stocks shelves at a pharmacy warehouse on evening shifts. Dana left school at 18, is quick with money and bad at fractions, had never heard of Common Core, and does exactly what a page says. **Sam**, the other parent, works days and has bedtime. **Milo** has just turned 3. Milo loves diggers, talks all day, and does not sit.
