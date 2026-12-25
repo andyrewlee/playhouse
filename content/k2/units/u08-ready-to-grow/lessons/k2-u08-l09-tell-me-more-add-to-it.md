@@ -19,7 +19,7 @@ Kindergarten writers, "with guidance and support from adults, respond to questio
 - A quick drawing of your own, about the book: a house with nothing else around it, or a single tree.
 - Paper and crayons, or the draw-and-write page from `handwriting-paper`.
 - A pencil for you.
-- Your child's "Look How I Grow" book from k2-u08-l04, or any earlier drawing with your child's words on it, for Day 2.
+- Your child's "Look How I Grow" book from the lesson "Make My Own Book", or any earlier drawing with your child's words on it, for Day 2.
 - 2 or 3 small sticky notes, for added words.
 
 ## Before you start (2 minutes)
@@ -69,7 +69,7 @@ Kindergarten writers, "with guidance and support from adults, respond to questio
 ## Day 2: practice in a new format
 
 **Add to My Book: respond to something you did.**
-1. Open your child's "Look How I Grow" book from k2-u08-l04 (or any drawing with words from this year). Its pages are about things your child really did.
+1. Open your child's "Look How I Grow" book from the lesson "Make My Own Book" (or any drawing with words from this year). Its pages are about things your child really did.
 2. Your child picks one page and "reads" it. **Say:** "Show me how it went: act it out, or make up a rhyme about it." (Learning to ride: "Round and round, I didn't fall down!")
 3. Ask one question about the page: "What color was your bike?" "Who helped you learn?"
 4. Your child adds the answer to the picture, and you write the new words on a sticky note under the old ones. **Say:** "You made your page better by adding more."
