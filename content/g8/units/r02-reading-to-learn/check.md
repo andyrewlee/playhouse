@@ -4,7 +4,7 @@
 
 Do the check after lesson 8, over two sittings of about 45 minutes and a third sitting for items 21 to 24. Sit side by side and call it a reading challenge, not a test.
 
-- **Before you start:** read the check article, the exhibit description, the two passages and the letter (below) yourself. [Print the article, the two passages, the letter and the check poem](/printables/g8/printables/checks/g8-r02-check-texts.pdf). Keep the exhibit description for yourself; you read it aloud to your child, and items 7 and 17 are about it.
+- **Before you start:** read the check article, the exhibit description, the two passages and the letter (below) yourself. [Print the article, the two passages, the letter and the check poem](/printables/g8/printables/checks/g8-r02-check-texts.pdf). Keep the exhibit description for yourself; you read it aloud to your child, and items 7 and 17 are about it. The check poem turns out to be about someone who has died. If that is too close for your child, use another short poem that changes tone and ask item 22 about it.
 - **Sitting 1 (items 1 to 10):** your child reads The Fire That Remade Chicago on their own first, then you read it aloud together. Read the letter together before item 6, describe the online exhibit before item 7 and read the two passages together before item 9. Your child reads alone in item 10.
 - **Sitting 2 (items 11 to 20 and the mixed items):** reread all the texts together first. Your child reads alone in item 20.
 - **Items 21 to 24 (after lesson 8):** these use a hard book from home your child hasn't read, the check poem, a 30-minute writing sitting and your child's writing from the last four weeks, so give them a third sitting of their own.

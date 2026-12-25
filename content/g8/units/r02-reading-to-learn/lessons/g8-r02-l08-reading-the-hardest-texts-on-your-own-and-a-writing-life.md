@@ -121,7 +121,7 @@ I finished the book on the last day of August. I didn't love all of it, and I am
 
 ### Step 6. Write: on demand now, extended over weeks (7 min)
 
-**Do:** Set a timer for 5 minutes. Your child writes, in one sitting, a paragraph answering "What is the hard part, according to Oskar, and is he right?" with one quote. Then plan four weeks: an on-demand piece every week in a different subject (a timed history response to a document, a lab conclusion, a literary analysis paragraph, a math explanation) and one extended piece, such as a feature article or research paper for a real reader, with dated research sessions (sources found with a grown-up), a reflection journal, a full draft, feedback and a revision plan.
+**Do:** Set a timer for 5 minutes. Your child writes, in one sitting, a paragraph answering "What is the hard part, according to Oskar, and is he right?" with one quote. "No, he's wrong" is as good an answer as yes: he can still teach, with June as his hands. Then plan four weeks: an on-demand piece every week in a different subject (a timed history response to a document, a lab conclusion, a literary analysis paragraph, a math explanation) and one extended piece, such as a feature article or research paper for a real reader, with dated research sessions (sources found with a grown-up), a reflection journal, a full draft, feedback and a revision plan.
 
 **Say:** "On-demand writing shows what you know now. Extended writing is where you find out what you think. Who is your extended piece for?"
 
@@ -146,7 +146,7 @@ Your child rereads both texts alone with the solo routine, then answers these on
 
 1. Answers vary: two real questions, each answered with an exact quote.
 2. That Oskar's eyesight is failing: he "holds a tiny screw close to his eye, then farther away, then sets it down unused," and he "misses it on the first try. JUNE does not see."
-3. He means himself: he can't fix his eyes, so he should admit it and close the shop. The line is about honesty in hard situations, not watches.
+3. He means himself: his eyes are failing, and he thinks the honest thing is to stop. The line is about honesty in hard situations, not watches.
 4. Answers vary with support, for example: she is taking up his work and setting things in order, accepting her role as apprentice ("Saturday, nine sharp"); the clocks ticking "out of step" now agree.
 5. Wrote their own questions at each chapter, wrote a one-sentence gist at the end of each chapter, and marked confusing pages with a question mark and kept reading.
 6. They could hold more of the book in their mind at once; their capacity as a reader grew.

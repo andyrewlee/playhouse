@@ -52,7 +52,7 @@
     "worksheets": [
       {
         "title": "When texts conflict",
-        "instructions_parent": "Reread both passages, with your child reading Passage A aloud this time. Then read each question aloud and let your child answer in writing on the page. For questions marked with a star, quote the text word for word.",
+        "instructions_parent": "Reread both passages, with your child reading Passage A aloud this time. Then your child answers alone on the page. Running long? They write 10 and any four others, and tell you the rest. For questions marked with a star, quote the text word for word.",
         "items": [
           {"type": "passage", "numbered": true},
           {"type": "problem", "text": "Name two facts both passages agree on.", "answer": "lines", "lines": 3},

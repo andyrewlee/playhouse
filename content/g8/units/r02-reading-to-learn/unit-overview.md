@@ -28,7 +28,7 @@ Plan on two sessions of about 40 minutes for each lesson: day 1 teaches, day 2 p
 - The texts written into each lesson, copied or printed in large type
 - Highlighters in three colors, sticky notes, index cards, a red pencil and pencils
 - Large sheets of paper for charts, maps and timelines (lessons 3, 6 and 7)
-- A cookie or cracker and a staircase, or steps drawn on paper (lesson 1)
+- A cookie or cracker and four steps drawn on paper, or a staircase (lesson 1)
 - Two pennies, masking tape, a paper plate and five paper cups (lesson 2)
 - A battery, a phone charger, a lamp, a flashlight and a bowl of water (lesson 3)
 - An old sweater or stuffed animal and a paper plate (lesson 4)

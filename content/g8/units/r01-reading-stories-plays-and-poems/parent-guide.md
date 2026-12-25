@@ -56,6 +56,10 @@ Think out loud: "What's going on? No one says it. I think Lucy has noticed that 
 - **Saying what a line says, not what it does.** "He says he's fine." Push once more: "And because he said that...?"
 - **Listing surface changes in a retelling.** "It's set in a school now." That's the costume. Ask about the ending and who gets the blame. That's where the meaning moved.
 
+**When a story comes too close.** These stories have a grandmother losing her sight, money that runs out, and a mother who is hardly ever home. One of them may touch something real in your family. You read each one first, so you'll know. Say it plainly, before the lesson: "There's a mother in this one who's away a lot. I thought of us. Do you want to read it today, later, or not at all?"
+
+Then follow their lead. Some children want to talk, some want only to do the page, and both are fine. Don't ask them to use their own life as an answer. If you leave a story out, ask the same questions about a book you're reading together.
+
 ## What a good answer sounds like
 
 You ask, "What does Lucy's question do in the scene?"
@@ -72,12 +76,6 @@ You ask, "What does Lucy's question do in the scene?"
 4. Does it follow the theme from start to end?
 
 An answer can be well written and still only retell. Cross out every sentence of plot. What's left is the analysis. If there's little left, ask the "What does it do?" question again.
-
-## When a story comes too close
-
-These stories have a grandmother losing her sight, money that runs out, and a mother who is hardly ever home. One of them may touch something real in your family. You read each one first, so you'll know. Say it plainly, before the lesson: "There's a mother in this one who's away a lot. I thought of us. Do you want to read it today, later, or not at all?"
-
-Then follow their lead. Some children want to talk, some want only to do the page, and both are fine. Don't ask them to use their own life as an answer. If you leave a story out, ask the same questions about a book you're reading together.
 
 ## Try it yourself
 

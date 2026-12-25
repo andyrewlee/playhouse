@@ -16,7 +16,7 @@
     "Highlighters in two colors",
     "Index cards",
     "Sticky notes",
-    "A staircase, or four steps drawn on paper",
+    "Four steps drawn on paper, or a staircase",
     "A red pencil",
     "A pencil",
     "A newspaper or news magazine"
@@ -61,7 +61,7 @@
     "worksheets": [
       {
         "title": "Choosing the strongest evidence",
-        "instructions_parent": "Reread the article, with your child reading the first two sections aloud on their own. Then read each question aloud and let your child answer in writing on the page. For questions marked with a star, quote the text word for word.",
+        "instructions_parent": "Reread the article, with your child reading the first two sections aloud on their own. Then your child answers alone on the page. Running long? They write 10 and any four others, and tell you the rest. For questions marked with a star, quote the text word for word.",
         "items": [
           {"type": "passage", "numbered": true},
           {"type": "problem", "text": "When and where did the explosion happen? Is that stated outright or inferred?", "answer": "lines", "lines": 2},

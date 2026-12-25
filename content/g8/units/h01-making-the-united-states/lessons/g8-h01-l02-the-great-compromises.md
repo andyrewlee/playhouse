@@ -70,7 +70,7 @@ They work out the seats three times: counting only free people, counting three f
 
 **Say:** "Virginia and Pennsylvania have nearly the same number of free people. Look at what happens to their seats. Who can use those extra votes in Congress? Can the people being counted use them?"
 
-**Your child:** Often feels counting everyone sounds fairest. That's a good instinct. Ask "Would they get a say?" and let them see it turn around.
+**Your child:** Often feels counting everyone sounds fairest. Ask "Would they get a say?" and let them see it turn around. If they go quiet or get angry, that fits the facts. Say "You're right. It was wrong, and some people in that room said so," and give it a minute before you go on.
 
 ### Step 4. Listen: three voices (9 min)
 

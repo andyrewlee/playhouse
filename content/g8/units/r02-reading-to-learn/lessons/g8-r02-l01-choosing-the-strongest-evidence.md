@@ -14,7 +14,7 @@ About 10 minutes.
 - Read The Blast in the Forest yourself and print a copy your child can mark up. It's on the practice page, paragraphs numbered. (5 min)
 - Just before the lesson, eat a cookie or cracker in the kitchen and leave three true clues behind: crumbs on your own sleeve, the open package on the counter, and your mug beside it. (2 min)
 - Write these four quotes on index cards, one per card: "a ball of fire streak across the sky"; "There was no crater"; "at the very center, many trees were still standing. Their branches had been torn away"; "Kulik believed a giant iron meteorite had crashed there." (2 min)
-- Label the bottom four stairs with sticky notes, Weakest on the lowest and Strongest on the fourth, or draw four steps on paper. This is the evidence ladder. (1 min)
+- Draw four big steps on a sheet of paper, Weakest on the lowest and Strongest on the top. This is the evidence ladder. (The bottom four stairs with sticky notes work too, if stairs are easy for everyone.) (1 min)
 - Highlighters in two colors, a pencil, a red pencil and 14 blank index cards for the game.
 
 ## Questions to ask
@@ -57,7 +57,7 @@ A much smaller airburst in 2013 showed what that could mean. A space rock about 
 
 ### Step 1. Hook: who ate the cookie? (4 min)
 
-**Do:** Walk your child into the kitchen and point to the three clues you left: crumbs on your sleeve, the open package, your mug.
+**Do:** Bring your child to the kitchen and point to the three clues you left: crumbs on your sleeve, the open package, your mug.
 
 **Say:** "All three clues are true. Rank them. Which one proves it was me?"
 
@@ -79,7 +79,7 @@ A much smaller airburst in 2013 showed what that could mean. A space rock about 
 
 **Your child:** Often points to "There was no crater" alone. Ask "What did Kulik expect? Where does it say so?" Look for "He expected to find a huge crater" paired with "There was no crater" or "he never found a large piece of meteorite."
 
-### Step 4. Climb: put the evidence on the stairs (10 min)
+### Step 4. Climb: put the evidence on the steps (10 min)
 
 **Do:** Read the claim aloud: "The object exploded in the air instead of hitting the ground." Hand your child the four quote cards. They put one card on each step, strongest at the top.
 
@@ -123,11 +123,11 @@ Reread the article, with your child reading the first two sections aloud on thei
 9. To show that an airburst can hurt people, so Tunguska matters today: "About 1,500 people were hurt" by an object only "about 20 meters across."
 10. Answers vary. For example: dangerous. Trees fell over "more than 2,000 square kilometers," which shows the force, and a much smaller airburst hurt "About 1,500 people" in Chelyabinsk, which shows what Tunguska could do over a city. It only seemed harmless because "the forest was so thinly settled."
 
-**In the app:** the game hands your child quotes the way the staircase did and asks which one a skeptic could not explain away, then has them tell stated facts from inferences.
+**In the app:** the game hands your child quotes the way the steps did and asks which one a skeptic could not explain away, then has them tell stated facts from inferences.
 
 ## If your child needs more support
 
-- Use the staircase with two cards at a time: "Which of these two fits only the airburst story?" Add the third and fourth cards once the pair is easy.
+- Use the steps with two cards at a time: "Which of these two fits only the airburst story?" Add the third and fourth cards once the pair is easy.
 - Before any question, point to the section that answers it, so your child's job is only to find and judge the sentence.
 - Give the frame on a card: "This quote is stronger because ___. That quote is weaker because it could also mean ___."
 
@@ -171,7 +171,7 @@ Write this table: Report A, 30 kilometers away, written 1908, "flash and blast."
 
 ### Evidence ladder (15 min)
 
-**You need:** 14 index cards, a pencil, the staircase from Day 1
+**You need:** 14 index cards, a pencil, the steps from Day 1
 
 Write four claim cards: "The object exploded in the air." "The blast was enormous." "The object came from space." "Scientists aren't sure what it was." Write ten true quotes from the article on the other cards, shuffle them and deal five to each player. Flip a claim. Each player secretly picks one quote from their hand, and both lay it on the bottom step and flip it over together. Each player gets one attack: name another story the other card also fits ("the fireball fits a crash, too"). A card that survives climbs to the top step and wins the claim. If both survive or both fall, the next claim is worth two. Win three claims to win the game. The choice that matters: your best quote may prove two claims, so spend it now or save it. To play with any article, each player first writes their own five quote cards.
 

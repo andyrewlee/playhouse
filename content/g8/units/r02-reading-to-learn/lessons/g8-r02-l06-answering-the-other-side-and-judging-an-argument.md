@@ -19,7 +19,7 @@ About 10 minutes.
 
 ## Questions to ask
 
-- **Warm-up:** "The sun comes up at the time on this note. If clocks moved an hour later all winter, what time would it be at sunrise? What would your walk to the bus look like?"
+- **Warm-up:** "The sun comes up at the time on this note. If clocks moved an hour later all winter, what time would it be at sunrise? What would it be like at a school bus stop?"
 - **Ask, don't tell:** "Who is this writer, and how does her job shape what she notices?" "Which people does she disagree with? Does she describe them fairly?" "She admits the other side has research. Is her answer to it convincing?" "Would this fact still be true if the state picked permanent daylight time? Then does it help her choose?" "Why might she have put the Franklin story in, if it proves nothing?"
 - **If your child is stuck:** Read the line under the title aloud: "What do you learn about the author before she says a word?" For a card, ask the smallest question: "Is this about which time our state should pick? Yes or no?"
 - **When they get it right:** "You're a daylight-time supporter. Answer her answer." "What one piece of evidence would make her argument much stronger?"
@@ -59,7 +59,7 @@ Please call your state representative before the vote on February 20 and ask for
 
 **Say:** "States really argue about this. Today you'll decide if one writer's evidence proves her side."
 
-**Your child:** "I'd be standing at the bus stop in the dark." Some children say "Great, more evening light!" Both are real points. Say "Hold on to both. The writer has to deal with each one."
+**Your child:** "Everyone at the bus stop would be in the dark." Some children say "Great, more evening light!" Both are real points. Say "Hold on to both. The writer has to deal with each one."
 
 ### Step 2. Read aloud: the nurse's case (8 min)
 
