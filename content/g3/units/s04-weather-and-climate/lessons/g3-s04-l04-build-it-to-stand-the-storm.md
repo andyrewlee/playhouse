@@ -20,7 +20,7 @@ What they do need is the engineer's way of working. First say what success looks
 
 About 10 minutes.
 
-- 20 index cards, tape, 8 drinking straws and scissors.
+- About 30 index cards (the houses take up to 20, and the game takes 12), tape, 8 drinking straws and scissors.
 - Coins for weights, and a small toy person who will live in the house.
 - A stiff piece of cardboard about the size of a large book, for making wind.
 - A flat table, with tape marking where the house stands and another line one ruler's length (30 centimeters) away, where the wind-maker stands.

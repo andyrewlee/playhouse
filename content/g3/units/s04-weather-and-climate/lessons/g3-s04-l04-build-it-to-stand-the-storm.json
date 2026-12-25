@@ -81,7 +81,7 @@
       {
         "type": "choose",
         "say": "Strong wind blows over the top of a roof. What can happen?",
-        "options": [{ "text": "The roof gets heavier" }, { "text": "The roof is lifted up" }, { "text": "Nothing, wind only pushes walls" }],
+        "options": [{ "text": "The roof is pressed down harder" }, { "text": "The roof is lifted up" }, { "text": "Nothing, wind only pushes walls" }],
         "answer": 1,
         "hints": ["What did the strip of paper do when you blew over it?", "It rose. A roof is pulled the same way."]
       },
@@ -101,14 +101,14 @@
       {
         "type": "choose",
         "say": "Two card houses are tested. How can you keep the test fair?",
-        "options": [{ "text": "Blow harder on the one you don't like" }, { "text": "Test them on different days" }, { "text": "Use the same wind from the same distance" }],
+        "options": [{ "text": "Blow harder on the one that looks stronger" }, { "text": "Test them on different days" }, { "text": "Use the same wind from the same distance" }],
         "answer": 2,
         "hints": ["What should be different between the two tests?", "Only the house should change. The wind should be the same."]
       },
       {
         "type": "choose",
         "say": "A house falls down in the first test. What should an engineer do next?",
-        "options": [{ "text": "Give up on the idea" }, { "text": "Find what broke first, and change it" }, { "text": "Change everything at once" }],
+        "options": [{ "text": "Build it again just the same" }, { "text": "Find what broke first, and change it" }, { "text": "Change everything at once" }],
         "answer": 1,
         "hints": ["What did the test teach you?", "If you change one thing, you'll know whether it helped."]
       },

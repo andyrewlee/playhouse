@@ -94,14 +94,14 @@
       {
         "type": "choose",
         "say": "Before testing a barrier, why pour the water with no barrier at all?",
-        "options": [{ "text": "To clean the pan" }, { "text": "To have something to compare with" }, { "text": "To use up the water" }],
+        "options": [{ "text": "To practice pouring" }, { "text": "To have something to compare with" }, { "text": "To show that barriers aren't needed" }],
         "answer": 1,
         "hints": ["How would you know that the barrier made a difference?", "You need to know what happens without it."]
       },
       {
         "type": "choose",
         "say": "A wall protects one street and sends the flood to the next one. What would a good engineer do?",
-        "options": [{ "text": "Say the wall is perfect" }, { "text": "Hide the problem" }, { "text": "Improve the plan so both streets are safer" }],
+        "options": [{ "text": "Keep it, because the wall did its job" }, { "text": "Take the wall down and stop there" }, { "text": "Improve the plan so both streets are safer" }],
         "answer": 2,
         "hints": ["Who is left out by this design?", "Finding a weak point is the first step to fixing it."]
       },
@@ -111,7 +111,7 @@
         "options": [
           { "text": "Only the wall helped" },
           { "text": "Together they helped, but we can't tell which did more" },
-          { "text": "Nothing helped" }
+          { "text": "Only the warning helped" }
         ],
         "answer": 1,
         "hints": ["How many things had changed?", "When two things change at once, it is hard to tell them apart."]

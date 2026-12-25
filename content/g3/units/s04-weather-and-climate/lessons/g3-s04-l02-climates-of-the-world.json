@@ -88,7 +88,7 @@
       {
         "type": "choose",
         "say": "Why is it colder near the poles?",
-        "options": [{ "text": "Sunlight comes in at a slant and spreads out" }, { "text": "The poles are much farther from the sun" }, { "text": "The sun is a different sun there" }],
+        "options": [{ "text": "Sunlight comes in at a slant and spreads out" }, { "text": "The poles are much farther from the sun" }, { "text": "The ice there cools the sunlight" }],
         "answer": 0,
         "hints": ["Think about the flashlight on the ball.", "Near the top of the ball, the light slides in sideways."]
       },
@@ -102,7 +102,7 @@
       {
         "type": "choose",
         "say": "In a town in Chile, January is warm and July is cold. Why is that?",
-        "options": [{ "text": "Someone mixed up the months" }, { "text": "Seasons are flipped in the southern half of the world" }, { "text": "It is near the equator" }],
+        "options": [{ "text": "It is winter everywhere in July" }, { "text": "Seasons are flipped in the southern half of the world" }, { "text": "It is near the equator" }],
         "answer": 1,
         "hints": ["Which half of the world is Chile in?", "When it is summer in the north, it is winter in the south."]
       },

@@ -68,7 +68,7 @@
       {
         "type": "choose",
         "say": "Five days were 60, 62, 59, 85 and 61 degrees. What is a typical day here?",
-        "options": [{ "text": "about 85 degrees" }, { "text": "about 60 degrees" }, { "text": "about 100 degrees" }],
+        "options": [{ "text": "about 85 degrees" }, { "text": "about 60 degrees" }, { "text": "about 72 degrees" }],
         "answer": 1,
         "hints": ["Which numbers are close together?", "Four of the five days are near the same number."]
       },
@@ -108,7 +108,7 @@
       {
         "type": "choose",
         "say": "It snowed once in May. Does that mean May is usually snowy there?",
-        "options": [{ "text": "Yes, snow is snow" }, { "text": "Yes, if it was a lot" }, { "text": "No, one day can be unusual" }],
+        "options": [{ "text": "Yes, because it really happened" }, { "text": "Yes, if it was a lot" }, { "text": "No, one day can be unusual" }],
         "answer": 2,
         "hints": ["How many days are there in May?", "You'd need to know about many Mays."]
       },
