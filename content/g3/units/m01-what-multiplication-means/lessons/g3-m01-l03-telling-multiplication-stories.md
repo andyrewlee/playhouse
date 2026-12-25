@@ -62,7 +62,7 @@ About 3 minutes if you print the cards, 6 if you write them.
 
 **Say:** "Pick something that comes in groups: bags, boxes, plates, rows. What will your 5 be? What will your 3 be?"
 
-**Your child:** A common first try is "There are 5 dogs and 3 cats." Say "What's one group there? Can a dog hold 3 cats?" Help them turn it into "5 dogs each have 3 bones." When the story is right, say "So the 5 is the dogs and the 3 is the bones on each."
+**Your child:** A common first try is "There are 5 dogs and 3 cats." Say "What's one group there? Can a dog hold 3 cats?" Help them turn it into "5 dogs each have 3 bones." If they only say "15", or nothing, start it for them: "There are 5 dogs. Each dog has..." When the story is right, say "So the 5 is the dogs and the 3 is the bones on each."
 
 ### Step 4. Sort: times story or not? (6 min)
 

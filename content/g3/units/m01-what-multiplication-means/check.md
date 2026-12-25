@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 6, on a day when your child is rested. It takes about 20 minutes, one-on-one, and can be split over two days.
+Do the check after lesson 6, on a day when your child is rested. It takes about 25 minutes, one-on-one, and splits well over two days (items 1 to 5, then 6 to 10).
 
 - Call it a game: "Let's see everything you know about multiplying now."
 - Have cups, beans, grid paper, crayons, paper and a pencil on the table. Your child may use any of them or draw, unless the item says "without counting".

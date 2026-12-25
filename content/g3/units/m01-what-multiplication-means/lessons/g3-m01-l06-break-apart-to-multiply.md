@@ -144,7 +144,7 @@ Deal 5 known-fact cards to each player and flip one hard fact face up. On your t
 
 **You need:** a wall calendar or a printed month
 
-Point to 4 full weeks on the calendar. Each week is a row of 7 days. Your child lays a pencil on each side of the Monday to Friday columns (on most calendars Sunday is first and Saturday last). The middle part is 4 × 5 = 20 weekdays, and the two outside columns are 4 × 1 and 4 × 1, 8 weekend days. So 4 × 7 = 20 + 8 = 28 days. Then ask: "Summer camp lasts 6 weeks. How many days, and how many are weekend days?" (6 × 7 = 30 + 12 = 42; 12 weekend days.)
+Point to 3 full weeks on the calendar. Each week is a row of 7 days. Your child lays a pencil on each side of the Monday to Friday columns (on most calendars Sunday is first and Saturday last). The middle part is 3 × 5 = 15 weekdays, and the two outside columns are 3 × 1 and 3 × 1, 6 weekend days. So 3 × 7 = 15 + 6 = 21 days. Then ask: "Summer camp lasts 6 weeks. How many days, and how many are weekend days?" (6 × 7 = 30 + 12 = 42; 12 weekend days.)
 
 ## Connect to life
 

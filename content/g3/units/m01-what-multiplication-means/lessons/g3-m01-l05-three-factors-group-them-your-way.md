@@ -35,7 +35,7 @@ About 5 minutes.
 
 **Say:** "How did you do it? Tell me your first step."
 
-**Your child:** Most say "2 × 7 is 14... then 14 × 5 is hard." Some say "14" because they added. If they added, ask "Which sign is that, plus or times?" If they got stuck at 14 × 5, say "That's a real way. Hang on to it. By the end, you'll have a faster one."
+**Your child:** Most say "2 × 7 is 14... then 14 × 5 is hard." Some say "14" because they added. If they added, ask "Which sign is that, plus or times?" If they say "70" at once, ask for a second way. If they got stuck at 14 × 5, say "That's a real way. Hang on to it. By the end, you'll have a faster one."
 
 ### Step 2. Build: three plates of bean arrays (7 min)
 
@@ -69,7 +69,7 @@ About 5 minutes.
 
 ### Step 5. Double: split a 4 into 2 × 2 (7 min)
 
-**Do:** Write 4 × 6. Your child fills one egg carton with a bean in each cup: 2 rows of 6 is 12. Then the second carton. Set them side by side.
+**Do:** Write 4 × 6. Your child fills one egg carton with a bean in each cup: 2 rows of 6 is 12. Then the second carton. Set them with their long sides touching, so there are 4 rows.
 
 **Say:** "Two cartons, each 2 rows of 6. That's 2 × 2 × 6. How many rows of 6 altogether? So what is 4 × 6?"
 

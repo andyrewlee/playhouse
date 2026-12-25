@@ -59,7 +59,7 @@ About 6 minutes if you print the cards, 10 if you write them.
 
 ### Step 4. Test: does it always work? (6 min)
 
-**Do:** Your child picks two factors, like 7 and 9, colors that array on grid paper, cuts it out and turns it. They write both facts.
+**Do:** Your child picks two factors, like 7 and 9, draws around that array on grid paper, cuts it out and turns it. No need to color it. They write both facts.
 
 **Say:** "Do you think it will work this time? Why? What would have to happen for it not to work?"
 

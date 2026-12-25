@@ -51,6 +51,7 @@ Think out loud: "That's 6 groups of 8. I don't remember it, so I'll break up the
 
 - **"3 × 4 is 7."** The × looks like a plus sign that tipped over, and adding is what they've always done with two numbers. Have them say "3 groups of 4" and build it with cups.
 - **"6 × 7 is 6 × 5 plus 2."** They split the 7 correctly, then forget that every row has those 2 extra. Cover the first part of the array and ask what is left: 6 rows of 2, not just 2.
+- **"It's 24. I just know."** They have the answer and may not have the idea. Don't drill it. Ask for a drawing, or a story, or draw 4 groups of 5 for 4 × 6 and let them find your mistake.
 - **"8 × 3 must be more than 3 × 8, because it starts with 8."** In counting, bigger numbers do mean more. Let them turn a real array and count it again.
 
 ## When your child does it another way

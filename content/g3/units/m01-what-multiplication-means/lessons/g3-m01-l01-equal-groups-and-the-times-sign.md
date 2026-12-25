@@ -66,7 +66,7 @@ About 5 minutes.
 
 **Do:** Write 3 × 4 = ___ and ask for the product.
 
-**Your child:** Very often "7". Say "That's 3 plus 4. Build 3 × 4 with cups and count." When they get 12, put a pile of 3 beans and a pile of 4 beans beside the cups: "Which one is 3 groups of 4?"
+**Your child:** Very often "7". Say "That's 3 plus 4. Build 3 × 4 with cups and count." When they get 12, put a pile of 3 beans and a pile of 4 beans beside the cups: "Which one is 3 groups of 4?" If they say "12" at once, say "Right. Now show me where the 12 is."
 
 ### Step 5. Draw: circles and dots (7 min)
 

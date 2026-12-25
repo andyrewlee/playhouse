@@ -104,7 +104,7 @@ The app's game draws arrays like the cereal ones. Before each tap, ask "How many
 
 - Find every array with a product of 24 and color each on grid paper. How many did they find?
 - Cover half of an array: "4 rows of 5 are showing, and the whole array has 8 rows. What's the product?"
-- Ask "Can you build an array for 7 with more than one row? For 13?" (Only 1 row works. Ask why.)
+- Ask "Which arrays can you build for 7? For 13?" (Only 1 long row, or rows of 1. Ask why.)
 
 ## Computer science twist
 
