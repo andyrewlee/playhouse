@@ -6,11 +6,11 @@ Your child will learn to look past what a thing *is* and notice what it is *made
 
 ## Understand it first
 
-Pick up a fork. "Fork" is the name of the **object**. "Steel" is the name of the **material**, the stuff it is made of. A fork can be steel, plastic or wood, and steel can be a fork, a key or a car door. Children mix these two up all the time, because we nearly always name the object and hardly ever the stuff.
+Pick up a fork. "Fork" is the name of the **object**. "Steel" is the name of the **material**, the stuff it is made of. A fork can be steel, plastic or wood, and steel can be a fork, a key or a car door. Children mix these two up, because we nearly always name the object, not the stuff.
 
 A **property** is something you can find out about a material by looking, touching or testing. Is it hard or soft? Smooth or rough? Does it bend and spring back, bend and stay, or snap? Does light come through? Does water sink in or sit on top? A drop of water on a paper towel vanishes. The same drop on baking paper sits up like a bead.
 
-Think of how you would describe a lost coat to someone. You wouldn't say "it's a coat". You'd say it is red, woolly and has a hood. Properties are how you describe a material so well that someone could pick it out of a pile.
+Think of describing a lost coat to someone. You wouldn't say "it's a coat". You'd say it is red, woolly and has a hood. Properties are how you describe a material so well that someone could pick it out of a pile.
 
 One pile can be sorted many ways. By "bends" and "doesn't bend", foil goes with cloth. By "shiny" and "not shiny", foil goes with a spoon. Neither sort is more correct. It depends on what you want to know.
 

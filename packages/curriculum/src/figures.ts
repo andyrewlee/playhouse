@@ -3,8 +3,17 @@
  * triangles with their labels, tables, spinners, and a thing on a ruler. They are math tools
  * like the rest (models.ts), kept here with their shape, their rules, their words and their drawing.
  */
-import type { Paint, Prim } from "@playhouse/art"
+import type { Prim } from "@playhouse/art"
 import { Schema } from "effect"
+import {
+	SOLID_SCHEMAS,
+	SOLID_TOOLS,
+	type SolidFigure,
+	solidArt,
+	solidLabel,
+	solidProblem,
+} from "./solids"
+import { box, type Drawing, dot, line, long, n2, path, type Text, wide } from "./strokes"
 
 export interface Spot {
 	x: number
@@ -42,7 +51,7 @@ export type Figure =
 	| { kind: "crossing"; angles: string[]; right?: boolean }
 	/**
 	 * Angles side by side at one point, drawn to size from the right around to the left: 180 degrees
-	 * in all make a straight line, 90 a square corner. `angles`: what is written in each.
+	 * in all make a straight line, 90 a square corner, 360 a full turn. `angles`: what is written in each.
 	 */
 	| { kind: "split-angle"; degrees: number[]; angles: string[] }
 	/** All the numbers on one side of `at` on a number line; `open`: not `at` itself. */
@@ -87,6 +96,8 @@ export type Figure =
 			to: number
 			parts?: number
 	  }
+	/** Solids, nets and a protractor (solids.ts). */
+	| SolidFigure
 
 export const FIGURE_KINDS = [
 	"scatter",
@@ -99,6 +110,9 @@ export const FIGURE_KINDS = [
 	"triangle",
 	"table",
 	"ruler",
+	"solid",
+	"net",
+	"protractor",
 ] as const satisfies readonly Figure["kind"][]
 
 export const isFigure = (m: { readonly kind: string }): m is Figure =>
@@ -147,7 +161,7 @@ export const FIGURE_TOOLS: {
 	},
 	"split-angle": {
 		about:
-			"2 to 4 angles side by side at one point, drawn to size, from the right around to the left. degrees that add up to 180 make a straight line, and 90 a square corner. angles is what is written in each.",
+			"2 to 4 angles side by side at one point, drawn to size, from the right around to the left. degrees that add up to 180 make a straight line, 90 a square corner, and 360 a full turn. angles is what is written in each.",
 		example: { kind: "split-angle", degrees: [70, 110], angles: ["70°", "x"] },
 	},
 	inequality: {
@@ -194,6 +208,7 @@ export const FIGURE_TOOLS: {
 			'A bar lying on a ruler to measure. unit: "inches" or "centimeters"; length is how long the ruler is; the bar goes from from (default 0) to to; parts cuts each unit (1, 2, 4, 8 or 10).',
 		example: { kind: "ruler", unit: "inches", length: 6, to: 4 },
 	},
+	...SOLID_TOOLS,
 }
 
 const opt = Schema.optionalKey
@@ -271,9 +286,9 @@ export const FIGURE_SCHEMAS = [
 		to: Schema.Finite,
 		parts: opt(Schema.Finite),
 	}),
+	...SOLID_SCHEMAS,
 ] as const
 
-const long = (texts: readonly string[], most: number) => texts.some((t) => t.length > most)
 const sum = (numbers: readonly number[]) => numbers.reduce((a, b) => a + b, 0)
 
 /** What can't be drawn, or undefined. */
@@ -314,7 +329,7 @@ export function figureProblem(m: Figure): string | undefined {
 			if (m.degrees.length < 2 || m.degrees.length > 4) return "give 2 to 4 angles"
 			if (m.angles.length !== m.degrees.length) return 'write something, or "", in each angle'
 			if (m.degrees.some((d) => d < 10)) return "each angle is 10 degrees or more"
-			if (sum(m.degrees) > 180) return "together the angles are 180 degrees or less"
+			if (sum(m.degrees) > 360) return "together the angles are 360 degrees or less"
 			return long(m.angles, 12) ? "write 12 letters or fewer in an angle" : undefined
 		}
 		case "inequality": {
@@ -359,6 +374,10 @@ export function figureProblem(m: Figure): string | undefined {
 				? "the bar must start and end on a mark"
 				: undefined
 		}
+		case "solid":
+		case "net":
+		case "protractor":
+			return solidProblem(m)
 	}
 }
 
@@ -379,7 +398,7 @@ export function figureLabel(m: Figure): string {
 			return `two lines that cross${m.right ? " at square corners" : ""}${said(m.angles) && `, with the angles ${m.angles.flatMap((a, i) => (a ? [`${["top", "right", "bottom", "left"][i]} ${a}`] : [])).join(", ")}`}`
 		case "split-angle": {
 			const all = sum(m.degrees)
-			return `${all === 180 ? "a straight line" : all === 90 ? "a square corner" : "an angle"} split into ${m.degrees.length} angles: ${m.angles.map((a) => a || "blank").join(", ")}`
+			return `${all === 360 ? "a full turn" : all === 180 ? "a straight line" : all === 90 ? "a square corner" : "an angle"} split into ${m.degrees.length} angles: ${m.angles.map((a) => a || "blank").join(", ")}`
 		}
 		case "inequality":
 			return `a number line with ${m.open ? "an open" : "a filled"} circle at ${m.at} and an arrow to the ${m.side}`
@@ -404,52 +423,16 @@ export function figureLabel(m: Figure): string {
 			return `a table: ${[m.head, ...m.rows].map((r) => r.map((c) => c || "blank").join(", ")).join("; ")}`
 		case "ruler":
 			return `a bar on a ruler marked in ${m.unit}, from ${m.from ?? 0} to ${m.to}`
+		case "solid":
+		case "net":
+		case "protractor":
+			return solidLabel(m)
 	}
 }
 
-interface Text {
-	readonly x: number
-	readonly y: number
-	readonly size: number
-	readonly text: string
-}
-interface Drawing {
-	readonly w: number
-	readonly h: number
-	readonly prims: readonly Prim[]
-	readonly texts: readonly Text[]
-}
-
-const n2 = (n: number) => Number(n.toFixed(2))
-const line = (x1: number, y1: number, x2: number, y2: number, sw = 2, stroke?: Paint): Prim => ({
-	t: "line",
-	x1: n2(x1),
-	y1: n2(y1),
-	x2: n2(x2),
-	y2: n2(y2),
-	sw,
-	...(stroke === undefined ? {} : { stroke }),
-})
-const path = (d: string, fill: Paint | "none", sw = 2): Prim => ({ t: "path", d, fill, sw }) as Prim
-const box = (x: number, y: number, w: number, h: number, fill: Paint, sw = 2) =>
-	path(
-		`M${n2(x)} ${n2(y)} L${n2(x + w)} ${n2(y)} L${n2(x + w)} ${n2(y + h)} L${n2(x)} ${n2(y + h)} Z`,
-		fill,
-		sw,
-	)
-const dot = (cx: number, cy: number, r: number, fill: Paint, sw = 1.4): Prim => ({
-	t: "circle",
-	cx: n2(cx),
-	cy: n2(cy),
-	r,
-	fill,
-	sw,
-})
 /** A spinner's section named for one of these is that color; the others take turns. */
 const COLORS = ["red", "blue", "green", "yellow", "orange", "purple", "pink", "white"] as const
 const SECTIONS = ["sky", "yellow", "pink", "white"] as const
-/** About how wide a text is. */
-const wide = (text: string, size: number) => text.length * size * 0.58
 const steps = (from: number, to: number, step: number) =>
 	Array.from({ length: Math.round((to - from) / step) + 1 }, (_, i) => n2(from + i * step))
 
@@ -525,7 +508,9 @@ export function figureArt(m: Figure): Drawing {
 			return { w, h, prims, texts }
 		}
 		case "split-angle": {
-			const [w, h, cx, cy, ray] = [240, 136, 120, 118, 92]
+			// More than a straight line goes around the point, so the point moves to the middle.
+			const [w, h, cx, cy, ray] =
+				sum(m.degrees) > 180 ? [240, 196, 120, 98, 80] : [240, 136, 120, 118, 92]
 			const to = (degrees: number, r: number): Spot => {
 				const a = (degrees * Math.PI) / 180
 				return { x: cx + Math.cos(a) * r, y: cy - Math.sin(a) * r }
@@ -545,7 +530,12 @@ export function figureArt(m: Figure): Drawing {
 				const r = Math.max(34, slim / Math.tan(Math.min(d / 2, 80) * (Math.PI / 180)))
 				const out = ray + 6 + Math.abs(Math.cos(a)) * half + Math.abs(Math.sin(a)) * 6
 				const spot = to(middle, r > 74 ? out : r)
-				write(text, Math.min(w - half, Math.max(half, spot.x)), Math.max(8, spot.y), 11)
+				write(
+					text,
+					Math.min(w - half, Math.max(half, spot.x)),
+					Math.min(h - 8, Math.max(8, spot.y)),
+					11,
+				)
 				turned += d
 			})
 			if (all === 90) prims.push(path(`M${cx} ${cy - 11} l11 0 l0 11`, "none", 1.6))
@@ -707,5 +697,9 @@ export function figureArt(m: Figure): Drawing {
 			write(m.unit, 116, 64, 9)
 			return { w: 232, h: 71, prims, texts }
 		}
+		case "solid":
+		case "net":
+		case "protractor":
+			return solidArt(m)
 	}
 }

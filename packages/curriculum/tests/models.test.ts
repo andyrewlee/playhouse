@@ -140,13 +140,17 @@ describe("math tools", () => {
 		).toContain("on the graph")
 		expect(modelProblem({ kind: "transversal", angles: ["x"] })).toContain("8 angles")
 		expect(modelProblem({ kind: "crossing", angles: ["x"] })).toContain("4 angles")
-		expect(modelProblem({ kind: "split-angle", degrees: [120, 70], angles: ["a", "b"] })).toContain(
-			"180",
-		)
+		expect(
+			modelProblem({ kind: "split-angle", degrees: [200, 170], angles: ["a", "b"] }),
+		).toContain("360")
 		expect(
 			modelProblem({ kind: "inequality", from: 0, to: 5, step: 1, at: 7, side: "left" }),
 		).toContain("between")
 		expect(modelProblem({ kind: "spinner", sections: ["a", "b"], sizes: [1] })).toContain("size")
+		expect(modelProblem({ kind: "solid", as: "cylinder", labels: ["3"] })).toContain("radius")
+		expect(modelProblem({ kind: "solid", as: "box", cubes: true })).toContain("size")
+		expect(modelProblem({ kind: "solid", as: "cone", size: [1, 2, 3] })).toContain("only a box")
+		expect(modelProblem({ kind: "protractor", rays: [0] })).toContain("two")
 		expect(modelProblem({ kind: "table", head: ["a", "b"], rows: [["1"]] })).toContain(
 			"each heading",
 		)
