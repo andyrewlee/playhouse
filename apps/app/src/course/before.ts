@@ -69,8 +69,15 @@ export function beforeEdit(
 				`${check.prompt}\n\n**Look for:** ${check.lookFor}\n\n**If not yet:** ${check.ifNotYet}`,
 			)
 	}
-	if (edit.worksheets?.coursePages === "replace")
-		say(true, "Printed pages", "The course's own pages. They come back with the lesson.")
+	if (edit.worksheets)
+		say(
+			true,
+			"Printed pages",
+			edit.worksheets.coursePages === "replace"
+				? "The course's own pages. They come back with the lesson."
+				: "The course's own pages, which are still there. Yours were added to them.",
+		)
+	say(edit.games, "Practice games", "The course's own games. They come back with the lesson.")
 	return out
 }
 

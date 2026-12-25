@@ -152,24 +152,38 @@ export const ChangesPageNoDeps = Html.component({
 		/** The lesson whose own words are open, and those words once read; null when they can't be. */
 		open: Schema.NullOr(Schema.String),
 		before: Schema.NullOr(Schema.Array(BeforeSchema)),
+		/** They are still being read. */
+		reading: Schema.Boolean,
 	}),
 	message: ChangesMessage,
 	events: ChangesEvents,
 	reads: { account: Account },
 }).make({
 	init: ($) =>
-		$.set({ changes: null, busy: false, failed: null, open: null, before: [] }).run(
-			LoadChanges.make({}),
-		),
+		$.set({
+			changes: null,
+			busy: false,
+			failed: null,
+			open: null,
+			before: [],
+			reading: false,
+		}).run(LoadChanges.make({})),
 	update: {
-		Loaded: (_, { changes }) => ({ changes, busy: false, failed: null, open: null, before: [] }),
+		Loaded: (_, { changes }) => ({
+			changes,
+			busy: false,
+			failed: null,
+			open: null,
+			before: [],
+			reading: false,
+		}),
 		Failed: ($, { words }) => ({ ...$.model, busy: false, failed: words }),
 		ClickedBefore: ($, { id }) =>
 			$.model.open === id
 				? $.set({ ...$.model, open: null })
-				: $.set({ ...$.model, open: id, before: [] }).run(ReadBefore.make({ id })),
+				: $.set({ ...$.model, open: id, before: [], reading: true }).run(ReadBefore.make({ id })),
 		LoadedBefore: ($, { id, before }) =>
-			$.model.open === id ? $.set({ ...$.model, before }) : $.model,
+			$.model.open === id ? $.set({ ...$.model, before, reading: false }) : $.model,
 		ClickedRetry: ($) => $.set({ ...$.model, failed: null }).run(LoadChanges.make({})),
 		ClickedUndo: ($) => {
 			const { account } = $.reads
@@ -227,7 +241,8 @@ export const ChangesPageNoDeps = Html.component({
 					" ",
 					Button(h, { size: "sm" })
 						.on("click", ChangesMessage.ClickedRetry())
-						.children("Try again"),
+						// with the list on the page it is what was pressed that failed, and this doesn't press it again
+						.children(changes === null ? "Try again" : "Show the newest changes"),
 				]),
 			changes === null
 				? model.failed === null &&
@@ -288,18 +303,20 @@ export const ChangesPageNoDeps = Html.component({
 										change.stands &&
 											model.open === change.id &&
 											sx(h.div, undefined, styles.before).children(
-												model.before === null
-													? "The course's own words can't be read now. Try again when you're online."
-													: model.before.length === 0
-														? "Reading..."
-														: model.before.flatMap((each, n) => [
-																sx(h.h3, undefined, styles.part)
-																	.key(`what-${n}`)
-																	.children(each.what),
-																h.div
-																	.key(`text-${n}`)
-																	.children(Markdown(h, fillText(each.text, kid.name), 4)),
-															]),
+												model.reading
+													? "Reading..."
+													: model.before === null
+														? "The course's own words can't be read now. Try again when you're online."
+														: model.before.length === 0
+															? "None of the course's own words were replaced here."
+															: model.before.flatMap((each, n) => [
+																	sx(h.h3, undefined, styles.part)
+																		.key(`what-${n}`)
+																		.children(each.what),
+																	h.div
+																		.key(`text-${n}`)
+																		.children(Markdown(h, fillText(each.text, kid.name), 4)),
+																]),
 											),
 									),
 							),

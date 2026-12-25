@@ -627,7 +627,7 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 					at: at ?? new Date(0).toISOString(),
 					kind,
 					id,
-					summary: "Changed some time ago",
+					summary: "Changed",
 					by: null,
 				}))
 			return [...latest, ...older].map(({ at, kind, id, summary, by }) => ({

@@ -30,4 +30,12 @@ describe("What a lesson said before", () => {
 		expect(before[3]!.text).toBe("Nothing. This part was added.")
 		expect(before[4]!.text).toContain(check.lookFor)
 	})
+
+	test("new games and added pages are said too, so no changed lesson has nothing to show", () => {
+		const lesson = courseLesson(ID)!
+		const said = (edit: Parameters<typeof beforeEdit>[2]) =>
+			beforeEdit(lesson, lesson, edit).map((each) => each.what)
+		expect(said({ games: [] })).toEqual(["Practice games"])
+		expect(said({ worksheets: { pages: [], coursePages: "keep" } })).toEqual(["Printed pages"])
+	})
 })
