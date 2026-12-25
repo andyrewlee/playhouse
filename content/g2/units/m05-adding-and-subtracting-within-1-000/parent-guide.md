@@ -49,6 +49,28 @@ Think out loud: "Ones: 7 and 8 is 15. That's a new ten and 5 ones. I write 5, an
 - **Writing a two-digit number in one place: 247 + 135 = 3712.** Each column was added correctly. Ask, "Is it really near three thousand?" Then trade 10 of the 12 ones.
 - **Changing only one number: 298 + 145 becomes 300 + 145.** Rounding up feels free. Ask, "Where did those 2 come from?" They have to leave the other pile.
 
+## When your child does it another way
+
+Written columns are one way. For 367 + 258, these also give 625:
+
+- **Right: hundreds first.** 500, then 110, then 15. Together they're 625.
+- **Right: adding on in parts.** 367, 567, 617, 625.
+
+For 500 - 236, all of these give 264:
+
+- **Right: taking 1 from both.** 499 - 235 needs no trades at all.
+- **Right: climbing up.** 4 gets you to 240, 60 more to 300, and 200 more to 500.
+
+For 403 - 157:
+
+- **Right: seeing 403 as 40 tens and 3 ones.** Trade one ten, and there are 39 tens and 13 ones. Take away 15 tens and 7 ones, and 246 is left. It's the same two trades done in one go.
+
+One to watch for:
+
+- **Not right: moving the numbers opposite ways to subtract.** For 503 - 298, "take 2 from 503 and give it to 298: 501 - 300 is 201". That works for adding. In subtracting, both numbers have to move the same way: 505 - 300 is 205.
+
+Add back to be sure. 205 + 298 is 503, and 201 + 298 is only 499.
+
 ## Try it yourself
 
 1. What is 10 less than 604?

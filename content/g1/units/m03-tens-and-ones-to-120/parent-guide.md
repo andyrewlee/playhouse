@@ -47,6 +47,20 @@ Think out loud: "38 has an 8, which looks big. But the 8 is loose ones. Let me s
 - **Thinking 49 is more than 51.** The 9 is the biggest digit in sight. Build both with bundles and ask which pile they'd rather have if every stick were a cookie.
 - **Swapping the digits in teen numbers.** They write 41 for fourteen, because "four" comes first when you say it. Lay a bundle on the left and four sticks on the right, then write each digit under what it counts.
 
+## When your child does it another way
+
+There's more than one right way to count, build and compare.
+
+- **Right: counting by 2s or 5s first.** The total is the same. Tens are just quicker, and they match how we write the number.
+- **Right: 3 tens and 17 ones for 47.** Nothing is missing. One more bundle could be made, so ask, "Can you make another ten?"
+- **Right: comparing by counting.** "52 is more than 38, because you say it later." That's true for all counting numbers.
+- **Right: using a number chart** and seeing which number comes farther along.
+- **Right in many places: "one hundred *and* twelve".** Here most people leave out the "and". It means the same number.
+- **It comes out right, but be careful:** for fourteen, writing the 4 first and then putting a 1 in front of it. The number is correct. But one day they may forget to go back, and 41 appears. Ask for the ten first.
+- **Not right: adding the digits to compare.** "3 and 8 is 11. 5 and 2 is only 7. So 38 is more than 52." The digits don't count the same thing. The 5 is five *bundles*.
+
+When you're not sure, build both numbers with bundles and look.
+
 ## Try it yourself
 
 1. In 83, what does the 8 mean?

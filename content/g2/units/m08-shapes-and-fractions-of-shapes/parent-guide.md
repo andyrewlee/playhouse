@@ -50,6 +50,25 @@ Think out loud: "Two rows, six in each: 6 + 6 = 12 squares."
 - **Folding in half to make thirds.** Folding in half has worked so far, and halving a half gives fourths. But halving never makes three. Fold the paper like a letter for an envelope and adjust it until the three layers match.
 - **Insisting that a triangle fourth is bigger than a square fourth.** It's longer, and longer looks like more. Cut the triangle in two and rearrange the pieces so that they cover the square.
 
+## When your child does it another way
+
+To color a third of 12 squares, these are all right:
+
+- **Dealing them out.** Use three colors, one square each in turn, until all 12 are colored. Each color has 4.
+- **Cutting the whole rectangle in 3 equal parts** and coloring one of them, without counting any squares.
+- **Coloring 4 squares that don't touch.** It looks messy, but it's still 4 out of 12.
+
+For names and shares:
+
+- **Right: more than one name.** A square is also a rectangle and a quadrilateral.
+- **Right: fourths made by halving a half,** in any direction, if you do it to both halves.
+- **Right: "quarters" for fourths.**
+- **Not right: cutting in half, then cutting only one half again, to make thirds.** There are three pieces, so it looks finished. But one piece is a half and the other two are fourths. Ask, "Would you mind which piece you got?"
+
+For rows and columns, 3 rows of 5 can be added as 5 + 5 + 5 or as 3 + 3 + 3 + 3 + 3. Both make 15.
+
+If two shares look different, cut one up and see whether it covers the other.
+
 ## Try it yourself
 
 1. A shape has 6 angles. What is it called?

@@ -48,6 +48,23 @@ Think out loud: "It's tempting to say yes, because 2 and 5 is 7 and there's a 7 
 - **Adding the two numbers they can see.** For ? + 4 = 9 they write 13. A plus sign has always meant "put these together". Read it back with their number in: "13 plus 4 is 9?" Their own ears will object.
 - **Taking away in every minus problem.** For ? - 3 = 5 they answer 2. Again, they obey the sign and miss the question. Act it out with 5 crackers on a plate and 3 under a cup, then lift the cup.
 
+## When your child does it another way
+
+For 8 + ? = 11, all of these find the 3:
+
+- **Right: counting up.** 9, 10, 11. That's three more.
+- **Right: taking away.** 11 take away 8 is 3. The sign says plus, but this answers the question.
+- **Right: trying numbers.** "Is it 2? That makes 10. So 3."
+
+Other good thinking you may hear:
+
+- **Right: comparing without adding.** "4 + 2 = 3 + 3 is true, because the 4 gave one to the 2." They saw the balance.
+- **Right: adding three numbers in any order.** 6 + 7 + 4 can start with any two of them.
+- **A right answer, written wrongly:** 6 + 4 = 10 + 7 = 17. They mean "and then". But it says that 6 + 4 is the same as 10 + 7, and it isn't. Use two lines: 6 + 4 = 10, then 10 + 7 = 17.
+- **Not right: saying 8 = 8 is false "because there's nothing to add".** An equal sign doesn't need a sum. Eight is the same amount as eight.
+
+One test works for all of them. Put the number in, work out each side, and ask, "Are they the same?"
+
 ## Try it yourself
 
 1. True or false: 4 + 5 = 10 - 1?

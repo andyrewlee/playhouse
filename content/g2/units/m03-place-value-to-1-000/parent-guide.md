@@ -55,6 +55,19 @@ Think out loud: "I'll draw three boxes: hundreds, tens, ones. Four hundred, so 4
 - **Saying 389 is more than 412.** They spot an 8 and a 9 and stop looking. Ask, "Would you like 3 hundred-dollar bills or 4?" Everything else is small change.
 - **Counting "398, 399, three hundred ten".** Two places have to roll over at once, like a car's mileage counter. Build 399, add one, and make both trades by hand.
 
+## When your child does it another way
+
+A number can be built, said and compared in more than one way.
+
+- **Right: other ways to build 352.** 35 tens and 2 ones, or 2 hundreds, 15 tens and 2 ones. Count the pieces up and it's still 352. This is just the thinking they'll need for trading.
+- **Right: expanded form in another order.** 2 + 50 + 300 is the same amount. Biggest first is only easier to read.
+- **Right in many places: "three hundred *and* fifty-two".** Here most schools leave out the "and". The number is the same.
+- **Right: comparing on a number line.** 591 is farther along than 519, so it's greater.
+- **Right: writing one number under the other** and looking from the left, if the ones are lined up.
+- **Not right: 3 + 5 + 2 for the expanded form of 352.** They've split up the digits and forgotten what each is worth. That adds up to 10. Ask, "Three *what*?"
+
+Adding the parts back together tests any way of building a number. 300 + 50 + 2 gets you home to 352, and 3 + 5 + 2 doesn't.
+
 ## Try it yourself
 
 1. How many tens are in 500?

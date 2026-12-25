@@ -52,6 +52,26 @@ Think out loud: "I'll count by 2s: 2, 4, 6, 8, 10, 12, 14, 16, 18. I jumped righ
 - **Deciding that big numbers are even.** Even sounds like a kind of size or neatness. Pair up 9 things, then 10, and let the leftover do the talking.
 - **Mixing up rows and columns.** The words are new and nothing about them tells you which is which. Try this: a column stands up, like a stone column on an old building. And if they do mix them up, the total still comes out right, so stay relaxed.
 
+## When your child does it another way
+
+To tell odd from even, these are all right:
+
+- **Looking only at the ones digit.** If it's 0, 2, 4, 6 or 8, the number is even. You may have learned this rule. It works because every ten can be split into pairs with nothing left over.
+- **Starting from a double they know.** "7 and 7 is 14, so 15 is odd."
+
+For 4 rows of 5 rolls:
+
+- **Right: adding in pairs of rows.** 2 rows are 10, and 2 more rows are 10. That's 20.
+- **Right: counting every roll.** It's slow, but it's a fair check.
+- **Right: 4 × 5 = 20,** if someone has shown them. Adding equal rows is what it means. They'll learn it properly in Grade 3.
+- **Right: turning the tray.** 5 rows of 4 has the same number of rolls.
+
+And one to watch for:
+
+- **Not right: looking at the first digit.** "16 starts with 1, and 1 is odd, so 16 is odd." The 1 is a ten, and a ten always pairs up. Only the ones can leave somebody alone.
+
+When you disagree, get out 16 pennies and pair them.
+
 ## Try it yourself
 
 1. Write 18 as a double. What does that tell you about 18?

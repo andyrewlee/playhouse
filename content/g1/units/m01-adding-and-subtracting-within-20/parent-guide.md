@@ -45,6 +45,20 @@ Think out loud: "9 is nearly 10. It needs 1. I'll take that 1 from the 6, which 
 - **Adding whenever they hear "more".** Until now "more" has always meant adding. In "Mia has 9, Leo has 14, how many more does Leo have?" it asks for the gap. Build two towers and look at the part that sticks up.
 - **Moving some to make ten, then forgetting they moved.** For 8 + 5 they fill the ten and still add all 5, getting 15. The 2 they gave away is out of sight. Use two kinds of pasta so they can see that only 3 are left behind.
 
+## When your child does it another way
+
+Making a ten is one good way. Your child may use another, and that's fine.
+
+- **Right: starting from the bigger number.** For 3 + 9, they say 9 and count on 10, 11, 12.
+- **Right: leaning on a double.** For 6 + 7, "6 and 6 is 12, and one more is 13".
+- **Right: going one too far and coming back.** For 9 + 6, "10 and 6 is 16, so it's one less: 15".
+- **Right: taking away in two steps.** For 13 - 8, take 3 to get to 10, then 5 more to get to 5.
+- **Right: taking it all from the ten.** For 13 - 8, think of 13 as 10 and 3. 10 take away 8 is 2, and 2 and 3 make 5.
+- **Right, but slow: fingers, or counting everything.** It isn't cheating. Offer a quicker way when they seem ready for it.
+- **Not right: coming back the wrong way.** For 9 + 6, "10 and 6 is 16, so it's one *more*: 17". Ask, "Is 9 more than 10 or less?"
+
+To check any answer, build it with pasta or blocks and count. If your child can show you why it works, it's a good way.
+
 ## Try it yourself
 
 1. Add 7 + 5 by making a ten. What did you move?

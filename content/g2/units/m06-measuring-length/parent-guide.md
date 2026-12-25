@@ -50,6 +50,26 @@ Think out loud: "It ends at 7, but it didn't start at 0, so 7 can't be right. I'
 - **Counting the marks.** Marks are easy to point at, and spaces look like nothing. Hop a finger from mark to mark and count hops.
 - **Believing 25 centimeters must be longer than 10 inches.** Twenty-five is more than ten, after all. Cut a paper strip to each length and put them side by side. The 10-inch strip is slightly longer.
 
+## When your child does it another way
+
+Your child may not start at 0 or use only one ruler, and still be right.
+
+- **Right: starting at another number and taking it away.** From 2 to 7 is 7 - 2 = 5 inches. If the end of the ruler is worn, that's a clever way to measure.
+- **Right: moving a ruler along.** For a shelf, 12 inches, 12 more and 5 more is 29 inches, if they mark each stopping place.
+- **Right: two units at once.** 2 feet 5 inches is the same as 29 inches.
+- **Right: a different number in a different unit.** 1 meter and 100 centimeters are the same length.
+
+For the ribbon, where 42 + ? = 60:
+
+- **Right: going past and coming back.** 42 and 20 is 62. That's 2 too many, so it's 18.
+- **Right: 60 - 42.** The same question, asked the other way.
+
+And one to watch for:
+
+- **Not right: lining up with the end of the ruler when 0 isn't there.** On some rulers the 0 mark is a little way in. Use the *mark*, not the edge.
+
+To check a length, measure from the other end. You should get the same number, or very close to it.
+
 ## Try it yourself
 
 1. A room is measured in feet, then in yards. Which number is bigger?

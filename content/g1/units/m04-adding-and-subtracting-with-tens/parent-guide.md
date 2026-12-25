@@ -47,6 +47,26 @@ Think out loud: "The 6 is ones, so it goes with the 7. 7 and 6 is 13. That's mor
 - **Writing 313 for 38 + 5.** They have 3 tens and 13 ones, and they write down both. It's honest bookkeeping. Point at the 13 loose sticks and ask whether there's a bundle hiding in there.
 - **Answering 5 for 80 - 30.** They solved 8 - 3 correctly, then forgot what they were counting. Ask, "Five what?" A child who says "five tens" can fix it alone.
 
+## When your child does it another way
+
+For 38 + 5, your child might do any of these:
+
+- **Right: counting on.** 39, 40, 41, 42, 43. It's fine for a small number.
+- **Right: going past and coming back.** 40 and 5 is 45. That's 2 too many, so it's 43.
+- **Right: writing one number under the other,** as you may have learned. Ask what the little 1 is. It's a ten.
+
+For the tens:
+
+- **Right: hopping by tens.** For 26 + 30, say 36, 46, 56.
+- **Right: moving down a number chart.** When each row has ten numbers, one row down is ten more.
+- **Right: thinking of adding.** For 90 - 40, "4 tens and what make 9 tens? 5 tens. 50."
+
+And one that is nearly right:
+
+- **Not right: going past and staying there.** "38 is nearly 40. 40 and 5 is 45." They added 2 that nobody gave them. Ask, "Where did the extra 2 come from?" Either they take 2 from the 5, or they give 2 back at the end.
+
+To check, build the first number with bundles and loose sticks, add the second, and count by tens and then by ones.
+
 ## Try it yourself
 
 1. What is 10 less than 72, and which digit changes?

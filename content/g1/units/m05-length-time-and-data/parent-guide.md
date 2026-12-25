@@ -41,6 +41,19 @@ Think out loud: "Short hand first, for the hour. It's past 3 and hasn't reached 
 - **Leaving gaps between the clips.** Children think of measuring as counting objects, so the empty bits seem not to matter. Lay the same pencil out with a gappy row and a snug row. Two different answers for one pencil will bother them.
 - **Giving the bigger group as the answer to "how many more".** Eight apples is the number that jumps out. Match the rows one to one and ask, "Which ones have no partner?"
 
+## When your child does it another way
+
+Your child may measure, tell time or read a chart in a way you don't expect.
+
+- **Right: using one clip again and again.** They mark where it ends, move it along and count the moves. It works if each move starts exactly at the last mark.
+- **Right: a different number with a different unit.** One pencil can be 5 paper clips long and 9 beans long. Both are true, as long as they say which.
+- **Right: "half past seven", "seven thirty" and "thirty minutes past seven".** They're all 7:30.
+- **Right: finding "how many more" by counting up.** From 3 pears to 8 apples is 4, 5, 6, 7, 8. That's 5 more, the same as matching the rows or taking away.
+- **Right: a chart with the rows standing up,** if each picture takes the same space.
+- **Not right: measuring two things with different units and comparing the numbers.** "My shoe is 9 beans and yours is 6 clips, so mine is longer." The beans are smaller, so the 9 doesn't settle it. Measure both with the same thing.
+
+For lengths, you can nearly always check by putting the two things, or two strings, side by side.
+
 ## Try it yourself
 
 1. A shelf is longer than your string. The string is longer than a box. Will the box fit along the shelf?

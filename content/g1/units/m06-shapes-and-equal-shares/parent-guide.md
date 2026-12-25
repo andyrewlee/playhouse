@@ -46,6 +46,20 @@ Think out loud: "It looks odd. But I'll go by the rule. Is it closed? I trace al
 - **Calling any two pieces halves.** At home "half" often just means "some of it". Stack the pieces. If one pokes out, they aren't halves.
 - **Thinking a fourth is more than a half.** Four beats two in every counting game they've played. Cut two matching slices of bread, one into halves and one into fourths, and let them choose the bigger piece to eat.
 
+## When your child does it another way
+
+There are many ways to cut something fairly, and many right names.
+
+- **Right: fourths that look different.** A square can be cut into 4 long strips, 4 small squares or 4 triangles that meet in the middle. Each piece is a fourth of that square.
+- **Right: cutting a half in half.** Do it to both halves, and you have fourths.
+- **Right: "quarter" or "fourth".** They mean the same.
+- **Right: calling a square a rectangle.** It has 4 straight sides and 4 square corners, so it is one.
+- **Fine at home: "diamond" for a square standing on its corner.** In math it's still a square. Turn it and look.
+- **Not right: cutting a circle into 4 strips of the same width.** It works for a square, so it seems fair. But the end strips of a circle are smaller than the middle ones. Cut through the center instead.
+- **Not right: calling a slice of round pizza a triangle.** It has three sides, but one is curved. A triangle has 3 *straight* sides.
+
+For shares, cut the pieces out and lay one on another. You may need to turn or flip one. For names, say the rule and check each part of it.
+
 ## Try it yourself
 
 1. Which of these make a square a square: it's blue, it has 4 equal sides, it sits flat, it has 4 square corners?

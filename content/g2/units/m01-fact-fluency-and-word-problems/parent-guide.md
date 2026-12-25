@@ -48,6 +48,26 @@ Think out loud: "I know 7 + 7 is 14. This has one more, so 15. Or, 8 needs 2 to 
 - **Adding because the story says "more".** It worked in first grade almost every time. Before any arithmetic, ask only, "Who has more?" and draw that bar longer.
 - **Stopping after step one.** They did some work and got a number, so it feels finished. Read the last sentence of the story again and ask, "Is that what it wants to know?"
 
+## When your child does it another way
+
+Children find many roads to the same fact. For 8 + 7:
+
+- **Right: the double above.** 8 + 8 is 16, and one less is 15.
+- **Right: using fives.** 8 is 5 and 3, and 7 is 5 and 2. The fives make 10, and 3 and 2 make 5. 15.
+
+For 14 - 8:
+
+- **Right: from a double.** 14 - 7 is 7, so 14 - 8 is one less: 6.
+- **Right: taking it all from the ten.** 10 - 8 is 2, and the 4 is still there: 6.
+- **Not right: going to ten and then starting over.** "14 take away 4 is 10. 10 take away 8 is 2." They took away 4 *and* 8. After the first 4, only 4 more are left to take.
+
+Stories have more than one road, too. Sam has 20 stamps, buys 6 and gives away 9:
+
+- **Right: giving away first.** 20 - 9 is 11, and 11 + 6 is 17.
+- **Right: seeing the whole change.** 6 in and 9 out is 3 fewer: 17.
+
+Any subtraction can be checked by adding back. 6 + 8 is 14, but 2 + 8 is only 10.
+
 ## Try it yourself
 
 1. Give two different ways to work out 6 + 7.

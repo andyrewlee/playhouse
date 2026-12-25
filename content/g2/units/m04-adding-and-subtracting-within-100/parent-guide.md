@@ -52,6 +52,21 @@ Think out loud: "Ones first. I have 4 and need to take 8. Not enough, so I break
 - **Losing the new ten: 46 + 38 = 74.** Holding a ten in your head while you do something else is hard. Have them write it down, or put a real strip on the pile.
 - **Giving the last number they landed on when counting up.** For 63 - 48 they answer 63 or 60. On other number lines the landing place *was* the answer. Ask, "How far did you travel?"
 
+## When your child does it another way
+
+For 74 - 38, there are many ways to get 36.
+
+- **Right: taking away in parts.** 74 - 30 is 44. Take 4 more to get 40, and the last 4 to get 36.
+- **Right: taking too much and giving some back.** 74 - 40 is 34. That was 2 too many, so give 2 back: 36.
+- **Right: moving both numbers.** Add 2 to each: 76 - 40 is 36.
+- **Right: being "4 short".** 70 - 30 is 40. 4 - 8 is 4 short, so take 4 from the 40. It sounds odd, but it's sound.
+- **Right: adding ten to both.** Many countries teach this. The 4 becomes 14, and the 3 tens in 38 become 4 tens. Then 14 - 8 is 6 and 7 - 4 is 3.
+- **Not right: taking too much and then taking more.** "74 - 40 is 34, and 2 more is 32." Ask, "Did you take away too many or too few?"
+
+For adding, starting with the tens is right as well. 38 + 45 is 70 and 13, which is 83.
+
+To test a subtraction, add back. 36 + 38 is 74, but 32 + 38 is only 70.
+
 ## Try it yourself
 
 1. Add 29 + 46 using a friendly number.

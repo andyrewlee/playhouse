@@ -46,6 +46,27 @@ Think out loud: "Hour first. It hasn't reached 5, so it's still in the 4 hour. N
 - **Counting four coins as 4¢.** Counting has always meant one for each thing. Have them touch each coin and say its value first: "25, 10, 10, 1". Then do the adding.
 - **Adding when a graph question says "how many more".** They see two numbers and the word *more*. Put a finger on the top of each bar and ask how big the gap is.
 
+## When your child does it another way
+
+For 4:50, all of these are right:
+
+- **"Ten to five".** It means 10 more minutes until 5:00.
+- **Starting from the 6.** That's 30, and then 35, 40, 45, 50.
+- **Not right: 5:50.** The short hand is so near the 5 that it looks like 5. Ask, "Has it got there yet?"
+
+For a nickel, 2 dimes, a quarter and 3 pennies:
+
+- **Right: making friendly groups.** The quarter and the nickel make 30. The dimes make it 50. The pennies make it 53.
+- **Right: any order.** Starting with the pennies gives 53¢ too. It's only harder to keep track.
+- **Right: other coins for the same amount.** 5 dimes and 3 pennies is also 53¢.
+
+For change from a dollar when something costs 65¢:
+
+- **Right: 100 - 65,** or 100 - 60 and then 5 less. Both give 35¢.
+- **Not right: 45¢.** "60 and 40 is 100, and 5 and 5 is 10." They made a hundred from the tens and then made another ten. Add it up: 65 and 45 is 110.
+
+For a graph, counting the squares between the two bar tops is as good as subtracting.
+
 ## Try it yourself
 
 1. The long hand is on 8. How many minutes past the hour is it?
