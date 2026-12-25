@@ -32,8 +32,8 @@
     },
     {
       "id": "g6-m07-check-04",
-      "prompt": "Say: 'On a map, town hall is at the origin, each unit is 1 block, and east and north are positive. The pool is 5 blocks west and 2 blocks north. The bakery is 6 blocks east and 3 blocks south. Give the coordinates of each and plot them.'",
-      "lookFor": "Pool (−5, 2) and bakery (6, −3), plotted in quadrants II and IV.",
+      "prompt": "Say: 'On a map, town hall is at the origin, each unit is 1 block, and east and north are positive. The pool is 7 blocks west and 4 blocks north. The bakery is 4 blocks east and 6 blocks south. Give the coordinates of each and plot them.'",
+      "lookFor": "Pool (−7, 4) and bakery (4, −6), plotted in quadrants II and IV.",
       "ifNotYet": "Revisit g6-m07-l03. Put N, S, E and W sticky notes at the ends of the axes and move a toy along the directions before writing each pair. Do two map points a day for a week, then ask again.",
       "standards": ["6.NS.C.8", "MP4"],
       "lessons": ["g6-m07-l03"]

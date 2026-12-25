@@ -15,21 +15,21 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 
 ## The check
 
-1. **Parallelogram (6.G.A.1).** "A parallelogram has a base of 12 cm, a slanted side of 7 cm and a height of 5 cm. What is its area? Why not use the 7?" **Answer:** 60 square cm; the slanted side is not the height
-2. **Rectangle from coordinates (6.G.A.3).** "Plot (−2, 4), (6, 4), (6, −1) and (−2, −1). Find the side lengths, perimeter and area." **Answer:** 8 by 5 units; perimeter 26 units; area 40 square units
-3. **Net of a box (6.G.A.4).** "A box is 6 in by 4 in by 3 in. Sketch its net and find its surface area." **Answer:** 108 square in
-4. **Fraction cubes (6.G.A.2).** "A box is 2 in by 1 1/2 in by 1/2 in. How many half-inch cubes fill it? What is its volume? Check by multiplying the edges." **Answer:** 12 cubes, 1 1/2 cubic in
-5. **Triangle (6.G.A.1).** "A triangle has a base of 14 in and a height of 9 in. What is its area? Why take half?" **Answer:** 63 square in; two copies make a parallelogram
-6. **L-shaped room (6.G.A.1).** "A 12 ft by 10 ft room has a 4 ft by 5 ft corner missing. What is its area? Check a second way." **Answer:** 100 square ft
-7. **Missing corner (6.G.A.3).** "Three corners of a rectangle are (−3, −2), (−3, 4) and (5, 4). Find the fourth corner and the area." **Answer:** (5, −2); 48 square units
-8. **Square pyramid (6.G.A.4).** "A square pyramid has a base 8 cm on each side and triangle faces with a height of 5 cm. Draw its net and find its surface area." **Answer:** 144 square cm
-9. **V = B × h (6.G.A.2).** "A fish tank is 2 1/2 ft by 1 ft by 1 1/2 ft. Use V = B × h. What is B?" **Answer:** B = 2 1/2 square ft; V = 3 3/4 cubic ft
-10. **Trapezoid (6.G.A.1).** "A trapezoid has parallel sides of 5 m and 11 m and a height of 6 m. Find its area two ways." **Answer:** 48 square m
-11. **Triangular prism (6.G.A.4).** "A triangular prism has right triangle ends with sides 6, 8 and 10 cm and is 12 cm long. Draw its net and find its surface area." **Answer:** 336 square cm
+1. **Parallelogram (6.G.A.1).** "A parallelogram has a base of 15 cm, a slanted side of 8 cm and a height of 6 cm. What is its area? Why not use the 8?" **Answer:** 90 square cm; the slanted side is not the height
+2. **Rectangle from coordinates (6.G.A.3).** "Plot (−3, 4), (6, 4), (6, −2) and (−3, −2). Find the side lengths, perimeter and area." **Answer:** 9 by 6 units; perimeter 30 units; area 54 square units
+3. **Net of a box (6.G.A.4).** "A box is 7 in by 5 in by 2 in. Sketch its net and find its surface area." **Answer:** 118 square in
+4. **Fraction cubes (6.G.A.2).** "A box is 3 in by 1 1/2 in by 1/2 in. How many half-inch cubes fill it? What is its volume? Check by multiplying the edges." **Answer:** 18 cubes, 2 1/4 cubic in
+5. **Triangle (6.G.A.1).** "A triangle has a base of 16 in and a height of 7 in. What is its area? Why take half?" **Answer:** 56 square in; two copies make a parallelogram
+6. **L-shaped room (6.G.A.1).** "A 14 ft by 9 ft room has a 6 ft by 4 ft corner missing. What is its area? Check a second way." **Answer:** 102 square ft
+7. **Missing corner (6.G.A.3).** "Three corners of a rectangle are (−2, −3), (−2, 4) and (4, 4). Find the fourth corner and the area." **Answer:** (4, −3); 42 square units
+8. **Square pyramid (6.G.A.4).** "A square pyramid has a base 6 cm on each side and triangle faces with a height of 7 cm. Draw its net and find its surface area." **Answer:** 120 square cm
+9. **V = B × h (6.G.A.2).** "A fish tank is 4 1/2 ft by 1 ft by 1 1/2 ft. Use V = B × h. What is B?" **Answer:** B = 4 1/2 square ft; V = 6 3/4 cubic ft
+10. **Trapezoid (6.G.A.1).** "A trapezoid has parallel sides of 7 m and 13 m and a height of 8 m. Find its area two ways." **Answer:** 80 square m
+11. **Triangular prism (6.G.A.4).** "A triangular prism has right triangle ends with sides 5, 12 and 13 cm and is 10 cm long. Draw its net and find its surface area." **Answer:** 360 square cm
 12. **Fraction cube (6.G.A.2).** "A cube has edges of 3/4 in. How many quarter-inch cubes fill it? What is its volume?" **Answer:** 27 cubes, 27/64 cubic in
 13. **Mixed: a triangle on the coordinate plane (6.G.A.3, 6.G.A.1, MP2).** "A triangle has corners at (−4, −2), (4, −2) and (1, 5). Find a base and a height from the coordinates, then the area." **Answer:** Base 8, height 7, area 28 square units
 14. **Mixed: filling and covering (6.G.A.4, 6.G.A.2, MP4).** "A box is 4 in by 2 1/2 in by 2 in. How much does it hold, and how much cardboard makes it? Which answer would a packing company use to buy cardboard?" **Answer:** 20 cubic in; 46 square in; the 46 square in is the cardboard
-15. **On your own: slanted or straight up? (6.G.A.1).** For your child to work alone, in writing. "A parallelogram has a base of 9 centimeters, a slanted side of 5 centimeters and a height of 4 centimeters. A. Gia says the area is 9 × 5 = 45 square centimeters. Draw it and show why that is too big. B. Find the area. C. It is cut from corner to corner. What is the area of each triangle? D. Another triangle has the same area as one of these, but its base is 12 centimeters. How tall is it?" **Answer:** A: Cut off a triangle at one end and slide it to the other end. The rectangle is 9 by 4, not 9 by 5. B: 36 square centimeters. C: 18 square centimeters. D: 1/2 × 12 × h = 18, so h = 3 centimeters.
+15. **On your own: slanted or straight up? (6.G.A.1).** For your child to work alone, in writing. "A parallelogram has a base of 14 centimeters, a slanted side of 6 centimeters and a height of 5 centimeters. A. Gia says the area is 14 × 6 = 84 square centimeters. Draw it and show why that is too big. B. Find the area. C. It is cut from corner to corner. What is the area of each triangle? D. Another triangle has the same area as one of these, but its base is 10 centimeters. How tall is it?" **Answer:** A: Cut off a triangle at one end and slide it to the other end. The rectangle is 14 by 5, not 14 by 6. B: 70 square centimeters. C: 35 square centimeters. D: 1/2 × 10 × h = 35, so h = 7 centimeters.
 
 ## Record sheet
 
@@ -37,20 +37,20 @@ Date: ____________
 
 | Item | Lesson | Answer | Got it, Almost or Not yet | Notes |
 | --- | --- | --- | --- | --- |
-| 1 | g6-m11-l01 | 60 square cm | | |
-| 2 | g6-m11-l04 | 26 units around, 40 square units | | |
-| 3 | g6-m11-l05 | 108 square in | | |
-| 4 | g6-m11-l06 | 12 cubes, 1 1/2 cubic in | | |
-| 5 | g6-m11-l02 | 63 square in | | |
-| 6 | g6-m11-l03 | 100 square ft | | |
-| 7 | g6-m11-l04 | (5, −2), 48 square units | | |
-| 8 | g6-m11-l05 | 144 square cm | | |
-| 9 | g6-m11-l06 | 3 3/4 cubic ft | | |
-| 10 | g6-m11-l03 | 48 square m | | |
-| 11 | g6-m11-l05 | 336 square cm | | |
+| 1 | g6-m11-l01 | 90 square cm | | |
+| 2 | g6-m11-l04 | 30 units around, 54 square units | | |
+| 3 | g6-m11-l05 | 118 square in | | |
+| 4 | g6-m11-l06 | 18 cubes, 2 1/4 cubic in | | |
+| 5 | g6-m11-l02 | 56 square in | | |
+| 6 | g6-m11-l03 | 102 square ft | | |
+| 7 | g6-m11-l04 | (4, −3), 42 square units | | |
+| 8 | g6-m11-l05 | 120 square cm | | |
+| 9 | g6-m11-l06 | 6 3/4 cubic ft | | |
+| 10 | g6-m11-l03 | 80 square m | | |
+| 11 | g6-m11-l05 | 360 square cm | | |
 | 12 | g6-m11-l06 | 27/64 cubic in | | |
 | 13 | g6-m11-l04, g6-m11-l02 | 28 square units | | |
 | 14 | g6-m11-l05, g6-m11-l06 | 20 cubic in, 46 square in | | |
-| 15 | g6-m11-l01, g6-m11-l02 | 36; 18; 3 cm | | |
+| 15 | g6-m11-l01, g6-m11-l02 | 70; 35; 7 cm | | |
 
 **Total Got it:** ______ of 14 (items 1 to 14)

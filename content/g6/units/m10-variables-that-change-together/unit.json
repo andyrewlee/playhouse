@@ -48,8 +48,8 @@
     },
     {
       "id": "g6-m10-check-06",
-      "prompt": "Say: 'A phone plays a video, and the battery goes down. Which is the dependent variable: the minutes of video watched or the percent of battery left? Why can a dependent variable go down?'",
-      "lookFor": "The percent of battery left is dependent: it changes because of the minutes watched. Dependent means it depends on the other quantity, not that it gets bigger.",
+      "prompt": "Say: 'A family drives along a highway, and the gas in the tank goes down. Which is the dependent variable: the miles driven or the gallons of gas left? Why can a dependent variable go down?'",
+      "lookFor": "The gallons of gas left are dependent: they change because of the miles driven. Dependent means it depends on the other quantity, not that it gets bigger.",
       "ifNotYet": "Revisit g6-m10-l01. Ask 'Which one could you choose? Which one follows?' Play the Depends-On Hunt from the unit's activities for a week, including some quantities that go down, then ask again.",
       "standards": ["6.EE.C.9", "MP2"],
       "lessons": ["g6-m10-l01"]

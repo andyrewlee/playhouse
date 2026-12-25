@@ -8,25 +8,25 @@
   "checks": [
     {
       "id": "g6-m09-check-01",
-      "prompt": "Write the set 3, 5, 7, 9. Say: 'Which of these numbers makes 2x + 3 = 17 true? Show me how you checked.'",
-      "lookFor": "7. Your child substitutes each value: 2 × 3 + 3 = 9, 2 × 5 + 3 = 13, 2 × 7 + 3 = 17, 2 × 9 + 3 = 21, and only 7 gives 17.",
+      "prompt": "Write the set 2, 4, 6, 8. Say: 'Which of these numbers makes 3x + 2 = 20 true? Show me how you checked.'",
+      "lookFor": "6. Your child substitutes each value: 3 × 2 + 2 = 8, 3 × 4 + 2 = 14, 3 × 6 + 2 = 20, 3 × 8 + 2 = 26, and only 6 gives 20.",
       "ifNotYet": "Revisit g6-m09-l01. Cover the x with a sticky note and write each value on it in turn, working out the left side every time. Do one set a day for a week, then ask again.",
       "standards": ["6.EE.B.5", "MP6"],
       "lessons": ["g6-m09-l01"]
     },
     {
       "id": "g6-m09-check-02",
-      "prompt": "Say: 'Solve n + 3.5 = 8.2. Then check your answer.'",
-      "lookFor": "n = 4.7. Your child subtracts 3.5 from both sides (8.2 − 3.5 = 4.7) and checks that 4.7 + 3.5 = 8.2.",
-      "ifNotYet": "Revisit g6-m09-l03. Draw a bar of 8.2 split into a part of 3.5 and an unknown part, and ask 'What do you take away from both sides?' Do one decimal equation a day for a week, then ask again.",
+      "prompt": "Say: 'Solve n + 2.6 = 7.1. Then check your answer.'",
+      "lookFor": "n = 4.5. Your child subtracts 2.6 from both sides (7.1 − 2.6 = 4.5) and checks that 4.5 + 2.6 = 7.1.",
+      "ifNotYet": "Revisit g6-m09-l03. Draw a bar of 7.1 split into a part of 2.6 and an unknown part, and ask 'What do you take away from both sides?' Do one decimal equation a day for a week, then ask again.",
       "standards": ["6.EE.B.7", "MP4"],
       "lessons": ["g6-m09-l03"]
     },
     {
       "id": "g6-m09-check-03",
-      "prompt": "Say: 'Carry-on bags must weigh less than 22 pounds. Write an inequality for the weight w of a bag that is allowed, name three weights that work, and draw it on a number line.'",
-      "lookFor": "w < 22, with weights such as 21, 15.5 and 8. The graph has an open circle at 22 and an arrow to the left. Your child says 22 itself is not allowed.",
-      "ifNotYet": "Revisit g6-m09-l06. Test 21, 22 and 23 by asking 'Is this less than 22?' before drawing, then draw the open circle at the edge. Do one condition a day for a week, then ask again.",
+      "prompt": "Say: 'A box for the top shelf must weigh less than 15 pounds. Write an inequality for the weight w of a box that is allowed, name three weights that work, and draw it on a number line.'",
+      "lookFor": "w < 15, with weights such as 14, 9.5 and 3. The graph has an open circle at 15 and an arrow to the left. Your child says 15 itself is not allowed.",
+      "ifNotYet": "Revisit g6-m09-l06. Test 14, 15 and 16 by asking 'Is this less than 15?' before drawing, then draw the open circle at the edge. Do one condition a day for a week, then ask again.",
       "standards": ["6.EE.B.8", "MP4"],
       "lessons": ["g6-m09-l06"]
     },
@@ -40,9 +40,9 @@
     },
     {
       "id": "g6-m09-check-05",
-      "prompt": "Say: 'Solve (3/4)x = 9. Show me with a tape diagram or an equation.'",
-      "lookFor": "x = 12. Three of four equal parts make 9, so each part is 3 and four parts are 12. Or 9 ÷ 3/4 = 9 × 4/3 = 12. Your child checks: 3/4 of 12 is 9.",
-      "ifNotYet": "Revisit g6-m09-l04. Draw a bar cut into 4 equal parts, shade 3 and label the shaded part 9, then ask 'How much is one part?' Do one fraction equation a day for a week, then ask again.",
+      "prompt": "Say: 'Solve (4/5)x = 12. Show me with a tape diagram or an equation.'",
+      "lookFor": "x = 15. Four of five equal parts make 12, so each part is 3 and five parts are 15. Or 12 ÷ 4/5 = 12 × 5/4 = 15. Your child checks: 4/5 of 15 is 12.",
+      "ifNotYet": "Revisit g6-m09-l04. Draw a bar cut into 5 equal parts, shade 4 and label the shaded part 12, then ask 'How much is one part?' Do one fraction equation a day for a week, then ask again.",
       "standards": ["6.EE.B.7", "MP7"],
       "lessons": ["g6-m09-l04"]
     },
@@ -56,16 +56,16 @@
     },
     {
       "id": "g6-m09-check-07",
-      "prompt": "Say: 'Kofi has read 3/8 of a book. That is 96 pages. Choose a letter, say what it stands for, write an equation and solve it.'",
-      "lookFor": "Let p be the number of pages in the book. (3/8)p = 96, so p = 256 pages. Each eighth is 96 ÷ 3 = 32 pages, and 8 × 32 = 256. Your child defines the variable with its units.",
+      "prompt": "Say: 'Kofi has put together 5/8 of the pieces of a puzzle. That is 240 pieces. Choose a letter, say what it stands for, write an equation and solve it to find how many pieces the puzzle has.'",
+      "lookFor": "Let p be the number of pieces in the puzzle. (5/8)p = 240, so p = 384 pieces. Each eighth is 240 ÷ 5 = 48 pieces, and 8 × 48 = 384. Your child defines the variable with its units.",
       "ifNotYet": "Revisit g6-m09-l05. Start every story by finishing the sentence 'Let ___ be the number of ___.' Then draw a tape diagram in eighths. Do one story a day for a week, then ask again.",
       "standards": ["6.EE.B.6", "6.EE.B.7", "MP4"],
       "lessons": ["g6-m09-l05"]
     },
     {
       "id": "g6-m09-check-08",
-      "prompt": "Say: 'Solve y + 3/8 = 5/4.'",
-      "lookFor": "y = 7/8. Your child renames 5/4 as 10/8, subtracts 3/8 from both sides and gets 7/8, then checks that 7/8 + 3/8 = 10/8 = 5/4.",
+      "prompt": "Say: 'Solve y + 3/10 = 6/5.'",
+      "lookFor": "y = 9/10. Your child renames 6/5 as 12/10, subtracts 3/10 from both sides and gets 9/10, then checks that 9/10 + 3/10 = 12/10 = 6/5.",
       "ifNotYet": "Revisit g6-m09-l03. Rename both fractions with the same bottom number before subtracting, using paper fraction strips if they help. Do one fraction equation a day for a week, then ask again.",
       "standards": ["6.EE.B.7", "MP4"],
       "lessons": ["g6-m09-l03"]
@@ -80,24 +80,24 @@
     },
     {
       "id": "g6-m09-check-10",
-      "prompt": "Write b + 6 = 14 and 'The perimeter of a square with side s is 4s.' Say: 'In which one does the letter stand for one unknown number, and in which can it stand for many numbers? Explain.'",
-      "lookFor": "In b + 6 = 14, b is one unknown number, 8. In 4s, s can be any positive length, so the letter stands for many numbers.",
+      "prompt": "Write k − 5 = 9 and 'The perimeter of a triangle with three equal sides of length t is 3t.' Say: 'In which one does the letter stand for one unknown number, and in which can it stand for many numbers? Explain.'",
+      "lookFor": "In k − 5 = 9, k is one unknown number, 14. In 3t, t can be any positive length, so the letter stands for many numbers.",
       "ifNotYet": "Revisit g6-m09-l02. For each one ask 'Can you find the letter's value, or can it change?' Sort a few expressions and equations into the two kinds each day for a week, then ask again.",
       "standards": ["6.EE.B.6", "MP2"],
       "lessons": ["g6-m09-l02"]
     },
     {
       "id": "g6-m09-check-11",
-      "prompt": "Say: 'Grapes cost $2.40 a pound. Lee paid $6.00. Write and solve an equation for the number of pounds.'",
-      "lookFor": "2.4p = 6, so p = 6 ÷ 2.4 = 2.5 pounds. Your child checks: 2.4 × 2.5 = 6.",
+      "prompt": "Say: 'Almonds cost $5.60 a pound. Lee paid $8.40. Write and solve an equation for the number of pounds.'",
+      "lookFor": "5.6p = 8.4, so p = 8.4 ÷ 5.6 = 1.5 pounds. Your child checks: 5.6 × 1.5 = 8.4.",
       "ifNotYet": "Revisit g6-m09-l04. Try whole numbers first ('At $2 a pound, how many pounds for $6?') to see that you divide, then use the decimals. Do one price story a day for a week, then ask again.",
       "standards": ["6.EE.B.7", "MP4"],
       "lessons": ["g6-m09-l04"]
     },
     {
       "id": "g6-m09-check-12",
-      "prompt": "Say: 'Is 2/3 a solution of 3x = 2? Is 0.5 a solution of 4x = 3? Check each by substitution.'",
-      "lookFor": "Yes: 3 × 2/3 = 6/3 = 2. No: 4 × 0.5 = 2, not 3.",
+      "prompt": "Say: 'Is 3/4 a solution of 8x = 6? Is 0.5 a solution of 6x = 4? Check each by substitution.'",
+      "lookFor": "Yes: 8 × 3/4 = 24/4 = 6. No: 6 × 0.5 = 3, not 4.",
       "ifNotYet": "Revisit g6-m09-l01. Write the value on a sticky note over the x and work out the left side before deciding. Test one fraction or decimal each day for a week, then ask again.",
       "standards": ["6.EE.B.5", "MP6"],
       "lessons": ["g6-m09-l01"]

@@ -16,9 +16,9 @@
     },
     {
       "id": "g6-m01-check-02",
-      "prompt": "Say: '$75 buys 15 hamburgers. What is the unit rate? Say it in a sentence with per.'",
-      "lookFor": "'$5 per hamburger.' 75 ÷ 15 = 5. Your child names both units, dollars and hamburgers. '1/5 of a hamburger per dollar' is a true unit rate too; count it, then ask 'And what does one hamburger cost?'",
-      "ifNotYet": "Revisit g6-m01-l02. Ask 'How many dollars for 1 hamburger?' and write the ratio with its units before dividing. Do one price story a day for a week, then ask again.",
+      "prompt": "Say: '$96 buys 12 pizzas. What is the unit rate? Say it in a sentence with per.'",
+      "lookFor": "'$8 per pizza.' 96 ÷ 12 = 8. Your child names both units, dollars and pizzas. '1/8 of a pizza per dollar' is a true unit rate too; count it, then ask 'And what does one pizza cost?'",
+      "ifNotYet": "Revisit g6-m01-l02. Ask 'How many dollars for 1 pizza?' and write the ratio with its units before dividing. Do one price story a day for a week, then ask again.",
       "standards": ["6.RP.A.2", "MP6"],
       "lessons": ["g6-m01-l02"]
     },
@@ -56,40 +56,40 @@
     },
     {
       "id": "g6-m01-check-07",
-      "prompt": "Say: 'A recipe uses 3 cups of flour for every 4 cups of sugar. Tell me both unit rates and what each one means.'",
-      "lookFor": "3/4 cup of flour per cup of sugar, and 4/3 = 1 1/3 cups of sugar per cup of flour. Your child says which ingredient is the 1 each time.",
-      "ifNotYet": "Revisit g6-m01-l02. Share 3 cups of flour among 4 cups of sugar with real measuring cups, then switch. Find both unit rates of one ratio a day for a week, then ask again.",
+      "prompt": "Say: 'A trail mix uses 3 cups of nuts for every 5 cups of raisins. Tell me both unit rates and what each one means.'",
+      "lookFor": "3/5 cup of nuts per cup of raisins, and 5/3 = 1 2/3 cups of raisins per cup of nuts. Your child says which food is the 1 each time.",
+      "ifNotYet": "Revisit g6-m01-l02. Share 3 cups of rice among 5 bowls with real measuring cups, then switch. Find both unit rates of one ratio a day for a week, then ask again.",
       "standards": ["6.RP.A.2"],
       "lessons": ["g6-m01-l02"]
     },
     {
       "id": "g6-m01-check-08",
-      "prompt": "Say: 'If 7 hours of work mows 4 lawns, how many lawns can be mowed in 35 hours? At what rate were the lawns mowed?'",
-      "lookFor": "20 lawns (35 hours is 5 groups of 7 hours, and 5 × 4 = 20). The rate is 4/7 of a lawn per hour, or 7/4 = 1 3/4 hours per lawn.",
-      "ifNotYet": "Revisit g6-m01-l05. Make a ratio table from 7 hours : 4 lawns up to 35 hours, then add a row for 1 hour. Do one work-rate story a day for a week, then ask again.",
+      "prompt": "Say: 'If 9 hours of work paints 5 rooms, how many rooms can be painted in 45 hours? At what rate were the rooms painted?'",
+      "lookFor": "25 rooms (45 hours is 5 groups of 9 hours, and 5 × 5 = 25). The rate is 5/9 of a room per hour, or 9/5 = 1 4/5 hours per room.",
+      "ifNotYet": "Revisit g6-m01-l05. Make a ratio table from 9 hours : 5 rooms up to 45 hours, then add a row for 1 hour. Do one work-rate story a day for a week, then ask again.",
       "standards": ["6.RP.A.3.b", "MP1"],
       "lessons": ["g6-m01-l05"]
     },
     {
       "id": "g6-m01-check-09",
-      "prompt": "Say: 'Lemonade A is 2 cups of lemon juice to 3 cups of water. Lemonade B is 3 cups of lemon juice to 5 cups of water. Which is more lemony? Show it with tables.'",
-      "lookFor": "Lemonade A. With 15 cups of water, A uses 10 cups of lemon juice and B uses 9. Or with 6 cups of lemon juice, A has 9 cups of water and B has 10. Your child builds both tables to a matching amount before comparing.",
+      "prompt": "Say: 'Lemonade A is 4 cups of lemon juice to 7 cups of water. Lemonade B is 3 cups of lemon juice to 5 cups of water. Which is more lemony? Show it with tables.'",
+      "lookFor": "Lemonade B. With 35 cups of water, B uses 21 cups of lemon juice and A uses 20. Or with 12 cups of lemon juice, B has 20 cups of water and A has 21. Your child builds both tables to a matching amount before comparing.",
       "ifNotYet": "Revisit g6-m01-l03. Build both tables side by side and circle the water amount they share. Play Taste Test Showdown for a week, then ask again.",
       "standards": ["6.RP.A.3.a", "MP7"],
       "lessons": ["g6-m01-l03"]
     },
     {
       "id": "g6-m01-check-10",
-      "prompt": "Draw two lines from (0, 0): one through (2, 6) and one through (2, 4). Say: 'The x-axis is hours and the y-axis is miles walked. Which walker is faster? How does the graph show it, and what is each walker's speed?'",
-      "lookFor": "The walker on the line through (2, 6) is faster: 3 miles per hour, against 2 miles per hour. That line is steeper, and at x = 1 it is higher.",
+      "prompt": "Draw two lines from (0, 0): one through (3, 12) and one through (3, 9). Say: 'The x-axis is hours and the y-axis is miles walked. Which walker is faster? How does the graph show it, and what is each walker's speed?'",
+      "lookFor": "The walker on the line through (3, 12) is faster: 4 miles per hour, against 3 miles per hour. That line is steeper, and at x = 1 it is higher.",
       "ifNotYet": "Revisit g6-m01-l04. Put a finger on x = 1 and slide up to each line to read each unit rate. Play Ratio Line Battle for a week, then ask again.",
       "standards": ["6.RP.A.3.a", "MP4"],
       "lessons": ["g6-m01-l04"]
     },
     {
       "id": "g6-m01-check-11",
-      "prompt": "Say: 'A car drives at a constant speed and goes 165 miles in 3 hours. How far does it go in 5 hours? How long does it take to go 220 miles?'",
-      "lookFor": "The speed is 55 miles per hour (165 ÷ 3). In 5 hours it goes 275 miles. 220 miles takes 4 hours (220 ÷ 55).",
+      "prompt": "Say: 'A car drives at a constant speed and goes 208 miles in 4 hours. How far does it go in 7 hours? How long does it take to go 260 miles?'",
+      "lookFor": "The speed is 52 miles per hour (208 ÷ 4). In 7 hours it goes 364 miles. 260 miles takes 5 hours (260 ÷ 52).",
       "ifNotYet": "Revisit g6-m01-l05. Fill in the 1-hour row of a table first, then use it. Play Hundred-Mile Bike Tour from that lesson for a week, then ask again.",
       "standards": ["6.RP.A.3.b"],
       "lessons": ["g6-m01-l05"]

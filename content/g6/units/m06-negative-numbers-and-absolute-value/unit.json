@@ -8,64 +8,64 @@
   "checks": [
     {
       "id": "g6-m06-check-01",
-      "prompt": "Say: 'Write a number for each one: 8 degrees Celsius below zero, a trail 450 feet above sea level, and a debit of 25 dollars. Then tell me what 0 means in each one.'",
-      "lookFor": "−8 °C, 450 (or +450) feet and −25 dollars. 0 °C is the freezing point of water, 0 feet is sea level, and 0 dollars of change means no money in or out ('no money in the account and nothing owed' counts too).",
+      "prompt": "Say: 'Write a number for each one: 11 degrees Celsius below zero, a trail 620 feet above sea level, and a debit of 35 dollars. Then tell me what 0 means in each one.'",
+      "lookFor": "−11 °C, 620 (or +620) feet and −35 dollars. 0 °C is the freezing point of water, 0 feet is sea level, and 0 dollars of change means no money in or out ('no money in the account and nothing owed' counts too).",
       "ifNotYet": "Revisit g6-m06-l01. Before writing each number, ask 'Up or down? In or out?' and point to 0 on a thermometer or number line. Do two situations a day for a week, then ask again.",
       "standards": ["6.NS.C.5", "MP2"],
       "lessons": ["g6-m06-l01"]
     },
     {
       "id": "g6-m06-check-02",
-      "prompt": "Write −(−8) and 'the opposite of −2.5'. Say: 'What number is each one? Show me on the number line.'",
-      "lookFor": "8 and 2.5. For −(−8), your child flips 8 across 0 to −8 and back again; for the opposite of −2.5, they find the point the same distance from 0 on the other side.",
+      "prompt": "Write −(−13) and 'the opposite of −9.5'. Say: 'What number is each one? Show me on the number line.'",
+      "lookFor": "13 and 9.5. For −(−13), your child flips 13 across 0 to −13 and back again; for the opposite of −9.5, they find the point the same distance from 0 on the other side.",
       "ifNotYet": "Revisit g6-m06-l02. Read every minus sign as 'the opposite of' and flip a coin across 0 for each one. Do two of these a day for a week, then ask again.",
       "standards": ["6.NS.C.6.a", "MP7"],
       "lessons": ["g6-m06-l02"]
     },
     {
       "id": "g6-m06-check-03",
-      "prompt": "Say: 'Mo's bank balance is −30 dollars. How much does Mo owe? Write it with absolute value bars and explain what the bars mean.'",
-      "lookFor": "Mo owes 30 dollars: |−30| = 30. The bars mean distance from 0, so the absolute value gives the size of the debt and the sign tells it is a debt.",
-      "ifNotYet": "Revisit g6-m06-l05. Measure the distance from 0 to −30 on a number line marked by 10s with string, and say 'the string is the size of the debt'. Do one money story a day for a week.",
+      "prompt": "Say: 'Mo's bank balance is −85 dollars. How much does Mo owe? Write it with absolute value bars and explain what the bars mean.'",
+      "lookFor": "Mo owes 85 dollars: |−85| = 85. The bars mean distance from 0, so the absolute value gives the size of the debt and the sign tells it is a debt.",
+      "ifNotYet": "Revisit g6-m06-l05. Measure the distance from 0 to −85 on a number line marked by 10s with string, and say 'the string is the size of the debt'. Do one money story a day for a week.",
       "standards": ["6.NS.C.7.c", "MP2"],
       "lessons": ["g6-m06-l05"]
     },
     {
       "id": "g6-m06-check-04",
-      "prompt": "Draw a number line from −3 to 3 with only the integers marked. Say: 'Place −2.5, 1 3/4, −0.5 and −1 1/4. Tell me how you knew where each goes.'",
-      "lookFor": "−2.5 halfway between −2 and −3; 1 3/4 three quarters of the way from 1 to 2; −0.5 halfway between 0 and −1; −1 1/4 one quarter of the way from −1 toward −2.",
+      "prompt": "Draw a number line from −3 to 3 with only the integers marked. Say: 'Place −1.5, 2 1/4, −0.25 and −2 3/4. Tell me how you knew where each goes.'",
+      "lookFor": "−1.5 halfway between −1 and −2; 2 1/4 one quarter of the way from 2 to 3; −0.25 one quarter of the way from 0 toward −1; −2 3/4 three quarters of the way from −2 toward −3.",
       "ifNotYet": "Revisit g6-m06-l03. Split the spaces into halves and fourths with small marks first, and ask 'Which two integers is it between?' for each number. Place two numbers a day for a week.",
       "standards": ["6.NS.C.6.c", "MP6"],
       "lessons": ["g6-m06-l03"]
     },
     {
       "id": "g6-m06-check-05",
-      "prompt": "Write −3 ? −7. Say: 'Put in < or >, and explain using the number line.'",
-      "lookFor": "−3 > −7, because −3 is to the right of −7 on the number line. Your child explains with position, not with the size of 3 and 7.",
+      "prompt": "Write −2 ? −6. Say: 'Put in < or >, and explain using the number line.'",
+      "lookFor": "−2 > −6, because −2 is to the right of −6 on the number line. Your child explains with position, not with the size of 2 and 6.",
       "ifNotYet": "Revisit g6-m06-l04. Put a coin on each number and ask 'Which coin is farther right?' Compare two pairs a day for a week, saying the position out loud.",
       "standards": ["6.NS.C.7.a"],
       "lessons": ["g6-m06-l04"]
     },
     {
       "id": "g6-m06-check-06",
-      "prompt": "Say: 'An account balance is less than −30 dollars. Give me two balances it could be. Is the debt more or less than 30 dollars? Explain.'",
-      "lookFor": "Any two balances less than −30, such as −35 and −60. The debt is more than 30 dollars: a balance farther left than −30 is farther from 0.",
-      "ifNotYet": "Revisit g6-m06-l06. Mark −30, point to the numbers less than it, and measure each one's distance from 0 in a second color. Do one balance story a day for a week.",
+      "prompt": "Say: 'An account balance is less than −55 dollars. Give me two balances it could be. Is the debt more or less than 55 dollars? Explain.'",
+      "lookFor": "Any two balances less than −55, such as −60 and −100. The debt is more than 55 dollars: a balance farther left than −55 is farther from 0.",
+      "ifNotYet": "Revisit g6-m06-l06. Mark −55, point to the numbers less than it, and measure each one's distance from 0 in a second color. Do one balance story a day for a week.",
       "standards": ["6.NS.C.7.d", "MP3"],
       "lessons": ["g6-m06-l06"]
     },
     {
       "id": "g6-m06-check-07",
-      "prompt": "Say: 'At 6 a.m. it was −8 °C. At noon it was −2.5 °C. Write an inequality that compares them and tell me what it means about the weather.'",
-      "lookFor": "−2.5 > −8 (or −8 < −2.5). It was warmer at noon.",
+      "prompt": "Say: 'At 6 a.m. it was −9 °C. At noon it was −3.5 °C. Write an inequality that compares them and tell me what it means about the weather.'",
+      "lookFor": "−3.5 > −9 (or −9 < −3.5). It was warmer at noon.",
       "ifNotYet": "Revisit g6-m06-l04. Mark both temperatures on a vertical number line and ask 'Which is higher? Which is warmer?' Write one comparison a day from a weather forecast for a week.",
       "standards": ["6.NS.C.7.b"],
       "lessons": ["g6-m06-l04"]
     },
     {
       "id": "g6-m06-check-08",
-      "prompt": "Say: 'A diver is 12 meters below the surface of a lake and a gull flies 12 meters above it. Write a number for each. What does 0 stand for? What is the same and what is different?'",
-      "lookFor": "−12 meters and 12 meters. 0 is the lake surface. Both are 12 meters from the surface but in opposite directions.",
+      "prompt": "Say: 'A whale is 15 meters below the surface of the sea and a drone flies 15 meters above it. Write a number for each. What does 0 stand for? What is the same and what is different?'",
+      "lookFor": "−15 meters and 15 meters. 0 is the surface of the sea. Both are 15 meters from the surface but in opposite directions.",
       "ifNotYet": "Revisit g6-m06-l01. Draw a vertical line with the surface at 0 and move a toy up and down. Ask 'Which way from 0? How far?' Do one up-and-down story a day for a week.",
       "standards": ["6.NS.C.5"],
       "lessons": ["g6-m06-l01"]
@@ -80,40 +80,40 @@
     },
     {
       "id": "g6-m06-check-10",
-      "prompt": "Give grid paper with both axes from −5 to 5. Say: 'Plot (−3, 2), (4, −1) and (−2.5, −4). Then draw a vertical number line counting by 5s from −20 to 20 and mark −12.5.'",
-      "lookFor": "Points at left 3 up 2, right 4 down 1, and left 2.5 down 4. −12.5 goes halfway between −10 and −15, below 0.",
+      "prompt": "Give grid paper with both axes from −5 to 5. Say: 'Plot (−4, 1), (3, −2) and (−1.5, −3). Then draw a vertical number line counting by 5s from −20 to 20 and mark −7.5.'",
+      "lookFor": "Points at left 4 up 1, right 3 down 2, and left 1.5 down 3. −7.5 goes halfway between −5 and −10, below 0.",
       "ifNotYet": "Revisit g6-m06-l03. Say 'first number: left or right; second number: down or up', and before reading any line ask 'What is each space worth?' Plot two points a day for a week.",
       "standards": ["6.NS.C.6.c"],
       "lessons": ["g6-m06-l03"]
     },
     {
       "id": "g6-m06-check-11",
-      "prompt": "Say: 'Name both numbers whose absolute value is 3.5. Is there a number whose absolute value is −3.5? Then tell me: which is farther from sea level, a submarine at −250 meters or a hilltop at 180 meters?'",
-      "lookFor": "3.5 and −3.5; no number has an absolute value of −3.5, because a distance can't be negative. The submarine, because |−250| = 250 is more than 180.",
+      "prompt": "Say: 'Name both numbers whose absolute value is 4.8. Is there a number whose absolute value is −4.8? Then tell me: which is farther from sea level, a submarine at −320 meters or a hilltop at 270 meters?'",
+      "lookFor": "4.8 and −4.8; no number has an absolute value of −4.8, because a distance can't be negative. The submarine, because |−320| = 320 is more than 270.",
       "ifNotYet": "Revisit g6-m06-l05. Use string to find all the numbers a given distance from 0, and compare distances, not positions, for 'farther from'. Do two a day for a week.",
       "standards": ["6.NS.C.7.c"],
       "lessons": ["g6-m06-l05"]
     },
     {
       "id": "g6-m06-check-12",
-      "prompt": "Write −1.2, 0.5, −3/4, −2 and −1/4 on cards. Say: 'Put these in order from least to greatest and tell me how you checked.'",
-      "lookFor": "−2, −1.2, −3/4, −1/4, 0.5. Your child places them on a number line or compares how far each negative number is from 0.",
+      "prompt": "Write −1.6, 0.25, −4/5, −3 and −1/5 on cards. Say: 'Put these in order from least to greatest and tell me how you checked.'",
+      "lookFor": "−3, −1.6, −4/5, −1/5, 0.25. Your child places them on a number line or compares how far each negative number is from 0.",
       "ifNotYet": "Revisit g6-m06-l04. Place the cards on a number line first, then read them left to right. Order one set of four cards a day for a week.",
       "standards": ["6.NS.C.7.a", "MP3"],
       "lessons": ["g6-m06-l04"]
     },
     {
       "id": "g6-m06-check-13",
-      "prompt": "Say: 'A hiker in a canyon is at −20 meters and a friend is at −35 meters. Write an inequality and say who is higher. Then explain what −20 > −35 means in this story.'",
-      "lookFor": "−20 > −35 (or −35 < −20). The hiker at −20 meters is higher; the statement means −20 meters is a higher elevation.",
+      "prompt": "Say: 'A hiker in a canyon is at −25 meters and a friend is at −60 meters. Write an inequality and say who is higher. Then explain what −25 > −60 means in this story.'",
+      "lookFor": "−25 > −60 (or −60 < −25). The hiker at −25 meters is higher; the statement means −25 meters is a higher elevation.",
       "ifNotYet": "Revisit g6-m06-l04. Put both elevations on a vertical number line and ask 'Which is higher?' before writing the sign. Do one elevation comparison a day for a week.",
       "standards": ["6.NS.C.7.b", "MP2"],
       "lessons": ["g6-m06-l04"]
     },
     {
       "id": "g6-m06-check-14",
-      "prompt": "Say: 'Riley says −60 feet is greater than −20 feet because 60 is bigger than 20. What does Riley probably mean, and how should Riley say it correctly?'",
-      "lookFor": "Riley means −60 feet is deeper, farther from sea level: |−60| > |−20|. As numbers, −60 < −20, because −60 is lower. Your child gives both statements and says which one is about depth.",
+      "prompt": "Say: 'Riley says −90 feet is greater than −40 feet because 90 is bigger than 40. What does Riley probably mean, and how should Riley say it correctly?'",
+      "lookFor": "Riley means −90 feet is deeper, farther from sea level: |−90| > |−40|. As numbers, −90 < −40, because −90 is lower. Your child gives both statements and says which one is about depth.",
       "ifNotYet": "Revisit g6-m06-l06. Put both elevations on a vertical number line and ask 'Which is lower? Which is farther from sea level?' Talk through one pair a day for a week.",
       "standards": ["6.NS.C.7.d", "MP3"],
       "lessons": ["g6-m06-l06"]

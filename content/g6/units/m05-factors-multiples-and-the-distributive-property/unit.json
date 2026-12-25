@@ -8,112 +8,112 @@
   "checks": [
     {
       "id": "g6-m05-check-01",
-      "prompt": "Say: 'Make a factor tree for 84 and write its prime factorization. Then start a second tree for 84 a different way and compare.'",
-      "lookFor": "84 = 2 × 2 × 3 × 7 both times, for example 84 → 4 × 21 and 84 → 2 × 42. Your child says every tree for 84 ends with the same primes.",
+      "prompt": "Say: 'Make a factor tree for 140 and write its prime factorization. Then start a second tree for 140 a different way and compare.'",
+      "lookFor": "140 = 2 × 2 × 5 × 7 both times, for example 140 → 4 × 35 and 140 → 2 × 70. Your child says every tree for 140 ends with the same primes.",
       "ifNotYet": "Revisit g6-m05-l01. Build one factor tree a day for a week, splitting off the smallest prime first and circling each prime, then ask again.",
       "standards": ["6.NS.B.4", "MP7"],
       "lessons": ["g6-m05-l01"]
     },
     {
       "id": "g6-m05-check-02",
-      "prompt": "Say: 'What is the greatest common factor of 42 and 56? Show me how you found it.'",
-      "lookFor": "14. Either by listing factors (the greatest number in both lists is 14) or by shared primes (42 = 2 × 3 × 7 and 56 = 2 × 2 × 2 × 7 share 2 × 7).",
+      "prompt": "Say: 'What is the greatest common factor of 36 and 90? Show me how you found it.'",
+      "lookFor": "18. Either by listing factors (the greatest number in both lists is 18) or by shared primes (36 = 2 × 2 × 3 × 3 and 90 = 2 × 3 × 3 × 5 share 2 × 3 × 3).",
       "ifNotYet": "Revisit g6-m05-l02. Write the two factor lists side by side and circle the numbers in both. Find one GCF a day for a week, then ask again.",
       "standards": ["6.NS.B.4"],
       "lessons": ["g6-m05-l02"]
     },
     {
       "id": "g6-m05-check-03",
-      "prompt": "Say: 'One light flashes every 6 seconds and another every 8 seconds. They flash together right now. How many seconds until they next flash together?'",
-      "lookFor": "24 seconds, the least common multiple of 6 and 8. Your child lists multiples (8, 16, 24) or uses primes, and says it is the LCM because the flashes have to line up again.",
+      "prompt": "Say: 'One light flashes every 12 seconds and another every 18 seconds. They flash together right now. How many seconds until they next flash together?'",
+      "lookFor": "36 seconds, the least common multiple of 12 and 18. Your child lists multiples (18, 36) or uses primes, and says it is the LCM because the flashes have to line up again.",
       "ifNotYet": "Revisit g6-m05-l03. Mark multiples of both numbers on a paper number line in two colors and find the first number with both colors. Play Clap and Stomp from that lesson for a week, then ask again.",
       "standards": ["6.NS.B.4", "MP4"],
       "lessons": ["g6-m05-l03"]
     },
     {
       "id": "g6-m05-check-04",
-      "prompt": "Say: 'Work out 7 × 23 in your head with the distributive property. Then draw an area model that shows why it works.'",
-      "lookFor": "7 × (20 + 3) = 140 + 21 = 161. The area model is a rectangle 7 tall split into parts 20 and 3 long.",
+      "prompt": "Say: 'Work out 6 × 38 in your head with the distributive property. Then draw an area model that shows why it works.'",
+      "lookFor": "6 × (30 + 8) = 180 + 48 = 228. The area model is a rectangle 6 tall split into parts 30 and 8 long.",
       "ifNotYet": "Revisit g6-m05-l04. Draw each product on grid paper and shade the two parts in two colors before adding. Do one product a day for a week, then ask again.",
       "standards": ["6.NS.B.4", "MP7"],
       "lessons": ["g6-m05-l04"]
     },
     {
       "id": "g6-m05-check-05",
-      "prompt": "Write 36 + 8. Say: 'Use the greatest common factor to write this sum as a product. Check it.'",
-      "lookFor": "4 × (9 + 2). The GCF of 36 and 8 is 4, 36 = 4 × 9 and 8 = 4 × 2. Check: 4 × 11 = 44 = 36 + 8.",
+      "prompt": "Write 28 + 12. Say: 'Use the greatest common factor to write this sum as a product. Check it.'",
+      "lookFor": "4 × (7 + 3). The GCF of 28 and 12 is 4, 28 = 4 × 7 and 12 = 4 × 3. Check: 4 × 10 = 40 = 28 + 12.",
       "ifNotYet": "Revisit g6-m05-l05. Use the three-step card: find the GCF, divide each number by it, write GCF × (first + second). Factor one sum a day for a week, then ask again.",
       "standards": ["6.NS.B.4"],
       "lessons": ["g6-m05-l05"]
     },
     {
       "id": "g6-m05-check-06",
-      "prompt": "Say: 'Is 91 prime or composite? Convince me.'",
-      "lookFor": "Composite: 91 = 7 × 13. Your child tests 2, 3, 5 and 7 in order instead of guessing from how the number looks. Going straight to 7 × 13 counts too.",
+      "prompt": "Say: 'Is 119 prime or composite? Convince me.'",
+      "lookFor": "Composite: 119 = 7 × 17. Your child tests 2, 3, 5 and 7 in order instead of guessing from how the number looks. Going straight to 7 × 17 counts too.",
       "ifNotYet": "Revisit g6-m05-l01. Keep a test card with 2, 3, 5 and 7 on it and test one tricky number a day for a week (51, 57, 87, 91), then ask again.",
       "standards": ["6.NS.B.4"],
       "lessons": ["g6-m05-l01"]
     },
     {
       "id": "g6-m05-check-07",
-      "prompt": "Say: 'A florist has 48 roses and 36 daisies and makes identical bouquets with every flower. What is the greatest number of bouquets? What is in each one?'",
-      "lookFor": "12 bouquets, each with 4 roses and 3 daisies. Your child explains the number of bouquets must divide both 48 and 36, so it is the GCF.",
+      "prompt": "Say: 'A florist has 54 roses and 42 daisies and makes identical bouquets with every flower. What is the greatest number of bouquets? What is in each one?'",
+      "lookFor": "6 bouquets, each with 9 roses and 7 daisies. Your child explains the number of bouquets must divide both 54 and 42, so it is the GCF.",
       "ifNotYet": "Revisit g6-m05-l02. Act out smaller versions with beans and pasta in cups. Play Snack Bag Factory from that lesson for a week, then ask again.",
       "standards": ["6.NS.B.4", "MP1"],
       "lessons": ["g6-m05-l02"]
     },
     {
       "id": "g6-m05-check-08",
-      "prompt": "Say: 'What is the least common multiple of 9 and 12?'",
-      "lookFor": "36. Multiples of 12 are 12, 24, 36, and 36 is the first one 9 divides. Or 9 = 3 × 3 and 12 = 2 × 2 × 3, so the LCM is 2 × 2 × 3 × 3 = 36.",
+      "prompt": "Say: 'What is the least common multiple of 12 and 16?'",
+      "lookFor": "48. Multiples of 16 are 16, 32, 48, and 48 is the first one 12 divides. Or 12 = 2 × 2 × 3 and 16 = 2 × 2 × 2 × 2, so the LCM is 2 × 2 × 2 × 2 × 3 = 48.",
       "ifNotYet": "Revisit g6-m05-l03. List the multiples of the bigger number and test each one with the smaller number. Do one pair a day for a week, then ask again.",
       "standards": ["6.NS.B.4"],
       "lessons": ["g6-m05-l03"]
     },
     {
       "id": "g6-m05-check-09",
-      "prompt": "Write 3 × (4 + 5) = 3 × 4 + 5 = 17. Say: 'Leo wrote this. Is Leo right? Show me.'",
-      "lookFor": "No. 3 × (4 + 5) = 3 × 9 = 27, and 3 × 4 + 3 × 5 = 12 + 15 = 27. Your child explains that the 3 multiplies both parts.",
-      "ifNotYet": "Revisit g6-m05-l04. Draw 3 rows of 4 dots beside 3 rows of 5 dots and count. Check one of Leo's mistakes a day for a week, then ask again.",
+      "prompt": "Write 5 × (2 + 6) = 5 × 2 + 6 = 16. Say: 'Leo wrote this. Is Leo right? Show me.'",
+      "lookFor": "No. 5 × (2 + 6) = 5 × 8 = 40, and 5 × 2 + 5 × 6 = 10 + 30 = 40. Your child explains that the 5 multiplies both parts.",
+      "ifNotYet": "Revisit g6-m05-l04. Draw 5 rows of 2 dots beside 5 rows of 6 dots and count. Check one of Leo's mistakes a day for a week, then ask again.",
       "standards": ["6.NS.B.4"],
       "lessons": ["g6-m05-l04"]
     },
     {
       "id": "g6-m05-check-10",
-      "prompt": "Write 24 + 36 = 6 × (4 + 6). Say: 'Mia factored this sum. Is it true? Did Mia use the greatest common factor? What would you tell Mia?'",
-      "lookFor": "It is true (both are 60), but 4 and 6 still share a 2, so 6 is not the GCF. The best factoring is 12 × (2 + 3).",
+      "prompt": "Write 28 + 42 = 7 × (4 + 6). Say: 'Mia factored this sum. Is it true? Did Mia use the greatest common factor? What would you tell Mia?'",
+      "lookFor": "It is true (both are 70), but 4 and 6 still share a 2, so 7 is not the GCF. The best factoring is 14 × (2 + 3).",
       "ifNotYet": "Revisit g6-m05-l05. After every factoring, ask 'Do the numbers inside share a factor?' Play Pull It Out from that lesson for a week, then ask again.",
       "standards": ["6.NS.B.4", "MP3"],
       "lessons": ["g6-m05-l05"]
     },
     {
       "id": "g6-m05-check-11",
-      "prompt": "Say: 'What is the greatest common factor of 15 and 28? Neither number is prime. Does that matter?'",
-      "lookFor": "1. 15 = 3 × 5 and 28 = 2 × 2 × 7 share no primes. Your child says two numbers can share only the factor 1 even when neither is prime.",
+      "prompt": "Say: 'What is the greatest common factor of 21 and 40? Neither number is prime. Does that matter?'",
+      "lookFor": "1. 21 = 3 × 7 and 40 = 2 × 2 × 2 × 5 share no primes. Your child says two numbers can share only the factor 1 even when neither is prime.",
       "ifNotYet": "Revisit g6-m05-l02. Make factor trees for both numbers and look for a prime in both. Sort a few pairs into 'GCF is 1' and 'GCF is more than 1' each day for a week, then ask again.",
       "standards": ["6.NS.B.4"],
       "lessons": ["g6-m05-l02"]
     },
     {
       "id": "g6-m05-check-12",
-      "prompt": "Say: 'Pencils come 10 to a box and erasers come 12 to a pack. What is the smallest number of each you can buy to have exactly the same number? How many boxes and packs is that?'",
-      "lookFor": "60 of each: 6 boxes of pencils and 5 packs of erasers. Your child explains it must be a multiple of 10 and of 12, and 60 is the least.",
+      "prompt": "Say: 'Pencils come 12 to a box and erasers come 15 to a pack. What is the smallest number of each you can buy to have exactly the same number? How many boxes and packs is that?'",
+      "lookFor": "60 of each: 5 boxes of pencils and 4 packs of erasers. Your child explains it must be a multiple of 12 and of 15, and 60 is the least.",
       "ifNotYet": "Revisit g6-m05-l03. Count up by both numbers in two columns until a number shows up in both. Play Pack Matcher from that lesson for a week, then ask again.",
       "standards": ["6.NS.B.4", "MP4"],
       "lessons": ["g6-m05-l03"]
     },
     {
       "id": "g6-m05-check-13",
-      "prompt": "Say: 'Work out 8 × 99 in your head. Tell me how.'",
-      "lookFor": "792. 8 × 99 = 8 × (100 − 1) = 800 − 8. Your child takes away 8, not 1, because each of the 8 groups is 1 too big.",
+      "prompt": "Say: 'Work out 7 × 99 in your head. Tell me how.'",
+      "lookFor": "693. 7 × 99 = 7 × (100 − 1) = 700 − 7. Your child takes away 7, not 1, because each of the 7 groups is 1 too big.",
       "ifNotYet": "Revisit g6-m05-l04. Ask 'What is 99 close to? How many 1s did we add too many?' Play Mental Math Relay from that lesson for a week, then ask again.",
       "standards": ["6.NS.B.4", "MP7"],
       "lessons": ["g6-m05-l04"]
     },
     {
       "id": "g6-m05-check-14",
-      "prompt": "Write 42 + 56. Say: 'Factor this sum with the greatest common factor and check it.'",
-      "lookFor": "14 × (3 + 4). Check: 14 × 7 = 98 = 42 + 56. 3 and 4 share no factor but 1.",
+      "prompt": "Write 32 + 56. Say: 'Factor this sum with the greatest common factor and check it.'",
+      "lookFor": "8 × (4 + 7). Check: 8 × 11 = 88 = 32 + 56. 4 and 7 share no factor but 1.",
       "ifNotYet": "Revisit g6-m05-l05. Find the GCF first, writing both prime factorizations, then divide each number by it. Factor one sum a day for a week, then ask again.",
       "standards": ["6.NS.B.4"],
       "lessons": ["g6-m05-l05"]
@@ -128,8 +128,8 @@
     },
     {
       "id": "g6-m05-check-m2",
-      "prompt": "Say: 'Write the prime factorizations of 54 and 90. Use them to find the greatest common factor, then write 54 + 90 as GCF × (a sum). Convince me nothing more can come out.'",
-      "lookFor": "54 = 2 × 3 × 3 × 3 and 90 = 2 × 3 × 3 × 5 share 2 × 3 × 3 = 18. 54 + 90 = 18 × (3 + 5), and 3 and 5 share no factor but 1. Check: 18 × 8 = 144. Does your child use the factor trees to find the GCF and then the GCF to factor the sum?",
+      "prompt": "Say: 'Write the prime factorizations of 56 and 84. Use them to find the greatest common factor, then write 56 + 84 as GCF × (a sum). Convince me nothing more can come out.'",
+      "lookFor": "56 = 2 × 2 × 2 × 7 and 84 = 2 × 2 × 3 × 7 share 2 × 2 × 7 = 28. 56 + 84 = 28 × (2 + 3), and 2 and 3 share no factor but 1. Check: 28 × 5 = 140. Does your child use the factor trees to find the GCF and then the GCF to factor the sum?",
       "ifNotYet": "Revisit g6-m05-l01 and g6-m05-l05. For a week, do one sum a day in two stages: first both factor trees with shared primes circled, then the factoring. Then try the item again.",
       "standards": ["6.NS.B.4", "MP7", "MP3"],
       "lessons": ["g6-m05-l01", "g6-m05-l05"]

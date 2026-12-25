@@ -8,8 +8,8 @@
   "checks": [
     {
       "id": "g6-m08-check-01",
-      "prompt": "Write 4 × 4 × 4 on paper. Say: 'Write this as a power, then find its value. Which number is the base and which is the exponent?'",
-      "lookFor": "4³ = 64. The base is 4 and the exponent is 3. Your child does not write 12.",
+      "prompt": "Write 6 × 6 × 6 on paper. Say: 'Write this as a power, then find its value. Which number is the base and which is the exponent?'",
+      "lookFor": "6³ = 216. The base is 6 and the exponent is 3. Your child does not write 18.",
       "ifNotYet": "Revisit g6-m08-l01. Have your child write every power out as a multiplication before working it out, and play Power Up Showdown from the unit's activities a few times a week. Then ask again on a new day.",
       "standards": ["6.EE.A.1"],
       "lessons": ["g6-m08-l01"]
@@ -72,9 +72,9 @@
     },
     {
       "id": "g6-m08-check-09",
-      "prompt": "Write 2(8 + 7). Say: 'Describe this using the words product, factor and sum.'",
-      "lookFor": "It is a product of two factors, 2 and (8 + 7). The factor (8 + 7) is one quantity, 15, and also a sum of two terms, 8 and 7. A full answer sounds like 'It is a product. One factor is 2 and the other factor is the sum of 8 and 7.'",
-      "ifNotYet": "Revisit g6-m08-l04. Cover the parentheses group with a card and ask 'What is 2 multiplied by?' Then lift the card and ask 'What is inside?' Describe one expression a day for a week, then ask again.",
+      "prompt": "Write 3(5 + 9). Say: 'Describe this using the words product, factor and sum.'",
+      "lookFor": "It is a product of two factors, 3 and (5 + 9). The factor (5 + 9) is one quantity, 14, and also a sum of two terms, 5 and 9. A full answer sounds like 'It is a product. One factor is 3 and the other factor is the sum of 5 and 9.'",
+      "ifNotYet": "Revisit g6-m08-l04. Cover the parentheses group with a card and ask 'What is 3 multiplied by?' Then lift the card and ask 'What is inside?' Describe one expression a day for a week, then ask again.",
       "standards": ["6.EE.A.2.b"],
       "lessons": ["g6-m08-l04"]
     },
@@ -88,9 +88,9 @@
     },
     {
       "id": "g6-m08-check-11",
-      "prompt": "Write 24x + 18y. Say: 'Factor this using the greatest common factor of 24 and 18. Then check by multiplying back out.'",
-      "lookFor": "6(4x + 3y). The greatest common factor of 24 and 18 is 6, and 6 × 4x = 24x and 6 × 3y = 18y.",
-      "ifNotYet": "Revisit g6-m08-l06. List the factors of both numbers and circle the greatest one they share, then ask 'What times 6 gives 24x? What times 6 gives 18y?' Factor one expression a day for a week, then ask again.",
+      "prompt": "Write 16x + 24y. Say: 'Factor this using the greatest common factor of 16 and 24. Then check by multiplying back out.'",
+      "lookFor": "8(2x + 3y). The greatest common factor of 16 and 24 is 8, and 8 × 2x = 16x and 8 × 3y = 24y.",
+      "ifNotYet": "Revisit g6-m08-l06. List the factors of both numbers and circle the greatest one they share, then ask 'What times 8 gives 16x? What times 8 gives 24y?' Factor one expression a day for a week, then ask again.",
       "standards": ["6.EE.A.3"],
       "lessons": ["g6-m08-l06"]
     },
@@ -136,9 +136,9 @@
     },
     {
       "id": "g6-m08-check-m3",
-      "prompt": "For your child to work alone, in writing, with no hints: Al evaluates 2x² for x = 3 and gets 36. A. What did Al do wrong? What is the right value? B. Add parentheses to 2x² so that 36 is right. C. Is there a value of x that makes both expressions equal? Find one.",
-      "lookFor": "A: Al doubled 3 first and then squared 6. The exponent belongs only to the x: 2 × 9 = 18. B: (2x)². C: x = 0 makes both 0. It is the only one: for any other x, (2x)² is 4x², which is twice as much as 2x².",
-      "ifNotYet": "Revisit g6-m08-l02 and g6-m08-l05. Read each expression aloud slowly: 'two times, x squared' or 'two x, all squared.' Then evaluate.",
+      "prompt": "For your child to work alone, in writing, with no hints: Al evaluates 3x² for x = 4 and gets 144. A. What did Al do wrong? What is the right value? B. Add parentheses to 3x² so that 144 is right. C. Is there a value of x that makes both expressions equal? Find one.",
+      "lookFor": "A: Al multiplied 3 and 4 first and then squared 12. The exponent belongs only to the x: 3 × 16 = 48. B: (3x)². C: x = 0 makes both 0. It is the only one: for any other x, (3x)² is 9x², which is 3 times as much as 3x².",
+      "ifNotYet": "Revisit g6-m08-l02 and g6-m08-l05. Read each expression aloud slowly: 'three times, x squared' or 'three x, all squared.' Then evaluate.",
       "standards": ["6.EE.A.1", "6.EE.A.2.c"],
       "lessons": ["g6-m08-l02", "g6-m08-l05"]
     }

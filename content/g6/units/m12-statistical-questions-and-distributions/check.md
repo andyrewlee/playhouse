@@ -26,7 +26,7 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 9. **Skewed shape (6.SP.A.2).** "Doctor's office waits in minutes: 5, 5, 6, 6, 7, 7, 8, 9, 12, 15, 22, 35. Make a dot plot. Symmetric, skewed left or skewed right? Why?" **Answer:** Skewed right; most waits are short, with a long tail toward 35
 10. **Center and variation (6.SP.A.3).** "For 5, 7, 7, 9, 12, give one measure of center and one of variation, and say what each describes." **Answer:** Mean 8 or median 7 (what is typical); range 7 (how much the values vary)
 11. **Mixed: question and distribution (6.SP.A.1, 6.SP.A.2, 6.SP.B.4).** "Is 'How many minutes does it take me to walk the dog?' statistical? Data for 9 days: 20, 15, 22, 40, 18, 21, 24, 20, 22. Make a dot plot and describe the distribution." **Answer:** Yes, it varies from day to day; center about 21 (or the mean, about 22), from 15 to 40, most from 18 to 24, outlier at 40
-12. **Mixed: shape and center (6.SP.A.2, 6.SP.A.3, MP3).** "Pumpkins: 8, 9, 9, 10, 10, 11, 12, 31 pounds. Describe the shape, find the mean and median, and choose the better one." **Answer:** One cluster from 8 to 12 with an outlier at 31; mean 12.5, median 10; the median, because of the outlier
+12. **Mixed: shape and center (6.SP.A.2, 6.SP.A.3, MP3).** "Watermelons: 14, 15, 15, 16, 16, 17, 18, 49 pounds. Describe the shape, find the mean and median, and choose the better one." **Answer:** One cluster from 14 to 18 with an outlier at 49; mean 20, median 16; the median, because of the outlier
 13. **On your own: make the data (6.SP.A.3).** For your child to work alone, in writing. "A. Make a set of 5 whole numbers with a mean of 10, a median of 8 and a range of 12. Show that it works. B. Add a sixth number so that the mean stays the same. Which number is it, and why?" **Answer:** A: The five numbers add up to 50, the middle one is 8, and the greatest is 12 more than the least. One set is 5, 7, 8, 13, 17. Another is 4, 8, 8, 14, 16. B: 10. A number equal to the mean doesn't pull it up or down: 60 ÷ 6 = 10.
 
 ## Record sheet
@@ -46,7 +46,7 @@ Date: ____________
 | 9 | g6-m12-l03 | Skewed right | | |
 | 10 | g6-m12-l04, g6-m12-l05 | Mean 8 or median 7; range 7 | | |
 | 11 | g6-m12-l01, g6-m12-l02 | Statistical; center 21, outlier 40 | | |
-| 12 | g6-m12-l03, g6-m12-l04 | Mean 12.5, median 10; median | | |
+| 12 | g6-m12-l03, g6-m12-l04 | Mean 20, median 16; median | | |
 | 13 | g6-m12-l04, g6-m12-l05 | Such as 5, 7, 8, 13, 17; add 10 | | |
 
 **Total Got it:** ______ of 12 (items 1 to 12)

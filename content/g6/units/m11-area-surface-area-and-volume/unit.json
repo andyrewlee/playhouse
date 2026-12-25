@@ -8,88 +8,88 @@
   "checks": [
     {
       "id": "g6-m11-check-01",
-      "prompt": "Draw a parallelogram with a base of 12 cm, a slanted side of 7 cm and a height of 5 cm, and label all three. Say: 'What is its area? Why didn't you use the 7?'",
-      "lookFor": "60 square centimeters. Your child explains that cutting off the triangle at one end and sliding it to the other makes a 12 by 5 rectangle, and that the slanted side is not the height.",
+      "prompt": "Draw a parallelogram with a base of 15 cm, a slanted side of 8 cm and a height of 6 cm, and label all three. Say: 'What is its area? Why didn't you use the 8?'",
+      "lookFor": "90 square centimeters. Your child explains that cutting off the triangle at one end and sliding it to the other makes a 15 by 6 rectangle, and that the slanted side is not the height.",
       "ifNotYet": "Revisit g6-m11-l01. Cut out a paper parallelogram, slide the end triangle across and tape it, then measure the rectangle. Do one a day for a week, then ask again with new numbers.",
       "standards": ["6.G.A.1", "MP7"],
       "lessons": ["g6-m11-l01"]
     },
     {
       "id": "g6-m11-check-02",
-      "prompt": "Say: 'Plot (−2, 4), (6, 4), (6, −1) and (−2, −1) and connect them in order. Find the side lengths, the perimeter and the area from the coordinates.'",
-      "lookFor": "A rectangle 8 units wide (2 + 6) and 5 units tall (4 + 1). Perimeter 26 units, area 40 square units. Your child adds the two distances from 0 when a side crosses an axis.",
-      "ifNotYet": "Revisit g6-m11-l04. Slide a coin along each side and count, then ask 'How far is −2 from 0? How far is 6 from 0?' Do one rectangle a day for a week, then ask again.",
+      "prompt": "Say: 'Plot (−3, 4), (6, 4), (6, −2) and (−3, −2) and connect them in order. Find the side lengths, the perimeter and the area from the coordinates.'",
+      "lookFor": "A rectangle 9 units wide (3 + 6) and 6 units tall (4 + 2). Perimeter 30 units, area 54 square units. Your child adds the two distances from 0 when a side crosses an axis.",
+      "ifNotYet": "Revisit g6-m11-l04. Slide a coin along each side and count, then ask 'How far is −3 from 0? How far is 6 from 0?' Do one rectangle a day for a week, then ask again.",
       "standards": ["6.G.A.3", "MP2"],
       "lessons": ["g6-m11-l04"]
     },
     {
       "id": "g6-m11-check-03",
-      "prompt": "Say: 'A box is 6 inches long, 4 inches wide and 3 inches tall. Sketch its net, label every face, and find its surface area.'",
-      "lookFor": "108 square inches: two 6 by 4 faces (48), two 6 by 3 faces (36) and two 4 by 3 faces (24). The net shows six rectangles that fold into the box.",
+      "prompt": "Say: 'A box is 7 inches long, 5 inches wide and 2 inches tall. Sketch its net, label every face, and find its surface area.'",
+      "lookFor": "118 square inches: two 7 by 5 faces (70), two 7 by 2 faces (28) and two 5 by 2 faces (20). The net shows six rectangles that fold into the box.",
       "ifNotYet": "Revisit g6-m11-l05. Cut open a real box and label each face on the cardboard before multiplying. Unfold or draw one box a day for a week, then ask again.",
       "standards": ["6.G.A.4", "MP4"],
       "lessons": ["g6-m11-l05"]
     },
     {
       "id": "g6-m11-check-04",
-      "prompt": "Say: 'A box is 2 inches long, 1 1/2 inches wide and 1/2 inch tall. How many half-inch cubes fill it? What is its volume? Show that multiplying the edges gives the same answer.'",
-      "lookFor": "12 half-inch cubes (4 by 3 by 1), each 1/8 cubic inch, so 12/8 = 1 1/2 cubic inches. 2 × 3/2 × 1/2 = 1 1/2.",
+      "prompt": "Say: 'A box is 3 inches long, 1 1/2 inches wide and 1/2 inch tall. How many half-inch cubes fill it? What is its volume? Show that multiplying the edges gives the same answer.'",
+      "lookFor": "18 half-inch cubes (6 by 3 by 1), each 1/8 cubic inch, so 18/8 = 2 1/4 cubic inches. 3 × 3/2 × 1/2 = 9/4 = 2 1/4.",
       "ifNotYet": "Revisit g6-m11-l06. Build a 1-inch cube from 8 blocks and say 'each one is 1/8 of a cubic inch,' then build the box one layer at a time. Build one box a day for a week, then ask again.",
       "standards": ["6.G.A.2", "MP7"],
       "lessons": ["g6-m11-l06"]
     },
     {
       "id": "g6-m11-check-05",
-      "prompt": "Say: 'A triangle has a base of 14 inches and a height of 9 inches. What is its area? Convince me why you take half.'",
-      "lookFor": "63 square inches: 14 × 9 = 126, and half is 63. Two copies of the triangle fit together into a parallelogram with that base and height, so one triangle is half of it.",
+      "prompt": "Say: 'A triangle has a base of 16 inches and a height of 7 inches. What is its area? Convince me why you take half.'",
+      "lookFor": "56 square inches: 16 × 7 = 112, and half is 56. Two copies of the triangle fit together into a parallelogram with that base and height, so one triangle is half of it.",
       "ifNotYet": "Revisit g6-m11-l02. Cut out two copies of a paper triangle and fit them into a parallelogram, then take half of its area. Do one pair a day for a week, then ask again.",
       "standards": ["6.G.A.1", "MP3"],
       "lessons": ["g6-m11-l02"]
     },
     {
       "id": "g6-m11-check-06",
-      "prompt": "Draw an L-shaped room: a 12 ft by 10 ft rectangle with a 4 ft by 5 ft corner missing. Say: 'How many square feet of carpet does it need? Check with a second method.'",
-      "lookFor": "100 square feet. 120 − 20 = 100, or a 12 by 5 strip (60) plus an 8 by 5 strip (40). Your child works out the unlabeled sides by subtracting.",
+      "prompt": "Draw an L-shaped room: a 14 ft by 9 ft rectangle with a 6 ft by 4 ft corner missing. Say: 'How many square feet of carpet does it need? Check with a second method.'",
+      "lookFor": "102 square feet. 126 − 24 = 102, or a 14 by 5 strip (70) plus an 8 by 4 strip (32). Your child works out the unlabeled sides by subtracting.",
       "ifNotYet": "Revisit g6-m11-l03. Trace the room on grid paper and color each rectangle you split it into. Do one floor plan a day for a week, then ask again.",
       "standards": ["6.G.A.1", "MP1"],
       "lessons": ["g6-m11-l03"]
     },
     {
       "id": "g6-m11-check-07",
-      "prompt": "Say: 'Three corners of a rectangle are (−3, −2), (−3, 4) and (5, 4). Where is the fourth corner? What is the area?'",
-      "lookFor": "(5, −2). The sides are 6 units (from −2 to 4) and 8 units (from −3 to 5), so the area is 48 square units.",
+      "prompt": "Say: 'Three corners of a rectangle are (−2, −3), (−2, 4) and (4, 4). Where is the fourth corner? What is the area?'",
+      "lookFor": "(4, −3). The sides are 7 units (from −3 to 4) and 6 units (from −2 to 4), so the area is 42 square units.",
       "ifNotYet": "Revisit g6-m11-l04. Plot the three points and trace the two sides with a finger, asking 'Which coordinate must the missing corner share with each point?' Do one missing-corner puzzle a day for a week, then ask again.",
       "standards": ["6.G.A.3"],
       "lessons": ["g6-m11-l04"]
     },
     {
       "id": "g6-m11-check-08",
-      "prompt": "Say: 'A square pyramid has a base 8 cm on each side. Each triangle face has a base of 8 cm and a height of 5 cm. Draw its net and find its surface area.'",
-      "lookFor": "144 square centimeters: the square is 64 and the four triangles are 20 each, 80 in all. The net is a square with a triangle on each of its four sides.",
+      "prompt": "Say: 'A square pyramid has a base 6 cm on each side. Each triangle face has a base of 6 cm and a height of 7 cm. Draw its net and find its surface area.'",
+      "lookFor": "120 square centimeters: the square is 36 and the four triangles are 21 each, 84 in all. The net is a square with a triangle on each of its four sides.",
       "ifNotYet": "Revisit g6-m11-l05. Draw the square first, then a triangle on each side, and fold a paper copy into a pyramid. Find one pyramid's surface area a day for a week, then ask again.",
       "standards": ["6.G.A.4"],
       "lessons": ["g6-m11-l05"]
     },
     {
       "id": "g6-m11-check-09",
-      "prompt": "Say: 'A fish tank is 2 1/2 feet long, 1 foot wide and 1 1/2 feet tall. Use V = B × h to find its volume. What does B stand for?'",
-      "lookFor": "3 3/4 cubic feet. B is the area of the base, 2 1/2 × 1 = 2 1/2 square feet, and 5/2 × 3/2 = 15/4 = 3 3/4.",
+      "prompt": "Say: 'A fish tank is 4 1/2 feet long, 1 foot wide and 1 1/2 feet tall. Use V = B × h to find its volume. What does B stand for?'",
+      "lookFor": "6 3/4 cubic feet. B is the area of the base, 4 1/2 × 1 = 4 1/2 square feet, and 9/2 × 3/2 = 27/4 = 6 3/4.",
       "ifNotYet": "Revisit g6-m11-l06. Sketch the tank, shade its bottom and ask 'How many square feet cover the bottom? How many layers of that stack up?' Do one problem a day for a week, then ask again.",
       "standards": ["6.G.A.2"],
       "lessons": ["g6-m11-l06"]
     },
     {
       "id": "g6-m11-check-10",
-      "prompt": "Say: 'A trapezoid has parallel sides of 5 m and 11 m and a height of 6 m. Find its area two different ways.'",
-      "lookFor": "48 square meters. For example, a 5 by 6 rectangle (30) plus two triangles with bases adding to 6 and a height of 6 (18), or two copies make a 16 by 6 parallelogram (96), and half is 48.",
+      "prompt": "Say: 'A trapezoid has parallel sides of 7 m and 13 m and a height of 8 m. Find its area two different ways.'",
+      "lookFor": "80 square meters. For example, a 7 by 8 rectangle (56) plus two triangles with bases adding to 6 and a height of 8 (24), or two copies make a 20 by 8 parallelogram (160), and half is 80.",
       "ifNotYet": "Revisit g6-m11-l03. Draw the trapezoid on grid paper and shade the middle rectangle and the end triangles in different colors. Do one trapezoid a day for a week, then ask again.",
       "standards": ["6.G.A.1", "MP1"],
       "lessons": ["g6-m11-l03"]
     },
     {
       "id": "g6-m11-check-11",
-      "prompt": "Say: 'A triangular prism has ends that are right triangles with sides 6, 8 and 10 cm, and it is 12 cm long. Draw its net and find its surface area.'",
-      "lookFor": "336 square centimeters: two triangles of 24 (48) and three rectangles, 6 by 12, 8 by 12 and 10 by 12 (72, 96 and 120). The net is the three rectangles side by side, with a triangle at each end of one of them.",
+      "prompt": "Say: 'A triangular prism has ends that are right triangles with sides 5, 12 and 13 cm, and it is 10 cm long. Draw its net and find its surface area.'",
+      "lookFor": "360 square centimeters: two triangles of 30 (60) and three rectangles, 5 by 10, 12 by 10 and 13 by 10 (50, 120 and 130). The net is the three rectangles side by side, with a triangle at each end of one of them.",
       "ifNotYet": "Revisit g6-m11-l05. List the faces in a table (face, size, area) before adding, and remember the one half for each triangle. Do one prism a day for a week, then ask again.",
       "standards": ["6.G.A.4", "MP4"],
       "lessons": ["g6-m11-l05"]
@@ -120,8 +120,8 @@
     },
     {
       "id": "g6-m11-check-m3",
-      "prompt": "For your child to work alone, in writing, with no hints: A parallelogram has a base of 9 centimeters, a slanted side of 5 centimeters and a height of 4 centimeters. A. Gia says the area is 9 × 5 = 45 square centimeters. Draw it and show why that is too big. B. Find the area. C. It is cut from corner to corner. What is the area of each triangle? D. Another triangle has the same area as one of these, but its base is 12 centimeters. How tall is it?",
-      "lookFor": "A: Cut off a triangle at one end and slide it to the other end. The rectangle is 9 by 4, not 9 by 5. B: 36 square centimeters. C: 18 square centimeters. D: 1/2 × 12 × h = 18, so h = 3 centimeters.",
+      "prompt": "For your child to work alone, in writing, with no hints: A parallelogram has a base of 14 centimeters, a slanted side of 6 centimeters and a height of 5 centimeters. A. Gia says the area is 14 × 6 = 84 square centimeters. Draw it and show why that is too big. B. Find the area. C. It is cut from corner to corner. What is the area of each triangle? D. Another triangle has the same area as one of these, but its base is 10 centimeters. How tall is it?",
+      "lookFor": "A: Cut off a triangle at one end and slide it to the other end. The rectangle is 14 by 5, not 14 by 6. B: 70 square centimeters. C: 35 square centimeters. D: 1/2 × 10 × h = 35, so h = 7 centimeters.",
       "ifNotYet": "Revisit g6-m11-l01 and g6-m11-l02. Push a cardboard rectangle over so it leans. The sides stay the same. What happens to the height and the area?",
       "standards": ["6.G.A.1"],
       "lessons": ["g6-m11-l01", "g6-m11-l02"]

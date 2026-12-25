@@ -65,8 +65,8 @@
     },
     {
       "id": "g6-ready-11",
-      "prompt": "'A watering can is 3/4 full and holds 2 1/4 liters right now. How much does it hold when it is full?' Then: 'A garden path is 5/6 of a mile long. Each load of gravel covers 5/12 of a mile. How many loads are needed?' 'Write a division for each.'",
-      "lookFor": "2 1/4 ÷ 3/4 = 9/4 × 4/3 = 3 liters. 5/6 ÷ 5/12 = 5/6 × 12/5 = 2 loads. Can say that the first asks how much is in one whole group and the second asks how many groups fit.",
+      "prompt": "'A watering can is 4/5 full and holds 3 1/5 liters right now. How much does it hold when it is full?' Then: 'A garden path is 5/6 of a mile long. Each load of gravel covers 5/12 of a mile. How many loads are needed?' 'Write a division for each.'",
+      "lookFor": "3 1/5 ÷ 4/5 = 16/5 × 5/4 = 4 liters. 5/6 ÷ 5/12 = 5/6 × 12/5 = 2 loads. Can say that the first asks how much is in one whole group and the second asks how many groups fit.",
       "ifNotYet": "Go back to the unit 'Dividing fractions by fractions', lessons 3 and 5 (How much is in one group; Story problems with fraction division). Draw a tape diagram for each story before writing the division, and ask 'Am I looking for how many groups, or how much is in one group?'",
       "standards": [
         "6.NS.A.1"
@@ -137,8 +137,8 @@
     },
     {
       "id": "g6-ready-21",
-      "prompt": "Write: −3 > −7. 'Read this to me and explain why it is true, using a number line.' Then: 'Put < or > between −2 and −9, and between −0.5 and −5.'",
-      "lookFor": "Negative 3 is greater than negative 7, because −3 is to the right of −7 on the number line. −2 > −9 and −0.5 > −5, for the same reason.",
+      "prompt": "Write: −4 > −11. 'Read this to me and explain why it is true, using a number line.' Then: 'Put < or > between −2 and −9, and between −0.5 and −5.'",
+      "lookFor": "Negative 4 is greater than negative 11, because −4 is to the right of −11 on the number line. −2 > −9 and −0.5 > −5, for the same reason.",
       "ifNotYet": "Go back to the unit 'Negative numbers and absolute value', lesson 4 (Comparing and ordering rational numbers). Point at pairs of numbers on a number line, positive and negative, and say 'farther right is greater' each time.",
       "standards": [
         "6.NS.C.7.a"
@@ -155,8 +155,8 @@
     },
     {
       "id": "g6-ready-24",
-      "prompt": "'Account A has a balance of −50 dollars and Account B has a balance of −20 dollars. Which balance is less? Which account owes more money?' Then: 'True or false: a balance less than −30 dollars means a debt of more than 30 dollars. Explain.'",
-      "lookFor": "−50 < −20, so Account A's balance is less, and Account A owes more: $50 is more than $20, because |−50| > |−20|. True: a balance such as −40 is less than −30, and its debt, 40 dollars, is more than 30.",
+      "prompt": "'Account A has a balance of −50 dollars and Account B has a balance of −20 dollars. Which balance is less? Which account owes more money?' Then: 'True or false: a balance less than −65 dollars means a debt of more than 65 dollars. Explain.'",
+      "lookFor": "−50 < −20, so Account A's balance is less, and Account A owes more: $50 is more than $20, because |−50| > |−20|. True: a balance such as −80 is less than −65, and its debt, 80 dollars, is more than 65.",
       "ifNotYet": "Go back to the unit 'Negative numbers and absolute value', lesson 6 (Absolute value or order?). Sort cards that say colder, deeper, owes more and less than, and talk through whether each one is about order or about size.",
       "standards": [
         "6.NS.C.7.d"
@@ -164,8 +164,8 @@
     },
     {
       "id": "g6-ready-25",
-      "prompt": "'Which quadrant is each point in: (−4, 3), (5, −2), (−1, −6)? How can you tell from the signs?' Then: 'Reflect (3, −5) across the x-axis, across the y-axis, and across both.'",
-      "lookFor": "Quadrant II (x negative, y positive), Quadrant IV (x positive, y negative), Quadrant III (both negative). (3, 5) across the x-axis; (−3, −5) across the y-axis; (−3, 5) across both. Only the signs change.",
+      "prompt": "'Which quadrant is each point in: (−4, 3), (5, −2), (−1, −6)? How can you tell from the signs?' Then: 'Reflect (4, −7) across the x-axis, across the y-axis, and across both.'",
+      "lookFor": "Quadrant II (x negative, y positive), Quadrant IV (x positive, y negative), Quadrant III (both negative). (4, 7) across the x-axis; (−4, −7) across the y-axis; (−4, 7) across both. Only the signs change.",
       "ifNotYet": "Go back to the unit 'The coordinate plane in four quadrants', lessons 1 and 2 (Four quadrants and the signs of a point; Reflecting points across the axes). Fold the grid paper along an axis and poke a pencil through a point to see where its reflection lands.",
       "standards": [
         "6.NS.C.6.b"
@@ -209,9 +209,9 @@
     },
     {
       "id": "g6-ready-31",
-      "prompt": "'Write each of these another way: 3(2 + x) without parentheses; 24x + 18y as a number times a sum; y + y + y; 5a + 3 + 2a.'",
-      "lookFor": "6 + 3x. 6(4x + 3y); 2(12x + 9y) and 3(8x + 6y) are right too. 3y. 7a + 3.",
-      "ifNotYet": "Go back to the unit 'Expressions and exponents', lesson 6 (Equivalent expressions). Model 3(2 + x) with 3 groups, each of 2 counters and one cup standing for x, then count the counters and the cups.",
+      "prompt": "'Write each of these another way: 5(4 + x) without parentheses; 30x + 12y as a number times a sum; y + y + y; 5a + 3 + 2a.'",
+      "lookFor": "20 + 5x. 6(5x + 2y); 2(15x + 6y) and 3(10x + 4y) are right too. 3y. 7a + 3.",
+      "ifNotYet": "Go back to the unit 'Expressions and exponents', lesson 6 (Equivalent expressions). Model 5(4 + x) with 5 groups, each of 4 counters and one cup standing for x, then count the counters and the cups.",
       "standards": [
         "6.EE.A.3"
       ]
@@ -272,8 +272,8 @@
     },
     {
       "id": "g6-ready-43",
-      "prompt": "'A box is 2 1/2 units long, 1 1/2 units wide and 2 units tall. How many cubes with edges of 1/2 unit fill it? What is the volume of one of those cubes? Use them to find the volume of the box, then check with V = l w h.' Then: 'Another box has a base of 3/4 square foot and a height of 2/3 foot. What is its volume?'",
-      "lookFor": "5 × 3 × 4 = 60 small cubes. Each one is 1/2 × 1/2 × 1/2 = 1/8 cubic unit, so the volume is 60/8 = 7 1/2 cubic units. Check: 5/2 × 3/2 × 2 = 30/4 = 7 1/2. V = b h = 3/4 × 2/3 = 6/12 = 1/2 cubic foot.",
+      "prompt": "'A box is 3 1/2 units long, 2 1/2 units wide and 1 unit tall. How many cubes with edges of 1/2 unit fill it? What is the volume of one of those cubes? Use them to find the volume of the box, then check with V = l w h.' Then: 'Another box has a base of 3/4 square foot and a height of 2/3 foot. What is its volume?'",
+      "lookFor": "7 × 5 × 2 = 70 small cubes. Each one is 1/2 × 1/2 × 1/2 = 1/8 cubic unit, so the volume is 70/8 = 8 3/4 cubic units. Check: 7/2 × 5/2 × 1 = 35/4 = 8 3/4. V = b h = 3/4 × 2/3 = 6/12 = 1/2 cubic foot.",
       "ifNotYet": "Go back to the unit 'Area, surface area and volume', lesson 6 (Volume with fraction edge lengths). Build a box from sugar cubes, calling each cube 1/2 unit on a side, and count how many make one whole unit cube (8).",
       "standards": [
         "6.G.A.2"

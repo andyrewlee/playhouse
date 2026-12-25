@@ -15,7 +15,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 
 ## The check
 
-1. **Write and evaluate a power (6.EE.A.1).** "Write 4 × 4 × 4 as a power and find its value. Name the base and the exponent." **Answer:** 4³ = 64; base 4, exponent 3
+1. **Write and evaluate a power (6.EE.A.1).** "Write 6 × 6 × 6 as a power and find its value. Name the base and the exponent." **Answer:** 6³ = 216; base 6, exponent 3
 2. **Expressions from words (6.EE.A.2.a).** "Write: subtract y from 12. Then: 3 less than the product of 7 and n." **Answer:** 12 − y and 7n − 3
 3. **Distributive property (6.EE.A.3).** "Write 6(3 + 2x) with no parentheses. Which property did you use?" **Answer:** 18 + 12x, the distributive property
 4. **Parts of an expression (6.EE.A.2.b).** "In 5x + 8y + 2, how many terms? The coefficient of y? The constant?" **Answer:** 3 terms; 8; 2
@@ -23,15 +23,15 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 6. **Order of operations (6.EE.A.1).** "Evaluate 30 − 2 × 3², one step per line." **Answer:** 12 (30 − 18)
 7. **Prove not equivalent (6.EE.A.4).** "Are 3(x + 4) and 3x + 4 equivalent? Prove it." **Answer:** No; when x = 0 they are 12 and 4
 8. **Expression for a situation (6.EE.A.2.a).** "Tickets are $9 each and one popcorn is $6. Write the cost of t tickets and one popcorn." **Answer:** 9t + 6
-9. **A group as one quantity (6.EE.A.2.b).** "Describe 2(8 + 7) using product, factor and sum." **Answer:** A product of two factors, 2 and (8 + 7); (8 + 7) is one quantity and a sum of two terms
+9. **A group as one quantity (6.EE.A.2.b).** "Describe 3(5 + 9) using product, factor and sum." **Answer:** A product of two factors, 3 and (5 + 9); (5 + 9) is one quantity and a sum of two terms
 10. **Compare powers (6.EE.A.1).** "Which is greater, 2⁶ or 6²?" **Answer:** 2⁶ = 64 is greater than 6² = 36
-11. **Factor with the GCF (6.EE.A.3).** "Factor 24x + 18y using the greatest common factor." **Answer:** 6(4x + 3y)
+11. **Factor with the GCF (6.EE.A.3).** "Factor 16x + 24y using the greatest common factor." **Answer:** 8(2x + 3y)
 12. **Formulas with a fraction (6.EE.A.2.c).** "A cube has sides of 2/3 foot. Find V = s³ and A = 6s²." **Answer:** V = 8/27 cubic foot; A = 24/9 = 2 2/3 square feet
 13. **Which are equivalent (6.EE.A.4).** "Which are equivalent to 4n: n + n + n + n, n⁴, 2n + 2n, 4 + n?" **Answer:** n + n + n + n and 2n + 2n
 14. **Like terms (6.EE.A.3).** "Write 3m + 5 + 4m + 1 as simply as you can." **Answer:** 7m + 6
 15. **Mixed: write, then evaluate (6.EE.A.2.a, 6.EE.A.2.c, MP4).** "A plumber charges $45 plus $30 an hour. Write the cost for h hours, then find it for 2.5 hours." **Answer:** 45 + 30h; 120 dollars
 16. **Mixed: exponents and equivalence (6.EE.A.1, 6.EE.A.4, MP3).** "Evaluate (x + 3)² and x² + 9 when x = 0 and x = 1. Are they equivalent?" **Answer:** 9 and 9, then 16 and 10; not equivalent
-17. **On your own: where does the 2 go? (6.EE.A.1, 6.EE.A.2.c).** For your child to work alone, in writing. "Al evaluates 2x² for x = 3 and gets 36. A. What did Al do wrong? What is the right value? B. Add parentheses to 2x² so that 36 is right. C. Is there a value of x that makes both expressions equal? Find one." **Answer:** A: Al doubled 3 first and then squared 6. The exponent belongs only to the x: 2 × 9 = 18. B: (2x)². C: x = 0 makes both 0. It is the only one: for any other x, (2x)² is 4x², which is twice as much as 2x².
+17. **On your own: where does the 3 go? (6.EE.A.1, 6.EE.A.2.c).** For your child to work alone, in writing. "Al evaluates 3x² for x = 4 and gets 144. A. What did Al do wrong? What is the right value? B. Add parentheses to 3x² so that 144 is right. C. Is there a value of x that makes both expressions equal? Find one." **Answer:** A: Al multiplied 3 and 4 first and then squared 12. The exponent belongs only to the x: 3 × 16 = 48. B: (3x)². C: x = 0 makes both 0. It is the only one: for any other x, (3x)² is 9x², which is 3 times as much as 3x².
 
 ## Record sheet
 
@@ -39,7 +39,7 @@ Date: ____________
 
 | Item | Lesson | Answer | Got it, Almost or Not yet | Notes |
 | --- | --- | --- | --- | --- |
-| 1 | g6-m08-l01 | 4³ = 64 | | |
+| 1 | g6-m08-l01 | 6³ = 216 | | |
 | 2 | g6-m08-l03 | 12 − y, 7n − 3 | | |
 | 3 | g6-m08-l06 | 18 + 12x | | |
 | 4 | g6-m08-l04 | 3 terms, 8, 2 | | |
@@ -47,14 +47,14 @@ Date: ____________
 | 6 | g6-m08-l02 | 12 | | |
 | 7 | g6-m08-l06 | Not equivalent | | |
 | 8 | g6-m08-l03 | 9t + 6 | | |
-| 9 | g6-m08-l04 | Product of 2 and (8 + 7) | | |
+| 9 | g6-m08-l04 | Product of 3 and (5 + 9) | | |
 | 10 | g6-m08-l01 | 2⁶ = 64 | | |
-| 11 | g6-m08-l06 | 6(4x + 3y) | | |
+| 11 | g6-m08-l06 | 8(2x + 3y) | | |
 | 12 | g6-m08-l05 | 8/27 and 2 2/3 | | |
 | 13 | g6-m08-l06 | n + n + n + n and 2n + 2n | | |
 | 14 | g6-m08-l06 | 7m + 6 | | |
 | 15 | g6-m08-l03, g6-m08-l05 | 45 + 30h; 120 dollars | | |
 | 16 | g6-m08-l02, g6-m08-l06 | Not equivalent | | |
-| 17 | g6-m08-l02, g6-m08-l05 | 18; (2x)²; x = 0 | | |
+| 17 | g6-m08-l02, g6-m08-l05 | 48; (3x)²; x = 0 | | |
 
 **Total Got it:** ______ of 16 (items 1 to 16)

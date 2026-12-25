@@ -18,7 +18,7 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 1. **Quadrant from signs (6.NS.C.6.b).** "Without plotting, which quadrant is each point in: (−7, 2), (3, −4), (−1.5, −6) and (5, 0.5)?" **Answer:** II, IV, III, I
 2. **Distance across an axis (6.NS.C.8).** "How far apart are (−5, 3) and (4, 3)? Explain without counting squares." **Answer:** 9 units (5 + 4, opposite sides of the y-axis)
 3. **Reflect a point (6.NS.C.6.b).** "Reflect (6, −2) across the x-axis, and separately across the y-axis. Give both images and their quadrants." **Answer:** (6, 2) in quadrant I; (−6, −2) in quadrant III
-4. **Map coordinates (6.NS.C.8).** "Town hall is at the origin, east and north are positive. The pool is 5 blocks west and 2 north; the bakery is 6 east and 3 south. Give their coordinates and plot them." **Answer:** Pool (−5, 2), bakery (6, −3)
+4. **Map coordinates (6.NS.C.8).** "Town hall is at the origin, east and north are positive. The pool is 7 blocks west and 4 north; the bakery is 4 east and 6 south. Give their coordinates and plot them." **Answer:** Pool (−7, 4), bakery (4, −6)
 5. **Points on the axes (6.NS.C.6.b).** "Where are (0, −4) and (−3, 0)? Is either in a quadrant?" **Answer:** On the y-axis and on the x-axis; neither is in a quadrant
 6. **Fence a garden (6.NS.C.8).** "A garden has corners (−4, 3), (2, 3), (2, −5) and (−4, −5), in meters. How much fence goes around it?" **Answer:** 28 meters
 7. **Read a reflection (6.NS.C.6.b).** "Across which axis or axes is (−2, −5) reflected to get (2, 5)? To get (−2, 5)?" **Answer:** Both axes; the x-axis
@@ -38,7 +38,7 @@ Date: ____________
 | 1 | g6-m07-l01 | II, IV, III, I | | |
 | 2 | g6-m07-l04 | 9 units | | |
 | 3 | g6-m07-l02 | (6, 2) and (−6, −2) | | |
-| 4 | g6-m07-l03 | (−5, 2) and (6, −3) | | |
+| 4 | g6-m07-l03 | (−7, 4) and (4, −6) | | |
 | 5 | g6-m07-l01 | On the axes, no quadrant | | |
 | 6 | g6-m07-l05 | 28 meters | | |
 | 7 | g6-m07-l02 | Both axes; x-axis | | |

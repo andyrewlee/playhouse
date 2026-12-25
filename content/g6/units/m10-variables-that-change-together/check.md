@@ -20,7 +20,7 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 3. **Equation from a table (6.EE.C.9).** "x: 2, 3, 6, 9 and y: 16, 24, 48, 72. Write the equation and test every row." **Answer:** y = 8x
 4. **Constant speed (6.EE.C.9).** "A car goes a steady 60 miles per hour. Write the equation. How far in 5 hours? How long for 420 miles?" **Answer:** d = 60t; 300 miles; 7 hours
 5. **Compare two plans (6.EE.C.9).** "Ava saves $4 a week from $0. Ben has $9 and saves $1 a week. Equations, tables for 0 to 5 weeks, when equal? Is Ben right that he'll always have more?" **Answer:** s = 4w and s = w + 9; both $12 at 3 weeks; Ben is wrong, Ava has more after week 3
-6. **A dependent variable that goes down (6.EE.C.9).** "Minutes of video or percent of battery left: which is dependent? Why can it go down?" **Answer:** Percent of battery left; dependent means it depends on the other quantity, not that it grows
+6. **A dependent variable that goes down (6.EE.C.9).** "Miles driven or gallons of gas left in the tank: which is dependent? Why can it go down?" **Answer:** Gallons of gas left; dependent means it depends on the other quantity, not that it grows
 7. **A plus rule from a table (6.EE.C.9).** "x: 4, 7, 10, 15 and y: 13, 16, 19, 24. Write the equation. What is y when x is 50?" **Answer:** y = x + 9; 59
 8. **Graph a plus rule (6.EE.C.9).** "A bucket has 5 liters and gains 1 liter a minute: w = m + 5. Graph it for 0 to 6 minutes. Where does it start, and why?" **Answer:** From (0, 5) to (6, 11); it starts at 5 liters at minute 0
 9. **Find the speed (6.EE.C.9).** "A train goes 150 miles in 3 hours at a steady speed. Speed, equation and a table for 0 to 4 hours?" **Answer:** 50 miles per hour; d = 50t; 0, 50, 100, 150, 200
@@ -42,7 +42,7 @@ Date: ____________
 | 3 | g6-m10-l02 | y = 8x | | |
 | 4 | g6-m10-l04 | 300 miles; 7 hours | | |
 | 5 | g6-m10-l05 | Equal at 3 weeks; Ben is wrong | | |
-| 6 | g6-m10-l01 | Percent of battery left | | |
+| 6 | g6-m10-l01 | Gallons of gas left | | |
 | 7 | g6-m10-l02 | y = x + 9; 59 | | |
 | 8 | g6-m10-l03 | Starts at (0, 5) | | |
 | 9 | g6-m10-l04 | 50 miles per hour; d = 50t | | |
