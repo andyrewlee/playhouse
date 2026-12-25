@@ -9,7 +9,7 @@
 - Wait about five seconds before helping. If your child is stuck, give one light hint, note it, and move on cheerfully.
 - Don't say "wrong". After each answer, say "Thank you" or "Nice reading" and go on.
 - Play the items in the order below, which mixes the skills. Items 2, 4, 6 and 11 use Hummingbirds; items 8 and 9 use Snow Day.
-- Mark each item on the record sheet: **Got it** (right with no help), **Almost** (right after one hint) or **Not yet**. For each standard, "Got it" on every item for it means secure. Any "Not yet" tells you which lesson to revisit; that item's "if not yet" note gives a game to play for about a week before you check that standard again.
+- Mark each item on the record sheet: **Got it** (right with no help), **Almost** (right after one hint) or **Not yet**. For each standard, "Got it" on every item for it means secure. Any "Not yet" tells you which lesson to revisit; that item's "If not yet" note (it is with the unit check in the app) gives a game to play for about a week before you check that standard again.
 
 ### Hummingbirds
 

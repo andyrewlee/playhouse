@@ -26,6 +26,7 @@ A scientific **argument** isn't a quarrel. It's a claim with evidence. "The tube
 - The evening before: soak 4 large dried beans (lima or kidney) in water. Throw these beans away when you finish. Uncooked kidney beans can make you ill, so nobody eats them.
 - On the day: a cutting board, a knife that only you use, a magnifying glass if you have one, a toothpick, paper, colored pencils.
 - Any whole vegetable with several parts, such as a carrot or radish with its leaves, or a green onion.
+- For Day 2, print the "picture to label" page. No printer? Your child can draw and label their own.
 
 ## Questions to ask
 

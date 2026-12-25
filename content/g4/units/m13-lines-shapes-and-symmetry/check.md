@@ -11,7 +11,7 @@ Do the check after lesson 7, on a day when your child is rested. It takes about 
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down what your child says and how they checked; that tells you more than the score.
 - Play the items in the order below. It mixes the skills on purpose.
 - Drawings should be made with a ruler. A careful drawing with the right properties counts as Got it even if it isn't perfectly neat.
-- **Ready to move on:** 8 or more of 10 marked Got it, and no more than one Not yet for any standard. For a standard that isn't there yet, use the "if not yet" game in its items for about a week, then check just that standard again on a new day.
+- **Ready to move on:** 8 or more of 10 marked Got it, and no more than one Not yet for any standard. For a standard that isn't there yet, use its items' "If not yet" games (they are with the unit check in the app) for about a week, then check just that standard again on a new day.
 
 ## The check
 

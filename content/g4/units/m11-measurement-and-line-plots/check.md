@@ -10,7 +10,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right number with the wrong unit or no unit) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child solved each item; a drawing or a conversion they wrote first tells you more than the score.
 - Play the items in the order below. It mixes the skills on purpose. Item 8 uses the line plot your child makes in item 4, so keep it on the table.
-- **Ready to move on:** 8 or more of 10 marked Got it, and no more than one Not yet for any one standard. For a standard that isn't there yet, use the "if not yet" game in its items for about a week, then check just that standard again on a new day.
+- **Ready to move on:** 8 or more of 10 marked Got it, and no more than one Not yet for any one standard. For a standard that isn't there yet, use its items' "If not yet" games (they are with the unit check in the app) for about a week, then check just that standard again on a new day.
 
 ## The check
 

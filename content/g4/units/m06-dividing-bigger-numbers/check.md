@@ -10,7 +10,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the check or explanation the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; how they trade, check and estimate tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.
-- **Ready to move on:** 11 or more of 14 marked Got it, and no lesson with both of its items marked Not yet. For any lesson that is not there yet, use the "if not yet" game in that item for about a week, then check just those items again on a new day.
+- **Ready to move on:** 11 or more of 14 marked Got it, and no lesson with both of its items marked Not yet. For any lesson that is not there yet, use that item's "If not yet" game (it is with the unit check in the app) for about a week, then check just those items again on a new day.
 
 ## The check
 

@@ -11,7 +11,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down what your child says about how they solved it; the explanation tells you more than the score.
 - Play the items in the order below. It mixes the kinds of products on purpose.
 - This standard asks your child to explain, so an answer without a model, equation or reason, when the item asks for one, is Almost.
-- **Ready to move on:** 8 or more of 10 marked Got it, and no more than two Not yet. For a kind of product that isn't there yet, use the "if not yet" idea in its item for about a week, then check just those items again on a new day.
+- **Ready to move on:** 8 or more of 10 marked Got it, and no more than two Not yet. For a kind of product that isn't there yet, use its item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
 
 ## The check
 

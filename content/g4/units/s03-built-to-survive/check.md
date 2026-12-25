@@ -9,7 +9,7 @@ Wait three or four days after lesson 4. The whole check takes about 30 minutes, 
 - After any answer that has no reason, ask "How do you know?" once. That question is part of the check and doesn't count as a hint.
 - Mark the record sheet: **Got it** (right, with a reason), **Almost** (right after a hint, or no reason even when asked) or **Not yet**.
 - Several items have many good answers. Look for a part, a job and a reason that fit together.
-- **Ready to move on:** 8 or more of 10 marked Got it, and no code with two of its items marked Not yet. If a code isn't there, use the "if not yet" ideas in those items for about a week, then ask them again.
+- **Ready to move on:** 8 or more of 10 marked Got it, and no code with two of its items marked Not yet. If a code isn't there, use those items' "If not yet" ideas (they are with the unit check in the app) for about a week, then ask them again.
 
 ## The check
 

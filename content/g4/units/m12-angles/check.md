@@ -12,7 +12,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - For measuring, count an answer within 1° of the true measure as right; for drawing with a protractor, within 2°; for a freehand sketch, within about 10°.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down what your child says about how they solved it; that tells you more than the score.
 - Play the items in the order below. It mixes the skills on purpose.
-- **Ready to move on:** 8 or more of 10 marked Got it, and no more than one Not yet for any standard. For a standard that isn't there yet, use the "if not yet" game in its items for about a week, then check just that standard again on a new day.
+- **Ready to move on:** 8 or more of 10 marked Got it, and no more than one Not yet for any standard. For a standard that isn't there yet, use its items' "If not yet" games (they are with the unit check in the app) for about a week, then check just that standard again on a new day.
 
 ## The check
 

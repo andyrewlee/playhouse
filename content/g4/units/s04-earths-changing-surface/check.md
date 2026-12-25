@@ -9,7 +9,7 @@ Do this three or four days after lesson 4. It takes about 35 minutes, and you ma
 - Item 8 has to be *done*, not only told. Make sure that there's a sturdy table nearby.
 - If an answer has no reason, ask "What's your evidence?" once.
 - Mark the record sheet: **Got it** (right, with a reason), **Almost** (right after a hint, or no reason) or **Not yet**.
-- **Ready to move on:** 8 or more of 10 marked Got it, and no code with two of its items marked Not yet. Otherwise, spend a week on the "if not yet" ideas for that code and ask those items again.
+- **Ready to move on:** 8 or more of 10 marked Got it, and no code with two of its items marked Not yet. Otherwise, spend a week on that code's "If not yet" ideas (they are with the unit check in the app) and ask those items again.
 
 ## The check
 

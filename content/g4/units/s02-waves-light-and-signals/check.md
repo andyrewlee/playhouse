@@ -9,7 +9,7 @@ Do this about a week after lesson 4, once the taps and claps have stopped. It ta
 - Read each item as many times as your child wants. Let the silence last a little longer than feels comfortable.
 - Mark the record sheet: **Got it** (right, on their own), **Almost** (right with a hint or with the rope or box in hand) or **Not yet**.
 - For drawings, look at where the arrows start and end, not at how neat they are.
-- **Ready to move on:** 8 or more of 10 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there, use that item's "if not yet" idea for about a week, then ask that item again.
+- **Ready to move on:** 8 or more of 10 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then ask that item again.
 
 ## The check
 

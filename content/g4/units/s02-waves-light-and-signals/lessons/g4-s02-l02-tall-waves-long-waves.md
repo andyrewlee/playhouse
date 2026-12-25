@@ -26,6 +26,7 @@ About 10 minutes.
 - A marker or soft pencil, a ruler with centimeters and a book.
 - The rope from last lesson.
 - Practice once: one person moves the marker away and back over the same 4 centimeters, again and again, at a steady beat, always along the same line. The other person pulls the paper strip under it, at a right angle, smoothly. You get a wavy line. A book beside the marker keeps the hand from wandering.
+- For Day 2, print the "picture to label" page. No printer? Your child can draw and label their own.
 
 ## Questions to ask
 
