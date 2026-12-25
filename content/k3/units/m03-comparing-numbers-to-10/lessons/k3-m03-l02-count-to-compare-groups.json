@@ -101,8 +101,8 @@
         "options": [{"picture": "elephant", "dots": 3}, {"picture": "mouse", "dots": 6}],
         "answer": 1,
         "hints": [
-          "Which group has some left over when you match them up?",
-          "Count each group: which number is bigger?"
+          "How many are in each group?",
+          "Count up: which of your two numbers do you say later?"
         ]
       },
       {
@@ -111,8 +111,8 @@
         "options": [{"picture": "truck", "dots": 5}, {"picture": "ball", "dots": 8}],
         "answer": 1,
         "hints": [
-          "Which group has some left over when you match them up?",
-          "Count each group: which number is bigger?"
+          "How many are in each group?",
+          "Count up: which of your two numbers do you say later?"
         ]
       },
       {
@@ -121,8 +121,8 @@
         "options": [{"picture": "ant", "dots": 9}, {"picture": "whale", "dots": 4}],
         "answer": 0,
         "hints": [
-          "Which group has some left over when you match them up?",
-          "Count each group: which number is bigger?"
+          "How many are in each group?",
+          "Count up: which of your two numbers do you say later?"
         ]
       },
       {
@@ -131,8 +131,8 @@
         "options": [{"picture": "giraffe", "dots": 7}, {"picture": "bee", "dots": 10}],
         "answer": 1,
         "hints": [
-          "Which group has some left over when you match them up?",
-          "Count each group: which number is bigger?"
+          "How many are in each group?",
+          "Count up: which of your two numbers do you say later?"
         ]
       },
       {
@@ -145,8 +145,8 @@
         ],
         "answer": 1,
         "hints": [
-          "Which group runs out first when you match them up?",
-          "Count each group: which number is smaller?"
+          "How many are in each group?",
+          "Count up: which of your two numbers do you say first?"
         ]
       },
       {
@@ -159,8 +159,8 @@
         ],
         "answer": 0,
         "hints": [
-          "Which group runs out first when you match them up?",
-          "Count each group: which number is smaller?"
+          "How many are in each group?",
+          "Count up: which of your two numbers do you say first?"
         ]
       },
       {
@@ -174,7 +174,7 @@
         "answer": 2,
         "hints": [
           "How many are in each group?",
-          "Match them up: are any left over?"
+          "Look at your two numbers. Is one greater, or are they the same?"
         ]
       },
       {
@@ -187,8 +187,8 @@
         ],
         "answer": 0,
         "hints": [
-          "Which group runs out first when you match them up?",
-          "Count each group: which number is smaller?"
+          "How many are in each group?",
+          "Count up: which of your two numbers do you say first?"
         ]
       },
       {

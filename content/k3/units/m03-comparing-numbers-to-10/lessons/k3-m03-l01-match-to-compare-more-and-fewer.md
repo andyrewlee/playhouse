@@ -73,7 +73,7 @@ Seat 7 stuffed animals or dolls in a row on the couch or floor for a tea party. 
 
 > **Say:** “Tell me about the tea party with our special words. Who has more? Who has fewer?”
 
-**Your child says or does:** "There are more animals. There are fewer cups." If they say the cups are more because they fill a big tray, walk the two cupless animals up to them: "These friends had no cup. Extra friends means more friends."
+**Your child says or does:** "There are more animals. There are fewer cups." If they say the cups are more because they fill a big tray, walk the two cupless animals up to them: "These friends had no cup. Extra friends means more friends." Then fetch two more cups, so nobody goes thirsty, and ask, "Now are there more, fewer or an equal number?"
 
 ## Day 2: Practice
 

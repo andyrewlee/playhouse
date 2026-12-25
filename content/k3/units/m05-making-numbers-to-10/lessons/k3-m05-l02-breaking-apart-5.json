@@ -18,7 +18,7 @@
     "Number bond mat",
     "Paper",
     "Pencil",
-    "3 pennies and 3 buttons as markers",
+    "6 pennies and 6 buttons as markers",
     "Two crayons or two colors of washable paint"
   ],
   "manipulatives": ["k3-pr-number-bond-mat", "k3-pr-counters"],
@@ -31,7 +31,7 @@
     {
       "id": "k3-m05-l02-c1",
       "prompt": "Show 5 counters. Cover 2. 'How many are under my hand?'",
-      "lookFor": "3",
+      "lookFor": "2 (your child sees 3 and knows 3 and 2 make 5)",
       "ifNotYet": "Spend one more day with the shake-and-spill game on a five frame before the next lesson.",
       "standards": ["K.OA.A.3"],
       "milestone": "3 of 3 correct, or 2 of 3 with quick self-correction."

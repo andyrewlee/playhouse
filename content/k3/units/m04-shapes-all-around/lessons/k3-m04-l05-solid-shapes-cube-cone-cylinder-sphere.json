@@ -198,7 +198,7 @@
         ],
         "hints": [
           "Is it round, or does it have flat parts?",
-          "Look for a point, flat circles or squares."
+          "Round all over is a sphere. Square faces are a cube."
         ]
       },
       {
@@ -212,8 +212,8 @@
           {"picture": "log", "bin": 0}
         ],
         "hints": [
-          "Is it round, or does it have flat parts?",
-          "Look for a point, flat circles or squares."
+          "Does it come to a point, or does it have two flat ends?",
+          "One point is a cone. A circle at each end is a cylinder."
         ]
       },
       {
@@ -267,8 +267,8 @@
         "options": [{"text": "cube"}, {"text": "cone"}, {"text": "sphere"}],
         "answer": 1,
         "hints": [
-          "Does that shape have a point, flat circles or square faces?",
-          "Picture holding each one: which has that same part?"
+          "Does a cube come to a point? Does a sphere?",
+          "Think of a party hat. What is its shape name?"
         ]
       },
       {

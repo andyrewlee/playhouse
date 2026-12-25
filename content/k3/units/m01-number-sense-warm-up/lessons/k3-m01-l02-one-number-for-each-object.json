@@ -206,8 +206,8 @@
         "container": "ten-frame",
         "item": "counter",
         "hints": [
-          "How many fill the top row?",
-          "Start at 5 and count on in the bottom row until you say 7."
+          "How many are in the boxes so far?",
+          "Count each one as you put it in, and stop when you say 7."
         ]
       },
       {
@@ -217,8 +217,8 @@
         "container": "ten-frame",
         "item": "counter",
         "hints": [
-          "How many fill the top row?",
-          "Start at 5 and count on in the bottom row until you say 10."
+          "How many are in the boxes so far?",
+          "Count each one as you put it in, and stop when you say 10."
         ]
       },
       {

@@ -131,7 +131,7 @@ Help your child say a rule in a few words: "Start with all 5 on the left. Say th
 
 ## Quick check
 
-1. Show 5 counters. Cover 2. 'How many are under my hand?' **Answer:** 3
+1. Show 5 counters. Cover 2. 'How many are under my hand?' **Answer:** 2 (your child sees 3 and knows 3 and 2 make 5)
 2. 'Tell me two numbers that make 5.' **Answer:** Any of 0+5, 1+4, 2+3 (or turn-arounds)
 3. Point to 5 = 1 + \_\_ written on paper. 'What goes here?' **Answer:** 4
 
@@ -141,7 +141,7 @@ Help your child say a rule in a few words: "Start with all 5 on the left. Say th
 
 ### Spill and Claim (7 min)
 
-**You need:** 5 two-color counters in a cup, a paper with the six splits of 5 drawn as dot pairs (5 and 0, 4 and 1, 3 and 2, 2 and 3, 1 and 4, 0 and 5), 3 pennies and 3 buttons as claim markers
+**You need:** 5 two-color counters in a cup, a paper with the six splits of 5 drawn as dot pairs (5 and 0, 4 and 1, 3 and 2, 2 and 3, 1 and 4, 0 and 5), 6 pennies and 6 buttons as claim markers
 
 Two players: one claims with pennies, the other with buttons. On your turn, shake and spill the counters and say the split: "3 red and 2 yellow, 5 is 3 and 2." Then you may flip one counter over if you want, to change your split. If the split you end with is still open on the paper, put your marker on it. If it's taken, your turn ends. When all six splits are claimed (or after 10 turns each), the player with more markers wins. The choice is whether to flip, and which split to aim for.
 
