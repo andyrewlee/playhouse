@@ -272,6 +272,23 @@ describe("LevelGate", () => {
 		await root.unmount()
 	})
 
+	test("shows the page when its part arrives just before the gate starts listening", async () => {
+		const { store } = fresh()
+		const listen = store.subscribe
+		Object.assign(store, {
+			subscribe: (listener: () => void) => {
+				if (!store.isReady("g5")) store.add(structuredClone(part("g5")))
+				return listen(listener)
+			},
+		})
+		const { el, root } = await mount(store, ["g5"], () => "the page")
+		await act(async () => {
+			await new Promise((r) => setTimeout(r, 20))
+		})
+		expect(el.textContent).toBe("the page")
+		await root.unmount()
+	})
+
 	test("says when a part can't be loaded, and Try again loads it", async () => {
 		let fail = true
 		const { store } = fresh(async (level) => {

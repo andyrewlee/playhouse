@@ -78,12 +78,19 @@ export function sayableSound(sound: string): string | undefined {
 	return `${letter}, as in ${word}`
 }
 
-/** Rewrites /x/ sound notation in a spoken line. Unknown sounds and plain text are left alone. */
+/**
+ * Rewrites /x/ sound notation in a spoken line, and says "blank" where a word or letter is left out.
+ * Unknown sounds and plain text are left alone.
+ */
 export function speakableSounds(text: string): string {
-	return text.replace(
-		/\/([a-zāēīōū_]{1,3})\//gi,
-		(whole, sound: string) => sayableSound(sound) ?? whole.replace(/\//g, ""),
-	)
+	return text
+		.replace(
+			/\/([a-zāēīōū_]{1,3})\//gi,
+			(whole, sound: string) => sayableSound(sound) ?? whole.replace(/\//g, "").replace(/_/g, " "),
+		)
+		.replace(/ ?_+ ?/g, " blank ")
+		.replace(/blank (?=[.,?!;:])/g, "blank")
+		.trim()
 }
 
 /** The /x/ sound tokens in a line, in order ("Blend /p/ /a/ /t/" gives ["p", "a", "t"]). */

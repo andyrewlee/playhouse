@@ -116,12 +116,17 @@ export const numberItems = (ns: ReadonlyArray<number>): GridItem[] =>
 export const tokenItems = (ts: ReadonlyArray<string>): GridItem[] =>
 	ts.map((t) => ({ _tag: "Token", t }))
 
+/** The name of a picture ("ice-cream"), not words or a sum to read ("14 - 6 = 8", "-4"). */
+const PICTURE_NAME = /^[a-z]{2,}(?:[-_][a-z0-9]+)+$/
+
 export const itemLabel = (it: GridItem): string =>
 	it._tag === "Visual"
 		? visualLabel(it.v as Visual)
 		: it._tag === "Number"
-			? String(it.n)
-			: it.t.replace(/[-_]+/g, " ")
+			? digits(it.n)
+			: PICTURE_NAME.test(it.t)
+				? it.t.replace(/[-_]+/g, " ")
+				: it.t
 
 export const ItemArt = <M>(h: Html.H<M>, it: GridItem) =>
 	it._tag === "Visual"

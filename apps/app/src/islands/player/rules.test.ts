@@ -88,6 +88,8 @@ describe("what the app says aloud", () => {
 			"That's drum. Here's a clue for the right one. It rings.",
 		)
 		expect(ladderLine(s, 1, "7")).toBe("That's 7. Touch the bell.")
+		expect(ladderLine(s, 1, "Nothing changes")).toBe("You picked: Nothing changes. Touch the bell.")
+		expect(ladderLine(s, 1, "14 - 6 = 8")).toBe("That's 14 - 6 = 8. Touch the bell.")
 		expect(ladderLine(s, 1, "It gets louder.")).toBe("You picked: It gets louder. Touch the bell.")
 		expect(ladderLine(s, 1, "Nobody is ringing the bell")).toBe(
 			"You picked: Nobody is ringing the bell. Touch the bell.",

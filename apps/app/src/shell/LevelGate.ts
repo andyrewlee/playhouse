@@ -41,10 +41,12 @@ export const levelGate = (store: LevelParts) => {
 		Stream.callback<typeof LevelGateMessage.Type>((queue) =>
 			Effect.acquireRelease(
 				Effect.sync(() => {
-					const off = store.subscribe(() =>
-						Queue.offerUnsafe(queue, LevelGateMessage.ChangedParts({ version: store.snapshot() })),
-					)
+					const tell = () =>
+						Queue.offerUnsafe(queue, LevelGateMessage.ChangedParts({ version: store.snapshot() }))
+					const off = store.subscribe(tell)
 					const missing = key ? key.split(",") : []
+					// A level can arrive after the view found it missing and before anyone listened here.
+					if (missing.some((l) => store.isReady(l) || store.failure(l) !== undefined)) tell()
 					if (missing.length > 0 && missing.every((l) => store.failure(l) === undefined))
 						void store.load(missing)
 					return off

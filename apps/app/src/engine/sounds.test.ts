@@ -12,6 +12,11 @@ describe("speakableSounds", () => {
 		expect(speakableSounds("/ch/")).toBe("ch, as in chin")
 		expect(speakableSounds("/ā/")).toBe("ā, as in cake")
 	})
+	test("a word or letters left out are said as blank", () => {
+		expect(speakableSounds("The dog ___ across the floor.")).toBe("The dog blank across the floor.")
+		expect(speakableSounds("Milk goes ___.")).toBe("Milk goes blank.")
+		expect(speakableSounds("___ + 4 = 9")).toBe("blank + 4 = 9")
+	})
 	test("leaves other text alone", () => {
 		expect(speakableSounds("Half and/or whole: 1/2")).toBe("Half and/or whole: 1/2")
 		expect(speakableSounds("mmm, like a yummy cake")).toBe("mmm, like a yummy cake")
