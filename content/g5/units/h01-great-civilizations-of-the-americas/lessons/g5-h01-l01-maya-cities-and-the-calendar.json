@@ -174,7 +174,7 @@
       },
       {
         "type": "choose",
-        "say": "One ring has 4 days and another has 10. They start together. When do they next start together?",
+        "say": "One ring has 4 days and another has 10. They start together on day 0. When do they next start together?",
         "options": [
           {
             "text": "on day 20"
@@ -209,7 +209,7 @@
         "answer": 2,
         "hints": [
           "What falls on a rainforest for part of the year?",
-          "They caught it and kept it for the dry months."
+          "What could you build so that there is something left in the dry months?"
         ]
       },
       {
@@ -231,7 +231,7 @@
         ],
         "hints": [
           "Rome's fall in the west came first, in 476.",
-          "The temple was built when Tikal was strong. The last monument came near its end. The Mexica city came long after that, in the 1300s."
+          "Which two happened at Tikal? Which of those came while the city was strong? What came after everyone had left?"
         ]
       },
       {

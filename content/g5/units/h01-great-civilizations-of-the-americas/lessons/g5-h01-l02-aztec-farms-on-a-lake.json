@@ -166,7 +166,7 @@
         "answer": 1,
         "hints": [
           "Could you push it like a boat?",
-          "Think of layers of mud, with willow roots at the edges."
+          "The farmers piled up mud and plants. What did the bottom of the pile rest on?"
         ]
       },
       {
@@ -250,15 +250,9 @@
         "type": "choose",
         "say": "The Spanish drained much of the lake. Why, when the Mexica had farmed it so well?",
         "options": [
-          {
-            "text": "The fields had stopped growing food"
-          },
-          {
-            "text": "They wanted dry land for their own way of living"
-          },
-          {
-            "text": "The lake had dried up by itself"
-          }
+          {"text": "The fields had stopped growing food for the city"},
+          {"text": "They wanted dry land for their own kind of farm"},
+          {"text": "The lake had dried up by itself long before"}
         ],
         "answer": 1,
         "hints": [

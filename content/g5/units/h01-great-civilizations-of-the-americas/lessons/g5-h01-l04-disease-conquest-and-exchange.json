@@ -221,7 +221,7 @@
         "answer": 0,
         "hints": [
           "Were all Native peoples on the same side?",
-          "They had been at war with the Mexica for generations."
+          "What had been going on between Tlaxcala and the Mexica before Cortés came? The story tells you."
         ]
       },
       {
@@ -270,15 +270,9 @@
         "type": "choose",
         "say": "How do we know what the smallpox of 1520 was like for people in the Mexica capital?",
         "options": [
-          {
-            "text": "Nahua writers wrote about it in their own language"
-          },
-          {
-            "text": "There are photographs"
-          },
-          {
-            "text": "Nobody knows"
-          }
+          {"text": "Nahua writers put it in their book"},
+          {"text": "Someone took photographs of it"},
+          {"text": "Nobody knows anything about it"}
         ],
         "answer": 0,
         "hints": [

@@ -72,22 +72,36 @@
       {
         "type": "choose",
         "say": "Read: We need to record the temperature every hour. How do you say record here?",
-        "options": [{"text": "re CORD, because it is something they will do"}, {"text": "REC ord, because it is a thing"}],
-        "answer": 0,
+        "options": [
+          {"text": "re CORD, because it is a thing"},
+          {"text": "REC ord, because it is an action"},
+          {"text": "re CORD, because it is an action"},
+          {"text": "REC ord, because it is a thing"}
+        ],
+        "answer": 2,
         "hints": ["Look at the word just before record. Is it about a thing, or about doing something?", "Need to is followed by an action, like need to eat. Actions in these pairs have the stress on the second syllable."]
       },
       {
         "type": "choose",
         "say": "Read: You can't desert me now! What does desert mean in this sentence?",
-        "options": [{"text": "a hot, dry place"}, {"text": "to leave someone alone"}],
+        "options": [
+          {"text": "a hot, dry place"},
+          {"text": "to leave someone alone"},
+          {"text": "something sweet after dinner"}
+        ],
         "answer": 1,
         "hints": ["Who is talking to whom? Is the word a place, or something a person does?", "Try putting each meaning into the sentence. Which one makes sense?"]
       },
       {
         "type": "choose",
         "say": "Read: Marco thought for a minute. How do you say minute here?",
-        "options": [{"text": "MIN it, a short amount of time"}, {"text": "my NOOT, very tiny"}],
-        "answer": 0,
+        "options": [
+          {"text": "my NOOT, a short amount of time"},
+          {"text": "my NOOT, very tiny"},
+          {"text": "MIN it, very tiny"},
+          {"text": "MIN it, a short amount of time"}
+        ],
+        "answer": 3,
         "hints": ["What do you do for a minute when you think?", "The words for a tell you it is an amount. Is it an amount of time or a size?"]
       },
       {
@@ -107,29 +121,51 @@
       {
         "type": "choose",
         "say": "Jay read: The plants seemed content. Jay said CON tent, like the words on a page. What should Jay do?",
-        "options": [{"text": "Keep going, because every word was read."}, {"text": "Notice it doesn't make sense, reread, and say con TENT, meaning happy."}],
-        "answer": 1,
+        "options": [
+          {"text": "Reread it, and say CON tent more slowly."},
+          {"text": "Keep going, because every word was read."},
+          {"text": "Reread it, and say con TENT, meaning happy."}
+        ],
+        "answer": 2,
         "hints": ["Can plants seem like the words on a page? Does that make sense?", "Content can also mean happy and calm. Where does the stress go for that meaning?"]
       },
       {
         "type": "choose",
         "say": "You just read a long sentence, and you are not sure what happened. What is the best first step?",
-        "options": [{"text": "Skip to the next page."}, {"text": "Read faster so you finish sooner."}, {"text": "Reread the sentence slowly, then say it in your own words."}],
-        "answer": 2,
-        "hints": ["Which choice helps you understand, not just finish?", "Good readers go back. Which choice goes back to the sentence?"]
+        "options": [
+          {"text": "Skip to the next page."},
+          {"text": "Reread the sentence slowly."},
+          {"text": "Read faster so you finish sooner."},
+          {"text": "Ask someone to explain the page."}
+        ],
+        "answer": 1,
+        "hints": [
+          "You have your ladder of things to try. Which step can you do by yourself, right away?",
+          "Which choice takes you back to the sentence?"
+        ]
       },
       {
         "type": "choose",
         "say": "In The Desert Project, why did one cactus droop?",
-        "options": [{"text": "They gave it too much water."}, {"text": "The sand was too cold."}, {"text": "The lamp got too hot."}],
-        "answer": 2,
+        "options": [
+          {"text": "The lamp got too hot."},
+          {"text": "They gave it too much water."},
+          {"text": "The sand was too cold."},
+          {"text": "Marco forgot to water it."}
+        ],
+        "answer": 0,
         "hints": ["Find the part where Marco wants to give up.", "What did Lena and Marco move to fix the problem?"]
       },
       {
         "type": "choose",
         "say": "Read: The teacher praised the class for its good conduct on the trip. How do you say conduct here?",
-        "options": [{"text": "con DUCT, to lead"}, {"text": "CON duct, the way someone behaves"}],
-        "answer": 1,
+        "options": [
+          {"text": "con DUCT, the way someone behaves"},
+          {"text": "con DUCT, to lead a group"},
+          {"text": "CON duct, the way someone behaves"},
+          {"text": "CON duct, to lead a group"}
+        ],
+        "answer": 2,
         "hints": ["Is conduct a thing the class has, or something someone does here?", "The words its good come before it. Do they come before a thing or an action?"]
       },
       {"type": "done", "say": "You can check words with the sentence, fix your own mistakes and reread to understand! Now let's play away from the screen.", "offscreen": "Two-way hunt: find a word in a book that can be said two ways, like record, present or object. Read its sentence and explain how you knew which way to say it."}

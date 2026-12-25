@@ -106,7 +106,11 @@
       {
         "type": "choose",
         "say": "Which sentence best sums up the section Now You See It, Now You Don't?",
-        "options": [{"text": "An octopus has eight arms."}, {"text": "An octopus can change its color and its skin in a moment to hide."}, {"text": "An octopus has thousands of tiny sacs of color in its skin."}],
+        "options": [
+          {"text": "An octopus has eight arms with suckers and no bones."},
+          {"text": "An octopus can change its skin in a moment to hide."},
+          {"text": "An octopus has thousands of tiny sacs of color."}
+        ],
         "answer": 1,
         "hints": ["A summary tells what the whole section is mostly about, not just one fact from anywhere.", "Which choice is about hiding, the main idea of that section?"]
       },
@@ -120,7 +124,11 @@
       {
         "type": "choose",
         "say": "Your purpose question was: how does an octopus hide? Which answer uses proof from the article?",
-        "options": [{"text": "It is good at hiding because it is smart."}, {"text": "It squirts dark ink and shoots away backward."}, {"text": "It changes its color and the bumps on its skin to match what is around it."}],
+        "options": [
+          {"text": "It is good at hiding because it is a very smart animal."},
+          {"text": "It squirts dark ink, and then it shoots away backward."},
+          {"text": "It changes its skin to match the rocks or coral around it."}
+        ],
         "answer": 2,
         "hints": ["Proof means the answer matches what the article actually says.", "Which answer tells how, with details from the section about hiding?"]
       },

@@ -103,14 +103,18 @@
       {
         "type": "choose",
         "say": "Read: The photographer took a picture of the whole team. Which way of saying photographer makes it a word you know?",
-        "options": [{"text": "pho TOG ra pher"}, {"text": "PHO to graph er"}],
-        "answer": 0,
+        "options": [{"text": "PHO to graph er"}, {"text": "pho to GRAPH er"}, {"text": "pho TOG ra pher"}],
+        "answer": 2,
         "hints": ["Say each choice out loud. Which one sounds like a word people really say?", "It is in the same family as photography, and the stress sits in the same place."]
       },
       {
         "type": "choose",
         "say": "Mia read competition with the stress on pete, like compete. It didn't sound right. What should she do?",
-        "options": [{"text": "Keep going, because it is close enough."}, {"text": "Try the stress on a different syllable and listen for a word she knows."}, {"text": "Skip the word and hope it doesn't matter."}],
+        "options": [
+          {"text": "Keep going, because it is close enough."},
+          {"text": "Try the stress on another syllable."},
+          {"text": "Skip the word and hope it doesn't matter."}
+        ],
         "answer": 1,
         "hints": ["When a long word sounds strange, what can you change about how you say it?", "The suffix tion pulls the stress to the syllable just before it. What should Mia try?"]
       },

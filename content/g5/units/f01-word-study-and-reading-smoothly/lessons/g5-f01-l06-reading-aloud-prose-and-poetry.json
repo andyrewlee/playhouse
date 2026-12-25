@@ -77,8 +77,13 @@
       {
         "type": "choose",
         "say": "In The Blackout, the lights go out and Nico whispers: Grandma? Is the whole street dark? How should you read his line?",
-        "options": [{"text": "loud and cheerful"}, {"text": "softly, a little scared, with your voice rising at the questions"}, {"text": "fast and flat, like reading a list"}],
-        "answer": 1,
+        "options": [
+          {"text": "softly and a little scared"},
+          {"text": "loudly and cheerfully"},
+          {"text": "fast and flat, like reading a list"},
+          {"text": "slowly, like someone falling asleep"}
+        ],
+        "answer": 0,
         "hints": ["Which word in the story tells how Nico says it?", "Think about how you would feel in a sudden blackout. Look at the end marks too."]
       },
       {
@@ -91,7 +96,11 @@
       {
         "type": "choose",
         "say": "In The Kite, a line ends with the word gust, and the next line goes on: that tugged at my sleeve. What should you do at the end of the gust line?",
-        "options": [{"text": "Take a long stop, because every line needs one."}, {"text": "Let your voice fall, to show the stanza is over."}, {"text": "Keep going, because the sentence continues."}],
+        "options": [
+          {"text": "Take a long stop, because every line needs one."},
+          {"text": "Keep going, because the sentence continues."},
+          {"text": "Let your voice fall, to show the stanza is over."}
+        ],
         "answer": 1,
         "hints": ["Is there a comma or period after gust?", "Read the two lines together: a gust that tugged at my sleeve. Where does the idea really end?"]
       },
@@ -110,7 +119,11 @@
       {
         "type": "choose",
         "say": "Sam read the same story three times and got 118 words right in one minute, then 131, then 140. What does that show?",
-        "options": [{"text": "The reading got smoother each time."}, {"text": "The reading got slower each time."}],
+        "options": [
+          {"text": "The reading got smoother each time."},
+          {"text": "The reading got slower each time."},
+          {"text": "Sam made more mistakes each time."}
+        ],
         "answer": 0,
         "hints": ["Are the numbers getting bigger or smaller?", "More words right in the same minute means smoother, more accurate reading. Which choice says that?"]
       },
@@ -124,14 +137,23 @@
       {
         "type": "choose",
         "say": "In The Blackout, why does Ava say the blackout was the best part of the night?",
-        "options": [{"text": "Because the TV show was boring."}, {"text": "Because Grandma Rosa told a story and they spent time together."}, {"text": "Because the lights finally came back on."}],
+        "options": [
+          {"text": "Because the show about sharks was boring."},
+          {"text": "Because the family sat and told stories."},
+          {"text": "Because the lights finally came back on."}
+        ],
         "answer": 1,
         "hints": ["Find what the family did while the lights were out.", "Reread the end. What does Ava wish had lasted longer?"]
       },
       {
         "type": "choose",
         "say": "How does the mood of The Kite change at the very end?",
-        "options": [{"text": "It turns calm and thoughtful, remembering the fun."}, {"text": "It turns scary and angry."}, {"text": "It stays wild and loud."}],
+        "options": [
+          {"text": "It turns calm and thoughtful."},
+          {"text": "It turns scary and angry."},
+          {"text": "It stays wild and loud."},
+          {"text": "It turns lazy, as it was at the start."}
+        ],
         "answer": 0,
         "hints": ["Reread the last stanza. Where is the kite now, and what time of day is it?", "The speaker still feels the pull of the kite. Is that a loud feeling or a quiet one?"]
       },

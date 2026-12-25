@@ -111,7 +111,12 @@
       {
         "type": "choose",
         "say": "Read nature, then natural. What happens to the first a when the suffix is added?",
-        "options": [{"text": "It changes from a long a to a short a."}, {"text": "It stays a long a."}, {"text": "It becomes silent."}],
+        "options": [
+          {"text": "It becomes a short a."},
+          {"text": "It stays a long a."},
+          {"text": "It becomes silent."},
+          {"text": "It becomes a soft /uh/."}
+        ],
         "answer": 0,
         "hints": ["Say nature. Now say natural the way you would in a sentence. Listen to the first vowel.", "In nature, the a says its name. Does it say its name in natural, or does it sound like the a in cat?"]
       },

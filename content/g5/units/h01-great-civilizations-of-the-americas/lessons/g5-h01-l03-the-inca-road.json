@@ -172,15 +172,9 @@
         "type": "choose",
         "say": "Why were stairs a good idea on the Inca road?",
         "options": [
-          {
-            "text": "Stairs kept Spanish horses out"
-          },
-          {
-            "text": "Stairs make carts go faster"
-          },
-          {
-            "text": "People and llamas could climb steep slopes"
-          }
+          {"text": "Stairs kept Spanish horses out"},
+          {"text": "Carts go faster on stairs than on a slope"},
+          {"text": "Feet and llamas can climb stairs"}
         ],
         "answer": 2,
         "hints": [
@@ -266,15 +260,9 @@
         "type": "choose",
         "say": "A source is biased. What should a historian do with it?",
         "options": [
-          {
-            "text": "Throw it away"
-          },
-          {
-            "text": "Ask what it is still good for"
-          },
-          {
-            "text": "Believe all of it"
-          }
+          {"text": "Throw it away and find another"},
+          {"text": "Ask what it is still good for"},
+          {"text": "Believe it, because it is old"}
         ],
         "answer": 1,
         "hints": [
