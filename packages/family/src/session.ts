@@ -1193,7 +1193,7 @@ function unanswerable(s: Screen): string[] {
 		return [`it draws ${s.count} but the answer is ${s.answer}`]
 	if (s.type === "flash" && s.answer !== s.dots)
 		return [`it shows ${s.dots} dots but the answer is ${s.answer}`]
-	if (!("options" in s) || !Array.isArray(s.options)) return []
+	if (!("options" in s) || !("answer" in s)) return []
 	const options = (s.options as readonly unknown[]).map((each) => JSON.stringify(each))
 	const numbers = s.type === "count" || s.type === "flash" || s.type === "equation"
 	if (numbers) return new Set(options).size < options.length ? ["a choice is there twice"] : []
