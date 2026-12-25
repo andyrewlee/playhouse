@@ -44,4 +44,16 @@ describe("personalize", () => {
 		expect(cards("Zelda", "Zelda")).toEqual(["Bruno", "Zelda"])
 		expect(cards("Bruno", "bruno")).toEqual(["Zelda", "bruno"])
 	})
+
+	test("the other card never starts with the child's own first letter", () => {
+		const cards = (others: string[], name: string) =>
+			personalize(
+				{ options: [...others.map((text) => ({ text })), { text: "{{child_name}}" }] },
+				name,
+			).options.map((o) => o.text)
+		expect(cards(["Zelda"], "Zoe")).toEqual(["Bruno", "Zoe"])
+		expect(cards(["Bruno"], "ben")).toEqual(["Zelda", "ben"])
+		expect(cards(["Zelda", "Bruno"], "Zoe")).toEqual(["Olive", "Bruno", "Zoe"])
+		expect(cards(["Zelda"], "Øyvind")).toEqual(["Zelda", "Øyvind"])
+	})
 })

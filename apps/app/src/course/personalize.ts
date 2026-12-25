@@ -32,13 +32,17 @@ const sameName = (a: string, b: string) => a.trim().toLowerCase() === b.trim().t
 const textOf = (v: unknown) =>
 	v && typeof v === "object" && "text" in v && typeof v.text === "string" ? v.text : ""
 
-/** Name cards to choose from: the child's own, and never a second one with the same name on it. */
+/**
+ * Name cards to choose from: the child's own, and never a second one with the same name on it, or a
+ * made-up one with the same first letter: "Which card starts with your first letter?" has one answer.
+ */
 function ownNameOnce(cards: unknown[], name: string): unknown[] {
 	if (!name.trim() || !cards.some((c) => /^\{\{\s*child_name\s*\}\}$/.test(textOf(c)))) return cards
-	const other = CARD_NAMES.find(
-		(n) => !sameName(n, name) && !cards.some((c) => sameName(textOf(c), n)),
-	)
-	return cards.map((c) => (sameName(textOf(c), name) ? { ...(c as object), text: other } : c))
+	const first = letters(name)[0]
+	const alike = (n: string) =>
+		sameName(n, name) || (CARD_NAMES.includes(n) && letters(n)[0] === first)
+	const other = CARD_NAMES.find((n) => !alike(n) && !cards.some((c) => sameName(textOf(c), n)))
+	return cards.map((c) => (alike(textOf(c)) ? { ...(c as object), text: other } : c))
 }
 
 export function fillText(
