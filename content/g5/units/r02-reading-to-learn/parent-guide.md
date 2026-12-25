@@ -55,6 +55,22 @@ Think out loud: "What's the point? The first sentence: keep the Saturday bus. Wh
 - **Judging the shape by one word.** They spot *when* and announce "time order". Have them collect several signal words, and ask what question the whole piece answers.
 - **Deciding that one account must be wrong.** School questions usually have one right answer. Ask whether the two people disagree about the *facts*, or whether they're standing in different places.
 
+## What a good answer sounds like
+
+You ask, "Is the Maple Hollow letter convincing?"
+
+- **Good:** "Mostly. It gives numbers you could check, like 90 riders going to the clinic. *Everyone loves the bus* is just a claim." It weighs the parts, and quotes one.
+- **Nearly:** "Yes, it has evidence." Ask, "Which bit? Is it all as strong?"
+- **Not yet:** "Yes, because buses are good." Ask, "What did the *letter* say that would persuade someone who drives?"
+
+You ask for the main ideas of an article about coral reefs.
+
+- **Good:** "Reefs are home to lots of animals, and warm water is hurting them." Two full ideas.
+- **Nearly:** "Reefs, and what hurts them." Those are topics. Ask, "What does it say about each?"
+- **Not yet:** "A parrotfish eats coral." Ask, "What bigger idea does that belong to?"
+
+**To mark a summary**, check three things. Is each main idea there? Are the small facts left out? Is your child's opinion left out, too?
+
 ## Try it yourself
 
 1. A paragraph tells how a town kept flooding and how it built a wall and planted trees to stop the water. What is its structure?

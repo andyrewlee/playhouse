@@ -50,6 +50,22 @@ Think out loud: "How did Rosa feel about that cake? It doesn't say. But she carr
 - **Quoting and then stopping.** The connection is clear in their own head. Keep a phrase handy for them to finish: "This shows..."
 - **Quoting from memory.** The idea is right, so a changed word or two seems harmless. Quotation marks are a promise that every word is the author's. Have them copy with a finger on the page.
 
+## What a good answer sounds like
+
+You ask, "How does Rosa feel about the cake? Prove it."
+
+- **Good:** *Rosa is proud of the cake and careful with it. The story says she carried it "like a sleeping baby". This shows she was afraid of hurting it.* An idea, the exact words, and what they show.
+- **Nearly:** *She is careful. "Rosa carried the birthday cake down the hall like a sleeping baby."* The quotation is right, and then it stops. Say, "This shows...?"
+- **Not yet:** *She felt bad because she dropped it.* It's a fair guess about later. Ask, "And before she fell? Which words tell you?"
+
+You ask for a theme.
+
+- **Good:** "Being kind matters more than a perfect party."
+- **Nearly:** "Kindness." Ask, "What about it?"
+- **Not yet:** "Don't trip over cats." It's funny, and it's advice for one hallway. Ask what Dev teaches us.
+
+**To mark a written answer**, look for those three parts. If one is missing, it's nearly always the third.
+
 ## Try it yourself
 
 1. Which of these is a theme: "baking", "Rosa tripped on the cat", or "People matter more than plans"?

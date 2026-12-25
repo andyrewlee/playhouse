@@ -38,6 +38,7 @@ Here's a rough paragraph and the thinking that fixes it.
 
 - **conjunction**: a joining word, such as *and*, *because* or *although*
 - **correlative conjunctions**: joining words that work in pairs, such as *neither* and *nor*
+- **clause**: a group of words with its own who and what they do, such as *after we ate*
 - **preposition**: a word that links a noun to the sentence, such as *under* or *during*
 - **interjection**: a word that shows sudden feeling
 - **past participle**: the verb form used with *have*, such as *eaten*, *gone* or *walked*
@@ -50,6 +51,22 @@ Here's a rough paragraph and the thinking that fixes it.
 - **"I have went."** They know *went* is the past, so they use it everywhere. Say the three forms together: go, went, gone. The third one goes with *have*.
 - **Putting *had* on every past event.** It sounds more past. Ask "Before what?" If nothing came later, plain past is right: "I went to the park."
 - **Moving into the present at the exciting part.** That's how we tell stories aloud. Have them write the story's time at the top of the page and check each verb against it.
+
+## What a good answer sounds like
+
+They fix *Before we got there, we already ate our sandwiches.*
+
+- **Good:** *Before we got there, we had already eaten our sandwiches.* And they can say why: "The eating came first."
+- **Nearly:** *we had already ate*. They know it needs *had*. Say the three forms together: eat, ate, eaten.
+- **Not yet:** *we already eat*. Draw a line, and mark which thing happened first.
+
+You ask, "Why is there a comma in *Yes, Sam, you can come*?"
+
+- **Good:** "Because I'm talking to Sam."
+- **Nearly:** "You pause there." Often true, but it isn't the reason. Ask, "Who is the sentence said to?"
+- **Not yet:** "It looks better." Read it with and without Sam.
+
+**To mark a piece**, take one pass for each thing. First, underline the verbs: are they all in the same time? Next, look at the commas in lists and after openings. Mark only two or three places, and let your child explain each repair. If they can explain it, they've learned it.
 
 ## Try it yourself
 

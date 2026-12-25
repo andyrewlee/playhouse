@@ -49,6 +49,22 @@ Nothing there needed a dictionary, though checking *frigid* afterward would be a
 - **Choosing the first meaning in the dictionary.** It's at the top, so it looks like the main answer. Try each meaning in the sentence and keep the one that works.
 - **Treating synonyms as exact copies.** The thesaurus lists them together, after all. Act out *glance* and *stare*. The difference is obvious in two seconds.
 
+## What a good answer sounds like
+
+You ask, "What does *the room was an oven* mean, and why say it that way?"
+
+- **Good:** "It was way too hot. It makes you feel stuck in it, more than *hot* does." The meaning, and what the choice adds.
+- **Nearly:** "It was hot." Right. Ask, "Then why not just write *hot*?"
+- **Not yet:** "There was an oven in the room." Ask what a room and an oven could share.
+
+You ask what *taciturn* means in "Unlike her chatty brother, Mina was taciturn."
+
+- **Good:** "Quiet. *Unlike* tells you she's the opposite of him."
+- **Nearly:** "Not like her brother." True. Ask, "And what's he like?"
+- **Not yet:** "Chatty." Circle *unlike* and try again.
+
+They use *consequently* in a sentence. *It rained all night. Consequently, the field was a swamp* is good. *It rained. Consequently, I like rain* isn't there yet. Swap in "because of that" and listen to whether it's true.
+
 ## Try it yourself
 
 1. "Because the path was **treacherous**, we held the rope and took tiny steps." What does *treacherous* probably mean, and what is the clue?

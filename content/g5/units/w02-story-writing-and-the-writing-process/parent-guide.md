@@ -38,7 +38,7 @@ Think out loud: "Which moment matters? Walking on stage, just before the first n
 - **dialogue**: the words characters say, in quotation marks
 - **pacing**: how fast or slowly the story moves
 - **sensory details**: what the character sees, hears, smells, tastes or touches
-- **transition**: a word or phrase that moves us in time or place, such as *meanwhile*
+- **transition**: a word, phrase or clause that moves us in time or place, such as *meanwhile*. A **clause** has its own who and action: *when the bell rang*
 - **revise**: make the ideas and the story stronger
 - **edit**: fix spelling, capitals and punctuation
 
@@ -47,6 +47,23 @@ Think out loud: "Which moment matters? Walking on stage, just before the first n
 - **Rescuing the ending with luck.** They love their character and want them safe. Ask "What could the character *do*?" or go back and plant the lucky thing on page one.
 - **Giving every part equal space.** It seems fair. But breakfast and the dragon don't deserve the same number of lines. Ask which part your child would act out for a friend.
 - **Recopying neatly and calling it revising.** For years, neat meant good. Ask "What did you add, cut, move or change?" If the answer is nothing, it was a copy.
+
+## What a good answer sounds like
+
+Here is one moment, written three ways.
+
+- **Good:** *I put my fingers on the keys and they were the wrong keys. I moved over one. Somewhere in the dark, my brother coughed.* Time slows down, and I feel the nerves without being told.
+- **Nearly:** *I was so nervous that my heart was beating like a drum. Then I played.* There's a feeling, but in words we've all read before. Ask, "What did *you* notice, that nobody else would?"
+- **Not yet:** *I played my song and everyone clapped and we got ice cream.* Ask, "Which ten seconds were the hardest?" Start there.
+
+**To mark a story**, ask:
+
+1. What does the character want, and what's in the way?
+2. Where does it slow down? Is that the right place?
+3. Did anything save the day that wasn't hinted at?
+4. What did your child change between drafts?
+
+The fourth matters most this year. A good answer names a change and a reason: "I cut the car ride because it was boring." "I fixed the spelling" tells you they edited and haven't revised yet.
 
 ## Try it yourself
 

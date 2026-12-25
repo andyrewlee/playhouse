@@ -54,6 +54,22 @@ Paraphrase: "Inspectors found rot in almost half the boards, so the town shut th
 - **Reading a report aloud with their head down.** The paper feels safe. Swap it for cards with only a few key words, and practice looking up after each one.
 - **Saying "I agree" and stopping.** It's polite, and it ends the conversation. Ask for one more word: *because*, *and* or *but*.
 
+## What a good answer sounds like
+
+They use the sentence about the footbridge in their report.
+
+- **Good:** *Inspectors found rot in almost half the boards, so the town shut the bridge that spring (Town News).* Their own sentence, every fact kept, and the source.
+- **Nearly:** the same sentence with no source. Ask, "How would a reader check that?"
+- **Not yet:** *The old footbridge was closed in spring after inspectors discovered that almost half its boards had rotted.* It's the source with a few words swapped. Turn the page over and start from memory.
+
+In a discussion, someone says the town was wrong to close it.
+
+- **Good:** "I see it differently, because half the boards were rotten. Could they have opened just one side?"
+- **Nearly:** "I disagree. It was rotten." Ask, "What would you say to people who need it?"
+- **Not yet:** "I like bridges." Ask them to say back the last person's point first.
+
+**To mark a report**, ask: is there a question, and is it answered? Does each main fact have a source, and is there more than one source? Could your child explain any sentence in it without looking?
+
 ## Try it yourself
 
 1. Which one is a summary: a page retold in two sentences, or one sentence retold with every detail kept?

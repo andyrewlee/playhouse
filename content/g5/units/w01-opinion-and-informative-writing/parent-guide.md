@@ -45,6 +45,7 @@ Think out loud: "My reader is Mom. She'll ask, 'Better how?' *Better* and *so go
 - **evidence**: facts and details that hold up a reason
 - **concrete detail**: something exact enough to picture or measure
 - **linking words**: words and phrases that show how ideas connect
+- **clause**: a group of words with its own who and what they do; *although it costs a little* is a linking clause
 - **concluding section**: the ending that wraps everything up
 
 ## What children get wrong, and why
@@ -52,6 +53,24 @@ Think out loud: "My reader is Mom. She'll ask, 'Better how?' *Better* and *so go
 - **Starting in the middle.** "We should fix it." They know what *it* is and forget that the reader doesn't. Have them read the first line to someone in another room and see what questions come back.
 - **Giving feelings as support.** "Because it's awesome" feels powerful to the person who feels it. Ask what a doubtful aunt would want to know.
 - **Adding something new at the end.** A fresh idea often arrives just as they finish. It's a good idea in the wrong place, so help them move it into a paragraph of its own.
+
+## What a good answer sounds like
+
+Here is one paragraph, written three ways.
+
+- **Good:** *Our park needs more shade. At noon, only one of the nine benches is out of the sun, so older people can't stay. Although trees take years to grow, a shade sail could go up this summer.* The reason can be checked, and the link words are true.
+- **Nearly:** *Our park needs more shade because it is too hot. It is hot every day and nobody likes it.* Ask, "How could you show me? What could you count?"
+- **Not yet:** *Shade is awesome and the park is bad.* Ask, "What do you want to happen? Who could do it?"
+
+**To mark a piece**, ask:
+
+1. Can I say the opinion, or the focus, in one sentence?
+2. Does every section have support I could check?
+3. Is the order there for a reason?
+4. Do the links say *how* things connect?
+5. Does the ending return to the start with nothing new?
+
+Tell your child the strongest line, then the first "no". For an informative piece, add one more: could I tell what the writer's opinion is? I shouldn't be able to.
 
 ## Try it yourself
 

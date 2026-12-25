@@ -54,6 +54,22 @@ Nobody corrected that reader. The sentence did, and that is the habit you're aft
 - **Keeping the loud beat where the base word had it.** *Compete* makes them say "com-PETE-ition". Ask them to try the beat on another syllable until they hear a word they know: com-pe-TI-tion.
 - **Reading on after the meaning is gone.** Finishing the page feels like the job. Stop at the end of a sentence now and then and ask, "What just happened?"
 
+## What a good answer sounds like
+
+They meet *periodic* in "The lighthouse gave periodic flashes."
+
+- **Good:** "Peer-ee-OD-ic. Flashes every so often." They found the loud beat and checked the meaning.
+- **Nearly:** "PEER-ee-od-ic." The parts are right, and the beat is in the wrong place. Say, "Try the loud beat just before *ic*."
+- **Not yet:** "Period... something." Cover the ending, read the front, then add the ending as one chunk.
+
+They read a page aloud.
+
+- **Good:** It sounds like someone telling you something. When they slip, they go back without being told.
+- **Nearly:** It's accurate and too fast. Say, "I couldn't picture that. Tell it to me."
+- **Not yet:** They lose the meaning and carry on. Stop them at a period, and ask what just happened.
+
+If they can read every word but can't tell you the point, more speed won't help. Read shorter pieces and talk more.
+
 ## Try it yourself
 
 1. How does *sion* sound in *expansion*? In *confusion*?
