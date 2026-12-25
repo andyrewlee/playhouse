@@ -79,7 +79,12 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "On this map, town hall is at the origin. Each unit is 1 block.", "show": [{"text": "Town hall (0, 0)"}, {"text": "East is +x, west is −x"}, {"text": "North is +y, south is −y"}]},
+      {
+        "type": "show",
+        "say": "On this map, the dot in the middle is town hall, at the origin. The other dot is the school, 2 blocks west and 3 blocks north. Each square is 1 block.",
+        "look": {"model": {"kind": "coordinate-plane", "min": -6, "max": 6, "points": [{"x": 0, "y": 0}, {"x": -2, "y": 3}]}},
+        "show": [{"text": "Town hall (0, 0)"}, {"text": "School (−2, 3)"}, {"text": "East is +x, west is −x"}, {"text": "North is +y, south is −y"}]
+      },
       {
         "type": "model",
         "say": "Town hall is at the origin, and each square is 1 block. Plot the library, 4 blocks east and 3 blocks south of town hall.",
@@ -91,17 +96,19 @@
       },
       {
         "type": "choose",
-        "say": "Your marker is at (−5, 2). It moves 7 blocks south. Where is it now?",
+        "say": "The dot is your marker. It moves 7 blocks south. Where is it now?",
+        "look": {"model": {"kind": "coordinate-plane", "min": -6, "max": 6, "points": [{"x": -5, "y": 2}]}},
         "options": [{"text": "(−12, 2)"}, {"text": "(−5, −5)"}, {"text": "(−5, 5)"}, {"text": "(−5, 9)"}, {"text": "(2, 2)"}],
         "answer": 1,
         "hints": [
           "Does a move south change how far east or west you are?",
-          "Start at 2 on the north-south line and count down. Do you pass 0?"
+          "How far north is the dot now? Count down from there. Do you pass 0?"
         ]
       },
       {
         "type": "choose",
-        "say": "The marker is at (6, −2). Which trip takes it to (−5, 2)?",
+        "say": "Your marker is at the dot on the right. Which trip takes it to the dot on the left?",
+        "look": {"model": {"kind": "coordinate-plane", "min": -6, "max": 6, "points": [{"x": 6, "y": -2}, {"x": -5, "y": 2}]}},
         "options": [
           {"text": "1 block west and 0 blocks north"},
           {"text": "1 block east and 4 blocks south"},
@@ -110,8 +117,8 @@
         ],
         "answer": 2,
         "hints": [
-          "How many blocks is it from 6 to 0? And from 0 to negative 5?",
-          "Is negative 2 to 2 a move up or down? How many blocks?"
+          "How many blocks is it from the right dot to the north-south line? And from there to the left dot?",
+          "Is the left dot higher or lower? By how many blocks?"
         ]
       },
       {
@@ -125,9 +132,10 @@
       },
       {
         "type": "choose",
-        "say": "x is kilometers east of the dock, and y is meters above sea level. A pelican is at (−3, 10), a crab at (−3, −6) and a boat at (4, 0). Choose every true sentence.",
+        "say": "The dock is at (0, 0). Across is kilometers east of the dock, and up is meters above sea level. The dots, from highest to lowest, are a pelican, a boat and a crab. Choose every true sentence.",
+        "look": {"model": {"kind": "coordinate-plane", "min": -6, "max": 6, "points": [{"x": -3, "y": 6}, {"x": 4, "y": 0}, {"x": -3, "y": -4}]}},
         "options": [
-          {"text": "The crab is 6 meters below sea level."},
+          {"text": "The crab is 4 meters below sea level."},
           {"text": "The pelican is right above the crab."},
           {"text": "The boat is under the water."},
           {"text": "The pelican is 3 kilometers west of the dock."}

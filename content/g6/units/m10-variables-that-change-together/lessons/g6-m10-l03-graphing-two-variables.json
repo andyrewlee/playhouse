@@ -78,7 +78,12 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "Jo saves 5 dollars a week, so s = 5w. Each row of the table is a point: weeks go across and savings go up.", "show": [{"text": "(0, 0)  (1, 5)  (2, 10)  (3, 15)"}, {"text": "across: weeks w"}, {"text": "up: savings s"}]},
+      {
+        "type": "show",
+        "say": "Jo saves 5 dollars a week, so s = 5w. Each row of the table is a point: weeks go across and savings go up.",
+        "look": {"model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 0, "y": 0}, {"x": 1, "y": 5}, {"x": 2, "y": 10}]}},
+        "show": [{"text": "(0, 0)  (1, 5)  (2, 10)"}, {"text": "across: weeks w"}, {"text": "up: savings s"}]
+      },
       {
         "type": "choose",
         "say": "Jo's savings s depend on the weeks w. Which point means \"after 4 weeks Jo has 20 dollars\"?",

@@ -70,11 +70,17 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "When two corners share an x-coordinate or a y-coordinate, the side between them is straight across or straight up and down. Find its length from the other coordinate.", "show": [{"text": "(−3, 2) to (5, 2): 3 + 5 = 8 units"}]},
+      {
+        "type": "show",
+        "say": "When two corners share an x-coordinate or a y-coordinate, the side between them is straight across or straight up and down. Find its length from the other coordinate.",
+        "look": {"model": {"kind": "coordinate-plane", "min": -6, "max": 6, "points": [{"x": -3, "y": 2}, {"x": 5, "y": 2}]}},
+        "show": [{"text": "(−3, 2) to (5, 2): 3 + 5 = 8 units"}]
+      },
       {
         "type": "choose",
-        "say": "How long is the side from (−3, 2) to (5, 2)?",
-        "options": [{"text": "2 units"}, {"text": "3 units"}, {"text": "5 units"}, {"text": "7 units"}, {"text": "8 units"}],
+        "say": "The two dots are the ends of one side of a shape. How long is the side?",
+        "look": {"model": {"kind": "coordinate-plane", "min": -6, "max": 6, "points": [{"x": -5, "y": -3}, {"x": 4, "y": -3}]}},
+        "options": [{"text": "1 unit"}, {"text": "4 units"}, {"text": "5 units"}, {"text": "8 units"}, {"text": "9 units"}],
         "answer": 4,
         "hints": [
           "The side crosses the y-axis. How far is it to the axis, and how far after it?",
@@ -109,7 +115,8 @@
       },
       {
         "type": "choose",
-        "say": "A square has corners at (−2, 3) and (4, 3). The other two corners are below them. Which are they?",
+        "say": "The two dots are the top corners of a square. Which points are the other two corners?",
+        "look": {"model": {"kind": "coordinate-plane", "min": -6, "max": 6, "points": [{"x": -2, "y": 3}, {"x": 4, "y": 3}]}},
         "options": [
           {"text": "(−2, −3) and (4, −3)"},
           {"text": "(−2, 0) and (4, 0)"},
@@ -120,20 +127,21 @@
         "answer": 0,
         "hints": [
           "How long is the side you have? How long must every other side be?",
-          "Go that many units down from y = 3. Where do you land?"
+          "Go that many units down from the top side. Where do you land?"
         ]
       },
       {
         "type": "choose",
-        "say": "A triangle has corners at (−2, −1), (4, −1) and (4, 3). What is its area?",
+        "say": "The dots are the corners of a triangle. What is its area?",
+        "look": {"model": {"kind": "coordinate-plane", "min": -6, "max": 6, "points": [{"x": -2, "y": -2}, {"x": 4, "y": -2}, {"x": 4, "y": 2}]}},
         "options": [
           {"text": "6 square units"},
           {"text": "8 square units"},
+          {"text": "10 square units"},
           {"text": "12 square units"},
-          {"text": "24 square units"},
-          {"text": "10 square units"}
+          {"text": "24 square units"}
         ],
-        "answer": 2,
+        "answer": 3,
         "hints": [
           "Two of the sides follow the grid lines. How long is each one?",
           "Those two sides meet at a square corner. What rectangle is the triangle half of?"
@@ -157,12 +165,13 @@
       },
       {
         "type": "choose",
-        "say": "Cal says the side from (2, 7) to (2, −1) is 2 units long, because both points have a 2. What is right?",
+        "say": "Cal says the side between these dots is 3 units long, because both points have a 3. What is right?",
+        "look": {"model": {"kind": "coordinate-plane", "min": -2, "max": 8, "points": [{"x": 3, "y": 7}, {"x": 3, "y": -1}]}},
         "options": [
           {"text": "Cal is right. When a number matches, it gives the length."},
-          {"text": "The 2 only says the side is straight up and down. It is 8 units long."},
+          {"text": "The 3 only says the side is straight up and down. It is 8 units long."},
           {"text": "It is 6 units long, because 7 − 1 = 6."},
-          {"text": "It is 9 units long, because 2 + 7 = 9."}
+          {"text": "It is 10 units long, because 3 + 7 = 10."}
         ],
         "answer": 1,
         "hints": [

@@ -217,7 +217,8 @@
       },
       {
         "type": "choose",
-        "say": "A song is copied 5 times from tape to tape. Faults heard: 1, 3, 6, 10, 15. In the copied files: 0, 0, 0, 0, 0. Why?",
+        "say": "A song is copied from tape to tape, 5 times. The graph shows the faults. When it is copied as a file 5 times, there are no faults at all. Why?",
+        "look": {"model": {"kind": "graph", "as": "bar", "title": "Faults heard in the tape copies", "bars": [{"label": "copy 1", "value": 1}, {"label": "copy 2", "value": 3}, {"label": "copy 3", "value": 6}, {"label": "copy 4", "value": 10}, {"label": "copy 5", "value": 15}], "step": 2}},
         "options": [
           {"text": "Tape is older than files."},
           {"text": "Files are never played."},

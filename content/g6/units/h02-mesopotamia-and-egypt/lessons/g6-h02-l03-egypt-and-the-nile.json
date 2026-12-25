@@ -100,7 +100,8 @@
       },
       {
         "type": "choose",
-        "say": "A village eats 4 sacks a year and has none stored. Its harvests are 6, 6, 2 and 4 sacks. Nothing spoils. How many sacks are left after the fourth year?",
+        "say": "A village eats 4 sacks a year and has none stored at the start. The graph shows its harvests. Nothing spoils. How many sacks are left after the fourth year?",
+        "look": {"model": {"kind": "graph", "as": "bar", "title": "Harvest (sacks of grain)", "bars": [{"label": "year 1", "value": 6}, {"label": "year 2", "value": 6}, {"label": "year 3", "value": 2}, {"label": "year 4", "value": 4}]}},
         "options": [{"text": "0"}, {"text": "1"}, {"text": "2"}, {"text": "4"}, {"text": "6"}],
         "answer": 2,
         "hints": [

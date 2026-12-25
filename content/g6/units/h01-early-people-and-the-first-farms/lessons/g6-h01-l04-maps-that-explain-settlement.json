@@ -99,7 +99,8 @@
       },
       {
         "type": "choose",
-        "say": "Village F sits far from the river on the dry side. What is the best next step?",
+        "say": "Each dot is a village. A river runs up the map at 5 across. It rains plenty in the west and hardly at all in the east. One village doesn't fit the pattern. What is the best next step?",
+        "look": {"model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 1, "y": 8}, {"x": 2, "y": 5}, {"x": 3, "y": 7}, {"x": 6, "y": 6}, {"x": 6, "y": 2}, {"x": 9, "y": 4}]}},
         "options": [
           {"text": "Look for something the map doesn't show, such as a spring."},
           {"text": "Rub it out, because it spoils the pattern."},
@@ -109,8 +110,8 @@
         ],
         "answer": 0,
         "hints": [
-          "What did you find out about Jericho?",
-          "Is a dot that doesn't fit a mistake, or a clue?"
+          "Which dot is far from the river and also far from the rain?",
+          "What did you find out about Jericho? Is a dot that doesn't fit a mistake, or a clue?"
         ]
       },
       {

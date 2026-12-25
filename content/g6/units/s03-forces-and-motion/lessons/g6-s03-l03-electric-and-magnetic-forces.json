@@ -209,12 +209,13 @@
       },
       {
         "type": "choose",
-        "say": "An electromagnet lifts 3 clips with 10 turns, 7 with 20 turns and 10 with 30 turns. About how many with 25 turns?",
+        "say": "The graph shows how many clips an electromagnet lifts. About how many would it lift with 25 turns?",
+        "look": {"model": {"kind": "graph", "as": "bar", "title": "Clips lifted by the electromagnet", "bars": [{"label": "10 turns", "value": 3}, {"label": "20 turns", "value": 7}, {"label": "30 turns", "value": 10}]}},
         "options": [{"text": "8 or 9"}, {"text": "3 or 4"}, {"text": "5 or 6"}, {"text": "11 or 12"}, {"text": "25"}],
         "answer": 0,
         "hints": [
-          "Which two rows does 25 sit between?",
-          "What number of clips is about halfway between those two rows?"
+          "Which two bars does 25 turns fall between?",
+          "What number of clips is about halfway between those two bars?"
         ]
       },
       {

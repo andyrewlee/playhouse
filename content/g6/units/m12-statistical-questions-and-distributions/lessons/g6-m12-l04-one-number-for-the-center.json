@@ -128,7 +128,8 @@
       },
       {
         "type": "choose",
-        "say": "Nia scored 8, 10, 10, 12 and 30 points. The mean is 14 and the median is 10. Which better tells about a typical game?",
+        "say": "Each X is Nia's points in one game. The mean is 14 and the median is 10. Which better tells about a typical game?",
+        "look": {"model": {"kind": "number-line", "from": 0, "to": 30, "point": 0, "xs": [0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 2, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]}},
         "options": [
           {"text": "The mean, because it uses every score."},
           {"text": "The mean, because it is higher."},

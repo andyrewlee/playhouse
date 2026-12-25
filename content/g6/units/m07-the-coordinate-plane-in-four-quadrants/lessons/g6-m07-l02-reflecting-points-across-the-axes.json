@@ -77,10 +77,16 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "Change one sign or both, and the point flips across an axis.", "show": [{"text": "(3, 5)"}, {"text": "Across the x-axis: (3, −5)"}, {"text": "Across the y-axis: (−3, 5)"}, {"text": "Across both axes: (−3, −5)"}]},
+      {
+        "type": "show",
+        "say": "Start at the dot at (3, 5). Change one sign or both, and it flips across an axis.",
+        "look": {"model": {"kind": "coordinate-plane", "min": -6, "max": 6, "points": [{"x": 3, "y": 5}, {"x": 3, "y": -5}, {"x": -3, "y": 5}, {"x": -3, "y": -5}]}},
+        "show": [{"text": "(3, 5)"}, {"text": "Across the x-axis: (3, −5)"}, {"text": "Across the y-axis: (−3, 5)"}, {"text": "Across both axes: (−3, −5)"}]
+      },
       {
         "type": "choose",
-        "say": "Reflect (4, 2) across the x-axis. Where does its image land?",
+        "say": "Reflect the dot across the x-axis. Where does its image land?",
+        "look": {"model": {"kind": "coordinate-plane", "min": -6, "max": 6, "points": [{"x": 4, "y": 2}]}},
         "options": [{"text": "(−4, 2)"}, {"text": "(4, −2)"}, {"text": "(−4, −2)"}, {"text": "(2, 4)"}],
         "answer": 1,
         "hints": [
@@ -99,7 +105,8 @@
       },
       {
         "type": "choose",
-        "say": "(−3, −6) and (3, 6) are mirror images. Across what?",
+        "say": "These two dots are mirror images. Across what?",
+        "look": {"model": {"kind": "coordinate-plane", "min": -6, "max": 6, "points": [{"x": -3, "y": -6}, {"x": 3, "y": 6}]}},
         "options": [
           {"text": "The x-axis only"},
           {"text": "The y-axis only"},
@@ -108,7 +115,7 @@
         ],
         "answer": 2,
         "hints": [
-          "Did the sign of the first number change? Did the sign of the second?",
+          "Read both dots. Did the first number change sign? Did the second?",
           "Which fold changes the first number? Which fold changes the second?"
         ]
       },
@@ -151,7 +158,8 @@
       },
       {
         "type": "choose",
-        "say": "Jo reflects (3, −5) across the x-axis and writes (−3, −5). What went wrong?",
+        "say": "Jo reflects the dot on the right across the x-axis and says it lands on the dot on the left. What went wrong?",
+        "look": {"model": {"kind": "coordinate-plane", "min": -6, "max": 6, "points": [{"x": 3, "y": -5}, {"x": -3, "y": -5}]}},
         "options": [
           {"text": "Jo should have changed both signs."},
           {"text": "Jo changed the sideways number, not the height."},
@@ -161,7 +169,7 @@
         "answer": 1,
         "hints": [
           "Fold on the x-axis. Does the hole move sideways?",
-          "Plot Jo's two points. Which axis is the mirror between them?"
+          "Look at the two dots. Which axis is the mirror between them?"
         ]
       },
       {

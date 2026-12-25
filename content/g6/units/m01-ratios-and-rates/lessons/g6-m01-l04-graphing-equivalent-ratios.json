@@ -78,7 +78,12 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "A recipe uses 1 cup of rice for every 2 cups of water. Its table gives the points (1, 2), (2, 4), (3, 6) and (4, 8). On a graph they line up in a straight line that starts at (0, 0).", "show": [{"text": "(1, 2)"}, {"text": "(2, 4)"}, {"text": "(3, 6)"}, {"text": "(4, 8)"}]},
+      {
+        "type": "show",
+        "say": "A recipe uses 1 cup of rice for every 2 cups of water. Its table gives the points (1, 2), (2, 4), (3, 6) and (4, 8). On the graph they line up in a straight line that starts at (0, 0).",
+        "look": {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 0, "y": 0}, {"x": 1, "y": 2}, {"x": 2, "y": 4}, {"x": 3, "y": 6}, {"x": 4, "y": 8}]}},
+        "show": [{"text": "(1, 2)"}, {"text": "(2, 4)"}, {"text": "(3, 6)"}, {"text": "(4, 8)"}]
+      },
       {
         "type": "model",
         "say": "A recipe uses 1 cup of rice for every 3 cups of water. Rice is x and water is y. Plot the points for 1, 2 and 3 cups of rice.",
@@ -90,37 +95,39 @@
       },
       {
         "type": "choose",
-        "say": "On that graph, what would the point (6, 2) say?",
+        "say": "Rice goes across and water goes up. The recipe is 1 cup of rice for every 3 cups of water. One dot is out of line. What does that dot say?",
+        "look": {"model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 1, "y": 3}, {"x": 2, "y": 6}, {"x": 3, "y": 9}, {"x": 6, "y": 2}]}},
         "options": [
           {"text": "6 cups of rice go with 2 cups of water, which doesn't fit the recipe."},
           {"text": "2 cups of rice go with 6 cups of water, which fits the recipe."},
-          {"text": "6 cups of water go with 2 cups of rice, which fits the recipe."},
-          {"text": "It is the same point as (2, 6)."}
+          {"text": "6 cups of water go with 2 cups of rice, which doesn't fit the recipe."},
+          {"text": "6 cups of rice go with 2 cups of water, which fits the recipe."}
         ],
         "answer": 0,
         "hints": [
-          "Which quantity is on the x-axis? Which number of a pair is x?",
-          "Read the point as a sentence, x first. Does the recipe agree?"
+          "Is rice the number across or the number up? Which one do you read first?",
+          "Read the dot as a sentence, rice first. Does the recipe agree?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which set of points could all come from one table of equivalent ratios?",
+        "say": "Which graph could come from a table of equivalent ratios?",
         "options": [
-          {"text": "(1, 3), (2, 4), (3, 5)"},
-          {"text": "(1, 3), (2, 6), (3, 8)"},
-          {"text": "(2, 3), (4, 5), (6, 7)"},
-          {"text": "(2, 6), (3, 9), (5, 15)"}
+          {"model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 1, "y": 3}, {"x": 2, "y": 4}, {"x": 3, "y": 5}]}},
+          {"model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 1, "y": 3}, {"x": 2, "y": 6}, {"x": 3, "y": 8}]}},
+          {"model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 2, "y": 3}, {"x": 4, "y": 5}, {"x": 6, "y": 7}]}},
+          {"model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 2, "y": 3}, {"x": 4, "y": 6}, {"x": 6, "y": 9}]}}
         ],
         "answer": 3,
         "hints": [
-          "For each set, divide each y by its x. Do you get the same number every time?",
-          "In equivalent ratios, when x doubles, y doubles too. Which sets break that?"
+          "Read the dots on one graph. If you divide each y by its x, do you get the same number every time?",
+          "In equivalent ratios, when x doubles, y doubles too. Which graphs break that?"
         ]
       },
       {
         "type": "sort",
-        "say": "A graph shows 2 cups of flour on the x-axis for every 5 cups of milk on the y-axis. Is each point on the line?",
+        "say": "Cups of flour go across and cups of milk go up. A straight line runs through both dots and keeps going. Is each point on the line?",
+        "look": {"model": {"kind": "coordinate-plane", "max": 6, "points": [{"x": 0, "y": 0}, {"x": 2, "y": 5}]}},
         "bins": [{"text": "On the line"}, {"text": "Not on the line"}],
         "items": [
           {"text": "(4, 10)", "bin": 0},
@@ -138,10 +145,11 @@
       },
       {
         "type": "choose",
-        "say": "The x-axis is minutes and the y-axis is pages read. Pat's line goes through (4, 12). Jo's goes through (6, 15). Whose line is steeper?",
+        "say": "Minutes go across and pages read go up. Pat's line goes from (0, 0) through the dot at 2 minutes. Jo's goes from (0, 0) through the dot at 4 minutes. Whose line is steeper?",
+        "look": {"model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 0, "y": 0}, {"x": 2, "y": 6}, {"x": 4, "y": 10}]}},
         "options": [
-          {"text": "Jo's, because 15 is more than 12"},
-          {"text": "Jo's, because her line goes farther across"},
+          {"text": "Jo's, because 10 is more than 6"},
+          {"text": "Jo's, because it goes farther across"},
           {"text": "Pat's, because 3 pages a minute is more than 2 1/2"},
           {"text": "They are equally steep"}
         ],
@@ -153,7 +161,8 @@
       },
       {
         "type": "choose",
-        "say": "Points for a table are (0, 2), (1, 4), (2, 6) and (3, 8). They make a straight line. Are they equivalent ratios?",
+        "say": "The dots on this graph make a straight line. Are they equivalent ratios?",
+        "look": {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 0, "y": 2}, {"x": 1, "y": 4}, {"x": 2, "y": 6}, {"x": 3, "y": 8}]}},
         "options": [
           {"text": "Yes, because the points make a straight line."},
           {"text": "No, because the line misses (0, 0)."},
@@ -163,16 +172,17 @@
         "answer": 1,
         "hints": [
           "In a ratio table, how much y goes with 0 of x?",
-          "Double the pair (1, 4). Is the new pair on the list?"
+          "Double the pair (1, 4). Is there a dot at the new pair?"
         ]
       },
       {
         "type": "choose",
-        "say": "A ratio line goes through (0, 0) and (6, 9). What is y when x is 1, and what is y when x is 10?",
+        "say": "A ratio line goes through both dots. What is y when x is 1, and what is y when x is 10?",
+        "look": {"model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 0, "y": 0}, {"x": 6, "y": 9}]}},
         "options": [{"text": "1 1/2 and 15"}, {"text": "2/3 and 15"}, {"text": "1 1/2 and 13"}, {"text": "4 and 13"}],
         "answer": 0,
         "hints": [
-          "y at x = 1 is the unit rate. Do you divide 9 by 6, or 6 by 9?",
+          "y at x = 1 is the unit rate. Which number of the dot do you divide by the other?",
           "Use the y for 1 to reach 10. Did you multiply, or just add 4?"
         ]
       },

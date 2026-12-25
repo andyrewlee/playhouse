@@ -82,7 +82,8 @@
       {"type": "show", "say": "The five-number summary is the least value, the first quartile, the median, the third quartile and the greatest value. A box plot draws all five on a number line.", "show": [{"text": "Least 4"}, {"text": "Q1 8"}, {"text": "Median 11"}, {"text": "Q3 16"}, {"text": "Greatest 22"}]},
       {
         "type": "choose",
-        "say": "Twelve students walk to school in 4, 6, 8, 8, 9, 10, 12, 13, 15, 17, 18 and 22 minutes. What is the median?",
+        "say": "Each X is one of 12 students, above the minutes it takes to walk to school. What is the median?",
+        "look": {"model": {"kind": "number-line", "from": 4, "to": 22, "point": 4, "xs": [1, 0, 1, 0, 2, 1, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 0, 0, 1]}},
         "options": [
           {"text": "9 minutes"},
           {"text": "10 minutes"},

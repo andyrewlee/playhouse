@@ -106,26 +106,18 @@
       {
         "type": "show",
         "say": "To find the distance between (−4, 2) and (3, 2), add how far each one is from the y-axis.",
-        "show": [
-          {
-            "text": "(−4, 2) to (3, 2)"
-          },
-          {
-            "text": "|−4| = 4 and |3| = 3"
-          },
-          {
-            "text": "Opposite sides: 4 + 3 = 7"
-          }
-        ]
+        "look": {"model": {"kind": "coordinate-plane", "min": -6, "max": 6, "points": [{"x": -4, "y": 2}, {"x": 3, "y": 2}]}},
+        "show": [{"text": "(−4, 2) to (3, 2)"}, {"text": "|−4| = 4 and |3| = 3"}, {"text": "Opposite sides: 4 + 3 = 7"}]
       },
       {
         "type": "choose",
-        "say": "How far apart are (−4, 2) and (5, 2)?",
+        "say": "How far apart are the two dots?",
+        "look": {"model": {"kind": "coordinate-plane", "min": -6, "max": 6, "points": [{"x": -4, "y": 2}, {"x": 5, "y": 2}]}},
         "options": [{"text": "1 unit"}, {"text": "4 units"}, {"text": "7 units"}, {"text": "9 units"}, {"text": "20 units"}],
         "answer": 3,
         "hints": [
-          "Do the points sit on the same side of the y-axis or on opposite sides?",
-          "How far is each point from the y-axis? Do the two parts of the path overlap?"
+          "Do the dots sit on the same side of the y-axis or on opposite sides?",
+          "How far is each dot from the y-axis? Do the two parts of the path overlap?"
         ]
       },
       {
@@ -157,11 +149,12 @@
       },
       {
         "type": "choose",
-        "say": "Mia says (−3, 2) and (5, 2) are 2 units apart, because 5 − 3 = 2. What did Mia miss?",
+        "say": "Mia says the dots are 2 units apart, because 5 − 3 = 2. What did Mia miss?",
+        "look": {"model": {"kind": "coordinate-plane", "min": -6, "max": 6, "points": [{"x": -3, "y": 2}, {"x": 5, "y": 2}]}},
         "options": [
-          {"text": "The points are on opposite sides of the y-axis."},
-          {"text": "The points are on the same side of the y-axis."},
-          {"text": "Mia should use the 2s instead."},
+          {"text": "The dots are on opposite sides of the y-axis."},
+          {"text": "The dots are on the same side of the y-axis."},
+          {"text": "Mia should use the 2s, the heights, instead."},
           {"text": "The distance should be negative 2."}
         ],
         "answer": 0,

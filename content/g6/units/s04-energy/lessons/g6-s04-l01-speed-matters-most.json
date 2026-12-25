@@ -199,7 +199,8 @@
       },
       {
         "type": "choose",
-        "say": "Mass 1 pushes the cup 8 centimeters, mass 2 pushes it 16 and mass 3 pushes it 24, all at the same speed. What would the graph look like, and what would mass 5 do?",
+        "say": "Three masses hit the cup at the same speed. What pattern does the graph show, and what would mass 5 do?",
+        "look": {"model": {"kind": "graph", "as": "bar", "title": "How far the cup moved (centimeters)", "bars": [{"label": "mass 1", "value": 8}, {"label": "mass 2", "value": 16}, {"label": "mass 3", "value": 24}], "step": 4}},
         "options": [
           {"text": "straight, 32 centimeters"},
           {"text": "curved, 40 centimeters"},
@@ -209,7 +210,7 @@
         ],
         "answer": 4,
         "hints": [
-          "How big is each jump? Are the jumps the same size?",
+          "How much taller is each bar than the one before? Are the jumps the same size?",
           "What about mass 4? Then what about one more?"
         ]
       },

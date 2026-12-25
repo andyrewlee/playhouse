@@ -77,7 +77,12 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "The axes cut the plane into four quadrants. The signs of a point tell you which one it is in.", "show": [{"text": "Quadrant I: (+, +)"}, {"text": "Quadrant II: (−, +)"}, {"text": "Quadrant III: (−, −)"}, {"text": "Quadrant IV: (+, −)"}]},
+      {
+        "type": "show",
+        "say": "The axes cut the plane into four quadrants. Here is one dot in each. The signs of a point tell you which quadrant it is in.",
+        "look": {"model": {"kind": "coordinate-plane", "min": -6, "max": 6, "points": [{"x": 4, "y": 3}, {"x": -4, "y": 3}, {"x": -4, "y": -3}, {"x": 4, "y": -3}]}},
+        "show": [{"text": "Quadrant I: (+, +)"}, {"text": "Quadrant II: (−, +)"}, {"text": "Quadrant III: (−, −)"}, {"text": "Quadrant IV: (+, −)"}]
+      },
       {
         "type": "sort",
         "say": "Read the signs. Which quadrant is each point in?",
@@ -132,11 +137,12 @@
       },
       {
         "type": "choose",
-        "say": "A point is on the y-axis, 4 units below the origin. What are its coordinates?",
-        "options": [{"text": "(−4, 0)"}, {"text": "(0, 4)"}, {"text": "(0, −4)"}, {"text": "(4, 0)"}, {"text": "(−4, −4)"}],
+        "say": "What are the coordinates of the dot?",
+        "look": {"model": {"kind": "coordinate-plane", "min": -6, "max": 6, "points": [{"x": 0, "y": -5}]}},
+        "options": [{"text": "(−5, 0)"}, {"text": "(0, 5)"}, {"text": "(0, −5)"}, {"text": "(5, 0)"}, {"text": "(−5, −5)"}],
         "answer": 2,
         "hints": [
-          "To stay on the y-axis, how far left or right can you move?",
+          "How far left or right of the origin is the dot?",
           "Which of the two numbers tells how far down? What sign does down have?"
         ]
       },

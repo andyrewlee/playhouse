@@ -105,24 +105,13 @@
       {
         "type": "show",
         "say": "To find a perimeter on the plane, find the width and the height from the corners, then go all the way around.",
-        "show": [
-          {
-            "text": "Corners (−3, 4), (5, 4), (5, −2), (−3, −2)"
-          },
-          {
-            "text": "Width: 3 + 5 = 8"
-          },
-          {
-            "text": "Height: 4 + 2 = 6"
-          },
-          {
-            "text": "Perimeter: 8 + 6 + 8 + 6 = 28"
-          }
-        ]
+        "look": {"model": {"kind": "coordinate-plane", "min": -6, "max": 6, "points": [{"x": -3, "y": 4}, {"x": 5, "y": 4}, {"x": 5, "y": -2}, {"x": -3, "y": -2}]}},
+        "show": [{"text": "Corners (−3, 4), (5, 4), (5, −2), (−3, −2)"}, {"text": "Width: 3 + 5 = 8"}, {"text": "Height: 4 + 2 = 6"}, {"text": "Perimeter: 8 + 6 + 8 + 6 = 28"}]
       },
       {
         "type": "choose",
-        "say": "A rectangle has corners (−2, 5), (3, 5), (3, −3) and (−2, −3). What are its width and height?",
+        "say": "The dots are the corners of a rectangle. What are its width and height?",
+        "look": {"model": {"kind": "coordinate-plane", "min": -6, "max": 6, "points": [{"x": -2, "y": 5}, {"x": 3, "y": 5}, {"x": 3, "y": -3}, {"x": -2, "y": -3}]}},
         "options": [
           {"text": "1 wide and 2 tall"},
           {"text": "1 wide and 8 tall"},
@@ -132,7 +121,7 @@
         ],
         "answer": 3,
         "hints": [
-          "Which two corners are the ends of the top side? Is the y-axis between them?",
+          "Which two dots are the ends of the top side? Is the y-axis between them?",
           "Now look at the right side. Does it cross the x-axis? So do you add or subtract?"
         ]
       },
@@ -148,9 +137,10 @@
       },
       {
         "type": "choose",
-        "say": "A pen has corners (−8, 3), (−2, 3), (−2, −1) and (−8, −1), in meters. How much fence goes around it?",
-        "options": [{"text": "10 meters"}, {"text": "20 meters"}, {"text": "24 meters"}, {"text": "28 meters"}],
-        "answer": 1,
+        "say": "The dots are the corners of a pen, and each square is 1 meter wide. How much fence goes around it?",
+        "look": {"model": {"kind": "coordinate-plane", "min": -8, "max": 4, "points": [{"x": -8, "y": 3}, {"x": -2, "y": 3}, {"x": -2, "y": -2}, {"x": -8, "y": -2}]}},
+        "options": [{"text": "11 meters"}, {"text": "14 meters"}, {"text": "22 meters"}, {"text": "30 meters"}],
+        "answer": 2,
         "hints": [
           "Are the ends of the top side on the same side of the y-axis or on opposite sides?",
           "How tall is the pen? After you have the width and the height, how many of each does the fence need?"
@@ -158,23 +148,25 @@
       },
       {
         "type": "choose",
-        "say": "Streets run only east-west and north-south. How many blocks is the shortest walk from (−4, 3) to (2, −1)?",
+        "say": "Streets run only east-west and north-south, along the lines of this map. How many blocks is the shortest walk from one dot to the other?",
+        "look": {"model": {"kind": "coordinate-plane", "min": -6, "max": 6, "points": [{"x": -4, "y": 3}, {"x": 3, "y": -1}]}},
         "options": [
+          {"text": "3 blocks"},
           {"text": "4 blocks"},
-          {"text": "6 blocks"},
-          {"text": "8 blocks"},
-          {"text": "10 blocks"},
-          {"text": "24 blocks"}
+          {"text": "7 blocks"},
+          {"text": "11 blocks"},
+          {"text": "28 blocks"}
         ],
         "answer": 3,
         "hints": [
-          "How many blocks east do you need to go? Do you cross the north-south street through 0?",
-          "How many blocks south? Now put the two parts of the walk together."
+          "How many blocks east is the right dot? Do you cross the north-south street through 0?",
+          "How many blocks south is it? Now put the two parts of the walk together."
         ]
       },
       {
         "type": "choose",
-        "say": "Ari walks from (−6, −2) to the park at (1, −2). Bo walks from (1, 6) to the same park. Who walks farther?",
+        "say": "On this map, Ari is the dot on the far left, Bo is the dot at the top, and the third dot is the park. Both walk straight to the park. Who walks farther?",
+        "look": {"model": {"kind": "coordinate-plane", "min": -6, "max": 6, "points": [{"x": -6, "y": -2}, {"x": 1, "y": 6}, {"x": 1, "y": -2}]}},
         "options": [
           {"text": "Ari, by 1 block"},
           {"text": "Ari, by 3 blocks"},
@@ -199,7 +191,8 @@
       },
       {
         "type": "choose",
-        "say": "A bike goes from the shop at (0, 0) to (0, 3), then to (−5, 3), then to (−5, −2), and back to the shop along the streets. How long is the route?",
+        "say": "A bike starts at the shop at (0, 0). It rides north to the next dot, west to the next, south to the last, and then back to the shop along the streets. How long is the route?",
+        "look": {"model": {"kind": "coordinate-plane", "min": -6, "max": 6, "points": [{"x": 0, "y": 0}, {"x": 0, "y": 3}, {"x": -5, "y": 3}, {"x": -5, "y": -2}]}},
         "options": [{"text": "13 blocks"}, {"text": "18 blocks"}, {"text": "20 blocks"}, {"text": "25 blocks"}],
         "answer": 2,
         "hints": [

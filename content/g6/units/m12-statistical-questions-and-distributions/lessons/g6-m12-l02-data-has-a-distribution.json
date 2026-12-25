@@ -149,17 +149,18 @@
       },
       {
         "type": "choose",
-        "say": "Mia caught the ruler at 14, then 12, then 17. Mia put the first dot above 1, the second above 2 and the third above 3. What should Mia fix?",
+        "say": "The ruler fell 14 centimeters, then 12, then 17 before Mia caught it. This is Mia's plot, with an X for each catch. What should Mia fix?",
+        "look": {"model": {"kind": "number-line", "from": 0, "to": 18, "point": 0, "xs": [0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}},
         "options": [
           {"text": "Mia should put the values in order before plotting."},
           {"text": "Mia needs at least 15 catches to make a dot plot."},
-          {"text": "The line shows centimeters, so the dots go above 14, 12 and 17."},
-          {"text": "The dots should be stacked above 3, because there are 3 catches."}
+          {"text": "The line shows centimeters, so the Xs go above 14, 12 and 17."},
+          {"text": "The Xs should be stacked above 3, because there are 3 catches."}
         ],
         "answer": 2,
         "hints": [
           "What do the numbers under the line stand for: centimeters, or which drop it was?",
-          "If you saw a dot above 1, how far would you think the ruler fell?"
+          "If you saw an X above 1, how far would you think the ruler fell?"
         ]
       },
       {

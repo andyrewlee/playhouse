@@ -79,27 +79,33 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "Tank A starts empty and rises 3 centimeters a minute. Tank B starts at 8 centimeters and rises 1 centimeter a minute. Their tables, equations and graphs all show the same thing: they are both 12 centimeters at 4 minutes.", "show": [{"text": "Tank A: h = 3m"}, {"text": "Tank B: h = m + 8"}, {"text": "at m = 4, both are 12"}]},
+      {
+        "type": "show",
+        "say": "Tank A starts empty and rises 3 centimeters a minute. Tank B starts at 8 centimeters and rises 1 centimeter a minute. Their tables, equations and graphs all show the same thing: they meet at 12 centimeters after 4 minutes.",
+        "look": {"model": {"kind": "coordinate-plane", "max": 12, "points": [{"x": 0, "y": 0}, {"x": 2, "y": 6}, {"x": 4, "y": 12}, {"x": 0, "y": 8}, {"x": 2, "y": 10}]}},
+        "show": [{"text": "Tank A: h = 3m"}, {"text": "Tank B: h = m + 8"}, {"text": "at m = 4, both are 12"}]
+      },
       {
         "type": "choose",
-        "say": "A graph has the points (0, 2), (1, 3), (2, 4) and (3, 5). Which equation matches it?",
+        "say": "Which equation matches this graph?",
+        "look": {"model": {"kind": "coordinate-plane", "max": 6, "points": [{"x": 0, "y": 2}, {"x": 1, "y": 3}, {"x": 2, "y": 4}, {"x": 3, "y": 5}]}},
         "options": [{"text": "y = 2x"}, {"text": "y = x + 3"}, {"text": "y = x + 2"}, {"text": "y = 3x"}, {"text": "y = 2x + 1"}],
         "answer": 2,
         "hints": [
           "Where does the graph start? Which equations give that when x is 0?",
-          "Test (3, 5) in every equation that is left."
+          "Read the dot farthest to the right. Test it in every equation that is left."
         ]
       },
       {
         "type": "place",
-        "say": "Match each story to its table or graph.",
+        "say": "Match each story to its table or graph. The dots are points on its line.",
         "items": [
           {"text": "Pens cost $2 each."},
           {"text": "Rhea is 2 years older than Omar."},
           {"text": "20 cookies: x eaten, y left"},
           {"text": "A car goes 50 miles per hour."}
         ],
-        "spots": [{"text": "x: 1, 2, 3 and y: 19, 18, 17"}, {"text": "A line from (0, 0) through (3, 6)"}, {"text": "A line from (0, 0) through (3, 150)"}, {"text": "A line from (0, 2) through (3, 5)"}],
+        "spots": [{"text": "x: 1, 2, 3 and y: 19, 18, 17"}, {"model": {"kind": "coordinate-plane", "max": 6, "points": [{"x": 0, "y": 0}, {"x": 1, "y": 2}, {"x": 2, "y": 4}, {"x": 3, "y": 6}]}}, {"text": "A line from (0, 0) through (3, 150)"}, {"model": {"kind": "coordinate-plane", "max": 6, "points": [{"x": 0, "y": 2}, {"x": 1, "y": 3}, {"x": 2, "y": 4}, {"x": 3, "y": 5}]}}],
         "answer": [1, 3, 0, 2],
         "layout": "column",
         "hints": [

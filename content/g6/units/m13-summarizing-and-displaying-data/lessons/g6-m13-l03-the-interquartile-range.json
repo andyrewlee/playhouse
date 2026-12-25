@@ -88,7 +88,8 @@
       },
       {
         "type": "choose",
-        "say": "Walking times are 4, 6, 8, 8, 9, 10, 12, 13, 15, 17, 18 and 22 minutes. The 22 is changed to 60. What happens?",
+        "say": "Each X is one student's walk to school, in minutes. The longest walk is changed from 22 to 60. What happens?",
+        "look": {"model": {"kind": "number-line", "from": 4, "to": 22, "point": 4, "xs": [1, 0, 1, 0, 2, 1, 1, 0, 1, 1, 0, 1, 0, 1, 1, 0, 0, 0, 1]}},
         "options": [
           {"text": "The range grows by 38, and the IQR stays the same."},
           {"text": "The range and the IQR both grow a lot."},
