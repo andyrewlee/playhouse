@@ -90,7 +90,7 @@
         "answer": 1,
         "hints": [
           "7 × 6 means 7 groups of 6. The two parts of the 6 must add up to 6. Check each card.",
-          "5 and 1 make 6. Every one of the 7 groups needs its 5 and its 1. Which card does that?"
+          "8 × 6 could be 8 × 4 + 8 × 2. Both parts keep the 8, and 4 and 2 make 6. Check each card that way."
         ]
       },
       {
@@ -99,8 +99,8 @@
         "options": [{"text": "42"}, {"text": "45"}, {"text": "56"}],
         "answer": 2,
         "hints": [
-          "5 and 2 make 7. So 8 × 7 is the two products put together. What do you add?",
-          "Add 40 and 16. Start with 40 + 10."
+          "5 and 2 make 7. So what should you do with the two products?",
+          "4 × 5 = 20 and 4 × 2 = 8, so 4 × 7 is 20 + 8. Do the same with the 8s."
         ]
       },
       {
@@ -112,8 +112,8 @@
         "options": [13, 32, 36],
         "answer": 36,
         "hints": [
-          "Break 9 into 5 and 4. What is 4 × 5? What is 4 × 4?",
-          "Add 20 and 16."
+          "Break 9 into two easy parts, like 5 and 4. Which two facts will you need?",
+          "For 3 × 9: 3 × 5 is 15 and 3 × 4 is 12. Together they make 27."
         ]
       },
       {
@@ -123,7 +123,7 @@
         "answer": 0,
         "hints": [
           "The 8 is broken into two parts. The parts must add up to 8. Which cards could work?",
-          "5 and 3 make 8. Every one of the 6 groups needs its 5 and its 3. Which card does that?"
+          "7 × 9 can be 7 × 5 + 7 × 4. What stays the same in both parts?"
         ]
       },
       {
@@ -135,8 +135,8 @@
         "options": [15, 54, 56],
         "answer": 56,
         "hints": [
-          "Break 8 into 5 and 3. What is 7 × 5? What is 7 × 3?",
-          "Add 35 and 21."
+          "Break 8 into two easy parts, like 5 and 3. Which two facts will you need?",
+          "For 4 × 8: 4 × 5 is 20 and 4 × 3 is 12. Together they make 32."
         ]
       },
       {
@@ -146,7 +146,7 @@
         "answer": 0,
         "hints": [
           "What is 10 × 6? That is one 6 too many.",
-          "Take 6 away from 60."
+          "For 9 × 4: 10 × 4 is 40, and 40 take away one 4 is 36. What does Kim take away?"
         ]
       },
       {

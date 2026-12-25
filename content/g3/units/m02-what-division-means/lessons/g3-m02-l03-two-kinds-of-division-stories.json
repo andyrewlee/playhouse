@@ -82,7 +82,7 @@
         ],
         "hints": [
           "Does the story tell how many go in each group, or how many groups there are?",
-          "If a story gives the number of groups, it asks how many in each. If it gives how many go in each group, it asks how many groups."
+          "10 pens in 2 equal cups: the 2 counts the cups, so the story asks how many in each cup. What does the last number in each story count?"
         ]
       },
       {
@@ -92,7 +92,7 @@
         "answer": 1,
         "hints": [
           "In each story, is the 2 the size of a group or the number of groups?",
-          "A pair is a group of 2. Which story asks you to count the groups?"
+          "Look at how each question ends. Does it count things for one kid, or does it count groups?"
         ]
       },
       {
@@ -101,8 +101,8 @@
         "options": [{"numeral": 4}, {"numeral": 6}, {"numeral": 18}],
         "answer": 0,
         "hints": [
-          "Give each of the 6 friends 3 cards. That uses 18 cards. Are there cards left over?",
-          "Give each friend one more card. Are all 24 cards used now?"
+          "Deal the cards, one to each friend, until they run out. Or ask: 6 times what makes 24?",
+          "For 30 cards and 6 friends, 6 × 5 = 30, so each friend gets 5. Will 24 cards give more or fewer?"
         ]
       },
       {
@@ -112,7 +112,7 @@
         "answer": 2,
         "hints": [
           "Does the baker start with all the muffins, or with the boxes?",
-          "The baker splits 45 muffins into equal groups of 5. Which sign splits a total into equal groups?"
+          "12 eggs in cups of 3 is 12 ÷ 3. What is the total in this story? How many go in each box?"
         ]
       },
       {
@@ -125,7 +125,7 @@
         "answer": 7,
         "hints": [
           "Try 5 chairs in each row. 6 rows of 5 is 30. Are there chairs left over?",
-          "Try 6 chairs in each row. 6 rows of 6 is 36. How many chairs are still not in a row?"
+          "Skip count by 6s until you reach the total. Keep track of how many 6s you say."
         ]
       },
       {
@@ -135,7 +135,7 @@
         "answer": 1,
         "hints": [
           "The story already tells you how many stamps go on a page. What is that number?",
-          "So what does the 5 count: stamps or pages?"
+          "12 eggs in boxes of 6: 12 ÷ 6 = 2, and the 2 counts boxes. What does the 5 count here?"
         ]
       },
       {

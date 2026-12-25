@@ -83,7 +83,7 @@
         "answer": 0,
         "hints": [
           "Both times are in the 4 o'clock hour. How far is it from 10 minutes to 35 minutes?",
-          "Hop from 4:10 to 4:30. That is 20. How many more minutes to 4:35?"
+          "From 2:05 to 2:45 you could hop 20 and 20, so 40 minutes passed. Hop from 4:10 the same way."
         ]
       },
       {
@@ -96,7 +96,7 @@
         "answer": 35,
         "hints": [
           "Add the two hops. Start with the bigger hop, 20.",
-          "20 and 10 is 30. How many are left of the 15 to add?"
+          "Break the 15 into 10 and 5. Add one part at a time."
         ]
       },
       {
@@ -106,7 +106,7 @@
         "answer": 1,
         "hints": [
           "Hop from 6:50 to 7:00 first. How many minutes is that hop?",
-          "That hop is 10 minutes. From 7:00 to 7:40 is 40 more. What do the hops make together?"
+          "Now hop from 7:00 to the end of the movie. Put both hops together."
         ],
         "praise": "You hopped to the hour first, then on to the end time."
       },
@@ -115,7 +115,7 @@
         "say": "Lunch began at 11:48 and ended at 12:17. How many minutes was lunch?",
         "options": [{"numeral": 31}, {"numeral": 29}, {"numeral": 69}],
         "answer": 1,
-        "hints": ["Hop from 11:48 to 12:00. How many minutes is that?", "That hop is 12 minutes. From 12:00 to 12:17 is 17 more. Add the hops."]
+        "hints": ["Hop from 11:48 to 12:00. How many minutes is that?", "Now hop from 12:00 to the end of lunch. Put both hops together."]
       },
       {
         "type": "choose",
@@ -124,7 +124,7 @@
         "answer": 2,
         "hints": [
           "Hop from 9:30 to 10:00. How many minutes did you use up?",
-          "That hop is 30 minutes. You have 15 minutes left to hop past 10:00. Where do you land?"
+          "How many of the 45 minutes are left? Hop that many past 10:00."
         ]
       },
       {
@@ -137,7 +137,7 @@
         "answer": 15,
         "hints": [
           "Count up from 25 to 40. How far is it from 25 to 30?",
-          "25 to 30 is 5, and 30 to 40 is 10. Add those."
+          "Then how far is it from 30 to 40? Put both hops together."
         ]
       },
       {
@@ -150,7 +150,7 @@
         "options": [15, 30, 33],
         "hints": [
           "Count by 5s from 0. What comes after 10?",
-          "Counting by 5s, every number ends in 0 or 5. Which option does not?"
+          "Say the number just before each gap. Then add 5."
         ]
       },
       {

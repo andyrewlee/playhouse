@@ -87,7 +87,7 @@
         "say": "Which is the same as 297 + 468?",
         "options": [{"text": "300 + 468"}, {"text": "300 + 465"}, {"text": "290 + 468"}],
         "answer": 1,
-        "hints": ["297 needs 3 more to be a friendly number. Where can the 3 come from?", "If 297 gets 3 more, then 468 must give up 3. What is 468 take away 3?"]
+        "hints": ["297 needs 3 more to be a friendly number. Where can the 3 come from?", "399 + 156 became 400 + 155. Where did that 1 come from? Do the same with the 3."]
       },
       {
         "type": "equation",
@@ -115,7 +115,7 @@
         "say": "Which has the same difference as 705 - 397?",
         "options": [{"text": "702 - 400"}, {"text": "705 - 400"}, {"text": "708 - 400"}],
         "answer": 2,
-        "hints": ["If you move both numbers up by the same amount, the distance between them stays the same.", "397 needs 3 more to make a friendly number. Give 705 the same 3."]
+        "hints": ["If you move both numbers up by the same amount, the distance between them stays the same.", "9 - 5 and 10 - 6 are both 4, because both numbers went up by 1. How far is 397 from a friendly number?"]
       },
       {
         "type": "equation",
@@ -126,7 +126,7 @@
         "unknown": "b",
         "options": [435, 445, 535],
         "answer": 435,
-        "hints": ["Count up from 265. How far to 270? Then to 300?", "From 300 to 700 is 4 hundreds. Add all your jumps."]
+        "hints": ["Count up from 265. How far to 270? Then to 300?", "Then how far is it from 300 to 700? Add all your jumps."]
       },
       {
         "type": "equation",

@@ -100,14 +100,14 @@
         "say": "A rectangle is 9 inches long and 4 inches wide. What is its perimeter?",
         "options": [{"text": "13 inches"}, {"text": "26 inches"}, {"text": "36 inches"}],
         "answer": 1,
-        "hints": ["A rectangle has 4 sides. The question gives only two. How long are the other two?", "The sides across from each other match. Add 9 + 4 + 9 + 4."]
+        "hints": ["A rectangle has 4 sides. The question gives only two. How long are the other two?", "The sides across from each other match. For a 5 by 2 rectangle, you would add 5 + 2 + 5 + 2."]
       },
       {
         "type": "choose",
         "say": "A shape has 5 sides: 7 cm, 5 cm, 3 cm, 6 cm and 4 cm. What is its perimeter?",
         "options": [{"text": "21 cm"}, {"text": "28 cm"}, {"text": "25 cm"}],
         "answer": 2,
-        "hints": ["Count the sides first. Did you add 5 numbers?", "Look for tens: 7 + 3 makes a ten, and so does 6 + 4. What is left to add?"]
+        "hints": ["Count the sides first. Did you add 5 numbers?", "Look for two sides that make 10. Cross off each side as you add it."]
       },
       {
         "type": "choose",
@@ -116,7 +116,7 @@
         "answer": 0,
         "hints": [
           "How many sides did Mia add?",
-          "Perimeter goes all the way around. Add all four sides: 6, 2, 6 and 2."
+          "Put a finger on one corner and go all the way around. How many sides does your finger pass?"
         ]
       },
       {
@@ -132,7 +132,7 @@
         ],
         "hints": [
           "Does the job go around the edge, or cover the whole inside?",
-          "A fence goes around. Does a rug go around, or cover?"
+          "Picture doing the job. Do you move along the edge, or across the middle?"
         ]
       },
       {

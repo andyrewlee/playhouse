@@ -76,7 +76,7 @@
         "op": "×",
         "options": [11, 30, 36],
         "answer": 30,
-        "hints": ["There are 5 equal groups of 6. Is that adding 5 and 6, or 5 times 6?", "Count by 6s five times: 6, 12, 18, 24, and what comes next?"]
+        "hints": ["There are 5 equal groups of 6. Is that adding 5 and 6, or 5 times 6?", "Count by 6s, one count for each pack."]
       },
       {
         "type": "equation",
@@ -86,7 +86,7 @@
         "op": "-",
         "options": [26, 34, 24],
         "answer": 26,
-        "hints": ["Giving some away makes fewer. Which answers are less than 30?", "30 take away 2 is 28. Take away 2 more. What do you get?"]
+        "hints": ["Giving some away makes fewer. Which answers are less than 30?", "Count back from 30, one count for each marker Nia gives away."]
       },
       {
         "type": "equation",
@@ -96,14 +96,14 @@
         "op": "÷",
         "options": [6, 7, 35],
         "answer": 6,
-        "hints": ["Think: 7 times what makes 42?", "Count by 7s: 7, 14, 21, 28, 35, 42. How many 7s did you say?"]
+        "hints": ["Think: 7 times what makes 42?", "Count by 7s until you reach 42. How many 7s did you say?"]
       },
       {
         "type": "choose",
         "say": "32 kids make teams of 8. Each team gets 5 balls. How many balls are needed?",
         "options": [{"numeral": 4}, {"numeral": 20}, {"numeral": 40}],
         "answer": 1,
-        "hints": ["Hidden question: how many teams are there? Think 8 times what makes 32.", "There are 4 teams, and each team gets 5 balls. What is 4 × 5?"]
+        "hints": ["Hidden question: how many teams are there? Think 8 times what makes 32.", "12 kids in teams of 4 make 3 teams. If each team gets 2 balls, that is 3 × 2, or 6 balls."]
       },
       {
         "type": "choose",
@@ -112,7 +112,7 @@
         "answer": 0,
         "hints": [
           "Ming eats 2 apples in all, not 2 from every bag. What do you need to know before she eats?",
-          "First find all the apples Ming bought. Which step does that?"
+          "To take away 2 apples, you need a number to take them from. Do you have that number yet?"
         ]
       },
       {
@@ -120,7 +120,7 @@
         "say": "A ticket costs 8 dollars. Grandma buys 6 tickets and pays with 60 dollars. How much change does she get?",
         "options": [{"numeral": 48}, {"numeral": 14}, {"numeral": 12}],
         "answer": 2,
-        "hints": ["Hidden question: how much do the 6 tickets cost? What is 6 × 8?", "The tickets cost 48 dollars. How much more is 60 than 48?"]
+        "hints": ["Hidden question: how much do the 6 tickets cost? What is 6 × 8?", "Then count up from the cost to 60. How far is it?"]
       },
       {
         "type": "equation",
@@ -132,7 +132,7 @@
         "answer": 8,
         "hints": [
           "Think: 7 times what makes 56?",
-          "7 × 7 is 49. Add one more 7. Is it 56 now?"
+          "Start from 7 × 5 = 35. Count on by 7s until you reach 56."
         ]
       },
       {

@@ -91,7 +91,7 @@
         "op": "+",
         "options": [643, 743, 7413],
         "answer": 743,
-        "hints": ["Add the ones: 6 and 7. Do you need to trade?", "Add the tens with the new ten: 1 and 8 and 5. Trade again, then add the hundreds."],
+        "hints": ["Add the ones: 6 and 7. Do you need to trade?", "Now add the tens. Did you put in the new ten? Do you need to trade again?"],
         "praise": "Two trades, and you kept track of both."
       },
       {
@@ -99,7 +99,7 @@
         "say": "Which is the same as 356 + 279?",
         "options": [{"text": "500 + 120 + 15"}, {"text": "500 + 12 + 15"}, {"text": "600 + 120 + 15"}],
         "answer": 0,
-        "hints": ["Add the hundreds first: 3 hundreds and 2 hundreds.", "Now the tens: 5 tens and 7 tens is 12 tens. How much is 12 tens worth?"]
+        "hints": ["Add the hundreds first: 3 hundreds and 2 hundreds.", "Now the tens. 9 tens is worth 90, and 11 tens is worth 110. What do 5 tens and 7 tens make?"]
       },
       {
         "type": "equation",
@@ -110,8 +110,8 @@
         "options": [524, 614, 624],
         "answer": 624,
         "hints": [
-          "Ones: 5 and 9 make 14. Write the 4 and trade 10 ones for a ten.",
-          "Tens: 7 and 4 and the new 1 make 12 tens. Trade 10 tens for a hundred. Did you add it to the hundreds?"
+          "Start with the ones: 5 and 9. What do you write, and what do you trade?",
+          "Add the tens with the new ten. If you trade again, remember to add the new hundred."
         ]
       },
       {
@@ -122,7 +122,7 @@
         "op": "+",
         "options": [605, 695, 705],
         "answer": 705,
-        "hints": ["Ones: 7 and 8 make 15. What do you write, and what do you trade?", "Tens: 0 and 9 and the new 1 make 10 tens. What do you trade now?"]
+        "hints": ["Start with the ones: 7 and 8. What do you write, and what do you trade?", "407 has 0 tens, but don't skip that place. The 9 tens and the new ten go there. Do you need to trade?"]
       },
       {
         "type": "equation",
@@ -132,7 +132,7 @@
         "op": "+",
         "options": [900, 990, 1000],
         "answer": 1000,
-        "hints": ["7 and 3 make 10 ones. Trade them for a ten. How many tens now?", "5 tens and 4 tens and the new ten make 10 tens. Trade them for a hundred. How many hundreds now?"],
+        "hints": ["Start with the ones: 7 and 3. What do they make, and what do you trade?", "Do the same with the tens and then the hundreds. In every place, 10 trades for 1 of the next."],
         "praise": "Ten hundreds make one thousand."
       },
       {
@@ -158,8 +158,8 @@
         "options": [885, 895, 995],
         "answer": 895,
         "hints": [
-          "Ones: 9 and 6 make 15. Trade 10 ones for a ten.",
-          "Tens: 0 and 8 and the new 1. Then add the hundreds: 7 and 1."
+          "Start with the ones: 9 and 6. What do you write, and what do you trade?",
+          "Now the tens: put the new ten with 0 and 8. Then add the hundreds."
         ]
       },
       {

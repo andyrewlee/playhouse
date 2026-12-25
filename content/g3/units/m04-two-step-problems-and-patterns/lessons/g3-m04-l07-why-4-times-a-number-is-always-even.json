@@ -73,7 +73,7 @@
         "say": "Is 4 × 9 even or odd?",
         "options": [{"text": "Odd"}, {"text": "Even"}],
         "answer": 1,
-        "hints": ["4 × 9 is 2 × 9 and 2 × 9 again. Two equal halves: can they pair up?", "4 × 9 is 36. Is 36 even?"]
+        "hints": ["4 × 9 is 2 × 9 and 2 × 9 again. Two equal halves: can they pair up?", "Check it. Find 2 × 9 and double it. An even number ends in 0, 2, 4, 6 or 8."]
       },
       {
         "type": "choose",
@@ -82,7 +82,7 @@
         "answer": 2,
         "hints": [
           "Picture 4 rows of counters. Can you match row 1 with row 2 and row 3 with row 4?",
-          "If every counter has a partner, the number is even. Which reason talks about partners or halves?"
+          "Trying a few numbers only tells you about those numbers. Which reason works for every number?"
         ]
       },
       {
@@ -99,7 +99,7 @@
         ],
         "hints": [
           "Look at the two numbers you multiply. Is either one even?",
-          "If one number is even, the product is even. If both are odd, the product is odd."
+          "3 × 4 has an even number in it, and 12 is even. 3 × 3 has none, and 9 is odd. Which is each card like?"
         ]
       },
       {
@@ -109,7 +109,7 @@
         "answer": 0,
         "hints": [
           "Try 3 × 5 and 7 × 9. Are the products even or odd?",
-          "3 × 5 is 15 and 7 × 9 is 63. Are those even?"
+          "Take each product and make pairs. Is there one left over?"
         ]
       },
       {
@@ -119,7 +119,7 @@
         "answer": 1,
         "hints": [
           "Is 6 even or odd? What does that tell you about 6 × 5?",
-          "A product with an even number in it is even. Is 35 even?"
+          "Picture 6 rows of 5 and pair up the rows. Is any row left without a partner?"
         ]
       },
       {
@@ -132,7 +132,7 @@
         "answer": 56,
         "hints": [
           "Double 4 × 7. What is 4 × 7?",
-          "4 × 7 is 28. What is 28 and 28?"
+          "Then double it: double the tens, double the ones, and put them together."
         ]
       },
       {
@@ -142,7 +142,7 @@
         "answer": 0,
         "hints": [
           "A product is odd only when both numbers are odd.",
-          "Look at 3, 4 and 2. Which one is odd?"
+          "The 7 is on every card, and it is odd. What about the number in front of it?"
         ]
       },
       {

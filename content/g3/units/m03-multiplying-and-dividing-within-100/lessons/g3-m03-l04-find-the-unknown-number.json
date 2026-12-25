@@ -84,7 +84,7 @@
         "answer": 6,
         "hints": [
           "Count by 8s to 48, and keep track of how many 8s you say.",
-          "8 × 5 is 40. Add one more 8. Do you have 48 now?"
+          "Start from a fact you know, like 8 × 2 = 16. How many more 8s to reach 48?"
         ],
         "praise": "You read the equation as a question and answered it."
       },
@@ -114,7 +114,7 @@
         "answer": 15,
         "hints": [
           "The equal sign says both sides are the same. Which number splits into 3 equal groups of 5?",
-          "3 groups of 5 is 3 × 5. Count by 5s, 3 times."
+          "In 4 = ? ÷ 2, the unknown number is 8, because 2 groups of 4 make 8."
         ]
       },
       {
@@ -128,7 +128,7 @@
         "answer": 7,
         "hints": [
           "Think: 8 times what makes 56?",
-          "8 × 5 is 40 and 8 × 2 is 16. How many 8s is that?"
+          "Start from 8 × 5 = 40. Count on by 8s until you reach 56."
         ]
       },
       {
@@ -143,7 +143,7 @@
         "answer": 9,
         "hints": [
           "Read it as: 4 times what makes 36? Count by 4s.",
-          "4 × 10 is 40. Take away one 4 from 40. How many 4s are left?"
+          "A fact close to it is 4 × 10 = 40. Is 36 more or less than that? By how many 4s?"
         ]
       },
       {
@@ -155,8 +155,8 @@
         "options": [12, 36, 30],
         "answer": 36,
         "hints": [
-          "It is a square fact. What is 5 × 6? Then add one more group.",
-          "5 × 6 is 30. Count on 6 more from 30."
+          "It is a square fact, a number times itself. Which 6s fact do you know that is close to it?",
+          "For 6 × 4: 5 × 4 is 20, and one more 4 makes 24. Try that with 6s."
         ]
       },
       {
@@ -166,7 +166,7 @@
         "answer": 1,
         "hints": [
           "Count by 7s to 63, and keep track of how many 7s you say.",
-          "7 × 10 is 70. 63 is one 7 less than 70. How many 7s is that?"
+          "A fact close to it is 7 × 10 = 70. Is 63 more or less than that? By how many 7s?"
         ]
       },
       {

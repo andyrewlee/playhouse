@@ -88,7 +88,7 @@
         "picture": "orange",
         "hints": [
           "Draw 7 bags with 6 in each. Is this equal groups?",
-          "Count by 6s, 7 times, or find 5 × 6 and add two more 6s."
+          "Count by 6s, once for each bag. Or start from 5 × 6 and add the bags that are left."
         ]
       },
       {
@@ -101,7 +101,7 @@
         "answer": 8,
         "hints": [
           "Write it as 6 × ? = 48. 6 times what makes 48?",
-          "6 × 7 is 42. Add one more 6. Do you have 48 now?"
+          "Start from 6 × 5 = 30. How many more 6s to reach 48?"
         ]
       },
       {
@@ -114,7 +114,7 @@
         "answer": 9,
         "hints": [
           "Draw a bar for the 36 inches and mark off 4 inches at a time. Which equation fits?",
-          "Think: 4 times what makes 36? 4 × 10 is 40, which is one 4 too many."
+          "Count by 4s until you reach 36. Each 4 is one piece."
         ]
       },
       {
@@ -137,7 +137,7 @@
         "answer": 0,
         "hints": [
           "Is Sam making equal groups or taking some away?",
-          "We know the total and the size of each group. We want the number of groups. Which sign splits a total into groups?"
+          "What do we know: the total, how many go on a page, or how many pages? What do we want to find?"
         ]
       },
       {

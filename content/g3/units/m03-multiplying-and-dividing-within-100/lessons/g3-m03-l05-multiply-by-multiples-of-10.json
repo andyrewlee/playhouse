@@ -87,7 +87,7 @@
         "answer": 80,
         "hints": [
           "20 is 2 tens. What is 4 × 2 tens?",
-          "4 × 2 is 8, so 4 × 2 tens is 8 tens. What number is 8 tens?"
+          "3 × 2 tens is 6 tens, and 6 tens is 60. Do the same with 4 × 2 tens."
         ],
         "praise": "You thought in tens."
       },
@@ -101,7 +101,7 @@
         "answer": 180,
         "hints": [
           "60 is 6 tens. How many tens is 3 × 6 tens?",
-          "3 × 6 is 18. What number is 18 tens?"
+          "Once you know how many tens, write it as a number. 14 tens is 140."
         ]
       },
       {
@@ -114,7 +114,7 @@
         "answer": 720,
         "hints": [
           "80 is 8 tens. What is 9 × 8?",
-          "9 × 8 is 72, so the product is 72 tens. What number is 72 tens?"
+          "For 6 × 80: 6 × 8 is 48. That is 48 tens, or 480."
         ]
       },
       {
@@ -127,7 +127,7 @@
         "answer": 300,
         "hints": [
           "60 is 6 tens. What is 5 × 6?",
-          "5 × 6 is 30, so the product is 30 tens. What number is 30 tens?"
+          "For 5 × 40: 5 × 4 is 20. That is 20 tens, or 200. Look where both zeros come from."
         ],
         "praise": "You kept the zero from 30 and the zero from the tens."
       },
@@ -138,7 +138,7 @@
         "answer": 0,
         "hints": [
           "How many tens are in 40?",
-          "40 is 4 tens. So 7 × 40 is 7 groups of how many tens?"
+          "3 × 50 is the same as 3 × 5 tens. Say 7 × 40 that way."
         ]
       },
       {
@@ -152,7 +152,7 @@
         "answer": 40,
         "hints": [
           "240 is 24 tens. 6 times how many tens makes 24 tens?",
-          "6 × 4 is 24, so 6 × 4 tens is 24 tens. Write 4 tens as a number."
+          "For 5 × ? = 150: 150 is 15 tens, and 5 × 3 tens is 15 tens. So the hidden number is 30."
         ]
       },
       {
@@ -162,7 +162,7 @@
         "answer": 1,
         "hints": [
           "50 is 5 tens. What is 8 × 5?",
-          "8 × 5 is 40, so the product is 40 tens. What number is 40 tens?"
+          "For 4 × 50: 4 × 5 is 20. That is 20 tens, or 200. Do the same with 8 × 5 tens."
         ],
         "praise": "You checked the computer's answer with tens and caught its mistake."
       },

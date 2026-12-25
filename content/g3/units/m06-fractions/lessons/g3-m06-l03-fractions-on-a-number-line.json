@@ -83,14 +83,14 @@
         "answer": 0,
         "hints": [
           "How many equal parts is the space from 0 to 1 split into? That is the bottom number.",
-          "The first part is one of those parts. What do we call one of 3 equal parts?"
+          "When there were 4 equal parts, the first one ended at 1/4. What changes here?"
         ]
       },
       {
         "type": "choose",
         "say": "How many equal parts is the space from 0 to 1 split into?",
-        "look": {"model": {"kind": "number-line", "from": 0, "to": 1, "parts": 4, "point": 0}},
-        "options": [{"text": "3"}, {"text": "4"}, {"text": "5"}],
+        "look": {"model": {"kind": "number-line", "from": 0, "to": 1, "parts": 6, "point": 0}},
+        "options": [{"text": "5"}, {"text": "6"}, {"text": "7"}],
         "answer": 1,
         "hints": [
           "Count the spaces, not the marks.",

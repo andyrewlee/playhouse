@@ -75,8 +75,8 @@
         "options": [{"numeral": 12}, {"numeral": 15}, {"numeral": 11}],
         "answer": 2,
         "hints": [
-          "Each sum in the row is 1 more than the one before. What is 1 more than 10?",
-          "5 + 6 is one more than 5 + 5. What is 10 and 1 more?"
+          "Look at the sums 8, 9 and 10. How does each one change from the one before?",
+          "In the 3 row, the sums 4, 5 and 6 go up the same way, and 7 comes next."
         ]
       },
       {
@@ -86,7 +86,7 @@
         "answer": 1,
         "hints": [
           "Find the sum of each fact. Which one makes 10?",
-          "One more on the 6 and one less on the 4: 7 and what?"
+          "If one number goes up by 1 and the other goes down by 1, the sum stays. 5 + 3 and 6 + 2 are both 8."
         ]
       },
       {
@@ -96,7 +96,7 @@
         "answer": 0,
         "hints": [
           "Put 3 counters and 8 counters side by side. Turn the row around. Did the total change?",
-          "Does the order of the two numbers change how many there are in all?"
+          "Try 2 + 5 and then 5 + 2 on your fingers. What do you notice?"
         ]
       },
       {
@@ -127,7 +127,7 @@
         ],
         "hints": [
           "Find each sum first. Can that many things go into pairs with none left over?",
-          "Even plus even is even, odd plus odd is even, and even plus odd is odd."
+          "An even number is all pairs. An odd number has one left over. What happens to the leftovers on each card?"
         ]
       },
       {
@@ -147,7 +147,7 @@
         "answer": 0,
         "hints": [
           "Can you find one sum in the table that is odd?",
-          "Try an even number plus an odd number, like 3 + 4. Is the sum even?"
+          "Try an even number plus an odd number. Does everything pair up?"
         ]
       },
       {

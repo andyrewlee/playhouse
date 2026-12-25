@@ -66,7 +66,7 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "With three factors, you can multiply any two first. 3 × 5 × 2 is 3 × 10.", "show": [{"text": "3 × 5 × 2"}, {"text": "3 × 10 = 30"}]},
+      {"type": "show", "say": "With three factors, you can multiply any two first. 3 × 3 × 2 is 9 × 2.", "show": [{"text": "3 × 3 × 2"}, {"text": "9 × 2 = 18"}]},
       {
         "type": "choose",
         "say": "In 3 × 5 × 2, which two factors make an easy 10?",
@@ -74,7 +74,7 @@
         "answer": 1,
         "hints": [
           "Multiply each pair. Which pair gives a product of 10?",
-          "Counting by 5s two times gets you to 10. Which pair has a 5 and a 2?"
+          "In 4 × 3 × 5, the 4 and the 5 make an easy 20. Try each pair here the same way."
         ]
       },
       {
@@ -84,7 +84,7 @@
         "answer": 1,
         "hints": [
           "Multiply 5 × 2 first. What do you get?",
-          "Now you have 3 groups of 10. Count by 10s three times."
+          "Now multiply by the factor that is left. If it were 4 groups of 10, you would count by 10s four times."
         ]
       },
       {
@@ -94,7 +94,7 @@
         "answer": 2,
         "hints": [
           "How many cookies are in one box? Multiply the rows by the number in each row.",
-          "Each box holds 10 cookies. Count by 10s for 4 boxes."
+          "Count that number once for each box. For 3 boxes of 8, you would say 8, 16, 24."
         ]
       },
       {
@@ -103,8 +103,8 @@
         "options": [{"text": "2 + 2 + 6"}, {"text": "2 × 2 × 6"}, {"text": "4 × 2 × 6"}],
         "answer": 1,
         "hints": [
-          "4 is the same as 2 × 2. Which card uses that?",
-          "Check each card. Which product is 24, the same as 4 × 6?"
+          "Break the 4 into two smaller factors. What times what makes 4?",
+          "6 × 5 is the same as 2 × 3 × 5, because 2 × 3 makes 6. Check each card that way."
         ]
       },
       {
@@ -114,7 +114,7 @@
         "answer": 2,
         "hints": [
           "Look for a pair that makes 10. Which two factors do it?",
-          "2 × 5 is 10. Now find 7 groups of 10."
+          "Factors can go in any order. 5 × 3 × 2 is the same as 5 × 2 × 3. That is 10 × 3, or 30."
         ]
       },
       {
@@ -123,8 +123,8 @@
         "options": [{"text": "Ella"}, {"text": "Max"}],
         "answer": 0,
         "hints": [
-          "Did Max multiply or add? What is 2 + 3 + 4?",
-          "Multiply 2 × 3 first. Then multiply that by 4. Whose answer do you get?"
+          "Multiply any two of the numbers first. Then multiply by the one that is left.",
+          "Look at the signs. Are they plus signs or times signs? How could Max have got 9?"
         ]
       },
       {

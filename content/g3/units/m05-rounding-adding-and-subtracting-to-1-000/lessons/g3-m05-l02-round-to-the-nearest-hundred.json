@@ -91,7 +91,7 @@
         "say": "276 sits between which two hundreds?",
         "options": [{"text": "200 and 300"}, {"text": "270 and 280"}, {"text": "300 and 400"}],
         "answer": 0,
-        "hints": ["Hundreds end in 00. Look at the hundreds digit of 276. What hundred does it start at?", "276 is 2 hundreds and some more. What is 2 hundreds? What is one more hundred?"]
+        "hints": ["Hundreds end in 00. Look at the hundreds digit of 276. What hundred does it start at?", "For 634: 600 comes before it and 700 comes after. Do the same with 276."]
       },
       {
         "type": "number-line",
@@ -101,7 +101,7 @@
         "step": 10,
         "missing": [250],
         "options": [240, 250, 260],
-        "hints": ["Count the jumps of 10 from 200 to 300. How many jumps?", "Halfway is the same number of jumps from each end. Take 5 jumps of 10 from 200."]
+        "hints": ["Count the jumps of 10 from 200 to 300. How many jumps?", "Halfway means the same number of jumps from each end. Halfway from 600 to 700 is 650."]
       },
       {
         "type": "choose",
@@ -130,7 +130,7 @@
         "say": "Ana rounded 648 to the nearest hundred and got 700. Is Ana right?",
         "options": [{"text": "No, 648 rounds to 600"}, {"text": "Yes, Ana is right"}],
         "answer": 0,
-        "hints": ["648 is between 600 and 700. Is it more than 650 or less?", "Ana rounded to 650 first and then rounded again. Look at the whole number 648 instead."]
+        "hints": ["648 is between 600 and 700. Is it more than 650 or less?", "Ana may have rounded to 650 first. Go straight to a hundred instead: how far is 648 from 600, and from 700?"]
       },
       {
         "type": "sort",
@@ -146,7 +146,7 @@
         ],
         "hints": [
           "For each number, find its two hundreds. Is it closer to 400 or 500?",
-          "The halfway point between 400 and 500 is 450. Numbers from 450 up to 549 round to 500."
+          "The halfway point is 450. Is each number before it, on it or past it?"
         ]
       },
       {
@@ -156,7 +156,7 @@
         "answer": 2,
         "hints": [
           "Round each number to the nearest hundred, one at a time.",
-          "The halfway point between 300 and 400 is 350. Which number is just before it?"
+          "For each number, find the two hundreds around it and the halfway point between them."
         ]
       },
       {

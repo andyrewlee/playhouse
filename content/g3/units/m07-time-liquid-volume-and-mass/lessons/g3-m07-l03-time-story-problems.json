@@ -82,7 +82,7 @@
         "say": "Practice starts at 4:35 p.m. and lasts 40 minutes. When does it end?",
         "options": [{"text": "5:15 p.m."}, {"text": "4:75 p.m."}, {"text": "5:25 p.m."}],
         "answer": 0,
-        "hints": ["Hop from 4:35 to 5:00 first. How many of the minutes does that hop use?", "That hop uses 25 minutes, so 15 minutes are left. Where do you land if you hop 15 minutes past 5:00?"],
+        "hints": ["Hop from 4:35 to 5:00 first. How many of the minutes does that hop use?", "How many of the 40 minutes are left after that hop? Hop that many past 5:00."],
         "praise": "You hopped to the hour, then used the minutes that were left."
       },
       {
@@ -90,7 +90,7 @@
         "say": "The bus gets to school at 8:15. The ride takes 35 minutes. When did the bus leave?",
         "options": [{"text": "8:50"}, {"text": "7:40"}, {"text": "7:50"}],
         "answer": 1,
-        "hints": ["The bus left before 8:15, so hop back. Hop back to 8:00 first. How many minutes is that?", "That hop back is 15 minutes, so 20 minutes are left. What time is 20 minutes before 8:00?"]
+        "hints": ["The bus left before 8:15, so hop back. Hop back to 8:00 first. How many minutes is that?", "How many of the 35 minutes are left after that hop? Hop that many back from 8:00."]
       },
       {
         "type": "equation",
@@ -100,7 +100,7 @@
         "op": "+",
         "options": [70, 80, 90],
         "answer": 80,
-        "hints": ["Add the tens first: 30 and 40. Then add the ones.", "30 and 40 is 70. 5 and 5 is 10. What is 70 and 10?"]
+        "hints": ["Add the tens first: 30 and 40. Then add the ones.", "What do the ones make? Put that with the tens."]
       },
       {
         "type": "equation",
@@ -110,14 +110,14 @@
         "op": "-",
         "options": [18, 22, 92],
         "answer": 18,
-        "hints": ["Count up from 37 to 55. How far is it from 37 to 40?", "37 to 40 is 3, and 40 to 55 is 15. Add those two hops."]
+        "hints": ["Count up from 37 to 55. How far is it from 37 to 40?", "Then how far is it from 40 to 55? Put both hops together."]
       },
       {
         "type": "choose",
         "say": "A show starts at 6:20 p.m. It takes 45 minutes to drive there. What is the latest time you can leave?",
         "options": [{"text": "7:05 p.m."}, {"text": "6:05 p.m."}, {"text": "5:35 p.m."}],
         "answer": 2,
-        "hints": ["You have to leave before the show starts, so hop back. Hop back from 6:20 to 6:00. How many minutes is that?", "That hop back is 20 minutes, so 25 minutes are left. What time is 25 minutes before 6:00?"]
+        "hints": ["You have to leave before the show starts, so hop back. Hop back from 6:20 to 6:00. How many minutes is that?", "How many of the 45 minutes are left after that hop? Hop that many back from 6:00."]
       },
       {
         "type": "equation",
@@ -130,7 +130,7 @@
         "answer": 18,
         "hints": [
           "The two parts of the walk make 50 minutes. Count up from 32 to 50.",
-          "32 to 40 is 8, and 40 to 50 is 10. Add those."
+          "Hop from 32 to the next ten first. Then hop to 50, and put both hops together."
         ]
       },
       {
@@ -140,7 +140,7 @@
         "answer": 0,
         "hints": [
           "First add the chore minutes: 15, 20 and 12. How many minutes in all?",
-          "The chores take 47 minutes. Hop 47 minutes from 10:05. Does it pass 11:00?"
+          "Now hop that many minutes past 10:05. Do you get as far as 11:00?"
         ]
       },
       {

@@ -89,7 +89,7 @@
         "say": "A rectangle has a perimeter of 22 inches. It is 7 inches long. How wide is it?",
         "options": [{"text": "8 inches"}, {"text": "4 inches"}, {"text": "15 inches"}],
         "answer": 1,
-        "hints": ["A rectangle has two long sides of 7 inches. How much of the 22 do they use together?", "What is left is shared by the two short sides. Split it in half."]
+        "hints": ["A rectangle has two long sides of 7 inches. How much of the 22 do they use together?", "How much of the 22 is left? How many sides share it?"]
       },
       {
         "type": "equation",

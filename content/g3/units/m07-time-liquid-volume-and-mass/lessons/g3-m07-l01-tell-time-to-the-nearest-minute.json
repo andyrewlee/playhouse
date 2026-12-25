@@ -89,7 +89,7 @@
         "answer": 1,
         "hints": [
           "Which number has the long hand just passed? Count by 5s from the 1 to that number.",
-          "The 4 is 20 minutes. Now count on 3 marks by 1s: 21, 22... where do you stop?"
+          "Say the 5s up to that number. Then count each small mark after it by 1s until you reach the hand."
         ]
       },
       {
@@ -100,7 +100,7 @@
         "answer": 0,
         "hints": [
           "The short hand has passed 6 but not 7. Which hour is it?",
-          "The 8 is 40 minutes. Count on 2 more marks. How many minutes?"
+          "If the long hand were 3 marks past the 5, you would say 25, then 26, 27, 28. Do that from the number it has just passed here."
         ],
         "praise": "You counted by 5s to the 8, then on by 1s."
       },
@@ -112,7 +112,7 @@
         "answer": 2,
         "hints": [
           "The short hand tells the hour. Which number has it just passed?",
-          "The 1 is 5 minutes, and 1 more mark is 6. How do you write 6 minutes after a colon?"
+          "Count the minutes. If there are fewer than 10, write a 0 first, as in 2:03 for 3 minutes after 2."
         ]
       },
       {
@@ -123,7 +123,7 @@
         "answer": 1,
         "hints": [
           "Has the short hand reached the 5 yet, or is it almost there? Which hour is it still?",
-          "At the 11 it is 55 minutes. Count on to the mark 2 before the 12. How many minutes?"
+          "The long hand is almost back at the 12, which is 60 minutes. How many marks before the 12 is it?"
         ],
         "praise": "You read the hour carefully when the short hand was close to the next number."
       },
@@ -134,7 +134,7 @@
         "answer": 0,
         "hints": [
           "Which number is the long blue hand on at 30 minutes? Count by 5s around the clock.",
-          "From 30, count 4 more small marks. Which clock's long hand is there?"
+          "From the 30-minute mark, count on by 1s to 34. Then check that the short hand is just past the right hour."
         ]
       },
       {
@@ -146,7 +146,7 @@
         "options": [18, 23, 28],
         "hints": [
           "The 3 is 15 minutes. Count by 1s from 15. What comes after 17?",
-          "Every mark on this line is between 15 and 25. Which option is too big to be here?"
+          "Touch each mark and say its number. What comes just before each gap?"
         ]
       },
       {

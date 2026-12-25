@@ -87,7 +87,7 @@
         "answer": 0,
         "hints": [
           "Is a pencil closer to a paper clip or to a big bottle of water?",
-          "A pencil is light, a bit more than a few paper clips. Which estimate is in grams?"
+          "1 kilogram is a full bottle of water. Could a pencil be as heavy as 5 of those bottles?"
         ]
       },
       {
@@ -112,7 +112,7 @@
         "answer": 1,
         "hints": [
           "What number is halfway between 200 and 300?",
-          "Halfway from 0 to 100 is 50. So halfway from 200 to 300 is 200 and how many more?"
+          "Halfway from 0 to 100 is 50, and halfway from 600 to 700 is 650."
         ]
       },
       {
@@ -125,7 +125,7 @@
         "options": [300, 700, 750],
         "hints": [
           "Count by hundreds from 0. What comes after 200?",
-          "Every mark counts by 100, so every number ends in 00. Which option does not?"
+          "Count by hundreds out loud to 1,000 and touch each mark. Which numbers do you say at the gaps?"
         ]
       },
       {
@@ -144,7 +144,7 @@
         "answer": 1,
         "hints": [
           "Is a big dog lighter or heavier than a 1-liter bottle of water?",
-          "A big dog is much heavier than one bottle, so the unit is kilograms. Which estimate uses kilograms?"
+          "Picture a paper clip, then a full bottle of water. Which one would you use to balance a big dog?"
         ],
         "praise": "You used the bottle as a benchmark to pick the unit."
       },
@@ -155,7 +155,7 @@
         "answer": 0,
         "hints": [
           "Each bottle is about 1 kilogram. Is the answer in grams or in kilograms?",
-          "1 kilogram, 3 times. How many kilograms is that?"
+          "Count one kilogram for each bottle."
         ]
       },
       {

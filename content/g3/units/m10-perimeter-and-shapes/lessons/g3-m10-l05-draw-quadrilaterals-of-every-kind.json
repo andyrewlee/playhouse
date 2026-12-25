@@ -80,8 +80,8 @@
         "options": [{"text": "4 sides of 5 cm each"}, {"text": "4 square corners"}, {"text": "Sides of 3, 5, 4 and 6 cm, no square corners"}],
         "answer": 2,
         "hints": [
-          "Which one has 4 equal sides? That makes it a rhombus.",
-          "Which one has 4 square corners? That makes it a rectangle. What is left?"
+          "What does a shape need to be a rhombus? What does it need to be a rectangle?",
+          "Test each card. Are all 4 sides equal? Are all 4 corners square?"
         ]
       },
       {
@@ -129,7 +129,7 @@
         "answer": 2,
         "hints": [
           "Think of a leaning rhombus. Is it a square?",
-          "Does a square always have 4 equal sides?"
+          "Try to draw a shape that breaks each sentence. Which sentence can't you break?"
         ]
       },
       {

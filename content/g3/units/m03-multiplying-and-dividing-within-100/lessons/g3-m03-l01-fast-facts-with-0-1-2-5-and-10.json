@@ -77,7 +77,7 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "The 5s are half of the 10s. 10 × 6 is 60, so 5 × 6 is 30.", "show": {"text": "10 × 6 = 60, so 5 × 6 = 30"}},
+      {"type": "show", "say": "The 5s are half of the 10s. 10 × 4 is 40, so 5 × 4 is 20.", "show": {"text": "10 × 4 = 40, so 5 × 4 = 20"}},
       {
         "type": "equation",
         "say": "What is 5 × 8?",
@@ -88,7 +88,7 @@
         "answer": 40,
         "hints": [
           "Count by 5s, and hold up a finger for each 5. Stop at 8 fingers.",
-          "10 × 8 is 80. The 5s are half of the 10s. What is half of 80?"
+          "The 5s are half of the 10s. Which 10s fact will help you with 5 × 8?"
         ],
         "praise": "You used a 10s fact to find a 5s fact."
       },
@@ -125,7 +125,7 @@
         "answer": 1,
         "hints": [
           "Think of 6 groups with nothing in each group. How many things are there?",
-          "Times 1 keeps a number the same, and adding 0 keeps it the same too. Which fact is left?"
+          "Work out each card. Which one leaves you with nothing at all?"
         ]
       },
       {
@@ -138,7 +138,7 @@
         "answer": 9,
         "hints": [
           "Count by 5s to 45, and keep track of how many 5s you say.",
-          "5 × 10 is 50. 45 is one 5 less than 50. How many 5s is that?"
+          "Start from 5 × 10 = 50. Is 45 more or less than that? By how many 5s?"
         ]
       },
       {
@@ -161,7 +161,7 @@
         "answer": 1,
         "hints": [
           "Count by 5s, and hold up a finger for each 5. Stop at 6 fingers.",
-          "10 × 6 is 60. The 5s are half of the 10s. What is half of 60?"
+          "The 5s are half of the 10s. Which 10s fact can you use to check Teddy?"
         ],
         "praise": "You checked Teddy's fact instead of trusting it."
       },

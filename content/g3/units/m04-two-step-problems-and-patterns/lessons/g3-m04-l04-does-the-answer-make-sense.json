@@ -74,28 +74,28 @@
         "say": "Round 68 to the nearest ten.",
         "options": [{"numeral": 60}, {"numeral": 70}],
         "answer": 1,
-        "hints": ["68 is between 60 and 70. Count from 68 to 70. Is that close?", "68 is 8 past 60 but only 2 away from 70. Which ten is nearer?"]
+        "hints": ["Which two tens is 68 between? Count how far it is to each one.", "57 is 7 past 50 and only 3 before 60, so it rounds to 60."]
       },
       {
         "type": "choose",
         "say": "Round 43 to the nearest ten.",
         "options": [{"numeral": 40}, {"numeral": 50}],
         "answer": 0,
-        "hints": ["43 is between 40 and 50. Which ten is it closer to?", "43 is only 3 past 40. Is it nearer to 40 or 50?"]
+        "hints": ["43 is between 40 and 50. Which ten is it closer to?", "24 is 4 past 20 and 6 before 30, so it rounds to 20."]
       },
       {
         "type": "choose",
         "say": "Round 35 to the nearest ten.",
         "options": [{"numeral": 30}, {"numeral": 40}],
         "answer": 1,
-        "hints": ["35 is exactly halfway between 30 and 40. What do we do with a number in the middle?", "When a number ends in 5, we round up to the next ten. Which ten is next after 35?"]
+        "hints": ["35 is exactly halfway between 30 and 40. What do we do with a number in the middle?", "65 is halfway between 60 and 70, and it rounds to 70. 15 rounds to 20."]
       },
       {
         "type": "choose",
         "say": "Ada had 41 shells. She found 28 more, then gave away 19. Round each number to the nearest ten. About how many shells does Ada have?",
         "options": [{"numeral": 50}, {"numeral": 90}, {"numeral": 10}],
         "answer": 0,
-        "hints": ["Round each number: 41 is about 40 and 28 is about 30. Which ten is 19 closest to?", "Add the tens: 40 + 30 is 70. Now take away 19 rounded to the nearest ten. What is left?"]
+        "hints": ["Round each of the three numbers first. Which ten is 41 closest to?", "32 + 19 - 11 is about 30 + 20 - 10. Do the same with Ada's numbers."]
       },
       {
         "type": "choose",
@@ -103,8 +103,8 @@
         "options": [{"text": "Yes. About 60 + 30 + 20 is 110, and 98 is close to 110."}, {"text": "No. About 60 + 30 - 20 is 70, and 98 is far from 70."}],
         "answer": 1,
         "hints": [
-          "Estimate: 61 is about 60, 28 is about 30, 19 is about 20.",
-          "60 + 30 - 20 is 70. Is 98 close to 70?"
+          "Round each number to the nearest ten, then do the math. Is 98 close to what you get?",
+          "Look at the sign in front of the 19. Which card uses the same sign?"
         ]
       },
       {
@@ -116,8 +116,8 @@
         "options": [81, 71, 11],
         "answer": 81,
         "hints": [
-          "Add the tens first: 40 and 30 make 70.",
-          "Now the ones: 6 and 5 make 11. What is 70 and 11?"
+          "Add the tens first. What is 40 and 30?",
+          "Then add the ones, and put the two sums together. For 37 + 25: 50 and 12 make 62."
         ]
       },
       {
@@ -125,7 +125,7 @@
         "say": "A store had 83 melons. It sold 29, then got 18 more. Estimate first. Which answer makes sense?",
         "options": [{"numeral": 130}, {"numeral": 36}, {"numeral": 72}],
         "answer": 2,
-        "hints": ["Estimate: 83 is about 80, 29 is about 30, 18 is about 20. What is 80 - 30 + 20?", "The estimate is 70. Which answer is close to 70?"]
+        "hints": ["Round each number to the nearest ten. Then follow the story: sold means take away, got more means add.", "71 - 19 + 12 is about 70 - 20 + 10, or 60. Which card is closest to your estimate?"]
       },
       {
         "type": "choose",
@@ -134,7 +134,7 @@
         "answer": 0,
         "hints": [
           "Is 63 close to the estimate of 40?",
-          "When the answer is far from the estimate, something may be wrong. What is 4 × 9 really?"
+          "What is 4 × 9? Is it closer to 40 or to 63?"
         ]
       },
       {

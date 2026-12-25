@@ -106,7 +106,7 @@
         "answer": 2,
         "hints": [
           "Round 612 to the nearest hundred, then round 289.",
-          "Take 3 hundreds away from 6 hundreds. How many hundreds are left?"
+          "Now take the second rounded number away from the first."
         ]
       },
       {
@@ -116,7 +116,7 @@
         "answer": 0,
         "hints": [
           "Is this adding or taking away? Should the answer be bigger or smaller than 612?",
-          "Your estimate was 6 hundreds take away 3 hundreds. Is 323 near that?"
+          "Think back to your estimate for this problem. Is 323 near it?"
         ]
       },
       {
@@ -131,7 +131,7 @@
         ],
         "hints": [
           "Round both numbers in each card to the nearest hundred, then add or take away.",
-          "518 + 279 is about 500 + 300. 841 - 432 is about 800 - 400. Are those answers close?"
+          "612 + 193 is about 600 + 200, or 800. If a card said 615, you would check it again."
         ]
       },
       {
@@ -141,7 +141,7 @@
         "answer": 1,
         "hints": [
           "Round 248 to the nearest ten. Then round 136 to the nearest ten.",
-          "Add the two rounded numbers. Start with 250."
+          "Is each number past its halfway point? Once you have both tens, add them."
         ]
       },
       {

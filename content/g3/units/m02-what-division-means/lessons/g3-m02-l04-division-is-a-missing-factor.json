@@ -71,8 +71,8 @@
     "screens": [
       {
         "type": "show",
-        "say": "To find 32 ÷ 8, ask: 8 times what makes 32? 8 × 4 = 32, so 32 ÷ 8 = 4.",
-        "show": {"text": "8 × ? = 32"}
+        "say": "To find 18 ÷ 9, ask: 9 times what makes 18? 9 × 2 = 18, so 18 ÷ 9 = 2.",
+        "show": {"text": "9 × ? = 18"}
       },
       {
         "type": "equation",
@@ -97,8 +97,8 @@
         "options": [3, 4, 18],
         "answer": 4,
         "hints": [
-          "6 × 3 is 18. Is 18 enough to make 24?",
-          "Add one more 6 to 18. What do you get?"
+          "Count by 6s until you say 24. How many 6s is that?",
+          "For 35 ÷ 7, think 7 × ? = 35. Count 7, 14, 21, 28, 35. That is five 7s, so the answer is 5."
         ]
       },
       {
@@ -107,8 +107,8 @@
         "options": [{"text": "5 × ? = 45"}, {"text": "45 × 5 = ?"}, {"text": "5 + ? = 45"}],
         "answer": 0,
         "hints": [
-          "Division asks for a missing factor. Which one has a missing factor?",
-          "The total, 45, should be the product, the answer of the multiplication. Where is 45 in each one?"
+          "In 45 ÷ 5, which number is the total? Which number is one of the factors?",
+          "For 12 ÷ 3, you would ask: 3 times what makes 12? Ask that about 45 and 5."
         ]
       },
       {
@@ -132,7 +132,7 @@
         "answer": 1,
         "hints": [
           "6 × 10 is 60. Is that too much or too little?",
-          "6 × 8 is 48. How far is 48 from 54?"
+          "For 56 ÷ 7, start at 7 × 10 = 70. That is two 7s too many, so the answer is 8. Try that with 6s."
         ]
       },
       {
@@ -144,8 +144,8 @@
         "options": [5, 6, 32],
         "answer": 5,
         "hints": [
-          "8 × 4 is 32. Is 32 enough to make 40?",
-          "Add one more 8 to 32. How many 8s make 40?"
+          "Count by 8s until you say 40. How many 8s is that?",
+          "Start from a fact you know, like 8 × 2 = 16. How many more 8s to get to 40?"
         ]
       },
       {

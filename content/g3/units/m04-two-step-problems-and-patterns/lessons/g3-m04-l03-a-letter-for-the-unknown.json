@@ -88,7 +88,7 @@
         "answer": 25,
         "hints": [
           "Think: what number plus 15 makes 40?",
-          "Count up from 15 to 40: 5 more is 20, then 20 more is 40. What is 5 and 20?"
+          "Count up from 15: first to 20, then by tens. How far did you go in all?"
         ]
       },
       {
@@ -98,7 +98,7 @@
         "answer": 2,
         "hints": [
           "Find 4 × 5 first. What is it?",
-          "4 × 5 is 20. Now add 7. What is m?"
+          "Then do the adding. For 3 × 5 + 4: 3 × 5 is 15, and 15 + 4 is 19."
         ]
       },
       {
@@ -106,7 +106,7 @@
         "say": "Kim had some cards. She got 3 packs of 6 cards. Now she has 27 cards. Let c be the cards Kim had at first. Which equation fits?",
         "options": [{"text": "c + 3 × 6 = 27"}, {"text": "c - 3 × 6 = 27"}, {"text": "3 + 6 + c = 27"}],
         "answer": 0,
-        "hints": ["Kim got more cards, so do we add or take away the packs?", "3 packs of 6 are equal groups. Which equation has 3 × 6 added to c?"]
+        "hints": ["Kim got more cards, so do we add or take away the packs?", "Say Max had c marbles, then got 2 bags of 5 and has 13 now. You would write c + 2 × 5 = 13."]
       },
       {
         "type": "equation",
@@ -117,21 +117,21 @@
         "unknown": "a",
         "options": [9, 45, 19],
         "answer": 9,
-        "hints": ["Kim had fewer than 27 at first. Which answers are less than 27?", "What number plus 18 makes 27? Take 18 away from 27."]
+        "hints": ["Kim had fewer than 27 at first. Which answers are less than 27?", "What number plus 18 makes 27? Count up from 18."]
       },
       {
         "type": "choose",
         "say": "Solve (34 - 6) ÷ 4 = k. Do the part in parentheses first.",
         "options": [{"numeral": 28}, {"numeral": 8}, {"numeral": 7}],
         "answer": 2,
-        "hints": ["What is 34 - 6?", "34 - 6 is 28. Now share 28 into 4 equal groups. How many in each?"]
+        "hints": ["What is 34 - 6?", "Then do the dividing. For (25 - 5) ÷ 4: 25 - 5 is 20, and 20 ÷ 4 is 5."]
       },
       {
         "type": "choose",
         "say": "What is 14 + 5 × 2? Multiply before you add.",
         "options": [{"numeral": 24}, {"numeral": 38}, {"numeral": 21}],
         "answer": 0,
-        "hints": ["Find 5 × 2 first. What is it?", "5 × 2 is 10. Now what is 14 + 10?"]
+        "hints": ["Find 5 × 2 first. What is it?", "Then do the adding. For 10 + 3 × 2: 3 × 2 is 6, and 10 + 6 is 16."]
       },
       {
         "type": "done",

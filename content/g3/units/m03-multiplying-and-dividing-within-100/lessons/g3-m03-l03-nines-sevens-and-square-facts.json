@@ -85,7 +85,7 @@
         "answer": 63,
         "hints": [
           "What is 10 × 7? 9 groups is one group less than 10 groups.",
-          "10 × 7 is 70. Take away one 7 from 70."
+          "For 9 × 5: 10 × 5 is 50, and 50 take away one 5 is 45. Do the same with 7s."
         ],
         "praise": "You used a 10s fact and took away one group."
       },
@@ -99,7 +99,7 @@
         "answer": 36,
         "hints": [
           "What is 10 × 4? Then take away one group of 4.",
-          "10 × 4 is 40. What is 40 take away 4?"
+          "Find the 10s fact. Then count back 4 from it."
         ]
       },
       {
@@ -112,7 +112,7 @@
         "answer": 56,
         "hints": [
           "Break the 7 into 5 and 2. What is 5 × 8? What is 2 × 8?",
-          "5 × 8 is 40 and 2 × 8 is 16. Put 40 and 16 together."
+          "For 7 × 6: 5 × 6 is 30 and 2 × 6 is 12. Together they make 42."
         ],
         "praise": "You broke the 7 into 5 and 2."
       },
@@ -126,7 +126,7 @@
         "answer": 49,
         "hints": [
           "Break one 7 into 5 and 2. What is 5 × 7? What is 2 × 7?",
-          "5 × 7 is 35 and 2 × 7 is 14. Put 35 and 14 together."
+          "For 7 × 4: 5 × 4 is 20 and 2 × 4 is 8. Together they make 28."
         ]
       },
       {
@@ -136,7 +136,7 @@
         "answer": 0,
         "hints": [
           "What is 10 × 8? 9 groups is one group of 8 less.",
-          "10 × 8 is 80. What is 80 take away 8?"
+          "Start at your 10s fact and count back 8. Do you land on Kim's number?"
         ]
       },
       {
@@ -149,7 +149,7 @@
         "answer": 7,
         "hints": [
           "Start from a fact you know: 9 × 5 is 45. Count on by 9s from 45 to 63.",
-          "9 × 6 is 54. Add one more 9. Is it 63?"
+          "Say the 9s after 45 and put up a finger for each one. How many 9s is that with the first five?"
         ]
       },
       {
@@ -162,7 +162,7 @@
         "answer": 9,
         "hints": [
           "It is a square fact: a number times itself.",
-          "9 × 10 is 90. Take away one 9 from 90. How many 9s are left?"
+          "Try 5 × 5, then 6 × 6. Keep going with square facts until you make 81."
         ]
       },
       {

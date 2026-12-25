@@ -77,8 +77,8 @@
         "options": [{"numeral": 30}, {"numeral": 25}, {"numeral": 24}],
         "answer": 1,
         "hints": [
-          "Each product in the 5s row is 5 more than the one before.",
-          "What is 20 and 5 more?"
+          "How much bigger is each product than the one before?",
+          "The 2s row goes 2, 4, 6, 8, and 10 comes next. What do you add each time in the 5s row?"
         ]
       },
       {
@@ -88,7 +88,7 @@
         "answer": 0,
         "hints": [
           "Look at the last digit of each number.",
-          "Which number ends in 0 or 5?"
+          "Count by 5s out loud. Which numbers on the cards do you say?"
         ]
       },
       {
@@ -97,8 +97,8 @@
         "options": [{"numeral": 21}, {"numeral": 16}, {"numeral": 28}],
         "answer": 2,
         "hints": [
-          "Double means two times as many. What is 14 and 14?",
-          "10 and 10 is 20, 4 and 4 is 8. What is 20 and 8?"
+          "Double means two times as many. Which number do you double?",
+          "To double 13: 10 and 10 is 20, 3 and 3 is 6, so it is 26."
         ]
       },
       {
@@ -110,8 +110,8 @@
         "options": [54, 56, 45],
         "answer": 54,
         "hints": [
-          "6 tens is 60. That's 10 sixes, one more six than you need.",
-          "What is 60 take away 6?"
+          "What is 10 times 6? Is that too many 6s or too few?",
+          "For 9 times 3: 10 threes is 30, and 30 take away one 3 is 27."
         ]
       },
       {
@@ -121,7 +121,7 @@
         "answer": 0,
         "hints": [
           "Add the digits of 18: 1 + 8. Now try 27.",
-          "1 + 8 is 9 and 2 + 7 is 9. Does 3 + 6 make 9 too?"
+          "Try one more, like 36. Do you see the same thing again?"
         ]
       },
       {
@@ -141,7 +141,7 @@
         "answer": 2,
         "hints": [
           "Say the start of each row: 3, 6, 9... and 4, 8, 12... and 5, 10, 15...",
-          "Which row never has an odd number in it?"
+          "An even number ends in 0, 2, 4, 6 or 8. Cross out a row as soon as you say an odd number."
         ]
       },
       {

@@ -82,7 +82,7 @@
         "answer": 28,
         "hints": [
           "If you turn an array of 4 rows of 7 on its side, do any squares go away?",
-          "Turning the array swaps the factors. Does the product change?"
+          "3 × 5 is 15, and 5 × 3 is 15. What do you notice?"
         ]
       },
       {
@@ -91,8 +91,8 @@
         "options": [{"text": "5 + 8"}, {"text": "8 × 6"}, {"text": "8 × 5"}],
         "answer": 2,
         "hints": [
-          "Which card uses the same two factors with a times sign?",
-          "A turn-around fact keeps both factors and swaps their order. Which one does that?"
+          "Picture 5 rows of 8. Turn it on its side. How many rows are there now?",
+          "3 × 4 turned around is 4 × 3. Do the same with 5 × 8."
         ]
       },
       {
@@ -101,8 +101,8 @@
         "options": [{"text": "9 × 2 = 18"}, {"text": "9 + 2 = 18"}, {"text": "2 × 18 = 9"}],
         "answer": 0,
         "hints": [
-          "Which card swaps the 2 and the 9 and keeps the times sign and the product?",
-          "2 rows of 9 turned on its side is 9 rows of 2. Which card shows that?"
+          "Picture 2 rows of 9. Turn it on its side. How many rows are there now, and how many in each?",
+          "If you know 3 × 7 = 21, you also know 7 × 3 = 21. What happened to the 3 and the 7?"
         ]
       },
       {
@@ -125,7 +125,7 @@
         "answer": 2,
         "hints": [
           "Ana uses 7 groups of 2. Leo uses 2 groups of 7. Do those arrays have the same number of squares?",
-          "Turning an array doesn't change the product. So what about their answers?"
+          "Try it with small numbers: 3 groups of 2, then 2 groups of 3. What do you get each time?"
         ]
       },
       {
@@ -138,7 +138,7 @@
         "answer": 48,
         "hints": [
           "Count by 8s six times, or by 6s eight times. Which do you know better?",
-          "5 groups of 8 is 40. How much is one more group of 8?"
+          "You can start from a 5s fact. For 6 × 7: 5 groups of 7 is 35, and one more 7 makes 42. Try that with 8s."
         ]
       },
       {

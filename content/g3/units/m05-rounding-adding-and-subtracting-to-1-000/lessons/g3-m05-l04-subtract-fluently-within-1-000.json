@@ -97,7 +97,7 @@
         "op": "-",
         "options": [443, 463, 543],
         "answer": 463,
-        "hints": ["Ones: 7 take away 4. Then tens: 5 tens take away 9 tens. Is there enough?", "Break 1 hundred into 10 tens. Now there are 15 tens. Take away 9 tens."]
+        "hints": ["Ones: 7 take away 4. Then tens: 5 tens take away 9 tens. Is there enough?", "Break a hundred into 10 tens. If you had 3 tens, you would now have 13 tens. How many do you have here?"]
       },
       {
         "type": "equation",
@@ -107,7 +107,7 @@
         "op": "-",
         "options": [433, 367, 477],
         "answer": 367,
-        "hints": ["Ones: 2 take away 5. Is there enough? Break a ten into 10 ones.", "Now the tens: only 2 tens are left, and you need to take 6. Break a hundred into 10 tens."],
+        "hints": ["Ones: 2 take away 5. Is there enough? Break a ten into 10 ones.", "Now the tens. You broke one ten, so how many are left? Is that enough to take away 6?"],
         "praise": "You broke a ten and a hundred. Two breaks!"
       },
       {
@@ -117,7 +117,7 @@
         "answer": 0,
         "hints": [
           "Where can you get more pieces? Which place has some?",
-          "The hundreds have some. A hundred can become 10 tens, and a ten can become 10 ones."
+          "The tens place is empty, so look one more place over. What can you break there, and what does it become?"
         ]
       },
       {
@@ -128,7 +128,7 @@
         "op": "-",
         "options": [246, 256, 354],
         "answer": 246,
-        "hints": ["Break 1 hundred into 10 tens, then 1 ten into 10 ones. Now you have 3 hundreds, 9 tens and 12 ones.", "12 ones take away 6. 9 tens take away 5. 3 hundreds take away 1."]
+        "hints": ["There are no tens to break. Which place do you break first? What do you have after both breaks?", "301 becomes 2 hundreds, 9 tens and 11 ones. Write 402 that way, then take away in each place."]
       },
       {
         "type": "equation",
@@ -138,7 +138,7 @@
         "op": "-",
         "options": [328, 372, 272],
         "answer": 272,
-        "hints": ["700 has no tens and no ones. Break a hundred into 10 tens, then a ten into 10 ones.", "Now there are 6 hundreds, 9 tens and 10 ones. Take away 4 hundreds, 2 tens and 8 ones."]
+        "hints": ["700 has no tens and no ones. Which place can you break, and into what?", "500 becomes 4 hundreds, 9 tens and 10 ones. Write 700 that way, then take away in each place."]
       },
       {
         "type": "choose",
@@ -147,7 +147,7 @@
         "answer": 0,
         "hints": [
           "The part left and the part taken away make the whole again. Which number is the whole?",
-          "Add the two parts, the difference and the number taken away. Do they make 912?"
+          "9 - 4 = 5 is checked by 5 + 4 = 9. Which card puts Jo's numbers together that way?"
         ]
       },
       {
@@ -160,7 +160,7 @@
         "answer": 635,
         "hints": [
           "1,000 is 10 hundreds. Break one hundred into 9 tens and 10 ones. How many hundreds are left?",
-          "Now take away: 10 ones take away 5, 9 tens take away 6, 9 hundreds take away 3."
+          "Take away the ones, then the tens, then the hundreds. Add 365 back to check."
         ]
       },
       {

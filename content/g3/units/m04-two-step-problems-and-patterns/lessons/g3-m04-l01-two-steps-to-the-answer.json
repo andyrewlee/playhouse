@@ -80,7 +80,7 @@
         "op": "+",
         "options": [53, 63, 9],
         "answer": 63,
-        "hints": ["Add the tens first. What is 30 and 20?", "Now the ones: 6 and 7 make 13. What is 50 and 13?"]
+        "hints": ["Add the tens first. What is 30 and 20?", "Then add the ones, and put the two sums together. For 48 + 25: 60 and 13 make 73."]
       },
       {
         "type": "equation",
@@ -99,7 +99,7 @@
         "answer": 2,
         "hints": [
           "To add their cards together, you need both numbers. Which number does the story not tell you?",
-          "The story tells you Leo's cards. Whose cards do you need to find first?"
+          "Read the story again and write down each number of cards it gives you. What can't you write down yet?"
         ]
       },
       {
@@ -110,7 +110,7 @@
         "op": "+",
         "options": [42, 14, 32],
         "answer": 42,
-        "hints": ["Ana has more than Leo. Should Ana's number be bigger or smaller than 28?", "Add 28 and 14: 20 and 10 is 30, 8 and 4 is 12. What is 30 and 12?"]
+        "hints": ["Ana has more than Leo. Should Ana's number be bigger or smaller than 28?", "Add the tens, then the ones. For 36 + 17: 40 and 13 make 53."]
       },
       {
         "type": "equation",
@@ -120,14 +120,14 @@
         "op": "+",
         "options": [60, 70, 14],
         "answer": 70,
-        "hints": ["Together means add. What is 20 and 40?", "Now add the ones: 8 and 2 make 10. What is 60 and 10?"]
+        "hints": ["Together means add. What is 20 and 40?", "Now add the ones. Do they make a new ten? Put it with the other tens."]
       },
       {
         "type": "choose",
         "say": "A shop had 75 balloons. It sold 28 in the morning and 16 in the afternoon. How many balloons are left?",
         "options": [{"numeral": 31}, {"numeral": 47}, {"numeral": 44}],
         "answer": 0,
-        "hints": ["First find all the balloons sold. What is 28 and 16?", "44 balloons were sold. Take 44 away from 75. What is left?"]
+        "hints": ["The hidden question is about the morning and the afternoon. How many balloons were sold in all?", "With 50 balloons, 12 sold and then 8 sold: 12 and 8 is 20 sold, so 30 are left."]
       },
       {
         "type": "choose",
@@ -136,7 +136,7 @@
         "answer": 1,
         "hints": [
           "The walkers are the children left over. Do you start with all 50?",
-          "First find how many ride. Then what do you do with that number and 50?"
+          "Try small numbers: 10 children, 3 on the bus and 2 in a van. How would you find how many walk?"
         ]
       },
       {

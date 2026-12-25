@@ -85,7 +85,7 @@
         "answer": 24,
         "hints": [
           "What is 2 × 6? 4 groups is double 2 groups.",
-          "2 × 6 is 12. What is 12 and 12?"
+          "For 4 × 8, double 2 × 8. 16 and 16 make 32. Which fact will you double here?"
         ],
         "praise": "You doubled a 2s fact to find a 4s fact."
       },
@@ -99,7 +99,7 @@
         "answer": 48,
         "hints": [
           "8 is double 4. What is 4 × 6?",
-          "4 × 6 is 24. What is double 24?"
+          "For 8 × 5, double 4 × 5. 20 and 20 make 40. Which fact will you double here?"
         ]
       },
       {
@@ -112,7 +112,7 @@
         "answer": 24,
         "hints": [
           "What is 2 × 8? 3 groups is 2 groups and one more group.",
-          "2 × 8 is 16. Count on 8 more from 16."
+          "For 3 × 6: 2 × 6 is 12, and one more 6 makes 18. Try that with 8s."
         ]
       },
       {
@@ -125,7 +125,7 @@
         "answer": 42,
         "hints": [
           "What is 5 × 7? 6 groups is 5 groups and one more group.",
-          "5 × 7 is 35. Count on 7 more from 35."
+          "For 6 × 8: 5 × 8 is 40, and one more 8 makes 48. Try that with 7s."
         ],
         "praise": "You built a 6s fact from a 5s fact and one more group."
       },
@@ -136,7 +136,7 @@
         "answer": 0,
         "hints": [
           "8 is double 4. What do you do to 4 groups of 9 to get 8 groups of 9?",
-          "8 groups of 9 is two sets of 4 groups of 9. Which way makes two sets?"
+          "Try it with small numbers. 4 × 2 is 8, and 8 × 2 is 16. How do you get from 8 to 16?"
         ]
       },
       {
@@ -149,7 +149,7 @@
         "answer": 8,
         "hints": [
           "Count by 4s to 32, and keep track of how many 4s you say.",
-          "4 × 7 is 28. Add one more 4. Do you have 32 now?"
+          "Start from 4 × 5 = 20. Count on by 4s until you reach 32."
         ]
       },
       {
@@ -162,7 +162,7 @@
         "answer": 9,
         "hints": [
           "Start from a fact you know: 6 × 10 is 60. Is that too many or too few?",
-          "60 is one 6 more than 54. Take away one 6 from 10 groups. How many groups are left?"
+          "How far is 60 from 54? Each 6 in that gap is one group to take away."
         ]
       },
       {

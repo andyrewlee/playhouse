@@ -107,7 +107,7 @@
         "answer": 0,
         "hints": [
           "If two parts overlap, some squares get counted twice. Is that OK?",
-          "Every square should be counted exactly once, and no extra space. Which split does that?"
+          "Draw an L and try each split. Is any square counted twice? Is any extra space counted?"
         ]
       },
       {

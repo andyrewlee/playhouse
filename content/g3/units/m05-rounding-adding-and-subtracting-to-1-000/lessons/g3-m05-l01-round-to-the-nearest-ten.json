@@ -97,7 +97,7 @@
         "say": "578 sits between which two tens?",
         "options": [{"text": "570 and 580"}, {"text": "500 and 600"}, {"text": "578 and 588"}],
         "answer": 0,
-        "hints": ["Tens end in 0. Which number ending in 0 comes just before 578?", "578 is 57 tens and 8 ones. What is 57 tens? What is one more ten?"],
+        "hints": ["Tens end in 0. Which number ending in 0 comes just before 578?", "For 463: 460 comes just before it and 470 comes just after. Do the same with 578."],
         "praise": "You found the ten below and the ten above."
       },
       {
@@ -108,7 +108,7 @@
         "step": 1,
         "missing": [575],
         "options": [574, 575, 576],
-        "hints": ["Count the steps from 570 to 580. How many steps is that?", "Halfway means the same number of steps from each end. Take 5 steps from 570."]
+        "hints": ["Count the steps from 570 to 580. How many steps is that?", "Halfway means the same number of steps from each end. Halfway from 20 to 30 is 25."]
       },
       {
         "type": "choose",
@@ -130,14 +130,14 @@
         "say": "Round 415 to the nearest ten.",
         "options": [{"text": "410"}, {"text": "420"}],
         "answer": 1,
-        "hints": ["415 is exactly halfway between 410 and 420. What is our rule for halfway?", "When the ones digit is 5, we round up to the next ten."]
+        "hints": ["415 is exactly halfway between 410 and 420. What is our rule for halfway?", "285 is halfway between 280 and 290, and it rounds to 290."]
       },
       {
         "type": "choose",
         "say": "Round 397 to the nearest ten.",
         "options": [{"text": "390"}, {"text": "300"}, {"text": "400"}],
         "answer": 2,
-        "hints": ["397 is between 390 and the next ten. What ten comes after 390?", "The ones digit is 7, past halfway. So round up to the next ten."],
+        "hints": ["397 is between 390 and the next ten. What ten comes after 390?", "Look at the ones digit. Is it past the halfway point of 5?"],
         "praise": "You rounded across a hundred. 39 tens and 1 more ten is 40 tens."
       },
       {
@@ -154,7 +154,7 @@
         ],
         "hints": [
           "For each number, find its two tens. Is it closer to 340 or 350?",
-          "Look at the ones digit of the numbers in the 340s: 0 to 4 round down, 5 to 9 round up."
+          "The halfway point is 345. Is each number before it, on it or past it?"
         ]
       },
       {

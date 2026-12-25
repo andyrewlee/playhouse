@@ -86,7 +86,7 @@
         "op": "+",
         "options": [575, 675, 175],
         "answer": 675,
-        "hints": ["Add the hundreds first: 400 and 200. Then add the rest.", "400 and 200 is 600. 25 and 50 is 75. What is 600 and 75?"]
+        "hints": ["Add the hundreds first: 400 and 200. Then add the rest.", "Then what do 25 and 50 make? Put that with the hundreds."]
       },
       {
         "type": "equation",
@@ -96,7 +96,7 @@
         "op": "-",
         "options": [27, 37, 113],
         "answer": 27,
-        "hints": ["Count up from 43 to 70. How far is it from 43 to 50?", "43 to 50 is 7, and 50 to 70 is 20. Add those."]
+        "hints": ["Count up from 43 to 70. How far is it from 43 to 50?", "Then how far is it from 50 to 70? Put both hops together."]
       },
       {
         "type": "equation",
@@ -106,7 +106,7 @@
         "op": "×",
         "options": [9, 18, 21],
         "answer": 18,
-        "hints": ["There are 6 equal groups of 3 liters. Count by 3s, once for each jug.", "3, 6, 9, 12, 15... what comes next for the 6th jug?"]
+        "hints": ["There are 6 equal groups of 3 liters. Count by 3s, once for each jug.", "Put up a finger for each jug as you count by 3s. Stop at the last jug."]
       },
       {
         "type": "equation",
@@ -125,7 +125,7 @@
         "answer": 0,
         "hints": [
           "Is Max putting liters together, taking some away, or sharing them equally?",
-          "Sharing a total equally into groups is division. Which equation divides?"
+          "12 liters poured equally into 4 coolers is 12 ÷ 4. Say Max's story the same way."
         ]
       },
       {
@@ -137,7 +137,7 @@
         "unknown": "b",
         "options": [7, 5, 30],
         "answer": 7,
-        "hints": ["5 bags of the same mass make 35 kilograms. 5 times what number is 35?", "Count by 5s: 5, 10, 15, 20, 25, 30, 35. How many 5s did you count?"]
+        "hints": ["5 bags of the same mass make 35 kilograms. 5 times what number is 35?", "Count by 5s until you reach 35. How many 5s did you say?"]
       },
       {
         "type": "equation",
@@ -147,7 +147,7 @@
         "op": "-",
         "options": [350, 450, 1250],
         "answer": 350,
-        "hints": ["Take away the hundreds first: 800 take away 400.", "800 take away 400 is 400. Now take away the last 50."]
+        "hints": ["Take away the hundreds first: 800 take away 400.", "450 is 400 and 50. Take away the 50 that is left too."]
       },
       {
         "type": "choose",
@@ -156,7 +156,7 @@
         "answer": 0,
         "hints": [
           "Is water being added or taken away?",
-          "7 and 5 more is 12. The story is about liters of water. Which answer keeps that unit?"
+          "Find how many liters there are now. Then check the unit: do we measure water here by how heavy it is, or by how much space it fills?"
         ],
         "praise": "You solved it and kept the story's unit."
       },
