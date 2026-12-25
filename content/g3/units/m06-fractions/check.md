@@ -5,7 +5,7 @@
 Do the check after lesson 6, on a day when your child is rested. It takes about 30 minutes, one-on-one, and works well split over two days (items 1 to 8, then items 9 to 16).
 
 - Call it a game: "Let's see everything you can do with fractions now."
-- Have on the table: the fraction strips, a ruler with centimeters, a few blank paper strips, crayons, paper and a pencil. Before you start, draw these number lines with 0 and 1 about 24 centimeters apart: one from 0 to 1 in eighths with no labels, one from 0 to 1 in thirds with no labels, one from 0 to 2 in fourths, and the thirds and sixths lines from lesson 3.
+- Have on the table: the fraction strips, two blank sixths strips to shade for item 16, a ruler with centimeters, a few blank paper strips, crayons, paper and a pencil. Before you start, draw these number lines with 0 and 1 about 24 centimeters apart: one from 0 to 1 in eighths with no labels, one from 0 to 1 in thirds with no labels, one from 0 to 2 in fourths (on two sheets taped end to end), and the thirds and sixths lines from lesson 3.
 - Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping. Your child may use the strips or draw for any item unless the item says otherwise.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer with no reason when one is asked) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; a reason about the size or number of parts tells you more than the answer alone.
@@ -19,7 +19,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 3. **Same denominator (3.NF.A.3.d).** "3/6 __ 5/6. Write >, = or <. Why?" **Answer:** <; same size parts, 3 is fewer parts than 5
 4. **Make an equivalent fraction (3.NF.A.3.b).** "1/2 = ?/8. Show me why." **Answer:** 4; 4 eighths end where 1 half ends
 5. **Read a shaded fraction (3.NF.A.1).** Draw a rectangle in 4 equal parts with 3 shaded. "What fraction is shaded? What does each number mean?" **Answer:** 3/4; 4 equal parts in the whole, 3 of them shaded
-6. **Whole numbers as fractions (3.NF.A.3.c).** "Write 6 as a fraction. What fraction of eighths equals 1 whole?" **Answer:** 6/1; 8/8
+6. **Whole numbers as fractions (3.NF.A.3.c).** "Write 6 as a fraction. What fraction of eighths equals 1 whole?" **Answer:** 6/1 (or another fraction equal to 6, such as 12/2); 8/8
 7. **Mark off lengths (3.NF.A.2.b).** On the unlabeled eighths line: "Start at 0 and mark off 5 lengths of 1/8. Where do you land?" **Answer:** 5/8, at the fifth mark after 0
 8. **Same point (3.NF.A.3.a).** On the thirds and sixths lines: "Which sixth is at the same point as 2/3? What does that tell you?" **Answer:** 4/6; they are equivalent
 9. **Same numerator (3.NF.A.3.d).** "2/3 __ 2/8. Write >, = or <. Why?" **Answer:** >; thirds are bigger parts than eighths

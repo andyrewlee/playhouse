@@ -45,7 +45,7 @@
     {
       "id": "g3-m04-check-05",
       "prompt": "Say: 'Omar had some marbles. He got 3 bags with 7 marbles in each bag. Now he has 30 marbles. Write one equation with a letter for the marbles he had at first, then solve it.'",
-      "lookFor": "m + 3 × 7 = 30, and m = 9, because 3 × 7 = 21 and 9 + 21 = 30.",
+      "lookFor": "m + 3 × 7 = 30, and m = 9, because 3 × 7 = 21 and 9 + 21 = 30. An equation such as 30 - 3 × 7 = m is right too.",
       "ifNotYet": "Revisit g3-m04-l03. Play Back-Seat Riddles for a week, writing an equation with a letter each round, then ask again.",
       "standards": ["3.OA.D.8"],
       "lessons": ["g3-m04-l03"]

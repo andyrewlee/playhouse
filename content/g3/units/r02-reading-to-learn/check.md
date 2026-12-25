@@ -64,7 +64,7 @@ Warm-weather penguins face dangers, too. People catch many of the small fish tha
 
 ### The check map
 
-Draw the bottom half of a world map: the tip of South America on the left, the southern tip of Africa in the middle and Australia on the right, with Antarctica as a big white shape across the bottom. Draw a dashed line across the top labeled "equator". Put a dot on the equator just west of South America labeled "Galápagos penguins", a dot on the tip of Africa labeled "African penguins", and a dot on Antarctica labeled "emperor penguins". Caption: "Some penguins live on the ice of Antarctica, and some live where it is warm."
+Draw the bottom half of a world map: South America on the left, the southern half of Africa in the middle and Australia on the right, with Antarctica as a big white shape across the bottom. Draw a dashed line across the top labeled "equator". Put a dot on the equator just west of South America labeled "Galápagos penguins", a dot on the tip of Africa labeled "African penguins", and a dot on Antarctica labeled "emperor penguins". Caption: "Some penguins live on the ice of Antarctica, and some live where it is warm."
 
 ### The check poem: The Garden Hose
 
@@ -108,7 +108,7 @@ until Dad laughed and yelled, "Okay, stop!"
 
 ### Mixed items
 
-M1. (RI.3.5 and RI.3.4) "Find the word colony. Which feature tells you what it means? Then use the words around it to tell me why emperor penguins in a colony can stay warmer than one penguin alone." **Answer:** The glossary or the sidebar: a group of penguins that live and nest together. A colony can huddle, crowding together and taking turns in the warm middle. Watch for: does your child use a feature to find the word, then the clues in the words?
+M1. (RI.3.5 and RI.3.4) "Find the word colony. Which feature tells you what it means? Then use the part Staying Warm to tell me why emperor penguins in a colony can stay warmer than one penguin alone." **Answer:** The glossary or the sidebar: a group of penguins that live and nest together. A colony can huddle, crowding together and taking turns in the warm middle. Watch for: does your child use a feature to find what the word means, then the text to explain why?
 
 M2. (RI.3.7 and RI.3.9) Show the map. "Use the map to explain why the two penguin texts make such different important points." **Answer:** Emperor penguins live in Antarctica, far from the equator, and Galápagos penguins live right on the equator, so one text is about staying warm in the cold and the other about staying cool in the heat. Watch for: does your child connect the places on the map to each text's main point?
 

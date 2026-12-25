@@ -18,7 +18,7 @@ Do the check after lesson 7, on a day when your child is rested. It takes about 
 2. **Even and odd sums (3.OA.D.9).** "Without adding, is 35 + 47 even or odd? How do you know?" **Answer:** even; odd plus odd is even
 3. **Two steps, all four operations (3.OA.D.8).** "Grace buys 6 packs of batteries with 4 in each pack. She uses 7. How many are left? Which operation did you use for each step?" **Answer:** 17; multiply 6 × 4 = 24, then subtract 24 - 7 = 17
 4. **Doubling pattern (3.OA.D.9).** "What is 4 × 8? Use 2 × 8 to explain." **Answer:** 32; 2 × 8 = 16, and 4 × 8 is double that
-5. **A letter for the unknown (3.OA.D.8).** "Omar had some marbles. He got 3 bags with 7 marbles in each bag. Now he has 30. Write one equation with a letter, then solve it." **Answer:** m + 3 × 7 = 30, m = 9
+5. **A letter for the unknown (3.OA.D.8).** "Omar had some marbles. He got 3 bags with 7 marbles in each bag. Now he has 30. Write one equation with a letter, then solve it." **Answer:** m + 3 × 7 = 30 (or 30 - 3 × 7 = m), m = 9
 6. **Explain why (3.OA.D.9).** "Why is 4 times any number always even? Show me with 4 × 7." **Answer:** 4 × 7 is 2 × 7 and 2 × 7 again, two equal halves, so everything pairs up; 28 is even
 7. **Estimate and check (3.OA.D.8).** Write 68 - 24 + 19. "Estimate by rounding to the nearest ten, then solve it exactly. Does your answer make sense?" **Answer:** estimate 70 - 20 + 20 = 70; exact 63; yes, it is close
 8. **Same-sum pattern (3.OA.D.9).** Point to 7 + 5 = 12 in the addition table. "Name two other facts with a sum of 12. Why do they all make 12?" **Answer:** such as 6 + 6 and 8 + 4; one number goes up 1 and the other goes down 1

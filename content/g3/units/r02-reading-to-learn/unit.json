@@ -121,7 +121,7 @@
     {
       "id": "g3-r02-check-13",
       "prompt": "Ask: 'In Penguins in Warm Places, why are African penguins in danger? Tell me the cause and the effect.'",
-      "lookFor": "Cause: people catch many of the small fish African penguins eat. Effect: the penguins have less food, and their numbers have dropped, so they are endangered. Your child uses because, so or as a result.",
+      "lookFor": "Cause: people catch many of the small fish African penguins eat. Effect: the penguins have less food, and their numbers have dropped, so they are critically endangered. Your child uses because, so or as a result.",
       "ifNotYet": "Revisit g3-r02-l03. Make a cause and effect chain of cards for a news story or science fact, and say because or so at each link. Then redo this standard's items on a new day.",
       "standards": ["RI.3.3"],
       "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
@@ -228,8 +228,8 @@
     },
     {
       "id": "g3-r02-check-m1",
-      "prompt": "Ask: 'Find the word colony on the page. Which feature tells you what it means? Then use the words around it to tell me why emperor penguins in a colony can stay warmer than one penguin alone.'",
-      "lookFor": "The glossary or the Fast Facts sidebar: a group of penguins that live together. A colony can huddle, crowding closely together and taking turns in the warm middle. Watch for: does your child use a text feature to find the word and then the clues in the text to explain it?",
+      "prompt": "Ask: 'Find the word colony on the page. Which feature tells you what it means? Then use the part Staying Warm to tell me why emperor penguins in a colony can stay warmer than one penguin alone.'",
+      "lookFor": "The glossary or the Fast Facts sidebar: a group of penguins that live together. A colony can huddle, crowding closely together and taking turns in the warm middle. Watch for: does your child use a text feature to find what the word means and then the text to explain why?",
       "ifNotYet": "Revisit g3-r02-l05 and g3-r02-l06. In any information book, find a new word with the glossary or index, then read the sentences around it for more clues. Play this for about a week, then try the mixed item again on a new day.",
       "standards": ["RI.3.5", "RI.3.4"],
       "lessons": ["g3-r02-l05", "g3-r02-l06"]

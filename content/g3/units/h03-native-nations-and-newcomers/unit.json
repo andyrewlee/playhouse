@@ -13,7 +13,7 @@
     {
       "id": "g3-h03-check-01",
       "prompt": "Say: 'A visitor sees smoke above the Klamath River and wants to call for help. What would you tell them about what the Karuk and Yurok might be doing, and why it matters to them?'",
-      "lookFor": "They may be lighting a careful fire to clear brush and grow straight hazel shoots, better acorns or grass. Links it to baskets, food or passing on what they know.",
+      "lookFor": "They may be lighting a careful fire to clear brush and grow straight hazel shoots, better acorns or grass. Links it to baskets, food or passing on what they know. (It's still right to ask an adult to check on any smoke.)",
       "ifNotYet": "Revisit g3-h03-l01. Bend the two twigs again and retell the story from the bush to the basket.",
       "standards": ["D2.Geo.4.3-5"],
       "lessons": ["g3-h03-l01"]

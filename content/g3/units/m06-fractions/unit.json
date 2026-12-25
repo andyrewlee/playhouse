@@ -53,7 +53,7 @@
     {
       "id": "g3-m06-check-06",
       "prompt": "Say: 'Write 6 as a fraction. Then tell me what fraction of eighths equals 1 whole.'",
-      "lookFor": "6/1 (6 wholes, each in 1 part), and 8/8.",
+      "lookFor": "6/1 (6 wholes, each in 1 part), and 8/8. Another fraction equal to 6, such as 12/2, is right too.",
       "ifNotYet": "Revisit g3-m06-l05. Play Plate Wholes from that lesson for a week, writing each count of wholes with 1 on the bottom, then ask again.",
       "standards": ["3.NF.A.3.c"],
       "lessons": ["g3-m06-l05"]

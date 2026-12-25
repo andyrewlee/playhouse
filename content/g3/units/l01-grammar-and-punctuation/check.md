@@ -9,7 +9,7 @@
 - Wait about five seconds before helping. If your child is stuck, give one light hint, note it, and move on cheerfully.
 - Don't say "wrong". After each answer, say "Thank you" or "Nice thinking" and go on.
 - Play the items in the order below, which mixes the skills. If your child gets tired, stop and finish another day; the results still count.
-- Mark each item on the record sheet: **Got it** (right with no help), **Almost** (right after one hint) or **Not yet**. Each standard has at least two items; two "Got it" items mean secure. Any "Not yet" tells you which lesson to revisit, and the unit file lists a game to play for about a week before you check that standard again.
+- Mark each item on the record sheet: **Got it** (right with no help), **Almost** (right after one hint) or **Not yet**. Each standard has at least two items; two "Got it" items mean secure. Any "Not yet" tells you which lesson to revisit, and that item's "if not yet" note gives a game to play for about a week before you check that standard again.
 
 ## The check
 
@@ -24,7 +24,7 @@
 9. Write these titles with no capitals and ask your child to fix them: 'the secret of the old barn' and 'a pirate in my bathtub'. **Answer:** The Secret of the Old Barn; A Pirate in My Bathtub. (L.3.2.a)
 10. Say: 'Here is how someone might say it out loud: Um, so we're gonna, like, go to the park 'cause it's sunny. Write it the way it would look in a book.' **Answer:** We are going to go to the park because it is sunny. Contractions such as we're and it's are fine; um, so, like, gonna and 'cause are gone. (L.3.3.b)
 11. Say: 'Write three or four words for each: the ball belongs to the puppy; the toys belong to the puppies; the coats belong to the men.' **Answer:** the puppy's ball; the puppies' toys; the men's coats. (L.3.2.d)
-12. Write: 'My sister and I is late. The puppy chased their tail.' Ask your child to fix the verb in the first sentence and the pronoun in the second. **Answer:** My sister and I are late. The puppy chased its tail. (L.3.1.f)
+12. Write: 'My sister and I is late. The puppy chased their tail.' Ask your child to fix the verb in the first sentence and the pronoun in the second. **Answer:** My sister and I are late. The puppy chased its tail (his or her is right too). (L.3.1.f)
 13. Write this sentence with no commas and ask your child to add them: 'We drove from Tampa Florida to Atlanta Georgia.' **Answer:** We drove from Tampa, Florida, to Atlanta, Georgia. A comma between each city and state is the key; the comma after Florida is a bonus. (L.3.2.b)
 14. Write three sentences: 'The cat slept.' 'The cat slept, and the dog played.' 'The cat slept while the dog played.' Ask: 'Which is simple, which is compound and which is complex? How do you know?' **Answer:** simple; compound (two sentences joined by and); complex (while the dog played can't stand alone). (L.3.1.i)
 15. Write: 'The dog ate the food.' Say: 'Change one or two words to make the sentence funny or exciting. Tell me why you chose them.' **Answer:** A stronger verb or more exact noun or adjective, such as The hungry dog gobbled the spaghetti, and a reason that names the effect. (L.3.3.a)

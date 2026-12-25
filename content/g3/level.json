@@ -404,7 +404,7 @@
       "id": "g3-ready-43",
       "prompt": "'You water the garden for 6 minutes every day. How many minutes is that in a week? On Sunday you start at 6:45. What time do you finish?'",
       "lookFor": "7 × 6 = 42 minutes in a week. 6:51.",
-      "ifNotYet": "If the multiplying was hard, go back to unit M03, lesson 6; if the clock was, unit M07, lesson 2. Time one everyday job with a clock for a week and add up the minutes.",
+      "ifNotYet": "If the multiplying was hard, go back to unit M03, lesson 6; if the clock was, unit M07, lesson 3. Time one everyday job with a clock for a week and add up the minutes.",
       "standards": [
         "3.MD.A.1",
         "3.OA.A.3"
@@ -715,8 +715,8 @@
     },
     {
       "id": "g3-ready-77",
-      "prompt": "'Find the word pollination in Honeybees at Work. Read it part by part. What smaller word is inside it? What does pollination mean?'",
-      "lookFor": "pol-li-na-tion (4 parts). Pollen. Moving pollen from one flower to another of the same kind so the flower can make seeds.",
+      "prompt": "'Find the word pollination in Honeybees at Work. Read it part by part. Which shorter word on the page is it made from? What does pollination mean?'",
+      "lookFor": "pol-li-na-tion (4 parts). Pollen (the spelling changes a little). Moving pollen from one flower to another of the same kind so the flower can make seeds.",
       "ifNotYet": "Go back to unit F01, lesson 4 (Reading long words part by part) and unit R02, lesson 5 (Working out science words). Look for a smaller word you know inside each new long word.",
       "standards": [
         "RF.3.3.c",
@@ -959,8 +959,8 @@
     },
     {
       "id": "g3-ready-103",
-      "prompt": "'Tell me in whole sentences: What did the traveler put in the pot first? Why did the bees fan their wings?' Then: 'Can you tell me more about that?'",
-      "lookFor": "Answers in complete sentences ('The traveler put a smooth gray stone in the pot.') and adds a detail when asked.",
+      "prompt": "'Tell me in whole sentences: What did the traveler drop into the pot to start the soup? Why did the bees fan their wings?' Then: 'Can you tell me more about that?'",
+      "lookFor": "Answers in complete sentences ('The traveler dropped a smooth gray stone into the pot.') and adds a detail when asked.",
       "ifNotYet": "Go back to unit W03, lesson 6 (Giving a report in complete sentences). When your child answers with one word, say 'Tell me in a whole sentence' and model one.",
       "standards": [
         "SL.3.6"
@@ -1032,7 +1032,7 @@
     {
       "id": "g3-ready-111",
       "prompt": "'Join each pair into one sentence with and, but, so, because or when. It rained. We stayed inside. Pip was tired. She kept digging. The bell rang. We ran outside.'",
-      "lookFor": "It rained, so we stayed inside (or We stayed inside because it rained). Pip was tired, but she kept digging. When the bell rang, we ran outside.",
+      "lookFor": "It rained, so we stayed inside (or We stayed inside because it rained). Pip was tired, but she kept digging. When the bell rang, we ran outside. Any other joining word that makes sense is right too.",
       "ifNotYet": "Go back to unit L01, lesson 5 (Conjunctions and simple, compound and complex sentences). Write two short sentences on strips and choose a joining word card to put between them.",
       "standards": [
         "L.3.1.h"
@@ -1244,7 +1244,7 @@
       "id": "g3-ready-134",
       "prompt": "Read this aloud once while your child listens: 'The garden club has 4 rows of tomato plants with 6 plants in each row. Then they plant 9 more.' 'What numbers did you hear? How many tomato plants are there now?'",
       "lookFor": "Remembers 4 rows, 6 in each and 9 more. 4 × 6 = 24 and 24 + 9 = 33 plants.",
-      "ifNotYet": "Go back to unit W03, lesson 5 and unit M04, lesson 1. Read story problems aloud and have your child retell them before solving.",
+      "ifNotYet": "Go back to unit W03, lesson 5 and unit M04, lesson 2. Read story problems aloud and have your child retell them before solving.",
       "standards": [
         "SL.3.2",
         "3.OA.D.8"

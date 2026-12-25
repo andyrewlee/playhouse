@@ -44,8 +44,8 @@
     },
     {
       "id": "g3-m09-check-05",
-      "prompt": "Cover the outline of a shape with 10 paper squares, edge to edge. Say: 'What is the area of this shape?' Then slide one square on top of another, leaving a gap. Say: 'I still count 10 squares. Is counting these squares still a true way to find the area?'",
-      "lookFor": "'10 square units' at first. Then 'The shape's area didn't change, but now the count is wrong, because there is a gap and an overlap.'",
+      "prompt": "Draw the outline of a rectangle 2 inches by 5 inches and cover it with 10 paper squares, edge to edge. Say: 'What is the area of this shape?' Then slide one square on top of another, leaving a gap. Say: 'I still count 10 squares. Is counting these squares still a true way to find the area?'",
+      "lookFor": "'10 square units' (or 10 square inches) at first. Then 'No. The shape's area is still 10, but the squares don't cover it now. There is a gap and an overlap, so you can't trust the count.'",
       "ifNotYet": "Revisit g3-m09-l01. Play the gap and overlap game from its Step 5 for a few minutes a day for a week, then ask again on a new day.",
       "standards": ["3.MD.C.5.b"],
       "lessons": ["g3-m09-l01"]
@@ -77,7 +77,7 @@
     {
       "id": "g3-m09-check-09",
       "prompt": "Give your child centimeter grid paper. Say: 'Color one square centimeter. Then draw a shape that is not a rectangle with an area of 7 square centimeters.'",
-      "lookFor": "One grid square colored and called a unit square, and a shape of exactly 7 grid squares joined along full sides that is not a rectangle.",
+      "lookFor": "One grid square colored, and a shape of exactly 7 grid squares joined along full sides that is not a rectangle.",
       "ifNotYet": "Revisit g3-m09-l01. Play Same Area, New Shape for a week with 5, 6 and 7 squares, then ask again on a new day.",
       "standards": ["3.MD.C.5.a", "3.MD.C.5.b"],
       "lessons": ["g3-m09-l01"]

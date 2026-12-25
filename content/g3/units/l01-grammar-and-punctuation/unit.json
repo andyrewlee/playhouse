@@ -112,7 +112,7 @@
     {
       "id": "g3-l01-check-12",
       "prompt": "Write: 'My sister and I is late. The puppy chased their tail.' Ask your child to fix the verb in the first sentence and the pronoun in the second.",
-      "lookFor": "My sister and I are late. The puppy chased its tail.",
+      "lookFor": "My sister and I are late. The puppy chased its tail (his or her is right too).",
       "ifNotYet": "Revisit g3-l01-l03. Play Agreement detective with three sentences a day for about a week, then redo this standard's items on a new day.",
       "standards": ["L.3.1.f"],
       "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",

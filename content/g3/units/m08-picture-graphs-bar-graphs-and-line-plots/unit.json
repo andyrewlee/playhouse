@@ -44,7 +44,7 @@
     },
     {
       "id": "g3-m08-check-05",
-      "prompt": "Give your child graph paper and this table: Monday 15, Tuesday 40, Wednesday 25, Thursday 30 minutes of reading. Say: 'Draw a bar graph with a scale that counts by 5s or 10s. Then tell me how many more minutes were read on Tuesday than on Monday.'",
+      "prompt": "Give your child graph paper and this table: Monday 15, Tuesday 40, Wednesday 25, Thursday 30 minutes of reading. Say: 'Draw a bar graph with a title, labels and a scale that counts by 5s or 10s. Then tell me how many more minutes were read on Tuesday than on Monday.'",
       "lookFor": "A scale from 0 in equal steps, a title, labels and bars at the right heights, and 25 more minutes on Tuesday (40 - 15).",
       "ifNotYet": "Revisit g3-m08-l03. Play Guess My Bar for a week, using scales that count by 5s and 10s, then ask again on a new day.",
       "standards": ["3.MD.B.3"],
