@@ -83,7 +83,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Do this game after the Day 1 lesson. Your child picks the opening that fits a formal reader, sorts formal from informal style, picks feedback about purpose and audience, sorts revising from editing, and fixes a shift in verb voice and a shift in mood.",
     "screens": [
       {
@@ -185,6 +185,21 @@
         "hints": [
           "Is the first half a command or a piece of advice?",
           "Which rewrite uses the same kind of sentence twice?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "\"Priya told Leah that her essay had won.\" It was Leah's essay. Which version can't be misread?",
+        "options": [
+          {"text": "Priya told Leah that the essay she wrote had won."},
+          {"text": "Priya told Leah about it, and her essay had won."},
+          {"text": "Priya told Leah, \"My essay has won!\""},
+          {"text": "Priya told Leah, \"Your essay has won!\""}
+        ],
+        "answer": 3,
+        "hints": [
+          "In each version, whose essay is it? Could a reader think of the other girl?",
+          "What would Priya say out loud, if the essay is Leah's?"
         ]
       },
       {

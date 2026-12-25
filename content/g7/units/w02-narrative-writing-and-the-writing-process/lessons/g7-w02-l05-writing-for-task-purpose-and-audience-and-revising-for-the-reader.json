@@ -48,9 +48,9 @@
     },
     {
       "id": "g7-w02-l05-c3",
-      "prompt": "Write this on paper and hand it over: 'last summer me and my cousin built a treehouse in her backyard. Hammering nails all afternoon, the sun burned our necks. it was a hot sticky day but we finished the floor. does anyone want lemonade called my aunt we raced to the porch.' Say: 'Edit it with the checklist, one pass at a time.'",
-      "lookFor": "'Last summer, my cousin and I built a treehouse in her backyard. As we hammered nails all afternoon, the sun burned our necks. It was a hot, sticky day, but we finished the floor. \"Does anyone want lemonade?\" called my aunt. We raced to the porch.' Capitals on Last, It, Does and We; my cousin and I; the misplaced modifier fixed (the sun wasn't hammering); a comma between hot and sticky and before but; quotation marks and a question mark for the dialogue; the run-on split.",
-      "ifNotYet": "Tell your child how many mistakes are hiding (about ten). Do one pass at a time together with the ruler under each line, and for the second sentence ask 'Who was hammering? Is that who the sentence says?'",
+      "prompt": "Write this on paper and hand it over: 'last summer me and my cousin built a treehouse in her backyard. Hammering nails all afternoon, the sun burned our necks. it was a hot sticky day but we finish the floor. does anyone want lemonade called my aunt we raced to the porch.' Say: 'Edit it with the checklist, one pass at a time.'",
+      "lookFor": "'Last summer, my cousin and I built a treehouse in her backyard. As we hammered nails all afternoon, the sun burned our necks. It was a hot, sticky day, but we finished the floor. \"Does anyone want lemonade?\" called my aunt. We raced to the porch.' Capitals on Last, It, Does and We; my cousin and I; the misplaced modifier fixed (the sun wasn't hammering); a comma between hot and sticky and before but; finish changed to finished, to match the rest; quotation marks and a question mark for the dialogue; the run-on split.",
+      "ifNotYet": "Tell your child how many mistakes are hiding (about eleven). Do one pass at a time together with the ruler under each line, and for the second sentence ask 'Who was hammering? Is that who the sentence says?'",
       "standards": ["W.7.5"],
       "milestone": "Edits for capitals, usage, modifiers, punctuation and spelling one pass at a time."
     }
@@ -77,7 +77,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Your child matches openings with their readers, picks the comment that helps a writer most, sorts revising from editing and picks the fix for a misplaced modifier.",
     "screens": [
       {
@@ -171,6 +171,36 @@
         "hints": [
           "Will the writer be there when the next person reads it?",
           "What is missing from the page?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A story is told in the past. Which sentence slips into another time? (A) We climbed the dark stairs. (B) The door was already open. (C) Rosa grabs my arm. (D) Nobody breathed.",
+        "options": [
+          {"text": "A"},
+          {"text": "B"},
+          {"text": "C"},
+          {"text": "D"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Find the verb in each one. Did it happen then, or is it happening now?",
+          "Put \"yesterday\" in front of each sentence. Which one sounds wrong?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "\"When Ana hugged her aunt, she was crying.\" The writer means that Ana was crying. Which version can't be misread?",
+        "options": [
+          {"text": "Ana was crying when she hugged her aunt."},
+          {"text": "She was crying when Ana hugged her aunt."},
+          {"text": "When Ana hugged her aunt, she was crying hard."},
+          {"text": "Ana hugged her aunt, and she was crying."}
+        ],
+        "answer": 0,
+        "hints": [
+          "For each version, ask who \"she\" could be. Could it be the aunt?",
+          "Which version names Ana right beside the crying?"
         ]
       },
       {"type": "done", "say": "You revised like a writer who knows exactly who they're writing for.", "offscreen": "Tell a grown-up who your unit story is for and one change you made because of that reader."}

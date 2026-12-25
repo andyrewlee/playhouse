@@ -14,7 +14,7 @@ About 10 minutes.
 
 - Collect three real pieces of writing from the house: a text message on a phone, a recipe card or the back of a food box, and a school newsletter, a bill or a letter.
 - Make a TAPS card on an index card: Task, Audience, Purpose, Style, and a last line, "When my reader finishes, I want them to ___."
-- Make an editing checklist on an index card with six passes: capitals and names; complete sentences; verbs (same tense, no shifts in voice or mood); dialogue punctuation; commas; spelling.
+- Make an editing checklist on an index card with six passes: capitals and names; complete sentences, with a clear answer to "who?" for every he, she, it and they; verbs (same tense, no shifts in voice or mood); dialogue punctuation; commas; spelling.
 - Ask a writing partner (a sibling, a cousin, a friend or you) to listen to the unit story.
 - The unit story draft, scissors, tape, sticky notes in three colors, two colored pencils and a ruler.
 

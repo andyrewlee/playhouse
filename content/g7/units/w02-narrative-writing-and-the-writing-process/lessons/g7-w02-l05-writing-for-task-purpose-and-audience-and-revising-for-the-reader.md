@@ -13,7 +13,7 @@ Grade 7 turns the revising question around: not "Is my writing good?" but "Is it
 About 10 minutes.
 
 - A TAP card: an index card with lines for Task, Audience, Purpose, Style and What my reader should feel or know at the end.
-- An editing checklist on a second card: 1. Capitals. 2. Usage (I and me, its and it's). 3. Sentences (run-ons, fragments, modifiers next to what they describe). 4. Punctuation (end marks, commas, quotation marks, apostrophes). 5. Spelling.
+- An editing checklist on a second card: 1. Capitals. 2. Usage (I and me, its and it's, one tense all the way, and a clear answer to "who?" for every he, she, it and they). 3. Sentences (run-ons, fragments, modifiers next to what they describe). 4. Punctuation (end marks, commas, quotation marks, apostrophes). 5. Spelling.
 - Praise, Question and Polish sticky notes in three colors, three of each.
 - A jar of writing jobs on slips: "an incident report for a summer camp director", "a story for a six-year-old", "an email to a coach asking to move practice", "a scary story for a sleepover", "a speech for a grandparent's birthday".
 - The unit story draft, two colored pencils, a ruler, lined paper and a pencil, and a writing partner for Step 4 if you can: a sibling, a cousin, a friend or you.
@@ -74,11 +74,11 @@ About 10 minutes.
 
 ### Step 6. Edit: five passes with a ruler (8 min)
 
-**Do:** With the second colored pencil and a ruler under each line, your child edits this paragraph, one checklist pass at a time: "last saturday me and my friend volunteered at the riverside food pantry. Stacked on the shelves, our manager showed us the cans. it was a long tiring day but we packed eighty boxes. who wants pizza asked the manager we all cheered." Then they do the same for one page of their story.
+**Do:** With the second colored pencil and a ruler under each line, your child edits this paragraph, one checklist pass at a time: "last saturday me and my friend volunteered at the riverside food pantry. Stacked on the shelves, our manager showed us the cans. it was a long tiring day but we pack eighty boxes. who wants pizza asked the manager we all cheered." Then they do the same for one page of their story.
 
-**Say:** "One pass, one job. In the second sentence, who is stacked on the shelves? Does 'long tiring day' need a comma? Try 'long and tiring'."
+**Say:** "One pass, one job. In the second sentence, who is stacked on the shelves? Is every verb in the same time? Does 'long tiring day' need a comma? Try 'long and tiring'."
 
-**Your child:** Edits to "Last Saturday, my friend and I volunteered at the Riverside Food Pantry. Our manager showed us the cans stacked on the shelves. It was a long, tiring day, but we packed eighty boxes. 'Who wants pizza?' asked the manager. We all cheered." Most miss the modifier at first: the sentence says the manager was stacked on the shelves.
+**Your child:** Edits to "Last Saturday, my friend and I volunteered at the Riverside Food Pantry. Our manager showed us the cans stacked on the shelves. It was a long, tiring day, but we packed eighty boxes. 'Who wants pizza?' asked the manager. We all cheered." Most miss the modifier at first: the sentence says the manager was stacked on the shelves. *Pack* slips into the present; *packed* matches the rest.
 
 ## Day 2: Practice
 
