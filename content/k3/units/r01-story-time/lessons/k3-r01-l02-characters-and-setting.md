@@ -23,13 +23,13 @@ Five minutes. Read Poppy and the Snowy Hill once to yourself. Gather 3 stuffed a
 
 *Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them. Poppy and the Snowy Hill is printed under Read-aloud, near the end of this lesson.*
 
-### Step 1. Hook: which one doesn't belong? (3 min)
+### Step 1. Hook: who could be in a story? (3 min)
 
 **Do:** Line up the 3 stuffed animals and the folded white towel.
 
-> **Say:** "One of these doesn't belong. Which one, and why?"
+> **Say:** "I want to make a story. Who here could talk in it? Who could want something?"
 
-**Your child says or does:** Most children pick the towel: "It's not an animal!" Some pick the biggest toy, or the one without wings. Every reason is fine. Then say: "The animals can be in a story and do things. The towel can't do anything. But it could be where a story happens. Watch."
+**Your child says or does:** They point to the animals, and may make one talk. Some make the towel talk too, for fun. Laugh, then ask, "What else could a white towel be? Could it be a place?" Then say, "The animals are who. The towel can be where. Watch."
 
 ### Step 2. Build: make the snowy hill (3 min)
 

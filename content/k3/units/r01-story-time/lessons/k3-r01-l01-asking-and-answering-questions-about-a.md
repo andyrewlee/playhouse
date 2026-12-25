@@ -185,7 +185,7 @@ Questions happen all week: at the dinner table ask "Who did you play with today?
 ## Questions to ask
 
 - **Warm-up:** Before the bag, ask "Who is sitting next to you? Where are we sitting?" If your child answers who with a person and where with a place, they know the cards already; go quickly.
-- **Ask, don't tell:** At the second dot: "The wind is blowing harder. What will happen to the kite?" After the tree part: "Where is the kite now? How do you know? Show me the words or the picture."
+- **Ask, don't tell:** At the second dot: "The wind is blowing harder. What will happen to the kite?" After the tree part: "Where is the kite now? How do you know? Which words told us?"
 - **If your child is stuck:** Narrow it to two: "Was it Grandma or Ollie?" Then reread the single sentence that holds the answer and ask the same question again, word for word.
 - **When they get it right:** Ask "Why did Ollie use his beak and not his wings?" Then try it at the park: your child asks you one who, what or where question about something they see.
 - **Come back to it:** Two days later at snack time, ask one who and one where question about Poppy without opening the book.

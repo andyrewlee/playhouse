@@ -24,13 +24,13 @@ Ten minutes, the night before. Each of the story's six pages has Words (you read
 
 *Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them. Poppy's Picnic, with its six Words and Picture notes, is under Read-aloud at the end of the lesson.*
 
-### Step 1. Hook: guess how many (3 min)
+### Step 1. Hook: who is in the picture? (3 min)
 
-**Do:** Hold the page 1 sketch face down. Read page 1's words only. After your child guesses, turn the card over.
+**Do:** Hold the page 1 sketch face down. Read page 1's words only. After your child answers, turn the card over.
 
-> **Say:** "Listen to the words. How many characters do you think are in this picture? Hold up that many fingers."
+> **Say:** "Listen to the words. Who did the words tell us about? ... Now let's see who the picture shows."
 
-**Your child says or does:** One finger: "Just Poppy." Then they spot the mouse peeking from behind the basket: "There's a mouse! Two!" If they miss it, point near the basket: "Look back here. What do you see?" Let them be the one to find it.
+**Your child says or does:** "Poppy!" That is right: the words tell only about Poppy. Then they spot the mouse peeking from behind the basket: "There's a mouse!" If they miss it, point near the basket: "Look back here. What do you see?" Let them be the one to find it.
 
 ### Step 2. Peek: words first, then the picture (3 min)
 
