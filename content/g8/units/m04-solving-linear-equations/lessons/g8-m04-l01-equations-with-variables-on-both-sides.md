@@ -28,6 +28,8 @@ About 10 minutes, out of sight of your child.
 
 ## Day 1: Teach
 
+**Only half an hour?** Do Steps 1 to 4. Tomorrow, start with Step 5, and check the answers from Step 4 there.
+
 ### Step 1. Puzzle: what's in one envelope? (4 min)
 
 **Do:** Pull the towel off the table. Tell your child that the two sides hold the same total number of clips and that every envelope holds the same secret amount.

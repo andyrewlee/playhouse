@@ -28,6 +28,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Stack and measure the pennies in Step 2 earlier in the day. Younger children are good at it. Then do Steps 1, 3, 4 and 5 in the quiet.
+
 ### Step 1. Estimate: how tall are 100 pennies? (4 min)
 
 **Do:** Set the mug on the table next to a pile of pennies. Ask the warm-up question and write down the guess.

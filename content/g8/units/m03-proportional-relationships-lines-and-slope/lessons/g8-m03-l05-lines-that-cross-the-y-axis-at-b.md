@@ -28,6 +28,8 @@ About 15 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Pour and measure in Steps 1 and 2 with helpers around, and keep the table of heights. Steps 3, 4 and 5 are the quiet part.
+
 ### Step 1. Catch my mistake: is the water graph proportional? (3 min)
 
 **Do:** Hold up the glass with its 4 centimeters of water and write "height = 1.5 × scoops" on the paper.

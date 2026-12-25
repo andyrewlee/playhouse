@@ -30,6 +30,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Taste and mix in Steps 1 and 2 with anybody who is thirsty. Then keep the quiet for Steps 3, 4 and 5. Step 3 is the one that needs it most.
+
 ### Step 1. Notice and wonder: three cups, one tastes off (4 min)
 
 **Do:** Your child tastes cups A, B and C, then reads the sticky notes.

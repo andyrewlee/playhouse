@@ -27,6 +27,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Do Steps 1 to 4, the fractions. The decimals in Step 5 are 10 minutes, tomorrow, before the practice page.
+
 ### Step 1. Catch it: my confident answer (4 min)
 
 **Do:** Show the card (1/3)x + 2 = 5. Solve it out loud, sure of yourself: "Fractions are annoying, so I'll multiply by 3. x + 2 = 15, so x = 13. Done."

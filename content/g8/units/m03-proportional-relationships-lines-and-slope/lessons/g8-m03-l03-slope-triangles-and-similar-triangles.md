@@ -28,6 +28,8 @@ About 15 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Do Steps 1 to 3, the ramp and the reason. Steps 4 and 5 are 16 minutes, tomorrow. Leave the ramp up if you can.
+
 ### Step 1. Predict: is the ramp steeper at the top? (4 min)
 
 **Do:** Your child looks at the ramp from the side, with their eyes level with the table.

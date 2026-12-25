@@ -28,6 +28,8 @@ About 15 minutes. Make a set of paper tiles from index cards that your child can
 
 ## Day 1: Teach
 
+**Only half an hour?** Do Steps 2, 3 and 4 with the tiles. Step 5, without tiles, comes first tomorrow. Step 1 can be a question over breakfast.
+
 ### Step 1. Odd one out: which expression doesn't belong? (4 min)
 
 **Do:** Show the card with the four expressions.

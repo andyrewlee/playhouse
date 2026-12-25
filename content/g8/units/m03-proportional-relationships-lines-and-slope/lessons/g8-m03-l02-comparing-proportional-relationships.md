@@ -30,6 +30,8 @@ About 15 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Do the timed trips in Step 2 when everybody is about and somebody can hold the stopwatch. The quiet half hour is for Steps 1, 3, 4 and 5.
+
 ### Step 1. Hook: which one doesn't belong? (4 min)
 
 **Do:** Lay out the four hook cards.

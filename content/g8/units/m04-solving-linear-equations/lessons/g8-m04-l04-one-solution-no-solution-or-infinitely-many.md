@@ -18,13 +18,15 @@ About 10 minutes.
 
 ## Questions to ask
 
-- **Warm-up:** "Your cousin is 3 years older than you. Will there ever be a year when you're the same age? How do you know?"
+- **Warm-up:** "Suppose you have a cousin who is 3 years older than you. Will there ever be a year when you're the same age? How do you know?"
 - **Ask, don't tell:** "Before we race, predict: will we land on the same note? Once, never, or every clap?" "When the variable disappears, what is left, and is it true?" "Is 1 = 1 ever false? So which numbers of claps work?" "Can you tell the type just by looking at the x terms and the plain numbers?"
 - **If your child is stuck:** Go back to a table: claps 0 to 4 down the side, each racer's position across. Ask "Do the two columns ever match? Always match?" Then simplify the equation and point to what's left.
 - **When they get it right:** "Prove it by simplifying, then convince me with one number." "Change one number in this equation so it becomes a different type." "What would you say to someone who thinks a linear equation can have exactly two solutions?"
 - **Come back to it:** Two days later, ask "How many solutions does 2(x − 3) + 4 = 2x − 2 have?" (Infinitely many.) Next week, ask "How many solutions does 3(2y + 1) = 6y − 3 have?" (None.)
 
 ## Day 1: Teach
+
+**Only half an hour?** Race in Step 2 while everybody is about. The more racers, the better. Steps 1, 3, 4 and 5 are the quiet half hour.
 
 ### Step 1. Story: will you ever be the same age? (4 min)
 

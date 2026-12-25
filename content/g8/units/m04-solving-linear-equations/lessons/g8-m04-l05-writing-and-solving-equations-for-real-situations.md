@@ -27,6 +27,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Fill the jars in Step 2 with younger helpers dropping the coins in. Then do Steps 3, 4 and 5 in the quiet. Step 1 goes with Step 5.
+
 ### Step 1. Notice and wonder: two bike shop signs (4 min)
 
 **Do:** Show the bike shop card. Write down everything your child says.
