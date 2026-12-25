@@ -83,7 +83,8 @@
       {"type": "show", "say": "A ruler is equal units lined up end to end. Start at 0. Read the number at the end. Say the unit.", "show": [{"text": "start at 0"}, {"text": "read the end"}, {"text": "say the unit"}]},
       {
         "type": "choose",
-        "say": "A crayon starts at 0 on an inch ruler and ends at the 4. How long is the crayon?",
+        "say": "The orange bar shows a crayon on a ruler. How long is the crayon?",
+        "look": {"model": {"kind": "ruler", "unit": "inches", "length": 6, "from": 0, "to": 4, "parts": 1}},
         "options": [{"text": "5 inches"}, {"text": "4 centimeters"}, {"text": "4 inches"}],
         "answer": 2,
         "hints": [
@@ -93,7 +94,8 @@
       },
       {
         "type": "choose",
-        "say": "A spoon starts at the 2 on a ruler and ends at the 8. How long is the spoon?",
+        "say": "The orange bar shows a spoon on a ruler. How long is the spoon?",
+        "look": {"model": {"kind": "ruler", "unit": "inches", "length": 10, "from": 2, "to": 8, "parts": 1}},
         "options": [{"text": "8 inches"}, {"text": "6 inches"}, {"text": "10 inches"}],
         "answer": 1,
         "hints": [
@@ -102,15 +104,13 @@
         ]
       },
       {
-        "type": "equation",
-        "say": "A key starts at the 3-inch mark and ends at the 7-inch mark. How many inches long is the key?",
-        "a": 7,
-        "b": 3,
-        "op": "-",
-        "options": [4, 7, 10],
-        "answer": 4,
+        "type": "choose",
+        "say": "The orange bar shows a key on a ruler. How many inches long is the key?",
+        "look": {"model": {"kind": "ruler", "unit": "inches", "length": 8, "from": 3, "to": 7, "parts": 1}},
+        "options": [{"numeral": 7}, {"numeral": 10}, {"numeral": 4}],
+        "answer": 2,
         "hints": [
-          "The key did not start at 0. Where did it start?",
+          "Look at both ends of the key. Does it start at 0?",
           "Count the spaces from 3 up to 7, or take 3 from 7."
         ]
       },
@@ -126,7 +126,8 @@
       },
       {
         "type": "choose",
-        "say": "A leaf starts at 0 and ends between the 5 and the 6, much closer to the 6. About how long is the leaf, to the nearest inch?",
+        "say": "The orange bar shows a leaf on a ruler. About how long is the leaf, to the nearest inch?",
+        "look": {"model": {"kind": "ruler", "unit": "inches", "length": 8, "from": 0, "to": 5.75, "parts": 4}},
         "options": [{"text": "about 5 inches"}, {"text": "about 6 inches"}, {"text": "about 11 inches"}],
         "answer": 1,
         "hints": [

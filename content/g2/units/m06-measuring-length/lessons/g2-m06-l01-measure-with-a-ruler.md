@@ -91,7 +91,7 @@ Keep a real ruler and a crayon at hand for problems 1, 2 and 9 of the printed pa
 
 **Answer key:** 1. Answers vary; the crayon starts at 0, and the answer has the unit "inches". 2. Answers vary; a bigger number than in problem 1, with the unit "centimeters". 3. 5 inches. 4. About 3 inches. 5. 6 inches. 6. 9 centimeters. 7. The unit: 3 inches, 3 centimeters or 3 of something else. 8. No, it starts at the 4, so it is 5 inches long. 9. The 5-inch line is longer (5 inches is about 13 centimeters). 10. 7 centimeters.
 
-In the app game (about 7 minutes), the screens tell where an object starts and ends on a ruler, and it isn't always at 0. Your child can show each one with a crayon on the real ruler before tapping.
+In the app game (about 7 minutes), an orange bar stands for the object on a ruler, and it doesn't always start at 0. Your child can point to both ends of the bar before tapping.
 
 ## If your child needs more support
 

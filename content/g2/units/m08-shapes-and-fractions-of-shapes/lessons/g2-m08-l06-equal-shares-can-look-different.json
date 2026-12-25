@@ -78,12 +78,14 @@
     "screens": [
       {
         "type": "show",
-        "say": "Equal shares of the same whole can be different shapes. A square cut into 4 small squares and a square cut into 4 triangles are both cut into fourths.",
+        "say": "Equal shares of the same whole can be different shapes. This square is cut into 4 triangles. Cut a square of the same size into 4 small squares, and those are fourths too.",
+        "look": {"model": {"kind": "fraction", "parts": 4, "shaded": 1, "as": "triangles"}},
         "show": {"text": "Same whole, different cuts, still fourths."}
       },
       {
         "type": "choose",
-        "say": "Two same-size crackers are cut into fourths. One is cut into 4 small squares. The other is cut into 4 triangles. Is a triangle the same amount as a small square?",
+        "say": "This cracker is cut into 4 equal triangles. Another cracker of the same size is cut into 4 equal squares. Is one triangle the same amount as one small square?",
+        "look": {"model": {"kind": "fraction", "parts": 4, "shaded": 1, "as": "triangles"}},
         "options": [{"text": "No, they are different shapes"}, {"text": "Yes, each one is a fourth of the same size cracker"}],
         "answer": 1,
         "hints": [
@@ -129,7 +131,8 @@
       },
       {
         "type": "choose",
-        "say": "Ella cut a square into halves from corner to corner. Ty cut the same size square into halves straight down the middle. Whose half is bigger?",
+        "say": "Ella cut this square into halves from corner to corner. Ty cut a square of the same size into halves straight down the middle. Whose half is bigger?",
+        "look": {"model": {"kind": "fraction", "parts": 2, "shaded": 1, "as": "triangles"}},
         "options": [{"text": "Ella's half"}, {"text": "They are the same size"}, {"text": "Ty's half"}],
         "answer": 1,
         "hints": [

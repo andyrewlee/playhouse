@@ -85,7 +85,7 @@ Your child colors the grids on the printed page and writes each answer. Read the
 
 **Answer key:** 1. 16. 2. 4. 3. Any way with 4 shares of 4 small squares each, such as strips, blocks or triangles. 4. 2. 5. Any two colorings with 3 shares of 2 squares each. 6. They are the same size, because both are halves of the same size sandwich. 7. 2. 8. Any two colorings with 2 shares of 4 squares each, such as top and bottom rows, or left and right halves. 9. No. Each is 4 of the 16 small squares (count the halves of squares in pairs), so they are the same amount. 10. No, the pizzas are different sizes, so Arjun's half is bigger.
 
-The app game tells how a whole is split and asks about the shares. Have your child draw each one on grid paper and count the squares in one share before tapping.
+The app game shows or tells how a whole is split and asks about the shares. Have your child draw each one on grid paper and count the squares in one share before tapping.
 
 ## If your child needs more support
 
