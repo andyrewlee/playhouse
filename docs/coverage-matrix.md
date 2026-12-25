@@ -82,11 +82,11 @@ No gaps.
 | RF.K.2.a | Reading: Foundational Skills | 2 | 2 / 1 | 2 / 2 | 10 / 6 | 2 | covered |
 | RF.K.2.b | Reading: Foundational Skills | 1 | 1 / 1 | 1 / 1 | 5 / 3 | 1 | covered |
 | RF.K.2.c | Reading: Foundational Skills | 6 | 6 / 0 | 6 / 7 | 28 / 16 | 6 | covered |
-| RF.K.2.d | Reading: Foundational Skills | 7 | 7 / 3 | 7 / 10 | 31 / 15 | 7 | covered |
+| RF.K.2.d | Reading: Foundational Skills | 7 | 7 / 3 | 7 / 10 | 31 / 16 | 7 | covered |
 | RF.K.2.e | Reading: Foundational Skills | 3 | 3 / 0 | 3 / 4 | 13 / 4 | 3 | covered |
 | RF.K.3.a | Reading: Foundational Skills | 2 | 2 / 4 | 2 / 4 | 12 / 5 | 2 | covered |
-| RF.K.3.b | Reading: Foundational Skills | 21 | 21 / 1 | 21 / 29 | 92 / 20 | 21 | covered |
-| RF.K.3.c | Reading: Foundational Skills | 9 | 9 / 1 | 9 / 11 | 43 / 22 | 9 | covered |
+| RF.K.3.b | Reading: Foundational Skills | 21 | 21 / 1 | 21 / 29 | 92 / 21 | 21 | covered |
+| RF.K.3.c | Reading: Foundational Skills | 9 | 9 / 1 | 9 / 11 | 43 / 24 | 9 | covered |
 | RF.K.3.d | Reading: Foundational Skills | 8 | 8 / 0 | 8 / 10 | 36 / 16 | 8 | covered |
 | RF.K.4 | Reading: Foundational Skills | 10 | 10 / 0 | 10 / 10 | 39 / 21 | 10 | covered |
 | W.K.1 | Writing | 3 | 3 / 0 | 3 / 5 | 13 / 2 | 3 | covered |
@@ -344,14 +344,14 @@ No gaps.
 | RF.1.2.c | Reading: Foundational Skills | 1 | 1 / 0 | 1 / 1 | 3 / 2 | 1 | covered |
 | RF.1.2.d | Reading: Foundational Skills | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
 | RF.1.3.a | Reading: Foundational Skills | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
-| RF.1.3.b | Reading: Foundational Skills | 2 | 2 / 0 | 2 / 1 | 3 / 2 | 2 | covered |
-| RF.1.3.c | Reading: Foundational Skills | 2 | 2 / 0 | 2 / 1 | 5 / 3 | 2 | covered |
+| RF.1.3.b | Reading: Foundational Skills | 2 | 2 / 0 | 2 / 1 | 3 / 3 | 2 | covered |
+| RF.1.3.c | Reading: Foundational Skills | 2 | 2 / 0 | 2 / 1 | 5 / 5 | 2 | covered |
 | RF.1.3.d | Reading: Foundational Skills | 2 | 2 / 0 | 2 / 1 | 3 / 3 | 2 | covered |
 | RF.1.3.e | Reading: Foundational Skills | 1 | 1 / 0 | 1 / 2 | 2 / 3 | 1 | covered |
 | RF.1.3.f | Reading: Foundational Skills | 1 | 1 / 0 | 1 / 2 | 2 / 3 | 1 | covered |
 | RF.1.3.g | Reading: Foundational Skills | 1 | 1 / 0 | 1 / 1 | 2 / 3 | 1 | covered |
 | RF.1.4.a | Reading: Foundational Skills | 3 | 3 / 0 | 3 / 2 | 4 / 3 | 3 | covered |
-| RF.1.4.b | Reading: Foundational Skills | 3 | 3 / 0 | 3 / 2 | 5 / 5 | 3 | covered |
+| RF.1.4.b | Reading: Foundational Skills | 3 | 3 / 0 | 3 / 2 | 5 / 6 | 3 | covered |
 | RF.1.4.c | Reading: Foundational Skills | 2 | 2 / 0 | 2 / 2 | 4 / 5 | 2 | covered |
 | W.1.1 | Writing | 2 | 2 / 0 | 2 / 2 | 4 / 3 | 2 | covered |
 | W.1.2 | Writing | 1 | 1 / 0 | 1 / 2 | 2 / 3 | 1 | covered |
@@ -396,14 +396,14 @@ No gaps.
 | 1.OA.B.3 | Operations and Algebraic Thinking | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
 | 1.OA.B.4 | Operations and Algebraic Thinking | 2 | 2 / 0 | 2 / 1 | 4 / 3 | 2 | covered |
 | 1.OA.C.5 | Operations and Algebraic Thinking | 1 | 1 / 0 | 1 / 1 | 2 / 3 | 1 | covered |
-| 1.OA.C.6 | Operations and Algebraic Thinking | 4 | 4 / 0 | 4 / 2 | 9 / 2 | 4 | covered |
+| 1.OA.C.6 | Operations and Algebraic Thinking | 4 | 4 / 0 | 4 / 2 | 9 / 4 | 4 | covered |
 | 1.OA.D.7 | Operations and Algebraic Thinking | 2 | 2 / 0 | 2 / 2 | 6 / 5 | 2 | covered |
 | 1.OA.D.8 | Operations and Algebraic Thinking | 2 | 2 / 0 | 2 / 2 | 6 / 4 | 2 | covered |
-| 1.NBT.A.1 | Number and Operations in Base Ten | 3 | 3 / 0 | 3 / 1 | 6 / 3 | 3 | covered |
+| 1.NBT.A.1 | Number and Operations in Base Ten | 3 | 3 / 0 | 3 / 1 | 6 / 5 | 3 | covered |
 | 1.NBT.B.2.a | Number and Operations in Base Ten | 3 | 3 / 0 | 3 / 2 | 4 / 2 | 3 | covered |
 | 1.NBT.B.2.b | Number and Operations in Base Ten | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
 | 1.NBT.B.2.c | Number and Operations in Base Ten | 1 | 1 / 0 | 1 / 1 | 2 / 3 | 1 | covered |
-| 1.NBT.B.3 | Number and Operations in Base Ten | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
+| 1.NBT.B.3 | Number and Operations in Base Ten | 1 | 1 / 0 | 1 / 1 | 3 / 5 | 1 | covered |
 | 1.NBT.C.4 | Number and Operations in Base Ten | 4 | 4 / 0 | 4 / 3 | 7 / 5 | 4 | covered |
 | 1.NBT.C.5 | Number and Operations in Base Ten | 1 | 1 / 0 | 1 / 1 | 2 / 4 | 1 | covered |
 | 1.NBT.C.6 | Number and Operations in Base Ten | 2 | 2 / 0 | 2 / 1 | 3 / 3 | 2 | covered |
@@ -451,13 +451,13 @@ No gaps.
 | RI.2.9 | Reading: Informational Text | 1 | 1 / 0 | 1 / 1 | 1 / 2 | 1 | covered |
 | RI.2.10 | Reading: Informational Text | 2 | 2 / 0 | 2 / 1 | 2 / 2 | 2 | covered |
 | RF.2.3.a | Reading: Foundational Skills | 2 | 2 / 0 | 2 / 1 | 4 / 4 | 2 | covered |
-| RF.2.3.b | Reading: Foundational Skills | 3 | 3 / 0 | 3 / 2 | 7 / 5 | 3 | covered |
+| RF.2.3.b | Reading: Foundational Skills | 3 | 3 / 0 | 3 / 2 | 7 / 7 | 3 | covered |
 | RF.2.3.c | Reading: Foundational Skills | 2 | 2 / 0 | 2 / 2 | 4 / 4 | 2 | covered |
 | RF.2.3.d | Reading: Foundational Skills | 4 | 4 / 0 | 4 / 3 | 10 / 6 | 4 | covered |
 | RF.2.3.e | Reading: Foundational Skills | 1 | 1 / 0 | 1 / 2 | 2 / 3 | 1 | covered |
 | RF.2.3.f | Reading: Foundational Skills | 1 | 1 / 0 | 1 / 1 | 2 / 3 | 1 | covered |
 | RF.2.4.a | Reading: Foundational Skills | 3 | 3 / 0 | 3 / 2 | 4 / 3 | 3 | covered |
-| RF.2.4.b | Reading: Foundational Skills | 3 | 3 / 0 | 3 / 2 | 5 / 5 | 3 | covered |
+| RF.2.4.b | Reading: Foundational Skills | 3 | 3 / 0 | 3 / 2 | 5 / 6 | 3 | covered |
 | RF.2.4.c | Reading: Foundational Skills | 2 | 2 / 0 | 2 / 2 | 4 / 5 | 2 | covered |
 | W.2.1 | Writing | 2 | 2 / 0 | 2 / 2 | 4 / 3 | 2 | covered |
 | W.2.2 | Writing | 2 | 2 / 0 | 2 / 2 | 4 / 3 | 2 | covered |
@@ -495,17 +495,17 @@ No gaps.
 | L.2.5.b | Language | 1 | 1 / 0 | 1 / 1 | 2 / 3 | 1 | covered |
 | L.2.6 | Language | 3 | 3 / 0 | 3 / 3 | 3 / 2 | 3 | covered |
 | 2.OA.A.1 | Operations and Algebraic Thinking | 3 | 3 / 0 | 3 / 1 | 9 / 7 | 3 | covered |
-| 2.OA.B.2 | Operations and Algebraic Thinking | 3 | 3 / 0 | 3 / 2 | 8 / 7 | 3 | covered |
+| 2.OA.B.2 | Operations and Algebraic Thinking | 3 | 3 / 0 | 3 / 2 | 8 / 9 | 3 | covered |
 | 2.OA.C.3 | Operations and Algebraic Thinking | 3 | 3 / 0 | 3 / 2 | 7 / 5 | 3 | covered |
 | 2.OA.C.4 | Operations and Algebraic Thinking | 3 | 3 / 0 | 3 / 2 | 6 / 5 | 3 | covered |
 | 2.NBT.A.1.a | Number and Operations in Base Ten | 3 | 3 / 0 | 3 / 1 | 5 / 2 | 3 | covered |
 | 2.NBT.A.1.b | Number and Operations in Base Ten | 1 | 1 / 0 | 1 / 1 | 2 / 3 | 1 | covered |
-| 2.NBT.A.2 | Number and Operations in Base Ten | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
+| 2.NBT.A.2 | Number and Operations in Base Ten | 1 | 1 / 0 | 1 / 1 | 3 / 4 | 1 | covered |
 | 2.NBT.A.3 | Number and Operations in Base Ten | 2 | 2 / 0 | 2 / 2 | 6 / 3 | 2 | covered |
 | 2.NBT.A.4 | Number and Operations in Base Ten | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
-| 2.NBT.B.5 | Number and Operations in Base Ten | 5 | 5 / 0 | 5 / 2 | 10 / 8 | 5 | covered |
+| 2.NBT.B.5 | Number and Operations in Base Ten | 5 | 5 / 0 | 5 / 2 | 10 / 10 | 5 | covered |
 | 2.NBT.B.6 | Number and Operations in Base Ten | 2 | 2 / 0 | 2 / 1 | 4 / 4 | 2 | covered |
-| 2.NBT.B.7 | Number and Operations in Base Ten | 5 | 5 / 0 | 5 / 2 | 10 / 5 | 5 | covered |
+| 2.NBT.B.7 | Number and Operations in Base Ten | 5 | 5 / 0 | 5 / 2 | 10 / 6 | 5 | covered |
 | 2.NBT.B.8 | Number and Operations in Base Ten | 2 | 2 / 0 | 2 / 1 | 5 / 4 | 2 | covered |
 | 2.NBT.B.9 | Number and Operations in Base Ten | 4 | 4 / 0 | 4 / 1 | 8 / 5 | 4 | covered |
 | 2.MD.A.1 | Measurement and Data | 2 | 2 / 0 | 2 / 1 | 6 / 3 | 2 | covered |
@@ -579,8 +579,8 @@ No gaps.
 | W.3.4 | Writing | 1 | 1 / 0 | 1 / 1 | 2 / 3 | 1 | covered |
 | W.3.5 | Writing | 2 | 2 / 0 | 2 / 1 | 4 / 2 | 2 | covered |
 | W.3.6 | Writing | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
-| W.3.7 | Writing | 2 | 2 / 0 | 2 / 1 | 2 / 2 | 2 | covered |
-| W.3.8 | Writing | 2 | 2 / 0 | 2 / 1 | 4 / 3 | 2 | covered |
+| W.3.7 | Writing | 2 | 2 / 0 | 2 / 1 | 2 / 3 | 2 | covered |
+| W.3.8 | Writing | 2 | 2 / 0 | 2 / 1 | 4 / 4 | 2 | covered |
 | W.3.10 | Writing | 3 | 3 / 0 | 3 / 3 | 4 / 5 | 3 | covered |
 | SL.3.1.a | Speaking and Listening | 1 | 1 / 0 | 1 / 1 | 1 / 2 | 1 | covered |
 | SL.3.1.b | Speaking and Listening | 1 | 1 / 0 | 1 / 1 | 1 / 2 | 1 | covered |
@@ -617,38 +617,38 @@ No gaps.
 | L.3.5.b | Language | 1 | 1 / 0 | 1 / 1 | 2 / 2 | 1 | covered |
 | L.3.5.c | Language | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
 | L.3.6 | Language | 2 | 2 / 0 | 2 / 1 | 2 / 2 | 2 | covered |
-| 3.OA.A.1 | Operations and Algebraic Thinking | 3 | 3 / 0 | 3 / 1 | 8 / 6 | 3 | covered |
-| 3.OA.A.2 | Operations and Algebraic Thinking | 4 | 4 / 0 | 4 / 2 | 8 / 5 | 4 | covered |
-| 3.OA.A.3 | Operations and Algebraic Thinking | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
+| 3.OA.A.1 | Operations and Algebraic Thinking | 3 | 3 / 0 | 3 / 1 | 8 / 7 | 3 | covered |
+| 3.OA.A.2 | Operations and Algebraic Thinking | 4 | 4 / 0 | 4 / 2 | 8 / 6 | 4 | covered |
+| 3.OA.A.3 | Operations and Algebraic Thinking | 1 | 1 / 0 | 1 / 1 | 3 / 4 | 1 | covered |
 | 3.OA.A.4 | Operations and Algebraic Thinking | 1 | 1 / 0 | 1 / 2 | 3 / 3 | 1 | covered |
-| 3.OA.B.5 | Operations and Algebraic Thinking | 3 | 3 / 0 | 3 / 2 | 7 / 6 | 3 | covered |
-| 3.OA.B.6 | Operations and Algebraic Thinking | 2 | 2 / 0 | 2 / 2 | 4 / 5 | 2 | covered |
-| 3.OA.C.7 | Operations and Algebraic Thinking | 3 | 3 / 0 | 3 / 1 | 9 / 3 | 3 | covered |
-| 3.OA.D.8 | Operations and Algebraic Thinking | 4 | 4 / 0 | 4 / 2 | 8 / 6 | 4 | covered |
+| 3.OA.B.5 | Operations and Algebraic Thinking | 3 | 3 / 0 | 3 / 2 | 7 / 7 | 3 | covered |
+| 3.OA.B.6 | Operations and Algebraic Thinking | 2 | 2 / 0 | 2 / 2 | 4 / 6 | 2 | covered |
+| 3.OA.C.7 | Operations and Algebraic Thinking | 3 | 3 / 0 | 3 / 1 | 9 / 4 | 3 | covered |
+| 3.OA.D.8 | Operations and Algebraic Thinking | 4 | 4 / 0 | 4 / 2 | 8 / 7 | 4 | covered |
 | 3.OA.D.9 | Operations and Algebraic Thinking | 3 | 3 / 0 | 3 / 1 | 6 / 6 | 3 | covered |
-| 3.NBT.A.1 | Number and Operations in Base Ten | 3 | 3 / 0 | 3 / 2 | 9 / 6 | 3 | covered |
-| 3.NBT.A.2 | Number and Operations in Base Ten | 3 | 3 / 0 | 3 / 2 | 9 / 6 | 3 | covered |
-| 3.NBT.A.3 | Number and Operations in Base Ten | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
+| 3.NBT.A.1 | Number and Operations in Base Ten | 3 | 3 / 0 | 3 / 2 | 9 / 7 | 3 | covered |
+| 3.NBT.A.2 | Number and Operations in Base Ten | 3 | 3 / 0 | 3 / 2 | 9 / 7 | 3 | covered |
+| 3.NBT.A.3 | Number and Operations in Base Ten | 1 | 1 / 0 | 1 / 1 | 3 / 4 | 1 | covered |
 | 3.NF.A.1 | Number and Operations: Fractions | 2 | 2 / 0 | 2 / 1 | 6 / 3 | 2 | covered |
 | 3.NF.A.2.a | Number and Operations: Fractions | 1 | 1 / 0 | 1 / 1 | 2 / 3 | 1 | covered |
-| 3.NF.A.2.b | Number and Operations: Fractions | 2 | 2 / 0 | 2 / 1 | 2 / 2 | 2 | covered |
+| 3.NF.A.2.b | Number and Operations: Fractions | 2 | 2 / 0 | 2 / 1 | 2 / 3 | 2 | covered |
 | 3.NF.A.3.a | Number and Operations: Fractions | 1 | 1 / 0 | 1 / 1 | 1 / 2 | 1 | covered |
 | 3.NF.A.3.b | Number and Operations: Fractions | 1 | 1 / 0 | 1 / 1 | 2 / 2 | 1 | covered |
-| 3.NF.A.3.c | Number and Operations: Fractions | 1 | 1 / 0 | 1 / 2 | 3 / 3 | 1 | covered |
+| 3.NF.A.3.c | Number and Operations: Fractions | 1 | 1 / 0 | 1 / 2 | 3 / 4 | 1 | covered |
 | 3.NF.A.3.d | Number and Operations: Fractions | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
-| 3.MD.A.1 | Measurement and Data | 3 | 3 / 0 | 3 / 2 | 9 / 7 | 3 | covered |
+| 3.MD.A.1 | Measurement and Data | 3 | 3 / 0 | 3 / 2 | 9 / 8 | 3 | covered |
 | 3.MD.A.2 | Measurement and Data | 3 | 3 / 0 | 3 / 2 | 9 / 7 | 3 | covered |
-| 3.MD.B.3 | Measurement and Data | 4 | 4 / 0 | 4 / 3 | 8 / 6 | 4 | covered |
+| 3.MD.B.3 | Measurement and Data | 4 | 4 / 0 | 4 / 3 | 8 / 7 | 4 | covered |
 | 3.MD.B.4 | Measurement and Data | 2 | 2 / 0 | 2 / 2 | 4 / 6 | 2 | covered |
 | 3.MD.C.5.a | Measurement and Data | 1 | 1 / 0 | 1 / 1 | 1 / 2 | 1 | covered |
 | 3.MD.C.5.b | Measurement and Data | 2 | 2 / 0 | 2 / 1 | 3 / 3 | 2 | covered |
 | 3.MD.C.6 | Measurement and Data | 1 | 1 / 0 | 1 / 1 | 3 / 2 | 1 | covered |
 | 3.MD.C.7.a | Measurement and Data | 1 | 1 / 0 | 1 / 1 | 3 / 2 | 1 | covered |
-| 3.MD.C.7.b | Measurement and Data | 1 | 1 / 0 | 1 / 2 | 3 / 3 | 1 | covered |
+| 3.MD.C.7.b | Measurement and Data | 1 | 1 / 0 | 1 / 2 | 3 / 4 | 1 | covered |
 | 3.MD.C.7.c | Measurement and Data | 1 | 1 / 0 | 1 / 1 | 3 / 2 | 1 | covered |
-| 3.MD.C.7.d | Measurement and Data | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
-| 3.MD.D.8 | Measurement and Data | 3 | 3 / 0 | 3 / 1 | 7 / 6 | 3 | covered |
-| 3.G.A.1 | Geometry | 2 | 2 / 0 | 2 / 1 | 4 / 4 | 2 | covered |
+| 3.MD.C.7.d | Measurement and Data | 1 | 1 / 0 | 1 / 1 | 3 / 4 | 1 | covered |
+| 3.MD.D.8 | Measurement and Data | 3 | 3 / 0 | 3 / 1 | 7 / 7 | 3 | covered |
+| 3.G.A.1 | Geometry | 2 | 2 / 0 | 2 / 1 | 4 / 5 | 2 | covered |
 | 3.G.A.2 | Geometry | 1 | 1 / 0 | 1 / 1 | 2 / 3 | 1 | covered |
 
 ## Grade 4 (G4): Common Core Grade 4
@@ -708,9 +708,9 @@ No gaps.
 | W.4.5 | Writing | 2 | 2 / 0 | 2 / 1 | 4 / 2 | 2 | covered |
 | W.4.6 | Writing | 1 | 1 / 0 | 1 / 1 | 2 / 3 | 1 | covered |
 | W.4.7 | Writing | 2 | 2 / 0 | 2 / 1 | 2 / 2 | 2 | covered |
-| W.4.8 | Writing | 2 | 2 / 0 | 2 / 1 | 3 / 3 | 2 | covered |
+| W.4.8 | Writing | 2 | 2 / 0 | 2 / 1 | 3 / 4 | 2 | covered |
 | W.4.9.a | Writing | 1 | 1 / 0 | 1 / 1 | 2 / 2 | 1 | covered |
-| W.4.9.b | Writing | 1 | 1 / 0 | 1 / 1 | 1 / 2 | 1 | covered |
+| W.4.9.b | Writing | 1 | 1 / 0 | 1 / 1 | 1 / 3 | 1 | covered |
 | W.4.10 | Writing | 3 | 3 / 0 | 3 / 3 | 3 / 5 | 3 | covered |
 | SL.4.1.a | Speaking and Listening | 1 | 1 / 0 | 1 / 1 | 1 / 2 | 1 | covered |
 | SL.4.1.b | Speaking and Listening | 1 | 1 / 0 | 1 / 1 | 1 / 2 | 1 | covered |
@@ -743,39 +743,39 @@ No gaps.
 | L.4.5.c | Language | 1 | 1 / 0 | 1 / 1 | 2 / 2 | 1 | covered |
 | L.4.6 | Language | 2 | 2 / 0 | 2 / 2 | 2 / 2 | 2 | covered |
 | 4.OA.A.1 | Operations and Algebraic Thinking | 2 | 2 / 0 | 2 / 2 | 4 / 3 | 2 | covered |
-| 4.OA.A.2 | Operations and Algebraic Thinking | 2 | 2 / 0 | 2 / 2 | 6 / 4 | 2 | covered |
-| 4.OA.A.3 | Operations and Algebraic Thinking | 3 | 3 / 0 | 3 / 1 | 7 / 5 | 3 | covered |
-| 4.OA.B.4 | Operations and Algebraic Thinking | 4 | 4 / 0 | 4 / 2 | 8 / 5 | 4 | covered |
+| 4.OA.A.2 | Operations and Algebraic Thinking | 2 | 2 / 0 | 2 / 2 | 6 / 5 | 2 | covered |
+| 4.OA.A.3 | Operations and Algebraic Thinking | 3 | 3 / 0 | 3 / 1 | 7 / 6 | 3 | covered |
+| 4.OA.B.4 | Operations and Algebraic Thinking | 4 | 4 / 0 | 4 / 2 | 8 / 6 | 4 | covered |
 | 4.OA.C.5 | Operations and Algebraic Thinking | 2 | 2 / 0 | 2 / 1 | 4 / 5 | 2 | covered |
-| 4.NBT.A.1 | Number and Operations in Base Ten | 2 | 2 / 0 | 2 / 1 | 4 / 3 | 2 | covered |
-| 4.NBT.A.2 | Number and Operations in Base Ten | 3 | 3 / 0 | 3 / 1 | 6 / 4 | 3 | covered |
+| 4.NBT.A.1 | Number and Operations in Base Ten | 2 | 2 / 0 | 2 / 1 | 4 / 4 | 2 | covered |
+| 4.NBT.A.2 | Number and Operations in Base Ten | 3 | 3 / 0 | 3 / 1 | 6 / 5 | 3 | covered |
 | 4.NBT.A.3 | Number and Operations in Base Ten | 2 | 2 / 0 | 2 / 1 | 5 / 5 | 2 | covered |
-| 4.NBT.B.4 | Number and Operations in Base Ten | 6 | 6 / 0 | 6 / 4 | 12 / 10 | 6 | covered |
-| 4.NBT.B.5 | Number and Operations in Base Ten | 6 | 6 / 0 | 6 / 3 | 18 / 10 | 6 | covered |
-| 4.NBT.B.6 | Number and Operations in Base Ten | 6 | 6 / 0 | 6 / 3 | 18 / 14 | 6 | covered |
-| 4.NF.A.1 | Number and Operations: Fractions | 2 | 2 / 0 | 2 / 2 | 6 / 7 | 2 | covered |
-| 4.NF.A.2 | Number and Operations: Fractions | 4 | 4 / 0 | 4 / 3 | 12 / 7 | 4 | covered |
+| 4.NBT.B.4 | Number and Operations in Base Ten | 6 | 6 / 0 | 6 / 4 | 12 / 11 | 6 | covered |
+| 4.NBT.B.5 | Number and Operations in Base Ten | 6 | 6 / 0 | 6 / 3 | 18 / 11 | 6 | covered |
+| 4.NBT.B.6 | Number and Operations in Base Ten | 6 | 6 / 0 | 6 / 3 | 18 / 15 | 6 | covered |
+| 4.NF.A.1 | Number and Operations: Fractions | 2 | 2 / 0 | 2 / 2 | 6 / 8 | 2 | covered |
+| 4.NF.A.2 | Number and Operations: Fractions | 4 | 4 / 0 | 4 / 3 | 12 / 8 | 4 | covered |
 | 4.NF.B.3.a | Number and Operations: Fractions | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
 | 4.NF.B.3.b | Number and Operations: Fractions | 2 | 2 / 0 | 2 / 2 | 5 / 3 | 2 | covered |
-| 4.NF.B.3.c | Number and Operations: Fractions | 3 | 3 / 0 | 3 / 1 | 8 / 4 | 3 | covered |
+| 4.NF.B.3.c | Number and Operations: Fractions | 3 | 3 / 0 | 3 / 1 | 8 / 5 | 3 | covered |
 | 4.NF.B.3.d | Number and Operations: Fractions | 1 | 1 / 0 | 1 / 2 | 3 / 4 | 1 | covered |
 | 4.NF.B.4.a | Number and Operations: Fractions | 2 | 2 / 0 | 2 / 2 | 6 / 5 | 2 | covered |
-| 4.NF.B.4.b | Number and Operations: Fractions | 2 | 2 / 0 | 2 / 2 | 6 / 6 | 2 | covered |
-| 4.NF.B.4.c | Number and Operations: Fractions | 2 | 2 / 0 | 2 / 1 | 6 / 5 | 2 | covered |
-| 4.NF.C.5 | Number and Operations: Fractions | 2 | 2 / 0 | 2 / 1 | 6 / 5 | 2 | covered |
-| 4.NF.C.6 | Number and Operations: Fractions | 3 | 3 / 0 | 3 / 2 | 7 / 5 | 3 | covered |
-| 4.NF.C.7 | Number and Operations: Fractions | 2 | 2 / 0 | 2 / 2 | 6 / 4 | 2 | covered |
-| 4.MD.A.1 | Measurement and Data | 3 | 3 / 0 | 3 / 1 | 7 / 3 | 3 | covered |
-| 4.MD.A.2 | Measurement and Data | 2 | 2 / 0 | 2 / 1 | 6 / 3 | 2 | covered |
-| 4.MD.A.3 | Measurement and Data | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
+| 4.NF.B.4.b | Number and Operations: Fractions | 2 | 2 / 0 | 2 / 2 | 6 / 7 | 2 | covered |
+| 4.NF.B.4.c | Number and Operations: Fractions | 2 | 2 / 0 | 2 / 1 | 6 / 6 | 2 | covered |
+| 4.NF.C.5 | Number and Operations: Fractions | 2 | 2 / 0 | 2 / 1 | 6 / 6 | 2 | covered |
+| 4.NF.C.6 | Number and Operations: Fractions | 3 | 3 / 0 | 3 / 2 | 7 / 6 | 3 | covered |
+| 4.NF.C.7 | Number and Operations: Fractions | 2 | 2 / 0 | 2 / 2 | 6 / 5 | 2 | covered |
+| 4.MD.A.1 | Measurement and Data | 3 | 3 / 0 | 3 / 1 | 7 / 4 | 3 | covered |
+| 4.MD.A.2 | Measurement and Data | 2 | 2 / 0 | 2 / 1 | 6 / 4 | 2 | covered |
+| 4.MD.A.3 | Measurement and Data | 1 | 1 / 0 | 1 / 1 | 3 / 4 | 1 | covered |
 | 4.MD.B.4 | Measurement and Data | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
-| 4.MD.C.5.a | Measurement and Data | 2 | 2 / 0 | 2 / 1 | 3 / 2 | 2 | covered |
+| 4.MD.C.5.a | Measurement and Data | 2 | 2 / 0 | 2 / 1 | 3 / 3 | 2 | covered |
 | 4.MD.C.5.b | Measurement and Data | 1 | 1 / 0 | 1 / 1 | 2 / 3 | 1 | covered |
 | 4.MD.C.6 | Measurement and Data | 2 | 2 / 0 | 2 / 1 | 4 / 4 | 2 | covered |
-| 4.MD.C.7 | Measurement and Data | 2 | 2 / 0 | 2 / 1 | 5 / 3 | 2 | covered |
+| 4.MD.C.7 | Measurement and Data | 2 | 2 / 0 | 2 / 1 | 5 / 4 | 2 | covered |
 | 4.G.A.1 | Geometry | 3 | 3 / 0 | 3 / 2 | 6 / 4 | 3 | covered |
-| 4.G.A.2 | Geometry | 2 | 2 / 0 | 2 / 1 | 4 / 5 | 2 | covered |
-| 4.G.A.3 | Geometry | 2 | 2 / 0 | 2 / 2 | 4 / 3 | 2 | covered |
+| 4.G.A.2 | Geometry | 2 | 2 / 0 | 2 / 1 | 4 / 6 | 2 | covered |
+| 4.G.A.3 | Geometry | 2 | 2 / 0 | 2 / 2 | 4 / 4 | 2 | covered |
 
 ## Grade 5 (G5): Common Core Grade 5
 
@@ -834,9 +834,9 @@ No gaps.
 | W.5.5 | Writing | 2 | 2 / 0 | 2 / 1 | 4 / 2 | 2 | covered |
 | W.5.6 | Writing | 1 | 1 / 0 | 1 / 1 | 2 / 3 | 1 | covered |
 | W.5.7 | Writing | 2 | 2 / 0 | 2 / 1 | 2 / 2 | 2 | covered |
-| W.5.8 | Writing | 2 | 2 / 0 | 2 / 1 | 3 / 3 | 2 | covered |
+| W.5.8 | Writing | 2 | 2 / 0 | 2 / 1 | 3 / 4 | 2 | covered |
 | W.5.9.a | Writing | 1 | 1 / 0 | 1 / 1 | 2 / 2 | 1 | covered |
-| W.5.9.b | Writing | 1 | 1 / 0 | 1 / 1 | 1 / 2 | 1 | covered |
+| W.5.9.b | Writing | 1 | 1 / 0 | 1 / 1 | 1 / 3 | 1 | covered |
 | W.5.10 | Writing | 3 | 3 / 0 | 3 / 3 | 3 / 5 | 3 | covered |
 | SL.5.1.a | Speaking and Listening | 1 | 1 / 0 | 1 / 1 | 1 / 2 | 1 | covered |
 | SL.5.1.b | Speaking and Listening | 1 | 1 / 0 | 1 / 1 | 1 / 2 | 1 | covered |
@@ -866,39 +866,39 @@ No gaps.
 | L.5.5.b | Language | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
 | L.5.5.c | Language | 1 | 1 / 0 | 1 / 1 | 3 / 2 | 1 | covered |
 | L.5.6 | Language | 2 | 2 / 0 | 2 / 1 | 4 / 2 | 2 | covered |
-| 5.OA.A.1 | Operations and Algebraic Thinking | 2 | 2 / 0 | 2 / 1 | 4 / 4 | 2 | covered |
-| 5.OA.A.2 | Operations and Algebraic Thinking | 2 | 2 / 0 | 2 / 1 | 4 / 5 | 2 | covered |
+| 5.OA.A.1 | Operations and Algebraic Thinking | 2 | 2 / 0 | 2 / 1 | 4 / 5 | 2 | covered |
+| 5.OA.A.2 | Operations and Algebraic Thinking | 2 | 2 / 0 | 2 / 1 | 4 / 6 | 2 | covered |
 | 5.OA.B.3 | Operations and Algebraic Thinking | 2 | 2 / 0 | 2 / 1 | 4 / 3 | 2 | covered |
-| 5.NBT.A.1 | Number and Operations in Base Ten | 1 | 1 / 0 | 1 / 1 | 2 / 2 | 1 | covered |
+| 5.NBT.A.1 | Number and Operations in Base Ten | 1 | 1 / 0 | 1 / 1 | 2 / 3 | 1 | covered |
 | 5.NBT.A.2 | Number and Operations in Base Ten | 2 | 2 / 0 | 2 / 2 | 4 / 3 | 2 | covered |
 | 5.NBT.A.3.a | Number and Operations in Base Ten | 1 | 1 / 0 | 1 / 1 | 2 / 2 | 1 | covered |
 | 5.NBT.A.3.b | Number and Operations in Base Ten | 1 | 1 / 0 | 1 / 1 | 2 / 3 | 1 | covered |
-| 5.NBT.A.4 | Number and Operations in Base Ten | 1 | 1 / 0 | 1 / 1 | 2 / 2 | 1 | covered |
-| 5.NBT.B.5 | Number and Operations in Base Ten | 3 | 3 / 0 | 3 / 2 | 7 / 6 | 3 | covered |
-| 5.NBT.B.6 | Number and Operations in Base Ten | 3 | 3 / 0 | 3 / 3 | 7 / 6 | 3 | covered |
-| 5.NBT.B.7 | Number and Operations in Base Ten | 6 | 6 / 0 | 6 / 4 | 12 / 10 | 6 | covered |
-| 5.NF.A.1 | Number and Operations: Fractions | 4 | 4 / 0 | 4 / 3 | 12 / 7 | 4 | covered |
-| 5.NF.A.2 | Number and Operations: Fractions | 2 | 2 / 0 | 2 / 2 | 6 / 5 | 2 | covered |
+| 5.NBT.A.4 | Number and Operations in Base Ten | 1 | 1 / 0 | 1 / 1 | 2 / 3 | 1 | covered |
+| 5.NBT.B.5 | Number and Operations in Base Ten | 3 | 3 / 0 | 3 / 2 | 7 / 7 | 3 | covered |
+| 5.NBT.B.6 | Number and Operations in Base Ten | 3 | 3 / 0 | 3 / 3 | 7 / 7 | 3 | covered |
+| 5.NBT.B.7 | Number and Operations in Base Ten | 6 | 6 / 0 | 6 / 4 | 12 / 11 | 6 | covered |
+| 5.NF.A.1 | Number and Operations: Fractions | 4 | 4 / 0 | 4 / 3 | 12 / 8 | 4 | covered |
+| 5.NF.A.2 | Number and Operations: Fractions | 2 | 2 / 0 | 2 / 2 | 6 / 6 | 2 | covered |
 | 5.NF.B.3 | Number and Operations: Fractions | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
 | 5.NF.B.4.a | Number and Operations: Fractions | 2 | 2 / 0 | 2 / 2 | 6 / 4 | 2 | covered |
-| 5.NF.B.4.b | Number and Operations: Fractions | 1 | 1 / 0 | 1 / 1 | 2 / 3 | 1 | covered |
+| 5.NF.B.4.b | Number and Operations: Fractions | 1 | 1 / 0 | 1 / 1 | 2 / 4 | 1 | covered |
 | 5.NF.B.5.a | Number and Operations: Fractions | 1 | 1 / 0 | 1 / 1 | 1 / 3 | 1 | covered |
 | 5.NF.B.5.b | Number and Operations: Fractions | 1 | 1 / 0 | 1 / 1 | 2 / 2 | 1 | covered |
-| 5.NF.B.6 | Number and Operations: Fractions | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
-| 5.NF.B.7.a | Number and Operations: Fractions | 3 | 3 / 0 | 3 / 3 | 7 / 5 | 3 | covered |
-| 5.NF.B.7.b | Number and Operations: Fractions | 3 | 3 / 0 | 3 / 4 | 7 / 6 | 3 | covered |
-| 5.NF.B.7.c | Number and Operations: Fractions | 2 | 2 / 0 | 2 / 2 | 4 / 5 | 2 | covered |
-| 5.MD.A.1 | Measurement and Data | 3 | 3 / 0 | 3 / 2 | 9 / 7 | 3 | covered |
-| 5.MD.B.2 | Measurement and Data | 3 | 3 / 0 | 3 / 2 | 9 / 7 | 3 | covered |
+| 5.NF.B.6 | Number and Operations: Fractions | 1 | 1 / 0 | 1 / 1 | 3 / 4 | 1 | covered |
+| 5.NF.B.7.a | Number and Operations: Fractions | 3 | 3 / 0 | 3 / 3 | 7 / 6 | 3 | covered |
+| 5.NF.B.7.b | Number and Operations: Fractions | 3 | 3 / 0 | 3 / 4 | 7 / 7 | 3 | covered |
+| 5.NF.B.7.c | Number and Operations: Fractions | 2 | 2 / 0 | 2 / 2 | 4 / 6 | 2 | covered |
+| 5.MD.A.1 | Measurement and Data | 3 | 3 / 0 | 3 / 2 | 9 / 8 | 3 | covered |
+| 5.MD.B.2 | Measurement and Data | 3 | 3 / 0 | 3 / 2 | 9 / 8 | 3 | covered |
 | 5.MD.C.3.a | Measurement and Data | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
 | 5.MD.C.3.b | Measurement and Data | 1 | 1 / 0 | 1 / 1 | 3 / 2 | 1 | covered |
 | 5.MD.C.4 | Measurement and Data | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
-| 5.MD.C.5.a | Measurement and Data | 1 | 1 / 0 | 1 / 1 | 3 / 2 | 1 | covered |
-| 5.MD.C.5.b | Measurement and Data | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
+| 5.MD.C.5.a | Measurement and Data | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
+| 5.MD.C.5.b | Measurement and Data | 1 | 1 / 0 | 1 / 1 | 3 / 4 | 1 | covered |
 | 5.MD.C.5.c | Measurement and Data | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
-| 5.G.A.1 | Geometry | 2 | 2 / 0 | 2 / 2 | 6 / 4 | 2 | covered |
-| 5.G.A.2 | Geometry | 2 | 2 / 0 | 2 / 1 | 6 / 4 | 2 | covered |
-| 5.G.B.3 | Geometry | 1 | 1 / 0 | 1 / 1 | 2 / 3 | 1 | covered |
+| 5.G.A.1 | Geometry | 2 | 2 / 0 | 2 / 2 | 6 / 5 | 2 | covered |
+| 5.G.A.2 | Geometry | 2 | 2 / 0 | 2 / 1 | 6 / 5 | 2 | covered |
+| 5.G.B.3 | Geometry | 1 | 1 / 0 | 1 / 1 | 2 / 4 | 1 | covered |
 | 5.G.B.4 | Geometry | 1 | 1 / 0 | 1 / 2 | 3 / 3 | 1 | covered |
 
 ## Grade 6 (G6): Common Core Grade 6
@@ -956,9 +956,9 @@ No gaps.
 | W.6.5 | Writing | 2 | 2 / 0 | 2 / 1 | 4 / 2 | 2 | covered |
 | W.6.6 | Writing | 1 | 1 / 0 | 1 / 1 | 2 / 3 | 1 | covered |
 | W.6.7 | Writing | 1 | 1 / 0 | 1 / 1 | 2 / 2 | 1 | covered |
-| W.6.8 | Writing | 1 | 1 / 0 | 1 / 1 | 2 / 3 | 1 | covered |
+| W.6.8 | Writing | 1 | 1 / 0 | 1 / 1 | 2 / 4 | 1 | covered |
 | W.6.9.a | Writing | 1 | 1 / 0 | 1 / 1 | 2 / 2 | 1 | covered |
-| W.6.9.b | Writing | 1 | 1 / 0 | 1 / 1 | 1 / 2 | 1 | covered |
+| W.6.9.b | Writing | 1 | 1 / 0 | 1 / 1 | 1 / 3 | 1 | covered |
 | W.6.10 | Writing | 3 | 3 / 0 | 3 / 3 | 3 / 5 | 3 | covered |
 | SL.6.1.a | Speaking and Listening | 1 | 1 / 0 | 1 / 1 | 1 / 2 | 1 | covered |
 | SL.6.1.b | Speaking and Listening | 1 | 1 / 0 | 1 / 1 | 1 / 2 | 1 | covered |
@@ -987,46 +987,46 @@ No gaps.
 | L.6.5.c | Language | 1 | 1 / 0 | 1 / 2 | 3 / 3 | 1 | covered |
 | L.6.6 | Language | 1 | 1 / 0 | 1 / 1 | 2 / 2 | 1 | covered |
 | 6.RP.A.1 | Ratios and Proportional Relationships | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
-| 6.RP.A.2 | Ratios and Proportional Relationships | 1 | 1 / 0 | 1 / 2 | 3 / 4 | 1 | covered |
+| 6.RP.A.2 | Ratios and Proportional Relationships | 1 | 1 / 0 | 1 / 2 | 3 / 5 | 1 | covered |
 | 6.RP.A.3.a | Ratios and Proportional Relationships | 2 | 2 / 0 | 2 / 1 | 6 / 5 | 2 | covered |
-| 6.RP.A.3.b | Ratios and Proportional Relationships | 1 | 1 / 0 | 1 / 1 | 3 / 4 | 1 | covered |
-| 6.RP.A.3.c | Ratios and Proportional Relationships | 3 | 3 / 0 | 3 / 2 | 9 / 8 | 3 | covered |
+| 6.RP.A.3.b | Ratios and Proportional Relationships | 1 | 1 / 0 | 1 / 1 | 3 / 5 | 1 | covered |
+| 6.RP.A.3.c | Ratios and Proportional Relationships | 3 | 3 / 0 | 3 / 2 | 9 / 9 | 3 | covered |
 | 6.RP.A.3.d | Ratios and Proportional Relationships | 2 | 2 / 0 | 2 / 2 | 6 / 6 | 2 | covered |
-| 6.NS.A.1 | The Number System | 5 | 5 / 0 | 5 / 3 | 15 / 12 | 5 | covered |
+| 6.NS.A.1 | The Number System | 5 | 5 / 0 | 5 / 3 | 15 / 13 | 5 | covered |
 | 6.NS.B.2 | The Number System | 2 | 2 / 0 | 2 / 2 | 6 / 6 | 2 | covered |
-| 6.NS.B.3 | The Number System | 3 | 3 / 0 | 3 / 3 | 9 / 8 | 3 | covered |
-| 6.NS.B.4 | The Number System | 5 | 5 / 0 | 5 / 4 | 15 / 16 | 5 | covered |
+| 6.NS.B.3 | The Number System | 3 | 3 / 0 | 3 / 3 | 9 / 9 | 3 | covered |
+| 6.NS.B.4 | The Number System | 5 | 5 / 0 | 5 / 4 | 15 / 17 | 5 | covered |
 | 6.NS.C.5 | The Number System | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
-| 6.NS.C.6.a | The Number System | 1 | 1 / 0 | 1 / 1 | 3 / 2 | 1 | covered |
-| 6.NS.C.6.b | The Number System | 2 | 2 / 0 | 2 / 2 | 6 / 6 | 2 | covered |
+| 6.NS.C.6.a | The Number System | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
+| 6.NS.C.6.b | The Number System | 2 | 2 / 0 | 2 / 2 | 6 / 7 | 2 | covered |
 | 6.NS.C.6.c | The Number System | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
 | 6.NS.C.7.a | The Number System | 1 | 1 / 0 | 1 / 1 | 2 / 2 | 1 | covered |
 | 6.NS.C.7.b | The Number System | 1 | 1 / 0 | 1 / 1 | 1 / 3 | 1 | covered |
-| 6.NS.C.7.c | The Number System | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
+| 6.NS.C.7.c | The Number System | 1 | 1 / 0 | 1 / 1 | 3 / 4 | 1 | covered |
 | 6.NS.C.7.d | The Number System | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
-| 6.NS.C.8 | The Number System | 3 | 3 / 0 | 3 / 2 | 9 / 8 | 3 | covered |
-| 6.EE.A.1 | Expressions and Equations | 2 | 2 / 0 | 2 / 1 | 6 / 4 | 2 | covered |
+| 6.NS.C.8 | The Number System | 3 | 3 / 0 | 3 / 2 | 9 / 9 | 3 | covered |
+| 6.EE.A.1 | Expressions and Equations | 2 | 2 / 0 | 2 / 1 | 6 / 5 | 2 | covered |
 | 6.EE.A.2.a | Expressions and Equations | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
 | 6.EE.A.2.b | Expressions and Equations | 1 | 1 / 0 | 1 / 1 | 3 / 2 | 1 | covered |
-| 6.EE.A.2.c | Expressions and Equations | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
+| 6.EE.A.2.c | Expressions and Equations | 1 | 1 / 0 | 1 / 1 | 3 / 4 | 1 | covered |
 | 6.EE.A.3 | Expressions and Equations | 1 | 1 / 0 | 1 / 1 | 2 / 3 | 1 | covered |
 | 6.EE.A.4 | Expressions and Equations | 1 | 1 / 0 | 1 / 1 | 1 / 3 | 1 | covered |
-| 6.EE.B.5 | Expressions and Equations | 2 | 2 / 0 | 2 / 1 | 5 / 4 | 2 | covered |
+| 6.EE.B.5 | Expressions and Equations | 2 | 2 / 0 | 2 / 1 | 5 / 5 | 2 | covered |
 | 6.EE.B.6 | Expressions and Equations | 2 | 2 / 0 | 2 / 1 | 6 / 3 | 2 | covered |
-| 6.EE.B.7 | Expressions and Equations | 3 | 3 / 0 | 3 / 2 | 9 / 7 | 3 | covered |
-| 6.EE.B.8 | Expressions and Equations | 1 | 1 / 0 | 1 / 2 | 3 / 3 | 1 | covered |
-| 6.EE.C.9 | Expressions and Equations | 5 | 5 / 0 | 5 / 4 | 15 / 14 | 5 | covered |
-| 6.G.A.1 | Geometry | 3 | 3 / 0 | 3 / 2 | 6 / 5 | 3 | covered |
+| 6.EE.B.7 | Expressions and Equations | 3 | 3 / 0 | 3 / 2 | 9 / 8 | 3 | covered |
+| 6.EE.B.8 | Expressions and Equations | 1 | 1 / 0 | 1 / 2 | 3 / 4 | 1 | covered |
+| 6.EE.C.9 | Expressions and Equations | 5 | 5 / 0 | 5 / 4 | 15 / 15 | 5 | covered |
+| 6.G.A.1 | Geometry | 3 | 3 / 0 | 3 / 2 | 6 / 6 | 3 | covered |
 | 6.G.A.2 | Geometry | 1 | 1 / 0 | 1 / 2 | 2 / 4 | 1 | covered |
 | 6.G.A.3 | Geometry | 1 | 1 / 0 | 1 / 1 | 2 / 3 | 1 | covered |
 | 6.G.A.4 | Geometry | 1 | 1 / 0 | 1 / 1 | 2 / 4 | 1 | covered |
 | 6.SP.A.1 | Statistics and Probability | 1 | 1 / 0 | 1 / 1 | 2 / 3 | 1 | covered |
 | 6.SP.A.2 | Statistics and Probability | 2 | 2 / 0 | 2 / 1 | 5 / 6 | 2 | covered |
-| 6.SP.A.3 | Statistics and Probability | 2 | 2 / 0 | 2 / 1 | 6 / 5 | 2 | covered |
-| 6.SP.B.4 | Statistics and Probability | 3 | 3 / 0 | 3 / 2 | 7 / 8 | 3 | covered |
+| 6.SP.A.3 | Statistics and Probability | 2 | 2 / 0 | 2 / 1 | 6 / 6 | 2 | covered |
+| 6.SP.B.4 | Statistics and Probability | 3 | 3 / 0 | 3 / 2 | 7 / 9 | 3 | covered |
 | 6.SP.B.5.a | Statistics and Probability | 1 | 1 / 0 | 1 / 1 | 1 / 3 | 1 | covered |
 | 6.SP.B.5.b | Statistics and Probability | 1 | 1 / 0 | 1 / 1 | 1 / 2 | 1 | covered |
-| 6.SP.B.5.c | Statistics and Probability | 3 | 3 / 0 | 3 / 2 | 8 / 6 | 3 | covered |
+| 6.SP.B.5.c | Statistics and Probability | 3 | 3 / 0 | 3 / 2 | 8 / 7 | 3 | covered |
 | 6.SP.B.5.d | Statistics and Probability | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
 | RH.6-8.1 | Reading: Literacy in History/Social Studies | 2 | 2 / 0 | 2 / 1 | 3 / 2 | 2 | covered |
 | RH.6-8.2 | Reading: Literacy in History/Social Studies | 1 | 1 / 0 | 1 / 1 | 1 / 3 | 1 | covered |
@@ -1094,9 +1094,9 @@ No gaps.
 | W.7.5 | Writing | 2 | 2 / 0 | 2 / 1 | 4 / 2 | 2 | covered |
 | W.7.6 | Writing | 1 | 1 / 0 | 1 / 1 | 2 / 3 | 1 | covered |
 | W.7.7 | Writing | 1 | 1 / 0 | 1 / 1 | 2 / 2 | 1 | covered |
-| W.7.8 | Writing | 1 | 1 / 0 | 1 / 1 | 2 / 3 | 1 | covered |
+| W.7.8 | Writing | 1 | 1 / 0 | 1 / 1 | 2 / 4 | 1 | covered |
 | W.7.9.a | Writing | 1 | 1 / 0 | 1 / 1 | 2 / 2 | 1 | covered |
-| W.7.9.b | Writing | 1 | 1 / 0 | 1 / 1 | 1 / 2 | 1 | covered |
+| W.7.9.b | Writing | 1 | 1 / 0 | 1 / 1 | 1 / 3 | 1 | covered |
 | W.7.10 | Writing | 3 | 3 / 0 | 3 / 3 | 3 / 5 | 3 | covered |
 | SL.7.1.a | Speaking and Listening | 1 | 1 / 0 | 1 / 1 | 1 / 2 | 1 | covered |
 | SL.7.1.b | Speaking and Listening | 1 | 1 / 0 | 1 / 1 | 1 / 2 | 1 | covered |
@@ -1121,42 +1121,42 @@ No gaps.
 | L.7.5.b | Language | 1 | 1 / 0 | 1 / 1 | 3 / 2 | 1 | covered |
 | L.7.5.c | Language | 1 | 1 / 0 | 1 / 2 | 3 / 3 | 1 | covered |
 | L.7.6 | Language | 1 | 1 / 0 | 1 / 1 | 2 / 2 | 1 | covered |
-| 7.RP.A.1 | Ratios and Proportional Relationships | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
+| 7.RP.A.1 | Ratios and Proportional Relationships | 1 | 1 / 0 | 1 / 1 | 3 / 4 | 1 | covered |
 | 7.RP.A.2.a | Ratios and Proportional Relationships | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
 | 7.RP.A.2.b | Ratios and Proportional Relationships | 1 | 1 / 0 | 1 / 2 | 3 / 2 | 1 | covered |
-| 7.RP.A.2.c | Ratios and Proportional Relationships | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
+| 7.RP.A.2.c | Ratios and Proportional Relationships | 1 | 1 / 0 | 1 / 1 | 3 / 4 | 1 | covered |
 | 7.RP.A.2.d | Ratios and Proportional Relationships | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
-| 7.RP.A.3 | Ratios and Proportional Relationships | 5 | 5 / 0 | 5 / 4 | 15 / 12 | 5 | covered |
+| 7.RP.A.3 | Ratios and Proportional Relationships | 5 | 5 / 0 | 5 / 4 | 15 / 13 | 5 | covered |
 | 7.NS.A.1.a | The Number System | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
-| 7.NS.A.1.b | The Number System | 2 | 2 / 0 | 2 / 3 | 6 / 5 | 2 | covered |
-| 7.NS.A.1.c | The Number System | 2 | 2 / 0 | 2 / 2 | 6 / 6 | 2 | covered |
+| 7.NS.A.1.b | The Number System | 2 | 2 / 0 | 2 / 3 | 6 / 6 | 2 | covered |
+| 7.NS.A.1.c | The Number System | 2 | 2 / 0 | 2 / 2 | 6 / 7 | 2 | covered |
 | 7.NS.A.1.d | The Number System | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
-| 7.NS.A.2.a | The Number System | 2 | 2 / 0 | 2 / 2 | 6 / 4 | 2 | covered |
+| 7.NS.A.2.a | The Number System | 2 | 2 / 0 | 2 / 2 | 6 / 5 | 2 | covered |
 | 7.NS.A.2.b | The Number System | 1 | 1 / 0 | 1 / 2 | 3 / 3 | 1 | covered |
 | 7.NS.A.2.c | The Number System | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
 | 7.NS.A.2.d | The Number System | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
-| 7.NS.A.3 | The Number System | 1 | 1 / 0 | 1 / 2 | 3 / 3 | 1 | covered |
-| 7.EE.A.1 | Expressions and Equations | 4 | 4 / 0 | 4 / 3 | 11 / 10 | 4 | covered |
-| 7.EE.A.2 | Expressions and Equations | 2 | 2 / 0 | 2 / 1 | 4 / 5 | 2 | covered |
+| 7.NS.A.3 | The Number System | 1 | 1 / 0 | 1 / 2 | 3 / 4 | 1 | covered |
+| 7.EE.A.1 | Expressions and Equations | 4 | 4 / 0 | 4 / 3 | 11 / 11 | 4 | covered |
+| 7.EE.A.2 | Expressions and Equations | 2 | 2 / 0 | 2 / 1 | 4 / 6 | 2 | covered |
 | 7.EE.B.3 | Expressions and Equations | 3 | 3 / 0 | 3 / 2 | 5 / 5 | 3 | covered |
-| 7.EE.B.4.a | Expressions and Equations | 3 | 3 / 0 | 3 / 2 | 9 / 7 | 3 | covered |
-| 7.EE.B.4.b | Expressions and Equations | 2 | 2 / 0 | 2 / 1 | 6 / 7 | 2 | covered |
-| 7.G.A.1 | Geometry | 3 | 3 / 0 | 3 / 3 | 9 / 7 | 3 | covered |
+| 7.EE.B.4.a | Expressions and Equations | 3 | 3 / 0 | 3 / 2 | 9 / 8 | 3 | covered |
+| 7.EE.B.4.b | Expressions and Equations | 2 | 2 / 0 | 2 / 1 | 6 / 8 | 2 | covered |
+| 7.G.A.1 | Geometry | 3 | 3 / 0 | 3 / 3 | 9 / 8 | 3 | covered |
 | 7.G.A.2 | Geometry | 2 | 2 / 0 | 2 / 2 | 6 / 5 | 2 | covered |
 | 7.G.A.3 | Geometry | 1 | 1 / 0 | 1 / 1 | 3 / 4 | 1 | covered |
-| 7.G.B.4 | Geometry | 3 | 3 / 0 | 3 / 2 | 8 / 6 | 3 | covered |
+| 7.G.B.4 | Geometry | 3 | 3 / 0 | 3 / 2 | 8 / 7 | 3 | covered |
 | 7.G.B.5 | Geometry | 2 | 2 / 0 | 2 / 1 | 5 / 5 | 2 | covered |
 | 7.G.B.6 | Geometry | 2 | 2 / 0 | 2 / 2 | 4 / 5 | 2 | covered |
-| 7.SP.A.1 | Statistics and Probability | 2 | 2 / 0 | 2 / 2 | 6 / 4 | 2 | covered |
-| 7.SP.A.2 | Statistics and Probability | 2 | 2 / 0 | 2 / 1 | 6 / 4 | 2 | covered |
+| 7.SP.A.1 | Statistics and Probability | 2 | 2 / 0 | 2 / 2 | 6 / 5 | 2 | covered |
+| 7.SP.A.2 | Statistics and Probability | 2 | 2 / 0 | 2 / 1 | 6 / 5 | 2 | covered |
 | 7.SP.B.3 | Statistics and Probability | 1 | 1 / 0 | 1 / 1 | 3 / 4 | 1 | covered |
 | 7.SP.B.4 | Statistics and Probability | 1 | 1 / 0 | 1 / 2 | 3 / 4 | 1 | covered |
 | 7.SP.C.5 | Statistics and Probability | 1 | 1 / 0 | 1 / 0 | 3 / 3 | 1 | covered |
 | 7.SP.C.6 | Statistics and Probability | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
 | 7.SP.C.7.a | Statistics and Probability | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
 | 7.SP.C.7.b | Statistics and Probability | 1 | 1 / 0 | 1 / 1 | 3 / 2 | 1 | covered |
-| 7.SP.C.8.a | Statistics and Probability | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
-| 7.SP.C.8.b | Statistics and Probability | 1 | 1 / 0 | 1 / 1 | 3 / 2 | 1 | covered |
+| 7.SP.C.8.a | Statistics and Probability | 1 | 1 / 0 | 1 / 1 | 3 / 4 | 1 | covered |
+| 7.SP.C.8.b | Statistics and Probability | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
 | 7.SP.C.8.c | Statistics and Probability | 1 | 1 / 0 | 1 / 1 | 3 / 2 | 1 | covered |
 | RST.6-8.1 | Reading: Literacy in Science and Technical Subjects | 1 | 1 / 0 | 1 / 1 | 1 / 2 | 1 | covered |
 | RST.6-8.2 | Reading: Literacy in Science and Technical Subjects | 1 | 1 / 0 | 1 / 1 | 1 / 3 | 1 | covered |
@@ -1224,9 +1224,9 @@ No gaps.
 | W.8.5 | Writing | 2 | 2 / 0 | 2 / 1 | 4 / 2 | 2 | covered |
 | W.8.6 | Writing | 1 | 1 / 0 | 1 / 1 | 2 / 3 | 1 | covered |
 | W.8.7 | Writing | 1 | 1 / 0 | 1 / 1 | 2 / 2 | 1 | covered |
-| W.8.8 | Writing | 1 | 1 / 0 | 1 / 1 | 2 / 3 | 1 | covered |
+| W.8.8 | Writing | 1 | 1 / 0 | 1 / 1 | 2 / 4 | 1 | covered |
 | W.8.9.a | Writing | 1 | 1 / 0 | 1 / 1 | 2 / 2 | 1 | covered |
-| W.8.9.b | Writing | 1 | 1 / 0 | 1 / 1 | 1 / 2 | 1 | covered |
+| W.8.9.b | Writing | 1 | 1 / 0 | 1 / 1 | 1 / 3 | 1 | covered |
 | W.8.10 | Writing | 3 | 3 / 0 | 3 / 3 | 3 / 5 | 3 | covered |
 | SL.8.1.a | Speaking and Listening | 1 | 1 / 0 | 1 / 1 | 1 / 2 | 1 | covered |
 | SL.8.1.b | Speaking and Listening | 1 | 1 / 0 | 1 / 1 | 1 / 2 | 1 | covered |
@@ -1253,39 +1253,39 @@ No gaps.
 | L.8.5.b | Language | 1 | 1 / 0 | 1 / 1 | 3 / 2 | 1 | covered |
 | L.8.5.c | Language | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
 | L.8.6 | Language | 1 | 1 / 0 | 1 / 1 | 1 / 2 | 1 | covered |
-| 8.NS.A.1 | The Number System | 3 | 3 / 0 | 3 / 2 | 9 / 7 | 3 | covered |
-| 8.NS.A.2 | The Number System | 2 | 2 / 0 | 2 / 1 | 6 / 6 | 2 | covered |
-| 8.EE.A.1 | Expressions and Equations | 2 | 2 / 0 | 2 / 1 | 6 / 4 | 2 | covered |
+| 8.NS.A.1 | The Number System | 3 | 3 / 0 | 3 / 2 | 9 / 8 | 3 | covered |
+| 8.NS.A.2 | The Number System | 2 | 2 / 0 | 2 / 1 | 6 / 7 | 2 | covered |
+| 8.EE.A.1 | Expressions and Equations | 2 | 2 / 0 | 2 / 1 | 6 / 5 | 2 | covered |
 | 8.EE.A.2 | Expressions and Equations | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
 | 8.EE.A.3 | Expressions and Equations | 1 | 1 / 0 | 1 / 1 | 2 / 3 | 1 | covered |
 | 8.EE.A.4 | Expressions and Equations | 2 | 2 / 0 | 2 / 1 | 5 / 4 | 2 | covered |
 | 8.EE.B.5 | Expressions and Equations | 2 | 2 / 0 | 2 / 1 | 6 / 6 | 2 | covered |
-| 8.EE.B.6 | Expressions and Equations | 3 | 3 / 0 | 3 / 2 | 9 / 8 | 3 | covered |
-| 8.EE.C.7.a | Expressions and Equations | 1 | 1 / 0 | 1 / 1 | 3 / 5 | 1 | covered |
-| 8.EE.C.7.b | Expressions and Equations | 4 | 4 / 0 | 4 / 2 | 12 / 9 | 4 | covered |
+| 8.EE.B.6 | Expressions and Equations | 3 | 3 / 0 | 3 / 2 | 9 / 9 | 3 | covered |
+| 8.EE.C.7.a | Expressions and Equations | 1 | 1 / 0 | 1 / 1 | 3 / 6 | 1 | covered |
+| 8.EE.C.7.b | Expressions and Equations | 4 | 4 / 0 | 4 / 2 | 12 / 10 | 4 | covered |
 | 8.EE.C.8.a | Expressions and Equations | 3 | 3 / 0 | 3 / 1 | 5 / 4 | 3 | covered |
-| 8.EE.C.8.b | Expressions and Equations | 4 | 4 / 0 | 4 / 3 | 12 / 6 | 4 | covered |
+| 8.EE.C.8.b | Expressions and Equations | 4 | 4 / 0 | 4 / 3 | 12 / 7 | 4 | covered |
 | 8.EE.C.8.c | Expressions and Equations | 1 | 1 / 0 | 1 / 1 | 3 / 5 | 1 | covered |
 | 8.F.A.1 | Functions | 2 | 2 / 0 | 2 / 2 | 6 / 5 | 2 | covered |
-| 8.F.A.2 | Functions | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
-| 8.F.A.3 | Functions | 2 | 2 / 0 | 2 / 3 | 6 / 6 | 2 | covered |
-| 8.F.B.4 | Functions | 3 | 3 / 0 | 3 / 2 | 9 / 8 | 3 | covered |
+| 8.F.A.2 | Functions | 1 | 1 / 0 | 1 / 1 | 3 / 4 | 1 | covered |
+| 8.F.A.3 | Functions | 2 | 2 / 0 | 2 / 3 | 6 / 7 | 2 | covered |
+| 8.F.B.4 | Functions | 3 | 3 / 0 | 3 / 2 | 9 / 9 | 3 | covered |
 | 8.F.B.5 | Functions | 2 | 2 / 0 | 2 / 2 | 6 / 6 | 2 | covered |
 | 8.G.A.1.a | Geometry | 1 | 1 / 0 | 1 / 2 | 3 / 3 | 1 | covered |
 | 8.G.A.1.b | Geometry | 1 | 1 / 0 | 1 / 1 | 2 / 2 | 1 | covered |
 | 8.G.A.1.c | Geometry | 1 | 1 / 0 | 1 / 1 | 2 / 2 | 1 | covered |
 | 8.G.A.2 | Geometry | 1 | 1 / 0 | 1 / 1 | 3 / 3 | 1 | covered |
-| 8.G.A.3 | Geometry | 3 | 3 / 0 | 3 / 3 | 9 / 6 | 3 | covered |
-| 8.G.A.4 | Geometry | 2 | 2 / 0 | 2 / 2 | 4 / 6 | 2 | covered |
-| 8.G.A.5 | Geometry | 3 | 3 / 0 | 3 / 3 | 6 / 8 | 3 | covered |
+| 8.G.A.3 | Geometry | 3 | 3 / 0 | 3 / 3 | 9 / 7 | 3 | covered |
+| 8.G.A.4 | Geometry | 2 | 2 / 0 | 2 / 2 | 4 / 7 | 2 | covered |
+| 8.G.A.5 | Geometry | 3 | 3 / 0 | 3 / 3 | 6 / 9 | 3 | covered |
 | 8.G.B.6 | Geometry | 2 | 2 / 0 | 2 / 1 | 4 / 5 | 2 | covered |
-| 8.G.B.7 | Geometry | 2 | 2 / 0 | 2 / 2 | 4 / 5 | 2 | covered |
+| 8.G.B.7 | Geometry | 2 | 2 / 0 | 2 / 2 | 4 / 6 | 2 | covered |
 | 8.G.B.8 | Geometry | 1 | 1 / 0 | 1 / 2 | 2 / 5 | 1 | covered |
-| 8.G.C.9 | Geometry | 5 | 5 / 0 | 5 / 4 | 10 / 12 | 5 | covered |
+| 8.G.C.9 | Geometry | 5 | 5 / 0 | 5 / 4 | 10 / 13 | 5 | covered |
 | 8.SP.A.1 | Statistics and Probability | 2 | 2 / 0 | 2 / 1 | 6 / 4 | 2 | covered |
 | 8.SP.A.2 | Statistics and Probability | 1 | 1 / 0 | 1 / 1 | 3 / 4 | 1 | covered |
 | 8.SP.A.3 | Statistics and Probability | 1 | 1 / 0 | 1 / 1 | 3 / 4 | 1 | covered |
-| 8.SP.A.4 | Statistics and Probability | 2 | 2 / 0 | 2 / 1 | 6 / 4 | 2 | covered |
+| 8.SP.A.4 | Statistics and Probability | 2 | 2 / 0 | 2 / 1 | 6 / 5 | 2 | covered |
 | WHST.6-8.1.a | Writing: Literacy in History/Social Studies, Science and Technical Subjects | 1 | 1 / 0 | 1 / 1 | 1 / 2 | 1 | covered |
 | WHST.6-8.1.b | Writing: Literacy in History/Social Studies, Science and Technical Subjects | 1 | 1 / 0 | 1 / 1 | 1 / 3 | 1 | covered |
 | WHST.6-8.1.c | Writing: Literacy in History/Social Studies, Science and Technical Subjects | 1 | 1 / 0 | 1 / 2 | 1 / 2 | 1 | covered |
