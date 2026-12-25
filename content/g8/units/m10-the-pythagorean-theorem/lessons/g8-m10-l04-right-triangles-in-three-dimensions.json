@@ -75,65 +75,82 @@
       {"type": "show", "say": "Inside a box, the diagonal across the bottom and an upright edge make a right triangle. Its hypotenuse is the longest line inside the box.", "show": [{"text": "bottom: d² = l² + w²"}, {"text": "through the box: D² = d² + h²"}, {"text": "D² = l² + w² + h²"}]},
       {
         "type": "choose",
-        "say": "A box is 3 inches long, 4 inches wide and 12 inches tall. How long is the diagonal across the bottom?",
-        "options": [{"text": "7 inches"}, {"text": "5 inches"}, {"text": "12 inches"}],
-        "answer": 1,
+        "say": "A box is 3 inches long, 4 inches wide and 12 inches tall. What is the longest straight line that fits inside it?",
+        "options": [
+          {"text": "5 inches"},
+          {"text": "19 inches"},
+          {"text": "13 inches"},
+          {"text": "about 12.4 inches"}
+        ],
+        "answer": 2,
         "hints": [
-          "The bottom is a 3 by 4 rectangle. Its diagonal is the hypotenuse of a right triangle with which legs?",
-          "Add 3 squared and 4 squared, then take the square root."
+          "Start on the bottom. How long is the line from corner to corner there?",
+          "Which two lines make a square corner with each other: the height and what?"
         ]
       },
       {
         "type": "choose",
-        "say": "The same box has a bottom diagonal of 5 inches and a height of 12 inches. What is the longest straight line that fits inside it?",
-        "options": [{"text": "13 inches"}, {"text": "17 inches"}, {"text": "19 inches"}],
-        "answer": 0,
+        "say": "A 30 cm ruler has to lie straight inside a box that is 20 cm by 15 cm by 10 cm. Which is true?",
+        "options": [
+          {"text": "It fits flat on the bottom."},
+          {"text": "It fits, but only on a slant."},
+          {"text": "It does not fit at all."},
+          {"text": "It fits if you stand it up."}
+        ],
+        "answer": 2,
         "hints": [
-          "The bottom diagonal and the upright edge meet at a square corner. Which line is the hypotenuse?",
-          "Add 5 squared and 12 squared, then take the square root."
+          "How long is the diagonal across the 20 by 15 bottom?",
+          "How long is the line up through the box? Is that enough?"
         ]
       },
       {
-        "type": "equation",
-        "say": "In another box, the bottom diagonal squared is 100 and the height squared is 576. What is the space diagonal squared?",
-        "a": 100,
-        "b": 576,
-        "op": "+",
-        "options": [676, 476, 26],
-        "answer": 676,
+        "type": "order",
+        "say": "Put the steps for finding the height of a square pyramid in order. You know its base side and its slant height.",
+        "items": [
+          {"text": "Draw the line from the top straight down to the center of the base."},
+          {"text": "Draw the line from the center out to the middle of an edge: half the base side."},
+          {"text": "Square the slant height and square the half side."},
+          {"text": "Subtract the squares."},
+          {"text": "Take the square root."}
+        ],
         "hints": [
-          "The bottom diagonal and the height are the legs of the standing right triangle. What do you do with the squares of the legs?",
-          "Add the two squares together."
+          "Which triangle do you need before you can use any squares?",
+          "Is the slant height a leg or the hypotenuse? When does the square root come?"
         ]
       },
       {
         "type": "choose",
         "say": "A square pyramid has a base 10 m on each side and is 12 m tall. How long is the slant height, from the top to the middle of a base edge?",
-        "options": [{"text": "about 15.6 m"}, {"text": "17 m"}, {"text": "13 m"}],
+        "options": [{"text": "about 15.6 m"}, {"text": "17 m"}, {"text": "13 m"}, {"text": "about 10.9 m"}],
         "answer": 2,
         "hints": [
-          "The hidden right triangle goes from the top straight down to the center of the base, then out to the middle of an edge. How far is it from the center to the middle of an edge?",
-          "That bottom leg is half of 10. Add its square to 12 squared, then take the square root."
+          "How far is it from the center of the base to the middle of an edge?",
+          "Is the slant height longer or shorter than the height?"
         ]
       },
       {
         "type": "choose",
-        "say": "A suitcase is 20 inches long, 14 inches wide and 9 inches deep. About how long is the longest straight line inside it?",
-        "options": [{"text": "about 24.4 inches"}, {"text": "43 inches"}, {"text": "about 26.0 inches"}],
-        "answer": 2,
+        "say": "A suitcase is 20 inches by 14 inches by 9 inches. Which of these fit inside it lying straight? Tap every one.",
+        "options": [
+          {"text": "a 24 inch umbrella"},
+          {"text": "a 25.5 inch baton"},
+          {"text": "a 27 inch pole"},
+          {"text": "a 30 inch bat"}
+        ],
+        "answer": [0, 1],
         "hints": [
-          "First find the bottom diagonal squared: 20 squared plus 14 squared. Is that the longest line, or is there one more step?",
-          "Add 9 squared to 596, then take the square root."
+          "What is the longest straight line inside the suitcase?",
+          "What do you get when you add the squares of all three edges? Which two whole numbers is its square root between?"
         ]
       },
       {
         "type": "choose",
-        "say": "A party hat is a cone with a radius of 5 cm and a slant height of 13 cm. How tall is it?",
-        "options": [{"text": "12 cm"}, {"text": "about 13.9 cm"}, {"text": "8 cm"}],
-        "answer": 0,
+        "say": "A party hat is a cone. It is 12 cm tall, and its slant height is 13 cm. How wide is its opening, all the way across?",
+        "options": [{"text": "5 cm"}, {"text": "10 cm"}, {"text": "25 cm"}, {"text": "about 17.7 cm"}],
+        "answer": 1,
         "hints": [
-          "Picture a line from the tip straight down to the center of the base. It makes a right triangle with the radius and the slant height. Which is the hypotenuse?",
-          "The slant height is the hypotenuse, so subtract: 169 − 25."
+          "Which side is the hypotenuse: the height or the slant height?",
+          "Does the triangle give you the way across the opening, or only from the center to the edge?"
         ]
       },
       {

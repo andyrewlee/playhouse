@@ -70,50 +70,52 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "In a right triangle, the two sides that make the square corner are the legs. The longest side, across from the square corner, is the hypotenuse. The squares on the legs add up to the square on the hypotenuse.", "show": [{"text": "legs: a and b"}, {"text": "hypotenuse: c"}, {"text": "a² + b² = c²"}]},
       {
         "type": "choose",
-        "say": "A right triangle has sides of 8, 15 and 17. Which side is the hypotenuse?",
-        "options": [{"text": "17"}, {"text": "15"}, {"text": "8"}],
-        "answer": 0,
+        "say": "A right triangle has sides of 8, 15 and 17. Which statements are true? Tap every one.",
+        "options": [
+          {"text": "The side of 17 is across from the square corner."},
+          {"text": "The squares on the sides of 8 and 15 cover the square on the side of 17."},
+          {"text": "8 + 15 = 17"},
+          {"text": "The square on the side of 15 is the biggest."}
+        ],
+        "answer": [0, 1],
         "hints": [
-          "The hypotenuse sits across from the square corner. Is it the shortest side or the longest side?",
-          "The hypotenuse is always the longest side. Which of the three numbers is the biggest?"
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "The squares on the legs have areas of 36 and 64. What is the area of the square on the hypotenuse?",
-        "a": 36,
-        "b": 64,
-        "op": "+",
-        "options": [100, 28, 10],
-        "answer": 100,
-        "hints": [
-          "The squares on the two legs together match which square?",
-          "Add the areas of the two leg squares."
+          "Which side is the longest? Where does it sit in a right triangle?",
+          "What are the areas of the three squares? Which two make the third?"
         ]
       },
       {
         "type": "choose",
-        "say": "The square on one leg has an area of 9 and the square on the other leg has an area of 16. How long is the hypotenuse?",
-        "options": [{"text": "25"}, {"text": "5"}, {"text": "7"}],
+        "say": "The square on one leg has an area of 36, and the square on the hypotenuse has an area of 100. How long is the other leg?",
+        "options": [{"text": "64"}, {"text": "8"}, {"text": "√136"}, {"text": "4"}],
         "answer": 1,
         "hints": [
-          "First add the two areas. That gives the area of the square on the hypotenuse, not its side.",
-          "The side of a square is the number that times itself makes the area. What number times itself makes 9 + 16?"
+          "Is the missing square bigger or smaller than 100?",
+          "When you know its area, how do you get from the square to its side?"
         ]
       },
       {
         "type": "choose",
-        "say": "On grid paper, a tilted square sits inside a 5 by 5 square. The four corner triangles each have legs of 2 and 3. What is the area of the tilted square?",
-        "options": [{"text": "25"}, {"text": "19"}, {"text": "13"}],
+        "say": "A right triangle on grid paper has legs of 1 and 3. What is the area of the tilted square on its hypotenuse?",
+        "options": [{"text": "4"}, {"text": "16"}, {"text": "10"}, {"text": "100"}],
         "answer": 2,
         "hints": [
-          "What is the area of the whole 5 by 5 square? What is the area of one corner triangle, half of 2 times 3?",
-          "Each corner triangle has an area of 3. Take all four triangles away from the big square."
+          "Is the hypotenuse one of the sides you know?",
+          "How big are the squares on the two legs?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "On grid paper, a tilted square sits snugly inside a 7 by 7 square. The four corner triangles each have legs of 3 and 4. What is the area of the tilted square?",
+        "options": [{"text": "49"}, {"text": "37"}, {"text": "43"}, {"text": "25"}],
+        "answer": 3,
+        "hints": [
+          "How big is the whole 7 by 7 box? How big is one corner triangle?",
+          "How many corner triangles does the box have?"
         ]
       },
       {
@@ -133,12 +135,33 @@
       },
       {
         "type": "choose",
-        "say": "For which triangles is a² + b² = c² always true?",
-        "options": [{"text": "Every triangle"}, {"text": "Right triangles"}, {"text": "Only triangles with whole-number sides"}],
+        "say": "Kim measures 100 right triangles and finds a² + b² = c² each time. Why is that not a proof?",
+        "options": [
+          {"text": "100 is too few. You need at least 1,000."},
+          {"text": "There are always right triangles nobody has checked."},
+          {"text": "A ruler can only measure whole numbers."},
+          {"text": "It is a proof, because it never failed."}
+        ],
         "answer": 1,
         "hints": [
-          "In the proof, the four triangles fit together around a square corner. What kind of triangle has a square corner?",
-          "Try a triangle with sides 4, 5 and 6: 16 + 25 is 41, but 6 × 6 is 36. Does it work for every triangle?"
+          "Could you ever check every right triangle there is?",
+          "What did the four cardboard triangles show without using any numbers?"
+        ]
+      },
+      {
+        "type": "debug",
+        "say": "Max finds the hypotenuse of a right triangle with legs of 5 and 12. Tap the line with the first mistake.",
+        "steps": [
+          {"text": "The legs are 5 and 12, so c is the side across from the square corner."},
+          {"text": "The squares on the legs are 25 and 144."},
+          {"text": "The square on the hypotenuse is 25 + 144 = 169."},
+          {"text": "So the hypotenuse is 169."}
+        ],
+        "wrong": 3,
+        "fix": {"text": "169 is the area of the square. Its side is 13, because 13 × 13 = 169."},
+        "hints": [
+          "Can the third side be longer than walking along the other two?",
+          "Which lines are about areas, and which are about lengths?"
         ]
       },
       {

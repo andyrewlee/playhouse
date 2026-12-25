@@ -67,50 +67,52 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 10,
     "screens": [
       {"type": "show", "say": "To find the hypotenuse, add the squares of the legs and take the square root. To find a leg, take the other leg's square away from the hypotenuse's square, then take the square root.", "show": [{"text": "c = √(a² + b²)"}, {"text": "a = √(c² − b²)"}]},
       {
         "type": "choose",
-        "say": "A right triangle has legs of 9 and 12. How long is the hypotenuse?",
-        "options": [{"text": "21"}, {"text": "√63"}, {"text": "15"}],
+        "say": "A right triangle has two sides of 9 and 12, and they meet at the square corner. How long is the third side?",
+        "options": [{"text": "21"}, {"text": "√63"}, {"text": "15"}, {"text": "225"}],
         "answer": 2,
         "hints": [
-          "Square each leg. What are 9 squared and 12 squared?",
-          "81 + 144 is the hypotenuse squared. What number times itself makes that?"
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "The square on the hypotenuse has an area of 169. The square on a leg has an area of 25. What is the area of the square on the other leg?",
-        "a": 169,
-        "b": 25,
-        "op": "-",
-        "options": [144, 194, 12],
-        "answer": 144,
-        "hints": [
-          "The two leg squares together make the hypotenuse square. Is the missing piece bigger or smaller than 169?",
-          "Take 25 away from 169."
+          "Is the missing side a leg or the hypotenuse?",
+          "Should it be longer or shorter than 12? Longer or shorter than 9 + 12?"
         ]
       },
       {
         "type": "choose",
-        "say": "A right triangle has a hypotenuse of 26 and one leg of 10. How long is the other leg?",
-        "options": [{"text": "28"}, {"text": "24"}, {"text": "16"}],
+        "say": "A right triangle has a hypotenuse of 9 and one leg of 5. How long is the other leg, exactly?",
+        "options": [{"text": "4"}, {"text": "√106"}, {"text": "√56"}, {"text": "56"}],
+        "answer": 2,
+        "hints": [
+          "Do you know c already? So will you add or subtract?",
+          "Do you square before you subtract, or after?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A 26 foot wire runs from the top of a pole to a stake 10 feet from its foot. How tall is the pole?",
+        "options": [
+          {"text": "16 feet"},
+          {"text": "24 feet"},
+          {"text": "about 27.9 feet"},
+          {"text": "36 feet"}
+        ],
         "answer": 1,
         "hints": [
-          "You know the hypotenuse, so subtract the squares. What are 26 squared and 10 squared?",
-          "676 − 100 is the other leg squared. What number times itself makes that?"
+          "Sketch it. Which side is the wire?",
+          "Can the pole be taller than the wire is long?"
         ]
       },
       {
         "type": "choose",
-        "say": "A right triangle has legs of 4 and 7. How long is the hypotenuse, to the nearest tenth?",
-        "options": [{"text": "8.1"}, {"text": "11.0"}, {"text": "5.7"}],
-        "answer": 0,
+        "say": "A right triangle has legs of 4 and 7. Between which two whole numbers is its hypotenuse?",
+        "options": [{"text": "5 and 6"}, {"text": "8 and 9"}, {"text": "11 and 12"}, {"text": "7 and 8"}],
+        "answer": 1,
         "hints": [
-          "16 + 49 is the hypotenuse squared. Between which two perfect squares does it fall?",
-          "The hypotenuse is √65. 8 squared is 64, so √65 is just a little more than 8."
+          "What do the squares of the legs add to?",
+          "Which two perfect squares is that between?"
         ]
       },
       {
@@ -118,18 +120,39 @@
         "say": "Put these lengths in order from shortest to longest.",
         "items": [{"text": "7"}, {"text": "√50"}, {"text": "7.5"}, {"text": "√60"}, {"text": "8"}],
         "hints": [
-          "Square each one so you can compare: 7 squared is 49 and 8 squared is 64. What is 7.5 squared?",
-          "7.5 squared is 56.25. Now put 49, 50, 56.25, 60 and 64 in order."
+          "Which whole numbers is √50 between? And √60?",
+          "What would you get if you squared each one?"
+        ]
+      },
+      {
+        "type": "debug",
+        "say": "Sam finds how high a 10 foot ladder reaches with its foot 6 feet from the wall. Tap the line with the first mistake.",
+        "steps": [
+          {"text": "The ladder is the hypotenuse, so c = 10."},
+          {"text": "The foot is 6 feet out, so one leg is 6."},
+          {"text": "The height squared is 100 + 36 = 136."},
+          {"text": "The height is √136, about 11.7 feet."}
+        ],
+        "wrong": 2,
+        "fix": {"text": "The hypotenuse is known, so subtract: 100 − 36 = 64, and the height is 8 feet."},
+        "hints": [
+          "Look at the last line. Can a 10 foot ladder reach that high?",
+          "Is the missing side a leg or the hypotenuse? What does that tell you to do with the squares?"
         ]
       },
       {
         "type": "choose",
-        "say": "A 10 foot ladder leans against a wall with its foot 6 feet from the wall. How high up the wall does it reach?",
-        "options": [{"text": "4 feet"}, {"text": "about 11.7 feet"}, {"text": "8 feet"}],
-        "answer": 2,
+        "say": "A tent's front is a triangle with sloping sides of 13 feet each and a floor 10 feet wide. How tall is it in the middle?",
+        "options": [
+          {"text": "13 feet"},
+          {"text": "about 8.3 feet"},
+          {"text": "about 16.4 feet"},
+          {"text": "12 feet"}
+        ],
+        "answer": 3,
         "hints": [
-          "Which side of the right triangle is the ladder? Is that the side you know or the side you are looking for?",
-          "The ladder is the hypotenuse, so subtract: 100 − 36. What number times itself makes the difference?"
+          "Draw the pole. Which two right triangles does it make?",
+          "How long is the floor of just one of them?"
         ]
       },
       {

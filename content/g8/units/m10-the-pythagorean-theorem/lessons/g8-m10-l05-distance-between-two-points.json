@@ -67,66 +67,92 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 10,
     "screens": [
       {"type": "show", "say": "To find the distance between two points, draw a right triangle. The across leg is the difference in x. The up leg is the difference in y. The distance is the hypotenuse.", "show": [{"text": "across: x₂ − x₁"}, {"text": "up: y₂ − y₁"}, {"text": "distance² = across² + up²"}]},
       {
         "type": "choose",
-        "say": "Look at the points (1, 2) and (7, 10). How far apart are they across and up?",
-        "options": [{"text": "8 across, 12 up"}, {"text": "6 across, 8 up"}, {"text": "6 across, 12 up"}],
+        "say": "How far apart are the points (−3, 4) and (5, −2) across and up or down?",
+        "options": [
+          {"text": "2 across, 2 down"},
+          {"text": "8 across, 6 down"},
+          {"text": "8 across, 2 down"},
+          {"text": "2 across, 6 down"}
+        ],
         "answer": 1,
         "hints": [
-          "Across means the x-coordinates change. How far is it from x = 1 to x = 7?",
-          "Up means the y-coordinates change. How far is it from y = 2 to y = 10?"
+          "How far is −3 from 0? And 5 from 0?",
+          "How far is it from 4 down to 0, and then on to −2?"
         ]
       },
       {
         "type": "choose",
-        "say": "What is the distance between (1, 2) and (7, 10)?",
-        "options": [{"text": "14"}, {"text": "√14"}, {"text": "10"}],
+        "say": "Point P is (−2, 1). Which points are exactly 5 away from P? Tap every one.",
+        "options": [{"text": "(1, 5)"}, {"text": "(−2, −4)"}, {"text": "(3, 6)"}, {"text": "(2, −4)"}],
+        "answer": [0, 1],
+        "hints": [
+          "For each point, how far across and how far up or down is it from P?",
+          "Which of those pairs makes a triangle with a hypotenuse of 5?"
+        ]
+      },
+      {
+        "type": "debug",
+        "say": "Nia finds the distance from (−4, 3) to (8, −2). Tap the line with the first mistake.",
+        "steps": [
+          {"text": "Across: 8 − 4 = 4."},
+          {"text": "Up or down: 3 − (−2) = 5."},
+          {"text": "Distance squared: 16 + 25 = 41."},
+          {"text": "Distance: √41, about 6.4."}
+        ],
+        "wrong": 0,
+        "fix": {"text": "Across is 8 − (−4) = 12. Then 144 + 25 = 169, and the distance is 13."},
+        "hints": [
+          "Sketch the two points. How far is each one from the y-axis?",
+          "Do the numbers in each line match the points?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "From home at (0, 0), a drone flies straight to (6, 8). A bike goes there on streets that run only across and up. How much longer is the bike's trip?",
+        "options": [{"text": "10 units"}, {"text": "14 units"}, {"text": "4 units"}, {"text": "2 units"}],
         "answer": 2,
         "hints": [
-          "The legs are 6 and 8. What are their squares?",
-          "Add 36 and 64, then take the square root."
+          "How far does the bike go across, and how far up?",
+          "How long is the straight line? What are you comparing?"
         ]
       },
       {
-        "type": "choose",
-        "say": "Look at the points (−4, 3) and (8, −2). What is the horizontal distance between them?",
-        "options": [{"text": "12"}, {"text": "4"}, {"text": "−12"}],
-        "answer": 0,
+        "type": "model",
+        "say": "A triangle has a right angle. Two of its corners are (1, 2) and (9, 8), and the segment between them is the hypotenuse. Its square corner is below (9, 8). Plot all three corners.",
+        "model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 1, "y": 2}, {"x": 9, "y": 8}, {"x": 9, "y": 2}]},
         "hints": [
-          "Count from x = −4 to x = 0, then from 0 to x = 8. Add the two parts.",
-          "You can also subtract: 8 − (−4). A distance is never negative."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "What is the distance between (−4, 3) and (8, −2)?",
-        "options": [{"text": "17"}, {"text": "√119"}, {"text": "13"}],
-        "answer": 2,
-        "hints": [
-          "The horizontal leg is 12. How far is it from y = 3 down to y = −2?",
-          "The legs are 12 and 5. Add 144 and 25, then take the square root."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "What is the distance from the origin (0, 0) to the point (4, 5), to the nearest tenth?",
-        "options": [{"text": "9.0"}, {"text": "6.4"}, {"text": "3.0"}],
-        "answer": 1,
-        "hints": [
-          "The legs are 4 across and 5 up. Should you add the squares or take one away from the other?",
-          "16 + 25 is the distance squared. Between which two perfect squares does it fall?"
+          "If you walk straight across from (1, 2), which number stays the same?",
+          "Where do you stop so that you are right below (9, 8)?"
         ]
       },
       {
         "type": "order",
-        "say": "Put these points in order from closest to the origin to farthest from the origin.",
-        "items": [{"text": "(3, 4)"}, {"text": "(−6, 0)"}, {"text": "(5, −5)"}, {"text": "(0, −8)"}, {"text": "(−6, 8)"}],
+        "say": "Put these points in order from closest to the origin to farthest from it.",
+        "items": [
+          {"text": "(3, 4)"},
+          {"text": "(−6, 0)"},
+          {"text": "(5, −5)"},
+          {"text": "(0, −8)"},
+          {"text": "(−6, 8)"}
+        ],
         "hints": [
-          "Points on an axis are easy: (−6, 0) is 6 away. For the others, add the squares of the coordinates.",
-          "Find each squared distance, such as 5 × 5 + 5 × 5 for (5, −5). A smaller squared distance means closer."
+          "Which points sit on an axis? How far away are those?",
+          "For the others, do you need the square root to compare, or is the square enough?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A point is 13 units from the origin, and its x-coordinate is −5. Where could it be? Tap every one.",
+        "options": [{"text": "(−5, 12)"}, {"text": "(−5, −12)"}, {"text": "(−5, 8)"}, {"text": "(−5, 18)"}],
+        "answer": [0, 1],
+        "hints": [
+          "How long is the across leg? How long is the hypotenuse?",
+          "Which leg is missing? Could the point be below the x-axis too?"
         ]
       },
       {

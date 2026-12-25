@@ -75,73 +75,90 @@
       {"type": "show", "say": "The converse says: if the two shorter sides squared add up to the longest side squared, the triangle has a right angle. If they add up to more, every angle is acute. If they add up to less, one angle is obtuse.", "show": [{"text": "a² + b² = c²: right"}, {"text": "a² + b² > c²: acute"}, {"text": "a² + b² < c²: obtuse"}]},
       {
         "type": "choose",
-        "say": "A triangle has sides of 7, 24 and 25. Is it a right triangle?",
-        "options": [{"text": "No, because 7 + 24 is not 25"}, {"text": "Yes, because 49 + 576 = 625"}, {"text": "Yes, because 25 is the longest side"}],
-        "answer": 1,
+        "say": "A triangle has sides of 25, 7 and 24, in that order. Is it a right triangle?",
+        "options": [
+          {"text": "No, because 625 + 49 is not 576."},
+          {"text": "No, because 7 + 24 is not 25."},
+          {"text": "Yes, because 49 + 576 = 625."},
+          {"text": "Yes, because one side is longer than the others."}
+        ],
+        "answer": 2,
         "hints": [
-          "The test is about squares, not the sides themselves. What is 7 squared? 24 squared?",
-          "Add the squares of the two shorter sides and compare with 25 squared."
+          "Which side is the longest? Does it matter where it is in the list?",
+          "Which two squares should you add, and what should you compare them with?"
         ]
       },
       {
         "type": "sort",
-        "say": "Sort each set of side lengths. Does it make a right triangle?",
-        "bins": [{"text": "right triangle"}, {"text": "not a right triangle"}],
+        "say": "Sort each set of side lengths by the triangle it makes.",
+        "bins": [{"text": "Right"}, {"text": "Acute"}, {"text": "Obtuse"}],
         "items": [
           {"text": "9, 40, 41", "bin": 0},
-          {"text": "6, 8, 10", "bin": 0},
+          {"text": "10, 24, 27", "bin": 2},
+          {"text": "8, 9, 12", "bin": 1},
+          {"text": "4, 6, 8", "bin": 2},
           {"text": "12, 16, 20", "bin": 0},
-          {"text": "4, 6, 8", "bin": 1},
-          {"text": "5, 6, 7", "bin": 1},
-          {"text": "10, 24, 25", "bin": 1}
+          {"text": "1.5, 2, 2.5", "bin": 0},
+          {"text": "5, 6, 7", "bin": 1}
         ],
         "hints": [
-          "For each set, square the two shorter sides and add them. Then square the longest side.",
-          "Only the sets where the two numbers match are right triangles. Check 10, 24, 25 carefully: 100 + 576 is not 625."
+          "Which side is the longest? What is its square?",
+          "Think of the door. If the long side is too long for a square corner, did the door open wider or narrower?"
         ]
       },
       {
         "type": "choose",
-        "say": "A triangle has sides of 5, 6 and 8. What kind of angle is across from the side of 8?",
-        "options": [{"text": "Obtuse: more than 90°"}, {"text": "Right: exactly 90°"}, {"text": "Acute: less than 90°"}],
+        "say": "Two straws of 6 cm and 8 cm are joined at one end. The gap between their other ends is 11 cm. What is the angle between them?",
+        "options": [
+          {"text": "more than 90°"},
+          {"text": "exactly 90°"},
+          {"text": "less than 90°"},
+          {"text": "it can't be known without a protractor"}
+        ],
         "answer": 0,
         "hints": [
-          "Add 5 squared and 6 squared. Then find 8 squared. Which is bigger?",
-          "When the longest side squared is more than the other two squares added, the longest side is stretched open wider than a square corner."
+          "How far apart would the ends be if the corner were square?",
+          "Is 11 more or less than that? What does the door do as its edge moves farther away?"
         ]
       },
       {
         "type": "choose",
-        "say": "A builder marks 6 feet along one wall and 8 feet along the other wall from a corner. The two marks are exactly 10 feet apart. What does that tell the builder?",
-        "options": [{"text": "The corner is less than 90°"}, {"text": "The corner is more than 90°"}, {"text": "The corner is a right angle"}],
+        "say": "A builder marks 6 feet along one wall and 8 feet along the other from a corner. The marks are 9 feet 10 inches apart. What does that show?",
+        "options": [
+          {"text": "The corner is square."},
+          {"text": "The corner is a little more than 90°."},
+          {"text": "The corner is a little less than 90°."},
+          {"text": "The walls are different lengths, so nothing."}
+        ],
         "answer": 2,
         "hints": [
-          "Compare 6 squared plus 8 squared with 10 squared.",
-          "When they are equal, the converse tells you what kind of angle is across from the 10 foot line."
+          "How far apart would the marks be if the corner were square?",
+          "Are these marks closer together or farther apart than that?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which reason explains why the converse is true?",
+        "say": "Which \"turned around\" statements are true? Tap every one.",
         "options": [
-          {"text": "Every statement is still true when you turn it around"},
-          {"text": "A right triangle with legs a and b has hypotenuse c, so it has the same three sides, and three sides make only one triangle"},
-          {"text": "A protractor shows that the angle is 90°"}
+          {"text": "\"If it is a dog, it has four legs\" turned around: if it has four legs, it is a dog."},
+          {"text": "\"If a triangle is right, a² + b² = c²\" turned around: if a² + b² = c², the triangle is right."},
+          {"text": "\"If a shape is a square, it has four right angles\" turned around: if it has four right angles, it is a square."},
+          {"text": "\"If a number is even, 2 divides it\" turned around: if 2 divides it, the number is even."}
         ],
-        "answer": 1,
+        "answer": [1, 3],
         "hints": [
-          "Is every turned-around statement true? Think of 'If it's a dog, it has four legs.'",
-          "A proof works for every triangle without measuring. Which reason builds a second triangle and compares?"
+          "Say each one the other way round. Can you think of anything that breaks it?",
+          "Which shapes have four right angles? Which animals have four legs?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which set of side lengths makes a right triangle?",
-        "options": [{"text": "11, 60, 61"}, {"text": "11, 60, 62"}, {"text": "10, 60, 61"}],
-        "answer": 0,
+        "say": "A triangle has sides of 9 and 12. Which third sides would make it a right triangle? Tap every one.",
+        "options": [{"text": "15"}, {"text": "√63"}, {"text": "21"}, {"text": "√21"}],
+        "answer": [0, 1],
         "hints": [
-          "61 squared is 3,721 and 62 squared is 3,844. What is 60 squared?",
-          "60 squared is 3,600. Which short side squared adds to 3,600 to make exactly 61 squared?"
+          "If the third side is the longest, what must its square be?",
+          "What if 12 is the longest side? What must the third side's square be then?"
         ]
       },
       {
