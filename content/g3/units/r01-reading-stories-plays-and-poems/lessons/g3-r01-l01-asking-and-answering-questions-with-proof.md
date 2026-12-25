@@ -198,7 +198,7 @@ Write two search plans. Plan A: read every sentence from the top until you find 
 
 **You need:** the story, a highlighter, paper to keep score
 
-Take turns. On your turn, say one sentence about the story. It can be true ("Biscuit was snoring") or a sneaky bluff ("Leo found the book"). The other player calls "Proof!" or "Bluff!" If they call Proof, you have 20 seconds to point to the sentence that proves it, and you score a point if you can. If they call Bluff and it really was a bluff, they score; if it was true, you score. Bluffs that are almost true are the hardest to catch, so choose carefully. First to 5 points wins.
+Take turns. On your turn, say one sentence about the story. It can be true ("Biscuit was snoring") or a sneaky bluff ("Leo found the book"). The other player calls "Proof!" or "Bluff!" If they call Proof, you get one try to point to the sentence that proves it, and you score a point if it does. If they call Bluff and it really was a bluff, they score; if it was true, you score. Bluffs that are almost true are the hardest to catch, so choose carefully. First to 5 points wins.
 
 ### Clue Cup (8 min)
 

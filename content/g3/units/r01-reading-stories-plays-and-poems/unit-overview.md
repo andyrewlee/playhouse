@@ -6,6 +6,8 @@ This unit takes your child from understanding a story to thinking about how stor
 
 Every lesson has original stories, a play, poems or new retellings of traditional tales written for it, so no library trip is needed. Your child reads part of each one aloud, which builds toward reading grade 3 stories, plays and poems on their own by the end of the year.
 
+**If reading aloud is hard work for your child,** you read the text. Then they read four or five sentences they choose, after practicing them once. They can say the long answers while you write. The thinking is all still theirs, and slow readers are often very good at it. **If your child reads far beyond this,** let them read the text once alone, go straight to the questions that can be argued about, and try the same questions on their own book.
+
 Plan on two sessions of about 30 minutes for each lesson: day 1 teaches, day 2 practices. The Today page mixes these 7 lessons with the other reading, writing and language lessons, about four English days a week, so expect the unit to stretch over a few months. Keep reading for fun every day too: the questions from these lessons work with any book.
 
 ## Lessons at a glance

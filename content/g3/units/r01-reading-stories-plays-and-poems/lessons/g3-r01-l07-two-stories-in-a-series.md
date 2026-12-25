@@ -159,7 +159,7 @@ Reread both stories; your child reads The Deep Water aloud. Then read each task 
 ## If your child is ready for more
 
 - Your child writes the third Badger and Wren story from practice item 10, keeping the characters' traits the same.
-- Read two Frog and Toad stories by Arnold Lobel and sort their details into the rings.
+- Take two books from a series your child already loves, short or long, and sort their details into the rings. Does the author keep more the same, or change more?
 - Ask "Which of the two lessons is harder to follow in real life? Why?"
 
 ## Computer science twist

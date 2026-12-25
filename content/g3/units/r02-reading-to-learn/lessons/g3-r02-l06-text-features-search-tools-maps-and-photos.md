@@ -10,10 +10,10 @@ More of what your child reads to learn will be built to be searched, not read fr
 
 ## Prep
 
-About 20 minutes, most of it drawing.
+About 8 minutes if you print, and 20 if you don't.
 
-- Copy the web page onto two sheets of paper drawn like a computer screen: a search box and menu across the top, the three headings with their parts, and the Fast Facts sidebar in a box down the right side. Write bold words darker and each hyperlink (and milkweed) underlined in blue.
-- Draw the map on its own sheet, as described below the page. Where the page says Photo, sketch it in a box or write the description, with the caption under it.
+- **Print this lesson's page.** The web page is on the first two sheets and the map is on the fourth, beside problem 6. Your child can box the sidebar and underline the links in blue.
+- **No printer?** Copy the web page onto two sheets, laid out like a computer screen: the search box and menu across the top, the sidebar in a box on the right, bold words darker, links underlined in blue. Draw the map on its own sheet, as described below the page.
 - Find a cookbook, a field guide or any thick nonfiction book with headings and an index. Pick one fact in it for your child to hunt for, such as how long to bake banana bread, and use that in the warm-up.
 - Write 10 question cards for Feature Dash (see Hands-on activities). Have sticky notes, an orange crayon and a timer ready.
 
@@ -27,7 +27,7 @@ About 20 minutes, most of it drawing.
 
 ## Reading passage
 
-Copy this page onto paper drawn like a computer screen.
+Make this look like a real web page: draw a box around the search box and another around the sidebar, and underline each hyperlink in blue.
 
 ### Kids Nature Explorer: Monarch Butterflies
 
@@ -152,7 +152,7 @@ Reread the page together; your child reads The Great Journey alone. Read each qu
 
 ## If your child needs more support
 
-- Hunt with one feature at a time: three sidebar questions, then three heading questions, then the map.
+- Put the timer away. Hunt with one feature at a time: three sidebar questions, then three heading questions, then the map.
 - Before reading any words, spend one minute on each picture: "What does this show? What do you wonder?"
 
 ## If your child is ready for more

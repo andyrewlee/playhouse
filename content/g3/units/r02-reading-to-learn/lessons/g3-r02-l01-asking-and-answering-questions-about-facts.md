@@ -162,7 +162,7 @@ The steps: "1. Read the question. 2. Find the sentence with the most of the same
 
 **You need:** the bat text, 10 pennies or buttons, a sticky note for each player
 
-Two or more players. On your turn, say one "fact" about bats. It can be true and in the text, or a bluff you made up, like "Bats sleep in birds' nests." The next player chooses: say "Prove it!" or say "Bluff!" If they say "Prove it!" and you find the sentence within a minute, you take 2 pennies. If they call "Bluff!" and they're right, they take 2 pennies; if they're wrong and you can show the sentence, you take 3. A fact the text doesn't say counts as a bluff, because you can't prove it here. First to 8 pennies wins. The choice that matters: bluff a fact that sounds true, or play it safe with a true one you can prove fast?
+Two or more players. On your turn, say one "fact" about bats. It can be true and in the text, or a bluff you made up, like "Bats sleep in birds' nests." The next player chooses: say "Prove it!" or say "Bluff!" If they say "Prove it!" and you find the sentence, you take 2 pennies. If they call "Bluff!" and they're right, they take 2 pennies; if they're wrong and you can show the sentence, you take 3. A fact the text doesn't say counts as a bluff, because you can't prove it here. First to 8 pennies wins. The choice that matters: bluff a fact that sounds true, or play it safe with a true one you can prove fast?
 
 ### Echo hunt (6 min)
 

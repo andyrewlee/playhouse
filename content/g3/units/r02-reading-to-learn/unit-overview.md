@@ -6,6 +6,8 @@ This unit is about reading to learn: science, history and how-to texts that teac
 
 Every lesson has an original text written for it, so no library trip is needed. Your child reads part of each one aloud on their own, which builds toward reading grade 3 science, history and technical texts independently by the end of the year.
 
+**If reading aloud is hard work for your child,** you read the text first. Then they read one short part, after practicing it once, and say the long answers while you write. Finding the proof is the real work, and it's still theirs. **If your child reads far beyond this,** let them read the text once alone, then spend the time on what the author left out and what could be argued.
+
 Plan on two sessions of about 30 minutes for each lesson: day 1 teaches, day 2 practices. The Today page mixes these 8 lessons with the other reading, writing and language lessons, about four English days a week, so expect the unit to stretch over a few months. Keep a few real information books and a kids' magazine around while you work through it: every question in these lessons works with any of them.
 
 ## Lessons at a glance

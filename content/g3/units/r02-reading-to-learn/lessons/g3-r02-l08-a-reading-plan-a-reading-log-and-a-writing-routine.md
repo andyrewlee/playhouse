@@ -153,10 +153,11 @@ Your child rereads both texts on their own, then answers these on the page.
 
 - Read the play together first, taking parts; your child reads the how-to alone.
 - For the log, your child says the Proof sentence and you write it; they copy the title and minutes.
-- Shorten the quick write to 3 minutes.
+- A book they listen to, while you read or from a recording, counts on the map and in the log. Write Heard under Easy or Stretch. Slow reading is no reason to have empty boxes.
 
 ## If your child is ready for more
 
+- If every book on the shelf comes out Easy, the stretch is in the kind: the box they avoid, a longer history book, or a science book with words they have to look up.
 - Your child writes a second scene of the play: the next morning, when Rosa and Eli read the gauge.
 - Your child plans the next long piece with a new reader and reason, such as a how-to for a younger cousin.
 

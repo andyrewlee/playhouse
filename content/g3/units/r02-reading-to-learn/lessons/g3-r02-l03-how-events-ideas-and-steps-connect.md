@@ -83,7 +83,7 @@ Sound happens when something vibrates, or shakes back and forth very fast. When 
 
 **Say:** "Read me your chain out loud, link word and all. Which links are time links? Which are cause links?"
 
-**Your child:** A common slip: "Because work began in 1863, the tracks met in 1869." Ask "Did starting make them meet, or did they just come later?" Then it becomes a time link: "Finally, in 1869..."
+**Your child:** A common slip: "Because work began in 1863, the tracks met in 1869." Ask "Did starting make them meet, or did they just come later?" Then it becomes a time link: "Finally, in 1869..." If they argue that nobody could meet without starting, they have a point: say "They needed it. But what *made* them meet?" (Six years of digging, bridges and track.)
 
 ### Step 5. Call: phone it in from 1869 (5 min)
 
@@ -132,6 +132,7 @@ Reread both texts; your child reads From Wagons to Rails alone. Your child answe
 
 - Your child adds a branch: one cause with two effects (the railroad made trips faster and let farmers ship goods), with two paper clips hanging off one card.
 - Ask "What did the workers from China and Ireland make possible? Trace it link by link to the new towns."
+- Ask "Who already lived where the tracks went?" The text leaves it out. The line crossed the lands of Native nations, such as the Pawnee, the Cheyenne and the Shoshone, and as more settlers came, these nations lost much of their land. Have your child add that link to the chain.
 
 ## Computer science twist
 

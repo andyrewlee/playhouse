@@ -10,7 +10,7 @@ Last lesson linked events and steps. This lesson zooms in on how an author build
 
 ## Prep
 
-About 10 minutes.
+About 15 minutes. Your child can write the signal word cards and do the cutting.
 
 - Read Frogs and Toads: Cousins, Not Twins once. Print or copy it in large type with the paragraphs numbered 1 to 6. Print a second copy of paragraph 3 and cut it into sentences; cut the fourth one in two at "so", and snip the words "so" and "As a result" off the strips.
 - On four paper strips write: "Our cat sleeps all day, but our dog runs all day." "The dog ate the cake, so we had no dessert." "First we fed the fish, then we walked the dog." "Both pets love the couch."
@@ -167,7 +167,7 @@ Make eight animal cards with where it was found and its skin: "pond, smooth", "g
 
 **You need:** the signal word cards, the text taped to a wall across the room, a timer
 
-Two or more players. Take out the because card, which is not in this text. Shuffle the rest face down at the start line. On your turn, flip a card, set the timer for 30 seconds and run to the text. Find the word, read its sentence aloud and say what kind of link it is: "But: toads are different from other frogs." Make it in time and you keep the card. Miss, and the next player can steal it with a fresh 30 seconds. Before you run, you may choose to hand a hard card (like "instead") to the other player instead; if they miss it, you keep it. Most cards when the stack is gone wins.
+Two or more players. Take out the because card, which is not in this text. Shuffle the rest face down at the start line. On your turn, flip a card, set the timer and run to the text. (Agree on a time before you start. 30 seconds is hard; give a slower reader a minute or more.) Find the word, read its sentence aloud and say what kind of link it is: "But: toads are different from other frogs." Make it in time and you keep the card. Miss, and the next player can steal it with their own full time. Before you run, you may choose to hand a hard card (like "instead") to the other player instead; if they miss it, you keep it. Most cards when the stack is gone wins.
 
 ### Build a paragraph (8 min)
 
