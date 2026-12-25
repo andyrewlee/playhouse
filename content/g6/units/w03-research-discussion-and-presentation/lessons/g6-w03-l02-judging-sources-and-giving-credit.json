@@ -77,92 +77,112 @@
         "show": {"text": "Who? Why? When? Can I check it? Does it fit?"}
       },
       {
-        "type": "sort",
-        "say": "Sort each source: credible, or be careful?",
-        "bins": [{"text": "Credible"}, {"text": "Be careful"}],
+        "type": "order",
+        "say": "Line up the sources from most to least trustworthy for a report on the ice trade.",
         "items": [
-          {"text": "A museum historian's page about the ice trade, updated in 2024", "bin": 0},
-          {"text": "A page that sells ice chests, with no author and no date", "bin": 1},
-          {"text": "A historian's book from a university press", "bin": 0},
-          {"text": "A forum post by coolfacts99 that says trust me", "bin": 1}
+          {"text": "A historian's book from a university press"},
+          {"text": "A magazine story that names the historian it asked"},
+          {"text": "A page that sells ice chests, with no author"},
+          {"text": "A forum post by coolfacts99 that says \"trust me lol\""}
         ],
         "hints": [
-          "For each one ask: do we know who wrote it, and are they trying to sell us something?",
-          "A named historian and a university press can be checked. No author, a sale or trust me are warning signs."
+          "Which ones tell you who wrote it and how they know?",
+          "Which one can't be checked at all?"
         ]
       },
       {
         "type": "choose",
-        "say": "Why should a researcher be careful with the ICE BOX FACTS page?",
+        "say": "What are good reasons to be careful with ICE BOX FACTS!!!? Choose every one.",
         "options": [
           {"text": "It is on a website."},
-          {"text": "It is selling ice chests, has no author or date, and says iceboxes were freezer cold, which other sources show is false."},
-          {"text": "It has too many facts in it."}
+          {"text": "It is trying to sell ice chests."},
+          {"text": "It names no author and no date."},
+          {"text": "Another source shows that its freezer claim is wrong."},
+          {"text": "It is about iceboxes."}
         ],
-        "answer": 1,
+        "answer": [1, 2, 3],
         "hints": [
-          "Being online doesn't make a source weak by itself. What else is wrong with this page?",
-          "Think about why it was written, who wrote it, and whether its claim matches the icebox page and Helen Marsh's book."
-        ],
-        "praise": "Exactly. Selling something, no author and a claim other sources disprove are three good reasons."
+          "Is Dr. Okafor's page also on a website? Is hers weak?",
+          "Go through the five questions. Who, why, when, can I check it, does it fit?"
+        ]
       },
       {
         "type": "choose",
-        "say": "The question is how the ice trade helped American families keep food cold. Which source is credible but not relevant?",
+        "say": "Leilani finds a page called Why Ice Skates Glide, written by a physicist last year. Her question is how the ice trade helped families. What should she do with it?",
         "options": [
-          {"text": "A science museum page by a physicist about why ice skates glide"},
-          {"text": "Ruth Okafor's museum page about the frozen water trade"},
-          {"text": "Helen Marsh's book about how Americans kept food fresh"}
+          {"text": "Use it, because it is credible."},
+          {"text": "Leave it out, because physicists can't be trusted."},
+          {"text": "Use it, because it has the word ice in the title."},
+          {"text": "Leave it out, because it is credible but not relevant."},
+          {"text": "Change the author's name."}
         ],
-        "answer": 0,
+        "answer": 3,
         "hints": [
-          "All three are credible. Which one doesn't help answer a question about families keeping food cold?",
-          "Ice skating is about ice, but is it about the ice trade or food?"
-        ],
-        "praise": "Right. A source can be trustworthy and still not belong in this project."
+          "Can she trust it? Now, does it help with her question?",
+          "What are those two different tests called?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Original: Historians who study the period agree that the ice trade helped change the American diet. Which version is patchwriting?",
+        "say": "Original: \"In a hot city summer, a family might need a fresh block every day or two.\" Which version is patchwriting?",
         "options": [
-          {"text": "Historians who study the time agree that the ice business helped change the American diet."},
-          {"text": "According to historian Ruth Okafor, the ice trade changed what Americans ate."},
-          {"text": "Ruth Okafor writes that the ice trade \"helped change the American diet.\""}
+          {"text": "Helen Marsh says that in summer, city families often had to buy ice again after a day or two."},
+          {"text": "Marsh writes that a family \"might need a fresh block every day or two.\""},
+          {"text": "According to Marsh, summer heat melted a block within days."},
+          {"text": "Marsh explains that ice had to be replaced often in summer."},
+          {"text": "In a warm city summer, a family may need a new block every day or two."}
         ],
-        "answer": 0,
+        "answer": 4,
         "hints": [
-          "Patchwriting keeps the original sentence and swaps only a few words. Compare each choice with the original, word by word.",
-          "Two choices give Ruth Okafor credit and use her words honestly. Which one copies her sentence with no credit?"
-        ],
-        "praise": "Yes. Swapping time for period and business for trade doesn't make it your own. That is still plagiarism."
+          "Lay each one over the original. Which keeps the same sentence?",
+          "Which one gives no credit and only trades a few words?"
+        ]
       },
       {
-        "type": "choose",
-        "say": "Original from Helen Marsh: In a hot city summer, a family might need a fresh block every day or two. Which is an honest paraphrase?",
-        "options": [
-          {"text": "In a warm city summer, a family may need a new block every day or two."},
-          {"text": "Helen Marsh explains that city families in summer often had to buy ice again after a day or two."},
-          {"text": "Families needed ice."}
+        "type": "sort",
+        "say": "Is each use of a source honest?",
+        "bins": [{"text": "Honest"}, {"text": "Not honest"}],
+        "items": [
+          {"text": "exact words in quotation marks, with the author's name", "bin": 0},
+          {"text": "a few words swapped, and no name", "bin": 1},
+          {"text": "the idea in a new sentence, with the author's name", "bin": 0},
+          {"text": "a number from a book with no source given", "bin": 1},
+          {"text": "exact words with no quotation marks", "bin": 1},
+          {"text": "a fact with \"according to Helen Marsh\" beside it", "bin": 0}
         ],
-        "answer": 1,
         "hints": [
-          "An honest paraphrase has new words, a new sentence, the same idea and credit.",
-          "One choice swaps only a few words, and one leaves out most of the idea. Which one names the author?"
-        ],
-        "praise": "Right. New words, a new sentence, the same idea and the author's name."
+          "Would a reader know whose words or ideas they are?",
+          "Do numbers belong to somebody too?"
+        ]
       },
       {
         "type": "order",
-        "say": "Put this source list entry in the right order.",
+        "say": "Put this source list entry in order.",
         "items": [
-          {"text": "Marsh, Helen."},
-          {"text": "Cold Comfort: How Americans Kept Food Fresh."},
-          {"text": "Lakeview University Press,"},
-          {"text": "2015."}
+          {"text": "Okafor, Ruth."},
+          {"text": "\"The Frozen Water Trade.\""},
+          {"text": "Millbrook History Museum website,"},
+          {"text": "updated March 2024."}
         ],
         "hints": [
-          "A source list entry goes who, what, where, when.",
-          "The author comes first, last name then first name. The date comes last."
+          "Who, what, where, when. Which part answers each one?",
+          "Which part would you look under in a list sorted by last name?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A toothpaste website says, \"The one dentists love most!\" Which question would test that claim best?",
+        "options": [
+          {"text": "Is the website colorful?"},
+          {"text": "Which dentists were asked, how many, and who asked them?"},
+          {"text": "Does the toothpaste taste good?"},
+          {"text": "How many people visit the website?"},
+          {"text": "Is the claim short enough to remember?"}
+        ],
+        "answer": 1,
+        "hints": [
+          "What would you need to know to check it?",
+          "Who gains if you believe it? What proof is missing?"
         ]
       },
       {

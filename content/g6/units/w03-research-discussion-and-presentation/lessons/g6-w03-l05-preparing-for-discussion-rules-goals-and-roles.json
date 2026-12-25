@@ -80,82 +80,117 @@
       },
       {
         "type": "choose",
-        "say": "Which prep note will help most in the discussion?",
+        "say": "Which prep note will help you most in the discussion?",
         "options": [
-          {"text": "Paragraph 7: the forests and food a revived animal needs may be gone. Question: where would new passenger pigeons live?"},
-          {"text": "I think it's cool."},
-          {"text": "Pigeons are birds."}
+          {"text": "I think bringing animals back is cool."},
+          {"text": "Paragraph 7: the habitat may be gone. Where would new pigeons live?"},
+          {"text": "Pigeons are birds."},
+          {"text": "Paragraph 1 is about pigeons, and paragraph 5 is about mammoths."},
+          {"text": "I agree with the article."}
         ],
-        "answer": 0,
+        "answer": 1,
         "hints": [
-          "A useful prep note has evidence you can point to and a question that digs deeper.",
-          "One choice is only a feeling and one is a fact everyone knows. Which one has a paragraph number and a question?"
-        ],
-        "praise": "Yes. Evidence with its paragraph, plus a question that pushes at a weak spot."
-      },
-      {
-        "type": "sort",
-        "say": "Sort each behavior: does it follow our discussion rules, or break them?",
-        "bins": [{"text": "Follows the rules"}, {"text": "Breaks the rules"}],
-        "items": [
-          {"text": "Waits until the speaker finishes before talking", "bin": 0},
-          {"text": "Says that's a dumb idea", "bin": 1},
-          {"text": "Says I disagree, because paragraph 7 says the habitat may be gone", "bin": 0},
-          {"text": "Talks for five minutes without letting anyone else in", "bin": 1},
-          {"text": "Invites a quiet person to share", "bin": 0},
-          {"text": "Changes the subject to a video game", "bin": 1}
-        ],
-        "hints": [
-          "Our rules: one speaker at a time, disagree with ideas not people, back it up with evidence, everyone gets a turn, stay on the question.",
-          "Calling an idea dumb, hogging the talk and changing the subject break the rules. The others follow them."
+          "Which one can you point to in the text?",
+          "Which one would start people talking?"
         ]
       },
       {
-        "type": "choose",
-        "say": "Which is a specific goal with a deadline?",
-        "options": [
-          {"text": "Let's talk about extinct animals."},
-          {"text": "Let's have a really good discussion."},
-          {"text": "By minute 6, we'll list the strongest reason on each side."}
+        "type": "sort",
+        "say": "The question is whether to bring back extinct animals. Which side does each point help?",
+        "bins": [{"text": "For"}, {"text": "Against"}],
+        "items": [
+          {"text": "Mammoths may have kept grasslands open.", "bin": 0},
+          {"text": "The money could protect animals alive today.", "bin": 1},
+          {"text": "People caused many extinctions.", "bin": 0},
+          {"text": "The forests they lived in may be gone.", "bin": 1},
+          {"text": "The tools could help endangered animals.", "bin": 0},
+          {"text": "We might stop trying to prevent extinction.", "bin": 1}
         ],
-        "answer": 2,
         "hints": [
-          "A specific goal says exactly what you'll get done. A deadline says by when.",
-          "Which choice has a minute in it, and a thing you could check off?"
-        ],
-        "praise": "Right. You could check at minute 6 whether you did it."
+          "Would a supporter or a critic say it?",
+          "Find the paragraph. Did you mark it plus or minus?"
+        ]
       },
       {
         "type": "sort",
         "say": "Which role does each job belong to?",
         "bins": [{"text": "Facilitator"}, {"text": "Evidence checker"}, {"text": "Timekeeper"}],
         "items": [
-          {"text": "Opens with the question and invites everyone in", "bin": 0},
-          {"text": "Asks where in the article it says that", "bin": 1},
-          {"text": "Says five minutes left until our first goal", "bin": 2},
-          {"text": "Steers the talk back to the question", "bin": 0},
-          {"text": "Checks a quotation against the text", "bin": 1},
-          {"text": "Watches the clock for each deadline", "bin": 2}
+          {"text": "invites a quiet person to speak", "bin": 0},
+          {"text": "asks, \"Where does it say that?\"", "bin": 1},
+          {"text": "says, \"Two minutes until our first goal\"", "bin": 2},
+          {"text": "steers the talk back to the question", "bin": 0},
+          {"text": "checks a quote against the text", "bin": 1},
+          {"text": "watches for each deadline", "bin": 2}
         ],
         "hints": [
-          "The facilitator runs the talk, the checker looks at the article, and the timekeeper watches the clock.",
-          "Anything about the question or inviting people is the facilitator's. Anything about the text is the checker's. Anything about minutes is the timekeeper's."
+          "Who holds the spoon, who holds the bookmark and who holds the timer?",
+          "Is the job about people, about the article or about minutes?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which comment uses preparation to probe an idea?",
+        "say": "Which is a specific goal with a deadline?",
         "options": [
-          {"text": "Mammoths are huge."},
-          {"text": "Paragraph 5 says mammoths may have kept the Arctic grasslands open. Does the Arctic still need that today, and how would we know?"},
-          {"text": "I read the article."}
+          {"text": "Let's be respectful the whole time."},
+          {"text": "Let's talk about mammoths for a while."},
+          {"text": "By minute 8, we'll agree on the biggest risk."},
+          {"text": "We'll finish before dinner."},
+          {"text": "Let's name the strongest reason on each side."}
         ],
-        "answer": 1,
+        "answer": 2,
         "hints": [
-          "Probing means using evidence to dig deeper, often with a question.",
-          "Which choice points to a paragraph and then asks something that pushes the idea further?"
+          "Which one could you check off, and also know when to check?",
+          "One has a time but no task. One has a task but no time. Which has both?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Your partner says, \"It just seems wrong.\" Which reply probes the idea?",
+        "options": [
+          {"text": "Which part seems wrong: the cost, or the habitat problem in paragraph 7?"},
+          {"text": "Okay. Next question."},
+          {"text": "No, it doesn't. You're wrong, and everybody knows it."},
+          {"text": "You always say that."},
+          {"text": "I read the article twice."}
         ],
-        "praise": "Yes. You used the text and then pushed the idea with a real question."
+        "answer": 0,
+        "hints": [
+          "Which reply helps your partner say more?",
+          "Which one uses the text and doesn't attack anyone?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Rafael asks, \"Is de-extinction good?\" Which question would push the talk further?",
+        "options": [
+          {"text": "Do you like mammoths more than you like passenger pigeons and mountain goats?"},
+          {"text": "What year did Martha die?"},
+          {"text": "Is de-extinction bad?"},
+          {"text": "If a revived pigeon has no forest to live in, has the species really been saved?"},
+          {"text": "Can you spell de-extinction?"}
+        ],
+        "answer": 3,
+        "hints": [
+          "Which ones can be answered with one word or one date?",
+          "Which one makes people weigh an idea from the article?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Mei says, \"Mammoths would be cool to see.\" Which rewrite uses evidence?",
+        "options": [
+          {"text": "Mammoths would be very, very cool to see, and everyone in my class thinks so too."},
+          {"text": "Everyone wants to see a mammoth."},
+          {"text": "Mammoths were big, and I like big animals."},
+          {"text": "The article talks about mammoths."},
+          {"text": "Paragraph 5 says mammoths may have kept grasslands open, so they might help that habitat."}
+        ],
+        "answer": 4,
+        "hints": [
+          "Which one could the evidence checker find in the text?",
+          "Naming the topic isn't enough. Which one uses a fact to support an idea?"
+        ]
       },
       {
         "type": "done",

@@ -78,97 +78,116 @@
       },
       {
         "type": "order",
-        "say": "Put the parts of the ice trade presentation in order.",
+        "say": "Put the parts of the ice trade talk in order.",
         "items": [
-          {"text": "A hook that makes the audience imagine a summer without fridges"},
-          {"text": "The claim and a preview of the three steps"},
+          {"text": "A question that makes the audience curious"},
+          {"text": "The claim, and a preview of three steps"},
           {"text": "Harvesting the ice"},
           {"text": "Shipping the ice"},
           {"text": "Using ice at home"},
-          {"text": "A conclusion that connects to today"},
-          {"text": "Sources, thank you and questions"}
+          {"text": "An ending that connects to today"}
         ],
         "hints": [
-          "The hook comes first and the sources come last. The middle follows the ice on its journey.",
-          "Where does ice start? Where does it go next? Where does it end up?"
+          "What makes people want to listen? What tells them what is coming?",
+          "Follow a block of ice. Where does it start and where does it end up?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Match each idea to the visual that would make it clearer.",
+        "items": [
+          {"text": "how far the ice was shipped"},
+          {"text": "how sawdust protected the ice"},
+          {"text": "how a family ordered 50 pounds"}
+        ],
+        "spots": [{"text": "a diagram of the inside of an icehouse"}, {"text": "the ice card, held up and turned"}, {"text": "a map with arrows from Boston"}],
+        "answer": [2, 0, 1],
+        "layout": "column",
+        "hints": [
+          "What is hard to say in words: a route, the inside of a building or a small object?",
+          "Which one could you hold in your hand?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which visual best clarifies how far the ice trade reached?",
+        "say": "Abebe's slide has 80 words in small print. What is the best fix?",
         "options": [
-          {"text": "A slide with the whole speech typed on it in small print"},
-          {"text": "A map with arrows from Boston to the southern United States, the Caribbean, South America and India"},
-          {"text": "A funny picture of a penguin"}
-        ],
-        "answer": 1,
-        "hints": [
-          "A visual should show something that is hard to say in words. What is hard about describing faraway places?",
-          "One choice is just words, and one is decoration. Which one shows routes and places?"
-        ],
-        "praise": "Yes. The map shows in one look what would take a long time to say."
-      },
-      {
-        "type": "choose",
-        "say": "When should the presenter play the sound of horses' hooves?",
-        "options": [
-          {"text": "Quietly under every word of the whole presentation"},
-          {"text": "After saying thank you, when everyone is leaving"},
-          {"text": "Right before saying that the sound once meant the iceman was coming"}
+          {"text": "Make the background brighter."},
+          {"text": "Read all 80 words aloud from the slide."},
+          {"text": "Keep a few key words or a picture, and say the rest."},
+          {"text": "Turn it into two slides of 40 words."},
+          {"text": "Show it for a longer time."}
         ],
         "answer": 2,
         "hints": [
-          "Media helps most at the moment it connects to what you're saying.",
-          "Which choice puts the sound right next to the words that explain it?"
-        ],
-        "praise": "Right. The sound and the words work together at that moment."
+          "What will the audience do while Abebe is talking?",
+          "What belongs on the slide, and what belongs in Abebe's voice?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Which situations call for formal English, and which are fine for relaxed talk?",
-        "bins": [{"text": "Formal English"}, {"text": "Relaxed talk"}],
+        "say": "Formal English, or relaxed talk?",
+        "bins": [{"text": "Formal"}, {"text": "Relaxed"}],
         "items": [
-          {"text": "Presenting your research to a group of parents", "bin": 0},
-          {"text": "Asking a librarian you don't know for help", "bin": 0},
-          {"text": "Texting a friend about a game", "bin": 1},
-          {"text": "Joking with your cousin at a picnic", "bin": 1},
-          {"text": "Answering questions after your presentation", "bin": 0},
-          {"text": "Chatting with your brother at breakfast", "bin": 1}
+          {"text": "presenting to a room of parents", "bin": 0},
+          {"text": "texting a friend about a game", "bin": 1},
+          {"text": "asking a librarian you don't know for help", "bin": 0},
+          {"text": "joking with a cousin at a picnic", "bin": 1},
+          {"text": "answering questions after your talk", "bin": 0},
+          {"text": "chatting with your brother at breakfast", "bin": 1}
         ],
         "hints": [
-          "Formal English fits an audience, or adults you don't know well. Relaxed talk fits friends and family in everyday moments.",
-          "Presenting, answering audience questions and asking a librarian are formal. Texting, joking and chatting with family are relaxed."
+          "Do you know these people well?",
+          "Would you want to be taken seriously, or just have fun?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which is the formal English version of: so, like, the ice thing was super huge back then?",
+        "say": "\"So, um, the ice guys basically cut, like, huge chunks out of lakes and stuff.\" Which version is formal and clear?",
         "options": [
-          {"text": "The ice trade was a major business in the 1800s."},
-          {"text": "The ice thing was super huge back then, you know?"},
-          {"text": "Ice. Huge. Back then."}
+          {"text": "Workers cut large blocks of ice from frozen lakes."},
+          {"text": "The ice guys cut huge chunks out of lakes."},
+          {"text": "Laborers extracted voluminous frozen commodities from bodies of water."},
+          {"text": "Um, workers cut large blocks of ice, basically."},
+          {"text": "Ice. Lakes. Huge chunks."}
         ],
         "answer": 0,
         "hints": [
-          "Formal English uses a complete sentence, precise words and no fillers or slang.",
-          "One choice still says thing and super huge, and one isn't a sentence. Which one is left?"
-        ],
-        "praise": "Yes. A complete sentence with precise words: the ice trade, a major business, the 1800s."
+          "Which one has no fillers and no slang, and is a whole sentence?",
+          "Does formal mean the longest words, or the clearest ones?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which shows the best presentation delivery?",
+        "say": "When should the presenter play the three seconds of horses' hooves?",
         "options": [
-          {"text": "Reading the slides out loud with your back to the audience"},
-          {"text": "Looking up at the audience, speaking loudly enough for the back row and saying each word clearly"},
-          {"text": "Speaking as fast as possible to finish sooner"}
+          {"text": "Softly, under the whole talk"},
+          {"text": "At the very end, when people are leaving"},
+          {"text": "While showing the sources page"},
+          {"text": "Just before saying what that sound once meant"},
+          {"text": "During the part about Frederic Tudor's ships"}
         ],
-        "answer": 1,
+        "answer": 3,
         "hints": [
-          "Think about eye contact, volume and clear words.",
-          "Which choice lets the audience see your face, hear you and understand every word?"
+          "What is the sound supposed to help people understand?",
+          "At which moment would the words and the sound fit together?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You must tell a 6-year-old about the ice trade. Which version is simple and still true?",
+        "options": [
+          {"text": "Long ago, people had fridges made of ice in every room."},
+          {"text": "The frozen water trade altered the American diet."},
+          {"text": "Long ago, ice never melted."},
+          {"text": "People ate ice because there was no food."},
+          {"text": "Long ago, people cut ice from ponds in winter and saved it to keep food cold."}
         ],
-        "praise": "Right. Eye contact, volume and clear pronunciation, all three."
+        "answer": 4,
+        "hints": [
+          "Which ones are easy to understand but false?",
+          "Which one would a historian and a small child both be happy with?"
+        ]
       },
       {
         "type": "done",

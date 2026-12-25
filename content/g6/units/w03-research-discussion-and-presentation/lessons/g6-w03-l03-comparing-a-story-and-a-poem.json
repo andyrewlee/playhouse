@@ -78,96 +78,116 @@
         "show": {"text": "Same theme. Different tools. Evidence from both."}
       },
       {
-        "type": "choose",
-        "say": "What theme do The Measuring Door and Same Moon share?",
-        "options": [
-          {"text": "Moving feels like losing home at first, but something familiar makes the new place feel right."},
-          {"text": "Masking tape is useful for measuring."},
-          {"text": "The moon is round and plain."}
-        ],
-        "answer": 0,
-        "hints": [
-          "A theme is a message about life, not one detail from the text.",
-          "Two choices are details from just one text. Which one is a message both texts show?"
-        ],
-        "praise": "Yes. That message is about life, and both texts show it."
-      },
-      {
         "type": "sort",
-        "say": "Which text does each detail come from?",
-        "bins": [{"text": "The Measuring Door"}, {"text": "Same Moon"}],
+        "say": "Where does each detail belong?",
+        "bins": [{"text": "Story"}, {"text": "Poem"}, {"text": "Both"}],
         "items": [
-          {"text": "A strip of masking tape rolled around a pencil", "bin": 0},
-          {"text": "Buses sighing and a neighbor's radio", "bin": 1},
-          {"text": "Dialogue between Amara and her mother", "bin": 0},
-          {"text": "The same moon above the old backyard fence", "bin": 1},
-          {"text": "A repeated line about the wrong place", "bin": 1},
-          {"text": "Photographing the pantry door", "bin": 0}
+          {"text": "a mother and daughter talking", "bin": 0},
+          {"text": "buses sighing", "bin": 1},
+          {"text": "A new place feels strange.", "bin": 2},
+          {"text": "an object carried in a pocket", "bin": 0},
+          {"text": "a line that repeats with a small change", "bin": 1},
+          {"text": "Something familiar helps.", "bin": 2}
         ],
         "hints": [
-          "The story has characters who talk and do things. The poem has one speaker who notices sounds and sights.",
-          "Tape, a pantry door and a mother talking are in the story. Buses, a moon and a repeated line are in the poem."
+          "Which text has people who speak and act? Which has one voice noticing things?",
+          "For the last two, could you prove it with words from each text?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which sentence compares how the two texts approach the theme?",
+        "say": "Which sentence states a theme that both texts share?",
         "options": [
-          {"text": "Both texts are about moving."},
-          {"text": "The story uses characters, dialogue and an object Amara carries, while the poem uses images and repetition to show the feeling in a few lines."},
-          {"text": "The poem is shorter than the story."}
-        ],
-        "answer": 1,
-        "hints": [
-          "Comparing the approach means naming the tools each text uses.",
-          "One choice only names the topic, and one only names the length. Which one names tools from both texts?"
-        ],
-        "praise": "Right. It names the story's tools and the poem's tools side by side."
-      },
-      {
-        "type": "choose",
-        "say": "Claim: in the poem, the new home feels strange at first. Which quotation is the best evidence?",
-        "options": [
-          {"text": "\"Even the tap water / tastes like somebody else's.\""},
-          {"text": "\"found it waiting, round and plain\""},
-          {"text": "\"Some things you don't have to pack.\""}
+          {"text": "A new place feels wrong at first, but something familiar can make it home."},
+          {"text": "Moving is hard work, and you need plenty of masking tape."},
+          {"text": "The moon can be seen from any roof."},
+          {"text": "People should never leave their homes."},
+          {"text": "Amara and her mother move three hundred miles away."}
         ],
         "answer": 0,
         "hints": [
-          "The claim is about the beginning, before the speaker feels better. Which line shows something feeling wrong?",
-          "Two choices come after the turn at But tonight, when the speaker feels better."
-        ],
-        "praise": "Yes. Even the water feels like it belongs to someone else. That shows strange, exactly."
+          "Which ones are details or events from only one text?",
+          "Is it a message about life? Would both Amara and the speaker agree with it?"
+        ]
       },
       {
         "type": "choose",
-        "say": "How are the two messages slightly different?",
+        "say": "Claim: In both texts, the new home feels strange at first. Which quotes support it? Choose every one.",
         "options": [
-          {"text": "There is no difference at all."},
-          {"text": "The story is happy and the poem is sad."},
-          {"text": "The story says you carry what matters with you, and the poem says some things don't need carrying because they are already there."}
+          {"text": "\"the rooms smelled like someone else's cooking\""},
+          {"text": "\"Even the tap water / tastes like somebody else's.\""},
+          {"text": "\"Some things you don't have to pack.\""},
+          {"text": "\"The window's in the wrong place.\""},
+          {"text": "\"AMARA, AGE 12, STILL ME\""}
+        ],
+        "answer": [0, 1, 3],
+        "hints": [
+          "Which lines come before the feeling changes?",
+          "Which ones show something that seems to belong to other people?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which word in the poem marks the turn, where the feeling changes?",
+        "options": [
+          {"text": "\"Our,\" in the first line"},
+          {"text": "\"Even,\" in \"Even the tap water\""},
+          {"text": "\"But,\" in \"But tonight I climbed to the roof\""},
+          {"text": "\"round,\" in \"round and plain\""},
+          {"text": "\"wrong,\" in \"the wrong place\""}
         ],
         "answer": 2,
         "hints": [
-          "Think about packing. What does Amara put in her pocket? What does the speaker say about the moon?",
-          "Both texts end feeling better, so they aren't happy against sad. The poem says It was here all along."
+          "Where does the speaker stop listing strange things?",
+          "Which small word tells you that something different is coming?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Diego says the two texts have exactly the same message. How are they a little different?",
+        "options": [
+          {"text": "The story is happy, and the poem is sad."},
+          {"text": "The story is about moving, and the poem is about the moon."},
+          {"text": "The story is true, and the poem is made up."},
+          {"text": "In the story you carry what matters; in the poem, some things are already there."},
+          {"text": "There is no difference at all."}
         ],
-        "praise": "Yes. Amara carries the tape, but the moon was already there. Noticing that is real analysis."
+        "answer": 3,
+        "hints": [
+          "Did the tape have to be packed? Did the moon?",
+          "Read the last line of the poem. Could Amara's mother have said it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence compares how the two texts work, not just what they are about?",
+        "options": [
+          {"text": "Both texts are about moving to a new home."},
+          {"text": "The poem is much shorter than the story, and it has no title page."},
+          {"text": "I liked the story more than the poem."},
+          {"text": "Amara moves, and the speaker of the poem moves too."},
+          {"text": "The story uses dialogue and an object; the poem uses images and repetition."}
+        ],
+        "answer": 4,
+        "hints": [
+          "Which one names the tools each writer uses?",
+          "Which ones tell only the topic, the length or an opinion?"
+        ]
       },
       {
         "type": "order",
         "say": "Put the parts of a comparison paragraph in order.",
         "items": [
           {"text": "A claim about both texts"},
-          {"text": "Evidence from the story"},
-          {"text": "What the story evidence shows"},
-          {"text": "Evidence from the poem"},
-          {"text": "What the poem evidence shows"},
-          {"text": "How the story and the poem approach the theme differently"}
+          {"text": "A quote from the story"},
+          {"text": "What the story quote shows"},
+          {"text": "A quote from the poem"},
+          {"text": "What the poem quote shows"},
+          {"text": "How the two forms work differently"}
         ],
         "hints": [
-          "Start with the claim. Each piece of evidence is followed by its explanation.",
-          "The story comes before the poem, as on our chart, and the big comparison of the forms closes the paragraph."
+          "What should the reader know before seeing any quotes?",
+          "What must come right after each quote so it isn't left hanging?"
         ]
       },
       {

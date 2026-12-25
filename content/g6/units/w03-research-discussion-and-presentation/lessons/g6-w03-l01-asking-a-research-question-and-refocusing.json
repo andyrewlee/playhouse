@@ -77,97 +77,116 @@
         "show": {"text": "Question. Sources. Refocus. Answer."}
       },
       {
-        "type": "choose",
-        "say": "Which is the best question for a short research project?",
-        "options": [
-          {"text": "How did the ice trade help American families keep food cold in the 1800s?"},
-          {"text": "What is food?"},
-          {"text": "In what year did Frederic Tudor ship ice to Martinique?"}
+        "type": "sort",
+        "say": "What size is each question?",
+        "bins": [{"text": "Too broad"}, {"text": "Too narrow"}, {"text": "Ready"}],
+        "items": [
+          {"text": "What is the history of food?", "bin": 0},
+          {"text": "What metal lined an icebox?", "bin": 1},
+          {"text": "How did icehouses keep ice until summer?", "bin": 2},
+          {"text": "How have people lived all over the world?", "bin": 0},
+          {"text": "What year did Tudor ship ice to Martinique?", "bin": 1},
+          {"text": "Why did farm families use springhouses?", "bin": 2}
         ],
-        "answer": 0,
         "hints": [
-          "A research question needs several sources, but it also needs a clear answer. Which one fits both?",
-          "One choice covers everything and one is answered by a single date. Which one is left?"
-        ],
-        "praise": "Yes! It names who, what and when, and it needs more than one source to answer."
+          "Would one fact finish it? Would a whole library not finish it?",
+          "Look at how much place and time each one covers."
+        ]
       },
       {
-        "type": "sort",
-        "say": "Sort each question: too broad, too narrow or ready to research?",
-        "bins": [{"text": "Too broad"}, {"text": "Too narrow"}, {"text": "Ready to research"}],
+        "type": "place",
+        "say": "Match each question to the source that would help most.",
         "items": [
-          {"text": "What is the history of science?", "bin": 0},
-          {"text": "What metal lined the inside of an icebox?", "bin": 1},
-          {"text": "How did icehouses keep winter ice from melting until summer?", "bin": 2},
-          {"text": "How have people lived everywhere in the world?", "bin": 0},
-          {"text": "How many pounds could an iceman's card ask for at most?", "bin": 1},
-          {"text": "Why did farm families use springhouses instead of iceboxes?", "bin": 2}
+          {"text": "How did families use ice at home?"},
+          {"text": "How was ice cut and stored?"},
+          {"text": "How did farms keep food cold without buying ice?"}
         ],
+        "spots": [{"text": "Harvesting Ice"}, {"text": "The Icebox: A Cold Cupboard"}, {"text": "Talking with Grandpa Walt"}],
+        "answer": [1, 0, 2],
+        "layout": "column",
         "hints": [
-          "Ask about each one: could I write a library about it, or does one fact answer it?",
-          "Every place or all of history is too broad. One metal or one number is too narrow. How and Why questions about one thing are ready."
+          "Which source is set in a kitchen, which on a pond, and which on a farm?",
+          "Whose family never bought ice?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which source would best help answer the question: how did families use ice at home?",
+        "say": "Kenji asks, \"How did ancient people keep food cold?\" All four of Kenji's books are about American iceboxes. What could Kenji do? Choose every one.",
         "options": [
-          {"text": "Source 1, Harvesting Ice"},
-          {"text": "Source 3, Talking with Grandpa Walt"},
-          {"text": "Source 2, The Icebox: A Cold Cupboard"}
+          {"text": "Look for sources about ancient people."},
+          {"text": "Write about iceboxes and say they were ancient."},
+          {"text": "Refocus: How did American families use iceboxes?"},
+          {"text": "Use only the longest book."},
+          {"text": "Drop the whole project."}
         ],
-        "answer": 2,
+        "answer": [0, 2],
         "hints": [
-          "The question is about home, not about ponds or farms. Which source is about a cupboard in a family's kitchen?",
-          "Source 1 is about cutting ice, and Walt's family never bought ice. Which one is left?"
-        ],
-        "praise": "Right. The icebox page tells how the ice sat at the top, how families ordered it and who emptied the drip pan."
+          "What doesn't match: the question, the books, or how the two fit together?",
+          "You can change either side. Which choices do that honestly?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Grandpa Walt says farm families like his used springhouses, not ice. What is the best way to use this?",
+        "say": "Grandpa Walt says, \"Ice from the pond was for town folks.\" What is the best way to use this surprise?",
         "options": [
-          {"text": "Ignore the interview, because it doesn't fit the first question."},
-          {"text": "Refocus to ask how keeping food cold was different for town families and farm families."},
-          {"text": "Drop the whole topic and start over with something new."}
+          {"text": "Leave the interview out, because it doesn't fit."},
+          {"text": "Ask how keeping food cold was different in towns and on farms."},
+          {"text": "Change what Walt said so that it fits."},
+          {"text": "Start over with a new topic."},
+          {"text": "Ask how old Walt is."}
         ],
         "answer": 1,
         "hints": [
-          "A good researcher doesn't throw away a useful source or the whole project. What can the surprise teach you?",
-          "Walt says the ice was for town folks. Which choice turns that into a better question?"
-        ],
-        "praise": "Yes. You changed the question on purpose because of what a source showed. That is refocusing."
+          "What did the first question forget about?",
+          "Which choice turns the surprise into something several sources could answer?"
+        ]
       },
       {
         "type": "order",
-        "say": "Put the steps of a short research project in order.",
+        "say": "Put the steps of a research project in order.",
         "items": [
-          {"text": "Ask a research question"},
-          {"text": "Gather from several sources"},
-          {"text": "Notice what the sources actually cover"},
-          {"text": "Refocus the question if it makes sense"},
-          {"text": "Gather again for the new question"},
-          {"text": "Answer the question in your own words"}
+          {"text": "Write a question."},
+          {"text": "Gather from several sources."},
+          {"text": "Notice what the sources really cover."},
+          {"text": "Refocus the question if you need to."},
+          {"text": "Answer it in your own words."}
         ],
         "hints": [
-          "You can't refocus a question you haven't asked, and you can't notice anything before you read.",
-          "Question, gather, notice. Then what do you do with what you noticed, and what comes after that?"
+          "What must you have before you know which sources to look for?",
+          "Can you see that a question doesn't fit before you've read anything?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which answer to the ice trade question uses more than one source?",
+        "say": "Which answer to the ice trade question uses two sources well?",
         "options": [
-          {"text": "Workers cut ice from frozen ponds and stored it in icehouses packed with sawdust, and icemen delivered blocks to town families for their iceboxes."},
-          {"text": "Ice was cool."},
-          {"text": "Frederic Tudor shipped ice to Martinique in 1806."}
+          {"text": "Workers stored pond ice in sawdust [1], and icemen brought it to families' iceboxes [2]."},
+          {"text": "Ice was cool, and people liked it [1][2]."},
+          {"text": "Frederic Tudor shipped ice to Martinique in 1806 [1]."},
+          {"text": "An icebox was a wooden cabinet with tin or zinc inside, a block of ice at the top and a drip pan [2]."},
+          {"text": "Many sources talk about ice [1][2][3]."}
         ],
         "answer": 0,
         "hints": [
-          "A strong answer pulls facts together from different sources. Which choice has facts from both the ice harvesting page and the icebox page?",
-          "One choice is a single fact from one source, and one has no facts at all."
+          "Which ones have a fact from more than one source?",
+          "A number in brackets isn't enough. What does each source add to the answer?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why did you refocus? Which reason belongs in a question log?",
+        "options": [
+          {"text": "I got bored with the first question, and a new one sounded like more fun to work on."},
+          {"text": "My friend has a better question."},
+          {"text": "My sources all cover America in the 1800s, but my question asked about all people, always."},
+          {"text": "The first question was hard to spell."},
+          {"text": "I found a cool picture."}
         ],
-        "praise": "Yes. It joins the harvesting source and the icebox source into one answer."
+        "answer": 2,
+        "hints": [
+          "Which reason comes from what the sources show?",
+          "Would another researcher read it and say, \"That makes sense\"?"
+        ]
       },
       {
         "type": "done",

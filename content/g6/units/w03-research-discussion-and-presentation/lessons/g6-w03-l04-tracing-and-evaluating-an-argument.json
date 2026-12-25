@@ -77,96 +77,117 @@
         "show": {"text": "Claim. Reasons. Evidence. Relevant? Enough?"}
       },
       {
-        "type": "choose",
-        "say": "What is Jordan's main claim?",
-        "options": [
-          {"text": "Hillcrest should add a 15-minute recess every day for sixth, seventh and eighth graders."},
-          {"text": "Jordan was the four square champion three years in a row."},
-          {"text": "Lunch at Hillcrest is too rushed and too loud."}
-        ],
-        "answer": 0,
-        "hints": [
-          "The main claim is what the whole essay is trying to convince you to do.",
-          "Two choices are details from inside the essay. What does Jordan ask the principal for?"
-        ],
-        "praise": "Yes. Every reason in the essay is there to hold up that one claim."
-      },
-      {
         "type": "sort",
-        "say": "Sort each claim from the essay and the speech: supported, or not supported?",
+        "say": "Claims from the essay and the speech: supported, or not?",
         "bins": [{"text": "Supported"}, {"text": "Not supported"}],
         "items": [
           {"text": "Moving around helps students focus.", "bin": 0},
-          {"text": "Without recess, students will hate school forever.", "bin": 1},
+          {"text": "Students will hate school forever.", "bin": 1},
           {"text": "Students aren't getting enough sleep.", "bin": 0},
-          {"text": "A later start would end bullying at our school.", "bin": 1},
-          {"text": "Doctors recommend middle schools start at 8:30 or later.", "bin": 0},
-          {"text": "Everyone I know thinks this is a great idea.", "bin": 1}
+          {"text": "A later start would end bullying.", "bin": 1},
+          {"text": "Doctors want middle schools to start at 8:30 or later.", "bin": 0},
+          {"text": "Everyone I know thinks it's a great idea.", "bin": 1}
         ],
         "hints": [
-          "For each claim, ask: did the writer or speaker give a fact, a number or an expert to prove it?",
-          "Focus, sleep and the doctors' advice all had evidence. Forever, bullying and everyone I know had none."
+          "After each claim, was there a number, a study or an expert?",
+          "If lots of people believe something, does that make it true?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which piece of evidence is NOT relevant to Jordan's claim?",
+        "say": "Jordan won at four square three years in a row. What is wrong with using this as evidence?",
         "options": [
-          {"text": "Children's doctors called recess a crucial part of a child's development."},
-          {"text": "Mr. Ito counted fewer students off task after a short walk."},
-          {"text": "Jordan was the four square champion three years in a row."}
-        ],
-        "answer": 2,
-        "hints": [
-          "Relevant evidence actually proves that middle schoolers need recess. Which one only shows that Jordan liked it?",
-          "Being champion is true, but does it prove recess helps sixth graders focus or make friends?"
-        ],
-        "praise": "Right. It's true, but it doesn't prove the claim. True and relevant aren't the same thing."
-      },
-      {
-        "type": "choose",
-        "say": "How strong is Mr. Ito's tally as evidence?",
-        "options": [
-          {"text": "Useless, because it has numbers in it."},
-          {"text": "Relevant and helpful, but thin, because it was one class for only two weeks."},
-          {"text": "Perfect proof that recess works in every school in the world."}
+          {"text": "It isn't true."},
+          {"text": "It is true, but it doesn't show that middle schoolers need recess."},
+          {"text": "It happened too many years ago to count as evidence."},
+          {"text": "It has no number in it."},
+          {"text": "Nothing. It is Jordan's best evidence."}
         ],
         "answer": 1,
         "hints": [
-          "The tally is about focus after a break, so it is relevant. But how much does one small test prove?",
-          "Numbers don't make evidence useless, and one class can't prove something about every school."
-        ],
-        "praise": "Yes. It is good evidence, and a careful reader would still want more of it."
+          "Pretend you doubt the claim. Does the paper crown change your mind?",
+          "True is one test. What is the other one?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which sentence evaluates Jordan's argument instead of just listing it?",
+        "say": "Mr. Ito counted about 3 students off task on walk days and about 8 on other days. What is the fairest judgment?",
         "options": [
-          {"text": "Jordan gives three reasons and then a conclusion."},
-          {"text": "Jordan's focus reason is strongest because it has a doctors' statement and a tally, but the four square paragraph isn't relevant."},
-          {"text": "Jordan writes about recess at Hillcrest."}
-        ],
-        "answer": 1,
-        "hints": [
-          "Evaluating means judging: strong or weak, and because.",
-          "Two choices describe the essay without judging anything. Which one says how strong the reasons are?"
-        ],
-        "praise": "Exactly. It judges the evidence and says why."
-      },
-      {
-        "type": "choose",
-        "say": "Malik surveyed 40 students in his grade. Which of his claims does that survey support?",
-        "options": [
-          {"text": "Students aren't getting enough sleep."},
-          {"text": "A later start would end bullying."},
-          {"text": "Everyone I know thinks this is a great idea."}
+          {"text": "Relevant, but thin: one class for two weeks"},
+          {"text": "Useless, because he is a teacher"},
+          {"text": "Perfect proof for every school"},
+          {"text": "Not relevant, because walking isn't recess"},
+          {"text": "Strong, because two weeks is a long time"}
         ],
         "answer": 0,
         "hints": [
-          "The survey asked how many hours students sleep on school nights. Which claim is about sleep?",
-          "26 of the 40 said they sleep less than 8 hours. What does that show?"
+          "Does it have to do with a break and focus? Then how much does it prove?",
+          "Who counted, how many classes were there, and for how long?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Jordan's friendship reason has only Talia's story. Which evidence would make it stronger?",
+        "options": [
+          {"text": "A longer story about Talia, with more about how lonely that first month was"},
+          {"text": "A photo of the playground"},
+          {"text": "A survey of 60 sixth graders about how many new friends they made in the first month"},
+          {"text": "Jordan's favorite game"},
+          {"text": "A quote from an elementary student who loves recess"}
         ],
-        "praise": "Right. 26 of 40 sleeping less than 8 hours supports that claim."
+        "answer": 2,
+        "hints": [
+          "How many people does the reason stand on now?",
+          "Which choice is about middle schoolers, about friends, and about more than one person?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence evaluates Jordan's argument, and doesn't just list it?",
+        "options": [
+          {"text": "Jordan gives three reasons and then answers a worry about time."},
+          {"text": "Jordan writes about recess at Hillcrest Middle School for the school newspaper."},
+          {"text": "Jordan's essay is really good."},
+          {"text": "The focus reason is strongest because it has a doctors' statement and a tally."},
+          {"text": "First Jordan talks about focus, then friends, then four square."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Which ones only tell what is in the essay?",
+          "A judgment needs a because. Which one has a judgment and a reason?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Malik surveyed 40 students in his grade, and 26 sleep less than 8 hours. Which statement goes no further than the survey?",
+        "options": [
+          {"text": "Most students in the country sleep too little."},
+          {"text": "A later start would fix everyone's sleep."},
+          {"text": "Every student in his grade is tired."},
+          {"text": "26 students are late for school."},
+          {"text": "About two out of three of the students he asked sleep less than 8 hours."}
+        ],
+        "answer": 4,
+        "hints": [
+          "Whom did Malik ask? Whom didn't he ask?",
+          "Is 26 out of 40 more than half? Is it everyone?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Which part of Malik's argument is each sentence?",
+        "items": [
+          {"text": "School should start at 8:30."},
+          {"text": "We aren't getting enough sleep."},
+          {"text": "26 of 40 students sleep less than 8 hours."}
+        ],
+        "spots": [{"text": "reason"}, {"text": "evidence"}, {"text": "main claim"}],
+        "answer": [2, 0, 1],
+        "layout": "column",
+        "hints": [
+          "What does Malik want the board to do?",
+          "Which one tells why, and which one proves it with a count?"
+        ]
       },
       {
         "type": "done",

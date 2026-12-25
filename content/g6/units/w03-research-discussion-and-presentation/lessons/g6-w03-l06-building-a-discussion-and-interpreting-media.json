@@ -79,96 +79,117 @@
         "show": {"text": "Spoken. Numbers. Pictures. What does each add?"}
       },
       {
-        "type": "choose",
-        "say": "Which question is the most specific?",
-        "options": [
-          {"text": "Do you like stars?"},
-          {"text": "Would a shielded streetlight still light the sidewalk well enough for someone walking a dog at night?"},
-          {"text": "What do you think?"}
-        ],
-        "answer": 1,
-        "hints": [
-          "A specific question names exactly what you want to know.",
-          "Two choices could be about anything. Which one names a kind of light, a place and a person?"
-        ],
-        "praise": "Yes. It names exactly what you want to know, so the answer will be detailed too."
-      },
-      {
-        "type": "choose",
-        "say": "Someone asks: why does light pollution matter for animals? Which answer elaborates with detail?",
-        "options": [
-          {"text": "It's bad for them."},
-          {"text": "Animals are important."},
-          {"text": "Many birds migrate at night, and city lights pull them off course so they crash into buildings. Baby sea turtles crawl toward streetlights instead of the sea."}
-        ],
-        "answer": 2,
-        "hints": [
-          "Elaborating means adding reasons and examples, not just an opinion.",
-          "Which answer names specific animals and what happens to them?"
-        ],
-        "praise": "Right. Two examples with details make the answer convincing."
-      },
-      {
         "type": "sort",
-        "say": "Which format does each piece of information come from?",
+        "say": "Which format gives you each piece of information?",
         "bins": [{"text": "Podcast"}, {"text": "Table"}, {"text": "Diagram"}],
         "items": [
-          {"text": "37 stars counted on the farm", "bin": 1},
-          {"text": "An astronomer explaining why birds get lost", "bin": 0},
-          {"text": "Arrows going up and sideways from an unshielded lamp", "bin": 2},
-          {"text": "4 stars counted in the city center", "bin": 1},
-          {"text": "The host describing a neighbor's worry about safety", "bin": 0},
-          {"text": "A covered lamp with every arrow pointing down", "bin": 2}
+          {"text": "why bright lights pull birds off course", "bin": 0},
+          {"text": "37 stars counted at the farm", "bin": 1},
+          {"text": "arrows going up from a bare lamp", "bin": 2},
+          {"text": "what worries Mr. Fisher", "bin": 0},
+          {"text": "11 stars counted at the edge of town", "bin": 1},
+          {"text": "a covered lamp with every arrow pointing down", "bin": 2}
         ],
         "hints": [
-          "The podcast is people talking, the table is numbers, and the diagram is a picture with arrows.",
-          "Star counts are in the table. Arrows and lamps are in the diagram. Explaining and describing someone's worry are in the podcast."
+          "Is someone explaining, is it a count, or is it something to look at?",
+          "Close your eyes. Which facts could you still get?"
         ]
       },
       {
         "type": "choose",
-        "say": "What does the table add that the podcast does not?",
+        "say": "What does the table add that the podcast can't?",
         "options": [
-          {"text": "Numbers that show how many more stars you can see the farther you are from bright lights."},
-          {"text": "An expert's explanation of skyglow."},
-          {"text": "A picture of how a shielded light works."}
-        ],
-        "answer": 0,
-        "hints": [
-          "The table has only places and numbers. What can numbers prove?",
-          "The explanation is in the podcast and the picture is in the diagram."
-        ],
-        "praise": "Yes. The podcast tells us light hides stars, and the table shows it with evidence."
-      },
-      {
-        "type": "choose",
-        "say": "Which is a fair paraphrase of Mr. Fisher's point of view?",
-        "options": [
-          {"text": "Mr. Fisher hates the stars and doesn't care about birds."},
-          {"text": "Mr. Fisher worries that dimmer or shielded lights will make it harder and less safe to walk at night."},
-          {"text": "Mr. Fisher agrees with everything Dr. Haddad says."}
+          {"text": "an expert's explanation of what skyglow is and why it happens"},
+          {"text": "counts that show the pattern: darker places have more stars"},
+          {"text": "a picture of how a shield works"},
+          {"text": "the reasons animals need the dark"},
+          {"text": "a neighbor's worry about safety"}
         ],
         "answer": 1,
         "hints": [
-          "A fair paraphrase says what the person really thinks, in a way they would agree with.",
-          "Mr. Fisher walks his dog late at night. What is he worried about?"
-        ],
-        "praise": "Right. Mr. Fisher would say yes, that's my worry. That is what makes it fair."
+          "The podcast tells you that lights hide stars. What would make a doubter believe it?",
+          "The table has only places and numbers. What can those do?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Your partner says shielded lights send their light down. Which comment builds on that and adds something new?",
+        "say": "How does the diagram help answer Mr. Fisher's worry?",
         "options": [
-          {"text": "Yeah."},
-          {"text": "I like sea turtles."},
-          {"text": "Building on that, if all the light goes down, a town could use dimmer bulbs and still light the sidewalk, which would save electricity too."}
+          {"text": "It shows that a shielded light still puts its light on the sidewalk."},
+          {"text": "It shows that streetlights are ugly."},
+          {"text": "It proves that streets are safe at night."},
+          {"text": "It shows how many stars he could see."},
+          {"text": "It shows that dim lights are always better."}
+        ],
+        "answer": 0,
+        "hints": [
+          "What does Mr. Fisher need when he walks his dog?",
+          "Follow the arrows on the third lamp. Where do they go?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is a fair paraphrase of Mr. Fisher's view?",
+        "options": [
+          {"text": "Mr. Fisher is scared of the dark."},
+          {"text": "Mr. Fisher doesn't care about birds or stars."},
+          {"text": "Mr. Fisher worries that dimmer streets would be less safe to walk at night."},
+          {"text": "Mr. Fisher wants every light in town turned off after 11."},
+          {"text": "Mr. Fisher agrees with Dr. Haddad about everything."}
         ],
         "answer": 2,
         "hints": [
-          "Building on a comment means connecting to it and adding a new idea.",
-          "One choice only agrees, and one changes the subject. Which one connects and adds?"
+          "Read each one to him. Would he nod?",
+          "Which ones make him sound silly, or change what he said?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Marisol asks, \"Is light pollution bad?\" Which question is more specific?",
+        "options": [
+          {"text": "Is it really, really bad?"},
+          {"text": "What do you think about lights?"},
+          {"text": "Why are there lights?"},
+          {"text": "How does light pollution affect birds that migrate at night?"},
+          {"text": "Isn't light pollution terrible for everybody everywhere?"}
         ],
-        "praise": "Yes. You connected to your partner's idea and moved it forward."
+        "answer": 3,
+        "hints": [
+          "Which one tells you exactly what to look for in the podcast?",
+          "Which ones are still yes or no, or could be about anything?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Kwame says, \"Shielded lights send their light down.\" Which comment builds on that?",
+        "options": [
+          {"text": "Yeah, they do."},
+          {"text": "I like sea turtles."},
+          {"text": "Shielded lights send their light down to the ground."},
+          {"text": "That's wrong."},
+          {"text": "So a town could use dimmer bulbs and still light the sidewalk."}
+        ],
+        "answer": 4,
+        "hints": [
+          "Which ones only agree, repeat or change the subject?",
+          "Which one starts from Kwame's idea and goes a step further?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The farm count was 37 and the city count was 4. Which statement is true?",
+        "options": [
+          {"text": "The farm count was about 3 times the city count."},
+          {"text": "The farm count was a little more than 9 times the city count."},
+          {"text": "The farm count was exactly 33 times the city count."},
+          {"text": "The city count was about half the farm count."},
+          {"text": "The two counts were close."}
+        ],
+        "answer": 1,
+        "hints": [
+          "How many groups of 4 are in 37?",
+          "Is 33 how many more, or how many times as many?"
+        ]
       },
       {
         "type": "done",
