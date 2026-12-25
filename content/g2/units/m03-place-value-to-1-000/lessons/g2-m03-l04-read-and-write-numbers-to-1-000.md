@@ -91,6 +91,7 @@ In the app game, your child taps the numeral that matches a number name, or the 
 - Draw the three boxes (H, T, O) before writing any number you say aloud, so every place gets one digit.
 - Say numbers slowly in two parts with a pause: "six hundred ... eight."
 - Write number names for the hundreds only (two hundred, five hundred) for a few days before adding tens and ones.
+- If spelling is slow, cut a copy of the word list into slips. Your child lays out each name with the slips, reads it, and copies only one or two of them.
 
 ## If your child is ready for more
 

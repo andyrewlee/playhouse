@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 6, on a day when your child is rested. It takes about 15 minutes, one-on-one, and can be split over two days.
+Do the check after lesson 6, on a day when your child is rested. It takes 15 to 30 minutes, one-on-one. If your child builds every number, stop after item 6 and do the rest the next day.
 
 - Call it a game: "Let's see all the things you know about hundreds, tens and ones now."
 - Have the place-value pieces, 10 bundles of ten sticks, paper and a pencil on the table. Your child may use the pieces for any item unless the item says otherwise.

@@ -83,7 +83,7 @@ Copy these onto paper or read them aloud, one at a time. Your child answers, bui
 9. Write the number: 3 ones, 5 hundreds, 2 tens. (Careful: the order is mixed up.)
 10. Use the digits 1, 4 and 7 to write the number with 7 hundreds and 1 ten.
 
-**Answer key:** 1. 4 hundreds. 2. 6 tens. 3. 9 ones. 4. 275. 5. 814. 6. 603. 7. 9 hundreds, 4 tens, 0 ones. 8. 10. 9. 523. 10. 714.
+**Answer key:** 1. 4 hundreds (400 is right too). 2. 6 tens (or 60). 3. 9 ones. 4. 275. 5. 814. 6. 603. 7. 9 hundreds, 4 tens, 0 ones. 8. 10. 9. 523. 10. 714.
 
 The app game asks what a digit stands for, like Step 5. Keep the mat beside the screen so your child can build any number before tapping.
 

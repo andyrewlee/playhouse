@@ -49,7 +49,7 @@ About 8 minutes.
 
 **Say:** "29 is one square away from 30. If one square moves over, what are the two numbers now?"
 
-**Your child:** "30 + 53. That's easy: 83." Some children move the square but still call the other pile 54 and get 84. Say "Count that pile again. It gave a square away."
+**Your child:** "30 + 53. That's easy: 83." Adding 1 and giving it back is right too: "30 + 54 is 84, less 1 is 83." Some children move the square but still call the other pile 54 and get 84. Say "Count that pile again. It gave a square away."
 
 ### Step 4. Predict: new ten or not, from the ones alone (3 min)
 

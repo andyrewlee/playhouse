@@ -31,7 +31,7 @@ About 5 minutes.
 
 **Do:** Set the tin with its "holds 60" note on the table. Tell the story and write 34 and 25 on paper.
 
-**Say:** "Grandpa baked two trays of cookies, 34 on one and 25 on the other. This tin holds 60. Will they all fit? Don't add yet. Just guess."
+**Say:** "A baker has two trays of cookies, 34 on one and 25 on the other. This tin holds 60. Will they all fit? Don't add yet. Just guess."
 
 **Your child:** Often "No, 34 is a lot!" or a guess with no reason. Say "Hold on to that guess. Let's find out."
 

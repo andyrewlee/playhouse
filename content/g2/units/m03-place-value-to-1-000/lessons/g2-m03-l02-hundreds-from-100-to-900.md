@@ -78,7 +78,7 @@ Copy these onto paper or read them aloud, one at a time. Keep the hundred square
 5. Which is 2 hundreds: 2, 20 or 200?
 6. Fill in the missing hundreds: 100, 200, ___, 400, ___, 600.
 7. How many tens are in 100?
-8. Four dollars is 400 cents. How many dimes is that?
+8. Four dollars is 400 cents. A dime is 10 cents. How many dimes is that?
 9. Ellie has 7 boxes of 100 stickers. How many stickers?
 10. Kai wrote three hundred as 3100. What would you tell Kai?
 
