@@ -21,7 +21,7 @@ At one lesson a week, with three short days each, the unit takes about four week
 
 ## Materials for the unit
 
-- 4 paper or thin plastic cups, 2 paper clips, and smooth, thin string that doesn't stretch
+- 4 paper or thin plastic cups, 4 paper clips, and smooth, thin string that doesn't stretch
 - A flashlight
 - Stiff paper, scrap cardboard, tape and scissors
 - Index cards or slips of paper, crayons and pencils

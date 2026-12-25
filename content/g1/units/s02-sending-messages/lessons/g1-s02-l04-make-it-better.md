@@ -12,7 +12,7 @@ The job is to send a quiet voice farther without shouting. The tool is a paper c
 
 When you talk, sound leaves your mouth and spreads out to the front, the sides and even behind you. The listener gets only a small share. Put a cone at your mouth, and its walls keep the sound from spreading to the sides, so more of it heads out the front. The cone adds no sound. It sends more of what you have to where you want it.
 
-Think of pouring water from a bucket into a bottle. Most of it splashes off the sides. With a funnel, it goes where you want it. A cone at your mouth guides sound out, and a cone at your *ear* (narrow end in, very gently) guides it in. That is why people cup a hand behind an ear, and maybe why your dog tips its big ears toward a noise.
+Think of pouring water from a bucket into a bottle. Most of it splashes off the sides. With a funnel, it goes where you want it. A cone at your mouth guides sound out, and a cone at your *ear* (narrow end held just outside it, never in it) guides it in. That is why people cup a hand behind an ear, and maybe why your dog tips its big ears toward a noise.
 
 The shape decides how well it works. A flat sheet does nothing. A cone with its narrow end squashed shut is no good either.
 
