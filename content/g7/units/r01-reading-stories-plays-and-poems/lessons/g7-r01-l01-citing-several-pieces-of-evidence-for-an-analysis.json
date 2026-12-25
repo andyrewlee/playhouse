@@ -76,7 +76,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read Closing Inventory together before this game, and keep it nearby so your child can find the evidence.",
     "screens": [
       {
@@ -85,88 +85,88 @@
         "show": {"text": "Analysis + several pieces of evidence + where each one is = a strong case"}
       },
       {
-        "type": "choose",
-        "say": "Which of these does Closing Inventory say outright?",
-        "options": [
-          {"text": "The building was sold, and the rent would have doubled."},
-          {"text": "Uncle Walt wrote every Paid note on the same night."},
-          {"text": "Uncle Walt will miss the store."}
-        ],
-        "answer": 0,
-        "hints": [
-          "For each one, can you point to a sentence that says exactly that?",
-          "Look at what Uncle Walt says while they eat sandwiches in the back room."
-        ],
-        "praise": "Yes. Uncle Walt says that in his own words, so you can cite it directly."
-      },
-      {
         "type": "sort",
         "say": "Does the story say each one outright, or only suggest it?",
         "bins": [{"text": "Says outright"}, {"text": "Suggests"}],
         "items": [
-          {"text": "Priya wanted a summer job at the pool.", "bin": 0},
-          {"text": "Mrs. Ruiz offered money for her furnace filter.", "bin": 0},
-          {"text": "Uncle Walt forgave many customers' debts.", "bin": 1},
-          {"text": "Uncle Walt is hiding how sad he feels.", "bin": 1}
+          {"text": "Priya wanted to work at the pool.", "bin": 0},
+          {"text": "The building was sold.", "bin": 0},
+          {"text": "Mrs. Ruiz offered an envelope.", "bin": 0},
+          {"text": "Walt wrote the Paid notes himself, all at once.", "bin": 1},
+          {"text": "Mr. Okafor comes for company, not for nails.", "bin": 1},
+          {"text": "Walt is sad about closing.", "bin": 1}
         ],
         "hints": [
-          "For each one, try to find a sentence that says exactly that.",
-          "Does the story ever say Uncle Walt is sad, or does it show him doing things?"
-        ],
-        "praise": "Right. You can tell what the text states from what you work out."
+          "Can you put your finger on a sentence that says exactly that?",
+          "If not, which things that people do or say point to it?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which pieces of evidence together build the case that Uncle Walt forgave the debts? Choose all that fit.",
-        "options": [
-          {"text": "Every Paid note looks new and alike, as if written on the same night."},
-          {"text": "An old pencil note says: Pay when you can."},
-          {"text": "Uncle Walt adds prices in his head and is never wrong."},
-          {"text": "He tells Mrs. Ruiz: You don't owe me anything. Check the book."}
-        ],
-        "answer": [0, 1, 3],
-        "hints": [
-          "For each one, ask: does this tell me anything about money people owed?",
-          "Which one is about how good Walt is at math, not about the ledgers?"
-        ],
-        "praise": "Yes. Three pieces from three places, and each one adds something the others don't."
-      },
-      {
-        "type": "choose",
-        "say": "Uncle Walt says it's just a store three times, wipes a counter that's already clean and stands very still inside a hug. What inference do these support together?",
-        "options": [
-          {"text": "He is glad to be done with the store."},
-          {"text": "He is sadder about closing than he admits."},
-          {"text": "He is angry at Mrs. Ruiz for being late."}
-        ],
-        "answer": 1,
-        "hints": [
-          "Why would someone keep saying something over and over?",
-          "What might a person be holding in if they stand very still while someone hugs them?"
-        ],
-        "praise": "Right. Each clue alone is small, but together they show what he won't say."
-      },
-      {
-        "type": "choose",
-        "say": "You are building a case that the store mattered to its neighborhood. Which piece does NOT belong in that case?",
-        "options": [
-          {"text": "Mr. Okafor comes every day and talks for half an hour."},
-          {"text": "A woman asks whether Walt will still be around to fix her lamp."},
-          {"text": "Priya counts thousands of wood screws."},
-          {"text": "A boy returns a borrowed ladder and says thanks for everything."}
-        ],
+        "say": "Claim: Walt cancelled what people owed him. Which clue could a doubter explain away most easily?",
+        "options": [{"text": "Every Paid note looks written on the same night."}, {"text": "He tells Mrs. Ruiz she owes nothing."}, {"text": "He has the ledgers held with a rubber band."}, {"text": "He pushes her envelope back."}],
         "answer": 2,
         "hints": [
-          "For each one, ask: does this show what the store meant to people?",
-          "Which one is about the things on the shelves, not about the people who came in?"
-        ],
-        "praise": "Yes. Counting screws shows what the store held, not what it meant."
+          "For each clue, what else could it mean?",
+          "Which one would be there even if everybody had paid?"
+        ]
       },
       {
-        "type": "done",
-        "say": "You built cases from several pieces of cited evidence, and you knew which pieces belonged!",
-        "offscreen": "Make one claim about a character in a book you're reading. Find three pieces of evidence from the beginning, middle and end, and show a grown-up how they add up."
-      }
+        "type": "choose",
+        "say": "You have two cards for that claim, both about the new blue ink. Which third card makes the case strongest?",
+        "options": [{"text": "The columns in the ledger are neat."}, {"text": "An old note says \"Pay when you can.\""}, {"text": "The ink is all the same shade."}, {"text": "Priya frowns at the page."}],
+        "answer": 1,
+        "hints": [
+          "Which cards come from the same clue as the ones you have?",
+          "Which one shows how Walt treated people long before?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Someone says, \"Walt is closing because he is tired of the store.\" Which line answers that best?",
+        "options": [{"text": "\"Every screw.\""}, {"text": "\"Count everything.\""}, {"text": "\"You wanted a summer job.\""}, {"text": "\"The rent would have doubled.\""}],
+        "answer": 3,
+        "hints": [
+          "What reason does the claim give? What reason does the story give?",
+          "Which line tells about a choice he didn't really have?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Walt says \"It's just a store\" three times. Which reading fits the rest of his actions best?",
+        "options": [{"text": "He wants customers to stop coming."}, {"text": "He has forgotten that he said it."}, {"text": "He is trying to talk himself into believing it."}, {"text": "He thinks stores are silly."}],
+        "answer": 2,
+        "hints": [
+          "What does he do with the clean counter and in the hug?",
+          "Do his words and his actions match?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Priya writes \"Value: not countable\" beside the ledgers. Which explanation uses the evidence best?",
+        "options": [{"text": "She saw what Walt gave people, and no number could show it."}, {"text": "She ran out of time to add up the sums."}, {"text": "The writing was too faded to read."}, {"text": "Ledgers can't be sold in a store."}],
+        "answer": 0,
+        "hints": [
+          "What had she read in those books, and whom had she seen hug Walt?",
+          "She counted thousands of screws. Would she skip a sum because it was hard?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these clues in the order a reader meets them.",
+        "items": [
+          {"text": "Walt wipes a counter that is already clean."},
+          {"text": "He says it's just a store."},
+          {"text": "Priya finds the notes in blue ink."},
+          {"text": "He won't take Mrs. Ruiz's envelope."},
+          {"text": "He takes down the bell."}
+        ],
+        "hints": [
+          "Which clues come before Priya reaches the last shelf?",
+          "What does he do with his hands at the very end?"
+        ]
+      },
+      {"type": "done", "say": "You built cases from several pieces of cited evidence, and you knew which pieces belonged.", "offscreen": "Make one claim about a character in a book you're reading. Find three pieces of evidence from the beginning, middle and end, and show a grown-up how they add up."}
     ]
   }
 }

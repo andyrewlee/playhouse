@@ -67,7 +67,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read Snow on Grand Street and The Blizzard of 1888 together and sort the slips into the three bowls before this game. Keep them nearby, so your child can look back.",
     "screens": [
       {
@@ -76,86 +76,88 @@
         "show": {"text": "Kept from history. Changed. Invented."}
       },
       {
-        "type": "choose",
-        "say": "Which detail from the story does the historical account support?",
-        "options": [
-          {"text": "A girl named Nell found her brother on a stalled train."},
-          {"text": "The snow began while children were getting ready for school."},
-          {"text": "Telegraph wires snapped under the weight of ice and snow."}
-        ],
-        "answer": 2,
-        "hints": [
-          "For each one, look for it in the account. Does the account name any ordinary people?",
-          "What does the account say happened to the wires on the poles?"
-        ],
-        "praise": "Yes. That detail comes straight from history."
-      },
-      {
         "type": "sort",
-        "say": "Did the author keep each detail from history, or change or invent it?",
-        "bins": [{"text": "Kept from history"}, {"text": "Changed or invented"}],
+        "say": "Check each detail against the account.",
+        "bins": [{"text": "Kept"}, {"text": "Changed"}, {"text": "Invented"}],
         "items": [
-          {"text": "Elevated trains stopped with passengers stuck inside.", "bin": 0},
-          {"text": "People with ladders helped passengers climb down.", "bin": 0},
-          {"text": "The snow starts suddenly on Monday morning.", "bin": 1},
-          {"text": "Nine people sleep on the Brennans' floor.", "bin": 1}
+          {"text": "A train is stuck above the street.", "bin": 0},
+          {"text": "Wires snap under the ice.", "bin": 0},
+          {"text": "The snow begins on Monday as Nell gets ready.", "bin": 1},
+          {"text": "A woman in a fur hat pulls Nell up.", "bin": 2},
+          {"text": "A baby wears Tom's scarf.", "bin": 2},
+          {"text": "Nine people sleep on one floor.", "bin": 2}
         ],
         "hints": [
-          "For each one, check the account. Does it agree, disagree or say nothing?",
-          "When does the account say the rain turned to snow?"
-        ],
-        "praise": "Right. You can tell what the author borrowed from what the author made."
+          "Can you find it in the account? What does the account say?",
+          "If the account is silent, does it say that it didn't happen?"
+        ]
       },
       {
         "type": "choose",
-        "say": "The account says Sunday's rain turned to snow overnight. In the story, the snow begins while Nell buttons her boots on Monday. Why might the author change this?",
-        "options": [
-          {"text": "So the storm takes the family by surprise, which builds suspense."},
-          {"text": "Because the author didn't know when the storm started."},
-          {"text": "So the story will match the account exactly."}
-        ],
-        "answer": 0,
-        "hints": [
-          "How does a sudden storm feel compared with one that started the night before?",
-          "What choice does Tom make right after the snow begins?"
-        ],
-        "praise": "Yes. Authors change history on purpose to shape the story."
-      },
-      {
-        "type": "choose",
-        "say": "What does the account give a reader that the story does not?",
-        "options": [
-          {"text": "What it felt like to search for a brother in the snow."},
-          {"text": "Numbers and results, such as how many people died and how the city changed afterward."},
-          {"text": "Conversations between a family and strangers."}
-        ],
+        "say": "A friend says, \"The account doesn't name Nell, so the author got it wrong.\" What is the best answer?",
+        "options": [{"text": "Yes. Every detail must be in the account."}, {"text": "No. Nell is invented, and that is part of historical fiction."}, {"text": "No. The account is the one that is wrong."}, {"text": "Yes. Nell should have been a real person."}],
         "answer": 1,
         "hints": [
-          "Which text tells you about the wires being buried and the subway?",
-          "Which choices could only come from a story with characters?"
-        ],
-        "praise": "Right. The account gives facts; the story gives the experience."
+          "What is the difference between \"wrong\" and \"made up\"?",
+          "Does the account claim that no girl went out that day?"
+        ]
       },
       {
         "type": "choose",
-        "say": "From the strangers who pull Nell out of the snow to the nine people on the floor, which theme does the story develop?",
-        "options": [
-          {"text": "Cities are too dangerous to live in."},
-          {"text": "Snow"},
-          {"text": "Hard times can turn strangers into family."}
-        ],
-        "answer": 2,
+        "say": "In the story, the storm seems to start from nothing on Monday. What does this change let the author do?",
+        "options": [{"text": "Teach readers when the rain fell"}, {"text": "Leave the date out of the story"}, {"text": "Show that the forecast was right"}, {"text": "Let Tom set out before anyone knows how bad it will be"}],
+        "answer": 3,
         "hints": [
-          "Which choice is just a topic, and which is someone's opinion?",
-          "What does Nell think the storm gave her family?"
-        ],
-        "praise": "Yes. Every act of kindness in the story builds that theme."
+          "If snow had fallen all night, what would Mama have said to Tom?",
+          "What feeling does a sudden storm give a reader?"
+        ]
       },
       {
-        "type": "done",
-        "say": "You compared fiction with history and traced the story's theme!",
-        "offscreen": "Next time you watch something based on a true story, pick one detail and look it up with a grown-up. Was it kept, changed or invented?"
-      }
+        "type": "choose",
+        "say": "Which question can the account answer better than the story?",
+        "options": [{"text": "What was it like to wait for someone who was late?"}, {"text": "How did strangers treat each other?"}, {"text": "What did the city build differently afterward?"}, {"text": "What did a street sound like in the wind?"}],
+        "answer": 2,
+        "hints": [
+          "Which ones are about feelings and small moments?",
+          "Which one looks at the years after the storm?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Real people charged for ladders. In the story the ladder man says, \"Your brother's free.\" Why might the author mix the two?",
+        "options": [{"text": "To set real greed next to an invented kindness that fits the theme"}, {"text": "To show that nobody was ever charged"}, {"text": "To make the ladder man seem foolish"}, {"text": "To explain how ladders were made"}],
+        "answer": 0,
+        "hints": [
+          "Which part is in the account? Which part isn't?",
+          "What is the story saying about strangers?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Trace the theme. Put these moments in order.",
+        "items": [
+          {"text": "Strangers pull Nell out of the snow."},
+          {"text": "The ladder man lets Tom down for nothing."},
+          {"text": "Five people walk home holding one another's coats."},
+          {"text": "Mama puts more water on the stove."},
+          {"text": "Nell thinks the storm has given them a family."}
+        ],
+        "hints": [
+          "Which happens while Nell is still looking for Tom?",
+          "Which thought looks back over the whole day?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence could go in an objective summary?",
+        "options": [{"text": "Brave Nell heroically saves her brother."}, {"text": "The storm is terrifying, but everyone is wonderful."}, {"text": "Mama should not have let Nell go out."}, {"text": "Nell follows the elevated tracks and finds Tom on a stopped train."}],
+        "answer": 3,
+        "hints": [
+          "Which words are judgments, not events?",
+          "Which one would you find in a plain report?"
+        ]
+      },
+      {"type": "done", "say": "You compared fiction with history and traced the story's theme.", "offscreen": "Next time you watch something based on a true story, pick one detail and look it up with a grown-up. Was it kept, changed or invented?"}
     ]
   }
 }

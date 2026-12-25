@@ -69,7 +69,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read The Starter together and play the tug line before this game. Keep it nearby, so your child can look back.",
     "screens": [
       {
@@ -79,87 +79,81 @@
       },
       {
         "type": "choose",
-        "say": "Which of these is a theme of The Starter?",
-        "options": [
-          {"text": "Grief"},
-          {"text": "Something you love survives by being shared, not by being guarded."},
-          {"text": "Lena should have baked bread much sooner."}
-        ],
-        "answer": 1,
+        "say": "Which sentence is a theme and not a topic, an order or a piece of the plot?",
+        "options": [{"text": "Family and memory"}, {"text": "Never hide things from your brother."}, {"text": "Lena finds thirty-one names on a card."}, {"text": "Holding on too tightly can hurt what you want to protect."}],
+        "answer": 3,
         "hints": [
-          "A theme is a full sentence about life that could be true for anyone. Which one is just a word?",
-          "Which one is someone's opinion about what Lena should have done?"
-        ],
-        "praise": "Yes. That sentence is about life, not only about Lena."
+          "Which one is only a word or two? Which one tells you what to do?",
+          "Which one could be true of people who never owned a jar?"
+        ]
       },
       {
         "type": "order",
         "say": "Put these moments in the order they develop the theme.",
         "items": [
-          {"text": "Lena tapes a DO NOT TOUCH sign on the jar."},
-          {"text": "The starter crowds the top of the refrigerator in three jars."},
-          {"text": "Lena finds mold on the third jar."},
-          {"text": "Lena turns over the recipe card and finds a list of names."},
+          {"text": "Lena tapes up a sign that says DO NOT TOUCH."},
+          {"text": "Three jars crowd the top of the refrigerator."},
+          {"text": "Gray mold covers one jar."},
+          {"text": "Lena reads the names on the back of the card."},
           {"text": "Lena and Theo carry small jars door to door."},
-          {"text": "Lena writes new names on the recipe card."}
+          {"text": "Lena adds names in her own handwriting."}
         ],
         "hints": [
-          "Which moments show Lena guarding the starter, and which show her sharing it?",
-          "What does Lena find that changes her mind? Which moments come before that, and which after?"
-        ],
-        "praise": "Right. You traced the theme from guarding to sharing."
-      },
-      {
-        "type": "sort",
-        "say": "Does each detail show Lena guarding the starter or sharing it?",
-        "bins": [{"text": "Guarding"}, {"text": "Sharing"}],
-        "items": [
-          {"text": "She puts the jar where her brother can't reach it.", "bin": 0},
-          {"text": "She won't bake because there would be less.", "bin": 0},
-          {"text": "She writes Share at the bottom of each label.", "bin": 1},
-          {"text": "She gives the bigger half of her loaf to Theo.", "bin": 1}
-        ],
-        "hints": [
-          "For each one, is Lena keeping the starter for herself or giving some of it to someone?",
-          "Which details come from the beginning of the story, and which from the end?"
-        ],
-        "praise": "Yes. The guarding details come early and the sharing details come late. That is how the theme develops."
+          "Which moments show her guarding? Which show her sharing?",
+          "What happens between those two?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which moment is the turning point that changes what Lena believes?",
-        "options": [
-          {"text": "Finding the list of people Grandma gave starter to"},
-          {"text": "Feeding the starter at seven every morning"},
-          {"text": "Being late to swim practice"}
-        ],
+        "say": "Why does the moldy jar matter to the theme?",
+        "options": [{"text": "It shows that Lena is careless."}, {"text": "It shows that guarding can harm the thing you guard."}, {"text": "It shows that starter is hard to make."}, {"text": "It shows that Theo was right to be angry."}],
+        "answer": 1,
+        "hints": [
+          "Why didn't Lena take good care of that jar?",
+          "What did she believe would keep the starter safe? Did it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Lena had read the front of the card a hundred times and never turned it over. What does this detail add?",
+        "options": [{"text": "It shows that Lena knew the recipe but had missed what mattered most."}, {"text": "It shows that Grandma hid the names on purpose."}, {"text": "It shows that the card was too old to read."}, {"text": "It shows that Lena can't bake."}],
         "answer": 0,
         "hints": [
-          "Which moment makes Lena think it had never been the last one?",
-          "What was on the back of the card she had never turned over?"
-        ],
-        "praise": "Right. After the list, Lena sees that sharing is how Grandma kept it alive."
+          "What is on the front? What is on the back?",
+          "Which side tells how the starter really stayed alive?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "At the start Grandma says, \"It'll outlive us all.\" Which later moment shows best that this was true?",
+        "options": [{"text": "Lena feeds the jar at seven each morning."}, {"text": "Lena moves the starter to a bigger jar."}, {"text": "Dolores says hers has been going for more than twenty years."}, {"text": "The loaf comes out a little flat."}],
+        "answer": 2,
+        "hints": [
+          "Which moments are about one jar in one kitchen?",
+          "Which one shows it living on somewhere else?"
+        ]
       },
       {
         "type": "choose",
         "say": "Which sentence belongs in an objective summary?",
-        "options": [
-          {"text": "Lena foolishly lets one of the jars go moldy."},
-          {"text": "The best part is when Lena finally stops being selfish."},
-          {"text": "Lena divides the starter and gives jars to her neighbors."}
-        ],
-        "answer": 2,
+        "options": [{"text": "Lena selfishly hides the starter from her brother."}, {"text": "Lena divides the starter and gives jars to neighbors."}, {"text": "Lena finally does the right thing."}, {"text": "Sadly, one jar goes moldy."}],
+        "answer": 1,
         "hints": [
-          "Which sentences have a word that judges Lena?",
-          "Which sentence just tells what happens, the way a fair reporter would?"
-        ],
-        "praise": "Yes. It tells what happens with no judgment."
+          "Which words tell what the writer thinks of Lena or the events?",
+          "Which sentence could two people who disagree both accept?"
+        ]
       },
       {
-        "type": "done",
-        "say": "You tracked how a theme grew from the beginning to the end, and you summarized fairly!",
-        "offscreen": "Pick a movie your family knows. Tell a grown-up its theme, where it first showed up and what tested it."
-      }
+        "type": "choose",
+        "say": "A friend's summary goes from the funeral straight to Lena giving jars away. Which event must be added?",
+        "options": [{"text": "She is late to swim practice."}, {"text": "She stirs exactly twenty times."}, {"text": "The loaf has a dark crust."}, {"text": "She finds the list of people Grandma shared with."}],
+        "answer": 3,
+        "hints": [
+          "What makes Lena change what she does?",
+          "If you left each one out, which would make the ending hard to understand?"
+        ]
+      },
+      {"type": "done", "say": "You tracked how a theme grew from the beginning to the end, and you summarized fairly.", "offscreen": "Pick a movie your family knows. Tell a grown-up its theme, where it first showed up and what tested it."}
     ]
   }
 }

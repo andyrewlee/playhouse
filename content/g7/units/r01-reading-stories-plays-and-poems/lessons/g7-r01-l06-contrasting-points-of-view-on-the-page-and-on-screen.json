@@ -77,102 +77,83 @@
         "show": {"text": "Leo's view + Mr. Fenwick's view = what the reader knows"}
       },
       {
-        "type": "choose",
-        "say": "How does Leo see Mr. Fenwick in Part 1?",
-        "options": [
-          {"text": "As a scary, unfriendly neighbor who might punish him."},
-          {"text": "As a lonely man who wants a friend."},
-          {"text": "As a kind grandfather figure."}
+        "type": "sort",
+        "say": "Whose view is it?",
+        "bins": [{"text": "Leo's"}, {"text": "Mr. Fenwick's"}, {"text": "Only the reader has both"}],
+        "items": [
+          {"text": "The football was stabbed with a garden fork.", "bin": 0},
+          {"text": "\"Bring gloves\" is a punishment.", "bin": 0},
+          {"text": "The football went flat on rose thorns.", "bin": 1},
+          {"text": "A boy who confesses deserves respect.", "bin": 1},
+          {"text": "Each of them is nervous about the other.", "bin": 2},
+          {"text": "The same words sound like a threat and an invitation.", "bin": 2}
         ],
+        "hints": [
+          "Who tells that part of the story?",
+          "Which ones could you know only after reading both parts?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Leo says he \"knocked on a coffin\". Mr. Fenwick says the boy \"knocked so hard the lion rattled\". What does the difference show?",
+        "options": [{"text": "One of them is lying."}, {"text": "They are talking about different days."}, {"text": "Leo hears his own fear, and Mr. Fenwick hears a nervous boy."}, {"text": "Mr. Fenwick didn't hear the knock."}],
+        "answer": 2,
+        "hints": [
+          "What feeling is in the word \"coffin\"?",
+          "What does Mr. Fenwick notice about the person knocking?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Leo says, \"The door was enormous.\" Which swap would take most of the fear out?",
+        "options": [{"text": "enormous to big"}, {"text": "enormous to huge"}, {"text": "enormous to gigantic"}, {"text": "door to doorway"}],
         "answer": 0,
         "hints": [
-          "What does Leo say the knock sounded like?",
-          "How does Leo feel walking home after Mr. Fenwick says Bring gloves?"
-        ],
-        "praise": "Yes. Leo's words, like coffin and sentenced, show his fear."
-      },
-      {
-        "type": "sort",
-        "say": "Which narrator says each line?",
-        "bins": [{"text": "Leo"}, {"text": "Mr. Fenwick"}],
-        "items": [
-          {"text": "The sound boomed through the house like I'd knocked on a coffin.", "bin": 0},
-          {"text": "I figured he was deciding what to do with my body.", "bin": 0},
-          {"text": "My first feeling was not anger. It was something closer to gladness.", "bin": 1},
-          {"text": "A boy who walks through a hedge to confess deserves to be taken seriously.", "bin": 1}
-        ],
-        "hints": [
-          "Which lines sound scared and exaggerated?",
-          "Which lines sound careful and a little lonely?"
-        ],
-        "praise": "Right. Each narrator's words show their point of view."
+          "Which swaps keep the feeling of being small and scared?",
+          "Which one sounds calm?"
+        ]
       },
       {
         "type": "choose",
-        "say": "What does the reader know by the end that Leo does not?",
-        "options": [
-          {"text": "Mr. Fenwick stabbed the football with a garden fork."},
-          {"text": "Mr. Fenwick is lonely and was glad the boy came to his door."},
-          {"text": "Tess broke the glass on purpose."}
-        ],
+        "say": "Mr. Fenwick's words came out \"stiff and short\". Why does the author give him the reason in Part 2, after we read Leo's part?",
+        "options": [{"text": "So we never learn what he meant"}, {"text": "Because Leo asked him to explain"}, {"text": "To show that he dislikes children"}, {"text": "So we first feel Leo's fear, then see how wrong it was"}],
+        "answer": 3,
+        "hints": [
+          "What did you think of \"Bring gloves\" the first time?",
+          "What did you think after Part 2? What changed?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You are filming the moment Leo climbs the steps, and you want the audience to feel as small as he does. Where does the camera go?",
+        "options": [{"text": "High up, looking down at the house"}, {"text": "Low, near Leo's knees, looking up at the door"}, {"text": "Across the street, showing the whole road"}, {"text": "Inside, close to Mr. Fenwick's smile"}],
         "answer": 1,
         "hints": [
-          "Whose thoughts do we hear in Part 2 that Leo never hears?",
-          "What did Mr. Fenwick feel when the glass broke?"
-        ],
-        "praise": "Yes. Putting two points of view side by side lets the reader know more than either narrator."
+          "What does a door look like from the height of your knees?",
+          "Which camera places show the house from Leo's side?"
+        ]
       },
       {
         "type": "choose",
-        "say": "In shot 1, the camera is low, looking up at the house and the door. What is the effect?",
-        "options": [
-          {"text": "The house looks small and friendly."},
-          {"text": "The audience sees Mr. Fenwick's smile."},
-          {"text": "The house towers over Leo, so the audience feels his fear."}
-        ],
-        "answer": 2,
+        "say": "Which part would be hardest to film without a voice-over?",
+        "options": [{"text": "Mr. Fenwick remembering how his wife called their son"}, {"text": "The ball breaking the glass"}, {"text": "Leo saying sorry six times"}, {"text": "Mr. Fenwick shutting the door"}],
+        "answer": 0,
         "hints": [
-          "When you look up at something from very low, does it seem bigger or smaller?",
-          "Whose feelings does a camera at Leo's height put you inside?"
-        ],
-        "praise": "Right. A low angle makes things loom, so we share Leo's view."
+          "Which ones can you see or hear?",
+          "Which one happens only in someone's mind?"
+        ]
       },
       {
         "type": "choose",
-        "say": "In shot 5, Mr. Fenwick's smile is sharp and close, while Leo is blurry in the background. What does this let the film do?",
-        "options": [
-          {"text": "Show that Leo has left the porch."},
-          {"text": "Make Mr. Fenwick look more frightening."},
-          {"text": "Show both points of view at once: Mr. Fenwick's warmth, and Leo missing it."}
-        ],
+        "say": "In shot 5, Mr. Fenwick's near-smile is sharp, and Leo is a blur behind him. What can this one shot do that Part 1 can't?",
+        "options": [{"text": "Tell us Mr. Fenwick's whole past"}, {"text": "Let us hear what Leo is thinking"}, {"text": "Show his warmth at the same moment Leo misses it"}, {"text": "Prove that Leo was right to be afraid"}],
         "answer": 2,
         "hints": [
-          "What can the audience see in this shot that Leo can't?",
-          "In the written story, which part did you need to read to learn how Mr. Fenwick felt?"
-        ],
-        "praise": "Yes. The film uses focus to do in one picture what the story needed two narrators for."
+          "Who tells Part 1? What does he fail to see?",
+          "What do we see in this shot, and who doesn't?"
+        ]
       },
-      {
-        "type": "sort",
-        "say": "Is each one told only in the written story, or shown only in the film version?",
-        "bins": [{"text": "Only in the written story"}, {"text": "Only in the film version"}],
-        "items": [
-          {"text": "Mr. Fenwick's reason the football came back flat", "bin": 0},
-          {"text": "Leo's joke that he had been sentenced", "bin": 0},
-          {"text": "A knock made louder than real, with an echo", "bin": 1},
-          {"text": "Shadow hiding Mr. Fenwick's face in the dark hall", "bin": 1}
-        ],
-        "hints": [
-          "Which ones are thoughts or explanations a narrator tells you?",
-          "Which ones are sounds, light or pictures?"
-        ],
-        "praise": "Right. Each medium has things it does best."
-      },
-      {
-        "type": "done",
-        "say": "You contrasted two points of view and compared a story with its film version!",
-        "offscreen": "Watch a scene from a show with a grown-up. Point out one camera angle or sound and say whose point of view it puts you in."
-      }
+      {"type": "done", "say": "You contrasted two points of view and compared a story with its film version.", "offscreen": "Watch a scene from a show with a grown-up. Point out one camera angle or sound and say whose point of view it puts you in."}
     ]
   }
 }

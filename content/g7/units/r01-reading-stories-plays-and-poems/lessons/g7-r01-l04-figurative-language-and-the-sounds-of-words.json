@@ -78,7 +78,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read Night Freight and Hail aloud together before this game, so your child has heard the sounds. Keep them nearby, so your child can look back.",
     "screens": [
       {
@@ -88,85 +88,82 @@
       },
       {
         "type": "choose",
-        "say": "It hauls a hollow, hungry horn that howls across the sleeping hills. What does the repeated sound do in these lines?",
-        "options": [
-          {"text": "The repeated sound makes the lines feel fast and cheerful."},
-          {"text": "No sound repeats in these lines."},
-          {"text": "The repeated h sound is like a long breath or a far-off horn, so the lines feel lonely."}
-        ],
+        "say": "\"It hauls a hollow, hungry horn that howls across the sleeping hills.\" What do the h sounds do?",
+        "options": [{"text": "They tap quickly, like rain."}, {"text": "They bang, like a hammer."}, {"text": "They breathe out, like wind or a horn far away."}, {"text": "They hiss, like steam."}],
         "answer": 2,
         "hints": [
-          "Read the lines aloud. Which letter starts almost every important word?",
-          "Make that sound for three seconds. Is it sharp, or soft and breathy?"
-        ],
-        "praise": "Yes. You heard the sound and named its effect."
-      },
-      {
-        "type": "choose",
-        "say": "The poem repeats the refrain clack-clack, clack-clack, away after each stanza. What does the refrain do?",
-        "options": [
-          {"text": "It copies the beat of the wheels and keeps repeating the speaker's wish to go away."},
-          {"text": "It tells the reader the train has stopped."},
-          {"text": "It shows the speaker is angry at the train."}
-        ],
-        "answer": 0,
-        "hints": [
-          "What does clack-clack sound like?",
-          "What word comes after the clacks, again and again? What does the speaker want?"
-        ],
-        "praise": "Right. The sound and the meaning work together."
+          "Say the h words slowly. What does your breath do?",
+          "Is that sound sharp or soft? Near or far?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Is each one mainly a sound device or a figurative comparison?",
-        "bins": [{"text": "Sound device"}, {"text": "Figurative comparison"}],
+        "say": "What is each line doing?",
+        "bins": [{"text": "Repeating a sound"}, {"text": "Comparing two things"}, {"text": "Acting like a person"}],
         "items": [
           {"text": "pinging, popping, pounding", "bin": 0},
-          {"text": "Not the corn. Not the corn. Not the corn.", "bin": 0},
-          {"text": "the green-gray color of an old bruise", "bin": 1},
-          {"text": "as if a giant hand were pressing it into the ground", "bin": 1}
+          {"text": "rattles, rocks and roars", "bin": 0},
+          {"text": "a river made of iron bars", "bin": 1},
+          {"text": "boomed like a drum", "bin": 1},
+          {"text": "mutters something to itself", "bin": 2},
+          {"text": "a hungry horn", "bin": 2}
         ],
         "hints": [
-          "Which ones work by repeating a sound or a line?",
-          "Which ones compare something to something else?"
-        ],
-        "praise": "Yes. Some lines work on the ear and some on the imagination."
+          "Read each one aloud. Does a sound keep coming back?",
+          "If not, is something named as another thing, or given human habits?"
+        ]
       },
       {
         "type": "choose",
-        "say": "In the last stanza, the refrain breaks apart and the poem ends with and I am here. I stay. What does that change show?",
-        "options": [
-          {"text": "The speaker has finally climbed on the train."},
-          {"text": "The train fades away, and the speaker is left behind, still wishing to go."},
-          {"text": "The train is getting louder and closer."}
-        ],
+        "say": "The poet writes \"shuttered mills\" and not \"closed mills\". What does \"shuttered\" add?",
+        "options": [{"text": "The mills are open at night."}, {"text": "The mills may be closed for good."}, {"text": "The mills have pretty windows."}, {"text": "The mills are noisy."}],
         "answer": 1,
         "hints": [
-          "Read the broken refrain aloud slowly. Is the train coming or going?",
-          "The train goes away. Where is the speaker?"
-        ],
-        "praise": "Right. Breaking the pattern is how the poem shows the speaker staying behind."
+          "When does someone board up a place?",
+          "How does that make the town feel?"
+        ]
       },
       {
         "type": "choose",
-        "say": "What does the phrase silent shops and shuttered mills suggest about the speaker's town?",
-        "options": [
-          {"text": "It is busy and growing fast."},
-          {"text": "It is quiet and struggling, with businesses closed."},
-          {"text": "It is brand new."}
-        ],
-        "answer": 1,
+        "say": "In the last stanza the refrain becomes \"clack... clack... away...\" What do the gaps let you hear?",
+        "options": [{"text": "The train is speeding up."}, {"text": "The speaker is falling asleep on the train."}, {"text": "The train has hit something."}, {"text": "The train is getting farther away."}],
+        "answer": 3,
         "hints": [
-          "What does it mean when a shop is silent or a mill is shuttered?",
-          "How might it feel to live in a town like that?"
-        ],
-        "praise": "Yes. Those words carry the feeling of a town that is closing down."
+          "Tap both versions on the table. How are they different?",
+          "When a sound fades, where is the thing that makes it?"
+        ]
       },
       {
-        "type": "done",
-        "say": "You worked out what words mean, what they feel like and how they sound!",
-        "offscreen": "Listen to a favorite song with a grown-up. Find one sound or line that repeats and say what it does to the song."
-      }
+        "type": "choose",
+        "say": "\"And I am here. I stay.\" Why end with such short sentences?",
+        "options": [{"text": "The poet ran out of rhymes."}, {"text": "They make the train seem louder."}, {"text": "They sound flat and still after the moving train."}, {"text": "They show that the speaker is happy to stay."}],
+        "answer": 2,
+        "hints": [
+          "Read the train lines, then this one. What happens to the beat?",
+          "Who is moving, and who isn't?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In Hail, the sentence \"Stalks bent, snapped, folded over\" has no \"and\". What does that do?",
+        "options": [{"text": "It makes the damage come fast, one hit after another."}, {"text": "It makes the hail seem gentle."}, {"text": "It shows that only three stalks broke."}, {"text": "It gives the reader time to rest."}],
+        "answer": 0,
+        "hints": [
+          "Read it aloud with an \"and\", then without. Which is quicker?",
+          "What is happening to the corn at that moment?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Maddie thinks \"Not the corn\" three times. After the storm, water drips \"one slow drop at a time\". What does the change in sound show?",
+        "options": [{"text": "The storm is about to start again."}, {"text": "Maddie has stopped caring about the corn."}, {"text": "The farm has a leaking roof."}, {"text": "Panic has given way to a heavy quiet."}],
+        "answer": 3,
+        "hints": [
+          "How does the repeated line feel when you read it fast?",
+          "How does the slow line feel? What has already happened by then?"
+        ]
+      },
+      {"type": "done", "say": "You worked out what words mean, what they feel like and how they sound.", "offscreen": "Listen to a favorite song with a grown-up. Find one sound or line that repeats and say what it does to the song."}
     ]
   }
 }

@@ -71,7 +71,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read and perform The Understudy and read Waiting in the Wings aloud before this game. Keep them nearby, so your child can look back.",
     "screens": [
       {
@@ -81,85 +81,86 @@
       },
       {
         "type": "choose",
-        "say": "What is a soliloquy?",
-        "options": [
-          {"text": "A speech a character gives alone on stage, saying private thoughts aloud for the audience."},
-          {"text": "A conversation between two characters about their plans."},
-          {"text": "The list of characters at the start of a play."}
-        ],
-        "answer": 0,
+        "say": "Which of these is a soliloquy?",
+        "options": [{"text": "A captain gives orders to her crew."}, {"text": "A king, alone at night, says aloud that he is afraid."}, {"text": "Two friends whisper about a plan."}, {"text": "A narrator reads the setting to the audience."}],
+        "answer": 1,
         "hints": [
-          "Who is on stage when Kenji gives his long speech?",
-          "Who hears what Kenji says by the ghost light?"
-        ],
-        "praise": "Yes. A soliloquy is spoken alone, and only the audience hears it."
+          "Who else is on stage each time?",
+          "In which one do only the people in the seats hear a secret?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why does the playwright use a soliloquy for Kenji's feelings instead of having him tell Sam?",
-        "options": [
-          {"text": "Because Kenji is too shy to speak when other people are around."},
-          {"text": "So the play will be longer."},
-          {"text": "So the audience knows what Kenji is struggling with, even though Sam never finds out."}
-        ],
+        "say": "Kenji says, \"There's this small, mean voice, and it's saying: Good.\" What would change if Sam heard this?",
+        "options": [{"text": "Sam might not trust Kenji's help."}, {"text": "Kenji would forget the lines."}, {"text": "Nothing. Sam already knows."}, {"text": "Ms. Farrell would give Kenji the part."}],
+        "answer": 0,
+        "hints": [
+          "What does the voice want to happen to Sam?",
+          "Who hears it in the play as it is written?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why is the soliloquy placed after Ms. Farrell leaves and before Sam comes in?",
+        "options": [{"text": "The actor playing Sam needs time to rest."}, {"text": "The audience needs to learn who Ms. Farrell is."}, {"text": "It is the one moment when Kenji can choose in secret."}, {"text": "A play must have a long speech in the middle."}],
         "answer": 2,
         "hints": [
-          "Does Sam ever learn that Kenji wanted the lead?",
-          "Who does know, and how does that change the way they watch the ending?"
-        ],
-        "praise": "Right. The form lets the audience know more than the characters do."
+          "What news has Kenji just heard?",
+          "What does he decide before Sam walks in?"
+        ]
       },
       {
         "type": "order",
-        "say": "Put the four parts of the sonnet in order.",
+        "say": "Put the thoughts of the sonnet in order.",
         "items": [
-          {"text": "The speaker learns the lead's lines in the shadows."},
-          {"text": "The speaker's envy grows, and the lie wears thin."},
-          {"text": "The lead stumbles, and the speaker wants him to succeed."},
-          {"text": "The speaker decides to hold the door and let him in."}
+          {"text": "I learned the lead's lines in the shadows."},
+          {"text": "I told myself I didn't want his place."},
+          {"text": "But when he stumbled, I wanted him to shine."},
+          {"text": "I'd rather hold the door and let him in."}
         ],
         "hints": [
-          "Which part starts with the word But?",
-          "Which part is the short rhyming couplet that ends the poem?"
-        ],
-        "praise": "Yes. Build, build, turn, land: that is the sonnet's shape."
+          "Where does the word \"But\" turn the poem?",
+          "Which thought sounds like a final decision?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Is each feature part of Kenji's soliloquy or part of the sonnet?",
-        "bins": [{"text": "Soliloquy"}, {"text": "Sonnet"}],
+        "say": "Which form does each feature belong to?",
+        "bins": [{"text": "The soliloquy"}, {"text": "The sonnet"}, {"text": "Both"}],
         "items": [
-          {"text": "Spoken aloud by a character alone on stage", "bin": 0},
-          {"text": "Includes stage directions such as He turns his back to the seats", "bin": 0},
-          {"text": "Ends with a rhyming couplet", "bin": 1},
-          {"text": "Turns its thought with the word But after the second quatrain", "bin": 1}
+          {"text": "stage directions that show what the hands do", "bin": 0},
+          {"text": "jokes and half sentences, like real talk", "bin": 0},
+          {"text": "a rhyming pair of lines at the end", "bin": 1},
+          {"text": "fourteen lines with a steady beat", "bin": 1},
+          {"text": "one mind changing as we listen", "bin": 2},
+          {"text": "a secret wish for someone else's part", "bin": 2}
         ],
         "hints": [
-          "Which features belong to a play that is performed?",
-          "Which features are about lines, rhyme and stanzas?"
-        ],
-        "praise": "Right. Each form has its own tools."
+          "Which features need a stage? Which need lines and rhyme?",
+          "Which ones would be true of either?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Sam asks if Kenji knows all his lines. Kenji pauses, then says Every one. Why does that moment mean more to the audience than to Sam?",
-        "options": [
-          {"text": "The audience knows Kenji forgot the lines."},
-          {"text": "The soliloquy told the audience Kenji wanted the part, so they hear what his answer costs him."},
-          {"text": "Sam can't hear Kenji's answer."}
-        ],
+        "say": "In the first twelve lines, rhymes are a line apart. In the last two, they come back to back. What does the close rhyme add?",
+        "options": [{"text": "It makes the ending sound unsure."}, {"text": "It makes the decision sound settled."}, {"text": "It starts a new story."}, {"text": "It shows that the speaker is angry."}],
         "answer": 1,
         "hints": [
-          "What did Kenji say about Sam's lines when he was alone?",
-          "What does the audience know about Kenji's wish that Sam doesn't?"
-        ],
-        "praise": "Yes. That is dramatic irony, and the soliloquy created it."
+          "Read the last two lines aloud. Do they sound open or shut?",
+          "What has the speaker just decided?"
+        ]
       },
       {
-        "type": "done",
-        "say": "You explained how a soliloquy and a sonnet use their forms to add meaning!",
-        "offscreen": "Watch a show with a grown-up. When you hear a character's thoughts or see them talk to the camera, explain what that form lets the audience know."
-      }
+        "type": "choose",
+        "say": "Sam says, \"You know all my lines, don't you?\" Kenji pauses. What does the audience understand that Sam doesn't?",
+        "options": [{"text": "Kenji never learned the lines."}, {"text": "Kenji is still angry with Ms. Farrell."}, {"text": "Kenji plans to take the part tomorrow."}, {"text": "Kenji wanted the part badly and is helping anyway."}],
+        "answer": 3,
+        "hints": [
+          "What did we hear when Kenji was alone?",
+          "What does it cost him to say \"Every one\"?"
+        ]
+      },
+      {"type": "done", "say": "You explained how a soliloquy and a sonnet use their forms to add meaning.", "offscreen": "Watch a show with a grown-up. When you hear a character's thoughts or see them talk to the camera, explain what that form lets the audience know."}
     ]
   }
 }
