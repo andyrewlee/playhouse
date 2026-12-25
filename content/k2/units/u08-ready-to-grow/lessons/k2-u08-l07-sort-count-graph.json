@@ -68,7 +68,7 @@
       {
         "type": "show",
         "say": "Let's sort, count and make a graph! A graph is a picture that shows how many.",
-        "show": {"picture": "car"}
+        "show": {"model": {"kind": "graph", "as": "bar", "title": "Pets", "bars": [{"label": "cats", "value": 2}, {"label": "dogs", "value": 4}]}}
       },
       {
         "type": "sort",
@@ -84,7 +84,7 @@
       },
       {
         "type": "count",
-        "say": "This column of the graph has cars. Count the cars.",
+        "say": "Count the cars for our graph. How many?",
         "picture": "car",
         "count": 5,
         "arrangement": "line",
@@ -93,7 +93,7 @@
       },
       {
         "type": "count",
-        "say": "This column has bears. Count the bears.",
+        "say": "Now count the bears. How many?",
         "picture": "bear",
         "count": 3,
         "arrangement": "line",
@@ -102,7 +102,7 @@
       },
       {
         "type": "count",
-        "say": "This column has balls. Count the balls.",
+        "say": "Now count the balls. How many?",
         "picture": "ball",
         "count": 6,
         "arrangement": "line",
@@ -111,20 +111,20 @@
       },
       {
         "type": "choose",
-        "say": "Cars: 5. Bears: 3. The taller column has more. Which?",
-        "options": [{"picture": "car"}, {"picture": "bear"}],
+        "say": "Which group has more, the cars or the bears?",
+        "options": [{"picture": "car", "dots": 5}, {"picture": "bear", "dots": 3}],
         "answer": 0
       },
       {
         "type": "choose",
-        "say": "Cars 5, bears 3, balls 6. Which has the most?",
-        "options": [{"picture": "car"}, {"picture": "bear"}, {"picture": "ball"}],
+        "say": "Cars, bears or balls. Which group has the most?",
+        "options": [{"picture": "car", "dots": 5}, {"picture": "bear", "dots": 3}, {"picture": "ball", "dots": 6}],
         "answer": 2
       },
       {
         "type": "choose",
         "say": "Which group has the fewest?",
-        "options": [{"picture": "car"}, {"picture": "bear"}, {"picture": "ball"}],
+        "options": [{"picture": "car", "dots": 5}, {"picture": "bear", "dots": 3}, {"picture": "ball", "dots": 6}],
         "answer": 1
       },
       {

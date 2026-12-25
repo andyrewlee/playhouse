@@ -69,7 +69,7 @@
         "say": "",
         "pages": [
           {"say": "Let's look in a bug book.", "picture": "book"},
-          {"say": "A caterpillar eats leaves. Munch, munch.", "picture": "bug"},
+          {"say": "A caterpillar eats leaves. Munch, munch.", "picture": "caterpillar"},
           {"say": "A bee drinks sweet juice from flowers.", "picture": "bee"},
           {"say": "A spider catches bugs in its web.", "picture": "web"},
           {"say": "An ant carries crumbs of food home.", "picture": "ant"}
@@ -93,7 +93,7 @@
         "say": "Help each bug find its food. Leaf or flower?",
         "bins": [{"picture": "leaf"}, {"picture": "flower"}],
         "items": [
-          {"picture": "bug", "bin": 0},
+          {"picture": "caterpillar", "bin": 0},
           {"picture": "bee", "bin": 1},
           {"picture": "butterfly", "bin": 1}
         ]

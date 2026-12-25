@@ -79,9 +79,9 @@
         "type": "story",
         "say": "",
         "pages": [
-          {"say": "At the start, the farmer has 2 eggs.", "picture": "farmer"},
-          {"say": "And then the hen lays 1 more egg.", "picture": "hen"},
-          {"say": "How many now? 1, 2, 3. Three eggs! 2 and 1 make 3.", "picture": "egg"}
+          {"say": "At the start, the farmer has 2 eggs.", "picture": "eggs-2"},
+          {"say": "And then the hen lays 1 more egg.", "picture": "eggs-2-plus-1"},
+          {"say": "How many now? 1, 2, 3. Three eggs! 2 and 1 make 3.", "picture": "eggs-3"}
         ]
       },
       {

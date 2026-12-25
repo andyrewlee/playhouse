@@ -77,9 +77,9 @@
         "type": "story",
         "say": "",
         "pages": [
-          {"say": "At the start, the chef baked 5 muffins.", "picture": "chef"},
-          {"say": "And then the chef gave 2 muffins away.", "picture": "muffin"},
-          {"say": "How many now? 1, 2, 3. Three muffins left!", "picture": "muffin"}
+          {"say": "At the start, the chef baked 5 muffins.", "picture": "muffins-5"},
+          {"say": "And then the chef gave 2 muffins away.", "picture": "muffins-2"},
+          {"say": "How many now? 1, 2, 3. Three muffins left!", "picture": "muffins-3"}
         ]
       },
       {
@@ -117,7 +117,7 @@
       },
       {
         "type": "choose",
-        "say": "The farmer eats 1 apple. How many now?",
+        "say": "5 apples. The farmer eats 1. How many now?",
         "options": [{"numeral": 6}, {"numeral": 4}],
         "answer": 1
       },

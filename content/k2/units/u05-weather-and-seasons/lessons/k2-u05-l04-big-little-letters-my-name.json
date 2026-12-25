@@ -75,18 +75,21 @@
       {
         "type": "choose",
         "say": "Here is big C. Tap its little partner.",
+        "look": {"letter": "C"},
         "options": [{"letter": "c"}, {"letter": "m"}],
         "answer": 0
       },
       {
         "type": "choose",
         "say": "Here is big O. Tap its little partner.",
+        "look": {"letter": "O"},
         "options": [{"letter": "t"}, {"letter": "o"}],
         "answer": 1
       },
       {
         "type": "choose",
         "say": "Here is big K. Tap its little partner.",
+        "look": {"letter": "K"},
         "options": [{"letter": "k"}, {"letter": "s"}, {"letter": "u"}],
         "answer": 0
       },
@@ -99,6 +102,7 @@
       {
         "type": "choose",
         "say": "Here is big A. Tap little a.",
+        "look": {"letter": "A"},
         "options": [{"letter": "e"}, {"letter": "a"}, {"letter": "r"}],
         "answer": 1
       },

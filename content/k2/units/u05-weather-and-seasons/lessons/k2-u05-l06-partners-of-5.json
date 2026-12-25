@@ -82,7 +82,7 @@
       {
         "type": "show",
         "say": "Five can be split into two parts. 3 and 2 make 5. They are partners of 5!",
-        "show": {"dots": 5}
+        "show": [{"dots": 3}, {"dots": 2}]
       },
       {
         "type": "build",
@@ -102,13 +102,15 @@
       },
       {
         "type": "choose",
-        "say": "4 are in the frame. How many more make 5?",
+        "say": "Here are 4 dots. How many more make 5?",
+        "look": {"dots": 4},
         "options": [{"dots": 1}, {"dots": 3}],
         "answer": 0
       },
       {
         "type": "choose",
-        "say": "3 counters are red. How many yellow ones make 5?",
+        "say": "These 3 dots are red. How many yellow dots make 5?",
+        "look": {"dots": 3},
         "options": [{"numeral": "2"}, {"numeral": "4"}],
         "answer": 0
       },
@@ -119,13 +121,14 @@
       },
       {
         "type": "choose",
-        "say": "How many are in the other hat?",
+        "say": "5 snowballs. 1 is in one hat. How many are in the other hat?",
         "options": [{"numeral": "3"}, {"numeral": "4"}, {"numeral": "5"}],
         "answer": 1
       },
       {
         "type": "choose",
-        "say": "All 5 are red. How many are yellow?",
+        "say": "All 5 dots are red. How many are yellow?",
+        "look": {"dots": 5},
         "options": [{"numeral": "5"}, {"numeral": "1"}, {"numeral": "0"}],
         "answer": 2
       },
