@@ -151,7 +151,7 @@ Take down the timeline and put the map and passage away first. Your child answer
 
 ## If your child is ready for more
 
-- Compare this map with one of today's states. Which states fit completely inside the Purchase? Which are cut in two?
+- Compare this map with one of today's states. Which states fit completely inside the Purchase? Which are cut in two? (Such as Missouri, Arkansas, Iowa and Nebraska inside; Louisiana, Minnesota and Colorado cut.)
 - The villages had more people than St. Louis. Why don't more people know that? Who drew the maps, and for whom?
 - "Haiti beat France and became free in 1804. The United States didn't recognize it as a country until 1862." What reasons might leaders who owned enslaved people have had?
 
