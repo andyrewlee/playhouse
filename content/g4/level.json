@@ -29,15 +29,6 @@
       ]
     },
     {
-      "id": "g4-ready-02",
-      "prompt": "'A green ribbon is 6 inches long. A blue ribbon is 4 times as long. How long is the blue ribbon? Draw a strip diagram and write an equation with a letter for the number you don't know.' Then: 'A tree is 72 feet tall. It is 8 times as tall as a bush. How tall is the bush?'",
-      "lookFor": "A strip diagram with one strip of 6 for the green ribbon and 4 strips of 6 for the blue one; b = 4 × 6, so 24 inches. 8 × h = 72 (or 72 ÷ 8 = h), so the bush is 9 feet tall.",
-      "ifNotYet": "Go back to unit M01, lesson 2 (Solve times-as-many problems with strip diagrams). Draw a strip for the smaller amount, copy it again and again for the bigger amount, and label the unknown with a letter before solving.",
-      "standards": [
-        "4.OA.A.2"
-      ]
-    },
-    {
       "id": "g4-ready-03",
       "prompt": "'Teo has 5 stickers. Nora has 3 times as many stickers as Teo. Ana has 3 more stickers than Teo. How many stickers do Nora and Ana each have? Which one did you multiply for, and which did you add for? Why?'",
       "lookFor": "Nora has 15 (3 × 5) and Ana has 8 (5 + 3). Times as many means multiply; more than means add.",
@@ -47,57 +38,12 @@
       ]
     },
     {
-      "id": "g4-ready-04",
-      "prompt": "'A school buys 4 boxes of pencils with 125 pencils in each box. It gives away 238 pencils. How many pencils are left? Write an equation with a letter for the number you don't know, then solve it.'",
-      "lookFor": "p = 4 × 125 − 238 (or two equations: 4 × 125 = 500 and 500 − 238 = p), so p = 262 pencils.",
-      "ifNotYet": "Go back to unit M01, lesson 4 (Multi-step problems with a letter for the unknown). Ask 'What do we need to find first?' and write each step's equation on its own line, with a letter for what you don't know yet.",
-      "standards": [
-        "4.OA.A.3"
-      ]
-    },
-    {
       "id": "g4-ready-05",
       "prompt": "'There are 45 people going on a trip, and each van holds 7 people. How many vans do they need?' Then: 'A baker has 45 muffins and puts 7 in each box. How many boxes can the baker fill? What happens to the extra muffins?'",
       "lookFor": "45 ÷ 7 = 6 R3 both times. 7 vans, because the 3 extra people still need a ride. 6 full boxes, with 3 muffins left over, because 3 muffins don't fill a box.",
       "ifNotYet": "Go back to unit M01, lesson 5 (Making sense of remainders). Act out remainder stories with toys and cups, then ask 'What does the leftover part mean here: do we need one more, leave it out, or is it the answer?'",
       "standards": [
         "4.OA.A.3"
-      ]
-    },
-    {
-      "id": "g4-ready-06",
-      "prompt": "Write: 389 + 412 + 205 = 806. 'A friend got this answer. Without working it out exactly, is it reasonable? How do you know?' Then: 'Now find the exact answer.'",
-      "lookFor": "Not reasonable: rounding gives 400 + 400 + 200 = 1,000, so 806 is much too small. The exact sum is 1,006.",
-      "ifNotYet": "Go back to unit M01, lesson 6 (Does the answer make sense? Estimate and check). Before solving any problem, say a rounded estimate out loud, then compare the exact answer with it.",
-      "standards": [
-        "4.OA.A.3"
-      ]
-    },
-    {
-      "id": "g4-ready-07",
-      "prompt": "'Find all the factor pairs of 36.' Then: 'Is 54 a multiple of 6? Is 54 a multiple of 4? How do you know?'",
-      "lookFor": "1 × 36, 2 × 18, 3 × 12, 4 × 9 and 6 × 6. 54 is a multiple of 6, because 6 × 9 = 54. It is not a multiple of 4: 4 × 13 = 52 and 4 × 14 = 56, so counting by 4s skips 54.",
-      "ifNotYet": "Go back to unit M02, lessons 1 to 3 (Factor pairs and rectangles; Finding every factor pair; Is it a multiple?). Build every rectangle you can with 36 tiles or counters and write the factor pair for each, then skip count by 4s to see whether 54 is on the list.",
-      "standards": [
-        "4.OA.B.4"
-      ]
-    },
-    {
-      "id": "g4-ready-08",
-      "prompt": "Write: 1, 2, 9, 17, 21, 29, 51, 57, 97. 'Sort these numbers into prime and composite. Is any of them neither? Tell me how you know about 51.'",
-      "lookFor": "Prime: 2, 17, 29 and 97. Composite: 9, 21, 51 and 57. 1 is neither, because it has only one factor. 51 = 3 × 17, so it has more than two factors and is composite (and 57 = 3 × 19).",
-      "ifNotYet": "Go back to unit M02, lesson 4 (Prime or composite?). Try to build more than one rectangle with that many tiles: a number whose only rectangle is a single row is prime. For bigger numbers, try dividing by 2, 3, 5 and 7.",
-      "standards": [
-        "4.OA.B.4"
-      ]
-    },
-    {
-      "id": "g4-ready-09",
-      "prompt": "'Start at 1 and add 4 each time. Write the first 8 numbers. What do you notice about the numbers that the rule doesn't say?'",
-      "lookFor": "1, 5, 9, 13, 17, 21, 25, 29. Notices that they are all odd (an odd number plus 4 stays odd), or that the ones digits repeat 1, 5, 9, 3, 7.",
-      "ifNotYet": "Go back to unit M02, lessons 5 and 6 (Patterns that follow a rule; What the rule does not say). Make a pattern from a rule, then hunt for a feature the rule doesn't say: odd or even, the ones digits, or what happens every second number.",
-      "standards": [
-        "4.OA.C.5"
       ]
     },
     {
@@ -128,39 +74,12 @@
       ]
     },
     {
-      "id": "g4-ready-13",
-      "prompt": "Write: 503,210 ___ 530,120; 99,999 ___ 100,000; 700,000 + 6,000 + 40 ___ 706,040. 'Write >, < or = in each blank. Explain the first one.'",
-      "lookFor": "<, <, =. Both numbers in the first pair have 5 hundred thousands, but 503,210 has 0 ten thousands and 530,120 has 3, so 503,210 is less.",
-      "ifNotYet": "Go back to unit M03, lesson 4 (Compare numbers to a million). Line up the two numbers in a place value chart and compare from the left, one place at a time.",
-      "standards": [
-        "4.NBT.A.2"
-      ]
-    },
-    {
-      "id": "g4-ready-14",
-      "prompt": "Write: 586,349. 'Round this number to the nearest ten, hundred, thousand, ten thousand and hundred thousand.'",
-      "lookFor": "586,350; 586,300; 586,000; 590,000; 600,000.",
-      "ifNotYet": "Go back to unit M03, lessons 5 and 6 (Round to the nearest thousand and ten thousand; Round to any place). Draw a number line with the two round numbers at the ends and the halfway point marked, place the number, and see which end is closer.",
-      "standards": [
-        "4.NBT.A.3"
-      ]
-    },
-    {
       "id": "g4-ready-15",
       "prompt": "Write: 46,738 + 27,595 and 60,004 − 18,267. 'Solve each one, lining up the places. Then check the subtraction with addition.'",
       "lookFor": "74,333 and 41,737, with the digits lined up by place and the regrouping done correctly, including across the zeros in the second one. Checks it: 41,737 + 18,267 = 60,004.",
       "ifNotYet": "Go back to unit M04, lessons 2 to 5 (Regroup in any place; Subtract with regrouping; Subtract across zeros; Check your work two ways). Use grid paper so each digit gets its own box, and say the place out loud as you regroup ('ten hundreds make one thousand').",
       "standards": [
         "4.NBT.B.4"
-      ]
-    },
-    {
-      "id": "g4-ready-16",
-      "prompt": "Write: 7 × 600 and 3,206 × 4. 'Find each product. Show the second one with an area model or partial products, and tell me what each part means.'",
-      "lookFor": "4,200. 12,824: 3,000 × 4 = 12,000, 200 × 4 = 800 and 6 × 4 = 24, and 12,000 + 800 + 24 = 12,824.",
-      "ifNotYet": "Go back to unit M05, lessons 1 and 3 (Multiply by tens, hundreds and thousands; Multiply up to four digits by one digit). Break the big number into thousands, hundreds, tens and ones on a drawn rectangle, multiply each part, then add.",
-      "standards": [
-        "4.NBT.B.5"
       ]
     },
     {
@@ -179,15 +98,6 @@
       "ifNotYet": "Go back to unit M06, lessons 2 to 6 (Sharing by place value; Remainders and checking with multiplication; Division with area models; Breaking apart the dividend; Dividing four-digit numbers). Share play money (hundreds, tens and ones) into equal piles, trading one bill for ten smaller ones when it won't share evenly.",
       "standards": [
         "4.NBT.B.6"
-      ]
-    },
-    {
-      "id": "g4-ready-19",
-      "prompt": "Give your child a paper rectangle. 'Fold it into thirds and color 2 of the thirds. Now fold it in half the other way, and in half again. What fraction is colored now? Why are the two fractions equal?' Then: 'Fill in the missing numbers: 3/4 = ?/12, 2/5 = ?/10, 6/10 = ?/100.'",
-      "lookFor": "8/12. Each third is now cut into 4 equal parts, so there are 4 times as many parts and 4 times as many colored ones, but the colored part is the same size: 2/3 = (4 × 2)/(4 × 3) = 8/12. 9, 4 and 60.",
-      "ifNotYet": "Go back to unit M07, lessons 1 and 2 (Why equal fractions are equal; Make equivalent fractions). Fold and color paper strips, fold again and count the parts, and write the multiplication for the top and the bottom each time.",
-      "standards": [
-        "4.NF.A.1"
       ]
     },
     {
@@ -227,15 +137,6 @@
       ]
     },
     {
-      "id": "g4-ready-24",
-      "prompt": "'Bread needs 2 3/4 cups of flour and muffins need 1 2/4 cups. How much flour is that in all? The bag had 6 cups. How much is left? Draw a picture or write an equation for each step.'",
-      "lookFor": "2 3/4 + 1 2/4 = 4 1/4 cups in all. 6 − 4 1/4 = 1 3/4 cups left.",
-      "ifNotYet": "Go back to unit M08, lesson 6 (Fraction story problems). Bake something together, add up the measuring cups out loud, and draw each amount as a bar.",
-      "standards": [
-        "4.NF.B.3.d"
-      ]
-    },
-    {
       "id": "g4-ready-25",
       "prompt": "'Draw a number line from 0 to 2 and mark the thirds. Show 5/3 with jumps of 1/3. Write it as a multiplication.'",
       "lookFor": "5 jumps of 1/3 that land on 5/3, between 1 and 2 (at 1 2/3), and 5/3 = 5 × 1/3.",
@@ -254,39 +155,12 @@
       ]
     },
     {
-      "id": "g4-ready-27",
-      "prompt": "'Each serving of trail mix needs 3/8 cup of raisins. How many cups of raisins do you need for 5 servings? Between which two whole numbers is your answer?'",
-      "lookFor": "5 × 3/8 = 15/8, or 1 7/8 cups, which is between 1 and 2.",
-      "ifNotYet": "Go back to unit M09, lessons 5 and 6 (Fraction story problems with drawings; Fraction story problems with equations). Draw each serving as a bar of eighths, then write the matching equation under the drawing.",
-      "standards": [
-        "4.NF.B.4.c"
-      ]
-    },
-    {
-      "id": "g4-ready-28",
-      "prompt": "Put out some dimes and pennies. 'Write 4/10 as hundredths.' Then: 'Add 3/10 + 25/100.'",
-      "lookFor": "40/100. 55/100, because 3/10 = 30/100 (3 dimes are 30 cents) and 30/100 + 25/100 = 55/100.",
-      "ifNotYet": "Go back to unit M10, lessons 1 and 2 (Tenths and hundredths; Add tenths and hundredths). Trade dimes for pennies: each dime is 10 pennies, so tenths become hundredths.",
-      "standards": [
-        "4.NF.C.5"
-      ]
-    },
-    {
       "id": "g4-ready-29",
       "prompt": "'Write these as decimals: 7/10, 62/100, 5/100, 3 4/10.' Then draw a number line from 0 to 1 marked in tenths. 'Show where 0.3 and 0.75 go.'",
       "lookFor": "0.7, 0.62, 0.05 and 3.4. 0.3 on the third tenth mark, and 0.75 halfway between 0.7 and 0.8.",
       "ifNotYet": "Go back to unit M10, lessons 3 and 4 (Write tenths and hundredths as decimals; Decimals on a number line). Write money amounts both ways ('62 cents is 0.62 of a dollar') and place decimals on a meter stick marked in tenths.",
       "standards": [
         "4.NF.C.6"
-      ]
-    },
-    {
-      "id": "g4-ready-30",
-      "prompt": "Write: 0.5 ___ 0.45; 0.08 ___ 0.8; 0.30 ___ 0.3; 1.2 ___ 0.99. 'Write >, < or = in each blank, and explain the first one.'",
-      "lookFor": ">, <, = and >. 0.5 is 50 hundredths, which is more than 45 hundredths (5 dimes are more than 4 dimes and 5 pennies).",
-      "ifNotYet": "Go back to unit M10, lessons 5 and 6 (Compare decimals; Decimals of the same whole). Shade decimals on hundred grids of the same size and compare them, or show them with dimes and pennies.",
-      "standards": [
-        "4.NF.C.7"
       ]
     },
     {
@@ -305,33 +179,6 @@
       "ifNotYet": "Go back to unit M11, lessons 3 and 4 (Measurement word problems with diagrams; Fractions, decimals and money in measurement). Plan real times and real purchases together, drawing a number line for elapsed time and counting money out loud.",
       "standards": [
         "4.MD.A.2"
-      ]
-    },
-    {
-      "id": "g4-ready-33",
-      "prompt": "'A jug holds 2 liters of juice. You pour 4 glasses of 250 milliliters each. How much juice is left? Answer in milliliters and in liters.' Then: 'One bag of apples has a mass of 3 kilograms. Another has a mass of 1,800 grams. How much more mass does the first bag have?'",
-      "lookFor": "2 liters = 2,000 milliliters, 4 × 250 = 1,000, and 2,000 − 1,000 = 1,000 milliliters, which is 1 liter. 3,000 − 1,800 = 1,200 grams more.",
-      "ifNotYet": "Go back to unit M11, lesson 3 (Measurement word problems with diagrams). Use a measuring cup and a liter bottle at the sink, and change both amounts to the same unit before adding or subtracting.",
-      "standards": [
-        "4.MD.A.2"
-      ]
-    },
-    {
-      "id": "g4-ready-34",
-      "prompt": "'A rug is 9 feet long and 6 feet wide. What is its area? What is its perimeter?' Then: 'A garden has an area of 72 square meters. One side is 8 meters long. How long is the other side? What is the perimeter?'",
-      "lookFor": "54 square feet and 30 feet. 9 meters, because 8 × 9 = 72, and a perimeter of 34 meters (8 + 9 + 8 + 9). With the units each time.",
-      "ifNotYet": "Go back to unit M11, lesson 5 (Area and perimeter formulas). Write A = l × w and P = 2 × l + 2 × w on a card and use them on real rectangles at home: a rug, a table, a book.",
-      "standards": [
-        "4.MD.A.3"
-      ]
-    },
-    {
-      "id": "g4-ready-35",
-      "prompt": "Write: 'Ten leaves we measured, in inches: 1 1/2, 1 3/4, 2, 1 1/2, 1 7/8, 1 1/2, 2 1/4, 1 3/4, 2, 1 5/8.' 'Make a line plot from 1 1/2 to 2 1/4, marked in eighths. How much longer is the longest leaf than the shortest? If you laid the three 1 1/2-inch leaves end to end, how long would they be?'",
-      "lookFor": "A number line from 1 1/2 to 2 1/4 marked in eighths, with 3 Xs at 1 1/2, 1 at 1 5/8, 2 at 1 3/4, 1 at 1 7/8, 2 at 2 and 1 at 2 1/4. 3/4 inch longer (2 1/4 − 1 1/2). 4 1/2 inches (1 1/2 + 1 1/2 + 1 1/2).",
-      "ifNotYet": "Go back to unit M11, lesson 6 (Line plots with halves, fourths and eighths). Measure real leaves, crayons or pencils to the nearest eighth of an inch, plot them, and ask one 'how much longer' question each time.",
-      "standards": [
-        "4.MD.B.4"
       ]
     },
     {
@@ -354,49 +201,12 @@
       ]
     },
     {
-      "id": "g4-ready-38",
-      "prompt": "Draw a right angle split into two parts by a ray, and label one part 35°. 'How big is the other part? Write an equation with a letter.' Then: 'Two angles together make a straight line, which is 180 degrees. One of them is 112 degrees. How big is the other one?'",
-      "lookFor": "35 + a = 90, so a = 55 degrees. 112 + b = 180, so b = 68 degrees.",
-      "ifNotYet": "Go back to unit M12, lessons 5 and 6 (Angles add up; Finding unknown angles). Cut a paper right angle into two pieces, measure both and add them; then cover one measure and find it from the other.",
-      "standards": [
-        "4.MD.C.7"
-      ]
-    },
-    {
       "id": "g4-ready-39",
       "prompt": "'Draw and label a point, a line, a line segment and a ray. Then draw an acute angle, a right angle, an obtuse angle, two parallel lines and two perpendicular lines.' Then write the capital letters H, L, N, V and Z. 'Which letters have parallel lines? Which have perpendicular lines? Which have acute angles?'",
       "lookFor": "A line with arrows at both ends, a segment with two endpoints, a ray with one endpoint and one arrow, and each angle and pair of lines drawn correctly. Parallel: H, N and Z. Perpendicular: H and L. Acute angles: N, V and Z.",
       "ifNotYet": "Go back to unit M13, lessons 1 to 3 (Points, lines, line segments and rays; Right, acute and obtuse angles; Parallel and perpendicular lines). Go on a hunt around the house for each kind of line and angle, checking right angles with the corner of a sheet of paper.",
       "standards": [
         "4.G.A.1"
-      ]
-    },
-    {
-      "id": "g4-ready-40",
-      "prompt": "Draw a square, a rhombus that isn't a square, a trapezoid with no right angles, a right triangle, an equilateral triangle and a regular hexagon. 'Which shapes have at least one pair of parallel sides? Which have a right angle? Which one is a right triangle, and how do you know? Can a triangle have two right angles?'",
-      "lookFor": "Parallel sides: the square, the rhombus, the trapezoid and the hexagon. A right angle: the square and the right triangle. The right triangle is the triangle with a right angle (checked with a paper corner). No: with two right angles, two sides would be parallel and could never meet to close the triangle.",
-      "ifNotYet": "Go back to unit M13, lessons 4 and 5 (Sorting shapes by sides and angles; Right triangles). Sort paper shapes by a rule ('has a right angle', 'has parallel sides') and use the corner of a sheet of paper to test for right angles.",
-      "standards": [
-        "4.G.A.2"
-      ]
-    },
-    {
-      "id": "g4-ready-41",
-      "prompt": "Draw a rectangle that isn't a square, a square, an equilateral triangle, a regular hexagon, the letter A and the letter S. 'Draw every line of symmetry on each one. How many does each have?'",
-      "lookFor": "Rectangle 2, square 4, equilateral triangle 3, regular hexagon 6, A 1 and S 0.",
-      "ifNotYet": "Go back to unit M13, lessons 6 and 7 (Lines of symmetry: fold and match; Finding every line of symmetry). Cut the shapes out of paper and fold them every way you can, counting the folds where both halves match exactly.",
-      "standards": [
-        "4.G.A.3"
-      ]
-    },
-    {
-      "id": "g4-ready-42",
-      "prompt": "'A library has 48,267 books and gets 19,845 more. Round each number to the nearest thousand to estimate the total. Then find the exact total. Is it close to your estimate?'",
-      "lookFor": "48,000 + 20,000 = 68,000. The exact total is 68,112, which is close to the estimate.",
-      "ifNotYet": "If the rounding was hard, go back to unit M03, lesson 6; if the adding was, unit M04, lesson 6 (Word problems with big numbers). Make 'estimate first' a habit: say a rounded answer before solving, then compare.",
-      "standards": [
-        "4.NBT.A.3",
-        "4.NBT.B.4"
       ]
     },
     {
@@ -410,26 +220,6 @@
       ]
     },
     {
-      "id": "g4-ready-44",
-      "prompt": "'The community garden is 23 meters long and 15 meters wide. What is its area? How much fence goes all the way around it?'",
-      "lookFor": "23 × 15 = 345 square meters (for example 20 × 15 = 300 and 3 × 15 = 45). 23 + 15 + 23 + 15 = 76 meters of fence.",
-      "ifNotYet": "If the multiplying was hard, go back to unit M05, lesson 4; if the formulas were, unit M11, lesson 5. Draw the garden as an area model, labeling both the sides and the parts.",
-      "standards": [
-        "4.MD.A.3",
-        "4.NBT.B.5"
-      ]
-    },
-    {
-      "id": "g4-ready-45",
-      "prompt": "'A farm picked 1,342 apples. They pack them in bags of 6. How many bags can they fill, and how many apples are left over? Each full bag sells for $4. How much money do the full bags bring in?'",
-      "lookFor": "1,342 ÷ 6 = 223 R4, so 223 full bags with 4 apples left over. 223 × 4 = $892. Explains that the 4 leftover apples don't make a bag to sell.",
-      "ifNotYet": "Go back to unit M06, lesson 6 (Dividing four-digit numbers) and unit M01, lesson 5 (Making sense of remainders). After dividing, always ask 'What does the remainder mean here?' before the next step.",
-      "standards": [
-        "4.OA.A.3",
-        "4.NBT.B.6"
-      ]
-    },
-    {
       "id": "g4-ready-46",
       "prompt": "'Write 3/5 as tenths, then as a decimal. Which is longer: 3/5 of a meter or 0.55 of a meter? How do you know?'",
       "lookFor": "6/10, which is 0.6. 3/5 of a meter is longer, because 0.6 is 0.60, and 60 hundredths is more than 55 hundredths.",
@@ -437,36 +227,6 @@
       "standards": [
         "4.NF.A.1",
         "4.NF.C.7"
-      ]
-    },
-    {
-      "id": "g4-ready-47",
-      "prompt": "'Nora runs 3/4 of a mile every day for 5 days. How far does Nora run in all? Show it on a number line. Teo runs 4 miles that week. Who runs farther, and by how much?'",
-      "lookFor": "5 × 3/4 = 15/4 = 3 3/4 miles, shown as 5 jumps of 3/4 on a number line. Teo runs farther, by 1/4 mile.",
-      "ifNotYet": "Go back to unit M09, lesson 5 (Fraction story problems with drawings) and unit M11, lesson 4 (Fractions, decimals and money in measurement). Draw a number line in fourths and hop along it once for each day.",
-      "standards": [
-        "4.MD.A.2",
-        "4.NF.B.4.c"
-      ]
-    },
-    {
-      "id": "g4-ready-48",
-      "prompt": "'Draw a right angle. Draw a ray inside it so that one part is 30 degrees. How big is the other part? Is each part acute, right or obtuse? What about the whole angle?'",
-      "lookFor": "60 degrees (90 − 30). Both parts are acute, because each is less than 90 degrees; the whole angle is a right angle.",
-      "ifNotYet": "Go back to unit M12, lesson 5 (Angles add up) and unit M13, lesson 2 (Right, acute and obtuse angles). Measure each part with a protractor, add them, and name each angle as you go.",
-      "standards": [
-        "4.MD.C.7",
-        "4.G.A.1"
-      ]
-    },
-    {
-      "id": "g4-ready-49",
-      "prompt": "'Draw a right triangle that has a line of symmetry. Then draw a right triangle that has no line of symmetry.'",
-      "lookFor": "A right triangle with two equal sides beside the right angle, with its line of symmetry from the right angle to the middle of the longest side. A right triangle with three sides of different lengths, which has no line of symmetry.",
-      "ifNotYet": "Go back to unit M13, lessons 5 and 7 (Right triangles; Finding every line of symmetry). Cut right triangles of different shapes from paper and fold each one to test it.",
-      "standards": [
-        "4.G.A.2",
-        "4.G.A.3"
       ]
     },
     {

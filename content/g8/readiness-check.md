@@ -2,18 +2,17 @@
 
 ## What this is for
 
-At the end of Grade 8, this check answers one question: is your child ready for 9th grade and high school, and if a few things are still wobbly, what should you go back to? It looks at all 101 Common Core Grade 8 standards (33 math and 68 English language arts), plus the 18 grades 6 to 8 standards for writing in history, science and technical subjects, and at the big ideas of the year's science and history. It has 151 items over 10 days, all but two of the days done side by side. Most items are short. The exceptions are 10 longer math problems, and 10 items that go with new texts to read and a piece to write from them. Your child does those 20 alone. It is not a test and there is no pass or fail. Most teenagers are solid on most standards and still growing on a few, and that is normal.
+At the end of Grade 8, this check answers one question: is your child ready for 9th grade and high school, and if a few things are still wobbly, what should you go back to? It looks at all 101 Common Core Grade 8 standards (33 math and 68 English language arts), plus the 18 grades 6 to 8 standards for writing in history, science and technical subjects, and at the big ideas of the year's science and history. It has 124 items over 9 days, all but two of the days done side by side. Most items are short. The exceptions are 10 longer math problems, and 10 items that go with new texts to read and a piece to write from them. Your child does those 20 alone. It is not a test and there is no pass or fail. Most teenagers are solid on most standards and still growing on a few, and that is normal.
 
-**When:** after the last units, or whenever your child has finished Grade 8. Spread the 10 days over two or three weeks, one day of the check at a time. If you need another day or two, take it.
+**When:** after the last units, or whenever your child has finished Grade 8. Spread the 9 days over two or three weeks, one day of the check at a time. If you need another day or two, take it.
 
 ## How to split it
 
-Today gives this check 10 days: 4 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Most items at this grade take 2 to 4 minutes, because your child shows how they know, so plan on an hour or a little more a day. If that is too long, stop after 40 minutes and finish that day's items the next day.
+Today gives this check 9 days: 3 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Most items at this grade take 2 to 4 minutes, because your child shows how they know, so plan on about 50 minutes for math days 1 and 2, and an hour or a little more for most other days. If that is too long, stop after 40 minutes and finish that day's items the next day.
 
-- **Math day 1:** items 1 to 19 (irrational numbers, exponents, scientific notation, slope and linear equations).
-- **Math day 2:** items 20 to 38 (systems, functions, transformations, similarity and angles).
-- **Math day 3:** items 39 to 55 (the Pythagorean theorem, volume, data and mixed items).
-- **Math day 4:** items 167 to 176 (longer problems to work alone, in writing).
+- **Math day 1:** items 2 to 26 (irrational numbers, exponents, scientific notation, slope, linear equations, systems and functions).
+- **Math day 2:** items 27 to 54 (more functions, transformations, similarity, the Pythagorean theorem, volume, data and mixed items).
+- **Math day 3:** items 167 to 176 (longer problems to work alone, in writing).
 - **English day 1:** items 56 to 63, 108 to 115 and 120 to 122 (a story, a play and its film, a poem, and language).
 - **English day 2:** items 67 to 80, 104, 105, 117 to 119, 131, 132 and 136 (four fact texts, judging speeches, word meanings and three short pieces of writing).
 - **English day 3:** items 86 to 92, 99, 128, 102, 103, 106, 107, 134, 135 and 137 to 142 (writing done ahead, a discussion and a speech, and writing in history and science).
@@ -23,7 +22,7 @@ Today gives this check 10 days: 4 for the math, after the last math unit, 4 for 
 
 Some numbers are skipped on purpose: those questions were taken out, and the rest kept their numbers so that saved marks still fit.
 
-Math day 4 stands by itself and takes about an hour and 20 minutes, in two sittings. Do it last of the math days. **Math day 4: on your own**, below, says how to run it and how to score it.
+Math day 3 stands by itself and takes about an hour and 20 minutes, in two sittings. Do it last of the math days. **Math day 3: on your own**, below, says how to run it and how to score it.
 
 English day 4 stands by itself too and takes about two and a half hours, in two sittings. Do it last of the English days. **English day 4: on your own**, below, says how to run it and how to score the writing.
 
@@ -33,12 +32,12 @@ Do the English days in order, because later days use texts and writing from earl
 
 Most of the writing for English day 3 should be done ahead of time, during your usual writing time, and scored on the day: an informative piece about the Dust Bowl (items 86 to 89), a short story (items 90 to 92 and 128), a paragraph about the myth (item 99), a procedure with its results (items 134 and 135), and a short research project (items 139 and 140). Start about two weeks before. The informative piece is meant to take two days and the research project two or three. Item 142 looks back at two weeks of writing, so mark it at the end. That day takes about an hour and a half, so split it in two.
 
-Some items are mixed (48 to 55, 80, 99, 119, 128, 156, 157 and 166). They put skills from different lessons together, such as working out a tank's volume and then writing it in scientific notation, or using what a story borrows from a myth as the evidence for a written analysis, the way 9th grade will ask your child to.
+Some items are mixed (49, 51, 54, 80, 99, 119, 128, 156, 157 and 166). They put skills from different lessons together, such as writing a function for each of two clubs and finding when they have the same amount of money, or using what a story borrows from a myth as the evidence for a written analysis, the way 9th grade will ask your child to.
 
 ## What you need
 
-- **Math days:** paper and a pencil, grid paper, tracing paper (or baking paper), a ruler and a protractor, and a calculator for checking at the end only. Keep its square root key off limits for items 4, 5, 8 and 49.
-- **Math day 4:** Problems to Work Alone, from the end of this page, copied out or printed; plenty of paper and a pencil; grid paper, a ruler, and a simple calculator for the second sitting.
+- **Math days 1 and 2:** paper and a pencil, grid paper, tracing paper (or baking paper), a ruler and a protractor, and a calculator for checking at the end only. Keep its square root key off limits for items 8 and 49.
+- **Math day 3:** Problems to Work Alone, from the end of this page, copied out or printed; plenty of paper and a pencil; grid paper, a ruler, and a simple calculator for the second sitting.
 - **English day 4:** The Price of a Late Book, Benjamin Franklin Remembers, Let the Fines Go, A Fair Reminder, the memo to the Fairmont library board, and the two pages after them, copied out or printed; paper and a pencil; a computer with a keyboard and a writing program, with the spelling and grammar checkers off; a clock.
 - **English, reading:** the texts at the end of this page, copied out or printed; paper and a pencil.
 - **English, any day (writing, speaking and language):** paper and a pencil; a computer or tablet with a keyboard and a writing program; a dictionary and thesaurus, in print or as an app that works without the internet; index cards for speaking notes; the texts from English days 1 and 2. A third person for the discussion in items 102 and 103 helps but is not needed.
@@ -62,9 +61,9 @@ Some items are mixed (48 to 55, 80, 99, 119, 128, 156, 157 and 166). They put sk
 - **Getting there:** some items marked Got it or Getting there, or Got it only today. Keep it in the summer plan and look again in 2 to 3 weeks.
 - **Not yet:** most of its items marked Not yet. This is information, not a verdict. Each item's "If not yet" names the Grade 8 unit and lesson to go back to and a short activity. Use it for 15 to 20 minutes, 3 or 4 days a week, for 2 or 3 weeks, then try just those items again on a new day.
 
-Your child is ready for 9th grade when most math and English standards are ready and the rest are getting there. A few Not yet marks don't mean waiting: start 9th grade and keep a short daily practice for those skills beside it. Linear equations, systems and functions (items 12 to 30) and exponents and square roots (items 4 to 11) are worth a few minutes every day until they are smooth, because Algebra 1 in 9th grade is built on them. In English, citing the strongest evidence (items 57, 177 and 180) and judging an argument (items 73, 105 and 179) matter most, because high school classes ask for them in almost every essay.
+Your child is ready for 9th grade when most math and English standards are ready and the rest are getting there. A few Not yet marks don't mean waiting: start 9th grade and keep a short daily practice for those skills beside it. Linear equations, systems and functions (items 12 to 30) and exponents and square roots (items 7 to 10) are worth a few minutes every day until they are smooth, because Algebra 1 in 9th grade is built on them. In English, citing the strongest evidence (items 57, 177 and 180) and judging an argument (items 73, 105 and 179) matter most, because high school classes ask for them in almost every essay.
 
-## Math day 4: on your own
+## Math day 3: on your own
 
 On the other math days you sit side by side, most questions are about one skill, and you can give a hint. Today your child works alone, on purpose. Public schools test math every year from Grade 3 to Grade 8. Many of them ask a child to explain in writing, to find somebody's mistake, to join several topics in one problem, and to keep going for an hour or more. Today shows whether your child can do that too. These problems are meant to be harder than the rest of this check.
 
@@ -77,7 +76,7 @@ On the other math days you sit side by side, most questions are about one skill,
 - **What you may not do.** Explain a problem, say what to do first, or show by your face that an answer is wrong.
 - **Calculator.** No calculator in the first sitting. In the second, a simple one is fine.
 - **Time.** The minutes are there to help you plan, not to stop anyone. If your child is still working well, let them finish, and write down how long it took.
-- **If it is too much.** If the first three all get a circle, stop. Leave this day for another month, and use the other three math days to choose what to work on.
+- **If it is too much.** If the first three all get a circle, stop. Leave this day for another month, and use the other two math days to choose what to work on.
 
 ### Scoring it
 
@@ -412,7 +411,7 @@ Della Haskins, Callis
 
 ### Problems to Work Alone
 
-*Math day 4. Your child works these alone, on their own paper.*
+*Math day 3. Your child works these alone, on their own paper.*
 
 **167.** A tank can hold 90 liters. Water drains out of it at a steady rate. After 4 minutes there are 62 liters left, and after 10 minutes there are 47 liters.
 

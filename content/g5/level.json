@@ -20,75 +20,12 @@
   ],
   "readiness": [
     {
-      "id": "g5-ready-01",
-      "prompt": "Write: 3 × (4 + 6) − 2 and (18 − 3) ÷ 5 + 7. 'Work these out. Tell me what you did first and why.' Then write 2 + 3 × 4 = 20. 'Put parentheses in so this is true.'",
-      "lookFor": "28 (4 + 6 = 10 first, because of the parentheses, then 3 × 10 = 30, then 30 − 2 = 28). 10 (18 − 3 = 15, then 15 ÷ 5 = 3, then 3 + 7 = 10). (2 + 3) × 4 = 20.",
-      "ifNotYet": "Go back to Grade 5 unit M01, lesson 1 (Parentheses first). Write an expression on a card, cup your hands around the parentheses and work out what's inside first. Make up a few where moving the parentheses changes the answer.",
-      "standards": [
-        "5.OA.A.1"
-      ]
-    },
-    {
       "id": "g5-ready-02",
       "prompt": "Write: 2 × [5 + (9 − 3)] and {20 − [3 × (4 − 1)]} ÷ 11. 'Work these out, from the inside out.'",
       "lookFor": "22 (9 − 3 = 6, 5 + 6 = 11, 2 × 11 = 22). 1 (4 − 1 = 3, 3 × 3 = 9, 20 − 9 = 11, 11 ÷ 11 = 1). Works the innermost group first each time.",
       "ifNotYet": "Go back to unit M01, lesson 2 (Brackets and braces: groups inside groups). Nest three bowls inside each other as a picture of the groups: finish the smallest bowl first, then the one around it.",
       "standards": [
         "5.OA.A.1"
-      ]
-    },
-    {
-      "id": "g5-ready-03",
-      "prompt": "'Write an expression for each of these, without working it out: subtract 4 from 15, then multiply by 6. Triple the sum of 9 and 5. Divide 40 by 8, then add 3.'",
-      "lookFor": "6 × (15 − 4), or (15 − 4) × 6. 3 × (9 + 5). 40 ÷ 8 + 3 (parentheses around 40 ÷ 8 are fine but not needed). Uses parentheses wherever the adding or subtracting has to happen first.",
-      "ifNotYet": "Go back to unit M01, lesson 3 (Writing expressions from words). Say a short recipe of steps out loud ('add 2 and 5, then double it') and have your child write it as an expression before anyone works it out.",
-      "standards": [
-        "5.OA.A.2"
-      ]
-    },
-    {
-      "id": "g5-ready-04",
-      "prompt": "Write: 4 × (1,236 + 589). 'Without working anything out, how does this compare with 1,236 + 589?' Then write 5 × (23 + 17) and 5 × 23 + 17. 'Which is bigger? Explain without working them out.'",
-      "lookFor": "It is 4 times as big as 1,236 + 589. 5 × (23 + 17) is bigger, because it multiplies both the 23 and the 17 by 5, while 5 × 23 + 17 multiplies only the 23 and adds the 17 just once.",
-      "ifNotYet": "Go back to unit M01, lesson 4 (Reading expressions without working them out). Read expressions aloud as sentences ('4 times the sum of...') and ask 'What would happen to the answer if this number got bigger?'",
-      "standards": [
-        "5.OA.A.2"
-      ]
-    },
-    {
-      "id": "g5-ready-05",
-      "prompt": "'Make two patterns. Pattern A starts at 0 and adds 3 each time. Pattern B starts at 0 and adds 6 each time. Write the first 5 numbers of each. How do the matching numbers compare? Why?'",
-      "lookFor": "A: 0, 3, 6, 9, 12. B: 0, 6, 12, 18, 24. Each number in B is twice the matching number in A, because adding 6 each time adds twice as much as adding 3.",
-      "ifNotYet": "Go back to unit M01, lesson 5 (Two patterns from two rules). Build the two patterns side by side in a table with blocks or coins, and circle each matching pair.",
-      "standards": [
-        "5.OA.B.3"
-      ]
-    },
-    {
-      "id": "g5-ready-06",
-      "prompt": "Give your child grid paper. 'Make ordered pairs from your two patterns, with the number from A first and the number from B second, and graph them.' Then: 'What do you notice about the points? What would the next point be?'",
-      "lookFor": "(0, 0), (3, 6), (6, 12), (9, 18) and (12, 24), graphed correctly on labeled axes. The points make a straight line going up from the origin. The next point is (15, 30).",
-      "ifNotYet": "Go back to unit M01, lesson 6 (Ordered pairs and graphs). Write each pair on a sticky note, read it as 'over, then up', and walk it out on a floor grid of tape before plotting it on paper.",
-      "standards": [
-        "5.OA.B.3"
-      ]
-    },
-    {
-      "id": "g5-ready-07",
-      "prompt": "Write 5,555. 'What is each 5 worth? How does the 5 in the hundreds place compare with the 5 to its right, and with the 5 to its left?' Then write 0.33. 'How does the first 3 compare with the second 3?'",
-      "lookFor": "5,000, 500, 50 and 5. The 500 is 10 times the 50 to its right and 1/10 of the 5,000 to its left. In 0.33, the 3 in the tenths place (0.3) is 10 times the 3 in the hundredths place (0.03).",
-      "ifNotYet": "Go back to unit M02, lesson 1 (Ten times and one tenth). On a place value chart, slide a single coin one place left and say 'ten times as much', then one place right and say 'one tenth as much'.",
-      "standards": [
-        "5.NBT.A.1"
-      ]
-    },
-    {
-      "id": "g5-ready-08",
-      "prompt": "'Write 10³ as a multiplication and as a number. Write 100,000 as a power of ten.' Then: 'What is 47 × 10³? How did you know without multiplying it out?'",
-      "lookFor": "10 × 10 × 10 = 1,000. 10⁵. 47,000: multiplying by 10³ moves every digit 3 places to the left, so 3 zeros go after 47. The exponent tells how many tens are multiplied, which is also the number of zeros.",
-      "ifNotYet": "Go back to unit M02, lesson 2 (Powers of ten and exponents). Build a chart together, 10¹ = 10, 10² = 100, 10³ = 1,000 and on, and count the zeros against the exponent each time.",
-      "standards": [
-        "5.NBT.A.2"
       ]
     },
     {
@@ -110,15 +47,6 @@
       ]
     },
     {
-      "id": "g5-ready-11",
-      "prompt": "Write each pair and ask your child to put >, = or < between them: 0.45 and 0.405, 2.31 and 2.310, 7.089 and 7.098. 'Explain one of them.' Then: 'Put 0.5, 0.48 and 0.512 in order from least to greatest.'",
-      "lookFor": "0.45 > 0.405, 2.31 = 2.310, 7.089 < 7.098. Explains by comparing place by place from the left, for example that 0.45 has 4 tenths and 5 hundredths and 0.405 has 4 tenths and 0 hundredths. 0.48, 0.5, 0.512.",
-      "ifNotYet": "Go back to unit M02, lesson 5 (Comparing decimals to thousandths). Line the numbers up by their decimal points, fill empty places with zeros, and compare digit by digit from the left.",
-      "standards": [
-        "5.NBT.A.3.b"
-      ]
-    },
-    {
       "id": "g5-ready-12",
       "prompt": "'Round 3.786 to the nearest whole number, the nearest tenth and the nearest hundredth.' Then: 'Round 14.952 to the nearest tenth.'",
       "lookFor": "4, 3.8 and 3.79. 15.0 (14.952 is closer to 15.0 than to 14.9).",
@@ -128,30 +56,12 @@
       ]
     },
     {
-      "id": "g5-ready-13",
-      "prompt": "'Work out 346 × 7 and 3,082 × 5 with the standard algorithm.'",
-      "lookFor": "2,422 and 15,410, written in columns with the regrouped digits carried correctly.",
-      "ifNotYet": "Go back to unit M03, lesson 1 (Multiply by one digit with the standard algorithm). Work one problem beside its expanded version (300 × 7, 40 × 7, 6 × 7) so the carried digits make sense.",
-      "standards": [
-        "5.NBT.B.5"
-      ]
-    },
-    {
       "id": "g5-ready-14",
       "prompt": "'Work out 407 × 38 and 2,135 × 24. Estimate first, then check your answers against your estimates.'",
       "lookFor": "15,466 (estimate 400 × 40 = 16,000) and 51,240 (estimate 2,000 × 25 = 50,000, or 2,000 × 24 = 48,000), with two partial products each, lined up correctly.",
       "ifNotYet": "Go back to unit M03, lessons 2 and 3 (Multiply by two digits with the standard algorithm; Multiply big numbers and check with estimates). Do one problem a day, writing the placeholder zero on the second row and saying 'now I'm multiplying by the tens'.",
       "standards": [
         "5.NBT.B.5"
-      ]
-    },
-    {
-      "id": "g5-ready-15",
-      "prompt": "'Work out 1,728 ÷ 24. Show how you did it with partial quotients or an area model. Then check by multiplying.'",
-      "lookFor": "72, for example 24 × 50 = 1,200 (528 left), 24 × 20 = 480 (48 left), 24 × 2 = 48, and 50 + 20 + 2 = 72. Check: 24 × 72 = 1,728.",
-      "ifNotYet": "Go back to unit M03, lessons 4 and 5 (Divide by tens and estimate quotients; Partial quotients with two-digit divisors). Write a list of easy facts first (24 × 10, 24 × 20, 24 × 50) and take out the biggest chunk you can each time.",
-      "standards": [
-        "5.NBT.B.6"
       ]
     },
     {
@@ -182,24 +92,6 @@
       ]
     },
     {
-      "id": "g5-ready-19",
-      "prompt": "'Work out 7.2 ÷ 3, 4.5 ÷ 0.5 and 1.2 ÷ 0.04. Explain how you did the last one.'",
-      "lookFor": "2.4, 9 and 30. For 1.2 ÷ 0.04: how many 4 hundredths fit in 120 hundredths? 120 ÷ 4 = 30 (or multiply both numbers by 100 to get 120 ÷ 4).",
-      "ifNotYet": "Go back to unit M04, lessons 5 and 6 (Divide a decimal by a whole number; Divide by a decimal). Ask 'How many groups of 0.5 fit in 4.5?' and count them out with paper strips or coins.",
-      "standards": [
-        "5.NBT.B.7"
-      ]
-    },
-    {
-      "id": "g5-ready-20",
-      "prompt": "'Work out 2/3 + 1/4 and 5/6 − 1/4. Show the common denominator you used.'",
-      "lookFor": "8/12 + 3/12 = 11/12. 10/12 − 3/12 = 7/12. Any common denominator works if the answer is equal (22/24 and 14/24 are fine).",
-      "ifNotYet": "Go back to unit M05, lessons 1 and 2 (Find a common denominator; Add and subtract fractions with unlike denominators). Fold one paper strip into thirds and another into fourths, and find the size of piece both can be cut into (twelfths).",
-      "standards": [
-        "5.NF.A.1"
-      ]
-    },
-    {
       "id": "g5-ready-21",
       "prompt": "'Work out 3 1/2 + 1 2/3 and 5 1/4 − 2 2/3.'",
       "lookFor": "3 3/6 + 1 4/6 = 4 7/6 = 5 1/6. 5 3/12 − 2 8/12: trade 1 whole for 12/12 to get 4 15/12 − 2 8/12 = 2 7/12 (or 63/12 − 32/12 = 31/12 = 2 7/12).",
@@ -227,48 +119,12 @@
       ]
     },
     {
-      "id": "g5-ready-24",
-      "prompt": "'What is 2/3 of 6? Show it with a drawing.' Then: 'Work out 3/4 × 2/5 and draw a picture that shows it.'",
-      "lookFor": "4: 6 split into 3 equal groups of 2, and 2 of those groups is 4 (or 2/3 × 6 = 12/3 = 4). 6/20, which is 3/10: a rectangle cut into fifths one way with 2 shaded, then into fourths the other way with 3 of those shaded, so 6 of the 20 parts are shaded twice.",
-      "ifNotYet": "Go back to unit M06, lessons 2 and 3 (A fraction of a whole number; A fraction of a fraction). Fold a paper rectangle to show 2/5, fold it the other way to take 3/4 of that, and count the parts.",
-      "standards": [
-        "5.NF.B.4.a"
-      ]
-    },
-    {
       "id": "g5-ready-25",
       "prompt": "On grid paper, draw a thick square 3 grid squares on each side and label it 1 square unit. 'Draw a rectangle 5/3 units long and 2/3 unit wide beside it. Tile it with the small squares. What is its area? Multiply the side lengths to check.' Then: 'A rug is 3 1/2 feet by 1 1/2 feet. What is its area?'",
       "lookFor": "Each small square is 1/3 unit on a side and 1/9 of a square unit. The rectangle is 5 squares long and 2 wide, so 10 tiles, 10/9 = 1 1/9 square units, and 5/3 × 2/3 = 10/9 too. 7/2 × 3/2 = 21/4 = 5 1/4 square feet (21 half-foot tiles, and 4 of them make a square foot).",
       "ifNotYet": "Go back to unit M06, lesson 4 (Area with fraction side lengths). Start with the unit square: color one small square and count how many like it fill the unit square, then tile the rectangle.",
       "standards": [
         "5.NF.B.4.b"
-      ]
-    },
-    {
-      "id": "g5-ready-26",
-      "prompt": "'Without multiplying, tell me which is bigger and how you know: 3/4 × 250 or 250? 5 × 2/3 or 2/3? 1 1/2 × 40 or 40?'",
-      "lookFor": "250 is bigger, because 3/4 is less than 1, so 3/4 of 250 is less than 250. 5 × 2/3 is bigger: 5 times as much as 2/3. 1 1/2 × 40 is bigger: it is all of 40 and half of 40 more.",
-      "ifNotYet": "Go back to unit M06, lesson 5 (Multiplying as scaling). Draw a bar for 250, then stretch or shrink it with a paper strip: times more than 1 stretches it, times less than 1 shrinks it.",
-      "standards": [
-        "5.NF.B.5.a"
-      ]
-    },
-    {
-      "id": "g5-ready-27",
-      "prompt": "'Explain why 7/8 × 12 is less than 12, but 5/4 × 12 is more than 12.' Then write 2/3 = 8/12. 'Show this is true by multiplying by a fraction that equals 1.'",
-      "lookFor": "7/8 is less than 1, so you get less than all of 12 (10 1/2); 5/4 is more than 1, so you get all of 12 and a fourth more (15). 2/3 × 4/4 = 8/12, and 4/4 = 1, so multiplying by it changes how the fraction looks but not its size.",
-      "ifNotYet": "Go back to unit M06, lesson 5 (Multiplying as scaling). Sort cards with 7/8, 1, 5/4, 3/3 and 1/2 into makes it smaller, keeps it the same and makes it bigger, then test each one on 12.",
-      "standards": [
-        "5.NF.B.5.b"
-      ]
-    },
-    {
-      "id": "g5-ready-28",
-      "prompt": "'A granola recipe uses 2 1/4 cups of oats. You make 1 1/2 batches. How many cups of oats do you need?' Then: 'A trail is 3/4 mile long. You have walked 2/3 of it. How far have you walked?'",
-      "lookFor": "9/4 × 3/2 = 27/8 = 3 3/8 cups (or 2 1/4 + 1 1/8 = 3 3/8). 2/3 × 3/4 = 6/12 = 1/2 mile.",
-      "ifNotYet": "Go back to unit M06, lesson 6 (Story problems with fractions and mixed numbers). Cook a real recipe at 1 1/2 times, writing the multiplication for each ingredient before measuring.",
-      "standards": [
-        "5.NF.B.6"
       ]
     },
     {
@@ -290,39 +146,12 @@
       ]
     },
     {
-      "id": "g5-ready-31",
-      "prompt": "'Four hikers share 1/2 pound of trail mix equally. How much does each hiker get?' Then: 'A pot holds 6 cups of soup. Each serving is 1/3 cup. How many servings are there?' 'Write an equation for each.'",
-      "lookFor": "1/2 ÷ 4 = 1/8 pound each. 6 ÷ 1/3 = 18 servings. Can say that the first is sharing (a unit fraction divided by a whole number) and the second asks how many fit (a whole number divided by a unit fraction).",
-      "ifNotYet": "Go back to unit M07, lessons 5 and 6 (Sharing story problems; How many servings story problems). For each story ask 'Are we sharing it out, or seeing how many fit?' and draw it before writing the equation.",
-      "standards": [
-        "5.NF.B.7.c"
-      ]
-    },
-    {
       "id": "g5-ready-32",
       "prompt": "'Change these: 5 centimeters to meters, 3.2 kilograms to grams, 2 1/2 feet to inches, 7 quarts to gallons.'",
       "lookFor": "0.05 meter, 3,200 grams, 30 inches and 1 3/4 gallons (7 ÷ 4). 1.75 gallons, or 1 gallon 3 quarts, counts too.",
       "ifNotYet": "Go back to unit M08, lessons 1 and 2 (Metric conversions with powers of ten; Customary conversions with fractions and leftovers). Keep a conversion chart on the fridge and change real kitchen and garage measurements together.",
       "standards": [
         "5.MD.A.1"
-      ]
-    },
-    {
-      "id": "g5-ready-33",
-      "prompt": "'A board is 6 feet long. You cut 4 pieces, each 16 inches long. How much of the board is left, in inches and in feet?' Then: 'A ribbon is 3 meters long. How many 25-centimeter pieces can you cut from it?'",
-      "lookFor": "6 feet = 72 inches, 4 × 16 = 64 inches, and 72 − 64 = 8 inches, which is 8/12 or 2/3 foot. 3 meters = 300 centimeters, and 300 ÷ 25 = 12 pieces.",
-      "ifNotYet": "Go back to unit M08, lesson 3 (Multi-step measurement problems). Before solving, circle every unit in the problem and change everything to the same unit first.",
-      "standards": [
-        "5.MD.A.1"
-      ]
-    },
-    {
-      "id": "g5-ready-34",
-      "prompt": "Write these shell lengths, in inches: 1 1/2, 1 3/4, 1 1/4, 1 1/2, 2, 1 3/4, 1 1/2, 1 1/8, 1 7/8, 1 3/4. 'Make a line plot marked in eighths of an inch. What is the difference between the longest and the shortest shell? If you laid all the 1 3/4-inch shells end to end, how long would the row be?'",
-      "lookFor": "A number line from 1 to 2 marked in eighths, with an X for each shell: three at 1 1/2, three at 1 3/4, and one each at 1 1/8, 1 1/4, 1 7/8 and 2. 2 − 1 1/8 = 7/8 inch. 3 × 1 3/4 = 5 1/4 inches.",
-      "ifNotYet": "Go back to unit M08, lessons 4 and 6 (Line plots with halves, fourths and eighths; Line plot problems with more than one step). Measure real pencils or leaves to the nearest eighth of an inch and build the line plot with sticky notes first.",
-      "standards": [
-        "5.MD.B.2"
       ]
     },
     {
@@ -335,39 +164,14 @@
       ]
     },
     {
-      "id": "g5-ready-36",
-      "prompt": "Give your child one small cube, such as a centimeter cube or a sugar cube. 'If each edge of this cube is 1 unit long, what is its volume? Why do we measure volume with cubes and not with squares?'",
-      "lookFor": "1 cubic unit. Volume is the space a solid takes up, and a solid has length, width and height, so it is measured with a cube that has all three, the way area is measured with squares.",
-      "ifNotYet": "Go back to unit M09, lesson 1 (Unit cubes and cubic units). Compare a paper square and a cube: lay squares flat to cover a tabletop, and stack cubes to fill a small box.",
-      "standards": [
-        "5.MD.C.3.a"
-      ]
-    },
-    {
-      "id": "g5-ready-37",
-      "prompt": "Show a small box. 'Suppose 24 cubes fill this box with no gaps and no overlaps. What is its volume?' Then: 'What if some cubes stuck out over the top and there were gaps inside? Would 24 still be the volume of the box?'",
-      "lookFor": "24 cubic units. No: the count is the volume only when the cubes pack the box with no gaps and no overlaps.",
-      "ifNotYet": "Go back to unit M09, lesson 2 (Packing solids with unit cubes). Pack a small box neatly with cubes, count them, then try a messy fill and see why the neat packing matters.",
-      "standards": [
-        "5.MD.C.3.b"
-      ]
-    },
-    {
       "id": "g5-ready-38",
-      "prompt": "Give your child 12 cubes of the same size. 'Build a rectangular prism with all 12 cubes. If these were centimeter cubes, what would its volume be?' Then: 'If you built the same shape with 1-inch cubes, would its volume still be 12 cubic centimeters?'",
-      "lookFor": "Any prism such as 3 × 2 × 2 or 6 × 2 × 1, with a volume of 12 cubic centimeters. With inch cubes it is 12 cubic inches, a bigger solid, because each cube is bigger, so the unit matters as much as the number.",
-      "ifNotYet": "Go back to unit M09, lesson 3 (Cubic centimeters, inches, feet and made-up units). Measure the same box with two sizes of blocks and compare the counts and the units.",
+      "prompt": "Give your child 12 cubes of the same size. 'Say each edge of a cube is 1 centimeter long. What is the volume of one cube? Build a rectangular prism with all 12 cubes. What is its volume?' Then: 'If you left gaps between the cubes, would counting them still tell you the volume of the whole shape? If you built it with 1-inch cubes, would its volume still be 12 cubic centimeters?'",
+      "lookFor": "1 cubic centimeter. Any prism such as 3 × 2 × 2 or 6 × 2 × 1, with a volume of 12 cubic centimeters. No: the count is the volume only when there are no gaps and no overlaps. With inch cubes it is 12 cubic inches, a bigger solid, because each cube is bigger, so the unit matters as much as the number.",
+      "ifNotYet": "Go back to unit M09, lessons 1 to 3 (Unit cubes and cubic units; Packing solids with unit cubes; Cubic centimeters, inches, feet and made-up units). Pack a small box with no gaps and count the cubes. Then measure the same box with two sizes of blocks and compare the counts and the units.",
       "standards": [
+        "5.MD.C.3.a",
+        "5.MD.C.3.b",
         "5.MD.C.4"
-      ]
-    },
-    {
-      "id": "g5-ready-39",
-      "prompt": "Draw or build a prism 4 cubes long, 3 cubes wide and 5 cubes tall. 'How many cubes are in the bottom layer? How many layers are there? What is the volume? Show two ways to multiply the edge lengths that give the same answer.'",
-      "lookFor": "12 cubes in the bottom layer (4 × 3), 5 layers, and a volume of 60 cubic units. (4 × 3) × 5 = 60 and 4 × (3 × 5) = 60 (or 12 × 5, the base times the height).",
-      "ifNotYet": "Go back to unit M09, lesson 4 (From packing to multiplying). Build one layer, count it, then stack more layers and count on by that number each time.",
-      "standards": [
-        "5.MD.C.5.a"
       ]
     },
     {
@@ -389,61 +193,6 @@
       ]
     },
     {
-      "id": "g5-ready-42",
-      "prompt": "Give your child grid paper. 'Draw two axes and label the origin. Plot (3, 5) and (5, 3). Are they the same point? What do the two numbers tell you?' Then: 'Plot (0, 4). Where is it?'",
-      "lookFor": "Two perpendicular axes meeting at the origin, (0, 0). (3, 5) is 3 across along the x-axis and 5 up; (5, 3) is 5 across and 3 up, a different point. The first number tells how far across from the origin and the second how far up. (0, 4) is on the y-axis, 4 up.",
-      "ifNotYet": "Go back to unit M10, lessons 1 and 2 (Axes, origin and coordinates; Points on the axes and the missing corner). Play a coordinate game on a floor grid of tape: walk along the hall first, then up the stairs.",
-      "standards": [
-        "5.G.A.1"
-      ]
-    },
-    {
-      "id": "g5-ready-43",
-      "prompt": "Draw a grid map and mark the library at (2, 6), the school at (7, 6) and the park at (7, 1). 'How far is it from the library to the school, going along the grid line? The museum is at the fourth corner of a rectangle with these three places. Where is it?'",
-      "lookFor": "5 units (7 − 2), since both places have the same second number and sit on the same horizontal line. The museum is at (2, 1).",
-      "ifNotYet": "Go back to unit M10, lesson 3 (Maps on the coordinate plane). Draw your street or your home on a grid, mark places with coordinates, and give each other directions with them.",
-      "standards": [
-        "5.G.A.2"
-      ]
-    },
-    {
-      "id": "g5-ready-44",
-      "prompt": "'A plant is 2 centimeters tall when you plant it, and it grows 2 centimeters each week. Make a table for weeks 0 to 4, and graph the points with weeks along the bottom and height up the side. What does the point (3, 8) mean?'",
-      "lookFor": "(0, 2), (1, 4), (2, 6), (3, 8) and (4, 10), graphed with labeled axes. (3, 8) means that after 3 weeks the plant is 8 centimeters tall.",
-      "ifNotYet": "Go back to unit M10, lesson 4 (Graphing data and what the points mean). Graph a real measurement over a few days, such as the temperature at breakfast, and say each point as a sentence.",
-      "standards": [
-        "5.G.A.2"
-      ]
-    },
-    {
-      "id": "g5-ready-45",
-      "prompt": "'All rectangles have four right angles. Is a square a rectangle? So does a square have four right angles?' Then: 'All parallelograms have opposite sides that are equal in length. Does a rhombus? How do you know?' Then: 'True or false: every rectangle is a square.'",
-      "lookFor": "Yes, a square is a rectangle, so it has four right angles. Yes: a rhombus is a parallelogram, so it has everything every parallelogram has (or: all 4 of its sides are equal, so the opposite ones are too). False: a rectangle doesn't have to have four equal sides.",
-      "ifNotYet": "Go back to unit M10, lesson 5 (Shape families: properties pass down). Use family words: 'A square belongs to the rectangle family, so it gets everything rectangles have.'",
-      "standards": [
-        "5.G.B.3"
-      ]
-    },
-    {
-      "id": "g5-ready-46",
-      "prompt": "'Draw a family tree of four-sided shapes with these names: quadrilateral, trapezoid, parallelogram, rectangle, rhombus and square. Say what a shape needs to belong to each family.' Then: 'Is every rhombus a trapezoid? Is every trapezoid a parallelogram?'",
-      "lookFor": "Quadrilateral (4 sides) at the top, then trapezoid (at least one pair of parallel sides), then parallelogram (two pairs of parallel sides), then rectangle (four right angles) and rhombus (four equal sides) side by side, with square (four right angles and four equal sides) under both. Yes, every rhombus is a trapezoid, because it has at least one pair of parallel sides. No: a trapezoid can have just one pair. (Like the Grade 5 lessons, this uses the at-least-one-pair meaning of trapezoid.)",
-      "ifNotYet": "Go back to unit M10, lesson 6 (Building a shape hierarchy). Cut out the six shapes and move each one down the tree, asking one yes-or-no question at each step.",
-      "standards": [
-        "5.G.B.4"
-      ]
-    },
-    {
-      "id": "g5-ready-47",
-      "prompt": "'A water jug holds 3.75 liters. How many 250-milliliter cups can you fill from it?' Then: 'A bottle holds 1.5 liters. You drink 0.35 liter. How many milliliters are left?'",
-      "lookFor": "3.75 liters = 3,750 milliliters, and 3,750 ÷ 250 = 15 cups. 1.5 − 0.35 = 1.15 liters, which is 1,150 milliliters.",
-      "ifNotYet": "Go back to unit M08, lesson 1 (Metric conversions with powers of ten) and unit M04, lesson 2 (Subtract decimals to hundredths). Change both amounts to the same unit first, and check with a real measuring jug.",
-      "standards": [
-        "5.MD.A.1",
-        "5.NBT.B.7"
-      ]
-    },
-    {
       "id": "g5-ready-48",
       "prompt": "'Write an expression for this: take 2/3 of the sum of 9 and 6. Then work it out. Is the answer more or less than 9 + 6? How can you tell before working it out?'",
       "lookFor": "2/3 × (9 + 6) = 2/3 × 15 = 10. (9 + 6) × 2/3 counts too. Less than 15, because 2/3 is less than 1.",
@@ -454,26 +203,6 @@
       ]
     },
     {
-      "id": "g5-ready-49",
-      "prompt": "'A garden bed is 6 feet long, 3 feet wide and 2 feet deep. How many cubic feet of soil fill it? Soil costs $4.25 a cubic foot. How much does the soil cost?'",
-      "lookFor": "6 × 3 × 2 = 36 cubic feet. 36 × $4.25 = $153.00 (36 × 4 = 144 and 36 × 0.25 = 9).",
-      "ifNotYet": "Go back to unit M09, lesson 5 (Volume formulas for real boxes) and unit M04, lesson 3 (Multiply a decimal by a whole number). Solve it in two steps, writing down what each number means.",
-      "standards": [
-        "5.MD.C.5.b",
-        "5.NBT.B.7"
-      ]
-    },
-    {
-      "id": "g5-ready-50",
-      "prompt": "'You have 2 pounds of clay. Each small pot uses 1/4 pound. How many pots can you make? How many ounces of clay go into each pot?'",
-      "lookFor": "2 ÷ 1/4 = 8 pots. 1 pound is 16 ounces, so 1/4 pound is 4 ounces.",
-      "ifNotYet": "Go back to unit M07, lesson 6 (How many servings story problems) and unit M08, lesson 2 (Customary conversions with fractions and leftovers). Draw 2 bars, cut each into fourths and count, then write 16 ounces under each bar.",
-      "standards": [
-        "5.NF.B.7.c",
-        "5.MD.A.1"
-      ]
-    },
-    {
       "id": "g5-ready-51",
       "prompt": "'Each batch of muffins uses 2 cups of flour and 3 eggs. Make a table for 1 to 4 batches, with the cups of flour first and the eggs second, and graph the pairs. What does the point (6, 9) mean?'",
       "lookFor": "(2, 3), (4, 6), (6, 9) and (8, 12), graphed on labeled axes, in a straight line. (6, 9) means 3 batches use 6 cups of flour and 9 eggs.",
@@ -481,26 +210,6 @@
       "standards": [
         "5.OA.B.3",
         "5.G.A.2"
-      ]
-    },
-    {
-      "id": "g5-ready-52",
-      "prompt": "'Change 4.7 kilometers to meters and 350 centimeters to meters. Which power of ten did you multiply or divide by each time?'",
-      "lookFor": "4,700 meters, multiplying by 10³ (1,000). 3.5 meters, dividing by 10² (100).",
-      "ifNotYet": "Go back to unit M02, lesson 3 (Moving the decimal point) and unit M08, lesson 1 (Metric conversions with powers of ten). Make a metric ladder (kilometers, meters, centimeters) and write the power of ten on each step.",
-      "standards": [
-        "5.NBT.A.2",
-        "5.MD.A.1"
-      ]
-    },
-    {
-      "id": "g5-ready-53",
-      "prompt": "'A rope is 6 3/4 yards long. You cut off 2 1/2 yards. Then you use 1/3 of what is left to tie up a boat. How much rope did you use for the boat?'",
-      "lookFor": "6 3/4 − 2 1/2 = 4 1/4 yards left. 1/3 × 4 1/4 = 1/3 × 17/4 = 17/12 = 1 5/12 yards.",
-      "ifNotYet": "Go back to unit M05, lesson 6 (Fraction story problems with unlike denominators) and unit M06, lesson 6 (Story problems with fractions and mixed numbers). Draw a bar for the rope, cross off the first cut, then split what is left into thirds.",
-      "standards": [
-        "5.NF.A.2",
-        "5.NF.B.6"
       ]
     },
     {

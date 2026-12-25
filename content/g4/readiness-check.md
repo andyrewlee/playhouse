@@ -2,18 +2,17 @@
 
 ## What this is for
 
-At the end of Grade 4, this check answers one question: is your child ready for 5th grade, and if a few things are still wobbly, what should you go back to? It looks at all 109 Common Core Grade 4 standards (34 math and 75 English language arts) in 135 short items, and at the big ideas of the year's science and history in 21 more. The last 20 items are for two days that your child does alone, one of reading and writing and one of math. That makes 176 items over 11 days, all but those two played side by side. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal. The two science and history days don't decide whether your child moves on. They show what stuck and what's worth another look.
+At the end of Grade 4, this check answers one question: is your child ready for 5th grade, and if a few things are still wobbly, what should you go back to? It looks at all 109 Common Core Grade 4 standards (34 math and 75 English language arts) in 109 short items, and at the big ideas of the year's science and history in 21 more. The last 20 items are for two days that your child does alone, one of reading and writing and one of math. That makes 150 items over 10 days, all but those two played side by side. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal. The two science and history days don't decide whether your child moves on. They show what stuck and what's worth another look.
 
-**When:** after the last units, or whenever your child has finished Grade 4. Spread the 11 days over two or three weeks, one day of the check at a time.
+**When:** after the last units, or whenever your child has finished Grade 4. Spread the 10 days over two or three weeks, one day of the check at a time.
 
 ## How to split it
 
-Today gives this check 11 days: 4 for the math, after the last math unit, 5 for the English, after the last English unit, and 2 for science and history, after the last of those units. Most days take about 40 minutes. Two sittings of 20 minutes, one in the morning and one after lunch or the next day, are as good as one. English day 4 takes about twice that, so do items 100 to 117 in one sitting and 118 to 135 in another, later that day or the next day.
+Today gives this check 10 days: 3 for the math, after the last math unit, 5 for the English, after the last English unit, and 2 for science and history, after the last of those units. Math days 1 and 2 take about 30 minutes each, and most other days about 40. Two sittings of 20 minutes, one in the morning and one after lunch or the next day, are as good as one. English day 4 takes about twice that, so do items 100 to 117 in one sitting and 118 to 135 in another, later that day or the next day.
 
-- **Math day 1:** items 1 to 18 (comparing, factors, patterns, place value and the four operations).
-- **Math day 2:** items 19 to 30 (fractions and decimals).
-- **Math day 3:** items 31 to 49 (measurement, line plots, angles, shapes and mixed items).
-- **Math day 4:** items 167 to 176 (longer problems to work alone, in writing).
+- **Math day 1:** items 1 to 22 (comparing, remainders, patterns, place value, the four operations, and comparing and adding fractions).
+- **Math day 2:** items 23 to 46 (mixed numbers, multiplying fractions, decimals, measurement, angles, shapes and mixed items).
+- **Math day 3:** items 167 to 176 (longer problems to work alone, in writing).
 - **English day 1:** items 50 to 63 (words, a story in two chapters, a poem, a play, a myth and a folktale).
 - **English day 2:** items 64 to 81 (four fact texts and mixed items).
 - **English day 3:** items 82 to 99 (writing and research).
@@ -22,18 +21,20 @@ Today gives this check 11 days: 4 for the math, after the last math unit, 5 for 
 - **Science day 1:** items 136 to 146 (energy, waves and light, plants and animals, the changing Earth and mixed items).
 - **History day 1:** items 147 to 156 (regions, the colonies, the Revolution, the Constitution and mixed items).
 
-Math day 4 stands by itself and takes about an hour, in two sittings. Do it last of the math days. **Math day 4: on your own**, below, says how to run it and how to score it.
+Some numbers are skipped on purpose: those questions were taken out, and the rest kept their numbers so that saved marks still fit.
+
+Math day 3 stands by itself and takes about an hour, in two sittings. Do it last of the math days. **Math day 3: on your own**, below, says how to run it and how to score it.
 
 Do the English days in order, because later days use texts and writing from earlier ones. English day 5 stands by itself and takes about two hours, in two sittings. **English day 5: on your own**, below, says how to run it and how to score the writing.
 
 The writing for English day 3 (items 82, 85, 88, 93, 95 and 96: an opinion piece, a piece that teaches about how water shapes the land, a story, a thank-you note and a notice, and a short research project) can be written ahead of time, during your usual writing time, and scored afterward. The piece about water is meant to take two days, and your child types it in item 94.
 
-Some items are mixed (42 to 49, 74 to 81, 128 to 135, 145, 146, 155 and 156). They put skills from different lessons together, such as reading a rain graph with decimals or listening to a story problem and then solving it, the way 5th grade will ask your child to.
+Some items are mixed (43, 46, 74 to 81, 128 to 135, 145, 146, 155 and 156). They put skills from different lessons together, such as reading a rain graph with decimals or listening to a story problem and then solving it, the way 5th grade will ask your child to.
 
 ## What you need
 
-- **Math days:** paper and a pencil, grid paper, a paper rectangle and a square sheet of paper, about 20 toothpicks (or straws), a protractor, a ruler, a clock with hands, a few dimes and pennies, crayons and scissors.
-- **Math day 4:** Problems to Work Alone, from the end of this page, copied out or printed; plenty of paper and a pencil; grid paper and a ruler.
+- **Math days 1 and 2:** paper and a pencil, grid paper, a square sheet of paper, about 20 toothpicks (or straws), a protractor and a ruler.
+- **Math day 3:** Problems to Work Alone, from the end of this page, copied out or printed; plenty of paper and a pencil; grid paper and a ruler.
 - **English, reading:** the texts at the end of this page, copied out or printed (with the diagram, the bar graph and the timeline drawn as described); sticky notes; paper and a pencil.
 - **English, writing, speaking and language:** paper, a pencil and crayons; poster paper; a computer or tablet with a keyboard and a simple writing program; a voice recorder on a phone or tablet that works without the internet; a children's dictionary and thesaurus, in print or as an app; the texts from English days 1 and 2.
 - **English day 5:** The Ice Harvest, The Card in the Window, The Machine That Makes Cold and the two pages after them, copied out or printed; paper and a pencil; a computer or tablet with a keyboard and a simple writing program, with the spelling checker off; a clock.
@@ -56,7 +57,7 @@ Some items are mixed (42 to 49, 74 to 81, 128 to 135, 145, 146, 155 and 156). Th
 - **Getting there:** some items marked Got it or Getting there, or Got it only today. Keep it in the summer plan and look again in 2 to 3 weeks.
 - **Not yet:** most of its items marked Not yet. This is information, not a verdict. Each item's "If not yet" names the Grade 4 unit and lesson to go back to and a short game to play. Use it for 10 to 15 minutes, 3 or 4 days a week, for 2 or 3 weeks, then try just those items again on a new day.
 
-Your child is ready for 5th grade when most math and English standards are ready and the rest are getting there. For science and history, go back to any idea that's marked Not yet, but don't hold your child back for it. A few Not yet marks don't mean waiting: start 5th grade and keep a short daily game for those skills beside it. Multiplying and dividing big numbers (items 16 to 18) and equal and comparing fractions (items 19 and 20) are worth a few minutes every day until they are smooth, because 5th grade builds on them all year.
+Your child is ready for 5th grade when most math and English standards are ready and the rest are getting there. For science and history, go back to any idea that's marked Not yet, but don't hold your child back for it. A few Not yet marks don't mean waiting: start 5th grade and keep a short daily game for those skills beside it. Multiplying and dividing big numbers (items 17 and 18) and equal and comparing fractions (items 20 and 46) are worth a few minutes every day until they are smooth, because 5th grade builds on them all year.
 
 ## English day 5: on your own
 
@@ -141,7 +142,7 @@ These were written for this guide. Children didn't write them.
 
 **What to do next.** Tell your child one thing that worked, in their own words from the page. Then choose one thing to work on, from the lowest score, and do the lesson that item names. In a month, try a new question on two articles your child hasn't read, with the same guide.
 
-## Math day 4: on your own
+## Math day 3: on your own
 
 On the other math days you sit side by side, most questions are about one skill, and you can give a hint. Today your child works alone, on purpose. Public schools test math every year from Grade 3 to Grade 8. Many of them ask a child to explain in writing, to find somebody's mistake, to join several topics in one problem, and to keep going for an hour or more. Today shows whether your child can do that too. These problems are meant to be harder than the rest of this check.
 
@@ -154,7 +155,7 @@ On the other math days you sit side by side, most questions are about one skill,
 - **What you may not do.** Explain a problem, say what to do first, or show by your face that an answer is wrong.
 - **Calculator.** No calculator, and no times table on the wall.
 - **Time.** The minutes are there to help you plan, not to stop anyone. If your child is still working well, let them finish, and write down how long it took.
-- **If it is too much.** If the first three all get a circle, stop. Leave this day for another month, and use the other three math days to choose what to work on.
+- **If it is too much.** If the first three all get a circle, stop. Leave this day for another month, and use the other two math days to choose what to work on.
 
 ### Scoring it
 
@@ -542,7 +543,7 @@ Plan for about 10 minutes. Type your piece. Then read it from the top, as if som
 
 ### Problems to Work Alone
 
-*Math day 4. Your child works these alone, on their own paper.*
+*Math day 3. Your child works these alone, on their own paper.*
 
 **167.** A theater has 28 rows with 34 seats in each row. A ticket costs $7. On Friday, 815 seats were filled. On Saturday, 6 rows were empty and every seat in the other rows was filled. On which night were more seats filled, and how many more? Show each step. Which number did you not need?
 

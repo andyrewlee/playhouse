@@ -37,24 +37,6 @@
       ]
     },
     {
-      "id": "g6-ready-03",
-      "prompt": "'A paint color uses 2 cans of blue for every 5 cans of white. Make a table with 4 rows of equivalent ratios. How many cans of white go with 12 cans of blue? How many cans of blue go with 35 cans of white?'",
-      "lookFor": "Rows such as 2 and 5, 4 and 10, 6 and 15, 8 and 20. 30 cans of white (12 is 6 times 2, so 6 times 5). 14 cans of blue (35 is 7 times 5, so 7 times 2).",
-      "ifNotYet": "Go back to unit M01, lesson 3 (Tables of equivalent ratios). Build the table one batch at a time with cups of water and drops of food coloring, and write the multiplier beside each row.",
-      "standards": [
-        "6.RP.A.3.a"
-      ]
-    },
-    {
-      "id": "g6-ready-04",
-      "prompt": "Give your child grid paper. 'Plot the pairs from your paint table, with cans of blue across the bottom and cans of white up the side. What do you notice?' Then: 'A second paint uses 3 cans of blue for every 7 cans of white. Which paint is bluer? Use a table to show how you know.'",
-      "lookFor": "(2, 5), (4, 10), (6, 15) and (8, 20) lie on a straight line that would pass through (0, 0). The second paint is bluer: with 35 cans of white, the first paint has 14 cans of blue and the second has 15 (or with 6 cans of blue, the first has 15 cans of white and the second only 14).",
-      "ifNotYet": "Go back to unit M01, lesson 4 (Graphing equivalent ratios). Plot each row of a ratio table as you make it, and lay a ruler along the points to see that they line up with (0, 0).",
-      "standards": [
-        "6.RP.A.3.a"
-      ]
-    },
-    {
       "id": "g6-ready-05",
       "prompt": "'A 12-ounce jar of honey costs $5.40 and a 20-ounce jar costs $8.60. Which is the better buy? Show me the unit prices.' Then: 'A cyclist rides 45 miles in 3 hours at a constant speed. How far does the cyclist go in 7 hours? How long does it take to ride 60 miles?'",
       "lookFor": "The 20-ounce jar: $5.40 ÷ 12 = $0.45 an ounce and $8.60 ÷ 20 = $0.43 an ounce. The speed is 15 miles per hour (45 ÷ 3), so 105 miles in 7 hours, and 4 hours for 60 miles.",
@@ -73,39 +55,12 @@
       ]
     },
     {
-      "id": "g6-ready-07",
-      "prompt": "'18 is 30% of what number?' Then: 'In a class, 12 students walk to school. That is 40% of the class. How many students are in the class? Show how you found it with a table or a double number line.'",
-      "lookFor": "60 (30% is 18, so 10% is 6, and 100% is 60). 30 students (40% is 12, so 10% is 3, and 100% is 30). A table or double number line with 0% lined up with 0 and 100% with the whole.",
-      "ifNotYet": "Go back to unit M02, lesson 3 (Finding the whole from a part and a percent). Draw a double number line, mark the part and its percent, find 10% first, then count up to 100%.",
-      "standards": [
-        "6.RP.A.3.c"
-      ]
-    },
-    {
       "id": "g6-ready-08",
       "prompt": "'Change these, using a ratio table or a unit rate: 5 feet to inches, 90 inches to feet, 3 kilometers to meters, 2 1/2 hours to minutes.'",
       "lookFor": "60 inches (1 foot to 12 inches). 7 1/2 feet, or 7.5 feet (90 ÷ 12). 3,000 meters. 150 minutes. Writes the unit with every number.",
       "ifNotYet": "Go back to unit M02, lesson 4 (Converting units with ratio reasoning). Make a ratio table for one conversion at a time (1 foot, 12 inches; 2 feet, 24 inches) and use it to measure things around the house.",
       "standards": [
         "6.RP.A.3.d"
-      ]
-    },
-    {
-      "id": "g6-ready-09",
-      "prompt": "'A car goes 28 miles on each gallon of gas. How far can it go on 12 gallons? How many gallons does it need for 196 miles? Show what happens to the units in each step.'",
-      "lookFor": "336 miles: 28 miles per gallon × 12 gallons, and the gallons cancel, leaving miles. 7 gallons: 196 miles ÷ 28 miles per gallon, and the miles cancel, leaving gallons.",
-      "ifNotYet": "Go back to unit M02, lesson 5 (Keeping track of units when multiplying and dividing). Write every number with its unit, and cross out units that cancel, like crossing out matching cards.",
-      "standards": [
-        "6.RP.A.3.d"
-      ]
-    },
-    {
-      "id": "g6-ready-10",
-      "prompt": "'How many 3/4-cup servings are in 6 cups of trail mix? Draw it.' Then: 'Work out 2/3 ÷ 3/4. Then check your answer by multiplying.'",
-      "lookFor": "8 servings: 6 cups cut into fourths makes 24 fourths, and they make 8 groups of 3 (6 ÷ 3/4 = 8). 2/3 ÷ 3/4 = 2/3 × 4/3 = 8/9. Check: 3/4 × 8/9 = 24/36 = 2/3.",
-      "ifNotYet": "Go back to unit M03, lessons 1 and 4 (How many groups fit; Dividing with the reciprocal). Use measuring cups: count how many 3/4 cups of rice fill 6 cups, then write the division.",
-      "standards": [
-        "6.NS.A.1"
       ]
     },
     {
@@ -124,15 +79,6 @@
       "ifNotYet": "Go back to unit M04, lessons 1 and 2 (Long division with the standard algorithm; Dividing by two-digit numbers). Write a list of multiples of the divisor before starting (24, 48, 72 and so on), and check each quotient by multiplying.",
       "standards": [
         "6.NS.B.2"
-      ]
-    },
-    {
-      "id": "g6-ready-13",
-      "prompt": "'Work out 23.07 + 6.895 and 40 − 17.36. Show me how you lined them up.'",
-      "lookFor": "29.965 and 22.64, with the decimal points lined up and zeros filled in where they help (23.070 + 6.895 and 40.00 − 17.36).",
-      "ifNotYet": "Go back to unit M04, lesson 3 (Adding and subtracting multi-digit decimals). Use grid paper with one digit in each square and the decimal points in one column.",
-      "standards": [
-        "6.NS.B.3"
       ]
     },
     {
@@ -158,15 +104,6 @@
       "prompt": "'Find the greatest common factor of 36 and 60, and the least common multiple of 8 and 12.' Then: 'You have 18 apples and 24 oranges to pack into matching bags with nothing left over. What is the greatest number of bags you can make? What goes in each bag?' Then: 'Hot dogs come in packs of 10 and buns in packs of 8. What is the fewest packs of each you can buy to have the same number of hot dogs and buns?'",
       "lookFor": "12 (36 = 2 × 2 × 3 × 3 and 60 = 2 × 2 × 3 × 5 share 2 × 2 × 3) and 24. 6 bags, each with 3 apples and 4 oranges (6 is the greatest common factor of 18 and 24). 4 packs of hot dogs and 5 packs of buns, 40 of each (40 is the least common multiple of 10 and 8).",
       "ifNotYet": "Go back to unit M05, lessons 1 to 3 (Prime factorization with factor trees; The greatest common factor; The least common multiple). Build two factor trees and circle the factors they share. For multiples, count by each number out loud until you both land on the same one.",
-      "standards": [
-        "6.NS.B.4"
-      ]
-    },
-    {
-      "id": "g6-ready-17",
-      "prompt": "'Write 36 + 8 as the greatest common factor times a sum. Do the same for 42 + 56.' Then: 'Use the distributive property to work out 7 × 46 in your head. Tell me how.'",
-      "lookFor": "4(9 + 2). 14(3 + 4). 7 × 40 + 7 × 6 = 280 + 42 = 322.",
-      "ifNotYet": "Go back to unit M05, lessons 4 and 5 (The distributive property; Factoring a sum with the greatest common factor). Lay out 36 red and 8 blue counters, then sort them into the most equal groups that have the same mix in each group.",
       "standards": [
         "6.NS.B.4"
       ]
@@ -217,15 +154,6 @@
       ]
     },
     {
-      "id": "g6-ready-23",
-      "prompt": "'What are |−12|, |5| and |0|? What does absolute value mean?' Then: 'An account has a balance of −45 dollars. How big is the debt?' Then: 'A fish swims at −20 feet. How far below the surface is it?'",
-      "lookFor": "12, 5 and 0. A number's distance from 0 on the number line. A debt of 45 dollars (|−45| = 45). 20 feet below the surface.",
-      "ifNotYet": "Go back to unit M06, lesson 5 (Absolute value as distance from zero). Count steps from 0 on a floor number line: −12 and 12 are both 12 steps away.",
-      "standards": [
-        "6.NS.C.7.c"
-      ]
-    },
-    {
       "id": "g6-ready-24",
       "prompt": "'Account A has a balance of −50 dollars and Account B has a balance of −20 dollars. Which balance is less? Which account owes more money?' Then: 'True or false: a balance less than −30 dollars means a debt of more than 30 dollars. Explain.'",
       "lookFor": "−50 < −20, so Account A's balance is less, and Account A owes more: $50 is more than $20, because |−50| > |−20|. True: a balance such as −40 is less than −30, and its debt, 40 dollars, is more than 30.",
@@ -241,15 +169,6 @@
       "ifNotYet": "Go back to unit M07, lessons 1 and 2 (Four quadrants and the signs of a point; Reflecting points across the axes). Fold the grid paper along an axis and poke a pencil through a point to see where its reflection lands.",
       "standards": [
         "6.NS.C.6.b"
-      ]
-    },
-    {
-      "id": "g6-ready-26",
-      "prompt": "On grid paper with all four quadrants, mark a map with each unit 1 block: the school at (−4, 3), the library at (5, 3) and the park at (5, −6). 'How many blocks is it from the school to the library? From the library to the park? How long is the walk from the school to the library and then on to the park?'",
-      "lookFor": "9 blocks (|−4| + |5| = 4 + 5, since both points have a y-coordinate of 3). 9 blocks (|3| + |−6| = 3 + 6, since both have an x-coordinate of 5). 18 blocks in all.",
-      "ifNotYet": "Go back to unit M07, lessons 3 to 5 (Graphing points to solve problems; Distance between points with absolute value; Routes and perimeters on the plane). Count the blocks on the grid first, then show how the absolute values give the same count.",
-      "standards": [
-        "6.NS.C.8"
       ]
     },
     {
@@ -298,15 +217,6 @@
       ]
     },
     {
-      "id": "g6-ready-32",
-      "prompt": "'Are 2(x + 4) and 2x + 4 equivalent? Test them with x = 1 and x = 5, then explain.' Then: 'Are 4n − n and 3n equivalent? How do you know they will match for every number?'",
-      "lookFor": "No: with x = 1 they give 10 and 6, and with x = 5 they give 18 and 14, because 2(x + 4) is 2x + 8. Yes: taking 1 n away from 4 n leaves 3 n, whatever number n is (testing a few values agrees).",
-      "ifNotYet": "Go back to unit M08, lesson 6 (Equivalent expressions). Make a table with three values of x and both expressions; if any row doesn't match, the expressions aren't equivalent.",
-      "standards": [
-        "6.EE.A.4"
-      ]
-    },
-    {
       "id": "g6-ready-33",
       "prompt": "Write: 3x + 4 = 19 and 2x > 10. 'Which of these numbers make each one true: 2, 5, 8, 11? Show me how you checked.'",
       "lookFor": "Only 5 makes 3x + 4 = 19 true (3 × 5 + 4 = 19). 8 and 11 make 2x > 10 true (16 and 22 are greater than 10; 2 gives 4, and 5 gives exactly 10, which is not greater). Puts each number in for x to check.",
@@ -343,48 +253,12 @@
       ]
     },
     {
-      "id": "g6-ready-37",
-      "prompt": "'A seedling is 4 centimeters tall and grows 1.5 centimeters each week. Which variable depends on the other? Write an equation for its height h after w weeks, make a table for weeks 0 to 4, and graph it.'",
-      "lookFor": "The height depends on the number of weeks, so w is the independent variable and h is the dependent variable. h = 4 + 1.5w (or h = 1.5w + 4). Table: 0 weeks, 4 cm; 1, 5.5; 2, 7; 3, 8.5; 4, 10. The points lie in a straight line, with weeks across the bottom and height up the side.",
-      "ifNotYet": "Go back to unit M10, lessons 1 to 3 (Independent and dependent variables; Writing equations from tables; Graphing two variables). Ask 'Which one changes because of the other?' and put that one up the side of the graph.",
-      "standards": [
-        "6.EE.C.9"
-      ]
-    },
-    {
-      "id": "g6-ready-38",
-      "prompt": "'A train travels at a constant 65 miles per hour. Write an equation for the distance d it travels in t hours. How far does it go in 3 hours? How long does it take to go 390 miles?'",
-      "lookFor": "d = 65t. 195 miles. 6 hours (390 ÷ 65 = 6).",
-      "ifNotYet": "Go back to unit M10, lessons 4 and 5 (Distance, time and constant speed; Tables, graphs and equations together). On a car trip, keep a table of the time and the miles, and find the speed from it.",
-      "standards": [
-        "6.EE.C.9"
-      ]
-    },
-    {
       "id": "g6-ready-39",
       "prompt": "Draw and label a parallelogram with a base of 9 cm and a height of 4 cm; a triangle with a base of 10 cm and a height of 7 cm; and a trapezoid with parallel sides of 6 cm and 10 cm and a height of 5 cm. 'Find each area. For the triangle, show why the formula has a 1/2 in it.'",
       "lookFor": "36 square cm (9 × 4). 35 square cm (1/2 × 10 × 7): two copies of the triangle make a parallelogram with a base of 10 and a height of 7, so one triangle is half of 70. 40 square cm (cut into two triangles, 1/2 × 6 × 5 = 15 and 1/2 × 10 × 5 = 25, or 1/2 × (6 + 10) × 5).",
       "ifNotYet": "Go back to unit M11, lessons 1 to 3 (Area of parallelograms; Area of triangles; Area of trapezoids and other polygons). Cut the shapes out of paper and rearrange or double them to make rectangles.",
       "standards": [
         "6.G.A.1"
-      ]
-    },
-    {
-      "id": "g6-ready-40",
-      "prompt": "Draw a house shape: a rectangle 8 m wide and 6 m tall, with a triangle roof on top that is 8 m across and 3 m tall. 'What is the area of the whole wall?'",
-      "lookFor": "60 square meters: the rectangle is 8 × 6 = 48, the triangle is 1/2 × 8 × 3 = 12, and 48 + 12 = 60.",
-      "ifNotYet": "Go back to unit M11, lesson 3 (Area of trapezoids and other polygons). Draw the outline of a room or a garden bed on grid paper and split it into rectangles and triangles you already know.",
-      "standards": [
-        "6.G.A.1"
-      ]
-    },
-    {
-      "id": "g6-ready-41",
-      "prompt": "On grid paper with all four quadrants: 'Plot (−3, 2), (4, 2), (4, −3) and (−3, −3), and join them in order. How long is each side? What are the perimeter and the area?'",
-      "lookFor": "A rectangle. The top and bottom sides are 7 units (from −3 to 4), and the left and right sides are 5 units (from 2 to −3). Perimeter 24 units. Area 35 square units.",
-      "ifNotYet": "Go back to unit M11, lesson 4 (Polygons on the coordinate plane). Plot the corners, count the squares along each side, then show the same lengths with the coordinates.",
-      "standards": [
-        "6.G.A.3"
       ]
     },
     {
@@ -421,15 +295,6 @@
       "ifNotYet": "Go back to unit M12, lessons 2 and 3 (Data has a distribution; The shape of a distribution). Collect a quick data set at home, such as the number of letters in your relatives' first names, make a dot plot, and describe its shape out loud.",
       "standards": [
         "6.SP.A.2"
-      ]
-    },
-    {
-      "id": "g6-ready-46",
-      "prompt": "Write: 3, 5, 5, 6, 8, 9, 13. 'Find the mean and the median. Find the range. Which of these numbers describe the center of the data, and which one describes how spread out it is?'",
-      "lookFor": "Mean 7 (49 ÷ 7). Median 6. Range 10 (13 − 3). The mean and the median each sum up the whole data set with one number for its center; the range is one number that tells how much the values vary.",
-      "ifNotYet": "Go back to unit M12, lessons 4 and 5 (One number for the center: mean and median; One number for the spread). Find the mean by leveling stacks of cubes until every stack is the same height.",
-      "standards": [
-        "6.SP.A.3"
       ]
     },
     {
@@ -480,26 +345,6 @@
       ]
     },
     {
-      "id": "g6-ready-52",
-      "prompt": "'A planter box has a base 3/4 foot long and 1/2 foot wide. It holds 3/16 cubic foot of soil when it is full. How tall is it?'",
-      "lookFor": "The base is 3/4 × 1/2 = 3/8 square foot. The height is 3/16 ÷ 3/8 = 3/16 × 8/3 = 24/48 = 1/2 foot. Check: 3/8 × 1/2 = 3/16.",
-      "ifNotYet": "Go back to unit M11, lesson 6 (Volume with fraction edge lengths) and unit M03, lesson 3 (How much is in one group). Write V = b h with the numbers you know, then ask 'What times 3/8 gives 3/16?'",
-      "standards": [
-        "6.NS.A.1",
-        "6.G.A.2"
-      ]
-    },
-    {
-      "id": "g6-ready-53",
-      "prompt": "'Pears cost $1.25 a pound. Theo paid $8.75 for a bag of pears. Write an equation for the number of pounds, p, and solve it.' Then: 'At the same price, how much would 3.2 pounds of pears cost?'",
-      "lookFor": "1.25p = 8.75, so p = 8.75 ÷ 1.25 = 7 pounds. 3.2 × $1.25 = $4.00.",
-      "ifNotYet": "Go back to unit M09, lesson 4 (Solving multiplication equations) and unit M01, lesson 5 (Unit price and constant speed). Use real grocery receipts: cover the weight and work it out from the price per pound and the total.",
-      "standards": [
-        "6.EE.B.7",
-        "6.RP.A.3.b"
-      ]
-    },
-    {
       "id": "g6-ready-54",
       "prompt": "On grid paper with all four quadrants: 'Plot A(−4, 3), B(2, 3), C(5, −2) and D(−4, −2), and join them in order. Use the coordinates to find the lengths of AB, DC and AD. What shape is it? What is its area?'",
       "lookFor": "AB = 6 (|−4| + |2|), DC = 9 (|−4| + |5|) and AD = 5 (|3| + |−2|). A trapezoid, because AB and DC are parallel, with right angles at A and D. Area 1/2 × (6 + 9) × 5 = 37 1/2 square units (or a 6 by 5 rectangle, 30, plus a triangle with legs 3 and 5, 7 1/2).",
@@ -511,26 +356,6 @@
       ]
     },
     {
-      "id": "g6-ready-55",
-      "prompt": "'A cube has edges 4 inches long. Draw its net. Write its surface area as an expression with an exponent, and work it out. Do the same for its volume.'",
-      "lookFor": "A net of six 4 by 4 squares. Surface area 6 × 4² = 6 × 16 = 96 square inches. Volume 4³ = 64 cubic inches.",
-      "ifNotYet": "Go back to unit M11, lesson 5 (Nets and surface area) and unit M08, lesson 1 (Exponents as repeated multiplication). Build a cube from six paper squares and say 'six faces, each one 4 squared'.",
-      "standards": [
-        "6.EE.A.1",
-        "6.G.A.4"
-      ]
-    },
-    {
-      "id": "g6-ready-56",
-      "prompt": "'Here are five race times, in seconds: 12.4, 13.1, 12.8, 14.0 and 12.7. Find the mean and the mean absolute deviation.'",
-      "lookFor": "The times add to 65.0, so the mean is 65.0 ÷ 5 = 13.0 seconds. The distances from 13.0 are 0.6, 0.1, 0.2, 1.0 and 0.3, which add to 2.2, so the mean absolute deviation is 2.2 ÷ 5 = 0.44 second.",
-      "ifNotYet": "Go back to unit M13, lesson 4 (The mean absolute deviation) and unit M04, lessons 3 and 5 (Adding and subtracting multi-digit decimals; Dividing multi-digit decimals). Time a few runs across the yard, then find the mean and the mean absolute deviation of your own times.",
-      "standards": [
-        "6.SP.B.5.c",
-        "6.NS.B.3"
-      ]
-    },
-    {
       "id": "g6-ready-57",
       "prompt": "'A pancake recipe uses 3 cups of flour for every 2 eggs. Make a table for 2, 4, 6 and 8 eggs. Write an equation for the cups of flour, f, when you use e eggs, and graph it. Is the point (10, 15) on the line? What would it mean?'",
       "lookFor": "2 eggs, 3 cups; 4 eggs, 6 cups; 6 eggs, 9 cups; 8 eggs, 12 cups. f = 1.5e (or f = 3/2 e). The points lie on a straight line through (0, 0). Yes: 1.5 × 10 = 15, so 10 eggs go with 15 cups of flour.",
@@ -538,27 +363,6 @@
       "standards": [
         "6.EE.C.9",
         "6.RP.A.3.a"
-      ]
-    },
-    {
-      "id": "g6-ready-58",
-      "prompt": "'Write 24x + 36 as the greatest common factor times a sum.' Then: 'Is 6(4x + 6) equivalent to it? Why is your first answer the one that uses the greatest common factor?'",
-      "lookFor": "12(2x + 3). Yes, 6(4x + 6) is also 24x + 36, but 4x and 6 still share a factor of 2, so 6 isn't the greatest common factor; 12 is, and 2x and 3 have no common factor left.",
-      "ifNotYet": "Go back to unit M05, lesson 5 (Factoring a sum with the greatest common factor) and unit M08, lesson 6 (Equivalent expressions). Find the greatest common factor of the numbers first, then check the factored form by multiplying it back out.",
-      "standards": [
-        "6.NS.B.4",
-        "6.EE.A.3"
-      ]
-    },
-    {
-      "id": "g6-ready-59",
-      "prompt": "'Here are the low temperatures for one week, in °C: −3, 2, −5, 0, 4, −1, −3. Put them in order. Find the median and the five-number summary, and draw a box plot. How many degrees apart are the coldest and the warmest days?'",
-      "lookFor": "−5, −3, −3, −1, 0, 2, 4. Median −1 °C. Five-number summary: −5, −3, −1, 2, 4 (the first quartile is the middle of −5, −3, −3 and the third quartile is the middle of 0, 2, 4). A box from −3 to 2 with a line at −1 and whiskers out to −5 and 4. 9 degrees apart: 5 degrees from −5 up to 0, and 4 more up to 4.",
-      "ifNotYet": "Go back to unit M06, lesson 4 (Comparing and ordering rational numbers) and unit M13, lesson 2 (Box plots and the five-number summary). Write the temperatures on cards, line them up from coldest to warmest on a floor number line, and find the middle card.",
-      "standards": [
-        "6.NS.C.7.b",
-        "6.SP.B.4",
-        "6.SP.B.5.c"
       ]
     },
     {

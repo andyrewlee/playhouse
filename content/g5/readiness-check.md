@@ -2,18 +2,17 @@
 
 ## What this is for
 
-At the end of Grade 5, this check answers one question: is your child ready for 6th grade and middle school, and if a few things are still wobbly, what should you go back to? It looks at all 107 Common Core Grade 5 standards (34 math and 73 English language arts) in 138 short items, and then at the big ideas of the year's science and history in 21 more. Another 10 items are longer math problems, and the last 10 are new texts to read and a piece to write from them. Your child does those 20 alone. That makes 179 items over 11 days, all but two of the days played side by side. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
+At the end of Grade 5, this check answers one question: is your child ready for 6th grade and middle school, and if a few things are still wobbly, what should you go back to? It looks at all 107 Common Core Grade 5 standards (34 math and 73 English language arts) in 106 short items, and then at the big ideas of the year's science and history in 21 more. Another 10 items are longer math problems, and the last 10 are new texts to read and a piece to write from them. Your child does those 20 alone. That makes 147 items over 10 days, all but two of the days played side by side. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
 
-**When:** after the last units, or whenever your child has finished Grade 5. Spread the 11 days over two or three weeks, one day of the check at a time.
+**When:** after the last units, or whenever your child has finished Grade 5. Spread the 10 days over two or three weeks, one day of the check at a time.
 
 ## How to split it
 
-Today gives this check 11 days: 4 for the math, after the last math unit, 5 for the English, after the last English unit, and 2 for science and history, after the last of those units. Each math, science and history day takes about 40 minutes or less, and you can split those in two as well. The English days take longer, often an hour or more with the reading and talking, so play each one in two sittings, such as morning and afternoon.
+Today gives this check 10 days: 3 for the math, after the last math unit, 5 for the English, after the last English unit, and 2 for science and history, after the last of those units. Math days 1 and 2 take about 30 minutes each, and the science and history days about 40. You can split those in two as well. The English days take longer, often an hour or more with the reading and talking, so play each one in two sittings, such as morning and afternoon.
 
-- **Math day 1:** items 1 to 19 (expressions, patterns, place value, and multiplying and dividing whole numbers and decimals).
-- **Math day 2:** items 20 to 35 (fractions, converting measurements and line plots).
-- **Math day 3:** items 36 to 54 (volume, the coordinate plane, shape families and mixed items).
-- **Math day 4:** items 160 to 169 (longer problems to work alone, in writing).
+- **Math day 1:** items 2 to 23 (expressions, place value, whole numbers and decimals, and adding and sharing fractions).
+- **Math day 2:** items 25 to 54 (multiplying and dividing fractions, measurement, volume, the coordinate plane and mixed items).
+- **Math day 3:** items 160 to 169 (longer problems to work alone, in writing).
 - **English day 1:** items 55 to 67 (words, two mysteries, comic panels and a play).
 - **English day 2:** items 68 to 85 (five fact texts, a poem and mixed items).
 - **English day 3:** items 86 to 103 (writing and research).
@@ -22,7 +21,9 @@ Today gives this check 11 days: 4 for the math, after the last math unit, 5 for 
 - **Science day 1:** items 139 to 149 (matter, food and energy, Earth's systems and water, the sun and stars).
 - **History day 1:** items 150 to 159 (the Americas before and after 1492, the growing nation, slavery and the Civil War, and how an economy works).
 
-Math day 4 stands by itself and takes about an hour, in two sittings. Do it last of the math days. **Math day 4: on your own**, below, says how to run it and how to score it.
+Some numbers are skipped on purpose: those questions were taken out, and the rest kept their numbers so that saved marks still fit.
+
+Math day 3 stands by itself and takes about an hour, in two sittings. Do it last of the math days. **Math day 3: on your own**, below, says how to run it and how to score it.
 
 English day 5 stands by itself too and takes about two hours and 10 minutes, in two sittings. Do it last of the English days. **English day 5: on your own**, below, says how to run it and how to score the writing.
 
@@ -32,12 +33,12 @@ Do the English days in order, because later days use texts and writing from earl
 
 The writing for English day 3 (items 86, 89, 92, 96 and 99: an opinion piece, a piece that teaches how lighthouses help sailors, a mystery story, a museum sign and a short research project) can be written ahead of time, during your usual writing time, and scored afterward. The lighthouse piece is meant to take two days, and your child types it in item 98.
 
-Some items are mixed (47 to 54, 78 to 85, 131 to 138, 149, 158 and 159). They put skills from different lessons together, such as working out volume and then a cost in dollars and cents, or reading a table and subtracting decimals from it, the way 6th grade will ask your child to.
+Some items are mixed (48, 51, 54, 78 to 85, 131 to 138, 149, 158 and 159). They put skills from different lessons together, such as writing an expression and then taking a fraction of a sum, or reading a table and subtracting decimals from it, the way 6th grade will ask your child to.
 
 ## What you need
 
-- **Math days:** paper and a pencil, grid paper, a hundredths grid (a 10 by 10 square drawn on grid paper), paper strips, 12 small cubes of the same size (centimeter cubes, sugar cubes or building blocks), a small box, and a ruler.
-- **Math day 4:** Problems to Work Alone, from the end of this page, copied out or printed; plenty of paper and a pencil; grid paper.
+- **Math days 1 and 2:** paper and a pencil, grid paper, a hundredths grid (a 10 by 10 square drawn on grid paper), paper strips, 12 small cubes of the same size (centimeter cubes, sugar cubes or building blocks), and a ruler.
+- **Math day 3:** Problems to Work Alone, from the end of this page, copied out or printed; plenty of paper and a pencil; grid paper.
 - **English day 5:** Losing the Night, Why We Light the Streets, Six Streets in the Dark (with its table), and the two pages after them, copied out or printed; paper and a pencil; a computer or tablet with a keyboard and a simple writing program, with the spelling checker off; a clock.
 - **Science and history days:** paper and a pencil. Some items ask you to copy a small table or a few lines onto paper first. Have a world map or globe near for the history day.
 - **English, reading:** the texts at the end of this page, copied out or printed (with the diagram, the timeline, the bar graph, the table and the three comic panels drawn as described); paper and a pencil.
@@ -60,9 +61,9 @@ Some items are mixed (47 to 54, 78 to 85, 131 to 138, 149, 158 and 159). They pu
 - **Getting there:** some items marked Got it or Getting there, or Got it only today. Keep it in the summer plan and look again in 2 to 3 weeks.
 - **Not yet:** most of its items marked Not yet. This is information, not a verdict. Each item's "If not yet" names the Grade 5 unit and lesson to go back to and a short game to play. Use it for 10 to 15 minutes, 3 or 4 days a week, for 2 or 3 weeks, then try just those items again on a new day.
 
-Your child is ready for 6th grade when most math and English standards are ready and the rest are getting there. A few Not yet marks don't mean waiting: start 6th grade and keep a short daily game for those skills beside it. Fractions (items 20 to 31) and decimals (items 10 to 12 and 17 to 19) are worth a few minutes every day until they are smooth, because ratios, rates and the beginnings of algebra in 6th grade are built on them.
+Your child is ready for 6th grade when most math and English standards are ready and the rest are getting there. A few Not yet marks don't mean waiting: start 6th grade and keep a short daily game for those skills beside it. Fractions (items 21 to 30) and decimals (items 9 to 12, 17 and 18) are worth a few minutes every day until they are smooth, because ratios, rates and the beginnings of algebra in 6th grade are built on them.
 
-## Math day 4: on your own
+## Math day 3: on your own
 
 On the other math days you sit side by side, most questions are about one skill, and you can give a hint. Today your child works alone, on purpose. Public schools test math every year from Grade 3 to Grade 8. Many of them ask a child to explain in writing, to find somebody's mistake, to join several topics in one problem, and to keep going for an hour or more. Today shows whether your child can do that too. These problems are meant to be harder than the rest of this check.
 
@@ -75,7 +76,7 @@ On the other math days you sit side by side, most questions are about one skill,
 - **What you may not do.** Explain a problem, say what to do first, or show by your face that an answer is wrong.
 - **Calculator.** No calculator, and no times table on the wall.
 - **Time.** The minutes are there to help you plan, not to stop anyone. If your child is still working well, let them finish, and write down how long it took.
-- **If it is too much.** If the first three all get a circle, stop. Leave this day for another month, and use the other three math days to choose what to work on.
+- **If it is too much.** If the first three all get a circle, stop. Leave this day for another month, and use the other two math days to choose what to work on.
 
 ### Scoring it
 
@@ -456,7 +457,7 @@ The Heron Rock History Society
 
 ### Problems to Work Alone
 
-*Math day 4. Your child works these alone, on their own paper.*
+*Math day 3. Your child works these alone, on their own paper.*
 
 **160.** A school sells smoothies at a fair. A jug of juice holds 4.5 liters and costs $9.90. Each smoothie uses 0.3 liter of juice and sells for $2.25. The school buys 4 jugs, uses all the juice and sells every smoothie. How much money is left after paying for the juice? Show each step.
 

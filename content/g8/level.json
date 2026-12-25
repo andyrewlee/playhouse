@@ -24,15 +24,6 @@
   ],
   "readiness": [
     {
-      "id": "g8-ready-01",
-      "prompt": "'Write 5/8 and 4/11 as decimals by long division. Which one ends and which one repeats?' Then: 'Without dividing, will 7/20 end or repeat? How can you tell?'",
-      "lookFor": "5/8 = 0.625, which ends. 4/11 = 0.363636..., where 36 repeats forever. 7/20 ends (it is 0.35), because 20 = 2 × 2 × 5 has only 2s and 5s as prime factors; a fraction in lowest terms ends exactly when its denominator has no prime factors except 2 and 5.",
-      "ifNotYet": "Go back to Grade 8 unit M01, lesson 1 (Decimal expansions of rational numbers). Write fractions with denominators from 2 to 12 on cards, divide each one, and sort them into an Ends pile and a Repeats pile. Then factor each denominator and look for the pattern.",
-      "standards": [
-        "8.NS.A.1"
-      ]
-    },
-    {
       "id": "g8-ready-02",
       "prompt": "'Write 0.454545..., where 45 repeats, as a fraction in lowest terms. Then write 0.1666..., where only the 6 repeats. Show me how you did it.'",
       "lookFor": "Let x = 0.4545...; 100x = 45.4545..., so 99x = 45 and x = 45/99 = 5/11. Let y = 0.1666...; 10y = 1.666... and 100y = 16.666..., so 90y = 15 and y = 15/90 = 1/6. Checks by dividing: 5/11 = 0.4545... and 1/6 = 0.1666....",
@@ -48,33 +39,6 @@
       "ifNotYet": "Go back to unit M01, lesson 3 (Numbers that are not rational). Play Prove it: one person names a number, the other says rational or irrational and has to back it up, with a fraction for rational and a reason for irrational.",
       "standards": [
         "8.NS.A.1"
-      ]
-    },
-    {
-      "id": "g8-ready-04",
-      "prompt": "'Between which two whole numbers is √30? Now squeeze it between two tenths, without a square root key. Which tenth is it closer to? Mark it on a number line.'",
-      "lookFor": "Between 5 and 6, because 5² = 25 and 6² = 36. Between 5.4 and 5.5, because 5.4² = 29.16 and 5.5² = 30.25. Closer to 5.5, since 30.25 is only 0.25 away from 30 and 29.16 is 0.84 away. The mark sits between 5.4 and 5.5, nearer 5.5 (√30 is about 5.48).",
-      "ifNotYet": "Go back to unit M01, lesson 4 (Estimating square roots). Make a strip of perfect squares from 1 to 144 and play Trap the root: name a number, and your child traps its square root between two whole numbers, then two tenths, squaring to check.",
-      "standards": [
-        "8.NS.A.2"
-      ]
-    },
-    {
-      "id": "g8-ready-05",
-      "prompt": "Write √10, 3.2, 22/7 and π. 'Put these in order from least to greatest and place them on a number line from 3 to 3.3.' Then: 'Estimate 2√5 to one decimal place.'",
-      "lookFor": "π (3.14159...), 22/7 (3.142857...), √10 (about 3.162, since 3.16² = 9.9856 and 3.17² = 10.0489), 3.2. √5 is between 2.23 and 2.24 (2.23² = 4.9729 and 2.24² = 5.0176), so 2√5 is between 4.46 and 4.48: about 4.5.",
-      "ifNotYet": "Go back to unit M01, lesson 5 (Comparing and estimating with irrational numbers). Write each number on a sticky note as a decimal to three places and line the notes up on a long paper number line; zoom in by redrawing just the stretch from 3.1 to 3.2.",
-      "standards": [
-        "8.NS.A.2"
-      ]
-    },
-    {
-      "id": "g8-ready-06",
-      "prompt": "'Write each as a single power: 5³ × 5⁴, 2¹⁰ ÷ 2⁶ and (4³)². Show why one of them works by writing out the factors.' Then: 'Find (−2)⁴ and −2⁴. Why are they different?'",
-      "lookFor": "5⁷, 2⁴ (which is 16) and 4⁶, with factors written out for one, such as 5³ × 5⁴ = (5 × 5 × 5)(5 × 5 × 5 × 5), seven 5s. (−2)⁴ = 16, because four factors of −2 multiply to a positive number; −2⁴ = −16, because only the 2 is raised to the fourth power and the minus sign is applied after.",
-      "ifNotYet": "Go back to Grade 8 unit M02, lesson 1 (Multiplying and dividing powers). Write factors on cards (four 5 cards, three 5 cards) and push the piles together or cross factors out in pairs, counting what is left before naming the rule.",
-      "standards": [
-        "8.EE.A.1"
       ]
     },
     {
@@ -96,15 +60,6 @@
       ]
     },
     {
-      "id": "g8-ready-09",
-      "prompt": "'Write 48,000,000 and 0.00031 each as a single digit times a power of 10.' Then: 'A city has about 9 × 10⁶ people and a town has about 3 × 10³. About how many times as many people live in the city?'",
-      "lookFor": "About 5 × 10⁷ and about 3 × 10⁻⁴. (9 × 10⁶) ÷ (3 × 10³) = 3 × 10³, so about 3,000 times as many.",
-      "ifNotYet": "Go back to unit M02, lesson 4 (Estimating with powers of 10). Read big and small numbers off food labels and the news, round each to one digit times a power of 10, and compare two of them by dividing the digits and subtracting the exponents.",
-      "standards": [
-        "8.EE.A.3"
-      ]
-    },
-    {
       "id": "g8-ready-10",
       "prompt": "'Find (6 × 10⁴) × (3 × 10⁵) and (8.4 × 10⁶) ÷ (2.1 × 10⁻²). Give each answer in scientific notation.'",
       "lookFor": "18 × 10⁹, rewritten in scientific notation as 1.8 × 10¹⁰. 8.4 ÷ 2.1 = 4 and 10⁶ ÷ 10⁻² = 10⁸, so 4 × 10⁸.",
@@ -114,28 +69,10 @@
       ]
     },
     {
-      "id": "g8-ready-11",
-      "prompt": "'Find (5.2 × 10⁵) + (8 × 10⁴) and (3 × 10⁶) − (4 × 10⁵) in scientific notation.' Then: 'A calculator shows 3.6E−5. What number is that?' Then: 'A sheet of paper is about 1 × 10⁻⁴ meters thick. Say that in a more sensible unit.'",
-      "lookFor": "520,000 + 80,000 = 600,000 = 6 × 10⁵. 3,000,000 − 400,000 = 2,600,000 = 2.6 × 10⁶. 3.6E−5 means 3.6 × 10⁻⁵ = 0.000036. About 0.1 millimeter (one tenth of a millimeter).",
-      "ifNotYet": "Go back to unit M02, lesson 6 (Adding, subtracting and reading scientific notation). Before adding, rewrite both numbers with the same power of 10 (8 × 10⁴ = 0.8 × 10⁵), and check by writing both in standard form on a place value chart.",
-      "standards": [
-        "8.EE.A.4"
-      ]
-    },
-    {
       "id": "g8-ready-12",
       "prompt": "Give your child grid paper. 'A printer prints 18 pages every 3 minutes. Graph pages against minutes. What is the slope, and what does it mean? Write an equation.'",
       "lookFor": "Points such as (0, 0), (1, 6), (2, 12) and (3, 18) on a straight line through the origin, with minutes along the bottom and pages up the side. The slope is 6, the unit rate: 6 pages each minute. y = 6x.",
       "ifNotYet": "Go back to Grade 8 unit M03, lesson 1 (The unit rate is the slope). Walk the graph with a finger: one step right for 1 minute, six steps up for 6 pages, and repeat, saying the unit rate each time.",
-      "standards": [
-        "8.EE.B.5"
-      ]
-    },
-    {
-      "id": "g8-ready-13",
-      "prompt": "'Printer B prints 30 pages in 4 minutes and 75 pages in 10 minutes. Which printer is faster, the one from the last item or Printer B? By how much? Whose line would be steeper on the same graph?'",
-      "lookFor": "Printer B prints 30 ÷ 4 = 7.5 pages a minute (75 ÷ 10 = 7.5 too, so it is proportional). Printer A prints 6 pages a minute. B is faster by 1.5 pages a minute, and B's line is steeper.",
-      "ifNotYet": "Go back to unit M03, lesson 2 (Comparing proportional relationships). Show the same kind of relationship two ways (a table and an equation) and find the unit rate of each before comparing.",
       "standards": [
         "8.EE.B.5"
       ]
@@ -159,15 +96,6 @@
       ]
     },
     {
-      "id": "g8-ready-16",
-      "prompt": "Write: 3(x + 2) = 3x + 6, 4x − 5 = 4x + 1 and 2x + 7 = 5x − 2. 'Which has one solution, which has no solution and which has infinitely many? How can you tell?' Then: 'Change one number in the second equation so it has infinitely many solutions.'",
-      "lookFor": "3(x + 2) = 3x + 6: infinitely many, because both sides are the same expression. 4x − 5 = 4x + 1: no solution, because the same 4x can't give −5 and +1 at once (it simplifies to −5 = 1). 2x + 7 = 5x − 2: one solution, x = 3 (both sides are 13). For example, 4x − 5 = 4x − 5, changing the 1 to −5.",
-      "ifNotYet": "Go back to Grade 8 unit M04, lesson 4 (One solution, no solution or infinitely many). Simplify each side as far as it goes and sort the results: x = a number, a false statement such as 3 = 7, or a true statement such as 6 = 6.",
-      "standards": [
-        "8.EE.C.7.a"
-      ]
-    },
-    {
       "id": "g8-ready-17",
       "prompt": "'Solve 9 − 2x = 4x − 15 and 5(x − 3) + 2x = 3x + 9. Check each answer.'",
       "lookFor": "x = 4: 24 = 6x. Check: 9 − 8 = 1 and 16 − 15 = 1. x = 6: 7x − 15 = 3x + 9, so 4x = 24. Check: 5(3) + 12 = 27 and 18 + 9 = 27.",
@@ -186,30 +114,12 @@
       ]
     },
     {
-      "id": "g8-ready-19",
-      "prompt": "'Gym A charges $40 to join and $12 a month. Gym B charges $20 a month and nothing to join. Write an equation for when they cost the same, solve it, and say what the answer means.'",
-      "lookFor": "40 + 12m = 20m, so 8m = 40 and m = 5. After 5 months both cost $100 in all (40 + 60 = 100 and 20 × 5 = 100). Before that Gym B costs less; after that Gym A does.",
-      "ifNotYet": "Go back to unit M04, lesson 5 (Writing and solving equations for real situations). Make a month-by-month table for both gyms first, then write the equation that says the two totals are equal.",
-      "standards": [
-        "8.EE.C.7.b"
-      ]
-    },
-    {
       "id": "g8-ready-20",
       "prompt": "Give your child grid paper. 'Graph y = x + 1 and y = −x + 5. Where do they cross, and what does that point mean?' Then: 'Is (1, 2) a solution of this system?'",
       "lookFor": "They cross at (2, 3), and it is the solution: x = 2 and y = 3 make both equations true at once (2 + 1 = 3 and −2 + 5 = 3), because the point is on both lines. (1, 2) is not a solution: it is on the first line (1 + 1 = 2) but not the second (−1 + 5 = 4).",
       "ifNotYet": "Go back to Grade 8 unit M05, lessons 1 and 2 (What a solution to a system means; Solving systems by graphing). Draw two lines on a floor grid of tape, stand on the crossing point and check it in both equations out loud.",
       "standards": [
         "8.EE.C.8.a"
-      ]
-    },
-    {
-      "id": "g8-ready-21",
-      "prompt": "'Solve this system by substitution: y = 2x − 1 and 3x + y = 14.'",
-      "lookFor": "3x + (2x − 1) = 14, so 5x = 15, x = 3 and y = 5. Check: 2 × 3 − 1 = 5 and 9 + 5 = 14. The solution is (3, 5).",
-      "ifNotYet": "Go back to unit M05, lesson 3 (Solving systems by substitution). Write the first equation on a strip of paper and lay it right over the y in the second equation, then solve the one-variable equation that is left.",
-      "standards": [
-        "8.EE.C.8.b"
       ]
     },
     {
@@ -231,24 +141,6 @@
       ]
     },
     {
-      "id": "g8-ready-24",
-      "prompt": "'A school play sold 120 tickets for $750. Adult tickets cost $8 and student tickets cost $5. How many of each were sold?' Then: 'Does the line through (0, 1) and (2, 5) cross the line through (0, −3) and (1, −1)?'",
-      "lookFor": "a + s = 120 and 8a + 5s = 750, so 8a + 5(120 − a) = 750, 3a = 150: 50 adult and 70 student tickets. Check: 400 + 350 = 750. The lines are y = 2x + 1 and y = 2x − 3: same slope 2, different y-intercepts, so they are parallel and never cross.",
-      "ifNotYet": "Go back to unit M05, lesson 6 (Systems for real problems). Name the two unknowns first, write one equation for the count and one for the money, and guess and check with a table before solving.",
-      "standards": [
-        "8.EE.C.8.c"
-      ]
-    },
-    {
-      "id": "g8-ready-25",
-      "prompt": "Write two lists of ordered pairs: A: (1, 4), (2, 5), (3, 4), (4, 6). B: (2, 1), (3, 5), (2, 7). 'Which is a function? Why?' Then draw a circle on a coordinate grid. 'Is this the graph of a function?'",
-      "lookFor": "A is a function: each input has exactly one output (two inputs sharing the output 4 is fine). B is not: the input 2 has two outputs, 1 and 7. The circle is not a function: a vertical line through it crosses it twice, so one input has two outputs.",
-      "ifNotYet": "Go back to Grade 8 unit M06, lessons 1 and 2 (What makes a function; The graph of a function). Play Function machine: your child is the machine and must give one output for each input you feed in; then try a rule that breaks it.",
-      "standards": [
-        "8.F.A.1"
-      ]
-    },
-    {
       "id": "g8-ready-26",
       "prompt": "'Function A is y = 3x + 2. Function B is this table: x = 0, 1, 2, 3 gives y = 5, 7, 9, 11. Which has the greater rate of change? Which has the greater initial value?'",
       "lookFor": "A has the greater rate of change: 3, compared with 2 for B (y goes up 2 each time). B has the greater initial value: 5, compared with 2 for A.",
@@ -267,24 +159,6 @@
       ]
     },
     {
-      "id": "g8-ready-28",
-      "prompt": "'A candle is 30 centimeters tall and burns down 2.5 centimeters each hour. Write a function for its height after t hours. What are the initial value and the rate of change? When does it burn out?'",
-      "lookFor": "h = 30 − 2.5t (or h = −2.5t + 30). The initial value is 30 cm, its height before it is lit. The rate of change is −2.5 cm per hour. It burns out after 12 hours, because 30 ÷ 2.5 = 12.",
-      "ifNotYet": "Go back to Grade 8 unit M07, lesson 1 (Initial value and rate of change from words and tables). Make a table for the first few hours and point to where the starting amount and the change each hour show up in it.",
-      "standards": [
-        "8.F.B.4"
-      ]
-    },
-    {
-      "id": "g8-ready-29",
-      "prompt": "'A 2-mile taxi ride costs $9.50 and a 5-mile ride costs $17.00. The cost is a linear function of the miles. Find the function. What do the rate of change and initial value mean here? What would an 8-mile ride cost?'",
-      "lookFor": "Rate of change: (17.00 − 9.50) ÷ (5 − 2) = 2.50 dollars per mile. Initial value: 9.50 − 2 × 2.50 = 4.50, a starting fee before any miles. C = 2.5m + 4.5. An 8-mile ride costs 2.5 × 8 + 4.5 = $24.50.",
-      "ifNotYet": "Go back to unit M07, lessons 2 and 3 (Finding a function from two points or a graph; Using a linear model and explaining what it means). Plot the two rides, draw the line back to the y-axis, and label the slope and the intercept with words before numbers.",
-      "standards": [
-        "8.F.B.4"
-      ]
-    },
-    {
       "id": "g8-ready-30",
       "prompt": "Draw this graph: time in minutes along the bottom, distance from home in miles up the side. A straight line rises from 0 to 3 miles over the first 15 minutes, stays flat at 3 miles until 35 minutes, then falls in a straight line to 0 at 45 minutes. 'Tell me the story of this graph.' Then: 'Sketch a graph of the water level in a bathtub as it fills, someone gets in, sits, gets out, and it drains.'",
       "lookFor": "A story such as: someone bikes 3 miles away from home at a steady speed for 15 minutes, stays there for 20 minutes, then comes home in 10 minutes, faster than on the way out (steeper line). The sketch: a steady rise while filling, a sudden jump up when the person gets in, flat while they sit, a sudden drop when they get out, then a steady fall to 0 while draining.",
@@ -294,20 +168,12 @@
       ]
     },
     {
-      "id": "g8-ready-31",
-      "prompt": "Give your child tracing paper (or baking paper) and a ruler. 'Draw a line segment 6 centimeters long. Trace it, then slide the tracing, flip it over and turn it. Measure the segment each time. What do these moves do to lines and segments?'",
-      "lookFor": "After each translation, reflection and rotation the segment is still a straight segment and still 6 cm long. Lines are taken to lines and segments to segments of the same length.",
-      "ifNotYet": "Go back to Grade 8 unit M08, lesson 1 (Translations, reflections and rotations). Practice each move with tracing paper on a drawing, naming it each time (slide, flip over a line, turn around a point), and measure before and after.",
-      "standards": [
-        "8.G.A.1.a"
-      ]
-    },
-    {
       "id": "g8-ready-32",
-      "prompt": "'Draw a 50 degree angle and a pair of parallel lines. Trace them and move the tracing by a slide, a flip and a turn. What happens to the angle and to the parallel lines?'",
-      "lookFor": "The angle still measures 50 degrees after every move, and the parallel lines are still parallel (the same distance apart all the way along). Rigid motions keep angle measures and keep parallel lines parallel.",
-      "ifNotYet": "Go back to unit M08, lesson 2 (Angles and parallel lines under rigid motions). Measure an angle with a protractor before and after each move, and lay a ruler along the moved lines to check they never meet.",
+      "prompt": "Give your child tracing paper (or baking paper), a ruler and a protractor. 'Draw a line segment 6 centimeters long, a 50 degree angle and a pair of parallel lines. Trace them and move the tracing by a slide, a flip and a turn. What happens to the segment, to the angle and to the parallel lines?'",
+      "lookFor": "The segment is still straight and still 6 cm long. The angle still measures 50 degrees after every move, and the parallel lines are still parallel (the same distance apart all the way along). Rigid motions keep lengths and angle measures and keep parallel lines parallel.",
+      "ifNotYet": "Go back to unit M08, lessons 1 and 2 (Translations, reflections and rotations; Angles and parallel lines under rigid motions). Measure a segment with a ruler and an angle with a protractor before and after each move, and lay a ruler along the moved lines to check they never meet.",
       "standards": [
+        "8.G.A.1.a",
         "8.G.A.1.b",
         "8.G.A.1.c"
       ]
@@ -319,42 +185,6 @@
       "ifNotYet": "Go back to unit M08, lessons 3 and 4 (Translations and reflections with coordinates; Rotations with coordinates). Do each move with tracing paper first, read off the new points, then look for the rule in the coordinates.",
       "standards": [
         "8.G.A.3"
-      ]
-    },
-    {
-      "id": "g8-ready-34",
-      "prompt": "Draw triangle P with corners (1, 1), (3, 1) and (1, 4), and triangle Q with corners (−1, −1), (−3, −1) and (−1, −4). 'Are these congruent? Describe a sequence of moves that takes P exactly onto Q.'",
-      "lookFor": "Yes, they are congruent. A rotation of 180 degrees about the origin takes each (x, y) to (−x, −y) and P onto Q; a reflection across the y-axis and then across the x-axis also works.",
-      "ifNotYet": "Go back to unit M08, lesson 5 (Congruent figures and sequences of moves). Cut out a paper copy of one figure and move it onto the other one step at a time, naming each step.",
-      "standards": [
-        "8.G.A.2"
-      ]
-    },
-    {
-      "id": "g8-ready-35",
-      "prompt": "'Dilate triangle ABC from the earlier item, with A(1, 2), B(4, 2) and C(1, 6), by a scale factor of 2 with the center at the origin. Then by a scale factor of 1/2. What changes and what stays the same?'",
-      "lookFor": "Scale factor 2: (2, 4), (8, 4), (2, 12). Scale factor 1/2: (0.5, 1), (2, 1), (0.5, 3). The side lengths are doubled or halved; the angles stay the same, so the shape is the same.",
-      "ifNotYet": "Go back to unit M08, lesson 6 (Dilations with coordinates). Multiply both coordinates of each corner by the scale factor, plot the new triangle, and measure the sides of both with a ruler.",
-      "standards": [
-        "8.G.A.3"
-      ]
-    },
-    {
-      "id": "g8-ready-36",
-      "prompt": "Draw a rectangle with corners (0, 0), (2, 0), (2, 1) and (0, 1), and another with corners (3, 3), (7, 3), (7, 5) and (3, 5). 'Are these similar? Describe a sequence that takes the small one onto the large one.' Then: 'Is a 4 by 6 rectangle similar to a 6 by 8 rectangle?'",
-      "lookFor": "Yes: dilate by a scale factor of 2 from the origin, giving (0, 0), (4, 0), (4, 2) and (0, 2), then translate 3 right and 3 up. The 4 by 6 and 6 by 8 rectangles are not similar: 4/6 = 2/3 but 6/8 = 3/4, so no single scale factor works.",
-      "ifNotYet": "Go back to Grade 8 unit M09, lessons 1 and 2 (What makes figures similar; Describing a similarity sequence). Enlarge a small drawing on grid paper by doubling every length, then slide it into place, naming the dilation and the translation.",
-      "standards": [
-        "8.G.A.4"
-      ]
-    },
-    {
-      "id": "g8-ready-37",
-      "prompt": "'Two parallel lines are cut by a third line, and one of the angles is 65 degrees. Find all eight angles.' Then: 'A triangle has angles of 48 and 71 degrees. Find the third angle and the exterior angle next to it. Why do a triangle's angles always add to 180 degrees?'",
-      "lookFor": "Four angles of 65 degrees and four of 115 degrees, with matching angles in the same positions at both crossings. The third angle is 61 degrees (180 − 48 − 71); the exterior angle is 119 degrees, which equals 48 + 71. An argument such as tearing off the three corners and lining them up to make a straight angle, or drawing a line through one corner parallel to the opposite side.",
-      "ifNotYet": "Go back to unit M09, lessons 3 and 4 (Parallel lines cut by a transversal; Angle sums and exterior angles of triangles). Draw parallel lines on lined paper, cut across them, and color equal angles the same color; tear the corners off a paper triangle and line them up.",
-      "standards": [
-        "8.G.A.5"
       ]
     },
     {
@@ -376,37 +206,10 @@
       ]
     },
     {
-      "id": "g8-ready-40",
-      "prompt": "'A 13-foot ladder leans against a wall, and its foot is 5 feet from the wall. How high up the wall does it reach?' Then: 'What is the longest pencil that fits in a box 3 inches by 4 inches by 12 inches, laid corner to corner?'",
-      "lookFor": "12 feet, since 13² − 5² = 169 − 25 = 144. The diagonal across the bottom is 5 inches (3² + 4² = 25), and from a bottom corner to the opposite top corner is √(5² + 12²) = √169 = 13 inches.",
-      "ifNotYet": "Go back to unit M10, lessons 3 and 4 (Finding a missing side; Right triangles in three dimensions). Lean a broom against a wall and measure; then find the right triangle hiding inside a shoebox with a piece of string.",
-      "standards": [
-        "8.G.B.7"
-      ]
-    },
-    {
-      "id": "g8-ready-41",
-      "prompt": "Give your child grid paper. 'Find the distance between (−2, 1) and (4, 9).'",
-      "lookFor": "10. The horizontal leg is 6 and the vertical leg is 8, and √(36 + 64) = √100 = 10.",
-      "ifNotYet": "Go back to unit M10, lesson 5 (Distance between two points). Plot the two points, draw the right triangle under the segment, count the legs, then use the Pythagorean theorem.",
-      "standards": [
-        "8.G.B.8"
-      ]
-    },
-    {
       "id": "g8-ready-42",
       "prompt": "'A cylinder, a cone and a sphere each have a radius of 3 centimeters, and the cylinder and the cone are 10 centimeters tall. Find each volume in terms of π, and then using 3.14.'",
       "lookFor": "Cylinder: π × 3² × 10 = 90π, about 282.6 cm³. Cone: 1/3 of the cylinder, 30π, about 94.2 cm³. Sphere: (4/3)π × 3³ = 36π, about 113.04 cm³.",
       "ifNotYet": "Go back to Grade 8 unit M11, lessons 1 to 3 (Volume of cylinders; Volume of cones; Volume of spheres). Fill a paper cone with rice and pour it into a cylinder with the same base and height, counting how many cones fill it.",
-      "standards": [
-        "8.G.C.9"
-      ]
-    },
-    {
-      "id": "g8-ready-43",
-      "prompt": "'A cylinder holds 200π cubic centimeters and its radius is 5 centimeters. How tall is it?' Then: 'A cone-shaped paper cup has a radius of 4 centimeters and a height of 9 centimeters. How many cupfuls fill a cylinder jug with a radius of 6 centimeters and a height of 16 centimeters?'",
-      "lookFor": "8 cm, since π × 25 × h = 200π and h = 200 ÷ 25. The cup holds (1/3)π × 16 × 9 = 48π; the jug holds π × 36 × 16 = 576π; 576π ÷ 48π = 12 cupfuls.",
-      "ifNotYet": "Go back to unit M11, lessons 4 and 5 (Finding a missing radius or height; Solving problems with cylinders, cones and spheres). Write the volume formula, put in every number you know, and solve for the one that is left, as with any equation.",
       "standards": [
         "8.G.C.9"
       ]
@@ -448,16 +251,6 @@
       ]
     },
     {
-      "id": "g8-ready-48",
-      "prompt": "'Write 3⁻², 2⁻³ and 6⁻¹ as fractions, then as decimals. Which decimals end and which repeat? Why?'",
-      "lookFor": "1/9 = 0.111..., 1/8 = 0.125 and 1/6 = 0.1666.... Only 1/8 ends, because 8 = 2 × 2 × 2 has only 2s; 9 and 6 have a factor of 3, so those decimals repeat.",
-      "ifNotYet": "Go back to unit M02, lesson 2 (Zero and negative exponents) and unit M01, lesson 1 (Decimal expansions of rational numbers). Turn each negative power into a fraction first, then divide, and factor each denominator.",
-      "standards": [
-        "8.NS.A.1",
-        "8.EE.A.1"
-      ]
-    },
-    {
       "id": "g8-ready-49",
       "prompt": "'A square garden has an area of 72 square meters. Between which two tenths is the length of its side? How long is the path straight across it, from one corner to the opposite corner? Which of the two lengths is rational?'",
       "lookFor": "The side is √72, between 8.4 and 8.5 (8.4² = 70.56 and 8.5² = 72.25), closer to 8.5. The diagonal d has d² = 72 + 72 = 144, so d = 12 meters exactly. The diagonal is rational; the side is irrational.",
@@ -465,16 +258,6 @@
       "standards": [
         "8.NS.A.2",
         "8.G.B.7"
-      ]
-    },
-    {
-      "id": "g8-ready-50",
-      "prompt": "'A water tank is a cylinder with a radius of 2 meters and a height of 5 meters. Find its volume using 3.14. One cubic meter holds 1,000 liters: how many liters is that, in scientific notation? A drop of water is about 5 × 10⁻⁵ liters. About how many drops fill the tank?'",
-      "lookFor": "π × 2² × 5 = 20π, about 62.8 m³. That is 62,800 liters, or 6.28 × 10⁴ liters. (6.28 × 10⁴) ÷ (5 × 10⁻⁵) = 1.256 × 10⁹, about 1.3 × 10⁹ drops (more than a billion).",
-      "ifNotYet": "Go back to unit M11, lesson 1 (Volume of cylinders) and unit M02, lesson 5 (Multiplying and dividing in scientific notation). Work the volume first, then change units, then divide the front numbers and subtract the exponents.",
-      "standards": [
-        "8.G.C.9",
-        "8.EE.A.4"
       ]
     },
     {
@@ -488,26 +271,6 @@
       ]
     },
     {
-      "id": "g8-ready-52",
-      "prompt": "Give your child grid paper. 'Triangle ABC has A(0, 0), B(6, 0) and C(6, 8). Rotate it 90 degrees counterclockwise about the origin and give the new coordinates. Find the length of AC and of A′C′. What do you notice, and why?'",
-      "lookFor": "A′(0, 0), B′(0, 6), C′(−8, 6). AC = √(6² + 8²) = 10 and A′C′ = √(8² + 6²) = 10. The lengths are equal (and BC = B′C′ = 8), because a rotation is a rigid motion and keeps lengths the same.",
-      "ifNotYet": "Go back to unit M08, lesson 4 (Rotations with coordinates) and unit M10, lesson 5 (Distance between two points). Do the rotation with tracing paper, then draw the right triangle under each segment to measure it.",
-      "standards": [
-        "8.G.A.3",
-        "8.G.B.8"
-      ]
-    },
-    {
-      "id": "g8-ready-53",
-      "prompt": "'A triangle's angles measure (x + 10) degrees, 2x degrees and (3x − 40) degrees. Find x and all three angles. Then find the exterior angle at the (3x − 40) degree corner.'",
-      "lookFor": "(x + 10) + 2x + (3x − 40) = 180, so 6x − 30 = 180, 6x = 210 and x = 35. The angles are 45, 70 and 65 degrees, which add to 180. The (3x − 40) degree angle is 65 degrees, so the exterior angle there is 115 degrees, which equals 45 + 70.",
-      "ifNotYet": "Go back to unit M09, lesson 4 (Angle sums and exterior angles of triangles) and unit M04, lesson 2 (Using the distributive property and like terms). Write the angle sum as an equation first, collect the x terms and the numbers, then solve.",
-      "standards": [
-        "8.G.A.5",
-        "8.EE.C.7.b"
-      ]
-    },
-    {
       "id": "g8-ready-54",
       "prompt": "Draw triangle ABC with corners (0, 0), (3, 0) and (0, 4). Then draw P: (5, 1), (8, 1), (5, 5); Q: (0, 0), (6, 0), (0, 8); R: (0, 0), (−3, 0), (0, −4); S: (0, 0), (3, 0), (0, 5). 'Which are congruent to ABC, which are similar but not congruent, and which are neither? Name the moves.'",
       "lookFor": "P is congruent: a translation 5 right and 1 up. R is congruent: a rotation of 180 degrees about the origin. Q is similar but not congruent: a dilation by a scale factor of 2 from the origin. S is neither: its legs are 3 and 5, and 3/3 is not equal to 5/4, so no dilation or rigid motion works.",
@@ -515,16 +278,6 @@
       "standards": [
         "8.G.A.2",
         "8.G.A.4"
-      ]
-    },
-    {
-      "id": "g8-ready-55",
-      "prompt": "'Using the model y = 4.5x + 60 from the quiz scores, how many hours of study does it predict for a score of 87? What does it predict for 12 hours? Does that make sense?'",
-      "lookFor": "4.5x + 60 = 87, so 4.5x = 27 and x = 6 hours. For 12 hours it predicts 4.5 × 12 + 60 = 114, which doesn't make sense: a quiz score can't be more than 100, and 12 hours is far outside the data, so the model shouldn't be used there.",
-      "ifNotYet": "Go back to unit M12, lesson 4 (Using the equation of a linear model) and unit M04, lesson 1 (Equations with variables on both sides). Ask what the model's x and y stand for before solving, and check every answer against the real situation.",
-      "standards": [
-        "8.SP.A.3",
-        "8.EE.C.7.b"
       ]
     },
     {

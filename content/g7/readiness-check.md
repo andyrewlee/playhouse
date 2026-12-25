@@ -2,18 +2,17 @@
 
 ## What this is for
 
-At the end of Grade 7, this check answers one question: is your child ready for 8th grade, and if a few things are still wobbly, what should you go back to? It looks at all 113 Common Core Grade 7 standards (37 math, 66 English language arts and 10 for reading in science and technical subjects), and at the big ideas of this year's science and history, in 170 short items. Another 10 items are longer math problems, and the last 10 are new texts to read and a piece to write from them. Your child does those 20 alone. That makes 190 items over 11 days, all but two of the days done side by side. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
+At the end of Grade 7, this check answers one question: is your child ready for 8th grade, and if a few things are still wobbly, what should you go back to? It looks at all 113 Common Core Grade 7 standards (37 math, 66 English language arts and 10 for reading in science and technical subjects), and at the big ideas of this year's science and history, in 141 short items. Another 10 items are longer math problems, and the last 10 are new texts to read and a piece to write from them. Your child does those 20 alone. That makes 161 items over 10 days, all but two of the days done side by side. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
 
-**When:** after the last units, or whenever your child has finished Grade 7. Spread the 11 days over two or three weeks, one day of the check at a time. If you need another day or two, take it.
+**When:** after the last units, or whenever your child has finished Grade 7. Spread the 10 days over two or three weeks, one day of the check at a time. If you need another day or two, take it.
 
 ## How to split it
 
-Today gives this check 11 days: 4 for the math, after the last math unit, 5 for the English, after the last English unit, and 2 for science and history, after the last of those units. Most items at this grade take 2 to 4 minutes, because your child shows how they know, so plan on about an hour for a math, science or history day, and up to two hours for an English day, which has long texts to read as well. Split any day over two or three sittings: stop after 40 minutes and finish that day's items the next day.
+Today gives this check 10 days: 3 for the math, after the last math unit, 5 for the English, after the last English unit, and 2 for science and history, after the last of those units. Most items at this grade take 2 to 4 minutes, because your child shows how they know, so plan on about 50 minutes for math days 1 and 2, about an hour for a science or history day, and up to two hours for an English day, which has long texts to read as well. Split any day over two or three sittings: stop after 40 minutes and finish that day's items the next day.
 
-- **Math day 1:** items 1 to 20 (unit rates, percents, and positive and negative numbers).
-- **Math day 2:** items 21 to 37 (expressions, equations, inequalities and geometry).
-- **Math day 3:** items 38 to 58 (samples, probability and mixed items).
-- **Math day 4:** items 171 to 180 (longer problems to work alone, in writing).
+- **Math day 1:** items 1 to 26 (unit rates, percents, positive and negative numbers, expressions and equations).
+- **Math day 2:** items 27 to 58 (inequalities, circles, angles and solids, comparing groups, probability and mixed items).
+- **Math day 3:** items 171 to 180 (longer problems to work alone, in writing).
 - **English day 1:** items 59 to 68 and 114 to 121 (a story, a sonnet, a film plan, a history, and language).
 - **English day 2:** items 69 to 86, 122 to 127, 134 and 135 (articles, opinion pieces, mixed items and word meanings).
 - **English day 3:** items 87 to 105 (writing and research).
@@ -22,7 +21,9 @@ Today gives this check 11 days: 4 for the math, after the last math unit, 5 for 
 - **Science day 1:** items 149 to 160 (cells, body systems, ecosystems, genes, and how life changes).
 - **History day 1:** items 161 to 170 (the medieval world, new ideas and an ocean crossed, revolutions, and the modern world).
 
-Math day 4 stands by itself and takes about an hour and 20 minutes, in two sittings. Do it last of the math days. **Math day 4: on your own**, below, says how to run it and how to score it.
+Some numbers are skipped on purpose: those questions were taken out, and the rest kept their numbers so that saved marks still fit.
+
+Math day 3 stands by itself and takes about an hour and 20 minutes, in two sittings. Do it last of the math days. **Math day 3: on your own**, below, says how to run it and how to score it.
 
 English day 5 stands by itself too and takes about two and a half hours, in two sittings. Do it last of the English days. **English day 5: on your own**, below, says how to run it and how to score the writing.
 
@@ -32,12 +33,12 @@ Do the English days in order, because later days use texts and writing from earl
 
 The longer writing for English day 3 (items 87, 90, 94, 101, 103 and 104: an argument, a piece explaining how the telegraph worked and what it changed, a story, a short research project and two written analyses) can be done ahead of time, during your usual writing time, and looked at afterward. The telegraph piece is meant to take two days, and your child types it in item 100.
 
-Some items are mixed (49 to 58, 79 to 86, 128 to 137, 148, 159, 160, 169 and 170). They put skills from different lessons together, such as finding the scale of a plan and then the area of a circle on it, or reading a table and working out a percent change from it, the way 8th grade will ask your child to.
+Some items are mixed (49, 51, 56, 58, 79 to 86, 128 to 137, 148, 159, 160, 169 and 170). They put skills from different lessons together, such as finding the one number that takes off a discount and adds the tax, or reading a table and working out a percent change from it, the way 8th grade will ask your child to.
 
 ## What you need
 
-- **Math days:** paper and a pencil, grid paper, a ruler, a protractor, strips of paper or straws cut to 3, 4, 5, 6, 8 and 9 cm, modeling clay with dental floss or a plastic knife, a number line drawn from −10 to 10, and 7 slips of paper in a bag.
-- **Math day 4:** Problems to Work Alone, from the end of this page, copied out or printed; plenty of paper and a pencil; grid paper, and a simple calculator for the second sitting.
+- **Math days 1 and 2:** paper and a pencil, and a ruler.
+- **Math day 3:** Problems to Work Alone, from the end of this page, copied out or printed; plenty of paper and a pencil; grid paper, and a simple calculator for the second sitting.
 - **English day 5:** A River Runs Free, What Dams Do, Keep the Pond, The Town Engineer's Report on the Harlow Dam, and the two pages after them, copied out or printed; paper and a pencil; a computer or tablet with a keyboard and a writing program, with the spelling and grammar checkers off; a clock.
 - **English, reading:** the texts at the end of this page, copied out or printed (with the diagram drawn as described and the lines of the sonnet numbered); paper and a pencil; a pencil to tap for the radio program.
 - **English, any day (writing, speaking and language):** paper and a pencil; a computer or tablet with a keyboard and a writing program; a dictionary and a thesaurus, in print or online; a library book or two about the Pony Express or the telegraph, if you can get them; a voice recorder on a phone or tablet that works without the internet; note cards; the texts from English days 1 and 2.
@@ -63,9 +64,9 @@ Some items are mixed (49 to 58, 79 to 86, 128 to 137, 148, 159, 160, 169 and 170
 
 For science and history, a Not yet is only a pointer to a lesson worth another look. Do the short activity over the summer, or leave it: 8th grade's science and history can start either way.
 
-Your child is ready for 8th grade when most of the math and English standards are ready and the rest are getting there. A few Not yet marks don't mean waiting: start 8th grade and keep a short daily practice for those skills beside it. Proportional relationships and percents (items 1 to 9), positive and negative numbers (items 10 to 20) and solving equations (items 21 to 28) are worth a few minutes every day until they are smooth, because 8th grade's slope, linear equations and functions are built on them.
+Your child is ready for 8th grade when most of the math and English standards are ready and the rest are getting there. A few Not yet marks don't mean waiting: start 8th grade and keep a short daily practice for those skills beside it. Proportional relationships and percents (items 1 to 9), positive and negative numbers (items 10 to 20) and solving equations (items 22 to 27) are worth a few minutes every day until they are smooth, because 8th grade's slope, linear equations and functions are built on them.
 
-## Math day 4: on your own
+## Math day 3: on your own
 
 On the other math days you sit side by side, most questions are about one skill, and you can give a hint. Today your child works alone, on purpose. Public schools test math every year from Grade 3 to Grade 8. Many of them ask a child to explain in writing, to find somebody's mistake, to join several topics in one problem, and to keep going for an hour or more. Today shows whether your child can do that too. These problems are meant to be harder than the rest of this check.
 
@@ -78,7 +79,7 @@ On the other math days you sit side by side, most questions are about one skill,
 - **What you may not do.** Explain a problem, say what to do first, or show by your face that an answer is wrong.
 - **Calculator.** No calculator in the first sitting. In the second, a simple one is fine.
 - **Time.** The minutes are there to help you plan, not to stop anyone. If your child is still working well, let them finish, and write down how long it took.
-- **If it is too much.** If the first three all get a circle, stop. Leave this day for another month, and use the other three math days to choose what to work on.
+- **If it is too much.** If the first three all get a circle, stop. Leave this day for another month, and use the other two math days to choose what to work on.
 
 ### Scoring it
 
@@ -431,7 +432,7 @@ Perhaps Morse code will still be heard on the radio a hundred years from now. Pe
 
 ### Problems to Work Alone
 
-*Math day 4. Your child works these alone, on their own paper.*
+*Math day 3. Your child works these alone, on their own paper.*
 
 **171.** Two stores sell the same bike, which weighs 28 pounds. At Store A it costs $240 and is 20% off. At Store B it costs $210, and you have a coupon for 10% off. Both stores add 8% sales tax to the sale price. Which store is cheaper, and by how much? Show each step. Which number did you not need?
 

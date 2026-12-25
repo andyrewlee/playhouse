@@ -28,33 +28,6 @@
       ]
     },
     {
-      "id": "g7-ready-02",
-      "prompt": "Write two tables. Table 1: hours 2, 3 and 5, pages read 30, 45 and 75. Table 2: tickets 1, 2 and 4, cost $7, $12 and $22. 'Which table shows a proportional relationship? Prove it.' Then: 'A graph is a straight line that starts at (0, 3) and goes up. Is that relationship proportional?'",
-      "lookFor": "Table 1 is proportional: 30 ÷ 2, 45 ÷ 3 and 75 ÷ 5 are all 15 (15 pages an hour). Table 2 is not: 7 ÷ 1 = 7, 12 ÷ 2 = 6 and 22 ÷ 4 = 5.5. The graph is not proportional: the line is straight but does not go through the origin, (0, 0).",
-      "ifNotYet": "Go back to unit M01, lesson 2 (Is it proportional?). Add a 'y ÷ x' column to every table and fill it in row by row; on a graph, check both things, a straight line and (0, 0).",
-      "standards": [
-        "7.RP.A.2.a"
-      ]
-    },
-    {
-      "id": "g7-ready-03",
-      "prompt": "'Find the constant of proportionality in each: a table with cups of flour 3, 6 and 9 and muffins 18, 36 and 54; the equation d = 0.4t; a line through (0, 0) and (4, 10); and 5 pounds of rice for $8.'",
-      "lookFor": "6 muffins per cup of flour. 0.4. 10 ÷ 4 = 2.5, so the point (1, 2.5) is on the line. $8 ÷ 5 = $1.60 per pound. Says the units each time.",
-      "ifNotYet": "Go back to unit M01, lesson 3 (The constant of proportionality). Write 'y ÷ x' above every division and say the units out loud. Find one constant a day, switching between tables, graphs, equations and stories.",
-      "standards": [
-        "7.RP.A.2.b"
-      ]
-    },
-    {
-      "id": "g7-ready-04",
-      "prompt": "'Pears cost $1.25 a pound. Write an equation for the cost c of p pounds. Use it to find the cost of 6 pounds and how many pounds $10 buys.' Then write y = 6x, y = x + 6 and y = x/4. 'Which of these are proportional?'",
-      "lookFor": "c = 1.25p. 6 pounds cost $7.50 (1.25 × 6). $10 buys 8 pounds (10 ÷ 1.25). Says what c and p stand for. y = 6x and y = x/4 (the same as y = 0.25x) are proportional; y = x + 6 is not, because adding 6 is not multiplying by a constant (when x is 0, y is 6).",
-      "ifNotYet": "Go back to unit M01, lesson 4 (Equations for proportional relationships). Say the rule in words first ('cost equals 1.25 times pounds'), then swap in letters. Write one price equation a day from real receipts.",
-      "standards": [
-        "7.RP.A.2.c"
-      ]
-    },
-    {
       "id": "g7-ready-05",
       "prompt": "Draw a graph of a cyclist's ride, with hours along the bottom and miles up the side, and a straight line through (0, 0), (1, 12) and (3, 36). 'What does the point (3, 36) mean? What does (0, 0) mean? What does (1, 12) tell you? Is (2.5, 30) on the line, and what would it mean?'",
       "lookFor": "(3, 36): in 3 hours the cyclist rides 36 miles. (0, 0): at 0 hours, 0 miles have been ridden. (1, 12): 12 miles in 1 hour, the unit rate, 12 miles an hour. Yes, 12 × 2.5 = 30: in 2.5 hours the cyclist rides 30 miles.",
@@ -68,24 +41,6 @@
       "prompt": "'What is 17% of 300? 42 is what percent of 56? 63 is 35% of what number? Write one equation for each.'",
       "lookFor": "51 (0.17 × 300). 75% (42 = p × 56, so p = 42 ÷ 56 = 0.75). 180 (63 = 0.35 × w, so w = 63 ÷ 0.35 = 180). Uses part = percent × whole each time, with the percent as a decimal.",
       "ifNotYet": "Go back to unit M02, lesson 1 (Writing percent equations). Write part = percent × whole at the top of the page, then circle which of the three is missing before writing any numbers.",
-      "standards": [
-        "7.RP.A.3"
-      ]
-    },
-    {
-      "id": "g7-ready-07",
-      "prompt": "'A meal costs $36. The sales tax is 8%, and you leave a 20% tip on the price before tax. What is the total?' Then: 'A salesperson earns a 5% commission and sells $2,400 of shoes in a week. How much commission is that?'",
-      "lookFor": "Tax: 0.08 × 36 = $2.88. Tip: 0.20 × 36 = $7.20. Total: 36 + 2.88 + 7.20 = $46.08 (or 1.28 × 36 = $46.08). Commission: 0.05 × 2,400 = $120.",
-      "ifNotYet": "Go back to unit M02, lesson 2 (Tax, tips, commissions and fees). Work out the tax and the tip on real receipts at the table, first as extra amounts and then in one step with a multiplier such as 1.08.",
-      "standards": [
-        "7.RP.A.3"
-      ]
-    },
-    {
-      "id": "g7-ready-08",
-      "prompt": "'A store buys a jacket for $40 and marks it up 75%. What is the store's price?' Then: 'Later the jacket is 20% off. What is the sale price? Is that the same as a 55% markup on $40? Why or why not?'",
-      "lookFor": "1.75 × 40 = $70. 0.8 × 70 = $56. Not the same: a 55% markup would be 1.55 × 40 = $62. The 20% is taken off $70, not off $40, so the percents don't simply subtract (1.75 × 0.8 = 1.4, a 40% markup overall).",
-      "ifNotYet": "Go back to unit M02, lesson 3 (Markups and markdowns). Play store with price tags: mark items up, then put them on sale, and check each result with a multiplier.",
       "standards": [
         "7.RP.A.3"
       ]
@@ -109,15 +64,6 @@
       ]
     },
     {
-      "id": "g7-ready-11",
-      "prompt": "Draw a number line from −10 to 10. 'Show these as moves: −3 + 5, 4 + (−7) and −2 + (−6). Tell me where you start, which way you move and how far.' Then: 'What is −8.5 + 8.5? What do we call two numbers like that?'",
-      "lookFor": "2 (start at −3, move 5 to the right). −3 (start at 4, move 7 to the left). −8 (start at −2, move 6 to the left). 0: a number and its opposite are additive inverses, and they always add to 0.",
-      "ifNotYet": "Go back to unit M03, lesson 2 (Adding on the number line). Make a number line on the floor with tape and walk each sum: face right for a positive number, left for a negative one.",
-      "standards": [
-        "7.NS.A.1.b"
-      ]
-    },
-    {
       "id": "g7-ready-12",
       "prompt": "'Before you work each of these out, tell me whether the answer will be positive or negative: −3/4 + (−1/2), 1.6 + (−4.1) and −2.5 + 4.' Then: 'A submarine is at −35.5 meters. It rises 12.25 meters. Write a sum for its new position and find it. What does the answer mean?'",
       "lookFor": "−3/4 + (−1/2) = −1 1/4 (negative: both are negative). 1.6 + (−4.1) = −2.5 (negative: −4.1 is farther from 0). −2.5 + 4 = 1.5 (positive). −35.5 + 12.25 = −23.25: the submarine is 23.25 meters below the surface.",
@@ -131,15 +77,6 @@
       "prompt": "'Rewrite each subtraction as adding the opposite, then work it out: 3 − (−8), −1.5 − 2.25, −4 − (−9) and 2/3 − 5/6.'",
       "lookFor": "3 + 8 = 11. −1.5 + (−2.25) = −3.75. −4 + 9 = 5. 2/3 + (−5/6) = 4/6 + (−5/6) = −1/6.",
       "ifNotYet": "Go back to unit M03, lesson 4 (Subtracting is adding the opposite). Continue the pattern 5 − 1 = 4, 5 − 0 = 5, 5 − (−1) = ? together, then rewrite one subtraction a day before solving it.",
-      "standards": [
-        "7.NS.A.1.c"
-      ]
-    },
-    {
-      "id": "g7-ready-14",
-      "prompt": "'How far apart are −4 and 7 on the number line? Show it as the absolute value of a difference, both ways round.' Then: 'At 6 a.m. it was −6°F. By noon it was 15°F. How many degrees did it rise?' Then: 'A diver is 18.5 meters below the surface and a gull flies 6.25 meters above it. How far apart are they?'",
-      "lookFor": "|−4 − 7| = |−11| = 11, and |7 − (−4)| = 11: the same either way. 15 − (−6) = 21 degrees. |6.25 − (−18.5)| = 24.75 meters.",
-      "ifNotYet": "Go back to unit M03, lesson 5 (Distance between two numbers). Count the steps between two numbers on a number line, then check the count with the absolute value of the difference.",
       "standards": [
         "7.NS.A.1.c"
       ]
@@ -181,15 +118,6 @@
       ]
     },
     {
-      "id": "g7-ready-19",
-      "prompt": "'Use long division to write 3/8, −7/12 and 5/11 as decimals. Which ones end and which ones repeat? Why must the decimal for a fraction always end or repeat?'",
-      "lookFor": "0.375 (it ends). −0.58333..., with the 3 repeating. 0.4545..., with 45 repeating. When dividing, there are only so many possible remainders, so either a remainder of 0 comes up (the decimal ends) or a remainder comes back again and the digits start to repeat.",
-      "ifNotYet": "Go back to unit M04, lesson 5 (Fractions as decimals with long division). Do the long division with your child and circle each remainder; stop and celebrate the moment a remainder comes back.",
-      "standards": [
-        "7.NS.A.2.d"
-      ]
-    },
-    {
       "id": "g7-ready-20",
       "prompt": "'At 6 a.m. it was −4.5°C. The temperature rose 2.25 degrees an hour for 4 hours, then dropped 3.5 degrees. What was it then?' Then: 'A bank account has $42.50. There are five withdrawals of $12.80 each and one deposit of $30. What is the balance?' Then: 'What is the mean of −3, 5, −8 and 2?'",
       "lookFor": "−4.5 + 4 × 2.25 − 3.5 = −4.5 + 9 − 3.5 = 1°C. 42.50 − 5 × 12.80 + 30 = 42.50 − 64 + 30 = $8.50. (−3 + 5 + (−8) + 2) ÷ 4 = −4 ÷ 4 = −1. Estimates first and checks that each answer makes sense.",
@@ -199,39 +127,12 @@
       ]
     },
     {
-      "id": "g7-ready-21",
-      "prompt": "'Simplify: 3x − 5 + 2x + 9, 4n − 7n + 1/2 and −2.5y + 6 + 1.5y − 8.' Then: 'Expand: −3(2x − 5), (1/2)(6y + 10) and −(x − 7).'",
-      "lookFor": "5x + 4. −3n + 1/2. −y − 2. −6x + 15. 3y + 5. −x + 7. Keeps each term's sign with it, and multiplies the outside factor by every term inside the parentheses.",
-      "ifNotYet": "Go back to unit M05, lessons 1 and 2 (Combining like terms with rational coefficients; Expanding with the distributive property). Circle each term with its sign in front of it, and draw arrows from the outside factor to every term inside.",
-      "standards": [
-        "7.EE.A.1"
-      ]
-    },
-    {
       "id": "g7-ready-22",
       "prompt": "'Simplify (5x + 2) − (3x − 4) and 2(3x − 1) − 4(x − 2).' Then: 'Factor 12x + 18, −4x − 8 and 0.3n − 1.2. Check each by expanding it again.'",
       "lookFor": "2x + 6 (the minus sign changes the sign of every term in the second expression). 6x − 2 − 4x + 8 = 2x + 6. 6(2x + 3). −4(x + 2). 0.3(n − 4). Each factored form expands back to the original.",
       "ifNotYet": "Go back to unit M05, lessons 3 and 4 (Adding and subtracting expressions; Factoring linear expressions). Treat a minus sign before parentheses as multiplying by −1, and check every factoring by multiplying it out.",
       "standards": [
         "7.EE.A.1"
-      ]
-    },
-    {
-      "id": "g7-ready-23",
-      "prompt": "'A shirt costs p dollars, and the price goes up 5%. Show that p + 0.05p = 1.05p. What does each form tell you?' Then: 'What does p − 0.2p = 0.8p tell you about 20% off?' Then: 'A rectangle's perimeter can be written 2L + 2W or 2(L + W). What does the second form show?'",
-      "lookFor": "p + 0.05p shows the old price plus the increase; 1.05p shows that the new price is 105% of the old one, so you can multiply by 1.05 in one step. 0.8p: with 20% off you pay 80% of the price. 2(L + W): the perimeter is twice one length plus one width, so half the perimeter is L + W.",
-      "ifNotYet": "Go back to unit M05, lesson 5 (Rewriting expressions to see what they mean). Take a price you know and work out a 5% increase both ways, adding the increase and multiplying by 1.05, to see they match.",
-      "standards": [
-        "7.EE.A.2"
-      ]
-    },
-    {
-      "id": "g7-ready-24",
-      "prompt": "'You earn $25 an hour and get a 10% raise. What is your new pay? Work it out in your head.' Then: 'A $48 game is 1/4 off, and the sales tax is 6%. About how much will you pay? Exactly how much?' Then: 'How many 0.75-foot pieces can you cut from a 6 1/4-foot board?'",
-      "lookFor": "$2.50 more, so $27.50 an hour. About $38: 1/4 off leaves $36, and 6% adds a little over $2. Exactly 36 × 1.06 = $38.16. 6.25 ÷ 0.75 = 8 1/3, so 8 whole pieces with 1/4 foot left over. Switches between fractions, decimals and percents when it helps, and checks with the estimate.",
-      "ifNotYet": "Go back to unit M06, lesson 1 (Multi-step problems with any kind of number). Before solving, rewrite each number in its friendliest form (10% as 1/10, 1/4 as 0.25) and make a quick estimate to check against.",
-      "standards": [
-        "7.EE.B.3"
       ]
     },
     {
@@ -262,55 +163,10 @@
       ]
     },
     {
-      "id": "g7-ready-28",
-      "prompt": "'You earn $50 a week plus $3 for each sale. How many sales do you need to earn at least $100 a week? Write an inequality, solve it, graph it, and tell me what the answer means.'",
-      "lookFor": "3s + 50 ≥ 100, so 3s ≥ 50 and s ≥ 16 2/3. Graphed with a closed circle at 16 2/3, shaded to the right, or as dots at 17, 18, 19 and on. Only whole sales make sense, so at least 17 sales (16 sales earn only $98).",
-      "ifNotYet": "Go back to unit M06, lesson 6 (Inequalities in real problems). Circle the limit words (at least, at most, more than) and decide together which way to round an answer such as 16 2/3.",
-      "standards": [
-        "7.EE.B.4.b"
-      ]
-    },
-    {
-      "id": "g7-ready-29",
-      "prompt": "'On a floor plan, 1 centimeter represents 2 meters. A room is 4.5 cm by 3 cm on the plan. How big is the real room? What is its real area? Write the scale without units.' Then: 'Redraw the room at 1 centimeter represents 3 meters. How long are its sides on the new plan?'",
-      "lookFor": "9 m by 6 m, so 54 square meters (the plan's area, 13.5 square centimeters, times 4, because each square centimeter stands for 2 × 2 = 4 square meters). 1:200. On the new plan: 3 cm by 2 cm.",
-      "ifNotYet": "Go back to unit M07, lessons 2 and 3 (Scale drawings, maps and actual lengths; Actual areas and redrawing at a new scale). Measure a room in your home and draw it on grid paper at a scale you choose together.",
-      "standards": [
-        "7.G.A.1"
-      ]
-    },
-    {
-      "id": "g7-ready-30",
-      "prompt": "Give your child a ruler, a protractor and strips of paper or straws cut to 3, 4, 5, 6, 8 and 9 cm. 'Can you make a triangle with sides 3, 4 and 8? With 5, 6 and 9? How many different triangles?' Then: 'How many triangles have angles of 50°, 60° and 70°? Of 30°, 40° and 100°?' Then: 'Draw a triangle with angles of 40° and 60° and a 6 cm side between them.'",
-      "lookFor": "3, 4 and 8: no, because 3 + 4 is less than 8. 5, 6 and 9: yes, exactly one triangle (any other copy matches it). 50°, 60°, 70°: many triangles, all scaled copies of one shape. 30°, 40°, 100°: none, because they add to 170°, not 180°. The drawing is exactly one triangle, with a third angle of 80°.",
-      "ifNotYet": "Go back to unit M07, lessons 4 and 5 (Building triangles from three sides; One triangle, many or none). Build triangles from straws, and sort cards of conditions into one, many and none.",
-      "standards": [
-        "7.G.A.2"
-      ]
-    },
-    {
-      "id": "g7-ready-31",
-      "prompt": "Give your child modeling clay and dental floss or a plastic knife. 'Make a box shape and a pyramid with a square base. Before each cut, tell me what shape the slice will be: the box cut parallel to its base, the box cut straight down parallel to a side, the pyramid cut parallel to its base, and the pyramid cut straight down through its top point.' Then: 'Can a slice of a box be a triangle?'",
-      "lookFor": "A rectangle the same size as the base. A rectangle the same size as that side face. A smaller square. A triangle. Yes: a slanted cut that slices off one corner of the box makes a triangle.",
-      "ifNotYet": "Go back to unit M07, lesson 6 (Slicing prisms and pyramids). Slice cheese, bread or clay shapes, predicting first, and trace each slice on paper.",
-      "standards": [
-        "7.G.A.3"
-      ]
-    },
-    {
       "id": "g7-ready-32",
       "prompt": "'A circle has a radius of 5 cm. What are its circumference and area? Use 3.14 for π.' Then: 'A bike wheel is 26 inches across. How far does it roll in one turn?' Then: 'Explain where the area formula comes from, using the circumference.'",
       "lookFor": "C = 2 × 3.14 × 5 = 31.4 cm. A = 3.14 × 5 × 5 = 78.5 square centimeters. 3.14 × 26 = 81.64 inches. Cut a circle into thin wedges and line them up, point up and point down: they make a shape close to a parallelogram whose base is half the circumference (πr) and whose height is the radius, so the area is πr × r = πr².",
       "ifNotYet": "Go back to unit M08, lessons 1 and 2 (Circumference and pi; The area of a circle). Measure round things with string, divide circumference by diameter each time, and cut a paper plate into wedges to rebuild it.",
-      "standards": [
-        "7.G.B.4"
-      ]
-    },
-    {
-      "id": "g7-ready-33",
-      "prompt": "'A round table has a circumference of 12.56 feet. What are its diameter, its radius and its area?' Then: 'A garden is a half circle 10 meters across. What is its area? How much fence goes all the way around it, the curve and the straight side?'",
-      "lookFor": "Diameter 12.56 ÷ 3.14 = 4 feet, radius 2 feet, area 3.14 × 2 × 2 = 12.56 square feet. Area: 1/2 × 3.14 × 5 × 5 = 39.25 square meters. Fence: half of 3.14 × 10 is 15.7 m, plus the 10 m side, 25.7 meters.",
-      "ifNotYet": "Go back to unit M08, lesson 3 (Solving problems with circles). Sketch each problem first and ask 'Is this the distance around, or the space inside?'",
       "standards": [
         "7.G.B.4"
       ]
@@ -325,48 +181,12 @@
       ]
     },
     {
-      "id": "g7-ready-35",
-      "prompt": "Draw a right angle split into two angles marked (2x + 10)° and (x + 20)°. 'Find x and both angles.' Then draw three angles around a point marked 100°, 2x° and (x + 50)°. 'Find x and the two unknown angles.'",
-      "lookFor": "(2x + 10) + (x + 20) = 90, so 3x + 30 = 90 and x = 20: the angles are 50° and 40°. 100 + 2x + x + 50 = 360, so 3x = 210 and x = 70: the angles are 140° and 120°. Checks that the angles add to 90° and to 360°.",
-      "ifNotYet": "Go back to unit M08, lesson 5 (Equations for unknown angles). Name the relationship first (adds to 90, 180 or 360), write that as an equation, and check the angles in the drawing at the end.",
-      "standards": [
-        "7.G.B.5"
-      ]
-    },
-    {
       "id": "g7-ready-36",
       "prompt": "'A box is 8 cm long, 5 cm wide and 3 cm tall. What is its surface area?' Then draw a triangular prism whose ends are triangles with sides 5, 5 and 6 cm and a height of 4 cm on the 6 cm side, and whose length is 10 cm. 'What are its surface area and its volume?'",
       "lookFor": "2 × (8 × 5 + 8 × 3 + 5 × 3) = 2 × 79 = 158 square centimeters. Each triangle is 1/2 × 6 × 4 = 12 square centimeters. Surface area: 2 × 12 + (5 + 5 + 6) × 10 = 24 + 160 = 184 square centimeters. Volume: 12 × 10 = 120 cubic centimeters.",
       "ifNotYet": "Go back to unit M08, lesson 6 (Area and surface area of prisms). Unfold a real cereal box into its net, label each face's area, and add them.",
       "standards": [
         "7.G.B.6"
-      ]
-    },
-    {
-      "id": "g7-ready-37",
-      "prompt": "Draw a house shape: a rectangle 10 m by 6 m with a triangle 4 m tall sitting on one 6 m side. 'What is its area?' Then: 'A planter is a prism whose base is a trapezoid with parallel sides of 4 feet and 6 feet and a height of 2 feet. The planter is 5 feet long. How much soil fills it?'",
-      "lookFor": "60 + 1/2 × 6 × 4 = 60 + 12 = 72 square meters. Base area (4 + 6) ÷ 2 × 2 = 10 square feet, so the volume is 10 × 5 = 50 cubic feet (V = B × h).",
-      "ifNotYet": "Go back to unit M08, lessons 6 and 7 (Area and surface area of prisms; Volume of right prisms). Split odd shapes into rectangles and triangles with a colored pencil, and find the base area of a prism before anything else.",
-      "standards": [
-        "7.G.B.6"
-      ]
-    },
-    {
-      "id": "g7-ready-38",
-      "prompt": "'A school has 600 students. To find their favorite lunch, someone asks the 25 students in the chess club. What is the population? What is the sample? Will the results represent the school?' Then: 'Would asking 300 students in the pizza line be better? How could you choose a better sample?'",
-      "lookFor": "The population is all 600 students; the sample is the 25 chess club members. Probably not: one club may not be like the whole school. No: 300 is bigger, but students in the pizza line are likely to choose pizza, so it is biased. Better: number all 600 students and pick, for example, 50 numbers at random (slips in a bag or random digits), skipping repeats.",
-      "ifNotYet": "Go back to unit M09, lessons 1 and 2 (Populations and samples; Choosing a random sample). Collect real survey questions from ads or the news and ask 'Who was asked? Who was left out?'",
-      "standards": [
-        "7.SP.A.1"
-      ]
-    },
-    {
-      "id": "g7-ready-39",
-      "prompt": "'In a random sample of 40 students from a school of 520, 14 walk to school. Estimate how many students in the whole school walk.' Then: 'Four more random samples of 40 found 12, 15, 13 and 16 walkers. What do the five samples tell you about your estimate?'",
-      "lookFor": "14 ÷ 40 = 35%, and 0.35 × 520 = 182, so about 182 students. The samples vary from 30% to 40% (about 156 to 208 students), but they cluster around 35%; their mean is 14 walkers out of 40, so 182 is a good best estimate, and one sample could be off by about 25 students either way.",
-      "ifNotYet": "Go back to unit M09, lessons 3 and 4 (Estimating from a sample; How much samples vary). Draw several random samples of beans from a bag of two colors and make a dot plot of the estimates.",
-      "standards": [
-        "7.SP.A.2"
       ]
     },
     {
@@ -397,39 +217,12 @@
       ]
     },
     {
-      "id": "g7-ready-43",
-      "prompt": "'A spinner landed on blue 42 times in 120 spins. Estimate the probability of blue. About how many blues would you expect in 500 spins?' Then: 'If you roll a number cube 600 times, about how many times will you roll a 3 or a 6? Would exactly that many be surprising?'",
-      "lookFor": "42 ÷ 120 = 0.35. About 0.35 × 500 = 175 blues. About 200 times (2/6 = 1/3 of 600). Exactly 200 would be a bit of a coincidence; a number near 200, such as 191 or 207, is what to expect.",
-      "ifNotYet": "Go back to unit M10, lesson 3 (Experiments and long-run relative frequency). Flip a coin 10 times, then 50, then 100, and graph the fraction of heads after each round.",
-      "standards": [
-        "7.SP.C.6"
-      ]
-    },
-    {
-      "id": "g7-ready-44",
-      "prompt": "Write the letters of MESSAGE on 7 slips of paper and put them in a bag. 'You pick one slip without looking. What is the probability of each letter? What is the probability of an S? Of a vowel? Of a Z?'",
-      "lookFor": "Each slip has a probability of 1/7. S: 2/7. A vowel (E, A, E): 3/7. Z: 0. The model is uniform, because every slip is equally likely, and the events are found by counting slips.",
-      "ifNotYet": "Go back to unit M10, lesson 2 (Equally likely outcomes). Make letter bags from family names, list every slip, and work out the chance of different letters before drawing.",
-      "standards": [
-        "7.SP.C.7.a"
-      ]
-    },
-    {
       "id": "g7-ready-45",
       "prompt": "'A paper cup was tossed 50 times. It landed on its side 29 times, open end up 8 times and open end down 13 times. Make a probability model from this data. Do the outcomes seem equally likely? In 200 tosses, about how many times would it land on its side?'",
       "lookFor": "Side 29/50 = 0.58, up 8/50 = 0.16, down 13/50 = 0.26, which add to 1. Not equally likely: equally likely would be about 1/3 each, about 17 of 50. About 0.58 × 200 = 116 times on its side.",
       "ifNotYet": "Go back to unit M10, lesson 4 (Probability models from data). Toss a cup, a bottle cap or a thumbtack 50 times together, tally the outcomes and build the model.",
       "standards": [
         "7.SP.C.7.b"
-      ]
-    },
-    {
-      "id": "g7-ready-46",
-      "prompt": "'Show every outcome of flipping a coin and rolling a number cube, with a table or a tree diagram. Which outcomes are heads and an even number?' Then: 'List every outcome of flipping a coin three times, in an organized way.'",
-      "lookFor": "12 outcomes: H1 to H6 and T1 to T6. Heads and an even number: H2, H4 and H6. 8 outcomes: HHH, HHT, HTH, HTT, THH, THT, TTH, TTT, listed so none is missed or repeated.",
-      "ifNotYet": "Go back to unit M10, lesson 5 (Sample spaces with lists, tables and trees). Draw a tree for what to wear (2 shirts, 3 pants) and count the branches before moving to coins and cubes.",
-      "standards": [
-        "7.SP.C.8.b"
       ]
     },
     {
@@ -461,62 +254,12 @@
       ]
     },
     {
-      "id": "g7-ready-50",
-      "prompt": "'At 6 p.m. it was 5°C. At midnight, 6 hours later, it was −13°C. What was the total change? If it changed by the same amount every hour, how much did it change each hour?'",
-      "lookFor": "−13 − 5 = −18, so the temperature fell 18 degrees. −18 ÷ 6 = −3: it fell 3 degrees each hour.",
-      "ifNotYet": "Go back to unit M03, lesson 4 (Subtracting is adding the opposite) and unit M04, lesson 3 (Dividing signed numbers). Track the outdoor temperature for a day and work out the change and the change per hour.",
-      "standards": [
-        "7.NS.A.1.c",
-        "7.NS.A.2.b"
-      ]
-    },
-    {
       "id": "g7-ready-51",
       "prompt": "'A game costs p dollars. It is marked down 25%, and then 8% sales tax is added. Write the final price as one number times p. What percent of the original price do you pay? What is the final price if the game cost $60?'",
       "lookFor": "0.75p × 1.08 = 0.81p, so you pay 81% of the original price (19% less). For $60: 0.81 × 60 = $48.60 (or 60 × 0.75 = $45 and 45 × 1.08 = $48.60).",
       "ifNotYet": "Go back to unit M05, lesson 5 (Rewriting expressions to see what they mean) and unit M02, lesson 3 (Markups and markdowns). Write each change as a multiplier on a card, multiply the cards together, and test the result on a real price.",
       "standards": [
         "7.EE.A.2",
-        "7.RP.A.3"
-      ]
-    },
-    {
-      "id": "g7-ready-52",
-      "prompt": "Draw a straight line with a ray coming off it, making two angles marked (3x + 15)° and (2x − 5)°. 'Write and solve an equation to find x and both angles.'",
-      "lookFor": "The angles are supplementary: (3x + 15) + (2x − 5) = 180, so 5x + 10 = 180, 5x = 170 and x = 34. The angles are 117° and 63°, which add to 180°.",
-      "ifNotYet": "Go back to unit M08, lesson 5 (Equations for unknown angles) and unit M06, lesson 2 (Solving two-step equations). Combine like terms first, then solve, then put x back in to check the angles.",
-      "standards": [
-        "7.EE.B.4.a",
-        "7.G.B.5"
-      ]
-    },
-    {
-      "id": "g7-ready-53",
-      "prompt": "'On a park plan, 1 centimeter represents 2 meters. A round pond on the plan has a radius of 3 cm. What is the pond's real radius? What is its real area? How long is a fence all the way around it?' Use 3.14 for π.",
-      "lookFor": "Real radius 6 m. Area 3.14 × 6 × 6 = 113.04 square meters. Fence 2 × 3.14 × 6 = 37.68 meters. Changes the radius to real meters before using the formulas (or multiplies the plan's area by 4).",
-      "ifNotYet": "Go back to unit M07, lesson 2 (Scale drawings, maps and actual lengths) and unit M08, lesson 3 (Solving problems with circles). Draw a round rug or table to scale, then find its real area.",
-      "standards": [
-        "7.G.A.1",
-        "7.G.B.4"
-      ]
-    },
-    {
-      "id": "g7-ready-54",
-      "prompt": "'A fish tank is 2 feet long, 1 1/2 feet wide and 1 foot tall. What is its volume? A hose fills 3/4 cubic foot every 1/2 minute. What is that rate per minute? How long does the tank take to fill?'",
-      "lookFor": "2 × 1 1/2 × 1 = 3 cubic feet. (3/4) ÷ (1/2) = 1 1/2 cubic feet per minute. 3 ÷ 1 1/2 = 2 minutes.",
-      "ifNotYet": "Go back to unit M08, lesson 7 (Volume of right prisms) and unit M01, lesson 1 (Unit rates with fractions). Time how long a measuring cup takes to fill at the tap, find the rate, and predict a bigger container.",
-      "standards": [
-        "7.G.B.6",
-        "7.RP.A.1"
-      ]
-    },
-    {
-      "id": "g7-ready-55",
-      "prompt": "'A school has 650 students. In a random sample of 50 of them, 18 ride a bike to school. What percent of the sample bikes? About how many students in the school bike?'",
-      "lookFor": "18 ÷ 50 = 0.36, which is 36%. 0.36 × 650 = 234, so about 234 students. Says 'about', because another random sample could give a slightly different number.",
-      "ifNotYet": "Go back to unit M09, lesson 3 (Estimating from a sample) and unit M02, lesson 1 (Writing percent equations). Write the sample's fraction as a percent, then use part = percent × whole for the population.",
-      "standards": [
-        "7.SP.A.2",
         "7.RP.A.3"
       ]
     },
@@ -528,16 +271,6 @@
       "standards": [
         "7.SP.C.7.a",
         "7.NS.A.2.d"
-      ]
-    },
-    {
-      "id": "g7-ready-57",
-      "prompt": "'A salesperson earns $200 a week plus a 6% commission on sales. How much does the salesperson need to sell to earn more than $500 in a week? Write an inequality, solve it and graph it.'",
-      "lookFor": "200 + 0.06s > 500, so 0.06s > 300 and s > 5,000: more than $5,000 in sales. Graphed with an open circle at 5,000, shaded to the right.",
-      "ifNotYet": "Go back to unit M06, lesson 6 (Inequalities in real problems) and unit M02, lesson 2 (Tax, tips, commissions and fees). Write the earnings as an expression first, then decide whether the limit means more than or at least.",
-      "standards": [
-        "7.EE.B.4.b",
-        "7.RP.A.3"
       ]
     },
     {

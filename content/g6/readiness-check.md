@@ -2,18 +2,17 @@
 
 ## What this is for
 
-At the end of Grade 6, this check answers one question: is your child ready for 7th grade, and if a few things are still wobbly, what should you go back to? It looks at all 121 Common Core Grade 6 standards (42 math and 79 English language arts, including 10 for reading history) in 151 short items. Another 22 items look back at the year's five science units and four history units. Another 10 items are longer math problems, and the last 10 are new texts to read and a piece to write from them. Your child does those 20 alone. That makes 193 items over 11 days, all but two of the days played side by side. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
+At the end of Grade 6, this check answers one question: is your child ready for 7th grade, and if a few things are still wobbly, what should you go back to? It looks at all 121 Common Core Grade 6 standards (42 math and 79 English language arts, including 10 for reading history) in 130 short items. Another 22 items look back at the year's five science units and four history units. Another 10 items are longer math problems, and the last 10 are new texts to read and a piece to write from them. Your child does those 20 alone. That makes 172 items over 10 days, all but two of the days played side by side. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
 
-**When:** after the last units, or whenever your child has finished Grade 6. Spread the 11 days over two or three weeks, one day of the check at a time.
+**When:** after the last units, or whenever your child has finished Grade 6. Spread the 10 days over two or three weeks, one day of the check at a time.
 
 ## How to split it
 
-Today gives this check 11 days: 4 for the math, after the last math unit, 5 for the English, after the last English unit, and 2 for science and history, after the last of those units. Each math day has about 20 items with drawing and graphing in many of them, so split it into two sittings of about 40 minutes, on the same day or the next. The English days hold more reading and writing, so split each one into two or three sittings of about 40 minutes. The science day and the history day take about 40 minutes each.
+Today gives this check 10 days: 3 for the math, after the last math unit, 5 for the English, after the last English unit, and 2 for science and history, after the last of those units. Math days 1 and 2 have about 20 items each, with drawing and graphing in many of them, so split each one into two sittings of about 40 minutes, on the same day or the next. The English days hold more reading and writing, so split each one into two or three sittings of about 40 minutes. The science day and the history day take about 40 minutes each.
 
-- **Math day 1:** items 1 to 17 (ratios, rates, percents, dividing fractions, decimals, factors and multiples).
-- **Math day 2:** items 18 to 38 (negative numbers, the coordinate plane, expressions and equations).
-- **Math day 3:** items 39 to 59 (area, surface area, volume, statistics and mixed items).
-- **Math day 4:** items 174 to 183 (longer problems to work alone, in writing).
+- **Math day 1:** items 1 to 31 (ratios, percents, dividing fractions, decimals, negative numbers and expressions).
+- **Math day 2:** items 33 to 57 (equations, area, surface area, volume, statistics and mixed items).
+- **Math day 3:** items 174 to 183 (longer problems to work alone, in writing).
 - **English day 1:** items 60 to 68, 114 to 122 and 136 to 139 (a story, a play, a poem, and language).
 - **English day 2:** items 69 to 86 and 123 to 130 (four fact texts, mixed items and word meanings).
 - **English day 3:** items 87 to 105, 111 to 113 and 131 to 135 (writing and research, then presenting and polishing it).
@@ -22,7 +21,9 @@ Today gives this check 11 days: 4 for the math, after the last math unit, 5 for 
 - **Science day 1:** items 152 to 164 (particles, chemical reactions, forces, energy, waves and signals).
 - **History day 1:** items 165 to 173 (early people and farming, Mesopotamia and Egypt, India and China, Greece and Rome).
 
-Math day 4 stands by itself and takes about an hour and 20 minutes, in two sittings. Do it last of the math days. **Math day 4: on your own**, below, says how to run it and how to score it.
+Some numbers are skipped on purpose: those questions were taken out, and the rest kept their numbers so that saved marks still fit.
+
+Math day 3 stands by itself and takes about an hour and 20 minutes, in two sittings. Do it last of the math days. **Math day 3: on your own**, below, says how to run it and how to score it.
 
 English day 5 stands by itself too and takes about two hours and 20 minutes, in two sittings. Do it last of the English days. **English day 5: on your own**, below, says how to run it and how to score the writing.
 
@@ -32,12 +33,12 @@ Do the English days in order, because later days use texts and writing from earl
 
 The writing for English day 3 (items 87, 90, 94, 98 and 101: an argument, a piece that explains how a honeybee colony works as a team, a story, a sign for the garden and a short research project) can be written ahead of time, during your usual writing time, and talked through afterward. The colony piece and the research project are each meant to take two or three days, and your child types the colony piece in item 100, so it should run to about 750 words.
 
-Some items are mixed (51 to 59, 79 to 86, 131 to 139, 150 to 151, 162 to 164 and 173). They put skills from different lessons together, such as finding a discount and then adding tax to a decimal price, or checking a letter's numbers with a unit rate, the way 7th grade will ask your child to.
+Some items are mixed (51, 54, 57, 79 to 86, 131 to 139, 150 to 151, 162 to 164 and 173). They put skills from different lessons together, such as finding a discount and then adding tax to a decimal price, or checking a letter's numbers with a unit rate, the way 7th grade will ask your child to.
 
 ## What you need
 
-- **Math days:** paper and a pencil, grid paper (with some sheets showing all four quadrants, axes from −10 to 10), a hundredths grid (a 10 by 10 square drawn on grid paper), and a ruler.
-- **Math day 4:** Problems to Work Alone, from the end of this page, copied out or printed; plenty of paper and a pencil; grid paper.
+- **Math days 1 and 2:** paper and a pencil, grid paper (with some sheets showing all four quadrants, axes from −10 to 10), a hundredths grid (a 10 by 10 square drawn on grid paper), and a ruler.
+- **Math day 3:** Problems to Work Alone, from the end of this page, copied out or printed; plenty of paper and a pencil; grid paper.
 - **English day 5:** The Road in the Way, Built for Hooves and Paws, The Camera Checker's Notebook, Three Roads, Before and After, and the two pages after them, copied out or printed; paper and a pencil; a computer or tablet with a keyboard and a simple writing program, with the spelling and grammar checkers off; a clock.
 - **English, reading:** the texts at the end of this page, copied out or printed (with the table and the bar graph drawn as described); paper and a pencil. You'll read two parts in the play.
 - **English, any day (writing, speaking and language):** paper and a pencil; a computer or tablet with a keyboard and a simple writing program; a voice recorder on a phone or tablet that works without the internet; a dictionary and a thesaurus, in print or as an app that works without the internet; the texts from English days 1 and 2; for the research project, a library book about honeybees and a website you choose together; and the honey harvest graph for item 109, drawn as that item describes.
@@ -61,9 +62,9 @@ Some items are mixed (51 to 59, 79 to 86, 131 to 139, 150 to 151, 162 to 164 and
 - **Getting there:** some items marked Got it or Getting there, or Got it only today. Keep it in the summer plan and look again in 2 to 3 weeks.
 - **Not yet:** most of its items marked Not yet. This is information, not a verdict. Each item's "If not yet" names the Grade 6 unit and lesson to go back to and a short game or activity. Use it for 10 to 15 minutes, 3 or 4 days a week, for 2 or 3 weeks, then try just those items again on a new day.
 
-Your child is ready for 7th grade when most of the math and English standards are ready and the rest are getting there. A few Not yet marks don't mean waiting: start 7th grade and keep a short daily game for those skills beside it. Ratios, rates and percents (items 1 to 9), negative numbers (items 18 to 26) and expressions and equations (items 27 to 36) are worth a few minutes every day until they are smooth, because 7th grade builds proportional relationships, adding, subtracting, multiplying and dividing negative numbers, and equations with more than one step on them.
+Your child is ready for 7th grade when most of the math and English standards are ready and the rest are getting there. A few Not yet marks don't mean waiting: start 7th grade and keep a short daily game for those skills beside it. Ratios, rates and percents (items 1 to 8), negative numbers (items 18 to 25) and expressions and equations (items 27 to 36) are worth a few minutes every day until they are smooth, because 7th grade builds proportional relationships, adding, subtracting, multiplying and dividing negative numbers, and equations with more than one step on them.
 
-## Math day 4: on your own
+## Math day 3: on your own
 
 On the other math days you sit side by side, most questions are about one skill, and you can give a hint. Today your child works alone, on purpose. Public schools test math every year from Grade 3 to Grade 8. Many of them ask a child to explain in writing, to find somebody's mistake, to join several topics in one problem, and to keep going for an hour or more. Today shows whether your child can do that too. These problems are meant to be harder than the rest of this check.
 
@@ -76,7 +77,7 @@ On the other math days you sit side by side, most questions are about one skill,
 - **What you may not do.** Explain a problem, say what to do first, or show by your face that an answer is wrong.
 - **Calculator.** No calculator.
 - **Time.** The minutes are there to help you plan, not to stop anyone. If your child is still working well, let them finish, and write down how long it took.
-- **If it is too much.** If the first three all get a circle, stop. Leave this day for another month, and use the other three math days to choose what to work on.
+- **If it is too much.** If the first three all get a circle, stop. Leave this day for another month, and use the other two math days to choose what to work on.
 
 ### Scoring it
 
@@ -475,7 +476,7 @@ Outside agitators and troublemakers have stirred up our peaceful city. The bus c
 
 ### Problems to Work Alone
 
-*Math day 4. Your child works these alone, on their own paper.*
+*Math day 3. Your child works these alone, on their own paper.*
 
 **174.** A crew mixes green paint with 3 cans of blue for every 5 cans of yellow. It needs 40 cans of green in all. A can of blue costs $12 and a can of yellow costs $9. One can covers 350 square feet. The store takes 15% off the whole order. How much does the crew pay? Show each step. Which number did you not need?
 

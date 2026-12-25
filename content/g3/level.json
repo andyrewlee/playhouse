@@ -38,15 +38,6 @@
       ]
     },
     {
-      "id": "g3-ready-03",
-      "prompt": "'A garden has 7 rows of carrots with 8 carrots in each row. How many carrots are there? Draw a picture and write an equation with a box for the number you don't know.'",
-      "lookFor": "7 × 8 = □ (or 8 × 7 = □), so 56 carrots, with a drawing of rows or equal groups that matches.",
-      "ifNotYet": "Go back to unit M03, lesson 6 (Solve word problems with drawings and equations). Read one story problem a day, sketch it as rows or groups, and write the equation with a box before solving.",
-      "standards": [
-        "3.OA.A.3"
-      ]
-    },
-    {
       "id": "g3-ready-04",
       "prompt": "'A gardener has 45 seeds and plants 5 in each pot. How many pots can the gardener fill?' Then: 'A ribbon 32 inches long is cut into 4 equal pieces. How long is each piece?' 'Write an equation for each one.'",
       "lookFor": "45 ÷ 5 = 9 pots (or 5 × □ = 45). 32 ÷ 4 = 8 inches (or 4 × □ = 32), with the unit named.",
@@ -62,15 +53,6 @@
       "ifNotYet": "Go back to unit M03, lesson 4 (Find the unknown number). Cover one number of a fact family with a sticky note and ask 'What's hiding?' Say the matching multiplication out loud to find it.",
       "standards": [
         "3.OA.A.4"
-      ]
-    },
-    {
-      "id": "g3-ready-06",
-      "prompt": "'You know 3 × 8 = 24. What is 8 × 3? How do you know without working it out?' Then: 'Find 2 × 7 × 5. Which two numbers would you multiply first to make it easy?' Then: 'Find 8 × 7 by breaking the 7 into 5 and 2.'",
-      "lookFor": "24, because changing the order of the factors doesn't change the product (an array turned on its side). 70, by doing 2 × 5 = 10 first, then 10 × 7. 8 × 5 = 40 and 8 × 2 = 16, and 40 + 16 = 56.",
-      "ifNotYet": "Go back to unit M01, lessons 4 to 6 (Turn it around: the order of factors; Three factors: group them your way; Break apart to multiply). Build an array of counters, give it a quarter turn, then split it with a pencil into two smaller arrays.",
-      "standards": [
-        "3.OA.B.5"
       ]
     },
     {
@@ -101,15 +83,6 @@
       ]
     },
     {
-      "id": "g3-ready-10",
-      "prompt": "'Sam buys 3 boxes with 8 markers in each and gives 9 markers away. How many markers are left? Write one equation with a letter for the number you don't know, then solve it.'",
-      "lookFor": "3 × 8 - 9 = m (any letter is fine), so m = 15. Two equations in a row (3 × 8 = 24, then 24 - 9 = m) also show it.",
-      "ifNotYet": "Go back to unit M04, lessons 1 to 3 (Two steps to the answer; Two steps with all four operations; A letter for the unknown). Ask 'What do you need to find first?' and draw a bar model for each step.",
-      "standards": [
-        "3.OA.D.8"
-      ]
-    },
-    {
       "id": "g3-ready-11",
       "prompt": "'A school collected 287 cans on Monday and 412 on Tuesday. Their goal is 900 cans. About how many more cans do they need? Round to the nearest hundred to estimate first. Then find the exact answer and tell me whether it makes sense.'",
       "lookFor": "Estimate: 300 + 400 = 700, so about 200 more. Exact: 287 + 412 = 699, and 900 - 699 = 201. It makes sense because 201 is close to the estimate of 200.",
@@ -119,57 +92,12 @@
       ]
     },
     {
-      "id": "g3-ready-12",
-      "prompt": "Write the 4s row of the times table: 4, 8, 12, 16, 20, 24, 28, 32, 36, 40. 'What patterns do you notice? Is 4 × 37 even or odd? How do you know without multiplying?' Then: 'In the addition table, what kind of number do you always get when you add two odd numbers?'",
-      "lookFor": "The numbers go up by 4, they are all even, and the ones digits repeat 4, 8, 2, 6, 0. 4 × 37 is even, because 4 times a number is 2 groups of 2 times the number, which can always be split into two equal halves. Odd + odd is always even.",
-      "ifNotYet": "Go back to unit M04, lessons 5 to 7 (Patterns in the addition table; Patterns in the multiplication table; Why 4 times a number is always even). Color one times-table row on a hundred chart and talk about what repeats and why.",
-      "standards": [
-        "3.OA.D.9"
-      ]
-    },
-    {
-      "id": "g3-ready-13",
-      "prompt": "'Round to the nearest ten: 47, 283, 655. Now round to the nearest hundred: 349, 650, 718.'",
-      "lookFor": "50, 280, 660. 300, 700, 700. For 349, says it is closer to 300 than to 400, using place value or a number line.",
-      "ifNotYet": "Go back to unit M05, lessons 1 and 2 (Round to the nearest ten; Round to the nearest hundred). Draw a number line between the two tens or hundreds, mark the halfway point, and ask 'Which one is it closer to?'",
-      "standards": [
-        "3.NBT.A.1"
-      ]
-    },
-    {
-      "id": "g3-ready-14",
-      "prompt": "'Add these and show me how: 368 + 457, and 509 + 296.'",
-      "lookFor": "825 and 805, by a written method based on place value or a smart strategy (for example 509 + 300 = 809, then take away 4 to get 805).",
-      "ifNotYet": "Go back to unit M05, lessons 3 and 5 (Add fluently within 1,000; Choose a smart strategy and check). Do 2 additions a day, one with the written method and one with a strategy, and talk about which was easier.",
-      "standards": [
-        "3.NBT.A.2"
-      ]
-    },
-    {
       "id": "g3-ready-15",
       "prompt": "'Subtract and show me how: 803 - 457, and 640 - 285.' Then: 'Check one of them with addition.'",
       "lookFor": "346 and 355, regrouping across the zero in 803 correctly. Checks with addition, such as 457 + 346 = 803.",
       "ifNotYet": "Go back to unit M05, lessons 4 and 5 (Subtract fluently within 1,000; Choose a smart strategy and check). Practice regrouping across a zero with a drawing of hundreds, tens and ones, and always check with addition.",
       "standards": [
         "3.NBT.A.2"
-      ]
-    },
-    {
-      "id": "g3-ready-16",
-      "prompt": "'Find 9 × 80, 5 × 60, 4 × 70 and 6 × 90. Tell me how you found 9 × 80.'",
-      "lookFor": "720, 300, 280, 540. 9 × 80 is 9 groups of 8 tens, which is 72 tens, or 720.",
-      "ifNotYet": "Go back to unit M03, lesson 5 (Multiply by multiples of 10). Use bundles of 10 straws or sticks: build 4 groups of 7 tens and count the tens.",
-      "standards": [
-        "3.NBT.A.3"
-      ]
-    },
-    {
-      "id": "g3-ready-17",
-      "prompt": "Fold a paper strip into 4 equal parts and color 3 of them. 'What fraction is colored? What is one part called?' Then write 5/8: 'What do the 5 and the 8 tell you?'",
-      "lookFor": "3/4. One part is 1/4 (one fourth), and 3/4 is 3 parts that are each 1/4. In 5/8, the 8 says the whole is split into 8 equal parts and the 5 says how many of those parts there are.",
-      "ifNotYet": "Go back to unit M06, lessons 1 and 2 (Unit fractions: one equal part; Fractions made of unit fractions). Fold strips into 2, 3, 4, 6 and 8 equal parts, label each part, and count them: one fourth, two fourths, three fourths.",
-      "standards": [
-        "3.NF.A.1"
       ]
     },
     {
@@ -200,15 +128,6 @@
       ]
     },
     {
-      "id": "g3-ready-21",
-      "prompt": "Write: 1/2 = ?/4, 2/3 = ?/6, 3/4 = ?/8, 1/3 = 2/?. 'Fill in the missing numbers. Then draw a picture that shows one of them is right.'",
-      "lookFor": "2, 4, 6 and 6, with a fraction model (strips, a shape or a number line) that shows the two fractions are the same size.",
-      "ifNotYet": "Go back to unit M06, lesson 4 (Equivalent fractions). Fold a strip into thirds, color 2, then fold it in half again to see that 2/3 and 4/6 cover the same amount.",
-      "standards": [
-        "3.NF.A.3.b"
-      ]
-    },
-    {
       "id": "g3-ready-22",
       "prompt": "'Write 3 as a fraction with 1 on the bottom. What is 6/1 equal to? What is 4/4 equal to? Where does 4/4 go on a number line from 0 to 2?'",
       "lookFor": "3/1. 6. 1 whole. At the same point as 1.",
@@ -227,15 +146,6 @@
       ]
     },
     {
-      "id": "g3-ready-24",
-      "prompt": "Set a clock with hands to 3:47, then to 10:12. 'What time is it? Write it the way a digital clock shows it.'",
-      "lookFor": "3:47 and 10:12, counting by 5s and then by 1s from the last 5.",
-      "ifNotYet": "Go back to unit M07, lesson 1 (Tell time to the nearest minute). Ask the time on a clock with hands a few times a day and count the minutes out loud: 5, 10, 15, then 16, 17.",
-      "standards": [
-        "3.MD.A.1"
-      ]
-    },
-    {
       "id": "g3-ready-25",
       "prompt": "'Soccer practice starts at 4:35 and ends at 5:20. How many minutes is that? Show me on a number line.' Then: 'Bread goes in the oven at 2:50 and bakes for 35 minutes. When is it done?'",
       "lookFor": "45 minutes, for example a jump of 25 minutes to 5:00 and 20 more. 3:25.",
@@ -245,30 +155,12 @@
       ]
     },
     {
-      "id": "g3-ready-26",
-      "prompt": "Put a kitchen scale and an apple on the table. 'Does this apple have a mass of about 200 grams or about 2 kilograms? Now weigh it.' Then: 'Which has a mass of about 1 gram: a paper clip or a book? Which holds about 1 liter: a teaspoon, a big water bottle or a bathtub?'",
-      "lookFor": "About 200 grams, and reads the scale correctly to within 10 grams. A paper clip. A big water bottle.",
-      "ifNotYet": "Go back to unit M07, lessons 4 and 5 (Grams and kilograms; Liters). Hold two things, one in each hand, guess which is heavier and about how many grams each is, then weigh them; fill a 1-liter bottle with cups of water.",
-      "standards": [
-        "3.MD.A.2"
-      ]
-    },
-    {
       "id": "g3-ready-27",
       "prompt": "'Three bags of soil each have a mass of 8 kilograms. What is their total mass?' Then: 'A water tank holds 36 liters. How many 4-liter buckets of water fill it?' Then: 'A melon has a mass of 950 grams and an apple has 180 grams. How much more mass does the melon have?'",
       "lookFor": "24 kilograms. 9 buckets. 770 grams. Each answer has its unit.",
       "ifNotYet": "Go back to unit M07, lesson 6 (Mass and volume story problems). Make up problems with the food in your kitchen, reading the grams and liters on the packages.",
       "standards": [
         "3.MD.A.2"
-      ]
-    },
-    {
-      "id": "g3-ready-28",
-      "prompt": "'We asked 40 people their favorite vegetable: carrots 12, beans 8, corn 16, peas 4. Make a picture graph where each picture stands for 4 people.' Then: 'How many more people chose corn than peas?'",
-      "lookFor": "3 pictures for carrots, 2 for beans, 4 for corn and 1 for peas, with a title and a key that says each picture stands for 4 people. 12 more.",
-      "ifNotYet": "Go back to unit M08, lessons 1 and 2 (Read scaled picture graphs; Draw scaled picture graphs). Make a picture graph of something at home, such as books on a shelf, and ask 'What does one picture stand for?'",
-      "standards": [
-        "3.MD.B.3"
       ]
     },
     {
@@ -290,16 +182,6 @@
       ]
     },
     {
-      "id": "g3-ready-31",
-      "prompt": "Cut a rectangle 3 inches by 5 inches and at least 15 paper squares 1 inch on each side. 'What is the area of one small square? Cover the rectangle with the squares, with no gaps or overlaps. What is the area of the rectangle?'",
-      "lookFor": "One square inch. Covers it with 15 squares, no gaps or overlaps, so the area is 15 square inches.",
-      "ifNotYet": "Go back to unit M09, lesson 1 (What area is: covering with unit squares). Cover books and placemats with sticky notes or paper squares and count them, checking for gaps and overlaps.",
-      "standards": [
-        "3.MD.C.5.a",
-        "3.MD.C.5.b"
-      ]
-    },
-    {
       "id": "g3-ready-32",
       "prompt": "On centimeter grid paper, draw a shape made of a rectangle 4 squares long and 2 squares tall, with a rectangle 2 squares wide and 3 squares tall standing on its left end. 'What is the area of this shape? Say the unit too.' Then: 'Would you measure the floor of a room in square inches or square feet?'",
       "lookFor": "14 square centimeters (8 + 6). Square feet.",
@@ -310,74 +192,13 @@
     },
     {
       "id": "g3-ready-33",
-      "prompt": "Give your child 24 paper squares. 'Make a rectangle with 4 rows of 6 squares. Count the squares. Now multiply the side lengths. Why do you get the same answer?'",
-      "lookFor": "24 both ways. There are 4 rows with 6 squares in each, so counting all the squares is the same as 4 × 6.",
-      "ifNotYet": "Go back to unit M09, lesson 3 (Tile it, then multiply). Tile small rectangles, count by rows (6, 12, 18, 24), then write the multiplication.",
+      "prompt": "Give your child 24 paper squares, 1 inch on each side. 'What is the area of one square? Make a rectangle with 4 rows of 6 squares, with no gaps or overlaps. Count the squares: what is its area? Now multiply the side lengths. Why do you get the same answer?'",
+      "lookFor": "One square inch. 24 square inches both ways. There are 4 rows with 6 squares in each, so counting all the squares is the same as 4 × 6.",
+      "ifNotYet": "Go back to unit M09, lessons 1 and 3 (What area is: covering with unit squares; Tile it, then multiply). Tile small rectangles, count by rows (6, 12, 18, 24), then write the multiplication.",
       "standards": [
+        "3.MD.C.5.a",
+        "3.MD.C.5.b",
         "3.MD.C.7.a"
-      ]
-    },
-    {
-      "id": "g3-ready-34",
-      "prompt": "'A rug is 7 feet long and 9 feet wide. What is its area?' Then: 'Draw a rectangle with an area of 24 square units. Now draw a different one.'",
-      "lookFor": "63 square feet. Two of these rectangles: 1 by 24, 2 by 12, 3 by 8 or 4 by 6.",
-      "ifNotYet": "Go back to unit M09, lesson 4 (Multiply the sides: area problems). Measure a table or a bed in feet, then multiply to find its area.",
-      "standards": [
-        "3.MD.C.7.b"
-      ]
-    },
-    {
-      "id": "g3-ready-35",
-      "prompt": "Draw a rectangle 6 squares by 8 squares on grid paper. 'Split it into two smaller rectangles, one 6 by 5 and one 6 by 3. Find the area of each, and of the whole rectangle. Write an equation that shows what you did.'",
-      "lookFor": "30 and 18, and 48 in all. 6 × 8 = 6 × 5 + 6 × 3 (or 6 × 8 = 30 + 18).",
-      "ifNotYet": "Go back to unit M09, lesson 5 (Split a rectangle to find its area). Use a pencil to split arrays into a 5 part and the rest, and link it to breaking apart facts (unit M01, lesson 6).",
-      "standards": [
-        "3.MD.C.7.c"
-      ]
-    },
-    {
-      "id": "g3-ready-36",
-      "prompt": "Draw an L-shaped garden: a rectangle 10 feet long and 4 feet wide along the bottom, with a rectangle 3 feet wide and 5 feet tall standing on its left end. Label the sides. 'What is the area of the whole garden?'",
-      "lookFor": "40 + 15 = 55 square feet, by splitting it into the two rectangles and adding their areas.",
-      "ifNotYet": "Go back to unit M09, lesson 6 (Area of shapes made of rectangles). Draw L shapes on grid paper, split them with a colored pencil, and find each part's area first.",
-      "standards": [
-        "3.MD.C.7.d"
-      ]
-    },
-    {
-      "id": "g3-ready-37",
-      "prompt": "Draw a five-sided shape and label its sides 6, 4, 5, 7 and 3 feet. 'What is the perimeter?' Then: 'A rectangle has a perimeter of 30 feet. One side is 9 feet long. How long is the side next to it?'",
-      "lookFor": "25 feet. 6 feet: the two 9-foot sides make 18 feet, 30 - 18 = 12, and the other two sides share the 12 feet, 6 each.",
-      "ifNotYet": "Go back to unit M10, lessons 1 and 2 (Perimeter: the distance around; Find the unknown side). Walk around a rug or a table and add the sides; then cover one label and work out what it must be.",
-      "standards": [
-        "3.MD.D.8"
-      ]
-    },
-    {
-      "id": "g3-ready-38",
-      "prompt": "'Draw two different rectangles that each have a perimeter of 16 units, on grid paper. Find the area of each one. Which has more area?'",
-      "lookFor": "Any two of 1 by 7 (area 7), 2 by 6 (area 12), 3 by 5 (area 15) and 4 by 4 (area 16), with the right areas. The one that is closer to a square has more area.",
-      "ifNotYet": "Go back to unit M10, lesson 3 (Same perimeter, different area). Make rectangles from a 16-inch loop of string around pins or with toothpicks, and count the squares inside each one.",
-      "standards": [
-        "3.MD.D.8"
-      ]
-    },
-    {
-      "id": "g3-ready-39",
-      "prompt": "Draw a square, a rectangle that is not a square and a rhombus that is not a square. 'What do these shapes all have in common? What are they all called?' Then: 'Is a square a rectangle? Is a square a rhombus?' Then: 'Draw a quadrilateral that is not a square, a rectangle or a rhombus.'",
-      "lookFor": "They all have 4 sides (and 4 angles), so they are all quadrilaterals. Yes and yes: a square has 4 square corners like a rectangle and 4 equal sides like a rhombus. Draws a 4-sided shape that doesn't have 4 square corners or 4 equal sides, such as a trapezoid, a kite or an uneven quadrilateral.",
-      "ifNotYet": "Go back to unit M10, lessons 4 and 5 (Quadrilaterals and what they share; Draw quadrilaterals of every kind). Sort paper shapes into groups by sides and corners, and ask 'Can this one belong to two groups?'",
-      "standards": [
-        "3.G.A.1"
-      ]
-    },
-    {
-      "id": "g3-ready-40",
-      "prompt": "Give your child two paper squares of the same size. 'Fold one into 4 equal parts one way, and the other into 4 equal parts a different way. What fraction of the whole area is each part? Are the parts of the two squares the same size, even if they are different shapes?'",
-      "lookFor": "For example 4 strips in one square, and 4 small squares or 4 triangles in the other. Each part is 1/4 of the area. Yes: each part is 1/4 of the same whole, so all the parts have the same area.",
-      "ifNotYet": "Go back to unit M10, lesson 6 (Equal parts, equal areas). Cut a square into 4 triangles and lay them over the 4 strips cut from a second square to see that each part covers the same amount.",
-      "standards": [
-        "3.G.A.2"
       ]
     },
     {
@@ -388,26 +209,6 @@
       "standards": [
         "3.MD.C.7.b",
         "3.MD.D.8"
-      ]
-    },
-    {
-      "id": "g3-ready-42",
-      "prompt": "'The garden sold 386 tomatoes in July and 247 in August. Round each number to the nearest ten and add to estimate. Then find the exact total. Is it close to your estimate?'",
-      "lookFor": "390 + 250 = 640. The exact total is 633, which is close to 640.",
-      "ifNotYet": "Go back to unit M05, lessons 1, 3 and 6 (Round to the nearest ten; Add fluently within 1,000; Round to estimate and check). Make estimating a habit: estimate first, solve, then compare.",
-      "standards": [
-        "3.NBT.A.1",
-        "3.NBT.A.2"
-      ]
-    },
-    {
-      "id": "g3-ready-43",
-      "prompt": "'You water the garden for 6 minutes every day. How many minutes is that in a week? On Sunday you start at 6:45. What time do you finish?'",
-      "lookFor": "7 × 6 = 42 minutes in a week. 6:51.",
-      "ifNotYet": "If the multiplying was hard, go back to unit M03, lesson 6; if the clock was, unit M07, lesson 3. Time one everyday job with a clock for a week and add up the minutes.",
-      "standards": [
-        "3.MD.A.1",
-        "3.OA.A.3"
       ]
     },
     {
@@ -428,26 +229,6 @@
       "standards": [
         "3.OA.A.4",
         "3.MD.C.7.b"
-      ]
-    },
-    {
-      "id": "g3-ready-46",
-      "prompt": "'One bag of apples has a mass of 3 kilograms. What is the mass of 8 bags?' Then: 'A box holds 6 bags of rice that all have the same mass. Together they are 54 kilograms. What is the mass of each bag?'",
-      "lookFor": "24 kilograms. 9 kilograms, because 6 × 9 = 54. Both with the unit.",
-      "ifNotYet": "If the facts were slow, go back to unit M03, lessons 2 and 3; if the units were, unit M07, lesson 6. Read the mass on food packages and multiply for 2, 3 or more.",
-      "standards": [
-        "3.MD.A.2",
-        "3.OA.C.7"
-      ]
-    },
-    {
-      "id": "g3-ready-47",
-      "prompt": "Look at the line plot your child made in item 30. 'Which is longer, a strip that is 3 3/4 inches or one that is 3 1/4 inches? Write it with > or <. How many strips are longer than 3 inches?'",
-      "lookFor": "3 3/4 > 3 1/4 (or 3 1/4 < 3 3/4), because 3 fourths is more than 1 fourth. 4 strips are longer than 3 inches.",
-      "ifNotYet": "Go back to unit M08, lesson 6 (Line plots in halves and quarters) and unit M06, lesson 6 (Comparing fractions). Ask comparing questions about every line plot you make together.",
-      "standards": [
-        "3.MD.B.4",
-        "3.NF.A.3.d"
       ]
     },
     {
