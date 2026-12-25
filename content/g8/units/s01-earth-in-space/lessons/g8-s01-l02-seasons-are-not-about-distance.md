@@ -99,21 +99,25 @@ About 10 minutes.
 
 ### The Town That Waits on the Steps
 
-Longyearbyen is a small town on the island of Spitsbergen, far north of mainland Norway. It sits at 78 degrees north, much nearer to the North Pole than to London. In winter something happens there that most people never see. The sun goes down, and it doesn't come back for months.
+*Words to know: the horizon is the line where the earth and the sky seem to meet; an axis is the imaginary line that a planet spins around; a tradition is a custom handed down over the years; to reflect is to bounce back; to concentrate is to gather into a smaller space; a festival is a public celebration.*
 
-From about the middle of November to the end of January, there is not even a glow at midday. The sun stays more than six degrees below the horizon the whole day long. People walk to school by streetlight and moonlight. They ride bikes with lamps on them at noon.
+Longyearbyen is a small town on the island of Spitsbergen, far north of mainland Norway. It sits at 78 degrees north, much nearer to the North Pole than to London. In winter the sun goes down there, and it doesn't come back for months.
 
-Then, very slowly, the southern sky begins to brighten. A band of blue appears in the middle of the day, and later pink. In the middle of February, the sun climbs over the horizon again. But the town still can't see it, because Longyearbyen lies in a valley with mountains around it. The light touches the peaks first and creeps downward, day after day.
+From about the middle of November to the end of January, there is not even a glow at midday, because the sun stays more than six degrees below the horizon the whole day long. People walk to school by streetlight and moonlight, and ride bikes with lamps on them at noon.
 
-On March 8, people gather on a wooden set of steps. Steps like these once led up to a hospital. The hospital was pulled down in 1978, but the town rebuilt the stairs. By tradition the town says that the sun has returned when its light falls on those stairs. Children paint their faces yellow and wear sunbeams made of paper. Shortly after half past twelve, if the clouds are kind, a line of gold slides over the mountain and lands on the crowd. The festival goes on for days.
+Then, very slowly, the southern sky begins to brighten. In the middle of February the sun climbs over the horizon again, but the town still can't see it, because Longyearbyen lies in a valley with mountains around it. The light touches the peaks first and creeps downward, day after day.
 
-By late April the story has turned upside down. Now the sun doesn't set. It circles the sky, dipping toward the north at midnight and rising a little toward the south at noon. For about four months there is no night at all, and people hang dark curtains so that they can sleep.
+On March 8, people gather on a wooden set of steps. Steps like these once led up to a hospital, which was pulled down in 1978, and the town rebuilt the stairs. By tradition, the sun has returned when its light falls on them. Children paint their faces yellow and wear sunbeams made of paper. Shortly after half past twelve, if the clouds are kind, a line of gold slides over the mountain and lands on the crowd. The festival goes on for days.
 
-None of this has to do with being near the sun or far from it. In January, when the town is in darkness, Earth is at the closest point of its yearly path. What matters is that Earth leans. In December the North Pole is tipped away from the sun. As the planet spins, places near the top of the world go around and around without ever swinging into the light. Six months later the pole is tipped toward the sun, and the same places go around without ever swinging out of it.
+By late April the situation has been reversed, and the sun doesn't set. It circles the sky, dipping toward the north at midnight and rising a little toward the south at noon. For about four months there is no night at all, and people hang dark curtains so that they can sleep.
 
-You might expect that a place with 24 hours of sunshine would be hot. It isn't. The average temperature in July is only a little above that of a refrigerator. At noon in June, the sun over Longyearbyen is only about 35 degrees above the horizon, so its light comes in at a slant and is spread thin across the ground. A lot of it bounces straight off snow and ice. Long days help, but the angle of the light matters too.
+It is tempting to explain this by distance, and to suppose that the town is dark when Earth is far from the sun. The evidence contradicts that explanation. In January, when Longyearbyen is in darkness, Earth is at the closest point of its yearly path. Distance also fails for a second reason: it would affect the whole planet at once, and yet when it is winter in Norway, it is summer in Chile.
 
-So to know what a season will feel like anywhere on Earth, ask two questions. How high does the sun climb? And how long does it stay? The answers to both come from the same place: a planet that leans, and that never changes which way it leans, all the way around its star.
+What matters is that Earth's axis is tilted. In December the North Pole is tipped away from the sun. As the planet spins, places near the top of the world go around and around without ever swinging into the light. Six months later the pole is tipped toward the sun, and the same places go around without ever swinging out of it. The tilt itself has not changed. Earth leans in the same direction all year, but it has moved to the opposite side of the sun.
+
+If the length of the day were the only thing that mattered, a place with 24 hours of sunshine would be hot. In fact, the average temperature there in July is only a little above that of a refrigerator. The explanation is the angle of the light. At noon in June, the sun over Longyearbyen is only about 35 degrees above the horizon, so its light arrives at a slant. The same amount of energy that would be concentrated on a small area near the equator is spread thin across a much larger one, and snow and ice reflect a lot of what does arrive. Long days help, but they can't fully make up for weak light.
+
+The two effects therefore have to be considered together. To know what a season will feel like anywhere on Earth, you must ask how high the sun climbs and how long it stays. In a Norwegian June the second answer is impressive and the first is not. In most of the United States both answers favor summer, which is why the difference between January and July is so easy to feel. Both answers have a single cause: a planet that leans, and that never changes which way it leans, all the way around its star.
 
 ## Day 2: Read and explain
 
@@ -127,11 +131,11 @@ So to know what a season will feel like anywhere on Earth, ask two questions. Ho
 
 ### Step 2. Read: The Town That Waits on the Steps (15 min)
 
-**Do:** Your child reads aloud, and you stop them after "The festival goes on for days." Find 78 degrees north on a map or a globe.
+**Do:** This text has a story and an argument in it, so read it twice. Your child reads aloud, and you stop them after "The festival goes on for days." Find 78 degrees north on a map or a globe. Then your child rereads the paragraph that begins "It is tempting to explain this by distance" alone and gives the two facts that defeat the idea.
 
-**Say:** "What do you predict happens there in summer? Use the orange to prove it."
+**Say:** "What do you predict happens there in summer? Use the orange to prove it." Later: "Why isn't a place with 24 hours of sun hot?"
 
-**Your child:** Should be able to spin the orange with the top leaning in, and see that a dot near the top never leaves the light.
+**Your child:** Should be able to spin the orange with the top leaning in, and see that a dot near the top never leaves the light. Earth is closest to the sun in January, when the town is dark. And Chile has summer while Norway has winter. In June the sun is up all day but low, so its light is spread thin.
 
 ### Step 3. Test the idea: two suspects (9 min)
 

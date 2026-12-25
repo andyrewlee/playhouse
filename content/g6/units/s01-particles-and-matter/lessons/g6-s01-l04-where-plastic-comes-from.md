@@ -110,7 +110,7 @@ A material invented partly to replace ivory now causes trouble for animals of it
 
 ### Step 2. Read: The Elephant in the Game (16 min)
 
-**Do:** This text is harder than most, so read it twice. Take turns reading. After each paragraph, your child puts a plus or a minus on a scrap of paper for anything that helped or harmed somebody. Then your child rereads the paragraph that begins "Was it a good trade?" alone and names one cause that is both good and bad.
+**Do:** This text has a story and an argument in it, so read it twice. Take turns reading. After each paragraph, your child puts a plus or a minus on a scrap of paper for anything that helped or harmed somebody. Then your child rereads the paragraph that begins "Was it a good trade?" alone and names one cause that is both good and bad.
 
 **Say:** "Who is this good for? Is anyone missing from the story?" Later: "Which two questions aren't enough? Which two should come next?"
 

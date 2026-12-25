@@ -123,7 +123,7 @@ Lavoisier also collected taxes for the king, which made him many enemies. During
 
 ### Step 2. Read: The Man Who Weighed Everything (15 min)
 
-**Do:** This text is harder than most, so read it twice. First take turns, looking back at the words to know. Stop after "now it was heavier" and close the page. After the end, your child rereads the paragraph that begins "Consider what this means" alone and tells it with a drawing of the vessel.
+**Do:** This text has a story and an argument in it, so read it twice. First take turns, looking back at the words to know. Stop after "now it was heavier" and close the page. After the end, your child rereads the paragraph that begins "Consider what this means" alone and tells it with a drawing of the vessel.
 
 **Say:** "Our bowl got *lighter*. His vessel got *heavier* when he opened it. How can both be right?" Later: "Suppose 200 grams of tin all turned to powder. How much would the powder weigh, and where did the extra come from?"
 

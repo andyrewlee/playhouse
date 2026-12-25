@@ -116,7 +116,7 @@ The complete argument depends on several independent pieces of evidence. Carbon 
 
 ### Step 2. Read: Mrs. Foote's Two Glass Tubes (15 min)
 
-**Do:** This text is harder than most, so read it twice. First take turns, looking back at the words to know, and stop after "Foote thought about the sky." After the end, your child rereads the paragraph about isotopes alone and tells it to you in three sentences.
+**Do:** This text has a story and an argument in it, so read it twice. First take turns, looking back at the words to know, and stop after "Foote thought about the sky." After the end, your child rereads the paragraph about isotopes alone and tells it to you in three sentences.
 
 **Say:** "What would you conclude if you were Foote? What would you want to test next?" Later: "Her tubes had a weakness. Does that make her work useless?" "What do the isotopes tell us that Keeling's measurements couldn't?"
 

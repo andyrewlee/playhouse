@@ -103,25 +103,27 @@ About 10 minutes.
 
 ### One Light-Day from Home
 
-On September 5, 1977, a rocket left Florida carrying a machine about the weight of a small car. It was called Voyager 1. Its job was to fly past Jupiter and Saturn, take pictures, and send them home. That was supposed to take a few years.
+*Words to know: an engineer designs, builds or runs machines; a signal is a message sent by radio, light or sound; an astronomer studies objects in space; to scale means with everything shrunk by the same amount; to distort is to give a false picture of something; a light-day is the distance that light travels in 24 hours.*
 
-It is still going.
+On September 5, 1977, a rocket left Florida carrying a machine about the weight of a small car. It was called Voyager 1, and its job was to fly past Jupiter and Saturn, take pictures, and send them home. That was supposed to take a few years. It is still going.
 
-Voyager 1 travels at about 17 kilometers every second. At that speed you could cross the United States in under five minutes. It reached Jupiter in 1979 and Saturn in 1980. Then, with no more planets on its path, it simply kept on, up and out, away from everything.
+Voyager 1 travels at about 17 kilometers every second, a speed that would carry you across the United States in under five minutes. It reached Jupiter in 1979 and Saturn in 1980. Then, with no more planets on its path, it simply kept on.
 
-On February 14, 1990, engineers turned its cameras around for one last look. Voyager was about 6 billion kilometers from the sun, farther than Neptune. It took a set of pictures of the planets it had left behind. In one of them, Earth is a point of light smaller than a single dot in the picture. The astronomer Carl Sagan, who had asked for the photograph, called it a pale blue dot. A little more than half an hour later, the cameras were switched off for good, to save power.
+On February 14, 1990, when Voyager was about 6 billion kilometers from the sun, farther than Neptune, engineers turned its cameras around for one last look at the planets it had left behind. In one of the pictures, Earth is a point of light smaller than a single dot in the image. The astronomer Carl Sagan, who had asked for the photograph, called it a pale blue dot. A little more than half an hour later, the cameras were switched off for good, to save power.
 
-But the radio still works. Radio waves move at the speed of light, 300,000 kilometers each second, faster than anything else there is. A signal from the moon takes a bit more than one second to get here. Light from the sun takes about eight minutes, so when you see a sunset, you are seeing something that happened eight minutes ago. As Voyager flew on, its messages took longer and longer. An hour. Ten hours. Twenty.
+But the radio still works. Radio waves move at the speed of light, 300,000 kilometers each second, faster than anything else there is. Even so, they take time. A signal from the moon needs a bit more than one second to reach us. Light from the sun takes about eight minutes, so when you see a sunset, you are seeing something that happened eight minutes ago. As Voyager flew on, its messages took ten hours, and then twenty.
 
-On November 18, 2026, after 49 years of flying, Voyager 1 was one light-day from Earth. That is the distance that light covers in 24 hours: about 25.9 billion kilometers. Nothing people have made has ever been so far away. If an engineer says "good morning" to Voyager on a Monday, it hears the message on Tuesday. The answer gets back on Wednesday.
+On November 18, 2026, after 49 years of flying, Voyager 1 was one light-day from Earth. That is about 25.9 billion kilometers, and nothing people have made has ever been so far away. The distance has practical consequences. If an engineer says "good morning" to Voyager on a Monday, it hears the message on Tuesday, and the answer gets back on Wednesday. Nobody can steer it as you would steer a car. If something goes wrong, the engineers learn about it a day later, and whatever they decide to do takes another day to arrive.
 
-You might think, then, that Voyager must be close to the stars by now. Let's put it in the model you walked. The sun is a grapefruit. Earth is a pinhead 15 meters away. Neptune is a peppercorn at 452 meters. Voyager 1, too small to see even with a microscope, is about two and a half kilometers down the road. That is half an hour's walk, and it took 49 years.
+After such a journey, you might expect Voyager to be close to the stars. The model that you walked shows how mistaken that would be. The sun is a grapefruit, Earth is a pinhead 15 meters away, and Neptune is a peppercorn at 452 meters. Voyager 1, too small to see even with a microscope, is about two and a half kilometers down the road. That is half an hour's walk, and it took 49 years.
 
 The nearest star to our sun is Proxima Centauri. In the model, it is another small ball, a bit bigger than a marble. To put it in the right place, you would have to carry it more than 4,000 kilometers. If your grapefruit is in New York, the next star is past Denver, past the Rocky Mountains, on the edge of the Pacific Ocean. And there is nearly nothing in between.
 
-This is why astronomers care so much about scale. A picture can fool you without telling a single lie, just by leaving out the emptiness. Numbers are how we put the emptiness back.
+This explains why astronomers care so much about scale. Most pictures of the solar system show the planets close together, because a page that kept the true distances would have to leave the planets too small to see. The artist hasn't stated anything false, but the reader comes away with a false idea. A picture can distort the truth simply by leaving out the emptiness. Numbers are how we put the emptiness back.
 
-Voyager has a little power left. One day soon it will be too weak to call home. It won't stop then. There is nothing out there to stop it.
+They also change the way we understand an achievement. Measured against the distance to the nearest star, Voyager has hardly left home. Measured against anything else that people have ever launched, it has gone farther than all of them. Neither statement is more correct than the other. Each depends on what the distance is compared with, and a careful reader asks about the comparison before being impressed or disappointed.
+
+Voyager has a little power left. One day soon it will be too weak to call home. It won't stop then, because there is nothing out there to stop it.
 
 ## Day 2: Read and explain
 
@@ -135,11 +137,11 @@ Voyager has a little power left. One day soon it will be too weak to call home. 
 
 ### Step 2. Read: One Light-Day from Home (15 min)
 
-**Do:** Take turns. Stop after "But the radio still works."
+**Do:** This text has a story and an argument in it, so read it twice. Take turns. Stop after "But the radio still works." Then your child rereads the paragraph that begins "This explains why astronomers care" alone and says how a picture can mislead without a false word.
 
-**Say:** "Voyager has gone past every planet. On our model, how far down the road do you think it is?"
+**Say:** "Voyager has gone past every planet. On our model, how far down the road do you think it is?" Later: "Has Voyager gone far or not?"
 
-**Your child:** Writes down a guess, then compares it with the passage. Check it together: 25.9 billion kilometers is 25,900 million. Divide by 10 for meters.
+**Your child:** Writes down a guess, then compares it with the passage. Check it together: 25.9 billion kilometers is 25,900 million. Divide by 10 for meters. It leaves out the empty space. Voyager has hardly started on the way to the nearest star, and it has gone farther than anything else people have made. It depends on what you compare it with.
 
 ### Step 3. Work it out: how long would it take? (9 min)
 

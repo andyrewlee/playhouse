@@ -91,21 +91,25 @@ About 10 minutes. Freeze some ice cubes with a lot of blue food coloring the nig
 
 ### The Day of the Blue Norther
 
-Saturday, November 11, 1911, felt like a gift. Across the middle of the United States, the air was soft and warm, and people left their coats at home. In Oklahoma City it reached 83 degrees in the afternoon. In Springfield, Missouri, it was about 80. Neither town had ever been so warm on that date.
+*Words to know: a plain is a wide, flat area of land; to condense is to turn from a gas into a liquid; a front is the line where two air masses meet; a barometer measures air pressure; a telegraph sent messages along a wire as clicks; a record here is the highest or lowest number ever measured; vast means very large.*
+
+Saturday, November 11, 1911, felt like a gift. Across the middle of the United States, the air was soft and warm, and people left their coats at home. In Oklahoma City it reached 83 degrees in the afternoon, and in Springfield, Missouri, it was about 80. Neither town had ever been so warm on that date.
 
 They were standing in air from the Gulf of Mexico. For days, south winds had been sliding it northward over the plains, warm and full of water.
 
-But far to the north a different kind of air had been getting ready. Over Canada, where the sun was already low and the nights were long, a vast pool of air had been growing colder and heavier. Now it was moving south, close to the ground, as fast as a train. Between the two was a line that you could almost have drawn with a pencil. On one side of it was October. On the other was January.
+Far to the north, however, a different kind of air had been forming. Over Canada, where the sun was already low and the nights were long, a vast pool of air had been growing colder and heavier. Now it was moving south, close to the ground, as fast as a train. Between the two was a line that you could almost have drawn with a pencil. On one side of it was October. On the other was January.
 
-People on the plains have a name for a wall of cold like that. They call it a blue norther, perhaps because of the dark blue sky that comes with it.
+People on the plains call a wall of cold like that a blue norther, perhaps because of the dark blue sky that comes with it.
 
-It is easy to guess what the thermometers did, but hard to believe it. When the line reached a town, the wind swung around from the south to the northwest. Then the temperature fell, and went on falling. In some places it dropped 60 degrees and more by the next morning. In Oklahoma City it was 17 degrees at midnight. In one single day the city had set its record high for that date and its record low as well. More than a hundred years later, both still stand.
+When the line reached a town, the wind swung around from the south to the northwest, and the temperature began to fall. In some places it dropped 60 degrees and more by the next morning. In Oklahoma City it was 17 degrees at midnight. In a single day the city had set its record high for that date and its record low as well, and more than a hundred years later, both still stand. A thermometer that was read only once that day would have missed the most important fact about it.
 
-All along the front, the cold air was wedging itself under the warm air and throwing it upward. The damp Gulf air rose, cooled and dropped its water, and the heat it gave off as it condensed drove it higher still. Storms burst out along the line. Tornadoes tore through Illinois, Michigan, Indiana and Wisconsin. Near Janesville, Wisconsin, one of them destroyed farm after farm and killed nine people. Neighbors ran out to dig in the wreckage for survivors. Within an hour they were working in blowing snow. In a single evening they had been through summer, a tornado and a blizzard.
+The same difference in density that moved the cold air also caused the storms. All along the front, the heavy cold air was wedging itself under the lighter warm air and throwing it upward. The damp Gulf air rose, cooled and dropped its water, and the heat it gave off as it condensed drove it higher still. The process was feeding itself. Tornadoes tore through Illinois, Michigan, Indiana and Wisconsin. Near Janesville, Wisconsin, one of them destroyed farm after farm and killed nine people. Neighbors ran out to dig in the wreckage for survivors, and within an hour they were working in blowing snow. The snow and the tornado seem like opposites, but they had one cause, the meeting of two air masses that had formed thousands of miles apart.
 
-Could anyone have seen it coming? In a way, they did. The Weather Bureau in 1911 had no satellites, no radar and no computers. But it did have hundreds of people who read a thermometer and a barometer at the same moment each day and sent the numbers by telegraph. When the numbers were put on a map, the cold air could be seen as a shape, and it was clearly heading south. What nobody could tell was how hard it would hit, or exactly when.
+Could anyone have seen it coming? In a way, they did. The Weather Bureau in 1911 had no satellites, no radar and no computers. But it did have hundreds of people who read a thermometer and a barometer at the same moment each day and sent the numbers by telegraph. None of them could see the front as a whole. Each knew only the conditions in one place. When the numbers were put together on a map, however, the cold air could be seen as a shape, and it was clearly heading south.
 
-Today a front like that would be on your phone days ahead. The forecast begins in the same way as in 1911, though: many people, in many places, measuring the same few things at the same time. How warm? Which way is the wind? What is the pressure doing? One reading tells you about the weather. A lot of them together tell you what the weather is about to be.
+What nobody could tell was how hard it would hit, or exactly when. A map drawn once or twice a day shows where the air has been. To know what it will do next, forecasters need readings from many more places, including high above the ground, and they need them quickly enough to be useful. A correct warning that arrives after the storm is of no help to anyone.
+
+Today a front like that would be on your phone days ahead. Satellites and computers have made forecasts faster and far more exact, but they haven't changed the principle. The work still begins with many people and instruments, in many places, measuring the same few things at the same time. How warm is it? Which way is the wind blowing? What is the pressure doing? One reading tells you about the weather where you are. A lot of them together tell you what the weather is about to be.
 
 ## Day 2: Read and explain
 
@@ -119,11 +123,11 @@ Today a front like that would be on your phone days ahead. The forecast begins i
 
 ### Step 2. Read: The Day of the Blue Norther (14 min)
 
-**Do:** Take turns. Stop after "On one side of it was October. On the other was January."
+**Do:** This text has a story and an argument in it, so read it twice. Take turns. Stop after "On one side of it was October. On the other was January." Then your child rereads the paragraph that begins "Could anyone have seen it coming?" alone and says what the map showed that no single person could.
 
-**Say:** "Which air will go under and which will go up? What will the people on the line see?"
+**Say:** "Which air will go under and which will go up? What will the people on the line see?" Later: "How could one front bring both a tornado and snow?"
 
-**Your child:** Should use the dish: blue goes under. Ask, "And what does warm, wet air do when it's pushed up?"
+**Your child:** Should use the dish: blue goes under. Ask, "And what does warm, wet air do when it's pushed up?" Each person knew only their own town, but together the readings showed the shape of the cold air and where it was going. Warm, wet air was thrown up along the front, and the cold air came in behind it.
 
 ### Step 3. Draw: the front from the side (12 min)
 

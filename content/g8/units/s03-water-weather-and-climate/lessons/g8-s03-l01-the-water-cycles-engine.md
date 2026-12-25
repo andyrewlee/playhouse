@@ -83,21 +83,25 @@ About 10 minutes, and make some ice the night before.
 
 ### The River That Flies
 
-If you stand on the bank of the Amazon near its mouth, you can't see the other side. It is the largest river on Earth. It pours about 17 billion tonnes of water into the Atlantic Ocean every day. But there is another river over the Amazon forest, and on some days it may carry more. You could stand right under it and never know, because it is in the sky.
+*Words to know: vapor is water in the form of a gas; the equator is the imaginary line around the middle of Earth; transpiration is the release of water into the air by plants; to estimate is to work out a number that is close but not exact; a continent is one of Earth's great areas of land; downwind means in the direction the wind is blowing.*
 
-It starts over the ocean. Near the equator the sun is strong, and it turns seawater into vapor. The salt stays behind. Steady winds from the east push the damp air over the coast of Brazil, and soon some of the water falls as rain on the edge of the forest.
+If you stand on the bank of the Amazon near its mouth, you can't see the other side. It is the largest river on Earth, and it pours about 17 billion tonnes of water into the Atlantic Ocean every day. But there is another river over the Amazon forest, and on some days it may carry more. You could stand right under it and never know, because it is in the sky.
+
+It starts over the ocean. Near the equator the sun is strong, and its energy turns seawater into vapor, while the salt stays behind. Steady winds from the east push the damp air over the coast of Brazil, and soon some of the water falls as rain on the edge of the forest.
 
 In many places that would be the end of the story. The rain would run into a river and go back to the sea, and the land farther in would be dry. But here there are trees, about 400 billion of them.
 
-A tree in the rainforest is a kind of pump that has no moving parts. Its roots take in water. Sunlight on its leaves makes water evaporate through tiny holes, too small to see, and as each bit leaves, it pulls the next bit up behind it. The water climbs through the trunk in threads thinner than a hair. Scientists have argued about how much one tree can move. A very large one may give out hundreds of liters on a sunny day, and a smaller one far less. There is no argument about what it adds up to. Added together, the forest breathes out something like 20 billion tonnes of water a day.
+A tree in the rainforest is a kind of pump that has no moving parts. Its roots take in water. Sunlight on its leaves makes water evaporate through holes too small to see, and as each bit leaves, it pulls the next bit up behind it, through the trunk, in threads thinner than a hair. This process is called transpiration. Scientists have argued about how much one tree can move. A very large one may give out hundreds of liters on a sunny day, and a smaller one far less. The total is clearer than the share of any single tree. Together, the forest is estimated to breathe out something like 20 billion tonnes of water a day.
 
-So the rain that fell in the morning is back in the air by the afternoon. The wind carries it farther inland, and it falls again. Then more trees lift it once more. The same water can go up and down several times as it crosses the continent. Scientists call these streams of damp air "flying rivers".
+As a result, the rain that fell in the morning is back in the air by the afternoon. The wind carries it farther inland, and it falls again, and more trees lift it once more. The same water can go up and down several times as it crosses the continent. Scientists call these streams of damp air "flying rivers". The forest does not create the water, which came from the sea. What it does is keep the water moving through the air, so that places far from the coast receive rain that would otherwise have ended up in a river.
 
-On the far side of the forest, the flying rivers run into a wall, the Andes Mountains. There some of the water falls on the slopes and feeds the streams that start the Amazon itself. The rest turns south. It brings rain to farms and cities in southern Brazil, Paraguay and Argentina, thousands of kilometers from the trees that sent it.
+On the far side of the forest, the flying rivers meet the Andes Mountains. There some of the water falls on the slopes and feeds the streams that start the Amazon itself. The rest turns south. It brings rain to farms and cities in southern Brazil, Paraguay and Argentina, thousands of kilometers from the trees that sent it.
 
-You can see why people who live far from the forest have started to care about it. When trees are cut down, the ground gets the same sunlight, but nothing is there to lift the water back up. The rain runs off, and the next place downwind gets less. A farmer who has never seen the Amazon might be watering his soybeans with it.
+This is why people who live far from the forest have started to care about it. When trees are cut down, the ground receives the same sunlight, but far less water is lifted back into the air. More of the rain runs off, and the next place downwind gets less. The person who cuts down the trees and the person who loses the rain may live in different countries and never meet. A farmer who has never seen the Amazon might be watering his soybeans with it.
 
-A bit of water spends about nine days in the air, on average, before it falls. In that time it can cross an ocean. In the deep sea it might stay for thousands of years, and in a glacier for just as long. So the glass of water on your table is an odd crowd. Some of it was in a cloud last week. Some may have fallen as snow before there were cities. And some of it, not so very long ago, may have gone up through the trunk of a tree.
+The effect could also build on itself. A forest needs rain, and part of that rain depends on the forest. If enough trees are lost, the trees that remain may receive less water, although nobody has touched them. How much forest can disappear before this becomes serious is a question that scientists are still studying.
+
+A bit of water spends about nine days in the air, on average, before it falls, and in that time it can cross an ocean. In the deep sea it might stay for thousands of years, and in a glacier for just as long. The water on your table, then, has no single history. Some of it was in a cloud last week. Some may have fallen as snow before there were cities. And some of it, not so very long ago, may have gone up through the trunk of a tree.
 
 ## Day 2: Read and explain
 
@@ -111,11 +115,11 @@ A bit of water spends about nine days in the air, on average, before it falls. I
 
 ### Step 2. Read: The River That Flies (15 min)
 
-**Do:** Take turns, a paragraph each. Stop after "In many places that would be the end of the story."
+**Do:** This text has a story and an argument in it, so read it twice. Take turns, a paragraph each. Stop after "In many places that would be the end of the story." Then your child rereads the paragraph that begins "As a result, the rain that fell" alone and says what the forest does and what it doesn't do.
 
-**Say:** "How could rain ever get to the middle of a continent, thousands of kilometers from the sea?"
+**Say:** "How could rain ever get to the middle of a continent, thousands of kilometers from the sea?" Later: "How could losing some trees harm the trees that are left?"
 
-**Your child:** May say that the wind blows it. "But it's already fallen as rain. Who lifts it again?"
+**Your child:** May say that the wind blows it. "But it's already fallen as rain. Who lifts it again?" It doesn't make water. It lifts the water back up, so that it can travel farther inland. Fewer trees may mean less rain, and the trees that are left need that rain.
 
 ### Step 3. Trace: two routes for one drop (9 min)
 

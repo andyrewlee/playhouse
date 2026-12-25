@@ -117,7 +117,7 @@ It was one boy and one treatment, and nobody can promise that it will work for e
 
 ### Step 2. Read: New Skin for Hassan (16 min)
 
-**Do:** This text is harder than most, so read it twice. Take turns by paragraph. This is a story about a very sick child that ends well, so tell your child that before you begin if they need to know. Stop after "Germs can walk right in." Then your child rereads the paragraph that begins "These cells carried the same mistake" alone and says why the order of the steps mattered.
+**Do:** This text has a story and an argument in it, so read it twice. Take turns by paragraph. This is a story about a very sick child that ends well, so tell your child that before you begin if they need to know. Stop after "Germs can walk right in." Then your child rereads the paragraph that begins "These cells carried the same mistake" alone and says why the order of the steps mattered.
 
 **Say:** "He has lost only his skin. Why are his other organs in danger?" Later: "What could the laboratory make, and what did his body have to do?"
 

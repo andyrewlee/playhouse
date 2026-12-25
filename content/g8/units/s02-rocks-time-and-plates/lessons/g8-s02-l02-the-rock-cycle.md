@@ -84,23 +84,27 @@ About 15 minutes, plus cooling time.
 
 ### The Sea on Top of the World
 
-The summit of Mount Everest is 8,849 meters above the sea. The air there is so thin that most climbers carry oxygen. Hardly anything lives there. And the rock under their boots is made of sea animals.
+*Words to know: a summit is the highest point of a mountain; a trilobite was a sea animal with a hard shell, now extinct; a crinoid is a sea animal with feathery arms; sediment is sand, mud and bits that settle in layers; a plate is a huge slab of Earth's outer rock; a glacier is a thick mass of ice that moves slowly.*
 
-It is limestone. If you slice it thinly and look through a microscope, you find broken bits of trilobites, which scuttled over the seabed like pill bugs, and of crinoids, which waved their feathery arms in the current. They lived around 470 million years ago in a warm, shallow sea. When they died, their shells and skeletons sank and piled up on the bottom, mixed with limy mud. More piled on top of that, and more again. The weight squeezed out the water, and minerals glued the grains together. Mud became stone.
+The summit of Mount Everest is 8,849 meters above the sea. The air there is so thin that most climbers carry oxygen, and hardly anything lives there. Yet the rock under their boots is made of sea animals.
+
+It is limestone. A thin slice of it under a microscope reveals broken bits of trilobites, which scuttled over the seabed like pill bugs, and of crinoids, which waved their feathery arms in the current. They lived around 470 million years ago in a warm, shallow sea. When they died, their shells and skeletons sank and piled up on the bottom, mixed with limy mud. As more material accumulated above, its weight squeezed out the water, and minerals glued the grains together. Mud became stone.
 
 So how did the bottom of a sea get to the top of the world?
 
-That sea lay along the northern edge of India, and India was on the move. The plate that carried it was sliding north, a few centimeters a year, toward Asia. Around 50 million years ago, the two pieces of land ran into each other. Neither would sink. The rock between them crumpled, cracked and stacked up, slab on slab, like a rug pushed against a wall. The old seabed went up with it.
+One possibility is that the sea was once deep enough to cover the mountain. But nobody can say where so much water could have come from, or where it would have gone. The alternative is that the seabed itself was lifted, and the evidence supports it. That sea lay along the northern edge of India, and the plate that carried India was sliding north, a few centimeters a year, toward Asia. Around 50 million years ago the two pieces of land ran into each other. Neither would sink. The rock between them crumpled, cracked and stacked up, slab on slab, like a rug pushed against a wall, and the old seabed went up with it.
 
-Not every piece was as lucky as the summit. Climb down Everest and you walk through the damage. Just below the top is a band of yellowish rock that climbers call the Yellow Band. It started as limestone too, but it was buried deeper, and heat and pressure turned it into marble. Farther down are rocks that were squeezed so hard that their minerals lined up in shiny sheets. Lower still are pale bands of granite. Some of the buried rock grew so hot that it melted, pushed its way up into cracks and cooled there.
+If this explanation is correct, the mountain should show signs of enormous pressure and heat, and it does. Just below the top is a strip of yellowish rock that climbers call the Yellow Band. It started as limestone too, but it was buried deeper, and heat and pressure turned it into marble. Farther down are rocks that were squeezed so hard that their minerals lined up in shiny sheets. Lower still are pale bands of granite, which formed where some of the buried rock grew so hot that it melted, pushed its way up into cracks and cooled there.
 
-So Everest is a rock cycle that you can climb. Sedimentary rock is at the top, metamorphic rock is in the middle, and igneous rock has been squeezed in from below. They were all made or changed by the same slow collision.
+Everest is therefore a rock cycle that you can climb. Sedimentary rock is at the top, metamorphic rock is in the middle, and igneous rock has been squeezed in from below. The three kinds look very different, but they were all made or changed by the same slow collision. What separates them is how deeply each was buried and how hot it became.
 
-And it isn't finished. India is still pushing. Instruments that listen to satellites show that the mountain is rising by about two millimeters a year, roughly the thickness of a coin. That power comes from inside Earth.
+The process isn't finished. India is still pushing, and instruments that use satellites show that the mountain is rising by about two millimeters a year, roughly the thickness of a coin. The energy for that comes from inside Earth.
 
-But a different power is working against it. The sun warms the ocean, water rises into the air and comes down on the Himalayas as snow. Ice creeps into cracks and pries them open. Glaciers grind the valleys like sandpaper. In summer the rivers below run gray with powdered mountain. They carry it across India and Bangladesh and drop it in the Bay of Bengal, where it settles, layer on layer, on the floor of a warm sea.
+A different source of energy is working against it. The sun warms the ocean, and water rises into the air and comes down on the Himalayas as snow. Ice creeps into cracks and pries them open, and glaciers grind the valleys like sandpaper. In summer the rivers below run gray with powdered mountain. They carry it across India and Bangladesh and drop it in the Bay of Bengal, where it settles, layer on layer, on the floor of a warm sea.
 
-Bits of shell are settling there too. In a few million years the weight above will have turned that mud into stone. If you had a very long time to wait, you might see where the next summit is being made.
+A mountain that seems permanent is really the temporary result of two opposing processes. Where lifting is faster than wearing away, the land rises. Where wearing away is faster, it is lowered, and in the end even the highest range can be reduced to sediment. To a person the change is far too slow to notice. Two millimeters a year is nothing in a lifetime, but in a million years it adds up to two kilometers.
+
+Bits of shell are settling in the Bay of Bengal too, mixed with the dust of the summit. In a few million years the weight above will have turned that mud into stone. If you had a very long time to wait, you might see where the next summit is being made.
 
 ## Day 2: Read and explain
 
@@ -114,11 +118,11 @@ Bits of shell are settling there too. In a few million years the weight above wi
 
 ### Step 2. Read: The Sea on Top of the World (16 min)
 
-**Do:** Your child reads the first part aloud. Stop after "So how did the bottom of a sea get to the top of the world?"
+**Do:** This text has a story and an argument in it, so read it twice. Your child reads the first part aloud. Stop after "So how did the bottom of a sea get to the top of the world?" Then your child rereads the paragraph that begins "One possibility is that the sea" alone and says why it is the weaker explanation.
 
-**Say:** "What are your ideas? What would you want to know?"
+**Say:** "What are your ideas? What would you want to know?" Later: "How can the highest mountain on Earth be only temporary?"
 
-**Your child:** Many say that the sea was once that high. Ask, "Where would all that water be now?" Then read on.
+**Your child:** Many say that the sea was once that high. Ask, "Where would all that water be now?" Then read on. Nobody can say where all that water came from or went. The land rises only while lifting is faster than wearing away. When that changes, the mountain is slowly lowered.
 
 ### Step 3. Trace: one grain's journey (9 min)
 

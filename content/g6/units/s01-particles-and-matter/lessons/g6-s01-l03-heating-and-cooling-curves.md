@@ -119,7 +119,7 @@ Once the decision has been made, there is nothing left to do but listen to the p
 
 ### Step 2. Read: Saving Oranges With Ice (15 min)
 
-**Do:** This text is harder than most, so read it twice. Take turns reading. Stop right after "They turn on the sprinklers" and cover the rest. Then your child rereads the paragraph that begins "There is a second danger" alone and says how sprinklers can harm a tree.
+**Do:** This text has a story and an argument in it, so read it twice. Take turns reading. Stop right after "They turn on the sprinklers" and cover the rest. Then your child rereads the paragraph that begins "There is a second danger" alone and says how sprinklers can harm a tree.
 
 **Say:** "Freezing water, on a tree you don't want to freeze. How could that possibly help?" Later: "Why isn't it the finished ice that protects the tree?"
 

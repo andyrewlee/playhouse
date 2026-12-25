@@ -118,7 +118,7 @@ There is one more consequence. You got nearly all your mitochondria from your mo
 
 ### Step 2. Read: The Lodgers (15 min)
 
-**Do:** This text is harder than most, so read it twice. Read in turns. Stop after "The idea needed a test it could fail." Then your child rereads the paragraph that begins "The test came in the 1970s" alone and says what each side predicted.
+**Do:** This text has a story and an argument in it, so read it twice. Read in turns. Stop after "The idea needed a test it could fail." Then your child rereads the paragraph that begins "The test came in the 1970s" alone and says what each side predicted.
 
 **Say:** "How would you test it? What would you expect to see if she was wrong?" Later: "Why was the result so convincing?"
 

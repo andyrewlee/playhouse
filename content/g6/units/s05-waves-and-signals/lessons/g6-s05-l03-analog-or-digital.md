@@ -117,7 +117,7 @@ Digital signals are not perfect. When interference becomes too strong, the 1s an
 
 ### Step 2. Read: A Broken Chip, 15 Billion Miles Away (15 min)
 
-**Do:** This text is harder than most, so read it twice. First take turns, looking back at the words to know. Stop after "Nobody could go and change it." After the end, your child rereads the paragraph that begins "The signal is extraordinarily faint" alone and tells you what makes a digital signal easier to read.
+**Do:** This text has a story and an argument in it, so read it twice. First take turns, looking back at the words to know. Stop after "Nobody could go and change it." After the end, your child rereads the paragraph that begins "The signal is extraordinarily faint" alone and tells you what makes a digital signal easier to read.
 
 **Say:** "What would *you* do? All you've got is a radio." Later: "Why can a photograph lose a little and still be fine, when computer instructions can't?" "What are the extra digits for?"
 

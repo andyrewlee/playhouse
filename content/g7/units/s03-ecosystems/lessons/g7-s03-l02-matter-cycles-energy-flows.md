@@ -117,7 +117,7 @@ This is why an ecosystem needs a continuous supply of energy but can use the sam
 
 ### Step 2. Read: A Feast in the Dark (16 min)
 
-**Do:** This text is harder than most, so read it twice. First take turns, looking back at the words to know, with the lights low if your child likes that. Stop just before "Follow the matter first." After the end, your child rereads the matter paragraph and the energy paragraph alone and tells you one thing that is different about them.
+**Do:** This text has a story and an argument in it, so read it twice. First take turns, looking back at the words to know, with the lights low if your child likes that. Stop just before "Follow the matter first." After the end, your child rereads the matter paragraph and the energy paragraph alone and tells you one thing that is different about them.
 
 **Say:** "There's no sunlight down there. So where did all of this energy come from?" Later: "If algae stored 50,000 units, about how much would reach the whale?" "Why does the feast end, if no atom is ever lost?"
 

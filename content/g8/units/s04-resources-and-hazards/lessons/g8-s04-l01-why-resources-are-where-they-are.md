@@ -112,7 +112,7 @@ The Detroit mine opened in 1910. At first most of its salt went to food companie
 
 ### Step 2. Read: The Sea Under Detroit (14 min)
 
-**Do:** This text is harder than most, so read it twice. First take turns, looking back at the words to know, and stop after "You need a sea, and you need to lose it." After the end, your child rereads the paragraph that begins "One drying would not have been enough" alone.
+**Do:** This text has a story and an argument in it, so read it twice. First take turns, looking back at the words to know, and stop after "You need a sea, and you need to lose it." After the end, your child rereads the paragraph that begins "One drying would not have been enough" alone.
 
 **Say:** "Finish the recipe before we read on. What must happen to that sea?" Later: "What two pieces of evidence show that the sea came back again and again?" "In what way are the salt and the copper made alike, though their histories are so different?"
 

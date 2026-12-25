@@ -113,7 +113,7 @@ This suggests a useful habit for anyone who solves a problem. Before you put you
 
 ### Step 2. Read: The Flask Without a Patent (15 min)
 
-**Do:** This text is harder than most, so read it twice. First take turns, looking back at the words to know. Stop at "What if there were no stuff?" After the end, your child rereads the paragraph that begins "It is worth comparing" alone and says how the two sets of criteria differ.
+**Do:** This text has a story and an argument in it, so read it twice. First take turns, looking back at the words to know. Stop at "What if there were no stuff?" After the end, your child rereads the paragraph that begins "It is worth comparing" alone and says how the two sets of criteria differ.
 
 **Say:** "How could you put *nothing* around a bottle?" Later: "Why did he need silver as well as a vacuum?" "How can the same bottle keep one thing cold and another thing hot?"
 

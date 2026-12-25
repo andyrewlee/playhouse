@@ -125,7 +125,7 @@ Knowing the exact cause has made new treatments possible. In December 2023 the U
 
 ### Step 2. Read: One Letter (17 min)
 
-**Do:** This text is harder than most, so read it twice. First take turns, looking back at the words to know, and stop after "a map of malaria." After the end, your child rereads the paragraph about Ingram and hemoglobin alone and draws the chain of causes, from the letter to the whole body.
+**Do:** This text has a story and an argument in it, so read it twice. First take turns, looking back at the words to know, and stop after "a map of malaria." After the end, your child rereads the paragraph about Ingram and hemoglobin alone and draws the chain of causes, from the letter to the whole body.
 
 **Say:** "Two maps that match. What could it mean? Is it proof?" Later: "What makes the cell bend?" "Is this mutation harmful or helpful? What do you need to ask first?"
 

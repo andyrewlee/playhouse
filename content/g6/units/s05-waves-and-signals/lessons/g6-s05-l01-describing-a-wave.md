@@ -120,7 +120,7 @@ In the end the proof wasn't a photograph, or a braver sailor. It was a line on a
 
 ### Step 2. Read: The Wave That Nobody Believed In (15 min)
 
-**Do:** This text is harder than most, so read it twice. Take turns reading. Stop after "a computer drew the line". Then your child rereads the paragraph that begins "Were the scientists wrong" alone and gives an answer and a reason.
+**Do:** This text has a story and an argument in it, so read it twice. Take turns reading. Stop after "a computer drew the line". Then your child rereads the paragraph that begins "Were the scientists wrong" alone and gives an answer and a reason.
 
 **Say:** "What would you expect the line to look like in a storm? Sketch it." Later: "What did the laser prove, and what didn't it prove?"
 

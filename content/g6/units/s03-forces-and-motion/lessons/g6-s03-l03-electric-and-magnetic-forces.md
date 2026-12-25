@@ -109,7 +109,7 @@ People have admired the colors of flowers for thousands of years without realizi
 
 ### Step 2. Read: The Flower With a Force Field (15 min)
 
-**Do:** This text is harder than most, so read it twice. First take turns, looking back at the words to know. Stop at "*Does the bee know?*" After the end, your child rereads the paragraph that begins "At first the bees chose at random" alone and tells you why the last step was needed.
+**Do:** This text has a story and an argument in it, so read it twice. First take turns, looking back at the words to know. Stop at "*Does the bee know?*" After the end, your child rereads the paragraph that begins "At first the bees chose at random" alone and tells you why the last step was needed.
 
 **Say:** "How would you find out? You can't ask the bee." Later: "What would the bees have done if they'd been using a smell?" "Which idea in this text is *not* proved yet?"
 

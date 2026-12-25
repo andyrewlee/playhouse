@@ -110,7 +110,7 @@ How certain is cell theory? Nobody has checked every living thing on Earth, and 
 
 ### Step 2. Read: The Cloth Seller's Little Animals (17 min)
 
-**Do:** This text is harder than most, so read it twice. Take turns by paragraph. Stop after "Many readers thought he must be mistaken." Then your child rereads the paragraph that begins "How certain is cell theory?" alone and says why scientists trust it without checking everything.
+**Do:** This text has a story and an argument in it, so read it twice. Take turns by paragraph. Stop after "Many readers thought he must be mistaken." Then your child rereads the paragraph that begins "How certain is cell theory?" alone and says why scientists trust it without checking everything.
 
 **Say:** "You are the Royal Society. A cloth seller says pond water is full of invisible animals. What do you do?" Later: "What was wrong with simply believing him? What was wrong with laughing at him?"
 

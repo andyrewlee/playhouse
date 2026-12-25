@@ -117,7 +117,7 @@ A bed in Texas and a station in orbit seem to have little in common, and yet the
 
 ### Step 2. Read: Three Weeks in Bed (15 min)
 
-**Do:** This text is harder than most, so read it twice. Read in turns. Stop after "They'd only been lying down." Then your child rereads the paragraph that begins "This was why the choice" alone and says why the men had to be healthy.
+**Do:** This text has a story and an argument in it, so read it twice. Read in turns. Stop after "They'd only been lying down." Then your child rereads the paragraph that begins "This was why the choice" alone and says why the men had to be healthy.
 
 **Say:** "Which systems do you think had changed? Remember that it was only their legs that weren't used." Later: "What can't a study of five young men tell us?"
 

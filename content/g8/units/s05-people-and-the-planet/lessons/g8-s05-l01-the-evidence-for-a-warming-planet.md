@@ -87,19 +87,25 @@ About 10 minutes, plus freezing time.
 
 ### The Priests, the Lake and the God Who Walked Across It
 
-High in the mountains of Japan there is a lake called Suwa. On its shores stands a very old shrine. In the coldest part of the winter, after many freezing nights, something strange happens to the lake. The ice groans and booms in the dark. In the morning there's a ridge across it, a long jagged line of broken ice, as if something huge had walked from one side to the other.
+*Words to know: a shrine is a holy place; a ridge is a long, raised line; a ceremony is a formal event with set actions; jagged means having sharp, uneven points; to coincide is to happen at the same time; independent means not depending on each other; data are facts and numbers collected for study.*
+
+High in the mountains of Japan there is a lake called Suwa, and on its shores stands a very old shrine. In the coldest part of the winter, after many freezing nights, the ice groans and booms in the dark. In the morning there's a ridge across it, a long jagged line of broken ice, as if something huge had walked from one side to the other.
 
 A story explains it. A god lives on one shore, and a goddess, his wife, lives on the other. When the lake is frozen hard, he can cross the ice to visit her, and the ridge is the track of his feet. People call it *omiwatari*, the god's crossing.
 
-The priests of the shrine watched for it. When the lake froze and the crossing appeared, they held a ceremony, and they wrote down the date. They did this in 1443, half a century before Columbus sailed. When those priests grew old, younger ones took over the writing. Wars came and went. Japan changed its rulers, its capital and its clothes. Winter after winter, somebody walked down to the shore and looked at the ice.
+When the lake froze and the crossing appeared, the priests of the shrine held a ceremony, and they wrote down the date. They did this in 1443, half a century before Columbus sailed. When those priests grew old, younger ones took over the writing. Wars came and went, and Japan changed its rulers, its capital and its clothes. Winter after winter, somebody walked down to the shore and looked at the ice.
 
 They weren't studying the climate. The word would have meant nothing to them. But they had made one of the longest records of its kind that human beings have ever kept, and in 2016 a team of scientists sat down to see what it said.
 
-In the first 250 years or so, from 1443 to 1700, the lake had failed to freeze only three times. It was so unusual that it must have been frightening. Then the scientists looked at more recent times. In the 55 years from 1950 to 2004, there were twelve winters when it didn't freeze. In the next ten years, from 2005 to 2014, there were five. A thing that used to happen once in a lifetime was now happening every other winter. And when the ice did come, it came later.
+In the first 250 years or so, from 1443 to 1700, the lake had failed to freeze only three times. In the 55 years from 1950 to 2004, there were twelve winters when it didn't freeze, and in the next ten years, from 2005 to 2014, there were five. These numbers can't be compared directly, because the periods have different lengths. Once that is taken into account, the change is even more striking. An event that used to happen about once in a lifetime was now happening every other winter. And when the ice did come, it came later.
 
-Could it just be something odd about one lake? The team had thought of that. On the other side of the world, in the far north of Finland, there is a river called the Torne. Since 1693 the people there have written down the day each spring when the ice breaks up, because it matters to anyone who has to cross. Two peoples who had never heard of each other had kept two sets of books, for different reasons and in different languages. The scientists laid them side by side. In Finland, too, the ice was going earlier, and the change had sped up in the same modern years.
+Could it just be something odd about one lake? The team had thought of that. In the far north of Finland, there is a river called the Torne. Since 1693 the people there have written down the day each spring when the ice breaks up, because it matters to anyone who has to cross. Two peoples who had never heard of each other had kept two sets of books, for different reasons and in different languages. In Finland, too, the ice was going earlier, and the periods of fastest change coincided: both records had sped up in the same modern years.
 
-That's what makes evidence strong. One record can be wrong. A priest might have been ill, or a page might have been copied badly. But when a lake in Japan, a river in Finland, thousands of thermometers and the level of the sea all lean the same way, it becomes very hard to think of a reason why they should all be mistaken together.
+The purpose of the records makes them more trustworthy, not less. The priests wanted to know when the god had crossed, and the Finns wanted to know when the river was safe. Nobody writing in 1700 could have shaped the numbers to support an argument about climate, because no such argument existed.
+
+Even so, one record can be wrong. A priest might have been ill, or a page might have been copied badly. That is why scientists look for evidence that is independent. If two records come from different places, different people and different methods, then an error in one is unlikely to be repeated in the other. When a lake in Japan, a river in Finland, thousands of thermometers and the level of the sea all lean the same way, it becomes very hard to think of a reason why they should all be mistaken together.
+
+The ice records also have limits. They show that winters have become milder in two places, but by themselves they don't show how much the whole planet has warmed, and they don't reveal the cause. Other evidence is needed for that. A careful scientist says what a record shows and also where it stops.
 
 The priests still go down to the lake. In January, before dawn, they gather on the shore with a few townspeople and a thermometer and look out over the water. In recent years there has mostly been nothing to see but ripples. They write that down, too. After almost six hundred years, a blank is also a piece of data.
 
@@ -115,11 +121,11 @@ The priests still go down to the lake. In January, before dawn, they gather on t
 
 ### Step 2. Read: The Priests, the Lake and the God (15 min)
 
-**Do:** Take turns. Stop after "in 2016 a team of scientists sat down to see what it said."
+**Do:** This text has a story and an argument in it, so read it twice. Take turns. Stop after "in 2016 a team of scientists sat down to see what it said." Then your child rereads the paragraph that begins "The ice records also have limits" alone and says what they don't show.
 
-**Say:** "Before we go on: what would you look for in 570 years of dates?"
+**Say:** "Before we go on: what would you look for in 570 years of dates?" Later: "Why does it help that the priests weren't thinking about the climate?"
 
-**Your child:** Might say "if it froze later". Others say "how many years it didn't freeze at all". Both are just what the scientists did.
+**Your child:** Might say "if it froze later". Others say "how many years it didn't freeze at all". Both are just what the scientists did. They don't show how much the whole planet has warmed, or why. The priests had no reason to bend the dates to fit an argument, because there wasn't one yet.
 
 ### Step 3. Calculate: how often did it stay open? (9 min)
 

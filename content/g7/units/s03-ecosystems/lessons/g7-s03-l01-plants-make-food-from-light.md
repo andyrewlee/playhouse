@@ -118,7 +118,7 @@ A plant on a windowsill seems to be doing nothing at all. In fact it is pulling 
 
 ### Step 2. Read: The Mouse, the Mint and the Light (16 min)
 
-**Do:** This text is harder than most, so read it twice. Take turns. Stop after "you haven't noticed what it is." Then your child rereads the paragraph that begins "The person who noticed" alone and names the two things that he had to tell apart.
+**Do:** This text has a story and an argument in it, so read it twice. Take turns. Stop after "you haven't noticed what it is." Then your child rereads the paragraph that begins "The person who noticed" alone and names the two things that he had to tell apart.
 
 **Say:** "What could be different between the good days and the bad days? How would you find out?" Later: "Why did the last question need a heavier kind of oxygen?"
 

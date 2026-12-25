@@ -116,7 +116,7 @@ Zircons found in Western Australia, small enough for hundreds to fit on a finger
 
 ### Step 2. Read: The Canal Digger's Secret (15 min)
 
-**Do:** This text is harder than most, so read it twice. First take turns, looking back at the words to know, and stop after "How could he tell?" After the end, your child rereads the paragraph about zircons alone and explains it with their own drawing.
+**Do:** This text has a story and an argument in it, so read it twice. First take turns, looking back at the words to know, and stop after "How could he tell?" After the end, your child rereads the paragraph about zircons alone and explains it with their own drawing.
 
 **Say:** "You solved this yesterday with three strips of paper. What would you tell him?" Later: "Why does it matter that a new zircon has almost no lead in it?" "What could Smith's method never tell him?"
 

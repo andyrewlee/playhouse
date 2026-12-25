@@ -112,7 +112,7 @@ The green is the statue's raincoat, and she made it herself, out of copper and b
 
 ### Step 2. Read: The Statue That Changed Color (15 min)
 
-**Do:** This text is harder than most, so read it twice. Take turns reading. As you go, your child makes a small two-column list: *copper metal* and *green patina*. Then your child rereads the paragraph that begins "How can we be sure" alone and says why it isn't dirt.
+**Do:** This text has a story and an argument in it, so read it twice. Take turns reading. As you go, your child makes a small two-column list: *copper metal* and *green patina*. Then your child rereads the paragraph that begins "How can we be sure" alone and says why it isn't dirt.
 
 **Say:** "What could the copper do that the patina can't? What can the patina do that the copper couldn't?" Later: "What would have happened if the workers had scrubbed her clean?"
 

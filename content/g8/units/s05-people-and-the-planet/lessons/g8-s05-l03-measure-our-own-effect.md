@@ -87,23 +87,25 @@ Start a day or two early.
 
 ### Two-Thirds of the Sky
 
+*Words to know: a physicist studies matter, energy and forces; ultraviolet light is a kind of sunlight that can burn skin and that we can't see; a backlog is work that has piled up; a baseline is a measurement made before a change; modest here means not very large; to monitor is to check something regularly; chlorine is a chemical element that reacts easily.*
+
 In 1977, a young physicist named Jonathan Shanklin answered an advertisement for a job with the British Antarctic Survey. If he had dreamed of dogsleds, he was in for a disappointment. One of his first tasks was to sit in an office in England and deal with a heap of paper.
 
-The paper had come from Halley, a lonely research station on the ice at the edge of Antarctica. Year after year, people there had pointed an instrument at the sky and written down how much ultraviolet light was getting through. From that you can work out how much ozone is overhead. **Ozone** is a gas, and there's a thin layer of it high in the air that soaks up most of the sun's harmful ultraviolet light. Without it, complex life could hardly live on land. No one had asked the people at Halley to find anything. They were just keeping track.
+The paper had come from Halley, a lonely research station on the ice at the edge of Antarctica. Year after year, people there had pointed an instrument at the sky and written down how much ultraviolet light was getting through. From that you can work out how much ozone is overhead. **Ozone** is a gas, and there's a thin layer of it high in the air that absorbs most of the sun's harmful ultraviolet light. Without it, complex life could hardly live on land. No one had asked the people at Halley to find anything. They were just keeping track.
 
-There was a great backlog of numbers waiting to be checked. While Shanklin worked through it, the Survey decided to hold an open day for the public. People had begun to worry that the gases in spray cans and refrigerators, called CFCs, might be harming the ozone layer. Shanklin thought that was unlikely. He decided to put up a chart that would calm everyone down. It would show this year's ozone beside the figures from ten years before, and they'd be the same.
+While Shanklin worked through the backlog of numbers, the Survey decided to hold an open day for the public. People had begun to worry that the gases in spray cans and refrigerators, called CFCs, might be harming the ozone layer. Shanklin thought that was unlikely. He decided to put up a chart that would calm everyone down. It would show this year's ozone beside the figures from ten years before, and they'd be the same.
 
 They weren't the same.
 
-He checked for a mistake. He worked through more of the backlog, to see if it had only been one strange year. It hadn't been. Every spring since the late 1970s, there had been less. By 1984 the ozone layer over Halley in the spring was only about two-thirds as thick as it had been in earlier decades.
+A surprising result can mean that the world has changed, or that somebody has made a mistake, and the second is more common. So Shanklin checked. He worked through more of the backlog, to see if it had only been one strange year. It hadn't been. Every spring since the late 1970s, there had been less. By 1984 the ozone layer over Halley in the spring was only about two-thirds as thick as it had been in earlier decades.
 
-In May 1985, Shanklin, with his boss Joe Farman and their colleague Brian Gardiner, published what they had found. It was a shock. Satellites soon confirmed it. The thin patch, which everyone now called the ozone hole, was larger than the whole of the United States. Other scientists worked out the chemistry. CFCs were drifting up into the high air and breaking apart, and in the bitter cold over Antarctica the chlorine from them was destroying ozone.
+In May 1985, Shanklin, with his boss Joe Farman and their colleague Brian Gardiner, published what they had found. Satellites soon confirmed it. The thin patch, which everyone now called the ozone hole, was larger than the whole of the United States. The measurements from Halley showed that ozone was disappearing, but they didn't show why. Other scientists worked out the chemistry. CFCs were drifting up into the high air and breaking apart, and in the bitter cold over Antarctica the chlorine from them was destroying ozone.
 
-Now came the unusual part. In 1987, only two years later, countries met in Montreal, Canada, and signed an agreement to limit CFCs. They hadn't waited until they knew everything. The first agreement was modest, but it had a clever feature: it was meant to be tightened as more evidence came in. It was tightened, again and again. Companies found other ways to make refrigerators cold and spray cans spray. By 2010, the world had stopped making almost all of the CFCs it once made. In time, every country in the United Nations joined.
+Now came the unusual part. In 1987, only two years later, countries met in Montreal, Canada, and signed an agreement to limit CFCs. They hadn't waited until they knew everything. Waiting has a cost of its own when the damage lasts for decades. The first agreement was modest, but it had a clever feature: it was meant to be tightened as more evidence came in, and it was tightened, again and again. In this way countries could act on what they knew without pretending to know more. Companies found other ways to make refrigerators cold and spray cans spray. By 2010, the world had stopped making almost all of the CFCs it once made. In time, every country in the United Nations joined.
 
 The hole hasn't gone. CFCs last for fifty years or more in the air, and the sky over Antarctica isn't expected to recover until about the 2060s. But it's slowly healing, and we know that because someone is still measuring it.
 
-Think about what it took. There had to be a baseline, those dull numbers from before anything was wrong. There had to be somebody who checked, and who believed the data when it didn't say what he had hoped. There had to be a clear problem: *this* gas, down by *this* much, by *this* date. And then there were thousands of people in factories and offices who did the work. Shanklin had set out to show that there was nothing to worry about. It's lucky for all of us that he was honest about his chart.
+This success depended on several things, and if any one had been missing, the result might have been different. There had to be a baseline, those dull numbers from before anything was wrong, because nobody can see a loss without knowing what was there to begin with. There had to be a clear problem: *this* gas, down by *this* much, by *this* date. There had to be thousands of people in factories and offices who did the work. And there had to be somebody who believed the data when it didn't say what he had hoped. Shanklin had set out to show that there was nothing to worry about. It's lucky for all of us that he was honest about his chart.
 
 ## Day 2: Read and explain
 
@@ -117,11 +119,11 @@ Think about what it took. There had to be a baseline, those dull numbers from be
 
 ### Step 2. Read: Two-Thirds of the Sky (15 min)
 
-**Do:** Take turns. Stop after "They weren't the same."
+**Do:** This text has a story and an argument in it, so read it twice. Take turns. Stop after "They weren't the same." Then your child rereads the paragraph that begins "A surprising result can mean" alone and says what Shanklin did about it.
 
-**Say:** "He was sure that it would be fine. What are his choices now?"
+**Say:** "He was sure that it would be fine. What are his choices now?" Later: "Why did the countries act before they knew everything? How did they make that safe?"
 
-**Your child:** Leave out the chart, hope that it's a mistake, or check. "Which one would be the hardest, with your boss watching?"
+**Your child:** Leave out the chart, hope that it's a mistake, or check. "Which one would be the hardest, with your boss watching?" He checked more years, to see if it was a mistake or one odd year. The damage lasts for decades, so waiting had a cost. They began with a small agreement that could be tightened as they learned more.
 
 ### Step 3. Sharpen: from a wish to a problem (9 min)
 

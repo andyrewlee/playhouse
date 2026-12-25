@@ -117,7 +117,7 @@ Any one of these clues might be doubted if it stood alone. But the fossils, the 
 
 ### Step 2. Read: The Valley of the Whales (15 min)
 
-**Do:** This text is harder than most, so read it twice. Read, and stop after "whales with legs." Then your child rereads the paragraph that begins "Any one of these clues" alone and says why it helps that they are independent.
+**Do:** This text has a story and an argument in it, so read it twice. Read, and stop after "whales with legs." Then your child rereads the paragraph that begins "Any one of these clues" alone and says why it helps that they are independent.
 
 **Say:** "Here's the prediction. How old should they be? What should the legs look like, if whales were partway to living in the sea?" Later: "What order of fossils would have been bad news for the idea?"
 

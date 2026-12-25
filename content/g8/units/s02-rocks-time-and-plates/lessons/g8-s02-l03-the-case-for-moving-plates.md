@@ -100,27 +100,27 @@ About 15 minutes.
 
 ### The Valley Nobody Believed In
 
+*Words to know: an echo is a sound that bounces back; to plot is to mark points on a graph or map; a ridge is a long, raised strip of land or seafloor; a crest is the top of a ridge or hill; a continent is one of Earth's great areas of land; a magnetic field is the area around a magnet where its force acts.*
+
 In 1948 a young geologist named Marie Tharp went to work at Columbia University in New York. She had degrees in geology and mathematics. She had also learned that many people thought a woman's place was at a drawing board and not on a ship.
 
-So she drew. Her partner, Bruce Heezen, went to sea. His ship crossed the Atlantic again and again, sending pings of sound to the bottom and timing the echoes. The echoes told how deep the water was. Back came long rolls of paper covered in numbers, thousands and thousands of them, and Tharp turned them into pictures.
+So she drew, while her partner, Bruce Heezen, went to sea. His ship crossed the Atlantic again and again, sending pings of sound to the bottom and timing the echoes, which showed how deep the water was. Back came long rolls of paper covered in thousands and thousands of numbers, and Tharp turned them into pictures. She plotted each depth by hand, dot after dot, until a line appeared: a slice through the ocean, as if you could cut it like a cake.
 
-It was slow work. She plotted each depth by hand, dot after dot, until a line appeared: a slice through the ocean, as if you could cut it like a cake. She made six of these slices across the North Atlantic and laid them one below another. Each showed a wide range of mountains in the middle of the ocean. People knew something was there. But Tharp saw something more. At the top of the mountains, in slice after slice, there was a notch shaped like a V.
+She made six of these slices across the North Atlantic and laid them one below another. Each showed a wide range of mountains in the middle of the ocean, which was already known. But Tharp noticed something more. At the top of the mountains, in slice after slice, there was a notch shaped like a V. A notch in one line could be a mistake. The same notch in the same place in all of them was a valley, and it ran along the crest of the mountains for thousands of kilometers.
 
-A notch in one line could be a mistake. The same notch in the same place in all of them was a valley. It was a deep one, and it ran along the crest of the mountains for thousands of kilometers.
-
-She knew what that could mean. On land, long valleys like that open up where the ground is being pulled apart. If the bottom of the Atlantic was splitting, then maybe the continents on each side were moving. That was Alfred Wegener's old idea, and in 1952 most American geologists thought it was nonsense. When she showed Heezen, he groaned. He called it "girl talk", and told her to do it over.
+She understood what that could mean. On land, long valleys like that open up where the ground is being pulled apart. If the bottom of the Atlantic was splitting, then perhaps the continents on each side were moving. That was Alfred Wegener's old idea, and in 1952 most American geologists thought it was nonsense. When she showed Heezen, he groaned. He called it "girl talk", and told her to do it over.
 
 She did it over. The valley was still there.
 
-At the next table, another assistant was making a different map. He was marking the places in the ocean where earthquakes had been recorded. When his map was laid over Tharp's, the earthquakes ran right down the middle of her valley. The ground there was not just old and cracked. It was moving, now.
+At the next table, another assistant was marking the places in the ocean where earthquakes had been recorded. When his map was laid over Tharp's, the earthquakes ran right down the middle of her valley. This was important because the two maps had been made from completely different measurements, one from echoes and the other from the shaking of the ground. Neither could have influenced the other. The earthquakes also added something that the echoes could not show. The crack was not just old. It was moving, now.
 
-Heezen was convinced. Others weren't. One of the doubters was Jacques Cousteau, the famous French diver. In 1959 he towed a camera on a sled across the bottom of the Atlantic, expecting to show that there was nothing there. Up out of the dark, on his film, came the black cliffs of Tharp's valley.
+Heezen was convinced, but others weren't. One of the doubters was Jacques Cousteau, the famous French diver. In 1959 he towed a camera on a sled across the bottom of the Atlantic, expecting to show that there was nothing there. Up out of the dark, on his film, came the black cliffs of Tharp's valley. A test carried out by someone who hopes to prove you wrong is especially persuasive when it proves you right.
 
-In the years that followed, the rest of the case fell into place. Scientists found that the seafloor carries stripes, because the rock had recorded flips in Earth's magnetic field as it cooled. The stripes on one side of the ridge were a mirror image of the stripes on the other. Drills brought up rock, and it was youngest at the ridge and older on either side. By the end of the 1960s, nearly every geologist agreed. The plates move.
+In the years that followed, the rest of the case fell into place. Scientists found that the seafloor carries stripes, because the rock had recorded flips in Earth's magnetic field as it cooled. The stripes on one side of the ridge were a mirror image of the stripes on the other, which is what you would expect if new rock forms at the ridge and is carried away in both directions. Drills brought up rock, and it was youngest at the ridge and older on either side. By the end of the 1960s, nearly every geologist agreed. The plates move.
 
-Tharp and Heezen went on to draw the floor of all the world's oceans. Their map was painted by an artist and published in 1977, and copies were hung on walls all over the world. For the first time, people could see the longest mountain range on Earth, winding around the planet like the seam on a baseball.
+Tharp and Heezen went on to draw the floor of all the world's oceans. Their map was painted by an artist and published in 1977. For the first time, people could see the longest mountain range on Earth, winding around the planet like the seam on a baseball.
 
-For a long time her part in it was often left out. Late in her life, that began to change. Today her name is taught beside Wegener's. He asked the question. She found the crack.
+For a long time her part in the discovery was often left out. It is easier to notice the people who sail out to gather numbers than the person at a drawing board who sees what the numbers mean. Late in her life, that began to change, and today her name is taught beside Wegener's. He asked the question. She found the crack.
 
 ## Day 2: Read and explain
 
@@ -134,11 +134,11 @@ For a long time her part in it was often left out. Late in her life, that began 
 
 ### Step 2. Read: The Valley Nobody Believed In (15 min)
 
-**Do:** Take turns. Stop after "The valley was still there."
+**Do:** This text has a story and an argument in it, so read it twice. Take turns. Stop after "The valley was still there." Then your child rereads the paragraph that begins "At the next table" alone and says why two different maps are stronger than one.
 
-**Say:** "Heezen still has doubts. What would you want to see next, to know that it's real?"
+**Say:** "Heezen still has doubts. What would you want to see next, to know that it's real?" Later: "Why did Cousteau's film count for so much?"
 
-**Your child:** Might want to look with a camera, or check with other people's numbers. Both of these happened.
+**Your child:** Might want to look with a camera, or check with other people's numbers. Both of these happened. The maps came from different measurements, echoes and earthquakes, and they agreed. The earthquakes also showed that the crack is still moving. Cousteau had expected to prove her wrong.
 
 ### Step 3. Connect: what each clue adds (9 min)
 

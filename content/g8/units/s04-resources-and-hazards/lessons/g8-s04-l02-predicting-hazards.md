@@ -85,23 +85,29 @@ About 15 minutes.
 
 ### The Town That Waited for an Earthquake
 
-Parkfield, California, is a tiny place in dry, golden hills. It has a café, a school and a bridge. It also has one of the most famous cracks in the world. The San Andreas Fault runs right under the bridge. On one side is the North American plate, and on the other is the Pacific plate.
+*Words to know: a fault is a crack in Earth's rock along which the sides move; magnitude is a number for the size of an earthquake; a tremor is a small shaking of the ground; a sensor is a device that detects a change; to anticipate is to expect something and get ready for it; an interval is the time between two events.*
 
-In the early 1980s, scientists looked at the records and saw something exciting. Strong earthquakes had struck the Parkfield part of the fault in 1857, 1881, 1901, 1922, 1934 and 1966. Work out the gaps: 24 years, 20, 21, 12 and 32. The average is about 22. The last three quakes looked almost like copies of each other on the recordings. If any fault on Earth kept a timetable, it was this one.
+Parkfield, California, is a tiny place in dry, golden hills. It has a café, a school and a bridge, and it has one of the most famous cracks in the world. The San Andreas Fault runs right under the bridge. On one side is the North American plate, and on the other is the Pacific plate.
 
-So add 22 to 1966. In 1985 the US Geological Survey announced that another earthquake, of about magnitude 6, was due at Parkfield around 1988, and very probably before 1993. It was the first official earthquake prediction of its kind in the country. If it came true, people could begin to dream about warnings for big cities.
+In the early 1980s, scientists looked at the records and saw something exciting. Strong earthquakes had struck the Parkfield part of the fault in 1857, 1881, 1901, 1922, 1934 and 1966. The intervals were 24 years, 20, 21, 12 and 32, and the average is about 22. The last three quakes looked almost like copies of each other on the recordings. If any fault on Earth kept a timetable, it was this one.
 
-Scientists covered the hills with instruments. They measured the creeping of the ground with laser beams. They listened to the water in wells. They set out machines that could feel tremors far too small for a person to notice. If the fault gave any sign before it broke, they would catch it. Television crews came. The people of Parkfield, who had always lived with earthquakes, put up with it all in good humor.
+In 1985, therefore, the US Geological Survey announced that another earthquake, of about magnitude 6, was due at Parkfield around 1988, and very probably before 1993. It was the first official earthquake prediction of its kind in the country. If it came true, people could begin to dream about warnings for big cities.
+
+Scientists covered the hills with instruments. They measured the creeping of the ground with laser beams, listened to the water in wells, and set out machines that could feel tremors far too small for a person to notice. If the fault gave any sign before it broke, they would catch it.
 
 1988 passed. So did 1990, and 1992. In January 1993 the time ran out. Nothing had happened.
 
-A lot of the instruments stayed on. Eleven more years went by. Then, on September 28, 2004, in the middle of the morning, the ground at Parkfield began to shake. It was a magnitude 6.0. It was just about the size that had been expected, in just about the right place. It was also more than ten years late.
+With hindsight, the weakness in the prediction is visible in the numbers themselves. An average of 22 years sounds exact, but it was calculated from only five intervals, and they ranged from 12 years to 32. An average describes what has happened over a long time. It does not oblige the next event to happen on schedule.
 
-Was the prediction right or wrong? Both. They were right about where, and about how big. They were wrong about when. That's an awkward thing to be wrong about.
+Many of the instruments stayed on, and eleven more years went by. Then, on September 28, 2004, in the middle of the morning, the ground at Parkfield began to shake. It was a magnitude 6.0, just about the size that had been expected, in just about the right place. It was also more than ten years late.
 
-What came next was more important. This was the best-recorded earthquake up to that time. Scientists went back through the readings from the last days, hours and seconds before it, to find the sign that they had been waiting for. There wasn't one. The fault had slipped with no clear warning at all.
+Was the prediction right or wrong? The scientists were right about where, and about how big. They were wrong about when, and for the people who have to decide whether to leave their homes, that is the part that matters most.
 
-That was sad news, but it was honest news, and it changed the plan. The US Geological Survey says plainly that no scientist has ever predicted a major earthquake. Today it gives forecasts: the chance of a strong quake in a region over the next 30 years. City planners use them to decide how strong a school or a bridge must be. And on the west coast there is an alert system, which uses more than a thousand sensors to detect a quake the moment it starts. Signals race ahead of the shaking and buzz people's phones. It may be only a few seconds. But it is long enough to stop a train, open the doors of a fire station, or get under a table.
+The more important result came afterward. This was the best-recorded earthquake up to that time, so scientists went back through the readings from the last days, hours and seconds before it, to find the sign that they had been waiting for. There wasn't one. The fault had slipped with no clear warning at all. In one sense the experiment had failed. In another it had succeeded, because it had answered an important question with better evidence than anyone had ever had. The answer simply wasn't the one that people had hoped for.
+
+It also changed the plan. The US Geological Survey says plainly that no scientist has ever predicted a major earthquake. Today it gives forecasts instead: the chance of a strong quake in a region over the next 30 years. A forecast can't tell a family which day to stay outdoors. But it can tell city planners how strong a school or a bridge must be, and a strong building protects people on every day, including the one that nobody anticipated.
+
+On the west coast there is also an alert system, which uses more than a thousand sensors to detect a quake the moment it starts. It isn't a prediction, because the earthquake has already begun. It works because a signal can travel faster than the shaking and buzz people's phones before the ground moves. The warning may be only a few seconds. That is long enough to stop a train, open the doors of a fire station, or get under a table.
 
 They never found a way to know the day. They found out, instead, how to be ready on any day.
 
@@ -117,11 +123,11 @@ They never found a way to know the day. They found out, instead, how to be ready
 
 ### Step 2. Read: The Town That Waited for an Earthquake (15 min)
 
-**Do:** Take turns. Stop after "In January 1993 the time ran out. Nothing had happened."
+**Do:** This text has a story and an argument in it, so read it twice. Take turns. Stop after "In January 1993 the time ran out. Nothing had happened." Then your child rereads the paragraph that begins "With hindsight" alone and says what an average can't tell you.
 
-**Say:** "What would you do now if you were in charge? Pack up, or keep waiting?"
+**Say:** "What would you do now if you were in charge? Pack up, or keep waiting?" Later: "Did the experiment fail?"
 
-**Your child:** Has an opinion. Ask, "What does your own data say? What was the longest gap with our box, compared with the average?"
+**Your child:** Has an opinion. Ask, "What does your own data say? What was the longest gap with our box, compared with the average?" There were only five gaps, from 12 to 32 years, so the average was no timetable. The date was wrong, but they learned that this earthquake gave no warning sign, and that changed the plan.
 
 ### Step 3. Compare: how much warning? (8 min)
 

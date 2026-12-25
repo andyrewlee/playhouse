@@ -120,7 +120,7 @@ Some arguments end because one side is wrong. This one ended in a more surprisin
 
 ### Step 2. Read: The Marquise and the Lead Balls (15 min)
 
-**Do:** This text is harder than most, so read it twice. Take turns reading. Stop at "What they needed was a soft floor." Then your child rereads the paragraph that begins "The experiment was powerful" alone and says what each side predicted.
+**Do:** This text has a story and an argument in it, so read it twice. Take turns reading. Stop at "What they needed was a soft floor." Then your child rereads the paragraph that begins "The experiment was powerful" alone and says what each side predicted.
 
 **Say:** "What could a soft floor tell them that an argument couldn't?" Later: "Were Newton's followers simply wrong?"
 

@@ -116,7 +116,7 @@ There the atoms in a meal follow one of two paths. Some of the molecules are ass
 
 ### Step 2. Read: The Window in Alexis St. Martin (17 min)
 
-**Do:** This text is harder than most, so read it twice. First take turns, looking back at the words to know, and stop after "It was chemistry." After the end, your child rereads the two paragraphs about the string and the vial alone and says what each experiment could show, and what it couldn't.
+**Do:** This text has a story and an argument in it, so read it twice. First take turns, looking back at the words to know, and stop after "It was chemistry." After the end, your child rereads the two paragraphs about the string and the vial alone and says what each experiment could show, and what it couldn't.
 
 **Say:** "Why did he need the vial? What did it rule out?" After the part about the contract: "He signed. Was that consent? What would have made it fair?" Later: "Why do big molecules have to be cut up at all?"
 

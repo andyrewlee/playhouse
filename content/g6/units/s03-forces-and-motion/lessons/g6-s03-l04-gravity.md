@@ -126,7 +126,7 @@ There is a story, which may have grown in the telling, that the party on the las
 
 ### Step 2. Read: The Mountain That Pulled (15 min)
 
-**Do:** This text is harder than most, so read it twice. Take turns reading. Stop at "With a string" and have your child hang a coin on a thread beside a stack of books. Then your child rereads the paragraph that begins "They didn't match" alone and says what the other cause was.
+**Do:** This text has a story and an argument in it, so read it twice. Take turns reading. Stop at "With a string" and have your child hang a coin on a thread beside a stack of books. Then your child rereads the paragraph that begins "They didn't match" alone and says what the other cause was.
 
 **Say:** "Are those books pulling on the coin? Why can't we see it?" Later: "Nobody dug down to look. How did they know that the Earth isn't hollow?"
 

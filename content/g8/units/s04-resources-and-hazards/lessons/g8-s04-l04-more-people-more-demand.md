@@ -83,23 +83,27 @@ About 5 minutes.
 
 ### The Sea That Walked Away
 
+*Words to know: an outlet is a way out for water; a canal is a waterway dug by people; a harbor is a sheltered place for ships; climate is the usual weather of a place over many years; to compensate is to make up for a loss; a consequence is a result of an action; to process fish is to clean and prepare it for sale.*
+
 There are fishing boats in the desert of Uzbekistan. They are large steel ones, orange with rust, and they lean in the sand with their bows still pointing toward open water. There isn't any open water. Camels lie down in their shade.
 
 The boats didn't move. The sea did.
 
-In 1960, the Aral Sea was the fourth largest lake in the world. It lay in a dry part of Central Asia, and it was kept alive by two great rivers, the Amu Darya and the Syr Darya, that carried melted snow down from mountains far to the southeast. Tens of thousands of people made a living from its fish. A lake with no outlet, in a hot country, is a kind of balance. The rivers pour in, the sun takes away, and the level holds.
+In 1960, the Aral Sea was the fourth largest lake in the world. It lay in a dry part of Central Asia, and it was kept alive by two great rivers, the Amu Darya and the Syr Darya, that carried melted snow down from mountains far to the southeast. Tens of thousands of people made a living from its fish. A lake with no outlet, in a hot country, depends on a balance. The rivers add water, the sun evaporates it, and as long as the two amounts are equal, the level holds.
 
-Then the balance was changed. The government of the Soviet Union wanted cotton, and it wanted a lot of it. Cotton is thirsty, and the desert is dry, but the rivers were near. So canals were dug, and the water of both rivers was led off to the fields. In one way the plan worked. The desert bloomed, and the country became one of the great cotton growers of the world. Millions of people had work, and food crops grew where there had been sand.
+Then the balance was changed. The government of the Soviet Union wanted cotton, which needs a great deal of water, and the desert is dry, but the rivers were near. So canals were dug, and the water of both rivers was led off to the fields. If the plan is judged only by its purpose, it worked. The country became one of the great cotton growers of the world, millions of people had work, and food crops grew where there had been sand.
 
-But the sun went on taking its share from the lake, and the rivers were no longer paying it back. The level began to fall. It fell every year. The harbor towns dug channels to reach the water, and then longer channels, until one day it was too far. As the lake shrank, the salt that had been in it was left behind in less and less water, until the fish couldn't live there. The fishing ended.
+But the sun went on taking its share from the lake, and the rivers no longer compensated for the loss. The level fell every year. The harbor towns dug channels to reach the water, and then longer channels, until one day it was too far. As the lake shrank, its salt was left behind in less and less water, until the fish couldn't live there. The fishing ended.
 
-That was only the start. The bare lake bed was covered in salt, and in the chemicals that had washed from the cotton fields. The wind picked it up and carried it over the farms and into people's lungs. The salt spoiled the soil, so the farmers had to use even more river water to wash it out. The big lake had also evened out the climate, as big lakes do. Without it, the summers grew hotter and the winters colder. One decision about cotton had reached the fish, the soil, the air and the weather.
+The damage did not stop at the shore. The bare lake bed was covered in salt, and in the chemicals that had washed from the cotton fields. The wind carried them over the farms and into people's lungs. The salt spoiled the soil, so the farmers had to use even more river water to wash it out, and that left still less for the lake. The big lake had also evened out the climate, as big lakes do. Without it, the summers grew hotter and the winters colder. One decision about cotton had reached the fish, the soil, the air and the weather, and some of its consequences were making the original problem worse.
 
 By 2014 the whole eastern part of the southern sea had dried up, for the first time in modern history.
 
-There is another half to the story, though it's a smaller half. The lake had split in two as it shrank. In the north, in Kazakhstan, people decided to save the piece they could. In 2005, with money from the World Bank, they finished a dam eight miles long, to keep the water of the Syr Darya from running away to the south and being lost. The north lake rose faster than anyone had expected. The water grew less salty. Fish came back, first a few kinds and then more. Boats went out again, and in the town of Aral people opened plants to process the catch.
+There is another half to the story, though it's a smaller half. The lake had split in two as it shrank. In the north, in Kazakhstan, people decided to save the piece they could. In 2005, with money from the World Bank, they finished a dam eight miles long, to keep the water of the Syr Darya from running away to the south and being lost. The dam did not produce any new water. It restored the balance by making the lake small enough for one river to fill. The north lake rose faster than anyone had expected, and the water grew less salty. Fish came back, first a few kinds and then more. Boats went out again, and in the town of Aral people opened plants to process the catch.
 
-It isn't a perfect ending. The northern lake is a small piece of what was there before, and in dry years, when farms upstream take more, it drops again. The south is still mostly desert. But it shows two things at once. What people take can empty a sea, and what people decide can bring some of it back.
+It isn't a perfect ending. The northern lake is a small piece of what was there before, and in dry years, when farms upstream take more, it drops again. The dam also holds back water from the south, which is still mostly desert.
+
+What should we learn from this? It would be too simple to say that people should never use rivers for farming, because millions of people depend on food and work of that kind. The mistake was to count what the water would produce in the fields and not what it was already doing in the lake. What people take can empty a sea, and what people decide can bring some of it back. But the second is slower than the first, costs more, and rarely restores everything.
 
 ## Day 2: Read and explain
 
@@ -113,11 +117,11 @@ It isn't a perfect ending. The northern lake is a small piece of what was there 
 
 ### Step 2. Read: The Sea That Walked Away (15 min)
 
-**Do:** Take turns. Stop after "until one day it was too far."
+**Do:** This text has a story and an argument in it, so read it twice. Take turns. Stop after "until one day it was too far." Then your child rereads the paragraph that begins "The damage did not stop at the shore" alone and finds the consequence that made the problem worse.
 
-**Say:** "List everybody who gained so far, and everybody who lost. Predict what happens next."
+**Say:** "List everybody who gained so far, and everybody who lost. Predict what happens next." Later: "The dam made no new water. So how did it help?"
 
-**Your child:** Sees the fishers lose. Ask, "Were the people who planned it wicked? What did they not count?"
+**Your child:** Sees the fishers lose. Ask, "Were the people who planned it wicked? What did they not count?" Salt on the fields had to be washed out with more river water, which left less for the lake. The dam made the lake small enough for one river to fill, so the balance came back.
 
 ### Step 3. Trace: one cause, many effects (9 min)
 

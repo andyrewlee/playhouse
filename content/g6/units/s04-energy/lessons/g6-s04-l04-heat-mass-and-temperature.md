@@ -114,7 +114,7 @@ Temperature alone, however, doesn't tell scientists how much energy the ocean ha
 
 ### Step 2. Read: The Ocean Is Holding the Heat (15 min)
 
-**Do:** This text is harder than most, so read it twice. Take turns reading. Stop after "a giant hot water bottle". Then your child rereads the paragraph that begins "Temperature alone" alone and says which two facts scientists need.
+**Do:** This text has a story and an argument in it, so read it twice. Take turns reading. Stop after "a giant hot water bottle". Then your child rereads the paragraph that begins "Temperature alone" alone and says which two facts scientists need.
 
 **Say:** "What will happen to the hot sand at night? What about the sea?" Later: "The ocean does us a favor. What does it cost?"
 

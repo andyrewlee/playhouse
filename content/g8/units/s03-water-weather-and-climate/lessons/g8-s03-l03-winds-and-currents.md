@@ -108,7 +108,7 @@ A lost box of toys had therefore provided evidence about the planet as a whole. 
 
 ### Step 2. Read: Twenty-Eight Thousand Ducks (15 min)
 
-**Do:** This text is harder than most, so read it twice. First take turns, with the world map open and a finger on the route, and stop after "It agreed with the ducks." After the end, your child rereads the paragraph that begins "What force was carrying them?" alone, and sketches the two winds and the way each one's water turns.
+**Do:** This text has a story and an argument in it, so read it twice. First take turns, with the world map open and a finger on the route, and stop after "It agreed with the ducks." After the end, your child rereads the paragraph that begins "What force was carrying them?" alone, and sketches the two winds and the way each one's water turns.
 
 **Say:** "Why were the ducks so useful to a scientist? What did he know about them that he wouldn't know about other trash?" Later: "Show me on your sketch why water piles up in the middle." "Why does that also explain the floating plastic?"
 

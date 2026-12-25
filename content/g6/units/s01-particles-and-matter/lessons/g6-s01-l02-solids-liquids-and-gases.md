@@ -111,7 +111,7 @@ More than 30,000 people in 158 countries had signed up to watch the ninth drop t
 
 ### Step 2. Read: Waiting for the Tenth Drop (15 min)
 
-**Do:** This text is harder than most, so read it twice. Before you start, write two columns: *Reasons to call it a solid* and *Reasons to call it a liquid*. Take turns, look back at the words to know, and fill the columns as you go. After the end, your child rereads the paragraph that begins "This explains why two tests" alone.
+**Do:** This text has a story and an argument in it, so read it twice. Before you start, write two columns: *Reasons to call it a solid* and *Reasons to call it a liquid*. Take turns, look back at the words to know, and fill the columns as you go. After the end, your child rereads the paragraph that begins "This explains why two tests" alone.
 
 **Say:** "If you had only a hammer, what would you decide? If you had only a calendar?" Later: "Why would a cooler room make a drop take longer? Use the word *molecules*."
 

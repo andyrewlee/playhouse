@@ -113,7 +113,7 @@ DART was the first time that people had ever changed the motion of a natural obj
 
 ### Step 2. Read: The Crash We Did on Purpose (15 min)
 
-**Do:** This text is harder than most, so read it twice. Take turns reading. Stop after "a mosquito charging a mountain". Then your child rereads the paragraph that begins "If the forces were equal" alone and explains it with two other things that crash.
+**Do:** This text has a story and an argument in it, so read it twice. Take turns reading. Stop after "a mosquito charging a mountain". Then your child rereads the paragraph that begins "If the forces were equal" alone and explains it with two other things that crash.
 
 **Say:** "Which felt the bigger force, the spacecraft or the asteroid? Say why before we read on." Later: "Why would a push like this have to be made years early?"
 
