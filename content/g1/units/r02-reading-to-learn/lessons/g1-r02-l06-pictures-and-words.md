@@ -114,7 +114,7 @@ Reread the text with the pictures. Then read each item aloud. For items 1 to 6, 
 8. At first its wings are wet and crumpled (words). Later it is orange with black lines and white spots (picture) and flies away to find flowers (words).
 9. An egg on a leaf hatches into a caterpillar, which eats, grows and sheds its skin, then hangs from a twig and becomes a chrysalis; a butterfly climbs out and flies away. Your child points to each picture as they go.
 
-**In the app:** The game reads the words again, then asks your child to decide whether each fact came from a picture or the words, describe the chrysalis using both, and put the life cycle in order. It's the sticky-note sort on a screen, so ask "Which sheet would that go on?"
+**In the app:** The game reads the words again, then asks your child to decide whether each fact came from a picture or the words, say what a chrysalis is, and put the life cycle in order. The app shows another kind of caterpillar and butterfly, so its colors are not the ones you drew. It's the sticky-note sort on a screen, so ask "Which sheet would that go on?"
 
 ## If your child needs more support
 
