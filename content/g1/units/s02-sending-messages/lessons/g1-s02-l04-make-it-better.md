@@ -23,7 +23,7 @@ The shape decides how well it works. A flat sheet does nothing. A cone with its 
 About 5 minutes.
 
 - 4 sheets of stiff paper, such as cardstock or old magazine covers, plus tape and scissors.
-- A list of about 20 short words, such as *cat, red, jump, soup, bed, milk, frog, ten, hat, moon, fish, big, coat, sun, leg, door, nut, ball, cup, rain*. Use fresh words for each test, so that nobody can guess from last time.
+- A list of about 20 short words, such as *cat, red, jump, soup, bed, milk, frog, ten, hat, moon, fish, big, coat, sun, leg, door, nut, ball, cup, rain*. Use fresh words for each test, so that nobody can guess from last time, and only words your child knows well, in any language. Saying a word back, acting it out or drawing it all count.
 - A hall, a yard or a big room, and something that makes a steady noise, such as a fan, or water running into a dishpan.
 - Something to mark places on the floor, such as socks.
 - **Safety:** talk softly into cones, never shout into anyone's ear, and keep a cone just outside the ear, never in it.

@@ -14,7 +14,7 @@ About 5 minutes.
 
 - Three straws, pencils or uncooked spaghetti strands of clearly different lengths, for the hook. Hold them in your fist with the bottoms hidden and uneven, so the shortest one sticks up highest.
 - Two spoons of different lengths.
-- One shoe from each of three family members, and a wall with a clear bit of floor beside it.
+- One shoe from each of three family members (or any three shoes of different lengths), and a wall with a clear bit of floor beside it.
 - A strip of tape along the table edge as a starting line.
 - Paper, a pencil and three sticky notes.
 - For the game: a basket of about 12 household things of different lengths (spoons, crayons, a toothbrush, a sock, a remote, a hair clip), a paper bag and 10 dried beans.
