@@ -247,17 +247,17 @@ export const RecordsPageNoDeps = Html.component({
 					.key("days")
 					.children(
 						sx(h.b, undefined, styles.number).children(String(hours.days)),
-						`days of ${YEAR_DAYS}`,
+						`${hours.days === 1 ? "day" : "days"} of ${YEAR_DAYS}`,
 					),
 				h.div
 					.key("hours")
 					.children(
 						sx(h.b, undefined, styles.number).children(String(Math.round(hours.minutes / 60))),
-						"hours",
+						Math.round(hours.minutes / 60) === 1 ? "hour" : "hours",
 					),
 			),
 			sx(h.p, undefined, ps.small, ps.muted, styles.noPrint).children(
-				"Ticking things on Today fills this in. 180 days is what many public schools do. Your state's rule may be different, or it may have none: ",
+				"Ticking things on Today, or on a lesson's page, fills this in. 180 days is what many public schools do. Your state's rule may be different, or it may have none: ",
 				h.a.attr("href", "#/help?at=help-law").children("how to find your state's rules"),
 				". Is your child joining a school? ",
 				h.a.attr("href", "#/help?at=help-school").children("What to print and bring"),
