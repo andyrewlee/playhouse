@@ -15,7 +15,7 @@ About 10 minutes.
 - **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m11-l03-cards-to-cut.pdf), or write them by hand.
 - Find your biggest pot and a soup bowl or mug. Set the measuring cup with milliliter marks and a 1-liter bottle of water by the sink.
 - On a long paper strip, draw a time line from 4:00 to 7:00 with the hours marked and a tick every 15 minutes.
-- Put the unit reference cards from lessons 1 and 2 on the table with paper and a pencil.
+- Put the unit reference cards from lessons 1 and 2 on the table with paper and a pencil. Didn't make them? The tables your child filled in will do.
 - Have a few dollar bills or play money handy.
 
 ## Questions to ask
@@ -23,7 +23,7 @@ About 10 minutes.
 - **Warm-up:** "How many milliliters in 4 liters? How many meters in 2 km? How many minutes in 1 hour 30 minutes?" These are the conversions today's story needs.
 - **Ask, don't tell:** "What is happening in this story? Show me with a drawing." "Do the units match? What will you change first?" "Will the answer be more or less than the starting amount? Why?"
 - **If your child is stuck:** Shrink the problem: "What is the whole amount? Draw that bar." Then: "Which part do you know? Mark it." Then: "What part is missing? Put a question mark there." Draw the bar together, and let your child pick the operation.
-- **When they get it right:** "How do you know your answer makes sense? Check it with the opposite operation." Then a new setting: "Grandpa's watering can holds 6 L. Each plant gets 500 mL. How many plants can he water?" (12)
+- **When they get it right:** "How do you know your answer makes sense? Check it with the opposite operation." Then a new setting: "A watering can holds 6 L. Each plant gets 500 mL. How many plants can you water?" (12)
 - **Come back to it:** In two days, on a walk, ask "We have 2 km to go and we've done 600 m. How much is left?" Next week, ask about a real event: "Your show starts at 6:40 and lasts 45 minutes. When does it end?"
 
 ## Day 1: Teach

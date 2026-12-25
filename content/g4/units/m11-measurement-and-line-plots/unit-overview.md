@@ -31,7 +31,7 @@ Everything is household or paper. Gather these once and keep them in a box for t
 - Food packages that show their weight in pounds, ounces, grams or kilograms
 - A clock with hands, or a paper clock face, and a timer
 - Play money or real coins and bills
-- Grid paper, string about 1 meter long and crayons in two colors
+- Grid paper, string about 2 meters long and crayons in two colors
 - 10 crayons, pencils or other small things to measure, and sticky notes
 - Long paper strips for number lines and line plots, index cards, paper and a pencil
 

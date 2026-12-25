@@ -20,7 +20,7 @@ Guess first: is a million seconds about a day, a week, a month or a year?
 
 Now find out. You can round if you like. How many full days is it?
 
-Then: a billion is 1,000 millions. About how many years is a billion seconds? Has anyone in your family lived that long?
+Then: a billion is 1,000 millions. About how many years is a billion seconds? Has anyone you know lived that long?
 
 **3. Weighed in pairs** (after lesson 3)
 

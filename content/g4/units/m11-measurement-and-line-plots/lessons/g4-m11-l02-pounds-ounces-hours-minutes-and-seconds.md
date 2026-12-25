@@ -40,7 +40,7 @@ About 3 minutes if you print the cards, 5 if you write them.
 
 **Do:** Watch the second hand go all the way around once together while your child counts the seconds.
 
-**Say:** "That was 1 minute. How many seconds? Now the story: Grandma's bread machine needs 3 hours, but the timer only counts minutes. What number do we type in?"
+**Say:** "That was 1 minute. How many seconds? Now the story: A bread machine needs 3 hours, but the timer only counts minutes. What number do we type in?"
 
 **Your child:** Very often "300!" Ask, "How many minutes does the minute hand take to go around once? Is it 100?" They find that an hour is 60 minutes. Fill the hr and min table together for 1 to 5 hours by counting by 60s: 60, 120, 180, 240, 300. "So what do we type in?" (180.)
 
@@ -152,4 +152,4 @@ One player closes their eyes and says "Stop!" when they think exactly 1 minute h
 
 ## Connect to life
 
-Pounds, ounces and minutes run a family's week: the bag of flour says 5 lb, the baby cousin weighs 8 lb 3 oz, the pizza bakes for 12 minutes and the drive takes 1 hour 10 minutes. When a recipe or a trip gives hours, ask your child to say it in minutes and decide if you'll be done before dinner.
+Pounds, ounces and minutes run a family's week: the bag of flour says 5 lb, a new baby weighs 8 lb 3 oz, the pizza bakes for 12 minutes and the drive takes 1 hour 10 minutes. When a recipe or a trip gives hours, ask your child to say it in minutes and decide if you'll be done before dinner.

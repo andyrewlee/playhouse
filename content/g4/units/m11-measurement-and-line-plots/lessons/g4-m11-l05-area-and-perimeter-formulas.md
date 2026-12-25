@@ -14,7 +14,7 @@ About 7 minutes if you print the cards, 10 if you write them.
 
 - **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m11-l05-cards-to-cut.pdf), or write them by hand.
 - Gather 24 square sticky notes, or cut 24 paper squares all the same size.
-- Cut a piece of string about 1 meter long.
+- Cut a piece of string about 2 meters long, enough to go all the way around the sticky notes.
 - Set out grid paper, crayons in two colors, a ruler and a pencil.
 - Write the two formulas on an index card: Area = length × width; Perimeter = 2 × length + 2 × width. Keep it face down until Step 4.
 
@@ -28,11 +28,11 @@ About 7 minutes if you print the cards, 10 if you write them.
 
 ## Day 1: Teach
 
-### Step 1. Story: Grandpa's garden bed (3 min)
+### Step 1. Story: Omar's garden bed (3 min)
 
 **Do:** Tell the story with the sticky notes in your hand.
 
-**Say:** "Grandpa is building a garden bed 6 feet long and 4 feet wide. He needs wood boards to go all the way around it, and bags of soil, where each bag covers 1 square foot. How many feet of boards? How many bags? Guess first."
+**Say:** "Omar is building a garden bed 6 feet long and 4 feet wide. It needs wood boards to go all the way around it, and bags of soil, where each bag covers 1 square foot. How many feet of boards? How many bags? Guess first."
 
 **Your child:** Often one number for both, like "10!" (6 + 4). Say, "Hmm, boards and soil are different jobs. Let's build it."
 
@@ -62,7 +62,7 @@ About 7 minutes if you print the cards, 10 if you write them.
 
 ### Step 5. Work backward: the missing side (9 min)
 
-**Do:** Two new problems from Grandpa. First: "I only have 18 bags of soil, and the bed must be 6 feet long. How wide can it be?" Your child writes 18 = 6 × ☐ and can check by building it with notes. Second: "I have 16 feet of boards and want the bed 5 feet long. How wide?" Your child makes the rectangle with the string and labels the two long sides 5.
+**Do:** Two new problems from Omar. First: "I only have 18 bags of soil, and the bed must be 6 feet long. How wide can it be?" Your child writes 18 = 6 × ☐ and can check by building it with notes. Second: "I have 16 feet of boards and want the bed 5 feet long. How wide?" Your child makes the rectangle with the string and labels the two long sides 5.
 
 **Say:** "What do you know, and what's missing? For the boards, how much string is left after both long sides?"
 

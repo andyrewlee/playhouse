@@ -14,9 +14,9 @@ About 10 minutes.
 
 - Find a ruler with eighth-inch marks, and look at it yourself first. Count the small spaces in one inch. If there are 8, the shortest marks are eighths. If there are 16, the shortest marks are sixteenths: today you use only the marks that are longer than those, so go over the eighth marks between 2 and 3 with a colored pencil.
 - Pull 4 crayons of different lengths from the crayon box, some worn down.
-- On a long paper strip, draw a number line from 2 to 3 inches with 9 evenly spaced tick marks: 2, 2 1/8, 2 2/8, 2 3/8, 2 4/8, 2 5/8, 2 6/8, 2 7/8, 3. Leave room above it for Xs.
+- On a long paper strip, draw a number line from 2 to 3 inches with 9 evenly spaced tick marks: 2, 2 1/8, 2 2/8, 2 3/8, 2 4/8, 2 5/8, 2 6/8, 2 7/8, 3. Put the marks about 2 inches apart, so the sticky notes don't cover each other, and leave room above for Xs.
 - Write this list of crayon lengths (in inches) on paper: 2 1/8, 2 1/4, 2 1/4, 2 1/2, 2 1/2, 2 1/2, 2 5/8, 2 3/4, 2 3/4, 3.
-- Have sticky notes or small paper squares ready for Xs, and Teddy (any stuffed animal) nearby.
+- Have 10 small paper squares ready for Xs, or sticky notes cut in half, and Teddy (any stuffed animal) nearby.
 
 ## Questions to ask
 

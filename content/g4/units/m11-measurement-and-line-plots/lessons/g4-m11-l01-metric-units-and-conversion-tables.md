@@ -32,13 +32,13 @@ About 10 minutes.
 
 **Do:** Hold the empty liter bottle next to the measuring cup filled to 250 mL. Have your child write a guess on a scrap of paper.
 
-**Say:** "This cup has 250 milliliters in it. How many cups like this will fill the bottle to the top? Guess first."
+**Say:** "This cup has 250 milliliters in it. How many cups like this will fill the bottle? Guess first."
 
 **Your child:** Often a big guess, like "10!" Any guess is fine. Say, "Let's find out."
 
 ### Step 2. Pour: fill the liter (7 min)
 
-**Do:** Over the sink, your child pours one 250 mL cup at a time into the bottle and makes a tally for each cup. It takes 4. Then they count by 250s: 250, 500, 750, 1,000.
+**Do:** Over the sink, your child pours one 250 mL cup at a time into the bottle and makes a tally for each cup. It takes 4. The water stops a little below the rim, because bottles are made with some room for air. Then they count by 250s: 250, 500, 750, 1,000.
 
 **Say:** "How many cups did it take? So how many milliliters are in this 1-liter bottle?"
 
@@ -56,7 +56,7 @@ About 10 minutes.
 
 **Your child:** "300, because each meter is 100 centimeters." A common slip: "3 meters is 103 centimeters." Ask, "Is the third sock just 3 centimeters past the first meter? Look how far it is."
 
-**Tip:** A kilometer is too long for the hallway. Say "A kilometer is about a 10 to 15 minute walk." If you know a place that far away, name it.
+**Tip:** No room for 5 meters in a line? Turn at the wall and keep going. A kilometer is too long for any hallway. Say "A kilometer is about a 10 to 15 minute walk." If you know a place that far away, name it.
 
 ### Step 4. Write: fill the two tables (8 min)
 
