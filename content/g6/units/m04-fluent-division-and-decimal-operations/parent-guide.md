@@ -43,6 +43,18 @@ Think out loud: "About 7,200 ÷ 36, so roughly 200. Does 36 fit in 7? No. In 73?
 - **Lining up decimal points to multiply.** That's right for adding, so it feels right here. Remind them that multiplying makes an area and doesn't pair up places. They can line numbers up on the right and count places at the end.
 - **Moving the point in only one number.** 7.2 ÷ 0.08 turns into 7.2 ÷ 8. If one number changes from dollars to cents, the other has to as well: 720 ÷ 8 = 90.
 
+## When your child does it another way
+
+The short written way is this year's goal, but your child may still use one of these, and so may you.
+
+- **Right: partial quotients**, the Grade 5 way. Take out big, easy groups and add them up. For 7,344 ÷ 36, 200 groups make 7,200. That leaves 144, which is 4 more groups. 200 + 4 = 204.
+- **Right: partial products.** Multiply piece by piece: 2.4 × 1.3 is 2 × 1 + 2 × 0.3 + 0.4 × 1 + 0.4 × 0.3 = 2 + 0.6 + 0.4 + 0.12 = 3.12.
+- **Right: counting up to subtract.** For 20 − 6.375, it is 0.625 up to 7, and 13 more to 20: 13.625.
+- **Right: a different layout.** People who went to school in other countries often write the numbers of a long division in other places. The steps underneath are the same.
+- **Not right: moving the point in one number only.** 9.45 ÷ 0.15 becomes 9.45 ÷ 15 = 0.63.
+
+Check any division by multiplying back: 204 × 36 = 7,344. But 0.63 × 0.15 is nowhere near 9.45.
+
 ## Try it yourself
 
 1. What is 20 - 6.375?

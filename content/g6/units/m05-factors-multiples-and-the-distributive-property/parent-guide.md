@@ -46,6 +46,17 @@ Think out loud: "I'm splitting up, so I want a common factor, the greatest one. 
 - **Always multiplying the two numbers for the LCM.** It works for 5 and 7, so they trust it. For 4 and 6 it gives 24, but they already meet at 12.
 - **Calling 51 or 91 prime.** They look it. Test the small primes in order: 51 = 3 × 17 and 91 = 7 × 13.
 
+## When your child does it another way
+
+Lists of primes are one way to find a GCF or an LCM. Here are others, using the same numbers.
+
+- **Right: listing.** Write all the factors of 54 and of 72, and pick the biggest number on both lists. It's slow for large numbers, but it's correct.
+- **Right: dividing out in steps.** Divide 54 and 72 by 2 to get 27 and 36, then by 9 to get 3 and 4. Those share nothing more, so the GCF is 2 × 9 = 18.
+- **Right: finding the LCM from the GCF.** 8 × 12 is 96, and the GCF is 4, so the LCM is 96 ÷ 4 = 24.
+- **Right: a different factor tree.** 60 can start as 6 × 10 or as 4 × 15. The primes at the bottom are the same.
+- **True, but not finished:** 54 + 72 = 9 × (6 + 8). Both sides are equal, but 6 and 8 still share a 2. The greatest common factor gives 18 × (3 + 4).
+- **Not right for "least":** 8 × 12 = 96 for the two buses. They do meet at 96 minutes, but they have already met at 24, 48 and 72.
+
 ## Try it yourself
 
 1. Write 84 as a product of primes.

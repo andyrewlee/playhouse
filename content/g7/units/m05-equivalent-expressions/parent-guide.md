@@ -45,6 +45,18 @@ Think out loud: "The minus sign takes away the whole second group, so I flip bot
 - **Turning 5x + 3 into 8x.** An answer with a plus sign in it looks unfinished. Ask "Is a loose apple a bag?" Then try x = 2: 13 and 16 aren't the same.
 - **Forgetting that x means 1x.** With no number showing, x − 0.3x seems to be −0.3x. Have them write the 1 in: 1x − 0.3x = 0.7x.
 
+## When your child does it another way
+
+Your child's answer may not look like the one in the key and still be right.
+
+- **Right: another order.** 6 + 4x is 4x + 6. The sign has to travel with its term.
+- **Right: factoring out a negative.** −6x + 12 can be −6(x − 2), 6(−x + 2) or 6(2 − x).
+- **Right: adding the opposite.** (6x + 1) − (2x − 5) becomes 6x + 1 + (−2x) + 5. That is the same as flipping both signs.
+- **True, but not finished:** 12x + 18 = 2(6x + 9). There is still a 3 to pull out: 6(2x + 3).
+- **Not right: 5x + 3 = 8x.** Be careful how you test this one. When x is 1, both sides are 8, so it looks right. When x is 2 they are 13 and 16.
+
+So test with a number other than 0 or 1, and try two numbers. If your child's expression and the key's give different values even once, they aren't equivalent.
+
 ## Try it yourself
 
 1. Simplify 7n − 3 − 9n + 8.

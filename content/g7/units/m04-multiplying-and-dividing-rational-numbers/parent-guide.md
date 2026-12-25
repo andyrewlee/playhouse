@@ -52,6 +52,18 @@ Your child will write that as 0.36 with a bar over the 36.
 - **Saying 6 ÷ 0 = 0.** Zero feels like "nothing", so the answer seems to be nothing. Ask them to check by multiplying: does 0 × 0 make 6?
 - **Getting the fraction division backward.** We're used to dividing the bigger number by the smaller, so 5/8 becomes 8 ÷ 5. Picture 5 dollars shared by 8 people. Each gets less than a dollar.
 
+## When your child does it another way
+
+- **Right: leaving the sign until last.** Multiply the sizes, then count the negatives to choose the sign.
+- **Right: changing the order.** (−2) × 7 × (−5) is easier as (−2) × (−5) × 7 = 70.
+- **Right: putting the minus sign somewhere else.** −24/6, 24/(−6) and −(24/6) are all −4.
+- **Right: dividing fractions by matching the pieces.** −3/4 ÷ 3/8 is −6/8 ÷ 3/8, and −6 ÷ 3 = −2.
+- **Right: getting a decimal from one you know.** 1/8 is 0.125, so 3/8 is 3 × 0.125 = 0.375.
+- **Close, but not equal:** 4/11 = 0.36. That is rounded. The exact answer needs the bar over the 36.
+- **Not right: counting negatives in an addition.** −2 + (−7) has two negatives, but it is −9. Counting negatives is only for multiplying and dividing.
+
+Check any division by multiplying back. −4 × 6 is −24, so −24 ÷ 6 = −4 is right.
+
 ## Try it yourself
 
 1. Find (−7) × 6 and (−7) × (−6).

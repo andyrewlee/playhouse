@@ -49,6 +49,16 @@ Think out loud: "First row: 1 to 5. Could be times 5, or plus 4. Second row: 2 t
 - **Writing the equation backward.** Two slices per sandwich becomes s = 2b, because they write it in the order it's said. Put in real numbers: 3 sandwiches need 6 slices. Does 3 = 2 × 6?
 - **Starting every graph at (0, 0).** The first few did. Ask "How much was there at the very beginning?" and plot that point first.
 
+## When your child does it another way
+
+- **Right: solving for the other letter.** m = 8w and w = m ÷ 8 are the same relationship. The first finds the money from the walks, and the second finds the walks from the money.
+- **Right: a different shape of equation.** y = 30 − x and x + y = 30 fit exactly the same pairs.
+- **Right: closing the gap.** Omar starts $12 ahead, and Lin gains 5 − 1 = $4 on him each week. 12 ÷ 4 = 3 weeks, with no table at all.
+- **Right: adding up.** For 260 miles at 65 miles per hour, count 65, 130, 195, 260: 4 hours.
+- **Not right: reading the rule from the y column alone.** For x = 1, 2, 3 and y = 4, 8, 12, they say "y goes up by 4, so y = x + 4".
+
+One test sorts them out. Put *every* x from the table into the rule. For y = x + 4, the 2 gives 6, but the table says 8. The rule is y = 4x.
+
 ## Try it yourself
 
 1. A candle gets shorter as it burns. Which is the dependent variable, height or time?

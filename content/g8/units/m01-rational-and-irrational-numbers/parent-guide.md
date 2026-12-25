@@ -43,6 +43,17 @@ Since you can't write an irrational number out, you trap it between two numbers 
 - **Halving when they should take a root.** They say √50 is 25 because the sign looks like it means "split". Have them square the answer: 25 × 25 is 625.
 - **Insisting that 0.999... is a little less than 1.** It looks smaller at every step you can write. But 1/3 = 0.333..., and three of those make 0.999... and also make 1. There's no gap between them.
 
+## When your child does it another way
+
+- **Right: building on a fraction they know.** 0.1666... is half of 0.333..., so it is half of 1/3, which is 1/6.
+- **Right: multiplying by a bigger power of 10.** For 0.7272..., using 10,000 gives 9,999x = 7,272. It still comes to 8/11. What matters is that the tails match before you subtract.
+- **Right: choosing the nearer whole number by looking at the squares.** 70 is 6 away from 64 and 11 away from 81, so √70 is closer to 8.
+- **Right: √12 written as 2√3.** That is a high school way to write the same number, because 4 × 3 = 12 and √4 is 2.
+- **Not right: judging 6/15 before simplifying.** "15 has a 3 in it, so the decimal repeats." But 6/15 is 2/5, and that ends: 0.4. Use lowest terms first.
+- **Not right: stopping a decimal and calling it equal.** √2 isn't 1.41. Square 1.41 and you get 1.9881.
+
+To check a fraction, divide it out. To check a root, square it.
+
 ## Try it yourself
 
 1. Will the decimal for 6/15 end or repeat?

@@ -41,6 +41,20 @@ And that gives a shortcut. If two angles of one triangle match two angles of ano
 - **Using the angle facts on lines that aren't parallel.** The drawing looks close enough. Ask "Who told us they're parallel?" If nobody did, the facts don't apply.
 - **Thinking a bigger triangle has more degrees.** Everything else about it is bigger. Tear the corners off a large one and a small one and line each set up. You get two straight lines.
 
+## When your child does it another way
+
+For the flagpole, with a 1-meter stick, its 1.5-meter shadow and a 9-meter shadow:
+
+- **Right: comparing inside one triangle.** The stick is 1 ÷ 1.5 = 2/3 as tall as its shadow. So the pole is 2/3 of 9, which is 6 meters.
+- **Right: two equal fractions.** 1/1.5 = h/9 gives h = 6.
+- **Not right: matching the wrong sides.** 1/1.5 = 9/h gives 13.5. But the stick is shorter than its shadow, so the pole must be shorter than its shadow too.
+
+For angles:
+
+- **Right: any chain of true steps.** One child uses corresponding angles, and another uses a straight line and then alternate interior angles. If each step has a reason, both are right.
+- **Right: the exterior angle in two ways.** Add the two remote interior angles, or take the third angle from 180.
+- **Not right: "It looks like 70 degrees."** A sketch may not be exact. Ask "Which fact tells you so?" after every step.
+
 ## Try it yourself
 
 1. Are a 3 by 5 card and a 9 by 15 poster similar?

@@ -40,6 +40,16 @@ After that it's a tool. It finds the length of a ladder, the longest stick that 
 - **Forgetting the last step.** They've found 676 and feel finished. Ask "Is that the side or the square on the side?"
 - **Using it on any triangle.** It works so well that they reach for it everywhere. Have them put a finger on the square corner first. No corner, no theorem.
 
+## When your child does it another way
+
+- **Right: spotting a multiple of a famous triangle.** Legs of 9 and 12 are 3 times 3 and 4, so the hypotenuse is 3 times 5, which is 15. The screen is 2 times 5, 12, 13.
+- **Right: subtracting in either order for a distance.** From (1, 2) to (6, 6), the change across is 5 or −5. Squared, both are 25.
+- **Right: three forms of one answer.** √375, 5√15 and about 19.4 are the same height. The last one is rounded.
+- **Right: calling either leg *a*.** Only *c* has a fixed job. It must be the hypotenuse.
+- **Not right: taking the roots before adding.** For legs of 5 and 4, they write √(25 + 16) = 5 + 4 = 9. But 9 is the walk around the corner, and the straight path has to be shorter. It's √41, about 6.4.
+
+Two quick checks catch most mistakes. The hypotenuse must be longer than each leg, and shorter than both legs together.
+
 ## Try it yourself
 
 1. The legs are 9 and 12. How long is the hypotenuse?

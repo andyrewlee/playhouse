@@ -43,6 +43,16 @@ Notice the guess came first. Deciding on the sign before calculating prevents mo
 - **Changing both numbers when rewriting.** They turn −4 − 6 into 4 + (−6), because flipping signs feels like the rule. Only the number being taken away flips. Circle it first.
 - **Swapping the numbers in a subtraction.** Order doesn't matter in addition, so why here? But 6 − 9 is −3 and 9 − 6 is 3. Rewrite as addition first; then moving things around is safe.
 
+## When your child does it another way
+
+- **Right: stopping at zero.** For 6 − 10, take away 6 to reach 0, then 4 more: −4.
+- **Right: gathering first.** In −3 + 8 + (−5) + 2, the positives make 10 and the negatives make −8, so the total is 2.
+- **Right: subtracting by asking "How far, and which way?"** For −2 − (−7), going from −7 to −2 is 5 steps to the right, so 5.
+- **Right: using improper fractions.** −4 1/2 − 2 3/4 is −18/4 − 11/4 = −29/4, which is −7 1/4.
+- **Not right: reading −4 1/2 as −4 plus 1/2.** That lands on −3 1/2. The whole amount is negative, so −4 1/2 is *past* −4, half a step farther from zero.
+
+If you and your child get different answers, both of you walk it on a number line: start at the first number and face the way the second one tells you. Rewriting every subtraction as an addition is a good habit, but it isn't the only correct way.
+
 ## Try it yourself
 
 1. −9 + 5

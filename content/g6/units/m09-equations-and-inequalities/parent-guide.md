@@ -16,7 +16,7 @@ Every equation can be checked. Put your answer back in and see whether both side
 
 Letters come from stories, so your child practices saying exactly what each one means. Not "t is tickets", but "t is the *number* of tickets", or "the *price* of one".
 
-Last come **inequalities**. A sign says you must be taller than 48 inches to ride. That's h > 48. There isn't one right height. 49 works, and so does 48.1. There are infinitely many, so we draw them as an arrow on a number line. An open circle at 48 shows that exactly 48 doesn't count. For "at least 48", the circle is filled in, because 48 does.
+Last come **inequalities**. A sign says you must be taller than 48 inches to ride. That's h > 48. There isn't one right height. 49 works, and so does 48.1. There are infinitely many, so we draw them as an arrow on a number line. An open circle at 48 shows that exactly 48 doesn't count. For "at least 48" you write h ≥ 48, and the circle is filled in, because 48 does count. The extra line under the sign means "or equal to".
 
 ## See it worked
 
@@ -44,6 +44,16 @@ Think out loud: "Let c be the weight of what's inside, in kilograms. Inside plus
 - **Doing the same thing again instead of undoing it.** x + 12 = 30 becomes 42, because the plus sign says add. Ask "Could the coffee weigh more than the full mug?"
 - **Taking 2/3 of 18 when 18 is already the 2/3.** Seeing a fraction and a number, they multiply. Draw the bar and ask whether 18 is the whole of it or a piece.
 - **Counting the edge.** "Taller than 48" gets a filled circle, since 48 is the number on the sign. Ask whether a child of exactly 48 inches may ride.
+
+## When your child does it another way
+
+- **Right: undoing (2/3)x = 18 in two steps.** Multiply by 3 to get 2x = 54, then divide by 2: x = 27. Multiplying once by 3/2 does the same thing.
+- **Right: solving it in their head.** If they can check the answer, they've solved it. Still ask them to write the equation, because the harder ones won't fit in anyone's head.
+- **Right: writing it the other way round.** 5 = x is the same as x = 5, and 48 < h is the same as h > 48.
+- **Not right, though the answer is: a chain of equal signs.** 11.2 − 4.6 = 6.6 + 4.6 = 11.2 claims that 11.2 − 4.6 equals 11.2. The numbers are fine. Ask for each step on its own line.
+- **Not right: h ≥ 49 for "taller than 48 inches".** It leaves out someone who is 48 1/2 inches tall.
+
+Put the answer into the *first* equation, not into a later line. If both sides agree, the method worked, whatever it looked like.
 
 ## Try it yourself
 

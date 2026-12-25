@@ -45,6 +45,16 @@ Think out loud: "The last thing done was adding 5, so I subtract 5 from both sid
 - **Turning the sign whenever a negative appears.** They remember "negative means flip" and lose the detail. Only multiplying or dividing *by* a negative flips it. Test any number, such as 0, in the original to find out.
 - **Rounding to the nearest number in a story.** That is the usual rule for rounding. But if a basket holds at most 6.7 cans, a seventh breaks it. Ask "Is this a limit or a goal?"
 
+## When your child does it another way
+
+- **Right: multiplying out first.** 2(w + 6) = 54 becomes 2w + 12 = 54, so 2w = 42 and w = 21.
+- **Right: dividing first, if *everything* is divided.** 3x + 7 = 25 can become x + 7/3 = 25/3, and then x = 18/3 = 6. It's legal. It just makes fractions.
+- **Right: moving the letter to avoid a negative.** For −3x + 5 = 23, add 3x to both sides: 5 = 23 + 3x. Then −18 = 3x, and x = −6.
+- **Right: an inequality with no turning.** From 30 − 4r ≥ 6, add 4r to both sides: 30 ≥ 6 + 4r. Then 24 ≥ 4r and 6 ≥ r, which says the same as r ≤ 6.
+- **Not right: dividing only part of a side.** 3x + 7 = 25 becomes x + 7 = 25/3.
+
+For an equation, put the answer into the original line. For an inequality, test one number from the shaded part and one from outside it. The first should make the sentence true, and the second should make it false.
+
 ## Try it yourself
 
 1. Solve 0.5x − 3 = 4.

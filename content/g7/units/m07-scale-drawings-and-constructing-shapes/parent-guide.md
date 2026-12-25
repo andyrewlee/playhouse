@@ -43,6 +43,17 @@ Think out loud: "First I turn the lengths into real ones. 4 × 2.5 = 10 m, and 3
 - **Multiplying an area by the scale just once.** It works for lengths, so why not? Draw one square centimeter, label both sides with their real lengths and ask what that little square stands for.
 - **Thinking three angles pin down a triangle.** Three sides do, so three angles sound just as good. Draw the same angles on a short base and on a long one, and compare.
 
+## When your child does it another way
+
+- **Right: comparing sides inside one shape.** The 4 by 6 photo is 1.5 times as long as it is wide. So a copy with a short side of 10 has a long side of 1.5 × 10 = 15. No scale factor needed.
+- **Right: setting up two equal fractions.** 4/6 = 10/x gives 4x = 60, so x = 15.
+- **Right: finding the area on paper, then multiplying by the scale *twice*.** 12 × 2.5 × 2.5 = 75 square meters.
+- **Right: testing all three pairs of sides.** Checking the two short ones against the longest is enough, but checking every pair isn't wrong.
+- **Right: a triangle that comes out flipped or turned.** With the same three sides it is still the same triangle.
+- **Not right: going back by subtracting.** If the copy is 3 times as big, the way back is to divide by 3, or multiply by 1/3.
+
+And watch the tie. Sticks of 6, 8 and 14 lie flat along each other, so they don't make a triangle.
+
 ## Try it yourself
 
 1. A 4 by 6 inch photo is enlarged so its short side is 10 inches. How long is the other side?

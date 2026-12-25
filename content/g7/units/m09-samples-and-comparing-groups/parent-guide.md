@@ -36,13 +36,27 @@ Think out loud: "Was the sample random? Yes, so I can use it. 15 out of 50 is 30
 - **inference**: a conclusion about the whole group, drawn from a sample
 - **mean** and **median**: the average, and the middle value when the numbers are in order
 - **MAD**: mean absolute deviation, the average distance from the mean
-- **IQR**: the width of the middle half of the data, used with the median
+- **IQR**: interquartile range, the width of the middle half of the data, used with the median. Put the numbers in order and split them into a lower and an upper half. The middle of each half is a quartile, Q1 and Q3, and the IQR is Q3 − Q1
 
 ## What children get wrong, and why
 
 - **"More people means a better sample."** More usually *is* better, so this feels safe. But ten thousand volunteers all chose themselves. Ask "How were they picked?" before "How many?"
 - **Calling something random because nobody planned it.** In everyday talk, "random" means haphazard. Here it means equal chances, using slips, dice or random digits. Asking whoever walks past doesn't count.
 - **Hearing "A is higher on average" as "every A beats every B".** An average sounds like it speaks for everyone. Have them find one B that beats an A.
+
+## When your child does it another way
+
+For the library, where 15 of 50 sampled members borrow audiobooks and there are 600 members:
+
+- **Right: a percent, a "each one stands for 12" or two equal fractions.** All three give 180.
+- **Right: a different answer from a different sample.** If your child's own sample gives 28% and yours gives 32%, nobody made a mistake. Samples vary.
+- **Not right: adding.** "600 is 550 more than 50, so 15 + 550 = 565." Nearly everyone would be borrowing audiobooks, which doesn't fit 15 out of 50 at all.
+
+For comparing two groups:
+
+- **Right: medians and IQRs instead of means and MADs.** That's the better choice when there is an outlier. Use the same measures for both groups.
+- **Not right: comparing one group's mean with the other group's median.** They answer different questions.
+- **Not enough: "The gap is 6, so they're different."** Ask "6 compared with what?" The answer has to mention the spread.
 
 ## Try it yourself
 

@@ -48,6 +48,17 @@ If the question is "Which is greater?", the honest reply is "At what x?"
 - **Using the first row as the start.** It's the first thing they see. Ask "What's x here? Is it 0?" If not, step back.
 - **Assuming that anything that keeps going up is linear.** Growing isn't enough. The jumps have to be *equal*. Write them under the table and look.
 
+## When your child does it another way
+
+- **Right: finding the start by solving.** For Plan A, the rate is 3 and one row is (2, 9), so 9 = 3 × 2 + b, and b is 3.
+- **Right: adding rows to the table.** Count back to x = 0, or count forward to see where the plans meet.
+- **Right: finding the tie with an equation.** 3x + 3 = 2x + 10 gives x = 7.
+- **Right: another form of the rule.** y = 3(x + 1) is y = 3x + 3. In some books you'll see f(x) = 3x + 3, which just means "the output when the input is x".
+- **Right: a flat line is a function.** y = 4 gives one output for every input. It just happens to be the same one.
+- **Not right: checking only that y goes up evenly.** For x = 1, 2, 4 and y = 3, 6, 9, the outputs go up by 3 each time, but the inputs don't go up evenly. The rate is 3 and then 1.5, so it isn't linear.
+
+Always divide the change in y by the change in x.
+
 ## Try it yourself
 
 1. Which one is a function: (1, 4), (2, 4), (3, 5) or (1, 4), (1, 6), (2, 7)?

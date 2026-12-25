@@ -14,7 +14,7 @@ These are **rigid motions**. Lengths don't change, angles don't change, and para
 
 To describe a move properly, say enough that someone on the phone could do it. "Turn it" isn't enough. Around which point? How far? Which way?
 
-On a grid, each move becomes a small rule for the coordinates. Sliding 5 left and 3 up turns (x, y) into (x − 5, y + 3). Flipping over the x-axis changes the sign of y. Flipping over the y-axis changes the sign of x. A quarter turn counterclockwise around the center turns (x, y) into (−y, x): the numbers swap places, and one changes sign.
+On a grid, each move becomes a small rule for the coordinates. Sliding 5 left and 3 up turns (x, y) into (x − 5, y + 3). Flipping over the x-axis changes the sign of y. Flipping over the y-axis changes the sign of x. A quarter turn counterclockwise around the center turns (x, y) into (−y, x): the numbers swap places, and one changes sign. A quarter turn clockwise gives (y, −x). A half turn, either way, changes both signs and swaps nothing: (−x, −y).
 
 Now the point of it all. Two shapes are **congruent** if some set of slides, flips and turns puts one exactly on top of the other. That's a better test than "they look the same". You don't have to trust your eyes, because you can name the moves.
 
@@ -49,6 +49,18 @@ The last idea breaks the pattern on purpose. A **dilation** enlarges or shrinks.
 - **Changing x when they flip over the x-axis.** The name practically tells them to. Fold the paper along the x-axis and watch: points go up and down, so it's y that changes.
 - **Taking "same area" as proof.** A 2 by 6 rectangle and a 3 by 4 rectangle both cover 12 squares. Cut them out and try to stack them.
 - **Adding the scale factor.** "Enlarge by 2" sounds like "2 more". Adding moves the shape and leaves it the same size. Multiplying makes it grow.
+
+## When your child does it another way
+
+There is almost always more than one way to move a figure onto its match, so your child's list of moves may not be yours.
+
+- **Right: two flips instead of a turn.** Flipping over the x-axis and then the y-axis lands exactly where a half turn does: (x, y) goes to (−x, −y).
+- **Right: turning the long way.** A quarter turn clockwise is the same as three quarter turns counterclockwise. Both send (x, y) to (y, −x).
+- **Right: tracing paper.** If the tracing lands on top without stretching, the shapes are congruent.
+- **Not always right: doing the moves in another order.** Slide (1, 2) right 3 and flip it over the y-axis, and it lands on (−4, 2). Flip first and then slide, and it lands on (2, 2).
+- **Not right: swapping the numbers with no sign change.** (x, y) to (y, x) is a flip over a slanted line, not a quarter turn.
+
+To judge a list of moves, follow every corner through it. If each one lands on its match, the list is right.
 
 ## Try it yourself
 

@@ -47,6 +47,16 @@ Think out loud: "Least means farthest left. Negatives come first, and the one fa
 - **Putting −1 1/4 between −1 and 0.** They find −1 and move on in the usual direction, to the right. Have them count aloud from zero: "one below, and then a quarter *more* below."
 - **"Absolute value means change the sign."** It works for −6, so it looks like the rule. Try |7|. The distance from 0 to 7 is 7, and nothing changes.
 
+## When your child does it another way
+
+- **Right: sorting the negatives by size, then turning the list around.** For −2, −4.5 and −0.5, the sizes in order are 0.5, 2 and 4.5. For negatives the largest size comes first: −4.5, −2, −0.5.
+- **Right: writing a comparison the other way round.** −7 < −3 and −3 > −7 say the same thing.
+- **Right: changing the form.** To compare −3/4 and −0.7, make them −0.75 and −0.70. −0.75 is farther below zero, so it is less.
+- **Right, but ask why: "Just drop the minus sign" for absolute value.** It gives |−6| = 6. Make sure your child can also say what it means: −6 is 6 steps from zero.
+- **Not right: comparing the sizes and stopping there.** "4.5 is the biggest, so −4.5 is the greatest."
+
+The number line, or a thermometer standing upright, settles every case. Farther right, or higher up, is greater.
+
 ## Try it yourself
 
 1. What is −(−9)?

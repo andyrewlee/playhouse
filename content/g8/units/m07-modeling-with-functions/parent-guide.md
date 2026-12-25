@@ -47,6 +47,18 @@ The second part of the unit has no formulas at all. Your child reads the *shape*
 - **Drawing the scenery.** For "I walked over a hill", they draw a hill. It's the natural thing to draw. Ask "What does the side of your graph measure?"
 - **Thinking high means fast.** On most scoreboards, higher is more. But a high, flat line means nothing's happening. Speed is in the steepness.
 
+## When your child does it another way
+
+For the repair bills, $115 for 2 hours and $220 for 5:
+
+- **Right: two equations.** 5r + f = 220 and 2r + f = 115. Subtract and 3r = 105, so r = 35.
+- **Right: stepping back in a table.** 2 hours is $115, 1 hour is $80, 0 hours is $45.
+- **Right: a different unit, if they say so.** If x counts *half* hours, the model is y = 17.5x + 45. It gives the same bills.
+- **Right: writing the start first.** y = 45 + 35x.
+- **Not right: averaging the cost per hour of each bill.** 115 ÷ 2 and 220 ÷ 5 both have the fee mixed in. Test it: no single hourly price gives both bills.
+
+Sketched graphs needn't match yours either. The heights and lengths can differ. Look for the right pieces in the right order: rising, flat or falling, and steeper where it's faster. A model is right when it gives back every fact in the story.
+
 ## Try it yourself
 
 1. A candle is 22 cm tall after 1 hour and 16 cm after 3 hours. How fast does it burn, and how tall was it at the start?

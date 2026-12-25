@@ -58,6 +58,17 @@ A last point: answers come in two forms. "36π" is **exact**. "About 113" is rou
 - **Reading r² as r × 2.** With a radius of 2 it even gives the right answer, so the mistake can hide. Try it with 5: 25 or 10?
 - **Taking the slant for the height.** It's the part of a cone you can actually measure. But the height goes straight down the middle, inside. Stand a ruler next to a party hat to see the difference.
 
+## When your child does it another way
+
+- **Right: slightly different decimals.** For the ball that holds 36π, 3.14 gives 113.04 and the π key gives about 113.10. 36π is the exact answer.
+- **Right: the ball from its can.** Two thirds of 54π is 36π.
+- **Right: dividing by 3 at any point in a cone problem,** as long as it's done once.
+- **Right: 4 × 27 ÷ 3 for the ball.** That avoids multiplying by 4/3.
+- **Right: starting from the diameter, if they adjust.** π × 6² ÷ 4 × 6 is also 54π, because the diameter squared is four times the radius squared.
+- **Not right: cubing the 4/3 as well.** (4/3 × 3)³ = 64. The ball can't hold more than its can, which holds 54π. Cube only the radius.
+
+Picture the can around any cone or ball. The cone must come to a third of it, and the ball to two thirds.
+
 ## Try it yourself
 
 1. A cylinder is 10 cm across and 4 cm tall. What's its exact volume?

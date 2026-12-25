@@ -53,6 +53,16 @@ And equations like this answer real questions: when will two plans cost the same
 - **Clearing only the fractions.** The whole numbers look fine as they are, so they get left out. But if you make six copies of one part, you must make six copies of all of it.
 - **Thinking 5 = 9 means they've slipped up.** For years, a strange ending has meant a mistake. Check the work once. If it holds, the answer is "no solution".
 
+## When your child does it another way
+
+- **Right: moving the letters to the other side.** From 4x + 3 = 2x + 11, take away 4x: 3 = −2x + 11. Then −8 = −2x, and x = 4 again.
+- **Right: dividing before opening the parentheses.** For 3(x + 2) = 21, divide both sides by 3 to get x + 2 = 7.
+- **Right: a bigger number to clear fractions.** In the halves and thirds example, multiplying by 12 instead of 6 gives 6x + 12 = 4x + 36, and x is still 12.
+- **Right, but ask why: "Move it across and change the sign."** You may have learned it that way. It's short for subtracting the same thing from both sides.
+- **Not right: dividing both sides by x.** 5x = 3x turns into 5 = 3, which looks like "no solution". But x = 0 works. Subtract 3x instead: 2x = 0.
+
+You don't need to follow every line to know whether the answer is right. Put it into the *original* equation and work out each side.
+
 ## Try it yourself
 
 1. Solve 6x − 5 = 2x + 11.

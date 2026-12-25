@@ -43,6 +43,16 @@ Think out loud: "It's a rectangle. The missing corner is below (−5, 4), so x i
 - **Subtracting across zero.** From −3 to 5, they do 5 − 3 = 2. Finding a difference has always meant subtracting. Walk it: 3 steps to zero, then 5 more. That's 8.
 - **Going up or down first.** Many children draw the way they climb stairs. Say "across, then up or down" each time, with a finger on the x-axis to start.
 
+## When your child does it another way
+
+- **Right: counting squares** to find a distance. It's slower, and it's a perfect check when the points are on grid lines.
+- **Right: adding the two absolute values.** From −4 to 3 is |−4| + |3| = 4 + 3 = 7. That works when the points are on opposite sides of the axis.
+- **Right: finding a missing corner by matching.** In a rectangle whose sides follow the grid lines, each x appears twice and so does each y. The garden has −5, 2, 2 for x and 4, 4, −3 for y, so the last corner is (−5, −3). This doesn't work for a tilted rectangle.
+- **Right: reflecting over the two axes in either order.** (4, −2) ends at (−4, 2) both ways.
+- **Not right: subtracting the sizes across zero.** "From −5 to 2 is 5 − 2 = 3."
+
+If two methods disagree, count the squares. The grid is always right.
+
 ## Try it yourself
 
 1. Which quadrant is (6, −1) in?

@@ -33,6 +33,7 @@ Think out loud: "First, how many results are there in all? 6 on the first and 6 
 - **outcome**: one possible result
 - **event**: the result or group of results you care about, such as "an even number"
 - **sample space**: the list of every possible outcome
+- **tree diagram**: a drawing that branches once for each part, so every path from start to end is one outcome
 - **theoretical probability**: found by reasoning about equally likely outcomes
 - **relative frequency**: how often something happened, divided by the number of tries
 - **probability model**: every outcome listed with its chance; the chances add to 1
@@ -45,6 +46,16 @@ Think out loud: "First, how many results are there in all? 6 on the first and 6 
 - **Counting results that aren't equally likely.** Two dice can make 11 different sums, so 1/11 each seems fair. Roll 36 times and tally: 7 keeps turning up and 12 hardly does.
 - **Trusting a tiny experiment.** Seven heads in ten flips looks like proof of a trick coin. It happens with fair coins all the time. Flip ten more, then ten more, and watch.
 - **Hearing "unlikely" as "never", and "likely" as "definitely".** We want forecasts to be yes or no. Pull from a bag with one blue block in ten, putting the block back each time, until the blue one shows up.
+
+## When your child does it another way
+
+- **Right: a list, a table or a tree.** Any of them will do, as long as every outcome is there once.
+- **Right: counting what you *don't* want.** For at least one head in two flips, only TT fails. That's 1 out of 4, so the answer is 1 − 1/4 = 3/4.
+- **Right: multiplying the chances.** Heads and a number greater than 4 is 1/2 × 2/6 = 1/6. This works when one part has no effect on the other, as with a coin and a number cube.
+- **Right: 3/36, 1/12 or about 8%.** They are one answer in three forms.
+- **Not right: adding the chances.** 1/2 + 2/6 = 5/6. Asking for *both* things to happen can't be more likely than asking for one of them.
+
+If two methods disagree, list the outcomes and count. For small problems, the full list always settles it. And no answer can be more than 1.
 
 ## Try it yourself
 

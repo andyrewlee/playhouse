@@ -47,6 +47,17 @@ Think out loud: "How many batches is 12 blue? 3 goes into 12 four times, so four
 - **Dividing the wrong way round.** 6 juice boxes for $3 turns into "$2 each". Both divisions give a real answer, but to different questions. Write the units first: dollars ÷ boxes gives 50 cents.
 - **Losing the order.** A question asks for girls to boys, and the story mentions boys first. Have them write the words above the numbers before anything else.
 
+## When your child does it another way
+
+There is more than one good road through these problems. Take the mural: 3 cans of blue for every 5 of white, and you have 12 blue.
+
+- **Right: finding the amount for one first.** 5 ÷ 3 is 1 2/3 cans of white per can of blue, and 12 × 1 2/3 = 20.
+- **Right: adding whole batches.** 3 and 5, 6 and 10, 9 and 15, 12 and 20. Adding is fine when a whole batch is added each time.
+- **Right: comparing the other way round.** For the cocoa, 5 ÷ 2 is 2.5 cups of milk per spoon, and 8 ÷ 3 is about 2.7. Less milk per spoon means stronger, so the first one wins again.
+- **Not right: comparing by subtracting.** "5 − 2 is 3 and 8 − 3 is 5, so the first is stronger." The answer happens to be right, but the reason isn't. Test it on 2:5 and 4:10. They taste the same, yet the differences are 3 and 6.
+
+When you aren't sure about a method, try it on a problem whose answer you already know.
+
 ## Try it yourself
 
 1. A shelter has 14 dogs and 10 cats. What is the ratio of cats to dogs?

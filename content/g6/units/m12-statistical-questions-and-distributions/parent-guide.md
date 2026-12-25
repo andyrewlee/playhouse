@@ -56,6 +56,16 @@ Think out loud: "Mean first. 3 + 13 + 2 + 4 + 3 = 25. Shared among 5 friends, th
 - **Naming the skew by the pile.** The big stack of dots catches the eye, so if it's on the left they say "skewed left". Put a finger on the long thin tail and name *that* side.
 - **Thinking any hard question is statistical.** "How tall is the tallest mountain?" is hard, but it has one answer you can look up. Ask "Would different people or days give different answers?"
 
+## When your child does it another way
+
+- **Right: leveling instead of dividing.** For 4, 4, 5, 6 and 6, move 1 from each 6 to each 4. Now all five are 5, so the mean is 5.
+- **Right: crossing off from both ends** to find the median, one from each side until the middle is left. The list must be in order first.
+- **Right: a dot plot with a longer or shorter number line.** What matters is equal steps and one dot for each value.
+- **Not right: leaving out a zero.** For 0, 4 and 8, they do 12 ÷ 2 = 6. A zero is still a value. It is 12 ÷ 3 = 4.
+- **Not right: picking one of two middle numbers.** For 3, 7, 8 and 10, the median is halfway between 7 and 8, so 7.5.
+
+A quick check on any mean or median: it can never be below the least value or above the greatest. And when the list is in order, as many values should sit below the median as above it.
+
 ## Try it yourself
 
 1. Which is a statistical question: "How many legs does our dog have?" or "How long do dogs in our neighborhood sleep?"

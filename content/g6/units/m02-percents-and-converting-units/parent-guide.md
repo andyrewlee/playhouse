@@ -47,6 +47,22 @@ Think out loud: "10% of 60 is 6. So 30% is 18. 5% is half of 10%, so 3. Together
 - **Finding a part when the whole is missing.** They've just practiced multiplying by the percent, so they do it again. Ask "Should the answer be more or less than the number you have?"
 - **"There are 3 square feet in a square yard."** There are 3 feet in a yard, so it sounds right. Draw it: 3 rows of 3 make 9.
 
+## When your child does it another way
+
+Percents have many right roads. For 35% of 60, all of these give 21:
+
+- **Right: multiplying by the decimal.** 0.35 × 60.
+- **Right: using a fraction.** 35% is 7/20. One twentieth of 60 is 3, and 7 × 3 = 21.
+- **Right: swapping the numbers.** 35% of 60 is the same as 60% of 35. Both are 35 × 60 ÷ 100.
+
+Two more you may see:
+
+- **Right: going straight to the sale price.** At 30% off, 70% is left to pay, so an $80 item costs 0.70 × 80 = $56.
+- **Right: dividing to find the whole.** 18 is 40% of a number, so the number is 18 ÷ 0.40 = 45.
+- **Not right: adding up percents of different amounts.** 10% off and then another 10% off is not 20% off. From $100 you go to $90, and then to $81, because the second 10% is taken from 90.
+
+To test any answer, put it back in the story: is 40% of 45 really 18?
+
 ## Try it yourself
 
 1. Write 3/20 as a percent.

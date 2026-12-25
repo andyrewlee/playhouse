@@ -8,7 +8,7 @@ Suppose tickets cost $12 and there's a $5 booking fee. For 2 tickets you pay 12 
 
 Algebra has its own grammar. The pieces joined by plus and minus signs are **terms**. The number in front of a letter is its **coefficient**. A plain number is a **constant**.
 
-Before letters, the unit deals with **exponents**. 3⁴ means 3 × 3 × 3 × 3, which is 81. The small number counts how many 3s are multiplied. An exponent holds tightly to the number right beside it, so in 5 × 2² you square the 2 first and get 20. If you want to square the 5 as well, you need parentheses: (5 × 2)² = 100. In the order of operations, exponents come just after grouping symbols.
+Before letters, the unit deals with **exponents**. 3⁴ means 3 × 3 × 3 × 3, which is 81. The small number counts how many 3s are multiplied. An exponent holds tightly to the number right beside it, so in 5 × 2² you square the 2 first and get 20. If you want to square the 5 as well, you need parentheses: (5 × 2)² = 100. The full order of operations is: what's inside parentheses first, then exponents, then multiplying and dividing from left to right, and last adding and subtracting from left to right.
 
 The last idea is that two expressions can look different and always agree. 3(2 + x) and 6 + 3x are **equivalent**. Whatever number is in the box, they match. You can show it by picturing 3 bags, each holding 2 apples and one mystery box: 6 apples and 3 boxes altogether.
 
@@ -43,6 +43,17 @@ Think out loud: "Twice a number is 2n. 3 less than *that* means I take 3 away fr
 - **"3⁴ is 12."** Two numbers close together usually mean multiply. Have them write out all four 3s.
 - **Putting 5 into 3x and getting 35.** The digits simply slide in side by side. Ask them to write parentheses every time: 3(5).
 - **Writing "subtract y from 5" as y − 5.** That's the order they hear it. Try it with real numbers: subtract 2 from 5. You begin with the 5.
+
+## When your child does it another way
+
+Two answers can look different and both be right. That is what *equivalent* means.
+
+- **Right: writing it all out.** 3(x + 4) + 2x is x + 4 + x + 4 + x + 4 + x + x. That's five x's and 12: 5x + 12.
+- **Right: another order.** 12 + 5x is the same as 5x + 12.
+- **True, but not finished:** 12x + 18 = 3(4x + 6). If the question asks for the greatest common factor, the answer is 6(2x + 3).
+- **Not right: 3 − 2n for "3 less than twice a number".** Order matters when you subtract. If n is 10, 2n − 3 is 17, but 3 − 2n is below zero.
+
+To compare your child's answer with the one on the page, put the same number into both. If they come out different, they aren't equivalent. If they match, try one or two more numbers, because a single match can be luck: 2x and x² are both 4 when x is 2, but when x is 3 they are 6 and 9.
 
 ## Try it yourself
 

@@ -47,6 +47,13 @@ Think out loud: "Eight values, already in order. The middle falls between 7 and 
 - **Reading a histogram bar as one value.** A bar of height 6 looks like "6". It means six values landed in that stretch. Ask "Six *what*?"
 - **Always choosing the median to be safe.** After seeing an outlier wreck the mean, they stop trusting it. But for an even set of scores, or for splitting a bill, the mean is the right tool. Ask what the question needs.
 
+## When your child does it another way
+
+- **Right somewhere else: different quartiles.** For 1, 2, 4, 5, 8, 9, 11 we leave the median, 5, out of both halves, so Q1 is 2 and Q3 is 9. Some books and most spreadsheets keep it in, and get 3 and 8.5. Neither is a mistake. It's a choice, and these lessons always leave the median out.
+- **Right: a histogram with other intervals.** Groups of 5 instead of 10 will give a different-looking picture of the same data. It's fine as long as every interval is the same width and none overlap.
+- **Right: checking a MAD by balancing.** For 3, 5, 8, 12 the mean is 7. The distances below it are 4 + 2 = 6, and those above are 1 + 5 = 6. The two sides must match. If they don't, the mean is wrong.
+- **Not right: leaving out a distance of 0.** For 6, 8 and 10, the distances from 8 are 2, 0 and 2. The MAD is 4 ÷ 3, not 4 ÷ 2, because there are three values.
+
 ## Try it yourself
 
 1. A histogram has bars for 10 to 19 and 20 to 29. Where does 20 go?

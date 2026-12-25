@@ -28,6 +28,10 @@ Think out loud: "20% off means 80% is left. 50 × 0.80 = 40. Now 10% off *that*,
 
 "Let me check forward. 25% of 60 is 15, and 60 − 15 = 45. Yes. If I had just added 25% to $45, I'd have got $56.25, and 25% off that isn't $45."
 
+**You save $400 at 3% simple interest a year. How much interest do you earn in 2 1/2 years?**
+
+"3% of 400 is 12, so that's $12 for one year. Two and a half years: 12 × 2.5 = 30. I earn $30, and I have $430 altogether. As one line, it's 400 × 0.03 × 2.5."
+
 ## Words you'll hear
 
 - **whole**: the amount that counts as 100%
@@ -45,6 +49,17 @@ Think out loud: "20% off means 80% is left. 50 × 0.80 = 40. Now 10% off *that*,
 - **Undoing a discount by adding the percent back.** "Take off 25%" and "add 25%" sound like opposites. But the 25% was taken from the old, larger price. Have your child test the answer by working forward.
 - **Giving the discount instead of the price.** They do the multiplication and stop, because the hard part feels finished. Ask "Is that what you save or what you pay?"
 - **Slipping on small percents.** 0.5% looks like 0.5, which is really half of something. Start from 1%: for 400, that's 4, so half a percent is 2.
+
+## When your child does it another way
+
+- **Right: two steps instead of one.** 8% of $40 is $3.20, and 40 + 3.20 = $43.20. That is the same as 40 × 1.08.
+- **Right: working back through an easy piece.** If $45 is 75% of the price, then 25% is 15, and 100% is 4 × 15 = $60.
+- **Right: a percent change by dividing.** 50 ÷ 40 = 1.25, so the price went up 25%.
+- **Right: combining two discounts by multiplying.** 0.80 × 0.90 = 0.72, so you pay 72%. The order of the discounts makes no difference.
+- **Not right: adding the discounts.** 20% and 10% off is not 30% off, because the second one is taken from a smaller price.
+- **Not right: adding 25% back** to undo 25% off.
+
+To judge a method you don't recognize, take its answer and run the story forward from the start. $60 with 25% taken off is $45, so $60 is right.
 
 ## Try it yourself
 

@@ -45,6 +45,18 @@ That's all y = mx + b says: start at b, and climb m for each step.
 - **Trusting how steep it looks.** Eyes are usually reliable. But stretch the numbers on one axis, and a slow line looks fast. Read the scales first, then compare the rates.
 - **Swapping m and b.** They're two plain numbers in one short equation. Tie them to a story: which one is there at the start, and which one gets added with each step?
 
+## When your child does it another way
+
+For the line through (2, 7) and (6, 15):
+
+- **Right: subtracting the other way round, in both places.** (7 − 15) ÷ (2 − 6) = −8 ÷ −4 = 2.
+- **Right: finding b by solving.** Put a point into y = 2x + b: 7 = 4 + b, so b = 3.
+- **Right: y − 7 = 2(x − 2).** Some books teach this form, which uses the slope and any point. Multiply it out and you get y = 2x + 3.
+- **Right: 3 + 2x.** The order doesn't matter, as long as the 2 is the number with the x.
+- **Not right: switching the order halfway.** (15 − 7) ÷ (2 − 6) = −2. The line climbs from left to right, so its slope can't be negative.
+
+Whatever the method, test the equation with *both* points. If both fit, it's the right line, because only one straight line goes through two points.
+
 ## Try it yourself
 
 1. Find the slope of the line through (1, 9) and (4, 3).

@@ -43,6 +43,17 @@ Last comes **scientific notation**, which is made for enormous and tiny numbers.
 - **Multiplying the bases as well.** 3² × 3⁴ becomes 9⁶. It looks like a multiplication, so everything gets multiplied. Write out the 3s. There are six of them, and they're still 3s.
 - **Adding exponents in an addition problem.** The rule about adding exponents is for *multiplying*. Ask them to write both numbers out in full and see.
 
+## When your child does it another way
+
+- **Right: working out the numbers.** 2³ × 2² = 8 × 4 = 32. If the question wants a power, 32 is 2⁵.
+- **Right: another form.** 6⁻³, 1/6³ and 1/216 are the same number. So are 2⁶, 4³ and 8², which are all 64.
+- **Right: matching to the bigger power when adding.** 5 × 10³ is 0.5 × 10⁴, so 6 × 10⁴ + 5 × 10³ = 6.5 × 10⁴.
+- **True, but not finished:** 12 × 10⁸. The amount is right, but the front number in scientific notation must be less than 10, so it becomes 1.2 × 10⁹.
+- **Not right: raising only the power of 10.** (2 × 10³)² isn't 2 × 10⁶. It's 2,000 × 2,000 = 4,000,000, which is 4 × 10⁶. The 2 is squared as well.
+- **Watch the parentheses.** (−3)² is 9, but −3² means "the opposite of 3²", which is −9.
+
+Any rule can be tested with small numbers written out in full.
+
 ## Try it yourself
 
 1. What is 2³ × 2², as a power and as a plain number?

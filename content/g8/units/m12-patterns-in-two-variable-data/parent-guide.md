@@ -46,6 +46,14 @@ And whichever kind you have, remember the ice cream. **Two things going together
 - **Comparing raw counts.** 30 is bigger than 14, and that's true. Make "Out of how many?" the family's favorite question.
 - **Jumping from "together" to "because".** Our minds love causes. Ask "Could something else explain both?" and see who thinks of one first.
 
+## When your child does it another way
+
+- **Right: a different line of fit.** Two people will draw slightly different lines and get different equations. y = −3x + 105 and y = −2.8x + 103 both predict 75 cups at 10 degrees. A line is good if the dots are close to it, with some above and some below all the way along.
+- **Right: comparing with fractions, decimals or percents.** 3/5, 0.6 and 60% are the same.
+- **Right number, different question: percents taken the other way.** 60% of the dog owners walk daily. Of the 44 people who walk daily, 30 have dogs, which is about 68%. Both are true. Check which group the question starts with: "Of the dog owners..." or "Of the walkers..."
+- **Not right: forcing the line through (0, 0),** or through the first and last dots. The line should follow the whole band, and it starts wherever that takes it.
+- **Not right: treating a prediction as a promise.** "It will be 75 cups." Say "about 75".
+
 ## Try it yourself
 
 1. As cars get older, their prices tend to drop. Is that a positive or a negative association?

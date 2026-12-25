@@ -56,6 +56,18 @@ Must two lines cross? Not always. If they're parallel, they never meet, so there
 - **Checking only one equation.** The answer fits the one they just used, so it seems right. Draw two boxes to tick, one for each equation.
 - **Mixing up the two kinds of facts.** In a coin problem, they set the *number* of coins equal to the *value* in cents. Label each equation "how many" or "how much" before writing it.
 
+## When your child does it another way
+
+Graphing, substitution and elimination all lead to the same pair, so your child may use any of them unless the question names one. For the snack bar:
+
+- **Right: substitution instead.** The second order gives j = 15 − 2s. Put that into the first: 2s + 3(15 − 2s) = 21, so 45 − 4s = 21 and s = 6.
+- **Right: multiplying by a negative and adding.** Doubling an equation and subtracting is the same as multiplying it by −2 and adding.
+- **Right: finding the second letter first.**
+- **Right: careful guessing,** if the pair fits both equations. It gets slow when the answers aren't whole numbers.
+- **Not right: subtracting only part of an equation.** From x + y = 12, take away x − y = 2. The y's give y − (−y) = 2y, not 0. So 2y = 10 and y = 5.
+
+The check is the same for every method: put the pair into both of the *original* equations.
+
 ## Try it yourself
 
 1. Is (2, 5) a solution of y = 2x + 1 and x + y = 8?

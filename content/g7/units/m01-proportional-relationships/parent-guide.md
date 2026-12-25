@@ -55,6 +55,18 @@ Think out loud: "I want inches for one whole hour. An hour is longer than half a
 - **Dividing the wrong way around.** Both divisions give a real answer: 3 dollars per pound, or 1/3 pound per dollar. Have your child write the units before the numbers, such as "dollars ÷ pounds".
 - **Multiplying two fractions when they should divide.** With whole numbers, dividing makes things smaller, so an answer that grows looks wrong. Ask "Bigger or smaller?" before any calculating.
 
+## When your child does it another way
+
+Take the table where 2 goes with 7, and find what goes with 6.
+
+- **Right: using k.** 7 ÷ 2 = 3.5, and 3.5 × 6 = 21.
+- **Right: scaling.** 6 is 3 times 2, so the answer is 3 × 7 = 21.
+- **Right: cross-multiplying**, which you may have learned at school. From 2/7 = 6/y you get 2 × y = 42, so y = 21. It works, but ask your child what the answer means, because the steps hide it.
+- **Right, but a different question: dividing x by y.** For the grapes that gives 1/3, which is pounds per dollar. The units tell you which one was asked for.
+- **Not right: adding.** "2 to 7 is 5 more, so 6 goes with 11." Test it on a pair you know: 4 would go with 9, but the table says 14.
+
+For the mowing problem, your child might say "6 times as long is 5 hours, and that's 15 acres, so 3 acres an hour." That's right too, and it avoids dividing by a fraction.
+
 ## Try it yourself
 
 1. A hose fills 3/4 of a bucket in 1/3 minute. How many buckets does it fill per minute?

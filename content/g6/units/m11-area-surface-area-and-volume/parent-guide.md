@@ -44,6 +44,18 @@ Think out loud: "Two pieces. The rectangle is 6 × 4 = 24. The triangle sits on 
 - **Forgetting the half for a triangle.** Base times height worked yesterday. Ask "What shape would two of these make?"
 - **Calling a half-inch cube half a cubic inch.** Half the edge sounds like half the size. Stack 8 small blocks into one bigger cube and look.
 
+## When your child does it another way
+
+Area problems can be cut up in many ways, and any fair cut gives the same total.
+
+- **Right: any order for a triangle.** Half of the base times the height, the base times half of the height, or base × height and then half. Only one half, though.
+- **Right: a trapezoid as two triangles.** With parallel sides of 5 and 9 and a height of 6, cut from corner to corner: 1/2 × 5 × 6 = 15 and 1/2 × 9 × 6 = 27, which makes 42.
+- **Right: a trapezoid from its average width.** Halfway between 5 and 9 is 7, and 7 × 6 = 42.
+- **Right: doubling at the end for a box.** 15 + 10 + 6 = 31 for one of each face, and 31 × 2 = 62.
+- **Not right: stopping at 31.** That is one of each pair of faces. Turn a real box over and touch all six.
+
+To check any cut, ask two things. Do the pieces cover the whole shape? Is any part counted twice?
+
 ## Try it yourself
 
 1. A parallelogram has a base of 8, a height of 5 and a slanted side of 6. What is its area?

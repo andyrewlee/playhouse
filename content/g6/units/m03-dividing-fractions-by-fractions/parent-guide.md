@@ -51,6 +51,17 @@ Notice what the leftover is called. One twelfth of a cup remains, but the questi
 - **Naming the leftover by the wrong whole.** 2 ÷ (3/4) leaves 1/2 a cup, so they say 2 1/2. But half a cup is two thirds of a scoop. The answer is 2 2/3. Ask "1/2 of what?"
 - **Putting the numbers in the order of the story.** Sometimes the size of the scoop is mentioned first. Ask "What's the total amount I'm splitting up?" That goes first.
 
+## When your child does it another way
+
+Flipping and multiplying is one way, not the only one.
+
+- **Right: cutting both into the same size pieces.** 5/6 ÷ 1/4 is 10/12 ÷ 3/12, and that is just 10 ÷ 3 = 3 1/3. No flipping needed.
+- **Right: making the divisor whole.** For 3 ÷ 3/4, multiply both numbers by 4. That gives 12 ÷ 3 = 4.
+- **Right: dividing straight across.** 8/15 ÷ 2/3 is (8 ÷ 2)/(15 ÷ 3) = 4/5. It looks like a mistake, but it always works. It only gets messy when the numbers don't divide evenly.
+- **Not right: flipping the first fraction.** 5/6 ÷ 1/4 becomes 6/5 × 1/4 = 3/10.
+
+The test is the same for every method: multiply the answer by the number you divided by. You should get back what you started with. 3 1/3 × 1/4 = 5/6, so that one is right. 3/10 × 1/4 is only 3/40.
+
 ## Try it yourself
 
 1. What is 4 ÷ (2/3)? Picture it before you calculate.

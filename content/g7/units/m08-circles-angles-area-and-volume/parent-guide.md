@@ -24,6 +24,10 @@ Think out loud: "8 is the distance across, so the diameter is 8 and the radius i
 
 "The end is a triangle, which is half of a 4 by 3 rectangle: half of 12 is 6 square feet. That shape runs 7 feet back: 6 × 7 = 42 *cubic* feet."
 
+**Two straight lines cross. One angle is (2x + 10)° and the angle across from it is 70°. What is x, and how big is the angle beside them?**
+
+"Across from each other means equal: 2x + 10 = 70. So 2x = 60 and x = 30. The angle beside a 70° angle finishes a straight line: 180 − 70 = 110°."
+
 ## Words you'll hear
 
 - **radius** and **diameter**: center to rim, and all the way across through the center
@@ -41,6 +45,21 @@ Think out loud: "8 is the distance across, so the diameter is 8 and the radius i
 - **Using the diameter in the area formula.** Rulers and pizza menus give the distance across, so that number is right there. Have your child write "r = ___" before anything else.
 - **Reading r² as r × 2.** The little 2 looks like "times two". For a radius of 4, r² is 4 × 4 = 16, not 8. Draw the square and count.
 - **Stopping at x in an angle problem.** Solving the equation feels like the finish line. But x may be only part of the label. If the angle is 2x + 10, put x back in to find it.
+
+## When your child does it another way
+
+For the round garden, 8 meters across:
+
+- **Right: C = 2πr instead of πd.** 2 × 3.14 × 4 is also 25.12.
+- **Right: another value for π.** With 3.14 the area is 50.24. With the π key it is about 50.27, and with 22/7 it's about 50.29. All three are the same garden, rounded differently.
+- **Not right: squaring the 3.14 as well.** (3.14 × 4)² is about 158. Only the radius is squared. You can see it's too much, because the garden fits inside an 8 by 8 square, which covers 64.
+
+For angles and solids:
+
+- **Right: an angle with no equation.** 180 − 60 = 120, and 120 ÷ 3 = 40. That is the same undoing.
+- **Right: surface area face by face, or in one strip.** For the 6 by 3 by 2 box, the strip around the sides is 18 long and 2 high, so 36. The top and bottom add 18 each. That makes 72 both ways.
+
+Asking "Going around, covering or filling?" tells you whether the units should be plain, square or cubic.
 
 ## Try it yourself
 
