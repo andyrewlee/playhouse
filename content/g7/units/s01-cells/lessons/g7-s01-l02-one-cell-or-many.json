@@ -64,78 +64,86 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "Some living things are one cell. Some are trillions of cells. Let's think about both.", "show": [{ "text": "1 cell" }, { "text": "30 trillion cells" }] },
       {
-        "type": "sort",
-        "say": "One cell, or many cells?",
-        "bins": [{ "text": "One cell" }, { "text": "Many cells" }],
-        "items": [
-          { "text": "a yeast", "bin": 0 },
-          { "text": "an oak tree", "bin": 1 },
-          { "text": "a bacterium", "bin": 0 },
-          { "text": "a mushroom", "bin": 1 },
-          { "text": "a housefly", "bin": 1 }
-        ],
-        "hints": ["Which ones have different parts for different jobs?", "Yeast and bacteria are single cells. The others are built from many."]
-      },
-      {
         "type": "choose",
-        "say": "Bottle A has yeast, warm water and sugar. What should bottle B have, to test whether yeast needs sugar?",
-        "options": [
-          { "text": "Sugar and warm water" },
-          { "text": "Yeast, cold water and salt" },
-          { "text": "Yeast and warm water" }
-        ],
-        "answer": 2,
-        "hints": ["How many things should be different between A and B?", "Keep everything the same except the sugar."]
-      },
-      {
-        "type": "choose",
-        "say": "Why does the balloon on the sugar bottle fill up?",
-        "options": [
-          { "text": "The yeast uses the sugar and gives off carbon dioxide" },
-          { "text": "Warm water always blows up balloons" },
-          { "text": "Sugar turns into air when it gets wet" }
-        ],
-        "answer": 0,
-        "hints": ["What was in the bottle that could feed?", "The bottle with no sugar had warm water too, and its balloon stayed nearly flat."]
-      },
-      {
-        "type": "choose",
-        "say": "Why can't one of your muscle cells live alone in a pond, when a yeast cell can?",
-        "options": [
-          { "text": "Muscle cells aren't really alive" },
-          { "text": "A muscle cell does one job and relies on other cells for the rest" },
-          { "text": "Muscle cells are too heavy" }
-        ],
+        "say": "Bottle A has yeast, warm water and sugar. Its balloon fills. Which second bottle shows that the yeast makes the gas from the sugar?",
+        "options": [{"text": "Yeast, cold water and salt"}, {"text": "Yeast and warm water, with no sugar"}, {"text": "Yeast, warm water and twice the sugar"}, {"text": "Nothing at all"}],
         "answer": 1,
-        "hints": ["Who brings the muscle cell its food?", "It is specialized, like a baker in a city who needs farmers and builders."]
+        "hints": [
+          "What do you want to be the only difference?",
+          "In which bottle can yeast do everything except feed?"
+        ]
       },
       {
         "type": "choose",
-        "say": "A cell grows to twice as wide. What is its problem?",
-        "options": [
-          { "text": "It has too much surface" },
-          { "text": "It has no problem, bigger is always better" },
-          { "text": "Its inside has grown faster than its surface, so it's harder to feed" }
-        ],
-        "answer": 2,
-        "hints": ["How does food get into a cell?", "Twice as wide means 4 times the surface but 8 times the inside."]
-      },
-      {
-        "type": "choose",
-        "say": "A living thing is one cell. Which of these is still true?",
-        "options": [
-          { "text": "It takes in food and gets rid of waste" },
-          { "text": "It is part of a bigger animal" },
-          { "text": "It has a heart, only smaller" }
-        ],
+        "say": "Neither balloon fills after an hour. What is the best next step?",
+        "options": [{"text": "Check the date on the yeast and the heat of the water, and try again."}, {"text": "Write that yeast isn't alive."}, {"text": "Write down what you had expected to see."}, {"text": "Add sugar to the second bottle too."}],
         "answer": 0,
-        "hints": ["What does every living thing have to do?", "A heart is made of many cells, so one cell can't have one."]
+        "hints": [
+          "What could stop living yeast from waking up?",
+          "Does one flat result prove that nothing can happen?"
+        ]
       },
-      { "type": "done", "say": "You know why one cell can be a whole life!", "offscreen": "Cut a slice of bread and look at the holes. Explain to someone who made them." }
+      {
+        "type": "sort",
+        "say": "Who can do it?",
+        "bins": [{"text": "A yeast cell alone"}, {"text": "One of your muscle cells alone"}, {"text": "Neither"}],
+        "items": [
+          {"text": "Live and feed in sugary water", "bin": 0},
+          {"text": "Make a whole new living thing", "bin": 0},
+          {"text": "Pull hard when a nerve signals it", "bin": 1},
+          {"text": "See a face", "bin": 2},
+          {"text": "Remember a song", "bin": 2}
+        ],
+        "hints": [
+          "Which cell does every job for itself? Which one does a single job very well?",
+          "Which of these take many cells working together?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A cube-shaped cell gets twice as wide. Its surface is 4 times as big, and its inside is 8 times as big. What is the problem?",
+        "options": [{"text": "It has too much surface to protect."}, {"text": "It becomes too light."}, {"text": "Each bit of its inside has less surface to feed it."}, {"text": "Its inside shrinks."}],
+        "answer": 2,
+        "hints": [
+          "How does food get into a cell?",
+          "Which grew more: the way in, or the part that needs feeding?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The slime mold is one cell as big as your hand. How does it keep its middle fed?",
+        "options": [{"text": "It has a tiny stomach in the middle."}, {"text": "It stays flat and thin, and its contents flow."}, {"text": "It eats only once a year."}, {"text": "Its cells take turns eating."}],
+        "answer": 1,
+        "hints": [
+          "How far is the middle of a thin sheet from its surface?",
+          "What moves back and forth through its threads?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What does a cell give up when it is part of a body?",
+        "options": [{"text": "It can't take in food any more."}, {"text": "It isn't alive any more."}, {"text": "It has no job any more."}, {"text": "It can't live on its own any more."}],
+        "answer": 3,
+        "hints": [
+          "Think of a baker in a city. What happens without farmers and builders?",
+          "Does a muscle cell still need sugar and oxygen?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A pond creature is a ball of cells. The outer cells swim, and a few inside make new balls. Neither kind lasts long alone. What is it?",
+        "options": [{"text": "One cell with many walls"}, {"text": "A crowd of single-celled living things"}, {"text": "A many-celled living thing with specialized cells"}, {"text": "Not a living thing at all"}],
+        "answer": 2,
+        "hints": [
+          "Do all of its cells do the same job?",
+          "What happens to one of its cells alone?"
+        ]
+      },
+      {"type": "done", "say": "You know why one cell can be a whole life.", "offscreen": "Cut a slice of bread and look at the holes. Explain to someone who made them."}
     ]
   }
 }

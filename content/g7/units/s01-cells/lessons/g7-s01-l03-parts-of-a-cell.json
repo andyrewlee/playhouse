@@ -68,74 +68,86 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "A cell has parts, and every part has a job. Which ones can you still name?", "show": [{ "text": "nucleus" }, { "text": "membrane" }, { "text": "mitochondria" }] },
       {
-        "type": "sort",
-        "say": "Is this part in your cells and a plant's cells, or only in a plant's?",
-        "bins": [{ "text": "Both" }, { "text": "Plant only" }],
+        "type": "place",
+        "say": "Match each cell part with its job.",
         "items": [
-          { "text": "cell membrane", "bin": 0 },
-          { "text": "chloroplasts", "bin": 1 },
-          { "text": "mitochondria", "bin": 0 },
-          { "text": "cell wall", "bin": 1 },
-          { "text": "nucleus", "bin": 0 }
+          {"text": "nucleus"},
+          {"text": "membrane"},
+          {"text": "mitochondria"},
+          {"text": "chloroplasts"}
         ],
-        "hints": ["Which parts have to do with making food from light, or with standing up stiff?", "Every cell with a nucleus needs energy, day and night. Which part does that job?"]
+        "spots": [{"text": "get energy out of sugar"}, {"text": "lets some things in and out"}, {"text": "make sugar with light"}, {"text": "keeps the DNA"}],
+        "answer": [3, 1, 0, 2],
+        "hints": [
+          "Which part is a store of instructions? Which is a choosy skin?",
+          "Two of them deal with sugar. Which one makes it, and which one uses it?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which part gets energy out of sugar so the cell can use it?",
-        "options": [{ "text": "the nucleus" }, { "text": "the cell wall" }, { "text": "the mitochondria" }],
-        "answer": 2,
-        "hints": ["Which of these is not a container or a set of instructions?", "It is the part that was probably once a bacterium."]
-      },
-      {
-        "type": "choose",
-        "say": "A potato strip sits in very salty water and goes limp. Why?",
-        "options": [
-          { "text": "Water left its cells through the membranes" },
-          { "text": "Salt melted its cell walls" },
-          { "text": "Its cells filled up with too much water" }
-        ],
+        "say": "A cell from under the skin of a white potato has a wall, a nucleus and mitochondria, but no chloroplasts. What does that tell you?",
+        "options": [{"text": "It is a plant cell that lives in the dark."}, {"text": "It is an animal cell."}, {"text": "It is dead."}, {"text": "It doesn't need energy."}],
         "answer": 0,
-        "hints": ["Did the strip get longer or shorter?", "It shrank, so it lost something. What moves easily through a membrane?"]
+        "hints": [
+          "Which of those parts does an animal cell never have?",
+          "What do chloroplasts need to do their job?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Potato roots and tubers grow in the dark. How do their cells get energy?",
-        "options": [
-          { "text": "They make sugar underground with chloroplasts" },
-          { "text": "Mitochondria break down sugar that the leaves made" },
-          { "text": "They don't need energy, because plants don't move" }
-        ],
+        "say": "A strip was 50 mm. After a night in salty water it is 46 mm. What happened?",
+        "options": [{"text": "Salt moved in and pushed the cells apart."}, {"text": "The cell walls dissolved."}, {"text": "The cells used up their sugar."}, {"text": "Water moved out of the cells through their membranes."}],
+        "answer": 3,
+        "hints": [
+          "Did the strip gain something or lose something?",
+          "What can cross a membrane easily?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You move the limp strip from salty water into plain water. What do you expect?",
+        "options": [{"text": "It gets even shorter."}, {"text": "It gets longer and firmer as water moves into the cells."}, {"text": "Nothing, because the cells are full of salt."}, {"text": "It dissolves."}],
         "answer": 1,
-        "hints": ["Can chloroplasts work with no light?", "The leaves send sugar down. Which part gets the energy out of it?"]
+        "hints": [
+          "Which side has more dissolved salt now: inside the cells or outside?",
+          "Toward which side does more water move?"
+        ]
       },
       {
         "type": "choose",
-        "say": "In a model cell, a zip bag stands for the membrane. What is the best reason?",
-        "options": [
-          { "text": "It is clear" },
-          { "text": "It holds the DNA" },
-          { "text": "It bends, and it keeps the inside in and the outside out" }
-        ],
-        "answer": 2,
-        "hints": ["What does a membrane do for a cell?", "A good model matches the job, not just the look."]
-      },
-      {
-        "type": "choose",
-        "say": "Which evidence best supports the idea that chloroplasts were once bacteria?",
-        "options": [
-          { "text": "Their DNA is more like that of some bacteria than like the plant's own" },
-          { "text": "They are green" },
-          { "text": "They are found in leaves" }
-        ],
+        "say": "In the model, you tip water out of the small bag, and the box feels soft. Which part of a real plant does this show?",
+        "options": [{"text": "The vacuole losing water, so nothing presses on the wall"}, {"text": "The nucleus shrinking"}, {"text": "The wall melting"}, {"text": "The mitochondria stopping"}],
         "answer": 0,
-        "hints": ["Which one would be surprising if chloroplasts had always been plant parts?", "Reading DNA was the test that the idea could have failed."]
+        "hints": [
+          "What does the small bag stand for?",
+          "What makes a crisp plant crisp: the box, the water or both?"
+        ]
       },
-      { "type": "done", "say": "You can take a cell apart and say what every piece is for!", "offscreen": "Salt a few slices of cucumber and wait ten minutes. Explain the puddle." }
+      {
+        "type": "choose",
+        "say": "What finding best supported the idea that chloroplasts were once free-living bacteria?",
+        "options": [{"text": "They are small and round."}, {"text": "They are found in green parts of plants."}, {"text": "Their DNA is more like that of some bacteria than like the plant's own."}, {"text": "They need light."}],
+        "answer": 2,
+        "hints": [
+          "Which finding could have come out the other way?",
+          "What would you expect if they had always been a plant part?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "It is midnight. How does a leaf cell get its energy?",
+        "options": [{"text": "It doesn't need any until morning."}, {"text": "Its mitochondria use sugar made in the day."}, {"text": "Its chloroplasts work from moonlight."}, {"text": "It takes heat from the air."}],
+        "answer": 1,
+        "hints": [
+          "What do chloroplasts need that is missing now?",
+          "Which part works day and night?"
+        ]
+      },
+      {"type": "done", "say": "You can take a cell apart and say what every piece is for.", "offscreen": "Salt a few slices of cucumber and wait ten minutes. Explain the puddle."}
     ]
   }
 }

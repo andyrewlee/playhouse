@@ -64,78 +64,87 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "Every living thing anyone has checked is built from the same kind of part. Let's see what you remember.", "show": [{ "text": "onion" }, { "text": "you" }, { "text": "pond life" }] },
       {
         "type": "sort",
-        "say": "Is it made of cells, or was it when it was alive?",
-        "bins": [{ "text": "Made of cells" }, { "text": "Never had cells" }],
+        "say": "Is it made of cells, or was it ever?",
+        "bins": [{"text": "Cells, now or once"}, {"text": "Never cells"}],
         "items": [
-          { "text": "a tomato skin", "bin": 0 },
-          { "text": "a grain of salt", "bin": 1 },
-          { "text": "a wooden chair", "bin": 0 },
-          { "text": "a glass cup", "bin": 1 },
-          { "text": "your thumb", "bin": 0 }
+          {"text": "cork", "bin": 0},
+          {"text": "a cotton sock", "bin": 0},
+          {"text": "mold on bread", "bin": 0},
+          {"text": "a sugar crystal", "bin": 1},
+          {"text": "a glass marble", "bin": 1},
+          {"text": "a drop of rain, with nothing living in it", "bin": 1}
         ],
-        "hints": ["Which of these grew?", "Wood came from a living tree. Salt and glass were never alive."]
+        "hints": [
+          "Did it grow as part of a living thing?",
+          "If it came from a living thing, was it a built part, or a pure substance taken out of one?"
+        ]
       },
       {
         "type": "choose",
-        "say": "What is a cell?",
-        "options": [
-          { "text": "A tiny animal that lives inside you" },
-          { "text": "The smallest part of a living thing that is itself alive" },
-          { "text": "Any very small piece of something" }
-        ],
-        "answer": 1,
-        "hints": ["Would a tiny chip of glass count as a cell?", "It has to be alive, and it has to be a part that living things are built from."]
-      },
-      {
-        "type": "choose",
-        "say": "You cut your knee and new skin grows. Where do the new skin cells come from?",
-        "options": [
-          { "text": "They form out of dried blood" },
-          { "text": "They form out of the food you eat, with no parent cell" },
-          { "text": "Living cells nearby divide" }
-        ],
+        "say": "Hooke saw empty boxes in cork. Why were they empty?",
+        "options": [{"text": "His microscope wasn't strong enough to see inside."}, {"text": "Cork is made of air."}, {"text": "The cells had died, and only their walls were left."}, {"text": "Plant cells are always empty."}],
         "answer": 2,
-        "hints": ["What does cell theory say about where cells come from?", "Every cell comes from a cell that was already there. Food gives the building material."]
+        "hints": [
+          "Is cork from a living layer of the bark or a dead one?",
+          "What part of an onion cell would last longest after it died?"
+        ]
       },
       {
         "type": "choose",
-        "say": "You want to show that cells have to do with being alive. Which test is best?",
-        "options": [
-          { "text": "Look at five onions" },
-          { "text": "Look at things that lived and things that never did" },
-          { "text": "Look at one onion very carefully" }
-        ],
+        "say": "You see neat tiles in onion skin. How could you find out whether tiles have to do with life?",
+        "options": [{"text": "Look at the same onion again, more closely."}, {"text": "Look at things that were alive and things that never were."}, {"text": "Look at ten more onions."}, {"text": "Ask people what they think the tiles are."}],
         "answer": 1,
-        "hints": ["If salt had the same tiles, what would the onion's tiles tell you?", "You need something to compare with."]
+        "hints": [
+          "If salt had the same tiles, what would you think?",
+          "What would ten onions tell you about things that aren't onions?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Someone says, 'Cell theory is only a theory, so it's a guess.' What is the best reply?",
-        "options": [
-          { "text": "In science, a theory is an explanation that has passed many tests" },
-          { "text": "Right, nobody has any evidence yet" },
-          { "text": "It stopped being a theory when it was proved, and now it can never change" }
-        ],
+        "say": "Leeuwenhoek said that lake water was full of tiny living things. Many readers doubted him. What settled it?",
+        "options": [{"text": "He was known to be an honest man."}, {"text": "He wrote more letters than anyone else."}, {"text": "The King of England believed him."}, {"text": "Other people looked and saw them too."}],
+        "answer": 3,
+        "hints": [
+          "What did the Royal Society ask people to do?",
+          "Which is stronger: a trusted person, or a result that others can repeat?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You looked at an onion and a leaf, and both had cells. Which sentence says exactly what you showed?",
+        "options": [{"text": "All living things are made of cells."}, {"text": "All plants are made of cells."}, {"text": "The two plant parts that I checked are made of cells."}, {"text": "Cells come only from other cells."}],
+        "answer": 2,
+        "hints": [
+          "How many living things did you look at?",
+          "Did your test show where cells come from?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A child grows from 1 meter to 1.6 meters tall. What happens to the cells?",
+        "options": [{"text": "Cells divide, and there are many more of them."}, {"text": "Each cell stretches to 1.6 times its size."}, {"text": "The spaces between the cells get wider."}, {"text": "New cells form out of food, with no parent cell."}],
         "answer": 0,
-        "hints": ["How long have people been looking for a living thing with no cells?", "It is much stronger than a guess, but new evidence could still change it."]
+        "hints": [
+          "Think of a wall that gets taller. What does the builder add?",
+          "Where does every new cell come from?"
+        ]
       },
       {
         "type": "choose",
-        "say": "An elephant is far bigger than a mouse. What is the main reason?",
-        "options": [
-          { "text": "Its cells are giant" },
-          { "text": "It has cells and the mouse doesn't" },
-          { "text": "It has many more cells" }
-        ],
-        "answer": 2,
-        "hints": ["Think of a small brick house and a huge brick tower.", "Are the bricks bigger, or are there more of them?"]
+        "say": "What would make biologists change cell theory?",
+        "options": [{"text": "One more plant that is made of cells"}, {"text": "Someone who says that it's only a theory"}, {"text": "A better photograph of an onion"}, {"text": "A living thing, checked by many people, with no cells"}],
+        "answer": 3,
+        "hints": [
+          "Which finding would the theory not be able to explain?",
+          "How do we know that a surprising result isn't a mistake?"
+        ]
       },
-      { "type": "done", "say": "You can argue from evidence that living things are made of cells!", "offscreen": "Next time someone peels an onion, ask for the thin film between two layers. Hold it to the light and guess how many cells you're holding." }
+      {"type": "done", "say": "You can argue from evidence that living things are made of cells.", "offscreen": "Next time someone peels an onion, ask for the thin film between two layers. Hold it to the light and guess how many cells you're holding."}
     ]
   }
 }

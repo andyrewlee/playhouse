@@ -63,73 +63,90 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "A cell is like a tiny workshop. Every part depends on the others.", "show": [{ "text": "recipe" }, { "text": "energy" }, { "text": "builder" }, { "text": "door" }] },
       {
         "type": "order",
         "say": "Put the steps for making a protein in order.",
         "items": [
-          { "text": "Copy the recipe in the nucleus" },
-          { "text": "Carry the copy to a ribosome" },
-          { "text": "Link the pieces in a chain" },
-          { "text": "Fold the chain into its shape" }
+          {"text": "Copy one recipe from the DNA."},
+          {"text": "Carry the copy out of the nucleus."},
+          {"text": "Link the pieces at a ribosome."},
+          {"text": "Fold the finished chain."}
         ],
-        "hints": ["The builder needs something before it can start. What?", "First the copy, then the trip, then the building. When could it fold?"]
-      },
-      {
-        "type": "place",
-        "say": "Put each part on its job.",
-        "items": [{ "text": "nucleus" }, { "text": "ribosome" }, { "text": "mitochondrion" }, { "text": "membrane" }],
-        "spots": [{ "text": "builds proteins" }, { "text": "controls what goes in and out" }, { "text": "keeps the instructions" }, { "text": "gets energy from sugar" }],
-        "answer": [2, 0, 3, 1],
-        "hints": ["Start with the one you're surest of.", "In the bakery, which part is the recipe book, the cook, the oven and the back door?"]
+        "hints": [
+          "What does the builder need before it can start?",
+          "Can a chain be folded before it is linked?"
+        ]
       },
       {
         "type": "choose",
-        "say": "The mitochondria in a cell stop working. What happens at the ribosomes?",
-        "options": [
-          { "text": "Nothing, they are a separate part" },
-          { "text": "They soon stop building, because each link costs energy" },
-          { "text": "They build faster to make up for it" }
+        "say": "A poison blocks oxygen. The recipe, the ribosomes and the pieces are all fine. Why does protein building stop?",
+        "options": [{"text": "Ribosomes breathe oxygen themselves."}, {"text": "The recipe falls apart without oxygen."}, {"text": "The membrane closes for good."}, {"text": "Mitochondria can't make enough energy to link the pieces."}],
+        "answer": 3,
+        "hints": [
+          "Which part of the paper cell used the oxygen slips?",
+          "What did each link in the chain cost?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "The cell has a problem. What would you see?",
+        "bins": [{"text": "Building slows down or stops"}, {"text": "Building goes on, but the products are wrong"}],
+        "items": [
+          {"text": "No sugar gets in.", "bin": 0},
+          {"text": "The mitochondria are weak.", "bin": 0},
+          {"text": "The pieces run out.", "bin": 0},
+          {"text": "Two items in the DNA recipe are swapped.", "bin": 1},
+          {"text": "The copy has a mistake in it.", "bin": 1}
         ],
-        "answer": 1,
-        "hints": ["What did every piece in the chain cost?", "No energy scraps, no links."]
+        "hints": [
+          "Is the builder short of something, or is it following bad instructions?",
+          "Does a ribosome know what the recipe should have said?"
+        ]
       },
       {
         "type": "choose",
-        "say": "There is one mistake in the recipe in the nucleus. What will the cell do?",
-        "options": [
-          { "text": "Stop and wait for a new recipe" },
-          { "text": "Fix the protein at the ribosome" },
-          { "text": "Go on building, and the proteins may come out wrong" }
-        ],
+        "say": "In a paper cell, one sugar and one oxygen give 4 energy scraps. A protein has 12 pieces and each costs 1 scrap. How many proteins can 9 sugars and 9 oxygens build?",
+        "options": [{"text": "1"}, {"text": "4"}, {"text": "3"}, {"text": "36"}],
         "answer": 2,
-        "hints": ["Does the ribosome know what the recipe should say?", "The builder follows the copy exactly, mistakes and all."]
+        "hints": [
+          "How many scraps do you get in all?",
+          "How many scraps does one protein use?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why do your cells need oxygen?",
-        "options": [
-          { "text": "Mitochondria use it to get energy from sugar" },
-          { "text": "It fills cells up so they stay round" },
-          { "text": "Only lungs need oxygen" }
-        ],
+        "say": "Why does the cell copy the recipe and not send out the DNA?",
+        "options": [{"text": "The only full set of instructions stays safe."}, {"text": "DNA is too heavy to move."}, {"text": "Ribosomes can read only small letters."}, {"text": "The copy has more information."}],
         "answer": 0,
-        "hints": ["Which part of the paper cell used the oxygen slips?", "It went in with sugar, and energy came out."]
+        "hints": [
+          "What could happen to a cookbook in a busy kitchen?",
+          "If a copy is spoiled, what can the cell do?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Bacteria can make human insulin if they are given the human recipe. What does that show?",
-        "options": [
-          { "text": "Bacteria get diabetes" },
-          { "text": "Bacteria and people read the same kind of instructions" },
-          { "text": "Bacteria are made of human cells" }
-        ],
-        "answer": 1,
-        "hints": ["What does a cell need to have to follow a recipe from another living thing?", "If you can cook from a friend's recipe card, you must read the same language."]
+        "say": "After a meal, a beta cell lets out insulin. What tells it to?",
+        "options": [{"text": "The brain counts the bites."}, {"text": "The stomach sends it a protein recipe."}, {"text": "The nucleus sees the food."}, {"text": "More sugar comes in, so its mitochondria make more energy."}],
+        "answer": 3,
+        "hints": [
+          "What reaches the blood after you eat?",
+          "What happens inside the cell when more of that comes through the membrane?"
+        ]
       },
-      { "type": "done", "say": "You can trace a problem from one part of a cell to the next!", "offscreen": "Pick a machine at home. Name three parts it depends on, and what you'd notice first if each one failed." }
+      {
+        "type": "choose",
+        "say": "Someone says that the nucleus is the boss of the cell. Which fact goes against it best?",
+        "options": [{"text": "The nucleus is near the middle."}, {"text": "Signals from outside the cell help decide which recipes are copied."}, {"text": "The nucleus holds the DNA."}, {"text": "All cells are small."}],
+        "answer": 1,
+        "hints": [
+          "What would a boss who depends on nobody look like?",
+          "Which fact shows something else shaping what the nucleus does?"
+        ]
+      },
+      {"type": "done", "say": "You can trace a problem from one part of a cell to the next.", "offscreen": "Pick a machine at home. Name three parts it depends on, and what you'd notice first if each one failed."}
     ]
   }
 }
