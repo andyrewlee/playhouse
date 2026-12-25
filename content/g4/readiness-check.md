@@ -458,7 +458,9 @@ In the 1930s, prices fell and electric wires reached more homes. The table shows
 | --- | --- |
 | About 1930 | 8 |
 | About 1940 | 44 |
-| About 1955 | 80 |
+| About 1950 | 80 |
+
+*The numbers for 1940 and 1950 include a few refrigerators that ran on gas.*
 
 #### What Changed
 

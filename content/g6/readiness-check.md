@@ -38,7 +38,7 @@ Some items are mixed (51 to 57, 103, 132, 162 to 164 and 173). They put skills f
 
 - **Math days 1 and 2:** paper and a pencil, grid paper (with some sheets showing all four quadrants, axes from −10 to 10), a hundredths grid (a 10 by 10 square drawn on grid paper), and a ruler.
 - **Math day 3:** Problems to Work Alone, from the end of this page, copied out or printed; plenty of paper and a pencil; grid paper.
-- **English day 4:** The Road in the Way, Built for Hooves and Paws, The Camera Checker's Notebook, Three Roads, Before and After, and the two pages after them, copied out or printed; paper and a pencil; a computer or tablet with a keyboard and a simple writing program, with the spelling and grammar checkers off; a clock.
+- **English day 4:** The Road in the Way, Built for Hooves and Paws, The Camera Checker's Notebook, Two Roads, Before and After, and the two pages after them, copied out or printed; paper and a pencil; a computer or tablet with a keyboard and a simple writing program, with the spelling and grammar checkers off; a clock.
 - **English, reading:** the texts at the end of this page, copied out or printed (with the table and the bar graph drawn as described); paper and a pencil. You'll read two parts in the play.
 - **English, any day (writing, speaking and language):** paper and a pencil; a computer or tablet with a keyboard and a simple writing program; a voice recorder on a phone or tablet that works without the internet; a dictionary and a thesaurus, in print or as an app that works without the internet; the texts from English days 1 and 2; for the research project, a library book about honeybees and a website you choose together; and the honey harvest graph for item 109, drawn as that item describes.
 - **English day 2:** Walking to Freedom, its timeline, the walker's diary and the newspaper column, from the end of this page, copied out or printed; your child's History reading log from the unit "Reading history"; paper and a pencil.
@@ -145,11 +145,11 @@ These were written for this guide. Students didn't write them.
 >
 > For a driver, a highway joins two places. For a deer, it cuts one place in half. Wildlife crossings, which are bridges and tunnels built for animals, solve a problem that hurts both people and wildlife, but they work only when they are designed for the way animals really behave.
 >
-> The first part of the problem is easy to see. "The Road in the Way" reports that drivers in Wyoming hit about 7,600 large animals a year, and that an average crash with a deer costs about $11,600. The second part is harder to see. Many animals never try to cross at all. When a group of bears is trapped on one side of a highway, it cannot find new mates, and over many years the whole group grows weaker. In other words, a road can harm an animal that no car ever touches.
+> The first part of the problem is easy to see. "The Road in the Way" reports that drivers in Wyoming hit more than 7,600 large animals a year, and that an average crash with a large wild animal costs about $11,600. The second part is harder to see. Many animals never try to cross at all. When a group of bears is trapped on one side of a highway, it cannot find new mates, and over many years the whole group grows weaker. In other words, a road can harm an animal that no car ever touches.
 >
 > Crossings help with both problems. On Highway 191 near Pinedale, Wyoming, the table shows about 85 collisions a year before crossings were built and about 17 a year after. That is a drop of 80 percent. In Banff National Park in Canada, crashes with elk and deer fell by more than 96 percent.
 >
-> A bridge by itself, however, is not enough. Animals have to find it, so builders put up miles of fence that lead to it like a funnel. In another part of Wyoming, a fence was built with no safe crossing, and almost as many deer were killed as before. The shape matters too. "Built for Hooves and Paws" explains that grizzly bears and deer like crossings that are high, wide and short, while black bears and cougars choose ones that are long, low and narrow. Finally, people have to be patient. Some grizzlies took five years to trust the crossings, and the writer of "The Camera Checker's Notebook" watched a young deer stop, sniff and turn back many times before it walked over.
+> A bridge by itself, however, is not enough. Animals have to find it, so builders put up miles of fence that lead to it like a funnel. At Nugget Canyon, signs and flashing lights warned the drivers, and about 130 deer were still killed each year. When fences led the deer to underpasses, the number fell to about 25. The shape matters too. "Built for Hooves and Paws" explains that grizzly bears and deer like crossings that are high, wide and short, while black bears and cougars choose ones that are long, low and narrow. Finally, people have to be patient. Some grizzlies took five years to trust the crossings, and the writer of "The Camera Checker's Notebook" watched a young deer stop, sniff and turn back many times before it walked over.
 >
 > A good crossing is not really a bridge. It is an invitation, and the animals decide whether to accept it. When engineers learn to think like a deer or a bear, the road can finally belong to everyone.
 
@@ -159,7 +159,7 @@ These were written for this guide. Students didn't write them.
 
 > Wildlife crossings are bridges and tunnels that help animals get across roads. This essay will explain why roads are a problem and how crossings help.
 >
-> Roads are a problem because animals get hit by cars. In Wyoming about 7,600 animals get hit every year. It also costs a lot of money. A crash with a deer costs $11,600. Animals also can't get to the other side to find food or mates.
+> Roads are a problem because animals get hit by cars. In Wyoming more than 7,600 animals get hit every year. It also costs a lot of money. A crash with a large animal costs about $11,600. Animals also can't get to the other side to find food or mates.
 >
 > Crossings help because animals can go over or under the road. In Banff there are 6 overpasses and 38 underpasses. There are also fences so the animals don't go on the road. Collisions went down by 80 percent. In Wyoming they built 8 crossings and collisions went down there too.
 >
@@ -571,7 +571,7 @@ E. Each fish needs 2.5 gallons of water. There are 4 red fish for every 5 blue f
 
 A highway connects people. It lets a family visit relatives three hundred miles away and brings oranges to towns where no orange tree could grow. For the animals that lived there before the pavement did, the same highway may be the most dangerous thing in the landscape.
 
-The danger is easiest to see in places where large animals travel. In Wyoming, herds of mule deer and pronghorn, a fast, tan-and-white animal that looks something like an antelope, walk long distances each spring and fall between their summer and winter ranges. Their routes are far older than the roads that now cross them. From 2016 to 2020, drivers in Wyoming hit an average of about 7,600 large wild animals a year. Most of them were deer. When repairs and injuries are added together, an average crash with a deer costs about $11,600, and some crashes cost lives.
+The danger is easiest to see in places where large animals travel. In Wyoming, herds of mule deer and pronghorn, a fast, tan-and-white animal that looks something like an antelope, walk long distances each spring and fall between their summer and winter ranges. Their routes are far older than the roads that now cross them. From 2016 to 2020, drivers in Wyoming hit an average of more than 7,600 large wild animals a year. Most of them were deer. When repairs and injuries are added together, an average crash with a large wild animal costs about $11,600, and some crashes cost lives.
 
 #### The animals that never cross
 
@@ -591,7 +591,7 @@ Today the park has 44 crossings made for wildlife: six wide overpasses and 38 un
 
 #### Did it work?
 
-Since the fences and crossings were built, collisions between vehicles and wildlife in the park have fallen by more than 80 percent. For elk and deer alone, they have fallen by more than 96 percent. Tracks and cameras have recorded eleven kinds of large mammals using the crossings, more than 150,000 times by 2012.
+Since the fences and crossings were built, collisions between vehicles and wildlife in the park have fallen by more than 80 percent. For elk and deer alone, they have fallen by more than 96 percent. Tracks and cameras have recorded eleven kinds of large mammals using the crossings, more than 120,000 times by 2012.
 
 The animals didn't all agree about when to begin. Elk were bold enough to use some crossings while workers were still building them. Grizzly bears and wolves were far more wary, and some took as long as five years to trust the new structures. Had the park measured success after a single year, it might have decided that the crossings were a failure.
 
@@ -615,17 +615,16 @@ Researchers noticed one more thing. When people used a crossing, animals used it
 
 **October 19.** The fall migration has started. This week we counted 212 deer and 31 pronghorn. They hardly slow down now. A fawn born this summer trotted over the highway behind her mother as if the bridge had always been there. To her, it has.
 
-### Three Roads, Before and After
+### Two Roads, Before and After
 
 *Source 4. The numbers for the two roads in Wyoming are real and rounded. Copy the table.*
 
 | Place | What was built | Before | After |
 | --- | --- | --- | --- |
 | Highway 191 near Pinedale, Wyoming | 2 overpasses, 6 underpasses, fences | about 85 collisions a year | about 17 collisions a year |
-| Highway 30 at Nugget Canyon, Wyoming (12 miles), first try | fences and flashing lights, no safe crossing | about 130 deer killed a year | almost as many as before |
-| Highway 30 at Nugget Canyon, Wyoming, second try | 7 underpasses, fences | about 130 deer killed a year | fewer than 26 deer killed a year |
+| Highway 30 at Nugget Canyon, Wyoming (about 13 miles) | 7 underpasses, fences | about 130 deer killed a year, with warning signs, reflectors and flashing lights for drivers | about 25 deer killed a year |
 
-**What it costs.** One underpass costs roughly $675,000 to $950,000, and fences cost about $200,000 a mile. A large project with several crossings can cost as much as $30 million. Engineers expect a crossing to last about 75 years.
+**What it costs.** Six of the seven underpasses at Nugget Canyon were built in 2008, and they cost about $2.8 million. About six miles of fence cost another $1.3 million. Altogether, that is about $4 million.
 
 ### Questions to Answer on Your Own
 
@@ -642,7 +641,7 @@ You may look back at the sources as often as you like. Write your answers on pap
 
 Part B: Which **two** sentences from the source together best support that idea?
 
-- A. "From 2016 to 2020, drivers in Wyoming hit an average of about 7,600 large wild animals a year."
+- A. "From 2016 to 2020, drivers in Wyoming hit an average of more than 7,600 large wild animals a year."
 - B. "It lets a family visit relatives three hundred miles away and brings oranges to towns where no orange tree could grow."
 - C. "Their routes are far older than the roads that now cross them."
 - D. "The animals are alive, but they can't reach the grass, the water or the shelter on the other side."
@@ -658,11 +657,11 @@ Part B: The last sentence of The Camera Checker's Notebook says, "To her, it has
 
 **3.** Built for Hooves and Paws says, "Had the park measured success after a single year, it might have decided that the crossings were a failure." What can you infer about judging a new project? Use a detail from this source and a detail from The Camera Checker's Notebook.
 
-**4.** Use the table in Three Roads, Before and After. What do the two tries at Nugget Canyon show about what a fence can do by itself? Which sentence in Built for Hooves and Paws explains why?
+**4.** Use the table in Two Roads, Before and After. At Nugget Canyon, what happened when drivers were only warned, and what happened when deer were given a way under the road? Which sentence in Built for Hooves and Paws helps explain why the fences and underpasses worked?
 
 **5.** Built for Hooves and Paws and The Camera Checker's Notebook both tell about people using an overpass. How does each writer tell it? What does the notebook give a reader that the article doesn't, and what does the article give that the notebook doesn't?
 
-**6.** Somebody says, "Thirty million dollars is too much to spend on deer." Use numbers from at least two sources to write an answer. Write three to five sentences.
+**6.** Somebody says, "Four million dollars is too much to spend on deer." Use numbers from at least two sources to write an answer. Write three to five sentences.
 
 ### Your Writing Task
 

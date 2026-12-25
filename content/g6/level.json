@@ -1199,7 +1199,7 @@
     },
     {
       "id": "g6-ready-184",
-      "prompt": "Give your child The Road in the Way, Built for Hooves and Paws, The Camera Checker's Notebook, Three Roads, Before and After, and Questions to Answer on Your Own (in the readiness check guide). They read all four and answer in writing, with no help. Question 1: 'What is the central idea of The Road in the Way? Which two sentences together best support it?'",
+      "prompt": "Give your child The Road in the Way, Built for Hooves and Paws, The Camera Checker's Notebook, Two Roads, Before and After, and Questions to Answer on Your Own (in the readiness check guide). They read all four and answer in writing, with no help. Question 1: 'What is the central idea of The Road in the Way? Which two sentences together best support it?'",
       "lookFor": "Part A: B, highways harm wild animals by killing some and by cutting others off. Part B: A and D, one sentence for each kind of harm. All three right is Got it; Part A with one of the two sentences is Getting there.",
       "ifNotYet": "Go back to the Grade 6 unit 'Reading to learn', lesson 2 (Central idea and an objective summary). Read a short article, write its central idea in one sentence, and check that every section of the article fits under it.",
       "standards": [
@@ -1231,8 +1231,8 @@
     },
     {
       "id": "g6-ready-187",
-      "prompt": "On their own, in writing. Question 4: 'What do the two tries at Nugget Canyon show about what a fence can do by itself? Which sentence in Built for Hooves and Paws explains why?'",
-      "lookFor": "A fence alone did almost nothing: about 130 deer a year were killed before, and almost as many after. With underpasses and a fence, fewer than 26 a year were killed. The sentence: 'They keep animals off the pavement, and they guide them, like a funnel, toward the nearest crossing.' A fence helps only if it leads somewhere safe. The table read correctly with no sentence is Getting there.",
+      "prompt": "On their own, in writing. Question 4: 'At Nugget Canyon, what happened when drivers were only warned, and what happened when deer were given a way under the road? Which sentence in Built for Hooves and Paws helps explain why the fences and underpasses worked?'",
+      "lookFor": "With signs, reflectors and flashing lights to warn drivers, about 130 deer a year were still killed. With underpasses and fences, about 25 a year were killed. The sentence: 'They keep animals off the pavement, and they guide them, like a funnel, toward the nearest crossing.' The fences and the underpasses work together: one keeps deer off the road, and the other gives them a safe way across. The table read correctly with no sentence is Getting there.",
       "ifNotYet": "Go back to the unit 'Reading to learn', lesson 5 (How the parts fit, with tables and diagrams). Find a table in an article, say in one sentence what it shows, and then find the sentence in the article that explains it.",
       "standards": [
         "RI.6.7",
@@ -1251,8 +1251,8 @@
     },
     {
       "id": "g6-ready-189",
-      "prompt": "On their own, in writing. Question 6: 'Somebody says, Thirty million dollars is too much to spend on deer. Use numbers from at least two sources to write an answer.'",
-      "lookFor": "Three to five sentences with numbers from at least two sources that are used fairly. For example: an average deer crash costs about $11,600 (The Road in the Way), and near Pinedale crossings prevented about 68 collisions a year (85 minus 17, from the table), which is more than $780,000 a year. Over the 75 years a crossing lasts, the savings can pass the cost, and people are safer too. Agreeing that it costs too much is fine if the numbers support it. Numbers with no reasoning is Getting there.",
+      "prompt": "On their own, in writing. Question 6: 'Somebody says, Four million dollars is too much to spend on deer. Use numbers from at least two sources to write an answer.'",
+      "lookFor": "Three to five sentences with numbers from at least two sources that are used fairly. For example: an average crash with a large wild animal costs about $11,600 (The Road in the Way), and at Nugget Canyon about 105 fewer deer were killed each year (130 minus 25, from the table). That saves about $1.2 million a year, so the project could pay for itself in about four years, and people are safer too. Agreeing that it costs too much is fine if the numbers support it. Numbers with no reasoning is Getting there.",
       "ifNotYet": "Go back to the unit 'Reading to learn', lesson 6 (Point of view, purpose and argument). Take a price that sounds high, such as good boots, and work out what it costs for each year or each use.",
       "standards": [
         "RI.6.8",

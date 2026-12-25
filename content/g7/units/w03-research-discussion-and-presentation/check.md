@@ -62,7 +62,7 @@ Not everybody was pleased. Some people complained that the railroads were orderi
 
 *The facts are real.*
 
-China is about as wide as the mainland United States, which uses four time zones. China uses one. Since 1949, clocks everywhere in the country have officially shown the same time as clocks in Beijing, the capital, near the eastern side.
+China is a little wider than the mainland United States, which uses four time zones. China uses one. Since 1949, clocks everywhere in the country have officially shown the same time as clocks in Beijing, the capital, near the eastern side.
 
 A single time has real advantages. Nobody has to ask "Your time or mine?" before a telephone call. A train timetable means the same thing in every station, and a national news program begins at the same hour for everyone. The government that chose it also wanted the whole country to feel like one place.
 

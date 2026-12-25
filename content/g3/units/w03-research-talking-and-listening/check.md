@@ -56,7 +56,7 @@ Why do seeds need to travel? If every seed fell under its parent, all the young 
 
 Have you ever come home from a walk with small, scratchy balls stuck to your socks? You were helping a plant. Those balls are burs, and they have seeds inside. Tiny hooks on a bur catch on fur, feathers and clothes. When an animal scratches the bur off, the seeds land in a new place.
 
-More than 70 years ago, a man in Switzerland took his dog for a walk and found burs all over its fur. He looked at one under a microscope and saw the hooks. They gave him an idea for a new kind of fastener. You may have it on your shoes!
+More than 80 years ago, a man in Switzerland took his dog for a walk and found burs all over its fur. He looked at one under a microscope and saw the hooks. They gave him an idea for a new kind of fastener. You may have it on your shoes!
 
 Some seeds ride inside an animal. A bird eats a berry, but it can't break down the hard seeds. Later, the seeds come out in the bird's droppings, far from the bush where the berry grew.
 

@@ -68,7 +68,7 @@ At least 24 satellites of the Global Positioning System, or GPS, circle Earth ab
 
 The signal travels at the speed of light, but even light needs a moment to make the trip. The phone compares the time the signal was sent with the time it arrived. The longer the trip took, the farther away the satellite must be.
 
-One distance isn't enough. It tells the phone only that it is somewhere on a huge circle. Each new satellite rules out more places, and with signals from four of them, the phone can find its spot, often within about 16 feet under an open sky.
+One distance isn't enough. It tells the phone only that it is somewhere on the surface of a huge, imaginary ball with the satellite at its center. Each new satellite rules out more places, and with signals from four of them, the phone can find its spot, often within about 16 feet under an open sky.
 
 GPS has limits too. Tall buildings, tunnels and thick walls can block or bounce the signals. Then the blue dot jumps around as if it were lost, and in a way it is.
 
