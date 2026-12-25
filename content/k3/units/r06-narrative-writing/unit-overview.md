@@ -1,4 +1,4 @@
-# R06 Narrative Writing
+# Narrative Writing
 
 ## Overview
 

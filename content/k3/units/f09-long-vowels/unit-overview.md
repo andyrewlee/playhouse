@@ -1,4 +1,4 @@
-# F09 Long Vowels
+# Long Vowels
 
 ## Overview
 

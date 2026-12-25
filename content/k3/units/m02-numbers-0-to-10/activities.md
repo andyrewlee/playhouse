@@ -1,4 +1,4 @@
-# M02 Numbers 0 to 10: activities and games
+# Numbers 0 to 10: activities and games
 
 ## About these activities
 

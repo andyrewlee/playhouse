@@ -1,4 +1,4 @@
-# R04 Opinion Writing: activities and games
+# Opinion Writing: activities and games
 
 ## About these activities
 

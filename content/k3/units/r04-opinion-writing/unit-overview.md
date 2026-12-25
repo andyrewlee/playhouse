@@ -1,4 +1,4 @@
-# R04 Opinion Writing
+# Opinion Writing
 
 ## Overview
 

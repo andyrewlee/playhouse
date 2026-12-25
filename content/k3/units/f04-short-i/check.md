@@ -1,4 +1,4 @@
-# F04 unit check: Short i Picnic
+# Unit check: Short i Picnic
 *Short i · Phonics and Word Reading · about 15 minutes · one-on-one · after week 13*
 
 Child's name: ______________________   Date: ____________   Done in one sitting? ☐ yes ☐ no, split over ___ days

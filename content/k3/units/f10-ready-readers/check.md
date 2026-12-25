@@ -1,4 +1,4 @@
-# F10 unit check: Ready Reader Show
+# Unit check: Ready Reader Show
 *Ready Readers · Phonics and Word Reading · about 14 minutes · one-on-one · after week 33*
 
 Child's name: ______________________   Date: ____________   Done in one sitting? ☐ yes ☐ no, split over ___ days

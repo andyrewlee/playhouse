@@ -1,4 +1,4 @@
-# F04 Short i: activities and games
+# Short i: activities and games
 
 ## About these activities
 

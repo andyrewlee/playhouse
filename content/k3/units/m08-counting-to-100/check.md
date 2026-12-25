@@ -1,4 +1,4 @@
-# M08 unit check: Count to 100 Parade
+# Unit check: Count to 100 Parade
 *Counting to 100 · Math · about 12 minutes · one-on-one · after week 28*
 
 Child's name: ______________________   Date: ____________   Done in one sitting? ☐ yes ☐ no, split over ___ days

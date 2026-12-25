@@ -1,4 +1,4 @@
-# R05 Informative Writing and Research
+# Informative Writing and Research
 
 ## Overview
 

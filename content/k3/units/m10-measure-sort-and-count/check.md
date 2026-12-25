@@ -1,4 +1,4 @@
-# M10 unit check: Measure and Sort Fair
+# Unit check: Measure and Sort Fair
 *Measure, Sort and Count · Math · about 13 minutes · one-on-one · after week 34*
 
 Child's name: ______________________   Date: ____________   Done in one sitting? ☐ yes ☐ no, split over ___ days

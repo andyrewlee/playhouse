@@ -1,4 +1,4 @@
-# F05 Short o: activities and games
+# Short o: activities and games
 
 ## About these activities
 

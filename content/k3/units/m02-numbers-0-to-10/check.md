@@ -1,4 +1,4 @@
-# M02 unit check: Number Detective
+# Unit check: Number Detective
 *Numbers 0 to 10 · Math · about 13 minutes · one-on-one · after week 7*
 
 Child's name: ______________________   Date: ____________   Done in one sitting? ☐ yes ☐ no, split over ___ days

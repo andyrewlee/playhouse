@@ -1,4 +1,4 @@
-# R02 unit check: Book Detective
+# Unit check: Book Detective
 *All About Books · Reading, Writing, Speaking and Language · about 15 minutes · one-on-one · after week 8*
 
 Child's name: ______________________   Date: ____________   Done in one sitting? ☐ yes ☐ no, split over ___ days

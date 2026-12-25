@@ -1,4 +1,4 @@
-# M08 Counting to 100
+# Counting to 100
 
 ## Overview
 

@@ -1,4 +1,4 @@
-# M03 Comparing Numbers to 10: activities and games
+# Comparing Numbers to 10: activities and games
 
 ## About these activities
 

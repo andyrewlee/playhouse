@@ -1,4 +1,4 @@
-# R08 Word Power: Meaning
+# Word Power: Meaning
 
 ## Overview
 

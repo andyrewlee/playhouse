@@ -1,4 +1,4 @@
-# F03 Short a: activities and games
+# Short a: activities and games
 
 ## About these activities
 

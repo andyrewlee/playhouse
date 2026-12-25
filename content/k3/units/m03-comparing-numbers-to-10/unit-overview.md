@@ -1,4 +1,4 @@
-# M03 Comparing Numbers to 10
+# Comparing Numbers to 10
 
 ## Overview
 

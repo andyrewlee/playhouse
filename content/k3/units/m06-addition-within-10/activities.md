@@ -1,4 +1,4 @@
-# M06 Addition Within 10: activities and games
+# Addition Within 10: activities and games
 
 ## About these activities
 

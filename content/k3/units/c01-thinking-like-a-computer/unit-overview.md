@@ -1,4 +1,4 @@
-# C01 Thinking Like a Computer
+# Thinking Like a Computer
 
 ## Overview
 

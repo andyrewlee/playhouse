@@ -1,4 +1,4 @@
-# R01 Story Time: activities and games
+# Story Time: activities and games
 
 ## About these activities
 

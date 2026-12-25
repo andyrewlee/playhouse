@@ -1,4 +1,4 @@
-# M05 Making Numbers to 10: activities and games
+# Making Numbers to 10: activities and games
 
 ## About these activities
 

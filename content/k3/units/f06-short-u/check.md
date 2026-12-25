@@ -1,4 +1,4 @@
-# F06 unit check: Bug Hunt
+# Unit check: Bug Hunt
 *Short u · Phonics and Word Reading · about 15 minutes · one-on-one · after week 19*
 
 Child's name: ______________________   Date: ____________   Done in one sitting? ☐ yes ☐ no, split over ___ days

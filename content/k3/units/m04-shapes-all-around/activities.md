@@ -1,4 +1,4 @@
-# M04 Shapes All Around: activities and games
+# Shapes All Around: activities and games
 
 ## About these activities
 

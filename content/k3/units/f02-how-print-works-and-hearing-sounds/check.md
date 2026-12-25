@@ -1,4 +1,4 @@
-# F02 unit check: Book Explorer and Sound Detective
+# Unit check: Book Explorer and Sound Detective
 *How Print Works and Hearing Sounds · Phonics and Word Reading · about 12 minutes · one-on-one · after week 6*
 
 Child's name: ______________________   Date: ____________   Done in one sitting? ☐ yes ☐ no, split over ___ days

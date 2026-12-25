@@ -1,4 +1,4 @@
-# F01 Letters and Sounds Warm-Up: activities and games
+# Letters and Sounds Warm-Up: activities and games
 
 ## About these activities
 

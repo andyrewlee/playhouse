@@ -1,4 +1,4 @@
-# M07 unit check: Bakery Takeaway
+# Unit check: Bakery Takeaway
 *Subtraction Within 10 · Math · about 13 minutes · one-on-one · after week 25*
 
 Child's name: ______________________   Date: ____________   Done in one sitting? ☐ yes ☐ no, split over ___ days

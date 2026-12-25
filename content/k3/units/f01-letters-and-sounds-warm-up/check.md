@@ -1,4 +1,4 @@
-# F01 unit check: Alphabet Treasure Hunt
+# Unit check: Alphabet Treasure Hunt
 *Letters and Sounds Warm-Up · Phonics and Word Reading · about 12 minutes · one-on-one · after week 3*
 
 Child's name: ______________________   Date: ____________   Done in one sitting? ☐ yes ☐ no, split over ___ days

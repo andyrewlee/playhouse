@@ -1,4 +1,4 @@
-# F06 Short u
+# Short u
 
 ## Overview
 

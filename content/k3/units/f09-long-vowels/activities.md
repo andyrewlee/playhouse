@@ -1,4 +1,4 @@
-# F09 Long Vowels: activities and games
+# Long Vowels: activities and games
 
 ## About these activities
 

@@ -1,4 +1,4 @@
-# M10 Measure, Sort and Count
+# Measure, Sort and Count
 
 ## Overview
 

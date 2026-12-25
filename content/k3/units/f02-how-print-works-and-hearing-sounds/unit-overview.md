@@ -1,4 +1,4 @@
-# F02 How Print Works and Hearing Sounds
+# How Print Works and Hearing Sounds
 
 ## Overview
 

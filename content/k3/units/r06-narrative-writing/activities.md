@@ -1,4 +1,4 @@
-# R06 Narrative Writing: activities and games
+# Narrative Writing: activities and games
 
 ## About these activities
 

@@ -1,4 +1,4 @@
-# R01 unit check: Story Time Chat
+# Unit check: Story Time Chat
 *Story Time · Reading, Writing, Speaking and Language · about 15 minutes · one-on-one · after week 5*
 
 Child's name: ______________________   Date: ____________   Done in one sitting? ☐ yes ☐ no, split over ___ days

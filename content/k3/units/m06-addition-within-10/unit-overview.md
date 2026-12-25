@@ -1,4 +1,4 @@
-# M06 Addition Within 10
+# Addition Within 10
 
 ## Overview
 

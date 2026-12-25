@@ -1,4 +1,4 @@
-# F07 Short e: activities and games
+# Short e: activities and games
 
 ## About these activities
 

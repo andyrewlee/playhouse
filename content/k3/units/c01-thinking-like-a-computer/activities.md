@@ -1,4 +1,4 @@
-# C01 Thinking Like a Computer: activities and games
+# Thinking Like a Computer: activities and games
 
 ## About these activities
 

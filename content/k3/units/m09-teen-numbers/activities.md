@@ -1,4 +1,4 @@
-# M09 Teen Numbers: activities and games
+# Teen Numbers: activities and games
 
 ## About these activities
 

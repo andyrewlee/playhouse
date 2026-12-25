@@ -1,4 +1,4 @@
-# F08 Changing Sounds: activities and games
+# Changing Sounds: activities and games
 
 ## About these activities
 

@@ -1,4 +1,4 @@
-# R08 Word Power: Meaning: activities and games
+# Word Power: Meaning: activities and games
 
 ## About these activities
 

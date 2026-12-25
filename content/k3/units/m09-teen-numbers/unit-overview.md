@@ -1,4 +1,4 @@
-# M09 Teen Numbers
+# Teen Numbers
 
 ## Overview
 

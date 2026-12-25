@@ -1,4 +1,4 @@
-# M01 Number Sense Warm-Up
+# Number Sense Warm-Up
 
 ## Overview
 

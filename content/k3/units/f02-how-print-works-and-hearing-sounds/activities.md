@@ -1,4 +1,4 @@
-# F02 How Print Works and Hearing Sounds: activities and games
+# How Print Works and Hearing Sounds: activities and games
 
 ## About these activities
 

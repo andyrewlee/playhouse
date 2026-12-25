@@ -1,4 +1,4 @@
-# M03 unit check: Who Has More?
+# Unit check: Who Has More?
 *Comparing Numbers to 10 · Math · about 12 minutes · one-on-one · after week 10*
 
 Child's name: ______________________   Date: ____________   Done in one sitting? ☐ yes ☐ no, split over ___ days

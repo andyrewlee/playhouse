@@ -1,4 +1,4 @@
-# M10 Measure, Sort and Count: activities and games
+# Measure, Sort and Count: activities and games
 
 ## About these activities
 

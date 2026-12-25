@@ -1,4 +1,4 @@
-# M01 Number Sense Warm-Up: activities and games
+# Number Sense Warm-Up: activities and games
 
 ## About these activities
 

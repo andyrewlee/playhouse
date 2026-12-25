@@ -1,4 +1,4 @@
-# F10 Ready Readers: activities and games
+# Ready Readers: activities and games
 
 ## About these activities
 

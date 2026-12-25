@@ -1,4 +1,4 @@
-# R07 Word Power: Grammar: activities and games
+# Word Power: Grammar: activities and games
 
 ## About these activities
 

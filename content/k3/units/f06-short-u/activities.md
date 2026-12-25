@@ -1,4 +1,4 @@
-# F06 Short u: activities and games
+# Short u: activities and games
 
 ## About these activities
 

@@ -1,4 +1,4 @@
-# F01 Letters and Sounds Warm-Up
+# Letters and Sounds Warm-Up
 
 ## Overview
 

@@ -1,4 +1,4 @@
-# M07 Subtraction Within 10: activities and games
+# Subtraction Within 10: activities and games
 
 ## About these activities
 

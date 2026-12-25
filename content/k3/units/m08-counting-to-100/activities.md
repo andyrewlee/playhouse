@@ -1,4 +1,4 @@
-# M08 Counting to 100: activities and games
+# Counting to 100: activities and games
 
 ## About these activities
 

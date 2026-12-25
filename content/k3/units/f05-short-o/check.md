@@ -1,4 +1,4 @@
-# F05 unit check: Short o Hop
+# Unit check: Short o Hop
 *Short o · Phonics and Word Reading · about 14 minutes · one-on-one · after week 16*
 
 Child's name: ______________________   Date: ____________   Done in one sitting? ☐ yes ☐ no, split over ___ days

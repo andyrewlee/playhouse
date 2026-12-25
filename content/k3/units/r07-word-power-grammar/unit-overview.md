@@ -1,4 +1,4 @@
-# R07 Word Power: Grammar
+# Word Power: Grammar
 
 ## Overview
 

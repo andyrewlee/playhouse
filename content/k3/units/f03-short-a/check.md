@@ -1,4 +1,4 @@
-# F03 unit check: Short a Word Party
+# Unit check: Short a Word Party
 *Short a · Phonics and Word Reading · about 15 minutes · one-on-one · after week 10*
 
 Child's name: ______________________   Date: ____________   Done in one sitting? ☐ yes ☐ no, split over ___ days

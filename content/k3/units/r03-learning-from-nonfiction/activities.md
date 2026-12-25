@@ -1,4 +1,4 @@
-# R03 Learning from Nonfiction: activities and games
+# Learning from Nonfiction: activities and games
 
 ## About these activities
 

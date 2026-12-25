@@ -1,4 +1,4 @@
-# F03 Short a
+# Short a
 
 ## Overview
 

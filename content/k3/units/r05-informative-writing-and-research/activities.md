@@ -1,4 +1,4 @@
-# R05 Informative Writing and Research: activities and games
+# Informative Writing and Research: activities and games
 
 ## About these activities
 

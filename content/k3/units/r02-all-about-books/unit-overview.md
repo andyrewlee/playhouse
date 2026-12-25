@@ -1,4 +1,4 @@
-# R02 All About Books
+# All About Books
 
 ## Overview
 

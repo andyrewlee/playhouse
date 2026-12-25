@@ -1,4 +1,4 @@
-# F08 unit check: Word Changer Magic
+# Unit check: Word Changer Magic
 *Changing Sounds · Phonics and Word Reading · about 12 minutes · one-on-one · after week 26*
 
 Child's name: ______________________   Date: ____________   Done in one sitting? ☐ yes ☐ no, split over ___ days

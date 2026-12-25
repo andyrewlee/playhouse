@@ -1,4 +1,4 @@
-# R03 Learning from Nonfiction
+# Learning from Nonfiction
 
 ## Overview
 

@@ -1,4 +1,4 @@
-# R02 All About Books: activities and games
+# All About Books: activities and games
 
 ## About these activities
 

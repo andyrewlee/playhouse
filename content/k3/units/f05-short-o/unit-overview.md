@@ -1,4 +1,4 @@
-# F05 Short o
+# Short o
 
 ## Overview
 

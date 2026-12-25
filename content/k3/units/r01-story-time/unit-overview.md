@@ -1,4 +1,4 @@
-# R01 Story Time
+# Story Time
 
 ## Overview
 
