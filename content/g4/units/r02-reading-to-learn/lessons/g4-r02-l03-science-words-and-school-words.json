@@ -105,9 +105,9 @@
         "type": "choose",
         "say": "The text says water moves in a continuous loop. What does continuous mean?",
         "options": [
-          {"text": "Very fast"},
+          {"text": "Moving very fast"},
           {"text": "Going on without stopping"},
-          {"text": "Full of salt"}
+          {"text": "Stopping and starting again"}
         ],
         "answer": 1,
         "hints": [

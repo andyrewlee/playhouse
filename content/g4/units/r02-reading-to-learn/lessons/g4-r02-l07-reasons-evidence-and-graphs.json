@@ -92,9 +92,9 @@
         "type": "choose",
         "say": "What is the main point of the letter?",
         "options": [
-          {"text": "Front Street has a bus stop."},
+          {"text": "Front Street has only three trees now."},
           {"text": "The town should plant more trees on Front Street."},
-          {"text": "Squirrels live in trees."}
+          {"text": "Trees are homes for squirrels and birds."}
         ],
         "answer": 1,
         "hints": [

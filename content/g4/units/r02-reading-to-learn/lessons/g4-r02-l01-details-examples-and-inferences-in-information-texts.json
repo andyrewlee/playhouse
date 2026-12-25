@@ -120,8 +120,8 @@
         "say": "Why do the workers push the drones out in the fall? Which inference fits the details best?",
         "options": [
           {"text": "To save the stored food, because drones don't gather any."},
-          {"text": "Because drones are too big to fit in the hive."},
-          {"text": "Because the queen does not like drones."}
+          {"text": "Because winter is too cold for the drones to fly."},
+          {"text": "Because the drones are lazy and sleep all day."}
         ],
         "answer": 0,
         "hints": [
@@ -164,8 +164,8 @@
         "type": "choose",
         "say": "The text says the jobs in a hive fit together like the parts of a machine. Which answer explains that with an example from the text?",
         "options": [
-          {"text": "Bees are very busy insects."},
-          {"text": "Honey is sweet and sticky."},
+          {"text": "Every bee in the hive is very busy all summer."},
+          {"text": "The queen is longer than the other bees in the hive."},
           {"text": "Young workers feed the larvae while older workers bring food home."}
         ],
         "answer": 2,

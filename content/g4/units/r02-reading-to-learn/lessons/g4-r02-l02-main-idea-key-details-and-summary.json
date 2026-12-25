@@ -90,9 +90,9 @@
         "type": "choose",
         "say": "What is the main idea of the whole earthworm text?",
         "options": [
-          {"text": "Earthworms have no eyes."},
+          {"text": "Earthworms have no eyes and no lungs, but their skin can sense light."},
           {"text": "Earthworms are small animals that do important work keeping soil healthy for plants."},
-          {"text": "Some gardeners keep worms in bins."}
+          {"text": "Some gardeners keep worms in bins to turn kitchen scraps into rich soil."}
         ],
         "answer": 1,
         "hints": [
@@ -107,7 +107,7 @@
         "options": [
           {"text": "Worm tunnels let air and water into the soil, which helps plant roots grow."},
           {"text": "Rain runs off soil that is packed tight."},
-          {"text": "Worms move by stretching and squeezing."}
+          {"text": "Worms push forward by stretching and squeezing their muscles."}
         ],
         "answer": 0,
         "hints": [

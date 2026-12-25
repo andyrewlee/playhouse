@@ -98,8 +98,8 @@
         "say": "Why did people decide to build the Erie Canal?",
         "options": [
           {"text": "Moving goods over land by wagon was slow and cost too much."},
-          {"text": "People wanted a place to swim."},
-          {"text": "The Hudson River was drying up."}
+          {"text": "The railroads had become too crowded with goods."},
+          {"text": "Boats could not travel on the Hudson River anymore."}
         ],
         "answer": 0,
         "hints": [
@@ -175,8 +175,8 @@
         "say": "Why did towns along the canal grow into cities?",
         "options": [
           {"text": "The canal made shipping goods faster and cheaper, so trade and work came to those towns."},
-          {"text": "Mules liked living in towns."},
-          {"text": "Railroads were built before the canal."}
+          {"text": "The workers who dug the canal never stopped digging there."},
+          {"text": "Railroads had already brought people to those towns before the canal."}
         ],
         "answer": 0,
         "hints": [

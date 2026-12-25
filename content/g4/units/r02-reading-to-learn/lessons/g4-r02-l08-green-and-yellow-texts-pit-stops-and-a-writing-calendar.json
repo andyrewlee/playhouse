@@ -106,7 +106,7 @@
         "options": [
           {"text": "Back up, reread it slowly, and say it plain: two chemicals and oxygen mix to make light."},
           {"text": "Ask a grown-up to read the whole article to you."},
-          {"text": "Skip the whole section."}
+          {"text": "Skip the whole section and start the next one."}
         ],
         "answer": 0,
         "hints": [
@@ -120,7 +120,7 @@
         "say": "In Two Chairs, why does Grandpa sit alone on the step every night?",
         "options": [
           {"text": "He is grumpy and doesn't like his family."},
-          {"text": "He is waiting for a delivery."},
+          {"text": "He wants to learn the fireflies' code."},
           {"text": "He misses the farm and the fireflies there, and maybe Grandma too."}
         ],
         "answer": 2,

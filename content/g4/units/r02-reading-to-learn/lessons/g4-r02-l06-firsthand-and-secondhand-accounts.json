@@ -121,8 +121,8 @@
         "type": "choose",
         "say": "How is the focus of Total Solar Eclipses different from Maya's journal?",
         "options": [
-          {"text": "It tells how one girl felt in a field."},
-          {"text": "It describes a family car trip."},
+          {"text": "It tells what one person saw, heard and felt on one day."},
+          {"text": "It tells where to stand to get the best view of the next eclipse."},
           {"text": "It explains how all total eclipses work, how often they happen and how to watch safely."}
         ],
         "answer": 2,
@@ -137,8 +137,8 @@
         "say": "Why did Maya's family drive two hours? Use both texts.",
         "options": [
           {"text": "Only people in a narrow path see a total eclipse, and at home they would see just part of it."},
-          {"text": "They wanted to have a picnic on a farm."},
-          {"text": "The Moon is closer to the Sun in the country."}
+          {"text": "The sky is darker in the country, so an eclipse is easier to see there."},
+          {"text": "Clouds were going to cover the Sun all day at home."}
         ],
         "answer": 0,
         "hints": [
@@ -153,7 +153,7 @@
         "options": [
           {"text": "A bright planet"},
           {"text": "The corona, the Sun's outer layer"},
-          {"text": "A ring of clouds"}
+          {"text": "The sunset at the edge of the sky"}
         ],
         "answer": 1,
         "hints": [
@@ -166,9 +166,9 @@
         "type": "choose",
         "say": "Which sentence uses information from both texts?",
         "options": [
-          {"text": "Maya put on her sweatshirt."},
+          {"text": "Maya put on her sweatshirt because the air felt cooler."},
           {"text": "Maya saw about two and a half minutes of totality, and totality never lasts more than about seven and a half minutes."},
-          {"text": "The Sun is very far from Earth."}
+          {"text": "The Sun is about 400 times wider than the Moon, but it is also farther away."}
         ],
         "answer": 1,
         "hints": [
