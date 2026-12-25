@@ -96,8 +96,8 @@ export class ReadBefore extends Command.Service<ReadBefore>()("changes/ReadBefor
 }) {
 	static readonly layer = this.toLayer(
 		Effect.succeed(({ id }) =>
-			Effect.tryPromise(() => beforeLesson(id)).pipe(
-				Effect.catch(() => Effect.succeed(null)),
+			Effect.tryPromise({ try: () => beforeLesson(id), catch: () => "unread" as const }).pipe(
+				Effect.orElseSucceed(() => null),
 				Effect.map((before) => ChangesMessage.LoadedBefore({ id, before })),
 			),
 		),

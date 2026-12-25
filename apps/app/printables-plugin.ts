@@ -4,7 +4,7 @@
  */
 import { createReadStream, readdirSync, readFileSync } from "node:fs"
 import { cp, mkdir } from "node:fs/promises"
-import { dirname, join } from "node:path"
+import { dirname, join, resolve } from "node:path"
 import type { Plugin } from "vite"
 
 const ROOT = join(import.meta.dirname, "../..")
@@ -30,7 +30,7 @@ export const printables = (): Plugin => {
 	return {
 		name: "playhouse-printables",
 		configResolved: (config) => {
-			out = join(config.root, config.build.outDir, "printables")
+			out = resolve(config.root, config.build.outDir, "printables")
 		},
 		configureServer: (server) => {
 			let named: ReadonlySet<string> | undefined

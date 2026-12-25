@@ -351,5 +351,5 @@ function Form(h: H, draft: Draft, busy: boolean) {
 }
 
 export const KidsPage = KidsPageNoDeps.pipe(
-	Component.provide(Layer.mergeAll(SaveKid.layer, RemoveKid.layer)),
+	Component.provide(Layer.mergeAll(SaveKid.layer, TeachKid.layer, RemoveKid.layer)),
 )

@@ -7,9 +7,10 @@
  * A new kid, or a version an agent has changed, starts the page again.
  */
 import type { Family, KidChange, NewKid, StateKey } from "@playhouse/family/api"
-import { Effect, Layer, Schedule } from "effect"
+import { Effect, Layer, Schedule, type Schema } from "effect"
 import { Atom } from "effect/reactivity"
 import { UiAtom } from "effect/ui"
+import { asideFor, dropAside, hasWorkHere, setAside } from "./Aside"
 import { FamilyClient } from "./Client"
 import {
 	forgetKid,
@@ -26,7 +27,13 @@ import { nameKid, send, takeUp, version } from "./Sync"
 
 export type AccountState =
 	/** `reachable` is false in a copy with no server behind it, where there is nothing to sign in to. */
-	| { readonly _tag: "SignedOut"; readonly reachable: boolean; readonly was: string | null }
+	| {
+			readonly _tag: "SignedOut"
+			readonly reachable: boolean
+			readonly was: string | null
+			/** The server didn't answer, so whether anyone is signed in isn't known. */
+			readonly away?: boolean
+	  }
 	| { readonly _tag: "SignedIn"; readonly device: Device }
 
 let state: AccountState = { _tag: "SignedOut", reachable: false, was: null }
@@ -99,6 +106,9 @@ export const onWork = (listener: (changed: readonly StateKey[]) => void): (() =>
 	return () => void workListeners.delete(listener)
 }
 
+/** The app is on the page, and has read what was on this device. */
+let opened = false
+
 /** What this page was opened with has changed since. */
 let behind = false
 
@@ -116,12 +126,22 @@ const refresh = Effect.gen(function* () {
 	}
 	// Someone else signed in here: the last family's work is not theirs to see.
 	const mine = kept !== null && kept.person === me.person
-	if (kept !== null && !mine) forgetKid()
+	if (kept !== null && !mine) {
+		forgetKid()
+		dropAside()
+	}
 	const family = yield* client.family()
 	const device: Device = mine
 		? { ...kept, mcp: me.mcp, family }
 		: newDevice(me.person, me.mcp, family)
 	const kid = pickKid(family, device.kid)
+	if (device.kid === null && kid !== null && hasWorkHere()) {
+		// A child may be in the middle of it: ask again when they are done.
+		if (busy()) return
+		setAside(me.person)
+		// An open page still has that work in mind, and must not write it down as this kid's.
+		if (opened) return yield* reload
+	}
 	if (kid !== device.kid) {
 		if (device.kid !== null) putAway()
 		yield* activate(device, kid)
@@ -150,6 +170,8 @@ export const openAccount = async (): Promise<void> => {
 	}
 	await live(refresh.pipe(Effect.timeout("4 seconds"))).catch(() => {
 		// Out of reach: the library and lessons work signed out, and keepUp asks again.
+		if (state._tag === "SignedOut" && !state.reachable)
+			become({ _tag: "SignedOut", reachable: false, was: kept?.person ?? null, away: true })
 	})
 }
 
@@ -224,6 +246,7 @@ const whenSeen = <E>(step: Effect.Effect<void, E, FamilyClient>) =>
 /** Follows the server while the page is open: work goes up, the agent's changes come down. */
 export const keepUp = (): void => {
 	if (!served()) return
+	opened = true
 	const everySoOften = Effect.all(
 		[
 			whenSeen(sendWork).pipe(Effect.repeat(Schedule.spaced("4 seconds"))),
@@ -291,6 +314,33 @@ export const removeKid = (id: string) =>
 		yield* activate({ ...device, family }, pickKid(family, null))
 		yield* reload
 	})
+
+/** Puts what was done here before signing in with the kid the parent says did it. */
+export const giveAside = (id: string) =>
+	Effect.gen(function* () {
+		const client = yield* FamilyClient
+		const device = yield* signedIn
+		const aside = asideFor(device.person)
+		if (aside === null) return
+		// The server joins each part with what it has, so trying again after a failure adds nothing twice.
+		for (const [key, value] of Object.entries(aside.parts))
+			yield* client.putState({
+				params: { kid: id, key: key as StateKey },
+				payload: { value: value as Schema.Json },
+			})
+		dropAside()
+		settle(yield* signedIn)
+		if (id !== device.kid) return
+		const taken = yield* takeUp(yield* signedIn)
+		settle(taken.device)
+		yield* reload
+	})
+
+/** Takes it off this device for good. */
+export const leaveAside = Effect.sync(() => {
+	dropAside()
+	become({ ...state })
+})
 
 /** Puts one kid's work away and takes up another's. Needs the server, so nothing unsent is lost. */
 export const switchKid = (id: string) =>

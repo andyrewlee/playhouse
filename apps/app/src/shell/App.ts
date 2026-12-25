@@ -20,6 +20,7 @@ import { Html } from "effect/ui/html"
 import { levelsForPage } from "../course/parts"
 import { touchedSet } from "../parent/plan"
 import { hrefOf } from "../router"
+import { AccountNotice } from "../islands/account/AccountNotice"
 import { Attempts, Played, Settings } from "../islands/atoms"
 import { BreakReminder } from "./BreakReminder"
 import { LevelGate } from "./LevelGate"
@@ -158,7 +159,7 @@ export const App = Html.component({
 					.ref(PageRef)
 					.attrs({ id: "main", tabindex: "-1" })
 					.class("app-page", calm)
-					.children(page),
+					.children([AccountNotice(h, { key: "account", props: {} }), ...page]),
 			},
 		})
 	},
