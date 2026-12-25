@@ -17,7 +17,7 @@ Hearing sounds inside words is one of the two best early predictors of reading, 
 
 - Syllable cards (to print): only 1- and 2-beat animals (fish, cow, duck, monkey, turtle, zebra). Save butterfly and elephant for Unit 6.
 - Printable (to print; a one-clap and two-clap mat, plus 4 animal cards to cut out).
-- 3 or 4 toy animals, and a drum or an upside-down pot and spoon.
+- 3 or 4 toy animals, with a fish and a monkey if you have them (their cards work too), and a drum or an upside-down pot and spoon.
 - Red and green paper circles; 4 feelings faces (happy, sad, mad, scared) drawn on a card.
 
 ## Before you start
@@ -56,7 +56,7 @@ No screen today? Do the same with the syllable cards.
 
 ### 4. Play it (5-8 min, off screen): session B
 
-**Session A, first round (3 min).** Right after the screen, play one short round of this, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, play Knock-Knock Zoo with just the fish, cow, monkey and turtle cards. Each card gets a robot voice, a clap and a house on the mat. **Session B** plays the whole game.
 
 - **Knock-Knock Zoo (the game).** Put the animal cards face down in a pile, with the one-clap and two-clap mat beside it. Take turns. On your turn, knock twice and flip the top card. The flipper says the name in robot voice and claps it; the other player claps it too, to check. Same claps? The card goes into its house on the mat. Different claps? Say it slowly together and try again. On one of your turns, clap wrong on purpose ("Turtle: one clap!") so your child can catch you. Whoever flips the last card drums the whole zoo on the pot: every animal on the mat, one name at a time.
 - **Animal stomp.** Your child picks a card and chooses how its name moves: claps, drum beats or elephant stomps across the room, one per part. "Tur-tle": stomp, stomp.
@@ -81,7 +81,7 @@ Past 10 minutes? Play one minute of Red Light, Green Light.
 ## Questions to ask
 
 - **Warm-up:** Hold up the fish and the monkey, say each name once, and ask your child to clap each. One clap and then two? Go straight to the card game. A fast burst for both? Start with robot voice and their hand under their chin.
-- **Ask, don't tell:** "How many claps do you think turtle gets?" "Why does frog live in the one-clap house?" "What will happen if we say monkey really, really slowly?" Spot the mistake: Teddy claps cow twice, "co-ow!" "Is Teddy right?"
+- **Ask, don't tell:** "How many claps do you think turtle gets?" "Why does cow live in the one-clap house?" "What will happen if we say monkey really, really slowly?" Spot the mistake: Teddy claps cow twice, "co-ow!" "Is Teddy right?"
 - **If your child is stuck:** "Say it like a robot with me: tur... tle. Did your chin drop once or twice?" Then clap it with your hands around theirs. Show them, then let them do the next one themselves.
 - **When they get it right:** "How do you know tiger gets two claps and not one? Stomp it to show me." Then take it somewhere new: clap the animals in tonight's bedtime book.
 - **Come back to it:** Two or three days later, when a cat or a bird goes by on a walk, ask "How many claps for that one?" with no warning.

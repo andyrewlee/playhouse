@@ -52,7 +52,7 @@ No screen today? Ask the same questions in the mini book.
 
 ### 4. Play it (5-8 min, off screen): session B
 
-**Session A, first round (3 min).** Right after the screen, play one short round of this, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, play one hide each of Where's Duck? You hide her first and ask who and where; then your child hides her for you. The mini book waits for tomorrow. **Session B** plays the whole game.
 
 - **Read Little Duck's Walk with PEER.** The pictures are simple, so you tell the story as you turn the pages. Page 1: **Say: Duck is swimming in the water. Who is this? Where is she?** Page 2: **Say: Frog jumps off a log. Splash! Duck is all wet.** Pause here, the unit's feelings stop. Make a mad face for Duck. **Say: Look at my Duck face. How does she feel?** *Mad!* **Say: Duck feels mad. What could she do?** Be turtles together for one breath. Page 3: **Say: Who is up high? Where is the owl?** Page 4: **Say: Night night, Duck, in your cozy ___.** *Nest!*
 - **Where's Duck? (the game).** Take turns being the hider and the finder. The hider chooses a spot for the toy duck (in the "pond" towel, on a pillow "log", under a chair, behind a book) while the finder covers their eyes. The finder looks, and the hider asks two questions: **Say: Who did you find? Where was she?** A where answer ("on the log", "under the chair") gets a big quack from the hider. On one of your turns as finder, give a silly wrong where ("She was on the moon!") so they can fix you. After three hides each, Duck goes to sleep in the towel nest, and the last finder tucks her in.

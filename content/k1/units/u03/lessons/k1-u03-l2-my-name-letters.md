@@ -15,7 +15,7 @@ Letter knowledge strongly predicts reading. Children know their own first letter
 
 ## Materials
 
-- Name card (to print); letter tiles (to print) for {{name_letters}}, or magnet letters.
+- Name card (to print); letter tiles (to print) for {{name_letters}}, or capitals written on squares of paper.
 - Letter cards (to print): your child's first letter plus 2 very different ones.
 - Printable (to print; Build My Name mat and My Letter page).
 - An envelope, a stuffed animal, playdough; red and green paper circles; 4 feelings faces.
@@ -55,7 +55,7 @@ No screen today? Use your child's name card and letter cards.
 
 ### 4. Play it (5-8 min, off screen): session B
 
-**Session A, first round (3 min).** Right after the screen, play one short round of this, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, hide only the first-letter card somewhere easy. Your child finds it, says its name, and puts its tile in the first box of the Build My Name mat. Leave the engine there for tomorrow. **Session B** plays the whole game.
 
 - **Engine Hunt (the game).** While your child hides their eyes, tuck the 3 letter cards around the room: under a cushion, behind a book, in a shoe. Take turns hunting, one card per turn, and the hunter chooses where to look. Found their first letter? It's the engine: the finder says its name (on your turn, say it and they echo), and they put the matching engine tile in the first box of the Build My Name mat. Found another letter? It's a visitor: you say its name and it waits on the side. Once the engine is home, take turns pulling a tile from the bowl and matching it to the model, left to right like train cars. Whoever places the last car drives the train: a finger along the name, "Choo choo, {{child_name}}!"
 - **My Letter page.** Your child presses playdough balls along their big first letter, saying its name each time they press.

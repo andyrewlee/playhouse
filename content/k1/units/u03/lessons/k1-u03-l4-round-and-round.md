@@ -22,7 +22,7 @@ Most 3-year-olds can draw a circle when shown how. Children who copy basic shape
 
 ## Before you start
 
-- Tape the paper at your child's shoulder height; upright paper helps little wrists. For session A's first round, set out the salt tray.
+- Tape the paper at your child's shoulder height; upright paper helps little wrists. For session A's first round, set out the salt tray. Use flour instead if your child still tastes everything, and stay beside them.
 - Put a green dot near the top. Every circle starts there and goes round to the left, like C.
 - Circles on paper should be big, at least 5 to 8 cm across, with no lines to stay inside.
 
@@ -51,7 +51,7 @@ No screen today? Finger-trace the ball stroke card.
 
 ### 4. Play it (5-8 min, off screen): session B
 
-**Session A, first round (3 min).** Right after the screen, play one short round of this, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, bring out the salt tray for sand ponds. Your child draws three or four ponds with one finger, and shakes the tray smooth after each. Crayons wait for tomorrow. **Session B** plays the whole game.
 
 Big body first, then smaller, a minute or two each:
 

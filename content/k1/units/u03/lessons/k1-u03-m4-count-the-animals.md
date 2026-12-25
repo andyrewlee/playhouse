@@ -50,11 +50,11 @@ No screen today? Do the same with toy animals and the box.
 
 ### 4. Play it (5-8 min, off screen): session B
 
-**Session A, first round (3 min).** Right after the screen, play one short round of this, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, grow the parade once: start with one animal and add one at a time, up to four. Your child counts the whole line each time, one touch for each. **Session B** plays the whole game.
 
 - **The Parade Grows (the game).** Start the parade with one animal on the table and the other four in a basket. Take turns. On your turn, choose an animal from the basket and add it to the end of the line, then count the whole parade, touching each animal once. The other player watches and says "Yes!" or "Count again!" On one of your turns, skip an animal on purpose so your child can catch it. Whoever counts the parade at five gets to lead it: march the animals around the room, one touch and one number for each as they go back in the basket.
 - **Animal train.** On the printable train your child puts one bear in each car, then counts the riders: 3, then 4, then 5.
-- **Bear line.** One bear per circle on the mat. Your child counts each bear, sliding it off as they count.
+- **Bear line.** One bear in each box on the mat. Your child counts each bear, sliding it off as they count.
 - **Count the line.** On page 2 your child touches each animal in a row and counts. Say the total together.
 
 Past 10 minutes? Play one minute of Red Light, Green Light.

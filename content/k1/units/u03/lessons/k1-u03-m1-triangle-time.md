@@ -15,7 +15,7 @@ Spatial skills can be trained, and the gains last. Parents' spatial words go wit
 
 ## Materials
 
-- Shape cards (to print): a big and a small triangle, a tipped one, a circle, a square.
+- Shape cards (to print): 4 triangles (big and small, at least one of them tipped), 2 circles, 2 squares.
 - Printable (to print; Triangle or Not? and Build a Triangle).
 - 3 craft sticks or straws of the same length; a triangle cracker or paper triangle.
 - Red and green paper circles; 4 feelings faces (happy, sad, mad, scared) drawn on a card.
@@ -52,7 +52,7 @@ No screen today? Do the same with the cards and your drawings.
 
 ### 4. Play it (5-8 min, off screen): session B
 
-**Session A, first round (3 min).** Right after the screen, play one short round of this, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, feed the fox: use two triangle cards, one circle and your drawing with the gap. Your child says what the fox eats and what gets a "no thanks". **Session B** plays the whole game.
 
 - **Fox Snack (the game).** Make a fox with your hand (thumb and fingers are the mouth) or use a toy fox. Mix the shape cards with your two not-triangle drawings, face down in a pile. **Say: The fox only eats triangles.** Take turns flipping a card. A triangle? The flipper counts its corners and feeds the fox: crunch! Not a triangle? The flipper says why ("round", "four corners", "it has a gap") and it goes in the "no thanks" pile. On one of your turns, try to feed the fox the gap drawing so your child can stop you. When the fox has eaten 4 triangles he gives a big burp and is full, and you share the triangle snack, corners first.
 - **Build a triangle.** Your child lays 3 sticks on the mat's outline. Slide one away. **Say: Is it a triangle now?** *No, it's open!* They close it again.

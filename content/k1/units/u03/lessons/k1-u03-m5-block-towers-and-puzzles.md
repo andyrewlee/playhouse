@@ -50,7 +50,7 @@ No screen today? Use real blocks and the position cards.
 
 ### 4. Play it (5-8 min, off screen): session B
 
-**Session A, first round (3 min).** Right after the screen, play one short round of this, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, make two Tower Twins: you build the 3-block tower card, then the 3-in-a-row card, and your child builds a twin beside each. **Session B** plays the whole game.
 
 - **Tower Twins (the game).** Take turns being the builder and the copier. The copier covers their own eyes while the builder makes a secret 2- or 3-block tower from one of the Copy My Tower cards. **Say: Ready, open!** The copier builds a twin right beside it, and both players check from the bottom up: "Yellow, yellow. Red, red. Twins!" Twins? The copier chooses a spot for the toy animal (on top, next to or under a block bridge) and says where it is. Not twins yet? Point to the first block that's different and fix it together. On one of your turns as copier, put a block in the wrong place so they can catch it. After three towers each, the big wind blows them all down.
 - **Turtle puzzle.** Your child fits the 4 pieces onto the faint picture. **Say: Does it fit? Try turning it.**

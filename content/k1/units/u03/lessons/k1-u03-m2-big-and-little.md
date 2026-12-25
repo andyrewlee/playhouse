@@ -52,7 +52,7 @@ No screen today? Do the same with the big-little cards.
 
 ### 4. Play it (5-8 min, off screen): session B
 
-**Session A, first round (3 min).** Right after the screen, play one short round of this, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, play Bear Breakfast with three pairs of cards. Your child holds each pair side by side, says which is bigger, and feeds the two animals. **Session B** plays the whole game.
 
 - **Bear Breakfast (the game).** Put the big-little cards face down in pairs on the floor, with the big animal and its big bowl on one side and the little animal and its little bowl on the other. Take turns. On your turn, choose a pair and flip both cards. The flipper holds them side by side and says which is bigger, then feeds the big card to the big animal's bowl and the little card to the little one's: "Yum!" On some of your turns, feed them the wrong way round so your child can catch it. When every card is gone, both animals pat their tummies, and whoever flipped the last pair chooses which animal gets carried to bed first.
 - **Three bears in a row.** With the paper bears, help your child line them up little to big. **Say: Which one is littlest? Which comes next?** This is with your help.

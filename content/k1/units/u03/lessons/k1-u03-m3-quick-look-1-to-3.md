@@ -16,7 +16,7 @@ Children typically name 1 and 2 instantly around 2, and up to 4 around 4, so 1 t
 ## Materials
 
 - Dot cards 1, 2 and 3 (to print), dice and line patterns only.
-- Bear counters (to print), or buttons.
+- Bear counters (to print), or small blocks.
 - Printable (to print; Peekaboo Pond and Quick Look Dots).
 - A cup you can't see through, a dish towel, 3 toy animals; red and green paper circles; 4 feelings faces.
 
@@ -55,7 +55,7 @@ No screen today? Flash the dot cards the same way.
 
 ### 4. Play it (5-8 min, off screen): session B
 
-**Session A, first round (3 min).** Right after the screen, play one short round of this, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, play Peek and Keep with 6 bears and only 1 or 2 under the cup. If that is easy, hide 3 once. **Session B** plays the whole game.
 
 - **Peek and Keep (the game).** Put a pile of 12 bear counters between you and a cup on the table. Take turns being the hider and the peeker. The hider chooses 1, 2 or 3 bears and hides them under the cup while the peeker covers their own eyes. Then the hider lifts the cup for a 2-second peek and covers again. The peeker says how many, and the hider lifts the cup to check. Right? The peeker keeps those bears in their den, their side of the table. Not right? Look together, say the number together, and the bears go back to the pile. When the pile is empty, the bears in both dens have a picnic.
 - **Peekaboo Pond.** Flip a printable card for a quick look and back. **Say: How many frogs?** Turn it up to check together.
@@ -82,7 +82,7 @@ Past 10 minutes? Play one minute of Red Light, Green Light.
 - **Ask, don't tell:** "How did you see the three bears so fast?" "What do you think will happen if I put the three bears in a line instead of a clump?" "How do you know it was two and not three?" Spot the mistake: Teddy peeks at 3 bears and says "Two!" "Is Teddy right?"
 - **If your child is stuck:** "Let's peek again, a bit longer. Can you see two bears and one more?" Then leave the cup up and touch each bear together. Show them, then let them do the next one themselves.
 - **When they get it right:** "How do you know there were three bears under the cup? Show me three with your fingers." Then take it somewhere new: "How many birds are on the fence? Quick look!"
-- **Come back to it:** Two or three days later, at snack time, put 1, 2 or 3 berries under your hand, peek, and ask "How many?"
+- **Come back to it:** Two or three days later, at snack time, put 1, 2 or 3 crackers under your hand, peek, and ask "How many?"
 
 ## Scaffold
 
@@ -103,11 +103,11 @@ Past 10 minutes? Play one minute of Red Light, Green Light.
 
 ### Camera eyes (4 min)
 
-**You need:** bear counters, a few buttons, the dish towel
+**You need:** bear counters, 3 spoons, the dish towel
 
-Your child is a camera. They close their eyes while you set out a small scene, like 2 bears and 1 button, and cover it with the towel. Lift the towel for about 2 seconds and say "Click!", then cover it. They tell what their camera saw: how many bears and how many buttons. Lift the towel to check. Keep each kind at 1, 2 or 3. Then you are the camera, and once you squint your eyes almost shut, take a blurry picture and guess wrong, so they see that a camera needs a clear look.
+Your child is a camera. They close their eyes while you set out a small scene, like 2 bears and 1 spoon, and cover it with the towel. Lift the towel for about 2 seconds and say "Click!", then cover it. They tell what their camera saw: how many bears and how many spoons. Lift the towel to check. Keep each kind at 1, 2 or 3. Then you are the camera, and once you squint your eyes almost shut, take a blurry picture and guess wrong, so they see that a camera needs a clear look.
 
-> **Say:** “You are a camera. Eyes open... click! Now the picture is in your head. How many bears were in your picture? How many buttons?”
+> **Say:** “You are a camera. Eyes open... click! Now the picture is in your head. How many bears were in your picture? How many spoons?”
 
 **Look for:** Your child names both small groups after one quick look without counting out loud, and the check matches. A 1 and a 2 is a great start before 2 and 3.
 
