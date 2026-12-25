@@ -80,69 +80,112 @@
     "screens": [
       {"type": "show", "say": "The mean absolute deviation is the mean of the distances from the mean. Step 1: find the mean. Step 2: find each value's distance from it. Step 3: find the mean of the distances.", "show": [{"text": "Bus A: 3, 7, 5, 5, 4, 6 minutes late"}, {"text": "Mean: 5"}, {"text": "Distances: 2, 2, 0, 0, 1, 1"}, {"text": "MAD: 6 ÷ 6 = 1 minute"}]},
       {
-        "type": "equation",
-        "say": "Bus B was late a total of 30 minutes over 6 days. Share the total equally among the days. What is the mean number of minutes late?",
-        "a": 30,
-        "b": 6,
-        "op": "÷",
-        "options": [4, 5, 6],
-        "answer": 5,
-        "hints": [
-          "The mean shares the total equally. How many days share the 30 minutes?",
-          "Divide the total by the number of days."
-        ]
-      },
-      {
         "type": "choose",
-        "say": "Bus B's times are 0, 10, 1, 9, 5 and 5 minutes, and the mean is 5. Which list shows how far each time is from the mean?",
-        "options": [{"text": "-5, 5, -4, 4, 0, 0"}, {"text": "0, 10, 1, 9, 5, 5"}, {"text": "5, 5, 4, 4, 0, 0"}],
+        "say": "The values are 4, 6, 10 and 12. The mean is 8. What are the distances from the mean?",
+        "options": [
+          {"text": "4, 6, 10, 12"},
+          {"text": "-4, -2, 2, 4"},
+          {"text": "4, 2, 2, 4"},
+          {"text": "2, 4, 2"},
+          {"text": "0, 2, 6, 8"}
+        ],
         "answer": 2,
         "hints": [
-          "A distance on a number line is never negative. How far is 0 from 5?",
-          "Count the spaces from each time to 5. How far is 10 from 5? How far is 1 from 5?"
+          "Put your finger on 8 on a number line. How many marks is it to each value?",
+          "Can a distance be less than 0? How many distances should there be?"
         ]
       },
       {
-        "type": "equation",
-        "say": "Bus B's distances from the mean add up to 18 minutes over 6 days. What is Bus B's MAD?",
-        "a": 18,
-        "b": 6,
-        "op": "÷",
-        "options": [3, 6, 12],
+        "type": "choose",
+        "say": "Bus B was 0, 10, 1, 9, 5 and 5 minutes late. Its mean is 5. What is its MAD?",
+        "options": [
+          {"text": "0 minutes"},
+          {"text": "3 minutes"},
+          {"text": "4.5 minutes"},
+          {"text": "5 minutes"},
+          {"text": "18 minutes"}
+        ],
+        "answer": 1,
+        "hints": [
+          "How far is each day from 5? Do the days that sit right on 5 count as days?",
+          "Add the distances. How many days share that total?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the steps for finding a MAD in order.",
+        "items": [
+          {"text": "Add the values and divide by how many there are"},
+          {"text": "Find how far each value is from the mean"},
+          {"text": "Add up all the distances"},
+          {"text": "Divide by how many values there are"}
+        ],
+        "hints": [
+          "What do you need to know before you can say how far a value is from it?",
+          "What does the M in MAD stand for? How do you find one of those from the distances?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Six distances from the mean are 2, 2, 0, 0, 1 and 1. Pat adds them, gets 6, divides by 4 and says the MAD is 1.5. What went wrong?",
+        "options": [
+          {"text": "Pat should have left the total as 6."},
+          {"text": "Pat should have divided by 3, because there are three different distances."},
+          {"text": "Pat should have made some distances negative."},
+          {"text": "Pat should have divided by 6, because the two zeros are days too."},
+          {"text": "Nothing went wrong."}
+        ],
         "answer": 3,
         "hints": [
-          "The MAD is the mean of the distances. How many distances are there?",
-          "Share the 18 minutes of distance equally among the 6 days."
+          "How many values are in the data?",
+          "A day that is 0 away from the mean is still a day. Did Pat count it?"
         ]
       },
       {
         "type": "choose",
-        "say": "Both buses are 5 minutes late on average. Bus A's MAD is 1 minute and Bus B's MAD is 3 minutes. Which bus is easier to plan around?",
-        "options": [{"text": "Bus B, because its MAD is bigger"}, {"text": "Bus A, because its times stay closer to the mean"}, {"text": "Neither, because the means are equal"}],
+        "say": "Bus A's MAD is 1 minute and Bus B's is 3 minutes. Both have a mean of 5 minutes late. Which are true? Choose every one.",
+        "options": [
+          {"text": "Bus A is easier to plan around."},
+          {"text": "Bus B is later than Bus A on average."},
+          {"text": "On average, Bus B's days are 3 minutes away from 5."},
+          {"text": "Bus B is always exactly 3 minutes late."},
+          {"text": "Bus A's times stay closer to the mean."}
+        ],
+        "answer": [0, 2, 4],
+        "hints": [
+          "What does the mean tell you? What does the MAD tell you?",
+          "Does a MAD say what happens every day, or how far the days are from the mean on average?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The values 2, 4, 8, 10 have a mean of 6. Subtracting 6 gives -4, -2, 2 and 4. Why don't we just average these?",
+        "options": [
+          {"text": "Negative numbers can't be averaged."},
+          {"text": "The mean has to be the smallest number."},
+          {"text": "They are too small to be useful."},
+          {"text": "They add to 0, so every data set would seem to have no spread."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Add them up. What do you get?",
+          "The mean is the balance point. What always happens when you put what is above it with what is below it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which set of four values has a mean of 10 and a MAD of 5?",
+        "options": [
+          {"text": "10, 10, 10, 10"},
+          {"text": "5, 5, 15, 15"},
+          {"text": "5, 10, 10, 15"},
+          {"text": "0, 10, 10, 20"},
+          {"text": "9, 9, 11, 11"}
+        ],
         "answer": 1,
         "hints": [
-          "Planning is easy when the bus does about the same thing every day. Does a small MAD or a big MAD mean that?",
-          "A MAD of 1 means a typical day is about 1 minute from the mean. A MAD of 3 means about 3 minutes. Which is steadier?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "What does Bus B's MAD of 3 minutes tell you?",
-        "options": [{"text": "On average, a day's time is 3 minutes away from the mean of 5"}, {"text": "Bus B is always exactly 3 minutes late"}, {"text": "Bus B's latest day was 3 minutes late"}],
-        "answer": 0,
-        "hints": [
-          "The MAD is a mean of distances. Distances from what?",
-          "Bus B's distances were 5, 5, 4, 4, 0 and 0. Is any of them exactly 3? So what does the 3 describe?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "The values 2, 4, 8, 10 have a mean of 6. If you subtract the mean without making the differences positive, you get -4, -2, 2 and 4. Why don't we use these to measure variation?",
-        "options": [{"text": "Negative numbers can't be divided"}, {"text": "They add up to 0, so every data set would look like it has no variation"}, {"text": "The mean must be the smallest value"}],
-        "answer": 1,
-        "hints": [
-          "Add -4, -2, 2 and 4. What do you get?",
-          "The values below the mean and above the mean balance out. Would that happen for any data set?"
+          "Do all the sets have a mean of 10? Then compare the distances.",
+          "If the MAD is 5, what must the four distances add up to?"
         ]
       },
       {

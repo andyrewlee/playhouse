@@ -78,69 +78,116 @@
       {"type": "show", "say": "Choose measures to fit the data. Symmetric with no outliers: the mean and the MAD. Skewed or with outliers: the median and the IQR. A question about fair shares or totals: the mean.", "show": [{"text": "Symmetric: mean and MAD"}, {"text": "Skewed or outliers: median and IQR"}, {"text": "Fair share of a total: mean"}]},
       {
         "type": "choose",
-        "say": "Allowances in dollars: 5, 5, 6, 8, 8, 10, 10, 10, 12, 56. The mean is 13 and the median is 9. Which better describes a typical allowance?",
-        "options": [{"text": "The mean, 13 dollars"}, {"text": "The median, 9 dollars"}, {"text": "Both describe it equally well"}],
-        "answer": 1,
+        "say": "Allowances in dollars are 5, 5, 6, 8, 8, 10, 10, 10, 12 and 56. The mean is 13 and the median is 9. Your friend says, \"The average is 13, so 13 is typical.\" What is the best answer?",
+        "options": [
+          {"text": "Yes. The mean is always typical."},
+          {"text": "No. The mean was worked out wrong."},
+          {"text": "No. The typical allowance is 10, because it comes up most."},
+          {"text": "No. Nine of the ten kids get less than 13. The 56 pulls the mean up."},
+          {"text": "Yes. 13 is close to 12."}
+        ],
+        "answer": 3,
         "hints": [
-          "How many of the 10 kids get more than 13 dollars?",
-          "One allowance is far from the rest. Which measure does it pull, and which measure stays near most of the kids?"
+          "How many of the ten kids get 13 dollars or more?",
+          "Which value is far from the crowd? Which measure does it drag along?"
         ]
       },
       {
         "type": "sort",
-        "say": "Which pair of measures fits each data set best?",
+        "say": "Which pair of measures fits each set of data?",
         "bins": [{"text": "Mean and MAD"}, {"text": "Median and IQR"}],
         "items": [
-          {"text": "Symmetric, with no outliers", "bin": 0},
-          {"text": "Skewed right, with a long tail", "bin": 1},
-          {"text": "One value far from all the rest", "bin": 1},
-          {"text": "Mound shaped, with the mean and median about equal", "bin": 0},
+          {"text": "Heights of 30 sixth graders in a mound shape", "bin": 0},
           {"text": "Home prices on a street with one mansion", "bin": 1},
-          {"text": "Heights of 30 sixth graders, close to symmetric", "bin": 0}
+          {"text": "Points that match on both sides of 50", "bin": 0},
+          {"text": "Wait times: mostly short, a few very long", "bin": 1},
+          {"text": "Mile times when one runner fell", "bin": 1},
+          {"text": "Leaf lengths with no outliers, even on both sides", "bin": 0}
         ],
         "hints": [
-          "Is there anything in the data that could pull the mean away from most of the values?",
-          "A long tail or an outlier pulls the mean and the MAD. When nothing pulls them, they use every value and work well."
+          "Is there anything far out that could pull the mean and the MAD?",
+          "Picture the dots. Do both sides match, or does one side have a tail or a lonely dot?"
         ]
       },
       {
         "type": "choose",
         "say": "A data set has a mean of 30 and a median of 22. What shape is it most likely?",
-        "options": [{"text": "Skewed right"}, {"text": "Skewed left"}, {"text": "Symmetric"}],
+        "options": [
+          {"text": "Skewed right"},
+          {"text": "Skewed left"},
+          {"text": "Symmetric"},
+          {"text": "It has two clusters."},
+          {"text": "You can never tell."}
+        ],
         "answer": 0,
         "hints": [
-          "The mean is pulled toward the long tail. Is the mean above or below the median here?",
-          "The mean is higher, so some large values are pulling it up. Which side are those large values on?"
+          "Which way was the mean pulled away from the median?",
+          "What kind of values would pull it that way? Which side of the plot are they on?"
         ]
       },
       {
         "type": "choose",
-        "say": "A team scored 46, 48, 49, 49, 51, 51, 52 and 54 points. The mean and median are both 50, and the MAD is 2. Which summary fits best?",
-        "options": [{"text": "A median of 50 points with no measure of variation"}, {"text": "The range only, 8 points"}, {"text": "A mean of 50 points with a MAD of 2 points"}],
-        "answer": 2,
-        "hints": [
-          "Is the data symmetric or skewed? Does it have outliers?",
-          "A good summary gives a center and a variation. When nothing pulls the mean, which pair uses every value?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Five friends will split a restaurant bill evenly. Which measure of center tells what each one pays?",
-        "options": [{"text": "The mean, because it is the fair share of the total"}, {"text": "The median, because it ignores the most expensive meal"}, {"text": "The IQR, because it shows the middle half"}],
-        "answer": 0,
-        "hints": [
-          "Splitting evenly means adding everything up and sharing it. Which measure is found that way?",
-          "The IQR is not a measure of center at all. Of the other two, which one is built from the total?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Test scores: 45, 85, 88, 90, 92, 93, 95. The mean is 84 and the median is 90. Which is the best description?",
-        "options": [{"text": "Skewed right, so report the mean, 84"}, {"text": "Skewed left, so report the median, 90"}, {"text": "Symmetric, so report the mean, 84"}],
+        "say": "Four friends pay $6, $8, $9 and $25 for lunch and want to split the bill evenly. What does each one pay, and what is that number called?",
+        "options": [
+          {"text": "$8.50, the median"},
+          {"text": "$12, the mean"},
+          {"text": "$19, the range"},
+          {"text": "$12, the median"},
+          {"text": "$48, the total"}
+        ],
         "answer": 1,
         "hints": [
-          "Which value is far from the rest? Is it a low score or a high score?",
-          "The tail is toward the lesser values. Which measure of center is not pulled toward that tail?"
+          "What do you do with all four amounts to split them evenly?",
+          "Is this question about a typical lunch, or about sharing a total?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Test scores are 45, 85, 88, 90, 92, 93 and 95. The mean is 84 and the median is 90. Which is the best summary?",
+        "options": [
+          {"text": "Skewed right, so the mean, 84"},
+          {"text": "Skewed left, so the mean, 84"},
+          {"text": "Symmetric, so the mean, 84"},
+          {"text": "Skewed right, so the median, 90"},
+          {"text": "Skewed left, so the median, 90"}
+        ],
+        "answer": 4,
+        "hints": [
+          "Which score is far from the rest? Which side of the plot is it on?",
+          "How many of the seven students scored above 84? Is that a typical score?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Match each question to the number that answers it.",
+        "items": [
+          {"text": "What does a typical home cost on a street with one mansion?"},
+          {"text": "If 5 friends share the bill evenly, what does each one pay?"},
+          {"text": "How far apart are the middle half of the wait times?"},
+          {"text": "How far from 50 are the team's scores, on average?"}
+        ],
+        "spots": [{"text": "The IQR"}, {"text": "The mean"}, {"text": "The MAD"}, {"text": "The median"}],
+        "answer": [3, 1, 0, 2],
+        "layout": "column",
+        "hints": [
+          "Does each question ask for a typical value, a fair share or a spread?",
+          "For the two spreads, which one is measured from the mean? Which one is the width of the box?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A company says, \"Our average salary is $66,000.\" The salaries, in thousands, are 30, 32, 35, 35, 38, 40 and 250. What is fair to say?",
+        "options": [
+          {"text": "It is a lie. The mean is not 66."},
+          {"text": "It is true, and it is the best number to report."},
+          {"text": "It is about the mean, but 6 of the 7 workers earn 40 or less."},
+          {"text": "It is the median, so it is typical."},
+          {"text": "The company should report the 250."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Add the salaries and divide by 7. Is the company's number a real measure?",
+          "Would a new worker expect to be paid close to 66 thousand? What would tell them more?"
         ]
       },
       {

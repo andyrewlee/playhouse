@@ -77,77 +77,106 @@
     "screens": [
       {"type": "show", "say": "The interquartile range is Q3 minus Q1. It is the width of the box, and it tells how spread out the middle half of the data is.", "show": [{"text": "IQR = Q3 - Q1"}, {"text": "Walking times: 16 - 8 = 8 minutes"}]},
       {
-        "type": "equation",
-        "say": "For the friends' books, Q3 is 13 books and Q1 is 6 books. What is the IQR?",
-        "a": 13,
-        "b": 6,
-        "op": "-",
-        "options": [6, 7, 19],
-        "answer": 7,
-        "hints": [
-          "The IQR is the width of the box. Which quartile is at the right end of the box?",
-          "Start at Q3 and take away Q1."
-        ]
-      },
-      {
         "type": "choose",
-        "say": "The walking times have a range of 18 minutes and an IQR of 8 minutes. The 22-minute walk is changed to 60 minutes. What happens?",
-        "options": [{"text": "Both the range and the IQR grow a lot"}, {"text": "The range grows a lot, but the IQR stays the same"}, {"text": "The IQR grows, but the range stays the same"}],
+        "say": "Find the IQR of 5, 6, 8, 9, 11, 14, 16, 18.",
+        "options": [{"text": "3"}, {"text": "8"}, {"text": "9"}, {"text": "10"}, {"text": "13"}],
         "answer": 1,
         "hints": [
-          "The range is greatest minus least. Does the greatest value change?",
-          "Q3 is the middle of the upper half: 12, 13, 15, 17, 18 and the new value. Do the two middle values of that half change?"
+          "Split the list in half. What is the middle of each half?",
+          "How wide is the box from Q1 to Q3?"
         ]
       },
       {
         "type": "choose",
-        "say": "Class A's quiz scores have Q1 11 and Q3 14. Class B's have Q1 7 and Q3 16. Both medians are 13. Whose middle half varies more?",
-        "options": [{"text": "Class B, with an IQR of 9"}, {"text": "Class A, with an IQR of 3"}, {"text": "Neither, because the medians are equal"}],
+        "say": "Walking times are 4, 6, 8, 8, 9, 10, 12, 13, 15, 17, 18 and 22 minutes. The 22 is changed to 60. What happens?",
+        "options": [
+          {"text": "The range grows by 38, and the IQR stays the same."},
+          {"text": "The range and the IQR both grow a lot."},
+          {"text": "The IQR grows by 38, and the range stays the same."},
+          {"text": "The range stays the same, because there are still 12 values."},
+          {"text": "The IQR gets smaller, because the box moves."}
+        ],
         "answer": 0,
         "hints": [
-          "Equal medians tell you the centers match. What tells you about the spread of the middle half?",
-          "Find Q3 minus Q1 for each class. Which box is wider?"
+          "Which measure uses the greatest value?",
+          "Q3 is the middle of 12, 13, 15, 17, 18 and the last value. Do its two middle values change?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Class A's quiz scores have Q1 11, median 13 and Q3 14. Class B's have Q1 7, median 13 and Q3 16. Which is right?",
+        "options": [
+          {"text": "The classes are the same, because the medians match."},
+          {"text": "Class A varies more, because its Q1 is higher."},
+          {"text": "Class B's middle half varies more: its box is three times as wide."},
+          {"text": "Class B did better, because its IQR is bigger."}
+        ],
+        "answer": 2,
+        "hints": [
+          "The medians match. What tells you how spread out each middle half is?",
+          "Find the width of each box. How do they compare?"
+        ]
+      },
+      {
+        "type": "equation",
+        "say": "A data set has a Q1 of 35 and an IQR of 18. What is Q3?",
+        "a": 35,
+        "b": 18,
+        "op": "+",
+        "options": [17, 43, 53, 26, 63],
+        "answer": 53,
+        "hints": [
+          "The IQR is the width of the box. Which edge do you know, and which do you want?",
+          "Start at the left edge and move right by the width. Where do you land?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Nine ruler catches are 9, 10, 11, 12, 13, 13, 14, 15 and 16. Which changes would leave the IQR the same? Choose every one.",
+        "options": [
+          {"text": "Change the 16 to 29."},
+          {"text": "Change the 9 to 2."},
+          {"text": "Change the 14 to 20."},
+          {"text": "Change both 13s to 12."},
+          {"text": "Change the 10 to 5."}
+        ],
+        "answer": [0, 1, 3],
+        "hints": [
+          "Q1 is halfway between 10 and 11. Q3 is halfway between 14 and 15. Which values decide them?",
+          "After each change, put the list back in order. Do those four values change?"
         ]
       },
       {
         "type": "sort",
-        "say": "Is each one a measure of center or a measure of variation?",
-        "bins": [{"text": "Measure of center"}, {"text": "Measure of variation"}],
+        "say": "What does each one measure?",
+        "bins": [{"text": "Center"}, {"text": "Spread of all the data"}, {"text": "Spread of the middle half"}],
         "items": [
-          {"text": "Median", "bin": 0},
-          {"text": "Interquartile range", "bin": 1},
-          {"text": "Range", "bin": 1},
-          {"text": "Mean", "bin": 0},
-          {"text": "Q3 minus Q1", "bin": 1},
-          {"text": "The middle value in order", "bin": 0}
+          {"text": "The median", "bin": 0},
+          {"text": "The range", "bin": 1},
+          {"text": "The IQR", "bin": 2},
+          {"text": "The mean", "bin": 0},
+          {"text": "Greatest value minus least value", "bin": 1},
+          {"text": "Q3 minus Q1", "bin": 2}
         ],
         "hints": [
-          "Does it give one typical value, or tell how far apart the values are?",
-          "Anything that subtracts one value from another to get a width is a measure of variation."
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "A data set has an IQR of 10, and its Q1 is 35. What is Q3?",
-        "a": 45,
-        "b": 35,
-        "op": "-",
-        "unknown": "a",
-        "options": [25, 45, 350],
-        "answer": 45,
-        "hints": [
-          "The IQR is Q3 minus Q1. Is Q3 more or less than Q1?",
-          "The box starts at Q1 and is 10 wide. Where does it end?"
+          "Does it give a typical value, or a width?",
+          "Which widths go all the way out to the ends of the whiskers? Which stay in the box?"
         ]
       },
       {
         "type": "choose",
-        "say": "Why is the IQR a better measure of variation than the range when the data has an outlier?",
-        "options": [{"text": "It is always a bigger number than the range"}, {"text": "It uses every value in the data"}, {"text": "It uses only the middle half, so one far-out value barely moves it"}],
-        "answer": 2,
+        "say": "Farid says, \"The IQR is the number in the middle of the data.\" How would you fix it?",
+        "options": [
+          {"text": "It is the median of the upper half."},
+          {"text": "It is halfway between Q1 and Q3."},
+          {"text": "It is the range of all the data."},
+          {"text": "It is the width of the middle half of the data."},
+          {"text": "Farid is right."}
+        ],
+        "answer": 3,
         "hints": [
-          "Which values does the range use? Which values decide Q1 and Q3?",
-          "An outlier is at one end of the data. Is it inside the box or out on a whisker?"
+          "What do you subtract to find the IQR?",
+          "Is the answer to a subtraction a place on the line, or a distance?"
         ]
       },
       {

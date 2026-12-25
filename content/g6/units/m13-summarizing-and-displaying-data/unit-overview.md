@@ -29,7 +29,8 @@ Everything is household or paper. Keep the number line strips, sticky notes and 
 - About 30 coins or dry beans
 - Index cards and a marker
 - Colored pencils
-- A tape measure
+- A tape measure at least 8 feet long, and masking tape
+- A deck of playing cards
 - Two dice
 - A jar of coins with dates on them, 12 worn pencils or crayons, scissors and tape
 - A calculator

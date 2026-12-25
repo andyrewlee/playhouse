@@ -79,69 +79,108 @@
       {"type": "show", "say": "A complete summary tells how many observations, what was measured and how, its center and variation, and its pattern and any striking departures.", "show": [{"text": "How many?"}, {"text": "What, how and in what units?"}, {"text": "Center and variation"}, {"text": "Pattern and departures"}]},
       {
         "type": "choose",
-        "say": "Leo measured his tomato plants: 52, 47, 55, 18, 50, 53, 48, 58, 45, 52, 51, 42, 56, 48, 54 cm. How many observations are in his data?",
-        "options": [{"text": "15"}, {"text": "14"}, {"text": "58"}],
-        "answer": 0,
+        "say": "A report says, \"Leo's tomatoes: 51. Great year!\" What is missing? Choose everything a reader needs to know.",
+        "options": [
+          {"text": "How many plants there were"},
+          {"text": "What the 51 measures, and in what units"},
+          {"text": "Leo's favorite kind of tomato"},
+          {"text": "How much the plants vary"},
+          {"text": "How the plants were measured"}
+        ],
+        "answer": [0, 1, 3, 4],
         "hints": [
-          "Each observation is one plant's height. Is the biggest number the same as how many there are?",
-          "Touch each number in the list once as you count. Count the repeated 52 and 48 each time they appear."
+          "Could you picture the plants from this report? What would you ask Leo?",
+          "Go through the four headings on your sheet. Which are empty?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which sentence tells what was measured, how it was measured and its units?",
-        "options": [{"text": "Leo found out how big his tomato plants were."}, {"text": "Leo's plants were tall, and most of them were about the same."}, {"text": "Leo measured each plant's height from the soil to the top of its tallest stem with a tape measure, in centimeters."}],
+        "say": "Leo's plants are 52, 47, 55, 18, 50, 53, 48, 58, 45, 52, 51, 42, 56, 48 and 54 cm. How many observations are there?",
+        "options": [{"text": "13"}, {"text": "14"}, {"text": "15"}, {"text": "51"}, {"text": "58"}],
         "answer": 2,
         "hints": [
-          "Look for three things: the attribute, the tool and the units. Which sentence names a unit?",
-          "\"How big\" could mean height, width or weight. Which sentence says exactly which one?"
+          "What would one sticky note on the number line stand for?",
+          "Count every height once. Do the two 52s and the two 48s each count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence would let someone else measure the plants again in exactly the same way?",
+        "options": [
+          {"text": "I checked how big my plants were."},
+          {"text": "I used a tape measure on all 15 plants."},
+          {"text": "I measured from the soil to the top of the tallest stem, in centimeters."},
+          {"text": "The plants were about 50 centimeters."},
+          {"text": "I measured each plant carefully, twice."}
+        ],
+        "answer": 2,
+        "hints": [
+          "\"How big\" could mean height, width or weight. Which sentence leaves no doubt?",
+          "Look for where the measuring starts, where it stops and the units."
         ]
       },
       {
         "type": "sort",
         "say": "Which part of a summary does each sentence give?",
-        "bins": [{"text": "How many observations"}, {"text": "What was measured and how"}, {"text": "Center and variation"}],
+        "bins": [{"text": "What was measured and how"}, {"text": "Center and variation"}, {"text": "Pattern and departures"}],
         "items": [
-          {"text": "Leo measured 15 plants.", "bin": 0},
-          {"text": "Heights are in centimeters, from a tape measure.", "bin": 1},
-          {"text": "The median height is 51 cm.", "bin": 2},
-          {"text": "The IQR is 7 cm.", "bin": 2},
-          {"text": "There are 15 values in the list.", "bin": 0},
-          {"text": "Each plant was measured from the soil to its top.", "bin": 1}
+          {"text": "Each airplane's flight was timed with a stopwatch, in seconds.", "bin": 0},
+          {"text": "The median is 51 cm and the IQR is 7 cm.", "bin": 1},
+          {"text": "Most plants are 42 to 58 cm, but one is only 18 cm.", "bin": 2},
+          {"text": "The raisins in each box were counted by hand.", "bin": 0},
+          {"text": "The mean is 9 hours, and the range is 4 hours.", "bin": 1},
+          {"text": "The times pile up near 3 minutes, with a long tail to the right.", "bin": 2}
         ],
         "hints": [
-          "Does the sentence count, describe the measuring, or give one number that sums up the data?",
-          "The median is a measure of center and the IQR is a measure of variation. Sentences about tools and units describe the measuring."
+          "Does the sentence tell about the measuring, sum up with a number, or describe the picture?",
+          "Which sentences could you write by looking only at the outline of a dot plot?"
         ]
       },
       {
         "type": "choose",
-        "say": "In order, the heights are 18, 42, 45, 47, 48, 48, 50, 51, 52, 52, 53, 54, 55, 56, 58 cm. What is the median?",
-        "options": [{"text": "50 cm"}, {"text": "51 cm"}, {"text": "52 cm"}],
-        "answer": 1,
-        "hints": [
-          "There are 15 values, an odd number. Which position is exactly in the middle?",
-          "Count in 7 values from each end. Which value is left in the middle?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Which height is a striking departure from the overall pattern?",
-        "options": [{"text": "18 cm"}, {"text": "42 cm"}, {"text": "58 cm"}],
+        "say": "In order, the heights are 18, 42, 45, 47, 48, 48, 50, 51, 52, 52, 53, 54, 55, 56 and 58 cm. What are the median and the IQR?",
+        "options": [
+          {"text": "Median 51 cm, IQR 7 cm"},
+          {"text": "Median 51 cm, IQR 40 cm"},
+          {"text": "Median 50.5 cm, IQR 7 cm"},
+          {"text": "Median 48.6 cm, IQR 7 cm"},
+          {"text": "Median 52 cm, IQR 6 cm"}
+        ],
         "answer": 0,
         "hints": [
-          "Most heights are close together. Which value is far away from all the others?",
-          "From 42 to 58 the values are only a few centimeters apart. How far below 42 is the lowest value?"
+          "Which position is the middle of 15 values? How many are on each side?",
+          "Leave the median out. What is the middle of the lower 7? Of the upper 7?"
         ]
       },
       {
         "type": "choose",
-        "say": "Leo's notes say one seedling was eaten by a rabbit and replanted 2 weeks late. How should the summary use this?",
-        "options": [{"text": "Change the 18 cm to 51 cm so it fits the pattern"}, {"text": "Say it explains the 18 cm plant: that plant had less time to grow"}, {"text": "Leave the note out, because notes aren't data"}],
-        "answer": 1,
+        "say": "Leo's note says a rabbit ate one seedling, so he replanted 2 weeks late. What should the report do with the 18 cm plant?",
+        "options": [
+          {"text": "Erase it, because it spoils the pattern."},
+          {"text": "Change it to 42 cm, the next shortest height."},
+          {"text": "Keep it, and say why it is so short."},
+          {"text": "Keep it, and say nothing about it."},
+          {"text": "Leave out the note, because notes aren't data."}
+        ],
+        "answer": 2,
         "hints": [
-          "A summary should be honest about the data. Is it all right to change a measurement because it doesn't fit?",
-          "Did every plant grow for the same number of weeks? What does that tell you about the short plant?"
+          "Is 18 cm a wrong measurement, or a true one with a reason?",
+          "What would an honest reader want to know when they see one plant so far from the rest?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "One small box held only 12 raisins. The other 11 held 27 to 32. The notes say it was crushed and torn. What is the best thing to say?",
+        "options": [
+          {"text": "Raisins probably fell out, so this box doesn't show how many the company puts in."},
+          {"text": "The company cheats, because it puts 12 raisins in some boxes."},
+          {"text": "A typical box has about 12 raisins."},
+          {"text": "The counting must be wrong, so count again until it says 30."}
+        ],
+        "answer": 0,
+        "hints": [
+          "What do you know about how this one box was different?",
+          "Would you expect a torn box to hold everything that was put into it?"
         ]
       },
       {
