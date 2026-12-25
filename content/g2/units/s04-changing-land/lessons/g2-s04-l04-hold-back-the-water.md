@@ -171,7 +171,7 @@ Put the plans away. For problem 7, have your child look at the drawing for a ful
 
 **You need:** paper, a pencil, a die, 12 coins
 
-Draw a river down the middle of a page and 6 houses on each side, close to the bank. Each player owns one side and gets 6 coins. On your turn, spend coins or save them. A wall in front of one house costs 1, and it stops a flood of 3 or less. A side channel costs 3, and takes 2 off *every* flood on your side for the rest of the game. Then roll the die for the flood on your side: 1 is a dry week (take 1 coin), and 2 to 6 is how high the water comes. If the water on your side is 2 or higher, you lose one house, unless a wall stops it. After 8 rolls, the most houses left wins.
+Draw a river down the middle of a page and 6 houses on each side, close to the bank. Each player owns one side and gets 6 coins. On your turn, spend coins or save them. A wall in front of one house costs 1, and it stops a flood of 3 or less. A side channel costs 3, and takes 2 off *every* flood on your side for the rest of the game. Then roll the die for the flood on your side: 1 is a dry week (take 1 coin), and 2 to 6 is how high the water comes. The other player points to the house the water reaches. If the water on your side is 2 or higher, that house is lost, unless its own wall stops it. After 8 rolls each, the most houses left wins.
 
 ### Dam Fine (10 min)
 
