@@ -237,7 +237,8 @@ export const EveryoneTodayNoDeps = Html.component({
 							h.p
 								.key("away")
 								.children("The other lists couldn't be reached. Check your connection."),
-							Button(h, { key: "again", size: "sm" })
+							Button(h, { size: "sm" })
+								.key("again")
 								.on("click", EveryoneMessage.ClickedRetry())
 								.children("Try again"),
 						]
@@ -268,7 +269,8 @@ export const EveryoneTodayNoDeps = Html.component({
 						Part(h, "With you", kid.id, kid.name, kid.withYou),
 						Part(h, "On their own", kid.id, kid.name, kid.own),
 						kid.id !== family.inUse &&
-							Button(h, { key: "open", size: "sm", style: styles.open })
+							Button(h, { size: "sm", style: styles.open })
+								.key("open")
 								.disabled(model.sending > 0)
 								.on("click", EveryoneMessage.ClickedOpen({ kid: kid.id }))
 								.children(`Open ${kid.name}'s day`),
