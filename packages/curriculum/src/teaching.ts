@@ -86,7 +86,7 @@ A lesson takes one to three days. On day 1 you teach it together. On the later d
 
 **What they can share.** Reading aloud, art, music and moving, at any ages. Math and English stay their own.
 
-**Science and history together.** This works for children one or two grades apart. At the start of a school year, switch to each child in turn, and in **Settings**, under "Each subject's grade", choose the same grade of science and history for both. The same lesson then comes up for both on the same day. Ask the older one to write more, and let the younger one say or draw the answer.
+**Science and history together.** This works for children one or two grades apart. At the start of a school year, switch to each child in turn, and in **Settings**, under "Each subject's grade", choose the same grade of science and history for both. The same lesson then comes up for both on the same day. Ask the older one to write more, and let the younger one say or draw the answer. Further apart, each keeps their own lessons, and the younger one can join in for the experiments and stories.
 
 **A baby or a toddler too?** Save the lessons that need you for the nap, and read aloud with the little one on your lap. Keep beads, coins and other small things out of reach.
 
