@@ -16,7 +16,7 @@ import {
 	type PlayRound,
 	type You,
 } from "@playhouse/curriculum"
-import { placeOf } from "./board"
+import { layoutOf, placeOf } from "./board"
 import { stepsFrom } from "./solving"
 import { HEIGHT, Play, STILL, type Input, type March, type PlayEvent } from "./engine"
 import { fromRound, wordSize } from "./questions"
@@ -323,6 +323,52 @@ describe("going to a place", () => {
 		expect(march(0, true)).toEqual([])
 		while (made.nextNudge !== "here") march(1)
 		expect(march(0, true).map(({ t }) => t)).toEqual(["right", "round"])
+	})
+})
+
+describe("room on a phone", () => {
+	test("on its side, boards end above buttons that are 44 pixels high", () => {
+		const x = { min: 0, max: 10 }
+		// a stage as wide as the phone, and what is left of its height
+		for (const [wide, high] of [
+			[824, 200],
+			[824, 260],
+			[650, 185],
+			[912, 230],
+		] as const) {
+			const width = (1000 * wide) / high
+			const buttons = 980 - (1000 * 44) / high
+			const on = (board: object) =>
+				layoutOf({ at: [[1, 1]], tells: true, x, ...board } as never, width).bottom
+			// with the numbers under a grid, and the rim of a clock
+			expect(on({ on: "area", y: x }) + 60).toBeLessThanOrEqual(buttons)
+			expect(on({ on: "grid", y: { min: 0, max: 6 } }) + 60).toBeLessThanOrEqual(buttons)
+			expect(on({ on: "clock", x: { min: 0, max: 12 } }) + 39).toBeLessThanOrEqual(buttons)
+		}
+	})
+
+	test("held upright, a hero starts on nothing, and nothing wanders onto it", () => {
+		for (const width of [650, 760, 900]) {
+			const game = new Play({
+				spec: {
+					kind: "play",
+					title: "",
+					you: "steer",
+					ask: { from: "sums", values: [1, 10, 100] },
+				},
+				questions: [
+					fromRound({ aim: "make", say: "Make 311.", target: 311, values: [1, 10, 100] }),
+				],
+				seed: 1,
+				width,
+			})
+			for (let i = 0; i < 300; i++) {
+				game.step(1 / 30, STILL)
+				const hero = game.heroes[0]!
+				for (const { x, y, r } of game.things)
+					expect(Math.hypot(x - hero.x, y - hero.y) - r).toBeGreaterThan(85)
+			}
+		}
 	})
 })
 

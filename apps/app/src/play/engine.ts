@@ -24,7 +24,7 @@ import { makeRng, shuffle, type Rng } from "../engine/rng"
 import type { Visual } from "../engine/types"
 import { amount, either, fewest, goodMove } from "./adding"
 import {
-	FOOT,
+	footOf,
 	hintFor,
 	indexOf,
 	isAt,
@@ -266,6 +266,9 @@ const USUAL_TALL = 600
 const EASY_LETTERS = 40
 const SLOWEST = 0.5
 const HERO_R = 78
+/** What a hero needs around it to start on nothing, and for how long. */
+const HERO_CLEAR = HERO_R + 20
+const CLEAR_SECONDS = 12
 /** How far above its line a hero stands. */
 const ABOVE = HERO_R + 20
 const GROUND = 850
@@ -1339,7 +1342,9 @@ export class Play {
 			case "still":
 			case "wander":
 			case "come": {
-				const { columns, cw, ch } = this.grid(w, bottom - top)
+				// a stage taller than it is wide has room at its foot for a hero to start in
+				const foot = this.you === "steer" && bottom > 800 && w < HEIGHT && n <= 4 ? 800 : bottom
+				const { columns, cw, ch } = this.grid(w, foot - top)
 				const r = Math.min(most, 0.42 * Math.min(cw, ch))
 				const x = cw * ((slot % columns) + 0.5)
 				const y = top + ch * (Math.floor(slot / columns) + 0.5)
@@ -1498,7 +1503,7 @@ export class Play {
 				q.on === "line" || this.you === "hop"
 					? at.y - ABOVE
 					: this.you === "slide"
-						? FOOT - HERO_R
+						? footOf(this.width) - HERO_R
 						: at.y
 			const made: Hero = { player, x: at.x, y, air: null, moved: -Infinity, from: { x: at.x, y } }
 			this.heroes.push(made)
@@ -1523,14 +1528,25 @@ export class Play {
 		return hero
 	}
 
-	/** A place to start that is on nothing: whatever it starts on would look chosen. */
+	/**
+	 * A place to start that is on nothing: whatever it starts on would look chosen. Things that wander about
+	 * are kept clear of wherever they get to in the first seconds.
+	 */
 	private clearOf(x: number, y: number): { x: number; y: number } {
+		const now = this.time
+		const ways = this.things.flatMap((thing) =>
+			Array.from({ length: this.path === "wander" ? CLEAR_SECONDS * 2 : 1 }, (_, i) => {
+				this.time = now + i / 2
+				return this.path === "wander" ? this.placeAt(thing) : thing
+			}),
+		)
+		this.time = now
 		const room = (at: { x: number; y: number }) =>
-			Math.min(...this.things.map((thing) => Math.hypot(thing.x - at.x, thing.y - at.y) - thing.r))
+			Math.min(...ways.map((thing) => Math.hypot(thing.x - at.x, thing.y - at.y) - thing.r))
 		const most = this.bins.length > 0 ? 650 : HEIGHT - HERO_R
 		let best = { x, y }
 		for (let i = 0; i <= 8; i++)
-			for (let j = 0; j <= 8 && room(best) < HERO_R; j++) {
+			for (let j = 0; j <= 8 && room(best) < HERO_CLEAR; j++) {
 				const at = {
 					x: HERO_R + ((this.width - 2 * HERO_R) * i) / 8,
 					y: most - ((most - HERO_R) * j) / 8,

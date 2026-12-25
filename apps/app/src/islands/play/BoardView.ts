@@ -8,7 +8,7 @@ import type { Move, PlayScale } from "@playhouse/curriculum"
 import * as stylex from "@stylexjs/stylex"
 import type { Html } from "effect/ui/html"
 import {
-	FOOT,
+	footOf,
 	isRound,
 	layoutOf,
 	nameOf,
@@ -274,7 +274,8 @@ function beside<M>(
 	name: string,
 	{ right, bottom, width }: { right: number; bottom: number; width: number },
 ) {
-	if (bottom + 80 < FOOT) return tag(h, width / 2, FOOT - 76, 50, name)
+	const foot = footOf(width)
+	if (bottom + 80 < foot) return tag(h, width / 2, foot - 76, 50, name)
 	const room = width - right
 	const size = Math.min(60, (room - 60) / (name.length * LETTER))
 	return tag(h, right + room / 2, 400, size, name)
@@ -317,7 +318,7 @@ export function BoardView<M>(h: Html.H<M>, now: BoardNow, say: string) {
 						x: n(Math.max(4, left - pad)),
 						y: n(flat ? 150 : Math.max(4, top - pad)),
 						width: n(Math.min(width - 8, right - left + 2 * pad)),
-						height: n(flat ? 660 : Math.min(FOOT, bottom + pad) - Math.max(4, top - pad)),
+						height: n(flat ? 660 : Math.min(footOf(width), bottom + pad) - Math.max(4, top - pad)),
 						rx: "40",
 						fill: "rgba(255, 255, 255, 0.9)",
 					}),
@@ -409,7 +410,7 @@ export function ScaleView<M>(h: Html.H<M>, { said, has }: ScaleNow) {
 		.children(
 			sx(h.svg, undefined, s.drawnScale)
 				.attrs({
-					viewBox: "0 0 400 112",
+					viewBox: "0 0 400 120",
 					role: "img",
 					"aria-label": `A scale with the answer on one side and ${has} on the other. ${said === null ? "" : SAID[said]}`,
 				})

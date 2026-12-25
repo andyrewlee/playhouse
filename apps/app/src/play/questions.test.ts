@@ -21,7 +21,9 @@ import {
 import { Schema } from "effect"
 import { COURSE } from "../course/data"
 import { askFrom, movingGame, movingGames, wordsBy } from "../course/movinggames"
+import { makeRng } from "../engine/rng"
 import { Play, STILL } from "./engine"
+import { onLine } from "./forms"
 import {
 	COUNTED_MOVING,
 	countsHere,
@@ -396,6 +398,25 @@ describe("made questions", () => {
 			for (const { label, bin } of q.items)
 				expect(bin).toBe(followsRule("prime", Number(label)) ? 0 : 1)
 		}
+	})
+
+	test("a line for what comes next has the numbers it goes on from", () => {
+		const lines = (say: string, answer: number, others: number[]) => {
+			const choices = [answer, ...others].map((n) => ({
+				label: String(n),
+				visual: { t: "text" as const, text: String(n) },
+			}))
+			const q = { aim: "pick", say, choices, answer: 0 } as never
+			return [true, false].map((steps) => {
+				const line = onLine(q, "k3", steps, makeRng(4))
+				if (line?.aim !== "place") throw new Error(say)
+				return [line.x.min, line.x.max, line.x.step]
+			})
+		}
+		expect(lines("What comes after fourteen?", 15, [16, 24])[0]).toEqual([10, 20, 1])
+		expect(lines("What comes after 29?", 30, [20, 28])[0]).toEqual([20, 30, 1])
+		for (const [min, max, step] of lines("70, 80, 90... what comes next?", 100, [91, 110]))
+			expect([min, max, step]).toEqual([0, 100, 10])
 	})
 
 	test("the ready games for a skill are sound, and there is one for each code they name", () => {

@@ -7,6 +7,7 @@
  */
 import {
 	gradeOfLevel,
+	inWords,
 	readNumber,
 	type Form,
 	type LevelId,
@@ -142,6 +143,22 @@ const said = (say: string) =>
 		.replace(/ ?\bTap (it|the (right )?(number|numeral|answer)|how many)\.$/i, "")
 		.replace(/\bTap (the )?((number|numeral) )?(?=\S+\.$)/i, "Find ")
 
+/** Questions that go on from numbers they name: a line for them has those numbers on it too. */
+const GOES_ON = /\b(after|before|next|between|missing)\b|\d, \d/i
+const NUMBER_NAMES: ReadonlyMap<string, number> = new Map(
+	// "one" is mostly no number: "which one comes next"
+	Array.from({ length: 119 }, (_, i) => [inWords(i + 2), i + 2]),
+)
+/** The whole numbers a question names, in figures or in words. */
+function namedIn({ say, show }: Pick): readonly number[] {
+	const text = `${say} ${show?.t === "text" ? show.text : ""}`
+		.replace(/(\d),(?=\d{3})/g, "$1")
+		.toLowerCase()
+	return [...text.matchAll(/\d+|[a-z]+(-[a-z]+)?/g)].flatMap(([word]) =>
+		/^\d/.test(word) ? Number(word) : (NUMBER_NAMES.get(word) ?? []),
+	)
+}
+
 /** The question asked of a number line. */
 export function onLine(q: Question, level: LevelId, steps: boolean, rng: Rng): Question | null {
 	// a number line is for whoever knows the numbers on it
@@ -157,6 +174,11 @@ export function onLine(q: Question, level: LevelId, steps: boolean, rng: Rng): Q
 	const size = Math.max(...everyone.map(Math.abs))
 	const negative = everyone.some((n) => n < 0)
 
+	const named = d === 1 && GOES_ON.test(q.say) ? namedIn(found.q) : []
+	const row = [answer, ...named]
+	const rowStep = nice(row.reduce(divisor, 0))
+	const rowLong = (Math.max(...row) - Math.min(...row)) / rowStep
+
 	let step = 1
 	let min: number
 	let count: number = marks
@@ -170,7 +192,14 @@ export function onLine(q: Question, level: LevelId, steps: boolean, rng: Rng): Q
 	} else if (d === 1 && size <= 10) {
 		;[min, count] = [0, 10]
 	} else if (d === 1 && size <= 20 && !steps) min = 0
-	else {
+	else if (named.length > 0 && rowLong > 0 && rowLong <= marks) {
+		// 70, 80, 90: from a round number at or before the first of them, and in their own steps
+		step = rowStep
+		const low = Math.min(...row) / step
+		min = [10, 5, 1].map((by) => Math.floor(low / by) * by).find((m) => low + rowLong <= m + marks)!
+		if (low + rowLong - min <= MARKS.steps) count = MARKS.steps
+		min *= step
+	} else {
 		// from one mark to the next: what every choice is made of, when they fit, or the answer's own size
 		const [low, high] = [Math.min(...everyone), Math.max(...everyone)]
 		if ((high - low) / shared <= marks - 2) step = shared

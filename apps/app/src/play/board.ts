@@ -83,8 +83,11 @@ export const isAt = (board: Board, [i, j]: Spot): boolean =>
 		([x, y]) => near(x!, valueAt(board.x, i)) && (!board.y || near(y ?? 0, valueAt(board.y, j))),
 	)
 
-/** The foot of the stage, kept for what moves the marker by keys and buttons. */
-export const FOOT = 830
+/**
+ * Where the foot of the stage begins, kept for what moves the marker by keys and buttons. Buttons stay big
+ * enough for a thumb, so on a stage that is very low for its width, a phone on its side, they take more of it.
+ */
+export const footOf = (width: number): number => Math.min(830, Math.max(660, 960 - 0.066 * width))
 const TOP = 60
 
 export interface Layout {
@@ -99,7 +102,8 @@ export interface Layout {
 }
 export function layoutOf(board: Board, width: number): Layout {
 	const cx = width / 2
-	const cy = (TOP + FOOT) / 2
+	const foot = footOf(width)
+	const cy = (TOP + foot) / 2
 	if (board.on === "line") {
 		const edge = Math.min(110, width * 0.09)
 		return { left: edge, right: width - edge, top: 520, bottom: 520, cx, cy: 520, r: 0 }
@@ -107,13 +111,13 @@ export function layoutOf(board: Board, width: number): Layout {
 	if (!isFlat(board)) {
 		// half a turn needs only the top half, and has more room for it
 		const half = !isRound(board)
-		const r = Math.min(half ? 560 : 340, width / 2 - 70)
-		const y = half ? FOOT - 90 : cy
+		const r = Math.min(half ? Math.min(560, foot - 190) : cy - TOP - 45, width / 2 - 70)
+		const y = half ? foot - 90 : cy
 		return { left: cx - r, right: cx + r, top: y - r, bottom: y + r, cx, cy: y, r }
 	}
 	const [nx, ny] = [stepsIn(board.x), stepsIn(board.y!)]
 	// what the marker stands on is told beside a wide board, and under one that has no room beside it
-	const high = FOOT - TOP - (width < 1300 ? 175 : 60)
+	const high = foot - TOP - (width < 1300 ? 175 : 60)
 	const cell = Math.min((width - 130) / nx, high / ny)
 	const [w, h] = [cell * nx, cell * ny]
 	const top = TOP + (high - h) / 2
@@ -160,7 +164,7 @@ const step = (exact: number, now: number, most: number, round: boolean): number 
 export function spotNear(board: Board, at: Spot, x: number, y: number, width: number): Spot | null {
 	const { left, right, top, bottom, cx, cy, r } = layoutOf(board, width)
 	const nx = stepsIn(board.x)
-	if (y > FOOT) return null
+	if (y > footOf(width)) return null
 	if (board.on === "line") {
 		if (Math.abs(y - cy) > 330) return null
 		return [step(((x - left) / (right - left)) * nx, at[0], nx, false), 0]
