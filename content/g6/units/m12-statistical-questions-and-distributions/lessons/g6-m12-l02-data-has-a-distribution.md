@@ -159,4 +159,4 @@ Your child answers "How much does each thing we buy cost?" by rounding every pri
 
 ## Connect to life
 
-Distributions are hiding in your week: the minutes the school bus is late, the prices on a grocery receipt, the scores in a family game night. When a list of numbers shows up, ask your child the three questions from the ruler game: "What's typical? How spread out are they? Is anything off by itself?"
+Distributions are hiding in your week: the minutes the bus is late, the prices on a grocery receipt, the scores in a family game night. When a list of numbers shows up, ask your child the three questions from the ruler game: "What's typical? How spread out are they? Is anything off by itself?"

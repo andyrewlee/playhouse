@@ -158,7 +158,7 @@ Each player secretly writes four one-answer questions and four statistical quest
 
 **You need:** a sheet of paper taped to the fridge and a pencil
 
-Your child picks one statistical question about the family, such as "How many minutes does each of us take to get ready on a school morning?" or "How many steps do I walk each day?" At the top of the sheet they write the question, the data, how it will be collected and the units. Then they collect one value per person or per day all week. Keep the sheet: in the next lesson it becomes a dot plot.
+Your child picks one statistical question about the family, such as "How many minutes does each of us take to get ready in the morning?" or "How many steps do I walk each day?" At the top of the sheet they write the question, the data, how it will be collected and the units. Then they collect one value per person or per day all week. Keep the sheet: in the next lesson it becomes a dot plot.
 
 ## Connect to life
 

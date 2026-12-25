@@ -65,7 +65,7 @@ About 12 minutes.
 
 ### Step 4. Cluster: the ages in our family (10 min)
 
-**Do:** Together, list the ages (a good guess is fine) of at least 12 relatives and family friends: cousins, parents, aunts, grandparents. Your child plots them on the 0 to 90 strip.
+**Do:** Together, list the ages (a good guess is fine) of at least 12 relatives and family friends: cousins, parents, aunts, grandparents. If you don't know that many, add neighbors or the people in a show you both like. Your child plots them on the 0 to 90 strip.
 
 **Say:** "What do you see? Are there groups? Are there empty stretches?"
 
