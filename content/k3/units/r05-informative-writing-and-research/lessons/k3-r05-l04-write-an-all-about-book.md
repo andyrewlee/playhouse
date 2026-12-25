@@ -74,7 +74,7 @@ Ten minutes, two sessions: day 1 makes the plan, page 1 and page 2; day 2 finish
 
 ## Day 2: Practice
 
-On day 2, your child writes page 3 on their own while you coach only with questions ("What sound comes next? Which chart picture starts that way?"). They add a back-cover 'About the author' picture of themselves, you staple the book, and it goes in the book basket. Then do the printable page, the app activities and a round of Stretch It, Catch It (below). Read their book together at bedtime.
+On day 2, your child writes page 3 on their own while you coach only with questions ("What sound comes next? Which chart picture starts that way?"). They add a back-cover 'About the author' picture of themselves, you staple the book, and it goes in the book basket. Then do the printable page, the app activities and a round of Stretch It, Catch It (below), or save those for a third day if their hand is tired. Read their book together at bedtime.
 
 ### Worksheet: Writer's Warm-Up: Stretch and Write
 
@@ -91,6 +91,7 @@ On day 2, your child writes page 3 on their own while you coach only with questi
 
 ## If your child needs more support
 
+- If birds don't hold them, make the book about the topic on their fact hand from lesson 1: one finger, one page. Trucks are fine.
 - Write the sentence starter ('Birds have', 'Birds eat') on a card for each page, so your child copies the start and stretches only the last word.
 - Use counters and sound boxes for every key word before your child writes.
 - Say the word with your child while they watch your mouth, then ask only for the first and last sounds.

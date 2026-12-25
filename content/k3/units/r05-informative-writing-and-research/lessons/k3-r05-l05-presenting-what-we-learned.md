@@ -64,7 +64,7 @@ Five minutes. Read Leo's Big Share to yourself and mark the line "His cheeks fel
 
 > **Say:** "You're ready! Who should we invite to your bird show tomorrow?"
 
-**Your child says or does:** "Daddy and Grandma!"
+**Your child says or does:** "My cousin! And all my bears!"
 
 ## Day 2: Practice
 
