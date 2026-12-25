@@ -81,7 +81,7 @@ function UnitRow(h: H, u: UnitWeeks, name: string, here: boolean) {
 			sx(h.span, undefined, styles.weeks).children(weeksOf(u)),
 			h.div.children(
 				sx(h.div, undefined, styles.head).children(
-					sx(h.h3, undefined, styles.title).children(h.a.attr("href", href).children(title)),
+					sx(h.h2, undefined, styles.title).children(h.a.attr("href", href).children(title)),
 					u.done === u.steps
 						? Badge(h, { tone: "success", pill: true }).children("Done")
 						: here
@@ -93,7 +93,8 @@ function UnitRow(h: H, u: UnitWeeks, name: string, here: boolean) {
 						fillText(firstSentence(unit.theme), name),
 					),
 				sx(h.a, undefined, ps.link, styles.learn)
-					.attr("href", `${href}?at=learn`)
+					// begins with the words on the page, so voice control finds it by them
+					.attrs({ href: `${href}?at=learn`, "aria-label": `Learn it yourself first: ${title}` })
 					.children("Learn it yourself first"),
 				u.done > 0 && u.done < u.steps
 					? sx(h.div, undefined, styles.bar).children(
