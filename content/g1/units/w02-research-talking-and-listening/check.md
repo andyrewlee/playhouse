@@ -14,7 +14,7 @@ Do the check after lesson 6, over two or three short sittings of about 15 minute
 
 ## The check
 
-1. (SL.1.1.a and SL.1.1.b) Pass a talking object and talk for about 3 minutes. You start: "I'd like to go to the park on Saturday." Answer each thing your child says with one more comment. **Answer:** Your child waits for a turn, looks at you and doesn't talk over you, and adds on to what you said for at least 4 turns on the same topic.
+1. (SL.1.1.a and SL.1.1.b) Pass a talking object and talk for about 3 minutes. You start: "I'd like to go to the park on Saturday." Answer each thing your child says with one more comment. **Answer:** Your child waits for a turn, listens and doesn't talk over you, and adds on to what you said for at least 4 turns on the same topic.
 2. (SL.1.4 and SL.1.6) "Tell me about your favorite place, so I can picture it. Tell me how you feel there, too, and why." **Answer:** At least three details that fit the place, a feeling with a reason, and complete sentences.
 3. (SL.1.2) Read aloud once: "A snail is a small animal with a soft body. It carries a hard shell on its back. When it is scared, it can pull its body inside its shell. A snail moves on one big, flat foot. It leaves a shiny trail of slime behind it." "What does a snail carry on its back? What does it do when it is scared? How does it move?" **Answer:** A hard shell. It pulls its body inside its shell. On one big, flat foot.
 4. (W.1.8) "What did we do on our last outing together? Tell me two things you remember." **Answer:** Two true details from the outing, told as memories.

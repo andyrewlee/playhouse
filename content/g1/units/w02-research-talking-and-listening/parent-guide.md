@@ -4,7 +4,7 @@ There are no worksheets that can teach a child to listen. You teach it at dinner
 
 ## The big idea in plain words
 
-A conversation is something two people build together. Each turn should rest on the one before. If I say, "I saw a goose at the pond," and you say, "Was it chasing people?", you built on mine. If you say, "I want a new bike," you started a different building. So the skill isn't merely waiting quietly for a turn. It is using what you just heard.
+A conversation is something two people build together. Each turn should rest on the one before. If I say, "I saw a goose at the pond," and you say, "Was it chasing people?", you built on mine. If you say, "I want a new bike," you started a different building. So the skill isn't merely waiting quietly for a turn. It is using what you just heard. Looking at the person helps many children listen, but some listen better with their eyes on their hands, and in some families looking down is good manners. Judge by the reply.
 
 A good **question** does one of two jobs. Some clear things up: "What does *damp* mean?" Others find out more: "How did it get there?" Many children never ask the first kind, because they think that being confused is a failing. When you say, "I don't understand that bit, can you say it again?", they learn that grown-ups ask too.
 

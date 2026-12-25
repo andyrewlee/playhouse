@@ -78,7 +78,7 @@ Do these out loud. You play the other talker, and read your talk rules together 
 
 **Answer key:**
 
-1. Your child looks at you, keeps still and stays quiet until you finish.
+1. Your child looks at you or turns toward you, and stays quiet until you finish.
 2. Any rule you agreed on, such as "One person talks at a time" or "Look at the talker."
 3. Answers vary. Something about snow, such as "Me too! I like sledding."
 4. Answers vary. A question about owls, such as "Why do you like owls?"

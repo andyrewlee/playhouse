@@ -157,7 +157,7 @@ Your child tells you one key detail for each of 6 cards, and you write a few wor
 
 **You need:** a phone or toy phone, paper, a pencil, about 20 dry beans
 
-Take turns being the caller and the listener. The caller makes up a message with a who, a when and a what, such as "It's Grandpa. I'll come Friday at 5 with a kite." The listener scores a bean for each detail they tell back. They may ask "Play it again?" once, but then the round is worth one bean less. After the details, the listener can earn a bonus bean by asking a question that finds out more ("Where will we fly it?"). First to 10 beans wins. Make messages longer, up to five details, as your child gets good.
+Take turns being the caller and the listener. The caller makes up a message with a who, a when and a what, such as "It's Grandpa. I'll come Friday at 5 with a kite." The listener scores a bean for each detail they tell back. They may ask "Play it again?" once, and it costs nothing: that's what good listeners do. After the details, the listener can earn a bonus bean by asking a question that finds out more ("Where will we fly it?"). First to 10 beans wins. Make messages longer, up to five details, as your child gets good.
 
 ### Bee dance (6 min)
 
