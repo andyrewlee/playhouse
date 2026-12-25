@@ -15,6 +15,7 @@ About 10 minutes.
 - Copy Storm at Gull Point (below) in large print, or read it from this page.
 - Write a pretend note from Grandma on scrap paper: "Please wind the hall clock before bed. The wind is strong tonight, so close the windows."
 - Make two-way word flip cards: the word on both sides of an index card, with a tiny clue drawing on each side: wind (blowing air / a clock key), wound (a bandage / wrapped string), tear (a teardrop / a rip), lead (a pencil / an arrow), minute (a clock / a tiny dot), bow (a ship / a ribbon), live (a house / a stage microphone).
+- Say each card both ways yourself first. In the same order they rhyme with: wind, *pinned* / *kind*; wound, *spooned* / *round*; tear, *deer* / *bear*; lead, *bed* / *seed*; bow, *cow* / *go*; live, *give* / *five*. Minute is MIN-it / my-NOOT.
 - Make a fix-it flag: a sticky note folded over the end of a pencil.
 - Write the three checks on another sticky note and stick it on the story: Makes sense? Looks right? Sounds right?
 

@@ -180,7 +180,7 @@ Write the six quest steps (Hears of evil, Leaves home, Gets help, Faces the enem
 
 **You need:** a phone or video call, the quest chart, a pencil
 
-Your child asks a grandparent or older relative for a hero story they heard as a child, jots its parts into a new column on the chart, then tells the storyteller which quest steps it shares with Theseus or Momotaro and one thing it does differently.
+Your child asks a grandparent, a relative or an older friend or neighbor (or you) for a hero story they heard as a child, jots its parts into a new column on the chart, then tells the storyteller which quest steps it shares with Theseus or Momotaro and one thing it does differently.
 
 ## Connect to life
 

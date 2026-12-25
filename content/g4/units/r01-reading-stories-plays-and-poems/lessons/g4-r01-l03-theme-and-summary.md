@@ -19,7 +19,7 @@ About 10 minutes.
 
 ## Questions to ask
 
-- **Warm-up:** "Tell me Goldilocks in three sentences. What did you have to leave out?"
+- **Warm-up:** "Tell me Goldilocks (or another story you know well) in three sentences. What did you have to leave out?"
 - **Ask, don't tell:** "What is this story about in a word or two? Now, what does it teach about people?" "Why did you drop that strip? Would someone still understand the story without it?" "What if Mr. Ortiz had given up the first day? What would the story teach then?"
 - **If your child is stuck:** For theme: "What problem was there at the start? Who fixed it, and how? So what is the story saying about fixing problems?" For summary: "What happened first? What changed in the middle? How did it end?"
 - **When they get it right:** "Which detail proves that theme best? Show me." Then: "Could the same theme fit a story about a soccer team?"
@@ -67,7 +67,7 @@ and voice by voice, the song is played.
 
 ### Step 1. Catch it: my terrible Goldilocks summary (4 min)
 
-**Do:** Tell your child you'll summarize Goldilocks. Then ramble for a full minute, with opinions and tiny details: "It's the best story. There's a girl with yellow curls, I think her shoes were red, and the porridge was in blue bowls..."
+**Do:** Tell your child you'll summarize Goldilocks, or any story or movie you both know well. Then ramble for a full minute, with opinions and tiny details: "It's the best story. There's a girl with yellow curls, I think her shoes were red, and the porridge was in blue bowls..."
 
 **Say:** "Was that a good summary? What would you fix?"
 
