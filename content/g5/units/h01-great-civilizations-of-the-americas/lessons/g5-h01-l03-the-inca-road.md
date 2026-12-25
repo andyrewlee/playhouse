@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Your child will read and tie a message in knots, then find out how the Inca moved news, food and armies across the Andes without wheels or horses. They will also learn a historian's habit: before you trust a source, ask who made it, when, for whom and why.
+Your child will read and tie a message in knots, then find out how the Inca moved news, food and armies across the Andes without wheels or horses. They will also learn a historian's habit: before you trust a source, ask who made it, when, where, for whom and why.
 
 ## Understand it first
 
@@ -121,7 +121,7 @@ A stone bridge can last for centuries without anybody's help. A grass bridge las
 - **B.** A stretch of Inca road and stairs in the mountains, built before the conquest.
 - **C.** A woman from one of the bridge villages, talking to a reporter this century about why her family still braids the grass.
 
-**Say:** "Who made it? When? Who was it for? So how much can it help with this question?"
+**Say:** "Who made it? When, and where? Who was it for, and why? So how much can it help with this question?"
 
 **Your child:** Often gives the soldier no stars because he is "biased", or full stars because he was there. "He says it was built 'with much rejoicing and little fatigue'. How would he know? Who was he asking?"
 
