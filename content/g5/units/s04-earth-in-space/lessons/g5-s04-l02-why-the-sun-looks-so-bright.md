@@ -93,7 +93,7 @@ You'd think that the nearest star would shine brightly in our sky. It doesn't. P
 
 The fourth postcard goes to Sirius, the brightest star in the night sky. It takes about 8 and a half years. Sirius gives out more light than our sun does. But it's so much farther away that all we see is a sparkling dot, while the sun turns our whole sky blue.
 
-The last one goes to Betelgeuse, the reddish star in the shoulder of Orion. Better write neatly, because nobody alive today will be here when it's delivered. The trip takes somewhere between 500 and 700 years. Astronomers aren't sure exactly how far away it is. They do know that Betelgeuse is a monster. It's hundreds of times as wide as the sun. If you put it where our sun is, it would swallow the Earth and Mars and reach past Jupiter. And from here, it's a red spark that you could cover with the point of a pin.
+The last one goes to Betelgeuse, the reddish star in the shoulder of Orion. Better write neatly, because nobody alive today will be here when it's delivered. The trip takes somewhere between 500 and 700 years. Astronomers aren't sure exactly how far away it is. They do know that Betelgeuse is a monster. It's hundreds of times as wide as the sun. If you put it where our sun is, it would swallow the Earth and Mars, and it might even reach Jupiter. And from here, it's a red spark that you could cover with the point of a pin.
 
 So what makes a star look bright? Partly it's the star, and partly it's the distance. Our sun isn't the biggest star, or the hottest, or the brightest. It has just one thing that no other star has. It's *ours*, only 8 minutes away.
 

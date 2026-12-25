@@ -100,7 +100,7 @@ The favor isn't free, however. Water expands very slightly when it warms, and wh
 
 How does anybody know how much heat is in an ocean? A single thermometer would not be enough, because the temperature is different from place to place and from the surface to the depths. Instead, about 4,000 floating robots, called Argo floats, are drifting around the world. Every ten days or so, each one sinks to more than a mile deep and then rises, measuring the temperature all the way up. At the surface it sends its numbers to a satellite, and then it goes down again.
 
-Temperature alone, however, doesn't tell scientists how much energy the ocean has taken in. A small rise in a huge amount of water can require more energy than a large rise in a small amount, which is why a warm bath has more energy in it than a boiling cup of tea. So they have to combine two facts: how much water there is, and how much its temperature changed. You used the same reasoning with your cups. The only difference is that nobody can pick up this cup, and all of us are living beside it.
+Temperature alone, however, doesn't tell scientists how much energy the ocean has taken in. A small rise in a huge amount of water can require more energy than a large rise in a small amount, which is why a warm bath has more energy in it than a boiling cup of tea. So they have to combine two facts: how much water there is, and how much its temperature changed. You used the same reasoning with your cups. The big difference is that nobody can pick up this cup. It covers most of the planet.
 
 ## Day 2: Read and explain
 

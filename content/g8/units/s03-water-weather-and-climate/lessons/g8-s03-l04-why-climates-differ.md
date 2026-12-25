@@ -100,7 +100,7 @@ The answer is standing between them. In winter, damp wind blows in from the Paci
 
 By the time the wind gets over the top, it has been wrung out like a cloth. Then it slides down the far side. As it sinks it is squeezed and gets warmer, and warm air can take up more water, not less. So instead of dropping rain on Sequim, it dries the ground. The clouds thin out and often break open. People there call the patch of clear sky the "blue hole".
 
-The land behind a mountain range like this is said to lie in a rain shadow. Once you know the word, you find them everywhere. Death Valley, the driest place in the United States, lies behind several ranges in a row. The high desert of Tibet is behind the Himalayas. The dry plains east of the Rockies are the reason that Denver gets so much sunshine.
+The land behind a mountain range like this is said to lie in a rain shadow. Once you know the word, you find them everywhere. Death Valley, the driest place in the United States, lies behind several ranges in a row. The high desert of Tibet is behind the Himalayas. The plains east of the Rockies are in one too, which is a big reason that Denver is so dry and sunny.
 
 Notice what you need for a rain shadow. You need mountains, but mountains aren't enough. You need wind that comes mostly from one direction, and you need that wind to have crossed something wet. The wind over Washington comes from the west because of the way Earth spins. The water in it was lifted from the Pacific by the sun. So behind one green curtain of moss there is a whole planet at work: sunshine, sea, spin and stone.
 

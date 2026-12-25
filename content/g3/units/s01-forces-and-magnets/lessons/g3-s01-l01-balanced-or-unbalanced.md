@@ -105,7 +105,7 @@ Sam started up again, and Mrs. Ortiz pulled. The wheels turned, bit into the boa
 
 The forces were not the same size anymore. The forces going forward were bigger than the force holding the tractor back. They were unbalanced, and unbalanced forces change how a thing moves. They can make it start, stop, speed up, slow down or turn.
 
-"So the mud was pulling the whole time?" said Nadia.
+"So the mud was pushing back the whole time?" said Nadia.
 
 "The whole time," said Sam. "Even when nothing was moving."
 

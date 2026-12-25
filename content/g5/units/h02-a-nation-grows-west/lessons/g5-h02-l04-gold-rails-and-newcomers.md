@@ -83,7 +83,7 @@ About 10 minutes.
 
 On May 10, 1869, two locomotives stood nose to nose in the Utah desert. A photographer uncovered his lens. Men leaned from both engines and held out bottles. It became one of the most famous photographs in American history, and it tells the story wrong.
 
-It tells it wrong because of who isn't there. The western half of the first railroad across the country was built mostly by Chinese workers. Look for them in that photograph, and you will hardly find one.
+It tells it wrong because of who isn't there. The western part of the first railroad across the country was built mostly by Chinese workers. Look for them in that photograph, and you will hardly find one.
 
 They had come from southern China, where there was war and hunger, to earn money to send home. The Central Pacific Railroad didn't want them at first. In 1865 its managers tried out fifty. Soon they were hiring thousands, because the men worked so well.
 
@@ -140,7 +140,7 @@ Clear everything away. Your child may draw before they write.
 1. Why did San Francisco grow so fast after 1848?
 2. Name two kinds of work, besides mining, that spread in California because of the gold rush. Why did they?
 3. How did the railroad change what a farmer in the middle of the country could sell, and where?
-4. Who built most of the western half of the railroad? Name one way they were treated unfairly and one way they stood up for themselves.
+4. Who built most of the western part of the railroad? Name one way they were treated unfairly and one way they stood up for themselves.
 5. What happened to Native people in California and on the Plains as miners and railroads came?
 6. What is the difference between a fact and a claim? Write one of each about the railroad.
 7. Read this: "Barbed wire did more to change the Plains than any gun. It was cheap. It kept cattle in and other people out. Within twenty years, land that anyone could cross was cut into pieces." In one sentence, what is the writer's claim? Name one piece of evidence.

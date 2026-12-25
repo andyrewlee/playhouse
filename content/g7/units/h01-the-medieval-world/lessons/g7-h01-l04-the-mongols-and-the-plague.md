@@ -85,7 +85,7 @@ So in 1287 and 1288 a Christian monk born near Beijing saw Mount Etna erupt in S
 
 Those roads had been paid for in blood. The Mongol armies destroyed whole cities. In 1258 they took Baghdad, the city of paper and translators, killed the caliph, and killed so many others that no one could count them. But once the wars moved on, the khans wanted trade. They kept up the horse stations, welcomed merchants, and let people follow different faiths. Silk, spices, medicines, and news of gunpowder and printing moved across Asia.
 
-So did fleas. Plague lives in wild rodents, and scientists are still working out exactly where and when this outbreak began. Gravestones near a lake in Central Asia record many deaths from a sickness in 1338 and 1339. By 1346 it was in Caffa, a port on the Black Sea where merchants from Genoa loaded grain. In the autumn of 1347, ships from the Black Sea reached Messina in Sicily. Rats and fleas came ashore with the cargo.
+So did fleas. Plague lives in wild rodents, and scientists are still working out exactly where and when this outbreak began. Gravestones near a lake in Central Asia record many deaths from a sickness in 1338 and 1339. By 1346 it was in Caffa, a port on the Black Sea where merchants from Genoa loaded grain. In the autumn of 1347, ships from the Black Sea reached Messina in Sicily. The plague came ashore with them. Rats and their fleas may have carried it, or fleas and lice on the sailors themselves. Scientists still argue about which did more.
 
 From there it moved at the speed of business. Big ports fell sick first, then the river towns, then the villages around them. Within about five years it had been nearly everywhere in Europe. Somewhere near a third of the people died, and possibly many more. Cairo, the city that had once gossiped about a king's gold, lost people by the thousands.
 
@@ -144,7 +144,7 @@ Fold up the maps. Your child answers alone; for number 4, give them a fresh shee
 7. What lie was told about Jews during the plague, and what fact showed it was false?
 8. Young people are leaving a farming region for jobs in the city, and no one is sick. Predict two changes you'd see from an airplane after thirty years, and explain them.
 
-**Answer key:** 1. They conquered a huge connected area, built stations with fresh horses, kept roads fairly safe and welcomed merchants. 2. Bacteria that live in rodents and fleas; rats and fleas on ships and in cargo. 3. It followed trade by sea, and London had far more ship links with the infected ports. 4. Before: mostly plowed fields and many houses. After: more pasture and sheep, fewer houses, some land left alone. 5. The supply of workers shrank while the demand for work stayed, so workers could ask for more. 6. Right: plague killed many there in 1349. Missing: the village went on for more than a century, and it was emptied as owners turned fields to sheep pasture. 7. That they had poisoned the wells; Jews were dying of plague too, and people died in places where no Jews lived. 8. Such as fields joined into bigger ones, fields gone to woods or grass, empty houses, bigger machines, a larger city; fewer workers means land goes to uses that need fewer people.
+**Answer key:** 1. They conquered a huge connected area, built stations with fresh horses, kept roads fairly safe and welcomed merchants. 2. Bacteria that live in rodents and fleas; ships carried it, in sick people and in rats, fleas and perhaps lice. 3. It followed trade by sea, and London had far more ship links with the infected ports. 4. Before: mostly plowed fields and many houses. After: more pasture and sheep, fewer houses, some land left alone. 5. The supply of workers shrank while the demand for work stayed, so workers could ask for more. 6. Right: plague killed many there in 1349. Missing: the village went on for more than a century, and it was emptied as owners turned fields to sheep pasture. 7. That they had poisoned the wells; Jews were dying of plague too, and people died in places where no Jews lived. 8. Such as fields joined into bigger ones, fields gone to woods or grass, empty houses, bigger machines, a larger city; fewer workers means land goes to uses that need fewer people.
 
 ## If your child needs more support
 
@@ -162,7 +162,7 @@ Fold up the maps. Your child answers alone; for number 4, give them a fresh shee
 
 - **"Near places catch it first."** It works for a campfire. Lay the string along the sea route, then ask, "How many ships a week go this way? How many carts go that way?"
 - **"The Mongols were only destroyers" or "only great traders".** Each story leaves out people. Put the date 1258 beside Bar Sauma's trip of 1287: "Same empire. Who'd tell each story?"
-- **"The Mongols planned the plague."** There is an old tale of bodies thrown into Caffa. Ask who told it and whether rats needed any help. Historians think that ships and fleas are explanation enough.
+- **"The Mongols planned the plague."** There is an old tale of bodies thrown into Caffa. Ask who told it and whether the plague needed any help. Many historians think that ships and fleas are explanation enough.
 
 ## Quick check
 

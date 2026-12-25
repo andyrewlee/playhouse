@@ -97,7 +97,7 @@
           },
           {
             "type": "problem",
-            "text": "Who built most of the western half of the railroad? Name one way they were treated unfairly and one way they stood up for themselves.",
+            "text": "Who built most of the western part of the railroad? Name one way they were treated unfairly and one way they stood up for themselves.",
             "answer": "lines",
             "lines": 3
           },
@@ -211,7 +211,7 @@
       },
       {
         "type": "choose",
-        "say": "Who built most of the western half of the railroad?",
+        "say": "Who built most of the western part of the railroad?",
         "options": [
           {
             "text": "Gold miners from Oregon"

@@ -89,7 +89,7 @@ About 10 minutes.
 
 In 1625, clerks in Virginia made a list of the people living there. Among the names is a family: Antoney, Isabella and their child, William. William is the first child of African parents in English North America whose name we know. The list doesn't say what songs his mother sang to him, or in what language. Lists don't.
 
-Antoney and Isabella had been taken by force from Ndongo, in Africa. The people brought from there were farmers, herders and blacksmiths, and what they knew helped the colony survive. They were not paid for it.
+Antoney and Isabella had been taken by force from Africa, most likely from Ndongo. The people brought from there were farmers, herders and blacksmiths, and what they knew helped the colony survive. They were not paid for it.
 
 In time, slavery was legal in all thirteen colonies, not only the southern ones. Enslaved people picked tobacco in Virginia and grew rice in South Carolina. They also cooked, built and loaded ships in northern towns. In New York City in 1991, archaeologists checking the site of a new tower found a forgotten cemetery. More than 15,000 Africans, enslaved and free, are thought to have been buried there in colonial times. It is now a national monument.
 
