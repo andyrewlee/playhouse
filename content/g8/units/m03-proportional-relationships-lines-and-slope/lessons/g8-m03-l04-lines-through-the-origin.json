@@ -99,12 +99,13 @@
       },
       {
         "type": "choose",
-        "say": "A line goes through (0, 0) and (4, 6). What is its equation?",
+        "say": "A line goes through both dots. What is its equation?",
         "options": [{"text": "y = (2/3)x"}, {"text": "y = 1.5x"}, {"text": "y = 6x"}, {"text": "y = x + 2"}],
         "answer": 1,
+        "look": {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 0, "y": 0}, {"x": 4, "y": 6}]}},
         "hints": [
-          "What are the rise and the run from (0, 0) to (4, 6)?",
-          "Test your choice: when x is 4, does it give 6? Does it give 0 when x is 0?"
+          "What are the rise and the run from the origin to the other dot?",
+          "Test your choice with both dots. Does it give the right y for each x?"
         ]
       },
       {

@@ -98,17 +98,18 @@
       },
       {
         "type": "choose",
-        "say": "Which reason proves that (1, 1), (2, 4) and (3, 9) are not on one straight line?",
+        "say": "Which reason proves that these three dots are not on one straight line?",
         "options": [
-          {"text": "The points do not include (0, 0)."},
-          {"text": "y goes up by 3, then by 5."},
-          {"text": "y gets bigger as x gets bigger."},
-          {"text": "There are only three points."}
+          {"text": "None of them is at (0, 0)."},
+          {"text": "From dot to dot, y goes up by 3, then by 5."},
+          {"text": "y gets bigger every time x gets bigger."},
+          {"text": "Three dots are too few to make a line."}
         ],
         "answer": 1,
+        "look": {"model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 1, "y": 1}, {"x": 2, "y": 4}, {"x": 3, "y": 9}]}},
         "hints": [
           "Does a line have to go through (0, 0)? Think of y = x + 5.",
-          "What would have to be the same between each pair of points on a line?"
+          "What would have to be the same between each pair of dots on a line?"
         ]
       },
       {

@@ -82,7 +82,7 @@
       {"type": "show", "say": "To compare two proportional relationships, find the unit rate of each in the same units. The greater unit rate is the greater slope.", "show": [{"text": "graph"}, {"text": "equation"}, {"text": "table"}, {"text": "words"}]},
       {
         "type": "choose",
-        "say": "Two hikers start together, with hours on the x-axis and miles on the y-axis. Hiker A's graph goes through (0, 0) and (4, 10). Hiker B walks d = 3t. Who is ahead after 6 hours, and by how much?",
+        "say": "Two hikers start together. The graph shows Hiker A, with hours across and miles up. Hiker B walks d = 3t. Who is ahead after 6 hours, and by how much?",
         "options": [
           {"text": "Hiker B, by 3 miles"},
           {"text": "Hiker A, by 7 miles"},
@@ -90,6 +90,7 @@
           {"text": "Hiker A, by 42 miles"}
         ],
         "answer": 0,
+        "look": {"model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 0, "y": 0}, {"x": 4, "y": 10}]}},
         "hints": [
           "What is the slope of Hiker A's line? Which number in d = 3t can you compare it with?",
           "How far has each hiker gone after 6 hours?"

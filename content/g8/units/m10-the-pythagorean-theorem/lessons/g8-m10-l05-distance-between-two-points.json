@@ -72,7 +72,7 @@
       {"type": "show", "say": "To find the distance between two points, draw a right triangle. The across leg is the difference in x. The up leg is the difference in y. The distance is the hypotenuse.", "show": [{"text": "across: x₂ − x₁"}, {"text": "up: y₂ − y₁"}, {"text": "distance² = across² + up²"}]},
       {
         "type": "choose",
-        "say": "How far apart are the points (−3, 4) and (5, −2) across and up or down?",
+        "say": "How far apart are the two dots across, and how far down?",
         "options": [
           {"text": "2 across, 2 down"},
           {"text": "8 across, 6 down"},
@@ -80,9 +80,10 @@
           {"text": "2 across, 6 down"}
         ],
         "answer": 1,
+        "look": {"model": {"kind": "coordinate-plane", "min": -6, "max": 6, "points": [{"x": -3, "y": 4}, {"x": 5, "y": -2}]}},
         "hints": [
-          "How far is −3 from 0? And 5 from 0?",
-          "How far is it from 4 down to 0, and then on to −2?"
+          "How far across is each dot from the y-axis?",
+          "How far is it from the higher dot down to the x-axis, and then on to the lower dot?"
         ]
       },
       {
@@ -113,9 +114,10 @@
       },
       {
         "type": "choose",
-        "say": "From home at (0, 0), a drone flies straight to (6, 8). A bike goes there on streets that run only across and up. How much longer is the bike's trip?",
+        "say": "From the origin, a drone flies straight to the other dot. A bike goes there on streets that run only across and up. How much longer is the bike's trip?",
         "options": [{"text": "10 units"}, {"text": "14 units"}, {"text": "4 units"}, {"text": "2 units"}],
         "answer": 2,
+        "look": {"model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 0, "y": 0}, {"x": 6, "y": 8}]}},
         "hints": [
           "How far does the bike go across, and how far up?",
           "How long is the straight line? What are you comparing?"

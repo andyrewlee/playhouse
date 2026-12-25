@@ -82,7 +82,7 @@
       {"type": "show", "say": "You can describe a graph without any equation. Read it from left to right: is it going up, going down or flat? Is it steep or gentle? Is it straight or curved?", "show": [{"text": "increasing"}, {"text": "decreasing"}, {"text": "constant"}, {"text": "linear or nonlinear"}]},
       {
         "type": "choose",
-        "say": "A graph joins the points (0, 2), (3, 8), (5, 8) and (7, 1) with straight pieces. Where is it decreasing, and how fast?",
+        "say": "A graph joins these dots with straight pieces, from left to right. Where is it decreasing, and how fast?",
         "options": [
           {"text": "From x = 5 to x = 7, by 7 for each 1 in x"},
           {"text": "From x = 8 to x = 1, by 2 for each 1 in x"},
@@ -90,6 +90,7 @@
           {"text": "From x = 3 to x = 5, by 0 for each 1 in x"}
         ],
         "answer": 2,
+        "look": {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 0, "y": 2}, {"x": 3, "y": 8}, {"x": 5, "y": 8}, {"x": 7, "y": 1}]}},
         "hints": [
           "Read from left to right. On which piece do the y values get smaller?",
           "How far does it drop on that piece, and how many steps across does that take?"
@@ -132,14 +133,15 @@
       },
       {
         "type": "choose",
-        "say": "A bathtub graph shows water depth in centimeters over minutes. On which piece does the depth change the fastest?",
+        "say": "A graph of the water in a laundry sink joins these dots with straight pieces: minutes across, inches up. On which piece does the depth change the fastest?",
         "options": [
-          {"text": "(0, 0) to (4, 40)"},
-          {"text": "(4, 40) to (10, 60)"},
-          {"text": "(18, 60) to (22, 10)"},
-          {"text": "(10, 60) to (18, 60)"}
+          {"text": "(0, 0) to (2, 5)"},
+          {"text": "(2, 5) to (5, 9)"},
+          {"text": "(9, 9) to (11, 1)"},
+          {"text": "(5, 9) to (9, 9)"}
         ],
         "answer": 2,
+        "look": {"model": {"kind": "coordinate-plane", "max": 12, "points": [{"x": 0, "y": 0}, {"x": 2, "y": 5}, {"x": 5, "y": 9}, {"x": 9, "y": 9}, {"x": 11, "y": 1}]}},
         "hints": [
           "Does \"change the fastest\" mean only going up?",
           "How much does the depth change in 1 minute on each piece?"
@@ -147,7 +149,7 @@
       },
       {
         "type": "choose",
-        "say": "A curve goes through (0, 10), (2, 6), (4, 4) and (6, 3). Which description fits?",
+        "say": "A smooth curve goes through these dots. Which description fits it?",
         "options": [
           {"text": "Increasing, and faster and faster"},
           {"text": "Decreasing by the same amount each step"},
@@ -155,8 +157,9 @@
           {"text": "Decreasing, and faster and faster"}
         ],
         "answer": 2,
+        "look": {"model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 0, "y": 10}, {"x": 2, "y": 6}, {"x": 4, "y": 4}, {"x": 6, "y": 3}]}},
         "hints": [
-          "Are the y values getting bigger or smaller?",
+          "From left to right, are the y values getting bigger or smaller?",
           "How much does y drop on each step of 2? Do the drops grow or shrink?"
         ]
       },

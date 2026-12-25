@@ -99,7 +99,7 @@
       },
       {
         "type": "choose",
-        "say": "A line goes through (0, 2) and (3, 8). What is its equation?",
+        "say": "Read the two dots. What is the equation of the line through them?",
         "options": [
           {"text": "y = 3x + 2"},
           {"text": "y = 2x + 2"},
@@ -107,9 +107,10 @@
           {"text": "y = (8/3)x"}
         ],
         "answer": 1,
+        "look": {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 0, "y": 2}, {"x": 3, "y": 8}]}},
         "hints": [
           "Where does the line cross the y-axis? Which letter is that?",
-          "From (0, 2) to (3, 8), what is the run? What is the rise, starting from 2 and not from 0?"
+          "From the lower dot to the upper one, what is the run? What is the rise, starting from the lower dot and not from 0?"
         ]
       },
       {
@@ -140,7 +141,7 @@
       },
       {
         "type": "choose",
-        "say": "A line crosses the y-axis at (0, 5) and goes through (4, 3). What is its equation?",
+        "say": "One dot is where a line crosses the y-axis. The line goes through the other dot too. What is its equation?",
         "options": [
           {"text": "y = −0.5x + 5"},
           {"text": "y = 0.5x + 5"},
@@ -148,9 +149,10 @@
           {"text": "y = 0.75x + 5"}
         ],
         "answer": 0,
+        "look": {"model": {"kind": "coordinate-plane", "max": 6, "points": [{"x": 0, "y": 5}, {"x": 4, "y": 3}]}},
         "hints": [
-          "From (0, 5) to (4, 3), does the line go up or down?",
-          "What is the rise from 5 to 3? What is the run? Which one goes on top?"
+          "From left to right, does the line go up or down?",
+          "How far down does it go, and over how many steps across? Which one goes on top?"
         ]
       },
       {

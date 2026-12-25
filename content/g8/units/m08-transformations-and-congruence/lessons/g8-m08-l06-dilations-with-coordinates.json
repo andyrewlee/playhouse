@@ -81,12 +81,13 @@
       {"type": "show", "say": "A dilation centered at the origin multiplies both coordinates by the scale factor. Lengths are multiplied by the scale factor, but angles stay the same.", "show": [{"text": "dilation: (x, y) → (kx, ky)"}, {"text": "lengths are multiplied by k"}, {"text": "angles and parallel sides stay the same"}]},
       {
         "type": "choose",
-        "say": "Dilate the point (3, −2) by a scale factor of 4, centered at the origin. Where does it land?",
+        "say": "Dilate the point on the grid by a scale factor of 4, centered at the origin. Where does it land?",
         "options": [{"text": "(7, 2)"}, {"text": "(12, −2)"}, {"text": "(12, −8)"}, {"text": "(−8, 12)"}],
         "answer": 2,
+        "look": {"model": {"kind": "coordinate-plane", "min": -4, "max": 4, "points": [{"x": 3, "y": -2}]}},
         "hints": [
           "How far from the origin should the image be, compared with the point?",
-          "What does the scale factor do to 3? Does it do the same to −2?"
+          "What does the scale factor do to the x? Does it do the same to the y?"
         ]
       },
       {
@@ -147,12 +148,13 @@
       },
       {
         "type": "choose",
-        "say": "The point (8, 6) is dilated, centered at the origin, and its image is (12, 9). What is the scale factor?",
+        "say": "A dilation centered at the origin took the lower dot to the higher one. What is the scale factor?",
         "options": [{"text": "4"}, {"text": "1.5"}, {"text": "3"}, {"text": "2/3"}],
         "answer": 1,
+        "look": {"model": {"kind": "coordinate-plane", "max": 12, "points": [{"x": 8, "y": 6}, {"x": 12, "y": 9}]}},
         "hints": [
           "Did the point move closer to the origin or farther away? Is the scale factor more than 1 or less?",
-          "What do you multiply 8 by to get 12? Does it also take 6 to 9?"
+          "What do you multiply the first x by to get the new one? Does it work for the y too?"
         ]
       },
       {

@@ -123,11 +123,12 @@
       },
       {
         "type": "choose",
-        "say": "A phone bill's graph crosses the y-axis at (0, 6) and passes through (4, 16), with gigabytes on the x-axis and dollars on the y-axis. What does 10 gigabytes cost?",
-        "options": [{"text": "$40"}, {"text": "$25"}, {"text": "$31"}, {"text": "$106"}],
+        "say": "The graph of a phone bill is a line through these dots, with gigabytes across and dollars up. What do 10 gigabytes cost?",
+        "options": [{"text": "$20"}, {"text": "$30"}, {"text": "$24"}, {"text": "$84"}],
         "answer": 2,
+        "look": {"model": {"kind": "coordinate-plane", "max": 12, "points": [{"x": 0, "y": 4}, {"x": 4, "y": 12}]}},
         "hints": [
-          "From the y-axis to the second point, how far across and how far up does the line go?",
+          "From the first dot to the second, how far across and how far up does the line go?",
           "What does 1 gigabyte add? What do you pay before using any?"
         ]
       },

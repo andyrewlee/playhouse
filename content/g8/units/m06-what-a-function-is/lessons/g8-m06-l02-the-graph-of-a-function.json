@@ -138,16 +138,17 @@
       },
       {
         "type": "choose",
-        "say": "A line graph of a tank shows the points (0, 40), (5, 25) and (10, 10), with minutes across and liters up. What does (5, 25) mean?",
+        "say": "The line graph of a leaking tank goes through these dots, with minutes across and liters up. What does the middle dot mean?",
         "options": [
-          {"text": "After 25 minutes there are 5 liters."},
-          {"text": "The tank loses 25 liters in 5 minutes."},
-          {"text": "After 5 minutes there are 25 liters."},
-          {"text": "The tank loses 5 liters every minute."}
+          {"text": "After 5 minutes there are 2 liters."},
+          {"text": "The tank loses 5 liters in 2 minutes."},
+          {"text": "After 2 minutes there are 5 liters."},
+          {"text": "The tank loses 2 liters every minute."}
         ],
         "answer": 2,
+        "look": {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 0, "y": 8}, {"x": 2, "y": 5}, {"x": 4, "y": 2}]}},
         "hints": [
-          "In an ordered pair, which number is the input? What are the inputs here?",
+          "Which way across or up are the inputs, the minutes? Read that number first.",
           "Does the second number tell how much is in the tank, or how much has gone?"
         ]
       },

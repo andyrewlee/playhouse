@@ -82,17 +82,18 @@
       {"type": "show", "say": "On the graph of a proportional relationship, the slope is the unit rate: how far the line rises each time it runs 1 to the right.", "show": [{"text": "slope = rise ÷ run"}, {"text": "slope = unit rate"}, {"text": "steeper line, greater rate"}]},
       {
         "type": "choose",
-        "say": "A drone climbs at a steady rate. After 2, 4 and 6 seconds it is 7, 14 and 21 meters up. With seconds on the x-axis, what is the slope of its graph?",
+        "say": "The graph shows a drone climbing at a steady rate, with seconds across and meters up. What is its slope?",
         "options": [
-          {"text": "7 meters per second"},
-          {"text": "3.5 meters per second"},
-          {"text": "2/7 meter per second"},
-          {"text": "21 meters per second"}
+          {"text": "10 meters per second"},
+          {"text": "2.5 meters per second"},
+          {"text": "2/5 meter per second"},
+          {"text": "5 meters per second"}
         ],
         "answer": 1,
+        "look": {"model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 0, "y": 0}, {"x": 2, "y": 5}, {"x": 4, "y": 10}]}},
         "hints": [
-          "The slope is rise ÷ run. Is the rise in meters or in seconds?",
-          "The table's rows go up by 2 seconds. How far does the drone climb in just 1?"
+          "The slope is rise ÷ run. Which way on this graph are the meters?",
+          "From one dot to the next, how many seconds go by? So how far does the drone climb in just 1?"
         ]
       },
       {

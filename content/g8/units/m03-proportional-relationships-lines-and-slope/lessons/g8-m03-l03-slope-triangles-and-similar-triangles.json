@@ -83,11 +83,12 @@
       {"type": "show", "say": "A slope triangle joins two points on a line. Its rise divided by its run is the slope, and every slope triangle on the same line is similar, so they all give the same slope.", "show": [{"text": "slope = rise ÷ run"}, {"text": "rise = change in y"}, {"text": "run = change in x"}]},
       {
         "type": "choose",
-        "say": "What is the slope of the line through (1, 2) and (5, 8)?",
-        "options": [{"text": "2/3"}, {"text": "3/2"}, {"text": "6"}],
+        "say": "A line goes through the two dots. What is its slope?",
+        "options": [{"text": "2/3"}, {"text": "3/2"}, {"text": "3"}, {"text": "6"}],
         "answer": 1,
+        "look": {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 1, "y": 2}, {"x": 5, "y": 8}]}},
         "hints": [
-          "How far right is it from the first point to the second? How far up?",
+          "Start at the lower dot. How far right is it to the other one? How far up?",
           "Divide the rise by the run and simplify."
         ]
       },
@@ -127,12 +128,13 @@
       },
       {
         "type": "choose",
-        "say": "What is the slope of the line through (−2, 5) and (4, −4)?",
+        "say": "Read the two dots, then find the slope of the line through them.",
         "options": [{"text": "3/2"}, {"text": "−3/2"}, {"text": "−2/3"}, {"text": "−9/2"}],
         "answer": 1,
+        "look": {"model": {"kind": "coordinate-plane", "min": -6, "max": 6, "points": [{"x": -2, "y": 5}, {"x": 4, "y": -4}]}},
         "hints": [
-          "Picture the two points. Does the line go up or down from left to right?",
-          "How many steps is it from −2 to 4? How many steps down from 5 to −4?"
+          "Does the line go up or down from left to right? What does that say about the sign?",
+          "How many steps across is it from one dot to the other? How many steps down?"
         ]
       },
       {

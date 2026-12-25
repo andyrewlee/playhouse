@@ -163,7 +163,7 @@
       },
       {
         "type": "choose",
-        "say": "Triangle P(1, 0), Q(4, 0), R(1, 2) has an image with corners P'(−1, 0), Q'(−4, 0), R'(−1, 2). Which single move did it?",
+        "say": "The three dots on the right are a triangle's corners, and the three on the left are its image. Which single move did it?",
         "options": [
           {"text": "A rotation of 180° around the origin"},
           {"text": "A translation 2 units left"},
@@ -171,9 +171,10 @@
           {"text": "A reflection across the x-axis"}
         ],
         "answer": 2,
+        "look": {"model": {"kind": "coordinate-plane", "min": -5, "max": 5, "points": [{"x": 1, "y": 0}, {"x": 4, "y": 0}, {"x": 1, "y": 2}, {"x": -1, "y": 0}, {"x": -4, "y": 0}, {"x": -1, "y": 2}]}},
         "hints": [
-          "Which numbers changed sign: the first ones, the second ones or both?",
-          "Where would a half turn send R? Is that where R' is?"
+          "Read each corner and its match. Which numbers changed sign: the first ones, the second ones or both?",
+          "Where would a half turn send the top corner on the right? Is a dot there?"
         ]
       },
       {

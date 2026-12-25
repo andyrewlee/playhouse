@@ -82,22 +82,22 @@
       {"type": "show", "say": "To sketch a graph from a story, break the story into pieces of time. For each piece, decide: up, down or flat? Steep or gentle? Straight or curved?", "show": [{"text": "up, down or flat?"}, {"text": "steep or gentle?"}, {"text": "straight or curved?"}]},
       {
         "type": "choose",
-        "say": "Jun walks to the bus stop at a steady pace, waits for the bus, then rides it away from home, much faster. Which graph of distance from home over time fits?",
+        "say": "Jun walks to the bus stop at a steady pace, waits for the bus, then rides it away from home, much faster. Which graph fits, with minutes across and distance from home up?",
         "options": [
-          {"text": "Up steeply, flat, then up gently"},
-          {"text": "Up gently, down to 0, then up steeply"},
-          {"text": "Up gently, flat, then up steeply"},
-          {"text": "Up gently, flat, then down steeply"}
+          {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 0, "y": 0}, {"x": 1, "y": 3}, {"x": 2, "y": 6}, {"x": 5, "y": 6}, {"x": 6, "y": 6}, {"x": 8, "y": 7}]}},
+          {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 0, "y": 0}, {"x": 2, "y": 1}, {"x": 4, "y": 2}, {"x": 5, "y": 0}, {"x": 6, "y": 4}, {"x": 7, "y": 8}]}},
+          {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 0, "y": 0}, {"x": 2, "y": 1}, {"x": 4, "y": 2}, {"x": 6, "y": 2}, {"x": 7, "y": 5}, {"x": 8, "y": 8}]}},
+          {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 0, "y": 0}, {"x": 2, "y": 3}, {"x": 4, "y": 6}, {"x": 6, "y": 6}, {"x": 7, "y": 3}, {"x": 8, "y": 0}]}}
         ],
         "answer": 2,
         "hints": [
-          "While Jun waits, does the distance from home change? What does that look like?",
+          "While Jun waits, does the distance from home change? What do the dots do then?",
           "Which part covers more distance in each minute? How does a graph show that?"
         ]
       },
       {
         "type": "choose",
-        "say": "Amira's graph of water depth goes up in a straight line, then up in a steeper straight line, then flat. What could have happened?",
+        "say": "The dots show how deep the water was in Amira's bath, with minutes across. What could have happened?",
         "options": [
           {"text": "She opened the second tap, then turned both off."},
           {"text": "She turned the tap down, then pulled the plug."},
@@ -105,8 +105,9 @@
           {"text": "She opened the second tap, then pulled the plug."}
         ],
         "answer": 0,
+        "look": {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 0, "y": 0}, {"x": 2, "y": 1}, {"x": 4, "y": 2}, {"x": 5, "y": 5}, {"x": 6, "y": 8}, {"x": 8, "y": 8}]}},
         "hints": [
-          "What does a steeper piece say about how fast the water rises?",
+          "Join the dots in your mind. Where does the water rise faster, and where does it stop rising?",
           "On the flat piece, is water coming in or going out?"
         ]
       },
@@ -154,7 +155,7 @@
       },
       {
         "type": "choose",
-        "say": "You pour water into a vase at a steady rate. The graph of water height starts steep, gets gentler, then gets steep again. What shape is the vase?",
+        "say": "You pour water into a vase at a steady rate. The dots show the height of the water, with seconds across. What shape is the vase?",
         "options": [
           {"text": "Straight sides all the way up"},
           {"text": "Wide at the bottom and the top, narrow in the middle"},
@@ -162,8 +163,9 @@
           {"text": "Wide at the bottom, getting narrower to the top"}
         ],
         "answer": 2,
+        "look": {"model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 0, "y": 0}, {"x": 1, "y": 3}, {"x": 3, "y": 4}, {"x": 5, "y": 5}, {"x": 7, "y": 6}, {"x": 8, "y": 9}]}},
         "hints": [
-          "Think of the bottle. Where did one cup of water raise the height a lot?",
+          "Where do the dots climb steeply? Think of the bottle: where did one cup of water raise the height a lot?",
           "What does a gentle piece say about how wide the vase is there?"
         ]
       },
