@@ -26,6 +26,10 @@ Rewriting the line after every step is the skill. It feels slow, and it prevents
 
 "There are no grouping marks in the first one, so I divide first: 12 ÷ 3 is 4, and 18 - 4 is 14. In the second, the parentheses change the order: 18 - 12 is 6, and 6 ÷ 3 is 2. The numbers are the same, but the directions are different."
 
+**Two patterns start at 0. One adds 2 each time, and the other adds 8. How do they compare?**
+
+"I write one list under the other: 0, 2, 4, 6 and 0, 8, 16, 24. The partners are 2 and 8, 4 and 16, 6 and 24. Each time, the second is 4 times the first. As ordered pairs they're (0, 0), (2, 8), (4, 16) and (6, 24)."
+
 ## Words you'll hear
 
 - **expression**: a calculation written with numbers and symbols, with no equal sign

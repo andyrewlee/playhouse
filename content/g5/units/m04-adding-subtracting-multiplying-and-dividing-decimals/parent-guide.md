@@ -16,6 +16,14 @@ Before every calculation, have your child say about how big the answer should be
 
 ## See it worked
 
+**6 - 2.35**
+
+Think out loud: "I write 6 as 6.00, so every place has something in it. I can't take 5 hundredths from 0. I trade 1 whole for 10 tenths, then 1 tenth for 10 hundredths. That's 5 wholes, 9 tenths and 10 hundredths. 10 - 5 is 5, 9 - 3 is 6 and 5 - 2 is 3. The answer is 3.65."
+
+**7.2 ÷ 3**
+
+"Seven dollars and 2 dimes, shared by 3 people. Each gets 2 dollars, and 1 dollar is left. I trade it for 10 dimes, and with the 2 I had, that's 12 dimes. Each gets 4. So 2.4."
+
 **2.4 × 1.6**
 
 Think out loud: "It's a bit more than 2 times a bit less than 2, so somewhere around 4. I'll split it into boxes. 2 × 1 is 2. 2 × 0.6 is 1.2. 0.4 × 1 is 0.4. And 0.4 × 0.6 is 24 hundredths, 0.24. Add them: 2 + 1.2 + 0.4 + 0.24 = 3.84. That's close to 4."

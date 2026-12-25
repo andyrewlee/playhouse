@@ -28,6 +28,10 @@ Think out loud: "I'm dividing, so the answer gets smaller. A thousand is three t
 
 "The tenth below is 6.4 and the tenth above is 6.5. Halfway between them is 6.45. My number is past halfway, so it's closer to 6.5. The shortcut agrees: the digit just to the right of the tenths is 8, which is 5 or more, so I go up."
 
+**Read 347.392 aloud, then write it in expanded form.**
+
+"The last digit is in the thousandths, so it's three hundred forty-seven *and* three hundred ninety-two thousandths. The *and* is the point. Now what each digit is worth: 3 × 100 + 4 × 10 + 7 × 1 + 3 × (1/10) + 9 × (1/100) + 2 × (1/1,000)."
+
 ## Words you'll hear
 
 - **place value**: what a digit is worth because of where it sits

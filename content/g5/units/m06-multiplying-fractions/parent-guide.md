@@ -26,6 +26,10 @@ Think out loud: "Three fourths of two thirds. I'm taking part of 2/3, so the ans
 
 "3/5 is a bit more than half, and half of 2 1/2 is 1 1/4. So I expect a little over that. 2 1/2 is 5 halves, 5/2. Then 3/5 × 5/2 = 15/10. That's 1 5/10, or 1 1/2 cups. Good, that's close to what I expected."
 
+**A rectangle is 4/3 feet long and 2/3 of a foot wide. What is its area?**
+
+"I cover it with small squares, each 1/3 of a foot on a side. One full square foot holds 3 rows of 3, so each small square is 1/9 of a square foot. My rectangle has 2 rows of 4, which is 8 of them. That's 8/9 of a square foot. Multiplying says the same: 4/3 × 2/3 = 8/9."
+
 ## Words you'll hear
 
 - **factor**: a number being multiplied

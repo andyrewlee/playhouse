@@ -10,7 +10,7 @@ The starting point is the **origin**. Two number lines leave it, the **x-axis** 
 
 A few useful things follow. If the first number is 0, you never moved across, so the point is on the y-axis. If two points share a number, they line up, and you can find the distance between them by subtracting. The plane can also tell a story. If x is weeks and y is height in centimeters, the point (3, 11) says "after 3 weeks, the plant was 11 centimeters tall."
 
-The second half sorts shapes into families. In everyday talk, "square" and "rectangle" are two different things. In math, a rectangle is a parallelogram with four right angles. A square has those, so a square *is* a rectangle. It's a special one, whose sides are also equal. It works the way a poodle is a dog.
+The second half sorts shapes into families. In everyday talk, "square" and "rectangle" are two different things. In math, a rectangle is a four-sided shape whose opposite sides are parallel (always the same distance apart, like train tracks) and whose four corners are right angles (square corners). A square has all of that, so a square *is* a rectangle. It's a special one, whose sides are also equal. It works the way a poodle is a dog.
 
 Families sit inside bigger families. Whatever is true of every rectangle is true of every square, because squares are inside. It doesn't work the other way: not every dog is a poodle.
 

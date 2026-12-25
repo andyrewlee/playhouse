@@ -20,7 +20,7 @@ The last habit is judging. Is each fraction near 0, near 1/2 or near 1? A rough 
 
 **3/4 + 2/5**
 
-Think out loud: "Three fourths is close to 1, and two fifths is a little under a half. I expect something a bit over 1. Fourths and fifths both fit into twentieths. 3/4 is 15/20. 2/5 is 8/20. Together that's 23/20, which is one whole and 3/20 more: 1 3/20. That fits my guess."
+Think out loud: "Three fourths is close to 1, and two fifths is a little under a half. I expect something a bit over 1. 4 × 5 is 20, so I can cut both into twentieths. Each fourth is cut into 5, so 3 fourths make 3 × 5 = 15 pieces: 15/20. Each fifth is cut into 4, so 2 fifths make 2 × 4 = 8 pieces: 8/20. Together that's 23/20, which is one whole and 3/20 more: 1 3/20. That fits my guess."
 
 **4 1/3 - 1 3/4**
 

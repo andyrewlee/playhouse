@@ -22,6 +22,14 @@ One habit protects all of it: **estimate first**. If you know 58 × 34 is around
 
 Think out loud: "About 1,800. First row, 58 × 4: 4 × 8 is 32, write 2, carry 3. 4 × 5 is 20, plus 3 is 23. That's 232. Second row, 58 × 30: I put a 0 first, then do 58 × 3, which is 174. So 1,740. Add: 232 + 1,740 = 1,972. That's near 1,800, so I believe it."
 
+**245 × 132**
+
+"Three digits, so three rows. 245 × 2 is 490. 245 × 30 is 7,350, with one zero first. 245 × 100 is 24,500, with two zeros, because now I'm multiplying by hundreds. Add all three: 32,340."
+
+**2,400 ÷ 30**
+
+"I count both in tens. 240 tens ÷ 3 tens is 240 ÷ 3, which is 80. Check: 30 × 80 = 2,400."
+
 **1,000 ÷ 32**
 
 "Twenty 32s are 640. That leaves 360. Ten more 32s are 320, which leaves 40. One more 32 leaves 8, and that's too small for another. I took 20 + 10 + 1, so the answer is 31, remainder 8. To check, 32 × 31 is 992, and 992 + 8 is 1,000."
