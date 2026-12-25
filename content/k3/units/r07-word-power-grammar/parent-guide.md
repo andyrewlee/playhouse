@@ -54,7 +54,7 @@ You show a picture and say, "Tell me a whole sentence."
 You ask for more than one *box*.
 
 - **Good:** "Boxes."
-- **Nearly:** "Box-es-es," or "boxs". They know something is added. Clap the two beats.
+- **Nearly:** "Box-es-es," or "boksss" in one beat. They know something is added. Clap the two beats.
 - **Not yet:** "Two box." Put two in front of them and say it in a sentence for them to repeat.
 
 You ask, "*When* do we eat lunch?" "After music" is good, even without a clock time. "In the kitchen" answers *where*.

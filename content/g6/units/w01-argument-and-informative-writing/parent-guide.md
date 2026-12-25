@@ -63,9 +63,9 @@ Here is one paragraph, written three ways.
 2. Does each paragraph have one reason, with evidence under it?
 3. After the evidence, does a sentence say what it proves?
 4. Do I trust the sources?
-5. Is it formal to the last line?
+5. Is it formal to the last line, and does the ending return to the claim with no new reason?
 
-For an informative piece, change the first question: do I know by the second sentence what I'll learn? Give one praise and one question for each draft.
+For an informative piece, change the first question: do I know by the second sentence what I'll learn? Check, too, that no opinion has slipped in. Give one praise and one question for each draft, and make the question about the first "no".
 
 ## Try it yourself
 

@@ -66,7 +66,7 @@ Here is one moment, written three ways.
 
 1. What does the main character want?
 2. Do the events join with *so* or *but*?
-3. Is the biggest moment also the longest?
+3. Is the biggest moment also the longest, and can I see it, hear it or feel it?
 4. Does the character do something that brings about the ending?
 
 Underline your favorite line, and say what it did to you. Then ask about the first "no". Talk about commas and spelling only after the story has stopped changing.

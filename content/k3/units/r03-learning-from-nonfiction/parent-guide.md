@@ -52,7 +52,7 @@ Now the connection: "The dam holds back the water, *so*..." Wait. "So there's a 
 After the beaver lines, you ask, "What's it mostly about, and how do you know?"
 
 - **Good:** "Beavers. It kept talking about them." It's the right size, with a reason.
-- **Nearly:** "Beavers," with no reason, or "beaver teeth", which is too small. Ask, "Was that on every page?"
+- **Nearly:** "Beavers," with no reason, or "beaver teeth", which is too small. Ask, "How do you know?" or "Did every sentence talk about teeth?"
 - **Not yet:** "Animals," or "I saw a beaver once." Read it again, and have them put up a finger each time they hear *beaver* or *they*.
 
 You ask, "Why does a pond form?"

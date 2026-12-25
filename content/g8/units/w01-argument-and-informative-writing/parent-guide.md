@@ -61,14 +61,14 @@ Here is one paragraph, written three ways.
 **To mark an argument**, ask:
 
 1. Does the claim say who should do what?
-2. Are the opposing and alternate claims both there, and fair?
+2. Are the opposing and alternate claims both there, stated fairly and answered?
 3. Does every piece of evidence come with a sentence saying what it proves?
-4. Can I find a hasty generalization, a false cause or a false choice?
-5. Is the last paragraph as careful as the first?
+4. Is the reasoning sound? Look for one example treated as everybody, two things that only happened together, and "do this or else".
+5. Is the last paragraph as careful and as formal as the first, with no new reason?
 
 **To mark an informative piece**, read only the headings and first sentences. They should make sense alone. Then ask whether each fact teaches something, or only fills space.
 
-Give one praise, one question and one job. Ask for a second draft before you mention commas.
+Give one praise, one question and one job. The job is the first "no". Ask for a second draft before you mention commas.
 
 ## Try it yourself
 

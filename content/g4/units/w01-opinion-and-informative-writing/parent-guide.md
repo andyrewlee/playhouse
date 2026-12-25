@@ -67,6 +67,7 @@ Here is one paragraph, written three ways.
 3. Does each paragraph stick to one idea?
 4. Do the linking phrases fit?
 5. Does it end without starting something new?
+For an informative piece, also ask, "Is an opinion hiding in here?"
 
 Write one thing that worked and one question in the margin. A question gets a better second draft than "add more".
 

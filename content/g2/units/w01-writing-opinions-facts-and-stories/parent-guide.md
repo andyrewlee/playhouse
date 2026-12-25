@@ -57,18 +57,18 @@ Notice that *It was fun* disappeared. We no longer need to be told.
 
 Here is one opinion piece, written three ways.
 
-- **Good:** *I think soup is the best lunch. It warms you up when it's cold. Also, you can put anything you like in it. Thats why I ask for soup every week.* It has an opinion, two different reasons and an ending.
+- **Good:** *I think soup is the best lunch because it warms you up when it's cold. Also, you can put anything you like in it. Thats why I ask for soup every week.* It has an opinion, two different reasons, words that join them (*because*, *also*) and an ending.
 - **Nearly:** *I think soup is the best lunch because it is good. It is also really yummy. Eat soup!* Both reasons say "it tastes nice". Ask, "What can soup do that a sandwich can't?"
 - **Not yet:** *I had soup. My brother had soup. We had crackers.* It tells what happened. Ask, "What do you *think* about soup?"
 
 **To mark a piece**, ask:
 
 1. Does the start tell me what it's about?
-2. Are there two reasons, points or moments that are really different?
+2. Is the middle strong? An opinion needs two reasons that are really different. A fact piece needs two points with facts, and no opinions. A true story needs one small moment, with something they did, thought and felt.
 3. Does everything belong?
 4. Does it finish?
 
-Choose the first "no", and work on only that. Capitals and spelling come afterwards, in the editing pass.
+Choose the first "no", and work on only that. If a story covers the whole day, ask, "Which minute was the best one?" and have them write about that minute. Capitals and spelling come afterwards, in the editing pass.
 
 ## Try it yourself
 

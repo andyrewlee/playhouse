@@ -64,9 +64,9 @@ You ask, "How strong is the Mill Street argument?"
 - **Nearly:** *It's strong because the shops were busy.* Ask, "What else was happening that day?"
 - **Not yet:** *I'd like a street with no cars.* Ask, "And if you owned a shop there, would this convince you?"
 
-You ask what two texts disagree about.
+You ask what the two passages about the Library of Alexandria disagree about.
 
-- **Good:** "They agree that the library was lost. They disagree about when, which is a fact, and about who's to blame, which is partly interpretation."
+- **Good:** "They agree there was a fire in 48 BCE. They disagree about what it burned, which is a fact. They also disagree about whether the library ended in one night or faded slowly, and that's interpretation."
 - **Nearly:** "They say different things about it." Ask for one point where they agree, then one where they don't.
 - **Not yet:** "One of them is wrong." Ask, "About what, exactly? How could anyone check?"
 

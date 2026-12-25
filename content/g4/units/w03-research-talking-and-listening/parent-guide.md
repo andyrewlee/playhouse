@@ -60,7 +60,7 @@ They write about Lila, who gave away the blanket.
 - **Nearly:** the first two sentences only. Ask, "So what does that show?"
 - **Not yet:** *Lila is nice and has a dog.* Ask, "Which sentence in the story made you think so?"
 
-**To mark a report**, pick any fact and ask, "Where did this come from?" They should be able to find it in their notes.
+**To mark a report**, pick any fact and ask, "Where did this come from?" They should be able to find it in their notes. Then ask two more things. Does each part keep to one side of the topic? Does it sound like your child, not like the book?
 
 ## Try it yourself
 

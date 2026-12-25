@@ -54,7 +54,7 @@ Think out loud: "How did Rosa feel about that cake? It doesn't say. But she carr
 
 You ask, "How does Rosa feel about the cake? Prove it."
 
-- **Good:** *Rosa is proud of the cake and careful with it. The story says she carried it "like a sleeping baby". This shows she was afraid of hurting it.* An idea, the exact words, and what they show.
+- **Good:** *The cake matters a lot to Rosa. The story says she carried it "like a sleeping baby". People carry a baby slowly and gently, so this shows she was afraid of hurting it.* An idea, the exact words, and what they show.
 - **Nearly:** *She is careful. "Rosa carried the birthday cake down the hall like a sleeping baby."* The quotation is right, and then it stops. Say, "This shows...?"
 - **Not yet:** *She felt bad because she dropped it.* It's a fair guess about later. Ask, "And before she fell? Which words tell you?"
 

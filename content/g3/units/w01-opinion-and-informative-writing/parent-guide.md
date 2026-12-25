@@ -62,7 +62,7 @@ Here is one paragraph, written three ways.
 **To mark a piece**, ask:
 
 1. Can I say in one sentence what they think, or what they're teaching?
-2. Does each reason or section have a fact or example under it?
+2. Are there at least two reasons or sections that are really different, each with a fact or example under it?
 3. Do the linking words tell the truth about how things connect?
 4. Does the ending look back?
 

@@ -63,10 +63,10 @@ Here is one answer to the other side, written three ways.
 1. Can I say the claim in one sentence, and could someone disagree?
 2. Does each reason have evidence, and a sentence saying what it shows?
 3. Is the best objection there, and answered?
-4. Would someone on the other side feel insulted?
+4. Is it formal, and fair enough that someone on the other side would keep reading?
 5. Does the ending grow from what came before?
 
-**To mark an informative piece**, ask: does the preview match the sections? Are new words explained? Can I tell what the writer thinks? I shouldn't be able to. Choose the first "no" and leave the rest.
+**To mark an informative piece**, ask: does the preview match the sections? Are new words explained? Is the writer's own opinion kept out? Choose the first "no" and leave the rest.
 
 ## Try it yourself
 

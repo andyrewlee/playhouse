@@ -60,7 +60,7 @@ Here is one moment, written three ways.
 
 1. What does the character want, and what's in the way?
 2. Where does it slow down? Is that the right place?
-3. Did anything save the day that wasn't hinted at?
+3. Does the ending come from what happened, or did something save the day that was never hinted at?
 4. What did your child change between drafts?
 
 The fourth matters most this year. A good answer names a change and a reason: "I cut the car ride because it was boring." "I fixed the spelling" tells you they edited and haven't revised yet.

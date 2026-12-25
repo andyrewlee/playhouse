@@ -58,7 +58,7 @@ Here is one moment, written three ways.
 
 1. Does someone want something, and is something in the way?
 2. Is there a place where I can *see* a feeling?
-3. Does the same person tell it all the way through?
+3. Does the same person tell it all the way through, and can I follow when things happen?
 4. Does the ending come from what happened?
 
 Say one star first, such as "I could feel the two hands on the rail." Then make one wish. Leave spelling for the last pass.

@@ -69,7 +69,7 @@ Here is one true story, written three ways.
 **To mark a piece**, ask:
 
 1. Can I tell what it's about?
-2. Does the middle give me something: a reason, two facts, or two events in order?
+2. Does the middle give me something: a reason, two facts, or two events in order, with a word such as *first* or *then*?
 3. Does it end, or just stop?
 
 Three yeses is a good piece. The first no is what to work on. Notice that the good one has two misspelled words, and they cost it nothing.
