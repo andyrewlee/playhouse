@@ -362,23 +362,26 @@ export function childStarts(
 	tracks: readonly Track[],
 ): Partial<Record<TrackId, string>> {
 	const out: Partial<Record<TrackId, string>> = {}
+	// Catching up starts in the grade chosen for it, whatever start the family picked in another grade before.
+	const elsewhere = (track: Track | undefined, lesson: string) => {
+		const first = track?.catchUp && levelOfId(track.steps[0]?.unitId ?? "")
+		return first !== undefined && levelOfId(lesson) !== first
+	}
 	if (child.strands) {
 		for (const strand of PLACEMENT_STRANDS) {
 			const lesson = child.strands[strand]
 			const track = tracks.find((t) => t.id === TRACK_OF[strand])
-			// A family that chose another grade to catch up from since the check starts there.
-			const first = track?.catchUp && levelOfId(track.steps[0]?.unitId ?? "")
-			if (first && lesson && levelOfId(lesson) !== first) continue
-			if (lesson && track?.steps.some((s) => s.lessonId === lesson)) out[track.id] = lesson
+			if (lesson && !elsewhere(track, lesson) && track?.steps.some((s) => s.lessonId === lesson))
+				out[track.id] = lesson
 		}
 		return out
 	}
 	const unit = child.units[child.level]
 	for (const t of tracks) {
 		const first = unit ? t.steps.find((s) => s.unitId === unit) : undefined
-		if (first?.lessonId) out[t.id] = first.lessonId
+		if (first?.lessonId && !elsewhere(t, first.lessonId)) out[t.id] = first.lessonId
 		const from = child.from?.[t.id]
-		if (from && t.steps.some((s) => s.lessonId === from)) out[t.id] = from
+		if (from && !elsewhere(t, from) && t.steps.some((s) => s.lessonId === from)) out[t.id] = from
 	}
 	return out
 }

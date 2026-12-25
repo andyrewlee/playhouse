@@ -234,6 +234,18 @@ describe("reading words, in Grade 4", () => {
 		expect(half).toBeLessThanOrEqual(90)
 	})
 
+	test("a start picked by hand in their own grade doesn't hold back word or math lessons chosen since", () => {
+		const words = withCatchUp(withSetup(DEFAULT_SETTINGS, { level: "g4", unitId: "g4-f01" }), {
+			reading: "g1",
+		})
+		expect(stepsIn(dayOn(words, [], START), "phonics")[0]?.key).toBe("g1-f01-l01:1")
+		const math = withCatchUp(
+			withSubject(withSetup(DEFAULT_SETTINGS, { level: "g6", unitId: "g6-m03" }), "math", "g4"),
+			{ math: true },
+		)
+		expect(stepsIn(dayOn(math, [], START), "math")[0]?.key).toBe("g4-m01-l01:1")
+	})
+
 	test("the reviews draw on both", () => {
 		const ids = childLessons(settings).map((l) => l.id)
 		expect(ids).toContain("g1-f01-l01")
