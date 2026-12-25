@@ -64,78 +64,91 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "Your brain sits in the dark. All it gets is signals. Let's trace some.", "show": [{ "text": "eye" }, { "text": "brain" }, { "text": "hand" }] },
       {
         "type": "order",
-        "say": "A ball flies at you. Put the steps in order.",
+        "say": "Your phone buzzes in your pocket. Trace the signal.",
         "items": [
-          { "text": "Light from the ball reaches your eye" },
-          { "text": "A signal runs along nerves to the brain" },
-          { "text": "The brain works out where it will go" },
-          { "text": "A signal runs to your arm muscles" },
-          { "text": "Your hand goes up" }
+          {"text": "Receptors in the skin of your leg notice the buzz."},
+          {"text": "A signal runs up the nerves to the brain."},
+          {"text": "The brain works out what it is."},
+          {"text": "A signal runs out to your arm and hand."},
+          {"text": "Muscles pull, and your hand reaches in."}
         ],
-        "hints": ["What reaches your body first?", "The brain has to get a signal before it can send one."]
+        "hints": [
+          "What has to happen before anything can travel on a nerve?",
+          "Where does the deciding come in?"
+        ]
       },
       {
         "type": "choose",
-        "say": "What travels from your ear to your brain when someone calls your name?",
-        "options": [
-          { "text": "The sound itself" },
-          { "text": "Air" },
-          { "text": "Electric signals along nerves" }
-        ],
+        "say": "Drops for one sense gave 22, 9, 21, 23 and 20 cm. Leave out the smallest and the largest. What is the mean of the rest?",
+        "options": [{"text": "15 cm"}, {"text": "19 cm"}, {"text": "21 cm"}, {"text": "22 cm"}],
         "answer": 2,
-        "hints": ["Could a sound wave travel along a nerve?", "Receptors in the ear change the sound into something nerves can carry."]
+        "hints": [
+          "Which two do you take away?",
+          "What do the other three add up to?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Your hand jerks off a hot stove before you feel the pain. Why?",
-        "options": [
-          { "text": "Your spinal cord gave the order without waiting for the brain" },
-          { "text": "Your hand decided by itself" },
-          { "text": "Your eyes saw the heat" }
-        ],
+        "say": "The ruler falls 10 cm in 0.14 s and 20 cm in 0.20 s. Why isn't the second time double the first?",
+        "options": [{"text": "The ruler speeds up, so the second 10 cm takes less time."}, {"text": "The ruler gets heavier as it falls."}, {"text": "You react faster to longer falls."}, {"text": "The table must be wrong."}],
         "answer": 0,
-        "hints": ["Which is closer to your hand along the nerves, the spinal cord or the brain?", "It's called a reflex."]
+        "hints": [
+          "How long did the second 10 cm take?",
+          "What happens to the speed of a falling thing?"
+        ]
       },
       {
         "type": "choose",
-        "say": "One ruler drop gives 8 cm. Four others give about 20 cm. What is the best explanation for the 8?",
-        "options": [
-          { "text": "Your nerves got faster for one try" },
-          { "text": "The ruler fell more slowly" },
-          { "text": "You guessed when it would drop" }
-        ],
-        "answer": 2,
-        "hints": ["Is a result far from all the others usually your true speed?", "How could someone start closing their hand before the ruler moves?"]
+        "say": "You touch a hot pan. Your hand jerks back, and then you feel the pain. Why in that order?",
+        "options": [{"text": "The pan got hotter after you let go."}, {"text": "Your eyes warned your hand first."}, {"text": "Your hand has a small brain of its own."}, {"text": "The spinal cord gave the order while the pain signal was still on its way."}],
+        "answer": 3,
+        "hints": [
+          "Which is nearer to your hand along the nerves: the spinal cord or the brain?",
+          "Where does the feeling of pain happen?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Henry got better at tracing a star each day but never remembered trying it. What does this show?",
+        "options": [{"text": "He was only pretending to forget."}, {"text": "Skills and events are stored in different ways."}, {"text": "Memory is kept in the hands."}, {"text": "Practice works only if you forget it."}],
+        "answer": 1,
+        "hints": [
+          "What had he kept from the day before? What had he lost?",
+          "If there were only one kind of memory, could he keep one and lose the other?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Is the brain mostly acting right now, or storing for later?",
-        "bins": [{ "text": "Acting now" }, { "text": "Storing" }],
+        "say": "What does the brain mostly do with the signal?",
+        "bins": [{"text": "Act on it at once"}, {"text": "Store it for later"}, {"text": "Ignore it"}],
         "items": [
-          { "text": "ducking under a branch", "bin": 0 },
-          { "text": "learning a friend's address", "bin": 1 },
-          { "text": "braking at a red light", "bin": 0 },
-          { "text": "practicing a song", "bin": 1 }
+          {"text": "A branch swings toward your face.", "bin": 0},
+          {"text": "The ball you're juggling starts to drop.", "bin": 0},
+          {"text": "A friend tells you their new address.", "bin": 1},
+          {"text": "A teacher shows you how to tie a knot.", "bin": 1},
+          {"text": "Your sock touches your ankle all day.", "bin": 2}
         ],
-        "hints": ["Does it matter in the next second, or next week?", "Practice is for later. Ducking can't wait."]
+        "hints": [
+          "Would it matter in the next second, next week or not at all?",
+          "Which signal do you stop noticing after a while?"
+        ]
       },
       {
         "type": "choose",
-        "say": "H.M. got better at a skill each day but never remembered practicing. What does that show?",
-        "options": [
-          { "text": "He was only pretending to forget" },
-          { "text": "There is more than one kind of memory" },
-          { "text": "His hand had a memory cell in it" }
-        ],
-        "answer": 1,
-        "hints": ["What could he still learn, and what couldn't he?", "Skills were stored. Events weren't."]
+        "say": "Your mean was 19 cm for sound and 20 cm for sight, with five drops each. What can you claim?",
+        "options": [{"text": "The gap is too small to be sure of with so few drops."}, {"text": "Everyone hears faster than they see."}, {"text": "Sound travels faster than light."}, {"text": "My ears are better than my eyes."}],
+        "answer": 0,
+        "hints": [
+          "How much did your own drops differ from one another?",
+          "What would you do to be surer?"
+        ]
       },
-      { "type": "done", "say": "You can trace a signal all the way in and all the way out!", "offscreen": "Drop a ruler for someone else at home and work out their reaction time." }
+      {"type": "done", "say": "You can trace a signal all the way in and all the way out.", "offscreen": "Drop a ruler for someone else at home and work out their reaction time."}
     ]
   }
 }

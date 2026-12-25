@@ -61,69 +61,86 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "When you run, your whole body changes what it's doing. Who does what?", "show": [{ "text": "heart" }, { "text": "lungs" }, { "text": "nerves" }, { "text": "skin" }] },
       {
         "type": "place",
-        "say": "What does each one do for a hard-working muscle?",
-        "items": [{ "text": "lungs" }, { "text": "heart" }, { "text": "skin" }, { "text": "nerves" }],
-        "spots": [{ "text": "gets rid of heat" }, { "text": "take in oxygen" }, { "text": "carry orders" }, { "text": "pumps blood faster" }],
-        "answer": [1, 3, 0, 2],
-        "hints": ["Start with the one that sweats.", "Which one brings in air, and which one moves the blood that carries it?"]
+        "say": "What does each one do for a hard-working leg muscle?",
+        "items": [
+          {"text": "lungs"},
+          {"text": "heart"},
+          {"text": "skin"},
+          {"text": "nerves"}
+        ],
+        "spots": [{"text": "gets rid of extra heat"}, {"text": "carry the orders"}, {"text": "bring oxygen into the blood"}, {"text": "pushes the blood around faster"}],
+        "answer": [2, 3, 0, 1],
+        "hints": [
+          "Which one meets the air? Which one moves what the air brought in?",
+          "What do muscles make that would harm you if it built up?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why does your heart beat faster when you run?",
-        "options": [
-          { "text": "Your heart is getting tired" },
-          { "text": "Muscle cells need more oxygen and sugar" },
-          { "text": "Your body has to make more blood" }
-        ],
+        "say": "Your pulse goes from 80 to 160 when you run. What does that do for a muscle cell?",
+        "options": [{"text": "It gives the cell twice as much blood to keep."}, {"text": "It makes the cell twice as big."}, {"text": "It brings sugar and oxygen, and takes carbon dioxide away, more often."}, {"text": "It cools the cell so that it can rest."}],
+        "answer": 2,
+        "hints": [
+          "What does blood carry to a cell, and what does it carry off?",
+          "What does the cell use up faster when you run?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "At rest the heart moves 5 liters a minute, and muscles get about one fifth. In hard exercise it moves 20 liters, and muscles get about four fifths. How many liters a minute do muscles get in hard exercise?",
+        "options": [{"text": "4 liters"}, {"text": "16 liters"}, {"text": "5 liters"}, {"text": "20 liters"}],
         "answer": 1,
-        "hints": ["What is the blood carrying?", "Cells that work harder need deliveries more often."]
+        "hints": [
+          "What is one fifth of 20?",
+          "How many fifths go to the muscles now?"
+        ]
       },
       {
         "type": "choose",
-        "say": "You stop running. What does your pulse do?",
-        "options": [
-          { "text": "Falls quickly at first, then more slowly" },
-          { "text": "Goes back to normal at once" },
-          { "text": "Keeps going up for an hour" }
-        ],
+        "say": "Two people run hard for 2 minutes. After 2 minutes of rest, A has gone from 170 to 100, and B from 170 to 140. What is the best reading?",
+        "options": [{"text": "B is fitter, because B's heart is still working."}, {"text": "A didn't run at all."}, {"text": "Their resting pulses must be equal."}, {"text": "A recovers faster, which often goes with regular exercise."}],
+        "answer": 3,
+        "hints": [
+          "Whose pulse fell more in the same time?",
+          "What does the lesson call that fall, and who tends to have a quicker one?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "After weeks in bed, five men's hearts pumped much less blood with each beat. Why?",
+        "options": [{"text": "Their hearts were rested and saved their strength."}, {"text": "They had caught an illness."}, {"text": "Living tissue builds less when it has less work to do."}, {"text": "Their blood had dried up."}],
+        "answer": 2,
+        "hints": [
+          "Only their legs were kept still. What did their legs stop asking for?",
+          "What happens to an arm muscle inside a cast?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You hold your breath. What mostly makes you want to breathe again?",
+        "options": [{"text": "Carbon dioxide is building up in your blood."}, {"text": "Your lungs are empty."}, {"text": "Your blood has run out of oxygen."}, {"text": "Your heart has stopped to wait."}],
         "answer": 0,
-        "hints": ["Does your body still have work to do when you stop?", "Think of the line on the graph: steep, then gentle."]
+        "hints": [
+          "What do cells go on making while you hold your breath?",
+          "What can't get out?"
+        ]
       },
       {
         "type": "choose",
-        "say": "In 15 seconds you count 21 beats. What is your pulse in beats per minute?",
-        "options": [{ "text": "21" }, { "text": "42" }, { "text": "84" }],
-        "answer": 2,
-        "hints": ["How many lots of 15 seconds are in a minute?", "4 lots of 21."]
+        "say": "Which sentence is the best evidence that systems work together?",
+        "options": [{"text": "Exercise makes me tired."}, {"text": "My pulse at rest is 78."}, {"text": "The heart is an important organ."}, {"text": "My pulse and my breathing both rose while my legs worked, and both fell when I stopped."}],
+        "answer": 3,
+        "hints": [
+          "Which sentences are about only one thing?",
+          "Which one shows two systems changing with a third?"
+        ]
       },
-      {
-        "type": "choose",
-        "say": "Healthy young men stayed in bed for three weeks. What happened to the most blood their hearts could pump in one beat?",
-        "options": [
-          { "text": "It went up, because they were rested" },
-          { "text": "It went down, because the heart had less work to do" },
-          { "text": "Nothing, only their legs changed" }
-        ],
-        "answer": 1,
-        "hints": ["What do living cells do when they aren't asked to work much?", "Heart muscle gets weaker too when it has little to do."]
-      },
-      {
-        "type": "choose",
-        "say": "Which sentence uses evidence to show that body systems work together?",
-        "options": [
-          { "text": "Exercise is good for you" },
-          { "text": "My legs hurt after I ran" },
-          { "text": "My breathing and my pulse both doubled while my leg muscles worked" }
-        ],
-        "answer": 2,
-        "hints": ["Which sentence has something you could measure?", "Which one is about more than one system?"]
-      },
-      { "type": "done", "say": "You can use your own heartbeat as evidence!", "offscreen": "Measure your pulse, then watch something exciting for a few minutes and measure it again. Which system sent the order?" }
+      {"type": "done", "say": "You can use your own heartbeat as evidence.", "offscreen": "Measure your pulse, then watch something exciting for a few minutes and measure it again. Which system sent the order?"}
     ]
   }
 }

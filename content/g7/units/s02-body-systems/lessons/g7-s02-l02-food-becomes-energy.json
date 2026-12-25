@@ -62,77 +62,92 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "Food is made of atoms. Your body never destroys one. Let's follow them.", "show": [{ "text": "food + oxygen" }, { "text": "carbon dioxide + water" }] },
       {
         "type": "choose",
-        "say": "What does an enzyme in your spit do to bread?",
-        "options": [
-          { "text": "It cuts long starch chains into smaller pieces" },
-          { "text": "It turns the bread into energy" },
-          { "text": "It only makes the bread wet" }
-        ],
-        "answer": 0,
-        "hints": ["What happened to the thick starch in the glass with spit?", "The glass with plain water stayed thick, so wetness isn't the answer."]
+        "say": "Glass S got a spoon of spit, and glass W got a spoon of water. S turned runny and W stayed thick. What does W rule out?",
+        "options": [{"text": "That spit has an enzyme in it"}, {"text": "That the extra water made the starch thin"}, {"text": "That starch is made of sugar pieces"}, {"text": "That the starch was warm"}],
+        "answer": 1,
+        "hints": [
+          "What did both glasses get?",
+          "If water alone were enough, what would W look like?"
+        ]
       },
       {
         "type": "sort",
-        "say": "In cellular respiration, what goes in and what comes out?",
-        "bins": [{ "text": "Goes in" }, { "text": "Comes out" }],
+        "say": "Where do the atoms go in cellular respiration?",
+        "bins": [{"text": "Go in"}, {"text": "Come out"}, {"text": "Not matter at all"}],
         "items": [
-          { "text": "sugar", "bin": 0 },
-          { "text": "carbon dioxide", "bin": 1 },
-          { "text": "oxygen", "bin": 0 },
-          { "text": "water", "bin": 1 }
+          {"text": "sugar", "bin": 0},
+          {"text": "oxygen", "bin": 0},
+          {"text": "carbon dioxide", "bin": 1},
+          {"text": "water", "bin": 1},
+          {"text": "energy that is released", "bin": 2},
+          {"text": "heat", "bin": 2}
         ],
-        "hints": ["Which one do you breathe in, and which one do you breathe out?", "Food and oxygen react. The new arrangement is two small molecules."]
+        "hints": [
+          "Which ones can you build from beans, rice and pasta?",
+          "Which two do you breathe out?"
+        ]
       },
       {
         "type": "choose",
-        "say": "A sugar molecule with 6 carbon atoms reacts in a cell. Where are those 6 carbons afterward?",
-        "options": [
-          { "text": "Used up" },
-          { "text": "Turned into heat" },
-          { "text": "In 6 molecules of carbon dioxide" }
-        ],
+        "say": "One sugar has 6 carbon, 12 hydrogen and 6 oxygen atoms. It reacts with 6 oxygen molecules, 2 atoms each. How many oxygen atoms are there afterward?",
+        "options": [{"text": "18"}, {"text": "6"}, {"text": "12"}, {"text": "24"}],
+        "answer": 0,
+        "hints": [
+          "How many oxygen atoms are in the sugar? How many are in the 6 molecules?",
+          "Can any be lost or made while they are rearranged?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Someone loses 5 kilograms of body fat over a year. Where did most of that mass go?",
+        "options": [{"text": "It turned into energy."}, {"text": "It turned into muscle."}, {"text": "It was breathed out as carbon dioxide, or left as water."}, {"text": "It left as solid waste."}],
         "answer": 2,
-        "hints": ["Can atoms vanish in a chemical reaction?", "Each carbon dioxide has one carbon in it. You breathe them out."]
+        "hints": [
+          "What does stored fat react with in cells?",
+          "Do atoms turn into energy, or do they end up in new molecules?"
+        ]
       },
       {
         "type": "order",
-        "say": "Follow a bite of bread. Put the steps in order.",
+        "say": "Follow a carbon atom from bread to breath.",
         "items": [
-          { "text": "Spit starts cutting the starch" },
-          { "text": "Small sugars pass into the blood" },
-          { "text": "Sugar enters a muscle cell" },
-          { "text": "Sugar reacts with oxygen" }
+          {"text": "It is part of a long starch chain."},
+          {"text": "An enzyme cuts it free in a small sugar."},
+          {"text": "It passes from the gut into the blood."},
+          {"text": "It enters a muscle cell."},
+          {"text": "It leaves the cell in carbon dioxide."}
         ],
-        "hints": ["Where does the bread start?", "It has to be in the blood before it can reach a muscle."]
+        "hints": [
+          "What must happen before the piece is small enough to reach the blood?",
+          "Where does the sugar meet oxygen?"
+        ]
       },
       {
         "type": "choose",
-        "say": "You grew 5 centimeters this year. Where did the new material come from?",
-        "options": [
-          { "text": "Your cells stretched like rubber" },
-          { "text": "Molecules from food, linked into new body parts" },
-          { "text": "Energy that turned into bone" }
-        ],
+        "say": "Beaumont put meat in a warm glass vial of stomach juice, and the meat came apart. Why did the vial matter?",
+        "options": [{"text": "It let him add more food."}, {"text": "It ruled out squeezing and grinding by the stomach."}, {"text": "It kept the meat from going bad."}, {"text": "It proved that heat alone digests food."}],
         "answer": 1,
-        "hints": ["What went into your body that could be used for building?", "Energy isn't stuff. You need atoms to make bone."]
+        "hints": [
+          "What can a stomach do that a glass can't?",
+          "What was left that could have changed the meat?"
+        ]
       },
       {
         "type": "choose",
-        "say": "What is cellular respiration?",
-        "options": [
-          { "text": "Another word for breathing" },
-          { "text": "Food being chewed" },
-          { "text": "A reaction in cells that releases energy from food" }
-        ],
-        "answer": 2,
-        "hints": ["Where does it happen: in your lungs or in your cells?", "Breathing brings the oxygen. The reaction itself is in every cell."]
+        "say": "You ate beans, and some of the protein is now in your hair. What happened in between?",
+        "options": [{"text": "The bean protein moved to your hair unchanged."}, {"text": "Energy from the beans turned into hair."}, {"text": "Your hair soaked up the beans from your skin."}, {"text": "It was cut into pieces, and cells linked the pieces into new protein."}],
+        "answer": 3,
+        "hints": [
+          "Can a big protein pass through the gut wall whole?",
+          "What do cells do with small pieces, besides getting energy?"
+        ]
       },
-      { "type": "done", "say": "You can follow an atom from your plate to your breath!", "offscreen": "Breathe on a cold window. Tell someone where some of that water came from." }
+      {"type": "done", "say": "You can follow an atom from your plate to your breath.", "offscreen": "Breathe on a cold window. Tell someone where some of that water came from."}
     ]
   }
 }

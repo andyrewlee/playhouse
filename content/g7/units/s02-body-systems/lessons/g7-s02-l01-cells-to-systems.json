@@ -63,73 +63,87 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "Your body is built in levels. Each one is made from the one below.", "show": [{ "text": "cell" }, { "text": "tissue" }, { "text": "organ" }, { "text": "system" }] },
       {
-        "type": "order",
-        "say": "Put these in order, smallest first.",
-        "items": [{ "text": "a muscle cell" }, { "text": "muscle tissue" }, { "text": "the heart" }, { "text": "heart and blood vessels" }, { "text": "a whole person" }],
-        "hints": ["Which one is made of all the others?", "Many cells make a tissue. Several tissues make an organ."]
-      },
-      {
-        "type": "choose",
-        "say": "Why is skin called an organ?",
-        "options": [
-          { "text": "Because it is on the outside" },
-          { "text": "Because it is made of one kind of cell" },
-          { "text": "Because several tissues in it work together" }
-        ],
-        "answer": 2,
-        "hints": ["What did you find in and under the skin of the wing?", "One kind of cell would make it a tissue. How many kinds of job does skin do?"]
-      },
-      {
         "type": "sort",
-        "say": "Is it a tissue or an organ?",
-        "bins": [{ "text": "Tissue" }, { "text": "Organ" }],
+        "say": "Which level is each one?",
+        "bins": [{"text": "Tissue"}, {"text": "Organ"}, {"text": "Organ system"}],
         "items": [
-          { "text": "fat", "bin": 0 },
-          { "text": "the stomach", "bin": 1 },
-          { "text": "cartilage", "bin": 0 },
-          { "text": "an eye", "bin": 1 },
-          { "text": "a lung", "bin": 1 }
+          {"text": "fat", "bin": 0},
+          {"text": "the muscle in a wing, all one kind of cell", "bin": 0},
+          {"text": "the stomach", "bin": 1},
+          {"text": "an eye", "bin": 1},
+          {"text": "the brain, spinal cord and nerves", "bin": 2},
+          {"text": "the heart and blood vessels", "bin": 2}
         ],
-        "hints": ["Is it one kind of material, or several working together?", "An eye has a lens, nerves, muscle and more. Fat is mostly one kind of cell."]
+        "hints": [
+          "Is it one kind of cell, several materials in one part, or several parts?",
+          "For the eye: does a lens do the same job as a nerve?"
+        ]
       },
       {
         "type": "choose",
-        "say": "You cut the tendon in a wing, then pull the muscle. What happens?",
-        "options": [
-          { "text": "The bone doesn't move, because nothing passes on the pull" },
-          { "text": "The bone moves farther than before" },
-          { "text": "The muscle can't be pulled any more" }
-        ],
-        "answer": 0,
-        "hints": ["What was the tendon tied to at each end?", "Think of a bike with the chain taken off."]
-      },
-      {
-        "type": "choose",
-        "say": "One muscle bends your elbow. How does it get straight again?",
-        "options": [
-          { "text": "The same muscle pushes" },
-          { "text": "A muscle on the other side pulls" },
-          { "text": "The bone springs back" }
-        ],
-        "answer": 1,
-        "hints": ["Can a muscle push?", "Press down on a table and feel the back of your upper arm."]
-      },
-      {
-        "type": "choose",
-        "say": "Which is the best evidence that bone is alive?",
-        "options": [
-          { "text": "It is white" },
-          { "text": "It is hard" },
-          { "text": "A broken one can heal" }
-        ],
+        "say": "The tendon in a wing is cut. You pull the muscle, and the elbow stays still. What does this show?",
+        "options": [{"text": "The muscle has died."}, {"text": "Tendons are what pull the bones by themselves."}, {"text": "A pull is no use unless something passes it on to the bone."}, {"text": "Bones can move without muscles."}],
         "answer": 2,
-        "hints": ["Which of these could a rock never do?", "Healing takes cells that grow and build."]
+        "hints": [
+          "What did the muscle do before the cut? Does it still do it?",
+          "What was at each end of the tendon?"
+        ]
       },
-      { "type": "done", "say": "You can climb from a cell to a whole body!", "offscreen": "Sit down and stand up again, slowly. Name every system that helped, and what it gave another one." }
+      {
+        "type": "choose",
+        "say": "You press down on a table, and the back of your upper arm gets hard. What does that tell you?",
+        "options": [{"text": "The muscle that bends the elbow is pushing."}, {"text": "A different muscle pulls to straighten the elbow."}, {"text": "The bone is swelling."}, {"text": "Muscles can push if they are strong enough."}],
+        "answer": 1,
+        "hints": [
+          "Which side gets hard when you bend your elbow?",
+          "What is the one thing a muscle can do?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Doctors grew sheets of outer skin from a few of Hassan's cells. What had they made at that point?",
+        "options": [{"text": "An organ"}, {"text": "An organ system"}, {"text": "One very large cell"}, {"text": "A tissue"}],
+        "answer": 3,
+        "hints": [
+          "How many kinds of cell were in the sheet?",
+          "What else does real skin have below that outer layer?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Hassan lost most of his outer skin. Why were his blood and other organs in danger?",
+        "options": [{"text": "Skin makes the blood."}, {"text": "Skin moves oxygen to the heart."}, {"text": "Skin keeps water in and germs out."}, {"text": "Skin tells the organs what to do."}],
+        "answer": 2,
+        "hints": [
+          "What is just under the outer layer?",
+          "What can get out, and what can get in, when a cover is missing?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which finding best shows that bone is living tissue?",
+        "options": [{"text": "It has blood vessels and mends itself after a break."}, {"text": "It is hard and white."}, {"text": "It has the mineral calcium in it."}, {"text": "It lasts for hundreds of years in the ground."}],
+        "answer": 0,
+        "hints": [
+          "Which of these could also be said of a stone or a shell?",
+          "What does a thing need if it is to repair itself?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Your nerves tell your leg to stand. Which pair shows one system giving another what it needs?",
+        "options": [{"text": "Bones are hard, and muscles are soft."}, {"text": "Skin covers the leg, and the stomach is empty."}, {"text": "Nerves are thin, and tendons are tough."}, {"text": "Blood brings oxygen to the muscles that pull the bones."}],
+        "answer": 3,
+        "hints": [
+          "Which choices only describe parts?",
+          "In which one does something pass from one system to another?"
+        ]
+      },
+      {"type": "done", "say": "You can climb from a cell to a whole body.", "offscreen": "Sit down and stand up again, slowly. Name every system that helped, and what it gave another one."}
     ]
   }
 }
