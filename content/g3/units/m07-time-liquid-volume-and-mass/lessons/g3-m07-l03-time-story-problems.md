@@ -84,7 +84,7 @@ About 10 minutes.
 
 ## Day 2: Practice
 
-Your child works the printed page. For each story they first write what it asks for (end time, start time or minutes), then solve it with a number line or an equation.
+Your child works the printed page. For each story they first write what it asks for (end time, start time or minutes; E, S or M is enough), then solve it with a number line or an equation.
 
 1. A movie starts at 2:20 and lasts 45 minutes. When does it end?
 2. Dinner goes in the oven at 5:35 and bakes for 40 minutes. When is it done?

@@ -101,7 +101,8 @@ In the app game, ask your child to name the card they're thinking of, the clip o
 
 - Hunt for one thing that is about 100 grams, one about 500 grams and one about 1 kilogram, then weigh to see how close they came.
 - Weigh the full bottle, then the empty bottle. How much of the mass was the water?
-- Read a bathroom scale in kilograms for a family member, and compare with the number of 1-liter bottles that would be.
+- Weigh a full suitcase on a bathroom scale set to kilograms. How many 1-liter bottles would that be?
+- "Is mass the same as weight?" Weight is how hard gravity pulls on something. On the moon a bowling ball weighs much less, but it has the same mass, because it is the same amount of stuff.
 
 ## Computer science twist
 
@@ -150,4 +151,4 @@ Put the packages in the bag. Each player pulls one out without looking, reads it
 
 ## Connect to life
 
-Mass is printed on almost every food package, and many recipes measure flour and sugar in grams. At the grocery store, let your child weigh the apples on the produce scale and say whether it's more or less than a kilogram. When a package comes in the mail, ask "Grams or kilograms?" before anyone lifts it.
+Mass is printed on almost every food package, and many recipes measure flour and sugar in grams. At the grocery store, let your child weigh the apples on the produce scale and say whether it's more or less than a kilogram (about 2 pounds 3 ounces). When a package comes in the mail, ask "Grams or kilograms?" before anyone lifts it.

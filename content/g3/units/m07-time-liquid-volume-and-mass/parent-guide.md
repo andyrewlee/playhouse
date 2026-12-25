@@ -10,7 +10,7 @@ The short hand moves all the time, and this causes trouble. At 4:58 it's almost 
 
 **Time doesn't work in hundreds.** An hour has 60 minutes. So from 2:45 to 3:20 is not 320 minus 245. The lessons use hops on a line instead: hop from 2:45 to 3:00 (15 minutes), then from 3:00 to 3:20 (20 minutes). Together that's 35 minutes. Stopping at the hour keeps everything simple.
 
-**Mass is how much stuff is in something.** You feel it as heaviness. We measure it in grams and kilograms, and 1,000 grams make a kilogram. You don't need to memorize a feeling for these from a book. Pick up a small paper clip: about 1 gram. Pick up a full 1-liter bottle of water: about 1 kilogram. Now you have something to compare everything else with.
+**Mass is how much stuff is in something.** You feel it as heaviness. We measure it in grams and kilograms, and 1,000 grams make a kilogram. You don't need to memorize a feeling for these from a book. Pick up a small paper clip: about 1 gram. Pick up a full 1-liter bottle of water: about 1 kilogram. Now you have something to compare everything else with. If you think in pounds and quarts, a kilogram is a little more than 2 pounds, and a liter is a little more than a quart.
 
 **Liquid volume is how much space a liquid takes up.** We measure it in liters. That same bottle holds 1 liter. A tall, thin container can hold less than a short, wide one, so pour and find out.
 
