@@ -77,8 +77,8 @@
     "screens": [
       {
         "type": "show",
-        "say": "6 times 4 tens is 24 tens. 6 times 4 hundreds is 24 hundreds. Say the unit, then write the number.",
-        "show": [{"text": "6 × 4 = 24"}, {"text": "6 × 40 = 240"}, {"text": "6 × 400 = 2,400"}]
+        "say": "8 times 4 tens is 32 tens. 8 times 4 hundreds is 32 hundreds. Say the unit, then write the number.",
+        "show": [{"text": "8 × 4 = 32"}, {"text": "8 × 40 = 320"}, {"text": "8 × 400 = 3,200"}]
       },
       {
         "type": "equation",
