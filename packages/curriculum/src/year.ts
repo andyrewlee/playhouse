@@ -117,7 +117,6 @@ export const ALONE_DAY: ReadonlySet<LevelId> = new Set<LevelId>([
 	"g5",
 	"g6",
 	"g7",
-	"g8",
 ])
 /** Grades whose check ends the math with a day of longer problems worked alone, in writing, as public tests ask. */
 export const ALONE_MATH_DAY: ReadonlySet<LevelId> = new Set<LevelId>([
@@ -143,7 +142,7 @@ const LONG_READY: Partial<
 	g5: { math: [40, 40, 40, 60], english: [80, 80, 80, 80, 130] },
 	g6: { math: 80, english: [100, 100, 100, 100, 140] },
 	g7: { math: [60, 60, 60, 80], english: [120, 120, 120, 120, 150], world: 60 },
-	g8: { math: [60, 60, 60, 80], english: [60, 60, 60, 60, 150], world: 60 },
+	g8: { math: [60, 60, 60, 80], english: [60, 60, 90, 150], world: 60 },
 }
 const readyMinutes = (level: LevelId, track: ReadyTrack, day: number): number => {
 	const long = LONG_READY[level]?.[track] ?? READY_MINUTES

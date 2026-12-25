@@ -2,48 +2,47 @@
 
 ## What this is for
 
-At the end of Grade 8, this check answers one question: is your child ready for 9th grade and high school, and if a few things are still wobbly, what should you go back to? It looks at all 101 Common Core Grade 8 standards (33 math and 68 English language arts), plus the 18 grades 6 to 8 standards for writing in history, science and technical subjects, in 144 short items. Another 22 items look at the big ideas of the year's science and history. Another 10 items are longer math problems, and the last 10 are new texts to read and a piece to write from them. Your child does those 20 alone. That makes 186 items over 11 days, all but two of the days done side by side. It is not a test and there is no pass or fail. Most teenagers are solid on most standards and still growing on a few, and that is normal.
+At the end of Grade 8, this check answers one question: is your child ready for 9th grade and high school, and if a few things are still wobbly, what should you go back to? It looks at all 101 Common Core Grade 8 standards (33 math and 68 English language arts), plus the 18 grades 6 to 8 standards for writing in history, science and technical subjects, and at the big ideas of the year's science and history. It has 151 items over 10 days, all but two of the days done side by side. Most items are short. The exceptions are 10 longer math problems, and 10 items that go with new texts to read and a piece to write from them. Your child does those 20 alone. It is not a test and there is no pass or fail. Most teenagers are solid on most standards and still growing on a few, and that is normal.
 
-**When:** after the last units, or whenever your child has finished Grade 8. Spread the 11 days over two or three weeks, one day of the check at a time. If you need another day or two, take it.
+**When:** after the last units, or whenever your child has finished Grade 8. Spread the 10 days over two or three weeks, one day of the check at a time. If you need another day or two, take it.
 
 ## How to split it
 
-Today gives this check 11 days: 4 for the math, after the last math unit, 5 for the English, after the last English unit, and 2 for science and history, after the last of those units. Most items at this grade take 2 to 4 minutes, because your child shows how they know, so plan on an hour or a little more a day. If that is too long, stop after 40 minutes and finish that day's items the next day.
+Today gives this check 10 days: 4 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Most items at this grade take 2 to 4 minutes, because your child shows how they know, so plan on an hour or a little more a day. If that is too long, stop after 40 minutes and finish that day's items the next day.
 
 - **Math day 1:** items 1 to 19 (irrational numbers, exponents, scientific notation, slope and linear equations).
 - **Math day 2:** items 20 to 38 (systems, functions, transformations, similarity and angles).
 - **Math day 3:** items 39 to 55 (the Pythagorean theorem, volume, data and mixed items).
 - **Math day 4:** items 167 to 176 (longer problems to work alone, in writing).
-- **English day 1:** items 56 to 64, 108 to 115 and 120 to 123 (a story, a myth, a play and its film, a poem, and language).
-- **English day 2:** items 65 to 82, 104, 105, 116 to 119, 125, 126 and 129 (four fact texts, mixed items, judging speeches and word meanings).
-- **English day 3:** items 83 to 101, 124, 128 and 130 (writing and research, then polishing it).
-- **English day 4:** items 102, 103, 106, 107, 127 and 131 to 144 (speaking and listening, and writing in history and science).
-- **English day 5:** items 177 to 186 (five new sources read alone, and one argument written from them in one sitting).
+- **English day 1:** items 56 to 63, 108 to 115 and 120 to 122 (a story, a play and its film, a poem, and language).
+- **English day 2:** items 67 to 80, 104, 105, 117 to 119, 131, 132 and 136 (four fact texts, judging speeches, word meanings and three short pieces of writing).
+- **English day 3:** items 86 to 92, 99, 128, 102, 103, 106, 107, 134, 135 and 137 to 142 (writing done ahead, a discussion and a speech, and writing in history and science).
+- **English day 4:** items 177 to 186 (five new sources read alone, and one argument written from them in one sitting).
 - **Science day 1:** items 145 to 157 (space, rocks and plates, weather and climate, resources and hazards, and people and the planet).
 - **History day 1:** items 158 to 166 (the Constitution and rights, slavery and the Civil War, jobs and movements, and citizens and the economy today).
 
+Some numbers are skipped on purpose: those questions were taken out, and the rest kept their numbers so that saved marks still fit.
+
 Math day 4 stands by itself and takes about an hour and 20 minutes, in two sittings. Do it last of the math days. **Math day 4: on your own**, below, says how to run it and how to score it.
 
-English day 5 stands by itself too and takes about two and a half hours, in two sittings. Do it last of the English days. **English day 5: on your own**, below, says how to run it and how to score the writing.
+English day 4 stands by itself too and takes about two and a half hours, in two sittings. Do it last of the English days. **English day 4: on your own**, below, says how to run it and how to score the writing.
 
 The science and history days don't decide whether your child moves on. They show what stuck and what is worth another look. Nobody needs names or dates by heart for them: every fact your child needs is in the item. Science and history items take 4 or 5 minutes each.
 
-Do the English days in order, because later days use texts and writing from earlier ones. Item 102 asks your child to reread the day before, so tell them at the end of English day 3.
+Do the English days in order, because later days use texts and writing from earlier ones. Item 102 asks your child to reread the day before, so tell them at the end of English day 2.
 
-The writing for English day 3 (items 83 to 101: an argument, an informative piece about the Dust Bowl, a short story, an email and a text, a short research project and two pieces of analysis) can be written ahead of time, during your usual writing time, and scored afterward. The informative piece is meant to take two days and the research project two or three.
+Most of the writing for English day 3 should be done ahead of time, during your usual writing time, and scored on the day: an informative piece about the Dust Bowl (items 86 to 89), a short story (items 90 to 92 and 128), a paragraph about the myth (item 99), a procedure with its results (items 134 and 135), and a short research project (items 139 and 140). Start about two weeks before. The informative piece is meant to take two days and the research project two or three. Item 142 looks back at two weeks of writing, so mark it at the end. That day takes about an hour and a half, so split it in two.
 
-Most of the writing for English day 4 (items 131 to 141) can also be written ahead and scored afterward; the research project in item 139 takes two or three days, and item 142 looks back at two weeks of writing, so mark it at the end.
-
-Some items are mixed (48 to 55, 75 to 82, 123 to 130, 143 to 144, 156, 157 and 166). They put skills from different lessons together, such as working out a tank's volume and then writing it in scientific notation, or plotting a speaker's data before judging the speech, the way 9th grade will ask your child to.
+Some items are mixed (48 to 55, 80, 99, 119, 128, 156, 157 and 166). They put skills from different lessons together, such as working out a tank's volume and then writing it in scientific notation, or using what a story borrows from a myth as the evidence for a written analysis, the way 9th grade will ask your child to.
 
 ## What you need
 
 - **Math days:** paper and a pencil, grid paper, tracing paper (or baking paper), a ruler and a protractor, and a calculator for checking at the end only. Keep its square root key off limits for items 4, 5, 8 and 49.
 - **Math day 4:** Problems to Work Alone, from the end of this page, copied out or printed; plenty of paper and a pencil; grid paper, a ruler, and a simple calculator for the second sitting.
-- **English day 5:** The Price of a Late Book, Benjamin Franklin Remembers, Let the Fines Go, A Fair Reminder, the memo to the Fairmont library board, and the two pages after them, copied out or printed; paper and a pencil; a computer with a keyboard and a writing program, with the spelling and grammar checkers off; a clock.
+- **English day 4:** The Price of a Late Book, Benjamin Franklin Remembers, Let the Fines Go, A Fair Reminder, the memo to the Fairmont library board, and the two pages after them, copied out or printed; paper and a pencil; a computer with a keyboard and a writing program, with the spelling and grammar checkers off; a clock.
 - **English, reading:** the texts at the end of this page, copied out or printed; paper and a pencil.
-- **English, any day (writing, speaking and language):** paper and a pencil; a computer or tablet with a keyboard and a writing program; a dictionary and thesaurus, in print or as an app that works without the internet; index cards for speaking notes; a few library books or websites you choose together for the research project; grid paper for item 129; the texts from English days 1 and 2. A third person for the discussion in items 102 and 103 helps but is not needed.
-- **English day 4:** paper and a pencil; a white paper, a black paper and a piece of foil for the sunny spot test in items 134 and 135; a computer with a writing program; a library book or websites you choose together for the research project; a short newspaper or magazine article on a science or history topic for item 141.
+- **English, any day (writing, speaking and language):** paper and a pencil; a computer or tablet with a keyboard and a writing program; a dictionary and thesaurus, in print or as an app that works without the internet; index cards for speaking notes; the texts from English days 1 and 2. A third person for the discussion in items 102 and 103 helps but is not needed.
+- **English day 3:** paper and a pencil; a white paper, a black paper and a piece of foil for the sunny spot test in items 134 and 135; a computer with a writing program; a library book or websites you choose together for the research project; a short newspaper or magazine article on a science or history topic for item 141.
 - **Science and history days:** paper and a pencil, a ruler, a pinch of sand or salt for item 156, and the tables and short texts from items 147, 150, 152 to 155, 157, 158 and 160 to 166, copied out large or shown on the screen. A calculator is fine for the sums.
 
 ## How to run it
@@ -53,8 +52,8 @@ Some items are mixed (48 to 55, 75 to 82, 123 to 130, 143 to 144, 156, 157 and 1
 - Give at most one small hint, then mark the item and move on. Never say "wrong"; say "Thanks, next one!"
 - Praise what your child did ("You checked both equations with your solution!"), not "smart".
 - Mark each item **Got it** (right with no help), **Getting there** (right after one hint, or partly right, or a right answer without the reason the item asks for) or **Not yet**. The level page of the lessons app has a Readiness check button that keeps your marks on this device, and the teacher's guide PDF for Grade 8 prints a record sheet with every item.
-- Item 101 (writing over long and short stretches) looks at all the writing, and items 102 and 103 watch how your child takes part in a discussion. Mark item 101 at the end.
-- Sit beside your child for any online search in items 97, 98 and 139. If you use a shared online document in item 96, set it up yourself through your own account and share it only with family you choose. In items 106, 107 and 127, hold any recording device yourself.
+- Item 142 (writing over long and short stretches) looks at all the writing, so mark it at the end. Items 102 and 103 watch how your child takes part in a discussion.
+- Sit beside your child for any online search in items 139 and 140. If you share a document online in item 138, do it yourself through your own account and share it only with family you choose. In items 106 and 107, hold any recording device yourself.
 - **Stop rule:** stop the moment your child is tired, frustrated or upset, even in the middle. A tired teenager shows you less than they know.
 
 ## What the results mean
@@ -63,7 +62,7 @@ Some items are mixed (48 to 55, 75 to 82, 123 to 130, 143 to 144, 156, 157 and 1
 - **Getting there:** some items marked Got it or Getting there, or Got it only today. Keep it in the summer plan and look again in 2 to 3 weeks.
 - **Not yet:** most of its items marked Not yet. This is information, not a verdict. Each item's "If not yet" names the Grade 8 unit and lesson to go back to and a short activity. Use it for 15 to 20 minutes, 3 or 4 days a week, for 2 or 3 weeks, then try just those items again on a new day.
 
-Your child is ready for 9th grade when most math and English standards are ready and the rest are getting there. A few Not yet marks don't mean waiting: start 9th grade and keep a short daily practice for those skills beside it. Linear equations, systems and functions (items 12 to 30) and exponents and square roots (items 4 to 11) are worth a few minutes every day until they are smooth, because Algebra 1 in 9th grade is built on them. In English, citing the strongest evidence (items 57, 66 and 82) and judging an argument (items 73, 100 and 105) matter most, because high school classes ask for them in almost every essay.
+Your child is ready for 9th grade when most math and English standards are ready and the rest are getting there. A few Not yet marks don't mean waiting: start 9th grade and keep a short daily practice for those skills beside it. Linear equations, systems and functions (items 12 to 30) and exponents and square roots (items 4 to 11) are worth a few minutes every day until they are smooth, because Algebra 1 in 9th grade is built on them. In English, citing the strongest evidence (items 57, 177 and 180) and judging an argument (items 73, 105 and 179) matter most, because high school classes ask for them in almost every essay.
 
 ## Math day 4: on your own
 
@@ -94,7 +93,7 @@ A right answer with no reason isn't enough where the problem says explain, prove
 
 **The next day.** Choose two problems, one they are proud of and one that went wrong. Ask them to teach you the first. For the second, say "Show me where you were sure and where you weren't," and let them try again.
 
-## English day 5: on your own
+## English day 4: on your own
 
 On the other days you sit side by side, and you can give a hint. Today your child works alone, on purpose. Public schools test reading every year from Grade 3 to Grade 8, and high school goes on asking for the same thing: read sources you have never seen, judge them, and write an argument from them in one sitting. Today shows whether your child can do that.
 
@@ -185,7 +184,7 @@ These are written for this check, so you don't need any other books. Mara, her g
 
 ### The Ceiling
 
-*Your child reads this story (items 56 to 61, 64, 75, 77 and 78, and it comes up again in items 90, 93, 94, 99, 108 to 111, 115, 116, 118, 120, 122, 123 and 128). Part 1 is 263 words long, part 2 is 304 and part 3 is 308.*
+*Your child reads this story (items 56 to 61, and it comes up again in items 90, 99, 108 to 111, 115, 118, 120 and 122). Part 1 is 263 words long, part 2 is 304 and part 3 is 308.*
 
 #### Part 1: The Wings
 
@@ -257,7 +256,7 @@ He put his arm around her shoulders, and they watched the first star come out, r
 
 ### Daedalus and Icarus
 
-*A myth from ancient Greece, retold. Your child reads it (items 64 and 75, and it comes up again in item 99).*
+*A myth from ancient Greece, retold. Your child reads it (item 99).*
 
 Daedalus was the most skillful inventor in Greece. On the island of Crete, he built a maze called the Labyrinth for King Minos. But Minos would not let him leave the island, and he kept Daedalus and his young son, Icarus, as prisoners. Minos ruled the land and the sea, so Daedalus looked to the sky.
 
@@ -269,7 +268,7 @@ They rose from the island together. Fishermen and farmers below looked up and th
 
 ### Seven Minutes
 
-*A scene from a play version of The Ceiling. Your child reads it (items 62 and 76).*
+*A scene from a play version of The Ceiling. Your child reads it (item 62).*
 
 CAST OF CHARACTERS
 
@@ -323,7 +322,7 @@ END OF SCENE
 
 ### The Middle Way
 
-*Your child reads this poem (items 61 and 77).*
+*Your child reads this poem (item 61).*
 
 Not too low, they told me.  
 The sea is hungry.  
@@ -349,7 +348,7 @@ from someone who already fell.
 
 ### Black Blizzards: The Story of the Dust Bowl
 
-*Your child reads this article (items 65 to 70, 78, 79 and 81, and it comes up again in items 86, 87, 102, 113, 116, 118, 119, 125 and 126). Write the headings darker.*
+*Your child reads this article (items 67 to 70, and it comes up again in items 86, 87, 102, 113, 118 and 119). Write the headings darker.*
 
 On the afternoon of April 14, 1935, people across the southern Great Plains watched a dark wall rise on the northern horizon. It was not a rainstorm. It was dirt, lifted by the wind and rolling south across Kansas, Oklahoma and Texas. When it arrived, day turned to night. People could not see their own hands in front of their faces, and birds fled ahead of the cloud. That day came to be called Black Sunday. It was one of the worst of the hundreds of dust storms that struck the region in the 1930s, in the time and place that came to be called the Dust Bowl.
 
@@ -373,13 +372,13 @@ The rain returned at the end of the decade, and the worst of the storms ended. B
 
 ### Dust Bowl Days: an online exhibit
 
-*Read this description aloud to your child (items 71 and 81, and it comes up again in items 86 and 104).*
+*Read this description aloud to your child (item 71, and it comes up again in items 86 and 104).*
 
 The exhibit opens with a ten-minute video. It begins with old black and white film of a dust storm rolling over a small town, with the sound of roaring wind. Then three people who were children in the 1930s, filmed many years later as old men and women, describe what they remember: the grit in their teeth, the wet sheets over the doors, a brother who caught dust pneumonia. Next comes an animated map of the southern plains. Year by year from 1910 to 1930, brown patches of plowed land spread across the green grassland until most of it is brown. Then the map shows the dry years, and gray swirls of dust rise from the brown patches. The video has only a few sentences of narration. Below it, a slider lets you compare a photograph of a farm buried in dust in 1936 with a photograph of a nearby farm today, with a row of trees along its edge.
 
 ### Two authors on the cause of the Dust Bowl
 
-*Your child reads both of these (items 72, 74 and 80, and they come up again in items 86, 102, 119 and 125).*
+*Your child reads both of these (item 80, and they come up again in items 86, 102 and 119).*
 
 #### Author A: from Weather That Made History
 
@@ -391,7 +390,7 @@ It is tempting to blame the sky. But the plains had suffered droughts before, in
 
 ### Give the Hollis Section Back to the Grass
 
-*An open letter to the county commission, printed in the Callis County Courier. Your child reads it (items 73 and 82, and the question it raises comes up again in items 83 to 85, 100 and 102 to 106).*
+*An open letter to the county commission, printed in the Callis County Courier. Your child reads it (item 73, and the question it raises comes up again in items 102 to 106).*
 
 To the Callis County Commission:
 
@@ -511,7 +510,7 @@ E. One day, 28 of 70 adults and 35 of 50 children chose the cone, and the rest c
 
 ### The Price of a Late Book
 
-*English day 5, source 1. Your child reads this and the next four sources alone (items 177 to 186). The facts about Chicago, San Francisco and the North Carolina study are real.*
+*English day 4, source 1. Your child reads this and the next four sources alone (items 177 to 186). The facts about Chicago, San Francisco and the North Carolina study are real.*
 
 For more than a century, most American libraries ran on a simple bargain: anyone could borrow a book for nothing, but anyone who kept it past its due date paid a little for each extra day. The fine was usually small, yet it carried a message that a book on a library shelf belongs to everybody and that somebody else may be waiting for it.
 
