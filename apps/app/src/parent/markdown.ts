@@ -35,7 +35,7 @@ export type Inline =
 /**
  * Inline Markdown: `code`, **bold**, *italic* / _italic_, [text](href). Two underscores or more are a
  * blank to write on, never bold, and one is italic only right around its words. A backslash before a
- * mark ("\_") keeps it as it is.
+ * mark ("\_") keeps it as it is. Italic may stand inside bold: "**Using *then* for everything.**"
  */
 export function inlineTokens(text: string): Inline[] {
 	const out: Inline[] = []
@@ -44,7 +44,7 @@ export function inlineTokens(text: string): Inline[] {
 		else if (words !== "") out.push(words)
 	}
 	const re =
-		/(`[^`]+`)|(\*\*[^*]+\*\*)|(\*[^*\s][^*]*\*|(?<!\w)_(?=[^_\s])[^_]*(?<=[^_\s])_(?!\w))|(\[[^\]]+\]\([^)\s]+\))|\\[_*`[\]<>\\]/g
+		/(`[^`]+`)|(\*\*(?:[^*]|\*[^*\s](?:[^*]*[^*\s])?\*)+\*\*)|(\*[^*\s][^*]*\*|(?<!\w)_(?=[^_\s])[^_]*(?<=[^_\s])_(?!\w))|(\[[^\]]+\]\([^)\s]+\))|\\[_*`[\]<>\\]/g
 	let last = 0
 	let m: RegExpExecArray | null
 	while ((m = re.exec(text))) {

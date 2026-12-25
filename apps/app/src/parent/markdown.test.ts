@@ -20,6 +20,34 @@ describe("a verse keeps its lines", () => {
 	})
 })
 
+describe("bold", () => {
+	test("may have italic inside it", () => {
+		expect(
+			inlineTokens("**Putting Teddy *in* the box when you said *on*.** Boxes are *deep*."),
+		).toEqual([
+			{
+				kind: "strong",
+				children: [
+					"Putting Teddy ",
+					{ kind: "em", children: ["in"] },
+					" the box when you said ",
+					{ kind: "em", children: ["on"] },
+					".",
+				],
+			},
+			" Boxes are ",
+			{ kind: "em", children: ["deep"] },
+			".",
+		])
+		expect(inlineTokens("**a** and **b *c***, 2 * 3 * 4")).toEqual([
+			{ kind: "strong", children: ["a"] },
+			" and ",
+			{ kind: "strong", children: ["b ", { kind: "em", children: ["c"] }] },
+			", 2 * 3 * 4",
+		])
+	})
+})
+
 describe("blanks to write on", () => {
 	test("stay blanks, however many a line has", () => {
 		for (const line of [

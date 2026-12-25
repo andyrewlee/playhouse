@@ -16,7 +16,7 @@ const { logAtom, settingsAtom } = await import("../../state/atoms")
 const { withSetup } = await import("../../state/setup")
 const { EveryoneToday } = await import("./EveryoneToday")
 
-const kid = (id: string, name: string, level: "k3" | "g3") => ({
+const kid = (id: string, name: string, level: "k1" | "k3" | "g3") => ({
 	id,
 	name,
 	level,
@@ -108,6 +108,22 @@ describe("everyone's day on Today", () => {
 				yield* wait
 				expect(registry.get(logAtom)).toEqual([])
 				expect(puts[1]?.value[0]).toMatchObject({ key: "read-aloud", off: true })
+			}).pipe(Effect.provide(layer), Effect.scoped),
+		)
+	})
+
+	test("a day with nothing to teach one child alone doesn't count zero minutes", async () => {
+		signIn([kid("wren", "Wren", "k1"), kid("ivy", "Ivy", "k1")])
+		const { registry, layer } = open()
+		registry.set(settingsAtom, { ...withSetup(DEFAULT_SETTINGS, { level: "k1" }), name: "Wren" })
+		await Effect.runPromise(
+			Effect.gen(function* () {
+				const play = yield* HtmlPlay.make(EveryoneToday, { today: TODAY })
+				yield* wait
+				yield* play.expect(ALOUD).toExist()
+				yield* play
+					.expect(Locator.text("No one to teach alone today. Together:", { exact: false }))
+					.toExist()
 			}).pipe(Effect.provide(layer), Effect.scoped),
 		)
 	})

@@ -254,7 +254,9 @@ export const EveryoneTodayNoDeps = Html.component({
 			sx(h.div, undefined, styles.head).children(
 				title,
 				sx(h.p, undefined, ps.small, ps.muted, ps.m0).children(
-					`You teach for about ${duration(all.teaching)}. Together: ${duration(all.sharing)}.`,
+					all.teaching > 0
+						? `You teach for about ${duration(all.teaching)}. Together: ${duration(all.sharing)}.`
+						: `No one to teach alone today. Together: ${duration(all.sharing)}.`,
 				),
 			),
 			steps.length > 0 && sx(h.p, undefined, styles.order).key("order").children(steps.join(" ")),
