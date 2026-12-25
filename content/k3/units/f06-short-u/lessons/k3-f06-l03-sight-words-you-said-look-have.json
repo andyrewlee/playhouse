@@ -125,7 +125,7 @@
         "options": [{"text": "can"}, {"text": "cat"}, {"text": "and"}],
         "answer": 0,
         "hints": [
-          "What is the first letter of each word?",
+          "What is the last letter of each word?",
           "Look for c at the start and n at the end."
         ]
       },
@@ -147,7 +147,7 @@
         "options": [{"text": "said"}, {"text": "sad"}, {"text": "see"}],
         "answer": 0,
         "hints": [
-          "What is the first letter of each word?",
+          "What is the last letter of each word?",
           "Which one starts with s, ends with d and has 4 letters?"
         ]
       },
@@ -158,7 +158,7 @@
         "options": [{"text": "like"}, {"text": "log"}, {"text": "look"}],
         "answer": 2,
         "hints": [
-          "What is the first letter of each word?",
+          "What is the last letter of each word?",
           "Look for l at the start and k at the end."
         ]
       },
@@ -235,7 +235,7 @@
         "options": [{"text": "have"}, {"text": "hat"}, {"text": "is"}],
         "answer": 0,
         "hints": [
-          "What is the first letter of each word?",
+          "What is the last letter of each word?",
           "Look for h at the start and e at the end."
         ]
       },
@@ -246,7 +246,7 @@
         "options": [{"text": "look"}, {"text": "like"}, {"text": "is"}],
         "answer": 1,
         "hints": [
-          "What is the first letter of each word?",
+          "What is the last letter of each word?",
           "Look for l at the start and e at the end."
         ]
       },
