@@ -136,7 +136,7 @@ Write the machine's rule together: "Step 1: Find the word being described. Step 
 
 **You need:** the 6 adverb cards plus proudly, sleepily, angrily and nervously, each new one marked with a star; 8 action cards (brush your teeth, eat soup, walk a dog, open a present, climb stairs, read a book, ride a bike, carry a cake)
 
-On your turn, draw one action card and two adverb cards, and choose one adverb to act out. Act it with no words. The other player must guess in one whole sentence, action and adverb, before you count to 20 on your fingers: "You're carrying a cake nervously!" If they get it, you score: 1 point for a plain card, 2 for a starred one. Swap after each turn. After four turns each, the most points wins. The choice: an easy adverb for a sure point, or a starred one for two?
+On your turn, draw one action card and two adverb cards, and choose one adverb to act out. Act it with no words. The other player must guess in one whole sentence, action and adverb, before you count to 20 on your fingers: "You're carrying a cake nervously!" If they get it, you score: 1 point for a plain card, 2 for a starred one. Shuffle the two adverb cards back in and swap after each turn. After four turns each, the most points wins. The choice: an easy adverb for a sure point, or a starred one for two?
 
 ### Silly sentence swap (6 min)
 

@@ -137,13 +137,13 @@ Your child writes ten pattern words (badge, cage, catch, coach, boil, boy, rain,
 
 **You need:** the 6 pattern cards, and 15 word cards: fudge, stage, ditch, peach, foil, joy, hedge, page, patch, beach, point, toy, and three rule breakers: much, such, rich
 
-Shuffle the word cards face down. On your turn, the other player draws a card, reads the word aloud in a sentence and keeps it hidden. You point to the pattern card you think it uses and spell the word on paper. If your spelling matches the card, keep it. If you think a word is a rule breaker, say "Rule breaker!" before spelling: a correct call and spelling is worth two cards from the pile. When the cards run out, the player with the most wins.
+Shuffle the word cards face down. On your turn, the other player draws a card, reads the word aloud in a sentence and keeps it hidden. You point to the pattern card you think it uses and spell the word on paper. If your spelling matches the card, keep it. If you think a word is a rule breaker, say "Rule breaker!" before spelling: get the call and the spelling right and you keep that card and take one more from the pile. When the cards run out, the player with the most wins.
 
 ### Guide Word Dash (8 min)
 
 **You need:** a dictionary and a list of 10 words (badge, coin, joy, peach, stage, toy, hedge, soil, cage, patch)
 
-Take turns as the finder. The caller picks a word from the list and says it. Before opening the book, the finder bets: front, middle or back. A right bet scores 1 point. Then the finder opens the book, reads the guide words aloud and keeps flipping while the caller counts slowly to 30. Landing a finger on the word in time scores 2 points. First to 10 points wins. The caller's choice: pick an easy word or one that shares its first letters with lots of others.
+Take turns as the finder. The caller picks a word from the list and says it. Before opening the book, the finder bets: front, middle or back. A right bet scores 1 point. Then the finder opens the book, reads the guide words aloud and keeps flipping while the caller counts slowly to 30. Landing a finger on the word in time scores 2 points. First to 10 points wins, or the most points when the list runs out. The caller's choice: pick an easy word or one that shares its first letters with lots of others.
 
 ## Connect to life
 

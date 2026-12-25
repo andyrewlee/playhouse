@@ -44,7 +44,7 @@ About 8 minutes.
 
 **Your child:** "The a left, so the mark goes between I and m."
 
-**Tip:** Will not is the odd one: it becomes won't. Build it last and tell your child it changes its sound, but the apostrophe still sits where the o of not was.
+**Tip:** In books, cannot is usually written as one word. You split it here so your child can see both parts. Will not is the odd one: it becomes won't. Build it last and tell your child it changes its sound, but the apostrophe still sits where the o of not was.
 
 ### Step 3. Stretch: read them the long way (3 min)
 
@@ -137,7 +137,7 @@ Write a message with as many contractions as you can: "I'm hungry, but we can't 
 
 **You need:** 12 paper strips, each with two words: do not, is not, I am, we are, it is, you are, will not, and five that can't squeeze: red hat, go home, my cat, the dog, big cup; scissors, tape and a marker
 
-Shuffle the strips face down. On your turn, flip one and decide. If it squeezes, snip out the letters that leave, tape the rest together, draw the apostrophe in the gap and read it: keep it for 1 point (will not into won't is worth 2). If you think it can't squeeze, say "No squeeze!" and keep it for 1 point. Snip a strip that can't squeeze, or put the apostrophe in the wrong gap, and you score nothing that turn. First to 6 points wins.
+Shuffle the strips face down. On your turn, flip one and decide. If it squeezes, snip out the letters that leave, tape the rest together, draw the apostrophe in the gap and read it: keep it for 1 point (will not is worth 2, but it won't snip, so write won't on the back instead). If you think it can't squeeze, say "No squeeze!" and keep it for 1 point. Snip a strip that can't squeeze, or put the apostrophe in the wrong gap, and you score nothing that turn. When the strips run out, the most points wins.
 
 ### Whose is it? labels (8 min)
 

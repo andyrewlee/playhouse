@@ -48,7 +48,7 @@ About 8 minutes.
 
 ### Step 3. Add cars: what kind, where, when (4 min)
 
-**Do:** Put down The dog ran. Ask three questions one at a time, and your child writes each answer on a blank car and hooks it on: What kind of dog? Where did it run? When? Read the whole train aloud after each new car.
+**Do:** Put down The dog ran, and snip it after The so a new car fits in the middle. Ask three questions one at a time, and your child writes each answer on a blank car and hooks it on: What kind of dog? Where did it run? When? Read the whole train aloud after each new car.
 
 **Say:** "Let's make this train longer. What kind of dog was it? Now where did it run?"
 
@@ -88,7 +88,7 @@ Your child reads each new sentence aloud, listening for a who, a what-they-did a
 8. Rearrange the parts into a sentence: the / pond / ducks / swam / in / the
 9. Write a compound sentence about the weather today.
 
-**Answer key:** 1. No, it has no action. 2. Answers vary, such as The duck swam across the pond. 3. Answers vary, such as The blue bird sang in the oak tree. 4. Kofi was hungry, so he made a peanut butter sandwich. 5. Mei can walk to the library, or she can ride her scooter. 6. Our soccer game was hard, but we won 3 to 2. 7. After the movie, we went to bed. 8. The ducks swam in the pond. 9. Answers vary, with two complete ideas joined by and, but, or or so.
+**Answer key:** 1. No, it has no action. 2. Answers vary, such as The duck swam across the pond. 3. Answers vary, such as The blue bird sang in the oak tree. 4. Kofi was hungry, so he made a peanut butter sandwich. 5. Mei can walk to the library, or she can ride her scooter. 6. Our soccer game was hard, but we won 3 to 2. 7. After the movie, we went to bed. 8. The ducks swam in the pond. 9. Answers vary, with two complete ideas joined by and, but, or or so. For 4 to 6, count a different joining word as right if your child can say why it fits.
 
 In the app game (about 8 minutes), the joining word screens work like Step 5: your child reads the sentence aloud with each coupling before tapping.
 
@@ -140,7 +140,7 @@ Write three compound sentences on strips: "The bell rang, so we lined up." "I li
 
 **You need:** the four couplings for each player (write a second set), the six sentence cards, and six more you write (The bus was late. We ran to school. The soup was hot. I ate it anyway. Can we go to the park? Can we stay home?)
 
-Shuffle the 12 sentence cards face down. On your turn, flip two and pick one coupling from your hand to glue them into one sentence, reading it aloud with the comma pause. The other player is the judge: if it makes sense, keep both sentence cards. If it doesn't ("The soup was hot, or we ran to school"), say why, and the cards go to the bottom of the pile. If no coupling fits, you may pass and put one card back. When the pile is gone, the player with the most sentence cards wins.
+Shuffle the 12 sentence cards face down. On your turn, flip two and pick one coupling from your hand to glue them into one sentence, reading it aloud with the comma pause. The other player is the judge: if it makes sense, keep both sentence cards. If it doesn't ("The soup was hot, or we ran to school"), say why, and the cards go to the bottom of the pile. If no coupling fits, pass and put both cards at the bottom of the pile. When the pile is gone, or the last cards won't glue, the player with the most sentence cards wins.
 
 ### Grow a sentence (5 min)
 

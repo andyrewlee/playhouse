@@ -145,7 +145,7 @@ Lay all the cards face down in rows. On your turn, flip two. If they are a now c
 
 **You need:** the 6 job slips in a bowl, a timer
 
-Take turns drawing a job slip. Before you start the timer, choose: do it alone for 2 points, or ask the other player to help for 1 point. Do the job in 2 minutes or less, then report it with the right word: "I lined up the shoes myself" or "We fed the cat ourselves." A slip like hisself or a missing -self word scores nothing for that job. First to 6 points wins.
+Take turns drawing a job slip. Before you start the timer, choose: do it alone for 2 points, or ask the other player to help for 1 point. Do the job in 2 minutes or less, then report it with the right word: "I lined up the shoes myself" or "We fed the cat ourselves." A slip like hisself or a missing -self word scores nothing for that job. When the slips run out, the most points wins.
 
 ## Connect to life
 

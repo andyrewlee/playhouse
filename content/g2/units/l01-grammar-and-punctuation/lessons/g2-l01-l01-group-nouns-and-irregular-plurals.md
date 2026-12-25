@@ -143,7 +143,7 @@ Shuffle and deal all the cards between two players, face down. Take turns flippi
 
 **You need:** 12 cards: six group nouns (team, flock, herd, bunch, class, family) and six cards that say what is in each group (players, birds, cows, grapes, students, parents and kids)
 
-Lay all 12 face down in rows. On your turn, flip two. If one is a group noun and the other is what fills it (herd and cows), say it in a sentence with is, "The herd is in the barn," and keep both. If not, turn them back over and try to remember where they are. The player with the most pairs at the end wins. A sheep card can match flock or herd.
+Lay all 12 face down in rows. On your turn, flip two. If one is a group noun and the other is what fills it (herd and cows), say it in a sentence with is, "The herd is in the barn," and keep both. If not, turn them back over and try to remember where they are. The player with the most pairs at the end wins.
 
 ## Connect to life
 
