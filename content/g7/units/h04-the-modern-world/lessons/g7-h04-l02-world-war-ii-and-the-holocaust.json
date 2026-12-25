@@ -63,58 +63,90 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "In Warsaw, a group of people saved papers so that the truth would be known. How do historians use what they saved?", "show": [{ "text": "a diary" }, { "text": "a ticket" }, { "text": "a poster" }] },
       {
         "type": "choose",
-        "say": "What was the Holocaust?",
-        "options": [{ "text": "A battle between two armies" }, { "text": "The planned murder of six million Jewish people by Nazi Germany and its helpers" }, { "text": "A treaty that ended the war" }],
-        "answer": 1,
-        "hints": ["Were the people in the Warsaw ghetto soldiers?", "It was planned by a government. Against whom?"]
+        "say": "Which sentence says what the Holocaust was?",
+        "options": [{"text": "A battle between two armies in the Second World War"}, {"text": "The harm that the war did to every city in Europe"}, {"text": "A sickness that spread through the ghettos"}, {"text": "The planned murder of six million Jewish people by Nazi Germany and its helpers"}],
+        "answer": 3,
+        "hints": [
+          "Were the people who were murdered soldiers?",
+          "Did it happen by accident, or did a government plan it?"
+        ]
       },
       {
         "type": "sort",
         "say": "Primary or secondary?",
-        "bins": [{ "text": "Primary" }, { "text": "Secondary" }],
+        "bins": [{"text": "Primary"}, {"text": "Secondary"}],
         "items": [
-          { "text": "a diary written in the ghetto", "bin": 0 },
-          { "text": "a history book from 2015", "bin": 1 },
-          { "text": "a photograph taken in 1945", "bin": 0 },
-          { "text": "a museum's article today", "bin": 1 }
+          {"text": "A teacher's notes, written in the ghetto in 1942", "bin": 0},
+          {"text": "A filmed interview with a survivor in 1990", "bin": 0},
+          {"text": "A history book from 2015", "bin": 1},
+          {"text": "A museum's web page about how victims were counted", "bin": 1}
         ],
-        "hints": ["Was the maker there, at the time?", "Someone who studies other sources and writes later makes a secondary source."]
+        "hints": [
+          "Was the maker there when it happened?",
+          "Did the maker work from other people's sources, later on?"
+        ]
       },
       {
         "type": "place",
         "say": "What kind of source is each one?",
-        "items": [{ "text": "a woman tells her story on film" }, { "text": "a typed order from the police" }, { "text": "a tram ticket" }],
-        "spots": [{ "text": "object" }, { "text": "testimony" }, { "text": "official document" }],
-        "answer": [1, 2, 0],
-        "hints": ["Testimony is what a person tells about their own life.", "Which one was made by an office? Which one is just a thing that someone kept?"]
+        "items": [
+          {"text": "a woman tells her own story on film"},
+          {"text": "a typed order from the police"},
+          {"text": "a tram ticket somebody kept"}
+        ],
+        "spots": [{"text": "testimony"}, {"text": "object"}, {"text": "official document"}],
+        "answer": [0, 2, 1],
+        "hints": [
+          "Which one was made by an office?",
+          "Which one is a person telling what they lived through?"
+        ]
       },
       {
         "type": "choose",
-        "say": "A secret report was written by the killers for their own bosses. Why can historians use it?",
-        "options": [{ "text": "They weren't trying to fool the public with it, and it matches other sources" }, { "text": "Officials never make mistakes" }, { "text": "It is the only source there is" }],
-        "answer": 0,
-        "hints": ["Who was supposed to read it?", "Would they invent a crime of their own? What else agrees with it?"]
+        "say": "In 1941 the killers wrote a secret report for their own bosses, with numbers for each region. Why is it strong evidence?",
+        "options": [{"text": "Officials never make mistakes."}, {"text": "They had no reason to invent a crime of their own, and other sources agree with it."}, {"text": "It was printed in the newspapers."}, {"text": "It is the only evidence there is."}],
+        "answer": 1,
+        "hints": [
+          "Who was meant to read it?",
+          "What else would you compare it with?"
+        ]
       },
       {
         "type": "choose",
         "say": "You want to know what children in the ghetto hoped for. Which source is the most useful?",
-        "options": [{ "text": "A train timetable" }, { "text": "A count of the city's people" }, { "text": "Essays that children wrote there" }],
-        "answer": 2,
-        "hints": ["Who could answer that question?", "Which source has a child's own words in it?"]
+        "options": [{"text": "Essays that the children wrote there"}, {"text": "A railroad timetable"}, {"text": "A count of the city's people in 1939"}, {"text": "A police order about the ghetto wall"}],
+        "answer": 0,
+        "hints": [
+          "Whose thoughts do you want to know?",
+          "Which source has those people's own words?"
+        ]
       },
       {
         "type": "choose",
-        "say": "A survivor speaks on film 45 years later. What is a fair way to use it?",
-        "options": [{ "text": "Ignore it, because it's late" }, { "text": "Listen for what it was like, and check dates in records from the time" }, { "text": "Use it only for numbers" }],
-        "answer": 1,
-        "hints": ["What do people remember well all their lives? What do they mix up?", "Two kinds of sources can help each other."]
+        "say": "A survivor speaks on film 45 years later and gives a date that a record from the time doesn't match. What should a historian do?",
+        "options": [{"text": "Throw away the whole interview."}, {"text": "Change the record to fit the interview."}, {"text": "Use the record for the date, and the interview for what it was like."}, {"text": "Decide that neither can be trusted."}],
+        "answer": 2,
+        "hints": [
+          "What do people remember all their lives, and what do they mix up?",
+          "Can two sources each be best for a different question?"
+        ]
       },
-      { "type": "done", "say": "You know what happened, and you know how we know.", "offscreen": "Choose one thing from this week to save. Write who made it, when, and why it matters." }
+      {
+        "type": "choose",
+        "say": "Somebody online says, \"Nobody can really know what happened.\" Which answer is the strongest?",
+        "options": [{"text": "Everybody knows that it happened."}, {"text": "We know from the killers' own papers, from hidden diaries, from survivors and from population counts, and they agree."}, {"text": "One book says so."}, {"text": "You shouldn't ask about it."}],
+        "answer": 1,
+        "hints": [
+          "Which answer names its evidence?",
+          "Why does it matter that the sources come from different sides?"
+        ]
+      },
+      {"type": "done", "say": "You know what happened, and you know how we know.", "offscreen": "Choose one thing from this week to save. Write who made it, when, and why it matters."}
     ]
   }
 }

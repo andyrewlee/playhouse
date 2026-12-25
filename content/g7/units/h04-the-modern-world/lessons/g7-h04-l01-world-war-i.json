@@ -62,57 +62,90 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "A shooting in June. A world at war by August. What happened in between?", "show": [{ "text": "June 28" }, { "text": "37 days" }, { "text": "August 4" }] },
       {
         "type": "order",
-        "say": "Put the crisis in order, from first to last.",
-        "items": [{ "text": "The archduke is shot" }, { "text": "Germany promises to back Austria-Hungary" }, { "text": "Austria-Hungary declares war on Serbia" }, { "text": "Russia calls up its army" }, { "text": "Britain declares war" }],
-        "hints": ["Before it attacked Serbia, Austria-Hungary asked a strong friend for help.", "Russia moved after its friend Serbia was attacked. Britain came in last, over Belgium."]
+        "say": "Put the crisis of 1914 in order, from first to last.",
+        "items": [
+          {"text": "The archduke is shot."},
+          {"text": "Germany promises to back Austria-Hungary, whatever it does."},
+          {"text": "Austria-Hungary declares war on Serbia."},
+          {"text": "Russia calls up its army."},
+          {"text": "Britain declares war."}
+        ],
+        "hints": [
+          "Whose support did Austria-Hungary want before it dared to act?",
+          "Who was Serbia's friend, and what would move that friend?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Is it the spark, or fuel that was already there?",
-        "bins": [{ "text": "Spark" }, { "text": "Fuel" }],
+        "say": "Is it the spark, or fuel that had piled up?",
+        "bins": [{"text": "Spark"}, {"text": "Fuel"}],
         "items": [
-          { "text": "the shooting in Sarajevo", "bin": 0 },
-          { "text": "alliances", "bin": 1 },
-          { "text": "rivalry over empires", "bin": 1 },
-          { "text": "a race to build warships", "bin": 1 }
+          {"text": "The shooting in Sarajevo", "bin": 0},
+          {"text": "Promises between countries to fight for one another", "bin": 1},
+          {"text": "Rivalry over empires", "bin": 1},
+          {"text": "War plans that depended on moving first", "bin": 1}
         ],
-        "hints": ["Which one happened on a single day?", "Fuel builds up over years."]
+        "hints": [
+          "Which one happened on a single day?",
+          "Which would you have found in 1910 as well?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which sentence weighs the causes best?",
-        "options": [{ "text": "The shooting decided when, but the alliances and war plans made it spread" }, { "text": "Everything was a cause" }, { "text": "The driver took a wrong turn" }],
-        "answer": 0,
-        "hints": ["Which one says what each cause did?", "Look for a comparison between two causes."]
-      },
-      {
-        "type": "choose",
-        "say": "Italy had an alliance too, but it stayed out in 1914. What does that tell you?",
-        "options": [{ "text": "Alliances meant nothing" }, { "text": "Italy was not a country yet" }, { "text": "An alliance pushed leaders, but they still had a choice" }],
+        "say": "Italy was in an alliance with Germany and Austria-Hungary, yet it stayed out in 1914. What does that do to the claim \"The alliances caused the war\"?",
+        "options": [{"text": "It proves that alliances had no effect."}, {"text": "It proves that Italy caused the war."}, {"text": "It weakens it, because leaders could still choose what to do about a promise."}, {"text": "It makes no difference, because Italy was far away."}],
         "answer": 2,
-        "hints": ["Did the promise force Italy in?", "Dominoes can't decide. What can people do?"]
+        "hints": [
+          "Did the promise force Italy to fight?",
+          "What can people do that dominoes can't?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why did so many soldiers from India and Africa fight in this war?",
-        "options": [{ "text": "They lived next to Serbia" }, { "text": "They were ruled by countries that were at war" }, { "text": "They started it" }],
+        "say": "Which sentence weighs the causes, and doesn't only list them?",
+        "options": [{"text": "There were alliances, arms, empires and nationalism."}, {"text": "The shooting decided when, but war plans made it spread, because no one dared to wait."}, {"text": "A driver took a wrong turn in Sarajevo."}, {"text": "Every cause mattered exactly as much as every other."}],
         "answer": 1,
-        "hints": ["Who ruled India in 1914?", "When an empire goes to war, who goes with it?"]
+        "hints": [
+          "Which one says what each cause did?",
+          "Which one gives a reason with it?"
+        ]
       },
       {
-        "type": "place",
-        "say": "Match each effect with where it was felt.",
-        "items": [{ "text": "blamed and made to pay" }, { "text": "its emperor fell in a revolution in 1917" }, { "text": "sent soldiers, but wasn't given its freedom" }],
-        "spots": [{ "text": "India" }, { "text": "Germany" }, { "text": "Russia" }],
-        "answer": [1, 2, 0],
-        "hints": ["Who lost, and what did the treaty at Versailles say?", "The Tsar ruled one of these. Britain ruled another."]
+        "type": "choose",
+        "say": "Germany planned to beat France fast, before Russia was ready. Why did that plan make peace harder once Russia called up its army?",
+        "options": [{"text": "It meant that Russia had already lost."}, {"text": "It meant that France had to join Germany."}, {"text": "It gave everybody more time to talk."}, {"text": "Every day that Germany waited seemed to bring its defeat nearer."}],
+        "answer": 3,
+        "hints": [
+          "What did the plan need Russia to be?",
+          "What happens to that while people talk?"
+        ]
       },
-      { "type": "done", "say": "You can tell the spark from the fuel, and weigh them.", "offscreen": "Think of a quarrel in a book you like. What was the spark? What was the fuel?" }
+      {
+        "type": "choose",
+        "say": "More than a million Indians were sent overseas for Britain in this war. Why did India take part?",
+        "options": [{"text": "India had an alliance with Serbia."}, {"text": "India had been attacked by Austria-Hungary."}, {"text": "Britain ruled India and brought it in."}, {"text": "India voted for war in 1914."}],
+        "answer": 2,
+        "hints": [
+          "Who made the decisions for India at that time?",
+          "When an empire goes to war, who goes with it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In 1919 the winners made Germany take the blame, give up land and pay a huge sum. Which effect of that did many people fear?",
+        "options": [{"text": "Anger in Germany could help to bring on another war."}, {"text": "Germany would forget the war too soon."}, {"text": "Germany would become too friendly with France."}, {"text": "The old empires would all come back."}],
+        "answer": 0,
+        "hints": [
+          "How do people feel about a peace they think is unfair?",
+          "What might a new leader promise them?"
+        ]
+      },
+      {"type": "done", "say": "You can tell the spark from the fuel, and weigh them.", "offscreen": "Think of a quarrel in a book you like. What was the spark? What was the fuel?"}
     ]
   }
 }

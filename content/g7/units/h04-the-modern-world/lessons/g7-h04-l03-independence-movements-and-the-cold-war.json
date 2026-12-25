@@ -64,58 +64,91 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "These people wanted their countries to be free. They had no vote. What could they do?", "show": [{ "text": "march" }, { "text": "strike" }, { "text": "boycott" }] },
       {
         "type": "choose",
-        "say": "Why was salt such a clever choice for Gandhi's protest?",
-        "options": [{ "text": "Everyone needed it, and anyone could break the law peacefully" }, { "text": "It was worth more than gold" }, { "text": "The British didn't like salt" }],
-        "answer": 0,
-        "hints": ["Who uses salt? How often?", "Did you need weapons or money to pick it up from a beach?"]
+        "say": "Some of Gandhi's friends thought salt was too small a thing to protest about. What did they miss?",
+        "options": [{"text": "Salt was worth more than gold."}, {"text": "The British never used salt."}, {"text": "Only the rich had to pay the tax."}, {"text": "Everybody needed it, so everybody could join in, without a weapon."}],
+        "answer": 3,
+        "hints": [
+          "Whose kitchen has no salt in it?",
+          "What did you need in order to break this law?"
+        ]
       },
       {
         "type": "place",
-        "say": "Match each country with how it became independent.",
-        "items": [{ "text": "Ghana, 1957" }, { "text": "Algeria, 1962" }, { "text": "India, 1947" }],
-        "spots": [{ "text": "a war of nearly eight years" }, { "text": "strikes, a boycott, and an election won from prison" }, { "text": "thirty years of marches and breaking unjust laws" }],
-        "answer": [1, 0, 2],
-        "hints": ["Nkrumah was in jail when he won his election. Which country was his?", "One of these had many French settlers and a long war."]
+        "say": "Match each country with its road to independence.",
+        "items": [
+          {"text": "Ghana"},
+          {"text": "Algeria"},
+          {"text": "India"}
+        ],
+        "spots": [{"text": "thirty years of marches and breaking unjust laws"}, {"text": "a boycott, strikes, and an election won from prison"}, {"text": "a war of nearly eight years"}],
+        "answer": [1, 2, 0],
+        "hints": [
+          "Which leader was in prison when he won the vote?",
+          "Which of these had many French settlers on its best land?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The Salt March didn't end the salt law. Which fact is the best evidence that it still mattered?",
+        "options": [{"text": "Gandhi was sixty years old."}, {"text": "The march was 240 miles long."}, {"text": "Millions took part, and newspapers around the world showed how they were treated."}, {"text": "Salt was still sold in shops."}],
+        "answer": 2,
+        "hints": [
+          "What did people know in December that they hadn't known in March?",
+          "What does a government need from the people it rules?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Then, now, or both? Sort the ways to press for change.",
-        "bins": [{ "text": "Used then and now" }, { "text": "Only possible now" }],
+        "say": "Was it already used in the 1900s, or did it have to wait for the internet?",
+        "bins": [{"text": "Used in the 1900s too"}, {"text": "Had to wait for the internet"}],
         "items": [
-          { "text": "marching", "bin": 0 },
-          { "text": "posting a video from a phone", "bin": 1 },
-          { "text": "boycotting a company", "bin": 0 },
-          { "text": "an online petition", "bin": 1 }
+          {"text": "Refusing to buy a company's goods", "bin": 0},
+          {"text": "A march to a government building", "bin": 0},
+          {"text": "A court case", "bin": 0},
+          {"text": "A petition signed by a million people in one day", "bin": 1},
+          {"text": "A video that goes round the world in an hour", "bin": 1}
         ],
-        "hints": ["Which ones need the internet?", "People in India refused to buy British cloth. What's that called?"]
+        "hints": [
+          "Did people in India do it?",
+          "What would it need besides people and paper?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why do we call it the Cold War?",
-        "options": [{ "text": "It was fought in winter" }, { "text": "The two giants never fought each other directly" }, { "text": "It was a quarrel about ice" }],
+        "say": "In the Cold War the United States and the Soviet Union never fought each other directly. How did people in Korea and Vietnam see it?",
+        "options": [{"text": "As real war, with each giant backing a different side"}, {"text": "As a peaceful time"}, {"text": "As a quarrel about the weather"}, {"text": "As something that had nothing to do with them"}],
+        "answer": 0,
+        "hints": [
+          "What did the two giants do in other people's countries?",
+          "Was it cold for everybody?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "It is 1957, and your new country is offered weapons by both giants. Why might you take neither side?",
+        "options": [{"text": "Because you have no need of any trade"}, {"text": "Because the two giants are the same country"}, {"text": "Because the giants have asked you not to"}, {"text": "Because you have just got free of one power, and don't want another giving you orders"}],
+        "answer": 3,
+        "hints": [
+          "What might the giver ask for in return?",
+          "What did people in your country just struggle to win?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Britain denied abuse in Kenya's camps in the 1950s, and admitted torture there in 2013. Which sentence explains the change?",
+        "options": [{"text": "The events had changed."}, {"text": "Survivors went to court, and files that had been hidden came out."}, {"text": "Sixty years had gone by."}, {"text": "People are always kinder later on."}],
         "answer": 1,
-        "hints": ["Did American and Soviet armies go to war with each other?", "They spied, threatened and backed others. What didn't they do?"]
+        "hints": [
+          "Which answer points to something people did?",
+          "Can time pass without anybody changing their mind?"
+        ]
       },
-      {
-        "type": "choose",
-        "say": "What did it mean for a new country to be non-aligned?",
-        "options": [{ "text": "It joined the Soviet Union" }, { "text": "It joined the United States" }, { "text": "It tried not to belong to either side" }],
-        "answer": 2,
-        "hints": ["They'd only just become free. Did they want a new boss?", "Non means not."]
-      },
-      {
-        "type": "choose",
-        "say": "Which one explains why Britain's view of the Kenya camps changed?",
-        "options": [{ "text": "It was 2013" }, { "text": "Survivors went to court, and hidden files came out" }, { "text": "The events changed" }],
-        "answer": 1,
-        "hints": ["A date isn't a cause.", "What did people do that brought new evidence?"]
-      },
-      { "type": "done", "say": "You can compare how people change things, then and now.", "offscreen": "Find one rule near you that people are trying to change. How are they doing it?" }
+      {"type": "done", "say": "You can compare how people change things, then and now.", "offscreen": "Find one rule near you that people are trying to change. How are they doing it?"}
     ]
   }
 }

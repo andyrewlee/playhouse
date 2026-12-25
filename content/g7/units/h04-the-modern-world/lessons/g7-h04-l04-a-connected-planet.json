@@ -70,61 +70,90 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "In 1960 this was the fourth-largest lake in the world. What could make a lake disappear?", "show": [{ "text": "1960: one great lake" }, { "text": "2000: split in parts" }, { "text": "2014: the east is dry" }] },
       {
         "type": "order",
         "say": "Put the chain in order.",
-        "items": [{ "text": "Rivers are led to cotton fields" }, { "text": "Less water reaches the sea" }, { "text": "The sea gets smaller and saltier" }, { "text": "The fish die" }, { "text": "The cannery closes" }],
-        "hints": ["What did people do first?", "Why did the fish die? What had to happen to the water before that?"]
-      },
-      {
-        "type": "sort",
-        "say": "Can a satellite image show it?",
-        "bins": [{ "text": "Yes" }, { "text": "No" }],
         "items": [
-          { "text": "where the shoreline is", "bin": 0 },
-          { "text": "how much a lake shrank in ten years", "bin": 0 },
-          { "text": "why planners wanted cotton", "bin": 1 },
-          { "text": "how a fishing family felt", "bin": 1 }
+          {"text": "Rivers are led off to cotton fields."},
+          {"text": "Less water reaches the sea."},
+          {"text": "The sea gets smaller and saltier."},
+          {"text": "The fish die."},
+          {"text": "The cannery closes."}
         ],
-        "hints": ["Could you see it from space?", "Shapes and sizes, yes. Reasons and feelings need another kind of source."]
+        "hints": [
+          "Which of these did people decide to do?",
+          "What had to happen to the water before the fish were in trouble?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which reason for growing cocoa in West Africa is about the environment?",
-        "options": [{ "text": "Families there have grown it for generations" }, { "text": "It is hot, with plenty of rain" }, { "text": "Ships stop at its ports" }],
-        "answer": 1,
-        "hints": ["Which one is about climate or land?", "Skills and ports are made by people. What isn't?"]
-      },
-      {
-        "type": "choose",
-        "say": "Why did countries around the Aral Sea sign an agreement, even while they argued?",
-        "options": [{ "text": "They share the rivers, so none can fix it alone" }, { "text": "They all wanted the same thing" }, { "text": "The sea was full again" }],
+        "say": "The Soviet planners weren't stupid, and the cotton was real. What was wrong with how they decided?",
+        "options": [{"text": "They counted the gain in cotton, and gave little weight to what others would lose."}, {"text": "They planted the wrong color of cotton."}, {"text": "They didn't know where the rivers ran."}, {"text": "They asked too many fishing families."}],
         "answer": 0,
-        "hints": ["Where does the water start, and where does it end?", "Can one country save a river that flows through several?"]
+        "hints": [
+          "Who got the cotton, and who got the dust?",
+          "Who should have been in the room?"
+        ]
       },
       {
         "type": "sort",
-        "say": "A new tariff on imported washing machines. Benefit or cost?",
-        "bins": [{ "text": "Benefit" }, { "text": "Cost" }],
+        "say": "Can a satellite image show it, or do you need another source?",
+        "bins": [{"text": "An image can show it"}, {"text": "Needs another source"}],
         "items": [
-          { "text": "new jobs in a home factory", "bin": 0 },
-          { "text": "buyers pay more", "bin": 1 },
-          { "text": "home makers sell more", "bin": 0 },
-          { "text": "other countries may tax our goods too", "bin": 1 }
+          {"text": "How far the shore moved in ten years", "bin": 0},
+          {"text": "Where the ground has turned white", "bin": 0},
+          {"text": "Why the planners wanted cotton", "bin": 1},
+          {"text": "How a fishing family felt when the boats stopped", "bin": 1}
         ],
-        "hints": ["For each one, ask whether somebody at home is better off or worse off.", "Who would smile? Who would sigh?"]
+        "hints": [
+          "Could you see it from space?",
+          "Is it a shape and a size, or a reason and a feeling?"
+        ]
       },
       {
         "type": "choose",
-        "say": "What made the ozone agreement of 1987 a success?",
-        "options": [{ "text": "One country did all the work" }, { "text": "The hole was never real" }, { "text": "Every country joined, and the harmful gases were phased out" }],
+        "say": "Bangladesh sews a large share of the world's clothes. Which reason is about people and their skills, not about the land?",
+        "options": [{"text": "It is flat, with many rivers."}, {"text": "It has heavy rain for part of the year."}, {"text": "It has a very old tradition of making cloth, and many trained workers."}, {"text": "It is warm all year."}],
         "answer": 2,
-        "hints": ["The air belongs to everyone. How many needed to help?", "What did companies have to stop making?"]
+        "hints": [
+          "Which of these would still be true if nobody lived there?",
+          "Which had to be learned and handed on?"
+        ]
       },
-      { "type": "done", "say": "You can read a place from space, and then ask what the picture can't show.", "offscreen": "Pick one dot on your label map. Find out one thing that happened there this month." }
+      {
+        "type": "choose",
+        "say": "A tariff creates 500 jobs, and buyers pay 200 million dollars more in a year. How much extra did buyers pay for each job?",
+        "options": [{"text": "4,000 dollars"}, {"text": "400,000 dollars"}, {"text": "40,000 dollars"}, {"text": "4 million dollars"}],
+        "answer": 1,
+        "hints": [
+          "What are you sharing out, and among how many?",
+          "How many hundreds of millions, and how many hundreds of jobs?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two people agree on every number about that tariff and still disagree about whether it was wise. How can that be?",
+        "options": [{"text": "One of them must be bad at arithmetic."}, {"text": "One of them must be lying."}, {"text": "Numbers never help with a decision."}, {"text": "They care about different things, such as a town's jobs or a buyer's costs."}],
+        "answer": 3,
+        "hints": [
+          "Can a number tell you what matters most?",
+          "What would a worker in the new factory say? What would a shopper say?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Countries on the Aral's rivers argued, and still signed an agreement. The whole world joined the ozone agreement. What do the two have in common?",
+        "options": [{"text": "Both problems were solved in a year."}, {"text": "One rich country paid for everything."}, {"text": "No country could fix the problem alone."}, {"text": "Everybody wanted exactly the same thing."}],
+        "answer": 2,
+        "hints": [
+          "Does a river or the air stop at a border?",
+          "What happens if only one country keeps the rule?"
+        ]
+      },
+      {"type": "done", "say": "You can read a place from space, and then ask what the picture can't show.", "offscreen": "Pick one dot on your label map. Find out one thing that happened there this month."}
     ]
   }
 }
