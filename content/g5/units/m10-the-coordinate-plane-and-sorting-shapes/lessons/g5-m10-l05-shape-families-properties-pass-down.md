@@ -12,7 +12,7 @@ In grade 4 your child saw that one shape can be in several groups. Now they lear
 
 About 15 minutes.
 
-- A stuffed animal to play Teddy.
+- Someone to play Teddy: a stuffed animal, an action figure or, if your child is past that, an empty chair.
 - A square sticky note, a square cracker or coaster, a hardcover book, an envelope and a playing card.
 - Four palm-sized shape cards cut from paper or a cereal box with a ruler: a rhombus with no right angles, a slanted parallelogram with unequal sides, a trapezoid with exactly one pair of parallel sides, and a four-sided shape with no parallel sides.
 - Six index cards, one per family. Quadrilateral: a closed shape with 4 straight sides. Trapezoid: a quadrilateral with at least one pair of parallel sides. Parallelogram: a quadrilateral with 2 pairs of parallel sides. Rectangle: a parallelogram with 4 right angles. Rhombus: a parallelogram with 4 sides the same length. Square: a parallelogram with 4 right angles and 4 sides the same length.
@@ -33,7 +33,7 @@ About 15 minutes.
 
 ### Step 1. Catch: Teddy's cracker mistake (4 min)
 
-**Do:** Sit Teddy on the table with the cracker and the envelope.
+**Do:** Put the cracker and the envelope in front of Teddy.
 
 **Say:** (as Teddy) "The envelope is a rectangle. This cracker is a square, so it's not a rectangle. Rectangles are long!" (as yourself) "Is Teddy right? How could we settle it?"
 

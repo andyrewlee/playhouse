@@ -12,7 +12,7 @@ A volume is a number and a unit together: 12 cubic feet and 12 cubic centimeters
 
 About 15 minutes.
 
-- Roll 12 sheets of newspaper (or scrap paper) into tight sticks, tape each one, and trim each to exactly 1 foot (12 inches). Your child tapes them into a cube in Step 2, so keep tape and scissors out.
+- Roll 12 sheets of newspaper into tight sticks (roll printer paper from corner to corner, or it comes out too short), tape each one, and trim each to exactly 1 foot (12 inches). Twelve 1-foot lengths of scrap wood or dowel work too. Your child tapes them into a cube in Step 2, so keep tape and scissors out.
 - Have the paper cubic inch from lesson 1. If you have base-ten ones cubes from a math kit, they have 1-centimeter edges; set out a few. If not, draw a 1-centimeter square on grid paper.
 - Gather about 30 dice (or sugar cubes) and about 10 bigger cubes of one size, such as square wooden blocks, plus a small box such as a tea box.
 - Have a ruler with inches and centimeters, paper and a pencil.

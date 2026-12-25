@@ -14,7 +14,7 @@ About 10 minutes.
 
 - Dump a handful of used crayons on the table: 10 or more of different lengths. Broken ones are perfect.
 - A ruler with eighth-inch marks, small sticky notes for Xs, scissors, paper and a pencil.
-- Draw a long number line on a paper strip from 2 to 3 1/4 inches, with a tick at every eighth (2, 2 1/8, 2 2/8 and on to 3 2/8). Leave room above each tick for a stack of sticky notes.
+- Draw a long number line on a paper strip from 2 to 3 1/4 inches, with a tick at every eighth (2, 2 1/8, 2 2/8 and on to 3 2/8). Make the ticks as far apart as one sticky note is wide (this line isn't life size), and leave room above each for a stack of notes.
 - Write the teaching data on an index card (crayon lengths in inches): 2 1/2, 2 3/4, 2 1/8, 3, 2 3/4, 2 1/2, 3 1/4, 2 3/4, 2 5/8, 3.
 
 ## Questions to ask

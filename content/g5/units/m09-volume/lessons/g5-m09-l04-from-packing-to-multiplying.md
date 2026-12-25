@@ -14,7 +14,7 @@ About 10 minutes.
 
 - Gather about 30 same-size cubes.
 - On grid paper, draw a 4 by 3 rectangle of squares: the base for Day 1.
-- Bring a stuffed animal to be Teddy.
+- Choose who plays Teddy: a stuffed animal, an action figure or, if your child is past that, an empty chair.
 - For Layer Cake, take the aces, 2s, 3s and 4s out of a deck of playing cards (16 cards; an ace is 1).
 - Have colored pencils, paper and a pencil.
 
@@ -30,7 +30,7 @@ About 10 minutes.
 
 ### Step 1. Catch it: Teddy adds the edges (4 min)
 
-**Do:** Sit Teddy on the table by the 4 by 3 grid drawing. Speak for him, sounding very sure.
+**Do:** Put Teddy by the 4 by 3 grid drawing. Speak for Teddy, sounding very sure.
 
 **Say:** "Teddy is filling a box that is 4 cubes long, 3 cubes wide and 2 cubes high. Teddy says, 'Easy, 4 + 3 + 2 is 9, so it holds 9 cubes.' Is Teddy right?"
 

@@ -62,7 +62,7 @@ About 10 minutes.
 
 ### Step 5. Catch Teddy: 5 ÷ (1/2) (4 min)
 
-**Do:** Bring Teddy (or any stuffed animal) to the table. Say in Teddy's voice: "5 ÷ (1/2) is 2 1/2. I cut 5 in half!"
+**Do:** Bring out Teddy, who is often wrong: a stuffed animal, an action figure or, if your child is past that, an empty chair. Say for Teddy: "5 ÷ (1/2) is 2 1/2. I cut 5 in half!"
 
 **Say:** "Is Teddy right? Use the half-dollars to decide, then prove it with a check."
 

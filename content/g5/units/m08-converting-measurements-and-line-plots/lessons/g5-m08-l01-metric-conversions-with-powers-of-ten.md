@@ -143,7 +143,7 @@ Together, write the machine's steps on a card: "1. Read the old unit and the new
 
 **You need:** 6 index cards, a kitchen with metric labels, a meter stick or tape measure, a pencil for each player
 
-Write a target on each card in a different unit from your labels, such as "as close to 0.5 L as you can", "as close to 0.25 kg as you can", "as close to 30 mm long as you can" and "as close to 1.5 L as you can". Flip a card. Both players have one minute to bring back one item. Each player converts their item's label or length into the card's unit out loud (a 355 mL can is 0.355 L). The closer item wins the card, but a wrong conversion hands it to the other player. The choice: grab a sure item fast, or keep looking for a closer one. The first player to win 4 cards wins.
+Write a target on each card in a different unit from your labels, such as "as close to 0.5 L as you can", "as close to 0.25 kg as you can", "as close to 30 mm long as you can" and "as close to 1.5 L as you can". Flip a card. Both players have one minute to bring back one item. Each player converts their item's label or length into the card's unit out loud (a 355 mL can is 0.355 L). The closer item wins the card, but a wrong conversion hands it to the other player. The choice: grab a sure item fast, or keep looking for a closer one. The first player to win 3 cards wins.
 
 ### Unit Swap Cards (10 min)
 
