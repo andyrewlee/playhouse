@@ -61,7 +61,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       { "type": "show", "say": "When you run, your whole body changes what it's doing. Who does what?", "show": [{ "text": "heart" }, { "text": "lungs" }, { "text": "nerves" }, { "text": "skin" }] },
       {

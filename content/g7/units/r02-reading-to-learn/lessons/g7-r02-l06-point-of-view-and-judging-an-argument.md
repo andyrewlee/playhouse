@@ -125,7 +125,7 @@ Reread the piece, with your child reading it aloud. Then your child answers on t
 9. Not proven. Any two: "Brighter lights do nothing to stop crime"; "Anyone who has seen the Milky Way with their own eyes will agree with me"; "Children who never see the stars may never wonder about them."
 10. Answers vary. For example: strongest is the energy report or the 80 percent study, because they are relevant and specific; weakest is the safety paragraph, which rests on one person's feelings and a sweeping claim. Stronger evidence: crime records from towns before and after they changed their lights.
 
-The app game for this lesson (about 8 minutes) works like the tower: your child names the author's purpose, finds how she sets her position apart and pulls out evidence that isn't relevant.
+The app game for this lesson (about 8 minutes) works like the tower: your child matches people with where they stand, sorts evidence by how well it supports a reason and picks the advice that would mend the weakest paragraph.
 
 ## If your child needs more support
 

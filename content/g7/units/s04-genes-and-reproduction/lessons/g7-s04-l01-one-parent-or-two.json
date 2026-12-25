@@ -61,7 +61,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       { "type": "show", "say": "Some young have one parent. Some have two. Let's see what difference it makes.", "show": [{ "text": "one parent: a copy" }, { "text": "two parents: a mix" }] },
       {

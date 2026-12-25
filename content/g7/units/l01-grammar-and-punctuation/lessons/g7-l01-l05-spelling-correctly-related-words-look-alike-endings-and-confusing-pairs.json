@@ -75,7 +75,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 6,
     "screens": [
       {"type": "show", "say": "When you can't hear a letter, say a related word. The family shows the hidden letter.", "show": {"text": "sign and signature. muscle and muscular. compose and composition. preside and president."}},
       {

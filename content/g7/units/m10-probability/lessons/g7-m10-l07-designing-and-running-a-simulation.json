@@ -122,13 +122,17 @@
         ]
       },
       {
-        "type": "choose",
-        "say": "One box in ten has a prize. Kai will open 10 boxes and says, \"10 times 10% is 100%, so I'm sure to win.\" What would a simulation show him?",
-        "options": [{"text": "He is right. Every trial has a prize."}, {"text": "Some trials of 10 boxes have no prize at all."}, {"text": "He wins in only 10% of the trials."}, {"text": "He can't win, because 10% is too small."}],
-        "answer": 1,
+        "type": "order",
+        "say": "Put the steps of designing and running a simulation in order.",
+        "items": [
+          {"text": "Pick a chance tool that fits, and decide what one trial and one success are"},
+          {"text": "Run many trials and record each result"},
+          {"text": "Count the trials that were successes"},
+          {"text": "Divide the number of successes by the number of trials"}
+        ],
         "hints": [
-          "Draw 10 digits, where 0 means a prize. Must a 0 come up?",
-          "What would \"sure\" mean for every single trial?"
+          "Can you run a trial before you have a tool?",
+          "Which step needs all the results to be recorded?"
         ]
       },
       {

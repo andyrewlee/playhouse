@@ -102,7 +102,7 @@ Your child calls the sign first, then finds each sum on the printed page. They c
 
 **Answer key:** 1. 5. 2. −5. 3. −11. 4. 0. 5. 15 + (−6) = 9 dollars. 6. −20 + 7 = −13 °F. 7. −16. 8. −7 + 10 = 3 °C. 9. −25 + (−15) = −40 feet. 10. 14 (the additive inverse of −14), and −11 (from 9, move 11 to the left to reach −2).
 
-The lessons app's game for this lesson (about 8 minutes) asks for sums on a number line. Leave the sticky notes on the floor so your child can step out a sum before tapping an answer.
+The lessons app's game for this lesson (about 8 minutes) has sums to find, and sums to sort by sign before working them out. Leave the sticky notes on the floor so your child can step out a sum before tapping an answer.
 
 ## If your child needs more support
 

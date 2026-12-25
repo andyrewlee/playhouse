@@ -79,8 +79,8 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
-    "parentIntro": "Your child picks the most precise verb, sorts relevant and irrelevant details for a moment, sorts sensory details by sense, picks the version with no filter words and matches quick writes to their subjects and purposes.",
+    "screenMin": 7,
+    "parentIntro": "Your child matches verbs to moments, sorts the details a hiding character would notice from the ones to cut, picks the version with no filter words and chooses a comparison that fits the character.",
     "screens": [
       {
         "type": "show",

@@ -129,7 +129,7 @@ Hold a full discussion of 12 to 15 minutes, with a third person if you can. Your
 7. For example: "By minute 8, agree on the biggest risk of mining the deep sea."
 8. For example: "Paragraph 7 says sediment clouds could drift for miles and settle on animals far from the mine, so the harm might spread beyond the mine itself."
 
-The app game asks your child to decide what a progress tracker does when the group falls behind. Before they choose, ask "Which cup would that goal card be in?"
+The app game asks your child to sort goals a group can check off and decide what a progress tracker says when time runs short. Before they choose, ask "Which cup would that goal card be in?"
 
 ## If your child needs more support
 

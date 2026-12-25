@@ -99,7 +99,7 @@ Your child works the printed page, sketching each shape or solid, labeling every
 
 **Answer key:** 1. 72 + 24 = 96 square units. 2. 80 − 12 = 68 square meters. 3. 2 × (20 + 15 + 12) = 94 square inches. 4. 2 × 6 + 12 × 9 = 12 + 108 = 120 square cm. 5. B = 28 and P = 24, so 2 × 28 + 24 × 10 = 56 + 240 = 296 square cm. 6. 6 × 49 = 294 square inches. 7. 2 × 41.6 + 24 × 10 = 83.2 + 240 = 323.2 square cm. 8. A closed box is 2 × (96 + 60 + 40) = 392; take away the 96 lid: 296 square inches. 9. Two triangles of 12 (24), and the two slanted sides, 5 by 10 each (100), with no floor: 124 square feet. 10. Walls: 2 × 96 + 2 × 80 = 352. Roof: 120. Door: 21. 352 + 120 − 21 = 451 square feet, so 5 cans (4.51 rounds up).
 
-The app game (about 9 minutes) asks how many side faces a pentagon prism has and then uses the strip shortcut. Keep the paper tent nearby to count its rectangles and unroll it if a screen stumps your child.
+The app game (about 9 minutes) asks how many faces a hexagon prism has and then uses the strip shortcut. Keep the paper tent nearby to count its rectangles and unroll it if a screen stumps your child.
 
 ## If your child needs more support
 

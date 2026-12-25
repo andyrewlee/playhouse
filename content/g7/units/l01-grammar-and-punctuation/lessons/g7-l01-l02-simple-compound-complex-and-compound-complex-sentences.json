@@ -77,7 +77,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       {"type": "show", "say": "Count the clauses to name a sentence. The joining word shows how the ideas connect.", "show": {"text": "Simple: It rained. Compound: It rained, but we played. Complex: Although it rained, we played. Compound-complex: Although it rained, we played, and we won."}},
       {

@@ -123,7 +123,7 @@ Your child answers on the printed page, which repeats the three sources. Items 7
 7. Answers vary: a How or Why question about one clear thing, three sources of two kinds, and a chart showing what each adds.
 8. Answers vary: an answer joining at least two numbered sources, three further questions that each grow from the sources, and a next question with a reason.
 
-The app game for this lesson has your child sort further questions the way the sticky notes went on the grid. When they pick one, ask "Which source did that grow from?"
+The app game for this lesson has your child sort further questions the way the sticky notes went on the grid. When they pick one, ask "Why is that one the right size?"
 
 ## If your child needs more support
 

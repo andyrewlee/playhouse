@@ -74,7 +74,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 8,
     "screens": [
       {"type": "show", "say": "Pick the easiest form. A 10% raise on 25 dollars an hour is one tenth of 25, which is 2 dollars 50. The new pay is 27 dollars 50.", "show": [{"text": "10% = 1/10 = 0.1"}, {"text": "1/10 of $25 = $2.50"}, {"text": "$25 + $2.50 = $27.50"}]},
       {

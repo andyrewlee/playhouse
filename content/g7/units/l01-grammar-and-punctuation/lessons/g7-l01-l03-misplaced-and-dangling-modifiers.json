@@ -77,7 +77,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 6,
     "screens": [
       {"type": "show", "say": "Put a modifier right next to the word it describes. An opening phrase describes whoever comes right after the comma.", "show": {"text": "Misplaced: The man walked his dog in a raincoat. Clear: The man in a raincoat walked his dog."}},
       {

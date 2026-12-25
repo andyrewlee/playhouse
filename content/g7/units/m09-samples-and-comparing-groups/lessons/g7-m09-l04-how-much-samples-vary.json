@@ -75,7 +75,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 10,
     "screens": [
       {"type": "show", "say": "Random samples from the same population give different estimates. Put many estimates on a dot plot: they pile up near the true value, and bigger samples pile up closer together.", "show": [{"text": "Samples of 10: 10% to 50% white"}, {"text": "Samples of 20: 15% to 35% white"}, {"text": "The bag: 25% white"}]},
       {

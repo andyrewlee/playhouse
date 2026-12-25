@@ -63,7 +63,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       { "type": "show", "say": "Your body is built in levels. Each one is made from the one below.", "show": [{ "text": "cell" }, { "text": "tissue" }, { "text": "organ" }, { "text": "system" }] },
       {

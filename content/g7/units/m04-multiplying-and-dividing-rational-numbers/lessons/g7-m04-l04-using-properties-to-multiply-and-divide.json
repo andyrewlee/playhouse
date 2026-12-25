@@ -76,7 +76,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 10,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "Multiply in any order. Put the friendly pair together first: negative 4 times negative 25 is 100, and 100 times 7 is 700.", "show": [{"text": "(−4)(7)(−25)"}, {"text": "= (−4)(−25)(7)"}, {"text": "= 700"}]},
       {

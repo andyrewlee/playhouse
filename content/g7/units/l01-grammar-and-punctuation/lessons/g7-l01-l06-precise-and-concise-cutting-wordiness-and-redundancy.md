@@ -107,7 +107,7 @@ Your child works the printed page, rewriting each one to be concise and precise,
 
 **Answer key:** 1. Arjun's lunch box is square and blue. 2. If it rains, the picnic will be moved indoors. 3. I like soccer for three reasons (or Three reasons explain why I like soccer). 4. Dr. Ito investigated the pond water samples. 5. The library is quiet (or very quiet; the point is cutting "it is important to note that" and "basically"). 6. Please repeat that. 7. Answers vary, such as Oskar's Great Dane growled. 8. Answers vary, such as Zainab and I bought balloons, paper plates and two pizzas for the party. 9. Answers vary, such as "newton-seconds" and "pound-force seconds" (the story depends on the exact units), "about 4.45 times larger" (shows how big the error was), "57 kilometers" (shows how low the orbiter went) or "December 11, 1998" (a precise date). 10. Because I could swim, I joined the team to improve (or Since I could already swim, I joined the team to get better).
 
-The app game for this lesson (about 9 minutes) uses the cover test from Step 3: before each answer, your child covers the words they would cut and reads the sentence without them.
+The app game for this lesson (about 7 minutes) uses the cover test from Step 3: before each answer, your child covers the words they would cut and reads the sentence without them.
 
 ## If your child needs more support
 

@@ -74,7 +74,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 10,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "Name the relationship, write the equation, solve it, then find the angle. Angles of (2x + 20) degrees and 70 degrees make a straight line.", "show": [{"text": "(2x + 20) + 70 = 180"}, {"text": "2x + 90 = 180, so 2x = 90 and x = 45"}, {"text": "the angle is 2(45) + 20 = 110°"}]},
       {

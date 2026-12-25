@@ -99,7 +99,7 @@ Your child works the printed page. For each story: define the variable, write an
 
 **Answer key:** 1. 5w + 40 ≥ 120, w ≥ 16: at least 16 walks (dots). 2. 55b + 180 ≤ 1,500, 55b ≤ 1,320, b ≤ 24: at most 24 boxes (dots). 3. 2.5r + 8.75 ≤ 40, 2.5r ≤ 31.25, r ≤ 12.5: at most 12 rides (dots; 12 rides and lunch cost $38.75). 4. −3 − 1.5t < −15, −1.5t < −12, t > 8: after more than 8 minutes (a ray). 5. 5(t + 3.25) < 60, t + 3.25 < 12, t < 8.75: less than $8.75 a ticket. 6. 8 − 1.25h < −2, −1.25h < −10, h > 8: after more than 8 hours (a ray). 7. The four scores must add to more than 4 × 85 = 340, so 247 + x > 340 and x > 93: above 93, so at least 94 if scores are whole numbers. 8. 0.1t + 25 < 40, 0.1t < 15, t < 150: fewer than 150 texts, so at most 149. 9. Walks are counted in whole numbers, so only 16, 17, 18 and so on work; time can be any number, such as 8.5 hours. 10. The budget is a limit, so it should be "at most", and 12.5 must be rounded down: 13 rides and lunch cost $41.25, which is more than $40. Hana can pay for at most 12 rides.
 
-In the app game for this lesson (about 9 minutes), your child says "goal, round up" or "limit, round down" before each story's answer, as with the cans and the sales.
+In the app game for this lesson (about 8 minutes), your child says "goal, round up" or "limit, round down" before each story's answer, as with the cans and the sales.
 
 ## If your child needs more support
 

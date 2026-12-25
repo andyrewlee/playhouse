@@ -99,7 +99,7 @@ Your child writes each rate as a division with the units above the numbers, then
 
 **Answer key:** 1. 4 miles per hour. 2. 2 miles per hour: (1/2) ÷ (1/4) = 1/2 × 4 = 2. 3. 1/2 foot per minute: (1/4) ÷ (1/2) = 1/4 × 2 = 2/4. 4. 1 1/2 cups of oats per cup of yogurt: 3/4 × 2 = 6/4. 5. 2 square meters per hour: 3/2 × 4/3 = 2; and 1/2 hour per square meter. 6. 3/5 mile per hour: 2/5 × 3/2 = 6/10. 7. 2/3 acre per hour: 5/6 ÷ 5/4 = 5/6 × 4/5 = 20/30. 8. Aiyana, by 1 mile per hour: Aiyana goes 4 miles per hour and Tomás goes 3. 9. Hamid multiplied instead of dividing. Dividing by 1/4 means multiplying by 4, so the answer is 2, not 1/8.
 
-In the app game for this lesson (about 8 minutes), have your child say "bigger or smaller than the first fraction?" before tapping each answer.
+In the app game for this lesson (about 9 minutes), have your child say "bigger or smaller than the first fraction?" before tapping each answer.
 
 ## If your child needs more support
 

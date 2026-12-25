@@ -71,7 +71,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 8,
     "screens": [
       {"type": "show", "say": "If the total cost t is proportional to the number n of items at a price p, then t = pn. Pens at $2 each give t = 2n.", "show": [{"text": "y = kx"}, {"text": "t = pn"}, {"text": "t = 2n"}]},
       {

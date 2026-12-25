@@ -61,7 +61,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       { "type": "show", "say": "To see a population change, count and measure. Then do it again.", "show": [{ "text": "average" }, { "text": "percent" }, { "text": "spread" }] },
       {

@@ -72,7 +72,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 10,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "Percent change compares the change with the original amount. From 40 to 50, the change is 10, and 10 out of 40 is 25%. So it is a 25% increase.", "show": [{"text": "percent change = change ÷ original"}, {"text": "40 to 50: 10 ÷ 40 = 25% increase"}]},
       {

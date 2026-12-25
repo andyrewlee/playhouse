@@ -98,7 +98,7 @@ Your child works the printed page, writing each model as outcomes with probabili
 
 **Answer key:** 1. Side 31/50 = 0.62, up 7/50 = 0.14, down 12/50 = 0.24 (sum 1). 2. No. Equally likely would give about 17 of each, and side came up far more often in 50 tosses. 3. About 186 (0.62 × 300). 4. Yes, each count is close to 30, a third of 90. A uniform model, 1/3 each, fits (the data model is about 0.34, 0.32 and 0.33). 5. The probabilities add to 1.1, more than 1. 6. 0.25. 7. Point up 39/60 = 0.65, point down 21/60 = 0.35. 8. Heads 0.38, tails 0.62. With 100 spins, 38 and 62 are far from 50 and 50, so for this coin spinning does not seem to give equally likely outcomes. Spinning many more times would make the case stronger. 9. A fair cube would give about 5 ones in 30 rolls, so 8 is a bit high, but 30 rolls is too few to tell. Roll it a few hundred more times. 10. 200 tosses, because relative frequencies settle down with more trials, so the model is closer to the true chances.
 
-The app game for this lesson (about 8 minutes) shows tables of counts like the one on the covered plate; have your child say "out of how many?" before every answer.
+The app game for this lesson (about 8 minutes) turns counts into models, like the table on the covered plate; have your child say "out of how many?" before every answer.
 
 ## If your child needs more support
 

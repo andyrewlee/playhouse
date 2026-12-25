@@ -62,7 +62,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       { "type": "show", "say": "Three letters of DNA name one link in a protein chain. Change a letter, and what happens?", "show": [{ "text": "GAG = glutamic acid" }, { "text": "GAA = glutamic acid" }, { "text": "GTG = valine" }] },
       {

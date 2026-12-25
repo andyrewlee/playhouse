@@ -142,7 +142,7 @@ Reread both texts; your child reads the story from "She followed the elevated tr
 9. Answers vary. Look for the key events in order (Tom leaves for work in the blizzard; he doesn't come home; Nell follows the elevated tracks; she finds him on a stalled train and the ladder man lets them down for free; they walk home with the strangers, who spend the night) and no opinions.
 10. Answers vary. A strong answer names what was kept (date, stalled trains, ladders, snapped wires), changed (snow starting Monday morning instead of Sunday's rain turning to snow) and invented (the Brennans and the rescue), and explains that real history makes it believable while changes and inventions build suspense and show the theme.
 
-**In the app:** The game is the bowl sort on screen: your child checks story details against the account, sorts them into kept, changed and invented, explains a change and picks the story's theme.
+**In the app:** The game is the bowl sort on screen: your child checks story details against the account, sorts them into kept, changed and invented, explains why the author made a change and puts the moments that build the theme in order.
 
 ## If your child needs more support
 

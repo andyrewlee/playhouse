@@ -62,7 +62,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       { "type": "show", "say": "These people all left us words about the Atlantic slave trade. Each stood in a different place.", "show": [{ "text": "a trader" }, { "text": "a king" }, { "text": "a survivor" }] },
       {

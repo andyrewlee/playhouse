@@ -110,7 +110,7 @@ Your child works the printed page: draw each cut as a dashed line on the picture
 
 **Answer key:** 1. A 10 cm by 6 cm rectangle. 2. A 6 cm by 4 cm rectangle. 3. A 5 cm by 5 cm square. 4. A rectangle; its two sides along the top and bottom edges are 5 cm, and its slanted sides are longer, about 7.1 cm (the diagonal of a face). 5. A triangle with three equal sides, because each side is the diagonal of one of the cube's square faces. 6. A 4 cm by 4 cm square. 7. A 2 cm by 2 cm square (a quarter of the way down, the slice is a scaled copy with a scale factor of 1/4). 8. A triangle with a base of 8 cm and a height of 8 cm; its area is 32 square cm. 9. A 3 cm by 2 cm rectangle, a scaled copy of the base with a scale factor of 1/2. 10. No. Each side of the slice lies on a different face, and a square pyramid has only 5 faces, so a slice has at most 5 sides.
 
-The app game for this lesson (about 8 minutes) describes cuts of boxes and pyramids in words. Before each answer, have your child sketch the cut and count the faces it crosses, as with the clay.
+The app game for this lesson (about 9 minutes) describes cuts of boxes and pyramids in words. Before each answer, have your child sketch the cut and count the faces it crosses, as with the clay.
 
 ## If your child needs more support
 

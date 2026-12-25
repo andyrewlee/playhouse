@@ -100,7 +100,7 @@ Your child works the printed page. Use 3.14 for π. Before each problem they ske
 
 **Answer key:** 1. Area: half of 100π, about 157 square cm. Perimeter: half of 20π is about 31.4, plus 20, about 51.4 cm. 2. Area: 1/4 of 100π, about 78.5 square inches. Perimeter: 1/4 of 20π is about 15.7, plus 10 + 10, about 35.7 inches. 3. 45/360 = 1/8 of 64π, which is 8π, about 25.12 square cm. 4. Edging: 1.2π, about 3.768 m. Area: the radius is 0.6, so 0.36π, about 1.1304 square meters. 5. 100 − 25π, about 100 − 78.5 = 21.5 square cm. 6. The outer radius is 5, so 25π − 9π = 16π, about 50.24 square meters. 7. One turn is 50π, about 157 cm. 200 turns is about 31,400 cm, which is 314 m. 8. 80 + 80 + 50π, about 160 + 157 = 317 m. 9. Rectangle 4 × 5 = 20, plus half of 4π, about 6.28: about 26.28 square feet. 10. In 15 minutes the tip goes 1/4 of the way around: 1/4 of 24π is 6π, about 18.84 cm. In an hour, 24π, about 75.36 cm.
 
-The app game (about 9 minutes) opens with the same around-or-inside sort as Step 5, then asks for a semicircle's area and its perimeter on separate screens.
+The app game (about 9 minutes) opens with the same around-or-inside sort as Step 5, then asks for the trim around a half-moon rug, a slice of a circle and a path around a pond. A quick sketch helps with each one.
 
 ## If your child needs more support
 

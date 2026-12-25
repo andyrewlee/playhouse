@@ -62,7 +62,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       { "type": "show", "say": "People have been changing plants and animals for thousands of years. There's more than one way.", "show": [{ "text": "choose the parents" }, { "text": "add a gene" }, { "text": "edit a gene" }] },
       {

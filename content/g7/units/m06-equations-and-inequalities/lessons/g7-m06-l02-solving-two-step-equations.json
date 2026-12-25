@@ -73,7 +73,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 8,
     "screens": [
       {"type": "show", "say": "To solve 3x + 7 = 25, undo the steps in reverse order. Subtract 7 from both sides, then divide both sides by 3.", "show": [{"text": "3x + 7 = 25"}, {"text": "3x = 18"}, {"text": "x = 6"}]},
       {

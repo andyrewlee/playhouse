@@ -102,7 +102,7 @@ Your child works the printed page. Before any area, they write the real length a
 
 **Answer key:** 1. 180 square m (the library is 12 m by 15 m). 2. 100 square m (10 m × 10 m). 3. 100,000 square m (400 m by 250 m; or 40 square cm × 2,500). 4. 240 square units (the copy is 12 by 20; also 15 × 16). 5. 9 square in (36 × 1/2 × 1/2). 6. 4 cm by 2.8 cm (the real garden is 20 m by 14 m, and each is divided by 5). 7. 10 cm by 8 cm (the real room is 500 cm by 400 cm, and each is divided by 50). 8. Bigger: each length doubles, so the area on paper is 4 times as big. 9. No. The big photo is 96 square in and the small one is 24 square in, so it uses 4 times as much paper. 10. 7,140 square m (105 m × 68 m).
 
-The app game for this lesson (about 8 minutes) asks about area again and again. When your child is about to multiply by the scale only once, point to the tile rectangles still on the table.
+The app game for this lesson (about 10 minutes) asks about area again and again. When your child is about to multiply by the scale only once, point to the tile rectangles still on the table.
 
 ## If your child needs more support
 

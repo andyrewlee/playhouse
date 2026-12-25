@@ -74,7 +74,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 8,
     "screens": [
       {"type": "show", "say": "Two quantities are proportional when y divided by x is the same in every row. On a graph, that makes a straight line through (0, 0).", "show": [{"text": "x: 2, 4, 6"}, {"text": "y: 5, 10, 15"}, {"text": "y ÷ x is always 2.5"}]},
       {

@@ -112,7 +112,7 @@ Your child writes on the printed page; the four transition piles may stay on the
 8. It doesn't wrap up the reasons ("that's why" points back without saying them), and it adds a reason (the environment) the argument never proved. A fix names the body's reasons and ends with a call to action.
 9. Answers vary: every reason touched, the other side recalled, nothing new and a call to action for a real reader.
 
-**In the app:** The game has your child pick transitions by job and choose the conclusion that follows from Elena's argument, the same choices as the sentence strips and the trace on Day 1. After a right answer, ask "Why does that one fit?"
+**In the app:** The game has your child pick transitions by job and choose the ending that follows from an argument, the same choices as the sentence strips and the trace on Day 1. After a right answer, ask "Why does that one fit?"
 
 ## If your child needs more support
 

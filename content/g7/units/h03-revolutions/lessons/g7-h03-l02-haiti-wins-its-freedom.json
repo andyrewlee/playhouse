@@ -62,7 +62,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       { "type": "show", "say": "In 1789, nearly nine of every ten people in this colony were enslaved. By 1804 they had made it a country.", "show": [{ "text": "Saint-Domingue, 1789" }, { "text": "Haiti, 1804" }] },
       {

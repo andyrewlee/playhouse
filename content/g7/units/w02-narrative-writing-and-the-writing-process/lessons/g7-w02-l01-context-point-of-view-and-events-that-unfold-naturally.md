@@ -162,7 +162,7 @@ Your child writes on the printed page. Leave the most time for items 9 and 10.
 9. Answers vary. Look for a window with a reason, a want and a fear, three linked events with at least one choice, a plant and a fact to check.
 10. Answers vary. Look for two openings that orient the reader differently and a reason about the reader.
 
-**In the app:** The game (about 8 minutes) has your child sort passages by window and put the events of Low Tide in order, the same chain they clipped on Day 1, so play it after the page.
+**In the app:** The game (about 8 minutes) has your child sort passages by window and put events in an order where each one leads to the next, like the chain they clipped on Day 1, so play it after the page.
 
 ## If your child needs more support
 

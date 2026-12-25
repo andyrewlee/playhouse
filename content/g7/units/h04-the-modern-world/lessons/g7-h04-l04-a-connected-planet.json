@@ -70,7 +70,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       { "type": "show", "say": "In 1960 this was the fourth-largest lake in the world. What could make a lake disappear?", "show": [{ "text": "1960: one great lake" }, { "text": "2000: split in parts" }, { "text": "2014: the east is dry" }] },
       {

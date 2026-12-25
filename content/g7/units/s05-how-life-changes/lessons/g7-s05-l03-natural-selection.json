@@ -62,7 +62,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       { "type": "show", "say": "Three plain facts, added together, can change a whole population.", "show": [{ "text": "they vary" }, { "text": "it's inherited" }, { "text": "not all survive" }] },
       {

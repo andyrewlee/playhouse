@@ -161,7 +161,7 @@ Your child works the printed page. Items 9 and 10 need the most time.
 9. Answers vary. Look for six or more sentences or short paragraphs, a one-line paragraph, punctuated dialogue, two senses and feelings shown, not named.
 10. Answers vary. Look for a shrunk stretch of time, a stretched moment, and dialogue or beats that reveal a character.
 
-**In the app:** The game (about 8 minutes) asks your child to read the subtext in a line and choose where a scene should slow down, the same calls they made with the ruler on Day 1.
+**In the app:** The game (about 7 minutes) asks your child to read the subtext in a line and decide where a story should rush and where it should slow down, the same calls they made with the ruler on Day 1.
 
 ## If your child needs more support
 

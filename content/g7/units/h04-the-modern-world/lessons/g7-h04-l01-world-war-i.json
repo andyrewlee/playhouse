@@ -62,7 +62,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       { "type": "show", "say": "A shooting in June. A world at war by August. What happened in between?", "show": [{ "text": "June 28" }, { "text": "37 days" }, { "text": "August 4" }] },
       {

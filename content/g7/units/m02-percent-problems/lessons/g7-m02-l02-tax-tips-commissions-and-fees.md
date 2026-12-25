@@ -98,7 +98,7 @@ Your child estimates first, then writes an equation or a multiplier and solves. 
 
 **Answer key:** 1. $3.40. 2. $9 tip, $54 total. 3. $1.50 tax, $26.50 total. 4. $5.10 tax, $65.10 total. 5. $100. 6. $7,200. 7. $7 fee, $357 total. 8. $35.20 (fee 0.15 × 28 = $4.20, then 28 + 4.20 + 3). 9. $80 (84 ÷ 1.05). Taking 5% off $84 gives $79.80, because the 5% was taken of the price, not of the total. 10. $3,000 (the commission is 510 − 300 = $210, and 210 ÷ 0.07 = 3,000).
 
-The lessons app game (about 9 minutes) mixes tips, tax and commissions and ends with a sort: does each expression give only the extra amount, or the total? That is the coins-or-everything question from Step 3.
+The lessons app game (about 8 minutes) mixes tips, tax and commissions and has a sort: does each expression give only the tip, or the bill with the tip? That is the coins-or-everything question from Step 3.
 
 ## If your child needs more support
 

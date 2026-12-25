@@ -153,7 +153,7 @@ Your child reads both lab cards again on their own. Then they answer these aloud
 9. Answers vary. Look for numbered steps that each start with a verb, at least two exact amounts or times, and steps in an order your grown-up can follow without asking a question.
 10. Answers vary. Three counts, each multiplied by 4, and an average. Most children of this age land between 60 and 100.
 
-**On the screen:** In the lab game, your child orders the yeast steps, spots vague instructions, predicts what a skipped step does and works out a heart rate from a 15-second count.
+**On the screen:** In the lab game, your child orders the yeast steps, says what each mistake would do to the test, reads a measurement and works out a heart rate from 15-second counts.
 
 ## If your child needs more support
 

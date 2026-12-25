@@ -103,7 +103,7 @@ Your child works the printed page. For problems 1 to 5 they write the sum of the
 
 **Answer key:** 1. Yes (5 + 7 = 12, more than 10). 2. No (2 + 5 = 7, less than 8). 3. No (6 + 6 = 12 exactly, so the fence lies flat). 4. Yes (1 + 9 = 10, more than 9). 5. Yes (3.5 + 4.5 = 8, more than 7). 6. The sides measure 7, 6 and 5 cm; it is the only triangle with those sides, though copies may be turned or flipped. 7. More than 3 cm and less than 13 cm. 8. 1 to 11 cm (it must be more than 0 and less than 12). 9. A rhombus that leans; no, four equal sides can make a square or many different rhombuses. 10. They built the same triangle. Turning or flipping one makes it fit exactly on the other, because three side lengths fix a triangle.
 
-The app game for this lesson (about 8 minutes) asks "triangle or not?" over and over. Have your child say the two shorter lengths and their sum out loud before tapping, just as they did with the straws.
+The app game for this lesson (about 9 minutes) asks which lengths make a triangle, and what the third side could be. Have your child say the two shorter lengths and their sum out loud before tapping, just as they did with the straws.
 
 ## If your child needs more support
 

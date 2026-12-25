@@ -64,7 +64,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       { "type": "show", "say": "Some living things are one cell. Some are trillions of cells. Let's think about both.", "show": [{ "text": "1 cell" }, { "text": "30 trillion cells" }] },
       {

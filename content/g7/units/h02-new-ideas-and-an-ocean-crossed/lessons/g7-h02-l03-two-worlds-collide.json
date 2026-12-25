@@ -62,7 +62,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       { "type": "show", "say": "For thousands of years these grew on only one side of the ocean. Which side, do you think?", "show": [{ "text": "tomato" }, { "text": "wheat" }, { "text": "potato" }] },
       {

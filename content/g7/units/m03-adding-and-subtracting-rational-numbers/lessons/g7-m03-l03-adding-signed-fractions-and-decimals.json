@@ -75,7 +75,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       {"type": "show", "say": "The same moves work for fractions and decimals. Start at negative 2.5 and move 4 to the right. You land on 1.5.", "show": [{"text": "−2.5 + 4 = 1.5"}]},
       {

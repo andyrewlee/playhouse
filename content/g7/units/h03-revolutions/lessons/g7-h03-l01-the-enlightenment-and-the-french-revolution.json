@@ -61,7 +61,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 8,
     "screens": [
       { "type": "show", "say": "In old France there were three groups, and each group had one vote. Who wins if two of them agree?", "show": [{ "text": "clergy: 1 in 100" }, { "text": "nobles: 4 in 100" }, { "text": "everyone else: 95 in 100" }] },
       {

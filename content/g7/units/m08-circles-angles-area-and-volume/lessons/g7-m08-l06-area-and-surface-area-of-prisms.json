@@ -69,7 +69,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 10,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "A right prism has two matching bases and rectangle sides. Its surface area is the two bases plus the rectangles, and the rectangles together are the perimeter of the base times the height of the prism.", "show": [{"text": "surface area = 2 × B + P × h"}, {"text": "B = area of a base, P = perimeter of a base"}]},
       {

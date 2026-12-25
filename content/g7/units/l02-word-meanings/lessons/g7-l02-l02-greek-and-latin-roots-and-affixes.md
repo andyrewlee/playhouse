@@ -86,7 +86,7 @@ Your child works the printed page: split each word, name the meaning of each par
 
 **Answer key:** 1. not able to die; living forever 2. progress is stepping forward, getting closer to a goal; a speaker who digresses steps aside from the main topic 3. a fear of small, closed-in spaces 4. a carnivore, because it eats meat; an omnivore eats both plants and animals 5. a democracy is government where the people rule, usually by voting; an autocracy is government where one person has all the power 6. loves people and helps them, especially by giving money or time to good causes 7. he trusted his cousin with a private fear 8. a consequence follows from an action, such as feeling hungry and tired by mid-morning; a sequel is a book or movie that follows another and continues its story 9. a pseudonym is a false name, such as an author's pen name; an anonymous letter has no name signed on it 10. The parts give thrown down; the sentence shows Dad was sad and quiet, so dejected means sad and discouraged, low in spirits.
 
-In the app game (about 9 minutes), your child says each part and its meaning aloud before tapping, the same way they slid the tiles apart.
+In the app game (about 7 minutes), your child says each part and its meaning aloud before tapping, the same way they slid the tiles apart.
 
 ## If your child needs more support
 

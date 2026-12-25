@@ -63,7 +63,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       { "type": "show", "say": "In Warsaw, a group of people saved papers so that the truth would be known. How do historians use what they saved?", "show": [{ "text": "a diary" }, { "text": "a ticket" }, { "text": "a poster" }] },
       {

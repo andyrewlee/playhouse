@@ -64,7 +64,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       { "type": "show", "say": "Your brain sits in the dark. All it gets is signals. Let's trace some.", "show": [{ "text": "eye" }, { "text": "brain" }, { "text": "hand" }] },
       {

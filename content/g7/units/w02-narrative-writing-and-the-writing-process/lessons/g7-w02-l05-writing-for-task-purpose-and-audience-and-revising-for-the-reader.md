@@ -108,7 +108,7 @@ Your child works the printed page. Items 9 and 10 take the longest.
 9. "On Friday, my sister and I found a small, shy kitten under the porch. We heard it meow from behind the steps. 'Can we keep it?' I asked my mom." Fixes: capitals, "my sister and I", a comma between small and shy, the misplaced modifier (the kitten was hiding, not us), and quotation marks and a question mark for the dialogue.
 10. Answers vary. Look for an opening that truly fits the new reader and three named changes with reasons, such as shorter sentences for a five-year-old or the facts first for a newspaper.
 
-**In the app:** The game (about 8 minutes) has your child sort formal and informal lines and revising from editing, and pick the fix for a misplaced modifier, like the hook and the ruler passes on Day 1.
+**In the app:** The game (about 8 minutes) has your child match openings with their readers, sort revising from editing, and pick the fix for a misplaced modifier, like the hook and the ruler passes on Day 1.
 
 ## If your child needs more support
 

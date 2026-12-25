@@ -61,7 +61,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       { "type": "show", "say": "Genes say what is possible. The place helps decide what happens.", "show": [{ "text": "same genes, two places" }, { "text": "two kinds, same place" }] },
       {

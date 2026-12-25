@@ -144,7 +144,7 @@ Reread the story together; your child reads from "Then came the morning" to "Len
 9. Answers vary. Look for the key events in order (funeral, guarding, overflow and mold, the list, giving jars away, Dolores, first loaf and new names) and no opinion words.
 10. Answers vary. A strong answer: the beginning sets up Lena's belief that guarding keeps the starter safe ("DO NOT TOUCH"); the middle tests it when the jars overflow and one molds; the list on the card turns it around; and the end shows the theme, that something loved survives by being shared, when Lena writes *Share* and Dolores says "There's plenty."
 
-**In the app:** The game echoes the tug line: your child sorts guarding moments from sharing moments, puts the moments that build the theme in order, finds the turning point and picks the summary sentence with no opinion in it.
+**In the app:** The game follows the tug line: your child puts the moments that build the theme in order, says what the moldy jar and the recipe card add and picks the sentence that belongs in an objective summary.
 
 ## If your child needs more support
 

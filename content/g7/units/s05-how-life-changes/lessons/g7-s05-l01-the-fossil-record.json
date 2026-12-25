@@ -61,7 +61,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       { "type": "show", "say": "Rock layers are like a stack of old newspapers. The bottom is usually the oldest.", "show": [{ "text": "top: youngest" }, { "text": "bottom: oldest" }] },
       {

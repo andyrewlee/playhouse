@@ -64,7 +64,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       { "type": "show", "say": "In the 1300s, caravans crossed the Sahara with two treasures. What were they, and which way did each one go?", "show": [{ "text": "gold" }, { "text": "salt" }] },
       {

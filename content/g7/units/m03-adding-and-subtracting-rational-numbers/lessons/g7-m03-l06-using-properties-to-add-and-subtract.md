@@ -109,7 +109,7 @@ On the printed page, your child finds each value the easiest way they can, using
 
 **Answer key:** 1. 14 ((−9 + 9) + 14). 2. 0 dollars ((3.6 + 1.4) + (−5) = 5 + (−5)). 3. 6 ((−2/3 + (−1/3)) + 7 = −1 + 7). 4. 5 ((18 + 12) + (−25) = 30 + (−25)). 5. 0 points (two pairs of opposites). 6. −5 degrees ((4.75 + 0.25) + (−8 + (−2)) = 5 + (−10)). 7. −1/4 ((−1 1/2 + (−2 1/2)) + 3 3/4 = −4 + 3 3/4). 8. 0 ((38 + 62) + (−49 + (−51)) = 100 + (−100)). 9. False: 10 − 4 = 6 and 4 − 10 = −6. Subtraction is not commutative; 10 + (−4) = −4 + 10 is true. 10. 120 + (−35) + 80 + (−65) = (120 + 80) + (−35 + (−65)) = 200 + (−100) = 100 dollars.
 
-The lessons app's game for this lesson (about 8 minutes) shows long sums to regroup. Have number cards and a pencil ready so your child can lay out a sum before choosing an answer.
+The lessons app's game for this lesson (about 9 minutes) shows long sums to regroup. Have number cards and a pencil ready so your child can lay out a sum before choosing an answer.
 
 ## If your child needs more support
 

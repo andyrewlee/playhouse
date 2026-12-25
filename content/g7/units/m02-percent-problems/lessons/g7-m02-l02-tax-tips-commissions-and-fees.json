@@ -75,7 +75,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 8,
     "screens": [
       {"type": "show", "say": "Tax, tips, commissions and fees are all a percent of a base amount. 8% tax on $35 is 0.08 × 35, which is $2.80. The total is the price plus the tax, or 1.08 × 35, which is $37.80.", "show": [{"text": "tax = 0.08 × $35 = $2.80"}, {"text": "total = 1.08 × $35 = $37.80"}]},
       {

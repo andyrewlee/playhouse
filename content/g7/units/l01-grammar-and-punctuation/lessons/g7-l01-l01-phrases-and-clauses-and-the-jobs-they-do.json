@@ -79,7 +79,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       {"type": "show", "say": "A clause has its own subject and verb. A phrase does not. Both do a job: adjective, adverb or noun.", "show": {"text": "after the game (phrase). after the game ended (clause: game ended). The game ended (a clause that can stand alone)."}},
       {

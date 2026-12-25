@@ -81,7 +81,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       {"type": "show", "say": "A dictionary entry gives the pronunciation, the part of speech and numbered meanings. Choose by part of speech, any subject label, then the sentence.", "show": {"text": "re·fuse. 1. (ri-FYOOZ) verb: to say you will not do or accept something. 2. (REF-yoos) noun: trash or garbage."}},
       {

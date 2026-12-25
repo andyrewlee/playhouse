@@ -85,7 +85,7 @@ Your child works the printed page, giving each meaning and where the clue was: b
 
 **Answer key:** 1. very small in amount, not enough; clues after (one basket, short corn) 2. tired and slow, without energy; after the turn word though (sleeps all day) 3. a verb, after will; to record carefully in writing or pictures 4. close to getting into trouble; the situation (three forgotten notebooks) 5. warning that something bad is coming; clues before (green sky, silent birds) 6. a verb, after the subject our neighbors; to go to a place often 7. flimbish: adjective (-ish, before a noun); trantles: noun (after the, -s); grolped: verb (-ed); noisily: adverb (-ly); drimmy: adjective (between the and a noun); sporn: noun (after the drimmy) 8. able to recover quickly from a hard time; after the turn word instead 9. acted too soon; clue after (the scores weren't finished) 10. Any paragraph with a clue in another sentence, such as: The deer was wary of the open meadow. It stopped at the edge of the trees. It sniffed the air for a full minute before it stepped out.
 
-The app game (about 9 minutes) works like the strips: before tapping, your child reads the clue sentence aloud and names any turn word.
+The app game (about 8 minutes) works like the strips: before tapping, your child reads the clue sentence aloud and names any turn word.
 
 ## If your child needs more support
 

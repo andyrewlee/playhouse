@@ -94,7 +94,7 @@ For 1 to 4, name the sentence type and count the clauses that prove it.
 
 **Answer key:** 1. Compound: two independent clauses joined by and. 2. Complex: one independent clause and the dependent clause before Farah could call home. 3. Simple: one clause with a compound subject. 4. Compound-complex: two independent clauses (it pulled hard; Dmitri dropped the leash) and one dependent clause (Because the dog saw a goose). 5. The forecast called for sun, but it poured all afternoon (or yet). 6. The library closed early because a pipe burst (or Because a pipe burst, the library closed early). 7. When Keoni crossed the finish line, the crowd cheered (or As Keoni crossed the finish line). 8. Answers vary, such as After the rain stopped, we went outside, but the puddles were deep. 9. In the first, Grandma being upset is the reason for the call. In the second, the two facts just sit side by side: she might have gotten upset during the call, or for some other reason. 10. Answers vary; each sentence matches its label.
 
-The app game for this lesson (about 9 minutes) shows sentences as bricks too: on each sentence-type screen, your child counts long and short bricks aloud before tapping.
+The app game for this lesson (about 7 minutes) has sentences to sort, join and mend: on the screens about sentence types, your child counts the long and short bricks aloud before tapping.
 
 ## If your child needs more support
 

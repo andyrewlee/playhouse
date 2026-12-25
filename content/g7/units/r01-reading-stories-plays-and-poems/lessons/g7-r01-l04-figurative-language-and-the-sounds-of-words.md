@@ -153,7 +153,7 @@ Your child reads Night Freight aloud on their own, then reads Hail with you. You
 9. "pinging... popping... pounding" (and "boomed" with "bounced"). The hard p sounds hit quickly, one after another, like hailstones striking, so the reader should make them fast and sharp.
 10. It shows her panic and helplessness, like a prayer repeating in her head. After the hail, the sounds slow down and soften ("one slow drop at a time," "the long, low sound of the wind"), so the silence feels "enormous."
 
-**In the app:** The game asks your child to do with a screen what the kitchen kit did at the table: hear which sound repeats in a stanza and what it does, sort sound devices from comparisons and pick the feeling a phrase carries.
+**In the app:** The game asks your child to do with a screen what the kitchen kit did at the table: say what a repeated sound does, sort sound devices from comparisons and explain what a gap or a short sentence lets the reader hear.
 
 ## If your child needs more support
 

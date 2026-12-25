@@ -158,7 +158,7 @@ Reread the story together; your child reads Part 2 aloud on their own. Your chil
 9. Any one with a reason, such as: telling Mr. Fenwick's private thoughts about his wife and son, explaining why the football was flat, or giving Leo's funny exaggerations like "deciding what to do with my body." Thoughts are hard to show with a camera without a voice-over.
 10. Answers vary. A strong answer shows that neither is simply right: the author contrasts the views through what each narrator notices and the words each chooses, Leo's fearful, exaggerated words ("enormous," "coffin," "sentenced") against Mr. Fenwick's lonely, careful ones ("gladness," "ashamed," "deserves to be taken seriously"), so the reader understands more than either one.
 
-**In the app:** The game follows the chart and the doorway shoot: your child sorts lines by narrator, picks what the reader knows that Leo doesn't and matches camera choices to the feeling each one creates.
+**In the app:** The game follows the chart and the doorway shoot: your child sorts lines by narrator, explains why the two of them describe the knock differently and decides where the camera should go.
 
 ## If your child needs more support
 

@@ -144,7 +144,7 @@ Reread the story together; your child reads from "On Friday, Priya reached the l
 7. The ledgers are worth more than money: they show how much Walt gave his neighbors. Evidence: the *Paid* notes he wrote himself (paragraph 12), "Pay when you can" (paragraph 13) and Mrs. Ruiz's hug (paragraph 18).
 8. Answers vary. A strong answer: he wants the store's spirit to go on through Priya. She noticed what mattered, not just what could be counted ("Value: not countable," paragraph 21); he calls it "just a store" but saves the bell that "had rung for forty-one years" (paragraphs 1 and 22); and "Somebody should keep counting" (paragraph 23) turns her job into something bigger. Each quote gets an explaining sentence, and a last sentence ties them together.
 
-**In the app:** The game asks your child to do what the cards did on the table: sort lines into says outright and suggests, pick the several clues that build one inference, and spot the card that doesn't belong in a case.
+**In the app:** The game asks your child to do what the cards did on the table: sort lines into says outright and suggests, find the clue a doubter could explain away and pick the card that makes the case strongest.
 
 ## If your child needs more support
 

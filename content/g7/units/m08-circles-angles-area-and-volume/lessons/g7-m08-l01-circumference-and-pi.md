@@ -106,7 +106,7 @@ Your child works the printed page. Use 3.14 for π unless a problem says 22/7, a
 
 **Answer key:** 1. 6π, about 18.84 cm. 2. 10π, about 31.4 inches. 3. 22/7 × 14 = 44 feet. 4. 5π, about 15.7 meters. 5. 26π, about 81.64 inches in one turn; about 8,164 inches in 100 turns. 6. 47.1 ÷ 3.14 = 15 cm. 7. 12.56 ÷ 3.14 = 4, so the diameter is 4 m and the radius is 2 m. 8. 2 × 22/7 × 35 = 220 meters. 9. Lucía used the radius as if it were the diameter. The diameter is 6 cm, so the circumference is 6π, about 18.84 cm. 10. 94.2 ÷ 3.14 = 30 inches.
 
-The app game (about 8 minutes) mixes radius and diameter on purpose, then asks for a tree trunk's width. Keep the measuring table beside the screen and have your child say "across or half-across?" before tapping.
+The app game (about 8 minutes) mixes radius and diameter on purpose, with plates, wheels and a pond. Keep the measuring table beside the screen and have your child say "across or half-across?" before tapping.
 
 ## If your child needs more support
 

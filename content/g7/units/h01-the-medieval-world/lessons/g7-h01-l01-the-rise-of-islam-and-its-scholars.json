@@ -63,7 +63,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 8,
     "screens": [
       { "type": "show", "say": "Baghdad, more than a thousand years ago. Think about what arrived there, and from where.", "show": [{ "text": "paper" }, { "text": "numerals" }, { "text": "books" }] },
       {

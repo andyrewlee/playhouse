@@ -115,7 +115,7 @@ The word grid is printed at the top of the page for problems 1, 2, 8 and 9. In p
 
 **Answer key:** 1. Fences; overhead; row 5, column 6. 2. The sums run only from 2 to 12, so most words can never be picked, and some sums (like 7, with 6 ways) come up much more often than others (like 2, with 1 way). 3. 26, 05, 38, 09 and 27 (skip 74, 85, 74 and 79). 4. 26, 05, 38, 09, 27 and 52 (skip 74, 85, 74 and 79). 5. Three at a time, because the biggest number, 250, has three digits; skip 000 and anything above 250. 6. Big slips are easier to grab, and unmixed slips leave some names on the bottom, so not every student has the same chance. Make all the slips the same size, fold them the same way and mix them well. 7. No. Students with other last names have no chance at all of being picked. 8. No. Random samples vary, and sometimes one comes out low by chance. A random method has no push in one direction, but a single sample can still miss; that is why the next lessons look at many samples. 9. Yes, because "and" covers 3 squares and each square is equally likely, so some "and" is 3 times as likely as "valley". That is fair: the population is the 36 words in the sentence, and "and" really is 3 of them. 10. For example: number the songs 01 to 75; read random digits two at a time (or draw from 75 slips, or use a random number generator); skip 00, numbers above 75 and repeats; stop at 8 songs.
 
-The app game for this lesson has your child order the five steps and read a row of random digits, as in Steps 5 and 6; play it after the page (about 8 minutes).
+The app game for this lesson has your child order the five steps and read a row of random digits, as in Steps 5 and 6; play it after the page (about 10 minutes).
 
 ## If your child needs more support
 

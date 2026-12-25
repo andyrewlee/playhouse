@@ -130,7 +130,7 @@ Your child rereads the article, reading What the evidence points to and Still a 
 8. "Stripes keep zebras cool" is speculation that has been tested and not supported: the striped barrels didn't stay cooler. "Which is why zebras live in hot places" is an untested guess; the map study found the strongest match was with flies, not heat.
 9. Answers vary. For example: fact, "It rained 2 inches last Tuesday" (measured); judgment, "Our summers are getting hotter, based on 30 years of weather records"; speculation, "Maybe next winter will be snowy."
 
-**On the screen:** The zebra game asks your child to sort the article's sentences into facts, judgments and speculation, say what a judgment rests on, and rank the four explanations by their evidence.
+**On the screen:** The zebra game asks your child to sort statements into facts, judgments and speculation, say what a judgment rests on, and rank claims by their support.
 
 ## If your child needs more support
 

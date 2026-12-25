@@ -64,7 +64,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       { "type": "show", "say": "A leaf builds food out of things you can't see. Let's see what you remember.", "show": [{ "text": "air" }, { "text": "water" }, { "text": "light" }] },
       {

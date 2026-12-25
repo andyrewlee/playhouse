@@ -73,7 +73,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 10,
     "screens": [
       {"type": "show", "say": "To choose a random sample, number every member of the population, use a random tool to pick numbers, skip repeats and numbers nobody has, and stop when you have enough.", "show": [{"text": "1. Number every member"}, {"text": "2. Pick numbers with a random tool"}, {"text": "3. Skip repeats"}, {"text": "4. Stop at the sample size"}]},
       {

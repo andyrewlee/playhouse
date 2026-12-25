@@ -134,7 +134,7 @@ Your child rereads the article, reading The problem of the broth and What the fl
 8. To show why the discovery matters today, in medicine and food, connecting back to the soup in the opening.
 9. Answers vary. For example: a hook (dough doubling on the counter) and the question; an explanation (yeast and gas); a procedure (an experiment with and without sugar); results; why it matters. Each with its job.
 
-**On the screen:** The flask game asks your child to put the sections in order, sort sentences by the kind of writing, and say why the author describes the procedure and what a missing section would cost.
+**On the screen:** The flask game asks your child to match sections with their jobs, sort sentences by the kind of writing, and say what goes wrong when a section is moved.
 
 ## If your child needs more support
 

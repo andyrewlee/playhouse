@@ -68,7 +68,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       { "type": "show", "say": "A cell has parts, and every part has a job. Which ones can you still name?", "show": [{ "text": "nucleus" }, { "text": "membrane" }, { "text": "mitochondria" }] },
       {

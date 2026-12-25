@@ -114,7 +114,7 @@ Your child rereads the text on their own and looks over the observation chart. T
 8. Answers vary. Look for at least one point in each category, each with a specific detail.
 9. Answers vary. Look for a realistic goal, such as three reads a week of 20 minutes, from a named kind of text.
 
-**On the screen:** The drop game asks your child to sort what came from the experiment, the text or both, decide which source answers which question, and explain an experiment result with the text.
+**On the screen:** The drop game asks your child to sort what came from the drops, the text or both, say what a drop rules out, and explain an experiment result with the text.
 
 ## If your child needs more support
 

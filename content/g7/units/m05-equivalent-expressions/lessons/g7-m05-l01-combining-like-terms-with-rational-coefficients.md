@@ -102,7 +102,7 @@ Your child works the printed page, circling each term with its sign before combi
 
 **Answer key:** 1. 10x. 2. −3y. 3. 3a + 4. 4. −3n − 4. 5. 4d − 3.5: Tomás earned 4 hours of pay and is $3.50 short of that. 6. 0.7x. 7. (3/4)w. 8. (1/2)c − 3, because 2/3 − 1/6 = 4/6 − 1/6 = 3/6 = 1/2 and −5 + 2 = −3. 9. −2x − 6. 10. Rafael is wrong: 4x − x = 3x, because x is 1x. When x = 2, 4x − x is 8 − 2 = 6, not 4.
 
-The lessons app game (about 9 minutes) ends with an ordering screen for 6 − 2x + 5x − 10, the problem from Step 4: have your child say what changed from each line to the next.
+The lessons app game (about 9 minutes) ends by putting four expressions in order for x = 2. Have your child simplify each one on paper first and say which terms they joined.
 
 ## If your child needs more support
 

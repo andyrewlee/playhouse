@@ -103,7 +103,7 @@ Your child works the printed page and writes the scale factor beside every answe
 
 **Answer key:** 1. 6 cm by 14 cm. 2. 2 in, 3 in and 4 in. 3. 7.5 cm, 7.5 cm and 12 cm. 4. 2.5 (15 ÷ 6). 5. 3/4 (9 ÷ 12). 6. 15 in (the scale factor is 6 ÷ 4 = 1.5, and 10 × 1.5 = 15). 7. Yes: 5 ÷ 10 = 1/2 and 8 ÷ 16 = 1/2, so the scale factor is 1/2. No: 8 ÷ 5 = 1.6 but 11 ÷ 8 = 1.375, so the sides were not multiplied by the same number. 8. 70°; angles don't change in a scaled copy. 9. C is exactly the same size as A, because 3 × 1/3 = 1. 10. 1/4; 10 cm.
 
-The app game for this lesson (about 8 minutes) sorts rectangles into "scaled copy" and "not", the same test as the spaghetti line. When your child hesitates, have them divide both pairs of sides on paper first.
+The app game for this lesson (about 9 minutes) sorts rectangles into "scaled copy" and "not", the same test as the spaghetti line. When your child hesitates, have them divide both pairs of sides on paper first.
 
 ## If your child needs more support
 

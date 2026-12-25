@@ -136,7 +136,7 @@ Your child rereads the article on their own and keeps the decoder chart nearby. 
 9. 26,800 mAh = 26.8 amp-hours. 26.8 × 3.7 = 99.16, about 99 Wh. Yes: it is under 100 watt-hours.
 10. Both push with about 1.5 volts; the D's voltage isn't higher. It holds more chemicals, so it has more capacity and can keep pushing longer.
 
-**On the screen:** The battery game asks your child to decode symbols, match words to their science meaning, multiply volts by amps and pick what milli- means.
+**On the screen:** The battery game asks your child to decode symbols, tell science meanings from everyday ones, multiply volts by amps and work out how long a power bank could run a lamp.
 
 ## If your child needs more support
 

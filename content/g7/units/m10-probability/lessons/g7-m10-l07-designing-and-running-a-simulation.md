@@ -89,7 +89,7 @@ Your child works the printed page and names the tool, one trial and a success fo
 
 **Answer key:** 1. A coin (heads means a goal). 2. A number cube (one face stands for the event). 3. Any three digits, such as 0, 1 and 2. 4. The trials need 2, 1, 4, 2, 6, 1, 2, 3, 1 and 5 donors. Three trials need at least 4, so 3/10 = 0.3. 5. Both makes in 3 5, 0 6, 2 3 and 6 4, so 4/10 = 0.4. 6. At least 3 heads in HHTH, HHHH and THHH, so 3/8 = 0.375. 7. At least one 6 in 2 5 6, 6 6 2 and 3 6 5, so 3/6 = 0.5. 8. Each simulation has only a few trials, and small experiments jump around a lot by chance. Run many more trials, or pool trials with other people, and the relative frequency will settle closer to the exact answer.
 
-The app game for this lesson (about 8 minutes) asks your child to pick tools and read trials; keep the bag of digit slips nearby so they can act out any trial they are unsure of.
+The app game for this lesson (about 10 minutes) asks your child to pick tools and read trials; keep the bag of digit slips nearby so they can act out any trial they are unsure of.
 
 ## If your child needs more support
 

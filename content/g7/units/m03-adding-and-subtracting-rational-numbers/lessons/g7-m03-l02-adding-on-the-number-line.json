@@ -74,7 +74,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 8,
     "screens": [
       {"type": "show", "say": "To add p plus q, start at p. Move the distance |q|: to the right if q is positive, to the left if q is negative. Start at negative 3 and move 5 to the right. You land on 2.", "show": [{"text": "−3 + 5 = 2"}]},
       {

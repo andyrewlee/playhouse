@@ -162,7 +162,7 @@ Reread the article together, then perform the radio script again, this time with
 9. It makes a circle: Anna's frightening night at the start, Anna sleeping well at the end, so the listener feels what the barrier means to one person. The article ends with facts and a warning: "the work is never finished."
 10. Answers vary. Look for: the article runs problem, solution, complication, result and stresses facts and the balance with nature; the radio follows one family and stresses feeling through voices, sound, silence and music; print lets readers reread and compare, audio makes listeners feel; each leaves out what the other includes.
 
-The app game for this lesson (about 8 minutes) has your child name a section's job, put the sections in order and sort details by which version gives them, the same moves as the job cards and the chart.
+The app game for this lesson (about 9 minutes) has your child match sections with their jobs, say what a cut would lose and sort details by which version gives them, the same moves as the job cards and the chart.
 
 ## If your child needs more support
 

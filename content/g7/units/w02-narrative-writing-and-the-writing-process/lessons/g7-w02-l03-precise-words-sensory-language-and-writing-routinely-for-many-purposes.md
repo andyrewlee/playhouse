@@ -97,7 +97,7 @@ Your child writes on the printed page. Item 9 is a timed 15-minute quick write, 
 9. Answers vary. Look for a task, audience and purpose that match the job, steady writing for 15 minutes and a finished short piece, with exact observations for science or details that fit the time and place for history.
 10. Answers vary. Look for three vague words replaced, three senses the character would really notice, and no filter words.
 
-**In the app:** The game (about 8 minutes) has your child pick the most precise verb and the version with no filter words, quick versions of the walking and cutting your child did on Day 1.
+**In the app:** The game (about 7 minutes) has your child match verbs to moments and pick the version with no filter words, quick versions of the walking and cutting your child did on Day 1.
 
 ## If your child needs more support
 

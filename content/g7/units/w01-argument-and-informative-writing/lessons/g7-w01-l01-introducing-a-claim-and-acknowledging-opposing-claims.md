@@ -120,7 +120,7 @@ Your child writes on the printed page, which includes Priya's essay. Item 9 need
 8. It insults instead of answering. A fix: "Some people think the pool should close at 6 p.m. to save on lifeguard pay. That is a fair concern. However, the pool is most crowded after work, so evening hours serve the most families."
 9. Answers vary: a fair opposing claim with a concession and a response, placed where your child can explain.
 
-**In the app:** This lesson's game repeats the Day 1 moves on screen: find Priya's claim, pick the strongest objection, order the parts of the answer to the parents. When a choice is right, ask "Why is that the strongest one?"
+**In the app:** This lesson's game repeats the Day 1 moves on screen with new topics: spot a claim, pick the strongest opposing claim, build a paragraph that answers the other side. When a choice is right, ask "Why is that the strongest one?"
 
 ## If your child needs more support
 

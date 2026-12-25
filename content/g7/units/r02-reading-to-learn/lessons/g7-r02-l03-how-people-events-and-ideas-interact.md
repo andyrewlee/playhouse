@@ -129,7 +129,7 @@ Reread the article, with your child reading From one arm to the world aloud on t
 9. For example: Jenner's test (event) changed what people believed about cowpox; fear of the new method (belief) led to the bomb in Boston or to mocking cartoons. Other pairs with evidence are fine.
 10. Answers vary. Look for a chain such as: the observation led to variolation; Montagu, Onesimus and Mather spread it; Jenner tested the milkmaid saying in 1796; vaccination spread because it was safer; the 1803 expedition carried it abroad; the campaign from 1967 ended smallpox by 1980. At least two people, two events and quotes.
 
-The app game for this lesson (about 8 minutes) asks your child to sort people, events and ideas and to rebuild the chain in order, like the tents on screen.
+The app game for this lesson (about 8 minutes) asks your child to sort people, events and ideas, say what would change without one person and rebuild the chain in order, like the tents on screen.
 
 ## If your child needs more support
 

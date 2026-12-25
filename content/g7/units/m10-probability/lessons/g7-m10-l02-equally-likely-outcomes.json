@@ -78,7 +78,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 8,
     "screens": [
       {"type": "show", "say": "When every outcome is equally likely, each one has probability 1 divided by the number of outcomes. The probability of an event is the number of outcomes in it divided by the number of outcomes in all.", "show": [{"text": "Number cube: 1, 2, 3, 4, 5, 6"}, {"text": "Each outcome: 1/6"}, {"text": "Even: 3 out of 6 = 1/2"}]},
       {

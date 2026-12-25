@@ -73,7 +73,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 10,
+    "screenMin": 8,
     "screens": [
       {"type": "show", "say": "Negative 3 times negative 4 is positive 12. When two factors have the same sign, the product is positive.", "show": [{"text": "(−3) × (−4)"}, {"text": "= 12"}]},
       {

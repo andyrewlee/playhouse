@@ -61,7 +61,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 8,
     "screens": [
       { "type": "show", "say": "A monk writes ninety-five points for debate in 1517. What do you remember about what happened next?", "show": [{ "text": "a complaint" }, { "text": "a printer" }, { "text": "a split" }] },
       {

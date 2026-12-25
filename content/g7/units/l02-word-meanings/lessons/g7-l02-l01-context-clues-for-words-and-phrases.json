@@ -80,7 +80,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 8,
     "screens": [
       {"type": "show", "say": "Clues can come before the word, after it, or after a turn word like however. And a word's position and ending show its job.", "show": {"text": "Gather every detail. Watch for turn words. Name the word's job. For a phrase, ask what is really happening."}},
       {

@@ -77,7 +77,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 10,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "Half a circle has half the area and half the curved edge. A slice with a 90 degree angle at its tip is one quarter of the circle, because a full turn is 360 degrees.", "show": [{"text": "semicircle area = 1/2 × π × r × r"}, {"text": "slice = (angle ÷ 360) of the circle"}]},
       {

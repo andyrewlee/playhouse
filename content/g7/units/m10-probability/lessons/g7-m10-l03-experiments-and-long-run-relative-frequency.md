@@ -93,7 +93,7 @@ Your child works the printed page, writing each relative frequency as a fraction
 
 **Answer key:** 1. 18/40 = 0.45. 2. About 20 (1/6 of 120). 3. About 150 (1/3 of 450). 4. About 20 (0.25 × 80). 5. 36/50 = 0.72; about 144 (0.72 × 200). 6. 10 flips is too few to tell. A fair coin often gives 7 heads in 10 flips. Flip it hundreds of times and see whether the relative frequency stays far from 0.5. 7. 55 out of 100, because it comes from many more trials, and relative frequencies settle down as trials pile up. 8. 45/60 = 0.75; about 15 makes (0.75 × 20). 9. 12/60 = 0.2. The theoretical probability is 1/6, about 0.17, so it is a bit high but close, which is normal for 60 rolls. 10. Probably not exactly 500, but close to it, such as somewhere around 470 to 530, with a relative frequency close to 0.5.
 
-The app game for this lesson (about 8 minutes) runs quick virtual experiments; ask your child to predict each count before it runs, the way they guessed before flipping the bottle.
+The app game for this lesson (about 8 minutes) gives counts from shots, coins and bottle flips; ask your child to say "how many out of how many?" before each answer.
 
 ## If your child needs more support
 

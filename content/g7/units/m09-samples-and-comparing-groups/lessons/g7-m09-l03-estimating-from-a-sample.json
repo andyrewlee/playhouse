@@ -74,7 +74,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 10,
     "screens": [
       {"type": "show", "say": "A random sample can estimate the whole population. In a random sample of 50 of a school's 1,000 students, 20 play an instrument. That is 40%, and 40% of 1,000 is 400, so about 400 students play an instrument.", "show": [{"text": "Sample: 20 of 50 play"}, {"text": "20 ÷ 50 = 40%"}, {"text": "40% of 1,000 = 400"}, {"text": "About 400 students play"}]},
       {

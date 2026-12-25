@@ -133,7 +133,7 @@ Reread both texts, with your child reading Text 2 aloud. Then your child answers
 9. No. Both use accurate facts. They stress different evidence and frame shared facts with different words (only, more than, less than a pound, without risking a life), so the same facts lead to different conclusions.
 10. Answers vary. Look for one shared fact read differently, one piece of evidence each author stresses, a quote from each text, and how each choice supports each conclusion.
 
-The app game for this lesson (about 8 minutes) replays the lanes and the sticky notes: your child finds a fact both authors use, matches framing words to each author and sorts evidence by who stresses it.
+The app game for this lesson (about 8 minutes) replays the lanes and the sticky notes: your child sorts facts by who uses them, explains how two true facts can point different ways and picks the fact that would help one author most.
 
 ## If your child needs more support
 

@@ -97,7 +97,7 @@ Your child works the printed page. For each allusion, they name the source (myth
 
 **Answer key:** 1. myth (Hercules's twelve labors); needs enormous effort 2. myth (Pandora's jar of troubles); the vote started problems no one expected 3. the Bible (David beat Goliath); a small force against a much bigger one 4. myth (Midas's golden touch); she makes everything succeed. Bonus: in the myth the touch was a curse; Midas couldn't eat. 5. the Bible (the warning on the king's wall); clear signs they could be benched too 6. the Bible (the stranger who helped a beaten traveler); a stranger who helped 7. Aesop (the fox and the grapes); Yuki is pretending not to want the part she didn't get 8. myth (soldiers hidden in a gift horse); the email looked like a gift but hid a harmful program 9. (a) personification (b) allusion (c) hyperbole (d) metaphor (e) simile 10. Any two correct allusions with sensible explanations, such as: My math homework was an odyssey: it took three hours and I got lost twice.
 
-In the app game (about 9 minutes), your child tells the story behind each allusion in one sentence before tapping, as with the cards.
+In the app game (about 7 minutes), your child tells the story behind each allusion in one sentence before tapping, as with the cards.
 
 ## If your child needs more support
 

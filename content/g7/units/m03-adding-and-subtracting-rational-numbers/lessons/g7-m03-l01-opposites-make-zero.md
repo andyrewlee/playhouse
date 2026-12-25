@@ -102,7 +102,7 @@ Your child works the printed page and may build any problem with the tiles or ac
 
 **Answer key:** 1. 1 + (−1) = 0. 2. 2 + (−2) = 0. 3. Spending 35 dollars (−35). 4. Going down 2,000 feet (−2,000). 5. Rising 8 degrees (+8). 6. 0. 7. 5 + tiles are left; the pile is worth 5. 8. 7 − tiles are left; the pile is worth −7. 9. No. The 6 protons and 6 of the electrons make 6 zero pairs, and 1 electron is left, so the charge is −1. 10. Answers vary, for example "A hiker climbs 300 m and then goes back down 300 m: 300 + (−300) = 0, and 0 means the hiker is back at the trailhead."
 
-The lessons app's game for this lesson (about 7 minutes) asks your child to remove zero pairs on screen. Keep the real tiles beside the screen so they can build each pile before they tap.
+The lessons app's game for this lesson (about 8 minutes) asks about charges and about piles of + and − tiles. Keep the real tiles beside the screen so your child can build a pile before they tap.
 
 ## If your child needs more support
 

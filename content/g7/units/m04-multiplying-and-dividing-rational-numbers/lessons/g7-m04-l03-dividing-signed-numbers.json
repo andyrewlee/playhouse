@@ -74,7 +74,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 8,
     "screens": [
       {"type": "show", "say": "Division undoes multiplication. 6 times negative 4 is negative 24, so negative 24 divided by 6 is negative 4.", "show": [{"text": "6 × (−4) = −24"}, {"text": "−24 ÷ 6 = −4"}]},
       {

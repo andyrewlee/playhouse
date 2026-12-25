@@ -158,7 +158,7 @@ Your child rereads both texts on their own, with the help budget, then answers t
 9. Quick: the museum label and the lab conclusion. Extended: the biographical sketch and the practiced speech.
 10. Answers vary: a real person and reader, a research step, a reflection question and a dated revision session.
 
-**In the app:** the help budget game has your child spot the help that replaces reading, choose the cheapest help that works, name the poem's speaker, explain why the cloud's stars mattered and sort writing by time frame.
+**In the app:** the help budget game has your child put helps in order of cost, choose the best next step when stuck, find the line that proves who the speaker is and sort writing by how much time it deserves.
 
 ## If your child needs more support
 

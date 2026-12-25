@@ -75,7 +75,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 8,
     "screens": [
       {"type": "show", "say": "A markup makes the price bigger, so its multiplier is more than 1. A markdown makes it smaller, so its multiplier is less than 1. A 40% markup is times 1.40, and 25% off is times 0.75, because 75% of the price is left.", "show": [{"text": "40% markup: × 1.40"}, {"text": "25% off: × 0.75"}]},
       {

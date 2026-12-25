@@ -128,7 +128,7 @@ Your child writes on the printed page, with the four transition piles nearby. It
 8. Answers vary, such as "A hurricane is a giant rotating storm that draws its energy from warm ocean water and grows as warm, moist air rises and Earth's spin turns it. Scientists rate its winds on a five-category scale, and its name depends only on where it forms. Knowing how hurricanes work, and what they can do at landfall, helps people prepare in time." Look for every section touched and nothing new.
 9. Answers vary: every section touched, a sentence on why the topic matters, and no new facts or opinions.
 
-**In the app:** The game has your child order the sorting steps, pick transitions for a contrast and a result, and choose the conclusion that adds nothing new, the same calls as the glass trail and the three last paragraphs. After a right answer, ask "What job does that transition do?"
+**In the app:** The game has your child order the steps for a clay pot, pick transitions for a contrast and a result, and choose the conclusion that follows from a report, the same calls as the glass trail and the three last paragraphs. After a right answer, ask "What job does that transition do?"
 
 ## If your child needs more support
 

@@ -71,7 +71,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 10,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "A gym charges a 25 dollar fee plus 12 dollars 50 a month. Pat paid 112 dollars 50. Let m be the number of months.", "show": [{"text": "12.5m + 25 = 112.5"}, {"text": "12.5m = 87.5"}, {"text": "m = 7 months"}]},
       {

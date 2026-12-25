@@ -62,7 +62,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       { "type": "show", "say": "Food is made of atoms. Your body never destroys one. Let's follow them.", "show": [{ "text": "food + oxygen" }, { "text": "carbon dioxide + water" }] },
       {

@@ -78,7 +78,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       {"type": "show", "say": "An allusion is a short reference to a story the writer expects you to know. Ask three questions.", "show": {"text": "1. What is the reference to: a myth, the Bible or a famous story? 2. What happens in that story? 3. What does it mean here?"}},
       {

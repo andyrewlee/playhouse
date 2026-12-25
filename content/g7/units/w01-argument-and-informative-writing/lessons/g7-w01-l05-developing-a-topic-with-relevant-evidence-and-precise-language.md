@@ -130,7 +130,7 @@ Your child writes on the printed page, with the five labeled cards nearby. Item 
 8. Vague words: big, thing, moves, around, a lot. A fix: "The heart is a muscle about the size of a fist that pumps blood through the body's blood vessels."
 9. Answers vary: three kinds of relevant information, any quotation exact and credited, and two expert words explained where they first appear.
 
-**In the app:** The game has your child sort relevant from off-topic sentences and pick the most precise wording, the same calls as the Mainz sentence and the mystery bag. After a right answer, ask "What would an expert call it?"
+**In the app:** The game has your child name kinds of information, cut a true sentence that is off the topic and swap vague words for precise ones, the same calls as the Mainz sentence and the mystery bag. After a right answer, ask "What would an expert call it?"
 
 ## If your child needs more support
 

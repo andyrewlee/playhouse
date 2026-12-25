@@ -77,7 +77,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 8,
     "screens": [
       {"type": "show", "say": "4 groups of negative 3 make negative 12. A positive number times a negative number is negative.", "show": [{"text": "4 × (−3)"}, {"text": "= −12"}]},
       {

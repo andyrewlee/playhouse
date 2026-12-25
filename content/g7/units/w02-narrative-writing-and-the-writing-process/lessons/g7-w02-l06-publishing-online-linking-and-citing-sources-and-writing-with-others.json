@@ -77,8 +77,8 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
-    "parentIntro": "Your child picks the most reliable source, puts the parts of a citation in order, picks link text that says where it leads, sorts what is fine to publish from what stays private and decides what to do about a stranger's link.",
+    "screenMin": 7,
+    "parentIntro": "Your child decides which facts to check and where, finds what a citation is missing, picks link words that say where they lead and chooses the author's note that is safe and useful.",
     "screens": [
       {
         "type": "show",

@@ -86,7 +86,7 @@ Your child works the printed page, writing each answer on its line or blanks.
 
 **Answer key:** 1. composition (compose). 2. president (preside). 3. The c; muscular. 4. dependable, edible, fashionable. 5. magnificent, significant, innocent. 6. proceed, concede, supersede. 7. "Dagny's coat has a loose button. Sew it on before you lose it on the bus." 8. "Chidi bought envelopes at the stationery store, and the dessert menu at the diner had pie." 9. advice (the noun). Tricks vary, such as "Advice is a thing, like ice; advise is what you do, and it sounds like z." 10. Yusuf's band played a magnificent composition, and the audience was visibly moved (magnificent, composition and visibly spelled correctly).
 
-The app game for this lesson (about 9 minutes) mixes all three strategies: before each answer, your child says which one they are using.
+The app game for this lesson (about 6 minutes) mixes all three strategies: before each answer, your child says which one they are using.
 
 ## If your child needs more support
 

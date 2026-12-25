@@ -97,7 +97,7 @@ For 5 to 9, name the job of the words in brackets (adjective, adverb or noun) an
 
 **Answer key:** 1. Dependent clause (bus is the subject and pulled is the verb, but before makes it wait for more). 2. Phrase (no verb). 3. Independent clause. 4. Phrase (nobody inside it is doing the waving). 5. Adjective: which girl. 6. Adverb: when the neighbors swept. 7. Noun: remember what (it is the object of remember). 8. Adjective: which baker. 9. Adverb: why Kwame shot free throws. 10. Answers vary, such as "The troll under the bridge growled" (adjective: which troll) and "We waited under the bridge until the rain stopped" (adverb: where we waited).
 
-The app game for this lesson (about 8 minutes) runs the cover-up test on screen: before each tap, your child says which question the words answer.
+The app game for this lesson (about 7 minutes) runs the cover-up test on screen: before each tap, your child says which question the words answer.
 
 ## If your child needs more support
 

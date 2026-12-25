@@ -64,7 +64,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       { "type": "show", "say": "One page, set in metal letters. It takes hours to make ready. What happens to the cost of a copy after that?", "show": [{ "text": "1 copy" }, { "text": "10 copies" }, { "text": "1,000 copies" }] },
       {

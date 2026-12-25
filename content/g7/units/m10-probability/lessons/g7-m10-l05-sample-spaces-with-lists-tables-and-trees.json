@@ -74,7 +74,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 8,
     "screens": [
       {"type": "show", "say": "A compound event has two or more parts. Its sample space lists every outcome. Lists, tables and tree diagrams keep the outcomes organized so none is missed.", "show": [{"text": "Coin then spinner A, B, C: HA, HB, HC, TA, TB, TC"}, {"text": "Two cubes: a 6 by 6 table"}, {"text": "Three flips: a tree with 8 paths"}]},
       {

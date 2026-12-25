@@ -61,7 +61,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       { "type": "show", "say": "One bone, two bones, many bones, digits. Where have you seen that before?", "show": [{ "text": "your arm" }, { "text": "a wing" }, { "text": "a flipper" }] },
       {

@@ -109,7 +109,7 @@ Your child works the printed page and checks at least three answers by multiplyi
 
 **Answer key:** 1. −4 mm a day. 2. −8. 3. 8 lunches. 4. 0. 5. −15/4, which is −3 3/4 or −3.75: each cousin's share is −3.75 dollars. 6. (−2)/5 and 2/(−5). 7. Positive: 9/10. 8. Undefined: no number times 0 gives −7. 9. −84 ÷ 6 = −14, so 14 meters deeper each minute. 10. −52.50 ÷ (−7.50) = 7 payments (check: 7 × (−7.50) = −52.50).
 
-The game for this lesson in the app (about 8 minutes) uses the same fact families as the paper triangle. Before each answer, have your child say the multiplication that checks it.
+The game for this lesson in the app (about 8 minutes) asks for quotients and their signs. Before each answer, have your child say the multiplication that checks it.
 
 ## If your child needs more support
 

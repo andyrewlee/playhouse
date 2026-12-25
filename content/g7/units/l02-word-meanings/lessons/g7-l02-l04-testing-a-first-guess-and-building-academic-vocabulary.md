@@ -115,7 +115,7 @@ Do items 1 to 5 aloud. Your child writes items 6 to 10. Keep the passage out so 
 
 **Answer key:** 1. No. Crops withered because too little rain fell, so withered means dried up and shriveled. 2. The guess doesn't fit a field. Stubble there means the short, stiff stalks left after a crop is cut. Both are short, stiff bits left after cutting. 3. No. In math a factor is a number multiplied by another. Here a factor is one of the things that helps cause a result: the plowing, the drought, the wind. 4. Any four of: topsoil, erosion, conservation, contour plowing, shelterbelts, sustainable 5. many subjects: factor, consequence, severe, ultimately; mostly Earth science and farming: erosion, topsoil, drought, contour plowing 6. Any correct sentences, such as: Wind erosion carried away the topsoil. Conservation methods such as cover crops protected what was left. 7. Any correct use, such as: One consequence of staying up late was that I was tired at practice. 8. Any correct use, such as: The weather was a big factor in our decision to cancel the picnic. 9. Plowing along the curves of a slope lets each row catch rain and soil, which reduces erosion, so the land can be farmed for many years: sustainable farming. 10. Any complete row with a tested meaning, a family and an original sentence.
 
-In the app game (about 9 minutes), the testing screens work like Step 5: your child reads the sentence aloud with the first guess in place before choosing.
+In the app game (about 8 minutes), the testing screens work like Step 5: your child reads the sentence aloud with the first guess in place before choosing.
 
 ## If your child needs more support
 

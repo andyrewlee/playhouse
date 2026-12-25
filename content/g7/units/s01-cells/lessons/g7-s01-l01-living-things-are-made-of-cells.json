@@ -64,7 +64,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       { "type": "show", "say": "Every living thing anyone has checked is built from the same kind of part. Let's see what you remember.", "show": [{ "text": "onion" }, { "text": "you" }, { "text": "pond life" }] },
       {

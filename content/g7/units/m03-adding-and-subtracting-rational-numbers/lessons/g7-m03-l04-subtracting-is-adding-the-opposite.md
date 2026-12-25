@@ -112,7 +112,7 @@ On the printed page, your child rewrites each subtraction as adding the opposite
 
 **Answer key:** 1. 4 + (−9) = −5. 2. −6 + (−3) = −9. 3. 7 + 5 = 12. 4. −8 + 8 = 0. 5. −2 + 10 = 8 points. 6. 0 + (−15) = −15 °C. 7. −3.5 + (−1.25) = −4.75 meters. 8. 2/6 + (−5/6) = −3/6 = −1/2. 9. −2 1/2 + 4 = 1 1/2. 10. −6 − 9 = −6 + (−9) = −15 °C.
 
-The lessons app's game for this lesson (about 8 minutes) opens with the pattern from Step 2, so leave the pattern cards in a row on the table while your child plays.
+The lessons app's game for this lesson (about 9 minutes) asks your child to turn subtracting into adding the opposite. Leave the pattern cards from Step 2 in a row on the table while your child plays.
 
 ## If your child needs more support
 

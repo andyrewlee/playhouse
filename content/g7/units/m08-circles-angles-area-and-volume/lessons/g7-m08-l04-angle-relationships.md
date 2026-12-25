@@ -99,7 +99,7 @@ Your child works the printed page. For each problem they draw a quick sketch, or
 
 **Answer key:** 1. 53 degrees. 2. 68 degrees (the wall is a straight line, so 180 − 112). 3. 115, 65 and 115 degrees (the angle across is 65, the two next to it are 180 − 65). 4. 180 − 48 − 90 = 42 degrees. 5. 360 − 275 = 85 degrees. 6. 90 − 27 = 63 degrees. 7. 45 degrees each. 8. False: any two angles that add to 180 degrees are supplementary, even far apart. Adjacent supplementary angles make a straight line. 9. All four are 90 degrees. 10. Along a straight line, 50 + x + 60 = 180, so x is 70 degrees. Each of the three angles has a vertical angle across from it, so the six angles are 50, 70, 60, 50, 70 and 60 degrees, which add to 360.
 
-The app game (about 8 minutes) has a screen where your child sorts angle pairs into complementary, supplementary or neither. Keep the corner card nearby for "C for Corner, S for Straight".
+The app game (about 9 minutes) has a screen where your child sorts angle pairs into complementary, supplementary or neither. Keep the corner card nearby for "C for Corner, S for Straight".
 
 ## If your child needs more support
 

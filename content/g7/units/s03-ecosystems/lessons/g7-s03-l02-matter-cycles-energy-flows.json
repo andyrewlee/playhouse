@@ -61,7 +61,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       { "type": "show", "say": "Matter and energy both move through an ecosystem, but not in the same way.", "show": [{ "text": "matter goes around" }, { "text": "energy goes through" }] },
       {

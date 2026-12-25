@@ -96,7 +96,7 @@ Your child writes the formula, or the error and the actual value, before solving
 
 **Answer key:** 1. $20. 2. $60 interest, $560 balance. 3. $84 interest (1,200 × 0.035 × 2), $1,284 balance. 4. $872 (interest is 800 × 0.06 × 1.5 = $72). 5. 3 years. 6. 6% (48 ÷ 2 = 24 a year, and 24 ÷ 400 = 0.06). 7. 25% (10 ÷ 40). The error is compared with the true count, 40, not with the guess. 8. 5% (0.5 ÷ 10). 9. 20% (3 ÷ 15). 10. 4% (2 ÷ 50).
 
-In the lessons app (about 10 minutes), your child ranks bean-jar guesses from the smallest percent error to the largest, the same check they ran on their table guess.
+In the lessons app (about 9 minutes), your child ranks guesses from the smallest percent error to the largest, the same check they ran on their table guess.
 
 ## If your child needs more support
 

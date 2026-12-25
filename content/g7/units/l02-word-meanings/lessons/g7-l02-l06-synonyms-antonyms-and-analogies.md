@@ -86,7 +86,7 @@ Your child works the printed page.
 
 **Answer key:** 1. unsafe, after the word or; precarious means not safe, likely to fail or fall 2. perfectly clean and neat; the antonym clue unlike the cluttered garage 3. synonyms: rare, limited, in short supply; antonyms: plentiful, abundant 4. frigid, cool, lukewarm, warm, scorching 5. worker and product: an author writes a novel 6. exhausted (or worn out); degree 7. descend; antonyms 8. painter (or artist); tool and user 9. a strong, fast rush of water: a trickle is a small flow and a torrent a huge one, just as a whisper is soft and a shout is loud 10. Any analogy where one bridge sentence works for both pairs, such as: Chapter is to novel as scene is to play (part and whole).
 
-In the app game (about 9 minutes), your child says the bridge sentence or names the signal word before tapping, as at the table.
+In the app game (about 7 minutes), your child says the bridge sentence or names the signal word before tapping, as at the table.
 
 ## If your child needs more support
 

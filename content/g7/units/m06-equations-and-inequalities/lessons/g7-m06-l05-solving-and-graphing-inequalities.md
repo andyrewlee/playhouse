@@ -114,7 +114,7 @@ Your child works the printed page: solve in the work space, write the solution i
 
 **Answer key:** 1. 4x > 20, x > 5: more than 5 coins (open circle at 5, arrow right). 2. 5n < 20, n < 4 (open circle at 4, arrow left). 3. 1.5y ≥ 9, y ≥ 6: after 6 weeks or more (closed circle at 6, arrow right). 4. (1/4)k < 2, k < 8 (open circle at 8, arrow left). 5. −3m > 12, m < −4 (open circle at −4, arrow left). 6. −2p ≤ 14, p ≥ −7 (closed circle at −7, arrow right). 7. −4x > −12, x < 3 (open circle at 3, arrow left); in the story only 0, 1 or 2 lunches make sense. 8. −0.5w < −2, w > 4: after more than 4 hours (open circle at 4, arrow right). 9. Teddy is wrong: −6 × 0 + 1 = 1 and 1 < 19 is true, but 0 is not less than −3. Teddy forgot to reverse the sign: −6x < 18 gives x > −3. 10. Answers vary; for example −3x + 1 > −5, because −3x > −6 gives x < 2.
 
-The app game for this lesson (about 8 minutes) has your child place circles and arrows on a number line. Before each one, have them name a test value out loud, just like the numbers they called while walking the floor line.
+The app game for this lesson (about 8 minutes) has your child solve inequalities and choose the graph that fits. Before each answer, have them name a test value out loud, just like the numbers they called while walking the floor line.
 
 ## If your child needs more support
 

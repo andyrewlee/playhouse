@@ -74,7 +74,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 10,
     "screens": [
       {"type": "show", "say": "When every length is multiplied by a scale factor, the area is multiplied by the scale factor times itself. A 1 cm square on a plan at 1 cm represents 2 m stands for a 2 m by 2 m square: 4 square meters.", "show": [{"text": "lengths × 2"}, {"text": "area × 2 × 2 = area × 4"}]},
       {

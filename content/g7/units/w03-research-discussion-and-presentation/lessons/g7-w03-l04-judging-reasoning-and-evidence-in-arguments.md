@@ -125,7 +125,7 @@ Your child answers on the printed page, which has Mateo's essay. Read the speech
 7. 1% of 20,000,000 is 200,000 and 0.5% is 100,000, so 1.5% is 300,000 dollars, a small share. You might want to know what longer days cost, who pays for Friday child care, and what happened in other districts.
 8. Answers vary: the main claim, each reason with its evidence, judgments of relevance, sufficiency and soundness with "because", and any flaws named.
 
-The app game asks your child to sort reasons into sound and flawed, like the colored markers. When they choose, ask "What else could explain it?"
+The app game asks your child to name the flaw in weak arguments and pick the strongest evidence, like the colored markers. When they choose, ask "What else could explain it?"
 
 ## If your child needs more support
 

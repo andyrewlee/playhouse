@@ -127,7 +127,7 @@ Reread the article, with your child reading Solving the mystery and the first se
 9. Frankenstein: strong, stated outright: the writers were "stuck indoors while storms rolled over the lake," Byron "challenged his guests to write ghost stories," and Mary Godwin "began the story that became the novel Frankenstein." The bicycle: weak: "Some historians have suggested" a link, and it "is still debated, because no record shows that he ever said so."
 10. Answers vary. Look for three quotes, such as Humphreys's "old weather records," the ice "layers of ice with extra sulfur, laid down in the years just after 1815," and Pinatubo's haze that "cooled the planet by about half a degree Celsius," each followed by a sentence on what it adds.
 
-The app game for this lesson (about 8 minutes) works like the cups: your child picks the second quote that holds up a point, sorts claims by how well the article backs them and orders the chain of causes from eruption to frost.
+The app game for this lesson (about 8 minutes) works like the cups: your child picks the quote that adds the most to a point, sorts claims by how sure the article is and orders the chain of causes.
 
 ## If your child needs more support
 

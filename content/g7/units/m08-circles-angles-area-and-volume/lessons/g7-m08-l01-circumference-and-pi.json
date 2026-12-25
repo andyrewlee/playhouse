@@ -67,7 +67,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 8,
     "screens": [
       {"type": "show", "say": "For every circle, the distance around divided by the distance across is the same number, pi. It is about 3.14.", "show": [{"text": "circumference ÷ diameter = π ≈ 3.14"}, {"text": "C = π × d = 2 × π × r"}]},
       {

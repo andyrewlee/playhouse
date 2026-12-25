@@ -75,7 +75,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 8,
     "screens": [
       {"type": "show", "say": "Relative frequency is how many times an event happened divided by how many trials you did. With many trials, it settles close to the probability. A probability also predicts about how often an event will happen.", "show": [{"text": "12 heads in 30 flips: 12/30 = 0.4"}, {"text": "More trials: closer to 0.5"}, {"text": "600 rolls × 1/6 = about 100 of each face"}]},
       {

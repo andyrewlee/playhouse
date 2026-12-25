@@ -100,7 +100,7 @@ Your child works the printed page. For each equation they first say out loud whe
 
 **Answer key:** 1. 5x = 35, x = 7: a pack costs $7. 2. 3n = 27, n = 9. 3. 1.5y = 10.5, y = 7 rides. 4. (3/4)k = 9, k = 12. 5. −6m = 30, m = −5. 6. 0.2p = −1.6, p = −8. 7. (1/2)w = 2 3/4, w = 5 1/2 feet. 8. −(2/5)t = −10, t = 25. 9. 8 = −2x, x = −4 (check: 4 − 2 × (−4) = 4 + 8 = 12). 10. No. Dividing both sides by 2 divides every term, so it gives x + 3.5 = 9.5 and x = 6. Check: 2 × 6 + 7 = 19.
 
-The app game for this lesson (about 8 minutes) shows equations as envelopes and number machines, the same pictures as Day 1. Keep scrap paper next to the screen so each answer gets its substitution check before it's tapped.
+The app game for this lesson (about 8 minutes) has equations to solve and one worked solution with a mistake to find. Keep scrap paper next to the screen so each answer gets its substitution check before it's tapped.
 
 ## If your child needs more support
 

@@ -64,7 +64,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       { "type": "show", "say": "In the 1300s one network of roads and sea routes joined China to Italy. What do you think moved along it?", "show": [{ "text": "silk" }, { "text": "ideas" }, { "text": "disease" }] },
       {

@@ -144,7 +144,7 @@ Your child rereads the text on their own, including the table, graph and diagram
 9. (a) the table; (b) the graph; (c) the diagram with its words.
 10. Answers vary. For example: "The covered mug's line slopes down steadily, from 70°C to 38°C in an hour. It stays above the open mug's line the whole time; at 30 minutes it was 50°C, compared with 41°C."
 
-**On the screen:** The cocoa game has your child match sentences to table rows, identify lines on the graph, catch a misread number and pick which part of the bottle stops each kind of heat loss.
+**On the screen:** The cocoa game has your child match a sentence to the table, estimate between two readings, choose the form that answers a question fastest and match each part of the bottle with the heat loss it blocks.
 
 ## If your child needs more support
 

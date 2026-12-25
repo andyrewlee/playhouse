@@ -62,7 +62,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       { "type": "show", "say": "The same worker, with a better tool, makes twice as much in an hour. Where could the extra go?", "show": [{ "text": "lower prices" }, { "text": "higher pay" }, { "text": "profit" }] },
       {

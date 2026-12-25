@@ -92,7 +92,7 @@ Your child works the printed page and answers each "how likely" question with a 
 
 **Answer key:** 1. 0, impossible. 2. Very likely (close to certain). 3. Lena, because 3/5 = 0.6 and 0.6 is more than 0.55. 4. 0.25 and 25%. 5. Lemon is 1 (certain); cherry is 0 (impossible). 6. 1/10, 1/3, 45%, 0.7 (as decimals 0.1, about 0.33, 0.45, 0.7). 7. 0.2. 8. Red is 1/2, as likely as not; blue is 1/4, unlikely; not yellow is 3/4, likely. 9. No to both. A probability is never less than 0 and never more than 1, and 4/3 is more than 1. 10. Rain is likely, but not certain. There is still a 40% chance that it doesn't rain.
 
-The app game for this lesson (about 8 minutes) has your child sort and order chances like the sticky notes on the tape, so let them stand on the tape to check any they are unsure of.
+The app game for this lesson (about 7 minutes) has your child sort and order chances like the sticky notes on the tape, so let them stand on the tape to check any they are unsure of.
 
 ## If your child needs more support
 

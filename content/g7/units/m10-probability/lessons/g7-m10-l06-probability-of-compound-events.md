@@ -94,7 +94,7 @@ Your child works the printed page: for each problem they show the sample space (
 
 **Answer key:** 1. 1/4. 2. 2/4 = 1/2. 3. 3/8. 4. 7/8. 5. 4/36 = 1/9. 6. 5/36. 7. 6/36 = 1/6. 8. T2, T4, T6: 3/12 = 1/4. 9. (1, 4), (2, 3), (3, 2), (4, 1): 4/16 = 1/4. 10. The 11 sums are not equally likely; a sum of 7 can happen in 6 of the 36 equally likely ways, while a sum of 2 or 12 happens in only 1. The right probability is 6/36 = 1/6.
 
-The app game for this lesson (about 8 minutes) asks for two-cube and coin chances; your child can point to the colored boxes in the Day 1 table before answering each one.
+The app game for this lesson (about 9 minutes) asks for two-cube and coin chances; your child can point to the colored boxes in the Day 1 table before answering each one.
 
 ## If your child needs more support
 

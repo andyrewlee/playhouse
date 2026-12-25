@@ -64,7 +64,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       { "type": "show", "say": "These people wanted their countries to be free. They had no vote. What could they do?", "show": [{ "text": "march" }, { "text": "strike" }, { "text": "boycott" }] },
       {

@@ -132,7 +132,7 @@ Reread the article, with your child reading Food from chemicals and Rewriting th
 9. Wonder and surprise. Any three: "They found a garden"; "strangest of all"; "an oasis"; "even more dramatic"; "thrive"; "something far stranger"; "proof that life does not always need the sun."
 10. For example: "They did not expect to find animals, but they did." The author's short, matched sentences set up a twist: rocks are lifeless and expected, a garden is alive and surprising, so the tone is wonder.
 
-The app game for this lesson (about 8 minutes) mirrors the paper strips: your child works out a word from its clue, sorts words by kind and picks the word with the strongest feeling.
+The app game for this lesson (about 8 minutes) follows the paper strips: your child works out a word from its parts and clues, sorts words by kind and picks the rewrite that loses the surprise.
 
 ## If your child needs more support
 

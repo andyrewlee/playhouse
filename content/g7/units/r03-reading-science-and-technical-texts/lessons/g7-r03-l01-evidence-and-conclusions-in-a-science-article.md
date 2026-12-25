@@ -145,7 +145,7 @@ Your child rereads the article, reading Letting go and Why some autumns are brig
 9. Answers vary. Look for: chlorophyll makes leaves green and covers other pigments; longer nights stop chlorophyll, uncovering carotenoids; reds are made new from sugar; a cell layer cuts the leaf off to save water in winter; sunny days and cool nights make the brightest reds. No opinions or outside facts.
 10. Reads with help on no more than two or three words. Explains that a layer of cells forms where the stalk meets the twig, cuts off water and sugar, and the leaf falls, leaving a scar, which keeps the tree from losing water in winter; brown comes from tannins left behind.
 
-**On the screen:** The leaf game has your child prove claims, sort the article's statements from a reader's and order a leaf's fall changes. Afterward they fill in their first reading log row.
+**On the screen:** The leaf game has your child prove claims, sort what the article says from what it doesn't and order the story of a red leaf. Afterward they fill in their first reading log row.
 
 ## If your child needs more support
 

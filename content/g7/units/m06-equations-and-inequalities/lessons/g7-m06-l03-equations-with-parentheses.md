@@ -107,7 +107,7 @@ Your child works the printed page, choosing a method for each equation and writi
 
 **Answer key:** 1. x + 5 = 13, x = 8 (or 2x + 10 = 26, 2x = 16). 2. n − 3 = 7, n = 10: the regular price is $10. 3. y + 1.2 = 3.4, y = 2.2: $2.20 a bottle. 4. k − 6 = 12, k = 18. 5. m + 4 = −7, m = −11 (or −3m − 12 = 21, −3m = 33). 6. p + 7 = −3, p = −10. 7. w − 2 = 8, w = 10. 8. t − 5.5 = 6.5, t = 12. 9. 2(L + 4.5) = 37, L + 4.5 = 18.5, L = 14 cm. 10. 3(s + 1.75) = 27.75, s + 1.75 = 9.25, s = $7.50.
 
-The app game for this lesson (about 8 minutes) asks for the first step of each equation before the answer. Have your child say "divide" or "distribute" out loud before tapping, as on the folded sheet.
+The app game for this lesson (about 9 minutes) has equations to solve, and lines of work to judge. Have your child say "divide" or "distribute" out loud before they start each one, as on the folded sheet.
 
 ## If your child needs more support
 

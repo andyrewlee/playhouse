@@ -93,7 +93,7 @@ For every equation, your child writes what each letter stands for, then checks t
 
 **Answer key:** 1. c = 9t. 2. y = 3.5x. 3. y = 2.5x. 4. w = 45m; 270 words. 5. 42 miles. 6. 4.5 hours (54 ÷ 12). 7. 4.5 cups of flour; 4 cups of milk (6 ÷ 1.5). 8. y = 6x and y = x/3. 9. c = 3.4g; $40.80. 10. h = d ÷ 12, or h = (1/12)d.
 
-The app game (about 9 minutes) asks your child to pick and use equations. Keep the shop's price tags in view and ask "Which of our tags is this most like?" when a screen is tricky.
+The app game (about 8 minutes) asks your child to pick and use equations. Keep the shop's price tags in view and ask "Which of our tags is this most like?" when a screen is tricky.
 
 ## If your child needs more support
 

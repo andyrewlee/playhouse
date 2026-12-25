@@ -121,7 +121,7 @@ Your child writes on the printed page, with the source questions card nearby. It
 8. Trace it to the original credible source, such as the American Heart Association, and check that the number and date match.
 9. Answers vary: evidence that fits the reason, a named credible source, a check where possible and a sentence that explains the connection.
 
-**In the app:** This lesson's game asks your child to pick the more credible source, sort logical from faulty reasoning and choose the sentence that explains the evidence, the same calls as the trap cards and Marcus's chains. After a right answer, ask "Which trap was that one?"
+**In the app:** This lesson's game asks your child to pick the best source, name the trap in faulty reasoning and choose the sentence that explains the evidence, the same calls as the trap cards and Marcus's chains. After a right answer, ask "What would the trap be here?"
 
 ## If your child needs more support
 

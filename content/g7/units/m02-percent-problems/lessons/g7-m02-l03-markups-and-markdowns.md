@@ -90,7 +90,7 @@ Your child writes the multiplier for each change before solving. Money is rounde
 
 **Answer key:** 1. $27. 2. $21. 3. $68. 4. $108 (48 × 2.25). 5. $60 (42 ÷ 0.7). 6. $70 (91 ÷ 1.3). 7. $81 (120 × 0.75 = 90, then 90 × 0.9 = 81), which is 32.5% off ($39 ÷ $120). 8. $48 (50 × 1.2 = 60, then 60 × 0.8 = 48). The 20% markdown is taken of $60, so it takes off $12, more than the $10 the markup added. 9. $15 off is better by $1 (20% off is only $14 off, so $56 against $55). 10. $180 (160 × 1.5 = 240, then 240 × 0.75 = 180), which is $20 more than the store paid.
 
-In the lessons app (about 10 minutes), the last screen asks your child to put four deals on an $80 item in order from the lowest final price to the highest, the same comparing they did with the sale tags.
+In the lessons app (about 8 minutes), the last screen asks your child to put four deals on an $80 item in order from the lowest final price to the highest, the same comparing they did with the sale tags.
 
 ## If your child needs more support
 

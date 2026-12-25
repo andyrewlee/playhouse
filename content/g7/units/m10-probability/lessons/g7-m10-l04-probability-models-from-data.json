@@ -78,7 +78,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 8,
     "screens": [
       {"type": "show", "say": "A probability model from data gives each outcome its relative frequency. The probabilities add to 1. If the outcomes were equally likely, the counts would be close to equal.", "show": [{"text": "Cup in 50 tosses: side 31, up 7, down 12"}, {"text": "Model: side 0.62, up 0.14, down 0.24"}, {"text": "Total: 1"}]},
       {

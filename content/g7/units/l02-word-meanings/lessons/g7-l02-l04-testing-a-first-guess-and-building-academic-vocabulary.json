@@ -84,7 +84,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 8,
     "screens": [
       {"type": "show", "say": "A first guess is a hypothesis. Rate how sure you are, test it in the sentence and everywhere the word appears, check a reference, then decide.", "show": {"text": "1. Guess and rate how sure you are. 2. Test it in the sentence. 3. Test it everywhere the word appears. 4. Look it up. 5. Keep, adjust or replace it."}},
       {

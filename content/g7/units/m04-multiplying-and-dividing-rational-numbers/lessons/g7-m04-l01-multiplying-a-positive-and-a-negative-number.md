@@ -116,7 +116,7 @@ Your child works the printed page and may use the number line or the IOU slips.
 
 **Answer key:** 1. −10. 2. −21. 3. −4. 4. −13. 5. −5. 6. −13.5, so the card has 13.50 dollars less. 7. −6, so the pond is 6 inches lower. 8. 6 × (−4) = −24, a drop of 24 percentage points. 9. −8, because 7 × (−8) = −56. 10. 5 × (−2.4) = −12; the diver's position changed by −12 meters, so the diver is 12 meters deeper.
 
-The lesson's game in the app (about 8 minutes) has the same jumps on a number line. Before each answer, have your child call out "below zero", "above zero" or "zero".
+The lesson's game in the app (about 8 minutes) has products to find, compare and put in order. Before each answer, have your child call out "below zero", "above zero" or "zero".
 
 ## If your child needs more support
 

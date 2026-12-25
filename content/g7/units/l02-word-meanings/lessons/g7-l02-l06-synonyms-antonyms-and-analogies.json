@@ -84,7 +84,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       {"type": "show", "say": "Words are related: the same, the opposite, or stronger and weaker. For an analogy, make a bridge sentence for the first pair, then use it on the second.", "show": {"text": "Synonym: nearly the same. Antonym: opposite. Degree: stronger or weaker. Chilly is to frigid as warm is to scorching: each second word is a much stronger first word."}},
       {

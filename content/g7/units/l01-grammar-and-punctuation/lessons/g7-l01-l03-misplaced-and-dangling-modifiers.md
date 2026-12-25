@@ -86,7 +86,7 @@ Your child works the printed page, rewriting each sentence so it is clear, or an
 
 **Answer key:** 1. The museum guide with a flashlight told us about the mummy. 2. We bought my brother a puppy that we named Biscuit. 3. Rushing to catch the bus, I felt my backpack fall open (or As I rushed to catch the bus, my backpack fell open). 4. To earn a good grade, you need careful notes (or To earn a good grade, a student needs careful notes). 5. Grandpa admired the painting hanging on the wall. 6. The first says Ines came close to reading the book but didn't; the second says Ines read most of it. 7. The boy who was wearing a cape waved at the crowd. 8. After scoring the winning goal, Haruto was carried off the field by the crowd (or After Haruto scored the winning goal, the crowd carried the hero off the field). 9. Driving through Maine, I saw a moose (or While I was driving through Maine, I saw a moose). 10. Answers vary, such as "Covered in mud, Dad washed the dog" becoming "Dad washed the dog, which was covered in mud."
 
-The app game for this lesson (about 9 minutes) asks the same question as the scissors did: before each answer, your child says who or what the phrase describes.
+The app game for this lesson (about 6 minutes) asks the same question as the scissors did: before each answer, your child says who or what the phrase describes.
 
 ## If your child needs more support
 

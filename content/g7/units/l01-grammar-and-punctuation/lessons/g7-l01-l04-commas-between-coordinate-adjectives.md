@@ -86,7 +86,7 @@ Your child works the printed page. For 1 to 6, your child copies each phrase and
 
 **Answer key:** 1. a cold, rainy morning at the bus stop (a rainy, cold morning and a cold and rainy morning both sound right). 2. No comma (a stone large wall sounds wrong). 3. Bao's delicious, spicy noodle soup (no comma after the possessive; delicious and spicy flip). 4. No comma (no comma after a number, and tiny gray can't flip). 5. a bright, cheerful room for the new baby. 6. No comma (a leather expensive jacket sounds wrong). 7. Sione swam in the quiet, peaceful lake (no comma before the noun). 8. Our neighbor Elif has two curious cats (no comma after a number or before the noun). 9. Answers vary, such as "The fierce, howling wind knocked over our big blue trash can." 10. And already joins the adjectives, so a comma would do the same job twice; the comma only stands in for a missing and.
 
-The app game for this lesson (about 8 minutes) runs the same two tests: before each tap, your child says the flipped version or the and version aloud.
+The app game for this lesson (about 7 minutes) runs the same two tests: before each tap, your child says the flipped version or the and version aloud.
 
 ## If your child needs more support
 

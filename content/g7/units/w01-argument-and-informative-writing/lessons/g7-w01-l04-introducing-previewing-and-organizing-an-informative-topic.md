@@ -143,7 +143,7 @@ Your child writes on the printed page; the strategy cards can stay out. Item 9 n
 8. Answers vary, such as a short video of lava flowing in a section on how volcanoes erupt, because it shows how thick or runny lava moves.
 9. Answers vary: a hook, the topic, a preview that matches the headings in order, a strategy for each section and a graphic where it helps.
 
-**In the app:** The game has your child name each section's strategy and pick the preview that matches the headings, like the card sort and the preview lines on Day 1. After a right answer, ask "How do you know it's that strategy?"
+**In the app:** The game has your child name each section's strategy and pick the preview that matches the headings, like the card sort and the preview lines on Day 1. After a right answer, ask "How do you know?"
 
 ## If your child needs more support
 

@@ -131,7 +131,7 @@ Your child writes on the printed page, with the checklist card beside it. Item 9
 8. It insults readers who disagree, so they stop listening, and it makes neutral readers trust the writer less. It also replaces an answer with an attack, so the other side's point is never answered.
 9. Answers vary: both pieces formal from start to finish, a respectful answer to the other side and no opinion words in the informative piece.
 
-**In the app:** The game has your child sort formal sentences from slips, pick a respectful answer to the other side and find the one slip in a formal paragraph, the same moves as the envelopes and Step 5. After a right answer, ask "What would the casual version sound like?"
+**In the app:** The game has your child name the slip in each sentence, pick a fair answer to the other side and find the one slip in a formal paragraph, the same moves as the envelopes and Step 5. After a right answer, ask "What would the casual version sound like?"
 
 ## If your child needs more support
 

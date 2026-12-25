@@ -146,7 +146,7 @@ Your child answers on the printed page, which has the interview and the Pond Lev
 7. He says out loud that the pipes are new to him, and he changes from wanting no pond near his field to being willing to try one. He keeps his caution: he wants to see it work through a wet spring first.
 8. Answers vary: a main idea and detail per format, how each clarifies, follow-up questions, and the new fact acknowledged with a reason.
 
-The app game asks your child to pick the question that draws out elaboration and the response that changes a view for a good reason. When they pick, ask "How much did the evidence move you?"
+The app game asks your child to compare years in the table, pick the question that gets the most out of someone and weigh a surprising fact. When they pick, ask "How much did the evidence move you?"
 
 ## If your child needs more support
 

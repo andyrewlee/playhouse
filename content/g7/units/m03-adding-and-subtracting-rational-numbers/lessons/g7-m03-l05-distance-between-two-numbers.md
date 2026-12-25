@@ -115,7 +115,7 @@ On the printed page, your child writes each distance as the absolute value of a 
 
 **Answer key:** 1. |−3 − 8| = 11. 2. |−10 − (−4)| = |−6| = 6 degrees. 3. |6 − (−6)| = 12. 4. |−2.5 − 4| = |−6.5| = 6.5. 5. |−3/4 − 1/2| = |−5/4| = 5/4, or 1 1/4. 6. |7 − (−2)| = |9| = 9 and |−2 − 7| = |−9| = 9. 7. |19 − (−12)| = 31 degrees. 8. |9,000 − (−350)| = 9,350 meters. 9. |45 − (−4)| = 49 degrees. 10. 3.5 or −6.5.
 
-The lessons app's game for this lesson (about 8 minutes) has a sorting screen of pairs by distance. Leave the tape measure line out so your child can lay coins on any pair that feels close.
+The lessons app's game for this lesson (about 9 minutes) has a sorting screen of pairs by distance. Leave the tape measure line out so your child can lay coins on any pair that feels close.
 
 ## If your child needs more support
 

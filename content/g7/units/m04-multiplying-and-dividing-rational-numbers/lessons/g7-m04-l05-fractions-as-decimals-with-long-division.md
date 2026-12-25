@@ -108,7 +108,7 @@ Your child divides on the printed page, circles the remainders, and checks with 
 
 **Answer key:** 1. 0.125. 2. 0.35. 3. 0.444... (bar over the 4). 4. 0.8333... (bar over the 3 only). 5. −0.5625. 6. 0.2727... (bar over 27). 7. −1.2666... (bar over the 6 only). 8. 0.285714285714... (bar over 285714). 9. 12 digits at most: the only remainders that don't end the division are 1 to 12, so one must come back within 12 steps. (In fact 1/13 = 0.076923076923..., a block of 6.) 10. −2/3 = −0.666..., −5/8 = −0.625, −0.6; coldest to warmest: −2/3, −5/8, −0.6.
 
-The app's game for this lesson (about 8 minutes) asks for divisions like the ones on the plates. Keep grid paper next to your child for the screens that need one.
+The app's game for this lesson (about 9 minutes) asks for divisions like the ones on the plates. Keep grid paper next to your child for the screens that need one.
 
 ## If your child needs more support
 

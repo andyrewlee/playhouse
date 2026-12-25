@@ -77,7 +77,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 8,
     "screens": [
       {"type": "show", "say": "Some conditions give exactly one triangle, some give many, and some give none. A triangle's three angles always add to 180°.", "show": [{"text": "exactly one"}, {"text": "more than one"}, {"text": "none"}]},
       {

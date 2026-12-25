@@ -89,7 +89,7 @@ Your child works the printed page, which has the dictionary, glossary and thesau
 
 **Answer key:** 1. ri-FYOOZ, a verb: to say they will not do it 2. REF-yoos, trash or garbage 3. meaning 1, the Chemistry label 4. kuhm-POUND, a verb: made worse 5. en-TRANST (the verb's respelling with -ed): filled with wonder and delight 6. a crack in Earth's crust along which rock moves; no, a dictionary usually lists everyday meanings first; a glossary gives only the meaning that subject or book uses 7. indignant: angry at something unfair (no one was asked) 8. exasperated: bothered again and again 9. (a) a dictionary (b) the textbook's glossary (c) a thesaurus, then a dictionary to check 10. Any complete answer, with a sign such as a known publisher's name, example sentences and respellings, and no requests to download or pay.
 
-In the app game (about 8 minutes), your child says the part of speech and reads the matching respelling aloud before tapping, just like the clapping in Step 2.
+In the app game (about 7 minutes), your child says the part of speech and reads the matching respelling aloud before tapping, just like the clapping in Step 2.
 
 ## If your child needs more support
 

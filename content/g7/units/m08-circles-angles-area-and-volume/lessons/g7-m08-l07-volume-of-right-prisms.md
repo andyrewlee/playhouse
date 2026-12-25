@@ -107,7 +107,7 @@ Your child works the printed page. For each prism they sketch it, shade the base
 
 **Answer key:** 1. 8 × 5 × 3 = 120 cubic cm. 2. B = 1/2 × 5 × 8 = 20, so V = 240 cubic cm. 3. B = 1/2 × 10 × 6 = 30, so V = 210 cubic inches. 4. B = (4 + 10) ÷ 2 × 4 = 28, so V = 280 cubic meters. 5. B = 80 − 12 = 68, so V = 68 × 1 1/2 = 102 cubic feet. 6. 1.5 × 1.5 × 1.5 = 3.375 cubic meters. 7. V = 3 × 3/2 × 4/3 = 6 cubic feet, and 6 ÷ 1 1/2 = 4 bags. 8. B = 800 square cm, V = 800 × 150 = 120,000 cubic cm = 120 liters. 9. 360 ÷ 24 = 15 cm. 10. Volume 480 cubic inches; surface area 416 square inches. The tissue paper is a surface area question: the closed box's 416 minus the missing 120 lid, 296 square inches.
 
-The app game (about 9 minutes) finishes with a fill-or-cover sort, like Step 5. Ask your child to say "fill" or "cover" out loud for each job before dragging it.
+The app game (about 10 minutes) has a fill-or-cover sort, like Step 5. Ask your child to say "fill" or "cover" out loud for each job before dragging it.
 
 ## If your child needs more support
 

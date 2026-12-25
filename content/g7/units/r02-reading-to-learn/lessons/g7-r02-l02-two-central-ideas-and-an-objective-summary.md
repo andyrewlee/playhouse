@@ -123,7 +123,7 @@ Reread the article, with your child reading Parliament holds its nose and An une
 9. For example: "Plans to fix the sewers stalled for years, and Parliament passed a law after the smell reached its building."
 10. Answers vary. Look for both central ideas, the key events in order (the stink, the quick law, Bazalgette's sewers, the 1866 outbreak and the water conclusion), your child's own words, and no opinion words.
 
-The app game for this lesson (about 8 minutes) is the strings on a screen: your child picks the two central ideas, sorts details onto the idea they build and picks the summary sentence with no fingerprints.
+The app game for this lesson (about 9 minutes) is the strings on a screen: your child picks a central idea, sorts details onto the idea they build and says what a summary has left out.
 
 ## If your child needs more support
 

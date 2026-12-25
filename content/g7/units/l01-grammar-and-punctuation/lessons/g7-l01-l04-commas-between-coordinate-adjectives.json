@@ -79,7 +79,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       {"type": "show", "say": "Switch them or put and between them. If both still sound right, use a comma.", "show": {"text": "a fascinating, enjoyable movie (an enjoyable, fascinating movie; a fascinating and enjoyable movie). An old green shirt: no comma."}},
       {

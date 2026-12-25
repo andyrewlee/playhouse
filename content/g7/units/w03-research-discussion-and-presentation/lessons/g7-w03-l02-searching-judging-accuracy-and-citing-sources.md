@@ -141,7 +141,7 @@ Your child answers on the printed page, which repeats the four sources. Items 7 
 7. Answers vary: a stronger search with names, places, dates or a quoted phrase, and a reason tied to the results (more expert sources, fewer shops or ads).
 8. Answers vary: reasons for each credibility judgment, two facts checked in a second source, one consistent MLA pattern in alphabetical order, and in-text citations after borrowed facts.
 
-The app game asks your child to stamp facts and spot patchwriting the way they did with the sticky notes. When they choose, ask "Where would you check that?"
+The app game asks your child to stamp facts and tell an honest paraphrase from plagiarism, the way they did with the sticky notes. When they choose, ask "Where would you check that?"
 
 ## If your child needs more support
 

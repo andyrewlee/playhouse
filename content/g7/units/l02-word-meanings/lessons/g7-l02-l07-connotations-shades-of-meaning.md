@@ -85,7 +85,7 @@ Your child works the printed page.
 
 **Answer key:** 1. having little fat or weight; slender, thin, skinny, scrawny 2. confident, which is positive; cocky means too sure of yourself in an annoying way 3. eccentric is unusual in an interesting, often likable way; bizarre is very strange in an unsettling way 4. youthful (or playful) 5. (a) positive: she has big goals (b) negative: more than they could manage 6. yes, both mean low in price; affordable says smart buy, cheap says poorly made 7. interrogated 8. Any honest, kind version, such as: "Your speech had a strong topic. A story or two might hold the audience's attention better." 9. Writer A: unique, collection, antique; B makes it sound cluttered and strange with crammed, bizarre, pile and old. 10. Any word with a sensible plain word and feeling, such as: luxurious (comfortable; rich and special).
 
-In the app game (about 9 minutes), your child says the plain word underneath each choice before tapping, like the notes under the town meeting reports.
+In the app game (about 7 minutes), your child says the plain word underneath each choice before tapping, like the notes under the town meeting reports.
 
 ## If your child needs more support
 

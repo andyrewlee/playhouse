@@ -62,7 +62,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       { "type": "show", "say": "One country set the tax on cloth at both ends of the trip. Whose cloth do you think won?", "show": [{ "text": "Indian cloth into Britain: a high tax" }, { "text": "British cloth into India: a low tax" }] },
       {

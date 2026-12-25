@@ -75,7 +75,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 10,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "Plan first, then solve. A diver at negative 12.5 meters goes down 0.75 meters a second for 8 seconds, and ends at negative 18.5 meters.", "show": [{"text": "−12.5 + 8(−0.75)"}, {"text": "= −12.5 + (−6)"}, {"text": "= −18.5"}]},
       {

@@ -76,8 +76,8 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
-    "parentIntro": "Do the yeast experiment from lab card 1 first. Your child puts the setup steps in order, spots vague instructions, predicts what a changed step does and works out a heart rate the way lab card 2 says.",
+    "screenMin": 8,
+    "parentIntro": "Do the yeast experiment from lab card 1 first.",
     "screens": [
       {
         "type": "show",

@@ -63,7 +63,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       { "type": "show", "say": "A cell is like a tiny workshop. Every part depends on the others.", "show": [{ "text": "recipe" }, { "text": "energy" }, { "text": "builder" }, { "text": "door" }] },
       {

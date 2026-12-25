@@ -74,7 +74,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 10,
     "screens": [
       {"type": "show", "say": "To compare two populations: take a random sample from each, choose measures that fit the data, compare the gap between the centers with the spread, and say what you found with words like 'tend to'.", "show": [{"text": "1. Random sample from each population"}, {"text": "2. Center and spread of each"}, {"text": "3. Gap compared with spread"}, {"text": "4. A careful conclusion"}]},
       {

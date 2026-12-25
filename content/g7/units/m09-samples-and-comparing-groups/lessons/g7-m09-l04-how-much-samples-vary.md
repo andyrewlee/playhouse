@@ -107,7 +107,7 @@ Your child works the printed page. Problems 1 and 6 have number lines for dot pl
 
 **Answer key:** 1. The dots run from 20 to 40, piling up at 30 (median 30, mean 300 ÷ 10 = 30). A good estimate is about 30%. The range of the estimates is 40 - 20 = 20 points. 2. 30% of 800 = 240 students. 3. Samples of 4: range 5.75 - 2.75 = 3 letters. Samples of 12: range 5.17 - 3.92 = 1.25 letters. The samples of 12 give more trustworthy estimates: they stay much closer together and closer to 4.5. 4. One small sample can be far off by chance; samples of 10 from a bag that is only 25% white came out as high as 50%. He should take more samples or a bigger one before deciding. 5. The sample of 100, because bigger random samples vary less, so one sample of 100 is likely to be closer to the truth. 6. About 50% (the mean is 400 ÷ 8 = 50, and so is the median). No: the samples range from 44% to 56%, on both sides of 50%, so it is too close to call. 7. 5, 25, 100, 1,000. 8. The counts total 56, so the mean is 7 blue out of 20, or 35%. About 35% of 60 = 21 blue marbles. 9. Within 5 points (20% to 30%): 8 of the 10. Within 10 points (15% to 35%): all 10. 10. In a sample of 40, swapping one dark bean for a white one changes the percent by only 2.5 points (1 ÷ 40), compared with 5 points in a sample of 20, so luck pushes the estimate around less.
 
-The app game for this lesson reads the same kind of dot plot as Step 3 and asks which sample size wobbles less; play it after the page (about 8 minutes).
+The app game for this lesson (about 10 minutes) reads the results of many samples and asks which sample size wobbles less; play it after the page.
 
 ## If your child needs more support
 

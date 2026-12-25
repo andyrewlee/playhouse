@@ -111,7 +111,7 @@ Your child estimates first on the printed page, then finds each sum. For the sto
 
 **Answer key:** 1. 2.5. 2. −3.5. 3. −0.75 + (−1.25) = −2 °C. 4. 1/4. 5. −5/6 (−4/6 + (−1/6)). 6. −2 1/4 (3.25 + (−5.5) = −2.25). 7. 0. 8. −42.5 + 18.25 = −24.25 meters: still 24.25 meters below the surface. 9. −12.80 + 30 = 17.20 dollars: the debt is paid and 17.20 dollars is left. 10. −3/8 + 5/8 = 2/8 = 1/4 inch: the pond is 1/4 inch higher than it started.
 
-The lessons app's game for this lesson (about 8 minutes) mixes fractions with different denominators. Keep paper beside it so your child can rewrite both fractions with the same size step before choosing.
+The lessons app's game for this lesson (about 7 minutes) mixes fractions, decimals and money. Keep paper beside it so your child can rewrite numbers in the same form before choosing.
 
 ## If your child needs more support
 

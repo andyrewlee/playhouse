@@ -63,7 +63,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       { "type": "show", "say": "Take away one piece of an ecosystem, and the change can travel a long way.", "show": [{ "text": "otter" }, { "text": "urchin" }, { "text": "kelp" }, { "text": "fish" }] },
       {

@@ -100,7 +100,7 @@ Your child works the printed page. Before each problem they say an estimate out 
 
 **Answer key:** 1. 0.375 and 37.5%. 2. 25% is 1/4, and 1/4 of $32 is $8, so $24. 3. 5% of $16.80 is $0.84, so $17.64. 4. 8 1/4 ÷ 3 = 33/4 × 1/3 = 11/4 = 2 3/4 feet. 5. −3.5 + 18.75 = 15.25, so 15 1/4 °F. 6. (52 − 14 1/2) ÷ 2 = 37 1/2 ÷ 2 = 18 3/4 inches. 7. 2/3 of 12.6 is 8.4, and −12.6 + 8.4 = −4.2 meters. 8. 8% of $35 is $2.80, so $37.80 a month, and 6 × 37.80 = $226.80. 9. Yes. 12.5% is the same as 1/8, and 1/8 of $96 is $12, so $12 + $12 = $24. 10. 4 batches use 9 cups, so 4 full batches with 1 cup left over.
 
-The app game for this lesson (about 8 minutes) is a string of shop and weather stories like the frame sale. Keep the rule from Day 1: no tapping an answer until the estimate has been said out loud.
+The app game for this lesson (about 8 minutes) is a string of stories like the frame sale: prices, shelves and a diver. Keep the rule from Day 1: no tapping an answer until the estimate has been said out loud.
 
 ## If your child needs more support
 

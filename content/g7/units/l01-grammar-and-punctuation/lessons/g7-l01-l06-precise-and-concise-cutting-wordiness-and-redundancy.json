@@ -82,7 +82,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       {"type": "show", "say": "Concise means no wasted words. Precise means the exact word.", "show": {"text": "Wordy: Due to the fact that it was raining outside, we made the decision to return back home. Concise: Because it was raining, we decided to go home."}},
       {

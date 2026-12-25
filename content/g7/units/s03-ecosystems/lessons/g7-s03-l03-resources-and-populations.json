@@ -62,7 +62,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       { "type": "show", "say": "What decides how many animals can live in a place? Let's think it through.", "show": [{ "text": "food" }, { "text": "water" }, { "text": "space" }] },
       {

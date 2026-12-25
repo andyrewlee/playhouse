@@ -77,7 +77,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       {"type": "show", "say": "Greek and Latin parts give a strong first guess. Find the root, add the prefix and suffix, then test the meaning in the sentence.", "show": {"text": "bell = war. vert or vers = turn. ject = throw. path = feeling. ante- = before. anti- = against. -cracy = rule by."}},
       {

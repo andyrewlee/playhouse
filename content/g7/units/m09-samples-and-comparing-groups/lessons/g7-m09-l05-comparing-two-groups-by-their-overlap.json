@@ -76,7 +76,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 10,
     "screens": [
       {"type": "show", "say": "To compare two groups, find the gap between their means and see how many MADs fit in it. About 1 MAD or less: lots of overlap. About 2 MADs: a noticeable separation. 3 or more: the groups barely overlap.", "show": [{"text": "Gap between means ÷ MAD"}, {"text": "1 MAD or less: lots of overlap"}, {"text": "About 2 MADs: noticeable"}, {"text": "3 or more: barely overlap"}]},
       {

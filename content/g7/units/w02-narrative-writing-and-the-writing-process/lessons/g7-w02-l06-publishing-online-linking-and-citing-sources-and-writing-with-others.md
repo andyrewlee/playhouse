@@ -90,7 +90,7 @@ Day 2 finishes publishing. Read items 1 to 5 aloud or copy them onto paper first
 7. Answers vary. Look for a title, a first name only, page numbers, and an author's note that says what is real, with a descriptive link and a complete citation.
 8. Answers vary. Look for nothing private left in, sharing through a grown-up, and two real questions for the reader.
 
-**In the app:** The game (about 8 minutes) has your child pick the most reliable source, order a citation's parts and decide what to do about a stranger's link, the same calls they made at the computer on Day 1.
+**In the app:** The game (about 7 minutes) has your child pick the best source, find what a citation is missing and choose the right tool for writing with a cousin, the same calls they made at the computer on Day 1.
 
 ## If your child needs more support
 

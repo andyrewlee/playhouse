@@ -111,7 +111,7 @@ Your child works the printed page. Every sample is random unless the problem say
 
 **Answer key:** 1. 12 ÷ 50 = 24%; 24% of 900 = 216. "Based on a random sample of 50 students, about 216 of the 900 students (about 24%) play an instrument." 2. 33 ÷ 60 = 55%; 55% of 1,200 = 660 voters (or 1,200 ÷ 60 = 20, and 33 × 20 = 660). 3. The total is 40 letters, so the mean is 40 ÷ 8 = 5; about 5 letters. 4. 750 ÷ 25 = 30 members. 5. 2 ÷ 40 = 5%; 5% of 600 = 30 phones (or 600 ÷ 40 = 15, and 2 × 15 = 30). 6. The total is 1,200 apples, so the mean is 1,200 ÷ 6 = 200 apples per tree; the orchard has about 200 × 300 = 60,000 apples. 7. For example: "Based on a random sample of 40 students, about 182 of Ridge's 520 students walk to school." 8. The sample isn't random: people at a gym exercise more than most adults, so 80% is almost surely too high for the town, even though 80% of 10,000 is 8,000. 9. The mean is 150 ÷ 5 = 30 grams, so the 48 bags weigh about 30 × 48 = 1,440 grams. 10. First sample: 14 × 13 = 182 students. Second: 11 × 13 = 143 students. They differ because random samples vary: a different 40 students means slightly different answers. Together: 25 of 80 walk, which is 31.25%, and 31.25% of 520 is 162.5, so about 160 students.
 
-The app game for this lesson asks for the same two kinds of estimate as Steps 3 and 4, a total from a mean and a count from a percent; play it after the page (about 8 minutes).
+The app game for this lesson asks for the same two kinds of estimate as Steps 3 and 4, a total from a mean and a count from a percent; play it after the page (about 10 minutes).
 
 ## If your child needs more support
 

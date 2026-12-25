@@ -140,7 +140,7 @@ Reread the story together; your child reads from "He looked. The mainland was go
 9. At the start he thinks the tide schedule is "ridiculous" and says "Roads don't have schedules." At the end he copies the tide times "right under his friends' phone numbers" and asks Junie "what else the island would tell him."
 10. Answers vary. A strong answer shows all three links with evidence: the setting shapes the characters (Aunt Ro's exact times, Junie's knowledge of the bell buoy and mussels); setting and character choices drive the plot (the fog and tide plus Eli forgetting the time cause the danger, and Junie's island knowledge gets them back); and the plot changes the characters (Eli copies the tide times, Junie talks).
 
-**In the app:** The game takes the baking-sheet walk onto the screen: your child sorts events caused by the place from events caused by a choice, explains why the phone fails and picks the details that show how the trip changed Eli.
+**In the app:** The game takes the baking-sheet walk onto the screen: your child sorts events caused by the place from events caused by a choice, says what would be lost without the fog and matches each person with the detail that shows a change.
 
 ## If your child needs more support
 
