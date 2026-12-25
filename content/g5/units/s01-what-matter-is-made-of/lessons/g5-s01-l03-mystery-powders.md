@@ -24,7 +24,7 @@ About 10 minutes, before your child sees anything.
 
 - 4 small cups with 3 tablespoons each of salt, white granulated sugar, baking soda and cornstarch, with labels.
 - 2 more cups marked X and Y. Put salt in X and cornstarch in Y, and write the answer down where your child won't see it.
-- Vinegar, water, measuring spoons, 8 small clear cups or a muffin tin, and a dark plate.
+- Vinegar, water, measuring spoons, 8 small clear cups or a muffin tin, and a dark plate. Rinse and dry the cups between tests, because you'll use some of them again.
 - A magnifying glass, or a phone camera zoomed in.
 - Rule for today: **nobody tastes anything**, even though all of it comes from the kitchen. A scientist with a mystery powder never does.
 

@@ -170,12 +170,12 @@
         "say": "Robert Brown saw specks in still water jiggle. What was moving them?",
         "options": [
           { "text": "They were alive" },
-          { "text": "The table was shaking" },
+          { "text": "Someone had stirred the water" },
           { "text": "Water particles were bumping them" }
         ],
         "answer": 2,
         "hints": [
-          "Dust that was never alive jiggled too. What does that rule out?",
+          "The water was still, and dust that was never alive jiggled too. What does that rule out?",
           "What was all around the specks, always moving, too small for him to see?"
         ]
       },
@@ -185,7 +185,7 @@
         "options": [
           { "text": "Popcorn particles spread through the air to your nose" },
           { "text": "The smell is only in your mind" },
-          { "text": "Your nose reached out for the smell" }
+          { "text": "Only the heat of the popcorn traveled, not any popcorn" }
         ],
         "answer": 0,
         "hints": ["What has to touch the inside of your nose?", "Tiny bits leave the popcorn and mix with the air."]

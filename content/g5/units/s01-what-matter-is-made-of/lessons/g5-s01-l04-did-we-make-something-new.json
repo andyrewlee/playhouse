@@ -143,7 +143,7 @@
         "type": "choose",
         "say": "Which is the strongest sign that a new substance was made?",
         "options": [
-          { "text": "It looks wet" },
+          { "text": "It made some bubbles" },
           { "text": "It acts differently in a test than it did before" },
           { "text": "It was stirred for a long time" }
         ],
@@ -167,7 +167,7 @@
       {
         "type": "choose",
         "say": "What joins with iron to make rust?",
-        "options": [{"text": "dirt"}, {"text": "paint"}, {"text": "oxygen from the air"}],
+        "options": [{"text": "dirt"}, {"text": "nothing, the iron goes bad by itself"}, {"text": "oxygen from the air"}],
         "answer": 2,
         "hints": [
           "What does the metal touch all day long, even when it's clean?",
@@ -180,7 +180,7 @@
         "options": [
           { "text": "It stays the same" },
           { "text": "It gets lighter, because gas weighs nothing" },
-          { "text": "It doubles" }
+          { "text": "It gets heavier, because the bag puffed up" }
         ],
         "answer": 0,
         "hints": ["Did anything get out of the bag?", "The particles joined up in new ways, but they are all still inside."]

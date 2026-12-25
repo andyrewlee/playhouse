@@ -146,7 +146,7 @@
       {
         "type": "choose",
         "say": "You want to know which dissolves more, salt or sugar. What must be the same?",
-        "options": [{"text": "the amount of water"}, {"text": "the color of the cups"}, {"text": "nothing"}],
+        "options": [{"text": "the amount of water"}, {"text": "the color of the cups"}, {"text": "the amount that dissolves"}],
         "answer": 0,
         "hints": ["What if one cup had a gallon of water?", "More water takes in more powder, so the water has to match."]
       },
@@ -155,7 +155,7 @@
         "say": "How could you tell gold from fool's gold?",
         "options": [
           { "text": "See which is shinier" },
-          { "text": "See which is bigger" },
+          { "text": "Weigh them: the heavier one is gold" },
           { "text": "Tap it: gold flattens and fool's gold shatters" }
         ],
         "answer": 2,

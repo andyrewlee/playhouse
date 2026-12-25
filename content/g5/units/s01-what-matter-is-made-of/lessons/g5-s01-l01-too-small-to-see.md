@@ -26,6 +26,7 @@ About 5 minutes.
 - Food coloring (blue or red shows best) and a teaspoon.
 - A short clear glass, a tissue, and a bowl of water deep enough to cover the glass.
 - Paper and a pencil.
+- For Day 2: a big light ball or a crumpled paper bag, and some marbles or small balls of foil.
 
 ## Questions to ask
 
