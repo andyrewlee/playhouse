@@ -102,12 +102,12 @@
       {"type": "listen", "say": "Say it with me: first, last.", "word": "first, last"},
       {
         "type": "order",
-        "say": "Line up the parade again. Duck first, then Pig, then Goat. Cow last.",
+        "say": "Line up the parade again. Who walked first, who came next, and who walked last?",
         "items": [
-          {"picture": "duck", "text": "first"},
-          {"picture": "pig", "text": "next"},
-          {"picture": "goat", "text": "next"},
-          {"picture": "cow", "text": "last"}
+          {"picture": "duck"},
+          {"picture": "pig"},
+          {"picture": "goat"},
+          {"picture": "cow"}
         ]
       },
       {

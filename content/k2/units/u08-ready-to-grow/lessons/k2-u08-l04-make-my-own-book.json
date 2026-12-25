@@ -96,7 +96,7 @@
       },
       {
         "type": "order",
-        "say": "Put Pip's pages in order: baby, now, next.",
+        "say": "Put Pip's pages in order. Which page came first, next and last?",
         "items": [
           {"picture": "baby", "text": "When I was a baby"},
           {"picture": "bike", "text": "Now I can ride a bike"},

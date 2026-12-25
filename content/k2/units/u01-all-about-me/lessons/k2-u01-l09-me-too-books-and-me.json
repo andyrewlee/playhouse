@@ -120,7 +120,7 @@
       },
       {
         "type": "choose",
-        "say": "Kit had an umbrella. Who liked to get wet?",
+        "say": "Kit had an umbrella. Who did not want an umbrella?",
         "options": [{"picture": "kid"}, {"picture": "duck"}],
         "answer": 1
       },

@@ -174,7 +174,7 @@
       {"type": "show", "say": "The pattern is sun, sun, cloud, sun, sun, cloud.", "show": [{"picture": "sun"}, {"picture": "sun"}, {"picture": "cloud"}, {"picture": "sun"}, {"picture": "sun"}, {"picture": "cloud"}]},
       {
         "type": "order",
-        "say": "Build the part that repeats, in order.",
+        "say": "Sun, sun, cloud, sun, sun, cloud. Build the part that repeats, in order.",
         "items": [
           {"picture": "sun", "text": "sun"},
           {"picture": "sun", "text": "sun"},

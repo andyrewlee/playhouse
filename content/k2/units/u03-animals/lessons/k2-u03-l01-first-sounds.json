@@ -122,7 +122,7 @@
         "options": [{"picture": "moon"}, {"picture": "cat"}, {"picture": "mouse"}],
         "answer": [0, 2]
       },
-      {"type": "show", "say": "Help the animals into the zoo!", "show": [{"picture": "lion"}, {"picture": "elephant"}, {"picture": "monkey"}]},
+      {"type": "show", "say": "Here come some animals! Say each name. Listen for its first sound.", "show": [{"picture": "lion"}, {"picture": "elephant"}, {"picture": "monkey"}]},
       {
         "type": "sort",
         "say": "Put each one by the letter for its first sound.",

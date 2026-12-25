@@ -130,7 +130,7 @@
       },
       {
         "type": "pattern",
-        "say": "Blue square, blue square, yellow triangle. What comes next?",
+        "say": "Blue square, blue square, yellow triangle, blue square, blue square. What comes next?",
         "sequence": ["square-blue", "square-blue", "triangle-yellow", "square-blue", "square-blue"],
         "options": ["triangle-yellow", "square-blue"],
         "answer": 0

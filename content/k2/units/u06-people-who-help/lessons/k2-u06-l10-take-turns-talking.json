@@ -136,14 +136,14 @@
       },
       {
         "type": "choose",
-        "say": "Teddy talks and talks and never gives anyone a turn. Is Teddy right? Thumbs up for yes, stop sign for no.",
+        "say": "Teddy talks and talks and never gives anyone a turn. Is Teddy right? Thumbs up for yes, red circle for no.",
         "hints": ["Does anyone else get to talk when Teddy never stops?"],
         "options": [{"picture": "thumbs-up"}, {"picture": "no-sign"}],
         "answer": 1
       },
       {
         "type": "sort",
-        "say": "Good listening goes with the thumbs up. Not good listening goes with the stop sign.",
+        "say": "Good listening goes with the thumbs up. Not good listening goes with the red circle.",
         "hints": ["Does this help you hear your friend, or make it hard?"],
         "bins": [{"picture": "thumbs-up"}, {"picture": "no-sign"}],
         "items": [

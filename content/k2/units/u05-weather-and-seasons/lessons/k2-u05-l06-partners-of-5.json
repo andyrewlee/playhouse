@@ -109,7 +109,7 @@
       },
       {
         "type": "choose",
-        "say": "These 3 dots are red. How many yellow dots make 5?",
+        "say": "Here are 3 dots. How many more make 5?",
         "look": {"dots": 3},
         "options": [{"numeral": "2"}, {"numeral": "4"}],
         "answer": 0
@@ -127,7 +127,7 @@
       },
       {
         "type": "choose",
-        "say": "All 5 dots are red. How many are yellow?",
+        "say": "Here are 5 dots. How many more make 5?",
         "look": {"dots": 5},
         "options": [{"numeral": "5"}, {"numeral": "1"}, {"numeral": "0"}],
         "answer": 2

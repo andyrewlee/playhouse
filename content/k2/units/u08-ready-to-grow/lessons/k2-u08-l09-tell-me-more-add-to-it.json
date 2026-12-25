@@ -100,7 +100,7 @@
       },
       {
         "type": "order",
-        "say": "Show how Pip's picture grew. First the house, then the cat, then the sun.",
+        "say": "Show how Pip's picture grew. What did Pip draw first, next and last?",
         "items": [
           {"picture": "house", "text": "a house"},
           {"picture": "cat", "text": "a cat"},

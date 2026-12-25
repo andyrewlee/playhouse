@@ -75,7 +75,7 @@
       },
       {
         "type": "sort",
-        "say": "Which animals live in the water? Which live on land?",
+        "say": "Animals that live in the water go with the water. Animals that live on land go with the tree.",
         "hints": ["Can this animal swim all day, or does it walk?"],
         "bins": [{"picture": "water"}, {"picture": "tree"}],
         "items": [
