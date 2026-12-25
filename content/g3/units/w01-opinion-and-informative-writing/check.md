@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 6, over four sittings of about 30 minutes each: items 1 to 4, then items 5 to 8, and the last two for one new piece of writing. Writing whole pieces is tiring, so never ask for two on one day.
+Do the check after lesson 6, over four sittings of about 30 minutes each: items 1 to 4, then items 5 to 8, and the last two for one new piece of writing. Writing whole pieces is tiring, so never ask for two on one day. Items 1 and 2 alone can take a slow writer half an hour: stop there, and do 3 and 4 the next day.
 
 - **Count what your child has already written.** Items 9 and 11 ask for a whole opinion piece, and items 10 and 12 for a whole informative piece. Look in the writing folder first. If your child wrote one of these in the unit mostly on their own, with a hint or two at most, score those items from it and don't ask for it again. Use the last two sittings for the kind you can't judge from the folder. If you need both, do the second a step a day in the daily writing time. M1 and M2 are extra: leave them out if your child has had enough.
 - **Before you start:** have lined paper, a pencil, index cards, colored pencils, a book your child has read, and the model pieces from lessons 2 and 5 (Pip Is the Real Hero and Frogs: Two Lives in One) ready. Read the items below yourself.

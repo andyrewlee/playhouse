@@ -25,8 +25,8 @@ You'll see this happen live on Day 1, perhaps with some huffing. Don't smooth it
 About 10 minutes.
 
 - A paper cup or a small ball.
-- A rubber band, or a ring cut from a paper plate.
-- 4 pieces of string, each as long as your arm. Tie them evenly around the band or ring.
+- A rubber band that fits snugly around the cup. It has to stretch, so a paper ring won't do.
+- 4 pieces of string, each as long as your arm. Tie them evenly around the band.
 - Paper towels, toilet paper or long grass for the rope test. A few sheets are enough.
 - Paper, a pencil and 20 small blocks, cards or cups for a tower.
 - At least two people. More is better. Invite a neighbor or a cousin if you can.

@@ -67,7 +67,7 @@ About 8 minutes.
 
 **Say:** "How would you feel on this day if that had just happened to you?"
 
-**Your child:** Can work it out with a few hints. The first and third are the English, and the second and fourth are the Wampanoag. Say it plainly: "Newcomers' ships had brought sicknesses. Whole towns were gone." 
+**Your child:** Can work it out with a few hints. The first and third are the English, and the second and fourth are the Wampanoag, whose strong neighbor was the Narragansett nation. If they say the English needed allies too, they're right. Say it plainly: "Newcomers' ships had brought sicknesses. Whole towns were gone." 
 
 ### Step 5. Record: a box for each (5 min)
 

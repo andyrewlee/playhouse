@@ -111,7 +111,7 @@ Maya let out her breath in a long whoosh. Her worried knot floated away like a b
 
 ## Day 2: Practice
 
-Your child works the printed page and circles the tool for 1 to 3. Read any item aloud, and keep the tool cards on the table.
+Your child works the printed page and circles the tool for 1 to 3. Read any item aloud, and keep the tool cards on the table. Item 8 is the whole story: give it a day or two of its own if your child writes slowly.
 
 1. Dialogue, action, thought or feeling? "Jamal kicked a pebble all the way home from the bus stop."
 2. Dialogue, action, thought or feeling? "'I'll race you to the swings!' Mei shouted."

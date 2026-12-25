@@ -39,7 +39,7 @@ About 8 minutes.
 
 ### Step 1. Hook: one push (5 min)
 
-**Do:** Your child stands the dominoes in a line that splits into two. Push the first one.
+**Do:** Your child stands the dominoes in a line that splits into two. (At the split, stand two side by side, so that one falls against both.) Push the first one.
 
 **Say:** "I only touched one. Why did *that* one fall, way over there?"
 

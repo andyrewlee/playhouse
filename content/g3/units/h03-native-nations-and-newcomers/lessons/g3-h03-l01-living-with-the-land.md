@@ -65,7 +65,7 @@ About 10 minutes, some of it outdoors.
 
 **Do:** Write these on slips: *lighting a careful fire to grow better shoots*; *storing dried corn in a deep pit for winter*; *building a round house covered with earth to keep out the cold wind*; *moving to the river when the salmon come*; *planting a garden*; *building a dam*. Your child puts each under *We change the place* or *We change what we do*.
 
-**Say:** "Which ones could go in both? Convince me."
+**Say:** "Changing what we do to fit a place is called *adapting*. Which ones could go in both? Convince me."
 
 **Your child:** Usually argues about the earth house, and they're right to. It changes a bit of land, and it's also a way to live with the cold. A slip on the line with a good reason is a fine answer.
 

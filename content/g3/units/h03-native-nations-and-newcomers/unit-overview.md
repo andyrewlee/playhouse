@@ -6,7 +6,7 @@ What happened when two worlds met? The first thing to know is that there weren't
 
 Your child starts on a hillside in California, where Karuk and Yurok people light careful fires, now as in the past. Next they trace shells and copper across the continent and visit the busy river towns of the Mandan and Hidatsa. Then they read an English letter about a harvest in 1621, and learn what the Wampanoag had been through before that day. Last, they follow what came afterward: horses, sickness, lost land, and nations that are still here.
 
-Some of this is hard. We say truthfully that sicknesses killed a great many people and that land was taken. We don't give frightening detail, and we never ask children to act it out. Read ahead, so that you've had your own feelings first. Then let your child have theirs.
+Some of this is hard. We say truthfully that sicknesses killed a great many people and that land was taken. We don't give frightening detail, and we never ask children to act it out. Read ahead, so that you've had your own feelings first. Then let your child have theirs. If they've been very ill themselves, or have lost someone, tell them early on that smallpox is gone from the whole world now. Stop after any step and come back another day.
 
 There are three other rules we've kept, and you can keep them too. Say the name of the nation when you know it. Use the present tense for people who are present. And don't dress up as anyone.
 

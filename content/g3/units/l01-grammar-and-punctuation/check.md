@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-- Do the check after the last lesson, on days when your child is rested. There are 34 items, so run it over three sittings of about 25 minutes each: items 1 to 12 on one day, items 13 to 24 on the next and items 25 to 34 on a third.
+- Do the check after the last lesson, on days when your child is rested. There are 34 items, so run it over three sittings of about 25 minutes each: items 1 to 12 on one day, items 13 to 24 on the next and items 25 to 34 on a third. A child who writes slowly needs six shorter ones: stop halfway through each.
 - Call it a game, not a test: "Let's play with all the word and sentence tools we learned." Sit side by side.
 - You need: lined paper and a pencil, and a beginning dictionary.
 - Read each item in your normal voice. You can repeat a prompt once. When your child writes a sentence you say, say it twice, slowly, in a natural voice.

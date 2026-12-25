@@ -81,7 +81,7 @@ Octopuses do not look much like us, but they are amazing animals. Their soft bod
 
 ### Step 5. Write: link the sections and add the caboose (8 min)
 
-**Do:** Your child copies the coupled sentences into the penguin piece, adds at least three different linking words across the sections, then writes a concluding section of two or three sentences with one part for each heading.
+**Do:** Your child copies the coupled sentences into the penguin piece, or tapes the train right onto the page to save a tired hand, adds at least three different linking words across the sections, then writes a concluding section of two or three sentences with one part for each heading.
 
 **Say:** "Every heading gets a piece of the caboose. What's the main idea of each section in a few words? Is anything in your caboose new?"
 

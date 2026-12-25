@@ -45,8 +45,8 @@
     },
     {
       "id": "g3-r01-l04-c3",
-      "prompt": "Ask your child to sort four phrases into literal and nonliteral: 'The curtain opened', 'His mind was a blank page', 'The clapping was like thunder', 'The class took a bow.'",
-      "lookFor": "Literal: The curtain opened; The class took a bow. Nonliteral: His mind was a blank page; The clapping was like thunder. Your child explains each nonliteral one.",
+      "prompt": "Ask your child to sort four phrases into literal and nonliteral: 'The curtain opened', 'His mind was a blank page', 'His cheeks burned', 'The class took a bow.'",
+      "lookFor": "Literal: The curtain opened; The class took a bow. Nonliteral: His mind was a blank page; His cheeks burned. Your child explains each nonliteral one.",
       "ifNotYet": "For each phrase ask 'Could this really happen, just as it says?' Draw the literal picture of 'his mind was a blank page' together and laugh about it.",
       "standards": ["RL.3.4"],
       "milestone": "Sorts literal and nonliteral phrases and explains the nonliteral ones."

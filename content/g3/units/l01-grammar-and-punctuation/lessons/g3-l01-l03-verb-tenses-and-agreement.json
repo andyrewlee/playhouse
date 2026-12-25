@@ -39,7 +39,7 @@
     {
       "id": "g3-l01-l03-c2",
       "prompt": "Write: 'My sister and I is late. The puppy chased their tail.' Ask your child to fix the verb in the first sentence and the pronoun in the second.",
-      "lookFor": "My sister and I are late. The puppy chased its tail. Your child can say that two people need are, and one puppy needs its.",
+      "lookFor": "My sister and I are late. The puppy chased its tail (his or her is right too). Your child can say that two people need are, and one puppy needs its.",
       "ifNotYet": "Play Agreement detective for a few days, counting the subject (one or more than one?) before picking each verb or pronoun.",
       "standards": ["L.3.1.f"],
       "milestone": "Secure: both fixed, with a reason for at least one."
