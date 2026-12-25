@@ -93,6 +93,7 @@ describe("Today on TestHost (HtmlPlay)", () => {
 					})
 					const later = play.expect(Locator.text("Best at another time of day", { exact: false }))
 					yield* extraMath ? later.toExist() : later.toBeAbsent()
+					yield* play.expect(Locator.text("Math, Grade 4 · 30 min")).toExist()
 				}).pipe(
 					Effect.provide(
 						Layer.succeed(AtomRegistry.AtomRegistry, registry).pipe(

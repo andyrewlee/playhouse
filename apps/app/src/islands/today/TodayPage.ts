@@ -22,7 +22,9 @@ import {
 	againNotes,
 	changeDaysOff,
 	daysOffOf,
+	isBelow,
 	LEVEL_NAMES,
+	levelOfId,
 	minutesOf,
 	standing,
 	SUBJECT_NAMES,
@@ -836,12 +838,16 @@ const PAGE_BUTTONS: Readonly<Record<string, string>> = {
 
 /** What a line of the day is called, what it says under its name, and the page it opens. */
 function line(b: Block, name: string): { title: string; about: string; path?: string | undefined } {
-	if (b.kind === "step")
+	if (b.kind === "step") {
+		// Catching up goes through several grades, so each lesson from a lower one says which.
+		const lower = isBelow(b.track, b.step) ? levelOfId(b.step.unitId) : undefined
+		const about = lower ? `${b.track.name}, ${LEVEL_NAMES[lower]}` : b.track.name
 		return {
 			title: stepTitle(b.step, name),
-			about: b.step.again ? `${b.track.name}, once more` : b.track.name,
+			about: b.step.again ? `${about}, once more` : about,
 			path: stepPath(b.step),
 		}
+	}
 	if (b.kind === "practice")
 		return {
 			title: b.practice.title,
