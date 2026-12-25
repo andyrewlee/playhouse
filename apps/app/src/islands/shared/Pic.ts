@@ -108,6 +108,16 @@ export function digits(n: number | string): string {
 		: String(n)
 }
 
+/** "0.2272727..., with the bar over 27" in the parts it is drawn from: 0.2, and 27 under a bar. */
+export function barred(text: string): { lead: string; block: string } | undefined {
+	const m = /^(−?\d+\.\d+)\.\.\., with the bar over (?:the )?(\d+)$/.exec(text)
+	if (!m) return undefined
+	const block = m[2]!
+	let lead = m[1]!
+	while (lead.endsWith(block)) lead = lead.slice(0, -block.length)
+	return lead === m[1] ? undefined : { lead, block }
+}
+
 /** Words for a visual, for speech and for the button's accessible name. */
 export function visualLabel(v: Visual): string {
 	if (v.text) return v.text
@@ -379,8 +389,19 @@ const PicInner = <M>(h: Html.H<M>, v: Visual) => {
 			: h.span.class("pic-word").children(v.shape)
 	if (v.model) return ModelArt(h, v.model)
 	if (v.token) return TokenArt(h, v.token)
-	if (v.text)
-		return h.span.class("pic-text", v.text.length > SHORT_TEXT && "pic-line").children(v.text)
+	if (v.text) {
+		const bar = barred(v.text)
+		return h.span
+			.class("pic-text", v.text.length > SHORT_TEXT && "pic-line")
+			.children(
+				bar
+					? [
+							`${v.text.replace(/, with.*/, "")} = ${bar.lead}`,
+							h.span.class("pic-bar").children(bar.block),
+						]
+					: v.text,
+			)
+	}
 	return h.span.class("pic-word").children("?")
 }
 

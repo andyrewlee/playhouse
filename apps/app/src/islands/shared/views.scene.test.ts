@@ -13,7 +13,7 @@ import type { Visual } from "../../engine/types"
 import { renderView } from "../testing"
 import { Art, countInGroup, groupItem } from "./Art"
 import { CuedText, CuedTile, CuedWord } from "./Cued"
-import { DotCard, numberWord, Pic, PictureArt, TokenArt, visualLabel } from "./Pic"
+import { barred, DotCard, numberWord, Pic, PictureArt, TokenArt, visualLabel } from "./Pic"
 
 const run = <A>(effect: Effect.Effect<A, never, Scope.Scope>) =>
 	Effect.runPromise(Effect.scoped(effect))
@@ -176,4 +176,10 @@ describe("Cued: taught letter groups in colour", () => {
 		expect(await renderView((h) => CuedTile(h, "sh", cues))).toContain('data-cue="sh"')
 		expect(await renderView((h) => CuedTile(h, "m", cues))).toBe("<div>m</div>")
 	})
+})
+
+test("a repeating decimal is drawn with its bar", () => {
+	expect(barred("0.2272727..., with the bar over 27")).toEqual({ lead: "0.2", block: "27" })
+	expect(barred("0.4545..., with the bar over 45")).toEqual({ lead: "0.", block: "45" })
+	expect(barred("0.227, exactly")).toBeUndefined()
 })

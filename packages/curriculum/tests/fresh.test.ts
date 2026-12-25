@@ -8,6 +8,7 @@ import {
 	freshSkill,
 	isRight,
 	MAX_FRESH,
+	nearlyRight,
 	type FreshProblem,
 } from "../src/fresh"
 import { printed, R, solve, type Solved } from "./fresh-solver"
@@ -193,5 +194,18 @@ describe("fresh practice", () => {
 			freshFor({ id: "g3-m05-l01-round-to-the-nearest-ten", standards: ["3.MD.A.1"] }),
 		).toBeUndefined()
 		expect(freshFor({ id: "g3-r01-l01-anything", standards: ["3.NBT.A.1"] })).toBeUndefined()
+	})
+
+	test("a right value not written as asked says what is left to do", () => {
+		const ask = (form: "lowest" | "decimal"): FreshProblem => ({
+			ask: "",
+			answer: "",
+			takes: { as: "number", value: { n: 31, d: 50 }, form },
+		})
+		expect(nearlyRight(ask("lowest"), "62/100")).toBe("Right value. Now simplify it.")
+		expect(nearlyRight(ask("lowest"), "0.62")).toBe("Right value. Now write it as a fraction.")
+		expect(nearlyRight(ask("decimal"), "31/50")).toBe("Right value. Now write it as a decimal.")
+		expect(nearlyRight(ask("lowest"), "31/50")).toBeUndefined()
+		expect(nearlyRight(ask("lowest"), "61/100")).toBeUndefined()
 	})
 })

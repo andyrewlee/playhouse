@@ -100,6 +100,12 @@ const squeezed = (text: string): string =>
 		.replace(/x ?(?=10\^)/g, "×")
 		.replace(/ /g, "")
 
+/** The right number, not yet in lowest terms (or not written the way it was asked for). */
+export function nearly(want: Takes, typed: string): boolean {
+	if (want.as !== "number" || want.form === undefined || takes(want, typed)) return false
+	return takes({ as: "number", value: want.value }, typed)
+}
+
 export function takes(want: Takes, typed: string): boolean {
 	const text = plain(typed)
 	if (text === "") return false

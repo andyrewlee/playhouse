@@ -36,6 +36,7 @@ describe("More like this", () => {
 				s.click(button("New problems"))
 				expect(text()).not.toContain("right.")
 				s.click(button("Print")).resolve(PrintSheet, Component.noop)
+				s.click(button("Print the answers")).resolve(PrintSheet, Component.noop)
 			}),
 		))
 

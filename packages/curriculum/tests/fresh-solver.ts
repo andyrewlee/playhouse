@@ -770,6 +770,14 @@ export function solve(p: FreshProblem): Solved {
 			),
 		}
 	}
+	if ((g = m(/^As a decimal, does (\d+)\/(\d+) end or repeat\?$/))) {
+		// It ends when some power of ten is enough to make it a whole number.
+		const v = new R(Number(g[1]), Number(g[2]))
+		const ends = Array.from({ length: 12 }, (_, k) => v.times(new R(10 ** k, 1))).some(
+			(each) => each.d === 1n,
+		)
+		return { words: ends ? "It ends" : "It repeats" }
+	}
 	if ((g = m(/^Write (−?\S+) as a decimal\. Which digits repeat\?$/))) {
 		// Long division: a remainder that comes back is where the digits start over.
 		const v = evaluate(g[1]!)

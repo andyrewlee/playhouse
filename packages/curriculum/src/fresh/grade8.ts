@@ -12,7 +12,7 @@ import {
 	type Step,
 } from "./kit"
 import { dec, proper } from "./grade5"
-import { LETTERS, line, repeating } from "./grade7"
+import { endless, LETTERS, line, repeating } from "./grade7"
 import { add, commas, decimal, fraction, gcd, linear, mul, q, raised, sub, type Q } from "./number"
 
 const F = { write: "fraction" } as const
@@ -96,9 +96,39 @@ export const GRADE8 = [
 		"8.NS.A.1",
 		"g8-m01-l01",
 		(r, step, turn) => {
-			if (turn % 2 === 0) {
-				const v = dec(r, by(step, r.int(1, 2), r.int(2, 3), 3), 2, by(step, 99, 999, 4999))
+			if (turn % 4 === 0) {
+				// one that can be simplified: 0.36 is 36/100, then 9/25
+				const v = r.until(
+					() => dec(r, by(step, r.int(1, 2), r.int(2, 3), 3), 2, by(step, 99, 999, 4999)),
+					(f) => ![1, 10, 100, 1000].includes(f.d),
+				)
 				return num(`Write ${decimal(v)} as a fraction in lowest terms.`, v, LOW)
+			}
+			if (turn % 4 === 1) {
+				const d = r.pick(by(step, [3, 6, 9], [6, 11, 12, 15, 18], [11, 12, 22, 24, 36, 44]))
+				return endless(
+					r.until(
+						() => q(r.int(1, d - 1), d),
+						(f) => f.d === d,
+					),
+				)
+			}
+			if (turn % 4 === 3) {
+				// Some only show what they do once simplified: 9/24 is 3/8, so it ends.
+				const [bottom, times] = [
+					r.pick(by(step, [3, 4, 5, 6, 8, 9], [7, 8, 12, 15, 16, 20], [14, 16, 24, 35, 40, 75])),
+					r.pick(by(step, [1, 1, 2], [1, 2, 3], [2, 3, 6])),
+				]
+				const top = r.until(
+					() => r.int(1, bottom - 1),
+					(n) => gcd(n, bottom) === 1,
+				)
+				const { digits, start } = repeating(q(top, bottom))
+				return choice(
+					`As a decimal, does ${top * times}/${bottom * times} end or repeat?`,
+					["It ends", "It repeats"],
+					start === digits.length ? "It ends" : "It repeats",
+				)
 			}
 			const d = r.pick(by(step, [4, 5, 8, 20], [16, 25, 40, 50], [16, 32, 40, 80, 125]))
 			const v = r.until(

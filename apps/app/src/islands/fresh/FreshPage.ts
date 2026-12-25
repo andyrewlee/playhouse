@@ -8,6 +8,7 @@ import {
 	freshSet,
 	isRight,
 	LEVEL_NAMES,
+	nearlyRight,
 	type FreshProblem,
 	type FreshStep,
 } from "@playhouse/curriculum"
@@ -31,7 +32,8 @@ export const FreshMessage = UiSchema.TaggedEnum({
 	ClickedToday: {},
 	PickedStep: { step: Schema.String },
 	ClickedNew: {},
-	ClickedPrint: {},
+	/** The problems and their answers print apart: together, a short set has its answers on its back. */
+	ClickedPrint: { answers: Schema.Boolean },
 	Answered: { index: Schema.Finite, value: Schema.String },
 	ClickedCheck: {},
 })
@@ -39,7 +41,15 @@ type FreshMessage = typeof FreshMessage.Type
 
 /** Opens the browser's own print window for the page. */
 export class PrintSheet extends Command.Service<PrintSheet>()("fresh/PrintSheet") {
-	static readonly layer = this.toLayer(Effect.succeed(() => Effect.sync(() => window.print())))
+	static readonly layer = this.toLayer(
+		Effect.succeed(() =>
+			Effect.callback<void>((resume) => {
+				// after the page has drawn what this click asked for
+				const print = () => resume(Effect.sync(() => window.print()))
+				requestAnimationFrame(() => requestAnimationFrame(print))
+			}),
+		),
+	)
 }
 
 const STEPS = [
@@ -53,6 +63,7 @@ const PRINT = "@media print"
 
 const styles = stylex.create({
 	noPrint: { display: { default: null, [PRINT]: "none" } },
+	never: { display: "none" },
 	onlyPrint: { display: { default: "none", [PRINT]: "block" } },
 	bar: {
 		display: { default: "flex", [PRINT]: "none" },
@@ -88,6 +99,14 @@ const styles = stylex.create({
 	/** Room to work on paper. */
 	room: { minHeight: { default: null, [PRINT]: 100 } },
 	roomInPairs: { minHeight: { default: null, [PRINT]: 140 } },
+	/** From Grade 6 the working is longer. */
+	roomToWork: { minHeight: { default: null, [PRINT]: 150 } },
+	/** Up to Grade 2, print is bigger and lines are longer to write on. */
+	early: { fontSize: { default: 20, [PRINT]: 28 } },
+	earlyLine: {
+		width: { default: "5.5em", [PRINT]: "4.2em" },
+		paddingBlock: { default: 6, [PRINT]: 10 },
+	},
 	picture: { width: 220, maxWidth: "100%", marginBlock: space.sm },
 	input: {
 		width: "5.5em",
@@ -151,8 +170,6 @@ const styles = stylex.create({
 		lineHeight: 2.1,
 		fontSize: font.lg,
 	},
-	/** On paper the answers have a page of their own. */
-	apart: { breakBefore: "page" },
 })
 
 type H = Html.H<FreshMessage>
@@ -205,6 +222,7 @@ const Item = (
 	given: string,
 	mark: boolean | undefined,
 	pairs: boolean,
+	grade: number,
 ) => {
 	const signs = p.choices?.includes("<") === true
 	const input = (size: "small" | "blank" | "wide") =>
@@ -214,6 +232,7 @@ const Item = (
 			styles.input,
 			size === "small" && styles.small,
 			size === "wide" && styles.wide,
+			size === "blank" && grade <= 2 && styles.earlyLine,
 		)
 			.attrs({
 				type: "text",
@@ -230,7 +249,13 @@ const Item = (
 	// a short answer inside a sentence takes little room, so the sentence stays on its line
 	const tight = /___\s*\S/.test(p.ask) && p.answer.length <= 3
 	const long = p.takes?.as !== "number"
-	return sx(h.li, undefined, styles.item, !p.choices && (pairs ? styles.roomInPairs : styles.room))
+	return sx(
+		h.li,
+		undefined,
+		styles.item,
+		grade <= 2 && styles.early,
+		!p.choices && (grade >= 6 ? styles.roomToWork : pairs ? styles.roomInPairs : styles.room),
+	)
 		.key(String(index))
 		.children(
 			sx(h.span, undefined, styles.number).children(`${index + 1}.`),
@@ -266,7 +291,7 @@ const Item = (
 					? null
 					: sx(h.span, undefined, styles.mark, mark ? styles.right : styles.wrong)
 							.key("mark")
-							.children(mark ? "✓ Right" : "Not yet. Try again."),
+							.children(mark ? "✓ Right" : (nearlyRight(p, given) ?? "Not yet. Try again.")),
 			),
 		)
 }
@@ -282,6 +307,8 @@ export const FreshPageNoDeps = Html.component({
 	model: Schema.Struct({
 		step: Schema.String,
 		seed: Schema.Finite,
+		/** Which of the two the next print is. */
+		sheet: Schema.Literals(["problems", "answers"]),
 		given: Schema.Record(Schema.String, Schema.String),
 		/** Marks from the last check; changing an answer takes its mark away. */
 		marks: Schema.Record(Schema.String, Schema.Boolean),
@@ -289,13 +316,25 @@ export const FreshPageNoDeps = Html.component({
 	message: FreshMessage,
 	events: NotFoundEvents,
 }).make({
-	init: ($) => ({ step: "2", seed: $.props.seed, given: {}, marks: {} }),
+	init: ($) => ({
+		step: "2",
+		seed: $.props.seed,
+		sheet: "problems" as const,
+		given: {},
+		marks: {},
+	}),
 	update: {
 		ClickedToday: ($) => $.emit(NotFoundEvents.RequestedPage({ path: "" })),
-		PickedStep: ($, { step }) => $.evolve({ step, given: {}, marks: {} }),
+		PickedStep: ($, { step }) => $.evolve({ step, sheet: "problems", given: {}, marks: {} }),
 		ClickedNew: ($) =>
-			$.evolve({ seed: (($.model.seed + 7919) % 1_000_000) + 1, given: {}, marks: {} }),
-		ClickedPrint: ($) => $.run(PrintSheet.make()),
+			$.evolve({
+				sheet: "problems",
+				seed: (($.model.seed + 7919) % 1_000_000) + 1,
+				given: {},
+				marks: {},
+			}),
+		ClickedPrint: ($, { answers }) =>
+			$.evolve({ sheet: answers ? "answers" : "problems" }).run(PrintSheet.make()),
 		Answered: ($, { index, value }) => {
 			const { [String(index)]: _, ...marks } = $.model.marks
 			return $.evolve({ given: { ...$.model.given, [String(index)]: value }, marks })
@@ -324,6 +363,8 @@ export const FreshPageNoDeps = Html.component({
 		const right = marks.filter(Boolean).length
 		const short = set.every((p) => p.ask.length <= 34)
 		const help = typingHelp(set)
+		const onAnswers = model.sheet === "answers"
+		const grade = Number(/^g(\d)$/.exec(lesson.level)?.[1] ?? 0)
 		const levelName = LEVEL_NAMES[lesson.level]
 		return sx(h.div, undefined, ps.page).children(
 			sx(h.div, undefined, styles.noPrint).children(
@@ -338,7 +379,9 @@ export const FreshPageNoDeps = Html.component({
 				title: skill.name,
 				description: `${levelName}. ${set.length} new problems.`,
 			}),
-			sx(h.p, undefined, styles.name).children("Name: ______________________________"),
+			sx(h.p, undefined, styles.name, onAnswers && styles.noPrint).children(
+				"Name: ______________________________",
+			),
 			sx(h.div, undefined, styles.bar).children(
 				SegmentedControl(h, {
 					label: "How hard",
@@ -349,18 +392,23 @@ export const FreshPageNoDeps = Html.component({
 				Button(h, { tone: "neutral" })
 					.on("click", FreshMessage.ClickedNew())
 					.children("New problems"),
-				Button(h, { tone: "neutral" }).on("click", FreshMessage.ClickedPrint()).children("Print"),
+				Button(h, { tone: "neutral" })
+					.on("click", FreshMessage.ClickedPrint({ answers: false }))
+					.children("Print"),
+				Button(h, { tone: "neutral" })
+					.on("click", FreshMessage.ClickedPrint({ answers: true }))
+					.children("Print the answers"),
 			),
 			help.length > 0
 				? sx(h.p, undefined, ps.muted, styles.noPrint).key("help").children(help.join(" "))
 				: null,
-			h.form
+			sx(h.form, undefined, onAnswers && styles.noPrint)
 				.key(`${model.step}-${model.seed}`)
 				.on("submit", FreshMessage.ClickedCheck())
 				.children(
 					sx(h.ol, undefined, styles.list, short && styles.pairs).children(
 						set.map((p, i) =>
-							Item(h, p, i, model.given[String(i)] ?? "", model.marks[String(i)], short),
+							Item(h, p, i, model.given[String(i)] ?? "", model.marks[String(i)], short, grade),
 						),
 					),
 					sx(h.div, undefined, styles.bar).children(
@@ -376,7 +424,7 @@ export const FreshPageNoDeps = Html.component({
 					sx(h.summary, undefined, styles.summary).children("Answers for the grown-up"),
 					Answers(h, set),
 				),
-			sx(h.section, undefined, styles.onlyPrint, styles.apart).children(
+			sx(h.section, undefined, onAnswers ? styles.onlyPrint : styles.never).children(
 				h.h2.children(`Answers: ${skill.name}`),
 				Answers(h, set),
 			),

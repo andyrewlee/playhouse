@@ -7,7 +7,7 @@
  */
 import type { FreshProblem, FreshSkill, Step } from "./fresh/kit"
 import { Dice } from "./fresh/kit"
-import { takes } from "./fresh/answer"
+import { nearly, takes } from "./fresh/answer"
 import { GRADE1 } from "./fresh/grade1"
 import { GRADE2 } from "./fresh/grade2"
 import { GRADE3 } from "./fresh/grade3"
@@ -74,6 +74,14 @@ export function freshSet(
 		out.push(p)
 	}
 	return out
+}
+
+/** What to say about an answer whose value is right but that isn't written the way the problem asked. */
+export const nearlyRight = (p: FreshProblem, given: string): string | undefined => {
+	if (p.takes?.as !== "number" || !nearly(p.takes, given)) return undefined
+	if (p.takes.form === "decimal") return "Right value. Now write it as a decimal."
+	if (p.takes.form === "lowest" && given.includes("/")) return "Right value. Now simplify it."
+	return "Right value. Now write it as a fraction."
 }
 
 /** Whether what was typed or picked answers the problem. */

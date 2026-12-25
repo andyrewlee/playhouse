@@ -332,7 +332,7 @@ const ALL: ReadonlyArray<FactSet> = [
 	{
 		id: "powers",
 		name: "Powers",
-		tip: "Each step up multiplies once more: 2, 4, 8, 16, 32. A power of zero is always 1.",
+		tip: "Each step up multiplies once more: 2, 4, 8, 16, 32. A small 0 on any number but 0 makes 1: 5⁰ = 1.",
 		grade: 8,
 		facts: [
 			...upTo(4, 10).map((n) => given(`2^${n}`, `2${sup(n)}`, 2 ** n)),

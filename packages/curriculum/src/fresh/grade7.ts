@@ -509,23 +509,7 @@ export const GRADE7 = [
 				() => q(r.int(1, d - 1), d),
 				(f) => f.d === d,
 			)
-			const { digits, start } = repeating(f)
-			const block = digits.slice(start)
-			const text = `0.${digits.slice(0, start)}${block.length === 1 ? block.repeat(3) : block.repeat(2)}...`
-			const loose = Array.from(
-				{ length: 9 },
-				(_, i) =>
-					`0.${(digits.slice(0, start) + block.repeat(10)).slice(0, start + block.length + i)}`,
-			)
-			return {
-				...written(
-					`Write ${fraction(f)} as a decimal. Which digits repeat?`,
-					text,
-					...loose,
-					...loose.map((t) => `${t}...`),
-				),
-				answer: `${text} (the ${block} repeats)`,
-			}
+			return endless(f)
 		},
 	),
 	skill("g7-like-terms", "Combine like terms", "7.EE.A.1", "g7-m05-l01", (r, step, turn) => {
@@ -820,4 +804,24 @@ export function repeating(f: Q): { digits: string; start: number } {
 		left = (left * 10) % f.d
 	}
 	return { digits, start: left > 0 ? seen.get(left)! : digits.length }
+}
+
+/** "Write 5/22 as a decimal. Which digits repeat?" The fraction must be one that repeats. */
+export function endless(f: Q): FreshProblem {
+	const { digits, start } = repeating(f)
+	const block = digits.slice(start)
+	const text = `0.${digits.slice(0, start)}${block.length === 1 ? block.repeat(3) : block.repeat(2)}...`
+	const loose = Array.from(
+		{ length: 9 },
+		(_, i) => `0.${(digits.slice(0, start) + block.repeat(10)).slice(0, start + block.length + i)}`,
+	)
+	return {
+		...written(
+			`Write ${fraction(f)} as a decimal. Which digits repeat?`,
+			text,
+			...loose,
+			...loose.map((t) => `${t}...`),
+		),
+		answer: `${text} (the ${block} repeats)`,
+	}
 }
