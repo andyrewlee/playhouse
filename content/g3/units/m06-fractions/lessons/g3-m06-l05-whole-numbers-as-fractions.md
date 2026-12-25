@@ -123,7 +123,7 @@ Draw a table with three columns: Pizzas, Fourths, Fraction. Fill in the first ro
 ## Quick check
 
 1. "Fill in: 6/6 = ?" **Answer:** 1
-2. "Write 7 as a fraction." **Answer:** 7/1
+2. "Write 7 as a fraction." **Answer:** 7/1 (or another that equals 7, such as 14/2)
 3. "What whole number is 4/1?" **Answer:** 4
 4. On a number line from 0 to 2 in fourths, "Where is 8/4?" **Answer:** At 2
 5. Bonus: "Two cakes are each cut into sixths. How many sixths in all?" **Answer:** 12

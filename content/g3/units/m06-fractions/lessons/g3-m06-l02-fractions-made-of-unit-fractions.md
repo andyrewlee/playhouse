@@ -97,7 +97,7 @@ Your child works the printed page. Read any problem aloud, and keep the strips o
 9. A muffin tin has 6 cups. Priya fills 4 of them with batter. What fraction of the tin is filled?
 10. Jordan says 3/4 means 4 pieces of size 1/3. What would you tell Jordan? Fix it.
 
-**Answer key:** 1. 3/4. 2. 5/8. 3. 1/3, 2/3, 3/3. 4. 4. 5. A rectangle in 6 equal parts with 2 shaded. 6. 1/8. 7. 5 pieces of size 1/6. 8. 3/8. 9. 4/6. 10. The numbers are switched: 3/4 is 3 pieces of size 1/4.
+**Answer key:** 1. 3/4. 2. 5/8. 3. 1/3, 2/3, 3/3. 4. 4. 5. A rectangle in 6 equal parts with 2 shaded. 6. 1/8. 7. 5 pieces of size 1/6. 8. 3/8. 9. 4/6 (2/3 is right too: same amount). 10. The numbers are switched: 3/4 is 3 pieces of size 1/4.
 
 Then play this lesson's game in the app together, with the strips nearby for counting pieces before tapping.
 
