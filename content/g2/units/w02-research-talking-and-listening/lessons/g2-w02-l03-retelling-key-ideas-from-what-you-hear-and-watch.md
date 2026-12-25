@@ -97,7 +97,7 @@ Read The Clever Octopus aloud again first. Your child answers out loud.
 
 **Answer key:**
 
-1. How an octopus's body helps it hide, escape and find food.
+1. How an octopus's body helps it hide, escape and find food. "Octopuses are clever and have tricks to stay alive" is right too.
 2. It has no bones.
 3. Two of: they hold on to rocks, they grab food, they can taste.
 4. A hungry fish swims close. The octopus changes color to hide. The fish still finds it. The octopus squirts ink and jets away.

@@ -104,7 +104,7 @@ Your child circles or writes each answer.
 **Answer key:**
 
 1. Action.
-2. Thought.
+2. Thought. Feeling is fine too if your child explains that Rosa sounds worried.
 3. Feeling (shown through the body). Action is fine too if your child explains that shaking hands show nervousness.
 4. First, we dug small holes. Then we planted the seeds. After that (or Finally), we watered them every day.
 5. Answers vary. For example "I thought, Is that the mail carrier?"

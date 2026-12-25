@@ -35,7 +35,7 @@ About 10 minutes.
 
 **Say:** "How can we get this to Nana tonight? Which of these tools could help?"
 
-**Your child:** Often says "Call her and read it!" Good idea. "She wants a copy to keep, though." They land on typing and sending it. Count the tools as you go: aim for three.
+**Your child:** Often says "Call her and read it!" Good idea. "She wants a copy to keep, though." If they say "Take a picture of the note!", that would work, and fast. Say "It would. Today let's type it, so it's big and clear for Nana to read." They land on typing and sending it. Count the tools as you go: aim for three.
 
 ### Step 2. Type: the note in paragraphs (6 min)
 

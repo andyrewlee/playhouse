@@ -102,7 +102,7 @@ Your child circles, fills in or writes on the page. Items 7 and 8 need a book yo
 
 1. Fact.
 2. Opinion.
-3. because.
+3. because. So is right too: it tells what the card is for.
 4. also.
 5. (c).
 6. (b), because it gets the reader interested before giving the opinion.

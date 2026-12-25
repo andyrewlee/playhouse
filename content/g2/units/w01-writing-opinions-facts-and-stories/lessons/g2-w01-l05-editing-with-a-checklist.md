@@ -16,7 +16,7 @@ About 10 minutes.
 - Copy or print both versions of Frogs (below) in large type. Keep the edited version face down until Step 4.
 - An index card, scissors and a marker for the editor's window.
 - Your child's teaching card from lesson 2.
-- A red or green pencil for editing, and a list of words your child knows how to spell (from a spelling list, a word wall or their reading).
+- A red or green pencil for editing, and a list of words your child knows how to spell (from a spelling list, a word wall or their reading). Make sure when, they, little and because are on it.
 
 ## Questions to ask
 
@@ -76,7 +76,7 @@ Frogs are amazing animals that change as they grow. Next time you are near a pon
 
 **Say:** "Pass 1, capitals only. Pass 2, end marks: is each sentence telling or asking? Pass 3, spelling. Pass 4, read it aloud: does every sentence belong in a facts piece about frogs?"
 
-**Your child:** Fixes have and the (pass 1), the question mark after night and the missing period after land (pass 2), littel, Wen and thay (pass 3), and takes out "Frogs are the best animals" (pass 4). On pass 2 they often put a period after night because it's the end of a line. Ask "Is Sofia telling us or asking us?" If they miss one, say "There's still one more capital hiding in paragraph two," not where it is.
+**Your child:** Fixes have and the (pass 1), the question mark after night and the missing period after land (pass 2), littel, Wen and thay (pass 3), and takes out "Frogs are the best animals" (pass 4). On pass 2 they often put a period after night because it's the end of a line. Ask "Is Sofia telling us or asking us?" On pass 3, Wen and thay sound right to a child who sounds words out. Point to when, they and little on the word list and let them match letter by letter. If they miss one, say "There's still one more capital hiding in paragraph two," not where it is.
 
 ### Step 4. Check: against Sofia's edited copy (2 min)
 

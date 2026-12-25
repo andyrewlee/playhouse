@@ -72,7 +72,7 @@ Look at a slice of bread. Do you see the little holes? Those are where the gas b
 
 **Your child:** Asks a clear-up question ("What does knead mean?"), a find-out-more question ("How long does it bake?") and a go-deeper one ("Why does the dough need a warm place?"). At Stop 1 many children say "No, nothing." Ask "What is yeast?" If they can't say, that's the clue: "When you can't say it back, ask!"
 
-**Tip:** If you don't know an answer, say so as a real speaker would: "Good question. I'm not sure. We could look that up." Two you're likely to get: yeast is a tiny living thing, too small to see, that feeds on the dough. It works faster in the warm.
+**Tip:** If you don't know an answer, say so as a real speaker would: "Good question. I'm not sure. We could look that up." Two you're likely to get: yeast is a tiny living thing, too small to see, that feeds on the dough. It works faster in the warm. And why punch the dough down? That pushes out the biggest bubbles, and the second rise fills the loaf with small, even ones.
 
 ### Step 4. Switch: you answer the baker's quiz (3 min)
 

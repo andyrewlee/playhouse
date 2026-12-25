@@ -73,7 +73,7 @@ Nora giggled. "Goodnight, tree," she said. She climbed back into bed, and this t
 
 **Say:** "Performers practice before they record. Where should your voice get big? Where should it slow down?"
 
-**Your child:** Usually races, reading lines run together. Tap the table at each slash: "Breathe here." Many read "Splash!" in the same voice as the rest; ask "What does a splash sound like? Make your voice do that."
+**Your child:** Usually races, reading lines run together. Tap the table at each slash: "Breathe here." If every word is slow work, don't make them read it. Say a line, they say it back, and they learn a verse by ear: this lesson is about the voice. Many read "Splash!" in the same voice as the rest; ask "What does a splash sound like? Make your voice do that."
 
 ### Step 3. Record: take one and take two (5 min)
 
@@ -128,7 +128,7 @@ Do items 1 to 5 out loud. Items 6 to 8 use the recorder and the booklet.
 ## If your child needs more support
 
 - Record one verse at a time and celebrate each one.
-- Echo: you read a line, your child reads it back, and you record only their lines.
+- Echo: you read a line, your child reads it back, and you record only their lines. For Nora, they can tell the story in their own words.
 - For drawings, offer two moments to choose from: "The goat or the cider?"
 
 ## If your child is ready for more

@@ -60,7 +60,7 @@ About 8 minutes.
 
 **Say:** "Most words just add s. These change instead. Which pile do mouse and mice go in? Now look at your guess. Is 10 foots right?"
 
-**Your child:** "No! It's 10 feet." If they put mouse in the first pile, that's fine too: the vowel does change. Ask them to tell you why.
+**Your child:** "No! It's 10 feet." If they put mouse in the first pile, that's fine too: the vowel does change. Ask them to tell you why. If they ask why these don't just add s: long ago, English had several ways to say "more than one." Most words switched to s, but some that people said every day kept the old way.
 
 ### Step 5. Write: a caption for the fridge (4 min)
 
@@ -84,7 +84,7 @@ Hand over the printed page or read each item aloud. Your child can say an answer
 8. Fix the sentence: The cat chased two mouses across the floor.
 9. Write a sentence that uses a group noun and a tricky plural.
 
-**Answer key:** 1. bunch 2. team 3. teeth 4. children 5. geese 6. sheep 7. The men and women clapped. 8. The cat chased two mice across the floor. 9. Answers vary, such as "A class of children sat on the rug."
+**Answer key:** 1. bunch (cluster or handful is right too) 2. team 3. teeth 4. children 5. geese 6. sheep 7. The men and women clapped. 8. The cat chased two mice across the floor. 9. Answers vary, such as "A class of children sat on the rug."
 
 The app game (about 7 minutes) has a sort screen just like Step 4. Before dragging each word, your child says it in a sentence: "one ___" or "two ___".
 
@@ -137,7 +137,7 @@ You play a robot that has only seen cat and cats, dog and dogs, cup and cups. As
 
 **You need:** 15 cards, one word on each: foot, feet, tooth, teeth, child, children, mouse, mice, goose, geese, man, men, and three trick cards: foots, mouses, childs
 
-Shuffle and deal all the cards between two players, face down. Take turns flipping your top card into a row in the middle, so every card shows. When a new card makes a right pair with a card in the row (foot and feet, mouse and mice), the first player to slap the new card and say both words in a sentence ("One foot, two feet") wins every card in the row and keeps them in a pile. The trick cards are traps: slap foots, mouses or childs and the whole row goes to the other player. When all the cards have been flipped, the player who won the most cards wins. The choice that matters: slap fast, or wait a beat to be sure it isn't a trick.
+Shuffle and deal all the cards between two players, face down. Take turns flipping your top card into a row in the middle, so every card shows. When a new card makes a right pair with a card in the row (foot and feet, mouse and mice), the first player to slap the new card and say both words in a sentence ("One foot, two feet") wins every card in the row and keeps them in a pile. The trick cards are traps: slap foots, mouses or childs and the whole row goes to the other player. When all the cards have been flipped, the player who won the most cards wins. The choice that matters: slap fast, or wait a beat to be sure it isn't a trick. If one player reads more slowly, say each word aloud as it's flipped, so it's a race of ears.
 
 ### Group noun match (6 min)
 

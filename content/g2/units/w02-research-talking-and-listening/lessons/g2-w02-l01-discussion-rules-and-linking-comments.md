@@ -84,7 +84,7 @@ Read each item aloud for an out-loud answer. Items 7 and 8 are a real discussion
 
 **Answer key:**
 
-1. Get a turn politely (wait for a pause or raise a hand). Listen and look at the talker. One talker at a time. Stay on the topic.
+1. Get a turn politely (wait for a pause or raise a hand). Listen and look at the talker. One talker at a time. Stay on the topic. If your card says it another way, go by your card.
 2. Wait until Grandma finishes, then ask "Can I add something?"
 3. Stay on the topic.
 4. Answers vary. For example, "I agree with Mom, because apples are juicy too."

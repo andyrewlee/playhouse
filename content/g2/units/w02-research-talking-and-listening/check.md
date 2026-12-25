@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 6, over three short sittings of 15 to 20 minutes each: items 3 to 6, then items 8 and 9, then items 7, 10, 11 and 12. The rest happen in real talks and outside.
+Do the check after lesson 6, over three short sittings of 15 to 20 minutes each: items 3 to 6, then items 8 and 9, then items 7, 10, 11 and 12. If your child draws or tells slowly, give item 11 its own day. The rest happen in real talks and outside.
 
 - **Count what you have already seen.** Items 1 and 14 are family talks: watch for them at a meal, and score them from a talk you have already had if your child kept the rules without help. Item 2 is telling a story about something that happened. Item 13 is the ice cube test, which fits any sunny day. M1 and M2 are extra: leave them out if your child has had enough.
 - **Before you start:** have a talking object, paper, crayons, a pencil, two plates and two ice cubes, and a phone or tablet for recording ready, and read the items below yourself. Items 3, 4, 8, 9 and 10 have short texts for you to read aloud. If there are only two of you, a stuffed animal you voice can be the third talker in items 1, 14 and M2.

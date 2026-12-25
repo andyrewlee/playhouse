@@ -70,7 +70,7 @@ Honeybees make honey, and they help plants grow many of the fruits we eat. The n
 
 **Say:** "You know bees by now. This time, watch how Maya teaches. A definition tells what a word means. It often goes: the word, then is, then the meaning. How many can you find?"
 
-**Your child:** Finds insect, beekeeper, nectar and pollen. A common slip is coloring "Honeybees are busy insects that do important jobs." Ask "Does that tell what a honeybee is, or what it does?"
+**Your child:** Finds insect, beekeeper, nectar and pollen. Colony, hive and cell count too: there Maya gives the meaning first, then "is called." A common slip is coloring "Honeybees are busy insects that do important jobs." Ask "Does that tell what a honeybee is, or what it does?"
 
 ### Step 3. Sort: facts onto the four boxes (4 min)
 
@@ -114,7 +114,7 @@ Your child circles, finishes or writes each item. For items 7 and 8, the reader 
 1. Fact.
 2. Opinion.
 3. Answers vary. For example "a home a bird builds out of twigs and grass."
-4. What penguins eat.
+4. What penguins eat. If your child says where they live, "because it says in the sea," that's a fair reason. Ask "Which point would you look under to find out about their food?"
 5. Where penguins live.
 6. (b).
 7. Answers vary. Four boxes with a topic, two points with facts and a word to define, such as "A tortilla is a thin, flat bread."
