@@ -19,6 +19,8 @@ What research says, in plain words, and where it comes from:
 
 Five minutes. Put a small toy your child likes in a paper bag, fold the top and tape on a card that says What is in the bag? Find three paper cups and set a review heart word card under each. Write she, they, are and what in big letters on a sheet of paper, with sound boxes under each word (she: 2 boxes, they: 2, are: 1, what: 3). Write the three sentences for Step 5 on paper strips. Have a red crayon ready. Print the practice page.
 
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-f09-l05-cards-to-cut.pdf), or write them by hand.
+
 ## Questions to ask
 
 - **Warm-up:** Mix she, they, are and what into the old heart words. If your child reads them quickly, spend Day 1 mostly on the sentences.

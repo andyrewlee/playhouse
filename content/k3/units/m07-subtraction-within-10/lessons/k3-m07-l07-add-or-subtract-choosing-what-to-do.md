@@ -19,6 +19,8 @@ What research says, in plain words, and where it comes from:
 
 Draw four quick story pictures, one per index card: 3 birds on a branch with 2 more flying in; a plate of 6 cookies with 2 crossed out; 4 red fish and 3 blue fish; 5 kids, some on the swings and some on the slide, with a question mark. Set out 10 small toys, the + and - cards and the number line. Write the numbers 0 to 5 on six paper squares. Make the 1-to-3 spinner.
 
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-m07-l07-cards-to-cut.pdf), or write them by hand.
+
 ## Questions to ask
 
 - **Warm-up:** "When some go away, does the group get bigger or smaller? When more come?" Your child shows big arms or a squeezed-up ball.

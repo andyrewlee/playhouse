@@ -19,6 +19,8 @@ What research says, in plain words, and where it comes from:
 
 Five minutes. Put one ice cube in a small bowl in the freezer. Pull the letter tiles i, o, u, k, t, p, n, h, c, b, r, d, m and two e tiles, and find the e wand from last lesson. Lay out the word cards in pairs and the picture cards face down. Print the practice page. For Day 2, write the Fish for an e cards and two e sticky notes.
 
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-f09-l03-cards-to-cut.pdf), or write them by hand.
+
 ## Questions to ask
 
 - **Warm-up:** Show kit and kite, then hop and hope. If your child reads both pairs, keep Step 3 quick. If not, spend longer on the wand in Step 2.

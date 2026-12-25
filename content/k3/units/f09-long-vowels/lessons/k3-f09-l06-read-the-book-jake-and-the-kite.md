@@ -19,6 +19,8 @@ What research says, in plain words, and where it comes from:
 
 Ten minutes. Print, fold and staple this unit's mini-book (Jake and the Kite) and read it once yourself to spot the tricky words (gave, dive, cute, fine). Write Jake, kite, lake, came, gave, dive, pine and home on index cards, and pull the heart word cards she, they, are, what, said, look, here, play, you. Spread a blue towel on the floor as the lake. Have a sticky note and pencil handy.
 
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-f09-l06-cards-to-cut.pdf), or write them by hand.
+
 ## Questions to ask
 
 - **Warm-up:** Show Jake, kite, lake, came, gave, she, they, are and what. If your child reads them quickly, get to the book sooner.

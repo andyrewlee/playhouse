@@ -19,6 +19,8 @@ What research says, in plain words, and where it comes from:
 
 Five minutes. Write like, is, to and and on index cards in big letters, with room under each letter for a dot (one sound) or a red heart (the tricky part). Pull out the old snap word cards I, a, the and see, and the sentence builder strips with the word cards for today's sentences. Pick a favorite picture book with plenty of words on a page. Have a fly swatter or a spatula ready.
 
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-f04-l03-cards-to-cut.pdf), or write them by hand.
+
 ## Questions to ask
 
 - **Warm-up:** Mix like, is, to and and with I, a, the and see, and ask your child to read them. If all eight come in a snap, go straight to the sentence train. If the new ones are slow, map one word at a time.

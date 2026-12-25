@@ -19,6 +19,8 @@ What research says, in plain words, and where it comes from:
 
 Gather the Jake and the Kite mini-book and two or three of your child's favorite earlier mini-books. Pull the three end mark cards: a period, a question mark and an exclamation mark. Write three sentence strips with no end marks: Jake ran, What is it, No, no, no. Sit a stuffed animal in a chair as their audience.
 
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-f10-l04-cards-to-cut.pdf), or write them by hand.
+
 ## Questions to ask
 
 - **Warm-up:** Ask your child to read page 3 of Jake and the Kite twice. If the second read is smoother, go to punctuation voices. If it is still word by word, echo-read first.

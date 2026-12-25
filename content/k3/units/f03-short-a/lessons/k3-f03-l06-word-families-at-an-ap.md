@@ -19,6 +19,8 @@ What research says, in plain words, and where it comes from:
 
 Ten minutes. Make three flip-strips: write at on the right end of one paper strip, an on another, ap on a third. Cut small paper squares with c, h, m, s, r, b, f, p, n, t, v and l to lay in front of them. Set out three bowls (or the three-group sorting mat) with a sticky note on each: at, an, ap. Pull the word cards cat, hat, mat, sat, man, can, fan, van, ran, map, cap, nap, tap, lap, bat and Pat, and the picture cards cat, hat, mat and man.
 
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-f03-l06-cards-to-cut.pdf), or write them by hand.
+
 ## Questions to ask
 
 - **Warm-up:** Show cat, man and map and ask "Which family is each one in?" If your child can tell by the ending, go to the sort. If not, stay with the -at family today.

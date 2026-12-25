@@ -19,6 +19,8 @@ What research says, in plain words, and where it comes from:
 ## Prep
 Five minutes. Set out a toy duck, a rolled-up sock, a shoe with laces, a cup, a small pitcher of water and a ring if you have one. Pull the letter tiles for u, n, t, i and e. Cut out the two-meaning word cards for bat and ring. (Duck and bark have no cards. The toy duck and a tree or a wooden table do that job.) Write the game slips for Stick-On Parts (below) and grab 10 clothespins or coins. Read 'Dot the Duck Ducks' once to yourself and notice the two meanings of duck, bat, bark and ring.
 
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-r08-l05-cards-to-cut.pdf), or write them by hand.
+
 ## Day 1: Teach, step by step (about 15 minutes)
 *Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them. The duck story for Step 2 is the Read-aloud near the end.*
 

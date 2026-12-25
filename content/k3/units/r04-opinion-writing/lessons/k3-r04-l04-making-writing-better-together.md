@@ -19,6 +19,8 @@ What research says, in plain words, and where it comes from:
 
 Five minutes. Make Teddy (any stuffed animal) a skinny sign: 'I like bugs.' with one tiny stick-figure bug. Pull one short opinion page from your child's writing folder (their lesson 3 sentence is ideal). Put out sticky notes, a pencil and one colored pencil just for revising (the 'make it better' pencil). For the game, write one word per small card: I, like, dogs, big, because, they, run, fast, my, and, the, red. Add a few blank cards and a handful of dried beans.
 
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-r04-l04-cards-to-cut.pdf), or write them by hand.
+
 ## Day 1: Teach, step by step (about 15 minutes)
 
 *Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them. 'Leo Makes It Better' is printed near the end, under Read-aloud.*

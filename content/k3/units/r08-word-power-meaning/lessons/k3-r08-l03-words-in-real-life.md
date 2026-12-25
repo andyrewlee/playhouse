@@ -19,6 +19,8 @@ What research says, in plain words, and where it comes from:
 ## Prep
 Five minutes. Find a jar or small box to be the word jar and let your child decorate it if there is time. Write the five words on paper slips: colorful, cozy, noisy, helpful, gentle. Put a sheet of paper on a clipboard or a hard book with a pencil, and write the five words down the left side. Set a timer for one minute but don't start it yet. Read 'The Noticing Walk' once to yourself.
 
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-r08-l03-cards-to-cut.pdf), or write them by hand.
+
 ## Day 1: Teach, step by step (about 15 minutes)
 *Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them. For Step 2, 'The Noticing Walk' is printed further down, under Read-aloud.*
 

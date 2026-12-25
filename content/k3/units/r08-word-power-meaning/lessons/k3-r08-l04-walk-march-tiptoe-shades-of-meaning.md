@@ -19,6 +19,8 @@ What research says, in plain words, and where it comes from:
 ## Prep
 Seven minutes. Clear a strip of floor or a hallway, or go outside if neighbors live below you. At the far end, lay a doll or stuffed animal under a dish towel: the sleeping baby. Put Teddy at the other end. Write nine walking words on index cards, one each: walk, march, tiptoe, stomp, strut, prance, stroll, creep, dash. You read them to your child each time. (The printed action cards have only walk and stroll. Their eating and talking rows are for day 2.) Practice the read-aloud once with a quick march, tiptoe and strut, so you are ready to move along.
 
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-r08-l04-cards-to-cut.pdf), or write them by hand.
+
 ## Day 1: Teach, step by step (about 15 minutes)
 *Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them. 'The Parade of Feet' for Step 2 sits after Hands-on activities.*
 

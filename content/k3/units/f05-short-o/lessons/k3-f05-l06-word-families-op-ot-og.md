@@ -17,7 +17,9 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. Label three paper cups -op, -ot and -og: these are the family houses. Cut word cards for mop, top, hop, pop, cop, pot, cot, hot, dot, not, lot, dog, log, fog, hog, jog, and pull pig and cat from earlier units as surprises. Put the o, p, t and g tiles together, with first-letter tiles beside them. For the game, write -op, -ot and -og on index cards, one set for each player, and drop the tiles b, c, d, f, h, j, l, m, n, p, t and z in a bag.
+Four minutes if you print the cards, five if you write them. Label three paper cups -op, -ot and -og: these are the family houses. Cut word cards for mop, top, hop, pop, cop, pot, cot, hot, dot, not, lot, dog, log, fog, hog, jog, and pull pig and cat from earlier units as surprises. Put the o, p, t and g tiles together, with first-letter tiles beside them. For the game, write -op, -ot and -og on index cards, one set for each player, and drop the tiles b, c, d, f, h, j, l, m, n, p, t and z in a bag.
+
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-f05-l06-cards-to-cut.pdf), or write them by hand.
 
 ## Questions to ask
 

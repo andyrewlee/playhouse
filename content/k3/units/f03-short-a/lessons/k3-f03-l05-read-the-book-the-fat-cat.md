@@ -19,6 +19,8 @@ What research says, in plain words, and where it comes from:
 
 Ten minutes. Print the mini-book, fold it and staple it. The picture boxes are empty on purpose: your child reads first and draws later, so they read the words instead of guessing from pictures. Make word cards for the new book words: fat, sat, had, nap, rat, hat, tan, tap, ran, Bam, and the names Pat and Nat. Have the letter tiles h, a, t and r ready.
 
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-f03-l05-cards-to-cut.pdf), or write them by hand.
+
 ## Questions to ask
 
 - **Warm-up:** Show cat, rat, nap, hat, the and see. If your child reads them quickly, let them read the book on their own. If not, warm up those words first.

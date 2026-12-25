@@ -17,7 +17,9 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. Write "a pit" on a sticky note, as if it were your shopping list, and set out a cooking pot and a hat. Label three bowls a, i and o with sticky notes. Cut word cards for hat, hit, hot, tap, tip, top, pat, pit, pot, map, mop, sip, sap, dig, dog, bag, big, log, lag. Set out the letter tiles and a die for the game.
+Four minutes if you print the cards, five if you write them. Write "a pit" on a sticky note, as if it were your shopping list, and set out a cooking pot and a hat. Label three bowls a, i and o with sticky notes. Cut word cards for hat, hit, hot, tap, tip, top, pat, pit, pot, map, mop, sip, sap, dig, dog, bag, big, log, lag. Set out the letter tiles and a die for the game.
+
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-f05-l02-cards-to-cut.pdf), or write them by hand.
 
 ## Questions to ask
 

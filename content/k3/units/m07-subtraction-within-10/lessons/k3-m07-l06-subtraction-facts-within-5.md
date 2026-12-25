@@ -19,6 +19,8 @@ What research says, in plain words, and where it comes from:
 
 Put 5 counters on the five frame and cut an index card to cover two or three boxes at a time. Lay out the 0-to-5 part of the number line and a small toy as a hopper. For Day 2, write these 12 facts on paper squares, one each: 5 - 0, 5 - 1, 5 - 2, 5 - 3, 5 - 4, 5 - 5, 4 - 1, 4 - 2, 4 - 4, 3 - 1, 3 - 2, 2 - 1. Make the 1-to-3 spinner.
 
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-m07-l06-cards-to-cut.pdf), or write them by hand. Cutting takes about two minutes, writing about three.
+
 ## Questions to ask
 
 - **Warm-up:** Hold up 5 fingers and fold 1 down. "How many are up? Did you count, or did you just know?"

@@ -19,6 +19,8 @@ What research says, in plain words, and where it comes from:
 
 Five minutes. On a paper strip, write "I like my dog." in big letters with wide spaces, and make a second copy to cut up. Write "Jack and Jill went up the hill." in big print on paper. Write your child's name on a card. Pull the letter cards for the first letters of three names your child knows well (for example M for Mom, a friend's first letter and their own). Pick names that start with their letter's usual sound: Charlotte and George don't, so save those. Have scissors ready.
 
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-f02-l02-cards-to-cut.pdf), or write them by hand.
+
 ## Questions to ask
 
 - **Warm-up:** Write "I like my dog." Read it once, then ask your child to tap each word as you read it again. If they land one tap per word and finish on dog, go straight to the cut-up sentence. If their finger runs ahead, slow down and tap together.

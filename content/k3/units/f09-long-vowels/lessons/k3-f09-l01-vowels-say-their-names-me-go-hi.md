@@ -19,6 +19,8 @@ What research says, in plain words, and where it comes from:
 
 Five minutes. Pull the letter tiles a, e, i, o, u, b, d, g, h, m, n, s, t, w and find a toy car (any small toy that rolls). Write the eight words me, he, we, be, go, no, so, hi on eight sticky notes, one word each. Pull the word cards hen, wet, bed, not and him. For Day 2, make the Go and No cards (below) and print the practice page.
 
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-f09-l01-cards-to-cut.pdf), or write them by hand.
+
 ## Questions to ask
 
 - **Warm-up:** Write got and go on a scrap of paper and ask your child to read both. If go comes out "gaw" or "got", slow down in Step 2.

@@ -19,6 +19,8 @@ What research says, in plain words, and where it comes from:
 
 Five minutes. Before your child comes to the table, stick a note on the fridge that says ilikethepig: all small letters, no spaces, no dot. Make a space man by drawing a face on a craft stick. Write T, t, S, s, P, p, I and i on eight small cards. Set out writing paper, a pencil, a few sticky notes and three things they could write about: a toy pig or cat, a pot lid and a map.
 
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-f04-l04-cards-to-cut.pdf), or write them by hand.
+
 ## Questions to ask
 
 - **Warm-up:** Ask your child to write "I see a pig." Look for a capital at the start, a capital I, spaces and a letter for each sound. If all four are there, go fast to their own sentence. If not, spend longer on the fridge note.

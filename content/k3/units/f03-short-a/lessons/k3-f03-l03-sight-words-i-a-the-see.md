@@ -19,6 +19,8 @@ What research says, in plain words, and where it comes from:
 
 Five minutes. Write I, a, the and see on index cards, one word each, big, with room above the letters for a heart. Pull the short a word cards cat, map, man, hat, fan, fat, sat and Pat, and the period card. Pick a favorite picture book and find a page where the word the shows up three to six times; mark it with a sticky note. Label an envelope "Word bank".
 
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-f03-l03-cards-to-cut.pdf), or write them by hand.
+
 ## Questions to ask
 
 - **Warm-up:** Show I, a, the and see in a mixed order. If your child reads each in about 3 seconds, go straight to sentences. If not, teach the heart part of two words today and save the other two.

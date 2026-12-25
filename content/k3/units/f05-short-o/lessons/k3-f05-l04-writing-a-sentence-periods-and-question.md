@@ -17,7 +17,9 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. Stick a note on the front door that says "Can we go" with no end mark. Tape a red circle with a big dot to one craft stick (the stop sign) and a big ? to another (the question hook). Cut sentence strips for The, pot, is, hot, Is, the, Can, can, We, we, go, My, my, dog, hop, it, hat, sit, and the . ? ! cards. For the game, label three paper plates . and ? and ! and roll up a sock.
+Four minutes if you print the cards, six if you write them. Stick a note on the front door that says "Can we go" with no end mark. Tape a red circle with a big dot to one craft stick (the stop sign) and a big ? to another (the question hook). Cut sentence strips for The, pot, is, hot, Is, the, Can, can, We, we, go, My, my, dog, hop, it, hat, sit, and the . ? ! cards. For the game, label three paper plates . and ? and ! and roll up a sock.
+
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-f05-l04-cards-to-cut.pdf), or write them by hand.
 
 ## Questions to ask
 

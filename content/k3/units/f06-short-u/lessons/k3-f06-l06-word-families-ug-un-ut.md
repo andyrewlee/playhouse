@@ -19,6 +19,8 @@ What research says, in plain words, and where it comes from:
 
 Set a mug, a toy bug (or a paper one) and a bath mat or small rug on the floor, and keep a cup nearby. Label three paper cups -ug, -un and -ut: these are the family houses. Cut word cards for bug, rug, hug, mug, jug, tug, dug, sun, run, bun, fun, nut, hut, cut and but, and pull pig, wig, mop, top, cat and hat from earlier units. For the game, write -ug, -un and -ut large on three index cards and set out first-letter tiles face down.
 
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-f06-l06-cards-to-cut.pdf), or write them by hand. Cutting takes about two minutes, writing about four.
+
 ## Questions to ask
 
 - **Warm-up:** Say "/h/ ... ug" and ask your child, "What word?" Then ask them to chop sun into two parts. If both are quick, go straight to the mixed sort. If not, start with the mug, the bug and the rug and listen for their matching ends.

@@ -19,6 +19,8 @@ What research says, in plain words, and where it comes from:
 
 Write hut on a sticky note: this is Grandpa's note (use any grown-up your child knows). Label four bowls a, i, o and u. Cut word cards for bag, big, bug, cap, cop, cup, cat, cot, cut, and 8 sorting cards (cut, cot, fun, fin, cap, cup, rag, big). Set out the letter tiles. For the game, cut four paper strips and write h _ t, b _ g, c _ p and f _ n on them, with a gap in the middle, plus 8 small vowel cards (two each of a, i, o, u).
 
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-f06-l02-cards-to-cut.pdf), or write them by hand. Cutting takes about two minutes, writing about five.
+
 ## Questions to ask
 
 - **Warm-up:** Show hat, hit, hot and hut and ask your child to read all four. If they are quick, go straight to the vowel swap. If one pair wobbles (usually hot and hut), stay with just that pair today.

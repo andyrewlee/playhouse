@@ -19,6 +19,8 @@ What research says, in plain words, and where it comes from:
 
 The night before, soak two big dry beans in a cup of water; keep two dry. Each of the text's six pages has a picture note in brackets, for you only. Draw each one quickly on a sticky note or card (an oval seed, a white squiggle for a root). Add the labels 'seed coat', 'root', 'shoot' and 'leaf' with small arrows on cards 1, 3, 4 and 5, and number the backs 1 to 6. Have a paper towel, a zip-top bag and tape.
 
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-r03-l03-cards-to-cut.pdf), or write them by hand.
+
 ## Day 1: Teach, step by step (about 15 minutes)
 
 *Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them. 'From a Tiny Seed' and its six picture notes are in the Read-aloud section.*

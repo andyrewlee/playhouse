@@ -20,6 +20,8 @@ What research says, in plain words, and where it comes from:
 
 Print, fold and staple 'Bud and the Bug', and read it once yourself. The picture boxes are empty on purpose: your child reads first, then draws. Find last unit's book, Hop, Dog, Hop. Pull the word cards and the snap word cards. For the game, cut out a paper bug and write five labels on index cards: mug, rug, cup, tub, hat.
 
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-f06-l05-cards-to-cut.pdf), or write them by hand.
+
 ## Questions to ask
 
 - **Warm-up:** Show kid, Bud, bug, rug, mug, look, said and you. If your child reads them quickly, go straight to the book. If Bud and bug get mixed up, spend a minute on just those two.

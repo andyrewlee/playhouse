@@ -19,6 +19,8 @@ What research says, in plain words, and where it comes from:
 
 Hide a cap, a jar lid, a small pot and a cup under a dish towel. Cut out the letter tiles and the picture cards for sun, cup, rug, mug and nut. Find an umbrella and a toy car. For the game, write 12 index cards: sun, bug, cup, rug, mug, nut, tub, bun, cat, pig, dog, lid. Practice /u/ once: a short 'uh' from the tummy, not the letter name 'you'.
 
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-f06-l01-cards-to-cut.pdf), or write them by hand.
+
 ## Questions to ask
 
 - **Warm-up:** Hold up the cup and ask your child, "What sound is in the middle of cup?" If they say /u/ straight away, keep the umbrella game short and move on to building words. If they say /o/, give the umbrella game an extra minute.

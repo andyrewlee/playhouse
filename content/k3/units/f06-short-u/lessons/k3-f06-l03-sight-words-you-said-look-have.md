@@ -19,6 +19,8 @@ What research says, in plain words, and where it comes from:
 
 Find a picture book where characters talk a lot, and a two-page spread with said on it several times (count them yourself). Write you, said, look and have on index cards in big letters, with room under each letter for a dot or a heart. Have the 12 earlier snap word cards and the sentence strips ready. For the game, draw a path of 14 squares on a long strip of paper and write a snap word in each square (each new word twice, with a small heart in its square).
 
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-f06-l03-cards-to-cut.pdf), or write them by hand.
+
 ## Questions to ask
 
 - **Warm-up:** Shuffle you, said, look and have into the old snap word pile. If your child reads the new four fast, go straight to the talking sentences. If not, map one word at a time with dots and a heart.

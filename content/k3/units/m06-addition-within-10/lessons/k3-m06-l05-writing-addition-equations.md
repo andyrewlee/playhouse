@@ -19,6 +19,8 @@ What research says, in plain words, and where it comes from:
 
 Cut out the + and = cards and number cards 0 to 10. On three index cards or paper squares write 3 + 2 = 5, 5 = 3 + 2 and 3 + 2 = 6. Put 3 crackers and 2 grapes on a small plate (cut the grapes into quarters before they are eaten). Set out 16 counters, a few small toys, two more plates, paper and a pencil.
 
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-m06-l05-cards-to-cut.pdf), or write them by hand. Cutting takes about two minutes, writing about three.
+
 ## Questions to ask
 
 - **Warm-up:** Point to the + card. "Have you seen this sign somewhere? What do you think it tells us?"

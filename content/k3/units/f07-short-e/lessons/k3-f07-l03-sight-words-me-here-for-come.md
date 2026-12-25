@@ -24,6 +24,8 @@ Five minutes. Write me, here, for and come big on four index cards, with room fo
 - for: f is regular; the "or" sound is new, so the o and r get a heart.
 - come: c and m are regular; the o says /u/ and the e is silent, so the o and the e get hearts.
 
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-f07-l03-cards-to-cut.pdf), or write them by hand.
+
 ## Questions to ask
 
 - **Warm-up:** Flash me, here, for and come among five old snap words and watch your child. If they already read the new ones, go straight to the envelope.

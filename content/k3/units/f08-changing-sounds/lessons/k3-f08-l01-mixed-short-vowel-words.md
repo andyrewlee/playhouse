@@ -17,7 +17,9 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. Put a cup, a pan, a pen, a lid and a pot in a pillowcase (one for each vowel). Lay the five red vowel tiles in a row: a, e, i, o, u. Pull about 20 word cards with mixed vowels: cap, map, fan, bed, web, ten, pig, kid, sit, hot, mop, fox, sun, rug, cup, jet, dig, cot, nap, bus. Write 4 silly words on index cards: fip, dat, zom, ruk. Have buttons or cereal pieces, sticky notes and a pencil. For the game, draw two paper strips with five boxes labeled a, e, i, o, u.
+Four minutes if you print the cards, five if you write them. Put a cup, a pan, a pen, a lid and a pot in a pillowcase (one for each vowel). Lay the five red vowel tiles in a row: a, e, i, o, u. Pull about 20 word cards with mixed vowels: cap, map, fan, bed, web, ten, pig, kid, sit, hot, mop, fox, sun, rug, cup, jet, dig, cot, nap, bus. Write 4 silly words on index cards: fip, dat, zom, ruk. Have buttons or cereal pieces, sticky notes and a pencil. For the game, draw two paper strips with five boxes labeled a, e, i, o, u.
+
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-f08-l01-cards-to-cut.pdf), or write them by hand.
 
 ## Questions to ask
 

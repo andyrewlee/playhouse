@@ -19,6 +19,8 @@ What research says, in plain words, and where it comes from:
 
 Hide 2 socks behind your back and keep 1 more in your pocket. Pull the word cards and an extra s tile. Write on paper: I see two cats. Three pigs sat. For the store game, set out 3 cups, 3 pens, 2 mugs and 2 lids, and write eight shopping cards: one cup, two cups, one pen, two pens, one mug, two mugs, one lid, two lids.
 
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-f10-l05-cards-to-cut.pdf), or write them by hand. Cutting takes about one minute, writing about two.
+
 ## Questions to ask
 
 - **Warm-up:** Show one cup, then two, and ask "One cup, two...?" If your child says cups, go to reading words with -s. If not, start with the socks behind your back.

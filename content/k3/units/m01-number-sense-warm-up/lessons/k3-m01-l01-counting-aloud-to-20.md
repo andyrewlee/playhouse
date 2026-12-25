@@ -17,7 +17,9 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. Write 1 to 20 on 20 sticky notes, one number each, stacked in order with 1 on top. Pick a small toy bear (or any figure) to ride the elevator. Tape the 0 to 20 number line along the table edge. Keep a pencil and scrap paper for the highest number your child reaches alone. For the game, set out a die and a second small toy.
+Four minutes if you print the cards, five if you write them. Write 1 to 20 on 20 sticky notes, one number each, stacked in order with 1 on top. Pick a small toy bear (or any figure) to ride the elevator. Tape the 0 to 20 number line along the table edge. Keep a pencil and scrap paper for the highest number your child reaches alone. For the game, set out a die and a second small toy.
+
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-m01-l01-cards-to-cut.pdf), or write them by hand.
 
 ## Questions to ask
 

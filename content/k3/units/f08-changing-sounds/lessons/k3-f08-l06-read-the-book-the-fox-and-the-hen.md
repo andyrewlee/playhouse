@@ -19,6 +19,8 @@ What research says, in plain words, and where it comes from:
 
 Print The Fox and the Hen mini-book, fold and staple it, and read it yourself once: every word is a short-vowel word or one of your child's sight words. Pull the sight word cards here, said, come, play, little, down, was and have, and write word cards for the story words Meg, fox, hen, log, mud, box, sad, bad, pal, tag and sun. Draw a fox face on a paper lunch bag and cut a mouth slot in it.
 
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-f08-l06-cards-to-cut.pdf), or write them by hand. Cutting takes about one minute, writing about two.
+
 ## Questions to ask
 
 - **Warm-up:** Show fox, hen, box, pal, sad, play, little, down and was. If your child reads them quickly, go to the book soon. If not, feed the fox all the cards twice.

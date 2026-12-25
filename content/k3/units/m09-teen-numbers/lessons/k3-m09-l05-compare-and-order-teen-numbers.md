@@ -19,6 +19,8 @@ What research says, in plain words, and where it comes from:
 
 Five minutes. Write 12, 15, 18 and 21 in big numbers on four sticky notes. Set out two double ten frame mats, 40 counters, number cards 11 to 19, the number line 0 to 20, and a small bowl of crackers.
 
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-m09-l05-cards-to-cut.pdf), or write them by hand.
+
 ## Questions to ask
 
 - **Warm-up:** "Which is more, 7 or 9? How do you know?" If your child answers quickly and explains, start with the sticky notes. If they guess, line up 7 and 9 crackers one to one first.

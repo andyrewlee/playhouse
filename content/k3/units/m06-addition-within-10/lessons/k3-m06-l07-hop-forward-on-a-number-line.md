@@ -19,6 +19,8 @@ What research says, in plain words, and where it comes from:
 
 Tape a straight line on the floor. Tape sticky notes or paper squares numbered 0 to 10 down beside it, one big step apart, left to right (loose paper slips under a hopping foot). Print the 0-to-10 number line and pick a small toy to be the hopper. Have Teddy (any stuffed animal) nearby, plus a pencil. If you have stairs, you'll start there. Stepping, rolling or moving a toy along the line all count as hopping.
 
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-m06-l07-cards-to-cut.pdf), or write them by hand. Cutting takes about one minute, writing about two.
+
 ## Questions to ask
 
 - **Warm-up:** Stand at the bottom of the stairs. "If you start on step 4 and climb 3 more, which step will you be on? Guess before you climb."

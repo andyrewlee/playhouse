@@ -17,7 +17,9 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. Write ig on the side of a paper cup. Write -it, -ig and -in on three more cups: the family houses. Cut word cards for sit, kit, fit, bit, hit, pig, wig, dig, big, jig, pin, fin, tin, win and bin. Pull out the picture cards pig, wig, pin and dig, and the letter tiles b, d, f, h, j, k, p, s, t and w.
+Four minutes if you print the cards, five if you write them. Write ig on the side of a paper cup. Write -it, -ig and -in on three more cups: the family houses. Cut word cards for sit, kit, fit, bit, hit, pig, wig, dig, big, jig, pin, fin, tin, win and bin. Pull out the picture cards pig, wig, pin and dig, and the letter tiles b, d, f, h, j, k, p, s, t and w.
+
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-f04-l06-cards-to-cut.pdf), or write them by hand.
 
 ## Questions to ask
 

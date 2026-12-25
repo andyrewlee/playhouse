@@ -17,7 +17,9 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. On a scrap of paper write "Iseeacat." with no spaces and fold it like a secret note. On a paper strip write "I see a cat." with big spaces, and make a second copy cut into word cards. Write "The dog can run." in big print on another strip. Draw a face on a craft stick: that's the space stick. Set out about 10 LEGO bricks or blocks and the letter cards c, s, d and r.
+Four minutes if you print the cards, five if you write them. On a scrap of paper write "Iseeacat." with no spaces and fold it like a secret note. On a paper strip write "I see a cat." with big spaces, and make a second copy cut into word cards. Write "The dog can run." in big print on another strip. Draw a face on a craft stick: that's the space stick. Set out about 10 LEGO bricks or blocks and the letter cards c, s, d and r.
+
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-f02-l03-cards-to-cut.pdf), or write them by hand.
 
 ## Questions to ask
 

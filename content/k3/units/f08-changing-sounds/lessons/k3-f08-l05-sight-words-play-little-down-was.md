@@ -24,6 +24,8 @@ Write play, little, down and was on index cards in big letters, plus one card th
 - was: w is regular. The a says /u/ and the s says /z/, so a and s get hearts.  
 Hide six known sight word cards (me, here, for, come, said, look) under three upside-down cups, two under each. Write three sentences on paper strips: We can play. Sit down here. It was a little cat. Tape the four new cards low on a wall and have a flashlight ready.
 
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-f08-l05-cards-to-cut.pdf), or write them by hand. Cutting takes about two minutes, writing about four.
+
 ## Questions to ask
 
 - **Warm-up:** Lift a cup and show come and said. If your child reads both in a snap, move quickly to the new words. If they sound them out, do all six cards before you start.

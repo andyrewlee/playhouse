@@ -19,6 +19,8 @@ What research says, in plain words, and where it comes from:
 
 Five minutes. Set out the letter tiles a, m, s, t, n, f, c, p, h, r and b (your child's notes from 'Letters and Sounds Warm-Up' show which sounds are quick). Find three paper lunch bags and put one thing in each: a placemat in the first, a small toy person in the second, a paper fan (fold a scrap of paper back and forth) in the third. Fold each bag shut and stick a note on the front in big lowercase letters, with a dot under each letter: mat, man, fan. Write cat, hat, tap and pan on cards the same way, and keep their picture cards face down.
 
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-f03-l01-cards-to-cut.pdf), or write them by hand.
+
 ## Questions to ask
 
 - **Warm-up:** Write mat, sat and zat and ask your child to read them. If they read all three, go on to stop sounds like the c in cat. If not, stay with stretchy words today.

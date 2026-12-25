@@ -17,7 +17,9 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. Cut out the letter tiles a, i, b, c, d, f, g, h, l, m, n, p, s and t; keep the i tile in your pocket. Set out a pot lid, a toy car and a small mirror. Write sit, pig, lid, pin, fin and dig on six sticky notes, and put their things nearby: a chair, a toy pig or the pig card, a closed safety pin, the fin card and a big spoon. Practice /i/ yourself: short and clipped, like the start of itchy, never the letter name "eye".
+Four minutes if you print the cards, five if you write them. Cut out the letter tiles a, i, b, c, d, f, g, h, l, m, n, p, s and t; keep the i tile in your pocket. Set out a pot lid, a toy car and a small mirror. Write sit, pig, lid, pin, fin and dig on six sticky notes, and put their things nearby: a chair, a toy pig or the pig card, a closed safety pin, the fin card and a big spoon. Practice /i/ yourself: short and clipped, like the start of itchy, never the letter name "eye".
+
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-f04-l01-cards-to-cut.pdf), or write them by hand.
 
 ## Questions to ask
 

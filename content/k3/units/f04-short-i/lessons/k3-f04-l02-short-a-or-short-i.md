@@ -19,6 +19,8 @@ What research says, in plain words, and where it comes from:
 
 Five minutes. Put a small pan (a toy one is fine) and a closed safety pin in a paper bag. Write pin on an index card: that is Nat's note. Cut the word cards pan, pin, bat, bit, sat, sit, fan, fin, tap, tip, ham, him, dig and bag. Label two bowls a and i. Set out the letter tiles a, i, p, n, b, t, s, f, h, m, d and g.
 
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-f04-l02-cards-to-cut.pdf), or write them by hand.
+
 ## Questions to ask
 
 - **Warm-up:** Hand your child Nat's note and the bag. If they read pin and pull out the pin, the hook goes fast; spend the time on the sneaky swap. If they pull out the pan, slow down and stay with twin pairs today.

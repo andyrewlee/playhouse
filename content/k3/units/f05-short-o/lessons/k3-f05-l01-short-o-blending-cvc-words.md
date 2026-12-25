@@ -19,6 +19,8 @@ What research says, in plain words, and where it comes from:
 
 Five minutes. Set out letter tiles (o, a, i, d, g, m, p, t, h, l, c, n) and hide the o under an upside-down paper cup. Put an empty cooking pot, a hand mirror, a toy car and the picture cards on the table. For the game, write hop, mop, dog, log, top, cot, nod, got, pig, cat, hit and hot on index cards, draw a flame beside hot, and drop them in the pot. Practice /o/ yourself: mouth wide and round, short, like 'ahh' at the doctor's, not the letter name 'oh'.
 
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-f05-l01-cards-to-cut.pdf), or write them by hand.
+
 ## Questions to ask
 
 - **Warm-up:** Tap the pot and ask "What sound is in the middle of pot?" Then build mop for your child to read. If /o/ comes out as 'oh', open wide together in the mirror.

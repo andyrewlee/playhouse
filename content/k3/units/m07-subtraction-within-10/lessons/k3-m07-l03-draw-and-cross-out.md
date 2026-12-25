@@ -19,6 +19,8 @@ What research says, in plain words, and where it comes from:
 
 Before your child comes, draw Teddy's "cupcake picture" on paper: 7 circles, a gap, then 3 more circles, with "10" written beside it. Put 7 crackers on a plate. Have paper, a pencil, a red crayon, the ten frame and 10 counters ready, and sit Teddy (any stuffed animal) at the table. For Day 2, cut 8 paper squares and write 1, 2, 3 or 4 on each, two of each number.
 
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-m07-l03-cards-to-cut.pdf), or write them by hand.
+
 ## Questions to ask
 
 - **Warm-up:** "If I eat a cracker, is it still on the plate? How could we show that on paper?"

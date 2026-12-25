@@ -19,6 +19,8 @@ What research says, in plain words, and where it comes from:
 
 Pull the six new word cards, the heart word cards she, they, are, what, said and here, and number cards 1, 2 and 3. Write each new word large on paper with sound boxes under it: where (2: /w/ /air/), do (2), one (3: /w/ /u/ /n/), two (2: /t/ /oo/), three (3: /th/ /r/ /ē/), with (3: /w/ /i/ /th/). Hide your child's hat somewhere easy to find. Set out a red crayon, a bowl of crackers and a teddy bear called Ted. For day 2, write the six new words twice each on twelve index cards, and Where is Ted? on one more.
 
+**Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-f10-l03-cards-to-cut.pdf), or write them by hand. Cutting takes about two minutes, writing about three.
+
 ## Questions to ask
 
 - **Warm-up:** Slip where, do, one, two, three and with into a stack of old heart words and ask your child to read the stack. Words they read in a blink can skip the mapping; the rest get mapped one at a time.
