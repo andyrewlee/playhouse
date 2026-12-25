@@ -9,7 +9,7 @@ Do the check after lesson 7, over two sittings of about 40 minutes, then two lon
 - **Sitting 2 (items 10 to 18 and the mixed items):** reread Middle C together first. For item 12, your child reads The High Dive silently and tells you what they picture; then you perform it. For item 16, your child reads the part of Part 2 silently first; then you read it aloud. Before item 17, remind your child of Three Mornings at Cutter's Landing; you may reread it together, but don't retell it. Your child reads the poem alone in item 18.
 - **Performing the poem (item 12):** read stanza 1 slowly, as if looking down from a great height. Read stanza 2 a little faster and more nervously. Before stanza 3, stop and wait a full five seconds, then say "But I would." quietly and firmly. Read stanza 4 steadily, like someone walking. In the last stanza, pause after "Then air." and after "Then nothing.", then speed up and get louder and happier on "see? see? see?"
 - **Reading part of Part 2 aloud (item 16):** after "I stopped." wait silently for a full four seconds. Say the brother's line in a small, high voice, as if from a few rows away. Laugh softly where the story says people laughed. Slow right down on "Nobody was judging. They were waiting."
-- **Sittings 3 and 4 (M3 and M4):** your child reads a new story and a short memoir, as long as the ones on a state test for this grade, and answers and writes without help. Read the directions aloud if they ask, but don't explain the text or a word in it. If it is too long, stop and finish the next day. To score the writing, use Scoring the writing in the year-end check: its scores for order and for sentences fit any piece, and the score for facts is for details from the texts here.
+- **Sittings 3 and 4 (M3 and M4):** your child reads a new story and a short memoir, as long as the ones on a state test for this grade, and answers and writes without help. Read the directions aloud if they ask, but don't explain the text or a word in it. If it is too long, stop and finish the next day. To score the writing, use Scoring M4, below.
 - **Ask each item once.** You may repeat it once. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.
 - **Don't say "wrong".** Say "Thanks!" or "Interesting thinking!" after each answer.
 - **Evidence must be real.** In items 1, 8 and 9, score Got it only when the evidence is in the story, quoted or closely paraphrased; your child may look at the page.
@@ -132,6 +132,28 @@ M4. (RL.6.3 and RL.6.2) **Writing about what you read.** On another day, with th
 - **A summary.** It keeps the main events and leaves out small details and opinions, even true ones.
 - **"Use two details."** Say your answer. Give two pieces of evidence. Then say what they show. Three or four sentences are enough.
 - **A question about two texts.** Say one thing that is true of both and one thing that isn't. Give evidence from each. Don't write all about one and then all about the other.
+
+#### Scoring M4
+
+*For you, not your child.* Read the piece twice and give three scores. If you can't decide between two, give the lower one.
+
+**Ideas and order**
+
+- **4:** One claim covers both texts. The paragraphs are built on ideas, not on one text and then the other. It gives a likeness and a difference that matter, and the ending says what they show.
+- **3:** A clear likeness and a clear difference in how the two deal with the loss, in a sensible order. The links are plain, or the ending only repeats.
+- **2:** It retells each text, or the likeness or the difference is missing or says little, such as "one is a tree and one is soup".
+- **1:** A few sentences, or nothing that answers the task.
+
+**Details from the text**
+
+- **4:** Exact evidence from both texts, each piece explained.
+- **3:** Evidence that fits from both texts, with most of it explained.
+- **2:** Evidence dropped in with little explaining, or all from one text.
+- **1:** One detail or none, details that are wrong, or sentences mostly copied.
+
+**Sentences and spelling:** give 2, 1 or 0, as in Scoring the writing in the year-end check.
+
+M4 is Got it with at least a 3, a 3 and a 1. It is Not yet if ideas or details get a 1. Anything between is With help. Then tell your child one thing that worked, and choose one thing from the lowest score to try again.
 
 #### The Pound Tree
 

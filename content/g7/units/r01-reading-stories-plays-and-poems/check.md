@@ -8,7 +8,7 @@ Do the check after lesson 7, over two sittings of about 40 minutes, then two lon
 - **Sitting 1 (items 1 to 9):** read The Warm Wednesday together, taking turns by paragraph. Your child reads Part 1 alone in item 7. For item 6, your child reads the sonnet aloud once first.
 - **Sitting 2 (items 10 to 18 and the mixed items):** this one is longer, about an hour. Stop after item 14 if you need to, and do the rest another day. Reread The Warm Wednesday together first. For item 12, your child reads Part 2 silently, then you perform the radio reading. For item 13, read Rosa Alone together, with your child reading Rosa. For items 15 and 17, your child reads the historical account aloud first. For item 16, read the film shot list together. Your child reads the sonnet alone in item 18.
 - **The radio reading (item 12):** read Part 2 aloud with sound effects. Before paragraph 12, tap a spoon very fast on a pot for the rivets, then hum one long, low note, then crumple a paper bag hard for the tank splitting. Read paragraph 14 fast and loud, getting faster. Read paragraph 16 slowly, with a pause after each step: "one step, two steps, three." Then stop and wait five seconds in silence before the last paragraph.
-- **Sittings 3 and 4 (M3 and M4):** your child reads a new story and a short article, as long as the ones on a state test for this grade, and answers and writes without help. Read the directions aloud if they ask, but don't explain the text or a word in it. If it is too long, stop and finish the next day. To score the writing, use Scoring the writing in the year-end check: its scores for order and for sentences fit any piece, and the score for facts is for details from the texts here.
+- **Sittings 3 and 4 (M3 and M4):** your child reads a new story and a short article, as long as the ones on a state test for this grade, and answers and writes without help. Read the directions aloud if they ask, but don't explain the text or a word in it. If it is too long, stop and finish the next day. To score the writing, use Scoring M4, below.
 - **Ask each item once.** You may repeat it once. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help" and move on cheerfully.
 - **Don't say "wrong."** Say "Thanks!" or "Interesting thinking!" after each answer.
 - **Evidence must be real.** In items 1, 5, 8, 9 and 14, score Got it only when the evidence is in the text, quoted or closely paraphrased, and there is enough of it: at least three pieces in item 1, and evidence for both halves in item 8. Your child may look at the page.
@@ -156,6 +156,28 @@ M4. (RL.7.2 and RL.7.3) **Writing about what you read.** On another day, with th
 - **"Use two details."** Say your answer. Give two pieces of evidence. Then say what they show. Three or four sentences are enough.
 - **A question about two texts.** Find the idea that both writers share, and say it as a sentence with no names in it. Then show how each writer builds it. The ways will differ, and that is part of the answer.
 
+#### Scoring M4
+
+*For you, not your child.* Read the piece twice and give three scores. If you can't decide between two, give the lower one.
+
+**Ideas and order**
+
+- **4:** The shared belief is an exact sentence, and every paragraph shows how a writer builds it. It says how the two ways differ, the style is formal, and the ending grows out of the essay.
+- **3:** The shared belief is a sentence, and both texts are used for it, in a sensible order. The links are plain, or the ending only repeats. The style is mostly formal.
+- **2:** The belief is vague, or the piece mostly retells the two texts.
+- **1:** A few sentences, or nothing that answers the task.
+
+**Details from the text**
+
+- **4:** Well-chosen evidence from both texts, each piece with how it shows the belief.
+- **3:** Evidence that fits from both texts, with most of it explained.
+- **2:** Evidence dropped in with little explaining, or all from one text.
+- **1:** One detail or none, details that are wrong, or sentences mostly copied.
+
+**Sentences and spelling:** give 2, 1 or 0, as in Scoring the writing in the year-end check.
+
+M4 is Got it with at least a 3, a 3 and a 1. It is Not yet if ideas or details get a 1. Anything between is With help. Then tell your child one thing that worked, and choose one thing from the lowest score to try again.
+
 #### Station Nine
 
 At seven o'clock every morning, before she had eaten or spoken to anybody, Ines Valdivia put on her father's rubber boots, walked to the fence post at the end of the garden and read the rain.
@@ -178,7 +200,7 @@ Her first answer was four paragraphs long and contained the word *insulting*. Sh
 
 She thought about that, and then she deleted it.
 
-On Saturday she got on her bicycle with a camera, a tape measure and her notebook, and rode along Carver Road toward Station Ten, stopping every quarter of a mile. Near her own house, the grass in the ditch was combed flat, all in one direction, and a line of dried leaves and twigs ran along the fence eleven inches above the ground. Half a mile on, the line had dropped to four inches. At a mile there was no line at all, and the dust in the ditch looked as if it hadn't been touched since spring. She turned around and did the same thing on the other side, toward Station Eight. Then she knocked at the houses in between and asked each person the same question. It was not "Did it rain a lot here?" but "What did you see on the morning of the ninth?", because she didn't want to put the answer into their mouths. Mrs. Oyelaran had seen her wheelbarrow, which she had left out empty, full to the brim. The Dunns, who lived a mile away, had watered their tomatoes.
+On Saturday she got on her bicycle with a camera, a tape measure and her notebook, and rode along Carver Road toward Station Ten, stopping every quarter of a mile. Near her own house, the grass in the ditch was combed flat, all in one direction, and a line of dried leaves and twigs ran along the fence eleven inches above the ground. Half a mile on, the line had dropped to four inches. At a mile there was no line at all, and the dust in the ditch looked as if it hadn't been touched since spring. She turned around and did the same thing on the other side, toward Station Eight. Then she knocked at the houses in between and asked each person the same question. It was not "Did it rain a lot here?" but "What did you see on the morning of the ninth?", because she didn't want to put the answer into their mouths. Mrs. Oyelaran had seen her wheelbarrow, which she had left out empty, half full of water. The Dunns, who lived a mile away, had watered their tomatoes.
 
 She drew it all on a map. It made a stripe, hardly more than a mile wide, with Station Nine in the middle of it.
 
@@ -200,11 +222,11 @@ She crouched until her eye was level, just in case, and wrote down *0.00*.
 
 In 1948 a young scientist named Marie Tharp moved to New York and found work at what is now the Lamont-Doherty Earth Observatory. Ships from the observatory crossed the Atlantic with depth recorders, which sent sound down to the sea floor and timed the echo. The longer the echo took, the deeper the water. Each of these measurements is called a sounding. Tharp could not collect any herself, because women were barred from working on the ships. A geologist named Bruce Heezen went to sea, and she stayed in New York and turned thousands of numbers into drawings of the ocean floor.
 
-In 1952 she lined up about six of these drawings, each a slice across the North Atlantic from west to east. Scientists already knew that a mountain range ran down the middle of the ocean. But Tharp noticed something else. In slice after slice there was a notch at the top of the range, shaped like a V. She concluded that it was a long valley, where the sea floor was pulling apart.
+In 1952 she lined up about six of these drawings, each a slice across the North Atlantic from west to east. Scientists already knew that there were mountains in the middle of the ocean. But Tharp noticed something else. In slice after slice there was a notch at the top of the mountains, shaped like a V. She concluded that it was a long valley, where the sea floor was pulling apart.
 
 That was a daring thing to say. If the floor was pulling apart, then the continents might be moving, and in those days many scientists thought that impossible. Heezen was one of them. He dismissed her idea as "girl talk."
 
-Tharp kept to her measurements. Around the same time, Heezen had hired another scientist, Howard Foster, to mark on a map where earthquakes had happened under the ocean. When the map of earthquakes was laid over hers, the two matched. The earthquakes ran right along her valley. It had taken about a year, but Heezen was convinced.
+Tharp kept to her measurements. Around the same time, Heezen had hired another scientist, Howard Foster, to mark on a map where earthquakes had happened under the ocean. When the map of earthquakes was laid over hers, the two matched. The earthquakes ran right along her valley. It had taken about eight months, but Heezen was convinced that the valley was real.
 
 Tharp finally sailed on a research expedition in 1968. In 1977 she and Heezen published a map of the whole ocean floor, painted by the artist Heinrich Berann. By then most scientists accepted that the continents move, and the valley that had been called girl talk was there for anyone to see.
 

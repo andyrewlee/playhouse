@@ -8,7 +8,7 @@ Do the check after lesson 7, over two sittings of about 30 minutes, then two lon
 - **Before you start:** read The Clock That Stopped and the poem Sunday Morning (below) yourself, and reread The Case of the Missing Trophy and The Flour Footprints from lesson 7. Draw the check picture on a sheet of paper, as described after the poem. Stick figures are fine, but add color: warm yellow for the sunlight.
 - **Sitting 1 (items 1 to 9):** read The Clock That Stopped together, taking turns by paragraph. Before item 7, show the check picture. Before item 8, remind your child of The Case of the Missing Trophy; you may reread it together, but don't retell it. Your child reads alone in item 9.
 - **Sitting 2 (items 10 to 18 and the mixed items):** reread the story together first, and have the poem and the check picture ready. Read the poem aloud once before item 14. For item 16, you need a pencil to tap. Before item 17, remind your child of The Flour Footprints. Your child reads alone in item 18.
-- **Sittings 3 and 4 (M3 and M4):** your child reads a new story and a poem, as long as the ones on a state test for this grade, and answers and writes without help. Read the directions aloud if they ask, but don't explain the text or a word in it. If it is too long, stop and finish the next day. To score the writing, use Scoring the writing in the year-end check: its scores for order and for sentences fit any piece, and the score for facts is for details from the texts here.
+- **Sittings 3 and 4 (M3 and M4):** your child reads a new story and a poem, as long as the ones on a state test for this grade, and answers and writes without help. Read the directions aloud if they ask, but don't explain the text or a word in it. If it is too long, stop and finish the next day. To score the writing, use Scoring M4, below.
 - **Ask each item once.** You may repeat it once. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.
 - **Don't say "wrong".** Say "Thanks!" or "Interesting thinking!" after each answer.
 - **Quotes must be exact.** In items 1 and 10, score Got it only when the quotes match the story word for word; your child may look at the page.
@@ -116,6 +116,28 @@ M4. (RL.5.2 and RL.5.5) **Writing about what you read.** On another day, with th
 - **Tone.** The tone is the feeling in the writing, such as gloomy, playful or proud. Find the words that make it. At the start of The Clock That Stopped, *silent*, *still* and *dust* make the house feel sad.
 - **"Use two details."** Say your answer. Give two things from the text. Then say what they show. Three or four sentences are enough.
 - **A theme that two texts share.** Say it as a sentence about life, with no names in it. Then show how each text gets there.
+
+#### Scoring M4
+
+*For you, not your child.* Read the piece twice and give three scores. If you can't decide between two, give the lower one.
+
+**Ideas and order**
+
+- **4:** The theme is a sentence about life, and every paragraph shows how the story or the poem builds it. Links join the two, and the ending adds something.
+- **3:** The theme is a sentence, and both texts are used for it, in a sensible order. The links are plain, or the ending only repeats.
+- **2:** The theme is one word or a topic, or the piece mostly retells.
+- **1:** A few sentences, or nothing that answers the task.
+
+**Details from the text**
+
+- **4:** Exact words from both, each with what they show.
+- **3:** Exact words or details from both, with at least one from each explained.
+- **2:** Quotations or details left to speak for themselves, or all from one text.
+- **1:** One detail or none, details that are wrong, or sentences mostly copied.
+
+**Sentences and spelling:** give 2, 1 or 0, as in Scoring the writing in the year-end check.
+
+M4 is Got it with at least a 3, a 3 and a 1. It is Not yet if ideas or details get a 1. Anything between is With help. Then tell your child one thing that worked, and choose one thing from the lowest score to try again.
 
 #### The Middle of the Dragon
 

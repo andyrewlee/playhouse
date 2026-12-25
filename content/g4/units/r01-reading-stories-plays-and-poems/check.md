@@ -8,7 +8,7 @@ Do the check after lesson 7, over two sittings of about 30 minutes, then two lon
 - **Before you start:** read The Kite That Wouldn't Fly, the scene Festival Day and the poem Kite (below) yourself, and reread Theseus and the Minotaur and Momotaro from lesson 7. Draw the check picture on a sheet of paper, as described after the scene. Stick figures are fine. Practice the scene once so you can perform it.
 - **Sitting 1 (items 1 to 9):** your child reads The Kite That Wouldn't Fly with you, taking turns by paragraph. Before item 6, hand your child the scene; before item 7, perform it. Before item 8, remind your child of the two tale titles; you may reread them together, but don't retell them. Your child reads alone in item 9.
 - **Sitting 2 (items 10 to 18 and the mixed items):** reread the story and the scene together first, and have the poem and the check picture ready. Your child reads alone in item 18.
-- **Sittings 3 and 4 (M3 and M4):** your child reads a new story and a short article, as long as the ones on a state test for this grade, and answers and writes without help. Read the directions aloud if they ask, but don't explain the text or a word in it. If it is too long, stop and finish the next day. To score the writing, use Scoring the writing in the year-end check: its scores for order and for sentences fit any piece, and the score for facts is for details from the texts here.
+- **Sittings 3 and 4 (M3 and M4):** your child reads a new story and a short article, as long as the ones on a state test for this grade, and answers and writes without help. Read the directions aloud if they ask, but don't explain the text or a word in it. If it is too long, stop and finish the next day. To score the writing, use Scoring M4, below.
 - **Ask each item once.** You may repeat it once. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.
 - **Don't say "wrong".** Say "Thanks!" or "Interesting thinking!" after each answer.
 - **Scoring:** each item is Got it (right without help), With help, or Not yet. A standard is secure when both its items are Got it. The two mixed items at the end (M1 and M2) put two skills together; they show whether your child can use the skills at once, and they don't count toward any one standard.
@@ -135,6 +135,28 @@ M4. (RL.4.3 and RL.4.2) **Writing about what you read.** On another day, with th
 - **"Use two details."** Say your answer. Give two things from the text. Then say what they show. Three or four sentences are enough.
 - **A question about two texts.** Say one thing that is true of both. Then give one detail from each.
 
+#### Scoring M4
+
+*For you, not your child.* Read the piece twice and give three scores. If you can't decide between two, give the lower one.
+
+**Ideas and order**
+
+- **4:** It says what is the same about how the two work, and keeps coming back to it. Each paragraph has one job, linking words join the two, and the ending adds something.
+- **3:** It says one exact thing that is the same, such as that both change what they do after they fail. It may tell about one and then the other, or the ending only repeats.
+- **2:** It tells about each of them, but what is the same is missing or is only "they both try hard".
+- **1:** A few sentences, or nothing that answers the task.
+
+**Details from the text**
+
+- **4:** Exact details from both texts, each with what it shows.
+- **3:** True details from both texts, with some of them explained.
+- **2:** True details in a list, or all from one text.
+- **1:** One detail or none, details that are wrong, or sentences mostly copied.
+
+**Sentences and spelling:** give 2, 1 or 0, as in Scoring the writing in the year-end check.
+
+M4 is Got it with at least a 3, a 3 and a 1. It is Not yet if ideas or details get a 1. Anything between is With help. Then tell your child one thing that worked, and choose one thing from the lowest score to try again.
+
 #### Seven Skips
 
 The first stone Desmond threw went into the lake with a sound like a hiccup. So did the second. So did the next eleven.
@@ -191,7 +213,7 @@ Desmond handed her the pencil.
 
 Wilson Bentley was born in 1865 on a farm in Jericho, Vermont, where a great deal of snow falls. When he was 15, he looked at a snow crystal through his mother's old microscope. He had never seen anything so beautiful, and he wanted other people to see it too.
 
-First he tried to draw what he saw. For about two winters he worked in a cold room at the back of the farmhouse and made hundreds of sketches. But the crystals were full of tiny details, and they melted before he could finish. None of his drawings was as good as the real thing.
+First he tried to draw what he saw. He worked in a cold room at the back of the farmhouse, and by the time he was 17 he had made hundreds of sketches. But the crystals were full of tiny details, and they melted before he could finish. None of his drawings was as good as the real thing.
 
 Then he had another idea. His parents bought him a camera, and he fastened it to a microscope. For more than a year, nothing worked. He failed again and again. He kept changing what he did, and he learned to work fast, before a crystal could change its shape. On January 15, 1885, when he was 19, he took his first good photograph of a snow crystal.
 

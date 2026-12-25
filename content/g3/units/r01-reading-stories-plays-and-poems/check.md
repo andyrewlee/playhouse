@@ -8,7 +8,7 @@ Do the check after lesson 7, over two sittings of about 20 minutes, then two lon
 - **Before you start:** read The Lemonade Plan, the poem Summer Storm and the fable The Crow and the Pitcher (below) yourself, and reread the two Badger and Wren stories from lesson 7. Draw the check picture on a sheet of paper, as described after the story. Stick figures are fine.
 - **Sitting 1 (items 1 to 9):** your child reads The Lemonade Plan with you, taking turns by paragraph, with the check picture beside Chapter 2. Before item 7, read The Crow and the Pitcher aloud. Before item 8, remind your child of the two Badger and Wren titles; you may reread them, but don't retell them. Your child reads alone in item 9.
 - **Sitting 2 (items 10 to 18 and the mixed items):** reread The Lemonade Plan and Summer Storm together first. Your child reads alone in item 18.
-- **Sittings 3 and 4 (M3 and M4):** your child reads one new story, as long as the ones on a state test for this grade, and answers and writes without help. Read the directions aloud if they ask, but don't explain the text or a word in it. If it is too long, stop and finish the next day. To score the writing, use Scoring the writing in the year-end check: its scores for order and for sentences fit any piece, and the score for facts is for details from the story here.
+- **Sittings 3 and 4 (M3 and M4):** your child reads one new story, as long as the ones on a state test for this grade, and answers and writes without help. Read the directions aloud if they ask, but don't explain the text or a word in it. If it is too long, stop and finish the next day. To score the writing, use Scoring M4, below.
 - **Ask each item once.** You may repeat it once. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.
 - **Don't say "wrong".** Say "Thanks!" or "Nice thinking!" after each answer.
 - **Scoring:** each item is Got it (right without help), With help, or Not yet. A standard is secure when both its items are Got it. The two mixed items at the end (M1 and M2) put two skills together; they show whether your child can use the skills at once, and they don't count toward any one standard.
@@ -112,6 +112,28 @@ M4. (RL.3.3 and RL.3.5) **Writing about what you read.** On another day, with th
 - **A word you don't know.** Put each choice into the sentence in place of the word. Keep the one that makes sense there.
 - **"Why is this part important?"** Cover the part with your hand. What would the reader not understand? Try it with the squirrel and the one car that didn't stop: without them, we wouldn't know how slow the day was.
 - **"Use two details."** Say your answer. Give two things from the story. Then say what they show. Three or four sentences are enough.
+
+#### Scoring M4
+
+*For you, not your child.* Read the piece twice and give three scores. If you can't decide between two, give the lower one.
+
+**Ideas and order**
+
+- **4:** It says how Ezra changes and why each feeling comes. Beginning, middle and end are in order, with linking words, and the ending adds something.
+- **3:** It says how he changes and gives a reason for at least one change. The links are plain (then, next), or the ending only repeats.
+- **2:** It retells what happens, with little about feelings, or one part of the story is missing.
+- **1:** A few sentences, or nothing that answers the task.
+
+**Details from the text**
+
+- **4:** Exact details from the beginning, the middle and the end, each with what it shows.
+- **3:** True details from at least two parts, with one of them explained.
+- **2:** True details in a list, or all from one part.
+- **1:** One detail or none, details that are wrong, or sentences mostly copied.
+
+**Sentences and spelling:** give 2, 1 or 0, as in Scoring the writing in the year-end check.
+
+M4 is Got it with at least a 3, a 3 and a 1. It is Not yet if ideas or details get a 1. Anything between is With help. Then tell your child one thing that worked, and choose one thing from the lowest score to try again.
 
 #### Waffles Falls Asleep
 

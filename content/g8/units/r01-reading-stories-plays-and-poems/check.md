@@ -7,7 +7,7 @@ Do the check after lesson 7, over two sittings of about 40 minutes, then two lon
 - **Before you start:** read the story The Blue Moon, the myth Baucis and Philemon, the play scene The Man in the Gray Coat, the production notes and the poem Recipe for Storm Chili (all below) yourself. Number the story's paragraphs 1 to 22, skipping the part headings.
 - **Sitting 1 (items 1 to 9):** read The Blue Moon together, taking turns by paragraph. Your child reads Part 1 alone in item 7. For item 5, your child reads the myth aloud first. For item 6, read the poem together once first.
 - **Sitting 2 (items 10 to 18 and the mixed items):** reread The Blue Moon together first. For items 12, 15 and 17, read The Man in the Gray Coat together, with your child reading Hal and you reading Vance and June. For items 13 and 16, read the production notes together. Your child reads the poem alone in item 18.
-- **Sittings 3 and 4 (M3 and M4):** your child reads one new story, as long as the ones on a state test for this grade, and answers and writes without help. Read the directions aloud if they ask, but don't explain the text or a word in it. If it is too long, stop and finish the next day. To score the writing, use Scoring the writing in the year-end check: its scores for order and for sentences fit any piece, and the score for facts is for details from the story here.
+- **Sittings 3 and 4 (M3 and M4):** your child reads one new story, as long as the ones on a state test for this grade, and answers and writes without help. Read the directions aloud if they ask, but don't explain the text or a word in it. If it is too long, stop and finish the next day. To score the writing, use Scoring M4, below.
 - **Ask each item once.** You may repeat it once. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help" and move on cheerfully.
 - **Don't say "wrong."** Say "Thanks!" or "Interesting thinking!" after each answer.
 - **Evidence must be real.** In items 1, 8, 9 and 14, score Got it only when the evidence is in the text, quoted or closely paraphrased. In items 1 and 8, your child must also say why the piece they chose is the strongest. Your child may look at the page.
@@ -182,6 +182,28 @@ M4. (RL.8.3 and RL.8.2) **Writing about what you read.** On another day, with th
 - **A summary.** It keeps the main events and leaves out small details and opinions, even true ones.
 - **"Use two details."** Say your answer. Give two pieces of evidence. Then say what they show. Three or four sentences are enough.
 - **"How does the author...?"** This asks about the writing, not only about the events. Name what the author does (a detail held back, a contrast, a line of dialogue, an image that returns), quote it, and say what it makes the reader see or feel.
+
+#### Scoring M4
+
+*For you, not your child.* Read the piece twice and give three scores. If you can't decide between two, give the lower one.
+
+**Ideas and order**
+
+- **4:** One exact claim about the two of them, and every paragraph serves it. It says what the author does and what that makes us see, the style is formal, and the ending says what changes.
+- **3:** A clear claim, all three places in a sensible order, and at least one thing that the author does. The links are plain, or the ending only repeats. The style is mostly formal.
+- **2:** The claim is vague, or the piece mostly retells the story and says nothing about the author's choices.
+- **1:** A few sentences, or nothing that answers the task.
+
+**Details from the text**
+
+- **4:** Well-chosen evidence from the meeting, the drive and the last scene, each piece explained.
+- **3:** Evidence that fits from at least two of the three places, with most of it explained.
+- **2:** Evidence dropped in with little explaining, or all from one place.
+- **1:** One detail or none, details that are wrong, or sentences mostly copied.
+
+**Sentences and spelling:** give 2, 1 or 0, as in Scoring the writing in the year-end check.
+
+M4 is Got it with at least a 3, a 3 and a 1. It is Not yet if ideas or details get a 1. Anything between is With help. Then tell your child one thing that worked, and choose one thing from the lowest score to try again.
 
 #### In Other Words
 
