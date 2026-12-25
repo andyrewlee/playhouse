@@ -52,7 +52,7 @@ const NOT_PROSE = /\b(?:draft|phrases)\b/i
 /** Vowel groups, less a silent e or -ed: close enough for an average over a page. */
 const syllables = (word: string): number => {
 	const w = word.toLowerCase().replace(/[^a-z]/g, "")
-	const silent = (/e$/.test(w) && !/[ley]e$/.test(w)) || (/ed$/.test(w) && !/[td]ed$/.test(w))
+	const silent = (w.endsWith("e") && !/[ley]e$/.test(w)) || (w.endsWith("ed") && !/[td]ed$/.test(w))
 	return Math.max(1, (w.match(/[aeiouy]+/g)?.length ?? 0) - (silent ? 1 : 0))
 }
 
