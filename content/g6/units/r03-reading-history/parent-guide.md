@@ -55,6 +55,18 @@ Think out loud: "Which is primary? The letter. It was written that day by somebo
 - **Thinking that "after" means "because".** Stories train us to expect it. Put *because* in the sentence and see whether the evidence holds up.
 - **Adding what they already know to a summary.** It's true, and they're proud of knowing it. Ask them to point to where the source says it.
 
+## What a good answer sounds like
+
+You ask, "Why did the workers stop work? Which source helps more?"
+
+- **Good:** *Probably because of the pay cuts. The town history says pay "had been cut twice that spring". The owner's letter doesn't mention it, and he would have known. I'd like to read a worker's letter.* A judgment, evidence, and what's still missing.
+- **Nearly:** *Because of the pay cuts. The history says so.* Not quite: it gives the cuts and the date, and we joined them. Ask, "Does it say *because*?"
+- **Not yet:** *Because they were idlers.* They took the owner's word. Ask, "Who wrote that? What did he want people to think?"
+
+You ask whether a source is primary. "Yes, because she wrote it that night" is good. "Yes, because it's old" is nearly there: right answer, wrong reason. Ask what would make an old book secondary.
+
+**To mark a written answer**, underline each fact, and ask which source it came from. Then look for one sentence that weighs the sources, and doesn't only report them.
+
 ## Try it yourself
 
 1. A soldier's diary from 1863, a movie about 1863 and a museum article about the diary: which is primary?

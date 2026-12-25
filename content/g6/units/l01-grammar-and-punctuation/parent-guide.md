@@ -36,6 +36,7 @@ Here's a rough paragraph and the thinking behind the repair.
 
 - **case**: the form a pronoun takes to show its job, such as *I*, *me* or *my*
 - **antecedent**: the noun a pronoun points back to
+- **clause**: a group of words with its own who and what they do, such as *when the bus came*
 - **intensive pronoun**: a *-self* word used only for emphasis
 - **vague pronoun**: one that could point to two nouns, or to none
 - **dialect**: the English of a certain region or community
@@ -49,6 +50,22 @@ Here's a rough paragraph and the thinking behind the repair.
 - **Using *I* everywhere to be safe.** They've been corrected for *me* so often that it seems like a bad word. After *for*, *to* or *between*, *me* is right.
 - **Forgetting the second comma.** They mark where the extra part starts, and then carry on with the thought. Have them put a finger on each end.
 - **Trusting the spell checker.** No red line looks like a promise. But "their going home" is spelled perfectly and still wrong. Read it as "they are going".
+
+## What a good answer sounds like
+
+They fix *He called Kim and I.*
+
+- **Good:** *He called Kim and me.* "Because he called me, not he called I." The repair, and the test behind it.
+- **Nearly:** *He called Kim and me*, "because it sounds better". Today it did. Ask, "What if it hadn't? What's the test?"
+- **Not yet:** *He called Kim and myself.* They're avoiding the choice. Cover *Kim and*, and read it again.
+
+You ask, "Why are there two commas in *Ms. Lin, our coach, blew the whistle*?"
+
+- **Good:** "You could take out *our coach* and still know who."
+- **Nearly:** "It's extra." Ask, "How do you know it's extra?"
+- **Not yet:** "You pause." Lift out the words together, and see what's left.
+
+**To mark a piece**, put a small check beside any line that made you stop, and don't say why. Your child finds the reason. Then count: if one kind of mistake turns up three times, that's next week's habit. A single slip is only a slip. Always say which sentence you liked best.
 
 ## Try it yourself
 

@@ -44,6 +44,7 @@ Think out loud: "The jump is the big moment, and it gets three words. The fall i
 - **narrator**: the voice telling the story
 - **dialogue tag**: the words that say who spoke, such as *she whispered*
 - **pacing**: how fast or slowly the story moves
+- **clause**: a group of words with its own who and what they do, such as *when the bus came*
 - **sensory language**: words for what is seen, heard, smelled, tasted or touched
 - **flashback**: a jump to an earlier time
 - **quick write**: a short piece done in one sitting without stopping to fix things
@@ -55,6 +56,24 @@ Think out loud: "The jump is the big moment, and it gets three words. The fall i
 - **Piling up adjectives to slow a moment down.** They've been told to "add detail". What helps is action, second by second. Ask "What do your hands do next?"
 - **Tripping into a flashback with no warning.** They know when it is, so it's clear to them. Have them put a signal at both ends, such as "Two summers ago" and "Now".
 - **Saving the hero with luck or a dream.** It's a kind way out. Ask what the character could do for themselves.
+
+## What a good answer sounds like
+
+Here is one moment, written three ways.
+
+- **Good:** *I curled my toes over the edge. Below me, someone's radio was playing, very small.* I know how high it is and how it feels, and nobody said *scared*.
+- **Nearly:** *I was terrified. The board was high, scary and wobbly, and my heart was pounding.* The feeling is named, and the details could belong to anyone. Ask, "What did you hear up there?"
+- **Not yet:** *I jumped and it was fun and then we ate.* Ask, "What happened in the ten seconds before you jumped?"
+
+**To mark a story**, ask:
+
+1. Do the first lines make me curious, and tell me where I am?
+2. Is the biggest moment given the most room?
+3. If time jumps, is there a signal going in and coming out?
+4. Does each line of dialogue do something?
+5. Does the ending come from a choice someone made?
+
+Mark one place where you *saw* it, and one where you got lost. "I got lost here" helps a writer more than "this is confusing", because it's about you.
 
 ## Try it yourself
 

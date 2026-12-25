@@ -48,6 +48,20 @@ Think out loud: "The narrator thinks Cass hates the drums. What are the facts? T
 - **Believing the narrator completely.** Narrators have usually been trustworthy until now. Split the page in two: what happened, and what the narrator *says* it means.
 - **Calling the last scene the climax.** The end feels most important. Ask where their heart beat fastest.
 
+## What a good answer sounds like
+
+You ask, "How does Cass really feel about the drums?"
+
+- **Good:** *I think Cass likes the new song and hides it. She was "standing in the hall with her hand on the wall, tapping". People don't tap along to music they hate, and she left only when she was seen.* An idea, the exact words, and why those words prove it.
+- **Nearly:** *Cass likes it because she was tapping.* It's right, and thin. Ask, "Why does tapping prove that? What about the earplugs?"
+- **Not yet:** *Cass hates the drums. She bought earplugs.* They've believed the narrator. Ask, "Which facts don't fit that?"
+
+**To mark a written answer**, look for three parts: the idea, the proof, the explanation. Then ask whether the proof is the strongest one there. Two good sentences beat a page of retelling.
+
+If your child's reading differs from yours, ask for the line that supports it. If there is one, their answer stands.
+
+For a summary, cross out every word that judges, such as *foolishly* or *amazing*. A good one loses nothing.
+
 ## Try it yourself
 
 1. Change one word to make this sentence friendlier: "The kitchen *reeked* of garlic."

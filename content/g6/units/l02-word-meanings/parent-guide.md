@@ -50,6 +50,22 @@ Think out loud: "*Meager* sits before *pot of soup*, so it's describing. What ki
 - **Finding word parts that aren't there.** Once they know *pre-* means before, they see it in *precious*. Take it off and ask whether what's left means anything.
 - **Using the fanciest word in the thesaurus.** Longer looks smarter. But "sleep is *prominent* for your health" isn't English. Every borrowed word should be looked up before it's used.
 
+## What a good answer sounds like
+
+You ask, "What does *meager* mean, and how did you get there?"
+
+- **Good:** "Not enough. They'd had only crackers, and it was one ladle each. I swapped in *tiny* and it worked." A meaning, two clues and a test.
+- **Nearly:** "Small." It's a fair start. Ask, "Small and fine, or small and not enough?"
+- **Not yet:** "Delicious, because they're hungry." It's a clue about the crew, not the soup. Ask, "How much did each of them get?"
+
+You ask, "Why did the writer say the stove *grumbled*?"
+
+- **Good:** "Stoves can't grumble. It makes the room feel as unhappy as the people."
+- **Nearly:** "It's personification." The name is right. Ask, "What does it make you feel?"
+- **Not yet:** "It was loud." Try *hummed* there, and ask what changes.
+
+They write a sentence with *frugal*. "Grandma is frugal, so she washes and reuses jars" shows the meaning. "Grandma is frugal" could mean anything.
+
 ## Try it yourself
 
 1. "The path was so *arduous* that even the strongest hikers stopped to rest." What does *arduous* probably mean?

@@ -38,6 +38,7 @@ Think out loud: "Who is this for? The parks department, which doesn't know me. W
 - **relevant**: actually proving *this* point, not just on the same topic
 - **bias**: leaning to one side, often because the source wants something
 - **transition**: a word or phrase that shows how ideas connect
+- **clause**: a group of words with its own who and what they do, such as *when the bus came*
 - **classification**: sorting things into kinds
 - **call to action**: a sentence that asks the reader to do something
 - **formal style**: careful, respectful writing with no slang or contractions
@@ -47,6 +48,24 @@ Think out loud: "Who is this for? The parks department, which doesn't know me. W
 - **Letting the evidence speak for itself.** The link is obvious to the writer. Cover the number with your hand and ask "So what should I believe now?" Their answer is the missing sentence.
 - **Choosing a transition because it sounds smart.** *Furthermore* feels grown-up. Ask what job it's doing: adding, giving a result, or turning around?
 - **Slipping back into chat at the end.** The hard part is over and they relax: "Anyway, that's my idea!" Read just the last paragraph aloud and listen for the change.
+
+## What a good answer sounds like
+
+Here is one paragraph, written three ways.
+
+- **Good:** *The city should repair the lights in Dale Park. On a walk last week, I counted eleven lamps, and only four worked. This shows that most of the path is dark after sunset.* A claim, evidence, and what it shows.
+- **Nearly:** *The city should repair the lights. I counted eleven lamps, and only four worked. Also, a student tripped.* Two good pieces of evidence, left alone. Ask, "So what does that show?"
+- **Not yet:** *The park is super dark and everyone hates it.* Ask, "Who could fix it? What could you count?"
+
+**To mark a piece**, read it as the person it's written to. Then ask:
+
+1. Could I say no to this claim? If not, it's a fact.
+2. Does each paragraph have one reason, with evidence under it?
+3. After the evidence, does a sentence say what it proves?
+4. Do I trust the sources?
+5. Is it formal to the last line?
+
+For an informative piece, change the first question: do I know by the second sentence what I'll learn? Give one praise and one question for each draft.
 
 ## Try it yourself
 

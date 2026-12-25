@@ -52,6 +52,22 @@ Think out loud: "The main claim is in the first sentence: stay open on winter ev
 - **Saying what a section says when asked what it does.** It's a new kind of question. Try "If I tore this page out, what would the reader not have?"
 - **Trusting an eyewitness about everything.** "They were there!" Yes, and they may be remembering it 50 years later. Ask which facts a record would know better.
 
+## What a good answer sounds like
+
+You ask, "How strong is the case for the market?"
+
+- **Good:** *The count of 90 customers is the best support, because someone recorded it. The part about feeling safer doesn't say how many people were asked. The last sentence is only a feeling.* Each part is weighed, with a reason.
+- **Nearly:** *It's a good argument because it has numbers.* Ask, "Which claim does the number support? What about the rest?"
+- **Not yet:** *I agree, I like markets.* Ask, "What would you say to someone who doesn't?"
+
+You ask, "What does the last sentence do?"
+
+- **Good:** "It makes you like the idea without giving a reason."
+- **Nearly:** "It says people love markets in the snow." That's what it *says*. Ask, "Why did the writer put it there?"
+- **Not yet:** "It ends it." Cover it and ask what's lost.
+
+**To mark a summary**, check that it has the central idea, two or three main supports and no opinion. If it's longer than a third of the text, it's a retelling. Ask what could go.
+
 ## Try it yourself
 
 1. Which one is a central idea: "sleep" or "Teenagers need more sleep than most of them get"?

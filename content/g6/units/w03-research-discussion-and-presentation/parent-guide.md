@@ -50,6 +50,22 @@ Think out loud: "Let me line them up. *Families... a card in the window... the i
 - **Calling true facts good evidence.** "Four square was invented long ago" may be true, and it proves nothing about whether recess should be longer. Ask "What does this *prove*?"
 - **Waiting for a turn instead of listening.** They're holding on to their own point. Make a rule: before you answer, say what the last person said, and get a yes.
 
+## What a good answer sounds like
+
+They use the museum's sentence about the card in the window.
+
+- **Good:** *According to the Pine Falls Museum, a card in the front window told the iceman how much to leave.* A new sentence, the same facts, and credit.
+- **Nearly:** the same sentence, with no museum. Ask, "Who found that out?"
+- **Not yet:** *Families put a card in the window to tell the iceman how many pounds of ice they needed that day (Pine Falls Museum).* There's credit, and it's still the museum's sentence. Close the page and tell it to me.
+
+In a discussion about phones, it's their turn.
+
+- **Good:** "Sam's worried about sleep, and I agree with that part. But couldn't phones stay in the kitchen at night?"
+- **Nearly:** "I disagree with Sam." Ask, "What is Sam's reason, in words Sam would accept?"
+- **Not yet:** "That's dumb." Talk about the idea, never the person. Start again.
+
+**To mark a project**, ask: is the question answered? Are there three sources, and does your child know why each can be trusted? Pick any sentence, and ask them to explain it without looking.
+
 ## Try it yourself
 
 1. Too broad, too narrow or about right? "How did the railroad change our town?"
