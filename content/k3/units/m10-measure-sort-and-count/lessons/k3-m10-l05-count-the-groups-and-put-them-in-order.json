@@ -230,7 +230,7 @@
         "options": [{"picture": "apple", "dots": 3}, {"picture": "banana", "dots": 7}, {"picture": "grapes", "dots": 5}],
         "answer": 1,
         "hints": [
-          "Count the votes for each fruit.",
+          "Count the votes for each fruit. How many apples, bananas and grapes?",
           "Which number is biggest: 3, 7 or 5?"
         ]
       },
@@ -240,7 +240,7 @@
         "options": [{"picture": "apple", "dots": 3}, {"picture": "banana", "dots": 7}, {"picture": "grapes", "dots": 5}],
         "answer": 0,
         "hints": [
-          "Fewest means the smallest number. Count the votes for each fruit.",
+          "Fewest means the smallest number. How many votes does each fruit have?",
           "Which number is smallest: 3, 7 or 5?"
         ]
       },
@@ -253,7 +253,7 @@
         "answer": 5,
         "arrangement": "line",
         "hints": [
-          "Touch each picture once as you count.",
+          "Touch each picture once as you count. Did you skip any?",
           "Count again slowly. What number did you say on the last one?"
         ]
       },
