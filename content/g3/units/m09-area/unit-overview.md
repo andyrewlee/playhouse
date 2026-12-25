@@ -32,7 +32,7 @@ Everything is household or paper. Gather these once and keep them in a box for t
 - 3 by 5 inch index cards
 - A ruler with inches and centimeters, and a yardstick, meter stick or tape measure
 - Inch grid paper and centimeter grid paper (rule lines 1 inch or 1 centimeter apart if you have none)
-- 6 squares of newspaper, each 1 foot on every side
+- 6 squares of newspaper, each 1 foot on every side (wrapping paper or grocery bags cut open work too)
 - Masking tape
 - Sticky notes, all the same size
 - Crayons in three colors, scissors and tape

@@ -74,7 +74,7 @@ About 5 minutes.
 
 ## Day 2: Practice
 
-Your child works the printed page. For 1 to 7, draw each rectangle on its grid, count the squares and write the times fact; the count and the fact should match. Problem 9 needs an index card and a centimeter ruler.
+Your child works the printed page. For 1 to 7, draw each rectangle on its grid, count the squares and write the times fact; the count and the fact should match. Once they've matched three times, your child can draw and multiply, and count only when a fact feels shaky. Problem 9 needs an index card and a centimeter ruler.
 
 1. A rectangle 2 units by 7 units
 2. A rectangle 3 units by 6 units

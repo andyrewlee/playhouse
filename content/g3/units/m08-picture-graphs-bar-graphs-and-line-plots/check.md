@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 6, on a day when your child is rested. It takes about 30 minutes, one-on-one, and can be split over two days.
+Do the check after lesson 6, on a day when your child is rested. Your child draws five graphs, so it takes about 45 minutes, one-on-one. It works best split over two days (items 1 to 5, then items 6 to 10).
 
 - Call it a game: "Let's see all the graph and measuring tricks you know now."
 - Draw the graphs and lines for items 1, 2, 7, 8, 9 and 10 before you start. Draw the line for item 2 with a ruler so it is exactly 3 3/4 inches.

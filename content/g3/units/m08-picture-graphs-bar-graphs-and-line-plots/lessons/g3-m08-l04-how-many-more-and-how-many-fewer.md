@@ -10,7 +10,7 @@ A graph is only useful when you can ask it questions, and "how many more?" and "
 
 ## Prep
 
-About 10 minutes.
+About 10 minutes. The printed page for Day 2 already has the cans graph and the lunch graph on it. Print it now and you only need to draw the bars to cut out.
 
 - On graph paper, draw the Cans for the food drive bar graph: labels Week 1 to Week 4, a scale that counts by 5s from 0 to 60 (one grid square for every 5 cans), and bars at 40, 25, 55 and 30. Use the one your child drew in the last lesson if it has the same scale.
 - On a second sheet of the same graph paper, draw the same four bars again, side by side with a gap between them, so they can be cut out: 8 squares, 5 squares, 11 squares and 6 squares tall.

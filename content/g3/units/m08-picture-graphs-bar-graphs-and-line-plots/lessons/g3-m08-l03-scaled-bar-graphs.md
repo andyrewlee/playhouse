@@ -72,7 +72,7 @@ About 10 minutes.
 
 ## Day 2: Practice
 
-Your child works the printed page. Read any problem aloud, and let them sketch a quick scale in the margin for 1 to 4.
+Your child works the printed page. Read any problem aloud, and let them sketch a quick scale in the margin for 1 to 4. If the graph in 7 came out right and your child is tired of drawing, 10 can be told: which scale, and where each bar ends.
 
 1. On a bar graph of pumpkins picked, the scale counts by 2. Tuesday's bar ends halfway between 8 and 10. How many pumpkins were picked on Tuesday?
 2. The scale counts by 10. The bar for Omar's jumping jacks ends halfway between 40 and 50. How many jumping jacks did Omar do?

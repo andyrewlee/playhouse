@@ -14,8 +14,8 @@ About 15 minutes.
 
 - On four scraps of paper, write: "15 square inches", "15 square centimeters", "15 square feet", "15 inches".
 - Draw or print a sheet of centimeter grid paper and a sheet of inch grid paper (rule lines 1 centimeter or 1 inch apart if you have none).
-- Cut 6 squares of newspaper, each 1 foot (12 inches) on every side.
-- With masking tape, mark a square on the floor with sides of 1 meter. A yardstick is a little short of a meter, so use a meter stick or tape measure for this one.
+- Cut 6 squares of newspaper, each 1 foot (12 inches) on every side. Wrapping paper or grocery bags cut open work too.
+- With masking tape, mark a square on the floor with sides of 1 meter. A yardstick is a little short of a meter, so use a meter stick or tape measure for this one (a meter is about 39 and 3/8 inches).
 - Put out a 3 by 5 inch index card, the paper squares from lesson 1, a pad of sticky notes, about 15 more index cards the same size, a placemat, the ruler and a pencil.
 
 ## Questions to ask
