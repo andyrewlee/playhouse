@@ -106,7 +106,7 @@ That same month, Congress created the Soil Conservation Service to help farmers 
 
 ## Day 2: Practice
 
-Your child answers on the printed page, which repeats both texts. For item 7, help them choose a historical novel, story or film they know and find an encyclopedia entry or museum page about the same time.
+Your child answers on the printed page, which repeats both texts. If time or patience is short, they write 3, 5 and 7 and say the rest. For item 7, help them choose a historical novel, story or film they know and find an encyclopedia entry or museum page about the same time.
 
 1. Name three details from the story that the history account confirms.
 2. Dev's little sister thinks Della was a real girl who lived through Black Sunday. Name two things in the story that the author invented. How do you know?

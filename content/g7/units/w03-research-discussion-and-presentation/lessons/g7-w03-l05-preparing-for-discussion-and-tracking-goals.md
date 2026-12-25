@@ -107,7 +107,7 @@ About 15 minutes.
 
 ## Day 2: Practice
 
-Hold a full discussion of 12 to 15 minutes, with a third person if you can. Your child leads the group in agreeing on goals and roles and keeps the goal cards and cups. Rotate roles so your child has at least one role they didn't have on day 1. Afterward, your child answers these items on the printed page.
+Hold a full discussion of 12 to 15 minutes, with a third person if you can. Your child leads the group in agreeing on goals and roles and keeps the goal cards and cups. Rotate roles so your child has at least one role they didn't have on day 1. Afterward, your child answers these items on the printed page. If time or patience is short, they write 6, 7 and 8 and say the rest.
 
 1. Which piece of your preparation did you use in the discussion? What exactly did you say?
 2. How did your outside fact change the discussion?

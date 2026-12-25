@@ -17,7 +17,7 @@ About 20 minutes.
 - Make four paper "slides": a title sheet with a sketch of the River Thames crowded with boats; a map of London with the Thames running west to east and thick lines along both banks ending at two outfalls east of the city; a bar chart titled "Cholera deaths in London" with three bars (1848 to 1849, about 14,000; 1853 to 1854, about 10,700; 1866, about 5,600), the 1866 bar in a second color labeled "Most deaths in East London, where the new sewers weren't finished"; and a Works Cited sheet.
 - Find a short sound of rushing water on a phone, or set out a jug of water and a bowl to pour.
 - Set out index cards for speaking cards, markers in two colors, a few blank sheets for visuals and your child's research folder from lessons 1 and 2.
-- For day 2, invite a small audience: family, a neighbor or a grandparent on a video call.
+- For day 2, invite a small audience: family, a neighbor or a grandparent on a video call. If your child dreads an audience, one person they trust is enough.
 
 ## Questions to ask
 
@@ -101,7 +101,7 @@ Thank you. I would be happy to answer your questions.
 
 ## Day 2: Practice
 
-Rehearse once more, then present to your audience. Afterward, your child answers these items on the printed page; item 8 is a short talk with the audience.
+Rehearse once more, then present to your audience. Afterward, your child answers these items on the printed page; item 8 is a short talk with the audience. If time or patience is short, they write 4, 5 and 6 and say the rest.
 
 1. What were your two most salient points? Name every way you emphasized each one.
 2. Which fact did you cut to keep the talk focused? Why was it hard to cut?

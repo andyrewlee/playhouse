@@ -119,7 +119,7 @@ Bazalgette's system, completed in 1865, still carries much of London's waste tod
 
 ## Day 2: Practice
 
-Your child answers on the printed page, which repeats the four sources. Items 7 and 8 use your child's own project from lesson 1; give them a sitting of their own, and sit beside your child for any online search.
+Your child answers on the printed page, which repeats the four sources. If time or patience is short, they write 1, 5 and 6 and say 2, 3 and 4. Items 7 and 8 use your child's own project from lesson 1; give them a sitting of their own, and sit beside your child for any online search.
 
 1. Oyelaran typed these searches for a history report and got pages of plumbers and shops. Rewrite each search with stronger terms: (a) "what happened with the stinky river in england" (b) "doctor who found out about cholera"
 2. Source C says Parliament moved to Oxford in 1858. Is that accurate? How do you know?

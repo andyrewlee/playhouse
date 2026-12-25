@@ -17,7 +17,7 @@ About 12 minutes.
 - On a sheet of paper, draw a big plus sign to make four boxes. Label the top "Related", the bottom "Not related", the left "Focused" and the right "Too big or too small". This is the question grid.
 - On a second sheet, write "Question log" with lines for: research question, answer, open questions, next question.
 - Write on a sticky note, folded so it can't be read: "82 miles of main tunnels, about 1,100 miles of street sewers."
-- For day 2, have a library book and one or two reliable websites (a museum, a university, a science agency) ready on a topic your child is curious about.
+- For day 2, have a library book and one or two reliable websites (a museum, a university, a science agency) ready on a topic your child is curious about. Anything with three good sources will do: how the first home video games were made, or an artist the history books left out.
 
 ## Questions to ask
 
@@ -101,7 +101,7 @@ Many experts were not convinced, and the miasma idea lasted for years. In fact, 
 
 ## Day 2: Practice
 
-Your child answers on the printed page, which repeats the three sources. Items 7 and 8 start your child's own project, which carries on in lessons 2 and 7. Finding three sources takes time, so give those two items a day or two of their own, and sit beside your child for any online search.
+Your child answers on the printed page, which repeats the three sources. If time or patience is short, they write 2, 4 and 5 and say 1, 3 and 6. Items 7 and 8 start your child's own project, which carries on in lessons 2 and 7. Finding three sources takes time, so give those two items a day or two of their own, and sit beside your child for any online search.
 
 1. Kofi's class is choosing questions for a two-week library project. Is each one ready for a short research project? Why or why not? (a) "What is the history of cities?" (b) "In what year did Bazalgette's main system open?" (c) "How did London end the Great Stink of 1858?"
 2. Write one sentence about the Great Stink that synthesizes facts from Source 1 and Source 2, with the source numbers in brackets.

@@ -103,7 +103,7 @@ Thank you for listening.
 
 ## Day 2: Practice
 
-Your child answers on the printed page, which has Mateo's essay. Read the speech Four Days Are Enough aloud again for items 5 to 7 without showing it, and have a short opinion piece or letter to the editor ready for item 8.
+Your child answers on the printed page, which has Mateo's essay. If time or patience is short, they write 3, 4 and 8 and say the rest. Read the speech Four Days Are Enough aloud again for items 5 to 7 without showing it, and have a short opinion piece or letter to the editor ready for item 8.
 
 1. Zainab is outlining Mateo's essay for the school paper's editor. Claim, reason or evidence? (a) "Our school should plant a schoolyard forest." (b) "Trees would make our schoolyard cooler." (c) "The blacktop measured 128 degrees Fahrenheit."
 2. On the first day, how much cooler was the shade than the blacktop? Than the open grass? Why does it matter that the club measured on four days, not one?

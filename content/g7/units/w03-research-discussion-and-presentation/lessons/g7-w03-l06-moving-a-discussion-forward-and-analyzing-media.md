@@ -124,7 +124,7 @@ Draw a creek flowing from left to right. In the middle, draw a beaver dam as a t
 
 ## Day 2: Practice
 
-Your child answers on the printed page, which has the interview and the Pond Leveler diagram; the Mill Creek table is repeated larger at item 2. For item 8, use the video, article or display you found.
+Your child answers on the printed page, which has the interview and the Pond Leveler diagram; the Mill Creek table is repeated larger at item 2. If time or patience is short, they write 3, 4 and 6 and say the rest. For item 8, use the video, article or display you found.
 
 1. Write the main idea of the radio interview and two supporting details.
 2. Owen is writing the Mill Creek volunteers' newsletter. How many more bird species were counted in 2023 than in 2021? How many fewer dry days were there?
