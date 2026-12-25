@@ -36,9 +36,9 @@
     },
     {
       "id": "g2-m02-l05-c2",
-      "prompt": "Write 4 + 4 + 4 and 3 + 3 + 3 + 3. Say: 'Could these two sums be the same array? Show me with counters.'",
-      "lookFor": "Yes. Your child builds 3 rows of 4 and shows the 4 columns of 3; both sums are 12.",
-      "ifNotYet": "Build 3 rows of 4, add the rows, then turn the array a quarter turn on the table and add the rows again.",
+      "prompt": "Write 3 + 3 and 2 + 2 + 2. Say: 'Could these two sums be the same array? Show me with counters.'",
+      "lookFor": "Yes. Your child builds 2 rows of 3 and shows the 3 columns of 2; both sums are 6.",
+      "ifNotYet": "Build 2 rows of 3, add the rows, then turn the array a quarter turn on the table and add the rows again.",
       "standards": ["2.OA.C.4"],
       "milestone": "2 of 2 checks right on one day."
     }
@@ -48,7 +48,7 @@
     "worksheets": [
       {
         "title": "Add by rows or by columns",
-        "instructions_parent": "For each array your child writes a sum for the rows and a sum for the columns, like 3 + 3 = 6 and 2 + 2 + 2 = 6. Have them trace a row, then a column, with a finger first. For problem 9 they can draw the array first.",
+        "instructions_parent": "For each array your child writes a sum for the rows and a sum for the columns, each with its total. Have them trace a row, then a column, with a finger first. For problem 9 they can draw the array first.",
         "items": [
           {"type": "problem", "text": "Rows: ______________\nColumns: ______________", "answer": "none", "visual": {"kind": "array", "rows": 2, "cols": 2}},
           {"type": "problem", "text": "Rows: ______________\nColumns: ______________", "answer": "none", "visual": {"kind": "array", "rows": 2, "cols": 3}},
@@ -110,12 +110,12 @@
       },
       {
         "type": "choose",
-        "say": "Is 4 + 4 + 4 the same total as 3 + 3 + 3 + 3?",
+        "say": "Is 5 + 5 + 5 + 5 the same total as 4 + 4 + 4 + 4 + 4?",
         "options": [{"text": "Yes"}, {"text": "No"}],
         "answer": 0,
         "hints": [
-          "Work out 4 + 4 + 4 first.",
-          "Now work out 3 + 3 + 3 + 3. Are the two totals the same?"
+          "Work out 5 + 5 + 5 + 5 first.",
+          "Now work out 4 + 4 + 4 + 4 + 4. Are the two totals the same?"
         ]
       },
       {

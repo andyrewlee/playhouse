@@ -76,8 +76,8 @@
     "screens": [
       {
         "type": "show",
-        "say": "2 equal shares are halves. 3 equal shares are thirds. 4 equal shares are fourths. This circle is cut into thirds, and one third is colored.",
-        "look": {"model": {"kind": "fraction", "parts": 3, "shaded": 1, "as": "circle"}},
+        "say": "2 equal shares are halves. 3 equal shares are thirds. 4 equal shares are fourths. This circle is cut into halves, and one half is colored.",
+        "look": {"model": {"kind": "fraction", "parts": 2, "shaded": 1, "as": "circle"}},
         "show": {"text": "halves: 2, thirds: 3, fourths: 4"}
       },
       {

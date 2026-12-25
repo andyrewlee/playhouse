@@ -80,7 +80,7 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "Line up two things at 0. The extra piece is how much longer one is than the other.", "show": [{"text": "pencil: 7 inches"}, {"text": "crayon: 3 inches"}]},
+      {"type": "show", "say": "The orange bars show a pencil and a crayon. Both start at 0. The pencil ends at 7 and the crayon ends at 3. The extra piece is how much longer the pencil is.", "show": [{"model": {"kind": "ruler", "unit": "inches", "length": 8, "to": 7}}, {"model": {"kind": "ruler", "unit": "inches", "length": 8, "to": 3}}]},
       {
         "type": "equation",
         "say": "A pencil is 7 inches long. A crayon is 3 inches long. How much longer is the pencil?",

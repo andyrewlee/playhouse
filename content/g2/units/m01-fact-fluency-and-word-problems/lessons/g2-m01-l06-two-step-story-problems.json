@@ -26,8 +26,8 @@
   "checks": [
     {
       "id": "g2-m01-l06-c1",
-      "prompt": "Say: 'A bus has 24 people. At the first stop, 6 people get off. At the next stop, 10 people get on. How many people are on the bus now? Tell me your two steps.'",
-      "lookFor": "28, with two steps such as 24 - 6 = 18 and 18 + 10 = 28.",
+      "prompt": "Say: 'A bus has 35 people. At the first stop, 8 people get off. At the next stop, 20 people get on. How many people are on the bus now? Tell me your two steps.'",
+      "lookFor": "47, with two steps such as 35 - 8 = 27 and 27 + 20 = 47.",
       "ifNotYet": "Draw the bus story as a comic in three boxes (start, first stop, next stop) and write a number under each box. Do one two-step story a day like this for a week.",
       "standards": ["2.OA.A.1"],
       "milestone": "3 of 3 checks right on one day."

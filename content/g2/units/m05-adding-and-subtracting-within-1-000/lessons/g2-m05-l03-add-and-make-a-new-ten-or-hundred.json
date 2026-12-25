@@ -25,25 +25,25 @@
   "checks": [
     {
       "id": "g2-m05-l03-c1",
-      "prompt": "Write 247 + 135. Say: 'Add these with the pieces or a quick drawing. Show me where you made a new ten.'",
-      "lookFor": "382. Your child puts 7 and 5 ones together, sees 12 ones, trades 10 of them for a tens strip and adds it to the tens.",
+      "prompt": "Write 328 + 156. Say: 'Add these with the pieces or a quick drawing. Show me where you made a new ten.'",
+      "lookFor": "484. Your child puts 8 and 6 ones together, sees 14 ones, trades 10 of them for a tens strip and adds it to the tens.",
       "ifNotYet": "Play Under a Thousand (in this lesson's hands-on activities) for a week, saying 'ten ones, trade for a ten' each time.",
       "standards": ["2.NBT.B.7"],
       "milestone": "All checks right on one day, including one with two trades."
     },
     {
       "id": "g2-m05-l03-c2",
-      "prompt": "Write 458 + 276 in columns. Say: 'Add these the written way. What do the little 1s stand for?'",
-      "lookFor": "734. The little 1 over the tens is the new ten made from 14 ones; the little 1 over the hundreds is the new hundred made from 13 tens.",
+      "prompt": "Write 367 + 285 in columns. Say: 'Add these the written way. What do the little 1s stand for?'",
+      "lookFor": "652. The little 1 over the tens is the new ten made from 12 ones; the little 1 over the hundreds is the new hundred made from 15 tens.",
       "ifNotYet": "Do the sum with pieces beside the written sum. Each time you trade pieces, write the little 1. Repeat with a new sum each day for a week.",
       "standards": ["2.NBT.B.7", "2.NBT.B.9"],
       "milestone": "All checks right on one day, including one with two trades."
     },
     {
       "id": "g2-m05-l03-c3",
-      "prompt": "Say: 'Max says 365 + 172 = 4137. Is Max right? How do you know?'",
-      "lookFor": "No, it is 537. 6 tens and 7 tens make 13 tens, which is 1 hundred and 3 tens, so the 1 joins the hundreds instead of being written down.",
-      "ifNotYet": "Build 13 tens and trade 10 of them for a hundred square. Look at a few sums where the tens make 10 or more, and say the trade out loud.",
+      "prompt": "Say: 'Max says 284 + 143 = 3127. Is Max right? How do you know?'",
+      "lookFor": "No, it is 427. 8 tens and 4 tens make 12 tens, which is 1 hundred and 2 tens, so the 1 joins the hundreds instead of being written down.",
+      "ifNotYet": "Build 12 tens and trade 10 of them for a hundred square. Look at a few sums where the tens make 10 or more, and say the trade out loud.",
       "standards": ["2.NBT.B.9"],
       "milestone": "All checks right on one day, including one with two trades."
     }
@@ -55,7 +55,7 @@
         "title": "Add and make a new ten or hundred",
         "instructions_parent": "Read the stories in the box aloud. Your child adds in columns, writing a small 1 above the next place for each new ten or new hundred. They may use the parts way in the margin instead, and check with pieces.",
         "items": [
-          {"type": "info", "title": "Stories", "text": "**2.** Hana's class collected 416 cans one week and 327 the next. How many cans?\n**5.** Tomasz scored 287 points in one game and 145 in the next. How many points?\n**6.** A library got 569 new books in May and 274 in June. How many new books?\n**9.** A sticker book has 199 stickers. Zainab buys two of them. How many stickers?"},
+          {"type": "info", "title": "Stories", "text": "**2.** Hana's class collected 416 cans one week and 327 the next. How many cans?\n**5.** Tomasz scored 287 points in one game and 145 in the next. How many points?\n**6.** A library got 569 new books in May and 274 in June. How many new books?\n**9.** A sticker book has 199 stickers. Zainab buys 2 sticker books. How many stickers?"},
           {"type": "vertical", "numbers": ["238", "145"], "op": "+"},
           {"type": "vertical", "numbers": ["416", "327"], "op": "+"},
           {"type": "vertical", "numbers": ["352", "281"], "op": "+"},

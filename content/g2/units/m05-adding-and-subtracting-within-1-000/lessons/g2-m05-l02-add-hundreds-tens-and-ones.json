@@ -25,8 +25,8 @@
   "checks": [
     {
       "id": "g2-m05-l02-c1",
-      "prompt": "Write 342 + 215. Say: 'Build both numbers with the pieces and add them. Then write down how you did it.'",
-      "lookFor": "557, with the pieces pushed together by place and a record such as 500 + 50 + 7 = 557.",
+      "prompt": "Write 426 + 352. Say: 'Build both numbers with the pieces and add them. Then write down how you did it.'",
+      "lookFor": "778, with the pieces pushed together by place and a record such as 700 + 70 + 8 = 778.",
       "ifNotYet": "Build two numbers each day for a week, sort the pieces into three piles (hundreds, tens, ones) and write what each pile is worth before adding.",
       "standards": ["2.NBT.B.7"],
       "milestone": "Both checks right on one day, with a reason for item 2."
@@ -71,15 +71,15 @@
       },
       {
         "type": "equation",
-        "say": "What is 342 plus 215?",
-        "a": 342,
-        "b": 215,
+        "say": "What is 413 plus 264?",
+        "a": 413,
+        "b": 264,
         "op": "+",
-        "options": [547, 557, 567],
-        "answer": 557,
+        "options": [667, 677, 687],
+        "answer": 677,
         "hints": [
-          "Add the hundreds first: 3 hundreds and 2 hundreds. How many hundreds?",
-          "Now the tens: 4 tens and 1 ten. Then the ones: 2 and 5. Put the three parts together."
+          "Add the hundreds first: 4 hundreds and 2 hundreds. How many hundreds?",
+          "Now the tens: 1 ten and 6 tens. Then the ones: 3 and 4. Put the three parts together."
         ],
         "praise": "You added each place to the same place."
       },

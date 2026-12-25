@@ -137,7 +137,7 @@
       },
       {
         "type": "choose",
-        "say": "Look at both edges of a ruler. Which unit is shorter?",
+        "say": "Get your ruler and look at both edges. Which unit is shorter?",
         "options": [{"text": "1 centimeter"}, {"text": "1 inch"}],
         "answer": 0,
         "hints": [

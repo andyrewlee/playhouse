@@ -56,7 +56,7 @@
     "worksheets": [
       {
         "title": "Subtract in your head",
-        "instructions_parent": "Read any problem aloud. Your child writes the answer and tells you the adding fact or the hop that helped, like 4 + 6 = 10 for 10 - 4. The floor number path can stay out for hopping.",
+        "instructions_parent": "Read any problem aloud. Your child writes the answer and tells you the adding fact or the hop that helped, like 3 + 6 = 9 for 9 - 3. The floor number path can stay out for hopping.",
         "items": [
           {"type": "equation", "expression": "10 - 4 = ___"},
           {"type": "equation", "expression": "12 - 2 = ___"},

@@ -88,11 +88,11 @@
       },
       {
         "type": "choose",
-        "say": "In 243, what does the 2 stand for?",
+        "say": "In 265, what does the 2 stand for?",
         "options": [{"text": "2 ones"}, {"text": "2 tens"}, {"text": "2 hundreds"}],
         "answer": 2,
         "hints": [
-          "243 has three digits. Which place is the left digit in?",
+          "265 has three digits. Which place is the left digit in?",
           "The left digit of a three-digit number tells the hundreds. Where is the 2?"
         ]
       },
@@ -109,12 +109,12 @@
       },
       {
         "type": "choose",
-        "say": "In 708, how many tens are there?",
+        "say": "In 708, which digit is in the tens place?",
         "options": [{"text": "0"}, {"text": "7"}, {"text": "8"}],
         "answer": 0,
         "hints": [
-          "The middle digit tells the tens. What is the middle digit of 708?",
-          "708 is 7 hundreds and 8 ones. Are there any tens strips?"
+          "The ones are on the right. Which place comes next to the ones?",
+          "The tens place is in the middle of a three-digit number. What is in the middle of 708?"
         ]
       },
       {

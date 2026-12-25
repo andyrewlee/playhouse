@@ -28,25 +28,25 @@
   "checks": [
     {
       "id": "g2-m05-l04-c1",
-      "prompt": "Write 452 - 128. Say: 'Solve this with the pieces. Show me where you broke something apart.'",
-      "lookFor": "324. Your child sees there are only 2 ones, breaks one of the 5 tens into 10 ones to make 12 ones, then takes away 8 ones, 2 tens and 1 hundred.",
+      "prompt": "Write 573 - 246. Say: 'Solve this with the pieces. Show me where you broke something apart.'",
+      "lookFor": "327. Your child sees there are only 3 ones, breaks one of the 7 tens into 10 ones to make 13 ones, then takes away 6 ones, 4 tens and 2 hundreds.",
       "ifNotYet": "Play Empty the Jar (in this lesson's hands-on activities) for a week, saying 'not enough ones, break a ten' each time.",
       "standards": ["2.NBT.B.7"],
       "milestone": "All checks right on one day, including one with a 0 in the middle."
     },
     {
       "id": "g2-m05-l04-c2",
-      "prompt": "Write 403 - 157. Say: 'Solve it, then check your answer by adding.'",
-      "lookFor": "246, with a hundred broken into 10 tens and then a ten broken into 10 ones. The check: 246 + 157 = 403.",
+      "prompt": "Write 605 - 238. Say: 'Solve it, then check your answer by adding.'",
+      "lookFor": "367, with a hundred broken into 10 tens and then a ten broken into 10 ones. The check: 367 + 238 = 605.",
       "ifNotYet": "Do one subtraction across a 0 with pieces each day for a week (302 - 118, 504 - 236), and add back each answer to check.",
       "standards": ["2.NBT.B.7", "2.NBT.B.9"],
       "milestone": "All checks right on one day, including one with a 0 in the middle."
     },
     {
       "id": "g2-m05-l04-c3",
-      "prompt": "Say: 'Teddy says 452 - 128 = 336. What did Teddy do wrong?'",
-      "lookFor": "Teddy took 2 away from 8 in the ones instead of 8 away from 2. With only 2 ones, a ten has to be broken into 10 ones first. The answer is 324.",
-      "ifNotYet": "Build 452 and try to take away 8 ones. Ask: 'Can we? What can we break?' Repeat with a new number each day.",
+      "prompt": "Say: 'Teddy says 583 - 129 = 466. What did Teddy do wrong?'",
+      "lookFor": "Teddy took 3 away from 9 in the ones instead of 9 away from 3. With only 3 ones, a ten has to be broken into 10 ones first. The answer is 454.",
+      "ifNotYet": "Build 583 and try to take away 9 ones. Ask: 'Can we? What can we break?' Repeat with a new number each day.",
       "standards": ["2.NBT.B.9"],
       "milestone": "All checks right on one day, including one with a 0 in the middle."
     }

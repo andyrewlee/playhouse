@@ -59,7 +59,7 @@
     "worksheets": [
       {
         "title": "Solve problems with a bar graph",
-        "instructions_parent": "Read each problem aloud. In each box your child writes an equation with a ? and the answer, like 8 + 5 = ?, 13.",
+        "instructions_parent": "Read each problem aloud. In each box your child writes an equation with a ? and the answer, like 9 + 6 = ?, 15.",
         "items": [
           {"type": "info", "visual": {"kind": "bar-graph", "labels": ["Aiko", "Femi", "Rosa", "Dmitri"], "values": [8, 12, 5, 10], "max": 12, "step": 1, "title": "Books We Read"}},
           {"type": "problem", "text": "How many books did Femi read?", "answer": "box", "box_width": 2.0},

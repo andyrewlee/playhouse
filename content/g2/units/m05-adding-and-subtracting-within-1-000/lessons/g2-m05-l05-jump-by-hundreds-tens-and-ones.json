@@ -36,24 +36,24 @@
   "checks": [
     {
       "id": "g2-m05-l05-c1",
-      "prompt": "Draw an open number line. Say: 'Show me 356 + 230 with jumps. Say each number you land on.'",
-      "lookFor": "Two jumps of 100 (456, 556) and three jumps of 10 (566, 576, 586), or one jump of 30, landing on 586.",
+      "prompt": "Draw an open number line. Say: 'Show me 247 + 320 with jumps. Say each number you land on.'",
+      "lookFor": "Three jumps of 100 (347, 447, 547) and two jumps of 10 (557, 567), or one jump of 20, landing on 567.",
       "ifNotYet": "Play Toy Car Road Race (in this lesson's hands-on activities) for a week, jumping by hundreds only, then hundreds and tens.",
       "standards": ["2.NBT.B.7", "2.NBT.B.8"],
       "milestone": "All checks right on one day, without pieces."
     },
     {
       "id": "g2-m05-l05-c2",
-      "prompt": "Say: 'Find 703 - 298 by counting up on a number line.'",
-      "lookFor": "A jump of 2 from 298 to 300, a jump of 400 from 300 to 700 and a jump of 3 from 700 to 703, then 2 + 400 + 3 = 405.",
+      "prompt": "Say: 'Find 803 - 496 by counting up on a number line.'",
+      "lookFor": "A jump of 4 from 496 to 500, a jump of 300 from 500 to 800 and a jump of 3 from 800 to 803, then 4 + 300 + 3 = 307.",
       "ifNotYet": "Count up from a number just below a hundred to a number just above one each day for a week, such as 198 to 203 and 497 to 602.",
       "standards": ["2.NBT.B.7"],
       "milestone": "All checks right on one day, without pieces."
     },
     {
       "id": "g2-m05-l05-c3",
-      "prompt": "Say: 'Start at 523. Jump back 1 hundred, then 4 tens. Where do you land?'",
-      "lookFor": "423, then 413, 403, 393, 383. Your child crosses below 400 without stopping at a made-up number.",
+      "prompt": "Say: 'Start at 634. Jump back 1 hundred, then 5 tens. Where do you land?'",
+      "lookFor": "534, then 524, 514, 504, 494, 484. Your child crosses below 500 without stopping at a made-up number.",
       "ifNotYet": "Count back by tens across a hundred each day for a week (412, 402, 392), building it with pieces when unsure.",
       "standards": ["2.NBT.B.8"],
       "milestone": "All checks right on one day, without pieces."
@@ -116,15 +116,15 @@
       },
       {
         "type": "equation",
-        "say": "What is 356 plus 230?",
-        "a": 356,
-        "b": 230,
+        "say": "What is 432 plus 240?",
+        "a": 432,
+        "b": 240,
         "op": "+",
-        "options": [576, 586, 596],
-        "answer": 586,
+        "options": [662, 672, 682],
+        "answer": 672,
         "hints": [
-          "Jump 2 hundreds from 356. Where do you land?",
-          "Now jump 3 tens from there, one ten at a time."
+          "Jump 2 hundreds from 432. Where do you land?",
+          "Now jump 4 tens from there, one ten at a time."
         ]
       },
       {

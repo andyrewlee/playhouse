@@ -78,7 +78,7 @@
       {"type": "show", "say": "A line plot shows measurements. Each X stands for one pencil. One pencil is 3 inches, three pencils are 4 inches, and two pencils are 5 inches.", "show": {"model": {"kind": "number-line", "from": 2, "to": 6, "point": 4, "xs": [0, 1, 3, 2, 0]}}},
       {
         "type": "order",
-        "say": "These pencils measured 3, 4, 5, 6 and 7 inches. Put the numbers for the line in order, from smallest to largest.",
+        "say": "These pencils measured 6, 3, 7, 5 and 4 inches. Put the numbers for the line in order, from smallest to largest.",
         "items": [{"numeral": 3}, {"numeral": 4}, {"numeral": 5}, {"numeral": 6}, {"numeral": 7}],
         "hints": [
           "A line plot's numbers go in order, like a ruler. Which number is smallest?",

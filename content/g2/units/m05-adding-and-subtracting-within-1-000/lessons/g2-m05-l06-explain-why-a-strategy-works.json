@@ -35,24 +35,24 @@
   "checks": [
     {
       "id": "g2-m05-l06-c1",
-      "prompt": "Write 298 + 145. Say: 'Change this to an easier sum with a friendly number. Then tell me why your new sum has the same answer.'",
-      "lookFor": "300 + 143 = 443, with a reason such as 'I moved 2 from the 145 to the 298, so the total didn't change.'",
-      "ifNotYet": "Show the move with pieces: build both numbers, slide 2 ones from one to the other, and count both piles. Do one a day for a week.",
+      "prompt": "Write 397 + 256. Say: 'Change this to an easier sum with a friendly number. Then tell me why your new sum has the same answer.'",
+      "lookFor": "400 + 253 = 653, with a reason such as 'I moved 3 from the 256 to the 397, so the total didn't change.'",
+      "ifNotYet": "Show the move with pieces: build both numbers, slide 3 ones from one to the other, and count both piles. Do one a day for a week.",
       "standards": ["2.NBT.B.9", "2.NBT.B.7"],
       "milestone": "All checks right on one day, each with a clear reason."
     },
     {
       "id": "g2-m05-l06-c2",
-      "prompt": "Write 561 - 237 = 324. Say: 'Is this right? Check it by adding. Why does adding check taking away?'",
-      "lookFor": "324 + 237 = 561, so it is right. Your child says that the part taken away and the part left make the whole again.",
+      "prompt": "Write 643 - 218 = 425. Say: 'Is this right? Check it by adding. Why does adding check taking away?'",
+      "lookFor": "425 + 218 = 643, so it is right. Your child says that the part taken away and the part left make the whole again.",
       "ifNotYet": "Build a number, take some away, then put it back, for a week. Say: 'What's left and what we took make what we started with.'",
       "standards": ["2.NBT.B.9"],
       "milestone": "All checks right on one day, each with a clear reason."
     },
     {
       "id": "g2-m05-l06-c3",
-      "prompt": "Say: 'Max added 375 + 248 and got 513. Tell me what Max forgot, using hundreds, tens and ones.'",
-      "lookFor": "The answer is 623. Max did not add the new ten made from 13 ones, or the new hundred made from 12 tens.",
+      "prompt": "Say: 'Max added 268 + 457 and got 615. Tell me what Max forgot, using hundreds, tens and ones.'",
+      "lookFor": "The answer is 725. Max did not add the new ten made from 15 ones, or the new hundred made from 12 tens.",
       "ifNotYet": "Do Max's sum with pieces beside the written one, and point to each trade as it happens. Then try another of Max's sums.",
       "standards": ["2.NBT.B.9", "2.NBT.B.7"],
       "milestone": "All checks right on one day, each with a clear reason."
@@ -84,8 +84,8 @@
     "screens": [
       {
         "type": "show",
-        "say": "Move 2 from 145 over to 298, and the sum stays the same. 298 plus 145 is the same as 300 plus 143.",
-        "show": {"text": "298 + 145 = 300 + 143"}
+        "say": "Move 1 from 132 over to 499, and the sum stays the same. 499 plus 132 is the same as 500 plus 131.",
+        "show": {"text": "499 + 132 = 500 + 131"}
       },
       {
         "type": "choose",

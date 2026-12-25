@@ -26,9 +26,9 @@
   "checks": [
     {
       "id": "g2-m02-l06-c1",
-      "prompt": "Say: 'A garden has 5 rows of carrots with 3 carrots in each row. How many carrots are there? Draw the array and write an equation.'",
-      "lookFor": "An array of 5 rows of 3 and 3 + 3 + 3 + 3 + 3 = 15 (or 5 + 5 + 5 = 15 for the columns). Answer: 15 carrots.",
-      "ifNotYet": "Act the story out with counters first, one row at a time, saying 'this row has 3'. Then draw it. Do one array story a day for a week.",
+      "prompt": "Say: 'A garden has 5 rows of beans with 4 beans in each row. How many beans are there? Draw the array and write an equation.'",
+      "lookFor": "An array of 5 rows of 4 and 4 + 4 + 4 + 4 + 4 = 20 (or 5 + 5 + 5 + 5 = 20 for the columns). Answer: 20 beans.",
+      "ifNotYet": "Act the story out with counters first, one row at a time, saying 'this row has 4'. Then draw it. Do one array story a day for a week.",
       "standards": ["2.OA.C.4"],
       "milestone": "2 of 2 checks right on one day."
     },
@@ -46,7 +46,7 @@
     "worksheets": [
       {
         "title": "Array stories",
-        "instructions_parent": "Read each story aloud. In the work space your child draws the array as dots. In the box they write the sum of equal addends and the answer with its label, like 2 + 2 = 4 panes. Then have them say the answer as a full sentence.",
+        "instructions_parent": "Read each story aloud. In the work space your child draws the array as dots. In the box they write the sum of equal addends and the answer with its label, like 3 + 3 = 6 pears. Then have them say the answer as a full sentence.",
         "items": [
           {"type": "problem", "text": "A window has 2 rows of 2 panes. How many panes?", "answer": "box", "work": 0.7, "box_width": 2.6},
           {"type": "problem", "text": "A tray has 2 rows of 4 cookies. How many cookies?", "answer": "box", "work": 0.7, "box_width": 2.6},
@@ -73,12 +73,12 @@
       },
       {
         "type": "choose",
-        "say": "A muffin pan has 3 rows. Each row holds 4 muffins. How many muffins fit in the pan?",
-        "options": [{"numeral": 12}, {"numeral": 7}, {"numeral": 16}],
+        "say": "An egg box has 2 rows. Each row holds 4 eggs. How many eggs fit in the box?",
+        "options": [{"numeral": 8}, {"numeral": 6}, {"numeral": 12}],
         "answer": 0,
         "hints": [
-          "How many rows are there? How many muffins in each row?",
-          "Write a 4 for each row: 4 + 4 + 4."
+          "How many rows are there? How many eggs in each row?",
+          "Write a 4 for each row: 4 + 4."
         ]
       },
       {

@@ -27,8 +27,8 @@
   "checks": [
     {
       "id": "g2-m02-l04-c1",
-      "prompt": "Build an array of 3 rows of 5 counters. Say: 'How many rows? How many in each row? Write an addition to find how many in all.'",
-      "lookFor": "3 rows of 5, written as 5 + 5 + 5 = 15.",
+      "prompt": "Build an array of 5 rows of 4 counters. Say: 'How many rows? How many in each row? Write an addition to find how many in all.'",
+      "lookFor": "5 rows of 4, written as 4 + 4 + 4 + 4 + 4 = 20.",
       "ifNotYet": "Point to one row at a time and say its number out loud while your child writes it. Build two small arrays a day (2 rows of 3, 3 rows of 2) for a week.",
       "standards": ["2.OA.C.4"],
       "milestone": "2 of 2 checks right on one day."
@@ -47,7 +47,7 @@
     "worksheets": [
       {
         "title": "Arrays: add the rows",
-        "instructions_parent": "Your child looks at each array, writes the sum of the rows as equal addends and the total, like 3 + 3 + 3 = 9. For problems 9 and 10 they can draw the array as dots in the work space first.",
+        "instructions_parent": "Your child looks at each array, writes the sum of the rows as equal addends and the total, like 2 + 2 + 2 = 6. For problems 9 and 10 they can draw the array as dots in the work space first.",
         "items": [
           {"type": "problem", "text": "2 rows of 2:   ________ = ___", "answer": "none", "visual": {"kind": "array", "rows": 2, "cols": 2}},
           {"type": "problem", "text": "Yogurt cups, 2 rows of 4:\n________ = ___", "answer": "none", "visual": {"kind": "array", "rows": 2, "cols": 4}},
@@ -75,14 +75,14 @@
         "type": "count",
         "say": "How many stars? Add the rows.",
         "picture": "star",
-        "count": 12,
+        "count": 9,
         "arrangement": "array",
-        "columns": 4,
-        "options": [7, 12, 16],
-        "answer": 12,
+        "columns": 3,
+        "options": [6, 9, 12],
+        "answer": 9,
         "hints": [
           "How many stars are in one row? How many rows are there?",
-          "Add one row at a time: 4, then 4 more, then 4 more."
+          "Add one row at a time: 3, then 3 more, then 3 more."
         ]
       },
       {

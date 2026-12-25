@@ -56,7 +56,7 @@
     "worksheets": [
       {
         "title": "Compare three-digit numbers",
-        "instructions_parent": "Your child writes >, = or < in each box, then reads the sentence aloud, like \"500 is greater than 300.\"",
+        "instructions_parent": "Your child writes >, = or < in each box, then reads the sentence aloud, like \"900 is greater than 100.\"",
         "items": [
           {"type": "equation", "expression": "500 ___ 300"},
           {"type": "equation", "text": "Two farms have 274 sheep and 427 sheep.", "expression": "274 ___ 427"},

@@ -100,7 +100,7 @@
       },
       {
         "type": "choose",
-        "say": "Which unit would you use to estimate how long a car is?",
+        "say": "Which unit fits best for estimating how long a car is?",
         "options": [{"text": "meters"}, {"text": "centimeters"}],
         "answer": 0,
         "hints": [

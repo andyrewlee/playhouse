@@ -97,7 +97,7 @@
       },
       {
         "type": "choose",
-        "say": "Which shows 61 plus 28 broken into tens and ones?",
+        "say": "To add 61 and 28, put the tens together and the ones together. Which one does that?",
         "options": [{"text": "60 + 20 and 1 + 8"}, {"text": "6 + 2 and 1 + 8"}, {"text": "60 + 8 and 1 + 20"}],
         "answer": 0,
         "hints": [

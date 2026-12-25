@@ -16,7 +16,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 
 1. **Digits and places (2.NBT.A.1.a).** Write 352. "What does each digit mean? Show me 352 with the pieces." **Answer:** 3 hundreds, 5 tens, 2 ones; 3 hundred squares, 5 tens strips, 2 ones squares
 2. **Count across a hundred (2.NBT.A.2).** "Start at 396 and count to 405." **Answer:** 396, 397, 398, 399, 400, 401, 402, 403, 404, 405
-3. **Hundreds number (2.NBT.A.1.b).** Show 6 hundred squares. "What number is this? How many tens and how many ones?" **Answer:** 600; 6 hundreds, 0 tens, 0 ones
+3. **Hundreds number (2.NBT.A.1.b).** Show 6 hundred squares. "What number is this? Say it as hundreds, tens and ones." **Answer:** 600; 6 hundreds, 0 tens, 0 ones
 4. **Compare by tens (2.NBT.A.4).** Write 618 ___ 681. "Which sign goes in the blank? Read it and tell me how you know." **Answer:** <, because the hundreds match and 1 ten is less than 8 tens
 5. **Write from the name (2.NBT.A.3).** "Write the number six hundred eight." **Answer:** 608
 6. **Ten tens make a hundred (2.NBT.A.1.a).** Give 10 bundles of ten sticks. "How many tens? Band them into one bundle. What is it called, and how many sticks are in it?" **Answer:** 10 tens; a hundred; 100 sticks

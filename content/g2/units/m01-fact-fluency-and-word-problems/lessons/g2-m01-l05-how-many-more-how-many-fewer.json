@@ -26,24 +26,24 @@
   "checks": [
     {
       "id": "g2-m01-l05-c1",
-      "prompt": "Say: 'Leo has 34 cards. Ana has 26 cards. How many more cards does Leo have?'",
-      "lookFor": "8, by drawing two bars or thinking '26 plus what makes 34?' (4 to 30, then 4 more).",
+      "prompt": "Say: 'Leo has 42 cards. Ana has 35 cards. How many more cards does Leo have?'",
+      "lookFor": "7, by drawing two bars or thinking '35 plus what makes 42?' (5 to 40, then 2 more).",
       "ifNotYet": "Use numbers under 20. Lay out both amounts as rows of pennies or bricks that start at the same edge, and slide off the extras. Do one compare story a day for a week.",
       "standards": ["2.OA.A.1"],
       "milestone": "3 of 3 checks right on one day."
     },
     {
       "id": "g2-m01-l05-c2",
-      "prompt": "Say: 'Rosa has 17 stamps. Jay has 9 more stamps than Rosa. How many stamps does Jay have?'",
-      "lookFor": "26, with a reason such as 'Jay has all of Rosa's 17 and 9 extra, 17 + 9 = 26'.",
-      "ifNotYet": "Draw Rosa's bar, then draw Jay's bar the same length plus an extra piece of 9. Ask 'Whose bar is longer?' before solving.",
+      "prompt": "Say: 'Rosa has 26 stamps. Jay has 8 more stamps than Rosa. How many stamps does Jay have?'",
+      "lookFor": "34, with a reason such as 'Jay has all of Rosa's 26 and 8 extra, 26 + 8 = 34'.",
+      "ifNotYet": "Draw Rosa's bar, then draw Jay's bar the same length plus an extra piece of 8. Ask 'Whose bar is longer?' before solving.",
       "standards": ["2.OA.A.1"],
       "milestone": "3 of 3 checks right on one day."
     },
     {
       "id": "g2-m01-l05-c3",
-      "prompt": "Say: 'Kim has 41 beads. Kim has 6 more beads than Tom. How many beads does Tom have? Draw the two bars.'",
-      "lookFor": "35, with Kim's bar longer than Tom's by 6, and 41 - 6 = 35.",
+      "prompt": "Say: 'Kim has 52 beads. Kim has 7 more beads than Tom. How many beads does Tom have? Draw the two bars.'",
+      "lookFor": "45, with Kim's bar longer than Tom's by 7, and 52 - 7 = 45.",
       "ifNotYet": "Before solving any compare story, ask 'Who has more?' and draw that person's bar first and longer. Do two of these 'more means take away' stories a day for a week.",
       "standards": ["2.OA.A.1"],
       "milestone": "3 of 3 checks right on one day."
@@ -71,7 +71,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "To compare, line up two bars. The extra piece is the difference.", "show": [{"text": "Leo: 34"}, {"text": "Ana: 26"}]},
+      {"type": "show", "say": "To compare, line up two bars. Leo's bar goes higher than Ana's. The extra piece is the difference.", "show": {"model": {"kind": "graph", "as": "bar", "title": "Cards", "step": 5, "bars": [{"label": "Leo", "value": 34}, {"label": "Ana", "value": 26}]}}},
       {
         "type": "equation",
         "say": "Leo has 34 cards. Ana has 26 cards. How many more cards does Leo have?",

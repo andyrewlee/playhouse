@@ -27,8 +27,8 @@
   "checks": [
     {
       "id": "g2-m03-l02-c1",
-      "prompt": "Lay out 6 hundred squares. Say: 'What number is this? How many tens and how many ones?'",
-      "lookFor": "600, and 6 hundreds, 0 tens and 0 ones.",
+      "prompt": "Lay out 5 hundred squares. Say: 'What number is this? Say it as hundreds, tens and ones.'",
+      "lookFor": "500, and 5 hundreds, 0 tens and 0 ones.",
       "ifNotYet": "Count hundred squares by hundreds every day for a week, writing each total on the mat with a 0 under Tens and a 0 under Ones.",
       "standards": ["2.NBT.A.1.b"],
       "milestone": "All checks right on one day, writing two zeros without a reminder."
@@ -88,11 +88,11 @@
       },
       {
         "type": "choose",
-        "say": "What does 300 mean?",
-        "options": [{"text": "3 hundreds, 0 tens, 0 ones"}, {"text": "3 hundreds, 3 tens, 3 ones"}, {"text": "30 hundreds"}],
+        "say": "What does 600 mean?",
+        "options": [{"text": "6 hundreds, 0 tens, 0 ones"}, {"text": "6 hundreds, 6 tens, 6 ones"}, {"text": "60 hundreds"}],
         "answer": 0,
         "hints": [
-          "Read the digits of 300 from the left. What is the hundreds digit?",
+          "Read the digits of 600 from the left. What is the hundreds digit?",
           "The tens digit and the ones digit are both 0. How many tens and ones is that?"
         ]
       },

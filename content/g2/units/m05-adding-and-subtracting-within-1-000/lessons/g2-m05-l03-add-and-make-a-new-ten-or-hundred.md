@@ -82,7 +82,7 @@ Your child works the printed page, writing a small 1 for each new ten or hundred
 6. A library got 569 new books in May and 274 in June. How many new books? 569 + 274 = ___
 7. 398 + 6 = ___
 8. 455 + 445 = ___
-9. A sticker book has 199 stickers. Zainab buys two of them. How many stickers? 199 + 199 = ___
+9. A sticker book has 199 stickers. Zainab buys 2 sticker books. How many stickers? 199 + 199 = ___
 10. Rohan says 365 + 172 = 4137. Is Rohan right? Fix it and say what Rohan forgot.
 
 **Answer key:** 1. 383. 2. 743. 3. 633. 4. 655. 5. 432. 6. 843. 7. 404. 8. 900. 9. 398. 10. No. 13 tens make 1 hundred and 3 tens; Rohan forgot to trade, so the answer is 537.
