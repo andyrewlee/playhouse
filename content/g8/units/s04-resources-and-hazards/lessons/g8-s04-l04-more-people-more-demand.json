@@ -145,12 +145,12 @@
         "type": "choose",
         "say": "A town uses 400,000 gallons a day, and that is all its river can spare. The town will grow from 5,000 people to 8,000. How much can each person use then?",
         "options": [
+          {"text": "30 gallons"},
           {"text": "50 gallons"},
-          {"text": "130 gallons"},
           {"text": "80 gallons, the same as now"},
-          {"text": "30 gallons"}
+          {"text": "130 gallons"}
         ],
-        "answer": 0,
+        "answer": 1,
         "hints": [
           "Which number has to stay the same?",
           "How do you share it among the new number of people?"

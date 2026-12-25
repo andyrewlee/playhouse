@@ -83,8 +83,8 @@
       {
         "type": "choose",
         "say": "A state has 120,000 free people and 100,000 enslaved people. There is one seat for every 30,000 people counted. How many seats does it get under the three-fifths rule?",
-        "options": [{"text": "4 seats"}, {"text": "6 seats"}, {"text": "7 seats"}, {"text": "3 seats"}],
-        "answer": 1,
+        "options": [{"text": "3 seats"}, {"text": "4 seats"}, {"text": "6 seats"}, {"text": "7 seats"}],
+        "answer": 2,
         "hints": [
           "Which of the two groups do you take three fifths of? How many is that?",
           "Add the free people. How many times does 30,000 go into the total?"

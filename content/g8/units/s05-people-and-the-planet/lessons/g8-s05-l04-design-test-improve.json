@@ -115,12 +115,12 @@
         "type": "choose",
         "say": "The goal is to catch at least 80 percent of the trash, let at least 8 of 10 fish through, and pass the water within 30 seconds. Which trap meets it?",
         "options": [
-          {"text": "95 percent, 4 fish, 41 seconds"},
           {"text": "78 percent, 10 fish, 15 seconds"},
           {"text": "82 percent, 8 fish, 29 seconds"},
-          {"text": "88 percent, 9 fish, 34 seconds"}
+          {"text": "88 percent, 9 fish, 34 seconds"},
+          {"text": "95 percent, 4 fish, 41 seconds"}
         ],
-        "answer": 2,
+        "answer": 1,
         "hints": [
           "Does the best trash catcher pass on fish and on time?",
           "Check all three limits for each trap. Which one doesn't fail any?"

@@ -85,12 +85,12 @@
         "type": "choose",
         "say": "Our scale is 1 millimeter for 10,000 kilometers. The asteroid Ceres is about 940 kilometers wide. How wide is it in the model?",
         "options": [
-          {"text": "about 9.4 millimeters"},
-          {"text": "about 0.94 millimeters"},
           {"text": "about 0.09 millimeters"},
+          {"text": "about 0.94 millimeters"},
+          {"text": "about 9.4 millimeters"},
           {"text": "about 94 millimeters"}
         ],
-        "answer": 2,
+        "answer": 0,
         "hints": [
           "Is Ceres wider or narrower than 10,000 kilometers? So should it be more or less than 1 millimeter?",
           "Divide 940 by 10,000. How many places does the decimal point move?"
@@ -117,10 +117,10 @@
         "options": [
           {"text": "about 60 centimeters"},
           {"text": "about 2.3 meters"},
-          {"text": "about 234 meters"},
-          {"text": "about 23 meters"}
+          {"text": "about 23 meters"},
+          {"text": "about 234 meters"}
         ],
-        "answer": 2,
+        "answer": 3,
         "hints": [
           "How many centimeters are 11,700 Earth widths, when each one is 2 centimeters?",
           "How many centimeters are there in a meter?"

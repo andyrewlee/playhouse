@@ -131,12 +131,12 @@
         "type": "choose",
         "say": "Air cools by about 3.5 degrees for each 1,000 feet that you climb. A town at sea level is 80 degrees. About how warm is a village 8,000 feet above it?",
         "options": [
-          {"text": "52 degrees"},
-          {"text": "45 degrees"},
           {"text": "28 degrees"},
+          {"text": "45 degrees"},
+          {"text": "52 degrees"},
           {"text": "76 degrees"}
         ],
-        "answer": 0,
+        "answer": 2,
         "hints": [
           "How many thousands of feet is the climb?",
           "How many degrees does it lose altogether? Take that from 80."

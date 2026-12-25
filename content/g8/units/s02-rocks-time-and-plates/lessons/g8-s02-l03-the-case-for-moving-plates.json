@@ -103,12 +103,12 @@
         "type": "choose",
         "say": "Seafloor 300 kilometers from a ridge is 10 million years old. How fast has it moved?",
         "options": [
-          {"text": "30 centimeters a year"},
           {"text": "0.3 centimeters a year"},
           {"text": "3 centimeters a year"},
+          {"text": "30 centimeters a year"},
           {"text": "30 kilometers a year"}
         ],
-        "answer": 2,
+        "answer": 1,
         "hints": [
           "How many kilometers does it move in one million years?",
           "A kilometer is 100,000 centimeters. How many centimeters is that in one million years, and in one year?"
@@ -119,11 +119,11 @@
         "say": "Each side of the Atlantic moves 1.25 centimeters a year away from the ridge. About how much wider has the ocean become in 80 years?",
         "options": [
           {"text": "about 1 meter"},
-          {"text": "about 10 meters"},
           {"text": "about 2 meters"},
+          {"text": "about 10 meters"},
           {"text": "about 100 meters"}
         ],
-        "answer": 2,
+        "answer": 1,
         "hints": [
           "How much wider does the whole ocean get in one year, when both sides move?",
           "Multiply that by 80. How many centimeters are there in a meter?"

@@ -159,8 +159,8 @@
       {
         "type": "choose",
         "say": "A car pool has 60 cars. Each takes 5 people and makes 3 trips in a morning. 1,500 people need to get to work. How many must find another way?",
-        "options": [{"text": "300"}, {"text": "1,200"}, {"text": "900"}, {"text": "600"}],
-        "answer": 3,
+        "options": [{"text": "300"}, {"text": "600"}, {"text": "900"}, {"text": "1,200"}],
+        "answer": 1,
         "hints": [
           "How many can all the cars carry in one trip? And in three?",
           "How many people are left?"

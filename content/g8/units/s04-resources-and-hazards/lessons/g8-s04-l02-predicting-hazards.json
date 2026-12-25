@@ -89,11 +89,11 @@
         "say": "A river flooded badly in 1950, 1968, 1977, 2001 and 2014. What is the average gap between floods?",
         "options": [
           {"text": "about 13 years"},
-          {"text": "about 21 years"},
           {"text": "16 years"},
+          {"text": "about 21 years"},
           {"text": "64 years"}
         ],
-        "answer": 2,
+        "answer": 1,
         "hints": [
           "How many gaps are there between five floods?",
           "How many years go by from the first flood to the last? Share them among the gaps."

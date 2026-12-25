@@ -172,8 +172,8 @@
       {
         "type": "choose",
         "say": "In 1933, about 25 percent of workers were unemployed. In a town with 8,000 workers, about how many had no job?",
-        "options": [{"text": "2,000"}, {"text": "320"}, {"text": "25"}, {"text": "6,000"}],
-        "answer": 0,
+        "options": [{"text": "25"}, {"text": "320"}, {"text": "2,000"}, {"text": "6,000"}],
+        "answer": 2,
         "hints": [
           "How many out of every hundred is that?",
           "What is a quarter of 8,000?"

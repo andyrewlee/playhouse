@@ -158,11 +158,11 @@
         "say": "Carbon dioxide went from 317 parts per million in 1960 to 414 in 2020. About what percent is that rise?",
         "options": [
           {"text": "about 23 percent"},
-          {"text": "about 97 percent"},
+          {"text": "about 31 percent"},
           {"text": "about 77 percent"},
-          {"text": "about 31 percent"}
+          {"text": "about 97 percent"}
         ],
-        "answer": 3,
+        "answer": 1,
         "hints": [
           "How many parts per million did it rise?",
           "Do you compare the rise with where it started or with where it ended?"
