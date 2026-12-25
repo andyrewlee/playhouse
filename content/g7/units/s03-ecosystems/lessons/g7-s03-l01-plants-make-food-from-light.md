@@ -27,7 +27,7 @@ You can't see any of this happen. But you can see a sign of it. Suck the air out
 About 10 minutes.
 
 - Fresh spinach or another soft green leaf, and a hole punch or a stiff straw to cut circles.
-- A 10 mL medicine syringe with **no needle** (pharmacies often give these away).
+- A 10 mL medicine syringe with **no needle** (pharmacies often give these away, so ask a few days before).
 - Two clear glasses. In a jug, stir 1/8 teaspoon of baking soda into 1 1/4 cups of water with one small drop of dish soap. Stir gently, so there's no foam. The baking soda supplies carbon dioxide.
 - A bright lamp or strong window light, a timer, and foil or a dark cupboard. **Adult only:** place the lamp. Keep it away from water and don't touch a hot bulb.
 - Practice sinking the circles once.
