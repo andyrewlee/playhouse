@@ -68,7 +68,7 @@ Momotaro and his friends sailed home with the treasure the ogres had stolen, and
 
 **Say:** "Why does Theseus go? Who helps him? How does he get out?"
 
-**Your child:** "He wants to save the young people. Ariadne gives him thread, and he follows it back." If they say "He goes because he wants to fight", reread his words to his father: "What does 'I will end this' tell you?"
+**Your child:** "He wants to save the young people. Ariadne gives him thread, and he follows it back." If they say "He goes because he wants to fight", reread his words to his father: "What does 'I will end this' tell you?" A child who knows the myth may say it doesn't end happily: Theseus forgets to change his ship's black sail to white, and his father, thinking he is dead, throws himself into the sea. They're right. This telling stops sooner, so for today's questions use the words on the page.
 
 ### Step 3. Read: Momotaro shares (6 min)
 
@@ -84,7 +84,7 @@ Momotaro and his friends sailed home with the treasure the ogres had stolen, and
 
 **Say:** "Which steps happen in both tales? Inside a circled row, what's different? Now, how does each tale show good and evil?"
 
-**Your child:** "Both heroes hear about an evil that hurts people, leave home, get help, fight the enemy in its own place and come home. But Theseus goes in alone with the thread, and Momotaro has a team." Many children stop at "they're both about heroes." Tap a circled row: "Same step. What's different about it?"
+**Your child:** "Both heroes hear about an evil that hurts people, leave home, get help, fight the enemy in its own place and come home. But Theseus goes in alone with the thread, and Momotaro has a team." Many children stop at "they're both about heroes." Tap a circled row: "Same step. What's different about it?" Some say the Minotaur isn't the evil one, because King Minos locked it up and sent people in. That's a strong answer. Ask for the words that show it, and count it in Day 2 too.
 
 **Tip:** The Minotaur is defeated, but the ogre chief is spared once it promises never to steal again. Ask "What might each tale's tellers have valued?" There is no single answer.
 

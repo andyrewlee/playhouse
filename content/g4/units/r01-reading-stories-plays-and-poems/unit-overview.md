@@ -8,6 +8,8 @@ Every lesson has original stories, a play, poems or new retellings of traditiona
 
 Plan on two sessions of about 30 minutes for each lesson: day 1 teaches, day 2 practices. The Today page mixes these 7 lessons with the other reading, writing and language lessons, about four English days a week, so expect the unit to stretch over a few months. Keep reading for fun every day too: the questions from these lessons work with any book.
 
+Some of these stories may land close to home. Theo has just moved, Marcus is afraid to speak, and Momotaro is raised by the couple who found him. If your child goes quiet, keep the talk on the character. They can tell you what Theo feels without telling you what they feel. For a warm-up that asks about their own life, tell yours and let them pass.
+
 ## Lessons at a glance
 
 | Lesson | What your child learns | Codes |

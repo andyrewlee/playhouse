@@ -89,7 +89,7 @@ and voice by voice, the song is played.
 
 **Say:** "If a strip goes in the bowl, would someone still understand the story? Now tell me the summary from your strips, in your own words."
 
-**Your child:** Usually drops "This is the best part" at once, then hesitates over the lanterns: "But it's pretty!" Say "It is. Does the summary need it?" Then a four- or five-sentence summary.
+**Your child:** Usually drops "This is the best part" at once, then hesitates over the lanterns: "But it's pretty!" Say "It is. Does the summary need it?" Some drop "Mr. Ortiz explains why he started," and the story does hold without it, so that's fine. Keep the strip for Step 4. Then a four- or five-sentence summary.
 
 ### Step 4. Climb: from topic to theme (7 min)
 

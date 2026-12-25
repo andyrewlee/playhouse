@@ -13,7 +13,7 @@ Writers borrow from old myths. A reader who doesn't know Achilles might think "m
 About 10 minutes.
 
 - Print the myth notes and Moving Day in large type and read them once yourself.
-- Write five index cards: Herculean, Achilles' heel, Pandora's box, the Midas touch, a piece of cake.
+- Write four index cards: Herculean, Achilles' heel, Pandora's box, the Midas touch.
 - Two highlighters, colored pencils and a sheet of paper folded in half.
 - For the game: 8 more index cards and a pencil.
 
@@ -55,13 +55,13 @@ It took an hour to catch the cats and sweep up the feathers. But by sunset, the 
 
 ## Day 1: Teach
 
-### Step 1. Odd one out: four phrase cards (4 min)
+### Step 1. Guess: what did I just say? (4 min)
 
-**Do:** Lay out Herculean, Achilles' heel, Pandora's box and a piece of cake. Keep the Midas card back.
+**Do:** Flop into a chair with a sigh and say these two things, one at a time. "Nine dirty pans, and I scrubbed every one. It was Herculean!" "I can say no to cookies. I can say no to chips. But popcorn is my Achilles' heel."
 
-**Say:** "Which one doesn't belong? There's no single right answer. Convince me."
+**Say:** "What did I just tell you? Which of my other words gave it away?"
 
-**Your child:** "A piece of cake, because it means easy and the others sound hard." Or "Achilles' heel, it's a body part." Take every answer with a reason, then add yours: "Three of these come from stories that are thousands of years old. Today you'll find out which."
+**Your child:** "It was a huge job, because nine pans." "You can't say no to popcorn." If they say "Your heel hurts," ask, "What would popcorn have to do with my heel?" Then lay out the four cards: "You worked that out from the words around it. These all come from stories thousands of years old. Do you know any of them?" A child who does can tell that myth in Step 2, before you read it.
 
 ### Step 2. Read: the myth notes, card by card (7 min)
 

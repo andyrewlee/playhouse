@@ -96,7 +96,7 @@ SAM: Turn them off again!
 
 ### Step 1. Hook: lights out in the kitchen (3 min)
 
-**Do:** Switch off the kitchen lights, click on the flashlight and make a shadow rabbit hop across the wall.
+**Do:** Click on the flashlight, switch off the kitchen lights and make a shadow rabbit hop across the wall. Ask first. If your child doesn't like the dark, leave a lamp on in the next room.
 
 **Say:** "Suppose a family across town wants to feel exactly what we just felt. Would you send them a story, a song or instructions for actors? Why?"
 
