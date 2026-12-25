@@ -46,6 +46,22 @@ Think out loud: "The opening says someone was running. Who? The reader takes the
 - **Not seeing the misplaced phrase in their own writing.** They know what they meant, so they read what they meant. Ask them to draw *exactly* what the sentence says.
 - **Calling "We swam and ate lunch" a compound sentence.** Two actions seem like two sentences. But there is one *we* doing both, and "ate lunch" can't stand alone. It's a simple sentence.
 
+## What a good answer sounds like
+
+They fix *Running for the bus, my lunch fell out of my bag.*
+
+- **Good:** *As I was running for the bus, my lunch fell out of my bag.* "Because my lunch wasn't running." The repair, and the reason.
+- **Nearly:** *My lunch fell out of my bag running for the bus.* They moved the piece, but now the bag is running. Ask, "Who is running? Where are they in the sentence?"
+- **Not yet:** "It sounds fine." Ask them to draw exactly what it says.
+
+They join *The power went out* and *We finished the game.*
+
+- **Good:** *Although the power went out, we finished the game.*
+- **Nearly:** *The power went out, and we finished the game.* It's correct, and it hides the surprise. Ask, "Did the dark help or get in the way?"
+- **Not yet:** *Although the power went out. We finished the game.* Read the first part alone, and wait.
+
+**To mark a piece**, look for three things: a sentence that leaves you hanging, a description that has landed on the wrong word, and a line that could lose five words. Mark one of each, at most. Your child should be able to say what the trouble is before they fix it.
+
 ## Try it yourself
 
 1. Phrase or clause: "before the movie"? "before the movie started"?

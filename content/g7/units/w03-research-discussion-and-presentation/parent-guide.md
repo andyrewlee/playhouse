@@ -52,6 +52,22 @@ At the end, the source goes in a list called Works Cited: Osei, Lena. *Trees on 
 - **Trusting a page because it looks professional.** Nice design feels like authority. Ask "Who wrote this, and what did they want?" before reading any further.
 - **Reading the presentation aloud from the page.** It feels safe, and nothing gets left out. But listeners drift. Put three or four key words on each card and practice looking up.
 
+## What a good answer sounds like
+
+They use Osei's sentence about street trees.
+
+- **Good:** *According to Osei, a young tree won't cool the street unless someone waters it for its first few years (41).* Their own sentence, her idea, and the page.
+- **Nearly:** the same sentence, with no name or page. Ask, "Whose idea is it?"
+- **Not yet:** *Street trees can make a summer pavement much cooler, but only if they're watered for their first few years (Osei 41).* It's cited, and it's still her sentence. Turn the page over.
+
+They pull sources together.
+
+- **Good:** *Osei says young trees need water, and the city's budget has none for it, so some new trees may die.* Two sources make one new thought.
+- **Nearly:** *Osei says trees need water. The city has a budget.* Ask, "What happens when you put those together?"
+- **Not yet:** a list of facts about trees. Go back to the question on the sticky note.
+
+**To mark a project**, ask: is the question answered? Was each important fact checked twice? Does every source in the text appear in Works Cited, and the other way round? For the talk, tell them the two points you remember. If they aren't the two they meant, something needs more weight.
+
 ## Try it yourself
 
 1. Turn this into a better search: "why did people build that big canal in new york a long time ago".

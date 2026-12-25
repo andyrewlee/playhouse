@@ -50,6 +50,22 @@ Would *shy* do as well? "Not quite. *Shy* says he was nervous. *Reticent* only s
 - **Seeing a root that isn't there.** Once you know that *path* can mean feeling, *pathway* looks as if it should be about feelings. Ask whether the built meaning makes sense in the sentence.
 - **Treating similar words as identical.** A thesaurus lists them side by side, so they seem to be interchangeable. Ask "Would you say that to someone's face as a compliment?"
 
+## What a good answer sounds like
+
+You ask, "What does *reticent* mean here, and how sure are you?"
+
+- **Good:** "Not wanting to talk. *However* means he was different from at home, and he gave one-word answers. I'm pretty sure, but I'd look it up." A meaning, evidence, and an honest rating.
+- **Nearly:** "Shy." It's close. Ask, "Does it say he was nervous, or only that he held back?"
+- **Not yet:** "Talkative, because he tells stories to the cat." Point to *however*, and read on.
+
+You ask, "What does it mean to call math his *Achilles' heel*?"
+
+- **Good:** "He's strong at most things, and that's his one weak spot. Achilles could only be hurt in the heel."
+- **Nearly:** "He's bad at math." Ask, "Would you say it about someone who's bad at everything?"
+- **Not yet:** "His foot hurts." Tell the story in two sentences, then ask again.
+
+When they choose between *thrifty* and *stingy*, listen for a reason about feeling: "*Stingy* sounds as if I don't like him." Choosing correctly with no reason is nearly there.
+
 ## Try it yourself
 
 1. "They expected the repair to be cheap. Instead, the price was exorbitant, more than the car was worth." What does *exorbitant* mean, and which word is your clue?

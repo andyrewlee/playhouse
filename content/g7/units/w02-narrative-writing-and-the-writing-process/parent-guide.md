@@ -56,6 +56,24 @@ Think out loud: "The draft *tells* me about the nerves twice. In the second one 
 - **Letting luck rescue the hero.** The story is stuck and bedtime is near, so a stranger shows up with a key. Ask "What could your character *do*?" or have them plant that key on page one.
 - **Thinking revising means fixing spelling.** Spelling is what gets marked, so it seems to be the point. For the first read, talk only about the story.
 
+## What a good answer sounds like
+
+Here is one moment, written three ways.
+
+- **Good:** *"You cold?" Ms. Ortiz asked. "Nope," I said, and pulled the towel tighter.* The words say one thing and the hands say another.
+- **Nearly:** *"I'm really nervous about this test," I said nervously.* There's dialogue, but it announces the feeling twice. Ask, "What would you really say to a teacher? What would your hands do?"
+- **Not yet:** *I took the swim test and I passed.* Ask, "When were you least sure? Start there."
+
+**To mark a story**, ask:
+
+1. Whose eyes am I looking through, and does it ever slip?
+2. Do events happen because of choices?
+3. Which moment gets the most space? Should it?
+4. Is there a place where someone means more than they say?
+5. Does the ending show what it meant, without a speech?
+
+Then compare two drafts. A good revision changes what a reader sees or feels: a scene cut, a moment stretched, a hint planted. If only spelling has changed, thank them for the editing, and ask for one real change. Tell them which line you'd never want them to cut.
+
 ## Try it yourself
 
 1. "Sam smiled. Rosa knew he was lying. Sam hoped she didn't." Whose minds are we in?

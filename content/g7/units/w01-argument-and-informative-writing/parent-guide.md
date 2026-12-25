@@ -50,6 +50,24 @@ Think out loud: "The first sentence gives the other side's *real* reason, the mo
 - **Letting a fact sit there alone.** They see the connection, so they assume you do. Ask "So what does that show?" and have them write down the answer.
 - **Mistaking "after" for "because".** Our minds love a cause. If grades rose after the school painted its halls, was it the paint? Ask "What else could explain it?"
 
+## What a good answer sounds like
+
+Here is one answer to the other side, written three ways.
+
+- **Good:** *Some residents worry that Sunday hours would cost too much. That is a fair concern, because staff must be paid. However, the library could close early on Mondays, when it has the fewest visitors, so the total hours would stay the same.* It gives their real reason, admits what's right and answers that exact point.
+- **Nearly:** *Some people say it costs too much. However, reading is important.* The worry is real, and the answer is about something else. Ask, "Does that make it cost less?"
+- **Not yet:** *Some people just don't care about books.* Ask, "What would the smartest of them say?"
+
+**To mark an argument**, ask:
+
+1. Can I say the claim in one sentence, and could someone disagree?
+2. Does each reason have evidence, and a sentence saying what it shows?
+3. Is the best objection there, and answered?
+4. Would someone on the other side feel insulted?
+5. Does the ending grow from what came before?
+
+**To mark an informative piece**, ask: does the preview match the sections? Are new words explained? Can I tell what the writer thinks? I shouldn't be able to. Choose the first "no" and leave the rest.
+
 ## Try it yourself
 
 1. Which is a claim: "The park closes at 6 p.m." or "The park should stay open until 8 p.m."?

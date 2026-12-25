@@ -46,6 +46,23 @@ Think out loud: "What is this about? A piano, on the outside. But Tess shuts the
 - **Dropping in a quotation and moving on.** To them the link is obvious. Ask for one more sentence that begins "This shows..."
 - **Naming a technique and stopping.** "That's alliteration" sounds like the right answer, because spotting it was once the whole task. Ask "What does it make you hear or feel?"
 
+## What a good answer sounds like
+
+You ask, "What is the theme of the piano story, and how does it develop?"
+
+- **Good:** *The story shows that letting something change can keep it alive. At first Tess shuts the lid and makes an excuse, "It's out of tune." At the end she puts down her homework and says, "Do the next one." She goes from protecting the silence to wanting the music.* A full sentence, proof from two places, and the change between them.
+- **Nearly:** *The theme is letting go. Tess says, "Do the next one."* Ask, "What about letting go? What was she like before that?"
+- **Not yet:** *It's about a girl whose piano gets fixed.* That's the plot. Ask, "Why did the author bother to tell us?"
+
+**To mark a written analysis**, ask:
+
+1. Is the idea a full sentence?
+2. Is there proof from more than one part of the story?
+3. After each quotation, does a sentence say what it shows?
+4. Could it be cut in half without losing an idea? If so, it's retelling.
+
+Grade the thinking first, then the sentences. Different themes are fine, if the proof holds.
+
 ## Try it yourself
 
 1. Which of these is a theme: "courage", "Always be brave", or "Asking for help can take more courage than going alone"?

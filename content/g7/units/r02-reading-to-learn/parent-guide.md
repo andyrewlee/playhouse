@@ -56,6 +56,22 @@ Notice that the verdict isn't a yes or a no.
 - **Using three quotations that say the same thing.** Three feels like a lot. But if they all come from one paragraph, it's one piece of evidence said three times. Send them to a different section.
 - **Deciding that one author must be lying.** If two people disagree, somebody has to be wrong, surely? Often they share the facts and weigh them differently. Find a fact both of them use.
 
+## What a good answer sounds like
+
+You ask, "Is the bike rack argument convincing?"
+
+- **Good:** *Partly. The count of fourteen bikes is relevant and shows a need for parking, but it covers only one month and doesn't show why a cover is needed. The history of the bicycle is true but irrelevant.* A verdict in parts, using *relevant* and *enough*.
+- **Nearly:** *Yes, because she counted the bikes for ten days.* Ask, "What does that prove? What doesn't it prove?"
+- **Not yet:** *Yes, because bikes are good for you.* That's their own argument. Ask, "What did *she* give you?"
+
+You ask for a central idea.
+
+- **Good:** "London fixed its water only when the smell got too bad to ignore."
+- **Nearly:** "The Great Stink." Ask, "What does the article say about it?"
+- **Not yet:** "The smell came in the windows." Ask, "Which bigger idea is that a part of?"
+
+**To mark a written answer**, circle each piece of evidence, and check that no two come from the same paragraph. Then look for the word *because*, or something like it, after each one.
+
 ## Try it yourself
 
 1. Which is a central idea: "sleep", or "Teenagers' body clocks make early mornings hard"?

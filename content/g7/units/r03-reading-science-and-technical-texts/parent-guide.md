@@ -48,6 +48,22 @@ Think out loud: "*6 cm* and *4 cm* were measured with a ruler, so those are fact
 - **Starting a procedure at step 1 without reading to the end.** That's how you read a story. Have them read every step and circle each amount and time before touching anything.
 - **Thinking "judgment" means "just an opinion".** In everyday talk it often does. Ask "What study or test is behind it?" If there's an answer, it's more than a matter of taste.
 
+## What a good answer sounds like
+
+You ask, "What did the bean experiment show?"
+
+- **Good:** *The seedlings under the lamp grew 2 cm more on average. The writers conclude that extra light helped these seedlings. The lamp may also have been warmer, and that wasn't tested.* The fact, the judgment and the speculation are kept apart, and nothing is added.
+- **Nearly:** *Light helps plants grow faster.* It's the right direction, and too big. Ask, "Which plants? How many?"
+- **Not yet:** *Plants need light for photosynthesis.* That's true, and it came from somewhere else. Ask, "Is your finger on the words?"
+
+You ask, "Is *we conclude that the light helped* a fact?"
+
+- **Good:** "No, it's a judgment. They worked it out from the measurements."
+- **Nearly:** "No, it's an opinion." Ask, "What is it based on?"
+- **Not yet:** "Yes, because scientists said it." Ask, "Could they have measured it with a ruler?"
+
+**To mark their notes from an experiment**, try to repeat it using only what they wrote. Wherever you have to ask "How much?" or "How long?", something is missing.
+
 ## Try it yourself
 
 1. Fact, reasoned judgment or speculation? (a) "The rock weighs 40 grams." (b) "From its layers, geologists conclude it formed under water." (c) "There may be fossils inside."
