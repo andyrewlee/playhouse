@@ -54,11 +54,7 @@ If a stutter has lasted more than a few months or bothers your child, ask their 
 
 ## When you teach by phone
 
-Away some days? Choose the parts the evening before, and leave the page and the things on the table. A grown-up at home stays with your child and holds the phone. If you drive, call only when you're parked.
-
-- **By voice:** the practice day of a math lesson, with the same page open for both of you; facts, counting and story problems; a reading passage, taking turns; "Come back to it"; and the questions on the last day of science or history. You can't see the work, so ask, "Tell me what you did."
-- **By video:** coins, clocks, graphs and drawings. Prop the phone so that you see your child's hands.
-- **Keep for home:** the first day of a lesson, with things to build, pour or measure; new letter patterns; handwriting; and unit checks.
+Away some days? [When you teach by phone](#/help?at=help-phone) says which parts of a lesson work by voice, which need video, and what to keep for home.
 
 ## Ahead or behind in one subject
 

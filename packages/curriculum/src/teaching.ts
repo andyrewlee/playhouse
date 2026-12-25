@@ -95,6 +95,15 @@ A lesson takes one to three days. On day 1 you teach it together. On the later d
 **Too much for one day?** Keep each child's math and reading, and one read-aloud for everyone. The rest can wait: each list goes on from the last thing you ticked. If it's too much every week, let the year run longer.`,
 	},
 	{
+		id: "phone",
+		title: "When you teach by phone",
+		markdown: `Away some days? Choose the parts the evening before, and leave the page and the things on the table. A grown-up at home stays with your child and holds the phone. If you drive, call only when you're parked.
+
+- **By voice:** a lesson's practice day, with the same page open for both of you; facts, counting and story problems; a reading passage, taking turns; **Come back to it**; and the questions on the last day of science or history. You can't see the work, so ask, "Tell me what you did."
+- **By video:** coins, clocks, graphs and drawings. Prop the phone so that you see your child's hands.
+- **Keep for home:** the first day of a lesson, with things to build, pour or measure; new letter sounds; handwriting; and unit checks.`,
+	},
+	{
 		id: "ask",
 		title: "Ask, don't tell",
 		markdown: `The biggest habit to learn is to wait. Ask a question, then count to five in your head. That silence is your child thinking.

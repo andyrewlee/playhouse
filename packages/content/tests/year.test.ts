@@ -40,6 +40,7 @@ describe("the year's tracks", () => {
 				.steps.filter((s) => s.ready)
 				.map((s) => s.minutes)
 		expect(minutes("g1", "english")).toEqual([40, 40, 40, 40])
+		expect(minutes("g2", "math")).toEqual([40, 60, 60])
 		expect(minutes("g2", "english")).toEqual([80, 40, 80, 80])
 		expect(minutes("g3", "english")).toEqual([40, 50, 60, 100])
 		expect(minutes("g6", "math")).toEqual([80, 80, 80])
@@ -141,7 +142,10 @@ describe("the year's tracks", () => {
 		for (const id of ["k1", "k2"]) {
 			const steps = tracksOf(level(id))[0]!.steps
 			const u02 = steps.filter((s) => s.unitId === `${id}-u02`)
-			expect(u02.at(-1)).toMatchObject({ key: `${id}-u02:check`, minutes: 15 })
+			const checks = u02.filter((s) => !s.lessonId)
+			// Pre-K 4's page spreads this one over two short game days.
+			expect(checks.map((s) => s.minutes)).toEqual(id === "k2" ? [15, 15] : [15])
+			expect(u02.slice(-checks.length)).toEqual(checks)
 		}
 	})
 
@@ -201,6 +205,18 @@ describe("the year-end check", () => {
 		expect(
 			entryName({ day: MONDAY, key: "g3-ready-english:2", minutes: 40 }, new Map(), new Map()),
 		).toBe("Ready for Grade 4? The year-end check: English")
+	})
+
+	test("a check longer than a day's lesson takes the sittings its page gives it", () => {
+		const check = (id: string) =>
+			tracksOf(level(id.slice(0, 2)))
+				.flatMap((t) => t.steps)
+				.filter((s) => s.unitId === id && !s.lessonId && !s.ready)
+				.map((s) => s.minutes)
+		expect(check("g2-m02")).toEqual([20])
+		expect(check("g2-m07")).toEqual([30, 30])
+		expect(check("g5-s04")).toEqual([20, 20])
+		expect(check("g8-m12")).toEqual([25, 25])
 	})
 
 	test("Grade 6 to 8 unit checks take two days, unless they say otherwise, and others one", () => {
