@@ -71,19 +71,22 @@ const table = (n: number) => upTo(1, 10).map((k) => times(k, n))
 
 const ALL: ReadonlyArray<FactSet> = [
 	{
-		id: "one-more",
-		name: "One more, one less",
-		tip: "Say the next number, or the number just before. Hop one step along a number line.",
-		grade: 0,
-		facts: [...upTo(1, 4).map((n) => plus(n, 1)), ...upTo(2, 5).map((n) => minus(n, 1))],
-	},
-	{
 		id: "within-5",
-		name: "Adding and taking away up to 5",
-		tip: "Show it on one hand. How many fingers are up, and how many are down?",
+		name: "Adding up to 5",
+		tip: "Show it on one hand: 3 fingers and 2 more. For 1 more, just say the next number.",
 		grade: 0,
 		facts: [
+			...upTo(1, 4).map((n) => plus(n, 1)),
 			...pairs(upTo(2, 3), upTo(2, 3), plus, (a, b) => a >= b && a + b <= 5),
+		],
+	},
+	{
+		id: "from-5",
+		name: "Taking away up to 5",
+		tip: "Hold up the first number of fingers and fold some down. For 1 less, say the number just before.",
+		grade: 0,
+		facts: [
+			...upTo(2, 5).map((n) => minus(n, 1)),
 			...pairs(upTo(3, 5), upTo(2, 4), minus, (a, b) => a > b),
 		],
 	},
@@ -362,6 +365,35 @@ const SETS: ReadonlyArray<FactSet> = (() => {
 const BY_ID = new Map(SETS.flatMap((s) => s.facts.map((f) => [f.id, { fact: f, set: s }] as const)))
 export const factOf = (id: string) => BY_ID.get(id)
 
+/** The lesson that teaches each set. Its facts wait until the child's math is past it. */
+export const TAUGHT_IN: Readonly<Record<string, string>> = {
+	"within-5": "k3-m06-l06",
+	"from-5": "k3-m07-l06",
+	"make-10": "g1-m01-l02",
+	"within-10": "g1-m01-l01",
+	"from-10": "g1-m01-l04",
+	doubles: "g2-m01-l01",
+	"within-20": "g2-m01-l01",
+	"from-20": "g2-m01-l02",
+	x2: "g3-m03-l01",
+	x5: "g3-m03-l01",
+	x4: "g3-m03-l02",
+	x3: "g3-m03-l02",
+	x9: "g3-m03-l03",
+	x6: "g3-m03-l02",
+	x8: "g3-m03-l03",
+	"div-easy": "g3-m03-l01",
+	"div-rest": "g3-m03-l03",
+	x12: "g4-m05-l04",
+	tens: "g5-m03-l04",
+	percent: "g6-m02-l01",
+	squares: "g6-m08-l01",
+	"signed-add": "g7-m03-l04",
+	"signed-times": "g7-m04-l03",
+	roots: "g8-m02-l03",
+	powers: "g8-m02-l02",
+}
+
 /** Before Kindergarten there are no facts to learn by heart: counting real things comes first. */
 export const hasFacts = (level: LevelId): boolean => level !== "k1" && level !== "k2"
 const gradeOf = (level: LevelId) => Math.max(0, gradeOfLevel(level) ?? 0)
@@ -371,6 +403,21 @@ export const setsFor = (level: LevelId): readonly FactSet[] =>
 	SETS.filter((s) => s.grade === gradeOf(level))
 export const earlierSets = (level: LevelId): readonly FactSet[] =>
 	SETS.filter((s) => s.grade < gradeOf(level))
+
+/**
+ * This grade's sets a child can meet: those whose lesson their math is `past`, and any they have begun.
+ * Until the first one opens, rounds use earlier grades' facts. Kindergarten has none before it, so its first
+ * set is always open.
+ */
+export function openSets(
+	level: LevelId,
+	kept: FactsKept,
+	past: (lessonId: string) => boolean,
+): readonly FactSet[] {
+	const own = setsFor(level)
+	const open = own.filter((s) => past(TAUGHT_IN[s.id]!) || s.facts.some((f) => kept[f.id]))
+	return open.length > 0 || earlierSets(level).length > 0 ? open : own.slice(0, 1)
+}
 
 // ---------------------------------------------------------------- how well a fact is known
 
@@ -430,25 +477,29 @@ const mixed = <A extends { readonly id: string }>(list: readonly A[], day: strin
 
 /**
  * The next fact of a round, or nothing when the round is over. A miss comes back two questions later, until
- * it is right. Between those come facts that are due, then new ones, a few at a time.
+ * it is right. Between those come facts that are due, then new ones, a few at a time. `open` is this grade's
+ * open sets; every earlier grade's are always open, and a later grade's facts once begun keep coming back.
  */
 export function nextFact(
 	level: LevelId,
 	kept: FactsKept,
 	asked: readonly Asked[],
 	today: string,
+	open: readonly FactSet[],
 ): Fact | undefined {
 	if (asked.length >= ROUND || !hasFacts(level)) return undefined
 	const last = new Map(asked.map((a, i) => [a.id, { ...a, at: i }]))
 	const back = [...last.values()].find((a) => !a.right && asked.length - a.at > 2)
 	if (back) return factOf(back.id)?.fact
 
-	const own = setsFor(level).flatMap((s) => s.facts)
+	const own = open.flatMap((s) => s.facts)
 	const before = [...earlierSets(level)].reverse().flatMap((s) => s.facts)
-	const all = [...own, ...before]
-	const open = all.filter((f) => !last.has(f.id))
+	const later = SETS.filter((s) => s.grade > gradeOf(level))
+		.flatMap((s) => s.facts)
+		.filter((f) => kept[f.id])
+	const left = [...own, ...before, ...later].filter((f) => !last.has(f.id))
 	const due = mixed(
-		open.filter((f) => kept[f.id] && isDue(kept[f.id]!, today)),
+		left.filter((f) => kept[f.id] && isDue(kept[f.id]!, today)),
 		today,
 	).sort((a, b) => kept[a.id]!.box - kept[b.id]!.box)
 	const first = new Map<string, Asked>()
@@ -467,7 +518,7 @@ export function nextFact(
 	if (due[0] && (asked.length % 3 !== 2 || !fresh)) return due[0]
 	if (fresh) return fresh
 	const rest = mixed(
-		open.filter((f) => kept[f.id]),
+		left.filter((f) => kept[f.id]),
 		today,
 	).sort((a, b) => kept[a.id]!.box - kept[b.id]!.box)
 	if (rest[0]) return rest[0]
@@ -479,9 +530,9 @@ export function nextFact(
 export const knownIn = (set: FactSet, kept: FactsKept): number =>
 	set.facts.filter((f) => isKnown(kept[f.id])).length
 
-/** The set a child is learning: the first of the grade with something not yet known. */
-export const learningNow = (level: LevelId, kept: FactsKept): FactSet | undefined =>
-	setsFor(level).find((s) => knownIn(s, kept) < s.facts.length)
+/** The set a child is learning: the first open one with something not yet known. */
+export const learningNow = (open: readonly FactSet[], kept: FactsKept): FactSet | undefined =>
+	open.find((s) => knownIn(s, kept) < s.facts.length)
 
 // ---------------------------------------------------------------- what is kept
 

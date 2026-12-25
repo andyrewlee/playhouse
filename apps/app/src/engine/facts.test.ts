@@ -1,4 +1,9 @@
 import { describe, expect, test } from "bun:test"
+import type { LogEntry } from "@playhouse/curriculum"
+import { courseLesson } from "../course/data"
+import { mathLevel, pastInMath } from "../parent/mathpast"
+import { levelTracks } from "../parent/year"
+import { withSetup, withSubject } from "../state/setup"
 import { addDays } from "./mastery"
 import {
 	earlierSets,
@@ -7,13 +12,16 @@ import {
 	learned,
 	mergeFacts,
 	nextFact,
+	openSets,
 	quickMs,
 	ROUND,
 	setsFor,
+	TAUGHT_IN,
 	type Asked,
 	type Fact,
 	type FactKept,
 } from "./facts"
+import { DEFAULT_SETTINGS, type Settings } from "./settings"
 
 const LEVELS = ["k3", "g1", "g2", "g3", "g4", "g5", "g6", "g7", "g8"] as const
 const day = "2026-10-01"
@@ -24,10 +32,11 @@ const play = (
 	kept: Record<string, FactKept>,
 	today: string,
 	child: (f: Fact, times: number) => { right: boolean; ms: number },
+	open = setsFor(level),
 ) => {
 	const asked: Asked[] = []
 	for (;;) {
-		const f = nextFact(level, kept, asked, today)
+		const f = nextFact(level, kept, asked, today, open)
 		if (!f) return { kept, asked }
 		const a = child(f, asked.filter((x) => x.id === f.id).length)
 		kept = { ...kept, [f.id]: learned(kept[f.id], a, quickMs(level, f), today) }
@@ -122,6 +131,16 @@ describe("math facts", () => {
 		expect(days).toBeLessThan(144)
 	})
 
+	test("every set names a math lesson of its own grade", () => {
+		for (const l of LEVELS)
+			for (const set of setsFor(l)) {
+				const lesson = courseLesson(TAUGHT_IN[set.id] ?? "")
+				expect([set.id, lesson?.level, lesson?.strand]).toEqual([set.id, l, "math"])
+			}
+		const sets = [...earlierSets("g8"), ...setsFor("g8")].map((s) => s.id)
+		expect(Object.keys(TAUGHT_IN).sort()).toEqual(sets.sort())
+	})
+
 	test("two devices keep the later word on each fact, and nothing made up", () => {
 		expect(
 			mergeFacts(
@@ -130,5 +149,77 @@ describe("math facts", () => {
 				"rubbish",
 			),
 		).toEqual({ "8x7": { box: 1, last: addDays(day, 1) } })
+	})
+})
+
+describe("when a set opens", () => {
+	const at = (level: (typeof LEVELS)[number], setup = {}): Settings =>
+		withSetup(DEFAULT_SETTINGS, { level, ...setup })
+	const open = (
+		settings: Settings,
+		log: LogEntry[] = [],
+		kept: Record<string, FactKept> = {},
+		played = {},
+	) =>
+		openSets(
+			mathLevel(settings),
+			kept,
+			pastInMath({ settings, log, attempts: [], played }, day),
+		).map((s) => s.id)
+	/** Everything ticked in math up to the last day of a lesson, or only that lesson. */
+	const ticked = (level: (typeof LEVELS)[number], lesson: string, only = false): LogEntry[] => {
+		const { steps } = levelTracks(level).find((t) => t.id === "math")!
+		const last = steps.findLastIndex((s) => s.lessonId === lesson)
+		return steps
+			.slice(0, last + 1)
+			.filter((s) => !only || s.lessonId === lesson)
+			.map((s) => ({ day, key: s.key, minutes: s.minutes }))
+	}
+
+	test("after the last day of its lesson, and not before", () => {
+		expect(open(at("g7"))).toEqual([])
+		const log = ticked("g7", "g7-m03-l04")
+		expect(open(at("g7"), log.slice(0, -1))).toEqual([])
+		expect(open(at("g7"), log)).toEqual(["signed-add"])
+		expect(open(at("g7"), ticked("g7", "g7-m04-l03"))).toEqual(["signed-add", "signed-times"])
+	})
+
+	test("skipping its lesson, or starting the year after it, opens it too", () => {
+		expect(open(at("g6"), ticked("g6", "g6-m03-l01", true))).toEqual(["percent"])
+		expect(open(at("g6", { unitId: "g6-m03" }))).toEqual(["percent"])
+		const placed = (math: string) => at("g6", { strands: { math }, placedOn: day })
+		expect(open(placed("g6-m09-l01"))).toEqual(["percent", "squares"])
+		expect(open(placed("g6-m01-l01"))).toEqual([])
+		// Moving up keeps the old placement, which says nothing about the new grade.
+		expect(open(withSetup(placed("g6-m09-l01"), { level: "g7" }))).toEqual([])
+	})
+
+	test("a lesson played and never ticked counts", () => {
+		expect(open(at("g6"), [], {}, { "g6-m02-l01": { last: day, times: 1 } })).toEqual(["percent"])
+	})
+
+	test("facts already begun stay, in this grade and after moving down one", () => {
+		const kept = { "s -3x6": { box: 1, last: "2026-09-01" } }
+		expect(open(at("g7"), [], kept)).toEqual(["signed-times"])
+		expect(open(at("g6"), [], kept)).toEqual([])
+		expect(nextFact("g6", kept, [], day, [])?.id).toBe("s -3x6")
+	})
+
+	test("math from another grade brings that grade's facts", () => {
+		const settings = withSubject(at("g4"), "math", "g5")
+		expect(mathLevel(settings)).toBe("g5")
+		expect(open(settings)).toEqual([])
+		expect(open(settings, ticked("g5", "g5-m03-l04"))).toEqual(["tens"])
+	})
+
+	test("nobody is ever left without facts", () => {
+		expect(open(at("k3"))).toEqual(["within-5"])
+		for (const l of LEVELS) {
+			const sets = setsFor(l).filter((s) => open(at(l)).includes(s.id))
+			const { asked } = play(l, {}, day, () => ({ right: true, ms: 1500 }), sets)
+			expect([l, asked.length]).toEqual([l, ROUND])
+			const own = new Set(setsFor(l).flatMap((s) => s.facts.map((f) => f.id)))
+			if (l !== "k3") expect(asked.some((a) => own.has(a.id))).toBe(false)
+		}
 	})
 })

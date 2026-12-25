@@ -332,6 +332,22 @@ export function nextSteps(
 	return out
 }
 
+/**
+ * Whether a track is past a lesson: it is done, or it lies before where the family started or before
+ * something later they have done, so it was skipped. A lesson that isn't in the track holds nothing up.
+ */
+export function pastLesson(
+	track: Track | undefined,
+	done: ReadonlySet<string>,
+	lessonId: string,
+	from?: string,
+): boolean {
+	const steps = track?.steps ?? []
+	const last = steps.findLastIndex((s) => s.lessonId === lessonId)
+	const start = from ? steps.findIndex((s) => s.lessonId === from) : -1
+	return last < start || last <= steps.findLastIndex((s) => done.has(s.key))
+}
+
 // ---------------------------------------------------------------- the day
 
 /** How many steps fall on Monday to Friday, for each number of steps a week. */

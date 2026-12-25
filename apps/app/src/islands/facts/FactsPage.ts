@@ -13,6 +13,8 @@ import { Clock, Effect, Schema } from "effect"
 import { Command, Component, UiSchema } from "effect/ui"
 import { Html, HtmlCommand } from "effect/ui/html"
 import { ps } from "../../components/parentStyles"
+import { courseLesson } from "../../course/data"
+import { fillText } from "../../course/personalize"
 import {
 	factOf,
 	hasFacts,
@@ -21,11 +23,17 @@ import {
 	learned,
 	learningNow,
 	nextFact,
+	openSets,
 	quickMs,
 	ROUND,
 	setsFor,
+	TAUGHT_IN,
+	type FactSet,
+	type FactsKept,
 } from "../../engine/facts"
-import { Facts, SaveFacts, Settings } from "../atoms"
+import { mathLevel, pastInMath } from "../../parent/mathpast"
+import type { Family } from "../../parent/year"
+import { Attempts, Facts, Log, Played, SaveFacts, Settings } from "../atoms"
 import { sx } from "../sx"
 
 export const FactsMessage = UiSchema.TaggedEnum({
@@ -157,26 +165,31 @@ const pressed = (typed: string, key: string): string =>
 			: typed + key
 
 /** The round at its next question; `fact` is null when it is over. */
-const onward = (round: Round, level: LevelId, today: string): Round => ({
+const onward = (round: Round, level: LevelId, today: string, open: readonly FactSet[]): Round => ({
 	...round,
-	fact: nextFact(level, round.kept, round.asked, today)?.id ?? null,
+	fact: nextFact(level, round.kept, round.asked, today, open)?.id ?? null,
 	typed: "",
 	since: null,
 	step: "asking",
 })
+
+/** The grade's sets whose lessons the child's math is past, or that they have begun. */
+const openFor = (reads: Family & { readonly facts: FactsKept }, today: string) =>
+	openSets(mathLevel(reads.settings), reads.facts, pastInMath(reads, today))
 
 export const FactsPageNoDeps = Html.component({
 	name: "FactsPage",
 	props: Schema.Struct({ today: Schema.String }),
 	model: Model,
 	message: FactsMessage,
-	reads: { settings: Settings, facts: Facts },
+	reads: { settings: Settings, facts: Facts, attempts: Attempts, played: Played, log: Log },
 }).make({
 	init: () => ({ round: null }),
 	update: {
 		ClickedStart: ($) => {
 			const kept = $.reads.facts
-			const fact = nextFact($.reads.settings.current.level, kept, [], $.props.today)
+			const level = mathLevel($.reads.settings)
+			const fact = nextFact(level, kept, [], $.props.today, openFor($.reads, $.props.today))
 			return $.evolve({
 				round: {
 					before: kept,
@@ -223,7 +236,7 @@ export const FactsPageNoDeps = Html.component({
 			const { round } = $.model
 			const found = round?.fact ? factOf(round.fact) : undefined
 			if (!round || !found || round.step !== "checking") return $.model
-			const { level } = $.reads.settings.current
+			const level = mathLevel($.reads.settings)
 			const answer = {
 				right: numberOf(round.typed) === found.fact.answer,
 				ms: Math.max(0, now - (round.since ?? now)),
@@ -245,7 +258,7 @@ export const FactsPageNoDeps = Html.component({
 				return $.evolve({ round: { ...next, step: "missed" as const } }).run(
 					HtmlCommand.focus(NextRef, () => Component.noop),
 				)
-			const on = onward(next, level, $.props.today)
+			const on = onward(next, level, $.props.today, openFor($.reads, $.props.today))
 			return on.fact
 				? $.evolve({ round: on }).run(
 						ReadTime.make({ at: "Shown" }),
@@ -259,8 +272,8 @@ export const FactsPageNoDeps = Html.component({
 		ClickedNext: ($) => {
 			const { round } = $.model
 			if (!round) return $.model
-			const { level } = $.reads.settings.current
-			const on = onward(round, level, $.props.today)
+			const level = mathLevel($.reads.settings)
+			const on = onward(round, level, $.props.today, openFor($.reads, $.props.today))
 			return on.fact
 				? $.evolve({ round: on }).run(
 						ReadTime.make({ at: "Shown" }),
@@ -280,7 +293,7 @@ export const FactsPageNoDeps = Html.component({
 	},
 	view: (h, model) => {
 		const { settings, facts } = h.reads
-		const { level } = settings.current
+		const level = mathLevel(settings)
 		const name = settings.name.trim()
 		const child = name || "your child"
 		const page = sx(h.div, undefined, ps.page)
@@ -420,7 +433,8 @@ export const FactsPageNoDeps = Html.component({
 			)
 		}
 
-		const now = learningNow(level, facts)
+		const open = openFor(h.reads, h.props.today)
+		const now = learningNow(open, facts)
 		return page.children(
 			sx(h.div, undefined, ps.header).children(
 				PageHeader(h, {
@@ -442,7 +456,9 @@ export const FactsPageNoDeps = Html.component({
 				: null,
 			hasFacts(level)
 				? sx(h.p, undefined, ps.muted, styles.tip).children(
-						`Teach the trick first, then let the round make it quick. When ${child} is stuck, say the trick, not the answer.`,
+						open.length > 0
+							? `Teach the trick first, then let the round make it quick. When ${child} is stuck, say the trick, not the answer.`
+							: "Each set joins in after the lesson that teaches it. Until then, a round uses the facts from the grades before.",
 					)
 				: null,
 			hasFacts(level)
@@ -464,6 +480,22 @@ export const FactsPageNoDeps = Html.component({
 										),
 									),
 									sx(h.p, undefined, styles.tip).children(set.tip),
+									open.includes(set)
+										? null
+										: sx(h.p, undefined, ps.small, ps.muted)
+												.key("waits")
+												.children(
+													"Joins in after the lesson ",
+													h.a
+														.attr("href", `#/lesson/${encodeURIComponent(TAUGHT_IN[set.id]!)}`)
+														.children(
+															fillText(
+																courseLesson(TAUGHT_IN[set.id]!)?.title ?? "that teaches it",
+																name,
+															),
+														),
+													".",
+												),
 								)
 						}),
 					)
