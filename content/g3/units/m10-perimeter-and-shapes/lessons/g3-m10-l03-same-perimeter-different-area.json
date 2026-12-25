@@ -76,12 +76,12 @@
     "screens": [
       {
         "type": "show",
-        "say": "Each grid square is 1 unit on every side. Go around each rectangle with your finger: both have a perimeter of 12 units. But the blue one covers 9 squares, and the red one covers only 5.",
+        "say": "Each grid square is 1 unit on every side. Go around each rectangle with your finger: both have a perimeter of 12 units. But the top one covers 9 squares, and the bottom one covers only 5.",
         "show": [{"model": {"kind": "coordinate-plane", "max": 6, "points": [{"x": 0, "y": 0}, {"x": 5, "y": 0}, {"x": 5, "y": 1}, {"x": 0, "y": 1}], "join": "shape", "image": [{"x": 0, "y": 2}, {"x": 3, "y": 2}, {"x": 3, "y": 5}, {"x": 0, "y": 5}]}}]
       },
       {
         "type": "choose",
-        "say": "Each grid square is 1 unit on every side. What is true about the red rectangle and the blue one?",
+        "say": "Each grid square is 1 unit on every side. What is true about the top rectangle and the bottom one?",
         "look": {"model": {"kind": "coordinate-plane", "max": 7, "points": [{"x": 0, "y": 0}, {"x": 5, "y": 0}, {"x": 5, "y": 2}, {"x": 0, "y": 2}], "join": "shape", "image": [{"x": 0, "y": 3}, {"x": 4, "y": 3}, {"x": 4, "y": 6}, {"x": 0, "y": 6}]}},
         "options": [{"text": "Same perimeter, different area"}, {"text": "Same area, different perimeter"}, {"text": "Same perimeter and same area"}],
         "answer": 0,
@@ -104,9 +104,9 @@
         "type": "choose",
         "say": "Both of these rectangles cover 30 squares. Which one has the shorter perimeter?",
         "look": {"model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 0, "y": 0}, {"x": 10, "y": 0}, {"x": 10, "y": 3}, {"x": 0, "y": 3}], "join": "shape", "image": [{"x": 0, "y": 4}, {"x": 5, "y": 4}, {"x": 5, "y": 10}, {"x": 0, "y": 10}]}},
-        "options": [{"text": "The red one"}, {"text": "The blue one"}, {"text": "They are the same"}],
+        "options": [{"text": "The bottom one"}, {"text": "The top one"}, {"text": "They are the same"}],
         "answer": 1,
-        "hints": ["Count the units along each side of the red rectangle. Then add all four sides.", "Now add all four sides of the blue rectangle. Which total is smaller?"]
+        "hints": ["Count the units along each side of the bottom rectangle. Then add all four sides.", "Now add all four sides of the top rectangle. Which total is smaller?"]
       },
       {
         "type": "equation",

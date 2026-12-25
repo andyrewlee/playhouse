@@ -78,17 +78,17 @@
     "screens": [
       {
         "type": "show",
-        "say": "Each grid square is 1 square unit. A 4 by 7 rectangle is split into a red part, 4 by 5, and a blue part, 4 by 2. They cover 20 and 8 square units, so the whole is 28.",
+        "say": "Each grid square is 1 square unit. A 4 by 7 rectangle is split into a left part, 4 by 5, and a right part, 4 by 2. They cover 20 and 8 square units, so the whole is 28.",
         "show": [{"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 0, "y": 0}, {"x": 5, "y": 0}, {"x": 5, "y": 4}, {"x": 0, "y": 4}], "join": "shape", "image": [{"x": 5, "y": 0}, {"x": 7, "y": 0}, {"x": 7, "y": 4}, {"x": 5, "y": 4}]}}]
       },
       {
         "type": "choose",
-        "say": "This rectangle is split into a red part and a blue part. Which one shows the areas of the two parts, added together?",
+        "say": "This rectangle is split into a left part and a right part. Which one shows the areas of the two parts, added together?",
         "look": {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 0, "y": 0}, {"x": 5, "y": 0}, {"x": 5, "y": 6}, {"x": 0, "y": 6}], "join": "shape", "image": [{"x": 5, "y": 0}, {"x": 8, "y": 0}, {"x": 8, "y": 6}, {"x": 5, "y": 6}]}},
         "options": [{"text": "6 × 5 + 3"}, {"text": "6 + 5 + 3"}, {"text": "6 × 5 + 6 × 3"}],
         "answer": 2,
         "hints": [
-          "Count the grid squares along each side. What are the sides of the red part? Of the blue part?",
+          "Count the grid squares along each side. What are the sides of the left part? Of the right part?",
           "Each part needs its own times fact. Which card has two times facts?"
         ]
       },

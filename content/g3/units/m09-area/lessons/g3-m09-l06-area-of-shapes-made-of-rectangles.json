@@ -76,7 +76,7 @@
     "screens": [
       {
         "type": "show",
-        "say": "This L shape is split into two rectangles that don't overlap. The red one is 3 × 4 = 12 and the blue one is 5 × 2 = 10. Add them: the L covers 22 square units.",
+        "say": "This L shape is split into two rectangles that don't overlap. The left one is 3 × 4 = 12 and the right one is 5 × 2 = 10. Add them: the L covers 22 square units.",
         "show": [{"model": {"kind": "coordinate-plane", "max": 7, "points": [{"x": 0, "y": 0}, {"x": 4, "y": 0}, {"x": 4, "y": 3}, {"x": 0, "y": 3}], "join": "shape", "image": [{"x": 4, "y": 0}, {"x": 6, "y": 0}, {"x": 6, "y": 5}, {"x": 4, "y": 5}]}}]
       },
       {
@@ -94,7 +94,7 @@
       },
       {
         "type": "choose",
-        "say": "This L shape is split into a red rectangle and a blue one. What is the area of the whole L in square units?",
+        "say": "This L shape is split into a bottom rectangle and a top one. What is the area of the whole L in square units?",
         "look": {"model": {"kind": "coordinate-plane", "max": 6, "points": [{"x": 0, "y": 0}, {"x": 5, "y": 0}, {"x": 5, "y": 3}, {"x": 0, "y": 3}], "join": "shape", "image": [{"x": 0, "y": 3}, {"x": 2, "y": 3}, {"x": 2, "y": 5}, {"x": 0, "y": 5}]}},
         "options": [{"numeral": 15}, {"numeral": 19}, {"numeral": 30}],
         "answer": 1,
@@ -125,13 +125,13 @@
       },
       {
         "type": "choose",
-        "say": "This T shape is split into a red rectangle and a blue one. What is the area of the whole T in square units?",
+        "say": "This T shape is split into a top rectangle and a bottom one. What is the area of the whole T in square units?",
         "look": {"model": {"kind": "coordinate-plane", "max": 7, "points": [{"x": 0, "y": 4}, {"x": 6, "y": 4}, {"x": 6, "y": 5}, {"x": 0, "y": 5}], "join": "shape", "image": [{"x": 2, "y": 0}, {"x": 4, "y": 0}, {"x": 4, "y": 4}, {"x": 2, "y": 4}]}},
         "options": [{"numeral": 10}, {"numeral": 48}, {"numeral": 14}],
         "answer": 2,
         "hints": [
-          "How long and how wide is the red part? What about the blue part? Find the area of each.",
-          "Add the area of the red part and the area of the blue part."
+          "How long and how wide is the top part? What about the bottom part? Find the area of each.",
+          "Add the area of the top part and the area of the bottom part."
         ]
       },
       {
