@@ -90,7 +90,7 @@ About 8 minutes.
 
 Sailors had always told stories about walls of water. A ship would be plowing through a storm, over one big wave after another, when suddenly a wave twice as high as all the rest would rise up, with a deep hole in front of it. Some of the sailors who saw one got home to tell people about it. They weren't always believed.
 
-Scientists had good reasons for their doubt. Their calculations about ordinary storm waves showed that a wave as high as that should hardly ever happen. Frightened people are likely to exaggerate, and no instrument had ever recorded such a wave. The stories might have been true, but there was no way to check them.
+Scientists had good reasons for their doubt. Their calculations about ordinary storm waves showed that a wave as high as that should hardly ever happen. Frightened people are likely to exaggerate, and hardly any instrument had ever recorded such a wave. The stories might have been true, but there was no way to check them.
 
 On January 1, 1995, there was a storm in the North Sea, about 100 miles from the coast of Norway. A gas platform called Draupner stood there on its steel legs. It carried a laser that pointed straight down at the sea and measured, all day and all night, how far away the surface was. As each wave went under it, the distance grew shorter and longer, and a computer drew the line.
 
@@ -104,7 +104,7 @@ These waves are now called rogue waves. Scientists say that a wave is a rogue wh
 
 Since then, satellites and buoys have found many more rogue waves, and knowing that they are real has changed how people think about building ships and platforms. You can't design for something that you don't believe in.
 
-Were the scientists wrong to doubt the sailors? They were right to ask for evidence, because an extraordinary report needs more support than an ordinary one. But "nobody has measured it" is not the same as "it doesn't happen". Before the laser was there, no instrument had been in a position to record the answer.
+Were the scientists wrong to doubt the sailors? They were right to ask for evidence, because an extraordinary report needs more support than an ordinary one. But "nobody has measured it" is not the same as "it doesn't happen". Before the laser was there, hardly any instrument had been in a position to record the answer.
 
 In the end the proof wasn't a photograph, or a braver sailor. It was a line on a graph, and someone who knew how to read one: how high, how long, how often.
 
