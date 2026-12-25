@@ -8,6 +8,8 @@ Then they look at work. What does it take to make a slice of toast? What happene
 
 The unit takes about four weeks at one lesson a week, with three days of about 35 minutes for each lesson. It uses the maps and Native history from Grade 3, and it sets up the next unit, on the thirteen colonies. Begin with "Learn it yourself first". Lesson 4 needs about 20 minutes of looking things up the night before.
 
+Day 3 isn't a school test. On paper your child needs only problem 8 and the one that asks for a drawing or a timeline. They can say the rest aloud while you jot down a few words, over two sittings if they tire. A child who finds the first ones easy can go straight to problems 5 to 8.
+
 ## Lessons at a glance
 
 | Lesson | What your child learns | Codes |

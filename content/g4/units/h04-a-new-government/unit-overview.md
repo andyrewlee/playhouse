@@ -8,6 +8,8 @@ In the first lesson your child tries to run a treehouse club whose plan doesn't 
 
 The unit takes about four weeks at one lesson a week, with three days of about 35 minutes for each lesson. It comes straight after the American Revolution. It is about how government works, not about which party is right. If your family has strong views, share them if you like, and let your child hear a fair version of the other side too.
 
+Day 3 isn't a school test. On paper your child needs only problem 8 and the one that asks for a drawing or a timeline. They can say the rest aloud while you jot down a few words, over two sittings if they tire. A child who finds the first ones easy can go straight to problems 5 to 8.
+
 ## Lessons at a glance
 
 | Lesson | What your child learns | Codes |
