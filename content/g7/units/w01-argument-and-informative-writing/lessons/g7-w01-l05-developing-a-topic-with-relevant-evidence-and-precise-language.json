@@ -115,7 +115,7 @@
       {
         "type": "choose",
         "say": "Which sentence teaches the most?",
-        "options": [{"text": "A really big wave hit a town a long time ago."}, {"text": "In 1946, a wave as tall as a four-story building struck Hilo, Hawaii."}, {"text": "An enormous, gigantic wave hit a town in the past."}, {"text": "A terrible natural disaster affected many people."}],
+        "options": [{"text": "A really big wave hit a town a long time ago."}, {"text": "In 1946, a wave as tall as a two-story house struck Hilo, Hawaii."}, {"text": "An enormous, gigantic wave hit a town in the past."}, {"text": "A terrible natural disaster affected many people."}],
         "answer": 1,
         "hints": [
           "Which one tells when, where and how big?",
