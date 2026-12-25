@@ -170,7 +170,7 @@ Lay the four structure cards face up and the pieces face down in a pile. On your
 
 **You need:** a sheet of paper with 14 boxes, a pencil
 
-Each clear evening, your child finds the Moon with you and draws its shape in that day's box. Cloudy nights get a cloud. At the end, your child writes a time order paragraph about what they saw, with signal words such as first, after a few days and by the end.
+Start two or three days after a new moon (a calendar or a weather app shows it). Later in the month the Moon rises after bedtime. Each clear evening, your child finds the Moon with you and draws its shape in that day's box. Cloudy nights get a cloud. At the end, your child writes a time order paragraph about what they saw, with signal words such as first, after a few days and by the end.
 
 ## Connect to life
 

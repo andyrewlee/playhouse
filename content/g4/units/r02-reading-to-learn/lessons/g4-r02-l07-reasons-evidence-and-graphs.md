@@ -86,7 +86,7 @@ Draw a tree with a sidewalk under it and a sun in the corner. Add four labels wi
 
 **Say:** "Every leaf has to hang on the right branch. What did the class measure, count or see for this reason?"
 
-**Your child:** Often puts a reason where evidence goes: "Trees keep streets cooler" as a leaf. Ask "Does that tell why, or prove why? Did someone measure it?" Then they find "120 degrees in the sun, 90 in the shade."
+**Your child:** Often puts a reason where evidence goes: "Trees keep streets cooler" as a leaf. Ask "Does that tell why, or prove why? Did someone measure it?" Then they find "120 degrees in the sun, 90 in the shade." The Third branch is the hard one, because nobody measured the air. A fact you could look up, such as "leaves release oxygen," still counts as a leaf. If your child says it's weaker than a measurement, agree. If they say the flooded corner shows a problem but doesn't prove trees would fix it, that's right too.
 
 ### Step 4. Test: "How do you know?" on every card (5 min)
 

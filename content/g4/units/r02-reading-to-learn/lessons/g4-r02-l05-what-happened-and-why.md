@@ -149,6 +149,7 @@ Your child reads the whole text alone or by taking turns with you. Then answer t
 
 - Your child draws a diagram of a lock lowering a boat, with labels and a caption, and explains it.
 - Ask "Why do you think the canal was a bigger deal in 1825 than it would be if it opened today?"
+- Ask "Who isn't in this text?" The canal crossed the homelands of the Haudenosaunee, also called the Iroquois, who had lost most of that land by then. What could a fourth effect card say?
 
 ## Computer science twist
 
@@ -158,7 +159,7 @@ Your child reads the whole text alone or by taking turns with you. Then answer t
 
 **You need:** five index cards, the loaf pan lock, water, the bottle cap boat
 
-Write these steps on cards, in this buggy order: "1. Boat floats in. 2. Open the valve. 3. Close the back gate. 4. Water rises. 5. Open the front gate." Your child runs them exactly as written. At step 2 the back gate is still open, so the water rushes out the back and the boat doesn't rise. Your child finds the bug and swaps the cards, then writes a buggy downhill version for you to test.
+Write these steps on cards, in this buggy order: "1. Boat floats in. 2. Open the valve. 3. Close the back gate. 4. Water rises. 5. Open the front gate." Your child runs them exactly as written. At step 2 the back gate is still open. Tip the back of the pan down over the towel as you pour, and the water runs out instead of lifting the boat. Your child finds the bug and swaps the cards, then writes a buggy downhill version for you to test.
 
 > **Say:** "I followed every step on the cards, exactly. So why did the water pour out instead of lifting the boat? Which step is in the wrong place?"
 
@@ -193,7 +194,7 @@ Draw a path of 15 squares from Buffalo to Albany and mark squares 4, 8 and 12 as
 
 **You need:** a long strip of paper, a pencil
 
-Your child makes a timeline of five events in your family's life, with years, then writes one sentence for each that tells why it happened or what it changed. Ask "What does the timeline show that a list of sentences wouldn't?"
+Your child picks whose timeline to make: your family, a pet, a favorite team or a singer. They choose five events, with years, then writes one sentence for each that tells why it happened or what it changed. Ask "What does the timeline show that a list of sentences wouldn't?"
 
 ## Connect to life
 

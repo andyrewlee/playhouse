@@ -23,7 +23,7 @@ About 10 minutes.
 - **Ask, don't tell:** "Was this writer there? Show me the words that tell you." "What does this text pay the most attention to?" "What would be missing if you only had one of the texts?"
 - **If your child is stuck:** "Look for I and we. Who's talking?" "Does this sentence tell about one eclipse, or about all eclipses?"
 - **When they get it right:** "Which text would you trust more for what it felt like? For numbers? Why?"
-- **Come back to it:** In two days, when a news story has an interview, ask "Was this person there? What do they add that the reporter couldn't?" Next week, ask a grandparent about a big event and compare their story with a book or article about it.
+- **Come back to it:** In two days, when a news story has an interview, ask "Was this person there? What do they add that the reporter couldn't?" Next week, ask an older relative, neighbor or friend about a big event and compare their story with a book or article about it.
 
 ## Reading passage
 
@@ -63,7 +63,7 @@ Looking straight at the Sun can badly hurt your eyes, even when most of it is co
 
 **Say:** "The article has numbers and facts, so it must be the firsthand one. Maya's just a kid. Am I right?"
 
-**Your child:** Reads "I have never been so excited to stand in a field" and says "No, Maya was there!" Ask "And the article? Find me an I or a we." If they agree with you, point to the first line of each and ask "Which writer is standing in a field?"
+**Your child:** Reads "I have never been so excited to stand in a field" and says "No, Maya was there!" Ask "And the article? Find me an I or a we." If they agree with you, point to the first line of each and ask "Which writer is standing in a field?" If they say Maya is made up, they're right: her journal was written for this lesson. Read it the way you'd read a real one.
 
 ### Step 2. Read: two texts, two hunts (10 min)
 

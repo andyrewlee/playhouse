@@ -21,7 +21,7 @@ The grade 4 reading standards end with a goal for June: read stories, plays, poe
 - **Ask, don't tell:** "Green, yellow or red for you? Which question decided it?" "Where did the meaning stop making sense?" "Which pit stop first?" "What exactly will you ask your crew?" "Who is this writing for, and how long will it take?"
 - **If your child is stuck:** "Read just that sentence again. Who is doing what?" "Does a heading nearby help?" "Tell me the paragraph in your own words."
 - **When they get it right:** "Which pit stop worked? Would it work in a poem too?" "Could you have skipped the crew call?"
-- **Come back to it:** Every Friday, count the week's crew calls on yellow texts. "Fewer than last week? Which kind still needs the most help?"
+- **Come back to it:** Every Friday, look over the week's crew calls on yellow texts. "Which question helped you most? Which kind of text still needs the most help?" Fewer calls isn't the goal. A child who thinks it is will stop asking.
 
 ## Reading passage
 

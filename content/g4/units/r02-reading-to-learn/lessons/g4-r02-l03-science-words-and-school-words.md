@@ -13,7 +13,7 @@ From grade 4 on, science and history books bring two kinds of new words. Subject
 About 10 minutes.
 
 - Read Water on the Move once, then print it in large type.
-- Ten minutes before you start, fill a glass with ice water and set it on a dry plate, so drops form on the outside. Don't mention it.
+- Ten minutes before you start, fill a glass with ice water and set it on a dry plate, so drops form on the outside. Don't mention it. In very dry air the glass may stay dry. Then breathe on a cold window or mirror instead.
 - Put a spoonful of water in a small dish on a sunny windowsill, to check on Day 2.
 - About ten index cards, a pencil, and two piles labeled "Science words" and "School words".
 
@@ -75,7 +75,7 @@ The amount of water on Earth stays about the same. The same water moves through 
 
 **Say:** "Could you use this word in math, history or a story? Then it's a school word. Could you use condensation in a story about a birthday party?"
 
-**Your child:** Often puts cycle and release in the science pile because they came from a science text. Ask "Can you release a balloon at a party? Does a washing machine have a cycle?" and let them move the card.
+**Your child:** Often puts cycle and release in the science pile because they came from a science text. Ask "Can you release a balloon at a party? Does a washing machine have a cycle?" and let them move the card. A quick child says yes to condensation too: "The lemonade glasses were dripping." Right! Then ask, "Which word would you meet in more kinds of books?"
 
 ### Step 4. Hunt: find the clue behind each word (9 min)
 

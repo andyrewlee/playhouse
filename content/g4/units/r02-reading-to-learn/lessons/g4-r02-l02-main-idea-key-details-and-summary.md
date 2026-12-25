@@ -20,7 +20,7 @@ About 10 minutes.
 
 ## Questions to ask
 
-- **Warm-up:** Lay out the four hook strips. "Which strip is the odd one out? Now pick another strip and argue for it."
+- **Warm-up:** Lay out the four hook strips. "A neighbor finds worms in the garden and asks, 'Is that good?' Which strip would you send? Which one wouldn't help?"
 - **Ask, don't tell:** "Is that the main idea, or one detail?" "Why does this slip get a place in the envelope and that one doesn't?" "What if your summary were for someone who never read the text? Would it make sense?"
 - **If your child is stuck:** "Read the heading. What do all the sentences under it have in common?" For the summary: "Cover the text and tell me what you remember. That's usually the important part."
 - **When they get it right:** "How do you know that's the main idea and not just a detail?" "Which slip was hardest to leave out?"
@@ -50,13 +50,13 @@ Because they do so much, many gardeners and farmers are happy to see lots of ear
 
 ## Day 1: Teach
 
-### Step 1. Hook: which headline doesn't belong? (4 min)
+### Step 1. Hook: answer the neighbor (4 min)
 
 **Do:** Lay the four hook strips in a square.
 
-**Say:** "Which one doesn't belong? There's more than one good answer."
+**Say:** "Our neighbor dug up a pile of worms and asks, 'Is that good or bad for my garden?' You can send only one strip. Which one? Which strip wouldn't help at all?"
 
-**Your child:** Often "No eyes, because it's the only one about the worm's body." Say "Yes! Another one?" Help them find more: tunnels is the only one about water, castings the only one about food, healthy soil the only one that is a sign instead of a job. Then: "Three of these are about worms helping the soil. Keep that in your head while we read."
+**Your child:** Often "Healthy soil, because it says yes." Tunnels or castings work too, because they say why. "No eyes" is true, but it doesn't answer the neighbor. If they pick it because it's the best fact, say, "It is a great fact. Would the neighbor know what to do?" Then: "All four are true. Only three help with the question. Keep that in your head while we read."
 
 ### Step 2. Read: a headline after every part (8 min)
 
@@ -72,7 +72,7 @@ Because they do so much, many gardeners and farmers are happy to see lots of ear
 
 **Say:** "Every slip is true. Which ones prove the big point?"
 
-**Your child:** Many grab the surprising ones first: no eyes, breathing through skin. Say "Great fact! Does it show worms helping the soil?" The four to aim for: tunnels, castings, leaves pulled into tunnels, and lots of worms means healthy soil.
+**Your child:** Many grab the surprising ones first: no eyes, breathing through skin. Say "Great fact! Does it show worms helping the soil?" The four to aim for: tunnels, castings, leaves pulled into tunnels, and lots of worms means healthy soil. Worms in bins can take the place of the leaves if your child says how that helps the soil.
 
 ### Step 4. Stack: one main idea on the roof (4 min)
 

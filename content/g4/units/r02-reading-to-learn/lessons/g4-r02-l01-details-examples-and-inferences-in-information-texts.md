@@ -82,7 +82,7 @@ In winter, no flowers bloom, and it is too cold for bees to fly. The bees do not
 
 **Say:** "The answer isn't in one place. Which notes belong together?"
 
-**Your child:** Often "Because drones are lazy." Say "Lazy is your word. What does the text say drones don't do? And what does the hive need all winter?" Aim for: "Drones don't gather food, and the bees live on stored honey all winter, so the workers push the drones out to save food."
+**Your child:** Often "Because drones are lazy." Say "Lazy is your word. What does the text say drones don't do? And what does the hive need all winter?" Or "That's mean!" Say "It does sound mean. Bees don't decide things the way people do. What would run out if the drones stayed?" Aim for: "Drones don't gather food, and the bees live on stored honey all winter, so the workers push the drones out to save food."
 
 ### Step 5. Explain: a hive is like a machine (5 min)
 
