@@ -81,7 +81,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read Low Tide together before this game. Keep it nearby, so your child can look back. Your child picks an opening that engages and orients the reader, sorts passages by point of view, puts Jonah's events in an order where each one follows, finds the plant that makes the ending believable, spots an event that doesn't unfold naturally and picks a real new approach.",
     "screens": [
       {
@@ -90,102 +90,88 @@
         "show": {"text": "Context: who, where, when, what's going on, what they want. Point of view: whose window?"}
       },
       {
-        "type": "choose",
-        "say": "Which opening both engages and orients the reader?",
-        "options": [
-          {"text": "At the top of Bear Ridge, two hours from the car, I unzipped my backpack and found my little brother's lunchbox instead of the map."},
-          {"text": "This is a story about a hiking trip. Hiking is good exercise, and I think everyone should try it."},
-          {"text": "Once upon a time there was a kid who went somewhere and something happened."}
-        ],
-        "answer": 0,
-        "hints": [
-          "Orienting means telling who, where, when and what is going on. Which opening tells all of that?",
-          "Which opening drops the reader into a problem with a real person in a real place?"
-        ],
-        "praise": "Yes! We know who (the narrator and a brother), where and when (the top of Bear Ridge, two hours from the car) and what just went wrong, and we want to know what happens next."
-      },
-      {
         "type": "sort",
-        "say": "Whose window? Sort each passage by its point of view.",
+        "say": "Which window is the reader looking through?",
         "bins": [{"text": "First person"}, {"text": "Third person limited"}, {"text": "Third person omniscient"}],
         "items": [
-          {"text": "I counted the kids again and got to four.", "bin": 0},
-          {"text": "We waded into the channel, and the cold bit our ankles.", "bin": 0},
-          {"text": "Jonah counted again. Four, he thought. Where is she?", "bin": 1},
-          {"text": "Lucía stared at the spinning wheel and wondered if anyone could hear the silence.", "bin": 1},
-          {"text": "Jonah's heart pounded on the rocks, while up in the parking lot Mae was thinking that he would be fine for five minutes.", "bin": 2},
-          {"text": "Wren was sure she would find an octopus, and Malik secretly hoped she wouldn't, because he wanted to be the one.", "bin": 2}
+          {"text": "My hands shook as I opened the letter.", "bin": 0},
+          {"text": "We both knew who had done it.", "bin": 0},
+          {"text": "Sam opened the letter. Please, he thought. Lena's face gave nothing away.", "bin": 1},
+          {"text": "Ana wondered why her brother was smiling.", "bin": 1},
+          {"text": "Sam hoped for good news, and Lena already knew there was none.", "bin": 2},
+          {"text": "The coach was proud, though no player guessed it.", "bin": 2}
         ],
         "hints": [
-          "First person uses I or we outside of quotation marks. Third person uses names and he, she or they.",
-          "In third person, count the characters whose thoughts or feelings the narrator tells. One character means limited. Two or more means omniscient."
+          "Is the storyteller in the story, saying I or we?",
+          "If not, how many people's thoughts can you read?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Third person limited, inside Rosa. Which sentence slips out of her window?",
+        "options": [{"text": "Rosa heard the back door click."}, {"text": "Her brother came in with mud on his shoes."}, {"text": "He was planning to blame the dog."}, {"text": "Rosa looked at his shoes and waited."}],
+        "answer": 2,
+        "hints": [
+          "What can Rosa see and hear?",
+          "Which sentence tells something only another person could know?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In a mystery, a narrator finds a friend's glove at the scene. Which window keeps the reader guessing longest about the friend?",
+        "options": [{"text": "Omniscient, with everybody's thoughts"}, {"text": "First person, told by the finder"}, {"text": "First person, told by the thief"}, {"text": "Omniscient, starting with the thief's plan"}],
+        "answer": 1,
+        "hints": [
+          "In which windows would we hear the thief think?",
+          "In which one do we know only as much as the finder?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A story ends with a boy opening a locked shed by using his grandmother's hairpin. Which early detail plants this best?",
+        "options": [{"text": "The shed was built in 1950."}, {"text": "The boy loves pancakes."}, {"text": "His grandmother lives far away."}, {"text": "He pockets the hairpin his grandmother drops at breakfast."}],
+        "answer": 3,
+        "hints": [
+          "What does the ending need him to have?",
+          "Which detail makes a reader think later, \"So that's why we saw that\"?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Mina's kite is stuck in a tree before the contest. Which event grows out of a choice?",
+        "options": [{"text": "A strong wind blows the kite down."}, {"text": "The contest is put off for a week."}, {"text": "Mina trades her lunch for a ride on her brother's shoulders."}, {"text": "A stranger gives her a better kite."}],
+        "answer": 2,
+        "hints": [
+          "Ask of each event, \"Who chose this?\"",
+          "Which one costs Mina something?"
         ]
       },
       {
         "type": "order",
-        "say": "Put the events of Low Tide in an order where each one leads naturally to the next.",
+        "say": "Put these events in an order where each one leads to the next.",
         "items": [
-          {"text": "Mae explains that the tide comes back fast and that two whistles mean go to the stairs."},
-          {"text": "Theo cuts his hand, so Mae leaves Jonah in charge of five kids."},
-          {"text": "Jonah counts four kids and sees Wren's red bucket out past the channel."},
-          {"text": "Jonah puts Malik in charge on the stairs and wades out to the ledge."},
-          {"text": "Jonah promises Wren she can draw the octopus, and he carries her back."}
+          {"text": "Leo promises to bring the cake to the party."},
+          {"text": "But his bike has a flat tire, so he takes the bus with the cake on his lap."},
+          {"text": "Because the bus stops short, the cake slides to the floor."},
+          {"text": "So Leo turns the broken cake into six cups of cake and cream."},
+          {"text": "His sister asks for \"cup cake\" again the next year."}
         ],
         "hints": [
-          "Which event sets up the rules before anything goes wrong?",
-          "Each event happens because of the one before. What has to happen before Jonah can be in charge?"
+          "Which event could happen with nothing before it?",
+          "What do the words but, because and so point back to?"
         ]
       },
       {
         "type": "choose",
-        "say": "In Low Tide, which early detail is planted so the octopus at the end feels earned, not lucky?",
-        "options": [
-          {"text": "Mae is sixteen and has led the walk every Saturday since June."},
-          {"text": "Malik counts fourteen purple sea stars."},
-          {"text": "Wren announces she is going to find an octopus, and Mae says octopuses are shy."}
-        ],
-        "answer": 2,
+        "say": "Which opening tells the most about who, where and what is wrong, without explaining?",
+        "options": [{"text": "The last bus had gone, and Tia's cello was still on it."}, {"text": "This story is about a girl who was brave."}, {"text": "It was a day like any other day."}, {"text": "Suddenly, everything went wrong!"}],
+        "answer": 0,
         "hints": [
-          "Which early detail is about the same animal Wren finds at the end?",
-          "Which detail makes a reader think 'So that's why she wandered off!'?"
-        ],
-        "praise": "Right. Wren's octopus wish explains why she wandered off, and Mae's warning makes the find feel special instead of convenient."
+          "Which ones could begin almost any story?",
+          "Which one puts a person in a real problem?"
+        ]
       },
-      {
-        "type": "choose",
-        "say": "Problem: Omar's team has to finish its history podcast by Friday, but their recording keeps picking up a buzzing noise. Which event does NOT unfold naturally?",
-        "options": [
-          {"text": "Omar tests each microphone one at a time and finds the buzz comes from the old one."},
-          {"text": "Omar's cousin wins a free pizza in a contest."},
-          {"text": "So the team borrows the library's microphone, but it's only free on Thursday after school."}
-        ],
-        "answer": 1,
-        "hints": [
-          "Put so, but or because in front of each event. Which one has nothing to do with the buzzing?",
-          "Does the pizza come from anyone's choice about the podcast, or does it help or block the team?"
-        ],
-        "praise": "Yes. The pizza isn't caused by the problem, doesn't come from a choice about it and doesn't get in the way, so it doesn't belong in this chain."
-      },
-      {
-        "type": "choose",
-        "say": "Your writing partner says your opening is slow and they don't care about your character yet. Which choice is trying a new approach?",
-        "options": [
-          {"text": "Fix the commas in the first paragraph."},
-          {"text": "Start the story at the moment the problem hits, from inside your character's head, and slip the background in after."},
-          {"text": "Make the title bigger and bold."}
-        ],
-        "answer": 1,
-        "hints": [
-          "A new approach changes how the writing works for the reader, not just how it looks. Which choice does that?",
-          "Which choice changes what the reader meets first?"
-        ],
-        "praise": "Yes. Starting at the moment of trouble, inside the character's head, is a whole new approach, and it answers your partner's worry about caring for the character."
-      },
-      {
-        "type": "done",
-        "say": "You planned like a real narrative writer!",
-        "offscreen": "Tell a grown-up your story plan using so, but and because, name your point of view and why, and name one detail you will plant early."
-      }
+      {"type": "done", "say": "You planned like a real narrative writer.", "offscreen": "Tell a grown-up your story plan using so, but and because, name your point of view and why, and name one detail you will plant early."}
     ]
   }
 }

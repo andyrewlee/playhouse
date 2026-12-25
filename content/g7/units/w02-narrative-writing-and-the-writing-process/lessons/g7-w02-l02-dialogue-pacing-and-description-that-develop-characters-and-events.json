@@ -80,7 +80,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read Dead Air together before this game. Keep it nearby, so your child can look back. Your child picks dialogue that does a job, sorts summary from scene, reads the subtext in a line, compares Lucía and Dev, puts a stretched moment in order and chooses where to slow down.",
     "screens": [
       {
@@ -90,100 +90,81 @@
       },
       {
         "type": "choose",
-        "say": "Which line of dialogue does the most work, revealing a character and moving the story forward?",
-        "options": [
-          {"text": "\"Hi,\" said Ben. \"Hi,\" said Ava. \"How are you?\" \"Good.\""},
-          {"text": "\"It is a sunny day today,\" said Ben."},
-          {"text": "\"I already told Coach you'd take my spot in the relay,\" Ben said. \"You're welcome, by the way.\""}
-        ],
-        "answer": 2,
+        "say": "\"Keep it. I never wear it anyway,\" Jo said, and watched the jacket all the way to the door. What is the subtext?",
+        "options": [{"text": "Jo hates the jacket."}, {"text": "Jo wants the friend to hurry."}, {"text": "Jo thinks the jacket is stolen."}, {"text": "Jo is giving away something that matters."}],
+        "answer": 3,
         "hints": [
-          "Dialogue does a job when it shows who a character is or changes what happens next. Which line does both?",
-          "Which line changes Ava's day and shows what kind of person Ben is?"
-        ],
-        "praise": "Yes! We learn Ben acts first and asks later, and now Ava is running a relay she didn't plan on."
+          "What do Jo's words say? What do Jo's eyes do?",
+          "Would you watch something you didn't care about?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which beat shows that the speaker is nervous? \"I'm ready,\" Omar said.",
+        "options": [{"text": "He said it nervously."}, {"text": "He wiped his hands on his jeans again."}, {"text": "He was feeling nervous inside."}, {"text": "He was the third speaker that day."}],
+        "answer": 1,
+        "hints": [
+          "Which choices only name the feeling?",
+          "Which one could you see from across the room?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Is it summary, covering a lot of time fast, or scene, moment by moment?",
-        "bins": [{"text": "Summary (fast)"}, {"text": "Scene (slow)"}],
+        "say": "Does each line rush through time or slow it down?",
+        "bins": [{"text": "Rushes"}, {"text": "Slows"}],
         "items": [
-          {"text": "She practiced it twice on Saturday and three times on Sunday night.", "bin": 0},
-          {"text": "For the rest of the year, they hosted every Monday.", "bin": 0},
-          {"text": "Three weeks of rain later, the garden was a swamp.", "bin": 0},
-          {"text": "She clicked again. A little wheel spun on the screen. The sound meter didn't move.", "bin": 1},
-          {"text": "\"Actually,\" she said, and her voice came out smaller than she meant it to.", "bin": 1}
+          {"text": "By spring they had stopped writing.", "bin": 0},
+          {"text": "Three towns and two flat tires later, we were home.", "bin": 0},
+          {"text": "All winter she saved her coins.", "bin": 0},
+          {"text": "The cup tipped. It hung there. Then it fell.", "bin": 1},
+          {"text": "One step. The ice creaked. She waited.", "bin": 1}
         ],
         "hints": [
-          "Summary covers days, weeks or years in a sentence. Scene shows a few seconds up close.",
-          "Ask: how much time passes in this sentence? Seconds, or days?"
+          "How much time passes in each one?",
+          "Which ones could you act out in real time?"
         ]
       },
       {
         "type": "choose",
-        "say": "\"Relax,\" Dev said. \"Half the school isn't even listening.\" Later, his knee bounces so hard the microphone stand rattles. What is the subtext?",
-        "options": [
-          {"text": "Dev is more nervous than he admits, and he jokes to cover it."},
-          {"text": "Dev doesn't care about the broadcast at all."},
-          {"text": "Dev thinks Lucía is a bad host."}
-        ],
+        "say": "A story covers a month of training and a race won by a step. How should the writer share out the page?",
+        "options": [{"text": "A few lines on the month, most on the last ten seconds"}, {"text": "The same space for each day"}, {"text": "Most of it on the training, day by day"}, {"text": "Most of it on the drive to the race"}],
         "answer": 0,
         "hints": [
-          "Subtext is the gap between words and actions. What do Dev's words say? What does his knee say?",
-          "Would someone who truly didn't care have a bouncing knee?"
-        ],
-        "praise": "Right. His words say relax, but his body says panic. Catching that gap is reading subtext, and writing it is how characters get layers."
-      },
-      {
-        "type": "choose",
-        "say": "When the interview won't play, how do Lucía and Dev respond differently?",
-        "options": [
-          {"text": "They both stay completely silent until Mr. Halvorsen comes back."},
-          {"text": "Dev fills the silence with jokes and a hum, while Lucía freezes, then puts her cards away and tells the story herself."},
-          {"text": "Lucía tells jokes, and Dev reads the cards."}
-        ],
-        "answer": 1,
-        "hints": [
-          "Find the lines about owls and humming. Who says them?",
-          "Who turns the cards face down and says 'I was there'?"
-        ],
-        "praise": "Yes. Same problem, two different responses, and each response tells you who that person is."
-      },
-      {
-        "type": "order",
-        "say": "Put this stretched moment in order, so time slows down the way it does in Dead Air.",
-        "items": [
-          {"text": "She clicked play."},
-          {"text": "Nothing."},
-          {"text": "She clicked again. A little wheel spun on the screen."},
-          {"text": "One second."},
-          {"text": "Two."}
-        ],
-        "hints": [
-          "What has to happen before anything can go wrong?",
-          "The seconds count up. What comes after she clicks again?"
+          "Where will the reader hold their breath?",
+          "What can be told in one sentence without losing anything?"
         ]
       },
       {
         "type": "choose",
-        "say": "Kai's story covers a whole camping trip. Which part should Kai stretch out the most?",
-        "options": [
-          {"text": "Loading the car and the three-hour drive."},
-          {"text": "Setting up the tent on the first night."},
-          {"text": "The moment Kai hears something large moving outside the tent at 2 a.m."}
-        ],
+        "say": "Which dialogue is written and punctuated correctly?",
+        "options": [{"text": "\"Wait\" said Ines. \"you forgot your keys.\""}, {"text": "\"Wait,\" said Ines, \"You forgot your keys\"."}, {"text": "\"Wait,\" said Ines. \"You forgot your keys.\""}, {"text": "\"Wait, said Ines. You forgot your keys.\""}],
         "answer": 2,
         "hints": [
-          "Writers slow down the moment with the most tension. Which part would make a reader hold their breath?",
-          "Which part can't be told in one sentence without losing the excitement?"
-        ],
-        "praise": "Yes. The drive can be one sentence. The sound outside the tent deserves slow motion."
+          "Which words does Ines say? Are only those inside the marks?",
+          "Where do the comma and the last period go? Does a new sentence start with a capital?"
+        ]
       },
       {
-        "type": "done",
-        "say": "You used dialogue, description and pacing like a real writer!",
-        "offscreen": "Tell a grown-up one line someone said today that meant something different from its words, and how a writer could show it."
-      }
+        "type": "choose",
+        "say": "In Dead Air, Lucía's hands are still while she is on the air and shake after the red light goes off. What does this show?",
+        "options": [{"text": "She was never scared."}, {"text": "She held her fear back until it was safe to let go."}, {"text": "The studio was cold."}, {"text": "She was angry with Dev."}],
+        "answer": 1,
+        "hints": [
+          "What had she just done without her cards?",
+          "Why might a body wait until something is over?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which line of dialogue does two jobs, showing who Ben is and changing what happens?",
+        "options": [{"text": "\"Hi,\" said Ben. \"Hi,\" said Ava."}, {"text": "\"It is raining,\" said Ben."}, {"text": "\"I am a selfish person,\" said Ben."}, {"text": "\"I told Coach you'd run in my place,\" Ben said. \"You're welcome.\""}],
+        "answer": 3,
+        "hints": [
+          "After which line does Ava have a new problem?",
+          "Do real people announce what they are like?"
+        ]
+      },
+      {"type": "done", "say": "You used dialogue, description and pacing like a real writer.", "offscreen": "Tell a grown-up one line someone said today that meant something different from its words, and how a writer could show it."}
     ]
   }
 }

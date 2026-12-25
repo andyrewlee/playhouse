@@ -77,7 +77,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Your child picks the opening that fits a formal report, sorts formal and informal style, picks feedback about purpose and audience, sorts revising from editing and picks the fix for a misplaced modifier.",
     "screens": [
       {
@@ -86,87 +86,89 @@
         "show": {"text": "Task. Audience. Purpose. Style. Then revise: is it working for my reader?"}
       },
       {
-        "type": "choose",
-        "say": "Jonah is writing a report for the library's program director about what happened at the tide pools. Which opening fits that task, audience and purpose?",
-        "options": [
-          {"text": "You will NOT believe what happened at the beach. It was wild!"},
-          {"text": "On Saturday at about 10:55 a.m., a six-year-old participant walked out to the far ledge at Gull Point while the tide was rising. This report explains what happened and how she was brought back safely."},
-          {"text": "The water bit at my ankles like a hungry animal as I ran."}
-        ],
-        "answer": 1,
-        "hints": [
-          "The reader is a director, and the purpose is to explain clearly. Which opening is formal and gives the facts first?",
-          "Which opening tells when, where and what happened, and what the report is for?"
-        ],
-        "praise": "Yes! It is formal, clear and in time order, and it tells the director right away what the report is about."
-      },
-      {
-        "type": "sort",
-        "say": "Sort each sentence by its style: formal or informal.",
-        "bins": [{"text": "Formal"}, {"text": "Informal"}],
+        "type": "place",
+        "say": "Match each opening with its reader.",
         "items": [
-          {"text": "I would like to request an extension on the science project.", "bin": 0},
-          {"text": "The participants were returned to the stairs within two minutes.", "bin": 0},
-          {"text": "Ugh, the science project is so not happening by Friday.", "bin": 1},
-          {"text": "Honestly, the whole beach thing was kind of a mess.", "bin": 1}
+          {"text": "The hamster was found at 2:15 p.m., unharmed."},
+          {"text": "Once there was a hamster who wanted to see the sea."},
+          {"text": "you will NOT believe where the hamster was"},
+          {"text": "Lost: brown hamster. Please call Room 12."}
         ],
+        "spots": [{"text": "the principal"}, {"text": "a best friend"}, {"text": "people passing a sign"}, {"text": "a five-year-old"}],
+        "answer": [0, 3, 1, 2],
         "hints": [
-          "Formal writing uses careful, complete sentences and no slang. Informal sounds like talking with a friend.",
-          "Look for words like ugh, so not, honestly and kind of. Those are informal."
+          "What does each reader need: facts, fun or a way to help?",
+          "Which one sounds like a text? Which sounds like a report?"
         ]
       },
       {
         "type": "choose",
-        "say": "Your story is meant to make your eight-year-old cousin laugh. Which feedback helps you most with your purpose and audience?",
-        "options": [
-          {"text": "The joke about the tax forms went over my head, and I think an eight-year-old would get lost there too. The part with the dog in the bathtub made me laugh out loud."},
-          {"text": "Nice job. I liked it."},
-          {"text": "You should use a bigger font."}
-        ],
-        "answer": 0,
+        "say": "Your purpose is to make a ten-year-old feel scared, then relieved. Which comment helps you most?",
+        "options": [{"text": "I loved it!"}, {"text": "You spelled \"ghost\" wrong on page two."}, {"text": "Make it longer."}, {"text": "I was scared in the cellar, but it ended before I could breathe out."}],
+        "answer": 3,
         "hints": [
-          "Helpful feedback tells you how the reader experienced the writing. Which one talks about the reader and the purpose?",
-          "Which feedback tells you where the story worked and where it didn't for an eight-year-old?"
-        ],
-        "praise": "Right. It points to one place that worked and one that didn't for this reader, so you know exactly what to keep and what to change."
+          "Which comment tells you what the reader felt, and where?",
+          "Which one tells you if the story did its job?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Is it revising (changing what the writing says or how it's shaped for the reader) or editing (fixing conventions)?",
+        "say": "Is each change revising or editing?",
         "bins": [{"text": "Revising"}, {"text": "Editing"}],
         "items": [
-          {"text": "Cut a scary scene because the story is for a five-year-old.", "bin": 0},
-          {"text": "Retell the opening from a different point of view.", "bin": 0},
-          {"text": "Add a line of dialogue so the reader understands why the character is angry.", "bin": 0},
-          {"text": "Add a comma between long and tiring in 'a long tiring day'.", "bin": 1},
-          {"text": "Capitalize the name of the food pantry.", "bin": 1},
-          {"text": "Change 'me and my friend went' to 'my friend and I went'.", "bin": 1}
+          {"text": "Cut the joke that comes just before the scary part.", "bin": 0},
+          {"text": "Tell the scene from the dog's point of view.", "bin": 0},
+          {"text": "Add a line that shows why Kim is angry.", "bin": 0},
+          {"text": "Change \"me and Jo went\" to \"Jo and I went\".", "bin": 1},
+          {"text": "Put a comma in \"a long tiring day\".", "bin": 1},
+          {"text": "Add quotation marks around Dad's words.", "bin": 1}
         ],
         "hints": [
-          "Revising changes the content, order or approach. Editing fixes capitals, usage, punctuation and spelling.",
-          "Would the change make the reader experience the story differently, or just make it correct?"
+          "Does the change make the reader feel or understand something new?",
+          "Or does it make the same sentence correct?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which sentence fixes the misplaced modifier in 'Barking at the mail carrier, I found our dog by the window'?",
-        "options": [
-          {"text": "Barking at the mail carrier, I found our dog by the window."},
-          {"text": "I found, barking, our dog by the window at the mail carrier."},
-          {"text": "I found our dog by the window, barking at the mail carrier."}
-        ],
-        "answer": 2,
+        "say": "Fix this: Barking at the mail carrier, I found our dog by the window.",
+        "options": [{"text": "Barking at the mail carrier, our window had a dog by it."}, {"text": "I found our dog by the window, barking at the mail carrier."}, {"text": "I found our dog by the mail carrier, barking at the window."}, {"text": "Barking, I found our dog by the window at the mail carrier."}],
+        "answer": 1,
         "hints": [
-          "Who is barking at the mail carrier: the narrator or the dog?",
-          "Put the describing phrase right next to the one doing the barking."
-        ],
-        "praise": "Yes. Now the barking phrase sits right next to the dog, so it's clear who is barking."
+          "Who is really barking, and at whom?",
+          "Which version says that, and nothing silly?"
+        ]
       },
       {
-        "type": "done",
-        "say": "You revised like a writer who knows exactly who they're writing for!",
-        "offscreen": "Tell a grown-up who your unit story is for and one change you made because of that reader."
-      }
+        "type": "choose",
+        "say": "Your story for a six-year-old says, \"The vessel capsized.\" Which revision fits the reader and keeps the event?",
+        "options": [{"text": "The little boat tipped over, splash!"}, {"text": "The vessel overturned rapidly."}, {"text": "Something happened to the boat."}, {"text": "The boat went on a nice trip."}],
+        "answer": 0,
+        "hints": [
+          "Which words would a six-year-old know?",
+          "Does the boat still end up upside down?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Read this email to a coach. Which sentence should change? (A) Thank you for a good season. (B) Could practice start at five? (C) Four of us ride the late bus. (D) The time now is kind of dumb, tbh.",
+        "options": [{"text": "A"}, {"text": "B"}, {"text": "D"}, {"text": "C"}],
+        "answer": 2,
+        "hints": [
+          "How should a player sound when asking a coach for something?",
+          "Which one is a chat with a friend, not a request?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A reader says, \"I didn't know why she ran away.\" What should the writer do first?",
+        "options": [{"text": "Explain it to the reader out loud"}, {"text": "Add a moment that shows what she was afraid of"}, {"text": "Fix the commas in that scene"}, {"text": "Tell the reader to read it again"}],
+        "answer": 1,
+        "hints": [
+          "Will the writer be there when the next person reads it?",
+          "What is missing from the page?"
+        ]
+      },
+      {"type": "done", "say": "You revised like a writer who knows exactly who they're writing for.", "offscreen": "Tell a grown-up who your unit story is for and one change you made because of that reader."}
     ]
   }
 }

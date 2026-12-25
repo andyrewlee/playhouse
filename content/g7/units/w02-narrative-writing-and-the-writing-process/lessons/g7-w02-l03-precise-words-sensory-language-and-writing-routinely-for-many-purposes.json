@@ -79,7 +79,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Your child picks the most precise verb, sorts relevant and irrelevant details for a moment, sorts sensory details by sense, picks the version with no filter words and matches quick writes to their subjects and purposes.",
     "screens": [
       {
@@ -88,88 +88,89 @@
         "show": {"text": "Not: I saw the water rising. Instead: The water climbed past my ankles."}
       },
       {
-        "type": "choose",
-        "say": "A runner is exhausted at the end of a long race. Which verb is the most precise for how she moves across the finish line?",
-        "options": [
-          {"text": "went"},
-          {"text": "skipped"},
-          {"text": "staggered"}
-        ],
-        "answer": 2,
-        "hints": [
-          "Which word shows tired legs that can barely hold her up?",
-          "Skipped is precise, but does it fit someone who is exhausted?"
-        ],
-        "praise": "Yes! Staggered shows exactly how an exhausted runner moves. Skipped is precise too, but its connotation is happy and bouncy, which doesn't fit."
-      },
-      {
-        "type": "sort",
-        "say": "Jonah is wading out to reach Wren as the tide comes in. Sort each detail: relevant right now, or not relevant right now.",
-        "bins": [{"text": "Relevant now"}, {"text": "Not relevant now"}],
+        "type": "place",
+        "say": "Match each verb to the moment it fits.",
         "items": [
-          {"text": "The cold water climbs past his shins.", "bin": 0},
-          {"text": "His sneakers fill with water and drag.", "bin": 0},
-          {"text": "Wren is kneeling perfectly still over a pool.", "bin": 0},
-          {"text": "A sailboat with blue stripes is far out on the horizon.", "bin": 1},
-          {"text": "Jonah's favorite breakfast is waffles.", "bin": 1}
+          {"text": "slunk"},
+          {"text": "limped"},
+          {"text": "strutted"},
+          {"text": "crept"}
         ],
+        "spots": [{"text": "A player with a sore ankle left the field."}, {"text": "The winner crossed the stage."}, {"text": "A dog that ate the roast left the kitchen."}, {"text": "Someone passed a sleeping baby."}],
+        "answer": [2, 0, 1, 3],
         "hints": [
-          "Ask: would Jonah notice this while he's rushing through cold water to reach a little kid?",
-          "A relevant detail helps the reader feel the danger or the hurry. Which details do that?"
-        ]
-      },
-      {
-        "type": "sort",
-        "say": "Sort each detail by the sense it uses.",
-        "bins": [{"text": "Sound"}, {"text": "Touch"}, {"text": "Smell or taste"}],
-        "items": [
-          {"text": "Rain ticked against the one small window.", "bin": 0},
-          {"text": "A gull screamed overhead.", "bin": 0},
-          {"text": "The water was so cold it bit.", "bin": 1},
-          {"text": "The anemone's tentacles closed around her finger like a soft, sticky mitten.", "bin": 1},
-          {"text": "She could smell the cumin and the onions all over again.", "bin": 2},
-          {"text": "Her first spoonful tasted of lemon and black pepper.", "bin": 2}
-        ],
-        "hints": [
-          "Ask: would you notice this with your ears, your skin, or your nose and mouth?",
-          "Ticked and screamed are sounds. Cold and sticky are things you feel. Cumin, onions, lemon and pepper are smells and tastes."
+          "What is each person or dog feeling?",
+          "Walk across the room each way. Which walk fits?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which version has no filter words, so the reader experiences the moment directly?",
-        "options": [
-          {"text": "I heard the door slam, and I felt the floor shake."},
-          {"text": "I noticed that the door slammed and I could feel the floor shaking."},
-          {"text": "The door slammed, and the floor shook under my feet."}
-        ],
+        "say": "Which sentence praises the person it describes?",
+        "options": [{"text": "The scrawny old man was stubborn."}, {"text": "The bony old man was pig-headed."}, {"text": "The slim old man was determined."}, {"text": "The skinny old man wouldn't listen."}],
         "answer": 2,
         "hints": [
-          "Filter words are words like heard, felt, noticed and could feel. Which version has none of them?",
-          "Which version puts the slam and the shake right in front of the reader?"
-        ],
-        "praise": "Right. With the filters gone, the reader hears the slam and feels the floor shake for themselves."
+          "Which words would he be glad to hear?",
+          "Do the four sentences tell different facts, or the same facts with different feelings?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which quick write job is a history task?",
-        "options": [
-          {"text": "Write a diary entry by a twelve-year-old arriving at Ellis Island in 1907."},
-          {"text": "Watch an ice cube melt for five minutes and record exactly what happens."},
-          {"text": "Write a thank-you note to your soccer coach."}
-        ],
+        "say": "Which version has no filter words between the reader and the moment?",
+        "options": [{"text": "Thunder shook the glass, and the lights went out."}, {"text": "I heard thunder and saw the lights go out."}, {"text": "I noticed that it thundered and the lights went out."}, {"text": "I could tell the lights were out after the thunder."}],
         "answer": 0,
         "hints": [
-          "History writing is about people and events in the past. Which job asks you to imagine someone in a real time and place?",
-          "Which job names a year and a real place where people arrived?"
-        ],
-        "praise": "Yes. A history quick write puts you in a real time and place, so the details have to fit 1907, not today."
+          "In which ones are you watching someone notice things?",
+          "Which one puts you in the room?"
+        ]
       },
       {
-        "type": "done",
-        "say": "You chose words like a writer who means every one!",
-        "offscreen": "Pick something in your kitchen and tell a grown-up about it using one sense other than sight and one precise verb."
-      }
+        "type": "sort",
+        "say": "Nadia is hiding under a desk while footsteps come closer. Which details belong in this moment?",
+        "bins": [{"text": "She would notice it now"}, {"text": "Save it or cut it"}],
+        "items": [
+          {"text": "The boards creak, then stop.", "bin": 0},
+          {"text": "Dust tickles her nose.", "bin": 0},
+          {"text": "A shadow slides under the door.", "bin": 0},
+          {"text": "The desk was bought in 1987.", "bin": 1},
+          {"text": "Her cousin lives in Ohio.", "bin": 1},
+          {"text": "The carpet comes in three colors.", "bin": 1}
+        ],
+        "hints": [
+          "What is she listening and watching for?",
+          "Would she have time to think about it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which comparison is fresh and fits a hungry character on a long hike?",
+        "options": [{"text": "The rocks were as hard as rocks."}, {"text": "The path was like a ribbon."}, {"text": "The sun was as hot as fire."}, {"text": "The flat gray stones looked like pancakes nobody had offered us."}],
+        "answer": 3,
+        "hints": [
+          "Which ones have you heard many times before?",
+          "What would someone who hasn't eaten see everywhere?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You are writing up a melting ice cube for a science notebook. Which sentence fits that job?",
+        "options": [{"text": "The poor little cube wept itself away."}, {"text": "After five minutes, the edges were round and the water was 2 cm wide."}, {"text": "It melted really fast."}, {"text": "Ice is the best thing on a hot day."}],
+        "answer": 1,
+        "hints": [
+          "What does a reader of a science notebook need?",
+          "Which one could someone check by doing it again?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence captures the most action with the fewest words?",
+        "options": [{"text": "The goalie dived and slapped the ball wide."}, {"text": "The goalie moved very quickly over to one side and stopped the ball with a hand."}, {"text": "The goalie made a really great and amazing save."}, {"text": "The ball was stopped by the goalie."}],
+        "answer": 0,
+        "hints": [
+          "Which verbs could you act out?",
+          "Which sentence needs no \"very\" or \"really\"?"
+        ]
+      },
+      {"type": "done", "say": "You chose words like a writer who means every one.", "offscreen": "Pick something in your kitchen and tell a grown-up about it using one sense other than sight and one precise verb."}
     ]
   }
 }

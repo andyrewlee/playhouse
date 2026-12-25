@@ -80,7 +80,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 9,
     "parentIntro": "Your child sorts transitions by the shift they signal, finds a transition clause, picks the signal that brings a reader out of a flashback, puts Low Tide in the order the events really happened and chooses the conclusion that follows and reflects.",
     "screens": [
       {
@@ -90,86 +90,87 @@
       },
       {
         "type": "sort",
-        "say": "What does each transition signal? Sort them.",
-        "bins": [{"text": "Order of events"}, {"text": "Shift in time"}, {"text": "Shift in setting"}],
+        "say": "What does each transition signal?",
+        "bins": [{"text": "Next event, same place"}, {"text": "Jump in time"}, {"text": "Jump to another place"}],
         "items": [
-          {"text": "Two minutes later", "bin": 0},
-          {"text": "As soon as the red light blinked on", "bin": 0},
-          {"text": "Last August, when I came out the back door", "bin": 1},
-          {"text": "Three years earlier", "bin": 1},
-          {"text": "Meanwhile, up in the parking lot", "bin": 2},
-          {"text": "Across town, in the hospital waiting room", "bin": 2}
+          {"text": "A moment later", "bin": 0},
+          {"text": "As soon as the light blinked on", "bin": 0},
+          {"text": "Two winters before", "bin": 1},
+          {"text": "By the time she was grown", "bin": 1},
+          {"text": "Out in the parking lot", "bin": 2},
+          {"text": "On the far side of the river", "bin": 2}
         ],
         "hints": [
-          "An order transition moves to the next event in the same time and place. A shift jumps to another time or another place.",
-          "Does it name an earlier or later time, or a different place?"
+          "Does it name a place, or a time?",
+          "If it names a time, is it the very next thing, or far away?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which of these transitions is a clause, with its own subject and verb?",
-        "options": [
-          {"text": "The next morning"},
-          {"text": "Meanwhile"},
-          {"text": "While Mae was opening the first-aid kit"}
-        ],
+        "say": "Omar gripped the rope. When he was six, he had fallen from one just like it. ___ Which sentence brings the reader back most clearly?",
+        "options": [{"text": "His arm had been in a cast for weeks."}, {"text": "It had been a hot day."}, {"text": "Now he wrapped his legs around the knot and climbed."}, {"text": "His mother had driven him to the doctor."}],
         "answer": 2,
         "hints": [
-          "A clause has someone or something doing an action. Which transition has a person and a verb?",
-          "Find the subject Mae and the verb was opening."
-        ],
-        "praise": "Yes! Mae is the subject and was opening is the verb, so it is a clause. It tells the reader both when and where."
+          "Which sentences are still inside the memory?",
+          "Which one has a word that means this moment?"
+        ]
       },
       {
         "type": "choose",
-        "say": "A story jumps back to a memory: 'When she was five, Ana had fallen off this same pier.' Which next sentence brings the reader back to the present most clearly?",
-        "options": [
-          {"text": "Now, seven years later, Ana stood at the edge of the pier and looked down."},
-          {"text": "She had cried for an hour."},
-          {"text": "The water was cold."}
-        ],
-        "answer": 0,
+        "say": "A story is told by Jonah, in first person. Which jump can it NOT make?",
+        "options": [{"text": "Back to last August, when Jonah left the gate open"}, {"text": "To the parking lot, where Mae is worrying alone"}, {"text": "Ahead to the next Saturday, when Jonah counts again"}, {"text": "To the ledge, as Jonah wades out"}],
+        "answer": 1,
         "hints": [
-          "Which sentence has a signal that says we are back in the present?",
-          "Look for words like now or years later."
-        ],
-        "praise": "Right. Now and seven years later signal the return, so the reader isn't left stuck in the memory."
+          "What can a first person narrator know?",
+          "Is Jonah there each time?"
+        ]
       },
       {
         "type": "order",
-        "say": "Low Tide tells some events out of order. Put these in the order they really happened in time.",
+        "say": "This story was told out of order. Put the events in the order they really happened.",
         "items": [
-          {"text": "Jonah leaves the back gate open, and Bean runs six blocks away."},
-          {"text": "Mae tapes the tide chart to the cooler and explains the whistle."},
-          {"text": "Theo cuts his hand on a barnacle."},
-          {"text": "Jonah carries Wren back across the channel."},
-          {"text": "Mae hands Jonah the whistle on a cord the next Saturday."}
+          {"text": "At six, Kara climbs the high board and climbs back down."},
+          {"text": "At nine, Kara learns to dive from the side of the pool."},
+          {"text": "This morning, Kara stands under the high board again."},
+          {"text": "She jumps, and the water closes over her head."},
+          {"text": "That night, she tells her aunt about both days."}
         ],
         "hints": [
-          "The flashback about Bean comes in the middle of the story, but when did it really happen?",
-          "Last August comes before this Saturday, and this Saturday comes before the next Saturday."
+          "Which events are memories? How old is Kara in each?",
+          "What must be over before she can tell about it?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which conclusion for Low Tide follows from the events and reflects, without preaching?",
-        "options": [
-          {"text": "The moral of the story is that responsibility is very important, so always watch little kids."},
-          {"text": "The next Saturday, Mae handed me the whistle on a cord without a word. I counted every two minutes all morning, and between counts, I looked up."},
-          {"text": "Then we went home and had lunch. The end."}
-        ],
-        "answer": 1,
+        "say": "Which transition clause shows that two things happen at the same time in different places?",
+        "options": [{"text": "After the bell rang, Lily went outside."}, {"text": "When he was four, Kofi broke a string."}, {"text": "Before the show, Kofi ate a sandwich."}, {"text": "While the judges argued in the hall, Kofi tuned his guitar."}],
+        "answer": 3,
         "hints": [
-          "One ending preaches a moral, and one just stops. Which shows what Jonah understands, in this story's own details?",
-          "Which ending ties back to Jonah wanting to be trusted?"
-        ],
-        "praise": "Yes. The whistle, the counting and looking up all come from this story, and they show that Jonah has changed without a single word of preaching."
+          "How many places are in each sentence?",
+          "Which joining word means \"during the same time\"?"
+        ]
       },
       {
-        "type": "done",
-        "say": "Your readers will never get lost in your stories!",
-        "offscreen": "Tell a grown-up a short story about your week that jumps back to a memory and returns, and use a clear signal each way."
-      }
+        "type": "choose",
+        "say": "Max finds a wallet, almost keeps it, then returns it. Which ending reflects without preaching?",
+        "options": [{"text": "Honesty is the best policy."}, {"text": "Then Max went home. The end."}, {"text": "Max walked home past the shop windows, and for once he didn't mind his own reflection."}, {"text": "Suddenly Max won the lottery."}],
+        "answer": 2,
+        "hints": [
+          "Which one could be glued to any story about honesty?",
+          "Which one shows what changed in Max without naming a rule?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ella practices silent letters for weeks, then faces the spelling bee. Which ending follows from the events?",
+        "options": [{"text": "She pictures the h on her card and spells \"ghost\"."}, {"text": "The power goes out, and everyone gets a prize."}, {"text": "A judge turns out to be her uncle."}, {"text": "She decides she likes soccer more."}],
+        "answer": 0,
+        "hints": [
+          "What did Ella choose to do earlier?",
+          "Which ending could not happen without it?"
+        ]
+      },
+      {"type": "done", "say": "Your readers will never get lost in your stories.", "offscreen": "Tell a grown-up a short story about your week that jumps back to a memory and returns, and use a clear signal each way."}
     ]
   }
 }

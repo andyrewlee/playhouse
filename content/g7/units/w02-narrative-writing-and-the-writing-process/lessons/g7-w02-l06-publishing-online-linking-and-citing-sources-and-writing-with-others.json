@@ -77,7 +77,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 9,
     "parentIntro": "Your child picks the most reliable source, puts the parts of a citation in order, picks link text that says where it leads, sorts what is fine to publish from what stays private and decides what to do about a stranger's link.",
     "screens": [
       {
@@ -87,86 +87,82 @@
       },
       {
         "type": "choose",
-        "say": "Your story says octopuses can change color in less than a second. Which source is the most reliable for checking that fact?",
-        "options": [
-          {"text": "An aquarium's page about octopuses, written by its marine biologists, with a date."},
-          {"text": "An online store selling octopus toys, with a fun fact on the box."},
-          {"text": "A comment under a video, posted by someone with no name."}
-        ],
-        "answer": 0,
+        "say": "Your story is made up. Which detail should you still check?",
+        "options": [{"text": "the name of the main character"}, {"text": "the color of the front door"}, {"text": "what the grandmother says at dinner"}, {"text": "how long bread dough takes to rise"}],
+        "answer": 3,
         "hints": [
-          "Ask who made each source and how they would know. Which one is made by experts?",
-          "Which source is trying to teach you instead of selling you something?"
-        ],
-        "praise": "Yes! Marine biologists at an aquarium study octopuses, the page is dated, and they aren't selling anything."
-      },
-      {
-        "type": "order",
-        "say": "Put the parts of a citation in the usual order.",
-        "items": [
-          {"text": "The author or organization"},
-          {"text": "The title of the page"},
-          {"text": "The name of the website"},
-          {"text": "The date"},
-          {"text": "The link"}
-        ],
-        "hints": [
-          "A citation starts with who made the source.",
-          "Who, title, website, date, link."
+          "Which ones can you decide for yourself?",
+          "Which one would a baker notice if it was wrong?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which link text is best for every reader, including someone using a screen reader that reads only the links aloud?",
-        "options": [
-          {"text": "Click here"},
-          {"text": "how the tide rises and falls"},
-          {"text": "this"}
-        ],
+        "say": "You want to know how fast a tide rises. Which source is best?",
+        "options": [{"text": "the first result, an ad for boat tours"}, {"text": "a page with no author that says \"Tides are super fast!\""}, {"text": "a government ocean agency's page with a date"}, {"text": "a novel about a storm at sea"}],
+        "answer": 2,
+        "hints": [
+          "Who made each one, and how would they know?",
+          "Which one is there to teach, not to sell or tell a story?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two sources disagree about when a lighthouse was built. What should you do next?",
+        "options": [{"text": "Look for a third source close to the lighthouse, such as its museum"}, {"text": "Use the earlier date, because older is better"}, {"text": "Use the date in the middle"}, {"text": "Leave the date in and hope nobody checks"}],
+        "answer": 0,
+        "hints": [
+          "Would a guess be fair to your reader?",
+          "Who would have the building's own records?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is missing from this citation? \"How Tides Rise and Fall.\" Coastline Science Center, 2024.",
+        "options": [{"text": "the title of the page"}, {"text": "the date"}, {"text": "the organization"}, {"text": "the link"}],
+        "answer": 3,
+        "hints": [
+          "What are the five parts? Which can you point to here?",
+          "What would a reader need to open the page?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which link words tell a reader where the link goes?",
+        "options": [{"text": "To see how an octopus changes color, click [here]."}, {"text": "Read about [how an octopus changes color]."}, {"text": "[This] is a page about octopuses."}, {"text": "Octopuses are clever. [More.]"}],
         "answer": 1,
         "hints": [
-          "If you heard only the link words, which one would tell you where the link goes?",
-          "Click here and this could lead anywhere. Which one names what's on the page?"
-        ],
-        "praise": "Right. Link words that say where they lead help every reader, and they are the only clue for someone hearing just the links."
+          "Read only the words in brackets. What do you know?",
+          "Which would help someone who hears only the links?"
+        ]
       },
       {
         "type": "sort",
-        "say": "You're publishing your story and author's note for family online. Sort each detail: fine to publish, or keep private.",
-        "bins": [{"text": "Fine to publish"}, {"text": "Keep private"}],
+        "say": "You are writing a story with a cousin in a shared document. What should you use?",
+        "bins": [{"text": "A comment"}, {"text": "A suggested change"}, {"text": "Version history"}, {"text": "Tell a grown-up"}],
         "items": [
-          {"text": "Your first name", "bin": 0},
-          {"text": "The title of your story", "bin": 0},
-          {"text": "A citation for a page about tides", "bin": 0},
-          {"text": "Your home address", "bin": 1},
-          {"text": "The name of your school", "bin": 1},
-          {"text": "Your password for the writing program", "bin": 1}
+          {"text": "You wonder where a date came from.", "bin": 0},
+          {"text": "You love the second paragraph.", "bin": 0},
+          {"text": "You think \"ran\" should be \"crept\".", "bin": 1},
+          {"text": "A whole chapter has disappeared.", "bin": 2},
+          {"text": "A name you don't know has joined.", "bin": 3},
+          {"text": "A stranger posts a link to free games.", "bin": 3}
         ],
         "hints": [
-          "Ask: could a stranger use this to find you or get into your accounts?",
-          "Your story and your sources are for readers. Where you live, where you go to school and your passwords are not."
+          "Do you want to ask or say something, or show new words in the text?",
+          "Which ones are about safety, and which is about getting lost work back?"
         ]
       },
       {
         "type": "choose",
-        "say": "A comment appears in your shared story from a name you don't know: 'Love it! Get free game codes at this link.' What should you do?",
-        "options": [
-          {"text": "Click the link to see if the codes are real."},
-          {"text": "Reply and ask who they are."},
-          {"text": "Don't click or reply, and tell a grown-up."}
-        ],
-        "answer": 2,
+        "say": "Which author's note is safe and useful?",
+        "options": [{"text": "The town is made up, but the 1900 storm was real. See the sources below. Ana"}, {"text": "I'm Ana Lopez from Hill School. Write to me at home!"}, {"text": "Everything in this story is true. Trust me."}, {"text": "This story has facts in it."}],
+        "answer": 0,
         "hints": [
-          "Who should be able to see and comment in your document?",
-          "A stranger with a link promising free things is a warning sign. Who decides what happens next?"
-        ],
-        "praise": "Yes. Don't click and don't reply. A grown-up can delete the comment and check who has access to the document."
+          "Which one tells a reader what is real and what isn't?",
+          "Which one gives a stranger too much?"
+        ]
       },
-      {
-        "type": "done",
-        "say": "Your story is published, sourced and safe!",
-        "offscreen": "Show a grown-up your author's note and tell them how you know your source is reliable."
-      }
+      {"type": "done", "say": "Your story is published, sourced and safe.", "offscreen": "Show a grown-up your author's note and tell them how you know your source is reliable."}
     ]
   }
 }
