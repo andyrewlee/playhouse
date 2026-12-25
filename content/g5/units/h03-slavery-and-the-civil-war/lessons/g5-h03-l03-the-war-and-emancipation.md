@@ -77,25 +77,25 @@ Then add what the line from A doesn't show: it also let Black men join the army,
 
 ### The Planter
 
+*Words to know: a pilot is someone who steers a ship through difficult water; a sandbar is a ridge of sand under the water that can trap a ship; to command is to be in charge; a wharf is a platform where ships load and unload; a defense is something built to stop an attack; a proclamation is an official public announcement.*
+
 Robert Smalls knew every sandbar in Charleston Harbor. He also knew that he, his wife and his children could be sold away from each other on any day of the year.
 
-In the spring of 1862 he was 23, and he was the pilot of a ship called the *Planter*. It carried guns and supplies for the Confederate army. He steered it, but he didn't command it, and he wasn't free to leave it. He was held in slavery, and so were most of the men he worked with.
+In the spring of 1862 he was 23 years old, and he was the pilot of the *Planter*, a ship that carried guns and supplies for the Confederate army. Although he steered the ship, he didn't command it, and he wasn't free to leave it. He was held in slavery, and so were most of the men he worked with.
 
-Outside the harbor, he could see the ships of the United States Navy. To reach them, you would have to steam right past the cannons of Fort Sumter.
+Outside the harbor he could see the ships of the United States Navy. To reach them, however, he would have to steam directly past the cannons of Fort Sumter.
 
-Smalls had a plan. Night after night he had watched the captain. He knew which whistle signals the forts expected. He knew how the captain stood.
+Smalls had been preparing for this. Night after night he had studied the captain, until he knew which whistle signals the forts expected and even how the captain stood. The officers saw a man who was doing as he was told. They didn't realize that he was also learning everything he would need in order to escape.
 
-On the night of May 12, the white officers went ashore to sleep. At about three in the morning, Smalls and the crew lit the boilers. He put on a captain's hat. They slipped along to another wharf, where their families were waiting in the dark, and took them aboard. Then they headed for the forts.
+On the night of May 12, the white officers went ashore to sleep. At about three in the morning, Smalls and the crew lit the boilers, and he put on a captain's hat. They stopped at another wharf, where their families were waiting in the dark, and took them aboard. Then they headed for the forts.
 
-If they went too fast, someone might wonder why. If they were stopped, they would probably be killed. In the half light, Smalls stood where the captain always stood. He gave the signal. The fort let them pass.
+If they went too fast, someone might become suspicious. If they were stopped, they would probably be killed. In the half light, Smalls stood where the captain always stood and gave the signal. The fort let them pass.
 
-As soon as they were out of range of the guns, they made for the Navy's ships. Sixteen people who had gone to bed enslaved were free by breakfast.
+As soon as they were beyond the range of the guns, they made for the Navy's ships. Sixteen people who had been enslaved the evening before were free by breakfast.
 
-Smalls handed over the ship, and something worth just as much: what he knew. He told the Navy where the defenses were. He worked as a pilot for the United States through the rest of the war, and in time he was made captain of the *Planter*.
+Smalls handed over the ship, together with something just as valuable, which was information. He told the Navy where the Confederate defenses were. He worked as a pilot for the United States for the rest of the war, and in time he was made captain of the *Planter*. With his prize money he bought a house in Beaufort, South Carolina. It was the house where he and his mother had been held in slavery.
 
-With his prize money he bought a house in Beaufort, South Carolina. It was the house where he and his mother had been held in slavery.
-
-Notice the date of his escape. It was more than seven months before the Emancipation Proclamation. No one had declared Robert Smalls free. He and fifteen others had seen to it themselves, and then gone back to help win the war.
+The date of his escape is important. It came more than seven months before the Emancipation Proclamation, so no official document had declared Robert Smalls free. People sometimes describe the end of slavery as a gift that was handed down by a president. The Proclamation did matter a great deal, but the story of the *Planter* shows that the description is incomplete. Smalls and fifteen others had freed themselves, and then he went back to help win the war.
 
 ## Day 2: Read and explain
 
@@ -109,11 +109,11 @@ Notice the date of his escape. It was more than seven months before the Emancipa
 
 ### Step 2. Read: The Planter (10 min)
 
-**Do:** Take turns. Stop after "The fort let them pass."
+**Do:** This text is harder than most, so read it twice. Take turns. Stop after "The fort let them pass." Then your child rereads the paragraph that begins "The date of his escape is important" alone and says what is incomplete about calling freedom a gift.
 
-**Say:** "What did he have to know to make this work? Where did he learn it?"
+**Say:** "What did he have to know to make this work? Where did he learn it?" Later: "What did the officers see when they looked at Smalls? What didn't they see?"
 
-**Your child:** Lists signals, sandbars and the captain's way of standing. "Who thought he was only steering?"
+**Your child:** Lists signals, sandbars and the captain's way of standing. "Who thought he was only steering?" He freed himself more than seven months before the Proclamation, and then helped to win the war. The officers saw a man following orders and missed that he was learning how to escape.
 
 ### Step 3. Build: a claim about how slavery ended (11 min)
 

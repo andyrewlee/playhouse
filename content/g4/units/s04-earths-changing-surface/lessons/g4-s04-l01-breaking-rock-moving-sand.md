@@ -84,27 +84,27 @@ Plants work both ways. Roots can break rock, but they also hold soil in place, a
 
 ### The Night the Old Man Fell
 
+*Words to know: granite is a very hard rock; a ledge is a flat shelf of rock that sticks out; a quarryman cuts stone out of the ground for a living; to expand is to take up more room; an engineer plans how things are built and kept safe; rubble is broken pieces of rock.*
+
 High on a cliff in New Hampshire, there used to be a face.
 
-It was made of granite, one of the hardest rocks there is. Five ledges, one above another, stuck out from the mountain. From most places they looked like a heap of rock. But if you stood at just the right spot, you saw a forehead, a nose, a mouth and a chin, 40 feet tall, gazing out over the valley.
+It was made of granite, one of the hardest rocks there is. Five separate ledges stuck out from the mountain, one above another, and from most places they looked like an ordinary heap of rock. But if you stood in exactly the right spot, they lined up to form a forehead, a nose, a mouth and a chin, 40 feet tall, gazing out over the valley.
 
-The Abenaki people knew it as Stone Face. Settlers wrote about it in 1805 and called it the Old Man of the Mountain. In time it was on New Hampshire's road signs, its license plates and its quarter.
+The Abenaki people knew it as Stone Face. Settlers wrote about it in 1805 and named it the Old Man of the Mountain. In time it appeared on New Hampshire's road signs, its license plates and its quarter.
 
-But the same thing that had shaped the face was also taking it apart. Water ran into the cracks. In winter it froze, swelled, and pushed them a little wider. In spring it melted and trickled in deeper. That happened again and again, for thousands of years.
+The same process that had shaped the face, however, was also destroying it. Rainwater ran into the cracks between the ledges. In winter the water froze, and because ice takes up more room than water, it expanded and pushed the cracks a little wider. In spring it melted and trickled in deeper. No single winter made much difference, but this had been happening for thousands of years.
 
-People could see that the forehead was slipping. In 1916, a quarryman named E. H. Geddes drilled into the rock by hand and fastened the great slab with rods. In 1958, workers added bigger steel rods, sealed cracks and built a gutter to lead the rain away.
+People could see that the forehead was slipping. In 1916, a quarryman named E. H. Geddes drilled into the rock by hand and fastened the great slab with metal rods. In 1958, workers added bigger steel rods, sealed the cracks and built a gutter to lead the rain away.
 
-One of the people who began caring for it then was an engineer named Niels Nielsen. Year after year he went back to patch the seals over the cracks. His son David started helping, and later took over the job. Imagine it: every year, more than a thousand feet above the lake, an old stone man got his checkup.
+An engineer named Niels Nielsen began to care for the face at about that time. Every year he went back to repair the seals over the cracks, more than a thousand feet above the lake. His son David started to help him, and later took over the job. The repairs could slow the damage by keeping water out, but they couldn't stop winter from returning.
 
-They were fighting water with glue, and winter always came back.
-
-The night of May 2, 2003, was wet and windy. Campers in the park heard loud noises in the dark. The next morning, people looked up. There was no nose, no chin and no forehead. In the night, the whole face had fallen off the cliff. At the bottom lay a fan of broken granite.
+The night of May 2, 2003, was wet and windy, and campers in the park heard loud noises in the darkness. The next morning, people looked up and saw no nose, no chin and no forehead. The whole face had broken away from the cliff and fallen. At the bottom lay a fan of shattered granite.
 
 "The oldest member of my family just died," said David Nielsen.
 
-People left flowers. Some wanted to build a copy, but the state decided not to. Today, visitors can stand by the lake and look through a set of steel shapes that line up to show where the face was.
+Visitors left flowers. Some people wanted to build a copy, but the state decided against it. Today you can stand beside the lake and look through a set of steel shapes that line up to show where the face used to be.
 
-The rubble is still down there. Rain is working on it.
+It is easy to say that the Old Man fell in one night. It would be more accurate to say that he had been falling for thousands of years, and that on one night he finished. Even now the change continues, because the rubble is still at the bottom of the cliff, and the rain is working on it.
 
 ## Day 2: Read and explain
 
@@ -118,11 +118,11 @@ The rubble is still down there. Rain is working on it.
 
 ### Step 2. Read: The Night the Old Man Fell (12 min)
 
-**Do:** Take turns by paragraph. Stop at "People could see that the forehead was slipping."
+**Do:** This text is harder than most, so read it twice. Take turns by paragraph. Stop at "People could see that the forehead was slipping." Then your child rereads the paragraph that begins "It is easy to say that the Old Man fell" alone and says it another way.
 
-**Say:** "You're in charge of saving it. What would you do? What are you really fighting?"
+**Say:** "You're in charge of saving it. What would you do? What are you really fighting?" Later: "Why could the repairs slow the damage but not stop it?"
 
-**Your child:** Says glue, or a big net. "Glue the crack, and what will the water do next winter?"
+**Your child:** Says glue, or a big net. "Glue the crack, and what will the water do next winter?" The fall took one night, but the cracks had been growing for thousands of years. The seals kept some water out, and every winter still brought more ice.
 
 ### Step 3. Sort: breaking, carrying, dropping (8 min)
 

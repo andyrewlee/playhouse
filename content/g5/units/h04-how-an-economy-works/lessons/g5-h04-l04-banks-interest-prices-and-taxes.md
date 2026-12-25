@@ -72,25 +72,25 @@ About 10 minutes.
 
 ### A Bank That Takes Nickels
 
+*Words to know: a bargain here is a deal between people; savings are money kept for later; to lend is to let someone use your money for a time; interest is the extra money paid for using someone else's money; to found is to start something meant to last; a depression is a long time when business is very bad and many people have no work.*
+
 "I was not born with a silver spoon in my mouth," Maggie Lena Walker used to say, "but with a laundry basket practically upon my head."
 
-It was nearly true. Her mother, who had once been held in slavery, washed clothes for a living in Richmond, Virginia. Maggie carried the clean laundry back through the streets.
+It was nearly true. Her mother, who had once been held in slavery, washed clothes for a living in Richmond, Virginia, and Maggie carried the clean laundry back through the streets.
 
-She grew up to be a teacher, and then the leader of the Order of St. Luke. This was a club of Black families who each paid in a little and helped one another when somebody got sick or died. In 1901 she stood up at its big meeting and said that the Order ought to have a bank.
+She grew up to be a teacher, and then the leader of the Order of St. Luke. This was an organization of Black families who each paid in a little money and helped one another when somebody became sick or died. At its big meeting in 1901, she told the members that the Order ought to have a bank.
 
-Why did they need one? Some white-owned banks wouldn't take Black customers at all. Others took their savings and then refused to lend to them, or charged them more. Mrs. Walker thought that was a poor bargain. "Let us put our moneys together," she said. "Let us have a bank that will take the nickels and turn them into dollars."
+Her reason was practical. Some white-owned banks refused to serve Black customers at all. Others accepted their savings but then refused to lend to them, or charged them more. In other words, Black families were helping those banks to make loans that they couldn't get themselves. Mrs. Walker thought that this was a poor bargain. "Let us put our moneys together," she said. "Let us have a bank that will take the nickels and turn them into dollars."
 
-It took two years. On November 2, 1903, the St. Luke Penny Savings Bank opened its doors. Music played. Nearly three hundred people waited in line. Some brought more than a hundred dollars. One person opened an account with thirty-one cents.
+The work took two years. On November 2, 1903, the St. Luke Penny Savings Bank opened its doors while music played and nearly three hundred people waited in line. Some of them brought more than a hundred dollars, and one person opened an account with thirty-one cents. By the end of the day the bank had taken in more than eight thousand dollars.
 
-By the end of the day the bank had taken in more than eight thousand dollars.
+Children were encouraged to save there too. Mrs. Walker gave out little penny banks, and when a child had filled one with a hundred pennies, that child could open an account.
 
-Children saved there too. Mrs. Walker gave out little penny banks. When a child had filled one with a hundred pennies, that child could open an account.
+So how do nickels turn into dollars? A single nickel can't build a house, but thousands of nickels together can be lent to someone who will. The borrower pays the money back with interest, the savers earn a share of that interest, and the money can then be lent again. The same savings can therefore help one family after another. All over the neighborhood, there were homes and shops that those nickels had helped to pay for.
 
-So how do nickels turn into dollars? They do it by working together. One nickel can't build a house. Thousands of them can be lent to someone who will. The borrower pays the money back with interest, the savers earn a share, and the money goes out again. All over the neighborhood, there were homes and shops with those nickels inside them.
+The bank's hardest test came in the 1930s, during the Great Depression. Prices fell, millions of people lost their jobs, and banks closed all over the country. Mrs. Walker joined her bank together with two others so that they would be stronger. It was the same idea that she had begun with, used this time for banks instead of nickels. The new bank survived, and it carried on into the next century.
 
-Then hard times came. In the 1930s, prices fell, millions of people lost their jobs, and banks shut their doors all over the country. Mrs. Walker joined her bank together with two others, so that they would be stronger. It lived through the Great Depression, and it carried on into the next century.
-
-She was the first Black woman to found a bank in the United States. She had started with a basket.
+Maggie Lena Walker was the first Black woman to found a bank in the United States. She had started with a basket.
 
 ## Day 2: Read and explain
 
@@ -104,11 +104,11 @@ She was the first Black woman to found a bank in the United States. She had star
 
 ### Step 2. Read: A Bank That Takes Nickels (10 min)
 
-**Do:** Take turns. Stop after "So how do nickels turn into dollars?"
+**Do:** This text is harder than most, so read it twice. Take turns. Stop after "So how do nickels turn into dollars?" Then your child rereads the paragraph that begins "Her reason was practical" alone and says why it was a poor bargain.
 
-**Say:** "Before we read on, you tell me. How could they?"
+**Say:** "Before we read on, you tell me. How could they?" Later: "How was joining three banks together like saving nickels together?"
 
-**Your child:** May say, "Interest." Ask who pays it, and why they'd be willing to.
+**Your child:** May say, "Interest." Ask who pays it, and why they'd be willing to. Black families' savings helped the banks to make loans that the same families couldn't get. Small amounts are weak alone and strong together, and so were the banks.
 
 ### Step 3. Plan: who pays for the bridge? (12 min)
 

@@ -70,15 +70,15 @@ About 15 minutes.
 
 ### Step 5. Read: two witnesses (13 min)
 
-**Do:** This text is harder than most, so read it twice. Read both. Your child fills in a small table for each: who made it, for whom, what they wanted, what's missing.
+**Do:** Read both. Your child fills in a small table for each: who made it, for whom, what they wanted, what's missing.
 
 Columbus, in his journal, October 1492, about the Taíno: "It appears to me, that the people are ingenious, and would be good servants ..." He goes on: "I intend at my return to carry home six of them to your Highnesses, that they may learn our language."
 
-Nahua writers in Mexico, about the sickness of 1520, written down decades later: "They could no longer walk about, but lay in their dwellings and sleeping places, no longer able to move or stir." After the end, your child rereads the paragraph that begins "It does not follow" alone and says when two accounts together are strong evidence.
+Nahua writers in Mexico, about the sickness of 1520, written down decades later: "They could no longer walk about, but lay in their dwellings and sleeping places, no longer able to move or stir."
 
-**Say:** "What did Columbus notice? What did he not ask?" Later: "How can a writer mislead you without one false statement?"
+**Say:** "What did Columbus notice? What did he not ask?"
 
-**Your child:** Usually spots "servants". Go further: "Who were 'your Highnesses', and what were they paying for?" For the second, ask, "How might these writers know?" By what they leave out: Cortés never mentions smallpox. When two sides that wanted different things agree, the evidence is strong. When only one mentions something, ask why the other kept quiet.
+**Your child:** Usually spots "servants". Go further: "Who were 'your Highnesses', and what were they paying for?" For the second, ask, "How might these writers know?"
 
 ## Reading passage
 
@@ -114,11 +114,11 @@ The finished work was taken to Europe and eventually reached a library in Floren
 
 ### Step 2. Read: The Book That Took Thirty Years (17 min)
 
-**Do:** Take turns by paragraph. Stop after the paragraph about Cortés, and after the one about the Nahua team's limits.
+**Do:** This text is harder than most, so read it twice. Take turns by paragraph. Stop after the paragraph about Cortés, and after the one about the Nahua team's limits. After the end, your child rereads the paragraph that begins "It does not follow" alone and says when two accounts together are strong evidence.
 
-**Say:** "Both were close to the events. Why don't they match?"
+**Say:** "Both were close to the events. Why don't they match?" Later: "How can a writer mislead you without one false statement?"
 
-**Your child:** May decide that Cortés lied. "Maybe about some things. What else can make an account lopsided, even without a single lie?" Look for: what he left out, whom he wrote for.
+**Your child:** May decide that Cortés lied. "Maybe about some things. What else can make an account lopsided, even without a single lie?" Look for: what he left out, whom he wrote for. By what they leave out: Cortés never mentions smallpox. When two sides that wanted different things agree, the evidence is strong. When only one mentions something, ask why the other kept quiet.
 
 ### Step 3. Connect: where people live (10 min)
 

@@ -87,23 +87,25 @@ About 10 minutes.
 
 ### The Desert That Feeds a Forest
 
-In the middle of Africa, on the edge of the Sahara, there is a place called the Bodélé Depression. It's one of the emptiest places on Earth. There are no trees, no streams and no towns, only pale dust and a fierce wind.
+*Words to know: a depression is a low place in the land; a nutrient is a substance that living things need in order to grow; phosphorus is a nutrient found in rock, soil and living things; a satellite is a machine that circles the Earth; to estimate is to work out a number that is close but not exact; to replace is to put back what was lost.*
 
-It wasn't always like that. Long ago, a huge lake lay here. Tiny living things floated in the water. When they died, they sank to the bottom, layer upon layer, for thousands of years. Then the climate changed. The rains stopped coming, and the lake dried up. What was left behind was a bed of dust, rich in something called phosphorus.
+In the middle of Africa, on the edge of the Sahara, lies the Bodélé Depression, one of the emptiest places on Earth. It has no trees, no streams and no towns, only pale dust and a fierce wind.
 
-Now look at the other side of the Atlantic Ocean. The Amazon rain forest is the largest in the world, and it is one of the greenest places on Earth. You'd think that its soil must be wonderful. It isn't. It rains so hard and so often that the soil's nutrients keep washing away into the rivers. Phosphorus, which no plant can live without, is always leaking out of the forest.
+It wasn't always like that. Long ago it was covered by a huge lake, where tiny living things floated in the water. When they died, they sank to the bottom, and over thousands of years they built up in layers. Then the climate changed, the rains stopped coming, and the lake dried up. It left behind a bed of dust that is rich in phosphorus.
+
+Now consider the other side of the Atlantic Ocean. The Amazon rain forest is the largest in the world, and because it is so green, you might expect its soil to be excellent. In fact, rain falls there so heavily and so often that it keeps washing the soil's nutrients into the rivers. One of those nutrients is phosphorus, which no plant can live without.
 
 So why hasn't the forest run out?
 
-Watch the wind. It races across the dried-up lake, and across other bare parts of the Sahara, and lifts dust high into the sky. Then it carries dust west, over the whole width of the ocean, for days. Some of it falls into the sea. Some of it is washed out of the air by rain, and lands on the Amazon.
+Part of the answer is in the wind. It races across the dried-up lake and other bare parts of the Sahara, lifts dust high into the sky, and carries it west across the entire ocean. Some of the dust falls into the sea. Some of it is washed out of the air by rain and lands on the Amazon.
 
-For several years, a NASA satellite used a laser to measure that river of dust in the sky. Scientists worked out that about 28 million tons of dust come down on the Amazon in an average year. In it are roughly 22,000 tons of phosphorus. That is just about as much as the forest loses in the same time to rain and floods.
+For several years, a NASA satellite used a laser to measure this river of dust. From the measurements, scientists estimated that about 28 million tons of dust come down on the Amazon in an average year, and that it contains roughly 22,000 tons of phosphorus. That is about the same amount as the forest loses each year to rain and floods. In other words, the desert replaces what the water takes away.
 
-Think about who took part. Living things in an old lake made some of the dust. Rock and soil kept it for thousands of years. The air picked it up and carried it. Rain brought it down. A forest used it to grow. Water, land, air and life all did some of the work, and none of them could have done it alone.
+No single part of the Earth could have done this alone. Living things in an ancient lake made some of the dust, and the land stored it for thousands of years. The air carried it, rain brought it down, and a living forest used it to grow. If you removed any one of these steps, the phosphorus would never arrive.
 
-It doesn't happen the same way every year. In some years the wind carries nearly twice as much dust as in others. Scientists think it depends on how much rain fell at the edge of the desert the year before, but they are still working out why. They're still working out where the dust starts, too. For years, most of them pointed to the Bodélé. A newer study says that more of the Amazon's dust comes from another part of the Sahara, farther west.
+The process isn't the same every year, and it isn't completely understood. In some years the wind carries nearly twice as much dust as in others. Scientists think that this depends on how much rain fell at the edge of the desert the year before, but they are still working out why. They also disagree about where the dust begins. For years, most of them pointed to the Bodélé, but a newer study says that more of the Amazon's dust comes from another part of the Sahara, farther west.
 
-A leaf in Brazil may hold a speck of a lake that vanished from Africa long before anybody wrote its name down.
+Even so, a leaf in Brazil may hold a speck of a lake that vanished from Africa long before anybody wrote its name down.
 
 ## Day 2: Read and explain
 
@@ -117,11 +119,11 @@ A leaf in Brazil may hold a speck of a lake that vanished from Africa long befor
 
 ### Step 2. Read: The Desert That Feeds a Forest (12 min)
 
-**Do:** Find Africa and South America on a globe or map. Read together, and stop after "So why hasn't the forest run out?"
+**Do:** This text is harder than most, so read it twice. Find Africa and South America on a globe or map. Read together, and stop after "So why hasn't the forest run out?" Then your child rereads the paragraph that begins "No single part of the Earth" alone and takes out one step and says what happens.
 
-**Say:** "Put one finger on the desert and one on the forest. What could connect them?"
+**Say:** "Put one finger on the desert and one on the forest. What could connect them?" Later: "What does the text say that scientists still don't know?"
 
-**Your child:** "Animals?" "A river?" Trace the ocean between them, and read on.
+**Your child:** "Animals?" "A river?" Trace the ocean between them, and read on. Without the wind, for example, the phosphorus stays in Africa. They don't know why some years bring more dust, and they disagree about where most of it starts.
 
 ### Step 3. Sort: who did what? (7 min)
 

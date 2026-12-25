@@ -87,25 +87,25 @@ About 15 minutes.
 
 ### The River That Burned
 
+*Words to know: waste is unwanted material that is thrown away; to limit is to keep something below a certain amount; to veto is to refuse to sign a bill, so that it doesn't become law; a justice is a judge on the Supreme Court; a branch is one of the three parts of the government.*
+
 On a Sunday in June 1969, a river in Cleveland, Ohio, caught fire.
 
-Water doesn't burn, but this was hardly water. For a hundred years, factories along the Cuyahoga River had poured in oil and waste. A spark, probably from a passing train, landed on the muck. The fire was out in less than half an hour. The river had burned before, and it wasn't even big news. But when a magazine told the story, people around the country were shocked. Rivers in many states were in trouble. The fire wasn't the only reason a new law came, but it helped people see the problem.
+Water doesn't burn, but this was hardly water. For a hundred years, factories along the Cuyahoga River had poured oil and waste into it. A spark, probably from a passing train, landed on the oily surface. The fire was out in less than half an hour, and because the river had burned before, it wasn't even big news in Cleveland. But when a magazine told the story, people around the country were shocked. The fire wasn't the only reason that a new law was written, but it helped people to see how serious the problem was.
 
-Whose job was it to fix it? Cleveland's mayor, Carl Stokes, stood beside the river with reporters and asked for help. One city couldn't do it alone. The dirt came from places it didn't control.
+Whose job was it to fix the river? Cleveland's mayor, Carl Stokes, stood beside it with reporters and asked for help. His city couldn't solve the problem alone, because much of the waste came from places that the city didn't control.
 
-So Congress went to work. In 1972 it passed a bill, now called the Clean Water Act. It would limit what could be dumped into rivers, and pay cities to build plants that clean dirty water. It would cost billions of dollars.
+So Congress went to work. In 1972 it passed a bill that is now called the Clean Water Act. The bill would limit what could be dumped into rivers, and it would help cities to pay for plants that clean dirty water. It would cost billions of dollars.
 
-President Richard Nixon said no. He wanted clean water too, he said, but the price was far too high. He vetoed the bill.
+President Richard Nixon said that he wanted clean water too, but that the price was far too high. He vetoed the bill.
 
-That could have been the end. But the Constitution gives Congress one more turn. If two thirds of the members who vote in each house say yes, a bill becomes law even though the president has said no. The Senate voted 52 to 12. The House voted 247 to 23. It was a law.
+That could have been the end. But the Constitution gives Congress one more turn. If two thirds of the members who vote in each house say yes, a bill becomes law even though the president has refused it. The Senate voted 52 to 12, and the House voted 247 to 23. The bill was now a law.
 
-It still wasn't finished. The president's branch had the job of handing out the money, and Nixon ordered it to hold much of it back. New York City needed that money. It went to court.
+Even then the argument wasn't finished. The president's branch had the job of handing out the money, and Nixon ordered it to hold much of it back. New York City, which was depending on its share, went to court. The case climbed all the way to the Supreme Court, and in 1975 the justices agreed on an answer. The law said how much money must be shared out among the states, so the president's branch couldn't decide to share out less.
 
-The case climbed all the way to the Supreme Court. In 1975 the justices gave their answer, and all of them agreed on it. The law said how much money to share out among the states. The president's branch couldn't decide to share out less.
+One branch had written the law, one had tried to stop it, and one had settled what it meant. This may seem like a slow and quarrelsome way to clean a river. But the people who planned the government were more afraid of something else, which was a single person or group that nobody could stop.
 
-One branch had written the law. One had tried to stop it, twice. One had settled what it meant. None of them could have its own way for long.
-
-The Cuyahoga didn't get clean in a day. It took years of work by the city, the state, the country and a great many neighbors. But today there are fish in it again.
+The Cuyahoga didn't become clean in a day. It took years of work by the city, the state, the country and a great many neighbors. Today, however, there are fish in it again.
 
 ## Day 2: Read and explain
 
@@ -119,11 +119,11 @@ The Cuyahoga didn't get clean in a day. It took years of work by the city, the s
 
 ### Step 2. Read: The River That Burned (12 min)
 
-**Do:** Take turns by paragraph. Each time a branch acts, your child names it. Stop after "He vetoed the bill."
+**Do:** This text is harder than most, so read it twice. Take turns by paragraph. Each time a branch acts, your child names it. Stop after "He vetoed the bill." Then your child rereads the paragraph that begins "One branch had written the law" alone and names the three branches.
 
-**Say:** "Who acts next? What can they do?"
+**Say:** "Who acts next? What can they do?" Later: "Why would anyone plan a government that is slow on purpose?"
 
-**Your child:** May think it's over. "Look at your arrows. Is there one pointing back?"
+**Your child:** May think it's over. "Look at your arrows. Is there one pointing back?" Congress, the president and the Supreme Court. Slow is safer than one person or group that nobody can stop.
 
 ### Step 3. Find: who did what? (8 min)
 

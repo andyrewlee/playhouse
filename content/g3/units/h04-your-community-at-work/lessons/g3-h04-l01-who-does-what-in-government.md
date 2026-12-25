@@ -81,19 +81,21 @@ About 10 minutes.
 
 ### The Mayor Who Was Three
 
-In the summer of 2012, the little town of Dorset, Minnesota, got a new mayor. His name was Bobby Tufts. He was three years old.
+*Words to know: an official is a person with a job in the government; to collect is to gather in; to elect is to choose by voting; a council is a group chosen to make decisions; a nation here is a people with their own government.*
 
-This wasn't a mistake. Fewer than thirty people live in Dorset. It has several restaurants, and every August it has a food festival. Anyone can vote for mayor there, as many times as they like, for a dollar a vote. The slips go into a box, and one name is pulled out. The money helps to pay for the festival. The next summer Bobby's name was pulled out again, when he was four. The year after that, he lost.
+In the summer of 2012, the little town of Dorset, Minnesota, got a new mayor. His name was Bobby Tufts, and he was three years old.
 
-How can a small child run a town? He can't, and he didn't have to. Dorset has no real town government at all. Nobody there makes laws or collects taxes. Bobby's work was to say hello to visitors.
+This wasn't a mistake. Fewer than thirty people live in Dorset, but it has several restaurants, and every August it holds a food festival. Anyone can vote for mayor there, as many times as they like, for a dollar a vote. The slips go into a box, and one name is pulled out. The money helps to pay for the festival. The next summer, when Bobby was four, his name was pulled out again. The year after that, he lost.
 
-So who fixes the road? Who comes if there's a fire? Those jobs still have to be done, and grown-ups in other governments, such as the county and the state, see that they are.
+How can a small child run a town? He can't, and he didn't have to. Dorset has no real town government, so nobody there makes laws or collects taxes. Bobby's work was to say hello to visitors.
 
-In a bigger town a mayor has real work. A mayor may plan how to spend the town's money and choose who leads the police. But a mayor can't do whatever they like. In most towns there is a council, too, a small group elected to vote on the town's rules. If the council says no, the answer is often no.
+But roads still have to be fixed, and someone still has to come if there is a fire. In Dorset, grown-ups in other governments, such as the county and the state, make sure that those jobs are done.
 
-People have found many ways to choose leaders and keep them honest. The Haudenosaunee are a group of nations who joined together long ago in what is now New York and Canada. Their government is still at work. Fifty chiefs sit in its Grand Council. The people who choose them are women, called Clan Mothers. A chief may serve for the rest of his life. But if he doesn't act for the good of the people, his Clan Mother warns him. If he won't change, she can take his title away.
+In a bigger town, a mayor has real work to do. A mayor may plan how to spend the town's money and choose who leads the police. But even a real mayor can't do whatever they like. Most towns also have a council, a small group of people who are elected to vote on the town's rules. If the council says no, the mayor often has to find another plan.
 
-A name in a box. A vote. A Clan Mother's choice. Whenever you meet a leader, in a story or in your own town, you can ask the same three questions. How did you get this job? What are you allowed to do? And who can tell you no?
+People have found many different ways to choose leaders and keep them honest. The Haudenosaunee are a group of nations who joined together long ago in what is now New York and Canada, and their government is still at work. Fifty chiefs sit in its Grand Council. They are chosen by women called Clan Mothers. A chief may serve for the rest of his life, but only if he acts for the good of the people. If he doesn't, his Clan Mother warns him. If he still won't change, she can take his title away.
+
+These leaders were chosen in very different ways: by a name in a box, by a vote, and by a Clan Mother. But whenever you meet a leader, in a story or in your own town, you can ask the same three questions. How did you get this job? What are you allowed to do? And who can tell you no?
 
 ## Day 2: Read and explain
 
@@ -107,11 +109,11 @@ A name in a box. A vote. A Clan Mother's choice. Whenever you meet a leader, in 
 
 ### Step 2. Read: The Mayor Who Was Three (12 min)
 
-**Do:** Take turns reading. Then look at what your child said on Day 1 about what mayors do.
+**Do:** Take turns reading. Then look at what your child said on Day 1 about what mayors do. Your child rereads the last paragraph alone and answers its three questions for a Haudenosaunee chief.
 
-**Say:** "What could a real mayor do that Bobby couldn't? What can't even a real mayor do?"
+**Say:** "What could a real mayor do that Bobby couldn't? What can't even a real mayor do?" Later: "What is the same about a mayor and a chief?"
 
-**Your child:** Fix this and spend that, but not alone. "Why not alone?"
+**Your child:** Fix this and spend that, but not alone. "Why not alone?" A Clan Mother chose him, he sits in the Grand Council, and she can warn him and take his title away. Neither one can do whatever they like.
 
 ### Step 3. Compare: three questions, four leaders (9 min)
 

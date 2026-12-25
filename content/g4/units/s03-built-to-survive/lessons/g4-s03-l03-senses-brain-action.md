@@ -92,23 +92,25 @@ About 5 minutes.
 
 ### The Owl in the Pitch-Black Room
 
+*Words to know: complete means total, with nothing left out; crumpled means crushed into folds; evidence is information that helps to show what is true; to respond is to act because of something that happened; a cell is one of the tiny parts that living things are made of.*
+
 In the late 1950s, a young scientist named Roger Payne shut himself in a room with an owl.
 
-He had covered the floor with dry leaves and blocked out every bit of light. On a perch sat a barn owl. Then a mouse was let loose.
+He had covered the floor with dry leaves and blocked every bit of light, so the darkness was complete. A barn owl sat on a perch. Then a mouse was let loose.
 
-The mouse took a few steps. *Rustle, rustle.* Then there was a thump. The owl had the mouse in its claws.
+The mouse took a few rustling steps through the leaves. There was a thump, and the owl had the mouse in its claws.
 
-How? Payne had a list of ideas, and he set out to cross them off one by one. The owl couldn't have seen the mouse, because there was no light. Could it have smelled it, or felt the warmth of its body? To find out, he had a mouse pull a crumpled wad of paper along behind it. The mouse smelled like a mouse and was as warm as a mouse. The paper wasn't. But the paper made the noise. The owl struck the paper.
+How had the owl found it? Payne made a list of possible explanations, and he set out to cross them off one by one. The owl couldn't have seen the mouse, because there was no light to see by. But it might have smelled the mouse, or felt the warmth of its body. To test those ideas, Payne had a mouse pull a crumpled wad of paper along behind it. Only the mouse was warm and smelled like a mouse, but it was the paper that made the noise. The owl struck the paper.
 
-So it was listening. To be sure, Payne plugged one of the owl's ears with cotton. Now it flew toward the mouse and landed short.
+This was strong evidence that the owl was listening. To be more certain, Payne plugged one of its ears with cotton. Now the owl flew toward the mouse but landed short, as if it needed both ears to judge the distance.
 
-A barn owl's face is shaped like a dish. The stiff feathers around it catch sound and steer it into the ears. The ears are hidden under the feathers, and one is higher than the other. A sound from the left reaches the left ear a tiny moment sooner. A sound from below is a little louder in one ear than in the other.
+A barn owl's face is shaped like a shallow dish, and the stiff feathers around the edge guide sound into its ears. The ears are hidden under the feathers, and one is higher than the other. Because of this, the same sound reaches them a little differently. A sound from the left arrives at the left ear a tiny moment sooner, and a sound from below is slightly louder in one ear than in the other.
 
-But two ears hearing two slightly different sounds isn't the same as knowing where a mouse is. Something must compare them. That is the brain's job. Later, scientists found a part of the owl's brain that works like a map. One group of cells responds to sounds from low on the left, another to sounds from high on the right, and so on.
+However, hearing two different sounds isn't the same as knowing where a mouse is. Something has to compare them, and that is the work of the brain. Scientists later discovered that part of an owl's brain works like a map. One group of cells responds to sounds that come from low on the left, another responds to sounds from high on the right, and so on.
 
-In less time than it takes you to say "mouse", the brain has read its map and sent signals to the muscles. The wings tilt. The head turns. The claws swing forward and open.
+In less time than it takes you to say "mouse", nerves carry the signals from the ears to the brain, the brain works out the direction, and other nerves carry its instructions to the muscles. The wings tilt, the head turns, and the claws swing forward and open.
 
-Sound, ears, nerves, brain, nerves, muscles. The owl doesn't know any of that, of course. It only knows that dinner is *there*.
+The owl doesn't understand any of this, of course. It knows only that dinner is *there*. It took a scientist, a dark room and a wad of paper to find out how it knows.
 
 ## Day 2: Read and explain
 
@@ -122,11 +124,11 @@ Sound, ears, nerves, brain, nerves, muscles. The owl doesn't know any of that, o
 
 ### Step 2. Read: The Owl in the Pitch-Black Room (12 min)
 
-**Do:** Take turns. Stop after "Then a mouse was let loose" and again after "he set out to cross them off one by one."
+**Do:** This text is harder than most, so read it twice. Take turns. Stop after "Then a mouse was let loose" and again after "he set out to cross them off one by one." Then your child rereads the paragraph that begins "How had the owl found it?" alone and says what the paper proved.
 
-**Say:** "What ways could the owl have found the mouse? How would *you* test each one?"
+**Say:** "What ways could the owl have found the mouse? How would *you* test each one?" Later: "Why wasn't it enough for the owl to have two good ears?"
 
-**Your child:** Usually gets sight and hearing. Prompt smell and warmth. Then read what Payne did.
+**Your child:** Usually gets sight and hearing. Prompt smell and warmth. Then read what Payne did. The paper had the noise without the warmth or the smell, so the owl was hunting by sound. Something has to compare what the two ears hear, and that is the brain.
 
 ### Step 3. Model: from squeak to claw (8 min)
 

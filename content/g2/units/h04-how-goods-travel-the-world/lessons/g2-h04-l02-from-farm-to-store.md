@@ -81,19 +81,19 @@ About 10 minutes.
 
 ### Forty for One
 
-It's the end of winter. At night, the puddles freeze. By noon, they're melting. A maple farmer stands in the yard and feels the air. Is it time?
+It is the end of winter. At night the puddles freeze, and by noon they are melting. A maple farmer stands in the yard and feels the air. Is it time?
 
-Nobody can look that up. You have to know the signs. The farmer learned them from people who have made syrup for years.
+Nobody can look that up, because every spring is different. You have to know the signs. The farmer learned them from people who have made syrup for many years.
 
-Out to the trees! Only big maples will do, and it takes about forty years for one to grow big enough. The farmer drills a small hole, taps in a spout and hangs a bucket. *Plink. Plink.* The sap that drips out looks like water, and it's hardly sweet at all.
+Now it is time to go out to the trees. Only big maples will do, and it takes about forty years for one to grow big enough. The farmer drills a small hole, taps in a spout and hangs a bucket under it. *Plink. Plink.* The sap that drips out looks like water, and it is hardly sweet at all.
 
-In a few weeks, one hole can give about ten gallons of sap. That sounds like a lot. But to make syrup, you have to boil most of the water away. The sap goes into a wide pan over a hot fire. Steam fills the sugarhouse. The farmer watches and tests, because syrup can burn. Ten gallons of sap boil down to just one quart of syrup. That's forty cups to make one.
+In a few weeks, one hole can give about ten gallons of sap. That sounds like a lot, but most of the sap is water. To make syrup, the farmer has to boil that water away. The sap goes into a wide pan over a hot fire, and steam fills the sugarhouse. The farmer watches and tests it again and again, because syrup can burn. In the end, ten gallons of sap make just one quart of syrup. That is forty cups to make one.
 
-Now count the costs. There are buckets, spouts, a drill and a big metal pan. There is wood or oil for the fire. There are bottles, lids and labels. There is a truck to take the bottles to the store. And there are all those hours of work.
+Now count the costs. The farmer needs buckets, spouts, a drill and a big metal pan. The fire needs wood or oil. The syrup needs bottles, lids and labels, and a truck has to take it to the store. The farmer also spends many hours working.
 
-The store pays the farmer. Then the store adds some more to pay for its own lights, shelves and workers. That's the price on the tag.
+The store pays the farmer for the syrup. Then the store adds some more money to the price, because it has to pay for its own lights, shelves and workers. That is the price you see on the tag.
 
-So when you pour a little on your pancake, go slowly. It took a tree, a cold night, a warm day, a hot fire and somebody who knew just when.
+So when you pour a little syrup on your pancake, go slowly. It took a big tree, a cold night, a warm day, a hot fire and a person who knew just when to begin.
 
 ## Day 2: Read and explain
 
@@ -107,11 +107,11 @@ So when you pour a little on your pancake, go slowly. It took a tree, a cold nig
 
 ### Step 2. Read: Forty for One (9 min)
 
-**Do:** Read together. After "hardly sweet at all", stop.
+**Do:** Read together. After "hardly sweet at all", stop. Then your child rereads the paragraph about costs alone.
 
-**Say:** "How could you make it sweeter without adding sugar? What do you think they'll do?"
+**Say:** "How could you make it sweeter without adding sugar? What do you think they'll do?" Later: "Why does the store add money to the price?"
 
-**Your child:** May say wait, or freeze it. Read on. If you like, measure 40 spoons of water into a bowl, and put 1 beside it.
+**Your child:** May say wait, or freeze it. Read on. If you like, measure 40 spoons of water into a bowl, and put 1 beside it. The store has its own costs to pay, such as lights, shelves and workers.
 
 ### Step 3. Compare: one food, two stores (7 min)
 

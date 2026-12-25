@@ -95,23 +95,25 @@ About 15 minutes.
 
 ### The King Who Became Bullets
 
-In 1770, a shining king rode into New York City. He was made of lead and covered in gold, and so was his horse. He sat high above the street on a white marble base, in a park called Bowling Green. New Yorkers had asked for him. They wanted to thank King George III after the Stamp Act was canceled.
+*Words to know: a document is an important official paper; to approve is to agree officially; consent is permission; to govern is to rule; a riot is a noisy, violent crowd out of control; precious means very valuable; loyal means faithful.*
+
+In 1770, a shining king rode into New York City. He was a statue made of lead and covered in gold, and so was his horse. He sat high above the street on a white marble base, in a park called Bowling Green. New Yorkers had asked for the statue because they wanted to thank King George III after the Stamp Act was canceled.
 
 Six years later, they felt differently.
 
-On July 9, 1776, George Washington's soldiers were gathered in the city. They knew that British ships were close by and that a battle was coming. That evening an officer read a new document aloud to them. It had been approved in Philadelphia only five days before. Most people first met the Declaration of Independence this way, by ear, standing in a crowd.
+On July 9, 1776, George Washington's soldiers were gathered in the city. They knew that British ships were close by and that a battle was coming. That evening, officers read aloud a new document that had been approved in Philadelphia only five days before. Most people first met the Declaration of Independence in this way, by listening to it in a crowd.
 
-They heard that all men are created equal. They heard that a government gets its power from the people it governs. Then came the long list of what the king had done. He had taxed them without their consent. He had sent armies. He had burnt their towns. Near the end came a line as sharp as a slap. A ruler like this, it said, "is unfit to be the ruler of a free people."
+They heard that all men are created equal, and that a government gets its power from the consent of the people it governs. Then came a long list of complaints against the king. He had taxed the colonists without their consent, he had sent armies to live among them, and he had burnt their towns. Near the end came the conclusion that the whole list had been leading to. A ruler who behaves like this, it said, "is unfit to be the ruler of a free people."
 
-When it was over, a crowd of soldiers and townspeople hurried down Broadway to Bowling Green. They tied ropes around the golden king and pulled until he crashed to the ground.
+When the reading was over, a crowd of soldiers and townspeople hurried down Broadway to Bowling Green. They tied ropes around the golden king and pulled until he crashed to the ground.
 
-Washington wasn't pleased. The next day he told his soldiers that he understood their feelings, but that it had looked too much like a riot.
+Washington wasn't pleased. The next day he told his soldiers that he understood their feelings, but that what they had done looked too much like a riot. In future, such things were to be left to the people in charge.
 
-Lead was precious in a war. It made musket balls. Pieces of the king were loaded on a boat, then onto ox carts, and hauled to the town of Litchfield, Connecticut. There a family and their neighbors melted him down and poured him into molds. They made 42,088 musket balls.
+Lead was precious in wartime because musket balls were made from it. Pieces of the statue were loaded onto a boat and then onto ox carts, and hauled to the town of Litchfield, Connecticut. There a family and their neighbors melted the lead and poured it into molds. They made 42,088 musket balls. The statue that had been put up to thank the king would now be fired at his soldiers.
 
-The numbers don't quite add up. The statue weighed about two tons, and the musket balls weighed only about one. Where was the rest? Some of it had gone missing on the road. It seems people who were still loyal to the king carried pieces away and hid them. Bits of the horse have turned up in Connecticut soil since then.
+The numbers, however, don't quite add up. The statue weighed about two tons, but the musket balls weighed only about one. Some of the lead had disappeared along the road. It seems that people who were still loyal to the king carried pieces away and hid them, and bits of the horse have been found in the Connecticut soil since then.
 
-So even the lead tells you something. A document can say "we." It doesn't mean that everyone agreed.
+So the missing lead is evidence, too. The Declaration speaks for the colonists as "we", as though they all agreed. The pieces buried in Connecticut show that some of their neighbors did not.
 
 ## Day 2: Read and explain
 
@@ -125,11 +127,11 @@ So even the lead tells you something. A document can say "we." It doesn't mean t
 
 ### Step 2. Read: The King Who Became Bullets (12 min)
 
-**Do:** Take turns by paragraph. Stop after "Six years later, they felt differently."
+**Do:** This text is harder than most, so read it twice. Take turns by paragraph. Stop after "Six years later, they felt differently." Then your child rereads the paragraph that begins "The numbers, however" alone and does the sum: how much lead is missing?
 
-**Say:** "What happened in those six years? Use your chain from the first lesson."
+**Say:** "What happened in those six years? Use your chain from the first lesson." Later: "How can missing lead be evidence?"
 
-**Your child:** Will recall the tea and Lexington. At the end ask, "Why did the crowd go for a statue?"
+**Your child:** Will recall the tea and Lexington. At the end ask, "Why did the crowd go for a statue?" About one ton. Someone took it and hid it, so not everyone wanted the king melted down, although the Declaration says "we".
 
 ### Step 3. Test: does the claim hold? (8 min)
 

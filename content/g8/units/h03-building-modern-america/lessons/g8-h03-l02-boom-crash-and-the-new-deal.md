@@ -77,11 +77,11 @@ About 10 minutes.
 
 ### Step 4. Read: what do the lines say? (7 min)
 
-**Do:** This text is harder than most, so read it twice. Ask your child to point as they answer. After the end, your child rereads the paragraph that begins "Economists continue to disagree" alone and says why the same numbers don't settle it.
+**Do:** Ask your child to point as they answer.
 
-**Say:** "When were things worst? When did prices stop falling? What happened in 1938? What can't this graph tell us?" Later: "What does it mean that people can 'make their own prediction come true'?"
+**Say:** "When were things worst? When did prices stop falling? What happened in 1938? What can't this graph tell us?"
 
-**Your child:** 1933; 1934; joblessness jumped again; and who was out of work, or why. The 1930s happened once, so nobody can see what they would have been like without the New Deal. If enough people expect a bank to fail and take out their money, it does fail.
+**Your child:** 1933; 1934; joblessness jumped again; and who was out of work, or why.
 
 ### Step 5. Record: a headline and a doubt (8 min)
 
@@ -125,11 +125,11 @@ There is wider agreement about what the banking crisis demonstrated. An economy 
 
 ### Step 2. Read: The Week Without Banks (13 min)
 
-**Do:** Read together. Stop after "The fear of failure made banks fail."
+**Do:** This text is harder than most, so read it twice. Read together. Stop after "The fear of failure made banks fail." After the end, your child rereads the paragraph that begins "Economists continue to disagree" alone and says why the same numbers don't settle it.
 
-**Say:** "You hear a rumor that your bank is in trouble. It's probably false. Do you go and get your money? What if everyone thinks the way you do?"
+**Say:** "You hear a rumor that your bank is in trouble. It's probably false. Do you go and get your money? What if everyone thinks the way you do?" Later: "What does it mean that people can 'make their own prediction come true'?"
 
-**Your child:** Usually decides to go. That's the trap: a sensible choice for one is a disaster for all.
+**Your child:** Usually decides to go. That's the trap: a sensible choice for one is a disaster for all. The 1930s happened once, so nobody can see what they would have been like without the New Deal. If enough people expect a bank to fail and take out their money, it does fail.
 
 ### Step 3. Judge: who is hurt? (13 min)
 

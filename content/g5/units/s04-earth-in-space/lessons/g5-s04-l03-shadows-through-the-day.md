@@ -77,21 +77,23 @@ This is a day of short visits. The minutes below are the total for each step. Be
 
 ### The Workers' Clock
 
-In the hot, dry hills of Egypt there is a valley where kings were buried more than 3,000 years ago. The tombs were cut deep into solid rock, and their walls were covered with paintings. It took many workers many years. They stayed near the job in small stone huts, and when they left, they left things behind.
+*Words to know: a tomb is a place where a dead person is laid; limestone is a pale rock that is easy to carve; a degree is a small unit for measuring turns and angles; to rotate is to spin around; a pattern is something that repeats in a way you can predict; ancient means very old.*
 
-In 2013, a team from the University of Basel, in Switzerland, was clearing the entrance to one of the tombs. They found a flat piece of limestone that was small enough to hold in two hands. Somebody had drawn half a circle on it in black paint. Lines ran out from the middle of the straight side like slices of a pie, and there were twelve slices, all of them nearly the same size. In the middle of the straight edge was a small dent.
+In the hot, dry hills of Egypt there is a valley where kings were buried more than 3,000 years ago. Their tombs were cut deep into solid rock, and the walls were covered with paintings. This took many workers many years. The workers stayed near the job in small stone huts, and when they left, they left things behind.
 
-What was it for? Imagine a wooden or metal peg standing in that dent. Now take the stone out into the sun. The peg makes a shadow. As the day goes on, the shadow moves across the slices, one after another.
+In 2013, a team from the University of Basel, in Switzerland, was clearing the entrance to one of the tombs when they found a flat piece of limestone, small enough to hold in two hands. Somebody had drawn half a circle on it in black paint. Lines spread out from the middle of the straight side and divided the half circle into twelve slices, all of them nearly the same size. In the middle of the straight edge was a small dent.
 
-It was a sundial, and one of the oldest that anybody has ever found.
+Imagine that a wooden or metal peg is standing in that dent, and that the stone is out in the sun. The peg makes a shadow, and as the day goes on, the shadow moves across the slices, one after another. The stone was a sundial, and it is one of the oldest that anybody has ever found.
 
-Look at those slices again. Each one is about 15 degrees wide. That number is hiding a secret about the Earth. A full turn is 360 degrees. The Earth makes one full turn in 24 hours. Divide 360 by 24, and you get 15. Every hour, the planet under your feet turns 15 degrees.
+The size of the slices is a clue to something much larger. Each one is about 15 degrees wide. A full turn is 360 degrees, and the Earth makes one full turn in 24 hours. If you divide 360 by 24, you get 15. Every hour, therefore, the planet under your feet rotates 15 degrees, and the lines on this ancient stone nearly match it.
 
-The people who drew the lines didn't know that the Earth was spinning. To them, the sun was a god who crossed the sky by day and traveled through the world below by night. But they had watched carefully, day after day, and they had found the pattern. You don't need to know the cause of a pattern to be able to use it.
+The people who drew the lines had no idea that the Earth was spinning. They believed that the sun was a god who crossed the sky by day and traveled through the world below by night. Their explanation was mistaken, but their measurements were useful, because they had watched carefully, day after day, until they found the pattern. A person can use a pattern without knowing what causes it.
 
-What did the workers use it for? Perhaps they timed their work with it, so that they would know when to rest. Or perhaps it had to do with the paintings in the tombs, which show the sun god's journey hour by hour. The people who found it aren't sure.
+Finding the cause is a separate problem, and watching the sky may not be enough to solve it. The shadow would move in the same way if the sun really did travel around us. That is why intelligent people could look at the same shadows for thousands of years and still be wrong about the reason.
 
-But we do know this. One day, more than three thousand years ago, someone sat in the bright sun with a brush and a small, flat stone. They looked at a shadow, and they drew a line.
+What did the workers use the sundial for? Perhaps they timed their work with it, so that they would know when to rest. Or perhaps it was connected with the paintings in the tombs, which show the sun god's journey hour by hour. The people who found it aren't sure, because the stone can't tell them.
+
+What we do know is that one day, more than three thousand years ago, someone sat in the bright sun with a brush and a small, flat stone. They looked at a shadow, and they drew a line.
 
 ## Day 2: Read and explain
 
@@ -113,11 +115,11 @@ But we do know this. One day, more than three thousand years ago, someone sat in
 
 ### Step 3. Read: The Workers' Clock (12 min)
 
-**Do:** Read together. Stop after "In the middle of the straight edge was a small dent."
+**Do:** This text is harder than most, so read it twice. Read together. Stop after "In the middle of the straight edge was a small dent." Then your child rereads the paragraph that begins "Finding the cause is a separate problem" alone and explains it with a lamp and a ball, or a drawing.
 
-**Say:** "What do you think it is? What is the dent for?"
+**Say:** "What do you think it is? What is the dent for?" Later: "The people who drew the lines were wrong about the sun. Why did their sundial still work?"
 
-**Your child:** May guess a game or a map. If they've just measured shadows all day, they'll probably get it.
+**Your child:** May guess a game or a map. If they've just measured shadows all day, they'll probably get it. The shadow moves the same way whether the sun travels or the Earth spins. The sundial needs only the pattern, not the reason for it.
 
 ### Step 4. Write: why shadows change (10 min)
 
