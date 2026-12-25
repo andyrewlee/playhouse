@@ -3,6 +3,7 @@
 ## At a glance
 
 - Kid words: "Books have a front door. Let's open it and turn one page at a time."
+- **The one thing:** the front is the side with the book's name on it. Hand over the book and let your child turn it around. Don't fix it for them.
 - Session A (day 1): about 13 minutes, 4 on screen. Session B (day 2): about 12 minutes, off screen.
 - Gather: 3 board books (one is this week's book, *From Head to Toe*), a teddy, the Book Buddies page, crayons.
 

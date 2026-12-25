@@ -3,6 +3,7 @@
 ## At a glance
 
 - Kid words: "Let's sing our numbers! Then we touch and count: one, two, three."
+- **The one thing:** one touch, one number. Go slowly, and put the toys in a line with space between them.
 - Session A (day 1): about 13 minutes, 4 on screen. Session B (day 2): about 12 minutes, off screen.
 - Gather: the counting mat with 5 boxes in a row, a few counters, 3 small toys, the Count and Touch page.
 

@@ -76,7 +76,7 @@ Every field is described in [docs/content-format.md](../../docs/content-format.m
 
 A `# <title>` line, then these `##` sections in this order:
 
-1. `## At a glance` : 3 to 5 bullets: the goal in kid words (`- Kid words: "Today we find out which one is BIG"`; when the lesson has one, the JSON's `objectiveChild` is the same line), time, what to gather.
+1. `## At a glance` : 3 to 5 bullets: the goal in kid words (`- Kid words: "Today we find out which one is BIG"`; when the lesson has one, the JSON's `objectiveChild` is the same line), then `- **The one thing:** ...`, the single fact, trick or trap a parent who reads nothing else must know, then time and what to gather.
 2. `## Why this matters` : 2 short paragraphs for the parent: what skill this is, what it grows into in K2/K3 and the Common Core K standard (name it in plain words), and the evidence, citing the research notes by file and number, like `(research/early-math.md [15])`. No invented statistics.
 3. `## Materials` : bullet list, with printables and manipulatives by file name, and household substitutes.
 4. `## Before you start` : setup in 1 to 3 bullets.

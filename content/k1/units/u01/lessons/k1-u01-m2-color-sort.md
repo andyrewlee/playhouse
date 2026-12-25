@@ -3,6 +3,7 @@
 ## At a glance
 
 - Kid words: "Red things go here. Yellow things go there. Let's sort!"
+- **The one thing:** put one red toy and one yellow toy in the bowls first, and leave them there. Your child matches to those and doesn't need the color words.
 - Session A (day 1): about 13 minutes, 4 on screen. Session B (day 2): about 12 minutes, off screen.
 - Gather: the red and yellow sort mats and cards, 2 bowls, red and yellow toys, the My Color Sort page.
 
@@ -52,7 +53,7 @@ Then do the screens together. Your child drags each picture to the red or yellow
 
 **Session B.** **Toy sort.** Put the rest of the toys in a pile. Make each bowl talk: the red bowl says "I'm hungry for red!" in a deep voice, and the yellow bowl squeaks "Yellow, please!" **Say: Can you feed each bowl the color it likes?** Your child sorts them into the two bowls. **Say: You put all the red ones together.** If they drop a yellow one in the red bowl, make the bowl say "Yuck, that's not red!" and spit it out.
 
-**Movement break (1 min).** Freeze dance, then a color hunt: **Say: Run and touch something red!** Then something yellow.
+**Movement break (1 min).** Freeze dance, then a color hunt: **Say: Go touch something red!** Then something yellow.
 
 **Card sort.** Your child sorts the picture cards, then the counters, onto the red and yellow mats.
 

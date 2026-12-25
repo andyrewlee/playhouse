@@ -221,7 +221,7 @@ How to read each activity: "Lessons" are the lesson ids it supports. "Manipulati
 **How to play:**
 1. Your child chooses their team: red towel or blue towel. You take the other one.
 2. Take turns. On your turn, reach into the bag without peeking and pull out a block. Say its color.
-3. If the block is red, the red team picks one red toy from the pile (the player chooses which one) and hops it to the red towel. Blue block, blue team does the same. Put the block back in the bag.
+3. If the block is red, the red team picks one red toy from the pile (the player chooses which one) and hops or carries it to the red towel. Blue block, blue team does the same. Put the block back in the bag.
 4. Before the next turn, both players look: is anything on the wrong towel? Catching one sends it back to the pile.
 5. The first towel with 5 things on it wins, and that player bangs the pot: "Red team home!"
 

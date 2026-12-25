@@ -52,7 +52,7 @@ If your child wants more, have a second sitting with two or three short games th
 
 Session A is parts 1, 2 and 3, a 3-minute first round of part 4, then part 5. Session B is parts 1, 4 and 5. Lines for you to say are in **bold** and start with "Say:".
 
-Before a session, read "At a glance" and that day's part of "Teach it". The rest of the lesson can wait until you want it. When a page says "color it", any crayon mark will do.
+Before a session, read "At a glance" and that day's part of "Teach it". In a hurry? Read the line called **The one thing** at the top. The rest of the lesson can wait until you want it. For these ten minutes, silence your own phone, and turn it face down when the screens are done. When a page says "color it", any crayon mark will do.
 
 **You are the guide, not a quiz master.** Know the one thing the game is for, then follow your child. If they want the bears to have a picnic, the bears have a picnic. Then: "How many bears came to the picnic?" After a question, count to five in your head before you help.
 
@@ -74,6 +74,10 @@ If they clearly don't know, don't make them guess. Show them, and try again anot
 
 **Big feelings.** Say what you see: "Your tower fell down. You look mad." Accept the feeling and limit the action: "It's okay to feel mad. Blocks are not for throwing." Then breathe together, and fix it when they're calm. A 3-year-old can't calm down alone in a meltdown. Stay close, use few words, and keep them safe.
 
+**Biting or hitting.** At 3 this usually means tired, crowded, or no words for it yet. Move them apart and say once, low and calm: "No biting. Biting hurts." Look after whoever was bitten first. Wash the spot with soap and water, and call the doctor if the skin is broken. Then give the biter the words, "My turn!" or "Stop!", and play again when everyone is calm. Never bite back, and don't drag out the sorry. Notice what came just before, and next time step in there. If it keeps happening for weeks, ask your pediatrician.
+
+**Falls.** For the movement games, clear the floor and go barefoot or in shoes, not in socks on a smooth floor. A child who tips over easily can play on the spot, holding your hand or sitting down. After a bump: a hug, a look, and back to play if they want to. For a hard knock on the head, call the doctor. Call 911 if they pass out, have a seizure, keep throwing up or are hard to wake. If they fall much more than other children, or more than they used to, tell your pediatrician.
+
 **Too easy?** Go wider, not faster: new materials, new places, or let your child teach Teddy. The lesson's Extend section has ideas. Letter sounds as a skill, lowercase letters, writing letters, and counting past 10 wait for Pre-K 4.
 
 ## Make it fit your child, and you
@@ -81,13 +85,16 @@ If they clearly don't know, don't make them guess. Show them, and try again anot
 - **You speak another language at home?** Teach in the one you speak best. Counting, sorting, shapes, feelings and stories work in any language, and most of what your child learns in one helps in the other. Only rhymes don't translate: play those games with rhymes from your own language, and sing the English ones for fun. Ask the library for books in your language too.
 - **Your child hardly talks yet?** Pointing, nodding, holding up fingers and moving a toy are all answers, here and on the screen's "Got it". Wait, then say the word for them: "Yes, two!" Don't make them repeat it. If a check needs a word they don't say yet, mark "a little help" and carry on.
 - **Your child wants to be the boss?** Let them hide the things, hold the cards or be the one who catches Teddy's mistakes.
+- **Still in diapers?** That's fine, and no lesson needs anything else. Change them, or try the potty, before you start. If they have to go in the middle, go, and pick up where you were.
+- **Small hands, or a wobbly grip?** Use the biggest cards, blocks and crayons you have, and lay cards flat with space between. Pushing a thing into place counts as putting it there.
+- **They want an audience?** Sit Teddy and two friends in a row to watch, and let your child teach them or sing them the answer.
 - **They hate sticky or gritty hands?** Never make them touch it. A paintbrush, a spoon, or dough inside a closed zip bag does the same job.
 - **You're tired, or moving is hard?** Lead from a chair: you call and clap, your child jumps. One part of a lesson is a good day.
 - **Two children?** One sets up the puzzle, the other solves it, then they swap. Give the quiet one the first turn. Each has their own turn on the screen and their own marks, and you never compare them out loud.
 
 ## If something worries you
 
-Children this age differ by many months, and being slower on a skill is not, on its own, a sign that anything is wrong. The CDC, the US health agency, has a short list of what most children do by 3 and by 4 at [cdc.gov/act-early](https://www.cdc.gov/act-early/milestones/index.html). If your child isn't doing something on it, loses a skill they had, or you're simply worried, talk to your pediatrician. You don't need to wait. If your child is 3 and rarely puts words together, ask for a hearing and speech check now. In the US, your public school district does one free from age 3, even if your child isn't in school.
+Children this age differ by many months, and being slower on a skill is not, on its own, a sign that anything is wrong. The CDC, the US health agency, has a short list of what most children do by 3 and by 4 at [cdc.gov/act-early](https://www.cdc.gov/act-early/milestones/index.html). If your child isn't doing something on it, loses a skill they had, or you're simply worried, talk to your pediatrician. You don't need to wait. If your child is 3 and rarely puts words together, ask for a hearing and speech check now. In the US, your public school district does one free from age 3, even if your child isn't in school. If your child was born early, say so when you ask.
 
 ## Books, letters and drawing
 

@@ -3,6 +3,7 @@
 ## At a glance
 
 - Kid words: "Let's turn on our listening ears. Do these two sounds match?"
+- **The one thing:** play one sound, then the other, and only then ask "Same or different?" A hand sign is an answer. Tape the rice jar shut.
 - Session A (day 1): about 13 minutes, 4 on screen. Session B (day 2): about 12 minutes, off screen.
 - Gather: sound cards, 2 spoons, a rice shaker, a pot and lid, the Sound Pairs page.
 

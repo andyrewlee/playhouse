@@ -180,7 +180,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 - **On their own:** touches each animal once with one number per touch, 2 of 2 lines. If they also say "five" when you ask "how many?", note it.
 - **A little help:** right after you slow down and count the first two with your child.
 - **Not yet:** skips or double-touches even with help. Saying the words faster than your child touches is common.
-- **Formats:** App: touch-count screens. Hands-on: Animals on the bus. Everyday: counts stairs or grapes touching each one.
+- **Formats:** App: touch-count screens. Hands-on: Animals on the bus. Everyday: counts stairs or crackers, touching each one.
 - **What next:** Secure: count to 5 in daily life. Not yet twice: one animal in each box, and move each one as your child counts it.
 
 ---

@@ -3,9 +3,10 @@
 ## At a glance
 
 - Kid words: "Let's find twins: two things that are just the same."
+- **The one thing:** twins are exactly the same, not just close. Lay your child's pick on top of its twin and look together. Cards stay face up.
 - Session A (day 1): about 13 minutes, 4 on screen. Session B (day 2): about 12 minutes, off screen.
 - Gather: same-different cards, 3 pairs of your child's socks, a basket, the Find the Twin page.
-- Cards stay face up: matching, not memory.
+
 
 ## Why this matters
 

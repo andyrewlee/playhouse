@@ -176,7 +176,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 - **On their own:** says 1 to 5 in order with at most one slip they fix themselves, and touches each of 3 bears once with one number per touch.
 - **A little help:** gets there after you count the first number with your child or guide their hand once.
 - **Not yet:** skips numbers or touches one bear twice, even with help. Saying the words faster than your child touches is very common at 3.
-- **Formats:** App: touch-count screens. Hands-on: bears on the mat. Everyday: counts stairs, grapes or buttons.
+- **Formats:** App: touch-count screens. Hands-on: bears on the mat. Everyday: counts stairs, crackers or buttons.
 - **What next:** Secure: count everything all day. Not yet twice: hold your child's hand and touch together, one bear in each box, counting songs daily.
 
 ---
@@ -222,7 +222,7 @@ From week 5, these two games put two unit 1 skills together in one task. In week
 - **On their own:** finds their name and puts exactly 2 bears, then stops.
 - **A little help:** finds it after you say "Look at the first letter", or gives 2 after you count the first bear with your child.
 - **Not yet:** picks either card, or puts down a handful.
-- **Formats:** Hands-on: bears visit my name. Everyday: finds your child's name on their cup and puts 2 grapes beside it.
+- **Formats:** Hands-on: bears visit my name. Everyday: finds your child's name on their cup and puts 2 crackers beside it.
 - **What next:** Secure in both rows but not here: play it again at snack time with your child's name on a napkin. Not yet: name finding and "give me 2" on different days for a week.
 
 ---

@@ -3,6 +3,7 @@
 ## At a glance
 
 - Kid words: "Your name is special. Let's find it!"
+- **The one thing:** swap the cards every round. If they never move, your child learns the spot, not the name.
 - Session A (day 1): about 13 minutes, 4 on screen. Session B (day 2): about 12 minutes, off screen.
 - Gather: name cards (your child's name in uppercase, their name as normally written, 3 decoys), tape, their photo, the Find My Name page.
 
@@ -50,9 +51,9 @@ Show the card with your child's name as normally written. **Say: Look at this ca
 
 **Session A, first round (3 min).** Right after the screen, put your child's card and the very different decoy on the floor and play three jumps of name jump (below). Then put the cards away. **Session B** plays the whole game.
 
-**Session B.** **Name jump.** Put your child's uppercase card and the very different decoy on the floor, a step apart. **Say: Jump on your name!** Swap their places and play again. When they are right 3 times in a row, add a second decoy, then a third.
+**Session B.** **Name jump.** Put your child's uppercase card and the very different decoy on the floor, a step apart. **Say: Jump to your name!** They land beside the card, because paper slides underfoot. Swap their places and play again. When they are right 3 times in a row, add a second decoy, then a third.
 
-*If your child jumps on the same spot every time, they are going by place, not letters.* Swap the cards while they watch. **Say: Uh oh, the cards moved! Where did your name go?**
+*If your child jumps to the same spot every time, they are going by place, not letters.* Swap the cards while they watch. **Say: Uh oh, the cards moved! Where did your name go?**
 
 **Movement break (1 min).** Freeze dance around the cards. When the music stops, your child freezes on their name.
 

@@ -3,9 +3,10 @@
 ## At a glance
 
 - Kid words: "One nose, two eyes! Can you tell one or two with a quick look?"
+- **The one thing:** show it for 2 seconds, then hide it. Leave it up and it turns into counting.
 - Session A (day 1): about 13 minutes, 4 on screen. Session B (day 2): about 12 minutes, off screen.
 - Gather: dot cards for 1 and 2, a few counters, a mirror, a paper plate, the One or Two page.
-- Big idea: some amounts we just see, without counting.
+
 
 ## Why this matters
 
@@ -31,7 +32,7 @@ Session A (day 1): parts 1, 2, 3, a 3-minute first round of 4, and 5. Session B 
 
 ### 1. Warm-up (1-2 min)
 
-**Sessions A and B.** Freeze dance: play a song, pause it, freeze together on one foot, then on two. **Say: When the music stops, freeze!** Hold off on the next freeze step in the unit guide until your child stops in time about 4 times in 5.
+**Sessions A and B.** Freeze dance: play a song, pause it, freeze together with one hand up, then with two. **Say: When the music stops, freeze!** Hold off on the next freeze step in the unit guide until your child stops in time about 4 times in 5.
 
 Feelings check-in, 10 seconds, with 4 faces (happy, sad, mad, scared). **Say: How do you feel?** Every answer is fine. **Say: You're smiling. You look happy!** If your child picks sad or mad, smell the flower and blow out the candle together.
 

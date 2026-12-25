@@ -3,9 +3,10 @@
 ## At a glance
 
 - Kid words: "Let's make rain! Start at the top and pull down."
+- **The one thing:** start at the top and pull down. Any fist, any wobble is fine, so leave the grip alone.
 - Session A (day 1): about 13 minutes, 4 on screen. Session B (day 2): about 12 minutes, off screen.
 - The path: body, finger, playdough, crayon on big paper, then copying your line.
-- Gather: stroke card, salt tray, playdough and mat, short crayons, big paper on a wall, the Rain Lines page.
+- Gather: stroke card, salt tray (sugar if your child still tastes everything), playdough and mat, short crayons, big paper on a wall, the Rain Lines page.
 
 ## Why this matters
 
