@@ -12,9 +12,9 @@ So far this unit has been about flat shapes. A cube is a solid shape, and its fl
 
 About 10 minutes.
 
-- Put 4 things in a pillowcase or a cloth bag: a die, a ball, a small box that is not a cube (a tea box or a toothpaste box) and one other cube if you have it (a building block or a square tissue box). Keep a cereal box out of sight for Step 3.
+- Put 4 things in a pillowcase or a cloth bag: a die, a ball, a small box that is not a cube (a tea box or a toothpaste box) and one other cube if you have it, such as a building block. (Most square tissue boxes are a little too tall to be cubes.) Keep a cereal box out of sight for Step 3.
 - On a sheet of paper, draw a cube pattern: 6 squares, each 2 inches on a side, in a cross shape (a column of 4 squares, with one more square on each side of the second square).
-- Have 6 small sticky notes, scissors, tape and a pencil.
+- Cut 6 bits of sticky note, each with some glue on it and small enough for one face of the die. Have scissors, tape and a pencil.
 - Sit Teddy (or any stuffed animal) next to the cereal box.
 
 ## Questions to ask
@@ -84,7 +84,7 @@ Your child works the printed page with the die or the paper cube in hand. Read t
 9. How many edges does a cube have? Count them on the die.
 10. Kenji wants to roll a block across the floor like a ball. Can a cube roll like a ball? Why or why not?
 
-**Answer key:** 1. 6. 2. A square. 3. Yes. 4. Answers vary, such as a die, a building block or a sugar cube. 5. No, its faces are not all equal squares. 6. 8. 7. Two overlapping squares with their corners joined. 8. 5. 9. 12 (4 on top, 4 on the bottom, 4 going up and down). 10. No, it has flat faces and no curved surface, so it slides or tumbles.
+**Answer key:** 1. 6. 2. A square. 3. Yes. 4. Answers vary, such as a die, a building block or a sugar cube. 5. No, its faces are not all equal squares. 6. 8. 7. Two overlapping squares with their corners joined. 8. 5. 9. 12 (4 on top, 4 on the bottom, 4 going up and down). 10. No, it has flat faces and no curved surface, so it slides or tumbles. (If your child says "But we roll dice!", they're right that we say it: a die tumbles from face to face.)
 
 The app game shows solids drawn flat, so some faces hide. Keep the paper cube nearby and let your child turn it to match the picture before answering.
 

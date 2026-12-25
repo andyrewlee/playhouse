@@ -49,7 +49,7 @@ About 10 minutes.
 
 **Say:** "How long is your first side? How long does every other side need to be? Measure each one."
 
-**Your child:** "2, 2, 2, 2. It's a square." A child who eyeballs the sides will be off by a little: "Equal means exactly the same. Let the ruler decide."
+**Your child:** "2, 2, 2, 2. It's a square." A child who eyeballs the sides will be off by a little: "Equal means the same length. Let the ruler decide." Off by the width of a pencil line is fine.
 
 ### Step 4. Push: solve the baker's order (4 min)
 
@@ -57,7 +57,7 @@ About 10 minutes.
 
 **Say:** "Did any straw get longer or shorter? How many sides are the same length now? Is it a square?"
 
-**Your child:** "They're all still the same. But it's tipped over, so it's not a square." Then: "So can we make the baker's cookie cutter?" "Yes, a diamond!" Have them draw the leaning shape on paper and measure the sides.
+**Your child:** "They're all still the same. But it's tipped over, so it's not a square." Then: "So can we make the baker's cookie cutter?" "Yes, a diamond!" Have them draw along the straws to get the leaning shape on paper, then measure the sides.
 
 ### Step 5. Race: one clue, two drawings (4 min)
 
