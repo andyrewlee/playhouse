@@ -159,7 +159,7 @@ Your child writes "Repeat forever:" on the paper and lays the five cards under i
 3. "What made riders able to carry mail to California in about ten days?" **Answer:** They changed to fresh horses every 10 to 15 miles and took turns, so the mail kept moving day and night.
 4. "A town gets a new bridge, so the old ferry boat stops running. How is that like the Pony Express?" **Answer:** Something faster or easier came along, so people stopped needing the old way.
 
-**Mastery:** 3 of 4 correct, with a connecting word such as because or so in each answer. If not yet, play So-Then Snap with only the six cards from the texts.
+**Mastery:** 3 of 4 correct, with a connecting word such as because or so in each answer. If not yet, play So-Then Snap with only the six pairs from the texts.
 
 ## Hands-on activities
 

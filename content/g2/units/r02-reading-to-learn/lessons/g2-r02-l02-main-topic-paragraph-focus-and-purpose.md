@@ -101,7 +101,7 @@ Your child reads paragraphs 2 and 4 aloud, then works the printed page. Keep the
 9. Which purpose card describes something?
 10. Ife wants to write a text that describes her pet rabbit. Make up a title she could use.
 
-**Purpose cards** (copy each onto an index card):
+**Purpose cards** (they are on the printed page; if you don't print it, copy each onto an index card):
 
 - **Why Is Snow White?** Snow is made of tiny ice crystals. Light bounces off all their sides, so a pile of snow looks white.
 - **How to Feed a Goldfish.** First, take a tiny pinch of fish food. Next, sprinkle it on top of the water. Then watch your fish eat. Feed it once or twice a day.

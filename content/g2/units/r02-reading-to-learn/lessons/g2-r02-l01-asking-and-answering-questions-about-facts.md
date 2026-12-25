@@ -153,7 +153,7 @@ In a flat robot voice, answer four of your child's honeybee questions: three fro
 4. "A farmer wants more apples. How could bees help? Show me where the text tells you." **Answer:** Bees carry pollen between flowers, which helps plants make seeds and fruit; your child points to the last paragraph.
 5. Bonus: "Read the paragraph about the waggle dance to me." **Answer:** Reads it with help on no more than a few words.
 
-**Mastery:** 3 of 4 correct, with your child pointing to the words for each answer. If not yet, play Buzz and Prove with only three cards (Who, What, Where) for a few days.
+**Mastery:** 3 of 4 correct, with your child pointing to the words for each answer. If not yet, play Buzz and Prove for a few days with only Who, What and Where, left face up for you both to choose from.
 
 ## Hands-on activities
 
@@ -161,7 +161,7 @@ In a flat robot voice, answer four of your child's honeybee questions: three fro
 
 **You need:** the six question word cards, the bowl of beans (honey drops), Busy Honeybees
 
-Shuffle the cards and deal each player three. On your turn, play one card and ask the other player a question that starts with that word, about honeybees. If they answer and put a finger on the proof, they take 1 honey drop. If your question can't be answered from the text at all, you lose a drop to the pile. Draw a new card to keep three in your hand. The first to 6 honey drops wins. The choice is which card to play: a Why card is harder to answer, and a hard question you can still prove from the text is the best kind.
+Shuffle the cards, deal each player two and stack the rest face down. On your turn, play one card and ask the other player a question that starts with that word, about honeybees. If they answer and put a finger on the proof, they take 1 honey drop. If your question can't be answered from the text at all, you lose a drop to the pile. Slide the played card under the stack and draw a new one, so you always hold two. The first to 6 honey drops wins. The choice is which card to play: a Why card is harder to answer, and a hard question you can still prove from the text is the best kind.
 
 ### Waggle dance game (6 min)
 

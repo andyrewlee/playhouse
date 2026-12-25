@@ -12,7 +12,7 @@ Information books, websites and apps are built to be searched, not read front to
 
 About 30 minutes if you copy the pages by hand, best done the day before. For a 10-minute version, print the practice page twice, cut one copy into the parts of the book and tape them in.
 
-- Make the mini-book: fold 4 sheets of paper in half and staple on the fold. Copy one part onto each page with its page number in the corner and its subheading at the top. Draw a quick picture on pages 1 to 4 with its caption under it. Copy the glossary onto page 5 and the index onto page 6. Write the bold words darker.
+- Make the mini-book: fold 4 sheets of paper in half and staple on the fold. The front is the cover. Using only the right-hand pages, copy one part onto each page with its page number in the corner and its subheading at the top. Draw a quick picture on pages 1 to 4 with its caption under it. Copy the glossary onto page 5 and the index onto page 6. Write the bold words darker.
 - Draw the Smile Helper app page on a sheet of paper: a screen-shaped box, a menu row across the top with an icon and a word for each choice, and the welcome line under it.
 - Six sticky notes labeled subheading, bold word, caption, glossary, index, page number.
 - A toothbrush, a timer, and one or two real information books with an index.
