@@ -15,7 +15,10 @@ import { renderPages } from "./draw-pages"
 const CONTENT = join(import.meta.dir, "..", "..", "..", "content")
 /** The course's files keep one date, so drawing them again changes nothing. */
 const MADE = new Date("2026-12-24T12:00:00Z")
-const pagesOf = Schema.decodeUnknownSync(Schema.mutable(Schema.Array(PrintableSpecSchema)))
+/** A field no page knows is an error: left out quietly, it would be missing from the paper. */
+const pagesOf = Schema.decodeUnknownSync(Schema.mutable(Schema.Array(PrintableSpecSchema)), {
+	onExcessProperty: "error",
+})
 
 export interface LessonLabels {
 	readonly id: string

@@ -253,17 +253,25 @@ export function drawGrid(doc: Doc, grid: ProgramGrid, x: number, y: number, cell
 		const prims = pictureByKey(key)
 		const cx = x + (c.col + 0.5) * cell
 		const cy = y + (c.row + 0.5) * cell
-		if (prims) drawPrims(doc, prims, cx, cy, cell * 0.8)
-		else
-			doc
-				.save()
-				.circle(cx, cy, cell * 0.3)
-				.fill(MUTED)
-				.restore()
+		if (!prims) throw new Error(`there is no drawing for "${key}" on a grid`)
+		drawPrims(doc, prims, cx, cy, cell * 0.8)
 	}
 	for (const r of grid.rocks ?? []) at(r, "rock")
 	at(grid.goal, grid.goalPicture ?? "carrot")
 	at(grid.start, grid.character ?? "rabbit")
+}
+
+/** Draw what a screen shows, or stop the build: a child can't answer from an empty box, or read the word for it. */
+function mustDraw(
+	doc: Doc,
+	v: Parameters<typeof drawVisual>[1],
+	cx: number,
+	cy: number,
+	size: number,
+): void {
+	const missing = v.picture !== undefined && !pictureByKey(v.picture)
+	if (missing || !drawVisual(doc, v, cx, cy, size))
+		throw new Error(`there is no drawing for ${JSON.stringify(v)}`)
 }
 
 /** A curved "repeat" arrow centered at (cx, cy). */
@@ -409,7 +417,7 @@ export function debugPages(ctx: PageCtx, strips: DebugStrip[]): void {
 			s.steps.forEach((st, j) => {
 				const bx = x + j * (bw + gap)
 				box(doc, bx, by, bw, bw, { lw: 2, r: 8 })
-				drawVisual(doc, st, bx + bw / 2, by + bw / 2, bw * 0.78)
+				mustDraw(doc, st, bx + bw / 2, by + bw / 2, bw * 0.78)
 			})
 			const fx = x + s.steps.length * (bw + gap) + 16
 			dashedRect(doc, fx, by, bw, bw, ACCENT, 8)
@@ -442,7 +450,9 @@ export function robotPages(ctx: PageCtx, sorts: RobotSort[]): void {
 		const colW = CONTENT_W / 2
 		s.groups.forEach((g, i) => {
 			const x = MARGIN + i * colW
-			const head = drawVisual(doc, { ...g, text: undefined }, x + colW / 2, CONTENT_TOP + 44, 76)
+			const head = visualWord({ ...g, text: undefined }) !== ""
+			if (head) mustDraw(doc, { ...g, text: undefined }, x + colW / 2, CONTENT_TOP + 44, 76)
+			else if (!g.text) throw new Error("a sorting group has no picture and no name")
 			if (g.text)
 				label(doc, g.text, x + 8, CONTENT_TOP + (head ? 92 : 30), 28, {
 					width: colW - 16,
@@ -483,7 +493,7 @@ export function robotPages(ctx: PageCtx, sorts: RobotSort[]): void {
 		items.forEach((it, i) => {
 			const cx = MARGIN + ((i % cols) + 0.5) * cw
 			const cy = top + (Math.floor(i / cols) + 0.5) * ch
-			drawVisual(cards, it, cx, cy, Math.min(cw, ch) * 0.7)
+			mustDraw(cards, it, cx, cy, Math.min(cw, ch) * 0.7)
 		})
 	}
 }
@@ -519,7 +529,8 @@ export function nextWordPages(ctx: PageCtx, cards: NextWordCard[]): void {
 			opts.forEach((o, j) => {
 				const cx = MARGIN + (j + 0.5) * slot
 				const cy = y0 + half - size / 2 - 70
-				if (o.picture && drawVisual(doc, { ...o, text: undefined }, cx, cy, size)) {
+				if (o.picture) {
+					mustDraw(doc, { ...o, text: undefined }, cx, cy, size)
 					label(doc, o.text ?? pictureWord(o.picture), cx - slot / 2, y0 + half - 58, 24, {
 						width: slot,
 						align: "center",

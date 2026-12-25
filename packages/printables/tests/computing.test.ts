@@ -298,6 +298,39 @@ describe("computing screens on paper", () => {
 		},
 	)
 
+	test("a picture there is no drawing for stops the build, not an empty box or its word", () => {
+		const missing = { picture: "no-such-picture-key" }
+		const ctx = (): PageCtx => ({ doc: createDoc("m"), level: "k2", seed: "s", label: "K2" })
+		const steps = [{ arrow: "up" }, missing] as never
+		expect(() => debugPages(ctx(), [{ steps, wrong: 0, lessonId: "a" }])).toThrow("no drawing")
+		const groups = [{ picture: "apple" }, { text: "Other" }]
+		const items = [{ ...missing, group: 0 }]
+		expect(() => robotPages(ctx(), [{ groups, items, lessonId: "a" }])).toThrow("no drawing")
+		const options = [{ picture: "apple" }, missing]
+		expect(() =>
+			nextWordPages(ctx(), [{ words: "I ate an", options, answer: 0, lessonId: "a" }]),
+		).toThrow("no drawing")
+		expect(() =>
+			programPages(ctx(), [
+				{
+					grid: grid({ character: "no-such-picture-key" }),
+					loops: false,
+					steps: [],
+					lessonId: "a",
+				},
+			]),
+		).toThrow("no drawing")
+	})
+
+	test("the real course: each lesson's computing screens have their drawings, not only the ones sampled", () => {
+		for (const lv of loadCourse().levels) {
+			const ctx: PageCtx = { doc: createDoc(lv.id), level: lv.id, seed: "s", label: lv.id }
+			for (const unit of lv.units)
+				for (const l of unit.lessons)
+					computingPages(ctx, computingPractice({ ...lv, units: [{ ...unit, lessons: [l] }] }))
+		}
+	}, 30_000)
+
 	test("the real course: K1 to K3 each get computing pages, sampling the new screens", () => {
 		for (const lv of loadCourse().levels.filter((l) => !l.id.startsWith("g"))) {
 			const p = computingPractice(lv)
