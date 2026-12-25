@@ -96,7 +96,7 @@ A paraphrase that swaps two words ("Sawdust worked so well because it holds air"
 
 ## Day 2: Practice
 
-Your child works on the worksheet, then starts their own short project. Sit beside them for any online search.
+Items 1 to 7 are one sitting. Item 8 is your child's own short project: give it two or three more days, and sit beside them for any online search.
 
 1. Put these searches in order from least to most precise: (a) icehouse sawdust insulation (b) ice (c) how ice was stored long ago.
 2. Give two reasons Source B is credible and one question you would still ask about it.
@@ -148,7 +148,7 @@ Your child writes their own research question at the top. Under it, three subque
 
 ## Common mistakes and fixes
 
-- **Taking the first search result.** Ask "Who made it? Is there a better source a few results down?"
+- **Taking the first search result, or the AI summary above it.** Ask "Who made it? Is there a better source a few results down?"
 - **Credible means agrees with me.** Source C fits a story some children like. Ask "Does it match the sources you trust most?"
 - **Citing words but not ideas.** A paraphrased conclusion still needs the author's name. Ask "Whose idea is this?"
 - **Patchwriting.** Have your child close the source and say it aloud before writing.

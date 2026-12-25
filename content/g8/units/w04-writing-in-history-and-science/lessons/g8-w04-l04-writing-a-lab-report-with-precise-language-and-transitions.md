@@ -99,7 +99,7 @@ Scientists need a way to measure turbidity, not just describe it. People who stu
 
 ## Day 2: Practice
 
-Your child works on the worksheet with their data table and the background text beside them. Items 6 to 8 use a different procedure.
+Your child works on the worksheet with their data table and the background text beside them. Items 6 and 7 use a different experiment. Item 8 is the full lab report, which can take a second sitting.
 
 1. Replace each vague phrase with a precise one: (a) put stuff in the bottle (b) the water was kind of dirty (c) it worked better the second time.
 2. Write a sentence that uses "sediment" and "suspended particles" correctly.
