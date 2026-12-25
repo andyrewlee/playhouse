@@ -119,6 +119,7 @@ export const styles = stylex.create({
 	},
 	term: { fontWeight: 700 },
 	meaning: { margin: 0 },
+	printNote: { marginBlockEnd: 8 },
 	files: {
 		listStyle: "none",
 		padding: 0,
@@ -344,7 +345,7 @@ export const manipulativeLabel = (id: string) => (/[\s]/.test(id) ? id : fileLab
  * cut-outs, and those printed on both sides would be cut up with their back.
  */
 export const PrintNote = <M>(h: Html.H<M>) =>
-	sx(h.p, undefined, ps.small, ps.muted)
+	sx(h.p, undefined, ps.small, ps.muted, styles.printNote)
 		.key("print-note")
 		.children("Print at full size (100%), and on one side if you will cut it.")
 
