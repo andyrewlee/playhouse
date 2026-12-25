@@ -105,7 +105,7 @@
       "id": "k1-exit-l7",
       "prompt": "You need: big paper; crayons. One try: 3 shapes to copy, 1 drawing to tell about and 1 signature. Game: Picture and signature. 1. Draw a line going down. Say: \"Here's my rain. Can you make rain next to it?\" 2. Draw a line going across. Say: \"Here's my road. Can you make a road?\" 3. Draw a circle. Say: \"Here's my ball. Can you make a ball?\" 4. Say: \"Now draw anything you like, and tell me about it.\" 5. Say: \"Artists sign their pictures. Can you put your name on it, your way?\" Then: \"What does it say?\"",
       "lookFor": "On their own: (a) a mostly vertical line, a mostly horizontal line and a closed circle, after your model. The cross is not checked: it usually comes around age 4. (b) tells you at least one thing about their drawing. (c) makes marks and says they are their name. Any marks count; they are never asked to copy or correct them. A little help: after a finger trace on stroke-cards, after a choice question, or by pointing to or acting out what they drew. Not yet: the line, circle or name marks aren't there yet, even with help. Keep the page in their folder either way.",
-      "ifNotYet": "Draw big: chalk on the ground, water on a wall, a finger in salt. Lines come first and circles after. No name writing yet; Pre-K 4 begins that.",
+      "ifNotYet": "Draw big: chalk on the ground, water on a wall, a finger in a tray of sugar. Lines come first and circles after. No name writing yet; Pre-K 4 begins that.",
       "milestone": "Draws vertical and horizontal lines and a closed circle from a model; tells about their drawings; makes their own marks for their name.",
       "standards": [
         "L.K.1.a",
@@ -321,7 +321,7 @@
     {
       "id": "k1-exit-x5",
       "prompt": "You need: shape cards or paper shapes: 5 circles and 2 squares, mixed; 2 sheets of paper for houses; a ball. One try: 1 sort of 7, 2 names and 1 \"which has more?\" Game: Shape houses. 1. Say: \"Circles live in this house, squares in that one. Can you put them home?\" 2. Point to one of each. Say: \"What shape is this one?\" (Circle. Square.) 3. Say: \"Which house has more?\" (The circle house!) 4. Just for talk, hold up the ball and a circle. Say: \"Which one is flat, and which one rolls?\" (Any answer is fine: Pre-K 4 teaches flat and solid.)",
-      "lookFor": "On their own: all 7 sorted, both shapes named, and picks the circle house. The ball question isn't scored. A little help: after you start each house with one card, touch the corners, or spread the groups out.",
+      "lookFor": "On their own: all 7 sorted, both shapes named, and picks the circle house. The ball question isn't scored. A little help: after you start each house with one card, touch the corners, or spread the groups out, or points to each shape you name instead of saying it.",
       "ifNotYet": "Not yet looks like: one mixed pile, shapes mixed up, or picks a house at random. Next, sort only circles and squares, by touching the corners, before you add counting.",
       "milestone": "Names shapes, sorts them into two groups, and tells which group has more.",
       "skills": [
@@ -339,7 +339,7 @@
     {
       "id": "k1-exit-x6",
       "prompt": "You need: 3 crackers; 6 grape pieces (cut each grape lengthwise into quarters); a plate. One try: 1 pattern to go on with, 1 \"more or fewer?\" and 1 \"how many?\" Game: Snack train. 1. Make cracker, grape, cracker, grape. Say: \"What comes next? And next?\" (Your child adds a cracker and a grape piece.) 2. Put 2 grape pieces on the plate, then add one while your child watches. Say: \"One more piece comes. More or fewer now?\" (More!) 3. Say: \"How many now?\" (Three!)",
-      "lookFor": "On their own: adds the next 2 right, says more, and says three. A little help: after you chant the pattern with your child, or after you add the grape piece again slowly.",
+      "lookFor": "On their own: adds the next 2 right, says more, and says three or holds up three fingers. A little help: after you chant the pattern with your child, or after you add the grape piece again slowly.",
       "ifNotYet": "Not yet looks like: a random row, or guesses more or fewer. Next, chant a two-snack pattern together before you build it, and compare two very different plates.",
       "milestone": "Extends an AB snack pattern, then says what happens when one more joins.",
       "skills": [
@@ -377,7 +377,7 @@
     {
       "id": "k1-exit-x8",
       "prompt": "You need: big paper; crayons; a pen for you. One try: 1 drawing with telling, 1 reading back and 1 count. Game: My page. Don't draw on your child's paper. 1. Say: \"Draw something we did this week. Tell me about it and I'll write your words.\" Write their exact words under the picture. 2. A little later, say: \"Can you read me your page?\" (They \"read\" it from the picture.) 3. Say: \"How many people did you draw?\" Ask about any things you see, and let your child touch and count them.",
-      "lookFor": "On their own: tells at least one thing, \"reads\" it back about the same way, and counts what your child drew. A little help: after a choice question, or after you point to the picture, or slow their hand.",
+      "lookFor": "On their own: tells at least one thing, \"reads\" it back about the same way, and counts what your child drew. A little help: after a choice question, or by pointing or acting it out, or after you point to the picture or slow their hand.",
       "ifNotYet": "Not yet looks like: no telling, no reading back, or skips when counting. Keep the page in your child's folder either way. Next, draw side by side and talk about your own picture first. Then ask about theirs.",
       "milestone": "Draws about something they did, tells about it, \"reads\" it back to you, and counts the things they drew.",
       "skills": [
@@ -396,8 +396,8 @@
     {
       "id": "k1-exit-x9",
       "prompt": "You need: a paper square, a paper triangle for a roof and a small paper circle for a sun. One try: 1 picture to build, 1 \"where?\" and 1 placement. Game: Build a house. 1. Say: \"Can you make a house with these shapes?\" (Your child puts the triangle on top of the square.) 2. Say: \"Where did the triangle go?\" (On top!) 3. Say: \"Put the sun next to the house.\"",
-      "lookFor": "On their own: builds the house, says on top (or above), and puts the sun next to it. A little help: after you draw a house for them to look at, or after you model one placement.",
-      "ifNotYet": "Not yet looks like: the shapes stay apart, or no position word, even with a model. Next, build it once together, saying \"on top\" and \"next to\" as you go, then let your child copy it.",
+      "lookFor": "On their own: builds the house, says on top (or above), and puts the sun next to it. A little help: after you draw a house for them to look at, or after you model one placement, or everything in the right place but no word said.",
+      "ifNotYet": "Not yet looks like: the shapes stay apart, or the sun goes anywhere, even with a model. Next, build it once together, saying \"on top\" and \"next to\" as you go, then let your child copy it.",
       "milestone": "Puts shapes together to make a picture and tells where the parts go with position words.",
       "skills": [
         "geo-compose-shapes",
@@ -413,7 +413,7 @@
     {
       "id": "k1-exit-x10",
       "prompt": "You need: 4 pieces of fruit and 2 toys (or pictures of them); 2 baskets; a toy robot, or a box with eyes. One try: 1 sort of 6, 2 counts and 1 \"which has more?\" Game: Robot learns to tidy. The robot learns from the examples your child shows it. 1. Say: \"Robot is learning to tidy. Show Robot: fruit here, toys there.\" (Your child sorts all 6.) 2. Say: \"How many fruits?\" (Four.) \"How many toys?\" (Two.) 3. Say: \"Which basket has more?\" (The fruit basket!)",
-      "lookFor": "On their own: sorts all 6, counts both, and says the fruit basket has more. A little help: after you place one of each, or touch the first one with your child.",
+      "lookFor": "On their own: sorts all 6, counts both, and says or shows that the fruit basket has more. A little help: after you place one of each, or touch the first one with your child.",
       "ifNotYet": "Not yet looks like: one mixed pile, or picks at random. Next, sort with real things at tidy-up time, one rule at a time, and let your child put the first one down.",
       "milestone": "Shows a toy robot how to sort, counts each group, and tells which has more.",
       "skills": [

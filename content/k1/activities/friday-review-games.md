@@ -37,7 +37,7 @@ How your child's answer moves a skill:
 ## How to run a review session (10 to 15 minutes)
 
 1. **Warm up (1 to 2 min).** The unit's movement game and the 10-second feelings check-in with the 4 faces (see Daily routines in the level guide).
-2. **Items due today (most of the session).** Look at your due list. Pick the items due today, **most overdue first**, and play the game the review map below names for each. Two or three games of 3 to 5 minutes fill a session. On a review day, this is most of the sitting.
+2. **Items due today (most of the session).** Look at your due list. Pick the items due today, **most overdue first**, and play the game the review map below names for each. Two or three games of 3 to 5 minutes fill a session. On a review day, this is most of the sitting. If your child falls a lot, play every "run" and "jump" at a walk, and tape down any card that lies on the floor.
 3. **At most 1 new thing.** Usually it is this week's lesson, which is due again on day 4 or 5 (the 3-day step). Use the unit file's review-session pick for it. Never add more than one new item to a session.
 4. **Wiggle break (1 min)** if the session runs past 10 minutes: ten jumps, a run to the door and back, or the movement game.
 5. **End on a success.** If a game goes badly, switch to something your child can do and finish there. Leave the materials out; if they keep playing, that's the best review there is.
@@ -370,13 +370,13 @@ Each game says which lessons it reviews. Many games have a version for each less
 **Materials:** numeral cards for the lesson on your due list, dot cards, the number-road game.
 
 **How to play:**
-1. Numerals versions: spread the numeral cards on the floor. Show a dot card. Your child jumps onto the numeral that matches.
-2. Then call a numeral. Your child runs and stands on it.
+1. Numerals versions: tape the numeral cards flat to the floor, a big step apart. Show a dot card. Your child jumps to the numeral that matches and lands beside it.
+2. Then call a numeral. Your child goes and stands by it.
 3. Number Road version: play one game of Number Road on this unit's themed board (see the unit file). Your child says the number on each square as they move. From week 22, use the harder road once the plain one goes well.
 4. Count and Show version: mix both. Show a numeral and your child claps that many, then show dots and they find the numeral.
 
 **What to say:**
-- **Say: "This card has 4 dots. Jump on the 4!"**
+- **Say: "This card has 4 dots. Jump to the 4!"**
 - **Say: "What number did you land on?"**
 - **Say: "You found the 5 and you knew it right away."**
 

@@ -336,7 +336,7 @@ The rows above check one benchmark at a time. The mixed review checks that your 
 4. Just for talk, hold up the ball and a circle card. **Say: "Which one is flat, and which one rolls?"** Any answer is fine: Pre-K 4 teaches flat and solid.
 
 - **On their own:** all 7 sorted, both shapes named, and picks the circle house. The ball question isn't scored.
-- **A little help:** after you start each house with one card, touch the corners, or spread the groups out.
+- **A little help:** after you start each house with one card, touch the corners, or spread the groups out, or points to each shape you name instead of saying it.
 - **Not yet:** one mixed pile, shapes mixed up, or picks a house at random.
 - **Formats:** hands-on, app (shape sort), everyday (sorts round and square crackers).
 
@@ -352,7 +352,7 @@ The rows above check one benchmark at a time. The mixed review checks that your 
 2. Put 2 grape pieces on a plate. **Say: "One more piece comes. More or fewer now?"** *More!*
 3. **Say: "How many now?"** *Three!*
 
-- **On their own:** adds the next 2 right, says more, and says three.
+- **On their own:** adds the next 2 right, says more, and says three or holds up three fingers.
 - **A little help:** after you chant the pattern with your child, or after you add the grape piece again slowly.
 - **Not yet:** a random row, or guesses more or fewer.
 - **Formats:** hands-on, everyday (lines up snacks in a pattern).
@@ -387,7 +387,7 @@ The rows above check one benchmark at a time. The mixed review checks that your 
 3. **Say: "How many people (or things) did you draw?"**
 
 - **On their own:** tells at least one thing, "reads" it back about the same way, and counts what they drew.
-- **A little help:** after a choice question, or after you point to the picture, or slow your child's hand.
+- **A little help:** after a choice question, or by pointing or acting it out, or after you point to the picture or slow your child's hand.
 - **Not yet:** no telling, no reading back, or skips when counting. Keep the page in your child's folder either way.
 - **Formats:** hands-on, everyday ("reads" their drawings to family).
 
@@ -404,8 +404,8 @@ The rows above check one benchmark at a time. The mixed review checks that your 
 3. **Say: "Put the sun next to the house."**
 
 - **On their own:** builds the house, says on top (or above), and puts the sun next to it.
-- **A little help:** after you draw a house for them to look at, or after you model one placement.
-- **Not yet:** the shapes stay apart, or no position word, even with a model.
+- **A little help:** after you draw a house for them to look at, or after you model one placement, or everything in the right place but no word said.
+- **Not yet:** the shapes stay apart, or the sun goes anywhere, even with a model.
 - **Formats:** hands-on, app (shape pictures), everyday (builds with blocks and tells you where things go).
 
 ## X10. Teach Robot to Sort, Then Count (sitting 3)
@@ -420,7 +420,7 @@ The rows above check one benchmark at a time. The mixed review checks that your 
 2. **Say: "How many fruits? How many toys?"**
 3. **Say: "Which basket has more?"**
 
-- **On their own:** sorts all 6, counts both, and says the fruit basket has more.
+- **On their own:** sorts all 6, counts both, and says or shows that the fruit basket has more.
 - **A little help:** after you place one of each, or touch the first one with your child.
 - **Not yet:** one mixed pile, or picks at random.
 - **Formats:** hands-on, app (teach-robot screens), everyday (sorts the shopping).
