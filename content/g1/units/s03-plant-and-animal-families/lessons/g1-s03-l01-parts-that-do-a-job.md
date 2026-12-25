@@ -23,6 +23,7 @@ About 6 minutes.
 - Three "beaks": a spoon, a clothespin or tweezers, and a drinking straw.
 - Three "foods": dry rice spread on a plate; 10 raisins or dried beans, each pushed halfway into the folds of a crumpled towel; and a narrow glass with a little clean water at the bottom.
 - An empty cup for each player, and a clock that counts seconds.
+- For the game: a second spoon and clothespin, so that each player has both, and a coin.
 - A plant to look at closely, indoors or out, such as a weed with its roots.
 - **Safety:** if you use food, wash hands and beaks first, and let your child use only their own straw. The straw may push or scoop the rice and raisins, but nobody sucks them up: they can choke. Keep beans and raisins away from children under four.
 

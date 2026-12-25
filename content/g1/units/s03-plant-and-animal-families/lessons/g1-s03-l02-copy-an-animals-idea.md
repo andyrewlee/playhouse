@@ -22,7 +22,7 @@ About 6 minutes.
 
 - 8 strips of plain paper about as long and wide as your hand. Paper cut from a brown bag works best.
 - Wax crayons (a light color shows drops well), or a white candle, unlit.
-- A cup of water and a spoon.
+- A cup of water and a spoon, and a bowl of water for Day 2.
 - 2 paper towels, a tray or baking sheet, and tape.
 - A book to prop one end of the tray on.
 - A bird's feather if you can find one to look at. Look, and wash hands after touching it.

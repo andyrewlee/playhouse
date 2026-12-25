@@ -21,7 +21,7 @@ At one lesson a week, with three short days each, plan on four weeks, plus a few
 
 ## Materials for the unit
 
-- A spoon, a clothespin or tweezers, and drinking straws
+- 2 spoons, 2 clothespins (or tweezers), and drinking straws
 - Rice, raisins and a handful of dried pinto beans (keep small foods away from children under four)
 - Plain paper or a brown paper bag, wax crayons, paper towels and a tray
 - 6 small containers with lids, coins and paper clips

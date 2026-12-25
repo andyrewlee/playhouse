@@ -100,7 +100,7 @@
       {
         "type": "choose",
         "say": "Two leaves grew on the same tree. What is most likely true?",
-        "options": [{ "text": "They have a like shape, but not the same size." }, { "text": "They are exactly the same." }, { "text": "One is a pine needle and one is a tulip leaf." }],
+        "options": [{ "text": "Their shapes are alike, but one may be bigger." }, { "text": "They are exactly the same." }, { "text": "One is a pine needle and one is a tulip leaf." }],
         "answer": 0,
         "hints": ["Think of the big thing, the shape, and a small thing, the size.", "Things from one tree are alike, but not copies."]
       },
