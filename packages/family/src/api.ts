@@ -36,10 +36,13 @@ export const dropClaims = (headers: Headers): void => {
 		if (name.toLowerCase().startsWith(CLAIM_PREFIX)) headers.delete(name)
 }
 
-/** An email as it is kept: one spelling for each address. */
+/**
+ * An email as it is kept: one spelling for each address. Plain letters only, because it travels in a
+ * header, which may keep another alphabet's letters as different ones: two people as one.
+ */
 export const Email = Schema.String.check(
 	Schema.isMaxLength(254),
-	Schema.isPattern(/^[^\s@<>"',;:\\()[\]]+@[a-z0-9](?:[a-z0-9.-]*[a-z0-9])?\.[a-z]{2,}$/u),
+	Schema.isPattern(/^[a-z0-9.!#$%&*+/=?^_`{|}~-]+@[a-z0-9](?:[a-z0-9.-]*[a-z0-9])?\.[a-z]{2,}$/u),
 )
 export const emailOf = (value: unknown): string | undefined => {
 	if (typeof value !== "string") return undefined

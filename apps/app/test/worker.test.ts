@@ -353,11 +353,14 @@ describe("signing in", () => {
 		expect((await post({ email: "ada@example.com" }, "https://elsewhere.example")).status).toBe(403)
 		expect((await post({ email: "ada" })).status).toBe(400)
 		expect((await post({ email: 'a"><script>@x.com' })).status).toBe(400)
+		// its first letter is a plain "a" to whatever keeps only half of it
+		expect((await post({ email: "\u0161da@example.com" })).status).toBe(400)
+		expect((await post({ email: "ad\u0000a@example.com" })).status).toBe(400)
 		expect(sent).toHaveLength(0)
 		expect((await start(false).post({ email: "ada@example.com" })).status).toBe(503)
 	})
 
-	test("codes are six digits", () => {
-		for (let i = 0; i < 200; i++) expect(newCode()).toMatch(/^\d{6}$/)
+	test("codes are too long to guess: eight digits", () => {
+		for (let i = 0; i < 200; i++) expect(newCode()).toMatch(/^\d{8}$/)
 	})
 })

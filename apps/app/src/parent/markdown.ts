@@ -12,6 +12,8 @@
 /** A link's address if it is safe to follow, else null (javascript:, data:, //host and any other scheme). */
 export function safeHref(href: string): string | null {
 	const h = href.trim()
+	// a browser drops these from an address, so what follows them could be a scheme after all
+	if (/[\u0000-\u001f\u007f]/u.test(h)) return null
 	if (/^(https?:|mailto:)/i.test(h)) return h
 	if (/^[a-z][a-z0-9+.-]*:/i.test(h)) return null
 	if (h.startsWith("//")) return null

@@ -1,5 +1,5 @@
 import { describe, expect, test } from "bun:test"
-import { inlineTokens, parseBlocks } from "./markdown"
+import { inlineTokens, parseBlocks, safeHref } from "./markdown"
 
 describe("a verse keeps its lines", () => {
 	test("in a paragraph, with or without two spaces at the end", () => {
@@ -42,4 +42,14 @@ describe("blanks to write on", () => {
 			" next",
 		])
 	})
+})
+
+test("a link never leads to a script, however its scheme is written", () => {
+	const letters = ["javascript:alert(1)", "JavaScript:alert(1)", "data:text/html,x", "vbscript:x"]
+	const hidden = ["\u0001javascript:alert(1)", "java\tscript:alert(1)", "java\nscript:alert(1)"]
+	for (const href of [...letters, ...hidden, " javascript:alert(1)", "//elsewhere.example"])
+		expect(safeHref(href)).toBeNull()
+	expect(inlineTokens("[Play](\u0001javascript:x)")).toMatchObject([{ kind: "link", href: null }])
+	for (const href of ["https://a.example/b", "mailto:a@b.example", "#/today", "a/b"])
+		expect(safeHref(href)).toBe(href)
 })

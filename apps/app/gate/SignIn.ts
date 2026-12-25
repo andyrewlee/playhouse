@@ -36,13 +36,16 @@ const pathAfter = (asked: string | null): string => {
 	}
 }
 
-/** Six digits, each as likely as any other. */
+/**
+ * Eight digits, each as likely as any other. A stranger may have five sent to an address in an hour and
+ * try each five times: with six digits, a year of that opens one account in five.
+ */
 export const newCode = (): string => {
-	const limit = 4_294_000_000
+	const limit = 4_200_000_000
 	let drawn: number
 	do drawn = crypto.getRandomValues(new Uint32Array(1))[0]!
 	while (drawn >= limit)
-	return String(drawn % 1_000_000).padStart(6, "0")
+	return String(drawn % 100_000_000).padStart(8, "0")
 }
 
 const digestOf = async (email: string, code: string, secret: string) => {
@@ -85,12 +88,12 @@ const askCode = (then: string, email: string, status = 200, words?: string) =>
 		status,
 		"Enter your code",
 		`<h1>Enter your code</h1>
-<p>We sent a six-digit code to <strong>${escape(email)}</strong>. It works for ten minutes.</p>
+<p>We sent an eight-digit code to <strong>${escape(email)}</strong>. It works for ten minutes.</p>
 ${problem(words)}
 ${form(
 	then,
 	`<input type="hidden" name="email" value="${escape(email)}">
-<label class="field">Code<input name="code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9 ]{6,9}" required autofocus></label>
+<label class="field">Code<input name="code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9 ]{8,11}" required autofocus></label>
 <div class="row"><button class="main">Sign in</button></div>`,
 )}
 <p>No email? Look in your spam folder, or <a href="${SIGN_IN_PATH}?then=${escape(encodeURIComponent(then))}">start again</a> with a new code or another address.</p>`,
