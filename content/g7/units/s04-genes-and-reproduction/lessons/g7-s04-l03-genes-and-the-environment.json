@@ -61,62 +61,85 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "Genes say what is possible. The place helps decide what happens.", "show": [{ "text": "same genes, two places" }, { "text": "two kinds, same place" }] },
       {
         "type": "choose",
-        "say": "Which two cups show what light does?",
-        "options": [
-          { "text": "Radish in light, lentil in the dark" },
-          { "text": "Radish in light, radish in the dark" },
-          { "text": "Radish in light, lentil in light" }
-        ],
-        "answer": 1,
-        "hints": ["Only one thing should be different.", "Keep the kind of seed the same."]
+        "say": "You want to know what soil does to corn. Which pair of plants should you compare?",
+        "options": [{"text": "Kind A in rich soil and kind B in poor soil"}, {"text": "Kind A and kind B in the same rich soil"}, {"text": "Kind A in rich soil and kind A in poor soil"}, {"text": "Two plants of kind A in the same rich soil"}],
+        "answer": 2,
+        "hints": [
+          "What must be the same in both?",
+          "What must be the only difference?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Seedlings from the dark closet are long and pale. What happens when they get light?",
-        "options": [
-          { "text": "Their genes change to green genes" },
-          { "text": "Nothing. They're a pale kind" },
-          { "text": "They start to turn green, because they always had the genes for it" }
-        ],
-        "answer": 2,
-        "hints": ["Did the closet change what's in their cells' instructions?", "They could make green all along. What was missing?"]
+        "say": "Kind A grows to 240 cm in rich soil and 150 cm in poor soil. Kind B grows to 160 cm and 130 cm. Which kind is changed more by the soil?",
+        "options": [{"text": "A, by 90 cm"}, {"text": "A, by 80 cm"}, {"text": "B, by 30 cm"}, {"text": "Both the same"}],
+        "answer": 0,
+        "hints": [
+          "For one kind, how far apart are its two heights?",
+          "Are you comparing two soils, or two kinds?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A seed seller says, \"Kind A is 80 cm taller than kind B.\" In poor soil it is only 20 cm taller. What is the fair way to put it?",
+        "options": [{"text": "The seller is lying."}, {"text": "Kind A has better genes everywhere, by 80 cm."}, {"text": "Soil doesn't matter for kind A."}, {"text": "How much taller A grows depends on the soil."}],
+        "answer": 3,
+        "hints": [
+          "In which soil is 80 right?",
+          "Can you give one number that is true in every field?"
+        ]
       },
       {
         "type": "sort",
-        "say": "What was kept the same in each test?",
-        "bins": [{ "text": "Genes the same" }, { "text": "Place the same" }],
+        "say": "What was kept the same?",
+        "bins": [{"text": "The genes"}, {"text": "The place"}],
         "items": [
-          { "text": "cuttings of one plant in three gardens", "bin": 0 },
-          { "text": "five breeds of hen in one yard", "bin": 1 },
-          { "text": "identical twins in two towns", "bin": 0 },
-          { "text": "two kinds of corn in one field", "bin": 1 }
+          {"text": "Cuttings of one bush in three gardens", "bin": 0},
+          {"text": "Identical twins who grew up in two towns", "bin": 0},
+          {"text": "Six breeds of hen in one yard", "bin": 1},
+          {"text": "Radish and lentil seeds in one dark closet", "bin": 1}
         ],
-        "hints": ["Cuttings and identical twins are copies.", "Different breeds or kinds have different genes."]
+        "hints": [
+          "Are they copies of one another?",
+          "Do they share a home, food and light?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why is a Siamese cat's tail darker than its back?",
-        "options": [
-          { "text": "The tail is cooler, so the pigment protein works there" },
-          { "text": "The tail has different genes" },
-          { "text": "The tail gets dirty" }
-        ],
+        "say": "A shaved patch on a Siamese cat grows back white under a warm jacket. What does this show?",
+        "options": [{"text": "The jacket changed the cat's genes."}, {"text": "The same genes gave a different color where the skin was warmer."}, {"text": "The cat was getting old."}, {"text": "White dye came off the jacket."}],
+        "answer": 1,
+        "hints": [
+          "Where on the cat does the fur usually grow dark?",
+          "What did the jacket change?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Seedlings from a closet are pale. After three days in the window they are green, but still long and thin. What does the green prove?",
+        "options": [{"text": "That they had genes for making green all along"}, {"text": "That light gave them new genes"}, {"text": "That the closet had harmed their genes"}, {"text": "That green comes from the water"}],
         "answer": 0,
-        "hints": ["Every cell in the cat has the same genes.", "Which parts of a cat lose the most heat?"]
+        "hints": [
+          "Did anything add instructions to their cells?",
+          "What had been missing in the closet?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Corn A is 240 cm in rich soil and 150 cm in poor soil. How much did the soil change it?",
-        "options": [{ "text": "390 cm" }, { "text": "150 cm" }, { "text": "90 cm" }],
+        "say": "A country's adults became 10 cm taller, on average, in 80 years. Why isn't a change in genes the likely cause?",
+        "options": [{"text": "Height has nothing to do with genes."}, {"text": "Genes never change."}, {"text": "Eighty years is only a few generations, and food and health changed a lot."}, {"text": "Ten centimeters is too little to notice."}],
         "answer": 2,
-        "hints": ["Same kind, two places. How far apart are they?", "Take 150 away from 240."]
+        "hints": [
+          "How many times could genes be passed on in 80 years?",
+          "What else changed in people's lives in that time?"
+        ]
       },
-      { "type": "done", "say": "You can untangle genes and environment with a fair test!", "offscreen": "Find two trees of the same kind with different shapes. What about the place could have done it?" }
+      {"type": "done", "say": "You can untangle genes and environment with a fair test.", "offscreen": "Find two trees of the same kind with different shapes. What about the place could have done it?"}
     ]
   }
 }

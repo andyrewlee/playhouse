@@ -61,70 +61,86 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "Some young have one parent. Some have two. Let's see what difference it makes.", "show": [{ "text": "one parent: a copy" }, { "text": "two parents: a mix" }] },
       {
-        "type": "sort",
-        "say": "Is it a copy of one parent, or a mix of two?",
-        "bins": [{ "text": "A copy" }, { "text": "A mix" }],
-        "items": [
-          { "text": "a strawberry plant from a runner", "bin": 0 },
-          { "text": "a kitten", "bin": 1 },
-          { "text": "a bacterium that splits", "bin": 0 },
-          { "text": "a chick from an egg", "bin": 1 }
-        ],
-        "hints": ["Ask how many parents gave genes.", "Runners and splitting need only one parent."]
-      },
-      {
         "type": "choose",
-        "say": "One parent is Hh and the other is Hh. H is horns. What is the chance of a young one with no horns, hh?",
-        "options": [{ "text": "0" }, { "text": "1 in 4" }, { "text": "3 in 4" }],
-        "answer": 1,
-        "hints": ["Draw the four boxes.", "How many of the four boxes have two small letters?"]
-      },
-      {
-        "type": "choose",
-        "say": "Both parents have horns, and one young zib has none. How?",
-        "options": [
-          { "text": "Each parent carried an h that didn't show" },
-          { "text": "It lost its horns" },
-          { "text": "It isn't possible" }
-        ],
-        "answer": 0,
-        "hints": ["What do the letters Hh look like on the outside?", "A small h can hide behind a capital H. What if the young one gets two?"]
-      },
-      {
-        "type": "choose",
-        "say": "A new disease hits a field where every plant is a copy of one plant. What is most likely?",
-        "options": [
-          { "text": "About half will die" },
-          { "text": "Each plant will react in its own way" },
-          { "text": "They'll all do about the same, well or badly" }
-        ],
+        "say": "H (horns) wins over h (none). One parent is Hh and the other is hh. What is the chance of a hornless young one?",
+        "options": [{"text": "0%"}, {"text": "25%"}, {"text": "50%"}, {"text": "75%"}],
         "answer": 2,
-        "hints": ["What happened to the four copies when you rolled?", "Same genes, same weak point."]
+        "hints": [
+          "What can the hh parent pass on?",
+          "How many of the four boxes have two small letters?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which test would show that blue things cause more visits to a bower?",
-        "options": [
-          { "text": "Look at one very blue bower" },
-          { "text": "Add blue things to some bowers, not others, and count the visits" },
-          { "text": "Ask which bower is prettiest" }
-        ],
+        "say": "Two green zibs have a blue one. Green wins over blue. What must be true?",
+        "options": [{"text": "One of the parents is really blue."}, {"text": "Both parents carry a g that doesn't show."}, {"text": "The young one's color changed after it was born."}, {"text": "Both parents are GG."}],
         "answer": 1,
-        "hints": ["A fair test changes one thing.", "You need something to compare with."]
+        "hints": [
+          "What two letters does a blue zib have?",
+          "Where did each of those letters come from?"
+        ]
       },
       {
-        "type": "place",
-        "say": "Match each one to what it helps with.",
-        "items": [{ "text": "nectar" }, { "text": "tasty fruit" }, { "text": "nest" }],
-        "spots": [{ "text": "keeps eggs safe" }, { "text": "brings insects with pollen" }, { "text": "gets seeds carried away" }],
-        "answer": [1, 2, 0],
-        "hints": ["Who comes for each one, and what do they carry off?", "Bees drink nectar. Birds eat fruit and drop the seeds."]
+        "type": "choose",
+        "say": "The chance of spots is 3 in 4. A pair has 8 young, and 5 of them have spots. What does that tell you?",
+        "options": [{"text": "The square was drawn wrong."}, {"text": "The next two must have spots to make it 6."}, {"text": "One parent has no gene for spots."}, {"text": "It fits. Chance gives about 6, not exactly 6."}],
+        "answer": 3,
+        "hints": [
+          "How many would you expect on average?",
+          "Does one coin flip know what the last one was?"
+        ]
       },
-      { "type": "done", "say": "You can tell copies from mixes, and work out the chances!", "offscreen": "Look inside a real flower. Find the pollen, and find the place where pollen has to land." }
+      {
+        "type": "sort",
+        "say": "Which kind of reproduction is it?",
+        "bins": [{"text": "One parent, same genes"}, {"text": "Two parents, mixed genes"}],
+        "items": [
+          {"text": "A potato grown from a piece of potato", "bin": 0},
+          {"text": "A strawberry on a runner", "bin": 0},
+          {"text": "A bacterium splitting in two", "bin": 0},
+          {"text": "A pea seed made by pollen from another plant", "bin": 1},
+          {"text": "A litter of kittens", "bin": 1}
+        ],
+        "hints": [
+          "How many parents gave genes?",
+          "Would the young all be alike, or would they differ?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A mold arrives that kills plants with a certain weak point. Which field is most likely to be all alive or all dead afterward?",
+        "options": [{"text": "A field grown from mixed seeds"}, {"text": "A field with ten kinds of strawberry"}, {"text": "A field grown from the runners of one plant"}, {"text": "A wild meadow"}],
+        "answer": 2,
+        "hints": [
+          "Where do all the plants share the same genes?",
+          "If one has the weak point, what about the others?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Bowers with more blue things get more visits. Which test shows whether blue causes the visits?",
+        "options": [{"text": "Take blue things from some bowers, leave others alone, and count visits."}, {"text": "Find the bluest bower and watch it longer."}, {"text": "Count how many blue things there are in the forest."}, {"text": "Ask which bower people like best."}],
+        "answer": 0,
+        "hints": [
+          "What could make a strong bird good at collecting and at dancing too?",
+          "How can you change only the blue?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A plant spends a lot of its sugar on nectar that it never uses. How could that raise its chance of having young?",
+        "options": [{"text": "Nectar feeds its own seeds."}, {"text": "Nectar keeps its roots wet."}, {"text": "Nectar scares away animals."}, {"text": "Nectar brings insects that carry its pollen to other flowers."}],
+        "answer": 3,
+        "hints": [
+          "Who comes for the nectar?",
+          "What sticks to them, and where do they go next?"
+        ]
+      },
+      {"type": "done", "say": "You can tell copies from mixes, and work out the chances.", "offscreen": "Look inside a real flower. Find the pollen, and find the place where pollen has to land."}
     ]
   }
 }

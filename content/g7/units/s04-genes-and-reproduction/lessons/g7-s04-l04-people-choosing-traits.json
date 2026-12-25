@@ -62,77 +62,90 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "People have been changing plants and animals for thousands of years. There's more than one way.", "show": [{ "text": "choose the parents" }, { "text": "add a gene" }, { "text": "edit a gene" }] },
       {
         "type": "order",
-        "say": "Put selective breeding in order.",
+        "say": "Put one round of selective breeding in order.",
         "items": [
-          { "text": "Look at how the plants differ" },
-          { "text": "Choose the best ones as parents" },
-          { "text": "Grow their young" },
-          { "text": "Choose again from the young" }
+          {"text": "Measure the trait in every plant."},
+          {"text": "Pick the best few as parents."},
+          {"text": "Grow their seeds."},
+          {"text": "Measure the young and pick again."}
         ],
-        "hints": ["You can't choose until you've seen some differences.", "The last step sends you round again."]
+        "hints": [
+          "What do you need to know before you can choose?",
+          "Which step sends you around again?"
+        ]
       },
       {
         "type": "sort",
         "say": "Which way of changing a trait is it?",
-        "bins": [{ "text": "Choosing parents" }, { "text": "Adding a gene" }, { "text": "Editing a gene" }],
+        "bins": [{"text": "Choosing parents"}, {"text": "Adding a gene"}, {"text": "Editing a gene"}],
         "items": [
-          { "text": "keeping seed from the sweetest melon", "bin": 0 },
-          { "text": "a virus gene put into papaya cells", "bin": 1 },
-          { "text": "one letter changed at a chosen spot", "bin": 2 },
-          { "text": "breeding the two calmest dogs", "bin": 0 }
+          {"text": "Keeping seed from the plants that lived through the frost", "bin": 0},
+          {"text": "Breeding the two calmest dogs", "bin": 0},
+          {"text": "Putting a virus gene into papaya cells", "bin": 1},
+          {"text": "Giving bacteria the human recipe for insulin", "bin": 1},
+          {"text": "Changing one letter at a chosen spot", "bin": 2}
         ],
-        "hints": ["Did anyone touch the DNA? If not, it's choosing parents.", "Did something new go in, or was something already there changed?"]
+        "hints": [
+          "Did anybody touch the DNA itself?",
+          "If they did, was something new put in, or was something there corrected?"
+        ]
       },
       {
         "type": "choose",
-        "say": "You breed only from the two sweetest plants, year after year. What is a danger?",
-        "options": [
-          { "text": "The plants will run out of sugar" },
-          { "text": "Useful variety, such as fighting off a mold, may be lost" },
-          { "text": "The genes will wear out" }
-        ],
+        "say": "Average sweetness was 8.0. After four years of choosing, it is 10.0. By how many percent did it go up?",
+        "options": [{"text": "2%"}, {"text": "25%"}, {"text": "20%"}, {"text": "125%"}],
         "answer": 1,
-        "hints": ["What happened to the other eight plants' genes?", "What did you forget to check besides sweetness?"]
+        "hints": [
+          "How much did it rise?",
+          "What fraction of the starting number is that?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which one is a criterion that can be measured?",
-        "options": [
-          { "text": "The trees look healthy" },
-          { "text": "The fruit is nice" },
-          { "text": "At least 9 of 10 trees are alive after two years" }
-        ],
+        "say": "Every plant in a field is a copy of one plant. You choose the best ten each year as parents. What will happen to the average?",
+        "options": [{"text": "It will climb quickly."}, {"text": "It will climb slowly."}, {"text": "It will drop every year."}, {"text": "It won't move much, because there is no variety to choose from."}],
+        "answer": 3,
+        "hints": [
+          "Do the best ten have different genes from the rest?",
+          "What two things does choosing need in order to work?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You bred only from the two sweetest plants. Now a mold kills nearly all of them. What probably went wrong?",
+        "options": [{"text": "Sweet plants always catch mold."}, {"text": "Choosing wore out their genes."}, {"text": "The plants that could fight the mold weren't chosen as parents."}, {"text": "The mold changed the plants' genes."}],
         "answer": 2,
-        "hints": ["Could two strangers check it and agree?", "Look for a number."]
+        "hints": [
+          "What did you check when you picked parents?",
+          "What did the plants you left out have that you never looked at?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why couldn't breeders just choose papaya trees that fought off the virus?",
-        "options": [
-          { "text": "No good papaya had strong resistance to choose" },
-          { "text": "Papayas don't have parents" },
-          { "text": "Choosing parents never works" }
-        ],
+        "say": "Which is a criterion that two strangers could check and agree on?",
+        "options": [{"text": "Nine of ten hens stay healthy through a week at 35 degrees."}, {"text": "The hens must be happy."}, {"text": "The hens should lay plenty of eggs."}, {"text": "The hens must cost very little."}],
         "answer": 0,
-        "hints": ["What does choosing need, to work at all?", "If none of the trees has the trait, there's nothing to choose."]
+        "hints": [
+          "Which words could mean different things to different people?",
+          "Which one says how many, how long and how hot?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Two pages disagree about modified food. What is the best next step?",
-        "options": [
-          { "text": "Believe the one with the nicer pictures" },
-          { "text": "Check who wrote each one and what evidence it gives" },
-          { "text": "Decide that nobody can know" }
-        ],
-        "answer": 1,
-        "hints": ["What would a detective ask first?", "Look for tests, numbers and who paid for them."]
+        "say": "A seed company's page says its corn is safe. Which source would help you most to check?",
+        "options": [{"text": "Another page from the same company"}, {"text": "An ad with a farmer's smiling face"}, {"text": "A post that says all modified food is poison"}, {"text": "A study by scientists the company doesn't pay, with its data shown"}],
+        "answer": 3,
+        "hints": [
+          "Who gains if you believe each one?",
+          "Which one lets you see how they know?"
+        ]
       },
-      { "type": "done", "say": "You can explain how people shape living things, and set a problem clearly!", "offscreen": "Find a fruit or vegetable in the kitchen. Decide what people chose for, and what its wild cousin might have been like." }
+      {"type": "done", "say": "You can explain how people shape living things, and set a problem clearly.", "offscreen": "Find a fruit or vegetable in the kitchen. Decide what people chose for, and what its wild cousin might have been like."}
     ]
   }
 }

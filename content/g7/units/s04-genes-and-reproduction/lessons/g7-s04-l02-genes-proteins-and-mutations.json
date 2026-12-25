@@ -62,74 +62,90 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "Three letters of DNA name one link in a protein chain. Change a letter, and what happens?", "show": [{ "text": "GAG = glutamic acid" }, { "text": "GAA = glutamic acid" }, { "text": "GTG = valine" }] },
       {
         "type": "order",
-        "say": "Put the steps in order, from the instructions to what you can see.",
+        "say": "Go from the instructions to the trait.",
         "items": [
-          { "text": "Letters of DNA" },
-          { "text": "A chain of amino acids" },
-          { "text": "A folded protein" },
-          { "text": "A job done in the cell" },
-          { "text": "A trait you can see" }
+          {"text": "The order of the DNA letters"},
+          {"text": "The order of the amino acids"},
+          {"text": "The folded shape of the protein"},
+          {"text": "The job the protein can do"},
+          {"text": "The trait you can see"}
         ],
-        "hints": ["Start with the instructions.", "The chain has to be built before it can fold, and fold before it can work."]
+        "hints": [
+          "Which one is the written recipe?",
+          "Does a chain fold before or after it is built?"
+        ]
       },
       {
         "type": "choose",
-        "say": "GAG changes to GAA. What happens to the protein?",
-        "options": [
-          { "text": "Nothing. Both mean the same amino acid" },
-          { "text": "It gets shorter" },
-          { "text": "All of its links change" }
-        ],
+        "say": "GAG and GAA both mean glutamic acid. GTG means valine. Which change leaves the protein exactly the same?",
+        "options": [{"text": "GAG to GTG"}, {"text": "GAG to GAA"}, {"text": "GAA to GTG"}, {"text": "Losing the first G of GAG"}],
+        "answer": 1,
+        "hints": [
+          "What does each group mean before the change, and after it?",
+          "What happens to the threes when a letter is lost?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A gene reads GTG CAT CTG. The first G is lost. How does the cell read it now?",
+        "options": [{"text": "TGC ATC TG"}, {"text": "GTG CAT CTG, with a gap"}, {"text": "TG CAT CTG"}, {"text": "GTC ATC TG"}],
         "answer": 0,
-        "hints": ["Look up both groups on the first screen.", "Two spellings, one meaning."]
-      },
-      {
-        "type": "choose",
-        "say": "Which change will probably do the most damage to the chain?",
-        "options": [
-          { "text": "Swapping one letter near the end" },
-          { "text": "Swapping one letter for another with the same meaning" },
-          { "text": "Losing one letter near the start" }
-        ],
-        "answer": 2,
-        "hints": ["Remember THE FAT CAT SAT.", "When one letter is lost, all the threes after it shift."]
+        "hints": [
+          "Write the letters in one row without spaces. Which one goes?",
+          "How many letters does the cell read at a time, starting from the left?"
+        ]
       },
       {
         "type": "sort",
-        "say": "What kind of effect is it?",
-        "bins": [{ "text": "Harmful" }, { "text": "Helpful" }, { "text": "Neutral" }],
+        "say": "What kind of effect is it, for this living thing in this place?",
+        "bins": [{"text": "Harmful"}, {"text": "Helpful"}, {"text": "Neutral"}],
         "items": [
-          { "text": "same protein as before", "bin": 2 },
-          { "text": "a protein for digesting milk stops working", "bin": 0 },
-          { "text": "a white hare is harder to see in snow", "bin": 1 },
-          { "text": "hemoglobin sticks and red cells jam", "bin": 0 }
+          {"text": "A bird's protein for red color fails, and mates ignore it.", "bin": 0},
+          {"text": "A beetle's thicker shell stops birds from cracking it.", "bin": 1},
+          {"text": "One sickle letter, in a place full of malaria", "bin": 1},
+          {"text": "One letter changes, but the amino acid is the same.", "bin": 2}
         ],
-        "hints": ["Ask what it does for the living thing, in the place where it lives.", "If nothing about the protein changes, the effect is neutral."]
+        "hints": [
+          "Does the protein change at all?",
+          "If it does, does the change make living there easier or harder?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why is the sickle letter common where there is malaria?",
-        "options": [
-          { "text": "Mosquitoes change people's DNA" },
-          { "text": "People with one copy are more likely to survive malaria and pass it on" },
-          { "text": "People there needed it, so it appeared" }
-        ],
-        "answer": 1,
-        "hints": ["The change is there before birth. So what did malaria do?", "Who was more likely to grow up and have children?"]
+        "say": "Why is the sickle letter more common where malaria is common?",
+        "options": [{"text": "Malaria changes people's DNA."}, {"text": "Hot weather makes the letter appear."}, {"text": "People with one copy more often survived malaria and passed the letter on."}, {"text": "People there needed it, so their genes made it."}],
+        "answer": 2,
+        "hints": [
+          "Is the letter there before a person catches malaria, or after?",
+          "Who was more likely to grow up and have children?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Both parents are carriers, AS. What is the chance that a child has two S copies?",
-        "options": [{ "text": "1 in 2" }, { "text": "1 in 4" }, { "text": "Certain" }],
+        "say": "Both parents are AS, usual and sickle. Their first child is SS. What is the chance that the second child is SS?",
+        "options": [{"text": "0, because it has happened already"}, {"text": "1 in 4"}, {"text": "1 in 2"}, {"text": "3 in 4"}],
         "answer": 1,
-        "hints": ["Draw the square: A and S on top, A and S on the side.", "Only one of the four boxes has S twice."]
+        "hints": [
+          "What are the four boxes for these parents?",
+          "Does the second child's deal depend on the first child's?"
+        ]
       },
-      { "type": "done", "say": "You can follow one letter all the way to a living thing!", "offscreen": "Write a three-word message. Change one letter so that it still makes sense, then drop one letter and slide the rest up." }
+      {
+        "type": "choose",
+        "say": "A flower's gene for purple pigment changes, and the protein can't fold. What will you most likely see?",
+        "options": [{"text": "Darker purple flowers, because the gene works harder"}, {"text": "No flowers at all"}, {"text": "A plant that mends the letter by itself"}, {"text": "White or pale flowers, because no pigment is made"}],
+        "answer": 3,
+        "hints": [
+          "What does shape have to do with a protein's job?",
+          "If that job isn't done, what is missing from the petals?"
+        ]
+      },
+      {"type": "done", "say": "You can follow one letter all the way to a living thing.", "offscreen": "Write a three-word message. Change one letter so that it still makes sense, then drop one letter and slide the rest up."}
     ]
   }
 }
