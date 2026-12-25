@@ -132,12 +132,12 @@
         "items": [
           {"text": "Gives reasons why", "bin": 0},
           {"text": "Has numbered steps", "bin": 1},
-          {"text": "Has one picture", "bin": 0},
-          {"text": "Has a picture for each step", "bin": 1}
+          {"text": "Says germs are too small to see", "bin": 0},
+          {"text": "Tells you to dry your hands", "bin": 1}
         ],
         "hints": [
           "One text tells why and one tells how. Which one does this card fit?",
-          "Look at the numbers 1 to 6 and the pictures beside them. Which text has those?"
+          "Look for the numbers 1 to 6. Which text has them, and which one says First, Second and Third?"
         ]
       },
       {
