@@ -103,7 +103,7 @@ There is another half to the story, though it's a smaller half. The lake had spl
 
 It isn't a perfect ending. The northern lake is a small piece of what was there before, and in dry years, when farms upstream take more, it drops again. The dam also holds back water from the south, which is still mostly desert.
 
-What should we learn from this? It would be too simple to say that people should never use rivers for farming, because millions of people depend on food and work of that kind. The mistake was to count what the water would produce in the fields and not what it was already doing in the lake. What people take can empty a sea, and what people decide can bring some of it back. But the second is slower than the first, costs more, and rarely restores everything.
+What should we learn from this? It would be too simple to say that people should never use rivers for farming, because millions of people depend on food and work of that kind. But the loss of the lake was not a surprise. Some Soviet experts had said that it would dry up, and the plan went ahead anyway. A plan like that has to be judged by what the water was already doing in the lake as well as by what it would produce in the fields. What people take can empty a sea, and what people decide can bring some of it back. But the second is slower than the first, costs more, and rarely restores everything.
 
 ## Day 2: Read and explain
 

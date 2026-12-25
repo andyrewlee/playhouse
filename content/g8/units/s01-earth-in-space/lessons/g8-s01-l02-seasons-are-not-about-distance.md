@@ -103,7 +103,7 @@ About 10 minutes.
 
 Longyearbyen is a small town on the island of Spitsbergen, far north of mainland Norway. It sits at 78 degrees north, much nearer to the North Pole than to London. In winter the sun goes down there, and it doesn't come back for months.
 
-From about the middle of November to the end of January, there is not even a glow at midday, because the sun stays more than six degrees below the horizon the whole day long. People walk to school by streetlight and moonlight, and ride bikes with lamps on them at noon.
+From about the middle of November to the end of January, there is hardly a glow at midday, because the sun stays more than six degrees below the horizon the whole day long. People walk to school by streetlight and moonlight, and ride bikes with lamps on them at noon.
 
 Then, very slowly, the southern sky begins to brighten. In the middle of February the sun climbs over the horizon again, but the town still can't see it, because Longyearbyen lies in a valley with mountains around it. The light touches the peaks first and creeps downward, day after day.
 
