@@ -28,7 +28,7 @@ About 12 minutes.
 ## Questions to ask
 
 - **Warm-up:** "What can push or pull something without touching it?" (Gravity counts too.)
-- **Ask, don't tell:** "What is the compass telling you right *there*?" "What could we change to make it stronger?" "Would you bet your allowance on that result? What would make you surer?"
+- **Ask, don't tell:** "What is the compass telling you right *there*?" "What could we change to make it stronger?" "Would you bet your dessert on that result? What would make you surer?"
 - **If your child is stuck:** Turn "I wonder" into a test with this frame: "What happens to ___ if I change ___?"
 - **When they get it right:** "How is this like gravity? How is it different?" "What could you do with a magnet that has an off switch?"
 - **Come back to it:** Next time you hear a doorbell or a speaker: "Where's the electromagnet? What is it moving?"
@@ -61,11 +61,11 @@ About 12 minutes.
 
 ### Step 4. Judge: how good was our test? (6 min)
 
-**Do:** Look at the table of clips together. Your child gives the investigation a grade from A to F and explains it.
+**Do:** Look at the table of clips together. Your child says how far they'd trust it, from 1 (could be luck) to 10 (I'd bet on it), and explains the number. You're scoring the test, not the person.
 
 **Say:** "What could have fooled us?"
 
-**Your child:** May give it an A because it worked. Ask about one thing at a time. "Was the battery as fresh at the end as at the start? Did we dip it the same way? Would three more tries change the answer?"
+**Your child:** May give it a 10 because it worked. Ask about one thing at a time. "Was the battery as fresh at the end as at the start? Did we dip it the same way? Would three more tries change the answer?"
 
 ### Step 5. Record: three new questions (7 min)
 
@@ -115,9 +115,9 @@ People have admired the colors of flowers for thousands of years without realizi
 
 **Your child:** May suggest watching bees on real flowers. "They'd smell and see them as well. How would you know it was the *field*?" With a smell, they would have gone on choosing the right flowers after the charge was off. Not proved yet: that a changed field tells the next bee to come back later. Look for "suggests" and "might".
 
-### Step 3. Connect: grade the bee test (9 min)
+### Step 3. Connect: how good was the bee test? (9 min)
 
-**Do:** Your child grades the scientists' investigation with the same questions they used for their own: What changed? What stayed the same? How many times? What else could explain it?
+**Do:** Your child scores the scientists' investigation from 1 to 10, with the same questions they used for their own: What changed? What stayed the same? How many times? What else could explain it?
 
 **Say:** "Which step would you have hated to leave out?"
 

@@ -184,7 +184,7 @@ Put the graphs out of sight. In every answer, listen for which thing changed and
 
 **You need:** the truck, cup and coins, a timer, 20 coins for each player
 
-Each round, one player calls a target time between 0.8 and 2.5 seconds. The other has one minute to set the load in the truck and the pull in the cup so that the truck crosses in that time. You get one test run and then the real one. Within 0.1 second scores 3 points, and within 0.3 scores 1. You may skip the test run to double your points. Take four turns each. The highest score wins, and the loser has to explain the winner's best setup.
+Each round, one player calls a target time between 0.8 and 2.5 seconds. The other has one minute to set the load in the truck and the pull in the cup so that the truck crosses in that time. You get one test run and then the real one. Within 0.1 second scores 3 points, and within 0.3 scores 1. You may skip the test run to double your points. Take four turns each. The highest score wins. Afterward, each of you explains why the other's best setup worked.
 
 ### Ghost Push (8 min)
 

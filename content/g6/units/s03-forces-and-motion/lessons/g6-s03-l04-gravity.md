@@ -54,7 +54,7 @@ About 8 minutes.
 
 **Say:** "The Earth pulls the heavy one harder. We can feel that. So shouldn't it win?"
 
-**Your child:** Is usually sure that heavy wins. The pairs land together or nearly so. "Think back to the truck. What else does the heavy one have more of?" Give them time. More pull, but more mass to move.
+**Your child:** Is usually sure that heavy wins. The pairs land together or nearly so. "Think back to the truck. What else does the heavy one have more of?" Give them time. More pull, but more mass to move. If they say "See, the heavy one won!" and it was only by a hair, ask what slowed the flat sheet of paper. Air slows the light one a little too.
 
 ### Step 3. Measure: how hard is the pull? (12 min)
 
@@ -171,7 +171,7 @@ Everything away except a pencil. For number 4, copy out the little table if your
 
 ## If your child is ready for more
 
-- You'd weigh about one sixth as much on the Moon. Work out what everyone in the family would weigh there, and how high they could jump.
+- You'd weigh about one sixth as much on the Moon. Work out what a big dog, a bicycle and a full backpack would weigh there, and how high you could jump.
 - Jupiter has 318 times the mass of the Earth, but at its cloud tops you'd weigh only about two and a half times as much as you do here. What else must matter? (Distance: Jupiter's cloud tops are 11 times as far from its center.)
 - Tie a rolled-up sock to a string, go outside, well away from people and windows, and swing it in a circle. What plays the part of gravity? What does the sock do when you let go?
 
