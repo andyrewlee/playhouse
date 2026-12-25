@@ -80,79 +80,107 @@
     "screens": [
       {"type": "show", "say": "Units travel with the numbers. 50 miles per hour × 3 hours = 150 miles. The hours cancel and the answer is in miles.", "show": [{"text": "50 mi/h × 3 h"}, {"text": "= 150 mi"}]},
       {
-        "type": "equation",
-        "say": "A car goes 50 miles each hour for 3 hours. How many miles does it go?",
-        "a": 50,
-        "b": 3,
-        "op": "×",
-        "options": [53, 150, 1500],
-        "answer": 150,
+        "type": "place",
+        "say": "Match each problem to the unit its answer will have.",
+        "items": [
+          {"text": "miles per hour × hours"},
+          {"text": "miles ÷ hours"},
+          {"text": "feet × feet"},
+          {"text": "dollars per pound × pounds"}
+        ],
+        "spots": [{"text": "miles per hour"}, {"text": "square feet"}, {"text": "dollars"}, {"text": "miles"}],
+        "answer": [3, 0, 1, 2],
+        "layout": "column",
         "hints": [
-          "Each hour adds 50 miles. How many hours are there?",
-          "3 groups of 50 miles. Count 50, 100, then one more 50."
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "A cyclist rides 36 miles in 3 hours at a steady speed. How many miles does the cyclist ride each hour?",
-        "a": 36,
-        "b": 3,
-        "op": "÷",
-        "options": [12, 39, 108],
-        "answer": 12,
-        "hints": [
-          "Share the 36 miles equally among the 3 hours.",
-          "What times 3 makes 36?"
+          "Write each unit as a top and a bottom. Which unit is on the top and the bottom, so that it cancels?",
+          "Miles per hour means miles ÷ hours. When you multiply by hours, what is left?"
         ]
       },
       {
         "type": "choose",
-        "say": "A worker earns 8 dollars per hour for 5 hours. What unit does the answer have?",
-        "options": [{"text": "hours"}, {"text": "dollars"}, {"text": "dollars per hour"}],
-        "answer": 1,
-        "hints": [
-          "Write it out: dollars per hour × hours. Which unit is on the top and the bottom?",
-          "The hours cancel. What unit is left?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Apples cost $1.20 per pound. What do 5 pounds of apples cost?",
-        "options": [{"text": "$6.00"}, {"text": "$6.20"}, {"text": "$4.17"}],
-        "answer": 0,
-        "hints": [
-          "Dollars per pound × pounds gives dollars. Multiply 1.20 by 5.",
-          "5 dollars and 5 groups of 20 cents. 5 × 20 cents is 100 cents, which is $1.00."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A rug is 3 feet wide and 6 feet long. What is its area?",
-        "options": [{"text": "18 feet"}, {"text": "9 square feet"}, {"text": "18 square feet"}],
+        "say": "Grandma lives 30 minutes away. The car goes 60 miles per hour. Lee works out 60 × 30 = 1,800 miles. What went wrong?",
+        "options": [
+          {"text": "He should have divided 60 by 30, which makes 2 miles."},
+          {"text": "He should have added, which makes 90 miles."},
+          {"text": "The hours in the speed don't cancel with minutes."},
+          {"text": "Nothing. Grandma lives 1,800 miles away."}
+        ],
         "answer": 2,
         "hints": [
-          "Area is length × width. What is 3 × 6?",
-          "Feet × feet makes square feet, a unit of area."
+          "What unit of time is in the speed? What unit of time is in the trip?",
+          "What part of an hour is 30 minutes? How far does the car go in that time?"
         ]
       },
       {
         "type": "choose",
-        "say": "A square yard is a square 3 feet on each side. How many square feet are in 1 square yard?",
-        "options": [{"text": "3 square feet"}, {"text": "9 square feet"}, {"text": "6 square feet"}],
+        "say": "A hose fills a pool at 8 gallons per minute. How many gallons is that per hour?",
+        "options": [
+          {"text": "8/60 gallon"},
+          {"text": "68 gallons"},
+          {"text": "80 gallons"},
+          {"text": "480 gallons"},
+          {"text": "800 gallons"}
+        ],
+        "answer": 3,
+        "hints": [
+          "In a whole hour, does more or less water come out than in 1 minute?",
+          "How many minutes are in 1 hour? Each one adds 8 gallons."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A square yard is a square 3 feet on each side. A rug covers 6 square yards. How many square feet is that?",
+        "options": [
+          {"text": "2 square feet"},
+          {"text": "9 square feet"},
+          {"text": "18 square feet"},
+          {"text": "36 square feet"},
+          {"text": "54 square feet"}
+        ],
+        "answer": 4,
+        "hints": [
+          "Picture one square yard. How many 1-foot squares are in it? Count the rows.",
+          "The rug is 6 of those. How many 1-foot squares are there in all?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these speeds in order from slowest to fastest.",
+        "items": [
+          {"text": "20 miles in 30 minutes"},
+          {"text": "50 miles per hour"},
+          {"text": "1 mile per minute"},
+          {"text": "35 miles in half an hour"}
+        ],
+        "hints": [
+          "Change every speed to miles in 1 hour. How many half hours are in an hour?",
+          "How many minutes are in an hour? So how far does something go in an hour at 1 mile a minute?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A toy train goes 5 meters every 2 seconds. How many meters is that per minute?",
+        "options": [
+          {"text": "2.5 meters"},
+          {"text": "10 meters"},
+          {"text": "150 meters"},
+          {"text": "300 meters"},
+          {"text": "600 meters"}
+        ],
+        "answer": 2,
+        "hints": [
+          "How far does it go in 1 second?",
+          "How many seconds are in a minute? Or: how many groups of 2 seconds are in a minute?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Cheese costs $8 per pound. You buy 12 ounces, and 1 pound is 16 ounces. What do you pay?",
+        "options": [{"text": "$96"}, {"text": "$6"}, {"text": "$10.67"}, {"text": "$8.75"}, {"text": "$4"}],
         "answer": 1,
         "hints": [
-          "Picture the square. How many 1-foot squares fit along each side?",
-          "3 rows of 3 squares. What is 3 × 3?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Which speed is faster: 1 mile per minute or 50 miles per hour?",
-        "options": [{"text": "1 mile per minute"}, {"text": "50 miles per hour"}],
-        "answer": 0,
-        "hints": [
-          "Change 1 mile per minute to miles per hour. How many minutes are in an hour?",
-          "1 mile each minute for 60 minutes is 60 miles per hour. Compare 60 with 50."
+          "Dollars per pound needs pounds. What part of a pound is 12 ounces?",
+          "Is 12 ounces more or less than a pound? So is the price more or less than $8?"
         ]
       },
       {

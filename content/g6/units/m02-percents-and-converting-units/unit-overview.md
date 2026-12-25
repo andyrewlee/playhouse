@@ -25,11 +25,13 @@ Everything is household or paper. Keep the hundred grids and the conversion card
 - Graph paper, or paper with 10 by 10 grids drawn on it
 - Colored pencils
 - A long strip of paper for double number lines, and a ruler with inches and centimeters
-- A tape measure or a yardstick
-- Measuring cups and a pitcher of water
-- A kitchen scale, if you have one
+- A tape measure with inches and centimeters
+- About 130 pennies and about 90 dried beans
+- A piece of string 40 inches long and a kitchen towel
+- Measuring cups, a pitcher of water and a 1-quart container or 2-liter bottle
+- Two dice
 - A stopwatch or a phone timer
-- Painter's tape or string
+- Painter's tape
 - A store flyer or receipts with prices
 - Index cards, a marker, paper and a pencil
 - A calculator for checking answers, if you have one

@@ -80,68 +80,89 @@
       {"type": "show", "say": "Percent means per 100. 37% means 37 out of every 100, which is the fraction 37/100 and the decimal 0.37.", "show": [{"text": "37%"}, {"text": "37/100"}, {"text": "0.37"}]},
       {
         "type": "choose",
-        "say": "Which is the same as 45%?",
-        "options": [{"text": "45/10"}, {"text": "45/100"}, {"text": "4.5"}],
-        "answer": 1,
+        "say": "Choose every amount that is the same as 45%.",
+        "options": [{"text": "4.5"}, {"text": "45/100"}, {"text": "0.45"}, {"text": "9/20"}, {"text": "0.045"}],
+        "answer": [1, 2, 3],
         "hints": [
-          "Percent means out of every 100. 45% is 45 out of how many?",
-          "Write 45 out of 100 as a fraction. Which option matches?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "On a grid of 100 squares, 72 squares are shaded. What percent of the grid is shaded?",
-        "options": [{"text": "72%"}, {"text": "28%"}, {"text": "0.72%"}],
-        "answer": 0,
-        "hints": [
-          "How many squares are in the whole grid? How many are shaded?",
-          "72 out of 100 is a rate per 100. Write it with the percent sign."
-        ]
-      },
-      {
-        "type": "order",
-        "say": "Put these in order from least to greatest.",
-        "items": [{"text": "3%"}, {"text": "0.1"}, {"text": "1/4"}, {"text": "50%"}, {"text": "4/5"}],
-        "hints": [
-          "Write each one as a percent. 0.1 is one tenth. How many hundredths is that?",
-          "1/4 is 25 out of 100 and 4/5 is 80 out of 100. Now compare 3%, 10%, 25%, 50% and 80%."
+          "45% is 45 out of how many? Can you write that as a fraction?",
+          "How many hundredths is each decimal? And what is 9/20 when you make it out of 100?"
         ]
       },
       {
         "type": "choose",
         "say": "A class has 25 students, and 18 of them ride the bus. What percent of the class rides the bus?",
-        "options": [{"text": "18%"}, {"text": "43%"}, {"text": "72%"}],
+        "options": [{"text": "18%"}, {"text": "43%"}, {"text": "72%"}, {"text": "36%"}, {"text": "7%"}],
         "answer": 2,
         "hints": [
-          "Percent is a rate per 100. What do you multiply 25 by to get 100?",
-          "Multiply 25 by 4 to get 100, and multiply 18 by 4 too. 18 out of 25 is how many out of 100?"
+          "The class has 25 students, not 100. How many classes of 25 make 100?",
+          "If every one of those classes had 18 bus riders, how many riders would there be out of 100?"
         ]
       },
       {
-        "type": "sort",
-        "say": "Sort each number: is it less than 50% or more than 50%?",
-        "bins": [{"text": "Less than 50%"}, {"text": "More than 50%"}],
+        "type": "order",
+        "say": "Put these in order from least to greatest.",
         "items": [
-          {"text": "3/5", "bin": 1},
-          {"text": "0.4", "bin": 0},
-          {"text": "7/20", "bin": 0},
-          {"text": "0.55", "bin": 1},
-          {"text": "9/25", "bin": 0},
-          {"text": "0.9", "bin": 1}
+          {"text": "0.5%"},
+          {"text": "3%"},
+          {"text": "0.1"},
+          {"text": "1/4"},
+          {"text": "0.4"}
         ],
         "hints": [
-          "50% is one half. Is each number more or less than one half?",
-          "Rename each one out of 100: 3/5 is 60/100, 7/20 is 35/100 and 9/25 is 36/100. Compare each with 50/100."
+          "Write each one as a percent. How many hundredths are in 0.1, and in 0.4?",
+          "0.5% has a percent sign already. Is it more or less than 1%?"
         ]
       },
       {
         "type": "choose",
-        "say": "A plant grew until it was 1.3 times as tall as it was in May. Which is the same as 1.3?",
-        "options": [{"text": "130%"}, {"text": "13%"}, {"text": "1.3%"}],
+        "say": "Quiz scores: Ana got 17 out of 20, Ben got 41 out of 50 and Cam got 21 out of 25. Who has the highest percent?",
+        "options": [{"text": "Ana"}, {"text": "Ben"}, {"text": "Cam"}, {"text": "Ana and Cam tie"}],
         "answer": 0,
         "hints": [
-          "1 whole is 100%. Is 1.3 more or less than 1 whole?",
-          "1.3 is 1 whole and 3 tenths. 1 whole is 100% and 3 tenths is 30%. Add them."
+          "Is it fair to compare 17, 41 and 21 when the quizzes have different numbers of questions?",
+          "How many points out of 100 would each score be?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Sort each amount: less than 50%, or more than 50%?",
+        "bins": [{"text": "Less than 50%"}, {"text": "More than 50%"}],
+        "items": [
+          {"text": "0.09", "bin": 0},
+          {"text": "12/25", "bin": 0},
+          {"text": "11/20", "bin": 1},
+          {"text": "0.6", "bin": 1},
+          {"text": "130 out of 300", "bin": 0},
+          {"text": "1.2", "bin": 1}
+        ],
+        "hints": [
+          "What is half of each whole? For 25, half is 12 1/2. Is the part more or less than that?",
+          "For the decimals, how many hundredths are there? Compare that with 50 hundredths."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A plant is 1.3 times as tall as it was in May. Its height now is what percent of its height in May?",
+        "options": [{"text": "1.3%"}, {"text": "13%"}, {"text": "30%"}, {"text": "103%"}, {"text": "130%"}],
+        "answer": 4,
+        "hints": [
+          "The height in May is the whole. What percent is 1 whole?",
+          "1.3 is 1 whole and 3 tenths more. What percent is each part?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Leo reads 0.08 of his book each day. He says that's 80% a day. What went wrong?",
+        "options": [
+          {"text": "He read 8 hundredths as if it were 8 tenths. It is 8%."},
+          {"text": "He should have divided. It is 0.8%."},
+          {"text": "Nothing. 0.08 is 80%."},
+          {"text": "He forgot the whole number. It is 108%."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Say 0.08 in words. Is the 8 in the tenths place or the hundredths place?",
+          "If Leo read 80% on the first day, how many days would the book last? Does 0.08 a day fit that?"
         ]
       },
       {

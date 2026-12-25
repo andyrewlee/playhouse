@@ -85,7 +85,7 @@
         "a": 80,
         "b": 10,
         "op": "÷",
-        "options": [8, 70, 800],
+        "options": [8, 10, 70, 72, 800],
         "answer": 8,
         "hints": [
           "10% means 10 out of 100, which is one tenth. What is one tenth of 80?",
@@ -93,68 +93,82 @@
         ]
       },
       {
-        "type": "equation",
-        "say": "Each tenth of the amount is 8. Take 3 of those tenths. How much is that?",
-        "a": 3,
-        "b": 8,
-        "op": "×",
-        "options": [11, 24, 38],
-        "answer": 24,
-        "hints": [
-          "You are taking 3 equal parts. How big is each part?",
-          "3 groups of 8. Count 8, 16, then one more 8."
-        ]
-      },
-      {
         "type": "choose",
-        "say": "What is 25% of 64?",
-        "options": [{"text": "25"}, {"text": "16"}, {"text": "39"}],
+        "say": "What is 35% of 80?",
+        "options": [{"text": "24"}, {"text": "28"}, {"text": "35"}, {"text": "45"}, {"text": "2.8"}],
         "answer": 1,
         "hints": [
-          "25% is a benchmark. What fraction is 25 out of 100?",
-          "25% is 1/4. Split 64 into 4 equal parts. How big is one part?"
+          "You can find 10% of 80. How many 10%s are in 35%, and what is left?",
+          "What is 30% of 80? What is half of 10% of 80? Put the two together."
         ]
       },
       {
         "type": "choose",
-        "say": "A $40 shirt is 15% off. How many dollars do you save?",
-        "options": [{"text": "$15"}, {"text": "$34"}, {"text": "$6"}],
+        "say": "A $40 shirt is 15% off. How many dollars do you pay?",
+        "options": [{"text": "$6"}, {"text": "$25"}, {"text": "$34"}, {"text": "$36"}, {"text": "$46"}],
         "answer": 2,
         "hints": [
-          "Find 10% of $40 first. Then find 5%, which is half of 10%.",
-          "10% of $40 is $4 and 5% is $2. Add them to get 15%."
+          "Is the question about what you save, or what you pay?",
+          "Find 10% of $40, then 5%. What is left of the $40 when you take both away?"
         ]
       },
       {
         "type": "number-line",
-        "say": "This line counts 0 to 60 in steps of 10% of 60. Find the missing numbers.",
+        "say": "This line goes from 0 to 60. Each jump is 10% of 60. Find the numbers at 30%, 70% and 90%.",
         "from": 0,
         "to": 60,
         "step": 6,
-        "missing": [18, 42],
-        "options": [18, 20, 40, 42],
+        "missing": [18, 42, 54],
+        "options": [18, 30, 42, 48, 54],
         "hints": [
-          "10% of 60 is 6, so each jump is 6. What comes after 12?",
-          "Start at 0 and count up by 6, touching each mark as you go. Which marks have no number?"
+          "How big is one jump of 10% of 60?",
+          "The mark for 30% is 3 jumps from 0. Where are 7 jumps and 9 jumps?"
         ]
       },
       {
         "type": "choose",
-        "say": "What is 150% of 40?",
-        "options": [{"text": "60"}, {"text": "20"}, {"text": "190"}],
-        "answer": 0,
+        "say": "Without working it out: which of these is more than 60?",
+        "options": [
+          {"text": "45% of 60"},
+          {"text": "100% of 60"},
+          {"text": "99% of 60"},
+          {"text": "0.6% of 60"},
+          {"text": "110% of 60"}
+        ],
+        "answer": 4,
         "hints": [
-          "150% is 100% and 50% more. What is 100% of 40?",
-          "100% of 40 is 40 and 50% of 40 is 20. Add them."
+          "What percent of 60 is all of it?",
+          "Which percent is bigger than the whole?"
         ]
       },
       {
         "type": "order",
         "say": "Put these amounts in order from least to greatest.",
-        "items": [{"text": "10% of 90"}, {"text": "50% of 20"}, {"text": "25% of 48"}, {"text": "200% of 7"}],
+        "items": [
+          {"text": "90% of 10"},
+          {"text": "50% of 20"},
+          {"text": "25% of 48"},
+          {"text": "200% of 7"},
+          {"text": "15% of 100"}
+        ],
         "hints": [
-          "Work out each one first. 10% of 90 is 9. What is half of 20?",
-          "25% of 48 is 12 and 200% of 7 is 14. Now order 9, 10, 12 and 14."
+          "Work out each amount. Does the biggest percent always give the biggest amount?",
+          "200% of 7 is 7 and 7 again. How does that compare with a quarter of 48?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Mia says 30% of 80 is 50. How did she probably get 50, and what is right?",
+        "options": [
+          {"text": "She divided 80 by 30. It should be 26."},
+          {"text": "She subtracted 30 from 80. It should be 24."},
+          {"text": "She found 50% by mistake. It should be 40."},
+          {"text": "She is right."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Is 50 more or less than half of 80? Is 30% more or less than half?",
+          "What is 10% of 80? What would three of those make?"
         ]
       },
       {

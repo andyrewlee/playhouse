@@ -80,45 +80,9 @@
     "screens": [
       {"type": "show", "say": "12 inches to 1 foot is a ratio. 5 feet is 5 groups of 12 inches, which is 60 inches. 30 inches is 30 ÷ 12, which is 2.5 feet.", "show": [{"text": "1 ft : 12 in"}, {"text": "5 ft = 60 in"}, {"text": "30 in = 2.5 ft"}]},
       {
-        "type": "equation",
-        "say": "How many inches are in 7 feet? Each foot is 12 inches.",
-        "a": 7,
-        "b": 12,
-        "op": "×",
-        "options": [19, 74, 84],
-        "answer": 84,
-        "hints": [
-          "Inches are smaller than feet, so you need more of them. Multiply or divide?",
-          "7 groups of 12 inches. What is 7 × 12?"
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "A rope is 15 feet long. Every 3 feet make a yard. How many yards long is the rope?",
-        "a": 15,
-        "b": 3,
-        "op": "÷",
-        "options": [5, 12, 45],
-        "answer": 5,
-        "hints": [
-          "Yards are bigger than feet, so you need fewer of them. Multiply or divide?",
-          "How many groups of 3 feet fit in 15 feet?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A board is 90 inches long. How many feet is that?",
-        "options": [{"text": "1,080 feet"}, {"text": "9 feet"}, {"text": "7.5 feet"}],
-        "answer": 2,
-        "hints": [
-          "Feet are bigger than inches, so the number of feet will be smaller. Divide 90 by what?",
-          "84 inches is 7 feet. 6 inches more is half a foot."
-        ]
-      },
-      {
         "type": "sort",
-        "say": "To change the first unit to the second unit, do you multiply or divide?",
-        "bins": [{"text": "Multiply"}, {"text": "Divide"}],
+        "say": "Will the number get bigger or smaller when you change the unit?",
+        "bins": [{"text": "Bigger number"}, {"text": "Smaller number"}],
         "items": [
           {"text": "feet to inches", "bin": 0},
           {"text": "grams to kilograms", "bin": 1},
@@ -128,37 +92,89 @@
           {"text": "inches to yards", "bin": 1}
         ],
         "hints": [
-          "Is the new unit smaller or bigger? A smaller unit means you need more of them.",
-          "Going to a smaller unit, multiply. Going to a bigger unit, divide. A minute is smaller than an hour, and a pound is bigger than an ounce."
+          "Is the new unit bigger or smaller than the old one?",
+          "If the new unit is tiny, do you need more of them or fewer?"
         ]
       },
       {
         "type": "choose",
-        "say": "1 inch is exactly 2.54 centimeters. How many centimeters is 10 inches?",
-        "options": [{"text": "25.4 cm"}, {"text": "3.94 cm"}, {"text": "12.54 cm"}],
+        "say": "A board is 90 inches long. How many feet is that?",
+        "options": [{"text": "7.6 feet"}, {"text": "7.5 feet"}, {"text": "9 feet"}, {"text": "78 feet"}, {"text": "1,080 feet"}],
+        "answer": 1,
+        "hints": [
+          "Feet are bigger than inches. Will there be more feet than 90, or fewer?",
+          "How many whole feet are in 90 inches? The inches left over are what part of a foot?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Mina is 5 feet 3 inches tall. Which is the same height?",
+        "options": [
+          {"text": "5.3 feet"},
+          {"text": "5.25 feet"},
+          {"text": "53 inches"},
+          {"text": "60 inches"},
+          {"text": "8 feet"}
+        ],
+        "answer": 1,
+        "hints": [
+          "3 inches is what part of a 12-inch foot?",
+          "Is 3 out of 12 the same as 3 tenths?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A cooler holds 2 gallons of juice. 1 gallon is 4 quarts, 1 quart is 2 pints and 1 pint is 2 cups. How many cups is that?",
+        "options": [{"text": "8 cups"}, {"text": "12 cups"}, {"text": "16 cups"}, {"text": "32 cups"}, {"text": "64 cups"}],
+        "answer": 3,
+        "hints": [
+          "Go one step at a time. How many quarts are in 2 gallons?",
+          "From quarts to pints, then pints to cups: what happens to the number each time?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "1 inch is exactly 2.54 centimeters. About how many inches is 30 centimeters?",
+        "options": [
+          {"text": "about 12 inches"},
+          {"text": "about 28 inches"},
+          {"text": "about 33 inches"},
+          {"text": "about 76 inches"}
+        ],
         "answer": 0,
         "hints": [
-          "Centimeters are smaller than inches, so there will be more centimeters than inches.",
-          "Each inch is 2.54 centimeters. 10 inches is 10 × 2.54."
+          "Are there more inches or more centimeters in the same length?",
+          "How many groups of about 2 1/2 centimeters fit in 30?"
         ]
       },
       {
         "type": "order",
-        "say": "Put these lengths in order from shortest to longest.",
-        "items": [{"text": "30 inches"}, {"text": "1 yard"}, {"text": "1 meter"}, {"text": "3.5 feet"}],
+        "say": "Put these lengths in order from shortest to longest. 1 inch is 2.54 centimeters.",
+        "items": [
+          {"text": "30 inches"},
+          {"text": "1 yard"},
+          {"text": "1 meter"},
+          {"text": "3.5 feet"}
+        ],
         "hints": [
-          "Change them all to inches. 1 yard is 3 feet, which is 36 inches. 3.5 feet is 42 inches.",
-          "1 meter is 100 centimeters, and 100 ÷ 2.54 is a little more than 39 inches."
+          "Change them all to inches. How many inches are in a yard, and in 3.5 feet?",
+          "1 meter is 100 centimeters. Is that more or less than 40 inches, which is 101.6 centimeters?"
         ]
       },
       {
         "type": "choose",
-        "say": "A running track is 400 meters around. How many laps make 2 kilometers?",
-        "options": [{"text": "50 laps"}, {"text": "5 laps"}, {"text": "800 laps"}],
-        "answer": 1,
+        "say": "A track is 400 meters around. Jo wants to run 3 kilometers. How many laps is that?",
+        "options": [
+          {"text": "7 1/2 laps"},
+          {"text": "75 laps"},
+          {"text": "0.75 lap"},
+          {"text": "12 laps"},
+          {"text": "1,200 laps"}
+        ],
+        "answer": 0,
         "hints": [
-          "1 kilometer is 1,000 meters. How many meters is 2 kilometers?",
-          "2,000 meters ÷ 400 meters for each lap. How many 400s fit in 2,000?"
+          "How many meters is 3 kilometers?",
+          "How many 400s fit in that many meters? It may not be a whole number."
         ]
       },
       {

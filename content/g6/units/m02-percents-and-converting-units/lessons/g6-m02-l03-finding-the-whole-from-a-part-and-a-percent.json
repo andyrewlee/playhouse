@@ -79,76 +79,96 @@
     "screens": [
       {"type": "show", "say": "12 is 30% of a number. 30% is 3 tenths, so each 10% is 12 ÷ 3 = 4. The whole is 10 tenths, so it is 40. Check: 30% of 40 is 12.", "show": [{"text": "30% is 12"}, {"text": "10% is 4"}, {"text": "100% is 40"}]},
       {
-        "type": "equation",
-        "say": "A part worth three tenths of the whole is 12. Split 12 into 3 equal parts to find each tenth.",
-        "a": 12,
-        "b": 3,
-        "op": "÷",
-        "options": [4, 9, 36],
-        "answer": 4,
+        "type": "choose",
+        "say": "12 is 30% of a number. Before you work it out, what must be true about the number?",
+        "options": [
+          {"text": "It is less than 12, because 30% is less than 100%."},
+          {"text": "It is about 36% of 12."},
+          {"text": "It is more than 12, because 12 is only part of it."},
+          {"text": "It is exactly 3 times 12, because 30% has a 3 in it."}
+        ],
+        "answer": 2,
         "hints": [
-          "Three tenths is 3 equal pieces of the whole. They add up to 12.",
-          "What times 3 makes 12?"
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "Each tenth of the whole is 4. The whole is 10 tenths. What is the whole?",
-        "a": 10,
-        "b": 4,
-        "op": "×",
-        "options": [14, 40, 400],
-        "answer": 40,
-        "hints": [
-          "You need 10 equal pieces, and each piece is 4.",
-          "10 groups of 4. Count by 4 ten times."
+          "Is 30% the whole amount, or a piece of it?",
+          "If 12 is a piece, where is the rest?"
         ]
       },
       {
         "type": "choose",
-        "say": "25% of a number is 9. What is the number?",
-        "options": [{"text": "2.25"}, {"text": "34"}, {"text": "36"}],
-        "answer": 2,
+        "say": "12 is 30% of a number. What is the number?",
+        "options": [{"text": "3.6"}, {"text": "4"}, {"text": "36"}, {"text": "40"}, {"text": "42"}],
+        "answer": 3,
         "hints": [
-          "25% is one fourth. How many fourths make the whole?",
-          "The whole is 4 pieces of 9. What is 4 × 9?"
+          "30% is 3 tenths. If 3 tenths is 12, what is 1 tenth?",
+          "How many tenths make the whole?"
         ]
       },
       {
         "type": "choose",
         "say": "Ana has saved $45. That is 75% of the price of a bike. What does the bike cost?",
-        "options": [{"text": "$33.75"}, {"text": "$60"}, {"text": "$120"}],
-        "answer": 1,
+        "options": [{"text": "$33.75"}, {"text": "$56.25"}, {"text": "$60"}, {"text": "$120"}, {"text": "$180"}],
+        "answer": 2,
         "hints": [
           "75% is 3 fourths. If 3 fourths is $45, what is 1 fourth?",
-          "1 fourth is $15. The whole price is 4 fourths."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A water tank is 40% full. It holds 18 liters right now. How many liters does it hold when it is full?",
-        "options": [{"text": "45 liters"}, {"text": "7.2 liters"}, {"text": "58 liters"}],
-        "answer": 0,
-        "hints": [
-          "40% is 4 tenths. If 4 tenths is 18 liters, what is 1 tenth?",
-          "1 tenth is 4.5 liters. The full tank is 10 tenths."
+          "How many fourths make the whole price?"
         ]
       },
       {
         "type": "sort",
-        "say": "Sort each question: does it ask you to find the part or to find the whole?",
+        "say": "Is each question asking for the part or the whole?",
         "bins": [{"text": "Find the part"}, {"text": "Find the whole"}],
         "items": [
           {"text": "What is 20% of 50?", "bin": 0},
           {"text": "8 is 20% of what number?", "bin": 1},
-          {"text": "A $30 game is 10% off. How much do you save?", "bin": 0},
           {"text": "60 is 150% of what number?", "bin": 1},
-          {"text": "15% of 200 people chose blue. How many chose blue?", "bin": 0},
-          {"text": "A $6 deposit is 25% of the price. What is the price?", "bin": 1}
+          {"text": "A $30 game is 10% off. How much do you save?", "bin": 0},
+          {"text": "A $6 deposit is 25% of the price. What is the price?", "bin": 1},
+          {"text": "15% of 200 people chose blue. How many chose blue?", "bin": 0}
         ],
         "hints": [
-          "Is the full amount, the 100%, given in the question? If it is, you are finding the part.",
-          "If you know a part and its percent but not the full amount, you are finding the whole."
+          "Is the full amount, the 100%, given in the question?",
+          "If you know an amount and its percent but not the 100% amount, which one are you looking for?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "60 is 150% of what number?",
+        "options": [{"text": "90"}, {"text": "40"}, {"text": "30"}, {"text": "210"}, {"text": "45"}],
+        "answer": 1,
+        "hints": [
+          "Is 150% more or less than the whole? So is the whole more or less than 60?",
+          "150% is 3 halves. If 3 halves is 60, how much is 1 half?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Sam says 18 is 45% of 8.1. Which check shows that can't be right?",
+        "options": [
+          {"text": "45% of 18 is 8.1, so Sam's sentence is right."},
+          {"text": "18 is an even number and 8.1 is not."},
+          {"text": "18 + 45 is 63, not 8.1."},
+          {"text": "18 would be less than half of 8.1, but 18 is more than 8.1."}
+        ],
+        "answer": 3,
+        "hints": [
+          "45% is a bit less than half. Is 18 a bit less than half of 8.1?",
+          "Work forward: about how much is 45% of 8.1?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A tank is 40% full. It holds 18 liters right now. How many more liters will fill it?",
+        "options": [
+          {"text": "7.2 liters"},
+          {"text": "27 liters"},
+          {"text": "45 liters"},
+          {"text": "60 liters"},
+          {"text": "82 liters"}
+        ],
+        "answer": 1,
+        "hints": [
+          "If 40% is 18 liters, how much is 10%? How much is the full tank?",
+          "The question asks how many more. How much of the full tank is empty now?"
         ]
       },
       {
