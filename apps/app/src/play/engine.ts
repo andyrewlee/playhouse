@@ -53,6 +53,17 @@ export interface Input {
 	}[]
 	/** Whole-body moves made just now. */
 	readonly moves: readonly Move[]
+	/** Somebody in front of the camera, marching on the spot or stopping. */
+	readonly march?: March | undefined
+}
+
+export interface March {
+	/** Steps made just now. */
+	readonly steps: number
+	/** Whether anybody is marching. */
+	readonly on: boolean
+	/** Everybody who marched has just stopped, and is quite still. */
+	readonly froze: boolean
 }
 export const STILL: Input = { hands: [], heroes: [], moves: [] }
 
@@ -200,6 +211,8 @@ const GRAVITY = 3300
 const ASK_SECONDS = 1.1
 const CHEER_SECONDS = 1.5
 const NUDGE_SECONDS = 14
+/** Somebody who should be marching and isn't may think they have frozen already. */
+const MARCH_NUDGE_SECONDS = 7
 /** How long a thing must be held for each thing done to it. */
 const HOLD_SECONDS = 0.8
 /** For a body's hand: long enough that one on its way elsewhere gets nothing. */
@@ -212,6 +225,13 @@ const SLICE_SPEED = 900
 const HERO_MOVED = 0.06
 /** How long after moving a hero still gets what is right, and what is wrong. */
 const MOVED_SECONDS = { right: 12, wrong: 2 } as const
+/** How long somebody marches past one thing before the next comes by. */
+const PASS_SECONDS = 3.2
+/**
+ * Freezing is told a moment after it begins, and is decided a moment before. When the thing changed
+ * within this time, it was the one before that they froze on.
+ */
+const DECIDED_SECONDS = 1.1
 
 const clamp = (v: number, lo: number, hi: number) => Math.max(lo, Math.min(hi, v))
 const words = (value: number) => String(Number(value.toFixed(3)))
@@ -222,6 +242,8 @@ const number = (value: number): Item => ({
 })
 const YES: Item = { visual: { t: "text", text: "yes" }, label: "yes" }
 const NO: Item = { visual: { t: "text", text: "no" }, label: "no" }
+const PAST = "past"
+const NOT_THIS: Item = { visual: { t: "text", text: "👣" }, label: "Not this one" }
 
 /** The moves that give the 2, 3 or 4 answers of a whole-body question, on foot and in a chair. */
 const MOVES_FOR: Readonly<
@@ -295,6 +317,10 @@ export class Play {
 	private waveSpent = false
 	/** When this wave began, and the one before it. */
 	private waveAt = { now: 0, before: 0 }
+	/** Marching: what is here now and was before it, since when, how much of it was marched. */
+	private here: { key: string; before: string | null; since: number; marched: number } | null = null
+	/** When each last came by, so that all of them do. */
+	private cameBy = new Map<string, number>()
 	private readonly seated: boolean
 
 	constructor({ spec, questions, seed, width = 1600, calm = false, seated = false }: PlayOptions) {
@@ -332,6 +358,16 @@ export class Play {
 		return this.you === "slide" || this.you === "hop" || this.you === "body"
 	}
 
+	/** Marching while things come by one at a time, freezing to get one. */
+	private get parade(): boolean {
+		return this.you === "body" && this.does === "march" && this.question?.aim !== "do"
+	}
+
+	/** Asked of one thing at a time whether it fits, yes or no. */
+	private get judging(): boolean {
+		return this.you === "body" && !this.parade && this.question?.aim === "every"
+	}
+
 	/** Falling (or rising) together in lanes, one catch for each fall. */
 	private get waves(): boolean {
 		const aim = this.question?.aim
@@ -347,7 +383,7 @@ export class Play {
 			case "pick":
 				return { got: this.phase === "cheer" ? 1 : 0, need: 1 }
 			case "every":
-				return this.you === "body"
+				return this.judging
 					? { got: this.gone.size, need: q.fits.length + q.others.length }
 					: { got: this.gone.size, need: q.fits.length }
 			case "order":
@@ -365,7 +401,7 @@ export class Play {
 		const q = this.question
 		if (q?.aim === "pick") return q.show
 		if (q?.aim === "sort" && this.serial) return this.nextOf(q.items)?.visual
-		if (q?.aim === "every" && this.you === "body") return this.judged(q)?.item.visual
+		if (q?.aim === "every" && this.judging) return this.judged(q)?.item.visual
 		if (q?.aim === "do" && this.you === "body") return q.thing
 		return undefined
 	}
@@ -402,7 +438,7 @@ export class Play {
 				return this.serial ? left.slice(0, 3) : left
 			}
 			case "every": {
-				if (this.you === "body") {
+				if (this.judging) {
 					const now = this.judged(q)
 					return now === undefined
 						? []
@@ -468,6 +504,8 @@ export class Play {
 		this.things = []
 		this.bins = []
 		this.options = []
+		this.here = null
+		this.cameBy = new Map()
 		this.waveSpent = false
 		if (q.aim === "every")
 			this.order = shuffle(
@@ -486,7 +524,7 @@ export class Play {
 	private showLabel(): string {
 		const q = this.question
 		if (q?.aim === "sort" && this.serial) return this.nextOf(q.items)?.label ?? ""
-		if (q?.aim === "every" && this.you === "body") return this.judged(q)?.item.label ?? ""
+		if (q?.aim === "every" && this.judging) return this.judged(q)?.item.label ?? ""
 		return ""
 	}
 
@@ -516,13 +554,14 @@ export class Play {
 	/** Puts what can be got on screen, in the free slots, always with something right among it. */
 	private fill(): void {
 		const offers = this.offers()
+		if (this.parade) return this.march(offers)
 		if (this.you === "body") {
 			const q = this.question
 			const moves =
 				q?.aim === "every"
 					? (["hands-up", "squat"] as const)
 					: q?.aim === "do"
-						? [this.seated && q.move === "jump" ? ("hands-up" as const) : q.move]
+						? [this.countedBy(q.move)]
 						: MOVES_FOR[this.seated ? "seated" : "standing"][Math.min(4, offers.length)]!
 			const some = this.some(offers, moves.length)
 			// the next in order is always the first offered, so its move has to change
@@ -572,6 +611,84 @@ export class Play {
 					right,
 					out.slot,
 				)
+		}
+	}
+
+	/** The move that counts one, in a "do". */
+	private countedBy(move: Move): Move {
+		if (this.does === "march") return "march"
+		return this.seated && move === "jump" ? "hands-up" : move
+	}
+
+	/** What is here now, to freeze on or march past. */
+	private march(offers: readonly Offer[]): void {
+		let now = offers.find((offer) => offer.key === this.here?.key)
+		if (now === undefined) {
+			now = this.nextBy(offers)
+			if (now === undefined) return
+			this.arrive(now.key, null)
+		}
+		const lit = this.misses >= 3
+		this.options = [
+			{ ...now, move: "freeze", wrong: false, glow: lit && now.right },
+			{
+				key: PAST,
+				item: NOT_THIS,
+				move: "march",
+				right: !now.right,
+				wrong: false,
+				glow: lit && !now.right,
+			},
+		]
+	}
+
+	/** The one that hasn't come by for longest. */
+	private nextBy(offers: readonly Offer[]): Offer | undefined {
+		const when = (offer: Offer) => this.cameBy.get(offer.key) ?? -1
+		const others = offers.filter((offer) => offer.key !== this.here?.key)
+		const long = Math.min(...others.map(when))
+		const next = others.filter((offer) => when(offer) === long)
+		return next[Math.floor(this.rng() * next.length)] ?? offers[0]
+	}
+
+	private arrive(key: string, before: string | null): void {
+		this.here = { key, before, since: this.time, marched: 0 }
+		this.cameBy.set(key, this.time)
+	}
+
+	/** Marched past what is here: the next one comes by. */
+	private goBy(): void {
+		const offers = this.offers()
+		const next = this.nextBy(offers)
+		if (next === undefined) return
+		this.quiet = 0
+		this.arrive(next.key, this.here?.key ?? null)
+		this.march(offers)
+		this.version++
+	}
+
+	/** Somebody marching or stopping, in front of the camera. */
+	private marching(dt: number, { steps, on, froze }: March): void {
+		const has = (move: Move) => this.options.find((option) => option.move === move)
+		if (!this.parade) {
+			const step = has("march")
+			if (step && steps > 0) this.get(step.key)
+			else if (froze) this.move("freeze")
+			return
+		}
+		if (this.here === null) return
+		if (froze) {
+			const { key, before, since } = this.here
+			const late = before !== null && this.time - since < DECIDED_SECONDS
+			if (late && this.offers().some((offer) => offer.key === before)) {
+				this.arrive(before, key)
+				this.march(this.offers())
+				this.version++
+			}
+			this.get(this.here.key)
+		} else if (on) {
+			this.here.marched += dt
+			if (this.here.marched >= PASS_SECONDS / this.pace) this.goBy()
 		}
 	}
 
@@ -712,12 +829,16 @@ export class Play {
 		else if (this.phase === "cheer") {
 			if (this.since >= CHEER_SECONDS) this.next()
 		} else if (this.phase === "play") {
-			if (this.you === "body") for (const move of input.moves) this.move(move)
-			else if (this.you === "hands") this.reachHands(seconds, input.hands)
+			if (this.you === "body") {
+				for (const move of input.moves) this.move(move)
+				// a move may have been the last one needed
+				if (input.march && this.phase === "play") this.marching(seconds, input.march)
+			} else if (this.you === "hands") this.reachHands(seconds, input.hands)
 			else this.reachHeroes(seconds)
-			if (this.quiet > NUDGE_SECONDS) {
+			if (this.quiet > (this.parade ? MARCH_NUDGE_SECONDS : NUDGE_SECONDS)) {
 				this.quiet = 0
-				this.events.push({ t: "nudge", say: this.question?.say ?? "" })
+				const say = this.question?.say ?? ""
+				this.events.push({ t: "nudge", say: this.parade ? `March along! ${say}` : say })
 			}
 		}
 		return this.flush()
@@ -1022,6 +1143,10 @@ export class Play {
 	private get(key: string): void {
 		const q = this.question
 		const base = key.split("#")[0]!
+		if (base === PAST && this.parade) {
+			this.goBy()
+			return
+		}
 		const offer = this.offers().find((each) => each.key === base)
 		if (q === undefined || offer === undefined) return
 		if (q.aim === "make") {
@@ -1053,8 +1178,7 @@ export class Play {
 		}
 		if (!offer.right) {
 			if (q.aim === "sort") this.slip(this.nextOf(q.items), offer.item.label)
-			else if (q.aim === "every" && this.you === "body")
-				this.slip(this.judged(q)?.item, offer.item.label)
+			else if (q.aim === "every" && this.judging) this.slip(this.judged(q)?.item, offer.item.label)
 			else this.wrongs.push(offer.item.label)
 			this.miss(key, offer.item.label, "")
 			return
@@ -1081,7 +1205,7 @@ export class Play {
 		// the next right thing may come where the hero is, and staying for it is choosing it
 		for (const hero of this.heroes)
 			if (hero.moved > 0) hero.moved = Math.max(hero.moved, this.time - MOVED_SECONDS.wrong)
-		if (q.aim === "every" && this.you === "body") this.gone.add(`j${this.gone.size}`)
+		if (this.judging) this.gone.add(`j${this.gone.size}`)
 		else if (q.aim === "sort" && this.serial) this.gone.add(`s${this.gone.size}`)
 		else if (!this.endless) this.gone.add(key)
 		const { got, need } = this.progress
@@ -1148,7 +1272,7 @@ export class Play {
 			thing.wrongUntil = this.time + 1.2
 			thing.held = 0
 		}
-		if (this.misses === 2 && (q.aim === "pick" || (q.aim === "every" && this.you !== "body"))) {
+		if (this.misses === 2 && (q.aim === "pick" || (q.aim === "every" && !this.judging))) {
 			const wrong = this.offers().filter((offer) => !offer.right)
 			for (const offer of wrong.slice(0, Math.floor(wrong.length / 2))) this.dropped.add(offer.key)
 			this.things = this.things.filter((each) => !this.dropped.has(each.key))

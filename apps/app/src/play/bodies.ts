@@ -30,6 +30,8 @@ const LEFT_WRIST = 9
 const RIGHT_WRIST = 10
 const LEFT_HIP = 11
 const RIGHT_HIP = 12
+const LEFT_KNEE = 13
+const RIGHT_KNEE = 14
 const LEFT_ANKLE = 15
 const RIGHT_ANKLE = 16
 
@@ -56,6 +58,13 @@ const STEP = { edge: 1.3, sway: 0.2 }
 const LEAN = { edge: 0.55, sway: 0.12 }
 /** Somebody who has stayed out of place this long stands there now. */
 const NEW_PLACE_SECONDS = 6
+/**
+ * Marching: one foot (or knee) lifted this much more than the other, then the other, soon enough. In a
+ * chair, or when no legs can be seen, the arms pump up and down in turn.
+ */
+const MARCH = { legs: 0.2, arms: 0.45, turn: 1.3, stopped: 1.1 }
+/** Freezing: quite still for a while, soon after this many steps. Somebody who never marched isn't freezing. */
+const FREEZE = { steps: 4, seconds: 0.7, within: 2.5, arm: 1.3, leg: 0.7, body: 0.5 }
 const CLAP = { apart: 0.9, together: 0.42, speed: 3 }
 
 /** How well the camera sees the players, for the set-up check: what to do about it, or "good". */
@@ -112,7 +121,18 @@ interface Body {
 	busySince: number | null
 	headUp: number
 	raisedSince: number | null
+	/** Steps in a row, when the last was, and which side was up in it. */
+	steps: number
+	stepped: number
+	side: { legs: Side | null; arms: Side | null }
+	/** What they march with: legs and arms going together are one march. */
+	with: "legs" | "arms" | null
+	/** How far the left leg was above the right at the last look. */
+	leg: number
+	/** When any part last moved. */
+	stirred: number
 }
+type Side = "l" | "r"
 
 export interface BodiesOptions {
 	readonly you: You
@@ -147,6 +167,7 @@ export class Bodies {
 		for (const body of this.bodies) {
 			body.home = body.restX = body.x
 			body.restY = body.y
+			body.steps = 0
 		}
 	}
 
@@ -162,6 +183,8 @@ export class Bodies {
 		const moves: Move[] = []
 		const fits: Fit[] = []
 		this.raised = 0
+		let steps = 0
+		let froze = false
 		const people = poses.flatMap((pose) => {
 			const person = measure(pose, aspect)
 			return person === undefined ? [] : [person]
@@ -198,6 +221,13 @@ export class Bodies {
 			}
 			const fresh = this.moves(body, person, time, dt)
 			moves.push(...fresh)
+			if (this.you === "body") {
+				if (this.step(body, person, time, dt)) steps++
+				if (freezing(body, time)) {
+					body.steps = 0
+					froze = true
+				}
+			}
 			if (this.you === "slide") heroes.push({ player: body.player, x: this.across(body, room) })
 			else if (this.you === "steer")
 				heroes.push({ player: body.player, x: this.across(body, room), y: flying(body) })
@@ -212,7 +242,42 @@ export class Bodies {
 		this.bodies = this.bodies.filter((body) => time - body.seen < FORGET_SECONDS)
 		// one person in a good place is enough to play
 		this.fit = fits.includes("good") ? "good" : (fits[0] ?? "nobody")
-		return { hands, heroes, moves: this.you === "body" ? moves : [] }
+		if (this.you !== "body") return { hands, heroes, moves: [] }
+		const on = this.bodies.some((body) => body.steps >= 2 && time - body.stepped < MARCH.stopped)
+		return { hands, heroes, moves, march: { steps, on, froze: froze && !on } }
+	}
+
+	/** Whether another step of a march has just been made: the other side went up, soon after the last. */
+	private step(body: Body, person: Person, time: number, dt: number): boolean {
+		const legs = person.legs
+		if (legs !== null) {
+			if (Math.abs(legs - body.leg) / dt > FREEZE.leg) body.stirred = time
+			body.leg = legs
+		}
+		const { l, r } = person.wrists
+		const arms = l !== null && r !== null ? (r.y - l.y) / body.size : null
+		for (const arm of body.arms.values()) if (arm.speed > FREEZE.arm) body.stirred = time
+		if (Math.hypot(body.vx / body.size, body.rising) > FREEZE.body) body.stirred = time
+		if (time - body.stepped > FREEZE.within) body.steps = 0
+		let stepped = false
+		for (const [part, lift, enough] of [
+			["legs", legs, MARCH.legs],
+			["arms", this.seated || legs === null ? arms : null, MARCH.arms],
+		] as const) {
+			if (lift === null || Math.abs(lift) < enough) continue
+			const side = lift > 0 ? "l" : "r"
+			const was = body.side[part]
+			if (side === was) continue
+			body.side[part] = side
+			const live = time - body.stepped < MARCH.turn
+			if (live && body.steps > 0 && body.with !== part) continue
+			body.with = part
+			if (!live) body.steps = 0
+			else stepped ||= was !== null
+			body.stepped = time
+		}
+		if (stepped) body.steps++
+		return stepped
 	}
 
 	/** Who is who: each person is the player nearest to where that player was going, or a new one. */
@@ -262,6 +327,12 @@ export class Bodies {
 				busySince: null,
 				headUp: person.head,
 				raisedSince: null,
+				steps: 0,
+				stepped: -Infinity,
+				side: { legs: null, arms: null },
+				with: null,
+				leg: person.legs ?? 0,
+				stirred: time,
 			}
 			this.bodies.push(body)
 			out.set(person, body)
@@ -440,6 +511,10 @@ export class Bodies {
 	}
 }
 
+/** Quite still, having marched. It is told once: the steps begin again after it. */
+const freezing = (body: Body, time: number): boolean =>
+	body.steps >= FREEZE.steps && time - Math.max(body.stirred, body.stepped) > FREEZE.seconds
+
 interface Room {
 	readonly left: number
 	readonly right: number
@@ -489,6 +564,8 @@ interface Person extends Point {
 	readonly head: number
 	readonly hips: boolean
 	readonly ankles: readonly [number, number] | null
+	/** How far the left foot or knee is above the right, in body sizes, whichever shows more. */
+	readonly legs: number | null
 }
 
 function measure(pose: Pose, aspect: number): Person | undefined {
@@ -509,6 +586,11 @@ function measure(pose: Pose, aspect: number): Person | undefined {
 	if (size < 0.03) return undefined
 	const nose = joint(NOSE) ?? { x, y: y - size * 0.5 }
 	const [la, ra] = [joint(LEFT_ANKLE), joint(RIGHT_ANKLE)]
+	const [lk, rk] = [joint(LEFT_KNEE), joint(RIGHT_KNEE)]
+	const lifts = [
+		[la, ra],
+		[lk, rk],
+	].flatMap(([l, r]) => (l && r ? [(r.y - l.y) / size] : []))
 	return {
 		x,
 		y,
@@ -519,5 +601,6 @@ function measure(pose: Pose, aspect: number): Person | undefined {
 		head: (y - nose.y) / size,
 		hips,
 		ankles: la !== null && ra !== null ? [la.y, ra.y] : null,
+		legs: lifts.length === 0 ? null : lifts.reduce((a, b) => (Math.abs(b) > Math.abs(a) ? b : a)),
 	}
 }

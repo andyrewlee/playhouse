@@ -21,6 +21,8 @@ interface Stance {
 	/** How much shorter the body looks, bending. */
 	bend?: number
 	head?: Spot
+	/** How far each knee is up, when they can be seen. */
+	knees?: readonly [number, number]
 	l?: Spot | null
 	r?: Spot | null
 }
@@ -71,6 +73,10 @@ function person(stance: Stance, { size, at, aspect, hidden = [] }: Frame): Pose 
 	if (!hidden.includes("feet")) {
 		put(15, [-0.22, 2.4 - feet[0] + up])
 		put(16, [0.22, 2.4 - feet[1] + up])
+	}
+	if (stance.knees) {
+		put(13, [-0.22, 1.7 - stance.knees[0] + up])
+		put(14, [0.22, 1.7 - stance.knees[1] + up])
 	}
 	return joints
 }
@@ -208,6 +214,136 @@ describe("whole moves", () => {
 			{ frame },
 		)
 		expect(inputs.filter((input) => input.heroes[0]?.jump)).toHaveLength(1)
+	})
+})
+
+/** Marching at `rate` steps a second from 1 until `until`, then as still as anybody is. */
+const march =
+	(rate: number, until = Infinity, lift = 0.4): Motion =>
+	(t) => {
+		const on = t < 1 || t > until ? 0 : 1
+		const turn = Math.sin((t - 1) * Math.PI * rate) * on
+		const quiver = on === 1 ? 0 : 1
+		return {
+			x: shake(t, 1) * quiver,
+			up: 0.04 * Math.abs(turn) + shake(t, 2) * quiver,
+			feet: [Math.max(0, turn) * lift, Math.max(0, -turn) * lift],
+			l: [-0.42, 1.05 - 0.25 * Math.max(0, -turn)],
+			r: [0.42, 1.05 - 0.25 * Math.max(0, turn)],
+		}
+	}
+/** The arms pumped up and down in turn, sitting down. */
+const pump =
+	(rate: number, until = Infinity): Motion =>
+	(t) => {
+		const turn = t < 1 || t > until ? 0 : Math.sin((t - 1) * Math.PI * rate)
+		return { l: [-0.5, 0.5 - 0.5 * turn], r: [0.5, 0.5 + 0.5 * turn] }
+	}
+
+describe("marching and freezing", () => {
+	const marched = (
+		motion: Motion,
+		more?: Parameters<typeof watch>[2],
+		options: Partial<BodiesOptions> = {},
+	) => {
+		const { inputs, moves } = watch({ you: "body", ...options }, motion, more)
+		return {
+			moves,
+			steps: inputs.reduce((n, input) => n + input.march!.steps, 0),
+			on: inputs.some((input) => input.march!.on),
+			froze: inputs.flatMap((input, i) => (input.march!.froze ? [i / (more?.fps ?? 30)] : [])),
+		}
+	}
+
+	for (const [name, frame] of Object.entries(FRAMES)) {
+		if (frame.hidden) continue
+		for (const fps of [30, 15])
+			for (const rate of [1.2, 2, 3])
+				test(`${name}, ${fps} pictures, ${rate} steps a second: every step, and one freeze at the end`, () => {
+					const seconds = 6 / rate + 3
+					const got = marched(march(rate, 1 + 6 / rate), {
+						frame,
+						fps,
+						seconds: Math.ceil(seconds),
+					})
+					// the first foot up only begins it
+					expect(got.steps).toBe(5)
+					expect(got.on).toBe(true)
+					expect(got.froze).toHaveLength(1)
+					expect(got.froze[0]! - (1 + 6 / rate)).toBeLessThan(1.2)
+					expect(got.moves).toEqual([])
+				})
+	}
+
+	test("nobody freezes in the middle of a march", () => {
+		for (const rate of [1.2, 2, 3]) expect(marched(march(rate), { seconds: 12 }).froze).toEqual([])
+	})
+
+	test("knees do when the feet can't be seen, and arms in a chair", () => {
+		const knees: Motion = (t) => {
+			const { feet, ...rest } = march(2, 4)(t)
+			return { ...rest, knees: feet! }
+		}
+		const frame: Frame = { ...MIDDLE, hidden: ["feet"] }
+		expect(marched(knees, { frame, seconds: 7 })).toMatchObject({
+			steps: 5,
+			froze: [expect.any(Number)],
+		})
+		const chair: Frame = { ...MIDDLE, hidden: ["feet", "hips"] }
+		const sat = marched(pump(2, 4), { frame: chair, seconds: 7 }, { seated: true })
+		expect(sat).toMatchObject({ steps: 5, froze: [expect.any(Number)] })
+	})
+
+	test("arms and legs going together in a chair are one march, not two", () => {
+		const both: Motion = (t) => ({ ...march(2, 4)(t), ...pump(2, 4)(t + 0.15) })
+		expect(marched(both, { seconds: 7 }, { seated: true }).steps).toBeLessThanOrEqual(6)
+	})
+
+	test("one foot tapping, one leg up, a jump, or a step or two is no march, and stopping is no freeze", () => {
+		const others: Record<string, Motion> = {
+			tapping: (t) => ({ feet: [Math.max(0, Math.sin(t * 9)) * 0.4, 0] }),
+			"on one leg": (t) => ({ feet: [0.6 * visit(t, 1, 0.3, 2), 0] }),
+			jumping: jump(),
+			"two steps": march(2, 2),
+		}
+		for (const [name, motion] of Object.entries(others)) {
+			const { on, froze } = marched(motion, { seconds: 6 })
+			expect([name, on, froze]).toEqual([name, false, []])
+		}
+	})
+
+	/** Marches until the right one is there, takes a moment to see it, and stops. */
+	const parade = (react: number, seated = false) => {
+		const spec = PLAY_STYLES.find((style) => style.id === "march")!.spec
+		const game = new Play({ spec, questions: [PICK, PICK, PICK], seed: 3, seated })
+		const bodies = new Bodies({ you: "body", seated })
+		const events: PlayEvent[] = []
+		const frame: Frame = seated ? { ...MIDDLE, hidden: ["feet", "hips"] } : MIDDLE
+		let along = 1
+		let rightFor = 0
+		// a freeze is only one after some marching
+		let marched = 0
+		let question = 0
+		for (let i = 0; i < 90 * 30 && game.phase !== "done"; i++) {
+			const right = game.options.some((option) => option.move === "freeze" && option.right)
+			rightFor = right ? rightFor + 1 / 30 : 0
+			if (game.index !== question) marched = 0
+			question = game.index
+			const going = game.phase === "play" && (rightFor < react || marched < 2.5)
+			if (going) marched += 1 / 30
+			if (going) along += 1 / 30
+			else if (Math.abs(Math.sin((along - 1) * Math.PI * 2)) > 0.15) along += 1 / 30
+			const pose = person((seated ? pump(2) : march(2))(along), frame)
+			events.push(...game.step(1 / 30, bodies.read([pose], i / 30, 1600)))
+		}
+		return events
+	}
+	test("the right one is got by freezing on it, quickly or slowly, on foot and in a chair", () => {
+		for (const seated of [false, true])
+			for (const react of [0.4, 1, 1.8]) {
+				const events = parade(react, seated)
+				expect(events.at(-1)).toEqual({ t: "done", firsts: 3, total: 3 })
+			}
 	})
 })
 

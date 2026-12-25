@@ -17,9 +17,18 @@ import type { LessonSpec } from "./types"
 import { LessonSpecSchema } from "./specs"
 
 export const YOU = ["hands", "slide", "steer", "hop", "body"] as const
-export const DO = ["touch", "slice", "hold"] as const
+export const DO = ["touch", "slice", "hold", "march"] as const
 export const PATHS = ["still", "wander", "fall", "rise", "cross", "arc", "come", "orbit"] as const
-export const MOVES = ["left", "right", "jump", "squat", "hands-up", "clap"] as const
+export const MOVES = [
+	"left",
+	"right",
+	"jump",
+	"squat",
+	"hands-up",
+	"clap",
+	"march",
+	"freeze",
+] as const
 export const SPEEDS = ["slow", "steady", "fast"] as const
 export const SIZES = ["small", "medium", "big"] as const
 export const HOLDERS = ["bubble", "balloon", "card", "cloud", "star", "ball", "none"] as const
@@ -220,7 +229,7 @@ export const DOES_FOR: Readonly<Record<You, readonly Do[]>> = {
 	slide: ["touch"],
 	steer: ["touch", "hold"],
 	hop: ["touch"],
-	body: ["touch"],
+	body: ["touch", "march"],
 }
 
 /** True when some mix of `values`, each as often as needed, adds up to `target`. */
@@ -326,6 +335,13 @@ export function problemsWith(spec: PlaySpec): string[] {
 				no(`no mix of ${round.values.join(", ")} adds up to ${round.target}`)
 			if (round.aim === "do" && round.move !== undefined && spec.you !== "body")
 				no('a move only counts when you is "body"')
+			else if (
+				round.aim === "do" &&
+				spec.do === "march" &&
+				round.move !== undefined &&
+				round.move !== "march"
+			)
+				no('with do "march" every step counts, so leave move out')
 		})
 	return out
 }
@@ -440,6 +456,18 @@ export const PLAY_STYLES: readonly PlayStyle[] = [
 			look: { on: "ball", place: "night" },
 		},
 	},
+	{
+		id: "march",
+		name: "March and freeze",
+		about: "March along, and freeze on the right one.",
+		spec: {
+			kind: "play",
+			title: "March and freeze",
+			you: "body",
+			do: "march",
+			look: { on: "card", place: "snow" },
+		},
+	},
 ]
 
 /** What an agent needs to know to put a game together: every block, and what each choice does. */
@@ -451,12 +479,14 @@ export const PLAY_BLOCKS = {
 		slide: "the hero goes left and right under things that fall or rise",
 		steer: "the hero goes anywhere",
 		hop: "the hero runs, and jumps for things that pass overhead",
-		body: "answer with a whole move: step left or right, jump, squat, hands up, clap",
+		body: "answer with a whole move: step left or right, jump, squat, hands up, clap; or march and freeze",
 	},
 	do: {
 		touch: "touch it (the default)",
 		slice: "swipe through it fast (hands only)",
 		hold: "stay on it for a moment (hands and steer)",
+		march:
+			'march on the spot while they come by one at a time, and freeze to get the one that\'s there (body only). In a "do" every step counts one, so it suits skip-counting',
 	},
 	things: {
 		path: PATHS_FOR,

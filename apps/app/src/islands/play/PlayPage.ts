@@ -175,6 +175,8 @@ const MOVE_WORDS: Readonly<Record<Move, string>> = {
 	squat: "Squat",
 	"hands-up": "Hands up",
 	clap: "Clap",
+	march: "March",
+	freeze: "Freeze",
 }
 const MOVE_SIGNS: Readonly<Record<Move, string>> = {
 	left: "⬅️",
@@ -183,6 +185,8 @@ const MOVE_SIGNS: Readonly<Record<Move, string>> = {
 	squat: "⬇️",
 	"hands-up": "🙌",
 	clap: "👏",
+	march: "👣",
+	freeze: "🧊",
 }
 
 /** The same moves in a chair (bodies.ts `seated`). */
@@ -192,6 +196,7 @@ const SEATED_WORDS: Readonly<Record<Move, string>> = {
 	right: "Lean right",
 	jump: "Hands up",
 	squat: "Duck down",
+	march: "March your arms",
 }
 
 /** What the check before a camera game says to do. */
@@ -218,8 +223,11 @@ export function howTo(
 			return { ...how, camera: "Lean to the side to fly across. Raise your arms to fly up." }
 		case "hop":
 			return { ...how, camera: "Put both hands up when the right one is overhead." }
-		case "hands":
 		case "body":
+			return spec.do === "march"
+				? { ...how, camera: "March your arms up and down. Freeze when the right one comes." }
+				: how
+		case "hands":
 			return how
 	}
 }
@@ -253,6 +261,12 @@ function standing(spec: PlaySpec): { readonly touch: string; readonly camera: st
 				camera: "Jump when the right one is overhead.",
 			}
 		case "body":
+			if (spec.do === "march")
+				return {
+					touch:
+						"March on the spot and tap March to see the next one. Tap Freeze when the right one comes.",
+					camera: "March on the spot. Freeze when the right one comes.",
+				}
 			return {
 				touch: "Do the move with your body, then tap it. Or use the arrow keys.",
 				camera: "Do the move for the right answer.",

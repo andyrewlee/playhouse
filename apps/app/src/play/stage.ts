@@ -112,8 +112,8 @@ const ARROWS: Readonly<Record<string, readonly [number, number]>> = {
 const KEY_MOVES: Readonly<Record<string, readonly Move[]>> = {
 	ArrowLeft: ["left"],
 	ArrowRight: ["right"],
-	ArrowUp: ["jump", "hands-up"],
-	ArrowDown: ["squat", "clap"],
+	ArrowUp: ["jump", "hands-up", "march"],
+	ArrowDown: ["squat", "clap", "freeze"],
 }
 /** A look this old says nothing about where anybody is now. */
 const STALE_SECONDS = 0.6
@@ -299,6 +299,11 @@ export const Stage = Mount.makeStream(
 							hands: input.hands,
 							moves: [...waiting, ...input.moves],
 							heroes: input.heroes.map((h) => (jumped.has(h.player) ? { ...h, jump: true } : h)),
+							march: input.march && {
+								on: input.march.on,
+								steps: input.march.steps + (seen?.march?.steps ?? 0),
+								froze: input.march.froze || (seen?.march?.froze ?? false),
+							},
 						}
 						seenAt = time
 						saw(bodies.players > 0)
@@ -343,11 +348,17 @@ export const Stage = Mount.makeStream(
 						hands: [...(seen?.hands ?? []), ...fingers.values()],
 						heroes,
 						moves: [...(seen?.moves ?? []), ...moves],
+						march: seen?.march,
 					}
 					jump = false
 					moves = []
 					if (seen)
-						seen = { ...seen, moves: [], heroes: seen.heroes.map((h) => ({ ...h, jump: false })) }
+						seen = {
+							...seen,
+							moves: [],
+							heroes: seen.heroes.map((h) => ({ ...h, jump: false })),
+							march: seen.march && { ...seen.march, steps: 0, froze: false },
+						}
 					for (const [id, finger] of fingers) {
 						if (finger.done) fingers.delete(id)
 						else fingers.set(id, { ...finger, tap: false, speed: finger.speed * 0.6 })

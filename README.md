@@ -5,7 +5,7 @@ A complete, free homeschool from age 3 to the end of Grade 8, for a parent who h
 - **11 levels, 1,542 lessons.** Every lesson has steps with the words to say, screens to play, a worksheet to print and checks.
 - **It teaches the parent too.** Every unit opens with "Learn it yourself first", and How to teach starts from nothing.
 - **It runs the year.** Today has the day in order, School records keeps days and hours to print, and Compare with public school uses real questions from the national test. [What it is built on, and what hasn't been tested](docs/homeschool-plan.md).
-- **Games that get kids moving.** Every lesson with questions on screen also plays as nine moving games: pop, slice, catch, fly, jump. Touch, keys or the camera. An agent can put together new ones from the same blocks, starring the family's own pictures.
+- **Games that get kids moving.** Every lesson with questions on screen also plays as ten moving games: pop, slice, catch, fly, jump, march. Touch, keys or the camera. An agent can put together new ones from the same blocks, starring the family's own pictures.
 - **One version per kid.** An agent's changes are laid over the course for that kid only. The course never changes, every change is listed with who made it, and any of it can be put back.
 - **Works without an account.** Signed out, the whole library is open and progress stays in the browser. Signing in adds kids, sync between devices, and agents.
 

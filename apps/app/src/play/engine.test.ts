@@ -14,7 +14,7 @@ import {
 	type PlayRound,
 	type You,
 } from "@playhouse/curriculum"
-import { HEIGHT, Play, STILL, type Input, type PlayEvent } from "./engine"
+import { HEIGHT, Play, STILL, type Input, type March, type PlayEvent } from "./engine"
 import { fromRound } from "./questions"
 
 const ROUNDS: Readonly<Record<Aim, PlayRound>> = {
@@ -153,6 +153,72 @@ describe("every mix of the blocks", () => {
 			}
 		}
 		expect([...new Set(bad)]).toEqual([])
+	})
+})
+
+describe("marching", () => {
+	const PASS = 3.2
+	const game = (aim: Aim) => {
+		const made = play({ you: "body", does: "march", path: "still", aim, width: 1600 })
+		for (let i = 0; i < 40; i++) made.step(1 / 30)
+		return made
+	}
+	const go = (made: Play, seconds: number, march: Partial<March> = {}) => {
+		const events: PlayEvent[] = []
+		for (let i = 0; i < seconds * 30; i++)
+			events.push(
+				...made.step(1 / 30, { ...STILL, march: { steps: 0, on: true, froze: false, ...march } }),
+			)
+		return events
+	}
+	const freeze = (made: Play) =>
+		made.step(1 / 30, { ...STILL, march: { steps: 0, on: false, froze: true } })
+	const here = (made: Play) => made.options[0]!
+
+	test("marching brings every one by in turn, and says none of them is wrong", () => {
+		const made = game("pick")
+		const seen = [here(made).key]
+		for (let i = 0; i < 3; i++) {
+			expect(go(made, PASS + 0.1)).toEqual([])
+			seen.push(here(made).key)
+		}
+		expect(new Set(seen).size).toBe(4)
+	})
+
+	test("nothing goes by, and nothing is got, while nobody marches", () => {
+		const made = game("every")
+		const { key } = here(made)
+		expect(go(made, 8, { on: false })).toEqual([
+			{ t: "nudge", say: "March along! Get every even number." },
+		])
+		expect(here(made).key).toBe(key)
+	})
+
+	test("freezing just as the next one comes gets the one before", () => {
+		const made = game("pick")
+		while (!here(made).right) go(made, 0.1)
+		while (here(made).right) go(made, 1 / 30)
+		go(made, 0.5)
+		expect(freeze(made).map((event) => event.t)).toEqual(["right", "round"])
+		const late = game("pick")
+		while (!here(late).right) go(late, 0.1)
+		while (here(late).right) go(late, 1 / 30)
+		go(late, 1.5)
+		expect(freeze(late).map((event) => event.t)).toEqual(["wrong"])
+	})
+
+	test("every step counts one when the question is to count", () => {
+		const made = game("do")
+		const said: string[] = []
+		for (let i = 0; i < 4; i++) {
+			for (const event of made.step(1 / 30, {
+				...STILL,
+				march: { steps: 1, on: true, froze: false },
+			}))
+				if (event.t === "right") said.push(event.say)
+			go(made, 0.3)
+		}
+		expect(said).toEqual(["5", "10", "15", "20"])
 	})
 })
 
