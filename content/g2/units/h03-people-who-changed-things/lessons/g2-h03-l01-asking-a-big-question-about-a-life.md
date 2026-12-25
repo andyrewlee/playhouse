@@ -116,7 +116,7 @@ Who planted them? Not Wangari alone. Her hands planted some. Her idea planted th
 
 **Say:** "If you'd been walking by that day, what would you have thought?"
 
-**Your child:** May say "That's only seven." Read on.
+**Your child:** May say "That's only seven." Read on. If they ask why the police hurt her: people with power wanted to build on that land, and they used the police to scare those who spoke up.
 
 ### Step 3. Check: did we get in? (6 min)
 

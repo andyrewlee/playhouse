@@ -60,7 +60,7 @@ About 10 minutes.
 
 **Say:** "What might someone in the town have said about the dam in 1913? What did it mean for the Klallam?"
 
-**Your child:** May want to choose a side straight away. "First tell me the best reason each had. Then tell me what you think was fair."
+**Your child:** May want to choose a side straight away. "First tell me the best reason each had. Then tell me what you think was fair." If they ask why nobody made a way around for the fish: the builders were supposed to, and they left it out.
 
 Talk about the people. Nobody needs to act them out.
 

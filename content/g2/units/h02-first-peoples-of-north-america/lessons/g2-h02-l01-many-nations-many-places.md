@@ -46,7 +46,7 @@ About 10 minutes, and one thing **the day before**.
 
 **Say:** "In this place it hardly rains. The top is dry. Someone wants to grow corn here, and there's no hose and no river. Can it be done?"
 
-**Your child:** Usually "No way." Say, "People have been doing it for two thousand years. Let's find out how."
+**Your child:** Usually "No way." Say, "People have been doing it for two thousand years. Let's find out how." If they ask why anyone would live there: it's their home, they know it better than anyone, and they know how to feed a family there.
 
 ### Step 2. Predict, then dig: where is the water? (6 min)
 

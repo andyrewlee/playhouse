@@ -112,7 +112,7 @@ The next year, there were more children. Ruby wasn't the only one anymore.
 
 **Say:** "What do you think? What did Ruby not know? What did the marshal not know?"
 
-**Your child:** Is often angry about the crowd. Say, "Yes. It was wrong to treat her like that." Then read on.
+**Your child:** Is often angry about the crowd. Say, "Yes. It was wrong to treat her like that." If they ask why grown-ups would shout at a child: "They wanted the school kept for white children, and they thought scaring her would make her leave." Then read on.
 
 ### Step 3. Sort: three piles again (7 min)
 

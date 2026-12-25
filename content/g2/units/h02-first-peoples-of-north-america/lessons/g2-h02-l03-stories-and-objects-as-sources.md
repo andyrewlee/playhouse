@@ -131,7 +131,7 @@ The objects needed the stories, and the stories had been waiting for the objects
 
 **Say:** "Ask something you really want to know."
 
-**Your child:** May write "Is it old?" Say, "We know that one. What don't we know?"
+**Your child:** May write "Is it old?" Say, "We know that one. What don't we know?" If they ask something you can't answer, such as whether anyone was in the houses, say so. "That's a historian's question. Write it down."
 
 ## Day 3: Show what you know
 

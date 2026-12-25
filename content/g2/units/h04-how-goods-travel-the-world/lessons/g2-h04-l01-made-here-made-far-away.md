@@ -110,7 +110,7 @@ Look at your sleeve. How many people have touched it before you? Nobody could kn
 
 **Say:** "Why would anyone send cotton all that way? What do you think will happen to it there?"
 
-**Your child:** May guess it gets worn as it is. Read on.
+**Your child:** May guess it gets worn as it is. Read on. If they ask why the shirt isn't sewn here: sewing takes many hands, and in some countries people are paid much less to do it.
 
 ### Step 3. Trace: draw the trip (7 min)
 
