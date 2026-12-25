@@ -12,13 +12,13 @@ const divisor = (a: number, b: number): number => (b === 0 ? a : divisor(b, a % 
 const RAISED = "⁰¹²³⁴⁵⁶⁷⁸⁹"
 /** 10 and −3 as 10⁻³ */
 const power = (base: number, value: number) =>
-	`${base}${value < 0 ? "⁻" : ""}${[...String(Math.abs(value))].map((c) => RAISED[Number(c)]).join("")}`
+	`${base}${value < 0 ? "⁻" : ""}${String(Math.abs(value)).replace(/\d/g, (c) => RAISED[Number(c)]!)}`
 /** Small raised numbers in words a voice can say: "10⁻³" is "10 to the power minus 3". */
 export const powersAloud = (text: string): string =>
 	text.replace(
 		/(?<=\d)(⁻?)([⁰¹²³⁴⁵⁶⁷⁸⁹]+)/g,
 		(_, minus: string, digits: string) =>
-			` to the power ${minus && "minus "}${[...digits].map((c) => RAISED.indexOf(c)).join("")}`,
+			` to the power ${minus && "minus "}${digits.replace(/./g, (c) => String(RAISED.indexOf(c)))}`,
 	)
 
 /**

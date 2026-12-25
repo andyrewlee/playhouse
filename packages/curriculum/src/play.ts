@@ -12,9 +12,8 @@
  */
 import * as Schema from "effect/Schema"
 import type { Visual } from "./course"
-import type { LevelId } from "./levels"
 import { VisualSchema } from "./visual"
-import type { LessonSpec } from "./types"
+import type { LessonSpec, LevelId } from "./types"
 import { LessonSpecSchema } from "./specs"
 
 export const YOU = ["hands", "slide", "steer", "hop", "body"] as const
