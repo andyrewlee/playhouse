@@ -99,7 +99,7 @@ But the railroad did not bring good news for everyone. The tracks crossed land w
 
 Reread the text together, with your child reading Different Challenges alone. Then read each task aloud and let your child write the answers, using specific information from the text.
 
-1. In 1858, Hamid's great-great-grandmother wanted to move from Ohio to California. Why would she have wished for a railroad across the country?
+1. In 1858, a family wanted to move from Ohio to California. Why would they have wished for a railroad across the country?
 2. Which company built east, and which built west? Where did each start?
 3. Why did the two companies race?
 4. What slowed down the Central Pacific?

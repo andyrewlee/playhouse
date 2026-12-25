@@ -12,7 +12,7 @@ Think about what that does to a map. When a big stadium opens in a quiet part of
 
 Then came the railroad. In 1869 two companies joined their tracks in Utah, and a trip across the country that had taken months took about a week. Now a place could specialize in cattle or wheat and sell it a thousand miles away. Towns beside the track grew. Others often faded.
 
-Every gain on this map sits on a loss. Miners' diseases and violence killed Native Californians by the tens of thousands. One government history puts the Native population at about 100,000 before the gold rush and about 30,000 after it. Rail lines cut through the hunting lands of Plains nations and brought hunters who all but wiped out the buffalo.
+Every gain on this map sits on a loss. Miners' diseases and violence killed Native Californians by the tens of thousands. One government history puts the Native population at about 100,000 before the gold rush and about 30,000 after it. Historians' estimates differ, and some start as high as 150,000, but all of them show a terrible loss. Rail lines cut through the hunting lands of Plains nations and brought hunters who all but wiped out the buffalo.
 
 And much of the hardest work was done by Chinese men, who were paid less than white workers. In 1882 Congress shut most Chinese workers out of the country.
 

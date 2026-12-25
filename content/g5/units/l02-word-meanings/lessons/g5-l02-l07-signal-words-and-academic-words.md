@@ -102,14 +102,14 @@ The passage is printed on the page for items 8 and 9. Keep the three colored pil
 2. Which family is nevertheless in?
 3. Choose the signal word: Bats are mammals. ___, they can fly. (However, Therefore, For example)
 4. Choose the signal word: Fatima's soccer team practiced every day. ___, they won the championship. (As a result, Although, Similarly)
-5. Choose the signal word: Dogs need exercise every day. ___, cats need daily playtime to stay healthy. (Similarly, In contrast, Consequently)
+5. Choose the signal word: Dogs need exercise every day. ___, cats need exercise every day too. (Similarly, In contrast, Consequently)
 6. Join these two sentences with although: The lake was cold. Nadia and Olu went swimming.
 7. Join these two sentences with moreover: Biking to school is fun. It is good exercise.
 8. From the passage, what is precipitation? Name three kinds.
 9. Explain evaporation and condensation in your own words. Use as a result once.
 10. Write three sentences about your favorite season. Use in addition, however and therefore.
 
-**Answer key:** 1. addition 2. contrast 3. However, because flying is surprising for a mammal 4. As a result 5. Similarly, because both pets need something every day 6. Although the lake was cold, Nadia and Olu went swimming. (or Nadia and Olu went swimming, although the lake was cold.) 7. Biking to school is fun; moreover, it is good exercise. (or Biking to school is fun. Moreover, it is good exercise.) 8. water that falls from clouds; rain, snow, sleet or hail (any three) 9. Any correct explanation, such as The sun heats water and it evaporates, turning into water vapor. The vapor rises and cools; as a result, it condenses into tiny drops that form clouds. 10. Any three sentences that use each signal word for its own job, such as Summer is my favorite season because we swim. In addition, there's no school. However, it can get very hot. Therefore, we go to the pool a lot.
+**Answer key:** 1. addition 2. contrast 3. However, because flying is surprising for a mammal 4. As a result 5. Similarly, because the two pets need the same thing 6. Although the lake was cold, Nadia and Olu went swimming. (or Nadia and Olu went swimming, although the lake was cold.) 7. Biking to school is fun; moreover, it is good exercise. (or Biking to school is fun. Moreover, it is good exercise.) 8. water that falls from clouds; rain, snow, sleet or hail (any three) 9. Any correct explanation, such as The sun heats water and it evaporates, turning into water vapor. The vapor rises and cools; as a result, it condenses into tiny drops that form clouds. 10. Any three sentences that use each signal word for its own job, such as Summer is my favorite season because we swim. In addition, there's no school. However, it can get very hot. Therefore, we go to the pool a lot.
 
 In the app's game, your child makes the hand sign for the family before tapping an answer.
 
