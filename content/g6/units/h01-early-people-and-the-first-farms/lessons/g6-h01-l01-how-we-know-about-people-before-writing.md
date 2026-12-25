@@ -169,7 +169,7 @@ Put the cards, table and passage away. Your child works from memory, and explain
 
 - **"If they didn't find it, it didn't exist."** We trust what we can see. Go back to the kitchen slips and ask where the bread went. Then say together, "Not found is not the same as not there."
 - **"Archaeologists just guess."** It can sound that way when the words are "probably" and "perhaps". Turn one clue card face down and ask what they can no longer say. Each clue rules things out, which a guess doesn't.
-- **"Prehistoric people were less clever than us."** They had less stored knowledge, not less brain. Ask your child to make a five-hole flute from a bird's bone with stone tools. Where would they even begin?
+- **"Prehistoric people were less clever than us."** They had less stored knowledge, not less brain. Ask, "How would you make a flute with five neat holes out of a bird's bone, with only stone tools? Where would you even begin?"
 
 ## Quick check
 

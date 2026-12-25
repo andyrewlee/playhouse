@@ -70,65 +70,115 @@
       { "type": "show", "say": "Nobody planned the farming revolution. So how did it happen?", "show": [{ "text": "wild" }, { "text": "farmed" }] },
       {
         "type": "choose",
-        "say": "A few wild wheat plants hold on to their ripe seeds. Why did they become common in people's fields?",
+        "say": "In the seed game, nobody picked out the beans. Why did they take over the field?",
         "options": [
-          { "text": "They grew taller than the rest" },
-          { "text": "Their seeds were still there to be gathered and sown" },
-          { "text": "Farmers disliked the other kind" }
+          {"text": "The farmers liked them better."},
+          {"text": "Beans are bigger than pennies, so they grew faster and pushed them out."},
+          {"text": "All of them were gathered and sown, while many pennies fell and were lost."},
+          {"text": "Pennies can't grow."},
+          {"text": "Beans are luckier."}
         ],
-        "answer": 1,
-        "hints": ["Where are the other plants' seeds by harvest time?", "Seeds that fall on the ground never get into the basket."]
+        "answer": 2,
+        "hints": [
+          "What happened to the tails at each harvest?",
+          "What happened to every single bean at each harvest?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Farming began in Mexico and in China. What is the best explanation?",
+        "say": "Farming began in Mexico and in China. Which clue best shows that they started separately?",
         "options": [
-          { "text": "People in each place worked it out for themselves" },
-          { "text": "Chinese farmers sailed over to teach it" },
-          { "text": "Everyone met in one place first" }
+          {"text": "Both had farmers."},
+          {"text": "Both places are warm."},
+          {"text": "They grew different crops, with an ocean between them."},
+          {"text": "Both used stone tools to cut and grind their grain."},
+          {"text": "China is bigger."}
         ],
-        "answer": 0,
-        "hints": ["What lay between them, and did they grow the same plants?", "Different crops and a wide ocean point to separate beginnings."]
-      },
-      {
-        "type": "order",
-        "say": "Put these in the order they happened in the Fertile Crescent.",
-        "items": [{ "text": "Foragers gather wild grain" }, { "text": "People plant fields" }, { "text": "Large towns grow" }],
-        "hints": ["What has to be there before you can plant it?", "Wild grain was gathered long before farming. Large towns needed a lot of food first."]
+        "answer": 2,
+        "hints": [
+          "What would you expect to find if one had taught the other?",
+          "Which choice is about a difference, and not about something they shared?"
+        ]
       },
       {
         "type": "sort",
-        "say": "As farming began, was this a change or a continuity?",
-        "bins": [{ "text": "Change" }, { "text": "Continuity" }],
+        "say": "As farming began, was each one a change, a continuity or some of each?",
+        "bins": [{"text": "Change"}, {"text": "Continuity"}, {"text": "Some of each"}],
         "items": [
-          { "text": "families own fields", "bin": 0 },
-          { "text": "people tell stories", "bin": 1 },
-          { "text": "goats live with people", "bin": 0 },
-          { "text": "people mourn their dead", "bin": 1 }
+          {"text": "People store a year of grain.", "bin": 0},
+          {"text": "People tell stories.", "bin": 1},
+          {"text": "People hunt.", "bin": 2},
+          {"text": "People own fields.", "bin": 0},
+          {"text": "People bury their dead with care.", "bin": 1},
+          {"text": "People eat wild plants.", "bin": 2}
         ],
-        "hints": ["Would a forager's child have known this too?", "Continuity goes on as before. A change is new."]
+        "hints": [
+          "Would a forager's child have known this too?",
+          "Did it stop, did it go on just the same, or did it go on but matter less?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put the chain in order, from cause to effect.",
+        "items": [
+          {"text": "The ice age ends, and the climate gets steadier."},
+          {"text": "Wild grain spreads, and people settle near it."},
+          {"text": "People sow some of the seed."},
+          {"text": "There is more food, so more people can live there."},
+          {"text": "The village must have its fields to survive."}
+        ],
+        "hints": [
+          "Read each step with \"so\" before the next. Does it make sense?",
+          "What had to be there before anyone could sow it?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why couldn't a big farming village simply go back to gathering wild food?",
+        "say": "Why couldn't a big farming village go back to gathering wild food?",
         "options": [
-          { "text": "Everyone had forgotten what plants were" },
-          { "text": "Wild food had all become poisonous" },
-          { "text": "There were too many people for the wild food nearby" }
+          {"text": "Everyone had forgotten what plants were."},
+          {"text": "There were too many people for the wild food."},
+          {"text": "Wild food had become poisonous."},
+          {"text": "A law said that they must farm."},
+          {"text": "They liked grinding grain."}
         ],
-        "answer": 2,
-        "hints": ["What happened to the number of people once there were fields?", "Fields feed more people than wild land the same size."]
+        "answer": 1,
+        "hints": [
+          "What had happened to the number of people since the fields began?",
+          "How far can you walk in a day to gather food, and how many will that feed?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Many early farmers' skeletons show worn teeth and strained knees. What does that suggest?",
+        "say": "Many skeletons at Abu Hureyra had bent toe joints, strained knees and strained backs. Why did scientists think of a daily job, and not one bad accident?",
         "options": [
-          { "text": "Farming fed more people but was hard on bodies" },
-          { "text": "Farming made everybody healthier" },
-          { "text": "Farmers never ate grain" }
+          {"text": "The same marks were on many people, in the same joints."},
+          {"text": "The bones were very old."},
+          {"text": "The bones were found near a river."},
+          {"text": "Accidents never hurt toes."},
+          {"text": "The people wrote about their work."}
         ],
         "answer": 0,
-        "hints": ["How was grain turned into flour?", "Kneeling to grind strained the joints, and grit from the stones wore down teeth."]
+        "hints": [
+          "What would one accident do? How many people would it hurt, and where?",
+          "What did you feel after a minute of kneeling and pushing?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence gives the fairest picture of early farming?",
+        "options": [
+          {"text": "It made everyone healthier at once, because there was more food."},
+          {"text": "It was a terrible mistake."},
+          {"text": "It changed nothing."},
+          {"text": "It fed far more people, but it brought hard work and more disease."},
+          {"text": "It was one clever person's invention, and everyone soon copied it."}
+        ],
+        "answer": 3,
+        "hints": [
+          "What would the full grain store say? What would the toes say?",
+          "Which choice has room for both?"
+        ]
       },
       { "type": "done", "say": "You can explain a revolution that nobody noticed!", "offscreen": "Ask someone: what did our family start doing that we could never go back from now?" }
     ]

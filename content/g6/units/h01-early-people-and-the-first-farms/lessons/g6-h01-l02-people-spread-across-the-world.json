@@ -70,64 +70,113 @@
       {
         "type": "order",
         "say": "Which did people reach first? Put them in order, earliest first.",
-        "items": [{ "text": "Australia" }, { "text": "Europe" }, { "text": "New Zealand" }],
-        "hints": ["Which one is far from everything, across a huge ocean?", "New Zealand was last, only about 700 years ago. Australia was the surprise: more than 50,000 years ago."]
+        "items": [
+          {"text": "Australia"},
+          {"text": "Europe"},
+          {"text": "the far north of Siberia"},
+          {"text": "Hawai'i"}
+        ],
+        "hints": [
+          "Which one needs a voyage across a huge ocean?",
+          "Which place on your map surprised you by being so early?"
+        ]
       },
       {
         "type": "choose",
-        "say": "In the ice age, why could people live on land between Siberia and Alaska?",
+        "say": "In the ice age, people could live on land between Siberia and Alaska. Why was it dry?",
         "options": [
-          { "text": "They built a bridge of ice" },
-          { "text": "The sea was lower, so the land was dry" },
-          { "text": "The continents were closer together" }
+          {"text": "The ice made a bridge over the water."},
+          {"text": "So much water was frozen on land that the sea was lower."},
+          {"text": "The continents were closer together."},
+          {"text": "Volcanoes pushed the sea floor up."},
+          {"text": "It never rained."}
         ],
         "answer": 1,
-        "hints": ["Where was a lot of the world's water at that time?", "Water frozen into ice on land isn't in the sea."]
-      },
-      {
-        "type": "choose",
-        "say": "Blades in a mainland cave are made of stone from an island. What does that prove?",
-        "options": [
-          { "text": "Someone crossed the water" },
-          { "text": "The island had a city" },
-          { "text": "The stone floated over" }
-        ],
-        "answer": 0,
-        "hints": ["How could a heavy stone get from an island to a cave?", "You don't need to find the boat to know there was a crossing."]
-      },
-      {
-        "type": "choose",
-        "say": "Which of these is the best example of diffusion?",
-        "options": [
-          { "text": "A river floods a village" },
-          { "text": "A family stays in one valley" },
-          { "text": "Traders bring a new way to weave, and others copy it" }
-        ],
-        "answer": 2,
-        "hints": ["Diffusion is about ideas and skills. In which one does a skill move?", "Look for something that starts with one group and is taken up by another."]
+        "hints": [
+          "In your dish, what did the cup stand for?",
+          "Did you add any land, or did you move some of the water?"
+        ]
       },
       {
         "type": "sort",
-        "say": "What helped people move: a feature of the environment, or a technology?",
-        "bins": [{ "text": "Environment" }, { "text": "Technology" }],
+        "say": "What opened the door: a feature of the environment, or a technology?",
+        "bins": [{"text": "Environment"}, {"text": "Technology"}],
         "items": [
-          { "text": "lower seas", "bin": 0 },
-          { "text": "sewn clothing", "bin": 1 },
-          { "text": "a coast full of shellfish", "bin": 0 },
-          { "text": "a voyaging canoe", "bin": 1 }
+          {"text": "lower seas", "bin": 0},
+          {"text": "a voyaging canoe", "bin": 1},
+          {"text": "a coast full of shellfish", "bin": 0},
+          {"text": "sewn clothing for the cold", "bin": 1},
+          {"text": "a warmer, wetter climate", "bin": 0},
+          {"text": "carrying and using fire", "bin": 1}
         ],
-        "hints": ["Did somebody have to make it?", "Technology is something people invent. The environment is what is there already."]
+        "hints": [
+          "Did somebody have to make it or learn to do it?",
+          "Would it have been there with no people at all?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Two very different tests give nearly the same date for a footprint. What should we think?",
+        "say": "Blades in a cave on the Greek mainland are made of stone from the island of Melos. No boat has been found. What does the stone prove?",
         "options": [
-          { "text": "The date is proved for ever" },
-          { "text": "We can be more sure, and should keep checking" },
-          { "text": "Both tests must be broken" }
+          {"text": "People crossed the water somehow."},
+          {"text": "Nothing, because there is no boat."},
+          {"text": "The cave was once on the island."},
+          {"text": "The people of Melos ruled the mainland."},
+          {"text": "The stone floated over."}
         ],
-        "answer": 1,
-        "hints": ["Would two separate mistakes be likely to give the same answer?", "Agreement makes a date stronger. It doesn't end the questions."]
+        "answer": 0,
+        "hints": [
+          "Was Melos an island at that time? Can obsidian float?",
+          "How can you know that something happened without finding the thing that did it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which is an example of diffusion?",
+        "options": [
+          {"text": "A river floods, and a village moves uphill."},
+          {"text": "A family stays in one valley for 500 years."},
+          {"text": "Traders bring a new way to weave, and their hosts take it up."},
+          {"text": "Two groups who never meet each invent a pot."},
+          {"text": "The sea rises and covers a camp."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Diffusion is about ideas and skills. In which one does a skill travel?",
+          "Look for something that starts with one group and is taken up by another."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Scientists dated the White Sands footprints with water plant seeds, then with tree pollen, and then with grains of sand. All three gave close dates. What is the best conclusion?",
+        "options": [
+          {"text": "The date is proved forever."},
+          {"text": "Two of the tests were a waste."},
+          {"text": "All three tests must share the same mistake."},
+          {"text": "We can be surer of the date, and should go on checking."},
+          {"text": "The footprints are too old to date."}
+        ],
+        "answer": 3,
+        "hints": [
+          "What was the worry about the first test? Did the others have the same problem?",
+          "Is \"surer\" the same as \"certain\"?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Kai says, \"Long ago, a group set out from Africa to find Australia.\" What would you tell Kai?",
+        "options": [
+          {"text": "That's right, and it took them a year."},
+          {"text": "They set out from Europe."},
+          {"text": "They were lost the whole time."},
+          {"text": "They followed a map of the stars to Australia."},
+          {"text": "Nobody planned it. Each generation moved a little farther."}
+        ],
+        "answer": 4,
+        "hints": [
+          "Did anybody know that Australia was there?",
+          "If a camp moves 20 km in each generation, how many people's lives does the trip take?"
+        ]
       },
       { "type": "done", "say": "You can explain how people filled a whole planet, a little at a time!", "offscreen": "Pick one food in your kitchen. Find out where the plant first grew, and guess how it traveled to you." }
     ]

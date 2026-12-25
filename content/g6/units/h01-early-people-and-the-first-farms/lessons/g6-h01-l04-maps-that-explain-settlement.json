@@ -67,70 +67,116 @@
       { "type": "show", "say": "A list tells you names. A map can tell you why. Let's read some.", "show": [{ "text": "dots" }, { "text": "rain" }, { "text": "rivers" }] },
       {
         "type": "choose",
-        "say": "Early farming villages in the Fertile Crescent lie in a wide arc. What did most of them share?",
+        "say": "On your map, the early farming villages lie in an arc along the hills. What did most of them share?",
         "options": [
-          { "text": "Enough rain to grow crops" },
-          { "text": "A harbor on the sea" },
-          { "text": "Walls to join them together" }
+          {"text": "a harbor on the sea"},
+          {"text": "a wall joining them together"},
+          {"text": "the same king"},
+          {"text": "a desert on every side"},
+          {"text": "enough rain to grow crops"}
         ],
-        "answer": 0,
-        "hints": ["What does wheat need, before anyone digs channels?", "The arc follows the wetter land along the hills."]
+        "answer": 4,
+        "hints": [
+          "What did the green line show?",
+          "What does wheat need, before anyone has dug a channel?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Later, great cities grew where it hardly rained. How was that possible?",
+        "say": "Later, great cities such as Ur and Uruk grew where it hardly rains. How could they feed thousands of people?",
         "options": [
-          { "text": "People there ate only fish" },
-          { "text": "The rain moved south" },
-          { "text": "People led river water to their fields" }
+          {"text": "They ate only fish."},
+          {"text": "The rain moved south."},
+          {"text": "People led river water to their fields."},
+          {"text": "Sand is better than soil for wheat."},
+          {"text": "They moved every summer."}
         ],
         "answer": 2,
-        "hints": ["What ran right past those cities?", "Bringing water to dry fields has a name: irrigation."]
+        "hints": [
+          "What do the blue lines on your map run past?",
+          "If the sky won't water the field, what else could?"
+        ]
       },
       {
         "type": "choose",
-        "say": "One village sits far from any river, on dry land. What is the best next step?",
+        "say": "Village F sits far from the river on the dry side. What is the best next step?",
         "options": [
-          { "text": "Rub it out, because it spoils the pattern" },
-          { "text": "Look for something the map isn't showing, like a spring" },
-          { "text": "Decide the pattern was wrong everywhere" }
+          {"text": "Look for something the map doesn't show, such as a spring."},
+          {"text": "Rub it out, because it spoils the pattern."},
+          {"text": "Move it next to the river."},
+          {"text": "Decide that the whole pattern is wrong."},
+          {"text": "Say that the villagers didn't need water."}
         ],
-        "answer": 1,
-        "hints": ["Could there be water that isn't drawn?", "A dot that doesn't fit is a clue, not a mistake."]
+        "answer": 0,
+        "hints": [
+          "What did you find out about Jericho?",
+          "Is a dot that doesn't fit a mistake, or a clue?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Which of these can you read from a map with dots and rivers, and which can't you?",
-        "bins": [{ "text": "Map shows it" }, { "text": "Map can't show it" }],
+        "say": "Can you read it from a map with dots and rivers?",
+        "bins": [{"text": "The map shows it"}, {"text": "The map can't show it"}],
         "items": [
-          { "text": "how close a town is to water", "bin": 0 },
-          { "text": "what people believed", "bin": 1 },
-          { "text": "which towns are near each other", "bin": 0 },
-          { "text": "whether they were happy", "bin": 1 }
+          {"text": "how close a town is to water", "bin": 0},
+          {"text": "what people believed", "bin": 1},
+          {"text": "which towns are near each other", "bin": 0},
+          {"text": "whether the towns got along", "bin": 1},
+          {"text": "which side of the river most towns are on", "bin": 0},
+          {"text": "why one town was abandoned", "bin": 1}
         ],
-        "hints": ["Is it about where, or about what people thought and felt?", "Maps are good at distance and direction. Feelings and beliefs need other sources."]
+        "hints": [
+          "Is it about where, or about what people thought and did?",
+          "Could you put your finger on it?"
+        ]
       },
       {
         "type": "choose",
-        "say": "A map has no dots in a large forest. What is the safest thing to say?",
+        "say": "A map shows no ancient villages in a large forest. Nela says, \"So nobody lived there.\" What should you ask Nela? Choose every one.",
         "options": [
-          { "text": "Nobody ever lived in the forest" },
-          { "text": "Everybody left the forest" },
-          { "text": "No sites have been found there yet" }
+          {"text": "Has anybody looked there?"},
+          {"text": "Could trees be hiding them?"},
+          {"text": "Is the forest pretty?"},
+          {"text": "Did they build in wood, which rots?"},
+          {"text": "Is green the right color for a forest?"}
         ],
-        "answer": 2,
-        "hints": ["Has anybody looked under the trees?", "Not found isn't the same as not there."]
+        "answer": [0, 1, 3],
+        "hints": [
+          "What are the reasons a place might be missing from a map?",
+          "Which questions could change Nela's mind?"
+        ]
       },
       {
         "type": "choose",
-        "say": "You want to know if a town grew because of a railroad. Which layer helps most?",
+        "say": "You want to know if a town grew because of a railroad. Which layer would help most?",
         "options": [
-          { "text": "Rail lines, with the year each was built" },
-          { "text": "Average summer temperature" },
-          { "text": "The names of the streets" }
+          {"text": "the average summer temperature"},
+          {"text": "the rail lines, with the year each was built"},
+          {"text": "the names of the streets"},
+          {"text": "the height of the hills"},
+          {"text": "where the parks are"}
         ],
-        "answer": 0,
-        "hints": ["You need to compare when the town grew with something. With what?", "If the town grew just after the line came, that is a good clue."]
+        "answer": 1,
+        "hints": [
+          "You need to compare when the town grew with something. With what?",
+          "Which layer has both a place and a date?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why were spy photos from the 1960s better than new, sharper ones for finding old mounds?",
+        "options": [
+          {"text": "Old cameras were better."},
+          {"text": "The spies were looking for mounds and marked each one they found."},
+          {"text": "New photos are in color."},
+          {"text": "Many mounds have been built over, flattened or flooded since."},
+          {"text": "The old photos had labels on them."}
+        ],
+        "answer": 3,
+        "hints": [
+          "What has happened to the land in the years since then?",
+          "Can a sharp photo show something that is gone?"
+        ]
       },
       { "type": "done", "say": "You can make a map that answers a question!", "offscreen": "Look at a map of your town. Find a cluster of shops or homes, and explain why it is just there." }
     ]

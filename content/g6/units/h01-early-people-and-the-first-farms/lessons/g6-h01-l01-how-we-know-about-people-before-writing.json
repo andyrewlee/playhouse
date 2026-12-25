@@ -68,67 +68,116 @@
       { "type": "show", "say": "For most of human history, nobody wrote anything down. Let's see how well you can read things instead.", "show": [{ "text": "bone" }, { "text": "stone" }, { "text": "clay" }] },
       {
         "type": "sort",
-        "say": "Buried in damp soil for 5,000 years: what usually lasts, and what usually rots?",
-        "bins": [{ "text": "Usually lasts" }, { "text": "Usually rots" }],
+        "say": "Buried in damp soil for 5,000 years: what happens to each thing?",
+        "bins": [{"text": "Usually lasts"}, {"text": "Usually rots"}],
         "items": [
-          { "text": "stone blade", "bin": 0 },
-          { "text": "reed basket", "bin": 1 },
-          { "text": "fired clay pot", "bin": 0 },
-          { "text": "leather shoe", "bin": 1 },
-          { "text": "loaf of bread", "bin": 1 }
+          {"text": "a stone blade", "bin": 0},
+          {"text": "a reed basket", "bin": 1},
+          {"text": "a fired clay pot", "bin": 0},
+          {"text": "a leather shoe", "bin": 1},
+          {"text": "a gold bead", "bin": 0},
+          {"text": "a loaf of bread", "bin": 1}
         ],
-        "hints": ["Which of these did a plant or an animal grow?", "Tiny living things in wet soil eat plants, skins and food. They can't eat stone or fired clay."]
+        "hints": [
+          "Which of these did a plant or an animal grow?",
+          "What do tiny living things in wet soil eat?"
+        ]
       },
       {
         "type": "choose",
-        "say": "A site has hundreds of stone tools and no wooden ones. What is the best conclusion?",
+        "say": "A site has 400 stone tools and no baskets. What can the diggers safely say?",
         "options": [
-          { "text": "The people never used wood" },
-          { "text": "There were no trees nearby" },
-          { "text": "Wooden tools may have rotted away" }
+          {"text": "No baskets have been found, and they may have rotted."},
+          {"text": "The people had no baskets."},
+          {"text": "The people didn't know how to weave."},
+          {"text": "Stone tools were used in place of baskets."},
+          {"text": "Somebody stole the baskets."}
         ],
-        "answer": 2,
-        "hints": ["What happens to wood in damp ground?", "Not finding something doesn't prove it was never there."]
-      },
-      {
-        "type": "choose",
-        "say": "Three layers of soil lie one on top of another, never disturbed. Where is the oldest object?",
-        "options": [{ "text": "in the bottom layer" }, { "text": "in the middle layer" }, { "text": "in the top layer" }],
         "answer": 0,
-        "hints": ["Which layer had to be there first?", "Each new layer settles on top of the ones before it."]
+        "hints": [
+          "What does damp ground do to a basket?",
+          "Which choice says only what the diggers really know?"
+        ]
       },
       {
         "type": "choose",
-        "say": "You want to know where the metal in an old axe was mined. What would help most?",
+        "say": "A clay lamp has no writing on it. Which clues would help you work out its AGE? Choose every one.",
         "options": [
-          { "text": "Weighing the axe" },
-          { "text": "Comparing its metal with ore from different mines" },
-          { "text": "Asking who owns it now" }
+          {"text": "Charcoal in the same layer is 3,000 years old."},
+          {"text": "It fits in your hand."},
+          {"text": "Lamps just like it come from dated tombs."},
+          {"text": "It is chipped."},
+          {"text": "It is brown."}
+        ],
+        "answer": [0, 2],
+        "hints": [
+          "Which clues bring in something else that has a date?",
+          "If you changed that clue, would your answer about the age change?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The copper in Ötzi's axe came from southern Tuscany, hundreds of kilometers away. What do we know for sure?",
+        "options": [
+          {"text": "Ötzi walked to Tuscany."},
+          {"text": "The copper made the journey somehow."},
+          {"text": "A trader gave Ötzi the axe."},
+          {"text": "Ötzi was born in Tuscany."},
+          {"text": "There was no copper in the Alps."}
         ],
         "answer": 1,
-        "hints": ["Which of these brings in another source to compare with?", "Ore from different places has a different mix of traces in it."]
+        "hints": [
+          "Through how many pairs of hands could an axe pass?",
+          "The metal shows where it began. Does it show how it traveled?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "What does each clue about the bone tube tell you?",
+        "items": [
+          {"text": "It comes from a vulture's wing."},
+          {"text": "The layer it lay in is at least 35,000 years old."},
+          {"text": "Pieces of seven more came from caves nearby."}
+        ],
+        "spots": [{"text": "when"}, {"text": "what it is made of"}, {"text": "that people there often made them"}],
+        "answer": [1, 0, 2],
+        "layout": "column",
+        "hints": [
+          "Which clue is about time?",
+          "Would one find on its own tell you what people often did?"
+        ]
       },
       {
         "type": "choose",
-        "say": "An axe's copper came from a mine 500 km away from where the axe was found. What do we know for sure?",
+        "say": "If Ötzi had been buried in damp soil, a label might say, \"Man with dagger blade.\" What is wrong with that label?",
         "options": [
-          { "text": "The owner walked to the mine" },
-          { "text": "The owner bought it from a miner" },
-          { "text": "The copper made the journey somehow" }
+          {"text": "It is false, because he had no dagger."},
+          {"text": "It gives his real name away."},
+          {"text": "It says too much."},
+          {"text": "Every word is true, but it gives a misleading picture."},
+          {"text": "Nothing is wrong with it."}
         ],
-        "answer": 2,
-        "hints": ["Could it have passed through several people's hands?", "The metal shows where it began. It doesn't show who carried it."]
+        "answer": 3,
+        "hints": [
+          "What else did he have with him in the ice?",
+          "Can something be true and still leave out the most important part?"
+        ]
       },
       {
         "type": "choose",
         "say": "Which question about a 40,000-year-old flute is hardest to answer from the ground?",
         "options": [
-          { "text": "What is it made of?" },
-          { "text": "What tune did people play on it?" },
-          { "text": "Which layer was it in?" }
+          {"text": "What is it made of?"},
+          {"text": "How long is it?"},
+          {"text": "Which layer was it in?"},
+          {"text": "What tools cut the holes?"},
+          {"text": "What tune did people play on it?"}
         ],
-        "answer": 1,
-        "hints": ["Which of these left something you could hold or measure?", "Sound is gone as soon as it is made."]
+        "answer": 4,
+        "hints": [
+          "Which of these left something you could hold, measure or compare?",
+          "What disappears the moment it is made?"
+        ]
       },
       { "type": "done", "say": "You can read a thing with no words on it, and say what it leaves out!", "offscreen": "Choose one object in your home. Tell someone what it would say about you in 5,000 years, and what it would get wrong." }
     ]
