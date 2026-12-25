@@ -31,7 +31,7 @@ About 10 minutes.
 
 **Do:** Read Teddy's note: "The party had 3 1/4 pizzas. We ate 1 3/4. 3 - 1 = 2 and 3/4 - 1/4 = 2/4, so 2 2/4 pizzas are left."
 
-**Say:** "Teddy sounds very sure. Is Teddy right? What do you think he did?"
+**Say:** "Teddy sounds very sure. Is Teddy right? How do you think Teddy got that?"
 
 **Your child:** Often "Yes, that looks right." Don't correct it yet. Say "Let's build the party and find out."
 

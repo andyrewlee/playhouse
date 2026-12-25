@@ -85,7 +85,7 @@ Your child works the printed page. The paper pieces and the quarters can stay on
 9. A chocolate bar has 6 equal squares. Dev eats 7 squares from two bars. Is 7/6 of a bar more or less than 1 bar? How do you know?
 10. Farah says 4/10 = 10 × 1/4. Fix Farah's equation.
 
-**Answer key:** 1. 5. 2. 1/10. 3. 1/6 + 1/6 + 1/6 + 1/6. 4. 7/10 = 7 × 1/10. 5. 7/12. 6. 6 × 1/5. 7. 9/3, which is 3 whole cups (3 thirds in each cup). 8. 1/8, and 11 of them (11/8 = 11 × 1/8). 9. More: 6 sixths make 1 bar, and 7/6 is one more sixth. 10. 4/10 = 4 × 1/10.
+**Answer key:** 1. 5. 2. 1/10. 3. 1/6 + 1/6 + 1/6 + 1/6. 4. 7/10 = 7 × 1/10. 5. 7/12. 6. 6 × 1/5 (2 × 3/5 and 3 × 2/5 are true too; ask for the one with a unit fraction). 7. 9/3, which is 3 whole cups (3 thirds in each cup). 8. 1/8, and 11 of them (11/8 = 11 × 1/8). 9. More: 6 sixths make 1 bar, and 7/6 is one more sixth. 10. 4/10 = 4 × 1/10.
 
 In the app game, have your child say each times fact aloud before tapping, as they did for each train.
 

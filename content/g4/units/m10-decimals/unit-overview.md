@@ -25,7 +25,7 @@ Each lesson takes two days (day 1 teaches, day 2 practices), and the unit check 
 
 Everything is household or paper. Keep these in a box for the unit:
 
-- 10 dimes and 40 pennies (paper coins are fine), and a dollar bill or a paper dollar
+- 11 dimes and 40 pennies (paper coins are fine), and a dollar bill or a paper dollar
 - Hundredths grids: squares about 10 cm on each side split into 10 by 10 small squares, drawn with a ruler or outlined on centimeter grid paper (make about 15)
 - A place value chart drawn on paper with ones, tenths and hundredths and a decimal point (made in lesson 3)
 - A meter stick or a tape measure with centimeters, and a ruler
