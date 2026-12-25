@@ -1,4 +1,5 @@
 import { NotSaved } from "@playhouse/family/session"
+import { pictureProblem } from "@playhouse/printables/picture-limits"
 import type { PictureBytes } from "./FamilyStore.ts"
 
 const MOST_BYTES = 256 * 1024
@@ -43,6 +44,8 @@ export const readPicture = (
 			throw new NotSaved(
 				`That picture is ${Math.ceil(bytes.length / 1024)} KB. Make it ${MOST_BYTES / 1024} KB or smaller.`,
 			)
+		const problem = pictureProblem(type, bytes)
+		if (problem !== undefined) throw new NotSaved(`That picture can't be used: ${problem}.`)
 		return { name, picture: { label, type, bytes: bytes.slice().buffer } }
 	}
 	if (given.svg !== undefined) {

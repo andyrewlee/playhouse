@@ -9,7 +9,8 @@
 		".": "./src/index.ts",
 		"./draw-pages": "./src/draw-pages.ts",
 		"./fonts": "./src/fonts.ts",
-		"./own-pictures": "./src/own-pictures.ts"
+		"./own-pictures": "./src/own-pictures.ts",
+		"./picture-limits": "./src/picture-limits.ts"
 	},
 	"scripts": {
 		"build": "tsc --noEmit",
