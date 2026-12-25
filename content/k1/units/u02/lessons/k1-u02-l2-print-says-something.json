@@ -63,7 +63,7 @@
         "skill_ids": ["print-meaning"],
         "instruction_for_parent": "You write your child's words in big capitals from the green dot. They draw in the box. Read it back together, left to right.",
         "layout": "free-draw",
-        "items": [{"pictures": [], "text": "", "task": "draw a picture for the note"}]
+        "items": [{"task": "draw a picture for the note", "writing_lines_for_parent": 3, "start_dot": true}]
       }
     ]
   },

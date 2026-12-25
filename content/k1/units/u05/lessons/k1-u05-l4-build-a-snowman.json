@@ -48,7 +48,7 @@
         "layout": "sequence",
         "items": [
           {"step": 1, "stroke": "circle", "task": "a big circle for the tummy"},
-          {"step": 2, "stroke": "circle", "task": "a smaller circle on top for the head"},
+          {"step": 2, "stroke": "circle", "size": "small", "task": "a smaller circle on top for the head"},
           {"step": 3, "stroke": "horizontal", "task": "a line out each side for arms"},
           {"step": 4, "stroke": "dots", "task": "dots for eyes and buttons"}
         ]

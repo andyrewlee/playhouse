@@ -2016,7 +2016,7 @@ def elements(d, ctx):
             blank = "your child's name in capitals"
         els.append(("blankname", blank) if blank else ("word", v))
     if d.get("stroke"):
-        els.append(("stroke", d["stroke"]))
+        els.append(("stroke", d["stroke"], d.get("size")))
     if d.get("pattern"):
         els.append(("pattern", d["pattern"] if isinstance(d["pattern"], list) else str(d["pattern"]).split()))
     fs = frame_spec(d, ctx)
@@ -2115,7 +2115,9 @@ def draw_element(c, el, box, ctx, scale=1.0, bottom=False, item=None):
         draw_text_block(c, f"Grown-up: write {el[1] or "your child\u2019s name"} here", x + w / 2, y + h / 2 + 18, w - 30,
                         PARENT_MIN, color=SOFT, max_lines=3)
     elif kind == "stroke":
-        draw_stroke(c, el[1], x + 6, y + 6, w - 12, h - 12, 1, ctx=ctx)
+        k = 0.6 if el[2] == "small" else 1
+        bw, bh = (w - 12) * k, (h - 12) * k
+        draw_stroke(c, el[1], x + (w - bw) / 2, y + (h - bh) / 2, bw, bh, 1, ctx=ctx)
     elif kind == "pattern":
         draw_pattern(c, el[1], x, y, w, h, ctx)
     elif kind == "frame":
@@ -2455,11 +2457,15 @@ def trace_cell(c, it, box, ctx):
             under = pf if round_or_cross and pics and not pt else None
             default_n = 4 if sk in ("vertical", "down") else 3 if round_or_cross else 2
             model = to_int(it.get("model_lines"), 0) or 0
+            cm = to_int(it.get("size_cm")) if round_or_cross else None
+            if cm:      # one, as big as it asks for (or as the box allows, which warns below)
+                side = min(cm * CM / 0.84, bh * 1.1, bw)
+                bx, by, bw, bh, default_n = bx + (bw - side) / 2, by + (bh - side) / 2, side, side, 1
             length = draw_stroke(c, stroke, bx, by, bw, bh, n_str or default_n, None if under else pf,
                                  None if under else pt, ctx, guide=guide, under=under, model=model)
-            want = it.get("min_length_cm", it.get("length_cm", it.get("min_size_cm")))
+            want = it.get("min_length_cm", it.get("length_cm", it.get("min_size_cm", cm)))
             if isinstance(want, (int, float)) and isinstance(length, (int, float)) and length < want * CM - 1:
-                ctx.notes.append(f"{sk} stroke is {length / CM:.1f} cm, shorter than min_length_cm {want}")
+                ctx.notes.append(f"{sk} stroke is {length / CM:.1f} cm, shorter than the {want} cm it asks for")
         elif letters:
             val, blank = letter_value(letters, ctx)
             if blank:
@@ -2921,6 +2927,8 @@ def lay_freedraw(c, items, top, ctx, page):
             ly = ry + 16 + k * 26
             c.line(x + 30, ly, x + w - 30, ly)
         c.restoreState()
+        if nl and it.get("start_dot"):     # where the words start, on the first line
+            start_dot(c, x + 20, ry + 16 + (nl - 1) * 26 + 6, r=5)
         if nl and not it.get("lines_label"):
             c.setFont("K1", PARENT_MIN); c.setFillColor(SOFT)
             c.drawString(x + 30, ry + 16 + nl * 26 - 12, "Grown-up writes your child's words here")

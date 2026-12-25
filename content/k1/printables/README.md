@@ -48,7 +48,7 @@ python3 lesson_pages.py k1-u03-m2       # just one lesson
 python3 lesson_pages.py k1-u03-m2 k1-u05-l2   # a few lessons
 ```
 
-The script prints one line per lesson (`OK`, `SKIP` if there is no printableSpec yet, or `FAIL`), plus `WARN` lines when a printableSpec uses a key or picture name it does not know, a removed picture name, or skill ids that are missing or not in the lesson's `skills`. It never stops on a bad spec: anything it cannot draw shows as a clean labelled box, and the warning tells you which lesson to fix. A full run (no lesson ids, default output folder) also deletes PDFs whose lesson id no longer has a lesson file (`DEL` lines).
+The script prints one line per lesson (`OK`, `SKIP` if there is no printableSpec yet, or `FAIL`), plus `WARN` lines when a printableSpec uses a key or picture name it does not know, a removed picture name, or skill ids that are missing or not in the lesson's `skills`. It never stops on a bad spec: anything it cannot draw shows as a clean labelled box, and the warning tells you which lesson to fix. `python3 -I test_pages.py` fails on any of these warnings and needs no emoji font, so GitHub runs it on each push. A full run (no lesson ids, default output folder) also deletes PDFs whose lesson id no longer has a lesson file (`DEL` lines).
 
 ## How to put your child's name on the pages
 

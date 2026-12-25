@@ -54,7 +54,7 @@
         "instruction_for_parent": "Read the small line under each picture to yourself. Point and ask: What is happening here? Your child tells it their way. Nothing to write.",
         "layout": "sequence",
         "items": [
-          {"pictures": ["goat"], "scene": "Little Goat trip-traps over the bridge."},
+          {"pictures": ["goat", "bridge"], "scene": "Little Goat trip-traps over the bridge."},
           {"pictures": ["goat", "water"], "scene": "Big Goat bumps the troll into the river."},
           {"pictures": ["goat", "flower"], "scene": "The goats eat on the hill."}
         ]
