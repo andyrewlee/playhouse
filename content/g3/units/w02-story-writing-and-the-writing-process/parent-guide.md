@@ -46,6 +46,23 @@ Think out loud: "There's a good story hiding here. What does Lena want? Let's sa
 - **Surprises from nowhere.** A dragon arrives because dragons are fun. Don't ban the dragon. Ask, "What would make a dragon come here?"
 - **Thinking that fixing the spelling is revising.** Spelling mistakes are easy to see, and adults tend to point to them first. Talk only about the story on the first read, and keep the pencil out of your hand.
 
+## What a good answer sounds like
+
+Here is one moment, written three ways.
+
+- **Good:** *"Pickle?" I wispered. I held the rail with both hands. Something thumped again, so I went up one more step.* I can see it, I know how they feel, and one thing leads to the next. The spelling can wait.
+- **Nearly:** *I was scared. I went up the stairs. Then I heard a thump.* It's in order, and it tells the feeling. Ask, "What did your hands do?"
+- **Not yet:** *I went up and then there was a cat and then we had pizza.* Ask, "What did you want, up there?" Then drop the pizza.
+
+**To mark a story**, ask:
+
+1. Does someone want something, and is something in the way?
+2. Is there a place where I can *see* a feeling?
+3. Does the same person tell it all the way through?
+4. Does the ending come from what happened?
+
+Say one star first, such as "I could feel the two hands on the rail." Then make one wish. Leave spelling for the last pass.
+
 ## Try it yourself
 
 1. Show, don't tell: rewrite "Dad was tired."

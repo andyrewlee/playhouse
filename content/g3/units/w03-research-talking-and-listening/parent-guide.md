@@ -48,6 +48,22 @@ Think out loud: "My question is how bees keep warm. If I copy this, I've only pr
 - **Waiting to talk instead of listening.** They have a great idea and they're afraid of losing it. Let them jot one word on a sticky note, so their ears are free again.
 - **Answering with one word.** You already know what they mean, so why say more? Look a little puzzled, and wait. A full sentence usually follows.
 
+## What a good answer sounds like
+
+They read, "In cold weather, honeybees gather close together in a ball and shiver", and write a note.
+
+- **Good:** *winter: bees bunch up + shiver = heat (bee book)*. Short, their own words, with the source.
+- **Nearly:** *bees shiver*. It's true, but in a week they won't know why. Ask, "When? What for?"
+- **Not yet:** The whole sentence, copied. Cover the page, and ask them to tell you.
+
+Someone says, "The boy was wrong to keep the coin." It's their turn.
+
+- **Good:** "I agree, because he hid it, so he knew it was wrong."
+- **Nearly:** "I agree." Wait, then say, "Because...?"
+- **Not yet:** "I liked the dog." Say, "Save the dog. What do you think about the coin?"
+
+**To mark a report**, ask: does it answer the question it started with? Are the facts in groups? Is it in their own words? If a sentence sounds like a grown-up wrote it, ask, "What does that mean?" If they can explain it, have them write what they just said.
+
 ## Try it yourself
 
 1. Which question is the right size for a week's project: "What is space?", "Is the moon round?" or "Why does the moon seem to change shape?"

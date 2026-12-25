@@ -49,6 +49,22 @@ Think out loud: "I don't know *famished*. What happens around it? She'd been on 
 - **Half-reading a word with parts.** They see *fear* in *fearless* and say "scared". The part they know shouts louder than the ending. Put a finger on the ending and ask what it adds.
 - **Taking the first dictionary meaning.** It's at the top, and it feels like the main one. Cover it for a moment and read the others first.
 
+## What a good answer sounds like
+
+You ask, "What does *famished* mean, and how do you know?"
+
+- **Good:** "Really hungry. She ate two sandwiches and an apple and soup." A meaning, with a clue.
+- **Nearly:** "Hungry." Ask, "What makes you think so? A little or a lot?"
+- **Not yet:** "Famous." It looks alike. Have them put *famous* in the sentence and listen.
+
+You ask, "What does *took steps to fix the road* mean?"
+
+- **Good:** "They started doing things to fix it. Nobody was really walking."
+- **Nearly:** "They fixed it." Close. Ask, "Is it finished, or have they begun?"
+- **Not yet:** "They walked down the road." That's the literal meaning. Ask, "Would walking fix it?"
+
+You ask for a sentence with *suspect*. "I suspect my brother ate it, because he has crumbs on his shirt" is good: the clue is in there. "I suspect my brother" is nearly there. Ask, "What did you see?"
+
 ## Try it yourself
 
 1. "Unlike his messy brother, Theo is *tidy*." What sort of clue is there, and what does *tidy* mean?

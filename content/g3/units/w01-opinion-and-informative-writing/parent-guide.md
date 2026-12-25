@@ -51,6 +51,23 @@ Think out loud: "The opinion is there, right at the front. Good. Now, why? *It i
 - **Slipping opinions into the facts.** Children write "Octopuses are so cool" because they care, which is lovely. Ask, "Could someone disagree?" If so, it belongs in a different piece.
 - **Ending with a new idea.** They thought of something good at the last minute and don't want to lose it. Move it into the middle, and let the ending look back.
 
+## What a good answer sounds like
+
+Here is one paragraph, written three ways.
+
+- **Good:** *I think recess should be longer. One reason is that kids need to move. For example, after a long recess I can sit still for math. Thats why ten more minutes would help.* An opinion, a reason, a real example and an ending.
+- **Nearly:** *I think recess should be longer because kids need to move. Also it is fun. Also we like it.* There's one real reason, then two that say "it's fun". Ask, "When did you see that moving helped?"
+- **Not yet:** *Recess is fun. We play tag. I like tag.* Ask, "What do you want to change, and why?"
+
+**To mark a piece**, ask:
+
+1. Can I say in one sentence what they think, or what they're teaching?
+2. Does each reason or section have a fact or example under it?
+3. Do the linking words tell the truth about how things connect?
+4. Does the ending look back?
+
+Work on the first "no". For facts, also ask, "Is there an opinion hiding in here?"
+
 ## Try it yourself
 
 1. Fact or opinion? "Recess lasts 20 minutes." "Recess should be longer."

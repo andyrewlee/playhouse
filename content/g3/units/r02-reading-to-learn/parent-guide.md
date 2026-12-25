@@ -58,6 +58,22 @@ Think out loud: "The topic is earthworms. What about them? The part about no eye
 - **Picking the most exciting fact as the main idea.** Worms with no eyes! It's the bit they'll tell their friends. Ask whether the other sentences are about that fact too.
 - **Thinking that what came first must be the cause.** Tadpoles grow back legs before front legs, but one doesn't cause the other. Try saying "made it happen" between the two, and see whether it's true.
 
+## What a good answer sounds like
+
+You ask, "What's the main idea of the worm paragraph?"
+
+- **Good:** "Earthworms help gardens grow." It says something about worms, and the details fit under it.
+- **Nearly:** "Earthworms." That's the topic. Ask, "What about them?"
+- **Not yet:** "They have no eyes." Ask, "Are the other sentences about eyes?"
+
+You ask, "Which details hold it up?"
+
+- **Good:** "Their tunnels let in air and water, and the castings feed the soil."
+- **Nearly:** "They dig tunnels." Ask, "How does that help a garden?"
+- **Not yet:** "My uncle has worms for fishing." Enjoy it, then ask for two things from the page.
+
+A written answer is good when a person who hasn't read the page would understand it. *They help it because of the tunnels* leaves that person asking who *they* are. *Worms help a garden because their tunnels let in air* doesn't.
+
 ## Try it yourself
 
 1. "Penguins' feathers overlap like roof tiles. A layer of fat keeps them warm. They huddle in groups when the wind blows." What is the main idea?

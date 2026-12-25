@@ -58,6 +58,22 @@ Think out loud: "It never tells me. What does she want? The red kite. She counte
 - **Calling a feeling a trait.** A girl is scared on one page, so they say she's a scared person. Feelings are easier to see. Ask what she's like in the rest of the story.
 - **Retelling everything.** They loved the story and don't want to leave anything out. Give them five fingers and one sentence for each.
 
+## What a good answer sounds like
+
+You ask, "What is Rosa like? How do you know?"
+
+- **Good:** "Generous. She wanted the kite, but she spent her coins on string for Ben." A trait, and proof.
+- **Nearly:** "She's nice." It's true of many people. Ask, "What kind of nice? What did she do?"
+- **Not yet:** "She wants a kite." That's her motivation. Ask, "What does she do about it, and what does that show?"
+
+You ask for the central message.
+
+- **Good:** "Helping a friend can feel better than getting something."
+- **Nearly:** "Sharing." It's a topic. Ask, "What does the story say about sharing?"
+- **Not yet:** "She bought string." Ask, "What could *you* learn from that?"
+
+In writing, look for the same two parts: an answer, and the words that prove it. *Rosa is generous because she bought string for Ben* has both, so it's good, even in one sentence. A longer answer with no proof isn't better.
+
 ## Try it yourself
 
 1. "Max slammed the book shut and stared out the window." What might Max be feeling? What is your evidence?

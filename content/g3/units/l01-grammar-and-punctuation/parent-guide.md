@@ -58,6 +58,22 @@ Think out loud: "Who or what is this about? The bag. *Of apples* only tells me w
 - **"Two banana's."** An s at the end looks like it needs a mark, since they see so many. Ask "Does the banana own something?"
 - **"Because I was hungry." as a sentence.** It's a perfectly good answer when we're talking. On paper it leaves the reader hanging. Say it in a voice that trails off, and wait for the rest.
 
+## What a good answer sounds like
+
+You ask, "What is *quickly* doing in *The fox ran quickly*?"
+
+- **Good:** "It tells how he ran, so it's an adverb." The job comes first, then the name.
+- **Nearly:** "It's an adverb." Ask, "How can you tell?"
+- **Not yet:** "It describes the fox." Ask, "Is the *fox* quickly, or the *running*?"
+
+You ask for a sentence with *because*.
+
+- **Good:** *We stayed in because it rained.*
+- **Nearly:** *Because it rained.* Say it aloud, let your voice hang, and wait for the rest.
+- **Not yet:** *We stayed in it rained.* Ask them to tap the table where the first thought ends.
+
+**To mark a piece**, read it once for what it says. Then check three things, in this order: does each sentence finish a thought, do the verbs match, and are the capitals and marks there? Stop at the first that needs work. Mark the line, not the word, and let your child find it.
+
 ## Try it yourself
 
 1. In "The tall girl sang loudly", which word is the adjective and which is the adverb?

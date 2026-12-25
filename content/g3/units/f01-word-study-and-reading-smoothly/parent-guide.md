@@ -50,6 +50,22 @@ Think out loud: "Peel. I see *mis* at the front, so something is wrong. I see *t
 - **Guessing from the first few letters.** *Important* turns into "imagine". A guess is quicker than reading and is sometimes right. Cover the word and uncover it a piece at a time.
 - **Racing.** There's a chart, so speed looks like the prize. Ask "What happened in that part?" before you ever mention the time.
 
+## What a good answer sounds like
+
+They read *disagreement* in a sentence, and you ask what it means.
+
+- **Good:** "Dis-a-gree-ment. When people don't agree." They read it in parts and used the parts.
+- **Nearly:** They read it well, but say, "It's about agreeing." Cover *dis*, and ask what it adds.
+- **Not yet:** "Disappointment?" They guessed from the start. Cover the word, and uncover one piece at a time.
+
+They read a page aloud.
+
+- **Good:** It sounds like talking, with a pause at each period. A few slips, most of them fixed alone, are fine.
+- **Nearly:** The words are right, and the voice is flat. Read one sentence your way, and have them copy it.
+- **Not yet:** They stop at more than about one word in ten. The page is too hard for smooth reading. Choose an easier one.
+
+Afterward, "Nora heard a noise and went to look" is a good answer to "What happened?" "It was about stairs" is nearly there.
+
 ## Try it yourself
 
 1. Find the prefix, base word and suffix in *disagreement*, and say what the word means.
