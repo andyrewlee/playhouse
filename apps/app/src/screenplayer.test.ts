@@ -823,6 +823,22 @@ describe("screens the lesson writers asked for", () => {
 		expect(rows[1]!.chose).toBeUndefined()
 	})
 
+	test("letters and things in order: a short pause after each tile, as the rest slide over", async () => {
+		const say = "Put them in order."
+		const items = ["1", "2", "3"].map((text) => ({ text }))
+		await mount(one("k3", [{ type: "order", say, items } as never]))
+		const tray = () => host.querySelector(".sp-choices")!.className
+		expect(tray()).not.toContain("sp-slid")
+		await tap("1")
+		expect(tray()).toContain("sp-slid-1")
+		await tap("2")
+		// another name, or the pause would not start again
+		expect(tray()).toContain("sp-slid-0")
+		const css = await Bun.file(new URL("./styles.css", import.meta.url)).text()
+		expect(css).toMatch(/\.sp-slid-1 \{\s*animation: sp-next-pause 0\.35s !important;/)
+		expect(css).toMatch(/\.sp-slid-0 \{\s*animation: sp-moved-pause 0\.35s !important;/)
+	})
+
 	test("number line: counting down and skip counting by tens", async () => {
 		await mount(
 			one("k3", [

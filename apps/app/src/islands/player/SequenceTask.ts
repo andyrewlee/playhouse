@@ -115,9 +115,13 @@ const sequenceTask = <const Name extends string>(name: Name, seq: Sequence) =>
 			const showIdx = remaining.find(
 				(i) => nextLabel !== undefined && tiles[i]!.label === nextLabel,
 			)
+			// A tile was just taken and the rest slid over: a short pause (styles.css) keeps the second of two quick taps
+			// from pressing its neighbour. Two names in turn, so that it starts again with each tile.
+			const taps = model.used.length + model.wrong.length
+			const slid = taps > 0 && !props.solved && `sp-slid-${taps % 2}`
 			return h.div.children(
 				seq.slots(h, props, model.used, tiles),
-				h.div.class("sp-choices", `sp-n${visible.length}`).children(
+				h.div.class("sp-choices", `sp-n${visible.length}`, slid).children(
 					visible.map((i) => {
 						const show = props.hint >= 3 && i === showIdx
 						return h.button

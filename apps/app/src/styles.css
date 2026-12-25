@@ -476,6 +476,13 @@
 	.sp-choices.sp-moved-3 {
 		animation: sp-moved-pause 0.5s !important;
 	}
+	/* shorter where a child taps tile after tile: long enough for a double tap, too short to stop a quick speller */
+	.sp-choices.sp-slid-1 {
+		animation: sp-next-pause 0.35s !important;
+	}
+	.sp-choices.sp-slid-0 {
+		animation: sp-moved-pause 0.35s !important;
+	}
 	.sp-actions .btn,
 	.sp-done .btn,
 	.sp-check,
