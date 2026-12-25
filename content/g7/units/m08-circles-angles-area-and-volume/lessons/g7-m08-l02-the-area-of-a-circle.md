@@ -6,7 +6,7 @@ Your child will estimate the area of a circle by counting squares, then cut a pa
 
 ## Why it matters
 
-Children who know where A = πr² comes from rarely mix it up with C = 2πr. This lesson builds the formula from two ideas your child already owns: the area of a parallelogram (Grade 6) and the circumference (the last lesson). It also previews an idea behind calculus: cut a curved shape into thinner and thinner pieces until it behaves like a shape with straight sides.
+Which pizza is the better deal, how much lawn a sprinkler waters, how much paint a round tabletop takes: all of these are circle areas, and guessing from the width goes wrong. Children who know where A = πr² comes from rarely mix it up with C = 2πr. This lesson builds the formula from two ideas your child already owns: the area of a parallelogram (Grade 6) and the circumference (the last lesson).
 
 ## Prep
 

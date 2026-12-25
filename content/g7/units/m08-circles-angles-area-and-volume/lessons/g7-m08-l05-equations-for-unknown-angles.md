@@ -6,7 +6,7 @@ Your child will write and solve equations to find unknown angles written as expr
 
 ## Why it matters
 
-The angle facts tell your child what must be true; the equation writes that truth so it can be solved. That move, from a situation to an equation, is the heart of algebra. The last step matters as much as the others: x is usually not the answer, so your child learns to reread the question and check each angle in the picture.
+Nobody labels a chair leg (2x + 10)°, and your child may well say so. The figure is there to practice a move that works anywhere: say what must be true, write it as an equation, and solve it. The last step matters as much as the others: x is usually not the answer, so your child learns to reread the question and check each angle in the picture.
 
 ## Prep
 

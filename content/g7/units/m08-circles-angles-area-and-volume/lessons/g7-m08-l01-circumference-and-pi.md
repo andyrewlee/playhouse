@@ -6,7 +6,7 @@ Your child will measure real round objects and discover that the distance around
 
 ## Why it matters
 
-Your child is about to find one of the most famous numbers in mathematics with a piece of string. The big idea is that circumference is proportional to diameter, with π as the constant of proportionality from the start of this year. The next lesson uses circumference to explain the area of a circle, and Grade 8 uses π again for cylinders, cones and spheres.
+How far does a bike go in one turn of the wheel? How wide is a tree you can't cut? One number answers both, and your child is about to find it with a piece of string. People in Babylon, Egypt, China and India were all working it out long before anyone called it π. The big idea is that circumference is proportional to diameter, with π as the constant of proportionality from the start of this year. The next lesson uses circumference to explain the area of a circle, and Grade 8 uses π again for cylinders, cones and spheres.
 
 ## Prep
 
