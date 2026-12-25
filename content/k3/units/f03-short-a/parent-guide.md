@@ -66,12 +66,10 @@ To check any spelling, count the sounds, then count the letters. A letter that f
 
 **Answers:** 1. *Sab* rhymes with *cab*. Nobody can remember or guess it, so it shows whether your child is truly using the sounds. 2. One way: *cat, mat, man*. 3. Everything they've been taught. They heard three sounds and wrote a letter that fits each one. Show the book spelling beside it, without any fuss.
 
-## If your child already reads
-
-Don't walk a reader through every lesson. Give this unit's check first, as a game. For each "secure" line, skip the lessons it names. Let them read the little book aloud once, then try the next unit's check the same way. The first unit with a "not yet" is where your lessons start.
-
-Checks ask for writing too, and many early readers write far less than they read. If only the writing parts are shaky, teach the writing lesson and skip the rest. The time you save goes to longer books you read together.
-
 ## Where this fits
 
 This grows straight out of blending by ear in the last unit. Next is short i, and then the middle letter starts to matter. If sounding out hasn't clicked by the end, stay with five or six stretchy words such as *mat*, *sat*, *man* and *fan* for another week. Speed comes later, by itself.
+
+**If your child already reads,** don't walk them through every lesson. Give this unit's check first, as a game. For each "secure" line, skip the lessons it names. Let them read the little book aloud once, then try the next unit's check the same way. The first unit with a "not yet" is where your lessons start.
+
+Checks ask for writing too, and many early readers write far less than they read. If only the writing parts are shaky, teach the writing lesson and skip the rest. The time you save goes to longer books you read together.

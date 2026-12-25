@@ -30,7 +30,7 @@ Hide six known sight word cards (me, here, for, come, said, look) under three up
 - **Ask, don't tell:** Ask "Which part of was do you think is tricky?" Ask "Why does little get hearts on the extra t and the e?" Spot the mistake: Teddy reads was as "saw". Is Teddy right? Which letter comes first?
 - **If your child is stuck:** First ask "What sound does the first letter make?" Then point to the heart: "What does this part say in this word?" Show them, then let them do the next one themselves.
 - **When they get it right:** Ask "How do you know that's down and not dog?" Then try it somewhere new: "Find was in a favorite story."
-- **Come back to it:** Two days later, tape a note that says "I was little." under a baby photo and let your child read it.
+- **Come back to it:** Two days later, tape a note that says "I was little." to a shoe or shirt your child has outgrown, and let them read it.
 
 ## Day 1: Teach, step by step (about 15 minutes)
 

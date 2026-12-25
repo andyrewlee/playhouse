@@ -128,7 +128,7 @@ Cup a hand behind your ear: that is the microphone. Your child picks a card, kee
 
 | If your child... | Try this |
 |---|---|
-| Reads short e as short i (pen as "pin"); the two sounds sit close in the mouth. | Hand under your child's chin, say pen and pin side by side: which dropped their chin? Then they touch the e and read again. |
+| Reads short e as short i (pen as "pin"); the two sounds sit close in the mouth. | Hand under your child's chin, say pen and pin side by side: which dropped their chin? Then they touch the e and read again. If pen and pin sound the same the way your family talks, use bed and bid instead. |
 | Says /b/ /e/ /d/ correctly, then blends it into "bad". | Blend again holding the e longer, /b/ eeee /d/, then faster each time until it is one word. |
 | Adds "uh" to each consonant ("buh-e-duh"). | Practice the stop sounds alone: lips together and pop, /b/. Then start with hen and net, where nothing pops. |
 | Reads the first letter and guesses (sees l, says "lion"). | Cover the word with a card and slide it right one letter at a time as your child says each sound. |
@@ -145,7 +145,7 @@ Cup a hand behind your ear: that is the microphone. Your child picks a card, kee
 1. Point to the e tile. "What sound does this letter make?" **Answer:** /e/ (as in egg), not the letter name
 2. Show the word card wet. "Read this word." **Answer:** wet, blended from /w/ /e/ /t/
 3. Show the word card beg. "Read this word." **Answer:** beg
-4. "Listen: ten, tin. Which one has /e/ in the middle?" **Answer:** ten
+4. "Listen: set, sit. Which one has /e/ in the middle?" **Answer:** set
 
 **Mastery:** 4 of 4 correct, or 3 of 4 with a quick self-correction. Pass on two different days before relying on it.
 

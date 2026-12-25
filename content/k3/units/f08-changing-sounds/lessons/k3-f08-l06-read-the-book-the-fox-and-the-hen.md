@@ -97,7 +97,7 @@ On day 2, your child reads the book a third time, to you, a sibling or a stuffed
 
 ## If your child needs more support
 
-- Echo read: you read a sentence while pointing, then your child reads it.
+- Read pages 1 to 4 on day 1 and 5 to 8 on day 2. Or echo read: you read a sentence while pointing, then your child reads it.
 - Take turns: you read the narrator, your child reads the fox's and hen's lines (the words in quotation marks), then switch.
 - Before reading, your child finds and frames with two fingers the words little, down, was and play in the book.
 

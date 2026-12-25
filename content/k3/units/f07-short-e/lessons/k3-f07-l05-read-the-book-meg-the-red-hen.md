@@ -101,7 +101,7 @@ Your child rereads the book (a third read) to you or a stuffed animal, then illu
 ## If your child needs more support
 
 - Echo read: you read a sentence while pointing, then your child reads the same one.
-- Take turns by page: you read one, your child reads the next.
+- Take turns by page, or read pages 1 to 5 on day 1 and 6 to 9 on day 2.
 - Cover the rest of the page with a card so your child sees one line at a time.
 
 ## If your child is ready for more
