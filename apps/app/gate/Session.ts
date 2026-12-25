@@ -2,7 +2,8 @@ import { emailOf } from "@playhouse/family/api"
 
 /**
  * Who is signed in, as a cookie this worker signs: the parent's email and when it ends. Nothing is
- * kept on the server, so a key change signs everyone out.
+ * kept on the server, so a key change signs everyone out. Deleting an account ends its sign-ins: the
+ * family's own object turns away any made before then.
  */
 export const COOKIE = "__Host-playhouse"
 const DAYS = 90
@@ -45,11 +46,17 @@ export const sessionCookie = async (person: string, secret: string, now: number)
 
 export const endedCookie = `${COOKIE}=; Path=/; Secure; HttpOnly; SameSite=Lax; Max-Age=0`
 
-export const personIn = async (
+export interface Session {
+	readonly person: string
+	/** When they signed in, in milliseconds. */
+	readonly since: number
+}
+
+export const sessionIn = async (
 	request: Request,
 	secret: string,
 	now: number,
-): Promise<string | undefined> => {
+): Promise<Session | undefined> => {
 	const cookie = (request.headers.get("cookie") ?? "")
 		.split(";")
 		.map((each) => each.trim())
@@ -70,5 +77,8 @@ export const personIn = async (
 		readonly person: unknown
 		readonly ends: unknown
 	}
-	return typeof ends === "number" && ends > now ? emailOf(person) : undefined
+	const email = emailOf(person)
+	return typeof ends === "number" && ends > now && email !== undefined
+		? { person: email, since: ends - DAYS * 86_400_000 }
+		: undefined
 }

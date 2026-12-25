@@ -8,6 +8,7 @@ import {
 } from "@playhouse/family/waiting"
 import type { Waiting, WaitingStore } from "@playhouse/family/waiting"
 import { escape, fromThisSite, page, textIn } from "./Page.ts"
+import type { Session } from "./Session.ts"
 import { SIGN_IN_PATH } from "./SignIn.ts"
 
 /**
@@ -59,12 +60,12 @@ ${
 export const handleConsent = async (
 	request: Request,
 	store: WaitingStore,
-	person: string | undefined,
+	session: Session | undefined,
 ): Promise<Response> => {
 	const url = new URL(request.url)
 	if (request.method !== "GET" && request.method !== "POST")
 		return new Response(null, { status: 405, headers: { allow: "GET, POST" } })
-	if (person === undefined) {
+	if (session === undefined) {
 		const to = new URL(SIGN_IN_PATH, url)
 		to.searchParams.set("then", `${url.pathname}${url.search}`)
 		return new Response(null, {
@@ -72,6 +73,7 @@ export const handleConsent = async (
 			headers: { location: `${to.pathname}${to.search}`, "cache-control": "no-store" },
 		})
 	}
+	const { person, since } = session
 	const read = (id: string) =>
 		Effect.runPromise(
 			readWaitingWhen(store, id, () => true),
@@ -95,6 +97,7 @@ export const handleConsent = async (
 		answer: {
 			approved: form.get("answer") === "allow",
 			person,
+			signedIn: since,
 			mayWrite: form.get("may-write") !== null,
 		},
 	})

@@ -59,6 +59,7 @@ export default Alchemy.Stack(
 			main: "apps/door/src/Door.worker.ts",
 			env: { SERVER: server, OAUTH_KV: oauth, ...limits },
 			compatibility: { date: COMPATIBILITY_DATE, flags: ["global_fetch_strictly_public"] },
+			observability: { enabled: true, logs: { enabled: true, invocationLogs: false } },
 			workersDev: false,
 		})
 

@@ -173,6 +173,30 @@ let behind = false
 const pickKid = (family: Family, before: string | null): string | null =>
 	family.kids.find((k) => k.id === before)?.id ?? family.kids[0]?.id ?? null
 
+/** Takes the family's work off this device, with everything that says whose it was. */
+const wipeDevice = Effect.sync(() => {
+	forgetKid()
+	dropAside()
+	localStorage.removeItem(DEVICE_KEY)
+})
+
+/**
+ * The account was deleted on another device. What this one still has of it goes too: nothing is sent,
+ * and nothing is left on the page with no account behind it.
+ */
+const accountIsGone = (person: string) =>
+	Effect.gen(function* () {
+		const client = yield* FamilyClient
+		const mine = readDevice()?.person === person
+		// A child may be in the middle of a lesson: ask again when they are done.
+		if (mine && busy()) return
+		yield* Effect.ignore(client.signOut)
+		// what was done here before anyone signed in was never part of the account
+		if (mine) yield* wipeDevice
+		become({ _tag: "SignedOut", reachable: true, was: null })
+		if (mine && opened) yield* reload
+	})
+
 /** Asks the server who is here, and brings their family. */
 const refresh = Effect.gen(function* () {
 	const client = yield* FamilyClient
@@ -181,7 +205,11 @@ const refresh = Effect.gen(function* () {
 		if (!moving) become({ _tag: "SignedOut", reachable: true, was: readDevice()?.person ?? null })
 		return
 	}
-	const family = yield* client.family()
+	const { person } = me
+	const family = yield* client
+		.family()
+		.pipe(Effect.catchTag("AccountDeleted", () => Effect.as(accountIsGone(person), null)))
+	if (family === null) return
 	// The answers took a while: another kid may be on the way here, or here already.
 	if (moving || elsewhere()) return
 	const kept = readDevice()
@@ -284,7 +312,8 @@ const bringWork = Effect.gen(function* () {
 	if (taken.changed.length > 0) for (const listener of workListeners) listener(taken.changed)
 })
 
-const catchUp = Effect.gen(function* () {
+/** Asks what changed since: on other devices, by an agent, or to the account itself. */
+export const catchUp = Effect.gen(function* () {
 	const before = deviceNow()?.kid ?? null
 	yield* refresh
 	const device = deviceNow()
@@ -446,29 +475,31 @@ export const disconnectAgent = (agent: string) =>
 		settle({ ...(yield* signedIn), family })
 	})
 
-const leaveDevice = Effect.sync(() => {
-	forgetKid()
-	localStorage.removeItem(DEVICE_KEY)
-	location.assign("./")
-})
+const startAgain = Effect.sync(() => location.assign("./"))
 
 /** Signs out here: sends what's unsent, then takes the family's work off this device. */
 export const signOut = Effect.gen(function* () {
 	const client = yield* FamilyClient
 	yield* sendHere(yield* signedIn)
 	yield* client.signOut
-	yield* leaveDevice
+	yield* Effect.sync(forgetKid)
+	yield* Effect.sync(() => localStorage.removeItem(DEVICE_KEY))
+	yield* startAgain
 })
 
-/** Deletes everything kept for the family, on the server and here, and signs out. */
-export const deleteAccount = Effect.gen(function* () {
-	const client = yield* FamilyClient
-	yield* client.deleteFamily()
-	// it is gone by now, so nothing after this may say it failed
-	yield* Effect.ignore(client.signOut)
-	yield* Effect.sync(dropAside)
-	yield* leaveDevice
-})
+/**
+ * Deletes everything kept for the family, on the server and here, and signs out. `confirm` is the
+ * parent's own email, as they typed it.
+ */
+export const deleteAccount = (confirm: string) =>
+	Effect.gen(function* () {
+		const client = yield* FamilyClient
+		yield* client.deleteFamily({ payload: { confirm } })
+		// it is gone by now, so nothing after this may say it failed
+		yield* Effect.ignore(client.signOut)
+		yield* wipeDevice
+		yield* startAgain
+	})
 
 /** The layer the pages' Commands run with. */
 export const accountLayer: Layer.Layer<FamilyClient> = FamilyClient.layer

@@ -33,5 +33,10 @@ export default PlayhouseServer.make(
 				return yield* rooms.getByName(person).fetch(request).pipe(Effect.orDie)
 			}),
 		}
-	}).pipe(Effect.provide(Cloudflare.Telemetry())),
+	}).pipe(
+		Effect.provide(
+			// a log of each request would hold the parent's email, which its headers carry
+			Cloudflare.Telemetry({ logs: { invocationLogs: false } }),
+		),
+	),
 )

@@ -4,7 +4,7 @@ import { join } from "node:path"
 import type { LevelId, PrintableSpec } from "@playhouse/curriculum"
 import { renderPages } from "@playhouse/printables/draw-pages"
 import type { OwnPictures } from "@playhouse/printables/own-pictures"
-import { PERSON_HEADER } from "@playhouse/family/api"
+import { PERSON_HEADER, SIGNED_IN_HEADER } from "@playhouse/family/api"
 import * as Effect from "effect/Effect"
 import { HttpServerRequest } from "effect/http/HttpServerRequest"
 import * as ServerRequest from "effect/http/HttpServerRequest"
@@ -89,6 +89,8 @@ export const family = async (person = "ada@example.com") => {
 								method,
 								headers: {
 									[PERSON_HEADER]: person,
+									// signed in just now, unless a test says otherwise
+									[SIGNED_IN_HEADER]: String(time),
 									"content-type": "application/json",
 									...headers,
 								},
@@ -104,6 +106,16 @@ export const family = async (person = "ada@example.com") => {
 		ask,
 		json: async (path: string, method?: string, body?: unknown): Promise<any> =>
 			(await ask(path, method, body)).json(),
+		/** How many rows are left in each table that has any. */
+		left: () =>
+			Object.fromEntries(
+				sql
+					.all("SELECT name FROM sqlite_master WHERE type = 'table' AND name NOT LIKE 'sqlite_%'")
+					.map((table) => (table as { readonly name: string }).name)
+					.map((name) => [name, sql.all(`SELECT * FROM ${name}`).length] as const)
+					.filter(([, rows]) => rows > 0),
+			),
+		now: () => time,
 		wait: (ms: number) => {
 			time += ms
 		},

@@ -10,8 +10,10 @@ import {
 	APP_URL_HEADER,
 	CONNECT_PATH,
 	dropClaims,
+	FORGET_PATH,
 	MCP_PATH,
 	PERSON_HEADER,
+	SIGNED_IN_HEADER,
 	SIGNED_OUT_HEADER,
 } from "@playhouse/family/api"
 import {
@@ -61,6 +63,42 @@ const roles = new Map<
 const madeFor = (note: unknown, agent: string) =>
 	typeof note === "object" && note !== null && "agent" in note && note.agent === agent
 
+/** Ends a parent's grants with their tokens: one agent's, or all of them. */
+const endGrants = async (
+	env: Env,
+	auth: OAuthAuthorizationServer<Env>,
+	person: string,
+	agent?: string,
+) => {
+	const oauth = auth.getOAuthApi(env)
+	let cursor: string | undefined
+	// a parent has a few grants; the bound only stops a store that repeats a page
+	for (let page = 0; page < 20; page++) {
+		const grants = await oauth.listUserGrants(person, {
+			limit: 50,
+			...(cursor === undefined ? {} : { cursor }),
+		})
+		for (const grant of grants.items)
+			if (agent === undefined || madeFor(grant.metadata, agent))
+				await oauth.revokeGrant(grant.id, person)
+		cursor = grants.cursor
+		if (cursor === undefined) break
+	}
+}
+
+/** The parent is deleting their account: no agent keeps a sign-in, and their email leaves the store. */
+const forget = async (request: Request, env: Env, auth: OAuthAuthorizationServer<Env>) => {
+	const person = request.headers.get(PERSON_HEADER)
+	if (request.method !== "POST" || person === null) return new Response("Refused", { status: 400 })
+	try {
+		await endGrants(env, auth, person)
+		return new Response("Forgotten")
+	} catch (error) {
+		Effect.runSync(Effect.logWarning("a parent's grants could not be ended", error))
+		return new Response("Try again", { status: 503 })
+	}
+}
+
 /** The parent disconnected this agent: its grant ends too, so its next refresh fails. */
 const endGrant = async (
 	env: Env,
@@ -69,19 +107,7 @@ const endGrant = async (
 	{ person, agent }: Grant,
 ) => {
 	try {
-		const oauth = auth.getOAuthApi(env)
-		let cursor: string | undefined
-		// a parent has a few grants; the bound only stops a store that repeats a page
-		for (let page = 0; page < 20; page++) {
-			const grants = await oauth.listUserGrants(person, {
-				limit: 50,
-				...(cursor === undefined ? {} : { cursor }),
-			})
-			for (const grant of grants.items)
-				if (madeFor(grant.metadata, agent)) await oauth.revokeGrant(grant.id, person)
-			cursor = grants.cursor
-			if (cursor === undefined) break
-		}
+		await endGrants(env, auth, person, agent)
 	} catch (error) {
 		Effect.runSync(Effect.logWarning("a disconnected agent's grant could not be ended", error))
 	}
@@ -190,7 +216,11 @@ const answered = async (request: Request, env: Env, auth: OAuthAuthorizationServ
 	const connected = await env.SERVER.fetch(
 		new Request(`https://playhouse.internal${CONNECT_PATH}`, {
 			method: "POST",
-			headers: { [PERSON_HEADER]: person, "Content-Type": "application/json" },
+			headers: {
+				[PERSON_HEADER]: person,
+				[SIGNED_IN_HEADER]: String(waiting.answer.signedIn),
+				"Content-Type": "application/json",
+			},
 			body: JSON.stringify({
 				agent,
 				client: waiting.client.name.slice(0, 200),
@@ -221,6 +251,8 @@ export default {
 		)
 		if (sent === undefined) return tooBig()
 		const { auth, mcp } = rolesFor(url.origin)
+		// asked by the app's worker itself, which hands none of the public's requests to this path
+		if (url.pathname === FORGET_PATH) return forget(sent, env, auth)
 		const clean = new Request(sent)
 		dropClaims(clean.headers)
 		try {

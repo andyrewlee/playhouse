@@ -13,7 +13,16 @@ import {
 	contentSecurityPolicy,
 	scriptHash,
 } from "@playhouse/infra/SecurityHeaders"
-import { dropClaims, MCP_PATH, PERSON_HEADER, ZONE_HEADER } from "@playhouse/family/api"
+import {
+	confirmsDelete,
+	dropClaims,
+	FORGET_PATH,
+	MCP_PATH,
+	NOT_CONFIRMED,
+	PERSON_HEADER,
+	SIGNED_IN_HEADER,
+	ZONE_HEADER,
+} from "@playhouse/family/api"
 import type { Me } from "@playhouse/family/api"
 import { CONSENT_PATH } from "@playhouse/family/waiting"
 import type { WaitingStore } from "@playhouse/family/waiting"
@@ -29,7 +38,8 @@ import type { Limiters } from "@playhouse/door/Limits"
 import { THEME_SCRIPT } from "@playhouse/ui/theme-script"
 import { handleConsent } from "./gate/Consent.ts"
 import { fromThisSite } from "./gate/Page.ts"
-import { endedCookie, personIn } from "./gate/Session.ts"
+import { endedCookie, sessionIn } from "./gate/Session.ts"
+import type { Session } from "./gate/Session.ts"
 import { handleSignIn, newCode, SIGN_IN_PATH } from "./gate/SignIn.ts"
 import type { Mailer } from "./gate/SignIn.ts"
 
@@ -85,10 +95,10 @@ const wantsPage = (request: Request): boolean =>
 	(request.method === "GET" || request.method === "HEAD") &&
 	(request.headers.get("accept") ?? "").includes("text/html")
 
-const personOf = async (request: Request, env: Env): Promise<string | undefined> =>
+const sessionOf = async (request: Request, env: Env): Promise<Session | undefined> =>
 	env.LOCAL_PERSON !== undefined && isLocal(new URL(request.url).hostname)
-		? env.LOCAL_PERSON
-		: personIn(request, env.SESSION_SECRET, Date.now())
+		? { person: env.LOCAL_PERSON, since: Date.now() }
+		: sessionIn(request, env.SESSION_SECRET, Date.now())
 
 /** The time zone Cloudflare places this request in. */
 const zoneOf = (request: Request): string | undefined => {
@@ -101,20 +111,57 @@ const zoneOf = (request: Request): string | undefined => {
 		: undefined
 }
 
+/**
+ * Before an account is deleted, its agents' sign-ins are ended: they are kept outside the family's own
+ * object, under the parent's email. First, so that if it fails nothing is gone and the parent can try
+ * again. Gives back what to answer when the account is not to be deleted.
+ */
+const endAgents = async (
+	asked: Request,
+	env: Env,
+	person: string,
+): Promise<Response | undefined> => {
+	const given: unknown = await asked
+		.clone()
+		.json()
+		.catch(() => undefined)
+	if (!confirmsDelete(given, person))
+		return Response.json({ _tag: "Refused", message: NOT_CONFIRMED }, { status: 400 })
+	// a sign-in from before an earlier deletion may end nothing of the account made since
+	const headers = new Headers(asked.headers)
+	headers.delete("content-length")
+	const known = await env.SERVER.fetch(new Request(asked.url, { headers }))
+	if (!known.ok) return known
+	const ended = await env.DOOR.fetch(
+		new Request(`https://playhouse.internal${FORGET_PATH}`, {
+			method: "POST",
+			headers: { [PERSON_HEADER]: person },
+		}),
+	)
+	return ended.ok
+		? undefined
+		: Response.json({ error: "Nothing was deleted. Try again." }, { status: 503 })
+}
+
 const api = async (request: Request, env: Env, url: URL): Promise<Response> => {
 	const reads = request.method === "GET" || request.method === "HEAD"
 	const site = request.headers.get("sec-fetch-site")
 	// another site's page can't read, or change anything, as the parent signed in here
 	if (reads ? site === "cross-site" || site === "same-site" : !fromThisSite(request))
 		return Response.json({ error: "That didn't come from Playhouse." }, { status: 403 })
-	const person = await personOf(request, env)
+	const session = await sessionOf(request, env)
 	if (url.pathname === "/api/me") {
-		const me: Me = { person: person ?? null, mcp: `${url.origin}${MCP_PATH}` }
+		const me: Me = { person: session?.person ?? null, mcp: `${url.origin}${MCP_PATH}` }
 		return Response.json(me, { headers: { "cache-control": "no-store" } })
 	}
 	if (url.pathname === "/api/sign-out" && request.method === "POST")
-		return new Response(null, { status: 204, headers: { "set-cookie": endedCookie } })
-	if (person === undefined) return Response.json({ error: "Signed out" }, { status: 401 })
+		return new Response(null, {
+			status: 204,
+			// the family's own pictures are kept by the browser for a year otherwise
+			headers: { "set-cookie": endedCookie, "clear-site-data": '"cache"' },
+		})
+	if (session === undefined) return Response.json({ error: "Signed out" }, { status: 401 })
+	const { person } = session
 	if (await familyTooOften(request, env, person, "app")) return slowDown()
 	const sent = await within(request, MOST_BYTES.app)
 	if (sent === undefined) return tooBig()
@@ -122,8 +169,13 @@ const api = async (request: Request, env: Env, url: URL): Promise<Response> => {
 	dropClaims(forwarded.headers)
 	forwarded.headers.delete("cookie")
 	forwarded.headers.set(PERSON_HEADER, person)
+	forwarded.headers.set(SIGNED_IN_HEADER, String(session.since))
 	const zone = zoneOf(request)
 	if (zone !== undefined) forwarded.headers.set(ZONE_HEADER, zone)
+	if (request.method === "DELETE" && url.pathname === "/api/family") {
+		const stopped = await endAgents(forwarded, env, person)
+		if (stopped !== undefined) return stopped
+	}
 	const answer = await env.SERVER.fetch(forwarded)
 	if (answer.headers.has("cache-control")) return answer
 	const fresh = new Response(answer.body, answer)
@@ -157,7 +209,7 @@ export const handle = async (request: Request, env: Env): Promise<Response> => {
 			newCode,
 		})
 	if (url.pathname === CONSENT_PATH)
-		return handleConsent(form, env.OAUTH_KV, await personOf(request, env))
+		return handleConsent(form, env.OAUTH_KV, await sessionOf(request, env))
 	if (isApi) return api(request, env, url)
 	if (request.method !== "GET" && request.method !== "HEAD")
 		return withSecurityHeaders(new Response(null, { status: 405, headers: { allow: "GET, HEAD" } }))

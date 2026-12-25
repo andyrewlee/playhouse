@@ -29,6 +29,8 @@ export const Waiting = Schema.Struct({
 		Schema.Struct({
 			approved: Schema.Boolean,
 			person: Schema.String,
+			/** When they signed in, so a yes from before they deleted their account connects nothing. */
+			signedIn: Schema.Finite,
 			/** The person's choice on the page: may it change things. */
 			mayWrite: Schema.optionalKey(Schema.Boolean),
 		}),

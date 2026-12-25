@@ -9,9 +9,10 @@ import { Effect } from "effect"
 GlobalRegistrator.register({ url: "http://localhost/" })
 afterAll(() => GlobalRegistrator.unregister())
 
-const { accountLayer, accountNow, openAccount, pretendAccount, sendWork, switchKid } =
+const { accountLayer, accountNow, catchUp, openAccount, pretendAccount, sendWork, switchKid } =
 	await import("./Account")
 const { keepDevice, newDevice, readDevice, STORED } = await import("./Device")
+const { ASIDE_KEY } = await import("./Aside")
 const { saveAttempts } = await import("../engine/mastery")
 
 const kid = (id: string, name: string) => ({
@@ -34,6 +35,9 @@ const logOf = (id: string) => [
 let puts: Array<{ path: string; body: string }> = []
 /** Addresses that don't answer. */
 let down: RegExp | null = null
+/** The account was deleted on another device. */
+let gone = false
+let signedOut = 0
 
 globalThis.fetch = (async (input: RequestInfo | URL, init?: RequestInit) => {
 	const request = new Request(
@@ -42,6 +46,12 @@ globalThis.fetch = (async (input: RequestInfo | URL, init?: RequestInit) => {
 	)
 	const { pathname } = new URL(request.url)
 	if (down?.test(pathname)) return new Response("no", { status: 503 })
+	if (pathname === "/api/sign-out") {
+		signedOut++
+		return new Response(null, { status: 204 })
+	}
+	if (gone && pathname !== "/api/me")
+		return Response.json({ _tag: "AccountDeleted", message: "Deleted." }, { status: 410 })
 	if (request.method === "PUT") {
 		puts.push({ path: pathname, body: await request.text() })
 		return new Response(null, { status: 204 })
@@ -76,6 +86,8 @@ beforeEach(async () => {
 	localStorage.clear()
 	pretendAccount({ _tag: "SignedOut", reachable: false, was: null })
 	down = null
+	gone = false
+	signedOut = 0
 	await openAccount()
 	expect(holds()).toEqual({ work: "wren", named: "wren" })
 	puts = []
@@ -116,6 +128,50 @@ describe("changing which kid is taught", () => {
 		await openAccount()
 		expect(holds()).toEqual({ work: "wren", named: "wren" })
 		expect(puts).toEqual([])
+	})
+})
+
+describe("when the account was deleted on another device", () => {
+	const nothingLeft = () => {
+		expect(accountNow()).toEqual({ _tag: "SignedOut", reachable: true, was: null })
+		expect(readDevice()).toBeNull()
+		for (const key of [...Object.values(STORED), ASIDE_KEY])
+			expect(localStorage.getItem(key)).toBeNull()
+		expect([puts, signedOut]).toEqual([[], 1])
+	}
+
+	test("this one sends nothing, and keeps nothing of it", async () => {
+		// work done offline since, and work still waiting to be given to a kid
+		localStorage.setItem(STORED.log, JSON.stringify([...logOf("wren"), ...logOf("new")]))
+		localStorage.setItem(ASIDE_KEY, JSON.stringify({ person: family.person, parts: {} }))
+		gone = true
+		await run(sendWork.pipe(Effect.provide(accountLayer)))
+		await run(catchUp.pipe(Effect.provide(accountLayer)))
+		nothingLeft()
+		await openAccount()
+		expect(puts).toEqual([])
+	})
+
+	test("a child in the middle of a lesson is not cut off, and nothing is sent meanwhile", async () => {
+		gone = true
+		const lesson = document.createElement("div")
+		lesson.className = "app-child"
+		document.body.append(lesson)
+		await run(catchUp.pipe(Effect.provide(accountLayer)))
+		expect([inUse(), puts, signedOut]).toEqual(["wren", [], 0])
+		lesson.remove()
+		await run(catchUp.pipe(Effect.provide(accountLayer)))
+		nothingLeft()
+	})
+
+	test("work done here before anyone signed in is not the account's, and stays", async () => {
+		localStorage.clear()
+		localStorage.setItem(STORED.log, JSON.stringify(logOf("mine")))
+		pretendAccount({ _tag: "SignedOut", reachable: true, was: null })
+		gone = true
+		await openAccount()
+		expect(localStorage.getItem(STORED.log)).toContain("other:mine")
+		expect(accountNow()._tag).toBe("SignedOut")
 	})
 })
 

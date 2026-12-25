@@ -17,6 +17,8 @@ export const AGENT_HEADER = `${CLAIM_PREFIX}agent`
 export const APP_URL_HEADER = `${CLAIM_PREFIX}app-url`
 /** The time zone the parent's app is in, so an agent far away knows what day it is for the family. */
 export const ZONE_HEADER = `${CLAIM_PREFIX}zone`
+/** When the parent signed in, in milliseconds: a sign-in from before the account was deleted is over. */
+export const SIGNED_IN_HEADER = `${CLAIM_PREFIX}signed-in`
 /** On a 401 from the server: the agent's sign-in has ended, so the door ends its grant. */
 export const SIGNED_OUT_HEADER = `${CLAIM_PREFIX}signed-out`
 
@@ -25,6 +27,8 @@ export const CONNECT_PATH = "/internal/connect"
 /** Asks for a sign-in code, and proves one. Reached by the app's worker only. */
 export const CODE_PATH = "/internal/code"
 export const PROVE_PATH = "/internal/prove"
+/** Asks the door to end every agent's sign-in for a parent. Reached by the app's worker only. */
+export const FORGET_PATH = "/internal/forget"
 
 /** Takes off everything a caller could use to claim to be someone. */
 export const dropClaims = (headers: Headers): void => {
@@ -156,6 +160,19 @@ export class Refused extends Schema.TaggedError<Refused, { readonly brand: uniqu
 	{ httpApiStatus: 400 },
 ) {}
 
+/** The account was deleted after this device signed in: nothing is read or kept for it any more. */
+export class AccountDeleted extends Schema.TaggedError<
+	AccountDeleted,
+	{ readonly brand: unique symbol }
+>()("AccountDeleted", { message: Schema.String }, { httpApiStatus: 410 }) {}
+
+/** Deleting the account takes the parent's own email, typed out: a slip or a stray request has none. */
+export const DeleteFamily = Schema.Struct({ confirm: Schema.String })
+export const confirmsDelete = (given: unknown, person: string): boolean =>
+	Schema.is(DeleteFamily)(given) && emailOf(given.confirm) === person
+export const NOT_CONFIRMED =
+	"Nothing was deleted. Type the email you signed in with to delete it all."
+
 /** A kid's version of the course: the edits themselves, and a mark that moves when they do. */
 export const Version = Schema.Struct({
 	mark: Schema.String,
@@ -167,9 +184,12 @@ const kid = { kid: Schema.String }
 
 /** What the app asks of the family's own store, after its worker has named the parent. */
 export class FamilyGroup extends HttpApiGroup.make("family", { topLevel: true }).add(
-	HttpApiEndpoint.get("family", "/api/family", { success: Family }),
+	HttpApiEndpoint.get("family", "/api/family", { success: Family, error: AccountDeleted }),
 	/** Everything kept about the family, for good. */
-	HttpApiEndpoint.delete("deleteFamily", "/api/family"),
+	HttpApiEndpoint.delete("deleteFamily", "/api/family", {
+		payload: DeleteFamily,
+		error: Refused,
+	}),
 	HttpApiEndpoint.post("addKid", "/api/kids", {
 		payload: NewKid,
 		success: Family,

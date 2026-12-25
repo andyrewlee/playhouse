@@ -10,6 +10,7 @@ import {
 import { handleConsent } from "../gate/Consent.ts"
 
 const HOME = "https://playhouse.example"
+const ADA = { person: "ada@example.com", since: 5 }
 const COOKIE = "__Host-oauth-consent-1234"
 
 const waitingSignIn = async () => {
@@ -28,11 +29,7 @@ const waitingSignIn = async () => {
 		browser: await browserGiven(`${COOKIE}=secret; Path=/; Secure; HttpOnly`),
 	})
 	const look = (cookie: string) =>
-		handleConsent(
-			new Request(`${HOME}/connect?sign-in=${id}`, { headers: { cookie } }),
-			store,
-			"ada@example.com",
-		)
+		handleConsent(new Request(`${HOME}/connect?sign-in=${id}`, { headers: { cookie } }), store, ADA)
 	const allow = (cookie: string) =>
 		handleConsent(
 			new Request(`${HOME}/connect`, {
@@ -41,7 +38,7 @@ const waitingSignIn = async () => {
 				body: new URLSearchParams({ "sign-in": id, answer: "allow" }),
 			}),
 			store,
-			"ada@example.com",
+			ADA,
 		)
 	return { look, allow, answer: async () => (await readWaiting(store, id))?.answer }
 }
@@ -51,7 +48,12 @@ describe("allowing an agent", () => {
 		const { look, allow, answer } = await waitingSignIn()
 		expect(await (await look(`a=1; ${COOKIE}=secret`)).text()).toContain("Let Claude personalize")
 		expect((await allow(`${COOKIE}=secret`)).status).toBe(303)
-		expect(await answer()).toEqual({ approved: true, person: "ada@example.com", mayWrite: false })
+		expect(await answer()).toEqual({
+			approved: true,
+			person: "ada@example.com",
+			signedIn: 5,
+			mayWrite: false,
+		})
 	})
 
 	test("a link a stranger started and sent on can't be answered", async () => {

@@ -5,6 +5,7 @@ import {
 	CODE_PATH,
 	CONNECT_PATH,
 	PROVE_PATH,
+	SIGNED_IN_HEADER,
 	SIGNED_OUT_HEADER,
 	ZONE_HEADER,
 } from "@playhouse/family/api"
@@ -81,13 +82,42 @@ describe("a family", () => {
 	})
 
 	test("can be deleted whole, and its agent is turned away", async () => {
-		const { json, ask, rpc, tool } = await withAgent()
+		const { json, ask, rpc, tool, left } = await withAgent()
 		const { id } = (await json("/api/kids", "POST", mia)).kids[0]
 		await ask(`/api/kids/${id}/state/played`, "PUT", { value: { x: 1 } })
 		await tool("edit_lesson", { id: LESSON.id, title: "Dino Rhymes" })
-		expect((await ask("/api/family", "DELETE")).status).toBeLessThan(300)
-		expect(await json("/api/family")).toMatchObject({ kids: [], agents: [], pictures: [] })
+		await ask(CODE_PATH, "POST", { digest: "waiting" })
+		for (const confirm of [undefined, {}, { confirm: "" }, { confirm: "eve@example.com" }])
+			expect((await ask("/api/family", "DELETE", confirm)).status).toBe(400)
+		expect((await json("/api/family")).kids).toHaveLength(1)
+		const confirm = "Ada@example.com"
+		expect((await ask("/api/family", "DELETE", { confirm })).status).toBeLessThan(300)
+		// the database's own steps, and when it ended
+		expect(Object.keys(left()).toSorted()).toEqual(["ended", "steps"])
 		expect((await rpc("tools/list")).status).toBe(401)
+		expect((await ask(PROVE_PATH, "POST", { digest: "waiting" })).status).toBe(403)
+	})
+
+	test("once deleted, no sign-in from before brings it back, and a new one starts empty", async () => {
+		const { json, ask, wait, now, left } = await family()
+		const { id } = (await json("/api/kids", "POST", mia)).kids[0]
+		const before = { [SIGNED_IN_HEADER]: String(now()) }
+		wait(60_000)
+		await ask("/api/family", "DELETE", { confirm: "ada@example.com" })
+		wait(60_000)
+		const agent = { agent: AGENT, client: "Claude", mayWrite: true }
+		for (const [path, method, body] of [
+			["/api/family", "GET", undefined],
+			["/api/kids", "POST", mia],
+			[`/api/kids/${id}/state/played`, "PUT", { value: { x: 1 } }],
+			["/api/family", "DELETE", { confirm: "ada@example.com" }],
+			[CONNECT_PATH, "POST", agent],
+		] as const)
+			for (const signedIn of [before, { [SIGNED_IN_HEADER]: "" }, { [SIGNED_IN_HEADER]: "x" }])
+				expect((await ask(path, method, body, signedIn)).status).toBe(410)
+		expect(Object.keys(left()).toSorted()).toEqual(["ended", "steps"])
+		expect(await json("/api/family")).toMatchObject({ kids: [], agents: [], pictures: [] })
+		expect((await json("/api/kids", "POST", leo)).kids).toHaveLength(1)
 	})
 
 	test("refuses a kid with no name or a level that isn't one", async () => {

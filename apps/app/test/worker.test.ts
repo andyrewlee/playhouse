@@ -3,12 +3,14 @@ import { contentSecurityPolicy, scriptHash } from "@playhouse/infra/SecurityHead
 import {
 	AGENT_HEADER,
 	CODE_PATH,
+	FORGET_PATH,
 	PERSON_HEADER,
 	PROVE_PATH,
+	SIGNED_IN_HEADER,
 	ZONE_HEADER,
 } from "@playhouse/family/api"
 import { THEME_SCRIPT } from "@playhouse/ui/theme-script"
-import { COOKIE, personIn, sessionCookie } from "../gate/Session.ts"
+import { COOKIE, sessionCookie, sessionIn } from "../gate/Session.ts"
 import { handleSignIn, newCode } from "../gate/SignIn.ts"
 import { handle, type Env } from "../worker.ts"
 
@@ -94,6 +96,8 @@ describe("the library, open to anyone", () => {
 			"/.well-known/oauth-authorization-server",
 		])
 			await handle(page(path), env)
+		// this one is the worker's own to ask
+		await handle(page(FORGET_PATH, { method: "POST" }), env)
 		expect(seen.door).toHaveLength(5)
 		expect(seen.server).toHaveLength(0)
 	})
@@ -106,6 +110,7 @@ describe("/api", () => {
 			[PERSON_HEADER]: "eve@example.com",
 			[AGENT_HEADER]: "agent_x",
 			[ZONE_HEADER]: "Mars",
+			[SIGNED_IN_HEADER]: "9999999999999",
 		}
 		expect((await handle(page("/api/family", { headers: forged }), env)).status).toBe(401)
 		expect(seen.server).toHaveLength(0)
@@ -113,6 +118,7 @@ describe("/api", () => {
 		const asked = seen.server[0]!
 		expect(asked.headers.get(PERSON_HEADER)).toBe("ada@example.com")
 		expect(asked.headers.has(AGENT_HEADER)).toBe(false)
+		expect(Number(asked.headers.get(SIGNED_IN_HEADER))).toBeLessThanOrEqual(Date.now())
 		expect(asked.headers.has("cookie")).toBe(false)
 		expect(asked.headers.has(ZONE_HEADER)).toBe(false)
 		const placed = Object.assign(page("/api/family", { headers: { cookie: await signedIn() } }), {
@@ -136,6 +142,60 @@ describe("/api", () => {
 		expect((await handle(read, env)).status).toBe(403)
 		expect(seen.server).toHaveLength(0)
 		expect((await post({ origin: HOME })).status).toBe(200)
+	})
+
+	test("an account is deleted only by its parent, on this site, with their email typed", async () => {
+		const cookie = await signedIn()
+		const confirm = JSON.stringify({ confirm: "ada@example.com" })
+		const ask = async (
+			headers: Record<string, string>,
+			body = confirm,
+			more: Partial<Env> = {},
+		) => {
+			const { env, seen } = around({}, more)
+			const answer = await handle(page("/api/family", { method: "DELETE", headers, body }), env)
+			const line = ({ method, url }: Request) => `${method} ${new URL(url).pathname}`
+			return {
+				status: answer.status,
+				asked: [...seen.door, ...seen.server].map(line).toSorted(),
+				door: seen.door[0],
+			}
+		}
+		const refused = async (status: number, headers: Record<string, string>, body?: string) =>
+			expect(await ask(headers, body)).toMatchObject({ status, asked: [] })
+		// another site, and a page of ours on another address
+		await refused(403, { cookie, origin: "https://elsewhere.example" })
+		await refused(403, { cookie, origin: HOME, "sec-fetch-site": "same-site" })
+		await refused(403, { cookie })
+		// an agent's token is nothing here
+		await refused(401, { origin: HOME, authorization: "Bearer token" })
+		for (const body of ["", "{}", JSON.stringify({ confirm: "eve@example.com" })])
+			await refused(400, { cookie, origin: HOME }, body)
+
+		const done = await ask({ cookie, origin: HOME })
+		expect(done).toMatchObject({
+			status: 200,
+			asked: ["DELETE /api/family", "GET /api/family", `POST ${FORGET_PATH}`],
+		})
+		expect(done.door!.headers.get(PERSON_HEADER)).toBe("ada@example.com")
+
+		// when the agents' sign-ins can't be ended, or this sign-in is over, nothing is deleted
+		const no = (status: number) => ({ fetch: async () => new Response("no", { status }) })
+		expect(await ask({ cookie, origin: HOME }, confirm, { DOOR: no(503) })).toMatchObject({
+			status: 503,
+			asked: ["GET /api/family"],
+		})
+		expect(await ask({ cookie, origin: HOME }, confirm, { SERVER: no(410) })).toMatchObject({
+			status: 410,
+			asked: [],
+		})
+	})
+
+	test("signing out takes the family's pictures out of the browser's cache", async () => {
+		const out = page("/api/sign-out", { method: "POST", headers: { origin: HOME } })
+		const { headers } = await handle(out, around().env)
+		expect(headers.get("clear-site-data")).toBe('"cache"')
+		expect(headers.get("set-cookie")).toContain("Max-Age=0")
 	})
 
 	test("takes only so much at once, and only so often from one family", async () => {
@@ -189,11 +249,12 @@ describe("/api", () => {
 
 describe("a session", () => {
 	const ask = (cookie: string, secret = SECRET, now = Date.now()) =>
-		personIn(new Request(HOME, { headers: { cookie } }), secret, now)
+		sessionIn(new Request(HOME, { headers: { cookie } }), secret, now)
 
 	test("is believed only as it was signed, until it ends", async () => {
-		const cookie = await signedIn()
-		expect(await ask(`other=1; ${cookie}`)).toBe("ada@example.com")
+		const now = Date.now()
+		const cookie = (await sessionCookie("ada@example.com", SECRET, now)).split(";")[0]!
+		expect(await ask(`other=1; ${cookie}`)).toEqual({ person: "ada@example.com", since: now })
 		const [body, signature] = cookie.slice(COOKIE.length + 1).split(".")
 		const eve = btoa(
 			JSON.stringify({ person: "eve@example.com", ends: Date.now() * 2 }),
@@ -261,12 +322,12 @@ describe("signing in", () => {
 		const cookie = done.headers.get("set-cookie") ?? ""
 		for (const part of ["HttpOnly", "Secure", "SameSite=Lax"]) expect(cookie).toContain(part)
 		expect(
-			await personIn(
+			await sessionIn(
 				new Request(HOME, { headers: { cookie: cookie.split(";")[0]! } }),
 				SECRET,
 				Date.now(),
 			),
-		).toBe("ada@example.com")
+		).toMatchObject({ person: "ada@example.com" })
 	})
 
 	test("never leads off this site", async () => {

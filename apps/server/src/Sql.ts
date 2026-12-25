@@ -53,6 +53,7 @@ const STEPS: ReadonlyArray<ReadonlyArray<string>> = [
 		`CREATE TABLE code_sent (at INTEGER NOT NULL) STRICT`,
 	],
 	["CREATE TABLE zone (only INTEGER PRIMARY KEY CHECK (only = 1), name TEXT NOT NULL) STRICT"],
+	["CREATE TABLE ended (only INTEGER PRIMARY KEY CHECK (only = 1), at INTEGER NOT NULL) STRICT"],
 ]
 
 export const migrate = (sql: Sql): void => {

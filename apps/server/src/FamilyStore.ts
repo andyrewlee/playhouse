@@ -165,6 +165,8 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 		read: () => edits(kid),
 		save: (kind, id, next, entry) =>
 			sql.atomically(() => {
+				// they may have been removed while a change was being checked
+				kidOf(kid)
 				put(kid, kind, id, next)
 				sql.run(
 					"INSERT INTO history (kid, at, kind, id, summary, by_agent, before) VALUES (?, ?, ?, ?, ?, ?, ?)",
@@ -255,7 +257,10 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 					sql.run(`DELETE FROM ${table} WHERE kid = ?`, kid.id)
 			}),
 
-		/** Everything about the family goes. An agent still connected is turned away at its next call. */
+		/**
+		 * Everything about the family goes, and every sign-in ends. Only the time stays, so a device
+		 * still signed in can't bring any of it back.
+		 */
 		deleteAll: () =>
 			sql.atomically(() => {
 				for (const table of [
@@ -267,10 +272,17 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 					"agents",
 					"pictures",
 					"code",
+					"code_sent",
 					"zone",
 				])
 					sql.run(`DELETE FROM ${table}`)
+				sql.run("INSERT OR REPLACE INTO ended (only, at) VALUES (1, ?)", source.now().getTime())
 			}),
+		/** Whether a sign-in made at this time still counts: not if the account was deleted since. */
+		stillSignedIn: (at: number): boolean => {
+			const ended = rows<{ at: number }>("SELECT at FROM ended")[0]?.at
+			return ended === undefined || at > ended
+		},
 
 		changes: (kid: string, titles: ReadonlyMap<string, string>): ReadonlyArray<Change> => {
 			// what still differs, each named once: by its latest change

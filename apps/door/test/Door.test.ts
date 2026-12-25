@@ -3,7 +3,13 @@
  * server: only the browser that started it is known again, and its calls carry the parent who said yes.
  */
 import { expect, mock, test } from "bun:test"
-import { AGENT_HEADER, CONNECT_PATH, PERSON_HEADER } from "@playhouse/family/api"
+import {
+	AGENT_HEADER,
+	CONNECT_PATH,
+	FORGET_PATH,
+	PERSON_HEADER,
+	SIGNED_IN_HEADER,
+} from "@playhouse/family/api"
 import { readWaiting, startedHere, writeWaiting } from "@playhouse/family/waiting"
 import type { Env } from "../src/Door.worker.ts"
 
@@ -17,6 +23,8 @@ const BACK = "http://127.0.0.1:9/callback"
 const store = () => {
 	const kept = new Map<string, string>()
 	return {
+		/** Everything in it, as text. */
+		all: () => JSON.stringify([...kept]),
 		get: async (key: string, how?: string | { readonly type?: string }) => {
 			const found = kept.get(key) ?? null
 			const type = typeof how === "string" ? how : how?.type
@@ -86,11 +94,15 @@ test("an agent is connected for the parent who said yes, in the browser it was s
 	expect(await from(`${cookie}0`)).toBe(false)
 
 	const person = "ada@example.com"
-	await writeWaiting(kv, id, { ...waiting, answer: { approved: true, person, mayWrite: true } })
+	await writeWaiting(kv, id, {
+		...waiting,
+		answer: { approved: true, person, signedIn: 5, mayWrite: true },
+	})
 	const answered = await ask(`/authorize/answered?sign-in=${id}`, { headers: { cookie } })
 	const code = new URL(answered.headers.get("location")!).searchParams.get("code")!
 	expect(new URL(asked[0]!.url).pathname).toBe(CONNECT_PATH)
 	expect(asked[0]!.headers.get(PERSON_HEADER)).toBe(person)
+	expect(asked[0]!.headers.get(SIGNED_IN_HEADER)).toBe("5")
 
 	const tokens = (await (
 		await ask("/oauth/token", {
@@ -104,7 +116,7 @@ test("an agent is connected for the parent who said yes, in the browser it was s
 				resource: `${HOME}/mcp`,
 			}),
 		})
-	).json()) as { readonly access_token: string }
+	).json()) as { readonly access_token: string; readonly refresh_token: string }
 	const call = (headers: Record<string, string>, body = "{}") =>
 		ask("/mcp", { method: "POST", headers, body })
 	const claims = { [PERSON_HEADER]: "eve@example.com", [AGENT_HEADER]: "agent_x" }
@@ -117,4 +129,23 @@ test("an agent is connected for the parent who said yes, in the browser it was s
 	expect(asked[1]!.headers.get(AGENT_HEADER)).not.toBe("agent_x")
 	expect(asked[1]!.headers.has("authorization")).toBe(false)
 	expect((await call(signed, "x".repeat(2_000_001))).status).toBe(413)
+
+	// a parent deletes their account: their agents' sign-ins go, and nobody else's
+	const forget = (headers: Record<string, string>) => ask(FORGET_PATH, { method: "POST", headers })
+	expect((await forget({})).status).toBe(400)
+	expect((await forget({ [PERSON_HEADER]: "da@example.com" })).status).toBe(200)
+	expect((await call(signed)).status).toBe(200)
+	expect(kv.all()).toContain(person)
+	expect((await forget({ [PERSON_HEADER]: person })).status).toBe(200)
+	expect(kv.all()).not.toContain(person)
+	expect((await call(signed)).status).toBe(401)
+	const again = await ask("/oauth/token", {
+		method: "POST",
+		body: new URLSearchParams({
+			grant_type: "refresh_token",
+			refresh_token: tokens.refresh_token,
+			client_id: client.client_id,
+		}),
+	})
+	expect(again.status).toBe(400)
 })

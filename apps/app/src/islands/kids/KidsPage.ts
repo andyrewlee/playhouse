@@ -2,11 +2,11 @@
  * Kids: who the family is teaching. Each has a level, what they like and notes, which their agent
  * reads before it changes a lesson. A first name or nickname is all the app asks.
  */
-import { LEVEL_NAMES, LEVELS, type Kid, type Level } from "@playhouse/family/api"
+import { emailOf, LEVEL_NAMES, LEVELS, type Kid, type Level } from "@playhouse/family/api"
 import { Badge } from "@playhouse/uicontext/Badge"
 import { Button, ButtonLabel, ButtonLink } from "@playhouse/uicontext/Button"
 import { Callout } from "@playhouse/uicontext/Callout"
-import { ConfirmDialog } from "@playhouse/uicontext/Dialog"
+import { ConfirmDialog, DialogBody } from "@playhouse/uicontext/Dialog"
 import { EmptyState } from "@playhouse/uicontext/EmptyState"
 import { FormField, Input, Select, Textarea } from "@playhouse/uicontext/FormControls"
 import { PageHeader } from "@playhouse/uicontext/PageHeader"
@@ -56,6 +56,7 @@ export const KidsMessage = UiSchema.TaggedEnum({
 	ConfirmedRemove: {},
 	ClickedDelete: {},
 	CancelledDelete: {},
+	TypedConfirm: { email: Schema.String },
 	ConfirmedDelete: {},
 	Finished: {},
 	Failed: { words: Schema.String },
@@ -105,10 +106,11 @@ export class RemoveKid extends Command.Service<RemoveKid>()("kids/Remove", {
 }
 
 export class DeleteAccount extends Command.Service<DeleteAccount>()("kids/DeleteAccount", {
+	args: { confirm: Schema.String },
 	success: KidsMessage,
 }) {
-	static readonly layer = this.toLayer(() =>
-		answered(deleteAccount).pipe(Effect.provide(accountLayer)),
+	static readonly layer = this.toLayer(({ confirm }) =>
+		answered(deleteAccount(confirm)).pipe(Effect.provide(accountLayer)),
 	)
 }
 
@@ -127,8 +129,18 @@ const styles = stylex.create({
 	form: { display: "grid", gap: space.xl, marginBlockStart: space.xl },
 	actions: { display: "flex", gap: space.md, justifyContent: "flex-end" },
 	note: { marginBlockStart: space.xl },
+	stays: { marginBlockStart: 0, marginBlockEnd: space.xl, color: color.muted, fontSize: font.sm },
 	end: { display: "grid", justifyItems: "start", gap: space.md, marginBlockStart: space.xxl },
 })
+
+const nothingOpen = {
+	draft: null,
+	removing: null,
+	deleting: false,
+	confirm: "",
+	busy: false,
+	failed: null,
+}
 
 const isLevel = (value: string): value is Level => (LEVELS as ReadonlyArray<string>).includes(value)
 
@@ -139,6 +151,8 @@ export const KidsPageNoDeps = Html.component({
 		draft: Schema.NullOr(Draft),
 		removing: Schema.NullOr(Schema.String),
 		deleting: Schema.Boolean,
+		/** What was typed to confirm it: the parent's own email. */
+		confirm: Schema.String,
 		busy: Schema.Boolean,
 		failed: Schema.NullOr(Schema.String),
 	}),
@@ -146,7 +160,7 @@ export const KidsPageNoDeps = Html.component({
 	events: KidsEvents,
 	reads: { account: Account },
 }).make({
-	init: () => ({ draft: null, removing: null, deleting: false, busy: false, failed: null }),
+	init: () => nothingOpen,
 	update: {
 		ClickedAdd: ($) => {
 			// What was picked before signing in is a good first guess.
@@ -202,11 +216,14 @@ export const KidsPageNoDeps = Html.component({
 				: $.set({ ...$.model, removing: null, busy: true }).run(
 						RemoveKid.make({ kid: $.model.removing }),
 					),
-		ClickedDelete: ($) => ({ ...$.model, deleting: true, failed: null }),
+		ClickedDelete: ($) => ({ ...$.model, deleting: true, confirm: "", failed: null }),
 		CancelledDelete: ($) => ({ ...$.model, deleting: false }),
+		TypedConfirm: ($, { email }) => ({ ...$.model, confirm: email }),
 		ConfirmedDelete: ($) =>
-			$.set({ ...$.model, deleting: false, busy: true }).run(DeleteAccount.make({})),
-		Finished: () => ({ draft: null, removing: null, deleting: false, busy: false, failed: null }),
+			$.set({ ...$.model, deleting: false, busy: true }).run(
+				DeleteAccount.make({ confirm: $.model.confirm }),
+			),
+		Finished: () => nothingOpen,
 		Failed: ($, { words }) => ({ ...$.model, busy: false, failed: words }),
 	},
 	view: (h, model) => {
@@ -283,8 +300,28 @@ export const KidsPageNoDeps = Html.component({
 				open: model.deleting,
 				title: "Delete your account?",
 				description:
-					"Every child's progress, school records and changes go for good, on all your devices, with your own pictures and connected agents. Print each child's school records first if you may need them. This can't be undone.",
+					"Every child's progress, school records and changes go for good, with your own pictures, your sign-in and your agents' access. Other devices signed in to it clear themselves the next time Playhouse is open there and online. Print each child's school records first if you may need them. This can't be undone.",
 				confirmLabel: "Delete everything",
+				confirmDisabled: emailOf(model.confirm) !== account.device.person,
+				body: [
+					DialogBody(h, [
+						sx(h.p, undefined, styles.stays).children(
+							"Two things stay. We keep the time you deleted it, filed under a code made from your email, so an old sign-in can't bring anything back. Cloudflare, which runs our servers and sends our email, can hold recovery copies and a record of the emails it sent you for about 30 days.",
+						),
+						FormField(
+							h,
+							{
+								id: "delete-confirm",
+								label: `To delete it all, type ${account.device.person}`,
+							},
+							(attrs) =>
+								Input(h)
+									.attrs({ ...attrs, type: "email", autocomplete: "off" })
+									.value(model.confirm)
+									.on("input", ({ value }) => KidsMessage.TypedConfirm({ email: value })),
+						),
+					]),
+				],
 				onCancel: KidsMessage.CancelledDelete(),
 				onConfirm: KidsMessage.ConfirmedDelete(),
 			}),

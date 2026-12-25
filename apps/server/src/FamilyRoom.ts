@@ -1,15 +1,19 @@
 import * as Cloudflare from "@alchemy.run/cloudflare"
 import {
+	AccountDeleted,
 	AGENT_HEADER,
 	APP_URL_HEADER,
 	CODE_PATH,
+	confirmsDelete,
 	Connect,
 	CONNECT_PATH,
 	FamilyApi,
 	MCP_PATH,
+	NOT_CONFIRMED,
 	PERSON_HEADER,
 	PROVE_PATH,
 	Refused,
+	SIGNED_IN_HEADER,
 	SIGNED_OUT_HEADER,
 	ZONE_HEADER,
 } from "@playhouse/family/api"
@@ -96,7 +100,13 @@ export const familyFetch = (sql: Sql, files: FamilyFiles, source: Source) =>
 		const handlers = HttpApiBuilder.group(FamilyApi, "family", (each) =>
 			each.handleAll({
 				family: () => family,
-				deleteFamily: () => Effect.sync(() => store.deleteAll()),
+				deleteFamily: ({ payload }) =>
+					Effect.flatMap(header(PERSON_HEADER), (person) =>
+						asking(() => {
+							if (!confirmsDelete(payload, person ?? "")) throw new NotSaved(NOT_CONFIRMED)
+							store.deleteAll()
+						}),
+					),
 				addKid: ({ payload }) =>
 					Effect.andThen(
 						asking(() => store.addKid(payload)),
@@ -211,6 +221,22 @@ export const familyFetch = (sql: Sql, files: FamilyFiles, source: Source) =>
 					})
 				return yield* withOlderRevisions(mcp)
 			}
+			if (path === CODE_PATH) {
+				const kept = store.keepCode(yield* field("digest"))
+				return text(kept ? 200 : 429, kept ? "Kept" : "Too many codes")
+			}
+			if (path === PROVE_PATH) {
+				const proved = store.proveCode(yield* field("digest"))
+				return text(proved ? 200 : 403, proved ? "Proved" : "Refused")
+			}
+			// everything else is asked by a parent signed in, on a device that may not know it is over
+			if (!store.stillSignedIn(Number((yield* header(SIGNED_IN_HEADER)) ?? 0)))
+				return yield* HttpServerResponse.schemaJson(AccountDeleted)(
+					new AccountDeleted({
+						message: "This account was deleted. Sign in again to start a new one.",
+					}),
+					{ status: 410 },
+				)
 			if (path === CONNECT_PATH) {
 				const asked = yield* request.json.pipe(
 					Effect.flatMap(Schema.decodeUnknownEffect(Connect)),
@@ -221,14 +247,6 @@ export const familyFetch = (sql: Sql, files: FamilyFiles, source: Source) =>
 					Effect.as(text(200, "Connected")),
 					Effect.catch((refused) => Effect.succeed(text(403, refused.message))),
 				)
-			}
-			if (path === CODE_PATH) {
-				const kept = store.keepCode(yield* field("digest"))
-				return text(kept ? 200 : 429, kept ? "Kept" : "Too many codes")
-			}
-			if (path === PROVE_PATH) {
-				const proved = store.proveCode(yield* field("digest"))
-				return text(proved ? 200 : 403, proved ? "Proved" : "Refused")
 			}
 			// only the parent's own app says where the family is: an agent may be anywhere
 			const zone = yield* header(ZONE_HEADER)

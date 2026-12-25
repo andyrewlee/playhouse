@@ -154,7 +154,18 @@ describe("signed in", () => {
 		expect(asked.some((a) => a.line.startsWith("DELETE"))).toBe(false)
 		expect(audit(document.body)).toEqual([])
 		answers["DELETE /api/family"] = null
+		// a press alone does nothing: the parent types their email first
 		await press("Delete everything")
+		expect(asked.some((a) => a.line.startsWith("DELETE"))).toBe(false)
+		const typed = document.querySelector<HTMLInputElement>("#delete-confirm")!
+		await act(async () => {
+			typed.value = "Ada@example.com"
+			typed.dispatchEvent(new Event("input", { bubbles: true }))
+		})
+		await press("Delete everything")
+		expect(JSON.parse(asked.find((a) => a.line === "DELETE /api/family")!.body)).toEqual({
+			confirm: "Ada@example.com",
+		})
 		expect(asked.map((a) => a.line)).toContain("DELETE /api/family")
 		expect(localStorage.getItem("playhouse-log-v1")).toBeNull()
 		expect(localStorage.getItem("playhouse-account-v1")).toBeNull()

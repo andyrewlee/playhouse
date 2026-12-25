@@ -51,7 +51,7 @@ browser ──► App ──► Server ──► one Durable Object per family
 agent ────► App ──► Door ───────┘
 ```
 
-Only the App has an address. It drops every `x-playhouse-*` header a caller sends, checks the session cookie, and sets who is asking. The Door does the same for an agent from its token. The Server trusts only those headers and is reachable only from the other two. An agent acts for one family, may be allowed to look only, and its access is checked in the family's own Durable Object on every call.
+Only the App has an address. It drops every `x-playhouse-*` header a caller sends, checks the session cookie, and sets who is asking and when they signed in (deleting an account ends every sign-in made before it). The Door does the same for an agent from its token. The Server trusts only those headers and is reachable only from the other two. An agent acts for one family, may be allowed to look only, and its access is checked in the family's own Durable Object on every call.
 
 The app's address for agents is `<app>/mcp`. `tools/check-agent.ts` walks the whole path against a running stack.
 
