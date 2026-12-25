@@ -16,6 +16,27 @@ K2 today) writes its screens in exactly these shapes.
 | `hints`      | string[]?  | The hint ladder: narrower questions first. The answer shows after the last hint. |
 | `praise`     | string?    | Praise that names what the child did.                                |
 | `parentCard` | string?    | A question for the grown-up to ask off screen.                       |
+| `look`       | Visual?    | A picture kept in sight above the task: the graph, coins or shape the question is about. |
+
+When a question is about a picture, put the picture in `look` and leave what it shows out of `say` and
+the first hint, so the child has to read it:
+
+```json
+{
+	"type": "choose",
+	"say": "How many more cats than dogs?",
+	"look": {
+		"model": {
+			"kind": "graph",
+			"as": "bar",
+			"title": "Pets on our street",
+			"bars": [{ "label": "cats", "value": 7 }, { "label": "dogs", "value": 4 }]
+		}
+	},
+	"options": [{ "numeral": 3 }, { "numeral": 4 }, { "numeral": 11 }],
+	"answer": 0
+}
+```
 
 When `hints` is missing, a scored screen still gets narrower steps from the app (`NARROW_HINTS` in
 islands/player/rules.ts), so the answer is never the first help. After the answer is shown the child still
@@ -45,6 +66,11 @@ A `model` is a math tool drawn the same way on screens, in games and on paper. I
 | Clock | `{ "kind": "clock", "hour": 3, "minute": 30 }` |
 | Base-ten blocks | `{ "kind": "base-ten", "hundreds": 1, "tens": 2, "ones": 4 }` |
 | Angle (seen, never set) | `{ "kind": "angle", "degrees": 60 }` |
+| Lines: `point`, `line`, `segment`, `ray`, `parallel`, `perpendicular` or `intersecting` (seen, never set) | `{ "kind": "lines", "show": "ray", "turn": 30 }` |
+| Bar or picture graph, 2 to 6 bars, at most 10 steps long; `step` is what one line or one picture stands for (seen, never set) | `{ "kind": "graph", "as": "picture", "step": 2, "bars": [{ "label": "Ana", "value": 7 }, { "label": "Leo", "value": 4 }] }` |
+| Coins, 1 to 12 (seen, never set) | `{ "kind": "coins", "coins": ["quarter", "dime", "penny"] }` |
+| Line plot: how many Xs stand above each mark; the `point` isn't drawn (seen, never set) | `{ "kind": "number-line", "from": 0, "to": 1, "parts": 4, "point": 0, "xs": [0, 2, 3, 1, 0] }` |
+| Parts that are not equal (seen, never set) | `{ "kind": "fraction", "parts": 3, "shaded": 0, "uneven": true }` |
 
 ### Grids
 
@@ -340,7 +366,7 @@ Drag (or tap, then tap) each item onto its spot. `answer[i]` is the spot for `it
 ### model
 
 The child sets a math tool until it shows the `model`: shades the parts, puts the point, plots the
-points or sets the clock, by touch or with buttons. Every tool but `angle`.
+points or sets the clock, by touch or with buttons. Every tool but those marked "seen, never set".
 
 ```json
 {
