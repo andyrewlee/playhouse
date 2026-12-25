@@ -2,10 +2,11 @@
 
 ## How to run the check
 
-Do the check after lesson 6, over two or three short sittings of about 15 minutes each. Writing is tiring at this age, so spread it out: for example, items 1 to 4 on one day, items 5 to 8 on the next, and the rest on a third.
+Do the check after lesson 6, over about a week, in sittings of 10 to 15 minutes. Writing is tiring at this age, so ask for only one whole piece a day: for example, item 1; item 2; items 3 and 4; items 5, 7 and 8; items 6 and 9; then item 10 and the mixed items. A quick writer can do two of those in one sitting.
 
 - **Before you start:** have lined paper, a pencil, a favorite book, three index cards and the computer or tablet with a simple writing program ready. Read the items below yourself.
 - **Your child writes on their own.** Sound spelling is fine; you are checking the parts of each piece, not the spelling. If you can't read a word, ask your child what it says. When a piece has to be read aloud, you can be the one to read it.
+- **If the pencil stops them:** let them say the piece while you write down their exact words, then check it for the same parts. Mark it With help and note "told". The thinking is there, and you know that it's the writing that needs practice.
 - **Ask each item once.** You may repeat it once. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.
 - **W.1.5 and W.1.6 expect your guidance.** For items 4, 5, 9 and 10, asking the question, making the suggestion or sitting beside your child at the keyboard is part of the task and does not count as help. Score "with help" only when you have to do the thinking for your child.
 - **Don't say "wrong".** Say "Thanks!" or "I like how you..." after each piece.

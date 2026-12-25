@@ -80,7 +80,7 @@ On Saturday, my family drove to the beach. First, I took off my sandals and dug 
 
 **Do:** Write "The end." on a sticky note and stick it over your child's last line as a joke. Look at the ending cards from Step 1 again.
 
-**Say:** "Uh oh, my sticky note says 'The end.' Does that tell how it turned out? Write a better one."
+**Say:** "Uh oh, my sticky note says 'The end.' Does that tell how it turned out? Write a better one." If the line underneath already tells how it turned out or how they felt, lift the note, say so and keep it. Then write a new ending for Story 1 together.
 
 **Your child:** Writes, for example, "I can't wait to bake with Grandma again!" Read the new version aloud. Save it for the reader: next call, your child reads version 2 aloud.
 

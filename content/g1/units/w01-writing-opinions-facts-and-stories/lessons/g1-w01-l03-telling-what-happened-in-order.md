@@ -104,7 +104,7 @@ Your child works the printed page. Read each item aloud.
 
 **Answer key:**
 
-1. I filled the tub with water. I got in the bath. I dried off with a towel.
+1. I filled the tub with water. I got in the bath. I dried off with a towel. If at your home they get in while it fills, getting in first is right too.
 2. Next.
 3. First; Next (or Then); Finally (or Last).
 4. (a).

@@ -100,7 +100,7 @@ Your child works the printed page while you read each item aloud. Keep the four 
 
 **Answer key:**
 
-1. Fact.
+1. Fact. A child may say, "I know a dog with three." Good thinking, and you'd say "most dogs" to be exact. It's still a fact kind of sentence: you find out by looking, not by what you like.
 2. Opinion.
 3. Opinion.
 4. Answers vary. Any reason about apples, such as "they are crunchy and sweet."
