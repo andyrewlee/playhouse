@@ -64,10 +64,11 @@
         "title": "Commas, parentheses and dashes for extra information",
         "instructions_parent": "Your child copies and punctuates each sentence, or writes \"no commas\" and explains why.",
         "items": [
-          {"type": "problem", "text": "Our principal Mr. Achebe announced the winners of the poster contest.", "answer": "lines", "lines": 1},
+          {"type": "info", "text": "Problems 1 to 5: copy each sentence and add the commas it needs. If it needs none, write \"no commas\" and say why."},
+          {"type": "problem", "text": "Our principal Mr. Achebe announced the winners of the poster contest.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "The girl who won the spelling bee is in my class.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "The Pacific Ocean which covers about a third of Earth's surface is the largest ocean.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "My favorite snack I'll admit is cold pizza.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "My favorite snack I'll admit is cold pizza.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "The bike that has a flat tire belongs to Kenji.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Rewrite with parentheses: Our science fair project a model volcano won second place.", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Rewrite with dashes for emphasis: The answer a single missing comma had been in front of us the whole time.", "answer": "lines", "lines": 2},

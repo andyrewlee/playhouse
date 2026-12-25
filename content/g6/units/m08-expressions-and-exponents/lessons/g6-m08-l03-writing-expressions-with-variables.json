@@ -56,6 +56,7 @@
         "title": "Writing expressions with variables",
         "instructions_parent": "Your child writes an expression in each box. For the ones with subtraction or division, have them test the expression with a small number to check the order.",
         "items": [
+          {"type": "info", "text": "Write an expression for each one. Problem 10 is a story."},
           {"type": "problem", "text": "Yusuf has p trading cards and gets 8 more. Write how many cards Yusuf has now.", "answer": "box"},
           {"type": "problem", "text": "the product of 6 and k", "answer": "box"},
           {"type": "problem", "text": "subtract y from 20", "answer": "box"},

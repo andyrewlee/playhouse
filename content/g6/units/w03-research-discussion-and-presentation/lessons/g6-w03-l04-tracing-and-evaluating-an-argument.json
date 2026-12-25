@@ -62,7 +62,7 @@
           {"type": "problem", "text": "(By ear) What is Malik's main claim?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "(By ear) List Malik's specific claims. Next to each, write Supported or Not supported, and the support if there is any.", "answer": "none", "visual": {"kind": "table", "rows": [["Malik's claim", "Supported or not supported, and the support"], ["", ""], ["", ""], ["", ""], ["", ""], ["", ""]], "size": 14, "min_cell": 3.3}},
           {"type": "problem", "text": "In Malik's survey, 26 of 40 students sleep less than 8 hours. How many sleep 8 hours or more? Does a survey of one grade speak for the whole school? Why or why not?", "answer": "lines", "lines": 3},
-          {"type": "write", "text": "Read a short opinion piece or letter to the editor. Make an argument outline, then write a paragraph that traces the argument and evaluates whether the evidence is relevant and enough.", "lines": 7}
+          {"type": "write", "text": "Read a short opinion piece or letter to the editor. Make an argument outline, then write a paragraph that traces the argument and evaluates whether the evidence is relevant and enough.", "lines": 12}
         ]
       }
     ]

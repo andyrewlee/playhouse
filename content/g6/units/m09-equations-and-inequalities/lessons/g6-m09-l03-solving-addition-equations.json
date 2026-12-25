@@ -68,7 +68,7 @@
           {"type": "problem", "text": "y + 2/5 = 1", "answer": "box", "work": 0.55},
           {"type": "problem", "text": "Solve k + 1 1/3 = 4: Lucía has poured 1 1/3 cups of juice into a 4-cup pitcher. How much more fills it?", "answer": "box", "work": 0.55},
           {"type": "problem", "text": "p + 5/6 = 2 1/4", "answer": "box", "work": 0.55},
-          {"type": "problem", "text": "A plant grew 3.8 centimeters this week and is now 21.5 centimeters tall. Write and solve an equation for its height last week.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A plant grew 3.8 centimeters this week and is now 21.5 centimeters tall. Write and solve an equation for its height last week.", "answer": "lines", "lines": 1, "work": 0.6},
           {"type": "problem", "text": "Oskar solved x + 12 = 30 and got 42. What did Oskar do wrong? What is the right answer?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Write your own story for an equation x + p = q whose solution is x = 6.25.", "answer": "lines", "lines": 3}
         ]

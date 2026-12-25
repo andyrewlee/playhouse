@@ -46,7 +46,8 @@ COLOR = {"m": colors.HexColor("#2f6db5"), "f": colors.HexColor("#2e8b57"), "r": 
          "w": colors.HexColor("#b4561f"), "l": colors.HexColor("#1f7a8c"),
          "s": colors.HexColor("#0f766e"), "h": colors.HexColor("#9a5b13")}
 LIGHT = {"m": colors.HexColor("#e8f0fa"), "f": colors.HexColor("#e6f4ec"), "r": colors.HexColor("#f2eaf7"),
-         "w": colors.HexColor("#fbece3"), "l": colors.HexColor("#e3f2f5")}
+         "w": colors.HexColor("#fbece3"), "l": colors.HexColor("#e3f2f5"),
+         "s": colors.HexColor("#e2f3f1"), "h": colors.HexColor("#f8eddd")}
 INK = colors.HexColor("#222222")
 SOFT = colors.HexColor("#666666")
 RULE = colors.HexColor("#9a9a9a")
@@ -141,12 +142,30 @@ def num(x, default=0.0):
 
 # ----------------------------------------------------------------------------------------------- rich text
 BLANK_RE = re.compile(r"_{3,}")
+GLUE = "\ue000"          # a space a line may not break at; drawn as a space
+UNITS = (r"(?:mm|cm|m|km|in|ft|yd|mi|g|kg|mg|oz|lb|L|mL|s|min|h|\u00b0[CF]|square|cubic|percent|million|billion)(?![\w'])")
+FORMULA = re.compile(r"\b(?:H2O2|H2O|CO2|O2|H2|N2|NH3|CH4|NaHCO3|C12H22O11|C6H12O6)\b")
+TERM = r"[\d)\u25a1_]|(?<![A-Za-z'])[A-Za-z]"
+
+
+def tidy(text):
+    """Text as it should be set: a true minus sign, small figures in formulas, and a number kept on one line
+    with its fraction or its unit, and a pair of coordinates with itself."""
+    text = s(text)
+    text = re.sub(rf"((?:{TERM})) - (?=\$?(?:[\d(\u25a1_]|[A-Za-z](?![A-Za-z'])))", "\\1 \u2212 ", text)
+    text = re.sub(r"(?<![\w)\-/.])-(?=\d)", "\u2212", text)
+    text = FORMULA.sub(lambda m: m.group(0).translate(str.maketrans("0123456789", "\u2080\u2081\u2082\u2083\u2084\u2085\u2086\u2087\u2088\u2089")), text)
+    text = re.sub(r"(?<=\d) (?=\d+/\d)", GLUE, text)
+    text = re.sub(rf"(?<=\d) (?={UNITS})", GLUE, text)
+    text = re.sub(r"\([\w.$]{1,6} [+\u2212\u00d7\u00f7] [\w.$]{1,6}\)", lambda m: m.group(0).replace(" ", GLUE), text)
+    text = re.sub(r"(?<![\w'])([A-Za-z]) = (?=\S)", rf"\1{GLUE}={GLUE}", text)
+    return re.sub(r"\([^()\s,]{1,8}, [^()\s,]{1,8}\)", lambda m: m.group(0).replace(" ", GLUE) if re.search(r"\d|\([a-z], [a-z]\)", m.group(0)) else m.group(0), text)
 
 
 def tokens(text):
     """Text -> [(kind, value, bold)]: kind is 'word', 'blank' (a write-in line) or 'space'.
     **bold** is kept; single * or _ emphasis marks are dropped."""
-    text = s(text).replace("—", ", ")
+    text = tidy(s(text).replace("—", ", "))
     out = []
     bold = False
     for part in re.split(r"(\*\*)", text):
@@ -161,7 +180,7 @@ def tokens(text):
             elif BLANK_RE.fullmatch(t):
                 out.append(("blank", min(200, 24 * len(t)), bold))
             else:
-                out.append(("word", t, bold))
+                out.append(("word", t.replace(GLUE, " "), bold))
     return out
 
 
@@ -174,6 +193,7 @@ def tok_w(t, size, fam="Sans"):
     return pdfmetrics.stringWidth(val, f"{fam}-Bold" if bold else fam, size)
 
 
+TICKED = re.compile(r"_{3,}\s+(?=\([a-z0-9]\)|[A-Ha-h][.)]|\d{1,2}[.)])")
 LISTED = re.compile(r"(\d{1,2}[.)]|[\u2022*-]|\([a-z0-9]\)|[A-Ha-h][.)])\s+")
 
 
@@ -185,6 +205,10 @@ def wrap(text, size, width, fam="Sans"):
         cur, w = [], 0.0
         mark = LISTED.match(para.lstrip())
         hang = pdfmetrics.stringWidth(mark.group(1) + " ", fam, size) if mark else 0
+        blank = TICKED.match(para.lstrip())
+        if blank:                                # "___ (a) A sentence to mark"
+            rest = para.lstrip()[blank.end():]
+            hang = sum(tok_w(z, size, fam) for z in tokens(blank.group(0) + rest.split()[0] + " "))
         for t in tokens(para):
             tw = tok_w(t, size, fam)
             if t[0] == "space":
@@ -193,10 +217,17 @@ def wrap(text, size, width, fam="Sans"):
                     w += tw
                 continue
             if cur and w + tw > width:
+                stuck = []                       # what touches this word, such as a quotation mark, comes with it
+                while cur and cur[-1][0] in ("word", "blank"):
+                    stuck.insert(0, cur.pop())
+                if not any(z[0] in ("word", "blank") for z in cur):
+                    cur, stuck = cur + stuck, []
                 while cur and cur[-1][0] == "space":
                     cur.pop()
                 lines.append(cur)
                 cur, w = ([("indent", hang, False)], hang) if hang else ([], 0.0)
+                cur += stuck
+                w += sum(tok_w(z, size, fam) for z in stuck)
             cur.append(t)
             w += tw
         while cur and cur[-1][0] == "space":
@@ -403,13 +434,19 @@ GRID_EDGE = (40, 16)   # room left of and above an area model, to label its side
 def cell_lines(text, font, size, width):
     """A table cell's text broken into lines that fit `width`."""
     out = [""]
-    for word in s(text).split():
+    for word in tidy(text).split():
         longer = (out[-1] + " " + word).strip()
         if out[-1] and pdfmetrics.stringWidth(longer, font, size) > width:
             out.append(word)
         else:
             out[-1] = longer
-    return out
+    return [z.replace(GLUE, " ") for z in out]
+
+
+def writes_in(row, i):
+    """Whether a table cell is one to write in: an empty one, "Heading:", or a bare "1." in a row with no empty cell."""
+    z = s(row[i]).strip()
+    return not z or z.endswith(":") or (re.fullmatch(r"\d{1,2}[.)]", z) is not None and all(s(q).strip() for q in row))
 
 
 def table_layout(v, w, g):
@@ -436,9 +473,10 @@ def table_layout(v, w, g):
             scale = 1.0
     cw = [z * scale for z in cw]
     # the top left corner of a table is empty without being a cell to fill in
-    blank = [[i for i, z in enumerate(r) if (not s(z).strip() and not (k == 0 and i == 0)) or s(z).strip().endswith(":")] for k, r in enumerate(rows)]
+    blank = [[i for i, z in enumerate(r) if writes_in(r, i) and (s(z).strip() or not (k == 0 and i == 0))] for k, r in enumerate(rows)]
     math_ = v.get("_code", "m") == "m"
     tall = (34 if g <= 2 else 26) if math_ else (38 if g <= 2 else 42)
+    tall = max(tall, num(v.get("cell_height")) * INCH)
     wide = sorted({i for r in blank for i in r if i < cols and s(rows[0][i] if i < len(rows[0]) else "").strip().lower() not in SHORT_ANSWERS})
     if wide and not math_:
         spare = (w - sum(cw)) / len(wide)
@@ -505,7 +543,7 @@ def vis_size(v, w, g):
         return ln * (1 + max(0.0, -math.cos(a))) + 16, ln * max(0.12, math.sin(a)) + 0.3 * INCH
     if k == "coordinate":
         n = int(num(v.get("size"), 10)) - min(0, int(num(v.get("min"), 0)))
-        cell = min(18, (w - 30) / max(n, 1))
+        cell = min(num(v.get("cell"), 0.25) * INCH, (w - 30) / max(n, 1))
         extra_w = 14 if v.get("y_label") else 0
         extra_h = 14 if v.get("x_label") else 0
         if v.get("x_step") or v.get("y_step") or v.get("x_start") or v.get("y_start"):   # room for longer tick labels
@@ -769,12 +807,13 @@ def v_table(c, v, x, top, w, h, g, color):
                     c.drawCentredString(xx + cw[ci] / 2, yb + rh / 2 - fs * 0.35 + ((len(broken) - 1) / 2 - k) * fs * 1.25, line)
                 xx += cw[ci]
                 continue
-            size = fit_size(s(cell), font, fs, cw[ci] - 6)
+            cell = tidy(cell).replace(GLUE, " ")
+            size = fit_size(cell, font, fs, cw[ci] - 6)
             c.setFont(font, size)
-            if s(cell).strip().endswith(":"):   # "Heading:", with the rest of the cell to write in
-                c.drawString(xx + 5, yb + rh / 2 - size * 0.35, s(cell).strip())
+            if ci < len(r) and cell.strip() and writes_in(r, ci):   # "Heading:", with the rest of the cell to write in
+                c.drawString(xx + 5, yb + rh - size * 1.25 if rh > 50 else yb + rh / 2 - size * 0.35, cell.strip())
             else:
-                c.drawCentredString(xx + cw[ci] / 2, yb + rh / 2 - size * 0.35, s(cell))
+                c.drawCentredString(xx + cw[ci] / 2, yb + rh / 2 - size * 0.35, cell)
             xx += cw[ci]
 
 
@@ -1121,7 +1160,8 @@ def v_coordinate(c, v, x, top, w, h, g, color):
         c.saveState()
         c.setFont("Sans-Bold", 10)
         c.translate(x + 10, oy + n * cell / 2)
-        c.rotate(90)
+        if len(s(v.get("y_label"))) > 2:         # a single letter stands upright
+            c.rotate(90)
         c.drawCentredString(0, 0, s(v.get("y_label")))
         c.restoreState()
     lines = []
@@ -1449,12 +1489,12 @@ VISUAL_FIELDS = {
     "grid": "rows cols cell cell_width cells shaded label edges",
     "clock": "size hour minute",
     "base-ten": "hundreds tens ones",
-    "table": "rows header size min_cell",
+    "table": "rows header size min_cell cell_height",
     "bar-graph": "labels values max step title blank touching",
     "picture-graph": "labels values each title blank",
     "line-plot": "from to step denominator labels label_every xs title",
     "shapes": "shapes size",
-    "coordinate": "size min points segments label_every x_label y_label x_step y_step x_start y_start hide_numbers",
+    "coordinate": "size min points segments label_every x_label y_label x_step y_step x_start y_start hide_numbers cell",
     "coins": "coins",
     "ruler": "length unit marks object",
     "card": "title text width",
@@ -1564,7 +1604,8 @@ def check_spec(L):
 # ----------------------------------------------------------------------------------------------- items -> blocks
 class Block:
     """One placed thing: `h` is its height, draw(c, x, top, w) draws it."""
-    def __init__(self, h, draw, number=None, keep_next=False, sep=True):
+    def __init__(self, h, draw, number=None, keep_next=False, sep=True, item=None):
+        self.item = item                     # the item it draws, when it draws a whole one
         self.h, self.draw, self.number, self.keep_next, self.sep = h, draw, number, keep_next, sep
 
 
@@ -1966,7 +2007,7 @@ def item_blocks(L, it, w, g, code, number):
     if t == "passage":
         return passage_blocks(it, L["md"], w, g, code)
     h, d = item_parts(it, w - (GUTTER if number else 0), g, code)
-    return [Block(h, d, number=number)]
+    return [Block(h, d, number=number, item=it)]
 
 
 def group_compact(L, items, w, g, code):
@@ -2147,6 +2188,66 @@ def fill_last(blocks, pages, avail, item_gap):
     return pages[:-2] + [before, last]
 
 
+# How tall a place to work or draw in may grow, in inches, where a page has room to spare.
+ROOM = {"work": 1.1, "space": 1.3, "drawing": 2.6, "row": 0.9}
+DRAWS = re.compile(r"\b(draw|sketch|diagram|map|label|design|plan|picture|show|graph)", re.I)
+
+
+def most(it, k):
+    return ROOM["drawing" if k == "space" and DRAWS.search(s(it.get("text"))) else k]
+
+
+def rooms(it):
+    """The places in an item to work or draw in that can be made taller: {field: inches}."""
+    if it.get("type") not in ("problem", "write", "oral"):
+        return {}
+    out = {"work": num(it.get("work"))} if num(it.get("work")) else {}
+    if it.get("answer") == "space":
+        out["space"] = num(it.get("space"), 1.5)
+    v = it.get("visual")
+    if isinstance(v, dict) and v.get("kind") == "table" and v.get("_code", "m") != "m":
+        rows = v.get("rows") or []
+        if any(writes_in(r, i) for r in rows[1:] for i in range(len(r))):
+            out["row"] = max(num(v.get("cell_height")), 0.58)
+    return {k: z for k, z in out.items() if z < most(it, k)}
+
+
+def raised(it, level):
+    more = {k: min(most(it, k), max(z, level)) for k, z in rooms(it).items()}
+    if "row" in more:
+        more["visual"] = dict(it["visual"], cell_height=more.pop("row"))
+    return dict(it, **more)
+
+
+def spread_room(items, blocks_of, pages, first_avail, avail, item_gap):
+    """Give the space left on each page to the places to work and draw in, the smallest first, without adding a
+    page: first every one on the worksheet to the same height, then page by page. Returns the new blocks and pages."""
+    count = len(pages)
+    if not any(rooms(it) for it in items):
+        return blocks_of(items), pages
+    levels = [k / 20 for k in range(52, 5, -1)]
+
+    def fit(its):
+        blocks = blocks_of(its)
+        return blocks, paginate(blocks, first_avail, avail, item_gap)
+    for level in levels:
+        more = [raised(it, level) for it in items]
+        blocks, p = fit(more)
+        if len(p) <= count:
+            items, pages = more, p
+            break
+    blocks = blocks_of(items)
+    for page in range(len(pages)):
+        here = {id(blocks[i].item) for i in pages[page] if blocks[i].item is not None}
+        for level in levels:
+            more = [raised(it, level) if id(it) in here else it for it in items]
+            b, p = fit(more)
+            if p == pages:
+                items, blocks = more, b
+                break
+    return blocks, pages
+
+
 def true_size(ws):
     """Whether something on the page is measured with a real ruler, so it must print at its own size."""
     def kinds(x):
@@ -2165,6 +2266,10 @@ def lay_out(L, ws, w, foot_top, body_top):
     def at(scale, item_gap):
         blocks = group_compact(L, items, w / scale, g, code)
         return blocks, paginate(blocks, (body_top - foot_top) / scale, (body_top - FOOT_TOP) / scale, item_gap)
+
+    def spread(pages, scale, item_gap):
+        blocks_of = lambda its: group_compact(L, its, w / scale, g, code)
+        return spread_room(items, blocks_of, pages, (body_top - foot_top) / scale, (body_top - FOOT_TOP) / scale, item_gap)
     blocks, pages = at(1, GAP)
     last = sum(blocks[i].h + GAP for i in pages[-1])
     if len(pages) > 1 and last < 0.3 * (body_top - FOOT_TOP):
@@ -2173,7 +2278,9 @@ def lay_out(L, ws, w, foot_top, body_top):
                 break
             b, p = at(scale, GAP * k)
             if len(p) < len(pages):
-                return b, p, scale, GAP * k
+                return *spread(p, scale, GAP * k), scale, GAP * k
+    blocks, pages = spread(pages, 1, GAP)
+    if len(pages) > 1 and sum(blocks[i].h + GAP for i in pages[-1]) < 0.3 * (body_top - FOOT_TOP):
         pages = fill_last(blocks, pages, body_top - FOOT_TOP, GAP)
     return blocks, pages, 1, GAP
 

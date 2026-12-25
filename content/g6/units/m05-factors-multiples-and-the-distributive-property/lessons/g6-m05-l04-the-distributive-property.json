@@ -59,7 +59,7 @@
         "title": "The distributive property",
         "instructions_parent": "Your child splits each product into easy parts and writes them in the boxes, for example 4 × 58 = 200 + 32 = 232. Have grid paper and the dimes and pennies from Day 1 on hand.",
         "items": [
-          {"type": "problem", "text": "Science museum tickets cost $13 each. Zara's family buys 5, so the cost is 5 × (10 + 3). Work it out two ways.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Science museum tickets cost $13 each. Zara's family buys 5, so the cost is 5 × (10 + 3). Work it out two ways.", "answer": "lines", "lines": 1, "work": 0.8},
           {"type": "equation", "expression": "4 × 58 = ___ + ___ = ___"},
           {"type": "equation", "expression": "9 × 34 = ___ + ___ = ___"},
           {"type": "equation", "expression": "7 × 46 = ___ + ___ = ___"},

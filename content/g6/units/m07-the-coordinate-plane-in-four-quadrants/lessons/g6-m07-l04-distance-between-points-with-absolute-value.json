@@ -90,9 +90,9 @@
           {"type": "problem", "text": "How far apart are (−3, 4) and (6, 4)?", "answer": "box"},
           {"type": "problem", "text": "How far apart are (−7, −2) and (−1, −2)?", "answer": "box"},
           {"type": "problem", "text": "On a graph where y is meters above sea level, a gull is at (2, 5) and a fish at (2, −3). How far apart are they?", "answer": "box"},
-          {"type": "problem", "text": "Bashir climbs straight up a cave ladder from (−4, −10) to (−4, −1). Each unit is 1 meter. How far does he climb?", "answer": "box"},
-          {"type": "problem", "text": "How far apart are (−2.5, 3) and (4, 3)?", "answer": "box"},
-          {"type": "problem", "text": "How far apart are (0, 7) and (0, −7)?", "answer": "box"},
+          {"type": "problem", "text": "Bashir climbs straight up a cave ladder from (−4, −10) to (−4, −1). Each unit is 1 meter. How far does he climb?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "How far apart are (−2.5, 3) and (4, 3)?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "How far apart are (0, 7) and (0, −7)?", "answer": "box", "work": 0.5},
           {"type": "problem", "text": "Keiko stands at (−1, 3) on a street map. Name two spots on the same horizontal street that are exactly 6 blocks from her.", "answer": "box", "box_width": 1.9},
           {"type": "problem", "text": "A point is 10 units straight above (−3, −4). What are its coordinates?", "answer": "box"},
           {"type": "problem", "text": "Can you use today's method to find the distance between (1, 2) and (4, 6)? Explain.", "answer": "lines", "lines": 2}

@@ -61,6 +61,7 @@
         "title": "Personification and other figures of speech",
         "instructions_parent": "Read each item aloud with your child. For items 1 to 6, your child writes what is personified, the human action and what it really means.",
         "items": [
+          {"type": "info", "text": "Problems 1 to 6: write what is personified, the human action and what it really means."},
           {"type": "problem", "text": "The computer refused to start after the storm.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "The kettle sang on the stove while Dev made tea.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "The tired old house leaned against the hill as if it needed a rest.", "answer": "lines", "lines": 2},

@@ -62,7 +62,7 @@
           {"type": "problem", "text": "Write a true paraphrase of the sentence in item 4, with credit to Helen Marsh.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Put this source list entry in the right order: 2024. / Okafor, Ruth. / Millbrook History Museum website, updated March / \"The Frozen Water Trade.\"", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Run the five source questions on each source from your own project. Mark each one Credible, Be careful or Not relevant, with a reason.", "answer": "none", "visual": {"kind": "table", "rows": [["Source", "Who? How do they know? Why? When? Do others agree?", "Mark"], ["", "", ""], ["", "", ""], ["", "", ""]], "size": 14, "min_cell": 1.4}},
-          {"type": "write", "text": "Write two notes from your own sources, one paraphrase and one quotation, each with the author or source named. Then write a source list for your project.", "lines": 6}
+          {"type": "write", "text": "Write two notes from your own sources, one paraphrase and one quotation, each with the author or source named. Then write a source list for your project.", "lines": 10}
         ]
       }
     ]

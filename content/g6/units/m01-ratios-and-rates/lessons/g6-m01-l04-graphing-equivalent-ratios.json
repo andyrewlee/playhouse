@@ -64,7 +64,7 @@
           {"type": "info", "title": "For problems 1 to 7", "text": "The county fair sells 4 ride tickets for $6. Tickets go on the x-axis and dollars on the y-axis."},
           {"type": "problem", "text": "Make a table for 2, 4, 6 and 8 tickets.", "answer": "none", "visual": {"kind": "table", "rows": [["tickets (x)", "2", "4", "6", "8"], ["dollars (y)", "", "", "", ""]], "header": false, "min_cell": 0.7}},
           {"type": "problem", "text": "Write the rows as ordered pairs.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Plot the points and draw the line. Does it go through (0, 0)? Why?", "answer": "lines", "lines": 1, "visual": {"kind": "coordinate", "size": 18, "label_every": 2}},
+          {"type": "problem", "text": "Plot the points and draw the line. Does it go through (0, 0)? Why?", "answer": "lines", "lines": 1, "visual": {"kind": "coordinate", "size": 18, "label_every": 2, "cell": 0.235}},
           {"type": "problem", "text": "Use the graph to find the cost of 10 tickets.", "answer": "box"},
           {"type": "problem", "text": "What is the y-value at x = 1? What does it mean?", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Which of these points are on the line: (12, 18), (5, 8), (3, 4 1/2)?", "answer": "lines", "lines": 1},

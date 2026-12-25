@@ -43,7 +43,7 @@ In the lesson JSON, just before `interactive`, one item per line:
 
 `title` is the lesson's title. `instructions_parent` is printed small at the bottom of page 1 for the grown-up: how to run the page (what to read aloud, what your child writes, what to have on hand). Call the learner "your child". No em dashes.
 
-In any text, `___` (three or more underscores) is a line to write on, and `**bold**` is bold.
+In any text, `___` (three or more underscores) is a line to write on, and `**bold**` is bold. A minus typed as a hyphen (`-5`, `10 - k`) prints as a minus sign, `H2O` prints with a small 2, and a line never breaks inside `1 1/2`, `17 °C` or `(2, −3)`.
 
 ### Numbered items
 
@@ -76,13 +76,13 @@ Any numbered item and `info` can carry `"visual": {...}` (or a list of them), dr
 | `grid` | `rows`, `cols`, `shaded` (the first n cells) or `cells` ([row, col] pairs), `cell` (inches), `cell_width` (inches, for cells wider than they are tall), `edges` (true leaves room above and on the left to label an area model), `label` |
 | `clock` | `hour`, `minute` (no hands when `hour` is left out) |
 | `base-ten` | `hundreds`, `tens`, `ones` |
-| `table` | `rows` (the first is the header; `""`, or a label that ends in a colon, is a cell to fill in, drawn taller, and outside math as wide as the page allows; text too long for its column wraps), `header` |
+| `table` | `rows` (the first is the header; `""`, or a label that ends in a colon, is a cell to fill in, drawn taller, and outside math as wide as the page allows, and so is a bare `"1."` in a row with no empty cell; text too long for its column wraps), `header`, `min_cell` (the least width of a column, inches), `cell_height` (the least height of a row to fill in, inches) |
 | `bar-graph` | `labels`, `values`, `title`, `max`, `step`, `blank` (empty axes to draw on), `touching` (a histogram: bars side by side with no gaps) |
 | `picture-graph` | `labels`, `values`, `each`, `title`, `blank` |
 | `line-plot` | `from`, `to`, `denominator`, `xs` (one X each), `title` |
 | `shapes` | `shapes`: names or `{"name", "label"}`; names: triangle, right-triangle, square, rectangle, rhombus, parallelogram, trapezoid, quadrilateral, pentagon, hexagon, octagon, circle, half-circle, cube, rectangular-prism, cylinder, cone, sphere, point, line, ray, segment, parallel, perpendicular, intersecting |
 | `angle` | `degrees`, `length` (inches of each side, default 1.25; 2 to measure with a protractor), `arc` (false leaves out the small arc) |
-| `coordinate` | `size` (the largest value, in squares, default 10), `min` (a negative value draws all four quadrants, e.g. `-6`), `label_every`, `x_step` and `y_step` (what one square stands for on each axis; points and segments are in those units), `x_start` and `y_start` (the values where the axes begin, for data far from 0, first quadrant only), `x_label` and `y_label` (axis titles), `hide_numbers`, `points` (`{"x", "y", "label"}`), `segments` (`{"x1", "y1", "x2", "y2"}`, a line drawn between two points) |
+| `coordinate` | `size` (the largest value, in squares, default 10), `cell` (inches a square, default 0.25), `min` (a negative value draws all four quadrants, e.g. `-6`), `label_every`, `x_step` and `y_step` (what one square stands for on each axis; points and segments are in those units), `x_start` and `y_start` (the values where the axes begin, for data far from 0, first quadrant only), `x_label` and `y_label` (axis titles), `hide_numbers`, `points` (`{"x", "y", "label"}`), `segments` (`{"x1", "y1", "x2", "y2"}`, a line drawn between two points) |
 | `box-plot` | `from`, `to`, `step`, `label_every`, `title`, `plots` (`{"label", "min", "q1", "median", "q3", "max"}`, one row each over a shared number line), or `blank` with `rows` for empty rows to draw on |
 | `double-number-line` | `top` and `bottom`, each `{"label", "values"}`; the two lines share their tick marks, and a value of `""` prints an empty box to fill in; `title` |
 | `spinner` | `sections` (labels, or `{"label", "size", "fill"}` where `size` is the share of the circle, default 1; a color word such as `red` as the label also colors the section), `size` (diameter in inches, default 1.6), `pointer` (degrees), `title` |
@@ -95,4 +95,4 @@ Any numbered item and `info` can carry `"visual": {...}` (or a list of them), dr
 
 US Letter, 0.6 in side margins, nothing within 0.45 in of an edge. Each page has a Name and Date line, the title in the strand's color (M math, F foundations, R reading, W writing, L language), and a footer with the grade, unit, lesson, page count, the lesson's standards and its id. Type sizes grow down the grades: problems are 16 pt in grade 1, 15 in grade 2, 14 in grade 3 and 13 in grades 4 and 5; writing lines are 0.5 in tall with a dashed midline in grades 1 and 2, and wide-ruled after that. Items never split across pages; a long passage breaks between lines. When the last page would be nearly empty, the page is drawn a little smaller (never under 91%, or 87% in grades 1 to 3, whose words are bigger) and closer together if that saves the page, except where something is true size. When it doesn't, items move onto the last page from the one before.
 
-Keep a page short: grades 1 and 2 aim for one page (two at most), grades 3 to 5 for two, plus the passage. Give each problem the room its answer needs and no more.
+Keep a page short: grades 1 and 2 aim for one page (two at most), grades 3 to 5 for two, plus the passage. Give each problem the room its answer needs and no more: `work`, `space` and rows to fill in (outside math) grow by themselves into room left on their page, and never add a page.

@@ -60,7 +60,7 @@
         "title": "The greatest common factor",
         "instructions_parent": "Your child shows a factor list or the shared primes in the work space for every problem, then writes the GCF. In the story problems (2, 4, 9 and 10) the GCF is the number of bins, boxes or bags, or the tile's side.",
         "items": [
-          {"type": "problem", "text": "List the factors of 30 and of 45. What is their GCF?", "answer": "none", "visual": {"kind": "table", "header": false, "min_cell": 1.2, "rows": [["Factors of 30", ""], ["Factors of 45", ""], ["GCF", ""]]}},
+          {"type": "problem", "text": "List the factors of 30 and of 45. What is their GCF?", "answer": "none", "visual": {"kind": "table", "header": false, "min_cell": 2.5, "rows": [["Factors of 30", ""], ["Factors of 45", ""], ["GCF", ""]]}},
           {"type": "problem", "text": "Ms. Haddad has 16 rulers and 24 glue sticks to split into identical table bins with none left over. What is the most bins?", "answer": "box", "work": 0.6},
           {"type": "problem", "text": "Find the GCF of 27 and 45.", "answer": "box", "work": 0.6},
           {"type": "problem", "text": "A baker has 36 blueberry muffins and 48 banana muffins to pack into identical boxes, using every muffin. What is the most boxes?", "answer": "box", "work": 0.6},

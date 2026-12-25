@@ -59,8 +59,8 @@
         "title": "The shape of a distribution",
         "instructions_parent": "For problems 1 to 4, your child draws the dot plot on the number line first, then describes the shape. Shape words to use: symmetric, skewed left, skewed right, peak, cluster, gap and outlier.",
         "items": [
-          {"type": "problem", "text": "Plot 3, 4, 4, 5, 5, 5, 6, 6, 7. Describe the shape.", "answer": "lines", "lines": 1, "visual": [{"kind": "array", "rows": 3, "cols": 0}, {"kind": "line-plot", "from": 2, "to": 8, "xs": []}]},
-          {"type": "problem", "text": "Eleven people at the Pine Street bus stop wrote down how many minutes they waited: 1, 1, 2, 2, 2, 3, 3, 4, 6, 9, 15. Describe the shape.", "answer": "lines", "lines": 1, "visual": [{"kind": "array", "rows": 3, "cols": 0}, {"kind": "line-plot", "from": 0, "to": 16, "xs": []}]},
+          {"type": "problem", "text": "Plot 3, 4, 4, 5, 5, 5, 6, 6, 7. Describe the shape.", "answer": "lines", "lines": 2, "visual": [{"kind": "array", "rows": 3, "cols": 0}, {"kind": "line-plot", "from": 2, "to": 8, "xs": []}]},
+          {"type": "problem", "text": "Eleven people at the Pine Street bus stop wrote down how many minutes they waited: 1, 1, 2, 2, 2, 3, 3, 4, 6, 9, 15. Describe the shape.", "answer": "lines", "lines": 2, "visual": [{"kind": "array", "rows": 3, "cols": 0}, {"kind": "line-plot", "from": 0, "to": 16, "xs": []}]},
           {"type": "problem", "text": "The ages in years of the 12 people at a swim lesson are 5, 5, 6, 6, 6, 7, 7, 30, 32, 34, 35, 38. Describe the shape and explain what might cause it.", "answer": "lines", "lines": 2, "visual": [{"kind": "array", "rows": 3, "cols": 0}, {"kind": "line-plot", "from": 0, "to": 40, "xs": [], "step": 1, "label_every": 5}]},
           {"type": "problem", "text": "Scores out of 20 on Mr. Abara's easy spelling test: 20, 20, 19, 20, 18, 19, 20, 12, 19, 17, 20, 18. Describe the shape.", "answer": "lines", "lines": 1, "visual": [{"kind": "array", "rows": 4, "cols": 0}, {"kind": "line-plot", "from": 10, "to": 20, "xs": []}]},
           {"type": "problem", "text": "Is there an outlier in problem 4? Which value?", "answer": "box"},

@@ -60,8 +60,8 @@
         "instructions_parent": "Your child writes each answer in the box or on the lines. If a word like term, coefficient or factor is shaky, look back at the Day 1 examples together.",
         "items": [
           {"type": "problem", "text": "A bowling alley's price for a family is 6x + 2y + 9, where x is games bowled and y is pairs of shoes rented. How many terms are in the expression?", "answer": "box"},
-          {"type": "problem", "text": "In the bowling price 6x + 2y + 9, what is the coefficient of x, and what does it mean?", "answer": "box", "box_width": 1.9},
-          {"type": "problem", "text": "What is the constant in the bowling price, and what could it stand for?", "answer": "box", "box_width": 1.9},
+          {"type": "problem", "text": "In the bowling price 6x + 2y + 9, what is the coefficient of x, and what does it mean?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What is the constant in the bowling price, and what could it stand for?", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Mei has saved m + 10 dollars after m weeks. What is the coefficient of m?", "answer": "box"},
           {"type": "problem", "text": "Name the two factors of 8(a + 3).", "answer": "box", "box_width": 1.8},
           {"type": "problem", "text": "Is 8(a + 3) a sum or a product?", "answer": "box"},

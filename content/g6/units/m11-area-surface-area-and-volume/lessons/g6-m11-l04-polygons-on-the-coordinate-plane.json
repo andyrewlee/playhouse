@@ -56,13 +56,13 @@
           {"type": "problem", "text": "Find the length of the side from (4, 2) to (4, 9).", "answer": "box"},
           {"type": "problem", "text": "In Ingrid's video game, a castle wall runs from (−6, 3) to (2, 3). How many units long is the wall?", "answer": "box"},
           {"type": "problem", "text": "Find the length of the side from (−1, −7) to (−1, −2).", "answer": "box"},
-          {"type": "problem", "text": "Dev draws a soccer field on a grid with corners at (−4, 5), (2, 5), (2, −3) and (−4, −3). Find its perimeter and area.", "answer": "box", "box_width": 1.8, "visual": {"kind": "coordinate", "min": -4, "size": 5}},
-          {"type": "problem", "text": "Three corner posts of a rectangular dog run are at (−6, 1), (−6, −4) and (3, −4). Where does the fourth post go, and what is the area inside?", "answer": "box", "box_width": 1.8, "visual": {"kind": "coordinate", "min": -6, "size": 3}},
-          {"type": "problem", "text": "Plot the triangle (−3, −2), (5, −2) and (5, 4). Find its area.", "answer": "box", "visual": {"kind": "coordinate", "min": -4, "size": 5}},
-          {"type": "problem", "text": "A square has corners at (−2, 3) and (4, 3), and its other two corners are below them. Find them and the area.", "answer": "box", "box_width": 1.8, "visual": {"kind": "coordinate", "min": -4, "size": 4}},
-          {"type": "problem", "text": "Plot the trapezoid (−4, 0), (6, 0), (3, 4) and (−1, 4). Find its area.", "answer": "box", "visual": {"kind": "coordinate", "min": -5, "size": 6}},
+          {"type": "problem", "text": "Dev draws a soccer field on a grid with corners at (−4, 5), (2, 5), (2, −3) and (−4, −3). Find its perimeter and area.", "answer": "box", "box_width": 1.8, "visual": {"kind": "coordinate", "min": -4, "size": 5, "cell": 0.35}},
+          {"type": "problem", "text": "Three corner posts of a rectangular dog run are at (−6, 1), (−6, −4) and (3, −4). Where does the fourth post go, and what is the area inside?", "answer": "box", "box_width": 1.8, "visual": {"kind": "coordinate", "min": -6, "size": 3, "cell": 0.32}},
+          {"type": "problem", "text": "Plot the triangle (−3, −2), (5, −2) and (5, 4). Find its area.", "answer": "box", "visual": {"kind": "coordinate", "min": -4, "size": 5, "cell": 0.3}},
+          {"type": "problem", "text": "A square has corners at (−2, 3) and (4, 3), and its other two corners are below them. Find them and the area.", "answer": "box", "box_width": 1.8, "visual": {"kind": "coordinate", "min": -4, "size": 4, "cell": 0.3}},
+          {"type": "problem", "text": "Plot the trapezoid (−4, 0), (6, 0), (3, 4) and (−1, 4). Find its area.", "answer": "box", "visual": {"kind": "coordinate", "min": -5, "size": 6, "cell": 0.27}},
           {"type": "problem", "text": "On a city map each unit is 1 block. The library is at (−4, 3) and the school is at (5, 3). How many blocks apart are they?", "answer": "box"},
-          {"type": "problem", "text": "A garden is shaped like an L with corners (0, 0), (8, 0), (8, 3), (3, 3), (3, 6) and (0, 6). Find its area.", "answer": "box", "visual": {"kind": "coordinate", "size": 8}}
+          {"type": "problem", "text": "A garden is shaped like an L with corners (0, 0), (8, 0), (8, 3), (3, 3), (3, 6) and (0, 6). Find its area.", "answer": "box", "visual": {"kind": "coordinate", "size": 8, "cell": 0.4}}
         ]
       }
     ]

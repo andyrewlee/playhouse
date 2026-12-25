@@ -68,7 +68,7 @@
           {"type": "problem", "text": "Which graph is steeper?", "answer": "box"},
           {"type": "problem", "text": "The two graphs meet at one point. Which point is it? Find it in both tables.", "answer": "box"},
           {"type": "problem", "text": "A hose fills a fish tank with 4 liters of water each minute. Write an equation for the liters L after m minutes, and name the point for 5 minutes.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Is (7, 30) on the graph of L = 4m? How do you know?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Is (7, 30) on the graph of L = 4m? How do you know?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "On the graph of y = x + 3, what is x when y is 11?", "answer": "box"},
           {"type": "problem", "text": "A graph shows the points (0, 0), (1, 7), (2, 14) and (3, 21). Write its equation.", "answer": "box", "visual": {"kind": "coordinate", "size": 5, "y_step": 7, "x_label": "x", "y_label": "y", "points": [{"x": 0, "y": 0}, {"x": 1, "y": 7}, {"x": 2, "y": 14}, {"x": 3, "y": 21}]}}
         ]

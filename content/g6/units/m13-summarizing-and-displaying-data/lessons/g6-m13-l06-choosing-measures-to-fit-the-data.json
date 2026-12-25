@@ -58,6 +58,7 @@
         "title": "Choosing measures to fit the data",
         "instructions_parent": "For problems 1 to 3, your child names the shape, chooses a measure of center and a measure of variation, and explains the choice. Rule of thumb: mean and MAD for symmetric data with no outliers, median and IQR for skewed data or outliers.",
         "items": [
+          {"type": "info", "title": "For problems 1 to 3", "text": "Name the shape of the data. Choose a measure of center and a measure of variation, find them, and say why they fit."},
           {"type": "problem", "text": "Goals Valentina's soccer team scored in 9 games: 2, 3, 3, 4, 4, 4, 5, 5, 6.", "answer": "lines", "work": 0.5, "lines": 2},
           {"type": "problem", "text": "Home prices on one street, in thousands of dollars: 200, 220, 230, 240, 250, 900. Find the mean and the median first.", "answer": "lines", "work": 0.6, "lines": 2},
           {"type": "problem", "text": "Scores of 7 students in Rashida's study group on a science test: 45, 85, 88, 90, 92, 93, 95. Find the mean and the median first.", "answer": "lines", "work": 0.6, "lines": 2},

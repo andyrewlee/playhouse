@@ -70,7 +70,7 @@
           {"type": "problem", "text": "(3/5)x = 12", "answer": "box", "work": 0.55},
           {"type": "problem", "text": "Solve 6w = 3/4: six friends share 3/4 of a pan of lasagna equally. What part of the pan does each get?", "answer": "box", "work": 0.55},
           {"type": "problem", "text": "(3/4)w = 5/8", "answer": "box", "work": 0.55},
-          {"type": "problem", "text": "A ribbon 10.5 meters long is cut into 7 equal pieces. Write and solve an equation for the length of each piece.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A ribbon 10.5 meters long is cut into 7 equal pieces. Write and solve an equation for the length of each piece.", "answer": "lines", "lines": 1, "work": 0.6},
           {"type": "problem", "text": "Zara says 4x = 2 has no answer because 2 is smaller than 4. Is Zara right? Explain.", "answer": "lines", "lines": 2}
         ]
       }

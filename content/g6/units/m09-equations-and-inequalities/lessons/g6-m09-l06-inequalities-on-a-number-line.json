@@ -69,7 +69,7 @@
           {"type": "problem", "text": "Graph m > −3.", "answer": "none", "visual": {"kind": "number-line", "from": -6, "to": 6, "step": 1}},
           {"type": "problem", "text": "A graph has an open circle at 6 and an arrow to the left. Write the inequality.", "answer": "box", "visual": {"kind": "number-line", "from": 0, "to": 12, "rays": [{"at": 6, "open": true, "dir": "left"}]}},
           {"type": "problem", "text": "A phone needs more than 15 percent battery to update. Write an inequality for the battery level b. Can it update at exactly 15 percent?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "You must be at least 13 years old to join a club. Write an inequality for the age a and describe its graph.", "answer": "lines", "lines": 1, "visual": {"kind": "number-line", "from": 8, "to": 18, "step": 1}},
+          {"type": "problem", "text": "You must be at least 13 years old to join a club. Write an inequality for the age a and describe its graph.", "answer": "lines", "lines": 2, "visual": {"kind": "number-line", "from": 8, "to": 18, "step": 1}},
           {"type": "problem", "text": "How many solutions does x > 0 have? Explain.", "answer": "lines", "lines": 2}
         ]
       }

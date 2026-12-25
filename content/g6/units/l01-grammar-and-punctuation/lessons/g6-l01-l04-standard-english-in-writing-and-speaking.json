@@ -61,6 +61,7 @@
         "title": "Standard English in writing and speaking",
         "instructions_parent": "Your child rewrites each sentence in standard English and names the strategy that helped, such as checking the helper verb or crossing out the extra words.",
         "items": [
+          {"type": "info", "text": "Problems 1 to 9: write the sentence again in standard English. Then name what helped you."},
           {"type": "problem", "text": "The Hawks could of won the playoff game if it hadn't rained.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "We was the first ones in line for the new ride at the fair.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "My little brother don't like broccoli.", "answer": "lines", "lines": 2},

@@ -66,7 +66,7 @@
           {"type": "problem", "text": "Kwame's bank balance is −65 dollars. How large is the debt?", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Ingrid's dive watch reads −18.5 meters. How far below the surface is Ingrid?", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "The coldest temperature ever recorded on Earth is about −89 °C. How many degrees below zero is that?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "A gull flies 6 meters above a lake and a fish swims at −7.5 meters. Which is farther from the surface? Show with absolute values.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A gull flies 6 meters above a lake and a fish swims at −7.5 meters. Which is farther from the surface? Show with absolute values.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Write the numbers 3, −4, −1.5, 2.5 and −3.5 in order from smallest absolute value to largest.", "answer": "lines", "lines": 1, "visual": {"kind": "number-line", "from": -5, "to": 5, "denominator": 2, "labels": "wholes"}}
         ]
       }

@@ -49,6 +49,7 @@
         "title": "Statistical questions",
         "instructions_parent": "For problems 1 to 6, your child circles statistical or not statistical, then says the reason aloud: will the answers vary? For problems 7 to 10 they write their answers.",
         "items": [
+          {"type": "info", "text": "Problems 1 to 6: circle Statistical or Not statistical."},
           {"type": "choice", "text": "How many pages are in the book Keiko is reading?", "choices": ["Statistical", "Not statistical"]},
           {"type": "choice", "text": "How many pages are in the books on Keiko's shelf?", "choices": ["Statistical", "Not statistical"]},
           {"type": "choice", "text": "How many cups are in a gallon?", "choices": ["Statistical", "Not statistical"]},

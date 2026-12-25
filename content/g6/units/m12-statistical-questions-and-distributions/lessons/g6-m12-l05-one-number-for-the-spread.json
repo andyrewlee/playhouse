@@ -61,14 +61,14 @@
         "instructions_parent": "Your child shows the subtraction for every range. For problem 5 they can count on the number line, and for problems 3 and 9 they fill in the table.",
         "items": [
           {"type": "problem", "text": "Ngozi's family got 4, 9, 2, 7 and 5 pieces of mail on five days. Find the range.", "answer": "box"},
-          {"type": "problem", "text": "Find the range of 15, 15, 15, 15. What does that range tell you?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Find the range of 15, 15, 15, 15. What does that range tell you?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Hamid's bean plants grew 12, 13, 13, 14 and 13 cm. Zoe's bean plants grew 8, 18, 13, 10 and 16 cm. Find the mean and the range of each gardener's plants.", "answer": "none", "work": 0.6, "visual": {"kind": "table", "rows": [["Gardener", "Mean", "Range"], ["Hamid", "", ""], ["Zoe", "", ""]], "min_cell": 1.1}},
-          {"type": "problem", "text": "Whose plants in problem 3 grew more evenly? How do you know?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Whose plants in problem 3 grew more evenly? How do you know?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "The morning temperatures on five winter days in Fargo were −3, 2, 5, 8 and 1 degrees. Find the range.", "answer": "box", "visual": {"kind": "number-line", "from": -4, "to": 10, "step": 1}},
           {"type": "problem", "text": "The cheapest bike helmet at a store costs $25, and the helmet prices have a range of $10. How much does the most expensive helmet cost?", "answer": "box"},
           {"type": "problem", "text": "To decide whether Tavita or Marco is the more consistent bowler, would you compare their means or their ranges? Why?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Find the range of 20, 21, 22, 22, 23, 50. Is it a good description of how much these values vary? Explain.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Make two data sets of 5 values, both with a mean of 6, one with a range of 2 and one with a range of 8.", "answer": "none", "visual": {"kind": "table", "rows": [["", "Value 1", "Value 2", "Value 3", "Value 4", "Value 5"], ["Range 2", "", "", "", "", ""], ["Range 8", "", "", "", "", ""]], "min_cell": 0.75}},
+          {"type": "problem", "text": "Make two data sets of 5 values, both with a mean of 6, one with a range of 2 and one with a range of 8.", "answer": "none", "visual": {"kind": "table", "rows": [["", "Value 1", "Value 2", "Value 3", "Value 4", "Value 5"], ["Range 2", "", "", "", "", ""], ["Range 8", "", "", "", "", ""]], "min_cell": 0.75}, "work": 0.6},
           {"type": "problem", "text": "Say whether each is a measure of center or of variation: (a) the mean high was 70 degrees; (b) the range was 36 degrees; (c) the median was 10 points; (d) the greatest value minus the least value.", "answer": "lines", "lines": 2}
         ]
       }

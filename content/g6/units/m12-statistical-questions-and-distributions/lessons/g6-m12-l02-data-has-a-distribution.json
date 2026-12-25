@@ -52,9 +52,9 @@
         "instructions_parent": "Every problem uses the reading club data in the box. Your child draws the dot plot for problem 2 on the number line, crossing off each value in the box as they plot it.",
         "items": [
           {"type": "info", "text": "", "visual": {"kind": "card", "text": "The summer reading club at the Elm Park library asked \"How many books did each of our 16 members read over the summer?\" The answers were 5, 3, 8, 5, 4, 2, 6, 5, 14, 4, 5, 3, 7, 5, 6, 4.", "title": "Use this data for every problem."}},
-          {"type": "problem", "text": "Is \"How many books did each member read over the summer?\" a statistical question? Why?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Is \"How many books did each member read over the summer?\" a statistical question? Why?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Draw a dot plot of the data on a number line from 0 to 14.", "answer": "none", "visual": [{"kind": "array", "rows": 5, "cols": 0}, {"kind": "line-plot", "from": 0, "to": 14, "xs": []}]},
-          {"type": "problem", "text": "How many dots are on your dot plot? How do you know you got them all?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "How many dots are on your dot plot? How do you know you got them all?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Which value has the tallest stack, and how many dots does it have?", "answer": "box"},
           {"type": "problem", "text": "What are the least and greatest values?", "answer": "box"},
           {"type": "problem", "text": "Between which two values do most of the data fall?", "answer": "box"},

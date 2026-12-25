@@ -57,15 +57,16 @@
         "title": "Nets and surface area",
         "instructions_parent": "In each work space your child sketches a net for the solid, labels each face with its area, and adds the face areas. Keep scrap paper and tape nearby in case they want to fold a net to check. They draw problem 10 on the grid.",
         "items": [
-          {"type": "problem", "text": "A cube with edges of 3 cm.", "answer": "box", "work": 0.7},
-          {"type": "problem", "text": "A box 8 in long, 5 in wide and 2 in tall.", "answer": "box", "work": 0.7},
-          {"type": "problem", "text": "A box for a flashlight is 10 cm long, 4 cm wide and 4 cm tall. How much cardboard does it take?", "answer": "box", "work": 0.7},
-          {"type": "problem", "text": "A square pyramid with a base 10 ft on each side and triangle faces with a height of 12 ft.", "answer": "box", "work": 0.7},
-          {"type": "problem", "text": "A wooden doorstop is a triangular prism whose ends are right triangles with sides 6, 8 and 10 cm, and it is 12 cm long. Find its surface area.", "answer": "box", "work": 0.7},
-          {"type": "problem", "text": "A cube with edges of 1/2 foot.", "answer": "box", "work": 0.7},
-          {"type": "problem", "text": "Farah is wrapping a gift box 12 in long, 10 in wide and 4 in tall. Is a sheet of wrapping paper 24 in by 20 in enough to cover it, if there were no waste?", "answer": "lines", "work": 0.95, "lines": 1},
-          {"type": "problem", "text": "Kenji's family is painting a shed shaped like a box 10 ft long, 8 ft wide and 7 ft tall. Paint covers the four walls but not the roof or the floor. How many square feet are painted?", "answer": "box", "work": 0.95},
-          {"type": "problem", "text": "A tent is a triangular prism with no floor. Its ends are triangles with a base of 6 ft and a height of 4 ft, its sloping sides are 5 ft by 8 ft rectangles, and it is 8 ft long. How much fabric does it use?", "answer": "box", "work": 0.95},
+          {"type": "info", "text": "Find the surface area of each solid in problems 1 to 9. Sketch its net first."},
+          {"type": "problem", "text": "A cube with edges of 3 cm.", "answer": "box", "work": 1.1},
+          {"type": "problem", "text": "A box 8 in long, 5 in wide and 2 in tall.", "answer": "box", "work": 1.1},
+          {"type": "problem", "text": "A box for a flashlight is 10 cm long, 4 cm wide and 4 cm tall. How much cardboard does it take?", "answer": "box", "work": 1.1},
+          {"type": "problem", "text": "A square pyramid with a base 10 ft on each side and triangle faces with a height of 12 ft.", "answer": "box", "work": 1.1},
+          {"type": "problem", "text": "A wooden doorstop is a triangular prism whose ends are right triangles with sides 6, 8 and 10 cm, and it is 12 cm long. Find its surface area.", "answer": "box", "work": 1.1},
+          {"type": "problem", "text": "A cube with edges of 1/2 foot.", "answer": "box", "work": 1.1},
+          {"type": "problem", "text": "Farah is wrapping a gift box 12 in long, 10 in wide and 4 in tall. Is a sheet of wrapping paper 24 in by 20 in enough to cover it, if there were no waste?", "answer": "lines", "work": 1.1, "lines": 1},
+          {"type": "problem", "text": "Kenji's family is painting a shed shaped like a box 10 ft long, 8 ft wide and 7 ft tall. Paint covers the four walls but not the roof or the floor. How many square feet are painted?", "answer": "box", "work": 1.1},
+          {"type": "problem", "text": "A tent is a triangular prism with no floor. Its ends are triangles with a base of 6 ft and a height of 4 ft, its sloping sides are 5 ft by 8 ft rectangles, and it is 8 ft long. How much fabric does it use?", "answer": "box", "work": 1.1},
           {"type": "problem", "text": "Draw two different nets for the same cube.", "answer": "none", "visual": {"kind": "grid", "rows": 7, "cols": 24, "cell": 0.25}}
         ]
       }

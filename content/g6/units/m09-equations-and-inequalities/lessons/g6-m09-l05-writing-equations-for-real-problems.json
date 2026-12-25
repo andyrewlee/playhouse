@@ -56,17 +56,17 @@
     "worksheets": [
       {
         "title": "Writing equations for real problems",
-        "instructions_parent": "For each story, your child writes what the variable stands for, writes an equation and solves it on the lines, then checks the answer in the story. Read a story aloud if the reading slows them down.",
+        "instructions_parent": "For each story, your child writes what the variable stands for, writes an equation and solves it in the work space, then puts the answer in the box and checks the answer in the story. Read a story aloud if the reading slows them down.",
         "items": [
-          {"type": "problem", "text": "Kwame and his sister have 47 shells together. Kwame has 19. How many does his sister have?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "6 equal bags hold 4.5 kilograms of flour in all. How much is in each bag?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "A bus ride costs $2.75. Ngozi spent $22 on rides. How many rides?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "A trail is 5.5 kilometers long. Esperanza has walked 1.6 kilometers. How far is left?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "3/5 of a class walks to school. That is 18 students. How many students are in the class?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "A recipe uses 3/4 cup of sugar per batch. You have 4 1/2 cups. How many batches can you make?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "A board was 8 1/4 feet long. After a piece was cut off, 5 1/2 feet are left. How long was the piece?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "The temperature rose 7.5 degrees to reach 64 degrees. What was it before?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "4 friends split a bill equally, and each pays $13.25. Write an equation using a fraction, and find the bill.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Kwame and his sister have 47 shells together. Kwame has 19. How many does his sister have?", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "6 equal bags hold 4.5 kilograms of flour in all. How much is in each bag?", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "A bus ride costs $2.75. Ngozi spent $22 on rides. How many rides?", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "A trail is 5.5 kilometers long. Esperanza has walked 1.6 kilometers. How far is left?", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "3/5 of a class walks to school. That is 18 students. How many students are in the class?", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "A recipe uses 3/4 cup of sugar per batch. You have 4 1/2 cups. How many batches can you make?", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "A board was 8 1/4 feet long. After a piece was cut off, 5 1/2 feet are left. How long was the piece?", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "The temperature rose 7.5 degrees to reach 64 degrees. What was it before?", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "4 friends split a bill equally, and each pays $13.25. Write an equation using a fraction, and find the bill.", "answer": "box", "work": 0.7},
           {"type": "problem", "text": "Write and solve your own story for 2.5x = 10.", "answer": "lines", "lines": 3}
         ]
       }

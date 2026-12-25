@@ -61,6 +61,7 @@
         "title": "Pronoun case: subjective, objective and possessive",
         "instructions_parent": "Read each sentence aloud with your child. They circle or write the right pronoun and write its case in the box: subjective, objective or possessive.",
         "items": [
+          {"type": "info", "text": "When a problem says to choose, circle the right pronoun. Then write its case in the box: subjective, objective or possessive."},
           {"type": "problem", "text": "Choose: (She, Her) and Kwame finished the science fair poster at midnight.", "answer": "box", "box_width": 2.2},
           {"type": "problem", "text": "Choose: Coach Tavita asked Ines and (I, me) to carry the water jug.", "answer": "box", "box_width": 2.2},
           {"type": "problem", "text": "Choose: Please keep this secret between you and (I, me).", "answer": "box", "box_width": 2.2},
