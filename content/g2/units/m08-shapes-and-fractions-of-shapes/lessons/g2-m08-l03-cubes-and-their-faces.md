@@ -65,9 +65,9 @@ About 10 minutes.
 
 **Do:** Show how: draw a square, draw a same-size square a little up and to the right so they overlap, then join each corner of the first square to the matching corner of the second. Your child draws one.
 
-**Say:** "How many faces can you see in your drawing? Where did the others go?"
+**Say:** "This drawing is like a glass cube: every edge shows. Now look at the paper cube from one corner. How many faces can you see at once? Where are the others?"
 
-**Your child:** Many say "6" because they know a cube has 6. Hold the paper cube next to the drawing: "How many can you see from here?" "3. The others are hiding on the back, the bottom and the other side."
+**Your child:** Many say "6" because they know a cube has 6. Hold the paper cube still: "Point to each one you can see without moving." "3. The others are hiding on the back, the bottom and the other side."
 
 ## Day 2: Practice
 
