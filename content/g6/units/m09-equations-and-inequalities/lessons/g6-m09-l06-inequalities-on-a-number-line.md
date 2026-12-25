@@ -138,7 +138,7 @@ Write the program line: "IF age > 10 AND age < 14 THEN say 'You can join'". Your
 4. "How many solutions does w < 3 have? Name two that are not whole numbers." **Answer:** Infinitely many, such as 2.5 and -1/2
 5. Bonus: "Write and graph: you need at least 70 points to pass." **Answer:** p ≥ 70, closed circle at 70, arrow to the right
 
-**Mastery:** 3 of 4 correct, with the edge value tested each time.
+**Mastery:** 3 of 4 correct, with the edge value tested each time. If not yet, test three numbers: the edge, one below it and one above it. Shade where it's true, and leave the circle open if the edge fails. Play Claim the Line this week and check again.
 
 ## Hands-on activities
 

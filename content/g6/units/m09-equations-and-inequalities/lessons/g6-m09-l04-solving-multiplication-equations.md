@@ -141,7 +141,7 @@ Write on the card: "procedure solve(p, q): x = q ÷ p; check that p × x = q; re
 4. "Apples cost $1.20 a pound. You spend $4.80. Write and solve an equation for the number of pounds." **Answer:** 1.2p = 4.8, p = 4 pounds
 5. Bonus: "Solve (5/6)k = 2/3." **Answer:** k = 4/5 (2/3 × 6/5 = 12/15 = 4/5)
 
-**Mastery:** 3 of 4 correct, each checked by substitution.
+**Mastery:** 3 of 4 correct, each checked by substitution. If not yet, say it aloud, "4 times m is 14," and ask, "What undoes times?" For item 3, fold a strip in thirds and write 10 across two of them. Then play Close to Ten.
 
 ## Hands-on activities
 

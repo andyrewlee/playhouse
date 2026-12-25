@@ -143,7 +143,7 @@ Your child draws a flowchart: Start, a box "Read p and q", a diamond "Is q at le
 4. "A puppy gained 2.3 kilograms this month and now weighs 9 kilograms. Write and solve an equation for its weight last month." **Answer:** w + 2.3 = 9, w = 6.7 kilograms
 5. Bonus: "Solve 5 1/6 = y + 2 2/3." **Answer:** y = 2 1/2 (5 1/6 = 4 7/6 and 2 2/3 = 2 4/6, so 2 3/6)
 
-**Mastery:** 3 of 4 correct, each checked by substitution.
+**Mastery:** 3 of 4 correct, each checked by substitution. If not yet, draw a bar with the total on top and the two parts below: "Is x the whole or a part?" Then subtract the part you know. Play Biggest Gap and try again in two days.
 
 ## Hands-on activities
 

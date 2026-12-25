@@ -143,7 +143,7 @@ Label the sticky notes Define, Write, Solve and Check, and stick them in a row. 
 4. "A fence is 12.6 meters long. 7.85 meters are painted. How much is left to paint?" **Answer:** x + 7.85 = 12.6, x = 4.75 meters
 5. Bonus: "A movie and a snack cost $18.40. The movie costs 3 times as much as the snack. What does the snack cost?" **Answer:** 4s = 18.40, s = $4.60
 
-**Mastery:** 3 of 4 correct, each with a defined variable, an equation and a check.
+**Mastery:** 3 of 4 correct, each with a defined variable, an equation and a check. If not yet, don't solve anything for a day. Only write "Let ___ be the number of ___" and draw a bar for each story. Then play Double or Done and ask again.
 
 ## Hands-on activities
 

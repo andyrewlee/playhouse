@@ -150,7 +150,7 @@ Write on the card: "Score checker. Rule: a player with n coins wins a prize when
 4. "Which of 1/3, 2/3, 1 makes 3x = 2 true?" **Answer:** 2/3, because 3 × 2/3 = 6/3 = 2
 5. Bonus: "Which of 0.4, 0.5, 0.6 make 10x + 1 > 5.5 true?" **Answer:** 0.5 and 0.6 (they give 6 and 7; 0.4 gives 5)
 
-**Mastery:** 3 of 4 correct, with each value tested by substitution.
+**Mastery:** 3 of 4 correct, with each value tested by substitution. If not yet, put each number in and read the whole sentence aloud: "4 times 3 is greater than 12. True?" Try every number, even after one works. Play Pick the Lock and check again.
 
 ## Hands-on activities
 

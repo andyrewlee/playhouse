@@ -140,7 +140,7 @@ Write one name per card: x, basePrice, toppingCount, totalPrice, extraCheese, cu
 4. "Write an expression for 5 less than twice a number n." **Answer:** 2n - 5
 5. Bonus: "A rectangle's length is 3 more than its width w. Write an expression for its perimeter." **Answer:** 2w + 2(w + 3), which is 4w + 6
 
-**Mastery:** 3 of 4 correct, with the variable defined in words for items 1 and 2.
+**Mastery:** 3 of 4 correct, with the variable defined in words for items 1 and 2. If not yet, start with real numbers: "What do 2 pencils cost? 10? What did you do each time?" Then write p in that place. Play Story Twins this week and ask again.
 
 ## Hands-on activities
 
