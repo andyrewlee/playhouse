@@ -77,7 +77,7 @@ Ten minutes. Print the mini-book, fold it and staple it. The picture boxes are e
 
 **Do:** Close the book. Ask the after-reading questions. Then read your child's guess about the hat and their wonder from step 1 aloud.
 
-> **Say:** "Who had a nap at the start? Who had a hat? How did Pat get the hat? You guessed Pat would get it. Were you right? On the last page, someone peeks over the fence. Who do you think it is?"
+> **Say:** "Who had a nap at the start? Who had a hat? How did Pat get the hat? You guessed Pat would get it. Were you right? On the last page, the Draw line says that a big pink snout covered in mud peeks over the fence. Whose snout do you think it is?"
 
 **Your child says or does:** "Nat bumped Pat and the hat landed on Pat!" If they don't remember, they find the page in the book. The peeking guest stars in the next book, so their guess is a reason to read on.
 

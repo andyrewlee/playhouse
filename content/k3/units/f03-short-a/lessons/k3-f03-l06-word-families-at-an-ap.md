@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Ten minutes. Make three flip-strips: write at on the right end of one paper strip, an on another, ap on a third. Cut small paper squares with c, h, m, s, r, b, f, p, n, t, v and l to lay in front of them. Set out three bowls (or the three-group sorting mat) with a sticky note on each: at, an, ap. Pull the word cards cat, hat, mat, sat, man, can, fan, van, ran, map, cap, nap, tap and lap, and the picture cards cat, hat, mat and man.
+Ten minutes. Make three flip-strips: write at on the right end of one paper strip, an on another, ap on a third. Cut small paper squares with c, h, m, s, r, b, f, p, n, t, v and l to lay in front of them. Set out three bowls (or the three-group sorting mat) with a sticky note on each: at, an, ap. Pull the word cards cat, hat, mat, sat, man, can, fan, van, ran, map, cap, nap, tap, lap, bat and Pat, and the picture cards cat, hat, mat and man.
 
 ## Questions to ask
 
@@ -79,7 +79,7 @@ Ten minutes. Make three flip-strips: write at on the right end of one paper stri
 
 > **Say:** "Read each one and tell me its family. Which is your favorite? Tell me a sentence with it."
 
-**Your child says or does:** "Bat, at. Van, an. Cap, ap. Pat, at! I like van. A van can go fast."
+**Your child says or does:** "Bat, at. Van, an. Cap, ap. Pat, at! I pick van. A van can go fast."
 
 ## Day 2: Practice
 
