@@ -87,52 +87,80 @@
       {"type": "show", "say": "Concise means no wasted words. Precise means the exact word.", "show": {"text": "Wordy: Due to the fact that it was raining outside, we made the decision to return back home. Concise: Because it was raining, we decided to go home."}},
       {
         "type": "choose",
-        "say": "Which phrase is redundant, saying the same thing twice?",
-        "options": [{"text": "a small gift"}, {"text": "a free gift"}, {"text": "a birthday gift"}],
-        "answer": 1,
-        "hints": ["Which describing word tells you something a gift always is?", "Do you ever pay for a gift? Which word is already part of the meaning of gift?"]
+        "say": "Which phrase says the same thing twice?",
+        "options": [{"text": "a pleasant surprise"}, {"text": "a birthday surprise"}, {"text": "an unexpected surprise"}, {"text": "a messy surprise"}],
+        "answer": 2,
+        "hints": [
+          "Could a surprise be the opposite of each describing word?",
+          "Which describing word tells you something that is always true of a surprise?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which is the most concise way to say due to the fact that?",
-        "options": [{"text": "owing to the fact that"}, {"text": "for the reason that"}, {"text": "because"}],
-        "answer": 2,
-        "hints": ["All three mean the same thing. Count the words in each.", "One choice is a single word."]
+        "say": "Due to the fact that the road was closed at this point in time, we made a decision to wait. Which version is best?",
+        "options": [{"text": "The road was closed."}, {"text": "Because the road was closed, we decided to wait."}, {"text": "Because the road was closed at this point in time, we decided to wait."}, {"text": "We made a decision to wait because the road was closed."}],
+        "answer": 1,
+        "hints": [
+          "Which version lost a fact?",
+          "In the others, can you still find a padded phrase or a hidden verb?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Sort the sentences. Concise or wordy?",
-        "bins": [{"text": "Concise"}, {"text": "Wordy"}],
+        "say": "What kind of padding is it?",
+        "bins": [{"text": "Says it twice"}, {"text": "Slow start"}, {"text": "Hides the verb"}],
         "items": [
-          {"text": "We decided to leave.", "bin": 0},
-          {"text": "We made the decision to leave.", "bin": 1},
-          {"text": "Many students walk to school.", "bin": 0},
-          {"text": "There are many students who walk to school.", "bin": 1},
-          {"text": "The meeting is at 8 a.m.", "bin": 0},
-          {"text": "The meeting is at 8 a.m. in the morning.", "bin": 1}
+          {"text": "advance forward", "bin": 0},
+          {"text": "small in size", "bin": 0},
+          {"text": "There is a dog that barks all night.", "bin": 1},
+          {"text": "It was Nia who called.", "bin": 1},
+          {"text": "conducted a search", "bin": 2},
+          {"text": "gave a description", "bin": 2}
         ],
-        "hints": ["Compare the sentences in pairs. Which one says the same thing in fewer words?", "Look for a hidden verb, a slow there are opener and a phrase that repeats what a.m. already means."]
+        "hints": [
+          "Which ones could lose a word and still mean the same thing?",
+          "Which ones turn an action into a thing?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which sentence is the most precise?",
-        "options": [{"text": "The storm did a lot of damage to stuff."}, {"text": "The storm was really bad and things got wrecked."}, {"text": "The storm knocked down 14 trees and two power lines."}],
+        "say": "Which version of \"The dog was big and made a noise\" is the most precise?",
+        "options": [{"text": "The canine was enormously gargantuan."}, {"text": "The really huge dog made a very loud noise."}, {"text": "The dog did something scary."}, {"text": "The Great Dane growled at the mail carrier."}],
+        "answer": 3,
+        "hints": [
+          "Which one could you draw without asking a question?",
+          "Are fancy words the same as exact words?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Please meet us at the north gate at 3 p.m. in the afternoon on Friday. Which version is short and keeps every fact?",
+        "options": [{"text": "Meet us at the gate on Friday."}, {"text": "Meet us at the north gate Friday afternoon."}, {"text": "Meet us at the north gate at 3 p.m. Friday."}, {"text": "Meet us at 3 p.m. in the afternoon at the north gate Friday."}],
         "answer": 2,
-        "hints": ["Which sentence answers the questions how many and what exactly?", "Words such as stuff, things and a lot are vague. Which choice has none of them?"]
+        "hints": [
+          "What does a friend need to know to find you?",
+          "Which version still says the same thing twice?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which revision cuts the wordiness without losing meaning? In order to finish the project, we basically worked really hard each and every day.",
-        "options": [{"text": "To finish the project, we worked hard every day."}, {"text": "We worked."}, {"text": "In order to finish, we basically worked each and every day hard."}],
+        "say": "In the orbiter article, why does the writer name newton-seconds and pound-force seconds?",
+        "options": [{"text": "The reader has to know which two units got mixed up."}, {"text": "They make the article sound more scientific."}, {"text": "They make the article longer."}, {"text": "Readers already know these words well."}],
         "answer": 0,
-        "hints": ["Which choice lost an important fact? Which still has the wordy parts?", "Find the choice that keeps the project and every day but cuts in order, basically, really and each and."]
+        "hints": [
+          "What would the article lose if it said only \"different units\"?",
+          "What caused the spacecraft to miss its path?"
+        ]
       },
       {
         "type": "choose",
-        "say": "In the orbiter article, two teams used different units. Which sentence is most precise?",
-        "options": [{"text": "The thrust was recorded in some kind of unit."}, {"text": "The thrust was recorded in pound-force seconds."}, {"text": "The thrust was recorded in a certain way."}],
-        "answer": 1,
-        "hints": ["Which choice tells the reader exactly which unit?", "Some kind of and a certain way are vague. Which choice names the unit?"]
+        "say": "Which sentence tells most exactly what went wrong with the orbiter's software?",
+        "options": [{"text": "Something was off with the numbers."}, {"text": "The program made mistakes in its multiplying."}, {"text": "The computers were too old and slow."}, {"text": "One program gave numbers in one unit, and the other read them as another unit."}],
+        "answer": 3,
+        "hints": [
+          "Look back at the paragraph about the two teams. Did the software do its arithmetic correctly?",
+          "Which choice would help an engineer keep it from happening again?"
+        ]
       },
       {"type": "done", "say": "You cut words that added nothing and chose exact words instead of vague ones.", "offscreen": "Find a sentence on a sign, a box or a flyer that could lose three words. Rewrite it, and check that nothing important was lost."}
     ]

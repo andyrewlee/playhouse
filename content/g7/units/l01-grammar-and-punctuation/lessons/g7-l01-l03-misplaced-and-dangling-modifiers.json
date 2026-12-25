@@ -82,59 +82,76 @@
       {"type": "show", "say": "Put a modifier right next to the word it describes. An opening phrase describes whoever comes right after the comma.", "show": {"text": "Misplaced: The man walked his dog in a raincoat. Clear: The man in a raincoat walked his dog."}},
       {
         "type": "choose",
-        "say": "Which sentence has a misplaced modifier?",
-        "options": [{"text": "The man in a raincoat walked his dog."}, {"text": "The man walked his dog in a raincoat."}, {"text": "In a raincoat, the man walked his dog."}],
-        "answer": 1,
-        "hints": ["Picture each sentence. In which one does someone surprising end up wearing the raincoat?", "A modifier describes the word it sits next to. What sits right before in a raincoat in each choice?"]
-      },
-      {
-        "type": "choose",
-        "say": "Pick the best fix for this sentence: I found a coin walking along the beach.",
-        "options": [{"text": "Walking along the beach, I found a coin."}, {"text": "I found a coin, walking along the beach, today."}, {"text": "A coin walking along the beach was found by me."}],
-        "answer": 0,
-        "hints": ["Who was really walking along the beach?", "Put the walking phrase right next to the person who was walking."]
+        "say": "Aunt Rosa served noodles to the guests in tiny bowls. What does this sentence really say?",
+        "options": [{"text": "The noodles are in tiny bowls."}, {"text": "Aunt Rosa is in a tiny bowl."}, {"text": "The noodles are tiny."}, {"text": "The guests are in tiny bowls."}],
+        "answer": 3,
+        "hints": [
+          "Which word sits right before \"in tiny bowls\"?",
+          "If you drew exactly what it says, what would look silly?"
+        ]
       },
       {
         "type": "choose",
         "say": "Which sentence has a dangling modifier?",
-        "options": [{"text": "Walking into the kitchen, I smelled cookies."}, {"text": "When I walked into the kitchen, the smell of cookies was wonderful."}, {"text": "Walking into the kitchen, the smell of cookies was wonderful."}],
+        "options": [{"text": "Running for the bus, I lost my hat."}, {"text": "As I ran for the bus, my hat blew off."}, {"text": "Running for the bus, my hat blew off."}, {"text": "My hat blew off as I ran for the bus."}],
         "answer": 2,
-        "hints": ["In each choice, ask who is walking into the kitchen.", "A dangling modifier has no doer in the sentence. Which choice puts the smell right after the walking phrase?"]
+        "hints": [
+          "Who is running in each sentence?",
+          "Which sentence never tells you?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Pick the best fix: After finishing the homework, the TV was turned on.",
-        "options": [{"text": "The TV was turned on after finishing the homework."}, {"text": "After finishing the homework, Kai turned on the TV."}, {"text": "After finishing the homework, the TV was on."}],
-        "answer": 1,
-        "hints": ["The TV can't finish homework. Who could?", "The fix needs a person right after the comma, the one who finished the homework."]
+        "say": "Pick the best fix: To bake good bread, patience is needed.",
+        "options": [{"text": "To bake good bread, you need patience."}, {"text": "Patience is needed to bake good bread."}, {"text": "To bake good bread, the oven needs patience."}, {"text": "Needing patience, good bread is baked."}],
+        "answer": 0,
+        "hints": [
+          "Who bakes the bread? Point to that word in each choice.",
+          "Did a choice move the phrase without adding the baker?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Sort the sentences. Is the modifier clear, or misplaced or dangling?",
-        "bins": [{"text": "Clear"}, {"text": "Misplaced or dangling"}],
+        "say": "Sort the sentences.",
+        "bins": [{"text": "Clear"}, {"text": "In the wrong place"}, {"text": "No doer"}],
         "items": [
-          {"text": "Covered in frosting, the cake sat on the table.", "bin": 0},
-          {"text": "Covered in frosting, my aunt carried the cake.", "bin": 1},
-          {"text": "Barking loudly, the dog chased the mail carrier.", "bin": 0},
-          {"text": "Barking loudly, the mail carrier ran from the dog.", "bin": 1},
-          {"text": "Looking out the window, Nadia saw a rainbow.", "bin": 0},
-          {"text": "Nadia saw a rainbow looking out the window.", "bin": 1}
+          {"text": "Smelling smoke, the dog barked.", "bin": 0},
+          {"text": "The boy with a cast waved.", "bin": 0},
+          {"text": "I saw a bear looking through my binoculars.", "bin": 1},
+          {"text": "She sold the desk to a man with metal legs.", "bin": 1},
+          {"text": "Smelling smoke, the alarm was pulled.", "bin": 2},
+          {"text": "After eating lunch, the dishes were washed.", "bin": 2}
         ],
-        "hints": ["For each sentence, ask who or what is covered, barking or looking, then check what the phrase sits next to.", "The cake is covered, the dog is barking and Nadia is looking. Is each one right next to its phrase?"]
+        "hints": [
+          "Who or what does each phrase describe? Is it in the sentence?",
+          "If it is there, is the phrase right next to it?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Match each sentence with what it means.",
+        "items": [
+          {"text": "Only Ines fed the cat."},
+          {"text": "Ines fed only the cat."},
+          {"text": "Ines fed the cat only once."},
+          {"text": "Ines almost fed the cat."}
+        ],
+        "spots": [{"text": "It happened one time."}, {"text": "The cat didn't get fed."}, {"text": "The other pets got nothing."}, {"text": "Nobody else fed it."}],
+        "answer": [3, 2, 0, 1],
+        "hints": [
+          "Which word comes right after \"only\" each time?",
+          "Did the cat get any food in every sentence?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which sentence means you ate two cookies and nothing more?",
-        "options": [{"text": "Only I ate two cookies."}, {"text": "I ate only two cookies."}, {"text": "I ate two cookies only if asked."}],
-        "answer": 1,
-        "hints": ["Only limits the word right after it. What do you want to limit: who ate, or how many?", "Put only right before the number of cookies."]
-      },
-      {
-        "type": "choose",
-        "say": "Where does the clause that has a broken wheel belong? The cart is in the garage.",
-        "options": [{"text": "The cart that has a broken wheel is in the garage."}, {"text": "The cart is in the garage that has a broken wheel."}, {"text": "That has a broken wheel, the cart is in the garage."}],
-        "answer": 0,
-        "hints": ["Which thing has the broken wheel: the cart or the garage?", "A that clause goes right after the noun it describes."]
+        "say": "Buried in the sand for years, ___ Which ending fits?",
+        "options": [{"text": "we found a green coin."}, {"text": "Dad's metal detector beeped."}, {"text": "digging it out took an hour."}, {"text": "the coin had turned green."}],
+        "answer": 3,
+        "hints": [
+          "What was buried in the sand?",
+          "Which word should come right after the comma?"
+        ]
       },
       {"type": "done", "say": "You put modifiers next to the words they describe and gave every opening phrase its doer.", "offscreen": "Write one silly sentence with a misplaced modifier on purpose, draw what it really says, then fix it."}
     ]

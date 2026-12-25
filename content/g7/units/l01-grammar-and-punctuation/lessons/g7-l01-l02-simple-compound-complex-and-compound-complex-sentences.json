@@ -81,59 +81,87 @@
     "screens": [
       {"type": "show", "say": "Count the clauses to name a sentence. The joining word shows how the ideas connect.", "show": {"text": "Simple: It rained. Compound: It rained, but we played. Complex: Although it rained, we played. Compound-complex: Although it rained, we played, and we won."}},
       {
-        "type": "choose",
-        "say": "Which sentence is compound?",
-        "options": [{"text": "The dog barked, and the cat hid."}, {"text": "When the dog barked, the cat hid."}, {"text": "The dog and the cat hid."}],
-        "answer": 0,
-        "hints": ["A compound sentence has two clauses that could each stand alone. Test each part.", "When the dog barked can't stand alone, and the last choice has only one verb. Which one joins two complete ideas with and?"]
-      },
-      {
-        "type": "choose",
-        "say": "Which sentence is complex?",
-        "options": [{"text": "The trail was steep, but we reached the top."}, {"text": "Although the trail was steep, we reached the top."}, {"text": "We climbed the steep trail."}],
-        "answer": 1,
-        "hints": ["A complex sentence has one clause that can't stand alone. Which choice has one?", "Look for a clause that starts with a word such as because, when or although."]
-      },
-      {
         "type": "sort",
         "say": "Sort the sentences by type.",
         "bins": [{"text": "Simple"}, {"text": "Compound"}, {"text": "Complex"}, {"text": "Compound-complex"}],
         "items": [
-          {"text": "Maya and Leo built a raft and painted it blue.", "bin": 0},
-          {"text": "The raft floated, but it leaked.", "bin": 1},
-          {"text": "The rain stopped; the sun came out.", "bin": 1},
-          {"text": "We waited until the bus arrived.", "bin": 2},
-          {"text": "When the storm passed, we went outside, and the sky was clear.", "bin": 3}
+          {"text": "Grandpa and my aunt cooked and cleaned all day.", "bin": 0},
+          {"text": "The ice cracked, yet nobody fell.", "bin": 1},
+          {"text": "I knocked; nobody answered.", "bin": 1},
+          {"text": "Nobody spoke while the judge wrote.", "bin": 2},
+          {"text": "The dog that ate my sock looked guilty.", "bin": 2},
+          {"text": "When it got dark, we lit a fire, and Dad told a story.", "bin": 3}
         ],
-        "hints": ["For each sentence, count the clauses that could stand alone and the clauses that start with a word like when or until.", "Two subjects or two verbs can still make one clause. A semicolon can join two independent clauses."]
+        "hints": [
+          "How many parts of each sentence could stand alone?",
+          "How many parts have their own doer and verb but make you wait?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which joining word shows that the second idea is a result of the first? The power went out, blank, we lit candles.",
-        "options": [{"text": "so"}, {"text": "but"}, {"text": "or"}],
-        "answer": 0,
-        "hints": ["Did the candles happen because of the power going out, in spite of it, or instead of it?", "But shows contrast and or shows a choice. Which word means therefore?"]
+        "say": "Which joining word shows that the second idea is a result of the first? The power went out, ___ we lit candles.",
+        "options": [{"text": "but"}, {"text": "or"}, {"text": "yet"}, {"text": "so"}],
+        "answer": 3,
+        "hints": [
+          "Did the candles happen because of the power going out, or in spite of it?",
+          "Two of these words show the same kind of surprise. Is there a surprise here?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Match each joining word with what it tells the reader.",
+        "items": [
+          {"text": "because"},
+          {"text": "so"},
+          {"text": "although"},
+          {"text": "if"}
+        ],
+        "spots": [{"text": "the cause"}, {"text": "in spite of that"}, {"text": "the result"}, {"text": "a condition"}],
+        "answer": [0, 2, 1, 3],
+        "hints": [
+          "Try each word between \"we stayed home\" and \"it rained\". What does it make the rain do?",
+          "Which word comes just before what happened next?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which sentence shows that the fans cheered even though their team lost?",
-        "options": [{"text": "Because the team lost, the fans cheered."}, {"text": "The team lost, and the fans cheered."}, {"text": "Although the team lost, the fans cheered."}],
-        "answer": 2,
-        "hints": ["Which choice says the losing caused the cheering? Which just lists two facts?", "You need a word that shows contrast: one thing happened in spite of the other."]
-      },
-      {
-        "type": "choose",
-        "say": "Which sentence is compound-complex?",
-        "options": [{"text": "After the bell rang, students left, and the halls went quiet."}, {"text": "After the bell rang, students left."}, {"text": "Students left, and the halls went quiet."}],
-        "answer": 0,
-        "hints": ["A compound-complex sentence needs two independent clauses and at least one dependent clause.", "Count the clauses that could stand alone in each choice, then look for one that starts with after."]
-      },
-      {
-        "type": "choose",
-        "say": "Which sentence makes winning the game the main idea?",
-        "options": [{"text": "Although we won the game, we were exhausted."}, {"text": "Although we were exhausted, we won the game."}, {"text": "We won the game; we were exhausted."}],
+        "say": "Which sentence says that losing was the reason for the extra practice?",
+        "options": [{"text": "The team lost because they practiced more."}, {"text": "The team practiced more because they lost."}, {"text": "Although they lost, the team practiced more."}, {"text": "The team practiced more until they lost."}],
         "answer": 1,
-        "hints": ["The main idea goes in the independent clause, the part that could stand alone.", "In which sentence is we won the game the part that is not attached to although?"]
+        "hints": [
+          "What happened first?",
+          "What comes right after \"because\": the cause or the result?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You want the reader to remember that the show went on. Which sentence does that best?",
+        "options": [{"text": "Although the lead actor was sick, the show went on."}, {"text": "Although the show went on, the lead actor was sick."}, {"text": "The lead actor was sick, and the show went on."}, {"text": "The lead actor was sick while the show went on."}],
+        "answer": 0,
+        "hints": [
+          "Which part of each sentence could stand alone?",
+          "Which sentence gives both ideas the same weight?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is put together wrong?",
+        "options": [{"text": "The bus was late, so we walked."}, {"text": "The bus was late; we walked."}, {"text": "The bus was late, we walked."}, {"text": "Since the bus was late, we walked."}],
+        "answer": 2,
+        "hints": [
+          "How many parts of each sentence could stand alone?",
+          "What holds those parts together? Is a comma strong enough by itself?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The rain stopped, and we went out. Which version is compound-complex?",
+        "options": [{"text": "After lunch, the rain stopped, and we went out."}, {"text": "After lunch ended, the rain stopped, and we went out."}, {"text": "The rain finally stopped, and we all went out."}, {"text": "The rain stopped, and we went out, but it was cold."}],
+        "answer": 1,
+        "hints": [
+          "What is missing: a clause that stands alone, or one that can't?",
+          "Which choices start with \"after\"? Which of them has a doer and a verb in that part?"
+        ]
       },
       {"type": "done", "say": "You named sentence types and chose them to show how ideas connect.", "offscreen": "Write one fact about your day two ways: once joined with but, and once with although. Which one sounds more important?"}
     ]

@@ -79,57 +79,91 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "Switch them or put and between them. If both still sound right, use a comma.", "show": {"text": "a fascinating, enjoyable movie (an enjoyable, fascinating movie; a fascinating and enjoyable movie). An old green shirt: no comma."}},
       {
         "type": "choose",
-        "say": "Which sentence needs a comma between its two adjectives?",
-        "options": [{"text": "It was a fascinating enjoyable movie."}, {"text": "He wore an old green shirt."}, {"text": "We saw two small dogs."}],
-        "answer": 0,
-        "hints": ["Try switching the two describing words in each choice. Which pair still sounds natural?", "Try putting and between them, too. A green old shirt and two and small dogs sound wrong."]
-      },
-      {
-        "type": "choose",
-        "say": "Which phrase is punctuated correctly?",
-        "options": [{"text": "a warm, friendly smile"}, {"text": "a warm friendly, smile"}, {"text": "a warm, friendly, smile"}],
-        "answer": 0,
-        "hints": ["Where does the comma go: between the two adjectives, or between an adjective and the noun?", "Never put a comma right before the noun."]
+        "say": "Which phrase needs a comma between its adjectives?",
+        "options": [{"text": "a small wooden boat"}, {"text": "a cold windy beach"}, {"text": "three gray geese"}, {"text": "my favorite winter coat"}],
+        "answer": 1,
+        "hints": [
+          "Say each one with the describing words switched. Which still sounds natural?",
+          "Which one also works with \"and\" in the middle?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Sort the phrases. Do the adjectives need a comma, or not?",
-        "bins": [{"text": "Coordinate: add a comma"}, {"text": "Cumulative: no comma"}],
+        "say": "How many commas does each phrase need?",
+        "bins": [{"text": "None"}, {"text": "One"}, {"text": "Two"}],
         "items": [
-          {"text": "a dark stormy night", "bin": 0},
-          {"text": "a steep rocky trail", "bin": 0},
-          {"text": "a loud annoying alarm", "bin": 0},
-          {"text": "an old wooden chair", "bin": 1},
-          {"text": "a big red barn", "bin": 1},
-          {"text": "two small brown puppies", "bin": 1}
+          {"text": "a big yellow truck", "bin": 0},
+          {"text": "two shiny coins", "bin": 0},
+          {"text": "a funny clever joke", "bin": 1},
+          {"text": "a stubborn noisy goat", "bin": 1},
+          {"text": "a dark damp chilly cave", "bin": 2},
+          {"text": "a loud rude selfish remark", "bin": 2}
         ],
-        "hints": ["Say each phrase with the adjectives switched, then with and between them.", "Age, color and material words usually stack in a set order. Two opinion or feeling words usually can switch."]
-      },
-      {
-        "type": "choose",
-        "say": "Use the and test. Which phrase still sounds right with and between the adjectives?",
-        "options": [{"text": "a tiny and silver ring"}, {"text": "a sweet and juicy peach"}, {"text": "a famous and French chef"}],
-        "answer": 1,
-        "hints": ["Read each choice aloud. Which one sounds like something a person would really say?", "Sweet and juicy both describe the peach on their own. Silver and French name a kind of ring and a kind of chef."]
+        "hints": [
+          "How many describing words are there? Can they switch places?",
+          "Did you test every pair, not only the first?"
+        ]
       },
       {
         "type": "choose",
         "say": "Which sentence is punctuated correctly?",
-        "options": [{"text": "We walked down a long, hot, dusty, road."}, {"text": "We walked down a long, hot, dusty road."}, {"text": "We walked down a, long hot dusty road."}],
-        "answer": 1,
-        "hints": ["Long, hot and dusty can each switch places, so they are coordinate. Where do the commas go?", "Put commas between the adjectives, but not after the last one, right before the noun."]
+        "options": [{"text": "The long, narrow, winding path led to a tiny stone hut."}, {"text": "The long, narrow, winding, path led to a tiny stone hut."}, {"text": "The long, narrow, winding path led to a tiny, stone hut."}, {"text": "The long narrow, winding path led to a tiny, stone, hut."}],
+        "answer": 0,
+        "hints": [
+          "Box each noun. Is there a comma right before a box?",
+          "Would you say \"a stone tiny hut\"?"
+        ]
       },
       {
         "type": "choose",
-        "say": "And already joins these adjectives. Which phrase is punctuated correctly?",
-        "options": [{"text": "a long, and boring speech"}, {"text": "a long and, boring speech"}, {"text": "a long and boring speech"}],
+        "say": "Why is there no comma in \"a big yellow truck\"?",
+        "options": [{"text": "Because there are only two describing words"}, {"text": "Because both words describe the truck"}, {"text": "Because \"a yellow big truck\" sounds wrong"}, {"text": "Because the words are short"}],
         "answer": 2,
-        "hints": ["The comma stands in for and. What happens when and is already there?", "When and joins the adjectives, no comma is needed."]
+        "hints": [
+          "What are the two tests? Try them on this phrase.",
+          "\"A warm, friendly smile\" has two describing words too. What is different?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these words in the order people say them.",
+        "items": [
+          {"text": "three"},
+          {"text": "lovely"},
+          {"text": "old"},
+          {"text": "blue"},
+          {"text": "wooden"},
+          {"text": "chairs"}
+        ],
+        "hints": [
+          "Which word tells how many? Which one is the thing itself?",
+          "Of the rest, which is an opinion? Which tells what the thing is made of, close to the noun?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why is there no comma in \"a bright red kite\" if the red is a very strong red?",
+        "options": [{"text": "\"Red\" is a color, and colors never take commas."}, {"text": "\"Bright\" describes the red, not the kite."}, {"text": "Kites are always bright."}, {"text": "A comma can't come after the first word."}],
+        "answer": 1,
+        "hints": [
+          "What is bright here: the kite or its color?",
+          "What would \"a red bright kite\" mean?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is punctuated correctly?",
+        "options": [{"text": "My sister's, messy, crowded desk wobbled."}, {"text": "My sister's messy, and crowded desk wobbled."}, {"text": "My sister's messy crowded, desk wobbled."}, {"text": "My sister's messy, crowded desk wobbled."}],
+        "answer": 3,
+        "hints": [
+          "Does \"my sister's\" tell what the desk is like, or whose it is?",
+          "What job does the comma do when there is no \"and\"?"
+        ]
       },
       {"type": "done", "say": "You used the switch test and the and test to place commas between adjectives.", "offscreen": "Describe something in your room with two adjectives. Run both tests out loud, then write it with or without a comma."}
     ]

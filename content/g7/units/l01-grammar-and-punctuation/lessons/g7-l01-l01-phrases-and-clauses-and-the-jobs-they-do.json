@@ -79,57 +79,91 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "A clause has its own subject and verb. A phrase does not. Both do a job: adjective, adverb or noun.", "show": {"text": "after the game (phrase). after the game ended (clause: game ended). The game ended (a clause that can stand alone)."}},
       {
         "type": "choose",
         "say": "Which group of words is a clause?",
-        "options": [{"text": "after the long game"}, {"text": "after the game ended"}, {"text": "during the game"}],
-        "answer": 1,
-        "hints": ["Look for a verb, a word that shows an action, in each group.", "A clause has someone or something doing a verb. Who or what ended?"]
-      },
-      {
-        "type": "choose",
-        "say": "Which one is an independent clause that could stand alone as a sentence?",
-        "options": [{"text": "the lights went out"}, {"text": "when the lights went out"}, {"text": "because the lights went out"}],
-        "answer": 0,
-        "hints": ["All three have a subject and a verb. Which starting words make a clause wait for more?", "When and because make a clause dependent. Which one has neither?"]
-      },
-      {
-        "type": "choose",
-        "say": "The bench in the park needs paint. What job does in the park do here?",
-        "options": [{"text": "It tells when, like an adverb."}, {"text": "It names the subject, like a noun."}, {"text": "It tells which bench, like an adjective."}],
+        "options": [{"text": "covered in sticky mud"}, {"text": "to finish the long race"}, {"text": "before she won"}, {"text": "waiting by the old bridge"}],
         "answer": 2,
-        "hints": ["Cover in the park. What do you no longer know about the bench?", "The phrase points out one bench. Which question does it answer: which one, or when?"]
+        "hints": [
+          "Who is doing something in each group? Is that person named inside it?",
+          "An action word is not enough. What else does a clause need?"
+        ]
       },
       {
         "type": "choose",
-        "say": "We ate lunch in the park. Now what job does in the park do?",
-        "options": [{"text": "It tells where we ate, like an adverb."}, {"text": "It tells which lunch, like an adjective."}, {"text": "It names what we ate, like a noun."}],
-        "answer": 0,
-        "hints": ["Ask: we ate lunch... which one, where, or what?", "The phrase tells about the action, ate. Phrases that tell where an action happened work as adverbs."]
+        "say": "Which one could stand alone as a sentence?",
+        "options": [{"text": "until the rain stopped"}, {"text": "the rain stopped at noon"}, {"text": "because of the rain"}, {"text": "who stood in the rain"}],
+        "answer": 1,
+        "hints": [
+          "Which ones have both a doer and a verb?",
+          "Send each one as a text. Which ones leave your friend waiting for more?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Sort each sentence by the job of the words in brackets.",
-        "bins": [{"text": "Adjective: which one or what kind"}, {"text": "Adverb: when, where, why or how"}, {"text": "Noun: a thing, as subject or object"}],
+        "say": "What job do the words in brackets do?",
+        "bins": [{"text": "Adjective"}, {"text": "Adverb"}, {"text": "Noun"}],
         "items": [
-          {"text": "The girl [who won the race] waved.", "bin": 0},
-          {"text": "A hat [with a feather] sat on the shelf.", "bin": 0},
-          {"text": "[Because the bus was late], we walked.", "bin": 1},
-          {"text": "We left [after the movie].", "bin": 1},
-          {"text": "I like [what you painted].", "bin": 2},
-          {"text": "Sam wanted [to win the race].", "bin": 2}
+          {"text": "The kid [holding the map] got us lost.", "bin": 0},
+          {"text": "Pick a day [when nobody works].", "bin": 0},
+          {"text": "We hid [where the cat sleeps].", "bin": 1},
+          {"text": "[To stay awake], Dad sang.", "bin": 1},
+          {"text": "Nobody knew [where the cat sleeps].", "bin": 2},
+          {"text": "[What she said] surprised us.", "bin": 2}
         ],
-        "hints": ["Read each sentence and ask which question the bracketed words answer.", "If you can swap in the word something, the words are doing a noun's job. Which girl and which hat are adjective jobs."]
+        "hints": [
+          "Cover the brackets. What can't you answer now: which one, when, where, why, or what?",
+          "Does the word \"something\" fit in place of the brackets?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Match each sentence with the question its brackets answer.",
+        "items": [
+          {"text": "The calm [after the storm] felt odd."},
+          {"text": "We swept [after the storm]."},
+          {"text": "We swept [to help Grandma]."},
+          {"text": "She promised [to help Grandma]."}
+        ],
+        "spots": [{"text": "When?"}, {"text": "Which one?"}, {"text": "What?"}, {"text": "Why?"}],
+        "answer": [1, 0, 3, 2],
+        "hints": [
+          "What word do the brackets go with: a thing or an action?",
+          "The same words can do two jobs. What changed around them?"
+        ]
       },
       {
         "type": "choose",
-        "say": "The road closed because the river flooded. What does the clause because the river flooded do?",
-        "options": [{"text": "It tells which road closed."}, {"text": "It tells why the road closed."}, {"text": "It names what closed."}],
-        "answer": 1,
-        "hints": ["Which word starts the clause, and what does that word usually explain?", "Because answers the question why. That is an adverb's job."]
+        "say": "In which sentence does \"on the roof\" work as an adjective?",
+        "options": [{"text": "We sat on the roof."}, {"text": "On the roof, we counted stars."}, {"text": "Rain drummed on the roof."}, {"text": "The cat on the roof is ours."}],
+        "answer": 3,
+        "hints": [
+          "In which sentences does it tell where something happened?",
+          "In which one does it help you point to the right thing?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "When the bell rang, the students who ride the bus ran outside. Take out both dependent clauses. What is left?",
+        "options": [{"text": "The bell rang."}, {"text": "The students who ride the bus ran outside."}, {"text": "The students ran outside."}, {"text": "Who ride the bus ran outside."}],
+        "answer": 2,
+        "hints": [
+          "Which part tells when? Which part tells which students?",
+          "Is anything left that makes you wait for more?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "\"Because the river had flooded.\" Which change turns this into a full sentence?",
+        "options": [{"text": "Because the river had flooded, the road closed."}, {"text": "Because the river had flooded the road."}, {"text": "Because of the river that had flooded."}, {"text": "The river, because it had flooded."}],
+        "answer": 0,
+        "hints": [
+          "What are you still waiting to hear?",
+          "Which choice has a clause that could stand alone?"
+        ]
       },
       {"type": "done", "say": "You told phrases from clauses and named the job each one does.", "offscreen": "Pick one long sentence from your book. Find its independent clause, then name the job of one phrase or clause in it."}
     ]

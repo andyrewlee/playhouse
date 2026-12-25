@@ -80,59 +80,86 @@
       {"type": "show", "say": "When you can't hear a letter, say a related word. The family shows the hidden letter.", "show": {"text": "sign and signature. muscle and muscular. compose and composition. preside and president."}},
       {
         "type": "choose",
-        "say": "Which related word helps you remember the silent g in sign?",
-        "options": [{"text": "sigh"}, {"text": "signature"}, {"text": "sing"}],
-        "answer": 1,
-        "hints": ["Which choice is in the same family as sign, with a meaning about signing your name?", "Say each choice aloud. In which one can you hear the g?"]
-      },
-      {
-        "type": "choose",
-        "say": "Which spelling of the word for a piece of writing or music is correct?",
-        "options": [{"text": "composition"}, {"text": "compasition"}, {"text": "compisition"}],
-        "answer": 0,
-        "hints": ["What do you do when you write a piece of music? You com... what?", "Say compose. Which vowel do you hear clearly after the p?"]
-      },
-      {
-        "type": "sort",
-        "say": "Which letter fills the blank: a for -able, or i for -ible?",
-        "bins": [{"text": "a: -able"}, {"text": "i: -ible"}],
-        "items": [
-          {"text": "comfort_ble", "bin": 0},
-          {"text": "depend_ble", "bin": 0},
-          {"text": "accept_ble", "bin": 0},
-          {"text": "vis_ble", "bin": 1},
-          {"text": "poss_ble", "bin": 1},
-          {"text": "terr_ble", "bin": 1}
-        ],
-        "hints": ["Cover the ending. Is the part before it a whole word you know?", "A whole word such as comfort usually takes -able. A part that isn't a word, such as vis, usually takes -ible."]
-      },
-      {
-        "type": "choose",
-        "say": "Which spelling is correct? The c sounds like s.",
-        "options": [{"text": "magnificant"}, {"text": "magnifisent"}, {"text": "magnificent"}],
+        "say": "You aren't sure of one letter in def_nition. Which related word lets you hear it?",
+        "options": [{"text": "defend"}, {"text": "deaf"}, {"text": "define"}, {"text": "finish"}],
         "answer": 2,
-        "hints": ["The s sound is spelled with a c in this word. Which choices keep the c?", "A soft c, one that sounds like s, is followed by e, not a."]
-      },
-      {
-        "type": "choose",
-        "say": "Which word is spelled correctly?",
-        "options": [{"text": "excede"}, {"text": "exceed"}, {"text": "exsede"}],
-        "answer": 1,
-        "hints": ["Only one English word ends in -sede, and it's supersede.", "Only three words end in -ceed: proceed, succeed and the word that means go beyond."]
-      },
-      {
-        "type": "choose",
-        "say": "My tooth is wiggly. Which word finishes the sentence? My tooth is blank.",
-        "options": [{"text": "loose"}, {"text": "lose"}],
-        "answer": 0,
-        "hints": ["One word means not tight. The other means to misplace something.", "The word that means not tight rhymes with goose."]
+        "hints": [
+          "Which word means almost the same thing?",
+          "Say that word slowly. Which vowel comes after the f?"
+        ]
       },
       {
         "type": "choose",
         "say": "Which sentence is spelled correctly?",
-        "options": [{"text": "The coach gave us good advise."}, {"text": "The coach adviced us well."}, {"text": "The coach gave us good advice."}],
-        "answer": 2,
-        "hints": ["Is the word here a thing you are given, or the action of giving it?", "The noun, the thing you get, ends in -ice, like a slice of advice. The verb ends in -ise."]
+        "options": [{"text": "The magnificent cake had an elegant design."}, {"text": "The magnificant cake had an elegant design."}, {"text": "The magnificent cake had an elegent design."}, {"text": "The magnifisent cake had an elegant design."}],
+        "answer": 0,
+        "hints": [
+          "In each of the two long words, is the letter before the ending soft or hard?",
+          "Which ending follows a soft sound? Which follows a hard one?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Which letter fills the gap: a for -able, or i for -ible?",
+        "bins": [{"text": "a: -able"}, {"text": "i: -ible"}],
+        "items": [
+          {"text": "predict_ble", "bin": 0},
+          {"text": "break_ble", "bin": 0},
+          {"text": "enjoy_ble", "bin": 0},
+          {"text": "horr_ble", "bin": 1},
+          {"text": "incred_ble", "bin": 1},
+          {"text": "aud_ble", "bin": 1}
+        ],
+        "hints": [
+          "Cover the ending. What is left?",
+          "Which of the parts that are left are whole words?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is spelled correctly?",
+        "options": [{"text": "The parade will preceed the game."}, {"text": "We hope to excede our goal."}, {"text": "If you practice, you will succede."}, {"text": "The parade will precede the game."}],
+        "answer": 3,
+        "hints": [
+          "Which three words belong to the -ceed club?",
+          "Is each word here in the club or out of it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "My tooth is wiggly. Which word finishes the sentence? My tooth is ___.",
+        "options": [{"text": "lose"}, {"text": "loose"}, {"text": "loss"}, {"text": "loos"}],
+        "answer": 1,
+        "hints": [
+          "Do you need a word that means \"not tight\" or one that means \"can't find\"?",
+          "Which one rhymes with goose?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Match each word with its meaning.",
+        "items": [
+          {"text": "stationary"},
+          {"text": "stationery"},
+          {"text": "compliment"},
+          {"text": "complement"}
+        ],
+        "spots": [{"text": "kind words about someone"}, {"text": "something that goes well with another thing"}, {"text": "not moving"}, {"text": "paper and envelopes"}],
+        "answer": [2, 3, 0, 1],
+        "hints": [
+          "Which word has an e, like envelope?",
+          "Which word has an i, as in \"I like your shoes\"?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence has a mistake that a spell checker would miss?",
+        "options": [{"text": "We hiked across the dry dessert."}, {"text": "We recieved a letter."}, {"text": "The musle in my leg is sore."}, {"text": "Your advice was good."}],
+        "answer": 0,
+        "hints": [
+          "Which sentences have a word that isn't a real word?",
+          "Is there a real word in the wrong place?"
+        ]
       },
       {"type": "done", "say": "You used related words, ending rules and memory tricks to spell like a detective.", "offscreen": "Add one tricky word from today to your personal spelling list, with the related word or memory trick that helps you."}
     ]
