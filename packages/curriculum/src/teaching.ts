@@ -104,6 +104,17 @@ A lesson takes one to three days. On day 1 you teach it together. On the later d
 - **Keep for home:** the first day of a lesson, with things to build, pour or measure; new letter sounds; handwriting; and unit checks.`,
 	},
 	{
+		id: "homes",
+		title: "When your child has two homes",
+		markdown: `**Keep a lesson inside one stay.** Begin one only if its last day comes before your child goes. Use the days left over for practice and reading.
+
+**In the bag:** the notebooks, the folder of writing and projects, the book they're reading, and any page half done.
+
+**The same Today in both homes.** An account has one email. To open it in the other home, sign in there with that email. The code comes to your inbox and works for ten minutes, so pass it on right away. Both homes then see the same list, and a tick in one shows in the other. But whoever signs in can see and change all that you can, even delete the account. If you don't want that, send printed pages and a note.
+
+**A project that crosses homes** goes in one folder. On the front, write what's done, what's next and who has what. Big or messy things stay in one home.`,
+	},
+	{
 		id: "ask",
 		title: "Ask, don't tell",
 		markdown: `The biggest habit to learn is to wait. Ask a question, then count to five in your head. That silence is your child thinking.
