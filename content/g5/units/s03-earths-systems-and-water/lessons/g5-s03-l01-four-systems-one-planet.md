@@ -105,9 +105,9 @@ A leaf in Brazil may hold a speck of a lake that vanished from Africa long befor
 
 ## Day 2: Read and explain
 
-### Step 1. Remember: tell it backward (5 min)
+### Step 1. Remember: tell it backward (8 min)
 
-**Do:** Put a drop of water on the table.
+**Do:** Put a drop of water on the table. Afterward, your child names the four systems on the picture to label.
 
 **Say:** "This is the drop that fell on the hill in our bowl. Tell me its story backward."
 

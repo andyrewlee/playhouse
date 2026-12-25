@@ -120,9 +120,9 @@ There is one more thing. You got nearly all your mitochondria from your mother. 
 
 **Your child:** May say "watch it happen". Ask, "It was more than a billion years ago. What is still here that you could look at?"
 
-### Step 3. Connect: plant cell, animal cell (12 min)
+### Step 3. Connect: plant cell, animal cell (15 min)
 
-**Do:** Your child draws two cells side by side, one of yours and one from a leaf, and labels each part with its job in five words or fewer.
+**Do:** Your child draws two cells side by side, one of yours and one from a leaf, and labels each part with its job in five words or fewer. Then they name the parts on the two pictures to label, and check their own drawings.
 
 **Say:** "Which parts are in both? Which are only in the plant? Why would a plant need them and you not?"
 

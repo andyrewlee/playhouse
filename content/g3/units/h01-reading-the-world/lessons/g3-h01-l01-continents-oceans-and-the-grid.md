@@ -124,9 +124,9 @@ No one can live on Null Island. But it shows how clever the grid is. Two lines c
 
 **Your child:** May think it is a real island that sank. Go back to "no land at all" and ask, "So what is it, if it isn't land?" (A point where two lines cross, with a joke name.)
 
-### Step 3. Practice: take me there (8 min)
+### Step 3. Practice: take me there (11 min)
 
-**Do:** Use your child's map. Read these out: 30°N, 90°W (New Orleans), 30°N, 30°E (near Cairo, Egypt), 30°S, 30°E (near Durban, South Africa). They point, then say the continent.
+**Do:** Use your child's map. Read these out: 30°N, 90°W (New Orleans), 30°N, 30°E (near Cairo, Egypt), 30°S, 30°E (near Durban, South Africa). They point, then say the continent. Then they name the continents and oceans on the map to label.
 
 **Say:** "All three start with 30. Why aren't they in the same place?"
 

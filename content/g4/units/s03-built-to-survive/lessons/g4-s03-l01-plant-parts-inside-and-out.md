@@ -99,9 +99,9 @@ Ten years of saving for about one day of stink! It sounds like a bad bargain. Bu
 
 ## Day 2: Read and explain
 
-### Step 1. Remember: parts from memory (4 min)
+### Step 1. Remember: parts from memory (7 min)
 
-**Do:** Give your child a blank page and one minute.
+**Do:** Give your child a blank page and one minute. Then they name the parts on the picture to label, and add any they forgot to their own.
 
 **Say:** "Draw a plant and label every part you can, inside ones too."
 

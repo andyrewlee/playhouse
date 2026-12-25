@@ -1,4 +1,4 @@
-import type { PictureName } from "@playhouse/art"
+import type { DiagramName, PictureName } from "@playhouse/art"
 import type { Visual } from "./course"
 
 /**
@@ -123,7 +123,6 @@ export type PageItem =
 	/** Words to trace with a pencil. */
 	| { type: "trace"; words: string[] }
 
-/** A page (or more) of a family's own questions, on anything, for any level. */
 /** New problems for one math skill (fresh.ts). The same skill, step and seed always print the same page. */
 export interface FreshPage {
 	kind: "fresh"
@@ -135,6 +134,17 @@ export interface FreshPage {
 	count?: number
 }
 
+/** A diagram or map with numbered parts to name, a word bank and an answer page. */
+export interface LabelPage {
+	kind: "label"
+	diagram: DiagramName
+	/** Ask only these parts; all of them when left out. */
+	parts?: string[]
+	/** Leave out the word bank with false, which is harder. */
+	bank?: boolean
+}
+
+/** A page (or more) of a family's own questions, on anything, for any level. */
 export interface QuestionPage {
 	kind: "questions"
 	title: string
@@ -203,6 +213,7 @@ export type PrintableSpec =
 	  }
 	| QuestionPage
 	| FreshPage
+	| LabelPage
 
 export type PrintableKind = PrintableSpec["kind"]
 

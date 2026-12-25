@@ -100,9 +100,9 @@ A bit of water spends about nine days in the air, on average, before it falls. I
 
 ## Day 2: Read and explain
 
-### Step 1. Remember: name the engine (5 min)
+### Step 1. Remember: name the engine (8 min)
 
-**Do:** Hide the drawing. Set an empty bowl on the table.
+**Do:** Hide the drawing. Set an empty bowl on the table. Afterward, your child names the steps on the picture to label.
 
 **Say:** "Explain to me why the hot bowl rained and the cold one didn't. Then tell me what plays that part on the real Earth."
 

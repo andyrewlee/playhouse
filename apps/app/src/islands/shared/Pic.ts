@@ -102,8 +102,8 @@ export function numberWord(n: number): string {
 }
 
 /** A whole number as it is written: "1,000,000". */
-export function digits(n: number): string {
-	return Number.isInteger(n) && Math.abs(n) >= 1000
+export function digits(n: number | string): string {
+	return typeof n === "number" && Number.isInteger(n) && Math.abs(n) >= 1000
 		? String(n).replace(/\B(?=(\d{3})+$)/g, ",")
 		: String(n)
 }

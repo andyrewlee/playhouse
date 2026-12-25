@@ -10,6 +10,7 @@
 export * from "./paint"
 export * from "./prims"
 export * from "./scenes"
+export * from "./diagrams"
 import { PALETTE, type Paint } from "./paint"
 import { C, E, L, P, eye, regularPolygon, starPath, type Prim } from "./prims"
 import { MORE_PICTURES_A, MORE_WORDS_A } from "./more-a"

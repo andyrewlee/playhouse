@@ -44,8 +44,9 @@
       "milestone": "Models a wave and labels its amplitude and wavelength."
     }
   ],
-  "printablePdfs": ["printables/lessons/g4-s02-l02.pdf"],
+  "printablePdfs": ["printables/lessons/g4-s02-l02.pdf", "printables/lessons/g4-s02-l02-picture-to-label.pdf"],
   "printableSpec": {
+    "pages": [{ "kind": "label", "diagram": "wave" }],
     "worksheets": [
       {
         "title": "Tall waves, long waves",

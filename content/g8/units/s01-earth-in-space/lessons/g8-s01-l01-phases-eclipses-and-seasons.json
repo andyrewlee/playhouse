@@ -43,8 +43,9 @@
       "milestone": "Models the sun, Earth and moon to explain phases, eclipses and seasons."
     }
   ],
-  "printablePdfs": ["printables/lessons/g8-s01-l01.pdf"],
+  "printablePdfs": ["printables/lessons/g8-s01-l01.pdf", "printables/lessons/g8-s01-l01-picture-to-label.pdf"],
   "printableSpec": {
+    "pages": [{ "kind": "label", "diagram": "moon-phases" }],
     "worksheets": [
       {
         "title": "Phases, eclipses and seasons",

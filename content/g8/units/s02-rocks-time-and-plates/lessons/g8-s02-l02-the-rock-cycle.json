@@ -45,8 +45,9 @@
       "milestone": "Models how Earth's materials cycle and names the energy behind each step."
     }
   ],
-  "printablePdfs": ["printables/lessons/g8-s02-l02.pdf"],
+  "printablePdfs": ["printables/lessons/g8-s02-l02.pdf", "printables/lessons/g8-s02-l02-picture-to-label.pdf"],
   "printableSpec": {
+    "pages": [{ "kind": "label", "diagram": "rock-cycle" }],
     "worksheets": [
       {
         "title": "The rock cycle",

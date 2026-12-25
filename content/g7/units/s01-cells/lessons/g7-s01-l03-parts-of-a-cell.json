@@ -47,8 +47,9 @@
       "milestone": "Uses a model to explain what the parts of a cell do."
     }
   ],
-  "printablePdfs": ["printables/lessons/g7-s01-l03.pdf"],
+  "printablePdfs": ["printables/lessons/g7-s01-l03.pdf", "printables/lessons/g7-s01-l03-picture-to-label.pdf"],
   "printableSpec": {
+    "pages": [{ "kind": "label", "diagram": "plant-cell" }, { "kind": "label", "diagram": "animal-cell" }],
     "worksheets": [
       {
         "title": "Parts of a cell",

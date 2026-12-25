@@ -45,8 +45,9 @@
       "milestone": "Models how the sun's energy and gravity cycle water."
     }
   ],
-  "printablePdfs": ["printables/lessons/g8-s03-l01.pdf"],
+  "printablePdfs": ["printables/lessons/g8-s03-l01.pdf", "printables/lessons/g8-s03-l01-picture-to-label.pdf"],
   "printableSpec": {
+    "pages": [{ "kind": "label", "diagram": "water-cycle" }],
     "worksheets": [
       {
         "title": "The water cycle's engine",

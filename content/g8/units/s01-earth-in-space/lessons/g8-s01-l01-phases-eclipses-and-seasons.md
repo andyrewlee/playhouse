@@ -108,9 +108,9 @@ People have been watching these shadows for thousands of years, and for much of 
 
 ## Day 2: Read and explain
 
-### Step 1. Remember: show me with your hands (6 min)
+### Step 1. Remember: show me with your hands (9 min)
 
-**Do:** Put the drawings face down. Use one fist for Earth and the other for the moon, and a window for the sun.
+**Do:** Put the drawings face down. Use one fist for Earth and the other for the moon, and a window for the sun. Afterward, your child names the moons on the picture to label.
 
 **Say:** "Show me full moon. New moon. Now a solar eclipse. Now a lunar one."
 

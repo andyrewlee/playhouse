@@ -99,9 +99,9 @@ You could wait for it. Just bring a very long book.
 
 ## Day 2: Read and explain
 
-### Step 1. Remember: tell me a circle (4 min)
+### Step 1. Remember: tell me a circle (7 min)
 
-**Do:** Keep the plates out of sight.
+**Do:** Keep the plates out of sight. Afterward, your child names the stages of a bean plant on the picture to label.
 
 **Say:** "Pick the frog or the butterfly. Tell me its whole life, and don't stop until you're back where you began."
 

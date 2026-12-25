@@ -97,9 +97,9 @@ Would you rather have your own side of an island, or a bakery on every corner? T
 
 ## Day 2: Read and explain
 
-### Step 1. Remember: beans on paper (5 min)
+### Step 1. Remember: beans on paper (8 min)
 
-**Do:** Put out the four papers with no beans.
+**Do:** Put out the four papers with no beans. Your child names the four regions on the map to label.
 
 **Say:** "Which paper got crowded? Which had plenty of room? Show me roughly how many beans went on each."
 

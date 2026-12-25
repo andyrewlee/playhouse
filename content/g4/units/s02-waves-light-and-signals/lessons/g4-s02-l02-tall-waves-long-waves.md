@@ -99,9 +99,9 @@ Low, long, fast and full of energy: you need more than one number to describe a 
 
 ## Day 2: Read and explain
 
-### Step 1. Remember: name that strip (5 min)
+### Step 1. Remember: name that strip (8 min)
 
-**Do:** Mix up the four strips and hold one up at a time, with the labels folded under.
+**Do:** Mix up the four strips and hold one up at a time, with the labels folded under. Then your child names the parts of the wave on the picture to label.
 
 **Say:** "Which order was this? How did we make it? Which has the biggest amplitude?"
 

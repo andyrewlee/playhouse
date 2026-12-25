@@ -42,8 +42,9 @@
       "milestone": "Models life cycles and says what they share and how they differ."
     }
   ],
-  "printablePdfs": ["printables/lessons/g3-s02-l01.pdf"],
+  "printablePdfs": ["printables/lessons/g3-s02-l01.pdf", "printables/lessons/g3-s02-l01-picture-to-label.pdf"],
   "printableSpec": {
+    "pages": [{ "kind": "label", "diagram": "bean-life-cycle" }],
     "worksheets": [
       {
         "title": "Every life has a cycle",

@@ -102,9 +102,9 @@ And so the wait for the tenth began. More than 30,000 people, in 158 countries, 
 
 ## Day 2: Read and explain
 
-### Step 1. Remember: act out the glass (6 min)
+### Step 1. Remember: act out the glass (9 min)
 
-**Do:** Fold yesterday's page shut.
+**Do:** Fold yesterday's page shut. Afterward, your child names the three states on the picture to label.
 
 **Say:** "Pretend you're a molecule of water in the cold glass. Show me. Now I pour you into the hot one. What changes?"
 

@@ -105,9 +105,9 @@ And look at what it took to prove it. It wasn't a photograph, or a braver sailor
 
 ## Day 2: Read and explain
 
-### Step 1. Remember: draw what I say (6 min)
+### Step 1. Remember: draw what I say (9 min)
 
-**Do:** Describe three waves, and your child draws them: "Tall and far apart. Small and close together. The same height as the first, with double the frequency."
+**Do:** Describe three waves, and your child draws them: "Tall and far apart. Small and close together. The same height as the first, with double the frequency." Then they name the parts of the wave on the picture to label.
 
 **Say:** "Which one carries the most energy?"
 

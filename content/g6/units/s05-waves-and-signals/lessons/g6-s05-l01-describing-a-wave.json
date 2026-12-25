@@ -71,9 +71,10 @@
     }
   ],
   "printablePdfs": [
-    "printables/lessons/g6-s05-l01.pdf"
+    "printables/lessons/g6-s05-l01.pdf", "printables/lessons/g6-s05-l01-picture-to-label.pdf"
   ],
   "printableSpec": {
+    "pages": [{ "kind": "label", "diagram": "wave" }],
     "worksheets": [
       {
         "title": "Describing a wave",

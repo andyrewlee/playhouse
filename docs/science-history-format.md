@@ -50,7 +50,7 @@ As in [elementary-format.md](elementary-format.md), with these differences:
 - `standards`: the lesson's codes from the plan, all of them. You may add one Common Core reading, writing or speaking code of the grade that the lesson truly teaches, never more than one, and math practice codes are not used.
 - `checks`: 2 or 3, ids `<lesson id>-c1` and on. Together they check every science or history code the lesson has.
 - `prerequisites`: 1 or 2 earlier lesson ids: the lesson before it in the unit, or for lesson 1 an earlier science or history lesson, or a math or reading lesson it uses.
-- `printablePdfs`: `["printables/lessons/<id>.pdf"]`, and `printableSpec.worksheets` with one numbered item for each Day 3 problem, in order.
+- `printablePdfs`: `["printables/lessons/<id>.pdf"]`, and `printableSpec.worksheets` with one numbered item for each Day 3 problem, in order. A lesson about naming parts or places can also have a picture or map to label ([architecture.md](architecture.md) says how).
 - `interactive`: `screenMin` 5 to 8, starts with `show`, at least 5 scored screens, ends with `done`. This is recall practice that comes back in the spaced review, so ask about ideas ("Which one would fall first?"), not about wording. Wrong choices are the mistakes children really make. Two hints each, the narrower question first. Every screen makes sense alone, weeks later.
 
 ## The unit's files

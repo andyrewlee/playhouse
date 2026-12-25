@@ -102,9 +102,9 @@ Land is like that. A place that looks flat and plain may have a giant just over 
 
 ## Day 2: Read and explain
 
-### Step 1. Remember: make it with your hands (4 min)
+### Step 1. Remember: make it with your hands (7 min)
 
-**Do:** Call out the five landforms in any order. Your child makes each with their hands and arms.
+**Do:** Call out the five landforms in any order. Your child makes each with their hands and arms. Afterward, they name the six shapes on the picture to label.
 
 **Say:** "Show me a valley. Now make it a canyon. What did you change?"
 

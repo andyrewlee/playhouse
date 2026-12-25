@@ -103,9 +103,9 @@ Bits of shell are settling there too. In a few million years the weight above wi
 
 ## Day 2: Read and explain
 
-### Step 1. Remember: chocolate in order (5 min)
+### Step 1. Remember: chocolate in order (8 min)
 
-**Do:** Put out the three saved pieces, mixed up. Don't name them.
+**Do:** Put out the three saved pieces, mixed up. Don't name them. Afterward, your child names the rocks on the picture to label.
 
 **Say:** "Which is which? How do you know? Tell me what to look at, not just the name."
 

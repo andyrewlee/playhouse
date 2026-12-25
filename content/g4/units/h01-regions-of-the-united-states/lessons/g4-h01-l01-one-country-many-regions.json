@@ -45,8 +45,9 @@
       "milestone": "Explains how the land and people's ways of life affect where people live."
     }
   ],
-  "printablePdfs": ["printables/lessons/g4-h01-l01.pdf"],
+  "printablePdfs": ["printables/lessons/g4-h01-l01.pdf", "printables/lessons/g4-h01-l01-map-to-label.pdf"],
   "printableSpec": {
+    "pages": [{ "kind": "label", "diagram": "us-regions" }],
     "worksheets": [
       {
         "title": "One country, many regions",

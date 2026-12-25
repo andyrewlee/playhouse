@@ -250,6 +250,8 @@ const baseName = (p: string) => p.split("/").pop() ?? p
 
 /** A lesson's own worksheet, as the content folders name it: k3-m01-l01.pdf, k1-u01-l1.pdf. */
 const LESSON_PAGE = /^(?:pk|k\d|g\d)-[a-z]*\d+-l\d+[a-z]?\.pdf$/
+/** A lesson's other pages say what they are after the lesson: g4-s03-l01-picture-to-label.pdf. */
+const LESSON_START = /^(?:pk|k\d|g\d)-[a-z]*\d+-l\d+[a-z]?-/
 
 /**
  * A file's name in plain words: "Number line 0 to 20" for k3-pr-number-line-0-20.pdf, "Practice
@@ -260,12 +262,17 @@ export function fileLabel(path: string, index = 0, count = 1): string {
 	if (LESSON_PAGE.test(file)) return count > 1 ? `Practice page ${index + 1}` : "Practice page"
 	const words = file
 		.replace(/\.pdf$/i, "")
+		.replace(LESSON_START, "")
 		.replace(/^(?:pk|k\d|g\d)-(?:pr-)?/, "")
 		.replace(/(\d+)-(\d+)/g, "$1 to $2")
 		.replace(/[-_]+/g, " ")
 		.trim()
 	return words ? words[0]!.toUpperCase() + words.slice(1) : file
 }
+
+/** How many of the files are the lesson's own practice pages, which are numbered when there are more. */
+const lessonPages = (paths: ReadonlyArray<string>) =>
+	paths.filter((p) => LESSON_PAGE.test(baseName(p))).length
 
 /** A manipulative named by its file id (rhyme-cards, k3-pr-ten-frame), in plain words. */
 export const manipulativeLabel = (id: string) => (/[\s]/.test(id) ? id : fileLabel(`${id}.pdf`))
@@ -287,11 +294,11 @@ export const FileLinks = <M>(h: Html.H<M>, paths: ReadonlyArray<string>, label: 
 									h.span.children(
 										SINGLE_FILE
 											? sx(h.span, undefined, styles.fileLink).children(
-													fileLabel(p, i, paths.length),
+													fileLabel(p, i, lessonPages(paths)),
 												)
 											: sx(h.a, undefined, styles.fileLink)
 													.attrs({ href: repoHref(p), target: "_blank", rel: "noreferrer" })
-													.children(fileLabel(p, i, paths.length)),
+													.children(fileLabel(p, i, lessonPages(paths))),
 										sx(h.span, undefined, styles.fileName, ps.small, ps.muted).children(
 											SINGLE_FILE ? p : baseName(p),
 										),

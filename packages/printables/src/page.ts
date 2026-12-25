@@ -86,7 +86,8 @@ export function registerFonts(doc: Doc): void {
 		isAndika() ? height(t, withGap(o)) : height(t, o)
 }
 
-export function createDoc(title: string): Doc {
+/** `date` is the day the file says it was made; give one for a file that is kept, so it can be drawn again. */
+export function createDoc(title: string, date?: Date): Doc {
 	const doc = new PDFDocument({
 		size: "LETTER",
 		margin: 0,
@@ -97,6 +98,7 @@ export function createDoc(title: string): Doc {
 			Title: title,
 			Author: "Playhouse",
 			Creator: "@playhouse/printables",
+			...(date ? { CreationDate: date } : {}),
 		},
 	})
 	registerFonts(doc)

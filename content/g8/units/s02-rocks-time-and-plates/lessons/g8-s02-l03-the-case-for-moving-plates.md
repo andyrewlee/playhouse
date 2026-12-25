@@ -123,9 +123,9 @@ For a long time her part in it was often left out. Late in her life, that began 
 
 ## Day 2: Read and explain
 
-### Step 1. Remember: the jury returns (5 min)
+### Step 1. Remember: the jury returns (8 min)
 
-**Do:** Turn over the list from Day 1. Lay out only the paper continents and the striped strip.
+**Do:** Turn over the list from Day 1. Lay out only the paper continents and the striped strip. Afterward, your child names the parts of the seafloor on the picture to label.
 
 **Say:** "Use these two things to convince me, in one minute."
 

@@ -45,8 +45,9 @@
       "milestone": "Collects and reads data to show how moving air masses change the weather."
     }
   ],
-  "printablePdfs": ["printables/lessons/g8-s03-l02.pdf"],
+  "printablePdfs": ["printables/lessons/g8-s03-l02.pdf", "printables/lessons/g8-s03-l02-picture-to-label.pdf"],
   "printableSpec": {
+    "pages": [{ "kind": "label", "diagram": "cold-front" }],
     "worksheets": [
       {
         "title": "Air masses and fronts",

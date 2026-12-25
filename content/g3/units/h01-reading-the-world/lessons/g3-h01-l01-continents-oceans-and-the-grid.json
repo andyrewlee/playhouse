@@ -43,8 +43,9 @@
       "milestone": "Builds a map on a grid and uses latitude and longitude to place things on it."
     }
   ],
-  "printablePdfs": ["printables/lessons/g3-h01-l01.pdf"],
+  "printablePdfs": ["printables/lessons/g3-h01-l01.pdf", "printables/lessons/g3-h01-l01-map-to-label.pdf"],
   "printableSpec": {
+    "pages": [{ "kind": "label", "diagram": "world-map" }],
     "worksheets": [
       {
         "title": "Continents, oceans and the grid",

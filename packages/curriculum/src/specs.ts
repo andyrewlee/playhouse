@@ -5,7 +5,13 @@
  * schemas check the specs a family adds through `family.ts`, so a page or game that can't be drawn
  * or played is refused before it is saved. `schema.types.ts` proves they match the types.
  */
-import { PICTURES, type PictureName } from "@playhouse/art"
+import {
+	DIAGRAM_NAMES,
+	DIAGRAMS,
+	PICTURES,
+	type DiagramName,
+	type PictureName,
+} from "@playhouse/art"
 import * as Schema from "effect/Schema"
 import { FRESH_COUNT, freshSkill, MAX_FRESH } from "./fresh"
 import { VisualSchema } from "./visual"
@@ -204,6 +210,19 @@ export const PrintableSpecSchema = Schema.Union([
 		seed: whole(1, 999_999),
 		count: opt(whole(1, MAX_FRESH)),
 	}),
+	kind("label", {
+		diagram: Schema.Literals(DIAGRAM_NAMES),
+		parts: opt(list(line(40), 2, 12)),
+		bank: opt(Schema.Boolean),
+	}).check(
+		Schema.makeFilter((page: { diagram: DiagramName; parts?: readonly string[] }) => {
+			const names = DIAGRAMS[page.diagram].parts.map((p) => p.name)
+			const wrong = page.parts?.find((p, i, all) => !names.includes(p) || all.indexOf(p) !== i)
+			return wrong === undefined
+				? undefined
+				: `"${wrong}" is not a part, or is there twice: ${page.diagram} has ${names.join(", ")}`
+		}),
+	),
 	kind("manipulative", {
 		item: ManipulativeKindSchema,
 		numbers: opt(list(whole(0, 100), 1, 30)),
@@ -385,6 +404,10 @@ export const PRINTABLE_KINDS: {
 		about: `New math problems with an answer page, made and worked out by the app: the kind to use for more of a lesson's own math. "skill" is freshSkill in get_lesson; a lesson without one has none. step 1 is easier, 2 is like the lesson, 3 is harder. seed is any whole number from 1 to 999999: the same one always prints the same page, another one gives new problems. count is 1 to ${MAX_FRESH}, or ${FRESH_COUNT} when left out.`,
 		example: { kind: "fresh", skill: "g5-add-mixed", step: 2, seed: 41 },
 	},
+	label: {
+		about: `A diagram or map with numbered blanks, a word bank and an answer page that says what each part is or does. diagram is one of: ${DIAGRAM_NAMES.map((d) => `${d} (${DIAGRAMS[d].parts.map((p) => p.name).join(", ")})`).join("; ")}. parts asks only some of them, by name, to make it easier. bank false leaves out the word bank, to make it harder.`,
+		example: { kind: "label", diagram: "plant-parts" },
+	},
 	manipulative: {
 		about:
 			"A cut-out manipulative: mats, cards, tiles, counters, number lines and more (item lists them all).",
@@ -479,6 +502,10 @@ export function describeSpec(spec: PrintableSpec | LessonSpec | PlaySpec): strin
 		const step = { 1: ", easier", 2: "", 3: ", harder" }[spec.step]
 		const count = spec.count ?? FRESH_COUNT
 		return `${freshSkill(spec.skill)?.name ?? "More practice"}${step} (${count} new ${count === 1 ? "problem" : "problems"})`
+	}
+	if (spec.kind === "label") {
+		const count = spec.parts?.length ?? DIAGRAMS[spec.diagram].parts.length
+		return `${DIAGRAMS[spec.diagram].title} (${count} parts to name${spec.bank === false ? ", no word bank" : ""})`
 	}
 	const about =
 		(PRINTABLE_KINDS as Record<string, { about: string }>)[spec.kind]?.about ??

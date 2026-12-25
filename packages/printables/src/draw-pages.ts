@@ -15,9 +15,11 @@ export async function renderPages(
 		title?: string
 		/** The family's own pictures, for pages that show one ("my:rex"). */
 		pictures?: OwnPictures | undefined
+		/** The day the file says it was made. */
+		date?: Date
 	} = {},
 ): Promise<Buffer> {
-	const doc = createDoc(opts.title ?? label)
+	const doc = createDoc(opts.title ?? label, opts.date)
 	if (opts.pictures) usePictures(doc, opts.pictures)
 	pages.forEach((spec, i) => {
 		try {

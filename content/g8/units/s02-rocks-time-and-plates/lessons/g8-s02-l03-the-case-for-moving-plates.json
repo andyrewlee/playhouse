@@ -44,8 +44,9 @@
       "milestone": "Uses several kinds of evidence to argue that plates have moved."
     }
   ],
-  "printablePdfs": ["printables/lessons/g8-s02-l03.pdf"],
+  "printablePdfs": ["printables/lessons/g8-s02-l03.pdf", "printables/lessons/g8-s02-l03-picture-to-label.pdf"],
   "printableSpec": {
+    "pages": [{ "kind": "label", "diagram": "seafloor" }],
     "worksheets": [
       {
         "title": "The case for moving plates",

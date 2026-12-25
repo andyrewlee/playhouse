@@ -124,9 +124,9 @@ Today a front like that would be on your phone days ahead. The forecast begins i
 
 **Your child:** Should use the dish: blue goes under. Ask, "And what does warm, wet air do when it's pushed up?"
 
-### Step 3. Draw: the front from the side (9 min)
+### Step 3. Draw: the front from the side (12 min)
 
-**Do:** Your child draws the ground, a wedge of cold air moving in, and warm air being lifted. They add arrows for the wind, a cloud, and a house just ahead of the line. Under the house they write the weather there now, in two hours and tomorrow.
+**Do:** Your child draws the ground, a wedge of cold air moving in, and warm air being lifted. They add arrows for the wind, a cloud, and a house just ahead of the line. Under the house they write the weather there now, in two hours and tomorrow. Then they name the parts on the picture to label, and check their own drawing.
 
 **Say:** "Why is the rain here and not back there?"
 
