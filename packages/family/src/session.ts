@@ -1039,7 +1039,12 @@ export class FamilySession {
 	}
 
 	/** Undoes the last saved change. */
-	undo(): string {
+	undo(seen?: string): string {
+		const newest = this.options.store.recent(1)[0]
+		if (seen !== undefined && newest !== undefined && newest.at !== seen)
+			throw new NotSaved(
+				"Something was changed after this page was opened, so nothing was undone. Look at the newest changes first.",
+			)
 		const last = this.options.store.undo()
 		if (last === null) throw new NotSaved("There is nothing to undo.")
 		const [next] = this.options.store.recent(1)

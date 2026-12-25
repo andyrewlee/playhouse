@@ -63,14 +63,14 @@ export class LoadChanges extends Command.Service<LoadChanges>()("changes/Load", 
 
 /** Takes back the last change, then shows what it put back. */
 export class Undo extends Command.Service<Undo>()("changes/Undo", {
-	args: kidArg,
+	args: { ...kidArg, seen: Schema.String },
 	success: ChangesMessage,
 }) {
-	static readonly layer = this.toLayer(({ kid }) =>
+	static readonly layer = this.toLayer(({ kid, seen }) =>
 		answered(
-			Effect.flatMap(FamilyClient, (client) => client.undo({ params: { kid } })).pipe(
-				Effect.tap(() => showUndone),
-			),
+			Effect.flatMap(FamilyClient, (client) =>
+				client.undo({ params: { kid }, query: { seen } }),
+			).pipe(Effect.tap(() => showUndone)),
 		).pipe(Effect.provide(accountLayer)),
 	)
 }
@@ -173,8 +173,12 @@ export const ChangesPageNoDeps = Html.component({
 		ClickedRetry: ($) => $.set({ ...$.model, failed: null }).run(LoadChanges.make({})),
 		ClickedUndo: ($) => {
 			const { account } = $.reads
-			return account._tag === "SignedIn" && account.device.kid !== null && !$.model.busy
-				? $.set({ ...$.model, busy: true }).run(Undo.make({ kid: account.device.kid }))
+			const seen = $.model.changes?.[0]?.at
+			return account._tag === "SignedIn" &&
+				account.device.kid !== null &&
+				seen !== undefined &&
+				!$.model.busy
+				? $.set({ ...$.model, busy: true }).run(Undo.make({ kid: account.device.kid, seen }))
 				: $.model
 		},
 		ClickedRevert: ($, { id }) => {

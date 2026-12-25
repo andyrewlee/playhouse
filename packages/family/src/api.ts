@@ -260,6 +260,8 @@ export class FamilyGroup extends HttpApiGroup.make("family", { topLevel: true })
 	}),
 	HttpApiEndpoint.post("undo", "/api/kids/:kid/undo", {
 		params: kid,
+		// when the newest change the parent sees was made: another one since is not undone unseen
+		query: { seen: Schema.optional(Schema.String) },
 		success: Schema.Array(Change),
 		error: Refused,
 	}),

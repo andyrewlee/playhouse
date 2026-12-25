@@ -168,9 +168,9 @@ export const familyFetch = (
 						}
 					}),
 				changes: ({ params }) => asking(async () => [...(await changesOf(params.kid))]),
-				undo: ({ params }) =>
+				undo: ({ params, query }) =>
 					asking(async () => {
-						;(await parent().session(params.kid, [], "write")).undo()
+						;(await parent().session(params.kid, [], "write")).undo(query.seen)
 						return [...(await changesOf(params.kid))]
 					}),
 				revert: ({ params, payload }) =>
