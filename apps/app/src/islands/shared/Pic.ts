@@ -361,7 +361,7 @@ export const ModelArt = <M>(
 ) => {
 	const art = modelArt(model, room)
 	return h.svg
-		.class("pic-svg", "pic-model")
+		.class("pic-svg", "pic-model", art.w > art.h * 2 && "pic-wide")
 		.attrs({ viewBox: `0 0 ${art.w} ${art.h}`, role: "img", "aria-label": modelLabel(model) })
 		.children(
 			art.prims.map((prim, i) => ArtPrim(h, prim, i)),

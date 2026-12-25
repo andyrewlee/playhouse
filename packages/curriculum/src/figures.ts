@@ -386,7 +386,7 @@ export function figureLabel(m: Figure): string {
 	const said = (texts: readonly string[] | undefined) => (texts ?? []).filter(Boolean).join(", ")
 	switch (m.kind) {
 		case "scatter":
-			return `a graph of ${m.y.name} against ${m.x.name}, with points at ${m.points.map((p) => `(${p.x}, ${p.y})`).join(", ")}${m.fit ? ", and a line through them" : ""}`
+			return `a graph of ${m.y.name} against ${m.x.name}, with points at ${m.points.map((p) => `(${p.x}, ${p.y})`).join(", ")}${m.fit ? `, and a line from ${m.fit.map((p) => `(${p.x}, ${p.y})`).join(" to ")}` : ""}`
 		case "box-plot":
 			return (m.second ? [m, m.second] : [m])
 				.map(

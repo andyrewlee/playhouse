@@ -628,8 +628,15 @@
 	}
 	@media (max-width: 480px) {
 		.sp-choices .sp-choice:has(> .pic > .pic-model) {
-			width: 40vw;
-			padding: 4px;
+			width: 44vw;
+			padding: 2px;
+		}
+		.sp-choices:has(> .sp-choice > .pic > .pic-model) {
+			gap: 8px;
+		}
+		/* A number line has small numbers under it: one to a row, so 4 and -4 can be told apart. */
+		.sp-choices .sp-choice:has(> .pic > .pic-wide) {
+			width: 84vw;
 		}
 	}
 	@media (max-width: 480px) {
@@ -741,8 +748,8 @@
 		max-height: 34vh;
 	}
 	/* A graph to read above one to work on leaves room for the work, Done and Help. */
-	.sp:has(.sp-model) .sp-look .pic > .pic-model {
-		max-height: 22vh;
+	.sp:has(.sp-model, .sp-bins, .sp-n4, .sp-n5, .sp-n6) .sp-look .pic > .pic-model {
+		max-height: 24vh;
 	}
 	/* The one short line a screen teaches is the biggest thing on it. */
 	.sp .sp-show-one :is(.pic-text, .pic-word) {
@@ -1232,6 +1239,11 @@
 	.sp .sp-choices .sp-choice:has(.pic-text, .pic-word, .pic-glyph) {
 		min-width: clamp(var(--tap), 20vw, 200px);
 		min-height: clamp(var(--tap), 20vw, 200px);
+	}
+	/* Under a graph, or four and more together, words need the width and not the height. */
+	.sp .sp-look ~ * .sp-choice:has(.pic-text, .pic-word),
+	.sp .sp-choices:is(.sp-n4, .sp-n5, .sp-n6) .sp-choice:has(.pic-text, .pic-word) {
+		min-height: var(--tap);
 	}
 	/* A number alone needs the width, not the height: Help and Next stay in sight below it. */
 	.sp .sp-choices .sp-choice:has(.pic-line, > .pic-glyph) {
