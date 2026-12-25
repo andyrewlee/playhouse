@@ -77,80 +77,86 @@
       {"type": "show", "say": "Subtracting an expression means adding its opposite. The minus sign changes the sign of every term inside: minus 3x, and minus negative 4 is plus 4.", "show": [{"text": "(5x + 2) − (3x − 4)"}, {"text": "5x + 2 − 3x + 4"}, {"text": "2x + 6"}]},
       {
         "type": "choose",
-        "say": "Which expression is equivalent to (7y + 1) − (2y + 6)?",
-        "options": [{"text": "5y + 7"}, {"text": "5y − 5"}, {"text": "9y + 7"}],
-        "answer": 1,
-        "hints": [
-          "The minus sign changes the sign of both terms in (2y + 6). What do you get?",
-          "It becomes 7y + 1 − 2y − 6. What is 1 − 6?"
-        ]
-      },
-      {
-        "type": "choose",
         "say": "Which expression is equivalent to (4n − 3) − (n − 8)?",
-        "options": [{"text": "3n + 5"}, {"text": "3n − 11"}, {"text": "5n − 11"}],
-        "answer": 0,
+        "options": [{"text": "3n − 11"}, {"text": "5n − 11"}, {"text": "3n − 5"}, {"text": "3n + 5"}],
+        "answer": 3,
         "hints": [
-          "Subtracting negative 8 is the same as adding what?",
-          "It becomes 4n − 3 − n + 8. Now combine the n terms and the numbers."
+          "How many terms are being taken away?",
+          "What happens when you take away −8? Think of an IOU leaving your pile."
         ]
       },
       {
         "type": "choose",
         "say": "Which expression is equivalent to 2(3x − 1) − 4(x − 2)?",
-        "options": [{"text": "2x − 10"}, {"text": "10x + 6"}, {"text": "2x + 6"}],
+        "options": [{"text": "2x − 10"}, {"text": "10x − 10"}, {"text": "2x + 6"}, {"text": "2x + 1"}],
         "answer": 2,
         "hints": [
-          "Expand each part. 2(3x − 1) is 6x − 2. What is negative 4 times (x − 2)?",
-          "Negative 4 times negative 2 is positive 8. So you have 6x − 2 − 4x + 8."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Which expression is equivalent to (0.5y + 3) − (1.5y − 2)?",
-        "options": [{"text": "−y + 5"}, {"text": "−y + 1"}, {"text": "2y + 1"}],
-        "answer": 0,
-        "hints": [
-          "Change the sign of both terms in (1.5y − 2). You get 0.5y + 3 − 1.5y + 2.",
-          "What is 0.5 minus 1.5? What is 3 + 2?"
+          "What number multiplies the second set of brackets? Is it positive or negative?",
+          "What is that number times −2?"
         ]
       },
       {
         "type": "sort",
-        "say": "Sort these expressions: which ones are equivalent to (3x + 4) − (x − 2)?",
-        "bins": [{"text": "Equivalent to (3x + 4) − (x − 2)"}, {"text": "Not equivalent"}],
+        "say": "Which ones are equivalent to (3x + 4) − (x − 2)?",
+        "bins": [{"text": "Equivalent"}, {"text": "Not equivalent"}],
         "items": [
-          {"text": "2x + 6", "bin": 0},
           {"text": "3x + 4 − x + 2", "bin": 0},
+          {"text": "3x + 4 − x − 2", "bin": 1},
           {"text": "2(x + 3)", "bin": 0},
           {"text": "2x + 2", "bin": 1},
-          {"text": "3x + 4 − x − 2", "bin": 1},
-          {"text": "4x + 2", "bin": 1}
+          {"text": "−(x − 2) + (3x + 4)", "bin": 0},
+          {"text": "(x − 2) − (3x + 4)", "bin": 1}
         ],
         "hints": [
-          "Simplify (3x + 4) − (x − 2) first. Remember to change the sign of both terms in (x − 2).",
-          "It simplifies to 2x + 6. Test each one with x = 1: which ones give 8?"
+          "Which terms change sign when the brackets come off?",
+          "Test with x = 1. What does the first expression give, and which cards match?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Sam writes (6b + 5) − (4b − 3) = 2b + 2. What happened?",
+        "options": [{"text": "Sam took away the 4b but forgot to flip the −3."}, {"text": "Sam added the two expressions."}, {"text": "Nothing. 2b + 2 is right."}, {"text": "Sam should have started with 4b − 3."}],
+        "answer": 0,
+        "hints": [
+          "Try b = 0. What does the left side give? What does Sam's answer give?",
+          "Which of the two terms in the second brackets did Sam handle wrongly?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What do you add to 3x − 7 to get 5x + 2?",
+        "options": [{"text": "2x − 5"}, {"text": "8x − 5"}, {"text": "2x − 9"}, {"text": "2x + 9"}],
+        "answer": 3,
+        "hints": [
+          "How many more x's do you need?",
+          "How far is it from −7 up to 2?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Phone plan A costs 20 + 0.10m dollars for m minutes. Plan B costs 5 + 0.25m. The difference B − A is 0.15m − 15. What does that say about 60 minutes?",
+        "options": [{"text": "Plan B costs $6 more."}, {"text": "Plan B costs $6 less."}, {"text": "Plan B costs $9 more."}, {"text": "The plans cost the same."}],
+        "answer": 1,
+        "hints": [
+          "Put 60 in for m. Is the difference above or below 0?",
+          "If B − A comes out negative, which plan is cheaper?"
         ]
       },
       {
         "type": "order",
-        "say": "Put the steps for simplifying 3(2a + 1) − (a − 5) in order, from the first line to the last.",
+        "say": "Put the lines for simplifying 5(x − 1) − 2(x − 3) in order, from first to last.",
         "items": [
-          {"text": "3(2a + 1) − (a − 5)"},
-          {"text": "6a + 3 − a + 5"},
-          {"text": "6a − a + 3 + 5"},
-          {"text": "5a + 8"}
+          {"text": "5(x − 1) − 2(x − 3)"},
+          {"text": "5x − 5 − 2x + 6"},
+          {"text": "5x − 2x − 5 + 6"},
+          {"text": "3x + 1"}
         ],
         "hints": [
-          "The first line is the problem. What do you do next to get rid of both sets of parentheses?",
-          "After expanding, move the like terms next to each other, then combine them."
+          "Which line still has all its brackets?",
+          "What do you do to the like terms before you can combine them?"
         ]
       },
-      {
-        "type": "done",
-        "say": "You subtracted whole expressions by adding the opposite, and changed the sign of every term inside.",
-        "offscreen": "Make up a subtraction like (6x + 1) − (2x − 3) for someone at home. Simplify it in two ways, with algebra and by testing x = 2, and see if the answers agree."
-      }
+      {"type": "done", "say": "You subtracted whole expressions by adding the opposite, and changed the sign of every term inside.", "offscreen": "Make up a subtraction like (6x + 1) − (2x − 3) for someone at home. Simplify it in two ways, with algebra and by testing x = 2, and see if the answers agree."}
     ]
   }
 }

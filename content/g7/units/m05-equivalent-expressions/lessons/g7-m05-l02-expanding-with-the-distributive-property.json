@@ -79,76 +79,88 @@
       {"type": "show", "say": "Negative 3 multiplies every term inside. Negative 3 times 2x is negative 6x, and negative 3 times negative 5 is positive 15.", "show": [{"text": "−3(2x − 5)"}, {"text": "(−3)(2x) + (−3)(−5)"}, {"text": "−6x + 15"}]},
       {
         "type": "choose",
-        "say": "Which expression is equivalent to −4(x + 6)?",
-        "options": [{"text": "−4x + 6"}, {"text": "−4x + 24"}, {"text": "−4x − 24"}],
-        "answer": 2,
+        "say": "Which expression is equivalent to −5(3 − 2n)?",
+        "options": [{"text": "−15 − 10n"}, {"text": "−15 − 2n"}, {"text": "15 − 10n"}, {"text": "−15 + 10n"}],
+        "answer": 3,
         "hints": [
-          "Negative 4 multiplies both terms inside. What is negative 4 times 6?",
-          "A negative times a positive is negative, so negative 4 times 6 is negative 24."
+          "How many terms inside get multiplied by −5?",
+          "What sign do you get when −5 multiplies −2n?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which expression is equivalent to (1/2)(6y + 10)?",
-        "options": [{"text": "3y + 5"}, {"text": "3y + 10"}, {"text": "12y + 20"}],
-        "answer": 0,
-        "hints": [
-          "Multiplying by 1/2 is the same as taking half. What is half of 6y?",
-          "Now take half of the 10 too."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Which expression is equivalent to −(x − 7)?",
-        "options": [{"text": "−x − 7"}, {"text": "−x + 7"}, {"text": "x − 7"}],
+        "say": "Which expression is equivalent to (2/5)(10p − 15)?",
+        "options": [{"text": "4p − 15"}, {"text": "4p − 6"}, {"text": "4p + 6"}, {"text": "2p − 3"}],
         "answer": 1,
         "hints": [
-          "The minus sign in front means negative 1 times everything inside. What is negative 1 times x?",
-          "What is negative 1 times negative 7?"
+          "What is one fifth of 10? So what is two fifths?",
+          "Does the 15 get shared too? What is two fifths of it?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which expression is equivalent to 0.4(5n − 10)?",
-        "options": [{"text": "2n − 4"}, {"text": "2n − 10"}, {"text": "20n − 40"}],
+        "say": "Which expression is equivalent to 10 − 3(x + 2)?",
+        "options": [{"text": "−3x + 4"}, {"text": "7x + 14"}, {"text": "−3x + 16"}, {"text": "−3x + 12"}],
         "answer": 0,
         "hints": [
-          "Multiply 0.4 by 5n first. What is 0.4 times 5?",
-          "Now multiply 0.4 by 10. Four tenths of 10 is how much?"
+          "What has to happen first: 10 − 3, or the multiplying?",
+          "Which number multiplies x + 2, with its sign? What does it do to the 2?"
         ]
       },
       {
         "type": "sort",
-        "say": "Sort these expressions: which ones are equivalent to −2(3 − x)?",
-        "bins": [{"text": "Equivalent to −2(3 − x)"}, {"text": "Not equivalent"}],
+        "say": "Which ones are equivalent to −2(3 − x)?",
+        "bins": [{"text": "Equivalent"}, {"text": "Not equivalent"}],
         "items": [
-          {"text": "−6 + 2x", "bin": 0},
           {"text": "2x − 6", "bin": 0},
-          {"text": "2(x − 3)", "bin": 0},
           {"text": "−6 − 2x", "bin": 1},
-          {"text": "−6 + x", "bin": 1},
-          {"text": "2x + 6", "bin": 1}
+          {"text": "2(x − 3)", "bin": 0},
+          {"text": "−2x + 6", "bin": 1},
+          {"text": "−(6 − 2x)", "bin": 0},
+          {"text": "−6 − x", "bin": 1}
         ],
         "hints": [
-          "Expand −2(3 − x) first. What is negative 2 times 3? What is negative 2 times negative x?",
-          "−2(3 − x) is −6 + 2x. Test each one with x = 1: which ones give negative 4, like −2(3 − 1)?"
+          "Expand −2(3 − x). What sign does the x term have?",
+          "Test with x = 1. What does −2(3 − x) give, and which cards match?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Match each expression with its expanded form.",
+        "items": [
+          {"text": "−0.5(2x − 1)"},
+          {"text": "0.5(−2x − 1)"},
+          {"text": "−(x − 1)"},
+          {"text": "0.5(2x + 1)"}
+        ],
+        "spots": [{"text": "−x + 0.5"}, {"text": "x + 0.5"}, {"text": "−x − 0.5"}, {"text": "−x + 1"}],
+        "answer": [0, 2, 3, 1],
+        "hints": [
+          "What number multiplies each set of brackets? Say its sign out loud.",
+          "For each one, what happens to the last number: does its sign flip or stay?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which expression is equivalent to 5 + 2(x − 4)?",
-        "options": [{"text": "7x − 28"}, {"text": "2x + 1"}, {"text": "2x − 3"}],
+        "say": "Which two numbers fill the blanks? ___(x + ___) = −2x + 10",
+        "options": [{"text": "−2 and 5"}, {"text": "2 and −5"}, {"text": "−2 and −5"}, {"text": "−2 and 12"}],
         "answer": 2,
         "hints": [
-          "Multiplication comes before addition, so expand 2(x − 4) first. What do you get?",
-          "2(x − 4) is 2x − 8. Now combine 5 and negative 8."
+          "What must multiply x to give −2x?",
+          "Now that number times what gives positive 10?"
         ]
       },
       {
-        "type": "done",
-        "say": "You expanded expressions with negative, fraction and decimal factors and kept every sign right.",
-        "offscreen": "Write a price story with the distributive property: 4 friends each pay for a $12 ticket minus a $2.50 coupon. Find 4(12 − 2.5) two ways, all at once and by expanding."
-      }
+        "type": "choose",
+        "say": "A cart would cost 8m − 6 dollars: 8 notebooks at m dollars each, minus a $6 coupon. Everything is half price. What is the new total?",
+        "options": [{"text": "4m − 6"}, {"text": "4m − 3"}, {"text": "8m − 3"}, {"text": "16m − 12"}],
+        "answer": 1,
+        "hints": [
+          "Which parts of the total are cut in half?",
+          "Try m = 2. What is the total before the sale, and what is half of it?"
+        ]
+      },
+      {"type": "done", "say": "You expanded expressions with negative, fraction and decimal factors and kept every sign right.", "offscreen": "Write a price story with the distributive property: 4 friends each pay for a $12 ticket minus a $2.50 coupon. Find 4(12 − 2.5) two ways, all at once and by expanding."}
     ]
   }
 }

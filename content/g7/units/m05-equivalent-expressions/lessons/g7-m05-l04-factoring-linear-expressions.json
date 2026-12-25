@@ -78,76 +78,82 @@
       {"type": "show", "say": "Factoring runs the distributive property backward. 6 goes into 12x and into 18, so pull the 6 out in front.", "show": [{"text": "12x + 18"}, {"text": "6 × 2x + 6 × 3"}, {"text": "6(2x + 3)"}]},
       {
         "type": "choose",
-        "say": "Factor 15n − 20 using the greatest common factor. Which is right?",
-        "options": [{"text": "5(3n − 20)"}, {"text": "3(5n − 4)"}, {"text": "5(3n − 4)"}],
-        "answer": 2,
-        "hints": [
-          "Expand each choice. Which one gives back 15n − 20?",
-          "5 goes into 15 and 20. What times 5 gives 20?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Factor out negative 4. Which is equivalent to −4x − 8?",
-        "options": [{"text": "−4(x + 2)"}, {"text": "−4(x − 2)"}, {"text": "4(x − 2)"}],
+        "say": "Which one factors 24x − 16 with the greatest common factor?",
+        "options": [{"text": "8(3x − 2)"}, {"text": "2(12x − 8)"}, {"text": "4(6x − 4)"}, {"text": "8(3x − 16)"}],
         "answer": 0,
         "hints": [
-          "Negative 4 times what gives negative 8?",
-          "Negative 4 times positive 2 is negative 8. Check by expanding your choice."
+          "Expand each one. Which ones really give 24x − 16?",
+          "Of those, in which one can nothing more be pulled out of the brackets?"
         ]
       },
       {
         "type": "choose",
-        "say": "Factor out one half. Which is equivalent to (1/2)x + 3?",
-        "options": [{"text": "(1/2)(x + 3)"}, {"text": "(1/2)(x + 6)"}, {"text": "(1/2)(2x + 6)"}],
-        "answer": 1,
+        "say": "Factor −5 out of −10k + 25. What do you get?",
+        "options": [{"text": "−5(2k + 5)"}, {"text": "5(2k − 5)"}, {"text": "−5(2k − 5)"}, {"text": "−5(2k + 25)"}],
+        "answer": 2,
         "hints": [
-          "One half times what gives 3?",
-          "Half of 6 is 3. Expand each choice to check which one gives (1/2)x + 3."
+          "−5 times what gives −10k?",
+          "−5 times what gives positive 25? What sign must it have?"
         ]
       },
       {
         "type": "choose",
-        "say": "Factor out 0.3. Which is equivalent to 0.3n − 1.2?",
-        "options": [{"text": "0.3(n − 0.4)"}, {"text": "0.3(n − 4)"}, {"text": "0.3(n − 1.2)"}],
+        "say": "Factor one fourth out of (1/4)x + 2. What do you get?",
+        "options": [{"text": "(1/4)(x + 2)"}, {"text": "(1/4)(x + 8)"}, {"text": "(1/4)(x + 1/2)"}, {"text": "(1/4)(4x + 8)"}],
         "answer": 1,
         "hints": [
-          "0.3 times what gives 1.2?",
-          "Think of 3 tenths times 4: that's 12 tenths, or 1.2."
+          "One fourth of what number is 2?",
+          "Expand your choice. Do both terms come back?"
         ]
       },
       {
         "type": "sort",
-        "say": "Sort these expressions: which ones are equivalent to 8x − 12?",
-        "bins": [{"text": "Equivalent to 8x − 12"}, {"text": "Not equivalent"}],
+        "say": "Which ones are equivalent to 8x − 12?",
+        "bins": [{"text": "Equivalent"}, {"text": "Not equivalent"}],
         "items": [
           {"text": "4(2x − 3)", "bin": 0},
-          {"text": "2(4x − 6)", "bin": 0},
-          {"text": "−4(3 − 2x)", "bin": 0},
           {"text": "4(2x − 12)", "bin": 1},
-          {"text": "8(x − 12)", "bin": 1},
-          {"text": "−4(2x − 3)", "bin": 1}
+          {"text": "−4(3 − 2x)", "bin": 0},
+          {"text": "−4(2x − 3)", "bin": 1},
+          {"text": "0.5(16x − 24)", "bin": 0},
+          {"text": "8(x − 12)", "bin": 1}
         ],
         "hints": [
-          "Expand each one. Does it give back 8x and negative 12?",
-          "Watch the signs: negative 4 times negative 2x is positive 8x, but negative 4 times positive 2x is negative 8x."
+          "Does the outside number multiply both terms inside?",
+          "What happens to each sign when the outside number is negative?"
         ]
       },
       {
         "type": "choose",
-        "say": "A square has a perimeter of 4x + 12. Written as 4(x + 3), what does x + 3 tell you?",
-        "options": [{"text": "The square has x + 3 sides."}, {"text": "The whole perimeter is x + 3."}, {"text": "Each side is x + 3 long."}],
-        "answer": 2,
+        "say": "Which one is equivalent to 0.3n − 1.2?",
+        "options": [{"text": "0.3(n − 0.4)"}, {"text": "0.3(n − 0.9)"}, {"text": "0.3(n − 1.2)"}, {"text": "0.3(n − 4)"}],
+        "answer": 3,
         "hints": [
-          "A square has 4 equal sides. What does the 4 in 4(x + 3) stand for?",
-          "The perimeter is 4 sides, each the same length. So what is the length of one side?"
+          "3 tenths times how many makes 12 tenths?",
+          "Try n = 4 in the first expression. Which choice gives the same value?"
         ]
       },
       {
-        "type": "done",
-        "say": "You factored expressions with whole number, negative, fraction and decimal factors, and read what the factored form means.",
-        "offscreen": "Find a price that is the same for several people, like 3 movie tickets plus a $2 fee for each. Write the total in expanded form and in factored form, and say what each form shows."
-      }
+        "type": "choose",
+        "say": "A garden is a hexagon with 6 equal sides. The fence around it is 6x + 30 feet long. How long is one side?",
+        "options": [{"text": "x + 30 feet"}, {"text": "6x + 5 feet"}, {"text": "x + 5 feet"}, {"text": "x + 24 feet"}],
+        "answer": 2,
+        "hints": [
+          "What number can you pull out of both terms?",
+          "What does that number count? So what do the brackets show?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which story fits the total 5(m − 2)?",
+        "options": [{"text": "5 friends each buy a meal for m dollars and each use a $2 coupon."}, {"text": "5 friends buy meals at m dollars each and share one $2 coupon."}, {"text": "5 friends buy meals at m dollars each and leave a $2 tip each."}, {"text": "One person buys a meal for m dollars and has five $2 coupons."}],
+        "answer": 0,
+        "hints": [
+          "What does the 5 multiply: only m, or everything in the brackets?",
+          "How much is taken off in all? Which story takes that much off?"
+        ]
+      },
+      {"type": "done", "say": "You factored expressions with whole number, negative, fraction and decimal factors, and read what the factored form means.", "offscreen": "Find a price that is the same for several people, like 3 movie tickets plus a $2 fee for each. Write the total in expanded form and in factored form, and say what each form shows."}
     ]
   }
 }

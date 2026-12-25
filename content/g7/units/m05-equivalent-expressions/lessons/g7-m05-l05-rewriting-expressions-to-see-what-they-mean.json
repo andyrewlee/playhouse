@@ -79,76 +79,86 @@
       {"type": "show", "say": "Adding 5 percent of a to a is the same as multiplying a by 1.05. Both forms mean increase by 5 percent.", "show": [{"text": "a + 0.05a"}, {"text": "1a + 0.05a"}, {"text": "1.05a"}]},
       {
         "type": "choose",
-        "say": "A price p goes up 8%. Which expression shows the new price in one step?",
-        "options": [{"text": "p + 0.08"}, {"text": "0.08p"}, {"text": "1.08p"}],
-        "answer": 2,
+        "say": "For the same price p, which one is the lowest price?",
+        "options": [{"text": "0.95p"}, {"text": "p − 0.05p"}, {"text": "0.92p"}, {"text": "p − 0.1p"}],
+        "answer": 3,
         "hints": [
-          "The new price is the old price plus 8% of it: p + 0.08p. How many p's is that?",
-          "1p plus 0.08p is 1.08p."
+          "How many p's are left in each one? Write each as a single term.",
+          "Which one leaves the smallest part of p?"
         ]
       },
       {
         "type": "choose",
-        "say": "A jacket costs j dollars and is 30% off. Which expression is the sale price?",
-        "options": [{"text": "0.3j"}, {"text": "0.7j"}, {"text": "j − 30"}],
+        "say": "A price p is cut by 20%. Then the new price is cut by 10%. Which expression is the final price?",
+        "options": [{"text": "0.7p"}, {"text": "0.72p"}, {"text": "0.3p"}, {"text": "0.02p"}],
         "answer": 1,
         "hints": [
-          "If you take off 30% of the price, what percent of the price do you still pay?",
-          "You pay 70% of the price. What decimal is 70%?"
+          "What part of p is left after the first cut?",
+          "The second cut is taken from what: p, or what was left?"
         ]
       },
       {
         "type": "choose",
-        "say": "A sale price is written 0.75x, where x is the original price. What does 0.75x tell you?",
-        "options": [{"text": "The price is 25% off."}, {"text": "The price is 75% off."}, {"text": "The price is 75 dollars off."}],
+        "say": "A sale price is 0.65x, where x is the old price. What does that tell a shopper?",
+        "options": [{"text": "The price is 35% off."}, {"text": "The price is 65% off."}, {"text": "The price is $65 off."}, {"text": "The price went up by 65%."}],
         "answer": 0,
         "hints": [
-          "0.75x means you pay 75% of the price. How much of the price was taken off?",
-          "100% minus 75% is how much?"
+          "If x is $100, what do you pay?",
+          "Is 0.65x the part you pay or the part you save?"
         ]
       },
       {
         "type": "sort",
-        "say": "Sort these expressions: which ones show a 10% increase on n?",
-        "bins": [{"text": "A 10% increase on n"}, {"text": "Not a 10% increase"}],
+        "say": "Which ones show a 10% increase on n?",
+        "bins": [{"text": "A 10% increase"}, {"text": "Something else"}],
         "items": [
           {"text": "1.1n", "bin": 0},
+          {"text": "n + 0.1", "bin": 1},
           {"text": "n + 0.1n", "bin": 0},
-          {"text": "(11/10)n", "bin": 0},
           {"text": "n + 10", "bin": 1},
-          {"text": "0.1n", "bin": 1},
-          {"text": "0.9n", "bin": 1}
+          {"text": "(11/10)n", "bin": 0},
+          {"text": "0.1n", "bin": 1}
         ],
         "hints": [
-          "A 10% increase is n plus 10% of n. Write that, then combine it into one term.",
-          "n + 0.1n is 1.1n, and 1.1 is the same as 11/10. Test with n = 100: which ones give 110?"
+          "Try n = 200. What should a 10% increase give?",
+          "Which cards match? A good test value isn't 1 or 100. Why not?"
         ]
       },
       {
         "type": "choose",
-        "say": "Three numbers in a row add up to n + (n + 1) + (n + 2), which is 3n + 3, or 3(n + 1). What does 3(n + 1) tell you?",
-        "options": [{"text": "The sum is 3 more than the first number."}, {"text": "The sum is 3 times the middle number."}, {"text": "The sum is always 3."}],
+        "say": "Five numbers in a row add up to n + (n + 1) + (n + 2) + (n + 3) + (n + 4). What is always true about the sum?",
+        "options": [{"text": "It is 5 times the first number."}, {"text": "It is 10 more than the last number."}, {"text": "It is 5 times the middle number."}, {"text": "It is always an even number."}],
+        "answer": 2,
+        "hints": [
+          "Combine the like terms. What can you pull out of both?",
+          "Which of the five numbers is inside the brackets now?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What could 1.08(0.8p) stand for?",
+        "options": [{"text": "8% off, then 20% off again"}, {"text": "20% off, then 8% sales tax"}, {"text": "80% off, then 8% sales tax"}, {"text": "An 88% increase"}],
         "answer": 1,
         "hints": [
-          "Which of the three numbers is n + 1: the first, the middle or the last?",
-          "Try 4, 5 and 6. The sum is 15. What is 3 times the middle number?"
+          "Work from the inside. What does 0.8 do to a price?",
+          "What does multiplying by a number a little more than 1 do?"
         ]
       },
       {
-        "type": "choose",
-        "say": "A rectangle is L long and W wide. Which way of writing its perimeter says: add one length and one width, then double the total?",
-        "options": [{"text": "2(L + W)"}, {"text": "2L + 2W"}, {"text": "L + W + 2"}],
-        "answer": 0,
+        "type": "order",
+        "say": "For any price p, put these in order from least to greatest.",
+        "items": [
+          {"text": "0.7p"},
+          {"text": "p − 0.25p"},
+          {"text": "0.9(1.1p)"},
+          {"text": "p + 0.05p"}
+        ],
         "hints": [
-          "Which form adds L and W first, and then multiplies?",
-          "In 2(L + W), the parentheses group one length and one width, and the 2 doubles that sum."
+          "Write each one as a single number times p.",
+          "For the one with two changes, is it exactly p again? Try p = 100."
         ]
       },
-      {
-        "type": "done",
-        "say": "You rewrote expressions and explained what each form tells you about prices, populations, perimeters and numbers in a row.",
-        "offscreen": "Find a sale sign in a store or a flyer. Write the sale price in two ways, like p − 0.25p and 0.75p, and tell someone at home what each form means."
-      }
+      {"type": "done", "say": "You rewrote expressions and explained what each form tells you about prices, perimeters and numbers in a row.", "offscreen": "Find a sale sign in a store or a flyer. Write the sale price in two ways, like p − 0.25p and 0.75p, and tell someone at home what each form means."}
     ]
   }
 }
