@@ -26,7 +26,8 @@ This check covers: **K.CC.C.6** (Identify whether the number of objects in one g
 - ☐ 20 counters in two colors (printable `k3-pr-counters`)
 - ☐ Number cards 1 to 10 (printable `k3-pr-number-cards-0-20`)
 - ☐ Number path game (1 to 10) (printable `k3-pr-number-path-game`)
-- ☐ Toy cars and small people (or any two kinds of toys)
+- ☐ 7 toy cars and 4 small people (or any two kinds of toys)
+- ☐ A cup, and a button or tiny toy for a pawn
 - ☐ A stuffed animal 'opponent'
 
 ## Unit check: The script

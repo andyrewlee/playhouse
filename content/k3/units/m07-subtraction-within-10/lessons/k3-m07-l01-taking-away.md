@@ -120,7 +120,7 @@ The row of 8 toys is the computer's list. Say "Delete 2." Your child moves 2 int
 | If your child... | Try this |
 |---|---|
 | Counts the ones that went away ("3") instead of the ones left. | Cover the away bowl with a napkin and point to the carton: "Those are gone. How many are left here?" |
-| Puts more eggs in when your child hears a take-away story, because adding is what they have been doing. | Retell with action words: "I USED 2 eggs. Are there more eggs in the carton now, or fewer?" Let your child do the lifting out. |
+| Puts more eggs in when they hear a take-away story, because adding is what they have been doing. | Retell with action words: "I USED 2 eggs. Are there more eggs in the carton now, or fewer?" Let your child do the lifting out. |
 | Thinks taking away 0 leaves 0. | Fill the carton with 6, hold out an empty hand: "I took away nothing. Count the carton." |
 
 ## Check for understanding

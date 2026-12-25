@@ -113,7 +113,7 @@ Reread the sled part, where they go down again and again. Draw a circle arrow an
 | If your child... | Try this |
 |---|---|
 | Tells a list of the whole day ("I went to the park and I went home and I ate dinner and...") with no one moment. | Hold up one finger: "Pick the best part. Let's put just that part on your hand." Then tell first, next and last inside that one part. |
-| Tells parts in the order your child remembers them, not the order they happened ("Last we had cocoa. First I got dressed."). | Put an object or a sketch down for each part and have your child slide them into a line: "Which one happened first? Put it here." Moving real things makes the order visible. |
+| Tells parts in the order they remember them, not the order they happened ("Last we had cocoa. First I got dressed."). | Put an object or a sketch down for each part and have your child slide them into a line: "Which one happened first? Put it here." Moving real things makes the order visible. |
 | Makes up a pretend story with dragons. | "I love it! Let's save it on a sticky note for later. Today's story really happened to you." |
 | Ends with "the end" and no feeling. | Touch your child's palm and wait. If nothing comes, offer two: "Proud or surprised?" |
 

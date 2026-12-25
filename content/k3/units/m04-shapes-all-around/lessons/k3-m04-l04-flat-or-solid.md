@@ -119,7 +119,7 @@ Show your child the can and ask what flat shape each layer would be. They play p
 
 | If your child... | Try this |
 |---|---|
-| Calls a paper shape card or a picture of a ball 'solid' because your child can pick the paper up. | Hold the real ball beside the picture. 'This ball is solid. This is a drawing of a ball on flat paper. Can the ball go in the mailbox? Can the drawing?' |
+| Calls a paper shape card or a picture of a ball 'solid' because they can pick the paper up. | Hold the real ball beside the picture. 'This ball is solid. This is a drawing of a ball on flat paper. Can the ball go in the mailbox? Can the drawing?' |
 | Calls a box 'flat' when it lies down and 'solid' when it stands up. | 'Flat' in everyday talk means lying down. Try the box in the mailbox both ways: 'Lying down or standing up, does it fit? Then it's solid either way.' |
 | Uses flat names for solids, such as calling a ball a 'circle' or a block a 'square'. | Agree with what your child sees, then add the idea of a face: 'The block has squares on it. Its faces are squares. The whole block is solid.' The solid names come next lesson. |
 | Posts a coin or a cracker and says it must be flat. | 'Very thin things can sneak through. Can you hold the coin's edge? It's a tiny solid. A circle drawn on paper is truly flat.' Don't push hard; it is a stretch idea. |

@@ -126,7 +126,7 @@ Read the lines to your child once, pointing. Then they are the search tool: they
 
 | If your child... | Try this |
 |---|---|
-| Taps once per clap, so "puppy" or "cupcake" takes two taps and your child runs ahead. | Point to the word: "This is one word: puppy. Two claps, one tap." Practice one tricky word in a short sentence. |
+| Taps once per clap, so "puppy" or "cupcake" takes two taps and they run ahead. | Point to the word: "This is one word: puppy. Two claps, one tap." Practice one tricky word in a short sentence. |
 | Skips the little words, tapping 3 times for "I see a cat." | Circle each word, even a. "Every group of letters is a word, even a tiny one." |
 | Slides a finger along without landing on each word. | Your child's finger is a frog: it hops from word to word and lands once on each. |
 | Thinks a big thing has a long word, so bear must be longer than caterpillar. | Write both. "A bear is big, but bear is a short word. Long words have lots of sounds." |

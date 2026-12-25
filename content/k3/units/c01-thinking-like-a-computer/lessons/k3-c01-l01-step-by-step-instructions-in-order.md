@@ -106,7 +106,7 @@ On day 2, play Robot, Fetch! (below) for a few rounds. Then do the worksheet. In
 |---|---|
 | Gives a step that is too big, such as 'make the sandwich'. | Freeze as the robot: "That is too big for me. What is the first small thing my hands do?" Hold up one finger for one small step. |
 | Points or says 'that' and 'over there' instead of naming things. | Close your robot eyes: "My eyes are off. Tell me with words." Offer two words to pick from: "on the plate, or in the bag?" |
-| Skips a step your child does without noticing, like opening the jar. | Do the next step exactly as said so the gap shows: tap the closed jar on the bread. Ask "What did we skip?" and make a new card for it. |
+| Skips a step they do without noticing, like opening the jar. | Do the next step exactly as said so the gap shows: tap the closed jar on the bread. Ask "What did we skip?" and make a new card for it. |
 | Lines the cards up in the order they were dealt. | Have your child act out each card with the real bread first, then lay the cards in the order they acted them. |
 
 ## Check for understanding

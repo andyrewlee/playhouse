@@ -127,7 +127,7 @@ Build "I see the man." You are a reading machine that knows only letter sounds, 
 
 | If your child... | Try this |
 |---|---|
-| Reads the as a, or a as the, because your child knows a "little word" goes there. | Put the two cards side by side: "This one has three letters, t, h, e. This one is just one letter." Your child taps each letter before they read. |
+| Reads the as a, or a as the, because they know a "little word" goes there. | Put the two cards side by side: "This one has three letters, t, h, e. This one is just one letter." Your child taps each letter before they read. |
 | Sounds out see as /s/ /e/ /e/ and gets stuck. | Point to the heart: "The heart part is tricky. Those two e's say /ē/." Your child reads it again with their finger on the heart. |
 | Reads them fast on cards but stalls in a sentence. | Build sentences from the same cards, so the word looks the same in both places, then move to a written strip. |
 

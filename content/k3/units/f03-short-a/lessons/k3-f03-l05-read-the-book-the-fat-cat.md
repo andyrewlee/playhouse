@@ -127,7 +127,7 @@ Ask who made the book: someone wrote the words and made up Pat and Nat, and your
 | If your child... | Try this |
 |---|---|
 | Makes up the story from memory or from what makes sense (reads rat as "mouse"). | Point to every letter: "Sound and slide. Does it say mouse?" Keep the picture boxes blank until after your child reads a page. |
-| Says more words than are on the page, so your child's finger and voice drift apart. | Your child taps each word with their finger before they say it. If they don't match, they go back to the start of the sentence. |
+| Says more words than are on the page, so their finger and voice drift apart. | Your child taps each word with their finger before they say it. If they don't match, they go back to the start of the sentence. |
 | Reads every word right but can't say what happened. | Stop after every two pages: "What just happened?" On the reread, ask again. Meaning comes easier as decoding gets smoother. |
 
 ## Check for understanding

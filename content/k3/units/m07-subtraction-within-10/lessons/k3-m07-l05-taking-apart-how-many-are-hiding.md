@@ -118,7 +118,7 @@ Your child is the robot. Count 9 toys and write 9 on a sticky note: the robot's 
 
 | If your child... | Try this |
 |---|---|
-| Says the number your child can see as the hidden part. | Put up fingers for the whole and fold down the part your child sees: "7 in all, 4 out. How many fingers are still up?" |
+| Says the number they can see as the hidden part. | Put up fingers for the whole and fold down the part your child sees: "7 in all, 4 out. How many fingers are still up?" |
 | Thinks there's only one right way to split the crayons. | Lay two splits side by side and count both: "Both make 8. The story didn't say how many are in the box." |
 | Thinks 8 - 5 = 3 can't fit, because no crayons left the table. | Cover the 5 in the box with your hand: "If we don't count these, how many are left to see?" |
 

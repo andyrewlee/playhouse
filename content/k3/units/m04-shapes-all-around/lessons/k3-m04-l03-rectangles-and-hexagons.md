@@ -119,7 +119,7 @@ Your child is a robot whose only sensor is the card's corner. For each shape the
 |---|---|
 | Calls any 4-sided shape a rectangle, including a trapezoid or a slanted rhombus. | Hand your child the index card: 'A rectangle needs 4 square corners. Does the card fit every one? No? Then it is not a rectangle.' |
 | Says a tall or tipped rectangle isn't one because 'rectangles lie down'. | Stand a book up, then lay it down. 'Did the book change? Same sides, same corners. Still a rectangle.' |
-| Miscounts the hexagon by going past where your child started. | Put a dot on the first side. 'Start at the dot, go all the way around, and stop when you get back to the dot.' |
+| Miscounts the hexagon by going past where they started. | Put a dot on the first side. 'Start at the dot, go all the way around, and stop when you get back to the dot.' |
 | Says a square can't be a rectangle because it has its own name. | Test the square with the card in front of your child: 4 straight sides, 4 square corners. 'It passes every rectangle test. It's a rectangle with matching sides, so it gets a special name too.' |
 
 ## Check for understanding

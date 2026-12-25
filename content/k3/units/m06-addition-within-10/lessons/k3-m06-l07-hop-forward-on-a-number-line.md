@@ -119,9 +119,9 @@ Write a little program: "Start on 5. Repeat 3 times: hop 1." Your child predicts
 
 | If your child... | Try this |
 |---|---|
-| Counts the start number as the first hop (for 5 + 3 your child says "5, 6, 7" and lands on 7). | Stand on 5: "Did you hop yet? No, you're standing still." Your child puts a finger up only when their feet leave the floor. |
+| Counts the start number as the first hop (for 5 + 3 they say "5, 6, 7" and land on 7). | Stand on 5: "Did you hop yet? No, you're standing still." Your child puts a finger up only when their feet leave the floor. |
 | Walks back to 0 and starts every problem from the beginning of the line. | Hide the first group under a cup: "5 bunnies are under here. We know there are 5. Stand on 5." |
-| Loses track of how many hops your child has made and keeps going. | Hold up the hop fingers before your child starts, then fold one down each hop. They stop when all are folded. |
+| Loses track of how many hops they have made and keeps going. | Hold up the hop fingers before your child starts, then fold one down each hop. They stop when all are folded. |
 
 ## Check for understanding
 

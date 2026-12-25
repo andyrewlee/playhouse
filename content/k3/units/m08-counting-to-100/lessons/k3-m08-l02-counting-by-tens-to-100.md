@@ -119,7 +119,7 @@ Tell your child the code: one long line means one full cup of 10. Draw 4 lines, 
 | If your child... | Try this |
 |---|---|
 | Says "eighty, ninety, tenty". | Your child is following the pattern one step too far. Show ten cups: "Ten tens has its own special name: one hundred." Practice just 80, 90, 100 a few times. |
-| Says thirteen when your child means thirty. | The words sound alike. Exaggerate the endings: thir-TEEN is a small number (one ten and 3), THIR-ty is three whole cups. Put 3 cups beside 13 loose pieces so your child sees the difference. |
+| Says thirteen when they mean thirty. | The words sound alike. Exaggerate the endings: thir-TEEN is a small number (one ten and 3), THIR-ty is three whole cups. Put 3 cups beside 13 loose pieces so your child sees the difference. |
 | Counts the cups by ones (1, 2, 3) instead of by tens. | Your child is counting cups, not pasta. Ask "How many pieces are in one cup?" then "So every cup we touch, we jump ahead ten." Count the first two together by tens. |
 
 ## Check for understanding

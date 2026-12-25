@@ -114,7 +114,7 @@ You are a robot with one rule: "For more than one, add a little /s/." Test it to
 |---|---|
 | Adds only /s/ to words that need -es ("two foxs", "two dishs"). | Tap the beats with your child's hand under yours: "fox-es." Ask "Does fox already hiss at the end? Then it gets the extra beat." |
 | Leaves the ending off ("two cat", "three book"). | Line up the real things and touch each one: "Two cat... something's missing. Two cat-S!" Your child repeats while touching them. |
-| Hears the number word but ignores the ending, so "I see ducks" means one duck to your child. | Play the behind-my-back hook with no number at all: "I'm holding blocks." Your child has to use the ending alone. |
+| Hears the number word but ignores the ending, so "I see ducks" means one duck to them. | Play the behind-my-back hook with no number at all: "I'm holding blocks." Your child has to use the ending alone. |
 | Adds -s to words that change ("mouses", "foots"). | Praise the rule-using, then say "That word likes to be different. One mouse, two mice." Just model it; these are not today's goal. |
 
 ## Check for understanding

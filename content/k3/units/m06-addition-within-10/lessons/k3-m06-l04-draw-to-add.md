@@ -115,9 +115,9 @@ You play a reading machine that can only read circles and colors. Tell a story: 
 
 | If your child... | Try this |
 |---|---|
-| Draws beautiful bees and loses track of how many your child has drawn. | Bring back the forever bee joke and agree on a rule: math drawings are circles, lines or dots only. |
+| Draws beautiful bees and loses track of how many they have drawn. | Bring back the forever bee joke and agree on a rule: math drawings are circles, lines or dots only. |
 | Scatters circles all over the page, then counts some twice. | Draw in a straight row, left to right, with a gap between groups. Tap each circle once as your child counts. |
-| Draws only the second group, because that's the last number your child heard, and answers with it. | Ask your child to point to the circles for the bees that were already there. "Where are the 6 birds on the wire? Draw them first." |
+| Draws only the second group, because that's the last number they heard, and answers with it. | Ask your child to point to the circles for the bees that were already there. "Where are the 6 birds on the wire? Draw them first." |
 
 ## Check for understanding
 

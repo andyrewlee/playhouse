@@ -127,7 +127,7 @@ Write a start word and a goal word, such as cat and map. Before your child touch
 
 | If your child... | Try this |
 |---|---|
-| Leaves out the vowel (builds ct for cat) because your child hears the loud first and last sounds best. | Keep the red a sitting in the middle box before your child starts. Stretch the middle: "c-aaaa-t. What's in the middle?" |
+| Leaves out the vowel (builds ct for cat) because they hear the loud first and last sounds best. | Keep the red a sitting in the middle box before your child starts. Stretch the middle: "c-aaaa-t. What's in the middle?" |
 | Puts the right letters in the wrong order (builds tac). | Build only inside the sound boxes, first sound in the left box. Then your child reads it back exactly as built, so they hear "tac" themselves. |
 | Rebuilds the whole word for every train car, or always changes the first letter. | Say both words and ask "Did the start change or the end?" Touch that box: "Only this tile gets off the train." |
 

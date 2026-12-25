@@ -119,7 +119,7 @@ Put 0 or 1 toy in each bowl. Your child writes 0 or 1 below each, so the row rea
 | If your child... | Try this |
 |---|---|
 | Says zero isn't a number, or that you can't write "nothing". | Put the 0 card beside an empty bowl: "How many? None. The number for none is zero, and this is how we write it." |
-| Says "zero" when your child touches the first object. | Hold up the first one: "Is this nothing? It's one. The first one gets one." Count again together, sliding each toy as you go. |
+| Says "zero" when they touch the first object. | Hold up the first one: "Is this nothing? It's one. The first one gets one." Count again together, sliding each toy as you go. |
 | Writes 0 as a small dot or a little letter o. | Lay your child's 0 next to the 0 card: "Zero is tall, like an egg, as tall as the other numbers." Write a few big ones in salt. |
 
 ## Check for understanding

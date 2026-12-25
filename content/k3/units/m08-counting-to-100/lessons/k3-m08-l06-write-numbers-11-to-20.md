@@ -117,7 +117,7 @@ You are a robot that writes numbers in the order it hears them. Say "sixteen" an
 
 | If your child... | Try this |
 |---|---|
-| Writes 13 as 31 because your child hears "three" first. | Your child is writing the sounds in the order they hear them. Go back to the frame and their quick drawing: "Where's the ten? We write the ten first." They say "one ten and three" while writing 1, then 3. |
+| Writes 13 as 31 because they hear "three" first. | Your child is writing the sounds in the order they hear them. Go back to the frame and their quick drawing: "Where's the ten? We write the ten first." They say "one ten and three" while writing 1, then 3. |
 | Writes single digits backward (a reversed 2, 5, 7 or 9). | Practice just that digit in the salt tray with a starting dot. Reversals are very common at this age and usually fade by 1st grade; correct gently and keep it short. |
 | Counts 15 objects correctly but writes 51. | Your child knows the amount but not the order. Write 10 on a card and 5 on a small card, then slide the 5 over the 0 to make 15. The 1 stays in front. |
 

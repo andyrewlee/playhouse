@@ -117,7 +117,7 @@ Reread the last verse and ask your child which word keeps coming back. "Splashin
 |---|---|
 | Calls any rhyming book a poem, even a rhyming storybook such as a Dr. Seuss book. | Say: 'You're right that it rhymes! It's a story told in rhyme: it has characters, a problem and an ending.' Both answers can be partly right. |
 | Thinks a poem has to rhyme, or has to be silly. | Read a short, quiet poem that doesn't rhyme and look at its shape: short lines and gaps still make it a poem. |
-| Says 'story' for everything because that's what your child hears most. | Put the poem sheet next to a story page: 'Which one has short lines and spaces?' |
+| Says 'story' for everything because that's what they hear most. | Put the poem sheet next to a story page: 'Which one has short lines and spaces?' |
 | Decides by the pictures ('it has a frog, so it's a story'). | Cover the pictures with a sheet of paper and look only at the shape of the writing. |
 
 ## Check for understanding

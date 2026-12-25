@@ -120,7 +120,7 @@ Each fact gets a tower showing how many are left: 5 over 5 - 0, 4 over 5 - 1, 3 
 |---|---|
 | Counts the start number when counting back (for 5 - 2 says "5, 4" and answers 4). | Use the number line: the hopper stands on 5 and the first hop lands on 4, the second on 3. Then check with counters. |
 | Says 4 - 0 is 0, because zero sounds like "all gone". | Put 4 counters out, hold out an empty hand: "I took away nothing. How many are still here?" |
-| Adds when your child sees a written fact (answers 5 - 2 with 7). | Read the sign as "take away" and ask "Should the answer be more than 5 or less than 5?" |
+| Adds when they see a written fact (answers 5 - 2 with 7). | Read the sign as "take away" and ask "Should the answer be more than 5 or less than 5?" |
 
 ## Check for understanding
 

@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Write the numbers 1 to 10 on sticky notes and press one on each of the bottom 10 stairs (no stairs: tape 10 sheets of paper in a line on the floor). Print the 1 to 10 number path game and the 1-3 spinner, and make the spinner with a pencil and paper clip. Pick a small stuffed bunny and two pawns (buttons or tiny toys). Keep the 1 to 20 path for day 2.
+Write the numbers 1 to 10 on sticky notes and press one on the upright front of each of the bottom 10 stairs, not where feet go (no stairs: tape 10 sheets of paper in a line on the floor). Print the 1 to 10 number path game and the 1-3 spinner, and make the spinner with a pencil and paper clip. Pick a small stuffed bunny and two pawns (buttons or tiny toys). Keep the 1 to 20 path for day 2.
 
 ## Questions to ask
 
@@ -41,7 +41,7 @@ Write the numbers 1 to 10 on sticky notes and press one on each of the bottom 10
 
 ### Step 2. Climb: say the stair numbers (3 min)
 
-**Do:** Your child hops Bunny up one stair at a time and says the number on each sticky note. Then they climb themselves: start on 2, climb 4; start on 5, climb 3.
+**Do:** Your child hops Bunny up one stair at a time and says the number on each sticky note. Then they climb themselves, one hand on the rail: start on 2, climb 4; start on 5, climb 3.
 
 > **Say:** “Bunny is already on 4, so don't say 4 again. Say the number of each new stair. Where did Bunny land? Who's higher, Bunny on 7 or you on 2?”
 
@@ -59,7 +59,7 @@ Write the numbers 1 to 10 on sticky notes and press one on each of the bottom 10
 
 ### Step 4. Race: play the path game (5 min)
 
-**Do:** Both pawns start just before square 1. Take turns spinning and moving, saying the square numbers. After every turn, ask who is ahead and which number is greater. The first to reach 10 wins.
+**Do:** Both pawns start just before square 1. Take turns spinning and moving, saying the square numbers. After every turn, ask who is ahead and which number is greater. The first to reach 10 or go past it wins.
 
 > **Say:** “You're on 6 and I'm on 4. Who's ahead? Say it: '6 is greater than 4.' And the other way: '4 is less than 6.'”
 
@@ -121,9 +121,9 @@ You are a robot player whose moving step has a bug: it counts the square it is s
 
 | If your child... | Try this |
 |---|---|
-| Counts '1, 2, 3' as your child moves instead of saying the square numbers. | Tap each square's number with your child as they land on it: "What does this square say? Say that." |
-| Counts the square your child is already on as their first hop, landing one short. | Lift the pawn off the square before the first count, then set it down on the next square: "Hop off, then land. 5!" |
-| Has to start at 1 every time your child counts on. | Play the stair game for a minute each day: your child stands on a stair and starts counting from its number. |
+| Counts '1, 2, 3' as they move instead of saying the square numbers. | Tap each square's number with your child as they land on it: "What does this square say? Say that." |
+| Counts the square they are already on as their first hop, landing one short. | Lift the pawn off the square before the first count, then set it down on the next square: "Hop off, then land. 5!" |
+| Has to start at 1 every time they count on. | Play the stair game for a minute each day: your child stands on a stair and starts counting from its number. |
 | Thinks whoever spun the bigger number is ahead. | Cover the spinner and look only at the pawns: "Whose square has the greater number? That's who is ahead." |
 
 ## Check for understanding

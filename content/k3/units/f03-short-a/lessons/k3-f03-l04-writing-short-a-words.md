@@ -126,7 +126,7 @@ Your child says four words, and you are a spelling robot that writes them, with 
 
 | If your child... | Try this |
 |---|---|
-| Writes only the first and last sounds (mp for map), because the vowel is quiet to your child's ear. | Draw three boxes and stretch the middle: "m-aaaa-p. What's in the middle box?" Every box needs a letter. |
+| Writes only the first and last sounds (mp for map), because the vowel is quiet to their ear. | Draw three boxes and stretch the middle: "m-aaaa-p. What's in the middle box?" Every box needs a letter. |
 | Starts letters at the bottom, or draws a as a circle plus a stick. | Put a green dot at the starting point. Say the magic c chant for a, and practice in the air or in salt before paper. |
 | Writes k for c, or c for k. | Praise it as a sound spelling. Then show the book spelling beside your child's: "In cat, /k/ uses c." Book spellings of c and k come in 1st grade. |
 

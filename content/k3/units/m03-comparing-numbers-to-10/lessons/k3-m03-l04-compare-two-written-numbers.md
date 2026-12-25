@@ -22,7 +22,7 @@ On a sheet of paper, write a huge 2 that fills half the page and a tiny 9 in the
 ## Questions to ask
 
 - **Warm-up:** Show the giant 2 and the tiny 9 and say, confidently, that 2 is greater because it's so big. Does your child agree, or do they argue?
-- **Ask, don't tell:** "Which tower do you think will be taller, 5 or 7? Why?" "How do you know 9 is greater than 6 when there aren't any blocks?" Then a mistake to catch: "Teddy says 6 is greater because it looks curly. Is Teddy right?"
+- **Ask, don't tell:** "Which tower do you think will be taller, 5 or 7? Why?" "How do you know 9 is greater than 6 when there aren't any blocks?" Then a mistake to catch: hold up the 6 and 9 cards. "Teddy says 6 is greater because it looks curlier. Is Teddy right?"
 - **If your child is stuck:** Build both numbers as towers side by side: "Which tower has more?" Then put a finger on each number on the number line: "Which one is farther from 0?" Show them, then let them do the next one themselves.
 - **When they get it right:** "Prove it another way." Then try it somewhere new: "Which is greater, the 4 on this die or the 6 on that one?"
 - **Come back to it:** A day or two later, ask "You're 5 and your cousin is 8. Who is older?" Next week, flip two number cards at breakfast and ask whose is less.
@@ -146,7 +146,7 @@ Lay out 7, 3, 9, 5 in a row. Teach the rule: "Look at two cards side by side. If
 
 **You need:** number cards 1 to 10, two sets if you have them
 
-Two players. Deal 4 cards to each player, face up in front of you. There are 4 rounds. In rounds 1 and 3 the greater number wins; in rounds 2 and 4 the number that is less wins. On each turn, both players pick one card from their own row and slide it forward at the same time. The winner says the sentence ("8 is greater than 5") and keeps both cards. When the cards run out, the player with more cards wins. The choice is which card to spend: play your 10 now, or save it for the next 'greater' round and use your 1 in a 'less' round?
+Two players. Deal 4 cards to each player, face up in front of you. There are 4 rounds. In rounds 1 and 3 the greater number wins; in rounds 2 and 4 the number that is less wins. On each turn, both players pick one card from their own row and slide it forward at the same time. The winner says the sentence ("8 is greater than 5") and keeps both cards. If the numbers match, you each keep your own. When the cards run out, the player with more cards wins. The choice is which card to spend: play your 10 now, or save it for the next 'greater' round and use your 1 in a 'less' round?
 
 ### Kitchen Number Hunt (5 min)
 

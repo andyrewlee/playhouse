@@ -116,7 +116,7 @@ You are a talking speaker that knows only one meaning for each word. Your child 
 |---|---|
 | Nods along and never asks about new words. | Tap your own ear often, even on words you know, and cheer the moment your child taps: 'Great catch. That's what readers do.' |
 | Insists a word has one meaning ('Duck is a bird!'). | 'You're right, a duck is a bird. And there's another meaning too.' Toss a soft sock over your child's head: 'Duck!' |
-| Picks the meaning your child knows best and ignores the rest of the sentence. | Say the sentence slowly and hold up a finger on the clue word: 'The DOG let out a loud bark. Can a tree be loud?' |
+| Picks the meaning they know best and ignores the rest of the sentence. | Say the sentence slowly and hold up a finger on the clue word: 'The DOG let out a loud bark. Can a tree be loud?' |
 | Guesses the meaning from the picture alone. | Read the sentence without showing the page, let your child guess, then show the picture to check. |
 
 ## Check for understanding

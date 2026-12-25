@@ -118,7 +118,7 @@ Pack 5 cars in one bag and 4 blocks in the other. Your child shows the same stor
 
 | If your child... | Try this |
 |---|---|
-| Answers with one group's number ("3"), because that is the last number your child counted. | Sweep both groups into one pile so there is only one group left to see. "How many buttons are on the tray now? Count them all." |
+| Answers with one group's number ("3"), because that is the last number they counted. | Sweep both groups into one pile so there is only one group left to see. "How many buttons are on the tray now? Count them all." |
 | Counts a toy twice or skips one when the pile is messy. | Line the pile up in a row and have your child slide each one to the side as they say its number. |
 | Starts counting the second group from 1 again ("1, 2, 3, then 1, 2") and answers 2. | Keep counting out loud with your child across the gap: "1, 2, 3... 4, 5." Point out that the numbers keep going when the piles join. |
 

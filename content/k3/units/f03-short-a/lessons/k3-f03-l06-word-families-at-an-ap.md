@@ -127,7 +127,7 @@ For each family your child puts every letter square in front of the strip, one a
 
 | If your child... | Try this |
 |---|---|
-| Reads by rhyming only: sees 'mat' and says 'hat' because your child knows it's an -at word. | Cover the ending and ask for the first sound only. Then uncover it: '/m/... at. Mat.' Always first letter, then the chunk. |
+| Reads by rhyming only: sees 'mat' and says 'hat' because they know it's an -at word. | Cover the ending and ask for the first sound only. Then uncover it: '/m/... at. Mat.' Always first letter, then the chunk. |
 | Mixes up -an and -ap because they look alike. | Point to the last letter: 'n says /n/, p says /p/. Listen: man, map.' Have your child say the last sound before they sort. |
 | Can read family words in a list but not when they're mixed up. | Practice mixed piles more than family lists. Mixing forces your child to look at every letter. |
 

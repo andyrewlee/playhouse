@@ -118,7 +118,7 @@ Draw a choosing chart together: a box that asks "Did the group get bigger or sma
 
 | If your child... | Try this |
 |---|---|
-| Adds every story (or subtracts every story) because of the last lesson your child did. | Act the story out with toys and ask "Is the group bigger or smaller now?" before your child picks a card. |
+| Adds every story (or subtracts every story) because of the last lesson they did. | Act the story out with toys and ask "Is the group bigger or smaller now?" before your child picks a card. |
 | Decides by a word ("left means take away") and gets a trap story wrong. | Act it out exactly as told: "He had 3 left. Then he got 4 MORE. More stickers now, or fewer?" |
 | Thinks a put-together story is subtraction because nothing "came". | Put the two groups on two plates. "We want how many in all. Push them together. Did we take any away? Putting together is adding." |
 

@@ -129,7 +129,7 @@ Write five strips and mix them up: Jake got a red kite. Jake and Bud go to the l
 
 | If your child... | Try this |
 |---|---|
-| Reads came as come, the heart word your child knows well. | Put the cards came and come side by side: "Which vowel? A or o? The a with a quiet e says its name." Then your child rereads the sentence. |
+| Reads came as come, the heart word they know well. | Put the cards came and come side by side: "Which vowel? A or o? The a with a quiet e says its name." Then your child rereads the sentence. |
 | Reads every word but can't say what happened. | Stop after every two pages and ask one question ("Where is the kite now?"), then reread the page smoothly yourself. |
 | Loses their place or skips a line. | Slide a strip of paper under the line, or have your child keep their finger under each word. |
 

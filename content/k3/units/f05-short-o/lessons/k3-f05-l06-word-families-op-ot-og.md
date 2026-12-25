@@ -129,7 +129,7 @@ You are a sorting machine. Sort the cards with three mistakes on purpose (dot in
 
 | If your child... | Try this |
 |---|---|
-| Reads the first letter and then says any word from the family (sees 'cot' and says 'pot'), because your child knows the ending is a rhyme. | Cover the ending and ask for the first sound, then uncover. '/k/... ot, cot.' |
+| Reads the first letter and then says any word from the family (sees 'cot' and says 'pot'), because they know the ending is a rhyme. | Cover the ending and ask for the first sound, then uncover. '/k/... ot, cot.' |
 | Mixes -op and -ot because they look alike. | Point to the last letter: 'p or t?' Say both slowly: 'mop, mot. Which one is real?' |
 | Can rhyme but can't split a word into first sound and ending. | Use a toy train with two cars: the first car is the first sound, the second car is the ending. Your child says each car's part as they push it. |
 

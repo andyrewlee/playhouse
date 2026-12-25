@@ -125,7 +125,7 @@ Help your child break the story into four steps, one per card, copying from the 
 
 | If your child... | Try this |
 |---|---|
-| Reads 'Dot' as 'dog' (or the other way round), because your child looks at the start and fills in the rest. | Put the two cards side by side. 'Look at the last letter. t or g?' Then reread the page. |
+| Reads 'Dot' as 'dog' (or the other way round), because they look at the start and fill in the rest. | Put the two cards side by side. 'Look at the last letter. t or g?' Then reread the page. |
 | Reads in a flat voice, ignoring the end marks. | Read the page with expression, then your child echoes you. Ask: 'What mark is at the end? How should it sound?' |
 | Can read every word but can't retell. | Stop after every two pages and ask 'What has Dot done so far?' Drawing each page on day 2 also helps. |
 

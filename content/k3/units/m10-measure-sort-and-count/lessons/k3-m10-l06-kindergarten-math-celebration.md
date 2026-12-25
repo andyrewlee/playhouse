@@ -118,7 +118,7 @@ You play an answer machine that answers every fact right away. Your child tosses
 
 | If your child... | Try this |
 |---|---|
-| Counts all for every fact (for 3 + 2 your child counts 1, 2, 3, 4, 5 on their fingers). | Show 3 + 2 on a five frame so your child sees a full five. Then count on together: "Put 3 in your head... 4, 5." |
+| Counts all for every fact (for 3 + 2 they count 1, 2, 3, 4, 5 on their fingers). | Show 3 + 2 on a five frame so your child sees a full five. Then count on together: "Put 3 in your head... 4, 5." |
 | Mixes up plus and minus when facts are mixed. | Read the sign out loud before each fact, with a move: hands coming together for plus, a hand sweeping away for minus. |
 | Says 20 or 91 after 90 when counting by tens. | Count the cups of 10 again with your child's hand on each. The tenth cup makes "ten tens", and that is 100. |
 

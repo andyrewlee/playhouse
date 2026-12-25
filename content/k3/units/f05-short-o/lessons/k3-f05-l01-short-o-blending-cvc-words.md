@@ -132,7 +132,7 @@ You are a reading robot with a rule from short i week: "If the middle letter is 
 
 | If your child... | Try this |
 |---|---|
-| Says the letter name 'oh' instead of /o/, because 'oh' is what your child sings in the alphabet song. | Hold up the tile and ask 'Name or sound?' Then the pair: 'o, /o/, octopus.' Open wide in the mirror together. |
+| Says the letter name 'oh' instead of /o/, because 'oh' is what they sing in the alphabet song. | Hold up the tile and ask 'Name or sound?' Then the pair: 'o, /o/, octopus.' Open wide in the mirror together. |
 | Says /u/ for o ('dug' for dog). | In the mirror, /o/ is a tall open mouth like at the doctor's; /u/ barely opens. Short u comes next unit; for now every o says /o/. |
 | Reads the first and last letters and guesses the middle ('cat' for cot). | Cover the first and last tiles with your fingers. 'What does the middle say?' Then drive the car over all three again. |
 

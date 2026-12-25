@@ -129,7 +129,7 @@ Feed your child one card at a time, in a mixed order. They read it and act it ou
 | If your child... | Try this |
 |---|---|
 | Says the letter name ("eye") instead of the sound. | Hold up the tile: "Name or sound? Its name is i. Its short sound is /i/, itchy." Scratch your noses together every time your child reads it for a day. |
-| Reads a short i word as a short a word (pin as "pan") because your child only looks at the first and last letters. | Park the car on the vowel and ask "What sound lives here?" before your child drives the whole word. |
+| Reads a short i word as a short a word (pin as "pan") because they only look at the first and last letters. | Park the car on the vowel and ask "What sound lives here?" before your child drives the whole word. |
 | Says three sounds but can't push them together (/p/ /i/ /g/ stays in pieces). | Drive the car faster each time: /p/.../i/.../g/, then /p/../i/../g/, then pig. Start with stretchy-sound words like sit and fin. |
 
 ## Check for understanding

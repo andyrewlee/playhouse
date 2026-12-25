@@ -116,7 +116,7 @@ Teach the arrows: right is 1 more, left is 1 less, down is 10 more, up is 10 les
 
 | If your child... | Try this |
 |---|---|
-| After 10, your child continues to 11 on the same row or reads the next row right to left. | Put your finger at the start of each row. "Every row starts over on this side, just like reading a book." Rebuilding the cut strips shows your child each row is its own piece. |
+| After 10, they continue to 11 on the same row or read the next row right to left. | Put your finger at the start of each row. "Every row starts over on this side, just like reading a book." Rebuilding the cut strips shows your child each row is its own piece. |
 | Reads 31 as "thirteen" or 13 as "thirty-one". | Point to both on the chart. "13 is up near the top with the small numbers. 31 is down here, just after 30." Where a number lives helps your child check its name. |
 | Thinks the numbers in a column have nothing to do with each other. | Read one column aloud with your child: 7, 17, 27, 37. Ask what sound repeats, then let them color it so the pattern shows. |
 

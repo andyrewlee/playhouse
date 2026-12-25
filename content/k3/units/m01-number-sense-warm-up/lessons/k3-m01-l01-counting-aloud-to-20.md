@@ -120,7 +120,7 @@ Write the loop as two lines: "Repeat: say twenty and the next small number, then
 |---|---|
 | Skips 13 or 15 ("12, 14, 16"). | Put a star on the skipped floor and ride Bear over it slowly three times: "twelve, thir-teen, fourteen." Then your child rides it alone. |
 | Makes up teen words like "eleventeen" or "fiveteen". | Smile: it means your child sees a pattern, which is good thinking. "That floor has a special name: eleven." Echo it twice. |
-| Has to start back at 1 whenever your child stops. | Ride down only two floors and count up together to the stop, then go quiet. Each day, ride down one floor fewer. |
+| Has to start back at 1 whenever they stop. | Ride down only two floors and count up together to the stop, then go quiet. Each day, ride down one floor fewer. |
 | Says "tenteen" or stops after 19. | Tap the top note: "After nineteen a new family starts: twenty." Ride 18, 19, 20 together a few times. |
 
 ## Check for understanding

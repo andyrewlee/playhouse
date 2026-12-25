@@ -118,7 +118,7 @@ Tell a longer story: "4 ducks are in the pond. 2 more swim in. Then 3 more fly d
 
 | If your child... | Try this |
 |---|---|
-| Grabs every number your child hears, like adding the 2 in "two kinds of animals" as if it were 2 more animals. | Tell the story again, slowly, and ask "What happened first? Then what?" before your child touches a toy. |
+| Grabs every number they hear, like adding the 2 in "two kinds of animals" as if it were 2 more animals. | Tell the story again, slowly, and ask "What happened first? Then what?" before your child touches a toy. |
 | Insists the duck story has only one right answer and gets upset when you ask for another. | Put two different splits side by side, one with socks and one drawn. "Both make 6. The story didn't say how many swim, so both are right." |
 | Answers "7" but can't say 7 what. | Ask "7 what? 7 buses?" and say the full sentence for your child to repeat: "There are 7 animals on the bus." |
 

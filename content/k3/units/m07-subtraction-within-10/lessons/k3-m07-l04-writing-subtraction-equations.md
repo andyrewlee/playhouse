@@ -117,7 +117,7 @@ The machine's secret step is take away 2 (don't tell your child). They put 7 cou
 
 | If your child... | Try this |
 |---|---|
-| Writes the smaller number first (3 - 7 = 4) because your child heard it last. | Put the start label down first and ask "How many at the very beginning?" Show that you can't take 7 counters away from 3. |
+| Writes the smaller number first (3 - 7 = 4) because they heard it last. | Put the start label down first and ask "How many at the very beginning?" Show that you can't take 7 counters away from 3. |
 | Reads the minus sign as plus, or picks + for a going-away story. | Ask "Did more come or did some go away?" before your child chooses a sign. Draw a bird flying in on the + card and flying away on the - card. |
 | Says 4 = 9 - 5 is wrong because "the answer goes at the end". | Use the two plates again and count both. "Same amount, so it's true." |
 

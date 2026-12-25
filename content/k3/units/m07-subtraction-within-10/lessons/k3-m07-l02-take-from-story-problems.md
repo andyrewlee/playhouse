@@ -119,7 +119,7 @@ You play a talking computer that knows one rule: every story means add. Tell it 
 
 | If your child... | Try this |
 |---|---|
-| Adds the two numbers in every story, because adding is what your child did all last unit. | Before your child touches anything, ask them to retell the action: "Did the birds come or go?" Act it out with their whole body, flying away from the table. |
+| Adds the two numbers in every story, because adding is what they did all last unit. | Before your child touches anything, ask them to retell the action: "Did the birds come or go?" Act it out with their whole body, flying away from the table. |
 | Answers with the number that went away. | Point to the cup: "These flew away; they're not in the tree." Then the tree: "How many are still here?" |
 | Gets stuck on a new word for leaving, like "melted" or "gave away". | Ask "After that, are they still here?" and act the word out. Keep a list of take-away words on the fridge. |
 
