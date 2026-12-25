@@ -145,7 +145,7 @@ Close the notebook and cover the graph. If your child wants to work out 4 on scr
 7. Explain how the press helped ideas from Florence or ancient Greece reach a student in Poland.
 8. Today anyone can post a video for almost nothing. Name one thing that gets better and one that gets worse when copies cost nearly zero.
 
-**Answer key:** 1. Rebirth, of interest in ancient Greek and Roman learning and art; in the trading cities of Italy. 2. Single letters that can be arranged, printed, taken apart and arranged again for a new page. 3. China (Bi Sheng's clay type) and Korea (metal type, 1377). 4. 30 cards. Printing saves 40 seconds a card, and 20 minutes is 1,200 seconds; 1,200 ÷ 40 = 30. 5. Hand line from zero, steep; print line starts high (setup) and rises gently; the crossing is where printing starts to win. 6. Risks money and work on an idea and finds buyers, as Aldus did with small books; Gutenberg had the invention, but Fust supplied the money. 7. A printed book had hundreds of copies that traders could carry to many towns, each the same and cheaper than a handmade one. 8. Better: more people can share ideas or learn free. Worse: false or stolen work spreads as easily, or it's harder to find what's good.
+**Answer key:** 1. Rebirth, of interest in ancient Greek and Roman learning and art; in the trading cities of Italy. 2. Single letters that can be arranged, printed, taken apart and arranged again for a new page. 3. China (Bi Sheng's clay type) and Korea (metal type, 1377). 4. 30 cards. Printing saves 40 seconds a card, and 20 minutes is 1,200 seconds; 1,200 ÷ 40 = 30. 5. Hand line from zero, steep; print line starts high (setup) and rises gently; the crossing is where printing starts to win. 6. Risks money and work on an idea and finds buyers, as Aldus did with small books; Gutenberg had the invention, but Fust supplied the money. 7. A printed book had hundreds of copies that traders could carry to many towns, each nearly the same and cheaper than a handmade one. 8. Better: more people can share ideas or learn free. Worse: false or stolen work spreads as easily, or it's harder to find what's good.
 
 ## If your child needs more support
 
@@ -170,7 +170,7 @@ Close the notebook and cover the graph. If your child wants to work out 4 on scr
 1. "Why did printing get cheaper per copy the more copies you made?" **Answer:** The setup is paid once and spread over all the copies
 2. "Was Gutenberg the first to use movable type?" **Answer:** No; it was used earlier in China and Korea, but he built a fast metal system for Europe's alphabet
 3. "What risk did a printer take?" **Answer:** Paying for type, paper, a press and workers before knowing whether the books would sell
-4. "How did the press change how ideas traveled?" **Answer:** Many identical copies could reach many towns quickly, so ideas spread and people far apart could discuss the same page
+4. "How did the press change how ideas traveled?" **Answer:** Many nearly identical copies could reach many towns quickly, so ideas spread and people far apart could discuss the same page
 
 **Mastery:** 3 of 4 correct, with the setup cost in question 1 or 3. If not yet, find the break-even point for one real thing at home: baking bread or buying it, a bus pass or single tickets.
 

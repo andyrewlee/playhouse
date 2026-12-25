@@ -135,7 +135,7 @@
       {
         "type": "choose",
         "say": "A student in Poland and a doctor in Portugal can argue by letter about one diagram. What made that possible?",
-        "options": [{"text": "Everybody in Europe had learned to read and write by then."}, {"text": "The roads had become shorter."}, {"text": "Their printed copies were the same, down to the page."}, {"text": "Scribes had stopped making mistakes."}],
+        "options": [{"text": "Everybody in Europe had learned to read and write by then."}, {"text": "The roads had become shorter."}, {"text": "Their printed copies were almost exactly alike."}, {"text": "Scribes had stopped making mistakes."}],
         "answer": 2,
         "hints": [
           "What might differ between two copies made by hand?",
