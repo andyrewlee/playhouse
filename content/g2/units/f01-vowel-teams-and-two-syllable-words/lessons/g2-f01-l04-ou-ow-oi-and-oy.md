@@ -118,7 +118,7 @@ Make a code key: a star stands for ou, a heart for ow, a circle for oi and a squ
 ## Common mistakes and fixes
 
 - **Spelling by sound alone (boi, coyn, owt).** The spelling sounds right, so your child sees nothing wrong. Ask "middle or end?" before every word, and keep two piles of word cards on the table, middle teams and end teams, to look at.
-- **Reading ow as long o in every word (town as "tone").** Long o came first in the last lesson. Practice pairs side by side and read both ways: grow and growl, low and how, show and shower.
+- **Reading ow as long o in every word (town as "tone").** Your child learned the long o sound first, in lesson 2. Practice pairs side by side and read both ways: grow and growl, low and how, show and shower.
 - **Reading ou as two sounds (o-u).** Cover the team with one finger: "Two letters, one sound, like cloud."
 - **Mixing up the /ow/ and /oy/ sounds.** Give each a gesture and use it every time: point to the sky for cloud, flip a coin for coin.
 

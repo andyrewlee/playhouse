@@ -177,7 +177,7 @@ On your turn, flip a card. Before reading, you may call it: say "open" or "flex"
 
 **You need:** two sheets of paper, crayons, the word cards robot, music, tiger, zero, paper, hotel, pilot, tulip, open, silent, begin and baby face down in a pile, 2 players
 
-Each player builds a robot on paper, one part at a time: head, body, two arms, two legs. On your turn, flip a card, split it and read it. Read it right and you draw one robot part, writing the word inside it. If the other player misreads, you may say "Fix!" and read it correctly to draw a part yourself instead of waiting for your turn. The first robot with all six parts wins. Then the winner reads every word on their robot, like Nora and Leo telling Robo about the rainbow.
+Each player builds a robot on paper, one part at a time: head, body, two arms, two legs. On your turn, flip a card, split it and read it. Read it right and you draw one robot part, writing the word inside it. If the other player misreads, you may say "Fix!" and read it correctly to draw a part yourself instead of waiting for your turn. If the pile runs out, shuffle the read cards and use them again. The first robot with all six parts wins. Then the winner reads every word on their robot, like Nora and Leo telling Robo about the rainbow.
 
 ## Connect to life
 

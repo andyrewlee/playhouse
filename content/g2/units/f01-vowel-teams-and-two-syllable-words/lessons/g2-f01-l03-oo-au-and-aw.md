@@ -47,11 +47,11 @@ About 10 minutes.
 
 ### Step 3. Label: oo things around the house (6 min)
 
-**Do:** Walk the house together with the sticky notes. Your child finds oo things and you write each word on a note as they spell it aloud: broom, hook, boot, wood (a table or chair), cookie, stool, food (the fridge). Your child sticks the note on the thing and draws a tiny spoon or book in the corner for its sound.
+**Do:** Walk the house together with the sticky notes. Your child finds oo things and you write each word on a note as they spell it aloud: boot, hook, toothbrush, wood (a table or chair), cookie, stool, food (the fridge). Your child sticks the note on the thing and draws a tiny spoon or book in the corner for its sound.
 
-**Say:** "Broom. Say it slowly. Spoon sound or book sound? Draw the key."
+**Say:** "Boot. Say it slowly. Spoon sound or book sound? Draw the key."
 
-**Your child:** "Broom, spoon sound." If they say "cookie has the spoon sound", say it both ways slowly together: "coo-kie, cook-ie. Which do we say at snack time?"
+**Your child:** "Boot, spoon sound." If they say "cookie has the spoon sound", say it both ways slowly together: "coo-kie, cook-ie. Which do we say at snack time?"
 
 ### Step 4. Listen: aw and au (4 min)
 
@@ -119,7 +119,7 @@ Your child teaches the robot by putting three cards by each key: look, cook and 
 - **Reading every oo with the spoon sound (book as "booke").** The spoon sound is the one most children learn first. Keep both keys in sight and make the try-both move automatic: spoon sound, book sound, pick the real word.
 - **Reading oo like short o (look as "lock").** Your child sees one o's worth of sound. Cover one o: "This would be lock. Two o's make a team. Spoon or book?"
 - **Reading au or aw as two sounds (s-a-w).** Cover the team with one finger and say "aww" while your child reads the letters around it.
-- **Spelling with the wrong team (drau, lawnch).** Give a place helper your child can see: aw at the end or before n, l or k (saw, lawn, crawl, hawk); au in the middle (haul, sauce). Sort five word cards into two piles to prove it.
+- **Spelling with the wrong team (drau, lawnch).** Give a place helper that usually works: aw at the end or before n, l or k (saw, lawn, crawl, hawk); au in the middle (sauce, launch). Haul is one to remember. Sort five word cards into two piles to prove it.
 
 ## Quick check
 

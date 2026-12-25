@@ -118,7 +118,7 @@ Write the robot's rule on the strip: "If the word ends in e, read the vowel long
 
 - **Reading every vowel short, because short vowels came first in first grade.** Make "look past the vowel" a physical move: your child taps the vowel, then taps whatever comes after it, before saying anything.
 - **Reading open words like she, he and go short ("sheh").** The word looks too small to have a long vowel. Stick a d door after she to make shed, read it, then pull it off: "Door gone. Say its name."
-- **Treating the e in shed or bed as silent.** Silent e sits at the very end, after one consonant. Cover the d in shed: "Now the e is at the end. Uncover it. Is the e still at the end?"
+- **Treating the e in shed or bed as silent.** Silent e is always the last letter, right after a consonant. Have your child touch the last letter of shed: "Is it an e? No, it's d. So the e has work to do. What does it say?"
 - **Guessing from the first letters (grin read as grain).** Your child runs a finger under the whole word and names the vowel letters before reading: "i alone, or a and i together?"
 
 ## Quick check
