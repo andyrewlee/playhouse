@@ -12,7 +12,7 @@ This is last lesson's trade run backwards: instead of building 10 small pieces i
 
 About 5 minutes.
 
-- Put a bookmark at page 128 of the thickest chapter book in the house. If it has fewer than 452 pages, pretend.
+- Put a bookmark at page 128 of the thickest chapter book in the house. If it has fewer than 452 pages, start the story with "Suppose this book had 452 pages", or your child may stop you.
 - Set out the paper place-value pieces and the mat. Put a pile of spare ones and tens strips at the edge of the table: that's the bank.
 - Sit Teddy at the table with an index card that says 452 - 128 = 336.
 - Write on a sheet of paper: 625 - 281, 403 - 157, 584 - 231, 584 - 239.
@@ -74,7 +74,7 @@ About 5 minutes.
 
 ## Day 2: Practice
 
-Your child works the printed page and checks at least three answers by adding. The stories for problems 2, 5, 7 and 9 are in the box at the top.
+Your child works the printed page and checks at least three answers by adding. The stories for problems 2, 5, 7 and 9 are in boxes on the page.
 
 1. 586 - 243 = ___
 2. Ingrid had 470 cents and spent 150 on a snack. How many cents are left? 470 - 150 = ___

@@ -19,7 +19,7 @@ About 5 minutes.
 
 ## Questions to ask
 
-- **Warm-up:** "Grandma lives 703 miles away. We stopped for lunch at mile 298. How much farther? Guess before we work it out."
+- **Warm-up:** "The ocean is 703 miles away. We stopped for lunch at mile 298. How much farther? Guess before we work it out."
 - **Ask, don't tell:** "298 is very close to a number you like. Which one? Could you start there?" "To add 230, what jumps will you make? Why might hundreds first be easier?" "Is the answer where the car stops, or how far it drove?"
 - **If your child is stuck:** Make one jump at a time and name the landing spot before the next. "Put your finger on 356. Jump one hundred. Where are you? Write it under the arc." Then the next jump.
 - **When they get it right:** "Could you do that in fewer jumps?" "Why did you count up for this one and jump back for that one?" Then try a new setting: "A book has 302 pages and you've read 197. How many pages are left?"
@@ -27,11 +27,11 @@ About 5 minutes.
 
 ## Day 1: Teach
 
-### Step 1. Story: how far to Grandma's? (3 min)
+### Step 1. Story: how far to the ocean? (3 min)
 
 **Do:** Tell the story while your child holds the toy car.
 
-**Say:** "We're driving to Grandma's, 703 miles away. We stop for lunch at mile 298. How many more miles until we get there?"
+**Say:** "Pretend we're driving to the ocean, 703 miles away. We stop for lunch at mile 298. How many more miles until we get there?"
 
 **Your child:** Many say "500!" from the front digits, or "I don't know, the numbers are too big." Both are fine starts. Say "Let's drive it and find out."
 

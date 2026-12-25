@@ -45,7 +45,7 @@ About 5 minutes.
 
 ### Step 3. Shift: slide a gap along a ruler (4 min)
 
-**Do:** On the ruler, your child puts one finger on 3 and one on 8. Lay the finger-long paper strip between them and trim it so it covers exactly 3 to 8. Then slide the strip so it starts at 5. Where does it end?
+**Do:** On the centimeter side of the ruler, your child puts one finger on 3 and one on 8. Lay the finger-long paper strip between them and trim it so it covers exactly 3 to 8. Then slide the strip so it starts at 5. Where does it end?
 
 **Say:** "The strip is the gap, 8 take away 3. When we slide it up 2, does it get longer or shorter? So what's 10 take away 5?" Then show 503 - 298: "If both numbers move up 2, what's the new problem?"
 

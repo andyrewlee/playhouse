@@ -72,7 +72,7 @@ About 5 minutes.
 
 ## Day 2: Practice
 
-Your child works the printed page, writing a small 1 for each new ten or hundred. The stories for problems 2, 5, 6 and 9 are in the box at the top.
+Your child works the printed page, writing a small 1 for each new ten or hundred. The stories for problems 2, 5, 6 and 9 are in boxes on the page.
 
 1. 238 + 145 = ___
 2. Hana's class collected 416 cans one week and 327 the next. How many cans? 416 + 327 = ___
