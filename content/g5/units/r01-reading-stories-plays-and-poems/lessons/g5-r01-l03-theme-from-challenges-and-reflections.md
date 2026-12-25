@@ -204,4 +204,4 @@ Each player names a movie or book the other knows. The summarizer gets thirty se
 
 ## Connect to life
 
-After a game your child's team loses, ask "If this were a story, what would the theme be?" When a sibling tries a bike trick again after a fall, name it out loud: that's a character responding to a challenge. When a grandparent asks about a movie, let your child give a five-finger summary.
+The day after your child's team loses, when it has stopped stinging, ask "If this were a story, what would the theme be?" When a sibling tries a bike trick again after a fall, name it out loud: that's a character responding to a challenge. When somebody asks about a movie, let your child give a five-finger summary.

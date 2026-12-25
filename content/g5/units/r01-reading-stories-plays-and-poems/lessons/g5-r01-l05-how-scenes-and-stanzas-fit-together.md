@@ -118,7 +118,7 @@ and opened, small and bright.
 
 ### Step 2. Perform: the play with props (9 min)
 
-**Do:** Perform The Missing Recipe. Your child is Nora with the box of cards and the flashlight; you read Eli, Grandma Lin and the stage directions in parentheses. Pause after each scene.
+**Do:** Perform The Missing Recipe. Your child is Nora with the box of cards and the flashlight, or Eli if they'd rather. You read everyone else, and the stage directions in parentheses. Pause after each scene.
 
 **Say:** "Stop. What do we know now? What do we still want to find out?"
 

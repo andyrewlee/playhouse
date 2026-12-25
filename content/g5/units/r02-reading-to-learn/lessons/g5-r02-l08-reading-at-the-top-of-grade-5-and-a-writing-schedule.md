@@ -101,7 +101,7 @@ It had lasted only about eighteen months, and as a business, it failed. Yet peop
 
 ### Step 5. Write: one sitting now, two weeks ahead (7 min)
 
-**Do:** In 4 timed minutes, your child writes the rider's journal entry for the night of the poem. Then fill in a two-week writing schedule: three short pieces (a science lab note, a thank-you email, a poem) and one extended piece, Then and Now: How a Letter Crossed the Country, with research sessions (the article, plus a library book or a site a grown-up picks), a reflection session (what changed and why it matters), drafting, and a revision session after reading it aloud to its reader.
+**Do:** In 4 timed minutes, your child writes the rider's journal entry for the night of the poem. Then fill in a two-week writing schedule: three short pieces (a science lab note, a thank-you email, a poem) and one extended piece, Then and Now: How a Letter Crossed the Country, with research sessions (the article, plus a library book or a site a grown-up picks), a reflection session (what changed and why it matters), drafting, and a revision session after reading it aloud to its reader. If letters leave your child cold, keep Then and Now and change the thing: how a soccer ball, a bike or a phone has changed. That needs two sources of its own. If time runs out, finish the schedule with problem 10 tomorrow.
 
 **Say:** "The journal entry took one sitting. Then and Now needs research and a second look. Who will read it?"
 

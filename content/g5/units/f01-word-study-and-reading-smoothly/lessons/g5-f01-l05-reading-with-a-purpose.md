@@ -80,7 +80,7 @@ Octopuses are excellent problem solvers. In aquariums, they have learned to open
 
 ### Step 4. Chart: one sentence for each section (8 min)
 
-**Do:** Section by section, your child says what it was mostly about in one sentence and writes it on the chart, rereading first if they can't.
+**Do:** Section by section, your child says what it was mostly about in one sentence, rereading first if they can't. They write down three: Three Hearts and Blue Blood, Now You See It, and Escape Artist. The other two get written tomorrow.
 
 **Say:** "A summary is the big idea in your own words. If you can't say what a section was about, that's your signal to reread. What was Escape Artist about?"
 

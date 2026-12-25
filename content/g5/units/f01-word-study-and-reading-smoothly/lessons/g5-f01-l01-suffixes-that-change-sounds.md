@@ -51,6 +51,8 @@ About 10 minutes.
 
 **Tip:** Three endings need extra care. sure says /zher/ in measure and treasure but /sher/ in pressure. ous says /us/ (famous), but cious and tious say /shus/ (delicious, cautious). sion gets its own step next.
 
+**If they read every card without a slip:** Turn the game around. You say the word, they write it. Reading *magician* is easy for many ten-year-olds; choosing between tion, sion and cian is not.
+
 ### Step 3. Crack it: the letter before sion (6 min)
 
 **Do:** Pull out the six sion cards: vision, decision, explosion, tension, mansion, mission. Your child reads each and splits them into two piles by how sion sounds.

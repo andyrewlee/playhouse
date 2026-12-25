@@ -148,6 +148,8 @@ Items 1 to 5 practice expression, pace and phrasing, 6 to 8 are timed rereadings
 
 **Answer key:** 1. pauses after whisper, tree and meadow, and a stop at be 2. an arrow after swooped (it runs on to and rode), read as one sentence 3. the first is a scared whisper, rising at each question; the second is a loud, happy shout 4. calm and smiling, with a little pause before the funny part about her mother 5. faster, because the lights and noise come back suddenly after the cozy part 6 to 8. the numbers go up or hold steady, the expression score rises, and the last reading is usually best 9. In a winter blackout, Grandma Rosa tells funny stories by candlelight under a blanket. When the lights return, Ava realizes the blackout was the best part of the night. 10. lazy (whisper, lazy, flat), then sudden and exciting (gust, ran, leaped), then joyful (higher, danced), then calm and thoughtful (low, still feel)
 
+For Readings 5 and 6, your child can stop when the minute is up. By then they know the story, and the start is what gets counted.
+
 In the app game, your child picks how lines should sound. Before each tap, have them read the line aloud the way they marked it in their script.
 
 ## If your child needs more support
@@ -203,7 +205,7 @@ Each player takes a set of slips. On your turn, play one slip face up and read a
 
 **You need:** The Blackout, a recording app or a pretend microphone
 
-Your child narrates The Blackout as an audiobook, with an introduction, voices for Nico and Grandma Rosa and the pace the script marks. Record it, listen together and name one thing that sounded great and one to try next time. Then send it to a grandparent.
+Your child narrates The Blackout as an audiobook, with an introduction, voices for Nico and Grandma Rosa and the pace the script marks. Record it, listen together and name one thing that sounded great and one to try next time. Then send it to someone who'd enjoy it. A child who doesn't care for stories can plan and record something else the same way: a sports report read like a commentator, or a page of jokes.
 
 ## Connect to life
 

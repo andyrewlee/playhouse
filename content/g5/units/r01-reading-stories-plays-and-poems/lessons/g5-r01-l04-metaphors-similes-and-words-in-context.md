@@ -95,7 +95,7 @@ Nadia was a firework again.
 
 **Do:** Show the word cards one at a time. For trudged, your child first acts out the line "sinking to their knees with every step" across the room, then guesses the meaning. For hushed and glinting, they find the clue words nearby.
 
-**Say:** "Walk the way they walked in deep snow. What would you call that walk?"
+**Say:** "Walk the way they walked in deep snow. What would you call that walk?" If they have never been in deep snow, say "Knee-deep water" or "thick mud".
 
 **Your child:** "Slow and heavy. Trudged means walking slowly and hard." For glinting, a common guess is "melting." Ask "Read the end of that sentence. What does the street do?" ("sparkled like a jewelry store window")
 

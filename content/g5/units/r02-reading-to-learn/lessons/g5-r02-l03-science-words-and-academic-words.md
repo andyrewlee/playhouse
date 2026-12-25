@@ -89,7 +89,7 @@ Scientists who study volcanoes are called volcanologists. They monitor, or keep 
 
 **Say:** "Which of these could you meet in a math book or a history book? Those are everywhere words, called academic words."
 
-**Your child:** "Magma, lava, crust, vent, dormant are science. Accumulate, monitor, predict, eventually are everywhere words." Often puts eruption with academic words. Ask "Would a history book say eruption about anything but a volcano?" Then ask them to say a sentence with predict about tomorrow's weather or a soccer game.
+**Your child:** "Magma, lava, crust, vent, dormant are science. Accumulate, monitor, predict, eventually are everywhere words." Often puts eruption with academic words. Ask "Where would you meet eruption most often?" A child who says "The crowd erupted!" is right too: some science words get borrowed. Then ask them to say a sentence with predict about tomorrow's weather or a soccer game.
 
 ## Day 2: Practice
 
@@ -116,7 +116,7 @@ Reread the article together, with your child reading Watching for Warning Signs 
 6. Never expected to erupt again; contrast ("in contrast") and the reason, its magma supply is cut off.
 7. Scientists who study volcanoes; word parts (volcano plus -ologist, like biologist) and the definition in the sentence.
 8. In the end, after a while; sense of the paragraph: the pressure keeps growing until finally it is too great.
-9. Science words: lava, crust, eruption. Academic words: predict, accumulate, monitor.
+9. Science words: lava, crust, eruption. Academic words: predict, accumulate, monitor. Eruption counts in either column if your child can use it about something else, such as an eruption of cheering.
 10. Answers vary. For example: "I predict our team will win if we practice." "Coins accumulated in my piggy bank." Check that the word is used correctly.
 
 **In the app:** the volcano game asks the same question as the clue cards: your child works out magma, accumulates and dormant, then names which clue did the work.

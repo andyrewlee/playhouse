@@ -66,7 +66,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "Some endings don't sound the way they look. T, i, o, n says shun, as in action. T, u, r, e says cher, as in picture.", "show": [{"text": "tion"}, {"text": "sion"}, {"text": "ture"}, {"text": "cious"}, {"text": "cial"}]},
+      {"type": "show", "say": "Some endings don't sound the way they look. T, i, o, n says shun, as in action. Read each one as a single chunk, not letter by letter.", "show": [{"text": "tion"}, {"text": "sion"}, {"text": "ture"}, {"text": "cious"}, {"text": "cial"}]},
       {
         "type": "choose",
         "say": "How does the ending ture sound in adventure and picture?",
