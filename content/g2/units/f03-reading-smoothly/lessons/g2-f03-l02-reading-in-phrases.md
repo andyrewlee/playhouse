@@ -63,7 +63,7 @@ Dad was waiting by the gate with two cups of warm apple cider.
 
 **Say:** "Guess how many breaths you need to read this out loud. Then watch me."
 
-**Your child:** Usually "One!" or "Fifteen," one for every word. Read it as a robot, gasping a breath after every word, and let them laugh. Then read it smoothly with a breath after "morning" and after "Theo." "How many breaths did I take that time? Where did they go?" They should notice the breaths fall between word groups, not between words.
+**Your child:** Usually "One!" or "Sixteen," one for every word. Read it as a robot, gasping a breath after every word, and let them laugh. Then read it smoothly with a breath after "morning" and after "Theo." "How many breaths did I take that time? Where did they go?" They should notice the breaths fall between word groups, not between words.
 
 ### Step 2. Scoop: draw the word groups (4 min)
 
@@ -163,7 +163,7 @@ Copy the sentence "Then a second scarecrow pointed left, and the path opened ont
 
 **You need:** a card that says "The dog ran", 12 phrase cards (down the hill, with a red ball, in the rain, past the bakery, to the park, with Grandpa, under the slide, after lunch, on Monday morning, and back again, with a big muddy splash, into the kitchen)
 
-Lay "The dog ran" on the table: that's the snake's head. Deal 5 phrase cards to each player and stack the rest face down. On your turn, read the whole snake out loud in smooth phrases. If you read it with no slips and no robot stops, add one card from your hand to the end of the snake. If you slip, the other player calls "Snake bite!" and you draw a card from the stack instead. The first player with an empty hand wins. The choice: which card to add. A long one like "with a big muddy splash" makes the snake harder for the next reader, but you have to read it too next time around.
+Lay "The dog ran" on the table: that's the snake's head. Deal 5 phrase cards to each player and stack the rest face down. On your turn, read the whole snake out loud in smooth phrases. If you read it with no slips and no robot stops, add one card from your hand to the end of the snake. If you slip, the other player calls "Snake bite!" and you draw a card from the stack instead (once the stack is empty, your turn just ends). The first player with an empty hand wins. The choice: which card to add. A long one like "with a big muddy splash" makes the snake harder for the next reader, but you have to read it too next time around.
 
 ### Echo the phrase (8 min)
 

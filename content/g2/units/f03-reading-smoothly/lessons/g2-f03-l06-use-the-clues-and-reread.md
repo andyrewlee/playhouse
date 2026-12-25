@@ -97,7 +97,7 @@ At the end, Ava's boat came in third. She was so proud that she took a bow on th
 
 Your child reads The Sailboat Race again first. Then do the page. Your child reads each sentence aloud, says the bold two-way or new word the right way, and tells the clue.
 
-1. Did you read the note I left yesterday? (read)
+1. I read the note you left yesterday. (read)
 2. Please read this sign to me. (read)
 3. The wind made the trees sway. (wind)
 4. Kai helped his grandma wind the yarn into a ball. (wind)

@@ -160,4 +160,4 @@ Before you play, cover 10 words across a few pages with sticky notes. Take turns
 
 ## Connect to life
 
-When your child reads a menu or a cereal box aloud and something doesn't fit, ask, "Does that make sense?" When you slip while reading the mail or a recipe out loud, fix it out loud too: "Oops, two cups of flower? Flour. Let me reread." Point out every self-fix you notice, in the car, at the store or at bedtime.
+When your child reads a menu or a cereal box aloud and something doesn't fit, ask, "Does that make sense?" When you slip while reading the mail or a recipe out loud, fix it out loud too: "Oops, two cups of floor? Flour. Let me reread." Point out every self-fix you notice, in the car, at the store or at bedtime.
