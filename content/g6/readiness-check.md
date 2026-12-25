@@ -53,7 +53,7 @@ Some items are mixed (51 to 57, 103, 132, 162 to 164 and 173). They put skills f
 - Mark each item **Got it** (right with no help), **Getting there** (right after one hint, or partly right) or **Not yet**. The level page of the lessons app has a Readiness check button that keeps your marks on this device, and the teacher's guide PDF for Grade 6 prints a record sheet with every item.
 - Item 107 (rules, goals and roles for talking together) is partly something you watch for during the whole check. Mark it at the end.
 - If you use a shared online document in item 100, set it up yourself through your own account and share it only with family you choose. For the research project in item 101, pick the website together and stay nearby while your child uses it.
-- If your child stutters, is new to English or freezes at a clock, items 68 and 70 can mark the voice and not the skill. Before those, see "When talking, or the clock, is the hard part" at the start of this guide.
+- If your child stutters, is new to English or freezes at a clock, items 111 and 113 can mark the voice and not the skill. Before those, see "When talking, or the clock, is the hard part" at the start of this guide.
 - **Stop rule:** stop the moment your child is tired, silly or upset, even in the middle. A tired child shows you less than they know.
 
 ## What the results mean
