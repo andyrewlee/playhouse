@@ -14,7 +14,7 @@ About 5 minutes.
 
 - A chapter book with full pages of plain text. Pick a chapter of 5 to 9 pages and mark where it starts and ends.
 - A sticky note, grid paper and a pencil.
-- Write two wrong answers on a card for Step 5: "Joon says 11 × 32 = 3,520" and "Joon says 8 × 352 = 816." (If your book's numbers differ, change these to wrong answers for your own numbers: one with an extra zero, one with a lost place.)
+- Write two wrong answers on a card for Step 5: "Joon says 11 × 32 = 3,520" and "Joon says 8 × 352 = 816." (If your book's numbers turn out different, write two more after Step 4 from your child's own answers: one with an extra zero, one with a lost place.)
 - Digit cards from 0 to 9 and a few sticky notes for price tags, for the games.
 
 ## Questions to ask

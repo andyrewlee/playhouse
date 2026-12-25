@@ -12,7 +12,7 @@ In Grade 3 your child split a rectangle into two smaller rectangles to find its 
 
 About 5 minutes.
 
-- About 30 dimes and 45 pennies. Paper circles marked 10¢ and 1¢ work just as well.
+- About 30 dimes and 45 pennies. No coins? Don't cut any out. Your child draws the six rows in Step 2, with a big circle for each dime and a dot for each penny.
 - Grid paper, two colored pencils and a ruler.
 - Write 8 × 65 and 3 × 58 on a sheet of paper.
 - Three dice for the game.
