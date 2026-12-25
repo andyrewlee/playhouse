@@ -11,6 +11,8 @@ In week 1, do one math lesson, one reading lesson and a book you read together. 
 
 After that, the evening before is enough: read "Prep" and Day 1 of the next new lesson, and put its things on the table.
 
+In the first two weeks, do the fall look in "Three quick looks a year", further down this guide. It takes about 15 minutes over two days, and finds a child who needs more help early. Today reminds you, then and for the winter and spring looks.
+
 ## About Grade 2
 
 This is the whole Grade 2 year, for ages 7 to 8: math, reading and writing, science and history. You don't need any training. Every lesson says what to fetch, what to say and what a good answer sounds like. A math or English lesson takes two days: you teach on day 1, and your child practices on day 2. A science or history lesson takes three.
@@ -40,7 +42,7 @@ Lessons often count snacks, beans or coins. Your child sits down to eat. Cut gra
 
 ## Ahead or behind in one subject
 
-In Settings, under "Each subject's grade", you can take math, English, or science and history from another grade. Nothing already done is lost. [Is my child behind, or ahead?](#/help?at=help-ahead) says when to move, and what to try first. If reading is slow, look at "When reading is slow to come" in this guide before you move anything.
+In Settings, under "Each subject's grade", you can take math, English, or science and history from another grade. Nothing already done is lost. [Is my child behind, or ahead?](#/help?at=help-ahead) says when to move, and what to try first. If reading or math is slow, look at "When reading is slow to come" or "When math is slow to come" in this guide before you move anything.
 
 ## Other children
 

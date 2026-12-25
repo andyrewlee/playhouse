@@ -16,7 +16,7 @@ export const TEACHING: readonly TeachingChapter[] = [
 		title: "You can do this",
 		markdown: `You don't need to be a teacher. You need time, patience and a plan. You bring the first two, and this is the third.
 
-**The first evening, about 20 minutes:**
+**The first evening, about 40 minutes, this once:**
 
 1. Open [Today](#/today). The first lessons are at the top. Open each one, and read what comes first and Day 1.
 2. Put its things on the table.
@@ -63,7 +63,7 @@ A lesson takes one to three days. On day 1 you teach it together. On the later d
 
 **When there are tears,** yours or theirs, the lesson is over. Go outside, read a story. If it happens most days in one subject, the work is probably too hard: go back a unit, or to an earlier grade.
 
-**When they say "I'm not doing it",** offer two choices you can live with: which lesson comes first, or half now and half after lunch. If it goes on for more than two or three days, look at what they refuse. It is often one skill that has quietly become too hard.
+**When they say "I'm not doing it",** offer two choices you can live with: which lesson comes first, or half now and half after lunch. If it goes on for more than two or three days, look at what they refuse. It is often one skill that has quietly become too hard. That unit's guide says what to go back to, under **Where this fits**.
 
 **When someone is sick, or it's a bad week,** stop. Read aloud if they want it. A short week can be one math lesson a day, or only reading. On the first day back, even after weeks away, nothing is late: the list goes on from where you stopped. Ask the quick check from the last lesson they finished, and if it's shaky, press **Do this again** on that lesson. After a long break, keep the first few days short: reading, the Review game and one lesson.
 
@@ -217,7 +217,7 @@ You don't need one. Everything here works without it.`,
 - **Subjects,** or a plan you write.
 - **Days or hours.** North Carolina asks for a regular schedule over at least nine months of the year.
 - **Records:** attendance, vaccination papers, or a folder of work.
-- **A test or a review.** See the next part.
+- **A test or a review.** In Pennsylvania a qualified evaluator looks at your child's work every year. For tests, see the next part.
 - **The grown-up's schooling.** Pennsylvania and North Carolina ask for a high school diploma or its equal.
 
 **We keep the records as you go.** Each tick on Today adds to your [School records](#/records), ready to print. Also keep a folder with a few pages of real work from each month, dated.
@@ -236,7 +236,7 @@ This is a starting point and not legal advice. The examples are from the states'
 - [Smarter Balanced](https://smarterbalanced.org/our-system/students-and-families/samples/), shared by several states
 - [New York](https://www.nysedregents.org/ei/ei-math.html), [Texas](https://tea.texas.gov/data-reports/staar/staar-released-test-questions) and [Massachusetts](https://www.doe.mass.edu/mcas/release.html)
 
-From Grade 2, the weekly math mix is timed in weeks 9, 18, 27 and 36, which is practice too.
+From Grade 2, the weekly math mix is timed in weeks 9, 18, 27 and 36, which is practice too. If a clock upsets your child, turn timers off in Settings.
 
 **On the day,** eat breakfast and say one thing: "This shows us what to work on next."
 
