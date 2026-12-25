@@ -72,6 +72,7 @@
       {
         "type": "picture_choice_row",
         "prompt": "Circle the animals that start with /h/, like hen. Then put an X on the one that starts with /g/.",
+        "key": "circle hen, horse, hippo; X on goat",
         "pictures": ["hen", "goat", "horse", "hippo"],
         "answer": ["hen", "horse", "hippo"]
       },

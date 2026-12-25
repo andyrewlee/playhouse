@@ -70,6 +70,7 @@
       {
         "type": "ten_frame",
         "prompt": "Count the dots. Draw ONE MORE dot. Say how many now.",
+        "key": "1, 3, 4, 7",
         "frames": [
           {"filled": 0, "size": 5},
           {"filled": 2, "size": 5},

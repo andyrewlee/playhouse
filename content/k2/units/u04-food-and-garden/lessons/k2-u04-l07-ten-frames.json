@@ -67,6 +67,7 @@
       {
         "type": "ten_frame",
         "prompt": "The top row is full: 5. Draw 3 more dots. How many now?",
+        "key": "8",
         "frames": [{"filled": 5, "size": 10}]
       },
       {
@@ -77,6 +78,7 @@
       {
         "type": "ten_frame",
         "prompt": "Count the empty boxes. How many more to make 10?",
+        "key": "2, 1",
         "frames": [{"filled": 8, "size": 10}, {"filled": 9, "size": 10}]
       }
     ]

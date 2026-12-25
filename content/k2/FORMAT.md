@@ -169,6 +169,9 @@ Section types the renderer supports (use only these):
 | `letter_find` | `prompt`, `target`, `letters` (string of 12-24 letters) | a grid of letters, circle the target |
 | `number_line` | `prompt`, `from`, `to`, `blanks[]` | a number path with missing numbers |
 
+Any section can also have `key`: the answer to print for the parent. Without it the renderer prints the numbers or pictures
+that are shown, which is wrong when the task changes them ("draw 3 more", "how many more make 10?", "one less").
+
 ### The app part: `interactive.screens` (required)
 
 Screens are written exactly as the app plays them; every type and field is in [docs/screen-types.md](../../docs/screen-types.md). Every screen is spoken aloud by the app (`say` is the text-to-speech line); the child cannot read yet, so nothing depends on reading. Write phonemes in `say` as "the sound mmm" with a matching `phoneme` field so the app can play a recorded sound instead of text-to-speech.

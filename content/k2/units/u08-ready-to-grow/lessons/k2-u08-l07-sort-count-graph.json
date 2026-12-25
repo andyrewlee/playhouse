@@ -50,6 +50,7 @@
       {
         "type": "picture_choice_row",
         "prompt": "Which group had the most? Circle it. Which had the fewest? Put an X on it.",
+        "key": "most: car; fewest: bear",
         "pictures": ["car", "bear", "ball"],
         "answer": ["car"]
       },

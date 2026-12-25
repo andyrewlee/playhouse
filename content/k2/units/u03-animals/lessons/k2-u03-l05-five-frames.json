@@ -57,6 +57,7 @@
       {
         "type": "ten_frame",
         "prompt": "Look at each barn. How many animals? How many empty stalls? Say both.",
+        "key": "3 animals and 2 empty, 5 and 0, 1 and 4, 4 and 1",
         "frames": [
           {"filled": 3, "size": 5},
           {"filled": 5, "size": 5},
@@ -67,6 +68,7 @@
       {
         "type": "ten_frame",
         "prompt": "Draw animals in the barns: 2 in the first barn and 5 in the second barn. Start at the left.",
+        "key": "2, 5",
         "frames": [{"filled": 0, "size": 5}, {"filled": 0, "size": 5}]
       },
       {

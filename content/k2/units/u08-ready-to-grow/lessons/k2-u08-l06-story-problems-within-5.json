@@ -54,11 +54,13 @@
       {
         "type": "ten_frame",
         "prompt": "4 cookies are on the plate. You eat 1. Cross out 1. How many are left?",
+        "key": "3",
         "frames": [{"filled": 4, "size": 5}]
       },
       {
         "type": "ten_frame",
         "prompt": "2 bugs sit on a leaf. 2 more crawl up. Draw 2 more dots. How many bugs now?",
+        "key": "4",
         "frames": [{"filled": 2, "size": 5}]
       },
       {

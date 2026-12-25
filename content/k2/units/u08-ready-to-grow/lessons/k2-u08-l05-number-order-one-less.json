@@ -55,6 +55,7 @@
       {
         "type": "ten_frame",
         "prompt": "Count the dots. Cross out one dot. How many now? Say: one less!",
+        "key": "4, 7, 2, 9",
         "frames": [
           {"filled": 5, "size": 10},
           {"filled": 8, "size": 10},

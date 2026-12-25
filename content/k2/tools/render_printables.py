@@ -1002,6 +1002,9 @@ def b_shape_find(sec, num, seed):
         for kind, gx, gy, size, rot, jx, jy in placed:
             cx = ax + cw * (gx + 0.5) + jx
             cy = y - ch * (gy + 0.5) + jy
+            far = size * 0.72 + 4       # a turned shape's corners stay inside the box
+            cx = min(max(cx, ax + far), ax + aw - far)
+            cy = min(max(cy, y - area_h + far), y - far)
             draw_shape(c, kind, cx, cy, size, None, rot, lw=2.6)
     plural = {"rhombus": "rhombuses"}.get(target, target + "s")
     return Block(h, draw, answer=f"{count} {target if count == 1 else plural}")
@@ -1395,7 +1398,10 @@ def build_blocks(spec, seed_base):
         if t != "text":
             num += 1
         try:
-            blocks.append((i, t, num, BUILDERS[t](sec, num, f"{seed_base}#{i}")))
+            block = BUILDERS[t](sec, num, f"{seed_base}#{i}")
+            if sec.get("key"):      # the lesson says the answer: "draw 3 more" is not the number printed
+                block.answer = str(sec["key"])
+            blocks.append((i, t, num, block))
         except SpecError as e:
             errs.append(f"section {i} ({t}): {e}")
     return blocks, errs

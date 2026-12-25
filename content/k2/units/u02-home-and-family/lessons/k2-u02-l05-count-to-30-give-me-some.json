@@ -64,6 +64,7 @@
       {
         "type": "ten_frame",
         "prompt": "Color 3 boxes in the first frame. Color 5 boxes in the second frame. Stop!",
+        "key": "3, 5",
         "frames": [{"filled": 0, "size": 5}, {"filled": 0, "size": 5}]
       },
       {

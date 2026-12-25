@@ -55,15 +55,16 @@
       {"type": "text", "text": "Little fish, little fish, swimming in the sea,"},
       {"type": "text", "text": "wiggle your tail and swim back to me!"},
       {
+        "type": "ten_frame",
+        "prompt": "Color one box for each word. Left: I see a crab. Right: Bugs can fly.",
+        "key": "4, 3",
+        "frames": [{"filled": 0, "size": 5}, {"filled": 0, "size": 5}]
+      },
+      {
         "type": "picture_match",
         "prompt": "Draw a line between the pictures that rhyme.",
         "left": ["bee", "fox", "snail", "frog"],
         "right": ["tree", "box", "whale", "log"]
-      },
-      {
-        "type": "ten_frame",
-        "prompt": "Color one box for each word. Left: I see a crab. Right: Bugs can fly.",
-        "frames": [{"filled": 0, "size": 5}, {"filled": 0, "size": 5}]
       }
     ]
   },

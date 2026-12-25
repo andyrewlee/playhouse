@@ -68,6 +68,7 @@
       {
         "type": "dot_card_row",
         "prompt": "Circle the card with more dots. Then circle the card with fewer dots in a different color.",
+        "key": "9 is more, 5 is fewer",
         "cards": [5, 9]
       },
       {
