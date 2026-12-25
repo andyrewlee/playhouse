@@ -119,9 +119,9 @@
         "type": "choose",
         "say": "What is the purpose of a thank-you note?",
         "options": [
-          {"text": "To teach facts about plants"},
+          {"text": "To tell someone all about your weekend"},
           {"text": "To show someone you are grateful for what they did"},
-          {"text": "To tell a made-up adventure"}
+          {"text": "To ask for another present"}
         ],
         "answer": 1,
         "hints": [
