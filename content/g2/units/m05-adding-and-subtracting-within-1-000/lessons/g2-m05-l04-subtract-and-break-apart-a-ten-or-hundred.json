@@ -78,7 +78,7 @@
     "screens": [
       {
         "type": "show",
-        "say": "Not enough ones? Break a ten into 10 ones. Not enough tens? Break a hundred into 10 tens.",
+        "say": "When you don't have enough to take away, you can break a bigger piece into smaller ones.",
         "show": {"text": "1 ten = 10 ones      1 hundred = 10 tens"}
       },
       {

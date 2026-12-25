@@ -75,7 +75,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "Count by tens: 380, 390, 400, 410. After 9 tens comes a new hundred.", "show": {"text": "380, 390, 400, 410"}},
+      {"type": "show", "say": "Count by tens: 680, 690, 700, 710. After 9 tens comes a new hundred.", "show": {"text": "680, 690, 700, 710"}},
       {
         "type": "choose",
         "say": "397, 398, 399, what comes next?",

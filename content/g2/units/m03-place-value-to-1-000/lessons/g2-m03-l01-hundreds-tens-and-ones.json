@@ -74,7 +74,7 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "These blocks show 243. The 4 means 4 tens.", "look": {"model": {"kind": "base-ten", "hundreds": 2, "tens": 4, "ones": 3}}, "show": {"text": "243 = 2 hundreds, 4 tens, 3 ones"}},
+      {"type": "show", "say": "These blocks show 143. The 4 means 4 tens.", "look": {"model": {"kind": "base-ten", "hundreds": 1, "tens": 4, "ones": 3}}, "show": {"text": "143 = 1 hundred, 4 tens, 3 ones"}},
       {
         "type": "choose",
         "say": "Ten tens make how many ones?",
