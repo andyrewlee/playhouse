@@ -68,7 +68,7 @@ About 6 minutes.
 
 **Say:** "This time, what did I buy? Can I put it in my pocket?"
 
-**Your child:** Looks for a thing. "There's nothing! I just *did* it." That's a **service**. Ask, "Which would you rather do all day, make goods or do services?"
+**Your child:** Looks for a thing. "There's nothing! I just *did* it." That's a **service**. "And the bookmark was a **good**. It's a funny word: here it means a thing you can sell, not the opposite of bad." Ask, "Which would you rather do all day?"
 
 ### Step 5. Record: my two jobs (4 min)
 
@@ -132,7 +132,7 @@ She did not sell them a piano. She did not leave a thing behind. So what did the
 
 **Say:** "What was the most surprising thing that they told you?"
 
-**Your child:** Gets shy. Let them hold the paper and ask one of the four, and you ask the others.
+**Your child:** Gets shy. Let them hold the paper and ask one of the four, in any language they share, and you ask the others.
 
 ## Day 3: Show what you know
 
