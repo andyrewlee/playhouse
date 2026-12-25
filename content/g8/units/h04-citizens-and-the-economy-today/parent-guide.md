@@ -37,6 +37,8 @@ The two halves meet in public arguments. Should we tax foreign goods? Should we 
 - **"High prices are always greed."** Sellers do want more. They wanted more last year, too. Ask what changed.
 - **"If you disagree, you must be a bad person."** They pick it up from the way adults talk. Swap sides with them for one minute, and mean it.
 
+**Marking the writing on day 2.** Mark the thinking, never the opinion. With a pencil, underline what your child wants, circle each fact, and put a star beside the best point *against* them and their answer to it. An underline, two circles and a star is good work. No star? Ask, "What would someone who disagrees say here?"
+
 ## Try it yourself
 
 1. A new video game console sells out, and people resell it for double. Supply, demand or both?

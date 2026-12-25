@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-This is the last check of the course's history and civics strand, so treat it as a conversation between two adults. Take two sittings of about 25 minutes: items 1 to 6, then 7 to 12.
+This is the last check of the course's history and civics strand, so treat it as a conversation between two adults. Most items have three or four parts, so take two sittings of about 35 minutes, items 1 to 6 and then 7 to 12, or four short ones of three items.
 
 - Clear away the notes, cards and screens. Paper, a pencil and a calculator are allowed.
 - Read each question as written, and show the longer ones on paper.

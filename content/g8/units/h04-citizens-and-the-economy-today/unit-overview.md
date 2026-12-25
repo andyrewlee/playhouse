@@ -8,7 +8,7 @@ They learn who does what in a democracy, and practice the quick habit that lets 
 
 No party or politician is praised or blamed anywhere in the unit. Figures that change have a date next to them. When you use the unit later than 2026, look up the new ones together. It's good practice, and the lessons tell you where.
 
-It takes about four weeks at one lesson a week, with three days of about 45 minutes each.
+It takes about four weeks at one lesson a week, with three days of about 45 minutes each. If your quiet time is half an hour, stop at the end of any step and go on from there tomorrow.
 
 ## Lessons at a glance
 
