@@ -4,8 +4,8 @@
  * Most of course.json belongs to one level's pages: the grown-up's prose (each lesson's teacher's
  * edition, each unit's guide and hands-on activities, the level's guide), the screens the child
  * plays, and the check items (each lesson's, each unit's and the level's readiness check). So do the
- * fields only a lesson's or unit's own page reads: each lesson's "I can" line, printable PDFs and
- * source path, and each unit's manipulative PDFs and the meanings of its words. The app bundles an outline of every level with
+ * fields only a lesson's or unit's own page reads: each lesson's "I can" line, printable PDFs,
+ * source path and own meanings of words, and each unit's manipulative PDFs and the meanings of its words. The app bundles an outline of every level with
  * those left out (as empty strings and lists, and no screens or "I can" line, so the outline is
  * still a valid `Course`), and loads one `LevelPart` per level when a page needs it. What stays in
  * the outline is what pages read across levels (Today and the planner, search, standards, the skill
@@ -31,6 +31,8 @@ export interface LessonPart {
 	interactive?: CourseLesson["interactive"]
 	/** The "I can" line for the child; left out when the lesson has none. */
 	objectiveChild?: string
+	/** Meanings that are this lesson's own; left out when its unit's are right for all its words. */
+	words?: UnitWord[]
 	printablePdfs: string[]
 	source: string
 }
@@ -91,6 +93,7 @@ export function levelPart(level: CourseLevel, officialText?: OfficialLookup): Le
 				checks: l.checks,
 				...(l.interactive === undefined ? {} : { interactive: l.interactive }),
 				...(l.objectiveChild === undefined ? {} : { objectiveChild: l.objectiveChild }),
+				...(l.words === undefined ? {} : { words: l.words }),
 				printablePdfs: l.printablePdfs,
 				source: l.source,
 			}
@@ -112,7 +115,7 @@ export function levelPart(level: CourseLevel, officialText?: OfficialLookup): Le
 }
 
 function lessonOutline(lesson: CourseLesson): CourseLesson {
-	const { interactive: _screens, objectiveChild: _iCan, ...rest } = lesson
+	const { interactive: _screens, objectiveChild: _iCan, words: _words, ...rest } = lesson
 	return { ...rest, teacherEdition: [], checks: [], printablePdfs: [], source: "" }
 }
 
@@ -165,6 +168,7 @@ export function applyLevelPart(level: CourseLevel, part: LevelPart): void {
 			l.checks = lesson.checks
 			if (lesson.interactive !== undefined) l.interactive = lesson.interactive
 			if (lesson.objectiveChild !== undefined) l.objectiveChild = lesson.objectiveChild
+			if (lesson.words !== undefined) l.words = lesson.words
 			l.printablePdfs = lesson.printablePdfs
 			l.source = lesson.source
 		}

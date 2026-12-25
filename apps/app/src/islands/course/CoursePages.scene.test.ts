@@ -3,12 +3,13 @@
  * real views with Effect UI's HtmlScene: elements found by role and accessible name, as a screen
  * reader finds them. The shared atoms are given straight to the scene. No DOM.
  */
-import { describe, test } from "bun:test"
+import { describe, expect, test } from "bun:test"
+import { lessonWords } from "@playhouse/curriculum"
 import { Effect, type Scope } from "effect"
 import { Component } from "effect/ui"
 import { HtmlLocator, HtmlScene } from "effect/ui/html/testing"
 import { Locator } from "effect/ui/testing"
-import { courseLevel, courseUnit } from "../../course/data"
+import { courseLesson, courseLevel, courseUnit } from "../../course/data"
 import { parentAttempt, type Attempt } from "../../engine/mastery"
 import type { Played as PlayedLog } from "../../engine/played"
 import { DEFAULT_SETTINGS } from "../../engine/settings"
@@ -133,8 +134,8 @@ describe("Unit page view (HtmlScene)", () => {
 
 describe("Lesson page view (HtmlScene)", () => {
 	const id = "k1-u01-l1"
-	const scene = Effect.fnUntraced(function* () {
-		const s = yield* HtmlScene.make(LessonPageNoDeps, { id, today: "2026-12-16" })
+	const scene = Effect.fnUntraced(function* (lessonId = id) {
+		const s = yield* HtmlScene.make(LessonPageNoDeps, { id: lessonId, today: "2026-12-16" })
 		return s.shared(Settings, DEFAULT_SETTINGS).shared(Attempts, [])
 	})
 
@@ -154,6 +155,22 @@ describe("Lesson page view (HtmlScene)", () => {
 					.toExist()
 					.click(button("Start the screen part"))
 					.emitted(asked(`lesson/${id}/play`))
+			}),
+		))
+
+	test("every word to use has what it means there beside it", () =>
+		run(
+			Effect.gen(function* () {
+				const lesson = courseLesson("g2-m07-l06")!
+				const words = lessonWords(lesson, courseUnit(lesson.unitId))
+				const s = yield* scene(lesson.id)
+				s.expect(HtmlLocator.role("heading", { name: "Words to use" })).toExist()
+				const page = Locator.textOf(s.root)
+				expect(words.length).toBeGreaterThan(0)
+				for (const { word, meaning } of words) {
+					expect(meaning, word).toBeDefined()
+					expect(page).toContain(`${word}${meaning}`)
+				}
 			}),
 		))
 

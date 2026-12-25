@@ -4,7 +4,7 @@
  */
 import { describe, expect, test } from "bun:test"
 import { join } from "node:path"
-import type { CourseLevel } from "@playhouse/curriculum"
+import { lessonWords, type CourseLevel } from "@playhouse/curriculum"
 import { roundTrip } from "../src/canonical/roundtrip"
 import { formatJson, sectionsMarkdown, splitsCleanly, typeFirst } from "../src/canonical/write"
 import { importCanonical, preamble } from "../src/import/canonical"
@@ -225,6 +225,31 @@ describe("the canonical importer", () => {
 			}),
 		})
 		expect(withMeaning!.units[0]!.lessons[0]!.vocabulary).toEqual(["circle", "round"])
+	})
+
+	test("a word that means something else in a later lesson keeps that lesson's meaning", () => {
+		const { level: two } = level({
+			[join(UNIT, "lessons", "kx-u01-l01-circles.json")]: json({
+				...LESSON,
+				vocabulary: [{ word: "scale", meaning: "a tool that weighs" }, "round"],
+			}),
+			[join(UNIT, "lessons", "kx-u01-l02-squares.json")]: json({
+				...LESSON,
+				id: "kx-u01-l02",
+				vocabulary: [{ word: "Scale", meaning: "the numbers beside a graph" }],
+			}),
+		})
+		const unit = two!.units[0]!
+		const [first, second] = unit.lessons
+		expect(unit.words).toEqual([{ word: "scale", meaning: "a tool that weighs" }])
+		expect(first).not.toHaveProperty("words")
+		expect(lessonWords(first!, unit)).toEqual([
+			{ word: "scale", meaning: "a tool that weighs" },
+			{ word: "round", meaning: undefined },
+		])
+		expect(lessonWords(second!, unit)).toEqual([
+			{ word: "Scale", meaning: "the numbers beside a graph" },
+		])
 	})
 
 	test("lessons run in the order unit.json lists them", () => {

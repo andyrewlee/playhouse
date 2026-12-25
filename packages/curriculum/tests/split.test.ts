@@ -23,6 +23,7 @@ function lesson(id: string, play = true): CourseLesson {
 		objective: `Learn ${id}.`,
 		materials: ["blocks"],
 		vocabulary: ["count"],
+		...(play ? { words: [{ word: "count", meaning: `count in ${id}` }] } : {}),
 		teacherEdition: te(id),
 		checks: check(id),
 		...(play ? { interactive: screens(id), objectiveChild: `I can ${id}.` } : {}),
@@ -89,12 +90,13 @@ describe("splitCourse", () => {
 				l.checks,
 				"interactive" in l,
 				"objectiveChild" in l,
+				"words" in l,
 				l.printablePdfs,
 				l.source,
 			]),
 		).toEqual([
-			["k1-u01-l1", "k1-u01-l1", [], [], false, false, [], ""],
-			["k1-u01-l2", "k1-u01-l2", [], [], false, false, [], ""],
+			["k1-u01-l1", "k1-u01-l1", [], [], false, false, false, [], ""],
+			["k1-u01-l2", "k1-u01-l2", [], [], false, false, false, [], ""],
 		])
 	})
 
@@ -136,6 +138,7 @@ describe("splitCourse", () => {
 			checks: check("k1-u01-l1"),
 			interactive: screens("k1-u01-l1"),
 			objectiveChild: "I can k1-u01-l1.",
+			words: [{ word: "count", meaning: "count in k1-u01-l1" }],
 			printablePdfs: ["content/k1-u01-l1.pdf"],
 			source: "content/k1-u01-l1.md",
 		})
@@ -168,6 +171,7 @@ describe("applyLevelPart", () => {
 		expect(level.units[0]!.checks).toEqual(check("u01 check"))
 		expect(level.readiness).toEqual(check("k1 ready"))
 		expect(lessonBefore.objectiveChild).toBe("I can k1-u01-l1.")
+		expect(lessonBefore.words).toEqual([{ word: "count", meaning: "count in k1-u01-l1" }])
 		expect(lessonBefore.printablePdfs).toEqual(["content/k1-u01-l1.pdf"])
 		expect(lessonBefore.source).toBe("content/k1-u01-l1.md")
 		expect(level.units[0]!.manipulativePdfs).toEqual(["content/k1/cards.pdf"])

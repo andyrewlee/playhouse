@@ -161,6 +161,10 @@ function readUnit(ctx: Ctx, unitDir: string, levelId: CourseLevel["id"]): Course
 	if (!unit.lessons.length) warn(ctx, `${src.id} has no lessons`)
 	const words = unitWords(unit.lessons, meanings)
 	if (words.length > 0) unit.words = words
+	for (const lesson of unit.lessons) {
+		const own = ownWords(meanings.get(lesson.id) ?? [], words)
+		if (own.length > 0) lesson.words = own
+	}
 	return unit
 }
 
@@ -182,6 +186,15 @@ function unitWords(
 	return [...words.values()].flatMap(({ word, meaning }) =>
 		meaning === undefined ? [] : [{ word, meaning }],
 	)
+}
+
+/** The meanings a lesson gives that aren't the ones its unit keeps. */
+function ownWords(given: readonly VocabularySource[], unit: readonly UnitWord[]): UnitWord[] {
+	return given.flatMap((v) => {
+		if (typeof v === "string") return []
+		const kept = unit.find((each) => each.word.toLowerCase() === v.word.toLowerCase())
+		return kept?.meaning === v.meaning ? [] : [{ word: v.word, meaning: v.meaning }]
+	})
 }
 
 function readLesson(

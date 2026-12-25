@@ -3,12 +3,13 @@
  * move a level from its old format, and by the round-trip test that keeps this
  * writer and the importer in step.
  */
-import type {
-	CheckItem,
-	CourseLesson,
-	CourseLevel,
-	CourseUnit,
-	TeacherSection,
+import {
+	lessonWords,
+	type CheckItem,
+	type CourseLesson,
+	type CourseLevel,
+	type CourseUnit,
+	type TeacherSection,
 } from "@playhouse/curriculum"
 import type {
 	CheckSource,
@@ -237,10 +238,9 @@ export function levelFiles(level: CourseLevel, levelDir: string): LevelFiles {
 			if (!lesson.teacherEdition.every(splitsCleanly))
 				throw new Error(`${lesson.id} has a teacher's edition section with ## headings inside it`)
 			const base = `${dir}lessons/${lesson.id}`
-			const vocabulary = lesson.vocabulary.map((word): VocabularySource => {
-				const known = unit.words?.find((w) => w.word.toLowerCase() === word.toLowerCase())
-				return known ? { word, meaning: known.meaning } : word
-			})
+			const vocabulary = lessonWords(lesson, unit).map(({ word, meaning }): VocabularySource =>
+				meaning === undefined ? word : { word, meaning },
+			)
 			files.set(base + ".json", formatJson(lessonSource(lesson, levelDir, { vocabulary })))
 			files.set(base + ".md", sectionsMarkdown(lesson.teacherEdition, `# ${lesson.title}`))
 		}

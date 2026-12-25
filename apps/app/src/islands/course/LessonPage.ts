@@ -10,7 +10,7 @@
  */
 import type { CourseLesson, LevelId } from "@playhouse/curriculum"
 import { canMove } from "../../course/movinggames"
-import { freshFor, LEVEL_IDS } from "@playhouse/curriculum"
+import { freshFor, lessonWords, LEVEL_IDS } from "@playhouse/curriculum"
 import { Button } from "@playhouse/uicontext/Button"
 import * as stylex from "@stylexjs/stylex"
 import { Effect, Schema } from "effect"
@@ -49,6 +49,7 @@ import {
 	SampleNote,
 	Sections,
 	StandardsList,
+	WordList,
 } from "./parts"
 
 const Mark = Schema.Literals(["own", "help", "not-yet"])
@@ -365,7 +366,7 @@ export const LessonPageNoDeps = Html.component({
 			Chips(h, lesson.materials, "Materials"),
 			Manipulatives(h, lesson.manipulatives, unit?.manipulativePdfs ?? []),
 			lesson.vocabulary.length > 0 && subTitle("Words to use", "words-title"),
-			Chips(h, lesson.vocabulary, "Vocabulary"),
+			WordList(h, lessonWords(lesson, unit)),
 			LessonLinks(h, lesson.review, "Reviews"),
 			LessonLinks(h, lesson.prerequisites, "Builds on"),
 			LessonLinks(

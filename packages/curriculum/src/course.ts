@@ -266,6 +266,11 @@ export interface CourseLesson {
 	materials: string[]
 	manipulatives: string[]
 	vocabulary: string[]
+	/**
+	 * What a word means in this lesson, for the few whose meaning here isn't the one its unit gives
+	 * (`CourseUnit.words`): a "scale" on a map and on a graph. `lessonWords` reads both.
+	 */
+	words?: UnitWord[]
 	/** Earlier lesson ids this lesson reviews (spaced review). */
 	review: string[]
 	prerequisites: string[]
@@ -311,7 +316,10 @@ export interface CourseUnit {
 	/** End-of-unit check items. */
 	checks: CheckItem[]
 	manipulativePdfs: string[]
-	/** The lessons' vocabulary that has a meaning, each word once, in the order it is taught. */
+	/**
+	 * The lessons' vocabulary that has a meaning, each word once with its first meaning, in the order
+	 * it is taught.
+	 */
 	words?: UnitWord[]
 	/** Manipulative and other pages drawn from specs by @playhouse/printables, printed after `manipulativePdfs` (a family's own, family.ts). */
 	pages?: PrintableSpec[]

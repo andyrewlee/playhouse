@@ -238,6 +238,8 @@ export const TeacherSectionSchema = Schema.Struct({
 	markdown: Schema.String,
 })
 
+const UnitWordSchema = Schema.Struct({ word: Schema.String, meaning: Schema.String })
+
 export const CourseLessonSchema = Schema.Struct({
 	id: Schema.String,
 	level: LevelIdSchema,
@@ -258,6 +260,7 @@ export const CourseLessonSchema = Schema.Struct({
 	materials: mut(Schema.String),
 	manipulatives: mut(Schema.String),
 	vocabulary: mut(Schema.String),
+	words: opt(mut(UnitWordSchema)),
 	review: mut(Schema.String),
 	prerequisites: mut(Schema.String),
 	teacherEdition: mut(TeacherSectionSchema),
@@ -281,7 +284,7 @@ export const CourseUnitSchema = Schema.Struct({
 	activities: mut(TeacherSectionSchema),
 	checks: mut(CheckItemSchema),
 	manipulativePdfs: mut(Schema.String),
-	words: opt(mut(Schema.Struct({ word: Schema.String, meaning: Schema.String }))),
+	words: opt(mut(UnitWordSchema)),
 	pages: opt(mut(PrintableSpecSchema)),
 	lessons: mut(CourseLessonSchema),
 })

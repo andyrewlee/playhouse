@@ -101,6 +101,23 @@ export const styles = stylex.create({
 		fontSize: "0.92rem",
 		maxWidth: "100%",
 	},
+	/** Words with what they mean: one above the other on a phone, side by side where there is room. */
+	words: { maxWidth: "76ch", marginTop: 6, marginInline: 0, marginBottom: 14 },
+	word: {
+		display: "grid",
+		gridTemplateColumns: {
+			default: "minmax(0, 1fr)",
+			"@media (min-width: 600px)": "minmax(0, 11rem) minmax(0, 1fr)",
+		},
+		columnGap: 16,
+		paddingBlock: 8,
+		lineHeight: 1.45,
+		borderBottomWidth: 1,
+		borderBottomStyle: "solid",
+		borderBottomColor: "var(--border)",
+	},
+	term: { fontWeight: 700 },
+	meaning: { margin: 0 },
 	files: {
 		listStyle: "none",
 		padding: 0,
@@ -213,6 +230,38 @@ export const Chips = <M>(h: Html.H<M>, items: ReadonlyArray<string>, label: stri
 		: sx(h.ul, undefined, styles.chips)
 				.attr("aria-label", label)
 				.children(items.map((t, i) => sx(h.li, undefined, styles.chip).key(String(i)).children(t)))
+
+/**
+ * Words to use, each with its meaning beside it. Any without one follow as chips, since the word is
+ * all there is to say.
+ */
+export const WordList = <M>(
+	h: Html.H<M>,
+	words: ReadonlyArray<{ word: string; meaning: string | undefined }>,
+) => [
+	words.some((each) => each.meaning !== undefined) &&
+		sx(h.dl, "word-list", styles.words)
+			.key("word-list")
+			.children(
+				words.flatMap(({ word, meaning }) =>
+					meaning === undefined
+						? []
+						: [
+								sx(h.div, undefined, styles.word)
+									.key(word)
+									.children(
+										sx(h.dt, undefined, styles.term).children(word),
+										sx(h.dd, undefined, styles.meaning).children(meaning),
+									),
+							],
+				),
+			),
+	Chips(
+		h,
+		words.filter((each) => each.meaning === undefined).map((each) => each.word),
+		"Vocabulary",
+	),
+]
 
 /** Folded sections; the first (or every one, when `open`) starts open. `level` is where their Markdown headings start. */
 /** The address of a part of a guide: "day-2" for "Day 2: Practice", "learn" for the parent's own page. */
