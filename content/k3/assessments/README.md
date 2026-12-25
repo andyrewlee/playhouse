@@ -14,6 +14,7 @@ Everything here is meant to feel like a game, never a test. Each check is one-on
 
 - Most items are scored **2** (on their own), **1** (with one light hint) or **0** (not yet). A few are **1/0**.
 - **Secure:** about 80% of a standard's points, with no item at 0. **Developing:** about half or more. **Not yet:** less than half.
+- **If your child stutters, is new to English, moves slowly or freezes at a clock:** when an item says "quickly" or "3 seconds", count in your head, and only until they start to answer. How long the word takes to come out doesn't count, and a stutter isn't a mistake. They can point, show fingers, or find the word you say. If they still freeze, leave the clock out, and give the 2 if they didn't count on fingers or sound the word out. If a stutter has lasted more than a few months or bothers your child, ask their doctor about a speech-language pathologist.
 - Some items say *observe* (notice it during the check) or *portfolio* (score from work your child already made).
 - In phonics checks, anything your child reads themselves uses only the decodable words and sight words taught by then. You read everything else aloud.
 - Each item may have an *app option* using the app's activity types; you still score it yourself.

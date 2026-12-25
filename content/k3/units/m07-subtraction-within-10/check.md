@@ -124,7 +124,7 @@ Tick the score as you go.
 - *Your child:* Subtraction facts within 5 quickly.
 - *Answer:* 3, 3, 0, 1.
 - *Score (tick one):*
-  - ☐ **2**: All 4 right, each within about 3 seconds.
+  - ☐ **2**: All 4 right, each started within about 3 seconds.
   - ☐ **1**: 3 right, or all 4 right but some counted on fingers.
   - ☐ **0**: 2 or more wrong.
 

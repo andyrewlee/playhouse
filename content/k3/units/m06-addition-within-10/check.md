@@ -103,7 +103,7 @@ Tick the score as you go.
 - *Your child:* Answers addition facts within 5 quickly.
 - *Answer:* 4, 4, 5, 5.
 - *Score (tick one):*
-  - ☐ **2**: All 4 right, each within about 3 seconds.
+  - ☐ **2**: All 4 right, each started within about 3 seconds.
   - ☐ **1**: 3 right, or all 4 right but your child counts on fingers for some.
   - ☐ **0**: 2 or more wrong.
 
@@ -111,7 +111,7 @@ Tick the score as you go.
 - *Your child:* Answers addition facts within 5 quickly.
 - *Answer:* 5, 5, 5, 2.
 - *Score (tick one):*
-  - ☐ **2**: All 4 right, each within about 3 seconds.
+  - ☐ **2**: All 4 right, each started within about 3 seconds.
   - ☐ **1**: 3 right, or all 4 right but some counted on fingers.
   - ☐ **0**: 2 or more wrong.
 
@@ -145,7 +145,7 @@ Tick the score as you go.
 - *Watch for:* Does your child switch from acting out the story to just knowing the fact?
 - *Puts together:* K.OA.A.2 and K.OA.A.5 (from k3-m06-l02, k3-m06-l03, k3-m06-l04, k3-m06-l05, k3-m06-l06, k3-m06-l07)
 - *Score (tick one):*
-  - ☐ **2**: Gets 6 for the story and says 5 within about 3 seconds.
+  - ☐ **2**: Gets 6 for the story and starts to say 5 within about 3 seconds.
   - ☐ **1**: Gets one of the two parts on their own, or both with one hint.
   - ☐ **0**: Not yet, even with a hint.
 

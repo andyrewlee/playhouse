@@ -411,7 +411,7 @@
     },
     {
       "id": "k3-ready-3-08",
-      "prompt": "Show all 34 sight word cards, one at a time, quickly. Tick the ones your child reads within about 3 seconds.",
+      "prompt": "Show all 34 sight word cards, one at a time, quickly. Tick the ones your child starts within about 3 seconds.",
       "lookFor": "I, a, the, see, like, is, to, and, go, can, we, my, you, said, look, have, me, here, for, come, play, little, down, was, she, they, are, what, where, do, one, two, three, with. Write down the words they miss for summer practice.",
       "ifNotYet": "Go back to k3-f03-l03 and k3-f09-l05. Then play for a few minutes most days: Sight word cards (k3-pr-sight-word-cards): 3 to 5 cards a day, look, say, spell, say again; play sight word bingo. Find the sight word on a book page; they read it every time it shows up. Try this one again in about three weeks.",
       "standards": ["RF.K.3.c"]

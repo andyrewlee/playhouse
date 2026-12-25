@@ -116,7 +116,7 @@ Tick the score as you go.
 **07.** Show the sight word cards one at a time, quickly. 'Read these snap words as fast as you can!'
 - *You need:* sight word cards
 - *Your child reads (show them these words):* **go can we my like and is the**
-- *Your child:* Reads each sight word within about 3 seconds.
+- *Your child:* Starts each sight word within about 3 seconds.
 - *Answer:* go, can, we, my, like, and, is, the.
 - *Watch for:* Note any word your child misses or sounds out slowly; practice those.
 - *Score (tick one):*

@@ -117,7 +117,7 @@ Tick the score as you go.
 - *Your child:* Facts within 5 fluently.
 - *Answer:* 5, 2, 4, 4, 4.
 - *Score (tick one):*
-  - ☐ **2**: All 5 right, each within about 3 seconds.
+  - ☐ **2**: All 5 right, each started within about 3 seconds.
   - ☐ **1**: 4 of 5, or all right with finger counting.
   - ☐ **0**: 3 or fewer.
 

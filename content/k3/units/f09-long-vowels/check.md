@@ -103,7 +103,7 @@ Tick the score as you go.
 **06.** Show the sight word cards one at a time, quickly. 'Read these snap words as fast as you can!'
 - *You need:* sight word cards
 - *Your child reads (show them these words):* **she they are what play little down was**
-- *Your child:* Reads each sight word within about 3 seconds.
+- *Your child:* Starts each sight word within about 3 seconds.
 - *Answer:* she, they, are, what, play, little, down, was.
 - *Watch for:* Note any word your child misses or sounds out slowly; practice those.
 - *Score (tick one):*

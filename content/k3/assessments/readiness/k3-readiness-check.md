@@ -33,6 +33,7 @@ Do the English days in order, so reading is fresh. The items below are in five s
 - Each section ends with two mixed games that put skills from different strands together, such as reading a story problem and solving it. They are not counted in any standard's points. They show whether they can use their skills together, the way 1st grade will ask them to.
 - **For a child who can't sit long:** do four or five items, let them run, and come back. The 40 minutes don't have to be in one go, and any item can wait for tomorrow.
 - **For a hand that tires:** items 3.19 to 3.22 are all writing. Do one or two in a sitting and spread the rest over the other days.
+- **If your child stutters, is new to English, moves slowly or freezes at a clock:** 1.21, 1.22 and 3.08 ask for speed. Count the 3 seconds in your head, and only until they start to answer. How long the word takes to come out doesn't count, and a stutter isn't a mistake. They can point, show fingers, or find the word you say. If they still freeze, leave the clock out, and give the 2 if they didn't count on fingers or sound the word out.
 - **Stop rule:** Stop the moment they are tired, silly, upset or wiggly, even in the middle. Use the break points. A tired child shows you less than they know; finish another day.
 
 ## What the results mean
@@ -256,7 +257,7 @@ Quick addition: '2 + 1? 3 + 2? 4 + 1? 1 + 1? 0 + 4? 2 + 2?'
 - *Your child:* Adds within 5 fluently.
 - *Answer:* 3, 5, 5, 2, 4, 4.
 - *Score (tick one):*
-  - ☐ **2**: All 6, each within about 3 seconds.
+  - ☐ **2**: All 6, each started within about 3 seconds.
   - ☐ **1**: 5 right, or all 6 right but some counted on fingers.
   - ☐ **0**: 4 or fewer.
 
@@ -639,7 +640,7 @@ Show pairs: cap and cape, pin and pen, hop and hot. 'Read each pair. What's diff
   - ☐ **0**: 3 or fewer.
 
 **3.08** `RF.K.3c`  
-Show all 34 sight word cards, one at a time, quickly. Tick the ones they read within about 3 seconds.
+Show all 34 sight word cards, one at a time, quickly. Tick the ones they start within about 3 seconds.
 - *You need:* sight word cards
 - *Your child reads:* **I a the see like is to and go can we my you said look have me here for come play little down was she they are what where do one two three with**
 - *Your child:* Reads the 34 Kindergarten high-frequency words by sight.
