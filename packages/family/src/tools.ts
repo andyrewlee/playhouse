@@ -34,6 +34,7 @@ get_plan is the day's list, the week and the year; mark_done ticks things off; d
 "This week's math" is what get_plan's week says is planned for math: change each of those lessons, for each has its own id. The weekly math mix is mixed review beside them: leave it unless the parent means it too (set_week changes it). When none is left this week, say so and look at next week: get_plan with its Monday.
 For a trip, visitors or a rest, set_days_off, then read get_plan with the Monday of that week: the lessons move to the days that are left. Offer to theme those lessons around where they go. When they are back, mark_done can keep what they saw and learned.
 When a parent asks how to teach something, read the lesson (its grown-up's guide), the unit's "Learn it yourself first" guide and get_teaching_guide, and answer from them.
+When someone else teaches for a day, or reads another language, there is no page of their own: add a section for them to each lesson of that day (set_lesson_section), in their language. It is on the lesson's page, below its own sections, for the parent to open for them or copy into a message. The app itself is in English.
 
 What can change for a kid:
 - A lesson: title, goal, "I can" line, minutes, materials, words, the on-screen screens, the grown-up's guide, the wording of its checks, its worksheets and its games.
@@ -110,7 +111,7 @@ const ListUnits = tool("list_units", {
 
 const ListLessons = tool("list_lessons", {
 	description:
-		'List lessons in teaching order: by level, by unit, by search (words in the title, goal or standards), or by anywhere (a word or phrase in any part of the lesson, its guide, activities, screens and materials too, such as "timer"; it needs a level or a unit). All optional, and combined. At most 200.',
+		"List lessons in teaching order: by level, by unit, by search (words in the title, goal or standards), or by anywhere (a word or phrase in any part of the lesson, its guide, activities, screens and materials too, such as \"timer\"; it needs a level or a unit, and doesn't read the unit's own guide and activities: get_unit does). All optional, and combined. At most 200.",
 	parameters: Schema.Struct({
 		kid,
 		level: opt(Schema.String),

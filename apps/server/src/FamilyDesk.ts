@@ -218,10 +218,8 @@ export const openDesk = (parts: DeskParts, caller: Caller): FamilyDesk => {
 			)
 			const was = [
 				change.level !== undefined && level !== kid.level && `level: ${LEVEL_NAMES[kid.level]}`,
-				change.interests !== undefined &&
-					kid.interests.length > 0 &&
-					`interests: ${kid.interests.join(", ")}`,
-				change.notes !== undefined && kid.notes !== "" && `notes: ${kid.notes}`,
+				change.interests !== undefined && `interests: ${kid.interests.join(", ") || "none"}`,
+				change.notes !== undefined && `notes: ${kid.notes || "none"}`,
 				...SUBJECTS_APART.map((subject) => {
 					const before = had[subject] ?? kid.level
 					return (
@@ -240,7 +238,7 @@ export const openDesk = (parts: DeskParts, caller: Caller): FamilyDesk => {
 					: `Saved for ${kid.name}.`,
 				...(change.timers === false
 					? [
-							'Timers are off: the math mix is never timed, and a lesson or unit page that uses a timer tells the parent to play without it. The lessons themselves still say "timer" where they did. To take it out of the ones coming up, find them with list_lessons (a level, and anywhere: "timer").',
+							'Timers are off: the math mix is never timed, and a lesson or unit page that uses a timer tells the parent to play without it. The lessons themselves still say "timer" where they did. To take it out of the ones coming up, find them with list_lessons (a level, and anywhere: "timer"; it reads lessons only, so look at the unit\'s activities with get_unit too).',
 						]
 					: []),
 			].join("\n")

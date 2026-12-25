@@ -371,11 +371,15 @@ export function againFor(
 	const days = tracks.flatMap((t) => t.steps).filter((s) => s.lessonId === id).length
 	const stands = standing(tracks, id, ticked(log), child.touchedBefore(dayAfter(today, 1)))
 	const at = now.toISOString()
+	const kept = ticked(log).some((e) => e.key.startsWith(`${id}:`))
+	const record = kept
+		? "The days it was done before stay in the school record."
+		: "It was tried on screen but never ticked, so the school record has no day for it (mark_done adds one)."
 	if (remove) {
 		if (!stands?.note) throw new NotSaved(`"${title}" isn't waiting to be done again.`)
 		return {
 			log: mergeLogs(log, [{ ...stands.note, at, off: true }]),
-			said: `Took "${title}" off ${kid.name}'s list again. It counts as done, as before.`,
+			said: `Took "${title}" off ${kid.name}'s list again. The plan goes on from it, as before.${kept ? "" : ` ${record}`}`,
 		}
 	}
 	if (!stands)
@@ -390,7 +394,7 @@ export function againFor(
 	const isToday = plan.blocks.some((b) => b.kind === "step" && !b.done && b.step.lessonId === id)
 	return {
 		log: next,
-		said: `"${title}" is back on ${kid.name}'s list, from ${isToday ? "today" : ahead.day}${days > 1 ? `, for its ${days} days` : ""}. What comes after it waits. The days it was done before stay in the school record. The parent can take it off on the lesson's page, and you can with remove: true (undo doesn't reach it).${isToday ? " A tick on today's list now counts as doing it again, so leave it unticked until then." : ""}`,
+		said: `"${title}" is back on ${kid.name}'s list, from ${isToday ? "today" : ahead.day}${days > 1 ? `, for its ${days} days` : ""}. What comes after it waits. ${record} The parent can take it off on the lesson's page, and you can with remove: true (undo doesn't reach it).${isToday ? " A tick on today's list now counts as doing it again, so leave it unticked until then." : ""}`,
 	}
 }
 
