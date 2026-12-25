@@ -84,6 +84,9 @@ const host = () => document.body
 const all = (selector: string) => [...host().querySelectorAll<HTMLElement>(selector)]
 const named = (text: string) => all("button").find((b) => b.textContent?.trim() === text)
 
+/** A game's seed comes from the clock when it opens; here it is always this one, so every run is the same. */
+const SEED = 12_345
+
 async function open(path: string) {
 	await root?.unmount()
 	localStorage.clear()
@@ -97,8 +100,14 @@ async function open(path: string) {
 	window.location.hash = `#/${path}`
 	const el = document.createElement("div")
 	document.body.replaceChildren(el)
-	root = await T.mountApp(el)
-	await T.act(async () => {})
+	const realNow = Date.now
+	Date.now = () => realNow() - (realNow() % 100_000) + SEED
+	try {
+		root = await T.mountApp(el)
+		await T.act(async () => {})
+	} finally {
+		Date.now = realNow
+	}
 }
 
 /** Turns the frames for this many seconds of the game. */
@@ -410,6 +419,21 @@ describe("the moving games", () => {
 
 	test("marching on clears what was said about the last one, and the keyboard is never left on nothing", async () => {
 		await open(`game/march/${lesson}`)
+		const { askFrom, movingGame } = await import("../course/movinggames")
+		const { courseLesson } = await import("../course/data")
+		const { questionsFor } = await import("./questions")
+		const questions = questionsFor(
+			movingGame("march", courseLesson(lesson)!)!,
+			askFrom(SEED, "steady"),
+		)
+		/** Whether the card that is here now is a wrong answer. */
+		const isWrong = () => {
+			const say = host().querySelector(".prompt-text")?.textContent
+			const q = questions.find((each) => each.say === say)
+			const card = host().querySelector("[data-move=freeze]")?.getAttribute("aria-label")
+			if (q?.aim !== "pick" || !card) return false
+			return card !== `${q.choices[q.answer]!.label}: Freeze`
+		}
 		const real = { frame: window.requestAnimationFrame, now: performance.now }
 		frames = []
 		clock = performance.now()
@@ -425,16 +449,17 @@ describe("the moving games", () => {
 		expect(document.activeElement === host().querySelector(".play-stage")).toBe(true)
 		let seen = 0
 		for (let i = 0; i < 40 && seen < 2; i++) {
-			await key("ArrowDown")
+			const wrong = isWrong()
+			await key(wrong ? "ArrowDown" : "ArrowUp")
 			await turn(0.2)
-			if (caption()?.startsWith("That's")) {
+			if (wrong && caption()?.startsWith("That's")) {
 				seen++
 				// so soon after an answer, another move doesn't count
 				await turn(0.5)
 				await key("ArrowUp")
 				await turn(0.2)
 				expect(caption()).toBe("")
-			} else await turn(3)
+			} else await turn(1)
 		}
 		expect(seen).toBe(2)
 		// an answer that has gone by gives the keyboard back; a button outside the game keeps it
