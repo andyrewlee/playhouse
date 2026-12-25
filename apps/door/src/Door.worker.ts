@@ -66,6 +66,15 @@ const roles = new Map<
 const madeFor = (note: unknown, agent: string) =>
 	typeof note === "object" && note !== null && "agent" in note && note.agent === agent
 
+/**
+ * The parent as the sign-in library knows them. It writes this into every code and token, and a code
+ * travels in an address, so it is a digest of their email and never the email itself.
+ */
+const holderOf = async (person: string) =>
+	[...new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(person)))]
+		.map((byte) => byte.toString(16).padStart(2, "0"))
+		.join("")
+
 /** Ends a parent's grants with their tokens: one agent's, or all of them. */
 const endGrants = async (
 	env: Env,
@@ -74,16 +83,17 @@ const endGrants = async (
 	agent?: string,
 ) => {
 	const oauth = auth.getOAuthApi(env)
+	const holder = await holderOf(person)
 	let cursor: string | undefined
 	// a parent has a few grants; the bound only stops a store that repeats a page
 	for (let page = 0; page < 20; page++) {
-		const grants = await oauth.listUserGrants(person, {
+		const grants = await oauth.listUserGrants(holder, {
 			limit: 50,
 			...(cursor === undefined ? {} : { cursor }),
 		})
 		for (const grant of grants.items)
 			if (agent === undefined || madeFor(grant.metadata, agent))
-				await oauth.revokeGrant(grant.id, person)
+				await oauth.revokeGrant(grant.id, holder)
 		cursor = grants.cursor
 		if (cursor === undefined) break
 	}
@@ -236,7 +246,7 @@ const answered = async (request: Request, env: Env, auth: OAuthAuthorizationServ
 		return page(403, `Playhouse couldn't connect this agent. ${await connected.text()}`)
 	const { redirectTo } = await oauth.completeAuthorization({
 		request: approved.request,
-		userId: person,
+		userId: await holderOf(person),
 		metadata: { agent, client: waiting.client.name },
 		scope: approved.request.scope,
 		props: { person, agent } satisfies Grant,

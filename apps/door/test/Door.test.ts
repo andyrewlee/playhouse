@@ -117,6 +117,9 @@ test("an agent is connected for the parent who said yes, in the browser it was s
 			}),
 		})
 	).json()) as { readonly access_token: string; readonly refresh_token: string }
+	// what a parent's agent keeps, and what passed through its address bar, doesn't say who they are
+	for (const given of [code, tokens.access_token, tokens.refresh_token])
+		expect(given).not.toContain("ada")
 	const call = (headers: Record<string, string>, body = "{}") =>
 		ask("/mcp", { method: "POST", headers, body })
 	const claims = { [PERSON_HEADER]: "eve@example.com", [AGENT_HEADER]: "agent_x" }
@@ -161,8 +164,10 @@ test("an agent is connected for the parent who said yes, in the browser it was s
 	expect((await forget({})).status).toBe(400)
 	expect((await forget({ [PERSON_HEADER]: "da@example.com" })).status).toBe(200)
 	expect((await call(signed)).status).toBe(200)
-	expect(kv.all()).toContain(person)
+	const kept = () => kv.all().match(/grant:|token:/gu)?.length ?? 0
+	expect(kept()).toBeGreaterThan(0)
 	expect((await forget({ [PERSON_HEADER]: person })).status).toBe(200)
+	expect(kept()).toBe(0)
 	expect(kv.all()).not.toContain(person)
 	expect((await call(signed)).status).toBe(401)
 	const again = await ask("/oauth/token", {

@@ -168,7 +168,7 @@ if (import.meta.main) {
 		)
 		must(hello.result.serverInfo.name === "playhouse", "it opens with an older client's initialize")
 		const { tools } = (await json(await rpc("tools/list", {}))).result
-		must(tools.length === 35, `it sees every tool (${tools.length})`)
+		must(tools.length === 36, `it sees every tool (${tools.length})`)
 		const on = { kid: "Check kid" }
 		must((await tool("list_kids")).text.includes("Check kid"), "list_kids")
 		const today = JSON.parse((await tool("get_plan", on)).text)
