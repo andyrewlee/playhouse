@@ -12,7 +12,7 @@ Nobody reads an information book like a story every time. Readers jump to the pa
 
 About 15 minutes.
 
-- Make the mini-book: fold 3 sheets of paper in half and staple them on the fold. Copy the contents inside the front cover, one part on each page after that, and the glossary on page 5, right after Visiting the Vet. The empty pages at the back are for a part your child adds on Day 2. Leave the page corners blank: your child numbers them.
+- Make the mini-book: fold 3 sheets of paper in half and staple them on the fold. Copy the contents inside the front cover, one part on each page after that, and the glossary on page 5, right after Visiting the Vet. Printing the text, cutting it apart and taping the parts in is quicker. The empty pages at the back are for a part your child adds on Day 2. Leave the page corners blank: your child numbers them.
 - Draw the Pet Care app page on a sheet of paper: a screen box, a menu row across the top with an icon and a word for each choice, and the welcome sentence under it.
 - Gather 3 information books from home or the library. At least one should have a table of contents.
 - Set out a kitchen timer, a pencil, crayons and sticky notes.

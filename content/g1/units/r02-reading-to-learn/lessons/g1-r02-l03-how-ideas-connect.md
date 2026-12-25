@@ -160,7 +160,7 @@ Lay the cards in a row as a "program" with two bugs: swap the flower and the gre
 
 **You need:** a pile of about 20 dried beans or paper clips
 
-Take turns adding a link to a spoken chain. The first player starts: "It rained, so the ground got wet." The next player must start with the end of the last sentence: "The ground got wet, so worms came out." Each good link earns a bean. You choose because or so each time, and you may challenge a link that isn't really a cause ("The worms came out, so the moon rose"). If the challenge is right, the challenger takes the bean instead. If a player can't add a link by the count of five, the other player takes 2 beans and starts a new chain. First to 10 beans wins.
+Take turns adding a link to a spoken chain. The first player starts: "It rained, so the ground got wet." The next player must start with the end of the last sentence: "The ground got wet, so worms came out." Each good link earns a bean. You choose because or so each time, and you may challenge a link that isn't really a cause ("The worms came out, so the moon rose"). If the challenge is right, the challenger takes the bean instead. There's no hurry: a player who can't think of a link says "Pass", and the other player takes 2 beans and starts a new chain. First to 10 beans wins.
 
 ### Seed hunt (6 min)
 
