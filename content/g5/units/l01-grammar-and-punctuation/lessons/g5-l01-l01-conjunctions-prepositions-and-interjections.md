@@ -138,7 +138,7 @@ Write the rule on the strip: "after, before and since are always prepositions." 
 
 **You need:** all 28 word cards, paper and a pencil for the score
 
-Deal five cards to each player; the rest is the draw pile. On your turn, play a card and say a sentence with it about someone in the family. The other player, the interviewer, asks "What's your job?" and you answer for the word: "I'm because. I join two ideas and give the reason." If the interviewer agrees, keep the card as a point and draw. If not, it goes under the pile. Starred cards are worth 2 points, but the interviewer picks the job you must use: "Since, as a conjunction!" When the pile runs out, the player with the most points wins. The choice that matters: play a starred card while you have a sentence ready, or save it.
+Deal five cards to each player; the rest is the draw pile. On your turn, play a card and say a sentence with it about someone in the family. The other player, the interviewer, asks "What's your job?" and you answer for the word: "I'm because. I join two ideas and give the reason." If the job is right, keep the card as a point and draw. If not, it goes under the pile. Settle an argument with the finger test from Step 4. Starred cards are worth 2 points, but the interviewer picks the job you must use: "Since, as a conjunction!" When the pile runs out, the player with the most points wins. The choice that matters: play a starred card while you have a sentence ready, or save it.
 
 ### Clue by clue (8 min)
 

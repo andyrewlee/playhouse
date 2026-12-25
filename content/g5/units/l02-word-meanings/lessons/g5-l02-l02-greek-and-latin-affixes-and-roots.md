@@ -135,7 +135,7 @@ Your child writes the machine's steps: 1. Match a prefix card to the start. 2. M
 
 **You need:** the root and affix cards shuffled face down, a dictionary, paper and a pencil for the score
 
-Each player draws five cards. On your turn, lay down cards from your hand that build a real word, say the word and its built meaning ("inter, rupt, ion: the act of breaking in between") and score 1 point per card used. The other player may challenge with the dictionary: if the word isn't real or the meaning is far off, you score nothing that turn. Then draw back up to five. You may also pass and swap two cards. First to 15 points wins. The real choice: play a short word now, or hold cards for a four-card word worth more.
+Each player draws five cards. On your turn, lay down cards from your hand that build a real word, say the word and its built meaning ("inter, rupt, ion: the act of breaking in between") and score 1 point per card used. The other player may challenge with the dictionary: if the word isn't real or the meaning is far off, you score nothing that turn. Then draw back up to five. You may also pass and swap two cards. First to 10 points wins, or whoever is ahead when the pile is gone and nobody can build. The real choice: play a short word now, or hold cards for a four-card word worth more.
 
 ### Root family webs (8 min)
 

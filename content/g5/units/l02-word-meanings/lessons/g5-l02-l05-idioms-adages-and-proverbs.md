@@ -135,7 +135,7 @@ You play a talking machine that knows only single word meanings. Your child says
 
 **You need:** the saying cards, eight blank cards and a pencil
 
-Together, write a short situation card for each saying ("Kofi told everyone he'd win the race, then tripped at the start"). Mix all 16 cards face down in rows. On your turn, flip two. If a saying and a situation fit, explain why and keep the pair. If they don't officially match but you can argue they fit, make your case: the other player decides whether you keep them. Otherwise, flip them back and the turn passes. The player with the most pairs wins.
+Together, write a short situation card for each saying ("Kofi told everyone he'd win the race, then tripped at the start"). Mix all 16 cards face down in rows. On your turn, flip two. If a saying and a situation fit, explain why and keep the pair. If they don't officially match but you can argue they fit, make your case: you keep them unless the other player can say what doesn't fit. Otherwise, flip them back and the turn passes. The player with the most pairs wins.
 
 ### Idiom charades (8 min)
 
