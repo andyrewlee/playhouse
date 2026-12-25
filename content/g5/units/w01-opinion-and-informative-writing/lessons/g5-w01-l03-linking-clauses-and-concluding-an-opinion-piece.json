@@ -126,7 +126,7 @@
       {
         "type": "choose",
         "say": "Which sentence uses a linking clause to join a reason and its evidence?",
-        "options": [{"text": "We should turn off screens early. Bright light. Sleep."}, {"text": "We should turn off screens early, and also games and stuff."}, {"text": "We should turn off screens early, since bright light can make it harder to fall asleep."}],
+        "options": [{"text": "We should turn off screens early. Because bright light keeps us awake."}, {"text": "We should turn off screens early, and also games and stuff."}, {"text": "We should turn off screens early, since bright light can make it harder to fall asleep."}],
         "answer": 2,
         "hints": [
           "A linking clause starts with a word like because, since or although and has its own subject and verb. Which sentence has one?",
@@ -148,7 +148,7 @@
       {
         "type": "choose",
         "say": "Which is the best concluding section for Ava's piece?",
-        "options": [{"text": "Screens were invented a long time ago."}, {"text": "For all these reasons, our family should try screen-free Wednesdays. We would talk more, pick up our hobbies and sleep better. Let's try it for one month."}, {"text": "Also, screen-free nights would save electricity, which is another reason."}],
+        "options": [{"text": "I think our family should have one screen-free night every week, specifically every Wednesday."}, {"text": "For all these reasons, our family should try screen-free Wednesdays. We would talk more, pick up our hobbies and sleep better. Let's try it for one month."}, {"text": "Also, screen-free nights would save electricity, which is another reason."}],
         "answer": 1,
         "hints": [
           "A conclusion goes back to the opinion. Which choice mentions screen-free Wednesdays?",

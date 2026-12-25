@@ -89,7 +89,7 @@
       {
         "type": "choose",
         "say": "Mateo's reasons are math, new foods, then taking care of your family. Why did he put taking care of your family last?",
-        "options": [{"text": "It's his most important reason, so he saved it for the end."}, {"text": "It's the shortest reason."}, {"text": "He picked the order at random."}],
+        "options": [{"text": "It's his most important reason, so he saved it for the end."}, {"text": "It's the part of his story that happened last."}, {"text": "He picked the order at random."}],
         "answer": 0,
         "hints": [
           "Look at the words that start his last reason paragraph. What do they tell you?",

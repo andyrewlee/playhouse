@@ -91,7 +91,7 @@
       {
         "type": "choose",
         "say": "Lena wants the town to fix an ugly, empty lot. Which structure fits her purpose best?",
-        "options": [{"text": "Comparing two choices"}, {"text": "Problem and solution"}, {"text": "A story of her day"}],
+        "options": [{"text": "Comparing two choices"}, {"text": "Problem and solution"}, {"text": "Reasons"}],
         "answer": 1,
         "hints": [
           "Is Lena choosing between two things, or is something wrong that needs fixing?",
@@ -143,7 +143,7 @@
       {
         "type": "choose",
         "say": "Which introduction would help a reader who has never been to Maple Street?",
-        "options": [{"text": "The lot is gross. Fix it."}, {"text": "Gardens grow plants."}, {"text": "I walk past an empty lot full of weeds, glass and trash every day. The town should turn it into a garden."}],
+        "options": [{"text": "The lot is gross. Fix it."}, {"text": "The town should turn it into a garden. It would be better."}, {"text": "I walk past an empty lot full of weeds, glass and trash every day. The town should turn it into a garden."}],
         "answer": 2,
         "hints": [
           "A new reader needs to picture the place. Which introduction tells what the lot is like?",

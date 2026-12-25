@@ -104,7 +104,7 @@
       {
         "type": "choose",
         "say": "Which sentence states Sam's focus?",
-        "options": [{"text": "Crabs have hard shells."}, {"text": "In this piece, you'll learn the three main tricks an octopus uses to escape."}, {"text": "The ocean is very big."}],
+        "options": [{"text": "Crabs have hard shells."}, {"text": "In this piece, you'll learn the three main tricks an octopus uses to escape."}, {"text": "An octopus can change color in less than a second."}],
         "answer": 1,
         "hints": [
           "The focus tells the reader exactly what this piece will explain. Which sentence tells you what you'll learn?",
