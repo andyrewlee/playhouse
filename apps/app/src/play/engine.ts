@@ -124,7 +124,13 @@ export interface Option {
 }
 
 export type PlayEvent =
-	| { readonly t: "asked"; readonly say: string; readonly label: string }
+	/** `player` is whose turn it is, 0 or 1. */
+	| {
+			readonly t: "asked"
+			readonly say: string
+			readonly label: string
+			readonly player: number
+	  }
 	| {
 			readonly t: "right"
 			readonly label: string
@@ -140,6 +146,7 @@ export type PlayEvent =
 			readonly first: boolean
 			/** What went wrong on the way, if anything did. */
 			readonly missed: Missed | null
+			readonly player: number
 	  }
 	| { readonly t: "nudge"; readonly say: string }
 	| { readonly t: "done"; readonly firsts: number; readonly total: number }
@@ -164,8 +171,8 @@ interface Turn {
 	/** What was chosen wrongly the first time. */
 	readonly chose: readonly string[]
 }
-/** How many other questions come before one that was missed. */
-const BETWEEN = 2
+/** How many of the player's other questions come before one that was missed; two players' turns lie between, too. */
+const BETWEEN = { alone: 2, two: 1 } as const
 const MOST_CHOSEN = 6
 
 /**
@@ -266,6 +273,8 @@ const MOVES_FOR: Readonly<
 export interface PlayOptions {
 	readonly spec: Pick<PlaySpec, "you" | "do" | "things">
 	readonly questions: readonly Question[]
+	/** A second player's own questions: the two take turns, and fill one score together. */
+	readonly second?: readonly Question[] | undefined
 	readonly seed: number
 	readonly width?: number
 	/** Slower, for "reduce motion" and the gentle pace. */
@@ -278,7 +287,8 @@ export class Play {
 	readonly you: You
 	readonly does: Do
 	readonly path: Path
-	readonly questions: readonly Question[]
+	/** How many questions the game has, both players' together, not counting those asked again. */
+	readonly total: number
 	width: number
 	time = 0
 	phase: Phase = "ask"
@@ -292,6 +302,10 @@ export class Play {
 	selected: string | null = null
 	/** Right without a miss, so far. */
 	firsts = 0
+	/** Whose turn it is. */
+	player = 0
+	/** Questions got right, however many tries they took: it only goes up, to `total`. */
+	stars = 0
 
 	private readonly rng: Rng
 	private readonly pace: number
@@ -300,8 +314,10 @@ export class Play {
 	private events: PlayEvent[] = []
 	private since = 0
 	private quiet = 0
-	private readonly turns: Turn[]
-	private turn = 0
+	/** What each player is still to be asked. */
+	private readonly turns: Turn[][]
+	private turn: Turn | undefined
+	private begun = 0
 	private misses = 0
 	/** What was chosen wrongly, and the things it was chosen for, when a question has several. */
 	private wrongs: string[] = []
@@ -323,34 +339,58 @@ export class Play {
 	private cameBy = new Map<string, number>()
 	private readonly seated: boolean
 
-	constructor({ spec, questions, seed, width = 1600, calm = false, seated = false }: PlayOptions) {
+	constructor({
+		spec,
+		questions,
+		second,
+		seed,
+		width = 1600,
+		calm = false,
+		seated = false,
+	}: PlayOptions) {
 		this.seated = seated
 		this.you = spec.you
 		this.does = spec.do ?? "touch"
 		this.path = spec.things?.path ?? PATHS_FOR[spec.you][0]!
-		this.questions = questions
-		this.turns = questions.map((question) => ({ question, again: false, chose: [] }))
+		this.turns = (second === undefined ? [questions] : [questions, second]).map((all) =>
+			all.map((question) => ({ question, again: false, chose: [] })),
+		)
+		this.total = questions.length + (second?.length ?? 0)
 		this.width = width
 		this.rng = makeRng(seed)
 		this.pace = PACE[spec.things?.speed ?? "steady"] * (calm ? 0.55 : 1)
 		this.size = SIZE[spec.things?.size ?? "medium"]
 		this.most = spec.things?.atOnce
-		if (questions.length === 0) this.phase = "done"
+		this.turn = this.take(0)
+		if (this.turn === undefined) this.phase = "done"
 		else this.begin()
 	}
 
 	get question(): Question | undefined {
-		return this.turns[this.turn]?.question
+		return this.turn?.question
 	}
 
 	/** Whether this question is being asked again, having been missed. */
 	get again(): boolean {
-		return this.turns[this.turn]?.again ?? false
+		return this.turn?.again ?? false
 	}
 
 	/** How many of the game's own questions came before this one. */
 	get index(): number {
-		return Math.max(0, this.turns.slice(0, this.turn + 1).filter((turn) => !turn.again).length - 1)
+		return Math.max(0, this.begun - 1)
+	}
+
+	/** The next question: `player`'s, or the other's when they have none left. */
+	private take(player: number): Turn | undefined {
+		const all = this.turns.length
+		const who = (this.turns[player]?.length ?? 0) > 0 ? player : (player + 1) % all
+		const turn = this.turns[who]!.shift()
+		if (turn === undefined) return undefined
+		// the next player's hero starts from where that player is
+		if (who !== this.player) this.heroes = []
+		this.player = who
+		if (!turn.again) this.begun++
+		return turn
 	}
 
 	/** True when heroes and bodies answer one thing at a time, where hands and pilots can carry. */
@@ -517,7 +557,7 @@ export class Play {
 		this.fill()
 		this.version++
 		const say = this.again ? `Here's this one again. ${q.say}` : q.say
-		this.events.push({ t: "asked", say, label: this.showLabel() })
+		this.events.push({ t: "asked", say, label: this.showLabel(), player: this.player })
 	}
 
 	/** Words for the thing shown beside the question, when it isn't in the question's own words. */
@@ -1214,13 +1254,14 @@ export class Play {
 		this.after(key)
 		if (!complete) {
 			const label = this.showLabel()
-			if (label !== "") this.events.push({ t: "asked", say: "", label })
+			if (label !== "") this.events.push({ t: "asked", say: "", label, player: this.player })
 			return
 		}
 		this.since = 0
 		const first = this.misses === 0
-		const { again, chose } = this.turns[this.turn]!
+		const { again, chose } = this.turn!
 		if (first && !again) this.firsts++
+		if (!again) this.stars++
 		const missed: Missed | null = first
 			? null
 			: {
@@ -1230,12 +1271,12 @@ export class Play {
 					shown: this.misses >= 3,
 				}
 		if (missed && !again)
-			this.turns.splice(this.turn + 1 + BETWEEN, 0, {
+			this.turns[this.player]!.splice(this.turns.length > 1 ? BETWEEN.two : BETWEEN.alone, 0, {
 				question: askedAgain(q, this.slipped),
 				again: true,
 				chose: missed.chose,
 			})
-		this.events.push({ t: "round", first, missed })
+		this.events.push({ t: "round", first, missed, player: this.player })
 	}
 
 	/** One of a question's several things was given a wrong answer. */
@@ -1288,8 +1329,9 @@ export class Play {
 	}
 
 	private next(): void {
-		if (this.turn + 1 < this.turns.length) {
-			this.turn++
+		const next = this.take((this.player + 1) % this.turns.length)
+		if (next !== undefined) {
+			this.turn = next
 			this.begin()
 			this.moveThings()
 			return
@@ -1298,7 +1340,7 @@ export class Play {
 		this.things = []
 		this.options = []
 		this.version++
-		this.events.push({ t: "done", firsts: this.firsts, total: this.questions.length })
+		this.events.push({ t: "done", firsts: this.firsts, total: this.total })
 	}
 
 	/** The screen changed shape. */

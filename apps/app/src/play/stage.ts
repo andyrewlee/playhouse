@@ -24,6 +24,9 @@ const Named = { key: Schema.String, label: Schema.String, visual: Drawn }
 export const Snap = Schema.Struct({
 	index: Schema.Finite,
 	total: Schema.Finite,
+	/** Whose turn it is, 0 or 1, and the questions the players have got right together. */
+	player: Schema.Finite,
+	stars: Schema.Finite,
 	/** Asked before in this game, and missed. */
 	again: Schema.Boolean,
 	say: Schema.String,
@@ -68,7 +71,9 @@ export const snapOf = (play: Play): Snap => {
 	const { got, need } = play.progress
 	return {
 		index: play.index,
-		total: play.questions.length,
+		total: play.total,
+		player: play.player,
+		stars: play.stars,
 		again: play.again,
 		say: play.question?.say ?? "",
 		show: play.show ?? null,
@@ -130,6 +135,8 @@ export const Stage = Mount.makeStream(
 		args: {
 			spec: Schema.Unknown as unknown as Schema.Codec<PlaySpec>,
 			questions: Schema.Unknown as unknown as Schema.Codec<readonly Question[]>,
+			/** The second player's questions, when two take turns. */
+			second: Schema.NullOr(Schema.Unknown as unknown as Schema.Codec<readonly Question[]>),
 			seed: Schema.Finite,
 			calm: Schema.Boolean,
 			camera: Schema.Boolean,
@@ -139,7 +146,7 @@ export const Stage = Mount.makeStream(
 			checked: Schema.Boolean,
 		},
 	},
-	(node: HTMLElement, { spec, questions, seed, calm, camera, seated, checked }) =>
+	(node: HTMLElement, { spec, questions, second, seed, calm, camera, seated, checked }) =>
 		Stream.callback<StageReport>(
 			Effect.fnUntraced(function* (queue) {
 				const send = (report: StageReport) => {
@@ -150,7 +157,15 @@ export const Stage = Mount.makeStream(
 					return box.height > 0 ? Math.max(420, (HEIGHT * box.width) / box.height) : 1600
 				}
 				const still = globalThis.matchMedia?.("(prefers-reduced-motion: reduce)").matches ?? false
-				const play = new Play({ spec, questions, seed, width: wide(), calm: calm || still, seated })
+				const play = new Play({
+					spec,
+					questions,
+					second: second ?? undefined,
+					seed,
+					width: wide(),
+					calm: calm || still,
+					seated,
+				})
 
 				// ---- touch, mouse and keys
 				type Finger = Hand & { at: number; done: boolean }
@@ -250,7 +265,7 @@ export const Stage = Mount.makeStream(
 
 				// ---- the camera
 				const leave = yield* Effect.abortSignal
-				const bodies = new Bodies({ you: play.you, seated })
+				const bodies = new Bodies({ you: play.you, seated, two: second !== null })
 				let seen: Input | null = null
 				let seenAt = 0
 				let anybody: boolean | null = null
@@ -291,6 +306,7 @@ export const Stage = Mount.makeStream(
 					while (!over) {
 						const poses = await opened.next()
 						const time = performance.now() / 1000
+						bodies.turn = play.player
 						const input = bodies.read(poses, time, play.width, opened.aspect())
 						const waiting = seen?.moves ?? []
 						const jumped = new Set(seen?.heroes.filter((h) => h.jump).map((h) => h.player))

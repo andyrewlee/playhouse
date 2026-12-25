@@ -68,7 +68,7 @@ const FREEZE = { steps: 4, seconds: 0.7, within: 2.5, arm: 1.3, leg: 0.7, body: 
 const CLAP = { apart: 0.9, together: 0.42, speed: 3 }
 
 /** How well the camera sees the players, for the set-up check: what to do about it, or "good". */
-export type Fit = "nobody" | "back" | "closer" | "middle" | "hands" | "good"
+export type Fit = "nobody" | "another" | "back" | "closer" | "middle" | "hands" | "good"
 
 const clamp = (v: number, lo: number, hi: number) => Math.max(lo, Math.min(hi, v))
 const away = (a: Point, b: Point) => Math.hypot(a.x - b.x, a.y - b.y)
@@ -90,6 +90,8 @@ interface Arm {
 
 interface Body {
 	readonly player: number
+	/** Of two who take turns: on the screen's left, 0, or right, 1. */
+	place: number
 	seen: number
 	/** The middle of the shoulders, smoothed, in picture heights, and how fast it goes. */
 	x: number
@@ -139,6 +141,8 @@ export interface BodiesOptions {
 	readonly most?: number
 	/** Playing in a chair: leaning is stepping, both hands up is jumping, ducking is squatting. */
 	readonly seated?: boolean
+	/** Two players who take turns, side by side: 0 stands on the screen's left, 1 on its right. */
+	readonly two?: boolean
 }
 
 export class Bodies {
@@ -146,13 +150,17 @@ export class Bodies {
 	fit: Fit = "nobody"
 	/** Seconds that somebody has held a hand up high. */
 	raised = 0
+	/** Whose turn it is, when two take turns: only that one answers. */
+	turn = 0
 	private bodies: Body[] = []
 	private last: number | null = null
 	private readonly you: You
 	private readonly most: number
 	private readonly seated: boolean
+	private readonly two: boolean
 
-	constructor({ you, most = MOST_PLAYERS, seated = false }: BodiesOptions) {
+	constructor({ you, two = false, most = two ? 2 : MOST_PLAYERS, seated = false }: BodiesOptions) {
+		this.two = two
 		this.you = you
 		this.most = most
 		this.seated = seated
@@ -189,7 +197,9 @@ export class Bodies {
 			const person = measure(pose, aspect)
 			return person === undefined ? [] : [person]
 		})
-		for (const [person, body] of this.match(people, time)) {
+		const matched = this.match(people, time)
+		this.takeSides()
+		for (const [person, body] of matched) {
 			this.follow(body, person, dt, time)
 			const room = {
 				left: (aspect - body.x) / body.size,
@@ -200,7 +210,7 @@ export class Bodies {
 			for (const side of ["l", "r"] as const) {
 				const was = body.arms.get(side)
 				const arm = this.arm(body, person, side, dt)
-				if (arm === undefined || this.you !== "hands") continue
+				if (arm === undefined || this.you !== "hands" || !this.answers(body)) continue
 				const front = inFront(arm)
 				// both in front of the body: folded, clasped, or behind the head
 				const other = body.arms.get(side === "l" ? "r" : "l")
@@ -220,31 +230,59 @@ export class Bodies {
 				})
 			}
 			const fresh = this.moves(body, person, time, dt)
+			const stepped = this.you === "body" && this.step(body, person, time, dt)
+			fits.push(this.fitOf(body, person, room))
+			if (body.raisedSince !== null) this.raised = Math.max(this.raised, time - body.raisedSince)
+			if (!this.answers(body)) {
+				// marching while the other has their turn is only fun
+				body.steps = 0
+				continue
+			}
 			moves.push(...fresh)
 			if (this.you === "body") {
-				if (this.step(body, person, time, dt)) steps++
+				if (stepped) steps++
 				if (freezing(body, time)) {
 					body.steps = 0
 					froze = true
 				}
 			}
-			if (this.you === "slide") heroes.push({ player: body.player, x: this.across(body, room) })
+			// two who take turns have one hero between them
+			const player = this.two ? 0 : body.player
+			if (this.you === "slide") heroes.push({ player, x: this.across(body, room) })
 			else if (this.you === "steer")
-				heroes.push({ player: body.player, x: this.across(body, room), y: flying(body) })
+				heroes.push({ player, x: this.across(body, room), y: flying(body) })
 			else if (this.you === "hop")
 				heroes.push({
-					player: body.player,
+					player,
 					jump: fresh.includes(this.seated ? "hands-up" : "jump"),
 				})
-			fits.push(this.fitOf(body, person, room))
-			if (body.raisedSince !== null) this.raised = Math.max(this.raised, time - body.raisedSince)
 		}
 		this.bodies = this.bodies.filter((body) => time - body.seen < FORGET_SECONDS)
-		// one person in a good place is enough to play
-		this.fit = fits.includes("good") ? "good" : (fits[0] ?? "nobody")
+		// one person in a good place is enough to play, unless two take turns
+		if (this.two && fits.length > 0)
+			this.fit = fits.length < 2 ? "another" : (fits.find((fit) => fit !== "good") ?? "good")
+		else this.fit = fits.includes("good") ? "good" : (fits[0] ?? "nobody")
 		if (this.you !== "body") return { hands, heroes, moves: [] }
 		const on = this.bodies.some((body) => body.steps >= 2 && time - body.stepped < MARCH.stopped)
 		return { hands, heroes, moves, march: { steps, on, froze: froze && !on } }
+	}
+
+	/**
+	 * Which of two is on the left. They are told apart by where they stand and nothing else, so when
+	 * they change places they change turns too; while they pass each other they stay who they were.
+	 */
+	private takeSides(): void {
+		const [a, b] = this.bodies
+		if (!this.two || a === undefined || b === undefined) return
+		if (a.place !== b.place && Math.abs(a.x - b.x) < Math.max(a.size, b.size)) return
+		// the picture isn't mirrored: further along in it is further left on the screen
+		a.place = a.x > b.x ? 0 : 1
+		b.place = 1 - a.place
+	}
+
+	/** Whether what somebody does counts now. Somebody alone in the picture has every turn. */
+	private answers(body: Body): boolean {
+		return !this.two || this.bodies.length < 2 || body.place === this.turn
 	}
 
 	/** Whether another step of a march has just been made: the other side went up, soon after the last. */
@@ -306,6 +344,7 @@ export class Bodies {
 			const { x, y, size } = person
 			const body: Body = {
 				player,
+				place: 0,
 				seen: time,
 				x,
 				y,

@@ -197,6 +197,161 @@ describe("the moving games", () => {
 		expect(twice.rows[0]).toMatchObject({ practice: true, asked: twice.first })
 	}, 60_000)
 
+	describe("with a second player", () => {
+		const ADA = { id: "kid2", name: "Ada", level: "k2", interests: [], notes: "", changes: 0 }
+		const MIA = { ...ADA, id: "kid1", name: "Mia", level: "k3" }
+		/** What was asked of the server, and whether it can be reached. */
+		let calls: { method: string; url: string; body: string }[] = []
+		let reachable = true
+		const realFetch = globalThis.fetch
+		const real = { frame: window.requestAnimationFrame, now: performance.now }
+		const signIn = async () => {
+			const { pretendAccount } = await import("../account/Account")
+			const { newDevice } = await import("../account/Device")
+			const family = { person: "p@example.com", kids: [MIA, ADA], agents: [], pictures: [] }
+			const device = { ...newDevice("p@example.com", "", family as never), kid: "kid1" }
+			pretendAccount({ _tag: "SignedIn", device })
+			calls = []
+			globalThis.fetch = (async (input: Request | URL | string, init?: RequestInit) => {
+				const request = new Request(
+					new URL(String((input as Request).url ?? input), "http://localhost/"),
+					init,
+				)
+				const url = new URL(request.url).pathname
+				calls.push({ method: request.method, url, body: await request.text() })
+				if (!reachable) return new Response("", { status: 503 })
+				// as the server says it: anything else counts as failed, and is sent again
+				if (request.method === "PUT") return new Response(null, { status: 204 })
+				const answer = url.endsWith("/version")
+					? { mark: "", edits: { version: 1, lessons: {}, units: {} }, pictures: [] }
+					: { settings: { pace: "gentle" } }
+				return Response.json(answer)
+			}) as typeof fetch
+		}
+		const reset = async () => {
+			const { pretendAccount } = await import("../account/Account")
+			pretendAccount({ _tag: "SignedOut", reachable: false, was: null })
+			globalThis.fetch = realFetch
+			reachable = true
+		}
+		const until = async (ready: () => unknown) => {
+			for (let i = 0; i < 200 && !ready(); i++)
+				await T.act(async () => {
+					await new Promise((resolve) => setTimeout(resolve, 20))
+				})
+			expect(Boolean(ready())).toBe(true)
+		}
+		/** Plays to the end, getting every question wrong first. */
+		const playBadly = async (button = "Play") => {
+			frames = []
+			clock = performance.now()
+			const hold = (frame: FrameRequestCallback) => frames.push(frame)
+			window.requestAnimationFrame = globalThis.requestAnimationFrame = hold
+			performance.now = () => clock
+			said.length = 0
+			await T.act(async () => named(button)!.click())
+			await T.act(async () => named("Start now")?.click())
+			const turns = new Set<string>()
+			for (let i = 0; i < 400 && !named("Play again"); i++) {
+				await turn(1)
+				const whose = host().querySelector(".play-turn")?.textContent
+				if (whose) turns.add(whose)
+				const things = all("[data-act]:not([aria-pressed]), [data-move]")
+				await T.act(async () => things[i % Math.max(1, things.length)]?.click())
+				const bins = all(".play-bin")
+				if (bins.length > 0) await T.act(async () => bins[i % bins.length]!.click())
+			}
+			window.requestAnimationFrame = globalThis.requestAnimationFrame = real.frame
+			performance.now = real.now
+			expect(named("Play again")).toBeDefined()
+			return [...turns].toSorted((a, b) => a.localeCompare(b))
+		}
+		const rows = () =>
+			JSON.parse(localStorage.getItem("playhouse-attempts-v1") ?? "[]") as {
+				skill_id: string
+				asked: string
+				practice?: boolean
+			}[]
+		const puts = () => calls.filter((call) => call.method === "PUT")
+		/** What came back in somebody's turns, which is what they missed. */
+		const missedBy = (name: string): string[] => {
+			const start = `${name}'s turn. Here's this one again. `
+			return said.flatMap((line) => (line.startsWith(start) ? [line.slice(start.length)] : []))
+		}
+		/** Every miss is kept once, and nothing else is. */
+		const expectKept = (kept: readonly { asked: string }[], missed: readonly string[]) => {
+			expect(missed.length).toBeGreaterThan(0)
+			expect(kept).toHaveLength(missed.length)
+			const left = kept.map((row) => row.asked)
+			for (const line of missed) {
+				const at = left.findIndex((asked) => line.startsWith(asked))
+				expect(at).toBeGreaterThanOrEqual(0)
+				left.splice(at, 1)
+			}
+		}
+
+		test("a grown-up takes turns, the end is shared, and nothing of theirs is kept", async () => {
+			await open(`game/pop/${lesson}`)
+			expect(all("[aria-label='Who is playing?'] button").map((b) => b.textContent)).toEqual([
+				"One player",
+				"With a grown-up",
+			])
+			await T.act(async () => named("With a grown-up")!.click())
+			expect(await playBadly()).toEqual(["Player 1's turn", "The grown-up's turn"])
+			expect(host().querySelector("h1")?.textContent).toBe("You did it together!")
+			expect(said.at(-1)).toMatch(/^You did it together! You got all \d+ stars\.$/)
+			// a lesson with few questions asks both the same words, so rows are told apart by whose came back
+			expect(missedBy("The grown-up").length).toBeGreaterThan(0)
+			expectKept(rows(), missedBy("Player 1"))
+		}, 60_000)
+
+		test("another kid is asked from their own lesson, and only they get what they missed", async () => {
+			await signIn()
+			await open(`game/pop/${lesson}`)
+			await T.act(async () => named("With Ada")!.click())
+			await until(() => document.body.textContent?.includes("questions come from their own lesson"))
+			expect(await playBadly()).toEqual(["Ada's turn", "Player 1's turn"])
+			expectKept(rows(), missedBy("Player 1"))
+			for (const row of rows()) expect(row.skill_id).toBe(lesson)
+			const theirs = missedBy("Ada")
+			await until(() => puts().length >= theirs.length)
+			expectKept(
+				puts().flatMap(
+					(call) => (JSON.parse(call.body) as { value: ReturnType<typeof rows> }).value,
+				),
+				theirs,
+			)
+			const { courseLesson } = await import("../course/data")
+			for (const { url, body } of puts()) {
+				expect(url).toBe("/api/kids/kid2/state/attempts")
+				const [row, ...more] = (JSON.parse(body) as { value: ReturnType<typeof rows> }).value
+				expect(more).toEqual([])
+				expect(row!.practice).toBe(true)
+				expect(courseLesson(row!.skill_id)?.level).toBe("k2")
+			}
+			await reset()
+		}, 60_000)
+
+		test("out of reach, they share the questions, and with the camera nothing is kept for either", async () => {
+			await signIn()
+			reachable = false
+			await open(`game/pop/${lesson}`)
+			await T.act(async () => named("With Ada")!.click())
+			await until(() => document.body.textContent?.includes("can't be reached"))
+			await playBadly()
+			expect(puts()).toEqual([])
+			reachable = true
+			await open(`game/pop/${lesson}`)
+			await T.act(async () => named("With Ada")!.click())
+			await until(() => document.body.textContent?.includes("questions come from their own lesson"))
+			seeing = []
+			await playBadly("Play with the camera")
+			expect(rows()).toEqual([])
+			expect(puts()).toEqual([])
+			await reset()
+		}, 60_000)
+	})
+
 	/** Real time, for the camera. */
 	const wait = (ms: number) =>
 		T.act(async () => {

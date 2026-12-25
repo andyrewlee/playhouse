@@ -7,16 +7,18 @@
  * (`Drew`) and what happened (`Happened`); this page draws the one and says the other aloud. It never
  * asks which game it is: a new mix of blocks needs nothing here.
  */
-import type { Holder, Move, PlayPlace, PlaySpec } from "@playhouse/curriculum"
+import type { CourseLesson, Holder, Move, PlayPlace, PlaySpec } from "@playhouse/curriculum"
+import { Level, type Kid } from "@playhouse/family/api"
 import * as stylex from "@stylexjs/stylex"
 import { Effect, Layer, Schema } from "effect"
 import { AtomRegistry } from "effect/reactivity"
 import { Command, Component, Mount, Subscription, UiSchema } from "effect/ui"
 import { Html } from "effect/ui/html"
+import { Account, accountLayer, type AccountState } from "../../account/Account"
 import { courseLesson } from "../../course/data"
 import { askFrom } from "../../course/movinggames"
 import { ofLesson } from "../../course/practice"
-import { practiceAttempt } from "../../engine/mastery"
+import { practiceAttempt, type Attempt } from "../../engine/mastery"
 import type { Visual } from "../../engine/types"
 import { REVIEW_NOTE } from "../../parent/plan"
 import type { Fit } from "../../play/bodies"
@@ -39,6 +41,7 @@ import { Art } from "../shared/Art"
 import { HoldButton } from "../shared/HoldButton"
 import { PictureArt } from "../shared/Pic"
 import { sx } from "../sx"
+import { findPartner, GROWN_UP, keepFor, pairOf, type Pair, type Partner } from "./partner"
 
 export const PlayProps = Schema.Struct({
 	spec: Schema.Unknown as unknown as Schema.Codec<PlaySpec>,
@@ -66,6 +69,9 @@ export const PlayModel = Schema.Struct({
 	fit: Schema.NullOr(Schema.String),
 	/** The players were checked for the game before this one. */
 	checked: Schema.Boolean,
+	/** Who takes turns with the first player, if anybody; and the kid whose lesson is being found. */
+	partner: Schema.NullOr(Schema.Unknown as unknown as Schema.Codec<Partner>),
+	finding: Schema.NullOr(Schema.String),
 	snap: Schema.NullOr(Snap),
 	/** What was said back, also shown. */
 	caption: Schema.String,
@@ -92,6 +98,9 @@ export const PlayMessage = UiSchema.TaggedEnum({
 	ClickedSayAgain: {},
 	ClickedPlayAgain: {},
 	ToggledSeated: {},
+	/** "" for nobody, "grown-up", or a kid's id. */
+	PickedPartner: { who: Schema.String },
+	FoundPartner: { partner: Schema.Unknown as unknown as Schema.Codec<Partner> },
 	ClickedLeave: {},
 })
 type PlayMessage = typeof PlayMessage.Type
@@ -114,6 +123,21 @@ export function playQuestions(props: PlayProps, seed: number): readonly Question
 	return questions
 }
 
+const pairs = new Map<string, Pair>()
+
+/** Both players' questions, the same for the same game, players and seed. */
+export function playPair(props: PlayProps, partner: Partner, seed: number): Pair {
+	const key = JSON.stringify([props.spec, props.lesson, props.pace, seed, partner])
+	const hit = pairs.get(key)
+	if (hit) return hit
+	const lesson = props.lesson === null ? undefined : courseLesson(props.lesson)
+	const spec = lesson ? (ofLesson(props.spec, lesson) as PlaySpec) : props.spec
+	const pair = pairOf(spec, partner, seed, props.pace)
+	if (pairs.size > 8) pairs.clear()
+	pairs.set(key, pair)
+	return pair
+}
+
 /** The lesson a game's questions are practice for. */
 const skillOf = ({ spec, lesson }: PlayProps): string | null =>
 	(spec.ask.from === "lesson" ? spec.ask.lesson : undefined) ?? lesson
@@ -123,6 +147,24 @@ const skillOf = ({ spec, lesson }: PlayProps): string | null =>
  * take a move for one that wasn't meant, so there it has to go wrong again when it is asked again.
  */
 export const isKept = (missed: Missed, camera: boolean): boolean => missed.again === camera
+
+/** A missed question as a practice row. */
+const missedRow = (
+	lesson: CourseLesson,
+	{ game, seed, missed }: { readonly game: string; readonly seed: number; readonly missed: Missed },
+): Attempt => ({
+	...practiceAttempt({
+		skill: lesson.id,
+		standard: lesson.standards[0] ?? null,
+		session: `game-${seed}`,
+		note: `${REVIEW_NOTE}: missed in the game ${game}`,
+	}),
+	prompt_type: "recognize_choice",
+	// they got there, unless the right one had to be lit up
+	result: missed.shown ? "no_response" : "correct",
+	asked: missed.asked,
+	chose: [...missed.chose],
+})
 
 /**
  * Keeps a missed question as practice for its lesson: never scored, so no review box or mastery
@@ -143,28 +185,51 @@ export class KeepMiss extends Command.Service<KeepMiss>()("play/KeepMiss", {
 				Effect.sync(() => {
 					const lesson = courseLesson(skill)
 					if (!lesson) return
-					const row = practiceAttempt({
-						skill,
-						standard: lesson.standards[0] ?? null,
-						session: `game-${seed}`,
-						note: `${REVIEW_NOTE}: missed in the game ${game}`,
-					})
 					registry.set(addAttemptsAtom, {
-						rows: [
-							{
-								...row,
-								prompt_type: "recognize_choice",
-								// she got there, unless the right one had to be lit up
-								result: missed.shown ? "no_response" : "correct",
-								asked: missed.asked,
-								chose: [...missed.chose],
-							},
-						],
+						rows: [missedRow(lesson, { game, seed, missed })],
 						skill,
 						level: lesson.level,
 					})
 				})
 		}),
+	)
+}
+
+/** The same for the other kid, whose work is with the server and not on this device. */
+export class KeepTheirMiss extends Command.Service<KeepTheirMiss>()("play/KeepTheirMiss", {
+	args: {
+		partner: Schema.Unknown as unknown as Schema.Codec<Partner>,
+		game: Schema.String,
+		seed: Schema.Finite,
+		missed: Schema.Unknown as unknown as Schema.Codec<Missed>,
+	},
+}) {
+	static readonly layer = this.toLayer(({ partner, ...missed }) =>
+		partner.kid === null || partner.lesson === null
+			? Effect.void
+			: Effect.suspend(() => keepFor(partner.kid!, missedRow(partner.lesson!, missed))).pipe(
+					Effect.provide(accountLayer),
+					// out of reach: the game goes on, and this one isn't kept
+					Effect.ignore,
+				),
+	)
+}
+
+/** Finds the lesson another kid is on. Out of reach, the two share the first player's questions. */
+export class FindPartner extends Command.Service<FindPartner>()("play/FindPartner", {
+	args: { id: Schema.String, name: Schema.String, level: Level },
+	success: PlayMessage,
+}) {
+	static readonly layer = this.toLayer((kid) =>
+		findPartner(kid).pipe(
+			Effect.timeout("8 seconds"),
+			Effect.provide(accountLayer),
+			// whatever went wrong, the two can still play
+			Effect.catchCause(() =>
+				Effect.succeed<Partner>({ kid: kid.id, name: kid.name, lesson: null, pace: "steady" }),
+			),
+			Effect.map((partner) => PlayMessage.FoundPartner({ partner })),
+		),
 	)
 }
 
@@ -202,6 +267,7 @@ const SEATED_WORDS: Readonly<Record<Move, string>> = {
 /** What the check before a camera game says to do. */
 const FIT_WORDS: Readonly<Record<Fit, string>> = {
 	nobody: "Come where the camera can see you.",
+	another: "One more player! Stand side by side.",
 	back: "Move back a little.",
 	closer: "Come a little closer.",
 	middle: "Move to the middle.",
@@ -280,7 +346,23 @@ const TROUBLE = {
 	slow: "The camera game couldn't start here. You can play by touch.",
 } as const
 
-const fresh = (seed: number): PlayModel => ({
+/** What to call the first player and the second. */
+const namesOf = (props: PlayProps, partner: Partner): readonly [string, string] => [
+	props.name.trim() || "Player 1",
+	partner.kid === null ? "The grown-up" : partner.name,
+]
+const turnOf = (props: PlayProps, partner: Partner, player: number): string =>
+	`${namesOf(props, partner)[player] ?? ""}'s turn.`
+
+/** What the check says; two are told which side is whose. */
+const fitWords = (props: PlayProps, partner: Partner | null, fit: Fit): string => {
+	if (partner === null || fit !== "good") return FIT_WORDS[fit]
+	const [first, name] = namesOf(props, partner)
+	const second = partner.kid === null ? "the grown-up" : name
+	return `Good spot! ${first} on the left, ${second} on the right. Put a hand up high to start.`
+}
+
+const fresh = (seed: number, partner: Partner | null = null): PlayModel => ({
 	at: "ready",
 	seed,
 	camera: false,
@@ -288,6 +370,8 @@ const fresh = (seed: number): PlayModel => ({
 	began: false,
 	fit: null,
 	checked: false,
+	partner,
+	finding: null,
 	snap: null,
 	caption: "",
 	trouble: "",
@@ -321,7 +405,7 @@ export const PlayPageNoDeps = Html.component({
 	model: PlayModel,
 	message: PlayMessage,
 	events: PlayEvents,
-	reads: { settings: Settings },
+	reads: { settings: Settings, account: Account },
 }).make({
 	init: ($) => fresh($.props.seed),
 	update: {
@@ -336,37 +420,53 @@ export const PlayPageNoDeps = Html.component({
 				case "Saw":
 					return $.evolve({ seen: report.anybody })
 				case "Fitted":
-					return $.evolve({ fit: report.fit }).run(say(FIT_WORDS[report.fit]))
+					return $.evolve({ fit: report.fit }).run(say(fitWords(props, model.partner, report.fit)))
 				case "Began":
 					return $.evolve({ began: true })
 				case "Trouble":
-					return $.set({ ...fresh(model.seed), trouble: TROUBLE[report.trouble] })
+					return $.set({
+						...fresh(model.seed, model.partner),
+						trouble: TROUBLE[report.trouble],
+					})
 				case "Happened": {
 					const { event } = report
 					if (event.t === "done") {
 						const name = props.name.trim()
+						const all = model.partner
+							? `You did it together! You got all ${event.total} stars.`
+							: `All done${name ? `, ${name}` : ""}! You played ${props.spec.title}.`
 						const over = $.evolve({
 							at: "over",
 							snap: null,
 							bursts: [],
 							firsts: event.firsts,
 							total: event.total,
-						}).run(say(`All done${name ? `, ${name}` : ""}! You played ${props.spec.title}.`))
+						}).run(say(all))
 						return props.done === null ? over : over.run(MarkDone.set(props.done))
 					}
 					if (event.t === "round") {
 						const { missed } = event
-						const skill = skillOf(props)
+						const { partner } = model
 						const step = $.evolve({})
-						const kept =
-							missed && skill !== null && isKept(missed, model.camera)
-								? step.run(
-										KeepMiss.make({ skill, game: props.spec.title, seed: model.seed, missed }),
-									)
-								: step
+						// the camera can't tell which of two people answered, so then nothing is kept
+						const keep =
+							missed !== null && isKept(missed, model.camera) && (partner === null || !model.camera)
+						const about = { game: props.spec.title, seed: model.seed }
+						const skill = skillOf(props)
+						const kept = !keep
+							? step
+							: partner !== null && event.player === 1
+								? step.run(KeepTheirMiss.make({ partner, missed, ...about }))
+								: skill === null
+									? step
+									: step.run(KeepMiss.make({ skill, missed, ...about }))
 						return props.sound ? kept.run(PlayCue.make({ cue: "yay", step: 0 })) : kept
 					}
-					const words = wordsFor(event)
+					const whose =
+						model.partner && event.t === "asked" && event.say !== ""
+							? `${turnOf(props, model.partner, event.player)} `
+							: ""
+					const words = whose + wordsFor(event)
 					if (event.t !== "right")
 						return $.evolve({ caption: event.t === "asked" ? "" : words }).run(say(words))
 					const count = model.count + 1
@@ -383,17 +483,28 @@ export const PlayPageNoDeps = Html.component({
 			}
 		},
 		ClickedSayAgain: ($) => {
-			const { snap, fit } = $.model
-			const text = snap?.say ?? (fit === null ? "" : FIT_WORDS[fit as Fit])
+			const { snap, fit, partner } = $.model
+			const text = snap?.say ?? (fit === null ? "" : fitWords($.props, partner, fit as Fit))
 			return text === "" ? $.model : $.run(SayLine.make({ text, rate: $.props.rate }))
 		},
 		ClickedPlayAgain: ($) =>
 			$.set({
-				...fresh($.model.seed + 1),
+				...fresh($.model.seed + 1, $.model.partner),
 				at: "playing",
 				camera: $.model.camera,
 				checked: $.model.began,
 			}),
+		PickedPartner: ($, { who }) => {
+			if (who === "") return $.evolve({ partner: null, finding: null })
+			if (who === "grown-up") return $.evolve({ partner: GROWN_UP, finding: null })
+			const kid = otherKids($.reads.account).find((each) => each.id === who)
+			if (kid === undefined) return $.model
+			const { id, name, level } = kid
+			return $.evolve({ partner: null, finding: id }).run(FindPartner.make({ id, name, level }))
+		},
+		// another may have been picked meanwhile
+		FoundPartner: ($, { partner }) =>
+			partner.kid === $.model.finding ? $.evolve({ partner, finding: null }) : $.model,
 		ToggledSeated: ($) =>
 			$.run(Settings.set({ ...$.reads.settings, seated: !$.reads.settings.seated })),
 		ClickedLeave: ($) =>
@@ -405,9 +516,14 @@ export const PlayPageNoDeps = Html.component({
 		const questions = playQuestions(props, model.seed)
 		if (questions.length === 0) return Nothing(h)
 		const { seated, reduceMotion } = h.reads.settings
-		if (model.at === "ready") return Ready(h, props, model, seated)
+		if (model.at === "ready")
+			return Ready(h, props, model, { seated, kids: otherKids(h.reads.account) })
 		if (model.at === "over") return Over(h, props, model)
-		return Game(h, props, model, questions, {
+		const pair =
+			model.partner === null
+				? { first: questions, second: null }
+				: playPair(props, model.partner, model.seed)
+		return Game(h, props, model, pair, {
 			seated,
 			calm: reduceMotion || props.pace === "gentle",
 		})
@@ -432,7 +548,56 @@ const Nothing = (h: H) =>
 			h.div.class("celebrate-actions").children(big(h, "Go back", PlayMessage.ClickedLeave())),
 		)
 
-function Ready(h: H, props: PlayProps, model: PlayModel, seated: boolean) {
+/** The family's kids who aren't the one in use. */
+const otherKids = (account: AccountState): readonly Kid[] =>
+	account._tag === "SignedIn"
+		? account.device.family.kids.filter((kid) => kid.id !== account.device.kid)
+		: []
+
+/** Who plays: one, or two who take turns. */
+function Players(h: H, model: PlayModel, kids: readonly Kid[]) {
+	const { partner, finding } = model
+	const now = finding ?? (partner === null ? "" : (partner.kid ?? "grown-up"))
+	const choices = [
+		{ who: "", words: "One player" },
+		{ who: "grown-up", words: "With a grown-up" },
+		...kids.map((kid) => ({ who: kid.id, words: `With ${kid.name}` })),
+	]
+	const note =
+		finding !== null
+			? "Finding their lesson..."
+			: partner === null
+				? ""
+				: partner.kid === null
+					? "Take turns, and fill the stars together."
+					: partner.lesson === null
+						? `Take turns, and fill the stars together. ${partner.name}'s own lesson can't be reached now, so you share this lesson's questions.`
+						: `Take turns, and fill the stars together. ${partner.name}'s questions come from their own lesson.`
+	return [
+		h.div
+			.key("players")
+			.class("celebrate-actions")
+			.attrs({ role: "group", "aria-label": "Who is playing?" })
+			.children(
+				choices.map(({ who, words }) =>
+					h.button
+						.key(who || "one")
+						.class("btn", now !== who && "btn-soft")
+						.attrs({ type: "button", "aria-pressed": now === who ? "true" : "false" })
+						.on("click", PlayMessage.PickedPartner({ who }))
+						.children(words),
+				),
+			),
+		h.p.key("players-note").class("parent-note").attr("role", "status").children(note),
+	]
+}
+
+function Ready(
+	h: H,
+	props: PlayProps,
+	model: PlayModel,
+	{ seated, kids }: { readonly seated: boolean; readonly kids: readonly Kid[] },
+) {
 	const { spec } = props
 	const how = howTo(spec, seated)
 	return h.div.class("celebrate").children(
@@ -443,11 +608,14 @@ function Ready(h: H, props: PlayProps, model: PlayModel, seated: boolean) {
 		h.h1(spec.title),
 		sx(h.p, undefined, s.how).children(how.touch),
 		model.trouble !== "" && h.p.class("parent-note").attr("role", "alert").children(model.trouble),
+		...Players(h, model, kids),
 		h.div
 			.class("celebrate-actions")
 			.children(
-				big(h, "Play", PlayMessage.ClickedPlay({ camera: false })),
-				big(h, "Play with the camera", PlayMessage.ClickedPlay({ camera: true }), true),
+				big(h, "Play", PlayMessage.ClickedPlay({ camera: false })).disabled(model.finding !== null),
+				big(h, "Play with the camera", PlayMessage.ClickedPlay({ camera: true }), true).disabled(
+					model.finding !== null,
+				),
 			),
 		h.p
 			.class("parent-note")
@@ -475,7 +643,15 @@ const Over = (h: H, props: PlayProps, model: PlayModel) =>
 		.attr("role", "status")
 		.children(
 			h.div.class("calm-mark").attr("aria-hidden", "true").children("🌿"),
-			h.h1(`All done${props.name.trim() ? `, ${props.name.trim()}` : ""}!`),
+			h.h1(
+				model.partner
+					? "You did it together!"
+					: `All done${props.name.trim() ? `, ${props.name.trim()}` : ""}!`,
+			),
+			model.partner &&
+				sx(h.p, undefined, s.stars)
+					.attrs({ role: "img", "aria-label": `All ${model.total} stars` })
+					.children("⭐".repeat(model.total)),
 			h.p
 				.class("parent-note")
 				.children(`For grown-ups: ${model.firsts} of ${model.total} right with no misses.`),
@@ -516,16 +692,17 @@ function Game(
 	h: H,
 	props: PlayProps,
 	model: PlayModel,
-	questions: readonly Question[],
+	{ first, second }: { readonly first: Pair["first"]; readonly second: Pair["second"] | null },
 	{ seated, calm }: { readonly seated: boolean; readonly calm: boolean },
 ) {
 	const { spec } = props
-	const { snap } = model
+	const { snap, partner } = model
 	const look = spec.look ?? {}
 	const on: Holder = look.on ?? "card"
 	const place: PlayPlace = look.place ?? "sky"
 	const checking = model.camera && !model.began
 	const waiting = model.camera && model.began && model.seen !== true
+	const sorting = (snap?.bins.length ?? 0) > 0
 	return sx(h.div, "play", s.page).children(
 		sx(h.div, undefined, s.top).children(
 			HoldButton(h, {
@@ -535,6 +712,11 @@ function Game(
 				onHold: PlayMessage.ClickedLeave(),
 			}),
 			sx(h.div, undefined, s.ask).children(
+				partner &&
+					snap &&
+					sx(h.p, "play-turn", s.turn, snap.player === 1 && s.turnSecond).children(
+						turnOf(props, partner, snap.player).slice(0, -1),
+					),
 				sx(h.p, "prompt-text", s.prompt)
 					.attr("role", "status")
 					.children(snap?.say ?? spec.title),
@@ -552,10 +734,18 @@ function Game(
 						"aria-label",
 						snap.again
 							? "A question from before, again"
-							: `Question ${snap.index + 1} of ${snap.total}`,
+							: partner
+								? `${snap.stars} of ${snap.total} stars`
+								: `Question ${snap.index + 1} of ${snap.total}`,
 					)
 					.attr("role", "img")
-					.children(snap.again ? "🔁" : `${snap.index + 1}/${snap.total}`),
+					.children(
+						snap.again
+							? "🔁"
+							: partner
+								? `⭐ ${snap.stars}/${snap.total}`
+								: `${snap.index + 1}/${snap.total}`,
+					),
 			sx(h.button, undefined, s.voice, kidFocus.ring)
 				.attrs({ type: "button", "aria-label": "Say it again" })
 				.on("click", PlayMessage.ClickedSayAgain())
@@ -571,7 +761,8 @@ function Game(
 			.onMount(
 				Stage({
 					spec,
-					questions,
+					questions: first,
+					second,
 					seed: model.seed,
 					calm,
 					camera: model.camera,
@@ -656,7 +847,9 @@ function Game(
 						sx(h.p, undefined, s.checkWords)
 							.attr("role", "status")
 							.children(
-								model.fit === null ? "Getting the camera ready..." : FIT_WORDS[model.fit as Fit],
+								model.fit === null
+									? "Getting the camera ready..."
+									: fitWords(props, partner, model.fit as Fit),
 							),
 						h.button
 							.class("btn btn-big")
@@ -664,11 +857,18 @@ function Game(
 							.children("Start now"),
 					),
 				waiting &&
+					!sorting &&
 					sx(h.p, undefined, s.waiting)
 						.attr("role", "status")
 						.children(`${FIT_WORDS.nobody} You can touch the screen too.`),
 			),
-		sx(h.p, "play-caption", s.caption).attr("role", "status").children(model.caption),
+		waiting &&
+			sx(h.p, undefined, s.waitingUnder, !sorting && s.onPhones)
+				.attr("role", "status")
+				.children(`${FIT_WORDS.nobody} You can touch the screen too.`),
+		sx(h.p, "play-caption", s.caption, waiting && s.captionWaits, waiting && sorting && s.gone)
+			.attr("role", "status")
+			.children(model.caption),
 		spec.you === "hop" &&
 			sx(h.p, undefined, s.under).children("Tap anywhere, or press the up arrow, to jump."),
 	)
@@ -723,6 +923,8 @@ const shake = stylex.keyframes({
 	"100%": { rotate: "0deg" },
 })
 
+const PHONE = "@media (max-width: 640px)"
+
 const s = stylex.create({
 	page: {
 		display: "flex",
@@ -743,6 +945,9 @@ const s = stylex.create({
 		lineHeight: 1.2,
 		color: "var(--foreground)",
 	},
+	turn: { margin: 0, fontWeight: 800, color: "var(--kid-purple)" },
+	turnSecond: { color: "var(--kid-blue)" },
+	stars: { margin: 0, fontSize: "2.2rem", lineHeight: 1.3 },
 	tally: { margin: 0, fontWeight: 700, color: "var(--kid-purple)" },
 	rounds: { fontWeight: 700, color: "var(--muted-foreground)" },
 	voice: {
@@ -974,6 +1179,7 @@ const s = stylex.create({
 	},
 	/** At the foot, beside the child's own picture, so it covers nothing they could touch. */
 	waiting: {
+		display: { default: "block", [PHONE]: "none" },
 		position: "absolute",
 		right: 10,
 		bottom: 10,
@@ -990,6 +1196,17 @@ const s = stylex.create({
 		textAlign: "center",
 		pointerEvents: "none",
 	},
+	/** Where the foot has things to touch, or no room, it takes the caption's place under the game. */
+	waitingUnder: {
+		margin: 0,
+		minHeight: "1.4em",
+		fontSize: { default: "1.15rem", [PHONE]: "0.95rem" },
+		fontWeight: 800,
+		textAlign: "center",
+	},
+	onPhones: { display: { default: "none", [PHONE]: "block" } },
+	captionWaits: { display: { default: "block", [PHONE]: "none" } },
+	gone: { display: "none" },
 	caption: {
 		margin: 0,
 		minHeight: "1.5em",
@@ -1053,6 +1270,11 @@ const places = stylex.create({
 
 export const PlayPage = PlayPageNoDeps.pipe(
 	Component.provide(
-		Layer.mergeAll(VoiceCommands.pipe(Layer.provideMerge(Voice.layer)), KeepMiss.layer),
+		Layer.mergeAll(
+			VoiceCommands.pipe(Layer.provideMerge(Voice.layer)),
+			KeepMiss.layer,
+			KeepTheirMiss.layer,
+			FindPartner.layer,
+		),
 	),
 )
