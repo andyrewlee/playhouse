@@ -120,7 +120,7 @@
         "options": [
           {"text": "His arms were wet from the snow."},
           {"text": "His arms were tired, weak and floppy."},
-          {"text": "He ate noodles for lunch."}
+          {"text": "His arms were long and thin."}
         ],
         "answer": 1,
         "hints": [
@@ -134,7 +134,7 @@
         "say": "Mrs. Kowalski stood on her porch, glowing like a lamp. What does the simile show about her?",
         "options": [
           {"text": "She was very happy and grateful."},
-          {"text": "She was holding a flashlight."},
+          {"text": "She was hot from shoveling."},
           {"text": "Her porch light was on."}
         ],
         "answer": 0,
@@ -163,7 +163,7 @@
         "type": "choose",
         "say": "The story says Dad stared at the driveway the way a mountain climber stares at a cliff. What does that tell you?",
         "options": [
-          {"text": "Dad wants to go climbing."},
+          {"text": "Dad can't wait to start."},
           {"text": "The driveway is very steep and rocky."},
           {"text": "Shoveling all that snow looks like a huge, hard job."}
         ],

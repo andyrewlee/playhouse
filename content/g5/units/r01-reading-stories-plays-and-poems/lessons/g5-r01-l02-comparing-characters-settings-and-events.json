@@ -112,8 +112,8 @@
         "say": "Which pair of words best contrasts Jade and Marcus at the start?",
         "options": [
           {"text": "Jade is a planner; Marcus is a noticer."},
-          {"text": "Jade is lazy; Marcus is bossy."},
-          {"text": "Jade is scared; Marcus is angry."}
+          {"text": "Jade is bossy; Marcus is lazy."},
+          {"text": "Jade is a noticer; Marcus is a planner."}
         ],
         "answer": 0,
         "hints": [
@@ -143,7 +143,7 @@
         "options": [
           {"text": "\"The morning lake was glass.\""},
           {"text": "\"Clouds piled up in the west, dark as bruises.\""},
-          {"text": "\"Marcus ate four marshmallows.\""}
+          {"text": "\"The next morning the river was calm again.\""}
         ],
         "answer": 1,
         "hints": [

@@ -142,7 +142,7 @@ Your child reads The Flour Footprints alone, then works the printed page. Keep t
 
 1. The championship trophy; a cinnamon roll every morning.
 2. Carlos, because he's new, quiet and was seen staring at the case; Max, because he loves cinnamon rolls, has a key and had crumbs on his sweater.
-3. Trophy: Carlos staring at the case (or Tyler's "Case closed"). Footprints: the crumbs on Max's sweater (or Max having a key).
+3. Trophy: Carlos staring at the case. Footprints: the crumbs on Max's sweater (or Max having a key).
 4. Ines: the white card saying Ready Thursday, plus Mr. Bell saying only two keys open the case. Tess: the paw prints in the flour.
 5. The trophy story is told in third person, so we see Ines from outside and hear what everyone says. The bakery story is told by Tess in first person, so we hear her thoughts, like how she knows when Max is lying.
 6. Ines investigates by checking the case and interviewing people; Tess sets a trap and waits.

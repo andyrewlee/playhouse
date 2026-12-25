@@ -106,7 +106,7 @@
       {
         "type": "choose",
         "say": "The story never says it outright. What kind of shop did Mr. Haddad most likely have?",
-        "options": [{"text": "A shoe store"}, {"text": "A radio repair shop"}, {"text": "A bakery"}],
+        "options": [{"text": "A shoe store"}, {"text": "A radio repair shop"}, {"text": "A clock shop"}],
         "answer": 1,
         "hints": [
           "What does he keep in his shoebox, and where did they come from?",

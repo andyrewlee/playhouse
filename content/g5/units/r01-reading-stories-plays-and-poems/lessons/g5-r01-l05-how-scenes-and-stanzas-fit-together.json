@@ -97,7 +97,7 @@
         "type": "order",
         "say": "Put the scenes of The Missing Recipe in order.",
         "items": [
-          {"text": "Nora and Eli search the recipe box and find no dumplings."},
+          {"text": "Nora and Eli search the recipe box and find no dumpling recipe."},
           {"text": "In the attic, they find Aunt June's letter and Grandma's note."},
           {"text": "Grandma teaches them in the kitchen while Nora writes."}
         ],
@@ -128,7 +128,7 @@
         "options": [
           {"text": "It leads straight into Scene 2, in the attic."},
           {"text": "It shows that Nora is afraid of the dark."},
-          {"text": "It tells the audience the play is over."}
+          {"text": "It solves the problem of the missing recipe."}
         ],
         "answer": 0,
         "hints": [
@@ -157,7 +157,7 @@
         "options": [
           {"text": "The rhyme at the end of the poem"},
           {"text": "The doubt that makes the sprout feel like a reward"},
-          {"text": "The name of the seed"}
+          {"text": "The moment when the seed is planted"}
         ],
         "answer": 1,
         "hints": [
