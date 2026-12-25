@@ -28,7 +28,7 @@ On your turn, take one card, add it to your own column from the bottom up, and r
 
 **You need:** a notebook, a ruler, a small bag, a camera if you have one
 
-Walk for half an hour at a quarter of your normal speed. Take turns being the leader. The leader stops anywhere and asks one of three questions: "What order did this happen in?", "What was this before?" or "How fast is this changing?" The other person gives an answer with evidence that they can point to. Good places: a creek bank, a crumbling wall, a mossy step, a patched road, a gravel path after rain.
+Take half an hour over a route that usually takes you a few minutes. Take turns being the leader. The leader stops anywhere and asks one of three questions: "What order did this happen in?", "What was this before?" or "How fast is this changing?" The other person gives an answer with evidence that they can point to. Good places: a creek bank, a crumbling wall, a mossy step, a patched road, a gravel path after rain.
 
 Each of you brings home one thing worth asking about: a picture, a sketch or a small stone from a place where taking one is allowed. At home, look one of them up together.
 

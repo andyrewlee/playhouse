@@ -117,7 +117,7 @@
       "id": "g8-ready-20",
       "prompt": "Give your child grid paper. 'Graph y = x + 1 and y = −x + 5. Where do they cross, and what does that point mean?' Then: 'Is (1, 2) a solution of this system?'",
       "lookFor": "They cross at (2, 3), and it is the solution: x = 2 and y = 3 make both equations true at once (2 + 1 = 3 and −2 + 5 = 3), because the point is on both lines. (1, 2) is not a solution: it is on the first line (1 + 1 = 2) but not the second (−1 + 5 = 4).",
-      "ifNotYet": "Go back to the Grade 8 unit 'Systems of linear equations', lessons 1 and 2 (What a solution to a system means; Solving systems by graphing). Draw two lines on a floor grid of tape, stand on the crossing point and check it in both equations out loud.",
+      "ifNotYet": "Go back to the Grade 8 unit 'Systems of linear equations', lessons 1 and 2 (What a solution to a system means; Solving systems by graphing). Draw two lines on a big grid of tape, on the floor or a table, put a coin on the crossing point and check it in both equations out loud.",
       "standards": [
         "8.EE.C.8.a"
       ]
@@ -162,7 +162,7 @@
       "id": "g8-ready-30",
       "prompt": "Draw this graph: time in minutes along the bottom, distance from home in miles up the side. A straight line rises from 0 to 3 miles over the first 15 minutes, stays flat at 3 miles until 35 minutes, then falls in a straight line to 0 at 45 minutes. 'Tell me the story of this graph.' Then: 'Sketch a graph of the water level in a bathtub as it fills, someone gets in, sits, gets out, and it drains.'",
       "lookFor": "A story such as: someone bikes 3 miles away from home at a steady speed for 15 minutes, stays there for 20 minutes, then comes home in 10 minutes, faster than on the way out (steeper line). The sketch: a steady rise while filling, a sudden jump up when the person gets in, flat while they sit, a sudden drop when they get out, then a steady fall to 0 while draining.",
-      "ifNotYet": "Go back to the unit 'Modeling with functions', lessons 4 and 5 (Describing a graph in words; Sketching a graph from a story). Act a graph out: walk away from a wall, stand still, walk back, and sketch your distance from the wall together afterward.",
+      "ifNotYet": "Go back to the unit 'Modeling with functions', lessons 4 and 5 (Describing a graph in words; Sketching a graph from a story). Act a graph out: move away from a wall, stay still, come back, and sketch your distance from the wall together afterward.",
       "standards": [
         "8.F.B.5"
       ]

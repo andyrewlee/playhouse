@@ -74,7 +74,7 @@ About 10 minutes.
 
 **Say:** "Air is heading from the north toward the equator. Turn it to its right. Which way does it end up going?"
 
-**Your child:** Finds it hard to know which side is right. Stand up, face south, and hold out your right hand: it points west. So the wind there blows from the east, toward the west. Those are the trade winds.
+**Your child:** Finds it hard to know which side is right. Face south and hold out your right hand: it points west. So the wind there blows from the east, toward the west. Those are the trade winds.
 
 ## Reading passage
 

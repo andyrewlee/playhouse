@@ -26,7 +26,7 @@ At the start of each round, the front moves east by one square, plus one more on
 
 **Standards:** MS-ESS2-4, MS-ESS2-5
 
-**You need:** a place to lie down outside, a notebook, a timer
+**You need:** a place outside to lie down or lean back, a notebook, a timer
 
 Choose one cloud each and watch it for ten minutes. Say aloud every change that you see: growing, fading, tearing, drifting. Which way is it going, and how does that compare with the wind on your face? Guess what the air inside it is doing, up or down, and give a reason.
 

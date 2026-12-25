@@ -199,7 +199,7 @@ One player pulls the string a centimeter at a time. Before each pull, the other 
 
 **You need:** the internet or a library, a map of your area
 
-Look up the hazards for your county. The Federal Emergency Management Agency has a National Risk Index online. Your child finds the top two, how often they've happened, and what warning there would be, and tells the family where to go for each.
+Look up the hazards for your county. The Federal Emergency Management Agency has a National Risk Index online. Your child finds the top two, how often they've happened, and what warning there would be, and tells the family where to go for each. Then try it: how would each person in your home get there, and what would slow them down?
 
 ## Connect to life
 

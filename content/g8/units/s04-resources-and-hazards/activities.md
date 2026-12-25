@@ -28,7 +28,7 @@ To get through a year, a country needs one bean of every color. Nobody has them 
 
 **You need:** a backpack, a kitchen or bathroom scale, things from around the house, paper
 
-Choose the hazard that is most likely where you live. Your child's job is to pack a bag that would get your family through three days. The limits are that it must close, and it must weigh no more than 15 pounds. Lay out twice as many things as will fit. Agree on criteria (how much we'd need it, weight, whether one thing can do two jobs), give them weights, and score the hard choices. Pack it, weigh it and wear it around the block.
+Choose the hazard that is most likely where you live. Your child's job is to pack a bag that would get your family through three days. The limits are that it must close, and it must weigh no more than 15 pounds. Lay out twice as many things as will fit. Agree on criteria (how much we'd need it, weight, whether one thing can do two jobs), give them weights, and score the hard choices. Pack it, weigh it and take it around the block, carried the way it would really be carried.
 
 Then keep it. Put a date on it, and check it every six months. **Adult only:** medicines and important papers.
 

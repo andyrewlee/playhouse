@@ -29,7 +29,7 @@ Start a day or two early.
 
 - For at least one full day, save the household's trash and recycling in one bag. Leave out bathroom trash, diapers, broken glass, razor blades and medicines.
 - Newspaper or an old sheet, rubber or disposable gloves, and a few smaller bags or boxes for sorting.
-- A kitchen or bathroom scale. For a bathroom scale, step on holding the bag, then without it, and subtract.
+- A kitchen or bathroom scale. For a bathroom scale, step on yourself holding the bag, then without it, and subtract.
 - **Adult only:** look through the bag for anything sharp or nasty before your child touches it.
 - A calculator and paper. Wash your hands well afterward.
 

@@ -33,6 +33,7 @@ Think out loud: "A south wind here is bringing warm, damp air. Cold air is heavi
 - **front**: the boundary between two air masses
 - **convection**: a loop of rising warm stuff and sinking cool stuff
 - **Coriolis effect**: the bending of long-distance winds and currents by Earth's spin
+- **degrees Fahrenheit**: what these lessons use, as US forecasts do. For Celsius, take away 32 and divide by 1.8: 50 is 10, and 86 is 30
 - **gyre**: a great ring of ocean currents
 - **rain shadow**: the dry land behind mountains
 
