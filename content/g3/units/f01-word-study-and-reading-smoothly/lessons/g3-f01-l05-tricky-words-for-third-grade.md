@@ -75,7 +75,7 @@ Rosa laughed. "Because of the turtles!"
 
 **Say:** "I wrote this super fast. Can you read it? Does anything look wrong to you?"
 
-**Your child:** They usually laugh at "peeple" and "iland" first. For each one, ask "How is it really spelled? Why would I spell it this way?" Lead them to the answer: "Because that's how it sounds. These words don't follow the patterns. Each has a tricky part you just have to know."
+**Your child:** They usually laugh at "peeple" and "iland" first. For each one, ask "How is it really spelled? Why would I spell it this way?" Lead them to the answer: "Because that's how it sounds. These words don't follow the patterns. Each has a tricky part you just have to know." If they say it all looks fine, don't laugh. Say "It does sound right, doesn't it? That's a sensible way to spell, and it lets everybody down in these words," and lay the people card beside "peeple".
 
 ### Step 2. Mark: color the part that breaks the rules (7 min)
 

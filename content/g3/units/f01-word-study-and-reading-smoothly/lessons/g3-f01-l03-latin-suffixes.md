@@ -138,7 +138,7 @@ Write the computer's only rule: "If the word ends in tion, say shun." You play t
 
 **You need:** the six ending cards face up in the middle of the table, the word cards in a face-down pile
 
-Take turns flipping the top word card and reading it aloud. Then both players race to slap the ending card that matches. The first to slap the right ending keeps the word card, but only after saying what the word means. Slap the wrong ending and you give one of your cards back to the pile. If you aren't sure, you can sit on your hands for that card. When the pile is gone, the player with the most cards wins.
+Take turns flipping the top word card and reading it aloud. Then both players race to slap the ending card that matches (the grown-up counts to three first). The first to slap the right ending keeps the word card, but only after saying what the word means. Slap the wrong ending and you give one of your cards back to the pile. If you aren't sure, you can sit on your hands for that card. When the pile is gone, the player with the most cards wins.
 
 ### Build-a-word factory (10 min)
 

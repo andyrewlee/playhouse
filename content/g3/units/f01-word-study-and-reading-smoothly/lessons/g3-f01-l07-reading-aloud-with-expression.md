@@ -127,7 +127,7 @@ Everyone in the play ran. A few people in the audience jumped. And Lena, for the
 
 **Your child:** "They'll go up. Lena practices her line until it sounds scared and strong, and at the play everyone believes her." Some rush to get a big number. Say "Only words that sound like talking count."
 
-**Tip:** The chart only compares your child with their own first reading, never with anyone else.
+**Tip:** The chart only compares your child with their own first reading, never with anyone else. If the first bar is already past about 130, drop the timer: faster is no better. Tomorrow, record tasks 5 and 6 instead, and listen for the voices.
 
 ## Day 2: Practice
 

@@ -75,7 +75,7 @@ Some octopuses make homes, called dens, in empty shells or between rocks. So an 
 
 **Say:** "Stop here. What did that part teach you, in one sentence? Does it help answer our question?"
 
-**Your child:** After A Body Full of Surprises: "It has no bones, so it can squeeze through little gaps. Lucia was right!" A common slip is a sentence that only repeats the heading ("It hides in plain sight"). Ask, "How does it hide?" If they can't say what a part was about, don't explain it. Have them reread it slowly, then ask again. Rereading is the skill.
+**Your child:** After A Body Full of Surprises: "It has no bones, so it can squeeze through little gaps. Lucia was right!" A sharp reader may object: "It says a small gap. It doesn't say a coin." They're right, and that's proof reading at its best. Ask what they'd have to look up. A common slip is a sentence that only repeats the heading ("It hides in plain sight"). Ask, "How does it hide?" If they can't say what a part was about, don't explain it. Have them reread it slowly, then ask again. Rereading is the skill.
 
 ### Step 4. Fix: the reading that went wrong (7 min)
 

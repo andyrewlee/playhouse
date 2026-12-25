@@ -92,7 +92,7 @@ Count a split as right if every part has one vowel sound and the word is read co
 
 - Stay with three-syllable words (fantastic, September, hospital, computer) for the first few days.
 - Peel for your child at first by folding back the prefix and suffix yourself, so they only snip and read the middle.
-- Clap the parts as you both say the word, then find the vowel in each clap.
+- Play Syllable scramble without the timer. A clock helps a quick reader and only rattles one who has to work each part out.
 
 ## If your child is ready for more
 
