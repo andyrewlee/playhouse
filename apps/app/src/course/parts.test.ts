@@ -8,7 +8,7 @@ import { afterAll, beforeAll, describe, expect, test } from "bun:test"
 import { splitCourse, type Course, type LevelId, type LevelPart } from "@playhouse/curriculum"
 import raw from "@playhouse/content/course.json"
 import { buildIndex, type CourseIndex } from "./data"
-import { levelsForPage, LevelParts, PAGE_LEVELS } from "./parts"
+import { levelsForPage, LevelParts } from "./parts"
 
 const registered = !GlobalRegistrator.isRegistered
 if (registered) GlobalRegistrator.register({ url: "http://localhost/" })
@@ -185,9 +185,10 @@ describe("levelsForPage", () => {
 		])
 	})
 
-	test("a page that always reads a level of its own gets it", () => {
-		expect(PAGE_LEVELS["one-minute-read"]).toEqual(["k3"])
-		expect(levelsForPage("/one-minute-read", "k1", [], index)).toEqual(["k1", "k3"])
+	test("the one-minute read gets the grade the child reads in", () => {
+		expect(levelsForPage("/one-minute-read", "k1", [], index, "k3")).toEqual(["k1", "k3"])
+		expect(levelsForPage("/one-minute-read", "g3", [], index, "g2")).toEqual(["g3", "g2"])
+		expect(levelsForPage("/today", "g3", [], index, "g2")).toEqual(["g3"])
 	})
 })
 

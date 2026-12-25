@@ -25,14 +25,20 @@ describe("One-minute read on TestHost (HtmlPlay)", () => {
 		registry.set(fluencyAtom, [])
 		await Effect.runPromise(
 			Effect.gen(function* () {
-				const play = yield* HtmlPlay.make(OneMinuteReadPage, { list: LIST, suggestedId: null })
+				const play = yield* HtmlPlay.make(OneMinuteReadPage, {
+					level: "k3",
+					season: null,
+					wordDays: 0,
+					list: LIST,
+					suggestedId: null,
+				})
 				yield* play.click(button("Start the minute"))
-				yield* play.expect(HtmlLocator.role("timer")).toHaveText("60 seconds left")
+				yield* play.expect(HtmlLocator.role("timer")).toBeAbsent()
 				yield* play.click(button("cat"))
 				yield* TestClock.adjust(30_000)
-				yield* play.expect(HtmlLocator.role("timer")).toHaveText("30 seconds left")
+				yield* play.expect(HtmlLocator.role("timer")).toBeAbsent()
 				yield* TestClock.adjust(30_000)
-				yield* play.expect(Locator.text("Time's up! Tap the last word your child read.")).toExist()
+				yield* play.expect(Locator.text("Stop there. Tap the last word your child read.")).toExist()
 				yield* play.click(button("ran"))
 				yield* play.click(button("See the score"))
 				yield* play.expect(Locator.text("4 words read right in one minute")).toExist()

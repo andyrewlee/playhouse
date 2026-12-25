@@ -31,7 +31,13 @@ const story = Effect.fnUntraced(function* (
 	suggestedId: string | null = null,
 	reads: ReadonlyArray<FluencyRead> = [],
 ) {
-	const s = yield* Story.make(OneMinuteReadPageNoDeps, { list: LIST, suggestedId })
+	const s = yield* Story.make(OneMinuteReadPageNoDeps, {
+		level: "k3",
+		season: null,
+		wordDays: 0,
+		list: LIST,
+		suggestedId,
+	})
 	return s.shared(Reads, [...reads])
 })
 

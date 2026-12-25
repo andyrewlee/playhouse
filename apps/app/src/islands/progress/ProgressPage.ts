@@ -9,14 +9,21 @@
  * to open another page (an event the app shell turns into a navigation, shell/App.ts).
  */
 import * as stylex from "@stylexjs/stylex"
-import { LEVEL_NAMES, isPrekLevel, LEVEL_IDS } from "@playhouse/curriculum"
+import { LEVEL_NAMES, isPrekLevel, LEVEL_IDS, type LevelId } from "@playhouse/curriculum"
 import { colors, radii } from "@playhouse/ui/tokens.stylex"
 import { Effect, Schema } from "effect"
 import { AtomRegistry } from "effect/reactivity"
 import { Command, Component, UiSchema } from "effect/ui"
 import { Html } from "effect/ui/html"
 import { courseLevel, courseLevelIds } from "../../course/data"
-import { doneThisWeek, growth, type FluencyRead } from "../../engine/fluency"
+import {
+	doneThisWeek,
+	growth,
+	latestRead,
+	meaningOf,
+	readsOf,
+	type FluencyRead,
+} from "../../engine/fluency"
 import { MASTERY_LABEL, type MasteryState } from "../../engine/mastery"
 import { gradeFor } from "../../engine/compare"
 import { hasFacts } from "../../engine/facts"
@@ -26,6 +33,8 @@ import { commonCoreRows, countStates, prekRows } from "../../parent/standards"
 import { markedLessons } from "../../parent/year"
 import { attemptsAtom, progressAtom } from "../../state/atoms"
 import { Attempts, Log, Played, ProgressNotes, Reads, SetLevel, Settings } from "../atoms"
+import { readLevelOf } from "../../state/setup"
+import { MeaningLine } from "../shared/MeaningLine"
 import { sx } from "../sx"
 import { Badge } from "@playhouse/uicontext/Badge"
 import { Button } from "@playhouse/uicontext/Button"
@@ -218,7 +227,8 @@ export const ProgressPageNoDeps = Html.component({
 				button("Check notes", ProgressPageMessage.ClickedPage({ path: `progress/${level}` }), true),
 				button("Export progress (JSON)", ProgressPageMessage.ClickedExport(), true),
 			),
-			(!isPrekLevel(level) || reads.length > 0) && ReadSection(h, reads, h.props.today),
+			(!isPrekLevel(level) || reads.length > 0) &&
+				ReadSection(h, readsOf(reads, readLevelOf(settings)), readLevelOf(settings), h.props.today),
 			sx(h.h2, undefined, styles.sectionTitle).children(`${lv?.name ?? ""} by unit`),
 			sx(h.ul, "progress-units", styles.units).children(
 				(lv?.units ?? []).map((u) => {
@@ -251,9 +261,21 @@ export const ProgressPageNoDeps = Html.component({
 })
 
 /** The weekly one-minute read: this week's status, the button and the growth chart. */
-function ReadSection(h: Html.H<ProgressPageMessage>, reads: readonly FluencyRead[], today: string) {
+function ReadSection(
+	h: Html.H<ProgressPageMessage>,
+	/** The reads in the grade the child reads in. */
+	reads: readonly FluencyRead[],
+	level: LevelId,
+	today: string,
+) {
 	const done = doneThisWeek(reads, today)
-	const latest = [...reads].sort((a, b) => a.day.localeCompare(b.day)).at(-1)
+	const latest = latestRead(reads)
+	const meaning =
+		latest &&
+		meaningOf(
+			latest,
+			reads.filter((r) => r !== latest),
+		)
 	return sx(h.section, "progress-read", styles.card, styles.read)
 		.attr("aria-labelledby", "omr-title")
 		.children(
@@ -263,13 +285,15 @@ function ReadSection(h: Html.H<ProgressPageMessage>, reads: readonly FluencyRead
 						`Done this week: ${latest.wcpm} words read right in one minute, from ${latest.title}.`,
 					)
 				: h.p(
-						"Once a week, your child reads a short book aloud for one minute while you tap any word read wrong. It takes about 3 minutes.",
+						`Once a week, your child reads ${level === "k3" ? "a short book" : "a page"} aloud for one minute while you tap any word read wrong. It takes about 3 minutes.`,
 					),
+			meaning && MeaningLine(h, level, meaning),
 			Button(h, { tone: done ? "neutral" : "primary" })
 				.on("click", ProgressPageMessage.ClickedPage({ path: "one-minute-read" }))
 				.children(done ? "Do another read" : "Do this week's one-minute read"),
 			GrowthChart(h, growth(reads)),
 			reads.length > 1 &&
+				!meaning &&
 				sx(h.p, undefined, styles.small, styles.muted).children(
 					"A line that goes up most weeks is what you hope for. If it stays flat for 3 weeks, slow down and reread the books together.",
 				),

@@ -10,7 +10,7 @@
  *
  * Every page asks for another page with a `RequestedPage` event, which this passes up to the app.
  */
-import type { LessonSpec, LevelId, LogEntry } from "@playhouse/curriculum"
+import { wordKey, type LessonSpec, type LevelId, type LogEntry } from "@playhouse/curriculum"
 import { Schema } from "effect"
 import { UiSchema, type View } from "effect/ui"
 import { Html } from "effect/ui/html"
@@ -49,7 +49,7 @@ import { StandardsPage } from "../islands/standards/StandardsPage"
 import { Attempts, CustomLesson, Log, Played, SelfChecks, Settings } from "../islands/atoms"
 import { isStrand, strandsOf } from "../parent/skillmap"
 import { planOrder } from "../parent/plan"
-import { schoolDay } from "../parent/year"
+import { markedLessons, schoolDay } from "../parent/year"
 import { reviewGame } from "../parent/review"
 import { ParentGate, gateSum, passedGate } from "./ParentGate"
 import {
@@ -76,7 +76,7 @@ import {
 	yearPage,
 	type Page,
 } from "./pages"
-import { setupOf } from "../state/setup"
+import { readLevelOf, setupOf } from "../state/setup"
 import { AppRoute } from "./routes"
 
 /** What the page reads from the app's atoms. */
@@ -107,6 +107,18 @@ function num(x: string | undefined, fallback = 1): number {
 const parts = (path: string): string[] => path.split("/").filter(Boolean)
 
 const plain = (p: Page): Opened => ({ page: p })
+
+/** The one-minute read, in the grade the child does English in. */
+function minuteRead({ settings, attempts, played, log }: Reads): Page {
+	const { starts, strands, placedLevel } = setupOf(settings)
+	const level = readLevelOf(settings)
+	return oneMinuteReadPage(attempts, played, {
+		level,
+		marked: markedLessons(level, settings, log),
+		wordDays: new Set(log.filter((e) => e.key === wordKey(level)).map((e) => e.day)).size,
+		start: (placedLevel === level ? strands?.phonics : undefined) ?? starts[level],
+	})
+}
 
 /** The 1-tap Review game: due lessons plus one or two new ones; each answer counts for its own lesson. */
 function review(back: string, reads: Reads, once: Once): Opened {
@@ -371,7 +383,7 @@ export function openRoute(route: AppRoute, reads: Reads, once: Once): Opened {
 		case "Progress":
 			return plain(once("page", () => progressPage()))
 		case "OneMinuteRead":
-			return plain(once("page", () => oneMinuteReadPage(reads.attempts, reads.played)))
+			return plain(once("page", () => minuteRead(reads)))
 		case "Review":
 			return review("", reads, once)
 		case "ChildReview":

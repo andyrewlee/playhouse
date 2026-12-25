@@ -1,8 +1,9 @@
 /**
- * The weekly one-minute read in Effect UI (engine/fluency.ts): the child reads a short decodable
+ * The weekly one-minute read in Effect UI (engine/fluency.ts): the child reads a short
  * passage aloud for one minute while the grown-up taps any word read wrong, then taps the last word
  * reached. The score is words read right in one minute, kept on this device only: nothing is
- * recorded, and there is no speech recognition.
+ * recorded, and there is no speech recognition. The child reads from this screen, so it shows no
+ * clock: a countdown makes a child race. From Grade 1 the result says what the number means.
  *
  * Elm style: the step, the words marked wrong, the last word and the minute's clock readings are
  * the Model. The time comes from the MinuteClock service, through a Command when the minute starts
@@ -11,16 +12,33 @@
  * for the Progress page. Each step moves focus to its heading.
  */
 import * as stylex from "@stylexjs/stylex"
-import { Clock, Context, Effect, Layer, Schema, Stream } from "effect"
+import { LEVEL_IDS } from "@playhouse/curriculum"
+import { Clock, Context, Data, Effect, Layer, Schema, Stream } from "effect"
 import { Command, Component, Subscription, UiSchema } from "effect/ui"
 import { Html, HtmlCommand } from "effect/ui/html"
 import { Button } from "@playhouse/uicontext/Button"
+import { Callout } from "@playhouse/uicontext/Callout"
 import { FormField, Select } from "@playhouse/uicontext/FormControls"
+import { SkeletonList } from "@playhouse/uicontext/Skeleton"
 import { ps } from "../../components/parentStyles"
 import { fillText } from "../../course/personalize"
+import { loadTogether } from "../../course/together"
 import { dayOf, newId } from "../../engine/mastery"
-import { bareWord, READ_SECONDS, scoreRead, weekOf, type FluencyRead } from "../../engine/fluency"
+import {
+	bareWord,
+	choiceOf,
+	meaningOf,
+	READ_SECONDS,
+	readsOf,
+	readsStories,
+	scoreRead,
+	storyPassages,
+	weekOf,
+	type FluencyRead,
+	type Meaning,
+} from "../../engine/fluency"
 import { Reads } from "../atoms"
+import { MeaningLine } from "../shared/MeaningLine"
 import { sx } from "../sx"
 
 const Passage = Schema.Struct({
@@ -34,9 +52,15 @@ const Step = Schema.Literals(["pick", "reading", "end", "result"])
 type Step = typeof Step.Type
 
 export const OneMinuteReadProps = Schema.Struct({
-	/** The K3 books' passages, in plan order. */
+	/** The grade the passages are from: "k3" for the books up to Kindergarten. */
+	level: Schema.Literals(LEVEL_IDS),
+	/** How far through that grade the child is; null up to Kindergarten, which has no norms. */
+	season: Schema.NullOr(Schema.Literals(["fall", "winter", "spring"])),
+	/** Days of Word work done, for Grade 1: its stories are the passages. */
+	wordDays: Schema.Finite,
+	/** The passages, in order; none yet in Grade 1, whose stories load when the page opens. */
 	list: Schema.Array(Passage),
-	/** The latest book the child has met, if any. */
+	/** The one to read this week, if any. */
 	suggestedId: Schema.NullOr(Schema.String),
 })
 
@@ -52,6 +76,14 @@ export const OneMinuteReadModel = Schema.Struct({
 	now: Schema.Finite,
 	/** Seconds the child read for (0 until the minute ends). */
 	seconds: Schema.Finite,
+	/** Grade 1's stories, once loaded. */
+	stories: Schema.NullOr(
+		Schema.Struct({
+			list: Schema.Array(Passage),
+			suggestedId: Schema.NullOr(Schema.String),
+		}),
+	),
+	failed: Schema.Boolean,
 	/** Counts the minutes started, so each start runs its own clock. */
 	attempt: Schema.Finite,
 })
@@ -59,6 +91,9 @@ export const OneMinuteReadModel = Schema.Struct({
 type OneMinuteReadModel = typeof OneMinuteReadModel.Type
 
 export const OneMinuteReadMessage = UiSchema.TaggedEnum({
+	LoadedStories: { list: Schema.Array(Passage), behind: Schema.Array(Schema.String) },
+	FailedStories: {},
+	ClickedRetry: {},
 	PickedPassage: { id: Schema.String },
 	ClickedStart: {},
 	Started: { at: Schema.Finite },
@@ -76,6 +111,7 @@ export const OneMinuteReadMessage = UiSchema.TaggedEnum({
 
 type OneMinuteReadMessage = typeof OneMinuteReadMessage.Type
 type H = Html.H<OneMinuteReadMessage>
+type Props = typeof OneMinuteReadProps.Type
 
 /** Events for the host: open another page of the app. */
 export const OneMinuteReadEvents = UiSchema.TaggedEnum({
@@ -107,6 +143,24 @@ export class ReadTime extends Command.Service<ReadTime>()("one-minute-read/ReadT
 			const clock = yield* MinuteClock
 			return () => clock.now
 		}),
+	)
+}
+
+class NotLoaded extends Data.TaggedError("NotLoaded") {}
+
+/** Grade 1's stories, and the ids of those behind the child. */
+export class LoadStories extends Command.Service<LoadStories>()("one-minute-read/LoadStories", {
+	args: { level: Schema.Literals(LEVEL_IDS), days: Schema.Finite },
+	success: OneMinuteReadMessage,
+}) {
+	static readonly layer = this.toLayer(({ level, days }) =>
+		Effect.tryPromise({ try: () => loadTogether(level), catch: () => new NotLoaded() }).pipe(
+			Effect.map(({ words = [] }) => {
+				const { list, met } = storyPassages(level, words, days)
+				return OneMinuteReadMessage.LoadedStories({ list, behind: [...met] })
+			}),
+			Effect.orElseSucceed(() => OneMinuteReadMessage.FailedStories()),
+		),
 	)
 }
 
@@ -152,7 +206,6 @@ const s = stylex.create({
 	steps: { paddingLeft: "1.3em", display: "grid", gap: 6 },
 	/** The book picker. */
 	pick: { marginBlock: 12 },
-	timer: { fontSize: "1.4rem", fontWeight: 800, marginBlock: 8, marginInline: 0 },
 	words: {
 		display: "flex",
 		flexWrap: "wrap",
@@ -180,6 +233,15 @@ const s = stylex.create({
 		fontWeight: 700,
 		cursor: "pointer",
 	},
+	/** A page of prose: words sit close together, as in a book. */
+	page: { rowGap: 0, columnGap: 0, fontSize: "clamp(1.15rem, 2.6vw, 1.45rem)" },
+	pageWord: {
+		minWidth: 0,
+		paddingInline: 4,
+		borderColor: "transparent",
+		backgroundColor: "transparent",
+		fontWeight: 500,
+	},
 	wrong: {
 		borderColor: "#b3261e",
 		textDecorationLine: "line-through",
@@ -192,6 +254,11 @@ const s = stylex.create({
 /** The passage chosen, or the first. */
 const passageOf = (list: ReadonlyArray<Passage>, id: string) =>
 	list.find((p) => p.lessonId === id) ?? list[0]
+
+/** The passages to choose from, and the one to suggest. */
+const choice = (props: Props, model: OneMinuteReadModel) => model.stories ?? props
+
+const loadStories = ({ level, wordDays }: Props) => LoadStories.make({ level, days: wordDays })
 
 /** The passage's words as shown: the child's name left out of any placeholder. */
 const wordsOf = (passage: Passage | undefined) => (passage?.words ?? []).map((w) => fillText(w, ""))
@@ -221,17 +288,37 @@ export const OneMinuteReadPageNoDeps = Html.component({
 	events: OneMinuteReadEvents,
 	reads: { reads: Reads },
 }).make({
-	init: ($) => ({
-		passageId: $.props.suggestedId ?? $.props.list[0]?.lessonId ?? "",
-		step: "pick" as const,
-		missed: [],
-		end: null,
-		startedAt: 0,
-		now: 0,
-		seconds: 0,
-		attempt: 0,
-	}),
+	init: ($) => {
+		const model = $.set({
+			passageId: $.props.suggestedId ?? $.props.list[0]?.lessonId ?? "",
+			step: "pick",
+			missed: [],
+			end: null,
+			startedAt: 0,
+			now: 0,
+			seconds: 0,
+			stories: null,
+			failed: false,
+			attempt: 0,
+		})
+		return readsStories($.props.level) ? model.run(loadStories($.props)) : model
+	},
 	update: {
+		LoadedStories: ($, { list, behind }) => {
+			const stories = choiceOf(
+				list.map((p) => ({ ...p, words: [...p.words] })),
+				new Set(behind),
+				readsOf($.reads.reads, $.props.level),
+			)
+			return {
+				...$.model,
+				stories,
+				failed: false,
+				passageId: stories.suggestedId ?? stories.list[0]?.lessonId ?? "",
+			}
+		},
+		FailedStories: ($) => ({ ...$.model, failed: true }),
+		ClickedRetry: ($) => $.set({ ...$.model, failed: false }).run(loadStories($.props)),
 		PickedPassage: ($, { id }) => $.set({ ...$.model, passageId: id }),
 		ClickedStart: ($) =>
 			$.run(ReadTime.make({}).pipe(Command.map((at) => OneMinuteReadMessage.Started({ at })))),
@@ -272,7 +359,7 @@ export const OneMinuteReadPageNoDeps = Html.component({
 			),
 		FinishedEarly: ($, { at }) => {
 			if ($.model.step !== "reading") return $.model
-			const words = wordsOf(passageOf($.props.list, $.model.passageId))
+			const words = wordsOf(passageOf(choice($.props, $.model).list, $.model.passageId))
 			const seconds = Math.max(
 				1,
 				Math.min(READ_SECONDS, Math.round((at - $.model.startedAt) / 1000)),
@@ -287,13 +374,13 @@ export const OneMinuteReadPageNoDeps = Html.component({
 				? $.model
 				: $.set({ ...$.model, step: "result" }).run(focus(ResultHeading)),
 		ClickedReadAll: ($) => {
-			const words = wordsOf(passageOf($.props.list, $.model.passageId))
+			const words = wordsOf(passageOf(choice($.props, $.model).list, $.model.passageId))
 			return $.set({ ...$.model, end: words.length - 1 })
 		},
 		ClickedSave: ($) => ($.model.end === null ? $.model : $.run(StampRead.make({}))),
 		Stamped: ($, { id, day }) => {
 			const { model } = $
-			const passage = passageOf($.props.list, model.passageId)
+			const passage = passageOf(choice($.props, $.model).list, model.passageId)
 			const words = wordsOf(passage)
 			const score = scoreOf(model, words)
 			if (!passage || !score) return model
@@ -308,6 +395,7 @@ export const OneMinuteReadPageNoDeps = Html.component({
 				seconds: model.seconds || READ_SECONDS,
 				wcpm: score.wcpm,
 				missed: missedWords(model, words),
+				...($.props.season ? { level: $.props.level, season: $.props.season } : {}),
 			}
 			return $.run(Reads.set([...$.reads.reads, read])).emit(
 				OneMinuteReadEvents.RequestedPage({ path: "progress" }),
@@ -319,7 +407,21 @@ export const OneMinuteReadPageNoDeps = Html.component({
 		model.step === "reading" && Subscription.make("minute", model.attempt, () => ticks),
 	],
 	view: (h, model) => {
-		const passage = passageOf(h.props.list, model.passageId)
+		const { list, suggestedId } = choice(h.props, model)
+		const passage = passageOf(list, model.passageId)
+		if (model.failed)
+			return sx(h.div, undefined, ps.page).children(
+				h.h1("One-minute read"),
+				Callout(h, { tone: "warning" }, "This couldn't be loaded. Check your connection."),
+				Button(h, { tone: "neutral" })
+					.on("click", OneMinuteReadMessage.ClickedRetry())
+					.children("Try again"),
+			)
+		if (!passage && readsStories(h.props.level) && !model.stories)
+			return sx(h.div, undefined, ps.page).children(
+				h.h1("One-minute read"),
+				SkeletonList(h, { label: "Loading the stories", count: 3 }),
+			)
 		if (!passage)
 			return sx(h.div, undefined, ps.page).children(
 				h.h1("One-minute read"),
@@ -327,20 +429,43 @@ export const OneMinuteReadPageNoDeps = Html.component({
 			)
 		const words = wordsOf(passage)
 		return sx(h.div, undefined, ps.page).children(
-			model.step === "pick" && PickStep(h, passage, h.props.list, h.props.suggestedId),
-			model.step === "reading" && ReadingStep(h, model, passage, words),
-			model.step === "end" && EndStep(h, model, words),
-			model.step === "result" && ResultStep(h, model, passage, words),
+			model.step === "pick" && PickStep(h, passage, list, suggestedId, isBook(h.props.level)),
+			model.step === "reading" && ReadingStep(h, model, passage, words, isBook(h.props.level)),
+			model.step === "end" && EndStep(h, model, words, isBook(h.props.level)),
+			model.step === "result" &&
+				ResultStep(
+					h,
+					model,
+					passage,
+					words,
+					h.props.level,
+					meaningNow(h.props, h.reads.reads, model, words),
+				),
 		)
 	},
 })
 
-/** What the read is, how to do it, the book, and Start. */
+/** Up to Kindergarten the passages are whole little books. */
+const isBook = (level: Props["level"]) => level === "k3"
+
+/** What this read's number means, from Grade 1. */
+function meaningNow(
+	{ level, season }: Props,
+	reads: ReadonlyArray<FluencyRead>,
+	model: OneMinuteReadModel,
+	words: ReadonlyArray<string>,
+) {
+	const score = scoreOf(model, words)
+	return score && season ? meaningOf({ ...score, level, season }, readsOf(reads, level)) : null
+}
+
+/** What the read is, how to do it, the passage, and Start. */
 function PickStep(
 	h: H,
 	passage: Passage,
 	list: ReadonlyArray<Passage>,
 	suggestedId: string | null,
+	book: boolean,
 ) {
 	return h.section
 		.key("pick")
@@ -348,35 +473,44 @@ function PickStep(
 		.children(
 			h.h1.ref(PickHeading).id("omr-pick").attr("tabindex", "-1").children("One-minute read"),
 			h.p(
-				"Once a week, your child reads a short book aloud for one minute. You tap any word read wrong. It shows how reading grows, week by week. No sound is recorded, only the score. Only your family and the agents you connect can see it.",
+				`Once a week, your child reads ${book ? "a short book" : "a page"} aloud for one minute. You tap any word read wrong. It shows how reading grows, week by week. No sound is recorded, only the score. Only your family and the agents you connect can see it.`,
 			),
 			sx(h.ol, undefined, s.steps).children(
-				h.li("Sit side by side. Your child reads from the screen, or from the printed book."),
+				h.li(
+					`Sit side by side. Your child reads from the screen${book ? ", or from the printed book" : ""}.`,
+				),
 				h.li(`Press Start, and say: "Read this to me. Do your best reading."`),
 				h.li(
 					"Tap a word if your child reads it wrong or skips it. If they fix it straight away, it counts as right: tap it again.",
 				),
 				h.li("If your child gets stuck for 3 seconds, say the word and tap it."),
-				h.li("When the minute is up, tap the last word your child read."),
+				h.li(
+					"The app keeps the minute, and no clock shows. When it tells you to stop, tap the last word your child read.",
+				),
 			),
-			FormField(h, { id: "omr-book", label: "Which book", style: s.pick }, (attrs) =>
-				Select(h)
-					.attrs(attrs)
-					.value(passage.lessonId)
-					.on("change", ({ value }) => OneMinuteReadMessage.PickedPassage({ id: value }))
-					.children(
-						list.map((p) =>
-							h.option
-								.key(p.lessonId)
-								.attr("value", p.lessonId)
-								.children(
-									`${p.title} (${p.words.length} words)${p.lessonId === suggestedId ? ", suggested" : ""}`,
-								),
+			FormField(
+				h,
+				{ id: "omr-book", label: book ? "Which book" : "Which passage", style: s.pick },
+				(attrs) =>
+					Select(h)
+						.attrs(attrs)
+						.value(passage.lessonId)
+						.on("change", ({ value }) => OneMinuteReadMessage.PickedPassage({ id: value }))
+						.children(
+							list.map((p) =>
+								h.option
+									.key(p.lessonId)
+									.attr("value", p.lessonId)
+									.children(
+										`${p.title} (${p.words.length} words)${p.lessonId === suggestedId ? ", suggested" : ""}`,
+									),
+							),
 						),
-					),
 			),
 			sx(h.p, undefined, ps.small, ps.muted).children(
-				"The suggested book is the latest one your child has read in the lessons, so it is at their level and familiar.",
+				book
+					? "The suggested book is the latest one your child has read in the lessons, so it is at their level and familiar."
+					: "The suggested one is from earlier weeks. Last time's isn't in the list, because a page just read comes out faster than your child really reads.",
 			),
 			sx(h.div, undefined, ps.actions).children(
 				Button(h, { tone: "primary", size: "lg" })
@@ -395,8 +529,9 @@ function WordButtons(
 	model: OneMinuteReadModel,
 	words: ReadonlyArray<string>,
 	mode: "mark" | "end",
+	book: boolean,
 ) {
-	return sx(h.div, undefined, s.words)
+	return sx(h.div, undefined, s.words, !book && s.page)
 		.attrs({
 			role: "group",
 			"aria-label": mode === "mark" ? "Tap a word read wrong" : "Tap the last word read",
@@ -406,7 +541,15 @@ function WordButtons(
 				const wrong = model.missed.includes(i)
 				const last = mode === "end" && model.end === i
 				const after = mode === "end" && model.end !== null && i > model.end
-				return sx(h.button, "omr-word", s.word, wrong && s.wrong, last && s.last, after && s.after)
+				return sx(
+					h.button,
+					"omr-word",
+					s.word,
+					!book && s.pageWord,
+					wrong && s.wrong,
+					last && s.last,
+					after && s.after,
+				)
 					.key(String(i))
 					.attrs({
 						type: "button",
@@ -424,18 +567,15 @@ function ReadingStep(
 	model: OneMinuteReadModel,
 	passage: Passage,
 	words: ReadonlyArray<string>,
+	book: boolean,
 ) {
-	const left = Math.max(0, Math.ceil(READ_SECONDS - (model.now - model.startedAt) / 1000))
 	return h.section
 		.key("reading")
 		.attr("aria-labelledby", "omr-reading")
 		.children(
 			h.h1.ref(ReadingHeading).id("omr-reading").attr("tabindex", "-1").children(passage.title),
-			sx(h.p, undefined, s.timer)
-				.attrs({ role: "timer", "aria-live": "off" })
-				.children(`${left} seconds left`),
 			sx(h.p, undefined, ps.small, ps.muted).children("Tap any word read wrong or skipped."),
-			WordButtons(h, model, words, "mark"),
+			WordButtons(h, model, words, "mark", book),
 			sx(h.div, undefined, ps.actions).children(
 				Button(h, { tone: "primary", emphasis: "soft" })
 					.on("click", OneMinuteReadMessage.ClickedFinishedEarly())
@@ -447,7 +587,7 @@ function ReadingStep(
 		)
 }
 
-function EndStep(h: H, model: OneMinuteReadModel, words: ReadonlyArray<string>) {
+function EndStep(h: H, model: OneMinuteReadModel, words: ReadonlyArray<string>, book: boolean) {
 	return h.section
 		.key("end")
 		.attr("aria-labelledby", "omr-end")
@@ -456,11 +596,11 @@ function EndStep(h: H, model: OneMinuteReadModel, words: ReadonlyArray<string>) 
 				.ref(EndHeading)
 				.id("omr-end")
 				.attr("tabindex", "-1")
-				.children("Time's up! Tap the last word your child read."),
+				.children("Stop there. Tap the last word your child read."),
 			sx(h.p, undefined, ps.small, ps.muted).children(
 				"Words after it don't count. You can still change a word marked wrong in the result.",
 			),
-			WordButtons(h, model, words, "end"),
+			WordButtons(h, model, words, "end", book),
 			sx(h.div, undefined, ps.actions).children(
 				Button(h, { tone: "primary", size: "lg" })
 					.disabled(model.end === null)
@@ -478,6 +618,8 @@ function ResultStep(
 	model: OneMinuteReadModel,
 	passage: Passage,
 	words: ReadonlyArray<string>,
+	level: Props["level"],
+	meaning: Meaning | null,
 ) {
 	const score = scoreOf(model, words)
 	if (!score) return null
@@ -495,6 +637,7 @@ function ResultStep(
 			h.p(
 				`Your child read ${score.read} words, ${score.correct} of them right${seconds && seconds < READ_SECONDS ? `, in ${seconds} seconds` : ""}.`,
 			),
+			meaning && MeaningLine(h, level, meaning),
 			score.errors > 0 && h.p(`Words to practice: ${missedWords(model, words).join(", ")}`),
 			sx(h.p, undefined, ps.small, ps.muted).children(
 				`Name one thing your child did well, like "You kept going on a tricky word." The number is for you, not for them.`,
@@ -503,9 +646,11 @@ function ResultStep(
 				Button(h, { tone: "primary", size: "lg" })
 					.on("click", OneMinuteReadMessage.ClickedSave())
 					.children("Save this week's read"),
-				Button(h, { tone: "primary", emphasis: "soft" })
-					.on("click", OneMinuteReadMessage.ClickedStart())
-					.children("Try again"),
+				// The same page again would come out faster: from Grade 1 a read counts the first time.
+				!meaning &&
+					Button(h, { tone: "primary", emphasis: "soft" })
+						.on("click", OneMinuteReadMessage.ClickedStart())
+						.children("Try again"),
 				Button(h, { tone: "primary", emphasis: "ghost" })
 					.on("click", OneMinuteReadMessage.ClickedLeave())
 					.children("Don't save"),
@@ -517,7 +662,9 @@ function ResultStep(
 export const oneMinuteReadPage = (clock: Layer.Layer<MinuteClock> = MinuteClock.layer) =>
 	OneMinuteReadPageNoDeps.pipe(
 		Component.provide(
-			Layer.mergeAll(ReadTime.layer, StampRead.layer).pipe(Layer.provideMerge(clock)),
+			Layer.mergeAll(ReadTime.layer, StampRead.layer, LoadStories.layer).pipe(
+				Layer.provideMerge(clock),
+			),
 		),
 	)
 

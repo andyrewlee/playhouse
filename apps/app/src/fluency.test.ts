@@ -8,17 +8,25 @@ import { afterAll, beforeAll, describe, expect, test } from "bun:test"
 import {
 	bareWord,
 	doneThisWeek,
+	gradePassages,
 	growth,
 	loadReads,
+	meaningOf,
+	nextPassage,
+	normOf,
 	passages,
 	READ_SECONDS,
+	readLevel,
 	saveReads,
 	scoreRead,
+	seasonAt,
+	storyPassages,
 	suggestPassage,
 	weekOf,
 	type FluencyRead,
 } from "./engine/fluency"
 import { planOrder } from "./parent/plan"
+import { englishShare, levelTracks } from "./parent/year"
 import { chartTop } from "./islands/progress/GrowthChart"
 
 GlobalRegistrator.register({ url: "http://localhost/" })
@@ -131,6 +139,96 @@ describe("the score", () => {
 	})
 })
 
+describe("from Grade 1", () => {
+	const GRADES = ["g2", "g3", "g4", "g5", "g6", "g7", "g8"] as const
+
+	test("the passages are the grade's own, plain prose, long enough for a minute", () => {
+		for (const level of GRADES) {
+			const list = gradePassages(planOrder(level))
+			expect(list.length).toBeGreaterThanOrEqual(36)
+			expect(new Set(list.map((p) => p.lessonId)).size).toBe(list.length)
+			for (const p of list) {
+				expect(p.lessonId.startsWith(`${level}-`)).toBe(true)
+				expect(p.words.length).toBeGreaterThanOrEqual(80)
+				expect(`${p.title} ${p.words.join(" ")}`).not.toMatch(/[*_|#]|\]\(|your child/i)
+			}
+		}
+	})
+
+	test("in Grade 1 they are the Word work stories, and the weeks done are behind the child", async () => {
+		const { weeks } = await Bun.file(
+			new URL("../../../content/words/g1.json", import.meta.url),
+		).json()
+		const { list, met } = storyPassages("g1", weeks, 10)
+		expect(list.length).toBeGreaterThan(90)
+		expect(new Set(list.map((p) => p.lessonId)).size).toBe(list.length)
+		expect(met.size).toBe(6)
+		expect([...met].every((id) => /^g1-words-[12]-/.test(id))).toBe(true)
+	})
+
+	test("the reading grade is the one English is done in, and Kindergarten before Grade 1", () => {
+		expect(readLevel("g4", "g2")).toBe("g2")
+		expect(readLevel("g4", undefined)).toBe("g4")
+		expect(readLevel("k1", undefined)).toBe("k3")
+	})
+
+	test("never the passage read last time, nor one from the last few lessons while there is another", () => {
+		const list = gradePassages(planOrder("g2")).slice(0, 8)
+		const ids = list.map((p) => p.lessonId)
+		const met = new Set(ids.slice(0, 6))
+		const of = (...n: number[]) =>
+			n.map((i, at) => ({ ...read(`2026-12-${10 + at}`, 60), passageId: ids[i]! }))
+		expect(nextPassage(list, new Set(), [])?.lessonId).toBe(ids[0]!)
+		expect(nextPassage(list, new Set(), [], 4)?.lessonId).toBe(ids[4]!)
+		expect(nextPassage(list, new Set(), of(4), 4)?.lessonId).not.toBe(ids[4]!)
+		expect(nextPassage(list, met, [])?.lessonId).toBe(ids[2]!)
+		const reads: FluencyRead[] = []
+		for (let i = 0; i < 30; i++) {
+			const next = nextPassage(list, met, reads)!
+			expect(next.lessonId).not.toBe(reads.at(-1)?.passageId ?? "")
+			reads.push({ ...read("2026-12-08", 60), passageId: next.lessonId })
+		}
+		expect(new Set(reads.map((r) => r.passageId)).size).toBe(6)
+	})
+
+	test("a read is held to the grade and how far through it the child is", () => {
+		expect([seasonAt(0), seasonAt(0.4), seasonAt(0.9)]).toEqual(["fall", "winter", "spring"])
+		const english = [
+			...new Set(
+				levelTracks("g3")
+					.find((t) => t.id === "english")!
+					.steps.flatMap((s) => s.lessonId ?? []),
+			),
+		]
+		expect(englishShare("g3", new Set(), undefined)).toBe(0)
+		expect(englishShare("g3", new Set(english), undefined)).toBe(1)
+		// Begun in the middle, with nothing done yet; one lesson opened early counts as one.
+		const middle = english[Math.floor(english.length / 2)]!
+		expect(englishShare("g3", new Set(), middle)).toBeCloseTo(0.5, 1)
+		expect(englishShare("g3", new Set([english.at(-1)!]), undefined)).toBeLessThan(0.05)
+		expect(normOf({ level: "g3", season: "winter" })?.[0]).toBe(97)
+		expect(normOf({ level: "g1", season: "fall" })).toBeUndefined()
+		expect(normOf({ level: "g8", season: "fall" })?.[0]).toBe(146)
+	})
+
+	test("what a slow, steady or fast read means, and what to do next", () => {
+		const g3 = (wcpm: number, errors = 0) => ({
+			...read("2026-12-08", wcpm),
+			errors,
+			level: "g3" as const,
+			season: "winter" as const,
+		})
+		expect(meaningOf(g3(87), [])).toMatchObject({ pace: "slow", guide: false })
+		expect(meaningOf(g3(88), [])).toMatchObject({ pace: "steady", guide: false })
+		expect(meaningOf(g3(138), [])?.pace).toBe("fast")
+		expect(meaningOf(g3(80), [g3(82)])).toMatchObject({ pace: "slow", guide: true })
+		expect(meaningOf(g3(80), [g3(100)])?.guide).toBe(false)
+		expect(meaningOf(g3(100, 9), [])?.text).toContain("More than 1 word in 20")
+		expect(meaningOf(read("2026-12-08", 12), [])).toBeNull()
+		expect(meaningOf({ ...g3(20), level: "g1", season: "fall" }, [])?.text).toContain("Nobody")
+	})
+})
+
 describe("weeks and growth", () => {
 	test("a week starts on Monday", () => {
 		expect(weekOf("2026-12-07")).toBe("2026-12-07")
@@ -182,7 +280,7 @@ describe("the grown-up's flow", () => {
 		expect(host.querySelector("select")?.value).toBe(passage.lessonId)
 		expect(audit(host)).toEqual([])
 		await click(button("Start the minute"))
-		expect(host.querySelector("[role=timer]")?.textContent).toContain("60")
+		expect(host.querySelector("[role=timer]")).toBeNull()
 		const words = [...host.querySelectorAll<HTMLButtonElement>(".omr-word")]
 		expect(words.length).toBe(passage.words.length)
 		expect(document.activeElement?.id).toBe("omr-reading")
@@ -196,7 +294,7 @@ describe("the grown-up's flow", () => {
 		expect(audit(host)).toEqual([])
 		now += (READ_SECONDS + 1) * 1000
 		await act(async () => sleep(30))
-		expect(host.textContent).toContain("Time's up")
+		expect(host.textContent).toContain("Stop there")
 		await click([...host.querySelectorAll<HTMLButtonElement>(".omr-word")][9]!)
 		await click(button("See the score"))
 		expect(host.querySelector("h1")?.textContent).toBe("8 words read right in one minute")
@@ -209,6 +307,27 @@ describe("the grown-up's flow", () => {
 		expect(saved[0]).toMatchObject({ read: 10, errors: 2, wcpm: 8, passageId: passage.lessonId })
 		expect(saved[0]!.missed).toEqual([bareWord(passage.words[1]!), bareWord(passage.words[4]!)])
 		expect(window.location.hash).toBe("#/progress")
+	})
+
+	test("in Grade 2 the passage read last time isn't in the list", async () => {
+		const { oneMinuteReadPage } = await import("./shell/pages")
+		const list = gradePassages(planOrder("g2"))
+		const id = list[3]!.lessonId
+		await render(
+			oneMinuteReadPage(
+				[],
+				{},
+				{
+					level: "g2",
+					reads: [{ ...read("2026-12-08", 60), level: "g2", season: "fall", passageId: id }],
+				},
+			),
+		)
+		const options = [...host.querySelectorAll("option")].map((o) => o.value)
+		expect(options.length).toBe(list.length - 1)
+		expect(options).not.toContain(id)
+		expect(host.querySelector("select")?.value).not.toBe(id)
+		expect(audit(host)).toEqual([])
 	})
 
 	test("a passage read before the minute is up is scaled to a minute", async () => {

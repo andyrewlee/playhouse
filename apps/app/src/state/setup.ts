@@ -14,6 +14,7 @@ import {
 	type SubjectApart,
 	type SubjectLevels,
 } from "@playhouse/curriculum"
+import { readLevel } from "../engine/fluency"
 import type { Settings } from "../engine/settings"
 import type { StrandStarts } from "../parent/strands"
 
@@ -53,6 +54,10 @@ export function setupOf(s: Settings): Setup {
 	}
 	return out
 }
+
+/** The grade of the one-minute read (engine/fluency.ts). */
+export const readLevelOf = (s: Settings): LevelId =>
+	readLevel(s.current.level, setupOf(s).subjects?.english)
 
 /** The saved placement, if the family used the placement check's suggestion. */
 export function placementOf(s: Settings): PlacementRecord | undefined {

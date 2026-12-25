@@ -20,6 +20,7 @@ import { Html } from "effect/ui/html"
 import { levelsForPage } from "../course/parts"
 import { touchedSet } from "../parent/plan"
 import { hrefOf } from "../router"
+import { readLevelOf } from "../state/setup"
 import { Cover } from "../account/Account"
 import { AccountNotice } from "../islands/account/AccountNotice"
 import { Covered } from "../islands/account/Covered"
@@ -113,7 +114,13 @@ export const App = Html.component({
 		}
 		const levels = OUTLINE_HEADS.has(p[0] ?? "")
 			? []
-			: levelsForPage(path, settings.current.level as LevelId, touchedSet(attempts, played))
+			: levelsForPage(
+					path,
+					settings.current.level as LevelId,
+					touchedSet(attempts, played),
+					undefined,
+					readLevelOf(settings),
+				)
 		const page = [
 			LevelGate(h, {
 				props: { levels },

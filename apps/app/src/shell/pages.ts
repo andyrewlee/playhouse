@@ -12,7 +12,17 @@ import { readingOf } from "../course/reading"
 import { personalize } from "../course/personalize"
 import { recordedIds, canKeepClips } from "../engine/clips"
 import type { Cues } from "../engine/cues"
-import { passages, suggestPassage } from "../engine/fluency"
+import {
+	choiceOf,
+	gradePassages,
+	loadReads,
+	passages,
+	readsOf,
+	readsStories,
+	seasonAt,
+	suggestPassage,
+	type FluencyRead,
+} from "../engine/fluency"
 import type { GameSpec } from "../engine/gradegames"
 import { dayOf, type Attempt } from "../engine/mastery"
 import type { Played } from "../engine/played"
@@ -24,6 +34,7 @@ import type { LevelSource } from "../engine/voicelevel"
 import { firstUnit } from "../parent/placement"
 import { planOrder, touchedSet } from "../parent/plan"
 import { questionsToAsk } from "../parent/questions"
+import { englishShare, lessonShares } from "../parent/year"
 import { setupOf } from "../state/setup"
 import { KidHomePage } from "../islands/child/KidHomePage"
 import { PlayPage } from "../islands/play/PlayPage"
@@ -156,24 +167,53 @@ export const soundsPage = (
 	)
 
 /**
- * The weekly one-minute read, from the K3 books, with the latest one the child has met suggested.
- * Tests may run the minute on their own clock.
+ * The weekly one-minute read in the grade the child reads in. Up to Kindergarten, from its books, with
+ * the latest one the child has met suggested. From Grade 1, from the grade's reading passages, without
+ * the one read last time. `start` is the lesson or unit the child began the grade at, and `wordDays`
+ * the days of Word work done. Tests may run the
+ * minute on their own clock.
  */
 export const oneMinuteReadPage = (
 	attempts: ReadonlyArray<Attempt>,
 	played: Played,
-	options: { clock?: (() => number) | undefined; tickMs?: number | undefined } = {},
+	options: {
+		clock?: (() => number) | undefined
+		tickMs?: number | undefined
+		level?: LevelId | undefined
+		reads?: ReadonlyArray<FluencyRead> | undefined
+		marked?: ReadonlySet<string> | undefined
+		start?: string | undefined
+		wordDays?: number | undefined
+	} = {},
 ): Page => {
-	const list = passages(planOrder("k3"))
-	const suggested = suggestPassage(list, touchedSet([...attempts], played))
-	const { clock } = options
+	const { clock, level = "k3", reads = loadReads(), marked = [], start, wordDays = 0 } = options
+	const plan = planOrder(level)
+	const met = new Set([...touchedSet([...attempts], played), ...marked])
+	const pick = () => {
+		if (level === "k3") {
+			const list = passages(plan)
+			return { list, suggestedId: suggestPassage(list, met)?.lessonId ?? null, season: null }
+		}
+		const season = seasonAt(englishShare(level, met, start))
+		// These load when the page opens.
+		if (readsStories(level)) return { list: [], suggestedId: null, season }
+		const shares = lessonShares(level)
+		const share = (p: { readonly lessonId: string }) => shares.get(p.lessonId) ?? 1
+		const all = gradePassages(plan).sort((a, b) => share(a) - share(b))
+		const began = englishShare(level, new Set(), start)
+		const from = Math.max(
+			0,
+			all.findIndex((p) => share(p) >= began),
+		)
+		return { ...choiceOf(all, met, readsOf(reads, level), from), season }
+	}
 	return page(
 		clock
 			? oneMinuteReadWith(
 					Layer.succeed(MinuteClock, { now: Effect.sync(clock), tickMs: options.tickMs ?? 250 }),
 				)
 			: OneMinuteReadPage,
-		{ list, suggestedId: suggested?.lessonId ?? null },
+		{ level, wordDays, ...pick() },
 	)
 }
 

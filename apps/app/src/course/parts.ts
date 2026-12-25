@@ -127,23 +127,19 @@ export class LevelParts {
 /** The app's one store, over the bundled course. */
 export const PARTS = new LevelParts(COURSE, FAMILY)
 
-/** Pages that always read a level of their own, by the first part of the address. */
-export const PAGE_LEVELS: Readonly<Record<string, readonly string[]>> = {
-	// The one-minute read suggests a book from K3's lessons, whatever the child's level.
-	"one-minute-read": ["k3"],
-}
-
 /**
  * The levels a page needs: the child's current level, every level, unit or lesson named in the
  * address (`/lesson/g2-m03-l4`, `/unit/k3-m01`, `/level/k2`, `/play/k1/2/1/0`...), the levels of
  * the lessons the child has tried (`tried`: lesson ids from the attempt log and the played marks),
- * and the page's own levels (`PAGE_LEVELS`). In the order first met, without repeats.
+ * and the grade the child reads in (`reading`) for the one-minute read. In the order first met,
+ * without repeats.
  */
 export function levelsForPage(
 	pathname: string,
 	current: string | undefined,
 	tried: Iterable<string> = [],
 	index: CourseIndex = COURSE,
+	reading?: string,
 ): string[] {
 	const out = new Set<string>()
 	if (current) out.add(current)
@@ -156,7 +152,7 @@ export function levelsForPage(
 			index.levels.get(part)?.id ?? index.units.get(part)?.level ?? index.lessons.get(part)?.level
 		if (level) out.add(level)
 	}
-	for (const level of PAGE_LEVELS[parts[0] ?? ""] ?? []) out.add(level)
+	if (reading && parts[0] === "one-minute-read") out.add(reading)
 	for (const id of tried) {
 		const level = index.lessons.get(id)?.level
 		if (level) out.add(level)

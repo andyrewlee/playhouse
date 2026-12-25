@@ -82,6 +82,37 @@ export function levelTracks(level: LevelId, settings?: Settings): Track[] {
 	})
 }
 
+/** How far through a grade's year each lesson comes, 0 to 1, whatever its subject. */
+export function lessonShares(level: LevelId): ReadonlyMap<string, number> {
+	const out = new Map<string, number>()
+	for (const { steps } of levelTracks(level))
+		steps.forEach((s, i) => {
+			if (s.lessonId && !out.has(s.lessonId)) out.set(s.lessonId, i / steps.length)
+		})
+	return out
+}
+
+/** The share of a grade's English behind the child: what they did, after where they began. */
+export function englishShare(
+	level: LevelId,
+	met: ReadonlySet<string>,
+	start: string | undefined,
+): number {
+	const ids = [
+		...new Set(
+			levelTracks(level)
+				.filter((t) => t.id === "english")
+				.flatMap((t) => t.steps.flatMap((s) => s.lessonId ?? [])),
+		),
+	]
+	if (ids.length === 0) return 0
+	const from = Math.max(
+		0,
+		ids.findIndex((id) => id === start || courseLesson(id)?.unitId === start),
+	)
+	return (from + ids.slice(from).filter((id) => met.has(id)).length) / ids.length
+}
+
 /** The lessons of the child's year when a subject comes from another grade; undefined when none does. */
 export const yearLessons = (settings: Settings): CourseLesson[] | undefined => {
 	if (!subjectsApart(settings)) return undefined
