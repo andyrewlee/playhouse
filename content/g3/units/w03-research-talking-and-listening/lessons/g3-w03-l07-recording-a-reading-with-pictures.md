@@ -151,7 +151,7 @@ Describe two listeners: a grandpa who doesn't hear well, and a cousin who can't 
 1. "What makes a recording easy and fun to listen to?" **Answer:** Smooth reading, expression, a steady pace, a quiet room, and pictures that help.
 2. "When does a picture or chart help a recording?" **Answer:** When it shows an important fact or detail, such as a chart of numbers or a picture of a key part.
 3. "What do you say at the start of a recording, and what do you keep private?" **Answer:** First name and title; keep your full name, address, school and passwords private.
-4. "Read me one stanza of The Rain Parade the way you would on a recording." **Answer:** Smooth, with expression that fits the words, at a pace you can follow.
+4. "Read me one stanza of The Rain Parade the way you would on a recording." **Answer:** Smooth, at a pace you can follow. Expression is a bonus.
 
 **Mastery:** 3 of 4 correct, including item 4 read smoothly at an understandable pace. If not yet, do Before and after with one stanza for two weeks.
 

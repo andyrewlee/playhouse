@@ -482,7 +482,7 @@
     {
       "id": "k3-ready-3-18",
       "prompt": "'Read it one more time, like a storyteller.'",
-      "lookFor": "The second reading is smoother, with excitement at the '!'",
+      "lookFor": "The second reading is smoother. Excitement at the '!' is a bonus.",
       "ifNotYet": "Go back to k3-f03-l05 and k3-f10-l04. Then play for a few minutes most days: Reread the decodable mini-books (k3-pr-decodable-books): first to figure out the words, then again smoothly, then talk about the story. Read the same short page three days in a row; they read it to someone new each time. Try this one again in about three weeks.",
       "standards": ["RF.K.4"]
     },

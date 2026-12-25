@@ -93,7 +93,7 @@
     {
       "id": "g3-r01-check-09",
       "prompt": "Ask your child to read the poem Summer Storm aloud.",
-      "lookFor": "Reads all three stanzas on their own with help on no more than two words, pausing between stanzas and reading with expression.",
+      "lookFor": "Reads all three stanzas on their own with help on no more than two words, pausing between stanzas.",
       "ifNotYet": "Revisit g3-r01-l05. Echo read a short poem each day: you read a stanza, your child reads it back, then your child reads it alone. Then redo this standard's items on a new day.",
       "standards": ["RL.3.10"],
       "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",

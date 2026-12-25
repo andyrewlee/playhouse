@@ -103,7 +103,7 @@
     {
       "id": "k3-f10-check-09",
       "prompt": "Write 'I see two red ships. Do you like ships?' Your child reads it once, then again 'like a storyteller'. Ask: 'How many ships?'",
-      "lookFor": "Reads it; second reading smoother with a question voice; 'two'.",
+      "lookFor": "Reads it; second reading smoother; 'two'. A question voice is a bonus.",
       "ifNotYet": "Revisit k3-f10-l04, k3-f10-l06, k3-f10-l07, k3-f03-l05, k3-f04-l05, k3-f05-l05, k3-f06-l05, k3-f07-l05, k3-f08-l06, k3-f09-l06. Play: Reread the decodable mini-books (k3-pr-decodable-books): first to figure out the words, then again smoothly, then talk about the story. Read the same short page three days in a row; your child reads it to someone new each time. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
       "standards": ["RF.K.4"],
       "milestone": "Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%). Developing: 2 to 2 points, or any item at 0. Not yet: fewer than 2 points.",

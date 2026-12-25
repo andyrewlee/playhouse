@@ -34,7 +34,7 @@
     {
       "id": "k3-r01-l05-c1",
       "prompt": "'What do we do when someone else is talking in a book talk?'",
-      "lookFor": "Listen with eyes and ears and wait for our turn",
+      "lookFor": "Listen and wait for our turn",
       "ifNotYet": "Hold a 2-minute book talk every day this week after story time, using the talking object and starters, before moving on.",
       "standards": ["SL.K.1.a", "SL.K.1.b", "SL.K.3"],
       "milestone": "3 of 4 correct, including the add-on and the clarifying question."
@@ -107,7 +107,7 @@
         "type": "choose",
         "say": "What does a good book talker do? Your grown-up is talking about the book. What do you do?",
         "options": [
-          {"picture": "ear", "text": "Listen with my eyes and ears"},
+          {"picture": "ear", "text": "Listen"},
           {"picture": "lips", "text": "Talk at the same time"},
           {"picture": "run", "text": "Run away"}
         ],

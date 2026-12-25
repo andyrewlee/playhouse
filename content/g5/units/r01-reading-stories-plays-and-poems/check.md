@@ -84,7 +84,7 @@ The front hall on Sunday morning. Maya stands in front of the tall clock, turnin
 6. (RL.5.5) "How do Part 1 and Part 2 fit together?" **Answer:** Part 1 sets up the mystery and sadness and ends with the key memory; Part 2 follows that clue, solves it and shows Grandma healing.
 7. (RL.5.7) Show the check picture. "What does the picture add to the story?" **Answer:** Grandpa's photo, which the story never mentions, makes him part of the moment; warm sunlight gives a hopeful tone; Leo peeking adds fun.
 8. (RL.5.9) "What mystery features do this story and The Case of the Missing Trophy share? How is the clock mystery's answer different?" **Answer:** A puzzle, a careful detective with clues, a wrong explanation, a solution; in the clock story nothing is missing and nobody is blamed for taking anything, and its answer is about grief.
-9. (RL.5.10) "Read Part 1 to me." **Answer:** Reads Part 1 with help on no more than four words, with voices that fit Leo and Grandma.
+9. (RL.5.10) "Read Part 1 to me." **Answer:** Reads Part 1 with help on no more than four words, in phrases that make sense. Different voices are a bonus.
 10. (RL.5.1) "Why did the clock stop? Quote the words that explain it." **Answer:** "He wound it every Sunday," "Eight days, it runs, and then it needs winding," "After he was gone, I couldn't do it," "So I let it stop."
 11. (RL.5.3) "Compare the house at the start of the story with the house at the end." **Answer:** Start: silent, still pendulum, dust, Grandpa's coat on the hook, Grandma sad. End: ticking, Grandma laughs, coat moved, key by the clock.
 12. (RL.5.4) "The pendulum hung perfectly still, like a held breath. Simile or metaphor? What does it mean?" **Answer:** A simile; the house feels frozen and tense, as if waiting.

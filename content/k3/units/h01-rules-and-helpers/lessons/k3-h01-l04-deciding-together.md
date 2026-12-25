@@ -104,7 +104,7 @@ Get out the talking spoon and use it for the whole lesson. Read "The Bees Pick a
 4. Draw your family deciding something together.
 5. Four children are choosing a game. Lena talks the whole time, and Sam hasn't said a word. What should the group do before they vote? Why?
 
-**Answer key:** 1. Listen, look at the speaker and wait for a turn. 2. The middle cup, with 4 votes. 3. Any fair way, such as taking turns, doing a little of each or choosing something new. 4. Any drawing with people talking, listening or voting. 5. Give Sam a turn to talk, because everyone who has to live with the choice should be heard, and he may have a good idea.
+**Answer key:** 1. Listen and wait for a turn. Looking at the speaker is one way to show it, not the only one. 2. The middle cup, with 4 votes. 3. Any fair way, such as taking turns, doing a little of each or choosing something new. 4. Any drawing with people talking, listening or voting. 5. Give Sam a turn to talk, because everyone who has to live with the choice should be heard, and he may have a good idea.
 
 ## If your child needs more support
 

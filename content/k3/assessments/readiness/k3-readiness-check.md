@@ -744,10 +744,10 @@ Write the passage in big letters. 'Read this story to me.' Then: 'Where did Jake
 **3.18** `RF.K.4`  
 'Read it one more time, like a storyteller.'
 - *You need:* the passage
-- *Your child:* Rereads more smoothly with expression.
-- *Answer:* The second reading is smoother, with excitement at the '!'
+- *Your child:* Rereads more smoothly.
+- *Answer:* The second reading is smoother. Excitement at the '!' is a bonus.
 - *Score (tick one):*
-  - ☐ **2**: Smooth and expressive.
+  - ☐ **2**: Smooth, like talking.
   - ☐ **1**: Smoother but still choppy.
   - ☐ **0**: No change, or can't.
 

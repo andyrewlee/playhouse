@@ -130,10 +130,10 @@ Tick the score as you go.
 **09.** Write 'I see two red ships. Do you like ships?' Your child reads it once, then again 'like a storyteller'. Ask: 'How many ships?'
 - *You need:* paper or The Ship mini-book
 - *Your child reads (show them these words):* **I see two red ships. Do you like ships?**
-- *Your child:* Rereads smoothly with expression and understands.
-- *Answer:* Reads it; second reading smoother with a question voice; 'two'.
+- *Your child:* Rereads smoothly and understands.
+- *Answer:* Reads it; second reading smoother; 'two'. A question voice is a bonus.
 - *Score (tick one):*
-  - ☐ **2**: Second reading is smooth with expression, and your child answers.
+  - ☐ **2**: Second reading is smooth, and your child answers.
   - ☐ **1**: Reads it right but choppy, or misses the question.
   - ☐ **0**: Can't read it yet.
 

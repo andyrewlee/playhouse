@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. Read The Last Strawberry once to yourself. Put one strawberry (or one cracker) on a plate, with two empty plates and a butter knife next to it. Pick a talking object: a wooden spoon works well. Decide on three talk rules and say them the same way every time: 1) Only the person holding the spoon talks. 2) The other person listens with eyes and ears. 3) On your turn, add on or ask a question. Keep a sticky note and pencil for tally marks.
+Five minutes. Read The Last Strawberry once to yourself. Put one strawberry (or one cracker) on a plate, with two empty plates and a butter knife next to it. Pick a talking object: a wooden spoon works well. Decide on three talk rules and say them the same way every time: 1) Only the person holding the spoon talks. 2) The other person listens. 3) On your turn, add on or ask a question. Keep a sticky note and pencil for tally marks.
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
@@ -33,9 +33,9 @@ Five minutes. Read The Last Strawberry once to yourself. Put one strawberry (or 
 
 ### Step 2. Rules: pass the spoon (2 min)
 
-**Do:** Hold up the wooden spoon. Say the three rules and act each one out: hold the spoon to talk, point to your eyes and ears to listen, hand it over to give a turn.
+**Do:** Hold up the wooden spoon. Say the three rules and act each one out: hold the spoon to talk, point to your ears to listen, hand it over to give a turn.
 
-> **Say:** "This is our talking spoon. Only the person holding it talks. The other one listens with eyes and ears. When it's your turn, you can add on or ask a question."
+> **Say:** "This is our talking spoon. Only the person holding it talks. The other one listens. When it's your turn, you can add on or ask a question."
 
 **Your child says or does:** They grab the spoon. Let them say one sentence, then hold out your hand: "My turn now."
 
@@ -123,7 +123,7 @@ Sit back to back, like friends sending messages. Only the person holding the spo
 
 ## Quick check
 
-1. 'What do we do when someone else is talking in a book talk?' **Answer:** Listen with eyes and ears and wait for our turn
+1. 'What do we do when someone else is talking in a book talk?' **Answer:** Listen and wait for our turn
 2. Say: 'I think Poppy was a good friend.' Then wait. 'Can you add on?' **Answer:** An on-topic reply, such as 'I agree because she shared' or a question about it
 3. Say a confusing sentence: 'The strawberry was a little umbrella.' 'If you don't understand me, what can you ask?' **Answer:** 'What do you mean?' or 'Can you say that again?'
 4. 'What was the problem in the story, and what did the friends do?' **Answer:** They both wanted the last strawberry; they cut it in half and shared

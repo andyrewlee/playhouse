@@ -27,7 +27,7 @@
   "vocabulary": [
     {"word": "conversation", "meaning": "When two or more people talk and listen to each other, taking turns."},
     {"word": "take turns", "meaning": "One person talks, then the next person talks, so nobody talks at the same time."},
-    {"word": "listen with care", "meaning": "Look at the talker, keep your body still and think about what they say."},
+    {"word": "listen with care", "meaning": "Wait while someone talks, and think about what they say."},
     {"word": "add on", "meaning": "Say something that goes with what the last person said, so the talk keeps going."},
     {"word": "topic", "meaning": "What the talk is all about."}
   ],
@@ -81,13 +81,13 @@
       {
         "type": "choose",
         "say": "Dad is telling about his day. What does a good listener do?",
-        "options": [{"text": "Look at Dad and wait for him to finish."}, {"text": "Talk about something else at the same time."}, {"text": "Play with a toy and hum."}],
+        "options": [{"text": "Wait for him to finish and think about what he says."}, {"text": "Talk about something else at the same time."}, {"text": "Play with a toy and hum."}],
         "answer": 0,
         "hints": [
           "A good listener shows they care about what the talker says.",
-          "Which one looks at the talker and waits?"
+          "Which one waits and thinks about Dad's day?"
         ],
-        "praise": "Yes. Looking at the talker and waiting shows you are listening with care."
+        "praise": "Yes. Waiting and thinking about what he says is listening with care."
       },
       {
         "type": "choose",
@@ -125,14 +125,14 @@
         "say": "Sort them. Listening with care, or not listening?",
         "bins": [{"text": "Listening with care"}, {"text": "Not listening"}],
         "items": [
-          {"text": "Look at the talker", "bin": 0},
+          {"text": "Think about what they say", "bin": 0},
           {"text": "Talk over the talker", "bin": 1},
           {"text": "Wait until they finish", "bin": 0},
           {"text": "Walk away while they talk", "bin": 1}
         ],
         "hints": [
           "Does it help the talker feel heard?",
-          "Looking and waiting help. Talking over and walking away do not."
+          "Waiting and thinking help. Talking over and walking away do not."
         ]
       },
       {

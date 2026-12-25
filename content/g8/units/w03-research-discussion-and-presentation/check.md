@@ -11,6 +11,7 @@ Do the check after lesson 7, over three sittings of about 40 minutes and a fourt
 - **Some items need other people.** Items 7, 17, 18 and 19 go best with a third person, such as a sibling, a grandparent on a video call or a family friend. If no one is free, play two speakers yourself.
 - **Some items build on others.** Item M1 uses the Krakatoa sources and sentences from item 1, and items 9, 14 and 19 use the research project. Keep them in the folder.
 - **Watch, don't coach.** For discussion and presentation items, give no reminders about rules, roles, goals or talk moves. Watching quietly is how you see what your child does on their own.
+- **Eye contact doesn't have to mean eyes.** Looking up at foreheads, at the wall just above people's heads or at one friendly face counts. If looking up makes your child lose the thread, count a voice sent to the listeners instead of down to the card.
 - **Ask each item once.** You may repeat it once. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.
 - **Don't say "wrong".** Say "Thanks!" or "I noticed how you..." after each item.
 - **Scoring:** each item is Got it, With help, or Not yet. A standard is secure when both of its items are Got it. Items 14, 16 and 17 each count for two standards, and items 18 and 19 each count for three. The three mixed items at the end (M1, M2 and M3) put skills from two lessons together; they don't count toward any one standard.

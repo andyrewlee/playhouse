@@ -39,7 +39,7 @@
     {
       "id": "g3-w03-l03-c2",
       "prompt": "During a family discussion at a meal, watch your child for 5 minutes without reminders. Afterward ask: 'What were our discussion rules? Which did you follow, and how do you get a turn to talk politely?'",
-      "lookFor": "Your child waits for a pause or raises a hand before speaking, looks at the speaker, speaks one at a time and stays on the topic, and can name the rules and a polite way to gain the floor, such as 'Can I add something?'",
+      "lookFor": "Your child waits for a pause or raises a hand before speaking, listens (what they say next shows it), speaks one at a time and stays on the topic, and can name the rules and a polite way to gain the floor, such as 'Can I add something?'",
       "ifNotYet": "Use the talking token for a week of meals. Before each discussion, read the rules poster aloud together and choose one rule to practice.",
       "standards": ["SL.3.1.b"],
       "milestone": "Follows the agreed rules without reminders and names how to gain the floor respectfully."
@@ -100,12 +100,12 @@
         "say": "Does it follow our discussion rules, or break one?",
         "bins": [{"text": "Follows the rules"}, {"text": "Breaks a rule"}],
         "items": [
-          {"text": "Looking at the person who is talking", "bin": 0},
+          {"text": "Thinking about what someone says while they talk", "bin": 0},
           {"text": "Talking at the same time as someone else", "bin": 1},
           {"text": "Waiting for a pause before you speak", "bin": 0},
           {"text": "Changing the topic to a video game", "bin": 1},
           {"text": "Holding up a sticky note to show a part of the story", "bin": 0},
-          {"text": "Playing with a toy while someone talks", "bin": 1}
+          {"text": "Making a toy beep while someone talks", "bin": 1}
         ],
         "hints": [
           "Does it help everyone listen and take turns, or does it get in the way?",

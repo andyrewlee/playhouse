@@ -39,7 +39,7 @@ About 6 minutes.
 
 ### Step 2. Write: our talk rules (4 min)
 
-**Do:** Ask what would have fixed the test. Write two to four rules in your child's own words, such as "One person talks at a time", "Look at the talker" and "Wait until they finish". Your child draws a small picture beside each one: an ear, two eyes, a hand waiting.
+**Do:** Ask what would have fixed the test. Write two to four rules in your child's own words, such as "One person talks at a time", "Think about what they say" and "Wait until they finish". Your child draws a small picture beside each one: a mouth, an ear, a hand waiting.
 
 **Say:** "These are our rules, so we both have to agree. Which rule would have saved our stories?"
 
@@ -78,8 +78,8 @@ Do these out loud. You play the other talker, and read your talk rules together 
 
 **Answer key:**
 
-1. Your child looks at you or turns toward you, and stays quiet until you finish.
-2. Any rule you agreed on, such as "One person talks at a time" or "Look at the talker."
+1. Your child stays quiet until you finish, and what they say next fits what you said. Eyes can be anywhere.
+2. Any rule you agreed on, such as "One person talks at a time" or "Wait until they finish."
 3. Answers vary. Something about snow, such as "Me too! I like sledding."
 4. Answers vary. A question about owls, such as "Why do you like owls?"
 5. (a).
@@ -123,7 +123,7 @@ You play a robot in a flat voice. Your child says something, such as "I went to 
 ## Quick check
 
 1. "Tell me one of our talk rules." **Answer:** Any agreed rule, such as "One person talks at a time."
-2. Talk about a topic for 2 minutes with the talking object. **Answer:** Your child waits for a turn and looks at you while you talk.
+2. Talk about a topic for 2 minutes with the talking object. **Answer:** Your child waits for a turn, and their turns fit what you said.
 3. Say "I love making pancakes." "Add on to what I said." **Answer:** Answers vary. A reply about pancakes, such as "Me too! I like them with berries."
 4. Keep a talk going about a pet or an animal. **Answer:** Answers vary. At least 4 turns on the same topic.
 5. Bonus. "Why do we take turns when we talk?" **Answer:** So everyone can hear and everyone gets a chance.

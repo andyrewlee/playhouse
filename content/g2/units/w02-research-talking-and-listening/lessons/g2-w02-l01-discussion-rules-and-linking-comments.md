@@ -43,7 +43,7 @@ About 6 minutes.
 
 **Say:** "These are our rules, so we all agree to them. How does someone get a turn? What do listeners do?"
 
-**Your child:** May offer only "No interrupting." Ask "Then how do you get in? What do you do while you wait?" If their words differ from yours but mean the same thing, write theirs. If looking at faces makes it harder for your child to listen, write "Listen, with quiet hands and a quiet mouth" instead. Looking away can still be listening, and what they say next will show it.
+**Your child:** May offer only "No interrupting." Ask "Then how do you get in? What do you do while you wait?" If their words differ from yours but mean the same thing, write theirs. If looking at faces makes it harder for your child to listen, write "Listen, with a quiet mouth" instead. Busy hands are fine if they're silent. Looking away can still be listening, and what they say next will show it.
 
 ### Step 3. Try it: link two voices (4 min)
 

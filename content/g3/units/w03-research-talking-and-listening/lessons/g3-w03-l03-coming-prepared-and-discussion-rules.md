@@ -114,7 +114,7 @@ The evening before, your child reads a second story or article and flags it with
 **Answer key:**
 
 1. Read the material first, mark important parts with sticky notes, and write a question and a thought to bring.
-2. Any two from your poster, such as one person talks at a time, wait for a pause or raise your hand, look at the speaker, stay on topic.
+2. Any two from your poster, such as one person talks at a time, wait for a pause or raise your hand, listen without talking over anyone, stay on topic.
 3. Wait for Grandpa to finish or pause, then raise her hand or ask "Can I add something?"
 4. For example: "Can I add to what Nadia said?" or "I'd like to add something to Nadia's idea."
 5. For example: "That sounds fun! Can we get back to the story? I wanted to ask about the ending."
@@ -161,7 +161,7 @@ Write three rule cards and read them like a program: "IF you hold the token, THE
 ## Quick check
 
 1. "How do you get ready for a discussion?" **Answer:** Read the material first, mark important parts and bring a question and a thought.
-2. "Name three rules for a good discussion." **Answer:** For example: one person talks at a time, wait for a pause or raise your hand, look at the speaker, stay on topic.
+2. "Name three rules for a good discussion." **Answer:** For example: one person talks at a time, wait for a pause or raise your hand, listen without talking over anyone, stay on topic.
 3. "What do you say to get a turn politely?" **Answer:** For example: "Can I add something?" after the speaker finishes.
 4. "Someone starts talking about a video game in a talk about a story. What can you say?" **Answer:** For example: "Can we get back to the story?"
 
