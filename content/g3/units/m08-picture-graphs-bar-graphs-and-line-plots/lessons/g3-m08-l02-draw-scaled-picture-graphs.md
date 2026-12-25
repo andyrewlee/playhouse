@@ -33,7 +33,7 @@ About 9 minutes if you print the cards, 10 if you write them.
 
 **Do:** Pour the bricks on the table and hold up the small index card.
 
-**Say:** "Grandpa wants a picture graph of our brick colors, on this one card. Only 6 pictures fit in a row. How could we do it?"
+**Say:** "Pretend Grandpa wants a picture graph of our brick colors, on this one card. Only 6 pictures fit in a row. How could we do it?"
 
 **Your child:** Often "Draw them really tiny!" Say "Good idea. There's a trick that keeps the pictures big."
 

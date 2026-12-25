@@ -40,7 +40,7 @@ Each player secretly writes three question cards about the graph, with the answe
 
 **You need:** a cotton ball or a paper ball, a straw, a ruler, a sticky note to mark the start line, paper and two colored pencils
 
-Draw one line plot marked in half inches from 0 to 12 for the whole game. On your turn, blow the cotton ball across the table through the straw from the start line. The other player measures how far it went to the nearest half inch, and you put an X in your color above that mark. A ball that falls off the table scores no X at all. After 6 turns each, count your Xs at 6 inches or more. Whoever has more of them wins the gold. The choice each turn: blow hard for distance, or gently so the ball stays on the table.
+Draw one line plot marked in half inches from 0 to 12 for the whole game. On your turn, blow the cotton ball across the table through the straw from the start line. The other player measures how far it went to the nearest half inch, and you put an X in your color above that mark. A ball that rolls past 12 inches or off the table scores no X at all. After 6 turns each, count your Xs at 6 inches or more. Whoever has more of them wins the gold. The choice each turn: blow harder for distance, or gently so the ball stops in time.
 
 **Make it easier:** Measure with the paper ruler, and play 4 turns each.
 
