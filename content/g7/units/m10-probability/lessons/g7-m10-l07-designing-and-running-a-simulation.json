@@ -71,84 +71,87 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 10,
     "screens": [
       {"type": "show", "say": "A simulation uses a chance tool with the same probabilities as the real situation. Decide what one trial is and what counts as a success, run many trials, and divide the successes by the trials.", "show": [{"text": "70% chance: digits 0 to 6"}, {"text": "1/2 chance: a coin"}, {"text": "1/6 chance: a number cube"}]},
       {
         "type": "choose",
-        "say": "A player makes 70% of free throws. Using random digits 0 to 9, which plan acts out one shot?",
-        "options": [{"text": "0 to 7 means a make; 8 and 9 mean a miss"}, {"text": "0 to 6 means a miss; 7, 8 and 9 mean a make"}, {"text": "0 to 6 means a make; 7, 8 and 9 mean a miss"}],
-        "answer": 2,
-        "hints": [
-          "What part of all the digits should stand for a make? How many digits is that?",
-          "Count the digits in each plan that mean a make. Which plan has 7 of the 10?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "You guess on a true-or-false question. Which tool simulates whether your guess is right?",
-        "options": [{"text": "Roll a number cube: 6 means right"}, {"text": "Flip a coin: heads means right"}, {"text": "Spin a spinner with 3 equal parts: one part means right"}],
+        "say": "An event has a 25% chance. Which plan acts it out with the right chance?",
+        "options": [{"text": "Roll a number cube. A 1 means it happens."}, {"text": "Flip two coins. Two heads means it happens."}, {"text": "Draw a digit from 0 to 9. A 0 or a 1 means it happens."}, {"text": "Flip two coins. One of each means it happens."}],
         "answer": 1,
         "hints": [
-          "What is the chance of guessing right on a true-or-false question?",
-          "Which tool gives a success with that same chance?"
+          "What is the chance of success in each plan?",
+          "How many outcomes do two coins have?"
         ]
       },
       {
         "type": "choose",
-        "say": "40% of donors have type A blood. Digits 0 to 3 mean type A. One trial reads digits until the first 0 to 3. The trial is 8, 5, 1. How many donors were needed?",
-        "options": [{"text": "3"}, {"text": "1"}, {"text": "2"}],
+        "say": "A pack of cards has a gold card 1/6 of the time. You want the chance of at least one gold card in 4 packs. With a number cube, what is one trial?",
+        "options": [{"text": "4 rolls"}, {"text": "1 roll"}, {"text": "6 rolls"}, {"text": "Rolling until a 6 comes up"}],
         "answer": 0,
         "hints": [
-          "Each digit stands for one donor. Is 8 type A? Is 5?",
-          "Count every digit you read, up to and including the first type A digit."
+          "What does one roll stand for?",
+          "What does one try of the whole story look like?"
         ]
       },
       {
         "type": "sort",
-        "say": "Digits 0 to 3 mean type A. Which trials needed at least 4 donors?",
-        "bins": [{"text": "At least 4 donors"}, {"text": "Fewer than 4 donors"}],
+        "say": "A bus is on time 80% of days. The digits 0 to 7 mean on time. One trial is 3 digits, and a success is on time all 3 days. Which trials are successes?",
+        "bins": [{"text": "Success"}, {"text": "Not a success"}],
         "items": [
-          {"text": "7, 2", "bin": 1},
-          {"text": "5, 8, 9, 0", "bin": 0},
-          {"text": "6, 6, 7, 4, 9, 2", "bin": 0},
-          {"text": "1", "bin": 1},
-          {"text": "9, 5, 3", "bin": 1}
+          {"text": "4, 0, 7", "bin": 0},
+          {"text": "2, 5, 1", "bin": 0},
+          {"text": "6, 3, 3", "bin": 0},
+          {"text": "8, 2, 4", "bin": 1},
+          {"text": "1, 9, 0", "bin": 1},
+          {"text": "7, 7, 8", "bin": 1}
         ],
         "hints": [
-          "Each digit is one donor, and the trial stops at the first type A digit. How many digits are in each trial?",
-          "Does a trial with 3 digits need at least 4 donors?"
+          "Which digits mean the bus is late?",
+          "How many late days can a success have?"
         ]
       },
       {
         "type": "choose",
-        "say": "In 50 trials of the donor simulation, 11 trials needed at least 4 donors. What is the estimated probability?",
-        "options": [{"text": "0.11"}, {"text": "0.22"}, {"text": "0.5"}],
+        "say": "The digits 0 to 3 mean a donor has type A blood. A trial reads digits until the first type A. Here are 5 trials: 8 5 1 / 2 / 9 4 6 3 / 0 / 7 2. Estimate the chance that at least 3 donors are needed.",
+        "options": [{"text": "0.2"}, {"text": "0.6"}, {"text": "0.4"}, {"text": "0.8"}],
+        "answer": 2,
+        "hints": [
+          "How many donors did each trial need?",
+          "How many of the 5 trials needed 3 or more?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "One box in ten has a prize. Kai will open 10 boxes and says, \"10 times 10% is 100%, so I'm sure to win.\" What would a simulation show him?",
+        "options": [{"text": "He is right. Every trial has a prize."}, {"text": "Some trials of 10 boxes have no prize at all."}, {"text": "He wins in only 10% of the trials."}, {"text": "He can't win, because 10% is too small."}],
         "answer": 1,
         "hints": [
-          "The estimate is successes divided by trials. How many trials were there?",
-          "What is 11 divided by 50 as a decimal? Think of it as 22 out of 100."
+          "Draw 10 digits, where 0 means a prize. Must a 0 come up?",
+          "What would \"sure\" mean for every single trial?"
         ]
       },
       {
-        "type": "order",
-        "say": "Put the steps of designing and running a simulation in order.",
-        "items": [
-          {"text": "Pick a chance tool with the same probabilities as the real situation"},
-          {"text": "Decide what one trial is and what counts as a success"},
-          {"text": "Run many trials and record each result"},
-          {"text": "Divide the number of successes by the number of trials"}
-        ],
+        "type": "choose",
+        "say": "One box in ten has a prize. Kai will open 10 boxes and says, \"10 times 10% is 100%, so I'm sure to win.\" What would a simulation show him?",
+        "options": [{"text": "He is right. Every trial has a prize."}, {"text": "Some trials of 10 boxes have no prize at all."}, {"text": "He wins in only 10% of the trials."}, {"text": "He can't win, because 10% is too small."}],
+        "answer": 1,
         "hints": [
-          "Can you run a trial before you have a tool?",
-          "Which step needs all the results to be recorded?"
+          "Draw 10 digits, where 0 means a prize. Must a 0 come up?",
+          "What would \"sure\" mean for every single trial?"
         ]
       },
       {
-        "type": "done",
-        "say": "You designed simulations and used them to estimate probabilities of compound events.",
-        "offscreen": "Use a coin to simulate guessing on a 4-question true-or-false quiz. Do 10 trials. In how many did you get at least 3 right?"
-      }
+        "type": "choose",
+        "say": "Mia draws digit slips to act out a 20% chance. She doesn't put the slips back between draws. What goes wrong?",
+        "options": [{"text": "Nothing. Each digit still has the same chance."}, {"text": "She will get too many digits."}, {"text": "Her trials will take too long."}, {"text": "The chance changes after every draw."}],
+        "answer": 3,
+        "hints": [
+          "How many slips are left after one draw? After five?",
+          "If both of the winning slips are already out, what is the chance on the next draw?"
+        ]
+      },
+      {"type": "done", "say": "You designed simulations and used them to estimate probabilities of compound events.", "offscreen": "Use a coin to simulate guessing on a 4-question true-or-false quiz. Do 10 trials. In how many did you get at least 3 right?"}
     ]
   }
 }

@@ -78,80 +78,77 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "A probability model from data gives each outcome its relative frequency. The probabilities add to 1. If the outcomes were equally likely, the counts would be close to equal.", "show": [{"text": "Cup in 50 tosses: side 31, up 7, down 12"}, {"text": "Model: side 0.62, up 0.14, down 0.24"}, {"text": "Total: 1"}]},
       {
         "type": "choose",
-        "say": "A thumbtack was dropped 80 times and landed point up 52 times. What probability does the model from this data give to point up?",
-        "options": [{"text": "0.65"}, {"text": "0.52"}, {"text": "0.35"}],
-        "answer": 0,
+        "say": "A spoon was tossed 80 times. It landed bowl up 28 times and bowl down 52 times. Which model comes from this data?",
+        "options": [{"text": "Up 0.28, down 0.52"}, {"text": "Up 0.35, down 0.65"}, {"text": "Up 0.5, down 0.5"}, {"text": "Up 0.54, down 0.46"}],
+        "answer": 1,
         "hints": [
-          "The model uses the relative frequency. How many drops were there in all?",
-          "What is 52 divided by 80 as a decimal?"
+          "How many tosses were there in all?",
+          "What should the two probabilities add up to?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which of these could be a probability model for tossing a paper cup?",
-        "options": [{"text": "Side 0.6, up 0.3, down 0.3"}, {"text": "Side 0.5, up 0.2, down 0.2"}, {"text": "Side 0.6, up 0.1, down 0.3"}],
-        "answer": 2,
+        "say": "Which of these could be a probability model for three outcomes?",
+        "options": [{"text": "0.4, 0.35 and 0.25"}, {"text": "0.4, 0.4 and 0.3"}, {"text": "0.5, 0.3 and 0.1"}, {"text": "0.7, 0.5 and −0.2"}],
+        "answer": 0,
         "hints": [
-          "What must the probabilities in a model add up to?",
-          "Add the three numbers in each choice. Which total is exactly 1?"
+          "What must the three numbers add up to?",
+          "Is that enough, or is there a second rule for every single number?"
         ]
       },
       {
         "type": "sort",
-        "say": "Do the outcomes in each set of data seem equally likely?",
-        "bins": [{"text": "Seem equally likely"}, {"text": "Not equally likely"}],
+        "say": "What does each set of data tell you?",
+        "bins": [{"text": "Seem equally likely"}, {"text": "Not equally likely"}, {"text": "Too few trials to tell"}],
         "items": [
-          {"text": "Coin: 251 heads, 249 tails", "bin": 0},
-          {"text": "Spinner: red 98, blue 102, green 100", "bin": 0},
-          {"text": "Cup: side 70, up 10, down 20", "bin": 1},
-          {"text": "Bottle flip: upright 12 times, not upright 88 times", "bin": 1},
-          {"text": "Number cube in 600 rolls: each face between 95 and 105 times", "bin": 0}
+          {"text": "Coin: 504 heads, 496 tails", "bin": 0},
+          {"text": "Spinner: red 201, blue 197, green 202", "bin": 0},
+          {"text": "Bottle cap: 140 top up, 60 top down", "bin": 1},
+          {"text": "Number cube: 190 ones in 600 rolls", "bin": 1},
+          {"text": "Coin: 4 heads, 2 tails", "bin": 2},
+          {"text": "Spinner: red 5, blue 3", "bin": 2}
         ],
         "hints": [
-          "If the outcomes were equally likely, would their counts be close to each other or far apart?",
-          "Compare the biggest count with the smallest. Is the difference small next to the number of trials?"
+          "How many trials are in each set?",
+          "If all the outcomes were equally likely, about what count would each one have?"
         ]
       },
       {
         "type": "choose",
-        "say": "A spinner landed on blue 30 times in 200 spins. Using a model from this data, about how many blues do you predict in 1,000 spins?",
-        "options": [{"text": "About 30"}, {"text": "About 150"}, {"text": "About 300"}],
+        "say": "A spinner landed on blue 45 times in 250 spins. About how many blues do you predict in 1,000 spins?",
+        "options": [{"text": "About 45"}, {"text": "About 450"}, {"text": "About 180"}, {"text": "About 205"}],
+        "answer": 2,
+        "hints": [
+          "What fraction of the spins were blue?",
+          "How many times as many spins is 1,000?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In a model with three outcomes, A has probability 0.4, and B is twice as likely as C. What is the probability of B?",
+        "options": [{"text": "0.2"}, {"text": "0.4"}, {"text": "0.3"}, {"text": "0.6"}],
         "answer": 1,
         "hints": [
-          "What is the relative frequency of blue as a decimal?",
-          "1,000 spins is how many times as many as 200 spins?"
+          "How much is left for B and C together?",
+          "If C is one share of that, how many shares is B?"
         ]
       },
       {
         "type": "choose",
-        "say": "Eli spun a spinner 12 times: red came up 7 times and blue 5 times. Eli says red is more likely than blue. What's the best answer?",
-        "options": [{"text": "12 spins is too few to tell. Spin many more times."}, {"text": "Eli is right, because 7 is more than 5."}, {"text": "Red is certain, because it came up first."}],
-        "answer": 0,
+        "say": "In 20 tosses, a cup never landed open end up. What is the wisest thing to say about that landing?",
+        "options": [{"text": "It is impossible, because the data gives it 0."}, {"text": "It must have a chance of 1/3, because there are 3 landings."}, {"text": "The cup must land that way on the next toss."}, {"text": "It may be rare, not impossible. More tosses would tell us more."}],
+        "answer": 3,
         "hints": [
-          "Do counts from a small number of trials jump around a lot or a little?",
-          "If red and blue were equally likely, would 7 and 5 in 12 spins be surprising?"
+          "Is \"didn't happen in 20 tries\" the same as \"can't happen\"?",
+          "What would you want to do before deciding?"
         ]
       },
-      {
-        "type": "choose",
-        "say": "A probability model has three outcomes. A has probability 0.45 and B has probability 0.35. What is the probability of C?",
-        "options": [{"text": "0.3"}, {"text": "0.2"}, {"text": "0.8"}],
-        "answer": 1,
-        "hints": [
-          "What do all the probabilities in a model add up to?",
-          "What is 0.45 + 0.35? How much more is needed to make 1?"
-        ]
-      },
-      {
-        "type": "done",
-        "say": "You built probability models from data and judged whether outcomes seem equally likely.",
-        "offscreen": "Toss a spoon onto a soft surface 30 times. Does it land face up and face down equally often? Make a model from your data."
-      }
+      {"type": "done", "say": "You built probability models from data and judged whether outcomes seem equally likely.", "offscreen": "Toss a spoon onto a soft surface 30 times. Does it land face up and face down equally often? Make a model from your data."}
     ]
   }
 }
