@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 6, on a day when your child is rested. It takes about 20 minutes, one-on-one, and can be split over two days.
+Do the check after lesson 6, on a day when your child is rested. It takes 25 to 40 minutes, one-on-one, because of all the drawing. If your child draws slowly, stop after item 6 and do the rest the next day.
 
 - Call it a game: "Let's see all the shape tricks you know now."
 - Have a ruler with inches, paper, a pencil, crayons, scissors, paper rectangles, a die and a cereal box on the table. Your child may use any of them.

@@ -58,7 +58,7 @@ About 10 minutes.
 
 **Say:** "Before you count, how many squares are in one colored row? Add the rows."
 
-**Your child:** "4 + 4 + 4 + 4 = 16." For the 3 by 5, some write 3 + 3 + 3 = 9 because they mixed up rows and columns. Ask "How many squares are in one row? Count them." Then "5 + 5 + 5 = 15."
+**Your child:** "4 + 4 + 4 + 4 = 16." If they say "But that one's a square!", they're right, and a square is a kind of rectangle. For the 3 by 5, some write 3 + 3 + 3 = 9 because they mixed up rows and columns. Ask "How many squares are in one row? Count them." Then "5 + 5 + 5 = 15."
 
 ### Step 5. Fix: the lopsided grid (4 min)
 

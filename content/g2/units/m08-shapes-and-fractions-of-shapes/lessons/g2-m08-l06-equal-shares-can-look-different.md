@@ -13,7 +13,7 @@ Many children, and plenty of grown-ups, believe equal shares have to look the sa
 About 15 minutes.
 
 - Cut 2 paper squares, 3 inches on a side, for Teddy's sandwiches. Cut one straight across into 2 rectangles and the other from corner to corner into 2 triangles.
-- Cut 13 paper squares (3 for Day 1, 6 for Cut and Cover and 4 for Fourths Gallery), 4 inches on a side, and rule lines at every inch both ways so each shows 4 rows of 4 small squares.
+- Cut 13 paper squares (3 for Day 1, 6 for Cut and Cover and 4 for Fourths Gallery), 4 inches on a side, and rule lines at every inch both ways so each shows 4 rows of 4 small squares. Only 3 have to be ready now: your child can help rule the other 10 on the day you play.
 - Cut 2 paper rectangles, 2 inches by 3 inches, ruled the same way into 2 rows of 3.
 - Trace a dinner plate and a cup on paper and cut out the 2 circles.
 - Have scissors, crayons, a pencil and Teddy (or any stuffed animal).

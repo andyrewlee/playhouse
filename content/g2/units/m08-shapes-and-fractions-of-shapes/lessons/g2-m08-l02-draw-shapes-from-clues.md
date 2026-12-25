@@ -82,7 +82,7 @@ Your child draws on the grids of the printed page with a pencil and a ruler, and
 9. The clue was "5 angles", but Rafael drew a hexagon. Draw a shape that fixes Rafael's drawing.
 10. Write your own clue with two parts. Draw a shape that fits it.
 
-**Answer key:** 1. A triangle. 2. A quadrilateral. 3. A hexagon. 4. A square (or a diamond) with 1-inch sides. 5. Any closed shape with 5 straight sides. 6. Two sides measure the same, such as 3 inches, 3 inches and 2 inches. 7. All 3. 8. Any 4-sided shape where 2 sides match and the other 2 are different lengths, such as a shape with sides of 3, 3, 2 and 1 inches. 9. Take away one side and one angle so the shape has 5 sides: a pentagon. 10. Answers vary; check that the drawing fits both parts.
+**Answer key:** 1. A triangle. 2. A quadrilateral. 3. A hexagon. 4. A square (or a diamond) with 1-inch sides. 5. Any closed shape with 5 straight sides. 6. Two sides measure the same, such as 3 inches, 3 inches and 2 inches; all three the same is right too. 7. All 3. 8. Any 4-sided shape where 2 sides match and the other 2 are different lengths, such as a shape with sides of 3, 3, 2 and 1 inches. 9. Take away one side and one angle so the shape has 5 sides: a pentagon. 10. Answers vary; check that the drawing fits both parts.
 
 In the app game, the clues come one part at a time. Ask your child to say each part out loud and point to it on the shape before tapping.
 
