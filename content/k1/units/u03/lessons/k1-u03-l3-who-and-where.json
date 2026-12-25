@@ -34,7 +34,7 @@
     {
       "id": "k1-u03-l3-check",
       "prompt": "On a later day, open a book your child knows. On two pages, ask one who and one where question about the pictures.",
-      "lookFor": "your child answers at least 3 of the 4 on their own, with a word, a short phrase or a clear point.",
+      "lookFor": "your child answers at least 3 of the 4 on their own, with a word, a short phrase or a clear point. Say the words for a pointer: \"Yes, in the tree.\"",
       "ifNotYet": "Not yet looks like: your child answers who but not where, or points anywhere on the page. A week of choice-of-two questions, then try again.",
       "standards": ["RL.K.1", "RL.K.3", "SL.K.2"]
     }

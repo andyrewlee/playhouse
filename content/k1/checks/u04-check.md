@@ -113,11 +113,11 @@ The cards named like `this` are on the unit page, under the cards to print.
 - **Skill:** Copies an AB pattern with the model next to it.
 - **Builds toward:** MP7 · **Skill ids:** pat-recognize-copy
 - **Materials:** `pattern-strips` (loose pieces), `counters` in 2 colors, or two kinds of snack.
-- **One try:** 1 copy of a 6-piece AB pattern, model next to it.
+- **One try:** 1 copy of a 4-piece AB pattern, model next to it.
 
 **Game: Make one like mine.**
 
-1. Make a row: cracker, cheese, cracker, cheese, cracker, cheese. **Say: "Can you make one just like mine, right under it?"**
+1. Make a row: cracker, cheese, cracker, cheese. **Say: "Can you make one just like mine, right under it?"**
 2. Chant it together: **"Cracker, cheese, cracker, cheese!"**
 3. **Say: "Yours goes cracker, cheese, just like mine!"**
 
@@ -125,7 +125,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 - **A little help:** matches after you point to the next piece in your row ("What's next in mine?").
 - **Not yet:** makes a pile or their own design, even with pointing.
 - **Formats:** App: drag the next piece. Hands-on: Make one like mine. Everyday: copies a clap-stomp pattern or bead pattern.
-- **What next:** Secure: patterns at snack time. Not yet twice: 4 pieces only, and place each piece of yours as your child places theirs.
+- **What next:** Secure: patterns at snack time. Not yet twice: 2 pieces first, then 4, and place each piece of yours as your child places theirs.
 
 ## 7. Plus Signs (`k1-u04-l4`, week 16)
 

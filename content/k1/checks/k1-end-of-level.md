@@ -61,7 +61,7 @@ Two or three short games a day, between other play, is plenty. Mornings or after
 - **Game: Teddy's big rhyme game.** 10 pairs, 5 that rhyme and 5 that don't, mixed: cat-hat, cat-dog, bee-tree, frog-sun, cake-snake, mouse-fish, goat-boat, boat-cup, frog-log, house-bed. Thumbs up or down. Then sing two familiar rhymes and pause at 4 rhyming words.
 - **L3a on their own:** 8 of 10 pairs. 7 of 10 is close: mark it ~ and write "close".
 - **L3b on their own:** 3 of 4 rhyming words filled in. A rhyming word that fits counts.
-- **A little help:** after slow repeats, or after you start the word. **Not yet:** thumbs up for everything, or quiet at the pauses, even with help.
+- **A little help:** after slow repeats, after you start the word, or quiet at the pauses but touches the right one of two pictures. **Not yet:** thumbs up for everything, or no word and no touch, even with help.
 - **Formats:** hands-on, app (rhyme or not screens), everyday (says "that rhymes!" or fills in a song line).
 - Picking the odd one out of 3 and making up rhymes are Pre-K 4 skills: they are not checked here.
 
@@ -85,7 +85,7 @@ Two or three short games a day, between other play, is plenty. Mornings or after
 - **L5a on their own:** finds their name among 4 cards, 3 of 3 times (shuffled).
 - **L5b on their own:** names their first letter.
 - **L5c on their own:** names at least 6 letters, including their first letter and at least 4 of M, S, A, T, P, I. Write down every letter they knew: that list goes to Pre-K 4.
-- **A little help:** with the keyword ("the moon letter"). **Not yet:** fewer letters, or picks a decoy name, even with a hint.
+- **A little help:** with the keyword ("the moon letter"), or doesn't say the names but finds the letters when you call them. **Not yet:** fewer letters, or picks a decoy name, even with a hint.
 - **Formats:** hands-on, app (tap the letter you hear), everyday (names letters on signs and boxes).
 
 ## L6. Tell what happened in a story
@@ -107,7 +107,7 @@ Two or three short games a day, between other play, is plenty. Mornings or after
 - **L7a on their own:** a mostly vertical line, a mostly horizontal line and a closed circle, after your model. The cross is not checked: it usually comes around age 4.
 - **L7b on their own:** tells you at least one thing about their drawing.
 - **L7c on their own:** makes marks and says they are their name. Any marks count; they are never asked to copy or correct them.
-- **A little help:** after a finger trace on `stroke-cards`, or a choice question. **Not yet:** the line, circle or name marks aren't there yet, even with help. Keep the page in your child's folder either way.
+- **A little help:** after a finger trace on `stroke-cards`, after a choice question, or by pointing to or acting out what they drew. **Not yet:** the line, circle or name marks aren't there yet, even with help. Keep the page in your child's folder either way.
 - **Formats:** hands-on, app (finger trace), everyday (free drawing, signing a card).
 
 ---
@@ -121,7 +121,7 @@ Two or three short games a day, between other play, is plenty. Mornings or after
 - **Draws on:** `k1-u01-m4` Counting Songs, `k1-u06-m2` Number Road Game, `k1-u07-m4` Count to 10, Touch to 5
 - **Game: Rocket launch.** **Say: "Count as high as you can, and then we jump!"** Don't join in unless your child stops.
 - **On their own:** reaches 10 in order with at most one slip they fix themselves. Past 10 is a bonus: note how far.
-- **A little help:** after you count the first number with your child. **Not yet:** skips or loops back before 10.
+- **A little help:** after you count the first number with your child, or touches one thing for each number as you say them to 10. **Not yet:** skips or loops back before 10.
 - **Formats:** hands-on, app (count-along), everyday (counts stairs to 10).
 
 ## M2. Count 5 and tell how many
@@ -131,7 +131,7 @@ Two or three short games a day, between other play, is plenty. Mornings or after
 - **Draws on:** `k1-u02-m4` How Many? Up to 3, `k1-u03-m4` Count the Animals, `k1-u07-m4` Count to 10, Touch to 5, `k1-u08-m1` Count and Show
 - **Game: Animals on the bus.** 5 toy animals in a line. **Say: "Count them. Touch each one."** Right away: **"So how many animals?"**
 - **M2a on their own:** touches each of the 5 once with one number per touch.
-- **M2b on their own:** says "five" without counting again.
+- **M2b on their own:** says "five", or holds up five fingers, without counting again.
 - **A little help:** after you slow your child's hand once, or say the last number big. **Not yet:** skips or recounts, even with help.
 - **Formats:** hands-on, app (touch-count screens), everyday (counts 5 grape pieces and tells you "five").
 
@@ -151,7 +151,7 @@ Two or three short games a day, between other play, is plenty. Mornings or after
 - **Builds toward:** K.CC.B.4.b, K.CC.B.5
 - **Draws on:** `k1-u01-m3` One and Two, `k1-u03-m3` Quick Look 1 to 3, `k1-u05-m1` Quick Look 4
 - **Game: Flash and say.** `dot-cards` 1, 2, 3 (and a 4 for the notes), flashed for 1 to 2 seconds each.
-- **On their own:** 1, 2 and 3 named without counting aloud. Note the 4.
+- **On their own:** 1, 2 and 3 named, or shown on fingers, without counting aloud. Note the 4.
 - **A little help:** after a second flash. **Not yet:** guesses or counts each dot.
 - **Formats:** hands-on, app (quick-look screens), everyday ("How many fingers?").
 
@@ -193,7 +193,7 @@ Two or three short games a day, between other play, is plenty. Mornings or after
 - **Game: Shape safari.** Hold up a circle, a square and a triangle, one at a time, in their usual position. **Say: "What's this one called?"** Then a rectangle and a square: **"Show me the rectangle."** Turned shapes and not-shapes are for talk only.
 - **M8a on their own:** names all 3.
 - **M8b on their own:** points to the rectangle when you name it.
-- **A little help:** after you touch the corners with your child. **Not yet:** mixes them up, even with corners.
+- **A little help:** after you touch the corners with your child, or doesn't say the names but points to each shape you name. **Not yet:** mixes them up, even with corners.
 - **Formats:** hands-on, app (tap the shape), everyday ("That's a triangle!").
 
 ## M9. Blocks and puzzles
@@ -238,7 +238,7 @@ Two or three short games a day, between other play, is plenty. Mornings or after
 - **Game: Teddy's photo shoot.** **Say: "Put Teddy in the box... under... on... next to... behind... in front of."** Mix the order, and turn the box upside down for on and under. Then hide Teddy: **"Where is Teddy?"**
 - **M12a on their own:** in, on and under right, and says one word.
 - **M12b on their own:** next to, behind and in front of right, judged from where they sit.
-- **A little help:** after you show it once. **Not yet:** puts Teddy anywhere, even after a model.
+- **A little help:** after you show it once, or every place right but no word said. **Not yet:** puts Teddy anywhere, even after a model.
 - **Formats:** hands-on, app, everyday ("I'm behind the door!").
 
 ---

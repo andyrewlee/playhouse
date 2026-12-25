@@ -53,7 +53,7 @@ No screen? Start red, blue, red with counters. **Say: "What comes next?"**
 
 **Session B. Copycat Patterns.** Take turns being the designer and the copycat.
 
-1. **Say: "You're the designer. Pick two colors."** *Your child picks red and yellow.* **Say: "One, then the other, again and again."** They build 6 pieces while you chant with them: **Say: "Red, yellow, red, yellow..."**
+1. **Say: "You're the designer. Pick two colors."** *Your child picks red and yellow.* **Say: "One, then the other, again and again."** They build 4 pieces while you chant with them: **Say: "Red, yellow, red, yellow..."**
 2. The copycat builds the same pattern right underneath, piece by piece. The designer checks: **Say: "Did I copy it right?"**
 3. On your designer turns, pick two new colors. On one copycat turn, slip in a mistake (red, yellow, yellow) and wait for your child to catch it. *"That's wrong! Red goes after yellow!"*
 4. Keep it going: the designer adds 2 more pieces to the end. **Say: "What comes next? How do you know?"**
@@ -117,7 +117,7 @@ Your child picks two colors and puts them on the first two squares as their plan
 
 On a review day, put out two colors of counters. **Say: "Make me a pattern. Let's chant it."**
 
-- **Got it:** your child makes an AB pattern at least 6 pieces long on their own and chants it with you.
+- **Got it:** your child makes an AB pattern at least 4 pieces long (red, blue, red, blue) on their own and chants it with you.
 - **Not yet:** your child places colors at random, or needs you to start it.
 - **Format:** hands-on (the app counts as app, a clap-stomp pattern as everyday).
 - **Next:** not yet, play copy and finish games from the Scaffold; got it, check again a week later.

@@ -71,9 +71,9 @@
     },
     {
       "id": "k1-u04-check-k1-u04-m3",
-      "prompt": "You need: pattern strips (loose pieces), counters in 2 colors, or two kinds of snack. One try: 1 copy of a 6-piece AB pattern, model next to it. Game: Make one like mine. 1. Make a row: cracker, cheese, cracker, cheese, cracker, cheese. Say: \"Can you make one just like mine, right under it?\" 2. Chant it together: \"Cracker, cheese, cracker, cheese!\" 3. Say: \"Yours goes cracker, cheese, just like mine!\"",
+      "prompt": "You need: pattern strips (loose pieces), counters in 2 colors, or two kinds of snack. One try: 1 copy of a 4-piece AB pattern, model next to it. Game: Make one like mine. 1. Make a row: cracker, cheese, cracker, cheese. Say: \"Can you make one just like mine, right under it?\" 2. Chant it together: \"Cracker, cheese, cracker, cheese!\" 3. Say: \"Yours goes cracker, cheese, just like mine!\"",
       "lookFor": "On their own: the copy matches all the way (fixes your child makes themselves count). A little help: matches after you point to the next piece in your row (\"What's next in mine?\").",
-      "ifNotYet": "Not yet looks like: makes a pile or their own design, even with pointing. Secure: patterns at snack time. Not yet twice: 4 pieces only, and place each piece of yours as they place theirs.",
+      "ifNotYet": "Not yet looks like: makes a pile or their own design, even with pointing. Secure: patterns at snack time. Not yet twice: 2 pieces first, then 4, and place each piece of yours as they place theirs.",
       "milestone": "Copies an AB pattern with the model next to it.",
       "skills": ["pat-recognize-copy"],
       "standards": ["MP7"],
