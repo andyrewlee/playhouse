@@ -29,6 +29,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Do Steps 2, 3 and 4. The four rules in Step 1 can be a puzzle at breakfast. Step 5 comes first tomorrow, before the practice page.
+
 ### Step 1. Odd one out: four rules (4 min)
 
 **Do:** Show the index card with rules A to D. Have your child try each one on the point (2, 3).

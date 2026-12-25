@@ -27,6 +27,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Lean and slide the broom in Steps 1, 2 and 3 when somebody can hold its foot. Steps 4, 5 and 6 take 18 quiet minutes, which leaves time for practice problems 1 to 3.
+
 ### Step 1. Catch it: the broom that grew (3 min)
 
 **Do:** Lean the broom against the wall with its foot about 50 cm out. Say a wrong answer with full confidence, using your broom's length (for a 130 cm broom: 130 + 50 = 180).

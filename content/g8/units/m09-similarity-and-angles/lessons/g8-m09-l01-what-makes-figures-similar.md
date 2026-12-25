@@ -12,8 +12,8 @@ Your child already knows that rotations, reflections and translations move a fig
 
 About 15 minutes.
 
-- Knot two rubber bands of the same size together, so that stretched out they make one long band with the knot halfway.
-- On grid paper, draw axes numbered 0 to 10 with the origin at the bottom left, and triangle ABC with A(1, 1), B(3, 1) and C(1, 4). Cut a second copy of ABC out of grid paper.
+- Knot two rubber bands of the same size together, so that stretched out they make one long band with the knot halfway. Use thin ones, no longer than 6 cm lying flat.
+- On a big sheet (four pages taped together will do), draw axes with a mark every 5 cm, numbered 0 to 8, with the origin at the bottom left. Draw triangle ABC with A(1, 1), B(3, 1) and C(1, 4). On small grid paper the bands would hang loose. Cut a second copy of ABC out of paper, 10 cm across and 15 cm up.
 - From grid paper, cut a "photo" 4 squares by 6 and three "frames": 6 by 9, 6 by 8 and 8 by 10. A real 4 by 6 photo or index card makes the hook feel real.
 - Have the ruler, protractor, scissors, colored pencils, paper and a pencil. For the games: index cards, a calculator, a flashlight and tape.
 
@@ -27,21 +27,23 @@ About 15 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Show the photo and the frames in Step 1 at any time. Do Steps 2, 3 and 4 in the quiet. Step 5, back to the frames, comes first tomorrow.
+
 ### Step 1. Hook: which frame fits the photo? (4 min)
 
 **Do:** Set the 4 by 6 photo and the three frames on the table. Don't let your child measure yet.
 
-**Say:** "Grandma wants this photo printed big enough for one of these frames. It can't be squished or cut off. Which frame should we order?"
+**Say:** "Suppose we want this photo printed big for one of these frames. It can't be squished or cut off. Which frame should we order?"
 
 **Your child:** Often "the 6 by 8, because both sides got 2 bigger." Don't correct it. Write the guess down: "We'll come back to this."
 
 ### Step 2. Stretch: draw with the rubber band (10 min)
 
-**Do:** Your child holds one end of the joined bands on the origin with a finger and puts a pencil in the other end. They stretch the band so the knot sits on A, then steer the pencil so the knot runs along the sides of ABC. The pencil draws a second triangle. A wobbly line is fine.
+**Do:** Your child holds one end of the joined bands on the origin with a finger and puts a pencil in the other end. They stretch the band so the knot sits on A, then steer the pencil so the knot runs along the sides of ABC. The pencil draws a second triangle. A wobbly line is fine. If the band hangs loose at A, lay the ruler from the origin through A and mark twice the distance.
 
 **Say:** "Read me the corners of the triangle the pencil drew."
 
-**Your child:** "(2, 2), (6, 2) and (2, 8)." A common slip is "2 more each way", like (3, 3) for A'. Ask "Count the squares from the origin to that corner."
+**Your child:** "(2, 2), (6, 2) and (2, 8)." A common slip is "2 more each way", like (3, 3) for A'. Say "Count the marks across, then up, to that corner."
 
 **Say:** "This move is a dilation. The origin is the center, and the scale factor is 2. Why 2?"
 
@@ -49,11 +51,11 @@ About 15 minutes.
 
 ### Step 3. Measure: what grew and what didn't (8 min)
 
-**Do:** Your child measures all three sides (in grid squares) and all three angles of both triangles and makes a small table.
+**Do:** Your child measures all three sides (in centimeters) and all three angles of both triangles and makes a small table.
 
 **Say:** "Divide each new side by its old side. What do you notice? Now the angles."
 
-**Your child:** "2 to 4, 3 to 6, about 3.6 to 7.2: all times 2. The angles are 90, about 56 and about 34 in both."
+**Your child:** "10 to 20, 15 to 30, about 18 to 36: all times 2. The angles are 90, about 56 and about 34 in both."
 
 **Say:** "So what does a dilation do every time?"
 

@@ -27,6 +27,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Hang and measure in Step 2 with a helper passing the batteries. Then do Steps 1, 3, 4 and 5 in the quiet.
+
 ### Step 1. Puzzle: two bills from one pool cleaner (4 min)
 
 **Do:** Read the pool card aloud and ask the warm-up question.

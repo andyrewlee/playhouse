@@ -27,6 +27,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Do Steps 1 to 4. Step 5, trying the rule and then checking it, comes first tomorrow.
+
 ### Step 1. Predict: turn the phone (3 min)
 
 **Do:** Open a photo on a phone and hold it upright. Put your finger on the top right corner.

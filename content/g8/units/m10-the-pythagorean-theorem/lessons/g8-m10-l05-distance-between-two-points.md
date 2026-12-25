@@ -28,6 +28,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Do Steps 1 to 4. Step 5, the town map, is 10 minutes, tomorrow, before the practice page.
+
 ### Step 1. Odd one out: four points (4 min)
 
 **Do:** Show the grid with A(−4, 3), B(5, 0), C(0, −5) and D(4, 4).

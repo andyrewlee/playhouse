@@ -21,13 +21,15 @@ About 15 minutes.
 
 ## Questions to ask
 
-- **Warm-up:** "Our neighbor built a wooden frame for a garden bed. It looks square, but there's no protractor, only a tape measure. How could our neighbor find out for sure?"
+- **Warm-up:** "Suppose a neighbor built a wooden frame for a garden bed. It looks square, but there's no protractor, only a tape measure. How could they find out for sure?"
 - **Ask, don't tell:** "With the 9 cm straw the angle got narrower. Why?" "Why do we square the longest side by itself, and not one of the others?" "What will happen to the angle if the third side grows a tiny bit past 10?"
 - **If your child is stuck:** Back to the straws: "Build it. Put the card in the corner. Does it fit?" Then: "Square the two short ones and add. Square the long one. Which is bigger?"
 - **When they get it right:** "Make up a new set of sides that has to be a right triangle. Show me how you know."
 - **Come back to it:** Two days later, ask "Is a triangle with sides 16, 30 and 34 a right triangle?" (256 + 900 = 1,156 = 34², so yes.) Next week, ask "A rug corner measures 60 cm and 80 cm along the edges and 98 cm across. Is it square?" (It should be 100 cm. 98 is less, so the corner is a bit under 90 degrees.)
 
 ## Day 1: Teach
+
+**Only half an hour?** Build with the straws in Steps 1 and 2 with everybody. Do Steps 3, 4 and 5 in the quiet. Step 6, checking a real corner, is a job for any time and any helper.
 
 ### Step 1. Puzzle: is the garden bed square? (3 min)
 
@@ -105,7 +107,7 @@ About 15 minutes.
 
 **Do:** Measure between the marks. About 50 means square, less means too narrow, more means too wide.
 
-**Say:** "So what should our neighbor do with that garden bed?"
+**Say:** "So what should the neighbor do with that garden bed?"
 
 **Your child:** "Measure 30 and 40 along the boards, then measure across. If it's 50, the corner is square."
 

@@ -27,6 +27,8 @@ About 15 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Guess, cut and cover in Steps 1 and 2 with everybody. It's a jigsaw. Steps 3, 4 and 5, the pattern and the proof, are the quiet part.
+
 ### Step 1. Guess: how long is the slanted side? (3 min)
 
 **Do:** Show the 3 by 4 triangle you drew. Point to the slanted side.

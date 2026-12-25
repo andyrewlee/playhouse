@@ -14,7 +14,7 @@ About 15 minutes.
 
 - On 1 cm grid paper, draw a floor plan: a rectangle 18 cm wide and 10 cm tall, split by a vertical line m into "Room A" and "Room B".
 - In Room A, draw a corner desk: right triangle PQR on grid points, right angle at P, PQ 4 cm across, PR 3 cm up.
-- On Room A's bottom wall, draw the door: a segment HD 3 cm long, with H the hinge.
+- On Room A's bottom wall, draw the door: a segment HD 3 cm long, with H, the hinge, at its left end.
 - From card or a cereal box, cut a "bed" 4 cm by 2 cm.
 - Cut tracing paper (or baking parchment) into about 8 squares, 15 cm across.
 - Have a ruler, a protractor (the half-circle tool that measures angles), a pushpin with a piece of cardboard under the floor plan, colored pencils, index cards and a marker.
@@ -28,6 +28,8 @@ About 15 minutes.
 - **Come back to it:** Two days later, ask "Describe the move that takes a clock's minute hand from 12 to 3." (A rotation of 90° clockwise around the center of the clock.) Next week, ask "A segment 8 cm long is reflected, then translated, then rotated. How long is the final image? Why don't you need to measure?" (8 cm, because none of the three moves changes a length.)
 
 ## Day 1: Teach
+
+**Only half an hour?** Do Steps 1 to 4, the three moves. Tomorrow, start with Steps 5 and 6. They are 11 minutes.
 
 ### Step 1. Hook: text me the move (3 min)
 

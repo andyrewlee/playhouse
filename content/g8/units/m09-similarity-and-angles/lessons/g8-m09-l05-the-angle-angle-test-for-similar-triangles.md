@@ -29,6 +29,8 @@ About 10 minutes, plus a sunny moment. On a cloudy day, use a small mirror (see 
 
 ## Day 1: Teach
 
+**Only half an hour?** Measure the shadows in Steps 1 and 2 when the sun is out, with anybody who wants to come. Write the numbers down. Steps 3, 4 and 5 are the quiet part.
+
 ### Step 1. Estimate: how tall is that tree? (3 min)
 
 **Do:** Stand where you can see the tall thing you picked.

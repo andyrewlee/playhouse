@@ -27,6 +27,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Make the bet and turn the pencils in Steps 1 and 2 with everybody. Do Steps 3, 4 and 5 in the quiet. Step 6, the reasons, comes first tomorrow.
+
 ### Step 1. Bet: does the turn add on? (4 min)
 
 **Do:** Hold up the pencil angle opened along angle ABC. Have your child measure ABC with the protractor (50°).
@@ -45,7 +47,7 @@ About 10 minutes.
 
 ### Step 3. Measure: three moved copies (9 min)
 
-**Do:** Your child traces angle ABC on three tracing paper squares. They translate the first 5 cm right, flip the second across the bottom edge of the paper, and pin the third at O and turn it 90° counterclockwise. They press each image through and measure all three.
+**Do:** Your child traces angle ABC on three tracing paper squares. They slide the first 5 cm right, turn the second over like a page, and pin the third at a dot beside the angle and turn it 90° counterclockwise. They press each image through and measure all three.
 
 **Say:** "Predict each one before you measure."
 

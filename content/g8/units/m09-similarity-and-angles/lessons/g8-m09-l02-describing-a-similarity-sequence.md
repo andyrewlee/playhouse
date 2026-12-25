@@ -29,11 +29,13 @@ About 15 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Do Steps 1 to 4. Steps 5 and 6 are 14 minutes, tomorrow. Practice problems 1 to 5 go well after them, and the rest can wait a day.
+
 ### Step 1. Story: a printer that only takes commands (4 min)
 
 **Do:** Show the first grid with the small triangle ABC and the big one A'B'C'.
 
-**Say:** "Your cousin's team wants this little triangle logo printed big, right here, on their shirts. The printer can't see the picture; it only understands the commands on this card. What do we send it?"
+**Say:** "Suppose a team wants this little triangle logo printed big, right here, on their shirts. The printer can't see the picture; it only understands the commands on this card. What do we send it?"
 
 **Your child:** Often "make it bigger and move it over." Ask "How much bigger? Over where? The printer needs numbers."
 

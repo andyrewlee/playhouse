@@ -29,6 +29,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Do Steps 1, 2 and 3 at the sink with everybody, and keep the sketch and the table. Steps 4 and 5 take 16 quiet minutes, which leaves time for practice problems 1 and 2.
+
 ### Step 1. Catch: a graph that draws the hill (4 min)
 
 **Do:** Tell the warm-up story and, with confidence, sketch "distance from home" against time as a hill shape: up, then back down to the time axis.

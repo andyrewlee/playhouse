@@ -27,6 +27,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Guess and weigh in Steps 1 and 2 with everybody, and keep the table. Steps 3, 4 and 5 are the quiet part.
+
 ### Step 1. Estimate: how heavy is a mug of pennies? (3 min)
 
 **Do:** Put the empty mug and the pile of 40 pennies on the table. Leave the scale switched off for now.

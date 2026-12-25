@@ -26,6 +26,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Lay the tape and try the wedges in Steps 1, 2 and 3 with everybody. Steps 4 and 5, the reasons, are the quiet part.
+
 ### Step 1. Notice: a pencil across lined paper (4 min)
 
 **Do:** Lay a pencil at a slant across two lines of notebook paper, two or three lines apart.

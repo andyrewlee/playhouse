@@ -27,6 +27,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Tear and line up the corners in Steps 1, 2 and 3 with everybody. Steps 4 and 5, the proof and the outside angle, are the quiet part.
+
 ### Step 1. Catch the mistake: does a giant triangle hold more degrees? (4 min)
 
 **Do:** Hold up the giant triangle in one hand and the tiny one in the other.

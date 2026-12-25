@@ -31,6 +31,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Stack the cups in Step 2 with everybody, and keep the table. Then do Steps 1, 3, 4 and 5 in the quiet.
+
 ### Step 1. Odd one out: four model cards (4 min)
 
 **Do:** Lay the savings, temperature, food truck and bacteria cards face up.

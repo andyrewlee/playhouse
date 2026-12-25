@@ -29,6 +29,7 @@ Everything is household or paper. Keep the paper triangles, rectangles and the c
 - Tracing paper or thin printer paper
 - Scissors, tape and colored pencils
 - Index cards
+- Two thin rubber bands of the same size, and a big sheet of paper (or four pages taped together)
 - A flashlight
 - Two uncooked spaghetti strands or two pencils
 - A meter stick or yardstick, and a tape measure

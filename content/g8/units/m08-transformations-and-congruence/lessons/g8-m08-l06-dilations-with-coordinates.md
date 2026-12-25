@@ -27,6 +27,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Make the shadows in Step 1 in the evening with everybody. Do Steps 2, 3 and 4 in the quiet. Step 5 comes first tomorrow.
+
 ### Step 1. Shine: grow a shadow on the wall (4 min)
 
 **Do:** Darken the room a little. Shine the flashlight at the wall and hold the cardboard triangle between them. Move it slowly toward the light, then back.

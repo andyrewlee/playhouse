@@ -29,6 +29,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Make the bet in Step 1 with everybody. Do Steps 2, 3 and 4 in the quiet, with the string and the box. Tomorrow, start with Steps 5 and 6. They are 14 minutes.
+
 ### Step 1. Bet: will the spoon fit? (3 min)
 
 **Do:** Hold the spoon next to the box. Ask the warm-up question.

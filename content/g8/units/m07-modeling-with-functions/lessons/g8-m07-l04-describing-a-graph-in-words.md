@@ -28,6 +28,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Fly the toy in Steps 1 and 2 with everybody. A younger child makes a good pilot. Steps 3 to 6 are the quiet part.
+
 ### Step 1. Wonder: a graph with no labels (4 min)
 
 **Do:** Show the drone graph with its axis labels covered.

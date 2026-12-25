@@ -28,6 +28,8 @@ About 15 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Do Steps 1 and 2 with everybody. Younger children like to find the moves too. Steps 3, 4 and 5 are the quiet part.
+
 ### Step 1. Catch it: my "same area" claim (4 min)
 
 **Do:** Put the paper rectangle and the paper square on the table.
