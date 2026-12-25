@@ -299,6 +299,8 @@ export function unitClues(unit: CrosswordUnit): CrosswordWord[] {
 		.filter(
 			(w: UnitWord) =>
 				taught.has(w.word.toLowerCase()) &&
+				// "either and or" is two words that work together, not one to find
+				!/ and /i.test(w.word) &&
 				(crosswordLetters(w.word)?.length ?? 99) <= most &&
 				w.meaning.length <= LONGEST_CLUE &&
 				fair(w.word, w.meaning),
