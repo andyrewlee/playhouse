@@ -25,6 +25,7 @@ About 15 minutes. It's a messy lesson, so go outside or use a bathtub.
 - About 12 cups of garden soil: 3 for each hill, and 3 more for the design. Bank it up at the neck end until it reaches the lower edge of the opening. If it is lower than that, the water makes a pond behind the neck and never comes out. Use less soil under the turf, so that its top is at the same height.
 - A piece of turf or moss to cover one tray, and dead leaves or straw for another.
 - Three clear glasses that hold 2 cups each, a 1-cup measure, and a paper cup with 10 small holes in the bottom (**adult only:** make them with a skewer). This is the rain.
+- **No garden?** Make it smaller. Lay three 1-quart milk cartons on their sides. **Adult only:** cut away the top side of each, and cut a notch in the pour end that stops a thumb's width above the bottom. Use 1 cup of potting soil for each hill and 1 for the design. Dampen it first, because dry potting soil floats, and press it level with the notch. Wrung-out kitchen sponges, side to side, stand in for turf, and a damp paper towel for leaves. They have no roots. Real roots hold the soil from inside, too. Rain is 1/3 cup each time, and in Step 4 the limit is half of that. Catch it in narrow glasses, and look for brown water and floating bits.
 - Coins for the budget: 10 for each design.
 - Wash hands after handling soil.
 
