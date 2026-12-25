@@ -174,7 +174,7 @@ Write a robot's story plan in three boxes. Start: "Kai is at the beach. Kai want
 
 **You need:** three or four picture books, sticky notes, a pencil for keeping score
 
-On your turn, secretly pick a book and read its first page aloud. The other player says who is in it, where it is, and what someone wants, and scores 1 point for each. Then you read two last pages: the real one and one from a different book. The other player picks the ending that finishes this beginning and says why, for 2 more points. You choose which fake ending to use, so pick a tricky one. Switch roles. After three turns each, the most points wins.
+On your turn, secretly pick a book and read its first page aloud. The other player says who is in it, where it is, and what someone wants, and scores 1 point for each. Then you read two last pages: the real one and one from a different book. The other player picks the ending that finishes this beginning and says why, for 2 more points. You choose which fake ending to use, so pick a tricky one. Switch roles. After two turns each, the most points wins.
 
 ### Family story sandwich (10 min)
 
