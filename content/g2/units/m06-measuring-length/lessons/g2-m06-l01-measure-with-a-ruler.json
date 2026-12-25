@@ -67,7 +67,7 @@
           {"type": "problem", "text": "Measure the same crayon in centimeters. How long is it?", "answer": "box", "box_width": 2.4},
           {"type": "problem", "text": "A hair ribbon starts at 0 and ends at the 5-inch mark. How long is the ribbon?", "answer": "box", "box_width": 1.8, "visual": {"kind": "ruler", "length": 5, "unit": "in"}},
           {"type": "problem", "text": "A twig from the yard starts at the 0 and ends between the 3 and the 4, closer to the 3. About how long is it?", "answer": "box", "box_width": 1.8, "visual": {"kind": "ruler", "length": 3.3, "unit": "in"}},
-          {"type": "problem", "text": "Kofi's pencil starts at the 1 and ends at the 7. How long is Kofi's pencil?", "answer": "box", "box_width": 1.8, "visual": {"kind": "number-line", "from": 0, "to": 8, "step": 1, "labels": "all", "marks": [1, 7]}},
+          {"type": "problem", "text": "Kofi's pencil starts at the 1 and ends at the 7 on an inch ruler. How long is Kofi's pencil?", "answer": "box", "box_width": 1.8, "visual": {"kind": "number-line", "from": 0, "to": 8, "step": 1, "labels": "all", "marks": [1, 7]}},
           {"type": "problem", "text": "Mei found a shell at the beach. It starts at the 2-centimeter mark and ends at the 11-centimeter mark. How long is the shell?", "answer": "box", "box_width": 1.8, "visual": {"kind": "number-line", "from": 0, "to": 12, "step": 1, "labels": "all", "marks": [2, 11]}},
           {"type": "problem", "text": "Omar says, \"My eraser is 3.\" What is missing from Omar's answer?", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "A toy car starts at the 4 and ends at the 9 on an inch ruler. Wanjiru says it is 9 inches long. Is Wanjiru right? Why?", "answer": "lines", "lines": 1},

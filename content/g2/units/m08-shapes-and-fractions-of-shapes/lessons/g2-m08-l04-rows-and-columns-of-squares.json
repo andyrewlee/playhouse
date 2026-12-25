@@ -47,7 +47,7 @@
     "worksheets": [
       {
         "title": "Rows and columns of squares",
-        "instructions_parent": "Read each problem aloud if needed. Your child counts the squares, writes sums or skip counts, and draws on the blank spaces. Have paper squares and a ruler on hand.",
+        "instructions_parent": "Read each problem aloud if needed. Your child counts the squares, writes sums or skip counts, and draws on the blank spaces. Have paper squares and a ruler on hand; the drawing in 1 is smaller than real inches.",
         "items": [
           {"type": "problem", "text": "Cover a 2 by 3 inch rectangle with 1-inch squares. How many?", "answer": "box", "visual": {"kind": "grid", "rows": 2, "cols": 3, "cell": 0.4}},
           {"type": "problem", "text": "A window has 2 rows of 4 square panes. How many panes?", "answer": "box", "visual": {"kind": "grid", "rows": 2, "cols": 4, "cell": 0.25}},

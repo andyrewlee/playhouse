@@ -82,7 +82,7 @@ Keep a real ruler and a crayon at hand for problems 1, 2 and 9 of the printed pa
 2. Measure the same crayon in centimeters. How long is it?
 3. A hair ribbon starts at 0 and ends at the 5-inch mark. How long is the ribbon?
 4. A twig from the yard starts at the 0 and ends between the 3 and the 4, closer to the 3. About how long is it?
-5. Kofi's pencil starts at the 1 and ends at the 7. How long is Kofi's pencil?
+5. Kofi's pencil starts at the 1 and ends at the 7 on an inch ruler. How long is Kofi's pencil?
 6. Mei found a shell at the beach. It starts at the 2-centimeter mark and ends at the 11-centimeter mark. How long is the shell?
 7. Omar says, "My eraser is 3." What is missing from Omar's answer?
 8. A toy car starts at the 4 and ends at the 9 on an inch ruler. Wanjiru says it is 9 inches long. Is Wanjiru right? Why?

@@ -52,6 +52,14 @@ Some checks ask for speed, or for a talk. If your child stutters, is new to Engl
 
 If a stutter has lasted more than a few months or bothers your child, ask their doctor about a speech-language pathologist.
 
+## When you teach by phone
+
+Away some days? Choose the parts the evening before, and leave the page and the things on the table. A grown-up at home stays with your child and holds the phone. If you drive, call only when you're parked.
+
+- **By voice:** the practice day of a math lesson, with the same page open for both of you; facts, counting and story problems; a reading passage, taking turns; "Come back to it"; and the questions on the last day of science or history. You can't see the work, so ask, "Tell me what you did."
+- **By video:** coins, clocks, graphs and drawings. Prop the phone so that you see your child's hands.
+- **Keep for home:** the first day of a lesson, with things to build, pour or measure; new letter patterns; handwriting; and unit checks.
+
 ## Ahead or behind in one subject
 
 In Settings, under "Each subject's grade", you can take math, English, or science and history from another grade. Nothing already done is lost. [Is my child behind, or ahead?](#/help?at=help-ahead) says when to move, and what to try first. If reading or math is slow, look at "When reading is slow to come" or "When math is slow to come" in this guide before you move anything.
