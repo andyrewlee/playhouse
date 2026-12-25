@@ -132,7 +132,7 @@ Together, write the hop-counting steps as pseudocode: "set total to 0; set jumps
 4. "Check (3/5) ÷ (3/10) = 2 with multiplication." **Answer:** 2 × (3/10) = 6/10 = 3/5
 5. Bonus: "How many 3/8-cup scoops fill 3 cups?" **Answer:** 8, because 3 cups is 24 eighths
 
-**Mastery:** 3 of 4 correct, with a diagram for item 2.
+**Mastery:** 3 of 4 correct, with a diagram for item 2. If not yet, go back to rice and a scoop: "What is in the bowl? What is one scoop?" The bowl's number is written first. Draw each scoop as a hop and count the hops, then play Fit Exactly and ask again.
 
 ## Hands-on activities
 

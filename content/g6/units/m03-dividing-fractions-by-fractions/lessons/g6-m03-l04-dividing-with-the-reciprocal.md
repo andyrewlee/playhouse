@@ -133,7 +133,7 @@ You play a program that follows only these steps: "1. Read two fractions written
 4. "Use the reciprocal to explain why (2/5) ÷ (2/5) = 1." **Answer:** (2/5) × (5/2) = 10/10 = 1; a number and its reciprocal multiply to 1
 5. Bonus: "What is (2/3) ÷ (4/9) ÷ (1/2)?" **Answer:** (2/3) × (9/4) = 18/12 = 3/2, then (3/2) × 2 = 3
 
-**Mastery:** 3 of 4 correct, with an estimate for item 2.
+**Mastery:** 3 of 4 correct, with an estimate for item 2. If not yet, have your child circle the number after the ÷ sign, because only that one flips, and say "more or less than 1?" before starting. Repeat Step 2 with torn strips, play Reciprocal Memory and ask again in two days.
 
 ## Hands-on activities
 

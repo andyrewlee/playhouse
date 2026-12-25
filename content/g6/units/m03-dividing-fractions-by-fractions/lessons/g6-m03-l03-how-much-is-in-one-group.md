@@ -139,7 +139,7 @@ Write the procedure together: "procedure whole_from_part(amount, parts_known, pa
 3. "You read 2/5 of a book in 2/3 of an hour. At that rate, how much of the book do you read in 1 hour?" **Answer:** (2/5) ÷ (2/3) = 3/5 of the book
 4. "Check (1/2) ÷ (2/3) = 3/4 with a multiplication." **Answer:** (2/3) × (3/4) = 6/12 = 1/2
 
-**Mastery:** 3 of 4 correct, with a tape diagram for item 1 or item 3.
+**Mastery:** 3 of 4 correct, with a tape diagram for item 1 or item 3. If not yet, draw the whole jar as a tape with as many boxes as the bottom number says, and find one box first. Ask, "Is that the whole jar or one part of it?" Then play Biggest Whole Wins and try again.
 
 ## Hands-on activities
 

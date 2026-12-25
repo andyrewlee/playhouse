@@ -133,7 +133,7 @@ You play an AI helper that always divides correctly but answers with the bare nu
 3. "A bucket holds 1/2 gallon, which is 2/5 of a watering can. How much does the can hold?" **Answer:** (1/2) ÷ (2/5) = 5/4 = 1 1/4 gallons
 4. "You have 3 cups of rice. Each serving is 2/3 cup. How many full servings, and how much is left?" **Answer:** 3 ÷ (2/3) = 4 1/2, so 4 full servings with 1/3 cup left
 
-**Mastery:** 3 of 4 correct, each with an equation and an answer in a sentence.
+**Mastery:** 3 of 4 correct, each with an equation and an answer in a sentence. If not yet, change the fractions in the missed story to easy whole numbers and ask, "What would you do now?" Then do the same with the real numbers. Play Batch Builder this week and try again.
 
 ## Hands-on activities
 

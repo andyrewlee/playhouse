@@ -133,7 +133,7 @@ Make four cards labeled top1, bottom1, top2 and bottom2. For (2/3) ÷ (3/4), you
 3. "What is (5/6) ÷ (2/3)?" **Answer:** (5/6) ÷ (4/6) = 5/4 = 1 1/4
 4. "Without working it out, is (4/9) ÷ (5/9) more or less than 1? Why?" **Answer:** Less than 1 (it is 4/5), because 4/9 is less than one group of 5/9
 
-**Mastery:** 3 of 4 correct, with the leftover named as part of a group in item 1.
+**Mastery:** 3 of 4 correct, with the leftover named as part of a group in item 1. If not yet, look at the leftover in item 1: 1 fifth is left, and a shelf needs 2 fifths, so it is half a shelf. Draw it on a strip, play Leftover Lineup this week and check again.
 
 ## Hands-on activities
 
