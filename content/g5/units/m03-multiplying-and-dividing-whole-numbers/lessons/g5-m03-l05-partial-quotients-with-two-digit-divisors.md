@@ -133,7 +133,7 @@ Write the program: "Set left to the dividend and groups to 0. Repeat: choose a h
 
 **You need:** a sheet of paper, a pencil for each player
 
-Write a dividend and divisor at the top, such as 1,536 ÷ 48, and list the helpers for 48 (48, 96, 240, 480) on the side. On your turn, first say out loud how many 48s you are taking, from 1 to 15, then multiply and subtract from what is left. You score that many points. If your group turns out bigger than what is left, you bust: cross it out, lose 5 points and end your turn. Whoever takes the last group, leaving less than 48, gets 5 bonus points, and the higher score wins. To check the game, add the groups both players took: it must equal 1,536 ÷ 48 = 32. Greedy grabs score big but can bust, and careful grabs leave the bonus open to your opponent.
+Write a dividend and divisor at the top, such as 1,536 ÷ 48, and list the helpers for 48 (48, 96, 240, 480) on the side. On your turn, first say out loud how many 48s you are taking, from 1 to 15, then multiply and subtract from what is left. You score that many points. If your group turns out bigger than what is left, you bust: cross it out, lose 5 points and end your turn. Whoever takes the last group, leaving less than 48, gets 5 bonus points, and the higher score wins. To check the game, add the groups both players took: it must equal 1,536 ÷ 48 = 32. Going first helps, so play twice and take turns starting.
 
 ### Field Day Order (8 min)
 

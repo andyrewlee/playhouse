@@ -51,7 +51,7 @@ About 5 minutes.
 
 **Your child:** "If 24 dimes make 8 piles, 240 dimes make 80 piles. 2,400 ÷ 30 = 80." Often they say 800. Have them prove each choice: 30 × 8 = 240, 30 × 80 = 2,400, 30 × 800 = 24,000. "Which one makes 2,400?"
 
-**Tip:** Avoid "cross off the zeros" as a rule. It works sometimes and fails often (2,000 ÷ 40 is 50, not 5). Stick to "prove it with multiplication".
+**Tip:** If you learned to cross off zeros, it works only when you cross off the same number from each: 2,000 ÷ 40 is 200 ÷ 4, or 50, not 5. Whatever the way, prove it with multiplication.
 
 ### Step 4. Prove: three tricky ones (6 min)
 

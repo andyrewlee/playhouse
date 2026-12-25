@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 6, on a day when your child is rested. It takes about 30 minutes, one-on-one, and can be split over two days.
+Do the check after lesson 6, on a day when your child is rested. It takes about 40 minutes, one-on-one, because nearly every item is worked on paper. Two days are better for a slow writer (items 1 to 5, then 6 to 10).
 
 - Call it a game: "Let's see all the ways you can multiply and divide big numbers now."
 - Have grid paper, plain paper and a pencil on the table. Your child may draw area models or helper lists for any item. No calculator.
