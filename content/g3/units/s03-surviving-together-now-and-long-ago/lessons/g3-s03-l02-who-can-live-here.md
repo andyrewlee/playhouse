@@ -61,7 +61,7 @@ About 10 minutes. **Plan the day:** do Steps 1 to 4 in the morning, if you can, 
 
 ### Step 4. Sort: nine living things, one desert (12 min)
 
-**Do:** Make three spaces on the floor: *does well*, *gets by in a few spots*, *can't survive*. Your child places the nine slips and gives a reason for each. Move none of them yourself.
+**Do:** Make three spaces on the floor: *does well*, *gets by in a few spots*, *can't survive*. Read each slip aloud. Your child places it and gives a reason. Move none of them yourself.
 
 **Say:** "What does it need? Can it get that here?"
 
@@ -123,7 +123,7 @@ So if somebody asks you whether a toad can live in a desert, say yes. Then say, 
 
 **Say:** "Changing your mind because of evidence is what scientists do. What moved, and why?"
 
-**Your child:** Usually moves the spadefoot to *does well* and the leopard frog to *gets by*. The cottonwood is a good puzzle: it grows along stream beds, where its roots can reach water.
+**Your child:** Usually moves the spadefoot to *does well* and the leopard frog to *gets by*. The cottonwood is a good puzzle: it grows along stream beds, where its roots can reach water. The cactus, the kangaroo rat and the tortoise do well. The trout, the polar bear and the water lily can't survive.
 
 ### Step 4. Write: three living things, one place (11 min)
 
