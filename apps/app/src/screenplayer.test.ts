@@ -806,7 +806,13 @@ describe("screens the lesson writers asked for", () => {
 		await tap("Next")
 		// the clock: help until it is set for her, then she says so herself
 		expect(text()).toContain("Show 3:30.")
+		expect(spots().length + host.querySelectorAll(".sp-model-steps button").length).toBeGreaterThan(
+			0,
+		)
 		for (let i = 0; i < 3; i++) await tap("Help")
+		// nothing left that would take the shown answer apart
+		expect(text()).toContain('Look at it, then tap "I\'m done".')
+		expect(spots().length + host.querySelectorAll(".sp-model-steps button").length).toBe(0)
 		await tap("I'm done")
 		await tap("Next")
 		await act(async () => sleep(20))

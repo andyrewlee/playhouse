@@ -2,7 +2,7 @@
  * Math tool screens: the child sets a fraction bar, number line, array, grid, clock or blocks until it
  * shows what the question asks, then presses "I'm done". The tool is touched where it is drawn, or
  * moved a step at a time with the buttons under it. The last hint step sets it, and she presses
- * "I'm done" herself.
+ * "I'm done" herself: from then on it can't be changed, or a tap would take the answer apart for good.
  */
 import {
 	ARRAY_ROOM,
@@ -43,7 +43,9 @@ export const ModelTask = Html.component({
 			: undefined,
 	update: {
 		SetModel: ($, { model }) =>
-			$.props.solved ? $.model : $.evolve({ set: model }).run(unlock(), ...pop($.props, 1)),
+			$.props.solved || $.props.hint >= 3
+				? $.model
+				: $.evolve({ set: model }).run(unlock(), ...pop($.props, 1)),
 		ClickedDone: ($) => {
 			const asked = ($.props.screen as Of<"model">).model
 			return $.emit(
@@ -58,6 +60,8 @@ export const ModelTask = Html.component({
 	view: (h, { set }) => {
 		const { solved: done } = h.props
 		const steps = modelSteps(set)
+		/** Solved, or shown by the last hint. */
+		const fixed = done || h.props.hint >= 3
 		return h.div.children(
 			h.div
 				.class(
@@ -66,7 +70,7 @@ export const ModelTask = Html.component({
 				)
 				.children(
 					ModelArt(h, set, set.kind === "array" ? ARRAY_ROOM : undefined),
-					!done &&
+					!fixed &&
 						modelSpots(set).map((spot, i) =>
 							h.button
 								.key(String(i))
@@ -85,7 +89,7 @@ export const ModelTask = Html.component({
 								.on("click", ModelMessage.SetModel({ model: spot.next })),
 						),
 				),
-			!done &&
+			!fixed &&
 				steps.length > 0 &&
 				h.div.class("sp-model-steps").children(
 					steps.map((step) =>

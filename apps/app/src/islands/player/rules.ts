@@ -366,7 +366,12 @@ export function ladderLine(screen: Screen, step: number, label?: string, lead?: 
 			: NARROW_HINTS[screen.type]
 	if (step === 1) return `${heard}${h[0] ?? narrow?.[0] ?? `Let's try again. ${screen.say}`}`
 	if (step === 2) return `${heard}${h[1] ?? narrow?.[1] ?? "Let's make it easier."}`
-	return h[2] ?? (isSpoken(screen) ? SPOKEN_HINTS[2] : "Here it is. You tap it.")
+	// a built answer has nothing left to tap but the button
+	const shown =
+		screen.type === "model" || screen.type === "build"
+			? 'Here it is. Look at it, then tap "I\'m done".'
+			: "Here it is. You tap it."
+	return h[2] ?? (isSpoken(screen) ? SPOKEN_HINTS[2] : shown)
 }
 
 /** Blend and build-word screens: speech never voices their separate sounds (engine/sounds.ts). */
