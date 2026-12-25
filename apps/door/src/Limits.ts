@@ -13,7 +13,7 @@ export interface Limiter {
 export const LIMITS = {
 	/** Starting a sign-in, or registering an app for one: a person does it now and then. */
 	SIGN_IN_LIMIT: { namespaceId: 7_250_001, simple: { limit: 10, period: 60 } },
-	/** What an app asks on its own. */
+	/** What an app asks on its own, and how many of an address's tokens may be wrong. */
 	CALL_LIMIT: { namespaceId: 7_250_002, simple: { limit: 120, period: 60 } },
 	/**
 	 * What one signed-in family asks, their devices and their agents counted apart. An open app asks
@@ -63,6 +63,10 @@ export const familyTooOften = (
 	person: string,
 	by: "app" | "agent",
 ): Promise<boolean> => over(limiters.FAMILY_LIMIT, `${new URL(request.url).host}:${by}:${person}`)
+
+/** Counts a token that didn't work, and says whether its address has now sent too many. */
+export const wrongTokenTooOften = (request: Request, limiters: Limiters): Promise<boolean> =>
+	over(limiters.CALL_LIMIT, `${new URL(request.url).host}:wrong-token:${addressOf(request)}`)
 
 export const slowDown = () =>
 	new Response("Too many requests. Wait a minute, then try again.", {

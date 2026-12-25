@@ -130,6 +130,32 @@ test("an agent is connected for the parent who said yes, in the browser it was s
 	expect(asked[1]!.headers.has("authorization")).toBe(false)
 	expect((await call(signed, "x".repeat(2_000_001))).status).toBe(413)
 
+	// an address that keeps sending wrong ones is turned away before anything is looked up for it
+	let left = 3
+	const counted: string[] = []
+	Object.assign(env, {
+		CALL_LIMIT: {
+			limit: async ({ key }: { readonly key: string }) => {
+				counted.push(key)
+				return { success: left-- > 0 }
+			},
+		},
+	})
+	const wrong = (address: string, token = "eve:grant:secret") =>
+		call({ authorization: `Bearer ${token}`, "cf-connecting-ip": address })
+	const statuses = []
+	for (let i = 0; i < 5; i++) statuses.push((await wrong("192.0.2.1")).status)
+	expect(statuses).toEqual([401, 401, 401, 429, 429])
+	expect(counted).toHaveLength(4)
+	expect((await wrong("192.0.2.1", "ada:grant:other")).headers.get("retry-after")).toBe("60")
+	// a real agent that shares the address goes on, and other addresses are counted by themselves
+	expect((await call({ ...signed, "cf-connecting-ip": "192.0.2.1" })).status).toBe(200)
+	left = 1
+	expect((await wrong("192.0.2.2")).status).toBe(401)
+	// no token at all is how every agent begins
+	expect((await call({ "cf-connecting-ip": "192.0.2.1" })).status).toBe(401)
+	left = Number.POSITIVE_INFINITY
+
 	// a parent deletes their account: their agents' sign-ins go, and nobody else's
 	const forget = (headers: Record<string, string>) => ask(FORGET_PATH, { method: "POST", headers })
 	expect((await forget({})).status).toBe(400)

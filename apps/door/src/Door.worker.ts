@@ -28,6 +28,7 @@ import {
 import type { WaitingStore } from "@playhouse/family/waiting"
 import { familyTooOften, MOST_BYTES, slowDown, tooBig, tooOften, within } from "./Limits.ts"
 import type { Limiters } from "./Limits.ts"
+import { makeWrongTokens } from "./WrongTokens.ts"
 
 /**
  * The door agents come through. An MCP client (Claude Code, say) reaches /mcp, is told where to
@@ -54,6 +55,8 @@ interface Grant {
 
 const SCOPE = "playhouse"
 const SCOPES = [SCOPE, "offline_access"]
+
+const wrongTokens = makeWrongTokens(Date.now)
 
 const roles = new Map<
 	string,
@@ -137,7 +140,8 @@ const rolesFor = (origin: string) => {
 	const mcp = new OAuthResourceServer<Env, Grant>({
 		resourceMetadata: { resource, authorization_servers: [origin], resource_name: "Playhouse" },
 		requiredScopes: [SCOPE],
-		validateToken: (env) => (asked, token) => auth.validateToken(asked, token, env),
+		validateToken: (env, request) => (asked, token) =>
+			wrongTokens(request, env, token, () => auth.validateToken(asked, token, env)),
 		handler: {
 			fetch: async (request, env, ctx) => {
 				if (await familyTooOften(request, env, ctx.props.person, "agent")) return slowDown()
