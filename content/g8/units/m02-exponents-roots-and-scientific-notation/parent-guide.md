@@ -26,6 +26,8 @@ Last comes **scientific notation**, which is made for enormous and tiny numbers.
 
 **(6 × 10⁴) + (5 × 10³).** "Adding is different. These are 6 ten-thousands and 5 thousands, like 6 dimes and 5 pennies. I need one kind of coin. 6 × 10⁴ is 60 × 10³. So 60 + 5 = 65 thousands, which is 6.5 × 10⁴. Check: 60,000 + 5,000 = 65,000. Yes."
 
+**Write 0.00308 in scientific notation.** "The front number has to be from 1 up to 10, so it's 3.08. How do I get from 3.08 back to 0.00308? I divide by 10 three times: 0.308, 0.0308, 0.00308. Dividing by 10 three times is × 10⁻³. So 3.08 × 10⁻³. A tiny number gets a negative exponent."
+
 ## Words you'll hear
 
 - **power**: a number written with a base and an exponent, such as 2⁵

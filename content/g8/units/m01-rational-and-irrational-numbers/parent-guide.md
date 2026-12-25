@@ -4,11 +4,11 @@ There's a number whose square is exactly 2. You can draw it with a ruler. But no
 
 ## The big idea in plain words
 
-Start with the friendly numbers. A **rational number** can be written as one integer over another: 3/4, −5 (that's −5/1), 0.36 (that's 36/100).
+Start with the friendly numbers. A **rational number** can be written as one integer over another. (An **integer** is a whole number or its opposite, such as 5, 0 or −5.) Some examples: 3/4, −5 (that's −5/1), 0.36 (that's 36/100).
 
 Turn any fraction into a decimal by dividing, and only two things can happen. It might end, like 3/8 = 0.375. Or it repeats, like 3/11 = 0.272727... Here's why. When you divide by 11, the remainder is always less than 11. There are only so many remainders to use, so sooner or later one comes back. From that point on, the same digits come around again.
 
-You can even predict which it will be. Put the fraction in lowest terms and break the bottom into primes. If there's nothing but 2s and 5s, the decimal ends, because 10 is made of a 2 and a 5. Any other prime makes it repeat.
+You can even predict which it will be. Put the fraction in lowest terms and break the bottom into primes. If there's nothing but 2s and 5s, the decimal ends, because 10 is made of a 2 and a 5. Any other prime makes it repeat. So 3/8 ends, since 8 is 2 × 2 × 2. But 5/12 repeats, since 12 is 2 × 2 × 3.
 
 It works backward as well. Every repeating decimal can be turned into a fraction, using a trick you'll see below. So there's a complete test: **a number is rational exactly when its decimal ends or repeats.**
 
@@ -26,6 +26,8 @@ Since you can't write an irrational number out, you trap it between two numbers 
 "The tails match. Subtract: 90x = 15. So x = 15/90, which is 1/6. Check: 1 ÷ 6 = 0.1666... Yes."
 
 **Trap √12.** "3 × 3 = 9 and 4 × 4 = 16, so it's between 3 and 4. Try tenths. 3.4² = 11.56, too small. 3.5² = 12.25, too big. So it's between 3.4 and 3.5. Hundredths: 3.46² = 11.9716 and 3.47² = 12.0409. So √12 is between 3.46 and 3.47." You could go on all day. Each round gives one more digit.
+
+**Which is greater, √10 or 3.2?** "I can't see it, so I square both. √10 squared is 10. 3.2² is 10.24. The bigger square has the bigger root, so 3.2 is greater. On a number line, √10 sits just to the left of 3.2."
 
 ## Words you'll hear
 

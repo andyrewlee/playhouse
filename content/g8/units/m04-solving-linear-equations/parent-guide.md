@@ -14,8 +14,8 @@ If there are fractions, you can clear them away. Multiply every single term on b
 
 Now comes something your child hasn't met before. Sometimes the x disappears.
 
-- If you end with something **false**, like 5 = 9, no number will ever work. There's **no solution**. Think of two children saving at the same rate, one with a head start. The other never catches up.
-- If you end with something **true**, like 6 = 6, every number works. The two sides were the same thing, dressed differently.
+- In 2x + 5 = 2x + 9, take 2x from both sides and you get 5 = 9. That's **false**, so no number will ever work. There's **no solution**. Think of two children saving at the same rate, one with a head start. The other never catches up.
+- In 2(x + 3) = 2x + 6, open the parentheses: 2x + 6 = 2x + 6. Take away 2x and you get 6 = 6. That's **true**, so every number works. The two sides were the same thing, dressed differently.
 
 These aren't mistakes. They're answers.
 

@@ -22,6 +22,8 @@ After that it's a tool. It finds the length of a ladder, the longest stick that 
 
 **From (1, 2) to (6, 6).** "Go across 5 and up 4. Those are the legs. 25 + 16 = 41. The distance is √41, about 6.4."
 
+**The longest stick in a box 12 by 4 by 3 inches.** "It goes from a bottom corner to the far top corner. I need two triangles. First, across the floor of the box: 144 + 16 = 160, so the floor diagonal squared is 160. Now that diagonal and the height, 3, are the legs of a second triangle: 160 + 9 = 169. The root of 169 is 13. A 13-inch stick just fits."
+
 ## Words you'll hear
 
 - **right triangle**: a triangle with one 90 degree corner

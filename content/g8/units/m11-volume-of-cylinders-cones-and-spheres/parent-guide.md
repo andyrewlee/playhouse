@@ -40,6 +40,8 @@ A last point: answers come in two forms. "36π" is **exact**. "About 113" is rou
 
 "628 = 3.14 × r² × 8. Undo the 3.14: 628 ÷ 3.14 = 200. Undo the 8: 25. That's r *squared*. So r = 5 cm. The can is 10 cm wide. That's believable."
 
+**Backward with a ball: it holds 36π. What's its radius?** "36π = 4/3 × π × r³. Both sides have π, so 36 = 4/3 × r³. Undo the 4/3: 36 × 3 ÷ 4 = 27. That's r *cubed*. 3 × 3 × 3 = 27, so r = 3."
+
 ## Words you'll hear
 
 - **volume**: how much space something fills, in cubic units

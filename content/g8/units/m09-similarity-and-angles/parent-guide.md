@@ -8,7 +8,7 @@ In everyday talk, "similar" means "sort of alike". In geometry it's strict. Two 
 
 Multiplied, not added. Take a 5 by 7 photo. Is a 10 by 12 print the same shape? You added 5 to each side, but 5 to 10 is doubling, and 7 to 12 isn't. The picture would have to be cropped or stretched. A 10 by 14 print fits.
 
-Then the unit turns to angles. When a slanted line crosses two parallel lines, it meets each at the same tilt. So the four angles at the top crossing are repeated at the bottom one. There are only two sizes, and the two together make a straight line, 180 degrees. Find one angle, and you know all eight.
+Then the unit turns to angles. When a slanted line crosses two parallel lines, it meets each at the same tilt. So the four angles at the top crossing are repeated at the bottom one. There are only two sizes, and the two together make a straight line, 180 degrees. Find one angle, and you know all eight. If one is 70 degrees, four of them are 70 and the other four are 180 − 70 = 110.
 
 That gives a lovely proof. Take any triangle and draw a line through its top corner, parallel to the bottom side. The two bottom angles reappear at the top, one on each side of the top angle. The three now sit side by side along a straight line. So **the angles of every triangle add up to 180 degrees**, whether it's tiny or enormous.
 
@@ -21,6 +21,8 @@ And that gives a shortcut. If two angles of one triangle match two angles of ano
 "Both stand straight up, so each has a right angle. The sun hits both at the same slant. That's two matching angles, so the triangles are similar."
 
 "What number turns the small shadow into the big one? 9 ÷ 1.5 = 6. So the pole is 6 times as tall as the stick: 6 meters. Does it make sense? The stick is shorter than its shadow, and 6 is less than 9. Yes."
+
+**Show that these triangles are similar: (1, 1), (3, 1), (1, 2) and (−2, 2), (−6, 2), (−2, 4).** "The second one is on the left, so I flip the first over the y-axis: (−1, 1), (−3, 1), (−1, 2). Now every number has to double. An enlargement by 2 from (0, 0) gives (−2, 2), (−6, 2), (−2, 4). That's the second triangle. A flip and an enlargement did it, so they're similar."
 
 **The angles of a triangle are 2x, 3x and 40 degrees.** "They add to 180. So 5x + 40 = 180, 5x = 140 and x = 28. That's x, not the answer. The angles are 56, 84 and 40. Add them up: 180. Good."
 
