@@ -4,6 +4,8 @@
 
 Your child meets the sounds of two letters they likely know by name: A says /a/, as in apple (mouth wide like an alligator), and T says /t/ (a tongue tap with a tiny puff). Then m, s, a and t all go into a take-turns grab game.
 
+**The one thing:** "ay" is only A's name; its sound is the one that starts apple. Keep T to a tiny puff with no voice, not "tuh".
+
 ## Objective
 
 - **Your child:** "I can name A and T, say their sounds, and find pictures that start with them."

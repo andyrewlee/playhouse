@@ -4,6 +4,8 @@
 
 Two new ways to compare. **Weight:** hold one thing in each hand, or hang them on a homemade hanger balance: the heavier side goes down. **Capacity:** pour from one container into another to see which one holds more. Your child's job is to compare, then say it with the right words: heavier, lighter, holds more, holds less.
 
+**The one thing:** bigger isn't always heavier, and taller doesn't always hold more. When your child guesses by size, say "Let's test."
+
 ## Objective
 
 - **Your child:** "I can tell which one is heavier and which one is lighter. I can find which one holds more."

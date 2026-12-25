@@ -2,7 +2,9 @@
 
 ## At a glance
 
-Two pencils lie on the table, one pushed ahead of the other. "Which one is longer?" Your child points, you slide them together, and... they're the same. That trick opens the big idea of today: to compare fairly, **line up the ends first**, then look at the other end. Your child compares vegetables, spoons and toys, says it in a full sentence ("The carrot is longer than the bean"), and hunts the house for things longer and shorter than a yarn "garden worm." No rulers and no numbers today.
+Two pencils lie on the table, one pushed ahead of the other. "Which one is longer?" Your child points, you slide them together, and... they're the same. Your child compares vegetables, spoons and toys, says it in a full sentence ("The carrot is longer than the bean"), and hunts the house for things longer and shorter than a yarn "garden worm." No rulers and no numbers today.
+
+**The one thing:** to compare fairly, line up the ends first, then look at the other end. The one that sticks out farther isn't always longer.
 
 ## Objective
 

@@ -4,6 +4,8 @@
 
 A paper-bag "Robot Chef" has a glitch: it can only talk in pieces ("ba... na... na"), and your child has to squish the pieces back together to find out what it wants for lunch. Then your child takes food words apart by clapping each piece and paying one bean per clap. Putting parts together (blending) comes first because it is easier; taking apart (splitting) comes second.
 
+**The one thing:** say one part, clap once, stop. If the hands run ahead of the voice, do the chin check or hop instead.
+
 ## Objective
 
 - **Your child:** "I can put word parts together and take words apart into claps."
@@ -69,7 +71,7 @@ By the end of Kindergarten your child should be able to count, say, blend and sp
 
 **Garden Hop (move your body to split, then blend).**
 
-1. Lay 3 pieces of paper on the floor like stepping stones. Draw a seed on the first, a sprout on the second and a flower on the third.
+1. Tape 3 pieces of paper to the floor like stepping stones. Draw a seed on the first, a sprout on the second and a flower on the third.
 2. **Say:** "One hop for each clap. Watch me: *corn*." Hop onto the seed. "*Pump-kin*." Hop seed, sprout. "*Broc-co-li*." Hop seed, sprout, flower.
 3. Your child hops these, saying each part on the hop: *pea* (1), *seed* (1), *carrot* (2), *flower* (2), *tulip* (2), *tomato* (3), *banana* (3), *sunflower* (3). A child who hops to the flower on *pea* has jumped, not listened; go back to the seed and say it with one hop together.
 4. **Switch to blending:** you hop slowly, saying one part per hop, and your child shouts the word when you land: "pop (hop) corn (hop)" makes "Popcorn!"; "cup (hop) cake (hop)" makes "Cupcake!"; add a fourth stone for "wa... ter... mel... on."

@@ -4,6 +4,8 @@
 
 You tell tiny stories about helpers: "2 firefighters sat on the truck. **And then** 1 more climbed on. **How many now?**" Your child acts each story out with counters or fingers and counts them all. Totals stay at 5 or less. No plus signs or written sums yet; just stories, hands and talk.
 
+**The one thing:** put the counters down first, then ask "How many now?" Push the two groups together and count everyone.
+
 ## Objective
 
 - **Your child:** "I can act out a story when more come. I can tell how many now."

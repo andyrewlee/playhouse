@@ -4,6 +4,8 @@
 
 Today you "accidentally" spell your child's name in a muddle, and your child fixes it: a name is always the same letters in the same order. Your child writes it their own way, then catches you holding a book upside down and shows you how a book works. On Day 2 your child makes a little book about themselves, with their name on the cover.
 
+**The one thing:** any try at the name is a real try, all capitals or backwards letters too. Keep the name card in sight, and don't fix what your child wrote.
+
 ## Objective
 
 - **Your child:** "I can find and build my name, write it my way, and show how we read a book."

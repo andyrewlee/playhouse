@@ -4,6 +4,8 @@
 
 Your child learns the small words that tell *where*: **on, under, next to, behind, in front of, between**. It starts with you getting Bear's hiding place wrong on purpose. Then your child's own body goes there ("Stand behind the chair!"), then Bear, and finally your child is the boss who tells *you* where things go. It's math because describing where things are is the start of geometry and map thinking.
 
+**The one thing:** sit on the same side of the toy as your child, or your "in front" is their "behind". If they point, say "Bear is..." and wait for the word.
+
 ## Objective
 
 - **Your child:** "I can use words like on, under, next to, behind, in front of and between to tell where something is."

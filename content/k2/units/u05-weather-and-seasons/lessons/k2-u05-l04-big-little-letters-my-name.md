@@ -4,6 +4,8 @@
 
 Every letter has two shapes: a big one (uppercase) and a little one (lowercase), like a pair of mittens. Your child matches the pairs, then writes their own name the way books do: a big letter first, then little letters.
 
+**The one thing:** only the first letter is big. Put a green dot on that one on the name card, and praise the try before you point to the card.
+
 ## Objective
 
 - **Your child:** "I can find the little letter that goes with the big letter. I can write my name with a big letter first."
@@ -19,7 +21,7 @@ Kindergarten expects children to recognize all upper- and lowercase letters (RF.
 - `name-card`: write your child's name on it with a marker, a capital first letter and lowercase after (for example "Nia," not "NIA"). Also make the name puzzle (one letter per box, cut apart).
 - A sticky note or scrap of paper for a silly name sign.
 - 6 pairs of paper mittens (trace a hand, cut out) or real socks, and clothespins or tape.
-- A tray with a thin layer of salt, sand or shaving cream ("snow").
+- A tray with a thin layer of salt, sugar or shaving cream ("snow"). Use sugar if your child still tastes everything.
 - `handwriting-paper` and crayons.
 - A favorite book, to point out a big letter on the cover.
 

@@ -4,6 +4,8 @@
 
 Your child meets two new letters: **O** says /o/ (the "ah" sound in *octopus*) and **D** says /d/ (*dog*). A toy dog named Dot arrives as a mystery guest, your child plays Dot fetching pictures for the right letter, then writes both letters freehand in a salt tray. Both lowercase letters start just like **c**, which your child already knows.
 
+**The one thing:** "oh" is only O's name. For its sound, open wide: /o/. Keep D short, not "duh", and leave a backward d as it is.
+
 ## Objective
 
 - **Your child:** "I can name O and D, say their sounds, and find them."
@@ -18,7 +20,7 @@ By the end of Kindergarten your child should name every upper- and lowercase let
 - Letter cards **O, o, D, d**, plus **c** and **a** (from `letter-cards`). The lowercase o card shows an octopus; the d card shows a dog. Vowels are printed in red, so o is red.
 - Picture cards (from `picture-cards`): **o** octopus, otter, ox, olive; **d** dog, duck, deer, door, dice, donut.
 - A small mirror.
-- A shallow tray (a baking sheet or shoebox lid) with a thin layer of salt, sugar or sand. Paper and a crayon work too.
+- A shallow tray (a baking sheet or shoebox lid) with a thin layer of salt, sugar or sand (sugar if your child still tastes everything). Paper and a crayon work too.
 - A toy dog or the dog picture card.
 - `handwriting-paper` (one sheet), if your child wants to write on paper at the end.
 - Day 2: a flashlight.
@@ -50,7 +52,7 @@ By the end of Kindergarten your child should name every upper- and lowercase let
 
 ### We do: together (4 min)
 **Say:** "Dot loves to fetch. When I say 'Fetch a /d/!', Dot runs and brings back a picture that starts with /d/. You be Dot first, and I'll be the one who throws."
-**Do:** Your child crawls or trots like a dog to the scattered pictures. **Say:** "Fetch a /d/!"
+**Do:** Your child crawls like a dog to the scattered pictures (cards slide under running feet). **Say:** "Fetch a /d/!"
 **Listen for:** Your child bringing back duck, door or deer. **Say:** "What did you fetch?" **Listen for:** "Duck. D-d-duck." **Do:** Your child drops it by the D card. "Good dog!"
 **Do:** Mix in "Fetch an /o/!" Octopus and otter go by the O card.
 **Listen for:** "oh" for the sound. **Say:** "Oh is O's name! What does O *say* in octopus? Open wide: /o/."

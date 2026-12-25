@@ -4,6 +4,8 @@
 
 A ball, an orange, a can and a paper circle: which one doesn't belong? Your child meets the shapes you can hold: a **sphere** (ball), a **cube** (block or box), a **cylinder** (can) and a **cone** (party hat) and races them down a book ramp to see which roll, stack or slide.
 
+**The one thing:** "circle" for a ball is a good start. Hold the flat circle next to it: "This one is flat. This one you can hold. It's a sphere."
+
 ## Objective
 
 - **Your child:** "I can name a sphere, cube, cylinder and cone, tell solid shapes from flat shapes, and tell which ones roll, stack or slide."

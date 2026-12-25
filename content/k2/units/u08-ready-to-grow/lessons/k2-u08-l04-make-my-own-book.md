@@ -4,6 +4,8 @@
 
 Your child becomes an author and illustrator. Together you make a little 4-page book called "Look How I Grow": your child draws each page and tells you the words, you write them down exactly, and your child writes their name on the cover and some first-sound letters by the pictures. Then your child "reads" it to the family. It's the perfect last book of Pre-K 4.
 
+**The one thing:** don't erase or fix your child's letters. If they go quiet, ask "Who is this? What are they doing?" and write that down.
+
 ## Objective
 
 - **Your child:** "I can make my own book. I draw the pictures, tell the words, and write my name as the author."

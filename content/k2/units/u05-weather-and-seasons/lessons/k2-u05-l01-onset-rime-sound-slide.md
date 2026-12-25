@@ -4,6 +4,8 @@
 
 Weather Bear has packed a bag, but his voice comes out in two pieces: "/h/ ... /at/." Your child slides the pieces together ("hat!") to find out what is inside, then does the same with picture cards. There are always 2 or 3 pictures to choose from, so your child can win.
 
+**The one thing:** say /k/ as short as a whisper-cough, because "kuh-at" never turns into "cat". If your child guesses fast, keep the pictures face down until after the slide.
+
 ## Objective
 
 - **Your child:** "I can slide the sounds together and say the word."
@@ -71,7 +73,7 @@ In Kindergarten, the Common Core asks children to blend and split the first soun
 
 ## Day 2: practice in a new format
 
-**Puddle hop.** Tape or chalk 3 "puddles" on the floor (or lay down 3 paper circles). Put a picture card in each puddle: sun, cat, hat.
+**Puddle hop.** Tape or chalk 3 "puddles" on the floor (or tape down 3 paper circles). Put a picture card beside each puddle: sun, cat, hat.
 1. **Say:** "It rained! Listen to Bear and jump into the right puddle. /h/ ... /at/."
 2. Your child slides the sounds (hand on arm, or just out loud) and jumps into the hat puddle, saying "hat!"
 3. Change the cards after 3 jumps: map, bug, fish. Then hen, dog, sun.

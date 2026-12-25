@@ -4,6 +4,8 @@
 
 You draw one b on thin paper, hold it to the window, flip it, and it turns into a d. Turn it upside down: p. Flip again: q. Then your child learns a "move" for each: **b** is a bat, then a ball; **d** starts like a c; **p** and **q** go down into the basement. Mix-ups are normal at 4 and 5.
 
+**The one thing:** let your child check with bed hands, not guess: "Which hand matches?" If four letters are too many, drop to b and d.
+
 ## Objective
 
 - **Your child:** "I can tell b, d, p and q apart by how they start and where they go."
@@ -19,7 +21,7 @@ The Kindergarten standard asks children to name every letter (CCSS RF.K.1d), and
 - **picture-cards**: ball (b set), dog (d set), pig (p set), queen (q set)
 - A sheet of printer paper and a dark marker, for the window trick
 - Your two hands (for the "bed" trick), and a toy bed, a pillow or a picture of a bed
-- Sidewalk chalk outdoors, or a baking tray with a thin layer of salt or sugar
+- Sidewalk chalk outdoors, or a baking tray with a thin layer of salt or sugar (sugar if your child still tastes everything)
 - **handwriting-paper** and a crayon
 
 ## Before you start (2 minutes)
@@ -75,7 +77,7 @@ The Kindergarten standard asks children to name every letter (CCSS RF.K.1d), and
 
 ## Day 2: practice in a new format
 
-**Ocean letter hunt.** Write b, d, p and q (about 12 letters in all) on sticky notes or paper "fish" and scatter them on the floor: the ocean.
+**Ocean letter hunt.** Write b, d, p and q (about 12 letters in all) on sticky notes or paper "fish" and scatter them on the floor: the ocean. Boats go slowly, because loose paper slides.
 1. **Say:** "You're a fishing boat. Catch only the b fish! Check with your bed hands."
 2. Your child brings back each b. Count the catch together.
 3. Next round: the d fish. Then p, then q.

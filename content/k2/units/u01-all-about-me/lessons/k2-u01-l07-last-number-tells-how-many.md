@@ -4,6 +4,8 @@
 
 This is the big idea behind counting: when you count a group, the last number you say tells how many there are. "1, 2, 3, 4, 5. Five cars!" Counting Bear keeps counting his toys over and over, and your child teaches him the secret, then answers "How many?" without counting again, even after the toys disappear under a towel.
 
+**The one thing:** when your child starts counting all over again, ask "What was the last number you said?" Then sweep your hand around the whole group: "That's how many."
+
 ## Objective
 
 - **Your child:** "I can count and tell how many. The last number I say tells how many."

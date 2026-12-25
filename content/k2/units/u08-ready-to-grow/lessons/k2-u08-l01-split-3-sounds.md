@@ -4,6 +4,8 @@
 
 In Unit 7 your child pushed 3 sounds together into a word (sss... uuu... nnn, sun). Now we run it backwards: Robot Bug can only build words from pieces, so your child takes a whole word apart into its 3 sounds, pushing one token into a box for each. This is the hardest sound game of Pre-K 4, so you model a lot and cheer every try.
 
+**The one thing:** say the sound, then push the token: one sound, one token. If your child stops at two parts, "/k/... at", split the "at" together.
+
 ## Objective
 
 - **Your child:** "I can take a word apart into its 3 sounds and tap one for each sound."

@@ -4,6 +4,8 @@
 
 Your child learns to make "me too" links: a story is a bit like **my life**, a bit like **another book**, and a bit like **the real world**. You read two tiny stories about a rainy day, and your child says "Me too!" (or "Not yet!") and finds what the two stories share. On Day 2, your child hunts your shelf for two books that are about the same thing.
 
+**The one thing:** "Not yet" is as good an answer as "Me too!" If it's "Me too!" every time, ask "When did you do that?"
+
 ## Objective
 
 - **Your child:** "I can tell how a story is like me, like another book, and like the real world."

@@ -34,7 +34,7 @@ Sounds are written between slashes. Say them pure: "mmm," "sss," "hhh," and shor
 **You need:** toy animals or picture cards in a bag, letter cards m s a t p i n c o d g h, a "parade route" (a line of tape or a scarf on the floor), a spoon and a pot to bang as the parade drum, music (optional)
 
 **How to play:**
-1. Lay the 12 letter cards along the parade route.
+1. Lay the 12 letter cards beside the parade route, not on it, because cards slide.
 2. **Say:** "It's the Animal Parade! Take turns pulling an animal from the bag. March it down the route and stop at the letter for its first sound."
 3. On each turn, the marcher stops and the other player asks: "Why did goat stop here?" **Listen for:** "Goat starts with /g/. G!" A right stop earns one bang on the parade drum.
 4. Every third animal is a "rhyme animal." The marcher picks: make a rhyme for it ("Goat, boat, zoat!") for two drum bangs, or skip the rhyme and keep the one bang.
@@ -85,7 +85,7 @@ Sounds are written between slashes. Say them pure: "mmm," "sss," "hhh," and shor
 **Make it easier:** Write the letter with your finger first and let your child trace over your path in the sand. Then try alone.
 **Make it harder:** You say a sound ("/g/!") and your child writes the letter without seeing a card. Or write the whole word **dog**, one letter at a time, saying each sound.
 **Why it works:** Making letters freehand, not only tracing, is what helps young children's brains learn letters [James & Engelhardt 2012].
-**Safety:** Use shaving cream only if your child won't put hands in their mouth or eyes; whipped cream is a safe swap.
+**Safety:** Use shaving cream only if your child won't put hands in their mouth or eyes; whipped cream is a safe swap. In the sand tray, use sugar for a child who still tastes everything.
 
 ---
 

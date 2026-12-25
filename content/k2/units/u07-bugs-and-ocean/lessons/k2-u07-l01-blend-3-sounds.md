@@ -4,6 +4,8 @@
 
 Robot Bug's voice box is broken: it can only say words in slow, separate sounds ("sss... uuu... nnn"). Your child fixes it by pushing the sounds together ("sun!") and pulling the right picture out of Robot Bug's house. Stretchy sounds (s, f, m, n, v) come first because they glue together easily, and there are always pictures to choose from.
 
+**The one thing:** say the sounds clean, /k/ and not "cuh". If your child guesses from the first sound, lean on the last one: "sss-uuu-NNN."
+
 ## Objective
 
 - **Your child:** "I can listen to 3 sounds and push them together to make a word."

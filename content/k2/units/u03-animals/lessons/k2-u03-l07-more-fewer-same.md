@@ -4,6 +4,8 @@
 
 Four hungry dogs are waiting for dinner. Will every dog get a bone? Your child guesses, then lines up dogs and bones, gives each dog one bone, and sees the answer: leftover dogs (more dogs, fewer bones), leftover bones, or nothing left over (the same). Then you count both groups to check. Matching comes first because it shows *why* one group has more; counting is the quick way to check.
 
+**The one thing:** a longer row can still have fewer. When your child picks the long one, say "Give each one a partner and see."
+
 ## Objective
 
 - **Your child:** "I can tell which group has more, which has fewer, or if they are the same, by matching and by counting."

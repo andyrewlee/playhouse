@@ -4,6 +4,8 @@
 
 Three upside-down cups each hide some toy bugs, and nobody can tell how many without lifting them. Your child's job is to fix that by learning to write 0 to 5, each with a short chant that tells the hand where to go ("Start at the top, one line down. One, done!"), and then labeling each cup. Big movements first (air, salt tray), small crayon last. Backwards numbers are normal; we model, we don't fix.
 
+**The one thing:** count first, then write. Say "Start at the top," and if a number comes out backwards, write yours beside it and leave theirs.
+
 ## Objective
 
 - **Your child:** "I can write the numbers 0, 1, 2, 3, 4 and 5, starting at the top, and write how many I counted."
@@ -16,7 +18,7 @@ The Kindergarten standard asks children to write numbers and to show a count wit
 ## Materials
 
 - **numeral-cards** 0 to 5, and **dot-cards** 0 to 5 (dice layout)
-- A baking tray or plate with a thin layer of salt or sugar (a "sand tray")
+- A baking tray or plate with a thin layer of salt or sugar, your "sand tray" (sugar if your child still tastes everything)
 - **handwriting-paper** (the 3-row page) and crayons
 - 6 small toy bugs or fish, or **counters**, or cereal pieces (10 for the computer science twist)
 - 3 small cups that you can't see through
@@ -81,7 +83,7 @@ The Kindergarten standard asks children to write numbers and to show a count wit
 
 **Water writing outside (or chalk).** Take a cup of water and a paintbrush outside. On a sidewalk, fence or wall, your child "paints" numerals. They dry and vanish, so there's no pressure.
 1. **Say:** "I'll say a number. You paint it big and say its chant." Do 0 to 5 in order, then mixed (4, 1, 5, 0, 3, 2).
-2. **Bug count:** put 0 to 5 leaves, stones or toy bugs on the ground. Your child counts them and paints the numeral beside the group. Race the sun: can the count be checked before the numeral dries?
+2. **Bug count:** put 0 to 5 stones or toy bugs on the ground (blocks if your child still tastes everything). Your child counts them and paints the numeral beside the group. Race the sun: can the count be checked before the numeral dries?
 3. **Switch roles:** your child paints a numeral and you put that many stones beside it. Put 3 stones by a 4 on purpose and let your child catch it.
 Indoors: chalk on a chalkboard, or a finger on a steamy bathroom mirror.
 

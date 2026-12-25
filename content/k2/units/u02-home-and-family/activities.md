@@ -40,7 +40,7 @@ Small cut pieces (tiles, counters, cards) are a choking hazard for younger sibli
 **Skill:** making letters P, I, N, C by hand; letter names and sounds (k2-u02-l02, k2-u02-l03)
 **Standards:** L.K.1.a, RF.K.1.d, RF.K.3.a, RF.K.3.b, PK.MOTOR
 **Time:** 10 to 15 minutes
-**You need:** play dough (or bread dough or a simple salt dough), a baking tray, letter cards p, i, n, c as models, 6 buttons or pennies as pretend coins; optional: a real oven and an adult if you bake bread letters
+**You need:** play dough (or bread dough, or salt dough if your child no longer tastes everything), a baking tray, letter cards p, i, n, c as models, 6 buttons or pennies as pretend coins; optional: a real oven and an adult if you bake bread letters
 **How to play:**
 1. **Say:** "Welcome to the Letter Bakery! Customers order letters by their sounds, and the baker gets a coin for every letter made right."
 2. You're the first customer. Order by sound: "One letter that says /p/, please." Your child rolls dough snakes to build a p, using the model card if they want.

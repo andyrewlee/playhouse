@@ -23,7 +23,7 @@
   "checks": [
     {
       "id": "k2-u05-c01",
-      "prompt": "Put 3 pictures on the floor: sun, bug, map. Name each one. Say: 'Listen and hop to the picture. /m/ ... /ap/.' Then: '/b/ ... /ug/.' Then: '/s/ ... /un/.' Now swap them for hat, hen and dog, and name each one. Say: '/h/ ... /en/.' Then: '/d/ ... /og/.'",
+      "prompt": "Put 3 pictures on the floor: sun, bug, map. Name each one. Your child hops beside a picture, not on it, because paper slides. Say: 'Listen and hop to the picture. /m/ ... /ap/.' Then: '/b/ ... /ug/.' Then: '/s/ ... /un/.' Now swap them for hat, hen and dog, and name each one. Say: '/h/ ... /en/.' Then: '/d/ ... /og/.'",
       "lookFor": "Answers: map, bug, sun, hen, dog. Got it: at least 4 of the 5 right, and hen is one of them (not hat).",
       "ifNotYet": "Go back to joining word parts for a week (Syllables (k2-u04-l01)): rain ... bow, sun ... flower. Then play Onset and Rime (k2-u05-l01) with 2 pictures that start with sss, mmm or fff.",
       "standards": ["RF.K.2.c"],

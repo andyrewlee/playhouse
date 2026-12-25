@@ -4,6 +4,8 @@
 
 You take a short weather walk together (or look out of a window). Back inside, you ask one question, **"What did we see on our walk?"**, and your child thinks back and tells you. You write the list as your child says it, read it back, and your child draws one thing. Your child is a weather reporter, using what they remember to answer a question.
 
+**The one thing:** if you hear "I don't know," ask about a place: "What was on the ground? In the sky?" Then wait 5 seconds.
+
 ## Objective
 
 - **Your child:** "I can remember what I saw and tell it to answer a question."

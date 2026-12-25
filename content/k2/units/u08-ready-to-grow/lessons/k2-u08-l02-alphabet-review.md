@@ -4,6 +4,8 @@
 
 Your child has now met all 26 letters. This lesson is a happy round-up: you go "fishing" for letter cards, your child says each letter's name and sound, and each card goes into one of two baskets, "I know it!" and "Still growing". You end with a short list of letters to sprinkle into daily life before Kindergarten.
 
+**The one thing:** the name is only half. "See" and "jee" are names; look at the card's picture for the sound.
+
 ## Objective
 
 - **Your child:** "I know all my letters! I can name each big and little letter and say its sound."

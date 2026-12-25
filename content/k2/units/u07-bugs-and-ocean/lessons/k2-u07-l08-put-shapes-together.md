@@ -4,6 +4,8 @@
 
 The toy crab wants a square house, but the shape box only has triangles. Can your child make a square anyway? After a few tries (and probably a bow tie), you show the shape magic: cut a square corner to corner and put the two triangles back together. Then your child builds an ocean picture from shapes (a fish from a square and a triangle, a boat from triangles and a rectangle) and tells you which shapes they used.
 
+**The one thing:** a whole side has to touch a whole side. When a piece doesn't fit, say "turn it" or "flip it". A bow tie is only touching at the corners.
+
 ## Objective
 
 - **Your child:** "I can put shapes together to make a new shape or a picture, like two triangles making a square."

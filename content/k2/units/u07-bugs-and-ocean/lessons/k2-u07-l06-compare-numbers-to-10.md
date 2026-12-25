@@ -4,6 +4,8 @@
 
 The toy fish and the toy bug are arguing about whose tank has more fish, and the fish is cheating: its counters are spread out in a long line. Your child settles the fight by lining the counters up one to one, then moves on to numeral cards: build both numbers, find the extras, and check on the number path, where the number that comes later is more. The goal is knowing why 7 is more than 4, not guessing.
 
+**The one thing:** when your child picks the longer line, say "Give each one a partner. Who has extras?" No extras means they're the same.
+
 ## Objective
 
 - **Your child:** "I can tell which number is more, and check with counters or the number path."

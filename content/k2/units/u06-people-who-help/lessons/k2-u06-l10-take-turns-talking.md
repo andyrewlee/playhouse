@@ -4,6 +4,8 @@
 
 Your child learns the rules of a good talk: **one person talks, everyone else listens, then we take turns.** You use a "talking stick" (a wooden spoon works): whoever holds it talks, and the others listen. Then your child passes it on and says something about what the other person said, so the talk keeps going back and forth.
 
+**The one thing:** keep your own turns very short. A child who looks away may still be listening, so ask "What did I say about the dog?"
+
 ## Objective
 
 - **Your child:** "I can take turns talking: I listen when someone talks, I wait for my turn, and I say something about what they said."

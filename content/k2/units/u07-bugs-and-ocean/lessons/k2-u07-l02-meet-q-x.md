@@ -4,6 +4,8 @@
 
 Something is scratching inside a closed box, and the only clue is a sound puzzle: "f... ooo... ks." It's a fox, and it brought the last two letters of the alphabet. Q is shy and holds hands with its best friend U; together they say /kw/ as in queen. X sits at the END of words and says /ks/, as in fox and box.
 
+**The one thing:** pause before the end of an X word, "fo... KSSS," because your child is used to listening to the start. Say /kw/ short, not "kwuh".
+
 ## Objective
 
 - **Your child:** "I can name Q and X. Q and U together say /kw/. X at the end of a word says /ks/."

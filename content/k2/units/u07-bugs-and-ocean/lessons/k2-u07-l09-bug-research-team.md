@@ -4,6 +4,8 @@
 
 It starts with a photo of a leaf full of holes and a fat caterpillar sitting on it: "What do you notice? What do you wonder?" From your child's wonders comes the team's question, **"What do bugs eat?"**, and you find the answer two ways: in a book with real photos, and by looking outside. Then you make one big team page together, with your child's drawings and words, and share it with the family.
 
+**The one thing:** when your child guesses wrong, say "Let's check the book," and look at the photo together. Checking is what researchers do.
+
 ## Objective
 
 - **Your child:** "I can help find out the answer to a question by looking in a book and looking outside, and help make a page that shares what we found."
@@ -31,7 +33,7 @@ Kindergarten children "participate in shared research and writing projects" (W.K
 
 ## Before you start (2 minutes)
 
-1. Find the pages in the book that show bugs eating, and mark them with sticky notes. Find one photo of a caterpillar on a chewed leaf (or a real chewed leaf from outside) for the opening.
+1. Find the pages in the book that show bugs eating, and mark them with sticky notes. Find one photo of a caterpillar on a chewed leaf (or a real chewed leaf from outside, to look at and not to taste) for the opening.
 2. Write the question at the top of the big sheet, and draw 3 or 4 big empty boxes below it, one per bug.
 3. Plan a short outdoor look for Day 2: a garden, a park, a flower pot or a sidewalk crack where ants walk.
 

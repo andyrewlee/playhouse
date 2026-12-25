@@ -4,6 +4,8 @@
 
 A five frame is a row of 5 boxes. Today it is a barn with 5 stalls, and each stall holds one animal. It opens with a problem: 6 animals and only 5 stalls. Your child learns to fill the frame from the left, one per box, and then to see how many at a glance: "4, because only one stall is empty."
 
+**The one thing:** counting one by one is fine. When your child has finished, say "Look, it's full. Full is always 5," and the seeing will catch up.
+
 ## Objective
 
 - **Your child:** "I can fill a five frame and tell how many without counting every one."

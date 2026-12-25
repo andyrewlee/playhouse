@@ -4,6 +4,8 @@
 
 Plans go wrong all the time, even for grown-ups who write computer programs. Finding the wrong step and fixing it is called **debugging**. Today you start by putting your sock on over your shoe, then Teddy's arrow plan sends the rabbit the wrong way. Your child runs each plan, finds the one step that made it go wrong, fixes it and tests it again. A bug is good news: it's something to find.
 
+**The one thing:** run the plan slowly and freeze where it first goes wrong, not where it ends. Change only that one step, then test again.
+
 ## Objective
 
 - **Your child:** "I can find the wrong step in a plan and fix it."

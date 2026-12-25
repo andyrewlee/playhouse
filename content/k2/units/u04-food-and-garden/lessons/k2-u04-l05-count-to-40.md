@@ -4,6 +4,8 @@
 
 "Oops! The seed packet ripped. It said 15 seeds. Are they all still here?" Your child solves that spill by counting: first a straight row, then a messy pile, moving each seed so none gets counted twice, and answering "So how many?" Then a toy bunny marches along a number path to 40, where the tricky spots are 29 to 30 and 39 to 40.
 
+**The one thing:** move each seed as you count it, to a steady beat. If you hear "twenty-ten", say "Great thinking! After twenty-nine, a new family starts: thirty."
+
 ## Objective
 
 - **Your child:** "I can count out loud to 40, and I can count a line or a pile of up to 15 things."

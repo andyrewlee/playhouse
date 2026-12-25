@@ -4,6 +4,8 @@
 
 In Unit 6 your child solved "add-to" stories one day and "take-from" stories another day. Now the two kinds are mixed, so your child has to listen and think: "Are more coming, or are some going away?" Your child predicts, acts out each story with toys, fingers or a drawing, tells how many, and ends by telling you a story to solve.
 
+**The one thing:** ask "More or fewer?" before your child acts it out. Without that question, many children add every time.
+
 ## Objective
 
 - **Your child:** "I can listen to a math story, act it out, and tell how many."

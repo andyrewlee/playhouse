@@ -4,6 +4,8 @@
 
 In Pre-K 3 your child learned the names circle, square, triangle and rectangle. Now your child becomes a shape detective: counting a shape's **sides** (the straight edges) and **corners** (where two sides meet) to tell what it is, even when it is tilted, skinny, big or tiny. Shapes that are open or have a curvy side are "not" shapes.
 
+**The one thing:** don't argue about a shape, count it. Put a dough ball on each corner, so no corner is counted twice.
+
 ## Objective
 
 - **Your child:** "I can count sides and corners. A triangle has 3 sides and 3 corners, even when it's turned."

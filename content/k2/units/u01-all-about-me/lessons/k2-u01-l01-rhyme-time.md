@@ -4,6 +4,8 @@
 
 Your child heard lots of rhymes last year. Today Rhyme Bear, a hungry stuffed animal, only eats pairs of words that sound the same at the end. Your child listens, gives a thumb up for cat and hat and a thumb down for cat and cup, and feeds the bear only the real rhymes.
 
+**The one thing:** mix in pairs that only start the same, like cat and cup, and show your thumb after your child's, not before. If every thumb goes up, that's a guess, not an answer.
+
 ## Objective
 
 - **Your child:** "I can tell if two words rhyme."

@@ -4,6 +4,8 @@
 
 Four new number cards lie on the table: 6, 7, 8, 9. "Which one doesn't belong?" Every answer can be right, and every answer makes your child look hard at a shape. Then you build a block "number staircase" to meet **6, 7, 8, 9 and 10**, one step higher each time, give each numeral a picture hook (8 is a snowman, 9 has its round head at the top), and your child fills seed cups labeled 6 to 10.
 
+**The one thing:** 6 and 9 are the same shape turned over, so look for the underline first. Round tummy at the bottom is 6; round head at the top is 9.
+
 ## Objective
 
 - **Your child:** "I can read the numbers 6, 7, 8, 9 and 10 and match each one to a group."

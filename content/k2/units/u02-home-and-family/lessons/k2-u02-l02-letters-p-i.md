@@ -4,6 +4,8 @@
 
 Your child meets two new letters, each with its name and its sound together: "P says /p/" (a tiny puff of air) and "I says /i/" (the short sound in "itch"). A tissue that flutters for /p/ and a pretend itch for /i/ make the sounds easy to remember.
 
+**The one thing:** just the pop for P, with no "uh". Use the tissue: a clean pop makes it jump without any voice.
+
 ## Objective
 
 - **Your child:** "I can name P and I and say their sounds."
@@ -21,7 +23,7 @@ By the end of Kindergarten, the Common Core expects children to name every upper
 - A tissue or a thin strip of paper, and a hand mirror.
 - A paper bag (the "letter bag").
 - A few real things that start with /p/: a pot, a pen, a pillow, a pencil.
-- Day 2: play dough, or a baking tray with a thin layer of salt or sugar.
+- Day 2: play dough, or a baking tray with a thin layer of salt or sugar (sugar if your child still tastes everything).
 
 ## Before you start (2 minutes)
 

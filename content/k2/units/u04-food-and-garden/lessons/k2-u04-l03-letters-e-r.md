@@ -4,6 +4,8 @@
 
 You whisper a secret so softly that your child says "Eh?", and that "eh" turns out to be the sound of a new letter. Your child meets **E**, a red vowel that says /e/ (the "eh" at the start of *egg*), and **R**, which says /r/ ("rrr," like a little engine, as in *rabbit*). Then a hop-or-bump listening game and playdough letters. The tricky part: E's *name* is "ee," but its sound in *egg* is "eh."
 
+**The one thing:** let your jaw drop for E, and run R straight into its word, "rrrabbit", not "er". If your child says "wabbit", let it pass: hearing the sound is what counts today.
+
 ## Objective
 
 - **Your child:** "I can name E and R, say their sounds, and find them."

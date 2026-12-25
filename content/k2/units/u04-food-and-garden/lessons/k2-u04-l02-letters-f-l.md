@@ -4,6 +4,8 @@
 
 A tissue that dances only for the /f/ sound opens the lesson on **F** (/f/, "fff," as in *fish* and *fork*) and **L** (/l/, "lll," as in *lemon* and *leaf*). Your child feeds picture cards to two hungry letter bags, then draws both letters in a tray of salt or sugar.
 
+**The one thing:** hold up the tissue for F: a long fffff makes it dance, and "fuh" only bumps it. "Ef" and "el" are names, not sounds.
+
 ## Objective
 
 - **Your child:** "I can name F and L, say their sounds, and find them."
@@ -20,7 +22,7 @@ By the end of Kindergarten your child should name all upper- and lowercase lette
 - A tissue (one square of toilet paper works too).
 - A small mirror.
 - Two paper lunch bags and a marker. Write a big **F f** on one and a big **L l** on the other, and draw a mouth on each: the "hungry letter bags."
-- A shallow tray (baking sheet or shoebox lid) with a thin layer of salt or sugar. Paper and a crayon work too.
+- A shallow tray (baking sheet or shoebox lid) with a thin layer of salt or sugar (sugar if your child still tastes everything). Paper and a crayon work too.
 - A real lemon and a fork, if you have them.
 - `handwriting-paper` (one sheet), if your child wants to write on paper.
 - Day 2: a cereal, cracker or pasta box with big print on it.
@@ -141,4 +143,4 @@ letter, name, sound, uppercase (big), lowercase (little), first sound, teeth on 
 ## Off-screen and everyday
 
 - **At dinner:** Hold up the fork. "Fork starts with /f/. What else on the table starts with /f/? With /l/?" (food, lid, lemonade, lettuce)
-- **Outside:** Collect leaves. "Leaf, /l/!" Make a big L on the ground with two sticks.
+- **Outside:** Collect leaves, for looking and not for tasting. "Leaf, /l/!" Make a big L on the ground with two sticks.

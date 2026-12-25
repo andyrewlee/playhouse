@@ -4,6 +4,8 @@
 
 Two new letters: W says /w/ (lips round, like blowing out a candle) and V says /v/ (top teeth on your lip, buzzing). A mail carrier "delivers" picture cards to the W mailbox or the V mailbox. Big and little W, and big and little V, look the same; only the size changes.
 
+**The one thing:** hands on throats: V buzzes, F does not. The name "double-u" gives no help with W, so go by the picture: web.
+
 ## Objective
 
 - **Your child:** "I can name W and V. W says /w/. V says vvv. I can find them."
@@ -20,7 +22,7 @@ Kindergarten asks children to name every upper- and lowercase letter (RF.K.1d) a
 - 2 shoeboxes, cups or paper bags: the W mailbox and the V mailbox. Tape the W card on one and the V card on the other.
 - A small mirror so your child can see their lips and teeth.
 - An envelope for the warm-up "letter."
-- A tray with a thin layer of salt or sugar for finger writing (or paper and a fat crayon).
+- A tray with a thin layer of salt or sugar for finger writing (sugar if your child still tastes everything), or paper and a fat crayon.
 - The `alphabet-chart` on the wall.
 - Day 2: a toy car or van.
 

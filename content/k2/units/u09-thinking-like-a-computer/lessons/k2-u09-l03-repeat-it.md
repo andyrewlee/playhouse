@@ -4,6 +4,8 @@
 
 When the same step happens again and again, you don't have to say it every time. You can say it once and add **"repeat 3 times."** In computer science this is called a **loop**. Today the rabbit needs four hops but you have only one arrow note left, and your child figures out how one note and one number card can do the whole job. Then you drum, clap and stomp loops together.
 
+**The one thing:** fold down one finger for each move, and stop when the fingers are gone. If you hear only "3!", ask "3 of what?"
+
 ## Objective
 
 - **Your child:** "I can see steps that repeat and say them a short way: clap, repeat 3 times."

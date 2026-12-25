@@ -4,6 +4,8 @@
 
 Eyes closed, hand out: your child tastes a mystery snack and guesses what it is. Then the real job begins. Your child becomes a **food judge**, tastes three snacks, picks a favorite and says **why**: "I like apples because they are sweet." That is an **opinion** with a **reason**. Your child draws the winner and tells you the words, and you write them under the drawing. On Day 2 your child does the same for a favorite page in a book.
 
+**The one thing:** "because I like it" isn't a reason yet. Ask what it tastes like and wait. If nothing comes, offer two: "Is it crunchy or soft?"
+
 ## Objective
 
 - **Your child:** "I can draw something I like and tell why I like it."

@@ -4,6 +4,8 @@
 
 Two counting goals. **Say the numbers to 50**, with special attention to the tricky "change-overs" (29, 30; 39, 40; 49, 50). **Count 20 real things** in the Chef's Bakery: line them up or fill two ten frames, touch each one once, and say how many.
 
+**The one thing:** slide each cookie as you say its number, and say "Stop at 20!" before you start. When both ten frames are full, you're done.
+
 ## Objective
 
 - **Your child:** "I can count to 50. I can count 20 cookies, touching each one, and tell how many."

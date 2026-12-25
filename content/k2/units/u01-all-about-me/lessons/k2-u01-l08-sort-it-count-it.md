@@ -4,6 +4,8 @@
 
 A messy basket of socks and mittens needs sorting before a cold-day walk! Your child puts things that are alike into groups, says the sorting rule ("socks here, mittens there"), counts each group, and tells which group has more. It uses everything from this unit's math: careful counting, quick looks and "the last number tells how many."
 
+**The one thing:** one rule at a time, said out loud. If your child switches partway, say the rule again and finish this sort before you try another.
+
 ## Objective
 
 - **Your child:** "I can sort things into groups and count how many are in each group."

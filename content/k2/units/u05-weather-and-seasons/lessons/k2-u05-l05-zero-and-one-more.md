@@ -4,6 +4,8 @@
 
 Two big number ideas, with an empty cup and some "raindrops." First: zero means none, not any, and we write it 0. Second: every time we add one more, we get the next counting number, so your child can say the new number without counting again.
 
+**The one thing:** add one slowly and say only one word: "Four... five." If your child counts again from 1, let them. You both get the same number.
+
 ## Objective
 
 - **Your child:** "Zero means none. One more makes the next number."
@@ -74,7 +76,7 @@ Kindergarten asks children to write numbers 0 to 20, "with 0 representing a coun
 ## Day 2: practice in a new format
 
 **Snowflake hop on the number path.**
-1. Lay the 1 to 20 number path on the floor. Put a pillow or a paper "snow cloud" before the 1 and call it "zero, the start."
+1. Tape the 1 to 20 number path to the floor. Tape a paper "snow cloud" before the 1 and call it "zero, the start."
 2. **Say:** "You're a snowflake! You start on zero, up in the cloud." Your child stands on the cloud.
 3. **Say:** "One more!" Your child hops one square forward and says the number they land on: "One!" Keep going: "One more!" "Two!"
 4. Mix it up: **say** "You're on 6. If you hop one more, where will you land? Tell me before you hop." Your child says "seven," then hops to check.

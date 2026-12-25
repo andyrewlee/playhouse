@@ -4,6 +4,8 @@
 
 After you read a book together, your child **makes something about it**: draws a favorite part, acts a part out with you, or makes up a little rhyme. Then comes what writers do after a first try: **add more**. Your child tells you about what they made, you ask one friendly question ("Who lives in that house?"), and your child adds the answer. Then your child asks you questions about yours. On Day 2, your child does the same with a page of their own book.
 
+**The one thing:** one friendly question is enough. If your child says "It's done!", believe them, and ask about something already on the page.
+
 ## Objective
 
 - **Your child:** "I can make something to show what I think about a story or something I did: a picture, a play or a rhyme. When someone asks me a question about it, I can add more to make it better."

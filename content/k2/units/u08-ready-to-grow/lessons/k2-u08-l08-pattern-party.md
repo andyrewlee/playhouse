@@ -4,6 +4,8 @@
 
 The last math lesson of Pre-K 4 is a party. Your child has copied, extended and grown patterns all year (AB, then ABB, AAB, ABC). Today they start by catching a "party crasher" tile that spoils your pattern, then become the pattern designer: they make their own pattern, put a "pattern window" around the part that repeats, and turn it into claps and stomps or a pattern code (A, A, B). Expect giggles.
 
+**The one thing:** it isn't a pattern until something comes again. Build your child's idea once, then copy it: "Let's make it again."
+
 ## Objective
 
 - **Your child:** "I can make my own pattern, say the part that repeats, and show the same pattern a new way."

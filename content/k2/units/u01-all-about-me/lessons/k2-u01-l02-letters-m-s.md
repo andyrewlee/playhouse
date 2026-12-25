@@ -4,6 +4,8 @@
 
 Today your child adds little m and little s to the big letters they know, and learns their sounds: M says /m/ (hum "mmm") and S says /s/ (hiss "sss"). A mystery bag of real things from your house does most of the teaching.
 
+**The one thing:** a clean mmm and a clean sss, never "muh" or "suh". If your child says the letter's name, say "Yes, S! And S says sss."
+
 ## Objective
 
 - **Your child:** "I can name M and S, say their sounds, and find pictures that start with them."
@@ -20,7 +22,7 @@ In Kindergarten, the Common Core asks children to name all upper- and lowercase 
 - `alphabet-chart` hung at your child's eye level.
 - A hand mirror (or your phone's selfie camera).
 - A paper bag with 4 to 6 real things: for m, a mitten, a mug or a marker; for s, a sock, a bar of soap or a salt shaker. (Skip words that start with two blended sounds, like "spoon" or "star," for now.)
-- Day 2: playdough, or a baking tray with a thin layer of salt, sugar or sand.
+- Day 2: playdough, or a baking tray with a thin layer of salt, sugar or sand (sugar if your child still tastes everything).
 
 ## Before you start (2 minutes)
 

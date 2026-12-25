@@ -4,6 +4,8 @@
 
 Two counting jobs today. First, your child counts out loud past 20, all the way to 30, noticing that the twenties sound just like one, two, three with "twenty" in front. Second, "Give me some": you ask for a number ("Give Bear 5 crackers"), and your child counts out exactly that many from a bigger pile, and stops.
 
+**The one thing:** stopping is the hard part, not counting. If your child sails past 5, hold up 5 fingers and fold one down for each cracker.
+
 ## Objective
 
 - **Your child:** "I can count to 30. I can give you 5 and stop."

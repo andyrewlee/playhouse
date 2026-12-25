@@ -4,6 +4,8 @@
 
 Your child pours out a mystery bag of cars, bears and balls, guesses which there are most of, then sorts them into three groups, counts each group and builds a real picture graph on the graph mat, one picture per box, starting at the bottom. The graph settles the guess: "The balls are the tallest, so there are the most balls." On Day 2 your child asks the family a question and graphs the answers.
 
+**The one thing:** count the boxes, not how big the things are. A skipped box, or two pictures in one box, makes the graph wrong.
+
 ## Objective
 
 - **Your child:** "I can sort things into groups, count each group, and make a graph that shows which group has the most."

@@ -4,6 +4,8 @@
 
 Two new letters. K says /k/ (kite, key) and J says /j/ (jar, jet). K makes the same sound as C, which your child already knows, so today you tell them simply: "Two letters can make the same sound."
 
+**The one thing:** a child who says "Cat starts with C!" is right. Say "And C's sound is /k/, the same as K's." Keep the sounds short, not "kuh" or "juh".
+
 ## Objective
 
 - **Your child:** "I can say K says /k/ and J says /j/. K and C can say the same sound."

@@ -4,6 +4,8 @@
 
 Your child learns to catch the very first sound of a spoken word: "mmmouse" starts with /m/. A grumpy toy zoo gate opens only when someone says an animal's first sound, and your child ends up as the zookeeper. This is listening work, so eyes stay on pictures and toys, not on print.
 
+**The one thing:** you want the sound, not the letter's name: mmm, not "em". Stretch only the start of the word, stop, and ask "What came out first?"
+
 ## Objective
 
 - **Your child:** "I can say the first sound I hear in a word."
@@ -77,7 +79,7 @@ Kindergarten asks children to hear and say the separate sounds in short words, s
 
 **Sound Hop.** Same skill, a new body and a new setting.
 
-1. Lay letter cards m, s, t and p on the floor a big step apart, like lily pads.
+1. Lay letter cards m, s, t and p on the floor a big step apart, like lily pads. Hop beside a card, not on it, because cards slide.
 2. **Say:** "I'm going to say an animal. Listen for the first sound and hop to the letter that makes it."
 3. Call animals with no pictures this time (harder, because your child holds the word in mind): monkey, seal, turtle, penguin, mouse, sun, tiger, pig. Stretch or bounce the start the first time through.
 4. When your child lands, **Say:** "What sound?" **Listen for:** the sound alone, not the letter name.

@@ -40,12 +40,12 @@ Small cut pieces (cards, counters, beans, buttons) are choking hazards for child
 **Skill:** k2-u01-l02, k2-u01-l03 (names and sounds of m, s, a, t)
 **Standards:** RF.K.1.d, RF.K.3.a, RF.K.3.b, RF.K.2.d
 **Time:** 5 to 8 minutes
-**You need:** `letter-cards` M, m, S, s, A, a, T, t; tape (optional)
+**You need:** `letter-cards` M, m, S, s, A, a, T, t
 **How to play:**
-1. Spread the cards on the floor like stepping stones, about one big step apart. Tape them down on a slippery floor.
+1. Spread the cards on the floor like stepping stones, about one big step apart. Hop beside a card, not on it, because cards slide.
 2. Take turns being the caller and the hopper. The caller gives a name or a sound: "Hop to the letter that says sss!" "Hop to big A." "Hop to the letter apple starts with."
-3. If the hopper lands on a right letter, they pick that stone up and keep it. Some calls have two right answers ("the letter that says /t/" is T or t), so the hopper chooses which one to take.
-4. When you hop, land on the wrong stone now and then. The caller sends you back: "No, that's mmm! Try again."
+3. If the hopper lands by a right letter, they pick that stone up and keep it. Some calls have two right answers ("the letter that says /t/" is T or t), so the hopper chooses which one to take.
+4. When you hop, land by the wrong stone now and then. The caller sends you back: "No, that's mmm! Try again."
 5. When the last stone is picked up, count your stones. The player holding more gets to set out the stones for the next game.
 **Make it easier:** Use only 2 letters (m and s), big and little.
 **Make it harder:** Call a word instead of a sound: "Hop to the first sound in tiger." Or call two in a row: "Hop to /m/, then to /a/."
@@ -56,7 +56,7 @@ Small cut pieces (cards, counters, beans, buttons) are choking hazards for child
 **Skill:** k2-u01-l02, k2-u01-l03, k2-u01-l04 (making letters and the first letter of their name)
 **Standards:** L.K.1.a, RF.K.1.d, RF.K.3.a, PK.MOTOR
 **Time:** 8 to 10 minutes
-**You need:** playdough, or a baking tray with a thin layer of salt, sugar or sand; `letter-cards` m, s, a, t; the `name-card`
+**You need:** playdough, or a baking tray with a thin layer of salt, sugar or sand (sugar if your child still tastes everything); `letter-cards` m, s, a, t; the `name-card`
 **How to play:**
 1. **Say:** "Let's make letters with our hands!"
 2. Show the s card. Roll a long playdough snake together and bend it into an s. **Say:** "S, sss, like a snake!"

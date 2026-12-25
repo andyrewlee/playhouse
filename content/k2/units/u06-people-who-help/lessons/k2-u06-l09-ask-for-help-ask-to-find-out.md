@@ -4,6 +4,8 @@
 
 Two kinds of asking: **for help** ("Can you help me open this, please?") and **to find out** ("Where does the mail go?"). Your child interviews a family helper with a pretend microphone, then plays **Who is talking?**: you read story lines in different voices, and they name the speaker.
 
+**The one thing:** name the feeling, then give the words: "You're frustrated. You can say, Help me, please." Help as soon as the words come.
+
 ## Objective
 
 - **Your child:** "I can ask a question to get help or to find out something, I can answer a question, and I can tell who is talking."

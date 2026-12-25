@@ -4,6 +4,8 @@
 
 Your child meets three new flat shapes: the hexagon (6 sides, 6 corners), the oval (a stretched circle, no corners) and the rhombus (4 sides that are all the same length, like a pushed-over square). Then you go on a shape hunt and say where you found each one: "an oval mirror above the sink."
 
+**The one thing:** put a sticker on the first side and count from there. Turning a shape doesn't change it, and "diamond" is fine for a rhombus.
+
 ## Objective
 
 - **Your child:** "I can find hexagons, ovals and rhombuses, and tell how I know."

@@ -4,6 +4,8 @@
 
 A word in our bug-and-fish poem is hiding under a sticky note, and your child guesses it from the rhyme. Then you say the poem with actions, stop for your child to finish each rhyme, and discover that a sentence is made of separate words by pushing one counter per word ("I / see / a / fish" is 4).
 
+**The one thing:** one push for each word, not for each clap. Say small words like "a" and "the" with a tiny pause, or they melt into the next word.
+
 ## Objective
 
 - **Your child:** "I can say a poem with actions, finish a rhyme, and count the words in a short sentence."

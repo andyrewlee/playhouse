@@ -15,7 +15,7 @@ Use this in week 20 (and any time during the unit). It is **not a test**. Each i
 
 ### k2-u05-c01: Sound Slide (blending onset and rime)
 **Lessons:** k2-u05-l01. **Builds toward:** RF.K.2c.
-**Game:** Puddle hop. Put 3 picture cards on the floor (round 1: sun, bug, map; round 2: hat, hen, dog). Name each picture first.
+**Game:** Puddle hop. Put 3 picture cards on the floor (round 1: sun, bug, map; round 2: hat, hen, dog). Name each picture first. Your child hops beside a card, not on it, because cards slide.
 **Say:** "Listen and hop to the picture. /m/ ... /ap/." Then: "/b/ ... /ug/," "/s/ ... /un/," "/h/ ... /en/," "/d/ ... /og/."
 - **Got it:** blends and hops to the right picture for 4 of 5 words, including hen (when hat is also there). **Next:** play "Weather Word Slide" with no pictures, and keep the rime while changing the first sound (cat, hat, bat).
 - **Almost:** right when the 3 pictures start with different sounds, but picks hat for hen. **Next:** play with 2 pictures; stress the end of the word ("/h/ ... /EN/"); check again in a week.

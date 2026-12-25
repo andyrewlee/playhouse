@@ -4,6 +4,8 @@
 
 Computers use **if-then rules** to decide what to do: if you press this button, then the door opens. Your child already lives by rules like that: if it rains, then we take an umbrella. Today you start by sorting with a secret rule for your child to crack, then play a clap-and-stomp rule game, sort fruit and toys by a rule and count each group, and catch Teddy's silly rule.
 
+**The one thing:** freeze your hands in the air before each clap. Waiting for the "if" is the hard part, so sometimes do nothing at all.
+
 ## Objective
 
 - **Your child:** "I can follow and make if-then rules: if it rains, then I take an umbrella."

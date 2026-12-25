@@ -4,6 +4,8 @@
 
 In a picture book, the words and the pictures tell the same thing. Your child listens to a short story about Pip's cat, Nan, who keeps hiding, and finds the picture that shows each sentence. Then your child does it the other way: looks at a picture and tells what the words could say. On Day 2, your child makes a tiny book where the pictures match the words.
 
+**The one thing:** Nan is in both pictures, so listen for the place: "ON the bed. Which one has Nan on the bed?"
+
 ## Objective
 
 - **Your child:** "I can find the picture that shows what the words say, and tell the words that go with a picture."

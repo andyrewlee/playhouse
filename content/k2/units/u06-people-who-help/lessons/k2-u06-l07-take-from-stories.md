@@ -4,6 +4,8 @@
 
 The other half of story math. "At the start, the chef had 5 muffins. **And then** 2 were eaten. **How many now?**" Your child acts it out, really moving the 2 muffins away into a "gone" cup, and counts what is left. Stories start with 5 or fewer. Sometimes the answer is zero!
 
+**The one thing:** ask "Will there be more or fewer?" before anything moves, and keep the "gone" cup out of sight when you ask how many are left.
+
 ## Objective
 
 - **Your child:** "I can act out a story when some go away. I can tell how many now."

@@ -25,9 +25,9 @@ Hands-on games for Day 3 of each lesson, the week 4 review days, and any time. E
 
 **Skill:** onset-rime blending (k2-u05-l01); first sounds review (k2-u03-l01)
 **Time:** 5 to 10 minutes
-**You need:** 4 paper "puddles" (blue paper circles) or chalk circles outside, picture cards
+**You need:** 4 paper "puddles" (blue paper circles, taped down so they don't slide) or chalk circles outside, picture cards
 **How to play:**
-1. Put a picture card in each puddle: sun, hat, bug, map.
+1. Put a picture card beside each puddle: sun, hat, bug, map.
 2. **Say:** "Rain, rain! Listen and jump in the right puddle. /h/ ... /at/."
 3. Your child blends, says "hat!", and jumps into the hat puddle with a big splash sound.
 4. Change the cards every 4 jumps. Include two that start the same (hat and hen) so your child listens to the end of the word.
@@ -98,7 +98,7 @@ Hands-on games for Day 3 of each lesson, the week 4 review days, and any time. E
 **Skill:** writing my name with an uppercase first letter (k2-u05-l04); forming b u k j (k2-u05-l02, k2-u05-l03)
 **Standards:** L.K.1.a, RF.K.1.d
 **Time:** 5 to 8 minutes
-**You need:** a baking tray with a thin layer of salt, sugar or shaving cream ("snow"), the name card, a paintbrush or cotton swab (optional)
+**You need:** a baking tray with a thin layer of salt, sugar or shaving cream ("snow"; use sugar if your child still tastes everything), the name card, a paintbrush or cotton swab (optional)
 **How to play:**
 1. **Say:** "It snowed on the tray! Let's write in the snow."
 2. Put the name card at the top of the tray. Your child writes their name in the snow with one finger, saying each letter: "Big ___, little ___..."

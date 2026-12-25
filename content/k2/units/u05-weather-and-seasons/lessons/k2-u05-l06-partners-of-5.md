@@ -4,6 +4,8 @@
 
 Five can be split into two parts in different ways: 4 and 1, 3 and 2, 5 and 0. Your child shakes 5 two-color counters in a cup, spills them, and says the "partners": "3 red and 2 yellow make 5." The total is always 5, however the counters land.
 
+**The one thing:** say both parts and the total every time: "3 and 2 make 5." If your child thinks the total changed, slide all of them together and count.
+
 ## Objective
 
 - **Your child:** "I can make 5 in different ways. 3 and 2 make 5. 4 and 1 make 5."

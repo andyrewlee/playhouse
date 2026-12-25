@@ -4,6 +4,8 @@
 
 A pattern is something that repeats the same way again and again. An AB pattern has two things that take turns: red, blue, red, blue; spoon, fork, spoon, fork; clap, pat, clap, pat. Your child reads a pattern out loud, copies it, says what comes next, fixes a mistake, and makes a pattern of their own.
 
+**The one thing:** when your child is stuck, chant the row from the start with a beat and stop at the gap. What comes next is easier to hear than to see.
+
 ## Objective
 
 - **Your child:** "I can keep a pattern going, and I can make my own."

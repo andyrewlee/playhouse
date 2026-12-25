@@ -4,6 +4,8 @@
 
 Two new letters: "N says /n/" (a hum through the nose) and "C says /k/" (a quick click at the back of the throat, like in "cat" and "cookie"). The big idea for C: its name is "see," but its sound is /k/.
 
+**The one thing:** when your child says "sss" for C, hold up the cookie: "Its name is see. Its sound is the cookie sound, /k/."
+
 ## Objective
 
 - **Your child:** "I can name N and C and say their sounds."
@@ -81,7 +83,7 @@ The Kindergarten standards ask children to name all the letters (RF.K.1d) and gi
 
 ## Day 2: practice in a new format
 
-**Sound jump.** Write a big N on one sheet and a big C on the other. Lay them on the floor a big step apart.
+**Sound jump.** Write a big N on one sheet and a big C on the other. Tape them to the floor a big step apart, because loose paper slides.
 1. **Say:** "Listen to the first sound, then jump on its letter. Nest!" Your child says "/nnn/" and jumps onto N.
 2. Words: nest, cat, nine, cup, nose, car, noodle, cake, nut, cow.
 3. After 6 jumps, add a third sheet with P: pig, can, pizza, nap.

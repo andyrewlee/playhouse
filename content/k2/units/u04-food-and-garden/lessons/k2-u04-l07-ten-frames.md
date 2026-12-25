@@ -4,6 +4,8 @@
 
 You open an egg carton for two seconds, snap it shut and ask "How many eggs?" Your child can't count that fast, and that is the point: today they learn to **see** numbers instead of counting every one. The carton becomes a ten frame (2 rows of 5), filled top row first, so "a full row, that's 5, and 2 more" makes **7** at a glance. You end by noticing the empty cups: "8 eggs and 2 empty. 8 and 2 make 10."
 
+**The one thing:** counting every egg from 1 is fine. Afterward, show the fast way: touch the full row, say "5", then "6, 7."
+
 ## Objective
 
 - **Your child:** "I can show numbers to 10 on a ten frame and see them as 5 and some more."
@@ -20,7 +22,7 @@ In Kindergarten your child connects counting to amounts (K.CC.4), counts to answ
 - Scissors (adult).
 - `dot-cards` (ten-frame layout) 5 to 10, for quick looks.
 - `numeral-cards` 5 to 10.
-- Day 2: sidewalk chalk and 10 small rocks, leaves or pinecones. (Or masking tape on the floor indoors.)
+- Day 2: sidewalk chalk and 10 small rocks, leaves or pinecones (blocks if your child still tastes everything). (Or masking tape on the floor indoors.)
 
 ## Before you start (2 minutes)
 

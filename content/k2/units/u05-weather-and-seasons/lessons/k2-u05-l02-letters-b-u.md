@@ -4,6 +4,8 @@
 
 Your child meets two new letters. B says /b/, a quick lip pop, like in ball and bear. U is a vowel (a red letter) and says /u/, as in umbrella and up. Teach the name and the sound together every time.
 
+**The one thing:** B is a quick pop, not "buh", and U is the start of up, not "you". Keep saying them clean yourself instead of correcting.
+
 ## Objective
 
 - **Your child:** "I can say B says /b/ and U says /u/, and find things that start with them."
@@ -20,7 +22,7 @@ By the end of Kindergarten, children name every upper- and lowercase letter (RF.
 - A ball, a book and a button for the feel bag, and a real umbrella (or the umbrella card).
 - A small mirror so your child can see lips pop for /b/.
 - A paper bag for the "sound bag."
-- A tray with a thin layer of salt, sugar, sand or shaving cream for finger-writing.
+- A tray with a thin layer of salt, sugar, sand or shaving cream for finger-writing (sugar if your child still tastes everything).
 - `handwriting-paper` and crayons.
 
 ## Before you start (2 minutes)

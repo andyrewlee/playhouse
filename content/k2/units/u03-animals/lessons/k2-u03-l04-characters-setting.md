@@ -4,6 +4,8 @@
 
 You read "Hen's Big Hat," a short story in this lesson, and talk as you go. Your child learns **characters** (who the story is about) and **setting** (where it happens), then draws a character in a setting and tells you about it while you write the words: a first story.
 
+**The one thing:** ask one question about the drawing, "Who is this?", and write down what your child says. One word counts, and a circle can be a hen.
+
 ## Objective
 
 - **Your child:** "I can tell who is in a story and where it happens, and I can draw and tell my own story."

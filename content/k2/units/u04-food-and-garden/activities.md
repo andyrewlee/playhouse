@@ -62,7 +62,7 @@ A few reminders for every game:
 **Skill:** naming and making F, L, E and R, saying their sounds (k2-u04-l02, k2-u04-l03)
 **Standards:** L.K.1.a, RF.K.1.d, RF.K.3.a, RF.K.3.b
 **Time:** 5 to 10 minutes
-**You need:** a baking sheet or shoebox lid with a thin layer of salt, sugar or rice; `letter-cards` f, l, e, r and 2 or 3 older letters; a clean carrot stick as a garden "pencil" (optional)
+**You need:** a baking sheet or shoebox lid with a thin layer of salt, sugar or rice (sugar if your child still tastes everything); `letter-cards` f, l, e, r and 2 or 3 older letters; a clean carrot stick as a garden "pencil" (optional)
 **How to play:**
 1. Put the letter cards face down in a pile. **Say:** "This is a mystery letter game. I'll draw a letter in the salt, slowly. Shout its name and sound as soon as you know it."
 2. Take turns being the drawer. The drawer secretly looks at the top card and draws that letter in the salt one stroke at a time, slowly, with the carrot stick or a finger.

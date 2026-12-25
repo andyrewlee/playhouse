@@ -4,6 +4,8 @@
 
 Three big ideas about print: written words say exactly what someone said, the same way every time; we read left to right and top to bottom; and spaces sit between words. You write a family note in your child's words, and your child "reads" it with a pointing finger.
 
+**The one thing:** one point of the finger for each word, not for each letter or clap. "Grandma" is one word, so it gets one point.
+
 ## Objective
 
 - **Your child:** "I can show where to start reading. I can point to each word. I can find the spaces."

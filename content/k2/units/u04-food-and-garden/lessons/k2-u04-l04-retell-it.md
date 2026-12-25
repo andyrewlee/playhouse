@@ -4,6 +4,8 @@
 
 Three odd things come out of a basket (a bean, a cup, something round and orange), and your child guesses what story they could tell. Then you read our garden story, "Pip Plants a Pumpkin," and your child tells it back with three cards: **Beginning** (green, 1), **Middle** (yellow, 2) and **End** (red, 3), acting it out with the props.
 
+**The one thing:** if your child tells only the end, point to the green card and ask "How did it start?"
+
 ## Objective
 
 - **Your child:** "I can tell a story back in order: beginning, middle and end."

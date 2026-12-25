@@ -4,6 +4,8 @@
 
 Last unit your child slid two parts together ("/s/ ... /un/" makes sun). Today you play Doctor Ears and pull words apart the other way (sun becomes "/s/ ... /un/"), then listen all the way to the end of a word for its last sound (sun ends with /n/).
 
+**The one thing:** slide your hand from shoulder to wrist and tap the wrist for the last sound. Cat ends with a puff of air, not "at" and not "tuh".
+
 ## Objective
 
 - **Your child:** "I can pull a word apart into two pieces. I can hear the last sound."
@@ -76,7 +78,7 @@ Kindergarten asks children to blend and split the first sound and the rest of a 
 
 ## Day 2: practice in a new format
 
-**Firefighter Ladder (movement, about 8 minutes).** Firefighters climb ladders to help. Put 2 pillows (or 2 sheets of paper) on the floor in a line: these are the 2 rungs.
+**Firefighter Ladder (movement, about 8 minutes).** Firefighters climb ladders to help. Put 2 pillows on a rug in a line, or tape down 2 sheets of paper: these are the 2 rungs.
 1. **Say:** "Firefighter, climb the ladder! One rung for each piece of the word. Fan."
 2. Your child steps on rung 1 saying "fff", on rung 2 saying "/an/", and jumps off the end. Do 5 words: sun, map, dog, hen, cat.
 3. Now play "Jump off the end." **Say:** "Say the word as you climb, and shout the LAST sound when you jump off. Bus!" Your child climbs saying "bus" and lands shouting "/s/!" Do 5 more: moon, net, van, house, cup.

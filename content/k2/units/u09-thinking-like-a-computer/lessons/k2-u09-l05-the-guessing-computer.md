@@ -4,6 +4,8 @@
 
 Some computers can talk or write. They work by **guessing the next word**, a bit like your child does when you stop in the middle of a nursery rhyme: "Twinkle, twinkle, little..." "Star!" Today your child pulls rhyme endings out of a mystery bag, then you put on a "guessing computer" mask and make guesses, some of them wrong. Your child learns that talking computers guess, they can be wrong, and we check with a grown-up.
 
+**The one thing:** open the book and check every time, even when the guess rhymes. "Car" rhymes with star, but it isn't the word in the song.
+
 ## Objective
 
 - **Your child:** "I can guess the next word in a rhyme, and I know a talking computer guesses too and can be wrong, so we check with a grown-up."

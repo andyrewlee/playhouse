@@ -4,6 +4,8 @@
 
 In Unit 1 your child learned to hear whether two words rhyme. Now your child makes a rhyme: you say "cat," your child says "hat" or "mat" or even "zat." Silly words count, because the goal is hearing and changing sounds, not knowing a real word.
 
+**The one thing:** the end stays and the start changes. If your child is stuck, give the first sound ("mmm...") and let them finish the word.
+
 ## Objective
 
 - **Your child:** "I can say a word that rhymes with your word."

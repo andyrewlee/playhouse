@@ -4,6 +4,8 @@
 
 Your child puts letters to the sounds they have learned to hear. A toy called Sam has lost its name tag, and with only four letter tiles on the table (m, s, a, t) you build tiny real words together, at, am, sat, mat and finally Sam, then "read" each one by touching each tile and pushing the sounds together. You model everything first, so your child cannot fail. This is a first peek at reading and spelling; Kindergarten is where it is taught.
 
+**The one thing:** touch each tile and say its sound, not its name. Then slide your finger under them faster each time: "sss-aaa-t, sssaat, sat!"
+
 ## Objective
 
 - **Your child:** "I can build a word with letter tiles: one letter for each sound."

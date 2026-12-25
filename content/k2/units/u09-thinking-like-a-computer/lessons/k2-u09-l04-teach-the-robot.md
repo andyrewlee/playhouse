@@ -4,6 +4,8 @@
 
 Some computers learn by looking at examples, a bit like a game of "guess my group." Today you play a robot that knows nothing at all. Your child teaches you by putting examples into two baskets, fruit and toys. Then you guess where new things go, and a red ball fools you, because a robot only knows what it was shown. Your child checks every guess, fixes the wrong one and counts each basket.
 
+**The one thing:** hold up each guess before it goes in the basket, and wait for your child to put you right. The robot isn't silly, it's just wrong.
+
 ## Objective
 
 - **Your child:** "I can teach a robot by showing it examples, and check its guesses because it can be wrong."

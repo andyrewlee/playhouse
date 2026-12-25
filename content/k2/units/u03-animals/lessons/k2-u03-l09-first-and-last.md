@@ -4,6 +4,8 @@
 
 Your child learns two order words: **first** (at the front, or what happens at the start) and **last** (at the very end). It opens with a guess: which animal will reach the barn first? Then a sock, shoe and hat line up for getting dressed, and the parade turns around, so the first animal becomes the last.
 
+**The one thing:** give the line somewhere to go, like the barn or the door. First is whoever is closest to it, not whoever is on the left.
+
 ## Objective
 
 - **Your child:** "I can tell who is first and who is last in a line or in the order things happen."

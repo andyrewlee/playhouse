@@ -4,6 +4,8 @@
 
 Two counting jobs in one lesson. First, a stomp-and-clap counting song that takes your child past 10 all the way to 20 (the teen numbers are the new, tricky part). Second, careful counting of real things: touch each one, move it, say one number for it, up to 10. Counting Bear, a puppet who counts badly, gives your child mistakes to catch.
 
+**The one thing:** one touch, one move, one number. Use two plates, so the counted things never mix with the ones still waiting.
+
 ## Objective
 
 - **Your child:** "I can say the numbers to 20. I can touch and count up to 10 things, one number for each thing."

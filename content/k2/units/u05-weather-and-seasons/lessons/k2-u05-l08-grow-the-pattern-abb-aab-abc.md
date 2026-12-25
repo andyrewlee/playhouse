@@ -4,6 +4,8 @@
 
 Your child already knows AB patterns (red, blue, red, blue). Now the patterns grow: ABB (sun, cloud, cloud), AAB (clap, clap, stomp) and ABC (red, blue, yellow). The big idea is "the part that repeats": find it, and you can keep any pattern going.
 
+**The one thing:** read the row out loud from the start and lean on the double: "red, BLUE, BLUE." Pointing to the part that repeats counts as knowing it.
+
 ## Objective
 
 - **Your child:** "I can keep a pattern going and show the part that repeats."

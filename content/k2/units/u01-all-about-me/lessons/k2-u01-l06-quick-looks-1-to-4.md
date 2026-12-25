@@ -4,6 +4,8 @@
 
 You flash a dot card for about 2 seconds, hide it, and your child says how many dots: 1, 2, 3 or 4. No counting, just seeing. Then you talk about how they saw it ("I saw 2 and 2"). Quick looks become a 1-minute daily routine from today on.
 
+**The one thing:** if your child counts the dots one by one, make the flash shorter. Counting to check afterward is fine.
+
 ## Objective
 
 - **Your child:** "I can see how many dots in a quick look, without counting."

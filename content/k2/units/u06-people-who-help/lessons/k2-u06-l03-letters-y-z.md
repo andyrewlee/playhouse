@@ -4,6 +4,8 @@
 
 Two more new letters. Y at the start of a word says /y/, as in yarn and yo-yo (smile and glide). Z says zzz, the buzz of a busy bee, as in zebra and zip. Your child sorts pictures into a Y bag and a Z bag and sends any other picture "back to the post office."
 
+**The one thing:** "why" is only the letter's name; the sound is the start of yes. For Z, put a hand on your throat: Z buzzes, S hisses.
+
 ## Objective
 
 - **Your child:** "I can name Y and Z. Y says /y/. Z says zzz. I can find them."
@@ -87,7 +89,7 @@ Kindergarten asks children to name all upper- and lowercase letters (RF.K.1d) an
 **Yes or Buzz, then the Zig-Zag Road (about 8 minutes).**
 1. **Yes or Buzz:** **Say:** "I'll say a word. If it starts with /y/, nod and say YES! If it starts with zzz, buzz around like a bee. If it's neither, freeze!"
    Words to say: yellow, zoo, yummy, zip, sun, yawn, zero, van, yes, zigzag, zebra, map. This also practices stopping and switching, a self-control skill [Diamond & Lee 2011].
-2. **Zig-Zag Road:** Make a zig-zag line on the floor with tape or chalk, with a letter card at each corner (y, z, w, v and two review letters). Your child walks the zig-zag. At each corner, your child says the letter's name and sound.
+2. **Zig-Zag Road:** Make a zig-zag line on the floor with tape or chalk, with a letter card beside each corner, not underfoot (y, z, w, v and two review letters). Your child walks the zig-zag. At each corner, your child says the letter's name and sound.
 3. Finish with Z and Y written big in the air, then on paper.
 In the app, your child sorts pictures into a Y bag and a Z bag and traces a zig-zag Z, like the Day 1 mail sort. On Day 3, play "Mail Carrier Letter Delivery" (with y and z added) or "Buzz or Quiet?" from the unit's Activities.
 

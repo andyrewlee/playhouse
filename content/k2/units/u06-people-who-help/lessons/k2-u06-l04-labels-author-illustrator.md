@@ -4,6 +4,8 @@
 
 Your child learns two jobs: the **author** writes the words and the **illustrator** draws the pictures. Then your child does both jobs: draws a helper and writes a **label**, the first-sound letter of the word (a van gets a v). Spelling by sound is exactly right at this age, so every sound-letter try is a success.
 
+**The one thing:** don't call a letter wrong. Say the word slowly together and find its first sound on the chart.
+
 ## Objective
 
 - **Your child:** "I can draw a picture and write a label with the first sound I hear. The author writes the words. The illustrator draws the pictures."

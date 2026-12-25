@@ -4,6 +4,8 @@
 
 Your child learns the first big idea of computer science: **a plan is a list of steps, done one at a time, in order.** Robots and computers do exactly the steps they are given and nothing else. You play a robot who freezes when told "make a sandwich" until your child gives you real steps, then your child steers a hungry toy rabbit across a floor grid, one hop per word.
 
+**The one thing:** do exactly what your child says and nothing more. If they give you the whole job, freeze: "Beep! One step, please."
+
 ## Objective
 
 - **Your child:** "I can give and follow steps one at a time, in order, to get somewhere or make something."

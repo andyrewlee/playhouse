@@ -4,6 +4,8 @@
 
 A numeral is the written sign for a number, the way a letter is the written sign for a sound. Your child learns to read 0, 1, 2, 3, 4 and 5, to match each one with that many things, and that 0 means none at all (an empty plate).
 
+**The one thing:** reading 4 and counting out 4 are two separate jobs. After your child reads the card, count the things in together, and stop: "1, 2, 3, 4. Stop."
+
 ## Objective
 
 - **Your child:** "I can read the numbers 0 to 5 and show that many."

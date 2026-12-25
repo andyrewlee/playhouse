@@ -4,6 +4,8 @@
 
 A paper ladybug has lost her spots, and she only remembers what they looked like in one quick glance. Your child learns to "read" dice dots the way game players do: at a glance. You flash a dot card for 2 seconds, your child says how many, and you talk about *how* they saw it: "4 is a square," "6 is two lines of 3." Then your child rolls a die and gives the ladybug her spots.
 
+**The one thing:** after your child counts, name the picture the dots make: "6 is two lines of 3." If the guesses are wild, slow the flash down.
+
 ## Objective
 
 - **Your child:** "I can look at dice dots and know how many fast, up to 6."

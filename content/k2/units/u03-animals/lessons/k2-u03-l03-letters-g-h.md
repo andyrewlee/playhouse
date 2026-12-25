@@ -4,6 +4,8 @@
 
 Two new letters: **G** says /g/ as in *goat* (a quick gulp from the back of the throat) and **H** says /h/ as in *hen* (just a breath). Neither letter's name gives away its sound, so these two take a little longer. A mystery letter appears in mirror fog, your child waits tables at the goat's and hen's dinner, and then writes both letters in salt and fog.
 
+**The one thing:** when your child says "jee" or "aitch", say "That's its name," and then give the sound. H is only air on your hand, not "huh".
+
 ## Objective
 
 - **Your child:** "I can name G and H and say their sounds, /g/ like goat and /h/ like hen."

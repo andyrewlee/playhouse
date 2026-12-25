@@ -4,7 +4,7 @@
 
 1. Read the first lesson once. It takes about 5 minutes.
 2. Print the cards the unit page lists and cut them out. **No printer?** Many libraries will print pages for you. Or draw the cards in pencil on scraps of paper: stick drawings are fine, and real things are even better. Never make all 52 letter cards at once. Unit 1 needs eight (M m S s A a T t), and Units 2 to 6 add eight each, the ones in that unit's lesson titles. A number path is a strip of paper with a box for each number, and a spinner is two slips of paper, 1 and 2, pulled from a cup.
-3. Put these in a box: crayons, paper, tape, a stuffed animal, about 20 things to count (blocks, toy cars, big pasta, or buttons if your child no longer puts things in their mouth), two bowls, and playdough or a tray with a little salt.
+3. Put these in a box: crayons, paper, tape, a stuffed animal, about 20 things to count (blocks, toy cars, big pasta, or buttons if your child no longer puts things in their mouth), two bowls, and playdough or a tray with a little salt (sugar if your child still tastes everything).
 4. Borrow one or two of the unit's books from the library. Any book on the same topic will do.
 
 ## About Pre-K 4
@@ -55,7 +55,7 @@ Hungry, tired or poorly children don't learn letters, so read them a story and s
 
 ## Food and small things
 
-Many games count small things, such as beans, buttons and pennies. If your child still puts things in their mouth, use blocks, toy cars or socks instead: the counting is the same. Stay beside them, and put small things away after, out of reach of children under 3. Dried beans, salt trays and playdough are for hands, not for tasting. Raw kidney beans can make a child sick. For snacks, cut grapes the long way into quarters, and leave out whole nuts and popcorn until age 5, because they can choke a young child.
+Many games count small things, such as beans, buttons and pennies. If your child still puts things in their mouth, use blocks, toy cars or socks instead: the counting is the same. Stay beside them, and put small things away after, out of reach of children under 3. Dried beans, salt trays and playdough are for hands, not for tasting. For a child who still tastes everything, put sugar in the drawing tray, not salt or shaving cream: mouthfuls of salt can make a small child sick. Some garden leaves are poisonous, so those are for looking at. Raw kidney beans can make a child sick. For snacks, cut grapes the long way into quarters, and leave out whole nuts and popcorn until age 5, because they can choke a young child.
 
 ## If something worries you
 
