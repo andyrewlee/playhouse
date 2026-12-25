@@ -140,7 +140,7 @@ Reread the last verse and ask your child which word keeps coming back. "Splashin
 
 ### Puddle Poem Parade (8 min)
 
-**You need:** 8 sheets of scrap paper laid in a path across the floor as puddles, a pillow at the end for home
+**You need:** 8 sheets of scrap paper taped in a path across the floor as puddles (loose paper slides underfoot), a pillow at the end for home
 
 Two players take turns. On your turn, the other player says any word, and you say a word that rhymes with it to hop one puddle. Silly words count (stop, bop, zop). Or go for a double: two rhyming words hop two puddles, but get stuck on the second and you don't move. First one home wins and leads a stomping march through the first verse of Puddle Day.
 

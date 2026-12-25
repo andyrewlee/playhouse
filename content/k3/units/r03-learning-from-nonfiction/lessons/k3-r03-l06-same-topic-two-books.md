@@ -135,9 +135,9 @@ Your child draws three frog facts, one per box, and you write their words. Besid
 
 ### Pond Crossing (10 min)
 
-**You need:** 6 paper plates or pillows in a row across the floor as lily pads, three sheets of paper marked 1, 2 and Both, a toy frog or a sock for each player, two "say it again" tokens (buttons) for each player
+**You need:** 6 paper plates or pillows in a row across the floor as lily pads, tape, three sheets of paper marked 1, 2 and Both, a toy frog or a sock for each player, two "say it again" tokens (buttons) for each player
 
-Two or more players; the grown-up can play too. Spread the three sheets beside the pond. The grown-up says a frog fact from either book ("A frog drinks through its skin"). On your turn, hop to the sheet you think is right. Right? Move your frog one lily pad across. Before you hop, you may spend a token to hear the fact again or ask what a word means. First frog across the pond wins; if it's a tie, the player with more tokens left wins. The choice: use a token now, or save it.
+Two or more players; the grown-up can play too. Tape the three sheets to the floor beside the pond so they can't slide. The grown-up says a frog fact from either book ("A frog drinks through its skin"). On your turn, hop to the sheet you think is right. Right? Move your frog one lily pad across. Before you hop, you may spend a token to hear the fact again or ask what a word means. First frog across the pond wins; if it's a tie, the player with more tokens left wins. The choice: use a token now, or save it.
 
 ### Say that again, please (5 min)
 

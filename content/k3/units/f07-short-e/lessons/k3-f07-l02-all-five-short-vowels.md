@@ -152,9 +152,9 @@ Write the loop together: "For each vowel, a, e, i, o, u: put it in the middle, r
 
 ### Vowel Hop (6 min)
 
-**You need:** 5 sheets of paper with a, e, i, o, u written large, about 15 word cards with all five vowels (bag, map, bed, pen, big, pin, mop, hot, bug, cup and more), a scorecard for each player with a e i o u written across it
+**You need:** 5 sheets of paper with a, e, i, o, u written large, about 15 word cards with all five vowels (bag, map, bed, pen, big, pin, mop, hot, bug, cup and more), tape, a scorecard for each player with a e i o u written across it
 
-Two players. Spread the vowel sheets on the floor and stack the cards face down. On your turn, flip two cards and read both aloud. Choose one, hop onto the vowel you hear in its middle and say the sound. If you're right, tick that vowel on your scorecard. A vowel you already ticked does you no good, so pick the card you need. The first to tick all five vowels wins.
+Two players. Tape the vowel sheets to the floor so they can't slide, and stack the cards face down. On your turn, flip two cards and read both aloud. Choose one, hop onto the vowel you hear in its middle and say the sound. If you're right, tick that vowel on your scorecard. A vowel you already ticked does you no good, so pick the card you need. The first to tick all five vowels wins.
 
 ### Five Vowel Snack (3 min)
 
