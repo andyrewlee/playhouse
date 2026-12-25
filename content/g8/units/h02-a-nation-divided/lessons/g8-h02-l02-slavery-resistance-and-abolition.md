@@ -14,7 +14,7 @@ Imagine reading about a family argument in the diary of only one person in it. T
 
 A source can also tell you something its writer never meant to. An advertisement for a runaway is trying to catch a person. In doing it, it admits that she could speak well, sew beautifully and plan an escape.
 
-Today's story has a threat of sexual abuse in it. The lesson says only that Harriet Jacobs's enslaver "wouldn't leave her alone" and that she was in danger from him. Decide beforehand how much more you want to say.
+Today's story has a threat of sexual abuse in it. The lesson says only that Harriet Jacobs's enslaver "wouldn't leave her alone" and that she was in danger from him. If your child asks what he wanted, you can say, "He wanted to force her into sex, and the law gave her no way to refuse. She did everything she could to stop him." Then let them ask or not ask.
 
 **What many adults get wrong:** that the Underground Railroad was mostly kind white families with secret cellars. The people who took the greatest risk were the ones running. Free Black communities ran much of the network, and most people who escaped did it with their own planning first.
 
@@ -129,7 +129,7 @@ Historians depend on the sources that survive, and survival is not accidental. E
 
 ### Step 3. Sort: ways to change a country (11 min)
 
-**Do:** On six cards write *run away and help others escape, publish a true story, send petitions to Congress, speak to crowds, go to court, rise up in arms*. For each, say what it risked. Then write beside each one something people do today that works in the same way.
+**Do:** On six cards write *run away and help others escape, publish a true story, send petitions to Congress, speak to crowds, go to court, rise up in arms*. For each, say what it risked. Then, beside at least four of them, write something people do today that works in the same way.
 
 **Say:** "From 1836 to 1844 the House of Representatives set aside petitions against slavery without discussing them. What does that tell you about whether petitions worry people in power?"
 
