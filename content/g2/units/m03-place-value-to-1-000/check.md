@@ -14,18 +14,18 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 
 ## The check
 
-1. **Digits and places (2.NBT.A.1.a).** Write 352. "What does each digit mean? Show me 352 with the pieces." **Answer:** 3 hundreds, 5 tens, 2 ones; 3 hundred squares, 5 tens strips, 2 ones squares
-2. **Count across a hundred (2.NBT.A.2).** "Start at 396 and count to 405." **Answer:** 396, 397, 398, 399, 400, 401, 402, 403, 404, 405
+1. **Digits and places (2.NBT.A.1.a).** Write 286. "What does each digit mean? Show me 286 with the pieces." **Answer:** 2 hundreds, 8 tens, 6 ones; 2 hundred squares, 8 tens strips, 6 ones squares
+2. **Count across a hundred (2.NBT.A.2).** "Start at 697 and count to 706." **Answer:** 697, 698, 699, 700, 701, 702, 703, 704, 705, 706
 3. **Hundreds number (2.NBT.A.1.b).** Show 6 hundred squares. "What number is this? Say it as hundreds, tens and ones." **Answer:** 600; 6 hundreds, 0 tens, 0 ones
-4. **Compare by tens (2.NBT.A.4).** Write 618 ___ 681. "Which sign goes in the blank? Read it and tell me how you know." **Answer:** <, because the hundreds match and 1 ten is less than 8 tens
-5. **Write from the name (2.NBT.A.3).** "Write the number six hundred eight." **Answer:** 608
+4. **Compare by tens (2.NBT.A.4).** Write 536 ___ 563. "Which sign goes in the blank? Read it and tell me how you know." **Answer:** <, because the hundreds match and 3 tens is less than 6 tens
+5. **Write from the name (2.NBT.A.3).** "Write the number nine hundred three." **Answer:** 903
 6. **Ten tens make a hundred (2.NBT.A.1.a).** Give 10 bundles of ten sticks. "How many tens? Band them into one bundle. What is it called, and how many sticks are in it?" **Answer:** 10 tens; a hundred; 100 sticks
-7. **Skip-count (2.NBT.A.2).** "Count by 5s from 235 to 260. Then count by 100s from 140 to 740." **Answer:** 235, 240, 245, 250, 255, 260; 140, 240, 340, 440, 540, 640, 740
-8. **Expanded form (2.NBT.A.3).** Write 538. "Write it in expanded form." Then write 400 + 9: "What number is this?" **Answer:** 500 + 30 + 8; 409
-9. **Hundreds and zeros (2.NBT.A.1.b).** "Write the number for 9 hundreds. What does the 9 mean, and why are there two zeros?" **Answer:** 900; 9 hundreds, and 0 tens and 0 ones
-10. **Compare by hundreds, and equal (2.NBT.A.4).** Write 709 ___ 690 and 452 ___ 452. "Fill in the signs and read each one." **Answer:** 709 > 690 and 452 = 452
-11. **Mixed: number names and comparing (2.NBT.A.3, 2.NBT.A.4).** "Write seven hundred twenty as a numeral." Write 702 next to it. "Which sign goes between them? Read it to me." **Answer:** 720; 720 > 702
-12. **Mixed: hundreds and counting on by tens (2.NBT.A.1.b, 2.NBT.A.2).** Show 5 hundred squares. "What number is this?" Add 4 tens strips one at a time while your child counts on. "What number is it now?" **Answer:** 500, then 510, 520, 530, 540
+7. **Skip-count (2.NBT.A.2).** "Count by 5s from 485 to 510. Then count by 100s from 120 to 720." **Answer:** 485, 490, 495, 500, 505, 510; 120, 220, 320, 420, 520, 620, 720
+8. **Expanded form (2.NBT.A.3).** Write 746. "Write it in expanded form." Then write 200 + 6: "What number is this?" **Answer:** 700 + 40 + 6; 206
+9. **Hundreds and zeros (2.NBT.A.1.b).** "Write the number for 8 hundreds. What does the 8 mean, and why are there two zeros?" **Answer:** 800; 8 hundreds, and 0 tens and 0 ones
+10. **Compare by hundreds, and equal (2.NBT.A.4).** Write 812 ___ 794 and 367 ___ 367. "Fill in the signs and read each one." **Answer:** 812 > 794 and 367 = 367
+11. **Mixed: number names and comparing (2.NBT.A.3, 2.NBT.A.4).** "Write eight hundred sixty as a numeral." Write 806 next to it. "Which sign goes between them? Read it to me." **Answer:** 860; 860 > 806
+12. **Mixed: hundreds and counting on by tens (2.NBT.A.1.b, 2.NBT.A.2).** Show 4 hundred squares. "What number is this?" Add 4 tens strips one at a time while your child counts on. "What number is it now?" **Answer:** 400, then 410, 420, 430, 440
 
 ## Record sheet
 
@@ -33,17 +33,17 @@ Date: ____________
 
 | Item | Standard | Answer | Got it, Almost or Not yet | Notes |
 | --- | --- | --- | --- | --- |
-| 1 | 2.NBT.A.1.a | 3 hundreds, 5 tens, 2 ones | | |
-| 2 | 2.NBT.A.2 | 396 to 405 | | |
+| 1 | 2.NBT.A.1.a | 2 hundreds, 8 tens, 6 ones | | |
+| 2 | 2.NBT.A.2 | 697 to 706 | | |
 | 3 | 2.NBT.A.1.b | 600; 0 tens, 0 ones | | |
 | 4 | 2.NBT.A.4 | < | | |
-| 5 | 2.NBT.A.3 | 608 | | |
+| 5 | 2.NBT.A.3 | 903 | | |
 | 6 | 2.NBT.A.1.a | 10 tens; a hundred; 100 | | |
-| 7 | 2.NBT.A.2 | by 5s to 260; by 100s to 740 | | |
-| 8 | 2.NBT.A.3 | 500 + 30 + 8; 409 | | |
-| 9 | 2.NBT.A.1.b | 900 | | |
+| 7 | 2.NBT.A.2 | by 5s to 510; by 100s to 720 | | |
+| 8 | 2.NBT.A.3 | 700 + 40 + 6; 206 | | |
+| 9 | 2.NBT.A.1.b | 800 | | |
 | 10 | 2.NBT.A.4 | >, = | | |
-| 11 | 2.NBT.A.3, 2.NBT.A.4 | 720 > 702 | | |
-| 12 | 2.NBT.A.1.b, 2.NBT.A.2 | 500, then 540 | | |
+| 11 | 2.NBT.A.3, 2.NBT.A.4 | 860 > 806 | | |
+| 12 | 2.NBT.A.1.b, 2.NBT.A.2 | 400, then 440 | | |
 
 **Total Got it:** ______ of 12

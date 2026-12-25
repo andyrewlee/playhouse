@@ -78,14 +78,14 @@ About 10 minutes.
 
 ## Day 2: Practice
 
-Your child works the printed page with the paper clock and the day line on the table. Before each answer, they say "before noon" or "after noon".
+Your child works the printed page with the paper clock and the day line on the table. Before each answer, they say "before noon" or "after noon". If you read 4 to 6 from this page, set the paper clock from the answer key first.
 
 1. Mei eats breakfast at 7:30. Write it with a.m. or p.m.
 2. You go to bed at 8:15. Write it with a.m. or p.m.
 3. Is 12:20, just after lunch, a.m. or p.m.?
-4. The short hand is just past 9. The long hand points to 4. It's when the library opens. Write the time.
-5. The short hand is between 5 and 6. The long hand points to 7. It's when we make dinner. Write the time.
-6. The short hand is almost at 11. The long hand points to 10. It's in the morning. Write the time.
+4. The library opens at this time. Write it with a.m. or p.m.
+5. We start making dinner at this time. Write it with a.m. or p.m.
+6. This clock shows a time in the morning. Write it with a.m. or p.m.
 7. Show 2:25 p.m. on the clock. Is it morning, afternoon or night?
 8. Put these in order from earliest to latest: 3:10 p.m., 9:45 a.m., 12:05 p.m., 6:30 a.m.
 9. Rafael says his family eats dinner at 6:00 a.m. What's wrong?

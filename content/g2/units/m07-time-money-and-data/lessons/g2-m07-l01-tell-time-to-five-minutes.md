@@ -75,15 +75,15 @@ About 15 minutes the first time. The clock gets used all unit.
 
 ## Day 2: Practice
 
-Your child works the printed page with the paper clock beside it. Problems 1 to 3 are minutes only; the rest are whole times.
+Your child works the printed page with the paper clock beside it. Problems 1 to 3 are minutes only; the rest are whole times. If you read 4 to 7 from this page, set the paper clock from the answer key first.
 
 1. The long hand points to 4. How many minutes after the hour?
 2. Hana's swim lesson starts when the long hand points to 9. How many minutes after the hour is that?
 3. The cookies come out at 35 minutes after the hour. Which number will the long hand point to?
-4. Soccer practice starts now. The short hand is just past 5. The long hand points to 3. What time is it?
-5. The short hand is about halfway between 7 and 8. The long hand points to 6. What time is it?
-6. The bakery clock's short hand is between 11 and 12. The long hand points to 8. What time is it?
-7. The short hand is almost at 10. The long hand points to 11. What time is it?
+4. Soccer practice starts now. What time is it?
+5. The camp bus leaves now. What time is it?
+6. This is the clock at the bakery. What time is it?
+7. Look closely at the short hand. What time is it?
 8. Set the clock to 12:20.
 9. Diego's bus comes at 8:05. Set the clock to 8:05.
 10. Auntie Noor arrives at 3:50 and Uncle Kofi at 4:10. Which time is later?

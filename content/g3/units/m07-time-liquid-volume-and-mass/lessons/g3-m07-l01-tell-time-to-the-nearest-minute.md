@@ -78,15 +78,15 @@ About 10 minutes, once.
 
 ## Day 2: Practice
 
-Your child works the printed page, with the paper plate clock on the table to turn while they think. Problems 1 to 3 are minutes only; the rest are whole times.
+Your child works the printed page, with the paper plate clock on the table to turn while they think. Problems 1 to 3 are minutes only; the rest are whole times. If you read 1, 2 and 4 to 7 from this page, set the plate clock from the answer key first.
 
-1. The long hand is 2 marks past the 3. How many minutes after the hour?
-2. The long hand is 4 marks past the 9. How many minutes after the hour?
+1. Look only at the long hand. How many minutes after the hour is it?
+2. Now this clock. How many minutes after the hour is it?
 3. Kenji's dinner is at 23 minutes after the hour. Where is the long hand?
-4. At the library, the short hand is between 1 and 2 and the long hand is 1 mark past the 6. What time is it?
-5. The bell rings. The short hand is just past 8. The long hand is 3 marks past the 12. What time is it?
-6. The short hand is past halfway from 10 to 11. The long hand is 4 marks past the 8. What time is it?
-7. The short hand is almost at 7. The long hand is 1 mark before the 12. What time is it?
+4. This is the clock at the library. What time is it?
+5. The bell rings. What time is it?
+6. Find the last number each hand passed. What time is it?
+7. Look closely at the short hand. What time is it?
 8. Lunch starts at 12:16. Draw the hands on the clock.
 9. Set the clock to 5:52.
 10. Which is later: 6:47 p.m. or 6:51 p.m.? Which is earlier: 8:15 a.m. or 8:15 p.m.?
