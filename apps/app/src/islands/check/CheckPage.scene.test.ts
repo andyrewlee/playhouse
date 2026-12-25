@@ -40,7 +40,7 @@ describe("Check page view (HtmlScene)", () => {
 				const text = Locator.textOf(s.root)
 				expect(text).toContain("Math day 1: ")
 				expect(text).toContain("English day 4: ")
-				expect(text).toContain("Item 136")
+				expect(text).toContain("Item 20")
 				expect(text).toContain("What you need, and anything to read or copy out")
 			}),
 		))
