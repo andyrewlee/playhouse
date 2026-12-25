@@ -336,3 +336,19 @@ describe("checks.py draws every page a child works on alone in a check as commit
 		120_000,
 	)
 })
+
+describe("cards.py draws every lesson's cards to cut as committed, with the lesson's own words", () => {
+	const script = join(REPO_ROOT, "tools", "worksheets", "test_cards.py")
+	test.skipIf(QUICK || !PYTHON)(
+		"tools/worksheets/test_cards.py passes",
+		() => {
+			const r = spawnSync(PYTHON![0]!, [...PYTHON!.slice(1), "-I", script], {
+				encoding: "utf8",
+				cwd: REPO_ROOT,
+			})
+			expect(`${r.stdout}${r.stderr}`).toContain("OK")
+			expect(r.status).toBe(0)
+		},
+		600_000,
+	)
+})

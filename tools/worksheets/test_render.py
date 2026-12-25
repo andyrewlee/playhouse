@@ -76,7 +76,8 @@ class Specs(unittest.TestCase):
         self.assertGreater(len(LESSONS), 500)
         bad = [lid for lid, L in LESSONS.items()
                if len(L["spec"].get("worksheets") or []) != 1
-               or L["pdfs"] != [render.pdf_rel(lid)] + label_pdfs(lid, L)]
+               or [p for p in L["pdfs"] if not p.endswith("-cards-to-cut.pdf")]     # test_cards.py checks those
+               != [render.pdf_rel(lid)] + label_pdfs(lid, L)]
         self.assertEqual(bad, [])
 
     def test_one_numbered_item_for_each_practice_problem(self):

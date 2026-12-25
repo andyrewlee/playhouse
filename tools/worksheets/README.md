@@ -9,6 +9,7 @@ python3 -I tools/worksheets/render.py g3-m06-l02 ...   # these lessons
 python3 -I tools/worksheets/draft.py g3-m06-l02        # print a first draft of a lesson's spec from its teacher's edition
 python3 -I tools/worksheets/draft.py --tidy g3         # lay specs out one item per line
 python3 -I tools/worksheets/checks.py                  # the pages a child works on alone in unit and end-of-year checks
+python3 -I tools/worksheets/cards.py                   # the cards, slips and sorts to cut out
 python3 -I tools/worksheets/test_render.py             # the checks (also run by `bun test` in packages/printables)
 ```
 
@@ -103,3 +104,9 @@ Keep a page short: grades 1 and 2 aim for one or two pages, grades 3 to 5 for tw
 ## Pages for the checks
 
 `checks.py` draws what a child reads or works on alone in a unit check or an end-of-year check: the texts, the problems with room to work, and the writing task with lines. The words come straight from `check.md` and `readiness-check.md`; `checks/<level>.json` only says which parts to print and how much room each answer gets. The top of `checks.py` lists the fields. The PDFs go to `content/<level>/printables/checks/`, and the check links to each one, which is what makes the app serve it. After changing a check's words, run `checks.py` again; `test_checks.py` fails on an old page.
+
+## Cards to cut
+
+`cards.py` prints the cards, slips and sorts a lesson's Prep asks for, so nobody has to write them the evening before. Each such lesson has a text file, `cards/<lesson id>.txt`, one card to a line; the top of `cards.py` lists what a line can say. The PDF is `content/<level>/printables/lessons/<id>-cards-to-cut.pdf`: the lesson lists it last in `printablePdfs`, and its Prep links to it and gives an honest time for printing and for writing by hand.
+
+Cards come out in a mixed order, all of a set the same size, with no numbers, years or groups that would solve the sort; what the grown-up needs to know is on gray strips that are cut off. The words must be in the lesson's page: `test_cards.py` fails on a card the page doesn't say (put `+` before a card that is meant to be new), on an old PDF and on a sheet nobody links. So when you change a card's words in a lesson, change its card file and run `cards.py <lesson id>` in the same commit.

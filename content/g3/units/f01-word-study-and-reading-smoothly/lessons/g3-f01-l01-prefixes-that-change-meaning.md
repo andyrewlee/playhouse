@@ -10,8 +10,9 @@ In second grade your child read words with un-, re-, dis-, mis- and pre-. Third 
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-f01-l01-cards-to-cut.pdf), or write them by hand.
 - 12 prefix cards (half index cards): un, dis, non, in, im, re, mis, pre, over, under, sub, mid. On the back of each, write its meaning: not, not, not, not, not, again, wrongly, before, too much or above, too little or below, under, middle.
 - Make 20 base word cards: safe, fair, stop, correct, possible, patient, write, read, spell, heat, cook, way, ground, night, day, sleep, behave, agree, kind, lock.
 - 6 impostor cards that start like a prefix but have none (uncle, reach, mister, middle, dish, pretty) and 6 real prefix words (unclear, reread, misspell, midday, dislike, preview).
@@ -32,7 +33,7 @@ About 10 minutes.
 
 **Do:** Put the package with the prefix word on the table. Point to the word.
 
-**Say:** "Grandpa is supposed to eat less salt. This butter says unsalted. Can he have it? How do you know?"
+**Say:** "Pretend a friend can't eat much salt. This butter says unsalted. Can they have it? How do you know?"
 
 **Your child:** Often "No, it says salted!" because the eye jumps to the part they know. Cover un with the sticky note, then uncover it: "What do these two letters do to salted?" When they say "not salted", say "Un is a prefix, a part at the front that changes the meaning. Today you'll learn twelve."
 

@@ -18,8 +18,9 @@ If your child asks "So was Rome good or bad?", you can say, "For whom? Let's fin
 
 ## Prep
 
-About 8 minutes.
+About 7 minutes if you print the cards, 8 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-h02-l04-cards-to-cut.pdf), or write them by hand.
 - A mug, or a box, with a different picture or word on each side. Two sticky notes will do.
 - 5 index cards, with one of these written on each. They're invented people, based on what we know about real lives:
   1. *Trader:* "I sell olive oil in three countries."
