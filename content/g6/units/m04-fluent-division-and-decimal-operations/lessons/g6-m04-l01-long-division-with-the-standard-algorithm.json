@@ -80,25 +80,16 @@
     "screens": [
       {"type": "show", "say": "Long division repeats the same four steps at every place: divide, multiply, subtract, bring down.", "show": [{"text": "Divide"}, {"text": "Multiply"}, {"text": "Subtract"}, {"text": "Bring down"}]},
       {
-        "type": "order",
-        "say": "Put the four steps of one round of long division in order.",
-        "items": [{"text": "Divide"}, {"text": "Multiply"}, {"text": "Subtract"}, {"text": "Bring down"}],
-        "hints": [
-          "First you ask how many times the divisor fits. Which step is that?",
-          "You can only subtract after you know what to take away. What do you do just before subtracting?"
-        ]
-      },
-      {
         "type": "equation",
-        "say": "Use long division. What is the quotient?",
+        "say": "Use long division on grid paper. What is the quotient?",
         "a": 5256,
         "b": 4,
         "op": "÷",
-        "options": [134, 1314, 1304],
+        "options": [134, 1304, 1314, 1341, 13140],
         "answer": 1314,
         "hints": [
-          "How many 4s fit in the 5 thousands? Write that over the thousands place.",
-          "Each place of the dividend gets a digit in the quotient. How many digits should the answer have?"
+          "How many 4s fit in the 5 thousands? What is left over, and what does it become?",
+          "How many digits should the answer have? Check your answer by multiplying it by 4."
         ]
       },
       {
@@ -107,58 +98,75 @@
         "a": 8136,
         "b": 4,
         "op": "÷",
-        "options": [234, 2034, 2304],
+        "options": [234, 2034, 2304, 2340, 2043],
         "answer": 2034,
         "hints": [
-          "After the thousands, you bring down the hundreds digit. How many 4s fit in it?",
-          "When the divisor fits zero times, you still write a digit in the quotient. Which digit?"
+          "After the thousands, bring down the hundreds digit. How many 4s fit in it?",
+          "When the divisor fits zero times, does that place stay empty, or does it get a digit?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Without dividing: how many digits will the quotient of 3,627 ÷ 9 have?",
+        "options": [{"text": "2 digits"}, {"text": "3 digits"}, {"text": "4 digits"}, {"text": "5 digits"}],
+        "answer": 1,
+        "hints": [
+          "Can 9 plates each get a thousand-dollar bill if you have only 3 of them?",
+          "Which is the first place that is big enough to share? Count the places from there to the end."
         ]
       },
       {
         "type": "equation",
-        "say": "Use long division. What is the quotient?",
+        "say": "Now find it with long division.",
         "a": 3627,
         "b": 9,
         "op": "÷",
-        "options": [43, 403, 430],
+        "options": [43, 403, 430, 4003],
         "answer": 403,
         "hints": [
           "Estimate first: about how much is 3,600 ÷ 9?",
-          "9 does not fit in 3, so start with 36 hundreds. Then bring down the tens digit. How many 9s fit in it?"
+          "After 36 hundreds, bring down the tens digit. How many 9s fit in it? What do you write?"
         ]
       },
       {
         "type": "choose",
         "say": "9,437 ÷ 6 = 1,572 with a remainder. What is the remainder?",
-        "options": [{"text": "remainder 7"}, {"text": "remainder 1"}, {"text": "remainder 5"}],
+        "options": [{"text": "1"}, {"text": "3"}, {"text": "5"}, {"text": "6"}, {"text": "11"}],
         "answer": 2,
         "hints": [
           "What is 1,572 × 6?",
-          "How far is that product from 9,437? A remainder must be less than 6."
+          "How far is that product from 9,437? Can a remainder be 6 or more when you divide by 6?"
         ]
       },
       {
         "type": "choose",
-        "say": "Jordan says 8,136 ÷ 4 = 234. What went wrong?",
+        "say": "Jordan gets 1,571 remainder 11 for 9,437 ÷ 6. The check works: 1,571 × 6 + 11 = 9,437. What should Jordan do?",
         "options": [
-          {"text": "Jordan left out the 0 in the hundreds place. It is 2,034."},
-          {"text": "Jordan is right. 234 is the quotient."},
-          {"text": "Jordan should have multiplied 8,136 by 4."}
+          {"text": "Nothing. The check works, so it is finished."},
+          {"text": "Write 1,571.11 as the answer."},
+          {"text": "Make the last digit of the quotient bigger, because 11 can still be shared by 6."},
+          {"text": "Make the last digit of the quotient smaller, because 11 is too much."}
         ],
-        "answer": 0,
+        "answer": 2,
         "hints": [
-          "Check it: what is 234 × 4? Is it close to 8,136?",
-          "Estimate: 8,000 ÷ 4 is about 2,000. How many digits should the quotient have?"
+          "If 6 people share and 11 dollars are left, can everyone get one more dollar?",
+          "What must always be true about a remainder and the divisor?"
         ]
       },
       {
         "type": "choose",
         "say": "Which calculation checks that 5,317 ÷ 6 = 886 remainder 1?",
-        "options": [{"text": "886 × 1 + 6"}, {"text": "886 × 6 + 1"}, {"text": "886 + 6 + 1"}],
-        "answer": 1,
+        "options": [
+          {"text": "886 × 1 + 6"},
+          {"text": "(886 + 1) × 6"},
+          {"text": "886 × 6 + 1"},
+          {"text": "886 + 6 + 1"},
+          {"text": "5,317 × 6 + 1"}
+        ],
+        "answer": 2,
         "hints": [
-          "Division undoes multiplication. What do you multiply the quotient by?",
-          "After you multiply, the leftover still has to go somewhere. What do you do with it?"
+          "What do you multiply the quotient by to go back to the start?",
+          "The 1 was left over. Was it shared out with the rest, or does it go back on at the end?"
         ]
       },
       {

@@ -86,7 +86,7 @@ Copy these onto grid paper. Your child estimates first, divides with long divisi
 
 **Answer key:** 1. 284. 2. 875. 3. 864 seats. 4. 1,035 (a 0 in the hundreds place: 7 does not fit in 2). 5. 1,508 (a 0 in the tens place). 6. 2,624. 7. 1,250 tickets each, with 3 left over (check: 1,250 × 4 + 3 = 5,003). 8. 13,604 (a 0 in the tens place). 9. 456 boxes (check: 456 × 6 = 2,736). 10. No. 3,627 ÷ 9 = 403. Mei skipped the 0 in the tens place, where 9 fits into 2 zero times. Check: 403 × 9 = 3,627, while 43 × 9 is only 387.
 
-The app game (about 8 minutes) asks for the same kinds of quotients as multiple choice, with a missing-zero answer among the options as a trap. Have your child divide on grid paper first, then tap.
+The app game (about 8 minutes) asks for the same kinds of quotients, with a missing-zero answer among the choices as a trap. Have your child divide on grid paper first, then tap.
 
 ## If your child needs more support
 

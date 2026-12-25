@@ -84,25 +84,27 @@
         "a": 7488,
         "b": 24,
         "op": "÷",
-        "options": [31, 312, 321],
+        "options": [31, 302, 312, 321, 3120],
         "answer": 312,
         "hints": [
-          "How many 24s fit in 74 hundreds? Think of 75 ÷ 25.",
-          "After the first digit, what is left? Bring down the next digit and divide again."
+          "Does 24 fit in 7? In 74? So which place does the first digit go in?",
+          "How many 24s fit in 74 without going over? What is left, and what do you bring down?"
         ]
       },
       {
-        "type": "choose",
-        "say": "To start 4,067 ÷ 83, you guess that 83 fits in 406 five times. But 5 × 83 = 415. What should you do?",
-        "options": [
-          {"text": "Try a bigger digit, because the guess is too small."},
-          {"text": "Keep the guess and subtract anyway."},
-          {"text": "Try a smaller digit, because 415 is more than 406."}
+        "type": "sort",
+        "say": "You are dividing by 47 and testing a digit. Is the digit too big, too small or just right?",
+        "bins": [{"text": "Too big"}, {"text": "Too small"}, {"text": "Just right"}],
+        "items": [
+          {"text": "For 296, you try 5. 5 × 47 = 235, and 61 is left.", "bin": 1},
+          {"text": "For 296, you try 7. 7 × 47 = 329.", "bin": 0},
+          {"text": "For 296, you try 6. 6 × 47 = 282, and 14 is left.", "bin": 2},
+          {"text": "For 141, you try 3. 3 × 47 = 141, and 0 is left.", "bin": 2},
+          {"text": "For 188, you try 3. 3 × 47 = 141, and 47 is left.", "bin": 1}
         ],
-        "answer": 2,
         "hints": [
-          "Can you take 415 away from 406 and stay at zero or more?",
-          "If the product is more than what you have, did 83 fit that many times?"
+          "Is the product more than the number you have? Then what does that say about the digit?",
+          "Look at what is left. Could one more 47 fit in it?"
         ]
       },
       {
@@ -111,46 +113,68 @@
         "a": 4067,
         "b": 83,
         "op": "÷",
-        "options": [48, 49, 59],
+        "options": [48, 49, 50, 59, 409],
         "answer": 49,
         "hints": [
-          "Round 83 to 80. About how many 80s fit in 406? Check that guess with 83.",
+          "Round 83 to 80. About how many 80s fit in 406? Test that guess with 83.",
           "After the first digit, bring down the 7. How many 83s fit in what you have now?"
         ]
       },
       {
         "type": "choose",
-        "say": "1,000 students ride buses that hold 48 each. 1,000 ÷ 48 = 20 remainder 40. How many buses do they need?",
-        "options": [{"text": "21"}, {"text": "20"}, {"text": "40"}],
-        "answer": 0,
+        "say": "1,000 students ride buses that hold 48 each. 1,000 ÷ 48 = 20 remainder 40. How many buses do they need, and how many empty seats are there?",
+        "options": [
+          {"text": "20 buses, 0 empty seats"},
+          {"text": "20 buses, 8 empty seats"},
+          {"text": "21 buses, 8 empty seats"},
+          {"text": "21 buses, 40 empty seats"}
+        ],
+        "answer": 2,
         "hints": [
-          "If they take 20 buses, how many students are still waiting?",
-          "Can those students stay home? What do they need?"
+          "If they take 20 buses, where do the last students sit?",
+          "The last bus has 48 seats. How many students are on it?"
         ]
       },
       {
         "type": "sort",
-        "say": "Sort the stories. Does the quotient round up, or do you keep just the whole number?",
-        "bins": [{"text": "Round up"}, {"text": "Keep the whole number"}],
+        "say": "Sort the stories. What do you do with the remainder?",
+        "bins": [{"text": "Round the quotient up"}, {"text": "Keep the whole number"}, {"text": "The remainder is the answer"}],
         "items": [
-          {"text": "Vans for 615 people, 14 seats in each van", "bin": 0},
-          {"text": "Whole 72 cm pieces cut from 3,000 cm of ribbon", "bin": 1},
-          {"text": "Shelves to hold 390 books, 16 books on each shelf", "bin": 0},
-          {"text": "Full packs of 8 made from 100 pens", "bin": 1}
+          {"text": "615 people ride in vans of 14. How many vans?", "bin": 0},
+          {"text": "Ribbon is cut into 72 cm pieces. How many whole pieces?", "bin": 1},
+          {"text": "100 pens go in packs of 8. How many are left over?", "bin": 2},
+          {"text": "390 books go on shelves of 16. How many shelves hold them all?", "bin": 0},
+          {"text": "$96 is spent on $15 tickets. How many tickets?", "bin": 1},
+          {"text": "365 days are put into weeks. How many extra days?", "bin": 2}
         ],
         "hints": [
-          "For each story, ask: does the leftover still need somewhere to go?",
-          "A piece of ribbon that is too short is not a whole piece. A person without a seat still needs a van. Which stories are like each?"
+          "For each story, does the leftover still need a place to go?",
+          "What does the question ask for: everything placed, only the full ones, or the part that's left?"
         ]
       },
       {
         "type": "choose",
         "say": "Ari says 6,365 ÷ 19 = 35. Which estimate shows that Ari is wrong?",
-        "options": [{"text": "6,000 ÷ 20 = 30"}, {"text": "6,000 ÷ 20 = 300"}, {"text": "60 ÷ 20 = 3"}],
+        "options": [
+          {"text": "6,000 ÷ 20 = 30"},
+          {"text": "6,000 ÷ 20 = 300"},
+          {"text": "600 ÷ 20 = 30"},
+          {"text": "6,000 ÷ 10 = 600"}
+        ],
         "answer": 1,
         "hints": [
-          "Round 19 to 20. Round 6,365 to a number that 20 divides easily.",
-          "What is 6 thousand ÷ 2 tens? Check it: is 20 × 30 close to 6,000?"
+          "Round 19 to the nearest ten. Round 6,365 to the nearest thousand.",
+          "Check each estimate too: what is 20 × 30? What is 20 × 300?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A number divided by 32 is 15 remainder 20. What is the number?",
+        "options": [{"text": "47"}, {"text": "320"}, {"text": "480"}, {"text": "500"}, {"text": "672"}],
+        "answer": 3,
+        "hints": [
+          "32 groups of 15 are how many?",
+          "Were the 20 shared out, or are they still waiting to go back on?"
         ]
       },
       {

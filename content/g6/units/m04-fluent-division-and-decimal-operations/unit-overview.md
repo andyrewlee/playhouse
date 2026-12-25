@@ -26,7 +26,10 @@ Everything is household or paper:
 - Colored pencils, for shading tenths of tenths on a 10 by 10 grid
 - Index cards and a marker
 - A sticky note with the four steps of long division
-- Two dice or a deck of cards with the face cards removed
+- Two dice and a deck of cards with the face cards removed
+- 100 dried beans or pasta pieces and a muffin tin or 8 small cups
+- A metric tape measure and a 2-meter piece of string
+- At least 15 nickels and 12 dimes
 - Store receipts and a grocery flyer with prices, including some sold by weight
 - A kitchen scale or measuring cups, and some dry rice or beans
 

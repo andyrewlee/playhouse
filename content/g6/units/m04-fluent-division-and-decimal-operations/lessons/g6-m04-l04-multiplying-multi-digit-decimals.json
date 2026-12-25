@@ -84,61 +84,78 @@
         "a": 36,
         "b": 24,
         "op": "×",
-        "options": [744, 854, 864],
+        "options": [216, 744, 854, 864, 884],
         "answer": 864,
         "hints": [
           "Break it up: what is 36 × 20? What is 36 × 4?",
-          "Add the two parts together."
+          "Did you count the 2 as 2 tens? Put the two parts together."
         ]
       },
       {
         "type": "choose",
         "say": "So what is 3.6 × 2.4?",
-        "options": [{"text": "86.4"}, {"text": "8.64"}, {"text": "0.864"}],
+        "options": [{"text": "0.864"}, {"text": "8.64"}, {"text": "86.4"}, {"text": "864"}],
         "answer": 1,
         "hints": [
-          "How many decimal places does each factor have? Add them up.",
-          "Estimate: 3.6 is about 4 and 2.4 is about 2. Which answer is close to their product?"
+          "3.6 is about 4 and 2.4 is about 2. About how big is the product?",
+          "Tenths times tenths make which place? How many decimal places is that?"
         ]
       },
       {
         "type": "choose",
-        "say": "What is 12.75 × 3.2?",
-        "options": [{"text": "408"}, {"text": "4.08"}, {"text": "40.8"}],
+        "say": "1,275 × 32 = 40,800. What is 12.75 × 3.2?",
+        "options": [{"text": "0.408"}, {"text": "4.08"}, {"text": "40.8"}, {"text": "408"}, {"text": "4,080"}],
         "answer": 2,
         "hints": [
           "Estimate: 12.75 is about 13 and 3.2 is about 3. About how much is the product?",
-          "1,275 × 32 is 40,800. How many decimal places do the factors have together?"
+          "How many decimal places do the factors have together? Place the point before you drop any zeros."
         ]
       },
       {
         "type": "choose",
         "say": "What is 0.06 × 0.4?",
-        "options": [{"text": "0.024"}, {"text": "0.24"}, {"text": "2.4"}],
-        "answer": 0,
-        "hints": [
-          "0.4 is less than 1. Is the product more or less than 0.06?",
-          "6 × 4 is 24. The factors have 3 decimal places together. What do you write in front of the 24 to make 3 places?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Which is the best estimate for 24.15 × 1.08?",
-        "options": [{"text": "about 2.4"}, {"text": "about 24"}, {"text": "about 240"}],
+        "options": [{"text": "0.0024"}, {"text": "0.024"}, {"text": "0.24"}, {"text": "0.46"}, {"text": "2.4"}],
         "answer": 1,
         "hints": [
-          "Is 1.08 close to 1, to 10 or to 0.1?",
-          "What happens to a number when you multiply it by about 1?"
+          "You are taking 4 tenths of 0.06. Is the answer more or less than 0.06?",
+          "Hundredths times tenths make which place? What fills the empty place in front of the 24?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is the product more than 4.8 or less than 4.8? Don't multiply. Look at the other factor.",
+        "bins": [{"text": "More than 4.8"}, {"text": "Less than 4.8"}],
+        "items": [
+          {"text": "4.8 × 0.99", "bin": 1},
+          {"text": "4.8 × 1.01", "bin": 0},
+          {"text": "4.8 × 0.5", "bin": 1},
+          {"text": "4.8 × 10.2", "bin": 0},
+          {"text": "0.07 × 4.8", "bin": 1},
+          {"text": "1.3 × 4.8", "bin": 0}
+        ],
+        "hints": [
+          "What is 4.8 × 1? What happens if you take a little less than one whole 4.8?",
+          "Compare each other factor with 1. Which are more than 1?"
         ]
       },
       {
         "type": "choose",
-        "say": "Taylor says 4.5 × 1.2 = 54. What is the right product?",
-        "options": [{"text": "54"}, {"text": "0.54"}, {"text": "5.4"}],
+        "say": "Grapes cost $2.98 a pound. You buy 2.5 pounds. How much do you pay?",
+        "options": [{"text": "$4.45"}, {"text": "$5.48"}, {"text": "$7.45"}, {"text": "$14.90"}, {"text": "$74.50"}],
         "answer": 2,
         "hints": [
-          "1.2 is a little more than 1. So is the product a little more or a lot more than 4.5?",
-          "45 × 12 is 540. How many decimal places do the factors have together?"
+          "About how much is 2 1/2 times $3?",
+          "Multiply 298 × 25. Then how many decimal places do the factors have together?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "0.8 × ? = 0.032. What is the missing factor?",
+        "options": [{"text": "0.004"}, {"text": "0.04"}, {"text": "0.4"}, {"text": "4"}, {"text": "0.24"}],
+        "answer": 1,
+        "hints": [
+          "8 times what makes 32?",
+          "The product has 3 decimal places, and 0.8 has 1. How many must the other factor have?"
         ]
       },
       {

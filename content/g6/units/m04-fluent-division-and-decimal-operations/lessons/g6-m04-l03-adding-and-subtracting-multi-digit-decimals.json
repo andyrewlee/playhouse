@@ -83,64 +83,87 @@
       {
         "type": "choose",
         "say": "What is 6.45 + 3.8?",
-        "options": [{"text": "6.83"}, {"text": "9.25"}, {"text": "10.25"}],
+        "options": [{"text": "6.83"}, {"text": "9.25"}, {"text": "10.25"}, {"text": "9.125"}, {"text": "102.5"}],
         "answer": 2,
         "hints": [
-          "Write 3.8 as 3.80. Which digit of each number is in the tenths place?",
-          "Add the tenths: do they make more than one whole? Where does the extra one go?"
+          "Write 3.8 with two decimal places. Which digit of each number is in the tenths place?",
+          "Add the tenths. Do they make more than one whole? Where does the extra one go?"
         ]
       },
       {
         "type": "choose",
         "say": "What is 125.6 - 48.79?",
-        "options": [{"text": "123.19"}, {"text": "76.81"}, {"text": "86.81"}],
-        "answer": 1,
+        "options": [{"text": "76.81"}, {"text": "76.99"}, {"text": "77.19"}, {"text": "86.81"}, {"text": "123.19"}],
+        "answer": 0,
         "hints": [
-          "Write 125.6 as 125.60. Can you take 9 hundredths from 0 hundredths without regrouping?",
-          "Estimate: about 126 - 49. Which answer is close to that?"
+          "Write 125.6 with two decimal places. Can you take 9 hundredths from 0 hundredths without regrouping?",
+          "Check with addition: which answer plus 48.79 makes exactly 125.6?"
         ]
       },
       {
         "type": "choose",
         "say": "What is 300 - 27.483?",
-        "options": [{"text": "272.517"}, {"text": "273.483"}, {"text": "282.517"}],
+        "options": [{"text": "272.517"}, {"text": "273.483"}, {"text": "272.617"}, {"text": "273.517"}, {"text": "327.483"}],
         "answer": 0,
         "hints": [
-          "Write 300 as 300.000. Which places need to be regrouped before you can subtract?",
-          "Check with addition: which answer plus 27.483 makes exactly 300?"
+          "Write 300 with three decimal places. Which places need to be regrouped before you can subtract?",
+          "Check the last digit first: what plus 3 thousandths makes 10 thousandths?"
         ]
       },
       {
         "type": "choose",
-        "say": "Morgan says 12.36 + 4.5 = 12.81. What went wrong?",
+        "say": "Morgan says 12.36 + 4.5 = 12.81. What did Morgan do?",
         "options": [
-          {"text": "Nothing. Morgan is right."},
-          {"text": "Morgan subtracted instead of adding. It is 7.86."},
-          {"text": "Morgan lined up the right ends, not the decimal points. It is 16.86."}
+          {"text": "Added 4 ones and 5 tenths, and forgot the hundredths"},
+          {"text": "Added the 4.5 as if it were 0.45"},
+          {"text": "Subtracted instead of adding"},
+          {"text": "Rounded 12.36 before adding"}
         ],
-        "answer": 2,
+        "answer": 1,
         "hints": [
-          "Estimate: about 12 + 5. Is 12.81 close to that?",
-          "In 4.5, is the 5 worth 5 tenths or 5 hundredths? Where did Morgan add it?"
+          "Estimate: about 12 + 5. How far off is 12.81?",
+          "How much bigger than 12.36 is Morgan's answer? What number did Morgan really add?"
         ]
       },
       {
         "type": "order",
-        "say": "Put these decimals from least to greatest.",
-        "items": [{"text": "0.875"}, {"text": "3.06"}, {"text": "3.6"}, {"text": "12.4"}],
+        "say": "Put these decimals in order from least to greatest.",
+        "items": [
+          {"text": "0.875"},
+          {"text": "3.06"},
+          {"text": "3.4"},
+          {"text": "3.406"},
+          {"text": "3.6"}
+        ],
         "hints": [
-          "Compare the whole number parts first. Which number has the fewest ones?",
-          "Two numbers have 3 ones. Write them with the same places, as 3.06 and 3.60. Which is less?"
+          "Compare the ones first. Which number has the fewest?",
+          "Four numbers have 3 ones. Write them all with three decimal places. Now which is least?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which is the best estimate for 58.4 - 19.637?",
-        "options": [{"text": "about 38"}, {"text": "about 3.9"}, {"text": "about 390"}],
-        "answer": 0,
+        "say": "A swimmer's time drops from 41.6 seconds to 39.85 seconds. How much faster is that?",
+        "options": [
+          {"text": "1.25 seconds"},
+          {"text": "1.75 seconds"},
+          {"text": "1.85 seconds"},
+          {"text": "2.25 seconds"},
+          {"text": "2.75 seconds"}
+        ],
+        "answer": 1,
         "hints": [
-          "Round each number to the nearest whole number. What are they?",
-          "Is the difference closer to 4, to 40 or to 400?"
+          "Write 41.6 with two decimal places before you subtract.",
+          "Count up to check: from 39.85 to 40, then from 40 to 41.6."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In 7.▢4 + 2.58 = 10.32, what digit is hidden?",
+        "options": [{"text": "2"}, {"text": "6"}, {"text": "7"}, {"text": "8"}, {"text": "9"}],
+        "answer": 2,
+        "hints": [
+          "Turn it around: what is 10.32 - 2.58?",
+          "In the hundredths, 4 + 8 makes 12. What gets carried to the tenths?"
         ]
       },
       {
