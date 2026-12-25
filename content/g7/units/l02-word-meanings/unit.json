@@ -58,7 +58,7 @@
     {
       "id": "g7-l02-check-06",
       "prompt": "Say: 'Finish the analogy and give your bridge sentence: Damp is to drenched as warm is to ___. Then tell me: is meager a synonym or an antonym of abundant? Of scarce?'",
-      "lookFor": "Scorching (or sweltering): drenched is a much stronger damp, so the answer is a much stronger warm, a relationship of degree. Meager is an antonym of abundant and close to a synonym of scarce, since both mean not enough.",
+      "lookFor": "Scorching, sweltering or boiling: drenched is a much stronger damp, so the answer is a much stronger warm, a relationship of degree. Hot is Almost: ask for a stronger word. Meager is an antonym of abundant and close to a synonym of scarce, since both mean not enough.",
       "ifNotYet": "Revisit g7-l02-l06. Play Analogy chains from that lesson for about a week, always saying the bridge sentence aloud, then redo this standard's items on a new day.",
       "standards": ["L.7.5.b"],
       "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
