@@ -126,7 +126,7 @@
           {"text": "The Central Pacific starts building east from Sacramento."},
           {"text": "The Civil War ends, and more workers join the Union Pacific."},
           {"text": "A golden spike is tapped in at Promontory Summit."},
-          {"text": "New towns grow along the tracks."}
+          {"text": "The trip across the country takes about a week."}
         ],
         "hints": [
           "What had to happen before anyone could start building?",
@@ -154,7 +154,7 @@
         "type": "choose",
         "say": "How were the telegraph and the railroad connected?",
         "options": [
-          {"text": "Trains carried telegraph machines to every house."},
+          {"text": "Telegraph messages had to wait for the next train."},
           {"text": "The telegraph was invented after the railroad was finished."},
           {"text": "Telegraph wires ran beside the tracks, so news of the golden spike crossed the country almost instantly."}
         ],

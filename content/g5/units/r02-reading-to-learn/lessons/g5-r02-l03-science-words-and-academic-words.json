@@ -89,7 +89,7 @@
         "options": [
           {"text": "Melted rock deep under the ground"},
           {"text": "A mountain that blows its top"},
-          {"text": "Hot gas in the sky"}
+          {"text": "Rock that has cooled and turned hard"}
         ],
         "answer": 0,
         "hints": [
@@ -102,8 +102,8 @@
         "type": "choose",
         "say": "As more magma accumulates, or builds up, the pressure grows. What does accumulates mean?",
         "options": [
-          {"text": "Cools down"},
-          {"text": "Disappears"},
+          {"text": "Rises up"},
+          {"text": "Bursts out"},
           {"text": "Builds up"}
         ],
         "answer": 2,

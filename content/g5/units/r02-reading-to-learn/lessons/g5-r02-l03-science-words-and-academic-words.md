@@ -61,7 +61,7 @@ Scientists who study volcanoes are called volcanologists. They monitor, or keep 
 
 ### Step 2. Tap and read: the volcano article (7 min)
 
-**Do:** Read together, taking turns by section. Your child reads How an Eruption Happens and Awake, Asleep or Gone for Good. When you reach "like the bubbles hidden in an unopened bottle of soda," shake the bottle gently over the sink and open it slowly.
+**Do:** Read together, taking turns by section. Your child reads How an Eruption Happens and Awake, Asleep or Gone for Good. When you reach "like the bubbles hidden in an unopened bottle of soda," shake the bottle gently over the sink and open it slowly, with the cap pointing away from faces.
 
 **Say:** "When you hit a word you don't know, don't skip it. Tap the table, and we'll come back to it."
 

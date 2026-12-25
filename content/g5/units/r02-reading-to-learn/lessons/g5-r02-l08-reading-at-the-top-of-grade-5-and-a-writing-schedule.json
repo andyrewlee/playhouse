@@ -103,7 +103,7 @@
         "type": "choose",
         "say": "You lose track in this sentence: At each one, a rider jumped onto a fresh horse, so no horse had to run until it was worn out. Which fix-up fits best?",
         "options": [
-          {"text": "Skip the paragraph."},
+          {"text": "Guess what it means and keep going."},
           {"text": "Say it in your own words: riders switched to rested horses at every station."},
           {"text": "Look up every word in a dictionary."}
         ],
@@ -120,7 +120,7 @@
         "options": [
           {"text": "He carries the mail one stretch, then hands it to the next rider."},
           {"text": "He rides slowly."},
-          {"text": "He only rides on part of the horse."}
+          {"text": "He carries only part of the mail."}
         ],
         "answer": 0,
         "hints": [
