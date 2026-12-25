@@ -55,7 +55,7 @@ About 10 minutes.
 
 ### Step 3. Look: the sunny loop (7 min)
 
-**Do:** Lie down on your fronts with your noses close to the ground. For two minutes, just look. Then your child makes a list or quick sketches, one for each kind of plant and animal. Feel the ground and write *wet* or *dry*, *warm* or *cool*.
+**Do:** Lie down on your fronts, or sit if the grass is wet or itchy, and get your eyes close to the ground. For two minutes, just look. Then your child makes a list or quick sketches, one for each kind of plant and animal. Feel the ground and write *wet* or *dry*, *warm* or *cool*.
 
 **Say:** "Every different leaf shape might be a different kind. How many can you find?"
 
