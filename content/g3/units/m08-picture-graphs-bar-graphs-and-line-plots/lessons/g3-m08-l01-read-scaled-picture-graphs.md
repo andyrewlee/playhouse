@@ -140,7 +140,7 @@ Write "key = 2" on a sticky note, the variable box, and under the graph the prog
 
 **You need:** a picture graph you drew with 6 rows of 1 to 8 circles (one row ending in a half circle), two of each key card (2, 5 and 10), paper for scores
 
-Shuffle the six key cards face down. On your turn, flip a key card and claim any row nobody has claimed yet. Say the key out loud, then read the row with it and write the total on your score sheet. The other player checks; if they catch a mistake, they get the points instead. A row with a half circle can't be claimed with a 5 card, because half of 5 is not a whole thing. When all rows are claimed, add your totals. The higher total wins. The choice: take the long row now with a small key, or save it and hope for a 10.
+Shuffle the six key cards face down. On your turn, flip a key card and claim any row nobody has claimed yet. Say the key out loud, then read the row with it and write the total on your score sheet. The other player checks; if they catch a mistake, they get the points instead. A row with a half circle can't be claimed with a 5 card, because half of 5 is not a whole thing; if it's the only row left, nobody gets it. When all rows are claimed, add your totals. The higher total wins. The choice: take the long row now with a small key, or save it and hope for a 10.
 
 ### Graph Spotter Hunt (5 min)
 
