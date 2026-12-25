@@ -23,13 +23,13 @@ Cut out the author and illustrator labels. Find three books: a storybook whose c
 
 *Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them. Two Jobs, One Book is near the end of this lesson.*
 
-### Step 1. Hook: which one doesn't belong? (3 min)
+### Step 1. Hook: words or pictures? (3 min)
 
 **Do:** Line up the pencil, the crayon, the paintbrush and the phone or toy camera.
 
-> **Say:** “Which one doesn't belong? Any answer is right if you can tell me why.”
+> **Say:** “Suppose we're making a book. Which of these would help us put in the words? Which would help us put in the pictures?”
 
-**Your child says or does:** Often “the phone, it's not for drawing.” Take it, then ask: “Could the pencil be the odd one?” (It's the one for writing words.) If they're stuck, hold up the pencil and the crayon: “Which one makes words? Which makes pictures?”
+**Your child says or does:** They slide the crayon and the brush to pictures. The pencil could do both, so let them say why, then: “Today it has the word job.” For the phone, ask: “Can it make a picture without drawing?” If they're stuck, hold up just the pencil and the crayon.
 
 *Tip:* Keep the pencil and crayon out. They are today's job tokens.
 
