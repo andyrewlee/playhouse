@@ -134,7 +134,13 @@ describe("made questions", () => {
 	})
 
 	test("things to count out come with how many", () => {
-		const build = (say: string) => ({ type: "build" as const, say, item: "cow", target: 5 })
+		const build = (say: string) => ({
+			type: "build" as const,
+			say,
+			container: "five-frame" as const,
+			item: "cow",
+			target: 5,
+		})
 		const screens = [build("Fill the barn. How many make it full?"), build("Put in 5 cows.")]
 		const lesson = { ...[...COURSE.lessons.values()][0]!, interactive: { screens } }
 		expect(fromScreens(lesson)).toMatchObject([{ aim: "do", say: "Put in 5 cows.", times: 5 }])
@@ -145,10 +151,10 @@ describe("made questions", () => {
 			if (!/^(k2|g2|g5|g8)-/.test(id)) continue
 			const context = askFrom(3, "steady")
 			expect(context.before(lesson).every(({ strand }) => strand === lesson.strand)).toBe(true)
-			const words = asked({ from: "lesson", lesson: id }, 3).map(({ say }) =>
-				say.startsWith("Which word means this?"),
-			)
-			expect([id, words]).toEqual([id, words.toSorted()])
+			const isWord = ({ say }: Question) => say.startsWith("Which word means this?")
+			const questions = asked({ from: "lesson", lesson: id }, 3)
+			const first = questions.findIndex(isWord)
+			expect([id, first < 0 || questions.slice(first).every(isWord)]).toEqual([id, true])
 		}
 	})
 

@@ -65,7 +65,7 @@ const STYLES: readonly Ready[] = PLAY_STYLES.map(({ id, about, spec }) => ({
 }))
 
 /** Before Kindergarten children add within five. */
-const WITHIN_FIVE = { from: "sums", values: [1, 2], upTo: 5 } as const
+const WITHIN_FIVE: PlaySpec["ask"] = { from: "sums", values: [1, 2], upTo: 5 }
 
 const skillGames = (lesson: CourseLesson): readonly Ready[] =>
 	SKILL_GAMES.filter(({ codes }) =>
