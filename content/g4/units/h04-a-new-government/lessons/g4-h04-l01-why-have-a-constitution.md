@@ -186,7 +186,7 @@ Turn the chart over before you start.
 
 **You need:** 12 slips, 20 beans, paper
 
-Write 12 troubles for the treehouse on slips, such as "The ladder breaks: 4 beans" or "Two towns quarrel." One player is the Big Town with 12 beans. The other is the Small Town with 8. First agree on a plan of three rules: who pays how much, who decides, and how to change a rule. Then draw a trouble each turn and settle it by your plan. If the plan can't settle it, lose one bean each to the fire. You may change the plan, but only in the way it allows. If you get through all 12 troubles with beans left in both piles, the plan holds and you both win. Trade towns. Does the plan look as fair from the other side?
+Write 12 troubles for the treehouse on slips. Six cost 2 beans each to fix, such as "The ladder breaks." The other six are arguments, such as "Two towns quarrel over the bridge." One player is the Big Town with 12 beans. The other is the Small Town with 8. First agree on a plan of three rules: who pays how much, who decides, and how to change a rule. Then draw a trouble each turn and settle it by your plan. If the plan can't settle it, lose one bean each to the fire. You may change the plan, but only in the way it allows. If you get through all 12 troubles with beans left in both piles, the plan holds and you both win. Trade towns. Does the plan look as fair from the other side?
 
 ### A Preamble for Us (10 min)
 

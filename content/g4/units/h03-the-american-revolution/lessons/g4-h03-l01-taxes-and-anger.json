@@ -75,7 +75,7 @@
         "options": [
           { "text": "They had no one in Parliament to speak for them" },
           { "text": "They had never paid any tax before" },
-          { "text": "The stamps were ugly" }
+          { "text": "The tax was too big for anyone to pay" }
         ],
         "answer": 0,
         "hints": ["They already paid taxes to their own assemblies. What was different this time?", "Think of the beans: one rule was announced, and one was voted on."]
@@ -95,7 +95,7 @@
         "type": "choose",
         "say": "Why can a boycott change a law?",
         "options": [
-          { "text": "It makes the law harder to read" },
+          { "text": "The shops run out of things to sell" },
           { "text": "Sellers lose money and ask for a change" },
           { "text": "It is a kind of vote in Parliament" }
         ],
@@ -106,8 +106,8 @@
         "type": "choose",
         "say": "The Tea Act made tea cheaper. Why were many colonists still angry?",
         "options": [
-          { "text": "They didn't like tea" },
-          { "text": "The tea had gone bad" },
+          { "text": "The tea still cost more than they could pay" },
+          { "text": "The tea came from a country they were at war with" },
           { "text": "The tax was still there, and one company got special help" }
         ],
         "answer": 2,
@@ -129,7 +129,7 @@
         "type": "choose",
         "say": "What did Parliament do after the tea was dumped?",
         "options": [
-          { "text": "It said sorry" },
+          { "text": "It took the tax off tea" },
           { "text": "It closed Boston's harbor" },
           { "text": "It gave the colonies seats in Parliament" }
         ],

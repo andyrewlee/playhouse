@@ -94,8 +94,8 @@
         "say": "Why did the petition of 1777 use the word unalienable?",
         "options": [
           { "text": "It was the lawmakers' own idea, used to ask for freedom" },
-          { "text": "It was the longest word they knew" },
-          { "text": "It was the name of the town" }
+          { "text": "It was a word only lawyers could understand" },
+          { "text": "It meant they wanted the king back" }
         ],
         "answer": 0,
         "hints": ["Where had people read that word the year before?", "It's hard to argue with your own words. Whose words were they?"]
@@ -115,7 +115,7 @@
         "type": "choose",
         "say": "Someone says, 'Everybody thought slavery was fine back then.' What is the best answer?",
         "options": [
-          { "text": "That's right, nobody minded" },
+          { "text": "That's right, people didn't know any better" },
           { "text": "Nobody can know what people thought" },
           { "text": "Enslaved people knew it was wrong, and many said so" }
         ],
@@ -126,7 +126,7 @@
         "type": "choose",
         "say": "Which is the strongest history question about a loyalist family?",
         "options": [
-          { "text": "Did they have a dog?" },
+          { "text": "How many children did they have?" },
           { "text": "Why did they stay loyal, and what did it cost them?" },
           { "text": "What month did they leave?" }
         ],

@@ -85,7 +85,7 @@
         "type": "choose",
         "say": "The president vetoes a bill. What can Congress do?",
         "options": [
-          { "text": "Fire the president that day" },
+          { "text": "Ask the Supreme Court to sign it instead" },
           { "text": "Nothing at all" },
           { "text": "Pass it anyway with two thirds of each house" }
         ],
@@ -120,8 +120,8 @@
         "say": "Which branch decides whether a law breaks the Constitution?",
         "options": [
           { "text": "The courts" },
-          { "text": "The mayor" },
-          { "text": "The army" }
+          { "text": "Congress" },
+          { "text": "The president" }
         ],
         "answer": 0,
         "hints": ["Who settled the argument about the clean water money?", "Think of the umpire, who makes the call when people argue about the rules."]
@@ -130,7 +130,7 @@
         "type": "choose",
         "say": "Why is power split into three branches?",
         "options": [
-          { "text": "To give more people a big office" },
+          { "text": "So the president has less work to do" },
           { "text": "So no one person or group can control everything" },
           { "text": "So laws can be made faster" }
         ],

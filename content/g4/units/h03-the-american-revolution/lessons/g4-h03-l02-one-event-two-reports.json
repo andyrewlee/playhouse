@@ -97,7 +97,7 @@
         "options": [
           { "text": "They stood in different places" },
           { "text": "One of them must be lying" },
-          { "text": "The crash didn't happen" }
+          { "text": "The one who spoke first must be right" }
         ],
         "answer": 0,
         "hints": ["Could you see everything from one spot?", "Remember writing down what happened in the spoon scene. Did anyone lie?"]
@@ -106,8 +106,8 @@
         "type": "choose",
         "say": "Which question would help most to find out who fired first at Lexington?",
         "options": [
-          { "text": "What color was the captain's coat?" },
-          { "text": "How far is Lexington from London?" },
+          { "text": "Which side was braver that morning?" },
+          { "text": "Which man had the higher rank in his army?" },
           { "text": "Who else was there, and what did they see?" }
         ],
         "answer": 2,
@@ -118,8 +118,8 @@
         "say": "Why did the colonists rush their reports to London on a fast ship?",
         "options": [
           { "text": "To have their version heard first" },
-          { "text": "To win a sailing prize" },
-          { "text": "Because paper spoils at sea" }
+          { "text": "To say sorry for firing first" },
+          { "text": "To ask for soldiers to help them" }
         ],
         "answer": 0,
         "hints": ["General Gage was sending a report too. What did it say?", "People often believe the first story they hear."]

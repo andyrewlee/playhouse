@@ -105,8 +105,8 @@
         "say": "Which line best proves this claim? The colonists wanted a say in their laws.",
         "options": [
           { "text": "\"He has dissolved Representative Houses repeatedly\"" },
-          { "text": "\"He has plundered our seas\"" },
-          { "text": "\"For cutting off our Trade\"" }
+          { "text": "\"He has plundered our seas, ravaged our Coasts, burnt our towns\"" },
+          { "text": "\"For cutting off our Trade with all parts of the world\"" }
         ],
         "answer": 0,
         "hints": ["Representative houses were the colonies' own assemblies. What did they do?", "Which line is about people who make laws?"]
@@ -115,9 +115,9 @@
         "type": "choose",
         "say": "Why did a crowd in New York pull down the king's statue?",
         "options": [
-          { "text": "It was blocking the road" },
+          { "text": "George Washington had ordered them to" },
           { "text": "They no longer wanted him as their ruler" },
-          { "text": "The king had asked for it back" }
+          { "text": "They wanted the gold to pay the soldiers" }
         ],
         "answer": 1,
         "hints": ["What had they just heard read aloud?", "The Declaration said he was unfit to rule. What did the statue stand for?"]

@@ -108,7 +108,7 @@
         "options": [
           { "text": "Students may do anything at school" },
           { "text": "It was quiet speech that didn't stop anyone from learning" },
-          { "text": "The justices liked the color" }
+          { "text": "Most people in the city agreed with them" }
         ],
         "answer": 1,
         "hints": ["Did the armbands say something without words?", "The justices asked whether anyone's learning was stopped. Was it?"]
@@ -129,8 +129,8 @@
         "say": "Everyone has the right to a jury trial. What does that right need?",
         "options": [
           { "text": "People willing to serve on juries" },
-          { "text": "A bigger courthouse" },
-          { "text": "A new president" }
+          { "text": "Judges who decide every case alone" },
+          { "text": "A vote by the whole town" }
         ],
         "answer": 0,
         "hints": ["Who sits on a jury?", "If everyone stayed home, could there be a trial by jury?"]
