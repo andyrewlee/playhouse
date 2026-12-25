@@ -78,6 +78,42 @@ describe("math tools", () => {
 		)
 	})
 
+	test("graphs and coins are drawn whole, and a graph that would not fit is refused", () => {
+		const bars = [
+			{ label: "cats", value: 7 },
+			{ label: "guinea pigs", value: 4 },
+			{ label: "fish", value: 0 },
+		]
+		const bar = { kind: "graph", as: "bar", title: "Pets on our street", bars } as const
+		const picture = { ...bar, as: "picture", step: 2 } as const
+		for (const model of [bar, picture] as unknown as Model[]) {
+			expect(modelProblem(model)).toBeUndefined()
+			const art = modelArt(model)
+			for (const text of art.texts) {
+				const half = (text.text.length * text.size * 0.58) / 2
+				expect(text.x - half).toBeGreaterThanOrEqual(-1)
+				expect(text.x + half).toBeLessThanOrEqual(art.w + 1)
+				expect(text.y + text.size / 2).toBeLessThanOrEqual(art.h)
+			}
+		}
+		// 3 and a half, 2 and none, then one for the key
+		const drawn = modelArt(picture as unknown as Model).prims
+		expect(drawn.filter((prim) => prim.t === "circle")).toHaveLength(3 + 2 + 1)
+		expect(drawn.filter((prim) => prim.t === "path")).toHaveLength(1)
+		expect(modelProblem({ ...bar, bars: [bars[0]!, { label: "ants", value: 60 }] })).toContain("10")
+		expect(modelProblem({ ...picture, bars: [...bars], step: 5 } as Model)).toContain("half")
+		const coins: Model = { kind: "coins", coins: ["quarter", "dime", "dime", "penny"] }
+		expect(modelArt(coins).texts.map((t) => t.text)).toEqual(["25¢", "10¢", "10¢", "1¢"])
+		expect(modelLabel(coins)).toBe("a quarter, a dime, a dime, a penny")
+	})
+
+	test("a shape cut unevenly has parts of different sizes, and its name doesn't say so", () => {
+		const cut: Model = { kind: "fraction", parts: 3, shaded: 0, uneven: true }
+		const sizes = modelArt(cut).prims.map((prim) => JSON.stringify(prim))
+		expect(new Set(sizes).size).toBe(3)
+		expect(modelLabel(cut)).toBe("a bar cut in 3, with 0 shaded")
+	})
+
 	test("each is drawn inside its box, with nothing that isn't a number", () => {
 		for (const tool of [...TOOLS, { kind: "angle", degrees: 120 } as const]) {
 			const art = modelArt(tool)

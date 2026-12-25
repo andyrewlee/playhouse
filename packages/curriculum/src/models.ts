@@ -8,8 +8,14 @@
 import * as Schema from "effect/Schema"
 
 export type Model =
-	/** `shaded` of `parts` equal parts of one whole. */
-	| { kind: "fraction"; parts: number; shaded: number; as?: "bar" | "circle" }
+	/** `shaded` of `parts` equal parts of one whole. `uneven`: seen, not set, cut in parts that aren't equal. */
+	| {
+			kind: "fraction"
+			parts: number
+			shaded: number
+			as?: "bar" | "circle"
+			uneven?: boolean
+	  }
 	/**
 	 * `from` to `to`, each unit cut in `parts` (default 1), with a point at `point`. With `xs`, a line plot
 	 * to look at: how many Xs stand above each mark, first to last, and no point.
@@ -25,6 +31,19 @@ export type Model =
 	| { kind: "angle"; degrees: number }
 	/** Seen, not set: a line, part of one, or two together, turned `turn` degrees (default 0). */
 	| { kind: "lines"; show: LinesShown; turn?: number }
+	/** Seen, not set: a bar graph or a picture graph. Its scale goes up by `step` (default 1). */
+	| {
+			kind: "graph"
+			as: "bar" | "picture"
+			title?: string
+			bars: { label: string; value: number }[]
+			step?: number
+	  }
+	/** Seen, not set: coins to count, in the order given. */
+	| { kind: "coins"; coins: Coin[] }
+
+export const COINS = ["penny", "nickel", "dime", "quarter"] as const
+export type Coin = (typeof COINS)[number]
 
 export const LINES_SHOWN = [
 	"point",
@@ -46,12 +65,15 @@ export const MODEL_KINDS = [
 	"base-ten",
 	"angle",
 	"lines",
+	"graph",
+	"coins",
 ] as const
 
 /** What each math tool shows, with an example: for agents. */
 export const MODEL_TOOLS: { readonly [K in Model["kind"]]: { about: string; example: Model } } = {
 	fraction: {
-		about: 'Equal parts of one whole, some colored. as: "bar" (the default) or "circle".',
+		about:
+			'Equal parts of one whole, some colored. as: "bar" (the default) or "circle". uneven: true cuts it in parts that are not equal, to look at.',
 		example: { kind: "fraction", parts: 4, shaded: 3 },
 	},
 	"number-line": {
@@ -80,6 +102,23 @@ export const MODEL_TOOLS: { readonly [K in Model["kind"]]: { about: string; exam
 		about: `A drawing for geometry, to look at. show: ${LINES_SHOWN.map((s) => `"${s}"`).join(", ")}. Give turn, in degrees, to tilt it.`,
 		example: { kind: "lines", show: "ray", turn: 30 },
 	},
+	graph: {
+		about:
+			'A graph to read. as: "bar" or "picture". Each bar has a short label and a value. step is what one line of the scale, or one picture, stands for (default 1); a picture graph can end in half a picture.',
+		example: {
+			kind: "graph",
+			as: "bar",
+			title: "Pets on our street",
+			bars: [
+				{ label: "cats", value: 7 },
+				{ label: "dogs", value: 4 },
+			],
+		},
+	},
+	coins: {
+		about: `Coins to look at and count: ${COINS.join(", ")}.`,
+		example: { kind: "coins", coins: ["quarter", "dime", "penny"] },
+	},
 }
 
 const opt = Schema.optionalKey
@@ -98,6 +137,7 @@ export const ModelSchema = Schema.Union([
 		parts: whole(1, 24),
 		shaded: whole(0, 24),
 		as: opt(Schema.Literals(["bar", "circle"])),
+		uneven: opt(Schema.Boolean),
 	}),
 	Schema.Struct({
 		kind: Schema.Literal("number-line"),
@@ -127,6 +167,19 @@ export const ModelSchema = Schema.Union([
 		show: Schema.Literals(LINES_SHOWN),
 		turn: opt(whole(0, 359)),
 	}),
+	Schema.Struct({
+		kind: Schema.Literal("graph"),
+		as: Schema.Literals(["bar", "picture"]),
+		title: opt(Schema.String),
+		bars: Schema.mutable(
+			Schema.Array(Schema.Struct({ label: Schema.String, value: whole(0, 1000) })),
+		),
+		step: opt(whole(1, 100)),
+	}),
+	Schema.Struct({
+		kind: Schema.Literal("coins"),
+		coins: Schema.mutable(Schema.Array(Schema.Literals(COINS))),
+	}),
 ])
 
 const TICKS = 40
@@ -135,7 +188,22 @@ const TICKS = 40
 export function modelProblem(model: Model): string | undefined {
 	switch (model.kind) {
 		case "fraction":
+			if (model.uneven && model.parts < 2) return "uneven needs 2 or more parts"
 			return model.shaded > model.parts ? "shaded can't be more than parts" : undefined
+		case "graph": {
+			const step = model.step ?? 1
+			if (model.bars.length < 2 || model.bars.length > 6) return "give 2 to 6 bars"
+			if (model.bars.some((b) => !b.label.trim() || b.label.length > 14))
+				return "every bar needs a label of 14 letters or fewer"
+			if ((model.title?.length ?? 0) > 40) return "a title can have at most 40 letters"
+			if (model.bars.some((b) => b.value > step * 10))
+				return "a bar can be at most 10 steps long: give a larger step"
+			return model.as === "picture" && model.bars.some((b) => (b.value * 2) % step !== 0)
+				? "each row of a picture graph must come out in whole or half pictures"
+				: undefined
+		}
+		case "coins":
+			return model.coins.length < 1 || model.coins.length > 12 ? "give 1 to 12 coins" : undefined
 		case "number-line": {
 			const parts = model.parts ?? 1
 			if (model.from >= model.to) return "from must be less than to"
@@ -187,6 +255,8 @@ export function markName(m: Extract<Model, { kind: "number-line" }>, mark: numbe
 export function modelLabel(model: Model): string {
 	switch (model.kind) {
 		case "fraction":
+			if (model.uneven)
+				return `a ${model.as === "circle" ? "circle" : "bar"} cut in ${model.parts}, with ${model.shaded} shaded`
 			return `a ${model.as === "circle" ? "circle" : "bar"} in ${plural(model.parts, "equal part")}, ${model.shaded} shaded`
 		case "number-line":
 			if (model.xs)
@@ -214,6 +284,10 @@ export function modelLabel(model: Model): string {
 			return `an angle of ${model.degrees} degrees`
 		case "lines":
 			return LINES_LOOK[model.show]
+		case "graph":
+			return `a ${model.as} graph${model.title ? `, ${model.title}` : ""}: ${model.bars.map((b) => `${b.label} ${b.value}`).join(", ")}`
+		case "coins":
+			return model.coins.map((c) => `a ${c}`).join(", ")
 	}
 }
 
@@ -239,7 +313,26 @@ export function blankModel(model: Model): Model {
 			}
 		case "angle":
 		case "lines":
+		case "graph":
+		case "coins":
 			return model
+	}
+}
+
+/** Why a child can only look at this tool, or undefined for one they can set. */
+export function seenOnly(model: Model): string | undefined {
+	switch (model.kind) {
+		case "angle":
+		case "lines":
+		case "graph":
+		case "coins":
+			return model.kind
+		case "number-line":
+			return model.xs ? "line plot (xs)" : undefined
+		case "fraction":
+			return model.uneven ? "uneven fraction" : undefined
+		default:
+			return undefined
 	}
 }
 

@@ -5,6 +5,7 @@ import {
 	gridProblems,
 	modelProblem,
 	runProgram,
+	seenOnly,
 	toBlocks,
 	type DebugStep,
 	type Direction,
@@ -56,6 +57,7 @@ export function screenProblems(s: Screen): string[] {
 	const p: string[] = toolProblems(s)
 	if (typeof s.say !== "string") p.push("say is not a string")
 	if (s.type !== "story" && s.type !== "done" && !s.say?.trim()) p.push("empty say")
+	if (s.look !== undefined && !visualOk(s.look)) p.push("look is not a picture")
 	const inRange = (a: unknown, len: number) => isInt(a) && a >= 0 && a < len
 	switch (s.type) {
 		case "show": {
@@ -143,14 +145,8 @@ export function screenProblems(s: Screen): string[] {
 			break
 		}
 		case "model": {
-			if (
-				s.model.kind === "angle" ||
-				s.model.kind === "lines" ||
-				(s.model.kind === "number-line" && s.model.xs)
-			)
-				p.push(
-					`model ${s.model.kind === "number-line" ? "line plot (xs)" : s.model.kind} can be shown but not set; use it in a choose screen`,
-				)
+			const seen = seenOnly(s.model)
+			if (seen) p.push(`model ${seen} can be shown but not set; use it in a choose screen`)
 			if (s.model.kind === "array" && (s.model.rows > 10 || s.model.columns > 10))
 				p.push("model array can be built up to 10 by 10")
 			break

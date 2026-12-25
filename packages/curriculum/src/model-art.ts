@@ -3,7 +3,7 @@
  * buttons over it, and the printables draw the same lines on paper.
  */
 import type { Paint, Prim } from "@playhouse/art"
-import { markName, type Model } from "./models"
+import { markName, type Coin, type Model } from "./models"
 
 export interface ModelText {
 	readonly x: number
@@ -69,10 +69,107 @@ const plane = (m: Extract<Model, { kind: "coordinate-plane" }>) => {
 	}
 }
 
+/** Drawn as their real sizes compare: a dime is the smallest. */
+const COIN: Readonly<Record<Coin, { r: number; fill: Paint; worth: string }>> = {
+	penny: { r: 15.5, fill: "orange", worth: "1¢" },
+	nickel: { r: 17.5, fill: "gray", worth: "5¢" },
+	dime: { r: 14.5, fill: "gray", worth: "10¢" },
+	quarter: { r: 20, fill: "gray", worth: "25¢" },
+}
+
+type Graph = Extract<Model, { kind: "graph" }>
+const GRAPH_PAINT: readonly Paint[] = ["blue", "red", "green", "yellow", "purple", "orange"]
+/** The largest size at which words this long fit in `room`. */
+const fitted = (text: string, room: number, most: number) =>
+	n2(Math.min(most, room / Math.max(1, text.length * 0.58)))
+
+function barGraph(m: Graph): ModelDrawing {
+	const step = m.step ?? 1
+	const lines = Math.max(1, Math.ceil(Math.max(...m.bars.map((b) => b.value)) / step))
+	const top = m.title ? 20 : 8
+	const [left, w, gap] = [26, 230, 11]
+	const base = top + lines * gap
+	const slot = (w - left - 4) / m.bars.length
+	const labelSize = Math.min(...m.bars.map((b) => fitted(b.label, slot - 2, 10)))
+	const prims: Prim[] = []
+	const texts: ModelText[] = m.title
+		? [{ x: w / 2, y: 9, size: fitted(m.title, w - 8, 11), text: m.title }]
+		: []
+	for (let i = 0; i <= lines; i++) {
+		const y = base - i * gap
+		prims.push(line(left, y, w - 4, y, i === 0 ? 2.2 : 0.6))
+		texts.push({ x: left - 11, y, size: 8.5, text: String(i * step) })
+	}
+	prims.push(line(left, top - 2, left, base, 2.2))
+	m.bars.forEach((bar, i) => {
+		const high = (bar.value / step) * gap
+		const x = left + i * slot + slot * 0.2
+		if (high > 0)
+			prims.push(box(x, base - high, slot * 0.6, high, GRAPH_PAINT[i % GRAPH_PAINT.length]!, 1.6))
+		texts.push({ x: left + (i + 0.5) * slot, y: base + 9, size: labelSize, text: bar.label })
+	})
+	return { w, h: base + 18, prims, texts }
+}
+
+function pictureGraph(m: Graph): ModelDrawing {
+	const step = m.step ?? 1
+	const top = m.title ? 20 : 4
+	const [left, w, row] = [66, 236, 19]
+	const prims: Prim[] = []
+	const texts: ModelText[] = m.title
+		? [{ x: w / 2, y: 9, size: fitted(m.title, w - 8, 11), text: m.title }]
+		: []
+	const labelSize = Math.min(...m.bars.map((b) => fitted(b.label, left - 6, 10)))
+	m.bars.forEach((bar, i) => {
+		const y = top + (i + 0.5) * row
+		texts.push({ x: left / 2, y, size: labelSize, text: bar.label })
+		const pictures = bar.value / step
+		for (let k = 0; k < Math.floor(pictures); k++)
+			prims.push(dot(left + 10 + k * 16, y, 6.5, "yellow", 1.4))
+		if (pictures % 1 !== 0) {
+			const x = left + 10 + Math.floor(pictures) * 16
+			prims.push(path(`M${x} ${n2(y - 6.5)} A6.5 6.5 0 0 0 ${x} ${n2(y + 6.5)} Z`, "yellow", 1.4))
+		}
+		prims.push(line(2, top + (i + 1) * row, w - 2, top + (i + 1) * row, 0.5))
+	})
+	const base = top + m.bars.length * row
+	prims.push(line(left, top, left, base, 1.6), dot(w / 2 - 24, base + 11, 6.5, "yellow", 1.4))
+	texts.push({ x: w / 2 + 8, y: base + 11, size: 10, text: `= ${step}` })
+	return { w, h: base + 21, prims, texts }
+}
+
 /** `spare`: how much of an array's empty grid to show, for a child to choose from. */
 export function modelArt(m: Model, spare?: { rows: number; columns: number }): ModelDrawing {
 	switch (m.kind) {
 		case "fraction": {
+			if (m.uneven) {
+				// each part is a different size, the first the largest
+				const sizes = Array.from({ length: m.parts }, (_, i) => m.parts + 1 - i)
+				const all = sizes.reduce((sum, n) => sum + n, 0)
+				const cut = (i: number) => sizes.slice(0, i).reduce((sum, n) => sum + n, 0) / all
+				const fill = (i: number): Paint => (i < m.shaded ? "blue" : "white")
+				if (m.as !== "circle") {
+					const wide = BAR.w - BAR.x * 2
+					return {
+						w: BAR.w,
+						h: BAR.h,
+						texts: [],
+						prims: sizes.map((n, i) =>
+							box(BAR.x + cut(i) * wide, BAR.y, (n / all) * wide, BAR.h - BAR.y * 2, fill(i), 2.5),
+						),
+					}
+				}
+				const prims = sizes.map((n, i): Prim => {
+					const [x1, y1] = around(50, 50, 44, cut(i))
+					const [x2, y2] = around(50, 50, 44, cut(i + 1))
+					return path(
+						`M50 50 L${x1} ${y1} A44 44 0 ${n / all > 0.5 ? 1 : 0} 1 ${x2} ${y2} Z`,
+						fill(i),
+						2.5,
+					)
+				})
+				return { w: 100, h: 100, prims, texts: [] }
+			}
 			if (m.as === "circle") {
 				const prims = Array.from({ length: m.parts }, (_, i): Prim => {
 					const fill: Paint = i < m.shaded ? "blue" : "white"
@@ -240,6 +337,23 @@ export function modelArt(m: Model, spare?: { rows: number; columns: number }): M
 					line(50, 50, x, y, 3.5),
 					dot(50, 50, 3, "ink", 1),
 				],
+			}
+		}
+		case "graph":
+			return m.as === "bar" ? barGraph(m) : pictureGraph(m)
+		case "coins": {
+			// biggest coins 40 wide, six to a row
+			const across = Math.min(6, m.coins.length)
+			const rows = Math.ceil(m.coins.length / 6)
+			const at = (i: number) => [22 + (i % 6) * 42, 22 + Math.floor(i / 6) * 42] as const
+			return {
+				w: across * 42 + 2,
+				h: rows * 42 + 2,
+				prims: m.coins.map((coin, i) => dot(...at(i), COIN[coin].r, COIN[coin].fill, 2)),
+				texts: m.coins.map((coin, i) => {
+					const [x, y] = at(i)
+					return { x, y, size: 11, text: COIN[coin].worth }
+				}),
 			}
 		}
 		case "lines": {

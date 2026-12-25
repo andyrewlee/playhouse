@@ -1000,6 +1000,11 @@ export const ScreenPlayerNoDeps = Html.component({
 					.key(`body-${key}`)
 					.class("sp-body")
 					.children(
+						screen.look &&
+							h.div
+								.key("look")
+								.class("sp-show sp-look")
+								.children(h.span.children(Pic(h, screen.look as Visual))),
 						storyPage
 							? h.div
 									.class("sp-show")

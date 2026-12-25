@@ -116,6 +116,7 @@ const base = {
 	hints: opt(mut(Schema.String)),
 	praise: opt(Schema.String),
 	parentCard: opt(Schema.String),
+	look: opt(VisualSchema),
 }
 
 const screen = <T extends string, F extends Schema.Struct.Fields>(type: T, fields: F) =>

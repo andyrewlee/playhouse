@@ -88,6 +88,8 @@ interface ScreenBase {
 	praise?: string
 	/** Optional question for the grown-up to ask off screen. */
 	parentCard?: string
+	/** A picture kept in sight above the task: the graph, the coins or the shape the question is about. */
+	look?: Visual
 }
 
 /** The shared interactive screen types every level's lessons are converted into. */
