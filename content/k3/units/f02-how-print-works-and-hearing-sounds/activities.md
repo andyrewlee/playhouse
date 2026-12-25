@@ -73,7 +73,7 @@ These games are for play time, on top of the 15-minute lessons. Four of them (Fi
 **How to play**
 
 1. Players take turns as the sentence maker. The maker says a short sentence ("I like pizza.") and guesses out loud how many jumps it will take.
-2. Write one word on each sheet and lay them in a line on the floor with gaps between.
+2. Write one word on each sheet and tape them in a line on the floor with gaps between, because loose paper slides.
 3. The other player jumps onto one sheet for each word while everyone says the sentence together. Count the jumps.
 4. If the maker's guess was exactly right, the maker scores a point. Point to the gaps: "Each space shows where one word ends."
 5. Swap makers. The first to 3 points wins. A long sentence is harder to guess, so each maker chooses how long to go.

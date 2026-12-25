@@ -155,7 +155,7 @@ Two players. On your turn, flip a first-letter tile and choose which chunk to pu
 
 ### Rug Hug (4 min)
 
-**You need:** a rug or towel, the word cards from all three families spread out across the room
+**You need:** a rug or towel, the word cards from all three families spread out on chairs and tables, not underfoot
 
 Call a family ("-ug!"). Your child races to find a card from that family, reads it, and brings it back to the rug before you count to 10. If the card says hug, they get to give you a big one. Then they call a family and you race. Once, bring back a wrong card so they can catch it.
 

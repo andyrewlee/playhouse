@@ -158,7 +158,7 @@ Two players take turns being the caller. The caller draws two picture cards, pic
 
 ### Salt tray spelling (4 min)
 
-**You need:** a baking tray with a thin layer of salt, sugar or shaving cream
+**You need:** a baking tray with a thin layer of salt, sugar or shaving cream (sugar if your child still tastes everything)
 
 Say a short a word. Your child says the sounds and writes the word with one finger, starting each letter at the top. Shake the tray to erase. After three words, they say a word for you to write and check your letters.
 

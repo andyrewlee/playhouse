@@ -60,7 +60,7 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 **Make it harder:** Mix in short a and i words, and add a 'lily flower' pad where the frog must read two words to stay.
 
-**Safety:** Plates can slip on a smooth floor. Use them on carpet or grass.
+**Safety:** Plates slide underfoot. Tape them down, or hop beside them.
 
 ## Hot Pot Soup
 

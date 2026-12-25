@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. On a scrap of paper write a pretend shopping list: "muffins 41". Pour a thin layer of salt (or sugar) on a baking tray. Set out the double ten frame mat, 20 counters or dried beans, a pencil, paper, a pad of sticky notes and number cards 11 to 20. Print the numeral writing page for Day 2.
+Five minutes. On a scrap of paper write a pretend shopping list: "muffins 41". Pour a thin layer of salt on a baking tray (sugar if your child still tastes everything). Set out the double ten frame mat, 20 counters or dried beans, a pencil, paper, a pad of sticky notes and number cards 11 to 20. Print the numeral writing page for Day 2.
 
 ## Questions to ask
 

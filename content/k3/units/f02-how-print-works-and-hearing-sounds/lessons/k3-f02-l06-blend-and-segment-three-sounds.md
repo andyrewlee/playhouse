@@ -157,7 +157,7 @@ On your turn, choose a pile and take its top card. Say the word, then push one c
 
 ### Three-Square Jump (4 min)
 
-**You need:** three sheets of paper on the floor in a row
+**You need:** three sheets of paper taped to the floor in a row
 
 Say a word. Your child jumps onto one sheet for each sound, left to right, saying the sound as they land, then turns around and shouts the whole word. Then they say a word and you jump. Land on the wrong number of sheets once, on purpose, so they can catch you.
 

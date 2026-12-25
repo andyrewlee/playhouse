@@ -11,7 +11,7 @@ This check covers: **RF.K.3b** (Associate the long and short sounds with the com
 
 ## Unit check: How to run it
 
-- Lay paper 'lily pads' on the floor; your child hops to a new pad for each part. Everything they read uses short a, i and o words and the sight words taught so far.
+- Tape paper 'lily pads' to the floor, because loose paper slides; your child hops to a new pad for each part. Everything they read uses short a, i and o words and the sight words taught so far.
 - If your child fades, stop where you are in the play order and finish the next day.
 - Pick a time when your child is rested and fed, such as mid-morning. Sit side by side, not across a table, so it feels like playing together.
 - Call it a game, never a test. Say: 'I want to see all the things you've learned. Let's play!'

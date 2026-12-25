@@ -67,7 +67,7 @@ These are for play time, on top of the 15-minute lessons. Four of them are real 
 **Materials**
 
 - A baking tray or shallow box
-- Salt, sugar or sand (a thin layer)
+- Salt, sugar or sand, a thin layer (sugar if your child still tastes everything)
 - Numeral writing practice as a model (printable `k3-pr-number-writing`: Numeral writing practice 0 to 20)
 
 **How to play**

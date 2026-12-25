@@ -128,7 +128,7 @@ On day 2, play Loop Hop to Ten (below). Then do the worksheet. Some app grids on
 
 ### Loop Hop to Ten (7 min)
 
-**You need:** 10 paper plates or sticky notes numbered 1 to 10 in a line on the floor, 2 dice, a star sticker on plates 4 and 8
+**You need:** 10 paper plates (taped down) or sticky notes numbered 1 to 10 in a line on the floor, 2 dice, a star sticker on plates 4 and 8
 
 Two players start behind plate 1. On your turn, roll both dice and choose one of them as your loop number. Say your loop out loud ("hop x3!"), then hop that many plates, counting each hop. You must land exactly on 10 to win, so near the end pick the die that fits, or pass if neither does. Land on a star plate and you take another turn. First to land exactly on 10 wins.
 

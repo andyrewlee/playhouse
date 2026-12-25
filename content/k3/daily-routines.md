@@ -105,7 +105,7 @@ Move to the next row early when your child counts the current range on their own
 
 **Why.** In 5-year-olds, printing letters by hand, but not tracing or typing them, recruited the brain's letter-reading network afterward (James & Engelhardt, 2012). Explicit handwriting teaching improves legibility, and practice with motor games alone does not (Santangelo & Graham, 2016). Children who can copy the nine basic shapes copy letters better (Daly, Kelley & Krauss, 2003). The writing practice guide includes handwriting in daily writing time (Graham et al., 2012). No letter order is proven best, so letters are grouped by shared strokes, your child's name letters first, at about 3 to 4 letters a week (Demchak & Solari, 2025).
 
-**Materials:** k3-pr-handwriting (per letter: dotted traces, faint dots, copy-beside-a-model rows, one from-memory box, green start dots and numbered arrows), k3-pr-number-writing, k3-pr-writing-paper, a short pencil or crayon, a tray of salt or sand.
+**Materials:** k3-pr-handwriting (per letter: dotted traces, faint dots, copy-beside-a-model rows, one from-memory box, green start dots and numbered arrows), k3-pr-number-writing, k3-pr-writing-paper, a short pencil or crayon, a tray of salt or sand (sugar if your child still tastes everything: mouthfuls of salt can make a small child sick).
 
 ### The order
 

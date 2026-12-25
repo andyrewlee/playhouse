@@ -74,7 +74,7 @@ Every field is described in [docs/content-format.md](../../docs/content-format.m
 # <title>
 
 ## At a glance
-One or two sentences a busy parent can read in 10 seconds.
+One or two sentences a busy parent can read in 10 seconds. Then, as its own paragraph, `**The one thing:** ...`: the single trick or trap a parent who reads nothing else must know, not said twice.
 
 ## Objective
 Child-friendly "I can..." plus a parent version.

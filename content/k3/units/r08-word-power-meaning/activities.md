@@ -98,7 +98,7 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 **How to play**
 
 1. Before you go, pick three feel and look words together: soft, bumpy and shiny. Draw a tiny sign for each on the bag (a cloud, a bump, a star).
-2. On the walk, your child collects one small thing for each word that they can carry home: a fuzzy leaf, a bumpy pinecone, a shiny pebble.
+2. On the walk, your child collects one small thing for each word that they can carry home: a fuzzy leaf, a bumpy pinecone, a shiny pebble. Skip berries and mushrooms, and look, don't taste.
 3. For things your child can't carry (a soft cat, a shiny car), they say the sentence and you draw a tally on the bag.
 4. At home, your child lays their finds on the table under the three words and tells someone in the family about each one: "This pinecone is bumpy because it has lots of points."
 5. Keep the best find on a windowsill all week and use its word whenever you pass it.

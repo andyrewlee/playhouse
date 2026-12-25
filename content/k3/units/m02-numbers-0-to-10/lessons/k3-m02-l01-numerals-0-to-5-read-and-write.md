@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. Find the TV remote (or a calculator). Cut out number cards 0 to 5. Pour a thin layer of salt into a baking tray. Set out 6 small plates or paper squares, about 15 crackers, sticky notes and a pencil. Print the Write 0 to 5 page for Day 2.
+Five minutes. Find the TV remote (or a calculator). Cut out number cards 0 to 5. Pour a thin layer of salt into a baking tray (sugar if your child still tastes everything). Set out 6 small plates or paper squares, about 15 crackers, sticky notes and a pencil. Print the Write 0 to 5 page for Day 2.
 
 Learn the stroke chants so you can say them without looking: 1 "Start at the top, straight down." 4 "Down, across, then a long line down." 0 "Start at the top, curve around and close it, like an egg." 2 "Around the top and slide to the corner, then straight across." 3 "Around a little hill, around another little hill." 5 "Down, around his belly, then put on his hat."
 

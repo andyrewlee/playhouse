@@ -158,7 +158,7 @@ Two players. The builder makes a word with tiles (cat), the guesser reads it and
 
 ### Cushion Hop Chain (5 min)
 
-**You need:** 6 couch cushions or pillows on the floor, word cards pin, pan, pen, pet, pot, pop
+**You need:** 6 couch cushions or pillows on a rug, so they don't slide, word cards pin, pan, pen, pet, pot, pop
 
 Put one card on each cushion in chain order. To hop to the next one, your child reads the new word and calls out which spot changed: "Pan! The middle!" Then they lay the cards out in a new order for you, and you hop while they check.
 

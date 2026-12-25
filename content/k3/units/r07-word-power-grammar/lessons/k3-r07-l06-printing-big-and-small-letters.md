@@ -16,7 +16,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. Pour a thin layer of salt, sugar or rice into a baking tray. On a sheet of primary writing paper, trace the top line in blue, the dashed middle line in green and the bottom line in brown: sky, fence and ground. Pull 12 letter cards for the game: B, D, E, G, M, R and b, f, g, h, p, y. Write your child's letter guess on a sticky note in Step 1.
+Five minutes. Pour a thin layer of salt, sugar or rice into a baking tray (sugar if your child still tastes everything). On a sheet of primary writing paper, trace the top line in blue, the dashed middle line in green and the bottom line in brown: sky, fence and ground. Pull 12 letter cards for the game: B, D, E, G, M, R and b, f, g, h, p, y. Write your child's letter guess on a sticky note in Step 1.
 
 ## Questions to ask
 

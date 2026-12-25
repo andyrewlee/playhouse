@@ -4,7 +4,7 @@
 
 1. Read Day 1 of the first math lesson and the first phonics lesson. It takes about 10 minutes.
 2. Print the cards for those two lessons, and the lesson pages. **No printer?** Write letters and numbers on index cards or sticky notes.
-3. Put these in a box: index cards, sticky notes, paper, short pencils, crayons, tape, scissors, a stuffed animal (the lessons call it Teddy), about 30 small things to count, two plates, a die, and a tray with a little salt.
+3. Put these in a box: index cards, sticky notes, paper, short pencils, crayons, tape, scissors, a stuffed animal (the lessons call it Teddy), about 30 small things to count, two plates, a die, and a tray with a little salt (sugar if your child still tastes everything).
 4. Borrow two or three picture books, one of them about real things such as animals or weather.
 5. In the first days, play the short games in "Beginning of Kindergarten diagnostic", further down this guide. They tell you which early lessons to shorten. The review box in Daily routines can wait until week 2.
 
