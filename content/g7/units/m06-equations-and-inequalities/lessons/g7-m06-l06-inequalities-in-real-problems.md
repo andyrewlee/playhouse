@@ -34,7 +34,7 @@ About 10 minutes.
 
 **Say:** "The handle holds at most 3.2 kg, which is 3,200 grams. How many cans can go in? Guess first."
 
-**Your child:** Often "7 or 8", from 3,200 ÷ 425. Write it down. Many children forget the basket's own weight; let the scale show them.
+**Your child:** Often "7 or 8", from 3,200 ÷ 425. Write it down. Many children forget the basket's own weight; let the scale show them. If yours takes the basket off first and says 6, ask how sure they are, then let the scale decide.
 
 ### Step 2. Load: add cans and watch the scale (10 min)
 

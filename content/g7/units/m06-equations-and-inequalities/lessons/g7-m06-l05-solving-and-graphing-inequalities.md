@@ -33,7 +33,7 @@ About 10 minutes.
 
 **Say:** "Teddy says: 2 is less than 5, so −2 must be less than −5. Negatives work the same way. What do you think?"
 
-**Your child:** Many children agree with Teddy at first, because 2 is less than 5. Don't correct them. Say "Let's walk it and find out."
+**Your child:** Many children agree with Teddy at first, because 2 is less than 5. Don't correct them. Say "Let's walk it and find out." If yours says no at once, ask "Why does the order turn around?" and use the walk to test their reason.
 
 ### Step 2. Walk: mirror moves on the floor line (9 min)
 

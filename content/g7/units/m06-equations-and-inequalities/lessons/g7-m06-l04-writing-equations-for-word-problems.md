@@ -41,7 +41,7 @@ About 10 minutes.
 
 **Do:** Read the pizza card. Your child sticks a $4.50 note at the top of a sheet of paper, then adds $12.75 notes under it one at a time, saying the running total, until it reaches $55.50.
 
-**Your child:** "4.50, then 17.25, 30.00, 42.75, 55.50. Four pizza notes, so 4 pizzas." Some children start the first total at 12.75 and forget the fee; point to the top note: "Did we pay this one?"
+**Your child:** "4.50, then 17.25, 30.00, 42.75, 55.50. Four pizza notes, so 4 pizzas." Some children start the first total at 12.75 and forget the fee; point to the top note: "Did we pay this one?" If yours says 4 before the notes are out, ask how, let the notes prove it, and go on.
 
 **Say:** "How many notes did you stick on altogether, and why was one of them different?"
 
