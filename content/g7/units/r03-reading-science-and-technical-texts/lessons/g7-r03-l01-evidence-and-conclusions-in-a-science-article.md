@@ -115,7 +115,7 @@ The yellows and oranges change less from year to year, because they do not depen
 
 **Say:** "Three times a week, you'll read a science text alone for about 20 minutes and log it. By the end of this unit, I want to see fewer marks in the Help column."
 
-**Your child:** Often reaches for a story with a science setting. Ask "Does it explain how something works, with evidence? Then it counts."
+**Your child:** Often reaches for a story with a science setting. Ask "Does it explain how something works, with evidence? Then it counts." It can be about what they already love: how a game console draws a picture, how paint gets its color, how a bicycle shifts gears.
 
 ## Day 2: Practice
 

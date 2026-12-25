@@ -74,7 +74,7 @@ Pasteur's results helped persuade scientists that germs come from other germs, a
 
 **Say:** "Don't tell me what the section says. Tell me what it does for the reader."
 
-**Your child:** "The old idea explains what people believed. A first test describes Redi's experiment and what he found." A common first try for The problem of the broth is "more about broth." Ask "What does this section do to Redi's answer? Does it finish the story or open a new problem?" It's the complication that sets up Pasteur.
+**Your child:** "The old idea explains what people believed. A first test describes Redi's experiment and what he found." A common first try for The problem of the broth is "more about broth." Ask "What does this section do to Redi's answer? Does it finish the story or open a new problem?" It's the complication that sets up Pasteur. If your child asks how the very first living things began, say that is a different question. Pasteur's flasks show only that microbes don't appear on their own in boiled broth.
 
 ### Step 3. Pull one out: what does a reader lose? (8 min)
 

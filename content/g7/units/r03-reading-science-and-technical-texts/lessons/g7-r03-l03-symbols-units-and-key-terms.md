@@ -106,7 +106,7 @@ A wall charger usually lists an input and an output. A wavy line, ~, stands for 
 
 **Say:** "What did you have right at the start? What do you know now that you didn't?"
 
-**Your child:** "5 V is the push and 2 A is how much current, so it gives 10 W. The ~ and 50/60 Hz on the input mean it plugs into the wall's alternating current."
+**Your child:** "5 V is the push and 2 A is how much current, so it gives 10 W. The ~ and 50/60 Hz on the input mean it plugs into the wall's alternating current." A newer charger may list several pairs, such as 5 V 3 A and 9 V 3 A. It can give any one of them, and the device asks for the one it needs. Work out the watts for each.
 
 ## Day 2: Practice
 

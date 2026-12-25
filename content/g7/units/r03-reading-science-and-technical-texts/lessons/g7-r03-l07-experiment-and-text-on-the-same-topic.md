@@ -112,7 +112,7 @@ Your child rereads the text on their own and looks over the observation chart. T
 6. No. Both have the same shape, but the stack is heavier for the same surface, so air resistance slows it less. The text's claim is that weight makes no difference without air; with air, size and shape for its weight matter.
 7. Answers vary. Seeing the two fall side by side, slowly, and land together is direct, convincing evidence; you can see the Moon's weak gravity. The text gives the background and the explanation.
 8. Answers vary. Look for at least one point in each category, each with a specific detail.
-9. Answers vary. Look for a realistic goal, such as three reads a week of 20 minutes, from a named kind of text.
+9. Answers vary. Look for a realistic goal, such as three reads a week of 20 minutes, from a named kind of text. If the log is nearly empty, skip the lecture. Pick one fixed time together, such as right after lunch, and start again this week.
 
 **On the screen:** The drop game asks your child to sort what came from the drops, the text or both, say what a drop rules out, and explain an experiment result with the text.
 

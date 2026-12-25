@@ -186,7 +186,7 @@ Write these 15 statements on cards, without the headings:
 - **Judgment:** "Most doctors judge that sleep helps memory, from many studies." "Protection from flies is the best-supported reason for stripes." "Stripes don't seem to fool lions well, since lions catch plenty of zebras." "The clouds and falling air pressure tell forecasters to expect rain tonight." "Judging by its test scores and crash reports, this is a safe car."
 - **Speculation:** "Maybe there's life on a moon of Jupiter." "Perhaps stripes help zebras recognize one another." "Striped coats might one day protect cattle from flies." "Maybe people will live on Mars in a hundred years." "Perhaps dogs dream about the park."
 
-Shuffle. On each turn, the reader flips a card and reads it; every player secretly bets 1 to 3 beans on fact, judgment or speculation, then all reveal. A right bet stays yours and wins the same number of beans from the middle; a wrong bet goes to the middle. Then the reader must say what the statement is based on; if they can, they take one bean from the middle. The player with the most beans after all cards wins.
+Shuffle. On each turn, the reader flips a card and reads it; every player secretly bets 1 to 3 beans on fact, judgment or speculation, then all reveal. A right bet stays yours and wins the same number of beans from the middle; a wrong bet goes to the middle. Then the reader must say what the statement is based on; if they can, they take one bean from the middle. The player with the most beans after all cards wins. If your family would rather not bet, give 2 beans for each right answer instead.
 
 ### Science news sorting (12 min)
 
