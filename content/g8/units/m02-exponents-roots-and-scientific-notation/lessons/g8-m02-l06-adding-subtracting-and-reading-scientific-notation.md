@@ -99,7 +99,7 @@ About 10 minutes.
 
 **Say:** "Which is better, and why?"
 
-**Your child:** "25 millimeters. I can see it on a ruler. It's a little less than a fingernail grows in a year."
+**Your child:** "25 millimeters. I can see it on a ruler. It's less than a fingernail grows in a year."
 
 **Say:** "A phone holds 1.28 × 10¹¹ bytes. A gigabyte is 10⁹ bytes. What's a better way to say it?"
 

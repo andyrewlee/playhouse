@@ -33,7 +33,7 @@ About 10 minutes.
 
 **Say:** "Which one doesn't belong? There's more than one right answer. Find a reason for each card."
 
-**Your child:** "27 is the only odd one." "50 is the only one I can't get by multiplying a number by itself." Push for all four: 16 is the only one under 20, and 64 is the strange one: it is 8 × 8 and also 4 × 4 × 4. Say "Let's check that with blocks."
+**Your child:** "27 is the only odd one." "50 is the only one that isn't some whole number times itself, even three times." Push for all four: 16 is the only one under 20, and 64 is the strange one: it is 8 × 8 and also 4 × 4 × 4. Say "Let's check that with blocks."
 
 ### Step 2. Build: flat squares and solid cubes (9 min)
 

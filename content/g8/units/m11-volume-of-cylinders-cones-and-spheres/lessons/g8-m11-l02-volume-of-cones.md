@@ -109,7 +109,7 @@ Use the printed page or copy the problems out. Your child writes the matching cy
 
 **Answer key:** 1. 1/3 × 9π × 5 = 15π, about 47.1 cubic cm. 2. 1/3 × 36π × 10 = 120π, about 376.8 cubic inches. 3. r = 4, 1/3 × 16π × 9 = 48π, about 150.72 cubic cm. 4. 1/3 × 30 × 7 = 70 cubic cm. 5. 270 ÷ 3 = 90 cubic cm. 6. 1/3 × 16π × 6 = 32π, about 100.48 mL. 2,000 ÷ 100.48 is about 19.9, so 19 full cups. 7. r = 5, 1/3 × 25π × 3 = 25π, about 78.5 cubic meters. 8. h² + 25 = 169, so h = 12 cm. V = 1/3 × 25π × 12 = 100π, about 314 cubic cm. 9. They hold the same: the cone is 1/3 × 36π × 9 = 108π and the cylinder is 9π × 12 = 108π. 10. Imani took a third of the radius instead of a third of the whole volume. The right answer is 1/3 × 36π × 4 = 48π, about 150.72.
 
-In the lesson's app game, each cone sits beside its cylinder, just like the rice pour. Have your child write the cylinder's volume on paper before tapping the cone's.
+The lesson's app game gives each cone in words and numbers. Keep the paper cone and tube on the table, and have your child write the cylinder's volume on paper before tapping the cone's.
 
 ## If your child needs more support
 

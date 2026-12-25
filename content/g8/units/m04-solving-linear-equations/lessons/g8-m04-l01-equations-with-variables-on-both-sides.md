@@ -105,7 +105,7 @@ Your child works the printed page: write an equation for each story, solve with 
 
 **Answer key:** 1. 5x + 2 = 3x + 14, so 2x = 12 and x = 6 stickers (both have 32). 2. 8n − 3 = 5n + 9, so 3n = 12 and n = 4 apples (both have 29). 3. 5y = −25, y = −5. 4. 2m + 17 = 7m − 8, so 25 = 5m and m = 5 pencils (both have 27). 5. 16 = 4p, p = 4. 6. −12 = 2w, w = −6 (check: 4 × (−6) − 7 = −31 and 6 × (−6) + 5 = −31). 7. 35 = 7t, t = 5 hours, so at 11 a.m. (both towns are at 1 degree). 8. −16 = 4a, a = −4 (check: 24 − 4 = 20 and 8 + 12 = 20). 9. 5x = −15, x = −3 (check: −3 + 13 = 10 and 12 − 2 = 10). 10. Answers vary. One example: 3x + 1 = x − 3, since 3 × (−2) + 1 = −5 and −2 − 3 = −5.
 
-The app game (about 8 minutes) opens with the envelope picture, then moves to negatives like Steps 4 and 5. Keep scrap paper by the screen for checking both sides before tapping.
+The app game (about 8 minutes) opens with an envelope puzzle told in words, then moves to negatives like Steps 4 and 5. Keep scrap paper by the screen for checking both sides before tapping.
 
 ## If your child needs more support
 
@@ -155,7 +155,7 @@ Draw a table with three columns: input x, Program A (7x − 4) and Program B (3x
 
 **You need:** six envelopes, about 40 paper clips or dry beans, paper and a pencil
 
-Take turns being the builder and the solver. The builder turns away, puts the same number of clips (1 to 6) in every envelope used, and lays out two sides with equal totals and envelopes on both sides, such as five envelopes and 1 clip against two envelopes and 13 clips. The solver writes the equation and bets 1, 2 or 3 points before solving it on paper. Open one envelope to check: a right answer wins the bet, a wrong one gives the bet to the builder. Builders choose how sneaky to be; solvers choose how much to risk. First to 10 points wins.
+Take turns being the builder and the solver. The builder turns away, puts the same number of clips (1 to 6) in every envelope used, and lays out two sides with equal totals and envelopes on both sides, such as four envelopes and 1 clip against two envelopes and 9 clips. The solver writes the equation and bets 1, 2 or 3 points before solving it on paper. Open one envelope to check: a right answer wins the bet, a wrong one gives the bet to the builder. Builders choose how sneaky to be; solvers choose how much to risk. First to 10 points wins.
 
 ### Roll and Balance (8 min)
 

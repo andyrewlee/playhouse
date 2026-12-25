@@ -105,7 +105,7 @@ Print the page or write the problems out. Your child sketches each object, color
 
 **Answer key:** 1. The two ends make one whole sphere. Cylinder 4π × 6 = 24π, sphere 4/3 × 8π, about 10.67π. Total about 34.67π, about 108.85 cubic mm. 2. Cone 1/3 × 4π × 6 = 8π, scoop half of 4/3 × 8π, about 5.33π. Total about 13.33π, about 41.87 cubic inches. 3. Cylinder 9π × 10 = 90π, roof 1/3 × 9π × 2 = 6π. Total 96π, about 301.44 cubic meters. 4. π × 25 × 100 − π × 16 × 100 = 900π, about 2,826 cubic cm. 5. r = 1.5, V = 2.25π × 0.4 = 0.9π, about 2.826 cubic meters, which is 2,826 liters. 2,826 ÷ 15 = 188.4 minutes, about 3 hours and 8 minutes. 6. The clay is 9π × 4 = 36π. 4/3 × r³ = 36, so r³ = 27 and r = 3 cm. 7. A is 108π, about 339.12 cubic cm for $1, so about 339 per dollar. B is 160π, about 502.4 cubic cm for $1.50, so about 335 per dollar. Can A is a slightly better buy. 8. The funnel holds 120π. 36π × h = 120π, so h is about 3.33 cm. 9. The globe is about 166.67π, about 523.33 cubic cm. 523.33 − 50 = 473.33 cubic cm of water. 10. They hold the same: the sphere is 4/3 × 27π = 36π and the cylinder is 9π × 4 = 36π.
 
-The lesson's app game shows objects made of two or three solids. Your child sketches each one and colors the parts, as in Step 2, before tapping.
+The lesson's app game describes objects made of two solids, and tanks and jars to compare. Your child sketches each one and colors the parts, as in Step 2, before tapping.
 
 ## If your child needs more support
 

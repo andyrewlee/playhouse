@@ -102,7 +102,7 @@ The printed page has these ten problems; copying them works too. Before the form
 
 **Answer key:** 1. 4/3 × 27π = 36π, about 113.04 cubic inches. 2. 4/3 × 64π, about 85.33π, about 267.95 cubic cm. 3. r = 1, 4/3 × π, about 4.19 cubic feet. 4. 4/3 × 729π = 972π, about 3,052.08 cubic cm. 5. Half of 288π is 144π, about 452.16 cubic meters. 6. The can is π × 25 × 10 = 250π and the ball is 4/3 × 125π, about 166.67π, so the space is about 83.33π, about 261.67 cubic cm (one third of the can). 7. The diameter is 62.8 ÷ 3.14 = 20, so r = 10 and V = 4/3 × 1,000π, about 4,186.67 cubic cm. 8. The ball is about 523.33 cubic cm and the box is 1,000, so about 52%. 9. About 1.33π, about 10.67π and 36π. The second is 8 times the first and the third is 27 times the first, because the radius is cubed. 10. Lucía squared the radius (3 × 3 = 9, and 4/3 × 9 = 12). The radius must be cubed: 4/3 × 27π = 36π.
 
-The lesson's app game shows balls of different sizes in their snug cans. Ask your child to say "two thirds of the can" for each one before tapping, and to cube the radius on paper.
+The lesson's app game gives the size of each ball in words and numbers. Ask your child to say "two thirds of the can" for each one before tapping, and to cube the radius on paper.
 
 ## If your child needs more support
 

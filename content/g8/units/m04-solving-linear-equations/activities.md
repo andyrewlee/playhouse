@@ -10,7 +10,7 @@ These games are for any day of the unit, on top of the lessons. Pick one or two 
 
 **Standards:** 8.EE.C.7.b
 
-**You need:** six envelopes, about 40 paper clips or beans, a few extra paper clips for grouping, paper and a pencil
+**You need:** six envelopes, about 45 paper clips or beans, a few extra paper clips for grouping, paper and a pencil
 
 Take turns as builder and solver. The builder turns away, puts the same secret number of clips in every envelope, and builds two sides with equal totals. Every layout must include at least one group: envelopes clipped together in pairs with one loose clip clipped on, which stands for parentheses. For example, three groups of (two envelopes and 1 clip) against 21 loose clips is 3(2x + 1) = 21, so x = 3; four envelopes and 1 clip against one envelope and 13 clips is 4x + 1 = x + 13, so x = 4. The solver writes the equation, solves it on paper and opens an envelope. A right answer with a check in both sides scores 2 points for the solver. A wrong answer scores 1 point for the builder. The solver may ask the builder one yes-or-no question first, at a cost of 1 point. First to 10 points wins.
 

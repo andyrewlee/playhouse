@@ -94,15 +94,18 @@
         ]
       },
       {
-        "type": "number-line",
-        "say": "The square root of 50 lies between the two missing whole numbers. Which numbers are missing?",
-        "from": 0,
-        "to": 10,
-        "missing": [7, 8],
-        "options": [6, 7, 8, 9],
+        "type": "choose",
+        "say": "Between which two whole numbers is √50?",
+        "options": [
+          {"text": "6 and 7"},
+          {"text": "7 and 8"},
+          {"text": "8 and 9"},
+          {"text": "24 and 26"}
+        ],
+        "answer": 1,
         "hints": [
           "Which perfect square is just below 50, and which is just above it?",
-          "49 is just below 50 and 64 is just above. What are their square roots?"
+          "Square 6, 7, 8 and 9. Where does 50 fit in that list?"
         ]
       },
       {
