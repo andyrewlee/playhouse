@@ -59,6 +59,14 @@ const STEPS: ReadonlyArray<ReadonlyArray<string>> = [
 		"CREATE TABLE signed_out (since INTEGER PRIMARY KEY) STRICT",
 		"CREATE TABLE all_signed_out (only INTEGER PRIMARY KEY CHECK (only = 1), at INTEGER NOT NULL) STRICT",
 	],
+	[
+		// several codes at once, each for the browser that asked; and who asked, for counting
+		"DROP TABLE code",
+		"DROP TABLE code_sent",
+		`CREATE TABLE code (digest TEXT NOT NULL, browser TEXT NOT NULL, expires INTEGER NOT NULL,
+			tries INTEGER NOT NULL) STRICT`,
+		"CREATE TABLE code_sent (at INTEGER NOT NULL, asker TEXT NOT NULL, known INTEGER NOT NULL) STRICT",
+	],
 ]
 
 export const migrate = (sql: Sql): void => {

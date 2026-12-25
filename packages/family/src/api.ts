@@ -27,7 +27,10 @@ export const SIGNED_OUT_HEADER = `${CLAIM_PREFIX}signed-out`
 
 export const MCP_PATH = "/mcp"
 export const CONNECT_PATH = "/internal/connect"
-/** Asks for a sign-in code, and proves one. Reached by the app's worker only. */
+/**
+ * Asks for a sign-in code (`AskCode`), and proves one (`ProveCode`). Reached by the app's worker only,
+ * which scrambles all it sends, so the family's object can read back no code, browser or address.
+ */
 export const CODE_PATH = "/internal/code"
 export const PROVE_PATH = "/internal/prove"
 /** Ends a parent's sign-in, or every one they have. Reached by the app's worker only. */
@@ -175,6 +178,22 @@ export class AccountDeleted extends Schema.TaggedError<
 	AccountDeleted,
 	{ readonly brand: unique symbol }
 >()("AccountDeleted", { message: Schema.String }, { httpApiStatus: 410 }) {}
+
+/** `browser` is the one asking: only it can use the code, or use up the code's tries. */
+export const AskCode = Schema.Struct({
+	digest: Schema.NonEmptyString,
+	browser: Schema.NonEmptyString,
+	/** Where it asks from. */
+	address: Schema.NonEmptyString,
+	/** Whether this parent has signed in with this browser before. */
+	known: Schema.Boolean,
+})
+export type AskCode = typeof AskCode.Type
+export const ProveCode = Schema.Struct({
+	digest: Schema.NonEmptyString,
+	browser: Schema.NonEmptyString,
+})
+export type ProveCode = typeof ProveCode.Type
 
 /** This sign-in was ended: here with a copy of it still about, or from another device for all of them. */
 export class SignInEnded extends Schema.TaggedError<

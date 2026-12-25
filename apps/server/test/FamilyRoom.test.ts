@@ -1,4 +1,5 @@
 import { describe, expect, test } from "bun:test"
+import type { AskCode } from "@playhouse/family/api"
 import {
 	AGENT_HEADER,
 	APP_URL_HEADER,
@@ -88,7 +89,8 @@ describe("a family", () => {
 		const { id } = (await json("/api/kids", "POST", mia)).kids[0]
 		await ask(`/api/kids/${id}/state/played`, "PUT", { value: { x: 1 } })
 		await tool("edit_lesson", { id: LESSON.id, title: "Dino Rhymes" })
-		await ask(CODE_PATH, "POST", { digest: "waiting" })
+		await ask(CODE_PATH, "POST", { digest: "waiting", browser: "b", address: "a", known: false })
+		expect(left()).toMatchObject({ code: 1, code_sent: 1 })
 		for (const confirm of [undefined, {}, { confirm: "" }, { confirm: "eve@example.com" }])
 			expect((await ask("/api/family", "DELETE", confirm)).status).toBe(400)
 		expect((await json("/api/family")).kids).toHaveLength(1)
@@ -97,7 +99,7 @@ describe("a family", () => {
 		// the database's own steps, and when it ended
 		expect(Object.keys(left()).toSorted()).toEqual(["ended", "steps"])
 		expect((await rpc("tools/list")).status).toBe(401)
-		expect((await ask(PROVE_PATH, "POST", { digest: "waiting" })).status).toBe(403)
+		expect((await ask(PROVE_PATH, "POST", { digest: "waiting", browser: "b" })).status).toBe(403)
 	})
 
 	test("an agent can't fill the family's room, or hand it pages that take for ever", async () => {
@@ -315,11 +317,29 @@ describe("a family", () => {
 })
 
 describe("sign-in codes", () => {
-	test("work once, for ten minutes, for five tries, and five an hour", async () => {
+	const codes = async () => {
 		const { ask, wait } = await family()
-		const prove = async (digest: string) => (await ask(PROVE_PATH, "POST", { digest })).status
-		const send = async (digest: string) => (await ask(CODE_PATH, "POST", { digest })).status
+		return {
+			wait,
+			prove: async (digest: string, browser = "parent") =>
+				(await ask(PROVE_PATH, "POST", { digest, browser })).status,
+			send: async (digest: string, more: Partial<AskCode> = {}) =>
+				(
+					await ask(CODE_PATH, "POST", {
+						digest,
+						browser: "parent",
+						address: "home",
+						known: false,
+						...more,
+					})
+				).status,
+		}
+	}
+
+	test("work once, for ten minutes, for five tries, and five an hour from one address", async () => {
+		const { wait, prove, send } = await codes()
 		expect(await prove("")).toBe(403)
+		expect(await send("")).toBe(400)
 		expect(await send("one")).toBe(200)
 		expect(await prove("other")).toBe(403)
 		expect(await prove("one")).toBe(200)
@@ -333,11 +353,39 @@ describe("sign-in codes", () => {
 		wait(10 * 60_000 + 1)
 		expect(await prove("three")).toBe(403)
 
+		// asked for again before the first came: either will do
 		await send("four")
 		await send("five")
 		expect(await send("six")).toBe(429)
+		expect(await prove("four")).toBe(200)
+		expect(await prove("five")).toBe(403)
 		wait(61 * 60_000)
 		expect(await send("seven")).toBe(200)
+	})
+
+	test("a stranger can't lock the parent out, or guess at the parent's code", async () => {
+		const { prove, send } = await codes()
+		await send("mine")
+		// one stranger asks till they are refused, and guesses
+		const eve = { browser: "eve", address: "elsewhere" }
+		for (let i = 0; i < 5; i++) expect(await send(`eve${i}`, eve)).toBe(200)
+		expect(await send("eve", eve)).toBe(429)
+		expect(await send("eve", { ...eve, browser: "another" })).toBe(429)
+		for (let i = 0; i < 30; i++) expect(await prove("guess", "eve")).toBe(403)
+		// even the right code is nothing in a browser that didn't ask for it
+		expect(await prove("mine", "eve")).toBe(403)
+		expect(await send("mine too")).toBe(200)
+		expect(await prove("mine")).toBe(200)
+
+		// many strangers at once use up what is for browsers nobody knows, and no more
+		const sent: Array<number> = []
+		for (let i = 0; i < 20; i++)
+			sent.push(await send(`e${i}`, { browser: `b${i}`, address: `a${i}` }))
+		expect(sent.filter((status) => status === 200)).toHaveLength(13)
+		expect(await send("new")).toBe(429)
+		for (let i = 0; i < 5; i++) expect(await send(`known${i}`, { known: true })).toBe(200)
+		expect(await send("known", { known: true })).toBe(429)
+		expect(await prove("known0")).toBe(200)
 	})
 })
 

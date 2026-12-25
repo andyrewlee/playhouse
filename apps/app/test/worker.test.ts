@@ -5,11 +5,11 @@ import {
 	CODE_PATH,
 	FORGET_PATH,
 	PERSON_HEADER,
-	PROVE_PATH,
 	SIGN_OUT_PATH,
 	SIGNED_IN_HEADER,
 	ZONE_HEADER,
 } from "@playhouse/family/api"
+import type { AskCode } from "@playhouse/family/api"
 import { THEME_SCRIPT } from "@playhouse/ui/theme-script"
 import { COOKIE, sessionCookie, sessionIn } from "../gate/Session.ts"
 import { handleSignIn, newCode } from "../gate/SignIn.ts"
@@ -315,23 +315,34 @@ describe("a session", () => {
 describe("signing in", () => {
 	const start = (mailed = true) => {
 		const sent: Array<{ readonly to: string; readonly text: string }> = []
-		let kept = ""
-		const post = (fields: Record<string, string>, origin = HOME) =>
-			handleSignIn(
+		const kept: Array<AskCode> = []
+		const cookies = new Map<string, string>()
+		let full = false
+		/** Posts the form as a browser would, keeping its cookies; a stranger's has none of them. */
+		const post = async (
+			fields: Record<string, string>,
+			{ origin = HOME, address = "192.0.2.1", stranger = false } = {},
+		) => {
+			const cookie = [...cookies].map((pair) => pair.join("=")).join("; ")
+			const answer = await handleSignIn(
 				new Request(`${HOME}/sign-in`, {
 					method: "POST",
-					headers: { origin },
+					headers: { origin, "cf-connecting-ip": address, ...(stranger ? {} : { cookie }) },
 					body: new URLSearchParams(fields),
 				}),
 				{
 					server: {
 						fetch: async (request) => {
-							const { digest } = (await request.json()) as { readonly digest: string }
-							const { pathname } = new URL(request.url)
-							if (pathname === CODE_PATH) kept = digest
-							return new Response(null, {
-								status: pathname === PROVE_PATH && digest !== kept ? 403 : 200,
-							})
+							const body = (await request.json()) as AskCode
+							if (new URL(request.url).pathname === CODE_PATH) {
+								if (full) return new Response(null, { status: 429 })
+								kept.push(body)
+								return new Response(null)
+							}
+							const good = kept.some(
+								(code) => code.digest === body.digest && code.browser === body.browser,
+							)
+							return new Response(null, { status: good ? 200 : 403 })
 						},
 					},
 					secret: SECRET,
@@ -342,7 +353,14 @@ describe("signing in", () => {
 					newCode: () => "012345",
 				},
 			)
-		return { post, sent, kept: () => kept }
+			if (!stranger)
+				for (const set of answer.headers.getSetCookie()) {
+					const [name = "", value = ""] = set.split(";")[0]!.split("=")
+					cookies.set(name, value)
+				}
+			return answer
+		}
+		return { post, sent, kept, cookies, fill: () => void (full = true) }
 	}
 
 	test("emails a code, and signs in the address it was sent to", async () => {
@@ -353,7 +371,8 @@ describe("signing in", () => {
 		expect(asked).toContain('href="/sign-in?then=%2F%23%2Fkids"')
 		expect(sent).toMatchObject([{ to: "ada@example.com" }])
 		expect(sent[0]!.text).toContain("012345")
-		expect(kept()).not.toContain("012345")
+		expect(JSON.stringify(kept)).not.toContain("012345")
+		expect(JSON.stringify(kept)).not.toContain("192.0.2.1")
 		expect((await post({ email: "ada@example.com", code: "999999" })).status).toBe(403)
 		expect((await post({ email: "eve@example.com", code: "012345" })).status).toBe(403)
 		const done = await post({
@@ -364,7 +383,7 @@ describe("signing in", () => {
 		})
 		expect(done.status).toBe(303)
 		expect(done.headers.get("location")).toBe("/connect?sign-in=x")
-		const cookie = done.headers.get("set-cookie") ?? ""
+		const cookie = done.headers.getSetCookie()[0]!
 		for (const part of ["HttpOnly", "Secure", "SameSite=Lax"]) expect(cookie).toContain(part)
 		expect(
 			await sessionIn(
@@ -395,7 +414,9 @@ describe("signing in", () => {
 
 	test("refuses other sites and bad addresses, and says when email isn't set up", async () => {
 		const { post, sent } = start()
-		expect((await post({ email: "ada@example.com" }, "https://elsewhere.example")).status).toBe(403)
+		expect(
+			(await post({ email: "ada@example.com" }, { origin: "https://elsewhere.example" })).status,
+		).toBe(403)
 		expect((await post({ email: "ada" })).status).toBe(400)
 		expect((await post({ email: 'a"><script>@x.com' })).status).toBe(400)
 		// its first letter is a plain "a" to whatever keeps only half of it
@@ -403,6 +424,44 @@ describe("signing in", () => {
 		expect((await post({ email: "ad\u0000a@example.com" })).status).toBe(400)
 		expect(sent).toHaveLength(0)
 		expect((await start(false).post({ email: "ada@example.com" })).status).toBe(503)
+	})
+
+	test("a code works in the browser that asked, which is known again once signed in", async () => {
+		const { post, kept, cookies, sent, fill } = start()
+		const email = "ada@example.com"
+		await post({ email })
+		await post({ email })
+		expect(kept[1]).toEqual(kept[0]!)
+		expect(kept[0]!.known).toBe(false)
+		expect((await post({ email, code: "012345" }, { stranger: true })).status).toBe(403)
+		expect((await post({ email, code: "012345" })).status).toBe(303)
+		await post({ email })
+		expect(kept[2]).toEqual({ ...kept[0]!, known: true })
+		// for this parent only, and only as this worker wrote it
+		await post({ email: "eve@example.com" })
+		expect(kept[3]!.known).toBe(false)
+		const name = "__Host-playhouse-browser"
+		const good = cookies.get(name)!
+		cookies.set(name, `${good.slice(0, -1)}${good.endsWith("0") ? "1" : "0"}`)
+		await post({ email })
+		expect(kept[4]!.known).toBe(false)
+
+		// one home's newer addresses are one address
+		await post({ email }, { address: "2001:db8::1" })
+		await post({ email }, { address: "2001:db8:0:0:9::2" })
+		await post({ email }, { address: "2001:db8:0:1::1" })
+		expect(kept[6]!.address).toBe(kept[5]!.address)
+		expect(kept[7]!.address).not.toBe(kept[5]!.address)
+
+		// too many: nothing is sent, and a code already here can still be typed
+		const before = sent.length
+		fill()
+		const refused = await post({ email })
+		expect(refused.status).toBe(429)
+		const words = await refused.text()
+		expect(words).toContain('name="code"')
+		expect(words).toContain("it still works")
+		expect(sent).toHaveLength(before)
 	})
 
 	test("codes are too long to guess: eight digits", () => {

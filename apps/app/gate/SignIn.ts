@@ -1,4 +1,8 @@
+import { addressOf } from "@playhouse/door/Limits"
 import { CODE_PATH, emailOf, PERSON_HEADER, PROVE_PATH } from "@playhouse/family/api"
+import type { AskCode, ProveCode } from "@playhouse/family/api"
+import { browserCookie, browserIn, newBrowser } from "./Browser.ts"
+import { scramble } from "./Scramble.ts"
 import { escape, fromThisSite, page, textIn } from "./Page.ts"
 import { sessionCookie } from "./Session.ts"
 
@@ -37,8 +41,9 @@ const pathAfter = (asked: string | null): string => {
 }
 
 /**
- * Eight digits, each as likely as any other. A stranger may have five sent to an address in an hour and
- * try each five times: with six digits, a year of that opens one account in five.
+ * Eight digits, each as likely as any other. Strangers may have twenty sent to an address in an hour and
+ * try each five times: with six digits, a year of that opens more than half of accounts; with eight,
+ * fewer than one in a hundred, after 175,000 emails to its parent.
  */
 export const newCode = (): string => {
 	const limit = 4_200_000_000
@@ -46,22 +51,6 @@ export const newCode = (): string => {
 	do drawn = crypto.getRandomValues(new Uint32Array(1))[0]!
 	while (drawn >= limit)
 	return String(drawn % 100_000_000).padStart(8, "0")
-}
-
-const digestOf = async (email: string, code: string, secret: string) => {
-	const key = await crypto.subtle.importKey(
-		"raw",
-		new TextEncoder().encode(secret),
-		{ name: "HMAC", hash: "SHA-256" },
-		false,
-		["sign"],
-	)
-	const digest = await crypto.subtle.sign(
-		"HMAC",
-		key,
-		new TextEncoder().encode(`code:${email}:${code}`),
-	)
-	return Array.from(new Uint8Array(digest), (byte) => byte.toString(16).padStart(2, "0")).join("")
 }
 
 const form = (then: string, inner: string) =>
@@ -83,12 +72,18 @@ ${form(
 )}`,
 	)
 
-const askCode = (then: string, email: string, status = 200, words?: string) =>
+const askCode = (
+	then: string,
+	email: string,
+	status = 200,
+	words?: string,
+	about = `We sent an eight-digit code to <strong>${escape(email)}</strong>. It works for ten minutes, in this browser.`,
+) =>
 	page(
 		status,
 		"Enter your code",
 		`<h1>Enter your code</h1>
-<p>We sent an eight-digit code to <strong>${escape(email)}</strong>. It works for ten minutes.</p>
+<p>${about}</p>
 ${problem(words)}
 ${form(
 	then,
@@ -110,33 +105,34 @@ export const handleSignIn = async (request: Request, parts: SignInParts): Promis
 	const then = pathAfter(textIn(given, "then"))
 	const email = emailOf(given.get("email"))
 	if (email === undefined) return askEmail(then, 400, "That doesn't look like an email address.")
-	const ask = (path: string, digest: string) =>
+	const ask = (path: string, body: AskCode | ProveCode) =>
 		parts.server.fetch(
 			new Request(`https://playhouse.internal${path}`, {
 				method: "POST",
 				headers: { [PERSON_HEADER]: email, "content-type": "application/json" },
-				body: JSON.stringify({ digest }),
+				body: JSON.stringify(body),
 			}),
 		)
+	const codeOf = (code: string) => scramble(`code:${email}:${code}`, parts.secret)
+	const browserOf = (id: string) => scramble(`browser:${id}`, parts.secret)
+	const from = await browserIn(request, email, parts.secret)
 
 	if (given.has("code")) {
 		const code = textIn(given, "code").replaceAll(/\s/gu, "")
-		const proved = await ask(PROVE_PATH, await digestOf(email, code, parts.secret))
-		if (!proved.ok)
+		const proved =
+			from !== undefined &&
+			(await ask(PROVE_PATH, { digest: await codeOf(code), browser: await browserOf(from.id) })).ok
+		if (!proved)
 			return askCode(
 				then,
 				email,
 				403,
 				"That code didn't work. Check it, or start again for a new one.",
 			)
-		return new Response(null, {
-			status: 303,
-			headers: {
-				location: then,
-				"cache-control": "no-store",
-				"set-cookie": await sessionCookie(email, parts.secret, parts.now()),
-			},
-		})
+		const headers = new Headers({ location: then, "cache-control": "no-store" })
+		headers.append("set-cookie", await sessionCookie(email, parts.secret, parts.now()))
+		headers.append("set-cookie", await browserCookie(from.id, email, parts.secret))
+		return new Response(null, { status: 303, headers })
 	}
 
 	if (parts.mail === undefined)
@@ -145,20 +141,34 @@ export const handleSignIn = async (request: Request, parts: SignInParts): Promis
 			503,
 			"Sign-in isn't set up here yet: this site has no address to send email from.",
 		)
+	const { id, known, cookie } = from ?? newBrowser()
 	const code = parts.newCode()
-	const kept = await ask(CODE_PATH, await digestOf(email, code, parts.secret))
+	const kept = await ask(CODE_PATH, {
+		digest: await codeOf(code),
+		browser: await browserOf(id),
+		address: await scramble(`address:${addressOf(request)}`, parts.secret),
+		known,
+	})
 	if (!kept.ok)
-		return askEmail(then, 429, "Too many codes were sent to that address. Try again in an hour.")
+		return askCode(
+			then,
+			email,
+			429,
+			`Too many codes were asked for, so we didn't send a new one. Try again in an hour${known ? "" : ", or in a browser you have signed in with before"}.`,
+			"If you got a code here in the last ten minutes, it still works.",
+		)
 	try {
 		await parts.mail.mailer.send({
 			from: parts.mail.from,
 			to: email,
 			subject: `${code} is your Playhouse code`,
-			text: `Your Playhouse sign-in code is ${code}. It works for ten minutes.\n\nIf you didn't ask for it, you can ignore this email.\n`,
+			text: `Your Playhouse sign-in code is ${code}. It works for ten minutes, in the browser that asked for it.\n\nIf you didn't ask for it, you can ignore this email.\n`,
 		})
 	} catch (error) {
 		console.error("a sign-in code could not be emailed", error)
 		return askEmail(then, 502, "The code couldn't be emailed. Check the address and try again.")
 	}
-	return askCode(then, email)
+	const answer = askCode(then, email)
+	answer.headers.append("set-cookie", cookie)
+	return answer
 }

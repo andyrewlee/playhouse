@@ -2,6 +2,7 @@ import type { FamilyEdits } from "@playhouse/curriculum"
 import { emptyFamily } from "@playhouse/curriculum"
 import type {
 	Agent,
+	AskCode,
 	Change,
 	Family,
 	Kid,
@@ -9,6 +10,7 @@ import type {
 	Level,
 	NewKid,
 	Picture,
+	ProveCode,
 	StateKey,
 } from "@playhouse/family/api"
 import { familyPicturesIn, NotSaved } from "@playhouse/family/session"
@@ -518,29 +520,53 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 
 		// ---- sign-in codes
 
-		/** Keeps a new code's digest, unless too many were sent lately. */
-		keepCode: (digest: string): boolean =>
+		/**
+		 * Keeps a new code, unless too many were asked for in the last hour: five from one address, or
+		 * twenty from all of them together. A browser this parent has signed in with before is counted
+		 * by itself instead, so strangers can't use up what the parent has. Codes already sent stay good.
+		 */
+		keepCode: ({ digest, browser, address, known }: AskCode): boolean =>
 			sql.atomically(() => {
 				const now = source.now().getTime()
+				const asker = known ? browser : address
 				sql.run("DELETE FROM code_sent WHERE at < ?", now - 60 * MINUTE)
-				if (count("SELECT count(*) AS n FROM code_sent") >= 5) return false
-				sql.run("INSERT INTO code_sent (at) VALUES (?)", now)
+				sql.run("DELETE FROM code WHERE expires <= ?", now)
+				if (
+					count(
+						"SELECT count(*) AS n FROM code_sent WHERE asker = ? AND known = ?",
+						asker,
+						Number(known),
+					) >= 5 ||
+					(!known && count("SELECT count(*) AS n FROM code_sent WHERE known = 0") >= 20)
+				)
+					return false
 				sql.run(
-					"INSERT OR REPLACE INTO code (only, digest, expires, tries) VALUES (1, ?, ?, 0)",
+					"INSERT INTO code_sent (at, asker, known) VALUES (?, ?, ?)",
+					now,
+					asker,
+					Number(known),
+				)
+				sql.run(
+					"INSERT INTO code (digest, browser, expires, tries) VALUES (?, ?, ?, 0)",
 					digest,
+					browser,
 					now + 10 * MINUTE,
 				)
 				return true
 			}),
-		/** Whether this is the code last sent. It works once, for ten minutes, and allows five tries. */
-		proveCode: (digest: string): boolean =>
+		/**
+		 * Whether this is a code sent for this browser. Each works once, for ten minutes, and allows five
+		 * tries, which only that browser can make.
+		 */
+		proveCode: ({ digest, browser }: ProveCode): boolean =>
 			sql.atomically(() => {
-				const kept = rows<{ digest: string }>(
-					"UPDATE code SET tries = tries + 1 WHERE expires > ? AND tries < 5 RETURNING digest",
+				const open = rows<{ digest: string }>(
+					"UPDATE code SET tries = tries + 1 WHERE browser = ? AND expires > ? AND tries < 5 RETURNING digest",
+					browser,
 					source.now().getTime(),
-				)[0]
-				if (kept?.digest !== digest) return false
-				sql.run("DELETE FROM code")
+				)
+				if (!open.some((code) => code.digest === digest)) return false
+				sql.run("DELETE FROM code WHERE browser = ?", browser)
 				return true
 			}),
 	}

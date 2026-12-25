@@ -63,6 +63,14 @@ export const fromThisSite = (request: Request): boolean => {
 	)
 }
 
+/** One cookie's value, if the browser sent it. */
+export const cookieIn = (request: Request, name: string): string | undefined =>
+	(request.headers.get("cookie") ?? "")
+		.split(";")
+		.map((each) => each.trim())
+		.find((each) => each.startsWith(`${name}=`))
+		?.slice(name.length + 1)
+
 /** A form's field as text; a file or nothing is no text. */
 export const textIn = (form: FormData, name: string): string => {
 	const value = form.get(name)

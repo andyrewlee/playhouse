@@ -1,4 +1,5 @@
 import { emailOf } from "@playhouse/family/api"
+import { cookieIn } from "./Page.ts"
 
 /**
  * Who is signed in, as a cookie this worker signs: the parent's email and when it ends. A key change
@@ -58,12 +59,7 @@ export const sessionIn = async (
 	secret: string,
 	now: number,
 ): Promise<Session | undefined> => {
-	const cookie = (request.headers.get("cookie") ?? "")
-		.split(";")
-		.map((each) => each.trim())
-		.find((each) => each.startsWith(`${COOKIE}=`))
-		?.slice(COOKIE.length + 1)
-	const [body = "", signature = ""] = cookie?.split(".") ?? []
+	const [body = "", signature = ""] = cookieIn(request, COOKIE)?.split(".") ?? []
 	const bytes = fromBase64url(signature)
 	const said = fromBase64url(body)
 	if (secret === "" || bytes === undefined || said === undefined) return undefined

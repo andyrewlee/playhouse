@@ -1,6 +1,7 @@
 import * as Cloudflare from "@alchemy.run/cloudflare"
 import {
 	AccountDeleted,
+	AskCode,
 	AGENT_HEADER,
 	APP_URL_HEADER,
 	CODE_PATH,
@@ -12,6 +13,7 @@ import {
 	NOT_CONFIRMED,
 	PERSON_HEADER,
 	PROVE_PATH,
+	ProveCode,
 	Refused,
 	SIGN_OUT_PATH,
 	SIGNED_IN_HEADER,
@@ -225,11 +227,20 @@ export const familyFetch = (sql: Sql, files: FamilyFiles, source: Source) =>
 				return yield* withOlderRevisions(mcp)
 			}
 			if (path === CODE_PATH) {
-				const kept = store.keepCode(yield* field("digest"))
+				const asked = yield* request.json.pipe(
+					Effect.flatMap(Schema.decodeUnknownEffect(AskCode)),
+					Effect.orElseSucceed(() => undefined),
+				)
+				if (asked === undefined) return text(400, "That isn't asking for a code")
+				const kept = store.keepCode(asked)
 				return text(kept ? 200 : 429, kept ? "Kept" : "Too many codes")
 			}
 			if (path === PROVE_PATH) {
-				const proved = store.proveCode(yield* field("digest"))
+				const given = yield* request.json.pipe(
+					Effect.flatMap(Schema.decodeUnknownEffect(ProveCode)),
+					Effect.orElseSucceed(() => undefined),
+				)
+				const proved = given !== undefined && store.proveCode(given)
 				return text(proved ? 200 : 403, proved ? "Proved" : "Refused")
 			}
 			// everything else is asked by a parent signed in, on a device that may not know it is over

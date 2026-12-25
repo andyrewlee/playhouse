@@ -33,14 +33,27 @@ const COUNTED: Readonly<Record<string, LimitName>> = {
 	"POST /sign-in": "SIGN_IN_LIMIT",
 }
 
+/**
+ * The address a call comes from. One home or server has a whole /64 of the newer addresses to itself,
+ * so those count as one.
+ */
+export const addressOf = (request: Request): string => {
+	const address = request.headers.get("cf-connecting-ip") ?? "unknown"
+	if (!address.includes(":")) return address
+	const [start = "", end] = address.toLowerCase().split("::")
+	const groups = start === "" ? [] : start.split(":")
+	const last = end === undefined || end === "" ? [] : end.split(":")
+	const gap = end === undefined ? 0 : Math.max(0, 8 - groups.length - last.length)
+	return [...groups, ...Array.from({ length: gap }, () => "0"), ...last].slice(0, 4).join(":")
+}
+
 /** Whether this call is one too many. Each address is counted on its own, for each path. */
 export const tooOften = async (request: Request, limiters: Limiters): Promise<boolean> => {
 	const url = new URL(request.url)
 	const name = COUNTED[`${request.method} ${url.pathname}`]
 	if (name === undefined) return false
-	const address = request.headers.get("cf-connecting-ip") ?? "unknown"
 	// the host is part of the count, because a namespace is the whole account's
-	return over(limiters[name], `${url.host}:${url.pathname}:${address}`)
+	return over(limiters[name], `${url.host}:${url.pathname}:${addressOf(request)}`)
 }
 
 /** Whether this family has asked too often, by its app or by its agents. */
