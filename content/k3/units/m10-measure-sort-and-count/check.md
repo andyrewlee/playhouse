@@ -27,7 +27,8 @@ This check covers: **K.MD.A.1** (Describe measurable attributes of objects, such
 - ☐ Two pencils of different lengths
 - ☐ An apple and a grape (or two objects of clearly different weight)
 - ☐ Two cups of different sizes and water
-- ☐ 10 to 12 buttons, blocks or crayons in 3 colors
+- ☐ 12 buttons or blocks in 3 colors: 5 red, 4 blue and 3 green, or any three colors in those amounts
+- ☐ 6 crayons or pencils: 4 long and 2 short
 - ☐ Sorting mat or picture graph mat (printable `k3-pr-sorting-mats`)
 - ☐ Hundred chart (printable `k3-pr-hundred-chart`)
 

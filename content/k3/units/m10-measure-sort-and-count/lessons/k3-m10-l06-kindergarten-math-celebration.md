@@ -74,7 +74,7 @@ Fifteen minutes, the night before. Count 10 cereal pieces into each of 10 paper 
 
 ## Day 2: Practice
 
-Day 2 opens with Fact Spin (below), then the "My Math Year" keepsake page and the app review. Within the next week or two, on a calm day, give the end-of-kindergarten readiness check (assessments/readiness/k3-readiness-check.md, with a short checklist in k3-readiness-quick-checklist.md). Call it a game where your child shows you everything they know.
+Day 2 opens with Fact Spin (below), then the "My Math Year" keepsake page and the app review. Within the next week or two, on a calm day, give the end-of-kindergarten readiness check, which is on the Kindergarten page. Call it a game where your child shows you everything they know.
 
 ### Worksheet: My Math Year
 
