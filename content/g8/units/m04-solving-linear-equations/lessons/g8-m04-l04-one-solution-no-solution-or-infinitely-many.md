@@ -147,7 +147,7 @@ Together, write the steps for an equation already simplified to ax + b = cx + d:
 3. "How many solutions does 8y − 5 = 3y + 10 have? Find it." **Answer:** One solution: y = 3 (5y = 15)
 4. "How many solutions does 5k + 9 = 9 − k have? Find it." **Answer:** One solution: k = 0 (6k = 0; both sides are 9)
 
-**Mastery:** 3 of 4 correct, each proved by simplifying.
+**Mastery:** 3 of 4 correct, each proved by simplifying. If not yet, tidy each side on its own line. If the letter is gone, ask, "Is what's left true?" True means always, false means never. Play Type Switch and ask items 1, 2 and 4 again.
 
 ## Hands-on activities
 

@@ -148,7 +148,7 @@ Pose a problem: "Ride A costs $3.50 plus $1.75 a mile. Ride B costs $2.00 plus $
 3. "Solve (2/3)(y − 3) = (1/2)y." **Answer:** y = 12 (multiply by 6: 4(y − 3) = 3y; both sides are 6)
 4. "Solve 0.25(k + 8) = 0.75k − 1." **Answer:** k = 6 (0.25k + 2 = 0.75k − 1, so 3 = 0.5k; both sides are 3.5)
 
-**Mastery:** 3 of 4 correct, each checked exactly.
+**Mastery:** 3 of 4 correct, each checked exactly. If not yet, write every term on its own sticky note and multiply each note by the same number, plain numbers too. Then solve what is left. Play Denominator Dare and ask items 1 and 4 again.
 
 ## Hands-on activities
 

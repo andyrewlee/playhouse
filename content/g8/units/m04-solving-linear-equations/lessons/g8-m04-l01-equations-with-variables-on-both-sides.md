@@ -147,7 +147,7 @@ Draw a table with three columns: input x, Program A (7x − 4) and Program B (3x
 3. "Solve −5y + 2 = y − 16." **Answer:** y = 3 (18 = 6y; both sides are −13)
 4. "Solve 9 − 4k = 2k + 33." **Answer:** k = −4 (−24 = 6k; both sides are 25)
 
-**Mastery:** 3 of 4 correct, each checked in both sides.
+**Mastery:** 3 of 4 correct, each checked in both sides. If not yet, lay a ruler down as the equal sign and write each move, such as "− 2x", under both sides before simplifying. Nothing jumps over the ruler. Play Envelope Bet and ask items 1 and 2 again.
 
 ## Hands-on activities
 

@@ -148,7 +148,7 @@ Together, write a procedure: "breakEven(startA, rateA, startB, rateB): if rateA 
 3. "Candle A is 30 cm tall and burns 2 cm an hour. Candle B is 20 cm tall and burns 0.75 cm an hour. When are they the same height?" **Answer:** 8 hours (30 − 2h = 20 − 0.75h, so 10 = 1.25h; both are 14 cm)
 4. "A pool pass costs $30 plus $2 a visit. Another pass costs $18 plus $2 a visit. When do they cost the same?" **Answer:** Never (30 = 18 is false); the second pass always costs $12 less.
 
-**Mastery:** 3 of 4 correct, each answer explained in the story.
+**Mastery:** 3 of 4 correct, each answer explained in the story. If not yet, make a small table for hours 0, 1 and 2: "What was there at the start? What is added or taken away each hour?" Play Customer Grab and ask items 2 and 3 again.
 
 ## Hands-on activities
 

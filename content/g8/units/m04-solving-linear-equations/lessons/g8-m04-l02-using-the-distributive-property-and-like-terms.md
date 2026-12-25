@@ -149,7 +149,7 @@ Label the cards "Distribute", "Collect", "Move" and "Divide". Your child runs 5(
 3. "Solve −2(y − 5) = 3y − 5." **Answer:** y = 3 (−2y + 10 = 3y − 5; both sides are 4)
 4. "Solve 5(k + 2) − 2(k − 1) = k + 4." **Answer:** k = −4 (3k + 12 = k + 4; both sides are 0)
 
-**Mastery:** 3 of 4 correct, each checked in the original equation.
+**Mastery:** 3 of 4 correct, each checked in the original equation. If not yet, draw an arrow from the number in front to every term inside the parentheses, and say each sign aloud: "negative 2 times negative 5". Play Bracket Battle and ask items 1 and 3 again.
 
 ## Hands-on activities
 
