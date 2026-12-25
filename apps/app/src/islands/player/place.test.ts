@@ -195,14 +195,31 @@ test("two kids on one tablet never share a place", async () => {
 	await open()
 	expect(says()).toBe("Two?")
 	await close()
-	// changing kids takes it off the device
+	// b plays the same lesson in between, and a's place is still a's
+	forgetKid(["a", "b"])
+	as("b")
+	await open()
+	await right()
+	await right()
+	await close()
+	forgetKid(["a", "b"])
+	as("a")
+	await open()
+	expect(says()).toBe("Two?")
+	await close()
+	// a kid the family took away leaves nothing, and neither does a family that signs out
+	forgetKid(["b"])
+	expect(Object.keys(JSON.parse(localStorage.getItem("playhouse-places-v1")!))).toEqual([
+		`b/${LESSON.id}`,
+	])
 	forgetKid()
+	expect(localStorage.getItem("playhouse-places-v1")).toBeNull()
 	await open()
 	expect(says()).toBe("One?")
 })
 
 test("something else under the key is no place", async () => {
-	for (const bad of ["{", "[]", "null", `{"${LESSON.id}":{"index":2}}`]) {
+	for (const bad of ["{", "[]", "null", `{"/${LESSON.id}":{"index":2}}`]) {
 		localStorage.setItem("playhouse-places-v1", bad)
 		await open()
 		expect(says()).toBe("One?")

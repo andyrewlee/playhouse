@@ -144,7 +144,7 @@ const activate = (device: Device, kid: string | null, clean: boolean) =>
 		const chosen: Device = { ...device, kid, mark: "", pictures: [], sent: {} }
 		const latest = kid === null ? null : yield* askVersion(kid)
 		const makeRoom = (): boolean => {
-			if (clean) forgetKid()
+			if (clean) forgetKid(device.family.kids.map((k) => k.id))
 			// named first: if the rest fails, what is here is already under the right kid
 			keepDevice(chosen)
 			// what was cleared here before this kid was in use says nothing about their work
@@ -589,7 +589,7 @@ const leave = (which: "signOut" | "signOutEverywhere") =>
 		yield* stillOurs
 		yield* sendHere(yield* signedIn)
 		yield* client[which]
-		yield* Effect.sync(forgetKid)
+		yield* Effect.sync(() => forgetKid())
 		yield* Effect.sync(() => localStorage.removeItem(DEVICE_KEY))
 		yield* startAgain
 	})

@@ -13,6 +13,7 @@ import {
 } from "@playhouse/family/api"
 import { Option, Schema } from "effect"
 import { CLEARED_KEY } from "../engine/cleared"
+import { hasFields, keptRecord } from "../engine/kept"
 
 export const DEVICE_KEY = "playhouse-account-v1"
 
@@ -37,11 +38,8 @@ export const STORED: Readonly<Record<StateKey, string>> = {
 export const FAMILY_STORE_KEY = "playhouse-family-v1"
 /** Where a child is in today's lessons (islands/player/place.ts). */
 export const PLACES_KEY = "playhouse-places-v1"
-/**
- * Kept on the device only, but still one kid's: today's screen time, the places in lessons, and what
- * was cleared here.
- */
-const LOCAL_ONLY = ["playhouse-screen-time-v1", PLACES_KEY, CLEARED_KEY]
+/** Kept on the device only, but still one kid's: today's screen time, and what was cleared here. */
+const LOCAL_ONLY = ["playhouse-screen-time-v1", CLEARED_KEY]
 
 export const Device = Schema.Struct({
 	person: Schema.String,
@@ -104,8 +102,16 @@ export const newDevice = (person: string, mcp: string, family: FamilyValue): Dev
 	sent: {},
 })
 
-/** Takes one kid's work and version of the course off this device. */
-export const forgetKid = (): void => {
+/**
+ * Takes one kid's work and version of the course off this device. The places in lessons say whose they
+ * are, so those of the kids who are `staying` wait here: a family takes turns on one tablet.
+ */
+export const forgetKid = (staying: ReadonlyArray<string> = []): void => {
+	const places = Object.entries(
+		keptRecord(PLACES_KEY, (e): e is { kid: string } => hasFields(e, { kid: "string" })),
+	).filter(([, { kid }]) => staying.includes(kid))
+	if (places.length === 0) localStorage.removeItem(PLACES_KEY)
+	else localStorage.setItem(PLACES_KEY, JSON.stringify(Object.fromEntries(places)))
 	for (const key of [...Object.values(STORED), ...LOCAL_ONLY, FAMILY_STORE_KEY])
 		localStorage.removeItem(key)
 }

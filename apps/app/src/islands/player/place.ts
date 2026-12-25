@@ -38,15 +38,16 @@ type Kept = typeof Kept.Type
 
 const kidHere = () => readDevice()?.kid ?? null
 
-/** The places that still count: this kid's, from today. */
-const places = (now: string): Record<string, Kept> => {
-	const kid = kidHere()
-	return Object.fromEntries(
+/** Each kid has a place of their own in a lesson. */
+const keyOf = (id: string) => `${kidHere() ?? ""}/${id}`
+
+/** The places that still count: today's, of every kid in the family. */
+const places = (now: string): Record<string, Kept> =>
+	Object.fromEntries(
 		Object.entries(keptRecord(PLACES_KEY, Schema.is(Kept))).filter(
-			([, kept]) => kept.kid === kid && kept.day === dayOf(now),
+			([, kept]) => kept.day === dayOf(now),
 		),
 	)
-}
 
 const write = (all: Readonly<Record<string, Kept>>): void => {
 	try {
@@ -64,9 +65,10 @@ const settledSince = (id: string, at: string): boolean =>
 /** The place to open these screens at, if there is one that fits. */
 export function placeFor(id: string, screens: ReadonlyArray<unknown>): PlaceProps {
 	const print = fingerprint(JSON.stringify(screens))
-	const kept = places(new Date().toISOString())[id]
+	const kept = places(new Date().toISOString())[keyOf(id)]
 	const fits =
 		kept !== undefined &&
+		kept.kid === kidHere() &&
 		kept.screens === print &&
 		kept.place.index <= screens.length &&
 		!settledSince(id, kept.at)
@@ -95,10 +97,10 @@ export const placeKeeper = ({ id, screens, start, session, rows }: PlaceProps): 
 			session: played,
 			rows: answers,
 		}
-		write({ ...places(at), [id]: kept })
+		write({ ...places(at), [keyOf(id)]: kept })
 	},
 	clear: () => {
 		const all = Object.entries(places(new Date().toISOString()))
-		write(Object.fromEntries(all.filter(([other]) => other !== id)))
+		write(Object.fromEntries(all.filter(([key]) => key !== keyOf(id))))
 	},
 })

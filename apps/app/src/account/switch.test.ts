@@ -24,7 +24,7 @@ const {
 	switchKid,
 	updateKid,
 } = await import("./Account")
-const { keepDevice, newDevice, readDevice, STORED } = await import("./Device")
+const { PLACES_KEY, keepDevice, newDevice, readDevice, STORED } = await import("./Device")
 const { ASIDE_KEY } = await import("./Aside")
 const { saveAttempts } = await import("../engine/mastery")
 const { loadClips, memoryClipStore, recordedIds, setClipStore } = await import("../engine/clips")
@@ -121,6 +121,13 @@ describe("changing which kid is taught", () => {
 		expect(puts.filter((put) => put.path.includes("/ivy/"))).toEqual([])
 	})
 
+	test("and back again finds the first kid's place in a lesson", async () => {
+		const places = JSON.stringify({ "wren/g1-m01-l01": { kid: "wren" } })
+		localStorage.setItem(PLACES_KEY, places)
+		for (const kid of ["ivy", "wren"]) await run(switchKid(kid).pipe(Effect.provide(accountLayer)))
+		expect(localStorage.getItem(PLACES_KEY)).toBe(places)
+	})
+
 	test("ends on the new kid's day, or on their own page when the device was handed over meanwhile", async () => {
 		const ends = async (from: string, to: string) => {
 			location.hash = from
@@ -190,7 +197,7 @@ describe("when the account was deleted on another device", () => {
 	const nothingLeft = () => {
 		expect(accountNow()).toEqual({ _tag: "SignedOut", reachable: true, was: null })
 		expect(readDevice()).toBeNull()
-		for (const key of [...Object.values(STORED), ASIDE_KEY])
+		for (const key of [...Object.values(STORED), ASIDE_KEY, PLACES_KEY])
 			expect(localStorage.getItem(key)).toBeNull()
 		expect([puts, signedOut]).toEqual([[], 1])
 	}
@@ -199,6 +206,7 @@ describe("when the account was deleted on another device", () => {
 		// work done offline since, and work still waiting to be given to a kid
 		localStorage.setItem(STORED.log, JSON.stringify([...logOf("wren"), ...logOf("new")]))
 		localStorage.setItem(ASIDE_KEY, JSON.stringify({ person: family.person, parts: {} }))
+		localStorage.setItem(PLACES_KEY, JSON.stringify({ "wren/a": { kid: "wren" } }))
 		gone = true
 		const sounds = memoryClipStore({ m: new Blob(["mmm"]), s: new Blob(["sss"]) })
 		setClipStore(sounds)
