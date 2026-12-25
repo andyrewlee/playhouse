@@ -335,7 +335,7 @@ Tick the score as you go.
 **L.K.1a** (Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%).)
 - Revisit: k3-r07-l06
 - Big or Small?: flip a letter card and write its big form for 1 point or its small form for 2 points.
-- Salt tray letters: say a letter name, your child writes it in the salt starting at the top.
+- Sugar tray letters: say a letter name, your child writes it in the tray starting at the top.
 - Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.
 
 **Mixed items** (if your child is secure on each skill alone but not yet on a mixed item)

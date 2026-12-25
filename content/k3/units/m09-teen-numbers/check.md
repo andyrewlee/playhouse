@@ -197,7 +197,7 @@ Tick the score as you go.
 
 **K.CC.A.3** (Secure (mastered): 3 or more of 4 points, with no item at 0 (about 80%).)
 - Revisit: k3-m09-l04, k3-m02-l01, k3-m02-l02, k3-m02-l03, k3-m08-l06
-- Numeral writing with a finger in salt, sand or shaving cream, then on paper (k3-pr-number-writing). Say the start dot and the stroke out loud.
+- Numeral writing with a finger in a tray of sugar or sand, then on paper (k3-pr-number-writing). Say the start dot and the stroke out loud.
 - Count-and-label: count a handful of pasta, write the number on a sticky note, check together. Include an empty bowl for 0.
 - Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.
 

@@ -1742,7 +1742,7 @@ If it's more than two, or if most of Reading Foundational Skills is still 'not y
 
 **K.CC.A.3**: Write numbers 0 to 20; represent a number of objects with a written numeral 0-20 (0 = no objects).
 - Revisit: k3-m02-l01, k3-m02-l02, k3-m02-l03, k3-m08-l06
-- Numeral writing with a finger in salt, sand or shaving cream, then on paper (k3-pr-number-writing). Say the start dot and the stroke out loud.
+- Numeral writing with a finger in a tray of sugar or sand, then on paper (k3-pr-number-writing). Say the start dot and the stroke out loud.
 - Count-and-label: count a handful of pasta, write the number on a sticky note, check together. Include an empty bowl for 0.
 
 **K.CC.B.4a**: When counting objects, say number names in order, pairing each object with one and only one number name.
@@ -2088,7 +2088,7 @@ If it's more than two, or if most of Reading Foundational Skills is still 'not y
 **L.K.1a**: Print many upper- and lowercase letters.
 - Revisit: k3-f03-l04, k3-f06-l04, k3-r04-l03, k3-r06-l03
 - Letter formation practice (k3-pr-handwriting): 3 letters a day, start at the dot, say the strokes.
-- Write in fun materials: shaving cream, chalk, a steamy window.
+- Write in fun materials: a tray of sugar or sand, chalk, a steamy window.
 
 **L.K.1b**: Use frequently occurring nouns and verbs.
 - Revisit: k3-r07-l01
