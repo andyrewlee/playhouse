@@ -6,7 +6,7 @@ Your child will use their own shadow to track the sun across the sky without eve
 
 ## Understand it first
 
-Every day the sun seems to make the same trip. It comes up somewhere in the east, climbs until around the middle of the day, and sinks in the west. You can set your day by it.
+Every day the sun seems to make the same trip. It comes up somewhere in the east, climbs until around the middle of the day, and sinks in the west.
 
 Shadows tell you where it is. A shadow always falls on the side *away* from the sun, so if yours stretches out in front of you, the sun is behind you. And its length tells you how high the sun is. A low sun makes long shadows, and a high sun makes short ones. Try it with a flashlight and a cup: hold the light low by the table, then lift it up over the cup.
 
@@ -24,7 +24,7 @@ About 5 minutes, on a day that should be sunny.
 - A tape measure, or just your feet.
 - A flashlight and a cup, for a cloudy spell.
 - Paper and a pencil.
-- Plan three visits: about two hours after sunrise, around 1 o'clock, and late afternoon. When the sun is very low, a shadow can be longer than the driveway. If your child's shadow runs off the edge, stand a bottle on a chalk cross and trace its shadow at all three visits instead.
+- Plan three visits: about two hours after sunrise, around 1 o'clock, and late afternoon. If your child's shadow is longer than the driveway, trace the shadow of a bottle on a chalk cross instead, all three times.
 - **Safety:** never look at the sun, not even for a moment or with sunglasses. The shadow tells you all you need. Use shade and sunscreen.
 
 ## Questions to ask

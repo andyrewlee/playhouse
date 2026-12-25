@@ -6,15 +6,15 @@ Your child will build small sand hills, blow on them with a fan and rain on them
 
 ## Understand it first
 
-Sand and soil are made of small, loose bits, and moving air or water can pick them up. The faster it moves, the more it can carry. When it slows down, it drops them. That one rule explains a lot: why a river is muddy after a storm, why sand piles up behind a log on a beach, and why there's a patch of dirt at the end of the driveway.
+Sand and soil are made of small, loose bits, and moving air or water can pick them up. The faster it moves, the more it can carry. When it slows down, it drops them. That's why a river is muddy after a storm, and why sand piles up behind a log on a beach.
 
-So there are three ways to protect land.
+There are three ways to protect land.
 
 - **Slow down the wind or water.** A row of trees, a fence or a line of rocks takes the push out of it.
 - **Hold the soil.** Plant roots make a net. The leaves above shelter the ground, too.
 - **Cover it.** Stones, straw or mats keep the soil from being touched.
 
-Plants do all three at once, which is why people plant grass on dunes and trees along rivers. But they take months or years to grow. A fence works on the day you put it up, and then it can rot or get buried.
+Plants do all three at once, so people plant grass on dunes and trees along rivers. But they take months or years to grow. A fence works on the day you put it up, and then it can rot or get buried.
 
 It's like keeping papers on a picnic table on a windy day: move behind a wall, hold them down, or put a plate on top.
 

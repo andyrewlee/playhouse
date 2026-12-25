@@ -120,8 +120,8 @@
     },
     {
       "id": "g1-l02-check-13",
-      "prompt": "Say: 'What does hopeful mean, and what is its root word?' Then line up three pencils of different lengths and say: 'Point to the long one, the longer one and the longest one.'",
-      "lookFor": "Full of hope, with the root word hope; the shortest pencil for long, the middle one for longer and the longest one for longest.",
+      "prompt": "Say: 'What does hopeful mean, and what is its root word?' Then line up three pencils from shortest to longest, point to the shortest and say: 'This one is long. Which one is longer? Which one is the longest?'",
+      "lookFor": "Full of hope, with the root word hope; a pencil longer than the first for longer, and the last one for the longest.",
       "ifNotYet": "Revisit g1-l02-l03. Play Opposite actions and look for ful words on signs for about a week, then redo this standard's items on a new day.",
       "standards": ["L.1.4.b", "L.1.4.c"],
       "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
