@@ -80,7 +80,7 @@
       {"type": "show", "say": "To compare two functions, find each one's rate of change and initial value, however it is shown.", "show": [{"text": "A: y = 3x + 10"}, {"text": "B: x 0, 1, 2 and y 4, 9, 14"}, {"text": "A: rate 3, starts at 10. B: rate 5, starts at 4."}]},
       {
         "type": "choose",
-        "say": "Function A is y = 4x + 6. Function B is the table x: 1, 3, 5 and y: 12, 22, 32. Which has the greater initial value?",
+        "say": "Function A is y = 4x + 6. The table shows Function B. Which has the greater initial value?",
         "options": [
           {"text": "A, because 6 is less than 12"},
           {"text": "B, because its table starts at 12"},
@@ -88,6 +88,7 @@
           {"text": "They are the same."}
         ],
         "answer": 2,
+        "look": {"model": {"kind": "table", "head": ["x", "1", "3", "5"], "rows": [["y", "12", "22", "32"]]}},
         "hints": [
           "What does \"initial value\" mean? Which x does it go with?",
           "B's table starts at 1, not 0. How much does y change for each 1, and what was y one step earlier?"

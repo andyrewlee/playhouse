@@ -108,9 +108,10 @@
       },
       {
         "type": "choose",
-        "say": "A table shows hours 2, 4 and 6 and dollars left on a gift card 41, 33 and 25. What is the initial value?",
+        "say": "The table shows the dollars left on a gift card for playing at an arcade. What is the initial value?",
         "options": [{"text": "$41"}, {"text": "$49"}, {"text": "$45"}, {"text": "$33"}],
         "answer": 1,
+        "look": {"model": {"kind": "table", "head": ["hours", "2", "4", "6"], "rows": [["dollars left", "41", "33", "25"]]}},
         "hints": [
           "What does \"initial value\" mean? Is that x in the table?",
           "How much does the card lose each hour? How many hours before the first row is hour 0?"
@@ -118,7 +119,7 @@
       },
       {
         "type": "choose",
-        "say": "A pizza shop's table shows 2 pizzas cost $31, 4 pizzas cost $55 and 6 pizzas cost $79, including one delivery fee. Which function fits?",
+        "say": "The table shows what a pizza shop charges, with one delivery fee in every price. Which function fits?",
         "options": [
           {"text": "c = 12p + 31"},
           {"text": "c = 24p + 7"},
@@ -126,6 +127,7 @@
           {"text": "c = 15.5p"}
         ],
         "answer": 2,
+        "look": {"model": {"kind": "table", "head": ["pizzas", "2", "4", "6"], "rows": [["cost", "$31", "$55", "$79"]]}},
         "hints": [
           "When 2 more pizzas are added, how much more does it cost? So how much is one pizza?",
           "What part of the $31 is not for pizza?"
@@ -133,7 +135,7 @@
       },
       {
         "type": "debug",
-        "say": "Someone wrote a function for this table: x is 3, 5, 9 and y is 20, 26, 38. Tap the line with the first mistake.",
+        "say": "Someone wrote a function for this table. Tap the line with the first mistake.",
         "steps": [
           {"text": "From x = 3 to x = 5, y goes up 6."},
           {"text": "The rate of change is 6 ÷ 2 = 3."},
@@ -142,6 +144,7 @@
         ],
         "wrong": 2,
         "fix": {"text": "The initial value is 20 − 3 × 3 = 11, so y = 3x + 11."},
+        "look": {"model": {"kind": "table", "head": ["x", "3", "5", "9"], "rows": [["y", "20", "26", "38"]]}},
         "hints": [
           "Put x = 9 into the last line. Do you get the y from the table?",
           "Which x goes with 20? Is that where x starts from 0?"

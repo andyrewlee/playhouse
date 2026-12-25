@@ -98,14 +98,15 @@
       },
       {
         "type": "choose",
-        "say": "A table shows 2 hours and 9 kilometers, and 6 hours and 27 kilometers. A description says 23 kilometers in 5 hours. Which is faster?",
+        "say": "The table shows one cyclist. Another cyclist goes 23 kilometers in 5 hours. Which is faster?",
         "options": [
-          {"text": "The table, because 27 kilometers is more than 23"},
-          {"text": "The description, because 4.6 kilometers per hour beats 4.5"},
+          {"text": "The one in the table, because 27 kilometers is more than 23"},
+          {"text": "The second cyclist, because 4.6 kilometers per hour beats 4.5"},
           {"text": "They are the same, because both go about 4.5 kilometers per hour"},
-          {"text": "The table, because it shows more hours"}
+          {"text": "The one in the table, because it shows more hours"}
         ],
         "answer": 1,
+        "look": {"model": {"kind": "table", "head": ["hours", "2", "6"], "rows": [["kilometers", "9", "27"]]}},
         "hints": [
           "How many kilometers per hour does the table show? Do both rows agree?",
           "How many kilometers per hour is 23 kilometers in 5 hours?"

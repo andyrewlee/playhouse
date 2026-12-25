@@ -165,7 +165,7 @@
       },
       {
         "type": "choose",
-        "say": "A graph shows Ana's distance from home during a walk. For 5 minutes the graph is flat at 300 meters. What was Ana doing?",
+        "say": "The graph shows Ana's distance from home during a walk. What was Ana doing from 5 minutes to 10 minutes?",
         "options": [
           {"text": "Walking on flat ground"},
           {"text": "Walking at a steady speed"},
@@ -173,6 +173,7 @@
           {"text": "Standing still, away from home"}
         ],
         "answer": 3,
+        "look": {"model": {"kind": "scatter", "x": {"name": "minutes", "max": 20, "step": 5}, "y": {"name": "meters from home", "max": 400, "step": 100}, "points": [{"x": 0, "y": 0}, {"x": 5, "y": 300}, {"x": 10, "y": 300}, {"x": 17, "y": 0}], "join": true}},
         "hints": [
           "What does the graph measure? Is that number changing?",
           "If Ana were home, what would the distance be?"

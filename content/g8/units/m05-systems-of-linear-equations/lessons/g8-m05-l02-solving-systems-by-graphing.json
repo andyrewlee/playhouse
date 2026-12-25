@@ -104,7 +104,7 @@
       },
       {
         "type": "choose",
-        "say": "On a graph, y = x + 1 and y = −2x + 5 cross between grid lines. Which is the best estimate of the crossing point?",
+        "say": "The lines y = x + 1 and y = −2x + 5 cross between grid lines. Which is the best estimate of the crossing point?",
         "options": [
           {"text": "(2, 3)"},
           {"text": "(1.3, 2.3)"},
@@ -112,6 +112,7 @@
           {"text": "(1.3, 1.7)"}
         ],
         "answer": 1,
+        "look": {"model": {"kind": "coordinate-plane", "max": 6, "points": [{"x": 0, "y": 1}, {"x": 4, "y": 5}, {"x": 0, "y": 5}, {"x": 2, "y": 1}], "join": "line"}},
         "hints": [
           "Find y on each line when x is 1, and when x is 2. Which line is higher each time?",
           "A good estimate nearly fits both equations. Test each choice in both."

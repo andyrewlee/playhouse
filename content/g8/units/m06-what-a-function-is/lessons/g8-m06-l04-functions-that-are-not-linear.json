@@ -116,10 +116,10 @@
         "type": "choose",
         "say": "Which table shows a function that is not linear?",
         "options": [
-          {"text": "x: 0, 2, 4, 6 and y: 1, 4, 7, 10"},
-          {"text": "x: 0, 1, 2, 3 and y: 10, 8, 6, 4"},
-          {"text": "x: 1, 2, 3, 4 and y: 12, 6, 4, 3"},
-          {"text": "x: 1, 2, 4, 5 and y: 5, 8, 14, 17"}
+          {"model": {"kind": "table", "head": ["x", "0", "2", "4", "6"], "rows": [["y", "1", "4", "7", "10"]]}},
+          {"model": {"kind": "table", "head": ["x", "0", "1", "2", "3"], "rows": [["y", "10", "8", "6", "4"]]}},
+          {"model": {"kind": "table", "head": ["x", "1", "2", "3", "4"], "rows": [["y", "12", "6", "4", "3"]]}},
+          {"model": {"kind": "table", "head": ["x", "1", "2", "4", "5"], "rows": [["y", "5", "8", "14", "17"]]}}
         ],
         "answer": 2,
         "hints": [

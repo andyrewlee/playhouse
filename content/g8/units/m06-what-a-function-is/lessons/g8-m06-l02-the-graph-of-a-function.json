@@ -154,7 +154,7 @@
       },
       {
         "type": "choose",
-        "say": "A graph shows a ball's height against time. The ball is 5 feet up at 0 seconds and again at 2 seconds. Is height a function of time? Is time a function of height?",
+        "say": "The graph shows a ball's height against time. Is height a function of time? Is time a function of height?",
         "options": [
           {"text": "Yes to both"},
           {"text": "Only height is a function of time."},
@@ -162,6 +162,7 @@
           {"text": "No to both"}
         ],
         "answer": 1,
+        "look": {"model": {"kind": "scatter", "x": {"name": "seconds", "max": 2, "step": 0.5}, "y": {"name": "feet up", "max": 25, "step": 5}, "points": [{"x": 0.0, "y": 5}, {"x": 0.25, "y": 12}, {"x": 0.5, "y": 17}, {"x": 0.75, "y": 20}, {"x": 1.0, "y": 21}, {"x": 1.25, "y": 20}, {"x": 1.5, "y": 17}, {"x": 1.75, "y": 12}, {"x": 2.0, "y": 5}], "join": true}},
         "hints": [
           "At one moment, could the ball be at two heights?",
           "Now start from the height 5 feet. How many times go with it?"
