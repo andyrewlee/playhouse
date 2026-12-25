@@ -81,12 +81,12 @@
             "answer": "lines",
             "lines": 3
           },
-          { "type": "problem", "text": "What is a light-year?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "What is a light-year?", "answer": "lines", "lines": 2 },
           {
             "type": "problem",
             "text": "You are standing on a planet that goes around Sirius, looking for our sun. What would it look like, and why?",
             "answer": "lines",
-            "lines": 3
+            "lines": 4
           }
         ]
       }

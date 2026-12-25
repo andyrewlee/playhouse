@@ -69,7 +69,7 @@
           {"type": "problem", "text": "volcanologists", "answer": "box", "box_width": 5.0},
           {"type": "problem", "text": "eventually", "answer": "box", "box_width": 5.0},
           {"type": "problem", "text": "Which of these are science words and which are academic words: lava, predict, crust, accumulate, eruption, monitor?", "answer": "none", "visual": {"kind": "table", "rows": [["Science words", "Academic words"], ["", ""], ["", ""], ["", ""]], "min_cell": 2.0}},
-          {"type": "problem", "text": "Write one sentence of your own that uses predict or accumulate about sports, money or chores.", "answer": "lines", "lines": 2}
+          {"type": "problem", "text": "Write one sentence of your own that uses predict or accumulate about sports, money or chores.", "answer": "lines", "lines": 3}
         ]
       }
     ]

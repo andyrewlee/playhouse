@@ -55,20 +55,15 @@
         "title": "How authors and speakers support their points",
         "instructions_parent": "Priya's article is printed above for problems 1 to 3. For problems 4 to 7, read Eli's speech, Keep the Library Open Later, aloud from the teacher's edition without showing it; your child answers by ear. Problem 9 needs a short opinion piece from a kids' magazine or newspaper.",
         "items": [
-          {"type": "info", "text": "**Our Town Needs a Tool Library (an opinion article by Priya, age 11)**\nHave you ever bought a tool, used it once and then watched it collect dust in the garage? Our town should open a tool library, a place where people can borrow tools for free, the same way they borrow books. A tool library would save families money, cut down on waste and bring neighbors together."},
-          {"type": "info", "text": "First, a tool library would save families money. Many families buy expensive tools that they hardly ever use. Our class asked 40 families, and 31 of them said they had bought a tool they used only once or twice. Some tools cost a lot. A pressure washer costs about 200 dollars at the hardware store downtown, but the tool library in the nearby town of Riverton lends one for free for a whole week."},
-          {"type": "info", "text": "Second, a tool library would mean less waste. When every family buys its own tools, many tools end up sitting unused or being thrown away. Dana, who runs our town's recycling center, told our class that broken and unwanted tools are some of the things people throw out most after spring cleaning. One shared ladder can do the job of many ladders sitting in many garages."},
-          {"type": "info", "text": "Third, a tool library would bring neighbors together. The Riverton tool library holds a fix-it day once a month, and about 30 people come each time. The librarian there, Ben, says neighbors who have never met end up teaching each other how to fix lamps, bikes and chairs."},
-          {"type": "info", "text": "Besides, tools are awesome, and everyone would love it."},
-          {"type": "info", "text": "A tool library would help our wallets, our planet and our neighborhood. Please ask the town council to open one this year."},
-          {"type": "problem", "text": "Reason, evidence or feeling? (a) \"31 of 40 families bought a tool they used only once or twice.\" (b) \"Tools are awesome.\" (c) \"Many families buy expensive tools they hardly ever use.\"", "answer": "lines", "lines": 1},
+          {"type": "passage", "part": "Our Town Needs a Tool Library (an opinion article by Priya, age 11, written for this lesson)"},
+          {"type": "problem", "text": "Reason, evidence or feeling? (a) \"31 of 40 families bought a tool they used only once or twice.\" (b) \"Tools are awesome.\" (c) \"Many families buy expensive tools they hardly ever use.\"", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "In Priya's survey, 31 of 40 families said yes. How many families did not say yes?", "answer": "box"},
-          {"type": "problem", "text": "Ifeoma says Ben's statement supports Priya's money point. Is Ifeoma right? Which point does it support, and how do you know?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "(By ear) Listen to Keep the Library Open Later. What is Eli's main point?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Ifeoma says Ben's statement supports Priya's money point. Is Ifeoma right? Which point does it support, and how do you know?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "(By ear) Listen to Keep the Library Open Later. What is Eli's main point?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "(By ear) Summarize Eli's three claims in your own words.", "answer": "lines", "lines": 3},
           {"type": "problem", "text": "(By ear) For each claim, say what support Eli gives. Which claim has no evidence?", "answer": "lines", "lines": 3},
           {"type": "problem", "text": "Eli asked 25 swimmers, and 18 said their parents work until 5 or later. How many did not? Is a swim team survey enough to speak for the whole town? Why or why not?", "answer": "lines", "lines": 3},
-          {"type": "problem", "text": "Rafael wants to help Eli fix his third claim. What evidence could Eli find, and from whom?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Rafael wants to help Eli fix his third claim. What evidence could Eli find, and from whom?", "answer": "lines", "lines": 4},
           {"type": "oral", "text": "Read a short opinion piece from a kids' magazine or newspaper. Make a point, reason and evidence map, then write a paragraph that explains which evidence supports which point, and which support is strongest and weakest."}
         ]
       }

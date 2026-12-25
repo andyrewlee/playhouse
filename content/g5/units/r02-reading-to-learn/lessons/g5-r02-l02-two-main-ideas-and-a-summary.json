@@ -63,16 +63,16 @@
         "instructions_parent": "Reread the article together, with your child reading A Crowded City alone. Then read each task aloud and let your child write the answers. The summary in problem 10 uses their own words and no opinions.",
         "items": [
           {"type": "passage"},
-          {"type": "problem", "text": "What is Tiny Builders mostly about?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What is Tiny Builders mostly about?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Give two key details that support the main idea of Tiny Builders.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "What is A Crowded City mostly about?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Tomasz lives in a beach town near a reef. Name a detail that shows how the reef helps towns like his.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "What is Reefs in Trouble mostly about?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What is A Crowded City mostly about?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Tomasz lives in a beach town near a reef. Name a detail that shows how the reef helps towns like his.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What is Reefs in Trouble mostly about?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Aiyana wants to put \"Polyps are relatives of jellyfish\" in her short summary. Is it a main idea or a detail? Should she keep it? Why or why not?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Name two main ideas of the whole article.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Tomasz's little brother says, \"This article is about fish.\" What would you tell him?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Why do most reef-building corals grow in shallow water? Quote the sentence that tells you.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Write a summary of the whole article in three or four sentences for a cousin who has never seen a reef.", "answer": "lines", "lines": 4}
+          {"type": "problem", "text": "Tomasz's little brother says, \"This article is about fish.\" What would you tell him?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Why do most reef-building corals grow in shallow water? Quote the sentence that tells you.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Write a summary of the whole article in three or four sentences for a cousin who has never seen a reef.", "answer": "lines", "lines": 6}
         ]
       }
     ]

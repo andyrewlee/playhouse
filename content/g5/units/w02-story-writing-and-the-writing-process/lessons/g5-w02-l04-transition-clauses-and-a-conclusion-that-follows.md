@@ -73,7 +73,7 @@ Your child works the printed page. Item 9 uses the unit story's ending.
 1. Word, phrase or clause? "Later"
 2. Word, phrase or clause? "When the whistle blew"
 3. Word, phrase or clause? "The next morning"
-4. Finish this transition clause with an event: "As soon as the lights went out, ___."
+4. Finish this transition clause with an event: "As soon as the lights went out, ..."
 5. Join with a clause that shows the events happen at the same time: "Dad searched the garage. Mia checked under every bed."
 6. Write a transition that jumps ahead a whole summer.
 7. Which ending follows from this story? Rafael practices his magic trick for weeks for the talent show, but at the show his card falls out of his sleeve. (a) He bows, laughs, does the trick again slowly, and the audience cheers for his courage. (b) He does the trick perfectly, and nobody sees a mistake. (c) He wakes up in bed.

@@ -67,11 +67,11 @@
           {"type": "problem", "text": "Malik is describing three summer days for his weather report. Put these words in order from least hot to most hot: scorching, warm, hot.", "answer": "lines", "lines": 1},
           {"type": "choice", "text": "A friend asks lots of questions because they love to learn. Which is the kinder word?", "choices": ["curious", "nosy"]},
           {"type": "problem", "text": "The first trail was easy, but the second one was strenuous. What does strenuous mean?", "answer": "box", "box_width": 1.8},
-          {"type": "problem", "text": "Elena will record a song for her grandma. The old record at the yard sale skipped. How do you say record in each sentence, and what does it mean?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Please close the door. Stand close to me. How do you say close in each sentence?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "The bass swam under the dock. Dad sings bass in the choir. How do you say bass in each sentence, and what does it mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Elena will record a song for her grandma. The old record at the yard sale skipped. How do you say record in each sentence, and what does it mean?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Please close the door. Stand close to me. How do you say close in each sentence?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "The bass swam under the dock. Dad sings bass in the choir. How do you say bass in each sentence, and what does it mean?", "answer": "lines", "lines": 3},
           {"type": "problem", "text": "Unlike the timid kitten, the older cat was bold. What does timid mean?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Write one sentence that uses both meanings of a homograph, like The dove dove into the bushes.", "answer": "lines", "lines": 2}
+          {"type": "problem", "text": "Write one sentence that uses both meanings of a homograph, like The dove dove into the bushes.", "answer": "lines", "lines": 3}
         ]
       }
     ]

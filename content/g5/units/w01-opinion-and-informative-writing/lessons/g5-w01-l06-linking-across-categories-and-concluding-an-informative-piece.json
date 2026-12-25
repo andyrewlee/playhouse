@@ -69,12 +69,12 @@
         "items": [
           {"type": "choice", "text": "Which link shows a difference?", "choices": ["similarly", "in contrast"]},
           {"type": "choice", "text": "Which link points to the example that stands out the most?", "choices": ["especially", "on the other hand"]},
-          {"type": "problem", "text": "Kofi is comparing seasons. Fill the blank: \"Summer days are long. ___, winter days are short.\"", "answer": "none"},
-          {"type": "problem", "text": "Noor is writing about fruit. Fill the blank: \"Many fruits are sweet. Mangoes, ___, are full of natural sugar.\"", "answer": "none"},
-          {"type": "problem", "text": "Fill the blank: \"Cats clean themselves with their tongues. ___, many birds clean their feathers with their beaks.\"", "answer": "none"},
-          {"type": "problem", "text": "Sven's bird report has two choppy sentences. Join them with while: \"Owls hunt at night. Hawks hunt during the day.\"", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Write a sentence that links the end of a section called A Penguin's Body to the start of a section called How Penguins Raise Chicks.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "This conclusion has two problems: \"Glaciers form from snow and move slowly. They are the most amazing thing on Earth. Also, some glaciers are blue.\" What are they, and how would you fix it?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Kofi is comparing seasons. Fill the blank: \"Summer days are long. _______, winter days are short.\"", "answer": "none"},
+          {"type": "problem", "text": "Noor is writing about fruit. Fill the blank: \"Many fruits are sweet. Mangoes, ______, are full of natural sugar.\"", "answer": "none"},
+          {"type": "problem", "text": "Fill the blank: \"Cats clean themselves with their tongues. ______, many birds clean their feathers with their beaks.\"", "answer": "none"},
+          {"type": "problem", "text": "Sven's bird report has two choppy sentences. Join them with while: \"Owls hunt at night. Hawks hunt during the day.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write a sentence that links the end of a section called A Penguin's Body to the start of a section called How Penguins Raise Chicks.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "This conclusion has two problems: \"Glaciers form from snow and move slowly. They are the most amazing thing on Earth. Also, some glaciers are blue.\" What are they, and how would you fix it?", "answer": "lines", "lines": 4},
           {"type": "oral", "text": "Finish your informative piece and reread it, making sure there is a link inside each section, a link into each new section and a conclusion that wraps up every section."}
         ]
       }

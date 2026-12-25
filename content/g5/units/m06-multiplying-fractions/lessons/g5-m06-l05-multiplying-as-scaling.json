@@ -59,16 +59,16 @@
         "title": "Multiplying as scaling",
         "instructions_parent": "For problems 1 to 6 your child answers without multiplying and writes a short reason, such as \"less, because 3/4 is less than 1\". From problem 7 on they multiply and explain.",
         "items": [
-          {"type": "problem", "text": "A big bag of dog food weighs 16 pounds. A smaller bag weighs 3/4 as much. Without multiplying, is the smaller bag less than, equal to, or more than 16 pounds?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Noor's puppy weighs 16 pounds. Its mother weighs 7/4 as much. Is the mother less than, equal to, or more than 16 pounds?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A big bag of dog food weighs 16 pounds. A smaller bag weighs 3/4 as much. Without multiplying, is the smaller bag less than, equal to, or more than 16 pounds?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Noor's puppy weighs 16 pounds. Its mother weighs 7/4 as much. Is the mother less than, equal to, or more than 16 pounds?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Is 8/8 × 16 less than, equal to, or more than 16?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Bjorn biked 30 miles last month. This month Bjorn biked 1 1/2 times as far. Is that less than, equal to, or more than 30 miles?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Bjorn biked 30 miles last month. This month Bjorn biked 1 1/2 times as far. Is that less than, equal to, or more than 30 miles?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Put in order from least to greatest: 2/3 × 12, 3/2 × 12, 12.", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Which is greater, 6 × 1/5 or 6 × 4/5?", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Now multiply to check problems 1 and 2.", "answer": "box", "box_width": 2.6},
-          {"type": "problem", "text": "Explain why 5/3 × 9 is more than 9.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Explain why 5/3 × 9 is more than 9.", "answer": "lines", "lines": 3},
           {"type": "equation", "expression": "2/5 × ___ = 6/15", "text": "Show that 2/5 = 6/15 by multiplying 2/5 by a fraction equal to 1."},
-          {"type": "problem", "text": "Keoni says multiplying always makes a number bigger. Give an example that shows Keoni is wrong.", "answer": "lines", "lines": 2}
+          {"type": "problem", "text": "Keoni says multiplying always makes a number bigger. Give an example that shows Keoni is wrong.", "answer": "lines", "lines": 3}
         ]
       }
     ]

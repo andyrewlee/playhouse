@@ -65,14 +65,14 @@
         "items": [
           {"type": "problem", "text": "Yusuf is reading a book called The Lost Lighthouse. Write its title.", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Ingrid's favorite song is called Rainy Day Blues. Write its title.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Write the title of a magazine called Young Explorer and an article in it called How Bees Make Honey.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Fix the sentence: My favorite chapter in \"The Lost Lighthouse\" is called The Storm, and I also love the poem The Owl at Midnight.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write the title of a magazine called Young Explorer and an article in it called How Bees Make Honey.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Fix the sentence: My favorite chapter in \"The Lost Lighthouse\" is called The Storm, and I also love the poem The Owl at Midnight.", "answer": "lines", "lines": 3},
           {"type": "problem", "text": "Add -ing: make, swim, cry.", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Add -ful or -ness: beauty + ful, lazy + ness.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Fix the spelling: Yusuf's job is to seperate the recycling.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Fix the spelling: It is neccessary to bring a jacket in Febuary.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Look up one word in the dictionary that you aren't sure how to spell, and write the guide words of its page.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Write a sentence that names a movie and a song you like, with both titles shown correctly.", "answer": "lines", "lines": 2}
+          {"type": "problem", "text": "Fix the spelling: Yusuf's job is to seperate the recycling.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Fix the spelling: It is neccessary to bring a jacket in Febuary.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Look up one word in the dictionary that you aren't sure how to spell, and write the guide words of its page.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write a sentence that names a movie and a song you like, with both titles shown correctly.", "answer": "lines", "lines": 3}
         ]
       }
     ]

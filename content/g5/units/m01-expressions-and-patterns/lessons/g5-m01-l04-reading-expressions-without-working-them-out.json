@@ -53,9 +53,9 @@
         "items": [
           {"type": "problem", "text": "Rosa's comic book has 63 pages of story and 19 pages of extras. Her book club buys 4 copies. How does 4 × (63 + 19) compare with 63 + 19?", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "How does (528 - 96) ÷ 3 compare with 528 - 96?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Which is greater: 9 × (146 + 37) or 7 × (146 + 37)?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "A bike costs $349 at one shop and $351 at another. A club needs 8 bikes. Which total is greater, 8 × 349 or 8 × 351? By how much?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Dev has $250 and earns $40 a week for 6 weeks. Dev's cousin has $250 and earns $41 a week for 6 weeks. Which is greater, 250 + (6 × 40) or 250 + (6 × 41)? By how much?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Which is greater: 9 × (146 + 37) or 7 × (146 + 37)?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "A bike costs $349 at one shop and $351 at another. A club needs 8 bikes. Which total is greater, 8 × 349 or 8 × 351? By how much?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Dev has $250 and earns $40 a week for 6 weeks. Dev's cousin has $250 and earns $41 a week for 6 weeks. Which is greater, 250 + (6 × 40) or 250 + (6 × 41)? By how much?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Write an expression that is 5 times as large as 732 + 418.", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Write an expression that is half as large as 1,394 - 278.", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Teddy says 3 × (20 + 5) is 3 more than 20 + 5. Is Teddy right? Explain.", "answer": "lines", "lines": 2}

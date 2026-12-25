@@ -61,14 +61,14 @@
         "items": [
           {"type": "problem", "text": "Write 7 ÷ 10 as a fraction.", "answer": "box"},
           {"type": "problem", "text": "Write 9/4 as a division.", "answer": "box"},
-          {"type": "problem", "text": "Amara shares 3 pancakes equally among 5 cousins. How much pancake does each cousin get?", "answer": "box", "box_width": 1.8, "work": 0.6},
-          {"type": "problem", "text": "After a bake sale, 6 volunteers split 4 leftover pies equally. How much pie does each volunteer take home?", "answer": "box", "box_width": 1.8, "work": 0.6},
+          {"type": "problem", "text": "Amara shares 3 pancakes equally among 5 cousins. How much pancake does each cousin get?", "answer": "box", "box_width": 1.8, "work": 0.7},
+          {"type": "problem", "text": "After a bake sale, 6 volunteers split 4 leftover pies equally. How much pie does each volunteer take home?", "answer": "box", "box_width": 1.8, "work": 0.7},
           {"type": "problem", "text": "Write 13 ÷ 4 as a fraction and as a mixed number.", "answer": "box", "box_width": 1.8},
-          {"type": "problem", "text": "Hiroshi cuts a 22-meter rope into 5 equal jump ropes. How long is each jump rope? Between which two whole numbers is your answer?", "answer": "box", "box_width": 1.8, "work": 0.6},
-          {"type": "problem", "text": "A bakery pours a 35-pound sack of flour equally into 8 bins. How many pounds go in each bin?", "answer": "box", "box_width": 1.8, "work": 0.6},
-          {"type": "problem", "text": "Lucía's scout troop has 10 scouts, and they share a 3-pound bag of trail mix equally. How many pounds does each scout get?", "answer": "box", "box_width": 1.8, "work": 0.6},
-          {"type": "problem", "text": "At a class party, 24 students share 9 long sub sandwiches equally. How much sandwich does each student get?", "answer": "box", "box_width": 1.8, "work": 0.6},
-          {"type": "problem", "text": "Write your own sharing story for 11/3 and solve it.", "answer": "lines", "lines": 3}
+          {"type": "problem", "text": "Hiroshi cuts a 22-meter rope into 5 equal jump ropes. How long is each jump rope? Between which two whole numbers is your answer?", "answer": "box", "box_width": 1.8, "work": 0.7},
+          {"type": "problem", "text": "A bakery pours a 35-pound sack of flour equally into 8 bins. How many pounds go in each bin?", "answer": "box", "box_width": 1.8, "work": 0.7},
+          {"type": "problem", "text": "Lucía's scout troop has 10 scouts, and they share a 3-pound bag of trail mix equally. How many pounds does each scout get?", "answer": "box", "box_width": 1.8, "work": 1.0},
+          {"type": "problem", "text": "At a class party, 24 students share 9 long sub sandwiches equally. How much sandwich does each student get?", "answer": "box", "box_width": 1.8, "work": 1.0},
+          {"type": "problem", "text": "Write your own sharing story for 11/3 and solve it.", "answer": "lines", "lines": 5}
         ]
       }
     ]

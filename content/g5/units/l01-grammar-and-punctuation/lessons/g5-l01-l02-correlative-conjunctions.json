@@ -67,13 +67,13 @@
           {"type": "problem", "text": "Finish the pair: Either Haruto sets the table ___ he washes the dishes.", "answer": "none"},
           {"type": "problem", "text": "Finish the pair: Neither the pencils ___ the markers were in the drawer.", "answer": "none"},
           {"type": "problem", "text": "Finish the pair: ___ Amara's aunt and her uncle came to the school play.", "answer": "none"},
-          {"type": "problem", "text": "Fix the pair: Neither the movie or the book was scary.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Combine with both and and: Ines plays chess. Ines plays checkers.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Combine with neither and nor: The corner store didn't sell batteries. The corner store didn't sell tape.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Combine with not only and but also: The community garden is pretty. The community garden is full of tomatoes.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Fix the pair: Neither the movie or the book was scary.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Combine with both and and: Ines plays chess. Ines plays checkers.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Combine with neither and nor: The corner store didn't sell batteries. The corner store didn't sell tape.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Combine with not only and but also: The community garden is pretty. The community garden is full of tomatoes.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Balance it: We will either go to the beach or the zoo is where we will go.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Write a sentence with whether and or about a choice you have to make.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Write two short sentences about animals, then combine them with a pair of your choice.", "answer": "lines", "lines": 3}
+          {"type": "problem", "text": "Write a sentence with whether and or about a choice you have to make.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write two short sentences about animals, then combine them with a pair of your choice.", "answer": "lines", "lines": 4}
         ]
       }
     ]

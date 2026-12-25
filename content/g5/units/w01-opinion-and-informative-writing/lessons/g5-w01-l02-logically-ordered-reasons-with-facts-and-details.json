@@ -65,13 +65,13 @@
         "title": "Logically ordered reasons with facts and details",
         "instructions_parent": "Read each item aloud with your child. They circle or write the answers. Problem 8 is the next step of the opinion piece in their writing folder; tick Done when the body paragraphs are finished.",
         "items": [
-          {"type": "problem", "text": "Name two kinds of logical order for reasons.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Name two kinds of logical order for reasons.", "answer": "lines", "lines": 2},
           {"type": "choice", "text": "Dev argues that his family should bike to the farmers' market. Fact or detail? \"A bicycle gives off no exhaust.\"", "choices": ["fact", "detail"]},
           {"type": "choice", "text": "Fact or detail? \"Last Saturday, Dev and his brother biked to the market in 20 minutes.\"", "choices": ["fact", "detail"]},
           {"type": "choice", "text": "Which sentence is not proof?", "choices": ["(a) Water freezes at 32 degrees Fahrenheit.", "(b) Winter is the most beautiful season."]},
-          {"type": "problem", "text": "Lucía's class wants to plant a tree. Put her reasons in a cause and effect order: \"Shade cools the playground.\" \"A tree grows big and makes shade.\" \"A cooler playground means kids can play outside longer on hot days.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Lucía's class wants to plant a tree. Put her reasons in a cause and effect order: \"Shade cools the playground.\" \"A tree grows big and makes shade.\" \"A cooler playground means kids can play outside longer on hot days.\"", "answer": "lines", "lines": 4},
           {"type": "problem", "text": "Kwame wants a library card. Put his reasons in me, my family, everyone order: \"I could borrow books for my reports.\" \"Our family could save money on books.\" \"More people using the library helps it stay open for the whole town.\"", "answer": "lines", "lines": 3},
-          {"type": "problem", "text": "This reason has weak support: \"Dogs make great pets. Dogs are so great. Everyone loves dogs.\" Rewrite it with one fact and one detail.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "This reason has weak support: \"Dogs make great pets. Dogs are so great. Everyone loves dogs.\" Rewrite it with one fact and one detail.", "answer": "lines", "lines": 4},
           {"type": "oral", "text": "Finish the body paragraphs of your opinion piece, one paragraph for each reason, in your logical order."}
         ]
       }

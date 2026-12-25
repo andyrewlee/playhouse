@@ -54,7 +54,7 @@
           {"type": "problem", "text": "Each child at a party gets 2 balloons and 10 stickers. Rule A: add 2. Rule B: add 10. When 14 balloons are handed out, how many stickers are?", "answer": "box", "work": 0.6},
           {"type": "problem", "text": "Rule A: add 3. Rule B: add 12. The tenth term of A is 27. What is the tenth term of B?", "answer": "box", "work": 0.6},
           {"type": "problem", "text": "Rule A: add 3. Rule B: add 9. Explain why every B term is 3 times its A term.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Olu and Sofia each read 4 pages a day, but Sofia read 5 pages first. Rule A: add 4, starting at 0. Rule B: add 4, starting at 5. How do the matching terms compare now?", "answer": "lines", "lines": 2, "visual": {"kind": "table", "rows": [["", "term 1", "term 2", "term 3", "term 4"], ["A: add 4", "0", "", "", ""], ["B: add 4", "5", "", "", ""]], "min_cell": 0.7}}
+          {"type": "problem", "text": "Olu and Sofia each read 4 pages a day, but Sofia read 5 pages first. Rule A: add 4, starting at 0. Rule B: add 4, starting at 5. How do the matching terms compare now?", "answer": "lines", "lines": 1, "visual": {"kind": "table", "rows": [["", "term 1", "term 2", "term 3", "term 4"], ["A: add 4", "0", "", "", ""], ["B: add 4", "5", "", "", ""]], "min_cell": 0.7}}
         ]
       }
     ]

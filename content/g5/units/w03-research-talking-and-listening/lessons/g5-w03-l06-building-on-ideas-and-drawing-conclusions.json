@@ -59,11 +59,11 @@
           {"type": "problem", "text": "How many pounds of green beans were picked in June and July together?", "answer": "box", "box_width": 1.6},
           {"type": "problem", "text": "How many more pounds of tomatoes were picked in August than in June?", "answer": "box", "box_width": 1.6},
           {"type": "problem", "text": "What does the map show that the talk does not say?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "At a garden club meeting, Yusuf says, \"The garden was kind of weird this year.\" Turn his vague comment into a specific question you could ask him.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Camila says, \"Tomatoes were the biggest crop.\" Build on her comment.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Watch a short kids' video, read a news piece with a chart or map, or look at a museum sign together. Summarize it in two or three sentences, including something you saw, not just something you heard or read.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "At a garden club meeting, Yusuf says, \"The garden was kind of weird this year.\" Turn his vague comment into a specific question you could ask him.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Camila says, \"Tomatoes were the biggest crop.\" Build on her comment.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Watch a short kids' video, read a news piece with a chart or map, or look at a museum sign together. Summarize it in two or three sentences, including something you saw, not just something you heard or read.", "answer": "lines", "lines": 5},
           {"type": "oral", "text": "Discuss a question about it for 5 minutes, using at least three talk moves each."},
-          {"type": "problem", "text": "Review the key ideas from your discussion and write one conclusion sentence with \"because\".", "answer": "lines", "lines": 2}
+          {"type": "problem", "text": "Review the key ideas from your discussion and write one conclusion sentence with \"because\".", "answer": "lines", "lines": 3}
         ]
       }
     ]

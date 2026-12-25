@@ -85,19 +85,19 @@
             "type": "problem",
             "text": "Filter A lets through 1 cup in 5 minutes, and the water is a bit cloudy. Filter B lets through 1/4 cup in 5 minutes, and the water is clear. Which would you pick for watering a big garden? Which for washing a scraped knee before you get to a doctor? Explain.",
             "answer": "lines",
-            "lines": 4
+            "lines": 5
           },
           {
             "type": "problem",
             "text": "Why does the Billion Oyster Project collect old shells from restaurants?",
             "answer": "lines",
-            "lines": 1
+            "lines": 2
           },
           {
             "type": "problem",
             "text": "A pond is full of mud because rain washes soil off a bare hill. Give two different solutions, and tell which you'd try first and why.",
             "answer": "lines",
-            "lines": 4
+            "lines": 5
           }
         ]
       }

@@ -66,7 +66,7 @@
           {"type": "equation", "expressions": ["1 5/6 + 2 1/4", "= ___ + ___ = ___"]},
           {"type": "equation", "expressions": ["4 2/3 + 1 4/5", "= ___ + ___ = ___"]},
           {"type": "equation", "expressions": ["3 5/8 + 2 3/4", "= ___ + ___ = ___"], "text": "A rain gauge caught 3 5/8 inches of rain in April and 2 3/4 inches in May. How much rain fell in the two months?"},
-          {"type": "problem", "text": "Mo says 3 1/2 + 2 1/4 = 5 2/6. Is Mo right? Fix it.", "answer": "lines", "lines": 2}
+          {"type": "problem", "text": "Mo says 3 1/2 + 2 1/4 = 5 2/6. Is Mo right? Fix it.", "answer": "lines", "lines": 2, "work": 0.6}
         ]
       }
     ]

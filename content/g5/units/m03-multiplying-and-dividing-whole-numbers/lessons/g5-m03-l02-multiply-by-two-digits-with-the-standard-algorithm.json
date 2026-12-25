@@ -58,8 +58,8 @@
           {"type": "vertical", "numbers": ["   132", "24"], "op": "×", "rows": 3},
           {"type": "vertical", "numbers": ["    405", "63"], "op": "×", "rows": 3},
           {"type": "vertical", "numbers": ["    786", "49"], "op": "×", "rows": 3},
-          {"type": "problem", "text": "The Nakamura family farm plants 48 rows of tomato plants with 36 plants in each row. How many plants is that?", "answer": "box", "work": 1.2},
-          {"type": "problem", "text": "Fatima's class filled 52 bags for the food drive with 31 cans in each bag. Fatima multiplied and got 208 cans. Find Fatima's mistake and solve it correctly.", "answer": "lines", "lines": 2, "work": 1.2}
+          {"type": "problem", "text": "The Nakamura family farm plants 48 rows of tomato plants with 36 plants in each row. How many plants is that?", "answer": "box", "work": 1.4},
+          {"type": "problem", "text": "Fatima's class filled 52 bags for the food drive with 31 cans in each bag. Fatima multiplied and got 208 cans. Find Fatima's mistake and solve it correctly.", "answer": "lines", "lines": 3, "work": 2}
         ]
       }
     ]

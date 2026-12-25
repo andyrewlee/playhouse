@@ -61,9 +61,9 @@
           {"type": "problem", "text": "A box is 5 cm long, 4 cm wide and 3 cm high. What is its volume?", "answer": "lines", "lines": 1, "visual": {"kind": "shapes", "shapes": [{"name": "rectangular-prism", "label": "5 cm by 4 cm by 3 cm"}], "size": 1.1}},
           {"type": "problem", "text": "A box has a base area of 20 square inches and a height of 6 inches. What is its volume?", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Amara's sandbox is 6 feet long, 5 feet wide and 1 foot deep. How many cubic feet of sand fill it?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "A fish tank is 24 inches long, 10 inches wide and 12 inches high. How much water can it hold?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A fish tank is 24 inches long, 10 inches wide and 12 inches high. How much water can it hold?", "answer": "lines", "lines": 1, "work": 0.8},
           {"type": "problem", "text": "A raised garden bed is 8 feet long, 4 feet wide and 2 feet deep. How many cubic feet of soil fill it?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "A cereal box has a base area of 140 square centimeters and is 30 centimeters tall. What is its volume?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A cereal box has a base area of 140 square centimeters and is 30 centimeters tall. What is its volume?", "answer": "lines", "lines": 1, "work": 0.8},
           {"type": "problem", "text": "Haruto's garden storage shed is 6 by 5 by 4 feet and Lucía's is 10 by 3 by 3 feet. Which holds more? By how much?", "answer": "lines", "lines": 2, "work": 0.6},
           {"type": "problem", "text": "A cube has edges of 7 centimeters. What is its volume?", "answer": "lines", "lines": 1, "visual": {"kind": "shapes", "shapes": [{"name": "cube", "label": "edges of 7 cm"}], "size": 1.1}},
           {"type": "problem", "text": "Keanu says a box 9 inches by 4 inches by 2 inches has a volume of 36 cubic inches. Fix Keanu's answer.", "answer": "lines", "lines": 2}

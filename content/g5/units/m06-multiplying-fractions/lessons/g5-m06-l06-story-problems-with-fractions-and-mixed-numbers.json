@@ -66,10 +66,10 @@
           {"type": "problem", "text": "Olu's pancake recipe needs 1 1/4 cups of milk. Olu makes 1 1/2 batches. How much milk?", "answer": "box", "box_width": 1.8, "work": 0.7},
           {"type": "problem", "text": "On field trip day, 5/6 of the 24 students in Arjun's class bring a packed lunch. How many bring their lunch?", "answer": "box", "box_width": 1.8, "work": 0.7},
           {"type": "problem", "text": "A bike path is 4 1/2 miles long. Esperanza rides 3/4 of it. How far does Esperanza ride?", "answer": "box", "box_width": 1.8, "work": 0.7},
-          {"type": "problem", "text": "A puppy eats 5/6 cup of food a day. How much does it eat in 2 1/2 days?", "answer": "box", "box_width": 1.8, "work": 0.7},
-          {"type": "problem", "text": "A rug is 2 1/2 yards by 1 1/3 yards. What is its area?", "answer": "box", "box_width": 1.8, "work": 0.7},
-          {"type": "problem", "text": "A bean plant was 4 1/2 inches tall. A month later it is 1 1/3 times as tall. How tall is it now?", "answer": "box", "box_width": 1.8, "work": 0.7},
-          {"type": "problem", "text": "Write and solve your own story for 1 1/2 × 3/5.", "answer": "lines", "lines": 3}
+          {"type": "problem", "text": "A puppy eats 5/6 cup of food a day. How much does it eat in 2 1/2 days?", "answer": "box", "box_width": 1.8, "work": 1.0},
+          {"type": "problem", "text": "A rug is 2 1/2 yards by 1 1/3 yards. What is its area?", "answer": "box", "box_width": 1.8, "work": 1.0},
+          {"type": "problem", "text": "A bean plant was 4 1/2 inches tall. A month later it is 1 1/3 times as tall. How tall is it now?", "answer": "box", "box_width": 1.8, "work": 1.0},
+          {"type": "problem", "text": "Write and solve your own story for 1 1/2 × 3/5.", "answer": "lines", "lines": 5}
         ]
       }
     ]

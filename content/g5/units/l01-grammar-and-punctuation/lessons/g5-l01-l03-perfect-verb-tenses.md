@@ -83,8 +83,8 @@ Your child works the printed page. Keep the floor timeline down, and let them st
 5. Fix the verb: By the time the guests came, Mom had took the cake out of the oven.
 6. Which happened first? When I opened the door, the cat had run outside.
 7. Present perfect of go: Wanjiru ___ to soccer camp every summer since she was eight.
-8. Finish with the past perfect: Before the storm hit, we ___.
-9. Finish with the future perfect: By the end of this school year, I ___.
+8. Finish with the past perfect: Before the storm hit, we ...
+9. Finish with the future perfect: By the end of this school year, I ...
 10. Write one sentence with each perfect tense about a pet or an animal you like.
 
 **Answer key:** 1. have played 2. had finished 3. will have planted 4. I have seen that movie twice. 5. had taken 6. The cat ran outside first. 7. has gone 8. Answers vary, such as we had closed all the windows. 9. Answers vary, such as I will have learned long division. 10. Answers vary, such as The puppy had chewed my shoe before I noticed. The puppy has grown so much. By summer, the puppy will have learned to sit.

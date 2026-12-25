@@ -64,14 +64,14 @@
           {"type": "info", "text": "1/2,   3/4,   1,   1/2,   1 1/4,   1", "title": "Lengths of 6 pieces of yarn left over from Malia's knitting, in feet"},
           {"type": "problem", "text": "Make a line plot from 0 to 1 1/2 feet, marked in fourths.", "answer": "none", "visual": [{"kind": "array", "rows": 3, "cols": 0}, {"kind": "line-plot", "from": 0, "to": 1.5, "denominator": 4, "xs": []}]},
           {"type": "problem", "text": "How many pieces are 1/2 foot long? What is their total length?", "answer": "box", "box_width": 2.2},
-          {"type": "problem", "text": "What is the total length of all 6 pieces?", "answer": "box", "work": 0.5},
-          {"type": "problem", "text": "If all the yarn were tied together and cut into 6 equal pieces, how long would each piece be? (Ignore the knots.)", "answer": "box", "work": 0.5},
-          {"type": "problem", "text": "How much longer is the longest piece than the shortest?", "answer": "box", "work": 0.5},
-          {"type": "problem", "text": "Malia cuts the two 1 foot pieces into pieces 1/4 foot long for tassels. How many small pieces is that?", "answer": "box", "work": 0.5},
-          {"type": "problem", "text": "Six bowls hold 1/8, 1/8, 1/4, 1/4, 1/2 and 3/4 cup of rice. What is the total? What is the fair share for each bowl?", "answer": "lines", "lines": 1, "work": 0.6},
+          {"type": "problem", "text": "What is the total length of all 6 pieces?", "answer": "box", "work": 0.8},
+          {"type": "problem", "text": "If all the yarn were tied together and cut into 6 equal pieces, how long would each piece be? (Ignore the knots.)", "answer": "box", "work": 0.8},
+          {"type": "problem", "text": "How much longer is the longest piece than the shortest?", "answer": "box", "work": 0.8},
+          {"type": "problem", "text": "Malia cuts the two 1 foot pieces into pieces 1/4 foot long for tassels. How many small pieces is that?", "answer": "box", "work": 0.8},
+          {"type": "problem", "text": "Six bowls hold 1/8, 1/8, 1/4, 1/4, 1/2 and 3/4 cup of rice. What is the total? What is the fair share for each bowl?", "answer": "lines", "lines": 1, "work": 0.8},
           {"type": "problem", "text": "Elif shares 1/4 cup of sunflower seeds evenly between 2 flower pots. How much does each pot get?", "answer": "box"},
-          {"type": "problem", "text": "A rain plot has 5 Xs at 3/8 inch. What is the total rain on those days?", "answer": "box", "work": 0.5, "visual": {"kind": "line-plot", "from": 0, "to": 1, "denominator": 8, "xs": [0.375, 0.375, 0.375, 0.375, 0.375], "title": "Rain (inches)"}},
-          {"type": "problem", "text": "Four jars hold 1/4, 1/2, 1/2 and 3/4 liter of lemonade. Kofi says the fair share is 1/2 liter. Is Kofi right? Show how you know.", "answer": "lines", "lines": 2, "work": 0.5}
+          {"type": "problem", "text": "A rain plot has 5 Xs at 3/8 inch. What is the total rain on those days?", "answer": "box", "work": 0.7, "visual": {"kind": "line-plot", "from": 0, "to": 1, "denominator": 8, "xs": [0.375, 0.375, 0.375, 0.375, 0.375], "title": "Rain (inches)"}},
+          {"type": "problem", "text": "Four jars hold 1/4, 1/2, 1/2 and 3/4 liter of lemonade. Kofi says the fair share is 1/2 liter. Is Kofi right? Show how you know.", "answer": "lines", "lines": 2, "work": 0.7}
         ]
       }
     ]

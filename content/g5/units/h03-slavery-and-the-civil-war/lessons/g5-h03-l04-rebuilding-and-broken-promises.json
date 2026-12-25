@@ -102,13 +102,14 @@
           {
             "type": "problem",
             "text": "A family's crop sells for $400. The landowner takes half. The family owes the store $230. What do they have at the end of the year?",
-            "answer": "box"
+            "answer": "box",
+            "work": 0.6
           },
           {
             "type": "problem",
             "text": "Name two things that newly free people built or did during Reconstruction.",
             "answer": "lines",
-            "lines": 2
+            "lines": 3
           },
           {
             "type": "problem",

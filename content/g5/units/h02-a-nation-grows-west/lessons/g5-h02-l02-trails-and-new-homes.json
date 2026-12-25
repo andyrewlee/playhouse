@@ -82,7 +82,8 @@
           {
             "type": "problem",
             "text": "A wagon holds 2,500 pounds. The food weighs 2,170 pounds and the tools weigh 180. How many pounds are left?",
-            "answer": "box"
+            "answer": "box",
+            "work": 0.6
           },
           {
             "type": "problem",
@@ -94,7 +95,7 @@
             "type": "problem",
             "text": "Name one thing besides land and water that drew families west.",
             "answer": "lines",
-            "lines": 1
+            "lines": 2
           },
           {
             "type": "problem",
@@ -118,13 +119,13 @@
             "type": "problem",
             "text": "Archaeologists find a broken stove, two graves and a child's button beside an old trail. What might each one tell a historian?",
             "answer": "lines",
-            "lines": 3
+            "lines": 4
           },
           {
             "type": "problem",
             "text": "Draw an invented land with a desert, a river, a mountain range with one low gap, and two towns far apart. Draw the trail you think people would make, and give two reasons.",
             "answer": "space",
-            "space": 2.2
+            "space": 2.8
           }
         ]
       }

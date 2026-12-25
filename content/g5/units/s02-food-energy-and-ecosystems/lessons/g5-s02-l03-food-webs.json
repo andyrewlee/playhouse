@@ -58,7 +58,7 @@
             "answer": "lines",
             "lines": 2
           },
-          { "type": "problem", "text": "What does an arrow in a food web show?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "What does an arrow in a food web show?", "answer": "lines", "lines": 2 },
           {
             "type": "problem",
             "text": "Where do producers get the matter to build their bodies?",
@@ -81,7 +81,7 @@
             "type": "problem",
             "text": "In your web from number 5, a sickness kills most of the rabbits. Say one thing that might happen to the mice, and why.",
             "answer": "lines",
-            "lines": 2
+            "lines": 3
           },
           {
             "type": "problem",
@@ -93,7 +93,7 @@
             "type": "problem",
             "text": "A lake has algae, tiny animals that eat the algae, and small fish that eat the tiny animals. People add big fish that eat the small fish. What might happen to the algae? Explain each link.",
             "answer": "lines",
-            "lines": 3
+            "lines": 5
           }
         ]
       }

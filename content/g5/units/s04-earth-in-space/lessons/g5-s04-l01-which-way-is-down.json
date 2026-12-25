@@ -55,8 +55,8 @@
         "title": "Which way is down?",
         "instructions_parent": "Put the orange and the drawings away. Your child may turn the paper around while they work. In question 3, check each arrow against the answer key, and ask why it points that way.",
         "items": [
-          { "type": "problem", "text": "What does gravity do to things near the Earth?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "Which way is \"down\", for anybody on Earth?", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "What does gravity do to things near the Earth?", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Which way is \"down\", for anybody on Earth?", "answer": "lines", "lines": 2 },
           {
             "type": "problem",
             "text": "Draw the Earth with a person at the top, one at the bottom and one at the side. Each drops a ball. Draw arrows for the way the balls go.",
@@ -85,13 +85,13 @@
             "type": "problem",
             "text": "Suppose there were a tunnel through the Earth. You drop a ball in at your end. Which way is it pulled at first? What happens to the pull when it reaches the very middle?",
             "answer": "lines",
-            "lines": 3
+            "lines": 4
           },
           {
             "type": "problem",
             "text": "A builder hangs a weight on a string to check that a wall is straight. Use gravity to explain why that works, and why it would work in any country.",
             "answer": "lines",
-            "lines": 3
+            "lines": 4
           }
         ]
       }

@@ -69,8 +69,8 @@
           {"type": "problem", "text": "Why did the Pony Express stop? Quote one sentence that tells you.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Explain \"The Pony Express failed as a business but succeeded as a legend,\" using two details from the article.", "answer": "lines", "lines": 3},
           {"type": "problem", "text": "Say this sentence in your own words: \"At each one, a rider jumped onto a fresh horse, so no horse had to run until it was worn out.\"", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Write S for one sitting or a day or two, or E for extended, beside each: a rider's journal entry ___; a report comparing mail in 1860 and today, with sources, checked and revised ___; a thank-you email ___; a poem you revise over a week after reading it aloud to friends ___.", "answer": "none"},
-          {"type": "problem", "text": "Plan your Then and Now piece: who it is for, why you are writing it, and what you will do in your research, reflection and revision sessions.", "answer": "lines", "lines": 4}
+          {"type": "problem", "text": "Write S for one sitting or a day or two, or E for extended, beside each.", "answer": "none", "visual": {"kind": "table", "rows": [["The piece of writing", "S or E"], ["A rider's journal entry", ""], ["A report comparing mail in 1860 and today, with sources, checked and revised", ""], ["A thank-you email", ""], ["A poem you revise over a week after reading it aloud to friends", ""]]}},
+          {"type": "problem", "text": "Plan your Then and Now piece: who it is for, why you are writing it, and what you will do in your research, reflection and revision sessions.", "answer": "lines", "lines": 7}
         ]
       }
     ]

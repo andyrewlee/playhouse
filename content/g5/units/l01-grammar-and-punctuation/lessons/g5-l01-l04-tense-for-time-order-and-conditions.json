@@ -67,14 +67,14 @@
         "items": [
           {"type": "problem", "text": "Finish the real condition: If you water the plant, it ___ (grow).", "answer": "none"},
           {"type": "problem", "text": "Finish the imagined condition: If I were a bird, I ___ (fly) to Hawaii.", "answer": "none"},
-          {"type": "problem", "text": "Show the order with had: When the firefighters arrived, the neighbors ___ (put) out the small fire.", "answer": "none"},
+          {"type": "problem", "text": "Show the order with had: When the firefighters arrived, the neighbors ______ (put) out the small fire.", "answer": "none"},
           {"type": "problem", "text": "Fix the shift: Yesterday Chen opens the gate and walked to the barn.", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Fix the shift: The crowd cheered as Esperanza crosses the finish line.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Is this shift fine? Explain. Dinosaurs lived long ago, but birds live all over the world today.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Is this shift fine? Explain. Dinosaurs lived long ago, but birds live all over the world today.", "answer": "lines", "lines": 2},
           {"type": "choice", "text": "Pick the better verb: I ___ you.", "choices": ["believe", "am believing"]},
-          {"type": "problem", "text": "Finish with your own idea: If it is sunny on Saturday, ___.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Finish with your own idea: If I could talk to animals, ___.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Fix every shift in this paragraph: Last winter the pond froze. We put on our skates and glide across the ice. My brother falls, but he laughed. We stay until dark.", "answer": "lines", "lines": 2}
+          {"type": "problem", "text": "Finish with your own idea: If it is sunny on Saturday, ...", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Finish with your own idea: If I could talk to animals, ...", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Fix every shift in this paragraph: Last winter the pond froze. We put on our skates and glide across the ice. My brother falls, but he laughed. We stay until dark.", "answer": "lines", "lines": 5}
         ]
       }
     ]

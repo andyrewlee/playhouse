@@ -64,12 +64,12 @@
           {"type": "problem", "text": "Our cousins live so far away that we only see them once in a blue moon.", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Stop beating around the bush and tell me what happened to the cake.", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "\"I've said I'm sorry,\" Ingrid told her friend. \"The ball is in your court now.\"", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Actions speak louder than words.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Don't judge a book by its cover.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Don't count your chickens before they hatch.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Honesty is the best policy.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Actions speak louder than words.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Don't judge a book by its cover.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Don't count your chickens before they hatch.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Honesty is the best policy.", "answer": "lines", "lines": 3},
           {"type": "choice", "text": "Nora and her brother couldn't solve the puzzle alone, but together they finished in ten minutes. Which saying fits?", "choices": ["Two heads are better than one", "Haste makes waste", "Better late than never"]},
-          {"type": "problem", "text": "Write a short real-life moment where someone might say \"Better late than never.\"", "answer": "lines", "lines": 2}
+          {"type": "problem", "text": "Write a short real-life moment where someone might say \"Better late than never.\"", "answer": "lines", "lines": 4}
         ]
       }
     ]

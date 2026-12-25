@@ -56,14 +56,14 @@
         "instructions_parent": "Problems 1 to 7 use The Bridge Contest, printed above. For problem 8 your child needs a book they have read recently, and writes the chart and paragraph on lined paper.",
         "items": [
           {"type": "passage"},
-          {"type": "problem", "text": "Mei wrote two sentences about the cousins. Is each a compare (alike) or a contrast (different)? (a) Both cousins want to win. (b) Tess draws first, but Omar builds first.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Mei wrote two sentences about the cousins. Is each a compare (alike) or a contrast (different)? (a) Both cousins want to win. (b) Tess draws first, but Omar builds first.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Darius says Omar stays cheerful even when things go wrong. Find a specific detail that proves Darius right.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Find a specific detail that shows Tess is not completely sure of herself.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Find a specific detail that shows Tess is not completely sure of herself.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "What does Tess do right after she frowns at the broken sticks? What might that show?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Write one claim, evidence and explanation sentence set about how Tess and Omar work together on day 2.", "answer": "lines", "lines": 3},
-          {"type": "problem", "text": "Compare the first test with the contest-day test: write one way they are alike and one way they are different, with a detail for each.", "answer": "lines", "lines": 3},
-          {"type": "write", "text": "Write a compare-and-contrast paragraph about the two tests, with a claim, at least two specific details, at least one quotation and an explanation for each detail.", "lines": 6},
-          {"type": "oral", "text": "Choose two characters from a book your child has read recently. Make a Tess, Both, Omar style chart for them, then write a compare-and-contrast paragraph with at least two specific details from the book."}
+          {"type": "problem", "text": "Write one claim, evidence and explanation sentence set about how Tess and Omar work together on day 2.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Compare the first test with the contest-day test: write one way they are alike and one way they are different, with a detail for each.", "answer": "lines", "lines": 4},
+          {"type": "write", "text": "Write a compare-and-contrast paragraph about the two tests, with a claim, at least two specific details, at least one quotation and an explanation for each detail.", "lines": 9},
+          {"type": "oral", "text": "Choose two characters from a book you have read recently. Make a Tess, Both, Omar style chart for them, then write a compare-and-contrast paragraph with at least two specific details from the book."}
         ]
       }
     ]

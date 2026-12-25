@@ -107,7 +107,7 @@ Your child works the printed page with the story beside them.
 5. Write one claim, evidence and explanation sentence set about how Tess and Omar work together on day 2.
 6. Compare the first test with the contest-day test: write one way they are alike and one way they are different, with a detail for each.
 7. Write a compare-and-contrast paragraph about the two tests, with a claim, at least two specific details, at least one quotation and an explanation for each detail.
-8. Choose two characters from a book your child has read recently. Make a Tess, Both, Omar style chart for them, then write a compare-and-contrast paragraph with at least two specific details from the book.
+8. Choose two characters from a book you have read recently. Make a Tess, Both, Omar style chart for them, then write a compare-and-contrast paragraph with at least two specific details from the book.
 
 **Answer key:**
 

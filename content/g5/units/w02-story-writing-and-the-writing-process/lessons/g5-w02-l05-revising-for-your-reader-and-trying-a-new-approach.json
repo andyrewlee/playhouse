@@ -70,8 +70,8 @@
           {"type": "choice", "text": "Revising or editing? \"Adding a comma inside a line of dialogue.\"", "choices": ["revising", "editing"]},
           {"type": "choice", "text": "Which sentence doesn't connect to the purpose of a story about a lost dog, and should be cut?", "choices": ["(a) I called her name until my throat hurt.", "(b) My favorite color has always been green.", "(c) Her leash was still hanging on the hook."]},
           {"type": "problem", "text": "Edit: \"we cant go yet said Dad. the car wont start\"", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Pull a job from the writing job jar. Write its TAP, then write the first three sentences so they fit that reader.", "answer": "lines", "lines": 4},
-          {"type": "problem", "text": "Rewrite this opening for a 6-year-old: \"The thunder detonated overhead, and the ancient oak splintered with a deafening crack.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Pull a job from the writing job jar. Write its TAP, then write the first three sentences so they fit that reader.", "answer": "lines", "lines": 7},
+          {"type": "problem", "text": "Rewrite this opening for a 6-year-old: \"The thunder detonated overhead, and the ancient oak splintered with a deafening crack.\"", "answer": "lines", "lines": 3},
           {"type": "oral", "text": "Finish the editing passes on the unit story. Then read it to someone new and ask for one praise."}
         ]
       }

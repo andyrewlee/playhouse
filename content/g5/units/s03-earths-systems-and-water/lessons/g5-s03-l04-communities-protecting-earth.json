@@ -60,7 +60,8 @@
             "type": "problem",
             "text": "A faucet drips 60 milliliters in 5 minutes. How much is that in an hour? In a day?",
             "answer": "lines",
-            "lines": 2
+            "lines": 2,
+            "work": 0.7
           },
           { "type": "problem", "text": "Why should you use more than one source?", "answer": "lines", "lines": 2 },
           {

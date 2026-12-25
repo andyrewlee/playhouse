@@ -70,14 +70,14 @@
         "instructions_parent": "Your child reads from \"By afternoon\" to the end alone, then writes the answers, quoting the story where a task asks. Keep the comparison chart from Day 1 on the table.",
         "items": [
           {"type": "passage"},
-          {"type": "problem", "text": "Name one trait of Jade and one of Marcus at the start, with a detail for each.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Quote the two lines Jade and Marcus say to each other on the morning lake.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Name one trait of Jade and one of Marcus at the start, with a detail for each.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Quote the two lines Jade and Marcus say to each other on the morning lake.", "answer": "lines", "lines": 3},
           {"type": "problem", "text": "Tomasz says Jade and Marcus have nothing in common. Is Tomasz right? Name one thing the cousins share.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Ifeoma is drawing the morning lake for a book cover. Quote one detail she should use to show the lake is calm.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Ifeoma is drawing the morning lake for a book cover. Quote one detail she should use to show the lake is calm.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Quote one detail that shows the afternoon river is dangerous.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "How does the storm change the way Jade and Marcus treat each other? Give two details.", "answer": "lines", "lines": 3},
-          {"type": "problem", "text": "Compare Jade's first list with her last list. What's different, and why?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Compare Marcus stopping for the loon with Jade stopping for the moose. What does the comparison show?", "answer": "lines", "lines": 2}
+          {"type": "problem", "text": "Compare Jade's first list with her last list. What's different, and why?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Compare Marcus stopping for the loon with Jade stopping for the moose. What does the comparison show?", "answer": "lines", "lines": 3}
         ]
       }
     ]

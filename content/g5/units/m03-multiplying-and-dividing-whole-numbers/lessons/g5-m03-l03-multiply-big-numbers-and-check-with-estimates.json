@@ -67,7 +67,7 @@
           {"type": "vertical", "numbers": ["   3,675", "84"], "op": "×", "rows": 3},
           {"type": "vertical", "numbers": ["     527", "364"], "op": "×", "rows": 4},
           {"type": "problem", "text": "Each morning train into the city carries about 1,248 riders, and 28 trains run every morning. How many riders is that?", "answer": "box", "work": 1.4},
-          {"type": "problem", "text": "A summer camp serves 2,980 meals a day for 21 days. Ingrid says that is about 600,000 meals. Is Ingrid right? Estimate, then find the exact number.", "answer": "lines", "lines": 2, "work": 1.2}
+          {"type": "problem", "text": "A summer camp serves 2,980 meals a day for 21 days. Ingrid says that is about 600,000 meals. Is Ingrid right? Estimate, then find the exact number.", "answer": "lines", "lines": 2, "work": 2}
         ]
       }
     ]

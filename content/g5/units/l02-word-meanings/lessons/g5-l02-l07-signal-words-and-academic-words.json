@@ -69,11 +69,11 @@
           {"type": "choice", "text": "Choose the signal word: Bats are mammals. ___, they can fly.", "choices": ["However", "Therefore", "For example"]},
           {"type": "choice", "text": "Choose the signal word: Fatima's soccer team practiced every day. ___, they won the championship.", "choices": ["As a result", "Although", "Similarly"]},
           {"type": "choice", "text": "Choose the signal word: Dogs need exercise every day. ___, cats need exercise every day too.", "choices": ["Similarly", "In contrast", "Consequently"]},
-          {"type": "problem", "text": "Join these two sentences with although: The lake was cold. Nadia and Olu went swimming.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Join these two sentences with moreover: Biking to school is fun. It is good exercise.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "From the passage, what is precipitation? Name three kinds.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Explain evaporation and condensation in your own words. Use as a result once.", "answer": "lines", "lines": 3},
-          {"type": "problem", "text": "Write three sentences about your favorite season. Use in addition, however and therefore.", "answer": "lines", "lines": 3}
+          {"type": "problem", "text": "Join these two sentences with although: The lake was cold. Nadia and Olu went swimming.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Join these two sentences with moreover: Biking to school is fun. It is good exercise.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "From the passage, what is precipitation? Name three kinds.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Explain evaporation and condensation in your own words. Use as a result once.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Write three sentences about your favorite season. Use in addition, however and therefore.", "answer": "lines", "lines": 5}
         ]
       }
     ]

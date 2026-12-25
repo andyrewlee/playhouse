@@ -109,7 +109,7 @@ Keep the evidence cards and Nora's piece on the table while your child works the
 4. Aisha took notes at the zoo. Which sentence is a quotation, and how can you tell? (a) "The zookeeper said that giraffes sleep very little." (b) "The zookeeper told us, 'Giraffes often sleep standing up.'"
 5. A grown giraffe can be up to 18 feet tall. Write a comparison that helps a reader picture that height.
 6. Replace each vague word with a precise one: "The bird used its mouth to get the stuff out of the tree."
-7. Explain the subject word for a reader, using the pattern "___ called ___": a pile of rocks and soil left behind by a glacier.
+7. Explain the subject word for a reader, using the pattern "... called ...": a pile of rocks and soil left behind by a glacier.
 8. This sentence doesn't belong in an informative piece: "Glaciers are the most beautiful thing in nature." Why not?
 9. Write the other sections of your informative piece, each with at least two kinds of evidence and one subject word explained.
 

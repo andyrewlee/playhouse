@@ -82,8 +82,8 @@ Your child works the printed page. For each sentence, they first decide: real or
 5. Fix the shift: The crowd cheered as Esperanza crosses the finish line.
 6. Is this shift fine? Explain. Dinosaurs lived long ago, but birds live all over the world today.
 7. Pick the better verb: I (believe, am believing) you.
-8. Finish with your own idea: If it is sunny on Saturday, ___.
-9. Finish with your own idea: If I could talk to animals, ___.
+8. Finish with your own idea: If it is sunny on Saturday, ...
+9. Finish with your own idea: If I could talk to animals, ...
 10. Fix every shift in this paragraph: Last winter the pond froze. We put on our skates and glide across the ice. My brother falls, but he laughed. We stay until dark.
 
 **Answer key:** 1. will grow (grows is also fine for a general truth) 2. would fly 3. had put 4. Yesterday Chen opened the gate and walked to the barn. 5. The crowd cheered as Esperanza crossed the finish line. 6. Fine: long ago and today are different times. 7. believe 8. Answers vary, such as we will go to the beach. 9. Answers vary, such as I would ask my cat what it dreams about. 10. Last winter the pond froze. We put on our skates and glided across the ice. My brother fell, but he laughed. We stayed until dark. (Put is the same in past and present, so it stays.)

@@ -67,13 +67,13 @@
         "title": "Developing a topic with evidence and precise vocabulary",
         "instructions_parent": "Read each item aloud with your child. They circle or write the answers. Problem 9 is the next step of the informative piece in their writing folder; tick Done when those sections are written.",
         "items": [
-          {"type": "problem", "text": "Name five kinds of information you can use to develop a topic.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Name five kinds of information you can use to develop a topic.", "answer": "lines", "lines": 2},
           {"type": "choice", "text": "Mei is writing about deserts. Which sentence is a definition?", "choices": ["(a) A desert is a place that gets very little rain.", "(b) Deserts are hot and boring."]},
           {"type": "choice", "text": "Diego is revising his plant report. Which sentence is more precise?", "choices": ["(a) The plant drinks water with its bottom parts.", "(b) The plant takes in water through its roots."]},
           {"type": "problem", "text": "Aisha took notes at the zoo. Which sentence is a quotation, and how can you tell? (a) \"The zookeeper said that giraffes sleep very little.\" (b) \"The zookeeper told us, 'Giraffes often sleep standing up.'\"", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "A grown giraffe can be up to 18 feet tall. Write a comparison that helps a reader picture that height.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Replace each vague word with a precise one: \"The bird used its mouth to get the stuff out of the tree.\"", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Explain the subject word for a reader, using the pattern \"___ called ___\": a pile of rocks and soil left behind by a glacier.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "A grown giraffe can be up to 18 feet tall. Write a comparison that helps a reader picture that height.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Replace each vague word with a precise one: \"The bird used its mouth to get the stuff out of the tree.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Explain the subject word for a reader, using the pattern \"... called ...\": a pile of rocks and soil left behind by a glacier.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "This sentence doesn't belong in an informative piece: \"Glaciers are the most beautiful thing in nature.\" Why not?", "answer": "lines", "lines": 2},
           {"type": "oral", "text": "Write the other sections of your informative piece, each with at least two kinds of evidence and one subject word explained."}
         ]

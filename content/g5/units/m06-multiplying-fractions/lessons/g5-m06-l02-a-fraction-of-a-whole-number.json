@@ -66,8 +66,8 @@
           {"type": "equation", "text": "Ravi's family eats 3/4 of each of 3 granola bars. How many bars do they eat in all?", "expression": "(3/4) × 3 = ___"},
           {"type": "equation", "expression": "(3/5) × 4 = ___"},
           {"type": "equation", "text": "A tray holds 30 eggs. Ingrid uses 5/6 of them for a pancake breakfast. How many eggs does Ingrid use?", "expression": "(5/6) × 30 = ___"},
-          {"type": "problem", "text": "A bike trail is 10 miles long. Esi rode 3/4 of it. How far did Esi ride?", "answer": "box", "work": 0.8},
-          {"type": "problem", "text": "Write a story for (2/5) × 3 and solve it.", "answer": "lines", "lines": 3}
+          {"type": "problem", "text": "A bike trail is 10 miles long. Esi rode 3/4 of it. How far did Esi ride?", "answer": "box", "work": 1.0},
+          {"type": "problem", "text": "Write a story for (2/5) × 3 and solve it.", "answer": "lines", "lines": 5}
         ]
       }
     ]

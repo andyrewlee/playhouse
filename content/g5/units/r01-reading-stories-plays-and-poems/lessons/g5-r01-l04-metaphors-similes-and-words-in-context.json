@@ -76,15 +76,15 @@
         "instructions_parent": "Your child reads from \"So they crossed the street\" to the end alone, then writes the answers. Read any task aloud, and keep the tray objects from Day 1 nearby.",
         "items": [
           {"type": "passage"},
-          {"type": "problem", "text": "Is \"as quiet as a library at closing time\" a simile or a metaphor? How do you know?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Hana's dad looks at a snowy parking lot and says, \"The cars are lumps of sugar.\" Simile or metaphor? What does he mean?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "What does \"hushed\" mean? Which clues help?", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "Is \"as quiet as a library at closing time\" a simile or a metaphor? How do you know?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Hana's dad looks at a snowy parking lot and says, \"The cars are lumps of sugar.\" Simile or metaphor? What does he mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "What does \"hushed\" mean? Which clues help?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "His breath came out \"like a dragon who had forgotten how to make fire.\" What is being compared, and what does it show?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Why did the author write \"The cold bit Omar's cheeks\"? Can cold really bite?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "What does \"a long gray ribbon unrolling down the hill\" describe?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Bongani comes in from shoveling and says, \"My arms are wet noodles and my toes are ice cubes.\" How does Bongani feel?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Mrs. Kowalski calls them angels. What does she mean?", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Write your own simile and your own metaphor about the snowball at the end.", "answer": "lines", "lines": 2}
+          {"type": "problem", "text": "What does \"a long gray ribbon unrolling down the hill\" describe?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Bongani comes in from shoveling and says, \"My arms are wet noodles and my toes are ice cubes.\" How does Bongani feel?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Mrs. Kowalski calls them angels. What does she mean?", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Write your own simile and your own metaphor about the snowball at the end.", "answer": "lines", "lines": 4}
         ]
       }
     ]

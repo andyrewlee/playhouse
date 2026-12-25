@@ -59,15 +59,15 @@
         "instructions_parent": "All the problems use the pencil data in the box. Your child renames the lengths in eighths, makes the line plot with one X for each pencil, then answers the questions from the plot.",
         "items": [
           {"type": "info", "text": "4 1/2,   5,   4 3/8,   5 1/4,   4 1/2,   4 7/8,   5,   4 1/2,   5 1/4,   4 3/4", "title": "Lengths of the 10 pencils in Ingrid's art box, in inches"},
-          {"type": "problem", "text": "Rename every length in eighths.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Rename every length in eighths.", "answer": "lines", "lines": 3},
           {"type": "problem", "text": "Make a line plot from 4 to 5 1/4 inches, marked in eighths.", "answer": "none", "visual": [{"kind": "array", "rows": 3, "cols": 0}, {"kind": "line-plot", "from": 4, "to": 5.25, "denominator": 8, "xs": []}]},
           {"type": "problem", "text": "Which length is most common? How many pencils have it?", "answer": "box", "box_width": 2.2},
-          {"type": "problem", "text": "How much longer is the longest pencil than the shortest?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "How much longer is the longest pencil than the shortest?", "answer": "box", "work": 0.7},
           {"type": "problem", "text": "How many pencils are longer than 4 3/4 inches?", "answer": "box"},
-          {"type": "problem", "text": "What is the total length of the 4 1/2 inch pencils?", "answer": "box", "work": 0.5},
-          {"type": "problem", "text": "How much longer is a 4 7/8 inch pencil than a 4 1/2 inch pencil?", "answer": "box"},
-          {"type": "problem", "text": "What is the total length of the two 5 1/4 inch pencils?", "answer": "box"},
-          {"type": "problem", "text": "If Ingrid laid all the 5 inch and 5 1/4 inch pencils end to end, how long would the row be?", "answer": "box", "work": 0.5},
+          {"type": "problem", "text": "What is the total length of the 4 1/2 inch pencils?", "answer": "box", "work": 0.7},
+          {"type": "problem", "text": "How much longer is a 4 7/8 inch pencil than a 4 1/2 inch pencil?", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "What is the total length of the two 5 1/4 inch pencils?", "answer": "box", "work": 0.6},
+          {"type": "problem", "text": "If Ingrid laid all the 5 inch and 5 1/4 inch pencils end to end, how long would the row be?", "answer": "box", "work": 0.9},
           {"type": "problem", "text": "Ingrid finds one more pencil, 4 5/8 inches long. Where does its X go? Does the difference between the longest and shortest change?", "answer": "lines", "lines": 2}
         ]
       }

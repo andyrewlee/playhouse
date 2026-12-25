@@ -55,15 +55,15 @@
         "instructions_parent": "Most of these tasks are for doing and talking, so tick Done as each is finished; a third person makes the discussion even better. Have the rules poster, the role cards and today's short text ready. The Saturday Promise is printed above for problems 4 and 6.",
         "items": [
           {"type": "passage"},
-          {"type": "problem", "text": "Sione's book club meets tomorrow. Name three things Sione can do to come to the discussion prepared.", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Sione's book club meets tomorrow. Name three things Sione can do to come to the discussion prepared.", "answer": "lines", "lines": 3},
           {"type": "problem", "text": "Say what each role does: leader, evidence finder, connector, summarizer.", "answer": "lines", "lines": 4},
           {"type": "oral", "text": "Read the rules poster aloud and give an example of following each rule."},
           {"type": "choice", "text": "At book club, Ingrid and Wanjiru each made a comment. Which comment draws on preparation?", "choices": ["(a) Ingrid: I think he should play soccer.", "(b) Wanjiru: In paragraph 6, Nana pauses for a long moment before she answers. I think that shows she is sad but wants Jun to choose."]},
           {"type": "choice", "text": "Which comment uses outside information?", "choices": ["(a) My cousin quit a team to help at home, and he said he never regretted it.", "(b) Jun's soccer jersey is green."]},
-          {"type": "problem", "text": "Write a new prep card for The Saturday Promise with a different question from yesterday.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Write a new prep card for The Saturday Promise with a different question from yesterday.", "answer": "lines", "lines": 6},
           {"type": "oral", "text": "Read the short story or article for today, mark at least three parts and fill in a prep card."},
           {"type": "oral", "text": "Hold a 6 minute discussion of today's text. Take a role you haven't had yet. Use your prep card, and bring in at least one piece of outside information."},
-          {"type": "problem", "text": "Afterward, write two sentences: one about how your preparation helped, and one about how you did your role.", "answer": "lines", "lines": 2}
+          {"type": "problem", "text": "Afterward, write two sentences: one about how your preparation helped, and one about how you did your role.", "answer": "lines", "lines": 4}
         ]
       }
     ]

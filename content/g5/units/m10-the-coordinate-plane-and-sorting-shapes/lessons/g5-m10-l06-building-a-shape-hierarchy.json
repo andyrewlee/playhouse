@@ -74,7 +74,7 @@
         "title": "Building a shape hierarchy",
         "instructions_parent": "Your child draws the quadrilateral family tree from memory in the first space, then uses it to answer the rest. Afterward you can check their tree against the one from Day 1.",
         "items": [
-          {"type": "problem", "text": "Draw the family tree for quadrilaterals from memory.", "answer": "space", "space": 2.0},
+          {"type": "problem", "text": "Draw the family tree for quadrilaterals from memory.", "answer": "space", "space": 3.0},
           {"type": "problem", "text": "A floor tile has 2 pairs of parallel sides, 4 right angles and 4 equal sides. What is its most specific name?", "answer": "box", "box_width": 1.8},
           {"type": "problem", "text": "A sheet of printer paper is a rectangle that is not a square. Give every name that fits it.", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "A quadrilateral has 2 pairs of parallel sides and no right angles, and its sides are not all equal. What is its most specific name?", "answer": "box", "box_width": 1.8},
@@ -83,7 +83,7 @@
           {"type": "problem", "text": "Rafael cuts three triangle flags for a party banner. Their sides, in inches, are 7, 7, 7; 2, 5, 6; and 9, 9, 4. Sort the flags by their sides.", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Which flag in problem 7 is in two families of the triangle tree?", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Ingrid says a square should go directly under parallelogram, next to rectangle and rhombus. What is wrong with Ingrid's tree?", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Draw a shape that stays at the very top of the quadrilateral tree.", "answer": "space", "space": 1.2}
+          {"type": "problem", "text": "Draw a shape that stays at the very top of the quadrilateral tree.", "answer": "space", "space": 1.4}
         ]
       }
     ]

@@ -66,7 +66,7 @@
           {"type": "choice", "text": "Is it vague or concrete? \"a muddy soccer cleat\"", "choices": ["vague", "concrete"]},
           {"type": "problem", "text": "Swap the vague verb for a precise verb: \"The cat went onto the shelf.\"", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Name the sense in each detail: (a) the creak of the stairs, (b) the scratchy wool blanket, (c) the smell of chlorine.", "answer": "lines", "lines": 1},
-          {"type": "problem", "text": "Rewrite with concrete words: \"The party was fun. There was good food and lots of stuff to do.\"", "answer": "lines", "lines": 2},
+          {"type": "problem", "text": "Rewrite with concrete words: \"The party was fun. There was good food and lots of stuff to do.\"", "answer": "lines", "lines": 3},
           {"type": "choice", "text": "A character is hiding during hide-and-seek, trying not to be found. Which detail fits best?", "choices": ["(a) the hum of the refrigerator and their own breathing", "(b) the color of the wallpaper in another room", "(c) what they ate for lunch last week"]},
           {"type": "problem", "text": "Write three sensory details from three different senses for this moment: the first snowfall of the year, stepping outside in the morning.", "answer": "lines", "lines": 3},
           {"type": "oral", "text": "Quick write: set a timer for 10 minutes and, in one sitting, write about your favorite place to sit at home for a reader who has never been there."},

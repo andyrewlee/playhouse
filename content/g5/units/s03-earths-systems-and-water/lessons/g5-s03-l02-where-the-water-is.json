@@ -57,7 +57,7 @@
             "type": "problem",
             "text": "What is groundwater? Draw what it looks like under the ground.",
             "answer": "space",
-            "space": 1.4
+            "space": 2.0
           },
           {
             "type": "problem",
@@ -82,7 +82,8 @@
             "type": "problem",
             "text": "A well gets 3 feet of water back each year from rain, and people pump out 5 feet. The water in it is 30 feet deep. How many years until it's dry?",
             "answer": "lines",
-            "lines": 1
+            "lines": 2,
+            "work": 0.5
           },
           {
             "type": "problem",

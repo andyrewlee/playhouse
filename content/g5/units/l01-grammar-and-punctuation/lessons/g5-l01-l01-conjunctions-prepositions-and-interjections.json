@@ -66,13 +66,13 @@
           {"type": "problem", "text": "Name the interjection: Hooray, Grandma's flight landed early!", "answer": "box", "box_width": 1.8},
           {"type": "problem", "text": "Name the preposition and its noun: Keanu's cat hid under the porch.", "answer": "box", "box_width": 1.8},
           {"type": "problem", "text": "Name the conjunction: The pizza was ready, but Fatima was still at practice.", "answer": "box", "box_width": 1.8},
-          {"type": "problem", "text": "What does because show in this sentence? The soccer game moved to Sunday because the field was flooded.", "answer": "lines", "lines": 1},
+          {"type": "problem", "text": "What does because show in this sentence? The soccer game moved to Sunday because the field was flooded.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Preposition or conjunction? Since Monday, it has rained every day.", "answer": "box", "box_width": 1.6},
           {"type": "problem", "text": "Preposition or conjunction? Since you asked so politely, you may have two.", "answer": "box", "box_width": 1.6},
           {"type": "problem", "text": "Fill in a conjunction that shows a contrast: The puzzle had 500 pieces, ___ Keanu finished it in one weekend.", "answer": "none"},
-          {"type": "problem", "text": "Find all three kinds of words and explain each one's job: Oh no, the milk spilled across the table, and the cat ran away.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Write one sentence where before is a preposition and one where before is a conjunction.", "answer": "lines", "lines": 2},
-          {"type": "problem", "text": "Change one word so the sentence means the opposite: We'll have the picnic because it rains.", "answer": "lines", "lines": 1}
+          {"type": "problem", "text": "Find all three kinds of words and explain each one's job: Oh no, the milk spilled across the table, and the cat ran away.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Write one sentence where before is a preposition and one where before is a conjunction.", "answer": "lines", "lines": 4},
+          {"type": "problem", "text": "Change one word so the sentence means the opposite: We'll have the picnic because it rains.", "answer": "lines", "lines": 2}
         ]
       }
     ]
