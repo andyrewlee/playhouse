@@ -36,7 +36,7 @@
       "id": "k1-u03-l2-check",
       "prompt": "During play on a later day, put out 3 letter cards, including your child's first letter. Say: Which one starts your name? What's its name? Then hand them the tiles and name card.",
       "lookFor": "your child points to and names their first letter on their own, and matches each tile to the model (help with order is fine).",
-      "ifNotYet": "Not yet looks like: your child can't name it, or you place most tiles. Hide-and-seek most days for a week, then try again.",
+      "ifNotYet": "Not yet looks like: your child picks another letter, or you place most tiles. Pointing to the right one without saying its name yet is a little help. Hide-and-seek most days for a week, then try again.",
       "standards": ["RF.K.1.d"]
     }
   ],
@@ -117,9 +117,9 @@
         "hints": [
           "Let's look again.",
           "It starts your name.",
-          "Your grown-up says its name. Now you say it!"
+          "Say its name together with your grown-up!"
         ],
-        "praise": "You said the name of your letter.",
+        "praise": "That's the name of your letter.",
         "parentCard": "Your child says the letter name. An echo counts.",
         "show": {"picture": "letter-first-initial"}
       },

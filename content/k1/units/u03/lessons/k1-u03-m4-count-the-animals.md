@@ -3,6 +3,7 @@
 ## At a glance
 
 - Today we count the animals in a parade: one touch, one number.
+- **The one thing:** one touch, one number. If the voice runs ahead of the finger, slide each animal into the box as you say its number.
 - Two 12-minute sessions: A (day 1) hook and screen; B (day 2) The Parade Grows, a take-turns counting game, and bear trains.
 - Gather: 5 toy animals, bear counters, the five-box mat, the printable, a small box.
 - Your child already counts to 3 and says how many. Now the line grows to 5.

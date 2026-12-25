@@ -3,6 +3,7 @@
 ## At a glance
 
 - Today we meet the triangle: 3 straight sides, 3 pointy corners, no gaps, like a fox's ear.
+- **The one thing:** run a finger all the way around and count 3 corners. Tipped over still counts. A gap doesn't.
 - Two 12-minute sessions: A (day 1) hook and screen; B (day 2) the Fox Snack card game, stick triangles and a hunt.
 - Gather: shape cards, 3 craft sticks, the printable, a triangle snack, red and green cards.
 - Your child sees big, small and tipped triangles, plus a few "not-triangles".
@@ -123,7 +124,8 @@ You are a robot builder. Say each step as you do it: "Stick. Stick. Stick." Lay 
 During play on a later day, lay out a flat triangle and a circle or square. **Say: Show me the triangle. What's its name?** Then show your gap drawing: **Say: Is this a triangle?**
 
 - **Got it:** your child points to the triangle, says "triangle", and shows or says why the gap shape isn't one.
-- **Not yet:** your child picks the other shape or needs you to name it.
+- **A little help:** your child points to the triangle but doesn't say the word yet.
+- **Not yet:** your child picks the other shape.
 - **Format:** hands-on (the app counts as app; a roof on a walk counts as everyday).
 - **Next:** more stick building and hunting, then try again.
 

@@ -45,7 +45,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 5. **Say: "You counted the corners. One, two, three!"**
 
 - **On their own:** 2 of 2 finds and names it once (usual position, as the Pre-K 3 benchmark asks).
-- **A little help:** right after you touch the corners with your child.
+- **A little help:** right after you touch the corners with your child, or finds both but doesn't say the word yet.
 - **Not yet:** picks any shape, or calls every pointy shape "triangle".
 - **Formats:** App: tap the triangle. Hands-on: Three pointy corners. Everyday: spots a roof, a sandwich half or a sign and says "triangle".
 - **What next:** Secure: hunt triangles in all turns on walks. Not yet twice: run your child's finger along 3 sides and count corners; use only 2 cards.
@@ -64,8 +64,8 @@ The cards named like `this` are on the unit page, under the cards to print.
 3. **Say: "You made {{child_name}}, one letter after another!"**
 
 - **On their own:** names their first letter and builds their name in order with the model beside them. Fixes they make themselves count.
-- **A little help:** names it after you say "It starts like... " with the sound, or builds it after you place the first tile.
-- **Not yet:** no letter name yet, or tiles in any order even with help.
+- **A little help:** names it after you say "It starts like... " with the sound, or builds it after you place the first tile. Finding the right letter when you say its name counts here too.
+- **Not yet:** picks another letter, or tiles in any order even with help.
 - **Formats:** App: tap your child's first letter. Hands-on: Name puzzle. Everyday: points to their letter on a sign and names it.
 - **What next:** Secure: let your child find their letter in print. Not yet twice: build only the first 2 or 3 letters, and name their letter whenever you see it. Their first letter comes back in Unit 6.
 
@@ -84,7 +84,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 4. **Say: "You found the big one and the little one. You compared them!"**
 
 - **On their own:** 2 of 2 right, and they say "big" or "little" themselves once.
-- **A little help:** right after you hold the two side by side for your child.
+- **A little help:** right after you hold the two side by side for your child, or points right both times without a word yet.
 - **Not yet:** picks one at random or always the same one.
 - **Formats:** App: tap the big one. Hands-on: cards or real pairs. Everyday: "That's a big dog!" on a walk.
 - **What next:** Secure: use big and little all day. Not yet twice: use pairs with a huge size difference (a teddy and a tiny toy).
@@ -120,7 +120,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 1. **Say: "Quick! How many dots?"** Flash, then hide. *Three!*
 2. **Say: "You saw three without counting. Fast eyes!"**
 
-- **On their own:** 3 of 3 right without counting aloud.
+- **On their own:** 3 of 3 right, said or shown on fingers, without counting aloud.
 - **A little help:** right after you show the card a second time.
 - **Not yet:** guesses, or has to touch and count every time.
 - **Formats:** App: quick-look screens. Hands-on: Flash and say. Everyday: "How many?" with fingers, cars or birds.
@@ -226,7 +226,7 @@ These two games put two of this unit's skills together in one task. Play each on
 4. **Say: "You knew who it was, and you clapped the name!"**
 
 - **On their own:** names both characters and claps both names right.
-- **A little help:** names them with a choice of two, or claps after you say the parts slowly.
+- **A little help:** names them with a choice of two, finds the one you name, or claps after you say the parts slowly.
 - **Not yet:** no name even with a choice, or one clap for every word.
 - **Formats:** Hands-on: story clap. Everyday: claps a character's name when your child sees the book again.
 - **What next:** Secure alone but not mixed: clap one character's name at every story this week. Not yet: answer who, then clap animal cards, on different days.

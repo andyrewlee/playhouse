@@ -3,6 +3,7 @@
 ## At a glance
 
 - Today we play peekaboo with animals and dots: one quick look, then say how many.
+- **The one thing:** peek for 2 seconds, then cover. Hide a 1 or a 2 most of the time, so your child wins a lot. Fingers are an answer.
 - Two 12-minute sessions: A (day 1) hook and screen; B (day 2) Peek and Keep, a hide-the-bears game, and more peekaboo.
 - Gather: dot cards 1 to 3, bear counters, a cup, a dish towel, 3 toy animals, the printable.
 - In Unit 1 your child named 1 and 2 at a glance. Now we add 3.
@@ -123,7 +124,7 @@ Your child is a camera. They close their eyes while you set out a small scene, l
 
 During play on a later day, flash the 1, 2 and 3 cards for about 2 seconds each, mixed up, twice each. **Say: Quick look... how many?**
 
-- **Got it:** on their own they name 1, 2 and 3 without counting aloud, on 2 of 2 tries each.
+- **Got it:** on their own they name 1, 2 and 3, or show that many fingers, without counting aloud, on 2 of 2 tries each.
 - **Not yet:** your child counts each dot, or mixes up 2 and 3.
 - **Format:** hands-on (the app counts as app; birds on a fence count as everyday).
 - **Next:** a week of Peek and Keep with 1 and 2, then add 3.

@@ -3,9 +3,10 @@
 ## At a glance
 
 - Today we meet the first letter of your name and build your name like a train.
+- **The one thing:** only the first letter's name counts today. Say it every time the letter turns up, and keep the name card in sight to copy.
 - Two 12-minute sessions: A (day 1) hook and screen; B (day 2) Engine Hunt, a hide-and-find game that ends with your child's name train.
 - Gather: name card, tiles for {{name_letters}}, three letter cards, the printable, an envelope.
-- Each letter gets its name, sound and a keyword. Only the name is checked.
+
 
 ## Why this matters
 
@@ -124,7 +125,8 @@ You are a robot builder. Build your child's name with the tiles, but swap two le
 During play on a later day, put out 3 letter cards, including your child's first letter. **Say: Which one starts your name? What's its name?** Then hand them the tiles and name card.
 
 - **Got it:** your child points to and names their first letter on their own, and matches each tile to the model (help with order is fine).
-- **Not yet:** your child can't name it, or you place most tiles.
+- **A little help:** your child points to the right letter but doesn't say its name yet, or says it after you.
+- **Not yet:** your child picks another letter, or you place most tiles.
 - **Format:** hands-on (app screens count as app; a cereal box counts as everyday).
 - **Next:** hide-and-seek most days for a week, then try again.
 

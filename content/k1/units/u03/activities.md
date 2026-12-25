@@ -221,7 +221,7 @@ Seven of these are take-turns games with a clear finish, where you play too and 
 2. Take turns being the caller and the runner. The caller flashes 1, 2 or 3 fingers for a quick look, then hides them.
 3. The runner dashes to the paw prints with that many dots and shouts the number. Right? The runner takes a paw token from the pile.
 4. When you are the runner, dash to the wrong group once. Your child calls you back: "That's two! I showed three!"
-5. When the token pile is empty, both runners count their tokens together, and the whole family does a paw print dance on the 3.
+5. When the token pile is empty, both runners count their tokens together, and the whole family does a paw print dance around the 3.
 
 **What to say:**
 - **Say: "Quick look! How many fingers? Run!"**

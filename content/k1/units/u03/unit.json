@@ -32,7 +32,7 @@
     {
       "id": "k1-u03-check-k1-u03-m1",
       "prompt": "You need: shape cards: triangles big and small, one tipped over, plus circles and squares; a not-triangle (a shape with a rounded corner, or one with a gap). One try: 2 finds (a triangle and one other shape, triangles on their flat side) and 1 name. In play, also show the tipped one and the not-triangle. Game: Three pointy corners. 1. Say: \"Show me the triangle. Three sides, three pointy corners.\" (Your child points.) 2. Do it again with a different triangle. 3. Hold one up. Say: \"What shape is this?\" (Triangle!) 4. Show the not-triangle. Say: \"Is this a triangle?\" Accept \"No, it's round there\" or \"It's broken\". This part is play, not scored. 5. Say: \"You counted the corners. One, two, three!\"",
-      "lookFor": "On their own: 2 of 2 finds and names it once (a triangle in its usual position). A little help: right after you touch the corners with your child.",
+      "lookFor": "On their own: 2 of 2 finds and names it once (a triangle in its usual position). A little help: right after you touch the corners with your child, or finds both but doesn't say the word yet.",
       "ifNotYet": "Not yet looks like: picks any shape, or calls every pointy shape \"triangle\". Secure: hunt triangles in all turns on walks. Not yet twice: run your child's finger along 3 sides and count corners; use only 2 cards.",
       "milestone": "Finds and names triangles, big and small, pointing up or tipped over, and says why a not-triangle is not one.",
       "skills": ["geo-shapes-2d-name"],
@@ -42,8 +42,8 @@
     {
       "id": "k1-u03-check-k1-u03-l2",
       "prompt": "You need: name cards (your child's card as the model); letter tiles for {{name_letters}}. One try: 1 \"what's your first letter?\" and 1 name build with the model next to your child. Game: Name puzzle. Say your child's first letter as name, sound and keyword in play (\"M, /mmm/, moon\"). Only the letter name is noted. 1. Point to your child's first letter. Say: \"This is the first letter in your name. What's it called?\" (They name it.) 2. Mix up the tiles. Say: \"Can you make your name, just like your card?\" 3. Say: \"You made {{child_name}}, one letter after another!\"",
-      "lookFor": "On their own: names your child's first letter and builds their name in order with the model beside them. Fixes they make themselves count. A little help: names it after you say \"It starts like... \" with the sound, or builds it after you place the first tile.",
-      "ifNotYet": "Not yet looks like: no letter name yet, or tiles in any order even with help. Secure: let your child find their letter in print. Not yet twice: build only the first 2 or 3 letters, and name their letter whenever you see it. Their first letter comes back in Unit 6.",
+      "lookFor": "On their own: names your child's first letter and builds their name in order with the model beside them. Fixes they make themselves count. A little help: names it after you say \"It starts like... \" with the sound, or builds it after you place the first tile. Finding the right letter when you say its name counts here too.",
+      "ifNotYet": "Not yet looks like: picks another letter, or tiles in any order even with help. Secure: let your child find their letter in print. Not yet twice: build only the first 2 or 3 letters, and name their letter whenever you see it. Their first letter comes back in Unit 6.",
       "milestone": "Names the first letter of own name and builds own name with letter tiles from a model.",
       "skills": ["abc-letter-names-upper", "print-own-name", "ph-letter-sound-concept"],
       "standards": ["RF.K.1.d"],
@@ -52,7 +52,7 @@
     {
       "id": "k1-u03-check-k1-u03-m2",
       "prompt": "You need: big little cards; real pairs like a big and a little spoon. One try: 2 pairs: one \"which is bigger?\" and one \"which is littler?\" Game: Papa bear, baby bear. 1. Say: \"Which spoon is for Papa Bear? The bigger one!\" (Your child picks it.) 2. Say: \"Which one is littler, for Baby Bear?\" 3. For fun, add a middle-sized spoon and line all 3 up from little to big. Note it if your child does it, but it isn't part of the try. 4. Say: \"You found the big one and the little one. You compared them!\"",
-      "lookFor": "On their own: 2 of 2 right, and your child says \"big\" or \"little\" themselves once. A little help: right after you hold the two side by side for them.",
+      "lookFor": "On their own: 2 of 2 right, and your child says \"big\" or \"little\" themselves once. A little help: right after you hold the two side by side for them, or points right both times without a word yet.",
       "ifNotYet": "Not yet looks like: picks one at random or always the same one. Secure: use big and little all day. Not yet twice: use pairs with a huge size difference (a teddy and a tiny toy).",
       "milestone": "Compares two objects and says which is bigger and which is littler.",
       "skills": ["md-attributes-describe", "md-compare-direct", "md-order-objects", "lv-opposites"],
@@ -72,7 +72,7 @@
     {
       "id": "k1-u03-check-k1-u03-m3",
       "prompt": "You need: dot cards 1, 2 and 3 (dice and line arrangements first). One try: 3 flashes (1, 2 and 3 in mixed order), each for 1 to 2 seconds. Game: Flash and say. 1. Say: \"Quick! How many dots?\" Flash, then hide. (Three!) 2. Say: \"You saw three without counting. Fast eyes!\"",
-      "lookFor": "On their own: 3 of 3 right without counting aloud. A little help: right after you show the card a second time.",
+      "lookFor": "On their own: 3 of 3 right, said or shown on fingers, without counting aloud. A little help: right after you show the card a second time.",
       "ifNotYet": "Not yet looks like: guesses, or has to touch and count every time. Secure: flash fingers at meals. Not yet twice: leave the card up longer, and use 1 and 2 only for a few days.",
       "milestone": "Names dot groups of 1, 2 and 3 at a glance without counting.",
       "skills": ["cc-subitize"],
@@ -121,7 +121,7 @@
     {
       "id": "k1-u03-check-x2",
       "prompt": "You need: the book of the week (your child has heard it twice). One try: 2 characters. For each one, your child says who it is, then claps the name. Game: Story clap. Read as usual. On a page with an animal: 1. Say: \"Who is this?\" (The monkey!) 2. Say: \"Let's clap it. How many claps?\" (Mon-key: two!) 3. Do it once more on another page. 4. Say: \"You knew who it was, and you clapped the name!\"",
-      "lookFor": "On their own: names both characters and claps both names right. A little help: names them with a choice of two, or claps after you say the parts slowly.",
+      "lookFor": "On their own: names both characters and claps both names right. A little help: names them with a choice of two, finds the one you name, or claps after you say the parts slowly.",
       "ifNotYet": "Not yet looks like: no name even with a choice, or one clap for every word. Secure alone but not mixed: clap one character's name at every story this week. Not yet: answer who, then clap animal cards, on different days.",
       "milestone": "Answers \"Who is this?\" about a story picture, then claps the character's name.",
       "skills": ["rc-story-elements", "pa-syllable-count"],

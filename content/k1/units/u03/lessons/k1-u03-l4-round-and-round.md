@@ -3,8 +3,9 @@
 ## At a glance
 
 - Today we go round and round and close the circle, like a pond for a duck.
+- **The one thing:** the line comes back home to the dot. Round but wobbly is fine. A gap lets the duck out.
 - Two 12-minute sessions: A (day 1) the leaky scarf pond and the screen; B (day 2) sand, playdough, then the Ducks in the Ponds crayon game.
-- Gather: a scarf, a salt tray, playdough, the circle mat, short crayons, big wall paper.
+- Gather: a scarf, a salt tray (sugar if your child still tastes everything), playdough, the circle mat, short crayons, big wall paper.
 - Always big body first, then finger, then crayon, then copying your circle.
 
 ## Why this matters
@@ -37,7 +38,7 @@ Session A (day 1): parts 1, 2, 3, a 3-minute first round of 4, and 5, about 14 m
 
 ### 2. Hook (2 min, off screen): session A
 
-Lay the scarf on the floor in a ring with a big gap, like a C. **Say: This is a pond, and you are the duck. Hop in!** Your child hops inside.
+Lay the scarf on the floor in a ring with a big gap, like a C. **Say: This is a pond, and you are the duck. Step in!** Your child steps inside, over the scarf.
 
 **Say: Swim, duck, swim!** As your child paddles around, steer them out through the gap. **Say: Oh no! The duck swam right out. Why did that happen?** They may say *It's broken!* or just giggle and do it again. **Say: There's a gap. How can we fix our pond so the duck stays in?** Let them pull the two ends of the scarf together.
 

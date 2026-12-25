@@ -34,7 +34,7 @@
       "id": "k1-u03-m2-check",
       "prompt": "On a later day, during play, put two household things of clearly different sizes side by side, like a big and a little spoon. Say: Which one is bigger? Which one is littler?",
       "lookFor": "on their own they point to the right one for both, and say \"big\" or \"little\" for at least one, with 2 different pairs.",
-      "ifNotYet": "Not yet looks like: your child gets \"big\" but mixes up \"little,\" or picks the same one twice. A week of the Scaffold moves, then try again.",
+      "ifNotYet": "Not yet looks like: your child gets \"big\" but mixes up \"little,\" or picks the same one twice. Pointing right both times without a word yet is a little help. A week of the Scaffold moves, then try again.",
       "standards": ["K.MD.A.1", "K.MD.A.2"]
     }
   ],
@@ -128,9 +128,9 @@
         "hints": [
           "Let's look again.",
           "Look at the elephant next to the mouse.",
-          "The elephant is BIG! Say big."
+          "The elephant is BIG! Say it together: big."
         ],
-        "praise": "You said the elephant is big.",
+        "praise": "The elephant is big. The mouse is little.",
         "parentCard": "Ask: And the mouse?",
         "show": [{"picture": "elephant"}, {"picture": "mouse", "size": 0.4}]
       },

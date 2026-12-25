@@ -34,7 +34,7 @@
     {
       "id": "k1-u03-m3-check",
       "prompt": "During play on a later day, flash the 1, 2 and 3 cards for about 2 seconds each, mixed up, twice each. Say: Quick look... how many?",
-      "lookFor": "on their own they name 1, 2 and 3 without counting aloud, on 2 of 2 tries each.",
+      "lookFor": "on their own they name 1, 2 and 3, or show that many fingers, without counting aloud, on 2 of 2 tries each.",
       "ifNotYet": "Not yet looks like: your child counts each dot, or mixes up 2 and 3. A week of Peek and Keep with 1 and 2, then add 3.",
       "standards": ["K.CC.B.4.b", "K.CC.B.5"]
     }

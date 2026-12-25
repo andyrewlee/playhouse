@@ -3,6 +3,7 @@
 ## At a glance
 
 - Today we build towers like mine and fit puzzle pieces: on top, next to, under.
+- **The one thing:** sit side by side, not across, and check your two towers from the bottom up. Leave yours standing until theirs is done.
 - Two 12-minute sessions: A hook and screen; B the Tower Twins copy game and the turtle puzzle.
 - Gather: blocks, a toy animal, the position cards, the printable.
 - Week 11's second math lesson: days 3 and 4.
@@ -31,7 +32,7 @@ Session A (day 1): parts 1, 2, 3, a 3-minute first round of 4, and 5, about 14 m
 
 ### 1. Warm-up (1-2 min): sessions A and B
 
-- **Red Light, Green Light.** Green card: your child carries one block to you. Red card: they freeze. **Say: Green light, go! Red light, stop!** After about 4 good stops in 5, they carry it on their head.
+- **Red Light, Green Light.** Green card: your child carries one block to you. Red card: they freeze. **Say: Green light, go! Red light, stop!** After about 4 good stops in 5, they carry a soft toy on their head.
 - **Feelings check-in (10 seconds).** **Say: How do you feel?** Your child points to a face; every answer is fine. Mad or sad? **Say: Thanks for telling me. Want to take turtle breaths?**
 
 ### 2. Hook (2 min, off screen): session A
@@ -83,7 +84,7 @@ Past 10 minutes? Play one minute of Red Light, Green Light.
 
 ## Scaffold
 
-- Start with 2 blocks, one on top of the other.
+- Start with 2 blocks, one on top of the other. Small or shaky hands? Use tissue boxes or shoeboxes.
 - Copy one block at a time together: you place one in your model, your child places one in theirs.
 - Place 3 puzzle pieces, turned the right way; your child adds the last.
 

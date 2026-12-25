@@ -3,9 +3,10 @@
 ## At a glance
 
 - Today we look at story pictures and answer: Who is it? Where are they?
+- **The one thing:** say your child's answer back with a few words more. They say "There!" and you say "There, under the pillow." A few questions are plenty.
 - Two 12-minute sessions: A (day 1) hook and screen; B (day 2) reading together and the Where's Duck? hiding game.
 - Gather: the Little Duck's Walk mini book, Where's Spot?, a toy duck, a blue towel.
-- You learn PEER, a read-aloud method for all year, and this unit's "How does she feel?" pause.
+- New: PEER, a read-aloud method for all year, and this unit's "How does she feel?" pause.
 
 ## Why this matters
 

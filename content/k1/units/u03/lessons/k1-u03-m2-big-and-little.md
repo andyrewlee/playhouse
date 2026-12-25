@@ -3,6 +3,7 @@
 ## At a glance
 
 - Today we find out which one is BIG and which one is little.
+- **The one thing:** put the two things right next to each other before you ask. Only "big" and "little" today, not tall, long or heavy.
 - Two 12-minute sessions: A (day 1) hook and screen; B (day 2) the Bear Breakfast card game, three bears and a shoe compare.
 - Gather: a big and a little stuffed animal, the cards, the printable, two bowls. Say BIG deep and little in a squeak.
 
@@ -123,6 +124,7 @@ Put the 3 cups in a mixed-up row. Teach the steps: "Look at two side by side. If
 On a later day, during play, put two household things of clearly different sizes side by side, like a big and a little spoon. **Say: Which one is bigger? Which one is littler?**
 
 - **Got it:** on their own they point to the right one for both, and say "big" or "little" for at least one, with 2 different pairs.
+- **A little help:** your child points right both times but doesn't say either word yet.
 - **Not yet:** your child gets "big" but mixes up "little," or picks the same one twice.
 - **Format:** everyday (household things); the cards count as hands-on and the app as app.
 - **Next:** a week of the Scaffold moves, then try again.

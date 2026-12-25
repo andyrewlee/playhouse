@@ -3,6 +3,7 @@
 ## At a glance
 
 - Today we clap animal names: "fish" gets one clap, "mon-key" gets two.
+- **The one thing:** say the name like a robot first, mon... key, then clap once for each part. Clap the word your child says: "doggy" really has two.
 - Two 12-minute sessions: A (day 1) a knock-knock hook and the screen; B (day 2) the Knock-Knock Zoo card game, drumming and stomping.
 - Gather: toy animals, the 1- and 2-beat animal cards, the printable, something to drum on, red and green cards.
 - New this unit: Red Light, Green Light, the feeling word "mad", and the Turtle calm-down.
