@@ -152,6 +152,7 @@ Put away the scoreboard. In problem 4, give your child time to read the table be
 
 ## If your child needs more support
 
+- If your child can't bear sand on their hands, they shape the hills with a cup and a spoon, or tell you where to build.
 - Do only the wind on Day 1, and keep the rain for the start of Day 2.
 - Compare a bare hill with one that's fully covered in cloth. The difference is very easy to see.
 - Use the hand signs: palm out for *slow*, fist for *hold*, flat hand on top for *cover*.

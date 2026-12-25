@@ -46,7 +46,7 @@
     },
     {
       "id": "g2-s04-check-03",
-      "prompt": "Say: 'Rain runs down the hill and into our garage. Draw me a plan to stop it. Label the parts. How does the shape of one part help?'",
+      "prompt": "Say: 'Pretend that rain runs down a hill and into our home. Draw me a plan to stop it. Label the parts. How does the shape of one part help?'",
       "lookFor": "A labeled drawing that shows where the water goes, with a reason about shape, such as a curve that steers it or a wide base that won't tip.",
       "ifNotYet": "Revisit g2-s04-l04. Draw something you've built, point to each part, and ask what would happen if it were a different shape.",
       "standards": [

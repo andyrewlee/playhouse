@@ -28,7 +28,7 @@
   "checks": [
     {
       "id": "g2-s04-l04-c1",
-      "prompt": "Say: 'A stream floods the path to our door. Draw me a plan to fix it. Label the parts, and tell me how the shape of one part helps.'",
+      "prompt": "Say: 'Pretend that a stream floods the path to our door. Draw me a plan to fix it. Label the parts, and tell me how the shape of one part helps.'",
       "lookFor": "A drawing with labeled parts, showing where the water goes, and a reason about shape, such as 'It's curved so that it sends the water around.'",
       "ifNotYet": "Draw together from something you've already built. Point to each part and ask, 'What if it were flat? What if it were thin?'",
       "standards": ["K-2-ETS1-2"],

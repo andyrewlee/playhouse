@@ -55,7 +55,7 @@ About 5 minutes.
 
 ### Step 3. Test: keep going (8 min)
 
-**Do:** Take turns and count aloud: 50 shakes, then look; 100, then look; 200, then look. Each time, tip the crumbs on to the plate and set one cube in a row, in order.
+**Do:** Take turns and count aloud: 50 shakes, then look; 100, then look; 200, then look. If the rattle is too loud, wrap the jar in a towel. Each time, tip the crumbs on to the plate and set one cube in a row, in order.
 
 **Say:** "What's getting smaller? What's getting bigger?"
 
