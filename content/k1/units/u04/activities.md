@@ -86,7 +86,7 @@ Lines in bold that start with Say: are things you can say out loud. Food games: 
 
 **Make it harder:** Move the spots farther apart for running. Keep the pairs short and clear.
 
-**Safety:** Play on grass or a non-slip floor.
+**Safety:** Play on grass or a non-slip floor. Towels slide indoors: tape them down, or draw the faces on paper and stand them against the wall to hop toward.
 
 ---
 

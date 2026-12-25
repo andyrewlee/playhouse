@@ -4,6 +4,7 @@
 
 - Goal in kid words: "Today we put the story in order: first, next, last."
 - Your child lines up 3 Goldilocks cards and tells or acts out something about each one.
+- **The one thing:** if the cards land out of order, act the mixed-up story out and let it be silly. Your child fixes it because it doesn't work, not because you said so.
 - Two sessions of about 12 minutes: session A (day 1) has the sandwich hook and the story on screen; session B (day 2) hops the story on Porridge Path.
 - Gather: Goldilocks book or puppets, sandwich cards, story cards, 3 bowls, 3 dish towels, an empty plate, the warm-up circles and faces.
 
@@ -53,7 +54,7 @@ Open the app and sit beside your child. They watch the story, tap what happens f
 
 **Session A, first round (3 min).** Right after the screen, lay the 3 cards on the floor stones once and hop the story together, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
 
-**Porridge Path.** Lay 3 dish towels in a row on the floor, left to right: the path to the bears' house. Put the 3 Goldilocks cards face down in the big bowl.
+**Porridge Path.** Lay 3 dish towels in a row on the floor, left to right: the path to the bears' house. On a smooth floor towels slide, so tape them down or have your child hop or step beside them. Put the 3 Goldilocks cards face down in the big bowl.
 1. Take turns. On your turn, pull a card from the bowl, look at it and choose a stone for it: first, next or last.
 2. When all 3 are down, the next player hops the path and tells the story, one stone at a time. Not hopping today? Your child hops while you tell it, or acts it out with no words at all.
 3. A card on the wrong stone makes the story silly. Act it out: "She sleeps... then eats the porridge... in bed? Sticky!" The hopper gets to move the card.

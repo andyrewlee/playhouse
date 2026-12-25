@@ -42,8 +42,8 @@
     {
       "id": "k1-u04-check-k1-u04-l2",
       "prompt": "You need: letter cards: M, S, and your child's first letter. One try: 2 finds (\"Show me M\", \"Show me S\", 2 cards each time) and 2 names. Sounds are played, never noted. Game: Letter friends. Say each letter as name, sound and keyword: \"M, /mmm/, moon.\" \"S, /sss/, sun.\" 1. Lay out M and S. Say: \"Show me M.\" Then \"Show me S.\" Shuffle between. 2. Hold up M, then S. For each, say: \"What's this letter called?\" 3. Say: \"You know M! M, /mmm/, moon.\"",
-      "lookFor": "On their own: 2 of 2 finds and names both letters. A little help: names one after you give the keyword (\"It's the moon letter...\").",
-      "ifNotYet": "Not yet looks like: mixes them up or doesn't name either, even with the keyword. Secure: hunt M and S in print. Not yet twice: one letter a day, made with your child's body and playdough.",
+      "lookFor": "On their own: 2 of 2 finds and names both letters. A little help: names one after you give the keyword (\"It's the moon letter...\"), or finds both when you name them but doesn't say the names yet.",
+      "ifNotYet": "Not yet looks like: mixes them up, even with the keyword. Secure: hunt M and S in print. Not yet twice: one letter a day, made with your child's body and playdough.",
       "milestone": "Names the uppercase letters M and S and plays with their sounds.",
       "skills": ["abc-letter-names-upper", "ph-letter-sound-concept"],
       "standards": ["RF.K.1.d"],
@@ -121,8 +121,8 @@
     {
       "id": "k1-u04-check-x2",
       "prompt": "You need: 5 M cards and 1 S card (write the letters big on scraps of paper); 2 plates. One try: 2 letter names and 1 \"which has more?\" Game: Letter lunch. Put 5 M cards on one plate and 1 S card on the other. 1. Point to one card on each plate. Say: \"What letter is this? And this one?\" Say each one back as name, sound and keyword. Only the name is noted. 2. Say: \"Which plate has more letters?\" (The M plate!) 3. Say: \"You named M and S, and you found the plate with more!\"",
-      "lookFor": "On their own: names both letters and picks the plate with more. A little help: names them after the keyword (\"the moon letter\"), or picks after you spread the cards out.",
-      "ifNotYet": "Not yet looks like: no letter names yet, or picks a plate at random, even spread out. Secure alone but not mixed: play letter lunch with real snacks for a week. Not yet: name M and S on their own, and compare snack plates on another day.",
+      "lookFor": "On their own: names both letters and picks the plate with more. A little help: names them after the keyword (\"the moon letter\") or points to each one you name, or picks after you spread the cards out.",
+      "ifNotYet": "Not yet looks like: mixes the letters up, or picks a plate at random, even spread out. Secure alone but not mixed: play letter lunch with real snacks for a week. Not yet: name M and S on their own, and compare snack plates on another day.",
       "milestone": "Names M and S, then tells which plate has more letter cards.",
       "skills": ["abc-letter-names-upper", "cc-compare-groups"],
       "standards": ["RF.K.1.d", "K.CC.C.6"]

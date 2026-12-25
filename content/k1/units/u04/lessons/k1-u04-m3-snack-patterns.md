@@ -4,6 +4,7 @@
 
 - Goal in kid words: "Today we make a snack train that goes apple, star, apple, star, just like mine!"
 - Your child copies a pattern by putting each piece right under the matching piece of your model.
+- **The one thing:** your child's row goes right under yours, one piece below its match. Too far away or from memory is much harder at 3.
 - Two sessions of about 12 minutes: session A (day 1) is the striped-sock hook and screen; session B (day 2) is Peekaboo Train.
 - Gather: pattern strips, apple and star counters, 6 small cups, a striped sock, a plate, a safe snack if you like, the warm-up circles and faces.
 

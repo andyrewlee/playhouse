@@ -17,7 +17,7 @@ The year has 8 units of 4 weeks, then 4 flexible weeks to catch up and play favo
 
 ## Small things and food
 
-Three-year-olds still put things in their mouths. Stay beside your child for any game with counters, buttons, beans or other small pieces, and put them away after. If your child still mouths things, use only toys that don't fit inside a toilet paper tube, such as blocks, toy cars and socks. The counting is just the same with those. Keep coins, button batteries, magnets and balloons away from them altogether. Cut grapes and cherry tomatoes lengthwise into quarters, and skip nuts, popcorn and hard candy. They sit down to eat.
+Three-year-olds still put things in their mouths. Stay beside your child for any game with counters, buttons, beans or other small pieces, and put them away after. If your child still mouths things, use only toys that don't fit inside a toilet paper tube, such as blocks, toy cars and socks. The counting is just the same with those. In drawing trays, use sugar or plain yogurt instead of salt, because mouthfuls of salt can make a small child sick. Keep coins, button batteries, magnets and balloons away from them altogether. Cut grapes and cherry tomatoes lengthwise into quarters, and skip nuts, popcorn and hard candy. They sit down to eat.
 
 ## Your day
 

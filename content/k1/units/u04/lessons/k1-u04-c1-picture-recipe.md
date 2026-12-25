@@ -3,6 +3,7 @@
 ## At a glance
 
 - Kid words: "A recipe is steps in order. Let's be cooks and robots!"
+- **The one thing:** you're a robot, so do exactly the card your child holds up, even "eat" with no bread. The silly result teaches the order; you don't have to explain it.
 - Session A (day 1): about 13 minutes, 4 on screen. Session B (day 2): about 12 minutes, off screen.
 - Gather: the sandwich sequence cards, bread, a spread, a plate, one sock, the Picture Recipe page.
 - An extension lesson: play it in the last week of the unit, after First, Next, Last.

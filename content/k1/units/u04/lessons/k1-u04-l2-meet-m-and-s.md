@@ -3,8 +3,7 @@
 ## At a glance
 
 - Goal in kid words: "Today we meet two new letter friends, M and S."
-- Every letter gets three parts: its name, its sound and a keyword. "M, /mmm/, moon." "S, /sss/, sun."
-- The name is the goal. The sound is just for fun and never scored.
+- **The one thing:** you say all three, "M, /mmm/, moon", but only the name is the goal. Say the sound clean, mmm and not muh, and never quiz it.
 - Two sessions of about 12 minutes: session A (day 1) meets M and S on screen; session B (day 2) is Munch's Letter Feast.
 - Gather: letter cards M, S and your child's first letter, an empty cereal box to turn into Munch, food boxes, the warm-up circles and faces.
 
@@ -98,7 +97,7 @@ Session B: **Say: "What did Munch eat for lunch?"** End on a win: **Say: "You ca
 
 ## Extend
 
-- Add a second letter from your child's name as a fourth card on the lunch counter.
+- Knows M and S already? Let Munch order letters your child doesn't know yet, or another one from their name.
 - Hunt for M and S in the book of the week or on a cereal box, then feed what your child finds to Munch.
 - Keep it to uppercase. Lowercase waits for Pre-K 4.
 
@@ -131,7 +130,9 @@ Show your child the password card, M, then slide it face down under Munch. Munch
 
 **Got it:** Your child points to M and S when asked and says each name when you point, on their own. A sound answer is lovely but is not what you record.
 
-**Not yet:** Your child points but can't say the name yet, or mixes them up. Pointing is the first step. Keep playing Munch's Letter Feast with two letters.
+**A little help:** Your child points to each one when you name it but doesn't say the names yet.
+
+**Not yet:** Your child mixes them up. Keep playing Munch's Letter Feast with two letters.
 
 **Format:** The cards count as hands-on; the app counts as app; spotting M on a box at the store counts as everyday.
 
@@ -141,4 +142,4 @@ Show your child the password card, M, then slide it face down under Munch. Munch
 
 - **Grocery store:** "I spy an M! M, /mmm/, milk." Let your child spot M or S on boxes in the cart.
 - **Bedtime:** Look for the moon. "M, /mmm/, moon!"
-- **Bath:** Stick foam letters M and S on the tub wall. Munch (a washcloth puppet tonight) asks your child for one by name.
+- **Bath:** Draw a big M and S on the wet tub wall with your finger. Munch (a washcloth puppet tonight) asks your child for one by name.

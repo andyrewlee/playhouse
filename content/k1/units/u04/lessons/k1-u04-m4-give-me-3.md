@@ -3,6 +3,7 @@
 ## At a glance
 
 - Goal in kid words: "Today you are the snack helper. Teddy asks for 3, and you give exactly 3!"
+- **The one thing:** say the number, then "3, and freeze!" Stopping is the hard part, not counting. If they sail past, put it all back and ask for 2.
 - Your child takes 3, then 4, from a pile and stops at the right number. Three is the goal; 4 is a stretch.
 - Two sessions of about 12 minutes: session A (day 1) is hungry Teddy and the screen; session B (day 2) is the Just-Right Diner.
 - Gather: about 10 counters, the plate mat, Teddy and two friends, small plates, the warm-up circles and faces.

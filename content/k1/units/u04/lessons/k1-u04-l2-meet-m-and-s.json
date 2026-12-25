@@ -38,7 +38,7 @@
       "id": "k1-u04-l2-check",
       "prompt": "On Friday or in a second sitting, lay out M, S and one letter your child hasn't met. Ask, \"Show me M.\" Then point to S: \"What is this letter's name?\"",
       "lookFor": "Your child points to M and S when asked and says each name when you point, on their own. A sound answer is lovely but is not what you record.",
-      "ifNotYet": "Your child points but can't say the name yet, or mixes them up. Pointing is the first step. Keep playing Munch's Letter Feast with two letters.",
+      "ifNotYet": "Your child mixes them up. Pointing to each one when you name it, without saying the names yet, is a little help. Keep playing Munch's Letter Feast with two letters.",
       "standards": ["RF.K.1.d"]
     }
   ],
@@ -107,9 +107,9 @@
         "hints": [
           "Look again. What is its name?",
           "It has two pointy tops.",
-          "This is M. You say M."
+          "This is M. Say it together: M."
         ],
-        "praise": "You said M! M, mmm, moon.",
+        "praise": "That's M! M, mmm, moon.",
         "parentCard": "Listen for the name M. If they say mmm, smile and say its name.",
         "show": {"letter": "M"}
       },

@@ -64,8 +64,8 @@ The cards named like `this` are on the unit page, under the cards to print.
 3. **Say: "You know M! M, /mmm/, moon."**
 
 - **On their own:** 2 of 2 finds and names both letters.
-- **A little help:** names one after you give the keyword ("It's the moon letter...").
-- **Not yet:** mixes them up or doesn't name either, even with the keyword.
+- **A little help:** names one after you give the keyword ("It's the moon letter..."), or finds both when you name them but doesn't say the names yet.
+- **Not yet:** mixes them up, even with the keyword.
 - **Formats:** App: tap the letter. Hands-on: Letter friends. Everyday: points to M or S on a box or sign and names it.
 - **What next:** Secure: hunt M and S in print. Not yet twice: one letter a day, made with your child's body and playdough.
 
@@ -228,8 +228,8 @@ These two games put two of this unit's skills together in one task. Play each on
 3. **Say: "You named M and S, and you found the plate with more!"**
 
 - **On their own:** names both letters and picks the plate with more.
-- **A little help:** names them after the keyword ("the moon letter"), or picks after you spread the cards out.
-- **Not yet:** no letter names yet, or picks a plate at random, even spread out.
+- **A little help:** names them after the keyword ("the moon letter") or points to each one you name, or picks after you spread the cards out.
+- **Not yet:** mixes the letters up, or picks a plate at random, even spread out.
 - **Formats:** Hands-on: letter lunch. Everyday: "More M's or more S's on this sign?"
 - **What next:** Secure alone but not mixed: play letter lunch with real snacks for a week. Not yet: name M and S on their own, and compare snack plates on another day.
 

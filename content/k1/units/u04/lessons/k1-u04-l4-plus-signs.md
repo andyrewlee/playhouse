@@ -3,7 +3,7 @@
 ## At a glance
 
 - Goal in kid words: "Today we are bakers! We make rain lines, road lines, round buns, and a cross just for fun."
-- The real practice is down, across and a closed circle. The cross is a fun preview.
+- **The one thing:** draw yours big, beside your child, and let them make their own. Don't hold their hand. Down, across and a closed circle are the real practice; the cross is only for fun.
 - Always the same order: big body moves, finger, crayon on big paper, then copying your model.
 - Two sessions of about 12 minutes: session A (day 1) moves the body and goes on screen; session B (day 2) is the Bun Tray Flip bakery game.
 - Gather: stroke cards, playdough and mats, big paper, short crayons, a spoon and a pot for the bakery bell, the warm-up circles and faces.
@@ -27,7 +27,7 @@ Kindergartners who can copy the basic shapes copy letters better. Each stroke go
 ## Before you start
 
 - Tape the big paper down so it doesn't slide.
-- If you use yogurt, salt or sugar, cover the table and stay close. Wash hands before and after.
+- If you use yogurt, salt or sugar, cover the table and stay close. Wash hands before and after. Does your child still taste everything? Use yogurt, not salt: mouthfuls of salt can make a small child sick.
 
 ## Teach it
 

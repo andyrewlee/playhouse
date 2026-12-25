@@ -4,7 +4,7 @@
 
 - Goal in kid words: "Today we find out who has MORE snack, and we check by giving every snack a partner."
 - Your child points to the plate with more when the plates are clearly different. Then you match them up together to check.
-- Picking "more" is your child's; the matching is with your help.
+- **The one thing:** keep the plates far apart in number, like 2 and 6, and let your child point first. Then prove it by partners, together, not by telling.
 - Two sessions of about 12 minutes: session A (day 1) is the Bear and Bunny hook and the screen; session B (day 2) is the Lift the Bowls game.
 - Gather: apple counters, 2 plates, 2 bowls to hide them, 2 stuffed animals, cereal if you like, the warm-up circles and faces.
 

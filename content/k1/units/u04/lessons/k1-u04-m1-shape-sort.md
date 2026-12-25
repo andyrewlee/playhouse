@@ -4,6 +4,7 @@
 
 - Goal in kid words: "Today we sort snacks by shape: circles, squares and triangles. And we meet a new shape!"
 - Your child puts each shape on its plate, even big, small or tipped ones, and hears the name rectangle.
+- **The one thing:** when a card lands on the wrong plate, count its corners together and let your child move it. None is a circle, 3 a triangle, 4 a square, tipped or not.
 - Two sessions of about 12 minutes: session A (day 1) is the snack hook and screen; session B (day 2) is the Picky Plates cafe.
 - Gather: shape cards, 4 plates, 2 drawn not-shapes, 4 stuffed animals, a bowl, the warm-up circles and faces.
 

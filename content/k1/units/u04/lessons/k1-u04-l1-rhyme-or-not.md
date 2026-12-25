@@ -4,6 +4,7 @@
 
 - Goal in kid words: "Today we listen for words that sound alike at the end, like cake and snake."
 - Your child hears two words and shows thumbs up (they rhyme) or thumbs down (they don't).
+- **The one thing:** stretch the ends, caaake... snaaake, and mix in plenty of pairs that don't rhyme. If every thumb goes up, that's the habit of saying yes, not an answer.
 - Two sessions of about 12 minutes: session A (day 1) has the Chef hook and 4 minutes on screen; session B (day 2) is the Picnic Gate game.
 - Gather: rhyme cards, a puppet called Chef, a pillowcase, a blanket, the red and green circles and the feeling faces.
 
