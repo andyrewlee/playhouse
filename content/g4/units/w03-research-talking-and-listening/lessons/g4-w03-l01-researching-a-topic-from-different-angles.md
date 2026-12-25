@@ -100,7 +100,7 @@ Beavers eat bark, leaves, twigs and water plants. They do not eat fish. In the f
 
 ## Day 2: Practice
 
-Your child works the printed page. Items 7 to 9 start their own project, sorted in lesson 2 and presented in lesson 7; sit beside them online for item 8.
+Your child works the printed page. Items 7 to 9 start their own project, sorted in lesson 2 and presented in lesson 7; sit beside them online for item 8. They can take two or three sittings. A child with five topics picks one and puts the rest on a "next" list.
 
 1. Dmitri is starting a project on volcanoes. Which list splits his topic into aspects? (a) how they form, kinds of volcanoes, what happens in an eruption (b) volcanoes, hot volcanoes, big volcanoes
 2. Keiko is researching hawks. Is each one an experience, a print source or a digital source? (a) a bird guide from the library (b) a talk with a park ranger (c) a museum's website

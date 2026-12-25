@@ -112,7 +112,7 @@ Before this project, I thought beavers were just animals that chew trees. Now I 
 
 ## Day 2: Practice
 
-Your child works the printed page. Items 7 to 9 finish their own project from lesson 1; the cards and plates stay in the folder for lesson 7.
+Your child works the printed page. Items 7 to 9 finish their own project from lesson 1; the cards and plates stay in the folder for lesson 7. For item 9, one section a day is plenty.
 
 1. Amara is researching butterflies. Name a category for these notes of hers: "bright colors warn birds", "some taste bad to birds", "fly away fast".
 2. Amara's next notes are about monarch butterflies. Which note does not belong with the others, and why? "eats nectar", "drinks from mud puddles", "lays eggs on milkweed", "eats milkweed leaves as a caterpillar"
