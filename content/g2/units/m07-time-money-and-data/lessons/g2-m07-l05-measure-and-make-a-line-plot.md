@@ -12,7 +12,7 @@ A list like 5, 6, 6, 7, 6, 5 is hard to take in at a glance. A line plot sorts t
 
 About 10 minutes.
 
-- 8 to 10 crayons or pencils of different lengths. Mix new ones with worn-down stubs from the bottom of the box.
+- 8 to 10 pencils and crayons of different lengths. Even a new crayon is only about 4 inches, so put in plenty of pencils, from new ones to worn-down stubs.
 - A ruler with inches and centimeters.
 - A long strip of paper (the back of the day line from lesson 2 works), and about 10 pennies from the coin bowl.
 - Sticky notes, paper and a pencil.
@@ -21,44 +21,44 @@ About 10 minutes.
 ## Questions to ask
 
 - **Warm-up:** Hand over one crayon and the ruler. "How long is it to the nearest inch? Show me where you started." If your child lines it up at the 1 or at the very edge of the ruler, fix that before Step 2.
-- **Ask, don't tell:** "Which length do you think there will be the most of? Why?" "Where should our line start, and where should it end? What if no crayon is 5 inches: does 5 still get a mark?"
+- **Ask, don't tell:** "Which length do you think there will be the most of? Why?" "Where should our line start, and where should it end? What if nothing is 5 inches: does 5 still get a mark?"
 - **If your child is stuck:** "Read me the first number on the list. Find it on the line. Put one penny above it." Then: "Cross it off. What's the next number?"
-- **When they get it right:** "How do you know 8 crayons were measured?" "What does this tall stack tell you?" Then draw a line with 3, 4, 6 and 9 evenly spaced: "Those were the lengths, so I spaced them evenly. Is my line right?"
+- **When they get it right:** "How do you know 8 things were measured?" "What does this tall stack tell you?" Then draw a line with 3, 4, 6 and 9 evenly spaced: "Those were the lengths, so I spaced them evenly. Is my line right?"
 - **Come back to it:** In two days, measure everyone's shoes and plot them. Next week, show a line plot with no list and ask your child to write the list from it.
 
 ## Day 1: Teach
 
-### Step 1. Guess: the usual crayon (3 min)
+### Step 1. Guess: the usual length (3 min)
 
-**Do:** Dump the crayons on the table, all jumbled.
+**Do:** Dump the pencils and crayons on the table, all jumbled.
 
-**Say:** "Most of our crayons are about how many inches long? Make a guess and write it on a sticky note. We'll find out if you're right."
+**Say:** "Most of these are about how many inches long? Make a guess and write it on a sticky note. We'll find out if you're right."
 
 **Your child:** "5 inches!" Any guess is fine. If they say "I don't know", hold a new crayon against the ruler: "This one's about 4. Are most of them longer or shorter?"
 
-### Step 2. Measure: every crayon in the box (5 min)
+### Step 2. Measure: every pencil and crayon (5 min)
 
-**Do:** Your child measures each crayon to the nearest inch and says the length and unit. You write each length on a list, even when it repeats.
+**Do:** Your child measures each one to the nearest inch and says the length and unit. You write each length on a list, even when it repeats.
 
-**Say:** "Start at 0. Where does the crayon end? Which whole inch is it closest to?"
+**Say:** "Start at 0. Where does it end? Which whole inch is it closest to?"
 
-**Your child:** "It's between 3 and 4, but closer to 4. 4 inches." A common slip is starting at the 1 on the ruler, which makes every crayon an inch too long. Ask, "Where does the ruler start counting?" and slide the crayon back to 0.
+**Your child:** "It's between 3 and 4, but closer to 4. 4 inches." A common slip is starting at the 1 on the ruler, which makes everything an inch too long. Ask, "Where does the ruler start counting?" and slide it back to 0.
 
 **Tip:** If an end is right in the middle, let your child choose and say why. Repeats belong on the list: they're what make the stacks.
 
-### Step 3. Stack: a penny for every crayon (4 min)
+### Step 3. Stack: a penny for each one (4 min)
 
 **Do:** On the long strip, your child draws a line with tick marks about two fingers apart and numbers them from the shortest length to the longest, every whole number in between. Then they go down the list: for each length, put one penny above that number, stacking pennies on top of each other, and cross the number off.
 
-**Say:** "Every whole number from shortest to longest gets a mark, even if no crayon was that long. Why do you think that is?"
+**Say:** "Every whole number from shortest to longest gets a mark, even if nothing was that long. Why do you think that is?"
 
 **Your child:** Many children leave out a number nobody measured. Lay the ruler along the line: "Does a ruler skip 5? Our line works like a ruler."
 
 ### Step 4. Draw: swap pennies for X's (5 min)
 
-**Do:** On paper, your child draws the same line with the same numbers, writes "inches" under it and a title above, such as "Our Crayons". Then they draw one X for each penny, stacked straight up and the same size.
+**Do:** On paper, your child draws the same line with the same numbers, writes "inches" under it and a title above, such as "Our Pencils and Crayons". Then they draw one X for each penny, stacked straight up and the same size.
 
-**Say:** "Each X is one crayon. How many X's go above 6? How do you know?"
+**Say:** "Each X is one pencil or crayon. How many X's go above 6? How do you know?"
 
 **Your child:** "Three, because there were three pennies." If the X's wander or grow, the stacks stop being fair to compare. Have them draw each X inside an imagined box, or use grid paper.
 
@@ -66,9 +66,9 @@ About 10 minutes.
 
 **Do:** Put the sticky note guess next to the line plot.
 
-**Say:** "Which length came up most? Was your guess right? How many crayons did we measure? How much longer is the longest than the shortest?"
+**Say:** "Which length came up most? Was your guess right? How many did we measure? How much longer is the longest than the shortest?"
 
-**Your child:** "6 came up most. I guessed 5, so I was close. 8 crayons. The longest is 7 and the shortest is 3, so 4 inches longer." For "how many measured", some children count the numbers on the line instead of the X's. Ask, "What does each X stand for?"
+**Your child:** "6 came up most. I guessed 5, so I was close. We measured 8. The longest is 7 and the shortest is 3, so 4 inches longer." For "how many measured", some children count the numbers on the line instead of the X's. Ask, "What does each X stand for?"
 
 ## Day 2: Practice
 
@@ -91,7 +91,7 @@ Some app screens give a list of lengths. Let your child copy the list onto paper
 ## If your child needs more support
 
 - Keep using pennies or sticky notes for X's for a few days, so a misplaced one can just be moved.
-- Start with only three different lengths, such as crayons of 3, 4 and 5 inches.
+- Start with only three different lengths, such as things that are 3, 4 and 5 inches long.
 - Draw the line and its numbers for your child, and let them place the X's.
 
 ## If your child is ready for more
@@ -106,11 +106,11 @@ Some app screens give a list of lengths. Let your child copy the list onto paper
 
 ### Three Ways to Show It (7 min)
 
-**You need:** the list of crayon lengths from Day 1, your child's line plot, paper and a pencil
+**You need:** the list of lengths from Day 1, your child's line plot, paper and a pencil
 
-Your child makes a tally table from the same list: one row for each length, a tally mark for each crayon. Lay the list, the tally table and the line plot side by side and ask: "Which length came up most?", "What did the third crayon measure?" (only the list keeps the order), and "Is any length missing in the middle?" (the line plot shows the gap). Then a crayon "breaks" and is now 2 inches shorter: your child updates all three.
+Your child makes a tally table from the same list: one row for each length, a tally mark for each thing measured. Lay the list, the tally table and the line plot side by side and ask: "Which length came up most?", "How long was the third one we measured?" (only the list keeps the order), and "Is any length missing in the middle?" (the line plot shows the gap). Then the longest pencil "breaks" and is now 2 inches shorter: your child updates all three.
 
-> **Say:** "These three pages show exactly the same crayons. Which one tells you fastest which length came up most? Which one is the only one that remembers which crayon was third?"
+> **Say:** "These three pages show exactly the same lengths. Which one tells you fastest which length came up most? Which one is the only one that remembers what we measured third?"
 
 **Look for:** A tally table that matches the list, a sensible pick for each question with a reason, and all three displays updated when one length changes.
 

@@ -141,7 +141,7 @@ Take turns being the shopper and the shopkeeper. The shopper picks any item and 
 
 **You need:** the paper bills, 8 or more items with dollar price tags from $1 to $9, paper
 
-Each player starts with $15 in paper bills. Put all the tagged items in the middle, one of each. Take turns buying one item, paying with your bills and saying how much you have left; once an item is bought, it's gone. You can't spend more than you have, and you can pass. When nobody can buy anything more, the player who spent closest to $15 wins. The choice: grab the $9 item before someone else does, or keep enough for two smaller ones?
+Each player starts with $15: two $5 bills and five $1 bills. Put all the tagged items in the middle, one of each. Take turns buying one item, paying with your bills and saying how much you have left; once an item is bought, it's gone. Bills go in a bank pile, and if you pay too much you count your change out of it. You can't spend more than you have, and you can pass. When nobody can buy anything more, the player who spent closest to $15 wins. The choice: grab the $9 item before someone else does, or keep enough for two smaller ones?
 
 ## Connect to life
 

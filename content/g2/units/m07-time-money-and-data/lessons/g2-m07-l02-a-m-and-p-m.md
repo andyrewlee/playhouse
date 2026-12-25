@@ -16,7 +16,7 @@ About 10 minutes.
 - A day line: tape three sheets of paper end to end into one long strip. Write "midnight" at the left end, "noon" in the middle and "midnight" at the right end. Lightly shade the left half and write "a.m." over it; write "p.m." over the right half.
 - 8 index cards with your own family's day on them, times but no a.m. or p.m.: for example "wake up 6:45", "breakfast 7:15", "lessons start 8:30", "lunch 12:10", "park 3:30", "dinner 6:00", "bath 7:15", "lights out 8:00".
 - A store-hours card: write "OPEN 9:00 a.m. to 8:00 p.m." on an index card, or find real hours on a takeout menu, receipt or a photo of a shop door.
-- A sheet of paper, crayons and a pencil.
+- A sheet of paper, crayons, a pencil and a small toy to walk along the day line.
 
 ## Questions to ask
 
