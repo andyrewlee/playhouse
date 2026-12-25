@@ -216,7 +216,7 @@
       },
       {
         "type": "next-word",
-        "say": "I see a frog sitting on a... what comes next?",
+        "say": "Finish the rhyme. I see a frog sitting on a... Which word rhymes with frog?",
         "words": "I see a frog sitting on a",
         "options": [{"picture": "bed"}, {"picture": "log"}, {"picture": "cup"}],
         "answer": 1,
@@ -238,8 +238,8 @@
       },
       {
         "type": "sort",
-        "say": "Put each picture with the word it rhymes with.",
-        "bins": [{"text": "rhymes with cat"}, {"text": "rhymes with dog"}],
+        "say": "Does it rhyme with cat or with dog? Put each picture with its rhyme.",
+        "bins": [{"picture": "cat"}, {"picture": "dog"}],
         "items": [
           {"picture": "hat", "bin": 0},
           {"picture": "frog", "bin": 1},
@@ -254,8 +254,8 @@
       },
       {
         "type": "sort",
-        "say": "Put each picture with the word it rhymes with.",
-        "bins": [{"text": "rhymes with sock"}, {"text": "rhymes with hen"}],
+        "say": "Does it rhyme with sock or with hen? Put each picture with its rhyme.",
+        "bins": [{"picture": "sock"}, {"picture": "hen"}],
         "items": [
           {"picture": "rock", "bin": 0},
           {"picture": "pen", "bin": 1},
@@ -270,8 +270,8 @@
       },
       {
         "type": "sort",
-        "say": "Put each picture with the word it rhymes with.",
-        "bins": [{"text": "rhymes with box"}, {"text": "rhymes with cake"}],
+        "say": "Does it rhyme with box or with cake? Put each picture with its rhyme.",
+        "bins": [{"picture": "box"}, {"picture": "cake"}],
         "items": [
           {"picture": "fox", "bin": 0},
           {"picture": "snake", "bin": 1},

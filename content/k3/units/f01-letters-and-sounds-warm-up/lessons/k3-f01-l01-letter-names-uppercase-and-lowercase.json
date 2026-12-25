@@ -216,8 +216,8 @@
       },
       {
         "type": "sort",
-        "say": "Is it a big letter or a small letter? Sort it.",
-        "bins": [{"text": "uppercase"}, {"text": "lowercase"}],
+        "say": "Is it a big letter or a small letter? Big ones go with big B. Small ones go with small b.",
+        "bins": [{"letter": "B"}, {"letter": "b"}],
         "items": [
           {"letter": "M", "bin": 0},
           {"letter": "a", "bin": 1},
@@ -233,8 +233,8 @@
       },
       {
         "type": "sort",
-        "say": "Is it a big letter or a small letter? Sort it.",
-        "bins": [{"text": "uppercase"}, {"text": "lowercase"}],
+        "say": "Is it a big letter or a small letter? Big ones go with big A. Small ones go with small a.",
+        "bins": [{"letter": "A"}, {"letter": "a"}],
         "items": [
           {"letter": "h", "bin": 1},
           {"letter": "D", "bin": 0},
@@ -250,8 +250,8 @@
       },
       {
         "type": "sort",
-        "say": "Is it a big letter or a small letter? Sort it.",
-        "bins": [{"text": "uppercase"}, {"text": "lowercase"}],
+        "say": "Is it a big letter or a small letter? Big ones go with big G. Small ones go with small g.",
+        "bins": [{"letter": "G"}, {"letter": "g"}],
         "items": [
           {"letter": "y", "bin": 1},
           {"letter": "A", "bin": 0},

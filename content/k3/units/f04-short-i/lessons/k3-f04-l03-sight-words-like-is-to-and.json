@@ -169,7 +169,8 @@
       },
       {
         "type": "choose",
-        "say": "Read the sentence. Tap the picture that matches. I like the cat.",
+        "say": "Read the sentence. Tap the picture that matches.",
+        "look": {"text": "I like the cat."},
         "options": [{"picture": "cat"}, {"picture": "pig"}, {"picture": "dog"}],
         "answer": 0,
         "hints": [
@@ -179,7 +180,8 @@
       },
       {
         "type": "choose",
-        "say": "It is a big pig.",
+        "say": "Read this sentence. Tap the picture that matches.",
+        "look": {"text": "It is a big pig."},
         "options": [{"picture": "bag"}, {"picture": "pig"}, {"picture": "pin"}],
         "answer": 1,
         "hints": [
@@ -189,7 +191,8 @@
       },
       {
         "type": "choose",
-        "say": "Sam ran to the van.",
+        "say": "Read this sentence. Tap the picture that matches.",
+        "look": {"text": "Sam ran to the van."},
         "options": [{"picture": "fan"}, {"picture": "map"}, {"picture": "van"}],
         "answer": 2,
         "hints": [

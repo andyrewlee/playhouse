@@ -187,7 +187,8 @@
       },
       {
         "type": "choose",
-        "say": "Read the sentence. Tap the picture that matches. Read: The little pup can play.",
+        "say": "Read the sentence. Tap the picture that matches.",
+        "look": {"text": "The little pup can play."},
         "options": [{"picture": "pup"}, {"picture": "cat"}, {"picture": "hen"}],
         "answer": 0,
         "hints": [
@@ -197,7 +198,8 @@
       },
       {
         "type": "choose",
-        "say": "Read: It was a big bus.",
+        "say": "Read this sentence. Tap the picture that matches.",
+        "look": {"text": "It was a big bus."},
         "options": [{"picture": "van"}, {"picture": "bus"}, {"picture": "jet"}],
         "answer": 1,
         "hints": [
@@ -207,7 +209,8 @@
       },
       {
         "type": "choose",
-        "say": "Read: Look down at the bug.",
+        "say": "Read this sentence. Tap the picture that matches.",
+        "look": {"text": "Look down at the bug."},
         "options": [{"picture": "sun"}, {"picture": "web"}, {"picture": "bug"}],
         "answer": 2,
         "hints": [
@@ -217,9 +220,9 @@
       },
       {
         "type": "say-aloud",
-        "say": "Read these out loud. Read the words: was, down, little, play."
+        "say": "Read these words out loud.", "look": {"text": "was, down, little, play"}
       },
-      {"type": "say-aloud", "say": "Read the sentence: Come and play."},
+      {"type": "say-aloud", "say": "Read this sentence out loud.", "look": {"text": "Come and play."}},
       {
         "type": "read-word",
         "say": "Quick check: listen. Tap the word I say. Tap the word: was.",

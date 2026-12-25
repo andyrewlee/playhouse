@@ -192,8 +192,8 @@
       },
       {
         "type": "sort",
-        "say": "Say each word. Sort it by its middle sound.",
-        "bins": [{"text": "/a/ in the middle"}, {"text": "/o/ in the middle"}],
+        "say": "Say each word. Is its middle sound /a/ or /o/?",
+        "bins": [{"letter": "a"}, {"letter": "o"}],
         "items": [
           {"picture": "cat", "bin": 0},
           {"picture": "dog", "bin": 1},
@@ -204,13 +204,13 @@
         ],
         "hints": [
           "Say the word like a stretchy snake. What sound is in the middle?",
-          "Is that the sound on the first house or the second?"
+          "Which letter makes that sound?"
         ]
       },
       {
         "type": "sort",
-        "say": "Say each word. Sort it by its middle sound.",
-        "bins": [{"text": "/a/ in the middle"}, {"text": "/u/ in the middle"}],
+        "say": "Say each word. Is its middle sound /a/ or /u/?",
+        "bins": [{"letter": "a"}, {"letter": "u"}],
         "items": [
           {"picture": "hat", "bin": 0},
           {"picture": "bug", "bin": 1},
@@ -221,13 +221,13 @@
         ],
         "hints": [
           "Say the word like a stretchy snake. What sound is in the middle?",
-          "Is that the sound on the first house or the second?"
+          "Which letter makes that sound?"
         ]
       },
       {
         "type": "sort",
-        "say": "Say each word. Sort it by its middle sound.",
-        "bins": [{"text": "/o/ in the middle"}, {"text": "/e/ in the middle"}],
+        "say": "Say each word. Is its middle sound /o/ or /e/?",
+        "bins": [{"letter": "o"}, {"letter": "e"}],
         "items": [
           {"picture": "log", "bin": 0},
           {"picture": "bed", "bin": 1},
@@ -238,7 +238,7 @@
         ],
         "hints": [
           "Say the word like a stretchy snake. What sound is in the middle?",
-          "Is that the sound on the first house or the second?"
+          "Which letter makes that sound?"
         ]
       },
       {

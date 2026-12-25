@@ -200,10 +200,10 @@
       },
       {
         "type": "say-aloud",
-        "say": "Read it smooth, like talking. Read: Jake and Bud go to the lake."
+        "say": "Read this smooth, like talking.", "look": {"text": "Jake and Bud go to the lake."}
       },
-      {"type": "say-aloud", "say": "Read in your asking voice: What is it?"},
-      {"type": "say-aloud", "say": "Read with feeling: Up, up, up! The kite is up!"},
+      {"type": "say-aloud", "say": "Read this in your asking voice.", "look": {"text": "What is it?"}},
+      {"type": "say-aloud", "say": "Read this with feeling.", "look": {"text": "Up, up, up! The kite is up!"}},
       {
         "type": "say-aloud",
         "say": "Read your favorite page twice. Which one was smoother?"

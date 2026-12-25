@@ -179,7 +179,8 @@
       },
       {
         "type": "choose",
-        "say": "Read the sentence. Tap the picture that matches. Read: Come and see the cat.",
+        "say": "Read the sentence. Tap the picture that matches.",
+        "look": {"text": "Come and see the cat."},
         "options": [{"picture": "cat"}, {"picture": "dog"}, {"picture": "hen"}],
         "answer": 0,
         "hints": [
@@ -189,7 +190,8 @@
       },
       {
         "type": "choose",
-        "say": "Read: The pen is for me.",
+        "say": "Read this sentence. Tap the picture that matches.",
+        "look": {"text": "The pen is for me."},
         "options": [{"picture": "pig"}, {"picture": "pen"}, {"picture": "cup"}],
         "answer": 1,
         "hints": [
@@ -199,7 +201,8 @@
       },
       {
         "type": "choose",
-        "say": "Read: Look here! It is a bug.",
+        "say": "Read this sentence. Tap the picture that matches.",
+        "look": {"text": "Look here! It is a bug."},
         "options": [{"picture": "sun"}, {"picture": "bed"}, {"picture": "bug"}],
         "answer": 2,
         "hints": [
@@ -209,9 +212,9 @@
       },
       {
         "type": "say-aloud",
-        "say": "Read these words out loud. Read the words: come, here, for, me."
+        "say": "Read these words out loud.", "look": {"text": "come, here, for, me"}
       },
-      {"type": "say-aloud", "say": "Read the sentence: Come and see me."},
+      {"type": "say-aloud", "say": "Read this sentence out loud.", "look": {"text": "Come and see me."}},
       {
         "type": "read-word",
         "say": "Quick check: listen. Tap the word I say. Tap the word: come.",

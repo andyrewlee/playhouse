@@ -195,7 +195,8 @@
       },
       {
         "type": "choose",
-        "say": "Read the sentence. Tap the picture that matches. My dog can hop.",
+        "say": "Read the sentence. Tap the picture that matches.",
+        "look": {"text": "My dog can hop."},
         "options": [{"picture": "dog"}, {"picture": "cat"}, {"picture": "pig"}],
         "answer": 0,
         "hints": [
@@ -205,7 +206,8 @@
       },
       {
         "type": "choose",
-        "say": "We can mop.",
+        "say": "Read this sentence. Tap the picture that matches.",
+        "look": {"text": "We can mop."},
         "options": [{"picture": "map"}, {"picture": "pot"}, {"picture": "mop"}],
         "answer": 2,
         "hints": [
@@ -215,7 +217,8 @@
       },
       {
         "type": "choose",
-        "say": "I like my hat.",
+        "say": "Read this sentence. Tap the picture that matches.",
+        "look": {"text": "I like my hat."},
         "options": [{"picture": "bat"}, {"picture": "hat"}, {"picture": "hot"}],
         "answer": 1,
         "hints": [

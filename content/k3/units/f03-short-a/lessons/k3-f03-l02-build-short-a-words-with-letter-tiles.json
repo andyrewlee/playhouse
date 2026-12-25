@@ -185,12 +185,13 @@
       },
       {
         "type": "show",
-        "say": "One letter is missing. Which letter goes in the blank?",
+        "say": "Look at the picture. Say the word slowly: rat.",
         "show": {"picture": "rat"}
       },
       {
         "type": "choose",
-        "say": "_at: Which letter makes it say rat?",
+        "say": "One letter is missing. Which letter makes it say rat?",
+        "look": {"text": "_at"},
         "options": [{"letter": "r"}, {"letter": "s"}, {"letter": "b"}],
         "answer": 0,
         "hints": [
@@ -200,12 +201,13 @@
       },
       {
         "type": "show",
-        "say": "One letter is missing. Which letter goes in the blank?",
+        "say": "Look at the picture. Say the word slowly: map.",
         "show": {"picture": "map"}
       },
       {
         "type": "choose",
-        "say": "ma_: Which letter makes it say map?",
+        "say": "One letter is missing. Which letter makes it say map?",
+        "look": {"text": "ma_"},
         "options": [{"letter": "t"}, {"letter": "p"}, {"letter": "n"}],
         "answer": 1,
         "hints": [
@@ -215,12 +217,13 @@
       },
       {
         "type": "show",
-        "say": "One letter is missing. Which letter goes in the blank?",
+        "say": "Look at the picture. Say the word slowly: cap.",
         "show": {"picture": "cap"}
       },
       {
         "type": "choose",
-        "say": "c_p: Which letter makes it say cap?",
+        "say": "One letter is missing. Which letter makes it say cap?",
+        "look": {"text": "c_p"},
         "options": [{"letter": "a"}, {"letter": "u"}, {"letter": "o"}],
         "answer": 0,
         "hints": [
@@ -230,12 +233,13 @@
       },
       {
         "type": "show",
-        "say": "One letter is missing. Which letter goes in the blank?",
+        "say": "Look at the picture. Say the word slowly: pan.",
         "show": {"picture": "pan"}
       },
       {
         "type": "choose",
-        "say": "pa_: Which letter makes it say pan?",
+        "say": "One letter is missing. Which letter makes it say pan?",
+        "look": {"text": "pa_"},
         "options": [{"letter": "t"}, {"letter": "m"}, {"letter": "n"}],
         "answer": 2,
         "hints": [

@@ -154,7 +154,7 @@
       },
       {
         "type": "sort",
-        "say": "Does the vowel say its name? Sort the words.",
+        "say": "Does the vowel make its short sound, or does it say its name? Sort the words.",
         "bins": [{"text": "short sound"}, {"text": "says its name"}],
         "items": [
           {"text": "go", "bin": 1},
@@ -171,7 +171,7 @@
       },
       {
         "type": "sort",
-        "say": "Does the vowel say its name? Sort the words.",
+        "say": "Does the vowel make its short sound, or does it say its name? Sort the words.",
         "bins": [{"text": "short sound"}, {"text": "says its name"}],
         "items": [
           {"text": "we", "bin": 1},
@@ -188,7 +188,7 @@
       },
       {
         "type": "sort",
-        "say": "Does the vowel say its name? Sort the words.",
+        "say": "Does the vowel make its short sound, or does it say its name? Sort the words.",
         "bins": [{"text": "short sound"}, {"text": "says its name"}],
         "items": [
           {"text": "so", "bin": 1},

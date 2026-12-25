@@ -205,19 +205,19 @@
       },
       {
         "type": "sort",
-        "say": "Read each word. Which vowel says its name?",
-        "bins": [{"text": "long i"}, {"text": "long o"}, {"text": "long u"}],
+        "say": "Read each word. Which vowel says its name: i, o or u?",
+        "bins": [{"letter": "i"}, {"letter": "o"}, {"letter": "u"}],
         "items": [
-          {"picture": "kite", "text": "kite", "bin": 0},
-          {"picture": "hive", "text": "hive", "bin": 0},
-          {"picture": "bone", "text": "bone", "bin": 1},
-          {"picture": "cone", "text": "cone", "bin": 1},
-          {"picture": "cube", "text": "cube", "bin": 2},
-          {"picture": "mule", "text": "mule", "bin": 2}
+          {"text": "kite", "bin": 0},
+          {"text": "hive", "bin": 0},
+          {"text": "bone", "bin": 1},
+          {"text": "cone", "bin": 1},
+          {"text": "cube", "bin": 2},
+          {"text": "mule", "bin": 2}
         ],
         "hints": [
           "Find the vowel before the silent e. Which letter is it?",
-          "That vowel says its name. Which group has its name?"
+          "That vowel says its name. Which box has that letter?"
         ]
       },
       {

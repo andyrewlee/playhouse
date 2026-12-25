@@ -130,7 +130,7 @@
       },
       {
         "type": "sort",
-        "say": "Say the word. Which team do you hear?",
+        "say": "Say the word. Which team do you hear: /sh/, /ch/ or /th/?",
         "bins": [{"text": "sh"}, {"text": "ch"}, {"text": "th"}],
         "items": [
           {"picture": "ship", "bin": 0},
@@ -147,7 +147,7 @@
       },
       {
         "type": "sort",
-        "say": "Say the word. Which team do you hear?",
+        "say": "Say the word. Which team do you hear: /sh/, /ch/ or /th/?",
         "bins": [{"text": "sh"}, {"text": "ch"}, {"text": "th"}],
         "items": [
           {"picture": "sheep", "bin": 0},

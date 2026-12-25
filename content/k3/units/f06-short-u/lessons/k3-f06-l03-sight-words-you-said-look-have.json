@@ -197,7 +197,8 @@
       },
       {
         "type": "choose",
-        "say": "Read the sentence. Tap the picture that matches. Look at the bug.",
+        "say": "Read the sentence. Tap the picture that matches.",
+        "look": {"text": "Look at the bug."},
         "options": [{"picture": "bag"}, {"picture": "bug"}, {"picture": "bus"}],
         "answer": 1,
         "hints": [
@@ -207,7 +208,8 @@
       },
       {
         "type": "choose",
-        "say": "You have a cup.",
+        "say": "Read this sentence. Tap the picture that matches.",
+        "look": {"text": "You have a cup."},
         "options": [{"picture": "cup"}, {"picture": "cap"}, {"picture": "cat"}],
         "answer": 0,
         "hints": [
@@ -217,7 +219,8 @@
       },
       {
         "type": "choose",
-        "say": "\"I can hop,\" said the dog.",
+        "say": "Read this sentence. Tap the picture that matches.",
+        "look": {"text": "\"I can hop,\" said the dog."},
         "options": [{"picture": "pig"}, {"picture": "cat"}, {"picture": "dog"}],
         "answer": 2,
         "hints": [

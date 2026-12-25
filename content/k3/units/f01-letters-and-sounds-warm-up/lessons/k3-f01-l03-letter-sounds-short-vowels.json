@@ -227,7 +227,7 @@
       {
         "type": "sort",
         "say": "Match each vowel to the picture that starts with its short sound.",
-        "bins": [{"picture": "alligator"}, {"picture": "elephant"}, {"picture": "up"}],
+        "bins": [{"picture": "alligator"}, {"picture": "elephant"}, {"picture": "umbrella"}],
         "items": [{"letter": "a", "bin": 0}, {"letter": "e", "bin": 1}, {"letter": "u", "bin": 2}],
         "hints": [
           "Say the picture name. What sound do you hear first?",
