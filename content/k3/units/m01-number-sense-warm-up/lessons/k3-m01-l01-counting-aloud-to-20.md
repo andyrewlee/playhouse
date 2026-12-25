@@ -41,7 +41,7 @@ Five minutes. Write 1 to 20 on 20 sticky notes, one number each, stacked in orde
 
 ### Step 2. Build: stick the floors up the door frame (4 min)
 
-**Do:** Hand your child the notes in order. They stick each one up a door frame, just above the last, while you both say its number. Slow down in the teens.
+**Do:** Hand your child the notes in order. They stick each one up a door frame, just above the last, while you both say its number. Overlap the notes by half so the building stays short, and stick up any your child can't reach. Slow down in the teens.
 
 > **Say:** "Floor one goes at the bottom. Now the next floor up. Listen to these: thir-TEEN, four-TEEN, fif-TEEN. What sound is at the end?"
 
