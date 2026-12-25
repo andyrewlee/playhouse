@@ -16,7 +16,7 @@ Melting is like children let out of their lines to run about. Call them back and
 
 A new color, a new smell or smoke are clues that something new has been made.
 
-**What many adults get wrong:** that melting and burning are much the same, since heat does both. Look at a candle. The wax that drips down the side has melted; let it cool and it's wax again. The wax that feeds the flame has burned. It has become gases and it's gone into the air. Same candle, same heat, one change you can undo and one you can't. "What did we end up with, and is it the same stuff?" sorts it out every time.
+**What many adults get wrong:** that melting and burning are much the same, since heat does both. Look at a candle. The wax that drips down has melted; let it cool and it's wax again. The wax that feeds the flame has burned. It has become gases in the air. One candle, one change you can undo and one you can't. "What did we end up with, and is it the same stuff?" sorts it out every time.
 
 ## Prep
 

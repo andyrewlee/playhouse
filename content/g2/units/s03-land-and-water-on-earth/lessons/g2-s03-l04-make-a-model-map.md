@@ -6,15 +6,15 @@ Your child will shape a small piece of land in a tray, pour in water to see wher
 
 ## Understand it first
 
-A **model** and a **map** both stand in for a real place, but they do it differently. A model is solid. You can run a finger up its mountain. A map is flat. It shows the place as a bird would see it if it looked straight down.
+A **model** and a **map** both stand in for a real place, but they do it differently. A model is solid. You can run a finger up its mountain. A map is flat. It shows the place as a bird sees it, looking straight down.
 
 Going from one to the other is a real leap for a child of seven. When you ask for a map, many draw a picture: mountains like upside-down V's, a sun in the corner, everything standing up. That's the view from the *side*. In a map you see only tops. A tall hill and a low hill can look alike from above, so mapmakers use colors, shading or signs to show what the eye can't tell. And they explain those signs in a **key**, a small box that says what each one means.
 
-Try it with a coffee mug. From the side, it's a rectangle with an ear. From right above, it's a circle with a stick. Same mug, two views.
+Try it with a coffee mug. From the side, it's a rectangle with an ear. From above, it's a circle with a stick.
 
 Every map leaves things out, and that's what makes it useful. A map with everything on it would be as big as the place. So a mapmaker is always asking, "What does the person using this need to know?" Today it's which parts are land, which are water, and what kind.
 
-**What many adults get wrong:** that maps are finished, and that Earth has all been mapped. We have better maps of the surface of the moon and Mars than of much of our own sea floor, since water hides it. Maps get made by people who measure, guess, check and fix. Your child's first map will have mistakes in it, and fixing them is part of the job.
+**What many adults get wrong:** that maps are finished, and that Earth has all been mapped. We have better maps of the surface of the moon and Mars than of much of our own sea floor, since water hides it. Maps get made by people who measure, guess, check and fix. Your child's first map will have mistakes, and fixing them is part of the job.
 
 ## Prep
 

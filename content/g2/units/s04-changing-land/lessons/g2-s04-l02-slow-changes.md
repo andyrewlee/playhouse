@@ -12,7 +12,7 @@ Breaking and wearing down rock is called **weathering**. Water, ice, wind, plant
 
 The hard part is the time. A thousand years is too long to feel. A million is a thousand of those. Fingernails help. If your nails grew for a year and you never cut them, they'd be an inch or two long, and it's just as dull to watch. But keep it up for a million years, and an inch or two a year becomes about 15 to 30 miles.
 
-**What many adults get wrong:** that it takes something big to make something big. A canyon a mile deep looks as if it needed a catastrophe. What it needed was an ordinary river, carrying ordinary sand, and several million years. We also tend to think that slow changes are finished, and that the land around us is the final version. It's all still going on, under your feet, right now.
+**What many adults get wrong:** that it takes something big to make something big. A canyon a mile deep looks as if it needed a catastrophe. What it needed was an ordinary river, carrying ordinary sand, and several million years. We also tend to think that slow changes are finished, and that the land around us is the final version. It's all still going on, under your feet.
 
 There's a twist to look out for in the reading this week. A slow change can be made of many quick ones, just as a book is read one page turn at a time.
 
