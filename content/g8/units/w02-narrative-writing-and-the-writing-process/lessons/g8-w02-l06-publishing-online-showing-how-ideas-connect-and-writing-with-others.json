@@ -80,7 +80,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 9,
     "parentIntro": "Do this game after the Day 1 lesson. Your child picks the most efficient way to show a relationship, sorts jobs to a timeline, a table or a link, picks descriptive link text and a reliable source, orders the steps to publish and picks the right way to fix a writing partner's mistake.",
     "screens": [
       {
@@ -90,65 +90,65 @@
       },
       {
         "type": "choose",
-        "say": "A reader wants to see the order of Kai's afternoon, from the swarm at 2:15 to Nana's return at 3:50, at a glance. Which is most efficient?",
+        "say": "A reader wants to see what happened between 2:15 and 3:50 on Kai's afternoon, at a glance. Which is the most efficient?",
         "options": [
-          {"text": "A timeline with each time and event marked on a line"},
-          {"text": "A photo of a honeybee"},
-          {"text": "A long paragraph that lists every minute"}
+          {"text": "A line with each time and event marked on it"},
+          {"text": "A paragraph that describes each minute"},
+          {"text": "A table that compares Kai with Nana"},
+          {"text": "A link to a page about swarms"}
         ],
         "answer": 0,
         "hints": [
-          "The relationship here is order in time. Which tool is built for order?",
-          "Which choice lets a reader see the whole afternoon in a few seconds?"
-        ],
-        "praise": "Yes. A timeline shows order at a glance, which is exactly the relationship the reader wants."
+          "What does the reader want to know: order, difference or source?",
+          "Which one could they read in five seconds?"
+        ]
       },
       {
         "type": "sort",
         "say": "Which tool shows each relationship best?",
         "bins": [{"text": "Timeline"}, {"text": "Table"}, {"text": "Link"}],
         "items": [
-          {"text": "The order of events in a story that jumps between 1975 and today", "bin": 0},
-          {"text": "When each part of the unit story was written, from plan to published", "bin": 0},
-          {"text": "Which parts of the story are real and which are invented", "bin": 1},
-          {"text": "How the queen, worker and drone bee compare in size and job", "bin": 1},
-          {"text": "Where a reader can learn more about why bees swarm", "bin": 2},
-          {"text": "The source of the fact about fanning bees", "bin": 2}
+          {"text": "where a reader can check the fact about fanning bees", "bin": 2},
+          {"text": "a page with more about why bees swarm", "bin": 2},
+          {"text": "the size, job and life span of three kinds of bee", "bin": 1},
+          {"text": "which parts of the story are real and which are invented", "bin": 1},
+          {"text": "events in a story that jumps between 1975 and today", "bin": 0},
+          {"text": "the stages of the unit story, from plan to published copy", "bin": 0}
         ],
         "hints": [
-          "Ask of each one: is it about when things happened, how things compare, or where an idea came from?",
-          "Order in time goes on a timeline. Comparisons go in columns. Sources a reader can visit go behind a link."
+          "Is it about when, about how things differ or about where a fact came from?",
+          "What would the reader do with it: follow along, compare or go and look?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which link text is best for a reader and for a screen reader?",
+        "say": "A screen reader reads only the links aloud. Which link still makes sense?",
         "options": [
-          {"text": "Click here"},
+          {"text": "click here to learn more"},
+          {"text": "this website"},
           {"text": "how scout bees choose a new home"},
-          {"text": "Link"}
-        ],
-        "answer": 1,
-        "hints": [
-          "A screen reader can read just the links aloud. Which one would still make sense?",
-          "Which link text tells the reader where the link goes before they click it?"
-        ],
-        "praise": "Right. Descriptive link text tells every reader where it leads, even when it is read aloud."
-      },
-      {
-        "type": "choose",
-        "say": "Which source is most reliable for a fact about why bees swarm?",
-        "options": [
-          {"text": "A pest-control company's ad offering to remove swarms"},
-          {"text": "An anonymous comment under a video"},
-          {"text": "A university agriculture extension page written by bee scientists"}
+          {"text": "www.example.org/page/4471"}
         ],
         "answer": 2,
         "hints": [
-          "Ask of each source: who made it, how do they know, and why did they write it?",
-          "Which source is written by experts whose job is to teach, not to sell?"
+          "Close your eyes and hear only those words. Would you know where the link goes?",
+          "Which one names the subject of the page?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which source would you trust most on why bees swarm?",
+        "options": [
+          {"text": "A pest-control ad that says swarms attack without warning"},
+          {"text": "A comment with 4,000 likes from someone who once saw a swarm"},
+          {"text": "A beautiful website about bees that names no author"},
+          {"text": "A university page written by people who study bees"}
         ],
-        "praise": "Yes. Experts teaching the public, with a name and an organization behind them, make a reliable source."
+        "answer": 3,
+        "hints": [
+          "Who made it, and how would they know?",
+          "Does popularity, or a handsome page, tell you that a fact was checked?"
+        ]
       },
       {
         "type": "order",
@@ -157,28 +157,28 @@
           {"text": "Draft the story from the plan."},
           {"text": "Revise and edit it for the reader."},
           {"text": "Check its real fact in two reliable sources."},
-          {"text": "Type it with an author's note, a table or timeline, a link and citations."},
-          {"text": "Do a privacy scan with a grown-up, who then shares it."}
+          {"text": "Type it with a note, a table or timeline, a link and citations."},
+          {"text": "Scan it for private details with a grown-up, then share it."}
         ],
         "hints": [
           "What has to exist before you can revise anything?",
-          "What should happen right before anything is shared with a reader?"
+          "Which step protects you, and why must it come before anyone else can see the story?"
         ]
       },
       {
         "type": "choose",
-        "say": "In your shared family story collection, your cousin wrote that swarms are at their angriest when they leave the hive. What do you do?",
+        "say": "In your shared story collection, your cousin wrote that swarms are at their angriest when they leave the hive. What should you do?",
         "options": [
-          {"text": "Delete the sentence and write the right fact."},
-          {"text": "Leave a kind comment that names the fact and links to a reliable source, and suggest a fix in suggesting mode."},
-          {"text": "Ignore it, because it's their story."}
+          {"text": "Delete the sentence and type the right fact."},
+          {"text": "Say nothing, because the story belongs to your cousin."},
+          {"text": "Add a kind comment with a source, and suggest a fix."},
+          {"text": "Write \"WRONG!\" beside it so that no one misses it."}
         ],
-        "answer": 1,
+        "answer": 2,
         "hints": [
-          "Which choice fixes the fact without erasing your cousin's work?",
-          "Which choice lets your cousin see the problem, check the source and decide?"
-        ],
-        "praise": "Yes. A kind comment with a source and a suggestion helps the story and respects your cousin's words."
+          "Which choice lets your cousin see the problem and decide?",
+          "Would the reader still get a wrong fact?"
+        ]
       },
       {
         "type": "done",

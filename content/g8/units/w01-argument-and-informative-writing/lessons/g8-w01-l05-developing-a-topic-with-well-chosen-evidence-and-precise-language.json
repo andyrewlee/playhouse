@@ -125,11 +125,11 @@
         "say": "\"They used strong stuff to get through the rock.\" Which rewrite is the most precise?",
         "options": [
           {"text": "They used some very powerful materials to get through the hard rock."},
-          {"text": "They used explosives and other things to get through the mountain."},
           {"text": "They blasted through the granite with black powder and nitroglycerin."},
+          {"text": "They used explosives and other things to get through the mountain."},
           {"text": "They worked with incredible force to defeat the mighty mountain."}
         ],
-        "answer": 2,
+        "answer": 1,
         "hints": [
           "Which words name exactly what was used, and on what?",
           "Which sentence sounds exciting but tells you nothing new?"

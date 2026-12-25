@@ -72,7 +72,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read Inventory together before this game. Keep it nearby, so your child can look back. Your child finds the subtext in Gran's words, sorts lines from the story into dialogue, description and reflection, sorts lines that shrink time from lines that stretch it, picks reflection that belongs, orders the story's events and picks description that shows a character's response.",
     "screens": [
       {
@@ -82,34 +82,34 @@
       },
       {
         "type": "choose",
-        "say": "Gran says brightly, 'Take whatever you want. I won't need any of it,' and leaves before anyone can answer. What does she probably mean underneath?",
+        "say": "Gran says brightly, \"Take whatever you want. I won't need any of it,\" and leaves before anyone can answer. What does she most likely mean?",
         "options": [
-          {"text": "She is glad to finally get rid of clutter."},
-          {"text": "She wants the children to hurry up because she's busy."},
-          {"text": "Giving up her sewing things is harder than she wants to admit."}
+          {"text": "She doesn't want them to see how hard this is."},
+          {"text": "She is annoyed that they are taking so long."},
+          {"text": "She is glad to be rid of the clutter at last."},
+          {"text": "She has forgotten what is in the closet."}
         ],
-        "answer": 2,
+        "answer": 0,
         "hints": [
-          "Look at what she does, not just what she says. Why would she leave so quickly?",
-          "Gran says she can't sew with these hands anymore. How might someone feel about giving up something they loved?"
-        ],
-        "praise": "Yes. The bright voice and the quick exit hide sadness. That gap between the words and the meaning is subtext."
+          "Why might somebody leave the room before anyone can answer?",
+          "What did she say about her hands? How might she feel about that?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Sort these lines from Inventory by the tool each one mostly uses.",
+        "say": "Which tool does each line from Inventory mostly use?",
         "bins": [{"text": "Dialogue"}, {"text": "Description of a response"}, {"text": "Reflection"}],
         "items": [
-          {"text": "\"Keep, donate, trash. That's the whole system. Don't think about it.\"", "bin": 0},
-          {"text": "\"I can't believe she kept that costume. You cried the whole time you wore it.\"", "bin": 0},
-          {"text": "He set the bag down very carefully, as if something inside it might break.", "bin": 1},
-          {"text": "Nadia sat down on the floor.", "bin": 1},
+          {"text": "He set the bag down very carefully.", "bin": 1},
+          {"text": "Maybe it was really about deciding who would carry them.", "bin": 2},
           {"text": "She had thought this whole day was about getting rid of things.", "bin": 2},
-          {"text": "Maybe it was really about deciding who would carry them.", "bin": 2}
+          {"text": "\"You cried the whole time you wore it.\"", "bin": 0},
+          {"text": "Nadia sat down on the floor.", "bin": 1},
+          {"text": "\"Keep, donate, trash. That's the whole system.\"", "bin": 0}
         ],
         "hints": [
-          "Dialogue is in quotation marks. Description shows what a character does. Reflection shows what a character thinks something means.",
-          "Ask of each line: Is someone speaking? Is someone acting? Or is someone thinking about what the day means?"
+          "Is somebody talking, doing something or making sense of something?",
+          "Could a camera film it? Could a microphone record it?"
         ]
       },
       {
@@ -118,61 +118,61 @@
         "bins": [{"text": "Shrinks time"}, {"text": "Stretches time"}],
         "items": [
           {"text": "They spent the first two hours on the easy things.", "bin": 0},
-          {"text": "For the rest of the winter, the sled stayed in the garage.", "bin": 0},
-          {"text": "By Friday, the whole class had heard the rumor.", "bin": 0},
           {"text": "He typed something, deleted it, typed again.", "bin": 1},
-          {"text": "The envelope tore. One sheet. She read the first word, then read it again.", "bin": 1},
-          {"text": "Her hand stopped on the doorknob. She listened. Nothing.", "bin": 1}
+          {"text": "For the rest of the winter, the sled stayed in the garage.", "bin": 0},
+          {"text": "The envelope tore. One sheet. She read the first word.", "bin": 1},
+          {"text": "By Friday, the whole class had heard.", "bin": 0},
+          {"text": "Her hand stopped on the doorknob. She listened.", "bin": 1}
         ],
         "hints": [
-          "A line that shrinks time covers hours, days or weeks in a few words. A line that stretches time slows one moment down.",
-          "How much time passes in each line? A season, or a few seconds?"
+          "How much time goes by while you read the line?",
+          "If this were a film, would it be a quick cut or slow motion?"
         ]
       },
       {
         "type": "choose",
-        "say": "A character has just found her little brother's lost hearing aid in the sandbox after an hour of searching. Which reflection belongs in this story?",
+        "say": "A girl finds her little brother's lost hearing aid after an hour of searching. Which reflection belongs only to this story?",
         "options": [
-          {"text": "She had spent the whole hour annoyed at him for losing it. Now, holding it, she couldn't remember why that had seemed to matter."},
-          {"text": "The moral is that you should never give up, no matter what."},
-          {"text": "She was happy."}
+          {"text": "You should never give up, no matter how hard something seems."},
+          {"text": "She felt happy, relieved and proud of herself all at once."},
+          {"text": "Family is the most important thing in the world."},
+          {"text": "She had been annoyed for an hour. Now she couldn't remember why."}
         ],
-        "answer": 0,
+        "answer": 3,
         "hints": [
-          "Which option could end any story at all? That one is a lecture.",
-          "Which option shows what this character understands right now, using what happened in the hour before?"
-        ],
-        "praise": "Right. It is short, it uses this story's details, and it shows a change in how she sees her brother."
-      },
-      {
-        "type": "order",
-        "say": "Put the events of Inventory in order.",
-        "items": [
-          {"text": "Nadia and Sam pack the easy things for two hours."},
-          {"text": "Gran brings lemonade and says she won't need any of it."},
-          {"text": "Nadia finds the half-finished quilt in the closet."},
-          {"text": "Sam and Nadia laugh and cry about the duck costume."},
-          {"text": "Sam texts that he'll be late, and they carry the quilt to Gran."}
-        ],
-        "hints": [
-          "The story starts with the quick, summarized part. What were they doing first?",
-          "What has to happen before they can talk about the duck costume?"
+          "Which ones could be printed on a poster and fit any story?",
+          "Which one shows a change that this hour caused?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which sentence shows how Sam responds to the quilt instead of telling it?",
+        "say": "Which moment in Inventory did the writer stretch the most, and why?",
         "options": [
-          {"text": "Sam felt very emotional when he saw the quilt."},
-          {"text": "For a long moment he said nothing. Then he set the bag down very carefully."},
-          {"text": "Sam was surprised and also a little sad."}
+          {"text": "The first two hours of packing, because the most work got done"},
+          {"text": "Finding the quilt, because it changes what the day means to them"},
+          {"text": "Gran bringing the lemonade, because it was a hot day"},
+          {"text": "Sam's shift at the store, because he mentions it often"}
         ],
         "answer": 1,
         "hints": [
-          "Which sentence names a feeling, and which one shows an action?",
-          "Which sentence would a camera be able to film?"
+          "Which part takes up the most of the page for the fewest minutes?",
+          "What do Nadia and Sam plan to do before that moment, and after it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence shows how Omar feels before his speech without naming the feeling?",
+        "options": [
+          {"text": "Omar read his first line for the ninth time and folded the corner until it tore."},
+          {"text": "Omar's nerves made him feel sick before the speech."},
+          {"text": "Omar was more nervous than he had ever been."},
+          {"text": "Omar walked onto the stage and gave his speech to the whole school."}
         ],
-        "praise": "Yes. Silence and a careful action let the reader feel what Sam won't say."
+        "answer": 0,
+        "hints": [
+          "Which ones use a word for the feeling?",
+          "Which one gives you something to see that a calm person wouldn't do?"
+        ]
       },
       {
         "type": "done",

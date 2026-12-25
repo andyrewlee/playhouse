@@ -92,11 +92,11 @@
         "say": "\"Some council members argue that restoring an old building is a waste of money. ___, the restoration would not be cheap.\" Which link fits the blank?",
         "options": [
           {"text": "For instance"},
-          {"text": "Even so"},
           {"text": "It is true that"},
+          {"text": "Even so"},
           {"text": "Consequently"}
         ],
-        "answer": 2,
+        "answer": 1,
         "hints": [
           "Does the second sentence agree with the council members or push back?",
           "Is it an example, a result, or something Marisol admits?"
@@ -174,12 +174,12 @@
         "type": "choose",
         "say": "Which ending grows out of Marisol's argument best?",
         "options": [
-          {"text": "The station would also be perfect for the summer festival, which draws 5,000 people."},
-          {"text": "That is why I think the council should agree with me. Thank you for reading."},
           {"text": "A restored station would serve teenagers, save a landmark and cost less. The council should vote yes."},
+          {"text": "That is why I think the council should agree with me. Thank you for reading."},
+          {"text": "The station would also be perfect for the summer festival, which draws 5,000 people."},
           {"text": "In conclusion, there are good points on both sides, and only the council can decide."}
         ],
-        "answer": 2,
+        "answer": 0,
         "hints": [
           "Where in the letter did she prove each idea in the ending?",
           "Which ending still stands up for her claim and says what should happen next?"

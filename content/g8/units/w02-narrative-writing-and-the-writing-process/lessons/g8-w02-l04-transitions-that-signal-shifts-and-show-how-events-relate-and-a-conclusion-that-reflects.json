@@ -71,7 +71,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 9,
     "parentIntro": "Do this game after the Day 1 lesson. Your child sorts transitions into three jobs, picks a clear way into a flashback, picks a transition that shows contrast, puts the moments of Swarm in the order they really happened and picks conclusions that follow, reflect and tie back.",
     "screens": [
       {
@@ -82,94 +82,99 @@
       {
         "type": "sort",
         "say": "Which job does each transition do?",
-        "bins": [{"text": "Shows order"}, {"text": "Signals a shift in time or place"}, {"text": "Shows how events relate"}],
+        "bins": [
+          {"text": "Shows order"},
+          {"text": "Signals a jump in time or place"},
+          {"text": "Shows how events relate"}
+        ],
         "items": [
-          {"text": "As soon as the bell rang,", "bin": 0},
-          {"text": "Finally,", "bin": 0},
-          {"text": "Three years earlier,", "bin": 1},
           {"text": "Meanwhile, across town,", "bin": 1},
-          {"text": "Because of that one mistake,", "bin": 2},
-          {"text": "Unlike the last time,", "bin": 2}
+          {"text": "Unlike the last time,", "bin": 2},
+          {"text": "As soon as the bell rang,", "bin": 0},
+          {"text": "Three years earlier,", "bin": 1},
+          {"text": "After the last bus left,", "bin": 0},
+          {"text": "Back in the kitchen,", "bin": 1},
+          {"text": "Because of that one mistake,", "bin": 2}
         ],
         "hints": [
-          "Ask of each one: does it move us forward, jump to another time or place, or connect two events?",
-          "Because and unlike connect two events. Earlier and across town take us somewhere else."
+          "Does it move forward, take you somewhere else or tie two events together?",
+          "What would the reader expect to hear next: the following step, another scene or a reason?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which sentence takes the reader into a flashback most clearly?",
+        "say": "Halima stands on the diving block. Which sentence opens the clearest door into her memory?",
         "options": [
-          {"text": "Two summers ago, she had stood knee-deep in the lake for an hour, refusing to put her face in."},
-          {"text": "Then she was at the lake."},
-          {"text": "She was at the lake and it was scary."}
-        ],
-        "answer": 0,
-        "hints": [
-          "A flashback needs a door in that tells the reader we've gone back in time. Which one has a time signal?",
-          "Which sentence uses a phrase that says when, and a verb form that shows it happened before?"
-        ],
-        "praise": "Yes. 'Two summers ago' and 'had stood' open a clear door into the past."
-      },
-      {
-        "type": "choose",
-        "say": "Which transition shows how Devon's two years relate? ___, Devon spent this year's rehearsals helping the new kids learn their lines.",
-        "options": [
-          {"text": "Next"},
-          {"text": "Unlike last year, when he forgot every line"},
-          {"text": "On Tuesday"}
+          {"text": "Halima was at the lake, and the water was cold."},
+          {"text": "Two summers ago, she had refused to put her face in the lake."},
+          {"text": "Then she put her face in the water at the lake."},
+          {"text": "Suddenly, the lake was all around her."}
         ],
         "answer": 1,
         "hints": [
-          "Two of these only say when. Which one connects this year to last year?",
-          "Which transition shows a contrast between then and now?"
+          "After which sentence do you know when the memory happened?",
+          "Which one could a reader mistake for something happening right now?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which transition shows how Devon's two years relate? \"___, Devon spent this year's rehearsals helping the new kids learn their lines.\"",
+        "options": [
+          {"text": "Later that same week"},
+          {"text": "By the end of October"},
+          {"text": "Meanwhile, backstage"},
+          {"text": "Unlike last year, when he froze"}
         ],
-        "praise": "Right. The contrast shows how far Devon has come, which is where the meaning is."
+        "answer": 3,
+        "hints": [
+          "Which ones only tell you when or where?",
+          "Which one puts two times side by side so that you see a change?"
+        ]
       },
       {
         "type": "order",
-        "say": "Swarm doesn't tell events in the order they happened. Put these moments in the order they really happened.",
+        "say": "Swarm doesn't tell its events in the order they happened. Put them in real-time order.",
         "items": [
-          {"text": "Kai is stung twice at a picnic at age six."},
-          {"text": "On the first morning, Nana warns that scared people swat."},
-          {"text": "At 2:15 on Thursday, Hive 2 swarms."},
-          {"text": "At 3:50, Nana finds the swarm in the box."},
-          {"text": "Years later, Kai reads Nana's notebook page."}
+          {"text": "Kai is stung twice at a picnic."},
+          {"text": "Nana warns that scared people swat."},
+          {"text": "Hive 2 swarms at 2:15."},
+          {"text": "Nana finds the swarm in the box at 3:50."},
+          {"text": "Kai reads the page in Nana's notebook."}
         ],
         "hints": [
-          "Which moment happened before the summer at Nana's even began?",
-          "Which moment happened after the summer was long over?"
+          "Which event was over long before that summer began?",
+          "Which one happens after Nana has given the hives away?"
         ]
       },
       {
         "type": "choose",
-        "say": "A story opens with Ty's grandfather saying, 'Patience is the only bait that works.' Ty catches nothing all morning and almost quits. Which conclusion follows, reflects and echoes the opening?",
+        "say": "Ty's grandfather says, \"Patience is the only bait that works.\" Ty catches nothing all morning and nearly quits. Which ending follows, reflects and echoes the opening?",
         "options": [
-          {"text": "Suddenly a giant fish jumped into the boat, and Ty learned that you should never give up."},
-          {"text": "Then they went home and had dinner, and the next day was Sunday."},
-          {"text": "Ty stopped reeling in every two minutes. When the line finally twitched, he didn't jerk it. He waited, the way his grandfather did."}
+          {"text": "A giant fish leaped into the boat, and Ty never forgot that day."},
+          {"text": "Ty learned that patience is important, both in fishing and in life."},
+          {"text": "The line twitched. Ty didn't jerk it. He waited, the way his grandfather did."},
+          {"text": "They packed up the rods, drove home and had soup for dinner."}
         ],
         "answer": 2,
         "hints": [
-          "Which ending comes from luck, and which ends with a lecture? Cross those out.",
-          "Which ending shows Ty acting differently because of his grandfather's words at the start?"
-        ],
-        "praise": "Yes. It follows from Ty watching his grandfather, shows the change through action and echoes the patience line without stating a moral."
+          "Which one ends by luck, and which one preaches?",
+          "Where can you see Ty doing something he couldn't do that morning?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Inventory ends with Nadia putting the anchor button in her pocket. Why does that detail work as part of the conclusion?",
+        "say": "At the end of Inventory, Nadia puts the anchor button in her pocket. Why does this work?",
         "options": [
-          {"text": "It tells the reader that anchors are used on boats."},
-          {"text": "It ties back to the button she picked up earlier without knowing why, and shows she has decided what to carry."},
-          {"text": "It is a random detail that adds color."}
+          {"text": "It proves that the button is worth a lot of money."},
+          {"text": "It shows that she is stealing something from Gran."},
+          {"text": "It brings in a new mystery for the next story."},
+          {"text": "It echoes the moment she held it without knowing why."}
         ],
-        "answer": 1,
+        "answer": 3,
         "hints": [
-          "Where else in the story does the anchor button appear?",
-          "Nadia thinks the day is about deciding who would carry things. What is she carrying at the end?"
-        ],
-        "praise": "Right. The button is an echo with a change: at first she didn't know why she held it, and at the end she does."
+          "Where did the button first appear? What did Nadia say about it then?",
+          "What has she decided by the end about the things in that room?"
+        ]
       },
       {
         "type": "done",

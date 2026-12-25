@@ -93,10 +93,10 @@
         "options": [
           {"text": "This report explains polyps, algae, atolls, bleaching and parrotfish."},
           {"text": "This report explains the dangers reefs face, what builds them and why they matter."},
-          {"text": "This report explains what builds a reef, the kinds of reefs and the dangers they face."},
-          {"text": "This report explains why coral reefs are the most beautiful places on Earth."}
+          {"text": "This report explains why coral reefs are the most beautiful places on Earth."},
+          {"text": "This report explains what builds a reef, the kinds of reefs and the dangers they face."}
         ],
-        "answer": 2,
+        "answer": 3,
         "hints": [
           "Which previews name the big parts, not a pile of small facts?",
           "Do the parts come in the same order as in the report?"
@@ -139,11 +139,11 @@
         "say": "Amir plans a part called Kinds of Reefs with these subheadings. Which one is on the wrong branch?",
         "options": [
           {"text": "Reefs beside the shore"},
-          {"text": "Reefs behind a lagoon"},
           {"text": "Reefs that have bleached"},
+          {"text": "Reefs behind a lagoon"},
           {"text": "Reefs in a ring"}
         ],
-        "answer": 2,
+        "answer": 1,
         "hints": [
           "Which ones tell you the shape and place of a reef?",
           "Could a reef of any shape have this one happen to it?"
@@ -168,12 +168,12 @@
         "type": "choose",
         "say": "Jonah used a table for the three kinds of reefs. Which of these would also work better as a table than as a paragraph?",
         "options": [
-          {"text": "The story of how one island sank and became an atoll"},
-          {"text": "The reason algae need sunlight"},
           {"text": "The size, depth and location of five famous reefs"},
+          {"text": "The reason algae need sunlight"},
+          {"text": "The story of how one island sank and became an atoll"},
           {"text": "A diver's description of the sounds on a reef"}
         ],
-        "answer": 2,
+        "answer": 0,
         "hints": [
           "Which one has the same few facts about several things?",
           "Which one would a reader want to look across and compare?"

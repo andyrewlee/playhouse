@@ -80,7 +80,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read Swarm together before this game. Keep it nearby, so your child can look back. Your child picks an opening that engages and orients the reader, sorts passages by window and distance, puts Kai's events in a logical order, finds the setup that makes Kai's calm believable, spots an event that doesn't unfold naturally and picks a real new approach.",
     "screens": [
       {
@@ -90,95 +90,99 @@
       },
       {
         "type": "choose",
-        "say": "Which opening both engages and orients the reader?",
+        "say": "Which opening both hooks the reader and tells them who, where and what is wrong?",
         "options": [
-          {"text": "Friendship is one of the most important things in life, and this story will show why."},
-          {"text": "There was once a girl, and one day she went somewhere and had a big problem."},
-          {"text": "Ten minutes before the regional spelling bee, in a hallway that smelled like floor wax, my best friend told me she had quit and I would be going on alone."}
+          {"text": "Friendship matters more than winning, and this story will show you why."},
+          {"text": "Ten minutes before the spelling bee, in the school hallway, my best friend quit."},
+          {"text": "The hallway was long and gray, with a floor that smelled of wax."},
+          {"text": "\"No,\" she said. \"I can't. Don't ask me again.\""}
         ],
-        "answer": 2,
+        "answer": 1,
         "hints": [
-          "Orienting means telling who, where, when and what is going on. Which opening tells all of that?",
-          "Which opening drops the reader into a problem with a real person in a real place, with time running out?"
-        ],
-        "praise": "Yes! We know who, where and when (the hallway, ten minutes before the bee) and what just went wrong, and the clock is already ticking."
+          "After which openings could you say where the people are and what the problem is?",
+          "Which ones give you only a mood, only a lesson or only a voice?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Whose window, and from how far away? Sort each passage.",
-        "bins": [{"text": "First person, in the moment"}, {"text": "First person, looking back"}, {"text": "Third person limited"}],
+        "say": "Whose window, and from how far away?",
+        "bins": [
+          {"text": "First person, in the moment"},
+          {"text": "First person, looking back"},
+          {"text": "Third person limited"}
+        ],
         "items": [
-          {"text": "The whistle blows. I can't feel my legs, and the ball is already coming at me.", "bin": 0},
-          {"text": "My phone buzzes again. It's Mom, and I still haven't told her where I am.", "bin": 0},
-          {"text": "I was twelve, and I believed the coach when he said nobody would remember the game.", "bin": 1},
-          {"text": "Years later, I still can't drive past that bridge without thinking about the canoe.", "bin": 1},
-          {"text": "Kai held the branch with both hands. One hard shake, Kai thought. Don't swat.", "bin": 2},
-          {"text": "Priya stared at the empty stage and wondered if anyone in the audience could hear her heart.", "bin": 2}
+          {"text": "Kai held the branch. Don't swat, Kai thought.", "bin": 2},
+          {"text": "Priya wondered whether anyone could hear her heart.", "bin": 2},
+          {"text": "My phone buzzes again, and I still haven't told Mom where I am.", "bin": 0},
+          {"text": "I still can't drive past that bridge without thinking of the canoe.", "bin": 1},
+          {"text": "I was twelve, and I believed the coach.", "bin": 1},
+          {"text": "The whistle blows, and I can't feel my legs.", "bin": 0}
         ],
         "hints": [
-          "First person uses I outside of quotation marks. Third person uses names and he, she or they and follows one character's thoughts.",
-          "For first person, look for clues about when the narrator is telling it. Present tense and no hindsight means in the moment. Words like 'I was twelve' or 'years later' mean looking back."
+          "Is the teller \"I,\" or does the story use a name?",
+          "Could the teller know how things turned out later?"
         ]
       },
       {
         "type": "order",
-        "say": "Put the events of Swarm in an order where each one leads logically to the next.",
+        "say": "Put the events of Swarm in order, so that each one leads to the next.",
         "items": [
-          {"text": "Nana writes that Hive 2 is crowded and she will add a box on Saturday."},
-          {"text": "With Nana in town, the crowded hive swarms and the bees cluster on the plum tree."},
-          {"text": "Nana doesn't answer, and Mr. Dale threatens to spray the bees."},
-          {"text": "Kai sets the spare box under the branch and shakes it."},
-          {"text": "Fanning bees signal that the queen is in, and the swarm marches into the box."}
+          {"text": "Nana's notebook says that Hive 2 is crowded."},
+          {"text": "The bees pour out and cluster on the plum tree."},
+          {"text": "Nana doesn't answer, and Mr. Dale threatens to spray."},
+          {"text": "Kai sets the box under the branch and shakes it."},
+          {"text": "Fanning bees call the rest of the swarm inside."}
         ],
         "hints": [
-          "Which event explains why the bees swarm in the first place?",
-          "Each event happens because of the one before. What has to happen before Kai can shake the branch?"
+          "What caused the bees to leave the hive at all?",
+          "What pushes Kai to act now, not wait until four o'clock?"
         ]
       },
       {
         "type": "choose",
-        "say": "In Swarm, which early detail is set up so that Kai standing still in the cloud of bees feels earned, not lucky?",
+        "say": "Which early detail makes it believable that Kai can stand still in a cloud of bees?",
         "options": [
-          {"text": "Nana says the bees can tell when you're scared, because scared people swat."},
-          {"text": "Nana keeps three white hives at the bottom of her garden."},
-          {"text": "Mr. Dale's grandkids are coming at five."}
+          {"text": "Nana keeps three white hives under the plum tree, near the porch."},
+          {"text": "Mr. Dale has complained about bees in his birdbath."},
+          {"text": "A bee stung Kai twice on the wrist at age six."},
+          {"text": "Nana says bees can tell who is scared, because they swat."}
         ],
-        "answer": 0,
+        "answer": 3,
         "hints": [
-          "Which early detail is about how to act around bees?",
-          "When Kai makes the choice not to swat, which line from the first morning is Kai remembering?"
-        ],
-        "praise": "Right. Nana's warning about swatting is planted on the first morning, so when Kai stands still, the reader sees a choice, not luck."
+          "Which detail teaches Kai how to behave near bees?",
+          "Which one makes standing still harder, not easier?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Problem: Lena has to finish recording her history podcast by Friday, but her laptop microphone makes every word sound hollow. Which event does NOT unfold naturally?",
+        "say": "Lena must finish her podcast by Friday, but her microphone sounds hollow. Which event does not grow out of that problem?",
         "options": [
-          {"text": "Lena records in her closet full of winter coats, because her cousin once said soft things soak up echoes."},
-          {"text": "Lena's neighbor adopts a new puppy."},
-          {"text": "But the closet recording picks up the furnace, so Lena has to finish before it turns on at six."}
+          {"text": "She records in a closet, because coats soak up echoes."},
+          {"text": "The closet picks up the furnace, so she must finish before six."},
+          {"text": "Her neighbor adopts a puppy, and she goes over to meet it."},
+          {"text": "She asks her cousin for a microphone, but he wants a favor first."}
         ],
-        "answer": 1,
+        "answer": 2,
         "hints": [
-          "Put so, but, because or therefore in front of each event. Which one has nothing to do with the hollow sound?",
-          "Does the puppy come from a choice about the podcast, or does it raise the stakes for Lena?"
-        ],
-        "praise": "Yes. The puppy isn't caused by the problem, doesn't come from a choice about it and doesn't change the stakes, so it doesn't belong in this chain."
+          "Try \"so,\" \"but\" or \"because\" before each event. Which one won't connect?",
+          "If you took each event out, would Lena's problem change?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Your writing partner says your opening explains too much and there's no suspense left. Which choice is trying a new approach?",
+        "say": "A narrator in the moment says, \"I squeeze the brake. Nothing. Later I would learn who had loosened it.\" Which rewrite keeps the narrator in the moment?",
         "options": [
-          {"text": "Fix the spelling in the first paragraph."},
-          {"text": "Retell the opening in the moment, so the narrator doesn't know yet how it ends."},
-          {"text": "Change the font to something that looks more exciting."}
+          {"text": "I squeeze the brake. Nothing. I had no idea that my cousin had done it."},
+          {"text": "I squeeze the brake. Nothing. The lever slaps all the way to the grip."},
+          {"text": "I squeezed the brake that day, and I remember that nothing happened."},
+          {"text": "I squeeze the brake. Nothing. One day I would laugh about it."}
         ],
         "answer": 1,
         "hints": [
-          "A new approach changes how the writing works for the reader, not just how it looks. Which choice does that?",
-          "Which choice changes what the narrator knows while telling the story?"
-        ],
-        "praise": "Yes. Moving the narrator into the moment is a whole new approach, and it answers your partner's worry: the narrator can't give away what they don't know yet."
+          "What can this narrator see, hear or feel at this very second?",
+          "Which rewrites tell you something the narrator could only know afterward?"
+        ]
       },
       {
         "type": "done",

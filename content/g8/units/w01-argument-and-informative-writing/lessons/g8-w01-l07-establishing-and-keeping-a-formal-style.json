@@ -95,10 +95,10 @@
         "options": [
           {"text": "Nobody learns anything from staring at a screen for an hour."},
           {"text": "Virtual tours are, in all honesty, a terrible idea."},
-          {"text": "A video can show a vote, but not the experience of being there."},
-          {"text": "It is imperative that the board not utilize a virtual modality."}
+          {"text": "It is imperative that the board not utilize a virtual modality."},
+          {"text": "A video can show a vote, but not the experience of being there."}
         ],
-        "answer": 2,
+        "answer": 3,
         "hints": [
           "Which ones exaggerate or judge?",
           "Formal writing should also be clear. Which one would you have to read twice?"
@@ -125,12 +125,12 @@
         "type": "choose",
         "say": "Which sentence is the slip in this report about recycling?",
         "options": [
-          {"text": "The town collects recycling every other Tuesday."},
-          {"text": "Residents place sorted materials at the curb by 7 a.m."},
           {"text": "You would be surprised how many people sort glass incorrectly."},
+          {"text": "Residents place sorted materials at the curb by 7 a.m."},
+          {"text": "The town collects recycling every other Tuesday."},
           {"text": "Workers remove items that cannot be recycled."}
         ],
-        "answer": 2,
+        "answer": 0,
         "hints": [
           "A report speaks about facts, not to the reader. Which sentence talks to somebody?",
           "Which one gives a feeling where a number should be?"

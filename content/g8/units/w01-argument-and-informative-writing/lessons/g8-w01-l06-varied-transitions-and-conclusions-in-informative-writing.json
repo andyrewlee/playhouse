@@ -158,12 +158,12 @@
         "type": "choose",
         "say": "Which sentence is the best bridge into the section When Touchscreens Get Confused?",
         "options": [
-          {"text": "Next, this report will talk about another section."},
-          {"text": "Touchscreens are found on phones, tablets and checkout machines."},
           {"text": "The same features that make these screens sensitive can also fool them."},
+          {"text": "Touchscreens are found on phones, tablets and checkout machines."},
+          {"text": "Next, this report will talk about another section."},
           {"text": "Gloves are made of many materials, such as wool and leather."}
         ],
-        "answer": 2,
+        "answer": 0,
         "hints": [
           "Which sentence points back to what the reader just learned and forward as well?",
           "Which ones could go almost anywhere in the report?"

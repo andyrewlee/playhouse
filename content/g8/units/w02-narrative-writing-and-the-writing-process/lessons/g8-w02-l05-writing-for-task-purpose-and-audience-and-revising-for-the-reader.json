@@ -83,7 +83,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Do this game after the Day 1 lesson. Your child picks the opening that fits a formal reader, sorts formal from informal style, picks feedback about purpose and audience, sorts revising from editing, and fixes a shift in verb voice and a shift in mood.",
     "screens": [
       {
@@ -95,95 +95,97 @@
         "type": "choose",
         "say": "Which opening fits an email to the town council asking to hold a bee safety talk in the park?",
         "options": [
-          {"text": "Dear Council Members, I am writing to request permission to hold a free bee safety talk in Maple Park on Saturday, June 14."},
-          {"text": "OMG so bees are actually super chill, can we do a talk about it?? lmk"},
-          {"text": "Once upon a time, there was a swarm of bees in my grandmother's plum tree."}
+          {"text": "Bees are super chill, and I think everyone should know that!"},
+          {"text": "Last August, the air at the bottom of my grandmother's garden turned to static."},
+          {"text": "Dear Council Members, Bees have lived on Earth for millions of years."},
+          {"text": "Dear Council Members, I am writing to ask to use Maple Park on June 14."}
         ],
-        "answer": 0,
+        "answer": 3,
         "hints": [
-          "The council is a formal audience, and the purpose is to make a request. Which opening does both?",
-          "Which opening greets the readers politely and says exactly what is being asked, where and when?"
-        ],
-        "praise": "Yes. A polite greeting and the request first, with the place and date, fit a formal reader and a clear purpose."
-      },
-      {
-        "type": "sort",
-        "say": "Formal or informal? Sort each sentence by its style.",
-        "bins": [{"text": "Formal"}, {"text": "Informal"}],
-        "items": [
-          {"text": "Thank you for considering our request.", "bin": 0},
-          {"text": "Please let me know if you have any questions.", "bin": 0},
-          {"text": "I am writing to apologize for the noise on Saturday.", "bin": 0},
-          {"text": "You will NOT believe what my dog did.", "bin": 1},
-          {"text": "Honestly, the whole thing was a mess.", "bin": 1},
-          {"text": "Text me when you get this!", "bin": 1}
-        ],
-        "hints": [
-          "Formal writing is polite and careful, the way you would write to a principal. Informal writing sounds like talking to a friend.",
-          "Look for capital letters used for shouting, words like honestly, and exclamation points. Those usually mean informal."
+          "What does the council have to decide? Which opening tells them that at once?",
+          "Which ones fit a friend, a story or a report better?"
         ]
       },
       {
-        "type": "choose",
-        "say": "Which feedback focuses on how well the story does its job for its reader?",
-        "options": [
-          {"text": "You forgot a comma in the second paragraph."},
-          {"text": "You said this was a funny story, but I only laughed once, at the melting cones."},
-          {"text": "I like the font you used."}
+        "type": "sort",
+        "say": "The same news goes to three readers. Which reader does each line fit?",
+        "bins": [{"text": "Best friend"}, {"text": "Worried neighbor"}, {"text": "Town newspaper"}],
+        "items": [
+          {"text": "No one was stung, according to the hive's owner.", "bin": 2},
+          {"text": "I am sorry for the trouble this has caused.", "bin": 1},
+          {"text": "Call me the second you see this!", "bin": 0},
+          {"text": "Please don't be alarmed. A beekeeper is on the way.", "bin": 1},
+          {"text": "You will NOT believe what the bees did.", "bin": 0},
+          {"text": "A swarm was captured on Orchard Lane on Thursday.", "bin": 2}
         ],
-        "answer": 1,
         "hints": [
-          "Which feedback talks about the purpose of the story and how the reader felt?",
-          "Two of these are about how the story looks or follows the rules. Which one is about what it does for the reader?"
+          "What does this reader need: a laugh, comfort or the facts?",
+          "Which lines speak straight to a person, and which only report?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is each piece of feedback about how the story works for its reader, or about rules and spelling?",
+        "bins": [{"text": "About the reader"}, {"text": "About rules and spelling"}],
+        "items": [
+          {"text": "I didn't know why the generator mattered until the end.", "bin": 0},
+          {"text": "You said it was funny, but I laughed only once.", "bin": 0},
+          {"text": "\"Bucket\" has only one t.", "bin": 1},
+          {"text": "\"We was\" should be \"we were.\"", "bin": 1},
+          {"text": "You need a comma after \"Saturday.\"", "bin": 1},
+          {"text": "I got lost when the story jumped to the hospital.", "bin": 0}
         ],
-        "praise": "Right. That feedback compares the purpose with what the reader felt, which tells the writer exactly where to revise."
+        "hints": [
+          "Does the person tell you what they felt or understood?",
+          "Could you fix it with one small mark or letter?"
+        ]
       },
       {
         "type": "sort",
         "say": "Is each change revising or editing?",
         "bins": [{"text": "Revising"}, {"text": "Editing"}],
         "items": [
-          {"text": "Cutting a scene the reader doesn't need", "bin": 0},
-          {"text": "Rewriting the opening to start in the middle of the action", "bin": 0},
-          {"text": "Adding a flashback so the reader understands the fear", "bin": 0},
-          {"text": "Capitalizing the name of a street", "bin": 1},
-          {"text": "Adding a question mark inside quotation marks", "bin": 1},
-          {"text": "Fixing the spelling of separate", "bin": 1}
+          {"text": "fixing the spelling of \"separate\"", "bin": 1},
+          {"text": "capitalizing the name of a street", "bin": 1},
+          {"text": "adding a flashback that explains the fear", "bin": 0},
+          {"text": "adding a question mark inside the quotation marks", "bin": 1},
+          {"text": "cutting a scene the reader doesn't need", "bin": 0},
+          {"text": "starting in the middle of the action", "bin": 0}
         ],
         "hints": [
-          "Revising changes what the writing does for the reader. Editing fixes how it follows the rules.",
-          "Does the change add, cut, move or swap ideas and scenes? Or does it fix capitals, punctuation or spelling?"
+          "Would the reader's experience of the story change, or only its correctness?",
+          "Does the change move ideas, or fix marks and letters?"
         ]
       },
       {
         "type": "choose",
-        "say": "This sentence switches who is doing the action: 'Kai shook the branch, and the box was filled by the bees.' Which fix keeps it steady?",
+        "say": "\"Kai shook the branch, and the box was filled by the bees.\" Which rewrite keeps the same kind of doer in both halves?",
         "options": [
-          {"text": "The branch was shaken, and the bees filled the box by Kai."},
+          {"text": "The branch was shaken by Kai, and the bees filled the box."},
+          {"text": "Kai shook the branch, and the bees filled the box."},
           {"text": "Kai shook the branch, and the box was being filled."},
-          {"text": "Kai shook the branch, and the bees filled the box."}
+          {"text": "Kai shook the branch, and the bees were filling the box by then."}
         ],
-        "answer": 2,
+        "answer": 1,
         "hints": [
-          "In the first part, Kai does the action. In the fix, who should do the action in the second part?",
-          "Which option has someone doing each action, instead of something having an action done to it?"
-        ],
-        "praise": "Yes. Kai shook and the bees filled: someone is doing each action, so the sentence stays steady and fast."
+          "In each half, who or what is doing something, and who has it done to them?",
+          "Which rewrites still switch halfway, or change the time?"
+        ]
       },
       {
         "type": "choose",
-        "say": "This sentence starts as a command and switches to advice: 'Stand still, and you should not swat.' Which fix keeps it steady?",
+        "say": "\"Stand still, and you should not swat.\" Which rewrite keeps the mood steady?",
         "options": [
+          {"text": "You should stand still, and don't swat."},
           {"text": "Stand still, and you shouldn't be swatting."},
-          {"text": "You stand still, and don't you swat?"},
-          {"text": "Stand still, and don't swat."}
+          {"text": "Stand still, and don't swat."},
+          {"text": "Stand still, and swatting is not a good idea."}
         ],
         "answer": 2,
         "hints": [
-          "The sentence starts with a command: Stand still. What should the second part be?",
-          "Which option gives two commands in a row?"
-        ],
-        "praise": "Right. Two commands, stand still and don't swat, keep the mood steady."
+          "Is the first half a command or a piece of advice?",
+          "Which rewrite uses the same kind of sentence twice?"
+        ]
       },
       {
         "type": "done",

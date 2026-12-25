@@ -74,7 +74,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 10,
     "parentIntro": "Do this game after the Day 1 lesson. Your child picks a precise verb, sorts precise from vague writing, picks a sentence whose rhythm captures the action, sorts relevant details from decoration, picks a comparison that fits a narrator and sorts writing jobs into one sitting or over weeks.",
     "screens": [
       {
@@ -84,96 +84,107 @@
       },
       {
         "type": "choose",
-        "say": "Which verb best captures the action? The deer ___ across the road when the headlights hit it.",
-        "options": [
-          {"text": "went"},
-          {"text": "moved"},
-          {"text": "bolted"}
-        ],
-        "answer": 2,
+        "say": "\"The deer ___ across the road when the headlights hit it.\" Which verb fits this moment best?",
+        "options": [{"text": "bolted"}, {"text": "traveled"}, {"text": "wandered"}, {"text": "pranced"}],
+        "answer": 0,
         "hints": [
-          "Which word tells you exactly how the deer crossed, and how fast?",
-          "Two of these could describe almost anything. Which one shows a scared, sudden run?"
-        ],
-        "praise": "Yes. Bolted shows the speed and the fear in one word."
+          "What would a deer feel when the lights hit it?",
+          "Act each verb out. Which one is fast and frightened?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Precise or vague? Sort each sentence.",
+        "say": "Can you picture exactly what happened, or is the sentence vague?",
         "bins": [{"text": "Precise"}, {"text": "Vague"}],
         "items": [
-          {"text": "The radiator clanked all night.", "bin": 0},
-          {"text": "Smoke curled off the burnt toast and stung her eyes.", "bin": 0},
           {"text": "Jordan struck the ball low and hard.", "bin": 0},
-          {"text": "It was a really nice day and stuff.", "bin": 1},
-          {"text": "The room looked kind of weird.", "bin": 1},
-          {"text": "He went over there really fast.", "bin": 1}
+          {"text": "An incredible and amazing thing took place.", "bin": 1},
+          {"text": "Smoke curled off the burnt toast.", "bin": 0},
+          {"text": "The room looked kind of strange.", "bin": 1},
+          {"text": "The radiator clanked all night.", "bin": 0},
+          {"text": "The weather was really nice that day.", "bin": 1}
         ],
         "hints": [
-          "Precise writing lets you picture exactly what happened. Look for words like really, kind of, nice and stuff.",
-          "Can you see, hear or feel exactly what is happening in the sentence? If not, it is vague."
+          "Would two people draw the same picture after reading it?",
+          "Does a strong-sounding word like \"incredible\" tell you what happened?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which version captures a fast action best?",
+        "say": "Which version matches the speed of the action?",
         "options": [
-          {"text": "The glass was knocked off the table by the cat, and then it was falling, and then it was caught by me before it hit the floor."},
+          {"text": "The glass was knocked off the table by the cat, and then it was caught by me before it could hit the floor."},
           {"text": "The cat swatted the glass. It tipped. Fell. I lunged and caught it an inch from the tile."},
-          {"text": "There was a glass on the table that the cat knocked off in a way that was very fast."}
+          {"text": "With remarkable speed, the glass went off the table, and I moved incredibly quickly to catch it in time."},
+          {"text": "I noticed the cat near the glass, and I felt worried, and then I saw it start to fall off the table."}
         ],
         "answer": 1,
         "hints": [
-          "Read each one aloud. Which one sounds as fast as the action?",
-          "Which version puts the person or animal first and uses short sentences with strong verbs?"
-        ],
-        "praise": "Right. Short sentences and strong verbs make the reading as fast as the fall."
+          "Read each one aloud and tap at every period. Where do the taps come fast?",
+          "Which ones say that it was fast, and which one feels fast?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Moment: a girl waits backstage for her first solo. Sort each detail: does it do a job here, or is it decoration?",
-        "bins": [{"text": "Does a job"}, {"text": "Decoration"}],
+        "say": "A girl waits backstage for her first solo. Does each detail do two jobs, or is it decoration?",
+        "bins": [{"text": "Two jobs"}, {"text": "Decoration"}],
         "items": [
           {"text": "Her bow hand would not stop trembling.", "bin": 0},
-          {"text": "Through the curtain, she heard someone cough and the whole audience go quiet.", "bin": 0},
-          {"text": "The wings smelled of dust and hairspray, like every recital since she was six.", "bin": 0},
-          {"text": "The theater had been painted in 1998.", "bin": 1},
-          {"text": "The parking lot outside had forty spaces.", "bin": 1}
+          {"text": "The wings smelled of hairspray, as they had at every recital since she was six.", "bin": 0},
+          {"text": "The parking lot had forty spaces.", "bin": 1},
+          {"text": "The theater was painted in 1998.", "bin": 1},
+          {"text": "The curtain was made by a company in Ohio.", "bin": 1},
+          {"text": "Someone coughed, and the whole audience went quiet.", "bin": 0}
         ],
         "hints": [
-          "A detail does a job when it shows the place, shows how she feels or sets something up.",
-          "Would a nervous girl backstage notice this right now? Does it tell us anything about her?"
+          "Would a nervous girl notice this right now?",
+          "Does it show you how she feels, as well as where she is?"
         ]
       },
       {
         "type": "choose",
-        "say": "Kai, a thirteen-year-old at a grandmother's house, describes the sound of a swarm. Which comparison fits Kai best?",
+        "say": "Kai is thirteen and lives among ordinary kitchen noises. Which comparison sounds like Kai and also shows that the fear is fading?",
         "options": [
-          {"text": "It sounded busy, like a kitchen before a holiday."},
-          {"text": "It sounded like the eternal symphony of nature's golden workers."},
-          {"text": "It sounded like a sound that was loud."}
+          {"text": "The swarm sounded like the eternal symphony of nature's golden workers."},
+          {"text": "The swarm sounded like a chainsaw coming straight for my face."},
+          {"text": "The swarm sounded loud, like something very noisy."},
+          {"text": "The swarm sounded busy, like a kitchen before a holiday."}
         ],
-        "answer": 0,
+        "answer": 3,
         "hints": [
-          "Which comparison sounds like something a thirteen-year-old would really say?",
-          "Which comparison uses something from everyday home life, and also shows the bees as busy instead of scary?"
-        ],
-        "praise": "Yes. The kitchen comparison fits Kai's world and shows that Kai is starting to see the bees differently."
+          "Which ones would a thirteen-year-old really say?",
+          "Of those, which one feels calm, not dangerous?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Is each writing job done in one sitting, or over weeks?",
+        "say": "Is each job best done in one sitting, or over weeks?",
         "bins": [{"text": "One sitting"}, {"text": "Over weeks"}],
         "items": [
-          {"text": "A 15-minute quick write describing the moon through binoculars", "bin": 0},
-          {"text": "A history diary entry written in class in 20 minutes", "bin": 0},
-          {"text": "A thank-you note to a coach", "bin": 0},
-          {"text": "A family history story with interviews, two drafts and a fact check", "bin": 1},
-          {"text": "The unit story, from plan to published piece", "bin": 1}
+          {"text": "a 15-minute description of the moon through binoculars", "bin": 0},
+          {"text": "a family history with interviews and a fact check", "bin": 1},
+          {"text": "a thank-you note to a coach", "bin": 0},
+          {"text": "the unit story, from plan to published copy", "bin": 1},
+          {"text": "a history diary entry written before lunch", "bin": 0}
         ],
         "hints": [
-          "Which jobs need research, feedback or more than one draft?",
-          "Could you finish this job well in one sitting, or does it need time for planning and revision?"
+          "Does the job need answers from other people, or time to rethink a draft?",
+          "Could a reader use it if you wrote it once and checked it over?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "\"She walked slowly and sadly to the door.\" Which rewrite is the most precise for this story?",
+        "options": [
+          {"text": "She perambulated mournfully to the door."},
+          {"text": "She went to the door in a very sad and slow way."},
+          {"text": "She trudged to the door."},
+          {"text": "She ambled to the door."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Which verb holds both \"slowly\" and \"sadly\" inside it?",
+          "Would anyone in a real story use that word?"
         ]
       },
       {

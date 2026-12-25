@@ -93,12 +93,12 @@
         "type": "choose",
         "say": "Which sentence from the introduction is Daniel's claim?",
         "options": [
-          {"text": "\"The Route 6 bus pulls up ... with more empty seats than full ones.\""},
-          {"text": "\"Others propose a half-price student pass.\""},
           {"text": "\"Riverton should let every student under 18 ride city buses for free.\""},
+          {"text": "\"Others propose a half-price student pass.\""},
+          {"text": "\"The Route 6 bus pulls up ... with more empty seats than full ones.\""},
           {"text": "\"This claim is different from two other ideas the city council is weighing.\""}
         ],
-        "answer": 2,
+        "answer": 0,
         "hints": [
           "Which sentence says who should do what?",
           "Which ones only set the scene, or report somebody else's idea?"
@@ -110,10 +110,10 @@
         "options": [
           {"text": "\"A half-price pass is a bad idea that no family in Riverton would want.\""},
           {"text": "\"Some people on the council have other ideas about what bus fares should be.\""},
-          {"text": "\"Unlike a pass, which still costs $315 a year, free rides end the cost.\""},
-          {"text": "\"Free rides would be much better for students than any other plan.\""}
+          {"text": "\"Free rides would be much better for students than any other plan.\""},
+          {"text": "\"Unlike a pass, which still costs $315 a year, free rides end the cost.\""}
         ],
-        "answer": 2,
+        "answer": 3,
         "hints": [
           "Which sentences could be about any rival idea at all?",
           "After which one do you know what the pass would do and what free rides would do instead?"
