@@ -9,7 +9,7 @@ Do it a few days after lesson 4. It takes about 40 minutes, in one sitting or tw
 - Drawing counts as answering. So does acting it out with a plate or a sponge.
 - If the answer is a single word, say "And how do you know?" and wait for a slow count of ten.
 - Mark each item on the record sheet: **Got it** (right, with a reason), **Almost** (right after one hint) or **Not yet**.
-- **Ready to move on:** 6 or more of 8 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there yet, use the "if not yet" idea in that item for about a week, then ask it again.
+- **Ready to move on:** 6 or more of 8 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then ask it again.
 
 ## The check
 

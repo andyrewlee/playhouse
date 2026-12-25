@@ -28,6 +28,7 @@ About 15 minutes, plus cooling time.
 - A freezer or a fridge.
 - Two or three rocks from outside, and a magnifying glass if you have one.
 - Notice any stone around your home: a counter, a floor, a step.
+- For Day 2, print the "picture to label" page. No printer? Your child can draw and label their own.
 
 ## Questions to ask
 

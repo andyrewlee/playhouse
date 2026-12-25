@@ -9,7 +9,7 @@ Wait a few days after lesson 4, so that you find out what has stayed. Allow abou
 - Your child may draw or act out any answer. If an answer is short, say "Convince me" once and wait.
 - Mark each item on the record sheet: **Got it** (right, with a reason), **Almost** (right after one hint, or right with no reason) or **Not yet**.
 - Listen for two old friends: "Earth's shadow" for the phases, and "closer to the sun" for summer. They often come back a week later, even after a good lesson. Note it, and plan another round with the lamp.
-- **Ready to move on:** 7 or more of 9 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there yet, use the "if not yet" idea for that item for a week, then ask it again.
+- **Ready to move on:** 7 or more of 9 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there yet, use that item's "If not yet" idea (it is with the unit check in the app) for a week, then ask it again.
 
 ## The check
 

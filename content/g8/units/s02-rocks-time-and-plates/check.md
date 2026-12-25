@@ -9,7 +9,7 @@ Do it about a week after lesson 4, over two sittings of 25 minutes (items 1 to 5
 - Several items have more than one good answer. What you are marking is whether the reason fits the claim.
 - If the arithmetic slips but the thinking is right, let them recheck it, and mark it Got it.
 - Mark each item on the record sheet: **Got it** (right, with a reason), **Almost** (right after one hint) or **Not yet**.
-- **Ready to move on:** 8 or more of 10 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there yet, use the "if not yet" idea in that item for a week and ask again.
+- **Ready to move on:** 8 or more of 10 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there yet, use that item's "If not yet" idea (it is with the unit check in the app) for a week and ask again.
 
 ## The check
 

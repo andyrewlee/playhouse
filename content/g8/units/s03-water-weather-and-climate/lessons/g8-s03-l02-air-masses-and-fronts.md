@@ -26,6 +26,7 @@ About 10 minutes. Freeze some ice cubes with a lot of blue food coloring the nig
 - A white sheet of paper to stand behind the dish.
 - A thermometer for outdoors, or a weather site. The National Weather Service (weather.gov) shows the last three days of readings for most towns: search for your town, then choose "3 Day History".
 - A notebook page with columns for time, temperature, pressure, wind direction and sky.
+- For Day 2, print the "picture to label" page. No printer? Your child can draw and label their own.
 
 ## Questions to ask
 

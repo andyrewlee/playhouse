@@ -25,6 +25,7 @@ About 10 minutes.
 - A light-colored ball, 2 to 4 inches across (a tennis ball, a foam ball or a ball of foil), pushed onto a pencil.
 - An orange with a pencil or skewer through it from top to bottom, and a pen to mark it.
 - Paper and a pencil.
+- For Day 2, print the "picture to label" page. No printer? Your child can draw and label their own.
 
 ## Questions to ask
 

@@ -9,7 +9,7 @@ Leave a few days after lesson 4. The check has nine items and takes about 45 min
 - If they make a decision without a reason, ask, "What would you say to someone who disagrees?"
 - Don't correct as you go. Make a note, finish the check, and come back to it together.
 - Mark each item on the record sheet: **Got it** (right, with a reason), **Almost** (right after one hint) or **Not yet**.
-- **Ready to move on:** 7 or more of 9 marked Got it, and no code with two of its items marked Not yet. For anything that isn't there, use the "if not yet" idea in that item for about a week and ask it again with new numbers.
+- **Ready to move on:** 7 or more of 9 marked Got it, and no code with two of its items marked Not yet. For anything that isn't there, use that item's "If not yet" idea (it is with the unit check in the app) for about a week and ask it again with new numbers.
 
 ## The check
 

@@ -25,6 +25,7 @@ About 15 minutes.
 - A long strip of paper about as wide as your hand and twice as long as a ruler (tape two sheets end to end), plus markers in 4 colors.
 - A ruler and a calculator.
 - Copy the seafloor table in Step 5 onto paper.
+- For Day 2, print the "picture to label" page. No printer? Your child can draw and label their own.
 
 ## Questions to ask
 

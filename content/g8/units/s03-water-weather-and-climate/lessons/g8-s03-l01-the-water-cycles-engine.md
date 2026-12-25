@@ -27,6 +27,7 @@ About 10 minutes, and make some ice the night before.
 - Hot water from the tap, and cold water. **Adult only:** carry and pour the hot water.
 - A glass of water with ice and a lot of food coloring, made 15 minutes before you start.
 - A tablespoon or a kitchen scale, a white paper towel and a timer.
+- For Day 2, print the "picture to label" page. No printer? Your child can draw and label their own.
 
 ## Questions to ask
 
