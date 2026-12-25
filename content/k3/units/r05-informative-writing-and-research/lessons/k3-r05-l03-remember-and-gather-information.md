@@ -24,13 +24,13 @@ Five minutes. Read Nests, Eggs and Baby Birds to yourself. Find two shoebox lids
 
 *Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them.*
 
-### Step 1. Estimate: how many facts are in your head? (3 min)
+### Step 1. Remember: what is in your head? (3 min)
 
 **Do:** Point to the face-down organizers.
 
-> **Say:** "Last time we caught bird facts. How many can you remember without peeking? Show me your guess on your fingers. Go!"
+> **Say:** "Last time we caught bird facts. Which ones can you remember without peeking? Tell me one. ... What else?"
 
-**Your child says or does:** "Ten!" Then "Robins eat worms. Birds have feathers." Write each on a sticky note. Wait a full five seconds before any hint; the waiting is where the remembering happens. Count the notes, compare with their guess, then flip the organizers: "Did we remember right?"
+**Your child says or does:** "Robins eat worms." "Birds have feathers." Write each on a sticky note. Wait a full five seconds before any hint; the waiting is where the remembering happens. Count the notes together, then flip the organizers: "Which ones did we remember? Which ones were hiding?"
 
 ### Step 2. Look back: what our own eyes saw (2 min)
 

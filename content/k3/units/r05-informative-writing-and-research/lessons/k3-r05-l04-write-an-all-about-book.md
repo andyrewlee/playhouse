@@ -24,13 +24,13 @@ Ten minutes, two sessions: day 1 makes the plan, page 1 and page 2; day 2 finish
 
 *Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them.*
 
-### Step 1. Spot it: which page doesn't belong? (2 min)
+### Step 1. Spot it: which page is ready? (2 min)
 
 **Do:** Line up the four sticky-note pages. Read the words on each one.
 
-> **Say:** "These are pages for a bird book. Which one doesn't belong? Why?"
+> **Say:** "Someone is making a bird book, and these are the pages. Which page is ready to go in? What does each of the others need?"
 
-**Your child says or does:** "The cat!" Agree, then ask "Any other one?" They may spot B (no words) or D (no picture). If they pick A, "It's the only good one!" is a great answer. Sum up: a good page is on topic, with a picture and words.
+**Your child says or does:** Often they start with the one that is wrong: "Not the cat!" Agree, then hold up B and D: "What is missing here?" (Words. A picture.) That leaves A. Sum up: a good page is on topic, with a picture and words.
 
 ### Step 2. Read: All About Ladybugs (3 min)
 

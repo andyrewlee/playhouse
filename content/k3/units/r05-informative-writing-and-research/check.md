@@ -1,5 +1,5 @@
 # Unit check: Expert Day
-*Informative Writing and Research · Reading, Writing, Speaking and Language · about 15 minutes · one-on-one · after week 20*
+*Informative Writing and Research · Reading, Writing, Speaking and Language · about 25 minutes, best over two days · one-on-one · after week 20*
 
 Child's name: ______________________   Date: ____________   Done in one sitting? ☐ yes ☐ no, split over ___ days
 
@@ -21,7 +21,7 @@ This check covers: **W.K.2** (Use drawing, dictating and writing to compose info
 - Praise your child's effort and their strategies ('You lined them up so you didn't lose track!'), not 'smart'.
 - Write scores on the record sheet as you go, or right after. Notes about how your child did it are gold.
 - **Stop rule:** Stop as soon as your child seems tired, silly, upset or wiggly, even in the middle. Finish the rest another day; the score still counts. A check done on a hard day tells you about the day, not about them.
-- **Splitting it:** Play the order up to item 04 (your child's book) one day and the rest (research, spelling and presenting) the next, if needed.
+- **Splitting it:** Play the order up to item 04 (your child's book) one day and the rest (research, spelling and presenting) the next.
 
 ## Unit check: What you need
 

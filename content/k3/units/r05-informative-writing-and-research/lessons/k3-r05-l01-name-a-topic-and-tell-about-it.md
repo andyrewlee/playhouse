@@ -51,7 +51,7 @@ Five minutes. Read All About Pancakes once to yourself. Have a phone (even a toy
 
 ### Step 4. Tell it: read your hand to a listener (2 min)
 
-**Do:** Bring in a listener: a sibling, the other parent or a row of toys. Your child "reads" their paper hand, palm first, then one finger per fact.
+**Do:** Bring in a listener: a sibling, another grown-up or a row of toys. Your child "reads" their paper hand, palm first, then one finger per fact.
 
 > **Say:** "Start with your palm so they know what it's all about. 'This is all about...' Then touch each finger."
 
