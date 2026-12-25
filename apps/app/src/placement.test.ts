@@ -10,6 +10,7 @@ import { dayOf, reviewState } from "./engine/mastery"
 import { corePlan } from "./parent/extras"
 import {
 	entryIndex,
+	MAX_ALL_EASY,
 	MAX_PER_STRAND,
 	nextIndex,
 	nextItem,
@@ -149,15 +150,38 @@ describe("moving up and down", () => {
 	})
 
 	test("a strand never asks more than a few items", () => {
-		const steps = Array.from({ length: MAX_PER_STRAND }, (_, k) => ({ at: k, pass: true }))
-		expect(nextIndex(list, steps, 0)).toBeNull()
+		const steps = (n: number, slip = -1) =>
+			Array.from({ length: n }, (_, k) => ({ at: k, pass: k !== slip }))
+		expect(nextIndex(list, steps(MAX_PER_STRAND, 1), 0)).toBeNull()
+		expect(nextIndex(list, steps(MAX_PER_STRAND), 0)).not.toBeNull()
+		expect(nextIndex(list, steps(MAX_ALL_EASY), 0)).toBeNull()
+	})
+
+	test("two in a row done easily skip one, a miss comes back for it, and the end of a level is never skipped", () => {
+		const at = (id: string) => list.findIndex((i) => i.id === id)
+		const pass = (id: string) => ({ at: at(id), pass: true })
+		const miss = (id: string) => ({ at: at(id), pass: false })
+		const up = [pass("story-5"), pass("compare-numerals")]
+		expect(nextIndex(list, up, at("story-5"))).toBe(at("take-away"))
+		expect(nextIndex(list, [...up, miss("take-away")], at("story-5"))).toBe(at("make-10"))
+		expect(nextIndex(list, [...up, miss("take-away"), pass("make-10")], at("story-5"))).toBeNull()
+		expect(nextIndex(list, [pass("take-away"), pass("tens")], at("take-away"))).toBe(at("teen"))
+	})
+
+	test("a grade that is not in hand is never leapt over", () => {
+		const at = (id: string) => list.findIndex((i) => i.id === id)
+		const steps = [
+			{ at: at("grade-2-math"), pass: true },
+			{ at: at("grade-3-math"), pass: false },
+		]
+		expect(nextIndex(list, steps, at("grade-2-math"))).toBeNull()
 	})
 
 	test("the strands take turns, and the whole check stays short", () => {
 		const given = run("k2", { math: 99, phonics: 99, language: 99 })
 		const strands = given.map((g) => PLACEMENT.find((i) => i.id === g.itemId)!.strand)
 		expect(strands.slice(0, 3)).toEqual(["math", "phonics", "language"])
-		expect(given.length).toBeLessThanOrEqual(MAX_PER_STRAND * STRANDS.length)
+		expect(given.length).toBeLessThanOrEqual(MAX_ALL_EASY * STRANDS.length)
 	})
 
 	test("a skip ends that strand and the others go on", () => {
@@ -201,7 +225,7 @@ describe("one start per strand", () => {
 		const given = run("k2", { math: 99, phonics: 3, language: 0 })
 		const p = suggestPlacement(given, "k2")
 		const levelOf = (s: PlacementStrand) => COURSE.lessons.get(p.strands[s]!)!.level
-		expect(levelOf("math")).toBe("k3")
+		expect(levelOf("math")).toBe("g2")
 		expect(levelOf("phonics")).toBe("k2")
 		expect(levelOf("language")).toBe("k1")
 		expect(p.level).toBe("k2")
@@ -253,6 +277,45 @@ describe("children in the grades", () => {
 		// Past the last of the phonics there is nothing to start, and it doesn't hold English back.
 		expect(last.strands.phonics).toBeUndefined()
 		expect(last.results.find((r) => r.strand === "phonics")!.checked).toBe(true)
+	})
+
+	test("three children at every grade: right for their age, two years ahead in math, a year behind in reading", () => {
+		const placed = (level: LevelId, given: Given[]) => {
+			const p = suggestPlacement(given, level)
+			const saved = setupOf(withSetup(DEFAULT_SETTINGS, { ...p, placedOn: "2026-09-01" }))
+			return { level: p.level, ...saved.subjects }
+		}
+		for (const [i, level] of LEVEL_IDS.entries()) {
+			// Two years of math past the child's own, up to the last grade.
+			const before = upTo(LEVEL_IDS[i - 1] ?? "k1")
+			if (i > 0) expect(placed(level, run(level, before)), level).toEqual({ level })
+			if (i < 2) continue
+			const twoYears = LEVEL_IDS[Math.min(i + 2, LEVEL_IDS.length - 1)]!
+			const ahead = { ...before, math: upTo(LEVEL_IDS[LEVEL_IDS.indexOf(twoYears) - 1]!).math! }
+			expect(placed(level, run(level, ahead)), level).toEqual(
+				twoYears === level ? { level } : { level, math: twoYears },
+			)
+			const year = upTo(LEVEL_IDS[i - 2]!)
+			const behind = { ...year, math: before.math! }
+			// Kindergarten's reading starts from the first letter, so a year behind it is still Kindergarten.
+			expect(placed(level, run(level, behind)), level).toEqual(
+				level === "k3" ? { level } : { level, english: LEVEL_IDS[i - 1]! },
+			)
+		}
+	})
+
+	test("one stumble on the last long words doesn't send an older child back years of English", () => {
+		const before = upTo("g7")
+		const p = suggestPlacement(run("g8", { ...before, phonics: before.phonics! - 1 }), "g8")
+		expect(p.level).toBe("g8")
+		expect(p.strands.phonics).toBeUndefined()
+	})
+
+	test("a Grade 1 child two years behind in reading gets Kindergarten's from the start", () => {
+		const p = suggestPlacement(run("g1", { ...upTo("k1"), math: upTo("k3").math! }), "g1")
+		expect(p.level).toBe("g1")
+		const saved = setupOf(withSetup(DEFAULT_SETTINGS, { ...p, placedOn: "2026-09-01" }))
+		expect(saved.subjects).toEqual({ english: "k3" })
 	})
 
 	test("a child two grades behind is found, in a few tries", () => {

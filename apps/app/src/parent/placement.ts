@@ -6,14 +6,15 @@
  * Once's Reading Check and Math Academy's diagnostic do. Each
  * strand's items run easy to hard, each one from a lesson's check, in plain words. A strand starts
  * one item below the level for the child's age, so the first try usually goes well; it moves up
- * after "Easily" and down two after a miss before anything has gone well; and it stops at the
- * child's limit: two misses in a row, a miss just above an item done easily, the top or bottom of
- * the list, or a few items. The strands take turns, so a child who tires early still has a little
+ * after "Easily" (two at a time once two in a row went well, but never past the end of a level) and
+ * down two after a miss before anything has gone well; and it stops at the child's limit: two misses
+ * in a row, a grade missed just above one done easily, the top or bottom of the list, or a few
+ * items. The strands take turns, so a child who tires early still has a little
  * of each. The grown-up can stop at any time, and the check stops itself after a while (checkMinutes).
  *
- * Up to Kindergarten there is an item every few lessons. In the grades there is one per grade up to
- * Grade 7, a few tasks from across that grade: doing them easily starts the strand at the next grade,
- * and Grade 8 is the last place to start.
+ * Up to Kindergarten there is an item every few lessons, and the last one of a level starts the strand
+ * at the next level. In the grades there is one per grade up to Grade 7, a few tasks from across that
+ * grade: doing them easily starts the strand at the next grade, and Grade 8 is the last place to start.
  *
  * The result is a starting lesson per strand: the lesson after the hardest item done easily. That
  * is a little easy on purpose. Lessons below it are not skipped for good: in the level the family
@@ -23,6 +24,7 @@ import {
 	gradeOfLevel,
 	isElementary,
 	LEVEL_IDS,
+	SUBJECT_LEVELS,
 	type CourseLesson,
 	type LevelId,
 } from "@playhouse/curriculum"
@@ -80,6 +82,7 @@ const MATH: PlacementItem[] = [
 		id: "count-10",
 		strand: "math",
 		lessonId: "k1-u07-m4",
+		wholeLevel: true,
 		ask: "Ask your child to count out loud to 10, then count 5 toys.",
 		lookFor: "Says 1 to 10 in order and touches each toy once.",
 		can: "counts to 10 and counts 5 toys",
@@ -104,6 +107,7 @@ const MATH: PlacementItem[] = [
 		id: "story-5",
 		strand: "math",
 		lessonId: "k2-u08-l06",
+		wholeLevel: true,
 		ask: "Tell a little story: 2 ducks are in the pond. 1 more comes. How many ducks now?",
 		lookFor: "Says 3. Fingers or toys are fine.",
 		can: "solves a small adding story",
@@ -235,6 +239,7 @@ const PHONICS: PlacementItem[] = [
 		id: "letters-msat",
 		strand: "phonics",
 		lessonId: "k1-u05-l2",
+		wholeLevel: true,
 		ask: "Write M, S, A and T on paper. Point to each one and ask: What letter is this?",
 		lookFor: "Names all 4.",
 		can: "names the letters M, S, A and T",
@@ -259,6 +264,7 @@ const PHONICS: PlacementItem[] = [
 		id: "blend-3",
 		strand: "phonics",
 		lessonId: "k2-u07-l01",
+		wholeLevel: true,
 		ask: "Say the sounds slowly yourself, m... a... p, and ask: What word is that? Then n... u... t.",
 		lookFor: "Says map, then nut, with no pictures to help.",
 		can: "blends 3 sounds into a word",
@@ -372,6 +378,7 @@ const LANGUAGE: PlacementItem[] = [
 		id: "first-last",
 		strand: "language",
 		lessonId: "k1-u07-l3",
+		wholeLevel: true,
 		ask: "After a story your child knows well, ask: What happened first? What happened at the end?",
 		lookFor: "Tells a first part and an end part, in order.",
 		can: "tells the beginning and end of a story",
@@ -396,6 +403,7 @@ const LANGUAGE: PlacementItem[] = [
 		id: "author",
 		strand: "language",
 		lessonId: "k2-u06-l04",
+		wholeLevel: true,
 		ask: "Hold up a book. Ask: Who writes the words? Who draws the pictures?",
 		lookFor: "Says the author and the illustrator, or explains it in their own words.",
 		can: "knows what authors and illustrators do",
@@ -506,6 +514,8 @@ export const PLACEMENT: PlacementItem[] = [...MATH, ...PHONICS, ...LANGUAGE]
 
 /** The most items one strand asks, so the whole check stays short. */
 export const MAX_PER_STRAND = 5
+/** A few more while every one goes easily, so a child two years ahead is found too. */
+export const MAX_ALL_EASY = 7
 /** The check stops itself after this many minutes: longer in the grades, where children write and work on paper. */
 export const checkMinutes = (level: LevelId): number => (isElementary(level) ? 25 : 10)
 
@@ -580,6 +590,9 @@ export interface Step {
 	pass: boolean
 }
 
+/** The item stands for a whole grade, not for a few lessons. */
+const isGrade = (item: PlacementItem): boolean => /^g\d/.test(item.lessonId)
+
 /**
  * The next item of one strand, as an index into `list`, or null when the strand is done. `steps`
  * are this strand's answers so far, in order.
@@ -587,20 +600,27 @@ export interface Step {
 export function nextIndex(list: PlacementItem[], steps: Step[], entry: number): number | null {
 	if (list.length === 0) return null
 	if (steps.length === 0) return Math.min(entry, list.length - 1)
-	if (steps.length >= MAX_PER_STRAND) return null
+	const allPass = steps.every((s) => s.pass)
+	if (steps.length >= (allPass ? MAX_ALL_EASY : MAX_PER_STRAND)) return null
 	const asked = new Set(steps.map((s) => s.at))
 	const last = steps.at(-1)!
 	const anyPass = steps.some((s) => s.pass)
 	let next: number
-	if (last.pass) next = last.at + 1
-	else if (!anyPass) {
+	if (last.pass) {
+		next = last.at + 1
+		if (allPass && steps.length >= 2 && list[next + 1] && !list[next]!.wholeLevel) next++
+	} else if (!anyPass) {
 		// Nothing has gone well yet: step down two, to find firm ground quickly.
 		if (last.at === 0) return null
 		next = Math.max(0, last.at - 2)
 	} else {
-		// One miss above firm ground may be a slip: try one higher. Two in a row is the limit.
-		if (steps.length >= 2 && !steps.at(-2)!.pass) return null
-		next = last.at + 1
+		// Two misses in a row is the limit.
+		if (!steps.at(-2)!.pass) return null
+		if (!asked.has(last.at - 1)) next = last.at - 1
+		// A grade not in hand is the place to start, whatever else goes well above it.
+		else if (isGrade(list[last.at]!)) return null
+		// One miss above firm ground may be a slip: try one higher.
+		else next = last.at + 1
 	}
 	if (next >= list.length || asked.has(next)) return null
 	return next
@@ -694,20 +714,52 @@ export interface Placement {
 }
 
 /**
- * The suggestion: a start per strand, and the level in the middle of them (the lower one when two
- * strands were checked, so nobody starts too high), or `fallback` when nothing was tried.
+ * The level for a set of starts. From Kindergarten on each subject can come from a grade of its own, so
+ * the level stays the usual one for the child (`usual`) while any subject is there, or some are above it
+ * and some below: a child a year behind in reading only still has their own grade's math, science and
+ * history. Otherwise it is the nearest level that has a start. Before Kindergarten a level is one plan,
+ * so it is the one in the middle (the lower of two, so nobody starts too high).
  */
+function levelFor(starts: LevelId[], usual: LevelId): LevelId {
+	const levels = [...starts].sort(compareLevels)
+	const [low, high] = [levels[0], levels.at(-1)]
+	if (!low || !high) return usual
+	if (!SUBJECT_LEVELS.includes(usual) || !SUBJECT_LEVELS.includes(high))
+		return levels[Math.floor((levels.length - 1) / 2)]!
+	if (compareLevels(high, usual) < 0) return high
+	return compareLevels(low, usual) > 0 ? low : usual
+}
+
+/**
+ * Phonics ends before the last grades. A child whose books and writing are past its last grade, and who
+ * stumbled only on that grade's long words, doesn't go back years of English for them.
+ */
+function pastPhonics(results: StrandResult[], index: CourseIndex): StrandResult[] {
+	const last = strandLessons("phonics", index).at(-1)?.level
+	const language = results.find((r) => r.strand === "language")?.start?.level
+	if (!last || !language || compareLevels(language, last) <= 0) return results
+	return results.map((r) =>
+		r.strand === "phonics" && r.start?.level === last ? { ...r, start: undefined } : r,
+	)
+}
+
+/** The suggestion: a start per strand and the level for them, or `fallback` when nothing was tried. */
 export function suggestPlacement(
 	given: Given[],
 	fallback: LevelId,
 	items: PlacementItem[] = PLACEMENT,
 	index: CourseIndex = COURSE,
 ): Placement {
-	const results = STRANDS.map((s) => strandResult(s.id, given, items, index))
+	const results = pastPhonics(
+		STRANDS.map((s) => strandResult(s.id, given, items, index)),
+		index,
+	)
 	const strands: StrandStarts = {}
 	for (const r of results) if (r.start) strands[r.strand] = r.start.id
-	const levels = results.flatMap((r) => (r.start ? [r.start.level] : [])).sort(compareLevels)
-	const level = levels.length ? levels[Math.floor((levels.length - 1) / 2)]! : fallback
+	const level = levelFor(
+		results.flatMap((r) => (r.start ? [r.start.level] : [])),
+		fallback,
+	)
 	return { level, unitId: placedUnit(level, strands, index), strands, results }
 }
 

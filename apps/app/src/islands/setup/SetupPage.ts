@@ -28,6 +28,7 @@ import {
 	firstUnit,
 	levelForAge,
 	nextItem,
+	PLACEMENT,
 	setupAges,
 	suggestPlacement,
 	checkMinutes,
@@ -118,8 +119,12 @@ export function unitName(unitId: string): string {
 	return `${LEVEL_NAMES[u.level]}, Unit ${u.number}: ${u.title}`
 }
 
+const lastPhonics = PLACEMENT.findLast((i) => i.strand === "phonics")?.id
+
 /** One plain line per strand for the result. */
 export function strandLine(r: StrandResult, level: LevelId): string {
+	if (r.checked && !r.start && r.best && r.strand === "phonics" && r.best.id !== lastPhonics)
+		return `Your child ${r.best.can}. The longer words come up in what they read in ${levelName(level)}, so there's nothing to go back for.`
 	if (r.checked && !r.start && r.best)
 		return `Your child ${r.best.can}, so there's nothing more to teach here. Keep reading together.`
 	if (!r.checked || !r.start)
@@ -129,8 +134,12 @@ export function strandLine(r: StrandResult, level: LevelId): string {
 	const cmp = compareLevels(r.start.level, level)
 	// A subject can come from a grade of its own. Phonics and language are one subject, at the lower of the two.
 	const apart = SUBJECT_LEVELS.includes(r.start.level) && SUBJECT_LEVELS.includes(level)
+	const comes = r.strand === "math" ? "math comes" : "reading and writing come"
 	if (apart && (cmp < 0 || (cmp > 0 && r.strand === "math")))
-		return `${lead} That's ${levelName(r.start.level)}, so ${r.strand === "math" ? "math comes" : "reading and writing come"} from there. You can change it in Settings.`
+		return `${lead} That's ${levelName(r.start.level)}, so ${comes} from there. You can change it in Settings.`
+	const [first] = SUBJECT_LEVELS
+	if (first && cmp < 0 && compareLevels(level, first) > 0)
+		return `${lead} That's before ${levelName(first)}, so ${comes} from the beginning of ${levelName(first)}. You can change it in Settings.`
 	if (cmp > 0)
 		return `${lead} That's ahead of ${levelName(level)}, so its ${levelName(level)} lessons come last, as review.`
 	if (cmp < 0)
@@ -322,7 +331,7 @@ function CheckStep(h: Html.H<SetupPageMessage>, model: SetupPageModel) {
 		.children(
 			h.h2.id("check-q").children("Where should we start?"),
 			sx(h.p, undefined, ps.muted).children(
-				"It's not a test, and your child doesn't need to get them all: the check stops on its own when things get hard. If only some of it goes well, choose Sometimes. Stop any time your child has had enough.",
+				"It's not a test, and your child doesn't need to get them all: the check stops on its own when things get hard. If only some of it goes well, choose Sometimes. A small slip that your child puts right when you say \"Check that one\" is still Easily. Stop any time your child has had enough.",
 			),
 			sx(h.div, undefined, ps.card, s.item).children(
 				sx(h.p, undefined, ps.eyebrow).children(
