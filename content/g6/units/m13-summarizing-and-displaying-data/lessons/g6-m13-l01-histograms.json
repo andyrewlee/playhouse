@@ -152,8 +152,8 @@
         "say": "Rory measured bean plants and made bars for 0 to 9, 10 to 14 and 15 to 29 centimeters. What is wrong?",
         "options": [
           {"text": "The first bar should start at 1."},
-          {"text": "There should be a gap between the bars."},
-          {"text": "The intervals cover different widths, so a wide bar collects more just by being wide."},
+          {"text": "There should be a gap between the bars, to keep the three groups apart."},
+          {"text": "The intervals have different widths, so a wide bar collects more."},
           {"text": "A histogram needs at least five bars."},
           {"text": "Nothing is wrong."}
         ],

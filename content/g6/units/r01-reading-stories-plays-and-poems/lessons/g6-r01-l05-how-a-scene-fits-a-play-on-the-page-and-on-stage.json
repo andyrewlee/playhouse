@@ -177,8 +177,8 @@
         "type": "choose",
         "say": "Leo says, \"Scene 2 is when the power goes out and they play cards.\" Leo was asked for the scene's job. What would fix the answer?",
         "options": [
-          {"text": "Say what the scene does for the play: the family finally listens, so they can change."},
-          {"text": "Add more events from the scene."},
+          {"text": "Say what it does for the play: the family finally listens."},
+          {"text": "Add more events from the scene, in the order they happen."},
           {"text": "Say that Scene 2 is the longest scene."},
           {"text": "Say whether the scene is funny."},
           {"text": "Nothing. That is its job."}

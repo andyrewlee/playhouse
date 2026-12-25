@@ -150,7 +150,7 @@
         "say": "A student fixed a shift like this. Before: My cousins loved the loons because he thought they sounded like ghosts. After: My cousins loved the loons because they thought they sounded like ghosts. What is still wrong?",
         "options": [
           {"text": "The second they could mean the cousins or the loons, so name the loons."},
-          {"text": "Nothing. Every pronoun matches now."},
+          {"text": "Nothing. Every pronoun matches now, because cousins and they are both plural."},
           {"text": "They should be he both times."},
           {"text": "Cousins is singular, so it should be it."}
         ],

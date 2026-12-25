@@ -105,7 +105,7 @@
         "say": "Claim: Dana's father died, and she kept going without him. Which evidence is strongest?",
         "options": [
           {"text": "\"Dana kept her binoculars on the reeds.\""},
-          {"text": "\"First time here alone,\" in shakier handwriting, after he appears on almost every page."},
+          {"text": "\"First time here alone,\" in shakier handwriting."},
           {"text": "\"Dad says patience is a bird's best friend.\""},
           {"text": "\"I didn't want to the first time either.\""},
           {"text": "The date at the top of the notebook said 1998."}
@@ -149,10 +149,10 @@
         "type": "choose",
         "say": "Rosa writes, \"Ezra likes the marsh. The text says, 'Ezra was glad.'\" What is wrong with this evidence?",
         "options": [
-          {"text": "In the story he is glad that Dana didn't ask if he'd had fun, so it doesn't prove the claim."},
+          {"text": "Ezra is glad that Dana didn't ask if he'd had fun, not glad about the marsh."},
           {"text": "It isn't copied exactly."},
           {"text": "It is too short to be a quote."},
-          {"text": "It should come from the first paragraph."},
+          {"text": "It should come from the first paragraph, because that is where a claim is proved."},
           {"text": "Nothing. Glad means he likes it."}
         ],
         "answer": 0,

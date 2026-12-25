@@ -218,7 +218,7 @@
         "say": "A shop sign says, \"All natural, so it's safe.\" What is the best answer?",
         "options": [
           {"text": "True. Natural things are safe."},
-          {"text": "False. Synthetic things are safer."},
+          {"text": "False. Synthetic things are always safer, because they are tested."},
           {"text": "Some natural things, like poison ivy, can hurt you, so I'd want evidence."},
           {"text": "True, if it costs more."},
           {"text": "False, because nothing is really natural."}

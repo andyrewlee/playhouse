@@ -127,8 +127,8 @@
         "say": "Jo uses A = 6s² for that same cube and gets 9 square inches. What did Jo do?",
         "options": [
           {"text": "Jo multiplied 6 × 1/2 first and then squared it."},
-          {"text": "Jo forgot to multiply by 6."},
-          {"text": "Jo found the volume instead."},
+          {"text": "Jo squared 1/2 but forgot to multiply by 6."},
+          {"text": "Jo multiplied 1/2 by itself three times."},
           {"text": "Jo is right."}
         ],
         "answer": 0,

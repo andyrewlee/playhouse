@@ -159,7 +159,7 @@
         "type": "choose",
         "say": "Cal says the side from (2, 7) to (2, −1) is 2 units long, because both points have a 2. What is right?",
         "options": [
-          {"text": "Cal is right."},
+          {"text": "Cal is right. When a number matches, it gives the length."},
           {"text": "The 2 only says the side is straight up and down. It is 8 units long."},
           {"text": "It is 6 units long, because 7 − 1 = 6."},
           {"text": "It is 9 units long, because 2 + 7 = 9."}

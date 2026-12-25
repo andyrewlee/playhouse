@@ -163,7 +163,7 @@
         "type": "choose",
         "say": "Kai wrote, \"The kitchen has a big table,\" and swapped big for a thesaurus word: \"The kitchen has a grown-up table.\" What should Kai have done first?",
         "options": [
-          {"text": "Picked the longest word in the list."},
+          {"text": "Picked the longest word in the list, since longer words are clearer."},
           {"text": "Looked the new word up and read its meaning in the sentence."},
           {"text": "Used the first word in the list."},
           {"text": "Never used a thesaurus."}

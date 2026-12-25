@@ -96,7 +96,7 @@
         "type": "choose",
         "say": "Why does the author have Owen number his reasons as \"evidence\"?",
         "options": [
-          {"text": "To prove that Owen is right about her."},
+          {"text": "To prove that Owen is right about her, since evidence can't be wrong."},
           {"text": "To make the story easier to read aloud."},
           {"text": "To show how sure he is, and to let the reader test each reason."},
           {"text": "To show that Owen is lying."},
@@ -163,7 +163,7 @@
           {"text": "Owen says he was wrong about her."},
           {"text": "Owen thanks her for the chain."},
           {"text": "Owen stops riding past her house."},
-          {"text": "Dante tells Owen that she is nice."},
+          {"text": "Dante tells Owen that she is nice, and Owen says that he agrees."},
           {"text": "Owen stays off the lawn and waves, though he says he doesn't know why."}
         ],
         "answer": 4,
