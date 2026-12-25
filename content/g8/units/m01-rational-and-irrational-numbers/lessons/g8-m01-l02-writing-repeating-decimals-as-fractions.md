@@ -162,7 +162,7 @@ Your child writes a procedure on a card called FractionMachine(block, length), w
 4. "Explain why 0.999... equals 1." **Answer:** For example, 10x − x = 9.999... − 0.999... = 9, so 9x = 9 and x = 1
 5. Bonus: "Write 0.012012... as a fraction in lowest terms." **Answer:** 12/999 = 4/333
 
-**Mastery:** 3 of 4 correct, with the lined-up subtraction written for at least one.
+**Mastery:** 3 of 4 correct, with the lined-up subtraction written for at least one. If not yet, write x and 10x or 100x one under the other and color the repeating digits. They must line up before anything is subtracted. Play Nines Snap this week and ask item 2 again.
 
 ## Hands-on activities
 

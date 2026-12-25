@@ -153,7 +153,7 @@ Describe the program: Compare(a, b) rounds a and b to 2 decimal places, then say
 4. "Between which two whole numbers is π² + √2?" **Answer:** 11 and 12 (about 9.87 + 1.41 = 11.28)
 5. Bonus: "Is √2 + √3 more or less than π? Prove it with bounds." **Answer:** More: √2 is more than 1.414 and √3 is more than 1.732, so √2 + √3 is more than 3.146, while π is less than 3.142
 
-**Mastery:** 3 of 4 correct, with the rational approximations written for at least one.
+**Mastery:** 3 of 4 correct, with the rational approximations written for at least one. If not yet, write every number as a decimal to the hundredths, points lined up, and compare one column at a time. Play Bounds Battle and ask item 1 with four new numbers.
 
 ## Hands-on activities
 

@@ -155,7 +155,7 @@ Your child says each step aloud: answer starts at 1; in the tenths loop 1.7² = 
 4. "A square rug covers 105 square feet. Between which two whole numbers is its side? Which is it closer to?" **Answer:** 10 and 11; closer to 10 (105 is 5 above 100 and 16 below 121)
 5. Bonus: "Between which two whole numbers is √1000?" **Answer:** 31 and 32, since 31² = 961 and 32² = 1024
 
-**Mastery:** 3 of 4 correct, with the squares written out for at least one.
+**Mastery:** 3 of 4 correct, with the squares written out for at least one. If not yet, write the perfect squares in a row with their roots underneath, and find where 28 fits between two of them. Play Root Darts this week and ask item 1 with a new number.
 
 ## Hands-on activities
 

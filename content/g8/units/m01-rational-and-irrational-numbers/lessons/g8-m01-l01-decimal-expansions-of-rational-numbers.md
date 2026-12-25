@@ -157,7 +157,7 @@ Your child draws a flowchart that starts with "Get a fraction" and ends in one o
 4. "Explain why the decimal for 5/13 can't go on forever without repeating." **Answer:** The remainders when dividing by 13 can only be 0 to 12, so either a 0 ends it or a remainder comes back and the digits repeat (here 0.384615384615...)
 5. Bonus: "Write 1/27 as a decimal." **Answer:** 0.037037..., the block 037 repeats
 
-**Mastery:** 3 of 4 correct, with the remainders shown for at least one.
+**Mastery:** 3 of 4 correct, with the remainders shown for at least one. If not yet, divide on grid paper, one digit to a square, and list the remainders in the margin: "Have we seen this one before?" Simplify before predicting. Play Longest Tail Wins and ask item 3 again.
 
 ## Hands-on activities
 

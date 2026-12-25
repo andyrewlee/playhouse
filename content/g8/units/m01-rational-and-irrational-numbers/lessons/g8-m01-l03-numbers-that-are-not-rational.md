@@ -148,7 +148,7 @@ Write these values on cards: 3.25, 1/3, −7, 22/7, √2, π, 0.454545.... For e
 4. "Is 3.14 equal to π? Explain." **Answer:** No: 3.14 = 314/100 is rational, while π = 3.14159... never ends or repeats
 5. Bonus: "Is √2 + 1 rational or irrational?" **Answer:** Irrational: 2.41421356... has the same never-repeating tail as √2
 
-**Mastery:** 3 of 4 correct, with a reason given for each.
+**Mastery:** 3 of 4 correct, with a reason given for each. If not yet, write 0.5656... above 0.565665666... and ask, "Which one has a block that comes back?" For roots, check the perfect squares first. Play Prove It or Lose It and ask again.
 
 ## Hands-on activities
 
