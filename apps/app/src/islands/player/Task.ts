@@ -208,7 +208,10 @@ export const ChoiceGrid = Html.component({
 			const decoy = base.find((i) => !need.includes(i) && !model.wrong.includes(i))
 			visible = base.filter((i) => need.includes(i) || i === decoy)
 		}
-		return h.div.class("sp-choices", `sp-n${visible.length}`).children(
+		// Choices were just taken away, so the others moved: a pause (styles.css) keeps the second of two quick
+		// taps on a wrong one from landing on the right one.
+		const moved = props.hint >= 2 && !props.solved && `sp-moved-${Math.min(3, props.hint)}`
+		return h.div.class("sp-choices", `sp-n${visible.length}`, moved).children(
 			visible.map((i) => {
 				const it = props.items[i]!
 				const found = model.found.includes(i)

@@ -468,8 +468,13 @@
 	}
 	/* A child's second quick tap on Next must not press the next screen's Next too, with "reduce motion" on as well.
 	   Only where Next is there from the start: after an answer a quick tap on it is meant. */
-	.sp-actions .sp-next-first {
+	.sp-actions .sp-next-first,
+	.sp-choices.sp-moved-2 {
 		animation: sp-next-pause 0.5s !important;
+	}
+	/* a name of its own, so it starts again when the last wrong choice goes */
+	.sp-choices.sp-moved-3 {
+		animation: sp-moved-pause 0.5s !important;
 	}
 	.sp-actions .btn,
 	.sp-done .btn,
@@ -2121,6 +2126,12 @@
 }
 
 @keyframes sp-next-pause {
+	from,
+	to {
+		pointer-events: none;
+	}
+}
+@keyframes sp-moved-pause {
 	from,
 	to {
 		pointer-events: none;
