@@ -40,6 +40,7 @@ jobs:
           - name: worksheets
             run: |
               uv run -q --no-project --with reportlab==5.0.0 python -I tools/worksheets/test_render.py
+              uv run -q --no-project --with reportlab==5.0.0 python -I content/k2/tools/test_render.py
               cd content/k3 && uv run -q --no-project --with reportlab==5.0.0 python -I tools/test_render.py
           - { name: app 1, run: cd apps/app && bun ../../tools/test-files.ts --jobs 3 --shard 1/4 }
           - { name: app 2, run: cd apps/app && bun ../../tools/test-files.ts --jobs 3 --shard 2/4 }

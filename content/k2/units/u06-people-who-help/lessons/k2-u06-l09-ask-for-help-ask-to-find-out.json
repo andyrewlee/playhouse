@@ -50,7 +50,7 @@
         "type": "picture_match",
         "prompt": "Who can help? Draw a line from each problem to the helper.",
         "left": ["tooth", "fire", "envelope"],
-        "right": ["mailbox", "doctor", "firetruck"]
+        "right": ["doctor", "firetruck", "mailbox"]
       },
       {
         "type": "picture_choice_row",

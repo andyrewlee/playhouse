@@ -58,7 +58,8 @@
         "type": "sort_mat",
         "prompt": "Make a graph! Cut out the pictures. Glue each one in its column, starting at the bottom. Which column is the tallest?",
         "categories": ["Food", "Animals", "Things that go"],
-        "pictures": ["banana", "grapes", "pear", "cherry", "cat", "cow", "bus", "truck", "train"]
+        "pictures": ["banana", "grapes", "pear", "cherry", "cat", "cow", "bus", "truck", "train"],
+        "spaces": 4
       }
     ]
   },

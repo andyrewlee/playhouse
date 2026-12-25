@@ -19,6 +19,7 @@ to fit on a page). Sections flow onto a second page when page 1 is full.
 """
 import argparse
 import hashlib
+import io
 import json
 import math
 import os
@@ -27,7 +28,7 @@ import re
 import sys
 from xml.sax.saxutils import escape
 
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFont, features
 from reportlab.lib.colors import HexColor, white
 from reportlab.lib.pagesizes import letter
 from reportlab.lib.styles import ParagraphStyle
@@ -110,6 +111,25 @@ _emoji_font = None
 _pic_cache = {}
 
 
+def joined(glyph):
+    """A picture made of several joined emoji (a teacher is a person and a school), taken straight from the
+    font. Pillow draws those as separate pictures, side by side, unless it was built with raqm."""
+    try:
+        from fontTools.ttLib import TTFont
+    except ImportError:
+        raise SpecError(f"{glyph} is several emoji joined, which needs fonttools (or a Pillow with raqm)")
+    font = TTFont(EMOJI_FONT)
+    cmap = font.getBestCmap()
+    names = [cmap[ord(ch)] for ch in glyph if ord(ch) in cmap and ch != "\ufe0f"]
+    for lookup in font["GSUB"].table.LookupList.Lookup:
+        for sub in lookup.SubTable:
+            sub = getattr(sub, "ExtSubTable", sub)
+            for lig in getattr(sub, "ligatures", {}).get(names[0], []):
+                if [n for n in lig.Component if n != cmap.get(0xFE0F)] == names[1:]:
+                    return Image.open(io.BytesIO(font["CBDT"].strikeData[0][lig.LigGlyph].imageData)).convert("RGBA")
+    raise SpecError(f"the emoji font has no single picture for {glyph}")
+
+
 def pic(key):
     """Return (ImageReader, w, h) for a picture key."""
     if key in _pic_cache:
@@ -119,8 +139,11 @@ def pic(key):
         raise SpecError(f"picture '{key}' is not in assets/picture-library.json")
     if _emoji_font is None:
         _emoji_font = ImageFont.truetype(EMOJI_FONT, 109)
-    im = Image.new("RGBA", (260, 260), (0, 0, 0, 0))
-    ImageDraw.Draw(im).text((50, 50), PICS[key], font=_emoji_font, embedded_color=True)
+    if "\u200d" in PICS[key] and not features.check("raqm"):
+        im = joined(PICS[key])
+    else:
+        im = Image.new("RGBA", (260, 260), (0, 0, 0, 0))
+        ImageDraw.Draw(im).text((50, 50), PICS[key], font=_emoji_font, embedded_color=True)
     bb = im.getchannel("A").getbbox()
     if not bb:
         raise SpecError(f"picture '{key}' ({PICS[key]}) could not be drawn by the emoji font")
@@ -976,6 +999,8 @@ def b_shape_find(sec, num, seed):
     ndis = min(max(4, count), cols * rows - count)
     others = [s for s in FIND_SHAPES if s != target]
     rnd.shuffle(others)
+    if target in ("rhombus", "rectangle"):
+        others.remove("square")     # a square is one of these too, so it can't be a wrong answer
     kinds = [target] * count + [others[i % len(others)] for i in range(ndis)]
     cells = [(i % cols, i // cols) for i in range(cols * rows)]
     rnd.shuffle(cells)
@@ -1114,6 +1139,9 @@ def b_sort_mat(sec, num, seed):
     per_col = max(1, int((colw - 8) // (piece + 6)))
     expect = math.ceil(len(pics) / k) + 1
     glue_h = max(110, math.ceil(expect / per_col) * (piece + 6) + 12)
+    spaces = as_int(sec.get("spaces", 0), "spaces", 0, 5)     # a graph: one picture on top of another
+    if spaces:
+        glue_h = spaces * (piece + 2) + 8
     head_h = 70
     per = int(CW // (piece + 12))
     prow = math.ceil(len(pics) / per)
@@ -1129,6 +1157,9 @@ def b_sort_mat(sec, num, seed):
             c.setStrokeColor(color)
             c.setLineWidth(1.2)
             c.line(cx0, y - head_h, cx0 + colw, y - head_h)
+            for n in range(spaces):
+                rrect(c, cx0 + (colw - piece) / 2, y - head_h - glue_h + 5 + n * (piece + 2), piece, piece, 4,
+                      stroke=LIGHT, lw=1.1)
             key = cat[8:] if cat.startswith("picture:") else cat
             mid = cx0 + colw / 2
             if item_kind(key) in ("pic", "token", "shape", "letter", "num"):
@@ -1295,6 +1326,34 @@ def b_number_line(sec, num, seed):
 
 BUILDERS = {name: globals()["b_" + name] for name in SECTION_TYPES}
 
+# The fields each section type draws, beside "type", "prompt" and "key". Anything else in a lesson would be
+# left off the page without a word, so it is an error.
+SECTION_FIELDS = {
+    "text": "text", "trace_letter": "letter case count", "trace_numeral": "numeral count", "trace_name": "count",
+    "picture_choice_row": "pictures answer", "picture_match": "left right", "count_and_circle": "items",
+    "count_and_write": "items", "ten_frame": "frames", "dot_card_row": "cards", "pattern_strip": "sequence",
+    "shape_find": "target count", "compare_groups": "left right ask", "size_compare": "pictures sizes ask",
+    "sort_mat": "categories pictures spaces", "sequence_cards": "steps", "draw_box": "lines",
+    "letter_find": "target letters", "number_line": "from to blanks",
+}
+PART_FIELDS = {     # what each entry of a list may hold
+    ("count_and_circle", "items"): "picture count choices", ("count_and_write", "items"): "picture count",
+    ("ten_frame", "frames"): "filled size", ("sequence_cards", "steps"): "caption picture",
+    ("compare_groups", "left"): "picture count", ("compare_groups", "right"): "picture count",
+}
+
+
+def check_fields(sec):
+    t = sec["type"]
+    extra = [k for k in sec if k not in SECTION_FIELDS[t].split() + ["type", "prompt", "key"]]
+    for (kind, field), known in PART_FIELDS.items():
+        if kind == t:
+            parts = sec.get(field)
+            for part in parts if isinstance(parts, list) else [parts]:
+                extra += [f"{field}.{k}" for k in part or {} if k not in known.split()]
+    if extra:
+        raise SpecError(f"the page does not draw {', '.join(extra)}")
+
 
 # ----------------------------------------------------------------------------
 # Page assembly
@@ -1398,6 +1457,7 @@ def build_blocks(spec, seed_base):
         if t != "text":
             num += 1
         try:
+            check_fields(sec)
             block = BUILDERS[t](sec, num, f"{seed_base}#{i}")
             if sec.get("key"):      # the lesson says the answer: "draw 3 more" is not the number printed
                 block.answer = str(sec["key"])
@@ -1496,7 +1556,8 @@ def find_lessons(paths):
 
 def extract_spec(path):
     try:
-        lesson = json.load(open(path, encoding="utf-8"))
+        with open(path, encoding="utf-8") as f:
+            lesson = json.load(f)
     except json.JSONDecodeError as e:
         raise SpecError(f"the lesson file is not valid JSON: {e}")
     m = re.match(r"^k2-u(\d\d)-l(\d\d)$", str(lesson.get("id", "")))

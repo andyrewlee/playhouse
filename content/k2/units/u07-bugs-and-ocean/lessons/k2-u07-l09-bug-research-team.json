@@ -50,7 +50,7 @@
         "type": "picture_match",
         "prompt": "Draw a line from each bug to the food it eats.",
         "left": ["caterpillar", "bee", "ant"],
-        "right": ["flower", "bread", "leaf"]
+        "right": ["leaf", "flower", "bread"]
       },
       {"type": "draw_box", "prompt": "We found out in a book. Draw a bug and its food.", "lines": 1},
       {"type": "draw_box", "prompt": "We found out outside. Draw what we saw.", "lines": 1}

@@ -163,7 +163,7 @@ Section types the renderer supports (use only these):
 | `shape_find` | `prompt`, `target` (circle/square/triangle/rectangle/hexagon/oval/rhombus), `count` | a scatter of shapes to color the target |
 | `compare_groups` | `prompt`, `left: {picture, count}`, `right: {picture, count}`, `ask` (more/fewer/same) | two groups to compare |
 | `size_compare` | `prompt`, `pictures[]`, `sizes[]` (0.4-1.0), `ask` (biggest/smallest/longest/shortest/tallest) | same picture at different sizes |
-| `sort_mat` | `prompt`, `categories[]` (labels or pictures), `pictures[]` | cut-and-sort sheet: pictures to cut, mat to glue |
+| `sort_mat` | `prompt`, `categories[]` (labels or pictures), `pictures[]`, `spaces` (for a graph: how many pictures high) | cut-and-sort sheet: pictures to cut, mat to glue |
 | `sequence_cards` | `prompt`, `steps[]` (2-4 short captions, each with a `picture`) | cut-and-order story strip |
 | `draw_box` | `prompt`, `lines` (0-2 handwriting lines under the box) | a drawing box |
 | `letter_find` | `prompt`, `target`, `letters` (string of 12-24 letters) | a grid of letters, circle the target |
