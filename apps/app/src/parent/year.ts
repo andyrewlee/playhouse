@@ -5,6 +5,7 @@
 import {
 	childOf,
 	childTracks,
+	daysOffOf,
 	doneKeys,
 	doneLessons,
 	schoolDayOf,
@@ -52,7 +53,12 @@ export const subjectsApart = (settings: Settings): Child["apart"] => {
 const childFor = ({ settings, attempts, played, log }: Family): Child => ({
 	...childOf(
 		settings.current.level,
-		{ settings: { setup: setupOf(settings) }, attempts, played, log },
+		{
+			settings: { setup: setupOf(settings), daysOff: settings.daysOff },
+			attempts,
+			played,
+			log,
+		},
 		dayOf,
 	),
 	apart: subjectsApart(settings),
@@ -155,6 +161,8 @@ export interface PlannedDay {
 	/** What was marked done or played that day, by lesson or unit check, once each. */
 	readonly done: ReadonlyArray<{ readonly title: string; readonly path: string }>
 	readonly planned: ReadonlyArray<{ readonly title: string; readonly path: string }>
+	/** What the day is taken off for. */
+	readonly off?: string | undefined
 }
 
 const LABELS = ["Mon", "Tue", "Wed", "Thu", "Fri"]
@@ -182,8 +190,20 @@ export function schoolWeek(family: Family, today: string, name = ""): PlannedDay
 			isPast: d.isPast,
 			done: [...seen.values()],
 			planned: d.planned.map(link),
+			off: d.off,
 		}
 	})
+}
+
+/** The days off from `today` on, those for one thing together, the soonest first. */
+export function daysOffAhead(
+	settings: Settings,
+	today: string,
+): ReadonlyArray<{ readonly why: string; readonly days: ReadonlyArray<string> }> {
+	const out = new Map<string, string[]>()
+	for (const [day, why] of Object.entries(daysOffOf(settings)).sort(([a], [b]) => (a < b ? -1 : 1)))
+		if (day >= today) out.set(why, [...(out.get(why) ?? []), day])
+	return [...out].map(([why, days]) => ({ why, days }))
 }
 
 /** "2 hours 55 minutes", "45 minutes". */

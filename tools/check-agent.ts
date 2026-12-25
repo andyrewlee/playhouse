@@ -168,7 +168,7 @@ if (import.meta.main) {
 		)
 		must(hello.result.serverInfo.name === "playhouse", "it opens with an older client's initialize")
 		const { tools } = (await json(await rpc("tools/list", {}))).result
-		must(tools.length === 34, `it sees every tool (${tools.length})`)
+		must(tools.length === 35, `it sees every tool (${tools.length})`)
 		const on = { kid: "Check kid" }
 		must((await tool("list_kids")).text.includes("Check kid"), "list_kids")
 		const today = JSON.parse((await tool("get_plan", on)).text)
@@ -219,9 +219,9 @@ if (import.meta.main) {
 		const svg =
 			'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10"><circle cx="5" cy="5" r="4" fill="brown"/></svg>'
 		must(
-			(await tool("add_picture", { name: "rex", label: "Rex the dog", svg })).text.includes(
-				"my:rex",
-			),
+			(
+				await tool("add_picture", { name: "rex", label: "Rex the dog", svg, replace: true })
+			).text.includes("my:rex"),
 			"add_picture",
 		)
 		must(

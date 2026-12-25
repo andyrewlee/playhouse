@@ -5,7 +5,7 @@
  */
 import type { CourseLesson, CourseLevel } from "./course"
 import { LEVEL_IDS, LEVEL_NAMES } from "./levels"
-import { ticked, type LogEntry } from "./log"
+import { isDay, ticked, type LogEntry } from "./log"
 import type { LevelId } from "./types"
 import {
 	doneKeys,
@@ -13,6 +13,7 @@ import {
 	nextSteps,
 	planDay,
 	tracksOf,
+	weekdayOf,
 	type Block,
 	type DayPlan,
 	type Step,
@@ -144,6 +145,21 @@ export function subjectLevelsOf(level: LevelId, kept: unknown): SubjectLevels {
 	return out
 }
 
+/** Days the family takes off, by date, each with what it is for. Kept in the child's settings. */
+export type DaysOff = Readonly<Record<string, string>>
+
+/** The days off in what is kept of a child's settings, whatever is there. */
+export function daysOffOf(settings: unknown): DaysOff {
+	const kept = (settings as { daysOff?: unknown } | null | undefined)?.daysOff
+	return typeof kept !== "object" || kept === null
+		? {}
+		: Object.fromEntries(
+				Object.entries(kept).filter(
+					(each): each is [string, string] => isDay(each[0]) && typeof each[1] === "string",
+				),
+			)
+}
+
 /** What is kept of a child that the plan needs. Read with `childOf`, which takes anything. */
 export interface Child {
 	/** The outline of each subject's own grade, where it isn't `level`. */
@@ -153,6 +169,8 @@ export interface Child {
 	readonly units: Partial<Record<LevelId, string>>
 	readonly strands?: StrandStarts | undefined
 	readonly log: readonly LogEntry[]
+	/** Days with no school (a trip, a visit), and what each is for. */
+	readonly off?: DaysOff | undefined
 	/** Lessons with something played or answered before a day, outside the Review game. */
 	readonly touchedBefore: (day: string) => ReadonlySet<string>
 }
@@ -245,6 +263,8 @@ export function schoolDayOf(level: CourseLevel, child: Child, today: string): Sc
 	})
 	// As if today's list were done: what the next day brings.
 	const ahead = [...log, ...doing(plan)]
+	let tomorrow = nextSchoolDay(today)
+	while (child.off?.[tomorrow] !== undefined) tomorrow = nextSchoolDay(tomorrow)
 	const next = planDay({
 		level: level.id,
 		english: child.apart?.english?.id,
@@ -253,7 +273,7 @@ export function schoolDayOf(level: CourseLevel, child: Child, today: string): Sc
 		log: ahead,
 		touched,
 		starts,
-		today: nextSchoolDay(today),
+		today: tomorrow,
 	})
 	const done = doneKeys(tracks, ahead, touched)
 	return {
@@ -273,6 +293,21 @@ export interface SchoolWeekDay {
 	readonly done: readonly Step[]
 	/** Steps still to do, from today on. */
 	readonly planned: readonly Step[]
+	/** What the day is taken off for: nothing is planned on it, and the lessons wait. */
+	readonly off?: string | undefined
+}
+
+/**
+ * The child as they will be on `day` if every school day from `today` until then goes as planned: what a
+ * plan for next week starts from. Days off and weekends bring nothing.
+ */
+export function childBy(level: CourseLevel, child: Child, today: string, day: string): Child {
+	let then = child
+	const first = weekdayOf(today) > 4 ? nextSchoolDay(today) : today
+	for (let at = first; at < day; at = nextSchoolDay(at))
+		if (child.off?.[at] === undefined)
+			then = { ...then, log: [...then.log, ...doing(schoolDayOf(level, then, at).plan)] }
+	return then
 }
 
 /** Monday to Friday of this week (next week on a weekend): what was ticked, and what is planned. */
@@ -290,7 +325,9 @@ export function schoolWeekOf(level: CourseLevel, child: Child, today: string): S
 		const day = d.toISOString().slice(0, 10)
 		const isPast = day < today
 		const done = log.flatMap((e) => (e.day === day ? (steps.get(e.key) ?? []) : []))
-		if (isPast) return { day, isToday: false, isPast, done, planned: [] }
+		const off = child.off?.[day]
+		if (isPast || off !== undefined)
+			return { day, isToday: day === today, isPast, done, planned: [], off }
 		const plan = planDay({
 			level: level.id,
 			english: child.apart?.english?.id,
@@ -332,6 +369,7 @@ export function childOf(
 		units: object(setup?.starts) as Child["units"],
 		strands: setup?.strands ? (object(setup.strands) as StrandStarts) : undefined,
 		log: state.log ?? [],
+		off: daysOffOf(state.settings),
 		touchedBefore: (day) => {
 			const out = new Set<string>()
 			for (const [id, p] of Object.entries(object(state.played)))

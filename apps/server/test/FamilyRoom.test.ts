@@ -334,6 +334,57 @@ describe("an agent", () => {
 		expect(after.mark).not.toBe(before.mark)
 	})
 
+	test("one request saved as several changes: each says why, and undo says what came before", async () => {
+		const { json, tool } = await withAgent()
+		const { id } = (await json("/api/kids", "POST", mia)).kids[0]
+		await tool("edit_lesson", { id: LESSON.id, title: "Dino Rhymes", note: "loves dinosaurs" })
+		await tool("edit_lesson", { id: LESSON.id, durationMin: 10, note: "too long for her" })
+		const changes = await json(`/api/kids/${id}/changes`)
+		expect(changes.map((each: { summary: string }) => each.summary)).toEqual([
+			"Changed how long it takes: too long for her",
+			"Changed the title: loves dinosaurs",
+		])
+		const undone = (await tool("undo")).text
+		expect(undone).toContain("too long for her")
+		expect(undone).toContain("The change before it, by Claude")
+		expect(undone).toContain("loves dinosaurs")
+		expect((await tool("undo")).text).toContain("Nothing else is left to undo")
+		expect((await json(`/api/kids/${id}/version`)).edits.lessons).toEqual({})
+	})
+
+	test("sees the family's own titles in the plan, and takes days off for one kid", async () => {
+		const { json, ask, tool } = await withAgent()
+		await json("/api/kids", "POST", mia)
+		const [first, second] = (await json("/api/kids", "POST", leo)).kids
+		const plan = async (kid: string) =>
+			JSON.parse((await tool("get_plan", { kid, day: "2026-12-14" })).text)
+		const { lesson } = (await plan("Mia")).today.find((b: { lesson?: string }) => b.lesson)
+		await tool("edit_lesson", { kid: "Mia", id: lesson, title: "Dino Day" })
+		const after = await plan("Mia")
+		const named = (b: { lesson?: string }) => b.lesson === lesson
+		expect(after.today.find(named).what).toContain("Dino Day")
+		expect(after.week[0].planned.find(named).what).toContain("Dino Day")
+		await ask(`/api/kids/${first.id}/state/settings`, "PUT", { value: { rate: 0.7 } })
+		const away = await tool("set_days_off", {
+			kid: "Mia",
+			days: ["2026-12-15", "2026-12-16"],
+			why: "Trip to the lake",
+		})
+		expect(away.failed).toBe(false)
+		expect((await plan("Mia")).week.map((d: { off?: string }) => d.off ?? "")).toEqual([
+			"",
+			"Trip to the lake",
+			"Trip to the lake",
+			"",
+			"",
+		])
+		expect((await json(`/api/kids/${first.id}/state`)).settings).toEqual({
+			rate: 0.7,
+			daysOff: { "2026-12-15": "Trip to the lake", "2026-12-16": "Trip to the lake" },
+		})
+		expect((await json(`/api/kids/${second.id}/state`)).settings).toBeUndefined()
+	})
+
 	test("reads every kind of thing, for a family with two kids too", async () => {
 		const { json, tool } = await withAgent()
 		await json("/api/kids", "POST", mia)
@@ -388,6 +439,9 @@ describe("an agent", () => {
 		)
 		expect((await add({ svg: bomb.replace("<path", '<path id="a0"') })).text).toContain("too much")
 		expect((await add({ svg })).failed).toBe(false)
+		// another of that name takes the first away for good, so it has to be meant
+		expect((await add({ svg, label: "Cat" })).text).toContain("already has a picture")
+		expect((await add({ svg, replace: true })).failed).toBe(false)
 		const served = await ask("/api/pictures/rex")
 		expect(await served.text()).toBe(svg)
 		expect(served.headers.get("content-type")).toContain("image/svg+xml")
@@ -469,10 +523,12 @@ describe("an agent", () => {
 		await ask(`/api/kids/${id}/state/attempts`, "PUT", {
 			value: [row("a1", {}), row("a2", { hint_level: 1, asked: "Find the cat.", chose: ["dog"] })],
 		})
-		const { missedLately } = JSON.parse((await tool("get_progress")).text)
+		const { missedLately, lessons } = JSON.parse((await tool("get_progress")).text)
+		expect(lessons[0]).toMatchObject({ title: LESSON.title, standards: LESSON.standards })
 		expect(missedLately).toEqual([
 			{
 				lesson: LESSON.id,
+				title: LESSON.title,
 				asked: "Find the cat.",
 				choseFirst: ["dog"],
 				gotThere: "yes",
@@ -489,6 +545,7 @@ describe("an agent", () => {
 			["update_kid", { notes: "No" }],
 			["add_picture", { name: "x", label: "x", svg: "<svg></svg>" }],
 			["remove_picture", { name: "x" }],
+			["set_days_off", { days: ["2026-12-21"] }],
 			["undo", {}],
 			["revert", { id: LESSON.id }],
 		] as const)

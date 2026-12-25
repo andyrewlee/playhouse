@@ -20,6 +20,8 @@ export interface Settings {
 	weeklyGoal: number
 	/** Weeks marked as a holiday, by their Monday (YYYY-MM-DD): they don't count toward the goal. */
 	holidayWeeks: string[]
+	/** Days with no school and what each is for, by date: nothing is planned on them. An agent sets them. */
+	daysOff: Record<string, string>
 	/** The grown-up's quick look back after a lesson (engine/selfcheck.ts). */
 	selfCheck: boolean
 	/** Training-wheel colours for new letter groups (sh, ch, th) on reading screens, fading as they become secure. */
@@ -42,6 +44,7 @@ export const DEFAULT_SETTINGS: Settings = {
 	questions: true,
 	weeklyGoal: 4,
 	holidayWeeks: [],
+	daysOff: {},
 	selfCheck: true,
 	letterCues: true,
 	voiceMeter: false,

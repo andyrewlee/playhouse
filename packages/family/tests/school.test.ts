@@ -2,7 +2,7 @@
 import { describe, expect, test } from "bun:test"
 import built from "@playhouse/content/course.json"
 import type { Course } from "@playhouse/curriculum"
-import { markFor, planFor, recordsFor, type SchoolKid } from "../src/school"
+import { daysOffFor, markFor, planFor, recordsFor, type SchoolKid } from "../src/school"
 
 const course = built as unknown as Course
 const now = new Date("2026-09-08T14:00:00Z")
@@ -14,7 +14,11 @@ const kid = (state: Record<string, unknown> = {}): SchoolKid => ({
 })
 interface Plan {
 	readonly today: ReadonlyArray<{ key: string; what: string; minutes: number; done: boolean }>
-	readonly week: ReadonlyArray<{ day: string; done: string[]; planned: string[] }>
+	readonly week: ReadonlyArray<{
+		day: string
+		off?: string
+		planned: { what: string; subject: string; lesson?: string }[]
+	}>
 	readonly year: ReadonlyArray<{ subject: string; week: number; stepsDone: number }>
 }
 const plan = (k: SchoolKid, day?: string) => planFor(course, k, app, now, day) as Plan
@@ -70,6 +74,45 @@ describe("a kid's school day for an agent", () => {
 		expect(said("America/New_York")).toBe("2026-09-08")
 		expect(said()).toBe("2026-09-09")
 		expect(said("Not/AZone")).toBe("2026-09-09")
+	})
+
+	test("a trip next week: its days are free, and its lessons move to the days left", () => {
+		// 2026-09-08 is a Tuesday; the trip is Wednesday to Sunday of the week after
+		const lessons = (k: SchoolKid, day: string) =>
+			plan(k, day).week.map((d) => d.planned.flatMap((s) => s.lesson ?? []))
+		const usual = lessons(kid(), "2026-09-14")
+		// next week goes on from where this one ends, not from today
+		const thisWeek = lessons(kid(), "2026-09-08").flat()
+		expect(usual.flat().length).toBeGreaterThan(5)
+		expect(usual[0]).not.toEqual(lessons(kid(), "2026-09-08")[1])
+		expect(new Set(thisWeek).size).toBeGreaterThan(3)
+		const days = ["2026-09-16", "2026-09-17", "2026-09-18", "2026-09-19", "2026-09-20"]
+		const { daysOff, said } = daysOffFor(kid(), now, { days, why: "Trip to the lake" })
+		expect(said).toContain("2026-09-16, 2026-09-17, 2026-09-18.")
+		const away = kid({ settings: { daysOff } })
+		expect(lessons(away, "2026-09-14")).toEqual([usual[0]!, usual[1]!, [], [], []])
+		expect(plan(away, "2026-09-14").week.map((d) => d.off)).toEqual([
+			undefined,
+			undefined,
+			...Array(3).fill("Trip to the lake"),
+		])
+		// the lessons that would have been taught that Wednesday come first on the Monday after
+		const math = (k: SchoolKid, day: string) =>
+			plan(k, day).today.find((b) => b.key.startsWith("g3-m"))?.key
+		expect(math(away, "2026-09-21")).toBe(math(kid(), "2026-09-16"))
+		// the year counts only what is really done
+		expect(plan(away, "2026-09-21").year.every((y) => y.stepsDone === 0)).toBe(true)
+		const back = daysOffFor(away, now, { days: days.slice(0, 1), remove: true })
+		expect(Object.keys(back.daysOff)).toEqual(["2026-09-17", "2026-09-18"])
+	})
+
+	test("days off that make no sense are refused in words", () => {
+		const off = (given: Parameters<typeof daysOffFor>[2]) => () => daysOffFor(kid(), now, given)
+		expect(off({ days: ["next week"] })).toThrow("isn't a date")
+		expect(off({ days: ["2026-09-12"] })).toThrow("weekend")
+		expect(off({ days: ["2026-09-14"], remove: true })).toThrow("None of those days")
+		expect(off({ days: ["2026-09-14"], why: "x".repeat(61) })).toThrow("60 letters")
+		expect(() => plan(kid(), "2028-01-03")).toThrow("days ahead")
 	})
 
 	test("what doesn't make sense is refused in words", () => {

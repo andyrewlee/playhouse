@@ -15,7 +15,7 @@ import {
 	type SubjectApart,
 	type Together,
 } from "@playhouse/curriculum"
-import type { Marked } from "./school"
+import type { DaysAsked, Marked } from "./school"
 import { materialKinds, NotSaved, type FamilySession } from "./session"
 
 export const SERVER_NAME = "playhouse"
@@ -29,7 +29,9 @@ Each kid has their own version. Your changes go only into that kid's version, ne
 Start with list_kids: it says who the kids are, their level and what they like. With more than one kid, pass kid on every call.
 get_progress says what a kid has tried and found hard, with the questions they missed and what they chose. Use it before making something easier or harder.
 
-get_plan is the day's list and the year; mark_done ticks things off; get_records is the school record. For "what do we do today", "are we on track" or "what do I need for my state", start there.
+get_plan is the day's list, the week and the year; mark_done ticks things off; get_records is the school record. For "what do we do today", "are we on track" or "what do I need for my state", start there.
+"This week's math" is what get_plan's week says is planned for math: change each of those lessons, for each has its own id. When none is left this week, say so and look at next week: get_plan with its Monday.
+For a trip, visitors or a rest, set_days_off, then read get_plan with the Monday of that week: the lessons move to the days that are left. Offer to theme those lessons around where they go. When they are back, mark_done can keep what they saw and learned.
 When a parent asks how to teach something, read the lesson (its grown-up's guide), the unit's "Learn it yourself first" guide and get_teaching_guide, and answer from them.
 
 What can change for a kid:
@@ -54,7 +56,8 @@ How to work:
 - To practice words, kind "crossword" lays out a puzzle from words and clues; get_unit gives the unit's words with their meanings. The unit's page also has a ready one (Grade 2 and up).
 - For other practice, give a lesson two or three worksheets that ask the same skill in different ways, not one long one. Use kind "questions" for your own questions and give each its answer: its answers print on a page at the end, apart from the child's pages. Ask for a story or a sentence with a "write" item, and never send the child to the back of the page. Work every answer out again before you save.
 - If the parent gives you a text or notes to work from, ask only what that text says.
-- After a change, tell the parent what changed and give them the link. Use undo or revert if they don't like it.`
+- Give each change a note that says why: the parent reads it in their list of changes.
+- After a change, tell the parent what changed and give them the link. If they don't like it: undo takes back one saved change at a time, so one request may need several, and its answer says what came before; revert puts a lesson, or one part of it, back as the course has it.`
 
 const text = Schema.String
 /** A refused or failed call: the tool result is marked as an error, and nothing was saved. */
@@ -423,7 +426,8 @@ const Revert = Tool.make("revert", {
 }).annotate(Tool.Destructive, false)
 
 const Undo = Tool.make("undo", {
-	description: "Undo the last saved change.",
+	description:
+		"Undo the kid's last saved change, whoever made it. It takes back one change at a time: when one request was saved as several, call it once for each. The answer says which change came before. It doesn't reach update_kid, set_days_off, mark_done or pictures.",
 	parameters: Schema.Struct({ kid }),
 	success: text,
 	failure: Problem,
@@ -456,7 +460,7 @@ const UpdateKid = Tool.make("update_kid", {
 
 const GetProgress = Tool.make("get_progress", {
 	description:
-		"What a kid has tried lately, lesson by lesson: how many answers were right on the first try, when, and the latest questions they missed with what they chose. Read it before making something easier or harder.",
+		"What a kid has tried lately and struggled with, lesson by lesson: how many answers were right on the first try, when, and the latest questions they missed with what they chose. Read it before making something easier or harder.",
 	parameters: Schema.Struct({ kid }),
 	success: text,
 	failure: Problem,
@@ -467,11 +471,33 @@ const dayParam = (what: string) =>
 
 const GetPlan = Tool.make("get_plan", {
 	description:
-		"What a kid does today, in order, with what is done; the week; how far each subject's year has got; what the parent should read tonight; and this week's art, music and moving ideas with books for the level. The plan works itself out from what was marked done, so nothing is ever late.",
-	parameters: Schema.Struct({ kid, day: dayParam("The day to plan, today unless given") }),
+		"What a kid does today, in order, with what is done; the week, day by day, with the lessons planned and the days off; how far each subject's year has got; what the parent should read tonight; and this week's art, music and moving ideas with books for the level. The plan works itself out from what was marked done, so nothing is ever late.",
+	parameters: Schema.Struct({
+		kid,
+		day: dayParam("The day to plan, today unless given. For next week, give its Monday"),
+	}),
 	success: text,
 	failure: Problem,
 }).annotate(Tool.Readonly, true)
+
+const SetDaysOff = Tool.make("set_days_off", {
+	description:
+		"Take days off school in the plan, for a trip, visitors, a holiday or a rest: nothing is planned on them, and the lessons wait for the next school day. The parent sees them on Today. Give every day, with what they are for in a few words. remove: true makes them school days again. To plan a week around a trip, use this first, then get_plan for that Monday.",
+	parameters: Schema.Struct({
+		kid,
+		days: Schema.Array(Schema.String).annotate({
+			description: "The days, each as YYYY-MM-DD. Weekends need none.",
+		}),
+		why: opt(
+			Schema.String.annotate({ description: 'What they are for, such as "Trip to the lake".' }),
+		),
+		remove: opt(Schema.Boolean),
+	}),
+	success: text,
+	failure: Problem,
+})
+	.annotate(Tool.Destructive, false)
+	.annotate(Tool.Idempotent, true)
 
 const MarkDone = Tool.make("mark_done", {
 	description:
@@ -515,7 +541,7 @@ const GetTeachingGuide = Tool.make("get_teaching_guide", {
 
 const AddPicture = Tool.make("add_picture", {
 	description:
-		'Keep one of the family\'s own pictures, to use as "my:<name>" wherever a picture key goes in screens, moving games and "questions" worksheets (which print SVG, PNG and JPEG, not WebP). Give an SVG as text, or a PNG, JPEG or WebP as base64. At most 256 KB. A drawing, a pet or a thing: never a photo of a child. The same name again replaces it, and the old one is gone for good.',
+		'Keep one of the family\'s own pictures, to use as "my:<name>" wherever a picture key goes in screens, moving games and "questions" worksheets (which print SVG, PNG and JPEG, not WebP). Give an SVG as text, or a PNG, JPEG or WebP as base64. At most 256 KB. A drawing, a pet or a thing: never a photo of a child. A name already used is refused, unless replace is true: then the old picture is gone for good, in the lessons of every kid.',
 	parameters: Schema.Struct({
 		name: Schema.String.annotate({
 			description: 'Lowercase letters, numbers and dashes, such as "rex" or "our-cat".',
@@ -526,6 +552,11 @@ const AddPicture = Tool.make("add_picture", {
 		svg: opt(Schema.String.annotate({ description: "The whole <svg> element, with a viewBox." })),
 		base64: opt(Schema.String),
 		type: opt(Schema.Literals(["image/png", "image/jpeg", "image/webp"])),
+		replace: opt(
+			Schema.Boolean.annotate({
+				description: "True only when the parent wants the picture of that name replaced.",
+			}),
+		),
 	}),
 	success: text,
 	failure: Problem,
@@ -545,6 +576,7 @@ export const FamilyToolkit = Toolkit.make(
 	ListKids,
 	UpdateKid,
 	GetPlan,
+	SetDaysOff,
 	MarkDone,
 	GetRecords,
 	GetTeachingGuide,
@@ -619,12 +651,13 @@ export interface FamilyDesk {
 	readonly coursePages: (lesson: string) => Promise<unknown>
 	/** A level's own books, ideas and word work, before the family's changes. */
 	readonly together: (level: string) => Promise<Together | undefined>
-	readonly progress: (kid: string | undefined) => object
+	readonly progress: (kid: string | undefined) => Promise<object>
 	readonly plan: (kid: string | undefined, day: string | undefined) => Promise<object>
 	readonly records: (
 		kid: string | undefined,
 		range: { readonly from?: string | undefined; readonly to?: string | undefined },
 	) => Promise<object>
+	readonly setDaysOff: (kid: string | undefined, asked: DaysAsked) => string
 	readonly markDone: (kid: string | undefined, given: Marked) => Promise<string>
 	readonly addPicture: (picture: {
 		readonly name: string
@@ -632,6 +665,7 @@ export interface FamilyDesk {
 		readonly svg?: string | undefined
 		readonly base64?: string | undefined
 		readonly type?: string | undefined
+		readonly replace?: boolean | undefined
 	}) => string
 	readonly removePicture: (name: string) => string
 	/** A session on a kid's version, with the levels these ids are in loaded in full. */
@@ -674,6 +708,7 @@ export function familyHandlers(open: OpenDesk) {
 		list_kids: () => at((desk) => desk.kids()),
 		update_kid: ({ kid, ...change }) => at((desk) => desk.updateKid(kid, change)),
 		get_plan: ({ kid, day }) => at((desk) => desk.plan(kid, day)),
+		set_days_off: ({ kid, ...asked }) => at((desk) => desk.setDaysOff(kid, asked)),
 		mark_done: ({ kid, ...given }) => at((desk) => desk.markDone(kid, given)),
 		get_records: ({ kid, ...range }) => at((desk) => desk.records(kid, range)),
 		get_teaching_guide: ({ chapter }) =>

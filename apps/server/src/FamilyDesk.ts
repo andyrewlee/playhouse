@@ -1,4 +1,9 @@
-import { applyFamilyToTogether, SUBJECT_LEVELS, subjectLevelsOf } from "@playhouse/curriculum"
+import {
+	applyFamily,
+	applyFamilyToTogether,
+	SUBJECT_LEVELS,
+	subjectLevelsOf,
+} from "@playhouse/curriculum"
 import { LEVEL_NAMES, LEVELS } from "@playhouse/family/api"
 import type { Family, Level } from "@playhouse/family/api"
 import {
@@ -8,6 +13,7 @@ import {
 	PICTURE_PREFIX,
 } from "@playhouse/family/session"
 import {
+	daysOffFor,
 	markFor,
 	planFor,
 	weeklyLevelsOf,
@@ -92,10 +98,13 @@ export const openDesk = (parts: DeskParts, caller: Caller): FamilyDesk => {
 		const { id, name, level } = store.kidOf(asked)
 		return { id, name, level, state: store.state(id), zone: store.zone() }
 	}
+	/** The course's outline with a kid's own titles: what the parent sees it called. */
+	const outlineFor = async (kid: string) =>
+		applyFamily(await parts.courses.withLevelsOf([]), store.edits(kid))
 	return {
 		plan: async (asked, day) => {
-			const course = await parts.courses.withLevelsOf([])
 			const kid = schoolKid(asked)
+			const course = await outlineFor(kid.id)
 			const ofLevel = async (level: Level) => {
 				const own = await parts.courses.together(level)
 				return own && applyFamilyToTogether(own, level, store.edits(kid.id))
@@ -113,15 +122,25 @@ export const openDesk = (parts: DeskParts, caller: Caller): FamilyDesk => {
 			return planFor(course, kid, caller.appUrl, parts.now(), day, together)
 		},
 		records: async (asked, range) => {
-			const course = await parts.courses.withLevelsOf([])
-			return recordsFor(course, schoolKid(asked), caller.appUrl, parts.now(), range)
+			const kid = schoolKid(asked)
+			return recordsFor(await outlineFor(kid.id), kid, caller.appUrl, parts.now(), range)
 		},
 		markDone: async (asked, given) => {
 			mustWrite()
-			const course = await parts.courses.withLevelsOf([])
+			const course = await outlineFor(store.kidOf(asked).id)
+			// read after the course, so nothing comes between reading the log and saving it
 			const kid = schoolKid(asked)
 			const { log, said } = markFor(course, kid, parts.now(), given)
 			store.putState(kid.id, "log", log)
+			return said
+		},
+		setDaysOff: (asked, given) => {
+			mustWrite()
+			checkedPrivate([given.why ?? ""])
+			const kid = schoolKid(asked)
+			const { daysOff, said } = daysOffFor(kid, parts.now(), given)
+			// with the kid's other settings, where the app reads and changes them too
+			store.putState(kid.id, "settings", { ...(kid.state["settings"] as object), daysOff })
 			return said
 		},
 		together: (level) => parts.courses.together(levelOf(level)),
@@ -187,14 +206,22 @@ export const openDesk = (parts: DeskParts, caller: Caller): FamilyDesk => {
 				return `Saved for ${kid.name}. Before, to put back if the parent wants it:\n- ${was.join("\n- ")}`
 			return `Saved for ${kid.name}.`
 		},
-		progress: (asked) => {
+		progress: async (asked) => {
 			const kid = store.kidOf(asked)
+			const course = await outlineFor(kid.id)
+			const known = new Map(
+				course.levels.flatMap((level) =>
+					level.units.flatMap((unit) => unit.lessons.map((lesson) => [lesson.id, lesson] as const)),
+				),
+			)
 			const lessons = store.progress(kid.id)
 			const missed = store.missed(kid.id)
 			return {
 				kid: kid.name,
 				lessons: lessons.map((row) => ({
 					lesson: row.skill,
+					title: known.get(row.skill)?.title,
+					standards: known.get(row.skill)?.standards,
 					answers: row.answers,
 					rightFirstTry: row.right,
 					neededHints: row.helped,
@@ -205,6 +232,7 @@ export const openDesk = (parts: DeskParts, caller: Caller): FamilyDesk => {
 					: {
 							missedLately: missed.map(({ chose, ...row }) => ({
 								...row,
+								title: known.get(row.lesson)?.title,
 								choseFirst: JSON.parse(chose) as unknown,
 							})),
 						}),
@@ -216,6 +244,11 @@ export const openDesk = (parts: DeskParts, caller: Caller): FamilyDesk => {
 		addPicture: (given) => {
 			mustWrite()
 			const { name, picture } = readPicture(given)
+			const had = store.pictures().find((each) => each.name === name)
+			if (had !== undefined && given.replace !== true)
+				throw new NotSaved(
+					`Not saved: the family already has a picture "${name}" (${had.label}). Choose another name, or pass replace: true if the parent wants the old one gone for good.`,
+				)
 			store.putPicture(name, picture)
 			return `Saved. Use it in a screen, a moving game or a questions page as "${PICTURE_PREFIX}${name}".`
 		},

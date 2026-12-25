@@ -14,6 +14,7 @@
  */
 import * as stylex from "@stylexjs/stylex"
 import {
+	daysOffOf,
 	isElementary,
 	LEVEL_NAMES,
 	minutesOf,
@@ -58,6 +59,7 @@ import {
 	duration,
 	markedLessons,
 	yearLessons,
+	daysOffAhead,
 	hasScreens,
 	schoolDay,
 	schoolWeek,
@@ -81,6 +83,7 @@ export const TodayPageMessage = UiSchema.TaggedEnum({
 	ClickedAge: { age: Schema.Finite },
 	ClickedSkipSetup: {},
 	ClickedHoliday: { monday: Schema.String },
+	ClickedSchoolOn: { days: Schema.Array(Schema.String) },
 	ClickedPage: { path: Schema.String },
 	ToggledDone: { key: Schema.String, minutes: Schema.Finite },
 })
@@ -240,6 +243,15 @@ const lessonHref = (id: string) => `#/${lessonPath(id)}`
 const page = (path: string) => TodayPageMessage.ClickedPage({ path })
 
 /** A soft button that opens another page of the app. */
+/** "Mon, Dec 28" */
+const shortDay = (day: string): string =>
+	new Date(`${day}T12:00:00Z`).toLocaleDateString("en-US", {
+		weekday: "short",
+		month: "short",
+		day: "numeric",
+		timeZone: "UTC",
+	})
+
 const pageButton = (h: H, text: string, path: string, options: ButtonOptions = {}) =>
 	Button(h, { tone: "primary", emphasis: "soft", ...options })
 		.on("click", page(path))
@@ -281,6 +293,13 @@ export const TodayPageNoDeps = Html.component({
 					holidayWeeks: toggleHoliday(settings.holidayWeeks ?? [], monday),
 				}),
 			)
+		},
+		ClickedSchoolOn: ($, { days }) => {
+			const settings = $.reads.settings
+			const daysOff = Object.fromEntries(
+				Object.entries(settings.daysOff ?? {}).filter(([day]) => !days.includes(day)),
+			)
+			return $.run(Settings.set({ ...settings, daysOff }))
 		},
 		ClickedPage: ($, { path }) => $.emit(TodayPageEvents.RequestedPage({ path })),
 		ToggledDone: ($, { key, minutes }) =>
@@ -348,6 +367,7 @@ export const TodayPageNoDeps = Html.component({
 							? "done"
 							: "not due",
 				new Set(Object.keys(played).filter((id) => played[id]?.last === today)),
+				daysOffOf(settings)[today],
 			),
 			sx(h.p, undefined, ps.small, ps.muted).children(
 				'Tears, a sick day or "I\'m not doing it"? ',
@@ -421,11 +441,26 @@ export const TodayPageNoDeps = Html.component({
 								),
 								d.done.length + d.planned.length === 0
 									? sx(h.span, undefined, ps.small, ps.muted).children(
-											d.isPast ? "Rest day" : "Practice and catch up",
+											d.off !== undefined
+												? `Day off: ${d.off}`
+												: d.isPast
+													? "Rest day"
+													: "Practice and catch up",
 										)
 									: null,
 							),
 					),
+				),
+				daysOffAhead(settings, today).map(({ why, days }) =>
+					sx(h.p, "days-off", ps.small)
+						.key(`off ${why}`)
+						.children(
+							`${why}: no school on ${days.map(shortDay).join("; ")}. The lessons wait. `,
+							Button(h, { size: "sm", emphasis: "ghost" })
+								.attr("aria-label", `Have school after all: ${why}`)
+								.on("click", TodayPageMessage.ClickedSchoolOn({ days }))
+								.children("Have school after all"),
+						),
 				),
 			),
 
@@ -587,6 +622,7 @@ function DayList(
 	name: string,
 	review: ReviewNow,
 	playedIds: ReadonlySet<string>,
+	off: string | undefined,
 ) {
 	const { blocks } = day.plan
 	const done = blocks.filter((b) => b.done).length
@@ -597,12 +633,22 @@ function DayList(
 			sx(h.div, undefined, styles.listHead).children(
 				sx(h.h2, undefined, styles.title)
 					.id("today-list")
-					.children(day.plan.weekend ? "It's the weekend" : "Today's school day"),
+					.children(
+						off !== undefined
+							? "A day off"
+							: day.plan.weekend
+								? "It's the weekend"
+								: "Today's school day",
+					),
 				sx(h.p, undefined, styles.meta).children(
 					Icon(h, "clock", { size: 18 }),
 					`About ${duration(day.plan.minutes)}. ${done} of ${blocks.length} done.`,
 				),
 			),
+			off !== undefined &&
+				sx(h.p, undefined, ps.muted).children(
+					`${off}. Nothing is due today: this list waits for the next school day.`,
+				),
 			day.plan.weekend
 				? sx(h.p, undefined, ps.muted).children("Rest, or get ahead: this is Monday's list.")
 				: null,

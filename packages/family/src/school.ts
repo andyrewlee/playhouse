@@ -4,8 +4,10 @@
  * over the course's outline and what is kept of a kid.
  */
 import {
+	childBy,
 	childOf,
 	cleanLog,
+	daysOffOf,
 	doneKeys,
 	entryName,
 	hoursOf,
@@ -23,6 +25,7 @@ import {
 	SUBJECT_IDS,
 	SUBJECT_NAMES,
 	ticked,
+	weekdayOf,
 	weekReached,
 	wordDay,
 	wordKey,
@@ -35,6 +38,7 @@ import {
 	type Book,
 	type Child,
 	type Course,
+	type DaysOff,
 	type CourseLevel,
 	type LevelId,
 	type LogEntry,
@@ -125,8 +129,25 @@ export function planFor(
 	together?: Together,
 ): object {
 	const today = askedDay(day, now, kid.zone)
-	const { level, units, child, nameOf } = read(course, kid)
+	const real = dayIn(now, kid.zone)
+	if (today > dayAfter(real, MOST_AHEAD))
+		throw new NotSaved(`The plan looks ${MOST_AHEAD} days ahead. Ask for a nearer day.`)
+	const { level, units, child: asIs, nameOf } = read(course, kid)
+	// a day to come starts from where the days before it will have got to
+	const child = childBy(level, asIs, real, today)
 	const school = schoolDayOf(level, child, today)
+	const monday = dayAfter(today, -weekdayOf(today))
+	const weekFrom = today <= real || weekdayOf(today) > 4 ? today : later(monday, real)
+	const off = child.off?.[today]
+	const notes = [
+		...(school.plan.weekend ? ["It's the weekend: this is Monday's list."] : []),
+		...(off === undefined
+			? []
+			: [`Taken off for: ${off}. Nothing is due: this list waits for the next school day.`]),
+		...(today > real
+			? ["This is a day to come: it assumes the days before it go as planned."]
+			: []),
+	]
 	const step = (s: Step) => ({
 		key: s.key,
 		what: nameOf(s),
@@ -141,18 +162,20 @@ export function planFor(
 		done: b.done,
 	})
 	const done = doneKeys(school.tracks, ticked(child.log), child.touchedBefore(today))
+	const really = doneKeys(school.tracks, ticked(asIs.log), asIs.touchedBefore(today))
 	const weekly = weeklyLevelsOf(kid)
 	return {
 		kid: kid.name,
 		level: level.name,
 		day: today,
-		...(school.plan.weekend ? { note: "It's the weekend: this is Monday's list." } : {}),
+		...(notes.length > 0 ? { note: notes.join(" ") } : {}),
 		today: school.plan.blocks.map(line),
 		minutes: school.plan.minutes,
-		week: schoolWeekOf(level, child, today).map((d) => ({
+		week: schoolWeekOf(level, childBy(level, asIs, real, weekFrom), weekFrom).map((d) => ({
 			day: d.day,
-			done: d.done.map(nameOf),
-			planned: d.planned.map(nameOf),
+			...(d.off === undefined ? {} : { off: d.off }),
+			done: d.done.map(step),
+			planned: d.planned.map(step),
 		})),
 		ifThereIsTime: school.more.map(step),
 		parentReadsTonight: school.tonight.map((id) => ({
@@ -162,9 +185,9 @@ export function planFor(
 		})),
 		year: school.tracks.map((t) => ({
 			subject: t.name,
-			week: weekReached(t, done),
+			week: weekReached(t, really),
 			of: YEAR_WEEKS,
-			stepsDone: t.steps.filter((s) => done.has(s.key)).length,
+			stepsDone: t.steps.filter((s) => really.has(s.key)).length,
 			steps: t.steps.length,
 		})),
 		...(together
@@ -175,6 +198,56 @@ export function planFor(
 				})
 			: {}),
 		link: `${appUrl}/#/today`,
+	}
+}
+
+/** How far ahead a plan is worked out: past that, too much will have changed. */
+const MOST_AHEAD = 120
+const dayAfter = (day: string, days: number): string =>
+	new Date(Date.parse(`${day}T12:00:00Z`) + days * 86_400_000).toISOString().slice(0, 10)
+const later = (a: string, b: string): string => (a > b ? a : b)
+
+export interface DaysAsked {
+	readonly days: ReadonlyArray<string>
+	readonly why?: string | undefined
+	readonly remove?: boolean | undefined
+}
+
+/** The most days off kept for one kid. */
+const MOST_OFF = 200
+
+/** A kid's days off with these added or taken away, and what to tell the parent. */
+export function daysOffFor(
+	kid: SchoolKid,
+	now: Date,
+	{ days, why, remove }: DaysAsked,
+): { readonly daysOff: DaysOff; readonly said: string } {
+	const asked = [...new Set(days.map((day) => askedDay(day, now, kid.zone)))].sort()
+	const weekdays = asked.filter((day) => weekdayOf(day) < 5)
+	if (weekdays.length === 0)
+		throw new NotSaved(
+			asked.length === 0
+				? "Give at least one day."
+				: "Those are weekend days: nothing is planned on them.",
+		)
+	const before = daysOffOf(kid.state["settings"])
+	const list = weekdays.join(", ")
+	if (remove) {
+		const gone = weekdays.filter((day) => before[day] !== undefined)
+		if (gone.length === 0) throw new NotSaved(`None of those days are off for ${kid.name}.`)
+		return {
+			daysOff: Object.fromEntries(Object.entries(before).filter(([day]) => !gone.includes(day))),
+			said: `School is on again for ${kid.name}: ${gone.join(", ")}.`,
+		}
+	}
+	const reason = why?.trim() || "a day off"
+	if (reason.length > 60) throw new NotSaved("Say what the days are for in 60 letters or fewer.")
+	const daysOff = { ...before, ...Object.fromEntries(weekdays.map((day) => [day, reason])) }
+	if (Object.keys(daysOff).length > MOST_OFF)
+		throw new NotSaved(`Keep days off to ${MOST_OFF}. Take away some that are past.`)
+	return {
+		daysOff,
+		said: `Off for ${kid.name} (${reason}): ${list}. The lessons planned then wait for the next school day. The parent sees it on Today and can take it back there, or you can with remove: true (undo doesn't reach it).`,
 	}
 }
 

@@ -183,6 +183,10 @@ const decodeGame = Schema.decodeUnknownExit(GameSpecSchema, {
 	onExcessProperty: "error",
 })
 
+/** What a schema found wrong, without the names of the classes that carry it. */
+const wrongIn = (cause: unknown): string =>
+	String(cause).replace(/^Cause\(\[Fail\(SchemaError\(([\s\S]*)\)\)\]\)$/u, "$1")
+
 /** Decode a list of specs, or refuse the whole list with every problem. */
 function decodeAll<T>(
 	items: readonly unknown[],
@@ -194,7 +198,7 @@ function decodeAll<T>(
 	const errors: string[] = []
 	items.forEach((raw, i) => {
 		const exit = decode(raw) as { _tag: "Success"; value: T } | { _tag: "Failure"; cause: unknown }
-		if (exit._tag === "Failure") errors.push(`${what} ${i + 1}: ${String(exit.cause)}`)
+		if (exit._tag === "Failure") errors.push(`${what} ${i + 1}: ${wrongIn(exit.cause)}`)
 		else out.push(exit.value)
 	})
 	if (errors.length) throw new NotSaved(`Not saved:\n- ${errors.join("\n- ")}\n${help}`)
@@ -596,7 +600,7 @@ export class FamilySession {
 		screens.forEach((raw, i) => {
 			const exit = decodeScreen(raw)
 			if (exit._tag === "Failure") {
-				errors.push(`screen ${i + 1}: ${String(exit.cause)}`)
+				errors.push(`screen ${i + 1}: ${wrongIn(exit.cause)}`)
 				return
 			}
 			const s = exit.value as Screen
@@ -1013,7 +1017,13 @@ export class FamilySession {
 	undo(): string {
 		const last = this.options.store.undo()
 		if (last === null) throw new NotSaved("There is nothing to undo.")
-		return `Undid: ${last.summary}.`
+		const [next] = this.options.store.recent(1)
+		return [
+			`Undid: ${last.summary}.`,
+			next === undefined
+				? "Nothing else is left to undo."
+				: `The change before it, by ${next.by ?? "the parent"} at ${next.at}: ${next.summary}. If the parent meant that one too, call undo again.`,
+		].join("\n")
 	}
 
 	// ---- saving
@@ -1085,7 +1095,7 @@ export class FamilySession {
 		const lesson = editLesson(base, next)
 		const { problems, warnings } = checkLesson(lesson, base)
 		if (problems.length) throw new NotSaved(`Not saved:\n- ${problems.join("\n- ")}`)
-		this.save(next, { kind: "lesson", id: base.id, summary, before })
+		this.save(next, { kind: "lesson", id: base.id, summary: withNote(summary, note), before })
 		const lines = [`Saved. ${summary}.`]
 		if (warnings.length)
 			lines.push(
@@ -1108,7 +1118,7 @@ export class FamilySession {
 		const before = edits.units[base.id] ?? null
 		const next: UnitEdit = { ...change(before ?? {}), updatedAt: this.now().toISOString() }
 		if (note !== undefined) next.note = note
-		this.save(next, { kind: "unit", id: base.id, summary, before })
+		this.save(next, { kind: "unit", id: base.id, summary: withNote(summary, note), before })
 		return [
 			`Saved. ${summary}.`,
 			emDashWarning(next),
@@ -1128,7 +1138,7 @@ export class FamilySession {
 		const before = edits.levels?.[level.id] ?? null
 		const next: LevelEdit = { ...change(before ?? {}), updatedAt: this.now().toISOString() }
 		if (note !== undefined) next.note = note
-		this.save(next, { kind: "level", id: level.id, summary, before })
+		this.save(next, { kind: "level", id: level.id, summary: withNote(summary, note), before })
 		return [
 			`Saved. ${summary}.`,
 			emDashWarning(next),
@@ -1148,6 +1158,10 @@ export class FamilySession {
 		})
 	}
 }
+
+/** A change as the parent reads it in the list of changes, with why it was made. */
+const withNote = (summary: string, note: string | undefined): string =>
+	note?.trim() ? `${summary}: ${note.trim()}` : summary
 
 /** What a picture key starts with when it is one of the family's own: "my:rex". */
 export const PICTURE_PREFIX = "my:"

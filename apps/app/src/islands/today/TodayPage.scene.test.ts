@@ -140,6 +140,27 @@ describe("Today page view (HtmlScene)", () => {
 			}),
 		))
 
+	test("a trip an agent put in the plan shows, and the parent can take it back", () =>
+		run(
+			Effect.gen(function* () {
+				const daysOff = {
+					"2026-12-16": "Trip to the lake",
+					"2026-12-17": "Trip to the lake",
+					"2026-12-28": "Grandma's visit",
+				}
+				const s = yield* scene({ ...setUp("g2"), daysOff })
+				s.expect(HtmlLocator.role("heading", { name: "A day off" })).toExist()
+				const words = Locator.textOf(s.root)
+				expect(words).toContain("Trip to the lake: no school on Wed, Dec 16; Thu, Dec 17.")
+				expect(words).toContain("Grandma's visit: no school on Mon, Dec 28.")
+				expect(words.match(/Day off: Trip to the lake/g)).toHaveLength(2)
+				const kept = { ...setUp("g2"), daysOff: { "2026-12-28": "Grandma's visit" } }
+				s.click(button("Have school after all: Trip to the lake"))
+					.expectExact(Settings.set(kept))
+					.resolve(Settings.set(kept), Component.noop)
+			}),
+		))
+
 	test("your week: the goal's count and the holiday switch", () =>
 		run(
 			Effect.gen(function* () {
