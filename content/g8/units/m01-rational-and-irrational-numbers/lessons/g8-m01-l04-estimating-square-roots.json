@@ -79,16 +79,18 @@
     "screens": [
       {"type": "show", "say": "1.4 squared is 1.96 and 1.5 squared is 2.25. So √2 is between 1.4 and 1.5.", "show": [{"text": "1.4² = 1.96"}, {"text": "√2"}, {"text": "1.5² = 2.25"}]},
       {
-        "type": "equation",
-        "say": "Perfect squares are landmarks. What is 13 times 13?",
-        "a": 13,
-        "b": 13,
-        "op": "×",
-        "options": [169, 156, 196],
-        "answer": 169,
+        "type": "choose",
+        "say": "A square patio covers 200 square feet. What do you know about the length of its side, √200 feet?",
+        "options": [
+          {"text": "It is 100 feet, because half of 200 is 100."},
+          {"text": "It is between 13 and 14 feet."},
+          {"text": "It is between 14 and 15 feet, and closer to 14."},
+          {"text": "It is between 14 and 15 feet, and closer to 15."}
+        ],
+        "answer": 2,
         "hints": [
-          "Split it up: 13 × 10 and 13 × 3. What is each part?",
-          "Add the two parts: 130 and 39."
+          "What are 13 × 13, 14 × 14 and 15 × 15? Which two of them have 200 between them?",
+          "How far is 200 from each of those two squares?"
         ]
       },
       {
@@ -106,11 +108,16 @@
       {
         "type": "choose",
         "say": "Between which two tenths is √10?",
-        "options": [{"text": "3.1 and 3.2"}, {"text": "3.2 and 3.3"}, {"text": "3.0 and 3.1"}, {"text": "5.0 and 5.1"}],
+        "options": [
+          {"text": "3.1 and 3.2"},
+          {"text": "3.2 and 3.3"},
+          {"text": "3.0 and 3.1"},
+          {"text": "5.0 and 5.1"}
+        ],
         "answer": 0,
         "hints": [
           "√10 is a little more than √9. What is √9?",
-          "Square 3.1 and 3.2. Is 10 between those two squares?"
+          "Go up a tenth at a time from there, squaring each number. When does the square first pass 10?"
         ]
       },
       {
@@ -132,12 +139,21 @@
       },
       {
         "type": "choose",
-        "say": "Which is the best estimate of √30?",
-        "options": [{"text": "5.1"}, {"text": "6"}, {"text": "15"}, {"text": "5.5"}],
-        "answer": 3,
+        "say": "Which is the best estimate of √30 to the nearest tenth?",
+        "options": [{"text": "5.1"}, {"text": "5.4"}, {"text": "5.5"}, {"text": "5.6"}, {"text": "15"}],
+        "answer": 2,
         "hints": [
-          "√25 = 5 and √36 = 6. Is 30 closer to 25 or to 36, or near the middle?",
-          "30 is 5 above 25 and 6 below 36, so √30 is a little less than halfway from 5 to 6. Which option fits that?"
+          "Which two perfect squares is 30 between? Is it nearer to one of them, or close to the middle?",
+          "Square the three options that could work. Whose square lands closest to 30?"
+        ]
+      },
+      {
+        "type": "model",
+        "say": "Put the point on the tick closest to √7.",
+        "model": {"kind": "number-line", "from": 2, "to": 3, "parts": 10, "point": 2.6},
+        "hints": [
+          "2 × 2 is 4 and 3 × 3 is 9. Is 7 nearer to 4 or to 9?",
+          "Each tick is one tenth. Square a few ticks past the middle. Which square comes closest to 7?"
         ]
       },
       {

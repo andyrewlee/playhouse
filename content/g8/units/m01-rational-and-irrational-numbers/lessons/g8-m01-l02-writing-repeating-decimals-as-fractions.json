@@ -97,30 +97,33 @@
         ]
       },
       {
-        "type": "equation",
-        "say": "To clear a repeating block, you take 1 copy of x away from 100x. How many copies of x are left?",
-        "a": 100,
-        "b": 1,
-        "op": "-",
-        "options": [99, 101, 90],
-        "answer": 99,
+        "type": "choose",
+        "say": "x = 0.041666..., where only the 6 repeats. Which two multiples have exactly the same tail after the decimal point?",
+        "options": [
+          {"text": "x and 10x"},
+          {"text": "10x and 100x"},
+          {"text": "100x and 1,000x"},
+          {"text": "1,000x and 10,000x"}
+        ],
+        "answer": 3,
         "hints": [
-          "Think of x as a thing, like an apple. You have 100 apples and give away 1.",
-          "What is 100 take away 1?"
+          "Write out each multiple in a column with the decimal points lined up: 10x = 0.41666..., 100x = 4.1666....",
+          "How far must you move the decimal point before nothing but 6s is left after it?"
         ]
       },
       {
         "type": "choose",
-        "say": "x = 0.1666..., where only the 6 repeats. Which subtraction gets rid of the repeating tail?",
+        "say": "x = 0.1666..., where only the 6 repeats. Which subtraction gets rid of the repeating tail and is worked out correctly?",
         "options": [
           {"text": "100x − 10x = 15"},
           {"text": "10x − x = 15"},
-          {"text": "100x − x = 16"}
+          {"text": "100x − x = 16"},
+          {"text": "100x − 10x = 16"}
         ],
         "answer": 0,
         "hints": [
-          "Write out each multiple: 10x = 1.666... and 100x = 16.666.... Which two have the same tail after the decimal point?",
-          "Subtract 1.666... from 16.666.... What is left?"
+          "Write out each multiple of x. Which two have the same tail after the decimal point?",
+          "Line those two up and subtract, one above the other. What happens to the part before the point?"
         ]
       },
       {
@@ -145,8 +148,9 @@
         "say": "Is 0.999... equal to 1?",
         "options": [
           {"text": "No. It is always a tiny bit less than 1."},
-          {"text": "Yes. If x = 0.999..., then 10x − x = 9, so 9x = 9 and x = 1."},
-          {"text": "No. It never reaches 1, so it isn't a real number."}
+          {"text": "Yes. 10x − x = 9, so 9x = 9 and x = 1."},
+          {"text": "No. It never reaches 1, so it isn't a real number."},
+          {"text": "Only after you round it up."}
         ],
         "answer": 1,
         "hints": [

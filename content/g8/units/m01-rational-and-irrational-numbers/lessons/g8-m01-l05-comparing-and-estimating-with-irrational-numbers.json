@@ -91,7 +91,8 @@
         "say": "Which is greater, √20 or 4.5?",
         "options": [
           {"text": "√20, because 20 is more than 4.5."},
-          {"text": "4.5, because 4.5² = 20.25, which is more than 20."},
+          {"text": "4.5, because its square is more than 20."},
+          {"text": "√20, because a square root never ends."},
           {"text": "They are equal."}
         ],
         "answer": 1,
@@ -120,6 +121,15 @@
         ]
       },
       {
+        "type": "model",
+        "say": "Put the point on the tick closest to −√8.",
+        "model": {"kind": "number-line", "from": -3, "to": -2, "parts": 10, "point": -2.8},
+        "hints": [
+          "Forget the minus sign for a moment. Between which two tenths is √8?",
+          "Now put the minus sign back. For a negative number, does a bigger size mean farther left or farther right?"
+        ]
+      },
+      {
         "type": "choose",
         "say": "About what is √2 + √3?",
         "options": [{"text": "About 2.2, the same as √5"}, {"text": "About 2.5"}, {"text": "About 3.1"}, {"text": "About 4.2"}],
@@ -135,8 +145,8 @@
         "options": [
           {"text": "About a third of the way from 3 to 4"},
           {"text": "About halfway between 3 and 4"},
-          {"text": "Between 5 and 6"},
-          {"text": "Just to the right of 1"}
+          {"text": "About halfway between 5 and 6"},
+          {"text": "Just to the right of 11"}
         ],
         "answer": 0,
         "hints": [
@@ -150,16 +160,16 @@
         "bins": [{"text": "Less than 3"}, {"text": "More than 3"}],
         "items": [
           {"text": "√8", "bin": 0},
-          {"text": "π", "bin": 1},
-          {"text": "√10", "bin": 1},
           {"text": "17/6", "bin": 0},
+          {"text": "√10", "bin": 1},
           {"text": "√3 + 1", "bin": 0},
+          {"text": "28/9", "bin": 1},
           {"text": "π − 0.1", "bin": 1},
-          {"text": "28/9", "bin": 1}
+          {"text": "π", "bin": 1}
         ],
         "hints": [
-          "3 is √9. So a square root of a number less than 9 is less than 3.",
-          "17/6 is 2.83..., 28/9 is 3.11..., √3 + 1 is about 2.73 and π − 0.1 is about 3.04."
+          "3 is √9. What does that tell you about the square root of a number less than 9?",
+          "For the others, estimate each part first. What is √3 to the tenths? What is 28 ÷ 9?"
         ]
       },
       {

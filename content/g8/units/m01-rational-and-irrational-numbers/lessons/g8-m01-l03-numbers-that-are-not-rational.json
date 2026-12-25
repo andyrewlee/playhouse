@@ -102,14 +102,15 @@
         "type": "choose",
         "say": "Why is 0.1010010001... irrational, even though it follows a pattern?",
         "options": [
-          {"text": "No block of digits repeats over and over, because the strings of 0s keep getting longer."},
-          {"text": "Because it never ends."},
-          {"text": "It has a pattern, so it is really rational."}
+          {"text": "The strings of 0s keep growing, so no block ever repeats."},
+          {"text": "It never ends, and any decimal that never ends is irrational."},
+          {"text": "It has a pattern, so it is really rational."},
+          {"text": "Its only digits are 0 and 1."}
         ],
         "answer": 0,
         "hints": [
           "1/3 = 0.333... never ends either, and it is rational. So never ending isn't enough. What else does an irrational number need?",
-          "Look for a block that repeats exactly: 10, then 100, then 1,000. Is it ever the same block again?"
+          "Look for a block that repeats exactly: 10, then 100, then 1000. Is it ever the same block again?"
         ]
       },
       {
@@ -117,23 +118,30 @@
         "say": "A calculator shows √7 as 2.645751311. Which is true?",
         "options": [
           {"text": "√7 is exactly 2.645751311, so it is rational."},
-          {"text": "√7 is irrational; the calculator rounded a decimal that never ends or repeats."},
-          {"text": "√7 repeats the block 2645751311 forever."}
+          {"text": "√7 is irrational, and the calculator rounded it."},
+          {"text": "√7 repeats the block 2645751311 forever."},
+          {"text": "Squaring 2.645751311 gives exactly 7."}
         ],
         "answer": 1,
         "hints": [
           "Is 7 a perfect square? Which whole number times itself makes 7?",
-          "A calculator only has room for about 10 digits. If you square 2.645751311, do you get exactly 7?"
+          "A calculator only has room for about 10 digits. What must it do with a decimal that is longer than that?"
         ]
       },
       {
         "type": "choose",
         "say": "Which number is irrational?",
-        "options": [{"text": "√36"}, {"text": "0.3737... (37 repeats)"}, {"text": "√10"}, {"text": "√(4/9)"}],
+        "options": [
+          {"text": "√36"},
+          {"text": "0.3737... (37 repeats)"},
+          {"text": "√10"},
+          {"text": "√(4/9)"},
+          {"text": "355/113"}
+        ],
         "answer": 2,
         "hints": [
-          "Work out the ones you can: √36 is 6, and √(4/9) is 2/3, because 2/3 × 2/3 = 4/9.",
-          "0.3737... repeats, so it is 37/99. Is 10 a perfect square?"
+          "Work out the roots you can. Is there a whole number, or a fraction, that times itself makes the number under the root?",
+          "A number is rational if it is a fraction of two integers, or if its decimal ends or repeats. Which one fails every test?"
         ]
       },
       {
@@ -148,11 +156,28 @@
       },
       {
         "type": "choose",
+        "say": "Which number is irrational and lies between 0.4 and 0.5?",
+        "options": [
+          {"text": "0.45"},
+          {"text": "0.4545... (45 repeats)"},
+          {"text": "0.4545545554... (one more 5 each time)"},
+          {"text": "0.5050050005... (one more 0 each time)"},
+          {"text": "√(4/25)"}
+        ],
+        "answer": 2,
+        "hints": [
+          "First throw out every number that ends, repeats or is a fraction. What is left?",
+          "Of the ones left, which are more than 0.4 and less than 0.5?"
+        ]
+      },
+      {
+        "type": "choose",
         "say": "Leah says 22/7 equals π. Is Leah right?",
         "options": [
           {"text": "Yes. 22/7 is just another way to write π."},
-          {"text": "No. 22/7 = 3.142857... is rational and repeats, but π = 3.14159... never repeats."},
-          {"text": "Yes. Both are about 3.14, so they are equal."}
+          {"text": "No. The decimal of 22/7 repeats, and the decimal of π never does."},
+          {"text": "Yes. Both are about 3.14, so they are equal."},
+          {"text": "No. 22/7 is irrational, and π is exactly 3.14."}
         ],
         "answer": 1,
         "hints": [

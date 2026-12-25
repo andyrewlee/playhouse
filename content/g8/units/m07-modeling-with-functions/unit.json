@@ -72,8 +72,8 @@
     },
     {
       "id": "g8-m07-check-09",
-      "prompt": "Say: 'For ages 2 to 10, a child's height in centimeters is roughly h = 6a + 50, where a is age in years. What do 6 and 50 mean? Lucas uses the model to say a 40-year-old is 290 cm tall. What would you tell Lucas?'",
-      "lookFor": "6: the child grows about 6 cm a year. 50: the model's height at age 0, about 50 cm, which is close to a newborn's length. Lucas is using the model outside the ages it fits: people stop growing in their teens, so the model only makes sense for about ages 2 to 10.",
+      "prompt": "Say: 'For ages 2 to 10, a child's height in centimeters is roughly h = 6a + 77, where a is age in years. What do 6 and 77 mean? A newborn is about 50 cm long. Lucas uses the model to say a 40-year-old is 317 cm tall. What would you tell Lucas?'",
+      "lookFor": "6: the child grows about 6 cm a year. 77: the model's height at age 0. It only sets where the line starts: real newborns are about 50 cm long, because babies grow much faster than 6 cm a year. Lucas is using the model outside the ages it fits: people stop growing in their teens, so the model only makes sense for about ages 2 to 10.",
       "ifNotYet": "Revisit g8-m07-l03. For every model, ask 'For which values does this make sense?' and test one value that is far too big. Talk through one model a day for a week, then ask again.",
       "standards": ["8.F.B.4", "MP4"],
       "lessons": ["g8-m07-l03"]
