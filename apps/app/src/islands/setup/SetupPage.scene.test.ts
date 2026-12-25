@@ -92,7 +92,7 @@ describe("Setup page view (HtmlScene)", () => {
 						found: true,
 					})
 				}
-				const missing = Locator.text("First choose one of the two ways for math", { exact: false })
+				const missing = Locator.text("First choose one of these two for math", { exact: false })
 				const save = button("Use this and go to Today")
 				s.expect(Locator.text("Math starts in Grade 4.", { exact: false }))
 					.toExist()
@@ -102,7 +102,7 @@ describe("Setup page view (HtmlScene)", () => {
 					.toExist()
 					.expect(Locator.text("That's at 4 school days a week", { exact: false }))
 					.toExist()
-				s.click(save).expectNone().expect(missing).toExist()
+				s.click(save).resolve(HtmlCommand.Focus, { found: true }).expect(missing).toExist()
 				s.childEmit(KitRadioGroup, RadioGroupEvents.Picked({ value: "every" }))
 					.expect(missing)
 					.toBeAbsent()

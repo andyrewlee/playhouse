@@ -97,7 +97,7 @@ export const CatchUpCard = Html.component({
 					{
 						id: "set-catch-up",
 						label: `Getting math from ${LEVEL_NAMES[math]} to ${LEVEL_NAMES[own]}`,
-						description: `We suggest the faster way. ${leftOut(own)}`,
+						description: `We suggest the faster way: only the units ${LEVEL_NAMES[own]} is built on. ${leftOut(own)}`,
 					},
 					(attrs) =>
 						Select(h)
@@ -113,8 +113,11 @@ export const CatchUpCard = Html.component({
 									.key("stay")
 									.attr("value", "stay")
 									.children(`Only ${LEVEL_NAMES[math]} for now`),
-								mathWays(h.reads, h.props.today).map(({ way, label }) => {
+								// Short, for a closed list on a phone shows only one line.
+								mathWays(h.reads, h.props.today).map(({ way, weeks }) => {
 									const value = way === true ? "quick" : way
+									const time = weeks > 0 ? `, about ${weeks} weeks` : ""
+									const label = `${way === true ? "Faster" : "Every unit"}${time}`
 									return h.option.key(value).attr("value", value).children(label)
 								}),
 							),
@@ -134,7 +137,7 @@ export const CatchUpCard = Html.component({
 				{
 					id: "set-word-lessons",
 					label: "Word lessons from a lower grade",
-					description: `For a child who can't read words smoothly yet: one short lesson a day. The rest of their English keeps its grade, so read its texts aloud to them.`,
+					description: `For a child who can't read words smoothly yet: one lesson a day, 15 to 30 minutes. The rest of their English keeps its grade, so read its texts aloud to them.`,
 				},
 				(attrs) =>
 					Select(h)

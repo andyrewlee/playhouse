@@ -169,7 +169,7 @@ describe("Setup page update (Story)", () => {
 							{ found: true },
 						)
 					}
-					s.send(SetupPageMessage.ClickedSave()).expectNone()
+					s.send(SetupPageMessage.ClickedSave()).resolve(HtmlCommand.Focus, { found: true })
 					expect(s.model.wayMissing).toBe(true)
 					s.send(SetupPageMessage.PickedWay({ way }))
 					s.send(SetupPageMessage.ClickedSave()).emitted(

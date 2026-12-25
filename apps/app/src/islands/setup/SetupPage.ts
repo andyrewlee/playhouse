@@ -116,6 +116,7 @@ export const SetupPageEvents = UiSchema.TaggedEnum({
 export const AgeHeading = Html.ref("AgeHeading", "h2")
 export const ItemHeading = Html.ref("ItemHeading", "h3")
 export const ResultHeading = Html.ref("ResultHeading", "h2")
+const WayMissing = Html.ref("WayMissing", "p")
 
 const focus = (ref: typeof AgeHeading) => HtmlCommand.focus(ref, () => Component.noop)
 
@@ -172,7 +173,7 @@ export function strandLine(
 	// A subject can come from a grade of its own. Phonics and language are one subject, at the lower of the two.
 	const apart = SUBJECT_LEVELS.includes(r.start.level) && SUBJECT_LEVELS.includes(level)
 	if (cmp < 0 && r.strand === "phonics" && catchUp.reading)
-		return `${lead} A short word lesson comes from there each day.`
+		return `${lead} A word lesson comes from there each day.`
 	const comes = r.strand === "math" ? "math comes" : "reading and writing come"
 	if (apart && (cmp < 0 || (cmp > 0 && (r.strand === "math" || r.start.level === english))))
 		return `${lead} That's ${levelName(r.start.level)}, so ${comes} from there. You can change it in Settings.`
@@ -287,7 +288,7 @@ export const SetupPage = Html.component({
 			const offer = catchUpFor(model.level, result.level, result.strands)
 			// The quick way leaves units out, so nobody is given it, or refused it, without being asked.
 			if (offer?.math && !model.mathWay && model.unitId === result.unitId)
-				return $.set({ ...model, wayMissing: true })
+				return $.set({ ...model, wayMissing: true }).run(focus(WayMissing))
 			const choice =
 				model.unitId === result.unitId
 					? {
@@ -517,6 +518,13 @@ function ResultStep(
 				sx(h.div, undefined, s.unit)
 					.key("math-way")
 					.children(
+						// Saving too early brings the parent up here: the button can be a screen further down.
+						model.wayMissing &&
+							h.p
+								.key("missing")
+								.ref(WayMissing)
+								.attr("tabindex", "-1")
+								.children(h.b("First choose one of these two for math.")),
 						RadioGroup(h, {
 							id: "math-way",
 							name: "math-way",
@@ -555,8 +563,8 @@ function ResultStep(
 					.children(
 						SettingCheck<SetupPageMessage>(h, {
 							id: "word-lessons",
-							label: `A short word lesson a day, from ${levelName(offer.reading)}`,
-							description: `The rest of their English stays in ${levelName(placedSubjects(level, result.strands, { reading: offer.reading }).english ?? level)}: read its texts aloud to them.`,
+							label: `A word lesson a day, from ${levelName(offer.reading)}`,
+							description: `15 to 30 minutes. The rest of their English stays in ${levelName(placedSubjects(level, result.strands, { reading: offer.reading }).english ?? level)}: read its texts aloud to them.`,
 							checked: model.wordLessons,
 							onToggle: (on) => SetupPageMessage.ToggledWords({ on }),
 						}),
@@ -596,11 +604,6 @@ function ResultStep(
 							),
 				),
 			),
-			model.wayMissing &&
-				h.p
-					.key("missing")
-					.attr("role", "alert")
-					.children(h.b("First choose one of the two ways for math, above.")),
 			sx(h.div, undefined, ps.actions, s.actions).children(
 				Button(h, { tone: "primary", size: "lg" })
 					.on("click", SetupPageMessage.ClickedSave())
