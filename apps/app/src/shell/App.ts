@@ -42,10 +42,9 @@ const SCREEN_HEADS = new Set(["review", "child-review", "child-lesson", "warmup"
 const OUTLINE_HEADS = new Set(["library", "lessons", "search", "kids", "changes", "connect"])
 
 /** Pages laid out for a day: what is on today's list, and the day a tick goes down on. */
-const DATED_HEADS = new Set([
-	...["today", "year", "together", "words", "mix", "book", "records", "progress", "child"],
-	...["lesson", "lessons", "facts"],
-])
+const DATED_HEADS = new Set(
+	"today year together words mix book records progress child lesson lessons facts".split(" "),
+)
 
 const today = () => dayOf(new Date().toISOString())
 

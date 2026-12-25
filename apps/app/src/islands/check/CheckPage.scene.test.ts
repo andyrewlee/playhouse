@@ -59,7 +59,7 @@ describe("Check page view (HtmlScene)", () => {
 					.reduce((kept, item) => recordCheck(kept, at, item, "got-it"), emptyProgress("g3"))
 				const s = yield* HtmlScene.make(CheckPage, { level: "g3", unit: null, week: null })
 				const last = day!.items.at(-1)!
-				const first = () => Locator.all(s.root, Locator.tag("details"))[0]!.attrs.open
+				const first = () => Locator.all(s.root, Locator.tag("details"))[0]?.attrs?.open
 				s.shared(ProgressNotes, before)
 				expect(first()).toBe("")
 				const mark = RecordCheck.set({ place: at, item: last, status: "not-yet" })
