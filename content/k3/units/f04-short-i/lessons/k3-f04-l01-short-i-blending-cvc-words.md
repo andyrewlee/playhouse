@@ -160,7 +160,7 @@ Two players. On your turn, flip cards one at a time and read each aloud. Every i
 
 **You need:** a kitchen timer, a basket each
 
-Set the timer for 3 minutes. Both players race around the house for things with /i/ in the middle: a lid, a bib, a tin, a coat zip, a pin, a lip balm. Back at the table, each player stretches the name of every find ("l-iii-d"). A find counts only if it has the itchy sound. Most finds wins.
+Set the timer for 3 minutes. Both players race around the house for things with /i/ in the middle: a lid, a bib, a tin, a coat zip, an oven mitt, a lip balm. Back at the table, each player stretches the name of every find ("l-iii-d"). A find counts only if it has the itchy sound. Most finds wins.
 
 ## Connect to life
 

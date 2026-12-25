@@ -135,7 +135,7 @@ Your child draws a quick farm map with a pit on it and puts Big Pig, Pat and Nat
 
 - **How:** On day 2, listen to your child reread the book. Count words they misread and don't fix. Then ask them to tell you the story in their own words.
 - **Look for:** Your child reads with few uncorrected errors, blends unfamiliar words instead of guessing, and their retelling includes digging the pit, Pat and Nat coming, and the nap.
-- **Mastery:** About 9 of 10 words read correctly (no more than 5 uncorrected errors in the book), and a retell with at least two story events.
+- **Mastery:** About 9 of 10 words read correctly (no more than 7 uncorrected errors in the book's 72 words), and a retell with at least two story events.
 - **If not yet:** Reread with echo reading for two more days, and practice the missed words on cards. Rereading is the best practice there is.
 
 ## Quick check

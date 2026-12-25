@@ -123,7 +123,7 @@ Your child draws the checker as four boxes in a row: a big letter (capital at th
 
 > **Say:** “Your checker has four steps. Run it on my sentence, one step at a time. What did your checker find?”
 
-**Look for:** Your child runs all four steps even after they spot a mistake, find both mistakes in "I seea pig" and says "I like the cat." passes.
+**Look for:** Your child runs all four steps even after they spot a mistake, finds both mistakes in "I seea pig" and says "I like the cat." passes.
 
 ## Common mistakes and fixes
 
