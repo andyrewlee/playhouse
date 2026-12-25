@@ -103,7 +103,7 @@ That could have been the end. But the Constitution gives Congress one more turn.
 
 Even then the argument wasn't finished. The president's branch had the job of handing out the money, and Nixon ordered it to hold much of it back. New York City, which was depending on its share, went to court. The case climbed all the way to the Supreme Court, and in 1975 the justices agreed on an answer. The law said how much money must be shared out among the states, so the president's branch couldn't decide to share out less.
 
-One branch had written the law, one had tried to stop it, and one had settled what it meant. This may seem like a slow and quarrelsome way to clean a river. But the people who planned the government were more afraid of something else, which was a single person or group that nobody could stop.
+One branch had written the law, one had tried to stop it, and one had settled what it meant. This may seem like a slow and quarrelsome way to clean a river. But James Madison, who helped to plan the government, warned about a different danger. If one person or group ever held all of these powers, he wrote, that would be tyranny, which means cruel and unfair rule.
 
 The Cuyahoga didn't become clean in a day. It took years of work by the city, the state, the country and a great many neighbors. Today, however, there are fish in it again.
 
@@ -121,9 +121,9 @@ The Cuyahoga didn't become clean in a day. It took years of work by the city, th
 
 **Do:** This text is harder than most, so read it twice. Take turns by paragraph. Each time a branch acts, your child names it. Stop after "He vetoed the bill." Then your child rereads the paragraph that begins "One branch had written the law" alone and names the three branches.
 
-**Say:** "Who acts next? What can they do?" Later: "Why would anyone plan a government that is slow on purpose?"
+**Say:** "Who acts next? What can they do?" Later: "Why did James Madison want the powers to be divided, even if it made things slower?"
 
-**Your child:** May think it's over. "Look at your arrows. Is there one pointing back?" Congress, the president and the Supreme Court. Slow is safer than one person or group that nobody can stop.
+**Your child:** May think it's over. "Look at your arrows. Is there one pointing back?" Congress, the president and the Supreme Court. He thought that if one person or group held all the powers, they could rule cruelly and nobody could stop them.
 
 ### Step 3. Find: who did what? (8 min)
 
@@ -207,4 +207,5 @@ Next time something needs fixing near you, let your child work out whose job it 
 - Carl B. Stokes and the 1969 River Fire, National Park Service, https://www.nps.gov/articles/carl-stokes-and-the-river-fire.htm
 - Veto of the Federal Water Pollution Control Act Amendments of 1972, American Presidency Project, UC Santa Barbara, https://www.presidency.ucsb.edu/documents/veto-the-federal-water-pollution-control-act-amendments-1972
 - Train v. City of New York, Environmental Law Reporter, https://www.elr.info/litigation/train-v-new-york-city
+- Federalist No. 47, James Madison, Avalon Project, Yale Law School, https://avalon.law.yale.edu/18th_century/fed47.asp
 - Constitution of the United States: A Transcription, National Archives, https://www.archives.gov/founding-docs/constitution-transcript

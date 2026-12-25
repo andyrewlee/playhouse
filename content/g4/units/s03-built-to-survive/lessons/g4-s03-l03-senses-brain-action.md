@@ -102,7 +102,7 @@ The mouse took a few rustling steps through the leaves. There was a thump, and t
 
 How had the owl found it? Payne made a list of possible explanations, and he set out to cross them off one by one. The owl couldn't have seen the mouse, because there was no light to see by. But it might have smelled the mouse, or felt the warmth of its body. To test those ideas, Payne had a mouse pull a crumpled wad of paper along behind it. Only the mouse was warm and smelled like a mouse, but it was the paper that made the noise. The owl struck the paper.
 
-This was strong evidence that the owl was listening. To be more certain, Payne plugged one of its ears with cotton. Now the owl flew toward the mouse but landed short, as if it needed both ears to judge the distance.
+This was strong evidence that the owl was listening. To be more certain, Payne plugged one of its ears with cotton. Now the owl flew toward the mouse but landed short, as if it needed both ears to know exactly where the mouse was.
 
 A barn owl's face is shaped like a shallow dish, and the stiff feathers around the edge guide sound into its ears. The ears are hidden under the feathers, and one is higher than the other. Because of this, the same sound reaches them a little differently. A sound from the left arrives at the left ear a tiny moment sooner, and a sound from below is slightly louder in one ear than in the other.
 

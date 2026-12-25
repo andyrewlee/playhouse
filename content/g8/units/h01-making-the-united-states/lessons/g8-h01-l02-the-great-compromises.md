@@ -100,7 +100,7 @@ They work out the seats three times: counting only free people, counting three f
 
 The delegates who met in Philadelphia in the summer of 1787 had agreed to work in secret. No reporters were admitted, and members were not to repeat outside what was said inside. Secrecy made it easier for them to speak frankly and to change their minds. It also meant that the public would know very little about the bargains that were made there until long afterward.
 
-By the end of June they had reached a deadlock. The large states wanted votes in Congress to be proportional to population. The small states demanded one vote each, which was the arrangement they already had. Gunning Bedford of Delaware warned that if the large states broke up the union, the small ones would find a foreign ally, which was close to a threat. One delegate said that the whole convention was held together "by the strength of an hair."
+By the end of June they had reached a deadlock. The large states wanted votes in Congress to be proportional to population. The small states demanded one vote each, which was the arrangement they already had. Gunning Bedford of Delaware warned that if the large states broke up the union, the small ones would find a foreign ally, which sounded like a threat, although he said that he did not mean it as one. One delegate said that the whole convention was held together "by the strength of an hair."
 
 James Madison of Virginia, who took notes nearly every day, believed that this argument concealed a deeper one. The states, he said, were divided not mainly by size but "principally from the effects of their having or not having slaves." He was in a position to know. He was a slaveholder himself.
 
@@ -114,7 +114,7 @@ It is worth considering who was absent from this debate. Nobody in the room was 
 
 On September 17, thirty-nine delegates signed the Constitution. Benjamin Franklin, who was 81, had written a speech for the occasion, and another delegate read it aloud. When people are gathered for their wisdom, it said, they bring with them "all their prejudices, their passions, their errors of opinion, their local interests, and their selfish views." Franklin nevertheless intended to sign, "because I expect no better, and because I am not sure, that it is not the best."
 
-His caution was reasonable. The document created a government strong enough to last, and one of the reasons it could be adopted at all was that the delegates had postponed the question of slavery rather than settled it. Seventy-four years later, that question would be answered by a war.
+His caution was reasonable. The document created a government strong enough to last, but the delegates had postponed the question of slavery rather than settled it. Many historians think that they could not have agreed on a constitution in any other way, while others think that they gave up too much too easily. Seventy-four years later, that question would be answered by a war.
 
 ## Day 2: Read and explain
 

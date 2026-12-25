@@ -88,13 +88,13 @@ About 10 minutes.
 
 *Words to know: a throne is a ruler's seat, and so the power to rule; to depose is to remove a ruler; a pension is money paid regularly to someone who no longer works; a robe is a long, loose piece of clothing; decline is a slow change for the worse; continuity is what stays the same over time.*
 
-The last emperor of Rome in the west had an impressive name. He was called Romulus Augustus: Romulus after the legendary founder of the city, and Augustus after its first emperor. When his father, a general named Orestes, placed him on the throne in the fall of 475, he was perhaps not yet in his teens. People soon called him Augustulus, which means "little Augustus".
+The boy who is usually called the last emperor of Rome in the west had an impressive name. He was called Romulus Augustus: Romulus after the legendary founder of the city, and Augustus after its first emperor. When his father, a general named Orestes, placed him on the throne in the fall of 475, he was perhaps not yet in his teens. People soon called him Augustulus, which means "little Augustus".
 
 He reigned for ten months, but he hardly governed. We do not know of a single law that he made, and his father took the decisions. By that time there was not much left to govern. Britain had been lost for more than 60 years, and Spain, Africa and most of Gaul were controlled by kings who no longer obeyed Rome. Each lost province meant less tax, and less tax meant that the government struggled to pay its army. The soldiers who remained in Italy had come largely from beyond the old borders. They were paid badly and late, and they demanded land instead.
 
 Orestes refused. The soldiers then chose a leader of their own, an officer named Odoacer, who had Orestes killed and deposed his son. In a story like this, one expects the boy to be killed as well. Odoacer let him go. An old account says that he pitied him because he was so young, and that he gave him a pension of 6,000 gold coins a year, roughly the income of a rich senator. Romulus Augustus went to live with relatives in a fine house near Naples. More than 30 years later, an official letter promised to continue payments to someone named Romulus, who may have been the same person.
 
-Odoacer did not appoint a new emperor. Instead, the Senate sent the imperial robes to Constantinople with the message that one emperor was enough for both halves of the empire. That is why many books give 476 as the year when Rome fell. The date is convenient, but it is worth asking what exactly ended in that year.
+Odoacer did not appoint a new emperor. Instead, the Senate sent the imperial robes to Constantinople with the message that one emperor was enough for both halves of the empire. That is why many books give 476 as the year when Rome fell. The date is convenient, but it is not perfect. An earlier emperor, Julius Nepos, had been driven out by Orestes and still claimed the throne from across the sea until he was killed in 480, so some historians call him the last. It is also worth asking what exactly ended in 476.
 
 In daily life, very little did. The Senate continued to meet, taxes were still collected, and bakers still baked. If you had asked people in the street whether the empire had just fallen, many of them would not have understood the question. In the east the idea would have seemed absurd. Constantinople still had an emperor, an army, tax offices, and walls that no enemy could break through. Its people called themselves Romans, and their descendants continued to do so for almost a thousand years.
 
@@ -102,7 +102,7 @@ Over a longer period, however, the change in the west was real. During the next 
 
 Historians therefore disagree about how to describe what happened. Those who concentrate on the pottery, the tiles and the trade tend to speak of a disaster. Those who concentrate on the law, the Latin language and the Church, all of which survived, tend to describe a gradual transformation of one world into another. The two groups are not necessarily contradicting each other. They are examining different kinds of evidence, and in the same century some things can collapse while others continue.
 
-The boy with two big names stands exactly between these two views. If we ask when the western empire lost its last emperor, the answer is a day in 476. If we ask when the Roman world ended, he may have lived on for decades in his house by the sea without ever being able to tell us.
+The boy with two big names stands exactly between these two views. If we ask when the last emperor in Italy lost his throne, the answer is a day in 476. If we ask when the Roman world ended, he may have lived on for decades in his house by the sea without ever being able to tell us.
 
 ## Day 2: Read and explain
 
@@ -203,4 +203,5 @@ Think of something that ended: a shop, a club, a friendship, a TV show. People u
 - Fall of the Western Roman Empire, Wikipedia, https://en.wikipedia.org/wiki/Fall_of_the_Western_Roman_Empire
 - 8 Reasons Why Rome Fell, HISTORY, https://www.history.com/articles/8-reasons-why-rome-fell
 - Romulus Augustulus, Wikipedia, https://en.wikipedia.org/wiki/Romulus_Augustulus
+- Julius Nepos, Wikipedia, https://en.wikipedia.org/wiki/Julius_Nepos
 - The Eastward Shift, World History Volume 1, OpenStax, https://openstax.org/books/world-history-volume-1/pages/10-1-the-eastward-shift

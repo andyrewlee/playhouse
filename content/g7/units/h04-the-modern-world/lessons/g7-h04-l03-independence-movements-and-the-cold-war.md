@@ -98,7 +98,7 @@ Within days people all over India were making and selling salt. The government n
 
 In May the poet Sarojini Naidu led about 2,500 people to a government salt works at Dharasana. She warned them that they would be beaten and told them not to raise a hand, even to protect themselves. They walked forward, and the police struck them down with clubs. The next ones walked forward. Webb Miller, an American reporter, described the scene in an article that was printed around the world. Britain had long claimed that it ruled India for India's own benefit, and that claim was now much harder to believe.
 
-The salt law was not ended, and India did not become independent for another seventeen years. So what had it done? Its most important results could not be measured in laws. It showed millions of people, many of whom had never considered themselves political, that the government depended on their obedience. It also changed how people in other countries saw British rule.
+The salt law was not ended, although an agreement in 1931 allowed people who lived near the sea to make their own salt. India did not become independent for another seventeen years. So what had it done? Its most important results could not be measured in laws. It showed millions of people, many of whom had never considered themselves political, that the government depended on their obedience. It also changed how people in other countries saw British rule.
 
 Independence, when it came in August 1947, brought both joy and disaster. British India was partitioned into two countries, India and Pakistan, largely according to religion, and the borders were drawn in haste. As many as fifteen million people left their homes to cross them, and in the violence that followed, hundreds of thousands were killed, perhaps more than a million. Gandhi traveled from village to village, pleading for it to stop. In January 1948 he was murdered by a man who believed that he had been too generous to Muslims. Methods that had been powerful against a foreign government had not been able to prevent neighbors from turning on one another.
 
@@ -118,7 +118,7 @@ The methods nevertheless spread. In the Gold Coast, in West Africa, Kwame Nkruma
 
 **Do:** This text is harder than most, so read it twice. Take turns by paragraph. Stop after "The next ones walked forward", and at "So what had it done?" After the end, your child rereads the paragraph that begins "Within days people all over India" alone and explains the choice that the government faced.
 
-**Say:** "The law didn't change. Was it a failure?" Later: "What does the last sentence mean? Who needed whom?"
+**Say:** "The law was hardly changed. Was the march a failure?" Later: "What does the last sentence mean? Who needed whom?"
 
 **Your child:** May say yes. "What did people know in December that they hadn't known in March?" If the government did nothing, its laws looked empty. If it jailed everyone, the world saw peaceful people in prison. The last sentence says that rulers and bus companies need people to go along, so people have power when they stop together.
 

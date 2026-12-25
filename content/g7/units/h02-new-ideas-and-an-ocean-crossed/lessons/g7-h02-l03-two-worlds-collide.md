@@ -92,11 +92,11 @@ His purpose was not simply curiosity. As a missionary, he believed that priests 
 
 The last book describes the arrival of the Spanish. When Hernán Cortés marched inland in 1519, the Mexica ruled an empire from Tenochtitlan, a city on an island in a lake. They also had enemies, and thousands of warriors from Tlaxcala and other cities joined the Spanish. In 1520 the people of Tenochtitlan drove the invaders out. Then, the Nahua authors report, came "the great rash", which was smallpox. "Very many people died of them," they wrote of the sores, and others starved because nobody was well enough to bring food. By the time the epidemic had passed, the city's warriors were seriously weakened. The Spanish and their allies returned, and in 1521 the city fell.
 
-The letters that Cortés sent to his king tell this story differently. Cortés had disobeyed the king's governor, so he needed the king's favor, and his letters emphasize his own skill and courage. He mentions his allies, but presents them as helpers. A long letter dated October 1520, when smallpox was reaching the city, does not mention the disease at all. None of this proves that he lied. A writer can mislead readers without a single false statement, simply by choosing what to leave out. For centuries, his account was the one that most of the world knew.
+The letters that Cortés sent to his king tell this story differently. Cortés had disobeyed the king's governor, so he needed the king's favor, and his letters emphasize his own skill and courage. He mentions his allies, but presents them as helpers. A long letter dated October 1520, when smallpox was reaching the city, does not mention the disease at all. In his next letter, in 1522, he does mention it, but mainly to report that many local lords had died of it, one of them a great friend of his. None of this proves that he lied. A writer can mislead readers without a single false statement, simply by choosing what to leave out. For centuries, his account was the one that most of the world knew.
 
 The Nahua account must be read with equal care. It was written more than thirty years after the war, from the memories of old people. Its authors worked under the direction of a Spanish friar, in a colony where it could be dangerous to say too much. Many of them came from Tlatelolco, the northern half of the city, and in their version the warriors of Tlatelolco fight most bravely of all.
 
-It does not follow that both accounts are worthless, or that the truth lies exactly halfway between them. Each author had a perspective, and once a historian has identified it, the account becomes more useful rather than less. Where Cortés and the Nahua authors agree although their interests were opposed, the evidence is strong. Where only one of them mentions something, as with the epidemic, the historian has to ask why the other was silent.
+It does not follow that both accounts are worthless, or that the truth lies exactly halfway between them. Each author had a perspective, and once a historian has identified it, the account becomes more useful rather than less. Where Cortés and the Nahua authors agree although their interests were opposed, the evidence is strong. Where one of them describes something at length and the other hardly mentions it, as with the epidemic, the historian has to ask why.
 
 The conditions in which the book was made are visible in the book itself. In 1576, while the last pictures were being painted, another epidemic struck central Mexico. It interrupted the supply of materials, and in several of the books the colors come to an end, leaving pictures in black ink alone.
 
@@ -118,7 +118,7 @@ The finished work was taken to Europe and eventually reached a library in Floren
 
 **Say:** "Both were close to the events. Why don't they match?" Later: "How can a writer mislead you without one false statement?"
 
-**Your child:** May decide that Cortés lied. "Maybe about some things. What else can make an account lopsided, even without a single lie?" Look for: what he left out, whom he wrote for. By what they leave out: Cortés never mentions smallpox. When two sides that wanted different things agree, the evidence is strong. When only one mentions something, ask why the other kept quiet.
+**Your child:** May decide that Cortés lied. "Maybe about some things. What else can make an account lopsided, even without a single lie?" Look for: what he left out, whom he wrote for. By what they leave out: Cortés says nothing about smallpox in 1520 and very little later. When two sides that wanted different things agree, the evidence is strong. When one says a lot and the other hardly anything, ask why.
 
 ### Step 3. Connect: where people live (10 min)
 
@@ -194,5 +194,6 @@ Read the label on something in your cupboard that has corn, tomato, chocolate or
 
 - Digital Florentine Codex: A Rare 500-Year-Old Manuscript Gets a Second Life Online, Getty, https://www.getty.edu/news/a-rare-500-year-old-manuscript-gets-a-second-life-online
 - Florentine Codex, Book 12, Chapter 29, Early Nahuatl Library, University of Oregon, https://enl.wired-humanities.org/FCBk12Ch29
+- Letters of Cortés, translated by F. A. MacNutt, volume 2 (smallpox in the letter of 1522), Internet Archive, https://archive.org/details/lettersofcorts02cortuoft
 - Christopher Columbus: Extracts from Journal, Internet History Sourcebooks, Fordham University, https://sourcebooks.web.fordham.edu/source/columbus1.asp
 - Crossing the Atlantic, World History Volume 2, OpenStax, Rice University, https://openstax.org/books/world-history-volume-2/pages/5-2-crossing-the-atlantic

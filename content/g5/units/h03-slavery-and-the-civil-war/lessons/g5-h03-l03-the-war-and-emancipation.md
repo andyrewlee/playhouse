@@ -93,7 +93,7 @@ If they went too fast, someone might become suspicious. If they were stopped, th
 
 As soon as they were beyond the range of the guns, they made for the Navy's ships. Sixteen people who had been enslaved the evening before were free by breakfast.
 
-Smalls handed over the ship, together with something just as valuable, which was information. He told the Navy where the Confederate defenses were. He worked as a pilot for the United States for the rest of the war, and in time he was made captain of the *Planter*. With his prize money he bought a house in Beaufort, South Carolina. It was the house where he and his mother had been held in slavery.
+Smalls handed over the ship, together with something just as valuable, which was information. He told the Navy where the Confederate defenses were. He worked as a pilot for the United States for the rest of the war, and in time he was made captain of the *Planter*. With his prize money he bought a house in Beaufort, South Carolina. It had belonged to the man who once held him and his mother in slavery, and Smalls had been born in a cabin behind it.
 
 The date of his escape is important. It came more than seven months before the Emancipation Proclamation, so no official document had declared Robert Smalls free. People sometimes describe the end of slavery as a gift that was handed down by a president. The Proclamation did matter a great deal, but the story of the *Planter* shows that the description is incomplete. Smalls and fifteen others had freed themselves, and then he went back to help win the war.
 

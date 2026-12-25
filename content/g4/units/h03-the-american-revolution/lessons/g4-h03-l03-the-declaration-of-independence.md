@@ -101,7 +101,7 @@ In 1770, a shining king rode into New York City. He was a statue made of lead an
 
 Six years later, they felt differently.
 
-On July 9, 1776, George Washington's soldiers were gathered in the city. They knew that British ships were close by and that a battle was coming. That evening, officers read aloud a new document that had been approved in Philadelphia only five days before. Most people first met the Declaration of Independence in this way, by listening to it in a crowd.
+On July 9, 1776, George Washington's soldiers were gathered in the city. They knew that British ships were close by and that a battle was coming. That evening, officers read aloud a new document that had been approved in Philadelphia only five days before. Many people first met the Declaration of Independence in this way, by listening to it in a crowd.
 
 They heard that all men are created equal, and that a government gets its power from the consent of the people it governs. Then came a long list of complaints against the king. He had taxed the colonists without their consent, he had sent armies to live among them, and he had burnt their towns. Near the end came the conclusion that the whole list had been leading to. A ruler who behaves like this, it said, "is unfit to be the ruler of a free people."
 

@@ -104,7 +104,7 @@ He therefore sold his horses and saddles to pay for a journey of hundreds of mil
 
 A century and a half earlier, on the other side of the world, a clerk in Flanders had described a similar bargain. In April 1127 a series of men came before a new count. He asked each of them whether he was willing to become completely his man, and each replied, "I am willing." The count closed his hands around theirs. Then he touched them with a small rod, and their lands were confirmed as theirs.
 
-Europe and Japan had not copied each other. They had developed similar arrangements because they faced a similar problem. A ruler needed fighters, but he had little money with which to pay them. What he did control was land, and land could support a fighter year after year. In each society, therefore, warriors received land, or income from it, in return for loyalty and military service.
+Europe and Japan had not copied each other. One explanation for the likeness is that they faced a similar problem. A ruler needed fighters, but he had little money with which to pay them. What he did control was land, and land could support a fighter year after year. In each society, therefore, warriors received land, or income from it, in return for loyalty and military service.
 
 The details differed. In Flanders the men swore on the relics of Christian saints, while Suenaga gave thanks to a Shinto god. European land was mostly wheat fields and pasture, whereas in Japan it was rice grown in flooded fields between mountains and sea. In Europe, kings and lords competed with the pope for authority. In Japan an emperor remained on the throne in Kyoto, but a general, the shogun, gave the orders.
 

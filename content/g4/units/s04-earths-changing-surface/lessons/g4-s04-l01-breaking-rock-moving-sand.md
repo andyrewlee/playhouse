@@ -84,7 +84,7 @@ Plants work both ways. Roots can break rock, but they also hold soil in place, a
 
 ### The Night the Old Man Fell
 
-*Words to know: granite is a very hard rock; a ledge is a flat shelf of rock that sticks out; a quarryman cuts stone out of the ground for a living; to expand is to take up more room; an engineer plans how things are built and kept safe; rubble is broken pieces of rock.*
+*Words to know: granite is a very hard rock; a ledge is a flat shelf of rock that sticks out; a quarryman cuts stone out of the ground for a living; to expand is to take up more room; rubble is broken pieces of rock.*
 
 High on a cliff in New Hampshire, there used to be a face.
 
@@ -96,7 +96,7 @@ The same process that had shaped the face, however, was also destroying it. Rain
 
 People could see that the forehead was slipping. In 1916, a quarryman named E. H. Geddes drilled into the rock by hand and fastened the great slab with metal rods. In 1958, workers added bigger steel rods, sealed the cracks and built a gutter to lead the rain away.
 
-An engineer named Niels Nielsen began to care for the face at about that time. Every year he went back to repair the seals over the cracks, more than a thousand feet above the lake. His son David started to help him, and later took over the job. The repairs could slow the damage by keeping water out, but they couldn't stop winter from returning.
+In the 1960s a state highway worker named Niels Nielsen began to care for the face. Every year he went back to repair the seals over the cracks, more than a thousand feet above the lake. His son David started to help him, and later took over the job. The repairs could slow the damage by keeping water out, but they couldn't stop winter from returning.
 
 The night of May 2, 2003, was wet and windy, and campers in the park heard loud noises in the darkness. The next morning, people looked up and saw no nose, no chin and no forehead. The whole face had broken away from the cliff and fallen. At the bottom lay a fan of shattered granite.
 
