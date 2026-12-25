@@ -75,6 +75,22 @@ export interface AskContext {
 	readonly games: (lesson: CourseLesson) => readonly GameSpec[]
 }
 
+/** The words of a thing that is only words, or null when it has a picture. */
+export function wordsOf(visual: Visual): string | null {
+	if (visual.t === "text") return visual.text
+	if (visual.t !== "course") return null
+	const { v } = visual
+	if (v.picture || v.dots !== undefined || v.shape || v.token || v.model) return null
+	return String(v.letter ?? v.numeral ?? v.text ?? "") || null
+}
+
+/** How big words can be drawn in a thing, as a share of its radius: smaller the more there are. */
+export function wordSize(words: string): number {
+	const longest = Math.max(...words.split(/\s+/).map((word) => word.length))
+	const across = Math.max(longest, Math.sqrt(words.length * 2.4))
+	return Math.min(0.95, 2.5 / across)
+}
+
 /** The longest name that still reads on something that moves. */
 export const LONGEST = 34
 export const ROUNDS_PER_GAME = 5

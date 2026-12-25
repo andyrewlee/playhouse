@@ -23,7 +23,7 @@ import type { Visual } from "../../engine/types"
 import { REVIEW_NOTE } from "../../parent/plan"
 import type { Fit } from "../../play/bodies"
 import type { Asking, Missed, PlayEvent } from "../../play/engine"
-import { questionsFor, type Question } from "../../play/questions"
+import { questionsFor, wordSize, wordsOf, type Question } from "../../play/questions"
 import { Snap, Stage, type StageReport } from "../../play/stage"
 import { addAttemptsAtom } from "../../state/atoms"
 import { MarkDone, Settings } from "../atoms"
@@ -623,28 +623,12 @@ const Over = (h: H, props: PlayProps, model: PlayModel) =>
 			),
 		)
 
-/** The words of a thing that is only words, or null when it has a picture. */
-function wordsOf(visual: Visual): string | null {
-	if (visual.t === "text") return visual.text
-	if (visual.t !== "course") return null
-	const { v } = visual
-	if (v.picture || v.dots !== undefined || v.shape || v.token || v.model) return null
-	return String(v.letter ?? v.numeral ?? v.text ?? "") || null
-}
-
-/** Words as big as the thing they are in allows. */
-const fit = (words: string) => {
-	const longest = Math.max(...words.split(/\s+/).map((word) => word.length))
-	const across = Math.max(longest, Math.sqrt(words.length * 2.4))
-	return Math.min(0.95, 2.5 / across).toFixed(3)
-}
-
 const Face = (h: H, visual: Visual, unit = "var(--r)") => {
 	const words = wordsOf(visual)
 	return words === null
 		? sx(h.span, undefined, s.picture).children(Art(h, visual, { place: "choice" }))
 		: sx(h.span, undefined, s.words)
-				.style({ fontSize: `calc(${unit} * ${fit(words)})` })
+				.style({ fontSize: `calc(${unit} * ${wordSize(words).toFixed(3)})` })
 				.children(words)
 }
 

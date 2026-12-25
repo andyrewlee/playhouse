@@ -21,7 +21,7 @@ import {
 } from "@playhouse/curriculum"
 import { makeRng, shuffle, type Rng } from "../engine/rng"
 import type { Visual } from "../engine/types"
-import { spokenQuestion, type Item, type Question } from "./questions"
+import { spokenQuestion, wordSize, wordsOf, type Item, type Question } from "./questions"
 
 export const HEIGHT = 1000
 
@@ -218,6 +218,11 @@ interface Offer {
 
 const PACE = { slow: 0.65, steady: 1, fast: 1.5 } as const
 const SIZE = { small: 0.78, medium: 1, big: 1.25 } as const
+/** The smallest words a child can read as they move: about 15 pixels on a phone. */
+const READABLE = 25
+/** Letters to read among the answers before things slow down for them, and how far they do. */
+const EASY_LETTERS = 40
+const SLOWEST = 0.5
 const HERO_R = 78
 const GROUND = 850
 const JUMP_UP = 1450
@@ -315,7 +320,9 @@ export class Play {
 	stars = 0
 
 	private readonly rng: Rng
-	private readonly pace: number
+	/** How fast things go in this game, and in this question: slower when there is more to read. */
+	private readonly usual: number
+	private pace: number
 	private readonly size: number
 	private readonly most: number | undefined
 	private events: PlayEvent[] = []
@@ -365,7 +372,7 @@ export class Play {
 		this.total = questions.length + (second?.length ?? 0)
 		this.width = width
 		this.rng = makeRng(seed)
-		this.pace = PACE[spec.things?.speed ?? "steady"] * (calm ? 0.55 : 1)
+		this.usual = this.pace = PACE[spec.things?.speed ?? "steady"] * (calm ? 0.55 : 1)
 		this.size = SIZE[spec.things?.size ?? "medium"]
 		this.most = spec.things?.atOnce
 		this.turn = this.take(0)
@@ -570,7 +577,13 @@ export class Play {
 				this.rng,
 				Array.from({ length: q.fits.length + q.others.length }, (_, i) => i),
 			)
-		this.slots = this.slotsFor(q)
+		const letters = this.offers().map(({ item }) => wordsOf(item.visual)?.length ?? 0)
+		const load = letters
+			.toSorted((a, b) => b - a)
+			.slice(0, 4)
+			.reduce((a, b) => a + b, 0)
+		this.pace = this.usual * clamp(EASY_LETTERS / Math.max(1, load), SLOWEST, 1)
+		this.slots = this.lanesFor(this.slotsFor(q))
 		if (q.aim === "sort" && !this.serial) this.layBins(q)
 		this.fill()
 		this.version++
@@ -599,6 +612,24 @@ export class Play {
 		const usual = { every: 5, sort: 4, make: Math.max(3, Math.min(5, all)), do: 3 }[q.aim]
 		const most = this.most ?? usual
 		return this.endless ? most : Math.min(most, all)
+	}
+
+	/** Fewer side by side, two at least, when the words on them would be too small to read. */
+	private lanesFor(slots: number): number {
+		const lanes = this.waves || (this.you !== "hop" && ["fall", "rise", "arc"].includes(this.path))
+		if (!lanes || this.you === "body") return slots
+		const smallest = Math.min(
+			...this.offers().map(({ item }) => wordSize(wordsOf(item.visual) ?? "")),
+		)
+		let n = slots
+		while (n > 2 && this.laneR(n) * smallest < READABLE) n--
+		return n
+	}
+
+	/** How big a thing is when `n` come side by side. */
+	private laneR(n: number): number {
+		const share = this.waves || n <= 3 ? 0.42 : this.path === "arc" ? 0.62 : 0.7
+		return Math.min(150 * this.size, (share * this.width) / n)
 	}
 
 	private layBins(q: Extract<Question, { aim: "sort" }>): void {
@@ -804,7 +835,7 @@ export class Play {
 			return { x: wrap(w + r + gap * slot - speed * age + 2 * r, loop) - 2 * r, y: GROUND - 345, r }
 		}
 		if (this.waves) {
-			const r = Math.min(most, (0.42 * w) / n)
+			const r = this.laneR(n)
 			const y = -r + 190 * this.pace * age
 			return { x: (w * (slot + 0.5)) / n, y: this.path === "rise" ? HEIGHT - y : y, r }
 		}
@@ -832,7 +863,7 @@ export class Play {
 			}
 			case "fall":
 			case "rise": {
-				const r = Math.min(most, ((n > 3 ? 0.7 : 0.42) * w) / n)
+				const r = this.laneR(n)
 				const loop = bottom + 2 * r
 				const y = wrap(165 * this.pace * age + (slot % 2 ? loop / 2 : 0) + slot * 37, loop) - r
 				const x = clamp((w * (slot + 0.5)) / n, r, w - r)
@@ -846,7 +877,7 @@ export class Play {
 				return { x: slot % 2 ? w - x : x, y: top + row * (slot + 0.5), r }
 			}
 			case "arc": {
-				const r = Math.min(most, ((n > 3 ? 0.62 : 0.42) * w) / n)
+				const r = this.laneR(n)
 				const p = wrap(age / (3.6 / this.pace) + slot / n + 0.1, 1)
 				const lean = (slot % 2 ? -1 : 1) * 0.35 * (w / n) * (p - 0.5)
 				return {

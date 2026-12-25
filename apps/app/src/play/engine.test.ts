@@ -15,7 +15,7 @@ import {
 	type You,
 } from "@playhouse/curriculum"
 import { HEIGHT, Play, STILL, type Input, type March, type PlayEvent } from "./engine"
-import { fromRound } from "./questions"
+import { fromRound, wordSize } from "./questions"
 
 const ROUNDS: Readonly<Record<Aim, PlayRound>> = {
 	pick: {
@@ -153,6 +153,50 @@ describe("every mix of the blocks", () => {
 			}
 		}
 		expect([...new Set(bad)]).toEqual([])
+	})
+})
+
+describe("words to read while moving", () => {
+	const long = [
+		"a snowy mountaintop",
+		"the bottom of the sea",
+		"a hot dry desert",
+		"a city street",
+	].map((text) => ({ text }))
+	const words = (you: You, path: Path, choices: { text: string }[]) =>
+		new Play({
+			spec: { you, things: { path } },
+			questions: [fromRound({ aim: "pick", say: "Where does it live?", choices, answer: 1 })],
+			seed: 3,
+			width: 620,
+		})
+
+	test("are big enough on a phone, with fewer to choose from if need be, the right one among them", () => {
+		for (const [you, path] of [
+			["slide", "fall"],
+			["hands", "arc"],
+			["hands", "rise"],
+		] as const) {
+			const made = words(you, path, long)
+			made.step(0.05)
+			for (const thing of made.things)
+				expect(thing.r * wordSize(thing.item.label)).toBeGreaterThanOrEqual(25)
+			expect(made.things.length).toBeGreaterThan(1)
+			expect(made.things.some((thing) => made.isRight(thing.key))).toBe(true)
+		}
+	})
+
+	test("come more slowly than single words", () => {
+		const fell = (choices: { text: string }[]) => {
+			const made = words("slide", "fall", choices)
+			made.step(0.05)
+			const from = made.things[0]!.y
+			for (let i = 0; i < 20; i++) made.step(0.05)
+			return made.things[0]!.y - from
+		}
+		expect(fell(long)).toBeLessThan(
+			fell(["sea", "sand", "ice", "town"].map((text) => ({ text }))) * 0.7,
+		)
 	})
 })
 
