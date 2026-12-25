@@ -75,80 +75,116 @@
       },
       {
         "type": "order",
-        "say": "Put these events from the story in order.",
+        "say": "Put these events in order.",
         "items": [
           {"text": "Caleb hands out life jackets from the dock."},
           {"text": "Caleb tips over and finds he can stand."},
-          {"text": "The wind comes up and a girl drifts toward the red buoy."},
-          {"text": "Caleb paddles out and tows her back."},
+          {"text": "The wind comes up, and a girl drifts toward the red buoy."},
+          {"text": "Caleb calls Ruth on the radio and hears only static."},
+          {"text": "Caleb paddles out and tows the girl back."},
           {"text": "Ruth paints Caleb's name on the staff board."}
         ],
         "hints": [
-          "Use the episode headings: Monday, Thursday, Saturday. Which day is each event?",
-          "On Saturday, what has to happen before Caleb can paddle out?"
-        ],
-        "praise": "Yes. You followed the plot episode by episode."
+          "Use the three headings: Monday, Thursday, Saturday. Which day is each event?",
+          "What does Caleb try on Saturday before he goes himself?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why does Caleb stay on the dock on Monday?",
+        "say": "Which event is the climax, and why?",
         "options": [
-          {"text": "Ruth won't let assistants paddle."},
-          {"text": "He thinks kayaking is boring."},
-          {"text": "A canoe tipped over with him at camp when he was eight."}
+          {"text": "Ruth paints his name, because it is the end of the story."},
+          {"text": "Caleb tips over on Thursday, because he falls in the water."},
+          {"text": "Caleb paddles out to the girl, because the tension is highest and he could still freeze."},
+          {"text": "The wind comes up, because that is when the weather changes."},
+          {"text": "Caleb remembers the canoe, because it is the saddest part."}
         ],
         "answer": 2,
         "hints": [
-          "Find the sentence that says when Caleb was last in a boat.",
-          "What happened to him at summer camp, and how long did it feel?"
+          "At which event is your heart beating fastest?",
+          "Which moment decides how the story turns out?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Match what Thursday or Monday sets up to where it matters on Saturday.",
+        "items": [
+          {"text": "He practices keeping the kayak straight."},
+          {"text": "He learns the rule about the red buoy."},
+          {"text": "He remembers four seconds that felt like four minutes."}
         ],
-        "praise": "Right. The setup tells us where his fear comes from."
+        "spots": [{"text": "He thinks about his fear, then goes anyway."}, {"text": "He sees that the drifting girl is in danger."}, {"text": "He reaches her without being blown off course."}],
+        "answer": [2, 1, 0],
+        "layout": "column",
+        "hints": [
+          "For each one, ask: what does this give Caleb that he needs later?",
+          "Which Saturday moment uses a rule, which uses a skill, and which uses a memory?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which event is the climax, the moment of greatest tension?",
+        "say": "Suppose the Thursday episode were cut. Which parts of Saturday would stop making sense? Choose every one.",
         "options": [
-          {"text": "Ruth explains the rule about the red buoy."},
-          {"text": "Caleb paddles out to reach the girl before the red buoy."},
-          {"text": "Ruth paints Caleb's name on the staff board."}
+          {"text": "Caleb keeps the kayak straight \"the way he had practiced.\""},
+          {"text": "The wind comes up."},
+          {"text": "Caleb knows what is past the red buoy."},
+          {"text": "Ruth is out of radio range."},
+          {"text": "The girl is crying."}
         ],
-        "answer": 1,
+        "answer": [0, 2],
         "hints": [
-          "Where in the story is your heart beating fastest?",
-          "Which moment could still go either way: Caleb freezes, or Caleb goes?"
-        ],
-        "praise": "Yes. That is where the tension peaks and the story turns."
-      },
-      {
-        "type": "choose",
-        "say": "How does the Thursday episode set up Saturday?",
-        "options": [
-          {"text": "Caleb learns tipping over is not a disaster, and he practices keeping the kayak straight."},
-          {"text": "Caleb learns the name of every kayak."},
-          {"text": "Ruth takes a group of tourists to see the herons."}
-        ],
-        "answer": 0,
-        "hints": [
-          "On Saturday, what does Caleb do the way he had practiced?",
-          "What does Caleb find out about falling in when his foot hits the bottom?"
-        ],
-        "praise": "Right. Thursday gives Caleb what he needs on Saturday, so the climax is believable."
+          "What does Caleb learn or practice on Thursday?",
+          "Which parts would happen no matter what Caleb did that week?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Is this Caleb at the start of the story, or at the end?",
-        "bins": [{"text": "Start"}, {"text": "End"}],
+        "say": "How does Caleb respond in each episode?",
+        "bins": [{"text": "Monday"}, {"text": "Thursday"}, {"text": "Saturday"}],
         "items": [
-          {"text": "Says he is fine and stays on the dock", "bin": 0},
-          {"text": "Remembers four seconds as four minutes", "bin": 0},
-          {"text": "Speaks in the calmest voice he has ever used", "bin": 1},
-          {"text": "Zips up his life jacket and paddles out", "bin": 1}
+          {"text": "Says he is really fine", "bin": 0},
+          {"text": "Laughs after he stands up in the water", "bin": 1},
+          {"text": "Uses the calmest voice he has ever used", "bin": 2},
+          {"text": "Stays on the dock all day", "bin": 0},
+          {"text": "Gets in because one more \"I'm fine\" seems worse", "bin": 1},
+          {"text": "Acts while he is still afraid", "bin": 2}
         ],
         "hints": [
-          "Which actions avoid the water, and which go toward it?",
-          "Which ones happen on Monday, and which on Saturday?"
+          "When does he avoid the water? When does he try it with help?",
+          "When does somebody else need him?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Lena writes, \"By Saturday, Caleb isn't scared of the water anymore.\" Which sentence fits the evidence better?",
+        "options": [
+          {"text": "Caleb still remembers his fear, but he acts anyway."},
+          {"text": "Caleb was never really scared."},
+          {"text": "Caleb is just as stuck as he was on Monday."},
+          {"text": "Caleb is brave because Ruth tells him to go."},
+          {"text": "Lena is right."}
         ],
-        "praise": "Yes. You can show how Caleb changed with evidence from both ends."
+        "answer": 0,
+        "hints": [
+          "What does he think about just before he zips up his life jacket?",
+          "Did the fear change, or did what he does about it change?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why does the author make the radio give only static?",
+        "options": [
+          {"text": "To show that Ruth is careless."},
+          {"text": "To explain how radios work near water."},
+          {"text": "So the reader forgets about Ruth."},
+          {"text": "So Caleb has to decide by himself, and the tension climbs."},
+          {"text": "To give Caleb time to rest."}
+        ],
+        "answer": 3,
+        "hints": [
+          "What would have happened if Ruth had answered?",
+          "Who is left to help the girl? How does that make you feel as a reader?"
+        ]
       },
       {
         "type": "done",

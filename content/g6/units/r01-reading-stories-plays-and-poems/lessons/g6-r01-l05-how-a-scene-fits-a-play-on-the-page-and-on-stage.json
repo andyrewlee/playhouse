@@ -77,82 +77,117 @@
         "show": {"text": "Scene 1: set up. Scene 2: turn. Scene 3: resolve."}
       },
       {
-        "type": "choose",
-        "say": "What job does Scene 1 do in Lights Out?",
-        "options": [
-          {"text": "It is the turning point, when everyone starts talking."},
-          {"text": "It sets up the problem: nobody listens to Grandpa Oscar."},
-          {"text": "It shows how the family's evening ends."}
+        "type": "place",
+        "say": "Match each scene to its job in the play.",
+        "items": [
+          {"text": "Scene 1"},
+          {"text": "Scene 2"},
+          {"text": "Scene 3"}
         ],
-        "answer": 1,
+        "spots": [{"text": "Shows that the change lasts, because they choose it"}, {"text": "Sets up the problem: nobody looks at Grandpa"}, {"text": "Turns the family from their screens to each other"}],
+        "answer": [1, 2, 0],
+        "layout": "column",
         "hints": [
-          "What is everyone doing when Grandpa asks his first question?",
-          "Does anything change for the family yet, or is the problem just starting?"
-        ],
-        "praise": "Yes. Scene 1 shows the problem the rest of the play works on."
-      },
-      {
-        "type": "choose",
-        "say": "Why is Scene 2 the turning point of the play?",
-        "options": [
-          {"text": "The power comes back on and the TV blares."},
-          {"text": "Mom finishes her work for the night."},
-          {"text": "The blackout takes away the screens, and the family finally listens to Grandpa."}
-        ],
-        "answer": 2,
-        "hints": [
-          "What can the family do in Scene 2 that they couldn't in Scene 1?",
-          "What does Ava do with her phone near the end of Scene 2?"
-        ],
-        "praise": "Right. Scene 2 is where the family changes direction."
+          "What are people holding at the start of each scene?",
+          "In which scene is the dark forced on them? In which one do they pick it?"
+        ]
       },
       {
         "type": "order",
-        "say": "Put these moments of the play in order.",
+        "say": "Put these moments in order.",
         "items": [
-          {"text": "Grandpa offers to teach a card game, and nobody looks up."},
-          {"text": "Thunder cracks and the stage goes dark."},
-          {"text": "Grandpa tells about the winter the power was out for eleven days."},
-          {"text": "Ava asks Grandpa what else they don't know."},
-          {"text": "The lights come back on."},
-          {"text": "Noah switches the lights off again."}
+          {"text": "Grandpa offers to teach a game, and nobody looks up."},
+          {"text": "Thunder cracks, and the stage goes dark."},
+          {"text": "Grandpa tells about eleven days without power."},
+          {"text": "Ava asks what else they don't know."},
+          {"text": "The lights snap back on."},
+          {"text": "Noah switches the lights off."}
         ],
         "hints": [
-          "Which moments are in Scene 1, which in Scene 2 and which in Scene 3?",
-          "In Scene 2, does Ava ask her question before or after Grandpa tells about the long winter?"
-        ],
-        "praise": "Yes. You followed how the scenes build on each other."
+          "Which moments belong to Scene 1, to Scene 2 and to Scene 3?",
+          "Does Ava ask her question before or after she hears about the long winter?"
+        ]
       },
       {
         "type": "choose",
-        "say": "At the end, Noah switches the lights off. How does that fit the structure of the play?",
+        "say": "Why does Scene 1 end in total darkness, and not Scene 2 begin with it?",
         "options": [
-          {"text": "It echoes the blackout: now the family chooses the dark that the storm forced on them."},
-          {"text": "It shows Noah is afraid of bright light."},
-          {"text": "It warns that the power is about to go out again."}
+          {"text": "Because the actors need a rest."},
+          {"text": "Because the storm is over."},
+          {"text": "Because the play is a comedy."},
+          {"text": "Because Scene 2 happens on a different day."},
+          {"text": "Because it leaves the audience wondering what will happen next."}
         ],
-        "answer": 0,
+        "answer": 4,
         "hints": [
-          "When else in the play was the room dark? Who chose it then?",
-          "What did the darkness lead to in Scene 2? Why would Noah want that again?"
+          "You are in the audience, and everything goes black. What do you want to know?",
+          "How would it feel if the dark came only after a break?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which lines from Scene 2 carry the play's theme most clearly? Choose every one.",
+        "options": [
+          {"text": "\"My phone's at four percent.\""},
+          {"text": "\"Nobody asks old men things. They just tell them to sit down.\""},
+          {"text": "\"Okay. I'm asking. What else don't we know?\""},
+          {"text": "\"Grandpa, you're fast.\""},
+          {"text": "\"It's dead. Everything's dead.\""}
         ],
-        "praise": "Right. The last action answers the middle of the play and shows the change lasts."
+        "answer": [1, 2],
+        "hints": [
+          "What does the play say about the people in front of us?",
+          "Which lines are about asking and listening, not about the power?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The lights come back on, and Noah switches them off. How does this fit the whole play?",
+        "options": [
+          {"text": "It shows that Noah is tired and wants to sleep."},
+          {"text": "It repeats the dark of Scene 2, but this time the family chooses it."},
+          {"text": "It warns that the storm is coming back."},
+          {"text": "It shows that Noah wants to save power."},
+          {"text": "It starts a new problem for Scene 4."}
+        ],
+        "answer": 1,
+        "hints": [
+          "When was the room dark before? Who chose it that time?",
+          "What did the dark lead to? What does Noah say he wants?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Which do you only get from the script on the page, and which only from a performance?",
-        "bins": [{"text": "Only on the page"}, {"text": "Only in a performance"}],
+        "say": "Who decides each thing?",
+        "bins": [{"text": "The script gives it"}, {"text": "The performers choose it"}],
         "items": [
-          {"text": "The cast list telling you Grandpa Oscar is Mom's father", "bin": 0},
-          {"text": "The written setting in italics at the start of each scene", "bin": 0},
-          {"text": "The real slap of a card on the table", "bin": 1},
-          {"text": "How many seconds the silence in the dark actually lasts", "bin": 1}
+          {"text": "That Ava puts her phone face down", "bin": 0},
+          {"text": "How many seconds the long pause lasts", "bin": 1},
+          {"text": "That the room has a flashlight and two candles", "bin": 0},
+          {"text": "How sad or funny \"You never asked\" sounds", "bin": 1},
+          {"text": "That Grandpa shrugs after \"You never asked\"", "bin": 0},
+          {"text": "How loudly the card is slapped", "bin": 1}
         ],
         "hints": [
-          "An audience never sees the printed script. What would they miss?",
-          "A reader can't hear sounds or time a pause. What do they have to imagine?"
+          "Look in the italics and the parentheses. Which of these can you point to?",
+          "For the rest, could two groups of actors do it differently and both be right?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Leo says, \"Scene 2 is when the power goes out and they play cards.\" Leo was asked for the scene's job. What would fix the answer?",
+        "options": [
+          {"text": "Say what the scene does for the play: the family finally listens, so they can change."},
+          {"text": "Add more events from the scene."},
+          {"text": "Say that Scene 2 is the longest scene."},
+          {"text": "Say whether the scene is funny."},
+          {"text": "Nothing. That is its job."}
         ],
-        "praise": "Yes. Reading and watching each give you something the other can't."
+        "answer": 0,
+        "hints": [
+          "Does Leo tell what happens, or why the scene is there?",
+          "What would the play lose if you skipped from Scene 1 to Scene 3?"
+        ]
       },
       {
         "type": "done",

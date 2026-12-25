@@ -76,80 +76,117 @@
         "show": {"text": "What the narrator believes, and what the reader can see"}
       },
       {
-        "type": "choose",
-        "say": "Owen numbers his reasons as evidence. What does that show about how the author builds his point of view?",
-        "options": [
-          {"text": "Owen is sure he is right and builds a case against Mrs. Kowalski."},
-          {"text": "Owen is a fair judge who has checked all the facts."},
-          {"text": "Owen secretly likes Mrs. Kowalski from the start."}
+        "type": "sort",
+        "say": "Sort each one: a fact Owen reports, what Owen decides it means, or what only the reader works out.",
+        "bins": [{"text": "Fact Owen reports"}, {"text": "What Owen decides"}, {"text": "What the reader works out"}],
+        "items": [
+          {"text": "She sits in the window every afternoon.", "bin": 0},
+          {"text": "She hates kids.", "bin": 1},
+          {"text": "She fixed the bike.", "bin": 2},
+          {"text": "Balls that go over the fence don't come back.", "bin": 0},
+          {"text": "She keeps the balls like a dragon's treasure.", "bin": 1},
+          {"text": "She saves the balls to give them back.", "bin": 2}
         ],
-        "answer": 0,
         "hints": [
-          "How sure does Owen sound in the first paragraph?",
-          "For each piece of evidence, did he check what it means, or decide?"
-        ],
-        "praise": "Yes. The author makes Owen sound like a detective so we see how certain he is."
+          "Which ones could a camera on Birch Court have filmed?",
+          "Of the rest, which does Owen say himself, and which does he never figure out?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which of these does the reader understand better than Owen does?",
+        "say": "Why does the author have Owen number his reasons as \"evidence\"?",
         "options": [
-          {"text": "Owen's bike chain snapped in front of her house."},
-          {"text": "The note signed K came from Mrs. Kowalski."},
-          {"text": "Dante lost a soccer ball in June."}
+          {"text": "To prove that Owen is right about her."},
+          {"text": "To make the story easier to read aloud."},
+          {"text": "To show how sure he is, and to let the reader test each reason."},
+          {"text": "To show that Owen is lying."},
+          {"text": "To show that Owen likes math."}
+        ],
+        "answer": 2,
+        "hints": [
+          "How does Owen sound when he counts his reasons?",
+          "Does each reason prove that she hates kids? Why would an author let you see that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which clues point to Mrs. Kowalski as the one who fixed the bike? Choose every one.",
+        "options": [
+          {"text": "She said the chain was rusted through."},
+          {"text": "The card is signed K."},
+          {"text": "Dante lost a soccer ball in June."},
+          {"text": "Her garage has a workbench with about a hundred tools."},
+          {"text": "Her grass is like a golf course."}
+        ],
+        "answer": [0, 1, 3],
+        "hints": [
+          "Which details are about bikes, tools or the note?",
+          "Which ones would help a detective, and which are just more of Owen's complaints?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "\"Probably somebody named Kevin.\" Why is this line funny, and what does it do?",
+        "options": [
+          {"text": "Kevin is a funny name, so it is just a joke."},
+          {"text": "It tells the reader who really fixed the bike."},
+          {"text": "It shows that Owen can't spell."},
+          {"text": "The reader sees the answer that Owen's belief keeps him from seeing."},
+          {"text": "It shows that Owen is hiding what he knows."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Whose name on Birch Court starts with K?",
+          "Why doesn't Owen even think of her?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "The same three things appear in both texts. Match each to what it means to the poem's speaker.",
+        "items": [
+          {"text": "the window"},
+          {"text": "the shouting about the lawn"},
+          {"text": "the lost balls"}
+        ],
+        "spots": [{"text": "I can't throw them back, so I save them."}, {"text": "I listen here, because they remind me of my son."}, {"text": "It is easier than asking them to stay."}],
+        "answer": [1, 2, 0],
+        "layout": "column",
+        "hints": [
+          "In the poem, what does she say she is really guarding?",
+          "Which three things does she find hard to say? What does she do instead?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How does the author show that Owen starts to change at the end?",
+        "options": [
+          {"text": "Owen says he was wrong about her."},
+          {"text": "Owen thanks her for the chain."},
+          {"text": "Owen stops riding past her house."},
+          {"text": "Dante tells Owen that she is nice."},
+          {"text": "Owen stays off the lawn and waves, though he says he doesn't know why."}
+        ],
+        "answer": 4,
+        "hints": [
+          "Look at what Owen does in the last lines, not only at what he says.",
+          "Does he ever admit that he has changed? How do you know he has?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Mia says, \"Owen is lying, so we can't trust him.\" What is a better way to say it?",
+        "options": [
+          {"text": "Owen tells the truth about everything, so we can trust all of it."},
+          {"text": "Owen reports what he saw but gets the meaning wrong."},
+          {"text": "Owen makes up the yelling and the staring."},
+          {"text": "Owen knows the truth and hides it from us."},
+          {"text": "The author forgot to tell us the truth."}
         ],
         "answer": 1,
         "hints": [
-          "Which one does Owen get wrong when he guesses?",
-          "Owen guesses somebody named Kevin. Whose name really starts with that letter?"
-        ],
-        "praise": "Right. The author lets the reader solve what Owen can't."
-      },
-      {
-        "type": "sort",
-        "say": "Is each one what Owen believes, or what the reader can infer?",
-        "bins": [{"text": "What Owen believes"}, {"text": "What the reader can infer"}],
-        "items": [
-          {"text": "Mrs. Kowalski hates kids.", "bin": 0},
-          {"text": "She is making a list of kids who cut across her yard.", "bin": 0},
-          {"text": "She fixed the bike chain.", "bin": 1},
-          {"text": "She cleans the lost balls to give them back.", "bin": 1}
-        ],
-        "hints": [
-          "Which ones does Owen say outright, and which does he never figure out?",
-          "Think about the K on the note and the box in the garage."
-        ],
-        "praise": "Yes. You can read around the narrator."
-      },
-      {
-        "type": "choose",
-        "say": "In the poem The Window, why does the speaker shout about the lawn?",
-        "options": [
-          {"text": "She cares more about her grass than anything else."},
-          {"text": "The children keep breaking her windows."},
-          {"text": "It is easier than inviting the children to come in."}
-        ],
-        "answer": 2,
-        "hints": [
-          "Find the stanza that says what she is really guarding.",
-          "What three words does she find it hard to say?"
-        ],
-        "praise": "Right. The poem shows the same shouting from the inside."
-      },
-      {
-        "type": "choose",
-        "say": "How does the author show Owen's point of view starting to change at the end?",
-        "options": [
-          {"text": "Owen says she hates kids."},
-          {"text": "Owen asks Dante's brother about the bike."},
-          {"text": "Owen stays off her lawn and waves to her."}
-        ],
-        "answer": 2,
-        "hints": [
-          "Look at the last two paragraphs. What does Owen do, not say?",
-          "Does Owen still ride on her grass?"
-        ],
-        "praise": "Yes. His actions change before his words do."
+          "Did she really yell and really sit in the window?",
+          "So where does Owen go wrong: in what he saw, or in what he thinks it means?"
+        ]
       },
       {
         "type": "done",

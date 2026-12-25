@@ -92,7 +92,7 @@ and opens.
 
 ### Step 2. Read twice: one story, one poem (10 min)
 
-**Do:** Tell your child the story happens on a real day: Black Sunday, April 14, 1935, one of the worst dust storms of the Dust Bowl, when drought and wind blew away the dry soil of the Great Plains. Take turns by paragraph through the story. Then your child reads the poem aloud twice: once for the words, once slowly, pausing at each line break and longer between stanzas.
+**Do:** Tell your child the story happens on a real day: Black Sunday, April 14, 1935, one of the worst dust storms of the Dust Bowl, when drought and wind blew away the dry soil of the Great Plains. Take turns by paragraph through the story. ("After dinner" here means after the big midday meal, which is what farm families called dinner, so the storm comes in the afternoon.) Then your child reads the poem aloud twice: once for the words, once slowly, pausing at each line break and longer between stanzas.
 
 **Say:** "Read the poem as if the gardener is talking to you."
 

@@ -78,82 +78,118 @@
         "show": {"text": "Same theme, different forms"}
       },
       {
-        "type": "choose",
-        "say": "What theme do The Coffee Can Garden and What the Gardener Knows share?",
-        "options": [
-          {"text": "Dust storms were dangerous in 1935."},
-          {"text": "Hope is something you do, even when times are hard."},
-          {"text": "Gardening is a relaxing hobby."}
-        ],
-        "answer": 1,
-        "hints": [
-          "Which one is a sentence about life that fits both texts, not a fact about one?",
-          "What does the mother do the morning after the storm? What does the gardener do every spring?"
-        ],
-        "praise": "Yes. Both texts say hope is an action, not just a feeling."
-      },
-      {
         "type": "sort",
-        "say": "Which belongs to the story, and which to the poem?",
-        "bins": [{"text": "Story"}, {"text": "Poem"}],
+        "say": "Put each feature where it goes in the Venn diagram.",
+        "bins": [{"text": "Story only"}, {"text": "Poem only"}, {"text": "Both"}],
         "items": [
-          {"text": "A real date and place in history", "bin": 0},
-          {"text": "Characters who talk to each other", "bin": 0},
-          {"text": "A plot with a dangerous event", "bin": 0},
-          {"text": "Stanzas and line breaks", "bin": 1},
-          {"text": "Seeds called small hard promises", "bin": 1},
-          {"text": "A speaker who says hope is not a feeling", "bin": 1}
+          {"text": "a real date and place", "bin": 0},
+          {"text": "stanzas and line breaks", "bin": 1},
+          {"text": "seeds planted anyway", "bin": 2},
+          {"text": "characters who talk to each other", "bin": 0},
+          {"text": "a speaker who could be anyone", "bin": 1},
+          {"text": "something green at the end", "bin": 2},
+          {"text": "a father who doubts", "bin": 0}
         ],
         "hints": [
-          "Which text names a day in 1935? Which text is written in groups of lines?",
-          "Which text has Nell and her parents in it?"
-        ],
-        "praise": "Right. Each form uses its own tools."
+          "Look back at each text. Can you find it in one of them, or in both?",
+          "What do the mother and the gardener both do? What do they both see later?"
+        ]
       },
       {
         "type": "choose",
-        "say": "How does the story get its theme across?",
+        "say": "Which sentence is a theme that both texts share?",
         "options": [
-          {"text": "By listing rules about hope at the beginning."},
-          {"text": "Through a speaker talking to the reader in stanzas."},
-          {"text": "Through what the mother does after the storm and what she tells Nell."}
-        ],
-        "answer": 2,
-        "hints": [
-          "A story shows its theme through characters and events. Which character's actions carry it?",
-          "What does Nell's mother do with the coffee can the next morning, and what does she say?"
-        ],
-        "praise": "Yes. The story shows the theme through a character's choice."
-      },
-      {
-        "type": "choose",
-        "say": "In the poem, what are the small hard promises the gardener buries every spring?",
-        "options": [
-          {"text": "Seeds"},
-          {"text": "Rocks"},
-          {"text": "Letters"}
+          {"text": "Hope is something you do, even when times are hard."},
+          {"text": "Both are about seeds."},
+          {"text": "Dust storms were dangerous in 1935."},
+          {"text": "If you plant a seed, it will always grow."},
+          {"text": "Gardeners should not plant in dry ground."}
         ],
         "answer": 0,
         "hints": [
-          "What do gardeners bury in the ground in spring?",
-          "What comes up green in the last stanza?"
+          "Which ones are only a topic, or a fact about one text?",
+          "The poem says, \"if it comes.\" Does it promise that every seed will grow?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Match each line from the story to a line from the poem that says nearly the same thing.",
+        "items": [
+          {"text": "\"But I can decide what I do the morning after.\""},
+          {"text": "\"Nothing grows if nobody plants it.\""},
+          {"text": "The wheat had failed three years running."}
         ],
-        "praise": "Right. Calling seeds promises shows that planting is an act of hope."
+        "spots": [{"text": "\"ground that has broken every promise back\""}, {"text": "\"It is a thing you do with your hands\""}, {"text": "\"I bury them anyway\""}],
+        "answer": [1, 2, 0],
+        "layout": "column",
+        "hints": [
+          "Which lines are about ground that has let people down?",
+          "Which line is about putting seeds in, and which is about choosing to act?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which line from the story says nearly the same thing as the poem's line, It is a thing you do with your hands?",
+        "say": "Why might the poet call seeds \"small hard promises\"?",
         "options": [
-          {"text": "\"Don't get your hopes up.\""},
-          {"text": "\"Windows!\" her mother cried."},
-          {"text": "\"But I can decide what I do the morning after.\""}
+          {"text": "Because seeds can talk."},
+          {"text": "Because the gardener promised to buy them."},
+          {"text": "Because planting one is trusting that something will come later."},
+          {"text": "Because promises are always kept."},
+          {"text": "Because the ground is hard in winter."}
         ],
         "answer": 2,
         "hints": [
-          "The poem says hope is something you do. Which line is about choosing an action?",
-          "What does the mother say when Nell asks why she is watering the can?"
+          "What does a seed look and feel like? What might it turn into?",
+          "When you make or believe a promise, what are you hoping for?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How does each text get the theme across?",
+        "options": [
+          {"text": "The story says it in stanzas; the poem shows it with a storm."},
+          {"text": "Both list rules about hope."},
+          {"text": "The story has a theme; the poem has only images."},
+          {"text": "The story shows it through what the mother does; the poem's speaker nearly says it outright."},
+          {"text": "The poem uses characters who argue; the story uses one speaker."}
         ],
-        "praise": "Yes. Both lines say hope is a choice you act on."
+        "answer": 3,
+        "hints": [
+          "Who carries the idea in the story? What does she do?",
+          "Read the first line of the poem's second stanza. How close is it to saying the theme?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentences belong in an objective summary of The Coffee Can Garden? Choose every one.",
+        "options": [
+          {"text": "Nell's mother plants zinnia seeds in a coffee can."},
+          {"text": "The brave mother saves the seeds."},
+          {"text": "A dust storm turns the afternoon dark."},
+          {"text": "Nell's father is too gloomy."},
+          {"text": "By June, one red zinnia blooms."}
+        ],
+        "answer": [0, 2, 4],
+        "hints": [
+          "Hold up a finger for each opinion word. Which sentences get a finger?",
+          "Brave and gloomy may be fair. Are they things that happened, or what a reader thinks?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Nell's father says, \"Don't get your hopes up.\" Why does the author include him?",
+        "options": [
+          {"text": "To show he is the villain of the story."},
+          {"text": "To explain how dust storms start."},
+          {"text": "To make the reader laugh."},
+          {"text": "To show that he likes picnics."},
+          {"text": "To make the mother's choice stand out against his doubt."}
+        ],
+        "answer": 4,
+        "hints": [
+          "What does the mother do right after a line like that?",
+          "How would the story feel if everybody in it were hopeful?"
+        ]
       },
       {
         "type": "done",

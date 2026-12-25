@@ -84,80 +84,98 @@
         "show": {"text": "Claim + strongest evidence + where it is = a supported answer"}
       },
       {
-        "type": "choose",
-        "say": "Which of these does Field Notes say outright?",
-        "options": [
-          {"text": "The notebook is from 1998."},
-          {"text": "Dana's father has died."},
-          {"text": "Ezra wants to go birding again."}
-        ],
-        "answer": 0,
-        "hints": [
-          "For each one, can you point to a sentence that says exactly that?",
-          "Find the sentence that ends Ezra's first look inside the notebook. What number is there?"
-        ],
-        "praise": "Yes. The story states the date outright, so you can cite it directly."
-      },
-      {
         "type": "sort",
-        "say": "Does the story say each one outright, or only suggest it?",
+        "say": "Does Field Notes say each one outright, or only suggest it?",
         "bins": [{"text": "Says outright"}, {"text": "Suggests"}],
         "items": [
           {"text": "Dana married Ezra's dad in April.", "bin": 0},
-          {"text": "Dana went to the marsh with her father until she was sixteen.", "bin": 0},
           {"text": "Dana's father is no longer alive.", "bin": 1},
-          {"text": "Ezra is starting to warm up to Dana.", "bin": 1}
+          {"text": "Dana went to the marsh until she was sixteen.", "bin": 0},
+          {"text": "Ezra's dad wanted him to go.", "bin": 1},
+          {"text": "Ezra saw the heron catch a fish.", "bin": 0},
+          {"text": "Ezra is warming up to Dana.", "bin": 1}
         ],
         "hints": [
-          "For each one, try to find a sentence that says exactly that.",
-          "Does the story ever say Ezra likes Dana, or does it show him doing something?"
-        ],
-        "praise": "Right. You can tell what the text says from what it suggests."
+          "For each one, can you put your finger on a sentence that says exactly that?",
+          "Raised eyebrows can mean many things. Does the story tell you what they mean, or do you work it out?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which inference about Dana's father does the evidence support best?",
+        "say": "Claim: Dana's father died, and she kept going without him. Which evidence is strongest?",
         "options": [
-          {"text": "He never liked birdwatching."},
-          {"text": "He died, and Dana kept going to the marsh without him."},
-          {"text": "He still goes to the marsh with Dana every Saturday."}
+          {"text": "\"Dana kept her binoculars on the reeds.\""},
+          {"text": "\"First time here alone,\" in shakier handwriting, after he appears on almost every page."},
+          {"text": "\"Dad says patience is a bird's best friend.\""},
+          {"text": "\"I didn't want to the first time either.\""},
+          {"text": "The date at the top of the notebook said 1998."}
         ],
         "answer": 1,
         "hints": [
-          "How often does her father show up in the old notebook entries?",
-          "Read the entry where the handwriting changes. What does it say about who was there?"
-        ],
-        "praise": "Yes. The shaky entry that says she came alone is strong evidence."
+          "Which of these would still be there if her father were alive and well?",
+          "Which one tells you who was missing, and shows how she felt about it?"
+        ]
       },
       {
-        "type": "choose",
-        "say": "Which quote is the strongest evidence that Ezra wants to go birding with Dana again?",
-        "options": [
-          {"text": "\"Ezra pulled the blanket over his head.\""},
-          {"text": "\"Ezra's feet were cold, and he was hungry.\""},
-          {"text": "\"Next Saturday?\""}
+        "type": "order",
+        "say": "Rank the evidence for this claim, strongest first: Ezra wants to go birding with Dana again.",
+        "items": [
+          {"text": "He writes \"Next Saturday?\" and leaves it where she will find it."},
+          {"text": "He keeps the notebook on his knees and reads her old entries."},
+          {"text": "He opens the notebook when she hands it to him at the marsh."}
         ],
-        "answer": 2,
         "hints": [
-          "Which quote is about the future, not about this morning?",
-          "What does Ezra write in the notebook on the last night?"
-        ],
-        "praise": "Right. Only that quote points to one answer: he is asking to go again."
+          "Which one could mean only that he wants to go back?",
+          "Which one happens before he has even seen a bird? What can it prove?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which quote best supports the inference that Dana gives Ezra room instead of pushing him?",
+        "say": "Which quotes support the claim that Dana gives Ezra room instead of pushing him? Choose every one.",
         "options": [
-          {"text": "\"Dana handed him a pair of binoculars.\""},
+          {"text": "\"Dana played the radio and didn't ask him whether he'd had fun.\""},
           {"text": "\"The marsh won't wait.\""},
-          {"text": "\"Dana played the radio and didn't ask him whether he'd had fun.\""}
+          {"text": "\"Dana handed him a pair of binoculars.\""},
+          {"text": "\"I didn't want to the first time either.\""},
+          {"text": "\"Birds keep early hours.\""}
+        ],
+        "answer": [0, 3],
+        "hints": [
+          "In which quotes does Dana hold back, or show she understands how he feels?",
+          "Which quotes would fit just as well if Dana were pushy?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Rosa writes, \"Ezra likes the marsh. The text says, 'Ezra was glad.'\" What is wrong with this evidence?",
+        "options": [
+          {"text": "In the story he is glad that Dana didn't ask if he'd had fun, so it doesn't prove the claim."},
+          {"text": "It isn't copied exactly."},
+          {"text": "It is too short to be a quote."},
+          {"text": "It should come from the first paragraph."},
+          {"text": "Nothing. Glad means he likes it."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Find the sentence just before that one. What is Ezra glad about?",
+          "Does the quote still fit the claim once you read what comes around it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Kwame's answer says: \"The heron amazes Ezra. The text says, 'Ezra realized he had been holding his breath' (paragraph 12).\" What should Kwame add?",
+        "options": [
+          {"text": "A second quote about Ezra's wet sneakers."},
+          {"text": "A sentence about whether Kwame likes birds."},
+          {"text": "A sentence that tells how holding his breath shows amazement."},
+          {"text": "The whole paragraph, copied out."},
+          {"text": "Nothing. The quote explains itself."}
         ],
         "answer": 2,
         "hints": [
-          "Which quote shows Dana choosing not to do something?",
-          "Think about the drive home. What could Dana have asked, but didn't?"
-        ],
-        "praise": "Yes. Not asking is the detail that shows her patience."
+          "An answer has a claim, a quote, where it is, and one more part. Which part is missing?",
+          "What would you say to someone who asks, \"So what does his breath have to do with it?\""
+        ]
       },
       {
         "type": "done",

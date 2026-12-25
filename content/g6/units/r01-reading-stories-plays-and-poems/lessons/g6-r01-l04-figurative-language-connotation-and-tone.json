@@ -83,81 +83,117 @@
       },
       {
         "type": "choose",
-        "say": "The elevator groaned all the way up like an old man climbing stairs. What does this simile suggest about the building?",
+        "say": "The elevator groaned all the way up like an old man climbing stairs. What does the simile suggest?",
         "options": [
-          {"text": "It is brand new and fast."},
-          {"text": "It is full of friendly neighbors."},
-          {"text": "It is old, slow and tired."}
+          {"text": "The elevator is full of old men."},
+          {"text": "The elevator is broken, so they take the stairs."},
+          {"text": "The building is new and fast."},
+          {"text": "Lucia's grandfather lives there."},
+          {"text": "The building is worn out, and moving in feels heavy."}
         ],
-        "answer": 2,
+        "answer": 4,
         "hints": [
-          "What two things are being compared?",
-          "How does an old man sound and move when he climbs stairs?"
-        ],
-        "praise": "Yes. The comparison makes the building feel worn out and unwelcoming."
-      },
-      {
-        "type": "choose",
-        "say": "Lucia's mother calls the room cozy. Lucia calls it a closet. What does the word closet suggest?",
-        "options": [
-          {"text": "The room feels tiny and shut in."},
-          {"text": "The room has plenty of storage."},
-          {"text": "The room is warm and welcoming."}
-        ],
-        "answer": 0,
-        "hints": [
-          "Is Lucia happy or unhappy about the room?",
-          "Would you want to sleep in a closet? What feeling does the word carry?"
-        ],
-        "praise": "Right. Closet has a negative connotation that shows how Lucia feels."
+          "What two things are compared? What do they share?",
+          "How would you feel riding it on your first day?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Does each word or phrase from the story carry a negative or a positive feeling?",
+        "say": "Which feeling does each word or phrase carry in the story?",
         "bins": [{"text": "Negative"}, {"text": "Positive"}],
         "items": [
           {"text": "cramped", "bin": 0},
-          {"text": "car horns snarled", "bin": 0},
-          {"text": "stared at the brick wall", "bin": 0},
           {"text": "glittering", "bin": 1},
+          {"text": "car horns snarled", "bin": 0},
           {"text": "notes drifted like warm water", "bin": 1},
-          {"text": "glowed like a row of fireflies", "bin": 1}
+          {"text": "the building creak and mutter", "bin": 0},
+          {"text": "steady as rain on a farmhouse roof", "bin": 1}
         ],
         "hints": [
-          "Picture each one. Would you want to be near it?",
-          "Animals snarl when they're angry. Fireflies glow on summer nights. Which feels better?"
+          "Would you want to be near each one?",
+          "Whose voice mutters or snarls? What does rain on the farmhouse roof mean to Lucia?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Match each phrase to what it really means here.",
+        "items": [
+          {"text": "\"I'm drowning here.\""},
+          {"text": "\"Then learn to swim.\""},
+          {"text": "as if she were a mailbox"},
+          {"text": "\"It's a closet.\""}
         ],
-        "praise": "Yes. You heard the feeling each word carries."
+        "spots": [{"text": "Learn to handle the new place."}, {"text": "This room is tiny, and I don't like it."}, {"text": "Nobody notices me."}, {"text": "It is all too much for me."}],
+        "answer": [3, 0, 2, 1],
+        "layout": "column",
+        "hints": [
+          "Is there any real water in the apartment? So what does the water stand for?",
+          "How do people treat a mailbox when they walk past one?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Lucia tells her grandmother, I'm drowning here. What does she mean?",
+        "say": "In October, Lucia's mother says, \"It's loud.\" Lucia says, \"It's alive.\" What does the change of word show?",
         "options": [
-          {"text": "She fell into a river."},
-          {"text": "She feels overwhelmed by the city."},
-          {"text": "Her apartment is flooding."}
+          {"text": "The city has become quieter."},
+          {"text": "Lucia hears the same noise but now likes what it means."},
+          {"text": "Lucia didn't hear what her mother said."},
+          {"text": "Lucia still hates the noise."},
+          {"text": "Loud and alive have the same connotation."}
         ],
         "answer": 1,
         "hints": [
-          "Is there any real water in this part of the story?",
-          "How does a person feel when everything is too much at once?"
-        ],
-        "praise": "Right. It's a metaphor for feeling overwhelmed."
+          "Did the sound change, or did something else?",
+          "Would you use alive for something you want to get away from?"
+        ]
       },
       {
         "type": "choose",
-        "say": "How does the tone change from the first week to the end of the story?",
+        "say": "Which sentence would best fit the tone of Lucia's first week?",
         "options": [
-          {"text": "From lonely and harsh to warm and hopeful."},
-          {"text": "From warm and hopeful to lonely and harsh."},
-          {"text": "It stays angry the whole way through."}
+          {"text": "A truck growled past and rattled the glass."},
+          {"text": "Rain tapped a soft song on the window."},
+          {"text": "Laughter floated up from the street."},
+          {"text": "The streetlights winked at her."},
+          {"text": "A bus passed by at noon."}
         ],
         "answer": 0,
         "hints": [
-          "Find the words for sounds in the first week. Now find the sounds at the end.",
-          "Wailed and snarled, then hum. Which way does the feeling move?"
+          "Name the tone of the first week. Is it warm, harsh or plain?",
+          "Which verb would stand near wailed and snarled on your tape line?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How does the author change the tone from the first week to the end?",
+        "options": [
+          {"text": "By moving Lucia to a new room with a better view."},
+          {"text": "By making the city quieter in October."},
+          {"text": "By choosing harsh words for sounds at first and soft words later."},
+          {"text": "By telling the reader that Lucia is happy now."},
+          {"text": "By using figurative language only at the end."}
         ],
-        "praise": "Yes. The change in word choice shows the change in Lucia."
+        "answer": 2,
+        "hints": [
+          "Does the window still face the brick wall at the end?",
+          "Compare the sounds: sirens and horns, then a cello and a hum. Which words describe each?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Rewrite \"People walked past her\" so it feels lonely and harsh. Which works best?",
+        "options": [
+          {"text": "People strolled past her."},
+          {"text": "People danced past her."},
+          {"text": "People walked past her slowly."},
+          {"text": "People shoved past her without a glance."},
+          {"text": "Many people walked past her."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Which verbs change the feeling, and which keep it plain or make it cheerful?",
+          "What would make you feel invisible on a sidewalk?"
+        ]
       },
       {
         "type": "done",

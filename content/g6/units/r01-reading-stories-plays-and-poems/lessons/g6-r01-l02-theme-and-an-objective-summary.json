@@ -75,83 +75,118 @@
         "show": {"text": "Topic: a word. Theme: a sentence about life."}
       },
       {
-        "type": "choose",
-        "say": "Which is a theme of The Wall on Gaines Street?",
-        "options": [
-          {"text": "Hana paints a mural on a laundromat wall."},
-          {"text": "Murals"},
-          {"text": "Something made together can mean more than something perfect."}
+        "type": "sort",
+        "say": "Sort each one about The Wall on Gaines Street.",
+        "bins": [{"text": "Topic"}, {"text": "Theme"}, {"text": "Event"}],
+        "items": [
+          {"text": "making art together", "bin": 0},
+          {"text": "Something people make together can mean more than something perfect.", "bin": 1},
+          {"text": "Hana paints over the purple sun.", "bin": 2},
+          {"text": "Including others can matter more than getting your way.", "bin": 1},
+          {"text": "Mrs. Ortiz shows Hana her wall.", "bin": 2},
+          {"text": "perfection", "bin": 0}
         ],
-        "answer": 2,
         "hints": [
-          "A theme is a full sentence about life. Which ones only tell what happens or name a topic?",
-          "Which one would still be true for people who have never been to Gaines Street?"
-        ],
-        "praise": "Yes. That sentence says something about life, not just about Hana."
+          "Which ones are only a word or a few words, not a full sentence?",
+          "Which sentences could be true for people who have never been to Gaines Street?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which detail does the most to convey that theme?",
+        "say": "Theme: Something people make together can mean more than something perfect. Which details build it? Choose every one.",
         "options": [
-          {"text": "Hana measured the wall with her father's tape measure."},
-          {"text": "Mrs. Ortiz's wall is full of things that don't match, and she wouldn't trade any of them."},
-          {"text": "The arts council picked Hana's design."}
+          {"text": "Hana measures the wall with a tape measure."},
+          {"text": "Mrs. Ortiz says of her wall, \"None of it matches. I wouldn't trade a single piece.\""},
+          {"text": "Hana's drawing from age 6 hangs on Mrs. Ortiz's wall."},
+          {"text": "Mrs. Ortiz owns the laundromat."},
+          {"text": "The river fills with fish, \"none of them in the plan.\""}
         ],
-        "answer": 1,
+        "answer": [1, 2, 4],
         "hints": [
-          "The theme is about things made together that aren't perfect. Which detail is about that?",
-          "Which detail changes how Hana thinks about Jonah's purple sun?"
+          "Which details are about things that aren't perfect but are still loved?",
+          "If the author cut this detail, would the theme get weaker?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why does the author have Hana find her own drawing, HANA, AGE 6, on the wall?",
+        "options": [
+          {"text": "To show that Hana has always been the best artist on the street."},
+          {"text": "To show that Mrs. Ortiz forgot to clean the wall."},
+          {"text": "To show that Hana wanted the drawing back."},
+          {"text": "To show she was once the child who added something that didn't match, and it was kept."},
+          {"text": "To tell the reader how old Hana is now."}
         ],
-        "praise": "Right. The mismatched wall shows the theme, and it changes Hana's mind."
+        "answer": 3,
+        "hints": [
+          "Who in the story now is like Hana was at six?",
+          "What did Mrs. Ortiz do with the drawing? What did Hana do with the purple sun?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Does each sentence belong in an objective summary, or is it an opinion?",
-        "bins": [{"text": "Summary"}, {"text": "Opinion"}],
+        "say": "Could each sentence go in an objective summary?",
+        "bins": [{"text": "Yes, it reports"}, {"text": "No, it judges"}],
         "items": [
-          {"text": "Hana paints over Jonah's purple sun.", "bin": 0},
-          {"text": "Hana was mean to poor Jonah.", "bin": 1},
-          {"text": "Mrs. Ortiz shows Hana a wall of mismatched gifts.", "bin": 0},
-          {"text": "The fish were the best part of the mural.", "bin": 1},
-          {"text": "Hana lets the kids paint fish in the river.", "bin": 0}
+          {"text": "Hana tells Jonah the mural has to match the plan.", "bin": 0},
+          {"text": "Hana selfishly turns Jonah away.", "bin": 1},
+          {"text": "Hana covers the purple sun with blue paint.", "bin": 0},
+          {"text": "Luckily, Hana lets the kids paint fish.", "bin": 1},
+          {"text": "The kids paint fish that aren't in the plan.", "bin": 0},
+          {"text": "Jonah's cute sun gets covered up.", "bin": 1}
         ],
         "hints": [
-          "Ask of each sentence: did this happen, or is this what someone thinks?",
-          "Look for judging words like mean, poor and best."
-        ],
-        "praise": "Yes. You kept the events and filtered out the opinions."
+          "Look for one word in each sentence that tells what the writer thinks.",
+          "Could someone who likes Hana and someone who doesn't both write this sentence?"
+        ]
       },
       {
         "type": "order",
         "say": "Put the key events in order for a summary.",
         "items": [
-          {"text": "Hana's mural design is chosen."},
-          {"text": "Hana tells Jonah the mural has to match the plan."},
-          {"text": "Hana paints over Jonah's purple sun."},
-          {"text": "Mrs. Ortiz shows Hana her wall of mismatched gifts."},
+          {"text": "The arts council picks Hana's design."},
+          {"text": "Hana tells Jonah it has to match the plan."},
+          {"text": "A purple sun appears, and Hana paints over it."},
+          {"text": "Mrs. Ortiz shows Hana a wall of mismatched gifts."},
           {"text": "The kids paint fish in the river."},
           {"text": "Hana won't pose alone at the unveiling."}
         ],
         "hints": [
-          "Which event has to happen before anyone can paint at all?",
-          "Hana changes her mind in the laundromat. Which events come before that, and which after?"
-        ],
-        "praise": "Right. A summary keeps the key events in the order they happen."
+          "What has to happen before anyone can paint at all?",
+          "Where does Hana change her mind? Which events come before that place, and which after?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which is the best objective summary of the ending?",
+        "say": "Adaeze's summary says: \"Hana was really rude to Jonah, but she made up for it later.\" Which rewrite is objective and still tells what happened?",
         "options": [
-          {"text": "Hana invites the kids to paint fish, and at the unveiling she says the mural is not only hers."},
-          {"text": "Hana finally learns her lesson and becomes a much nicer person."},
-          {"text": "The mural ends up messy but cute, which is better anyway."}
+          {"text": "Hana was a little rude to Jonah, but she was nice in the end."},
+          {"text": "Hana and Jonah had some problems."},
+          {"text": "Jonah deserved it, but Hana forgave him."},
+          {"text": "Hana learns that being kind is important."},
+          {"text": "Hana tells Jonah he ruined the mural, and later she invites him to paint the first fish."}
         ],
-        "answer": 0,
+        "answer": 4,
         "hints": [
-          "Which ones judge Hana or the mural instead of telling what happens?",
-          "Which one tells two things Hana does, with no opinion words?"
+          "Which choices still tell what the writer thinks of Hana or Jonah?",
+          "Of the rest, which one would help a person who hasn't read the story?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tomasz says the theme is \"Hana should have let Jonah paint.\" What would make it a theme?",
+        "options": [
+          {"text": "Make it shorter: Sharing."},
+          {"text": "Say it about life, so it fits people outside the story."},
+          {"text": "Add more details about Jonah."},
+          {"text": "Say whether the story was good."},
+          {"text": "It already is a theme."}
         ],
-        "praise": "Yes. It reports what happens and leaves the judging out."
+        "answer": 1,
+        "hints": [
+          "Would Tomasz's sentence make sense to someone who doesn't know Hana?",
+          "Does a theme tell what one person should do, or something that could be true for anyone?"
+        ]
       },
       {
         "type": "done",
