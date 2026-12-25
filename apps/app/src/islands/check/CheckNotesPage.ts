@@ -6,13 +6,14 @@
  * Elm style: the Model holds only whether the clear is being confirmed; the notes come through the
  * shared atom. The export is a Command, and the clear writes through the shared atom.
  */
-import { LEVEL_IDS } from "@playhouse/curriculum"
+import { LEVEL_IDS, SUBJECT_LEVELS } from "@playhouse/curriculum"
 import { Button } from "@playhouse/uicontext/Button"
 import * as stylex from "@stylexjs/stylex"
 import { Schema } from "effect"
 import { Component, UiSchema } from "effect/ui"
 import { Html } from "effect/ui/html"
 import { ps } from "../../components/parentStyles"
+import type { PracticeLevel } from "../../course/practice"
 import { findLevel } from "../../data"
 import { standardsStatus } from "../../engine/progress"
 import { sortCodes, standardInfo } from "../../engine/standards"
@@ -67,6 +68,22 @@ const styles = stylex.create({
 	},
 })
 
+/**
+ * The skills a level's checks name as milestones. From Kindergarten on many "milestones" are how to score
+ * a set of checks instead ("Secure: 2 of 2 items ...", "Both checks right on one day"), the same words on
+ * each of them: not a skill, and one "Got it" would mark them all. Those are left out.
+ */
+export function skillMilestones(level: PracticeLevel): Set<string> {
+	const all = [
+		...level.readiness,
+		...level.units.flatMap((u) => [...u.assessment, ...u.weeks.flatMap((w) => w.checks)]),
+	].flatMap((c) => (c.milestone ? [c.milestone] : []))
+	if (!SUBJECT_LEVELS.includes(level.id)) return new Set(all)
+	const times = new Map<string, number>()
+	for (const m of all) times.set(m, (times.get(m) ?? 0) + 1)
+	return new Set(all.filter((m) => times.get(m) === 1 && !/^\s*(secure\b|mastered\b|\d)/i.test(m)))
+}
+
 export const CheckNotesPageNoDeps = Html.component({
 	name: "CheckNotesPage",
 	props: Schema.Struct({ level: Schema.Literals(LEVEL_IDS) }),
@@ -89,15 +106,10 @@ export const CheckNotesPageNoDeps = Html.component({
 		const progress = h.reads.progress
 		const std = standardsStatus(progress, level.id)
 		const codes = sortCodes(Object.keys(std))
-		// Milestones are the skills named on this level's check items; list the ones marked.
-		const named = new Set(
-			[
-				...level.readiness,
-				...level.units.flatMap((u) => [...u.assessment, ...u.weeks.flatMap((w) => w.checks)]),
-			].flatMap((c) => (c.milestone ? [c.milestone] : [])),
-		)
+		const named = skillMilestones(level)
 		const marked = Object.keys(progress.milestones).filter((m) => named.has(m))
-		const got = marked.filter((m) => progress.milestones[m] === "got-it").length
+		const checks = Object.entries(progress.checks).filter(([key]) => key.startsWith(`${level.id}/`))
+		const got = checks.filter(([, status]) => status === "got-it").length
 		const entries = progress.entries
 			.filter((e) => e.level === level.id)
 			.slice(-15)
@@ -112,7 +124,7 @@ export const CheckNotesPageNoDeps = Html.component({
 			sx(h.header, undefined, styles.head).children(
 				h.h1.children(`${level.name} progress`),
 				sx(h.p, undefined, ps.muted).children(
-					`${got} of ${marked.length} milestones you checked are marked Got it. Children grow unevenly; these notes help you plan, they aren't grades.`,
+					`${got} of ${checks.length} checks you marked say Got it. Children grow unevenly; these notes help you plan, they aren't grades.`,
 				),
 			),
 			marked.length > 0 &&
