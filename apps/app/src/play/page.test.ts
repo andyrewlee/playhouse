@@ -4,7 +4,7 @@
  */
 import { GlobalRegistrator } from "@happy-dom/global-registrator"
 import { afterAll, beforeAll, describe, expect, mock, test } from "bun:test"
-import type { Lesson } from "@playhouse/curriculum"
+import type { CourseLesson } from "@playhouse/curriculum"
 import type { Pose } from "./bodies"
 
 GlobalRegistrator.register({ url: "http://localhost/" })
@@ -75,7 +75,7 @@ beforeAll(async () => {
 	const { askFrom, canMove, movingGame } = await import("../course/movinggames")
 	const { questionsFor } = await import("./questions")
 	/** Every question of these games is one to choose from: numbers are weighed and walked to further down. */
-	const picks = (each: Lesson) =>
+	const picks = (each: CourseLesson) =>
 		["pop", "march"].every((id) => {
 			const game = movingGame(id, each)
 			const all = game ? questionsFor(game, askFrom(SEED, "steady")) : []

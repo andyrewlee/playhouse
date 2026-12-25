@@ -159,7 +159,7 @@ export function onLine(q: Question, level: LevelId, steps: boolean, rng: Rng): Q
 
 	let step = 1
 	let min: number
-	let count = marks
+	let count: number = marks
 	const shared = fraction ? 1 : nice(everyone.reduce(divisor, 0))
 	if (negative) {
 		// both sides of zero, the same way out: a line of only one side would say which it is on
