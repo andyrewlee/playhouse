@@ -121,7 +121,7 @@
         "answer": 2,
         "hints": ["Soggy means wet and soft. Which ending tells how the cone got wet?", "Would liking cones make a cone wet?"]
       },
-      {"type": "done", "say": "You were a word detective! Clues helped you every time.", "offscreen": "Word detective at story time: stop at one new word, read the whole sentence again and guess what the word means from the clues."}
+      {"type": "done", "say": "You were a word detective! You used clues to work out words.", "offscreen": "Word detective at story time: stop at one new word, read the whole sentence again and guess what the word means from the clues."}
     ]
   }
 }

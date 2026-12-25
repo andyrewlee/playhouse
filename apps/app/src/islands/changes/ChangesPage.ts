@@ -161,7 +161,7 @@ export const ChangesPageNoDeps = Html.component({
 		return sx(h.div, undefined, ps.page).children(
 			PageHeader(h, {
 				title: "Changes",
-				description: `What was changed for ${kid.name}, newest first. The course itself never changes, so you can put any of it back.`,
+				description: `What was changed for ${kid.name}, newest first. The course itself never changes, so you can put any lesson back as it was.`,
 				actions:
 					changes !== null && changes.length > 0
 						? Button(h, {})
@@ -215,10 +215,10 @@ export const ChangesPageNoDeps = Html.component({
 											Badge(h, {}).children(change.kind === "unit" ? "Unit" : "Level"),
 										change.stands &&
 											Button(h, { size: "sm" })
-												.attr("aria-label", `Put back ${change.title}`)
+												.attr("aria-label", `Put all of ${change.title} back as the course has it`)
 												.disabled(model.busy)
 												.on("click", ChangesMessage.ClickedRevert({ id: change.id }))
-												.children("Put back"),
+												.children(`Put the whole ${change.kind} back`),
 									),
 							),
 						),

@@ -20,6 +20,10 @@ test("a run of numbered answers can't be read as more answers", () => {
 	expect(
 		answerRuns("**Answers:** 1. 12. You have 10 and 2. 2. It is 6. 3. 11. Ana has fewer."),
 	).toBe("**Answers:** **1)** 12. You have 10 and 2. **2)** It is 6. **3)** 11. Ana has fewer.")
+	// an answer that is itself a number, right before the next item
+	expect(answerRuns("1. Yes. 2. 3. 3. 4. 4. No.")).toBe(
+		"**1)** Yes. **2)** 3. **3)** 4. **4)** No.",
+	)
 	// a real list, one to a line, stays a list, and so does ordinary prose
 	const list = "1. Say hello.\n2. Hide it.\n3. Look."
 	expect(answerRuns(list)).toBe(list)

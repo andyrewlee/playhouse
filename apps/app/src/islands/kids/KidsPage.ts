@@ -303,6 +303,17 @@ function Form(h: H, draft: Draft, busy: boolean) {
 						.value(draft.name)
 						.on("input", ({ value }) => KidsMessage.ChangedName({ name: value })),
 			),
+			// before the level, so its list of ideas never lies over the button
+			TagInput(h, {
+				props: {
+					label: "What they like (press Enter or comma after each)",
+					tags: draft.interests,
+					suggestions: ["dinosaurs", "trains", "horses", "space", "soccer", "baking", "bugs"],
+				},
+				onEmit: {
+					RequestedChange: ({ tags }) => KidsMessage.ChangedInterests({ interests: tags }),
+				},
+			}),
 			FormField(h, { id: "kid-level", label: "Level" }, (attrs) =>
 				Select(h)
 					.attrs(attrs)
@@ -316,16 +327,6 @@ function Form(h: H, draft: Draft, busy: boolean) {
 						),
 					),
 			),
-			TagInput(h, {
-				props: {
-					label: "What they like (press Enter or comma after each)",
-					tags: draft.interests,
-					suggestions: ["dinosaurs", "trains", "horses", "space", "soccer", "baking", "bugs"],
-				},
-				onEmit: {
-					RequestedChange: ({ tags }) => KidsMessage.ChangedInterests({ interests: tags }),
-				},
-			}),
 			draft.kid !== null &&
 				FormField(
 					h,

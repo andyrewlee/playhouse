@@ -497,9 +497,10 @@ function ScreenBody(h: H, screen: Screen, base: TaskBaseProps, key: string): Bod
 	switch (screen.type) {
 		case "show": {
 			const vs = (Array.isArray(screen.show) ? screen.show : [screen.show]).flatMap(oneEach)
+			const one = vs.length === 1 && (vs[0]!.text?.length ?? 99) <= 40
 			const many = vs.length > 4 && vs.every((v) => v.picture !== undefined)
 			return h.div
-				.class("sp-show", many && "sp-show-many")
+				.class("sp-show", many && "sp-show-many", one && "sp-show-one")
 				.children(vs.map((v, i) => h.span.key(String(i)).children(Pic(h, v))))
 		}
 		case "listen":

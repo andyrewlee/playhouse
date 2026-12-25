@@ -23,12 +23,17 @@ export function answerRuns(markdown: string): string {
 		.split("\n")
 		.map((line) => {
 			const at: RegExpExecArray[] = []
-			for (const m of line.matchAll(/(^|(?<=[.?!:;)*"”])\s)(\d{1,2})\. (?=\S)/g))
-				if (Number(m[2]) === at.length + 1) at.push(m)
+			let after = -1
+			for (const m of line.matchAll(/(^|(?<=[.?!:;)*"”])\s)(\d{1,2})\.(?= \S)/g))
+				if (Number(m[2]) === at.length + 1 && m.index !== after) {
+					at.push(m)
+					// a number right after an item's own is its answer: "2. 3. 3. Yes."
+					after = m.index + m[0].length
+				}
 			if (at.length < 3) return line
 			return at.reduceRight(
 				(out, m) =>
-					`${out.slice(0, m.index)}${m[1]}**${m[2]})** ${out.slice(m.index + m[0].length)}`,
+					`${out.slice(0, m.index)}${m[1]}**${m[2]})**${out.slice(m.index + m[0].length)}`,
 				line,
 			)
 		})

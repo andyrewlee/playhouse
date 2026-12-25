@@ -258,11 +258,16 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 			const standing = new Set(
 				rows<{ id: string }>("SELECT id FROM edits WHERE kid = ?", kid).map((row) => row.id),
 			)
+			const now = edits(kid)
 			return recent(kid, 100).map(({ at, kind, id, summary, by }) => ({
 				at,
 				kind,
 				id,
-				title: titles.get(id) ?? id,
+				// as the lesson is called now, which may be the change itself
+				title:
+					(kind === "lesson" ? now.lessons[id]?.title : now.units[id]?.title) ??
+					titles.get(id) ??
+					id,
 				// the title says which; agents get the id in the same words
 				summary: summary.replace(new RegExp(` (?:of|for|in) ${RegExp.escape(id)}`), ""),
 				by,

@@ -68,6 +68,21 @@ import { isSocratic, MIN_SCORED_SCREENS, scoredScreens } from "@playhouse/conten
 import { screenProblems } from "@playhouse/content/screens"
 import type { EditStore, HistoryEntry, OwnerEdit } from "./store"
 
+/** What a lesson's fields are called on the parent's list of changes. */
+const PLAIN_FIELDS: Readonly<Record<string, string>> = {
+	title: "the title",
+	objective: "the goal",
+	objectiveChild: "the goal in a child's words",
+	parentIntro: "the introduction for you",
+	durationMin: "how long it takes",
+	sessions: "how many days it takes",
+	materials: "what you need",
+	manipulatives: "the things to handle",
+	vocabulary: "the words to know",
+}
+const listed = (parts: readonly string[]): string =>
+	parts.length < 2 ? parts.join("") : `${parts.slice(0, -1).join(", ")} and ${parts.at(-1)}`
+
 /** The program's plain wording of a code, for agents that show it to a parent. */
 const PARENT_WORDING = new Map(
 	[...STANDARDS, ...ELEMENTARY_STANDARDS, ...MATH_PRACTICES, ...PROGRAM_CODES].map((s) => [
@@ -538,7 +553,7 @@ export class FamilySession {
 		return this.saveLesson(
 			base,
 			(e) => ({ ...e, ...next }),
-			`Changed ${Object.keys(next).join(", ")} of ${base.id}`,
+			`Changed ${listed(Object.keys(next).map((key) => PLAIN_FIELDS[key] ?? key))} of ${base.id}`,
 			note,
 		)
 	}

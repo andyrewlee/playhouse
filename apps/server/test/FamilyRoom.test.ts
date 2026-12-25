@@ -213,7 +213,13 @@ describe("an agent", () => {
 		expect(before.edits.lessons[LESSON.id].title).toBe("Dino Rhymes")
 		expect((await json(`/api/kids/${second.id}/version`)).edits.lessons).toEqual({})
 		expect(await json(`/api/kids/${first.id}/changes`)).toMatchObject([
-			{ id: LESSON.id, title: LESSON.title, by: "Claude", kind: "lesson" },
+			{
+				id: LESSON.id,
+				title: "Dino Rhymes",
+				summary: "Changed the title",
+				by: "Claude",
+				kind: "lesson",
+			},
 		])
 		expect(await json(`/api/kids/${first.id}/undo`, "POST")).toEqual([])
 		const after = await json(`/api/kids/${first.id}/version`)

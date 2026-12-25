@@ -152,9 +152,9 @@ describe("signed in", () => {
 		expect(audit(document.body)).toEqual([])
 		// two changes to one lesson, one way back
 		expect(main().textContent).toContain("Changed title")
-		expect(main().querySelectorAll('[aria-label^="Put back"]')).toHaveLength(1)
+		expect(main().querySelectorAll('[aria-label^="Put all of"]')).toHaveLength(1)
 		answers["POST /api/kids/kid1/revert"] = []
-		await press("Put back Dinosaur rhymes")
+		await press("Put all of Dinosaur rhymes back as the course has it")
 		expect(JSON.parse(asked.find((a) => a.line.endsWith("/revert"))!.body)).toEqual({
 			id: "k2-u01-l01",
 		})

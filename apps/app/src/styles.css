@@ -458,6 +458,14 @@
 		gap: var(--child-gap);
 		flex-wrap: wrap;
 	}
+	/* Next stays in sight however long the screen is, so a child who has answered can always go on. */
+	.sp-actions:has(.sp-next) {
+		position: sticky;
+		bottom: 0;
+		z-index: 3;
+		padding-block: 14px 12px;
+		background: linear-gradient(transparent, var(--background) 14px);
+	}
 	.sp-actions .btn,
 	.sp-done .btn,
 	.sp-check,
@@ -584,8 +592,15 @@
 	}
 	.sp-show .pic > .pic-model {
 		width: 100%;
+		max-width: none;
 		height: auto;
 		max-height: 34vh;
+	}
+	/* The one short line a screen teaches is the biggest thing on it. */
+	.sp .sp-show-one :is(.pic-text, .pic-word) {
+		font-size: clamp(1.7rem, 6vw, 3.4rem);
+		font-weight: 800;
+		max-width: none;
 	}
 	/* A text shown on its own keeps its line: "8 + 7 + 6 + ? = 30" wraps only at the screen's edge. */
 	.sp-show .pic:has(> .pic-text, > .pic-word) {
@@ -1314,14 +1329,19 @@
 	align-items: center;
 	gap: 6px;
 	min-height: 44px;
+	flex: none;
+	white-space: nowrap;
 }
 .self-check-actions {
 	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
 	gap: 10px;
 }
 .self-check .btn {
 	min-height: 44px;
 	min-width: 64px;
+	white-space: nowrap;
 }
 
 /* "Questions for you": a grown-up's panel that opens under the top bar, beside the child's screen, never over it. */
