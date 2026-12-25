@@ -83,83 +83,112 @@
       {"type": "show", "say": "Read, picture, estimate, solve, check. How many 3/4-cup servings are in 2/3 cup of yogurt? (2/3) ÷ (3/4) = 8/9, so there is 8/9 of a serving.", "show": [{"text": "(2/3) ÷ (3/4) = 8/9"}, {"text": "8/9 of a serving"}]},
       {
         "type": "sort",
-        "say": "Does each story divide or multiply? Sort them.",
+        "say": "Does each story divide or multiply?",
         "bins": [{"text": "Divide"}, {"text": "Multiply"}],
         "items": [
           {"text": "How many 3/4-cup scoops are in 6 cups?", "bin": 0},
           {"text": "What is 3/4 of 6 cups?", "bin": 1},
           {"text": "2/3 of a jar holds 1/2 cup. How much does the whole jar hold?", "bin": 0},
           {"text": "You eat 1/2 of a 2/3-cup bowl. How much do you eat?", "bin": 1},
-          {"text": "A rectangle has an area of 1/2 square meter and a length of 3/4 meter. How wide is it?", "bin": 0}
+          {"text": "A rectangle has an area of 1/2 square meter and a length of 3/4 meter. How wide is it?", "bin": 0},
+          {"text": "A recipe needs 3/4 cup. You make 1/3 of it. How much do you need?", "bin": 1}
         ],
         "hints": [
-          "Is the whole amount known, or are you looking for it? Are you asking how many groups fit?",
-          "A story that takes a fraction OF a known amount multiplies. A story that asks how many fit, or for the whole from a part, divides."
+          "Do you know the whole amount, or are you looking for it?",
+          "Is the story counting how many groups fit, or taking a part of something you know?"
         ]
       },
       {
         "type": "choose",
         "say": "A garden bed has an area of 1/2 square meter. It is 3/4 meter long. How wide is it?",
-        "options": [{"text": "3/8 meter"}, {"text": "2/3 meter"}, {"text": "1 1/2 meters"}],
-        "answer": 1,
+        "options": [
+          {"text": "3/8 meter"},
+          {"text": "1/4 meter"},
+          {"text": "2/3 meter"},
+          {"text": "1 1/2 meters"},
+          {"text": "1 1/4 meters"}
+        ],
+        "answer": 2,
         "hints": [
           "Length times width is area. Which number is missing in (3/4) × ? = 1/2?",
-          "Divide the area by the length: (1/2) ÷ (3/4)."
+          "Which number do you divide by? Then check your width: does length times width make 1/2?"
         ]
       },
       {
         "type": "choose",
-        "say": "Lin has 5 1/4 yards of ribbon. Each bow uses 3/4 yard. How many bows can Lin make?",
-        "options": [{"text": "7"}, {"text": "3 15/16"}, {"text": "4"}],
-        "answer": 0,
-        "hints": [
-          "Write 5 1/4 in fourths. How many fourths is it?",
-          "Each bow takes 3 fourths. How many groups of 3 fourths fit?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "You have 2 cups of flour. A batch of muffins needs 3/4 cup. How many full batches can you make?",
-        "options": [{"text": "2 2/3"}, {"text": "3"}, {"text": "2"}],
-        "answer": 2,
-        "hints": [
-          "First find 2 ÷ (3/4) as a mixed number.",
-          "The question asks for full batches. Can part of a batch count as a full one?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A 2/3-liter bottle of water fills 4/5 of a vase. How much water does the whole vase hold?",
-        "options": [{"text": "5/6 liter"}, {"text": "8/15 liter"}, {"text": "1 1/5 liters"}],
-        "answer": 0,
-        "hints": [
-          "Should the whole vase hold more or less than 2/3 liter?",
-          "4 fifths of the vase hold 2/3 liter. Find 1 fifth, then 5 fifths, or find (2/3) ÷ (4/5)."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Sam says (7 1/2) ÷ (5/8) must be less than 7 1/2, because dividing makes numbers smaller. Is Sam right?",
-        "options": [{"text": "Yes. Dividing always makes a number smaller."}, {"text": "No. The answer is 4 11/16."}, {"text": "No. 5/8 is less than 1, so more than 7 1/2 pieces fit. The answer is 12."}],
-        "answer": 2,
-        "hints": [
-          "How many pieces of 5/8 fit in 1 whole: more or less than 1 piece?",
-          "Solve it: (15/2) × (8/5). Is the answer more or less than 7 1/2?"
-        ]
-      },
-      {
-        "type": "order",
-        "say": "How many 3/4-cup servings are in 6 cups? Put the steps in order.",
-        "items": [
-          {"text": "The whole is 6 cups, and each group is 3/4 cup."},
-          {"text": "Estimate: 3/4 is less than 1, so more than 6 servings."},
-          {"text": "Write it: 6 ÷ (3/4) = 6 × (4/3)."},
-          {"text": "Solve: 24/3 = 8 servings."},
-          {"text": "Check: 8 × (3/4) = 6 cups."}
+        "say": "You have 2 cups of flour. A batch of muffins needs 3/4 cup. How many full batches can you make, and how much flour is left?",
+        "options": [
+          {"text": "2 batches, with 2/3 cup left"},
+          {"text": "2 batches, with 1/2 cup left"},
+          {"text": "2 2/3 batches, with none left"},
+          {"text": "3 batches, with none left"}
         ],
+        "answer": 1,
         "hints": [
-          "What do you need to know before you can estimate or write anything?",
-          "You estimate before you solve, and you check after you have an answer."
+          "How many times can you take 3/4 cup out of 2 cups?",
+          "How much flour do the full batches use? What is left of the 2 cups?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A 2/3-liter bottle of water fills 4/5 of a vase. Bo says the vase holds 8/15 liter. What is the best reply?",
+        "options": [
+          {"text": "Yes, because (2/3) × (4/5) = 8/15."},
+          {"text": "No. It must hold less, because 4/5 is less than 1."},
+          {"text": "No. It must hold exactly 2/3 liter."},
+          {"text": "No. The full vase must hold more than 2/3 liter."}
+        ],
+        "answer": 3,
+        "hints": [
+          "The 2/3 liter fills only part of the vase. What does that tell you about the whole vase?",
+          "Is 8/15 more or less than 2/3? Does that fit the story?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "So how much does that vase hold?",
+        "options": [
+          {"text": "8/15 liter"},
+          {"text": "4/5 liter"},
+          {"text": "5/6 liter"},
+          {"text": "1 1/5 liters"},
+          {"text": "1 7/15 liters"}
+        ],
+        "answer": 2,
+        "hints": [
+          "2/3 liter is in 4 of the vase's 5 parts. How much is in 1 part?",
+          "You know 1 part. How much are all 5 parts?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Lin has 5 1/4 yards of ribbon. Each bow uses 3/4 yard. After making as many bows as possible, how many more yards does Lin need to have enough for 10 bows?",
+        "options": [
+          {"text": "3/4 yard"},
+          {"text": "2 1/4 yards"},
+          {"text": "3 yards"},
+          {"text": "4 3/4 yards"},
+          {"text": "7 1/2 yards"}
+        ],
+        "answer": 1,
+        "hints": [
+          "How many bows does the ribbon make? How many more bows are needed?",
+          "How much ribbon do all 10 bows take? How much does Lin have already?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Sam says (7 1/2) ÷ (5/8) must be less than 7 1/2, because dividing makes numbers smaller. Which example shows Sam that isn't always true?",
+        "options": [
+          {"text": "10 ÷ 5 = 2"},
+          {"text": "3 ÷ (1/2) = 6"},
+          {"text": "3 × (1/2) = 1 1/2"},
+          {"text": "(1/2) ÷ 3 = 1/6"}
+        ],
+        "answer": 1,
+        "hints": [
+          "You want a division whose answer is bigger than the number it starts with. Which one is that?",
+          "What kind of number are you dividing by when more than one group fits in each whole?"
         ]
       },
       {

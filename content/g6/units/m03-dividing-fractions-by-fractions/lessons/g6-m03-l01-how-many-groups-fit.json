@@ -81,75 +81,90 @@
     "screens": [
       {"type": "show", "say": "3 ÷ (3/4) asks: how many 3/4s fit in 3? Jump by 3/4 from 0: 3/4, 1 1/2, 2 1/4, 3. That is 4 jumps, so 3 ÷ (3/4) = 4.", "show": [{"text": "3 ÷ (3/4)"}, {"text": "= 4"}]},
       {
-        "type": "choose",
-        "say": "Which question means the same as 2 ÷ (2/5)?",
-        "options": [{"text": "How many 2/5s fit in 2?"}, {"text": "What is 2/5 of 2?"}, {"text": "What is 2 split into 5 equal parts?"}],
-        "answer": 0,
+        "type": "place",
+        "say": "Match each question to its division or multiplication.",
+        "items": [
+          {"text": "How many 2/5s fit in 2?"},
+          {"text": "What is 2/5 of 2?"},
+          {"text": "2/5 is shared by 2 people. How much does each get?"}
+        ],
+        "spots": [{"text": "(2/5) ÷ 2"}, {"text": "2 ÷ (2/5)"}, {"text": "(2/5) × 2"}],
+        "answer": [1, 2, 0],
+        "layout": "column",
         "hints": [
-          "The divisor is 2/5. Is it the number of groups, or the size of each group?",
-          "Dividing by the size of a group asks how many of those groups fit."
+          "In 'how many fit', which number is the whole amount, and which is the size of one group?",
+          "Does the question count groups, take a part of something, or share something out?"
         ]
       },
       {
-        "type": "order",
-        "say": "Count by 3/4 from 0 up to 3. Put the landing spots in order, smallest first.",
-        "items": [{"text": "3/4"}, {"text": "1 1/2"}, {"text": "2 1/4"}, {"text": "3"}],
+        "type": "model",
+        "say": "Start at 0 and make 3 hops of 3/4. Put the point where you land.",
+        "model": {"kind": "number-line", "from": 0, "to": 3, "parts": 4, "point": 2.25},
         "hints": [
-          "Each jump adds 3/4 to the last landing spot. What is 3/4 + 3/4?",
-          "Write each landing spot in fourths: 3 fourths, then 6 fourths, then 9 fourths, then 12 fourths."
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "How many groups of 3 tenths fit in 9 tenths?",
-        "a": 9,
-        "b": 3,
-        "op": "÷",
-        "options": [3, 6, 27],
-        "answer": 3,
-        "hints": [
-          "Draw 9 tenths in a row. Circle a group of 3 tenths. How many groups can you circle?",
-          "What number times 3 tenths makes 9 tenths?"
+          "The line is cut into fourths. How many fourths is one hop?",
+          "How many fourths are 3 hops? Is that more or less than 2 wholes?"
         ]
       },
       {
         "type": "choose",
         "say": "(3/4) ÷ (1/8) = ?",
-        "options": [{"text": "3/32"}, {"text": "6"}, {"text": "2/3"}],
-        "answer": 1,
+        "options": [{"text": "3/32"}, {"text": "2/3"}, {"text": "4"}, {"text": "6"}, {"text": "24"}],
+        "answer": 3,
         "hints": [
           "How many eighths make 3/4? Picture a strip cut into 8 equal pieces.",
-          "Each 1/8 is one group. Count the eighths inside 3/4."
+          "Each 1/8 is one group. How many of them are inside 3/4?"
         ]
       },
       {
         "type": "choose",
-        "say": "A ribbon is 3 yards long. You cut it into pieces that are 3/4 yard long. Which equation matches the story?",
-        "options": [{"text": "(3/4) ÷ 3 = 1/4"}, {"text": "3 × (3/4) = 2 1/4"}, {"text": "3 ÷ (3/4) = 4"}],
-        "answer": 2,
+        "say": "A ribbon is 3 yards long. You cut it into pieces that are 3/4 yard long. How many pieces, and which equation shows it?",
+        "options": [
+          {"text": "(3/4) ÷ 3 = 1/4"},
+          {"text": "3 × (3/4) = 2 1/4"},
+          {"text": "3 - (3/4) = 2 1/4"},
+          {"text": "3 ÷ (3/4) = 4"}
+        ],
+        "answer": 3,
         "hints": [
-          "What is the whole amount you start with? What is the size of each piece?",
-          "The whole amount goes first, then you divide by the size of each piece."
+          "What do you start with? What is the size of one piece?",
+          "If each piece were a whole yard, you would get 3. Are these pieces longer or shorter than a yard?"
         ]
       },
       {
-        "type": "choose",
-        "say": "Which multiplication checks 2 ÷ (2/5) = 5?",
-        "options": [{"text": "5 × 2 = 10"}, {"text": "(2/5) × 2 = 4/5"}, {"text": "5 × (2/5) = 2"}],
-        "answer": 2,
+        "type": "sort",
+        "say": "Is the answer more than 6, or less than 6? Decide without working it out.",
+        "bins": [{"text": "More than 6"}, {"text": "Less than 6"}],
+        "items": [
+          {"text": "6 ÷ (2/3)", "bin": 0},
+          {"text": "6 × (2/3)", "bin": 1},
+          {"text": "6 ÷ 2", "bin": 1},
+          {"text": "6 ÷ (1/10)", "bin": 0},
+          {"text": "6 ÷ (3/2)", "bin": 1},
+          {"text": "6 ÷ (9/10)", "bin": 0}
+        ],
         "hints": [
-          "A check puts the groups back together. What is the number of groups, and what is the size of each group?",
-          "Multiply the quotient by the divisor. You should get the dividend back."
+          "6 ÷ 1 is 6. If the group is smaller than 1, do more groups fit or fewer?",
+          "For the multiplication, are you taking less than all of 6, or more?"
         ]
       },
       {
         "type": "choose",
         "say": "(1 1/2) ÷ (3/8) = ?",
-        "options": [{"text": "4"}, {"text": "9/16"}, {"text": "1/4"}],
-        "answer": 0,
+        "options": [{"text": "1/4"}, {"text": "9/16"}, {"text": "3"}, {"text": "4"}, {"text": "12"}],
+        "answer": 3,
         "hints": [
-          "Write 1 1/2 in eighths. How many eighths is it?",
+          "How many eighths are in 1 1/2?",
           "How many groups of 3 eighths fit in that many eighths?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Mo says 2 ÷ (2/5) = 5. Which multiplication checks it?",
+        "options": [{"text": "5 × 2 = 10"}, {"text": "(2/5) × 2 = 4/5"}, {"text": "5 × (2/5) = 2"}, {"text": "2 × 5 = 10"}],
+        "answer": 2,
+        "hints": [
+          "A check puts the groups back together. How many groups are there, and how big is each one?",
+          "When you put all the groups back together, which number should you get?"
         ]
       },
       {

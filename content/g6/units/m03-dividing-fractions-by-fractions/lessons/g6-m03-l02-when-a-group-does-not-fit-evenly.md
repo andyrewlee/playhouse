@@ -91,7 +91,7 @@ Your child works the printed page, writing "more than 1" or "less than 1" before
 
 **Answer key:** 1. More than 1: (3/3) ÷ (2/3) = 3/2 = 1 1/2 smoothies. 2. More: (10/5) ÷ (3/5) = 10/3 = 3 1/3 days. 3. Less: (4/12) ÷ (9/12) = 4/9. 4. More: (6/8) ÷ (5/8) = 6/5 = 1 1/5. 5. Less: (4/6) ÷ (5/6) = 4/5 of a pillow cover. 6. More: (7/8) ÷ (2/8) = 7/2 = 3 1/2 burgers. 7. More: (12/15) ÷ (10/15) = 12/10 = 1 1/5. 8. Less: (6/10) ÷ (9/10) = 6/9 = 2/3. 9. (9/12) ÷ (4/12) = 9/4 = 2 1/4 glasses: 2 full glasses and 1/4 of a glass. Check: (9/4) × (1/3) = 9/12 = 3/4. 10. Less than 1: (3/8) ÷ (1/2); equal to 1: (2/5) ÷ (2/5); more than 1: (5/6) ÷ (1/3).
 
-The app game (about 9 minutes) shows leftovers on strips like Step 3's. Before each tap, your child says "a full group is ___ pieces, and ___ are left."
+The app game (about 9 minutes) asks about leftovers like Step 3's, so keep a strip and a pencil handy. Before each tap, your child says "a full group is ___ pieces, and ___ are left."
 
 ## If your child needs more support
 

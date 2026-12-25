@@ -83,78 +83,94 @@
       {"type": "show", "say": "3/4 cup of rice fills 2/3 of a jar. Cut the jar into 3 equal parts. 2 parts hold 3/4 cup, so 1 part holds 3/8 cup and the whole jar holds 9/8 cups.", "show": [{"text": "(3/4) ÷ (2/3)"}, {"text": "= 9/8 = 1 1/8"}]},
       {
         "type": "choose",
-        "say": "A jar is cut into 3 equal parts. 2 of the parts hold 3/4 cup together. How much does 1 part hold?",
-        "options": [{"text": "3/4 cup"}, {"text": "1/4 cup"}, {"text": "3/8 cup"}],
-        "answer": 2,
+        "say": "3/4 cup of rice fills 2/3 of a jar. Which picture fits the story?",
+        "options": [
+          {"text": "A bar in 3 equal parts, with 2 parts together marked 3/4 cup"},
+          {"text": "A bar in 4 equal parts, with 3 parts together marked 2/3 cup"},
+          {"text": "A bar in 3 equal parts, with each part marked 3/4 cup"},
+          {"text": "A bar in 2 equal parts, with the whole bar marked 3/4 cup"}
+        ],
+        "answer": 0,
         "hints": [
-          "2 parts hold 3/4 cup. Is 1 part half of that, or a third of that?",
-          "Write 3/4 as 6/8. Split 6 eighths into 2 equal parts."
+          "The jar is the whole. How many equal parts does 2/3 of a jar cut it into?",
+          "Is 3/4 cup in the whole jar, in one part or in two parts?"
         ]
       },
       {
         "type": "choose",
-        "say": "Each part of the jar holds 3/8 cup. How much does the whole jar hold, all 3 parts?",
-        "options": [{"text": "3/4 cup"}, {"text": "9/8 cups"}, {"text": "1/8 cup"}],
+        "say": "2 of the jar's 3 equal parts hold 3/4 cup together. How much does 1 part hold?",
+        "options": [{"text": "1/4 cup"}, {"text": "3/8 cup"}, {"text": "1/2 cup"}, {"text": "3/4 cup"}, {"text": "1 1/2 cups"}],
         "answer": 1,
         "hints": [
-          "How many parts make the whole jar?",
-          "Add 3/8 three times, or multiply 3 × (3/8)."
+          "Is 1 part half of what 2 parts hold, or a third of it?",
+          "3/4 is the same as how many eighths? Share those between 2 parts."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "So how much does the whole jar hold?",
+        "options": [{"text": "1/2 cup"}, {"text": "3/4 cup"}, {"text": "1 cup"}, {"text": "1 1/8 cups"}, {"text": "2 1/4 cups"}],
+        "answer": 3,
+        "hints": [
+          "Must the whole jar hold more than 3/4 cup, or less?",
+          "You know what 1 part holds. How many parts make the whole jar?"
         ]
       },
       {
         "type": "choose",
         "say": "Which question matches (2/3) ÷ (3/4)?",
-        "options": [{"text": "3/4 of what number is 2/3?"}, {"text": "What is 3/4 of 2/3?"}, {"text": "What is 2/3 of 3/4?"}],
-        "answer": 0,
+        "options": [
+          {"text": "What is 3/4 of 2/3?"},
+          {"text": "3/4 of what number is 2/3?"},
+          {"text": "2/3 of what number is 3/4?"},
+          {"text": "How much bigger is 3/4 than 2/3?"}
+        ],
+        "answer": 1,
         "hints": [
-          "A division undoes a multiplication. In (3/4) × ? = 2/3, which number is unknown?",
-          "In this division, 2/3 is the amount you know and 3/4 is the fraction it is of the unknown whole."
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "8 cans of paint cover four fifths of a fence. How many cans does each fifth take?",
-        "a": 8,
-        "b": 4,
-        "op": "÷",
-        "options": [2, 4, 32],
-        "answer": 2,
-        "hints": [
-          "Four fifths take 8 cans. Split the 8 cans into 4 equal shares.",
-          "What number times 4 makes 8?"
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "Each fifth of the fence takes 2 cans. How many cans paint the whole fence, all five fifths?",
-        "a": 5,
-        "b": 2,
-        "op": "×",
-        "options": [7, 10, 12],
-        "answer": 10,
-        "hints": [
-          "How many fifths make the whole fence?",
-          "Each of those fifths takes 2 cans. Count by twos for every fifth."
+          "A division undoes a multiplication. In (3/4) × ? = 2/3, which number is missing?",
+          "In this division, which number is the amount you know, and which tells the part it is?"
         ]
       },
       {
         "type": "choose",
         "say": "A snail crawls 3/10 meter in 1/2 hour. How far does it crawl in 1 hour?",
-        "options": [{"text": "3/5 meter"}, {"text": "3/20 meter"}, {"text": "1/5 meter"}],
-        "answer": 0,
+        "options": [
+          {"text": "3/20 meter"},
+          {"text": "3/10 meter"},
+          {"text": "4/10 meter"},
+          {"text": "3/5 meter"},
+          {"text": "6/20 meter"}
+        ],
+        "answer": 3,
         "hints": [
-          "How many half hours make 1 hour?",
-          "In 1 hour the snail crawls as far as it does in two half hours. Add 3/10 + 3/10."
+          "Does the snail go farther in 1 hour or in half an hour?",
+          "How many half hours make 1 hour? The snail crawls the same distance in each."
         ]
       },
       {
         "type": "choose",
         "say": "(1/2) ÷ (2/3) = ? Think: 2/3 of what number is 1/2?",
-        "options": [{"text": "1/3"}, {"text": "3/4"}, {"text": "4/3"}],
-        "answer": 1,
+        "options": [{"text": "1/3"}, {"text": "2/5"}, {"text": "3/4"}, {"text": "1 1/3"}, {"text": "3"}],
+        "answer": 2,
         "hints": [
           "Draw a bar in 3 equal parts. 2 of the parts together make 1/2. How much is 1 part?",
-          "Find 1 part first. Then 3 parts make the whole bar."
+          "You know 1 part. How much are all 3 parts?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Does the answer count groups, or tell how much is in one whole?",
+        "bins": [{"text": "Counts groups"}, {"text": "Tells how much in one whole"}],
+        "items": [
+          {"text": "How many 2/3-cup scoops are in 3/4 cup?", "bin": 0},
+          {"text": "3/4 cup fills 2/3 of a jar. How much fills the jar?", "bin": 1},
+          {"text": "You walk 1/2 mile in 1/4 hour. How far in 1 hour?", "bin": 1},
+          {"text": "A 6-foot board is cut into 3/4-foot pieces. How many?", "bin": 0},
+          {"text": "$6 is 2/3 of the price. What is the price?", "bin": 1}
+        ],
+        "hints": [
+          "What unit will the answer have: scoops and pieces, or cups, miles and dollars?",
+          "In the story, do you know the size of one group, or what fraction of the whole you have?"
         ]
       },
       {

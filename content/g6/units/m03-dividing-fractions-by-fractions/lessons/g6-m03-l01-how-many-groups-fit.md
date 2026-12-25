@@ -89,7 +89,7 @@ Your child works the printed page, marking hops on each number line and filling 
 
 **Answer key:** 1. 6, because 2 wholes hold 6 thirds; 6 × (1/3) = 2. 2. 3; 3 × (2/3) = 6/3 = 2. 3. 3, because 6 eighths hold 3 groups of 2 eighths; 3 × (2/8) = 6/8. 4. 9 beads, because 3/4 is 9 twelfths; 9 × (1/12) = 9/12 = 3/4. 5. 6 bowls, because 4 is 12 thirds, which is 6 groups of 2 thirds; 6 × (2/3) = 12/3 = 4. 6. 3 cones; 3 × (3/10) = 9/10. 7. 4 batches, because 1 1/2 is 12 eighths, which is 4 groups of 3 eighths; 4 × (3/8) = 12/8 = 1 1/2. 8. 2, because 5/6 is 10 twelfths, which is 2 groups of 5 twelfths; 2 × (5/12) = 10/12 = 5/6. 9. 6 ÷ (3/4) = 8 bags; 8 × (3/4) = 24/4 = 6 cups. 10. Any story that asks how many 1/4s fit in 2, such as "How many quarter-cup scoops of flour are in 2 cups?" The answer is 8.
 
-The app game for this lesson (about 8 minutes) asks the same "how many fit" question with hops on a number line, so keep a pencil handy for your child to sketch the hops before tapping.
+The app game for this lesson (about 8 minutes) asks the same "how many fit" question, once with hops on a number line, so keep a pencil handy for your child to sketch the hops before answering.
 
 ## If your child needs more support
 

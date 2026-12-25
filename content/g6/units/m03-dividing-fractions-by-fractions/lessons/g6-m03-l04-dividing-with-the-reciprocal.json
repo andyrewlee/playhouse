@@ -78,39 +78,45 @@
     "screens": [
       {"type": "show", "say": "Dividing by 3/4 is the same as multiplying by 4/3, its reciprocal. (2/3) ÷ (3/4) = (2/3) × (4/3) = 8/9.", "show": [{"text": "(2/3) ÷ (3/4)"}, {"text": "= (2/3) × (4/3)"}, {"text": "= 8/9"}]},
       {
+        "type": "place",
+        "say": "Match each number to its reciprocal.",
+        "items": [
+          {"text": "3/5"},
+          {"text": "1/4"},
+          {"text": "2 1/2"},
+          {"text": "6"}
+        ],
+        "spots": [{"text": "4"}, {"text": "1/6"}, {"text": "2/5"}, {"text": "5/3"}],
+        "answer": [3, 0, 2, 1],
+        "layout": "column",
+        "hints": [
+          "A number times its reciprocal is 1. What times 1/4 makes 1?",
+          "Write 2 1/2 and 6 as fractions first. Then what happens to the top and the bottom?"
+        ]
+      },
+      {
         "type": "choose",
-        "say": "What is the reciprocal of 3/5?",
-        "options": [{"text": "3/5"}, {"text": "6/10"}, {"text": "5/3"}],
-        "answer": 2,
+        "say": "To find 3 ÷ (3/4), Kim tears 3 strips into fourths and makes piles of 3 fourths. What did Kim do to the number 3?",
+        "options": [
+          {"text": "Multiplied by 4, then divided by 3"},
+          {"text": "Multiplied by 3, then divided by 4"},
+          {"text": "Divided by 4, then divided by 3"},
+          {"text": "Multiplied by 4, then multiplied by 3"}
+        ],
+        "answer": 0,
         "hints": [
-          "Two numbers are reciprocals when they multiply to 1. What times 3/5 makes 1?",
-          "Swap the numerator and the denominator."
+          "How many pieces does Kim have after tearing? Is that more than 3 or fewer?",
+          "Then the pieces go into piles of 3. Does that make the count bigger or smaller?"
         ]
       },
       {
-        "type": "equation",
-        "say": "How many fourths are in 3 wholes?",
-        "a": 3,
-        "b": 4,
-        "op": "×",
-        "options": [7, 12, 34],
-        "answer": 12,
+        "type": "choose",
+        "say": "Which multiplication gives the same answer as (4/9) ÷ (2/3)?",
+        "options": [{"text": "(4/9) × (2/3)"}, {"text": "(9/4) × (2/3)"}, {"text": "(9/4) × (3/2)"}, {"text": "(4/9) × (3/2)"}],
+        "answer": 3,
         "hints": [
-          "How many fourths are in 1 whole?",
-          "Each of the 3 wholes holds 4 fourths. Multiply."
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "Now put those 12 fourths into groups of 3 fourths. How many groups?",
-        "a": 12,
-        "b": 3,
-        "op": "÷",
-        "options": [4, 9, 36],
-        "answer": 4,
-        "hints": [
-          "Circle groups of 3 fourths in a row of 12 fourths.",
-          "What number times 3 makes 12?"
+          "Which number is the divisor, the one you divide by?",
+          "Estimate: is 4/9 more or less than 2/3? Which choices give an answer less than 1?"
         ]
       },
       {
@@ -125,47 +131,42 @@
         ],
         "hints": [
           "What do you do before any working out, to know what a sensible answer looks like?",
-          "You can't multiply until you have the reciprocal, and you can't check until you have an answer."
+          "Which step needs the reciprocal? Which step needs the finished answer?"
         ]
       },
       {
         "type": "choose",
         "say": "(7/10) ÷ (2/5) = ?",
-        "options": [{"text": "7/25"}, {"text": "1 3/4"}, {"text": "4/7"}],
+        "options": [{"text": "7/25"}, {"text": "4/7"}, {"text": "1 3/4"}, {"text": "2 4/5"}, {"text": "3 1/2"}],
+        "answer": 2,
+        "hints": [
+          "Is 7/10 more or less than 2/5? So is the answer more or less than 1?",
+          "Which fraction do you turn into its reciprocal? Multiply, then simplify."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Lee says (3/8) ÷ (3/4) = 2. How can you tell that's wrong before working it out?",
+        "options": [
+          {"text": "The answer to a division can't be a whole number."},
+          {"text": "3/8 is less than 3/4, so not even one group fits."},
+          {"text": "Both fractions have a 3 on top, so the answer is 1."},
+          {"text": "Dividing always makes a number bigger."}
+        ],
         "answer": 1,
         "hints": [
-          "Estimate first: is 7/10 more or less than 2/5? So is the answer more or less than 1?",
-          "Multiply 7/10 by the reciprocal of 2/5, then simplify."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Which multiplication gives the same answer as (4/9) ÷ (2/3)?",
-        "options": [{"text": "(4/9) × (3/2)"}, {"text": "(9/4) × (2/3)"}, {"text": "(4/9) × (2/3)"}],
-        "answer": 0,
-        "hints": [
-          "Which number is the divisor, the one you divide by?",
-          "Keep the dividend as it is. Only the divisor is inverted."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Lee says (3/8) ÷ (3/4) = 2, because (8/3) × (3/4) = 2. What went wrong?",
-        "options": [{"text": "Lee inverted the dividend instead of the divisor. The answer is 1/2."}, {"text": "Nothing went wrong. The answer is 2."}, {"text": "Lee should have inverted both fractions."}],
-        "answer": 0,
-        "hints": [
-          "Estimate: is 3/8 more or less than 3/4? So is the answer more or less than 1?",
-          "Which fraction should be inverted, the first one or the second one?"
+          "The answer 2 says that two groups of 3/4 fit in 3/8. Do they?",
+          "Which is bigger, 3/8 or 3/4? What does that tell you about the answer?"
         ]
       },
       {
         "type": "choose",
         "say": "(3 1/2) ÷ (1 1/4) = ?",
-        "options": [{"text": "2 4/5"}, {"text": "3 2/5"}, {"text": "4 3/8"}],
+        "options": [{"text": "2 4/5"}, {"text": "3 2/5"}, {"text": "3 1/8"}, {"text": "4 3/8"}, {"text": "14"}],
         "answer": 0,
         "hints": [
           "Write each mixed number as an improper fraction first.",
-          "Now it is (7/2) ÷ (5/4). Multiply 7/2 by the reciprocal of 5/4."
+          "About how many groups of 1 1/4 fit in 3 1/2: 2, almost 3 or more than 4?"
         ]
       },
       {

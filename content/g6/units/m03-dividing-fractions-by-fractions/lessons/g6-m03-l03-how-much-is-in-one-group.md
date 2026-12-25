@@ -97,7 +97,7 @@ Your child works the printed page: label the shaded part of each tape diagram, f
 
 **Answer key:** 1. (1/2) ÷ (2/3) = 3/4 pound; each part is 1/4 pound. 2. (3/5) ÷ (2/3) = 9/10 liter; each third is 3/10 liter. 3. (3/5) ÷ (3/4) = 4/5 mile; each fourth is 1/5 mile. 4. 2 ÷ (4/5) = 5/2 = 2 1/2 gallons; each fifth takes 1/2 gallon. 5. (2/15) ÷ (1/2) = 4/15 mile. 6. (3/4) ÷ (3/8) = 2 pounds; each eighth is 1/4 pound. 7. (2/3) ÷ (1/6) = 4 miles; 1 hour is 6 sixths of an hour, and each sixth of an hour covers 2/3 mile, so 6 × (2/3) = 4 miles. 8. (3/10) ÷ (2/5) = 3/4, because (2/5) × (3/4) = 6/20 = 3/10. 9. (1/2) ÷ (3/5) = 5/6, because (3/5) × (5/6) = 15/30 = 1/2. 10. Any story where 1/2 is 3/4 of the unknown whole, such as "1/2 liter fills 3/4 of a water bottle. How much does the bottle hold?" The answer is 2/3 liter.
 
-The app game (about 9 minutes) shows tape diagrams like the mystery jar's tape. Have your child say "1 part is ___, so the whole is ___" before each tap.
+The app game (about 9 minutes) asks about parts and wholes like the mystery jar's. Have your child sketch the tape and say "1 part is ___, so the whole is ___" before each tap.
 
 ## If your child needs more support
 
