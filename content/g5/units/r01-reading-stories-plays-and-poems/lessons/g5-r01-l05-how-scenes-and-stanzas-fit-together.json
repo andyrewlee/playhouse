@@ -155,9 +155,9 @@
         "type": "choose",
         "say": "What would the poem Seed lose without its middle stanza?",
         "options": [
-          {"text": "The rhyme at the end of the poem"},
-          {"text": "The doubt that makes the sprout feel like a reward"},
-          {"text": "The moment when the seed is planted"}
+          {"text": "The moment when the seed is planted"},
+          {"text": "The doubt that makes the sprout special"},
+          {"text": "The rhyme at the end of the poem"}
         ],
         "answer": 1,
         "hints": [

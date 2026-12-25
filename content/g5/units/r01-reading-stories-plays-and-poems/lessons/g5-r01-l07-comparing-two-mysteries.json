@@ -140,8 +140,8 @@
         "type": "choose",
         "say": "Which feature do both mysteries share?",
         "options": [
-          {"text": "The thief is an animal."},
-          {"text": "Someone is blamed before there is real evidence."},
+          {"text": "The thief turns out to be an animal."},
+          {"text": "Someone is blamed without real proof."},
           {"text": "The story is told by the detective."}
         ],
         "answer": 1,
@@ -155,8 +155,8 @@
         "type": "choose",
         "say": "In The Flour Footprints, Max had crumbs on his sweater. What is that clue?",
         "options": [
-          {"text": "A red herring that points to the wrong suspect"},
-          {"text": "Proof that Max is the thief"},
+          {"text": "A red herring, pointing the wrong way"},
+          {"text": "Proof that Max is the real thief"},
           {"text": "The clue that solves the mystery"}
         ],
         "answer": 0,
@@ -172,7 +172,7 @@
         "options": [
           {"text": "It's about setting a trap to get proof."},
           {"text": "It's about a trophy that disappears."},
-          {"text": "It's about not judging someone because they are new or different."}
+          {"text": "It's about judging someone for being new."}
         ],
         "answer": 2,
         "hints": [
@@ -185,11 +185,9 @@
         "type": "choose",
         "say": "How do the two detectives approach solving their mysteries differently?",
         "options": [
-          {
-            "text": "Ines asks people questions and finds a card; Tess sets a trap to catch the thief."
-          },
-          {"text": "Both wait for the thief to confess."},
-          {"text": "Ines sets a trap; Tess asks the custodian questions."}
+          {"text": "Ines asks questions; Tess sets a trap."},
+          {"text": "Ines sets a trap; Tess asks questions."},
+          {"text": "They both wait for the thief to confess."}
         ],
         "answer": 0,
         "hints": [

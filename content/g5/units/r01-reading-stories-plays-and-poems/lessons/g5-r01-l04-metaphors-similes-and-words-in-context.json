@@ -148,9 +148,9 @@
         "type": "choose",
         "say": "Every branch was glinting in the sun. What does glinting mean?",
         "options": [
-          {"text": "Bending low"},
-          {"text": "Shining with small flashes of light"},
-          {"text": "Dripping water"}
+          {"text": "Bending low with snow"},
+          {"text": "Shining in tiny flashes"},
+          {"text": "Dripping with water"}
         ],
         "answer": 1,
         "hints": [
@@ -163,9 +163,9 @@
         "type": "choose",
         "say": "The story says Dad stared at the driveway the way a mountain climber stares at a cliff. What does that tell you?",
         "options": [
-          {"text": "Dad can't wait to start."},
+          {"text": "Dad can't wait to start shoveling."},
           {"text": "The driveway is very steep and rocky."},
-          {"text": "Shoveling all that snow looks like a huge, hard job."}
+          {"text": "Shoveling it looks like a huge job."}
         ],
         "answer": 2,
         "hints": [

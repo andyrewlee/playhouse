@@ -108,9 +108,9 @@
         "type": "choose",
         "say": "Why does Kenji describe the fall as so much worse than Amara does?",
         "options": [
-          {"text": "He saw more than Amara did."},
-          {"text": "He is so embarrassed that it feels worse to him than it was."},
-          {"text": "He wants Leo to get in trouble."}
+          {"text": "He saw much more of it than Amara did."},
+          {"text": "He is so embarrassed that it feels worse."},
+          {"text": "He wants to get Leo into trouble."}
         ],
         "answer": 1,
         "hints": [
@@ -139,9 +139,9 @@
         "type": "choose",
         "say": "In Panel 4, Kenji's words say everyone was laughing, but the picture shows most faces worried. What does the picture add?",
         "options": [
-          {"text": "It shows the artist made a mistake."},
+          {"text": "It shows that the artist made a mistake."},
           {"text": "It proves everyone really was laughing."},
-          {"text": "It shows Kenji's words are his feelings, not the whole truth."}
+          {"text": "It shows his words are feelings, not facts."}
         ],
         "answer": 2,
         "hints": [
@@ -154,8 +154,8 @@
         "type": "choose",
         "say": "Panels 1 and 2 are warm and bright. Panel 4 is gray. What do the colors add?",
         "options": [
-          {"text": "They show the mood changing from ordinary to miserable."},
-          {"text": "They show that night has come."},
+          {"text": "They show the mood turning miserable."},
+          {"text": "They show that night has come by now."},
           {"text": "They show the cafeteria lights went out."}
         ],
         "answer": 0,
@@ -170,8 +170,8 @@
         "say": "In the audio telling, a slow wah-wah sound plays when Kenji lands. What does that sound add?",
         "options": [
           {"text": "A scary feeling, as if danger is coming"},
-          {"text": "A funny tone that makes us laugh with Kenji and feel for him"},
-          {"text": "Amara's thoughts about Kenji"}
+          {"text": "A funny, sad feeling for Kenji"},
+          {"text": "Amara's own thoughts about Kenji"}
         ],
         "answer": 1,
         "hints": [
