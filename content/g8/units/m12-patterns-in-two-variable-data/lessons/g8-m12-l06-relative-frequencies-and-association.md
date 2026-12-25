@@ -154,7 +154,7 @@ Your child plays the club's data officer. The club wants to post the table so th
 4. "To find what percent of walkers live within 1 mile, which total do you divide by?" **Answer:** The walkers' column total (32)
 5. Bonus: "Does a strong association in a two-way table prove that one variable causes the other?" **Answer:** No; it shows they tend to go together, and other explanations are possible
 
-**Mastery:** 3 of 4 correct.
+**Mastery:** 3 of 4 correct. If not yet, underline the group in the question and circle the one total that counts exactly that group, then divide. Play Fair Fight this week and ask items 1 and 4 again.
 
 ## Hands-on activities
 

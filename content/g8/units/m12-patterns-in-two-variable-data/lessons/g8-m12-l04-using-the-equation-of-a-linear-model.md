@@ -150,7 +150,7 @@ Your child writes on the index card: "PROCEDURE predict(slope, intercept, x): RE
 4. "The femur model's intercept is 70. Does it make sense?" **Answer:** No; a femur of 0 cm isn't real, so 70 only positions the line
 5. Bonus: "Using T = 0.25c + 40, about how many chirps per minute on an 80 °F night?" **Answer:** About 160
 
-**Mastery:** 3 of 4 correct.
+**Mastery:** 3 of 4 correct. If not yet, make a table for ages 0, 1, 2 and 3 and ask, "What happens to the price each year? What was it at 0?" Play Predict or Pass and ask items 1 and 3 again.
 
 ## Hands-on activities
 

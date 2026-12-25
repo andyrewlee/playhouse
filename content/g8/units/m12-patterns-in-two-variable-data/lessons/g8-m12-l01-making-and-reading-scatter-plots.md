@@ -145,7 +145,7 @@ Your child is the computer. They run the pseudocode exactly as written on the mo
 4. "Why do we say 'tend to' when we describe an association?" **Answer:** Some points don't follow the pattern; it's a trend, not a rule for every point
 5. Bonus: "Make up two variables, not from this lesson, with a negative association." **Answer:** For example, hours of screen time at night and hours of sleep
 
-**Mastery:** 3 of 4 correct.
+**Mastery:** 3 of 4 correct. If not yet, slide a finger from a dot down to one axis and then across to the other, and say both numbers with their units. Play Bet the Cloud and ask items 1 and 2 again.
 
 ## Hands-on activities
 

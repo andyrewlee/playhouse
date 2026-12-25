@@ -149,7 +149,7 @@ Your child plots the pairs, spots the strange dot at the left edge and writes a 
 4. "Describe the geyser plot." **Answer:** Positive overall, with two clusters: short eruptions with waits in the 50s and long eruptions with waits from about 75 to 90 minutes
 5. Bonus: "Give a situation where you'd expect a strong negative linear association." **Answer:** For example, hours driven on a long road trip and miles left to go
 
-**Mastery:** 3 of 4 correct.
+**Mastery:** 3 of 4 correct. If not yet, write the jumps under the table: "About the same, or growing?" On the plot, circle each clump of dots. Play Plant the Outlier this week and ask items 3 and 4 again.
 
 ## Hands-on activities
 

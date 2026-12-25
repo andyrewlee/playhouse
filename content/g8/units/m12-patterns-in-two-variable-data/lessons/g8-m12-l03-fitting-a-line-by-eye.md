@@ -145,7 +145,7 @@ Your child is a computer that "learns" a line by trying three lines through (40,
 4. "When is a straight line a poor model for a scatter plot?" **Answer:** When the pattern is curved (nonlinear), or there is no association
 5. Bonus: "Can two different lines both be good lines of fit for the same data?" **Answer:** Yes; several lines can have small, balanced misses
 
-**Mastery:** 3 of 4 correct.
+**Mastery:** 3 of 4 correct. If not yet, lay a strand of spaghetti on the plot and count the dots above and below it, at the left end and at the right. Play Line Duel and ask item 2 again.
 
 ## Hands-on activities
 

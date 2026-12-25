@@ -147,7 +147,7 @@ Write this pseudocode: "FOR EACH card: IF dog = yes AND walks = yes THEN add 1 t
 4. "In the dog table, what does the 7 in the No dog row and Doesn't column mean?" **Answer:** 7 adults have no dog and don't walk at least 30 minutes most days
 5. Bonus: "A table's column totals are 18 and a blank, and the grand total is 45. What is the blank?" **Answer:** 27
 
-**Mastery:** 3 of 4 correct.
+**Mastery:** 3 of 4 correct. If not yet, put one finger on the row label and one on the column label, and say both aloud where they meet: "No dog, and doesn't walk." Play Fill the Blanks Race and ask item 4 again.
 
 ## Hands-on activities
 
