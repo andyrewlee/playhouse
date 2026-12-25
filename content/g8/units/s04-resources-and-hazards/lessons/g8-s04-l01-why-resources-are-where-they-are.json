@@ -65,50 +65,114 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "Every resource has a recipe. Do you remember them?", "show": [{ "text": "copper" }, { "text": "oil" }, { "text": "salt" }] },
       {
         "type": "place",
-        "say": "Match each resource to how it formed.",
-        "items": [{ "text": "copper" }, { "text": "oil" }, { "text": "rock salt" }],
-        "spots": [{ "text": "a sea dried up again and again" }, { "text": "hot water moved around melted rock" }, { "text": "tiny sea life was buried and heated" }],
-        "answer": [1, 2, 0],
-        "hints": ["Which one is left when seawater dries?", "Copper goes with volcanoes. Oil starts with living things."]
+        "say": "Match each resource to the place where you would search for it.",
+        "items": [{"text": "copper"}, {"text": "oil"}, {"text": "rock salt"}, {"text": "groundwater"}],
+        "spots": [
+          {"text": "old sea mud under a dome of hard rock"},
+          {"text": "a basin where a shallow sea dried up again and again"},
+          {"text": "a wide plain of gravel in a rainy region"},
+          {"text": "an old volcano belt on the edge of a plate"}
+        ],
+        "answer": [3, 0, 1, 2],
+        "hints": [
+          "Which one starts with living things? Which one starts with hot water around melted rock?",
+          "Which one is left behind when water leaves? Which one *is* water?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which layer would keep oil from leaking up to the surface?",
-        "options": [{ "text": "gravel" }, { "text": "clay" }, { "text": "loose sand" }],
+        "say": "A drill goes down through sandstone full of oil. What must the layer above it be like for the oil to be there still?",
+        "options": [
+          {"text": "full of holes, so that the oil can breathe"},
+          {"text": "tight, like clay, and bent into a dome"},
+          {"text": "loose gravel, to press the oil down"},
+          {"text": "made of salt water, so that the oil will float"}
+        ],
         "answer": 1,
-        "hints": ["Which cup hardly let any water through?", "The lid must have no way through it."]
+        "hints": [
+          "In the bowl, which drops of oil stayed, and which got away?",
+          "Which cup acted like the glass?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Where is most groundwater?",
-        "options": [{ "text": "in tiny spaces in rock and sand" }, { "text": "in dark underground lakes" }, { "text": "in pipes" }],
-        "answer": 0,
-        "hints": ["Where did the water stay in the cup of sand?", "Think of a sponge, not a cave."]
+        "say": "A well is drilled into wet sandstone and gives plenty of water. A friend says, \"It must have hit an underground lake.\" What is the better picture?",
+        "options": [
+          {"text": "a river running through a tunnel"},
+          {"text": "a tank with solid walls"},
+          {"text": "a bubble of water squeezed between two rocks"},
+          {"text": "a straw in a wet sponge"}
+        ],
+        "answer": 3,
+        "hints": [
+          "Where was the water in the cup of sand?",
+          "Could you see a lake in there?"
+        ]
       },
       {
         "type": "order",
         "say": "How does an oil field form? Put the steps in order.",
-        "items": [{ "text": "sea life sinks into mud" }, { "text": "mud is buried and heated" }, { "text": "oil creeps upward" }, { "text": "a hard layer traps it" }],
-        "hints": ["It starts with something alive.", "Oil has to form before it can rise, and it rises before it is trapped."]
+        "items": [
+          {"text": "Tiny sea life sinks into mud."},
+          {"text": "More layers bury the mud."},
+          {"text": "Gentle heat turns the remains into oil."},
+          {"text": "The oil creeps up through wet rock."},
+          {"text": "A tight layer stops it."}
+        ],
+        "hints": [
+          "What has to be there before anything is buried?",
+          "Can the oil rise before it has formed?"
+        ]
       },
       {
         "type": "choose",
-        "say": "There is thick salt under Michigan. What does it tell you?",
-        "options": [{ "text": "It snows a lot there" }, { "text": "There are volcanoes nearby" }, { "text": "A shallow sea once dried up there" }],
-        "answer": 2,
-        "hints": ["Where does salt come from?", "Seawater evaporates, and the salt stays."]
-      },
-      {
-        "type": "choose",
-        "say": "A town pumps groundwater faster than rain refills it. What happens?",
-        "options": [{ "text": "Nothing, because water always comes back" }, { "text": "The water level drops, year after year" }, { "text": "It rains more to make up for it" }],
+        "say": "Michigan has salt hundreds of feet thick. If one shallow sea dries up once, it leaves only a thin crust. What must have happened?",
+        "options": [
+          {"text": "The sea was hundreds of times as salty as today's."},
+          {"text": "The basin filled and dried again and again."},
+          {"text": "Rain washed salt in from the mountains."},
+          {"text": "Volcanoes melted the salt and piled it up."}
+        ],
         "answer": 1,
-        "hints": ["What happens to a bank account if you take out more than you put in?", "Groundwater refills slowly."]
+        "hints": [
+          "How could thin crusts add up to a thick bed?",
+          "What did the ocean do each time it spilled over the reefs?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "An aquifer holds 6,000 million gallons that can be pumped. A town takes 8 million gallons a day, and rain puts back 5 million. How long will the water last?",
+        "options": [
+          {"text": "750 days"},
+          {"text": "1,200 days"},
+          {"text": "2,000 days"},
+          {"text": "forever, because rain refills it"}
+        ],
+        "answer": 2,
+        "hints": [
+          "How much does the aquifer lose each day, when you count both numbers?",
+          "How many times does that fit into 6,000 million?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "\"Countries with a lot of copper just looked harder for it.\" What is the best answer to that?",
+        "options": [
+          {"text": "True: any country would find it if it dug deep enough."},
+          {"text": "False: copper is spread evenly, so everyone has the same."},
+          {"text": "Searching helps, but copper is packed together only where the right things happened."},
+          {"text": "Searching never helps, because finds are pure luck."}
+        ],
+        "answer": 2,
+        "hints": [
+          "What has to happen in the ground to gather scraps of copper together?",
+          "Could someone find a deposit that never formed?"
+        ]
       },
       { "type": "done", "say": "You know why things are where they are.", "offscreen": "Pick one metal thing at home. What kind of place did it come from?" }
     ]

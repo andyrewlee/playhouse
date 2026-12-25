@@ -64,54 +64,114 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 10,
     "screens": [
       { "type": "show", "say": "Some hazards can be seen coming. Some can't. What can data tell us?", "show": [{ "text": "forecast" }, { "text": "prediction" }] },
       {
         "type": "sort",
-        "say": "Is it a prediction or a forecast?",
-        "bins": [{ "text": "Prediction" }, { "text": "Forecast" }],
+        "say": "Is each one a prediction, a forecast or a warning?",
+        "bins": [{"text": "Prediction"}, {"text": "Forecast"}, {"text": "Warning"}],
         "items": [
-          { "text": "It will flood on May 6", "bin": 0 },
-          { "text": "A 40 percent chance of rain", "bin": 1 },
-          { "text": "A quake at noon on Friday", "bin": 0 },
-          { "text": "A strong quake is likely within 30 years", "bin": 1 }
+          {"text": "There is a 60 percent chance of a strong quake here in 30 years.", "bin": 1},
+          {"text": "Shaking will reach you in 10 seconds.", "bin": 2},
+          {"text": "About one summer in five brings a flood.", "bin": 1},
+          {"text": "A tornado has been seen; take shelter now.", "bin": 2},
+          {"text": "The volcano will erupt at noon on Friday.", "bin": 0},
+          {"text": "A magnitude 7 will hit this city on June 3.", "bin": 0}
         ],
-        "hints": ["Which ones give an exact time?", "A forecast gives chances over a period of time."]
+        "hints": [
+          "Which ones give an exact day and don't leave any doubt?",
+          "Which ones say that it has already begun?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Quakes hit a town 20, 30 and 25 years apart. What is the average gap?",
-        "options": [{ "text": "25 years" }, { "text": "30 years" }, { "text": "75 years" }],
-        "answer": 0,
-        "hints": ["Add the three gaps first.", "75 shared by 3."]
-      },
-      {
-        "type": "choose",
-        "say": "The last quake there was 26 years ago. What can you say?",
-        "options": [{ "text": "It will happen this year" }, { "text": "It can't happen now" }, { "text": "One is likely some time in the next few decades" }],
+        "say": "A river flooded badly in 1950, 1968, 1977, 2001 and 2014. What is the average gap between floods?",
+        "options": [
+          {"text": "about 13 years"},
+          {"text": "about 21 years"},
+          {"text": "16 years"},
+          {"text": "64 years"}
+        ],
         "answer": 2,
-        "hints": ["Is an average the same as a timetable?", "The gaps weren't all the same. What does that do to your guess?"]
+        "hints": [
+          "How many gaps are there between five floods?",
+          "How many years go by from the first flood to the last? Share them among the gaps."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Strong quakes hit a town every 25 years on average. The gaps have been 12, 38, 20 and 30. The last one was 26 years ago. What is the most honest thing to say?",
+        "options": [
+          {"text": "It is overdue, so it will come this year."},
+          {"text": "It could come soon or not for many years, so be ready."},
+          {"text": "It has missed its turn, so the danger is over."},
+          {"text": "Nothing at all can be learned from the past gaps."}
+        ],
+        "answer": 1,
+        "hints": [
+          "What was the shortest gap? What was the longest?",
+          "Is an average the same thing as a timetable?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Hurricane forecasts have improved a great deal since 1990. Earthquake predictions haven't. What is the main reason?",
+        "options": [
+          {"text": "Nobody has tried to predict earthquakes."},
+          {"text": "A hurricane can be watched as it comes, but stress deep in rock can't."},
+          {"text": "Earthquakes happen too seldom to be studied."},
+          {"text": "Hurricanes always follow the same path."}
+        ],
+        "answer": 1,
+        "hints": [
+          "What can a satellite see? What can't it see?",
+          "In your machine, could you tell from outside exactly when the box would jump?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A region had 400 quakes of magnitude 4 in ten years. Each step up is about ten times rarer. About how many of magnitude 6 would you expect in that time?",
+        "options": [
+          {"text": "about 400"},
+          {"text": "about 4"},
+          {"text": "about 40"},
+          {"text": "none, because the small ones let off the pressure"}
+        ],
+        "answer": 1,
+        "hints": [
+          "How many steps is it from 4 to 6?",
+          "What do you get after one step? And after the next?"
+        ]
       },
       {
         "type": "order",
-        "say": "Order these by how much warning we usually get, from the most to the least.",
-        "items": [{ "text": "hurricane" }, { "text": "tornado" }, { "text": "earthquake" }],
-        "hints": ["Which one can a satellite follow across an ocean?", "Days, then minutes, then seconds."]
+        "say": "Order these by how much warning people usually get, from the most to the least.",
+        "items": [
+          {"text": "a hurricane crossing the ocean"},
+          {"text": "a tornado from a storm on radar"},
+          {"text": "an earthquake with an alert system"},
+          {"text": "an earthquake with no alert system"}
+        ],
+        "hints": [
+          "Which one can be followed for days?",
+          "What does an alert do that no alert can't? How long does it give?"
+        ]
       },
       {
         "type": "choose",
-        "say": "A place had 100 quakes of magnitude 5. About how many of magnitude 6 would you expect?",
-        "options": [{ "text": "about 100" }, { "text": "about 10" }, { "text": "about 1,000" }],
-        "answer": 1,
-        "hints": ["Are bigger quakes more common or rarer?", "Each step up is about ten times rarer."]
-      },
-      {
-        "type": "choose",
-        "say": "What is an earthquake forecast most useful for?",
-        "options": [{ "text": "Choosing the day to leave town" }, { "text": "Stopping the earthquake" }, { "text": "Deciding how strong to make buildings" }],
-        "answer": 2,
-        "hints": ["It can't give you a date.", "What takes years to do, and helps on any day?"]
+        "say": "A city learns that it has a 70 percent chance of a strong quake in the next 30 years. Which plan uses that forecast best?",
+        "options": [
+          {"text": "Send everyone away for the next 30 years."},
+          {"text": "Wait for a date, and then get ready."},
+          {"text": "Do nothing, because there is a 30 percent chance that it won't happen."},
+          {"text": "Strengthen schools and bridges, and hold drills every year."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Does the forecast tell you a day?",
+          "What takes years to do, and helps whenever the quake comes?"
+        ]
       },
       { "type": "done", "say": "You know the difference between a guess and a forecast.", "offscreen": "Find out the most likely natural hazard where you live. Where would you go?" }
     ]

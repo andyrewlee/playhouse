@@ -79,54 +79,115 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 10,
     "screens": [
       { "type": "show", "say": "Two designs, one winner. How do engineers decide?", "show": [{ "text": "criteria" }, { "text": "constraints" }] },
       {
         "type": "sort",
-        "say": "A flood wall. Is it a criterion or a constraint?",
-        "bins": [{ "text": "Criterion" }, { "text": "Constraint" }],
+        "say": "You are designing a shelter. Is each one a criterion or a constraint?",
+        "bins": [{"text": "Criterion, a goal"}, {"text": "Constraint, a limit"}],
         "items": [
-          { "text": "keeps out as much water as it can", "bin": 0 },
-          { "text": "costs no more than $500", "bin": 1 },
-          { "text": "is as easy to put up as possible", "bin": 0 },
-          { "text": "must fit a door 3 feet wide", "bin": 1 }
+          {"text": "lets in as little rain as possible", "bin": 0},
+          {"text": "weighs 30 pounds or less", "bin": 1},
+          {"text": "keeps people as warm as possible", "bin": 0},
+          {"text": "is as quick as possible to put up", "bin": 0},
+          {"text": "costs no more than $400", "bin": 1},
+          {"text": "must fit in the trunk of a car", "bin": 1}
         ],
-        "hints": ["Which ones are limits that you can't break?", "\"As much as possible\" is a goal. \"No more than\" is a limit."]
+        "hints": [
+          "Could you say \"yes, it meets that\" or \"no, it doesn't\"? Or can it always be better?",
+          "Which ones would throw a design out completely?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which frame is hardest to push over sideways?",
-        "options": [{ "text": "a square with nothing inside" }, { "text": "two squares, one on top of the other" }, { "text": "a square with a corner-to-corner brace" }],
-        "answer": 2,
-        "hints": ["What did the extra stick do to our square?", "Look for triangles."]
+        "say": "A square frame folds when you push the top corner. You have one more stick. Where will it help the most?",
+        "options": [
+          {"text": "from one corner to the opposite corner"},
+          {"text": "straight up through the middle"},
+          {"text": "doubled up along the bottom"},
+          {"text": "straight across the middle, side to side"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Which shape can't fold unless a side breaks?",
+          "Where would the stick have to go to make two of those?"
+        ]
       },
       {
         "type": "order",
         "say": "Put the engineer's steps in order.",
-        "items": [{ "text": "list the criteria and limits" }, { "text": "agree on the weights" }, { "text": "test each design the same way" }, { "text": "score them and choose" }],
-        "hints": ["What do you need to know before you test?", "The weights come before the test, so nobody is tempted to change them."]
+        "items": [
+          {"text": "List the goals and the limits."},
+          {"text": "Agree on the weights."},
+          {"text": "Build and test each design in the same way."},
+          {"text": "Score each design and add up."},
+          {"text": "Recommend one, and name its weak point."}
+        ],
+        "hints": [
+          "What must you know before you build?",
+          "Why shouldn't the weights be chosen after the test?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Safety has weight 3 and cost has weight 1. A design scores 4 for safety and 2 for cost. What is its total?",
-        "options": [{ "text": "14" }, { "text": "6" }, { "text": "10" }],
-        "answer": 0,
-        "hints": ["Multiply each score by its weight first.", "4 times 3, plus 2 times 1."]
-      },
-      {
-        "type": "choose",
-        "say": "You shake one tower gently and the other hard. What's the problem?",
-        "options": [{ "text": "The towers are too tall" }, { "text": "It isn't a fair test" }, { "text": "There is no problem" }],
-        "answer": 1,
-        "hints": ["What was different besides the design?", "Only the design should change."]
-      },
-      {
-        "type": "choose",
-        "say": "In Taipei 101, what does the giant ball do?",
-        "options": [{ "text": "It holds the roof up" }, { "text": "It tells people the time" }, { "text": "It swings against the sway and calms it" }],
+        "say": "Safety has weight 4, cost 2 and speed 1. In that order, Design P scores 3, 5, 4, and Design Q scores 5, 2, 3. Which wins?",
+        "options": [
+          {"text": "P, 12 to 10"},
+          {"text": "P, 26 to 24"},
+          {"text": "Q, 27 to 26"},
+          {"text": "They tie."}
+        ],
         "answer": 2,
-        "hints": ["Think of pushing a swing at the wrong moment.", "It is a tuned mass damper."]
+        "hints": [
+          "Multiply each score by its weight. What do you get for P?",
+          "Do the same for Q. Which total is higher?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Now the money runs low, and cost gets weight 4, too. The scores stay the same: P has 3, 5, 4, and Q has 5, 2, 3. What happens?",
+        "options": [
+          {"text": "Q still wins, because the designs haven't changed."},
+          {"text": "The first result must have been a mistake."},
+          {"text": "Q wins by more, 31 to 26."},
+          {"text": "P wins now, 36 to 31."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Which design scored better on cost?",
+          "Add up again with weights of 4, 4 and 1."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Omar shook tower A gently for 10 seconds and tower B hard for 10 seconds. B fell, so he chose A. What should he do next?",
+        "options": [
+          {"text": "Shake both again, just as hard and for just as long."},
+          {"text": "Choose B, because it had the harder test."},
+          {"text": "Choose A, because it's still standing."},
+          {"text": "Shake A gently once more, to be sure."}
+        ],
+        "answer": 0,
+        "hints": [
+          "What was different between the two tests, besides the design?",
+          "What has to be the same if the result is to tell him about the towers?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In a strong wind, Taipei 101 leans one way. What does its giant ball do, and why does that help?",
+        "options": [
+          {"text": "It leans the same way at once and adds its weight."},
+          {"text": "It stays locked in place, so the tower can't move."},
+          {"text": "It drops lower, so the tower gets shorter."},
+          {"text": "It lags behind and swings the other way, against the sway."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Something very heavy is slow to start moving. What does that do to its timing?",
+          "If you push a swing at the wrong moment, what happens to it?"
+        ]
       },
       { "type": "done", "say": "You can choose like an engineer.", "offscreen": "Find three triangles that hold something up, in your home or on your street." }
     ]

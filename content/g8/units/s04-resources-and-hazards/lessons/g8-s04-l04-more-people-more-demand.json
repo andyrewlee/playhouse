@@ -61,54 +61,115 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "How long will the water last? Two numbers decide.", "show": [{ "text": "how many people" }, { "text": "how much each uses" }] },
       {
         "type": "choose",
-        "say": "Town A: 100 people use 30 gallons each. Town B: 40 people use 100 gallons each. Which uses more?",
-        "options": [{ "text": "Town A" }, { "text": "They use the same" }, { "text": "Town B" }],
+        "say": "Town A has 9,000 people who use 60 gallons each a day. Town B has 3,000 people who use 200 gallons each. Which is harder on its water?",
+        "options": [
+          {"text": "Town A, by 6,000 gallons a day"},
+          {"text": "Town A, because it has three times as many people"},
+          {"text": "Town B, by 60,000 gallons a day"},
+          {"text": "neither; they use the same"}
+        ],
         "answer": 2,
-        "hints": ["Multiply for each town.", "100 times 30, and 40 times 100."]
+        "hints": [
+          "What are the two numbers that make the total?",
+          "What is 9,000 times 60? What is 3,000 times 200?"
+        ]
       },
       {
         "type": "choose",
-        "say": "A lake gains 6 units a year and loses 8. What happens?",
-        "options": [{ "text": "It drops by 2 units a year" }, { "text": "It stays the same" }, { "text": "It rises by 2 units a year" }],
-        "answer": 0,
-        "hints": ["What goes in, and what goes out?", "More goes out than comes in."]
+        "say": "A lake holds 90 units. Each year it gains 12 and loses 15. What happens?",
+        "options": [
+          {"text": "It stays at 90, because it refills."},
+          {"text": "It runs dry in 6 years."},
+          {"text": "It rises by 3 units a year."},
+          {"text": "It runs dry in 30 years."}
+        ],
+        "answer": 3,
+        "hints": [
+          "How much does it change in one year, when you count both numbers?",
+          "How many years of that would it take to use up 90?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Will it last, or will it run down?",
-        "bins": [{ "text": "Can last" }, { "text": "Will run down" }],
+        "say": "Can it go on like this, or is it running down?",
+        "bins": [{"text": "Can go on"}, {"text": "Running down"}],
         "items": [
-          { "text": "cut 50 trees, 60 grow back", "bin": 0 },
-          { "text": "pump 9, rain refills 4", "bin": 1 },
-          { "text": "catch 20 fish, 20 are born", "bin": 0 },
-          { "text": "burn oil made long ago", "bin": 1 }
+          {"text": "Catch 80 fish a year; 80 are added.", "bin": 0},
+          {"text": "Pump 11 units; rain puts back 7.", "bin": 1},
+          {"text": "Burn a little coal every year.", "bin": 1},
+          {"text": "Pump 4 units; rain puts back 6.", "bin": 0},
+          {"text": "Cut 300 trees a year; 350 grow back.", "bin": 0},
+          {"text": "Cut 90 trees a year; 60 grow back.", "bin": 1}
         ],
-        "hints": ["Compare what is taken with what comes back.", "Oil takes millions of years to form."]
+        "hints": [
+          "What is taken, and what comes back?",
+          "How long does coal take to form?"
+        ]
       },
       {
         "type": "order",
         "say": "What happened to the Aral Sea? Put it in order.",
-        "items": [{ "text": "rivers were led off to cotton fields" }, { "text": "the lake began to shrink" }, { "text": "the water got too salty for fish" }, { "text": "a dam helped the north part rise again" }],
-        "hints": ["What did people change first?", "The dam came last, in 2005."]
+        "items": [
+          {"text": "River water is led off to cotton fields."},
+          {"text": "The level of the lake falls."},
+          {"text": "The water gets too salty for the fish."},
+          {"text": "The fishing ends and salty dust blows over the farms."},
+          {"text": "A dam helps the northern part to rise."}
+        ],
+        "hints": [
+          "What did people change first?",
+          "Can salt blow from the lake bed before the water has gone?"
+        ]
       },
       {
         "type": "choose",
-        "say": "People doubled, but the materials used more than tripled. What does it show?",
-        "options": [{ "text": "People use less each than before" }, { "text": "People use more each than before" }, { "text": "Nothing changed for each person" }],
-        "answer": 1,
-        "hints": ["If each person used the same as before, what would the total do?", "It would only double. It did more than that."]
-      },
-      {
-        "type": "choose",
-        "say": "A lake looks full today. What is the best way to know if it's in trouble?",
-        "options": [{ "text": "Measure its level again and again over the years" }, { "text": "Ask if anyone is worried" }, { "text": "Look at it once more tomorrow" }],
+        "say": "A country's population goes from 10 million to 15 million. Its use of steel goes from 2 million tons to 6 million. What does that tell you about each person's use?",
+        "options": [
+          {"text": "It doubled, from 0.2 tons to 0.4 tons."},
+          {"text": "It stayed the same, because both numbers went up."},
+          {"text": "It went down, because more people share the steel."},
+          {"text": "It tripled, because the total tripled."}
+        ],
         "answer": 0,
-        "hints": ["In future 4, did the bowl look bad in year 2?", "What matters is whether it is going down."]
+        "hints": [
+          "How much steel was there for each person at the start?",
+          "Share 6 million tons among 15 million people. How does that compare?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A town uses 400,000 gallons a day, and that is all its river can spare. The town will grow from 5,000 people to 8,000. How much can each person use then?",
+        "options": [
+          {"text": "50 gallons"},
+          {"text": "130 gallons"},
+          {"text": "80 gallons, the same as now"},
+          {"text": "30 gallons"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Which number has to stay the same?",
+          "How do you share it among the new number of people?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "\"The lake looks full, so there's no problem.\" Which evidence would test that claim best?",
+        "options": [
+          {"text": "its level, measured each year for 20 years"},
+          {"text": "how many people swim there in summer"},
+          {"text": "a photo of the lake taken this morning"},
+          {"text": "how deep it is in the middle today"}
+        ],
+        "answer": 0,
+        "hints": [
+          "In the fourth future, how did the bowl look in year 1?",
+          "Do you need to know how much there is, or which way it's going?"
+        ]
       },
       { "type": "done", "say": "You can see both numbers now.", "offscreen": "Pick one thing your family uses a lot of. How could each person use a little less?" }
     ]
