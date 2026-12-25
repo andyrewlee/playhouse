@@ -1,6 +1,6 @@
 # Learn it yourself first
 
-There's a wall of formulas in the geometry most of us remember. Your child won't have to climb it. Nearly every formula here comes from one move with a pair of scissors.
+Geometry often comes as a wall of formulas. Your child won't have to climb it. Nearly every formula here comes from one move with a pair of scissors.
 
 ## The big idea in plain words
 

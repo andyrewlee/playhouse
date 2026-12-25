@@ -1,6 +1,6 @@
 # Learn it yourself first
 
-Why is a negative times a negative positive? Most of us were told to accept it. Your child is going to ask you, and tonight you can learn an answer you actually believe.
+Why is a negative times a negative positive? Many of us were told to accept it. Your child is going to ask you, and tonight you can learn an answer you actually believe.
 
 ## The big idea in plain words
 

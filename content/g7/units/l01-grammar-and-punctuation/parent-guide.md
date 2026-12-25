@@ -1,6 +1,6 @@
 # Learn it yourself first
 
-You already know nearly all of this grammar. You use it every time you speak. What you may not have is the *names* for it, or a way to explain why one sentence works and another makes people laugh by accident. That is what you'll pick up here.
+If you grew up with English, you use nearly all of this grammar every time you speak. If you learned it later, you may know the rules better than your neighbors do. What you may not have is the *names*, or a way to explain why one sentence works and another makes people laugh by accident. That is what you'll pick up here.
 
 ## The big idea in plain words
 

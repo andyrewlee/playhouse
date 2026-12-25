@@ -1,10 +1,10 @@
 # Learn it yourself first
 
-You already know how to do this one. Stack the numbers, start on the right, carry, borrow. What you may not know is why it works, and that is exactly what your child will ask the first time they meet 50,000 minus something. So let's open up the machine.
+You may already know how to do this one. Stack the numbers, start on the right, carry, borrow. If you don't, or did it another way, it's all below. What few people were told is why it works, and that is exactly what your child will ask the first time they meet 50,000 minus something. So let's open up the machine.
 
 ## The big idea in plain words
 
-The written method most of us learned is a clever way to do a huge calculation using only tiny ones. You never really add 38,471 and 5,206. You add 1 and 6, then 7 and 0, and so on, one place at a time.
+The written method is a clever way to do a huge calculation using only tiny ones. You never really add 38,471 and 5,206. You add 1 and 6, then 7 and 0, and so on, one place at a time.
 
 This only works if you add things of the same kind, ones with ones and tens with tens. That's why we **line up the places** on the right. If numbers have different lengths and you line them up on the left, you'd be adding thousands to ten thousands.
 

@@ -1,6 +1,6 @@
 # Learn it yourself first
 
-Your child's multiplying won't look like yours did. There will be rectangles split into boxes, and no little carried numbers. Don't worry, nobody has thrown out the old way. This is what the old way was doing all along, spread out so you can see it. The old way arrives in Grade 5.
+Your child's multiplying may not look like the way you learned. There will be rectangles split into boxes, and no little carried numbers. Don't worry, nobody has thrown out the old way. This is what the old way was doing all along, spread out so you can see it. The old way arrives in Grade 5.
 
 ## The big idea in plain words
 
@@ -59,7 +59,7 @@ Think out loud: "47 is almost 50, so this should be a bit under 300. I'll split 
 
 ## When your child does it another way
 
-You probably learned to multiply in two rows. For 34 × 26, that's 34 × 6 = 204 and 34 × 20 = 680, which add up to 884. It's right, and it's the goal in Grade 5. Your child's four boxes hold the same numbers: 204 is 180 and 24, and 680 is 600 and 80.
+You may have learned to multiply in two rows. For 34 × 26, that's 34 × 6 = 204 and 34 × 20 = 680, which add up to 884. It's right, and it's the goal in Grade 5. Your child's four boxes hold the same numbers: 204 is 180 and 24, and 680 is 600 and 80.
 
 - **Right: a list with no boxes.** 600, 180, 80, 24.
 - **Right: the lattice.** It's a grid with slanted lines, taught in some schools. It keeps the tens and ones in their own stripes.

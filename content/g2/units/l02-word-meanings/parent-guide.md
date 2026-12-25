@@ -1,6 +1,6 @@
 # Learn it yourself first
 
-*Slender* and *scrawny* could describe the same cat. One is a compliment. You knew that at once, though nobody ever gave you a rule. This unit helps your child build that kind of sense for words, and shows them how to deal with the ones they've never seen.
+*Slender* and *scrawny* could describe the same cat. Only *slender* is a compliment. People who grew up with English know that at once, though nobody ever gave them a rule. Everyone else has to be told, and so does your child. This unit helps your child build that kind of sense for words, and shows them how to deal with the ones they've never seen.
 
 ## The big idea in plain words
 

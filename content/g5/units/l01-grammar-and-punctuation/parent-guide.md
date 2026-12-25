@@ -1,6 +1,6 @@
 # Learn it yourself first
 
-If the words "past perfect" make you want to leave the room, stay a minute. You have used the past perfect correctly since you were small. Grammar mostly gives names to things you already do, so you can do them on purpose when you write.
+If the words "past perfect" make you want to leave the room, stay a minute. It's only the *had* in "I had eaten before they came." Grammar mostly gives names to things people already do when they talk, so they can do them on purpose when they write. If you learned English later, you may have met the names first.
 
 ## The big idea in plain words
 

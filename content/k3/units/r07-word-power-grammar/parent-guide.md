@@ -1,10 +1,10 @@
 # Learn it yourself first
 
-If the word "grammar" makes you want to close this page, take heart. Your child already knows most of English grammar. They learned it by listening to you. This unit only shows them what they know.
+If the word "grammar" makes you want to close this page, take heart. Your child already knows most of the grammar of the language you speak at home. They learned it by listening to you. If that's English, this unit only shows them what they know. If it isn't, go slower, and let them hear each sentence a few times first.
 
 ## The big idea in plain words
 
-Say, "Two foxes jumped off the log." At five, your child could have said that with no lesson. They'd have added *-es* to *fox*, put the words in order and picked *off* and not *from*. They just can't tell you how. Noticing it on purpose is what helps later, when they have to write a sentence and check it.
+Say, "Two foxes jumped off the log." At five, a child who has heard English for years can say that with no lesson. They'd have added *-es* to *fox*, put the words in order and picked *off* and not *from*. They just can't tell you how. Noticing it on purpose is what helps later, when they have to write a sentence and check it.
 
 **Words do different jobs.** *Naming words* (nouns) name a person, a place or a thing: *baker, park, spoon*. *Action words* (verbs) tell what someone does: *stir, hop, sleep*. A handy test is "Can I do it?"
 

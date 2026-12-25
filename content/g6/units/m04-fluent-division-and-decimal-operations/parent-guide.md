@@ -1,6 +1,6 @@
 # Learn it yourself first
 
-This is the unit most like the math you remember: long division, columns of digits, a decimal point to look after. Your child already knows why these operations work. Now they learn to write them the short, reliable way.
+This is the unit most like math in an old schoolbook: long division, columns of digits, a decimal point to look after. Your child already knows why these operations work. Now they learn to write them the short, reliable way.
 
 ## The big idea in plain words
 

@@ -1,6 +1,6 @@
 # Learn it yourself first
 
-Most of us learned about Native Americans in one week in November, with a paper headband. You can do much better than that with an evening's reading, and you may enjoy it as much as your child does.
+Many people learned about Native Americans in one week in November, with a paper headband, or never learned about them at all. You can do much better than that with an evening's reading, and you may enjoy it as much as your child does.
 
 ## The big idea in plain words
 

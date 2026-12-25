@@ -1,6 +1,6 @@
 # Learn it yourself first
 
-If the word "grammar" makes you want to leave the room, take heart. You follow hundreds of its rules perfectly every day. You'd never say "one frog hop". What you'll pick up tonight is a handful of names, plus the small marks that writing needs and speech doesn't.
+If the word "grammar" makes you want to leave the room, take heart. You follow hundreds of its rules every day, in whatever language you grew up with. English has a few of its own: one frog *hops*, two frogs *hop*. What you'll pick up tonight is a handful of names, plus the small marks that writing needs and speech doesn't.
 
 ## The big idea in plain words
 

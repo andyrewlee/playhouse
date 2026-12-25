@@ -1,6 +1,6 @@
 # Learn it yourself first
 
-You learned to "carry the one" and "borrow from next door", and you may never have been told what was really going on. The answer is simple: you were making change. Once you see that, every step in this unit explains itself.
+If you learned to "carry the one" and "borrow from next door", you may never have been told what was really going on. The answer is simple: it's making change. Once you see that, every step in this unit explains itself.
 
 ## The big idea in plain words
 

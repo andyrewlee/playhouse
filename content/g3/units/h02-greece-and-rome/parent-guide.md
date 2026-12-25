@@ -1,6 +1,6 @@
 # Learn it yourself first
 
-You may remember Greece and Rome as columns, togas and a lot of names. You won't need the names. This unit rests on four ideas, and you can learn them in ten minutes, before your child is up.
+You may remember Greece and Rome as columns, togas and a lot of names, or this may all be new. You won't need the names. This unit rests on four ideas, and you can learn them in ten minutes, before your child is up.
 
 ## The big idea in plain words
 

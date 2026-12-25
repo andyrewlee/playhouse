@@ -1,6 +1,6 @@
 # Learn it yourself first
 
-This may be the unit you've forgotten most of, and that's fine: a good deal of it was discovered after many parents left school. There are only four ideas. If you can explain the playlist, the bead chain, the four cups and the breeder's choice, you've got them all.
+This may be the unit you've forgotten most of, or never had, and that's fine: a good deal of it was discovered after many parents were done with school. There are only four ideas. If you can explain the playlist, the bead chain, the four cups and the breeder's choice, you've got them all.
 
 ## The big idea in plain words
 

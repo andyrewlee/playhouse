@@ -1,6 +1,6 @@
 # Learn it yourself first
 
-Most of us were taught this story with paper hats. If it feels as though you're starting again, you're in good company. You don't have to become an expert on hundreds of nations. You need a handful of true facts, a few good habits and permission to say, "I don't know."
+Many people were taught this story with paper hats, and many were never taught it. If it feels as though you're starting from the beginning, you're in good company. You don't have to become an expert on hundreds of nations. You need a handful of true facts, a few good habits and permission to say, "I don't know."
 
 ## The big idea in plain words
 

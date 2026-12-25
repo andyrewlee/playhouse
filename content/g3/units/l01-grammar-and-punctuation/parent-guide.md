@@ -1,6 +1,6 @@
 # Learn it yourself first
 
-If the word "adverb" makes you want to leave the room, stay a moment. You speak correctly all day long, so the grammar is already in your head. This guide only puts labels on it, and labels are handy when you want to tell your child *why* something sounds off.
+If the word "adverb" makes you want to leave the room, stay a moment. If you grew up with English, the grammar is already in your head, and this guide only puts labels on it. If you learned English later, you may know some of the labels already. Either way, they are handy when you want to tell your child *why* something sounds off.
 
 ## The big idea in plain words
 

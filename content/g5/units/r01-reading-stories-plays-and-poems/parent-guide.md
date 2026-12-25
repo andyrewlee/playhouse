@@ -76,4 +76,4 @@ You ask for a theme.
 
 ## Where this fits
 
-In Grade 4 your child explained stories with details in their own words. Now they use exact quotations, and in Grade 6 they'll follow a theme through a whole text. If longer stories tire them out, take turns reading aloud. Talking about a story you've heard is real practice for everything here.
+In Grade 4 your child explained stories with details in their own words. Now they use exact quotations, and in Grade 6 they'll follow a theme through a whole text. If longer stories tire them out, take turns reading aloud. If most pages are too hard to read alone, read them all aloud, also where a lesson says "reads alone", and see [When reading is slow to come](#/level/g5?at=slow-reading). Talking about a story you've heard is real practice for everything here.

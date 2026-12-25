@@ -81,4 +81,4 @@ You ask for the main ideas of an article about coral reefs.
 
 ## Where this fits
 
-Grade 4 taught your child to find a main idea and use text features such as headings and charts. In Grade 6 they'll follow an argument from start to finish and judge it. If an article is too much in one go, read a section at a time and stop after each to ask, "What did that part tell us?"
+Grade 4 taught your child to find a main idea and use text features such as headings and charts. In Grade 6 they'll follow an argument from start to finish and judge it. If an article is too much in one go, read a section at a time and stop after each to ask, "What did that part tell us?" If most pages are too hard to read alone, read them aloud to your child, and see [When reading is slow to come](#/level/g5?at=slow-reading). The thinking is the same.

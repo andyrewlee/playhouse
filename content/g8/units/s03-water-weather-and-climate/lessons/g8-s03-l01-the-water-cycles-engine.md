@@ -6,7 +6,7 @@ Your child already knows that water goes up and comes down. This lesson asks why
 
 ## Understand it first
 
-You probably remember a poster with four arrows: evaporation, condensation, precipitation, collection. What the poster leaves out is the engine. Water doesn't move by itself. Two things move it.
+Many classrooms have a poster of the water cycle with four arrows: evaporation, condensation, precipitation, collection. What the poster leaves out is the engine. Water doesn't move by itself. Two things move it.
 
 **The sun lifts it.** Water is made of tiny particles, always jostling. Give them energy and the fastest ones break away from the surface and drift off as **water vapor**, an invisible gas. That's **evaporation**. Plants do it as well: they pull water up from their roots and let it out through their leaves. That is **transpiration**.
 

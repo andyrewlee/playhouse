@@ -1,6 +1,6 @@
 # Learn it yourself first
 
-Somebody once corrected you for saying "Kim and me went to the store." So you started saying "between Kim and I" to be safe, and that's wrong too. If this has ever made you nervous, you're about to get a test that settles it in two seconds.
+People get corrected for saying "Kim and me went to the store." So they start saying "between Kim and I" to be safe, and that's wrong too. If this has ever made you nervous, you're about to get a test that settles it in two seconds.
 
 ## The big idea in plain words
 

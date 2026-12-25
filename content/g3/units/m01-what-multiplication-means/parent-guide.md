@@ -1,6 +1,6 @@
 # Learn it yourself first
 
-Most of us met multiplication as a chart to memorize. This unit starts one step earlier, with what a times fact *says*. That step makes the memorizing far easier later, because a child who understands 7 × 8 can work it out on the day they forget it.
+Many of us met multiplication as a chart to memorize. This unit starts one step earlier, with what a times fact *says*. That step makes the memorizing far easier later, because a child who understands 7 × 8 can work it out on the day they forget it.
 
 ## The big idea in plain words
 

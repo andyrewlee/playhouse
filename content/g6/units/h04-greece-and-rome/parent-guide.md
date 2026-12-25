@@ -1,6 +1,6 @@
 # Learn it yourself first
 
-You probably know more about this unit than about the others. Columns, togas, Julius Caesar. That's a help and a trap. Much of what "everyone knows" about Greece and Rome comes from films. Read this, and let your child correct you now and then.
+If you know anything about this unit already, it's probably columns, togas and Julius Caesar. That's a help and a trap. If you don't, you've missed nothing you need. Much of what "everyone knows" about Greece and Rome comes from films. Read this, and let your child correct you now and then.
 
 ## The big idea in plain words
 
