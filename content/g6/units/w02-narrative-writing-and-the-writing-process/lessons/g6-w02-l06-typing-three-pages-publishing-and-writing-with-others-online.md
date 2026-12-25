@@ -142,7 +142,7 @@ Label the columns Printed for family, Shared document with family only, and A pu
 4. "What can a writer do in a piece written over weeks that they can't do in a quick write?" **Answer:** Plan, get feedback, reflect, rewrite and revise over several days.
 5. "Type a 150-word paragraph from your story in one sitting with home row habits." **Answer:** Answers vary. Look for about 150 words, Shift for capitals, Enter only for new paragraphs and fingers returning to the home row.
 
-**Mastery:** 4 of 5 correct, including item 5 with home row habits.
+**Mastery:** 4 of 5 correct, including item 5 with home row habits. If not yet, five minutes of Paper keyboard practice a day, eyes up, before any typing. Slow and right comes first. For item 3, read the shared document together and practice saying "I'll ask you first."
 
 ## Hands-on activities
 

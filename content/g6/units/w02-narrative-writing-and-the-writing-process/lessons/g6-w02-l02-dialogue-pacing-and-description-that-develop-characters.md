@@ -201,7 +201,7 @@ Your child writes on the card: "showFeeling(character, feeling, strength): 1. Pi
 3. "Fast or slow, and why? 'Three years passed before we saw the ocean again.'" **Answer:** Fast, because it covers three years in one sentence.
 4. "Write the moment two friends open their test scores. One is pleased and one is upset. Show both responses with dialogue and description, and slow the moment down." **Answer:** Answers vary. Look for a slowed-down moment, two different responses each shown with dialogue and an action, and no named feelings.
 
-**Mastery:** 3 of 4 correct, including item 4 with two different responses shown through dialogue and description.
+**Mastery:** 3 of 4 correct, including item 4 with two different responses shown through dialogue and description. If not yet, act the moment out: "Show me upset with your hands. What would you say?" Write down just that. Play Freeze frame this week and try item 4 again with a new moment.
 
 ## Hands-on activities
 

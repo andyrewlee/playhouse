@@ -137,7 +137,7 @@ Your child writes six Blackout events on cards: Dad leaves Sam in charge; the po
 3. "Write two sentences that go into a memory and come back out, with a signal each way." **Answer:** Answers vary. For example: "When I was seven, I lost my first tooth on this very swing. Now, I pushed my little cousin on it and told her the story."
 4. "What three questions help you check that a conclusion follows from the events?" **Answer:** What did the character want? Do they get it (or not) because of what happened? What is different now?
 
-**Mastery:** 3 of 4 correct, including item 3 with a clear signal into and out of the memory.
+**Mastery:** 3 of 4 correct, including item 3 with a clear signal into and out of the memory. If not yet, draw the story as a line with a loop for the memory, and write a signal at both ends of the loop. Play Transition relay this week and try item 3 again.
 
 ## Hands-on activities
 

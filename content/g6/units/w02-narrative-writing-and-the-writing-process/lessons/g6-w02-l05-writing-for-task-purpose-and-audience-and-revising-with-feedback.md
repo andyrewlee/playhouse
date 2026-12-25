@@ -140,7 +140,7 @@ Each reader marks the spot where they were most interested with a star and the s
 3. "Edit: 'my brother and me watched the meteor shower its so cool said my brother.'" **Answer:** "My brother and I watched the meteor shower. 'It's so cool,' said my brother."
 4. "Your reader says your story's middle is confusing. Describe one revision and one new approach you could try." **Answer:** Answers vary. For example: "Revision: add a transition so the reader knows we went back in time. New approach: tell the middle in time order without the flashback."
 
-**Mastery:** 3 of 4 correct, including item 3 with I, the capitals and the dialogue punctuation fixed.
+**Mastery:** 3 of 4 correct, including item 3 with I, the capitals and the dialogue punctuation fixed. If not yet, edit in passes with a ruler under the line: capitals, then I or me, then its or it's, then speech marks. Fix two sentences a day. For items 1 and 2, play Writing job jar.
 
 ## Hands-on activities
 

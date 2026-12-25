@@ -136,7 +136,7 @@ You play the predictor, which always picks the most common word. Read each start
 3. "Which detail is relevant for a character sneaking downstairs at night: the creak of the third step, or the year the house was painted?" **Answer:** The creak of the third step.
 4. "What is the difference between a quick write and a long piece like the unit story?" **Answer:** A quick write is done in a single sitting; a long piece takes days or weeks, with time for planning, reflection and revision.
 
-**Mastery:** 3 of 4 correct, with sensory details from two senses in item 2.
+**Mastery:** 3 of 4 correct, with sensory details from two senses in item 2. If not yet, circle the vague word and ask, "Exactly what? Exactly how?" until there are three to choose from. Then play Five senses walk and write item 2 again about what you noticed.
 
 ## Hands-on activities
 

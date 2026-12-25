@@ -186,7 +186,7 @@ Your child redraws the plan as a flowchart: an oval for Start, a box per event a
 3. "A boy wants to win the robotics contest, but his robot's wheel falls off during practice. Which event unfolds logically: he rebuilds the wheel mount with stronger screws, or he goes to the dentist?" **Answer:** He rebuilds the wheel mount with stronger screws.
 4. "Plan a story about a lost phone on a field trip: the narrator and why, what the main character wants, the problem, three events joined by so or but and one plant. Then write the first sentence two ways." **Answer:** Answers vary. Look for a want, a narrator with a reason, events that pass the so or but test, a plant and two different hooks.
 
-**Mastery:** 3 of 4 correct, including item 4 with a narrator and reason, a want, events joined by so or but and two different openings.
+**Mastery:** 3 of 4 correct, including item 4 with a narrator and reason, a want, events joined by so or but and two different openings. If not yet, plan aloud first: "Who wants what? What goes wrong? So what do they try? But what happens?" If only "and then" fits, change the event. Play So or But chain and try item 4 again.
 
 ## Hands-on activities
 
