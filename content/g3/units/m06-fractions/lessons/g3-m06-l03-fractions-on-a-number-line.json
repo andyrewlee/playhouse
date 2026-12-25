@@ -18,10 +18,10 @@
     "Paper and a pencil"
   ],
   "vocabulary": [
-    {"word": "number line", "meaning": "A line with numbers in order, where equal spaces mean equal amounts."},
+    {"word": "number line", "meaning": "A long mark with numbers in order, where equal spaces mean equal amounts."},
     {"word": "interval", "meaning": "The space between two numbers on a number line, such as the space from 0 to 1."},
     {"word": "point", "meaning": "One exact place on a number line, shown with a mark."},
-    {"word": "endpoint", "meaning": "The place where a length ends. A length of 3/4 from 0 has its endpoint at 3/4."}
+    {"word": "endpoint", "meaning": "The place where a length stops. A length of 3/4 that starts at 0 stops at 3/4."}
   ],
   "prerequisites": ["g3-m06-l02", "g2-m06-l07"],
   "checks": [

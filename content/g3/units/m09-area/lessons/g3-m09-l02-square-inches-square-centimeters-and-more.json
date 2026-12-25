@@ -25,10 +25,10 @@
     "A pencil"
   ],
   "vocabulary": [
-    {"word": "square centimeter", "meaning": "A unit square with sides of 1 centimeter. It is about the size of a fingernail."},
-    {"word": "square inch", "meaning": "A unit square with sides of 1 inch."},
-    {"word": "square foot", "meaning": "A unit square with sides of 1 foot, which is 12 inches."},
-    {"word": "square meter", "meaning": "A unit square with sides of 1 meter, big enough for a few children to stand in."}
+    {"word": "square centimeter", "meaning": "The space a tile covers when each side is 1 centimeter, about the size of a fingernail."},
+    {"word": "square inch", "meaning": "The space a tile covers when each side is 1 inch."},
+    {"word": "square foot", "meaning": "The space a tile covers when each side is 12 inches."},
+    {"word": "square meter", "meaning": "The space a tile covers when each side is 1 meter, enough for a few children to stand in."}
   ],
   "prerequisites": ["g3-m09-l01"],
   "checks": [

@@ -22,7 +22,7 @@
   "vocabulary": [
     {"word": "perimeter", "meaning": "The distance all the way around the outside of a flat shape. It is a length."},
     {"word": "area", "meaning": "How much flat space a shape covers, counted in squares."},
-    {"word": "square unit", "meaning": "A square that is 1 unit on each side, used to measure area."},
+    {"word": "square unit", "meaning": "The space a tile covers when each side is 1 unit long, used to measure area."},
     {"word": "dimensions", "meaning": "The length and width of a rectangle, such as 3 by 4."}
   ],
   "prerequisites": ["g3-m10-l02", "g3-m09-l04"],

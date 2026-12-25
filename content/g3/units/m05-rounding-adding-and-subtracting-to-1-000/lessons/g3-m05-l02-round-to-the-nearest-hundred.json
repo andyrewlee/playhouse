@@ -22,12 +22,12 @@
   "vocabulary": [
     {
       "word": "nearest hundred",
-      "meaning": "The number ending in 00 that is closest to your number. The nearest hundred to 682 is 700."
+      "meaning": "The number ending in 00 that is closest to yours. For 682, it is 700."
     },
-    {"word": "halfway", "meaning": "Right in the middle. Halfway between 600 and 700 is 650."},
+    {"word": "halfway", "meaning": "Right in the middle, the same distance from both ends, like 650 between 600 and 700."},
     {
       "word": "benchmark",
-      "meaning": "A friendly number we use to compare, like 650 between 600 and 700."
+      "meaning": "A friendly number you compare another number to, to decide which way to round."
     }
   ],
   "prerequisites": ["g3-m05-l01"],

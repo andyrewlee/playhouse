@@ -22,8 +22,8 @@
   ],
   "vocabulary": [
     {"word": "area", "meaning": "How much flat space a shape covers."},
-    {"word": "unit square", "meaning": "A square with every side 1 unit long. It is the tile we use to measure area."},
-    {"word": "square unit", "meaning": "The space one unit square covers. Area is counted in square units."},
+    {"word": "unit square", "meaning": "A small tile with every side 1 unit long, used to measure area."},
+    {"word": "square unit", "meaning": "What we count area in: the space one tile covers when each side is 1 unit long."},
     {"word": "gap", "meaning": "An empty space left between the squares."},
     {"word": "overlap", "meaning": "When one square sits partly or all the way on top of another."}
   ],

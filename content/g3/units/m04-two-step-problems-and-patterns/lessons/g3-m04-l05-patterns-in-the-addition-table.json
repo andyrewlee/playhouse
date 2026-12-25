@@ -20,7 +20,7 @@
   "vocabulary": [
     {"word": "addition table", "meaning": "A chart that shows the sum of every pair of numbers along its top and side."},
     {"word": "pattern", "meaning": "Something that repeats or changes in the same way again and again."},
-    {"word": "even and odd", "meaning": "An even number of things can be put in pairs with none left over; an odd number has one left over."}
+    {"word": "even and odd", "meaning": "The two kinds of numbers: one makes pairs with none left over, and the other has one left over."}
   ],
   "prerequisites": ["g3-m04-l04", "g3-m01-l04"],
   "checks": [

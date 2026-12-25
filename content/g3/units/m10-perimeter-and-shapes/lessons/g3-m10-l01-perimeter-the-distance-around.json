@@ -24,7 +24,7 @@
     {"word": "perimeter", "meaning": "The distance all the way around the outside of a flat shape."},
     {"word": "side", "meaning": "One of the straight lines that make the outside of a shape."},
     {"word": "polygon", "meaning": "A flat, closed shape made only of straight sides, such as a triangle, a rectangle or a hexagon."},
-    {"word": "unit", "meaning": "The size you measure with, such as a centimeter or an inch. A perimeter always says its unit."}
+    {"word": "unit", "meaning": "The size you measure with, such as a centimeter or an inch."}
   ],
   "prerequisites": ["g3-m05-l03", "g2-m06-l01"],
   "checks": [

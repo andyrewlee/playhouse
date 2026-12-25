@@ -24,7 +24,7 @@
     {"word": "regular verb", "meaning": "A verb that adds -ed to tell about the past, like jump and jumped."},
     {"word": "irregular verb", "meaning": "A verb that changes in its own way to tell about the past, like run and ran or think and thought."},
     {"word": "subject", "meaning": "The person or thing a sentence is about, the one doing the action."},
-    {"word": "agree", "meaning": "To match. A verb matches its subject (one dog barks, two dogs bark), and a pronoun matches its noun (the girls and their bags)."}
+    {"word": "agree", "meaning": "To match: a verb with its subject (one dog barks) or a pronoun with its noun (the girls, they)."}
   ],
   "prerequisites": ["g3-l01-l02", "g2-l01-l02"],
   "checks": [

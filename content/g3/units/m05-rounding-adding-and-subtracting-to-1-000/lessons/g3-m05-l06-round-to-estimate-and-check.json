@@ -23,10 +23,10 @@
       "word": "estimate",
       "meaning": "A close guess that you work out, not a wild guess. 486 + 327 is about 500 + 300, which is 800."
     },
-    {"word": "exact", "meaning": "Exactly right, not rounded. The exact sum of 486 + 327 is 813."},
+    {"word": "exact", "meaning": "Perfectly right, not rounded. For 486 + 327, that is 813."},
     {
       "word": "reasonable",
-      "meaning": "Makes sense. An answer is reasonable when it is close to the estimate."
+      "meaning": "Making sense, because the answer is close to your estimate."
     }
   ],
   "prerequisites": ["g3-m05-l05", "g3-m05-l02"],

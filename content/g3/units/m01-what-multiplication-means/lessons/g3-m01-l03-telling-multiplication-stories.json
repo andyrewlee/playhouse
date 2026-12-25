@@ -21,8 +21,8 @@
   ],
   "vocabulary": [
     {"word": "story problem", "meaning": "A short story with a math question in it."},
-    {"word": "each", "meaning": "Every one of them. 'Each bag has 6' means every bag has 6."},
-    {"word": "equation", "meaning": "A number sentence with an equal sign, like 4 × 6 = 24."}
+    {"word": "each", "meaning": "Every one, taken by itself, as when every bag holds 6."},
+    {"word": "equation", "meaning": "A number sentence that says two sides are the same, like 4 × 6 = 24."}
   ],
   "prerequisites": ["g3-m01-l02", "g3-m01-l01"],
   "checks": [

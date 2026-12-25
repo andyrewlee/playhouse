@@ -28,7 +28,7 @@
     {"word": "verb", "meaning": "A word that shows an action or a state of being, like jump, think or is."},
     {"word": "adjective", "meaning": "A word that describes a noun: what kind, which one or how many, like shiny, tall or three."},
     {"word": "adverb", "meaning": "A word that describes a verb, often telling how, when or where, like quickly, yesterday or outside."},
-    {"word": "abstract noun", "meaning": "A noun for something you can't see, touch, hear, smell or taste, like an idea or a feeling: courage, friendship, childhood."}
+    {"word": "abstract noun", "meaning": "The name of something you can't see or touch, like an idea or a feeling: courage, friendship."}
   ],
   "prerequisites": ["g2-l01-l03", "g2-l01-l01"],
   "checks": [

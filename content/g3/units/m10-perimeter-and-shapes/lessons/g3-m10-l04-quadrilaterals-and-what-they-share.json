@@ -18,12 +18,12 @@
     "Paper and a pencil"
   ],
   "vocabulary": [
-    {"word": "attribute", "meaning": "Something true about a shape that you can check, such as how many sides it has or whether its corners are square."},
+    {"word": "attribute", "meaning": "Something true about a shape that you can check, such as how many sides it has."},
     {"word": "quadrilateral", "meaning": "Any flat, closed shape with exactly 4 straight sides."},
     {"word": "square corner", "meaning": "A corner shaped like the corner of a sheet of paper. It is also called a right angle."},
-    {"word": "rhombus", "meaning": "A quadrilateral with 4 sides that are all the same length."},
-    {"word": "rectangle", "meaning": "A quadrilateral with 4 square corners."},
-    {"word": "square", "meaning": "A quadrilateral with 4 equal sides and 4 square corners."}
+    {"word": "rhombus", "meaning": "A quadrilateral with 4 sides that are all the same length. Its corners don't have to be square."},
+    {"word": "rectangle", "meaning": "A quadrilateral with 4 square corners. It can be longer than it is wide."},
+    {"word": "square", "meaning": "A quadrilateral with 4 equal sides and 4 right angles."}
   ],
   "prerequisites": ["g3-m10-l03", "g2-m08-l01"],
   "checks": [

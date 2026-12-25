@@ -21,10 +21,10 @@
     "Paper and a pencil"
   ],
   "vocabulary": [
-    {"word": "factor", "meaning": "One of the numbers you multiply. In 5 × 8 = 40, the factors are 5 and 8."},
-    {"word": "product", "meaning": "The answer to a multiplication. In 5 × 8 = 40, the product is 40."},
-    {"word": "double", "meaning": "Two of the same number. Double 7 is 7 + 7, which is 14, and it is the same as 2 × 7."},
-    {"word": "fluent", "meaning": "Quick and sure. You know the answer, or can find it in a few seconds, without counting on your fingers."}
+    {"word": "factor", "meaning": "One of the numbers you multiply, like the 5 or the 8 in 5 × 8 = 40."},
+    {"word": "product", "meaning": "The answer to a multiplication. In 5 × 8 = 40, it is the 40."},
+    {"word": "double", "meaning": "Two of the same number, like 7 + 7. It is the same as 2 times the number."},
+    {"word": "fluent", "meaning": "Able to work out facts quickly, correctly and easily."}
   ],
   "prerequisites": ["g3-m02-l05", "g3-m01-l06"],
   "checks": [

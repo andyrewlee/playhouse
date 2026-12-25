@@ -21,8 +21,8 @@
   "vocabulary": [
     {"word": "equal groups", "meaning": "Groups that all have the same number of things in them."},
     {"word": "multiply", "meaning": "Find the total of some equal groups."},
-    {"word": "factor", "meaning": "One of the numbers you multiply. In 5 × 7, the factors are 5 and 7."},
-    {"word": "product", "meaning": "The answer when you multiply. In 5 × 7 = 35, the product is 35."}
+    {"word": "factor", "meaning": "One of the numbers you multiply, like the 5 or the 7 in 5 × 7."},
+    {"word": "product", "meaning": "The answer when you multiply. In 5 × 7 = 35, it is the 35."}
   ],
   "prerequisites": ["g2-m02-l06", "g2-m02-l04"],
   "checks": [

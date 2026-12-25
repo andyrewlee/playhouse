@@ -23,7 +23,7 @@
     {"word": "prefix", "meaning": "A word part added to the beginning of a word that changes its meaning, like re in reread."},
     {"word": "suffix", "meaning": "A word part added to the end of a word that changes its meaning or how it is used, like ful in careful."},
     {"word": "base word", "meaning": "The word you start with before a prefix or suffix is added, like heat in preheat."},
-    {"word": "preheat", "meaning": "To heat before, like heating the oven before the food goes in."},
+    {"word": "preheat", "meaning": "To warm the oven before the food goes in."},
     {"word": "disagreeable", "meaning": "Not pleasant or not easy to get along with; the opposite of agreeable."}
   ],
   "prerequisites": ["g3-l02-l01", "g3-f01-l02"],

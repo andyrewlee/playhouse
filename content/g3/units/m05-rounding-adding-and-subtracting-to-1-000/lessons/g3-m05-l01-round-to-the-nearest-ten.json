@@ -29,11 +29,11 @@
     },
     {
       "word": "nearest ten",
-      "meaning": "The number ending in 0 that is closest to your number. The nearest ten to 347 is 350."
+      "meaning": "The number ending in 0 that is closest to yours. For 347, it is 350."
     },
     {
       "word": "halfway",
-      "meaning": "Right in the middle, the same distance from both ends. Halfway between 340 and 350 is 345."
+      "meaning": "Right in the middle, the same distance from both ends, like 345 between 340 and 350."
     }
   ],
   "prerequisites": ["g2-m05-l05", "g2-m03-l06"],

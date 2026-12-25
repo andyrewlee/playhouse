@@ -24,7 +24,7 @@
   ],
   "vocabulary": [
     {"word": "break apart", "meaning": "Split a number into two smaller numbers, like 7 into 5 and 2."},
-    {"word": "known fact", "meaning": "A times fact you already know quickly, like 8 × 5 = 40."},
+    {"word": "known fact", "meaning": "A times fact you already remember, like 8 × 5 = 40."},
     {"word": "split", "meaning": "Cut an array into two smaller arrays with a line."}
   ],
   "prerequisites": ["g3-m01-l05", "g3-m01-l02"],

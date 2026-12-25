@@ -19,8 +19,8 @@
   ],
   "vocabulary": [
     {"word": "division story", "meaning": "A story where a total is split into equal groups."},
-    {"word": "equation", "meaning": "A number sentence with an equal sign, like 36 ÷ 9 = 4."},
-    {"word": "answer sentence", "meaning": "A sentence that answers the story's question with the number and what it counts, like 'Each bag has 4 marbles.'"}
+    {"word": "equation", "meaning": "A number sentence that says two sides are the same, like 36 ÷ 9 = 4."},
+    {"word": "answer sentence", "meaning": "A full reply to the story's question, with the number and what it counts: Each bag has 4 marbles."}
   ],
   "prerequisites": ["g3-m02-l05", "g3-m02-l03"],
   "checks": [

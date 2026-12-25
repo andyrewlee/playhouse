@@ -19,9 +19,9 @@
   ],
   "vocabulary": [
     {"word": "compare", "meaning": "Decide which amount is greater, which is less, or whether they are equal."},
-    {"word": "greater than", "meaning": "More than. The sign > means greater than: 5/8 > 3/8."},
-    {"word": "less than", "meaning": "Not as much as. The sign < means less than: 1/8 < 1/3."},
-    {"word": "same whole", "meaning": "Wholes that are the same size. We can only compare fractions of the same whole."}
+    {"word": "greater than", "meaning": "More, as 5/8 is next to 3/8. The sign > says this."},
+    {"word": "less than", "meaning": "Not as much, as 1/8 is next to 1/3. The sign < says this."},
+    {"word": "same whole", "meaning": "What two fractions must be parts of before you can compare them fairly."}
   ],
   "prerequisites": ["g3-m06-l05", "g3-m06-l02"],
   "checks": [

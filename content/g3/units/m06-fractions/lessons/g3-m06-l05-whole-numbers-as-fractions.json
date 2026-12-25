@@ -22,8 +22,8 @@
   ],
   "vocabulary": [
     {"word": "whole number", "meaning": "A counting number or 0, such as 0, 1, 2, 3 and so on, with no fraction part."},
-    {"word": "one whole", "meaning": "All the equal parts of one thing put together. 4/4 and 8/8 are each one whole."},
-    {"word": "equivalent", "meaning": "Equal in size or amount. 4/4 is equivalent to 1."}
+    {"word": "one whole", "meaning": "All the equal parts of one thing put together, such as 4/4 or 8/8."},
+    {"word": "equivalent", "meaning": "Equal in size or amount, like 4/4 and 1."}
   ],
   "prerequisites": ["g3-m06-l04", "g3-m06-l03"],
   "checks": [

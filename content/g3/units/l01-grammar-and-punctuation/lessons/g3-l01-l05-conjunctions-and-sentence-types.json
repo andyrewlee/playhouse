@@ -21,10 +21,10 @@
   "vocabulary": [
     {"word": "conjunction", "meaning": "A joining word that connects words, ideas or sentences, like and, but, because or when."},
     {"word": "coordinating conjunction", "meaning": "A joining word that links two equal parts, each a complete sentence: and, but, or, so, yet."},
-    {"word": "subordinating conjunction", "meaning": "A joining word that starts a part that can't stand alone and tells why, when or if: because, when, if, after, before, unless."},
+    {"word": "subordinating conjunction", "meaning": "A word that starts a part that can't stand alone, like because, when, if, after or unless."},
     {"word": "simple sentence", "meaning": "A sentence with one subject and verb that tells one complete thought: The cat slept."},
     {"word": "compound sentence", "meaning": "Two simple sentences joined by a comma and a word like and, but or so: The cat slept, and the dog played."},
-    {"word": "complex sentence", "meaning": "A sentence with a complete part and a part that can't stand alone, joined by a word like because or when: The cat slept while the dog played."}
+    {"word": "complex sentence", "meaning": "One complete part joined to a part that can't stand alone: The cat slept while the dog played."}
   ],
   "prerequisites": ["g3-l01-l04", "g2-l01-l04"],
   "checks": [
