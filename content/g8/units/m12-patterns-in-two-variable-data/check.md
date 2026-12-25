@@ -12,7 +12,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; whether they say "tend to", give slopes with units, check that a pattern is linear and compare percents instead of counts tells you more than the numbers alone.
 - Play the items in the order below. It mixes the lessons on purpose.
 - **Ready to move on:** 12 or more of items 1 to 14 marked Got it, and no lesson with all of its items marked Not yet. (If a lesson has only one item here and that is the one missed, move on, and use its "if not yet" idea along the way.) For any lesson that is not there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
-- **Item 15 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
+- **Item 15 is for your child to do alone.** [Print its page](/printables/g8/printables/checks/g8-m12-on-your-own.pdf), hand it over with a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 

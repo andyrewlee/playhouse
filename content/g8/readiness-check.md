@@ -37,9 +37,9 @@ Some items are mixed (49, 51, 54, 80, 99, 119, 128, 156, 157 and 166). They put 
 ## What you need
 
 - **Math days 1 and 2:** paper and a pencil, grid paper, tracing paper (or baking paper), a ruler and a protractor, and a calculator for checking at the end only. Keep its square root key off limits for items 8 and 49.
-- **Math day 3:** Problems to Work Alone, from the end of this page, copied out or printed; plenty of paper and a pencil; grid paper, a ruler, and a simple calculator for the second sitting.
-- **English day 4:** The Price of a Late Book, Benjamin Franklin Remembers, Let the Fines Go, A Fair Reminder, the memo to the Fairmont library board, and the two pages after them, copied out or printed; paper and a pencil; a computer with a keyboard and a writing program, with the spelling and grammar checkers off; a clock.
-- **English, reading:** the texts at the end of this page, copied out or printed; paper and a pencil.
+- **Math day 3:** [Problems to Work Alone, printed with room to work](/printables/g8/printables/checks/g8-year-end-math-alone.pdf); extra paper and a pencil; grid paper, a ruler, and a simple calculator for the second sitting.
+- **English day 4:** [the sources and questions, printed with room to answer](/printables/g8/printables/checks/g8-year-end-reading-alone.pdf); [the writing task, with a plan box and lines](/printables/g8/printables/checks/g8-year-end-writing-alone.pdf); a pencil; a computer with a keyboard and a writing program, with the spelling and grammar checkers off; a clock.
+- **English, reading:** [the texts for days 1 to 3, printed](/printables/g8/printables/checks/g8-year-end-texts.pdf) (the online exhibit is yours to read aloud, from this page); paper and a pencil.
 - **English, any day (writing, speaking and language):** paper and a pencil; a computer or tablet with a keyboard and a writing program; a dictionary and thesaurus, in print or as an app that works without the internet; index cards for speaking notes; the texts from English days 1 and 2. A third person for the discussion in items 102 and 103 helps but is not needed.
 - **English day 3:** paper and a pencil; a white paper, a black paper and a piece of foil for the sunny spot test in items 134 and 135; a computer with a writing program; a library book or websites you choose together for the research project; a short newspaper or magazine article on a science or history topic for item 141.
 - **Science and history days:** paper and a pencil, a ruler, a pinch of sand or salt for item 156, and the tables and short texts from items 147, 150, 152 to 155, 157, 158 and 160 to 166, copied out large or shown on the screen. A calculator is fine for the sums.
@@ -69,7 +69,7 @@ On the other math days you sit side by side, most questions are about one skill,
 
 ### Running the day
 
-- **Before you start.** Print or copy Problems to Work Alone, from the end of this page. Don't talk about them first. Say: "Today you're the only one working. Some of these are hard, and I can't help. Show me how you think on the paper."
+- **Before you start.** [Print Problems to Work Alone](/printables/g8/printables/checks/g8-year-end-math-alone.pdf). The same problems are at the end of this page. Don't talk about them first. Say: "Today you're the only one working. Some of these are hard, and I can't help. Show me how you think on the paper."
 - **Two sittings, about 40 minutes each.** Problems 167 to 171 in the first, and 172 to 176 after a long break or the next morning. The last problem is the longest.
 - **What your child does.** They write the steps, the answer with its unit, and a sentence or a drawing wherever a problem asks why. If one is too hard, they circle it, go on and come back at the end.
 - **What you may do.** Read a problem aloud, as often as they ask, and say "Keep going" or "Take a break."
@@ -100,7 +100,7 @@ On the other days you sit side by side, and you can give a hint. Today your chil
 
 ### Running the day
 
-- **Before you start.** Print or copy the five sources, Questions to Answer on Your Own and Your Writing Task, from the end of this page. Don't read or talk about them first. Say: "You're on your own today. I can't help with the reading or the writing. Do your best work and tell me when you're done."
+- **Before you start.** Print [the five sources and the questions](/printables/g8/printables/checks/g8-year-end-reading-alone.pdf) and [the writing task](/printables/g8/printables/checks/g8-year-end-writing-alone.pdf). The same words are at the end of this page. Don't read or talk about them first. Say: "You're on your own today. I can't help with the reading or the writing. Do your best work and tell me when you're done."
 - **First sitting, about 60 minutes.** Your child reads the five sources and answers the six questions in writing. They may look back, underline and write in the margins.
 - **Second sitting, about 90 minutes.** Do it after a long break or the next morning. Your child reads the writing task, plans for about 15 minutes, types the argument, then reads it over and revises for about 15 minutes. The sources and their answers stay on the table.
 - **What you may do.** Read the directions aloud, help with the computer, and suggest a break.
@@ -513,7 +513,7 @@ E. One day, 28 of 70 adults and 35 of 50 children chose the cone, and the rest c
 
 ### The Price of a Late Book
 
-*English day 4, source 1. Your child reads this and the next four sources alone (items 177 to 186). The facts about Chicago, San Francisco and the North Carolina study are real.*
+*Source 1. Your child reads this and the next four sources alone on English day 4 (items 177 to 186). The facts about Chicago, San Francisco and the North Carolina study are real.*
 
 For more than a century, most American libraries ran on a simple bargain: anyone could borrow a book for nothing, but anyone who kept it past its due date paid a little for each extra day. The fine was usually small, yet it carried a message that a book on a library shelf belongs to everybody and that somebody else may be waiting for it.
 
@@ -605,7 +605,7 @@ The board will choose one of three plans at its next meeting: keep fines as they
 
 *Hand this page to your child with the five sources. The answers are in items 177 to 182.*
 
-You may look back at the sources as often as you like. Write your answers on paper or type them.
+You may look back at the sources as often as you like. Write your answers or type them.
 
 **1.** Part A: Which sentence best states the central idea of The Price of a Late Book?
 

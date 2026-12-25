@@ -4,7 +4,8 @@
 
 Do the check after lesson 7, over two sittings of about 40 minutes, then two longer ones on other days: about 75 minutes for M3 and 75 for M4. Sit side by side and call it a reading conversation, not a test.
 
-- **Before you start:** read the story The Blue Moon, the myth Baucis and Philemon, the play scene The Man in the Gray Coat, the production notes and the poem Recipe for Storm Chili (all below) yourself. Number the story's paragraphs 1 to 22, skipping the part headings.
+- **Print:** [the texts your child reads](/printables/g8/printables/checks/g8-r01-check-texts.pdf).
+- **Before you start:** read the story The Blue Moon, the myth Baucis and Philemon, the play scene The Man in the Gray Coat, the production notes and the poem Recipe for Storm Chili (all below) yourself. The printed story has its paragraphs numbered 1 to 22.
 - **Sitting 1 (items 1 to 9):** read The Blue Moon together, taking turns by paragraph. Your child reads Part 1 alone in item 7. For item 5, your child reads the myth aloud first. For item 6, read the poem together once first.
 - **Sitting 2 (items 10 to 18 and the mixed items):** reread The Blue Moon together first. For items 12, 15 and 17, read The Man in the Gray Coat together, with your child reading Hal and you reading Vance and June. For items 13 and 16, read the production notes together. Your child reads the poem alone in item 18.
 - **Sittings 3 and 4 (M3 and M4):** your child reads one new story, as long as the ones on a state test for this grade, and answers and writes without help. Read the directions aloud if they ask, but don't explain the text or a word in it. If it is too long, stop and finish the next day. To score the writing, use Scoring M4, below.
