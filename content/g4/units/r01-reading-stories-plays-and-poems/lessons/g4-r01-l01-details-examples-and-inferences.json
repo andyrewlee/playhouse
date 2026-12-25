@@ -119,8 +119,8 @@
         "type": "choose",
         "say": "Which detail best supports the inference that the lighthouse matters a lot to Grandma Lou?",
         "options": [
-          {"text": "The drawer held rubber bands and dead batteries."},
-          {"text": "The path to the point was muddy."},
+          {"text": "The town closed it when the new automatic light went in."},
+          {"text": "The lighthouse door was swollen with damp, and the key stuck."},
           {"text": "She remembers climbing the stairs every night as a child and counting every step."}
         ],
         "answer": 2,

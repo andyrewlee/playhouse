@@ -105,8 +105,8 @@
         "type": "choose",
         "say": "Which detail best supports that theme?",
         "options": [
-          {"text": "The lot was at the corner of Pine and Third."},
-          {"text": "The sun went down behind the bean poles."},
+          {"text": "The empty lot was mostly broken glass and weeds."},
+          {"text": "Tomatoes hung like red lanterns, and beans climbed to the top of the fence."},
           {"text": "Dev carried water, Mrs. Kim brought tomato plants, and neighbors began to trade recipes."}
         ],
         "answer": 2,
@@ -151,9 +151,9 @@
         "type": "choose",
         "say": "What is a theme of the poem Small Things?",
         "options": [
-          {"text": "Birds build nests out of sticks."},
+          {"text": "A bird needs many sticks before its nest is finished."},
           {"text": "Small efforts add up to something big when they are joined together."},
-          {"text": "Rain is good for filling pails."}
+          {"text": "A single raindrop is too small to fill a pail."}
         ],
         "answer": 1,
         "hints": [

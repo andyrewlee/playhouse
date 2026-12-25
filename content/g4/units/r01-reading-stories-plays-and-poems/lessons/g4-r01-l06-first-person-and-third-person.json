@@ -105,9 +105,9 @@
         "type": "choose",
         "say": "Why doesn't Jada's version tell us that Marcus read the library book at home?",
         "options": [
-          {"text": "Marcus never read the book."},
+          {"text": "Jada saw the book but forgot to mention it."},
           {"text": "Jada wasn't there, and a first-person narrator only knows what they see, hear and think."},
-          {"text": "The book isn't important to the story."}
+          {"text": "The book isn't important, so the author left it out."}
         ],
         "answer": 1,
         "hints": [
@@ -121,7 +121,7 @@
         "say": "In Jada's version, Marcus shrugs and walks off. What does the third-person version show about that shrug?",
         "options": [
           {"text": "He didn't care about the project at all."},
-          {"text": "He was tired from staying up late."},
+          {"text": "He was tired after mixing his paints until midnight."},
           {"text": "He was worried he had ruined everything and didn't trust himself to speak."}
         ],
         "answer": 2,

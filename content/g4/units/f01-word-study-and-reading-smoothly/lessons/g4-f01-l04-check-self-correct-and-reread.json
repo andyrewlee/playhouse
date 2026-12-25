@@ -89,7 +89,7 @@
       {
         "type": "choose",
         "say": "A reader read: The boat turned its bow toward the harbor, and said bow like the bow in your hair. What should the reader do?",
-        "options": [{"text": "Reread it. A boat's bow is its front, said to rhyme with cow."}, {"text": "Keep going. It makes sense already."}],
+        "options": [{"text": "Reread it. A boat's bow is its front, said to rhyme with cow."}, {"text": "Keep going. A boat can have a ribbon tied in a bow on it."}],
         "answer": 0,
         "hints": ["Can a boat turn a hair bow toward the harbor?", "Bow can be said two ways. Which way means the front of a boat?"]
       },
@@ -110,7 +110,7 @@
       {
         "type": "choose",
         "say": "In Storm at Gull Point, why did Theo and Grandma Ruth go out in the storm?",
-        "options": [{"text": "to catch fish for dinner"}, {"text": "to fix Theo's torn pants"}, {"text": "to wind the clock that turns the light"}],
+        "options": [{"text": "to look for a boat that was lost"}, {"text": "to signal the ships with a flashlight"}, {"text": "to wind the clock that turns the light"}],
         "answer": 2,
         "hints": ["Think about what Grandma Ruth said had to be done every night.", "What happens to the lighthouse lamp if the clock stops?"]
       },

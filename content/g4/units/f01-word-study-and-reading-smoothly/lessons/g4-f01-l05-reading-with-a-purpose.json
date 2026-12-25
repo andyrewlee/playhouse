@@ -69,9 +69,9 @@
       {
         "type": "choose",
         "say": "Which is a good purpose question for an article called Inside a Honeybee Hive?",
-        "options": [{"text": "What is my favorite color?"}, {"text": "How do bees in a hive work together?"}, {"text": "How many pages does it have?"}],
+        "options": [{"text": "Do I like honey on my toast?"}, {"text": "How do bees in a hive work together?"}, {"text": "How do wasps build their nests?"}],
         "answer": 1,
-        "hints": ["A purpose question is something the article could answer. Which question is about bees?", "Your favorite color and the page count aren't about what you will learn. Which question is?"]
+        "hints": ["A purpose question is something the article could answer. Which question fits the title?", "One question you could answer without reading, and one is about a different insect. Which is left?"]
       },
       {
         "type": "choose",
@@ -96,7 +96,7 @@
       {
         "type": "choose",
         "say": "You read: Young workers clean the cells. Then you realize you don't remember what the cells are. What should you do?",
-        "options": [{"text": "Look back at the part about the comb and reread it."}, {"text": "Skip it and keep going."}, {"text": "Start the whole article over."}],
+        "options": [{"text": "Look back at the part about the comb and reread it."}, {"text": "Skip it and hope it doesn't come up again."}, {"text": "Start the whole article over from the first word."}],
         "answer": 0,
         "hints": ["Is not knowing a word a signal to keep going or to check?", "You don't need to read everything again. Where does the article tell about the cells?"]
       },
@@ -109,14 +109,14 @@
       {
         "type": "choose",
         "say": "How does the waggle dance help the colony?",
-        "options": [{"text": "It keeps the hive warm."}, {"text": "It wakes up the queen."}, {"text": "It tells other bees where to find flowers."}],
+        "options": [{"text": "It dries the nectar until it is honey."}, {"text": "It shows the queen where to lay eggs."}, {"text": "It tells other bees where to find flowers."}],
         "answer": 2,
         "hints": ["Look back at the part called Dancing Directions.", "What does the direction of the dancing bee's run tell the others?"]
       },
       {
         "type": "choose",
         "say": "Your purpose question was: How do so many bees work together? Which sentence is the best proof?",
-        "options": [{"text": "A honeybee hive can look like a quiet box."}, {"text": "Thousands of bees live together in one group, called a colony, and every bee has a job."}],
+        "options": [{"text": "From the outside it can look quiet, but inside it is one of the busiest places in nature."}, {"text": "Thousands of bees live together in one group, called a colony, and every bee has a job."}],
         "answer": 1,
         "hints": ["Which sentence tells something about working together?", "What a hive looks like doesn't explain how the bees work. Which sentence talks about jobs?"]
       },

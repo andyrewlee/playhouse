@@ -122,9 +122,9 @@
         "type": "choose",
         "say": "How do both tales treat good and evil?",
         "options": [
-          {"text": "Evil wins in the end."},
+          {"text": "The evil ones say they are sorry, and everyone goes free."},
           {"text": "A brave, good hero stands up to an evil that hurts innocent people, and good wins."},
-          {"text": "Nobody in either tale is good or evil."}
+          {"text": "The heroes set out mostly to win treasure and fame."}
         ],
         "answer": 1,
         "hints": [
@@ -138,7 +138,7 @@
         "say": "What is one big difference in how the two heroes win?",
         "options": [
           {"text": "Theseus has animal friends, and Momotaro has a thread."},
-          {"text": "Neither hero wins."},
+          {"text": "Theseus wins by sharing his food, while Momotaro wins with a clever trick."},
           {"text": "Theseus goes into the maze alone with a thread, while Momotaro wins with a team of friends he earned by sharing."}
         ],
         "answer": 2,
@@ -153,8 +153,8 @@
         "say": "Which is a theme of Momotaro?",
         "options": [
           {"text": "Kindness and teamwork can defeat a strong enemy."},
-          {"text": "Peaches can be very big."},
-          {"text": "Ogres live on islands."}
+          {"text": "A boy from a peach grows up and beats the ogres."},
+          {"text": "The ogres should give back the treasure they stole."}
         ],
         "answer": 0,
         "hints": [

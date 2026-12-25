@@ -74,7 +74,7 @@
       {
         "type": "choose",
         "say": "Dev is standing on a bench, waving both arms. How should you read his line: Keep going, Priya! You can do it!",
-        "options": [{"text": "slow and sleepy"}, {"text": "loud and excited"}, {"text": "flat, like reading a list"}],
+        "options": [{"text": "quiet and proud"}, {"text": "loud and excited"}, {"text": "flat, like reading a list"}],
         "answer": 1,
         "hints": ["How would you feel if your sister was in a race and almost at the end?", "Look at the end marks. What do exclamation points tell your voice to do?"]
       },
@@ -130,7 +130,7 @@
       {
         "type": "choose",
         "say": "How should the words Then CRACK! sound in The Thunderstorm?",
-        "options": [{"text": "sudden and loud, like thunder"}, {"text": "soft and slow, like a lullaby"}],
+        "options": [{"text": "sudden and loud, like thunder"}, {"text": "hushed, like the first line of the poem"}],
         "answer": 0,
         "hints": ["What makes a crack sound in a storm?", "The word is in capital letters with an exclamation point. What do those tell your voice?"]
       },

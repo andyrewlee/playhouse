@@ -94,7 +94,7 @@ they mumble off and go.
 
 **Your child:** "She's tired and almost quits, but her brother cheers and she wins." Some children race to beat their guess and stumble. Say, "Speed doesn't win today. Words read right do."
 
-**Tip:** Never call the number low or compare it with anyone else's.
+**Tip:** Never call the number low or compare it with anyone else's. For your eyes only: on a page they haven't seen before, a typical fourth grader reads about 95 words right in a minute in fall and about 130 by spring. If your child is far below that, a few minutes of rereading aloud every day is the best help.
 
 ### Step 3. Coach: phrases and character voices (7 min)
 
