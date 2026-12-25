@@ -114,7 +114,7 @@
         "word": "cat",
         "letters": ["c", "a", "t", "m"],
         "hints": [
-          "Say the word slowly, like a snail. What is the first sound?",
+          "If you say the word slowly, like a snail, what is the first sound?",
           "Which sound comes at the very end?"
         ]
       },
@@ -124,7 +124,7 @@
         "word": "pig",
         "letters": ["p", "i", "g", "s"],
         "hints": [
-          "Say the word slowly, like a snail. What is the first sound?",
+          "If you say the word slowly, like a snail, what is the first sound?",
           "Which sound comes at the very end?"
         ]
       },
@@ -134,7 +134,7 @@
         "word": "fan",
         "letters": ["f", "a", "n", "t"],
         "hints": [
-          "Say the word slowly, like a snail. What is the first sound?",
+          "If you say the word slowly, like a snail, what is the first sound?",
           "Which sound comes at the very end?"
         ]
       },
@@ -144,7 +144,7 @@
         "word": "pin",
         "letters": ["p", "i", "n", "b"],
         "hints": [
-          "Say the word slowly, like a snail. What is the first sound?",
+          "If you say the word slowly, like a snail, what is the first sound?",
           "Which sound comes at the very end?"
         ]
       },
@@ -154,7 +154,7 @@
         "word": "map",
         "letters": ["m", "a", "p", "d"],
         "hints": [
-          "Say the word slowly, like a snail. What is the first sound?",
+          "If you say the word slowly, like a snail, what is the first sound?",
           "Which sound comes at the very end?"
         ]
       },
@@ -176,8 +176,8 @@
         "options": [{"text": "a"}, {"text": "I"}, {"text": "is"}],
         "answer": 1,
         "hints": [
-          "This word has only one letter. Which words have just one letter?",
-          "It is always a capital. Which one is a capital letter?"
+          "Which words have just one letter?",
+          "Which one is always a capital letter?"
         ]
       },
       {
@@ -188,7 +188,7 @@
         "answer": 0,
         "hints": [
           "Which words start with t?",
-          "Now check every letter: t, h, e. Which word has all of them?"
+          "Which word has all three letters: t, h, e?"
         ]
       },
       {
