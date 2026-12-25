@@ -163,7 +163,7 @@ Fold the paper into three columns labeled Change, Kind and Why. Label the draft 
 
 **You need:** 2 index cards as engines, each with a topic ("Our trip to the lake", "My birthday party"), 16 paper strips: 6 sentences for each topic, three of them starting with "And then", and 4 sentences that fit neither topic
 
-For 2 players. Each player takes an engine. Shuffle the strips face down. On your turn, either draw a strip from the pile or take the top strip from the face-up "station" pile. If the strip fits your topic, hook it behind your engine. A strip that starts with "And then" can only be hooked after you say it out loud with a better time word. If it doesn't fit your train, put it face up on the station. The first player with 5 cars, plus a sixth car they write themselves with a feeling in it, wins. The choice: take the known strip from the station, or risk a blind draw.
+For 2 players. Each player takes an engine. Shuffle the strips face down. On your turn, either draw a strip from the pile or take the top strip from the face-up "station" pile. If the strip fits your topic, hook it behind your engine. A strip that starts with "And then" can only be hooked after you say it out loud with a better time word. If it doesn't fit your train, put it face up on the station. If the pile runs out, shuffle the station strips face down and keep going. The first player with 5 cars, plus a sixth car they write themselves with a feeling in it, wins. The choice: take the known strip from the station, or risk a blind draw.
 
 ### Reader's chair (8 min)
 

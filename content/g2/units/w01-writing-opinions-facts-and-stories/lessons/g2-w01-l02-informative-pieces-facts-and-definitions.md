@@ -103,8 +103,8 @@ Your child circles, finishes or writes each item. For items 7 and 8, the reader 
 1. Amara's whale report says: "Whales live in the ocean." Fact or opinion?
 2. Amara's report also says: "Whales are the most beautiful animals." Fact or opinion?
 3. Kenji is writing about birds. Finish his definition: "A nest is a ___."
-4. Nalani is sorting penguin facts. Which point does this fact belong to? "Penguins catch fish in the sea."
-5. Which point does this fact belong to? "Many penguins live where it is very cold."
+4. Nalani is sorting penguin facts. Which point does this fact belong to, What penguins eat or Where penguins live? "Penguins catch fish in the sea."
+5. Which of those two points does this fact belong to? "Many penguins live where it is very cold."
 6. Which is the better conclusion for a piece about rain? (a) "I got wet." (b) "Rain gives plants, animals and people the water they need."
 7. Plan a teaching card about your favorite food for a cousin visiting for dinner, on the four boxes, with one definition.
 8. Write the piece from your plan, with an introduction, two points with facts, a definition and a conclusion.
