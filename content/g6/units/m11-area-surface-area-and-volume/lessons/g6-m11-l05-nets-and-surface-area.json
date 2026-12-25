@@ -74,17 +74,22 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "Unfold a solid along its edges and you get a flat net. The surface area is the total area of all the faces in the net.", "show": [{"text": "Surface area = add the areas of all the faces"}]},
+      {"type": "show", "say": "Unfold a solid along its edges and you get a flat net. The surface area is the total area of all the faces in the net.", "show": [{"model": {"kind": "solid", "as": "box", "size": [4, 2, 3]}}, {"model": {"kind": "net", "as": "box", "size": [4, 2, 3]}}, {"text": "Surface area = add the areas of all the faces"}]},
       {
         "type": "place",
-        "say": "Match each solid to the faces in its net.",
+        "say": "Match each solid to its net.",
         "items": [
           {"text": "Cube"},
           {"text": "Cereal box"},
           {"text": "Triangular prism"},
           {"text": "Square pyramid"}
         ],
-        "spots": [{"text": "2 triangles and 3 rectangles"}, {"text": "6 equal squares"}, {"text": "1 square and 4 triangles"}, {"text": "3 pairs of matching rectangles"}],
+        "spots": [
+          {"model": {"kind": "net", "as": "prism"}, "name": "net with 2 triangles and 3 rectangles"},
+          {"model": {"kind": "net", "as": "box", "size": [1, 1, 1]}, "name": "net with 6 equal squares"},
+          {"model": {"kind": "net", "as": "pyramid"}, "name": "net with 1 square and 4 triangles"},
+          {"model": {"kind": "net", "as": "box", "size": [4, 1, 5]}, "name": "net with 3 pairs of matching rectangles"}
+        ],
         "answer": [1, 3, 0, 2],
         "layout": "column",
         "hints": [
@@ -94,7 +99,8 @@
       },
       {
         "type": "choose",
-        "say": "A box is 5 cm long, 3 cm wide and 2 cm tall. What is its surface area?",
+        "say": "What is the surface area of this box?",
+        "look": {"model": {"kind": "solid", "as": "box", "size": [5, 3, 2], "labels": ["5 cm", "3 cm", "2 cm"]}},
         "options": [
           {"text": "10 square cm"},
           {"text": "30 square cm"},
@@ -110,7 +116,8 @@
       },
       {
         "type": "choose",
-        "say": "A square pyramid has a base 6 units on each side. Each triangle face has a height of 4 units. What is its surface area?",
+        "say": "The base of this pyramid is a square. The 4 is the height of each triangle face. What is the pyramid's surface area?",
+        "look": {"model": {"kind": "solid", "as": "pyramid", "labels": ["6", "", "4"]}},
         "options": [
           {"text": "36 square units"},
           {"text": "48 square units"},
@@ -126,7 +133,8 @@
       },
       {
         "type": "choose",
-        "say": "Kenji's family paints the four walls of a shed 10 feet long, 8 feet wide and 7 feet tall. They don't paint the roof or the floor. How many square feet do they paint?",
+        "say": "Kenji's family paints the four walls of this shed. They don't paint the roof or the floor. How many square feet do they paint?",
+        "look": {"model": {"kind": "solid", "as": "box", "size": [10, 8, 7], "labels": ["10 ft", "8 ft", "7 ft"]}},
         "options": [{"text": "126"}, {"text": "252"}, {"text": "332"}, {"text": "412"}, {"text": "560"}],
         "answer": 1,
         "hints": [
@@ -136,12 +144,13 @@
       },
       {
         "type": "choose",
-        "say": "Dana finds a triangular prism's surface area. Its ends are right triangles with sides 3, 4 and 5, and it is 10 long. Dana writes 6 + 30 + 40 + 50 = 126. What went wrong?",
+        "say": "Dana finds this prism's surface area. Each triangle end also has two sloping sides, 5 long. Dana writes 12 + 60 + 50 + 50 = 172. What went wrong?",
+        "look": {"model": {"kind": "solid", "as": "prism", "labels": ["6", "4", "10"]}},
         "options": [
-          {"text": "Each triangle's area should be 12, not 6."},
+          {"text": "Each triangle's area should be 24, not 12."},
           {"text": "Dana counted only one of the two triangle ends."},
           {"text": "Dana should not count the rectangles."},
-          {"text": "Dana should have multiplied 3 × 4 × 5."},
+          {"text": "Dana should have multiplied 6 × 4 × 10."},
           {"text": "Nothing went wrong."}
         ],
         "answer": 1,
@@ -169,7 +178,8 @@
       },
       {
         "type": "choose",
-        "say": "A box with no lid is 10 inches long, 6 inches wide and 4 inches tall. How much cardboard does it need?",
+        "say": "A box this size has no lid. How much cardboard does it need?",
+        "look": {"model": {"kind": "solid", "as": "box", "size": [10, 6, 4], "labels": ["10 in", "6 in", "4 in"]}},
         "options": [
           {"text": "248 square inches"},
           {"text": "240 square inches"},

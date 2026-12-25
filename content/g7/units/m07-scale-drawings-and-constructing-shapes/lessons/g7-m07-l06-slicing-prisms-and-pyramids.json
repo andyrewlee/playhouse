@@ -81,10 +81,11 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "Slicing a solid with a flat cut makes a flat shape called a cross section. Each side of the cross section lies on one face of the solid.", "show": [{"text": "box sliced parallel to the bottom: a rectangle like the bottom"}, {"text": "pyramid sliced parallel to the base: a smaller copy of the base"}]},
+      {"type": "show", "say": "Slicing a solid with a flat cut makes a flat shape called a cross section. Each side of the cross section lies on one face of the solid.", "show": [{"model": {"kind": "solid", "as": "box", "size": [4, 2, 3]}}, {"text": "box sliced parallel to the bottom: a rectangle like the bottom"}, {"model": {"kind": "solid", "as": "pyramid"}}, {"text": "pyramid sliced parallel to the base: a smaller copy of the base"}]},
       {
         "type": "choose",
-        "say": "A box is 12 cm long, 7 cm wide and 4 cm tall. You slice it parallel to one of its ends, the 7 cm by 4 cm faces. What is the slice?",
+        "say": "You slice this box parallel to one of its ends, the 7 cm by 4 cm faces. What is the slice?",
+        "look": {"model": {"kind": "solid", "as": "box", "size": [12, 7, 4], "labels": ["12 cm", "7 cm", "4 cm"]}},
         "options": [{"text": "A 12 cm by 7 cm rectangle"}, {"text": "A 12 cm by 4 cm rectangle"}, {"text": "A rectangle smaller than 7 cm by 4 cm"}, {"text": "A 7 cm by 4 cm rectangle"}],
         "answer": 3,
         "hints": [
@@ -94,7 +95,8 @@
       },
       {
         "type": "choose",
-        "say": "A pyramid has a square base 12 cm on each side. It is sliced parallel to the base, one third of the way down from the top point. What is the slice?",
+        "say": "This pyramid has a square base. It is sliced parallel to the base, one third of the way down from the top point. What is the slice?",
+        "look": {"model": {"kind": "solid", "as": "pyramid", "labels": ["12 cm", "", ""]}},
         "options": [{"text": "A square 8 cm on each side"}, {"text": "A square 6 cm on each side"}, {"text": "A square 4 cm on each side"}, {"text": "A triangle with a 12 cm base"}],
         "answer": 2,
         "hints": [
@@ -131,6 +133,7 @@
       {
         "type": "choose",
         "say": "A tent-shaped block has 5 flat faces: 2 triangles and 3 rectangles. What is the greatest number of sides a flat slice of it could have?",
+        "look": {"model": {"kind": "solid", "as": "prism"}},
         "options": [{"text": "3"}, {"text": "6"}, {"text": "8"}, {"text": "5"}],
         "answer": 3,
         "hints": [
@@ -140,7 +143,8 @@
       },
       {
         "type": "choose",
-        "say": "Which shape can never be a flat slice of a square pyramid?",
+        "say": "Which shape can never be a flat slice of this square pyramid?",
+        "look": {"model": {"kind": "solid", "as": "pyramid"}},
         "options": [{"text": "Pentagon"}, {"text": "Hexagon"}, {"text": "Trapezoid"}, {"text": "Triangle"}],
         "answer": 1,
         "hints": [

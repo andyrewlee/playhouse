@@ -71,10 +71,11 @@
   "interactive": {
     "screenMin": 10,
     "screens": [
-      {"type": "show", "say": "Every right prism is a stack of layers the shape of its base. Its volume is the area of the base times the height.", "show": [{"text": "V = B × h"}, {"text": "B = area of the base"}]},
+      {"type": "show", "say": "Every right prism is a stack of layers the shape of its base. Its volume is the area of the base times the height.", "show": [{"model": {"kind": "solid", "as": "box", "size": [4, 3, 3], "cubes": true}}, {"text": "V = B × h"}, {"text": "B = area of the base"}]},
       {
         "type": "choose",
-        "say": "A triangular prism has triangle ends 7 cm wide and 6 cm tall. It is 12.5 cm long. What is its volume?",
+        "say": "What is the volume of this triangular prism?",
+        "look": {"model": {"kind": "solid", "as": "prism", "labels": ["7 cm", "6 cm", "12.5 cm"]}},
         "options": [{"text": "525 cubic cm"}, {"text": "262.5 cubic cm"}, {"text": "25.5 cubic cm"}, {"text": "268.5 cubic cm"}],
         "answer": 1,
         "hints": [
@@ -84,7 +85,8 @@
       },
       {
         "type": "choose",
-        "say": "A box is 2 1/2 ft long, 1 1/2 ft wide and 2/3 ft deep. How much soil fills it?",
+        "say": "How much soil fills this box?",
+        "look": {"model": {"kind": "solid", "as": "box", "size": [2.5, 1.5, 0.667], "labels": ["2 1/2 ft", "1 1/2 ft", "2/3 ft"]}},
         "options": [{"text": "4 2/3 cubic feet"}, {"text": "3 3/4 cubic feet"}, {"text": "1 1/3 cubic feet"}, {"text": "2 1/2 cubic feet"}],
         "answer": 3,
         "hints": [

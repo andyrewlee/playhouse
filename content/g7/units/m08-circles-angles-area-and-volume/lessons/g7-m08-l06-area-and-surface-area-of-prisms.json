@@ -71,7 +71,7 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "A right prism has two matching bases and rectangle sides. Its surface area is the two bases plus the rectangles, and the rectangles together are the perimeter of the base times the height of the prism.", "show": [{"text": "surface area = 2 × B + P × h"}, {"text": "B = area of a base, P = perimeter of a base"}]},
+      {"type": "show", "say": "A right prism has two matching bases and rectangle sides. Its surface area is the two bases plus the rectangles, and the rectangles together are the perimeter of the base times the height of the prism.", "show": [{"model": {"kind": "net", "as": "prism"}}, {"text": "surface area = 2 × B + P × h"}, {"text": "B = area of a base, P = perimeter of a base"}]},
       {
         "type": "choose",
         "say": "The end of a shed is a rectangle 6 m wide and 3 m tall with a triangle on top. The triangle is as wide as the shed and 2.5 m tall. What is the area of the whole end?",
@@ -115,7 +115,8 @@
       },
       {
         "type": "choose",
-        "say": "A box with no lid is 9 cm long, 5 cm wide and 4 cm tall. How much cardboard does it take?",
+        "say": "A box this size has no lid. How much cardboard does it take?",
+        "look": {"model": {"kind": "solid", "as": "box", "size": [9, 5, 4], "labels": ["9 cm", "5 cm", "4 cm"]}},
         "options": [{"text": "157 square cm"}, {"text": "202 square cm"}, {"text": "112 square cm"}, {"text": "180 square cm"}],
         "answer": 0,
         "hints": [

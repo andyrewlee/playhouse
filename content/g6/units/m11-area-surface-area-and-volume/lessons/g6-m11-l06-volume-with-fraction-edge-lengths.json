@@ -70,10 +70,11 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "Pack a box with small cubes, count them, and you have its volume. Multiplying the edges gives the same answer, even when the edges are fractions.", "show": [{"text": "V = l × w × h = B × h"}]},
+      {"type": "show", "say": "Pack a box with small cubes, count them, and you have its volume. Multiplying the edges gives the same answer, even when the edges are fractions.", "show": [{"model": {"kind": "solid", "as": "box", "size": [3, 2, 4], "cubes": true}}, {"text": "V = l × w × h = B × h"}]},
       {
         "type": "choose",
-        "say": "A cube is 1/2 inch on every edge. What is its volume?",
+        "say": "Every edge of this cube is 1/2 inch. What is its volume?",
+        "look": {"model": {"kind": "solid", "as": "box", "size": [1, 1, 1], "labels": ["1/2 in", "1/2 in", "1/2 in"]}},
         "options": [
           {"text": "1/2 cubic inch"},
           {"text": "1/4 cubic inch"},
@@ -89,7 +90,8 @@
       },
       {
         "type": "choose",
-        "say": "A box is 1 1/2 inches by 1 inch by 2 1/2 inches. How many half-inch cubes fill it?",
+        "say": "How many half-inch cubes fill this box?",
+        "look": {"model": {"kind": "solid", "as": "box", "size": [1.5, 1, 2.5], "labels": ["1 1/2 in", "1 in", "2 1/2 in"]}},
         "options": [{"text": "2 cubes"}, {"text": "5 cubes"}, {"text": "10 cubes"}, {"text": "30 cubes"}, {"text": "4 cubes"}],
         "answer": 3,
         "hints": [
@@ -99,7 +101,8 @@
       },
       {
         "type": "choose",
-        "say": "Maya packs a box with 30 half-inch cubes and says its volume is 30 cubic inches. What should Maya do?",
+        "say": "Maya packs this box with 30 half-inch cubes and says its volume is 30 cubic inches. What should Maya do?",
+        "look": {"model": {"kind": "solid", "as": "box", "size": [3, 2, 5], "cubes": true}},
         "options": [
           {"text": "Nothing. 30 is right."},
           {"text": "Divide by 2, because the cubes are half an inch: 15 cubic inches."},
@@ -115,7 +118,8 @@
       },
       {
         "type": "choose",
-        "say": "What is the volume of a box 2 1/2 feet long, 1 1/2 feet wide and 2 feet tall?",
+        "say": "What is the volume of this box?",
+        "look": {"model": {"kind": "solid", "as": "box", "size": [2.5, 1.5, 2], "labels": ["2 1/2 ft", "1 1/2 ft", "2 ft"]}},
         "options": [
           {"text": "4 cubic feet"},
           {"text": "5 cubic feet"},
@@ -131,7 +135,8 @@
       },
       {
         "type": "choose",
-        "say": "In V = B × h, what does B stand for in a tank 4 feet long, 2 1/2 feet wide and 3 feet tall?",
+        "say": "In V = B × h, what does B stand for in this tank?",
+        "look": {"model": {"kind": "solid", "as": "box", "size": [4, 2.5, 3], "labels": ["4 ft", "2 1/2 ft", "3 ft"]}},
         "options": [
           {"text": "The length of the bottom edge, 4 feet"},
           {"text": "The area of the bottom, 10 square feet"},
