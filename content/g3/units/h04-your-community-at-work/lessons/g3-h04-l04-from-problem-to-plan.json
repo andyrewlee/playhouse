@@ -86,7 +86,7 @@
       {
         "type": "choose",
         "say": "Which one is a proposal, and not only a complaint?",
-        "options": [{ "text": "This park is awful" }, { "text": "Somebody should do something" }, { "text": "Please add two trash cans by the gate, where most litter is" }],
+        "options": [{ "text": "This park is awful, and it gets worse every week" }, { "text": "Somebody should do something about all this litter" }, { "text": "Please add two trash cans by the gate, where most litter is" }],
         "answer": 2,
         "hints": ["Which one says exactly what to do?", "Which one could a town board vote on?"]
       },

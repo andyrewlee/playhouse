@@ -77,7 +77,7 @@
       {
         "type": "choose",
         "say": "Which problem could a magnet help with most?",
-        "options": [{ "text": "Milk goes sour" }, { "text": "Paper bags tear" }, { "text": "Steel screws roll off the workbench" }],
+        "options": [{ "text": "Milk goes sour on a warm day" }, { "text": "Paper bags tear when they get wet" }, { "text": "Steel screws roll off the workbench" }],
         "answer": 2,
         "hints": ["What do magnets pull on?", "Look for something made of steel."]
       },

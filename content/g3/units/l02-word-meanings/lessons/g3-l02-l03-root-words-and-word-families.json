@@ -89,7 +89,7 @@
       {
         "type": "choose",
         "say": "You know sign. Please write your signature at the bottom of the card. What is a signature?",
-        "options": [{"text": "a road sign"}, {"text": "a song"}, {"text": "your name written in your own way"}],
+        "options": [{"text": "a sign beside the road"}, {"text": "a song you sing on a birthday"}, {"text": "your name written in your own way"}],
         "answer": 2,
         "hints": ["Signature has the root sign in it. What do you do when you sign a card?", "When you sign something, what do you write?"],
         "praise": "Right. When you sign your name, you write your signature."
@@ -127,7 +127,7 @@
       {
         "type": "choose",
         "say": "You know create. In the story, a strange creature lived at the bottom of the lake. What is a creature?",
-        "options": [{"text": "a living thing, like an animal"}, {"text": "a kind of boat"}, {"text": "a lake"}],
+        "options": [{"text": "a living thing, like an animal"}, {"text": "a kind of boat that sinks"}, {"text": "a deep, dark lake"}],
         "answer": 0,
         "hints": ["Creature has create in it. Who or what lives at the bottom of a lake?", "A creature is something that was created and is alive. Which choice is alive?"],
         "praise": "Yes. Create helped you work out creature."

@@ -114,7 +114,7 @@
         "say": "Grandpa came down with a cold last week. What does came down with mean?",
         "options": [{"text": "walked down the stairs"}, {"text": "started to be sick with"}, {"text": "carried something down"}],
         "answer": 1,
-        "hints": ["Read the dictionary entry for come. Phrases are listed under the main word.", "Come down with is listed as: to start to have an illness. What did Grandpa get?"],
+        "hints": ["A dictionary lists phrases under the main word, come. Is Grandpa going anywhere in this sentence?", "Come down with is listed as: to start to have an illness. What did Grandpa get?"],
         "praise": "Right. The dictionary lists phrases under their main word."
       },
       {

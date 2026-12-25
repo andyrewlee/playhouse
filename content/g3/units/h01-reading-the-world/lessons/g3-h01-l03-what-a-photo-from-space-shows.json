@@ -78,7 +78,7 @@
       { "type": "show", "say": "A picture from space is full of clues. First look, then ask what lines up with what.", "show": [{ "text": "I see ..." }, { "text": "It is next to ..." }, { "text": "So maybe ..." }] },
       {
         "type": "choose",
-        "say": "At night, Egypt shows one long, thin line of lights. What does the line follow?",
+        "say": "Egypt is mostly desert, where hardly any rain falls. At night, from space, it shows one long, thin line of lights. What does the line follow?",
         "options": [{ "text": "a mountain top" }, { "text": "the border" }, { "text": "the Nile River" }],
         "answer": 2,
         "hints": ["What do people in a desert need to live near?", "It is a river that runs through the desert to the sea."]
@@ -104,10 +104,10 @@
       },
       {
         "type": "choose",
-        "say": "Farm fields stop suddenly, and there is only sand on the other side. What is the most likely reason?",
+        "say": "In a desert, farmers bring water to their fields from a river or a well. From above, the fields stop suddenly, and past them there is only sand. What is the most likely reason?",
         "options": [{ "text": "Farmers can't get water any farther" }, { "text": "It rains on one side only" }, { "text": "That is where the desert begins by itself" }],
         "answer": 0,
-        "hints": ["What do the plants need that sand doesn't have?", "The water comes from a river or a well. How far can people carry it?"]
+        "hints": ["What do the plants need that sand doesn't have?", "Think of the river or the well. How far away can its water go?"]
       },
       {
         "type": "place",

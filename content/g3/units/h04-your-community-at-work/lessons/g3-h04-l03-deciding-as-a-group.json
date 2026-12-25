@@ -76,7 +76,7 @@
       {
         "type": "choose",
         "say": "Grown-ups built a shade cover where no student ever sat. What was missing?",
-        "options": [{ "text": "a bigger budget" }, { "text": "asking the people who would use it" }, { "text": "a nicer color" }],
+        "options": [{ "text": "a bigger budget for the builders" }, { "text": "asking the people who would use it" }, { "text": "a nicer color and a stronger roof" }],
         "answer": 1,
         "hints": ["Who knew where the hot seats were?", "Which step hears from everyone?"]
       },

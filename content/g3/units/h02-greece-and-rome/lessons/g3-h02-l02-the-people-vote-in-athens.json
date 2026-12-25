@@ -77,7 +77,7 @@
       },
       {
         "type": "sort",
-        "say": "In ancient Athens, who could vote and who couldn't?",
+        "say": "In ancient Athens only citizens could vote. Citizens were grown men whose families were from Athens, and they had to be free. Who could vote and who couldn't?",
         "bins": [{ "text": "Could vote" }, { "text": "Couldn't vote" }],
         "items": [
           { "text": "a free man from an Athenian family", "bin": 0 },
@@ -85,7 +85,7 @@
           { "text": "an enslaved worker", "bin": 1 },
           { "text": "a trader from another city", "bin": 1 }
         ],
-        "hints": ["Remember the 20 beans. How many were left at the end?", "Only citizens could vote. Who was counted as a citizen?"]
+        "hints": ["Remember the 20 beans. How many were left at the end?", "Check each person: a man? From an Athenian family? Free? It takes all three."]
       },
       {
         "type": "choose",

@@ -89,7 +89,7 @@
       {
         "type": "choose",
         "say": "Agreeable means pleasant and easy to get along with. What does disagreeable mean?",
-        "options": [{"text": "very pleasant"}, {"text": "pleasant again"}, {"text": "not pleasant, hard to get along with"}],
+        "options": [{"text": "very pleasant and easy to like"}, {"text": "pleasant again after a while"}, {"text": "not pleasant, hard to get along with"}],
         "answer": 2,
         "hints": ["Dis is a prefix, like in dishonest and dislike.", "Dis means not or the opposite. What is the opposite of pleasant?"],
         "praise": "Right. Dis turned agreeable into its opposite."

@@ -73,7 +73,7 @@
         "say": "Who takes care of it?",
         "bins": [{ "text": "Town or county" }, { "text": "State" }, { "text": "Country" }],
         "items": [{"text": "a driver's license", "bin": 1}, {"text": "printing dollar bills", "bin": 2}, {"text": "lending books at the town library", "bin": 0}, {"text": "running the army", "bin": 2}, {"text": "picking up the trash", "bin": 0}],
-        "hints": ["How far does each one reach?", "Would you want different money in every town?"]
+        "hints": ["How far does each one reach? A driver's license has the name of your state on it.", "Would you want different money in every town?"]
       },
       {
         "type": "place",
