@@ -129,24 +129,24 @@ It's strange to hold one of those pieces and think about what it is. It's a scra
 
 ## Day 3: Show what you know
 
-Your child works alone, with the grid, slips and table put away. Read out any problem that they ask for.
+Put the grid, slips and table away. Fennick, a made-up town of 200 adults, is about to start governing itself. You play the people at its first meeting. Your child is the one who has studied Athens, and answers standing up, then writes.
 
-1. What does the word *democracy* mean? What is a direct democracy?
-2. Name three groups of people in Athens who couldn't vote.
-3. Why did Athenians choose many officials by lot?
-4. What was ostracism? Give one reason for it and one danger.
-5. Name one way that the government of the United States is like that of Athens and one way it's different.
-6. 190 pieces of pot carry the same name, but only 14 kinds of handwriting. What are two possible explanations?
-7. The made-up town of Fennick has 200 adults. It needs (a) a rule about noise at night, (b) five people to check the town's accounts each year, and (c) a doctor. Choose a way of deciding for each and say why.
-8. Draw a diagram that shows how a citizen of Athens could take part in government in two different ways.
+1. "Let's do it as Athens did!" someone calls. "What did they mean by democracy? How did they pass a law?"
+2. "So we'd all have a vote?" Name three groups in this room who would have had none in Athens.
+3. "Why would anybody choose officials by drawing names?" Give the Athenians' reason, and one job where you would never do it.
+4. "That fellow is getting too big for his boots. Let's vote him out for ten years!" What was this called in Athens? Give one reason for it and one danger.
+5. Fennick needs (a) a rule about noise at night, (b) five people to check the town's accounts each year, and (c) a doctor. Choose a way of deciding for each and say why.
+6. The first vote is counted. 190 slips carry the same name, in only 14 kinds of handwriting. Give two possible explanations.
+7. "How does the United States do it?" Tell the meeting one way it is like Athens and one way it's different.
+8. Draw your plan for Fennick: who may vote, one thing that everyone decides together, one job filled by lot and one filled for skill.
 
-**Answer key:** 1. Rule by the people. Citizens vote on the laws themselves, not through people they elect. 2. Three of: women, enslaved people, metics (foreign residents), children. 3. It gave every citizen an equal chance and kept the rich and famous from always winning. 4. A vote to send someone away for ten years. Reason: such as stopping a would-be tyrant. Danger: such as punishing someone who had done nothing wrong. 5. Like: such as votes, juries drawn by lot, laws decided by many. Different: such as elected lawmakers, a much wider vote, no ostracism, a written constitution. 6. Such as people wrote votes for those who couldn't, or enemies of his made them to hand out. 7. Such as (a) everyone votes, since it affects all; (b) lots, so that nobody can fix who checks; (c) chosen by experts, or by elected people who compare skills, since training matters. Accept others with good reasons. 8. Such as arrows from *citizen* to *votes on the Pnyx* and to *drawn by lot for the council or a jury*.
+**Answer key:** 1. Rule by the people. The citizens met and voted on the laws themselves (a direct democracy), and didn't elect others to do it. 2. Three of: women, enslaved people, metics (foreign residents), children. Someone who has moved to Fennick from elsewhere is a good example of a metic. 3. It gave every citizen an equal chance and kept the rich and famous from always winning. Never for: such as a general, a surgeon or a pilot, where skill matters. 4. Ostracism. Reason: such as stopping a would-be tyrant. Danger: such as punishing someone who had done nothing wrong. 5. Such as (a) everyone votes, since it affects all; (b) lots, so that nobody can fix who checks; (c) chosen by experts, or by elected people who compare skills, since training matters. Accept others with good reasons. 6. Such as people wrote votes for those who couldn't, or his enemies made them to hand out. 7. Like: such as votes, juries drawn by lot, laws decided by many. Different: such as elected lawmakers, a much wider vote, no ostracism, a written constitution. 8. All four parts are there, and each job suits its way of deciding.
 
 ## If your child needs more support
 
 - Do just the vote and the lottery on Day 1, and leave ostracism until the passage.
 - Use hands, hat and broken pot as pictures for the three ways.
-- For problem 5, reread your table together first, then cover it.
+- For problem 7, reread your table together first, then cover it.
 
 ## If your child is ready for more
 

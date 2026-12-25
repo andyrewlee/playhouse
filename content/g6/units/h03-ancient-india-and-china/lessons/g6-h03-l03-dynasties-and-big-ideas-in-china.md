@@ -150,18 +150,18 @@ Either way, picture the clerk at the end of the day. He has filled in his form. 
 
 ## Day 3: Show what you know
 
-Your child works alone, without the string, slips or table. They may ask for the dates of the dynasties.
+You are a new emperor in the years after the Han, and your child is the one person at court who knows history. Sit up straight and ask the questions aloud. They answer you aloud first, then note the answer on the page. The string, slips and table stay away, but they may ask for the dates.
 
-1. Put these in order: Han, Shang, Qin, Zhou.
-2. What was the Mandate of Heaven? How could it help a king, and how could it hurt him?
-3. Which school of thought would say each? (a) "A ruler should set a good example." (b) "Strict laws and rewards keep order." (c) "Don't force things. Follow the Way."
-4. Name one thing that changed and one that continued from Qin to Han.
-5. What did the county office at Qianling do for the emperor? Give two jobs.
-6. A family rules for 300 years. Floods come, taxes rise and rebels win. How would people who believed in the Mandate of Heaven explain it?
-7. A new principal takes over a school. She keeps the schedule and the uniforms. She replaces detention with talks about respect. Which adviser is she closest to? What has changed, and what has continued?
-8. Draw a time line to scale for Shang (550 years), Zhou (790 years), Qin (15 years) and Han (425 years). Write what scale you used.
+1. "Who ruled before me? Put these families in order: Han, Shang, Qin, Zhou."
+2. "I'm told that I have the Mandate of Heaven. What is that? How can it help me, and how can it hurt me?"
+3. "Three people want to be my chief adviser. Which school does each come from?" (a) "A ruler should set a good example." (b) "Strict laws and rewards keep order." (c) "Don't force things. Follow the Way."
+4. "When Han took over from Qin, what did they change, and what did they keep? What should I learn from that?"
+5. "County offices cost me a fortune. Why shouldn't I close them?" Give two jobs that the office at Qianling did.
+6. "Suppose my family rules for 300 years. Then floods come, taxes rise and rebels win. What will people say about us?"
+7. "One of your schools has a new principal. She keeps the schedule and the uniforms, but replaces detention with talks about respect. Which adviser is she closest to? What has changed, and what has continued?"
+8. "Draw me a time line to scale: Shang 550 years, Zhou 790, Qin 15, Han 425." Write what scale you used.
 
-**Answer key:** 1. Shang, Zhou, Qin, Han. 2. The belief that heaven gives a good ruler the right to rule and can take it away. It tells people to obey him, but bad times can be read as a sign that he has lost it. 3. (a) Confucian. (b) Legalist. (c) Daoist. 4. Changed: such as harsh Legalist rule or the ruling family. Continued: such as one emperor, standard writing or appointed officials. 5. Two of: collected taxes, kept records, passed on orders, sent reports, looked after stores and post. 6. The family had lost the mandate by ruling badly, and heaven had passed it on to the winners. 7. Confucian. Changed: how misbehavior is handled. Continued: schedule and uniforms. 8. Any correct scale, such as 1 cm for 100 years: 5.5 cm, 7.9 cm, 0.15 cm, 4.25 cm.
+**Answer key:** 1. Shang, Zhou, Qin, Han. 2. The belief that heaven gives a good ruler the right to rule and can take it away. It tells people to obey him, but bad times can be read as a sign that he has lost it. 3. (a) Confucian. (b) Legalist. (c) Daoist. 4. Changed: such as harsh Legalist rule or the ruling family. Kept: such as one emperor, standard writing or appointed officials. The lesson: any that fits, such as keep what works and ease what people hate. 5. Two of: collected taxes, kept records, passed on orders, sent reports, looked after stores and post. 6. That the family lost the mandate by ruling badly, and heaven passed it on to the winners. 7. Confucian. Changed: how misbehavior is handled. Continued: schedule and uniforms. 8. Any correct scale, such as 1 cm for 100 years: 5.5 cm, 7.9 cm, 0.15 cm, 4.25 cm.
 
 ## If your child needs more support
 

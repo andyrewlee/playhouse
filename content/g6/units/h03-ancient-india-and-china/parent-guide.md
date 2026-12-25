@@ -46,6 +46,14 @@ Use something close to home: "When we moved, what changed? The house, the school
 - **"Harsh laws work, because Qin won."** Winning is easy to see. Point to the string: 15 years. Ask what kind of rule is good for winning, and what kind is good for lasting.
 - **"Without money nobody could trade."** People did, for ages. Money makes it easier, most of all between strangers.
 
+## What a good answer sounds like
+
+This paragraph answers lesson 3's question, *How could a dynasty of 15 years change China for centuries?* It is **Got it**:
+
+> Although Qin only lasted 15 years it changed China for a long time. The First Emperor made everybody write the same way and the Han kept that. The papers in the well show clerks counting taxes and sending reports, so the offices really worked. I think the Han kept them because it would be silly to start again. The very harsh laws did not last.
+
+It has a claim, two pieces of evidence, a reason, and something that ended. A list of what the emperor did, with no "so" or "because", is **Almost**: ask, "Why did the next rulers keep it?"
+
 ## Try it yourself
 
 1. A digger finds 40 identical cups in one building and calls it "the School". What does the find show? What is a guess?

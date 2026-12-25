@@ -44,6 +44,14 @@ Always finish the question. A source isn't good or bad until you know what you'r
 - **"Old means simple."** The writing looks like scratches and the houses were mud. Let your child try to run a fair canal or feed 25,000 people. It stops looking simple.
 - **"Ancient Egypt isn't really in Africa."** Books and films often show it alone. Keep a map of the whole Nile on the wall, with Kush on it.
 
+## What a good answer sounds like
+
+This paragraph answers lesson 2's question, *Did Hammurabi's laws make Babylon fairer?* It is **Got it**, though it's short and not perfect:
+
+> I think it got a bit fairer but not for everyone. If a storm wrecked your crop you didnt have to pay your debt that year, so a poor farmer had a chance. But if you hurt a slave you only paid half what he was worth and the owner got the money. We can't tell from the stone if judges really used it.
+
+It takes a side, uses two real laws, and names a limit of the source. "The laws were good because they were written down" is **Almost**: ask, "Good for whom? Show me a law."
+
 ## Try it yourself
 
 1. Why does a surplus of grain lead to a need for writing?

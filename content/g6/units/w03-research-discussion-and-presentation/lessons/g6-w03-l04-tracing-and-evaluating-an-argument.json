@@ -11,7 +11,7 @@
   "sessions": 2,
   "materials": [
     "The essay Middle Schoolers Need Recess Too in this lesson, copied or printed in large type",
-    "The speech Start School Later in this lesson, for you to read aloud",
+    "The speech Turn Off the Lights in this lesson, for you to read aloud",
     "A cutting board or a big hardback book",
     "About 15 building blocks, LEGO bricks or plastic cups",
     "Highlighters in three colors",
@@ -40,8 +40,8 @@
     },
     {
       "id": "g6-w03-l04-c2",
-      "prompt": "Read Start School Later aloud once, without showing it. Your child may jot short notes. Ask: 'What is Malik's main claim? What are his specific claims? Which are supported by reasons and evidence, and which are not?'",
-      "lookFor": "The main claim (start at 8:30 instead of 7:45); the specific claims laid out; body clocks, not enough sleep and doctors agree named as supported, with their support (melatonin science, the survey of 26 of 40 and doctors' recommendations, the 2014 pediatricians' recommendation); ending bullying and 'everyone I know' named as not supported.",
+      "prompt": "Read Turn Off the Lights aloud once, without showing it. Your child may jot short notes. Ask: 'What is Malik's main claim? What are his specific claims? Which are supported by reasons and evidence, and which are not?'",
+      "lookFor": "The main claim (turn off the lights in empty town buildings while birds migrate); the specific claims laid out; danger to birds, lights on for nobody and fewer lights would help named as supported, with their support (scientists' 2014 estimate, the count of 26 of 40 windows, the 2021 Chicago study); ending crime and 'everyone I know' named as not supported.",
       "ifNotYet": "Read the speech again one claim at a time, pausing after each. Ask 'What did he claim? What did he give to prove it?' and write each claim and its support on a card. Then play Back It Up this week.",
       "standards": ["SL.6.3"],
       "milestone": "Lays out a speaker's argument and specific claims by ear, telling supported claims from unsupported ones."
@@ -52,7 +52,7 @@
     "worksheets": [
       {
         "title": "Tracing and evaluating an argument",
-        "instructions_parent": "Your child rereads Jordan's essay on the page. For items 5 to 7, read Malik's speech, Start School Later, aloud again from the lesson without showing it; your child writes every answer.",
+        "instructions_parent": "Your child rereads Jordan's essay on the page. For items 5 to 7, read Malik's speech, Turn Off the Lights, aloud again from the lesson without showing it; your child writes every answer.",
         "items": [
           {"type": "passage", "numbered": true, "part": "Middle Schoolers Need Recess Too (an opinion essay by Jordan, grade 6, from the Hillcrest Middle School newspaper, written for this lesson)"},
           {"type": "problem", "text": "Claim, reason or evidence? (a) \"Our school should add a 15-minute recess.\" (b) \"Moving around helps students focus.\" (c) \"On walk days, he counted about 3 students off task.\"", "answer": "lines", "lines": 1},
@@ -61,7 +61,7 @@
           {"type": "problem", "text": "Babajide is helping Jordan revise. Write a piece of evidence that would make Jordan's friendship reason stronger. Where could Jordan get it?", "answer": "lines", "lines": 3},
           {"type": "problem", "text": "(By ear) What is Malik's main claim?", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "(By ear) List Malik's specific claims. Next to each, write Supported or Not supported, and the support if there is any.", "answer": "none", "visual": {"kind": "table", "rows": [["Malik's claim", "Supported or not supported, and the support"], ["", ""], ["", ""], ["", ""], ["", ""], ["", ""]], "size": 14, "min_cell": 3.3}},
-          {"type": "problem", "text": "In Malik's survey, 26 of 40 students sleep less than 8 hours. How many sleep 8 hours or more? Does a survey of one grade speak for the whole school? Why or why not?", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "In Malik's count, 26 of 40 windows were lit. How many were dark? Does one building on one night speak for all the town's buildings? Why or why not?", "answer": "lines", "lines": 3},
           {"type": "write", "text": "Read a short opinion piece or letter to the editor. Make an argument outline, then write a paragraph that traces the argument and evaluates whether the evidence is relevant and enough.", "lines": 12}
         ]
       }
@@ -69,7 +69,7 @@
   },
   "interactive": {
     "screenMin": 8,
-    "parentIntro": "Read Middle Schoolers Need Recess Too together, and read Start School Later aloud, before this game. Keep them nearby, so your child can look back. Your child finds the essay's main claim, sorts claims from the essay and speech into supported and not supported, spots evidence that isn't relevant, judges the strength of a small test, picks a sentence that evaluates rather than lists, and matches one of Malik's claims to its support.",
+    "parentIntro": "Read Middle Schoolers Need Recess Too together, and read Turn Off the Lights aloud, before this game. Keep them nearby, so your child can look back. Your child finds the essay's main claim, sorts claims from the essay and speech into supported and not supported, spots evidence that isn't relevant, judges the strength of a small test, picks a sentence that evaluates rather than lists, and matches one of Malik's claims to its support.",
     "screens": [
       {
         "type": "show",
@@ -83,9 +83,9 @@
         "items": [
           {"text": "Moving around helps students focus.", "bin": 0},
           {"text": "Students will hate school forever.", "bin": 1},
-          {"text": "Students aren't getting enough sleep.", "bin": 0},
-          {"text": "A later start would end bullying.", "bin": 1},
-          {"text": "Doctors want middle schools to start at 8:30 or later.", "bin": 0},
+          {"text": "Many town lights are on for nobody.", "bin": 0},
+          {"text": "Dark buildings would end crime.", "bin": 1},
+          {"text": "Fewer lit windows would save birds.", "bin": 0},
           {"text": "Everyone I know thinks it's a great idea.", "bin": 1}
         ],
         "hints": [
@@ -159,33 +159,33 @@
       },
       {
         "type": "choose",
-        "say": "Malik surveyed 40 students in his grade, and 26 sleep less than 8 hours. Which statement goes no further than the survey?",
+        "say": "One night Malik counted 40 windows at the town hall, and 26 were lit. Which statement goes no further than the count?",
         "options": [
-          {"text": "Most students in this country sleep less than 8 hours."},
-          {"text": "A later start would fix the sleep of all 26 students."},
-          {"text": "Every student in his grade is tired on school days."},
-          {"text": "26 of the students in his grade are late for school."},
-          {"text": "About two out of three students he asked sleep under 8 hours."}
+          {"text": "Most town halls in this country leave their lights on."},
+          {"text": "Turning off all 26 would save every bird that flies over."},
+          {"text": "The town hall has 26 windows lit every night of the year."},
+          {"text": "There were 26 people still working in the town hall."},
+          {"text": "About two out of three windows he counted were lit."}
         ],
         "answer": 4,
         "hints": [
-          "Whom did Malik ask? Whom didn't he ask?",
-          "Is 26 out of 40 more than half? Is it everyone?"
+          "What did Malik count, and when? What didn't he count?",
+          "Is 26 out of 40 more than half? Does it say why, or what happens on other nights?"
         ]
       },
       {
         "type": "place",
         "say": "Which part of Malik's argument is each sentence?",
         "items": [
-          {"text": "School should start at 8:30."},
-          {"text": "We aren't getting enough sleep."},
-          {"text": "26 of 40 students sleep less than 8 hours."}
+          {"text": "The town should turn off lights in empty buildings."},
+          {"text": "Many of our lights are on for nobody."},
+          {"text": "26 of 40 town hall windows were lit at 10 at night."}
         ],
         "spots": [{"text": "reason"}, {"text": "evidence"}, {"text": "main claim"}],
         "answer": [2, 0, 1],
         "layout": "column",
         "hints": [
-          "What does Malik want the board to do?",
+          "What does Malik want the council to do?",
           "Which one tells why, and which one proves it with a count?"
         ]
       },

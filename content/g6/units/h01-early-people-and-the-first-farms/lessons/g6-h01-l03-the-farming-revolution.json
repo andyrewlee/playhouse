@@ -50,16 +50,16 @@
     "worksheets": [
       {
         "title": "The farming revolution",
-        "instructions_parent": "Put the cards, the chain and the passage away first. In 8, look for events that follow from one another, not for one right story.",
+        "instructions_parent": "Put the cards, the chain and the passage away first. Stick figures are fine; look at what the caption explains. In 8, look for events that follow from one another, not for one right story.",
         "items": [
-          { "type": "problem", "text": "What is a forager?", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "How do wild wheat and farmed wheat differ in what happens to the ripe seeds?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "In the seed game, nobody picked out the beans. Why did the beans win anyway?", "answer": "lines", "lines": 3 },
-          { "type": "problem", "text": "How do scientists know that farming began in several places and not just one? Give one reason.", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Write **change**, **continuity** or **both** for each, as farming began.", "answer": "none", "visual": { "kind": "table", "rows": [["What", "Change, continuity or both?"], ["Storing a year of food", ""], ["Hunting", ""], ["Caring for the dead", ""], ["Owning fields", ""]] } },
-          { "type": "problem", "text": "What did the bones of Abu Hureyra show about farm work? Give two clues.", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Draw a loop with at least three arrows that shows why it was hard to stop farming once a village had grown.", "answer": "space", "space": 2.2 },
-          { "type": "problem", "text": "In a made-up valley, people fish in a rich river and live there all year. The river moves away. Some families leave, and some plant beans. Link three events to explain how this valley might look 500 years later. Say one thing that probably stays the same.", "answer": "lines", "lines": 5 }
+          { "type": "problem", "text": "The camp. Draw people living here before anyone farms. Under it, say what a forager is.", "answer": "space", "space": 1.5 },
+          { "type": "problem", "text": "The seeds. Draw a ripe stalk of wild wheat and one of farmed wheat. Show what happens to the seeds of each.", "answer": "space", "space": 1.5 },
+          { "type": "problem", "text": "The change. Draw the field many harvests later. Nobody picked out the plants that hold on to their seeds, as in the bean game. Why did they win?", "answer": "space", "space": 1.7 },
+          { "type": "problem", "text": "The trap. The village has grown. Draw a loop with at least three arrows that shows why it can't stop farming now.", "answer": "space", "space": 1.9 },
+          { "type": "problem", "text": "The work. Draw someone making flour. Mark two places on the body where this work would show, as it did at Abu Hureyra.", "answer": "space", "space": 1.5 },
+          { "type": "problem", "text": "The two halves. Split this picture down the middle. On one side draw something that changed when people began to farm, on the other something that went on as before. Hunting may go on the line in the middle. Why?", "answer": "space", "space": 1.8 },
+          { "type": "problem", "text": "Far away, across an ocean, another valley begins to farm too. How do we know that nobody from here told them? Give one reason.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "Now a different valley. People fish in a rich river and live there all year. The river moves away. Some families leave, and some plant beans. Link three events to explain how it might look 500 years later, and say one thing that probably stays the same.", "answer": "lines", "lines": 5 }
         ]
       }
     ]

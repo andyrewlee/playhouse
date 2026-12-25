@@ -43,6 +43,14 @@ A new law: *no dogs on the beach.* Think aloud: "In Rome, an assembly votes on i
 - **"Rome was good until it was bad."** Stories have heroes and villains. Ask for one thing about the Republic that was admirable and one that was cruel, in the same year.
 - **"My cause is right, so yours is wrong."** Children are used to one right answer. Try saying, "You've nearly convinced me. What about this?" and see what they do.
 
+## What a good answer sounds like
+
+This is an argument for lesson 4, *Which cause mattered most in the fall of the western empire?* It is **Got it**, whether or not you agree with it:
+
+> I think losing provinces mattered most, because their taxes paid the soldiers. When the Vandals took Carthage in 439 Rome lost rich farms and money, which led to less soldiers and more lost land. Civil wars made it worse because Romans were fighting each other. Someone might say the attacks were the real cause. Even so, Rome had beaten attackers before, when it could pay a big army.
+
+It compares causes, links two of them, and answers a rival fairly. "It was the Huns, because they were very strong" is **Almost**: ask, "Why couldn't Rome stop them this time?"
+
 ## Try it yourself
 
 1. A class of 24 needs someone to feed the fish, someone to play the lead in a play and a rule about phones. Match each with *lot*, *choose for skill* or *vote*.

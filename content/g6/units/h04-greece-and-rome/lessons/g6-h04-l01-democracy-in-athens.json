@@ -47,16 +47,16 @@
     "worksheets": [
       {
         "title": "Democracy in Athens",
-        "instructions_parent": "Put the grid, slips and table away first. In 7, a different choice is fine if the reason fits the job.",
+        "instructions_parent": "Put the grid, slips and table away first. Read the lines in quotation marks as the people of Fennick. In 5, a different choice is fine if the reason fits the job.",
         "items": [
-          { "type": "problem", "text": "What does the word **democracy** mean? What is a direct democracy?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Name three groups of people in Athens who couldn't vote.", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Why did Athenians choose many officials by lot?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "What was ostracism? Give one reason for it and one danger.", "answer": "lines", "lines": 3 },
-          { "type": "problem", "text": "Name one way that the government of the United States is like that of Athens and one way it's different.", "answer": "lines", "lines": 3 },
-          { "type": "problem", "text": "190 pieces of pot carry the same name, but only 14 kinds of handwriting. What are two possible explanations?", "answer": "lines", "lines": 3 },
-          { "type": "problem", "text": "The made-up town of Fennick has 200 adults. It needs (a) a rule about noise at night, (b) five people to check the town's accounts each year, and (c) a doctor. Choose a way of deciding for each and say why.", "answer": "lines", "lines": 4 },
-          { "type": "problem", "text": "Draw a diagram that shows how a citizen of Athens could take part in government in two different ways.", "answer": "space", "space": 2.2 }
+          { "type": "problem", "text": "\"Let's do it as Athens did!\" someone calls. \"What did they mean by democracy? How did they pass a law?\"", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "\"So we'd all have a vote?\" Name three groups in this room who would have had none in Athens.", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "\"Why would anybody choose officials by drawing names?\" Give the Athenians' reason, and one job where you would never do it.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "\"That fellow is getting too big for his boots. Let's vote him out for ten years!\" What was this called in Athens? Give one reason for it and one danger.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Fennick needs (a) a rule about noise at night, (b) five people to check the town's accounts each year, and (c) a doctor. Choose a way of deciding for each and say why.", "answer": "lines", "lines": 4 },
+          { "type": "problem", "text": "The first vote is counted. 190 slips carry the same name, in only 14 kinds of handwriting. Give two possible explanations.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "\"How does the United States do it?\" Tell the meeting one way it is like Athens and one way it's different.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Draw your plan for Fennick: who may vote, one thing that everyone decides together, one job filled by lot and one filled for skill.", "answer": "space", "space": 2.2 }
         ]
       }
     ]

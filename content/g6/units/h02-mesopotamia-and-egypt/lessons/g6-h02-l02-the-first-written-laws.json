@@ -47,16 +47,14 @@
     "worksheets": [
       {
         "title": "The first written laws",
-        "instructions_parent": "Put the case cards and passage away first. In 6, the marks matter less than the reasons.",
+        "instructions_parent": "Put the case cards and passage away first. Read each case aloud. Your child is the judge: any ruling is right if the reason fits.",
         "items": [
-          { "type": "problem", "text": "Give two reasons why a ruler might want laws to be written down.", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Finish this in your own words: Hammurabi's law about a storm says that a farmer who owes grain...", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "How does \"an eye for an eye\" set a limit on revenge?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Show with one example that Hammurabi's laws did not treat everybody equally.", "answer": "lines", "lines": 3 },
-          { "type": "problem", "text": "A king's stone says that he protected widows. Name one other kind of source that would help you find out if it is true, and what you'd look for in it.", "answer": "lines", "lines": 3 },
-          { "type": "problem", "text": "You find a palace poem that calls the harvest \"the greatest ever\". Mark how useful it is, from 1 to 5, for each question.", "answer": "none", "visual": { "kind": "table", "rows": [["Question", "1 to 5", "Your reason"], ["(a) How did the king want to look?", "", ""], ["(b) How much grain was there?", "", ""]] } },
-          { "type": "problem", "text": "Two villages sign an agreement to share one well. Write two \"If..., then...\" rules for it. Beside each, say what problem it prevents.", "answer": "lines", "lines": 5 },
-          { "type": "problem", "text": "Draw the stone or write its label for a museum. Say who made it, about when, for whom and why, and include one thing we aren't sure about.", "answer": "space", "space": 2.4 }
+          { "type": "problem", "text": "Before court opens, a clerk asks: \"What did King Hammurabi do about a farmer who owed grain when a storm flattened the crop?\" Tell the clerk, and say what problem that law was for.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Case 1. A goat has eaten a neighbor's beans, and there is no law about it. Write one in the \"If..., then...\" pattern. Say what problem it prevents, and give one reason why it should be written down.", "answer": "lines", "lines": 5 },
+          { "type": "problem", "text": "Case 2. The goat belongs to the richest family in Millbrook. \"We should pay less,\" they say. What do you rule? How would Hammurabi's laws have treated people of different rank? Give one example.", "answer": "lines", "lines": 4 },
+          { "type": "problem", "text": "Case 3. A man broke someone's arm. The victim's brothers want to burn down his house. How would the idea of \"an eye for an eye\" limit them? Would you use it, or something else?", "answer": "lines", "lines": 4 },
+          { "type": "problem", "text": "Case 4. The lord of Millbrook has put up a stone that says, \"I protected every widow.\" A widow says that she lost her field. What other kind of source would you send for, and what would you look for in it? What is the stone still good evidence of?", "answer": "lines", "lines": 5 },
+          { "type": "problem", "text": "Court is closed. Draw Hammurabi's stone or write its museum label: who made it, about when, for whom and why, and one thing we aren't sure about.", "answer": "space", "space": 2.4 }
         ]
       }
     ]

@@ -144,18 +144,16 @@ Today the pillar stands in the Louvre museum in Paris. It has been moved again, 
 
 ## Day 3: Show what you know
 
-Do this without cards, page or passage. For problem 6, any well-argued mark is right.
+No cards, page or passage today. Your child is the judge of Millbrook, a made-up village, and you bring the cases. Read each one in your best worried voice. The judge rules aloud, then writes the ruling with its reason.
 
-1. Give two reasons why a ruler might want laws to be written down.
-2. Finish this in your own words: Hammurabi's law about a storm says that a farmer who owes grain...
-3. How does "an eye for an eye" set a limit on revenge?
-4. Show with one example that Hammurabi's laws did not treat everybody equally.
-5. A king's stone says that he protected widows. Name one other kind of source that would help you find out if it is true, and what you'd look for in it.
-6. You find a palace poem that calls the harvest "the greatest ever". How useful is it, from 1 to 5, for finding out (a) how the king wanted to look and (b) how much grain there was? Give a reason for each.
-7. Two villages sign an agreement to share one well. Write two "If..., then..." rules for it. Beside each, say what problem it prevents.
-8. Draw the stone or write its label for a museum. Say who made it, about when, for whom and why, and include one thing we aren't sure about.
+1. Before court opens, a clerk asks: "What did King Hammurabi do about a farmer who owed grain when a storm flattened the crop?" Tell the clerk, and say what problem that law was for.
+2. Case 1. A goat has eaten a neighbor's beans, and there is no law about it. Write one in the "If..., then..." pattern. Say what problem it prevents, and give one reason why it should be written down.
+3. Case 2. The goat belongs to the richest family in Millbrook. "We should pay less," they say. What do you rule? How would Hammurabi's laws have treated people of different rank? Give one example.
+4. Case 3. A man broke someone's arm. The victim's brothers want to burn down his house. How would the idea of "an eye for an eye" limit them? Would you use it, or something else?
+5. Case 4. The lord of Millbrook has put up a stone that says, "I protected every widow." A widow says that she lost her field. What other kind of source would you send for, and what would you look for in it? What is the stone still good evidence of?
+6. Court is closed. Draw Hammurabi's stone or write its museum label: who made it, about when, for whom and why, and one thing we aren't sure about.
 
-**Answer key:** 1. Such as so that people know the rules ahead of time, so that judges decide alike, to stop feuds, or to show the ruler's power. 2. ...doesn't have to pay it that year (and owes no rent). 3. The punishment could be no worse than the injury, so one eye couldn't lead to a killing or a family feud. 4. Such as: the price of an eye depended on whether the victim was upper class, an ordinary free person or enslaved. 5. Such as court records or letters, to see whether widows won cases or got their property back. 6. (a) High: it was made at the palace to praise the king. (b) Low: it exaggerates and gives no figures; storehouse records would be better. 7. Any two clear rules with a problem, such as "If a village takes water out of turn, then it misses its next day", which prevents cheating. 8. King Hammurabi of Babylon; about 1750 BCE; for the gods, later kings or his people; to show his justice or to set out rulings; unsure, for example, whether judges used it.
+**Answer key:** 1. The farmer didn't have to pay it that year (and owed no rent). Bad luck could ruin someone who had done nothing wrong. 2. Any clear rule with a problem, such as "If an animal eats a neighbor's crop, then its owner replaces it", which stops quarrels and careless owners. Written down: such as so that everyone knows it ahead of time, or so that judges decide alike. 3. Any ruling with a reason. In Hammurabi's laws rank changed the price: such as an eye cost an eye if the victim was upper class, silver for an ordinary free person, and half the value of an enslaved person, paid to the owner. 4. The punishment could be no worse than the injury, so an arm couldn't lead to a burned house or a family feud. A fine or paying the doctor is a fair other answer. 5. Such as court records, contracts or letters, to see whether widows won cases or got land back. The stone is good evidence of how the lord wanted to look. 6. King Hammurabi of Babylon; about 1750 BCE; for the gods, later kings or his people; to show his justice or to set out rulings; unsure, for example, whether judges used it.
 
 ## If your child needs more support
 

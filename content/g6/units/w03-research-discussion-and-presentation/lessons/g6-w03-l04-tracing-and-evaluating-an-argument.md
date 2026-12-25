@@ -13,7 +13,7 @@ In grade 5 your child explained how an author uses reasons and evidence. Grade 6
 About 12 minutes.
 
 - Print or copy Middle Schoolers Need Recess Too (below) in large type. It's on the practice page, paragraphs numbered.
-- Read Start School Later to yourself once so you can read it aloud smoothly. Don't show it to your child.
+- Read Turn Off the Lights to yourself once so you can read it aloud smoothly. Don't show it to your child.
 - A cutting board or a big hardback book for the tower's top, and about 15 building blocks, LEGO bricks or plastic cups.
 - Highlighters in three colors, 10 index cards, lined paper and a pencil.
 - On one card write "Supported" and on another "Not supported".
@@ -22,7 +22,7 @@ About 12 minutes.
 ## Questions to ask
 
 - **Warm-up:** "Does my trampoline argument hold up? Which of my reasons would convince you, and which wouldn't?"
-- **Ask, don't tell:** "Why does this block go under the focus leg? If Mr. Ito's tally is true, does it prove students focus better?" "The four square story is true. Why did you take its block away?" "What if Talia is the only new student who felt lonely? Is one friend enough?" "Is Malik right that a later start would end bullying? What did he give you to prove it?"
+- **Ask, don't tell:** "Why does this block go under the focus leg? If Mr. Ito's tally is true, does it prove students focus better?" "The four square story is true. Why did you take its block away?" "What if Talia is the only new student who felt lonely? Is one friend enough?" "Is Malik right that dark buildings would end crime? What did he give you to prove it?"
 - **If your child is stuck:** Point to one sentence: "Claim, reason or evidence?" Then: "If this sentence were true, would it prove middle schoolers need recess?"
 - **When they get it right:** "What evidence would make the friendship leg as tall as the focus leg? Where could Jordan get it?" "How do you know a survey of one class isn't enough?"
 - **Come back to it:** Two days later, read the ad copy on a snack box and ask "Claim? Evidence? Relevant? Enough?" Next week, during a family decision, ask your child to name the shortest leg in someone's argument (yours included).
@@ -43,19 +43,19 @@ Some people say there isn't enough time in the day. But Mr. Ito's experiment sho
 
 Without recess, students will hate school forever. Please ask the principal to give us 15 minutes. Our brains, and our friendships, will thank you.
 
-### Start School Later (a speech for you to read aloud, written for this lesson)
+### Turn Off the Lights (a speech for you to read aloud, written for this lesson)
 
-Good evening, members of the school board. My name is Malik, and I'm in seventh grade at Hillcrest. I'm asking you to move our start time from 7:45 to 8:30 in the morning.
+Good evening, members of the town council. My name is Malik, and I'm in seventh grade. I'm asking you to turn off the lights in empty town buildings from 10 at night until 6 in the morning, in the spring and the fall, when birds migrate.
 
-My first reason is that middle schoolers' bodies are built to stay up later. Sleep scientists have found that during puberty, the body starts releasing melatonin, the hormone that makes us sleepy, later at night. That's why so many of us lie awake at 10 o'clock even when we're tired.
+My first reason is that lit windows are dangerous for birds. Many birds migrate at night, and bright lights can draw them toward glass that they can't see. In 2014, scientists estimated that at least 365 million birds die in this country every year from hitting buildings, by day and by night.
 
-My second reason is that we aren't getting enough sleep. Sleep doctors recommend 9 to 12 hours a night for kids 12 and under, and 8 to 10 hours for teenagers. I surveyed 40 students in my grade, and 26 of them said they usually sleep less than 8 hours on school nights.
+My second reason is that many of our lights are on for nobody. One night last week, my mother and I stood outside the town hall at 10 o'clock and counted. Of its 40 windows, 26 were lit, and the building was locked and empty.
 
-My third reason is that doctors already agree with me. In 2014, the American Academy of Pediatrics recommended that middle schools and high schools start no earlier than 8:30.
+My third reason is that fewer lights would really help. In 2021, scientists published a study of about 20 years of bird deaths at one huge building in Chicago. When more of its windows were dark, fewer birds died. They worked out that lighting only half the windows would cut the deaths there by more than half.
 
-Finally, a later start would end bullying at our school. And honestly, everyone I know thinks this is a great idea.
+Finally, dark buildings would end crime in our town. And honestly, everyone I know thinks this is a great idea.
 
-Please give us 45 more minutes. We'll come to school ready to learn. Thank you.
+Please switch off the lights when you go home. The birds need a dark sky more than we need a bright, empty building. Thank you.
 
 ## Day 1: Teach
 
@@ -95,11 +95,11 @@ Please give us 45 more minutes. We'll come to school ready to learn. Thank you.
 
 ### Step 5. Listen: lay out a speech by ear (10 min)
 
-**Do:** Your child has blank index cards and the Supported and Not supported cards. Read Start School Later aloud, at a normal pace, without showing it. Your child writes one or two words per claim as they hear it. Then they sort the claim cards under Supported or Not supported and say what the support was.
+**Do:** Your child has blank index cards and the Supported and Not supported cards. Read Turn Off the Lights aloud, at a normal pace, without showing it. Your child writes one or two words per claim as they hear it. Then they sort the claim cards under Supported or Not supported and say what the support was.
 
 **Say:** "Don't write sentences. One or two words per claim. We'll fill in the support after."
 
-**Your child:** Supported: body clocks (melatonin science), not enough sleep (doctors' hours and a survey of 40), doctors agree (the 2014 pediatricians' recommendation). Not supported: "end bullying" and "everyone I know thinks this is great". The common slip is putting "everyone I know agrees" under Supported "because lots of people said it". Ask "If everyone believed the earth was flat, would that make it flat?"
+**Your child:** Supported: lit windows are dangerous for birds (scientists' estimate), lights are on for nobody (his count of 40 windows), fewer lights would help (the Chicago study). Not supported: "end crime" and "everyone I know thinks this is great". The common slip is putting "everyone I know agrees" under Supported "because lots of people said it". Ask "If everyone believed the earth was flat, would that make it flat?"
 
 ## Day 2: Practice
 
@@ -111,7 +111,7 @@ Your child rereads Jordan's essay on the page. For items 5 to 7, read the speech
 4. Babajide is helping Jordan revise. Write a piece of evidence that would make Jordan's friendship reason stronger. Where could Jordan get it?
 5. (By ear) What is Malik's main claim?
 6. (By ear) List Malik's specific claims. Next to each, write Supported or Not supported, and the support if there is any.
-7. In Malik's survey, 26 of 40 students sleep less than 8 hours. How many sleep 8 hours or more? Does a survey of one grade speak for the whole school? Why or why not?
+7. In Malik's count, 26 of 40 windows were lit. How many were dark? Does one building on one night speak for all the town's buildings? Why or why not?
 8. Read a short opinion piece or letter to the editor. Make an argument outline, then write a paragraph that traces the argument and evaluates whether the evidence is relevant and enough.
 
 **Answer key:**
@@ -120,9 +120,9 @@ Your child rereads Jordan's essay on the page. For items 5 to 7, read the speech
 2. 8 − 3 = 5 fewer. It was one class, for only two weeks, and Mr. Ito did the counting himself, so other classes or a longer test might turn out differently.
 3. No. Jordan enjoying recess and winning at four square in elementary school doesn't show that middle schoolers need recess or that it helps them.
 4. For example: a survey of sixth graders asking how many new friends they made in the first month, or a school counselor's words about students feeling lonely. Any checkable fact from more than one person or from an expert works.
-5. Hillcrest should start school at 8:30 instead of 7:45.
-6. Bodies are built to stay up later: supported (melatonin science). Students don't get enough sleep: supported (doctors' recommendations, survey of 40). Doctors agree: supported (2014 recommendation). A later start would end bullying: not supported. Everyone I know thinks it's great: not supported; popularity isn't evidence.
-7. 40 − 26 = 14 students. It helps, but one grade may not speak for every grade; surveying all three grades would make it stronger.
+5. The town should turn off the lights in its empty buildings at night while birds are migrating.
+6. Lit windows are dangerous for birds: supported (scientists' 2014 estimate). Many lights are on for nobody: supported (his count of 40 windows). Fewer lights would help: supported (the 2021 Chicago study). Dark buildings would end crime: not supported. Everyone I know thinks it's great: not supported; popularity isn't evidence.
+7. 40 − 26 = 14 windows. It helps, but one building on one night may not be like the others; counting several buildings on several nights would make it stronger.
 8. Answers vary: the main claim, each reason with its evidence, a judgment of relevance and amount with "because", and any unsupported claims named.
 
 **In the app:** The game hands your child claims from the essay and the speech to sort into supported and not supported, like the cards from Step 5. When your child sorts one, ask "Which block would hold that up?"
@@ -159,11 +159,11 @@ THEN say "evidence, but weak"
 ELSE say "unsupported"
 ```
 
-Your child runs each claim through the rule out loud, one test at a time: the focus reason, the friendship reason, four square, "hate school forever", the sleep survey and "end bullying". Then they add a test for "enough evidence".
+Your child runs each claim through the rule out loud, one test at a time: the focus reason, the friendship reason, four square, "hate school forever", the window count and "end crime". Then they add a test for "enough evidence".
 
 > **Say:** "The four square paragraph has evidence: Jordan really won. What does the rule say, and why? Where does the rule get something wrong?"
 
-**Look for:** The right output for each claim (four square: evidence, but weak, because relevance fails; bullying: unsupported) and a new condition, such as "AND there is more than one piece of evidence".
+**Look for:** The right output for each claim (four square: evidence, but weak, because relevance fails; crime: unsupported) and a new condition, such as "AND there is more than one piece of evidence".
 
 ## Common mistakes and fixes
 
@@ -179,7 +179,7 @@ Your child runs each claim through the rule out loud, one test at a time: the fo
 2. "Which of Jordan's reasons is best supported, and why?" **Answer:** Moving helps focus, because it has both an expert organization's statement and Mr. Ito's tally with numbers.
 3. "Why doesn't the four square paragraph support Jordan's claim?" **Answer:** It's true but not relevant: enjoying recess in elementary school doesn't show middle schoolers need it.
 4. "A shoe ad says 'Run faster in Zoomers! Olympic sprinter Kai Reed wears them.' Is that relevant evidence that the shoes make you faster?" **Answer:** No: it shows a fast runner wears them (and is likely paid to), not that the shoes made anyone faster.
-5. "In one or two sentences, lay out Malik's argument." **Answer:** For example: "Malik wants school to start at 8:30 because teenagers' bodies are built to stay up later, students aren't sleeping enough and doctors recommend it, though his claim about bullying has no support."
+5. "In one or two sentences, lay out Malik's argument." **Answer:** For example: "Malik wants the town to turn off the lights in empty buildings because lit windows are dangerous for birds, many lights are on for nobody and a study shows that fewer lights would help, though his claim about crime has no support."
 
 **Mastery:** 4 of 5 correct, including item 3. If not yet, put a finger on one piece of evidence and ask, "It's true, but does it prove this reason?" Then, "Would it convince someone who disagrees?" Play Editor's red pen and ask again.
 

@@ -10,7 +10,7 @@ Religion is treated with equal respect. Say "Hindus believe" and "Buddhists beli
 
 Allow about four weeks, with one lesson a week over three days of about 45 minutes. The writing habit to work on is an honest limit: "We can say this. We can't yet say that."
 
-On Day 3 your child can answer aloud while you write, four problems at a sitting. A child who finds them easy can do only problems 5 to 8. If a reading passage is marked as harder than most, you can do the first reading aloud yourself.
+On Day 3 your child can answer aloud while you write, four problems at a sitting. A child who finds them easy can do only the last four. If a reading passage is marked as harder than most, you can do the first reading aloud yourself.
 
 ## Lessons at a glance
 

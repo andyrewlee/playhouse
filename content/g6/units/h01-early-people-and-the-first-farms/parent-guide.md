@@ -44,6 +44,14 @@ In both cases the thinking runs the same way: say what you see, offer a reason, 
 - **"Somebody invented farming."** Children's stories about inventions have a name and a date. The seed game in lesson 3 lets them see a change that nobody chose.
 - **"Now we know."** Schoolbooks sound certain. When a date is under debate, say so with pleasure. Lesson 2 has a real argument that was still going on in 2026.
 
+## What a good answer sounds like
+
+Most weeks your child writes a paragraph on Day 2. Here is one for the copper axe in lesson 1 that is **Got it**, spelling and all:
+
+> The copper in Ötzis axe came from southern Tuscany. Scientists measured tiny bits of lead in the blade and compared it with metal from lots of mines, and Tuscany matched. There is copper in the Alps to, so people used to think it was from there. But the axe can't tell us how he got it. Maybe he traded for it.
+
+It has an answer, evidence, and an honest "can't tell". Length and spelling don't change that. "He walked to Tuscany to get the axe" is **Almost**: ask, "Is there a clue for the walking?"
+
 ## Try it yourself
 
 1. A camp from 30,000 years ago has bones, stone and shells, but no wood. Give one reason that has nothing to do with whether people used wood.

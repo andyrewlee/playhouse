@@ -141,18 +141,18 @@ No one at Abu Hureyra left a written account of any of this, because writing had
 
 ## Day 3: Show what you know
 
-Clear the table of the chain and the cards. Tell your child that a guess with a reason is better than a blank.
+Clear the table of the chain and the cards. Today your child tells the story of one made-up valley in six pictures with captions, then answers two questions. Stick figures are fine: the captions carry the thinking. They can say a caption while you write it.
 
-1. What is a forager?
-2. How do wild wheat and farmed wheat differ in what happens to the ripe seeds?
-3. In the seed game, nobody picked out the beans. Why did the beans win anyway?
-4. How do scientists know that farming began in several places and not just one? Give one reason.
-5. Write *change*, *continuity* or *both* for each, as farming began: storing a year of food, hunting, caring for the dead, owning fields.
-6. What did the bones of Abu Hureyra show about farm work? Give two clues.
-7. Draw a loop with at least three arrows that shows why it was hard to stop farming once a village had grown.
-8. In a made-up valley, people fish in a rich river and live there all year. The river moves away. Some families leave, and some plant beans. Link three events to explain how this valley might look 500 years later. Say one thing that probably stays the same.
+1. The camp. Draw people living here before anyone farms. Under it, say what a forager is.
+2. The seeds. Draw a ripe stalk of wild wheat and one of farmed wheat. Show what happens to the seeds of each.
+3. The change. Draw the field many harvests later. Nobody picked out the plants that hold on to their seeds, as in the bean game. Why did they win?
+4. The trap. The village has grown. Draw a loop with at least three arrows that shows why it can't stop farming now.
+5. The work. Draw someone making flour. Mark two places on the body where this work would show, as it did at Abu Hureyra.
+6. The two halves. Split this picture down the middle. On one side draw something that changed when people began to farm, on the other something that went on as before. Hunting may go on the line in the middle. Why?
+7. Far away, across an ocean, another valley begins to farm too. How do we know that nobody from here told them? Give one reason.
+8. Now a different valley. People fish in a rich river and live there all year. The river moves away. Some families leave, and some plant beans. Link three events to explain how it might look 500 years later, and say one thing that probably stays the same.
 
-**Answer key:** 1. Someone who lives by hunting, fishing and gathering wild food. 2. Wild seeds fall from the plant when ripe; farmed wheat holds on to them until people harvest it. 3. All the beans were gathered and sown each year, while about half the pennies fell and were lost, so the beans' share kept growing. 4. Such as different crops in each place, or no contact across oceans. 5. Change; both (it went on, but mattered less over time); continuity; change. 6. Two of: bent toe joints, strained knees, strained lower backs, teeth worn by grit. 7. Such as: more food, more people live, more food is needed, more fields. 8. Three linked events, such as less fish, so more beans are planted, so people store food and the village grows; staying the same: such as telling stories, some fishing, burying the dead.
+**Answer key:** 1. Someone who lives by hunting, fishing and gathering wild food. 2. Wild seeds fall from the plant when ripe; farmed wheat holds on to them until people harvest it. 3. Plants that held on were all gathered and sown again, while many loose seeds fell and were lost, so their share kept growing. 4. Such as: more food, more people live, more food is needed, more fields, and round again. 5. Two of: toes, knees, lower back. Teeth worn by grit also count. 6. Changed: such as owning fields or storing a year of food. Went on: such as telling stories or caring for the dead. Hunting went on but mattered less over time, so it is both. 7. Such as different crops in each place, or no contact across oceans. 8. Three linked events, such as less fish, so more beans are planted, so people store food and the village grows; staying the same: such as telling stories, some fishing, burying the dead.
 
 ## If your child needs more support
 

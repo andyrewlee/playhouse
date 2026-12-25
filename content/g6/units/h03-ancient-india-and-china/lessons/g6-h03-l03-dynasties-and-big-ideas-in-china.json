@@ -48,16 +48,16 @@
     "worksheets": [
       {
         "title": "Dynasties and big ideas in China",
-        "instructions_parent": "Put the string, slips and table away first. Your child may ask for dates. For 8, any scale is fine if it's used all the way along.",
+        "instructions_parent": "Put the string, slips and table away first. You are the emperor: ask each question aloud, hear the answer, then let your child write it. They may ask for dates. For 8, any scale is fine if it's used all the way along.",
         "items": [
-          { "type": "problem", "text": "Put these in order: Han, Shang, Qin, Zhou.", "answer": "lines", "lines": 1 },
-          { "type": "problem", "text": "What was the Mandate of Heaven? How could it help a king, and how could it hurt him?", "answer": "lines", "lines": 3 },
-          { "type": "problem", "text": "Which school of thought would say each?\n(a) \"A ruler should set a good example.\"\n(b) \"Strict laws and rewards keep order.\"\n(c) \"Don't force things. Follow the Way.\"", "answer": "lines", "lines": 3 },
-          { "type": "problem", "text": "Name one thing that changed and one that continued from Qin to Han.", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "What did the county office at Qianling do for the emperor? Give two jobs.", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "A family rules for 300 years. Floods come, taxes rise and rebels win. How would people who believed in the Mandate of Heaven explain it?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "A new principal takes over a school. She keeps the schedule and the uniforms. She replaces detention with talks about respect. Which adviser is she closest to? What has changed, and what has continued?", "answer": "lines", "lines": 3 },
-          { "type": "problem", "text": "Draw a time line to scale for Shang (550 years), Zhou (790 years), Qin (15 years) and Han (425 years). Write what scale you used.", "answer": "space", "space": 1.8 }
+          { "type": "problem", "text": "\"Who ruled before me? Put these families in order: Han, Shang, Qin, Zhou.\"", "answer": "lines", "lines": 1 },
+          { "type": "problem", "text": "\"I'm told that I have the Mandate of Heaven. What is that? How can it help me, and how can it hurt me?\"", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "\"Three people want to be my chief adviser. Which school does each come from?\"\n(a) \"A ruler should set a good example.\"\n(b) \"Strict laws and rewards keep order.\"\n(c) \"Don't force things. Follow the Way.\"", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "\"When Han took over from Qin, what did they change, and what did they keep? What should I learn from that?\"", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "\"County offices cost me a fortune. Why shouldn't I close them?\" Give two jobs that the office at Qianling did.", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "\"Suppose my family rules for 300 years. Then floods come, taxes rise and rebels win. What will people say about us?\"", "answer": "lines", "lines": 2 },
+          { "type": "problem", "text": "\"One of your schools has a new principal. She keeps the schedule and the uniforms, but replaces detention with talks about respect. Which adviser is she closest to? What has changed, and what has continued?\"", "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "\"Draw me a time line to scale: Shang 550 years, Zhou 790, Qin 15, Han 425.\" Write what scale you used.", "answer": "space", "space": 1.8 }
         ]
       }
     ]
