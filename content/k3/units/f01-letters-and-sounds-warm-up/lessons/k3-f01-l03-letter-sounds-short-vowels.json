@@ -156,8 +156,8 @@
         "answer": 0,
         "phoneme": "a",
         "hints": [
-          "What sound does each picture name start with?",
-          "Say the sound again, then say each picture name."
+          "What motion goes with that sound?",
+          "Stretch each name slowly: which one starts with a chomp?"
         ]
       },
       {
@@ -167,8 +167,8 @@
         "answer": 1,
         "phoneme": "e",
         "hints": [
-          "What sound does each picture name start with?",
-          "Say the sound again, then say each picture name."
+          "What motion goes with that sound?",
+          "Stretch each name slowly: which one starts with a crack?"
         ]
       },
       {
@@ -178,8 +178,8 @@
         "answer": 0,
         "phoneme": "o",
         "hints": [
-          "What sound does each picture name start with?",
-          "Say the sound again, then say each picture name."
+          "What motion goes with that sound?",
+          "Stretch each name slowly: which one starts with your mouth open wide?"
         ]
       },
       {
@@ -189,8 +189,8 @@
         "answer": 2,
         "phoneme": "u",
         "hints": [
-          "What sound does each picture name start with?",
-          "Say the sound again, then say each picture name."
+          "What motion goes with that sound?",
+          "Stretch each name slowly: which one starts with the umbrella going up?"
         ]
       },
       {
@@ -200,8 +200,8 @@
         "answer": 1,
         "phoneme": "a",
         "hints": [
-          "What sound does each picture name start with?",
-          "Say the sound again, then say each picture name."
+          "What motion goes with that sound?",
+          "Stretch each name slowly: which one starts with a chomp?"
         ]
       },
       {
@@ -220,8 +220,8 @@
           {"letter": "u", "bin": 3}
         ],
         "hints": [
-          "What sound does the picture name start with?",
-          "Which letter makes that first sound?"
+          "What motion goes with the start of the picture name?",
+          "Do the motion and say its sound: which vowel is it?"
         ]
       },
       {
@@ -230,8 +230,8 @@
         "bins": [{"picture": "alligator"}, {"picture": "elephant"}, {"picture": "umbrella"}],
         "items": [{"letter": "a", "bin": 0}, {"letter": "e", "bin": 1}, {"letter": "u", "bin": 2}],
         "hints": [
-          "What sound does the picture name start with?",
-          "Which letter makes that first sound?"
+          "What motion goes with the start of the picture name?",
+          "Do the motion and say its sound: which vowel is it?"
         ]
       },
       {
@@ -240,8 +240,8 @@
         "bins": [{"picture": "elf"}, {"picture": "ant"}, {"picture": "octopus"}],
         "items": [{"letter": "e", "bin": 0}, {"letter": "a", "bin": 1}, {"letter": "o", "bin": 2}],
         "hints": [
-          "What sound does the picture name start with?",
-          "Which letter makes that first sound?"
+          "What motion goes with the start of the picture name?",
+          "Do the motion and say its sound: which vowel is it?"
         ]
       },
       {
@@ -250,8 +250,8 @@
         "options": [{"letter": "a"}, {"letter": "o"}, {"letter": "e"}],
         "answer": 0,
         "hints": [
-          "What word starts with that sound?",
-          "Which letter starts that word?"
+          "What motion goes with that sound?",
+          "Do you chomp, crack or open wide?"
         ]
       },
       {
@@ -260,8 +260,8 @@
         "options": [{"letter": "e"}, {"letter": "i"}, {"letter": "u"}],
         "answer": 1,
         "hints": [
-          "What word starts with that sound?",
-          "Which letter starts that word?"
+          "What motion goes with that sound?",
+          "Do you crack, scratch or push up the umbrella?"
         ]
       },
       {
@@ -270,8 +270,8 @@
         "options": [{"letter": "u"}, {"letter": "a"}, {"letter": "o"}],
         "answer": 2,
         "hints": [
-          "What word starts with that sound?",
-          "Which letter starts that word?"
+          "What motion goes with that sound?",
+          "Do you push up the umbrella, chomp or open wide?"
         ]
       },
       {
@@ -280,8 +280,8 @@
         "options": [{"letter": "i"}, {"letter": "e"}, {"letter": "a"}],
         "answer": 1,
         "hints": [
-          "What word starts with that sound?",
-          "Which letter starts that word?"
+          "What motion goes with that sound?",
+          "Do you scratch, crack or chomp?"
         ]
       },
       {
@@ -290,8 +290,8 @@
         "options": [{"letter": "u"}, {"letter": "o"}, {"letter": "i"}],
         "answer": 0,
         "hints": [
-          "What word starts with that sound?",
-          "Which letter starts that word?"
+          "What motion goes with that sound?",
+          "Do you push up the umbrella, open wide or scratch?"
         ]
       },
       {

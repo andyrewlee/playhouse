@@ -65,7 +65,7 @@ Five minutes. Pick a stuffed animal or puppet to be Rhyme Bear. Put a pear (or a
 
 ### Step 5. Read: fill in the rhyme (2 min)
 
-**Do:** Say two nursery rhymes your child knows, pausing before each rhyming word so they fill it in.
+**Do:** Say two nursery rhymes your child knows, pausing before each rhyming word so they fill it in. If these are new to your child, say each one all the way through twice first.
 
 > **Say:** “Jack and Jill went up the... (hill). Jack fell down and broke his... (crown). Hickory, dickory, dock. The mouse ran up the... (clock).”
 
