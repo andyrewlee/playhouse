@@ -136,7 +136,7 @@ You play a pretend AI helper with a secret shortcut: it adds every pair of numbe
 
 **You need:** two pieces of yarn or string each 60 inches long, a measuring tape, scissors, cards marked 5, 8, 10, 12, 15 and 20 inches, paper and a pencil
 
-Each player starts with a 60-inch string and aims to end as close to 25 inches as possible without going under. Spread the cards face up. On your turn, take a card and tell the story: "My string is 60 inches. I cut off 15." Write the equation with a ? and solve it, then cut and measure what's left. If the measure doesn't match your answer, you lose your next turn. Keep the card you used; it's gone for the other player. After 3 turns each, closest to 25 without going under wins. The choice: a big cut now, or small safe ones?
+Each player starts with a 60-inch string and aims to end as close to 25 inches as possible without going under. Spread the cards face up. On your turn, take a card and tell the story: "My string is 60 inches. I cut off 15." Write the equation with a ? and solve it, then cut and measure what's left. If the measure doesn't match your answer, you lose your next turn. Keep the card you used; it's gone for the other player. If every cut left would take you under 25, say "I'm keeping it" and stop. After 3 turns each, closest to 25 without going under wins. The choice: a big cut now, or small safe ones?
 
 ### Story Card Swap (6 min)
 

@@ -141,7 +141,7 @@ Lay the sticky notes in a line on the floor, one shoe-length apart, so the space
 
 **You need:** a ruler, ribbon or string, scissors, paper
 
-Your child cuts two pieces of ribbon, measures each, and shows them on a number line: the first piece as a length from 0, the second as a jump forward from where the first ends. Where does it land? Check by laying the ribbons end to end on the ruler.
+Your child cuts two pieces of ribbon, each a whole number of inches and no longer than 6, measures each, and shows them on a number line: the first piece as a length from 0, the second as a jump forward from where the first ends. Where does it land? Check by laying the ribbons end to end on the ruler.
 
 ## Connect to life
 

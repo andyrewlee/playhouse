@@ -14,7 +14,7 @@ About 5 minutes.
 
 - A wooden spoon or a large serving spoon. Measure it yourself in centimeters and keep the number secret.
 - A 12-inch ruler with inches and centimeters, a measuring tape, and a meter stick (or a tape with 100 centimeters marked in painter's tape).
-- A sheet of printer paper.
+- A sheet of printer paper and a book.
 - Sticky notes and a pencil.
 - Four cards: ladybug, couch, swimming pool, fingernail.
 
