@@ -47,6 +47,18 @@ Think out loud: "There are marks around *Is it snowing?*, so that's Meg talking.
 - **Guessing from the first letter.** They've learned that the first letter is a good clue, and stop there. Cover it with your finger and ask, "What else do you see?"
 - **Racing through a third reading.** We praise children for getting quicker, so quick starts to look like the goal. Say, "Try it as if you're telling it to me." Then ask what happened.
 - **Leaving off endings, reading *looked* as *look*.** Once they recognize a word, their eyes move on. Cover the ending, read the word, then uncover it.
+- **Reading every word right, and flat, in a new language.** A child who is still learning English may sound out *quilt* perfectly and have no idea what it is. Before the first read, show or act out three or four words from the story. Smooth comes after understanding.
+
+## If your child stutters
+
+A repeated sound, a stretched sound or a word that gets stuck isn't a reading mistake. Don't count it in any lesson, check or quick look in this course.
+
+- **While they read:** wait, look at them kindly, and don't finish the word or say "slow down". Read slowly and calmly yourself.
+- **What often makes it easier:** reading at the same time as you, both voices at once. Many children also like playing a part, or reading to a pet or a toy.
+- **To check their reading:** let them read a page silently, then tell, draw or act out what it said. For single words, you say one and they point to it.
+- **Leave out the clock.** A one-minute reading would time the stutter and not the reading.
+
+If it has gone on for 3 to 6 months, looks like a struggle, or runs in the family, ask your child's doctor or your school district about a speech-language pathologist. That advice, and the one about reading together, comes from the [National Institute on Deafness and Other Communication Disorders](https://www.nidcd.nih.gov/health/stuttering).
 
 ## What a good answer sounds like
 

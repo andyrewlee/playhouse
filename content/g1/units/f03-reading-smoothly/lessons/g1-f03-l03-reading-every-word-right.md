@@ -75,7 +75,7 @@ Rex dropped the sock and licked Max on the cheek. Max had to grin.
 
 **Your child:** Leaves a gap under a small word like his or a. Point to the empty spot: "What word lives here?" Or they put the bean down but say "look" for looked. Ask, "Does your word have an ending? Look at the end." A bean sitting on a word that was read wrong comes off until it is fixed.
 
-**Tip:** Say nothing about a slip until the end of the sentence. A slip your child fixes on their own counts as right.
+**Tip:** Say nothing about a slip until the end of the sentence. A slip your child fixes on their own counts as right, and so does a word that gets stuck or repeated because of a stutter.
 
 ### Step 4. Read again: fingers, then eyes (5 min)
 

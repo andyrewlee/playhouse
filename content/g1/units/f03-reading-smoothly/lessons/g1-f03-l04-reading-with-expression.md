@@ -128,6 +128,7 @@ The app game's reading screen shows one line with talking in it. Before your chi
 - Echo read every line: you read with expression, your child reads it right after, the same way.
 - Work on one end mark a day: questions on day 1, exclamations on day 2.
 - Make faces in a mirror for scared, happy and calm before reading Meg's lines.
+- If reading aloud is a misery, give your child the part of Pip and the thumps first, or say Meg's lines together, both voices at once.
 
 ## If your child is ready for more
 

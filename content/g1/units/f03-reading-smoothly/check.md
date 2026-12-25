@@ -6,7 +6,7 @@
 - Call it a game, not a test: "Let's show off our smooth reading." Sit side by side.
 - You need: paper and a pencil. Write each item's sentences before you start, in big, clear print, one item per card or strip.
 - Show the written sentences and read the instructions in your normal voice. You can repeat an instruction once. Don't read the sentences aloud first: the point is for your child to read them.
-- When your child misreads a word, wait until the end of the sentence before doing anything. A word your child fixes on their own counts as right.
+- When your child misreads a word, wait until the end of the sentence before doing anything. A word your child fixes on their own counts as right. A word that gets stuck or repeated because of a stutter counts as right too, and you may read items 3, 4 and 7 in one voice together first.
 - Wait about five seconds before helping. If your child is stuck, give one light hint, note it, and move on cheerfully.
 - Don't say "wrong". After each answer, say "Thank you" or "Nice reading" and go on.
 - Play the items in the order below, which mixes the skills. If your child gets tired, stop and finish another day; the results still count.

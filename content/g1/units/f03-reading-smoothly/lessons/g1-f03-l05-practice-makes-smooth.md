@@ -68,7 +68,7 @@ And the bee? It was asleep on its stick. Zzzz.
 
 **Your child:** Stops on words like zipped and sunset. Some children freeze at each clink. If that happens, drop the pennies in your lap instead and count them after.
 
-**Tip:** Don't correct during the first read unless your child asks.
+**Tip:** Don't correct during the first read unless your child asks. If your child stutters, a stuck or repeated sound is never a bump. Read each time in one voice together, and count only words read wrong.
 
 ### Step 3. Tell: what happened to the snail? (3 min)
 
