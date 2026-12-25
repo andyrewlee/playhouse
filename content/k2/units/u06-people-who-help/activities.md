@@ -15,6 +15,7 @@ Hands-on games for Day 3 of each lesson, the review days in week 24, and any tim
 | Five Little Firefighters: Couch Truck | take-from stories; zero | k2-u06-l07 |
 | Mail Carrier Package Sort | heavier and lighter | k2-u06-l08 |
 | Kitchen Pour Station | holds more, holds less | k2-u06-l08 |
+| Talking Stick Circle | taking turns talking | k2-u06-l10 |
 | Helper Says (self-control game) | self-control and switching rules; listening | the whole unit |
 
 ## Doctor Ears Clinic
@@ -53,7 +54,7 @@ Hands-on games for Day 3 of each lesson, the review days in week 24, and any tim
 1. Tape the cat card on one mailbox and the fan card on the other. **Say:** "This mailbox takes words that end with /t/, like cat. This one takes words that end with /n/, like fan."
 2. Put the other cards in the mail bag. On your turn, pull out 2 cards and choose one to deliver. Put the other back in the bag.
 3. Say the word slowly, sliding a hand down your arm, and tap your wrist on the last sound: "Pannnn, /n/!" Then drop it in a mailbox.
-4. The other player checks. A right delivery earns a stamp. A wrong one gets "Return to sender!" and the checker takes the stamp instead. Make a few wrong deliveries yourself so your child gets to catch you.
+4. The other player checks. A right delivery earns a stamp. A wrong one gets "Return to sender!": say the word together and deliver it again for the stamp. Make a few wrong deliveries yourself so your child gets to catch you.
 5. Mouse and house fit neither box. If you pull one, you may keep it as a "lucky letter": it's worth a stamp at the end if you can say its last sound (/s/).
 6. When the bag is empty, open the mailboxes and read them together ("Cat, hat, net, jet: all /t/!"). Most stamps wins.
 
@@ -101,8 +102,8 @@ Hands-on games for Day 3 of each lesson, the review days in week 24, and any tim
 1. **Say:** "Hand on your throat. Say vvv. Feel the buzz? Now fff. Quiet. V and Z buzz. F and S are quiet."
 2. Take turns being the caller. The caller says a word: van, fan, vest, fish, zoo, sun, zip, sock, violin, fork, zebra, seal.
 3. The mover buzzes around like a bee for a buzzy first sound, or tiptoes and whispers "shh" for a quiet one, then holds up the matching letter card.
-4. Right move? The mover takes a bee. Wrong move? The caller takes it.
-5. The caller chooses words to try to trick the mover: two quiet ones in a row, or a buzzy word said very softly. When you are the mover, buzz on a quiet word once so they can grab the bee.
+4. Right move? The mover takes a bee. Wrong move? Put hands on throats, say the word together and move again. The bee waits for the next word.
+5. The caller chooses words to try to trick the mover: two quiet ones in a row, or a buzzy word said very softly. When you are the mover, buzz on a quiet word once so they can catch you.
 6. First to 5 bees wins and gets to call the last 3 words.
 
 **Make it easier:** Play with one pair (v and f) and say the first sound long before the word: "vvvvvan."

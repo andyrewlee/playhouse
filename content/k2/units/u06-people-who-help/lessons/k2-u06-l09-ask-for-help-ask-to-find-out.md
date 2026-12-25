@@ -32,7 +32,7 @@ Kindergarten speakers "ask and answer questions in order to seek help, get infor
 
 ### Warm-up: quick review (2 min)
 **Do:** Set the tight jar in front of your child. Say nothing about it. Just smile and wait.
-**Listen for:** most children twist, grunt, then push it at you or say "I can't!" **Say:** "You're stuck. Hold on to that jar. We're going to learn the words that open it."
+**Listen for:** most children twist, grunt, then push it at you or say "I can't!" A quiet child may just put it down and look away. That's being stuck too, and today a whisper counts as asking. **Say:** "You're stuck. Hold on to that jar. We're going to learn the words that open it."
 **Do:** Hold up the picture book. **Say:** "Who wrote the words? Who drew the pictures?" (from k2-u06-l04) **Listen for:** "The author" and "the illustrator."
 
 ### I do: show (3 min)

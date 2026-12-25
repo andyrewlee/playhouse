@@ -96,7 +96,7 @@ In the app, your child counts muffins and fills a plate with 12 cookies and an e
 
 ## If it's easy (extend)
 
-- Start counting from a number that is not 1: "Start at 23 and count to 31." (This is Kindergarten's "count on" skill, so keep it playful.)
+- Start counting from a number that is not 1: "Start at 23 and count to 31." A child who already counts to 100 can start at 86 and see what comes after 100, or count backward from 20 like a rocket.
 - Count 20 things arranged in a circle: "Where did you start? Put a sticker there so you know when to stop."
 - Count by tens with fingers flashing both hands: "10, 20, 30, 40, 50!" Just for fun, by ear.
 

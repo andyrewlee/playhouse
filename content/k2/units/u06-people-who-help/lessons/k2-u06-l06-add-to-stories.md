@@ -100,7 +100,7 @@ In the app, your child drags eggs onto a plate and then 1 more, then hears duck 
 ## If it's easy (extend)
 
 - Hide the start: put 2 counters under a cup, say "2 are hiding," then add 1 more in sight. "How many now?" Your child can count on from 2: "2... 3!" (Counting on is just beginning at this age; keep it playful.)
-- Say the story as "2 and 1 make 3" after acting it out, and ask your child to say it with you.
+- Bring a bigger truck: if totals to 5 are quick, tell stories up to 10. "At the start, 4 firefighters. And then 3 more. How many now?"
 - Tell a story with zero: "At the start, 0 cookies on the plate. And then the chef put 3 on. How many now?"
 
 ## Computer science twist

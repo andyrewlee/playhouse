@@ -31,7 +31,7 @@ Kindergarten speakers "follow agreed-upon rules for discussions (listening to ot
 ## Lesson script
 
 ### Warm-up: quick review (2 min)
-**Say:** "Tell me what you had for breakfast." As soon as your child starts, talk over them, loudly and happily, about your own breakfast: "I had toast and jam and a big cup of tea and..."
+**Say:** "Tell me what you had for breakfast." As soon as your child starts, talk over them, loudly and happily, about your own breakfast: "I had toast and jam and a big cup of tea and..." (A child who goes quiet when they are talked over can watch instead: Teddy starts telling, and you talk over Teddy.)
 **Do:** Stop after about 5 seconds. Look puzzled.
 **Say:** "Hmm. What did I have for breakfast? What did you have? Could we hear each other?"
 **Listen for:** "You talked at the same time!" or a giggle and "I don't know!" **Say:** "We both talked at once, so nobody heard anything. Today we fix that."
