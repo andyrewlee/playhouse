@@ -171,7 +171,7 @@ If your child says "We did this already!", say "Great, then it'll be quick."`,
 
 **Behind?** Go back to the first unit that's shaky, even in an earlier grade, and move at the speed they can really do it. Children catch up faster than you'd think when the missing piece is found. Going on without it makes every later unit harder.
 
-**Ahead?** Go deeper before you go faster. Each lesson has **If your child is ready for more**. If they pass a unit's check before you teach it, tick it off and go on. They can be in Grade 4 math and Grade 2 writing at the same time: change the level at the top of the menu whenever you like.`,
+**Ahead?** Go deeper before you go faster. Each lesson has **If your child is ready for more**. In math from Grade 2 on, each unit's guide ends with **Harder problems, if your child wants them**, with hints and full answers. They're optional: offer one when a quick check was easy. If they pass a unit's check before you teach it, tick it off and go on. They can be in Grade 4 math and Grade 2 writing at the same time: change the level at the top of the menu whenever you like.`,
 	},
 	{
 		id: "compare",

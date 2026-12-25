@@ -102,6 +102,7 @@ The same shape as ages 3 to 6 ([cs-twists.md](cs-twists.md)), stepped up for old
 - `unit.json`: `checks` has at least 2 items for each standard the unit teaches, each with `lessons`, plus at least 2 mixed items (`-check-m1`, `-check-m2`) that put standards from two different lessons together. Order the items so the first four are not all one standard.
 - `check.md`: `## How to run the check`, `## The check` (the same items, numbered, with answers) and `## Record sheet` (a Markdown table with a row per item and a column for the result).
 - `unit-overview.md`: `## What this unit is about`, `## Lessons at a glance` (a table of lesson, what your child learns, codes), `## Materials for the unit` and `## How you'll know it's working`.
+- `harder-problems.md` (math units, Grades 2 to 8): three or four optional problems that need thinking, not bigger numbers: find every way, work backward, find what's wrong with an argument, show that it always works. The problems come first, each with the lesson it comes after; then each one's hints, full answer and a line on what good thinking sounds like. Solve every one a second time, by program where you can. `packages/content/tests/harder-problems.test.ts` checks the shape.
 - `activities.md`: 2 to 4 activities, each a `##` section starting with `**Goes with:**` (lesson ids) and `**Standards:**` (codes), then what you need and how to play.
 
 ## Checking your work

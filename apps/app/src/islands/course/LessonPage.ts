@@ -41,6 +41,7 @@ import {
 	ExtraChip,
 	FamilyPages,
 	FileLinks,
+	HARDER_HEADING,
 	lessonPath,
 	manipulativeLabel,
 	MasteryChip,
@@ -358,6 +359,12 @@ export const LessonPageNoDeps = Html.component({
 					h.a
 						.attr("href", `#/${lessonPath(lesson.id)}/more`)
 						.children("More problems like these, easier or harder, to print or do here"),
+				),
+			unit?.guide.some((part) => part.heading === HARDER_HEADING) &&
+				sx(h.p, undefined, ps.header).children(
+					h.a
+						.attr("href", `#/unit/${enc(unit.id)}?at=harder`)
+						.children("Was that easy? Harder problems for this unit, with hints and answers"),
 				),
 			QuestionsCard(h, lesson, name),
 			lesson.prek && lesson.prek.length > 0 && PrekList(h, lesson.prek),

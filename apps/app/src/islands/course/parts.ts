@@ -265,6 +265,9 @@ export const WordList = <M>(
 ]
 
 /** Folded sections; the first (or every one, when `open`) starts open. `level` is where their Markdown headings start. */
+/** The math units of Grades 2 to 8 end their guide with a few problems for a child who wants more. */
+export const HARDER_HEADING = "Harder problems, if your child wants them"
+
 /** The address of a part of a guide: "day-2" for "Day 2: Practice", "learn" for the parent's own page. */
 export const sectionId = (heading: string): string | undefined => {
 	const day = /^Day (\d)\b/.exec(heading)
@@ -276,6 +279,7 @@ export const sectionId = (heading: string): string | undefined => {
 	if (heading === "Readiness check" || heading === "How to split it") return "year-end"
 	if (heading === "How to run the check" || heading === "Unit check: How to run it") return "check"
 	if (heading === "After Grade 8") return "after-grade-8"
+	if (heading === HARDER_HEADING) return "harder"
 	return heading === "Learn it yourself first" ? "learn" : undefined
 }
 
