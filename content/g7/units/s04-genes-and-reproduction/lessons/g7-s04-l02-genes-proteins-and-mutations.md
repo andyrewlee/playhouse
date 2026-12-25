@@ -74,7 +74,7 @@ GTG CAT CTG ACT CCT GAG GAG AAG
 
 **Say:** "Each of the first three swaps just one letter. Will they all matter as much?"
 
-**Your child:** Usually says yes. Leave it.
+**Your child:** Usually says yes. Leave it. If yours says no, ask "Which one will matter least?"
 
 ### Step 4. Test: rebuild and see (14 min)
 

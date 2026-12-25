@@ -58,7 +58,7 @@ About 10 minutes.
 
 **Say:** "Will it go past 12? Could it?"
 
-**Your child:** Many say no, as 12 was the most the dice could give. Let it stand.
+**Your child:** Many say no, as 12 was the most the dice could give. Let it stand. If yours says yes, ask "Then what would ever stop it?"
 
 ### Step 4. Breed: choose and roll (20 min)
 

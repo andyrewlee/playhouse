@@ -68,7 +68,7 @@ Do this four times.
 
 **Say:** "They've become really good at hiding. Will that help them now?"
 
-**Your child:** Often says that they'll "get used to it". Ask, "How exactly? What does one bug do?"
+**Your child:** Often says that they'll "get used to it". Ask, "How exactly? What does one bug do?" If yours says it depends on which colors are left, ask "How many of the right color would be enough?" and test it.
 
 ### Step 4. Test: a new cloth (12 min)
 
