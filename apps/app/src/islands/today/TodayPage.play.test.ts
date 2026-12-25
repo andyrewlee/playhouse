@@ -12,7 +12,7 @@ import { DEFAULT_SETTINGS } from "../../engine/settings"
 import { parentAttempt } from "../../engine/mastery"
 import { levelTracks } from "../../parent/year"
 import { addAttemptsAtom, logAtom, settingsAtom } from "../../state/atoms"
-import { withSetup } from "../../state/setup"
+import { withCatchUp, withSetup, withSubject } from "../../state/setup"
 import { TodayPage, TodayPageEvents } from "./TodayPage"
 
 describe("Today on TestHost (HtmlPlay)", () => {
@@ -43,6 +43,33 @@ describe("Today on TestHost (HtmlPlay)", () => {
 				Effect.scoped,
 			),
 		)
+	})
+
+	test("only a family catching up is asked about going past a unit the child may know", async () => {
+		const apart = withSubject(withSetup(DEFAULT_SETTINGS, { level: "g6" }), "math", "g4")
+		const known = HtmlLocator.role("button", { name: "go past this unit" })
+		for (const catching of [true, false]) {
+			const registry = AtomRegistry.make()
+			registry.set(settingsAtom, catching ? withCatchUp(apart, { math: true }) : apart)
+			await Effect.runPromise(
+				Effect.gen(function* () {
+					const play = yield* HtmlPlay.make(TodayPage, {
+						now: "2026-12-16T15:00:00.000Z",
+						screenMs: 0,
+					})
+					if (!catching) return yield* play.expect(known).toBeAbsent()
+					yield* play.click(known)
+					expect(registry.get(logAtom)).toMatchObject([{ day: "2026-12-16", key: "g4-m01:check" }])
+				}).pipe(
+					Effect.provide(
+						Layer.succeed(AtomRegistry.AtomRegistry, registry).pipe(
+							Layer.provideMerge(TestHost.layer()),
+						),
+					),
+					Effect.scoped,
+				),
+			)
+		}
 	})
 
 	test("a lesson that went badly yesterday is offered once more, in one line", async () => {
