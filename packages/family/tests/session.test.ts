@@ -126,7 +126,7 @@ describe("FamilySession", () => {
 		expect(s.preview(LESSON.id)).toContain('2. choose: "Which one rhymes with cat?"')
 	})
 
-	test("after new screens, says what the lesson must still teach and how the questions compare", () => {
+	test("after new screens, says what the lesson must still teach and how the questions compare", async () => {
 		const division = COURSE.levels
 			.flatMap((l) => l.units.flatMap((u) => u.lessons))
 			.find((l) => l.id === "g3-m02-l01")!
@@ -146,6 +146,13 @@ describe("FamilySession", () => {
 		expect(out).not.toContain("- MP4")
 		expect(out).toContain("yours 1 (1 choose). The largest number in the course's is ")
 		expect(out).toContain("in yours 900")
+		const guide = division.teacherEdition.find((each) => /Answer key/u.test(each.markdown))!
+		const page = { kind: "questions", title: "Trains", items: [{ type: "problem", text: "9 ÷ 3" }] }
+		const own = await s.setWorksheets(division.id, [page], "replace")
+		expect(own).toContain(`the course's own page in "${guide.heading}"`)
+		s.setSection(division.id, guide.heading, "Do the train page.")
+		expect(await s.setWorksheets(division.id, [page], "replace")).not.toContain(guide.heading)
+		expect(Object.keys(materialKinds("mathTools"))).toEqual(["mathTools", "fields", "rules"])
 		expect(s.setGames(division.id, [{ kind: "subtract", within: 10 }])).toContain(
 			"must still teach",
 		)

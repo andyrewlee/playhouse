@@ -468,6 +468,9 @@ describe("an agent", () => {
 			daysOff: { "2026-12-15": "Trip to the lake", "2026-12-16": "Trip to the lake" },
 			daysOffAt: { "2026-12-15": now(), "2026-12-16": now() },
 		})
+		const gone = JSON.parse((await tool("get_plan", { kid: "Mia", day: "2026-12-15" })).text)
+		expect(gone.today).toEqual([])
+		expect(gone.waiting.length).toBeGreaterThan(0)
 		// a device that had not sent its own settings yet does not know of the trip
 		await ask(`/api/kids/${first.id}/state/settings`, "PUT", { value: { rate: 0.9, daysOff: {} } })
 		const kept = (await json(`/api/kids/${first.id}/state`)).settings
@@ -687,6 +690,12 @@ describe("an agent", () => {
 		const half = await tool("update_kid", { interests: ["boats"], subjects: { math: "k1" } })
 		expect(half.failed).toBe(true)
 		expect((await json("/api/family")).kids[0].interests).toEqual(["trains"])
+		// a subject from another grade is said where every later session looks first
+		const ahead = await tool("update_kid", { level: "g2", subjects: { english: "g3" } })
+		expect(ahead.text).toContain("english: Kindergarten")
+		expect(JSON.parse((await tool("list_kids")).text).kids[0].subjects).toEqual({
+			english: "g3 (Grade 3)",
+		})
 		// what was there is said, as well as kept for undo
 		await tool("update_kid", { notes: "Loves birthday cake. Reads best before lunch." })
 		expect((await tool("update_kid", { notes: "Reads in 3/4 time." })).text).toContain(

@@ -108,7 +108,11 @@ export const MixProblemSchema = Schema.Struct({
 /** A week of mixed math: old and new problems out of order, so a child has to decide what each one is. */
 export const MixWeekSchema = Schema.Struct({
 	/** Minutes on the clock, in the weeks that are practice for a timed test. */
-	timed: Schema.optionalKey(Schema.Finite),
+	timed: Schema.optionalKey(
+		Schema.Finite.annotate({
+			description: "Minutes on the clock, in a few weeks only. Leave it out for no clock.",
+		}),
+	),
 	problems: Schema.Array(MixProblemSchema),
 })
 export type MixWeek = typeof MixWeekSchema.Type

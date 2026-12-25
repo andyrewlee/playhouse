@@ -447,6 +447,7 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 		}),
 		kidOf,
 		forgetOld,
+		subjectsOf,
 		editStore,
 		edits,
 		updateKid,

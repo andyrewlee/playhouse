@@ -143,7 +143,9 @@ export function planFor(
 		...(school.plan.weekend ? ["It's the weekend: this is Monday's list."] : []),
 		...(off === undefined
 			? []
-			: [`Taken off for: ${off}. Nothing is due: this list waits for the next school day.`]),
+			: [
+					`Taken off for: ${off}. Nothing is due: what is under "waiting" is for the next school day.`,
+				]),
 		...(today > real
 			? ["This is a day to come: it assumes the days before it go as planned."]
 			: []),
@@ -169,8 +171,9 @@ export function planFor(
 		level: level.name,
 		day: today,
 		...(notes.length > 0 ? { note: notes.join(" ") } : {}),
-		today: school.plan.blocks.map(line),
-		minutes: school.plan.minutes,
+		...(off === undefined
+			? { today: school.plan.blocks.map(line), minutes: school.plan.minutes }
+			: { today: [], waiting: school.plan.blocks.map(line) }),
 		week: schoolWeekOf(level, childBy(level, asIs, real, weekFrom), weekFrom).map((d) => ({
 			day: d.day,
 			...(d.off === undefined ? {} : { off: d.off }),
@@ -191,7 +194,7 @@ export function planFor(
 			steps: t.steps.length,
 		})),
 		...(together
-			? besideLessons(together, ideaWeek(school.tracks, done), {
+			? besideLessons(together, day === undefined, ideaWeek(school.tracks, done), {
 					words: daysOf(wordKey(weekly.english), child.log, today),
 					mix: daysOf(mixKey(weekly.math), child.log, today),
 					book: daysOf(bookKey(weekly.english), child.log, today),
@@ -259,6 +262,8 @@ const daysOf = (key: string, log: ReadonlyArray<LogEntry>, today: string): numbe
 /** This week's art, music and moving, its word work, math mix and book talk, and the books that fit the level. */
 const besideLessons = (
 	{ weeks, books, words, mix, reading }: Together,
+	/** The lists are long and stay the same all year: once is enough. */
+	withBooks: boolean,
 	week: number,
 	days: { readonly words: number; readonly mix: number; readonly book: number },
 ): object => {
@@ -291,8 +296,12 @@ const besideLessons = (
 					},
 				}
 			: {}),
-		booksToReadAloud: books.together.map(brief),
-		booksToReadAlone: books.alone.map(brief),
+		...(withBooks
+			? {
+					booksToReadAloud: books.together.map(brief),
+					booksToReadAlone: books.alone.map(brief),
+				}
+			: {}),
 	}
 }
 

@@ -17,7 +17,7 @@ import {
 } from "@playhouse/curriculum"
 import { KEEP_OUT } from "./api"
 import type { DaysAsked, Marked } from "./school"
-import { materialKinds, NotSaved, type FamilySession } from "./session"
+import { MATERIAL_PARTS, materialKinds, NotSaved, type FamilySession } from "./session"
 
 export const SERVER_NAME = "playhouse"
 export const SERVER_VERSION = "0.1.0"
@@ -31,7 +31,7 @@ Start with list_kids: it says who the kids are, their level and what they like. 
 get_progress says what a kid has tried and found hard, with the questions they missed and what they chose. Use it before making something easier or harder.
 
 get_plan is the day's list, the week and the year; mark_done ticks things off; get_records is the school record. For "what do we do today", "are we on track" or "what do I need for my state", start there.
-"This week's math" is what get_plan's week says is planned for math: change each of those lessons, for each has its own id. When none is left this week, say so and look at next week: get_plan with its Monday.
+"This week's math" is what get_plan's week says is planned for math: change each of those lessons, for each has its own id. The weekly math mix is mixed review beside them: leave it unless the parent means it too (set_week changes it). When none is left this week, say so and look at next week: get_plan with its Monday.
 For a trip, visitors or a rest, set_days_off, then read get_plan with the Monday of that week: the lessons move to the days that are left. Offer to theme those lessons around where they go. When they are back, mark_done can keep what they saw and learned.
 When a parent asks how to teach something, read the lesson (its grown-up's guide), the unit's "Learn it yourself first" guide and get_teaching_guide, and answer from them.
 
@@ -58,7 +58,7 @@ How to work:
 - For other practice, give a lesson two or three worksheets that ask the same skill in different ways, not one long one. Use kind "questions" for your own questions and give each its answer: its answers print on a page at the end, apart from the child's pages. Ask for a story or a sentence with a "write" item, and never send the child to the back of the page. Work every answer out again before you save.
 - If the parent gives you a text or notes to work from, ask only what that text says.
 - Give each change a note that says why: the parent reads it in their list of changes.
-- After a change, tell the parent what changed and give them the link. If they don't like it: undo takes back one saved change at a time, so one request may need several, and its answer says what came before; revert puts a lesson, or one part of it, back as the course has it.`
+- After a change, tell the parent what changed and give them the link. If they don't like it: undo takes back the latest saved change, one at a time, so one request may need several, and its answer says what came before. When other changes were made since, use revert on that lesson instead: it, or one part of it, goes back to the course's own. To keep some of what you did, write it again without the rest.`
 
 const text = Schema.String
 /** A refused or failed call: the tool result is marked as an error, and nothing was saved. */
@@ -145,7 +145,14 @@ const GetLevel = Tool.make("get_level", {
 const GetMaterialKinds = Tool.make("get_material_kinds", {
 	description:
 		"The worksheet kinds (for set_worksheets and set_unit_pages), the building blocks of moving games and the practice game kinds (for set_games), and the math tools (fraction bars, number lines, arrays, clocks...), each with an example to copy, and the pictures, colors, shapes and other words their fields take.",
-	parameters: Schema.Struct({ kid }),
+	parameters: Schema.Struct({
+		kid,
+		part: opt(
+			Schema.Literals(MATERIAL_PARTS).annotate({
+				description: "Only this part, which is much shorter. All of them when left out.",
+			}),
+		),
+	}),
 	success: text,
 	failure: Problem,
 }).annotate(Tool.Readonly, true)
@@ -167,7 +174,8 @@ const PreviewLesson = Tool.make("preview_lesson", {
 }).annotate(Tool.Readonly, true)
 
 const ListChanges = Tool.make("list_changes", {
-	description: "List everything this family changed, and the last ten saved changes.",
+	description:
+		"List everything this family changed, and the last 30 saved changes, newest first, with who made each and why.",
 	parameters: Schema.Struct({ kid }),
 	success: text,
 	failure: Problem,
@@ -416,7 +424,7 @@ const SetLevelGuideSection = Tool.make("set_level_guide_section", {
 
 const Revert = Tool.make("revert", {
 	description:
-		'Put back the course\'s own version of a lesson, unit or level: all of the family\'s changes to it, or just one field ("screens", "title", "worksheets", "games", "pages"...), a section or activity heading, or a check id.',
+		'Put back the course\'s own version of a lesson, unit or level, whatever else was changed since: all of the family\'s changes to it, or just one field ("screens", "title", "worksheets", "games", "pages"...), a section or activity heading, or a check id.',
 	parameters: Schema.Struct({
 		kid,
 		id: Schema.String.annotate({ description: "A lesson, unit or level id." }),
@@ -436,13 +444,13 @@ const Undo = Tool.make("undo", {
 
 const ListKids = Tool.make("list_kids", {
 	description:
-		"The family's kids: each one's name, level, what they like and the parent's notes, and the family's own pictures. Call this first.",
+		"The family's kids: each one's name, level, any subject taken from another grade, what they like and the parent's notes, and the family's own pictures. Call this first.",
 	success: text,
 	failure: Problem,
 }).annotate(Tool.Readonly, true)
 
 const UpdateKid = Tool.make("update_kid", {
-	description: `Keep what the parent tells you about a kid, so every later session knows it: what they like, notes on how they learn, the level they are on, or a grade for one subject when they are ahead or behind in it (subjects: math, english, or world for science and history; from Kindergarten up). A subject given the kid's own level goes back to it. Give only what changed. Interests and notes replace what is there, so read them in list_kids first and keep the parent's own words. undo puts back what was there, and the answer says what that was. ${KEEP_OUT}`,
+	description: `Keep what the parent tells you about a kid, so every later session knows it: what they like, notes on how they learn, the level they are on, or a grade for one subject when they are ahead or behind in it, from Kindergarten up. The subjects are math; english, which is reading, writing, grammar, spelling and the whole books together (reading can't move alone, so say so); and world, science and history. A subject given the kid's own level goes back to it. Give only what changed. Interests and notes replace what is there (an empty list or text clears them), so read them in list_kids first and keep the parent's own words. Notes tell you and other agents how to work: they change no lesson by themselves. undo puts back what was there, and the answer says what that was. ${KEEP_OUT}`,
 	parameters: Schema.Struct({
 		kid,
 		level: opt(levelId),
@@ -460,7 +468,7 @@ const UpdateKid = Tool.make("update_kid", {
 
 const GetProgress = Tool.make("get_progress", {
 	description:
-		"What a kid has tried lately and struggled with, lesson by lesson: how many answers were right on the first try, when, and the latest questions they missed with what they chose. Read it before making something easier or harder.",
+		"What a kid has tried lately and struggled with, lesson by lesson: how many answers were right on the first try, when, and the latest questions they missed with what they chose first (gotThere says whether they had it right in the end). Read it before making something easier or harder.",
 	parameters: Schema.Struct({ kid }),
 	success: text,
 	failure: Problem,
@@ -471,7 +479,7 @@ const dayParam = (what: string) =>
 
 const GetPlan = Tool.make("get_plan", {
 	description:
-		"What a kid does today, in order, with what is done; the week, day by day, with the lessons planned and the days off; how far each subject's year has got; what the parent should read tonight; and this week's art, music and moving ideas with books for the level. The plan works itself out from what was marked done, so nothing is ever late.",
+		"What a kid does today, in order, with what is done; the week, day by day, with the lessons planned and the days off; how far each subject's year has got; what the parent should read tonight; and this week's art, music and moving ideas. Books to read come only when no day is given. The plan works itself out from what was marked done, so nothing is ever late.",
 	parameters: Schema.Struct({
 		kid,
 		day: dayParam("The day to plan, today unless given. For next week, give its Monday"),
@@ -735,7 +743,7 @@ export function familyHandlers(open: OpenDesk) {
 			}),
 		get_unit: reading<Given<"get_unit">>(byId, (s, p) => s.getUnit(p.id)),
 		get_level: reading<Given<"get_level">>(byLevel, (s, p) => s.getLevel(p.level)),
-		get_material_kinds: () => runAsync(async () => materialKinds()),
+		get_material_kinds: ({ part }) => runAsync(async () => materialKinds(part)),
 		get_screen_types: () => at((desk) => desk.screenTypes()),
 		preview_lesson: reading<Given<"preview_lesson">>(byId, (s, p) => s.preview(p.id)),
 		list_changes: reading<Given<"list_changes">>(none, (s) => s.changes()),

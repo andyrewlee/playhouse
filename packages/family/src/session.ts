@@ -210,14 +210,15 @@ function decodeAll<T>(
 	return out
 }
 
+export const MATERIAL_PARTS = ["worksheets", "games", "mathTools"] as const
 /** The worksheet kinds and game kinds a family can add, each with an example, and the words their fields take. */
-export function materialKinds(): object {
+export function materialKinds(only?: (typeof MATERIAL_PARTS)[number]): object {
 	const literals = (s: { literals: readonly string[] }) => s.literals
+	const wanted = (part: typeof only) => only === undefined || only === part
 	return {
-		worksheets: PRINTABLE_KINDS,
-		movingGame: PLAY_BLOCKS,
-		games: GAME_KINDS,
-		mathTools: MODEL_TOOLS,
+		...(wanted("worksheets") ? { worksheets: PRINTABLE_KINDS } : {}),
+		...(wanted("games") ? { movingGame: PLAY_BLOCKS, games: GAME_KINDS } : {}),
+		...(wanted("mathTools") ? { mathTools: MODEL_TOOLS } : {}),
 		fields: {
 			picture: PICTURE_NAMES,
 			color: literals(ColorSchema),
@@ -544,7 +545,7 @@ export class FamilySession {
 				updatedAt: e.updatedAt,
 			})),
 			recent: this.options.store
-				.recent(10)
+				.recent(30)
 				.map((h) => ({ at: h.at, summary: h.summary, by: h.by ?? "the parent" })),
 		}
 	}
@@ -738,6 +739,7 @@ export class FamilySession {
 		return [
 			out,
 			"The parent can print them from the page in the app.",
+			...guideStillSays(base, this.edits().lessons[base.id], coursePages),
 			...(decoded.length > 0 ? [mustTeach(base), WORK_IT_OUT] : []),
 		].join("\n")
 	}
@@ -1202,6 +1204,27 @@ function unanswerable(s: Screen): string[] {
 	return wrongs.some((each) => rights.has(each))
 		? ["a wrong choice is the same as the right one"]
 		: []
+}
+
+/** Sections of the guide that go with the course's page, once it no longer prints: many give its problems and answers. */
+function guideStillSays(
+	base: CourseLesson,
+	edit: LessonEdit | undefined,
+	coursePages: PagesEdit["coursePages"],
+): string[] {
+	if (coursePages !== "replace") return []
+	const sections = base.teacherEdition
+		.filter(
+			({ heading, markdown }) =>
+				!hasKey(edit?.sections, heading) &&
+				/printed page|practice page|worksheet|answer key/iu.test(markdown),
+		)
+		.map(({ heading }) => `"${heading}"`)
+	return sections.length === 0
+		? []
+		: [
+				`The guide still speaks of the course's own page in ${listed(sections)}, often with its problems and answers: change that with set_lesson_section.`,
+			]
 }
 
 const WORK_IT_OUT =

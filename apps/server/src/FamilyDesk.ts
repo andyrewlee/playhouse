@@ -2,6 +2,7 @@ import {
 	applyFamily,
 	applyFamilyToTogether,
 	SUBJECT_LEVELS,
+	SUBJECTS_APART,
 	subjectLevelsOf,
 } from "@playhouse/curriculum"
 import { LEVEL_NAMES, LEVELS } from "@playhouse/family/api"
@@ -110,6 +111,8 @@ export const openDesk = (parts: DeskParts, caller: Caller): FamilyDesk => {
 			const forMath = math === kid.level ? own : await ofLevel(math)
 			const together = own && {
 				...own,
+				// a child who reads ahead is given books to match
+				books: forEnglish?.books ?? own.books,
 				words: forEnglish?.words,
 				reading: forEnglish?.reading,
 				mix: forMath?.mix,
@@ -144,7 +147,20 @@ export const openDesk = (parts: DeskParts, caller: Caller): FamilyDesk => {
 		kids: (): object => {
 			const family: Family = store.family()
 			return {
-				kids: family.kids.map((kid) => ({ ...kid, levelName: LEVEL_NAMES[kid.level] })),
+				kids: family.kids.map((kid) => {
+					const apart = Object.entries(subjectLevelsOf(kid.level, store.subjectsOf(kid.id)))
+					return {
+						...kid,
+						levelName: LEVEL_NAMES[kid.level],
+						...(apart.length > 0
+							? {
+									subjects: Object.fromEntries(
+										apart.map(([subject, at]) => [subject, `${at} (${LEVEL_NAMES[at]})`]),
+									),
+								}
+							: {}),
+					}
+				}),
 				pictures: family.pictures.map(({ name, label }) => ({
 					use: `${PICTURE_PREFIX}${name}`,
 					shows: label,
@@ -173,9 +189,7 @@ export const openDesk = (parts: DeskParts, caller: Caller): FamilyDesk => {
 					if (!SUBJECT_LEVELS.includes(asked))
 						throw new NotSaved("A subject's grade is Kindergarten or higher.")
 			}
-			const settings = store.state(kid.id)["settings"] as
-				| { setup?: { subjects?: object } }
-				| undefined
+			const had = subjectLevelsOf(kid.level, store.subjectsOf(kid.id))
 			store.updateKid(
 				kid.id,
 				{
@@ -184,7 +198,7 @@ export const openDesk = (parts: DeskParts, caller: Caller): FamilyDesk => {
 					...(change.notes === undefined ? {} : { notes: change.notes }),
 					...(change.subjects
 						? {
-								subjects: { ...subjectLevelsOf(level, { ...settings?.setup?.subjects, ...given }) },
+								subjects: { ...subjectLevelsOf(level, { ...had, ...given }) },
 							}
 						: {}),
 				},
@@ -196,6 +210,14 @@ export const openDesk = (parts: DeskParts, caller: Caller): FamilyDesk => {
 					kid.interests.length > 0 &&
 					`interests: ${kid.interests.join(", ")}`,
 				change.notes !== undefined && kid.notes !== "" && `notes: ${kid.notes}`,
+				...SUBJECTS_APART.map((subject) => {
+					const before = had[subject] ?? kid.level
+					return (
+						given[subject] !== undefined &&
+						given[subject] !== before &&
+						`${subject}: ${LEVEL_NAMES[before]}`
+					)
+				}),
 			].filter((each) => each !== false)
 			if (was.length > 0)
 				return `Saved for ${kid.name}. undo puts back what was there before:\n- ${was.join("\n- ")}`
