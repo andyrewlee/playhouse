@@ -134,7 +134,72 @@ def parent_box(c, text, top_y):
     return top_y - bh - 6
 
 
+SKILL_WORDS = {   # what the footer calls each skill: a parent never reads an id
+    "abc-letter-names-upper": "Names capital letters",
+    "atl-imaginative-play": "Plays pretend",
+    "cc-cardinality": "Last number said is how many",
+    "cc-compare-groups": "Tells which group has more",
+    "cc-count-out": "Counts out a number of things",
+    "cc-how-many": "Counts to say how many",
+    "cc-numeral-recognize": "Reads numbers",
+    "cc-one-more": "Knows one more",
+    "cc-one-to-one": "Counts each thing once",
+    "cc-rote-count": "Counts out loud in order",
+    "cc-subitize": "Sees how many without counting",
+    "cs-debug-steps": "Finds the step that is wrong",
+    "cs-next-word": "Guesses the next word",
+    "cs-steps-in-order": "Puts steps in order",
+    "cs-teach-robot": "Sorts by a rule they can say",
+    "geo-compose-shapes": "Makes pictures from shapes",
+    "geo-position-words": "Says where things are",
+    "geo-shape-attributes": "Tells what makes a shape",
+    "geo-shapes-2d-name": "Names shapes",
+    "geo-shapes-in-world": "Finds shapes around them",
+    "geo-spatial-puzzles": "Fits pieces together",
+    "lv-categories": "Sorts things that go together",
+    "lv-prepositions": "Uses in, on and under",
+    "lv-real-life-words": "Uses new words in real life",
+    "lv-vocabulary-growth": "Learns new words",
+    "md-attributes-describe": "Says big, little, heavy, light",
+    "md-compare-direct": "Compares two things side by side",
+    "md-data-represent": "Shows which kind has more",
+    "md-order-objects": "Puts sizes in order",
+    "md-sort-classify": "Sorts things into groups",
+    "oa-add-subtract-meaning": "Adds one, takes one away",
+    "oa-fair-share": "Shares fairly",
+    "pa-rhyme-produce": "Finishes a rhyme",
+    "pa-rhyme-recognize": "Hears words that rhyme",
+    "pa-syllable-count": "Claps the parts of a word",
+    "pa-word-awareness": "Hears each word in a sentence",
+    "pat-create": "Makes their own pattern",
+    "pat-extend": "Says what comes next",
+    "pat-recognize-copy": "Copies a pattern",
+    "ph-emergent-reading": "Pretends to read",
+    "ph-letter-sound-concept": "Knows letters stand for sounds",
+    "pmp-fine-motor": "Uses fingers and hands well",
+    "print-book-handling": "Holds a book the right way",
+    "print-directionality": "Follows print left to right",
+    "print-meaning": "Knows print says something",
+    "print-own-name": "Finds their own name",
+    "rc-ask-answer-details": "Answers about a story",
+    "rc-engage-read-aloud": "Joins in when you read",
+    "rc-retell": "Tells a story back",
+    "rc-story-elements": "Tells who is in a story",
+    "rc-unknown-words": "Asks about new words",
+    "sl-add-visuals": "Draws to add to their words",
+    "sl-listen-comprehend": "Listens and understands",
+    "sl-storytelling": "Tells a story",
+    "wr-dictate": "Tells you words to write",
+    "wr-grip-posture": "Holds a crayon well",
+    "wr-informative": "Draws and tells about a topic",
+    "wr-marks-with-meaning": "Makes marks that mean something",
+    "wr-own-name": "Writes their name their way",
+}
+
+
 def foot_label(lesson_id):
+    if lesson_id.startswith("manipulatives/"):
+        return "Pre-K 3 · " + lesson_id.split("/")[1].replace("-", " ").capitalize()
     return f"Pre-K 3 · {lesson_id}"
 
 
@@ -151,6 +216,7 @@ def footer(c, lesson_id, text=None, skill_ids=None):
     if skill_ids:
         x = tally_x(lesson_id)
         for sid in skill_ids[:2]:
+            sid = SKILL_WORDS.get(sid, sid)
             c.drawString(x, FOOT_Y, sid)
             x += pdfmetrics.stringWidth(sid, "K1", 8) + 6
             for lab in ("on their own", "a little help", "not yet"):
@@ -191,6 +257,33 @@ def cut_box(c, x, y, w, h, radius=10):
     c.setStrokeColor(SOFT); c.setLineWidth(1); c.setDash(6, 4)
     c.roundRect(x, y, w, h, radius)
     c.setDash(); c.setStrokeColor(INK)
+
+
+def draw_box(c, bx, by, bw, bh, open_top=False):
+    d = bw * 0.28
+    brown, light, dark = HexColor("#c8924f"), HexColor("#e0b77f"), HexColor("#8f6230")
+    c.setStrokeColor(INK); c.setLineWidth(2.5)
+    # side face
+    p = c.beginPath(); p.moveTo(bx + bw, by); p.lineTo(bx + bw + d, by + d * 0.6)
+    p.lineTo(bx + bw + d, by + bh + d * 0.6); p.lineTo(bx + bw, by + bh); p.close()
+    c.setFillColor(dark); c.drawPath(p, stroke=1, fill=1)
+    # top face
+    p = c.beginPath(); p.moveTo(bx, by + bh); p.lineTo(bx + d, by + bh + d * 0.6)
+    p.lineTo(bx + bw + d, by + bh + d * 0.6); p.lineTo(bx + bw, by + bh); p.close()
+    c.setFillColor(HexColor("#5a3a1a") if open_top else light); c.drawPath(p, stroke=1, fill=1)
+    # front face
+    c.setFillColor(brown); c.rect(bx, by, bw, bh, stroke=1, fill=1)
+    c.setLineWidth(1)
+
+
+def draw_box_front_only(c, bx, by, bw, bh):
+    d = bw * 0.28
+    c.setStrokeColor(INK); c.setLineWidth(2.5)
+    p = c.beginPath(); p.moveTo(bx + bw, by); p.lineTo(bx + bw + d, by + d * 0.6)
+    p.lineTo(bx + bw + d, by + bh + d * 0.6); p.lineTo(bx + bw, by + bh); p.close()
+    c.setFillColor(HexColor("#8f6230")); c.drawPath(p, stroke=1, fill=1)
+    c.setFillColor(HexColor("#c8924f")); c.rect(bx, by, bw, bh, stroke=1, fill=1)
+    c.setLineWidth(1)
 
 
 def scissors_note(c, y=None):

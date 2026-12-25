@@ -28,11 +28,12 @@ Green dots mean "start here" on tracing lines. Blue dots mark the second stroke 
 
 ## The tally footer
 
-Each page's `skill_ids` (1 or 2 skill ids from the lesson's `skills`) print in the footer, each with three small boxes: **on their own**, **a little help**, **not yet**. Tick one box each time they do the page or the activity. These ticks feed the review schedule and the secure rule in each lesson's "Check for understanding" (4 of their last 5 tries on their own, across at least 3 days spanning a week or more, in at least 2 formats). Unit 1 is exposure only: you can tick, but nothing is scored.
+Each page's `skill_ids` (1 or 2 skill ids from the lesson's `skills`) print in the footer in plain words (`SKILL_WORDS` in `src/k1print.py`), each with three small boxes: **on their own**, **a little help**, **not yet**. Tick one box each time they do the page or the activity. These ticks feed the review schedule and the secure rule in each lesson's "Check for understanding" (4 of their last 5 tries on their own, across at least 3 days spanning a week or more, in at least 2 formats). Unit 1 is exposure only: you can tick, but nothing is scored.
 
 ## How to print
 
-- Paper: US Letter. Print at **100% / Actual size** (turn off "Fit to page"), so tracing lines and cards come out the right size.
+- Paper: US Letter, or A4 at the same size: the pages keep about 0.4 in clear at each edge. Print at **100% / Actual size** (turn off "Fit to page"), so tracing lines and cards come out the right size.
+- Print anything you cut on **one side of the paper**, or you cut up the page on its back too.
 - Color is best (pictures and color-sort pages), but black and white works for everything except the color pages.
 - **Cardstock** for anything with dashed cut lines (cards, tiles, puzzle pieces, sorting pieces). They last longer and are easier for small hands.
 - Game boards print sideways (landscape). Your printer should rotate them on its own.

@@ -16,9 +16,9 @@ from reportlab.lib.units import inch
 from reportlab.lib.colors import HexColor, Color, white
 from reportlab.pdfbase import pdfmetrics
 
-from k1print import (new_pdf, page_header, footer, picture, cut_box, scissors_note, dashed_line,
+from k1print import (draw_box, draw_box_front_only, new_pdf, page_header, footer, picture, cut_box, scissors_note, dashed_line,
                      start_dot, big_char, dots, shape, grid_cells, COLORS, PICTURES, emoji_png,
-                     page_size, MARGIN, INK, SOFT, LIGHT)
+                     page_size, FOOT_Y, MARGIN, INK, SOFT, LIGHT)
 
 OUT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "manipulatives"))
 BOTTOM = 42          # lowest y any card may reach (footer text tops out at 38)
@@ -199,6 +199,9 @@ class Page:
         self.title, self.note, self.draw, self.cut, self.land = title, note, draw, cut, land
 
 
+TWO_SIDED = {"letter-cards", "numeral-cards"}   # decks with a page of backs
+
+
 def write(mid, pages, name=None, outdir=None):
     path = os.path.join(outdir or OUT, (name or mid) + ".pdf")
     c = new_pdf(path, title=f"Pre-K 3 manipulative: {mid}")
@@ -214,6 +217,10 @@ def write(mid, pages, name=None, outdir=None):
         note = "\n".join(simpleSplit(p.note, "K1", 10.5, w - 2 * MARGIN - 80)) if p.note else None
         top = page_header(c, p.title, f"manipulatives/{mid}", parent_note=note)
         footer(c, f"manipulatives/{mid}", f"page {i + 1} of {n}")
+        # a sheet printed on the back of another one is cut to pieces with it, so say how to print
+        c.setFont("K1", 8); c.setFillColor(SOFT)
+        c.drawCentredString(w / 2, FOOT_Y, "Print at full size (100%)" + ("" if mid in TWO_SIDED else ", on one side of the paper"))
+        c.setFillColor(INK)
         if p.cut:
             scissors_note(c)
         p.draw(c, top)
@@ -874,8 +881,8 @@ def build_story_props():
         w, _ = c._pagesize
         avail = top - BOTTOM
         # three goats in a row, growing, then the troll
-        specs = [("goat", 1.2, "LITTLE BILLY GOAT"), ("goat", 1.9, "MIDDLE BILLY GOAT"),
-                 ("goat", 2.6, "BIG BILLY GOAT")]
+        specs = [("goat", 1.2, "LITTLE BILLY GOAT"), ("goat", 1.7, "MIDDLE BILLY GOAT"),
+                 ("goat", 2.3, "BIG BILLY GOAT")]
         xs = MARGIN
         row_h = 3.9 * inch
         y = top - row_h
@@ -1041,6 +1048,9 @@ def build_counters():
                  "Print on cardstock and cut on the dashed grid. Keep them in a zip bag.", draw)]
 
 
+JOIN_TOP = 6.55 * inch   # two pages taped side by side start at the same height, whatever their notes
+
+
 def counting_circles(c, top, n, start=True, finish=True, trim_right=False, lineup_left=False):
     w, _ = c._pagesize
     d, gap = 1.6 * inch, 0.32 * inch
@@ -1095,10 +1105,10 @@ def build_counting_mats():
         five_frame_mat(c, top)
 
     def ten_a(c, top):
-        counting_circles(c, top, 5, start=True, trim_right=True)
+        counting_circles(c, JOIN_TOP, 5, start=True, trim_right=True)
 
     def ten_b(c, top):
-        counting_circles(c, top, 5, start=False, lineup_left=True)
+        counting_circles(c, JOIN_TOP, 5, start=False, lineup_left=True)
 
     def plate(c, top):
         w, _ = c._pagesize
@@ -1207,6 +1217,7 @@ def build_number_road():
         road_board(c, top)
 
     def big_a(c, top):
+        top = JOIN_TOP
         w, _ = c._pagesize
         s = 1.66 * inch
         flag = 1.4 * inch
@@ -1220,6 +1231,7 @@ def build_number_road():
         label(c, "TRIM", x_end - 16, BOTTOM + 6, 9, SOFT, "K1")
 
     def big_b(c, top):
+        top = JOIN_TOP
         w, _ = c._pagesize
         s = 1.66 * inch
         flag = 1.4 * inch
@@ -1671,33 +1683,6 @@ def build_long_short_strips():
         Page("Long and Short Pencils", "Compare two pencils with the ends lined up. Then find a real crayon or "
              "spoon that is longer or shorter than a paper pencil.", strips("pencil")),
     ]
-
-
-def draw_box(c, bx, by, bw, bh, open_top=False):
-    d = bw * 0.28
-    brown, light, dark = HexColor("#c8924f"), HexColor("#e0b77f"), HexColor("#8f6230")
-    c.setStrokeColor(INK); c.setLineWidth(2.5)
-    # side face
-    p = c.beginPath(); p.moveTo(bx + bw, by); p.lineTo(bx + bw + d, by + d * 0.6)
-    p.lineTo(bx + bw + d, by + bh + d * 0.6); p.lineTo(bx + bw, by + bh); p.close()
-    c.setFillColor(dark); c.drawPath(p, stroke=1, fill=1)
-    # top face
-    p = c.beginPath(); p.moveTo(bx, by + bh); p.lineTo(bx + d, by + bh + d * 0.6)
-    p.lineTo(bx + bw + d, by + bh + d * 0.6); p.lineTo(bx + bw, by + bh); p.close()
-    c.setFillColor(HexColor("#5a3a1a") if open_top else light); c.drawPath(p, stroke=1, fill=1)
-    # front face
-    c.setFillColor(brown); c.rect(bx, by, bw, bh, stroke=1, fill=1)
-    c.setLineWidth(1)
-
-
-def draw_box_front_only(c, bx, by, bw, bh):
-    d = bw * 0.28
-    c.setStrokeColor(INK); c.setLineWidth(2.5)
-    p = c.beginPath(); p.moveTo(bx + bw, by); p.lineTo(bx + bw + d, by + d * 0.6)
-    p.lineTo(bx + bw + d, by + bh + d * 0.6); p.lineTo(bx + bw, by + bh); p.close()
-    c.setFillColor(HexColor("#8f6230")); c.drawPath(p, stroke=1, fill=1)
-    c.setFillColor(HexColor("#c8924f")); c.rect(bx, by, bw, bh, stroke=1, fill=1)
-    c.setLineWidth(1)
 
 
 def build_position_cards():

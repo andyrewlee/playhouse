@@ -14,7 +14,7 @@ import argparse, glob, json, math, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from k1print import (new_pdf, footer, tally_x, picture, cut_box, dashed_line, start_dot,  # noqa: E402
+from k1print import (SKILL_WORDS, draw_box, draw_box_front_only, new_pdf, footer, tally_x, picture, cut_box, dashed_line, start_dot,  # noqa: E402
                      big_char, dots, shape, grid_cells, emoji_png, page_size,
                      PICTURES, COLORS, INK, SOFT, LIGHT, MARGIN)
 from reportlab.lib.colors import HexColor, white  # noqa: E402
@@ -404,7 +404,7 @@ def my_header(c, title, lesson_id, note=None, child=None):
 
 def tally_width(sid):
     labs = ("on their own", "a little help", "not yet")
-    return pdfmetrics.stringWidth(sid, "K1", 8) + 6 + sum(13 + pdfmetrics.stringWidth(l, "K1", 8) for l in labs) + 10
+    return pdfmetrics.stringWidth(SKILL_WORDS.get(sid, sid), "K1", 8) + 6 + sum(13 + pdfmetrics.stringWidth(l, "K1", 8) for l in labs) + 10
 
 
 def page_footer(c, lesson_id, text=None, skill_ids=None):
@@ -421,8 +421,9 @@ def page_footer(c, lesson_id, text=None, skill_ids=None):
     y = FOOT_ROW + FOOT_LINE
     x = tally_x(lesson_id)
     c.setFont("K1", 8); c.setFillColor(SOFT); c.setStrokeColor(SOFT)
-    c.drawString(x, y, sids[0])
-    x += pdfmetrics.stringWidth(sids[0], "K1", 8) + 6
+    first = SKILL_WORDS.get(sids[0], sids[0])
+    c.drawString(x, y, first)
+    x += pdfmetrics.stringWidth(first, "K1", 8) + 6
     for lab in ("on their own", "a little help", "not yet"):
         c.rect(x, y - 1, 7, 7)
         c.drawString(x + 9, y, lab)
@@ -1002,10 +1003,35 @@ def draw_zones(c, zones, pic, x, y, w, h, ctx):
         c.setFillColor(INK)
 
 
+def draw_box_scene(c, mover, pos, x, y, w, h, ctx):
+    """In, on or under one box, as on the position cards: the box stands open, shut, or up on two legs."""
+    bw, bh, size = h * 0.6, h * 0.38, h * 0.5
+    bx, by, mid = x + (w - bw * 1.28) / 2, y + 4, x + w / 2
+    if pos == "center":
+        draw_box(c, bx, by, bw, bh, open_top=True)
+        draw_pic(c, mover, mid - size / 2, by + bh - size * 0.3, size, ctx)
+        draw_box_front_only(c, bx, by, bw, bh)
+    elif pos == "top":
+        draw_box(c, bx, by, bw, bh)
+        draw_pic(c, mover, mid - size / 2, by + bh + bw * 0.08, size, ctx)
+    else:
+        size *= 0.85
+        leg = size * 1.05
+        c.setFillColor(HexColor("#9ca3af")); c.setStrokeColor(INK); c.setLineWidth(2)
+        for lx in (bx, bx + bw * 0.86):
+            c.rect(lx, by, bw * 0.14, leg, stroke=1, fill=1)
+        c.setLineWidth(1)
+        draw_pic(c, mover, bx + bw / 2 - size / 2, by, size, ctx)
+        draw_box(c, bx, by + leg, bw, bh * 0.8)
+
+
 def draw_places(c, anchor, mover, places, x, y, w, h, ctx):
     """Position words: the anchor picture with the mover next to / on top / behind / in front / under it."""
     places = [str(p).strip().lower() for p in places][:3]
     pos_of = [ZONE_POS.get(p, "right") for p in places]
+    if str(anchor).lower() == "box" and len(pos_of) == 1 and pos_of[0] in ("center", "top", "bottom"):
+        draw_box_scene(c, mover, pos_of[0], x, y, w, h, ctx)
+        return
     A = min(w * 0.5, h * 0.55)
     M = A * 0.42
     ax = x + (w - A - (M + 8 if "right" in pos_of else 0)) / 2
@@ -2333,7 +2359,7 @@ def cut_strip(c, cuts, ctx):
         else:
             draw_side(c, d, (bx + 6, y0 + 6, s - 12, s - 12), ctx)
     c.setFont("K1", PARENT_MIN); c.setFillColor(SOFT)
-    c.drawString(MARGIN, y0 + s + 5, "\u2702 Cut out these pieces")
+    c.drawString(MARGIN, y0 + s + 5, "\u2702 Cut out these pieces (print this page on one side)")
     c.setFillColor(INK)
     area.extra = s + 24
     return s + 24
@@ -2568,7 +2594,7 @@ def lay_cutout(c, items, top, ctx, page):
     x, y, w, h = area(c, top)
     pw, _ = page_size(c)
     c.setFont("K1", 9); c.setFillColor(SOFT)
-    c.drawCentredString(pw / 2, foot_top() - 4, "\u2702 Grown-up cuts on the dashed lines. Cardstock works best.")
+    c.drawCentredString(pw / 2, foot_top() - 4, "\u2702 Print on one side. Grown-up cuts on the dashed lines. Cardstock works best.")
     c.setFillColor(INK)
     n = len(items)
     cols = page.get("columns") or page.get("cols")
@@ -3051,6 +3077,9 @@ def page_skills(page, meta, ctx, pi):
         odd = [x for x in v if x not in lesson_sk]
         if odd:
             ctx.notes.append(f"page {pi}: skill_ids not in the lesson's skills: {', '.join(odd)}")
+    plain = [x for x in v if x not in SKILL_WORDS]
+    if plain:
+        ctx.notes.append(f"page {pi}: no plain words in SKILL_WORDS (k1print.py) for {', '.join(plain)}")
     if len(v) > 2:
         ctx.notes.append(f"page {pi}: {len(v)} skill_ids, the footer tally shows the first 2")
     return v[:2]
