@@ -103,14 +103,14 @@
       {
         "type": "choose",
         "say": "Which question about a crash could you test at your table?",
-        "options": [{ "text": "Which ball is the best one?" }, { "text": "Why do crashes happen?" }, { "text": "Does the ball bounce higher if I drop it from higher?" }],
+        "options": [{ "text": "Which ball is the best one in the whole world?" }, { "text": "Why do crashes have to happen to people?" }, { "text": "Does the ball bounce higher if I drop it from higher?" }],
         "answer": 2,
         "hints": ["Which one has something you can change and something you can measure?", "You could change the drop height. What would you watch?"]
       },
       {
         "type": "choose",
         "say": "Why do engineers build the front of a car to fold up?",
-        "options": [{ "text": "Folding metal takes energy, so less reaches the people" }, { "text": "It costs less to fix" }, { "text": "It makes the car go faster" }],
+        "options": [{ "text": "Folding metal takes energy, so less reaches the people" }, { "text": "Folded metal costs less to fix than flat metal" }, { "text": "A front that folds lets the car go faster" }],
         "answer": 0,
         "hints": ["The car's energy has to go somewhere. Where do you not want it to go?", "Think of the clay in the row of coins. What happened to the coin behind it?"]
       },

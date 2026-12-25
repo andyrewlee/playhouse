@@ -91,7 +91,7 @@
       {
         "type": "choose",
         "say": "Grandpa grows legumes, such as peas, green beans and peanuts. What are legumes?",
-        "options": [{"text": "tall fruit trees"}, {"text": "plants with seeds in pods, like peas and beans"}, {"text": "leafy plants, like lettuce"}],
+        "options": [{"text": "trees with sweet fruit, like apples and plums"}, {"text": "plants with seeds in pods, like peas and beans"}, {"text": "leafy plants, like lettuce and spinach"}],
         "answer": 1,
         "hints": ["The words such as bring examples. What are the examples?", "Peas, green beans and peanuts all grow inside a pod. Which choice fits all three?"],
         "praise": "Right. The examples showed you what legumes have in common."

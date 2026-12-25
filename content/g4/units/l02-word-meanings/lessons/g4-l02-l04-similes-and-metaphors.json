@@ -117,7 +117,7 @@
       {
         "type": "choose",
         "say": "Which sentence has a simile?",
-        "options": [{"text": "I like my bike a lot."}, {"text": "Dad's snoring was as loud as a lawn mower."}, {"text": "The bus was late again."}],
+        "options": [{"text": "I like my bike a lot and ride it daily."}, {"text": "Dad's snoring was as loud as a lawn mower."}, {"text": "The bus was late again on Monday."}],
         "answer": 1,
         "hints": ["A simile compares two different things. Which sentence compares two things?", "In I like my bike, like means enjoy. Which sentence puts two different things side by side with like or as?"],
         "praise": "Yes. Dad's snoring is compared to a lawn mower."

@@ -94,7 +94,7 @@
       {
         "type": "choose",
         "say": "You open a flashlight's switch, and the bulb goes dark. Why?",
-        "options": [{ "text": "The battery is empty" }, { "text": "The bulb is broken" }, { "text": "The loop is broken, so no current flows" }],
+        "options": [{ "text": "The battery ran out at that moment" }, { "text": "The bulb broke at that moment" }, { "text": "The loop is broken, so no current flows" }],
         "answer": 2,
         "hints": ["Would it light again if you closed the switch?", "Current needs a complete path all the way around."]
       },

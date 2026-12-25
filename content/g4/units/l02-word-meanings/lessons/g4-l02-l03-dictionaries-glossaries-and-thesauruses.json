@@ -124,7 +124,7 @@
       {
         "type": "choose",
         "say": "A bat makes high sounds and listens for the echoes that bounce back from a moth. This is called echolocation. What is echolocation?",
-        "options": [{"text": "finding things by listening to echoes of your own sounds"}, {"text": "seeing in the dark with big eyes"}, {"text": "smelling food from far away"}],
+        "options": [{"text": "finding things by listening to echoes of your own sounds"}, {"text": "seeing well in the dark with very big eyes"}, {"text": "smelling food that is still a long way away"}],
         "answer": 0,
         "hints": ["What does the bat send out, and what comes back?", "The word has echo in it. Which choice is about echoes?"],
         "praise": "Right. Echo plus location: finding where things are with echoes."

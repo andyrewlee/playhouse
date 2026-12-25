@@ -119,7 +119,7 @@
       {
         "type": "choose",
         "say": "Don't count your chickens before they hatch. When would someone say this?",
-        "options": [{"text": "when a friend plans how to spend lemonade money before the stand has even opened"}, {"text": "when someone is buying eggs at the store"}, {"text": "when a farmer is feeding the hens"}],
+        "options": [{"text": "when a friend plans how to spend lemonade money before the stand has even opened"}, {"text": "when someone is buying a dozen eggs at the store and one is cracked"}, {"text": "when a farmer is feeding the hens early in the morning"}],
         "answer": 0,
         "hints": ["The proverb isn't really about chickens. It's about counting on something before it happens.", "Which friend is counting on something that hasn't happened yet?"],
         "praise": "Right. Don't count on something until it really happens."
