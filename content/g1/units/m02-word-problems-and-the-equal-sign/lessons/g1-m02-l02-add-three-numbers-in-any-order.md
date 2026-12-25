@@ -36,6 +36,8 @@ About 5 minutes.
 
 **Your child:** Many shout "17!" before you finish, because they saw 6 and 4. Ask "How did you beat me?" If they also go left to right and get stuck at 13 + 4, say "Hmm, that was hard for both of us. Let's find a faster way."
 
+**Tip:** Your child met this in "Turn it around and group it". If they name the pair at once, skip Step 2 and spend the time on "If your child is ready for more".
+
 ### Step 2. Snap: find the tower that makes ten (5 min)
 
 **Do:** Bring out the 6, 7 and 4 towers. Your child tries snapping two of them together and stands the new tower next to the measuring tower.

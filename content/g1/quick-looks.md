@@ -13,6 +13,7 @@ Each look is a few lists, about a minute each. Do the reading one day and the nu
 - **Wait 3 seconds, then move on.** In a list, say "Try the next one." In a story, tell them the word and count it as missed.
 - **Count what was right in the minute.** A slip they fix themselves is right. So is a sound said the way your family says it.
 - **Finished before the minute is up?** Every one right means "On the way."
+- **Your child stutters, or is new to English?** The minute would measure the talking. Put the timer away, and let them point or write in the number lists. Go by how many are right and whether they start from 1 each time.
 - **Low on one line?** Do that line again on another day and keep the better score. Everyone has a bad Tuesday.
 - **Stop if they're upset.** This is for you, not for them. Don't tell them a score.
 

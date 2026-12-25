@@ -139,7 +139,7 @@ You play a robot that learns only from the cards it sees. Show it four true card
 
 **You need:** 16 index cards, a marker, the True and False sheets
 
-Write 8 true and 8 false equations on the cards, mixing shapes, such as 6 = 3 + 3, 9 - 2 = 6, 8 = 10 - 2, 2 + 6 = 8 + 1 and 5 + 5 = 7 + 3. Stack them face down. Flip one card into the middle. Both players race to slap a hand on the True sheet or the False sheet. The first hand down must say both sides out loud ("5 + 5 is 10 and 7 + 3 is 10, true"). Right, and that player keeps the card. Wrong, and the other player keeps it. Most cards at the end wins. A fast slap wins cards, but a wrong slap gives one away, so do you slap now or check first?
+Write 8 true and 8 false equations on the cards, mixing shapes, such as 6 = 3 + 3, 9 - 2 = 6, 8 = 10 - 2, 2 + 6 = 8 + 1 and 5 + 5 = 7 + 3. Stack them face down. Flip one card into the middle. Both players race to slap a hand on the True sheet or the False sheet. The first hand down must say both sides out loud ("5 + 5 is 10 and 7 + 3 is 10, true"). Right, and that player keeps the card. Wrong, and the other player keeps it. You're the quick one, so count to five in your head before you slap. Most cards at the end wins. A fast slap wins cards, but a wrong slap gives one away, so do you slap now or check first?
 
 ### Fix-It Count (5 min)
 

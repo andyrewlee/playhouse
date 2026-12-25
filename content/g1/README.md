@@ -40,6 +40,17 @@ Teaching more than one child? [How to fit two or three into one day](#/help?at=h
 
 Lessons often count snacks, beans or coins. Your child sits down to eat. Cut grapes the long way, into quarters for a child under five. Keep beans, coins and marbles away from babies and children under four, and put them back in a jar with a lid after each lesson. A balloon can choke a child of up to about eight, so you blow it up, stay beside them, and throw it away at once if it pops. You do the cutting with a knife, the oven, the stove and hot water. Nobody looks at the sun, in any lesson. When friends join in, ask about allergies first.
 
+## When talking is the hard part
+
+Lessons often ask your child to say or explain something. A child who stutters, is shy or is still learning English can show it instead: fingers, pointing, moving the beans, a drawing.
+
+- **Wait.** Don't finish the word for them, and don't use a timer.
+- **Count and think in any language.** The numbers are the same. Ask for the answer in English afterward.
+- **Act out a new word** (more, fewer, the rest) with real things before you ask a question with it.
+- **Reading or talking to a group** can be to you alone, or to the dog.
+
+A quick check looks for what they know, not how smoothly they say it. If a stutter has lasted more than a few months or bothers your child, ask their doctor about a speech-language pathologist.
+
 ## Ahead or behind in one subject
 
 In Settings, under "Each subject's grade", you can take math, English, or science and history from another grade. Nothing already done is lost. [Is my child behind, or ahead?](#/help?at=help-ahead) says when to move, and what to try first. If reading or math is slow, look at "When reading is slow to come" or "When math is slow to come" in this guide before you move anything.

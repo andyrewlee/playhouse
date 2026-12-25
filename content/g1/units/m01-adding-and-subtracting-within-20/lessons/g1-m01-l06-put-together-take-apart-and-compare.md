@@ -49,7 +49,7 @@ About 5 minutes.
 
 **Say:** "Here's the whole: 15. Here's one part: 9 blue. What goes with 9 to make 15?"
 
-**Your child:** "6. 9 and 1 is 10, and 5 more is 15." Some say "15" because it's the biggest number in the story. Point at the red bricks only: "The question is about these."
+**Your child:** "6. 9 and 1 is 10, and 5 more is 15." Some say "15" because it's the biggest number in the story. Point at the red bricks only: "The question is about these." If "the rest" is new to them, say "all the others".
 
 **Tip:** Say "whole" and "part" every time. Children who can name the parts can solve any of these.
 

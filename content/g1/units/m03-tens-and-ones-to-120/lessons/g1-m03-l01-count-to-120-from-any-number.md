@@ -13,7 +13,7 @@ In Kindergarten your child counted to 100. Grade 1 stretches that to 120 and, mo
 About 10 minutes, once.
 
 - Draw a 120 chart on paper: 12 rows of 10 boxes. Write 1 to 10 in the first row, 11 to 20 in the second, and so on to 120. Keep it for the whole unit.
-- Put a handful of dried beans (or pennies) in a clear cup and stick a note on it that says "96 so far". Count out exactly 24 more beans and leave them in a little pile beside the cup.
+- Put a handful of dried beans (or pennies) in a mug, so nobody can see it isn't really 96, and stick a note on it that says "96 so far". Count out exactly 24 more beans and leave them in a little pile beside the cup.
 - Write these start numbers on index cards, one per card: 37, 56, 68, 89, 95, 98, 104, 107, 112.
 - Put a small toy, a few sticky notes and a pencil beside the chart.
 

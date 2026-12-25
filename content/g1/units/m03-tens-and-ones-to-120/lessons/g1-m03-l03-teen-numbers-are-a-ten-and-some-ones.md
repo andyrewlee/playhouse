@@ -68,6 +68,8 @@ About 5 minutes.
 
 **Your child:** Builds 11 as 1 bundle and 1 loose stick and 12 as 1 bundle and 2. "They don't sound like it, but they've got a ten."
 
+**Tip:** In Korean and Chinese, fourteen is "ten four". Read the cards that way once, "ten one, ten two, ten three", and the ten isn't hiding anymore. If your child already counts in a language like that, let them show you.
+
 ## Day 2: Practice
 
 Your child can build any problem with a bundle and loose sticks or the ten frames before writing the answer.

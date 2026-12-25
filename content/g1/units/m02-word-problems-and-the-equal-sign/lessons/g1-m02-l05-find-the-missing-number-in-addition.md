@@ -19,7 +19,7 @@ About 5 minutes.
 
 ## Questions to ask
 
-- **Warm-up:** Shake the mug. "There are 11 buttons in here. If I pour out 8, how many do you think are still inside?"
+- **Warm-up:** Shake the mug. "There are 11 buttons in here. If I take out 8, how many do you think are still inside?"
 - **Ask, don't tell:** "Which numbers do we know? Which one is hiding?" "Is the missing number a part or the total? How can you tell?" "Will it be bigger or smaller than 9? Why?"
 - **If your child is stuck:** Make it real. "Put 9 buttons beside the mug. The total is 13. Count on from 9 and put up a finger for each one: 10, 11, 12, 13. How many fingers?"
 - **When they get it right:** "Put your number in and read the whole equation. Is it true?" Then: "Can you find it a different way, maybe by making a ten?"
@@ -29,7 +29,7 @@ About 5 minutes.
 
 ### Step 1. Guess: what's left in the mug? (3 min)
 
-**Do:** Shake the mug so your child hears it. Say there are 11 buttons inside. Pour exactly 8 onto the table, without letting your child see in the mug.
+**Do:** Shake the mug so your child hears it. Say there are 11 buttons inside. Take out exactly 8 and lay them on the table, without letting your child see in the mug.
 
 **Say:** "11 in all. 8 are out here. Guess how many are still hiding."
 
