@@ -28,7 +28,7 @@ Each player draws a 3 by 3 grid and writes a prime in each square, using only 2,
 
 Write stories such as: "16 crackers and 24 slices of cheese on identical plates", "a bus every 8 minutes and a train every 12 minutes", "a ribbon 30 inches long and one 45 inches long cut into equal pieces as long as possible", "napkins in packs of 10 and plates in packs of 6". Put the GCF and LCM cards between the players. Read a story aloud. The first player to slap the right card and say why ("smaller, so a factor" or "bigger, so a multiple") scores a point; slapping the wrong card gives the other player the point. Then both solve it on paper, and each right answer scores another point. First to 10 wins. (Answers: GCF, 8 plates of 2 crackers and 3 cheese; LCM, 24 minutes; GCF, 15-inch pieces; LCM, 30 of each.)
 
-**Make it easier:** Use stories with small numbers (under 20) and act them out with beans and pasta.
+**Make it easier:** Use stories with small numbers (under 20) and act them out with beans and pasta. If a race makes your child freeze, take turns with the stories instead of slapping.
 
 **Make it harder:** Each player writes three stories for the other to solve, and a story only counts if its writer can solve it too.
 
