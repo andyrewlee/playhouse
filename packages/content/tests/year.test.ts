@@ -86,6 +86,9 @@ describe("the year's tracks", () => {
 
 	test("Pre-K 4 has letters and numbers every week, and never one lesson twice in a day", () => {
 		const k2 = level("k2")
+		// the first day of a lesson is the lesson; the next two are a game or an activity
+		for (const step of tracksOf(k2).flatMap((t) => t.steps))
+			if (step.lessonId && step.session > 1) expect(step.minutes).toBe(10)
 		const [track] = childTracks(k2, {})
 		const strand = new Map(k2.units.flatMap((u) => u.lessons.map((l) => [l.id, l.strand])))
 		for (const unit of k2.units) {

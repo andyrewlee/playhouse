@@ -251,6 +251,8 @@ const checkSittings = (unitId: string, minutes: number, days: number): readonly 
 	CHECK_SITTINGS[unitId] ?? Array.from({ length: days }, () => minutes)
 /** Before Kindergarten a check is a few games, and a sitting is short. */
 const PLAY_CHECK_MINUTES = 15
+/** A Pre-K 4 lesson's minutes are its first day's; its second and third are a game or an activity. */
+const K2_LATER_MINUTES = 10
 
 function stepsOf(
 	track: TrackId,
@@ -270,7 +272,7 @@ function stepsOf(
 			lessonId: l.id,
 			session: i + 1,
 			sessions,
-			minutes: l.durationMin,
+			minutes: i > 0 && l.level === "k2" ? K2_LATER_MINUTES : l.durationMin,
 		}))
 		const rest = left.get(l.unitId)! - 1
 		left.set(l.unitId, rest)
