@@ -73,7 +73,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "To choose a random sample, number every member of the population, use a random tool to pick numbers, skip repeats and numbers nobody has, and stop when you have enough.", "show": [{"text": "1. Number every member"}, {"text": "2. Pick numbers with a random tool"}, {"text": "3. Skip repeats"}, {"text": "4. Stop at the sample size"}]},
       {
@@ -93,66 +93,72 @@
       },
       {
         "type": "choose",
-        "say": "36 words are written in a grid of 6 rows and 6 columns. Which way gives every word the same chance of being picked?",
-        "options": [{"text": "Roll two dice and add them to get the word's number"}, {"text": "Roll a red die for the row and a blue die for the column"}, {"text": "Pick the words that catch your eye"}],
+        "say": "A club's 45 members are numbered 01 to 45. Read these digits two at a time to pick 4 members: 61 38 04 97 38 22 50 17 09. Who is picked?",
+        "options": [{"text": "38, 04, 38 and 22"}, {"text": "38, 04, 22 and 17"}, {"text": "38, 04, 22 and 50"}, {"text": "61, 38, 04 and 97"}],
         "answer": 1,
         "hints": [
-          "With two dice added, can you ever roll a 1? Can you ever reach word number 20?",
-          "A red die and a blue die give 6 times 6 = 36 different pairs, one for each square. Does each pair come up equally often?"
+          "Which pairs belong to nobody in this club?",
+          "Does any member come up twice? What do you do then?"
         ]
       },
       {
         "type": "choose",
-        "say": "30 students are numbered 01 to 30. Read these random digits two at a time: 52 60 18 15 90 83 01 66 13. Which students are picked?",
-        "options": [{"text": "52, 60, 18 and 15"}, {"text": "5, 2, 6 and 0"}, {"text": "18, 15, 01 and 13"}],
-        "answer": 2,
-        "hints": [
-          "No student is numbered above 30. Which pairs should you skip?",
-          "Cross out 52, 60, 90, 83 and 66. Which pairs are left?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "While picking 6 words from the grid, you roll row 2, column 4 a second time. What should you do?",
-        "options": [{"text": "Skip it and roll again"}, {"text": "Count that word twice"}, {"text": "Stop the sample there"}],
+        "say": "Ana numbers 11 songs from 2 to 12. She rolls two dice and adds them to pick one. How many times as likely is song 7 as song 3?",
+        "options": [{"text": "3 times"}, {"text": "The same"}, {"text": "2 times"}, {"text": "7 times"}],
         "answer": 0,
         "hints": [
-          "That word is already in your sample. Should one word get to be in the sample twice?",
-          "You still need 6 different words. How do you get another one?"
+          "List the rolls that add up to 7. Count 1 and 6 apart from 6 and 1.",
+          "How many rolls add up to 3?"
         ]
       },
       {
         "type": "sort",
-        "say": "Sort each way of choosing: every member has the same chance, or some members are more likely?",
-        "bins": [{"text": "Every member has the same chance"}, {"text": "Some members are more likely"}],
+        "say": "Does every person have the same chance?",
+        "bins": [{"text": "Same chance"}, {"text": "Not the same chance"}],
         "items": [
-          {"text": "Draw names from a well-mixed bag of every name", "bin": 0},
-          {"text": "Pick the words that look the most interesting", "bin": 1},
-          {"text": "A computer picks random numbers from the full numbered list", "bin": 0},
-          {"text": "Ask whoever walks by first", "bin": 1},
-          {"text": "Roll one die for the row and one for the column of a 6 by 6 grid", "bin": 0},
-          {"text": "Choose the students sitting in the front row", "bin": 1}
+          {"text": "Five people, one die: roll again if it shows 6", "bin": 0},
+          {"text": "One playing card for each person, shuffled well, then 3 drawn", "bin": 0},
+          {"text": "Slips of one size, one for each name, mixed in a bag", "bin": 0},
+          {"text": "Close your eyes and point at the list", "bin": 1},
+          {"text": "Everyone whose name starts with M", "bin": 1},
+          {"text": "A bag where some names are on two slips", "bin": 1}
         ],
         "hints": [
-          "For each one, ask: could a person or a word that is quiet, plain or far away be picked just as easily?",
-          "A person choosing by eye or by what's handy leans toward some members. Which ways use a tool that doesn't care which member it picks?"
+          "Is there anyone who can never be picked?",
+          "Is there anyone who is easier to pick than the rest?"
         ]
       },
       {
         "type": "choose",
-        "say": "A sample of words picked because they stood out had a mean length of about 6.8 letters. A random sample of 6 words had a mean of 5 letters. The whole grid's mean is 4.5 letters. Why was the picked-by-eye sample so far off?",
-        "options": [{"text": "Long words stand out, so the eye picked too many of them"}, {"text": "Random samples always give exactly the right answer"}, {"text": "6 words is too many for a sample"}],
-        "answer": 0,
+        "say": "600 members are numbered 001 to 600. You read these digits three at a time: 1047 8302 5900. Which members are picked?",
+        "options": [{"text": "10 and 47"}, {"text": "104 and 590"}, {"text": "104 and 25"}, {"text": "104, 783 and 25"}],
+        "answer": 2,
         "hints": [
-          "Which words catch your eye in a sentence: 'it' and 'to', or 'mornings' and 'overhead'?",
-          "If the sample has too many long words, is its mean too big or too small? The random sample was off too, but by how much?"
+          "Draw a slash after every third digit, even across the spaces. Which numbers do you get?",
+          "Which of those numbers does nobody have?"
         ]
       },
       {
-        "type": "done",
-        "say": "You chose random samples with dice and random digits, and saw why picking by eye leans one way.",
-        "offscreen": "Number the books on one shelf at home. Use slips in a bag to pick 5 at random. Would the 5 you'd pick by eye be different?"
-      }
+        "type": "choose",
+        "say": "A school draws 30 names from a well-mixed box of everyone who bought a yearbook. It wants to know what all its students think. What is wrong?",
+        "options": [{"text": "Drawing names from a box isn't random."}, {"text": "Students with no yearbook can't be picked."}, {"text": "30 names can never be enough."}, {"text": "Nothing is wrong."}],
+        "answer": 1,
+        "hints": [
+          "The drawing is fair. Is the box?",
+          "Who is in the school but not in the box?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Kai picks 5 books from a shelf by eye. Their mean is 410 pages. He draws 5 more with number slips. Their mean is 265 pages. The whole shelf's mean is 250. What is the best explanation?",
+        "options": [{"text": "Number slips always give the right answer."}, {"text": "Both samples lean toward thick books by the same amount."}, {"text": "Five books is too many to pick by eye."}, {"text": "Thick books catch the eye, so he picked too many of them."}],
+        "answer": 3,
+        "hints": [
+          "Which kinds of books stand out on a shelf?",
+          "Both means missed 250. Which one missed because of a push in one direction?"
+        ]
+      },
+      {"type": "done", "say": "You chose random samples with dice and random digits, and saw why picking by eye leans one way.", "offscreen": "Number the books on one shelf at home. Use slips in a bag to pick 5 at random. Would the 5 you'd pick by eye be different?"}
     ]
   }
 }

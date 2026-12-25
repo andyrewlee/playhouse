@@ -75,50 +75,27 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "Random samples from the same population give different estimates. Put many estimates on a dot plot: they pile up near the true value, and bigger samples pile up closer together.", "show": [{"text": "Samples of 10: 10% to 50% white"}, {"text": "Samples of 20: 15% to 35% white"}, {"text": "The bag: 25% white"}]},
       {
         "type": "choose",
-        "say": "Two random samples of 40 Ridge students had 35% and 27.5% walking to school. What does that tell you?",
-        "options": [{"text": "One of the samples must have been done wrong"}, {"text": "The school's students changed between samples"}, {"text": "Random samples vary, so each estimate is a little off"}],
-        "answer": 2,
-        "hints": [
-          "If you drew 40 names twice, would you get the same 40 students?",
-          "Different students in each sample means slightly different answers, even when both are random. Is anything wrong with that?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Ten random samples of 10 beans from a bag were 10, 20, 20, 20, 20, 30, 30, 30, 40 and 50 percent white. What is the best estimate for the whole bag?",
-        "options": [{"text": "About 25% white"}, {"text": "About 50% white"}, {"text": "About 10% white"}],
-        "answer": 0,
-        "hints": [
-          "Where do most of the estimates pile up: near the ends or in the middle?",
-          "Find the median of the ten percents: the middle two are 20 and 30."
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "The bag holds 40 beans, and about a quarter of them are white. Split 40 into 4 equal parts. About how many white beans are in the bag?",
-        "a": 40,
-        "b": 4,
-        "op": "÷",
-        "options": [4, 10, 25],
-        "answer": 10,
-        "hints": [
-          "25% is one fourth. What is one fourth of 40?",
-          "Divide 40 into 4 equal parts. How many are in one part?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "You take ten random samples of each size from the same bag. Which size gives estimates that are closest together?",
-        "options": [{"text": "Samples of 10 beans"}, {"text": "Samples of 20 beans"}, {"text": "Samples of 5 beans"}],
+        "say": "Ten random samples from a club of 300 gave these percents of left-handed throwers: 8, 10, 6, 12, 10, 10, 14, 8, 12 and 10. About how many of the 300 throw left-handed?",
+        "options": [{"text": "About 42"}, {"text": "About 30"}, {"text": "About 10"}, {"text": "About 18"}],
         "answer": 1,
         "hints": [
-          "In a sample of 5, one white bean is 20% of the sample. In a sample of 20, how much is one white bean?",
-          "The more beans in a sample, the less one lucky bean can push the percent around. Which sample is biggest?"
+          "Where do the ten estimates pile up?",
+          "What is that percent of the whole club?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You draw 25 beans. How much does the percent of white beans change if just one dark bean had been white?",
+        "options": [{"text": "1 point"}, {"text": "25 points"}, {"text": "2.5 points"}, {"text": "4 points"}],
+        "answer": 3,
+        "hints": [
+          "One bean is what fraction of the sample?",
+          "What is that fraction as a percent?"
         ]
       },
       {
@@ -137,19 +114,52 @@
       },
       {
         "type": "choose",
-        "say": "A bag is 25% white, but one random sample of 10 beans from it was 50% white. What does that show?",
-        "options": [{"text": "One small sample can be far off by chance, so look at several samples or a bigger one"}, {"text": "The bag must really be 50% white"}, {"text": "Random samples are no better than picking by eye"}],
-        "answer": 0,
+        "say": "Sofia takes many random samples of 10, 40 and 160 people from one town. Her three sets of estimates run from 18% to 54%, from 33% to 41%, and from 27% to 47%. Which set came from samples of 40?",
+        "options": [{"text": "18% to 54%"}, {"text": "33% to 41%"}, {"text": "27% to 47%"}, {"text": "You can't tell, because all three have the same middle."}],
+        "answer": 2,
         "hints": [
-          "Look at the ten samples of 10 again. Was 50% the usual result, or the farthest one?",
-          "Random samples are fair on average, but any one can miss. What helps you notice a miss?"
+          "How wide is each set?",
+          "Which size of sample should wobble the most? The least?"
         ]
       },
       {
-        "type": "done",
-        "say": "You saw how much random samples vary, used many samples to estimate, and found that bigger samples vary less.",
-        "offscreen": "Roll for 4 random words from the word grid and find their mean length. Do it 5 times. Then do 5 samples of 8 words. Which estimates stay closer together?"
-      }
+        "type": "choose",
+        "say": "Eight random samples of 50 voters give Candidate A 47, 53, 49, 52, 46, 54, 51 and 48 percent. What should a newspaper say?",
+        "options": [{"text": "The race is too close to call."}, {"text": "Candidate A is winning, because one sample said 54%."}, {"text": "Candidate A is losing, because one sample said 46%."}, {"text": "The samples disagree, so they were done wrong."}],
+        "answer": 0,
+        "hints": [
+          "What is the middle of these estimates?",
+          "Do they all fall on one side of 50%?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is each sentence about random samples true?",
+        "bins": [{"text": "True"}, {"text": "Not true"}],
+        "items": [
+          {"text": "Two fair samples can give different answers.", "bin": 0},
+          {"text": "Even a sample of 200 can miss by a little.", "bin": 0},
+          {"text": "The middle of many estimates beats a single one.", "bin": 0},
+          {"text": "A sample that disagrees with the rest was done wrong.", "bin": 1},
+          {"text": "Bigger samples spread out more, because they have more people.", "bin": 1},
+          {"text": "The highest estimate is the best one.", "bin": 1}
+        ],
+        "hints": [
+          "Think of the bag of beans. Which sentences match what you saw?",
+          "Would a new fair sample have to match the last one?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A bag is 25% white beans. Which result would surprise you most?",
+        "options": [{"text": "A random sample of 10 that is 40% white"}, {"text": "A random sample of 10 that is 10% white"}, {"text": "A random sample of 100 that is 28% white"}, {"text": "A random sample of 100 that is 50% white"}],
+        "answer": 3,
+        "hints": [
+          "How far is each result from the truth?",
+          "Which size of sample hardly ever misses by a lot?"
+        ]
+      },
+      {"type": "done", "say": "You saw how much random samples vary, used many samples to estimate, and found that bigger samples vary less.", "offscreen": "Roll for 4 random words from the word grid and find their mean length. Do it 5 times. Then do 5 samples of 8 words. Which estimates stay closer together?"}
     ]
   }
 }

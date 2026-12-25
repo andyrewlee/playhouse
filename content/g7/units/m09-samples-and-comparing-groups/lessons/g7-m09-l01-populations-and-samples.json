@@ -74,80 +74,87 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "A population is the whole group you want to know about. A sample is the part you actually ask. A random sample gives every member the same chance to be picked, so it tends to look like the population.", "show": [{"text": "Population: all 600 Maple students"}, {"text": "Sample: 50 students"}, {"text": "Random: every student has the same chance"}]},
       {
         "type": "choose",
-        "say": "The student council asks: how many hours do Maple Middle School students sleep on a school night? What is the population?",
-        "options": [{"text": "The 50 students the council asks"}, {"text": "Every middle school student in the country"}, {"text": "All 600 Maple Middle School students"}],
+        "say": "A biologist wants to know how long the trout in Elm Lake are. She nets 60 trout near the dock and measures them. What is the population?",
+        "options": [{"text": "The 60 trout she measures"}, {"text": "All the fish in Elm Lake"}, {"text": "All the trout in Elm Lake"}, {"text": "All the trout near the dock"}],
         "answer": 2,
         "hints": [
-          "The population is the whole group the question is about. Read the question again: whose sleep does it ask about?",
-          "The question names one school. Is it about only the students who get asked, or about everyone at that school?"
+          "Which group does her question ask about?",
+          "Is that bigger than the group she measures? Does it have any other kind of fish in it?"
         ]
       },
       {
         "type": "choose",
-        "say": "The council draws 50 names from a box holding all 600 names and asks those students. What is the sample?",
-        "options": [{"text": "The 50 students whose names were drawn"}, {"text": "All 600 students"}, {"text": "The student council"}],
-        "answer": 0,
+        "say": "For which question should you ask everyone instead of taking a sample?",
+        "options": [{"text": "How long do this factory's light bulbs last before they burn out?"}, {"text": "How many pets do the 9 kids in our chess club have?"}, {"text": "How much does a sparrow in our state weigh?"}, {"text": "What do the county's voters think of a new bridge?"}],
+        "answer": 1,
         "hints": [
-          "The sample is the part of the population that actually gets studied. Who actually answers the question?",
-          "Only some names come out of the box. Which students are those?"
+          "Which groups are too big to reach?",
+          "Would checking every one of something use it all up?"
         ]
       },
       {
         "type": "sort",
-        "say": "Sort each way of choosing 50 Maple students: likely to represent all 600 students, or likely biased?",
-        "bins": [{"text": "Likely represents all 600"}, {"text": "Likely biased"}],
+        "say": "How was each sample chosen?",
+        "bins": [{"text": "Random"}, {"text": "Whoever is handy"}, {"text": "People choose to answer"}],
         "items": [
-          {"text": "Draw 50 names from a box holding all 600 names", "bin": 0},
-          {"text": "Ask the 50 students on the cross-country team", "bin": 1},
-          {"text": "Use the first 50 answers to an online survey", "bin": 1},
-          {"text": "Pick 50 numbers at random from 1 to 600 and match them to the school list", "bin": 0},
-          {"text": "Ask the 50 students in the library before school", "bin": 1}
+          {"text": "Draw 40 names from a bin that holds every name", "bin": 0},
+          {"text": "A computer picks 40 numbers from the full member list", "bin": 0},
+          {"text": "Ask the first 40 people through the door", "bin": 1},
+          {"text": "Ask the people sitting nearest to you", "bin": 1},
+          {"text": "Count everyone who fills in an online form", "bin": 2},
+          {"text": "Count the listeners who call a radio show", "bin": 2}
         ],
         "hints": [
-          "For each way, ask: does every student have the same chance of being chosen?",
-          "A team, a room or a group of volunteers holds only some kinds of students. Which ways reach into the whole list?"
+          "Who decides who gets asked: chance, the person asking or the people answering?",
+          "Could a quiet person at home be picked in this way?"
         ]
       },
       {
         "type": "choose",
-        "say": "Why might the cross-country team give a poor estimate of how long all Maple students sleep?",
-        "options": [{"text": "50 students is too many to ask"}, {"text": "Runners may sleep differently from other students, so the sample doesn't look like the population"}, {"text": "The runners would all give the same answer"}],
-        "answer": 1,
+        "say": "A librarian wants the mean number of books that kids in town read each month. She asks 50 kids in the library on a Saturday. How is her estimate likely to be off?",
+        "options": [{"text": "Too low"}, {"text": "It isn't off, because 50 kids are plenty."}, {"text": "It isn't off, because she didn't choose her friends."}, {"text": "Too high"}],
+        "answer": 3,
         "hints": [
-          "A sample works when it looks like the population. Is the team like the whole school in its habits?",
-          "Athletes often have early practices and may go to bed at different times. How could that change the answer?"
+          "Which kids go to a library on a Saturday? Who is missing?",
+          "Do the missing kids read more, or less?"
         ]
       },
       {
         "type": "choose",
-        "say": "To learn what all 600 students think of a new schedule, which sample should the council trust more?",
-        "options": [{"text": "300 students who chose to answer a poll on the school website"}, {"text": "60 students picked at random from the full list"}, {"text": "They are equally good, because both are samples"}],
-        "answer": 1,
+        "say": "A coach wants to know how many hours her 300 athletes train each week. She plans to ask 25 swimmers. What is the best way to fix her plan?",
+        "options": [{"text": "Ask 100 swimmers instead."}, {"text": "Ask the same swimmers again next week."}, {"text": "Draw 25 names from a list of all 300 athletes."}, {"text": "Ask any athlete who wants to answer."}],
+        "answer": 2,
         "hints": [
-          "Who decides who is in each sample? In the website poll, who chooses to answer?",
-          "Students with strong feelings are more likely to answer a poll. Does a bigger number fix that, or does the random way avoid it?"
+          "Is the problem how many she asks, or who they are?",
+          "Which plan gives a runner the same chance as a swimmer?"
         ]
       },
       {
         "type": "choose",
-        "say": "Is a random sample guaranteed to match the population exactly?",
-        "options": [{"text": "No, but random sampling tends to give samples that look like the population"}, {"text": "Yes, a random sample always matches exactly"}, {"text": "No, so random samples are no better than any other kind"}],
+        "say": "In 1936 a magazine got 2.4 million ballots back, mostly from people with phones or cars, and picked the wrong winner. What would have helped most?",
+        "options": [{"text": "A random sample of all voters, even a much smaller one"}, {"text": "Mailing twice as many ballots to the same lists"}, {"text": "Counting the ballots more carefully"}, {"text": "Asking the same people a second time"}],
         "answer": 0,
         "hints": [
-          "If you draw 50 names twice, will you get the exact same 50 names?",
-          "Random samples differ a little from each other, but nothing pushes them toward one kind of student. Which choice says both of those things?"
+          "Who was left off the lists?",
+          "Would more ballots from the same lists reach those people?"
         ]
       },
       {
-        "type": "done",
-        "say": "You named populations and samples and judged which samples can speak for the whole group.",
-        "offscreen": "Find a survey or poll in the news or on a cereal box. Who was the population? Who was in the sample? Could the sample be biased?"
-      }
+        "type": "choose",
+        "say": "A school is half girls and half boys. A random sample of 40 students has 23 girls. What does that tell you?",
+        "options": [{"text": "The sample is biased toward girls."}, {"text": "The school must have more girls than boys."}, {"text": "Three girls should be taken out to make it fair."}, {"text": "Nothing went wrong. Random samples vary a little."}],
+        "answer": 3,
+        "hints": [
+          "If you drew 40 names again, would you get exactly the same count?",
+          "Is 23 far from half of 40, or close to it?"
+        ]
+      },
+      {"type": "done", "say": "You named populations and samples and judged which samples can speak for the whole group.", "offscreen": "Find a survey or poll in the news or on a cereal box. Who was the population? Who was in the sample? Could the sample be biased?"}
     ]
   }
 }

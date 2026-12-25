@@ -76,87 +76,91 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "To compare two groups, find the gap between their means and see how many MADs fit in it. About 1 MAD or less: lots of overlap. About 2 MADs: a noticeable separation. 3 or more: the groups barely overlap.", "show": [{"text": "Gap between means ÷ MAD"}, {"text": "1 MAD or less: lots of overlap"}, {"text": "About 2 MADs: noticeable"}, {"text": "3 or more: barely overlap"}]},
       {
-        "type": "equation",
-        "say": "Glider airplanes flew a mean of 36 feet, and dart airplanes flew a mean of 30 feet. What is the gap between the means, in feet?",
-        "a": 36,
-        "b": 30,
-        "op": "-",
-        "options": [5, 6, 66],
-        "answer": 6,
+        "type": "choose",
+        "say": "Group A: 11, 13, 15, 17. Group B: 19, 21, 23, 25. How many MADs apart are the means?",
+        "options": [{"text": "8"}, {"text": "4"}, {"text": "2"}, {"text": "1/4"}],
+        "answer": 1,
         "hints": [
-          "The gap is how far apart the two means are. Do you add or subtract to find a distance?",
-          "Subtract the smaller mean from the larger mean."
+          "What is each mean? How far is each number from its own mean, on average?",
+          "How many of those steps fit between the two means?"
         ]
       },
       {
-        "type": "equation",
-        "say": "Both designs have a MAD of 3 feet. The gap between the means is 6 feet. How many MADs is the gap?",
-        "a": 6,
-        "b": 3,
-        "op": "÷",
-        "options": [2, 3, 18],
-        "answer": 2,
+        "type": "order",
+        "say": "Put these pairs of groups in order, from the most overlap to the least.",
+        "items": [
+          {"text": "Means 10 and 12, both MADs 4"},
+          {"text": "Means 30 and 36, both MADs 5"},
+          {"text": "Means 50 and 62, both MADs 4"},
+          {"text": "Means 5 and 10, both MADs 1"}
+        ],
         "hints": [
-          "How many steps of 3 feet fit into 6 feet?",
-          "Divide the gap by the MAD."
+          "How big is each gap? Is that enough to decide?",
+          "How many MADs fit in each gap?"
         ]
       },
       {
         "type": "choose",
-        "say": "Three pairs of groups all have MADs of 4. Their means are 2 apart, 8 apart and 16 apart. Which pair overlaps the most?",
-        "options": [{"text": "The pair with means 8 apart"}, {"text": "The pair with means 16 apart"}, {"text": "The pair with means 2 apart"}],
+        "say": "Two kinds of sunflowers have mean heights of 150 cm and 162 cm. Both MADs are 6 cm. Which sentence fits?",
+        "options": [{"text": "The second kind is noticeably taller on average, but some of the first kind beat some of the second."}, {"text": "Every flower of the second kind is taller than every flower of the first."}, {"text": "The two kinds are about the same height."}, {"text": "The second kind is 12 MADs taller."}],
+        "answer": 0,
+        "hints": [
+          "How many MADs apart are the means?",
+          "At that distance, do the two groups still mix a little?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two groups both have a MAD of 3.5. Their means are 3 MADs apart. The lower mean is 20. What is the higher mean?",
+        "options": [{"text": "23"}, {"text": "26.5"}, {"text": "30.5"}, {"text": "23.5"}],
         "answer": 2,
         "hints": [
-          "When the spreads are the same, do centers that are close together or far apart make the groups mix more?",
-          "Find each gap in MADs: 2 ÷ 4, 8 ÷ 4 and 16 ÷ 4. Which is smallest?"
+          "How long is one MAD here? How long are three?",
+          "Do you start from 0 or from the lower mean?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two groups overlap a lot. Which change would make them easier to tell apart?",
+        "options": [{"text": "Add 10 to every number in both groups."}, {"text": "Keep the means and make both MADs smaller."}, {"text": "Keep the means and make both MADs bigger."}, {"text": "Move the means closer together."}],
+        "answer": 1,
+        "hints": [
+          "What do you compare the gap with?",
+          "Sketch two hills. How could they stop mixing without moving?"
         ]
       },
       {
         "type": "sort",
-        "say": "Sort each pair of groups: lots of overlap, or little overlap?",
-        "bins": [{"text": "Lots of overlap"}, {"text": "Little overlap"}],
+        "say": "How much do the two groups overlap?",
+        "bins": [{"text": "A lot"}, {"text": "Some, but a clear gap"}, {"text": "Barely"}],
         "items": [
-          {"text": "Means 20 and 22, both MADs 3", "bin": 0},
-          {"text": "Means 13 and 19, both MADs 1.5", "bin": 1},
-          {"text": "Means 50 and 52, both MADs 4", "bin": 0},
-          {"text": "Means 100 and 130, both MADs 5", "bin": 1},
-          {"text": "Means 8 and 9, both MADs 2", "bin": 0},
-          {"text": "Means 40 and 52, both MADs 3", "bin": 1}
+          {"text": "Means 64 and 65, both MADs 4", "bin": 0},
+          {"text": "Means 8 and 8.3, both MADs 1", "bin": 0},
+          {"text": "Means 40 and 50, both MADs 5", "bin": 1},
+          {"text": "Means 7 and 11, both MADs 2", "bin": 1},
+          {"text": "Means 100 and 130, both MADs 6", "bin": 2},
+          {"text": "Means 3 and 5, both MADs 0.5", "bin": 2}
         ],
         "hints": [
-          "For each pair, find the gap between the means, then ask: is it smaller than one MAD, or several MADs?",
-          "Divide each gap by the MAD. Under 1 means lots of overlap; 3 or more means little."
+          "Find each gap. Is a big gap always a clear one?",
+          "How many MADs fit in each gap: less than 1, about 2, or more than 3?"
         ]
       },
       {
         "type": "choose",
-        "say": "Basketball players on a team have a mean height of 175 cm, and soccer players have a mean of 165 cm. Both MADs are 5 cm. Which sentence is right?",
-        "options": [{"text": "Every basketball player is taller than every soccer player"}, {"text": "The means are 2 MADs apart, so the teams differ noticeably, but some players' heights overlap"}, {"text": "The teams' heights are about the same"}],
-        "answer": 1,
+        "say": "Jumps in old shoes: 140, 144, 146, 150 cm. In new shoes: 143, 148, 150, 155 cm. Lin says, \"The new mean is 4 cm higher, so every jump in new shoes beats the old ones.\" What shows that Lin is wrong?",
+        "options": [{"text": "The means are not really 4 cm apart."}, {"text": "The 155 cm jump beats all the old ones."}, {"text": "Nothing does. Only the means matter."}, {"text": "The 143 cm jump in new shoes loses to 144, 146 and 150 in old shoes."}],
+        "answer": 3,
         "hints": [
-          "Find the gap, 175 - 165, and divide it by the MAD.",
-          "A gap of 2 MADs is a clear difference, but each team still has players about 5 cm above and below its mean. Can the tallest soccer players pass the shortest basketball players?"
+          "Is Lin right about the means? Is the rest of the sentence true?",
+          "Can you find one new jump that is shorter than an old one?"
         ]
       },
-      {
-        "type": "choose",
-        "say": "Two pairs of groups have means 10 apart. Pair 1 has MADs of 2 and pair 2 has MADs of 20. Which pair is easier to tell apart?",
-        "options": [{"text": "Pair 1, because 10 is 5 of its MADs"}, {"text": "Pair 2, because its MADs are bigger"}, {"text": "Both are the same, because the gaps are both 10"}],
-        "answer": 0,
-        "hints": [
-          "A gap only looks big next to the spread. How many MADs is 10 when a MAD is 2? When a MAD is 20?",
-          "5 MADs apart barely overlap. Half a MAD apart overlap a lot. Which pair is which?"
-        ]
-      },
-      {
-        "type": "done",
-        "say": "You measured gaps between groups in MADs and used them to judge how much the groups overlap.",
-        "offscreen": "Fold two kinds of paper airplanes and fly each one 6 times. Find each mean and MAD. How many MADs apart are they?"
-      }
+      {"type": "done", "say": "You measured gaps between groups in MADs and used them to judge how much the groups overlap.", "offscreen": "Fold two kinds of paper airplanes and fly each one 6 times. Find each mean and MAD. How many MADs apart are they?"}
     ]
   }
 }
