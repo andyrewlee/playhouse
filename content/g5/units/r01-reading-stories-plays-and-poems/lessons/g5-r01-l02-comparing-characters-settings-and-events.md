@@ -131,8 +131,8 @@ Your child reads from "By afternoon" to the end alone, then works the printed pa
 1. Jade: a careful planner (the list, counting strokes, frowning at her watch). Marcus: curious, a noticer (points at the loon, beaver lodge and rock; brings marshmallows).
 2. "You're slowing us down." "You're missing everything."
 3. No. Any one: both are on the trip together and care about each other; both paddle hard in the storm; both enjoy the moose.
-4. "The morning lake was glass," or "Mist lifted off it in slow curls."
-5. "Clouds piled up in the west, dark as bruises," "the wind pushed whitecaps," or "Water slopped over the side."
+4. "The morning lake was glass," "Mist lifted off it in slow curls," or "the only sound was the drip of their paddles."
+5. "Clouds piled up in the west, dark as bruises," "the wind pushed whitecaps," "The canoe rocked," or "Water slopped over the side."
 6. They stop teasing and become a team: "Marcus didn't argue," "They paddled hard together, stroke for stroke," Marcus "didn't laugh" and hands her the marshmallows and finds a place to camp.
 7. The first says NO DETOURS; the last says LEAVE ROOM FOR DETOURS. Jade learned that plans can change and that stopping to notice things is worth it.
 8. At first Marcus stops and Jade is annoyed; at the end Jade stops first and forgets her watch. It shows Jade has changed and become more like Marcus.

@@ -128,8 +128,8 @@ Your child rereads both texts on their own, then answers these on the page.
 2. It is far away in the dark, so it looks tiny, and it is a welcome light in the night.
 3. Each rider carries the mail only one stretch before handing it on: "the rider handed the mail to a new rider, who carried it on."
 4. He cares about the letters even though they are strangers' words; they matter to him ("rides close beside my heart").
-5. Mail was too slow: "it often took three weeks or more to arrive."
-6. The telegraph made it unnecessary, and it never made money: "Then a new invention made the riders unnecessary." or "But the Pony Express never made money."
+5. Mail was too slow: "it often took three weeks or more to arrive," or there was no quicker way: "no railroad crossed the West, and no telegraph line carried messages there."
+6. The telegraph made it unnecessary, and it never made money: "Then a new invention made the riders unnecessary," "messages that had taken ten days now took minutes," or "But the Pony Express never made money."
 7. It lost money and lasted only about eighteen months, but people still tell stories about its riders more than 160 years later.
 8. For example: at every station, the rider switched to a rested horse, so the horses never had to run until they were exhausted.
 9. S, E, S, E.
@@ -139,7 +139,7 @@ Your child rereads both texts on their own, then answers these on the page.
 
 ## If your child needs more support
 
-- Read the poem aloud together first, then let your child read it alone; they read the article alone.
+- Read both texts aloud together first, then let your child read them alone. If they still can't, use the text-o-meter and the menu on a page they can almost read. The skill is the same.
 - Rate only two things on the text-o-meter (Words and Meaning) for the first week.
 - Your child says the log summary while you write it; they copy the quote.
 

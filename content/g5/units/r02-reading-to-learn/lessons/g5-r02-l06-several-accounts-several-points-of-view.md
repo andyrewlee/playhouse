@@ -112,11 +112,11 @@ Reread the three accounts together, with your child reading the article alone. T
 1. The article: a writer who explains the event, secondhand. Dale's story and Ana's notebook are firsthand.
 2. His calves killed by wolves, his extra work and worry; he's upset and wants people to remember ranchers, because wolves cost him animals, sleep and money.
 3. The willows, beavers, songbirds and elk at one creek; she's excited but careful, because her job is to measure and not jump to conclusions.
-4. Wolves kill cattle and ranchers are paid. The article reports it calmly as one fact; Dale says it personally and says the payment didn't cover his sleep or worry.
-5. Any one: willows have grown taller; beavers returned to streams; elk numbers dropped or elk move around more; scientists aren't sure how much the wolves caused.
+4. Wolves kill cattle and ranchers are paid. The article reports it calmly as one fact; Dale says it personally and says the payment didn't cover his sleep or worry. Wolves coming back, or leaving the park, counts too.
+5. Any one: willows have grown taller; beavers returned to streams; elk numbers dropped or elk move around more; wetter years may have helped; scientists aren't sure how much the wolves caused.
 6. Both care about wild animals (Dale says "I respect wild animals"), and both have watched the wolves change things.
 7. Because the wet years could also have helped willows grow, so one creek isn't enough evidence. The article says scientists still disagree about how much of the change wolves caused.
-8. Any of: wolves were gone by the 1920s; they came from Canada in 1995 and 1996; Yellowstone was the first national park; visitors come to see wolves and spend money in nearby towns; bears and cougars also hunt elk.
+8. For example: wolves were gone by the 1920s; they came from Canada in 1995 and 1996; Yellowstone was the first national park; visitors come to see wolves and spend money in nearby towns; bears and cougars also hunt elk.
 9. Answers vary. Look for information from each account (for example: wolves returned in 1995 and 1996 from the article; taller willows and beavers from Ana; lost calves and guard dogs from Dale), the uncertainty scientists note, and both the benefits and the costs.
 
 **In the app:** the wolf game is the sticky-note circles on screen: your child sorts details by who would say them and picks answers that draw on all three accounts.

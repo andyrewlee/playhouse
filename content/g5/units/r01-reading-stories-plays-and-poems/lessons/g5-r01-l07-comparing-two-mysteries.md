@@ -147,7 +147,7 @@ Your child reads The Flour Footprints alone, then works the printed page. Keep t
 5. The trophy story is told in third person, so we see Ines from outside and hear what everyone says. The bakery story is told by Tess in first person, so we hear her thoughts, like how she knows when Max is lying.
 6. Ines investigates by checking the case and interviewing people; Tess sets a trap and waits.
 7. Carlos: Ines sits with him, Tyler apologizes, and Carlos smiles and shares a picture. Max: Grandpa apologizes and gives him a free cinnamon roll.
-8. Not exactly. Trophy: don't judge someone just because they're new or different. Footprints: look for evidence before you blame someone (also accept "don't jump to conclusions").
+8. Not exactly. Trophy: don't judge someone just because they're new or different. Footprints: look for evidence before you blame someone (also accept "don't jump to conclusions"). "Yes, both say get proof before you blame" is a fair answer too, if both stories back it up. Then ask what only the trophy story says about being new.
 9. For example: Both stories show that blaming someone without proof is unfair, and both detectives find real evidence. The trophy story is serious and about including a new kid, while the bakery story is funny and about proof.
 10. The school's trophy goes missing, and kids blame Carlos, the new boy. Ines investigates: she finds a card, learns only two people have keys, and hears that Carlos was missing his old team. Coach Harper reveals she took the trophy to be engraved. Tyler apologizes, and Ines and Tyler sit with Carlos at lunch.
 

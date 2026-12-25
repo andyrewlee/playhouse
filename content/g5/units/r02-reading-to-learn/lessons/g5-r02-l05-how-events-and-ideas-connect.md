@@ -172,7 +172,7 @@ Your child copies six links of the chain onto numbered cards, shuffles them and 
 
 **You need:** paper strips, tape, a pencil, paper for points
 
-Two or more players build one paper chain together. Start with an event card, such as "A snowstorm closes the school." On your turn, write a link the last link caused and add it, saying "so": "So we stay home. So we build a snow fort." Each solid link scores 1. On any turn, instead of adding, you can call "Break!" on the last link if it only came after and wasn't caused ("So I eat a sandwich"). If everyone agrees it's a break, you score 2 and start a fresh chain; if not, you lose 1. First to 8 points wins. The choice: a daring link scores the same as a safe one but invites a challenge.
+Two or more players build one paper chain together. Start with an event card, such as "A snowstorm closes the school." On your turn, write a link the last link caused and add it, saying "so": "So we stay home. So we build a snow fort." Each solid link scores 1. On any turn, instead of adding, you can call "Break!" on the last link if it only came after and wasn't caused ("So I eat a sandwich"). Test it: with the link before it gone, would this one still happen? If so, it's a break, and you score 2 and start a fresh chain. If not, you lose 1. First to 8 points wins. The choice: a daring link scores the same as a safe one but invites a challenge.
 
 ### Ripple map (15 min)
 
