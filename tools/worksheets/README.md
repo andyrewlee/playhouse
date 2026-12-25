@@ -74,7 +74,7 @@ Any numbered item and `info` can carry `"visual": {...}` (or a list of them), dr
 | `grid` | `rows`, `cols`, `shaded` (the first n cells) or `cells` ([row, col] pairs), `cell` (inches), `cell_width` (inches, for cells wider than they are tall), `edges` (true leaves room above and on the left to label an area model), `label` |
 | `clock` | `hour`, `minute` (no hands when `hour` is left out) |
 | `base-ten` | `hundreds`, `tens`, `ones` |
-| `table` | `rows` (the first is the header; `""`, or a label that ends in a colon, is a cell to fill in, drawn taller, and outside math as wide as the page allows), `header` |
+| `table` | `rows` (the first is the header; `""`, or a label that ends in a colon, is a cell to fill in, drawn taller, and outside math as wide as the page allows; text too long for its column wraps), `header` |
 | `bar-graph` | `labels`, `values`, `title`, `max`, `step`, `blank` (empty axes to draw on), `touching` (a histogram: bars side by side with no gaps) |
 | `picture-graph` | `labels`, `values`, `each`, `title`, `blank` |
 | `line-plot` | `from`, `to`, `denominator`, `xs` (one X each), `title` |

@@ -354,6 +354,18 @@ SHORT_ANSWERS = {"number", "minutes", "coins", "date", "day", "when?", "light", 
 GRID_EDGE = (40, 16)   # room left of and above an area model, to label its sides
 
 
+def cell_lines(text, font, size, width):
+    """A table cell's text broken into lines that fit `width`."""
+    out = [""]
+    for word in s(text).split():
+        longer = (out[-1] + " " + word).strip()
+        if out[-1] and pdfmetrics.stringWidth(longer, font, size) > width:
+            out.append(word)
+        else:
+            out[-1] = longer
+    return out
+
+
 def table_layout(v, w, g):
     """(text size, column widths, row heights) of a table. A cell to write in is bigger than a printed one:
     room for a number in math, for a few words everywhere else, with the width that is left shared among
@@ -363,7 +375,19 @@ def table_layout(v, w, g):
     cols = max((len(r) for r in rows), default=0)
     least = num(v.get("min_cell"), 0.8) * INCH
     cw = [max([pdfmetrics.stringWidth(s(r[i]), "Sans-Bold", fs) + 16 for r in rows if i < len(r)] + [least]) for i in range(cols)]
+    text = lambda i, f: max([f(s(r[i])) for r in rows if i < len(r)] + [0])
+    full = lambda z: pdfmetrics.stringWidth(z, "Sans-Bold", fs)
     scale = min(1.0, w / max(sum(cw), 1))
+    if any(text(i, full) > z * scale - 6 for i, z in enumerate(cw)):
+        # too much text for one line: the widest columns give way first, down to their longest word, and wrap
+        word = [min(z, text(i, lambda q: max([full(p) for p in q.split()] + [0])) + 14) for i, z in enumerate(cw)]
+        if sum(word) <= w:
+            lo, hi = 0.0, max(cw)
+            for _ in range(40):
+                cap = (lo + hi) / 2
+                lo, hi = (cap, hi) if sum(max(q, min(z, cap)) for q, z in zip(word, cw)) <= w else (lo, cap)
+            cw = [max(q, min(z, lo)) for q, z in zip(word, cw)]
+            scale = 1.0
     cw = [z * scale for z in cw]
     # the top left corner of a table is empty without being a cell to fill in
     blank = [[i for i, z in enumerate(r) if (not s(z).strip() and not (k == 0 and i == 0)) or s(z).strip().endswith(":")] for k, r in enumerate(rows)]
@@ -374,7 +398,11 @@ def table_layout(v, w, g):
         spare = (w - sum(cw)) / len(wide)
         for i in wide:
             cw[i] += max(0, min(spare, 4.5 * INCH - cw[i]))
-    return fs, cw, [max(fs * 1.9, tall if b else 0) for b in blank]
+    lines = [max([1] + [len(cell_lines(z, "Sans-Bold" if k == 0 and v.get("header", True) else "Sans", fs, cw[i] - 6)) for i, z in enumerate(r)])
+             for k, r in enumerate(rows)]
+    if any(pdfmetrics.stringWidth(p, "Sans-Bold", fs) > cw[i] - 6 for r in rows for i, z in enumerate(r) for p in s(z).split()):
+        lines = [1] * len(rows)   # even one word is too wide: the text is made smaller instead
+    return fs, cw, [max(fs * 1.9 + (n - 1) * fs * 1.25, tall if b else 0) for n, b in zip(lines, blank)]
 
 
 def vis_size(v, w, g):
@@ -686,6 +714,13 @@ def v_table(c, v, x, top, w, h, g, color):
             c.rect(xx, yb, cw[ci], rh, stroke=1, fill=1)
             c.setFillColor(INK)
             font = "Sans-Bold" if header and ri == 0 else "Sans"
+            broken = cell_lines(cell, font, fs, cw[ci] - 6)
+            if len(broken) > 1 and rh >= fs * 1.9 + (len(broken) - 1) * fs * 1.25 - 0.1:
+                c.setFont(font, fs)
+                for k, line in enumerate(broken):
+                    c.drawCentredString(xx + cw[ci] / 2, yb + rh / 2 - fs * 0.35 + ((len(broken) - 1) / 2 - k) * fs * 1.25, line)
+                xx += cw[ci]
+                continue
             size = fit_size(s(cell), font, fs, cw[ci] - 6)
             c.setFont(font, size)
             if s(cell).strip().endswith(":"):   # "Heading:", with the rest of the cell to write in
@@ -1052,9 +1087,11 @@ def v_coordinate(c, v, x, top, w, h, g, color):
     def hits(box, others):
         return sum(1 for o in others if box[0] < o[2] and o[0] < box[2] and box[1] < o[3] and o[1] < box[3])
 
-    def crossed(box):                        # how many of the lines run through the box
+    axes = [(ox, zy, ox + n * cell, zy), (zx, oy, zx, oy + n * cell)]
+
+    def crossed(box, some):                  # how many of these lines run through the box
         n_in = 0
-        for (ax, ay, bx, by) in lines:
+        for (ax, ay, bx, by) in some:
             pts = [(ax + (bx - ax) * k / 60, ay + (by - ay) * k / 60) for k in range(61)]
             n_in += any(box[0] < qx < box[2] and box[1] < qy < box[3] for qx, qy in pts)
         return n_in
@@ -1067,10 +1104,9 @@ def v_coordinate(c, v, x, top, w, h, g, color):
             c.setFont("Sans-Bold", 11)
             lw_ = pdfmetrics.stringWidth(s(p.get("label")), "Sans-Bold", 11)
             spots = [(px + 5, py + 4), (px + 5, py - 13), (px - 5 - lw_, py + 4), (px - 5 - lw_, py - 13)]
-            boxes = [(a, b, a + lw_, b + 8) for a, b in spots]
-            best = 0                         # above and to the right, unless a number or another letter is there
-            if hits(boxes[0], taken):
-                best = min(range(4), key=lambda k: (hits(boxes[k], taken), crossed(boxes[k]), k))
+            boxes = [(a, b - 2, a + lw_ + 1, b + 10) for a, b in spots]
+            # above and to the right, unless a number, another letter, a line or an axis is there
+            best = min(range(4), key=lambda k: (hits(boxes[k], taken), crossed(boxes[k], lines), crossed(boxes[k], axes), k))
             taken.append(boxes[best])
             c.drawString(*spots[best], s(p.get("label")))
 
