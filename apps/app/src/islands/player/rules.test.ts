@@ -2,6 +2,7 @@ import { describe, expect, test } from "bun:test"
 import type { Screen } from "@playhouse/curriculum"
 import { COURSE } from "../../course/data"
 import {
+	boxesToRead,
 	choicesToRead,
 	ladderLine,
 	lineRowMax,
@@ -84,6 +85,23 @@ describe("what the app says aloud", () => {
 		} as unknown as Screen
 		expect(choicesToRead(order, "k2", [1, 0])).toEqual(["Put on jam", "Get bread"])
 		expect(choicesToRead(order, "k2")).toEqual([])
+	})
+
+	test("the names on boxes are read out, unless the line says them or they are single letters", () => {
+		const sort = (say: string, ...bins: string[]) =>
+			({ type: "sort", say, bins: bins.map((text) => ({ text })), items: [] }) as unknown as Screen
+		expect(boxesToRead(sort("Sort the pictures.", "Characters", "Setting"), "k3")).toEqual([
+			"Characters",
+			"Setting",
+		])
+		expect(boxesToRead(sort("Is it a who or a where?", "who", "where"), "k3")).toEqual([])
+		expect(boxesToRead(sort("Which letter?", "m", "s"), "k3")).toEqual([])
+		expect(boxesToRead(sort("Sort the pictures.", "Characters", "Setting"), "g3")).toEqual([])
+		expect(namesToSay(choose("Which one has /a/ in the middle?", "cat", "sun"))).toEqual([
+			"cat",
+			"sun",
+		])
+		expect(namesToSay(choose("Which one starts like bird?", "ball", "sun"))).toHaveLength(2)
 	})
 
 	test("letters are only called sounds when they are: not in bike, pie or explain", () => {

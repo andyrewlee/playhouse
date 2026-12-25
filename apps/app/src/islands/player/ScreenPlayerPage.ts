@@ -59,6 +59,7 @@ import {
 	spokenLine,
 	withChoices,
 	capChoices,
+	boxesToRead,
 	choicesToRead,
 	withAnswer,
 	type Of,
@@ -238,10 +239,12 @@ const lineOf = (props: P, model: M) => {
 						MAX_CHOICES[props.level as LevelId],
 					)
 				: undefined
-	return withChoices(
+	const line = withChoices(
 		spokenLine(screen, model.page),
 		choicesToRead(screen as Screen, props.level, shown),
 	)
+	const boxes = boxesToRead(screen as Screen, props.level)
+	return boxes.length ? withChoices(`${line} The boxes are:`, boxes) : line
 }
 
 /** A screen's opening words, the first with a hello. */

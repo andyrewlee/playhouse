@@ -284,7 +284,7 @@ export const lineRowMax = (nums: ReadonlyArray<number>): number => {
 
 /** A question that is answered by ear: rhymes, first and last sounds, claps in a word. */
 const BY_EAR =
-	/rhym|(start|begin|end)s? with|\b(has|with) (one|two|three|\d) (claps?|beats?|syllables?)\b/i
+	/rhym|(start|begin|end)s? (with|like)|\bhas \/[a-z]+\/|\b(has|with) (one|two|three|\d) (claps?|beats?|syllables?)\b/i
 
 /**
  * The names of the pictures in a question answered by ear. A child who takes the mop for a broom would
@@ -337,6 +337,20 @@ export function choicesToRead(
 	const needed = visuals.some((v, i) => captionOf(v) !== undefined || /\s/.test(words[i]!))
 	const said = screen.say.toLowerCase()
 	return needed && !words.every((w) => said.includes(w.toLowerCase())) ? words : []
+}
+
+/**
+ * The names on the boxes of a sort, or on a robot's two groups, for a child who can't read them:
+ * "Characters", "Setting". The things to sort say their own names when they are touched.
+ */
+export function boxesToRead(screen: Screen, level: string): string[] {
+	if (!READ_TO.has(level)) return []
+	const boxes: ReadonlyArray<Visual> =
+		screen.type === "sort" ? screen.bins : screen.type === "teach-robot" ? screen.groups : []
+	const names = boxes.map((v) => v.text?.trim() ?? "")
+	if (!names.length || !names.every((name) => /[a-z]{2}/i.test(name))) return []
+	const said = screen.say.toLowerCase()
+	return names.every((name) => said.includes(name.toLowerCase())) ? [] : names
 }
 
 /** A line with the choices read out after it. */
