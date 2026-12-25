@@ -52,7 +52,14 @@ const add = (from: Equation, x: number, one: number): Step => {
 const over = (n: number, by: number) => n / by || 0
 
 /** Past this there is nothing to learn from going further the wrong way. */
-const BIGGEST = 60
+const BIGGEST = 200
+/** So many to choose from: with one kind of step only, nobody has to think. */
+const CHOICES = 4
+const times = ({ a, b, c, d }: Equation, by: number): Step => ({
+	name: `× ${by}`,
+	aloud: `multiply by ${by}`,
+	to: { a: a * by, b: b * by, c: c * by, d: d * by },
+})
 
 /** What can be done to both sides. All of it is allowed; only some of it helps. */
 export function stepsFrom(from: Equation, all = true): Step[] {
@@ -69,11 +76,22 @@ export function stepsFrom(from: Equation, all = true): Step[] {
 				aloud: `divide by ${by < 0 ? MINUS + -by : by}`,
 				to: { a: over(a, by), b: over(b, by), c: over(c, by), d: over(d, by) },
 			})
-	// the step somebody takes who forgets which way undoes it
-	if (all && b !== 0 && Math.abs(2 * b) <= BIGGEST && Math.abs(d + b) <= BIGGEST)
-		out.push(add(from, 0, b))
 	const seen = new Set<string>()
-	return out.filter(({ name }) => !seen.has(name) && seen.add(name))
+	const once = ({ name }: Step) => !seen.has(name) && Boolean(seen.add(name))
+	const helps = out.filter(once)
+	if (!all) return helps
+	// the steps somebody takes who forgets what undoes what: all of them allowed, none of them a help
+	const x = a !== 0 && a !== 1 ? a : c
+	const size = Math.abs(x)
+	const others = [
+		...(b !== 0 ? [add(from, 0, b)] : []),
+		...(size > 1 ? [times(from, size), add(from, 0, -size), add(from, 0, size)] : []),
+		...(c === 0 && d !== 0 ? [add(from, 0, -d)] : []),
+		...(b !== 0 && Math.abs(b) > 1 ? [times(from, Math.abs(b))] : []),
+		add(from, 0, 1),
+		add(from, 0, -1),
+	].filter(({ to }) => Math.max(...[to.a, to.b, to.c, to.d].map(Math.abs)) <= BIGGEST)
+	return [...helps, ...others.filter(once)].slice(0, Math.max(CHOICES, helps.length))
 }
 
 const key = ({ a, b, c, d }: Equation) => `${a},${b},${c},${d}`

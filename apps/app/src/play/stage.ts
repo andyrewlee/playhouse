@@ -232,6 +232,7 @@ export const Stage = Mount.makeStream(
 					versus,
 					seed,
 					width: wide(),
+					tall: node.clientHeight || undefined,
 					calm: calm || still,
 					seated,
 				})
@@ -519,7 +520,11 @@ export const Stage = Mount.makeStream(
 						el.style.setProperty("--sure", play.sure.toFixed(2))
 					for (const el of node.querySelectorAll<HTMLElement>("[data-hero]")) {
 						const hero = play.heroes.find((each) => String(each.player) === el.dataset["hero"])
-						if (hero) put(el, hero.x, hero.y)
+						if (!hero) continue
+						// all of it stays on the stage, and at a place it stands where its mark is
+						const half = el.clientWidth / 2 / scale
+						const inside = Math.max(half, Math.min(play.width - half, hero.x))
+						put(el, play.placing ? hero.x : inside, hero.y)
 					}
 					const showing = hands.filter((hand) => hand.by === "body")
 					node.querySelectorAll<HTMLElement>("[data-hand]").forEach((el, i) => {
@@ -561,7 +566,7 @@ export const Stage = Mount.makeStream(
 					}
 					// with the camera, the game waits until somebody is there to play it
 					if (!began || (camera && !blind && !anybody && time - touched > TOUCHED_SECONDS)) return
-					play.resize(wide())
+					play.resize(wide(), node.clientHeight || undefined)
 					const input = inputNow(dt)
 					for (const event of play.step(dt, input)) send({ _tag: "Happened", event })
 					if (play.version !== drawn) {

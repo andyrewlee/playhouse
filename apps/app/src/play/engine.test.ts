@@ -17,6 +17,7 @@ import {
 	type You,
 } from "@playhouse/curriculum"
 import { placeOf } from "./board"
+import { stepsFrom } from "./solving"
 import { HEIGHT, Play, STILL, type Input, type March, type PlayEvent } from "./engine"
 import { fromRound, wordSize } from "./questions"
 
@@ -303,6 +304,15 @@ describe("going to a place", () => {
 })
 
 describe("weighing", () => {
+	test("a hint lights up the biggest weight that still fits", () => {
+		const made = ready()
+		for (let i = 0; i < 3; i++) take(made, "Weigh it!")
+		for (let i = 0; i < 3; i++) {
+			for (const label of ["10", "10", "10", "Weigh it!"]) take(made, label)
+		}
+		expect(made.things.filter(({ glow }) => glow).map(({ item }) => item.label)).toEqual(["10"])
+	})
+
 	const ready = () => {
 		const made = play({ you: "hands", does: "touch", path: "still", aim: "weigh", width: 1600 })
 		for (let i = 0; i < 40; i++) made.step(1 / 30)
@@ -327,6 +337,24 @@ describe("weighing", () => {
 })
 
 describe("solving", () => {
+	test("always gives different steps to choose from, some of them no help", () => {
+		for (const [a, b, c, d] of [
+			[4, 0, 0, 36],
+			[1, 2, 0, 11],
+			[6, 0, 0, 54],
+			[3, 4, 1, 10],
+		] as const) {
+			const names = stepsFrom({ a, b, c, d }).map(({ name }) => name)
+			expect(names.length).toBeGreaterThanOrEqual(4)
+			expect(new Set(names).size).toBe(names.length)
+		}
+		const made = play({ you: "hands", does: "touch", path: "still", aim: "solve", width: 620 })
+		for (let i = 0; i < 40; i++) made.step(1 / 30)
+		const labels = made.things.map(({ item }) => item.label)
+		expect(labels).toHaveLength(4)
+		expect(new Set(labels).size).toBe(4)
+	})
+
 	test("does the same to both sides, never misses, and says how few steps would do", () => {
 		const made = play({ you: "hands", does: "touch", path: "still", aim: "solve", width: 1600 })
 		const { events } = run(made, "pointer")
@@ -336,7 +364,35 @@ describe("solving", () => {
 	})
 })
 
+describe("the order for a keyboard", () => {
+	test("is where things are, so the right one is first no more often than another", () => {
+		const choices = ["a", "b", "c", "d"].map((text) => ({ text }))
+		let first = 0
+		for (let seed = 1; seed <= 200; seed++) {
+			const made = new Play({
+				spec: { you: "hands" },
+				questions: [fromRound({ aim: "pick", say: "Which?", choices, answer: 1 })],
+				seed,
+			})
+			made.step(0.05)
+			if (made.isRight(made.things[0]!.key)) first++
+		}
+		expect(first).toBeGreaterThan(25)
+		expect(first).toBeLessThan(75)
+	})
+})
+
 describe("words to read while moving", () => {
+	test("fit in whatever they ride in", () => {
+		// measured in the app's own letters, as shares of their height, with the room there is in each
+		const wide = { "100": 1.82, "500": 1.82, "10³": 1.63, Weigh: 3.07 }
+		for (const [words, em] of Object.entries(wide)) {
+			expect(em * wordSize(words, "star")).toBeLessThanOrEqual(1.12)
+			expect(em * wordSize(words, "ball")).toBeLessThanOrEqual(1.25)
+		}
+		expect(wordSize("clock hands at 3:00", "star") * 3).toBeLessThanOrEqual(1)
+	})
+
 	const long = [
 		"a snowy mountaintop",
 		"the bottom of the sea",

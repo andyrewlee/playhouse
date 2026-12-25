@@ -16,6 +16,7 @@ import {
 	type Do,
 	type Move,
 	type Path,
+	type Holder,
 	type PlaySpec,
 	type You,
 } from "@playhouse/curriculum"
@@ -259,6 +260,8 @@ const PACE = { slow: 0.65, steady: 1, fast: 1.5 } as const
 const SIZE = { small: 0.78, medium: 1, big: 1.25 } as const
 /** The smallest words a child can read as they move: about 15 pixels on a phone. */
 const READABLE = 25
+/** The stage of a tablet or a computer, in pixels from top to bottom. */
+const USUAL_TALL = 600
 /** Letters to read among the answers before things slow down for them, and how far they do. */
 const EASY_LETTERS = 40
 const SLOWEST = 0.5
@@ -369,7 +372,7 @@ const MOVES_FOR: Readonly<
 }
 
 export interface PlayOptions {
-	readonly spec: Pick<PlaySpec, "you" | "do" | "things">
+	readonly spec: Pick<PlaySpec, "you" | "do" | "things" | "look">
 	readonly questions: readonly Question[]
 	/** A second player's own questions: the two take turns, and fill one score together. */
 	readonly second?: readonly Question[] | undefined
@@ -377,6 +380,7 @@ export interface PlayOptions {
 	readonly versus?: boolean | undefined
 	readonly seed: number
 	readonly width?: number
+	readonly tall?: number | undefined
 	/** Slower, for "reduce motion" and the gentle pace. */
 	readonly calm?: boolean
 	/** In a chair: no answer needs a jump. */
@@ -449,6 +453,9 @@ export class Play {
 	/** When each last came by, so that all of them do. */
 	private cameBy = new Map<string, number>()
 	private readonly seated: boolean
+	private readonly on: Holder
+	/** How high the stage is on the screen, in its pixels: things are bigger on a low one. */
+	private tall: number
 	/** Where the marker of a place is, and how long a body has stayed there. */
 	spot: Spot = [0, 0]
 	private stayed = 0
@@ -470,6 +477,7 @@ export class Play {
 		second,
 		seed,
 		width = 1600,
+		tall = USUAL_TALL,
 		calm = false,
 		seated = false,
 		versus = false,
@@ -477,6 +485,8 @@ export class Play {
 		this.calm = calm
 		this.racers = second === undefined ? [0, null] : versus ? [0, 1] : [0, null, 1, null]
 		this.seated = seated
+		this.on = spec.look?.on ?? "card"
+		this.tall = tall
 		this.you = spec.you
 		this.does = spec.do ?? "touch"
 		this.path = spec.things?.path ?? PATHS_FOR[spec.you][0]!
@@ -875,7 +885,7 @@ export class Play {
 		const lanes = this.waves || (this.you !== "hop" && ["fall", "rise", "arc"].includes(this.path))
 		if (!lanes || this.you === "body") return slots
 		const smallest = Math.min(
-			...this.offers().map(({ item }) => wordSize(wordsOf(item.visual) ?? "")),
+			...this.offers().map(({ item }) => wordSize(wordsOf(item.visual) ?? "", this.on)),
 		)
 		let n = slots
 		while (n > 2 && this.laneR(n) * smallest < READABLE) n--
@@ -885,7 +895,12 @@ export class Play {
 	/** How big a thing is when `n` come side by side. */
 	private laneR(n: number): number {
 		const share = this.waves || n <= 3 ? 0.42 : this.path === "arc" ? 0.62 : 0.7
-		return Math.min(150 * this.size, (share * this.width) / n)
+		return Math.min(this.biggest, (share * this.width) / n)
+	}
+
+	/** The biggest a thing is: on a phone on its side the stage is low, so it takes more of it. */
+	private get biggest(): number {
+		return 150 * this.size * clamp(USUAL_TALL / this.tall, 1, 2)
 	}
 
 	private layBins(q: Extract<Question, { aim: "sort" }>): void {
@@ -920,7 +935,7 @@ export class Play {
 				...offer,
 				move: this.countedBy(offer.key as Move),
 				wrong: false,
-				glow: this.misses >= 3 && offer.right,
+				glow: this.misses >= 3 && this.shines(offer.key),
 			}))
 			return
 		}
@@ -939,7 +954,7 @@ export class Play {
 				...offer,
 				move: moves[i]!,
 				wrong: false,
-				glow: this.misses >= 3 && offer.right,
+				glow: this.misses >= 3 && this.shines(offer.key),
 			}))
 			return
 		}
@@ -961,7 +976,9 @@ export class Play {
 			const here = new Set(this.things.map((thing) => base(thing.key)))
 			const hasRight = this.things.some((thing) => byKey.get(base(thing.key))?.right)
 			const fresh = offers.filter((offer) => !here.has(offer.key))
-			const pool = fresh.length > 0 ? fresh : this.endless ? offers : []
+			// two of the same step say nothing
+			const again = this.endless && this.question?.aim !== "solve"
+			const pool = fresh.length > 0 ? fresh : again ? offers : []
 			const rights = pool.filter((offer) => offer.right)
 			const from = !hasRight && rights.length > 0 ? rights : pool
 			const offer = from[Math.floor(this.rng() * from.length)]
@@ -981,6 +998,8 @@ export class Play {
 					out.slot,
 				)
 		}
+		// for the keyboard and a screen reader they go by where they are, not by which was put there first
+		this.things = this.things.toSorted((a, b) => a.slot - b.slot)
 	}
 
 	/** The moves that take the marker along, and the one that says it is there. */
@@ -1262,7 +1281,7 @@ export class Play {
 			r: 1,
 			held: 0,
 			wrong: false,
-			glow: this.misses >= 3 && offer.right,
+			glow: this.misses >= 3 && this.shines(offer.key),
 			carried: false,
 			born: this.time,
 			wrongUntil: 0,
@@ -1280,7 +1299,7 @@ export class Play {
 		const age = this.time - thing.born
 		const bottom = this.bins.length > 0 ? 780 : 970
 		const top = 30
-		const most = 150 * this.size
+		const most = this.biggest
 		if (this.you === "hop") {
 			const speed = 300 * this.pace
 			const r = Math.min(most, 105)
@@ -1708,6 +1727,15 @@ export class Play {
 		return this.offers().find((offer) => offer.key === base)?.right ?? false
 	}
 
+	/** What a hint lights up: of several weights that still fit the biggest, so nobody loads 7,000 ones. */
+	private shines(key: string): boolean {
+		const q = this.question
+		if (q?.aim !== "weigh" || !this.isRight(key)) return this.isRight(key)
+		const value = (each: string) => q.values[Number(each.slice(1))] ?? 0
+		const fits = this.offers().filter((offer) => offer.right)
+		return value(key.split("#")[0]!) === Math.max(...fits.map((offer) => value(offer.key)))
+	}
+
 	/** Where a thing goes, for "sort". */
 	binOf(key: string): number {
 		const q = this.question
@@ -2072,8 +2100,8 @@ export class Play {
 		}
 		for (const option of this.options) if (option.key === key) option.wrong = true
 		if (this.misses >= 3) {
-			for (const each of this.things) each.glow = this.bins.length === 0 && this.isRight(each.key)
-			for (const option of this.options) option.glow = option.right
+			for (const each of this.things) each.glow = this.bins.length === 0 && this.shines(each.key)
+			for (const option of this.options) option.glow = this.shines(option.key)
 		}
 		this.version++
 		this.events.push({ t: "wrong", label, say })
@@ -2101,7 +2129,8 @@ export class Play {
 	}
 
 	/** The screen changed shape. */
-	resize(width: number): void {
+	resize(width: number, tall = this.tall): void {
+		this.tall = tall
 		if (Math.abs(width - this.width) < 1) return
 		for (const hero of this.heroes) hero.x *= width / this.width
 		this.width = width

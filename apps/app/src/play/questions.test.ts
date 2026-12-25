@@ -21,7 +21,7 @@ import {
 import { Schema } from "effect"
 import { COURSE } from "../course/data"
 import { askFrom, movingGame, movingGames, wordsBy } from "../course/movinggames"
-import { Play } from "./engine"
+import { Play, STILL } from "./engine"
 import {
 	COUNTED_MOVING,
 	countsHere,
@@ -313,6 +313,42 @@ describe("made questions", () => {
 			expect([lesson.id, games[0]?.spec.ask.from]).not.toEqual([lesson.id, "words"])
 		}
 	}, 30_000)
+
+	test("every lesson's questions can all be answered, in each style in turn", () => {
+		const stuck: string[] = []
+		let n = 0
+		for (const lesson of COURSE.lessons.values())
+			for (let i = 0; i < 2; i++) {
+				const { id } = PLAY_STYLES[n++ % PLAY_STYLES.length]!
+				const game = movingGame(id, lesson)
+				if (!game) continue
+				const questions = questionsFor(game, askFrom(n, "steady"))
+				const play = new Play({ spec: game, questions, seed: n, width: n % 4 < 2 ? 1600 : 620 })
+				for (let t = 0; t < 6000 && play.phase !== "done"; t++) {
+					play.step(0.1)
+					if (play.phase !== "play") continue
+					if (play.placing) play.act(play.nextNudge)
+					else if (play.bins.length > 0 && play.things.length > 0) {
+						const { key } = play.things[0]!
+						play.act(key)
+						play.act(`bin:${play.binOf(key)}`)
+					} else {
+						const all = play.you === "body" ? play.options : play.things
+						// of weights that still fit, the biggest: they are kept from small to big
+						const right = [...all]
+							.toSorted((a, b) => b.key.localeCompare(a.key))
+							.find((each) => play.isRight(each.key))
+						if (right) play.act(right.key)
+						// one at a time comes by: march on to the next
+						else if (game.do === "march")
+							for (let s = 0; s < 4; s++)
+								play.step(0.1, { ...STILL, march: { steps: 1, on: true, froze: false } })
+					}
+				}
+				if (play.phase !== "done") stuck.push(`${id} ${lesson.id}: ${play.question?.say}`)
+			}
+		expect(stuck).toEqual([])
+	}, 60_000)
 
 	test("no lesson's game is over at once", () => {
 		const thin: string[] = []

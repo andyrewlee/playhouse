@@ -86,7 +86,7 @@ function NumberLine<M>(h: Html.H<M>, { board, spot, width }: BoardNow) {
 	const marks = marksOf(board.x)
 	const labels = marks.filter(({ named }) => named).map(({ value }) => written(board.x, value))
 	const apart = (right - left) / (marks.length - 1)
-	const size = fitting(labels, apart * (board.x.label ?? 1) * 0.86, 56)
+	const size = fitting(labels, apart * (board.x.label ?? 1) * 0.74, 56)
 	const at = placeOf(board, spot, width)
 	const name = board.tells ? nameOf(board, spot) : ""
 	const big = Math.min(76, (width * 0.5) / Math.max(1, name.length * LETTER))

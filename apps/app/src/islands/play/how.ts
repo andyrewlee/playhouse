@@ -159,6 +159,25 @@ function standing(spec: PlaySpec): How {
 	}
 }
 
+/** What a game that asks only one sort of thing asks for; a lesson's own questions are of several. */
+const ONE_SORT: Partial<Record<PlaySpec["ask"]["from"], Asking>> = {
+	race: "race",
+	sums: "make",
+	equations: "solve",
+	patterns: "pattern",
+	moves: "do",
+}
+/** What to do, for the page before a game and the pause in it. */
+export function howToStart(spec: PlaySpec, seated = false): How {
+	const asking = ONE_SORT[spec.ask.from]
+	return asking === undefined
+		? howTo(spec, seated)
+		: {
+				touch: howToAnswer(spec, asking, { seated, camera: false }),
+				camera: howToAnswer(spec, asking, { seated, camera: true }),
+			}
+}
+
 /** How a question of this sort is answered in this game: said once, before the first of its sort. */
 export function howToAnswer(
 	spec: PlaySpec,
@@ -185,7 +204,7 @@ export function howToAnswer(
 		case "order":
 			return `${how} Go in order, one after another.`
 		case "make":
-			return `${how} Keep adding until you make the number.`
+			return `${how.replaceAll("the right one", "the one you want")} Keep ${spec.ask.from === "sums" && spec.ask.base !== undefined ? "multiplying" : "adding"} until you make the number.`
 		case "race":
 			return `${how.replaceAll("the right one", "the one you want")} Whoever lands on the number exactly gets there first.`
 		case "do":

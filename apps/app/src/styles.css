@@ -521,6 +521,23 @@
 	.sp-choice > .pic > .pic-model {
 		max-width: none;
 	}
+	/* One thing above a game is as high as its place there. */
+	.play-show .pic > .pic-svg:not(.pic-model) {
+		width: auto;
+		max-width: 100%;
+		height: clamp(70px, 15vh, 130px);
+	}
+	/* In a thing to get, a group is in the middle, in rows of five all the same. */
+	.play .pic:has(> .pic-group) {
+		align-items: center;
+	}
+	.play .pic-group:not(:has(> :nth-child(6))) {
+		display: flex;
+		justify-content: center;
+	}
+	.play .pic-group:not(:has(> :nth-child(6))) > span {
+		width: 18%;
+	}
 	.play-show .pic-model {
 		width: min(92vw, 460px);
 		max-width: none;

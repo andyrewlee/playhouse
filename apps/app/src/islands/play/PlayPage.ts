@@ -51,7 +51,7 @@ import { PictureArt } from "../shared/Pic"
 import { sx } from "../sx"
 import { powersAloud } from "../../play/adding"
 import { BoardView, ScaleView } from "./BoardView"
-import { howTo, howToAnswer, MOVE_SIGNS, MOVE_WORDS, SEATED_WORDS } from "./how"
+import { howToAnswer, howToStart, MOVE_SIGNS, MOVE_WORDS, SEATED_WORDS } from "./how"
 import { findPartner, GROWN_UP, keepFor, pairOf, type Pair, type Partner } from "./partner"
 
 export const PlayProps = Schema.Struct({
@@ -666,7 +666,7 @@ function Ready(
 	}: { readonly seated: boolean; readonly kids: readonly Kid[]; readonly run: Run | null },
 ) {
 	const { spec } = props
-	const how = howTo(spec, seated)
+	const how = howToStart(spec, seated)
 	return h.div.class("celebrate").children(
 		spec.look?.hero &&
 			sx(h.div, undefined, s.readyHero)
@@ -767,16 +767,31 @@ const Over = (h: H, props: PlayProps, model: PlayModel, run: Run | null) =>
 			),
 		)
 
+interface FaceFit {
+	/** What the size of its words is a share of. */
+	readonly unit?: string
+	readonly on?: Holder
+	/** The size its words have, when it has to be that of others beside it. */
+	readonly size?: number
+}
 /** Pictures that need more room above the game than a word or one thing does. */
 const tall = (show: Visual) =>
 	show.t === "course" ? show.v.model !== undefined : show.t === "group" && show.n > 10
 
-const Face = (h: H, visual: Visual, unit = "var(--r)") => {
+/** The words above a game and on the boxes have a line to themselves: only a long one is smaller. */
+function showSize(visual: Visual): number | undefined {
+	const words = wordsOf(visual)
+	if (words === null) return undefined
+	const longest = Math.max(...words.split(/\s+/).map((word) => word.length))
+	return Math.min(0.95, 2.5 / Math.max(longest, Math.sqrt(words.length * 2.4)))
+}
+
+const Face = (h: H, visual: Visual, { unit = "var(--r)", on, size }: FaceFit = {}) => {
 	const words = wordsOf(visual)
 	return words === null
 		? sx(h.span, undefined, s.picture).children(Art(h, visual, { place: "choice" }))
 		: sx(h.span, undefined, s.words)
-				.style({ fontSize: `calc(${unit} * ${wordSize(words).toFixed(3)})` })
+				.style({ fontSize: `calc(${unit} * ${(size ?? wordSize(words, on)).toFixed(3)})` })
 				.children(words)
 }
 
@@ -801,6 +816,8 @@ function Game(
 	const checking = model.camera && !model.began
 	const waiting = watching && model.began && model.seen !== true && !paused
 	const sorting = (snap?.bins.length ?? 0) > 0
+	/** The boxes stand in a row, so their names are all of one size. */
+	const binSize = Math.min(...(snap?.bins ?? []).map(({ visual }) => showSize(visual) ?? 0.95))
 	return sx(h.div, "play", s.page).children(
 		sx(h.div, undefined, s.top).children(
 			HoldButton(h, {
@@ -858,7 +875,7 @@ function Game(
 		snap?.show &&
 			sx(h.div, "play-show", s.show, tall(snap.show) && s.showTall)
 				.key(`show-${snap.index}-${snap.again}-${snap.got}`)
-				.children(Face(h, snap.show, "4.6rem")),
+				.children(Face(h, snap.show, { unit: "4.6rem", size: showSize(snap.show) })),
 		snap?.scale && ScaleView(h, snap.scale),
 		sx(h.div, "play-stage", s.stage, places[place], kidFocus.ring)
 			.key(`stage-${model.seed}-${model.camera}`)
@@ -895,13 +912,20 @@ function Game(
 						.style(DECOR[i % DECOR.length]!)
 						.children(PictureArt(h, name)),
 				),
-				paused && Paused(h, howTo(spec, seated)[watching ? "camera" : "touch"], model.quiet),
+				paused && Paused(h, howToStart(spec, seated)[watching ? "camera" : "touch"], model.quiet),
 				// what there is to get is put away for the pause: nobody can study it, or press it
 				...(paused
 					? []
 					: [
 							snap?.bins.map((bin) =>
-								sx(h.button, "play-bin", s.bin, kidFocus.ring)
+								sx(
+									h.button,
+									"play-bin",
+									s.bin,
+									// what is thrown up comes from behind the boxes, not in front of their names
+									spec.things?.path === "arc" && s.inFront,
+									kidFocus.ring,
+								)
 									.key(bin.key)
 									.attrs({
 										type: "button",
@@ -909,7 +933,7 @@ function Game(
 										"aria-label": `Put it in ${bin.label}`,
 									})
 									.style({ left: `${bin.left * 100}%`, width: `${bin.width * 100}%` })
-									.children(Face(h, bin.visual, "4.4vh")),
+									.children(Face(h, bin.visual, { unit: "4.4vh", size: binSize })),
 							),
 							snap?.board && BoardView(h, snap.board, snap.say),
 							snap &&
@@ -936,7 +960,7 @@ function Game(
 									})
 									.children(
 										sx(h.span, undefined, s.face, on === "star" && s.faceInStar).children(
-											Face(h, thing.visual),
+											Face(h, thing.visual, { on }),
 										),
 									),
 							),
@@ -1037,7 +1061,7 @@ const Options = (h: H, snap: Snap, moveWords: Readonly<Record<Move, string>>) =>
 					"aria-label": `${option.label}: ${moveWords[option.move as Move]}`,
 				})
 				.children(
-					sx(h.span, undefined, s.optionFace).children(Face(h, option.visual, "4.4rem")),
+					sx(h.span, undefined, s.optionFace).children(Face(h, option.visual, { unit: "4.4rem" })),
 					sx(h.span, undefined, s.moveSign)
 						.attr("aria-hidden", "true")
 						.children(`${MOVE_SIGNS[option.move as Move]} ${moveWords[option.move as Move]}`),
@@ -1068,6 +1092,8 @@ const shake = stylex.keyframes({
 })
 
 const PHONE = "@media (max-width: 640px)"
+/** A phone on its side. */
+const SIDEWAYS = "@media (orientation: landscape) and (max-height: 560px)"
 
 const s = stylex.create({
 	page: {
@@ -1205,6 +1231,7 @@ const s = stylex.create({
 		"--r": "7vh",
 		"--tap": "10vh",
 	},
+	inFront: { zIndex: 1, backgroundColor: "#fff" },
 	hero: {
 		position: "absolute",
 		left: 0,
@@ -1256,10 +1283,10 @@ const s = stylex.create({
 	options: {
 		position: "absolute",
 		inset: 0,
-		padding: 16,
+		padding: { default: 16, [SIDEWAYS]: 8 },
 		display: "flex",
-		flexWrap: "wrap",
-		gap: 16,
+		flexWrap: { default: "wrap", [SIDEWAYS]: "nowrap" },
+		gap: { default: 16, [SIDEWAYS]: 10 },
 		alignItems: "center",
 		justifyContent: "center",
 	},
@@ -1267,23 +1294,33 @@ const s = stylex.create({
 		flexGrow: 1,
 		flexShrink: 1,
 		flexBasis: 150,
+		minWidth: 0,
+		maxHeight: "100%",
 		maxWidth: 340,
 		minHeight: "min(46%, 260px)",
 		borderWidth: 0,
 		borderRadius: 28,
-		padding: 14,
+		padding: { default: 14, [SIDEWAYS]: 8 },
 		backgroundColor: "#fff",
 		boxShadow: "0 6px 0 rgba(0, 0, 0, 0.14)",
 		display: "flex",
 		flexDirection: "column",
 		alignItems: "center",
 		justifyContent: "space-between",
-		gap: 10,
+		gap: { default: 10, [SIDEWAYS]: 4 },
 		cursor: "pointer",
 		color: "#1f2b2d",
 		"--r": "4.4rem",
 	},
-	optionFace: { flexGrow: 1, width: "100%", minHeight: 0, display: "grid", placeItems: "center" },
+	optionFace: {
+		flexGrow: 1,
+		width: "100%",
+		// a picture is as high as it is wide, and its move has to fit under it
+		maxWidth: { default: "56cqh", [SIDEWAYS]: "44cqh" },
+		minHeight: 0,
+		display: "grid",
+		placeItems: "center",
+	},
 	moveSign: { fontSize: "1.3rem", fontWeight: 800 },
 	mirror: {
 		position: "absolute",

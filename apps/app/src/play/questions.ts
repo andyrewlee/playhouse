@@ -18,6 +18,7 @@ import {
 	type Move,
 	type PlayRound,
 	type FreshProblem,
+	type Holder,
 	type PlaySpec,
 	type UnitWord,
 	type Visual as CourseVisual,
@@ -153,11 +154,44 @@ export function wordsOf(visual: Visual): string | null {
 	return String(v.letter ?? v.numeral ?? v.text ?? "") || null
 }
 
-/** How big words can be drawn in a thing, as a share of its radius: smaller the more there are. */
-export function wordSize(words: string): number {
-	const longest = Math.max(...words.split(/\s+/).map((word) => word.length))
-	const across = Math.max(longest, Math.sqrt(words.length * 2.4))
-	return Math.min(0.95, 2.5 / across)
+/** The room for words in each, as shares of its radius: a star has points, and a rim takes some. */
+const ROOM: Readonly<Record<Holder, readonly [across: number, down: number]>> = {
+	bubble: [1.45, 1.45],
+	balloon: [1.45, 1.45],
+	none: [1.45, 1.45],
+	card: [1.32, 1.35],
+	cloud: [1.32, 1.3],
+	ball: [1.18, 1.18],
+	star: [1.06, 0.95],
+}
+/** About how wide some letters are, of their height. */
+const widthOf = (words: string): number =>
+	Array.from(words).reduce(
+		(sum, c) =>
+			sum +
+			(/[mwMW%]/.test(c) ? 0.98 : /[iljtfrI.,:;'!|()]/.test(c) ? 0.42 : c === " " ? 0.3 : 0.66),
+		0,
+	)
+const LINE = 1.08
+
+/** How big words can be drawn in a thing, as a share of its radius: as big as all of them fit. */
+export function wordSize(words: string, on: Holder = "bubble"): number {
+	const [across, down] = ROOM[on]
+	const each = words.split(/\s+/).map(widthOf)
+	const fits = (size: number) => {
+		let lines = 1
+		let used = 0
+		for (const width of each) {
+			if (width * size > across) return false
+			const more = used === 0 ? width : used + 0.3 + width
+			if (more * size <= across) used = more
+			else [lines, used] = [lines + 1, width]
+		}
+		return lines * LINE * size <= down
+	}
+	let size = 0.95
+	while (size > 0.12 && !fits(size)) size -= 0.01
+	return size
 }
 
 /** The longest name that still reads on something that moves. */
@@ -350,7 +384,10 @@ export function fromScreens(lesson: CourseLesson): Question[] {
 				if (s.target >= 1 && s.target <= 20 && A_NUMBER.test(s.say))
 					out.push({
 						aim: "do",
-						say: s.say,
+						// the frames are in the lesson
+						say: s.say
+							.replace(/\bput (them|it) (on|in) the (ten )?frames?\. ?/i, "")
+							.replace(/ (on|in) the (ten )?frames?\b/i, ""),
 						times: s.target,
 						from: 1,
 						by: 1,
