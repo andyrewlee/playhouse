@@ -49,7 +49,7 @@ About 5 minutes.
 
 **Do:** Your child stands on 9. Say the problem: 16 - 9.
 
-**Say:** "9 and 16 are close. Hop up from 9 to 16 and count your hops. How many to 10? How many from 10 to 16?"
+**Say:** "Going back 9 is a long way. Hop up from 9 to 16 and count your hops. How many to 10? How many from 10 to 16?"
 
 **Your child:** "1 to get to 10, then 6 more. 7 hops." Watch for "16!", the number they landed on. Ask "Is the answer where you stand, or how many hops you took?" If they say "But hopping up is adding!", cover 1 to 9: "Those 9 are taken away. What's left?" It's the 7 numbers from 10 to 16.
 
@@ -129,7 +129,7 @@ You play a robot that writes its steps. For 14 - 6, write: "Step 1: 14 - 4 = 10.
 1. "What is 13 - 6?" **Answer:** 7 (6 + 7 = 13)
 2. "What is 15 - 9? What adding fact helps?" **Answer:** 6 (9 + 6 = 15)
 3. "What is 12 - 5? Go back to ten." **Answer:** 7 (12 - 2 is 10, then 3 more back)
-4. "The movie starts in 17 minutes. We've waited 8. How many more minutes?" **Answer:** 9 (8 + 9 = 17)
+4. "The whole wait for the movie is 17 minutes. We've waited 8. How many more minutes?" **Answer:** 9 (8 + 9 = 17)
 
 **Mastery:** 3 of 4 correct, without counting back by ones. If not yet, play Back to Ten Race for a few days and try again.
 

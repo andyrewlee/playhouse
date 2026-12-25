@@ -37,7 +37,7 @@ About 7 minutes.
 
 ### Step 2. Act it out: the missing change (4 min)
 
-**Do:** Tell: "Your cousin had 36 trading cards. She got some for her birthday. Now she has 42. How many did she get?" Your child builds 36 with 3 bags and 6 loose beans, then adds loose beans one at a time until there are 42, keeping the new beans in a separate pile.
+**Do:** Tell: "A girl had 36 trading cards. She got some for her birthday. Now she has 42. How many did she get?" Your child builds 36 with 3 bags and 6 loose beans, then adds loose beans one at a time until there are 42, keeping the new beans in a separate pile.
 
 **Say:** "Which beans are the birthday cards? How many is that?"
 
@@ -60,7 +60,7 @@ About 7 minutes.
 
 **Say:** "Which number is the whole? Which part is missing?"
 
-**Your child:** "40 + ? = 60, 20 yellow." For the books, many children say "19, because they were put away." Ask "If we put the 7 books back on the cart, how many would be there?" The ? is the whole: draw it on top, with 26 and 7 inside. "26 + 7 = 33." Crayons: "45 + 3 = 48."
+**Your child:** "40 + ? = 60, 20 yellow." For the books, many children say "19, because they were put away." Ask "If we put the 7 books back on the cart, how many would be there?" The ? is the whole: draw it on top, with 26 and 7 inside. "26 + 7 = 33." Both ? - 7 = 26 and 26 + 7 = ? fit this story. Crayons: "45 + 3 = 48."
 
 ### Step 5. Sort: start, change or end? (3 min)
 

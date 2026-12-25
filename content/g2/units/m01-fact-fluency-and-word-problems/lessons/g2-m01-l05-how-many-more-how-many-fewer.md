@@ -61,7 +61,7 @@ About 5 minutes.
 
 **Your child:** Many children agree with Teddy at first. Ask "Who has more, the big jar or the blue jar? So whose bar is longer?" Then: "The big jar has more, so the blue jar has 6 fewer. 41 take away 1 is 40, then 5 more is 35."
 
-**Do:** Your child draws it: the big jar's long bar with 41, the blue jar's shorter bar with ?, and the extra piece of 6. Write 41 - 6 = 35. Then: "The red box has 15 crayons. It has 7 fewer crayons than the green box. How many in the green box?" (22) If they say 8, they heard "fewer" and took away. Ask again, "Who has more?"
+**Do:** Your child draws it: the big jar's long bar with 41, the blue jar's shorter bar with ?, and the extra piece of 6. Write 41 - 6 = 35. If that was hard, stop here and keep the next story for the start of Day 2. If not: "The red box has 15 crayons. It has 7 fewer crayons than the green box. How many in the green box?" (22) If they say 8, they heard "fewer" and took away. Ask again, "Who has more?"
 
 ### Step 5. Retell: say it with "fewer" (3 min)
 

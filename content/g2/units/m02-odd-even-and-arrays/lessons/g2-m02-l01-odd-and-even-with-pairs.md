@@ -97,8 +97,8 @@ The app game shows socks and shoes lined up in pairs, just like Step 2. Before y
 ## If your child is ready for more
 
 - Hide a group under a cup and say only "8 pairs and 1 left over." Your child says the number (17) and whether it is odd or even.
-- Ask: "Put an odd group with another odd group, like 5 and 7. Odd or even? Try 3 and 9. What do you notice?"
-- Ask why one more button always flips odd to even and even to odd.
+- Ask: "Put an odd group with another odd group, like 5 and 7. Odd or even? Try 3 and 9. What do you notice?" (Always even: the two leftovers become a pair.)
+- Ask why one more button always flips it. (It joins the leftover, or it becomes the leftover.)
 
 ## Computer science twist
 

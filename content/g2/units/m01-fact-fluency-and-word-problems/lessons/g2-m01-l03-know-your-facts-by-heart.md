@@ -61,9 +61,9 @@ About 10 minutes, once.
 
 ### Step 5. Flip: one fact, four facts (2 min)
 
-**Do:** Pick a card from Know it, such as 8 + 6 = 14. Draw a triangle on paper with 14 at the top and 8 and 6 at the bottom corners.
+**Do:** Pick a card that isn't a double, such as 8 + 6 = 14, from either box. Draw a triangle on paper with 14 at the top and 8 and 6 at the bottom corners.
 
-**Say:** "You know 8 + 6 = 14. What are the other three facts made from these three numbers?"
+**Say:** "8 + 6 = 14. What are the other three facts made from these three numbers?"
 
 **Your child:** "6 + 8 = 14, 14 - 8 = 6, 14 - 6 = 8." A common slip is 14 - 4 = 10. Point to the triangle: "Is 4 one of our three numbers?"
 
@@ -77,7 +77,7 @@ About 10 minutes, once.
 
 ## Day 2: Practice
 
-Start with two minutes of Learning cards. Then your child works the printed page, from memory if they can or with a trick if they need one. Put a dot by any fact that needed a trick, to add to tomorrow's two minutes.
+Start with two minutes of Learning cards. Then your child works the printed page, from memory if they can or with a trick if they need one. Read the stories aloud if reading is slow. Put a dot by any fact that needed a trick, to add to tomorrow's two minutes.
 
 1. 4 + 5
 2. Esi has 3 goldfish and 8 guppies in her tank. How many fish? 3 + 8

@@ -58,12 +58,12 @@ About 5 minutes.
 ### Step 4. Plan: find the hidden question first (5 min)
 
 **Do:** Tell two stories. For each, your child says the hidden question out loud before writing anything, then writes two equations.
-"Your aunt picked 12 apples in the morning and 9 in the afternoon. Then she gave 5 to a neighbor. How many apples does she have now?"
+"A farmer picked 12 apples in the morning and 9 in the afternoon. Then the farmer gave 5 to a neighbor. How many apples does the farmer have now?"
 "Ines has 9 red cars and 8 blue cars. Her cousin has 30 cars. How many more cars does her cousin have than Ines?"
 
 **Say:** "Before any numbers: what do you need to find out first?"
 
-**Your child:** "How many apples she picked in all. 12 + 9 is 21, then 21 - 5 is 16." For the cars: "How many cars Ines has. 9 + 8 is 17. Then 17 up to 20 is 3, and 10 more to 30, so 13." A common stop is "21!" Ask "Is that the end of the story? Read the question again."
+**Your child:** "How many apples were picked in all. 12 + 9 is 21, then 21 - 5 is 16." For the cars: "How many cars Ines has. 9 + 8 is 17. Then 17 up to 20 is 3, and 10 more to 30, so 13." A common stop is "21!" Ask "Is that the end of the story? Read the question again."
 
 ### Step 5. Check: does it make sense? (3 min)
 
@@ -71,7 +71,7 @@ About 5 minutes.
 
 **Say:** "Without solving, could these be right? How can you tell?"
 
-**Your child:** "26 can't be, she gave some away, so it has to be less than 21." "47 is more than the cousin even has." If they start solving instead, say "No math yet. Is it too big or too small?"
+**Your child:** "26 can't be, some were given away, so it has to be less than 21." "47 is more than the cousin even has." If they start solving instead, say "No math yet. Is it too big or too small?"
 
 ## Day 2: Practice
 
@@ -86,7 +86,7 @@ Read each story aloud. Your child says the hidden question, writes two equations
 7. A farm stand has 45 apples. 20 are sold in the morning and 15 in the afternoon. How many apples are left?
 8. Some kids were on the playground. 7 more kids came. Then 5 kids went home. Now there are 16 kids. How many kids were on the playground at first?
 
-**Answer key:** 1. 18 (10 + 5 = 15, 15 + 3 = 18). 2. 10 (20 - 4 = 16, 16 - 6 = 10). 3. 21 (14 - 5 = 9, 9 + 12 = 21). 4. 10 (12 + 8 = 20, 30 - 20 = 10). 5. 6 (8 + 7 = 15, 15 + ? = 21). 6. 8 (26 + 4 = 30, 30 - ? = 22). 7. 10 (45 - 20 = 25, 25 - 15 = 10). 8. 14 (work backward: 16 + 5 = 21, 21 - 7 = 14).
+**Answer key:** 1. 18 (10 + 5 = 15, 15 + 3 = 18). 2. 10 (20 - 4 = 16, 16 - 6 = 10; or 4 + 6 = 10, 20 - 10 = 10). 3. 21 (14 - 5 = 9, 9 + 12 = 21). 4. 10 (12 + 8 = 20, 30 - 20 = 10). 5. 6 (8 + 7 = 15, 15 + ? = 21). 6. 8 (26 + 4 = 30, 30 - ? = 22). 7. 10 (45 - 20 = 25, 25 - 15 = 10; or 20 + 15 = 35, 45 - 35 = 10). 8. 14 (work backward: 16 + 5 = 21, 21 - 7 = 14).
 
 In the app game, ask "What's the hidden question?" before each tap.
 

@@ -43,7 +43,7 @@ About 5 minutes.
 
 **Say:** "Look at the answers. What do you notice? So what is 10 + 10?"
 
-**Your child:** "They go up by 2. 20." A common slip is 8 + 8 = 18. Build 8 + 8 next to 9 + 9: "Which has more? How many more?"
+**Your child:** "They go up by 2. 20." If your child counts every penny, point to the top row of 5 on each frame: "5 and 5 is 10. How many are left underneath?" A common slip is 8 + 8 = 18. Build 8 + 8 next to 9 + 9: "Which has more? How many more?"
 
 ### Step 3. Cover one: find the double inside (4 min)
 
@@ -51,7 +51,7 @@ About 5 minutes.
 
 **Say:** "What double do you see now? So what is 7 + 8?"
 
-**Your child:** "7 + 7 is 14, and 1 more, 15." If they say 13, they took 1 away. Lift your finger: "Is this bean still here? So more than 14 or less?"
+**Your child:** "7 + 7 is 14, and 1 more, 15." "8 + 8 is 16, so 1 less" is just as good. If they say 13, they took 1 away. Lift your finger: "Is this bean still here? So more than 14 or less?"
 
 **Do:** Try 6 + 7 the same way, then 5 + 6 with no beans.
 
