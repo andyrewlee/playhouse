@@ -130,7 +130,7 @@ These games are for play time, on top of the 15-minute lessons. This is the firs
 
 **How to play**
 
-1. Take turns being the flasher. Hold a dot card face down, say "Ready... flash!" and show it for about 2 seconds, then hide it.
+1. Take turns showing the cards. Hold a dot card face down, say "Ready... flash!" and show it for about 2 seconds, then hide it.
 2. Before answering, the guesser chooses: answer now for 2 points, or ask for a second flash and answer for 1 point.
 3. The guesser says how many and how they saw it ("two on top and two on the bottom"). Turn the card over and count to check. Right answers earn the points; a wrong answer earns nothing.
 4. Swap roles after each card. The first to 10 points wins.

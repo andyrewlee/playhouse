@@ -50,6 +50,12 @@ After each unit, spend one session on the unit check, on the unit's page. The ye
 
 **Already knows it.** Play the lesson's "Quick check" first. If they get all of it on their own, skip the steps, play one of the lesson's games or an idea from "If your child is ready for more", and take the next lesson tomorrow.
 
+**Ahead in one, behind in another.** Each subject goes at its own speed. A child can be in the teen numbers while the letters are still new. "When reading is slow to come" and "When math is slow to come", in this guide, say what to change in the slow one.
+
+**Cries when it isn't perfect, or when the plan changes.** Say the plan before you start: "First we count, then we play the game." If something has to change, say so before it does. Before a guess, say "A guess can't be wrong. We'll check it." Get one wrong yourself, shrug and fix it. If losing brings tears, play the game on one team, with Teddy on the other.
+
+**Two grown-ups teaching.** After each lesson write one line and leave it in the lesson box: which day of the lesson, the step where you stopped, what was hard. Whoever teaches next reads that line first, then the lesson. Say the words printed there, so your child hears it the same way from both of you.
+
 **Stop** when your child is silly, upset or staring out of the window, even in the middle of a step. A steady ten minutes beats a tired thirty. On a bad day, read a story and call it done.
 
 ## Food and small things

@@ -98,7 +98,7 @@
         "picture": "star",
         "hints": [
           "How many are there after the ten?",
-          "Start at ten and count on, one number for each extra."
+          "Picture the 4 card sliding onto the zero of the 10 card. What does it say?"
         ]
       },
       {
@@ -112,7 +112,7 @@
         "picture": "apple",
         "hints": [
           "How many are there after the ten?",
-          "Start at ten and count on, one number for each extra."
+          "Picture the 7 card sliding onto the zero of the 10 card. What does it say?"
         ]
       },
       {
@@ -126,7 +126,7 @@
         "picture": "ball",
         "hints": [
           "How many are there after the ten?",
-          "Start at ten and count on, one number for each extra."
+          "Picture the 1 card sliding onto the zero of the 10 card. What does it say?"
         ]
       },
       {
@@ -140,7 +140,7 @@
         "picture": "duck",
         "hints": [
           "How many are there after the ten?",
-          "Start at ten and count on, one number for each extra."
+          "Picture the 9 card sliding onto the zero of the 10 card. What does it say?"
         ]
       },
       {
@@ -156,7 +156,7 @@
         "picture": "cookie",
         "hints": [
           "Is one full ten frame enough to make 13?",
-          "Count on from ten up to 13, one finger for each number."
+          "Pull the 13 card apart. Which little card was hiding the zero?"
         ]
       },
       {
@@ -172,7 +172,7 @@
         "picture": "cookie",
         "hints": [
           "Is one full ten frame enough to make 16?",
-          "Count on from ten up to 16, one finger for each number."
+          "Pull the 16 card apart. Which little card was hiding the zero?"
         ]
       },
       {
@@ -187,7 +187,7 @@
         "resultFirst": true,
         "hints": [
           "Is one full ten frame enough to make 18?",
-          "Count on from ten up to 18, one finger for each number."
+          "Pull the 18 card apart. Which little card was hiding the zero?"
         ]
       },
       {
@@ -202,7 +202,7 @@
         "resultFirst": true,
         "hints": [
           "Is one full ten frame enough to make 12?",
-          "Count on from ten up to 12, one finger for each number."
+          "Pull the 12 card apart. Which little card was hiding the zero?"
         ]
       },
       {
@@ -231,8 +231,8 @@
         "options": [{"numeral": 103}, {"numeral": 31}, {"numeral": 13}],
         "answer": 2,
         "hints": [
-          "What number comes right after ten?",
-          "Start at ten and count on 3 more."
+          "Do you put the 3 card beside the 10 card, or on top of the zero?",
+          "Slide the 3 onto the zero. What does it say now?"
         ]
       },
       {

@@ -132,7 +132,7 @@ That is about 10 to 12 letter attempts. Stop while your child still wants more. 
 
 **A week of letters:** Monday new letter 1, Tuesday new letter 2, Wednesday new letters 3 (and 4), Thursday numeral day, Friday (game day) a 5-minute dictation game: your child writes the letter you say on a whiteboard and then gets to dictate one to you.
 
-**What to say and not say.** Praise starting at the top and the strokes ("You pulled straight down!"), not neatness. Don't correct every reversal: model the right form next to your child's and move on. Don't force a grip. Tell your pediatrician or an occupational therapist if their hand tires or hurts quickly, they still grip in a fist, or they strongly avoid all hand activities.
+**What to say and not say.** Praise starting at the top and the strokes ("You pulled straight down!"), not neatness. Don't correct every reversal: model the right form next to your child's and move on. Don't force a grip. If your child holds the crayon in a fist, hand them a piece as short as the end of your thumb: there is no room for a fist, so the fingertips take over. Tell your pediatrician or an occupational therapist if their hand tires or hurts quickly, they still grip in a fist, or they strongly avoid all hand activities.
 
 ---
 

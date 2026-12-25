@@ -149,7 +149,7 @@ Two players. On your turn, grab a small handful of beans. Fill your ten frame fi
 
 **You need:** bare feet and hands
 
-Take turns. The flasher sits with both feet up, ten toes showing, and holds up some fingers behind their back. On "Go!" the fingers come out. The other player says the number: "Ten toes and 3 fingers is thirteen." A right answer is a point; then swap. First to 5 points picks the next game.
+Take turns. One player sits with both feet up, ten toes showing, and holds up some fingers behind their back. On "Go!" the fingers come out. The other player says the number: "Ten toes and 3 fingers is thirteen." A right answer is a point; then swap. First to 5 points picks the next game.
 
 ## Connect to life
 

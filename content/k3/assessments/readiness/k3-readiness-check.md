@@ -1731,7 +1731,7 @@ If it's more than two, or if most of Reading Foundational Skills is still 'not y
 - Keep reading together every day, and let them read their decodable mini-books to you, a pet or a toy.
 
 **K.CC.A.1**: Count to 100 by ones and by tens.
-- Revisit: k3-m01-l01, k3-m08-l03, k3-m08-l04, k3-m10-l06
+- Revisit: k3-m08-l01, k3-m08-l02, k3-m08-l03, k3-m08-l04
 - Counting walks: count steps up the stairs or to the mailbox, by ones; then count by tens as you clap (10, 20, 30...).
 - Hundred chart hop (k3-pr-hundred-chart): they drop a button on a number, you both count on from there to the end of the row.
 
@@ -1741,7 +1741,7 @@ If it's more than two, or if most of Reading Foundational Skills is still 'not y
 - Number path race (k3-pr-number-path-game): they count on from their pawn's square, never from 1.
 
 **K.CC.A.3**: Write numbers 0 to 20; represent a number of objects with a written numeral 0-20 (0 = no objects).
-- Revisit: k3-m02-l01, k3-m02-l03, k3-m08-l06, k3-m09-l04
+- Revisit: k3-m02-l01, k3-m02-l02, k3-m02-l03, k3-m08-l06
 - Numeral writing with a finger in salt, sand or shaving cream, then on paper (k3-pr-number-writing). Say the start dot and the stroke out loud.
 - Count-and-label: count a handful of pasta, write the number on a sticky note, check together. Include an empty bowl for 0.
 
@@ -1761,7 +1761,7 @@ If it's more than two, or if most of Reading Foundational Skills is still 'not y
 - Staircase: build towers of 1 to 10 cubes side by side and talk about how each is one more.
 
 **K.CC.B.5**: Count to answer how many for up to 20 things in a line, array or circle, or up to 10 scattered; given a number 1-20, count out that many objects.
-- Revisit: k3-m01-l03, k3-m02-l06, k3-m05-l01, k3-m09-l04
+- Revisit: k3-m01-l03, k3-m02-l05, k3-m02-l06, k3-m09-l04
 - Quick looks with dot cards (k3-pr-dot-cards): flash for 2 seconds, 'How many? How did you see it?'
 - Snack counting: 'Count out 8 crackers for your plate.' Then line them up, make a circle, and count again.
 
@@ -1776,12 +1776,12 @@ If it's more than two, or if most of Reading Foundational Skills is still 'not y
 - Number line check: find both numbers on the number line (k3-pr-number-line-0-10); the one further along is greater.
 
 **K.OA.A.1**: Represent addition and subtraction with objects, fingers, mental images, drawings, sounds, acting out, verbal explanations, expressions or equations.
-- Revisit: k3-m06-l01, k3-m07-l01, k3-m07-l03, k3-m07-l04
+- Revisit: k3-m06-l01, k3-m06-l04, k3-m07-l01, k3-m07-l03
 - Act it out: toys on a story mat (k3-pr-story-mats) join or leave; they tell what happened with fingers, a drawing and then an equation card (k3-pr-equation-cards).
 - Draw and cross out: draw 6 balloons, cross out 2 that pop, say 'six take away two is four'.
 
 **K.OA.A.2**: Solve addition and subtraction word problems, and add and subtract within 10, using objects or drawings.
-- Revisit: k3-m06-l02, k3-m07-l04, k3-m07-l05, k3-m07-l07
+- Revisit: k3-m06-l02, k3-m06-l03, k3-m07-l02, k3-m07-l07
 - Story problem time at snack or bath: 'You have 4 ducks, 2 more swim over. How many now?' They solve with toys or a drawing.
 - Story mats (k3-pr-story-mats) with counters: you tell, they act out, then you swap roles and they tell one.
 
@@ -1996,7 +1996,7 @@ If it's more than two, or if most of Reading Foundational Skills is still 'not y
 - Sound hunt: find something in the house for each letter card.
 
 **RF.K.3b**: Associate the long and short sounds with the common spellings for the five major vowels.
-- Revisit: k3-f01-l03, k3-f09-l02, k3-f09-l03, k3-f09-l04
+- Revisit: k3-f01-l03, k3-f08-l01, k3-f09-l01, k3-f09-l02
 - Build and read words with letter tiles (k3-pr-letter-tiles), vowels in red; change only the vowel.
 - Read word cards (k3-pr-word-cards) for the vowel that's wobbly, then match them to picture cards.
 
