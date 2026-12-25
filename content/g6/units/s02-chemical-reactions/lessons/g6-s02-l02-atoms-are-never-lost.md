@@ -65,11 +65,11 @@ About 10 minutes.
 
 ### Step 4. Catch it: a balloon on the bottle (9 min)
 
-**Do:** Glasses on. Put the 8 grams of baking soda in the bottle. Your child holds the balloon ready. **Adult only:** pour half a cup of vinegar through the funnel and pull the funnel out. Your child stretches the balloon over the neck at once. Swirl gently and watch.
+**Do:** Glasses on. With a dry funnel, tip the 8 grams of baking soda into the balloon. Pour half a cup of vinegar into the bottle. Your child stretches the balloon over the neck, with its heavy end hanging down the side so that no powder falls in yet. **Adult only:** hold the balloon tight on the neck, and lift its end so that the powder drops in. Swirl gently and watch.
 
 **Say:** "What's filling the balloon? Where was it a minute ago?"
 
-**Your child:** "It's the fizz!" Yes: that is what left the bowl. They may want to weigh the balloon. Don't use it as proof. The air around a big balloon holds it up a little, as water does a beach ball, so the scale reads low.
+**Your child:** "It's the fizz!" Yes: that is what left the bowl. (If the balloon stays limp, gas is leaking at the neck, or powder is stuck inside it. Push the balloon down farther and tap it.) They may want to weigh the balloon. Don't use it as proof. The air around a big balloon holds it up a little, as water does a beach ball, so the scale reads low.
 
 ### Step 5. Model: same bricks, new castle (10 min)
 
