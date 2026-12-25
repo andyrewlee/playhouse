@@ -330,6 +330,7 @@ export const RecordsPageNoDeps = Html.component({
 				Table(h, {
 					label: "How the checks went",
 					density: "compact",
+					empty: "No checks marked yet.",
 					rows: checks,
 					rowKey: (r) => r.id,
 					columns: [
