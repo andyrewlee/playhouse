@@ -5,7 +5,7 @@
 Do the check after lesson 4, on a day when your child is rested. It takes about 30 minutes, just the two of you, and works well split over two days (items 1 to 6, then items 7 to 12).
 
 - Have paper and a pencil on the table for anyone who thinks better while drawing. Put away the passages, maps and tables.
-- Read each item in your own voice. You can repeat it once. Wait at least ten seconds before helping. These are thinking questions.
+- Read each item in your own voice. Say it again whenever your child asks. Wait at least ten seconds before helping. These are thinking questions.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right after one hint, or a right answer with no reason) or **Not yet**.
 - Don't say "wrong". Say "Tell me more" or "Thanks, next one." Write down their own words. A reason matters more than a date.
 - Items 3, 7, 9 and 11 are about slavery. Ask them calmly, and stop to talk if your child wants to.

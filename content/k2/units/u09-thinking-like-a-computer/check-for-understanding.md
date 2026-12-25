@@ -4,7 +4,7 @@ This is not a test. It is six short games, played at the end of the unit or a fe
 
 **How to use it**
 - Play each item as a game, in any order, over 1 or 2 days. Each takes 2 to 4 minutes.
-- Use the exact prompt in **Say**, but keep your voice light and playful. You may repeat a prompt once.
+- Use the exact prompt in **Say**, but keep your voice light and playful. Repeat a prompt whenever your child asks.
 - Mark **got it**, **almost** or **not yet** in the record table at the end. Also mark anything you saw during the unit, with the date.
 - A skill is "secure" when your child does it on their own on at least 2 different days, in at least 2 kinds of activity.
 - What you see here guides the next step, as research on teaching young children recommends [Frye et al. 2013].

@@ -6,7 +6,7 @@ Do the check after lesson 5, on a day when your child is rested. It takes 40 to 
 
 - Call it a challenge: "Let's see everything you can do with percents now."
 - Have on the table: paper, a pencil and the multiplier chart from lesson 3. Your child may draw bars, double number lines or year-by-year tables for any item. Keep the calculator away until the check is done; money answers should be written to the cent.
-- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
+- Read each item in your own voice. Say it again whenever your child asks. Wait at least five seconds before helping.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the equation, multiplier or check the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; which amount they compare a change with tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.

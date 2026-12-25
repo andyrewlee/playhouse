@@ -5,7 +5,7 @@
 - Do the check after the last lesson, on a day when your child is rested. There are 18 items, so run it over two sittings of about 25 minutes each: items 1 to 9 on one day and items 10 to 18 on the next. Three short ones work too (after items 6 and 12).
 - Call it a word challenge, not a test: "Let's see how many of our word tools you can use." Sit side by side.
 - You need: paper and a pencil; a student dictionary; a thesaurus if you have one; the entrance and brief entry cards from lesson g8-l02-l03; the passage The Stone That Spoke Three Ways from lesson g8-l02-l04; your child's word log.
-- Read each item in your normal voice. You can repeat a prompt once. Your child answers out loud, and may jot notes first.
+- Read each item in your normal voice. Repeat a prompt whenever your child asks. Your child answers out loud, and may jot notes first.
 - Wait about five seconds before helping. If your child is stuck, give one light hint, note it, and move on cheerfully.
 - Don't say "wrong". After each answer, say "Thank you" or "Interesting thinking" and go on. For items with more than one good answer, such as analogies and word choices, accept any answer your child can defend with a clear reason.
 - Play the items in the order below, which mixes the skills. If your child gets tired, stop and finish another day; the results still count.

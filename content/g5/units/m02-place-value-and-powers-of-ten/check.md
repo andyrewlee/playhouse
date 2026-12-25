@@ -6,7 +6,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 
 - Call it a game: "Let's see what you know about place value and decimals."
 - Have the place value chart, digit cards, paper, a pencil and a blank number line strip on the table. Your child may use any of them, but not a calculator.
-- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
+- Read each item in your own voice. Say it again whenever your child asks. Wait at least five seconds before helping.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the explanation the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains their thinking.
 - Play the items in the order below. It mixes the skills on purpose.

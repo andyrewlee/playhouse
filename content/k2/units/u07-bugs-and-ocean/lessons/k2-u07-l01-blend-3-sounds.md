@@ -119,7 +119,7 @@ Your child is a listening robot (a stiff robot walk helps). You give orders, and
 ## Check for understanding
 
 During the You do round or on Day 2, use 5 words, each with 3 picture choices: m-a-p, n-u-t, f-a-n, d-o-g, v-a-n.
-- **Got it:** blends 4 of 5 into the right word, without you repeating the sounds more than once.
+- **Got it:** blends 4 of 5 into the right word. Say the sounds again as often as they ask.
 - **Almost:** gets the word after you say the sounds a second time, closer together, or gets 3 of 5.
 - **Not yet:** says only the first sound, or picks pictures by chance. Go back to onset-rime ("/m/... an") and try again next week.
 Record what you saw on the unit check sheet. Do this inside the game, never as a test.

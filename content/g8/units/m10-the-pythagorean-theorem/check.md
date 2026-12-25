@@ -6,7 +6,7 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 
 - Call it a challenge: "Let's see every right triangle you can solve now."
 - Have on the table: grid paper (some with a coordinate plane), paper, a pencil, a ruler, the four cardboard triangles and big square from lesson 1, a box, string and a calculator with a square root key. Your child may sketch, build, measure or use the calculator for any item unless the item says otherwise.
-- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
+- Read each item in your own voice. Say it again whenever your child asks. Wait at least five seconds before helping.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the sketch, reason or check the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; whether they mark the square corner, decide to add or subtract, and keep the squares exact tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.

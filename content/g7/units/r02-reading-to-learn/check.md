@@ -9,7 +9,7 @@ Do the check after lesson 8, over four sittings. The first takes about 40 minute
 - **Sitting 2 (items 11 to 20 and the mixed items):** reread all the texts together first and perform the audio guide once more. Your child reads alone in item 20.
 - **Sitting 3 (items 21 and 22):** these use a hard book from home your child hasn't read and the check poem. Have the help menu card and five coins on the table.
 - **Sitting 4 (items 23 and 24):** a 25-minute writing sitting, then your child's quick-write notebook and biographical sketch. The sketch takes three weeks, so ask item 24 when it is finished, even if the rest of the check is long done.
-- **Ask each item once.** You may repeat it once. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.
+- **Ask each item in your normal voice.** Say it again whenever your child asks. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.
 - **Don't say "wrong".** Say "Thanks!" or "Interesting, tell me more" after each answer.
 - **Quotes must be word for word.** In items 1, 11 and 21, a quote with a word changed counts as With help. In the other items, a close paraphrase that points to the right place is fine.
 - **Scoring:** each item is Got it (right without help), With help, or Not yet. A standard is secure when both its items are Got it. The two mixed items at the end (M1 and M2) put two skills together; they show whether your child can use the skills at once, and they don't count toward any one standard.

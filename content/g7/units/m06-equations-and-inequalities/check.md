@@ -6,7 +6,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes 45 to 
 
 - Call it a challenge: "Let's see everything you can do with equations and inequalities now."
 - Have on the table: index cards, sticky notes, paper strips for tape diagrams, a paper number line from −20 to 30, a ruler, paper and a pencil. Keep the calculator out of sight. Your child may draw, use sticky notes, make a tape diagram or use the number line for any item.
-- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
+- Read each item in your own voice. Say it again whenever your child asks. Wait at least five seconds before helping.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the estimate, check, graph or explanation the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; whether they estimate first, define variables, check by substitution and explain an inequality's answer in the story tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.

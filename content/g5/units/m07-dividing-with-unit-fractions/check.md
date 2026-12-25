@@ -6,7 +6,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 
 - Call it a game: "Let's see everything you can do with dividing fractions now."
 - Have on the table: paper, a pencil, colored pencils, a ruler and two paper strips of the same length. Before you start, draw a number line from 0 to 4 with the whole numbers marked.
-- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping. Your child may draw a picture, fold a strip or use the number line for any item.
+- Read each item in your own voice. Say it again whenever your child asks. Wait at least five seconds before helping. Your child may draw a picture, fold a strip or use the number line for any item.
 - Mark each item on the record sheet: **Got it** (right, without help, with a model, a check or a reason), **Almost** (right with one hint, or right with no reason) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child worked each one out; whether they drew, counted or used a check tells you as much as the answer.
 - Play the items in the order below. It mixes the skills on purpose.

@@ -6,7 +6,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 
 - Call it a challenge: "Let's see everything you can do with exponents, roots and scientific notation now."
 - Have on the table: paper, a pencil, index cards and a calculator. The calculator is only for item 6 (reading E notation) and for checking at the end; keep it out of sight otherwise. Your child may write factors out or draw a place value chart for any item.
-- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
+- Read each item in your own voice. Say it again whenever your child asks. Wait at least five seconds before helping.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the explanation the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer: whether they write factors out, check a root by multiplying back and put answers in true scientific notation tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.

@@ -6,7 +6,7 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 
 - Call it a challenge: "Let's see everything you can do with functions and models now."
 - Have on the table: grid paper, plain paper, a ruler, colored pencils, a pencil, an eraser and a calculator. Draw the graphs and tables each item asks for before you read it. Your child may use the calculator for any item, but must show how they set up each problem and label the axes of every sketch.
-- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
+- Read each item in your own voice. Say it again whenever your child asks. Wait at least five seconds before helping.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the meaning, units, check or reason the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; whether they say what the numbers mean and give reasons tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.

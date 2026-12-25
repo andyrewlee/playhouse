@@ -5,7 +5,7 @@
 - Do the check after the last lesson, on a day when your child is rested. There are 16 items, so run it over two sittings of about 12 minutes each: items 1 to 8 on one day and items 9 to 16 on the next.
 - Call it a game, not a test: "Let's play all the word games we learned." Sit side by side.
 - You need: paper and a pencil; a children's dictionary; the dictionary entry for present and the thesaurus entry for said from lesson g5-l02-l03; the passage How a Leaf Makes Food from lesson g5-l02-l03; the passage Where Does Rain Come From? from lesson g5-l02-l07.
-- Read each item in your normal voice. You can repeat a prompt once. Your child answers out loud.
+- Read each item in your normal voice. Repeat a prompt whenever your child asks. Your child answers out loud.
 - Wait about five seconds before helping. If your child is stuck, give one light hint, note it, and move on cheerfully.
 - Don't say "wrong". After each answer, say "Thank you" or "Nice thinking" and go on.
 - Play the items in the order below, which mixes the skills. If your child gets tired, stop and finish another day; the results still count.

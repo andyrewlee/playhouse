@@ -6,7 +6,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 
 - Call it a game: "Let's see how well you can work with decimals now."
 - Have grid paper, a pencil, two hundredths grids, the place-value disks and some coins on the table. Write each problem on paper for your child, across the page, so that lining up the places is part of the job. Your child may use disks, coins, a grid or a drawing for any item.
-- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
+- Read each item in your own voice. Say it again whenever your child asks. Wait at least five seconds before helping.
 - Mark each item on the record sheet: **Got it** (right, with a sensible explanation, without help), **Almost** (right with one hint, or a small slip your child finds and fixes alone) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Keep your child's written work: where the decimal point and the zeros went shows exactly where any trouble is.
 - Play the items in the order below. It mixes the four operations on purpose.

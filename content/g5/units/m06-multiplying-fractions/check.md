@@ -6,7 +6,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 
 - Call it a game: "Let's see everything you can do with fractions now."
 - Have on the table: paper circles, beans, plain paper, colored pencils in two colors, grid paper, index cards, paper and a pencil. Your child may draw, fold or use beans for any item unless the item says otherwise.
-- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
+- Read each item in your own voice. Say it again whenever your child asks. Wait at least five seconds before helping.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the drawing, estimate or reason the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; how they draw, estimate and reason about size tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.

@@ -8,7 +8,7 @@ Do the check after lesson 8, in three sittings of about an hour. With half an ho
 - **Sitting 1 (items 1 to 10):** your child reads The Fire That Remade Chicago on their own first, then you read it aloud together. Read the letter together before item 6, describe the online exhibit before item 7 and read the two passages together before item 9. Your child reads alone in item 10.
 - **Sitting 2 (items 11 to 20 and the mixed items):** your child rereads the texts silently first. Your child reads alone in item 20.
 - **Items 21 to 24 (after lesson 8):** these use a hard book from home your child hasn't read, the check poem, a 30-minute writing sitting and your child's writing from the last four weeks, so give them a third sitting of their own.
-- **Ask each item once.** You may repeat it once. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.
+- **Ask each item in your normal voice.** Say it again whenever your child asks. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.
 - **Don't say "wrong".** Say "Thanks!" or "Interesting, tell me more" after each answer.
 - **Quotes must be word for word.** In items 1, 11 and 21, a quote with a word changed counts as With help. In the other items, a close paraphrase that points to the right place is fine.
 - **Scoring:** each item is Got it (right without help), With help, or Not yet. A standard is secure when both its items are Got it. The two mixed items at the end (M1 and M2) put two skills together; they show whether your child can use the skills at once, and they don't count toward any one standard.

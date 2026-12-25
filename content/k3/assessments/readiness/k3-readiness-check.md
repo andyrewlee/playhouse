@@ -25,7 +25,7 @@ Do the English days in order, so reading is fresh. The items below are in five s
 
 ## How to run it
 - Say what it is: "These games show us what you know now and what to play next. Nobody passes or fails." Sit side by side. Have a snack and water handy. No stickers or prizes are needed: after each event, name what they did ('You touched each one as you counted!').
-- Read the 'say' lines in your own warm voice; repeat any question once. Wait about 5 seconds before helping.
+- Read the 'say' lines in your own warm voice; repeat any question whenever your child asks. Wait about 5 seconds before helping.
 - Give at most one light hint, score the item, and move on with a smile. Never say 'wrong'; say 'Thanks! Let's try another.'
 - Praise effort and strategies ('You checked by counting again!'), not 'smart'.
 - Some items say observe (you notice something during the day) or portfolio (you score from work they made earlier in the year). You can score those after they have gone to play.

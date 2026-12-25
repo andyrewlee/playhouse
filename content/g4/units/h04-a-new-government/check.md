@@ -5,7 +5,7 @@
 Do the check a few days after lesson 4 or after the project. It takes about 25 minutes, just the two of you. You can split it over two days (items 1 to 6, then items 7 to 12).
 
 - Put away the branch map, the First Amendment sheet, the slips and the cards. Your child may have paper and a pencil to sketch while they think.
-- Read each item in your own voice, and repeat it once if your child asks. Count to ten in your head before you speak again.
+- Read each item in your own voice, and repeat it whenever your child asks. Count to ten in your head before you speak again.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right after one hint, or a right answer with no reason) or **Not yet**.
 - Plain words are fine. "The part that makes laws" is as good as "legislative".
 - Your child's opinion isn't being marked. Listen for how well they explain it.

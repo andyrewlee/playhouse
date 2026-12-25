@@ -6,7 +6,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 
 - Call it a game: "Let's see everything you can do with the coordinate plane and shape families now."
 - Have on the table: graph paper, a ruler, an index card with square corners, plain paper, colored pencils and a pencil. Before you start, draw the park map for item 3 (gate at the origin, pond at (6, 3), playground at (2, 5)), write the plant table for item 6, draw the hike graph for item 9 and write the six family names on cards for item 4.
-- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping. Your child may draw on graph paper or use the shape cards for any item.
+- Read each item in your own voice. Say it again whenever your child asks. Wait at least five seconds before helping. Your child may draw on graph paper or use the shape cards for any item.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer with no reason when one is asked) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; a reason about the axes or about a shape family tells you more than the answer alone.
 - Play the items in the order below. It mixes the skills on purpose.

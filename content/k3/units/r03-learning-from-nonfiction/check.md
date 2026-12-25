@@ -15,7 +15,7 @@ This check covers: **RI.K.2** (With prompting and support, identify the main top
 - For Part 4 you need any picture or photo of a frog (a nonfiction book, a magazine or a printed picture).
 - Pick a time when your child is rested and fed, such as mid-morning. Sit side by side, not across a table, so it feels like playing together.
 - Call it a game, never a test. Say: 'I want to see all the things you've learned. Let's play!'
-- Read your lines in the 'Say' parts in your own natural voice. You can repeat any question once.
+- Read your lines in the 'Say' parts in your own natural voice. Say any question again whenever your child asks.
 - Give your child time to think (count to 5 in your head) before you help. If they are stuck, give one light hint, score the item, and move on cheerfully.
 - Don't say 'wrong'. After each answer, just say 'Thank you!' or 'Nice thinking!' and go on. You can teach the tricky ones another day.
 - Praise your child's effort and their strategies ('You lined them up so you didn't lose track!'), not 'smart'.

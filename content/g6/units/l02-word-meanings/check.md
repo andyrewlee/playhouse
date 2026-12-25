@@ -5,7 +5,7 @@
 - Do the check after the last lesson, on a day when your child is rested. There are 18 items, so run it over two sittings of 20 to 30 minutes each, since some items send your child back to the passage or into the dictionary: items 1 to 9 on one day and items 10 to 18 on the next.
 - Call it a word challenge, not a test: "Let's see how many of our word tools you can use." Sit side by side.
 - You need: paper and a pencil; a student dictionary; the dictionary entry for minute and the thesaurus entry for important from lesson g6-l02-l03; the passage The Summer London Held Its Nose from lesson g6-l02-l04; your child's word log.
-- Read each item in your normal voice. You can repeat a prompt once. Your child answers out loud, and may jot notes first.
+- Read each item in your normal voice. Repeat a prompt whenever your child asks. Your child answers out loud, and may jot notes first.
 - Wait about five seconds before helping. If your child is stuck, give one light hint, note it, and move on cheerfully.
 - Don't say "wrong". After each answer, say "Thank you" or "Interesting thinking" and go on. For items with more than one good answer, such as word lines and analogies, accept any answer your child can defend with a clear reason.
 - Play the items in the order below, which mixes the skills. If your child gets tired, stop and finish another day; the results still count.

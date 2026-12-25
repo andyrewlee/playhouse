@@ -6,7 +6,7 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 
 - Call it a challenge: "Let's see everything you can do with functions now."
 - Have on the table: grid paper, a ruler, paper, a pencil and a calculator. Draw the graphs and write the tables each item asks for before you read it. Your child may draw, make tables or use the calculator for any item, but must show how they decided.
-- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
+- Read each item in your own voice. Say it again whenever your child asks. Wait at least five seconds before helping.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the reason or proof the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; a reason such as "the input 1 has two outputs" or "the changes are 3, then 5" tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.

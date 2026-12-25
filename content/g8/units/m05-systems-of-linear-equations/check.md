@@ -6,7 +6,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 
 - Call it a challenge: "Let's see everything you can do with systems of equations now."
 - Have on the table: graph paper, a ruler, two colored pencils, sticky notes, paper and a pencil. Keep the calculator out of sight. Your child may graph, make a table or use any method for any item unless the item names one.
-- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
+- Read each item in your own voice. Say it again whenever your child asks. Wait at least five seconds before helping.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the check, ordered pair or explanation the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; whether they check in both equations, define variables and explain answers in the story tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.

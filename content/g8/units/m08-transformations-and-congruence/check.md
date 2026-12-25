@@ -6,7 +6,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 
 - Call it a challenge: "Let's see every move you can make and every figure you can match now."
 - Have on the table: tracing paper, grid paper with axes from −8 to 8 and from 0 to 12, a ruler, a protractor, a pushpin with cardboard, colored pencils, paper and a pencil. Your child may trace, plot or measure for any item unless the item says otherwise.
-- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
+- Read each item in your own voice. Say it again whenever your child asks. Wait at least five seconds before helping.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the rule, reason or check the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; whether they predict before tracing, name each move fully and check with a second method tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.

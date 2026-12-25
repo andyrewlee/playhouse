@@ -5,7 +5,7 @@
 - Do the check after the last lesson, on a day when your child is rested. It takes about 15 minutes, one-on-one. A child who still sounds out each word may need 25: stop after item 6 and do the rest the next day.
 - Call it a game, not a test: "Let's play all the word games we learned." Sit side by side.
 - You need: paper and a pencil. Write each item's words in big, clear print before you start, one item per card or strip.
-- Ask each item in your normal voice. You can repeat a question once. When your child writes, say each word twice.
+- Ask each item in your normal voice. Repeat a question whenever your child asks. When your child writes, say each word twice.
 - Wait about five seconds before helping. If your child is stuck, give one light hint, note it, and move on cheerfully.
 - Don't say "wrong". After each answer, say "Thank you" or "Nice reading" and go on.
 - Play the items in the order below, which mixes the skills. If your child gets tired, stop and finish another day; the results still count.

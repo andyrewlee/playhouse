@@ -10,7 +10,7 @@ Do the check after lesson 7, over two sittings of about 35 minutes, then two lon
 - **Sitting 2 (items 10 to 18 and the mixed items):** reread the story and the scene together first, and have the poem and the check picture ready. Your child reads alone in item 18.
 - **Sittings 3 and 4 (M3 and M4):** your child reads a new story and a short article, as long as the ones on a state test for this grade, and answers and writes without help. Read the directions aloud if they ask, but don't explain the text or a word in it. If it is too long, stop and finish the next day. To score the writing, use Scoring M4, below.
 - **If your child reads slowly:** sittings 1 and 2 can take 50 minutes each. Make them four short ones: stop after item 5 and again after item 14.
-- **Ask each item once.** You may repeat it once. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.
+- **Ask each item in your normal voice.** Say it again whenever your child asks. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.
 - **Don't say "wrong".** Say "Thanks!" or "Interesting thinking!" after each answer.
 - **Scoring:** each item is Got it (right without help), With help, or Not yet. A standard is secure when both its items are Got it. The two mixed items at the end (M1 and M2) put two skills together; they show whether your child can use the skills at once, and they don't count toward any one standard.
 - **Themes and traits can vary.** In items 2, 4 and M2 there is more than one good answer. Score Got it when your child's answer is a fair reading of the story and is backed by details from the text.

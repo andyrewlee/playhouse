@@ -5,7 +5,7 @@
 - Do the check after the last lesson, on a day when your child is rested. There are 18 items, so run it over two sittings of about 15 minutes each: items 1 to 9 on one day and items 10 to 18 on the next.
 - Call it a game, not a test: "Let's play all the word games we learned." Sit side by side.
 - You need: paper and a pencil; a soft ball or rolled-up socks; word cards for hurl, toss and throw; the passages Busy Bees from lesson g2-l02-l05 (with its glossary) and Saturday at the Market from lesson g2-l02-l06.
-- Read each item in your normal voice. You can repeat a prompt once. Your child answers out loud. For items 2 and 17, you write the words on paper first.
+- Read each item in your normal voice. Repeat a prompt whenever your child asks. Your child answers out loud. For items 2 and 17, you write the words on paper first.
 - Wait about five seconds before helping. If your child is stuck, give one light hint, note it, and move on cheerfully.
 - Don't say "wrong". After each answer, say "Thank you" or "Nice thinking" and go on.
 - Play the items in the order below, which mixes the skills. If your child gets tired, stop and finish another day; the results still count.

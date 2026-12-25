@@ -8,7 +8,7 @@ Do the check after lesson 6, over four sittings of about 30 minutes each: items 
 - **Before you start:** have lined paper, a pencil, index cards, colored pencils, a book your child has read, and the model pieces from lessons 1 and 4 (Let's Turn the Maple Street Lot into a Garden and The Octopus: Escape Artist of the Sea) ready. Read the items below yourself.
 - **Your child writes on their own.** Spelling the best they can is fine; you are checking the parts of each piece and how they fit together. If you can't read a word, ask your child to read it to you.
 - **Some items build on others.** Item 12 finishes the piece planned and introduced in item 1, and items 13 and 14 revise the piece from item 11. Keep those pieces in the writing folder.
-- **Ask each item once.** You may repeat it once. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.
+- **Ask each item in your normal voice.** Say it again whenever your child asks. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.
 - **Don't say "wrong".** Say "Thanks!" or "I like how you..." after each piece.
 - **Scoring:** each item is Got it, With help, or Not yet. A standard is secure when both of its items are Got it. Items 10 to 13 each count for two standards. The two mixed items at the end (M1 and M2) put an opinion skill and an informative skill together; they show whether your child can tell the two kinds of writing apart, and they don't count toward any one standard.
 - **Stop rule:** stop as soon as your child is tired or upset, and finish another day. The scores still count.

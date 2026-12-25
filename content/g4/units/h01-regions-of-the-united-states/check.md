@@ -5,7 +5,7 @@
 Do the check a few days after lesson 4. It takes about 25 minutes, just the two of you. You can split it over two days (items 1 to 6, then items 7 to 11).
 
 - Put out a map of your state for item 9, plus paper and a pencil. Put away the drawings, slips and timeline.
-- Read each item in your own voice, and repeat it once if your child asks. Give them ten slow seconds before you say anything.
+- Read each item in your own voice, and repeat it whenever your child asks. Give them ten slow seconds before you say anything.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right after one hint, or a right answer with no reason) or **Not yet**.
 - Many items have more than one good answer. Listen for a reason that fits, not for these exact words.
 - If an answer is short, say "What makes you think so?" That is not a hint.

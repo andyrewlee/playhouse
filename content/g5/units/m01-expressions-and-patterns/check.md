@@ -6,7 +6,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 
 - Call it a challenge: "Let's see how well you can read, write and work out expressions, and make patterns, now."
 - Have paper, a pencil, graph paper (or a grid drawn on paper) and a ruler on the table. Your child may write or draw anything they like.
-- Write each expression on paper where the item says to, and read the words in your own voice. You can repeat an item once. Wait at least five seconds before helping.
+- Write each expression on paper where the item says to, and read the words in your own voice. Repeat an item whenever your child asks. Wait at least five seconds before helping.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or the right answer without the reason or steps the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down what your child says about how they solved it; that tells you more than the score.
 - Play the items in the order below. It mixes the skills on purpose.

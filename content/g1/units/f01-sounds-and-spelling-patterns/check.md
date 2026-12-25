@@ -5,7 +5,7 @@
 - Do the check after the last lesson, on a day when your child is rested. It takes about 25 minutes, one-on-one, or two short sittings: items 1 to 8, then 9 to 16.
 - Call it a game, not a test: "Let's play all the sound games we learned." Sit side by side.
 - You need: paper and a pencil, four cards with th, sh, wh and ch, and a crayon.
-- Read each item in your normal voice. You can repeat a word or a set of sounds once. Say sounds cleanly (/s/, not "suh").
+- Read each item in your normal voice. Say a word or a set of sounds again whenever your child asks. Say sounds cleanly (/s/, not "suh").
 - Wait about five seconds before helping. If your child is stuck, give one light hint, note it, and move on cheerfully.
 - Don't say "wrong". After each answer, say "Thank you" or "Nice listening" and go on.
 - Play the items in the order below, which mixes the skills. If your child gets tired, stop and finish another day; the results still count.

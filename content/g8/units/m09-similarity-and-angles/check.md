@@ -6,7 +6,7 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 
 - Call it a challenge: "Let's see every figure and angle you can reason about now."
 - Have on the table: grid paper, lined paper, a ruler, a protractor, tracing paper, colored pencils, paper, a pencil and a calculator. Your child may sketch, trace, measure or use the calculator for any item, but should give a reason for each angle, not only a measurement.
-- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
+- Read each item in your own voice. Say it again whenever your child asks. Wait at least five seconds before helping.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the reason, check or named relationship the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; whether they name the angle relationship and check every vertex tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.

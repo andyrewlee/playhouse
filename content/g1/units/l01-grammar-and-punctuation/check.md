@@ -5,7 +5,7 @@
 - Do the check after the last lesson, on a day when your child is rested. There are 32 items, so run it over two sittings of about 20 minutes each: items 1 to 16 on one day and items 17 to 32 on the next. If your child writes slowly, do 8 items a day for four days.
 - Call it a game, not a test: "Let's play with all the sentence games we learned." Sit side by side.
 - You need: lined paper and a pencil, a small toy, an apple or other fruit, a spoon and a cup.
-- Read each item in your normal voice. You can repeat a prompt once. When your child writes a sentence you say, say it twice, slowly, in a natural voice.
+- Read each item in your normal voice. Repeat a prompt whenever your child asks. When your child writes a sentence you say, say it twice, slowly, in a natural voice.
 - Wait about five seconds before helping. If your child is stuck, give one light hint, note it, and move on cheerfully.
 - Don't say "wrong". After each answer, say "Thank you" or "Nice thinking" and go on.
 - Play the items in the order below, which mixes the skills. If your child gets tired, stop and finish another day; the results still count.

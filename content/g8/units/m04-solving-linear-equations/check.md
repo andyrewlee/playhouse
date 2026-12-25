@@ -6,7 +6,7 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 
 - Call it a challenge: "Let's see every kind of equation you can solve now."
 - Have on the table: index cards, sticky notes, two highlighters, paper and a pencil. Keep the calculator out of sight. Your child may draw, use sticky notes or make a table for any item.
-- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
+- Read each item in your own voice. Say it again whenever your child asks. Wait at least five seconds before helping.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the check, proof or explanation the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; whether they simplify each side first, check in the original equation and explain what an answer means in a story tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.

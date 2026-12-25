@@ -44,7 +44,7 @@ Some items are mixed (41 to 45, 145, 146, 155 and 156). They put skills from dif
 ## How to run it
 
 - Say what it is: "This shows us what stuck and what to do next. Nobody passes or fails." Sit side by side, with a snack and water nearby.
-- Read each prompt in your own warm voice. You can repeat it once. Wait about 5 seconds before helping.
+- Read each prompt in your own warm voice. Say it again as often as they ask, unless an item says "once". Wait about 5 seconds before helping.
 - Give at most one small hint, then mark the item and move on with a smile. Never say "wrong"; say "Thanks! Let's try another."
 - Praise what your child did ("You broke the 7 into 5 and 2!"), not "smart".
 - Mark each item **Got it** (right with no help), **Getting there** (right after one hint, or partly right) or **Not yet**. The level page of the lessons app has a Readiness check button that keeps your marks on this device, and the teacher's guide PDF for Grade 3 prints a record sheet with every item.

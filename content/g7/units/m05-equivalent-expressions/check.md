@@ -6,7 +6,7 @@ Do the check after lesson 5, on a day when your child is rested. It takes 40 to 
 
 - Call it a challenge: "Let's see everything you can do with expressions now."
 - Have on the table: paper, a pencil and the paper algebra tiles. No calculator, except to check an answer after your child has given it.
-- Read each item in your own voice. Write the expression on paper when the item says to. You can repeat it once. Wait at least five seconds before helping.
+- Read each item in your own voice. Write the expression on paper when the item says to. Say it again whenever your child asks. Wait at least five seconds before helping.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the step, check or explanation the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; how they handle the signs and what they say each form means tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.

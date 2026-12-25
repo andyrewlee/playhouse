@@ -5,7 +5,7 @@
 Do the check a few days after lesson 4, once the newspaper has been delivered. It takes about 25 minutes, just the two of you. You can split it over two days (items 1 to 6, then items 7 to 12).
 
 - Put away the chain cards, reports, slips and voice cards, and take the strip off the wall. For items 3 and 4, copy the two notes about the ball game so your child can look at them.
-- Read each item in your own voice, and repeat it once if your child asks. Then wait. Ten quiet seconds is a long time, and it's worth it.
+- Read each item in your own voice, and repeat it whenever your child asks. Then wait. Ten quiet seconds is a long time, and it's worth it.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right after one hint, or a right answer with no reason) or **Not yet**.
 - You are listening for reasons and evidence, not for opinions you share. A claim you disagree with can still be well proved.
 - If an answer is short, say "How do you know?" That is not a hint.

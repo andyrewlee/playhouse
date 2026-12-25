@@ -6,7 +6,7 @@ Do the check after lesson 6, on a day when your child is rested. There is a lot 
 
 - Call it a game: "Let's see everything you know about area now."
 - Have 15 paper squares with 1 inch sides, a rectangle 2 inches by 7 inches that you draw on plain paper, a ruler, inch grid paper, centimeter grid paper, crayons, paper and a pencil on the table. Your child may draw, tile or count for any item.
-- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
+- Read each item in your own voice. Say it again whenever your child asks. Wait at least five seconds before helping.
 - Mark each item on the record sheet: **Got it** (right, without help, with the unit), **Almost** (right with one hint, or the right number without the unit) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down what your child says about how they solved it; that tells you more than the score.
 - Play the items in the order below. It mixes the skills on purpose.

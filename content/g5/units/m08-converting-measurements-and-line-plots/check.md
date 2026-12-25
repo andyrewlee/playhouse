@@ -7,7 +7,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Call it a game: "Let's see everything you can do with measurements and line plots now."
 - Have on the table: paper, a pencil, colored pencils, a ruler with eighth-inch marks and the conversion chart card from lessons 1 and 2. Your child may use the chart: the check is about choosing and using conversions, not memorizing them.
 - Before items 4, 6, 10 and 12, draw the line plot the item describes, so your child reads the data from a plot.
-- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
+- Read each item in your own voice. Say it again whenever your child asks. Wait at least five seconds before helping.
 - Mark each item on the record sheet: **Got it** (right, without help, with a plan or a reason), **Almost** (right with one hint, or right with no reason) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child worked each one out: whether they converted first, renamed in eighths or used the plot's groups tells you as much as the answer.
 - Play the items in the order below. It mixes the skills on purpose.

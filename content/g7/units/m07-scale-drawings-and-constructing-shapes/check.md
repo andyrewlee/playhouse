@@ -6,7 +6,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes 50 to 
 
 - Call it a challenge: "Let's see everything you can draw, build and slice now."
 - Have on the table: grid paper, plain paper, a ruler, a compass, a protractor, straws or paper strips, a lump of clay with dental floss, colored pencils, a calculator, paper and a pencil. Your child may sketch, build, cut or measure for any item unless the item says otherwise.
-- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
+- Read each item in your own voice. Say it again whenever your child asks. Wait at least five seconds before helping.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the drawing, check or reason the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; whether they predict first, name units and draw accurately tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.

@@ -9,7 +9,7 @@ Do the check after lesson 8, over two sittings of about 30 minutes and a third o
 - **Sitting 1 (items 1 to 10):** read Penguins: Birds of the Southern Seas aloud together, taking turns by part, with the map and the photo beside it. Read Penguins in Warm Places aloud before item 6. Your child reads alone in item 10.
 - **Sitting 2 (items 11 to 20 and the mixed items):** reread both texts together first. Your child reads alone in item 20.
 - **Items 21 to 24 (after lesson 8):** these use a book from home your child hasn't read, the check poem, a 15-minute writing sitting and your child's writing calendar, so give them a sitting of their own. Your child reads alone for 15 minutes of it and writes for 15. Split it over two days if you like.
-- **Ask each item once.** You may repeat it once. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.
+- **Ask each item in your normal voice.** Say it again whenever your child asks. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.
 - **Don't say "wrong".** Say "Thanks!" or "Nice thinking!" after each answer.
 - **Scoring:** each item is Got it (right without help), With help, or Not yet. A standard is secure when both its items are Got it. The two mixed items at the end (M1 and M2) put two skills together; they show whether your child can use the skills at once, and they don't count toward any one standard.
 - **Opinions count when they have reasons.** In items 6 and 16 there is no one right view of penguins. Score Got it when your child keeps their own view separate from the author's and gives a reason.

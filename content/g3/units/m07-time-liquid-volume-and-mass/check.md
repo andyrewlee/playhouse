@@ -6,7 +6,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 
 - Call it a game: "Let's see everything you can measure now."
 - Have on the table: the paper plate clock with minute marks, paper and a pencil for number lines, a full 1-liter bottle of water, an empty 1-liter bottle, a spoon, a mixing bowl, water and a towel. Before you start, draw a scale dial marked 0, 100, 200 and on to 1,000 grams, with the needle halfway between 700 and 800, and write 11:52 on a card.
-- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping. Your child may draw a number line or a picture for any item.
+- Read each item in your own voice. Say it again whenever your child asks. Wait at least five seconds before helping. Your child may draw a number line or a picture for any item.
 - Mark each item on the record sheet: **Got it** (right, without help, with the unit), **Almost** (right with one hint, or right but missing the unit) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child worked each one out; hops on a number line or a benchmark tell you more than the answer alone.
 - Play the items in the order below. It mixes the skills on purpose.

@@ -6,7 +6,7 @@ Do the check after lesson 7, on a day when your child is rested. It takes 50 to 
 
 - Call it a challenge: "Let's see every circle, angle and solid you can measure now."
 - Have on the table: paper, a pencil, a ruler, a protractor, two pencils to cross, a paper plate, scissors, about 30 blocks and a calculator. Your child may sketch, fold, build or use the calculator for any item unless the item says otherwise. Use 3.14 for π.
-- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
+- Read each item in your own voice. Say it again whenever your child asks. Wait at least five seconds before helping.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the equation, sketch, check or reason the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; how they name relationships, label radii and choose between square and cubic units tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.

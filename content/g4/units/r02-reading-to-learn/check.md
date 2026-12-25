@@ -10,7 +10,7 @@ Do the check after lesson 8, over two sittings of about 45 minutes and a third s
 - **Sitting 2 (items 11 to 20 and the mixed items):** reread both texts together first. Your child reads alone in item 20.
 - **Items 21 to 24 (after lesson 8):** these use a book from home your child hasn't read, the check poem, a 15-minute writing sitting and your child's writing calendar, so give them a third sitting of their own. Have the pit-stop card from lesson 8 on the table.
 - **If your child reads slowly:** make sittings 1 and 2 shorter. Read the long text one day, do items 1 to 10 the next, and stop after item 15 in sitting 2. They can look back at the page for every answer.
-- **Ask each item once.** You may repeat it once. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.
+- **Ask each item in your normal voice.** Say it again whenever your child asks. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.
 - **Don't say "wrong".** Say "Thanks!" or "Nice thinking!" after each answer.
 - **Scoring:** each item is Got it (right without help), With help, or Not yet. A standard is secure when both its items are Got it. The two mixed items at the end (M1 and M2) put two skills together; they show whether your child can use the skills at once, and they don't count toward any one standard.
 - **Wording can vary.** In items 2, 12 and 19 there is no single right wording. Score Got it when the answer has the main idea and the key details, in your child's own words.

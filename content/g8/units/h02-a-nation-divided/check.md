@@ -5,7 +5,7 @@
 Choose two quiet sittings of about 25 minutes (items 1 to 6, then items 7 to 12), within a week of finishing lesson 4. Several items deal with slavery and killing, so don't squeeze them in before something cheerful.
 
 - Clear away the cards, charts and passages. Keep blank paper within reach.
-- Read each item once, naturally. For the long ones, let your child see the words as well.
+- Read each item naturally, and again whenever your child asks. For the long ones, let your child see the words as well.
 - Mark each on the record sheet: **Got it** (right, with evidence or a reason, no help), **Almost** (right after one hint, or without a reason) or **Not yet**.
 - There is more than one good answer to most of these. Mark how well it's supported.
 - If your child gets upset, stop. The conversation is worth more than the check.

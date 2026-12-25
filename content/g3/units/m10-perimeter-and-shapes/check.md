@@ -6,7 +6,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 
 - Call it a game: "Let's see everything you can do with perimeters and shapes now."
 - Have on the table: a ruler, grid paper, dot paper, 28 paper tiles, the paper shapes from lesson 4 (a square, a rectangle that is not a square, a rhombus with no square corners and a quadrilateral with 4 different side lengths), an index card for testing corners, paper and a pencil. Before you start, draw the shape for item 1 and the split rectangle for item 7.
-- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping. Your child may use any of the tools or draw for any item.
+- Read each item in your own voice. Say it again whenever your child asks. Wait at least five seconds before helping. Your child may use any of the tools or draw for any item.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer with no reason when one is asked) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; a reason about sides, corners or counted squares tells you more than the answer alone.
 - Play the items in the order below. It mixes the skills on purpose.

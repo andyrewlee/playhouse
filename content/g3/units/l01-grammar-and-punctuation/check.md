@@ -5,7 +5,7 @@
 - Do the check after the last lesson, on days when your child is rested. There are 34 items, so run it over three sittings of about 25 minutes each: items 1 to 12 on one day, items 13 to 24 on the next and items 25 to 34 on a third. A child who writes slowly needs six shorter ones: stop halfway through each.
 - Call it a game, not a test: "Let's play with all the word and sentence tools we learned." Sit side by side.
 - You need: lined paper and a pencil, and a beginning dictionary.
-- Read each item in your normal voice. You can repeat a prompt once. When your child writes a sentence you say, say it twice, slowly, in a natural voice.
+- Read each item in your normal voice. Repeat a prompt whenever your child asks. When your child writes a sentence you say, say it twice, slowly, in a natural voice.
 - Spelling counts only in items 3, 5, 11, 16, 17, 19, 26, 27 and 30. In the others, score the idea or the marks. Items that don't test spelling or marks can be answered aloud.
 - Wait about five seconds before helping. If your child is stuck, give one light hint, note it, and move on cheerfully.
 - Don't say "wrong". After each answer, say "Thank you" or "Nice thinking" and go on.

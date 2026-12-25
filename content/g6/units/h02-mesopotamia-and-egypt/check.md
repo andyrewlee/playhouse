@@ -5,7 +5,7 @@
 Choose a calm morning in the week after lesson 4. Allow about 40 minutes, or two sittings of 20 (items 1 to 6, then items 7 to 12).
 
 - Have paper and pencils out. Maps, plates, case cards and passages stay in the folder.
-- Read each item aloud once or twice. Let your child think for a while, or sketch, before you say anything more.
+- Read each item aloud, and again whenever your child asks. Let your child think for a while, or sketch, before you say anything more.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right after one hint, or right with no reason) or **Not yet**.
 - If your child gives one cause where the item asks for two, ask "What else?" once. That doesn't count as a hint.
 - Items 8 and 11 touch on enslaved people and on war. If your child wants to stop and talk, do that first.

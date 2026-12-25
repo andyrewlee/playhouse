@@ -4,7 +4,7 @@ This is not a test. It is a few short games in week 24 (and moments you notice d
 
 **How to use it**
 - Play each item as a game, in any order, over 2 days (mixing literacy and math games, as in the mixed order below). Each takes 1 to 3 minutes.
-- Use the exact prompt in **Say**, but keep your voice light and playful. You may repeat a prompt once.
+- Use the exact prompt in **Say**, but keep your voice light and playful. Repeat a prompt whenever your child asks.
 - Mark **got it**, **almost** or **not yet** in the record table at the end. Also mark anything you saw during the unit, with the date.
 - A skill is "secure" when your child does it on their own on at least 3 different days, spread over a week or more, in at least 2 kinds of activity, including once after a gap of a week. One good day is a great start, not the finish line. A "not yet" is information, not a grade; children this age vary by many months.
 - What you see here guides the next step, as research on teaching young children recommends [Frye et al. 2013].

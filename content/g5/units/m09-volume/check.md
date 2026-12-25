@@ -6,7 +6,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 
 - Call it a game: "Let's see everything you can do with volume now."
 - Have on the table: about 30 same-size cubes, a paper unit cube, a small box, paper, a pencil and colored pencils. Before you start, draw the L-shaped solid for item 6: a box 5 by 4 by 2 units beside a box 3 by 4 by 2 units, with the 3-unit edge of the small box against the 5-unit edge of the big one so they make an L. Label every edge.
-- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping. Your child may build with cubes or draw for any item.
+- Read each item in your own voice. Say it again whenever your child asks. Wait at least five seconds before helping. Your child may build with cubes or draw for any item.
 - Mark each item on the record sheet: **Got it** (right, without help, with the cubic unit or a reason where the item asks for one), **Almost** (right with one hint, or right with the unit or reason missing) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child worked each one out; whether they counted cubes one by one, counted layers or used a formula tells you as much as the answer.
 - Play the items in the order below. It mixes the skills on purpose.

@@ -5,7 +5,7 @@
 - Do the check after the last lesson, on a day when your child is rested. There are 26 items, and about half need writing, so run it over two sittings of about 25 minutes each: items 1 to 13 on one day and items 14 to 26 on the next. Four short sittings are fine too.
 - Call it a game, not a test: "Let's play with all the word and sentence games we learned." Sit side by side.
 - You need: lined paper and a pencil, a small toy animal, and a beginning dictionary.
-- Read each item in your normal voice. You can repeat a prompt once. When your child writes a sentence you say, say it twice, slowly, in a natural voice.
+- Read each item in your normal voice. Repeat a prompt whenever your child asks. When your child writes a sentence you say, say it twice, slowly, in a natural voice.
 - Wait about five seconds before helping. If your child is stuck, give one light hint, note it, and move on cheerfully.
 - Don't say "wrong". After each answer, say "Thank you" or "Nice thinking" and go on.
 - Play the items in the order below, which mixes the skills. If your child gets tired, stop and finish another day; the results still count.

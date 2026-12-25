@@ -46,7 +46,7 @@ Some items are mixed (48 to 54, 81, 101, 149, 158 and 159). They put skills from
 ## How to run it
 
 - Sit side by side, with a snack and water nearby. If your child asks, "Is this a test?", say, "It shows us what you know and what to look at again. Nobody passes or fails."
-- Read each prompt in your own warm voice. You can repeat it once. Wait about 5 seconds before helping.
+- Read each prompt in your own warm voice. Say it again as often as they ask, unless an item says "once". Wait about 5 seconds before helping.
 - Give at most one small hint, then mark the item and move on with a smile. Never say "wrong"; say "Thanks! Let's try another."
 - Praise what your child did ("You checked your quotient by multiplying!"), not "smart".
 - Mark each item **Got it** (right with no help), **Getting there** (right after one hint, or partly right) or **Not yet**. The level page of the lessons app has a Readiness check button that keeps your marks on this device, and the teacher's guide PDF for Grade 5 prints a record sheet with every item.

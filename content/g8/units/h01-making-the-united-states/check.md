@@ -5,7 +5,7 @@
 Do this a few days after lesson 4, so that you see what has stayed. It takes about 40 minutes and splits well into two sittings (items 1 to 6, then items 7 to 12).
 
 - Put away the notes, tables and passages. Your child may sketch or jot while thinking.
-- Ask each item as you'd ask a colleague for their view. Repeat it once if needed, and then give a good quarter of a minute of silence.
+- Ask each item as you'd ask a colleague for their view. Repeat it whenever your child asks, and then give a good quarter of a minute of silence.
 - Mark each one on the record sheet: **Got it** (right, with a reason, no help), **Almost** (right after one hint, or no reason) or **Not yet**.
 - Dates are a bonus. What counts is causes, reasons and who gained or lost.
 - For opinions, mark the reasoning. You don't have to agree with the ruling.

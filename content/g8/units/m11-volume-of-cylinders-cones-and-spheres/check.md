@@ -6,7 +6,7 @@ Do the check after lesson 5, on a day when your child is rested. It takes about 
 
 - Call it a challenge: "Let's see every round solid you can measure now."
 - Have on the table: paper, a pencil, a ruler, a calculator, and the paper cone and cylinder from lesson 2. Your child may sketch or use the calculator for any item. Use 3.14 for π, and accept exact answers with π as well.
-- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
+- Read each item in your own voice. Say it again whenever your child asks. Wait at least five seconds before helping.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the explanation, equation or check the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; whether they write the radius first, square or cube it, and take a third or a half at the right moment tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.

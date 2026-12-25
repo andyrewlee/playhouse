@@ -6,7 +6,7 @@ Do the check after lesson 6, over about four short sittings of 15 minutes each. 
 
 - **Before you start:** have a talking object, paper, crayons and a pencil ready, and read the items below yourself. Items 3, 8, 9 and 10 have short texts for you to read aloud.
 - **Your child answers out loud.** Only items 7, 8, 12 and M1 to M2 involve drawing or writing, and sound spelling is fine.
-- **Ask each item once.** You may repeat it once, or read a text again if your child asks; asking to hear it again is a good listening move. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.
+- **Ask each item in your normal voice.** Repeat a question, or read a text again, whenever your child asks; asking to hear it again is a good listening move. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.
 - **W.1.7 and W.1.8 expect your guidance.** For items 4 and 8, reading the sources aloud, asking the question and writing with your child is part of the task and does not count as help. Score "with help" only when you have to do the thinking for your child.
 - **Don't say "wrong".** Say "Thanks!" or "I like how you..." after each item.
 - **Scoring:** each item is Got it, With help, or Not yet. A standard is secure when both its items are Got it. Some items check two or three standards at once; score the item once and count it for each of its standards. The two mixed items at the end (M1 and M2) put skills from different lessons together; they show whether your child can use the skills at once.

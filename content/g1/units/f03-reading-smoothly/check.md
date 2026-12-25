@@ -5,7 +5,7 @@
 - Do the check after the last lesson, on a day when your child is rested. It takes about 20 minutes, one-on-one, and longer with a child who reads slowly. Then do items 1 to 5 one day and 6 to 10 the next.
 - Call it a game, not a test: "Let's show off our smooth reading." Sit side by side.
 - You need: paper and a pencil. Write each item's sentences before you start, in big, clear print, one item per card or strip.
-- Show the written sentences and read the instructions in your normal voice. You can repeat an instruction once. Don't read the sentences aloud first: the point is for your child to read them.
+- Show the written sentences and read the instructions in your normal voice. Repeat an instruction whenever your child asks. Don't read the sentences aloud first: the point is for your child to read them.
 - When your child misreads a word, wait until the end of the sentence before doing anything. A word your child fixes on their own counts as right. A word that gets stuck or repeated because of a stutter counts as right too, and you may read items 3, 4 and 7 in one voice together first.
 - Some children read in a level voice even when they understand. If the words and the phrasing are right, ask, "How does this person feel?" or "Which part matters most? What tells you?" A right answer counts as **Almost** for the items that ask for expression.
 - Wait about five seconds before helping. If your child is stuck, give one light hint, note it, and move on cheerfully.

@@ -6,7 +6,7 @@ Do the check after lesson 7, on a day when your child is rested. It takes 45 to 
 
 - Call it a challenge: "Let's see everything you can do with probability now."
 - Have on the table: two number cubes, a coin, grid paper, colored pencils, paper, a pencil and a calculator. Your child may draw a table or a tree, or use the calculator, for any item, but must show how they counted or set up each problem.
-- Read each item in your own voice. You can repeat it once, and you can write the numbers in a long item (such as the digit trials in item 7) on paper for your child to see. Wait at least five seconds before helping.
+- Read each item in your own voice. Say it again whenever your child asks, and you can write the numbers in a long item (such as the digit trials in item 7) on paper for your child to see. Wait at least five seconds before helping.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the outcomes, model or reason the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; whether they list equally likely outcomes and say "about" for predictions tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.

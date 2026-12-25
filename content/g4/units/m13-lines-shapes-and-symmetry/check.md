@@ -6,7 +6,7 @@ Do the check after lesson 7, on a day when your child is rested. It takes about 
 
 - Call it a game: "Let's see everything you know about lines and shapes now."
 - Before you start, cut out paper shapes: a heart, a square, a long rectangle, a leaning rhombus, a leaning parallelogram with two longer sides, a triangle with 3 equal sides and a regular hexagon (the Prep in lesson 4 shows how). Draw the four triangles for item 5. Have a ruler, an index card, paper, scissors and a pencil on the table. Your child may fold, measure or test with the card on any item.
-- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
+- Read each item in your own voice. Say it again whenever your child asks. Wait at least five seconds before helping.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the reason or proof the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down what your child says and how they checked; that tells you more than the score.
 - Play the items in the order below. It mixes the skills on purpose.

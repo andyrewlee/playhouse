@@ -6,7 +6,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 
 - Call it a game: "Let's see everything you can do with fractions now."
 - Have on the table: paper, a pencil, colored pencils and a ruler. Before you start, draw a rectangle split into eighths with 3 parts shaded.
-- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping. Your child may draw a picture or a strip for any item.
+- Read each item in your own voice. Say it again whenever your child asks. Wait at least five seconds before helping. Your child may draw a picture or a strip for any item.
 - Mark each item on the record sheet: **Got it** (right, without help, with a reason), **Almost** (right with one hint, or right with no reason) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child worked each one out; the way they chose tells you as much as the answer.
 - Play the items in the order below. It mixes the skills on purpose.

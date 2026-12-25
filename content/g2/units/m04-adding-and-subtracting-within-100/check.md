@@ -6,7 +6,7 @@ Do the check after lesson 7, on a day when your child is rested. It takes 20 to 
 
 - Call it a game: "Let's see all the adding and subtracting you can do now."
 - Have the tens strips and ones squares, the hundred chart (face down until an item needs it), paper and a pencil on the table. Your child may use pieces, a number line or a drawing for any item unless it asks for an answer in their head.
-- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
+- Read each item in your own voice. Say it again whenever your child asks. Wait at least five seconds before helping.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or right answer but no reason when a reason is asked) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child solved each one; that tells you more than the score.
 - Play the items in the order below. It mixes the skills on purpose.

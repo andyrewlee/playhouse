@@ -6,7 +6,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 
 - Call it a game: "Let's see everything you can do with tenths, hundredths and decimals now."
 - Have on the table: 10 dimes, 10 pennies, two hundredths grids, a meter stick, index cards, paper and a pencil. Before you start, draw the two number lines for item 5 (one from 0 to 1 in tenths, one from 0.8 to 0.9 split into 10 equal parts) and write the four decimals for item 9 on cards.
-- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping. Your child may use coins, a grid, the meter stick or a drawing for any item.
+- Read each item in your own voice. Say it again whenever your child asks. Wait at least five seconds before helping. Your child may use coins, a grid, the meter stick or a drawing for any item.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer with no reason when one is asked) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; a reason about tenths, hundredths or the whole tells you more than the answer alone.
 - Play the items in the order below. It mixes the skills on purpose.

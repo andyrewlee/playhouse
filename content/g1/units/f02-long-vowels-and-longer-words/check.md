@@ -5,7 +5,7 @@
 - Do the check after the last lesson, on a day when your child is rested. It takes about 15 minutes with a quick reader, and twice that with one who sounds out each word. Then do items 1 to 6 one day and 7 to 12 the next.
 - Call it a game, not a test: "Let's read all the kinds of words we learned." Sit side by side.
 - You need: paper and a pencil. Write each item's words before you start, in big, clear print, one item per line or card.
-- Show the written words and read the instructions in your normal voice. You can repeat an instruction once. Don't read the test words aloud: the point is for your child to read them.
+- Show the written words and read the instructions in your normal voice. Repeat an instruction whenever your child asks. Don't read the test words aloud: the point is for your child to read them.
 - Wait about five seconds before helping. If your child is stuck, give one light hint, note it, and move on cheerfully.
 - Don't say "wrong". After each answer, say "Thank you" or "Nice reading" and go on.
 - Play the items in the order below, which mixes the skills. If your child gets tired, stop and finish another day; the results still count.

@@ -6,7 +6,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 
 - Call it a game: "Let's see all the ways you can multiply and divide big numbers now."
 - Have grid paper, plain paper and a pencil on the table. Your child may draw area models or helper lists for any item. No calculator.
-- Read each item in your own voice and write any numbers it shows on paper. You can repeat it once. Wait at least five seconds before helping.
+- Read each item in your own voice and write any numbers it shows on paper. Say it again whenever your child asks. Wait at least five seconds before helping.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or the right answer but no reason when a reason is asked) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down what your child says about how they found each answer; that tells you more than the score.
 - Play the items in the order below. It mixes the skills on purpose.

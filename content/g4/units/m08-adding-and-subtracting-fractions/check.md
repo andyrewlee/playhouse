@@ -6,7 +6,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 
 - Call it a game: "Let's see everything you can do with adding and subtracting fractions now."
 - Have on the table: paper, a pencil, colored pencils, a ruler and a few blank paper strips. Before you start, draw a strip split into sixths.
-- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping. Your child may draw a strip or a number line for any item.
+- Read each item in your own voice. Say it again whenever your child asks. Wait at least five seconds before helping. Your child may draw a strip or a number line for any item.
 - Mark each item on the record sheet: **Got it** (right, without help, with a drawing or a reason), **Almost** (right with one hint, or right with no reason) or **Not yet**.
 - Any fraction equal to the answer is right too: 2 1/2 is as good as 2 3/6, and 3/4 is as good as 9/12.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child worked each one out: whether they traded a whole, renamed as fractions or counted up tells you as much as the answer.

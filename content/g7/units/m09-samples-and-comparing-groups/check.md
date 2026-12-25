@@ -7,7 +7,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes 45 to 
 - Call it a challenge: "Let's see how well you can learn about big groups from small samples now."
 - Have on the table: number line strips, colored pencils, sticky notes, a calculator, paper and a pencil. Your child may draw dot plots or box plots, or use a calculator for sums, on any item.
 - Write the data for items 3, 5, 8, 11 and 14 on index cards before you start.
-- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
+- Read each item in your own voice. Say it again whenever your child asks. Wait at least five seconds before helping.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the reason, steps or careful wording the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; whether they ask how a sample was chosen, say "about" and "tend to", and compare a gap with the spread tells you more than the numbers alone.
 - Play the items in the order below. It mixes the lessons on purpose.

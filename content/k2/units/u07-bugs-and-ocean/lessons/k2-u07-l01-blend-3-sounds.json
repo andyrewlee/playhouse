@@ -32,7 +32,7 @@
     {
       "id": "k2-u07-l01-check",
       "prompt": "During the You do round or on Day 2, use 5 words, each with 3 picture choices: m-a-p, n-u-t, f-a-n, d-o-g, v-a-n.",
-      "lookFor": "blends 4 of 5 into the right word, without you repeating the sounds more than once.",
+      "lookFor": "blends 4 of 5 into the right word. Say the sounds again as often as they ask.",
       "ifNotYet": "Almost: gets the word after you say the sounds a second time, closer together, or gets 3 of 5.\nNot yet: says only the first sound, or picks pictures by chance. Go back to onset-rime (\"/m/... an\") and try again next week.",
       "standards": ["RF.K.2.d"],
       "ifEasy": "No pictures: say the sounds and let your child say the word from memory alone. Use bug and ocean words: b-u-g, w-e-b, f-i-sh (fish has 3 sounds: /f/ /i/ /sh/), sh-e-ll.",

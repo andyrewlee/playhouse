@@ -7,7 +7,7 @@ Do the check after lesson 6, on a day when your child is rested. Your child draw
 - Call it a game: "Let's see all the graph and measuring tricks you know now."
 - Draw the graphs and lines for items 1, 2, 7, 8, 9 and 10 before you start. Draw the line for item 2 with a ruler so it is exactly 3 3/4 inches.
 - Have a ruler with inches, graph paper, plain paper, a pencil, crayons, a crayon or spoon to measure and the paper ruler on the table. Your child may use any of them.
-- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
+- Read each item in your own voice. Say it again whenever your child asks. Wait at least five seconds before helping.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a graph missing only its title or labels) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down what your child says about their steps; that tells you more than the score.
 - Play the items in the order below. It mixes the skills on purpose.

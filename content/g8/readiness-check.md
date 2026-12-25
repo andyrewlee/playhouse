@@ -47,7 +47,7 @@ Some items are mixed (49, 51, 54, 80, 99, 119, 128, 156, 157 and 166). They put 
 ## How to run it
 
 - Say what it is: "This shows us what stuck and what to do next. Nobody passes or fails." Sit side by side, with a snack and water nearby.
-- Read each prompt in your own voice. You can repeat it once. Wait at least 5 seconds before helping.
+- Read each prompt in your own voice. Say it again as often as they ask, unless an item says "once". Wait at least 5 seconds before helping.
 - Give at most one small hint, then mark the item and move on. Never say "wrong"; say "Thanks, next one!"
 - Praise what your child did ("You checked both equations with your solution!"), not "smart".
 - Mark each item **Got it** (right with no help), **Getting there** (right after one hint, or partly right, or a right answer without the reason the item asks for) or **Not yet**. The level page of the lessons app has a Readiness check button that keeps your marks on this device, and the teacher's guide PDF for Grade 8 prints a record sheet with every item.

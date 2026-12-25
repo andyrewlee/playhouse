@@ -6,7 +6,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 
 - Call it a game: "Let's see everything you can do with fractions now."
 - Have on the table: the fraction strips, two blank eighths strips to shade for item 16, a ruler with centimeters, a few blank paper strips, crayons, paper and a pencil. Before you start, draw these number lines with 0 and 1 about 24 centimeters apart: one from 0 to 1 in eighths with no labels, one from 0 to 1 in thirds with no labels, one from 0 to 2 in fourths (on two sheets taped end to end), and the fourths and sixths lines from lesson 3.
-- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping. Your child may use the strips or draw for any item unless the item says otherwise.
+- Read each item in your own voice. Say it again whenever your child asks. Wait at least five seconds before helping. Your child may use the strips or draw for any item unless the item says otherwise.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer with no reason when one is asked) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; a reason about the size or number of parts tells you more than the answer alone.
 - Play the items in the order below. It mixes the skills on purpose.

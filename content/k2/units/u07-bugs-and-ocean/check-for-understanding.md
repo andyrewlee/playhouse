@@ -15,7 +15,7 @@ Use this in week 28 (and any time before, as you notice things). It is **not a t
 ## c01. Blends 3 sounds into a word (k2-u07-l01, RF.K.2d)
 **Play:** Robot Bug's Hiding Game. Put 3 picture cards or toys out at a time.
 **Say:** "Robot Bug says: m... aaa... p. Which one is it?" Use 5 words: m-a-p, n-u-t, f-a-n, d-o-g, v-a-n.
-- **Got it:** blends 4 or 5 of 5 into the right word, without you repeating the sounds more than once. **Next:** try a few words with no pictures in warm-ups; Unit 8 starts splitting words into sounds.
+- **Got it:** blends 4 or 5 of 5 into the right word. Say the sounds again as often as they ask. **Next:** try a few words with no pictures in warm-ups; Unit 8 starts splitting words into sounds.
 - **Almost:** gets the word after you say the sounds a second time, closer together, or gets 3 of 5. **Next:** keep 1 or 2 Robot Bug words in each warm-up, starting with stretchy sounds (sun, fan, mom).
 - **Not yet:** says only the first sound, or points by chance. **Next:** go back to onset and rime ("/m/... ap"), with 2 pictures, for a week, then split the rime ("/m/... /a/ /p/").
 

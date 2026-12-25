@@ -7,7 +7,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Call it a challenge: "Let's see how well you can find the patterns hiding in data now."
 - Have on the table: graph paper, a ruler, uncooked spaghetti, colored pencils, a calculator, paper and a pencil. Your child may plot, sketch or use the calculator on any item.
 - Write the data for items 1, 2, 4, 5, 6, 7, 10 and 13, and the table for item 14, on index cards before you start.
-- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
+- Read each item in your own voice. Say it again whenever your child asks. Wait at least five seconds before helping.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the reason, units or careful wording the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; whether they say "tend to", give slopes with units, check that a pattern is linear and compare percents instead of counts tells you more than the numbers alone.
 - Play the items in the order below. It mixes the lessons on purpose.
