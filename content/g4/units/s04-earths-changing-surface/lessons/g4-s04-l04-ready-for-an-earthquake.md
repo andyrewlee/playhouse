@@ -74,7 +74,7 @@ To *compare* solutions, a scientist asks the same questions of each. What does i
 
 ### Step 5. Practice: drop, cover, hold on (6 min)
 
-**Do:** Time your family. Call "Earthquake!" and get under a sturdy table, one hand holding its leg and the other over the back of the neck. Practice once more in a bedroom: stay in bed, face down, with a pillow over the head and neck.
+**Do:** Time your family. Call "Earthquake!" and get under a sturdy table, one hand holding its leg and the other over the back of the neck. Practice once more in a bedroom: stay in bed, face down, with a pillow over the head and neck. No table near? Get down beside an inside wall and cover the head and neck with both arms. Someone in a wheelchair locks the wheels, bends forward and covers the same way.
 
 **Say:** "Our tower was one kind of answer. This is another. What does this protect that a strong building doesn't?"
 
