@@ -87,13 +87,11 @@ describe("lessons a family only ticked", () => {
 	const taught = taughtLessons(settings, log)
 	const newest = [...taught.values()].sort().at(-1)!
 
-	test("28 ticked days and no answers: a day's usual reviews, the newest first, and no mastery", () => {
+	test("28 ticked days and no answers: a day's usual reviews, the newest among them, and no mastery", () => {
 		expect(taught.size).toBeGreaterThan(BUDGET * 3)
 		const due = dueOn([], log, today)
 		expect(due).toHaveLength(BUDGET)
-		const days = due.map((id) => taught.get(id)!)
-		expect(days[0]).toBe(newest)
-		expect(days).toEqual([...days].sort().reverse())
+		expect(taught.get(due[0]!)).toBe(newest)
 		expect(told([], log, today)).toEqual(due)
 		for (const id of due) expect(reviewState([], id, "g3").mastery).toBe("not-started")
 		expect(Object.values(masteryMap(plan, [])).every((m) => m === "not-started")).toBe(true)
@@ -114,6 +112,36 @@ describe("lessons a family only ticked", () => {
 		}
 		const seen = new Set(attempts.map((a) => a.skill_id))
 		expect([...taught.keys()].filter((id) => !seen.has(id))).toEqual([])
+	})
+
+	test("a family that never answers still sees each lesson again, while it goes on and once it stops", () => {
+		const asked = new Map<string, number>()
+		const see = (kept: LogEntry[], day: string) => {
+			const due = dueOn([], kept, day)
+			expect(due.length).toBeLessThanOrEqual(BUDGET)
+			for (const id of due) asked.set(id, (asked.get(id) ?? 0) + 1)
+			return due
+		}
+		const first = [...taught].filter(([, day]) => day < "2026-09-15").map(([id]) => id)
+		const days = [...new Set(log.map((e) => e.day))]
+		for (const day of days)
+			see(
+				log.filter((e) => e.day < day),
+				day,
+			)
+		// the first week's lessons are asked about again while newer ones keep coming
+		expect(first.filter((id) => (asked.get(id) ?? 0) < 2)).toEqual([])
+		let day = today
+		const lists = new Set<string>()
+		for (let n = 0; n < 40; n++, day = addDays(day, 1)) lists.add(see(log, day).join())
+		expect([...taught.keys()].filter((id) => (asked.get(id) ?? 0) < 2)).toEqual([])
+		expect(lists.size).toBeGreaterThan(5)
+	})
+
+	test("an answer today brings no other lesson in", () => {
+		const due = dueOn([], log, today)
+		const rest = dueOn([answer(due[1]!, today, true)], log, today)
+		expect(rest).toEqual(due.filter((id) => id !== due[1]))
 	})
 
 	test("one wrong answer takes over: that lesson leads the next day, and the ticked ones follow", () => {

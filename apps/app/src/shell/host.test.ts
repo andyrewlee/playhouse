@@ -49,3 +49,25 @@ test("a later page moves the focus to its heading", () => {
 	onPageShown(true)
 	expect(focused()).toBe("H1")
 })
+
+test("a later page goes on to its part once that is there", async () => {
+	location.hash = "#/unit/g3-m01?at=checks"
+	show("")
+	onPageShown(true)
+	expect(focused()).toBe("H1")
+	document
+		.getElementById("main")!
+		.insertAdjacentHTML("beforeend", '<h2 id="checks-title">Unit check</h2>')
+	await wait()
+	expect(focused()).toBe("checks-title")
+})
+
+test("a part that comes late leaves a reader who has moved on where they are", async () => {
+	location.hash = "#/unit/g3-m01?at=activities"
+	show('<button id="other">Other</button>')
+	onPageShown(true)
+	document.getElementById("other")!.focus()
+	document.getElementById("main")!.insertAdjacentHTML("beforeend", PART)
+	await wait()
+	expect(focused()).toBe("other")
+})

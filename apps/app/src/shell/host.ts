@@ -43,11 +43,17 @@ export function onPageShown(moved: boolean, place = 0, first = false): void {
 	main?.closest('[data-shell-region="main"]')?.scrollTo?.(0, 0)
 	// A child screen focuses its own prompt; a parent page focuses its heading.
 	if (!main || main.classList.contains("app-child")) return
-	const part = at ? document.getElementById(at) : null
-	focusOn(part ?? h1 ?? main)
+	const part = at ? partOf(at) : null
+	const start = part ?? h1 ?? main
+	focusOn(start)
 	if (place > 0) keepPlace(place)
-	else part?.scrollIntoView?.()
+	else if (part) part.scrollIntoView?.()
+	else if (at) goToPart(at, start)
 }
+
+/** The part an address names: "checks" is also the one under the heading "checks-title". */
+const partOf = (at: string): HTMLElement | null =>
+	document.getElementById(at) ?? document.getElementById(`${at}-title`)
 
 function focusOn(target: HTMLElement): void {
 	// A folded section opens when a link leads to it.
@@ -56,16 +62,20 @@ function focusOn(target: HTMLElement): void {
 	target.focus({ preventScroll: true })
 }
 
-/** On the first page the part may still be on its way, with its level: look for it for a few seconds. */
-function goToPart(at: string, tries = 300, hash = location.hash): void {
+/**
+ * The part may still be on its way, with its level: look for it for a few seconds, unless the reader has
+ * gone on from where the page `start`ed them.
+ */
+function goToPart(at: string, start?: HTMLElement, tries = 300, hash = location.hash): void {
 	if (location.hash !== hash) return
+	if (start?.isConnected && document.activeElement !== start) return
 	const main = document.getElementById("main")
 	if (main?.classList.contains("app-child")) return
-	const part = document.getElementById(at)
+	const part = partOf(at)
 	if (part) {
 		focusOn(part)
 		part.scrollIntoView?.()
-	} else if (tries > 0) requestAnimationFrame(() => goToPart(at, tries - 1, hash))
+	} else if (tries > 0) requestAnimationFrame(() => goToPart(at, start, tries - 1, hash))
 }
 
 const scroller = () =>

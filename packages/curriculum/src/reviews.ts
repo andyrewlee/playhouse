@@ -151,19 +151,62 @@ export function taughtDays(
 	return out
 }
 
+/** The places in a day kept for the ticked lessons that have waited longest. */
+const placesForOld = (budget: number) => (budget >= 4 ? 2 : 1)
+
+const isWeekday = (day: string) => ![0, 6].includes(new Date(`${day}T12:00:00Z`).getUTCDay())
+
+/** Compares days as plain text: a year of turns sorts them tens of thousands of times. */
+const byDay = (a: string, b: string) => (a < b ? -1 : a > b ? 1 : 0)
+
 /**
- * Ticked lessons with no answer yet that are due: the ones missed in a game first, then the newest, so
- * weeks of old ticks come up a few a day behind what is fresh.
+ * Ticked lessons in the order the days from the first of them to today would ask about them. A family that
+ * only ticks never answers, so a lesson asked about once gives its place to others and comes round again:
+ * each day has the newest not asked about yet, and places kept for the longest waiting. Worked out from the
+ * ticks alone. A weekday nothing was finished on counts only after the last tick.
+ */
+function turns(
+	waiting: readonly DueItem[],
+	taught: Taught,
+	day: string,
+	budget: number,
+): DueItem[] {
+	const ends = [...new Set(taught.values())].filter((d) => d < day).sort()
+	const last = ends.at(-1)
+	if (last === undefined) return []
+	const days = ends.slice(1)
+	for (let d = addDays(last, 1); d < day; d = addDays(d, 1)) if (isWeekday(d)) days.push(d)
+	const asked = new Map<string, string>()
+	const newest = waiting.toSorted((a, b) => byDay(b.lastDay, a.lastDay))
+	const oldest = newest.toReversed()
+	const order = (on: string): DueItem[] => {
+		const ready = (d: DueItem) => d.lastDay < on
+		const fresh = newest
+			.filter((d) => ready(d) && !asked.has(d.skill_id))
+			.slice(0, budget - placesForOld(budget))
+		const longest = oldest
+			.filter((d) => ready(d) && !fresh.includes(d))
+			.sort((a, b) => byDay(asked.get(a.skill_id) ?? "", asked.get(b.skill_id) ?? ""))
+		return [...fresh, ...longest]
+	}
+	for (const d of days) for (const { skill_id } of order(d).slice(0, budget)) asked.set(skill_id, d)
+	return order(day)
+}
+
+/**
+ * Ticked lessons that had no answer before today and are due: the ones missed in a game first, then each in
+ * its turn. Those answered today keep their turn, so an answer doesn't bring another lesson in.
  */
 function dueByTick(
 	attempts: Attempt[],
 	lessons: readonly ReviewLesson[],
+	level: LevelId,
 	day: string,
 	seeds: Readonly<Record<string, Seed>>,
 	taught: Taught,
 ): DueItem[] {
 	if (taught.size === 0) return []
-	const answered = new Set(sittings(attempts).map((s) => s.skill_id))
+	const answered = new Set(sittings(attempts).flatMap((s) => (s.day < day ? [s.skill_id] : [])))
 	const out: DueItem[] = []
 	for (const { id } of lessons) {
 		const lastDay = taught.get(id)
@@ -180,10 +223,8 @@ function dueByTick(
 			...(missed ? { missed: dayOf(missed.timestamp) } : {}),
 		})
 	}
-	return out.sort(
-		(a, b) =>
-			Number(b.missed !== undefined) - Number(a.missed !== undefined) ||
-			b.lastDay.localeCompare(a.lastDay),
+	return turns(out, taught, day, REVIEW_BUDGET[level]).sort(
+		(a, b) => Number(b.missed !== undefined) - Number(a.missed !== undefined),
 	)
 }
 
@@ -217,7 +258,6 @@ export function dueWithCredit(
 		return false
 	}
 	const due = all.filter(notCredited)
-	const byTick = dueByTick(attempts, lessons, day, seeds, taught).filter(notCredited)
 	// No more of them in a day than its usual reviews, those already answered today counted.
 	const today = new Set(
 		sittings(attempts).flatMap((s) =>
@@ -225,6 +265,9 @@ export function dueWithCredit(
 		),
 	)
 	const room = Math.max(0, REVIEW_BUDGET[level] - today.size)
+	const byTick = dueByTick(attempts, lessons, level, day, seeds, taught).filter(
+		(d) => !today.has(d.skill_id) && notCredited(d),
+	)
 	const [first, ...others] = byTick.slice(0, room)
 	if (first) due.splice(REVIEW_BUDGET[level] - 1, 0, first)
 	due.push(...others)

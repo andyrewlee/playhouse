@@ -1291,6 +1291,10 @@ function Reviews(
 			: small(h, "These are reviewed off screen: open each lesson and try its check together.").key(
 					"off-screen-reviews",
 				),
+		small(
+			h,
+			`${game ? "Did one without the screen? Tap" : "Then tap"} how it went, on its page, and it comes back when it's time.`,
+		).key("mark-review"),
 		postponed.length > 0 ? small(h, "The others can wait.").key("postponed") : null,
 	]
 }
