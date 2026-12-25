@@ -40,7 +40,7 @@ About 15 minutes, once.
 
 **Say:** "Who made this page? Are they selling something? Does a second reliable source agree? Write the five things now, so you never have to hunt for the page again."
 
-**Your child:** Often trusts the top result because it's first. Ask "Who made it?" A shop selling robot kits gets skipped. If the fact turns out different from the story, celebrate: it gets fixed before a reader sees it. Agree beforehand: no clicking ads, pop-ups or download buttons.
+**Your child:** Often trusts the top result because it's first. Ask "Who made it?" A shop selling robot kits gets skipped. If the first thing is an answer the search engine wrote itself, ask "Where did it get that?" and open the page it names. That page is the source. If the fact turns out different from the story, celebrate: it gets fixed before a reader sees it. Agree beforehand: no clicking ads, pop-ups or download buttons.
 
 ### Step 3. Cite: write the author's note (8 min)
 

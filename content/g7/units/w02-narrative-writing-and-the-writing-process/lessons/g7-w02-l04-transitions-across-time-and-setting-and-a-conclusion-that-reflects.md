@@ -48,7 +48,7 @@ About 12 minutes.
 
 **Say:** "Where does the string loop? What words take us in, and what word brings us out? Is there anywhere the story could run a second string, a different place at the same time?"
 
-**Your child:** Finds the way in ("the way it had last August, when I came out the back door") and the way out ("Now a gull screamed"). For the second string, many say "Mae in the parking lot". Ask "Could Jonah tell us that? He's not there." First person rules it out; only an omniscient narrator could cut away. The point of view from lesson 1 decides which shifts are possible.
+**Your child:** Finds the way in ("the way it had last August, when I came out the back door") and the way out ("Now a gull screamed"). For the second string, many say "Mae in the parking lot". Ask "Could Jonah tell us that? He's not there." First person rules it out; only an omniscient narrator could cut away. A sharp child may point back to Mom in traffic. "I" can add what they found out later, but not what someone was thinking all alone. The point of view from lesson 1 decides which shifts are possible.
 
 ### Step 4. Judge: four endings for Low Tide (8 min)
 
