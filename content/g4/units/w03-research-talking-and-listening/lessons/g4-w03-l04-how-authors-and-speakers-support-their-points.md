@@ -83,7 +83,7 @@ Please vote yes on trees for our playground. Thank you for listening.
 
 **Say:** "Which one would be hardest to argue with? Which is easiest? What about the fountain part?"
 
-**Your child:** Puts the crowding reason first (a count and an expert) and Sundays last (only a feeling). The fountain is a comparison, not evidence; let them argue where it goes.
+**Your child:** Puts the crowding reason first (a count and an expert) and Sundays last (only a feeling). The fountain is a comparison, not evidence; let them argue where it goes. A careful child may say the survey doesn't prove much, because the library is already open on Saturdays. They're right: it only works together with the crowding reason.
 
 ### Step 4. Write: how Maya backs her point (7 min)
 

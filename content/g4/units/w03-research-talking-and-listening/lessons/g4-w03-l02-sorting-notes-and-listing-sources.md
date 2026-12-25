@@ -62,13 +62,13 @@ Before this project, I thought beavers were just animals that chew trees. Now I 
 
 ## Day 1: Teach
 
-### Step 1. Odd one out: four things from the kitchen (3 min)
+### Step 1. Sort it twice: four things from the kitchen (3 min)
 
 **Do:** Line up the banana, the lemon, the apple and the sponge.
 
-**Say:** "Which one doesn't belong? Now find a reason a different one doesn't belong."
+**Say:** "Put these into two groups and name each group. Now mix them up and find a completely different way."
 
-**Your child:** Picks the sponge ("you can't eat it"). Push: "Can the apple be the odd one?" (Not yellow.) The lemon? (Sour.) Say "Same four things, three ways to sort. Today you pick the rule for your notes."
+**Your child:** Often "Food, and not food." Then "Yellow, and not yellow." Point at the second name in each pair: "If I read only 'not yellow', would I know what's in there?" They might change it to "Red things." Say "Same four things, two ways to sort, and some names tell more than others. Today you pick the groups and the names for your notes."
 
 ### Step 2. Spot: Theo's four headings (4 min)
 
