@@ -47,7 +47,7 @@ A frog's skin must stay wet. That's because frogs drink water, and even take in 
 
 *Nonfiction. A second, shorter text on the same topic for Part 7.*
 
-Frogs live almost everywhere in the world, but not in Antarctica, where it is too cold. Most frogs start life as eggs in water and grow into tadpoles. Frogs do not drink with their mouths. They soak up water through their skin. Some frogs are as small as your fingernail! In winter, some frogs rest at the bottom of a pond, in the mud, until spring.
+Frogs live almost everywhere in the world, but not in Antarctica, where it is too cold. Most frogs start life as eggs in water and grow into tadpoles. Frogs do not drink with their mouths. They soak up water through their skin. Some frogs are as small as your fingernail! In winter, some frogs rest at the bottom of a pond, on top of the mud, until spring.
 
 ## Unit check: The script
 
@@ -181,7 +181,7 @@ Tick the score as you go.
 
 **14.** 'What did only the second book tell us?'
 - *Your child:* Finds a difference.
-- *Answer:* Frogs don't live in Antarctica; some are tiny as a fingernail; some rest in the mud in winter.
+- *Answer:* Frogs don't live in Antarctica; some are tiny as a fingernail; some rest at the bottom of a pond in winter.
 - *Score (tick one):*
   - ☐ **2**: Names one new fact.
   - ☐ **1**: Names one after a hint.
