@@ -16,7 +16,7 @@ Kindergarten speakers "ask and answer questions in order to seek help, get infor
 ## Materials
 
 - A jar with a lid your child can't open, with a small treat or toy inside.
-- A favorite toy on a shelf your child can't reach.
+- A favorite toy on a shelf your child can't reach, with no chair or box close by to climb on.
 - A paper towel tube (a pretend microphone).
 - A picture book about any helper (a doctor, a firefighter, a mail carrier), or the unit's helper book.
 - The story "Busy Day on Maple Street" in the unit guide.
@@ -105,9 +105,9 @@ In the app, your child picks who is talking in Yara's story, then asks you a que
 
 ### The help desk (5 min)
 
-**You need:** a flashlight with one battery turned the wrong way (set it up before), the paper towel tube microphone
+**You need:** a flashlight that takes AA or bigger batteries, with one battery turned the wrong way (set it up before), the paper towel tube microphone. Never use one with small button batteries: they are very dangerous if swallowed. You handle the batteries yourself.
 
-Hand your child the flashlight: it doesn't turn on. They call the help desk (you, on the microphone phone). When they say "It's broken!", answer: "What did you do? What happened?" Help them say it clearly: "I pushed the button and the light didn't come on." Ask "Where are the batteries?", then open it together and turn the battery around. Then swap: you call about a toy car that won't roll (a block is stuck under it), and they ask what and where questions until they can fix it.
+Hand your child the flashlight: it doesn't turn on. They call the help desk (you, on the microphone phone). When they say "It's broken!", answer: "What did you do? What happened?" Help them say it clearly: "I pushed the button and the light didn't come on." Ask "Where are the batteries?", then open it while your child watches and turn the battery around. Then swap: you call about a toy car that won't roll (a block is stuck under it), and they ask what and where questions until they can fix it.
 
 > **Say:** “Help desk, how can I help you? Just 'broken' doesn't tell me enough. What did you do, and what happened? Tell me in words so I can help fix it.”
 
