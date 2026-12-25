@@ -20,6 +20,7 @@ This check covers: **L.K.1b** (Use frequently occurring nouns and verbs.), **L.K
 - Praise your child's effort and their strategies ('You lined them up so you didn't lose track!'), not 'smart'.
 - Write scores on the record sheet as you go, or right after. Notes about how your child did it are gold.
 - **Stop rule:** Stop as soon as your child seems tired, silly, upset or wiggly, even in the middle. Finish the rest another day; the score still counts. A check done on a hard day tells you about the day, not about them.
+- **Splitting it:** Play the order up to item 17 one day and the rest the next, if needed.
 
 ## Unit check: What you need
 

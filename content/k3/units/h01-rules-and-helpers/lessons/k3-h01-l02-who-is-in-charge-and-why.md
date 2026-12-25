@@ -135,7 +135,7 @@ First ask, "What did the Snack Captain have to do?" Read "A Dog for Mayor" aloud
 
 **You need:** 16 small cards cut from paper, crayons
 
-Together, draw eight helpers, two cards of each: lifeguard, librarian, bus driver, doctor, mayor, firefighter, teacher, parent. Shuffle. Deal four cards each and stack the rest. On your turn, ask for a card you need, but you're not allowed to say the helper's name. You have to give a problem instead: "Do you have someone who can help? My cat is stuck up a tall tree!" If the other player can work it out and has that helper, they hand it over. If not, draw a card. Put pairs down. Remember what the other player asks for, because it tells you what they're holding! Most pairs wins when the cards run out.
+Make two cards for each of eight helpers: lifeguard, librarian, bus driver, doctor, mayor, firefighter, teacher, parent. Your child draws one simple sign for each, such as a whistle or a book, and you copy it onto the second card. Shuffle. Deal four cards each and stack the rest. On your turn, ask for a card you need, but you're not allowed to say the helper's name. You have to give a problem instead: "Do you have someone who can help? My cat is stuck up a tall tree!" If the other player can work it out and has that helper, they hand it over. If not, draw a card. Put pairs down. Remember what the other player asks for, because it tells you what they're holding! Most pairs wins when the cards run out.
 
 ## Connect to life
 

@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 - Playful learning, with children physically and mentally active, supports learning in early childhood. *Source: Hirsh-Pasek, Golinkoff, Berk & Singer (2009), A Mandate for Playful Learning in Preschool*
 
 ## Prep
-Seven minutes. Clear a strip of floor or a hallway. At the far end, lay a doll or stuffed animal under a dish towel: the sleeping baby. Put Teddy at the other end. Write nine walking words on index cards, one each: walk, march, tiptoe, stomp, strut, prance, stroll, creep, dash. You read them to your child each time. (The printed action cards have only walk and stroll. Their eating and talking rows are for day 2.) Practice the read-aloud once with a quick march, tiptoe and strut, so you are ready to move along.
+Seven minutes. Clear a strip of floor or a hallway, or go outside if neighbors live below you. At the far end, lay a doll or stuffed animal under a dish towel: the sleeping baby. Put Teddy at the other end. Write nine walking words on index cards, one each: walk, march, tiptoe, stomp, strut, prance, stroll, creep, dash. You read them to your child each time. (The printed action cards have only walk and stroll. Their eating and talking rows are for day 2.) Practice the read-aloud once with a quick march, tiptoe and strut, so you are ready to move along.
 
 ## Day 1: Teach, step by step (about 15 minutes)
 *Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them. 'The Parade of Feet' for Step 2 sits after Hands-on activities.*

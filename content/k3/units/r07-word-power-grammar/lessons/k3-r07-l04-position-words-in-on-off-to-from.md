@@ -160,9 +160,9 @@ Your child draws a picture inside each letter and tells you who it is to and who
 >
 > Then Button jumped on the bed. She sat on the pillow. She rolled on the blanket. 'Button, get off the bed!' said Mia, laughing. Button jumped off the bed and landed with a plop.
 >
-> Button ran to the kitchen. She sat by her bowl. 'Meow,' said Button. Grandma poured a little bowl of milk. 'This is for you,' said Grandma.
+> Button ran to the kitchen. She sat by her bowl. 'Meow,' said Button. Grandma poured a little bowl of water. 'This is for you,' said Grandma.
 >
-> Button drank the milk. Lap, lap, lap. Milk dripped off her chin.
+> Button drank the water. Lap, lap, lap. Water dripped off her chin.
 >
 > Next, Button climbed on the chair. Then on the table! 'Off, off, off!' said Grandma. Down Button came, onto the rug.
 >

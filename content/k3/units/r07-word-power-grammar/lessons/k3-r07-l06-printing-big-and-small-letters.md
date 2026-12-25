@@ -78,7 +78,7 @@ On day 2, write three letters in the salt tray, then play Big or Small? (below),
 
 ### Worksheet: Start at the Top
 
-**How to run it:** Say each letter's name as your child traces it, and watch the first stroke rather than the finished letter. For row 4 they cut out the small letters and glue each one under Tall, Small or Tail; read the three headings to them. For row 5 you say the letters and they write them.
+**How to run it:** Say each letter's name as your child traces it, and watch the first stroke rather than the finished letter. For row 4 they cut out the small letters and glue each one under Tall, Small or Tail; read the three headings to them. For row 5 you say the letters and they write them. That's a lot for a tired hand: do a row a day, or let your child write a row in the salt instead.
 
 **What is on the page (with answers):**
 

@@ -62,7 +62,7 @@ Not everything is up for a vote. Bedtime, seat belts and medicine are for you to
 
 ### Step 4. Decide: a bigger choice (6 min)
 
-**Do:** Now use your real family decision. Say the two or three choices, and put one cup beside a drawing of each. Everyone at home takes a turn with the spoon to say what they like and why. Then everyone drops in one bean. Before you count, your child guesses which will win. If there are only two of you, telephone a relative for one more vote.
+**Do:** Now use your real family decision. Say the two or three choices, and put one cup beside a drawing of each. Everyone at home takes a turn with the spoon to say what they like and why. Then everyone drops in one bean. Before you count, your child guesses which will win. If there are only two of you, call someone you both like for one more vote.
 
 **Say:** "Listen to everybody first. You can change your mind. When you're ready, drop in your bean."
 
