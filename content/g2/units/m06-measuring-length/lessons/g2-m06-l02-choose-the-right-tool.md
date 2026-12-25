@@ -56,7 +56,7 @@ About 5 minutes.
 
 **Your child:** "12, 12, 12, 12 and then 7 more." Help them add: 48 and 7 is 55 inches. A common slip is counting rulers and saying "4 inches". Point at one tape strip: "How long is the ruler that made this mark?"
 
-**Say:** "Now try the tape on the same table. Did you get the same answer? Which was easier?"
+**Say:** "Now try the measuring tape on the same table. Did you get the same answer? Which was easier?"
 
 ### Step 4. Choose: three jobs, three tools (4 min)
 
@@ -76,7 +76,7 @@ About 5 minutes.
 
 ## Day 2: Practice
 
-Have the ruler, the long stick and the measuring tape out. Your child measures for real in problems 8 and 10.
+Have the ruler, the long stick and the measuring tape out. Your child measures for real in problems 8 and 10. The dresser in problem 8 is only a story: the doorway is all there is to measure.
 
 1. Which tool would you use to measure a pencil?
 2. Nadia is knitting a winter hat. Which tool should Nadia use to measure around a head?

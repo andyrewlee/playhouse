@@ -32,7 +32,7 @@ About 5 minutes.
 
 **Do:** Put the board and the two sticky notes on the table.
 
-**Say:** "Grandpa measured this board and got 12. Auntie measured the same board and got 30. They're each sure the other one made a mistake. Who's right?"
+**Say:** "Here's a story. Grandpa measured this board and got 12. Auntie measured the same board and got 30. They're each sure the other one made a mistake. Who's right?"
 
 **Your child:** Most pick one: "Auntie, 30 is more." Or "Grandpa measured wrong." Don't settle it yet: "Let's find out. Could they both be right somehow?"
 
@@ -62,11 +62,11 @@ About 5 minutes.
 
 ### Step 5. Stretch: the table in feet and in inches (4 min)
 
-**Do:** Your child leapfrogs the ruler along the table edge and counts rulers: that's feet. Then they find the inches by adding 12 for each ruler.
+**Do:** Your child leapfrogs the ruler along the table edge and counts full rulers: that's feet. If some table is left over, put a sticky note where the last full ruler ends and measure only up to there. Then they find the inches by adding 12 for each ruler.
 
 **Say:** "Before you add, predict: will the inch number be bigger or smaller than the feet number?"
 
-**Your child:** "Bigger, because inches are small." For a table about 4 rulers long: "4 feet, and 48 inches." If they predict smaller, ask "A foot is like which clip, big or small?" List the table, the board and the book with both numbers each.
+**Your child:** "Bigger, because inches are small." For 4 full rulers: "4 feet, and 48 inches." If they predict smaller, ask "A foot is like which clip, big or small?" List the table, the board and the book with both numbers each.
 
 ## Day 2: Practice
 

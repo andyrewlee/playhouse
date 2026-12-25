@@ -32,7 +32,7 @@ About 10 minutes, mostly cutting string.
 
 **Do:** Put the cut string and the "30 inches" note on the table.
 
-**Say:** "Our puppy's tug rope was 30 inches long. Then the puppy chewed a piece off the end. This is what's left. How much did the puppy chew off?"
+**Say:** "Pretend we have a puppy. Its tug rope was 30 inches long. Then the puppy chewed a piece off the end. This is what's left. How much did the puppy chew off?"
 
 **Your child:** After a guess, they measure what's left: 22 inches. Then: "22, and 8 more makes 30. 8 inches." Some answer 22. Ask "Is 22 the part the puppy ate, or the part we still have?" Pull the hidden piece from your pocket and measure it: 8 inches.
 
@@ -70,7 +70,7 @@ About 10 minutes, mostly cutting string.
 
 ## Day 2: Practice
 
-Read each story aloud. For each one, your child draws a ruler or a bar, writes an equation with a ?, solves it and answers with the unit.
+Read each story aloud. For each one, your child draws a ruler or a bar, writes an equation with a ?, solves it and answers with the unit. Ten drawings is a lot: if 1, 2 and 4 come easily, the equation is enough for those. Always draw 5 to 8.
 
 1. A toy train track is 26 inches long. Yusuf adds 30 more inches of track. How long is the track now?
 2. A string is 64 centimeters long. Hana cuts off 20 centimeters. How long is the string now?

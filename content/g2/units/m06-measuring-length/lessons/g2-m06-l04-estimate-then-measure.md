@@ -34,7 +34,7 @@ About 5 minutes.
 
 **Say:** "Don't measure yet. How many centimeters long is this spoon? Just a guess."
 
-**Your child:** Guesses are often wild: "100" or "5". Don't correct it. "We'll come back to your guess at the end."
+**Your child:** Guesses are often wild: "100" or "5". Don't correct it. "We'll come back to your guess at the end." Some children won't guess in case they're wrong. Say "Nobody can know yet, not even me. Is it longer than your hand? Longer than your arm?" and take any number in between.
 
 ### Step 2. Find: benchmarks on your own body (5 min)
 
