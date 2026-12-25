@@ -13,7 +13,7 @@ Grade 6 stories jump back to a memory, forward to that night or across town, and
 About 10 minutes.
 
 - Find one old photo of yourself as a child, or any family photo from years ago.
-- Cut index cards in half to make 15 small cards, and write these five transitions in each of three marker colors. Order of events: first, a second later, as soon as the bell rang, by the time we got there, the next morning. Shifts in time: when I was six, years earlier, back then, back in the present, three years later. Shifts in place: across town, meanwhile at the school, upstairs, back in the kitchen, at the same moment in the gym.
+- Cut index cards in half to make 15 small cards, and write five transitions for each of three jobs, in three marker colors, with O, T or P in the corner. O, order of events: first, a second later, as soon as the bell rang, by the time we got there, the next morning. T, shifts in time: when I was six, years earlier, back then, back in the present, three years later. P, shifts in place: across town, meanwhile at the school, upstairs, back in the kitchen, at the same moment in the gym.
 - Lay the string from lesson 1 in a straight line on the floor, with a sticky note saying "Today" at one end.
 - Have Blackout, The Bridge Test, the unit story draft, two highlighters, lined paper, a pencil and a colored pencil ready.
 
@@ -45,7 +45,7 @@ About 10 minutes.
 
 ### Step 3. Sort: the shifts in the models (7 min)
 
-**Do:** Your child highlights every transition in Blackout, using the second color for ones that shift time or place, then skims The Bridge Test the same way.
+**Do:** Your child highlights every transition in Blackout and stars the ones that shift time or place, then skims The Bridge Test the same way.
 
 **Say:** "Which transitions just move to the next event? Which ones jump? Why does The Bridge Test hardly need any shifts?"
 

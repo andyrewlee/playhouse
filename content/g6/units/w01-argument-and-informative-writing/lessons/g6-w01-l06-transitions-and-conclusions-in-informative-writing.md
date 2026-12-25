@@ -52,7 +52,7 @@ Clean water from the faucet is the result of careful science. More than 150 year
 
 ### Step 1. Shake: the muddy jar (4 min)
 
-**Do:** Ask the warm-up question. Your child stirs the soil into the jar, covers it, shakes it hard for ten seconds and sets it down where you can both see it.
+**Do:** Ask the warm-up question. Your child stirs the soil into the jar, covers it, shakes it hard for ten seconds and sets it down in good light, with white paper behind it.
 
 **Say:** "Predict: what will this jar look like in ten minutes? In an hour? Why?"
 
@@ -68,11 +68,11 @@ Clean water from the faucet is the result of careful science. More than 150 year
 
 ### Step 3. Read: sort Rosa's transitions (9 min)
 
-**Do:** Read the model aloud. On the second read, your child highlights transitions in four colors: order, cause and effect, alike or different, and example.
+**Do:** Read the model aloud. On the second read, your child marks each transition by its job, in four colors or with a number: 1 order, 2 cause and effect, 3 alike or different, 4 example.
 
 **Say:** "Which section has the most order words? Why that one? Where does your jar show up in Rosa's steps?"
 
-**Your child:** Finds order (first, next, then, after that, finally), cause and effect (because, so, as a result), comparison (in contrast, however, just as, similarly, both) and example (for example). Spots the jar in "Because the floc is heavy, it sinks to the bottom." Often colors however as order. Ask "Is it telling what's next, or what's different?"
+**Your child:** Finds order (first, next, then, after that, finally), cause and effect (because, so, as a result), comparison (in contrast, however, just as, similarly, both) and example (for example). Spots the jar in "Because the floc is heavy, it sinks to the bottom." Often marks however as order. Ask "Is it telling what's next, or what's different?"
 
 **Tip:** Rosa's steps pair order words (what's next) with cause-and-effect words (why it works).
 

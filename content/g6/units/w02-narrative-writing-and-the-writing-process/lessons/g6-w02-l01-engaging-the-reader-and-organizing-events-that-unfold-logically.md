@@ -86,7 +86,7 @@ The next morning, Leo asked if we could have a blackout on purpose next Saturday
 
 ### Step 2. Read: Blackout with three colors (9 min)
 
-**Do:** Read Blackout aloud. On a second read your child underlines who in one color, where and when in another, and what Sam wants and what goes wrong in a third, and stars early details that matter later.
+**Do:** Read Blackout aloud. On a second read your child underlines who in one color, where and when in another, and what Sam wants and what goes wrong in a third (or uses a line, a circle and a box), and stars early details that matter later.
 
 **Say:** "Where did the writer slip in who, where and when without stopping the story? Who is telling it? Why are the flashlight and the cardboard animals on the first page?"
 

@@ -63,7 +63,7 @@ A Library of Things would make Millbrook a better place to live. It would save f
 
 ### Step 3. Read: map Jordan's introduction (8 min)
 
-**Do:** Read the model aloud while your child follows. Reread the first paragraph. Your child highlights the hook and background in one color, the claim in a second and the preview in a third.
+**Do:** Read the model aloud while your child follows. Reread the first paragraph. Your child highlights the hook and background in one color, the claim in a second and the preview in a third. (No colors? Underline, box and circle.)
 
 **Say:** "Jordan argues about the same kind of thing you just did. Which sentence says exactly what Jordan wants? Which one tells you what's coming?"
 

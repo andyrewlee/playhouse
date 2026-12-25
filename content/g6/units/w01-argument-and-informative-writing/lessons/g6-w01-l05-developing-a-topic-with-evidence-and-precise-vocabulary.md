@@ -65,11 +65,11 @@ The telegraph turned electricity into a way to carry words. By sending dots and 
 
 ### Step 2. Tap: send a letter with a spoon (5 min)
 
-**Do:** Your child taps the table with the spoon: one short tap for E, three short taps for S, three long taps for O. Then SOS. Then ask them to tell you what they just did in one sentence, and write it down.
+**Do:** A dot is one tap of the spoon. A dash is a slow slide along the table, because a tap can't be long. Your child sends one dot for E, three dots for S and three dashes for O. Then SOS. Then ask them to tell you what they just did in one sentence, and write it down.
 
 **Say:** "Now tell it so someone in another room could picture it exactly."
 
-**Your child:** First tries are vague: "I made some noises with a spoon." Ask "How many? Short or long? On what?" until it becomes "I tapped three short clicks, three long ones and three short ones on the wooden table." That second sentence is a concrete detail, exactly what Kai's first draft lacked.
+**Your child:** First tries are vague: "I made some noises with a spoon." Ask "How many? Taps or slides? On what?" until it becomes "I tapped the spoon three times, slid it slowly three times and tapped it three more times on the wooden table." That second sentence is a concrete detail, exactly what Kai's first draft lacked.
 
 ### Step 3. Compare: Kai's two drafts (9 min)
 

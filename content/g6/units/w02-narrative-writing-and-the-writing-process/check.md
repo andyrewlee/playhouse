@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 6, over four sittings of about 40 minutes each: items 1 and 2, then items 3 and 4, then items 5, 7 and 8, then items 13 to 15. The other items follow one whole story from draft to finished copy, and most families can score them from a story that is already written.
+Do the check after lesson 6, over four sittings of 40 to 60 minutes each (split any of them between two items): items 1 and 2, then items 3 and 4, then items 5, 7 and 8, then items 13 to 15. The other items follow one whole story from draft to finished copy, and most families can score them from a story that is already written.
 
 - **Count what your child has already written.** Items 6, 9 to 12 and 16 ask for a whole story: drafted, finished, revised and made ready to share. Look in the writing folder first. If your child took a story that far in the unit mostly on their own, with a hint or two at most, score these items from it and don't ask for another. If not, let them write the story they plan in item 1, a step a day in the daily writing time over about two weeks: items 9, 10, 11 and 12, then 6 and 16. M1 and M2 are extra: leave them out if your child has had enough.
 - **Before you start:** have lined paper, a pencil, two colored pencils, the transition cards, the TAP card, the editing checklist, the Praise, Question and Polish sticky notes, the writing job jar, a timer, a copy of Blackout from lesson 1, and the computer or tablet with a simple writing program set to a 12-point font and double spacing. Read the items below yourself.

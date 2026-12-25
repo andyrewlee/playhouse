@@ -8,7 +8,7 @@ The second half is informative writing. Your child introduces a topic with a hoo
 
 Every lesson has an original model piece written for it: arguments about a library that lends tools, a later school start time and a pollinator garden; informative reports about volcanoes, the telegraph and how cities clean drinking water; and a letter to a parks department in two drafts. Two lessons show a writer's first draft beside the revision, so your child sees what revising for precise words and formal style looks like. No library trip is needed for the models, though your child will need one or two credible sources on their own topics (lessons 2 and 4). Plan on two sessions of about 40 minutes for each lesson: day 1 teaches, day 2 practices. With 7 lessons, the unit takes about three and a half weeks alongside a math lesson each day. Grammar and punctuation have their own unit, and the full writing process (planning, drafting, revising, editing) is the focus of the next writing unit.
 
-Keep a writing folder. Lessons 1 to 3 build one complete argument and lessons 4 to 6 build one complete informative piece, and lesson 7 revises both for formal style, so your child ends the unit with two finished pieces.
+Keep a writing folder. Lessons 1 to 3 build one complete argument and lessons 4 to 6 build one complete informative piece, and lesson 7 revises both for formal style, so your child ends the unit with two finished pieces. If writing by hand is slow, your child can say a paragraph aloud while you take it down word for word, then copy or type it another day. Leave spelling until the piece is finished.
 
 ## Lessons at a glance
 

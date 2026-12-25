@@ -93,7 +93,7 @@ Your child works the printed page. Have the writing job jar ready for item 9 and
 5. Answers vary. For example: "Add: slow down the last scene with a line of dialogue and a detail," or "Remove: cut the sentence that rushes to the next day."
 6. Revising (it changes how the story is told).
 7. Editing (it fixes punctuation).
-8. "Yesterday, my dad and I bought a puppy. Her name is Pepper, and her tail never stops wagging. 'Can we keep her forever?' I asked." Fixes: capitals on Yesterday, Pepper, Can and I; my dad and I; its changed to her so the pronouns match; comma before and; quotation marks and a question mark for the dialogue.
+8. "Yesterday, my dad and I bought a puppy. Her name is Pepper, and her tail never stops wagging. 'Can we keep her forever?' I asked." Fixes: capitals on Yesterday, Pepper, Can and I; my dad and I; its changed to her so the pronouns match (or her changed to it); comma before and; quotation marks and a question mark for the dialogue.
 9. Answers vary. Look for a TAP and style that match the job, and sentences whose detail, order and style fit the reader.
 10. Answers vary. Look for a new opening that fits the new reader and three named changes, such as shorter sentences, simpler words or a more formal style.
 

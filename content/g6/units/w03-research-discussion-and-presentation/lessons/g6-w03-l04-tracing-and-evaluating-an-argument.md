@@ -69,7 +69,7 @@ Please switch off the lights when you go home. The birds need a dark sky more th
 
 ### Step 2. Build: Jordan's argument as a tower (11 min)
 
-**Do:** Read the essay together. Your child highlights the main claim in one color, each reason in a second and each piece of evidence in a third. Then they write the claim on a card and lay it on the cutting board. Under the board, they build one leg of blocks for each reason: one block for every piece of evidence under that reason.
+**Do:** Read the essay together. Your child highlights the main claim in one color, each reason in a second and each piece of evidence in a third (or writes C, R and E in the margin). Then they write the claim on a card and lay it on the cutting board. Under the board, they build one leg of blocks for each reason: one block for every piece of evidence under that reason.
 
 **Say:** "Every leg is a reason. Every block is a piece of evidence. How many blocks does each reason get?"
 

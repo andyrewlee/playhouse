@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 7, over three sittings of about 40 minutes and a fourth of about an hour and 20 minutes: items 1, 3 and 5, then items 4, 8 and 10, then items 15, 16 and 18, then M3. The other items happen in real talks and presentations, and you can score most of them from what your child has already done.
+Do the check after lesson 7, over three sittings of 40 to 60 minutes and a fourth of about an hour and 20 minutes: items 1, 3 and 5, then items 4, 8 and 10, then items 15, 16 and 18, then M3. The other items happen in real talks and presentations, and you can score most of them from what your child has already done.
 
 - **Count what you have already seen.** Score these from the unit if your child did them without help from you, and don't ask for them twice. Items 6 and 14: the research project from lessons 1 and 2. Items 9, 12 and 19: the presentation from lesson 7. Items 2, 7, 11, 13 and 17: family discussions. Watch for these at dinner, during the unit and in the weeks after it, a talk at a time. One good talk can settle two or three. Only if the unit left you unsure, ask for the item as it is written. M1 and M2 are extra: leave them out if your child has had enough.
 - **Before you start:** read the items below yourself. Have index cards, sticky notes, a pencil, lined paper, the rules poster and role cards from lesson 5, the talk move cards from lesson 6, three short articles on debatable questions, a different one each for items 2, 11 and 17, a book your child has read and its film (or a poem or song on a similar theme) for item 15, a short news video or article with a chart for item 18, a recording device and your child's research folder from lessons 1, 2 and 7.

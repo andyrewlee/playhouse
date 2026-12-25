@@ -101,7 +101,7 @@ Walt is 78. His family's farm did not get electricity until he was about six. "W
 
 ## Day 2: Practice
 
-Your child answers on the printed page or out loud. Items 7 and 8 start your child's own project, which carries on in lessons 2 and 7.
+Your child answers on the printed page or out loud. Items 7 and 8 start your child's own project, which carries on in lessons 2 and 7. Item 8 takes a session or two of its own, so leave it for another day.
 
 1. Too broad, too narrow or ready to research? (a) "What is the history of food?" (b) "What metal lined the inside of an icebox?" (c) "How did icehouses keep winter ice from melting until summer?"
 2. Turn this one-fact question into a research question: "What year did Frederic Tudor ship ice to Martinique?"

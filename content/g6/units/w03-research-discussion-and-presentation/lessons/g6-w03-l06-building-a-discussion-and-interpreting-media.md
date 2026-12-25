@@ -87,7 +87,7 @@ Draw three streetlights side by side. The first is a glass globe with arrows poi
 
 ### Step 3. Build: a streetlight from a flashlight, a cup and a bowl (7 min)
 
-**Do:** Make the room as dark as you can. Stand the flashlight on the table, pointing up, with the white cup upside down over it. Look at the ceiling, the walls and the table. Then your child holds the bowl upside down just above the cup, and you both look again. Then your child sketches the two lights side by side with arrows showing where the light goes.
+**Do:** Stand the flashlight on the table, pointing up and switched on, with the white cup upside down over it. Sit down, bowl in reach, before the room goes dark, so nobody has to find anything. Look at the ceiling, the walls and the table. Then your child holds the bowl upside down just above the cup, and you both look again. Then your child sketches the two lights side by side with arrows showing where the light goes.
 
 **Say:** "Where does the light go with no cover? With the cover? Is the table any darker?"
 

@@ -107,7 +107,7 @@ Thank you. I would be happy to answer your questions.
 
 **Say:** "Glance at the card, look up, say it. Loud enough for me over here."
 
-**Your child:** Usually reads the first card with eyes down. Show the tally and run it again; most children double their look-ups on the second try.
+**Your child:** Usually reads the first card with eyes down. Show the tally and run it again; most children double their look-ups on the second try. Looking at the wall just above your head counts.
 
 ## Day 2: Practice
 

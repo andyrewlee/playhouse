@@ -13,7 +13,7 @@ In grade 5 your child showed a character's response and sped up and slowed down.
 About 8 minutes.
 
 - Print The Bridge Test (below) in large type. It's on the practice page, paragraphs numbered.
-- Stand two hardcover books upright about 15 centimeters apart. Fold a sheet of printer paper in half the long way to lay across the gap. Fill a cup with about 40 coins.
+- Stand two hardcover books upright about 15 centimeters apart, each opened a little so it doesn't tip. Fold a sheet of printer paper in half the long way to lay across the gap. Fill a cup with about 40 coins.
 - Cut a strip of paper about 30 centimeters long for a pacing line.
 - Set out two highlighters, lined paper, a pencil, the string plan and arc sketch from lesson 1, and the writing folder.
 
@@ -101,11 +101,11 @@ Nadia almost smiled. "Four months," she said. "We test it in February."
 
 ### Step 2. Count: read and measure the story (9 min)
 
-**Do:** Read The Bridge Test aloud. On a second read your child highlights dialogue in one color and actions that show a feeling in the other, then counts the sentences for each part and compares with the guess. On the paper strip they draw a pacing line: one mark per part, close together where the story hurries and far apart where it slows.
+**Do:** Read The Bridge Test aloud. On a second read your child highlights dialogue and underlines actions that show a feeling, then counts the sentences for each part and compares with the guess. On the paper strip they draw a pacing line: one mark per part, close together where the story hurries and far apart where it slows.
 
 **Say:** "Three weeks got how many sentences? The sand from three to five kilograms got how many? Why would a writer do that?"
 
-**Your child:** Finds one sentence for the three weeks, two for the nine teams and more than twenty for the last two kilograms. If they say "the writer got lazy at the start", ask "Would you want three pages about gluing spaghetti?" The time on the clock doesn't decide the room; what matters to the reader does.
+**Your child:** Finds one or two sentences for the three weeks, two for the nine teams and more than twenty for the last two kilograms. If they say "the writer got lazy at the start", ask "Would you want three pages about gluing spaghetti?" The time on the clock doesn't decide the room; what matters to the reader does.
 
 ### Step 3. Build: the coin bridge (12 min)
 

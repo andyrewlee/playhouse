@@ -65,7 +65,7 @@ Our school's first bell should match what doctors and researchers have learned a
 
 ### Step 3. Read: color Maya's proof (9 min)
 
-**Do:** Read the model aloud. On the second read your child highlights each reason in one color, each piece of evidence in a second and each explaining sentence in a third, and writes the source in the margin beside each piece of evidence.
+**Do:** Read the model aloud. On the second read your child highlights each reason in one color, each piece of evidence in a second and each explaining sentence in a third (or writes R, E and X beside them), and writes the source in the margin beside each piece of evidence.
 
 **Say:** "Find a number, an expert's advice and an example. How does Maya tell you where each came from?"
 
