@@ -5,7 +5,7 @@
 - Kid words: "Two new letter friends are hiding in the snow. This is A: A, /a/, apple. This is T: T, /t/, tiger."
 - Time: a 12-minute snow dig on day 1 and again on day 2, with about 4 minutes of letter screens on day 1.
 - Gather: letter cards, sticks, a tub of "snow", a dish towel, an apple, a tiger toy or picture, the pages, crayons, the feelings card.
-- Big idea: your child learns the names of two new uppercase letters, hears each one's sound and keyword as play, and keeps saying hello to M and S.
+- **The one thing:** every turn ends with the letter's name out loud, theirs or yours. Say the sound too, but never ask for it.
 
 ## Why this matters
 
@@ -17,7 +17,7 @@ T's sound is right at the start of its name, and letters like that are learned m
 
 - Letter cards (to print). Pull out A, T, M and S, plus one letter from {{name_letters}}.
 - 3 craft sticks, straws or pencils for building letters.
-- "Snow": a tub of cotton balls, a pile of pillows, or a white towel.
+- "Snow": a tub of cotton balls, a pile of pillows, or a white towel. Pick pillows or the towel if your child still mouths things.
 - A dish towel, the letters' warm blanket.
 - An apple and a toy tiger (or the pictures on page 1).
 - Meet A and T pages (to print). Crayons and cotton balls or cereal.
@@ -99,7 +99,7 @@ When A and T are both under the blanket, the storm is over: shout "Snow day!" an
 
 ## Extend
 
-- Add a letter from {{name_letters}} to the Snow Rescue.
+- Add a letter from {{name_letters}} to the Snow Rescue. Knows all of these already? Bury letters your child doesn't know yet.
 - Hunt for A and T on cereal boxes, signs and book covers.
 - Build A and T with playdough snakes. Your child makes the shapes; they do not write them.
 
@@ -129,7 +129,8 @@ Make a snow fort with pillows or a towel and put the toy at the door as the guar
 During the snow dig on a later day, hold up A, T, M and S one at a time in a mixed order. **Say: What letter is this?**
 
 - **Got it:** your child names A and T when they are mixed with M and S. Sounds are not counted.
-- **Not yet:** your child points to A and T when you say the name but can't say it yet. That is a real step forward.
+- **A little help:** your child points to A and T when you say the name but doesn't say it yet. That is a real step forward.
+- **Not yet:** your child mixes A and T up with each other or with M and S.
 - **Format:** hands-on (cards). The app's "What letter is this?" screen and spotting A or T on a sign count as other formats.
 - **Record:** each letter try as on their own / a little help / not yet. The skill is secure only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.
 - **Next:** if not yet, play snow dig with just A, T and one name letter for a few days, then check again.
@@ -138,4 +139,4 @@ During the snow dig on a later day, hold up A, T, M and S one at a time in a mix
 
 - **Grocery store:** look for A and T on cans and boxes. "I spy a T! T, /t/, tiger."
 - **Snack:** "A, /a/, apple!" before your child bites an apple slice.
-- **Bath:** stick foam letters A and T on the wall. "Is T up high or down low?"
+- **Bath:** draw a big A and T on the wet wall with your finger. "Is T up high or down low?"

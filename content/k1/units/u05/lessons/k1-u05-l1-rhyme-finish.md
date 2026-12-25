@@ -5,7 +5,7 @@
 - Kid words: "I start the rhyme and stop. You finish it!"
 - Time: about 12 minutes on two days in a row, with the rain-song app taking 4 of day 1's minutes.
 - Gather: an umbrella, the rhyme cards, the Rhyme Finish page, crayons, the feelings card.
-- Big idea: your child's ear catches the word that sounds the same at the end, so they can pop it in when you pause.
+- **The one thing:** stop before the last word and count to five in your head. The wait is the whole lesson; don't fill it.
 
 ## Why this matters
 
@@ -135,7 +135,7 @@ Be a talking computer with a beepy voice. Say a weather line and stop, then offe
 During a book or song time on another day, pause at the end of 4 familiar rhyming lines.
 
 - **Got it:** your child fills in a rhyming word for at least 3 of the 4 lines.
-- **Not yet:** your child stays quiet, or gives a word that makes sense but does not rhyme.
+- **Not yet:** your child stays quiet even with two cards to choose from, or gives a word that makes sense but does not rhyme.
 - **Format:** everyday (songs and books). The app pause screens count as a second format.
 - **Record:** each rhyme try as on their own / a little help / not yet. The skill is secure only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.
 - **Hardly talks yet?** Hold up two rhyme cards as you pause. Pointing to the one that rhymes is real rhyme listening: record it as a little help.

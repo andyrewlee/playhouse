@@ -24,8 +24,8 @@ The cards named like `this` are on the unit page, under the cards to print.
 2. **Say: "You finished it! Dock and clock rhyme."**
 
 - **On their own:** 3 of 4 filled in. A word that rhymes and fits, even if it's not the book's word, counts (and is a great sign). This is a completion prompt in a familiar text, the Pre-K 3 level; they are never asked to make up a rhyme.
-- **A little help:** 3 of 4 after you start the word ("cl...").
-- **Not yet:** stays quiet or fills in words that don't rhyme, even with a start.
+- **A little help:** 3 of 4 after you start the word ("cl..."), or by pointing to the right one of two pictures.
+- **Not yet:** stays quiet or fills in words that don't rhyme, even with a start and two pictures to choose from.
 - **Formats:** App: the "finish it" screens, where you tap Got it. Hands-on: You finish it. Everyday: fills in a rhyme in a song in the car.
 - **What next:** Secure: keep pausing in every rhyming book. Not yet twice: repeat one rhyme every day for a week before pausing in it.
 
@@ -41,7 +41,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 1. **Say: "Snowflakes are falling! Quick, how many?"** Flash, then hide.
 2. **Say: "You saw three snowflakes in a flash!"**
 
-- **On their own:** the 1, 2 and 3 right without counting aloud. The 4 is emerging: write "4 at a glance" or "counted 4" in the notes, but it doesn't change the result.
+- **On their own:** the 1, 2 and 3 right, said or shown on fingers, without counting aloud. The 4 is emerging: write "4 at a glance" or "counted 4" in the notes, but it doesn't change the result.
 - **A little help:** 1 to 3 right after a second flash.
 - **Not yet:** guesses or counts each dot for 1 to 3.
 - **Formats:** App: quick-look screens. Hands-on: Snowflake flash. Everyday: "How many?" with fingers or birds.
@@ -61,8 +61,8 @@ The cards named like `this` are on the unit page, under the cards to print.
 3. **Say: "You know T! T, /t/, tiger."**
 
 - **On their own:** 2 of 2 finds and names both letters.
-- **A little help:** names one after you give the keyword.
-- **Not yet:** mixes them up or names neither, even with the keyword.
+- **A little help:** names one after you give the keyword, or finds both when you name them but doesn't say the names yet.
+- **Not yet:** mixes them up, even with the keyword.
 - **Formats:** App: tap the letter. Hands-on: letter cards. Everyday: names A or T on a sign or box.
 - **What next:** Secure: add A and T to letter hunts. Not yet twice: one letter a day, with your child's body and playdough.
 
@@ -176,7 +176,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 4. **Say: "You checked Robot. Talking computers can be wrong, so we check."**
 
 - **On their own:** finishes 2 of 3 lines and says Robot is wrong, with no hints.
-- **A little help:** finishes after you give the first sound, or catches Robot after you sing the line again.
+- **A little help:** finishes after you give the first sound or by pointing to one of two cards, or catches Robot after you sing the line again.
 - **Not yet:** quiet on most lines, or agrees with the silly guess.
 - **Formats:** App: next-word screens and the thumbs check. Hands-on: Check the robot. Everyday: finishes a song line in the car.
 - **What next:** Secure: pause in new rhyming books. Not yet twice: sing the rhymes daily for a week before checking Robot.
@@ -202,8 +202,8 @@ These two games put two of this unit's skills together in one task. Play each on
 3. **Say: "You checked Robot's guesses and fixed the silly one."**
 
 - **On their own:** says "star" (or another rhyming word that fits) and agrees with the right pattern guess.
-- **A little help:** fixes the rhyme after you sing the line again, or checks the pattern after you chant it.
-- **Not yet:** agrees with every guess, or no word, even with help.
+- **A little help:** fixes the rhyme after you sing the line again or by pointing to one of two pictures, or checks the pattern after you chant it.
+- **Not yet:** agrees with every guess, even with help.
 - **Formats:** Hands-on: robot guesses. App: next-word and pattern screens. Everyday: catches you saying a silly word at the end of a song.
 - **What next:** Secure alone but not mixed: let Robot make one silly guess at story time each day. Not yet: rhyme finishes and patterns on different days.
 

@@ -37,7 +37,7 @@
       "id": "k1-u05-l2-check",
       "prompt": "During the snow dig on a later day, hold up A, T, M and S one at a time in a mixed order. Say: What letter is this?",
       "lookFor": "your child names A and T when they are mixed with M and S. Sounds are not counted.",
-      "ifNotYet": "Not yet looks like: your child points to A and T when you say the name but can't say it yet. That is a real step forward. If not yet, play snow dig with just A, T and one name letter for a few days, then check again.",
+      "ifNotYet": "Not yet looks like: your child mixes A and T up with each other or with M and S. Pointing to them when you say the name, without saying it yet, is a little help and a real step forward. If not yet, play snow dig with just A, T and one name letter for a few days, then check again.",
       "standards": ["RF.K.1.d"]
     }
   ],
@@ -118,7 +118,7 @@
           "It has a tall line and a hat. Tiger starts with it.",
           "It's T. Say T!"
         ],
-        "praise": "You said T. You know its name!",
+        "praise": "That's T. T has a line across the top!",
         "parentCard": "Wait a moment. Quiet? Say T together, then tap Next. Only the name counts, not the sound.",
         "show": {"letter": "T"}
       },

@@ -5,7 +5,7 @@
 - Kid words: "Books have wonderful words in them. This week we catch three: tracks, crunch and slide!"
 - Time: 12 minutes of word play on day 1 and day 2, with 4 minutes of word screens on day 1. The book itself is read at story time, at least 3 times this week.
 - Gather: The Snowy Day, crackers, a tray of salt or sugar, socks, the Wonderful Words pages, crayons, the feelings card.
-- Big idea: you teach each word with the same four steps: say it, kid-friendly meaning, picture, use it today.
+- **The one thing:** for each word, four steps in half a minute: say it, say what it means, show it, use it today. Doing the word with your body counts as knowing it.
 
 ## Why this matters
 
@@ -17,7 +17,7 @@ Teaching new words on purpose helps young children learn them, most of all when 
 
 - The Snowy Day by Ezra Jack Keats (library or shelf). Any snow or rain picture book works. If yours lacks these words, pick 2 or 3 that are in it (for rain: puddle, drip, soaked).
 - A few crackers or a bag of crunchy cereal.
-- A baking tray with a thin layer of salt or sugar, for making tracks. Real snow, mud or sand is even better.
+- A baking tray with a thin layer of sugar or salt (sugar if your child still tastes everything), for making tracks. Real snow, mud or sand is even better.
 - Socks for sliding on a smooth floor, with hard edges out of the way. Walk between the spots; socks are slippery.
 - Wonderful Words pages (to print). Crayons.
 - The feelings card, for the Peter pause too.
@@ -96,6 +96,7 @@ Sit beside your child with the book open. Act out each word as the app says it. 
 
 - Teach only 2 words this week: tracks and crunch.
 - Act every word out with your body each time you say it.
+- A child who falls easily can sit on a towel while you pull it: "Slide!"
 - Read the book again every day this week. Same book, same words.
 
 ## Extend

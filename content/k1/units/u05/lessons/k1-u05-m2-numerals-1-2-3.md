@@ -5,7 +5,7 @@
 - Kid words: "This is how we write 3. It means three things, like 3 raindrops!"
 - Time: 12 weather-station minutes on day 1 and day 2, with 4 minutes of number screens on day 1.
 - Gather: numeral cards 1, 2 and 3, 6 counters, dot cards 1 to 3, the Weather Station pages, crayons, the feelings card.
-- Big idea: a written number is a picture of an amount. Your child matches 1, 2 and 3 to groups of that many. They do not write numbers.
+- **The one thing:** a number card always goes beside real things to count. Matching is the job, checked with the dots on the back. No writing.
 
 ## Why this matters
 

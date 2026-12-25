@@ -3,6 +3,7 @@
 ## At a glance
 
 - Kid words: "Let's guess the next word, and check the robot!"
+- **The one thing:** let Robot be wrong sometimes, in a sure voice, and wait for your child to catch it. Checking is the lesson.
 - Session A (day 1): about 13 minutes, 4 on screen. Session B (day 2): about 12 minutes, off screen.
 - Gather: a sock puppet called Robot, the rhyme cards, a shoe, the Guess the Next Word page.
 - An extension lesson: play it in the last week of the unit, after Rhyme Finish.
@@ -111,7 +112,7 @@ End by finishing real things: **Say: Time for... bed! Wash your... hands!**
 **What to do:** in play, say 3 familiar rhyme lines and stop before the last word. Then let Robot say one with a silly ending. **Say: Is Robot right?**
 
 - **Got it:** finishes 2 of 3 lines and says Robot is wrong on the silly one, on their own.
-- **Not yet:** stays quiet on most lines, or agrees with every silly guess, even after you sing it again.
+- **Not yet:** stays quiet on most lines even with two cards to choose from, or agrees with every silly guess, even after you sing it again.
 - **Format:** hands-on (the app's next-word screens are another format). Record each try as on their own, a little help or not yet.
 - **Next:** if they got it, use rhymes from a new book. If not yet, sing the rhymes every day this week before checking Robot.
 

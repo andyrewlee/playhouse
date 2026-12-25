@@ -5,7 +5,7 @@
 - Kid words: "Sun, cloud, sun, cloud. What comes next? Oh no, the wind blew one away! Can you fix it?"
 - Time: 12 pattern minutes on day 1 and day 2, with 4 minutes of sun-and-cloud screens on day 1.
 - Gather: pattern strips and loose pieces, counters in 2 colors, mittens in 2 colors, the What Comes Next pages, crayons, the feelings card.
-- Big idea: last unit your child copied a pattern with the model beside them. Today they keep a pattern going and find the piece that's missing.
+- **The one thing:** when your child is stuck, chant the row from the start, touching each piece, and stop at the gap. The rhythm tells them; you don't have to.
 
 ## Why this matters
 

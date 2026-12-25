@@ -5,7 +5,7 @@
 - Kid words: "Peek! How many snowballs did you see? No time to count. Just look!"
 - Time: 12 peeking minutes on day 1 and day 2, with 4 minutes of snowflake screens on day 1.
 - Gather: dot cards 1 to 4 (dice and line only), 4 cotton balls, a dish towel, the Snowflake Windows pages, a sheet of paper, crayons, the feelings card.
-- Big idea: your child already sees 1, 2 and 3 in a flash. Today they meet 4. Most turns stay on 1, 2 and 3, so they win most of the time.
+- **The one thing:** show it for one blink, then hide it. Keep most turns to 1, 2 and 3; 4 is only a hello today.
 
 ## Why this matters
 
@@ -16,7 +16,7 @@ Math skills at school entry were the strongest single predictor of later achieve
 ## Materials
 
 - Dot cards (to print). Use only 1 to 4 in the dice and line arrangements. Put the 5s and the scattered cards away for now.
-- 4 cotton balls or crumpled paper "snowballs", and a dish towel to hide them. Stay close and put them away after: cotton balls aren't for mouths.
+- 4 cotton balls or crumpled paper "snowballs", and a dish towel to hide them. Stay close and put them away after: cotton balls aren't for mouths. If your child still mouths things, use 4 balled-up socks.
 - Snowflake Windows pages (to print), with a folded sheet of paper to cover each window.
 - Crayons. Substitute for dot cards: big dots on sticky notes, in a square or a row.
 - The feelings card, for the frog song.
@@ -131,7 +131,7 @@ Be a slow robot. Flash 4 snowballs in a square, and have the robot count them on
 
 On a calm day, during Snow Cloud Swap, flash 6 cards for 1 to 2 seconds each, dice and line only: 1, 3, 4, 2, 4, 3.
 
-- **Got it:** your child names all four of the 1 to 3 cards right away without counting out loud. Naming one or both 4s shows 4 is emerging, a bonus.
+- **Got it:** your child names all four of the 1 to 3 cards, or shows them on fingers, right away without counting out loud. Naming one or both 4s shows 4 is emerging, a bonus.
 - **Not yet:** your child counts out loud or misses some of the 1 to 3 cards.
 - **Format:** hands-on (cards). The app flashes and a peas-on-the-plate peek count as other formats.
 - **Record:** each flash try as on their own / a little help / not yet. The skill is secure only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.

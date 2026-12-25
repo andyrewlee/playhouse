@@ -41,7 +41,7 @@
       "id": "k1-u05-l4-check",
       "prompt": "On another day, during drawing time, give your child big paper and crayons. Say: Can you draw a snowman, or anything you like with circles and lines? Then tell me about it.",
       "lookFor": "your child's picture has at least one roundish shape (open is fine) and at least one line on purpose, and they tell you what it is plus one thing about it.",
-      "ifNotYet": "Not yet looks like: no circles or lines yet, or your child does not want to tell about it. Their marks still count as writing. If not yet, keep up arm circles, playdough snowballs and daily free drawing, then try again in a few days.",
+      "ifNotYet": "Not yet looks like: no circles or lines yet. Their marks still count as writing. Circles and lines, with telling by pointing or choosing (\"Happy or sleepy?\"), is a little help. If not yet, keep up arm circles, playdough snowballs and daily free drawing, then try again in a few days.",
       "standards": ["W.K.2", "SL.K.5"]
     }
   ],
@@ -122,7 +122,7 @@
           "Is it happy? Does it have arms?",
           "I see a big tummy. Now you tell one thing."
         ],
-        "praise": "You told about the snowman. You used your words!",
+        "praise": "You and your grown-up told about the snowman!",
         "parentCard": "Listen, say your child's words back and add one more.",
         "show": {"picture": "snowman"}
       },

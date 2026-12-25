@@ -5,7 +5,7 @@
 - Kid words: "Line them up at the snow line. Which one goes farther? That one is longer!"
 - Time: 12 scarf-shop minutes on day 1 and day 2, with 4 minutes of lining-up screens on day 1.
 - Gather: the long and short strips, 2 scarves, tape for a start line, a teddy, spoons and pencils, the Long and Short page, crayons, the feelings card.
-- Big idea: to compare length fairly, both things start at the same line. Then the one that goes farther is longer.
+- **The one thing:** both things start at the same line, or it isn't fair. Let your child slide them back; don't line them up for them.
 
 ## Why this matters
 

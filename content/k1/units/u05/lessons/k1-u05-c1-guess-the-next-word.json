@@ -36,7 +36,7 @@
       "id": "k1-u05-c1-check",
       "prompt": "In play, say 3 familiar rhyme lines and stop before the last word. Then let Robot say one with a silly ending. Say: Is Robot right?",
       "lookFor": "your child finishes 2 of 3 lines and says Robot is wrong on the silly one, on their own.",
-      "ifNotYet": "Not yet looks like: stays quiet on most lines, or agrees with every silly guess, even after you sing it again. If they got it, use rhymes from a new book. If not yet, sing the rhymes every day this week before checking Robot.",
+      "ifNotYet": "Not yet looks like: stays quiet on most lines even with two cards to choose from, or agrees with every silly guess, even after you sing it again. If they got it, use rhymes from a new book. If not yet, sing the rhymes every day this week before checking Robot.",
       "standards": ["PK.CS", "RF.K.2.a"]
     }
   ],

@@ -5,7 +5,7 @@
 - Kid words: "A snowman is made of circles and lines. Then you tell me all about your snowman."
 - Time: 12 snowy minutes on day 1 and day 2, with 4 minutes of circle screens on day 1.
 - Gather: snowman shape pieces, white playdough, short crayons, big plain paper on the wall, a salt tray, paper scraps, a sock, the Build a Snowman pages, a pen for you, the feelings card.
-- Big idea: your child puts circles and lines together to make a picture, then tells about it while you write their words. Any marks are welcome.
+- **The one thing:** write down exactly what your child says about it, even one word, and read it back. Never fix the drawing.
 
 ## Why this matters
 
@@ -19,7 +19,7 @@ Pre-writing shapes come in a typical order (vertical, horizontal, circle, cross)
 - White playdough and the circle mat (to print). Crumpled paper balls stack too, for a child who doesn't like dough on their hands.
 - Short, chunky crayons. Short crayons help your child use their fingers instead of a fist, with no correcting.
 - A big sheet of plain paper with no lines, taped to a wall, door or window at your child's shoulder height. A flattened cardboard box works too.
-- A tray with a thin layer of salt or sugar, for finger drawing.
+- A tray with a thin layer of sugar or salt (sugar if your child still tastes everything), for finger drawing.
 - Build a Snowman pages (to print). A pen for you.
 - 4 paper scraps and a clean sock, for the grab bag.
 - The feelings card, ready by the wall.
@@ -128,7 +128,8 @@ You are Draw-bot. You can only draw what your child tells you, one step at a tim
 On another day, during drawing time, give your child big paper and crayons. **Say: Can you draw a snowman, or anything you like with circles and lines? Then tell me about it.**
 
 - **Got it:** your child's picture has at least one roundish shape (open is fine) and at least one line on purpose, and they tell you what it is plus one thing about it.
-- **Not yet:** no circles or lines yet, or your child does not want to tell about it. Their marks still count as writing.
+- **A little help:** the circles and lines are there, and your child tells about it by pointing or by choosing ("Happy or sleepy?").
+- **Not yet:** no circles or lines yet. Their marks still count as writing.
 - **Format:** hands-on (big paper). The app's "tell about it" screen and chalk outside count as other formats.
 - **Record:** each drawing try as on their own / a little help / not yet. The skill is secure only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.
 - **Next:** if not yet, keep up arm circles, playdough snowballs and daily free drawing, then try again in a few days.

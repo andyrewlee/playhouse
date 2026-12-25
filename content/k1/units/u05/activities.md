@@ -194,7 +194,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 
 **Make it harder:** Mix up the puddle order each round.
 
-**Safety:** Tape the papers down so they don't slip.
+**Safety:** Tape the papers down so they don't slip. If your child falls easily, they step to the puddle and stomp beside it.
 
 ---
 

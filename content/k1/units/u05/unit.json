@@ -22,8 +22,8 @@
     {
       "id": "k1-u05-check-k1-u05-l1",
       "prompt": "Read or sing a rhyme your child knows well. Stop before the rhyming word 4 times, with a \"what comes next?\" face. Say: \"Hickory, dickory, dock, the mouse ran up the...\" (clock). Do 3 more lines the same way, such as \"Jack and Jill went up the...\" (hill).",
-      "lookFor": "On their own: 3 of 4 filled in. A word that rhymes and fits, even if it's not the book's word, counts (and is a great sign). This is a completion prompt in a familiar text, the Pre-K 3 level; your child is never asked to make up a rhyme. A little help: 3 of 4 after you start the word (\"cl...\").",
-      "ifNotYet": "Not yet looks like: stays quiet or fills in words that don't rhyme, even with a start. Secure: keep pausing in every rhyming book. Not yet twice: repeat one rhyme every day for a week before pausing in it.",
+      "lookFor": "On their own: 3 of 4 filled in. A word that rhymes and fits, even if it's not the book's word, counts (and is a great sign). This is a completion prompt in a familiar text, the Pre-K 3 level; your child is never asked to make up a rhyme. A little help: 3 of 4 after you start the word (\"cl...\"), or by pointing to the right one of two pictures.",
+      "ifNotYet": "Not yet looks like: stays quiet or fills in words that don't rhyme, even with a start and two pictures to choose from. Secure: keep pausing in every rhyming book. Not yet twice: repeat one rhyme every day for a week before pausing in it.",
       "milestone": "Fills in the rhyming word at the end of a line in a familiar rhyme or book.",
       "skills": ["pa-rhyme-produce"],
       "standards": ["RF.K.2.a"],
@@ -32,7 +32,7 @@
     {
       "id": "k1-u05-check-k1-u05-m1",
       "prompt": "Flash 4 dot cards for 1 to 2 seconds each, then hide them: 2, 3, 1 and 4 in mixed order. Call the dots snowflakes. Say: \"Snowflakes are falling! Quick, how many?\"",
-      "lookFor": "On their own: the 1, 2 and 3 right without counting aloud. The 4 is emerging: write \"4 at a glance\" or \"counted 4\" in the notes, but it doesn't change the result. A little help: 1 to 3 right after a second flash.",
+      "lookFor": "On their own: the 1, 2 and 3 right, said or shown on fingers, without counting aloud. The 4 is emerging: write \"4 at a glance\" or \"counted 4\" in the notes, but it doesn't change the result. A little help: 1 to 3 right after a second flash.",
       "ifNotYet": "Not yet looks like: guesses or counts each dot for 1 to 3. Secure: flash fingers at meals, including 4. Not yet twice: go back to 1 to 3 and leave the card up longer.",
       "milestone": "Names dot groups of up to 4 at a glance (4 is emerging).",
       "skills": ["cc-subitize"],
@@ -42,8 +42,8 @@
     {
       "id": "k1-u05-check-k1-u05-l2",
       "prompt": "Use the A, T, M and S cards. Put out 2 at a time and say: \"Show me A.\" Then: \"Show me T.\" Then hold up A, and later T, and say: \"What's this letter called?\"",
-      "lookFor": "On their own: 2 of 2 finds and names both letters. A little help: names one after you give the keyword.",
-      "ifNotYet": "Not yet looks like: mixes them up or names neither, even with the keyword. Secure: add A and T to letter hunts. Not yet twice: one letter a day, with your child's body and playdough.",
+      "lookFor": "On their own: 2 of 2 finds and names both letters. A little help: names one after you give the keyword, or finds both when you name them but doesn't say the names yet.",
+      "ifNotYet": "Not yet looks like: mixes them up, even with the keyword. Secure: add A and T to letter hunts. Not yet twice: one letter a day, with your child's body and playdough.",
       "milestone": "Names the uppercase letters A and T.",
       "skills": ["abc-letter-names-upper", "ph-letter-sound-concept"],
       "standards": ["RF.K.1.d"],
@@ -102,7 +102,7 @@
     {
       "id": "k1-u05-check-k1-u05-c1",
       "prompt": "Say 3 rhyme lines your child knows and stop before the last word, like: \"One, two, buckle my...\" (shoe). Then let Robot say one with a silly ending: \"Three, four, shut the... cake!\" Say: \"Is Robot right?\"",
-      "lookFor": "On their own: finishes 2 of 3 lines and says Robot is wrong, with no hints. A little help: finishes after you give the first sound, or catches Robot after you sing the line again.",
+      "lookFor": "On their own: finishes 2 of 3 lines and says Robot is wrong, with no hints. A little help: finishes after you give the first sound or by pointing to one of two cards, or catches Robot after you sing the line again.",
       "ifNotYet": "Not yet looks like: quiet on most lines, or agrees with the silly guess. Secure: pause in new rhyming books. Not yet twice: sing the rhymes daily for a week before checking Robot.",
       "milestone": "Finishes a familiar rhyme by guessing the next word, and checks when a pretend talking robot guesses wrong.",
       "skills": ["cs-next-word", "pa-rhyme-produce"],
@@ -112,8 +112,8 @@
     {
       "id": "k1-u05-check-x1",
       "prompt": "A toy robot guesses, and it can be wrong. Robot says: \"Twinkle, twinkle, little... car!\" Ask: \"Is Robot right? What's the word?\" (star). Then make red, blue, red, blue. Robot puts red next. Ask: \"Is Robot right?\" (yes).",
-      "lookFor": "On their own: says \"star\" (or another rhyming word that fits) and agrees with the right pattern guess. A little help: fixes the rhyme after you sing the line again, or checks the pattern after you chant it.",
-      "ifNotYet": "Not yet looks like: agrees with every guess, or no word, even with help. Secure alone but not mixed: let Robot make one silly guess at story time each day. Not yet: rhyme finishes and patterns on different days.",
+      "lookFor": "On their own: says \"star\" (or another rhyming word that fits) and agrees with the right pattern guess. A little help: fixes the rhyme after you sing the line again or by pointing to one of two pictures, or checks the pattern after you chant it.",
+      "ifNotYet": "Not yet looks like: agrees with every guess, even with help. Secure alone but not mixed: let Robot make one silly guess at story time each day. Not yet: rhyme finishes and patterns on different days.",
       "milestone": "Checks the robot's guess for the next word in a rhyme and for the next piece in a pattern, and fixes the wrong one.",
       "skills": ["cs-next-word", "pa-rhyme-produce", "pat-extend"],
       "standards": ["PK.CS", "RF.K.2.a", "MP7"]
