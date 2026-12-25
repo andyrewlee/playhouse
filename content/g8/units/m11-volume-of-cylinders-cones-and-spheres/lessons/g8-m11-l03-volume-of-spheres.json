@@ -76,10 +76,11 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "A ball that just fits in a can fills two thirds of it. That gives the sphere formula.", "show": [{"text": "can: 2πr³"}, {"text": "ball: 2/3 of the can"}, {"text": "V = 4/3 × πr³"}]},
+      {"type": "show", "say": "A ball that just fits in a can fills two thirds of it. That gives the sphere formula.", "show": [{"model": {"kind": "solid", "as": "cylinder", "labels": ["r", "2r"]}}, {"model": {"kind": "solid", "as": "sphere", "labels": ["r"]}}, {"text": "can: 2πr³"}, {"text": "ball: 2/3 of the can"}, {"text": "V = 4/3 × πr³"}]},
       {
         "type": "choose",
-        "say": "A sphere has a radius of 3 units. What is its exact volume?",
+        "say": "What is the exact volume of this sphere?",
+        "look": {"model": {"kind": "solid", "as": "sphere", "labels": ["3"]}},
         "options": [
           {"text": "12π cubic units"},
           {"text": "108π cubic units"},
@@ -94,7 +95,8 @@
       },
       {
         "type": "choose",
-        "say": "A sphere has a diameter of 12 units. What is its exact volume?",
+        "say": "What is the exact volume of this sphere?",
+        "look": {"model": {"kind": "solid", "as": "sphere", "labels": ["12"], "across": true}},
         "options": [
           {"text": "2,304π cubic units"},
           {"text": "288π cubic units"},

@@ -78,7 +78,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "A unit cube is a cube with every edge 1 unit long. It fills 1 cubic unit of space, and we can use it to measure volume.", "show": [{"picture": "cube"}, {"text": "1 cubic unit"}]},
+      {"type": "show", "say": "A unit cube is a cube with every edge 1 unit long. It fills 1 cubic unit of space, and we can use it to measure volume.", "show": [{"model": {"kind": "solid", "as": "box", "size": [1, 1, 1], "labels": ["1 unit", "1 unit", "1 unit"]}}, {"text": "1 cubic unit"}]},
       {
         "type": "choose",
         "say": "Which of these is a unit cube?",
@@ -100,14 +100,11 @@
         ]
       },
       {
-        "type": "count",
+        "type": "choose",
         "say": "Each block is a unit cube. How many cubic units are shown?",
-        "picture": "cube",
-        "count": 8,
-        "arrangement": "array",
-        "columns": 4,
-        "options": [4, 8, 12],
-        "answer": 8,
+        "look": {"model": {"kind": "solid", "as": "box", "size": [4, 1, 2], "cubes": true}},
+        "options": [{"numeral": 4}, {"numeral": 8}, {"numeral": 12}],
+        "answer": 1,
         "hints": [
           "How many cubes are in one row?",
           "Count the rows too. Each cube is one cubic unit."
@@ -115,7 +112,8 @@
       },
       {
         "type": "choose",
-        "say": "A solid is made of 7 unit cubes. What is its volume?",
+        "say": "This solid is made of unit cubes. What is its volume?",
+        "look": {"model": {"kind": "solid", "as": "box", "size": [7, 1, 1], "cubes": true}},
         "options": [{"text": "7 square units"}, {"text": "7 cubic units"}, {"text": "7 units"}],
         "answer": 1,
         "hints": [
@@ -125,7 +123,8 @@
       },
       {
         "type": "choose",
-        "say": "Teddy says a cube with 2 cm edges is a unit cube when we measure in centimeters. Is Teddy right?",
+        "say": "Teddy says this cube is a unit cube when we measure in centimeters. Is Teddy right?",
+        "look": {"model": {"kind": "solid", "as": "box", "size": [2, 2, 2], "labels": ["2 cm", "2 cm", "2 cm"]}},
         "options": [{"text": "No, its edges must be 1 cm"}, {"text": "Yes, any cube is a unit cube"}, {"text": "Yes, because its volume is 2 cubic cm"}],
         "answer": 0,
         "hints": [

@@ -77,7 +77,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "We can count cubes of different sizes. A cube with 1 centimeter edges is 1 cubic centimeter, written cm³. There are cubic inches and cubic feet too.", "show": [{"text": "1 cm³"}, {"text": "1 in³"}, {"text": "1 ft³"}]},
+      {"type": "show", "say": "We can count cubes of different sizes. A cube with 1 centimeter edges is 1 cubic centimeter, written cm³. There are cubic inches and cubic feet too.", "show": [{"model": {"kind": "solid", "as": "box", "size": [1, 1, 1], "labels": ["1 cm", "1 cm", "1 cm"]}}, {"text": "1 cm³"}, {"text": "1 in³"}, {"text": "1 ft³"}]},
       {
         "type": "choose",
         "say": "Which unit makes the best sense for the volume of a closet?",
@@ -90,7 +90,8 @@
       },
       {
         "type": "choose",
-        "say": "A box is packed with 24 one-centimeter cubes. What is its volume?",
+        "say": "This box is packed with one-centimeter cubes. What is its volume?",
+        "look": {"model": {"kind": "solid", "as": "box", "size": [4, 3, 2], "cubes": true}},
         "options": [{"text": "24 cm²"}, {"text": "24 cm"}, {"text": "24 cm³"}],
         "answer": 2,
         "hints": [
@@ -110,7 +111,8 @@
       },
       {
         "type": "equation",
-        "say": "A drawer is packed with 2 layers, with 15 inch cubes in each layer. What is its volume in cubic inches?",
+        "say": "This drawer is packed with inch cubes. What is its volume in cubic inches?",
+        "look": {"model": {"kind": "solid", "as": "box", "size": [5, 3, 2], "cubes": true}},
         "a": 2,
         "b": 15,
         "op": "×",
@@ -133,7 +135,8 @@
       },
       {
         "type": "equation",
-        "say": "A toy chest holds 3 layers, with 4 foot cubes in each layer. What is its volume in cubic feet?",
+        "say": "This toy chest is packed with foot cubes. What is its volume in cubic feet?",
+        "look": {"model": {"kind": "solid", "as": "box", "size": [2, 2, 3], "cubes": true}},
         "a": 3,
         "b": 4,
         "op": "×",

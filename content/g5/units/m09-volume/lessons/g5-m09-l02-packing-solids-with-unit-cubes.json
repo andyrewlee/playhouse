@@ -73,10 +73,11 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "A solid packed with unit cubes, with no gaps and no overlaps, has a volume equal to the number of cubes. 12 cubes packed tight make 12 cubic units.", "show": [{"text": "no gaps"}, {"text": "no overlaps"}, {"text": "12 cubes = 12 cubic units"}]},
+      {"type": "show", "say": "A solid packed with unit cubes, with no gaps and no overlaps, has a volume equal to the number of cubes. 12 cubes packed tight make 12 cubic units.", "show": [{"model": {"kind": "solid", "as": "box", "size": [3, 2, 2], "cubes": true}}, {"text": "no gaps, no overlaps"}, {"text": "12 cubes = 12 cubic units"}]},
       {
         "type": "equation",
-        "say": "A solid has 2 layers with 9 unit cubes in each layer. How many cubic units is its volume?",
+        "say": "This solid is packed with unit cubes. How many cubic units is its volume?",
+        "look": {"model": {"kind": "solid", "as": "box", "size": [3, 3, 2], "cubes": true}},
         "a": 2,
         "b": 9,
         "op": "×",
@@ -99,12 +100,17 @@
       },
       {
         "type": "choose",
-        "say": "Solid A is 3 layers of 4 cubes. Solid B is 2 layers of 6 cubes. Which is true?",
-        "options": [{"text": "A has the bigger volume"}, {"text": "B has the bigger volume"}, {"text": "They have the same volume"}],
+        "say": "This solid is built from unit cubes. Which other solid has the same volume?",
+        "look": {"model": {"kind": "solid", "as": "box", "size": [2, 2, 3], "cubes": true}},
+        "options": [
+          {"model": {"kind": "solid", "as": "box", "size": [2, 2, 2], "cubes": true}},
+          {"model": {"kind": "solid", "as": "box", "size": [4, 2, 2], "cubes": true}},
+          {"model": {"kind": "solid", "as": "box", "size": [3, 2, 2], "cubes": true}}
+        ],
         "answer": 2,
         "hints": [
-          "How many cubes are in solid A?",
-          "Now count the cubes in solid B, then compare."
+          "How many layers does the first solid have? How many cubes are in each layer?",
+          "Count each of the others layer by layer. Which count matches?"
         ]
       },
       {
@@ -119,7 +125,8 @@
       },
       {
         "type": "equation",
-        "say": "A box is packed tight with 3 layers, with 8 unit cubes in each layer. What is its volume in cubic units?",
+        "say": "This box is packed tight with unit cubes. What is its volume in cubic units?",
+        "look": {"model": {"kind": "solid", "as": "box", "size": [4, 2, 3], "cubes": true}},
         "a": 3,
         "b": 8,
         "op": "×",

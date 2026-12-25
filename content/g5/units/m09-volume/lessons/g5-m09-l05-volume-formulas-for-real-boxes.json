@@ -74,7 +74,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "Two formulas find the volume of a box. V = l × w × h uses length, width and height. V = b × h uses the area of the base and the height.", "show": [{"text": "V = l × w × h"}, {"text": "V = b × h"}]},
+      {"type": "show", "say": "Two formulas find the volume of a box. V = l × w × h uses length, width and height. V = b × h uses the area of the base and the height.", "show": [{"model": {"kind": "solid", "as": "box", "size": [5, 3, 3], "labels": ["l", "w", "h"]}}, {"text": "V = l × w × h"}, {"text": "V = b × h"}]},
       {
         "type": "equation",
         "say": "A garden bed has a base area of 32 square feet and is 2 feet high. What is its volume in cubic feet?",
@@ -90,7 +90,8 @@
       },
       {
         "type": "choose",
-        "say": "A fish tank is 20 inches long, 10 inches wide and 12 inches high. What is its volume?",
+        "say": "What is the volume of this fish tank?",
+        "look": {"model": {"kind": "solid", "as": "box", "size": [20, 10, 12], "labels": ["20 in", "10 in", "12 in"]}},
         "options": [{"text": "42 cubic inches"}, {"text": "2,400 cubic inches"}, {"text": "200 cubic inches"}],
         "answer": 1,
         "hints": [
@@ -123,12 +124,16 @@
       },
       {
         "type": "choose",
-        "say": "Which box holds more: one that is 6 by 5 by 4 feet, or one that is 10 by 3 by 3 feet?",
-        "options": [{"text": "the 6 by 5 by 4 box"}, {"text": "the 10 by 3 by 3 box"}, {"text": "they hold the same"}],
+        "say": "Which box holds the most?",
+        "options": [
+          {"model": {"kind": "solid", "as": "box", "size": [6, 5, 4], "labels": ["6 ft", "5 ft", "4 ft"]}},
+          {"model": {"kind": "solid", "as": "box", "size": [10, 3, 3], "labels": ["10 ft", "3 ft", "3 ft"]}},
+          {"model": {"kind": "solid", "as": "box", "size": [4, 5, 5], "labels": ["4 ft", "5 ft", "5 ft"]}}
+        ],
         "answer": 0,
         "hints": [
           "Find the volume of the first box with V = l × w × h.",
-          "Now find the volume of the second box, then compare."
+          "Now find the volumes of the other two boxes, then compare all three."
         ]
       },
       {

@@ -73,23 +73,25 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "A box 4 cubes long and 3 cubes wide has 12 cubes in its bottom layer. With 2 layers, it holds 24 cubes. Volume = length × width × height.", "show": [{"text": "4 × 3 = 12"}, {"text": "12 × 2 = 24"}, {"text": "4 × 3 × 2 = 24"}]},
+      {"type": "show", "say": "A box 4 cubes long and 3 cubes wide has 12 cubes in its bottom layer. With 2 layers, it holds 24 cubes. Volume = length × width × height.", "show": [{"model": {"kind": "solid", "as": "box", "size": [4, 3, 2], "cubes": true}}, {"text": "4 × 3 = 12"}, {"text": "12 × 2 = 24"}, {"text": "4 × 3 × 2 = 24"}]},
       {
         "type": "equation",
-        "say": "The bottom layer of a box is 5 cubes long and 2 cubes wide. How many cubes are in that layer?",
+        "say": "This is the bottom layer of a box. How many cubes are in it?",
+        "look": {"model": {"kind": "solid", "as": "box", "size": [5, 2, 1], "cubes": true}},
         "a": 5,
         "b": 2,
         "op": "×",
         "options": [7, 10, 12],
         "answer": 10,
         "hints": [
-          "Picture 5 cubes in a row. How many rows are there?",
+          "How many cubes are in one row? How many rows are there?",
           "Count the rows of 5 cubes."
         ]
       },
       {
         "type": "equation",
-        "say": "A box is 3 layers high with 10 cubes in each layer. What is its volume in cubic units?",
+        "say": "This box is packed with unit cubes. What is its volume in cubic units?",
+        "look": {"model": {"kind": "solid", "as": "box", "size": [5, 2, 3], "cubes": true}},
         "a": 3,
         "b": 10,
         "op": "×",
@@ -102,7 +104,8 @@
       },
       {
         "type": "choose",
-        "say": "A box is 6 cubes long, 2 cubes wide and 4 cubes high. Which expression gives its volume?",
+        "say": "Which expression gives the volume of this box?",
+        "look": {"model": {"kind": "solid", "as": "box", "size": [6, 2, 4], "cubes": true}},
         "options": [{"text": "6 × 2 × 4"}, {"text": "6 + 2 + 4"}, {"text": "6 × 2"}],
         "answer": 0,
         "hints": [
@@ -122,6 +125,7 @@
       {
         "type": "choose",
         "say": "(3 × 4) × 5 and 3 × (4 × 5) both count the cubes in a 3 by 4 by 5 box. What is the volume?",
+        "look": {"model": {"kind": "solid", "as": "box", "size": [3, 4, 5], "cubes": true}},
         "options": [{"text": "12 cubic units"}, {"text": "20 cubic units"}, {"text": "60 cubic units"}],
         "answer": 2,
         "hints": [
@@ -142,7 +146,8 @@
       },
       {
         "type": "choose",
-        "say": "Teddy found the volume of a 2 by 3 by 4 box by adding 2 + 3 + 4. Is Teddy right?",
+        "say": "Teddy found the volume of this box by adding 2 + 3 + 4. Is Teddy right?",
+        "look": {"model": {"kind": "solid", "as": "box", "size": [2, 3, 4], "cubes": true}},
         "options": [{"text": "Yes, add the edges"}, {"text": "No, it should be 2 × 3 × 4"}, {"text": "No, it should be 2 × 3 + 4"}],
         "answer": 1,
         "hints": [

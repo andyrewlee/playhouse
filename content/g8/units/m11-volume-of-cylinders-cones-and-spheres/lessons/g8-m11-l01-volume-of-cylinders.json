@@ -72,10 +72,11 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "A cylinder is a stack of circle layers. Its volume is the area of the circle base times the height.", "show": [{"text": "V = B × h"}, {"text": "B = π × r × r"}, {"text": "V = πr²h"}]},
+      {"type": "show", "say": "A cylinder is a stack of circle layers. Its volume is the area of the circle base times the height.", "show": [{"model": {"kind": "solid", "as": "cylinder", "labels": ["r", "h"]}}, {"text": "V = B × h"}, {"text": "B = π × r × r"}, {"text": "V = πr²h"}]},
       {
         "type": "choose",
-        "say": "A cylinder has a diameter of 6 cm and a height of 10 cm. What is its exact volume?",
+        "say": "What is the exact volume of this cylinder?",
+        "look": {"model": {"kind": "solid", "as": "cylinder", "labels": ["6 cm", "10 cm"], "across": true}},
         "options": [
           {"text": "360π cubic cm"},
           {"text": "60π cubic cm"},
@@ -106,6 +107,7 @@
       {
         "type": "debug",
         "say": "Ola finds how much a pipe holds. It is 8 cm across and 20 cm long. Tap the line with the first mistake.",
+        "look": {"model": {"kind": "solid", "as": "cylinder", "labels": ["8 cm", "20 cm"], "across": true}},
         "steps": [
           {"text": "The pipe is a cylinder, so V = πr²h."},
           {"text": "The radius is 8 ÷ 2 = 4."},

@@ -72,10 +72,11 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "Inside a box, the diagonal across the bottom and an upright edge make a right triangle. Its hypotenuse is the longest line inside the box.", "show": [{"text": "bottom: d² = l² + w²"}, {"text": "through the box: D² = d² + h²"}, {"text": "D² = l² + w² + h²"}]},
+      {"type": "show", "say": "Inside a box, the diagonal across the bottom and an upright edge make a right triangle. Its hypotenuse is the longest line inside the box.", "show": [{"model": {"kind": "solid", "as": "box", "size": [4, 3, 3], "labels": ["l", "w", "h"]}}, {"text": "bottom: d² = l² + w²"}, {"text": "through the box: D² = d² + h²"}, {"text": "D² = l² + w² + h²"}]},
       {
         "type": "choose",
-        "say": "A box is 3 inches long, 4 inches wide and 12 inches tall. What is the longest straight line that fits inside it?",
+        "say": "What is the longest straight line that fits inside this box?",
+        "look": {"model": {"kind": "solid", "as": "box", "size": [3, 4, 12], "labels": ["3 in", "4 in", "12 in"]}},
         "options": [
           {"text": "5 inches"},
           {"text": "19 inches"},
@@ -90,7 +91,8 @@
       },
       {
         "type": "choose",
-        "say": "A 30 cm ruler has to lie straight inside a box that is 20 cm by 15 cm by 10 cm. Which is true?",
+        "say": "A 30 cm ruler has to lie straight inside this box. Which is true?",
+        "look": {"model": {"kind": "solid", "as": "box", "size": [20, 15, 10], "labels": ["20 cm", "15 cm", "10 cm"]}},
         "options": [
           {"text": "It fits flat on the bottom."},
           {"text": "It fits, but only on a slant."},
@@ -106,6 +108,7 @@
       {
         "type": "order",
         "say": "Put the steps for finding the height of a square pyramid in order. You know its base side and its slant height.",
+        "look": {"model": {"kind": "solid", "as": "pyramid", "labels": ["side", "?", "slant"]}},
         "items": [
           {"text": "Draw the height down to the center of the base, then half the base side out to the middle of an edge."},
           {"text": "Square the slant height and square the half side."},
@@ -119,7 +122,8 @@
       },
       {
         "type": "choose",
-        "say": "A square pyramid has a base 10 m on each side and is 12 m tall. How long is the slant height, from the top to the middle of a base edge?",
+        "say": "How long is the slant height of this square pyramid, from the top to the middle of a base edge?",
+        "look": {"model": {"kind": "solid", "as": "pyramid", "labels": ["10 m", "12 m", "?"]}},
         "options": [{"text": "about 15.6 m"}, {"text": "17 m"}, {"text": "13 m"}, {"text": "about 10.9 m"}],
         "answer": 2,
         "hints": [
@@ -129,7 +133,8 @@
       },
       {
         "type": "choose",
-        "say": "A suitcase is 20 inches by 14 inches by 9 inches. Which of these fit inside it lying straight? Tap every one.",
+        "say": "This is a suitcase. Which of these fit inside it lying straight? Tap every one.",
+        "look": {"model": {"kind": "solid", "as": "box", "size": [20, 14, 9], "labels": ["20 in", "14 in", "9 in"]}},
         "options": [
           {"text": "a 24 inch umbrella"},
           {"text": "a 25.5 inch baton"},
@@ -144,7 +149,8 @@
       },
       {
         "type": "choose",
-        "say": "A party hat is a cone. It is 12 cm tall, and its slant height is 13 cm. How wide is its opening, all the way across?",
+        "say": "This party hat is a cone. How wide is its opening, all the way across?",
+        "look": {"model": {"kind": "solid", "as": "cone", "labels": ["?", "12 cm", "13 cm"], "across": true}},
         "options": [{"text": "5 cm"}, {"text": "10 cm"}, {"text": "25 cm"}, {"text": "about 17.7 cm"}],
         "answer": 1,
         "hints": [

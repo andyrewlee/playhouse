@@ -72,10 +72,11 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "Break a real object into simple solids, find each volume, then add or subtract.", "show": [{"text": "cylinder: πr²h"}, {"text": "cone: 1/3 × πr²h"}, {"text": "sphere: 4/3 × πr³"}]},
+      {"type": "show", "say": "Break a real object into simple solids, find each volume, then add or subtract.", "show": [{"model": {"kind": "solid", "as": "cylinder", "labels": ["r", "h"]}}, {"model": {"kind": "solid", "as": "cone", "labels": ["r", "h", ""]}}, {"model": {"kind": "solid", "as": "sphere", "labels": ["r"]}}, {"text": "cylinder: πr²h"}, {"text": "cone: 1/3 × πr²h"}, {"text": "sphere: 4/3 × πr³"}]},
       {
         "type": "choose",
-        "say": "An ice cream cone has a radius of 3 cm and a height of 10 cm. A half-ball scoop with the same radius melts into the empty cone. What happens?",
+        "say": "A half-ball scoop of ice cream with the same radius melts into this empty cone. What happens?",
+        "look": {"model": {"kind": "solid", "as": "cone", "labels": ["3 cm", "10 cm", ""]}},
         "options": [
           {"text": "It overflows by 6π cubic cm."},
           {"text": "It fits, with 12π cubic cm of room left."},
@@ -121,7 +122,8 @@
       },
       {
         "type": "choose",
-        "say": "A cylinder tank has a radius of 1 m and a height of 2 m. A hose adds 20 liters a minute. About how long does it take to fill? One cubic meter is 1,000 liters.",
+        "say": "This tank is a cylinder. A hose adds 20 liters a minute. About how long does it take to fill? One cubic meter is 1,000 liters.",
+        "look": {"model": {"kind": "solid", "as": "cylinder", "labels": ["1 m", "2 m"]}},
         "options": [
           {"text": "about 0.3 minutes"},
           {"text": "about 31 minutes"},
@@ -151,7 +153,8 @@
       },
       {
         "type": "choose",
-        "say": "A clay ball with a radius of 3 cm is rolled into a cylinder with a radius of 2 cm. How tall is the cylinder?",
+        "say": "A clay ball with a radius of 3 cm is rolled into this cylinder. How tall is the cylinder?",
+        "look": {"model": {"kind": "solid", "as": "cylinder", "labels": ["2 cm", "?"]}},
         "options": [{"text": "3 cm"}, {"text": "4 cm"}, {"text": "18 cm"}, {"text": "9 cm"}],
         "answer": 3,
         "hints": [

@@ -69,10 +69,11 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "To work backward, put every number you know into the formula, then undo the steps to find the missing one.", "show": [{"text": "V = πr²h"}, {"text": "200π = π × 25 × h"}, {"text": "h = 8"}]},
+      {"type": "show", "say": "To work backward, put every number you know into the formula, then undo the steps to find the missing one.", "show": [{"model": {"kind": "solid", "as": "cylinder", "labels": ["3", "?"]}}, {"text": "V = πr²h"}, {"text": "45π = π × 9 × h"}, {"text": "h = 5"}]},
       {
         "type": "choose",
-        "say": "A cylinder holds 200π cubic cm and has a radius of 5 cm. How tall is it?",
+        "say": "This cylinder holds 200π cubic cm. How tall is it?",
+        "look": {"model": {"kind": "solid", "as": "cylinder", "labels": ["5 cm", "?"]}},
         "options": [{"text": "40 cm"}, {"text": "8 cm"}, {"text": "20 cm"}, {"text": "4 cm"}],
         "answer": 1,
         "hints": [
@@ -107,7 +108,8 @@
       },
       {
         "type": "choose",
-        "say": "A cone holds 75π cubic units and has a radius of 5 units. How tall is it?",
+        "say": "This cone holds 75π cubic units. How tall is it?",
+        "look": {"model": {"kind": "solid", "as": "cone", "labels": ["5", "?", ""]}},
         "options": [{"text": "9 units"}, {"text": "3 units"}, {"text": "15 units"}, {"text": "45 units"}],
         "answer": 0,
         "hints": [

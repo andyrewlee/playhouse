@@ -74,7 +74,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "To find the volume of a solid made of two boxes that don't overlap, find the volume of each box and add. A box of 30 cubic units with a box of 12 on top makes 42 cubic units.", "show": [{"text": "30 + 12 = 42"}]},
+      {"type": "show", "say": "To find the volume of a solid made of two boxes that don't overlap, find the volume of each box and add. A box of 30 cubic units with a box of 12 on top makes 42 cubic units.", "show": [{"model": {"kind": "solid", "as": "box", "size": [5, 3, 2], "cubes": true}}, {"model": {"kind": "solid", "as": "box", "size": [3, 2, 2], "cubes": true}}, {"text": "30 + 12 = 42"}]},
       {
         "type": "equation",
         "say": "The first part of a solid has a volume of 24 cubic feet and the second part has a volume of 18 cubic feet. What is the volume of the whole solid?",
@@ -90,7 +90,7 @@
       },
       {
         "type": "choose",
-        "say": "An L-shaped solid is a box 4 by 3 by 2 beside a box 2 by 3 by 2. What is its volume?",
+        "say": "An L-shaped solid is a box 4 by 3 by 2 with a box 2 by 3 by 2 beside it. The 2-unit edge of the small box is against the long side. What is its volume?",
         "options": [{"text": "36 cubic units"}, {"text": "24 cubic units"}, {"text": "288 cubic units"}],
         "answer": 0,
         "hints": [
