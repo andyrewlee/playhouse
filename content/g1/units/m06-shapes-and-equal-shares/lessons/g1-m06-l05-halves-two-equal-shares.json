@@ -113,8 +113,7 @@
       },
       {
         "type": "choose",
-        "say": "Sam cuts a square sandwich from corner to corner, like this. Is each triangle half of the sandwich?",
-        "look": {"model": {"kind": "fraction", "as": "triangles", "parts": 2, "shaded": 0}},
+        "say": "Sam cuts a square sandwich from corner to corner. The 2 triangles are the same size. Is each triangle half of the sandwich?",
         "look": {"model": {"kind": "fraction", "as": "triangles", "parts": 2, "shaded": 1}},
         "options": [{"text": "Yes, they are equal shares."}, {"text": "No, halves can't be triangles."}],
         "answer": 0,

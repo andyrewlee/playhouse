@@ -98,7 +98,7 @@
         "options": [{"numeral": 9}, {"numeral": 3}, {"numeral": 8}],
         "answer": 0,
         "hints": [
-          "Find the bar for apples and the bar for bananas. Do you put those two groups together or compare them?",
+          "In all means put the two groups together. Do you add or subtract?",
           "Count the apples row. Then keep counting along the bananas row. Where do you stop?"
         ]
       },
@@ -110,7 +110,7 @@
         "answer": 1,
         "hints": [
           "Match each red car with a blue car. Are any red cars left over?",
-          "When the two bars are the same height, how many extra are there?"
+          "When the two rows are the same length, how many extra are there?"
         ]
       },
       {
@@ -133,8 +133,8 @@
         "options": [2, 8, 9],
         "answer": 8,
         "hints": [
-          "There are as many dogs as cats, and then 3 extra. Will the dog row be longer or shorter than the cat row?",
-          "Count the cats in the chart. Then count on 3 more."
+          "The dogs have as many as the cats, and then 3 extra. Is the dog row longer or shorter?",
+          "Start at 5 and count on 3 more."
         ]
       },
       {
