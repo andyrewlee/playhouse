@@ -23,7 +23,7 @@
   "readiness": [
     {
       "id": "g2-ready-01",
-      "prompt": "'Answer as fast as you can: 8 + 7, 14 - 6, 9 + 4, 17 - 8, 6 + 7, 11 - 5, 7 + 9, 13 - 4.'",
+      "prompt": "'Tell me each answer as soon as you know it: 8 + 7, 14 - 6, 9 + 4, 17 - 8, 6 + 7, 11 - 5, 7 + 9, 13 - 4.'",
       "lookFor": "15, 8, 13, 9, 13, 6, 16, 9, each started within about 3 seconds, without counting on fingers one at a time. By the end of Grade 2, every sum of two one-digit numbers should be known by heart.",
       "ifNotYet": "Go back to the Grade 2 unit 'Fact fluency and word problems', lessons 1 and 3 (Doubles, near doubles and make a ten; Know your facts by heart). Play a fact game for 5 minutes a day, such as flipping two cards and saying the sum, and put the facts your child still counts on a short list to practice. Check these facts again in 2 weeks.",
       "standards": [
@@ -240,7 +240,7 @@
     },
     {
       "id": "g2-ready-25",
-      "prompt": "Set a clock with hands to 4:25, then to 8:50. 'What time is it? Write it the way a digital clock shows it.' Then: 'We eat breakfast at 7:15. Is that a.m. or p.m.? What about bedtime at 8:30?'",
+      "prompt": "Set a clock with hands to 4:25, then to 8:50. 'What time is it? Write it the way a digital clock shows it.' Then: 'Suppose we eat breakfast at 7:15. Is that a.m. or p.m.? What about bedtime at 8:30?'",
       "lookFor": "4:25 and 8:50, counting the minutes by 5s. Breakfast is 7:15 a.m., bedtime is 8:30 p.m.",
       "ifNotYet": "Go back to the unit 'Time, money and data', lessons 1 and 2 (Tell time to five minutes; a.m. and p.m.). Ask the time a few times a day, counting the minute hand by 5s, and say a.m. or p.m. with it.",
       "standards": [
@@ -267,7 +267,7 @@
     },
     {
       "id": "g2-ready-28",
-      "prompt": "'Our family voted for a fruit: apple 6, banana 3, grape 8, pear 4. Make a bar graph.' Then: 'How many more people chose grape than banana? How many votes in all?'",
+      "prompt": "'A class voted for a fruit: apple 6, banana 3, grape 8, pear 4. Make a bar graph.' Then: 'How many more people chose grape than banana? How many votes in all?'",
       "lookFor": "A bar graph with four labeled bars, a title and a scale counting by 1s. 5 more. 21 votes.",
       "ifNotYet": "Go back to the unit 'Time, money and data', lessons 6 and 7 (Draw picture graphs and bar graphs; Solve problems with a bar graph). Take a small survey (favorite snack, color of cars going by) and make a graph of it each week.",
       "standards": [
@@ -416,7 +416,7 @@
     },
     {
       "id": "g2-ready-44",
-      "prompt": "Write: because, been, could, does, friend, once, should, would, again, laugh. 'Read these words as fast as you can.'",
+      "prompt": "Write: because, been, could, does, friend, once, should, would, again, laugh. 'Read each word as soon as you know it.'",
       "lookFor": "Reads each word right, starting within about 3 seconds, without sounding it out.",
       "ifNotYet": "Go back to the unit 'Prefixes, suffixes and tricky words', lesson 6 (Tricky words for second grade). Put 5 tricky words on cards, read them each day, and swap a word out once it is quick for 3 days in a row.",
       "standards": [
@@ -997,7 +997,7 @@
     },
     {
       "id": "g2-ready-106",
-      "prompt": "Write this table. Paper string: dry 4 books, wet 0 books. Yarn: dry 6 books, wet 5 books. Garden cord: dry 9 books, wet 9 books. 'I hung books from three kinds of string until each one broke. I did it dry, and then wet. Which would you use to hang a bird feeder outside? Which numbers tell you? What did I have to keep the same to make it fair?'",
+      "prompt": "Write this table. Paper string: dry 4 books, wet 0 books. Yarn: dry 6 books, wet 5 books. Garden cord: dry 9 books, wet 9 books. 'Imagine I hung books from three kinds of string until each one broke. I did it dry, and then wet. Which would you use to hang a bird feeder outside? Which numbers tell you? What did I have to keep the same to make it fair?'",
       "lookFor": "Garden cord. It held the most, 9 books, and it held just as many when it was wet, which matters outside in the rain. To be fair, only the kind of string should change: the same books, the same length of string, hung the same way. A child who picks yarn because 6 is a lot hasn't compared all the numbers yet.",
       "ifNotYet": "Go back to the unit 'What things are made of', lesson 2 (The best stuff for the job). Test three kinds of paper with drops of water, count the drops until each one tears, and ask 'Which is best for a wet job? How do you know?'",
       "standards": [
@@ -1033,7 +1033,7 @@
     },
     {
       "id": "g2-ready-110",
-      "prompt": "Write this table. Pool in the rocks: 3 crabs, 2 small fish, 5 snails, 1 sea star. Dry sand: 30 sand fleas, 1 gull. 'These are the animals we saw at the beach. Which place had more animals? Which place had more kinds of animals? Why might a fish live in one place and not in the other?'",
+      "prompt": "Write this table. Pool in the rocks: 3 crabs, 2 small fish, 5 snails, 1 sea star. Dry sand: 30 sand fleas, 1 gull. 'Imagine we saw these animals at the beach. Which place had more animals? Which place had more kinds of animals? Why might a fish live in one place and not in the other?'",
       "lookFor": "The dry sand had more animals: 31 against 11. The pool had more kinds: 4 against 2. A fish needs water to breathe and move, and the dry sand has none. The usual slip is to say the sand has more kinds because 30 is a big number.",
       "ifNotYet": "Go back to the unit 'Plants, animals and habitats', lesson 4 (Life in two habitats). Put out 10 of one toy and 1 each of four other toys, and ask 'Which group has more toys? Which has more kinds?'",
       "standards": [

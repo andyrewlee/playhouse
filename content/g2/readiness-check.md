@@ -37,7 +37,7 @@ Some items are mixed (32 to 36, 65 to 69, 99 to 105, 115, 116, 125 and 126). The
 
 ## How to run it
 
-- Call each day a game day, never a test. Sit side by side, with a snack and water nearby.
+- Don't call it a test. Say, "I want to see what you know now. There are 11 things today, and we can stop when you're tired," with that day's number. Sit side by side, with a snack and water nearby.
 - Read each prompt in your own warm voice. You can repeat it once. Wait about 5 seconds before helping.
 - Give at most one small hint, then mark the item and move on with a smile. Never say "wrong"; say "Thanks! Let's try another."
 - Praise what your child did ("You made a new ten!"), not "smart".
