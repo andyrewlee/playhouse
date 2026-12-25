@@ -26,6 +26,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Build the penny squares in Step 3 first, with helpers. The other five steps take 30 quiet minutes.
+
 ### Step 1. Wonder: a geyser's two moods (4 min)
 
 **Do:** Show the geyser card: "Old Faithful erupts many times a day, and rangers post when the next one will be."

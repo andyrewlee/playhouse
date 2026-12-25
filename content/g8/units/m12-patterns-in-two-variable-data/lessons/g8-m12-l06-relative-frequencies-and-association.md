@@ -27,6 +27,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Do Steps 1 and 2, with the coins, while others are around. Steps 3 to 6 take 29 quiet minutes.
+
 ### Step 1. Catch: the sporty right-handers (3 min)
 
 **Do:** Show the handedness card and announce, with full confidence:

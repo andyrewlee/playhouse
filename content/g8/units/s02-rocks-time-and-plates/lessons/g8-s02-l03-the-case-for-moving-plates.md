@@ -214,7 +214,7 @@ Set the crackers side by side on the frosting. Pull them apart slowly and see wh
 
 ## Connect to life
 
-Look at where the news puts its earthquakes and volcanoes. The US Geological Survey keeps a live map of every quake, and the dots draw the edges of the plates by themselves. Find the plate you live on and how far you are from its edge. If you have a shoebox of old family photos, work out how many centimeters farther Europe is from America than when each was taken.
+Look at where the news puts its earthquakes and volcanoes. The US Geological Survey keeps a live map of every quake, and the dots draw the edges of the plates by themselves. Find the plate you live on and how far you are from its edge. If you have old photos with dates, work out how many centimeters farther Europe is from America than when each was taken.
 
 ## Sources
 

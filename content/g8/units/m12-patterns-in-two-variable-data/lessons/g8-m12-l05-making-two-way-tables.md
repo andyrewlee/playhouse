@@ -28,6 +28,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Sort the shoes in Steps 1 and 2 with everybody. They all have shoes. Steps 3, 4 and 5 are the quiet part.
+
 ### Step 1. Odd one out: which question doesn't belong? (4 min)
 
 **Say:** "Here are four questions. Which one doesn't belong? How tall are you? Do you have a dog? How do you get to school? How many minutes did you walk today?"
@@ -42,7 +44,7 @@ About 10 minutes.
 
 **Say:** "Each pair answers two questions: laces or not, and whose. Can a pair fit two squares?"
 
-**Your child:** "No. Boots with laces that belong to Dad can only go in Laces and Grown-up's." Some want to put a pair with laces and a buckle in both. Say "Pick the answer to 'laces?' first. One pair, one square."
+**Your child:** "No. A grown-up's boots with laces can only go in Laces and Grown-up's." Some want to put a pair with laces and a buckle in both. Say "Pick the answer to 'laces?' first. One pair, one square."
 
 **Do:** Count each square and write the four counts on paper in the same layout. Then count each whole row and each whole column of shoes.
 

@@ -27,6 +27,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Guess and drop the ball in Steps 1 and 2 with everybody. One can catch, one can read the tape. Steps 3, 4 and 5 are the quiet part. If plotting is slow, do the birthday card tomorrow.
+
 ### Step 1. Guess: how high will it bounce? (3 min)
 
 **Do:** Hold the ball at your child's knee, then at their shoulder, without dropping it.

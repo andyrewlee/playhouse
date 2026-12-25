@@ -28,6 +28,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Do Steps 1 to 4. The clay and the bottle in Steps 5 and 6 are 16 minutes for another time that day, with helpers.
+
 ### Step 1. Predict: will the melted scoop fit? (4 min)
 
 **Do:** Set the scoop on the cone.

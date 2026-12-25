@@ -26,6 +26,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Do Steps 1 to 4. Step 5, measuring a leg, is good with everybody around.
+
 ### Step 1. Story: the bone in the drawer (4 min)
 
 **Do:** Show the femur card.

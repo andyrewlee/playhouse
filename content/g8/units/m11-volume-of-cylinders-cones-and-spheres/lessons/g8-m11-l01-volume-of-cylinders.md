@@ -28,6 +28,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Do Steps 1, 2, 3 and 5 in the quiet. They take 28 minutes. Step 4, measuring and pouring at the sink, is good with helpers, any time that day.
+
 ### Step 1. Guess: the tall one or the wide one? (4 min)
 
 **Do:** Put the two empty containers side by side.

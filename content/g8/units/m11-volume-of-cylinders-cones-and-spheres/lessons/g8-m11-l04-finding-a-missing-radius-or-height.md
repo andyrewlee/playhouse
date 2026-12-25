@@ -28,6 +28,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Do Steps 1 to 4. Step 5, building with the cubes, takes 10 minutes and is good with younger children around.
+
 ### Step 1. Odd one out: four solids (4 min)
 
 **Do:** Lay out the four cards from your prep.
@@ -44,7 +46,7 @@ About 10 minutes.
 
 **Say:** "We know the volume and the height of the water. The radius is hiding. Write the formula with the numbers you know."
 
-**Your child:** For water 8.8 cm deep: "250 = 3.14 × r² × 8.8." Then "3.14 × 8.8 is about 27.63, and 250 ÷ 27.63 is about 9.05, so r² is about 9 and r is about 3 cm." A common stop is r² = 9 written as the answer. Ask "Is that r, or r squared?"
+**Your child:** For water 8.8 cm deep: "250 = 3.14 × r² × 8.8." Then "3.14 × 8.8 is about 27.63, and 250 ÷ 27.63 is about 9.05, so r² is about 9 and r is about 3 cm." Your glass will give its own numbers. If r² isn't a square number, use the calculator's √ key. A common stop is r² = 9 written as the answer. Ask "Is that r, or r squared?"
 
 **Do:** Your child measures across the inside of the glass to check. (About 6 cm, so a radius of about 3.)
 

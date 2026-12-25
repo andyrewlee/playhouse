@@ -28,6 +28,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Guess and stack the cups in Steps 1 and 2 with everybody. Steps 3 to 6 take 29 quiet minutes.
+
 ### Step 1. Estimate: a tower of 20 cups (3 min)
 
 **Do:** Hold up one cup.

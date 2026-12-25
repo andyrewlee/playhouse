@@ -27,6 +27,8 @@ About 15 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Do the can and the rice in Steps 1, 2 and 3 with everybody. Steps 4 and 5 are the quiet part, and they leave time for practice problems 1 to 3. Sinking the orange in Step 6 can wait for bath time.
+
 ### Step 1. Wonder: a picture on a tomb (3 min)
 
 **Do:** Show your sketch of the ball in the can. Write down everything your child notices and wonders.
@@ -65,7 +67,7 @@ About 15 minutes.
 
 **Say:** "Try a ball with a radius of 3 cm. Then a planetarium dome, a half ball with a radius of 3 m."
 
-**Your child:** "3³ = 27, 4/3 × 27 = 36, so 36π, about 113.04 cubic cm. The dome is half: 18π, about 56.52 cubic meters." A common answer is 12π, from 4/3 × 9. Ask "Did you use r twice or three times?"
+**Your child:** "3³ = 27, 4/3 × 27 = 36, so 36π, about 113.04 cubic cm. The dome is half: 18π, about 56.52 cubic meters." On a calculator, 4/3 × 27 is 4 × 27 ÷ 3. A common answer is 12π, from 4/3 × 9. Ask "Did you use r twice or three times?"
 
 ### Step 5. Wrap: a string around the orange (7 min)
 

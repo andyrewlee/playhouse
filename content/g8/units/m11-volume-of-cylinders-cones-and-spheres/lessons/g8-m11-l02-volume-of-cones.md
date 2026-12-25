@@ -28,6 +28,8 @@ About 15 minutes, the night before.
 
 ## Day 1: Teach
 
+**Only half an hour?** Build and pour in Steps 1, 2 and 3 with everybody. The quiet part is Steps 4, 5 and 6, which take 22 minutes. Leave the cone and the tube on the table for them.
+
 ### Step 1. Story: the popcorn deal (3 min)
 
 **Do:** Tell the warm-up story, holding up the paper tube as the tub.
