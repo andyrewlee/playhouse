@@ -105,7 +105,7 @@ In the app's game, leave the balance hanging nearby, and when your child hesitat
 
 ## If your child is ready for more
 
-- Use a plus on both sides and bigger numbers: 9 + 4 = 10 + 3, 7 + 8 = 8 + 7.
+- Use a plus on both sides and bigger numbers: 9 + 4 = 10 + 3, 7 + 8 = 8 + 7. Then one nobody should add up: "Is 28 + 15 = 29 + 14 true? How can you tell without adding?" (Yes: one moved from the 15 to the 28.)
 - Ask your child to list five different things that are the same as 10: 10 = 6 + 4, 10 = 12 - 2, and so on.
 
 ## Computer science twist

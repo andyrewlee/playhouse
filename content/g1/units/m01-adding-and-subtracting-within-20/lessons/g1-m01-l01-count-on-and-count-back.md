@@ -92,6 +92,7 @@ Your child solves these on the printed page, with the number path across the top
 The lessons app has a hopping game on pieces of the same path, with a dot on the start number. Before each tap, ask your child to whisper the numbers they would hop, the way they did on the stones.
 
 ## If your child needs more support
+- Teens not steady yet? Lay out only 0 to 10 and hop + 1, + 2, - 1 and - 2 there. Once a day, put the other stones down and walk from 10 to 20 together, reading each one aloud.
 
 - Use only the + 1, + 2, - 1 and - 2 cards for a few days, and stay on the hallway stones, where every hop is a whole-body move.
 - Put a cracker on the start stone. It marks the number that is "already counted".

@@ -92,7 +92,7 @@ The lessons app has compare screens with two groups. Before tapping, have your c
 
 - Build every compare story with brick towers for a week before drawing bars.
 - In every part-part-whole story, use one color for each part, so the two parts never blur together.
-- Keep totals within 10 at first, then move to teens.
+- Keep totals within 10 at first, then move to teens. Leave out Bao's fish and problem 8 for now: "fewer" that means adding is the hardest compare story there is.
 
 ## If your child is ready for more
 

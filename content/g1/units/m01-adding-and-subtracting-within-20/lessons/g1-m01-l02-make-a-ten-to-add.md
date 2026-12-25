@@ -65,7 +65,7 @@ About 10 minutes, once.
 
 **Do:** Say 8 + 7 with no pasta.
 
-**Say:** "Guess first: more than 15 or less? Now say the ten move. Was your guess right?"
+**Say:** "Guess first: more than 15, less, or right on it? Now say the ten move. Was your guess right?"
 
 **Your child:** "Less, I think." Then: "8 needs 2. 7 breaks into 2 and 5. 10 and 5 is 15. Oh, it's exactly 15."
 

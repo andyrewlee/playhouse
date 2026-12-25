@@ -32,7 +32,7 @@ About 5 minutes.
 
 **Do:** Say "26 + 30" out loud. No sticks, no paper for your child. Wait. When they answer, write their way down exactly as they say it, without saying if it's right.
 
-**Say:** "How did you do it? I'll write your way down."
+**Say:** "How did you do it? I write down every way, right or wrong, and then we check."
 
 **Your child:** "20 + 30 is 50, and the 6 makes 56." Or "26, 36, 46, 56." Write both kinds as "tens first" or "jumped by tens". If they say 29, ask "Is the 30 three ones or three tens?" and let them try again. Then do 48 + 6 the same way.
 
@@ -117,7 +117,7 @@ Your child picks a card and tells every step and choice in order while you write
 
 - **Treating every problem the same way (adding 30 as 3 ones).** Your child solves on autopilot. Sort first: "Tens, ones or new ten?" before any solving.
 - **A drawing that doesn't match the equation (5 long lines for 50 - 30).** Your child draws the start and forgets the change. Ask "Show me in your picture where you took 3 tens away."
-- **Explaining with only the answer ("It's 66").** Your child thinks the answer is the explanation. Ask "What did you do first? Then what?" and write their words down as they say them.
+- **Explaining with only the answer ("It's 66").** Your child thinks the answer is the explanation. Ask "What did you do first? Then what?" and write their words down as they say them. If they say "I just know", ask, "How would you prove it to Teddy?"
 - **Adding when the problem says take away.** The mix of signs is new. Have your child circle the + or - before choosing a tool.
 
 ## Quick check

@@ -19,7 +19,7 @@ About 10 minutes, once.
 
 ## Questions to ask
 
-- **Warm-up:** Point to the "96 so far" note. "What number do you say first if you keep counting from here?" Listen for 97, not 1.
+- **Warm-up:** Point to the "96 so far" note. "What number do you say first if you keep counting from here?" Listen for 97, not 1. If your child isn't sure what comes after 29 either, start with the first point under "If your child needs more support".
 - **Ask, don't tell:** "You know 98, 99, 100. What do you think comes after 100? Why?" "Look at the row on the chart that starts with 101. How is it like the very first row?" "Somebody said 109, 1010. Does 1010 sound right to you? How could we check?"
 - **If your child is stuck:** Shrink the job to one bean. "Put your finger on 109 on the chart. What is in the very next box?" Then: "The top row ends with 10. The row 101 to 110 ends with...?" After two tries, read that row together and let your child read it alone.
 - **When they get it right:** "How did you know 110 comes next and not 200?" "Can you count from 115 to 120 with the chart turned over?" Then a new place: "Count your jumps on the bed, starting at 96."
@@ -88,7 +88,8 @@ The app game shows a strip of numbers with gaps right at 100 and 110, the same c
 
 ## If your child needs more support
 
-- Stay between 1 and 100 for a few days, crossing one ten at a time with beans (28 to 32, 47 to 52), before going past 100.
+- Gets lost soon after 20? Change the note to "18 so far" and count the same 24 beans, to 42. Use 18, 27 and 36 as start cards. Do a short count like this every day, a little further each week. Lessons 2, 3 and 4 don't need numbers past 100, so go on to them and come back.
+- Fine to 40 or 50? Cross one ten at a time with beans (47 to 52, 68 to 72) before going past 100.
 - Keep the chart face up and have your child touch each box as they drop each bean.
 - Color the boxes 100 and 110 on the chart so the two tricky crossings stand out.
 - Count together and let your child say only the number at each new ten: you say "38, 39," and your child says "40".

@@ -97,7 +97,7 @@ The app game asks how many sticks each shape needs. If your child taps too fast,
 
 - Ask for a 4-sided shape that is not a rectangle (corners that are not square). Talk about why it fails the rectangle rule.
 - Ask for the biggest triangle and the smallest triangle your child can build with the sticks you have.
-- Draw a hexagon on dot paper with every side the same number of spaces.
+- Draw a big block letter L on dot paper, as an outline, and count its sides. (6, all straight, and it's closed, so it's a hexagon too.) What other odd hexagons can they draw?
 
 ## Computer science twist
 

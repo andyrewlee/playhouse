@@ -33,12 +33,14 @@ Teaching more than one child? [How to fit two or three into one day](#/help?at=h
 
 - **They want to, but they can't.** Give one hint from "If your child is stuck". If that isn't enough, show them, do one together, and finish on one they can do. Tomorrow, start with "If your child needs more support". The quick check at the end tells you whether to repeat the lesson or go on.
 - **When to stop.** Stop when your child is upset, silly or worn out, even in the middle of a step, and pick it up there tomorrow. If a 20-minute lesson has reached 30 minutes, it's done for today.
+- **Jokes instead of answers.** A child who clowns every time you ask a question is often lost, and hiding it. Stop asking. Say "Let's do this one together", watch what their hands do, and go back to "If your child needs more support".
+- **Only ten minutes?** Do one or two steps and stop at the end of a step. Put the things up high and start there next time. A lesson can take as many sittings as it needs.
 - **A unit check that goes badly.** Don't repeat the whole unit. Go back only to the lessons the check names, then ask just those items again.
 - **A bad week, a sick week, "I'm not doing it", or trouble with the pencil:** see [When your child is stuck, or upset](#/help?at=help-stuck). Nothing here is ever late.
 
 ## Food and small things
 
-Lessons often count snacks, beans or coins. Your child sits down to eat. Cut grapes the long way, into quarters for a child under five. Keep beans, coins and marbles away from babies and children under four, and put them back in a jar with a lid after each lesson. A balloon can choke a child of up to about eight, so you blow it up, stay beside them, and throw it away at once if it pops. You do the cutting with a knife, the oven, the stove and hot water. Nobody looks at the sun, in any lesson. When friends join in, ask about allergies first.
+Lessons often count snacks, beans or coins. Your child sits down to eat. Cut grapes the long way, into quarters for a child under five. Keep beans, coins, paper clips and marbles away from babies and children under four, and put them back in a jar with a lid after each lesson. Put string away too: it can go around a neck. A balloon can choke a child of up to about eight, so you blow it up, stay beside them, and throw it away at once if it pops. You do the cutting with a knife, the oven, the stove and hot water. Nobody looks at the sun, in any lesson. When friends join in, ask about allergies first.
 
 ## When talking is the hard part
 
@@ -54,6 +56,9 @@ A quick check looks for what they know, not how smoothly they say it. If a stutt
 ## Ahead or behind in one subject
 
 In Settings, under "Each subject's grade", you can take math, English, or science and history from another grade. Nothing already done is lost. [Is my child behind, or ahead?](#/help?at=help-ahead) says when to move, and what to try first. If reading or math is slow, look at "When reading is slow to come" or "When math is slow to come" in this guide before you move anything.
+
+- **They know it before you finish asking?** Give the lesson's quick check first. If it's right and they can show you why, skip Day 1 and Day 2. Use the time for "If your child is ready for more" or the game. If a whole unit looks like that, give its unit check first.
+- **They can't bear to be wrong?** Be wrong yourself, and let them catch you. Many lessons have a Teddy or a robot that makes mistakes for this. When you ask for a guess, make a bad one first. Praise the checking and not the speed, and once a day try something neither of you can answer at once.
 
 ## Other children
 
