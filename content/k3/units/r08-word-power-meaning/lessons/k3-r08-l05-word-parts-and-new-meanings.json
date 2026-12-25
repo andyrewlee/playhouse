@@ -135,7 +135,7 @@
           {"text": "shoeless", "bin": 3}
         ],
         "hints": [
-          "Cover the word part. What is the main word?",
+          "If you cover the little part, what is the main word?",
           "Does the word part mean not, again, full of or without?"
         ]
       },
@@ -183,7 +183,7 @@
         "options": [{"picture": "dog"}, {"picture": "tree"}, {"picture": "cat"}],
         "answer": 0,
         "hints": [
-          "Listen to the sentence. What is happening?",
+          "What is happening in the sentence?",
           "Which meaning makes sense in that sentence?"
         ]
       },
@@ -193,7 +193,7 @@
         "options": [{"picture": "baseball-bat"}, {"picture": "bat"}, {"picture": "ball"}],
         "answer": 1,
         "hints": [
-          "Listen to the sentence. What is happening?",
+          "What is happening in the sentence?",
           "Which meaning makes sense in that sentence?"
         ]
       },
@@ -203,7 +203,7 @@
         "options": [{"picture": "bat"}, {"picture": "bird"}, {"picture": "baseball-bat"}],
         "answer": 2,
         "hints": [
-          "Listen to the sentence. What is happening?",
+          "What is happening in the sentence?",
           "Which meaning makes sense in that sentence?"
         ]
       },
@@ -213,7 +213,7 @@
         "options": [{"picture": "ring"}, {"picture": "bell-ring"}, {"picture": "duck"}],
         "answer": 1,
         "hints": [
-          "Listen to the sentence. What is happening?",
+          "What is happening in the sentence?",
           "Which meaning makes sense in that sentence?"
         ]
       },
@@ -223,7 +223,7 @@
         "options": [{"picture": "bell-ring"}, {"picture": "hand"}, {"picture": "ring"}],
         "answer": 2,
         "hints": [
-          "Listen to the sentence. What is happening?",
+          "What is happening in the sentence?",
           "Which meaning makes sense in that sentence?"
         ]
       },

@@ -172,7 +172,7 @@
           {"picture": "banana"}
         ],
         "answer": 2,
-        "hints": ["Name each picture. Which three go together?", "Can you eat it, or wear it?"]
+        "hints": ["When you name each picture, which three go together?", "Can you eat it, or wear it?"]
       },
       {
         "type": "choose",
@@ -185,7 +185,7 @@
         ],
         "answer": 1,
         "hints": [
-          "Name each picture. Which three go together?",
+          "When you name each picture, which three go together?",
           "Which three can take you for a ride?"
         ]
       },
@@ -199,7 +199,7 @@
           {"picture": "carrot"}
         ],
         "answer": 3,
-        "hints": ["Name each picture. Which three go together?", "Can you eat it, or wear it?"]
+        "hints": ["When you name each picture, which three go together?", "Can you eat it, or wear it?"]
       },
       {
         "type": "choose",
@@ -212,7 +212,7 @@
         ],
         "answer": 2,
         "hints": [
-          "Name each picture. Which three go together?",
+          "When you name each picture, which three go together?",
           "Which three do you use at the table?"
         ]
       },
@@ -267,7 +267,7 @@
         ],
         "hints": [
           "Can you eat it, or do you wear it?",
-          "The robot only looks at color and shape. Does that tell it the group?"
+          "If the robot only looks at color and shape, does that tell it the group?"
         ]
       },
       {

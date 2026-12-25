@@ -106,8 +106,8 @@
         "options": [{"picture": "elephant"}, {"picture": "cat"}, {"picture": "ant"}],
         "answer": 0,
         "hints": [
-          "Act it out. Was it loud and heavy, or quiet?",
-          "Which animal is big and heavy? Which is small and quiet?"
+          "When you act it out, is it loud and heavy, or quiet?",
+          "Which animal in the story moved just like that?"
         ]
       },
       {
@@ -116,7 +116,7 @@
         "options": [{"picture": "turtle"}, {"picture": "ant"}, {"picture": "horse"}],
         "answer": 1,
         "hints": [
-          "March in place: left, right, left, right. Who walks in a line like that?",
+          "If you march left, right, left, right, who walks in a line like that?",
           "Which one walks in a long line with its friends?"
         ]
       },
@@ -126,7 +126,7 @@
         "options": [{"picture": "turtle"}, {"picture": "fox"}, {"picture": "elephant"}],
         "answer": 0,
         "hints": [
-          "Strolling is slow and easy. Which animal is slow?",
+          "If strolling is slow and easy, which animal is slow?",
           "Which one carries its house and never hurries?"
         ]
       },
@@ -136,8 +136,8 @@
         "options": [{"picture": "elephant"}, {"picture": "chicken"}, {"picture": "cat"}],
         "answer": 2,
         "hints": [
-          "Act it out. Was it loud and heavy, or quiet?",
-          "Which animal is big and heavy? Which is small and quiet?"
+          "When you act it out, is it loud and heavy, or quiet?",
+          "Which animal in the story moved just like that?"
         ]
       },
       {
@@ -161,7 +161,7 @@
         "answer": 1,
         "hints": [
           "Are the bites big or tiny?",
-          "Gobbling is fast, with big bites. Which word is for tiny bites?"
+          "If gobbling is big, fast bites, which word is for tiny bites?"
         ]
       },
       {
@@ -182,19 +182,19 @@
           {"picture": "walk", "text": "walk"},
           {"picture": "run", "text": "run"}
         ],
-        "hints": ["Act each one out. Which is the slowest?", "Which is the fastest?"]
+        "hints": ["When you act each one out, which is the slowest?", "Which is the fastest?"]
       },
       {
         "type": "order",
         "say": "Put these from slowest to fastest. The words are jog, dash and stroll.",
         "items": [{"text": "stroll"}, {"text": "jog"}, {"text": "dash"}],
-        "hints": ["Act each one out. Which is the slowest?", "Which is the fastest?"]
+        "hints": ["When you act each one out, which is the slowest?", "Which is the fastest?"]
       },
       {
         "type": "order",
         "say": "Put these from quietest to loudest. The words are say, shout and whisper.",
         "items": [{"text": "whisper"}, {"text": "say"}, {"text": "shout"}],
-        "hints": ["Say hello each way. Which is the quietest?", "Which is the loudest?"]
+        "hints": ["When you say hello each way, which is the quietest?", "Which is the loudest?"]
       },
       {
         "type": "say-aloud",
