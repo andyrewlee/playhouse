@@ -19,20 +19,15 @@
  * order) and today's date, and it returns the items. Logging each item's result against its own
  * skill_id is the caller's job.
  */
-import type { CourseLesson, LevelId, Screen } from "@playhouse/curriculum"
+import type { LevelId, Screen } from "@playhouse/curriculum"
 import {
-	addDays,
-	dueToday,
-	gameMisses,
-	intervalDays,
-	missedInGame,
-	reviewState,
-	sittings,
-	type Attempt,
-	type DueItem,
-	type ReviewState,
-	type Seed,
-} from "./mastery"
+	creditedDue,
+	dueWithCredit,
+	hiddenCredit,
+	type ReviewLesson,
+	type Taught,
+} from "@playhouse/curriculum/reviews"
+import { gameMisses, missedInGame, reviewState, type Attempt, type Seed } from "./mastery"
 import { makeRng, seedFrom, shuffle, type Rng } from "./rng"
 
 /**
@@ -106,128 +101,17 @@ export function reviewScreen(s: Screen): boolean {
 	)
 }
 
-export type ReviewLesson = Pick<CourseLesson, "id" | "title" | "standards" | "interactive"> &
-	Partial<Pick<CourseLesson, "prerequisites" | "unitId">>
-
-// ---------------------------------------------------------------- hidden review
-
-/** The share of a review a clean sitting gives each lesson it builds on. */
-export const HIDDEN_CREDIT = { prerequisite: 0.5, standard: 0.25 } as const
-
-/** How many earlier lessons of the same unit, sharing a standard, a lesson builds on. */
-export const HIDDEN_NEAR = 3
-
-export interface BuildsOn {
-	id: string
-	weight: number
-}
-
-/**
- * What each lesson builds on, with the share of a review it gives: its prerequisites in the list
- * (a half), then up to HIDDEN_NEAR of the nearest earlier lessons in its own unit that share a
- * standard with it (a quarter). `lessons` is in teaching order.
- */
-export function buildsOn(lessons: ReviewLesson[]): Map<string, BuildsOn[]> {
-	const known = new Set(lessons.map((l) => l.id))
-	const out = new Map<string, BuildsOn[]>()
-	lessons.forEach((l, i) => {
-		const list: BuildsOn[] = []
-		for (const id of l.prerequisites ?? []) {
-			if (id !== l.id && known.has(id) && !list.some((x) => x.id === id))
-				list.push({ id, weight: HIDDEN_CREDIT.prerequisite })
-		}
-		if (l.unitId !== undefined) {
-			const codes = new Set(l.standards)
-			let near = 0
-			for (let j = i - 1; j >= 0 && near < HIDDEN_NEAR; j--) {
-				const e = lessons[j]!
-				if (e.unitId !== l.unitId || !e.standards.some((c) => codes.has(c))) continue
-				near++
-				if (!list.some((x) => x.id === e.id))
-					list.push({ id: e.id, weight: HIDDEN_CREDIT.standard })
-			}
-		}
-		if (list.length) out.set(l.id, list)
-	})
-	return out
-}
-
-export interface HiddenCredit {
-	/** The day of the clean sitting that gave the credit. */
-	day: string
-	weight: number
-	/** The lesson whose sitting gave it. */
-	from: string
-}
-
-/** Each skill's latest hidden credit: a sitting with every screen right and no help, of a lesson that builds on it. */
-export function hiddenCredit(
-	attempts: Attempt[],
-	lessons: ReviewLesson[],
-): Map<string, HiddenCredit> {
-	const edges = buildsOn(lessons)
-	const out = new Map<string, HiddenCredit>()
-	for (const s of sittings(attempts)) {
-		if (!s.correct || s.hint !== 0) continue
-		for (const e of edges.get(s.skill_id) ?? []) {
-			const had = out.get(e.id)
-			if (!had || s.day > had.day || (s.day === had.day && e.weight > had.weight))
-				out.set(e.id, { day: s.day, weight: e.weight, from: s.skill_id })
-		}
-	}
-	return out
-}
-
-/**
- * The skill's due day once hidden credit is counted. Credit counts only after the skill's own
- * last sitting, and never for a skill that is slipping or waiting for a re-teach, or one the
- * child hasn't sat yet (a seeded skill still gets its first review on time).
- */
-export function creditedDue(
-	state: ReviewState,
-	credit: HiddenCredit | undefined,
-	level: LevelId,
-): string {
-	if (!credit || !state.lastDay || !state.due || state.reteach || state.mastery === "slipping")
-		return state.due
-	if (credit.day <= state.lastDay) return state.due
-	if (state.missed !== undefined && state.missed >= credit.day) return state.due
-	const pushed = addDays(
-		credit.day,
-		Math.max(1, Math.round(intervalDays(state.box, level) * credit.weight)),
-	)
-	return pushed > state.due ? pushed : state.due
-}
-
-/**
- * Like dueToday, but leaves out the skills that hidden credit pushed past today; those come back
- * as `credited`, so the parent can see they were practised inside a harder lesson.
- */
-export function dueWithCredit(
-	attempts: Attempt[],
-	lessons: ReviewLesson[],
-	level: LevelId,
-	day: string,
-	budget: number,
-	seeds: Readonly<Record<string, Seed>> = {},
-): { due: DueItem[]; postponed: DueItem[]; credited: string[] } {
-	const all = dueToday(
-		attempts,
-		lessons.map((l) => l.id),
-		level,
-		day,
-		Number.POSITIVE_INFINITY,
-		seeds,
-	).due
-	const credit = hiddenCredit(attempts, lessons)
-	const credited: string[] = []
-	const due: DueItem[] = []
-	for (const d of all) {
-		if (creditedDue(d, credit.get(d.skill_id), level) > day) credited.push(d.skill_id)
-		else due.push(d)
-	}
-	return { due: due.slice(0, budget), postponed: due.slice(budget), credited }
-}
+export {
+	buildsOn,
+	creditedDue,
+	dueWithCredit,
+	HIDDEN_CREDIT,
+	HIDDEN_NEAR,
+	hiddenCredit,
+	type BuildsOn,
+	type HiddenCredit,
+	type ReviewLesson,
+} from "@playhouse/curriculum/reviews"
 
 export interface ReviewItem {
 	skill_id: string
@@ -266,6 +150,8 @@ export interface ReviewOptions {
 	day: string
 	/** Seeded starting states (see engine/seeds.ts). */
 	seeds?: Readonly<Record<string, Seed>>
+	/** Lessons the family ticked, which nobody has answered anything about yet. */
+	taught?: Taught | undefined
 	/** Override the number of items (clamped to 5 to 8). */
 	size?: number
 	/** Override the number of new items (0 to 2). */
@@ -381,7 +267,7 @@ export function reviewGame(
 	const fresh: ReviewItem[] = []
 	for (const l of lessons) {
 		if (fresh.length >= newCap) break
-		if (met.has(l.id) || seeds[l.id]) continue
+		if (met.has(l.id) || seeds[l.id] || opts.taught?.has(l.id)) continue
 		const it = itemFor(l.id, 0, "new")
 		if (it) fresh.push(it)
 	}
@@ -396,6 +282,7 @@ export function reviewGame(
 		day,
 		Number.POSITIVE_INFINITY,
 		seeds,
+		opts.taught,
 	)
 	const credit = hiddenCredit(attempts, lessons)
 	const offscreen = due

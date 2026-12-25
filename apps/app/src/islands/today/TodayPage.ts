@@ -66,6 +66,7 @@ import {
 	childLessons,
 	duration,
 	markedLessons,
+	taughtLessons,
 	yearLessons,
 	daysOffAhead,
 	hasScreens,
@@ -103,6 +104,7 @@ import {
 	ToggleLog,
 } from "../atoms"
 import { GrownUpWeek } from "../shared/GrownUpWeek"
+import { KnownUnit } from "../shared/KnownUnit"
 import { QuickLooks } from "../shared/QuickLooks"
 import { SlowNotes } from "../shared/SlowNotes"
 import { StepBackList } from "../shared/StepBack"
@@ -424,8 +426,9 @@ export const TodayPageNoDeps = Html.component({
 		const back = stepBacks(plan, attempts, today)
 		const again = askAgainToday(played, attempts, today, { name })
 		// Lessons practised inside a harder lesson can wait (hidden review, engine/review.ts).
-		const reviews = dueWithCredit(attempts, plan, level, today, REVIEW_BUDGET[level], seeds)
-		const game = reviewGame(attempts, level, today, { lessons: plan, seeds }) !== null
+		const taught = taughtLessons(settings, log)
+		const reviews = dueWithCredit(attempts, plan, level, today, REVIEW_BUDGET[level], seeds, taught)
+		const game = reviewGame(attempts, level, today, { lessons: plan, seeds, taught }) !== null
 		const waiting = [
 			looks.length > 0 ? "a quick look" : null,
 			back.length > 0 ? "a step back" : null,
@@ -468,13 +471,13 @@ export const TodayPageNoDeps = Html.component({
 				name,
 				game
 					? "ready"
-					: attempts.length === 0
-						? log.some((e) => courseLesson(e.key.split(":")[0]!) !== undefined)
-							? "not marked"
-							: "none yet"
+					: attempts.length === 0 && taught.size === 0
+						? "none yet"
 						: reviewedOn(attempts, played, today)
 							? "done"
-							: "not due",
+							: reviews.due.length > 0
+								? "off screen"
+								: "not due",
 				new Set(Object.keys(played).filter((id) => played[id]?.last === today)),
 				off,
 				firstWeek ? model.open : null,
@@ -489,6 +492,7 @@ export const TodayPageNoDeps = Html.component({
 					.children(awayLong(family, today) ? "The first days back" : "What to do on a hard day"),
 			),
 			AgainNote(h, day, { attempts, played, log }, name, today),
+			KnownUnit(h, { key: "known", props: { today } }),
 			// The first evening is for the list itself. This one starts once something is done.
 			untouched ? null : Tonight(h, day, level, name, model.open, firstWeek),
 
@@ -988,13 +992,13 @@ const READY_ASKS: Readonly<Record<string, string>> = {
 }
 
 /** Whether there is a Review game now, and if not, why. */
-type ReviewNow = "ready" | "done" | "not due" | "not marked" | "none yet"
+type ReviewNow = "ready" | "done" | "not due" | "off screen" | "none yet"
 const NO_REVIEW: Readonly<Record<Exclude<ReviewNow, "ready">, string>> = {
 	done: "Review is done for today. A round of math facts finishes this one; then tick the box.",
 	"not due":
 		"Nothing needs review today, so this is a round of math facts. Old lessons come back here when it's time.",
-	"not marked":
-		'A round of math facts. To have old lessons come back here, tap how each one went, under "How did the off-screen part go?" on its page.',
+	"off screen":
+		'A round of math facts. Today\'s reviews have no game: they are below, under "When you have ten minutes".',
 	"none yet":
 		"A round of math facts. There are no old lessons to review yet: they join in here once you've taught a few.",
 }
@@ -1287,11 +1291,7 @@ function Reviews(
 			: small(h, "These are reviewed off screen: open each lesson and try its check together.").key(
 					"off-screen-reviews",
 				),
-		postponed.length > 0
-			? small(h, "The others can wait. The ones that have waited longest come first.").key(
-					"postponed",
-				)
-			: null,
+		postponed.length > 0 ? small(h, "The others can wait.").key("postponed") : null,
 	]
 }
 

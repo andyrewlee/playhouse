@@ -8,7 +8,10 @@
 	"exports": {
 		".": "./src/index.ts",
 		"./schema": "./src/schema.ts",
-		"./official": "./src/official.ts"
+		"./official": "./src/official.ts",
+		"./mastery": "./src/mastery.ts",
+		"./reviews": "./src/reviews.ts",
+		"./seeds": "./src/seeds.ts"
 	},
 	"scripts": {
 		"test": "bun test",

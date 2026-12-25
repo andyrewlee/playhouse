@@ -9,6 +9,7 @@ import type { CourseLesson, LevelId, Screen } from "@playhouse/curriculum"
 import { courseLesson } from "../course/data"
 import { dayOf, missedInGame, type Attempt, type Seed } from "../engine/mastery"
 import type { Played } from "../engine/played"
+import type { Taught } from "@playhouse/curriculum/reviews"
 import { reviewGame as chooseItems, type ReviewGame as ReviewPlan } from "../engine/review"
 import { levelSeeds, planOrder, REVIEW_NOTE } from "./plan"
 
@@ -25,6 +26,8 @@ export interface ReviewGameOptions {
 	lessons?: CourseLesson[]
 	/** Seeded starting states (default: levelSeeds for the level and day). */
 	seeds?: Readonly<Record<string, Seed>>
+	/** Lessons the family finished by ticking them (parent/year.ts), for the ones with no answer yet. */
+	taught?: Taught
 	/** Random seed for picking screens (default: the day, so the game is stable for a day). */
 	seed?: number
 }
@@ -59,6 +62,7 @@ export function reviewGame(
 		level,
 		day,
 		seeds,
+		taught: opts.taught,
 		...(opts.seed === undefined ? {} : { seed: opts.seed }),
 	})
 	if (plan.due.length === 0) return null

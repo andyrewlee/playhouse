@@ -19,7 +19,7 @@ import type { Played } from "../../engine/played"
 import { dailyCapMs } from "../../engine/screentime"
 import type { Settings as AppSettings } from "../../engine/settings"
 import { reviewGame } from "../../parent/review"
-import { childLessons, nextOnScreen, schoolDay } from "../../parent/year"
+import { childLessons, nextOnScreen, schoolDay, taughtLessons } from "../../parent/year"
 import { Attempts, Log, Played as PlayedAtom, Settings } from "../atoms"
 import { sx } from "../sx"
 import { kid, KidCalm, KidTiles, KidTop, type KidTile, type TileColor } from "./Kid"
@@ -78,7 +78,11 @@ export function kidHomeChoice(
 		.sort((a, b) => b[1].last.localeCompare(a[1].last))
 		.map(([id]) => id)
 		.slice(0, 4)
-	const review = reviewGame(attempts, level, day, { lessons: plan }) !== null
+	const review =
+		reviewGame(attempts, level, day, {
+			lessons: plan,
+			taught: taughtLessons(settings, log),
+		}) !== null
 	return { level, next, review, again }
 }
 
