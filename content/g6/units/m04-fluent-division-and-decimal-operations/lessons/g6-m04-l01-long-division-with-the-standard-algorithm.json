@@ -21,8 +21,8 @@
     "A die for each player"
   ],
   "vocabulary": [
-    {"word": "dividend", "meaning": "The number being divided. In 8,136 ÷ 4, the dividend is 8,136."},
-    {"word": "divisor", "meaning": "The number you divide by. In 8,136 ÷ 4, the divisor is 4."},
+    {"word": "dividend", "meaning": "The number that gets shared or split up, such as the 8,136 in 8,136 ÷ 4."},
+    {"word": "divisor", "meaning": "The number after the ÷ sign, such as the 4 in 8,136 ÷ 4."},
     {"word": "quotient", "meaning": "The answer to a division."},
     {"word": "remainder", "meaning": "What is left over when the divisor does not go in evenly. It is always less than the divisor."},
     {"word": "standard algorithm", "meaning": "The usual written method, step by step, that works for every problem of its kind."}

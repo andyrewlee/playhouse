@@ -24,8 +24,8 @@
   "vocabulary": [
     {"word": "speed", "meaning": "How far something travels in one unit of time, such as 65 miles in each hour."},
     {"word": "constant speed", "meaning": "A speed that stays the same for the whole trip, so the same distance is covered every hour."},
-    {"word": "rate", "meaning": "How much one quantity changes for each 1 of another quantity. Miles per hour is a rate."},
-    {"word": "per", "meaning": "For each. 65 miles per hour means 65 miles for each hour."}
+    {"word": "rate", "meaning": "How much one quantity changes for each 1 of another quantity, such as dollars for each ticket."},
+    {"word": "per", "meaning": "One short word that means 'for each', used in speeds and prices."}
   ],
   "prerequisites": ["g6-m10-l03"],
   "checks": [

@@ -20,7 +20,7 @@
   ],
   "vocabulary": [
     {"word": "symmetric", "meaning": "A distribution whose left and right sides are about mirror images. Its mean and median are close together."},
-    {"word": "skewed", "meaning": "A distribution with a long tail on one side. Skewed right has its tail toward the greater values; skewed left toward the lesser values."},
+    {"word": "skewed", "meaning": "Having a long tail of values on one side, toward the greater values or toward the lesser ones."},
     {"word": "resistant measure", "meaning": "A measure that is not pulled much by outliers or a long tail, such as the median and the IQR."},
     {"word": "setting", "meaning": "The real situation the data comes from and the question someone wants answered with it."}
   ],

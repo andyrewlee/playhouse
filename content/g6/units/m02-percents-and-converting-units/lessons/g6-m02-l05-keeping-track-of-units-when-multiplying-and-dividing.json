@@ -22,9 +22,9 @@
   ],
   "vocabulary": [
     {"word": "rate", "meaning": "A ratio that compares two quantities with different units, such as 50 miles per hour or $1.20 per pound."},
-    {"word": "per", "meaning": "For each. 50 miles per hour means 50 miles for each hour."},
+    {"word": "per", "meaning": "One short word that means 'for each', used in speeds and prices."},
     {"word": "cancel", "meaning": "When a unit is on the top and the bottom, it divides out. Miles per hour × hours leaves just miles."},
-    {"word": "square unit", "meaning": "A unit of area: a square 1 unit on each side. 3 feet × 6 feet = 18 square feet."}
+    {"word": "square unit", "meaning": "What area is counted in, such as the space inside one tile that is 1 foot on each side."}
   ],
   "prerequisites": ["g6-m02-l04"],
   "checks": [

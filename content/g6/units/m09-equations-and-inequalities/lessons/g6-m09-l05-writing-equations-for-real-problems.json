@@ -20,8 +20,8 @@
   ],
   "vocabulary": [
     {"word": "define a variable", "meaning": "Say exactly what the letter stands for, with units, such as 'Let t be the price of a ticket in dollars.'"},
-    {"word": "equation", "meaning": "A math sentence that says two amounts are equal, such as t + 6.75 = 23.50."},
-    {"word": "reasonable", "meaning": "Makes sense in the story. A ticket that costs $1,000 for a museum is not a reasonable answer."},
+    {"word": "equation", "meaning": "A math sentence that says two amounts are the same, such as t + 6.75 = 23.50."},
+    {"word": "reasonable", "meaning": "Making sense in the story. A price of $1,000 for a museum ticket is not."},
     {"word": "model", "meaning": "A drawing or equation that shows how the amounts in a story fit together."}
   ],
   "prerequisites": ["g6-m09-l04", "g6-m09-l02"],

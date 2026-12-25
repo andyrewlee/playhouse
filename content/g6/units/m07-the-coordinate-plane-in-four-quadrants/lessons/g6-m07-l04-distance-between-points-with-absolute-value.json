@@ -31,15 +31,15 @@
     },
     {
       "word": "distance",
-      "meaning": "How far apart two points are. A distance is never negative."
+      "meaning": "How far apart two points are. It is never negative."
     },
     {
       "word": "horizontal",
-      "meaning": "Going straight across, left and right. Points on a horizontal line have the same y-coordinate."
+      "meaning": "Going straight across, left and right. All the points on such a line have the same y-coordinate."
     },
     {
       "word": "vertical",
-      "meaning": "Going straight up and down. Points on a vertical line have the same x-coordinate."
+      "meaning": "Going straight up and down. All the points on such a line have the same x-coordinate."
     }
   ],
   "prerequisites": [

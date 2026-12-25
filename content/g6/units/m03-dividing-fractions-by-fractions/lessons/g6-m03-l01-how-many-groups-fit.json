@@ -23,9 +23,9 @@
     "Paper and a pencil"
   ],
   "vocabulary": [
-    {"word": "dividend", "meaning": "The amount being divided. In 3 ÷ (3/4), the dividend is 3."},
-    {"word": "divisor", "meaning": "The number you divide by. In 'how many groups' division it is the size of one group. In 3 ÷ (3/4), the divisor is 3/4."},
-    {"word": "quotient", "meaning": "The answer to a division. In 3 ÷ (3/4) = 4, the quotient is 4: four groups of 3/4 fit in 3."},
+    {"word": "dividend", "meaning": "The amount that gets split into groups, such as the 3 in 3 ÷ (3/4)."},
+    {"word": "divisor", "meaning": "The number after the ÷ sign. When you ask how many groups fit, it is the size of one group."},
+    {"word": "quotient", "meaning": "The answer to a division, such as the 4 in 3 ÷ (3/4) = 4."},
     {"word": "tape diagram", "meaning": "A long rectangle drawn to stand for an amount and cut into equal parts, so you can see how many groups fit."}
   ],
   "prerequisites": ["g5-m07-l04", "g5-m07-l06"],

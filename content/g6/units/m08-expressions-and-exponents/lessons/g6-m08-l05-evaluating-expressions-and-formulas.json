@@ -20,8 +20,8 @@
     "Paper and a pencil"
   ],
   "vocabulary": [
-    {"word": "evaluate", "meaning": "To find the value of an expression. For an expression with variables, you first put in a number for each variable."},
-    {"word": "substitute", "meaning": "To put a number in place of a variable. Substituting 5 for x in 3x + 4 gives 3(5) + 4."},
+    {"word": "evaluate", "meaning": "To find the value of an expression, first putting in a number for each variable."},
+    {"word": "substitute", "meaning": "To put a number in place of a variable, such as 5 for x, which turns 3x + 4 into 3(5) + 4."},
     {"word": "formula", "meaning": "A rule written with variables that tells how to find an amount, such as V = s³ for the volume of a cube."},
     {"word": "surface area", "meaning": "The total area of all the faces of a solid. A cube has 6 square faces, so A = 6s²."}
   ],

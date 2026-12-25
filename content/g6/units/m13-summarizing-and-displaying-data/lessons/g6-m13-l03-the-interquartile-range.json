@@ -22,7 +22,7 @@
     {"word": "interquartile range (IQR)", "meaning": "Q3 minus Q1. It tells how spread out the middle half of the data is, and it is the width of the box in a box plot."},
     {"word": "measure of variation", "meaning": "One number that describes how much the values in a data set vary, such as the range or the IQR."},
     {"word": "outlier", "meaning": "A value far away from the rest of the data."},
-    {"word": "resistant", "meaning": "Not changed much by a few unusual values. The IQR and the median are resistant to outliers; the range and the mean are not."}
+    {"word": "resistant", "meaning": "Not changed much by a few unusual values, as the median is but the mean is not."}
   ],
   "prerequisites": ["g6-m13-l02", "g6-m12-l05"],
   "checks": [

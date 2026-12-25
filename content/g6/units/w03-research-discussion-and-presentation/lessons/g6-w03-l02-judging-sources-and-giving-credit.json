@@ -25,8 +25,8 @@
     {"word": "plagiarism", "meaning": "Using someone else's words, ideas or data as if they were your own, without giving credit."},
     {"word": "patchwriting", "meaning": "Swapping a few words in someone else's sentence but keeping their sentence; it is still plagiarism."},
     {"word": "paraphrase", "meaning": "Someone else's idea put into your own words and your own sentence, with credit."},
-    {"word": "quotation", "meaning": "Someone's exact words, inside quotation marks, with credit."},
-    {"word": "source list", "meaning": "A list at the end of a report that gives the author, title, publisher or website and date of each source."}
+    {"word": "quotation", "meaning": "Someone's exact words, with marks around them and with credit."},
+    {"word": "source list", "meaning": "A page at the end of a report that names every book, website and person you used, with the dates."}
   ],
   "prerequisites": ["g6-w03-l01", "g5-w03-l02"],
   "checks": [

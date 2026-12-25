@@ -21,11 +21,11 @@
     "Food boxes and cans with nutrition labels"
   ],
   "vocabulary": [
-    {"word": "quartiles", "meaning": "The three values that split ordered data into four parts with about the same number of values in each: the first quartile, the median and the third quartile."},
+    {"word": "quartiles", "meaning": "The three values that split ordered data into four parts with about the same number of values in each."},
     {"word": "first quartile (Q1)", "meaning": "The median of the lower half of the data. About a quarter of the values are below it."},
     {"word": "third quartile (Q3)", "meaning": "The median of the upper half of the data. About a quarter of the values are above it."},
     {"word": "five-number summary", "meaning": "The least value, Q1, the median, Q3 and the greatest value."},
-    {"word": "box plot", "meaning": "A display of the five-number summary on a number line: a box from Q1 to Q3 with a line at the median, and whiskers out to the least and greatest values."}
+    {"word": "box plot", "meaning": "A display with a rectangle around the middle half of the data and whiskers to the least and greatest values."}
   ],
   "prerequisites": ["g6-m13-l01", "g6-m12-l04"],
   "checks": [

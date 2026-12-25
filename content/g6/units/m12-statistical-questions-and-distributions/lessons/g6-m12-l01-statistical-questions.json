@@ -20,7 +20,7 @@
   "vocabulary": [
     {"word": "statistical question", "meaning": "A question you answer by collecting data that you expect to vary, such as \"How tall are the players on my team?\""},
     {"word": "data", "meaning": "Facts or numbers collected to answer a question, such as a list of heights."},
-    {"word": "variability", "meaning": "How much the values in a set of data differ from each other. A statistical question expects variability."},
+    {"word": "variability", "meaning": "How much the values in a set of data differ from each other."},
     {"word": "survey", "meaning": "A way to collect data by asking many people the same question and writing down each answer."}
   ],
   "prerequisites": ["g5-m08-l04"],

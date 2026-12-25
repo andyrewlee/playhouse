@@ -23,10 +23,10 @@
     "Paper and a pencil"
   ],
   "vocabulary": [
-    {"word": "equation", "meaning": "A number sentence with an equals sign that matches a story, such as (2/3) ÷ (3/4) = 8/9."},
-    {"word": "context", "meaning": "The story around a problem. An answer has to make sense in its context, with the right unit."},
-    {"word": "area", "meaning": "The amount of flat space inside a shape, measured in square units. A rectangle's area is its length times its width."},
-    {"word": "reasonable", "meaning": "Sensible for the story. 8 bags of trail mix is reasonable; 8/9 of a bag is not a full bag."}
+    {"word": "equation", "meaning": "A number sentence with = that matches a story, such as (2/3) ÷ (3/4) = 8/9."},
+    {"word": "context", "meaning": "The story around a problem. It tells you whether an answer makes sense and which unit it needs."},
+    {"word": "area", "meaning": "The amount of flat space inside a shape. For a rectangle, it is the length times the width."},
+    {"word": "reasonable", "meaning": "Making sense for the story, as 8 full bags of trail mix does."}
   ],
   "prerequisites": ["g6-m03-l04", "g6-m03-l03"],
   "checks": [

@@ -29,7 +29,7 @@
     {"word": "vertical number line", "meaning": "A number line that goes up and down, like a thermometer. Greater numbers are higher and negative numbers are below 0."},
     {"word": "scale", "meaning": "How much each space on a number line or axis stands for, such as 1, 2, 5 or 0.1."},
     {"word": "coordinate plane", "meaning": "A flat grid made by a horizontal number line (the x-axis) and a vertical one (the y-axis) that cross at 0, called the origin."},
-    {"word": "ordered pair", "meaning": "Two numbers in brackets, such as (−3, 2). The first says how far left or right of the origin, and the second says how far down or up."}
+    {"word": "ordered pair", "meaning": "Two numbers in brackets, such as (−3, 2): how far left or right, then how far down or up."}
   ],
   "prerequisites": ["g6-m06-l02", "g5-m10-l01"],
   "checks": [

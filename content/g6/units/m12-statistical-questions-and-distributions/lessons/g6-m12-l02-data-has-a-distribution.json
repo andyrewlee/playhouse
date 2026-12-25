@@ -20,10 +20,10 @@
   ],
   "vocabulary": [
     {"word": "distribution", "meaning": "How the values in a set of data are spread out: which values happened and how often."},
-    {"word": "dot plot", "meaning": "A number line with a dot above it for every value in the data. Dots stack up when a value happens more than once."},
+    {"word": "dot plot", "meaning": "A number line with a round mark above it for every value in the data. The marks stack up."},
     {"word": "center", "meaning": "A value near the middle of the data that tells what is typical."},
     {"word": "spread", "meaning": "How far apart the values are, from the least to the greatest, and where most of them fall."},
-    {"word": "shape", "meaning": "What the whole dot plot looks like: where the dots pile up, where they thin out, and any values far from the rest."}
+    {"word": "shape", "meaning": "What the whole display of data looks like: where it piles up, where it thins out and any far-off values."}
   ],
   "prerequisites": ["g6-m12-l01", "g5-m08-l04"],
   "checks": [

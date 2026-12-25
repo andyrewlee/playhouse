@@ -24,7 +24,7 @@
     {"word": "percent", "meaning": "A rate per 100. The sign % means \"out of every 100\", so 45% means 45 for every 100."},
     {"word": "rate per 100", "meaning": "How many of something there are for every 100 of the whole."},
     {"word": "benchmark percent", "meaning": "An easy percent to picture and use to estimate, such as 10%, 25%, 50% or 100%."},
-    {"word": "equivalent", "meaning": "Equal in value, even if written differently. 3/5, 0.6 and 60% are equivalent."}
+    {"word": "equivalent", "meaning": "Having the same value, even if written differently, like 3/5, 0.6 and 60%."}
   ],
   "prerequisites": ["g5-m06-l02", "g5-m02-l04"],
   "checks": [

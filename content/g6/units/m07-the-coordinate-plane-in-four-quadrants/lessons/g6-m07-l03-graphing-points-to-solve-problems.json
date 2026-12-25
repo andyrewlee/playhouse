@@ -25,7 +25,7 @@
     {"word": "coordinates", "meaning": "The two numbers in an ordered pair. Together they name one exact point."},
     {"word": "model", "meaning": "A drawing or math picture that stands for something real, like a graph that stands for a town."},
     {"word": "scale", "meaning": "How much one unit on the graph stands for in real life, such as 1 block or 10 meters."},
-    {"word": "vertex", "meaning": "A corner of a shape. More than one vertex are called vertices."}
+    {"word": "vertex", "meaning": "A corner of a shape, where two sides meet."}
   ],
   "prerequisites": ["g6-m07-l01"],
   "checks": [

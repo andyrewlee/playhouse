@@ -20,7 +20,7 @@
   ],
   "vocabulary": [
     {"word": "measure of center", "meaning": "One number that sums up all the values in a data set by telling what is typical, such as the mean or the median."},
-    {"word": "mean", "meaning": "The fair share: add all the values and divide by how many values there are. It is the value each one would have if the total were shared out equally."},
+    {"word": "mean", "meaning": "The fair share: add all the values, then divide by how many values there are."},
     {"word": "median", "meaning": "The middle value when the values are put in order. With two middle values, it is halfway between them."},
     {"word": "outlier", "meaning": "A value far away from the rest of the data."}
   ],

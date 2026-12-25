@@ -22,12 +22,12 @@
     "A folder for the unit's writing"
   ],
   "vocabulary": [
-    {"word": "engage", "meaning": "To catch the reader's interest so they want to keep reading, often with a question, a problem or a surprising moment."},
-    {"word": "orient", "meaning": "To give the reader what they need to know to follow the story: who is there, where and when it happens, and what is going on."},
+    {"word": "engage", "meaning": "To catch the reader's interest so they keep reading, often with a question or a surprising moment."},
+    {"word": "orient", "meaning": "To tell the reader early on who is in the story, where and when it happens, and what is going on."},
     {"word": "context", "meaning": "The situation around the events of a story: the place, the time, the people and what has led up to now."},
-    {"word": "narrator", "meaning": "The voice telling the story. A first-person narrator is a character who says I. A third-person narrator stays outside the story and uses names and he, she or they."},
+    {"word": "narrator", "meaning": "The voice telling the story. It can be a character who says I, or a voice outside the story."},
     {"word": "point of view", "meaning": "Whose eyes the reader sees the story through, which decides what the reader can and can't know."},
-    {"word": "plant", "meaning": "A small detail put in early that turns out to matter later, so a later event feels logical instead of convenient."}
+    {"word": "plant", "meaning": "A small detail put in early that turns out to matter later, so a later event makes sense."}
   ],
   "prerequisites": ["g5-w02-l01", "g5-w02-l04"],
   "checks": [

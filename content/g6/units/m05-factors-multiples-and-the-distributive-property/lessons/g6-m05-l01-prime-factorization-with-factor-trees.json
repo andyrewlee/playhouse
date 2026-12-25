@@ -21,11 +21,11 @@
     "Paper and a pencil"
   ],
   "vocabulary": [
-    {"word": "factor", "meaning": "A whole number that divides another whole number with nothing left over. 6 is a factor of 30 because 30 ÷ 6 = 5."},
+    {"word": "factor", "meaning": "A whole number that divides another with nothing left over, as 6 does with 30."},
     {"word": "prime number", "meaning": "A whole number greater than 1 whose only factors are 1 and itself, such as 2, 3, 5, 7, 11 and 13."},
     {"word": "composite number", "meaning": "A whole number greater than 1 with more than two factors, such as 4, 9 and 91. It can be split into smaller factors."},
     {"word": "prime factorization", "meaning": "A number written as a product of prime numbers only. The prime factorization of 60 is 2 × 2 × 3 × 5."},
-    {"word": "factor tree", "meaning": "A drawing that splits a number into two factors, then splits each composite factor again, until every branch ends in a prime."}
+    {"word": "factor tree", "meaning": "A drawing that splits a number into two factors, again and again, until every branch ends in a prime."}
   ],
   "prerequisites": ["g4-m02-l04", "g4-m02-l02"],
   "checks": [

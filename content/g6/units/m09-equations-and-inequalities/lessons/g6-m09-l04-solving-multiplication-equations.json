@@ -25,7 +25,7 @@
   "vocabulary": [
     {"word": "coefficient", "meaning": "The number multiplied by the variable, such as 4 in 4n or 3/4 in (3/4)x."},
     {"word": "inverse operations", "meaning": "Operations that undo each other. Dividing by 4 undoes multiplying by 4."},
-    {"word": "reciprocal", "meaning": "The number you multiply by to get 1. The reciprocal of 3/4 is 4/3."},
+    {"word": "reciprocal", "meaning": "The number you multiply by to get 1, such as 4/3 for 3/4."},
     {"word": "quotient", "meaning": "The answer to a division, such as 7.5 in 30 ÷ 4 = 7.5."}
   ],
   "prerequisites": ["g6-m09-l03"],

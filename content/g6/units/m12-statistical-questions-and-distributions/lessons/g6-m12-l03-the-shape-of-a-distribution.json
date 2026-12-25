@@ -20,7 +20,7 @@
   "vocabulary": [
     {"word": "peak", "meaning": "The tallest stack of dots, where the data piles up most."},
     {"word": "symmetric", "meaning": "A distribution whose left and right halves look about the same, like a mirror image."},
-    {"word": "skewed", "meaning": "A distribution with a long tail stretching out on one side. It is skewed right when the tail goes toward the bigger numbers and skewed left when the tail goes toward the smaller numbers."},
+    {"word": "skewed", "meaning": "Having a long tail of values that stretches out on one side."},
     {"word": "cluster", "meaning": "A group of values bunched close together."},
     {"word": "gap", "meaning": "A stretch of the number line with no data in it."},
     {"word": "outlier", "meaning": "A value far away from the rest of the data."}

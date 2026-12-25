@@ -25,7 +25,7 @@
     {"word": "coordinate plane", "meaning": "A grid with a horizontal x-axis and a vertical y-axis, used to place points by their coordinates."},
     {"word": "ordered pair", "meaning": "Two numbers in parentheses, (x, y), that tell where a point is: x across first, then y up."},
     {"word": "origin", "meaning": "The point (0, 0), where the x-axis and the y-axis cross."},
-    {"word": "steeper", "meaning": "Rising faster. A steeper ratio line has more y for each 1 of x."}
+    {"word": "steeper", "meaning": "Rising faster, like a line that has more y for each 1 of x."}
   ],
   "prerequisites": ["g6-m01-l03", "g5-m10-l04"],
   "checks": [

@@ -18,9 +18,9 @@
   "vocabulary": [
     {"word": "variable", "meaning": "A letter that stands for a number. The number can be unknown, or it can change."},
     {"word": "expression", "meaning": "Numbers, variables and operation signs that name an amount, such as 12t + 5. It has no equals sign."},
-    {"word": "product", "meaning": "The result of multiplying. 'The product of 4 and m' is written 4m."},
-    {"word": "quotient", "meaning": "The result of dividing. 'The quotient of n and 3' is written n ÷ 3 or n/3."},
-    {"word": "difference", "meaning": "The result of subtracting. 'The difference of 10 and k' is 10 − k."}
+    {"word": "product", "meaning": "The result of multiplying, such as 4m for 4 and m."},
+    {"word": "quotient", "meaning": "The result of dividing, such as n/3 for n and 3."},
+    {"word": "difference", "meaning": "The result of subtracting, such as 10 − k for 10 and k."}
   ],
   "prerequisites": ["g6-m08-l02", "g5-m01-l03"],
   "checks": [

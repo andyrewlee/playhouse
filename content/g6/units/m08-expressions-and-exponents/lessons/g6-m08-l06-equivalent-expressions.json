@@ -23,7 +23,7 @@
     {"word": "equivalent expressions", "meaning": "Expressions that have the same value for every number you put in for the variable, such as y + y + y and 3y."},
     {"word": "distributive property", "meaning": "Multiplying a sum is the same as multiplying each term and adding: 3(2 + x) = 3 × 2 + 3 × x = 6 + 3x."},
     {"word": "like terms", "meaning": "Terms with the same variable part, such as 5a and 3a. They can be added into one term, 8a."},
-    {"word": "factor out", "meaning": "To use the distributive property backward, pulling a common factor out of each term: 24x + 18y = 6(4x + 3y)."},
+    {"word": "factor out", "meaning": "To pull what every term shares to the front of parentheses: 24x + 18y = 6(4x + 3y)."},
     {"word": "counterexample", "meaning": "One example that shows a statement is false. One value that gives two expressions different results shows they are not equivalent."}
   ],
   "prerequisites": ["g6-m08-l05", "g6-m08-l04"],

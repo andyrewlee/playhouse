@@ -22,8 +22,8 @@
   ],
   "vocabulary": [
     {"word": "inequality", "meaning": "A statement that two numbers are not equal, using < (is less than) or > (is greater than), such as −3 > −7."},
-    {"word": "greater than", "meaning": "Farther right on a horizontal number line, or higher on a vertical one. −2 is greater than −5."},
-    {"word": "less than", "meaning": "Farther left on a horizontal number line, or lower on a vertical one. −8 is less than −1."},
+    {"word": "greater than", "meaning": "Farther right on a horizontal number line, or higher on a vertical one, as −2 is compared with −5."},
+    {"word": "less than", "meaning": "Farther left on a horizontal number line, or lower on a vertical one, as −8 is compared with −1."},
     {"word": "order", "meaning": "To list numbers from least to greatest or from greatest to least, the way they sit on the number line."}
   ],
   "prerequisites": ["g6-m06-l03"],

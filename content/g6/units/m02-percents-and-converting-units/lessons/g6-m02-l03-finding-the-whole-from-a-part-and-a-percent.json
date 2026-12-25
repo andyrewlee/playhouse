@@ -22,8 +22,8 @@
   ],
   "vocabulary": [
     {"word": "whole", "meaning": "The full amount, which is 100%."},
-    {"word": "part", "meaning": "A piece of the whole. When the whole is 40, 30% of it is the part 12."},
-    {"word": "ratio table", "meaning": "A table of equivalent ratios. Each row keeps the same rate, such as 30 to 12, 10 to 4, and 100 to 40."},
+    {"word": "part", "meaning": "A piece of the whole, such as the 12 you get when you take 30% of 40."},
+    {"word": "ratio table", "meaning": "Rows of number pairs that all keep the same rate, such as 30 to 12, 10 to 4, and 100 to 40."},
     {"word": "work forward to check", "meaning": "Use your answer to find the part again and see if it matches. If the whole is 40, check that 30% of 40 is 12."}
   ],
   "prerequisites": ["g6-m02-l02"],

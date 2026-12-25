@@ -22,9 +22,9 @@
   "vocabulary": [
     {"word": "coordinate plane", "meaning": "A flat surface made by two number lines that cross at 0, used to name the exact spot of any point."},
     {"word": "origin", "meaning": "The point (0, 0), where the x-axis and the y-axis cross."},
-    {"word": "ordered pair", "meaning": "Two numbers in parentheses, (x, y), that name a point. The first number says how far left or right; the second says how far up or down."},
-    {"word": "quadrant", "meaning": "One of the four regions the axes cut the plane into. They are numbered I, II, III and IV, going counterclockwise from the top right."},
-    {"word": "sign", "meaning": "Whether a number is positive (+) or negative (−). Zero has no sign."}
+    {"word": "ordered pair", "meaning": "Two numbers in parentheses, (x, y): how far left or right, then how far up or down."},
+    {"word": "quadrant", "meaning": "One of the four regions the axes cut the plane into. They are numbered I, II, III and IV."},
+    {"word": "sign", "meaning": "Whether a number is positive (+) or negative (−). Zero is neither."}
   ],
   "prerequisites": ["g5-m10-l01"],
   "checks": [

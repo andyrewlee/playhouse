@@ -25,7 +25,7 @@
     {"word": "prefix", "meaning": "A word part added to the beginning of a word, such as un-, mis- or dis-."},
     {"word": "stressed syllable", "meaning": "The part of a word said with the most force, as in be-GIN or O-pen."},
     {"word": "homophones", "meaning": "Words that sound the same but have different meanings and spellings, such as their, there and they're."},
-    {"word": "vowel suffix", "meaning": "A suffix that starts with a vowel, such as -ing, -ed, -able or -er."}
+    {"word": "vowel suffix", "meaning": "A word ending that starts with a, e, i, o or u, such as -ing, -ed, -able or -er."}
   ],
   "prerequisites": ["g6-l01-l05"],
   "checks": [

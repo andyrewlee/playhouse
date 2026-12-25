@@ -20,7 +20,7 @@
     {"word": "factor a sum", "meaning": "Rewrite a sum as a product, such as 36 + 8 = 4 × (9 + 2)."},
     {"word": "greatest common factor (GCF)", "meaning": "The biggest number that is a factor of both numbers. It is the best number to pull out when you factor a sum."},
     {"word": "distributive property", "meaning": "a × (b + c) = a × b + a × c. Factoring a sum uses it backward."},
-    {"word": "equivalent", "meaning": "Worth the same amount. 36 + 8 and 4 × (9 + 2) are equivalent because both equal 44."}
+    {"word": "equivalent", "meaning": "Worth the same amount, like 36 + 8 and 4 × (9 + 2), which are both 44."}
   ],
   "prerequisites": ["g6-m05-l04", "g6-m05-l02"],
   "checks": [

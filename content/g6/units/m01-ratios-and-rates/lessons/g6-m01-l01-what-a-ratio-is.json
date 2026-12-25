@@ -19,11 +19,11 @@
     "Paper and a pencil"
   ],
   "vocabulary": [
-    {"word": "ratio", "meaning": "A way to compare two amounts. 6 apples and 4 bananas give the ratio 6:4, read '6 to 4'."},
+    {"word": "ratio", "meaning": "A way to compare two amounts, such as 6 apples to 4 bananas, written 6:4."},
     {"word": "quantity", "meaning": "An amount of something that can be counted or measured, such as 6 apples or 3 cups."},
     {"word": "part-to-part ratio", "meaning": "A ratio that compares one part of a group to another part, such as apples to bananas."},
     {"word": "part-to-whole ratio", "meaning": "A ratio that compares one part of a group to the whole group, such as apples to all the fruit."},
-    {"word": "for every", "meaning": "Ratio words that say how the amounts go together: for every 2 wings there is 1 beak."}
+    {"word": "for every", "meaning": "Words that match up two amounts, such as 1 beak with each 2 wings."}
   ],
   "prerequisites": ["g5-m01-l05", "g5-m06-l01"],
   "checks": [

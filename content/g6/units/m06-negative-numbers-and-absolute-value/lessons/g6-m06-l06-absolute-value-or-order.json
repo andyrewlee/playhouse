@@ -22,8 +22,8 @@
   "vocabulary": [
     {"word": "order statement", "meaning": "A statement about where numbers sit on the number line, using greater than or less than. −50 < −30 is an order statement."},
     {"word": "absolute value statement", "meaning": "A statement about how big amounts are, no matter their direction. |−50| > |−30| says −50 is farther from 0."},
-    {"word": "balance", "meaning": "How much money is in an account. A negative balance means money is owed."},
-    {"word": "elevation", "meaning": "How high or low a place is compared with sea level. Lower elevation means a smaller (more negative) number."}
+    {"word": "balance", "meaning": "How much money is in an account. When it is below 0, money is owed."},
+    {"word": "elevation", "meaning": "How high or low a place is compared with the surface of the sea."}
   ],
   "prerequisites": ["g6-m06-l04", "g6-m06-l05"],
   "checks": [

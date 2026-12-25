@@ -17,10 +17,10 @@
     "Paper and a pencil"
   ],
   "vocabulary": [
-    {"word": "term", "meaning": "One of the parts of an expression joined by plus or minus signs that are not inside parentheses. 3x + 5y + 2 has three terms: 3x, 5y and 2."},
-    {"word": "coefficient", "meaning": "The number multiplied by a variable in a term. In 5y the coefficient is 5. In y alone the coefficient is 1."},
+    {"word": "term", "meaning": "One of the parts of an expression joined by plus or minus signs, such as 3x, 5y or 2 in 3x + 5y + 2."},
+    {"word": "coefficient", "meaning": "The number multiplied by a variable, such as the 5 in 5y. When y stands alone, it is 1."},
     {"word": "constant", "meaning": "A term that is just a number, with no variable, such as the 2 in 3x + 5y + 2. Its value doesn't change."},
-    {"word": "factor", "meaning": "One of the things multiplied together. In 2(8 + 7) the factors are 2 and (8 + 7)."},
+    {"word": "factor", "meaning": "One of the things multiplied together, such as 2 or (8 + 7) in 2(8 + 7)."},
     {"word": "sum", "meaning": "The result of adding, or an expression that adds terms, such as 8 + 7."},
     {"word": "product", "meaning": "The result of multiplying, or an expression that multiplies factors, such as 2(8 + 7) or 7ab."},
     {"word": "quotient", "meaning": "The result of dividing, or an expression that divides, such as (n + 6)/3."}

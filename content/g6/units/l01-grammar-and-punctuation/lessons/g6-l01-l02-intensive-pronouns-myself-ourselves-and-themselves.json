@@ -21,7 +21,7 @@
   "vocabulary": [
     {"word": "intensive pronoun", "meaning": "A -self or -selves word that adds emphasis to a noun or pronoun already in the sentence. You can take it out and the sentence still works: The chef herself served us."},
     {"word": "reflexive pronoun", "meaning": "The same -self or -selves word used when the action turns back on the subject. The sentence needs it: Kai taught himself to juggle."},
-    {"word": "antecedent", "meaning": "The noun or pronoun that a -self word points back to. In We ourselves were surprised, the antecedent of ourselves is we."},
+    {"word": "antecedent", "meaning": "The noun or pronoun that a -self word points back to, such as we in We ourselves were surprised."},
     {"word": "emphasis", "meaning": "Extra attention or importance given to a word or idea."}
   ],
   "prerequisites": ["g6-l01-l01"],

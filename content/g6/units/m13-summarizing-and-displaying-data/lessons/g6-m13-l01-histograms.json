@@ -23,8 +23,8 @@
     "20 books from around the house"
   ],
   "vocabulary": [
-    {"word": "histogram", "meaning": "A graph on a number line where each bar stands for an interval of values, and the bar's height shows how many values fall in that interval. The bars touch."},
-    {"word": "interval", "meaning": "A stretch of numbers on the number line, such as 20 to 29. In a histogram every interval has the same width."},
+    {"word": "histogram", "meaning": "A graph with bars that touch. Each bar's height shows how many values fall in one interval."},
+    {"word": "interval", "meaning": "A stretch of numbers on the number line, such as 20 to 29."},
     {"word": "frequency", "meaning": "How many times something happens, or how many values fall in an interval."},
     {"word": "frequency table", "meaning": "A table that lists each interval and how many values fall in it."},
     {"word": "observation", "meaning": "One value in a data set: one measurement, count or answer."}

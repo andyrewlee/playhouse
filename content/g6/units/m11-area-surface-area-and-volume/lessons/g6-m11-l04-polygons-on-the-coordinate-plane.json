@@ -24,7 +24,7 @@
     {"word": "coordinate plane", "meaning": "A flat grid made by two number lines, the x-axis and the y-axis, that cross at zero."},
     {"word": "ordered pair", "meaning": "Two numbers in parentheses, such as (−3, 2), that give a point's place: first across, then up or down."},
     {"word": "quadrant", "meaning": "One of the four parts the axes split the plane into."},
-    {"word": "vertex", "meaning": "A corner of a polygon, where two sides meet. More than one are called vertices."},
+    {"word": "vertex", "meaning": "A corner of a polygon, where two sides meet."},
     {"word": "perimeter", "meaning": "The distance all the way around a shape: the sum of its side lengths."}
   ],
   "prerequisites": ["g6-m11-l03", "g5-m10-l01"],

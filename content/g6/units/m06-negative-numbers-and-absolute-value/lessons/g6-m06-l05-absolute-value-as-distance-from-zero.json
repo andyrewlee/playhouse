@@ -19,10 +19,10 @@
     "Paper and a pencil"
   ],
   "vocabulary": [
-    {"word": "absolute value", "meaning": "How far a number is from 0 on the number line, no matter which side. The absolute value of −6 is 6."},
+    {"word": "absolute value", "meaning": "How far a number is from 0 on the number line, no matter which side. For −6 it is 6."},
     {"word": "absolute value bars", "meaning": "The two straight lines around a number, as in |−6|. Read it 'the absolute value of negative 6'."},
-    {"word": "magnitude", "meaning": "The size of an amount without its direction. A debt of 30 dollars and a credit of 30 dollars have the same magnitude."},
-    {"word": "debt", "meaning": "Money that is owed. A bank balance of −30 dollars means a debt of 30 dollars."}
+    {"word": "magnitude", "meaning": "The size of an amount without its direction. It is the same for a debt and a credit of 30 dollars."},
+    {"word": "debt", "meaning": "Money that is owed, such as 30 dollars when a bank balance is −30 dollars."}
   ],
   "prerequisites": ["g6-m06-l02", "g6-m06-l04"],
   "checks": [

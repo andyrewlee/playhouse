@@ -23,9 +23,9 @@
     {"word": "pronoun", "meaning": "A word that stands in for a noun, such as she, them or ours."},
     {"word": "case", "meaning": "The form a pronoun takes to show its job in the sentence: subjective, objective or possessive."},
     {"word": "subjective case", "meaning": "The form a pronoun takes when it is the subject, the one doing the action: I, you, he, she, it, we, they, who."},
-    {"word": "objective case", "meaning": "The form a pronoun takes when it receives the action or comes after a preposition such as to, for, with or between: me, you, him, her, it, us, them, whom."},
+    {"word": "objective case", "meaning": "The form a pronoun takes after a verb or a preposition: me, you, him, her, it, us, them, whom."},
     {"word": "possessive case", "meaning": "The form a pronoun takes to show who owns something: my, mine, your, yours, his, her, hers, its, our, ours, their, theirs, whose."},
-    {"word": "antecedent", "meaning": "The noun a pronoun stands for. In Mara lost her keys, Mara is the antecedent of her."}
+    {"word": "antecedent", "meaning": "The noun a pronoun stands for. In Mara lost her keys, it is Mara, because her points back to Mara."}
   ],
   "prerequisites": ["g5-l01-l01"],
   "checks": [

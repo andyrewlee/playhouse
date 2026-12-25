@@ -21,11 +21,11 @@
     "Paper and a pencil"
   ],
   "vocabulary": [
-    {"word": "exponent", "meaning": "The small raised number in a power. It counts how many times the base is used as a factor. In 3⁴, the exponent is 4."},
-    {"word": "base", "meaning": "The number that is multiplied over and over in a power. In 3⁴, the base is 3."},
+    {"word": "exponent", "meaning": "The small raised number in a power, such as the 4 in 3⁴. It tells how many 3s to multiply."},
+    {"word": "base", "meaning": "The number that is multiplied over and over in a power, such as the 3 in 3⁴."},
     {"word": "power", "meaning": "A number written with a base and an exponent, such as 3⁴, or the value it stands for, 81."},
-    {"word": "squared", "meaning": "Raised to the exponent 2. 5 squared is 5² = 5 × 5 = 25, the area of a 5 by 5 square."},
-    {"word": "cubed", "meaning": "Raised to the exponent 3. 4 cubed is 4³ = 4 × 4 × 4 = 64, the volume of a 4 by 4 by 4 cube."}
+    {"word": "squared", "meaning": "Raised to the exponent 2, as in 5² = 5 × 5 = 25."},
+    {"word": "cubed", "meaning": "Raised to the exponent 3, as in 4³ = 4 × 4 × 4 = 64."}
   ],
   "prerequisites": ["g5-m02-l02"],
   "checks": [

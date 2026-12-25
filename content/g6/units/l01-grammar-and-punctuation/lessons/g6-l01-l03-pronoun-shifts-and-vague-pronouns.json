@@ -25,9 +25,9 @@
     "A timer"
   ],
   "vocabulary": [
-    {"word": "person", "meaning": "Who a pronoun refers to: first person is the speaker (I, we), second person is the listener (you), and third person is someone or something else (he, she, it, they, one)."},
+    {"word": "person", "meaning": "What tells whether a pronoun means the speaker (I), the listener (you) or somebody else (she, they)."},
     {"word": "number", "meaning": "Whether a word means one (singular) or more than one (plural)."},
-    {"word": "pronoun shift", "meaning": "A switch in person or number partway through a sentence or paragraph that doesn't match the antecedent, such as starting with we and switching to you."},
+    {"word": "pronoun shift", "meaning": "A mistaken switch partway through a paragraph, such as starting with we and changing to you."},
     {"word": "antecedent", "meaning": "The noun a pronoun stands for."},
     {"word": "vague pronoun", "meaning": "A pronoun whose antecedent is unclear: it could point to two different nouns, or to none at all."}
   ],

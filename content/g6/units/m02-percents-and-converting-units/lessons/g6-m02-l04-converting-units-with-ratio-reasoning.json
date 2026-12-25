@@ -24,7 +24,7 @@
     {"word": "conversion ratio", "meaning": "A ratio that tells how two units compare, such as 12 inches to 1 foot or 1,000 milliliters to 1 liter."},
     {"word": "unit rate", "meaning": "How many of one unit go with exactly 1 of the other unit, such as 12 inches per foot."},
     {"word": "customary units", "meaning": "Units used every day in the United States, such as inches, feet, miles, cups and pounds."},
-    {"word": "metric units", "meaning": "Units based on powers of 10, such as centimeters, meters, grams and liters, used in science and in most countries."}
+    {"word": "metric units", "meaning": "Units based on powers of 10, such as centimeters, grams and liters, used in most countries."}
   ],
   "prerequisites": ["g6-m02-l01", "g5-m08-l02"],
   "checks": [
