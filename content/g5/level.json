@@ -218,8 +218,8 @@
     },
     {
       "id": "g5-ready-23",
-      "prompt": "'Three pizzas are shared equally by 4 friends. How much pizza does each friend get? Write it as a division.' Then: 'A 17-foot rope is cut into 5 equal pieces. How long is each piece? Between which two whole numbers of feet is that?'",
-      "lookFor": "3/4 of a pizza each, and 3 ÷ 4 = 3/4. 17 ÷ 5 = 17/5 = 3 2/5 feet, which is between 3 and 4 feet.",
+      "prompt": "'Five pizzas are shared equally by 8 friends. How much pizza does each friend get? Write it as a division.' Then: 'A 17-foot rope is cut into 5 equal pieces. How long is each piece? Between which two whole numbers of feet is that?'",
+      "lookFor": "5/8 of a pizza each, and 5 ÷ 8 = 5/8. 17 ÷ 5 = 17/5 = 3 2/5 feet (3.4 counts too), which is between 3 and 4 feet.",
       "ifNotYet": "Go back to unit M06, lesson 1 (Fractions as division). Share 3 paper circles among 4 plates by cutting each one into fourths, and say 'each plate gets 3 fourths, so 3 ÷ 4 is 3/4'.",
       "standards": [
         "5.NF.B.3"
@@ -300,7 +300,7 @@
     {
       "id": "g5-ready-32",
       "prompt": "'Change these: 5 centimeters to meters, 3.2 kilograms to grams, 2 1/2 feet to inches, 7 quarts to gallons.'",
-      "lookFor": "0.05 meter, 3,200 grams, 30 inches and 1 3/4 gallons (7 ÷ 4).",
+      "lookFor": "0.05 meter, 3,200 grams, 30 inches and 1 3/4 gallons (7 ÷ 4). 1.75 gallons, or 1 gallon 3 quarts, counts too.",
       "ifNotYet": "Go back to unit M08, lessons 1 and 2 (Metric conversions with powers of ten; Customary conversions with fractions and leftovers). Keep a conversion chart on the fridge and change real kitchen and garage measurements together.",
       "standards": [
         "5.MD.A.1"
@@ -417,7 +417,7 @@
     {
       "id": "g5-ready-45",
       "prompt": "'All rectangles have four right angles. Is a square a rectangle? So does a square have four right angles?' Then: 'All parallelograms have opposite sides that are equal in length. Does a rhombus? How do you know?' Then: 'True or false: every rectangle is a square.'",
-      "lookFor": "Yes, a square is a rectangle, so it has four right angles. Yes: a rhombus is a parallelogram, so it has everything every parallelogram has. False: a rectangle doesn't have to have four equal sides.",
+      "lookFor": "Yes, a square is a rectangle, so it has four right angles. Yes: a rhombus is a parallelogram, so it has everything every parallelogram has (or: all 4 of its sides are equal, so the opposite ones are too). False: a rectangle doesn't have to have four equal sides.",
       "ifNotYet": "Go back to unit M10, lesson 5 (Shape families: properties pass down). Use family words: 'A square belongs to the rectangle family, so it gets everything rectangles have.'",
       "standards": [
         "5.G.B.3"
@@ -445,7 +445,7 @@
     {
       "id": "g5-ready-48",
       "prompt": "'Write an expression for this: take 2/3 of the sum of 9 and 6. Then work it out. Is the answer more or less than 9 + 6? How can you tell before working it out?'",
-      "lookFor": "2/3 × (9 + 6) = 2/3 × 15 = 10. Less than 15, because 2/3 is less than 1.",
+      "lookFor": "2/3 × (9 + 6) = 2/3 × 15 = 10. (9 + 6) × 2/3 counts too. Less than 15, because 2/3 is less than 1.",
       "ifNotYet": "Go back to unit M01, lesson 3 (Writing expressions from words) and unit M06, lesson 2 (A fraction of a whole number). Write the expression first, then draw the 15 in 3 equal groups.",
       "standards": [
         "5.OA.A.2",
@@ -504,8 +504,8 @@
     },
     {
       "id": "g5-ready-54",
-      "prompt": "Give your child grid paper. 'Plot (1, 1), (5, 1), (5, 4) and (1, 4), and join them in order. What is the most exact name for this shape? Name every family it belongs to. Is it a square?'",
-      "lookFor": "A rectangle. It is a quadrilateral, a trapezoid, a parallelogram and a rectangle. It is not a square, because its sides are 4 units and 3 units long.",
+      "prompt": "Give your child grid paper. 'Plot (2, 1), (8, 1), (8, 4) and (2, 4), and join them in order. What is the most exact name for this shape? Name every family it belongs to. Is it a square?'",
+      "lookFor": "A rectangle. It is a quadrilateral, a trapezoid, a parallelogram and a rectangle. It is not a square, because its sides are 6 units and 3 units long.",
       "ifNotYet": "Go back to unit M10, lesson 2 (Points on the axes and the missing corner) and lesson 6 (Building a shape hierarchy). Plot shapes on grid paper, count the side lengths along the grid, and place each one on the family tree.",
       "standards": [
         "5.G.A.1",
@@ -578,7 +578,7 @@
     {
       "id": "g5-ready-62",
       "prompt": "'What is a theme of The Heron Rock Logbook? Show me how Jun's challenge, and the way Jun responds to it, shows that theme.' Then: 'Summarize the whole story in 4 or 5 sentences.'",
-      "lookFor": "A theme such as 'Don't judge people by first impressions' or 'Look at all the evidence before you blame someone', shown by Jun's quick guess about Mr. Pell, finding out that Mr. Pell helped, and Jun's last line, 'A scowl isn't a clue.' A summary of the main events in order, in their own words, with no opinions: the logbook disappears the day before the museum opens; Jun suspects grumpy Mr. Pell; Mr. Pell gives Jun a torn corner of the famous page; Jun follows the peppermint clue and finds Rosa scanning the logbook as a surprise; the logbook comes back and Jun learns not to judge by looks.",
+      "lookFor": "A theme such as 'Don't judge people by first impressions' or 'Look at all the evidence before you blame someone', shown by Jun's quick guess about Mr. Pell, finding out that Mr. Pell helped, and Jun's last line, 'That a scowl isn't a clue.' A summary of the main events in order, in their own words, with no opinions: the logbook disappears the day before the museum opens; Jun suspects grumpy Mr. Pell; Mr. Pell gives Jun a torn corner of the famous page; Jun follows the peppermint clue and finds Rosa scanning the logbook as a surprise; the logbook comes back and Jun learns not to judge by looks.",
       "ifNotYet": "Go back to unit R01, lesson 3 (Theme from challenges and reflections). After a story, ask 'What was hard for the main character? How did they handle it? What could we learn from that?'",
       "standards": [
         "RL.5.2"
@@ -641,7 +641,7 @@
     {
       "id": "g5-ready-69",
       "prompt": "'Quote the sentence that tells you why lighthouses are built tall.' Then: 'The article doesn't say that keepers got little sleep. What can you infer about a keeper's nights? Quote the words that help.'",
-      "lookFor": "'The higher a light is, the farther away it can be seen.' (or the sentence about the Earth's curve). Keepers had to wake through the night, because 'the keeper had to wind it by hand every few hours'; the fog signal also had to be started when fog came in, which sensors do today.",
+      "lookFor": "'The higher a light is, the farther away it can be seen.' (or the sentence about the Earth's curve, or 'That is why lighthouses are built as tall towers or on top of cliffs.'). Keepers had to wake through the night, because 'the keeper had to wind it by hand every few hours'; the fog signal also had to be started when fog came in, which sensors do today.",
       "ifNotYet": "Go back to unit R02, lesson 1 (Quoting a science text to explain and infer). Ask 'How do you know?' after each answer, and have your child find and read the exact words.",
       "standards": [
         "RI.5.1"
@@ -659,7 +659,7 @@
     {
       "id": "g5-ready-71",
       "prompt": "'Use the article to tell me what these words mean: refract, characteristic, automated. Which one is explained right in the sentence?' Then: 'In the sentence a large lens gathers that light, what does gathers mean?'",
-      "lookFor": "Refract: to bend light. Characteristic: a lighthouse's own pattern of light, which sailors use to tell it from the others. Automated: run by machines, with no person needed. Refract is explained right in the sentence ('bends, or refracts'), and all three are in the glossary. Gathers means collects light that would go off in many directions.",
+      "lookFor": "Refract: to bend light. Characteristic: a lighthouse's own pattern of light, which sailors use to tell it from the others. Automated: run by machines, with no person needed. Refract is explained right in the sentence ('bends, or refracts'), and so is characteristic ('its own pattern of light, called its characteristic'). Either one counts, and all three are in the glossary. Gathers means collects light that would go off in many directions.",
       "ifNotYet": "Go back to unit R02, lesson 3 (Science words and academic words). Before reading, find the bold words, guess each meaning from its sentence, then check the glossary.",
       "standards": [
         "RI.5.4"
@@ -923,7 +923,7 @@
     },
     {
       "id": "g5-ready-99",
-      "prompt": "'Do a short research project on this question: What was life like for a lighthouse keeper? Use at least two of the texts from English days 1 and 2, and a library book if you like, and look at different parts of the question, such as the nightly work, the dangers and how the job changed. Write a few paragraphs.'",
+      "prompt": "'Do a short research project on this question: What was life like for a lighthouse keeper? Use at least two of the texts from English days 1 and 2, and a library book if you like, and look at different parts of the question, such as the nightly work, the dangers and how the job changed. Take short notes as you read, and keep a list of your sources. Then write a few paragraphs.'",
       "lookFor": "Uses several sources, covers at least two different parts of the question (such as the nightly climb, trimming the wick and winding the clockwork; ringing the bell all night in fog; automation ending the job), and puts it together in their own words.",
       "ifNotYet": "Go back to unit W03, lesson 1 (Researching with several sources). Write the question in the middle of a page with three smaller questions around it, then find one fact for each in a different source.",
       "standards": [
@@ -1060,7 +1060,7 @@
     {
       "id": "g5-ready-114",
       "prompt": "'Finish these with the right form of the verb: Before the museum opened, Aunt Bea ___ (clean) the case. Right now, Rosa ___ (scan) the pages. If fog ___ (come) tonight, the horn ___ (sound).'",
-      "lookFor": "had cleaned (finished before another past event); is scanning (happening now); comes and will sound (a condition and what follows). If fog came, the horn would sound is right too.",
+      "lookFor": "had cleaned (finished before another past event; cleaned is right too, because before already shows the order); is scanning (happening now); comes and will sound (a condition and what follows). If fog came, the horn would sound is right too.",
       "ifNotYet": "Go back to unit L01, lesson 4 (Verb tense for time, order and conditions, and fixing tense shifts). Make if-then sentences about tomorrow's plans and talk about what each verb tells about time.",
       "standards": [
         "L.5.1.c"
@@ -1078,7 +1078,7 @@
     {
       "id": "g5-ready-116",
       "prompt": "'Finish these with either and or, neither and nor, or both and and: ___ Jun ___ Mr. Pell took the logbook. We can ___ ride bikes ___ walk to the dock. The keeper was ___ tired ___ proud.'",
-      "lookFor": "Neither Jun nor Mr. Pell took the logbook. We can either ride bikes or walk to the dock. The keeper was both tired and proud (not only tired but also proud works too).",
+      "lookFor": "Neither Jun nor Mr. Pell took the logbook. We can either ride bikes or walk to the dock. The keeper was both tired and proud. Another pair counts if both of its words are there and the sentence makes sense, such as Either Jun or Mr. Pell took the logbook. If your child never uses one of the three pairs, ask for a sentence with it.",
       "ifNotYet": "Go back to unit L01, lesson 2 (Correlative conjunctions: either and or, neither and nor). Make pair cards (either, or; neither, nor; both, and) and build silly sentences with them.",
       "standards": [
         "L.5.1.e"
@@ -1262,7 +1262,7 @@
     },
     {
       "id": "g5-ready-136",
-      "prompt": "'In the pie story, Mrs. Ortiz says the twins have been eyeing those pies since sunrise. What does that mean?' Then: 'Dev says Caught red-handed! Well, red-pawed. What does caught red-handed mean, and why is red-pawed funny?'",
+      "prompt": "'In the pie story, Mrs. Ortiz says the twins have been eyeing those pies since sunrise. What does that mean?' Then: 'Dev says Caught red-handed. Well, red-pawed. What does caught red-handed mean, and why is red-pawed funny?'",
       "lookFor": "They have been looking at the pies as if they wanted them. Caught red-handed means caught in the act of doing something wrong; red-pawed is funny because the thief is a raccoon with paws, not hands.",
       "ifNotYet": "Go back to unit R01, lesson 4 (Metaphors, similes and words in context) and unit L02, lesson 5 (Idioms, adages and proverbs). Collect idioms from books and draw what they say word for word next to what they mean.",
       "standards": [

@@ -65,7 +65,7 @@
     {
       "id": "g5-s02-check-08",
       "prompt": "Hand over a dead leaf. Say: 'Tell me the story of one bit of matter in this leaf, from now until it is in a bird.'",
-      "lookFor": "Leaf to decomposers, to air or soil, to a plant, to an insect or seed, to a bird, with nothing skipped.",
+      "lookFor": "Leaf to decomposers, to air or soil, to a plant, to an insect or seed, to a bird, with nothing skipped. A shorter true path, such as a worm eats the leaf and a robin eats the worm, is right too. Then ask for one that goes through the soil or air and a plant.",
       "ifNotYet": "Revisit g5-s02-l04. Play Round Trip and have your child say each move out loud.",
       "standards": ["5-LS2-1"],
       "lessons": ["g5-s02-l04"]

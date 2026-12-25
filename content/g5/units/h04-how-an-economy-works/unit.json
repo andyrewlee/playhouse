@@ -165,8 +165,8 @@
     },
     {
       "id": "g5-h04-check-013",
-      "prompt": "Say: 'Match the words inflation, deflation and unemployment to these: prices in general are falling; prices in general are rising; people want jobs and are looking, but don't have one.'",
-      "lookFor": "Deflation, inflation, unemployment, in that order. Can say why one price going up is not inflation.",
+      "prompt": "Say: 'Match the words inflation, deflation and unemployment to these: prices in general are falling; prices in general are rising; people want jobs and are looking, but don't have one. Then: only eggs cost more this month. Is that inflation? Why?'",
+      "lookFor": "Deflation, inflation, unemployment, in that order. Eggs: no, because inflation means that prices in general go up, not just one price.",
       "ifNotYet": "Revisit g5-h04-l04. Take one word a day, and find or make up an example of it.",
       "standards": [
         "D2.Eco.11.3-5"

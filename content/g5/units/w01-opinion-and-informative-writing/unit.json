@@ -18,7 +18,7 @@
     {
       "id": "g5-w01-check-02",
       "prompt": "Write these facts on cards: 'Wolves live in groups called packs.' 'A pack works together to hunt large animals such as deer.' 'Wolves howl to call their pack together.' 'Wolves have thick fur that keeps them warm in winter.' 'A wolf's sharp sense of smell helps it find food.' 'Wolf pups are born in a den.' Say: 'Our focus is how wolves work together as a pack. Write a general observation and a focus sentence. Sort the cards into sections with headings, and set aside any fact that doesn't fit the focus. Then tell me one illustration or multimedia idea that would help, and why.'",
-      "lookFor": "A true general observation (such as 'Many animals survive by living in groups') leading to the focus; sections such as Living in a Pack and Hunting Together, with howling and pups fitting a pack section; the thick fur card set aside or saved for the introduction because it doesn't fit the focus; and an illustration or media idea, such as a recording of a pack howling, with a reason it helps.",
+      "lookFor": "A true general observation (such as 'Many animals survive by living in groups') leading to the focus; sections such as Living in a Pack (packs, howling, pups in a den) and Hunting Together (hunting deer, sense of smell); the thick fur card set aside or saved for the introduction because it doesn't fit the focus (setting aside the smell or pups card too is fine if your child says why); and an illustration or media idea, such as a recording of a pack howling, with a reason it helps.",
       "ifNotYet": "Revisit g5-w01-l04. Play Funnel builder and build a Fact tree with the wolf cards this week. Then redo this standard's items on a new day.",
       "standards": ["W.5.2.a"],
       "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
@@ -27,7 +27,7 @@
     {
       "id": "g5-w01-check-03",
       "prompt": "Read aloud the opinion 'Our town should open the pool an hour earlier in summer' and these reasons, mixed up: 'More people could swim before the hottest part of the day.' 'I could swim right after day camp.' 'Families who work in the afternoon could bring their kids.' Then read these sentences: 'Swimming is the best.' 'The pool opens at noon now, so nobody can swim in the cooler morning.' 'Last July, I waited in the lobby for 20 minutes because camp ended at 11:30.' Ask: 'Put the reasons in a logical order and tell me why. Which two sentences support a reason, and which is a fact and which is a detail?'",
-      "lookFor": "An order your child can explain, such as me, families, everyone (a swim after camp, afternoon jobs, more swimmers before the heat). The noon opening is a fact and the 20-minute wait is a detail; 'Swimming is the best' is a feeling.",
+      "lookFor": "An order your child can explain, such as me, families, everyone (a swim after camp, afternoon jobs, more swimmers before the heat). The noon opening is a fact (it supports swimming before the heat) and the 20-minute wait is a detail (it supports the swim after day camp); 'Swimming is the best' is a feeling.",
       "ifNotYet": "Revisit g5-w01-l02. Play Proof or Fluff and Order shuffle on most days this week. Then redo this standard's items on a new day.",
       "standards": ["W.5.1.b"],
       "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
@@ -35,7 +35,7 @@
     },
     {
       "id": "g5-w01-check-04",
-      "prompt": "Write this section on paper: 'Hurricanes. Hurricanes are scary. Hurricanes are big storms. They have wind.' Say: 'Develop this section. Take out anything that isn't information, and add a definition, a concrete detail and an example or comparison.'",
+      "prompt": "Write this section on paper: 'Hurricanes. Hurricanes are scary. Hurricanes are big storms. They have wind.' Say: 'Develop this section. Take out anything that isn't information, and add a definition, a concrete detail and an example or comparison.' Your child may look up facts about hurricanes first, in a book or online with you.",
       "lookFor": "'Hurricanes are scary' comes out. A definition (for example 'A hurricane is a huge, spinning storm that forms over warm ocean water'), a concrete detail (for example 'A hurricane's winds blow at least 74 miles per hour') and an example or comparison (for example 'The calm center of the storm is called the eye, like the hole in a spinning doughnut'). Check together any detail you aren't sure of.",
       "ifNotYet": "Revisit g5-w01-l05. Play Evidence bingo with a nonfiction book this week and use the evidence cards before writing. Then redo this standard's items on a new day.",
       "standards": ["W.5.2.b"],
@@ -44,8 +44,8 @@
     },
     {
       "id": "g5-w01-check-05",
-      "prompt": "Say these sentences and ask your child to fill each blank with consequently, specifically, although or because: 'Our class should start a recycling club. ___, we could collect paper, cans and bottles every Friday.' '___ it would take some work, the club would be worth it.' 'Right now, our classroom throws away a full bin of paper every week. ___, a lot of paper never gets recycled.' 'More kids would recycle at home ___ they would learn how at school.'",
-      "lookFor": "Specifically, Although, Consequently, because, in that order, with your child able to name the job of each and to tell which ones start a clause.",
+      "prompt": "Say these sentences and ask your child to fill each blank with consequently, specifically, although or because: 'Our class should start a recycling club. ___, we could collect paper, cans and bottles every Friday.' '___ it would take some work, the club would be worth it.' 'Right now, our classroom throws away a full bin of paper every week. ___, a lot of paper never gets recycled.' 'More kids would recycle at home ___ they would learn how at school.' Then ask: 'What job does each word do, and which two start a clause?'",
+      "lookFor": "Specifically (brings in exact details), Although (admits a doubt and answers it), Consequently (shows a result), because (gives a reason), in that order. Although and because start a clause.",
       "ifNotYet": "Revisit g5-w01-l03. Play Clause builder on most days this week. Then redo this standard's items on a new day.",
       "standards": ["W.5.1.c"],
       "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
@@ -54,7 +54,7 @@
     {
       "id": "g5-w01-check-06",
       "prompt": "Write these two sections on paper: 'Alligators. Alligators have wide, rounded snouts. Alligators mostly live in fresh water.' 'Crocodiles. Crocodiles have narrower, pointed snouts. Many crocodiles can live in salt water.' Say: 'Rewrite them so the ideas are linked inside each section and across the two sections. Use at least three of in contrast, similarly, especially, on the other hand, while and just as.'",
-      "lookFor": "At least three links, each used for its job, with at least one that crosses from alligators to crocodiles. For example: 'Alligators have wide, rounded snouts, and they mostly live in fresh water. In contrast, crocodiles have narrower, pointed snouts. While alligators stay in fresh water, many crocodiles can live in salt water.'",
+      "lookFor": "At least three links, each used for its job, with at least one that crosses from alligators to crocodiles. For example: 'Alligators have wide, rounded snouts, and they mostly live in fresh water. In contrast, crocodiles have narrower, pointed snouts. Just as alligators do, some crocodiles live in fresh water. On the other hand, many can live in salt water too.'",
       "ifNotYet": "Revisit g5-w01-l06. Play Same or different? on most days this week. Then redo this standard's items on a new day.",
       "standards": ["W.5.2.c"],
       "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",

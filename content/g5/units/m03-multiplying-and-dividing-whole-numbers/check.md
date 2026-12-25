@@ -10,18 +10,18 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or the right answer but no reason when a reason is asked) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down what your child says about how they found each answer; that tells you more than the score.
 - Play the items in the order below. It mixes the skills on purpose.
-- **Ready to move on:** 8 or more of 10 marked Got it, and no standard with both of its items marked Not yet. For any standard that is not there yet, use the "if not yet" game in that item for about a week, then check just that standard again on a new day.
+- **Ready to move on:** 8 or more of 10 marked Got it, and no standard with two or more of its items marked Not yet. For any standard that is not there yet, use the "if not yet" game in that item for about a week, then check just that standard again on a new day.
 
 ## The check
 
-1. **One digit, standard algorithm (5.NBT.B.5).** Write 6 × 2,478. "Solve it with the standard algorithm. What does each carried digit stand for?" **Answer:** 14,868
+1. **One digit, standard algorithm (5.NBT.B.5).** Write 6 × 2,478. "Solve it with the standard algorithm. What does each carried digit stand for?" **Answer:** 14,868; the carried digits stand for 4 tens, 4 hundreds and 2 thousands
 2. **Divide by tens (5.NBT.B.6).** "What is 4,800 ÷ 60? Write a multiplication equation that proves it." **Answer:** 80; 60 × 80 = 4,800
 3. **Two digits, standard algorithm (5.NBT.B.5).** Write 74 × 38. "Solve it. Why does the second row start with a 0?" **Answer:** 2,812 (rows 592 and 2,220); the second row is times 3 tens
 4. **Partial quotients (5.NBT.B.6).** Write 1,428 ÷ 34. "Solve it with partial quotients, writing each step as an equation." **Answer:** 42 (for example 34 × 40 = 1,360 and 34 × 2 = 68)
 5. **Estimate and multiply (5.NBT.B.5).** Write 3,089 × 46. "Estimate first, then solve. Does your answer make sense?" **Answer:** about 3,000 × 50 = 150,000; exactly 142,094
 6. **Area model (5.NBT.B.6).** "Draw an area model for 2,652 ÷ 51 and use it to find the quotient." **Answer:** 52 (51 × 50 = 2,550 and 51 × 2 = 102)
 7. **Remainder and check (5.NBT.B.6).** "Find 1,000 ÷ 27. Then check your answer by multiplying." **Answer:** 37 R1; 27 × 37 = 999 and 999 + 1 = 1,000
-8. **Three digits by three digits (5.NBT.B.5).** Write 406 × 125. "Solve it with the standard algorithm." **Answer:** 50,750 (rows 2,030, 8,120 and 40,600)
+8. **Three digits by three digits (5.NBT.B.5).** Write 406 × 125. "Solve it with the standard algorithm." **Answer:** 50,750 (rows 2,030, 8,120 and 40,600, or 750 and 50,000 with 125 on top)
 9. **Mixed: divide, then check by multiplying (5.NBT.B.5, 5.NBT.B.6).** "A theater sold 1,872 tickets in equal batches of 24. Find 1,872 ÷ 24. Then check by multiplying your answer by 24 with the standard algorithm." **Answer:** 78 batches; 78 × 24 = 1,872
 10. **Mixed: multiply, then divide with a remainder (5.NBT.B.5, 5.NBT.B.6).** "A school orders 36 boxes with 144 pencils in each box. It shares all the pencils equally among 25 classes. How many pencils does each class get, and how many are left over?" **Answer:** 36 × 144 = 5,184; 5,184 ÷ 25 = 207 R9, so 207 pencils each and 9 left over
 

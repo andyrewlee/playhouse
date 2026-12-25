@@ -32,14 +32,14 @@ Date: ____________
 | Item | Code | Answer | Got it, Almost or Not yet | Notes |
 | --- | --- | --- | --- | --- |
 | 1 | 5-PS2-1 | Away from the Earth and back to her feet, toward the center | | |
-| 2 | 5-ESS1-1 | No | | |
-| 3 | 5-ESS1-2 | Around noon, between 11:00 and 1:00 | | |
-| 4 | 5-ESS1-2 | It's in the daytime sky, because the Earth has moved around the sun | | |
+| 2 | 5-ESS1-1 | No; it's just much closer, like the near one of two matching flashlights | | |
+| 3 | 5-ESS1-2 | Around noon, between 11:00 and 1:00; the graph is lowest there | | |
+| 4 | 5-ESS1-2 | It's in the daytime sky, because the Earth has moved around the sun; back in winter | | |
 | 5 | 5-PS2-1 | Pulled in from every side toward the center, which makes a ball | | |
 | 6 | 5-ESS1-1 | Star R gives out much more light | | |
-| 7 | 5-ESS1-2 | Turns the ball | | |
-| 8 | 5-ESS1-2 | In the daytime sky, near the sun's direction | | |
-| 9 | 5-ESS1-2, 5-PS2-1 | Short in June, long in December | | |
-| 10 | 5-ESS1-1, 5-ESS1-2 | A small dot, because it's so far away | | |
+| 7 | 5-ESS1-2 | Turns the ball; one full turn takes 24 hours | | |
+| 8 | 5-ESS1-2 | In the daytime sky, near the sun's direction; next fall | | |
+| 9 | 5-ESS1-2, 5-PS2-1 | Short in June, long in December; about 3 inches next June; the string always points to Earth's center | | |
+| 10 | 5-ESS1-1, 5-ESS1-2 | A small dot, because it's so far away; the planet goes around its star | | |
 
 **Total Got it:** ______ of 10

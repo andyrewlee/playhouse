@@ -25,7 +25,7 @@ Do this after lesson 4. It has 18 short items, so split it over three sittings o
 10. **Worth the course? (D2.Eco.6.3-5).** Say: "Bea pays $80 for a welding course. Her pay goes from $16 to $20 an hour. How long until it's paid off? Why might she take it?" **Answer:** 20 hours; more skill lets her do more and earn more
 11. **Not only banks (D2.Eco.9.3-5).** Say: "What does an insurance company do? What does a credit union do?" **Answer:** Insurance: many pay a little, so big losses are covered. Credit union: savings and loans, owned by members
 12. **The price of money (D2.Eco.10.3-5).** Say: "You borrow $40 for a year at 10 percent interest. How much do you pay back? What is the interest for?" **Answer:** $44; the $4 pays for using someone else's money
-13. **Up, down and out of work (D2.Eco.11.3-5).** Say: "Match the words inflation, deflation and unemployment to these: prices in general are falling; prices in general are rising; people want jobs and are looking, but don't have one." **Answer:** Falling: deflation. Rising: inflation. Looking for work: unemployment
+13. **Up, down and out of work (D2.Eco.11.3-5).** Say: "Match the words inflation, deflation and unemployment to these: prices in general are falling; prices in general are rising; people want jobs and are looking, but don't have one. Then: only eggs cost more this month. Is that inflation? Why?" **Answer:** Falling: deflation. Rising: inflation. Looking for work: unemployment. Eggs: no, it is only one price
 14. **Who paid for that? (D2.Eco.12.3-5).** Say: "Our town wants a new library. How could the government pay for it? Why not leave it for each person to buy?" **Answer:** Taxes, fees or borrowing; it's shared by all, and few could afford it alone
 15. **Mixed: a bigger oven (D2.Eco.1.3-5, D2.Eco.10.3-5, D2.Eco.13.3-5).** Say: "Rosa's bakery earns $300 a month. She could borrow $500 for an oven that would let her earn $400 a month. The loan costs $50 in interest. Is it worth it over a year? What else should she think about?" **Answer:** Yes: $1,200 more, against $550, if enough people buy; she should weigh other uses too
 16. **Mixed: strawberries all winter (D2.Eco.4.3-5, D2.Eco.5.3-5, D2.Eco.14.3-5, D2.Eco.15.3-5).** Say: "We can buy strawberries in winter, grown far away. Why do farmers there grow so many, and how do money and trade make it possible? Who gains, and who might not?" **Answer:** Warm weather, so they specialize; money lets strangers trade; shoppers and growers gain, some local farmers may not
@@ -50,7 +50,7 @@ Date: ____________
 | 10 | D2.Eco.6.3-5 | 20 hours; more skill lets her do more and earn more | | |
 | 11 | D2.Eco.9.3-5 | Insurance: many pay a little, so big losses are covered. Credit union: savings and loans, owned by members | | |
 | 12 | D2.Eco.10.3-5 | $44; the $4 pays for using someone else's money | | |
-| 13 | D2.Eco.11.3-5 | Falling: deflation. Rising: inflation. Looking for work: unemployment | | |
+| 13 | D2.Eco.11.3-5 | Falling: deflation. Rising: inflation. Looking for work: unemployment. Eggs: no, it is only one price | | |
 | 14 | D2.Eco.12.3-5 | Taxes, fees or borrowing; it's shared by all, and few could afford it alone | | |
 | 15 | D2.Eco.1.3-5, D2.Eco.10.3-5, D2.Eco.13.3-5 | Yes: $1,200 more, against $550, if enough people buy; she should weigh other uses too | | |
 | 16 | D2.Eco.4.3-5, D2.Eco.5.3-5, D2.Eco.14.3-5, D2.Eco.15.3-5 | Warm weather, so they specialize; money lets strangers trade; shoppers and growers gain, some local farmers may not | | |

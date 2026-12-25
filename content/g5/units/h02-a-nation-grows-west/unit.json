@@ -117,7 +117,7 @@
     },
     {
       "id": "g5-h02-check-m1",
-      "prompt": "Say: 'In 1848 gold was found in California. In 1869 the railroad was finished. Put these between, before or after: San Francisco grows to 25,000 people; a trip across the country takes about a week. What was changing in both places at once?'",
+      "prompt": "Say: 'In 1848 gold was found in California. In 1869 the railroad was finished. Put these between, before or after: San Francisco grows to 25,000 people; a trip across the country takes about a week. What was changing in California and along the railroad in those years?'",
       "lookFor": "San Francisco grew by the end of 1849, between the two; the one-week trip came after 1869. New businesses and towns appeared as people and goods moved faster and farther.",
       "ifNotYet": "Revisit g5-h02-l01 and g5-h02-l04. Hang the 1848, 1849 and 1869 cards and tell the story with 'so' between them.",
       "standards": [

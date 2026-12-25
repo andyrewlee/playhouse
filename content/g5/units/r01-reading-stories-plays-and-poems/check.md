@@ -79,7 +79,7 @@ The front hall on Sunday morning. Maya stands in front of the tall clock, turnin
 5. (RL.5.6) "How does Maya's point of view shape how the stopped clock is described? What can't she tell us?" **Answer:** She grew up thinking the house was alive, so the silence feels wrong and she treats it as a mystery; she can't tell Grandma's thoughts, only what Grandma does.
 6. (RL.5.5) "How do Part 1 and Part 2 fit together?" **Answer:** Part 1 sets up the mystery and sadness and ends with the key memory; Part 2 follows that clue, solves it and shows Grandma healing.
 7. (RL.5.7) Show the check picture. "What does the picture add to the story?" **Answer:** Grandpa's photo, which the story never mentions, makes him part of the moment; warm sunlight gives a hopeful tone; Leo peeking adds fun.
-8. (RL.5.9) "What mystery features do this story and The Case of the Missing Trophy share? How is the clock mystery's answer different?" **Answer:** A puzzle, a careful detective with clues, a wrong explanation, a solution; the clock story has no thief, and its answer is about grief.
+8. (RL.5.9) "What mystery features do this story and The Case of the Missing Trophy share? How is the clock mystery's answer different?" **Answer:** A puzzle, a careful detective with clues, a wrong explanation, a solution; in the clock story nothing is missing and nobody is blamed for taking anything, and its answer is about grief.
 9. (RL.5.10) "Read Part 1 to me." **Answer:** Reads Part 1 with help on no more than three words, with voices that fit Leo and Grandma.
 10. (RL.5.1) "Why did the clock stop? Quote the words that explain it." **Answer:** "He wound it every Sunday," "Eight days, it runs, and then it needs winding," "After he was gone, I couldn't do it," "So I let it stop."
 11. (RL.5.3) "Compare the house at the start of the story with the house at the end." **Answer:** Start: silent, still pendulum, dust, Grandpa's coat on the hook, Grandma sad. End: ticking, Grandma laughs, coat moved, key by the clock.
@@ -122,7 +122,7 @@ M2. (RL.5.3 and RL.5.5) "How does Grandma change from Part 1 to Part 2? Why does
 | M1 | RL.5.4 + RL.5.6 | ☐ | ☐ | ☐ | |
 | M2 | RL.5.3 + RL.5.5 | ☐ | ☐ | ☐ | |
 
-**Reading the results.** For each standard, look at its two items. Both Got it: secure; keep it alive with an occasional question at story time. One Got it, or both with help: developing; play the matching game or activity for a few minutes on most days this week, then redo those two items. Neither: not yet; revisit the lesson named below, practice for about a week, then redo the two items on a new day. If your child is secure on both skills alone but not yet on a mixed item, practice using them together as shown below.
+**Reading the results.** For each standard, look at its two items. Both Got it: secure; keep it alive with an occasional question at story time. One Got it, or both with help: developing; play the matching game or activity for a few minutes on most days this week, then redo those two items. Anything less: not yet; revisit the lesson named below, practice for about a week, then redo the two items on a new day. If your child is secure on both skills alone but not yet on a mixed item, practice using them together as shown below.
 
 ### If not yet
 

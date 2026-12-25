@@ -9,7 +9,7 @@
     {
       "id": "g5-m03-check-01",
       "prompt": "Write 6 × 2,478 in a column. Say: 'Solve it with the standard algorithm. What does each small carried digit stand for?'",
-      "lookFor": "14,868. Your child multiplies from the ones place to the left, writes one digit in each place and adds each carried digit after multiplying: the 4 carried from 6 × 8 = 48 stands for 4 tens.",
+      "lookFor": "14,868. Your child multiplies from the ones place to the left, writes one digit in each place and adds each carried digit after multiplying: the 4 carried from 6 × 8 = 48 stands for 4 tens, the next 4 for 4 hundreds and the 2 for 2 thousands.",
       "ifNotYet": "Revisit g5-m03-l01. For a week, solve one one-digit multiplication a day on grid paper, writing the partial products beside the standard algorithm to see where each carried digit comes from. Then ask again.",
       "standards": ["5.NBT.B.5"],
       "lessons": ["g5-m03-l01"]
@@ -65,7 +65,7 @@
     {
       "id": "g5-m03-check-08",
       "prompt": "Write 406 × 125. Say: 'Solve it with the standard algorithm.'",
-      "lookFor": "50,750, from the rows 2,030, 8,120 and 40,600. Your child keeps the 0 in 406 in its place and writes a placeholder 0 in the second row and two in the third.",
+      "lookFor": "50,750, from the rows 2,030, 8,120 and 40,600 (with 125 on top, the rows are 750, a row of 0s that may be left out, and 50,000). Your child keeps the 0 in 406 in its place and writes a placeholder 0 in the second row and two in the third.",
       "ifNotYet": "Revisit g5-m03-l03. For a week, solve one three-digit by three-digit product a day on grid paper, estimating first. Then ask again.",
       "standards": ["5.NBT.B.5"],
       "lessons": ["g5-m03-l03"]

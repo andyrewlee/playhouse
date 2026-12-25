@@ -57,7 +57,7 @@
     {
       "id": "g5-m04-check-07",
       "prompt": "Say: 'Notebooks cost $2.35 each. How much do 4 notebooks cost? Estimate first.'",
-      "lookFor": "$9.40, from an area model or partial products (8 + 1.20 + 0.20), with an estimate of about 4 × $2.50 = $10.",
+      "lookFor": "$9.40, from an area model or partial products (8 + 1.20 + 0.20), with an estimate such as 4 × $2.50 = $10 or 4 × $2 = $8.",
       "ifNotYet": "Revisit g5-m04-l03. Play Area Model Race from that lesson for a week, estimating before every product, then ask again.",
       "standards": ["5.NBT.B.7", "MP8"],
       "lessons": ["g5-m04-l03"]
@@ -73,7 +73,7 @@
     {
       "id": "g5-m04-check-m1",
       "prompt": "Say: 'You have $10. You buy a book for $4.85 and a pen for $1.30. How much money do you have left? Show both steps.'",
-      "lookFor": "$3.85: first $4.85 + $1.30 = $6.15, then $10.00 - $6.15 = $3.85, with the decimal points lined up, zeros written in 10.00, and a check by adding $3.85 + $6.15 = $10.00.",
+      "lookFor": "$3.85: first $4.85 + $1.30 = $6.15, then $10.00 - $6.15 = $3.85, with the decimal points lined up, zeros written in 10.00, and a check by adding $3.85 + $6.15 = $10.00. Taking away one price at a time ($5.15 left, then $3.85) counts too.",
       "ifNotYet": "Revisit g5-m04-l01 and g5-m04-l02. For a week, solve one two-step money story a day: add the prices, then find the change from a whole-dollar amount, and check by adding. Then try the item again.",
       "standards": ["5.NBT.B.7", "MP6", "MP7"],
       "lessons": ["g5-m04-l01", "g5-m04-l02"]
@@ -81,7 +81,7 @@
     {
       "id": "g5-m04-check-m2",
       "prompt": "Say: '4 friends buy 3 sandwiches at $4.20 each and split the cost equally. How much does each friend pay? Explain your steps.'",
-      "lookFor": "$3.15: first 3 × $4.20 = $12.60, then $12.60 ÷ 4 = $3.15, with the 2 leftover dimes traded for 20 pennies while sharing, and a check such as 4 × $3.15 = $12.60.",
+      "lookFor": "$3.15: first 3 × $4.20 = $12.60, then $12.60 ÷ 4 = $3.15, with the 2 leftover dimes traded for 20 pennies while sharing, and a check such as 4 × $3.15 = $12.60. Splitting one sandwich first ($4.20 ÷ 4 = $1.05, then 3 × $1.05) counts too.",
       "ifNotYet": "Revisit g5-m04-l03 and g5-m04-l05. For a week, act out one 'buy, then split' story a day with paper money: build the total, then share it onto plates. Then try the item again.",
       "standards": ["5.NBT.B.7", "MP8", "MP3"],
       "lessons": ["g5-m04-l03", "g5-m04-l05"]

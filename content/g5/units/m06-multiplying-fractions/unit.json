@@ -57,7 +57,7 @@
     {
       "id": "g5-m06-check-07",
       "prompt": "Say: 'A 50-pound bag of rice is shared equally into 8 smaller bags. How many pounds go in each bag? Between which two whole numbers is your answer?'",
-      "lookFor": "50/8 pounds, which is 6 2/8 or 6 1/4 pounds, between 6 and 7. 8 × 6 = 48, and the 2 pounds left are shared into eighths.",
+      "lookFor": "50/8 pounds, which is 6 2/8 or 6 1/4 pounds (6.25 counts too), between 6 and 7. 8 × 6 = 48, and the 2 pounds left are shared into eighths.",
       "ifNotYet": "Revisit g5-m06-l01. Ask 'What times 8 is close to 50 without going over?' first, then share what is left. Do one sharing story a day for a week, then ask again.",
       "standards": ["5.NF.B.3", "MP1"],
       "lessons": ["g5-m06-l01"]
@@ -65,7 +65,7 @@
     {
       "id": "g5-m06-check-08",
       "prompt": "Say: 'What is (3/4) × 5? Write it as a fraction and as a mixed number, and tell me a story that matches.'",
-      "lookFor": "15/4 = 3 3/4. For example, 5 cups of juice and you drink 3/4 of them. Your child may use 3 × 5 ÷ 4 or draw 5 bars split into fourths.",
+      "lookFor": "15/4 = 3 3/4. The story can be 3/4 of 5 things (5 cups of juice and you drink 3/4 of them) or 5 groups of 3/4 (5 bags with 3/4 pound in each). Your child may use 3 × 5 ÷ 4 or draw 5 bars split into fourths.",
       "ifNotYet": "Revisit g5-m06-l02. Draw 5 bars, split each into fourths and shade 3 fourths of each, then count the fourths. Do one drawing a day for a week, then ask again.",
       "standards": ["5.NF.B.4.a", "MP2"],
       "lessons": ["g5-m06-l02"]
@@ -97,7 +97,7 @@
     {
       "id": "g5-m06-check-12",
       "prompt": "Say: 'A path is 3 1/2 miles long. Jo walks 2/3 of it. How far does Jo walk? Estimate first.'",
-      "lookFor": "2 1/3 miles. The estimate: less than 3 1/2 miles and more than half of it. Then 2/3 × 7/2 = 14/6 = 2 1/3, or 2/3 of 3 is 2 and 2/3 of 1/2 is 1/3.",
+      "lookFor": "2 1/3 miles. The estimate: less than 3 1/2 miles and more than half of it, so about 2 miles. Then 2/3 × 7/2 = 14/6 = 2 1/3, or 2/3 of 3 is 2 and 2/3 of 1/2 is 1/3.",
       "ifNotYet": "Revisit g5-m06-l06. Rename the mixed number as a fraction before multiplying, and estimate before every problem. Do one story a day for a week, then ask again.",
       "standards": ["5.NF.B.6", "MP1"],
       "lessons": ["g5-m06-l06"]

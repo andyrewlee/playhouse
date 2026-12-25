@@ -73,7 +73,7 @@
     {
       "id": "g5-m01-check-m1",
       "prompt": "Say: 'Add 3 and 5, multiply the sum by 4, then subtract that from 50. Write one expression for this, using parentheses and brackets, then evaluate it.'",
-      "lookFor": "50 - [4 × (3 + 5)] = 50 - [4 × 8] = 50 - 32 = 18. Your child puts the first step in parentheses, the second in brackets, and works from the inside out.",
+      "lookFor": "50 - [4 × (3 + 5)] = 50 - [4 × 8] = 50 - 32 = 18. 50 - [(3 + 5) × 4] counts too. Your child puts the first step in parentheses, the second in brackets, and works from the inside out.",
       "ifNotYet": "Revisit g5-m01-l02 and g5-m01-l03. Write the steps on separate lines first (3 + 5, then 4 × 8, then 50 - 32), then wrap them into one expression from the inside out. Do one a day for a week, then try the item again.",
       "standards": ["5.OA.A.1", "5.OA.A.2"],
       "lessons": ["g5-m01-l02", "g5-m01-l03"]
@@ -81,7 +81,7 @@
     {
       "id": "g5-m01-check-m2",
       "prompt": "Say: 'Rule A is add 5 and Rule B is add 15, both starting at 0. One A term is 20. Write an expression for the matching B term without working it out. Then work it out and plot the ordered pair on a grid.'",
-      "lookFor": "3 × 20, because each B term is 3 times its A term. Then 60, and the point (20, 60): across 20, then up 60.",
+      "lookFor": "3 × 20 (or 20 × 3), because each B term is 3 times its A term. Then 60, and the point (20, 60): across 20, then up 60.",
       "ifNotYet": "Revisit g5-m01-l04 and g5-m01-l06. List both patterns side by side and write 'times 3' between each pair, then plot the first few pairs. Do one pair of rules a day for a week, then try the item again.",
       "standards": ["5.OA.A.2", "5.OA.B.3"],
       "lessons": ["g5-m01-l04", "g5-m01-l06"]

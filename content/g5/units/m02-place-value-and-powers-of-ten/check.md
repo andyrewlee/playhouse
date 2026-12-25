@@ -15,12 +15,12 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 ## The check
 
 1. **Ten times and one tenth (5.NBT.A.1).** Write 5,555.555 and point to the 5 in the tens place. "What is this 5 worth? Which 5 is worth 1/10 of it? Which 5 is worth 10 times as much?" **Answer:** 50; the 5 in the ones place; the 5 in the hundreds place
-2. **Numeral and expanded form (5.NBT.A.3.a).** "Write two hundred six and forty-five thousandths as a numeral. Then write it in expanded form." **Answer:** 206.045; 2 × 100 + 6 × 1 + 4 × (1/100) + 5 × (1/1000)
-3. **Powers of 10 (5.NBT.A.2).** "Write 10⁴ as a number. Then tell me 38 × 10³ and explain where the zeros come from." **Answer:** 10,000; 38,000, because the digits move three places left and 0s hold the empty places
+2. **Numeral and expanded form (5.NBT.A.3.a).** "Write two hundred six and forty-five thousandths as a numeral. Then write it in expanded form." **Answer:** 206.045; 2 × 100 + 6 × 1 + 4 × (1/100) + 5 × (1/1000), or 200 + 6 + 0.04 + 0.005
+3. **Powers of 10 (5.NBT.A.2).** "Write 10⁴ as a number. Then tell me 38 × 10³ and explain where the zeros come from." **Answer:** 10,000; 38,000, because the digits move three places left and 0s hold the empty places (or because it is 38 thousands)
 4. **Rounding (5.NBT.A.4).** "Round 7.465 to the nearest hundredth, the nearest tenth and the nearest whole number." **Answer:** 7.47, 7.5, 7
 5. **Comparing (5.NBT.A.3.b).** Write 0.62 and 0.602, then 1.9 and 1.900. "Write >, = or < between each pair and explain." **Answer:** 0.62 > 0.602 (2 hundredths beats 0 hundredths); 1.9 = 1.900
-6. **Where the decimal point goes (5.NBT.A.2).** "What is 0.53 × 100? What is 46 ÷ 10³? Explain where the decimal point ends up each time." **Answer:** 53; 0.046
-7. **Mixed: multiply, then write it three ways (5.NBT.A.2, 5.NBT.A.3.a).** "Start with 2.07. Multiply it by 10. Write the answer as a numeral, in words and in expanded form." **Answer:** 20.7; twenty and seven tenths; 2 × 10 + 7 × (1/10)
+6. **Where the decimal point goes (5.NBT.A.2).** "What is 0.53 × 100? What is 46 ÷ 10³? Explain where the decimal point ends up each time." **Answer:** 53, because the digits move two places left; 0.046, because they move three places right
+7. **Mixed: multiply, then write it three ways (5.NBT.A.2, 5.NBT.A.3.a).** "Start with 2.07. Multiply it by 10. Write the answer as a numeral, in words and in expanded form." **Answer:** 20.7; twenty and seven tenths; 2 × 10 + 7 × (1/10), or 20 + 0.7
 8. **Mixed: compare, then round (5.NBT.A.3.b, 5.NBT.A.4).** Write 3.649 and 3.65. "Which is greater? Now round both to the nearest tenth. What do you notice?" **Answer:** 3.65 > 3.649; they round to 3.7 and 3.6, because 3.65 is exactly halfway and 3.649 is just before it
 9. **Mixed: digit values decide a comparison (5.NBT.A.1, 5.NBT.A.3.b).** "In 0.44, compare the two 4s. Then tell me which is greater, 0.404 or 0.44, and use the values of the digits to explain." **Answer:** the 4 in the tenths is 10 times the 4 in the hundredths; 0.44 > 0.404, because both have 4 tenths, then 4 hundredths beats 0 hundredths
 

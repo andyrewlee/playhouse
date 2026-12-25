@@ -10,7 +10,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help, with the cubic unit or a reason where the item asks for one), **Almost** (right with one hint, or right with the unit or reason missing) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child worked each one out; whether they counted cubes one by one, counted layers or used a formula tells you as much as the answer.
 - Play the items in the order below. It mixes the skills on purpose.
-- **Ready to move on:** 11 or more of 14 marked Got it, and no standard with both of its items marked Not yet. For any standard that is not there yet, use the "if not yet" game in that item for about a week, then check just that standard again on a new day.
+- **Ready to move on:** 11 or more of 14 marked Got it, and no standard with two or more of its items marked Not yet. For any standard that is not there yet, use the "if not yet" game in that item for about a week, then check just that standard again on a new day.
 
 ## The check
 

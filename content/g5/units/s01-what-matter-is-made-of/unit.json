@@ -25,7 +25,7 @@
     {
       "id": "g5-s01-check-03",
       "prompt": "Hand over the unlabeled cornstarch, water and vinegar. Say: 'This is salt, baking soda or cornstarch. Find out which, and tell me what proves it.'",
-      "lookFor": "Cornstarch: it makes water milky and doesn't dissolve, and it doesn't fizz in vinegar.",
+      "lookFor": "Cornstarch: it makes water milky and doesn't dissolve, and it doesn't fizz in vinegar. (Salt would dissolve, and baking soda would fizz.)",
       "ifNotYet": "Revisit g5-s01-l03. Play Five Tokens with only three powders, and have your child say what each result rules out.",
       "standards": ["5-PS1-3"],
       "lessons": ["g5-s01-l03"]
@@ -49,7 +49,7 @@
     {
       "id": "g5-s01-check-06",
       "prompt": "Say: 'A sealed bag of ice weighs 150 grams. After an hour it is all water. Draw a bar graph of before and after. Then tell me why somebody's second bar might come out at 146.'",
-      "lookFor": "Two equal bars at 150 with labels and even steps. A lower number would mean that some water leaked out or wasn't weighed.",
+      "lookFor": "Two equal bars at 150 with labels and even steps. A lower number would mean that some water leaked out or wasn't weighed, or that the scale was misread.",
       "ifNotYet": "Revisit g5-s01-l02. Melt ice in a sealed bag again, and graph the real numbers together.",
       "standards": ["5-PS1-2"],
       "lessons": ["g5-s01-l02"]
@@ -57,7 +57,7 @@
     {
       "id": "g5-s01-check-07",
       "prompt": "Say: 'Two glasses hold clear liquids. One is plain water and one is very salty water. Nobody may taste them. What property could you test?'",
-      "lookFor": "Let a little of each dry on a plate and look for crystals, or weigh the same amount of each, or see how much more salt will dissolve.",
+      "lookFor": "Let a little of each dry on a plate and look for crystals, or weigh the same amount of each, or see how much more salt will dissolve. Any other test that doesn't use tasting counts, such as seeing whether an egg floats higher in one.",
       "ifNotYet": "Revisit g5-s01-l03. Do Twin Hunt with one pair a day, and ask what test would tell them apart.",
       "standards": ["5-PS1-3"],
       "lessons": ["g5-s01-l03"]

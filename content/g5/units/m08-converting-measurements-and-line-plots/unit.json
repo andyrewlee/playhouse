@@ -41,7 +41,7 @@
     {
       "id": "g5-m08-check-05",
       "prompt": "Say: 'A bag holds 5 pounds of flour. Each loaf of bread uses 12 ounces. How many loaves can you make, and how much flour is left? Tell me your plan first.'",
-      "lookFor": "Plan: change 5 lb to 80 oz, then divide by 12. 80 ÷ 12 = 6 R 8, so 6 loaves with 8 ounces left.",
+      "lookFor": "Plan: change 5 lb to 80 oz, then divide by 12. 80 ÷ 12 = 6 R 8, so 6 loaves with 8 ounces (1/2 pound) left.",
       "ifNotYet": "Revisit g5-m08-l03. Play String Shop (in lesson 3) for a week, writing the plan before every order, then ask again.",
       "standards": ["5.MD.A.1"],
       "lessons": ["g5-m08-l03"]
@@ -73,7 +73,7 @@
     {
       "id": "g5-m08-check-09",
       "prompt": "Say: 'You buy 4 bottles of juice, each 1.75 liters. You pour it into cups of 250 mL. How many cups can you fill?'",
-      "lookFor": "4 × 1.75 = 7 L = 7,000 mL, and 7,000 ÷ 250 = 28 cups. Your child converts liters to milliliters (or 250 mL to 0.25 L) before dividing.",
+      "lookFor": "4 × 1.75 = 7 L = 7,000 mL, and 7,000 ÷ 250 = 28 cups. Your child converts liters to milliliters (or 250 mL to 0.25 L) before dividing. Finding 7 cups in each bottle, then 4 × 7 = 28, counts too.",
       "ifNotYet": "Revisit g5-m08-l03. Play Party Planner (in lesson 3) for a week, writing a plan for every item, then ask again.",
       "standards": ["5.MD.A.1"],
       "lessons": ["g5-m08-l03"]

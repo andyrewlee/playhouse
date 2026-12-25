@@ -25,7 +25,7 @@
     {
       "id": "g5-s03-check-03",
       "prompt": "Say: 'A garden needs rain barrels. The red one holds 50 gallons and costs 60 dollars. The blue one holds 30 gallons and costs 20 dollars. The garden needs at least 80 gallons, and you have 100 dollars. Give me two plans and tell me which is better.'",
-      "lookFor": "For example, 1 red and 1 blue holds 80 gallons for 80 dollars; 3 blue hold 90 gallons for 60 dollars. Both work. Three blue cost less and hold more.",
+      "lookFor": "For example, 1 red and 1 blue holds 80 gallons for 80 dollars; 3 blue hold 90 gallons for 60 dollars. Both work. Three blue cost less and hold more. Also right: 1 red and 2 blue (110 gallons, $100), 4 blue (120 gallons, $80) or 5 blue (150 gallons, $100). Two red cost $120, which is too much. Another choice is fine with a reason, such as wanting more water.",
       "ifNotYet": "Revisit g5-s03-l03. Compare two ways to do a small job at home each day, with one goal and one limit.",
       "standards": ["3-5-ETS1-2"],
       "lessons": ["g5-s03-l03"]

@@ -14,7 +14,7 @@ Do this after lesson 4, in a quiet place with no one listening in. Plan on two s
 ## The check
 
 1. **Two notices (D2.His.6.3-5).** Say: "An enslaver puts a notice in the paper: "Ran away for no reason, a man who reads well." The man later writes his own story. How might the two be different, and why?" **Answer:** The enslaver wants him back and hides the reason; the man tells why he left
-2. **Questions worth asking (D2.His.3.3-5).** Say: "Ask me two good questions about people who resisted slavery: one about one person, and one about a group." **Answer:** Such as: how did her uncle keep the secret? How did families share news?
+2. **Questions worth asking (D2.His.3.3-5).** Say: "Ask me two good questions about people who resisted slavery: one about one person, and one about a group." **Answer:** Such as: how did Harriet Jacobs's uncle keep the secret? How did families share news?
 3. **What led to what (D2.His.14.3-5).** Say: "Tell me two causes of the Civil War and two effects of it. Pick one cause and tell me how it led to war." **Answer:** Such as fights over slavery in new land and secession; slavery ended and over 600,000 died
 4. **Sum it up (D2.His.17.3-5).** Read aloud: "Railroads helped the Union win. The North had more track than the South. It could move food and soldiers quickly, and repair what was broken." Say: "What is the writer's main claim? What supports it?" **Answer:** Railroads helped the Union win; more track, faster movement, quick repairs
 5. **Useful for what? (D2.His.13.3-5).** Say: "I want to know what soldiers ate during the war. Here is a cook's order list, a soldier's letter home and a painting of a battle. Which are useful, and which isn't much use? Why?" **Answer:** The list and the letter help; the battle painting doesn't show food
@@ -33,7 +33,7 @@ Date: ____________
 | Item | Standard | Answer | Got it, Almost or Not yet | Notes |
 | --- | --- | --- | --- | --- |
 | 1 | D2.His.6.3-5 | The enslaver wants him back and hides the reason; the man tells why he left | | |
-| 2 | D2.His.3.3-5 | Such as: how did her uncle keep the secret? How did families share news? | | |
+| 2 | D2.His.3.3-5 | Such as: how did Harriet Jacobs's uncle keep the secret? How did families share news? | | |
 | 3 | D2.His.14.3-5 | Such as fights over slavery in new land and secession; slavery ended and over 600,000 died | | |
 | 4 | D2.His.17.3-5 | Railroads helped the Union win; more track, faster movement, quick repairs | | |
 | 5 | D2.His.13.3-5 | The list and the letter help; the battle painting doesn't show food | | |

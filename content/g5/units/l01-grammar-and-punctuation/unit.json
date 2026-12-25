@@ -26,7 +26,7 @@
     },
     {
       "id": "g5-l01-check-03",
-      "prompt": "Say: 'Use eat in each sentence. By the time Dad got home, we ___ dinner. I ___ sushi three times. By tomorrow night, we ___ all the leftovers.'",
+      "prompt": "Say: 'Use eat with have, had or will have in each sentence. By the time Dad got home, we ___ dinner. I ___ sushi three times. By tomorrow night, we ___ all the leftovers.'",
       "lookFor": "had eaten; have eaten; will have eaten.",
       "ifNotYet": "Revisit g5-l01-l03. Use the paper timeline with two events a day for about a week, saying each sentence with had, have or will have, then redo this standard's items on a new day.",
       "standards": ["L.5.1.b"],
@@ -89,8 +89,8 @@
     },
     {
       "id": "g5-l01-check-10",
-      "prompt": "Say: 'Finish each sentence. If the library is open tomorrow, we ___ (go). If I were a dolphin, I ___ (swim) all day. When we got to the beach, the tide ___ (come) in.'",
-      "lookFor": "will go (a real possibility); would swim (imagined); had come (finished before we got there).",
+      "prompt": "Say: 'Finish each sentence. If the library is open tomorrow, we ___ (go). If I were a dolphin, I ___ (swim) all day. By the time we got to the beach, the tide ___ (come) in.'",
+      "lookFor": "will go or can go (a real possibility); would swim (imagined); had come (finished before we got there).",
       "ifNotYet": "Revisit g5-l01-l04. Play If machine with two if-sentences a day, one real and one imagined, for about a week, then redo this standard's items on a new day.",
       "standards": ["L.5.1.c"],
       "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
@@ -144,7 +144,7 @@
     {
       "id": "g5-l01-check-16",
       "prompt": "Show The Trail Map. Ask: 'Tess speaks one way to Milo and another way to the ranger. Compare the two with an example of each, and explain why she changes.'",
-      "lookFor": "With Milo: everyday words such as No way, so cool, gonna, Race you. With the ranger: formal words such as Yes, ma'am, We would like, Could you please. She changes register to be respectful to an adult she has just met.",
+      "lookFor": "With Milo: everyday words such as No way, so cool, gonna, You talk different. With the ranger: formal words such as Yes, ma'am, We would like, Could you please. She changes register to be respectful to an adult she has just met.",
       "ifNotYet": "Revisit g5-l01-l07. Say one piece of news a day two ways, to a friend and to a teacher, for about a week, and name what changed, then redo this standard's items on a new day.",
       "standards": ["L.5.3.b"],
       "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
@@ -153,7 +153,7 @@
     {
       "id": "g5-l01-check-17",
       "prompt": "Say: 'Combine each pair with a pair of joining words. The museum was free. The museum was open late. And: Nico didn't bring a pencil. Nico didn't bring a notebook.'",
-      "lookFor": "The museum was not only free but also open late (or both free and open late). Nico brought neither a pencil nor a notebook.",
+      "lookFor": "The museum was not only free but also open late (or both free and open late). Nico brought neither a pencil nor a notebook (or Nico didn't bring either a pencil or a notebook).",
       "ifNotYet": "Revisit g5-l01-l02. Cut and tape one pair of repeated sentences a day with a correlative pair for about a week, then redo this standard's items on a new day.",
       "standards": ["L.5.1.e", "L.5.3.a"],
       "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",
@@ -198,7 +198,7 @@
     {
       "id": "g5-l01-check-22",
       "prompt": "Write: 'Grandma grew up on a farm, and now she lives in the city.' and 'The puppy chewed my shoe and hides under the bed.' Ask: 'Which tense change is fine, and which one is a mistake? Fix the mistake.'",
-      "lookFor": "The first is fine because the time really changes (grew up, now). The second is a slip: The puppy chewed my shoe and hid under the bed.",
+      "lookFor": "The first is fine because the time really changes (grew up, now). The second is a slip: The puppy chewed my shoe and hid under the bed (chews and hides is right too).",
       "ifNotYet": "Revisit g5-l01-l04. Read one pair of sentences a day for about a week and ask, 'Did the time really change?', then redo this standard's items on a new day.",
       "standards": ["L.5.1.d"],
       "milestone": "Secure: right without a hint. Developing: partly right, or right after one hint. Not yet: not right after a hint.",

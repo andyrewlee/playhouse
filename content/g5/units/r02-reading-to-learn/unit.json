@@ -99,7 +99,7 @@
     {
       "id": "g5-r02-check-11",
       "prompt": "Ask: 'Why might it matter that a beaver's front teeth never stop growing? The text doesn't say. Give an inference and two quotes.'",
-      "lookFor": "Cutting down trees wears the teeth down, so they need to keep growing. Quotes, word for word: \"they have front teeth that never stop growing\" and \"the beavers cut down small trees with their teeth.\"",
+      "lookFor": "Cutting down trees wears the teeth down, so they need to keep growing. Quotes, word for word: \"they have front teeth that never stop growing\" and \"the beavers cut down small trees with their teeth.\" An answer that the teeth would grow too long if beavers didn't gnaw counts too.",
       "ifNotYet": "Revisit g5-r02-l01. Ask 'What do beavers use their teeth for? What would that do to teeth?' and build an inference ladder with the two quotes. Then redo this standard's items on a new day.",
       "standards": ["RI.5.1"],
       "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
@@ -144,7 +144,7 @@
     {
       "id": "g5-r02-check-16",
       "prompt": "Ask: 'What do Rosa and Theo agree on? How is the point of view of the first four parts of the article different from both?'",
-      "lookFor": "Both enjoy beavers in some way: Rosa's grandkids love to watch them swim, and Theo loves the pond. The first four parts of the article are secondhand and explain both the good and the problems calmly, without saying I or taking a side.",
+      "lookFor": "Any one thing they share: the beavers can stay (Rosa is glad to share the creek if the water is kept off her field), or beavers are good to watch (Rosa's grandkids love to watch them swim, and Theo loves the pond). The first four parts of the article are secondhand and explain both the good and the problems calmly, without saying I or taking a side.",
       "ifNotYet": "Revisit g5-r02-l06. Star one thing two accounts share, and look for I and my in each text. Then redo this standard's items on a new day.",
       "standards": ["RI.5.6"],
       "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
@@ -162,7 +162,7 @@
     {
       "id": "g5-r02-check-18",
       "prompt": "Read: 'Beavers are the hardest-working animals on the planet.' Ask: 'What evidence does the author give for this? Which reason in the letter has the weakest evidence?'",
-      "lookFor": "None; it is a claim no one could check, and it doesn't support the point. The weakest reason is that a pond leveler would save money: the letter gives no numbers for what trapping or a pond leveler costs.",
+      "lookFor": "None; it is a claim no one could check, and it doesn't support the point. The weakest reason is that a pond leveler would save money: the letter gives no numbers for what trapping or a pond leveler costs. The second reason counts too if your child explains that it rests on only one town.",
       "ifNotYet": "Revisit g5-r02-l07. After each sentence of an ad or letter, ask 'How do they know? Could someone check it?' Then redo this standard's items on a new day.",
       "standards": ["RI.5.8"],
       "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
@@ -233,7 +233,7 @@
     {
       "id": "g5-r02-check-m2",
       "prompt": "Ask: 'Could Theo's journal be used as evidence for the first reason in Let the Beavers Stay? Does Rosa's account weaken any part of the argument?'",
-      "lookFor": "Yes: Theo's heron, wood ducks and the 14 kinds of birds support the reason that the beaver pond is good for wildlife, though it is one person's view. Rosa's account shows the pond also causes real harm, which the letter doesn't mention, though a pond leveler might fix her problem too. Watch for: does your child connect a point of view to the strength of an argument?",
+      "lookFor": "Yes: the heron and wood ducks Theo saw support the reason that the beaver pond is good for wildlife, though it is what one person saw on one morning. (The 14 kinds of birds is the same club count the letter already uses, so it isn't new evidence.) Rosa's account shows the pond also causes real harm, which the letter doesn't mention, though a pond leveler might fix her problem too. Watch for: does your child connect a point of view to the strength of an argument?",
       "ifNotYet": "Revisit g5-r02-l06 and g5-r02-l07. When you read an argument, look for a firsthand account of the same topic and ask 'Does what this person says support or question the author's reasons?' Play this for about a week, then try the mixed item again on a new day.",
       "standards": ["RI.5.6", "RI.5.8"],
       "lessons": ["g5-r02-l06", "g5-r02-l07"]

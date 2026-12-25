@@ -23,8 +23,8 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 6. **Ordered pairs and a graph (5.OA.B.3).** "Rule A is add 2 and Rule B is add 6, both starting at 0. Write four terms of each, make ordered pairs from the matching terms and graph them on a grid. What do you notice about the points?" **Answer:** (0, 0), (2, 6), (4, 12), (6, 18); a straight line from (0, 0); each second number is 3 times the first
 7. **Place the parentheses (5.OA.A.1).** Write 30 - 6 ÷ 3. "Work it out as it is. Then add parentheses so it equals 8." **Answer:** 28 as written; (30 - 6) ÷ 3 = 8
 8. **Compare without working out (5.OA.A.2).** Write (816 - 248) ÷ 4 and (816 - 248) ÷ 2. "Which is greater? Don't work them out. How do you know?" **Answer:** (816 - 248) ÷ 2, twice as large, because the same amount is split into fewer parts
-9. **Mixed: write and evaluate a nested expression (5.OA.A.1, 5.OA.A.2).** "Add 3 and 5, multiply the sum by 4, then subtract that from 50. Write one expression for this, using parentheses and brackets, then evaluate it." **Answer:** 50 - [4 × (3 + 5)] = 18
-10. **Mixed: an expression for a pattern term and its point (5.OA.A.2, 5.OA.B.3).** "Rule A is add 5 and Rule B is add 15, both starting at 0. One A term is 20. Write an expression for the matching B term without working it out. Then work it out and plot the ordered pair on a grid." **Answer:** 3 × 20 = 60; the point (20, 60)
+9. **Mixed: write and evaluate a nested expression (5.OA.A.1, 5.OA.A.2).** "Add 3 and 5, multiply the sum by 4, then subtract that from 50. Write one expression for this, using parentheses and brackets, then evaluate it." **Answer:** 50 - [4 × (3 + 5)] = 18, or 50 - [(3 + 5) × 4] = 18
+10. **Mixed: an expression for a pattern term and its point (5.OA.A.2, 5.OA.B.3).** "Rule A is add 5 and Rule B is add 15, both starting at 0. One A term is 20. Write an expression for the matching B term without working it out. Then work it out and plot the ordered pair on a grid." **Answer:** 3 × 20 (or 20 × 3) = 60; the point (20, 60)
 
 ## Record sheet
 

@@ -80,7 +80,7 @@
     {
       "id": "g5-r01-check-08",
       "prompt": "Ask: 'The Clock That Stopped and The Case of the Missing Trophy are both mysteries. What mystery features do they share? How is the clock mystery's answer different?'",
-      "lookFor": "Shared: a puzzle (the missing trophy; the stopped clock), a careful detective who collects clues (Ines with her notebook; Maya with her list), a wrong explanation (Carlos took it; the clock is haunted) and a solution at the end. Different: the clock mystery has no thief at all; its answer is about grief, why Grandma let the clock stop.",
+      "lookFor": "Shared: a puzzle (the missing trophy; the stopped clock), a careful detective who collects clues (Ines with her notebook; Maya with her list), a wrong explanation (Carlos took it; the clock is haunted) and a solution at the end. Different: in the clock mystery nothing is missing and nobody is blamed for taking anything; its answer is about grief, why Grandma let the clock stop.",
       "ifNotYet": "Revisit g5-r01-l07. Fill the mystery chart for the clock story and compare it row by row with one of the lesson's mysteries. Then redo this standard's items on a new day.",
       "standards": ["RL.5.9"],
       "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",

@@ -33,7 +33,7 @@
     {
       "id": "g5-m10-check-04",
       "prompt": "Write these names on six cards: quadrilateral, trapezoid, parallelogram, rectangle, rhombus, square. Say: 'Arrange the cards in a family tree, with the biggest family at the top and lines down to the families inside it. Explain where you put the square.'",
-      "lookFor": "Quadrilateral at the top, then trapezoid, then parallelogram, then rectangle and rhombus side by side, with square under both of them, because a square is a rectangle and a rhombus at the same time.",
+      "lookFor": "Quadrilateral at the top, then trapezoid, then parallelogram, then rectangle and rhombus side by side, with square under both of them, because a square is a rectangle and a rhombus at the same time. In these lessons a trapezoid has at least one pair of parallel sides, so parallelograms are trapezoids.",
       "ifNotYet": "Revisit g5-m10-l06. Build the tree again with real shape cards under each name card, moving each shape as far down as it can go. Play Shape Family Tree (in this unit's activities) for a week, then ask again on a new day.",
       "standards": ["5.G.B.4"],
       "lessons": ["g5-m10-l06"]
