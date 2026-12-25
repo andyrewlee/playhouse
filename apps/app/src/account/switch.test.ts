@@ -106,6 +106,16 @@ describe("changing which kid is taught", () => {
 		expect(puts.filter((put) => put.path.includes("/ivy/"))).toEqual([])
 	})
 
+	test("ends on the new kid's day, or on their own page when the device was handed over meanwhile", async () => {
+		const ends = async (from: string, to: string) => {
+			location.hash = from
+			await run(switchKid(to).pipe(Effect.provide(accountLayer)))
+			return location.hash
+		}
+		expect(await ends("#/progress", "ivy")).toBe("#/today")
+		expect(await ends("#/child", "wren")).toBe("#/child")
+	})
+
 	test("when the connection drops at any step, the first kid's work is whole and still theirs", async () => {
 		for (const path of [/\/state$/u, /\/version$/u]) {
 			down = path

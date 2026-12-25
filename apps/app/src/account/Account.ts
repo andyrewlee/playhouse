@@ -532,7 +532,8 @@ export const switchKid = (id: string) =>
 		yield* sendHere(yield* signedIn)
 		yield* activate(yield* signedIn, id, true)
 		yield* Effect.sync(() => {
-			location.hash = "#/today"
+			// "Hand to child" may have been pressed meanwhile: a child who has the device gets their own page
+			if (location.hash !== "#/child") location.hash = "#/today"
 		})
 		yield* reload
 	}).pipe(
