@@ -148,7 +148,9 @@ export function screenProblems(s: Screen): string[] {
 				s.model.kind === "lines" ||
 				(s.model.kind === "number-line" && s.model.xs)
 			)
-				p.push(`model ${s.model.kind} can be shown but not set; use it in a choose screen`)
+				p.push(
+					`model ${s.model.kind === "number-line" ? "line plot (xs)" : s.model.kind} can be shown but not set; use it in a choose screen`,
+				)
 			if (s.model.kind === "array" && (s.model.rows > 10 || s.model.columns > 10))
 				p.push("model array can be built up to 10 by 10")
 			break
