@@ -50,6 +50,20 @@ The step to watch is the 5. It isn't given, so you have to work it out from the 
 - **Saying "24 feet" instead of "24 square feet".** "Feet" is what the ruler said. Run a finger along the edge for feet, and rub your palm over the floor for square feet.
 - **Using the full height for a small part of an L shape.** The big number is written on the drawing, so they use it. Ask them to trace the edges of *just this piece* and label those first.
 
+## When your child does it another way
+
+The L-shaped room can be cut in other ways, and each one gives 43 square feet.
+
+- **Right: cutting across.** The bottom strip is 9 by 3, which is 27. Above it is a piece 4 by 4, which is 16. 27 + 16 = 43.
+- **Right: filling in the corner and taking it away.** The whole box is 9 by 7, which is 63. The empty corner is 5 by 4, which is 20. 63 - 20 = 43.
+- **Right: counting the squares,** one by one or a row at a time. It's slow, and it never lies.
+
+For a plain rectangle such as 6 by 8, your child may split either side, or find 3 × 8 = 24 and double it.
+
+- **Not right: using both long sides.** "4 × 7 is 28 and 9 × 3 is 27, so it's 55." Each of those is a real rectangle in the room, but they overlap. The 4 by 3 corner was counted twice.
+
+To test any way of cutting, color each piece a different color. Every square should have one color, and only one.
+
 ## Try it yourself
 
 1. A rug is 5 feet by 8 feet. What is its area?

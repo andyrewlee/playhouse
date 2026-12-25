@@ -52,6 +52,24 @@ Think out loud: "If one long side is 9, the opposite side is 9 as well. That's 1
 - **"A square isn't a rectangle. Rectangles are long."** Every rectangle they've been shown *was* long. Give them the rule and an index card to test the corners, and let the shape prove itself.
 - **"Those can't be fourths. They're different shapes."** They've learned that fair parts look the same. Count the grid squares in each part. If the counts match, the shares are fair.
 
+## When your child does it another way
+
+For the fence around an 8 by 3 yard, all of these give 22:
+
+- **Right: adding side by side.** 8 + 3 + 8 + 3.
+- **Right: adding once and doubling.** 8 + 3 is 11, and 11 × 2 is 22.
+- **Right: doubling first.** 8 × 2 is 16, 3 × 2 is 6, and 16 + 6 is 22.
+
+For the rectangle with 26 inches around it and a side of 9:
+
+- **Right: cutting the fence in half.** Half of 26 is 13, which is one long side and one short side. 13 - 9 = 4.
+
+And a method that looks careful but isn't right:
+
+- **Not right: counting the squares along the edge.** On grid paper, an 8 by 3 rectangle has 18 squares around its border. But the fence runs along the *outside* of those squares, and each corner square touches it on two sides. Count the edges, not the squares.
+
+With shapes, more than one name can be right. If your child calls a square a rectangle or a rhombus, they know something many adults forget.
+
 ## Try it yourself
 
 1. What are the perimeter and the area of a 4 by 6 rectangle, in inches?

@@ -46,6 +46,18 @@ Notice there was no trick and no cross-multiplying. If your child can say those 
 - **Counting marks instead of spaces on a number line.** Counting things means touching things, so children touch the little lines, including the one at 0. Have them hop a finger and count hops.
 - **Comparing pieces of different wholes.** Half of a small pizza can be less than a third of a large one. When an answer seems odd, check that both fractions are parts of the same-size whole.
 
+## When your child does it another way
+
+Your child may compare fractions without the words these lessons use.
+
+- **Right: asking how far from a whole.** 5/6 is one sixth short of 1, and 3/6 is three sixths short. So 5/6 is more.
+- **Right: using a half.** 2/8 is less than a half, and 2/3 is more than a half. So 2/3 is more.
+- **Right: seeing that the top is half of the bottom.** 2/4, 3/6 and 4/8 all equal 1/2.
+- **Right, but it hides the reason: cross-multiplying.** For 2/3 and 2/8, 2 × 8 is 16 and 2 × 3 is 6, so 2/3 is more. If you learned this, it isn't wrong. Let your child reason about the size of the pieces first, because that is what this unit is for.
+- **Not right: counting the pieces that are missing.** "2/3 has one piece missing, and 3/4 has one piece missing, so they're equal." The missing pieces aren't the same size. A fourth is smaller than a third, so 3/4 is closer to the whole.
+
+To test an answer, cut two strips of the same length and lay them side by side.
+
 ## Try it yourself
 
 1. A ribbon is cut into 6 equal parts and you take 5. What fraction do you have, and how much is left?

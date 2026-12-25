@@ -53,6 +53,18 @@ Think out loud: "What do I know already? The total, 24, and the size of a group,
 - **Writing 6 ÷ 24.** For years they've heard "take the small one from the big one" and adding works in either order, so order seems not to matter. Ask, "What did we start with?" and write that first.
 - **Giving a number with no meaning.** They did the calculation, so the job feels finished. But "4" could be pages or stickers. Ask them to answer in a full sentence.
 
+## When your child does it another way
+
+You may have learned to divide with facts alone. Here are other ways to do 48 ÷ 6.
+
+- **Right: taking away 6 again and again,** and counting how many times. It takes 8.
+- **Right: taking a big piece first.** 5 sixes are 30. That leaves 18, which is 3 more sixes. 5 + 3 = 8.
+- **Right: splitting the total.** 48 is 30 and 18. 30 ÷ 6 is 5, and 18 ÷ 6 is 3. Together that's 8.
+- **Right: dividing twice.** Half of 48 is 24, and 24 ÷ 3 is 8. Dividing by 2 and then by 3 is the same as dividing by 6.
+- **Not right: splitting the 6.** "6 is 4 and 2. 48 ÷ 4 is 12, 48 ÷ 2 is 24, and that makes 36." You can split what is being shared. You can't split the number of people who share it.
+
+One test works for every method: multiply back. 6 × 8 is 48, and 6 × 36 is far more than 48.
+
 ## Try it yourself
 
 1. Make up a sharing story and a grouping story for 20 ÷ 5.

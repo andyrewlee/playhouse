@@ -45,6 +45,24 @@ Think out loud: "Three fourths is close to 1, and two fifths is a little under a
 - **Trading a whole for 10 pieces.** That's how it worked in subtraction for years. Here a whole is 12 twelfths, or 8 eighths. Ask "How many of these pieces make one?"
 - **Flipping the subtraction to avoid a trade.** In 3 1/4 - 1 1/2, they take 1/4 from 1/2 instead. Act it out: which amount are we giving away?
 
+## When your child does it another way
+
+For 3/4 + 2/5, all of these are right:
+
+- **Any size of piece that fits both.** Fortieths give 30/40 + 16/40 = 46/40. That's 1 6/40, the same as 1 3/20.
+- **The "butterfly", or cross-multiplying.** 3 × 5 is 15, 2 × 4 is 8, and 4 × 5 is 20, so 23/20. If your child does this, ask what the 15 and the 8 count. They're twentieths, just as in the lesson.
+- **Decimals, when they come out neatly.** 0.75 + 0.4 = 1.15, and 0.15 is 3/20.
+
+For 4 1/3 - 1 3/4:
+
+- **Right: changing both to top-heavy fractions.** 13/3 - 7/4 is 52/12 - 21/12 = 31/12, or 2 7/12.
+- **Right: counting up.** 1/4 more is 2, and 2 1/3 more is 4 1/3. 1/4 + 2 1/3 = 2 7/12.
+- **Right: moving both numbers.** Add 1/4 to each: 4 7/12 - 2 = 2 7/12.
+
+One to stop:
+
+- **Not right: changing only the bottoms.** 3/4 + 2/5 becomes 3/20 + 2/20 = 5/20. That's a quarter, which is less than the 3/4 you started with.
+
 ## Try it yourself
 
 1. What is 1/6 + 3/8?

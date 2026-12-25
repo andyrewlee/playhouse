@@ -44,6 +44,18 @@ Think out loud: "I'm dividing, so the answer gets smaller. A thousand is three t
 - **"10³ is 30."** Two numbers side by side look like something to multiply. Ask them to write out the tens: 10 × 10 × 10.
 - **Rounding in a chain.** To round 5.349 to the nearest tenth, they make it 5.35 and then 5.4. Each step feels careful. But 5.349 sits before the halfway mark of 5.35, so it rounds to 5.3. Look at one digit only.
 
+## When your child does it another way
+
+You may have learned to "move the decimal point". It's right. To multiply 4.25 by 100, the point goes two places to the right: 425. The lessons say the *digits* move to the left, because that explains why each one is now worth more. Either way, ask which direction makes sense. Times 100 must be bigger.
+
+- **Right: one step at a time.** 52 ÷ 1,000 is 5.2, then 0.52, then 0.052.
+- **Right: writing a fraction first.** 52 ÷ 1,000 is 52/1,000, or fifty-two thousandths. That's 0.052.
+- **Right: breaking a decimal into places.** 0.036 is 3 hundredths and 6 thousandths. It's also 36 thousandths.
+- **Right: rounding by the rule.** Look only at the next digit. 5 or more goes up.
+- **Not right: multiplying only the part before the point.** "3.6 × 10 is 30.6." The 6 tenths have to grow too. Ten groups of 6 tenths is 6 wholes, so it's 36.
+
+A quick test is to round first. 3.6 is nearly 4, and 4 × 10 is 40. So 36 fits, and 30.6 is too small.
+
 ## Try it yourself
 
 1. What are 3.08 × 100 and 45 ÷ 1,000?

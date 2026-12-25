@@ -45,6 +45,24 @@ Think out loud: "It looks prime. But looks don't count, so I'll test it. Does 2 
 - **"It's odd, so it's prime."** The first odd numbers they try, 3, 5 and 7, really are prime. Then comes 9. Have them build 9 with squares and see 3 rows of 3.
 - **Finding the rule from the first jump.** 5, 10 could be "add 5", so they stop looking. If the next number is 20, it's "double". Check every jump.
 
+## When your child does it another way
+
+To find the factor pairs of 24, the lessons try 1, 2, 3 and so on. Other ways work too.
+
+- **Right: halving one and doubling the other.** From 4 × 6 you get 2 × 12 and 1 × 24, and also 8 × 3. But for some numbers this misses a pair. From 4 × 9 it never reaches 3 × 12. So use it to start, then check the list in order.
+
+To decide whether a number from 11 to 100 is prime:
+
+- **Right: trying only 2, 3, 5 and 7.** If none of them goes in, it's prime. There's no need to try 4 or 6, since anything they divide can also be divided by 2.
+- **Right: adding the digits to test for 3.** For 51, 5 + 1 is 6, and 3 goes into 6, so 3 goes into 51. This may be a trick you remember.
+
+For the 5 toothpick squares:
+
+- **Right: seeing it another way.** One toothpick to start and 3 for each square is 1 + 5 × 3 = 16.
+- **Not right: 5 × 4 = 20.** It counts every shared side twice. Four sides are shared, so 20 - 4 = 16.
+
+When two ways give different answers, build a small one and count.
+
 ## Try it yourself
 
 1. List all the factor pairs of 18.

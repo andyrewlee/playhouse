@@ -40,6 +40,24 @@ Think out loud: "Something is being shared: a quarter, split three ways. (1/4) �
 - **"5 ÷ (1/2) is 2 1/2."** The words "divide" and "half" together sound like "cut in half". Ask "How many half-dollars would you get for $5?" and let them count to 10.
 - **Writing the two numbers in the wrong order.** For a quarter of a lasagna shared by 2, some children write 2 ÷ (1/4), since bigger numbers have usually gone first. Ask what is being shared. That comes first.
 
+## When your child does it another way
+
+"Flip and multiply" is right. 6 ÷ (1/3) is 6 × 3 = 18. If your child already knows it, let them use it to check, and ask for a picture that shows why. These are right as well:
+
+- **Changing the whole number into the same pieces.** 6 is 18 thirds, and 18 thirds hold 18 servings of one third.
+- **Counting how many fit.** 3 in the first cup, 6 in two cups, 9 in three.
+
+For (1/4) ÷ 3:
+
+- **Right: cutting the quarter into pieces you can share.** 1/4 is 3/12. Shared by 3, that's 1/12 each.
+- **Right: using a clock.** A quarter of an hour is 15 minutes. Shared by 3, that's 5 minutes, and 5 minutes is 1/12 of an hour.
+
+One to stop:
+
+- **Not right: flipping the wrong number.** 6 ÷ (1/3) becomes 1/6 × 1/3 = 1/18. You had 6 cups of cereal. You can't have less than one serving.
+
+Any answer can be checked by multiplying: servings times the size of a serving should give back the amount you had.
+
 ## Try it yourself
 
 1. What is (1/5) ÷ 2? Check it by multiplying.

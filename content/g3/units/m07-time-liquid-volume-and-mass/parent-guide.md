@@ -46,6 +46,21 @@ Think out loud: "I want a clock time, and it's after 4:35. First I'll hop to the
 - **Reading 4:58 as 5:58.** The short hand is so close to the 5 that 5 looks like the answer. Ask, "Has it got there yet?"
 - **Using kilograms for anything big.** Big things are often heavy, so size and mass get mixed up. Hand your child a pillow and a can of beans and ask which pulls down harder.
 
+## When your child does it another way
+
+For the time from 2:45 to 3:20, all of these give 35 minutes:
+
+- **Right: counting by 5s** around the clock.
+- **Right: going an hour ahead and coming back.** From 2:45 to 3:45 is 60 minutes. That's 25 too many, so it's 35.
+- **Right: trading an hour for 60 minutes.** 3:20 is the same as 2 hours and 80 minutes. 80 - 45 = 35. You may have learned to do it in columns this way.
+- **Not right: using only the minutes.** "45 - 20 is 25." That ignores the hour that passed. From 2:45, 25 minutes gets you only to 3:10.
+
+The same works for finding an end time. For 50 minutes after 4:35, add an hour to get 5:35 and go back 10 minutes: 5:25.
+
+Your child may also say the time as "quarter to three" or "15 minutes to 3". Both mean 2:45, and both are right.
+
+To check any answer, start a clock at the first time, turn the hands by the answer, and see where you land.
+
 ## Try it yourself
 
 1. How many minutes is it from 11:52 to 12:21?

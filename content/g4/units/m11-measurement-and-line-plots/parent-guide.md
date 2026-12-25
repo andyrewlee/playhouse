@@ -59,6 +59,24 @@ Think out loud: "Liters and milliliters, so they don't match. The smaller unit i
 - **Multiplying everything by 100.** It works for meters and for cents, so it feels like *the* converting number. Ask first, "How many of these fit in one of those?" and point at a clock or a bottle.
 - **"A quarter of an hour is 25 minutes."** A quarter means 25 with money. Fold a paper clock into four and count the minutes in one part.
 
+## When your child does it another way
+
+For the 2-liter jug with six cups of 250 milliliters poured out, the lessons change everything to milliliters. These are right too:
+
+- **Counting in cups.** Four cups of 250 make a liter, so the jug holds 8. Six are gone, and 2 are left: 500 milliliters.
+- **Staying in liters.** 250 milliliters is 1/4 liter. Six of those is 1 1/2 liters, so 1/2 liter is left.
+
+For the garden that is 30 meters around and 9 meters long:
+
+- **Right: halving first.** One length and one width make 15. 15 - 9 = 6.
+
+With time, watch the last step:
+
+- **True, but not finished:** 1 hour 45 minutes and 30 more minutes is 1 hour 75 minutes. Trade 60 of those minutes for an hour: 2 hours 15 minutes.
+- **Not right: writing 1 hour 45 minutes as 145 minutes.** That would be true if an hour had 100 minutes. It's 60 + 45 = 105.
+
+If your child makes a table of units (1 pound, 16 ounces; 2 pounds, 32 ounces) and reads the answer from it, that's good thinking, not a shortcut.
+
 ## Try it yourself
 
 1. How many ounces are in 3 pounds?

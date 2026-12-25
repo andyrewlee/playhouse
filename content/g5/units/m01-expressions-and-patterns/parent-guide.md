@@ -42,6 +42,22 @@ Rewriting the line after every step is the skill. It feels slow, and it prevents
 - **Multiplying only the nearest number.** In 2 × [5 + 12], the 2 sits right beside the 5, so they pair up. Say, "The 2 is waiting for the whole bracket."
 - **Explaining a pattern with only one pair.** Seeing 2 and 8, a child may say "6 more", which is true just that once. Ask them to test the idea on the next pair, 4 and 16.
 
+## When your child does it another way
+
+If you remember the order of operations as PEMDAS or BODMAS, it's the same agreement. But the letters mislead many people.
+
+- **Not right: always multiplying before dividing.** They're equals, so go from left to right. 18 ÷ 3 × 2 is 6 × 2 = 12, not 18 ÷ 6 = 3.
+- **Not right: always adding before subtracting.** 10 - 4 + 3 is 6 + 3 = 9, not 10 - 7 = 3.
+
+These are all fine:
+
+- **Right: multiplying each part inside the group.** For 2 × [5 + 12], 10 + 24 is 34, the same as 2 × 17.
+- **Right: turning a sum around.** (5 + 2) × 3 says the same as 3 × (5 + 2).
+- **Right: parentheses inside parentheses.** Brackets only make the groups easier to see.
+- **Right: describing a pattern the other way round.** "The second number is 4 times the first" and "the first is a fourth of the second" are both true.
+
+To settle an argument about order, make up a story. 10 dollars, spend 4, then find 3: you have 9.
+
 ## Try it yourself
 
 1. Evaluate 40 - [2 × (3 + 5)].

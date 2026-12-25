@@ -53,6 +53,18 @@ Think out loud: "47 is almost 50, so this should be a bit under 300. I'll split 
 - **Losing the size of the tens.** For 6 × 47 they write 24 + 42, since the digit they see is a 4. Ask, "Is that 4, or 4 tens?"
 - **"19 × 6 is 120 minus 1."** They know 19 is one less than 20. One less *what*? One less group of 6. Drawing the last group and crossing it out helps.
 
+## When your child does it another way
+
+You probably learned to multiply in two rows. For 34 × 26, that's 34 × 6 = 204 and 34 × 20 = 680, which add up to 884. It's right, and it's the goal in Grade 5. Your child's four boxes hold the same numbers: 204 is 180 and 24, and 680 is 600 and 80.
+
+- **Right: a list with no boxes.** 600, 180, 80, 24.
+- **Right: the lattice.** It's a grid with slanted lines, taught in some schools. It keeps the tens and ones in their own stripes.
+- **Right: going past and coming back.** 35 × 26 is 910. Take away one 26, and it's 884.
+- **Right: halving one and doubling the other.** 17 × 52 is 884 too.
+- **Not right: moving some from one number to the other.** "Take 4 from the 34 and give it to the 26. 30 × 30 is 900." That works when you add. When you multiply, it changes the answer.
+
+To test a method you don't know, try it on something small. 4 × 2 is 8. Move one across and you get 3 × 3, which is 9.
+
 ## Try it yourself
 
 1. Work out 30 × 70 by thinking in tens.

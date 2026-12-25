@@ -55,6 +55,23 @@ Think out loud: "10 groups of 6 is 60. I only want 9 groups, so I take away one 
 - **"? ÷ 6 = 7, so it's 13."** Faced with an odd-looking equation, children grab the two numbers and add. Ask whether the hidden number is the whole pile or just one part.
 - **"5 × 80 is 40."** They remember a rule about one zero, see one already, and stop. Saying "40 tens" out loud puts things right.
 
+## When your child does it another way
+
+Any road to a fact is fine while your child is still learning it. For 7 × 8, all of these are right:
+
+- **From a square fact.** 7 × 7 is 49, and one more 7 is 56.
+- **Doubling three times.** 7, 14, 28, 56. This works for all the 8s.
+- **Going down from 10.** 10 × 8 is 80. Take away 3 × 8 = 24, and 56 is left.
+
+Two tricks you may know yourself:
+
+- **Right: 9s on your fingers.** For 9 × 4, fold down the 4th finger. There are 3 fingers before it and 6 after it: 36. It works from 9 × 1 to 9 × 10.
+- **Right for now: "add a zero".** 4 × 30 is 12 with a zero on the end. That's true for whole numbers, but it will fail with decimals in Grade 5. Ask for the reason too: 12 *tens*.
+
+And one to watch for:
+
+- **Not right: adding the wrong group.** "7 × 7 is 49, so 7 × 8 is 49 + 8 = 57." There is one more 7, not one more 8. An array of 7 rows shows why: each row grew by one.
+
 ## Try it yourself
 
 1. Use 5 × 8 to work out 6 × 8.

@@ -49,6 +49,19 @@ Think out loud: "First a guess. That's about 500 - 300, so the answer should be 
 - **Rounding 449 to 450, and then to 500.** Each step looks right alone. But 449 is below 450, so the nearest hundred is 400. Round the original number once.
 - **Using 500 + 269 for 498 + 267.** They remember making 500, but not that the 2 had to come *from* the other pile. Use two piles of pennies and slide 2 across.
 
+## When your child does it another way
+
+Adults learned to subtract in many ways, and children invent more. For 503 - 268, all of these give 235:
+
+- **Right: counting up.** From 268, 2 more is 270, 30 more is 300, and 203 more is 503. 2 + 30 + 203 = 235.
+- **Right: taking away in parts.** 503 - 200 is 303, less 60 is 243, less 8 is 235.
+- **Right: moving both numbers.** Add 2 to each: 505 - 270 = 235.
+- **Right: "borrow and pay back".** Many countries teach it. You add ten to the top number in one column and a 1 to the bottom number in the next. Both numbers grow by the same amount, so the gap stays the same.
+- **Right for adding: starting on the left.** 347 + 285 is 500, then 120, then 12: 632.
+- **Not right: moving the numbers opposite ways to subtract.** For 602 - 198, "take 2 from 602 and give it to 198: 600 - 200 = 400". That works for adding. For subtracting, both must move the same way: 604 - 200 = 404.
+
+To test any subtraction, add back.
+
 ## Try it yourself
 
 1. Round 682 to the nearest ten and to the nearest hundred.

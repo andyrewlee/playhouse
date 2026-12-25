@@ -53,6 +53,20 @@ Think out loud: "About how much? 600 ÷ 4 is 150, so a bit over 150."
 - **Stopping with too much left over.** 87 ÷ 6 = 13 R9 even passes the multiply-back check. But 9 is enough to give everyone one more. Look at the remainder beside the divisor every time.
 - **Splitting into parts that don't divide.** For 156 ÷ 6 they pick 100 and 56, because that's how we split numbers when multiplying. Write a short list first, 60, 120, 180, and choose from it.
 
+## When your child does it another way
+
+If you learned long division, with its divide, multiply, subtract and bring down, you know the short way to write these same trades. It's right, and it's the goal in Grade 6. For now your child should be able to say what is being shared at each step.
+
+Here are other ways to do 629 ÷ 4:
+
+- **Right: taking out easy groups.** 100 fours are 400, which leaves 229. 50 fours are 200, which leaves 29. 7 fours are 28. That's 157, with 1 left over.
+- **Right: short division,** with small leftover numbers squeezed in between the digits.
+- **Right: halving twice,** when you divide by 4. Half of 96 is 48, and half of that is 24.
+- **Right: another layout.** People from other countries may put the numbers in different places. The sharing is the same.
+- **Not right: writing the remainder after a decimal point.** 157 R1 is not 157.1. The 1 still has to be shared by 4, and that gives 1/4 each, not 1/10.
+
+To test any method, multiply back and add what was left: 157 × 4 + 1 = 629.
+
 ## Try it yourself
 
 1. What is 2,400 ÷ 6? Say it in hundreds.

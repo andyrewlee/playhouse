@@ -53,6 +53,19 @@ Think out loud: "That's 6 groups of 8. I don't remember it, so I'll break up the
 - **"6 × 7 is 6 × 5 plus 2."** They split the 7 correctly, then forget that every row has those 2 extra. Cover the first part of the array and ask what is left: 6 rows of 2, not just 2.
 - **"8 × 3 must be more than 3 × 8, because it starts with 8."** In counting, bigger numbers do mean more. Let them turn a real array and count it again.
 
+## When your child does it another way
+
+There are many good ways to reach 6 × 8, and your child may use one you never learned.
+
+- **Right: counting by 8s.** 8, 16, 24, 32, 40, 48. It's slow, but it's sound.
+- **Right: splitting the 6.** 5 groups of 8 is 40, and 1 more group of 8 makes 48.
+- **Right: doubling.** 3 × 8 is 24, so 6 × 8 is twice that.
+- **Right: going past and coming back.** 6 × 10 is 60. Each group got 2 too many, so take away 6 × 2 = 12.
+- **The same total, a different picture:** 3 × 4 drawn as 4 groups of 3. Some families and some schools read it that way. In these lessons the first number is how many groups, so ask what each number stands for.
+- **Not right: splitting both numbers and matching up the halves.** 6 is 3 and 3, and 8 is 4 and 4, so "3 × 4 and 3 × 4, that's 24".
+
+If you aren't sure about a method, draw the rows and see whether every dot was counted once. In that last one, half the dots are missing.
+
 ## Try it yourself
 
 1. Draw or imagine 5 rows of 6 chairs. What is the times fact, and how many chairs are there?

@@ -49,6 +49,25 @@ Think out loud: "*Thousand* is where the comma goes. Before it, sixty: 60. After
 - **"99,999 is bigger than 105,000."** All those 9s look enormous. Count the digits before looking at them.
 - **Sticking at a 9 when rounding.** To the nearest thousand, 9,602 goes up, and "nine thousand and one more" seems to have nowhere to go. Count aloud: 8,000, 9,000, 10,000. There it is.
 
+## When your child does it another way
+
+To round 67,512 to the nearest ten thousand:
+
+- **Right: the rule many of us learned.** Look only at the digit to the right of the place you want. Here it's 7, which is 5 or more, so go up to 70,000. The halfway number in the lessons is the reason that rule works.
+- **Right: a number line,** with 60,000 at one end, 70,000 at the other and 65,000 in the middle.
+
+Big numbers can be said and written in more than one way:
+
+- **Right: another name for the same amount.** 4,500 is 4 thousands and 5 hundreds. It's also 45 hundreds.
+- **Right in other places:** 67.512 or 67 512. Many countries use a point or a space where we use a comma. Use the comma here, so nobody mistakes it for a decimal.
+
+To compare two numbers:
+
+- **Right: writing one under the other,** lined up on the right.
+- **Not right: looking only at the first digit.** "9,800 is more than 12,000, because 9 is more than 1." The 9 is 9 thousands. The 1 is a *ten* thousand.
+
+When a method seems odd, ask, "What is that digit worth?"
+
 ## Try it yourself
 
 1. Read this aloud: 300,018.

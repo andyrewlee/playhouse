@@ -46,6 +46,24 @@ Think out loud: "One layer of inch cubes on the bottom is 12 × 6 = 72 cubes. It
 - **Stopping at length × width.** For years, that was the end of the problem. Ask "You've filled the bottom. Is the box full?"
 - **Multiplying the longest, widest and tallest measurements of an L shape.** That fills in the missing corner as if it were solid. Sketch the big box around the shape and color the empty part.
 
+## When your child does it another way
+
+For the planter that is 12 by 6 by 8, the lessons build it from the bottom up. Other ways are right too.
+
+- **Right: multiplying in any order.** 6 × 8 is 48, and 48 × 12 is 576. That counts the cubes in one slice at the end, and there are 12 slices.
+- **Right: choosing an easy pair first.** For a box 5 by 7 by 2, 5 × 2 is 10, and 10 × 7 is 70.
+
+For the step-shaped stand:
+
+- **Right: filling in the empty corner and taking it away.** The whole box is 8 × 3 × 6 = 144. The missing part is 5 × 3 × 4 = 60. 144 - 60 = 84.
+
+And two that look careful but answer something else:
+
+- **Not right: adding the three measurements.** 12 + 6 + 8 is 26. That's a length, not a space.
+- **Not right: adding up the six faces.** They come to 432 *square* inches. That's how much paper would wrap the planter, not how much soil would fill it.
+
+If you aren't sure, try the method on a box so small you can build it. A box 2 by 2 by 3 has 12 cubes. Does the method say 12?
+
 ## Try it yourself
 
 1. A box is 7 cm by 4 cm by 3 cm. What is its volume?

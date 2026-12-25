@@ -53,6 +53,19 @@ Think out loud: "First, a guess. It's wider than 90 but nowhere near a straight 
 - **Reading the wrong row.** The first number they see looks official, so they write 60 for an angle that is plainly wide. Hold the corner of an index card up to it first, and say "narrower" or "wider".
 - **"A quarter turn is 25 degrees."** A quarter goes with 25 for money and percents. But this whole is 360, not 100. Fold a paper circle in four and work out 360 ÷ 4 together.
 
+## When your child does it another way
+
+There is more than one good way to find an angle.
+
+- **Right: starting somewhere other than zero.** If one side of the angle is at 30 on the protractor and the other is at 90, the angle is 90 - 30 = 60°. Both numbers have to come from the same row.
+- **Right: measuring the other part.** If a straight line is split and one part is 60°, the other is 180 - 60 = 120°.
+- **Right: adding up.** For a square corner with 35° used, "35 and what makes 90?" gives 55, the same as subtracting.
+- **Right: thinking in parts of a circle.** From 12 to 4 on a clock is 4 of the 12 parts, or a third of the way around. A third of 360° is 120°.
+- **Right: comparing with a folded corner.** Fold the square corner of a sheet of paper in half, and you have 45° to compare with.
+- **Not right: putting the bottom edge of the plastic on the angle.** On many protractors the zero line is a little above the edge. The center *mark* goes on the vertex, and the zero *line* goes along one side.
+
+If a measurement surprises you, hold up a square corner. Is the angle wider or narrower?
+
 ## Try it yourself
 
 1. How many degrees is three quarters of a turn?

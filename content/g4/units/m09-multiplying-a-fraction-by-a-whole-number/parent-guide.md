@@ -46,6 +46,19 @@ Think out loud: "Three plates, each with 2 fifths on it. How many fifths altoget
 - **Putting 15/4 between 15 and 16.** The 15 is the number that catches their eye. List the wholes first: 4/4, 8/4, 12/4, 16/4. Then find its place.
 - **Adding, because there are two numbers.** "4 people, 2/3 cup each" turns into 4 + 2/3. Ask, "Does the 2/3 happen once, or once for every person?"
 
+## When your child does it another way
+
+For 5 laps of 3/4 of a mile, all of these give 15/4, or 3 3/4 miles:
+
+- **Right: adding five times.** 3/4 + 3/4 + 3/4 + 3/4 + 3/4.
+- **Right: going past and coming back.** 5 whole miles, less 5 fourths, is 3 3/4.
+- **Right: putting the 5 over 1.** 5/1 × 3/4 = 15/4. You may have learned it this way. It gives the same answer. Ask what the 5 means, so that it doesn't become only a rule.
+- **Right, when it divides evenly: dividing first.** For 8 × 3/4, a fourth of 8 is 2, and three of those is 6.
+- **Right: leaving 15/4 as it is,** unless the question asks for a mixed number.
+- **Not right: joining the two numbers.** "5 times 3/4 is 5 3/4." That's 5 *and* 3/4, which is adding. Five laps that are each shorter than a mile can't be more than 5 miles.
+
+That last question works for any method: is each lap more than a mile or less? Then is the total more than 5 or less?
+
 ## Try it yourself
 
 1. Write 7/8 as a whole number times a unit fraction.

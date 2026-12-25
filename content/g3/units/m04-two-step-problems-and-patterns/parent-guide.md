@@ -49,6 +49,18 @@ Think out loud: "The question is what's left. To find that, I need what she spen
 - **"18 + 6 × 2 is 48."** We read from left to right, so it's natural to calculate that way too. Have them circle the multiplying part first.
 - **"It worked three times, so it always works."** In daily life, three times is pretty good evidence. In math it takes a reason. Ask, "Could there be a number you haven't tried?"
 
+## When your child does it another way
+
+Take Tia, who has 40 dollars and buys 4 books at 7 dollars each. The answer is 12, and there are several ways to get there.
+
+- **Right: taking away one book at a time.** 33, 26, 19, 12.
+- **Right: two short equations.** 4 × 7 = 28, and then 40 - 28 = 12. One long equation is a goal of this unit, but it isn't the only right way to solve the story.
+- **Right: a drawing.** A bar for 40 with four 7s cut off it shows what is left.
+- **A right answer, written wrongly.** For 3 packs of 8 stickers with 5 given away, 3 × 8 = 24 - 5 = 19. Children use the equal sign to mean "and next". But it says both sides are the same, and 3 × 8 isn't 19. Ask for two lines.
+- **Not right: going straight along.** 40 - 4 × 7 becomes 36 × 7 = 252.
+
+The story is the best test. Can you start with 40 dollars, buy books and have 252 left?
+
 ## Try it yourself
 
 1. There are 28 children in teams of 4. Then 2 more teams arrive. How many teams are there? What was the hidden question?

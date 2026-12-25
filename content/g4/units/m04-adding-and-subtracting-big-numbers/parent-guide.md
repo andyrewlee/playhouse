@@ -48,6 +48,18 @@ Think out loud: "Estimate first: 4,000 minus about 1,300 is near 2,700."
 - **Turning every zero into 10.** They remember to break the big one, but not that each place passes some along. Ask of every zero, "Did this place lend one too?" If it did, it keeps 9.
 - **Trusting an answer because it's near the estimate.** Close feels right. But one small slip can still be close. Add back to be sure.
 
+## When your child does it another way
+
+By the end of this unit your child should be able to use the usual written method. These other ways are right as well, and they make good checks. For 4,000 - 1,265:
+
+- **Right: taking 1 from both numbers.** 3,999 - 1,264 = 2,735. No trades at all.
+- **Right: counting up.** From 1,265, 35 more is 1,300, 700 more is 2,000, and 2,000 more is 4,000. That's 2,735.
+- **Right: "borrow and pay back".** You may have learned to put a small 1 on the *bottom* number in the next column, not to cross out the top one. It's taught in many countries, and it always works.
+- **Right: the small 1 in another spot.** Some people write the carried 1 under the line, or only keep it in mind.
+- **Not right: fixing the wrong way.** "1,265 is nearly 1,300. 4,000 - 1,300 is 2,700, and 35 less is 2,665." They took away 35 too *much*, so they have to give 35 back: 2,735.
+
+Whatever the method, add back. 2,665 + 1,265 is only 3,930.
+
 ## Try it yourself
 
 1. Add 5,206 + 38,471.

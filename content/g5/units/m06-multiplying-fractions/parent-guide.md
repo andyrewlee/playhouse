@@ -42,6 +42,22 @@ Think out loud: "Three fourths of two thirds. I'm taking part of 2/3, so the ans
 - **Taking away the top number.** For "3/4 of 24", a child says 21. The 3 looks like 3 things. Deal 24 crackers into 4 bowls and take 3 of the *bowls*: 18.
 - **Counting only the shaded part as the whole.** They shade 4/5 of a page, take 2/3 of it and say 8/12. The 12 is just the shaded pieces. Ask "How many pieces would cover the entire page?" There are 15, so it's 8/15.
 
+## When your child does it another way
+
+For 3/4 × 2/3, your child may not draw a picture or multiply straight across.
+
+- **Right: canceling first,** as many of us learned. A 3 on top and a 3 on the bottom make 1, and 2/4 is left.
+- **Right: turning it around.** 2/3 of 3/4 is 2 of the 3 fourths, so 2/4.
+- **Right, but the long way: matching the bottoms first.** 9/12 × 8/12 = 72/144, which is 1/2. You need matching pieces to add, not to multiply.
+- **Not right: matching the bottoms and keeping them.** 9/12 × 8/12 is not 72/12. That's 6, and part of a part can't be 6 wholes.
+
+For a whole number or a mixed number:
+
+- **Right: multiplying first or dividing first.** 2/3 of 12 is 12 × 2 ÷ 3, or 12 ÷ 3 × 2. Both are 8.
+- **Right: taking the whole and the part separately.** For 2 1/2 × 3/5, 2 × 3/5 is 6/5, and 1/2 × 3/5 is 3/10. Together they're 15/10, or 1 1/2.
+
+The test for any of them is size. Are you multiplying by less than 1? Then the answer should shrink.
+
 ## Try it yourself
 
 1. Four people share 5 sandwiches equally. How much does each get?

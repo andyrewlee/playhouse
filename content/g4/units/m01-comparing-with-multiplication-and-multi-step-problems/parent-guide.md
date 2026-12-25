@@ -55,6 +55,22 @@ Think out loud: "It says *times*, so I might want to multiply. Wait. Who is bigg
 - **Answering a story with "6 R2".** It is the full answer when the page only asks for 20 ÷ 3. Ask, "So how many cars should I order?"
 - **Doing the numbers in the order they appear.** We read left to right, so it seems fair. Have them act the story out with play money, and see what really happens first.
 
+## When your child does it another way
+
+For the mother dog who weighs 45 pounds, 5 times as much as her puppy:
+
+- **Right: asking a times question.** "5 times what is 45?" That's division, thought of the other way round.
+- **Right: trying numbers.** "Is it 8? 5 × 8 is 40. A bit more. 9." Guessing and checking is honest work.
+- **True, but another question:** "She weighs 36 pounds more." That compares by adding. The story said *times*.
+
+For Ivy's 3 pens and a notebook, paid for with 20 dollars:
+
+- **Right: paying one thing at a time.** 20 - 12 is 8, and 8 - 5 is 3.
+- **Right: two or three short equations.** One long one is a goal, not the only way.
+- **Not right: leaving out the parentheses.** 20 - 3 × 4 + 5 comes to 13, because it *adds* the notebook back on. Without parentheses it has to be 20 - 3 × 4 - 5.
+
+To test any answer, put it back in the story and tell the story again with that number in it.
+
 ## Try it yourself
 
 1. Sam has 7 shells. Lily has 4 times as many. How many does Lily have? What if she had 4 more?

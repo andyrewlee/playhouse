@@ -43,6 +43,22 @@ Think out loud: "About 1,800. First row, 58 × 4: 4 × 8 is 32, write 2, carry 3
 - **Skipping over a zero inside a number.** In 7 × 608 the zero seems to say "nothing to do here", so the 5 tens carried from 7 × 8 disappear. Those 5 tens still need to land in the tens place: 4,256.
 - **Giving the remainder as the answer to a story.** "19 remainder 2 tables" is a correct calculation and a strange answer. Ask "What would really happen to those last 2 people?"
 
+## When your child does it another way
+
+By the end of this unit your child should be able to multiply with the standard algorithm. Along the way, all of these give 1,972 for 58 × 34:
+
+- **Right: four boxes.** 1,500 + 200 + 240 + 32.
+- **Right: the wide piece first.** 1,740 and then 232. The order of the rows doesn't matter.
+- **Right: a gap or an x where the zero goes.** You may have learned to leave the last place of the second row empty. It does the same job.
+- **Right: going past and coming back.** 60 × 34 is 2,040. Take away 2 × 34 = 68.
+- **Right: the lattice,** a grid with slanted lines.
+
+For division, long division is also right, and so are fewer or more bites in partial quotients. If you show your child long division early, ask them to say what each step takes away.
+
+- **Not right: splitting the number you divide by.** "1,000 ÷ 32 is 1,000 ÷ 30 and 1,000 ÷ 2." The second part alone is 500. You can split the 1,000. You can't split the 32.
+
+To test a division, multiply back and add the remainder.
+
 ## Try it yourself
 
 1. Estimate 47 × 26, then work it out.

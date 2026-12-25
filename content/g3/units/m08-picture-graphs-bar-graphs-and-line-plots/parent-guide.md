@@ -45,6 +45,20 @@ Think out loud: "Key first: one picture is 10. Monday is 4 tens, 40 cans. Tuesda
 - **Adding for "how many fewer?"** The words "how many" sound like a request for a total. Put a hand over the matching parts of the two bars, and ask what is sticking out.
 - **Leaving empty marks off a line plot.** If no crayon was 4 inches long, it seems pointless to write 4. But a ruler never skips a number, and without it the picture gives the wrong idea of the gaps.
 
+## When your child does it another way
+
+In the graph of cans, one picture stands for 10. Monday has 4 pictures, and Tuesday has 2 and a half.
+
+- **Right: comparing the pictures first.** Monday has 1 and a half pictures more. That's 10 cans and 5 cans, so 15. It only goes wrong if they stop at "1 and a half".
+- **Right: counting up.** From 25 to 30 is 5, and from 30 to 40 is 10. That's 15.
+
+When they make a graph of their own, there is more than one right answer:
+
+- **Right: a different key.** For 10, 15 and 25 books, each picture could be 5 books or 10 books. Pick one that keeps the drawing short and the halves few.
+- **Right: bars that lie down.** They say the same thing as bars that stand up.
+- **Right: 3 2/4 or 3 1/2.** They're the same place on the ruler.
+- **Not right: a scale with uneven steps.** 0, 5, 10, 20, 50 up the side, all the same distance apart. The bars will look closer in size than they are. Ask, "How much does each step count?" It should be the same all the way up.
+
 ## Try it yourself
 
 1. A key says each picture is 2 birds. How many birds are 6 and a half pictures?

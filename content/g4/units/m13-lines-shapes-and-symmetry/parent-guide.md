@@ -49,6 +49,19 @@ Think out loud: "I'll fold a sheet of paper. Side to side: the edges meet. That'
 - **Not seeing a right angle on a tilted shape.** Books usually draw square corners sitting flat, so that's what children look for. Let them turn the paper, or slide the index card into each corner.
 - **Thinking any fold into equal halves is symmetry.** Two equal halves really is part of it. But fold a rectangle corner to corner, hold it up to a window, and see the corners poke out.
 
+## When your child does it another way
+
+There are several good ways to test for symmetry and for special lines.
+
+- **Right: using a mirror.** Stand it on the line. If the half you see and its reflection make the whole shape, it's a line of symmetry.
+- **Right: tracing and flipping.** Trace the shape, turn the paper over along the line, and see whether it fits.
+- **Right: measuring the gap to test for parallel lines.** Measure straight across from one line to the other in two places. The same gap both times means they're parallel.
+- **Right: using any square corner.** A book or a sticky note works as well as an index card.
+- **Right: more than one name.** A triangle can have a right angle *and* two equal sides. Any name that fits is right.
+- **Not right: turning when you should fold.** Take a leaning four-sided shape, like a pushed-over rectangle, and cut it corner to corner. The two halves match if you *turn* one around. But they don't match when you fold. A pushed-over rectangle has no line of symmetry at all.
+
+When you disagree, cut the shape out of paper and fold it. The paper decides.
+
 ## Try it yourself
 
 1. Is the angle between a clock's hands at 3:00 acute, right or obtuse? What about at 5:00?

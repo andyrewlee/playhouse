@@ -44,6 +44,22 @@ Think out loud: "The missing corner is straight above (2, 1), so its first numbe
 - **Counting points instead of jumps.** From 2 to 9 they touch eight numbers and say 8. Distance is the hops between them, which is what 9 - 2 gives.
 - **"That's a diamond, not a square."** A square standing on its corner looks like something new. Turn the paper slowly while they watch. Turning a shape doesn't change its sides or angles.
 
+## When your child does it another way
+
+On the coordinate plane there is one agreement and plenty of freedom.
+
+- **Not right: swapping the two numbers.** (5, 2) is always 5 across and 2 up. Everyone has to agree on this, or the point ends up somewhere else.
+- **Right: moving up first,** if they keep the numbers straight. 2 up and then 5 across lands on the same point.
+- **Right: counting hops to find a distance.** From 2 to 9 is 7 hops, the same as 9 - 2.
+- **Not right: counting squares along a slant.** From (1, 1) to (4, 4) you cross 3 squares, corner to corner. But a slanted trip across a square is longer than its side, so the distance is more than 3 units. Your child will learn to find it in Grade 8.
+
+With shapes, several names can be right at once.
+
+- **Right: starting with the most exact name,** and working up. "It's a rhombus, so it's a parallelogram, so it's a quadrilateral."
+- **Right somewhere else:** a trapezoid with *exactly* one pair of parallel sides. Some books use that rule, so check which one a book uses before you call an answer wrong.
+
+To test a name, read out its rule and check each part.
+
 ## Try it yourself
 
 1. How far apart are (3, 2) and (3, 10)?

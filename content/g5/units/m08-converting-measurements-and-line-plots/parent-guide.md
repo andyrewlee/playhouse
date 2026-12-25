@@ -41,6 +41,27 @@ Think out loud: "Centimeters are smaller than meters, so I'll need more of them.
 - **Always multiplying.** Their first conversions all made numbers bigger. Before any arithmetic, have them say which unit is bigger.
 - **Reading the numbers under a line plot and ignoring the Xs.** If four Xs sit above 1/4, that's four measurements of 1/4, not one. Ask "How many things are stacked here?"
 
+## When your child does it another way
+
+For 45 inches in feet, all of these are right:
+
+- **Counting by 12s.** 12, 24, 36, and 9 left over: 3 feet 9 inches.
+- **Writing a fraction.** 45/12 is 3 9/12, or 3 3/4 feet.
+- **Using a decimal.** 3.75 feet, because 9 inches is three quarters of a foot.
+- **Making a table** of feet and inches and reading the answer from it.
+
+For bigger jumps:
+
+- **Right: stopping at a unit in between.** 2 yards is 6 feet, and 6 feet is 72 inches.
+- **Right: starting from a tenth.** A tenth of a meter is 10 centimeters, so 0.8 meters is 80.
+
+For the six jars of water:
+
+- **Right: pouring from the full jars into the emptier ones,** in a drawing, until all six are level. That's what sharing evenly means.
+- **Not right: evening out the marks and forgetting the Xs.** "1/2, 3/4 and 1 make 2 1/4, and 2 1/4 ÷ 3 is 3/4." That treats six jars as three. The answer is 5/6, because more of the jars are full ones.
+
+Ask of any conversion, "Is the new unit bigger or smaller? So should there be fewer or more?"
+
 ## Try it yourself
 
 1. How many liters is 650 milliliters?

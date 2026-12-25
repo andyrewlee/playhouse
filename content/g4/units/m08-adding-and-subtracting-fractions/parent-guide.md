@@ -51,6 +51,21 @@ Think out loud: "About how much? One and a bit over half, and two and three quar
 - **"3 1/4 - 1 3/4 is 2 2/4."** They take 1 from 3 correctly, and then turn 1 - 3 around because 3 - 1 is easier. Build it with paper circles. One loose slice can't lose three.
 - **Trading a whole for 10 pieces.** Regrouping has always meant ten. Ask, "How many of these slices make one pizza?"
 
+## When your child does it another way
+
+For 3 1/4 - 1 3/4, the lessons cut up a whole. All of these are right too:
+
+- **Turning everything into fourths.** 13/4 - 7/4 = 6/4. This may be how you learned it. It's safe, but the numbers get big.
+- **Counting up.** From 1 3/4 it's 1/4 to 2, and then 1 1/4 more. Together that's 1 2/4.
+- **Moving both numbers.** Add 1/4 to each: 3 2/4 - 2 = 1 2/4.
+- **Taking away in parts.** 3 1/4 less 1 is 2 1/4. Less 1/4 is 2. Less 2/4 more is 1 2/4.
+
+The answer can be written in different ways as well. 6/4, 1 2/4 and 1 1/2 are all right. If your child leaves it as 1 2/4, nothing is wrong. Ask, "Can you say that another way?"
+
+- **Not right: moving only one number and stopping.** "1 3/4 is nearly 2. 3 1/4 - 2 is 1 1/4." They took away 1/4 too much. It has to go back: 1 2/4.
+
+To test any answer, add it to the part that was taken away.
+
 ## Try it yourself
 
 1. Work out 4/10 + 5/10.

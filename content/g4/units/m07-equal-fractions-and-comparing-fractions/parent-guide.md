@@ -55,6 +55,18 @@ Think out loud: "Are they on different sides of a half? No, both are more. So a 
 - **"8/12 is more than 2/3."** Eight and twelve are bigger numbers. They're also smaller pieces. Cut a paper strip and let your child hold the same amount under both names.
 - **Changing only the bottom: 3/4 = 3/12.** They want the bottoms to match, and now they do. Ask, "If I cut every piece into 3, do you still have only 3 pieces?"
 
+## When your child does it another way
+
+For 2/3 or 3/4, the lessons rename both as twelfths. These ways are just as good:
+
+- **Right: looking at what's missing, and how big it is.** Each is one piece short of a whole. A fourth is smaller than a third, so 3/4 is closer to 1.
+- **Right: matching the tops.** 2/3 is 6/9 and 3/4 is 6/8. Eighths are bigger than ninths, so 3/4 is more.
+- **Right: cross-multiplying,** as many of us learned. 2 × 4 is 8 and 3 × 3 is 9, so 3/4 is more. Ask what the 8 and the 9 are. They're twelfths, the same ones as in the lesson.
+- **Right: a bottom number that isn't the smallest.** For 5/6 and 3/4, 24 works as well as 12.
+- **Not right: only counting what's missing.** "3/5 has 2 pieces missing and 5/8 has 3 missing, so 3/5 is more." The missing pieces aren't the same size. In fortieths they're 24/40 and 25/40, so 5/8 is a little more.
+
+When two methods disagree, draw both fractions on number lines of the same length.
+
 ## Try it yourself
 
 1. Write 2/5 as tenths, and then as hundredths.

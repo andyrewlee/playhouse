@@ -53,6 +53,23 @@ Think out loud: "58 looks big. But tenths first. 0.6 has 6 tenths. 0.58 has 5 te
 - **Writing 7/100 as 0.7.** There's one digit, so they use one place. Ask, "Seven of which coin?" No dimes means a zero goes in the first place.
 - **"3/10 + 4/100 is 7/100."** Adding the tops worked all through unit 8. But those pieces matched. Hand over 3 dimes and 4 pennies: is that 7 cents?
 
+## When your child does it another way
+
+For 0.6 and 0.58, there are several good ways to see which is more.
+
+- **Right: adding a zero.** 0.60 and 0.58 are both hundredths now, and 60 beats 58.
+- **Right: thinking of money.** 60 cents or 58 cents.
+- **Right: writing fractions.** 60/100 and 58/100.
+- **Not right, though it works here: "shorter is bigger".** Some children decide that 0.6 wins because tenths are bigger pieces than hundredths. Try them on 0.4 and 0.45. The longer one is more. They have to count how many pieces there are, too.
+
+To add 3/10 and 4/100:
+
+- **Right: going straight to decimals.** 0.3 is 3 tenths, 0.04 is 4 hundredths, and together they make 0.34.
+
+Your child may say "zero point five eight". That's fine for reading a number out quickly. Now and then, ask for its full name, "fifty-eight hundredths".
+
+If your family writes 0,58 with a comma, that's how many countries do it. It means the same thing. Use the point here.
+
 ## Try it yourself
 
 1. Write 9/100 and 9/10 as decimals.

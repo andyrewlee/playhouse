@@ -42,6 +42,24 @@ Think out loud: "It's a bit more than 2 times a bit less than 2, so somewhere ar
 - **Writing 0.2 × 0.3 = 0.6.** The numbers in the question have one decimal place, so an answer with one looks right. Ask "Is 0.2 of something smaller than the thing itself?" The answer is 0.06.
 - **Losing a zero in the middle of an answer.** In 8.16 ÷ 4, the 1 tenth can't be shared among 4, and children write nothing. A zero belongs there: 2.04.
 
+## When your child does it another way
+
+For 2.4 × 1.6, there are three good ways to place the point in 384.
+
+- **Right: estimating.** It should be near 4, so it's 3.84.
+- **Right: counting decimal places,** the rule many of us learned. One place and one place make two. It works because tenths of tenths are hundredths.
+- **Right: using fractions.** 24/10 × 16/10 = 384/100.
+
+Be careful with the counting rule when there's a zero at the end. 0.5 × 0.4 is 0.20, which is 0.2. It isn't 0.02.
+
+For the other operations:
+
+- **Right: counting up to subtract.** For 6 - 2.35, 0.65 more is 3, and 3 more is 6. That's 3.65.
+- **Right: moving the point in both numbers to divide.** 1.8 ÷ 0.06 becomes 180 ÷ 6 = 30. Both numbers were multiplied by 100, so the answer doesn't change.
+- **Not right: moving the point in only one of them.** 1.8 ÷ 0.06 becomes 1.8 ÷ 6 = 0.3. Thirty scoops have turned into less than one.
+
+Multiply back to be sure: 30 × 0.06 = 1.8, but 0.3 × 0.06 is only 0.018.
+
 ## Try it yourself
 
 1. What is 3.7 + 0.58?
