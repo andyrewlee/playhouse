@@ -78,27 +78,23 @@
     "screens": [
       {"type": "show", "say": "To solve 4x + 3 = 2x + 11, take 2x off both sides first. Then solve the two-step equation that is left.", "show": [{"text": "4x + 3 = 2x + 11"}, {"text": "2x + 3 = 11"}, {"text": "2x = 8"}, {"text": "x = 4"}]},
       {
-        "type": "equation",
-        "say": "After moving the variable terms, you have 3x = 21. What is x?",
-        "a": 3,
-        "b": 7,
-        "op": "×",
-        "unknown": "b",
-        "options": [6, 7, 18],
-        "answer": 7,
+        "type": "choose",
+        "say": "Seven envelopes and 5 clips balance four envelopes and 23 clips. How many clips are in each envelope?",
+        "options": [{"text": "28/11, or about 2.5"}, {"text": "6"}, {"text": "9"}, {"text": "18"}],
+        "answer": 1,
         "hints": [
-          "3 times what number makes 21?",
-          "Count by 3s until you reach 21. How many 3s did you count?"
+          "If you take four envelopes off each side, what is left on the table?",
+          "Then which loose clips can you take off both sides?"
         ]
       },
       {
         "type": "choose",
         "say": "Solve 6x − 4 = 2x + 16.",
-        "options": [{"text": "x = 3"}, {"text": "x = −5"}, {"text": "x = 1.5"}, {"text": "x = 5"}],
+        "options": [{"text": "x = 3"}, {"text": "x = −5"}, {"text": "x = 2.5"}, {"text": "x = 5"}],
         "answer": 3,
         "hints": [
-          "Subtract 2x from both sides. What is left on the left side?",
-          "4x − 4 = 16. What do you add to both sides next, and then what do you divide by?"
+          "If you take 2x off both sides, what is left on each side?",
+          "The 4 is being subtracted. What do you do to both sides to undo that? Then what does one x equal?"
         ]
       },
       {
@@ -107,18 +103,18 @@
         "options": [{"text": "n = 7"}, {"text": "n = −7"}, {"text": "n = −1"}, {"text": "n = 3"}],
         "answer": 0,
         "hints": [
-          "2n is smaller than 5n. Subtract 2n from both sides. What do you get?",
-          "9 = 3n − 12. Add 12 to both sides. 3 times what is 21?"
+          "Which variable term is smaller? What do you get when you take it off both sides?",
+          "The n terms are on the right now. How do you undo the −12 beside them?"
         ]
       },
       {
         "type": "choose",
         "say": "Solve −3y + 5 = y + 21.",
-        "options": [{"text": "y = 4"}, {"text": "y = −4"}, {"text": "y = −8"}, {"text": "y = 6.5"}],
+        "options": [{"text": "y = 4"}, {"text": "y = −4"}, {"text": "y = −8"}, {"text": "y = −13"}],
         "answer": 1,
         "hints": [
-          "Add 3y to both sides so the y term is positive. What do you get?",
-          "5 = 4y + 21. Subtract 21 from both sides. Is 5 minus 21 positive or negative?"
+          "What could you add to both sides so there is no negative y term?",
+          "What is 5 − 21? Is your answer for y positive or negative? Test it in both sides."
         ]
       },
       {
@@ -126,28 +122,30 @@
         "say": "Put the steps for solving 7k + 2 = 3k − 10 in order.",
         "items": [
           {"text": "7k + 2 = 3k − 10"},
-          {"text": "Subtract 3k from both sides: 4k + 2 = −10"},
-          {"text": "Subtract 2 from both sides: 4k = −12"},
-          {"text": "Divide both sides by 4: k = −3"},
-          {"text": "Check: 7 × (−3) + 2 = −19 and 3 × (−3) − 10 = −19"}
+          {"text": "4k + 2 = −10"},
+          {"text": "4k = −12"},
+          {"text": "k = −3"},
+          {"text": "−19 = −19, so it checks"}
         ],
         "hints": [
-          "First get all the k terms on one side. Which step does that?",
-          "The check always comes last, once you have a value for k."
+          "Which line still has a k term on both sides? Which has the fewest things left to undo?",
+          "When can you check: before or after you know what k is?"
         ]
       },
       {
-        "type": "choose",
-        "say": "Teddy solved 6x + 5 = 2x + 21. The first line Teddy wrote was 8x + 5 = 21. What went wrong?",
-        "options": [
-          {"text": "Nothing. Teddy's first line is right."},
-          {"text": "Teddy should have subtracted 5 first. You must always move the numbers before the variable terms."},
-          {"text": "Teddy added 2x on the left but took it away on the right. Subtracting 2x from both sides gives 4x + 5 = 21, so x = 4."}
+        "type": "debug",
+        "say": "Teddy solved 6x + 5 = 2x + 21. Tap the line with the first mistake.",
+        "steps": [
+          {"text": "6x + 5 = 2x + 21"},
+          {"text": "8x + 5 = 21"},
+          {"text": "8x = 16"},
+          {"text": "x = 2"}
         ],
-        "answer": 2,
+        "wrong": 1,
+        "fix": {"text": "4x + 5 = 21, so 4x = 16 and x = 4"},
         "hints": [
-          "To get rid of 2x on the right, do you add 2x or subtract 2x?",
-          "Whatever you do to one side, you do to the other. What does subtracting 2x do to 6x?"
+          "Try Teddy's answer in the first line. Do both sides come out the same?",
+          "To clear 2x from the right side, what do you do to both sides? What does that do to 6x?"
         ]
       },
       {

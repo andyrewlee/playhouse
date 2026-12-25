@@ -81,32 +81,37 @@
       {"type": "show", "say": "Multiply every term on both sides by 4 to clear the fractions. Then solve as usual.", "show": [{"text": "(1/2)x + 3 = (1/4)x + 5"}, {"text": "2x + 12 = x + 20"}, {"text": "x = 8"}]},
       {
         "type": "choose",
-        "say": "What is the smallest number you can multiply every term by to clear the fractions in (2/3)n − 1 = (1/2)n + 2?",
-        "options": [{"text": "6"}, {"text": "5"}, {"text": "3"}, {"text": "2"}],
-        "answer": 0,
+        "say": "What is the smallest number you can multiply every term by to clear the fractions in (5/6)n − 1 = (3/4)n + 2?",
+        "options": [{"text": "24"}, {"text": "10"}, {"text": "12"}, {"text": "6"}],
+        "answer": 2,
         "hints": [
-          "The denominators are 3 and 2. The number has to divide evenly by both of them.",
-          "List the multiples of 3: 3, 6, 9. Which is the first one that 2 also divides into?"
+          "The number has to divide evenly by both denominators. What are they?",
+          "List the multiples of 6. Which is the first one that 4 also divides into?"
         ]
       },
       {
         "type": "choose",
         "say": "Multiply every term of (2/3)n − 1 = (1/2)n + 2 by 6. Which equation do you get?",
-        "options": [{"text": "4n − 1 = 3n + 2"}, {"text": "4n − 6 = 3n + 12"}, {"text": "4n − 6 = 3n + 2"}, {"text": "12n − 6 = 3n + 12"}],
+        "options": [
+          {"text": "4n − 1 = 3n + 2"},
+          {"text": "4n − 6 = 3n + 12"},
+          {"text": "4n − 6 = 3n + 2"},
+          {"text": "12n − 6 = 3n + 12"}
+        ],
         "answer": 1,
         "hints": [
-          "Every term gets multiplied, including the −1 and the 2. What is 6 times −1?",
-          "6 times 2/3 is 4, and 6 times 1/2 is 3. What are 6 times −1 and 6 times 2?"
+          "How many terms are there in the whole equation? Does each one get multiplied?",
+          "What are 6 times −1 and 6 times 2?"
         ]
       },
       {
         "type": "choose",
         "say": "Solve 0.6y + 1.5 = 0.2y + 3.1.",
-        "options": [{"text": "y = 4"}, {"text": "y = 0.4"}, {"text": "y = 1.6"}, {"text": "y = 6.4"}],
+        "options": [{"text": "y = 4"}, {"text": "y = 0.4"}, {"text": "y = 1.6"}, {"text": "y = 40"}],
         "answer": 0,
         "hints": [
-          "Multiply every term by 10. What whole-number equation do you get?",
-          "6y + 15 = 2y + 31. Subtract 2y and 15 from both sides. What is 4y?"
+          "What could you multiply every term by to make them all whole numbers?",
+          "How many more y's does the left side have? How much more does the right side have in plain numbers?"
         ]
       },
       {
@@ -115,36 +120,34 @@
         "options": [{"text": "k = 10"}, {"text": "k = 6"}, {"text": "k = 2.5"}, {"text": "k = 12"}],
         "answer": 3,
         "hints": [
-          "Distribute the 1.25 to both k and −4. What is 1.25 times 4?",
-          "1.25k − 5 = 0.75k + 1. Subtract 0.75k and add 5. What is 0.5k?"
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "You cleared the fractions and solved down to 6n = 42. What is n?",
-        "a": 6,
-        "b": 7,
-        "op": "×",
-        "unknown": "b",
-        "options": [6, 7, 36],
-        "answer": 7,
-        "hints": [
-          "6 times what number makes 42?",
-          "Count by 6s until you reach 42. How many 6s did you count?"
+          "What does 1.25 multiply? What is 1.25 times 4?",
+          "Take 0.75k off both sides. If half of k equals a number, how do you find k?"
         ]
       },
       {
         "type": "choose",
-        "say": "Teddy multiplied (1/3)x + 2 = 5 by 3 and wrote x + 2 = 15. What went wrong?",
-        "options": [
-          {"text": "Nothing. x + 2 = 15 is right, so x = 13."},
-          {"text": "Teddy should have multiplied by 1/3 instead, giving x + 2 = 5/3."},
-          {"text": "Teddy didn't multiply the 2. Every term gets multiplied, so it's x + 6 = 15, and x = 9."}
-        ],
+        "say": "Solve (x + 1)/4 = (x − 2)/3.",
+        "options": [{"text": "x = −9"}, {"text": "x = 5"}, {"text": "x = 11"}, {"text": "x = 1.5"}],
         "answer": 2,
         "hints": [
-          "Check Teddy's answer: is (1/3) times 13, plus 2, equal to 5?",
-          "To keep both sides equal, which terms must be multiplied by 3?"
+          "What is the smallest number that clears both fractions? What does each side become?",
+          "The fraction bar works like parentheses. Does the multiplier reach the 1 and the −2 as well?"
+        ]
+      },
+      {
+        "type": "debug",
+        "say": "Teddy solved (1/3)x + 2 = (1/6)x + 5. Tap the line with the first mistake.",
+        "steps": [
+          {"text": "(1/3)x + 2 = (1/6)x + 5"},
+          {"text": "2x + 2 = x + 5"},
+          {"text": "x + 2 = 5"},
+          {"text": "x = 3"}
+        ],
+        "wrong": 1,
+        "fix": {"text": "2x + 12 = x + 30, so x = 18"},
+        "hints": [
+          "Try Teddy's answer in the first line. Do both sides match?",
+          "Teddy multiplied by 6. Which terms got multiplied, and which were forgotten?"
         ]
       },
       {

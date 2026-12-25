@@ -79,11 +79,16 @@
       {
         "type": "choose",
         "say": "Distribute and collect like terms. What does 2(3n − 1) + n = 4n + 13 become?",
-        "options": [{"text": "7n − 1 = 4n + 13"}, {"text": "6n − 2 = 4n + 13"}, {"text": "7n − 2 = 4n + 13"}, {"text": "5n − 2 = 4n + 13"}],
+        "options": [
+          {"text": "7n − 1 = 4n + 13"},
+          {"text": "6n − 2 = 4n + 13"},
+          {"text": "7n − 2 = 4n + 13"},
+          {"text": "5n − 2 = 4n + 13"}
+        ],
         "answer": 2,
         "hints": [
-          "2 multiplies both 3n and −1. What are the two products?",
-          "2(3n − 1) is 6n − 2. Now add the n that comes after it. How many n's in all?"
+          "What does the 2 multiply: only the 3n, or everything inside?",
+          "There is one more n after the parentheses. How many n's are there in all?"
         ]
       },
       {
@@ -92,34 +97,35 @@
         "options": [{"text": "n = 4"}, {"text": "n = −1"}, {"text": "n = 3"}, {"text": "n = 7"}],
         "answer": 3,
         "hints": [
-          "Distribute the 4 to both n and −3. What is the left side now?",
-          "4n − 12 = n + 9. Subtract n from both sides, then add 12."
+          "Four copies of n − 3: how many n's is that, and how many 3s are taken away?",
+          "Which variable term will you take off both sides? What is left to undo after that?"
         ]
       },
       {
         "type": "sort",
-        "say": "Which expressions are equal to −2(x − 3)? Sort them.",
-        "bins": [{"text": "Equal to −2(x − 3)"}, {"text": "Not equal"}],
+        "say": "Which expressions are equal to 5 − 2(x − 3)? Sort them.",
+        "bins": [{"text": "Equal to 5 − 2(x − 3)"}, {"text": "Not equal"}],
         "items": [
-          {"text": "−2x + 6", "bin": 0},
-          {"text": "6 − 2x", "bin": 0},
-          {"text": "−2x − 6", "bin": 1},
-          {"text": "−2x − 3", "bin": 1},
-          {"text": "2x − 6", "bin": 1}
+          {"text": "5 − 2x + 6", "bin": 0},
+          {"text": "−2x − 1", "bin": 1},
+          {"text": "11 − 2x", "bin": 0},
+          {"text": "3(x − 3)", "bin": 1},
+          {"text": "5 − 2x − 3", "bin": 1},
+          {"text": "−2x + 11", "bin": 0}
         ],
         "hints": [
-          "−2 multiplies x and it also multiplies −3. What is −2 times −3?",
-          "−2(x − 3) is −2x + 6. Which ones have the same two terms, in any order?"
+          "What does −2 multiply? What do you get for each term inside?",
+          "Try x = 0 in the first expression, then in each of the others. Which ones match?"
         ]
       },
       {
         "type": "choose",
         "say": "Solve 5(y − 2) − 3(y + 4) = 2.",
-        "options": [{"text": "y = 0"}, {"text": "y = 12"}, {"text": "y = 7"}, {"text": "y = −10"}],
+        "options": [{"text": "y = 0"}, {"text": "y = 12"}, {"text": "y = 7"}, {"text": "y = 2"}],
         "answer": 1,
         "hints": [
-          "−3 multiplies both y and 4. What is −3 times 4?",
-          "5y − 10 − 3y − 12 = 2. Collect like terms: 2y − 22 = 2. What is y?"
+          "The −3 multiplies both terms in its parentheses. What are the two products?",
+          "How many y's are left on the left side? What do the plain numbers add up to?"
         ]
       },
       {
@@ -127,42 +133,45 @@
         "say": "Put the steps for solving −4(2k − 3) = 2(k + 1) in order.",
         "items": [
           {"text": "−4(2k − 3) = 2(k + 1)"},
-          {"text": "Distribute on both sides: −8k + 12 = 2k + 2"},
-          {"text": "Add 8k to both sides: 12 = 10k + 2"},
-          {"text": "Subtract 2 from both sides: 10 = 10k"},
-          {"text": "Divide both sides by 10: k = 1"}
+          {"text": "−8k + 12 = 2k + 2"},
+          {"text": "12 = 10k + 2"},
+          {"text": "10 = 10k"},
+          {"text": "k = 1"}
         ],
         "hints": [
-          "Simplify each side before moving anything across the equal sign.",
-          "After the k terms are on one side, take care of the plain numbers, then divide."
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "You simplified an equation all the way down to 5x = 45. What is x?",
-        "a": 5,
-        "b": 9,
-        "op": "×",
-        "unknown": "b",
-        "options": [8, 9, 40],
-        "answer": 9,
-        "hints": [
-          "5 times what number makes 45?",
-          "Count by 5s until you reach 45. How many 5s did you count?"
+          "Which line still has parentheses? What has to happen before anything moves across the equal sign?",
+          "Once the k terms are on one side, what gets cleared next?"
         ]
       },
       {
         "type": "choose",
-        "say": "Teddy started 7 − 2(x − 3) = 3x + 3 by writing 7 − 2x − 6 = 3x + 3. What went wrong?",
+        "say": "A garden bed is 3 meters longer than it is wide. A fence around it uses the same length as a fence around a square bed with sides of 7 meters. How wide is the first bed?",
         "options": [
-          {"text": "−2 times −3 is +6, not −6. The line should be 7 − 2x + 6 = 3x + 3, so 13 − 2x = 3x + 3 and x = 2."},
-          {"text": "Nothing. Teddy's line is right."},
-          {"text": "Teddy should have done 7 − 2 first, which gives 5(x − 3) = 3x + 3."}
+          {"text": "4 meters"},
+          {"text": "5.5 meters"},
+          {"text": "7 meters"},
+          {"text": "8.5 meters"}
         ],
-        "answer": 0,
+        "answer": 1,
         "hints": [
-          "The −2 multiplies both x and −3. What is a negative times a negative?",
-          "Multiplication comes before subtraction, so 7 − 2 can't be done first. What is −2 times −3?"
+          "Call the width w. How would you write the length? How far is it all the way around?",
+          "How far is it around the square? What equation says the two fences are the same length?"
+        ]
+      },
+      {
+        "type": "debug",
+        "say": "Teddy solved 7 − 2(x − 3) = 3x + 3. Tap the line with the first mistake.",
+        "steps": [
+          {"text": "7 − 2(x − 3) = 3x + 3"},
+          {"text": "7 − 2x − 6 = 3x + 3"},
+          {"text": "1 − 2x = 3x + 3"},
+          {"text": "−2 = 5x, so x = −2/5"}
+        ],
+        "wrong": 1,
+        "fix": {"text": "7 − 2x + 6 = 3x + 3, so 13 − 2x = 3x + 3 and x = 2"},
+        "hints": [
+          "Check each line against the one above it. Which line gets rid of the parentheses?",
+          "The −2 multiplies both x and −3. What is a negative times a negative?"
         ]
       },
       {

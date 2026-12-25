@@ -82,70 +82,107 @@
       {
         "type": "choose",
         "say": "Maya has $140 and saves $15 a week. Jon has $65 and saves $20 a week. Which equation says they have the same amount after w weeks?",
-        "options": [{"text": "140w + 15 = 65w + 20"}, {"text": "140 + 20w = 65 + 15w"}, {"text": "155w = 85w"}, {"text": "140 + 15w = 65 + 20w"}],
+        "options": [
+          {"text": "140w + 15 = 65w + 20"},
+          {"text": "140 + 20w = 65 + 15w"},
+          {"text": "155w = 85w"},
+          {"text": "140 + 15w = 65 + 20w"}
+        ],
         "answer": 3,
         "hints": [
           "What gets multiplied by the number of weeks: the starting amount or the weekly savings?",
-          "Maya's amount after w weeks is 140 + 15w. What is Jon's?"
+          "What would each person have after 1 week? After 2? Does the equation give those amounts?"
         ]
       },
       {
         "type": "choose",
-        "say": "Solve 140 + 15w = 65 + 20w.",
-        "options": [{"text": "w = 15"}, {"text": "w = −15"}, {"text": "w = 75"}, {"text": "w = 5"}],
+        "say": "Maya has $140 and saves $15 a week. Jon has $65 and saves $20 a week. When do they have the same amount, and how much is it?",
+        "options": [
+          {"text": "After 15 weeks, with $365 each"},
+          {"text": "After 15 weeks, with $300 each"},
+          {"text": "After 5 weeks, with $215 each"},
+          {"text": "After 75 weeks, with $1,265 each"}
+        ],
         "answer": 0,
         "hints": [
-          "Subtract 15w from both sides and subtract 65 from both sides. What is left?",
-          "75 = 5w. 5 times what is 75?"
+          "How far ahead does Maya start? How much does Jon catch up each week?",
+          "Once you know the week, put it into both rules. Do Maya and Jon really match?"
         ]
       },
       {
         "type": "choose",
         "say": "Candle A is 24 cm tall and burns 1.5 cm an hour. Candle B is 18 cm tall and burns 0.75 cm an hour. After how many hours are they the same height?",
-        "options": [{"text": "4 hours"}, {"text": "8 hours"}, {"text": "6 hours"}, {"text": "12 hours"}],
+        "options": [
+          {"text": "2 hours and 40 minutes"},
+          {"text": "8 hours"},
+          {"text": "6 hours"},
+          {"text": "16 hours"}
+        ],
         "answer": 1,
         "hints": [
-          "The candles get shorter, so subtract: 24 − 1.5h = 18 − 0.75h. What do you add to both sides to collect the h terms?",
-          "6 = 0.75h. How many 0.75s make 6?"
+          "Do the candles grow or shrink? So do you add or subtract each rate?",
+          "How much taller is A at the start? How much of that lead does it lose each hour?"
         ]
       },
       {
         "type": "choose",
-        "say": "Plan A costs $20 plus $8 a month. Plan B costs $35 plus $8 a month. When do they cost the same?",
-        "options": [{"text": "After 15 months"}, {"text": "After 2 months"}, {"text": "Never. Plan A always costs $15 less."}, {"text": "Every month"}],
+        "say": "Gym A costs $20 to join plus $8 a visit. Gym B costs $35 to join plus $7 a visit. Someone plans to go 20 times. Which is the better deal?",
+        "options": [
+          {"text": "Gym A, because it costs less to join"},
+          {"text": "They cost the same for 20 visits."},
+          {"text": "Gym B, by $5"},
+          {"text": "Gym B, by $20"}
+        ],
         "answer": 2,
         "hints": [
-          "Write it: 20 + 8m = 35 + 8m. Subtract 8m from both sides. What is left?",
-          "20 = 35 is false. What does a false statement tell you about the solutions?"
+          "What rule gives the cost of each gym for v visits?",
+          "For how many visits do the two match? Is 20 before or after that point?"
         ]
       },
       {
-        "type": "equation",
-        "say": "The water tanks problem simplified to 20t = 300. How many minutes is t?",
-        "a": 20,
-        "b": 15,
-        "op": "×",
-        "unknown": "b",
-        "options": [12, 15, 280],
-        "answer": 15,
+        "type": "choose",
+        "say": "Two tanks hold the same amount when 500 − 12t = 200 + 8t, with t in minutes. What does the 12 mean?",
+        "options": [
+          {"text": "The first tank starts with 12 liters."},
+          {"text": "The first tank fills for 12 minutes."},
+          {"text": "The first tank loses 12 liters every minute."},
+          {"text": "The tanks match after 12 minutes."}
+        ],
+        "answer": 2,
         "hints": [
-          "20 times what number makes 300?",
-          "20 times 10 is 200. How many more 20s make 300?"
+          "Which number is there when t is 0? Which one gets multiplied by the minutes?",
+          "What does the minus sign in front of 12t say about the water?"
         ]
       },
       {
         "type": "order",
-        "say": "Put the steps for the bike rental problem in order.",
+        "say": "Put the steps for the bike rental problem in order. Shop A charges $12 plus $4.50 an hour, and Shop B charges $6 an hour.",
         "items": [
-          {"text": "Let h be the number of hours."},
-          {"text": "Write the equation: 12 + 4.5h = 6h"},
-          {"text": "Subtract 4.5h from both sides: 12 = 1.5h"},
-          {"text": "Divide both sides by 1.5: h = 8"},
-          {"text": "Check: 12 + 4.5 × 8 = 48 and 6 × 8 = 48, so both cost $48."}
+          {"text": "Let h be the hours."},
+          {"text": "12 + 4.5h = 6h"},
+          {"text": "12 = 1.5h"},
+          {"text": "h = 8"},
+          {"text": "Both shops charge $48."}
         ],
         "hints": [
           "Before you can write an equation, what do you have to say about the letter?",
-          "Solve one step at a time, and check in the story last."
+          "What comes last: solving, or going back to the story to check?"
+        ]
+      },
+      {
+        "type": "debug",
+        "say": "A pool holds 900 liters and drains 30 liters a minute. Another holds 100 liters and fills 20 liters a minute. Tap the line with the first mistake.",
+        "steps": [
+          {"text": "Let t be the number of minutes."},
+          {"text": "900 + 30t = 100 + 20t"},
+          {"text": "10t = −800"},
+          {"text": "t = −80, so they never match."}
+        ],
+        "wrong": 1,
+        "fix": {"text": "900 − 30t = 100 + 20t, so 800 = 50t and t = 16"},
+        "hints": [
+          "What happens to the water in each pool as time goes on? Does each line say that?",
+          "A draining pool: does its amount go up or down as t grows?"
         ]
       },
       {

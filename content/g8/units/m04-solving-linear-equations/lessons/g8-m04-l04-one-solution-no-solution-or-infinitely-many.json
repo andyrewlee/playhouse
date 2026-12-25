@@ -79,70 +79,97 @@
         "say": "Sort each equation by how many solutions it has.",
         "bins": [{"text": "One solution"}, {"text": "No solution"}, {"text": "Infinitely many"}],
         "items": [
-          {"text": "3x + 2 = x + 8", "bin": 0},
-          {"text": "5x + 1 = 5x + 7", "bin": 1},
-          {"text": "2(x + 4) = 2x + 8", "bin": 2},
+          {"text": "3(x − 1) = 3x + 1", "bin": 1},
+          {"text": "4x + 5 = 5 − 4x", "bin": 0},
           {"text": "7x = 2x", "bin": 0},
-          {"text": "4x − 3 = 4x + 3", "bin": 1},
+          {"text": "2(x + 4) = 2x + 8", "bin": 2},
+          {"text": "5x + 1 = 5x + 7", "bin": 1},
+          {"text": "3x + 2 = x + 8", "bin": 0},
           {"text": "6x + 2 = 2(3x + 1)", "bin": 2}
         ],
         "hints": [
-          "Compare the x terms on the two sides first. If they are different, how many solutions are there?",
-          "If the x terms match, compare the plain numbers. Same numbers means always true; different numbers means never true."
+          "Tidy each side first. Are the x terms on the two sides the same or different?",
+          "If the x terms match, look at the plain numbers. When is the equation always true? When is it never true?"
         ]
       },
       {
         "type": "choose",
         "say": "How many solutions does 5(y + 1) − 2y = 3y + 2 have?",
-        "options": [{"text": "One solution"}, {"text": "Infinitely many solutions"}, {"text": "No solution"}],
+        "options": [
+          {"text": "Exactly one: y = 0"},
+          {"text": "Infinitely many"},
+          {"text": "None"},
+          {"text": "Exactly one: y = −3"}
+        ],
         "answer": 2,
         "hints": [
-          "Simplify the left side. What is 5(y + 1) − 2y?",
-          "The left side is 3y + 5. Subtract 3y from both sides. Is what's left true or false?"
+          "What does the left side become when you tidy it?",
+          "Take the y terms off both sides. Is the statement that's left true or false?"
         ]
       },
       {
         "type": "choose",
-        "say": "How many solutions does 2(3n − 4) + n = 7n − 8 have?",
-        "options": [{"text": "No solution"}, {"text": "Infinitely many solutions"}, {"text": "One solution"}],
-        "answer": 1,
+        "say": "Solving an equation, you end with 8 = 8. What does that tell you?",
+        "options": [
+          {"text": "The solution is 8."},
+          {"text": "There is no solution, because x disappeared."},
+          {"text": "Every number is a solution."},
+          {"text": "You made a mistake somewhere."}
+        ],
+        "answer": 2,
         "hints": [
-          "Simplify the left side. What is 2(3n − 4) + n?",
-          "The left side is 7n − 8, the same as the right side. Which values of n make that true?"
+          "Is 8 = 8 ever false? Does it matter what x was?",
+          "Think of the race where both people started on 1 and moved 2 a clap. On which claps did they match?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which number in the blank makes 4x + 6 = 4x + ___ true for every value of x?",
-        "options": [{"text": "6"}, {"text": "4"}, {"text": "10"}, {"text": "0"}],
+        "say": "Which right side makes 4(x + 2) − x = ___ have no solution?",
+        "options": [{"text": "3x + 2"}, {"text": "3x + 8"}, {"text": "4x + 8"}, {"text": "2x + 8"}],
         "answer": 0,
         "hints": [
-          "For every x to work, the two sides must be exactly the same expression.",
-          "Both sides already have 4x. What plain number is on the left side?"
+          "Tidy the left side first. How many x's are there, and what plain number?",
+          "For no solution, should the x terms match or differ? What about the plain numbers?"
         ]
       },
       {
         "type": "choose",
         "say": "Which equation has exactly one solution?",
-        "options": [{"text": "3x + 1 = 3x + 2"}, {"text": "2(x + 1) = 2x + 2"}, {"text": "3x + 1 = 2x + 1"}, {"text": "x + 5 = x − 5"}],
-        "answer": 2,
+        "options": [
+          {"text": "3x + 1 = 3x + 2"},
+          {"text": "2(x + 1) = 2x + 2"},
+          {"text": "x + 5 = x − 5"},
+          {"text": "3x + 1 = 2x + 1"}
+        ],
+        "answer": 3,
         "hints": [
-          "An equation has exactly one solution when the x terms on the two sides are different. Which one is that?",
-          "3x + 1 = 2x + 1 simplifies to x = 0. Is 0 a solution?"
+          "For each one, compare the x terms on the two sides. What do you notice?",
+          "If the x terms are different, can you always solve for x? Could the answer be 0?"
         ]
       },
       {
         "type": "choose",
         "say": "Teddy says 6x + 5 = 2x + 5 has no solution, because solving it ends with 4x = 0. Is Teddy right?",
         "options": [
-          {"text": "No. 4x = 0 means x = 0, and both sides equal 5 when x is 0. That is one solution."},
-          {"text": "Yes. Ending with 0 means there is no solution."},
-          {"text": "No. It has infinitely many solutions, because both sides have a 5."}
+          {"text": "No. It has one solution, because x = 0 makes both sides 5."},
+          {"text": "Yes. Ending with 0 means that there is no solution."},
+          {"text": "No. It has infinitely many, because both sides have a 5."},
+          {"text": "Yes. The x terms are different, so the sides never match."}
         ],
         "answer": 0,
         "hints": [
-          "Try x = 0 in both sides. What does each side equal?",
-          "No solution means a false statement like 5 = 9. Is 4x = 0 a false statement, or can you solve it?"
+          "Is 4x = 0 a false statement like 5 = 9, or can you still solve it for x?",
+          "Which number times 4 makes 0? Try it in both sides of Teddy's equation."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "For which value of a does ax + 7 = 6x + 1 have no solution?",
+        "options": [{"text": "a = 0"}, {"text": "a = 1"}, {"text": "a = 6"}, {"text": "a = 7"}],
+        "answer": 2,
+        "hints": [
+          "What has to happen to the x terms for x to disappear?",
+          "When x disappears, is 7 = 1 true or false?"
         ]
       },
       {
