@@ -170,4 +170,4 @@ This one is spread over a day. In the morning, your child records two things tha
 
 ## Connect to life
 
-When the family splits a restaurant bill or a gift for a teacher, ask your child to write each person's share as a division with a sign. When the car's fuel range drops from 400 to 340 kilometers on a 3-hour drive, ask for the change per hour. Each time, have them check the quotient by multiplying it back.
+When the family splits a restaurant bill or a birthday gift, ask your child to write each person's share as a division with a sign. When the car's fuel range drops from 400 to 340 kilometers on a 3-hour drive, ask for the change per hour. Each time, have them check the quotient by multiplying it back.

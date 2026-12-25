@@ -14,7 +14,7 @@ About 10 minutes.
 
 - Tape a strip of paper (or several sheets end to end) down the side of a door frame, from about head height to the floor. Mark 0 near the top and write "sea level". Below it, mark every meter down to −25, about 5 cm apart. Mark a few above 0 too, up to 5.
 - A sticky note with a diver drawn on it.
-- Write each of these problems on its own index card:
+- Have these five problems ready to read aloud, from this page or copied onto cards. The steps call them cards:
   - Diver: "A diver at −12.5 meters goes down 0.75 meters each second for 8 seconds. What is the diver's new depth?"
   - Overnight: "The temperature falls from 4 °C to −11 °C over 6 hours at a steady rate. What is the change each hour?"
   - Subscriptions: "Siobhan has 42.50 dollars and pays for 3 subscriptions of 8.75 dollars each. How much is left?"

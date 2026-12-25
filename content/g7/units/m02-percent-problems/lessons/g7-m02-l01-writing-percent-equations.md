@@ -157,4 +157,4 @@ Set a timer for 6 minutes. Each player hunts the house for percents that come wi
 
 ## Connect to life
 
-Percents with a whole hiding behind them show up all week: the phone that says 64 GB is 50% of its storage, the cereal box that gives 20% of a daily value, the report card that says 18 of 24 is 75%. When one comes up at breakfast or in the car, ask "What's the part, what's the whole, and what's the equation?" and let your child find the missing number.
+Percents with a whole hiding behind them show up all week: the phone that says 64 GB is 50% of its storage, the cereal box that gives 20% of a daily value, the quiz that says 18 of 24 is 75%. When one comes up at breakfast or in the car, ask "What's the part, what's the whole, and what's the equation?" and let your child find the missing number.

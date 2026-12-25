@@ -6,7 +6,7 @@ Your child will use the properties of operations as strategies for multiplying a
 
 ## Why it matters
 
-In the last two lessons your child learned what the products and quotients of signed numbers are. This lesson is about working them out well. Strong math students don't multiply left to right like a machine; they look at a problem first and ask "Is there a smarter order? Can I split a number into easy parts?" Those habits are exactly the properties of operations, and they are the backbone of algebra in the next unit, where your child will rewrite expressions like −3(x − 4) using the same distributive property. Knowing which properties work for division (and which don't) also prevents some of the most common algebra mistakes.
+In the last two lessons your child learned what the products and quotients of signed numbers are. This lesson is about working them out well. Strong math students don't multiply left to right like a machine; they look at a problem first and ask "Is there a smarter order? Can I split a number into easy parts?" That is how people find the cost of 6 things at $1.98 while everyone else is still getting out a phone. The habits have names, the properties of operations, and the next unit uses the same distributive property on expressions like −3(x − 4). Knowing which ones don't work for division prevents some of the most common algebra mistakes.
 
 ## Prep
 
