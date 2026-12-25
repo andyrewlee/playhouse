@@ -70,50 +70,63 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "It takes 3 cones to fill a cylinder with the same base and the same height. So a cone's volume is one third of the cylinder's.", "show": [{"text": "cylinder: V = πr²h"}, {"text": "cone: V = 1/3 × πr²h"}]},
       {
-        "type": "equation",
-        "say": "A cylinder holds 90 cubic centimeters. It takes 3 cones with the same base and height to fill it. How many cubic centimeters does each cone hold?",
-        "a": 90,
-        "b": 3,
-        "op": "÷",
-        "options": [30, 87, 270],
-        "answer": 30,
-        "hints": [
-          "The cylinder is shared equally among the cones. How many cones are there?",
-          "Divide the cylinder's volume by the number of cones."
-        ]
-      },
-      {
         "type": "choose",
-        "say": "A cone has a radius of 3 units and a height of 5 units. What is its exact volume?",
-        "options": [{"text": "45π cubic units"}, {"text": "15π cubic units"}, {"text": "5π cubic units"}],
-        "answer": 1,
+        "say": "A cone and a cylinder have the same base and height. Together they hold 120 mL. How much does the cone hold?",
+        "options": [{"text": "40 mL"}, {"text": "60 mL"}, {"text": "30 mL"}, {"text": "90 mL"}],
+        "answer": 2,
         "hints": [
-          "Find the volume of the cylinder with the same base and height first. Then what part of it is the cone?",
-          "The cylinder would be 45π. A cone is one third of that."
+          "How many cones of rice fill the cylinder?",
+          "So the cone and the cylinder together are worth how many cones?"
         ]
       },
       {
         "type": "choose",
         "say": "A cone has a diameter of 6 units and a height of 8 units. What is its exact volume?",
-        "options": [{"text": "96π cubic units"}, {"text": "72π cubic units"}, {"text": "24π cubic units"}],
+        "options": [
+          {"text": "96π cubic units"},
+          {"text": "72π cubic units"},
+          {"text": "24π cubic units"},
+          {"text": "8π cubic units"}
+        ],
         "answer": 2,
         "hints": [
-          "Did you use the radius? What is half of the diameter?",
-          "With a radius of 3, the cylinder would be 9π × 8 = 72π. Now take one third."
+          "What is the radius?",
+          "How much would the matching cylinder hold? What part of it is the cone?"
+        ]
+      },
+      {
+        "type": "debug",
+        "say": "Ben finds the volume of a cone with a radius of 6 and a height of 5. Tap the line with the first mistake.",
+        "steps": [
+          {"text": "A cone is a third of its cylinder."},
+          {"text": "A third of 6 is 2, so I use 2 for the radius."},
+          {"text": "The base is π × 2 × 2 = 4π."},
+          {"text": "V = 4π × 5 = 20π."}
+        ],
+        "wrong": 1,
+        "fix": {"text": "The third is taken from the whole cylinder: 36π × 5 = 180π, and a third of that is 60π."},
+        "hints": [
+          "What would the matching cylinder hold?",
+          "Is Ben's last line a third of that? Where did the third go in?"
         ]
       },
       {
         "type": "choose",
         "say": "A cone has a radius of 6 units and a slant height of 10 units. What is its exact volume?",
-        "options": [{"text": "96π cubic units"}, {"text": "120π cubic units"}, {"text": "288π cubic units"}],
+        "options": [
+          {"text": "96π cubic units"},
+          {"text": "120π cubic units"},
+          {"text": "288π cubic units"},
+          {"text": "360π cubic units"}
+        ],
         "answer": 0,
         "hints": [
-          "The formula needs the height, not the slant height. The height, the radius and the slant height make a right triangle. Which side is longest?",
-          "The height times itself plus 36 makes 100, so the height is 8. Now use one third × 36π × 8."
+          "Does the slant height go straight down, or along the side?",
+          "Which side of the right triangle inside the cone is missing?"
         ]
       },
       {
@@ -126,8 +139,23 @@
           {"text": "cylinder: radius 3, height 4"}
         ],
         "hints": [
-          "Find each exact volume as a number times π. Remember the one third for the cones.",
-          "The two cylinders are 16π and 36π. The cones are 12π and 24π."
+          "What number goes in front of π for each one?",
+          "Which two need a third taken? Did you square the radius first?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which cones hold the same as a cylinder with a radius of 3 and a height of 4? Tap every one.",
+        "options": [
+          {"text": "radius 3, height 12"},
+          {"text": "radius 6, height 3"},
+          {"text": "radius 9, height 4"},
+          {"text": "radius 3, height 4"}
+        ],
+        "answer": [0, 1],
+        "hints": [
+          "What number goes in front of π for the cylinder?",
+          "For each cone, what do you get after squaring the radius and taking the third?"
         ]
       },
       {

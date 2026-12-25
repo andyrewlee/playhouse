@@ -70,67 +70,100 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "A cylinder is a stack of circle layers. Its volume is the area of the circle base times the height.", "show": [{"text": "V = B × h"}, {"text": "B = π × r × r"}, {"text": "V = πr²h"}]},
       {
-        "type": "equation",
-        "say": "A cylinder's base has an area of 28 square centimeters, and the cylinder is 10 centimeters tall. What is its volume in cubic centimeters?",
-        "a": 28,
-        "b": 10,
-        "op": "×",
-        "options": [38, 280, 560],
-        "answer": 280,
-        "hints": [
-          "Each layer of the cylinder covers the base. How many layers are stacked?",
-          "Multiply the base area by the height."
-        ]
-      },
-      {
         "type": "choose",
-        "say": "A cylinder has a radius of 3 units and a height of 5 units. What is its exact volume?",
-        "options": [{"text": "45π cubic units"}, {"text": "15π cubic units"}, {"text": "30π cubic units"}],
-        "answer": 0,
-        "hints": [
-          "Find the area of the circle base first. Is it π times r, or π times r times r?",
-          "The base area is 9π. Multiply it by the height."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A cylinder has a diameter of 8 units and a height of 2 units. What is its exact volume?",
-        "options": [{"text": "128π cubic units"}, {"text": "32π cubic units"}, {"text": "16π cubic units"}],
-        "answer": 1,
-        "hints": [
-          "The formula uses the radius. What is half of the diameter?",
-          "With a radius of 4, the base area is 16π. Now multiply by the height."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A cylinder has a radius of 10 cm and a height of 2 cm. Using 3.14 for π, about how much does it hold?",
-        "options": [{"text": "about 125.6 cubic cm"}, {"text": "about 1,256 cubic cm"}, {"text": "about 628 cubic cm"}],
+        "say": "A cylinder has a diameter of 6 cm and a height of 10 cm. What is its exact volume?",
+        "options": [
+          {"text": "360π cubic cm"},
+          {"text": "60π cubic cm"},
+          {"text": "90π cubic cm"},
+          {"text": "30π cubic cm"}
+        ],
         "answer": 2,
         "hints": [
-          "Find the exact volume first: π times r times r times h. How many π is that?",
-          "The exact volume is 200π. Multiply 200 by 3.14."
+          "Which length does the formula use: all the way across, or from the center to the edge?",
+          "How big is one circle layer? How tall is the stack?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A tall glass has a radius of 3 and a height of 12. A wide jar has a radius of 6 and a height of 4. Which holds more?",
+        "options": [
+          {"text": "The glass, because it is 3 times as tall"},
+          {"text": "They hold the same"},
+          {"text": "The glass, by 36π"},
+          {"text": "The jar, by 36π"}
+        ],
+        "answer": 3,
+        "hints": [
+          "Which number is used twice in the formula?",
+          "What number goes in front of π for each one?"
+        ]
+      },
+      {
+        "type": "debug",
+        "say": "Ola finds how much a pipe holds. It is 8 cm across and 20 cm long. Tap the line with the first mistake.",
+        "steps": [
+          {"text": "The pipe is a cylinder, so V = πr²h."},
+          {"text": "The radius is 8 ÷ 2 = 4."},
+          {"text": "r² is 4 × 2 = 8."},
+          {"text": "V = 8π × 20 = 160π cubic cm."}
+        ],
+        "wrong": 2,
+        "fix": {"text": "r² means 4 × 4 = 16, so V = 16π × 20 = 320π cubic cm."},
+        "hints": [
+          "Draw a square of dots with 4 on each side. How many dots are there?",
+          "Check each line on its own. Does it follow from the one before?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A round pool is 4 m across, and the water is 1 m deep. About how many liters is that? Use 3.14 for π. One cubic meter is 1,000 liters.",
+        "options": [
+          {"text": "about 12.56 liters"},
+          {"text": "about 50,240 liters"},
+          {"text": "about 12,560 liters"},
+          {"text": "about 1,256 liters"}
+        ],
+        "answer": 2,
+        "hints": [
+          "What is the radius? How many cubic meters of water are there?",
+          "Picture a box 1 m on every side. How many of those would the water fill, and what does each one hold?"
         ]
       },
       {
         "type": "sort",
         "say": "Find each cylinder's exact volume. Does it hold more or less than 100π cubic units?",
-        "bins": [{"text": "more than 100π"}, {"text": "less than 100π"}],
+        "bins": [{"text": "More than 100π"}, {"text": "Less than 100π"}],
         "items": [
           {"text": "radius 5, height 5", "bin": 0},
-          {"text": "radius 4, height 8", "bin": 0},
-          {"text": "radius 10, height 2", "bin": 0},
           {"text": "radius 3, height 10", "bin": 1},
-          {"text": "radius 2, height 20", "bin": 1},
-          {"text": "radius 6, height 2", "bin": 1}
+          {"text": "radius 4, height 8", "bin": 0},
+          {"text": "diameter 12, height 2", "bin": 1},
+          {"text": "diameter 20, height 2", "bin": 0},
+          {"text": "radius 2, height 20", "bin": 1}
         ],
         "hints": [
-          "For each one, square the radius and multiply by the height. That number goes in front of π.",
-          "Radius 2 and height 20 gives 4 × 20 = 80, so 80π. Is that more or less than 100π?"
+          "Which cards give the radius, and which give the diameter?",
+          "What number goes in front of π? Did you use the radius twice?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A can's radius is doubled and its height is cut in half. What happens to its volume?",
+        "options": [
+          {"text": "It stays the same."},
+          {"text": "It doubles."},
+          {"text": "It becomes 4 times as big."},
+          {"text": "It is cut in half."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Try it with a radius of 1 and a height of 2. What are the new numbers?",
+          "How does doubling the radius change the circle? What does half the height do to that?"
         ]
       },
       {

@@ -75,62 +75,88 @@
       {"type": "show", "say": "Break a real object into simple solids, find each volume, then add or subtract.", "show": [{"text": "cylinder: πr²h"}, {"text": "cone: 1/3 × πr²h"}, {"text": "sphere: 4/3 × πr³"}]},
       {
         "type": "choose",
-        "say": "A scoop of ice cream is a hemisphere. Which formula gives its volume?",
-        "options": [{"text": "4/3 × πr³"}, {"text": "2/3 × πr³"}, {"text": "1/3 × πr²h"}],
+        "say": "An ice cream cone has a radius of 3 cm and a height of 10 cm. A half-ball scoop with the same radius melts into the empty cone. What happens?",
+        "options": [
+          {"text": "It overflows by 6π cubic cm."},
+          {"text": "It fits, with 12π cubic cm of room left."},
+          {"text": "It fills the cone exactly."},
+          {"text": "It overflows by 18π cubic cm."}
+        ],
         "answer": 1,
         "hints": [
-          "A hemisphere is half of a sphere. What is the sphere formula?",
-          "Half of 4/3 is 4/6. Write that fraction in simplest form."
+          "How much does the cone hold?",
+          "Is the scoop a whole ball? So how much ice cream is there?"
         ]
       },
       {
         "type": "choose",
-        "say": "An ice cream cone has a radius of 3 cm and a height of 10 cm, and a hemisphere scoop with a radius of 3 cm sits on top. What is the total volume?",
-        "options": [{"text": "48π cubic cm"}, {"text": "30π cubic cm"}, {"text": "66π cubic cm"}],
-        "answer": 0,
-        "hints": [
-          "Find the cone and the scoop separately. Is the scoop a whole ball or half of one?",
-          "The cone is 30π and the whole ball would be 36π. Add the cone and half the ball."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A silo is a cylinder with a radius of 3 m and a height of 5 m, with a cone roof 4 m tall on top. What is its total volume?",
-        "options": [{"text": "81π cubic meters"}, {"text": "45π cubic meters"}, {"text": "57π cubic meters"}],
+        "say": "A capsule is a cylinder with a half ball on each end. Its radius is 3 mm, and the cylinder part is 10 mm long. What is its volume?",
+        "options": [
+          {"text": "90π cubic mm"},
+          {"text": "108π cubic mm"},
+          {"text": "126π cubic mm"},
+          {"text": "162π cubic mm"}
+        ],
         "answer": 2,
         "hints": [
-          "Find the cylinder first, then the cone roof. Did you take one third for the cone?",
-          "The cylinder is 45π. The roof is one third of 9π × 4. Add them."
+          "What do the two ends make when you put them together?",
+          "What does the cylinder part hold? Do you add the parts or take one away?"
         ]
       },
       {
-        "type": "equation",
-        "say": "A round tank holds 942 liters of water. A hose fills it at 6 liters each minute. How many minutes does it take to fill?",
-        "a": 942,
-        "b": 6,
-        "op": "÷",
-        "options": [157, 948, 5652],
-        "answer": 157,
-        "hints": [
-          "Each minute adds the same amount. How many equal groups of that amount make the whole tank?",
-          "Divide the tank's volume by the liters each minute."
-        ]
-      },
-      {
-        "type": "sort",
-        "say": "Which solid is the best model for each real thing?",
-        "bins": [{"text": "cylinder"}, {"text": "cone"}, {"text": "sphere"}],
-        "items": [
-          {"text": "water in a round swimming pool", "bin": 0},
-          {"text": "soup in a can", "bin": 0},
-          {"text": "a pile of sand poured from above", "bin": 1},
-          {"text": "juice in a pointed paper cup", "bin": 1},
-          {"text": "air in a basketball", "bin": 2},
-          {"text": "air in a soap bubble", "bin": 2}
+        "type": "debug",
+        "say": "Ana finds the volume of a silo: a cylinder with a radius of 3 m and a height of 5 m, and a cone roof 4 m tall. Tap the line with the first mistake.",
+        "steps": [
+          {"text": "The roof sits on the cylinder, so its radius is 3 m too."},
+          {"text": "Cylinder: 9π × 5 = 45π"},
+          {"text": "Roof: 9π × 4 = 36π"},
+          {"text": "Total: 45π + 36π = 81π cubic meters"}
         ],
+        "wrong": 2,
+        "fix": {"text": "A cone is a third of its cylinder, so the roof is 12π and the total is 57π cubic meters."},
         "hints": [
-          "Does it have two flat circle ends, one circle and a point, or no flat parts at all?",
-          "A can and a pool have two flat circles. A pile and a pointed cup come to a point. A ball and a bubble are round all over."
+          "Which solid is each line about?",
+          "Is each formula the right one for its solid?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A cylinder tank has a radius of 1 m and a height of 2 m. A hose adds 20 liters a minute. About how long does it take to fill? One cubic meter is 1,000 liters.",
+        "options": [
+          {"text": "about 0.3 minutes"},
+          {"text": "about 31 minutes"},
+          {"text": "about 314 minutes"},
+          {"text": "about 100 minutes"}
+        ],
+        "answer": 2,
+        "hints": [
+          "How many cubic meters does the tank hold?",
+          "Does the hose count in liters or cubic meters? What has to change before you divide?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Small jar: 300 cubic cm for $2. Big jar: 480 cubic cm for $3. Tall jar: 600 cubic cm for $4.50. Which is the best buy?",
+        "options": [
+          {"text": "the small jar"},
+          {"text": "the big jar"},
+          {"text": "the tall jar"},
+          {"text": "the small and tall jars tie"}
+        ],
+        "answer": 1,
+        "hints": [
+          "How much do you get for one dollar?",
+          "Does the jar that holds the most have to be the best buy?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A clay ball with a radius of 3 cm is rolled into a cylinder with a radius of 2 cm. How tall is the cylinder?",
+        "options": [{"text": "3 cm"}, {"text": "4 cm"}, {"text": "18 cm"}, {"text": "9 cm"}],
+        "answer": 3,
+        "hints": [
+          "Does the amount of clay change?",
+          "How much clay is in the ball? How big is one circle layer of the cylinder?"
         ]
       },
       {

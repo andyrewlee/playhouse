@@ -67,51 +67,52 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "To work backward, put every number you know into the formula, then undo the steps to find the missing one.", "show": [{"text": "V = πr²h"}, {"text": "200π = π × 25 × h"}, {"text": "h = 8"}]},
       {
-        "type": "equation",
-        "say": "A cylinder holds 360 cubic centimeters and its base area is 40 square centimeters. How tall is it, in centimeters?",
-        "a": 40,
-        "b": 9,
-        "op": "×",
-        "unknown": "b",
-        "options": [9, 320, 400],
-        "answer": 9,
-        "hints": [
-          "Volume is base area times height. What number times the base area makes the volume?",
-          "Divide the volume by the base area."
-        ]
-      },
-      {
         "type": "choose",
-        "say": "A cylinder holds 98π cubic units and has a radius of 7 units. How tall is it?",
-        "options": [{"text": "height 14 units"}, {"text": "height 7 units"}, {"text": "height 2 units"}],
-        "answer": 2,
-        "hints": [
-          "Write the formula with the numbers: π times 7 times 7 times h makes 98π. What is 7 times 7?",
-          "So 49 times h makes 98. Divide to find h."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A sphere holds 288π cubic units. What is its radius?",
-        "options": [{"text": "radius 216 units"}, {"text": "radius 6 units"}, {"text": "radius 12 units"}],
+        "say": "A cylinder holds 200π cubic cm and has a radius of 5 cm. How tall is it?",
+        "options": [{"text": "40 cm"}, {"text": "8 cm"}, {"text": "20 cm"}, {"text": "4 cm"}],
         "answer": 1,
         "hints": [
-          "4/3 times r cubed makes 288. Undo the 4/3 first: multiply 288 by 3/4.",
-          "r cubed is 216. What number times itself three times makes 216?"
+          "How big is one circle layer?",
+          "How many of those layers make 200π?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A can holds 98π cubic cm and is 2 cm tall. How wide is it, all the way across?",
+        "options": [{"text": "49 cm"}, {"text": "7 cm"}, {"text": "14 cm"}, {"text": "24.5 cm"}],
+        "answer": 2,
+        "hints": [
+          "What does one circle layer hold if 2 cm of them hold 98π?",
+          "What number times itself makes that? Is it the radius or the whole width?"
+        ]
+      },
+      {
+        "type": "debug",
+        "say": "Zoe finds the radius of a sphere that holds 288π. Tap the line with the first mistake.",
+        "steps": [
+          {"text": "4/3 × r³ = 288"},
+          {"text": "Undo the 4/3: 288 × 3/4 = 216, so r³ = 216."},
+          {"text": "216 ÷ 3 = 72, so r = 72."}
+        ],
+        "wrong": 2,
+        "fix": {"text": "Undo a cube with a cube root: 6 × 6 × 6 = 216, so r = 6."},
+        "hints": [
+          "Put 72 back into the formula. Does it give 288?",
+          "What does the little 3 in r³ tell you to do? How do you undo that?"
         ]
       },
       {
         "type": "choose",
         "say": "A cone holds 75π cubic units and has a radius of 5 units. How tall is it?",
-        "options": [{"text": "height 9 units"}, {"text": "height 3 units"}, {"text": "height 15 units"}],
+        "options": [{"text": "9 units"}, {"text": "3 units"}, {"text": "15 units"}, {"text": "45 units"}],
         "answer": 0,
         "hints": [
-          "Write it out: one third times 25π times h makes 75π. Which part do you undo first?",
-          "Multiply 75 by 3 to undo the third. Then divide by 25."
+          "How much would the matching cylinder hold?",
+          "How big is one circle layer? How many of them make the cylinder?"
         ]
       },
       {
@@ -121,15 +122,30 @@
         "items": [
           {"text": "a cylinder with its height doubled", "bin": 0},
           {"text": "a cone with its height doubled", "bin": 0},
+          {"text": "a ball with its diameter doubled", "bin": 2},
+          {"text": "a sphere with its radius doubled", "bin": 2},
           {"text": "a cylinder with its radius doubled", "bin": 1},
           {"text": "a cone with its radius doubled", "bin": 1},
-          {"text": "a sphere with its radius doubled", "bin": 2},
-          {"text": "a cylinder with its radius and height doubled", "bin": 2},
-          {"text": "a ball with its diameter doubled", "bin": 2}
+          {"text": "a cylinder with its radius and height doubled", "bin": 2}
         ],
         "hints": [
-          "Count how many times the doubled length appears in the formula. The radius appears twice in a cylinder.",
-          "Each doubled length multiplies the volume by 2. A sphere uses the radius three times: 2 × 2 × 2."
+          "How many times does the doubled length appear in the formula?",
+          "Try small numbers first. What does a radius of 1 give, and a radius of 2?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which cylinders hold exactly 36π cubic units? Tap every one.",
+        "options": [
+          {"text": "radius 2, height 9"},
+          {"text": "radius 9, height 4"},
+          {"text": "radius 6, height 1"},
+          {"text": "radius 4, height 9"}
+        ],
+        "answer": [0, 2],
+        "hints": [
+          "What do you do with the radius before you multiply by the height?",
+          "Which number goes in front of π for each one?"
         ]
       },
       {

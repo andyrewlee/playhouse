@@ -74,50 +74,72 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "A ball that just fits in a can fills two thirds of it. That gives the sphere formula.", "show": [{"text": "can: 2πr³"}, {"text": "ball: 2/3 of the can"}, {"text": "V = 4/3 × πr³"}]},
       {
         "type": "choose",
         "say": "A sphere has a radius of 3 units. What is its exact volume?",
-        "options": [{"text": "12π cubic units"}, {"text": "108π cubic units"}, {"text": "36π cubic units"}],
+        "options": [
+          {"text": "12π cubic units"},
+          {"text": "108π cubic units"},
+          {"text": "36π cubic units"},
+          {"text": "54π cubic units"}
+        ],
         "answer": 2,
         "hints": [
-          "The formula uses r cubed: r times r times r. What is 3 cubed?",
-          "3 cubed is 27. Now find 4/3 of 27."
+          "How many times is the radius multiplied: twice or three times?",
+          "How much does the snug can hold? What part of it does the ball fill?"
         ]
       },
       {
         "type": "choose",
         "say": "A sphere has a diameter of 12 units. What is its exact volume?",
-        "options": [{"text": "2,304π cubic units"}, {"text": "288π cubic units"}, {"text": "192π cubic units"}],
+        "options": [
+          {"text": "2,304π cubic units"},
+          {"text": "288π cubic units"},
+          {"text": "48π cubic units"},
+          {"text": "144π cubic units"}
+        ],
         "answer": 1,
         "hints": [
-          "The formula uses the radius. What is half of the diameter?",
-          "The radius is 6, and 6 cubed is 216. Now find 4/3 of 216."
+          "Does 12 go from the center to the edge, or all the way across?",
+          "What is that radius cubed? What is four thirds of it?"
         ]
       },
       {
         "type": "choose",
-        "say": "A dome is a hemisphere with a radius of 6 meters. What is its exact volume?",
-        "options": [{"text": "144π cubic meters"}, {"text": "288π cubic meters"}, {"text": "72π cubic meters"}],
+        "say": "A soup bowl is a hemisphere, 12 cm across. About how much soup fills it to the brim? Use 3.14 for π.",
+        "options": [
+          {"text": "about 452 mL"},
+          {"text": "about 904 mL"},
+          {"text": "about 3,617 mL"},
+          {"text": "about 75 mL"}
+        ],
         "answer": 0,
         "hints": [
-          "A hemisphere is half of a sphere. Find the whole sphere first.",
-          "The whole sphere is 288π. What is half of it?"
+          "What is the radius? How big would the whole ball be?",
+          "Is a bowl a whole ball? How many milliliters are in one cubic centimeter?"
         ]
       },
       {
-        "type": "equation",
-        "say": "A ball fits snugly in a can that holds 600 cubic centimeters. A cone that fits the same can holds 200 cubic centimeters. The cone and the ball together match the can. How much does the ball hold?",
-        "a": 600,
-        "b": 200,
-        "op": "-",
-        "options": [200, 400, 800],
-        "answer": 400,
+        "type": "choose",
+        "say": "A ball fits snugly in a can that holds 600 mL. You pour water into the can around the ball until it is full. How much water goes in?",
+        "options": [{"text": "300 mL"}, {"text": "400 mL"}, {"text": "200 mL"}, {"text": "150 mL"}],
+        "answer": 2,
         "hints": [
-          "The can holds the cone and the ball. What is left of the can after the cone's share?",
-          "Subtract the cone from the can."
+          "What part of the can did the ball take up when you did this with rice?",
+          "Is the question about the ball, or about the space around it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A melon is twice as wide as an orange, and both are round. How many times as much space does the melon take up?",
+        "options": [{"text": "2 times"}, {"text": "4 times"}, {"text": "6 times"}, {"text": "8 times"}],
+        "answer": 3,
+        "hints": [
+          "Try it with a radius of 1 and a radius of 2. What is each one cubed?",
+          "In how many directions does a ball grow?"
         ]
       },
       {
