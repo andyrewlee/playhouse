@@ -148,7 +148,7 @@ Tick the score as you go.
 
 **12.** 'Here's a program: repeat jump 6 times. Run it and count your jumps out loud.'
 - *Your child:* Counts out a given number of actions.
-- *Answer:* Jumps exactly 6 times, counting 1 to 6.
+- *Answer:* Jumps (or claps) exactly 6 times, counting 1 to 6.
 - *Score (tick one):*
   - ☐ **2**: Exactly 6, counting as they go.
   - ☐ **1**: Off by one.

@@ -113,7 +113,7 @@
     {
       "id": "k3-c01-check-12",
       "prompt": "'Here's a program: repeat jump 6 times. Run it and count your jumps out loud.'",
-      "lookFor": "Jumps exactly 6 times, counting 1 to 6.",
+      "lookFor": "Jumps (or claps) exactly 6 times, counting 1 to 6.",
       "ifNotYet": "Revisit k3-c01-l02, k3-c01-l04. Play: Program length: build programs of 5 to 12 arrow cards and count the steps before you run them. Loop band: 'Repeat 5 times: hop!' with counters (k3-pr-counters) to keep track of each hop. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
       "standards": ["K.CC.B.5"],
       "milestone": "Secure (mastered): all 4 points. Developing: 2 to 3 points, or any item at 0. Not yet: fewer than 2 points.",

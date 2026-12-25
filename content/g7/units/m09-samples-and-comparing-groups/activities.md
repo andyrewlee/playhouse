@@ -40,7 +40,7 @@ One player secretly puts 60 beans in the bag in some mix of two colors. The othe
 
 **You need:** a tape measure or a stopwatch, a calculator, paper and a pencil
 
-Players take turns proposing a two-group test at home: standing long jumps off the left foot and the right foot, the seconds it takes to tie a shoe with eyes open and eyes closed, or how far a sock ball rolls down a hallway on carpet and on wood. Before measuring, each player secretly writes a prediction: "clear difference" (2 MADs or more), "some difference" (1 to 2 MADs) or "not enough evidence" (under 1 MAD). Collect at least 6 measurements for each group. Your child finds each mean and MAD and the gap in MADs, and writes one careful sentence. A right prediction scores a point; after four tests, the player with more points wins.
+Players take turns proposing a two-group test at home: how far a paper ball flies from the left hand and from the right hand, the seconds it takes to tie a shoe with eyes open and eyes closed, or how far a sock ball rolls down a hallway on carpet and on wood. Before measuring, each player secretly writes a prediction: "clear difference" (2 MADs or more), "some difference" (1 to 2 MADs) or "not enough evidence" (under 1 MAD). Collect at least 6 measurements for each group. Your child finds each mean and MAD and the gap in MADs, and writes one careful sentence. A right prediction scores a point; after four tests, the player with more points wins.
 
 **Make it easier:** Measure only 4 times each and give the MADs ready-made.
 

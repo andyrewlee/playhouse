@@ -140,7 +140,7 @@ Write one subtraction on each card: 4 5/6 - 1 1/3, 3 1/4 - 1 1/2, 6 2/3 - 2 1/4,
 
 **You need:** a tape measure, painter's tape, paper and a pencil for each player
 
-Tape a finish line on the floor 10 feet from a wall. Players start at the wall. On your turn, choose a giant step, a normal step or a hop, then measure how far you went to the nearest quarter foot (2 1/4 feet). Subtract it from your distance left and write the new distance; the other player checks with the tape measure. A move that would cross the line doesn't count, so you stay put. After 4 turns each, the player closest to the line wins. With 1 1/2 feet left, is a hop safer than a step?
+Tape a finish line on the floor 10 feet from a wall. Players start at the wall. On your turn, choose a giant step, a normal step or a hop (or a hard, a medium or a soft push of a toy car), then measure how far you went to the nearest quarter foot (2 1/4 feet). Subtract it from your distance left and write the new distance; the other player checks with the tape measure. A move that would cross the line doesn't count, so you stay put. After 4 turns each, the player closest to the line wins. With 1 1/2 feet left, which move is safest?
 
 ## Connect to life
 

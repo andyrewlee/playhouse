@@ -18,31 +18,31 @@ About 10 minutes.
 
 ## Questions to ask
 
-- **Warm-up:** "A soccer field is about 100 meters long. How many seconds would it take you to walk that at your normal pace? Guess first."
+- **Warm-up:** "A soccer field is about 100 meters long. How many seconds would it take you to go that far at your normal pace? Guess first."
 - **Ask, don't tell:** "Which is independent, the time or the distance? Why?" "What does the 1.4 in your equation mean? What does the 65 in d = 65t mean?" "Before you calculate, will the answer be a time or a distance? About how big?" "How could you find the speed if I only told you 240 miles in 4 hours?" "What would the graph of a faster car look like?" Then play the skeptic: "260 miles at 65 miles per hour takes 16,900 hours, because I multiplied. Is that right?"
-- **If your child is stuck:** Go back to one second or one hour. "How far do you walk in 1 second? Write that row. In 2 seconds?" Build the table row by row until the rule shows. For a time question, ask "How many 65s fit into 260? Count up by 65 on paper."
+- **If your child is stuck:** Go back to one second or one hour. "How far do you go in 1 second? Write that row. In 2 seconds?" Build the table row by row until the rule shows. For a time question, ask "How many 65s fit into 260? Count up by 65 on paper."
 - **When they get it right:** "How do you know your answer makes sense?" "Check it another way: with the table, the graph or the equation." "What if the car drove for 2 and a half hours?"
-- **Come back to it:** Two days later, ask "At your walking speed, how long would a 1-kilometer walk to the store take?" Next week, ask "A family walks about 3 miles per hour. How long is a 12-mile hike?" (4 hours.)
+- **Come back to it:** Two days later, ask "At the speed we timed, how long would a 1-kilometer trip to the store take?" Next week, ask "A family walks about 3 miles per hour. How long is a 12-mile hike?" (4 hours.)
 
 ## Day 1: Teach
 
-### Step 1. Estimate: how long to walk 100 meters? (3 min)
+### Step 1. Estimate: how long do 100 meters take? (3 min)
 
 **Do:** Stand at the start of the 10-meter path.
 
-**Say:** "A soccer field is about 100 meters long. How many seconds would it take you to walk that? Write your guess down."
+**Say:** "A soccer field is about 100 meters long. How many seconds would it take you to go that far, without hurrying? Write your guess down."
 
 **Your child:** Guesses range from "10 seconds" to "5 minutes". Any guess is fine; writing it down makes the answer matter.
 
-### Step 2. Time: walk the 10-meter path (8 min)
+### Step 2. Time: the 10-meter path (8 min)
 
-**Do:** Your child walks the path three times at a steady, normal pace while you time each walk. Write down all three times and use the middle one.
+**Do:** Your child walks or rolls along the path three times at a steady, normal pace while you time each trip. Or you walk, and they time you. Write down all three times and use the middle one.
 
-**Say:** "Now work out how many meters you walk in each second. That number is your speed."
+**Say:** "Now work out how many meters that is in each second. That number is the speed."
 
-**Your child:** If 10 meters took 7 seconds: "10 ÷ 7 is about 1.4, so 1.4 meters per second." Many children divide the other way and get 0.7. Say "Meters per second means meters divided by seconds. Which number is the meters? Do you really walk less than 1 meter each second?"
+**Your child:** If 10 meters took 7 seconds: "10 ÷ 7 is about 1.4, so 1.4 meters per second." Many children divide the other way and get 0.7. Say "Meters per second means meters divided by seconds. Which number is the meters? Is it really less than 1 meter each second?"
 
-### Step 3. Table: your walking equation (7 min)
+### Step 3. Table: your own equation (7 min)
 
 **Do:** Your child makes a table for t = 0, 10, 20, 30 seconds using their own speed (with 1.4: 0, 14, 28, 42 meters) and writes the equation, d = 1.4t.
 
@@ -52,9 +52,9 @@ About 10 minutes.
 
 **Tip:** "Time or distance, and about how big?" before any calculation catches the most common mistake in this lesson: multiplying when the question needs dividing.
 
-### Step 4. Test: walk for 20 seconds (6 min)
+### Step 4. Test: go for 20 seconds (6 min)
 
-**Do:** Your child predicts how far they will get in 20 seconds (with 1.4: 28 meters). Then they walk for 20 seconds while you call the time, back and forth along the path if it's indoors, and count the 10-meter lengths plus the last part with the tape measure.
+**Do:** Your child predicts how far 20 seconds will take them (with 1.4: 28 meters). Then the same person goes for 20 seconds at the same pace while the other calls the time, back and forth along the path if it's indoors, and count the 10-meter lengths plus the last part with the tape measure.
 
 **Say:** "How close was your equation? Why might it be a little off?"
 
@@ -129,7 +129,7 @@ Write on a card: "procedure distance(speed, time): give back speed × time". Spe
 
 - **Multiplying when the question asks for a time (260 × 65).** Ask "Is the answer a time or a distance? About how big should it be?" A car doesn't need 16,900 hours to drive 260 miles. Divide the distance by the speed.
 - **Making time the dependent variable in d = 65t.** Ask "Which one do you choose, and which one do you find out?" On a trip, the clock runs on its own and the miles pile up because of it.
-- **Dividing the wrong way to find a speed (7 ÷ 10 for the hallway walk).** Say the unit out loud: "meters per second" means meters ÷ seconds. Then sanity-check: do you really walk less than a meter a second?
+- **Dividing the wrong way to find a speed (7 ÷ 10 for the hallway walk).** Say the unit out loud: "meters per second" means meters ÷ seconds. Then sanity-check: is it really less than a meter a second?
 - **Forgetting units, or mixing them (9 meters per second for 1 minute is not 9 meters).** Change minutes to seconds first: 1 minute is 60 seconds.
 
 ## Quick check

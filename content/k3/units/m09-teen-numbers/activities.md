@@ -125,7 +125,7 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 1. Say a teen number, such as 16.
 2. Before your child moves, they tell you how many hops they will need after the jumping jacks: "Ten jacks and 6 hops."
-3. Your child does 10 jumping jacks, counting out loud, then keeps counting while they hop: "eleven, twelve... sixteen."
+3. Your child does 10 jumping jacks, counting out loud, then keeps counting while they hop: "eleven, twelve... sixteen." (Ten big arm circles and then claps work too.)
 4. Say it together: "Ten and six is sixteen." Did your child's plan match?
 5. Your child calls a teen number for you, and watches to check your jacks and hops.
 

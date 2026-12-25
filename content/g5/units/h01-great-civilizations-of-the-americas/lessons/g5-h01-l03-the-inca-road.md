@@ -64,7 +64,7 @@ About 9 minutes if you print the cards, 10 if you write them.
 
 ### Step 4. Predict and test: mouth or cord? (8 min)
 
-**Do:** Tell your child this message once: "At the north storehouse there are 316 blankets, 240 sacks of corn and 58 pairs of sandals." They run to another room, do 10 jumping jacks, come back and say it. Then they run again, carrying three knotted strings you tied.
+**Do:** Tell your child this message once: "At the north storehouse there are 316 blankets, 240 sacks of corn and 58 pairs of sandals." They go to another room, count backward from 30 out loud, come back and say it. Then they go again, carrying three knotted strings you tied.
 
 **Say:** "Which way will the numbers get through better? Why?"
 

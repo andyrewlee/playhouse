@@ -50,7 +50,7 @@ Tick the score as you go.
   - ☐ **0**: Stops before 15 or skips or repeats several numbers.
 
 **02.** 'Now count while you jump! One jump for each number, up to 20.'
-- *Your child:* Jumps and counts to 20.
+- *Your child:* Jumps, claps or taps, and counts to 20.
 - *Answer:* 1 to 20 in order (the jumps don't have to match perfectly).
 - *Score (tick one):*
   - ☐ **2**: Says 1 to 20 in order while moving.

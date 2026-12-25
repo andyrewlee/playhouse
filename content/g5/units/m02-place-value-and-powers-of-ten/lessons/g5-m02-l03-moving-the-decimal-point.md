@@ -100,7 +100,7 @@ In the app game, your child picks the answer to each product or quotient. Ask "B
 
 - Chain two steps: "Start with 0.045. Multiply by 10³, then divide by 10." (45, then 4.5.)
 - Work backward: "____ × 10² = 7.3." (0.073.)
-- "Your height in centimeters is on the doorframe. What is it in meters? In millimeters?"
+- "Measure the height of a door in centimeters. What is it in meters? In millimeters?"
 
 ## Computer science twist
 

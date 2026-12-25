@@ -287,14 +287,14 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 **Setup:** Set up 4 "stations" in the yard. Each station is a little contest between the two of you, and the winner of a station picks which one you go to next.
 
 **How to play:**
-1. **Long jump:** you each jump once from the same line. Mark each landing with chalk. Whose jump was longer? (Take small jumps so your child wins about half.)
+1. **Long jump:** you each jump once from the same line, or each roll a toy car from it. Mark where each one stops with chalk. Whose went farther? (Keep yours small so your child wins about half.)
 2. **Bucket toss:** you each toss 6 balls into your own bucket. Tip them out in two lines side by side. Which line has more? Match pairs together to check.
 3. **Heavy hunt:** you each find one thing in the yard you can carry. Hold one in each hand. Whose is heavier?
 4. **Big leaf hunt:** you each find a leaf. Lay them on top of each other. Whose is bigger?
 5. End with a victory lap around all the stations, saying each station's winning word: longer, more, heavier, bigger.
 
 **What to say:**
-- **Say: "Which jump went longer? Let's look at the marks."**
+- **Say: "Which one is longer? Let's look at the marks."**
 - **Say: "Your line has more balls. How can we check?"**
 - **Say: "You used so many comparing words today: longer, more, heavier, bigger!"**
 
@@ -323,7 +323,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 **Setup:** Build a short course: a table to crawl under, a cushion to stand on, a chair to walk behind, a box to jump next to. Put a numeral card at each spot.
 
 **How to play:**
-1. At each spot, read the numeral card together. That's how many times your child does the move.
+1. At each spot, read the numeral card together. That's how many times your child does the move. A clap or a wave is as good as a jump.
 2. Example: card 3 at the cushion means jump on the cushion 3 times while you count.
 3. Give 2-step directions: "Crawl under the table, then stand behind the chair."
 4. Your child runs the course again with new numbers.

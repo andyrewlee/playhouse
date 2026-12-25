@@ -117,7 +117,7 @@ On day 2, play Loop Hop to Ten (below). Then do the worksheet. Some app grids on
 
 ## Quick check
 
-1. 'Show me: jump 4 times. How many jumps?' **Answer:** Jumps 4 times and says 4.
+1. 'Show me: jump 4 times. How many jumps?' **Answer:** Jumps (or claps) 4 times and says 4.
 2. 'Clap, jump, clap, jump, clap... what comes next?' **Answer:** Jump.
 3. 'Make this shorter with a repeat card: right, right, right.' **Answer:** One right arrow with the x3 card.
 4. 'Clap 2 times, repeat 3 times. Use counters. How many claps in all?' **Answer:** 6.

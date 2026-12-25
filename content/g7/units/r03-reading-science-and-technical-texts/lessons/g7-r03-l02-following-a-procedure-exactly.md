@@ -209,7 +209,7 @@ Sit facing each other with the book between you. The builder makes a small model
 
 **You need:** lab card 2, a timer, paper and a pencil
 
-Your child follows lab card 2 to find a resting heart rate. Then they do 1 minute of jumping jacks or marching in place and immediately repeat steps 2 to 5, then again after 1, 2 and 3 minutes of rest. They write the results in a table and say how long their heart took to come back near resting. Talk about why step 1 of the card matters.
+Your child follows lab card 2 to find a resting heart rate. Then they do 1 minute of jumping jacks, marching in place or fast arm circles in a chair, and immediately repeat steps 2 to 5, then again after 1, 2 and 3 minutes of rest. They write the results in a table and say how long their heart took to come back near resting. Talk about why step 1 of the card matters.
 
 ## Connect to life
 

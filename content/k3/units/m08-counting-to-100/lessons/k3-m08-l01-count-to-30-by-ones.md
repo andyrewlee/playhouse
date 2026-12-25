@@ -41,13 +41,13 @@ Five minutes. Walk from your child's bedroom door to the kitchen table in big st
 
 ### Step 2. Walk: one big step, one number (3 min)
 
-**Do:** Walk it together, one giant step for each number, counting out loud. After 19, slow down and let your child's voice lead.
+**Do:** Go there together, one giant step (or one push of the wheels) for each number, counting out loud. After 19, slow down and let your child's voice lead.
 
 > **Say:** "One step, one number. Ready? One... two... three..."
 
 **Your child says or does:** They count happily to 19 or 20, then often stall, say "twenty-ten" or jump to "thirty". Keep stepping and say: "Twenty, then our old friends come back: twenty-ONE, twenty-TWO." They join in.
 
-*Tip:* If you reach the table before 30, step in place to 30. Then: "Your guess was 5. It took 23 steps. Too big or too small?"
+*Tip:* If you reach the table before 30, step or clap in place to 30. Then: "Your guess was 5. It took 23 steps. Too big or too small?"
 
 ### Step 3. Line up: thirty pasta pieces with a gap at each ten (4 min)
 

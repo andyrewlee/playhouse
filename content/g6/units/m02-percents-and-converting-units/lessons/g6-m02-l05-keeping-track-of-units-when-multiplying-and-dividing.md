@@ -21,7 +21,7 @@ About 8 minutes if you print the cards, 10 if you write them.
 ## Questions to ask
 
 - **Warm-up:** "If you walk 3 miles every hour, how far do you walk in 2 hours? How do you know to multiply and not divide?" (6 miles.)
-- **Ask, don't tell:** "What unit will the answer have, before you even work it out?" "When you multiply miles per hour by hours, what happens to the hours?" "Why do we say 'square feet' for the floor and not just 'feet'?" "What if we timed the walk in minutes instead of seconds? Would your speed change, or only its numbers?"
+- **Ask, don't tell:** "What unit will the answer have, before you even work it out?" "When you multiply miles per hour by hours, what happens to the hours?" "Why do we say 'square feet' for the floor and not just 'feet'?" "What if we timed the trip in minutes instead of seconds? Would your speed change, or only its numbers?"
 - **If your child is stuck:** Write the problem with every unit spelled out as a fraction: (50 miles / 1 hour) × 3 hours. Ask "Which unit is on the top and on the bottom? What is left?" Cross out "hour" in both places with a colored pencil, then let your child do the next one alone.
 - **When they get it right:** "How do you know your answer has the right unit?" "Convince me that 60 miles per hour is the same as 1 mile per minute." "Make up a rate problem where the answer comes out in dollars."
 - **Come back to it:** Two days later, ask "A printer prints 14 pages per minute. How many pages in 20 minutes?" (280 pages.) Next week, on a car trip, ask "We're going 60 miles per hour. How far will we go in 20 minutes?" (20 miles.)
@@ -36,9 +36,9 @@ About 8 minutes if you print the cards, 10 if you write them.
 
 **Your child:** Usually laughter, then "That's way too far!" Ask "I multiplied the speed by the time. What did I do wrong?" Many children can feel it's wrong but can't say why yet. Say "Let's find out. We'll come back to Grandma."
 
-### Step 2. Time it: walk the 10-meter path (8 min)
+### Step 2. Time it: the 10-meter path (8 min)
 
-**Do:** Your child walks the taped path at a normal pace while you time it. Do it three times and write the seconds in a table. If you did this walk in the last unit, let them hop, creep or walk backward this time.
+**Do:** Your child walks or rolls along the taped path at a normal pace while you time it. Or you walk it, and they time you. Do it three times and write the seconds in a table. If you did this in the last unit, go another way this time, such as backward or very slowly.
 
 **Say:** "How far did you go, and how long did it take? Say both with their units."
 
@@ -46,23 +46,23 @@ About 8 minutes if you print the cards, 10 if you write them.
 
 ### Step 3. Cancel: write the rate with its units (9 min)
 
-**Do:** Write the walk as a fraction: 10 meters / 8 seconds.
+**Do:** Write the trip as a fraction: 10 meters / 8 seconds.
 
 **Say:** "Speed is meters per second, so how many meters in 1 second?"
 
 **Your child:** "10 ÷ 8 = 1.25. That's 1.25 meters per second."
 
-**Say:** "How many meters would you walk in a minute? A minute is 60 seconds."
+**Say:** "How many meters would that be in a minute? A minute is 60 seconds."
 
 **Do:** Write (1.25 meters / 1 second) × (60 seconds / 1 minute). Your child crosses out "seconds" on the top and the bottom.
 
-**Your child:** "75 meters per minute. The seconds cancel." A common slip is dividing: 1.25 ÷ 60. Ask "In a whole minute, will you walk more or less than in 1 second?"
+**Your child:** "75 meters per minute. The seconds cancel." A common slip is dividing: 1.25 ÷ 60. Ask "In a whole minute, will you go more or less far than in 1 second?"
 
 **Do:** Try a divide too: "A bike rides 36 miles in 3 hours. What's its speed?" 36 miles ÷ 3 hours = 12 miles per hour. The unit is built from the division: miles per hour.
 
 ### Step 4. Predict: how far in 15 minutes? (6 min)
 
-**Say:** "At 75 meters per minute, how far would you walk in 15 minutes? What unit will the answer be in?"
+**Say:** "At 75 meters per minute, how far would you go in 15 minutes? What unit will the answer be in?"
 
 **Your child:** "Meters, because the minutes cancel. 75 × 15 = 1,125 meters, a bit more than a kilometer."
 
@@ -101,7 +101,7 @@ Your child works the printed page, writes the units with every number, and says 
 
 **Answer key:** 1. 180 miles. 2. 60 kilometers per hour. 3. $28. 4. 48 words per minute. 5. 300 meters per minute. 6. 4 feet per second (240 ÷ 60). 7. 54 square feet, which is 6 square yards (3 yards × 2 yards, or 54 ÷ 9). Noor divided by 3, but a square yard is 9 square feet. 8. 12.5 minutes (50 ÷ 4). 9. 7.2 liters per hour (2 × 3,600 = 7,200 milliliters, which is 7.2 liters). 10. 110 feet per second (75 × 5,280 = 396,000 feet per hour, and 396,000 ÷ 3,600 = 110).
 
-The app game (about 9 minutes) asks for the unit before the number; have your child say it out loud each time, as with the hallway walk.
+The app game (about 9 minutes) asks for the unit before the number; have your child say it out loud each time, as with the 10-meter path.
 
 ## If your child needs more support
 
@@ -112,7 +112,7 @@ The app game (about 9 minutes) asks for the unit before the number; have your ch
 ## If your child is ready for more
 
 - Ask "How many square inches are in 1 square foot? How many cubic feet are in 1 cubic yard?" (144 square inches; 27 cubic feet.)
-- Ask "Your walking speed was about 1.25 meters per second. How many kilometers per hour is that?" (4.5 kilometers per hour, because 1.25 × 3,600 = 4,500 meters.)
+- Ask "The speed on our path was about 1.25 meters per second. How many kilometers per hour is that?" (4.5 kilometers per hour, because 1.25 × 3,600 = 4,500 meters.)
 - Ask "Sound travels about 343 meters per second in air. You see lightning and hear thunder 3 seconds later. About how far away was it?" (About 1,029 meters, or about 1 kilometer.)
 
 ## Computer science twist

@@ -40,7 +40,7 @@
     {
       "id": "k3-c01-l04-c1",
       "prompt": "'Show me: jump 4 times. How many jumps?'",
-      "lookFor": "Jumps 4 times and says 4.",
+      "lookFor": "Jumps (or claps) 4 times and says 4.",
       "ifNotYet": "Play loop songs and pattern copying for a few days, counting every action with counters.",
       "standards": ["PK.CS", "K.CC.B.5"],
       "milestone": "3 of 4, including the count of a loop."

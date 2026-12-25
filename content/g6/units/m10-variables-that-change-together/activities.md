@@ -40,7 +40,7 @@ One player is the rule keeper and secretly writes an equation of one of three ki
 
 **You need:** a measured 10-meter path, a timer, graph paper, colored pencils, a calculator
 
-Each player picks a secret way to move: walking, hopping, walking backward, heel-to-toe, carrying a full cup of water. Time each player's trip along the 10-meter path, work out the speed in meters per second (10 ÷ the seconds, rounded to a tenth) and write an equation, such as d = 1.4t. Then the challenge: each player names a distance from 20 to 40 meters and predicts, from their own equation, how many seconds they will need to cover it the same way. Do it while the other player times. The prediction closest to the real time, in seconds, wins the round. Play three rounds, choosing a new way to move each time. The choice: a steady way of moving is easier to predict than a fast one.
+Each player picks a secret way to move: walking, rolling, going backward, heel-to-toe, carrying a full cup of water. (Or send somebody else down the path, and do the timing and the math.) Time each player's trip along the 10-meter path, work out the speed in meters per second (10 ÷ the seconds, rounded to a tenth) and write an equation, such as d = 1.4t. Then the challenge: each player names a distance from 20 to 40 meters and predicts, from their own equation, how many seconds they will need to cover it the same way. Do it while the other player times. The prediction closest to the real time, in seconds, wins the round. Play three rounds, choosing a new way to move each time. The choice: a steady way of moving is easier to predict than a fast one.
 
 **Make it easier:** Use a 10-meter trip that takes about 10, 5 or 20 seconds, so the speeds come out to 1, 2 or 1/2 meter a second.
 

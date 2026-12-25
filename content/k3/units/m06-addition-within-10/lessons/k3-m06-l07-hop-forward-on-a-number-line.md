@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Tape a straight line on the floor. Tape sticky notes or paper squares numbered 0 to 10 down beside it, one big step apart, left to right (loose paper slips under a hopping foot). Print the 0-to-10 number line and pick a small toy to be the hopper. Have Teddy (any stuffed animal) nearby, plus a pencil. If you have stairs, you'll start there.
+Tape a straight line on the floor. Tape sticky notes or paper squares numbered 0 to 10 down beside it, one big step apart, left to right (loose paper slips under a hopping foot). Print the 0-to-10 number line and pick a small toy to be the hopper. Have Teddy (any stuffed animal) nearby, plus a pencil. If you have stairs, you'll start there. Stepping, rolling or moving a toy along the line all count as hopping.
 
 ## Questions to ask
 
@@ -33,7 +33,7 @@ Tape a straight line on the floor. Tape sticky notes or paper squares numbered 0
 
 ### Step 1. Predict: the stair guess (3 min)
 
-**Do:** Count up the stairs together and have your child stand on step 4. (No stairs? Use the floor line and stand them on 4.)
+**Do:** Count up the stairs together and have your child stand on step 4. (No stairs, or climbing is hard? Use the floor line and start on 4.)
 
 > **Say:** "You're on step 4. You're going to climb 3 more steps. Which step will you land on? Guess, then climb and count."
 

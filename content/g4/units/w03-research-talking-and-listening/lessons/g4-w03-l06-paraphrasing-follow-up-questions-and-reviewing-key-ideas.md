@@ -62,7 +62,7 @@ So our family made two changes. We started a compost pile in the backyard, and w
 
 ### Step 1. Guess: how heavy is our trash? (4 min)
 
-**Do:** Hold up the tied kitchen trash bag. Your child writes a guess on a sticky note. Then one of you stands on the bathroom scale with and without the bag, and your child subtracts. No scale? Hold the bag in one hand and a 5-pound bag of flour or rice in the other, and compare.
+**Do:** Hold up the tied kitchen trash bag. Your child writes a guess on a sticky note. Then a grown-up who doesn't mind stands on the bathroom scale with and without the bag, and your child subtracts. No scale? Hold the bag in one hand and a 5-pound bag of flour or rice in the other, and compare.
 
 **Say:** "How many pounds is one day of our trash? Guess first. Now, how could we find out what a whole week weighs?"
 

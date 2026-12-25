@@ -24,7 +24,7 @@ About 5 minutes.
 - **Ask, don't tell:** "Did the board change size between the two numbers? So what did change?" "What will happen to the number if we measure with something even smaller, like grains of rice?" "Which is bigger, a large clip or an inch? How can you tell from the two counts?"
 - **If your child is stuck:** Go back to the clips: "Big clips or small clips, which did you need more of?" Then hold up 1 inch and 1 centimeter between your fingers: "Which is like the small clip?"
 - **When they get it right:** "How do you know the centimeter number will be bigger before you even measure?" Then a new case: "A swimming pool is 25 meters long. In centimeters, more than 25 or less?"
-- **Come back to it:** In two days, at dinner: "This table is about 2 yards long. In feet, would the number be more or fewer?" Next week, measure your child's height in inches and in centimeters, with a prediction first.
+- **Come back to it:** In two days, at dinner: "This table is about 2 yards long. In feet, would the number be more or fewer?" Next week, measure a door's height in inches and in centimeters, with a prediction first.
 
 ## Day 1: Teach
 
@@ -136,7 +136,7 @@ Your child writes down each thing's length in inches and in centimeters. For eac
 
 **You need:** painter's tape for a start line and a finish line about 4 big steps apart, number cards from 4 to 12, paper for the score
 
-Each turn, draw a card: that's your target. "8 steps." You choose how to walk the path: giant steps, normal steps, baby steps or heel-to-toe steps. Then walk it while the other player counts out loud. Land on the finish line in exactly the target number of steps for 2 points, or within 1 step for 1 point. First to 6 points wins. The choice is the step size: "You need 12 steps. Should your steps be bigger or smaller than for 8?" Afterward, ask why the same path can be 4 steps or 12 steps long.
+Each turn, draw a card: that's your target. "8 steps." You choose how to walk the path: giant steps, normal steps, baby steps or heel-to-toe steps. (On wheels, use big pushes and little pushes.) Then walk it while the other player counts out loud. Land on the finish line in exactly the target number of steps for 2 points, or within 1 step for 1 point. First to 6 points wins. The choice is the step size: "You need 12 steps. Should your steps be bigger or smaller than for 8?" Afterward, ask why the same path can be 4 steps or 12 steps long.
 
 ### Unit Table Challenge (8 min)
 

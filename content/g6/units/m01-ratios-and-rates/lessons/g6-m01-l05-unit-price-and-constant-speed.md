@@ -23,8 +23,8 @@ About 4 minutes if you print the cards, 10 if you write them.
 - **Warm-up:** "Which box of granola bars is the better deal? Point first, before any math."
 - **Ask, don't tell:** "What's the 1 in this problem: 1 bar, 1 ounce, 1 meter, 1 lawn?" "Before you work it out, about how long should 30 meters take you? Why?" "Would a table or the unit rate be faster here?" "Does your answer make sense in the story?" Then play the skeptic: "What would you say to someone who thinks the bigger box is always the better buy?"
 - **If your child is stuck:** Ask for the amount for 1 with both units in it: "How many dollars for 1 bar?" "How many meters in 1 second?" Write the story as a ratio table with the first row from the problem and an empty row for 1. Fill in the 1 row together, then let your child use it to answer.
-- **When they get it right:** "Check it another way, with a table or by multiplying back." "Change one price so the other box becomes the better buy." "What if you had walked twice as fast? What changes in your prediction, and what stays the same?"
-- **Come back to it:** Two days later: "A 2-liter bottle of water costs $1.60 and a 3-liter bottle costs $2.25. Which is cheaper per liter?" (3 liters: $0.75 per liter, against $0.80.) Next week: "You walk at 3 miles per hour. How long to walk 4 1/2 miles?" (1 1/2 hours.)
+- **When they get it right:** "Check it another way, with a table or by multiplying back." "Change one price so the other box becomes the better buy." "What if you had gone twice as fast? What changes in your prediction, and what stays the same?"
+- **Come back to it:** Two days later: "A 2-liter bottle of water costs $1.60 and a 3-liter bottle costs $2.25. Which is cheaper per liter?" (3 liters: $0.75 per liter, against $0.80.) Next week: "Suppose you go 3 miles per hour. How long do 4 1/2 miles take?" (1 1/2 hours.)
 
 ## Day 1: Teach
 
@@ -48,21 +48,21 @@ About 4 minutes if you print the cards, 10 if you write them.
 
 **Your child:** Something like "$3.60 for 12 ounces is $0.30 an ounce; $4.50 for 18 ounces is $0.25. The big box wins this time." Ask "So is bigger always better?"
 
-### Step 3. Time it: walk the 10-meter course (9 min)
+### Step 3. Time it: the 10-meter course (9 min)
 
-**Do:** Your child walks the course at a steady, normal pace while you time them. Write the time down, for example 8 seconds.
+**Do:** Your child walks or rolls along the course at a steady, normal pace while you time them. Or you walk it, and they hold the stopwatch. Write the time down, for example 8 seconds.
 
 **Say:** "Constant speed means the same distance every second. What's your speed in meters per second?"
 
-**Your child:** "10 ÷ 8 = 1 1/4 meters per second." Real times won't be neat: 10 meters in 9 seconds is 10/9, about 1.1 meters per second, and that's fine. A common slip is 8 ÷ 10 = 0.8 "meters per second". Ask "Which is the 1, meters or seconds? In 1 second, did you walk less than 1 meter?" That 0.8 is seconds per meter, the flip.
+**Your child:** "10 ÷ 8 = 1 1/4 meters per second." Real times won't be neat: 10 meters in 9 seconds is 10/9, about 1.1 meters per second, and that's fine. A common slip is 8 ÷ 10 = 0.8 "meters per second". Ask "Which is the 1, meters or seconds? In 1 second, did you go less than 1 meter?" That 0.8 is seconds per meter, the flip.
 
-### Step 4. Predict: forecast the long walk (9 min)
+### Step 4. Predict: forecast the long trip (9 min)
 
-**Do:** Make the walk three laps of the course, 30 meters.
+**Do:** Make it three laps of the course, 30 meters.
 
 **Say:** "How long will 30 meters take at your speed? Write your prediction. Then we test it."
 
-**Your child:** "30 is 3 times 10, so 3 times 8 seconds, 24 seconds." Or 30 ÷ 1 1/4 = 24. Then they walk it while you time. Ask "Why were you a little off?" (Turning around, speeding up: real walking isn't perfectly constant.)
+**Your child:** "30 is 3 times 10, so 3 times 8 seconds, 24 seconds." Or 30 ÷ 1 1/4 = 24. Then test it the same way as before. Ask "Why were you a little off?" (Turning around, speeding up: real speed isn't perfectly constant.)
 
 **Say:** "A car on the highway goes 120 miles in 2 hours at a constant speed. How far in 5 hours? How long for 210 miles?"
 

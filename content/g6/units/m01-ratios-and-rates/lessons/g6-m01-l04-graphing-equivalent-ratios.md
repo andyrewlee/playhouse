@@ -154,9 +154,9 @@ Circle ten target points on a shared grid: (2, 6), (4, 12), (2, 3), (4, 6), (6, 
 
 ### Staircase Graph (12 min)
 
-**You need:** a staircase, a tape measure, grid paper, a ruler, a pencil
+**You need:** a staircase or ten matching blocks, a tape measure, grid paper, a ruler, a pencil
 
-Your child measures the height of the top of the first step from the floor, then the second, third and fourth, making a table of steps climbed and height in inches. They plot the points (most stairs rise about 7 inches a step), rule the line from (0, 0), and use it to predict the height of the top step. Then they count the steps and measure to check. A step that's a little taller sits just off the line, which is how real measurements go.
+Your child measures the height of the top of the first step from the floor, then the second, third and fourth, making a table of steps climbed and height in inches. They plot the points (most stairs rise about 7 inches a step), rule the line from (0, 0), and use it to predict the height of the top step. Then they count the steps and measure to check. With blocks, measure the stack at 1, 2, 3 and 4 blocks, and predict the height of ten before you build it. A step that's a little taller sits just off the line, which is how real measurements go.
 
 ## Connect to life
 

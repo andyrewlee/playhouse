@@ -47,7 +47,7 @@ About 10 minutes.
 
 ### Step 2. Feel: spend some energy (4 min)
 
-**Do:** Everybody does 30 fast jumping jacks.
+**Do:** Everybody does 30 fast jumping jacks, or 60 fast arm circles in a chair.
 
 **Say:** "What is your body doing now that it wasn't doing before? What did you use to do it?"
 
@@ -123,7 +123,7 @@ The whale spends its share too. It swims, it sings, it grows, it keeps its huge 
 
 ### Step 4. Write: the life of a jump (12 min)
 
-**Do:** Your child writes a paragraph that follows the energy in one of their own jumping jacks all the way back to the sun, and then says where it went afterward.
+**Do:** Your child writes a paragraph that follows the energy in one of their own jumping jacks or arm circles all the way back to the sun, and then says where it went afterward.
 
 **Say:** "Use *energy* at every step. Don't skip the plant."
 
@@ -136,13 +136,13 @@ Put the chains, the beans and the passage out of reach. If your child wants to d
 1. Name four things an animal uses the energy in its food for.
 2. Put these in order, starting with where the energy comes from: hawk, sun, mouse, seeds.
 3. In a food chain, which way do the arrows point, and what do they show?
-4. Draw a model that shows how energy from the sun ends up moving your legs. Include a plant and an animal.
+4. Draw a model that shows how energy from the sun ends up moving your body. Include a plant and an animal.
 5. An onion grew for a week in a dark cupboard. Where did it get the energy?
 6. Why can a grassy field feed many more rabbits than foxes?
 7. Raj says, "I ate a burger, so my energy came from a cow, not from the sun." How is he right, and what has he left out?
 8. A big volcano fills the sky with ash, and for months the sunlight is dim. Lions don't eat plants. Would the lions be all right? Explain.
 
-**Answer key:** 1. Growing, repairing its body, moving and staying warm. 2. Sun, seeds, mouse, hawk. 3. From the eaten to the eater; they show which way energy moves. 4. Sun to plant to animal to person, with labeled arrows and the legs moving. 5. From food stored in its white part, which it had made earlier in sunlight. 6. At each step most of the energy leaves as heat, so there's less left for the foxes than there was for the rabbits. 7. The energy did come to him from the cow, but the cow got it from plants, and the plants got it from the sun. 8. No. Plants would make less food, so plant-eaters would have less to eat, and then the lions would too.
+**Answer key:** 1. Growing, repairing its body, moving and staying warm. 2. Sun, seeds, mouse, hawk. 3. From the eaten to the eater; they show which way energy moves. 4. Sun to plant to animal to person, with labeled arrows and the body moving. 5. From food stored in its white part, which it had made earlier in sunlight. 6. At each step most of the energy leaves as heat, so there's less left for the foxes than there was for the rabbits. 7. The energy did come to him from the cow, but the cow got it from plants, and the plants got it from the sun. 8. No. Plants would make less food, so plant-eaters would have less to eat, and then the lions would too.
 
 ## If your child needs more support
 

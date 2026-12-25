@@ -37,9 +37,9 @@ About 8 minutes if you print the cards, 10 if you write them.
 
 **Your child:** "No! A 55-inch kid can ride too. Anyone taller." Then ask "What about a kid who is exactly 48 inches?" Many say yes. Don't settle it yet: "Let's measure and find out."
 
-### Step 2. Measure: stand at the 48-inch line (9 min)
+### Step 2. Measure: who reaches the 48-inch line? (9 min)
 
-**Do:** Your child stands against the doorframe while you mark their height with a pencil and measure it. Measure yourself, a sibling or a stuffed animal on a chair too. Write each height down.
+**Do:** Find three or four riders and measure each one against the doorframe: a stuffed animal, a broom, a lamp, and any person who likes to be measured. Write each height down.
 
 **Say:** "Let h be a rider's height in inches. Write the rule with a symbol."
 
@@ -61,7 +61,7 @@ About 8 minutes if you print the cards, 10 if you write them.
 
 ### Step 4. Walk: below freezing on the floor line (8 min)
 
-**Do:** Show the freezing card. Your child stands on −2 on the floor line with the bottle cap at their feet.
+**Do:** Show the freezing card. Your child stands on −2 on the floor line, or puts a toy there, with the bottle cap beside it.
 
 **Say:** "Let t be the temperature in degrees. Write the inequality. Which way is colder? Walk that way."
 

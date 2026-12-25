@@ -13,7 +13,7 @@ In the first lesson your child found solutions by testing a set of values. That 
 About 9 minutes if you print the cards, 10 if you write them.
 
 - **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m09-l03-cards-to-cut.pdf), or write them by hand.
-- A kitchen scale that shows grams, a mug, water and a bowl. Before the lesson, fill the mug about two thirds full and set the bowl next to it. No kitchen scale? Use a bathroom scale: weigh yourself, then weigh yourself holding a full laundry basket.
+- A kitchen scale that shows grams, a mug, water and a bowl. Before the lesson, fill the mug about two thirds full and set the bowl next to it. No kitchen scale? Use a bathroom scale: weigh a grown-up who doesn't mind, then the same grown-up holding a full laundry basket.
 - Paper strips: two marked in eighths and one in quarters (fold a strip in half three times for eighths).
 - Three cards: "A suitcase with clothes weighs 6.1 kilograms. The empty suitcase weighs 2.75 kilograms."; "The recipe needs 1 1/4 cups of flour. Ingrid has put in 3/8 cup."; "Rashid had some money. He earned $12.50 mowing lawns and now has $40."
 - Paper and a pencil.

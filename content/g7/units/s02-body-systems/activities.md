@@ -47,7 +47,7 @@ For a minute, run it at a walk and count units of work: that's rest. Then go as 
 Your child chooses one 10-second action they love: a penalty kick, a dive, a trumpet note, landing a jump. They explain everything the body does to make it happen.
 
 - **Day 1: Investigate.** Do the action over and over. Measure two things you can put a number on, such as pulse before and after, or the time from "Go!" to moving. Write a list of every system involved.
-- **Day 2: Draw it.** Trace your child's outline on the paper. Draw in the organs they need, in about the right places. Add three paths in three colors: signals, oxygen and sugar, and pull.
+- **Day 2: Draw it.** Trace your child's outline on the paper, or draw a person. Draw in the organs they need, in about the right places. Add three paths in three colors: signals, oxygen and sugar, and pull.
 - **Day 3: Present.** Do the action, then explain it in slow motion with the drawing. Someone in the audience names a part and says it's stopped working. Your child says what would happen next, and next.
 
 | | Getting there | Good work |

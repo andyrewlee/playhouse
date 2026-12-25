@@ -145,4 +145,4 @@ Lean the ramp on a book at the 0 end of the tape. Each round, one player calls a
 
 ## Connect to life
 
-Measure how tall your child is today, and say it in meters to the hundredth. In the car, the fuel gauge and the speedometer are number lines too: ask what each little tick is worth.
+Measure something tall, such as a door, a houseplant or your child, and say it in meters to the hundredth. In the car, the fuel gauge and the speedometer are number lines too: ask what each little tick is worth.

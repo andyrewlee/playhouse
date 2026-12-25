@@ -21,7 +21,7 @@ About 7 minutes if you print the cards, 10 if you write them.
 ## Questions to ask
 
 - **Warm-up:** Hold up the tape measure. "How many inches in 1 foot? In 2 feet? In half a foot?" (12, 24, 6.) "What kind of table could we make from that?"
-- **Ask, don't tell:** "Is an inch bigger or smaller than a foot? So will your height be more inches or more feet?" "How could a ratio table help you change 90 inches to feet?" "Why does the number get bigger when you change to a smaller unit?" "What will happen to the number when you change your height to yards? Before you work it out, more or fewer?"
+- **Ask, don't tell:** "Is an inch bigger or smaller than a foot? So will the same height be more inches or more feet?" "How could a ratio table help you change 90 inches to feet?" "Why does the number get bigger when you change to a smaller unit?" "What will happen to the number when you change that height to yards? Before you work it out, more or fewer?"
 - **If your child is stuck:** Start a ratio table with the card row (1 foot, 12 inches) and add rows one at a time: 2 and 24, 5 and 60, 7 and 84. Ask "Which row has the number we want? Which rows could we add to get there?" Then lay the tape measure next to the table and point to 12, 24 and 36 inches.
 - **When they get it right:** "Convince me with a second method." "Does your answer make sense? Should there be more of the new unit or fewer?" "Could you write the conversion as a unit rate, such as inches per foot or feet per inch?" "Show me on the tape measure that 10 inches is about 25 centimeters."
 - **Come back to it:** Two days later, ask "How many ounces in 2.5 pounds?" (40.) Next week, while cooking, ask "This soup needs 6 cups of broth. Is a 1 quart carton enough?" (No. 1 quart is 4 cups, so you need 2 more.)
@@ -36,11 +36,11 @@ About 7 minutes if you print the cards, 10 if you write them.
 
 **Your child:** "It says 500 mL and also 16.9 fl oz." "Why are there two numbers?" "Which one is more?" Write down every wonder. A child who says "500 is way more than 16.9, so it's more" has spotted the big idea without knowing it; say "Same water, two numbers. Hold that thought."
 
-### Step 2. Measure: how tall are you in inches? (7 min)
+### Step 2. Measure: how tall in inches? (7 min)
 
-**Do:** Your child stands against a door frame. Put a sticky note at the top of their head, then they measure up to it with the inch side of the tape.
+**Do:** Stand a broom against a door frame, or your child if they like the idea. Put a sticky note at the top, then your child measures up to it with the inch side of the tape.
 
-**Say:** "How tall are you in inches? Now say it in feet and inches."
+**Say:** "How tall is that in inches? Now say it in feet and inches."
 
 **Your child:** For example, "57 inches." Then, counting up the tape by 12s: "12, 24, 36, 48... 4 feet and 9 inches more." Write both on paper.
 
@@ -48,7 +48,7 @@ About 7 minutes if you print the cards, 10 if you write them.
 
 **Do:** Draw a two-column ratio table, "feet" and "inches". Fill in 1 and 12. Your child adds rows for 2, 4, 5 and 0.5 feet.
 
-**Say:** "Your height is 57 inches. How many feet is that, as one decimal number?"
+**Say:** "Our sticky note is at 57 inches. How many feet is that, as one decimal number?"
 
 **Your child:** Many write "4.9 feet", reading 4 feet 9 inches like a decimal. Ask "How many inches make 1 foot? Is 9 inches nine tenths of a foot?" Using the table: 48 inches is 4 feet, and 9 inches is 9/12 = 3/4 foot, so 57 inches is 4.75 feet. Or 57 ÷ 12 = 4.75. With a height such as 58 inches the decimal never ends (4.8333...). That's no mistake: write 4.83, or "4 and 10/12 feet".
 
@@ -56,17 +56,17 @@ About 7 minutes if you print the cards, 10 if you write them.
 
 ### Step 4. Predict: more or fewer of the new unit? (7 min)
 
-**Do:** Write three jobs: your height in yards, 15 feet in yards, 2.5 kilograms in grams.
+**Do:** Write three jobs: the sticky note's height in yards, 15 feet in yards, 2.5 kilograms in grams.
 
 **Say:** "Don't work them out yet. For each one, will the number get bigger or smaller? How do you know?"
 
-**Your child:** "A yard is bigger than a foot, so fewer yards: 15 ÷ 3 = 5 yards. A gram is tiny, so lots more grams: 2,500. My height in yards is less than 2, about 1.6." If they multiply by 3 for feet to yards, hold up the tape: "Is a yard 3 times longer than a foot, or 3 times shorter? So, more yards or fewer?"
+**Your child:** "A yard is bigger than a foot, so fewer yards: 15 ÷ 3 = 5 yards. A gram is tiny, so lots more grams: 2,500. The sticky note is less than 2 yards up, about 1.6." If they multiply by 3 for feet to yards, hold up the tape: "Is a yard 3 times longer than a foot, or 3 times shorter? So, more yards or fewer?"
 
 ### Step 5. Flip: the centimeter side of the tape (8 min)
 
 **Do:** Turn the tape measure over to the centimeter side. Look at the conversion card row 1 in = 2.54 cm.
 
-**Say:** "Predict your height in centimeters before you measure. Will the number be bigger or smaller than 57?"
+**Say:** "Predict the sticky note's height in centimeters before you measure. Will the number be bigger or smaller than 57?"
 
 **Your child:** "Bigger, because a centimeter is smaller than an inch." They multiply: 57 × 2.54 = about 145 centimeters (the calculator is fine here). Then they measure to the sticky note on the centimeter side. A small difference is normal; ask "Why might the tape and the math disagree by a centimeter?"
 

@@ -105,7 +105,7 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 
 1. Draw a long chalk line with a mark for each number 0 to 10, one big step apart. Your child helps write the numbers. Draw a smiley face on 5 and on 8.
 2. Each player tosses a stone onto the line and stands on the number where it lands. That's your start.
-3. On your turn, roll (or spin) and hop forward that many, counting the numbers you land on, not the one you start on: '4... 5, 6.' Say the addition: '4 plus 2 is 6.'
+3. On your turn, roll (or spin) and hop, step or roll forward that many, counting the numbers you land on, not the one you start on: '4... 5, 6.' Say the addition: '4 plus 2 is 6.'
 4. Landing on a smiley face earns a point. If your hop would go past 10, you go back to 0 and keep playing.
 5. Play until someone has 3 points. Before each hop, ask: 'Where do you think you will land?'
 
@@ -215,7 +215,7 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 **How to play**
 
 1. Two players. The first player flips two cards, for example 2 and 3.
-2. The other player does that many jumps and keeps counting across the two numbers: 'one, two... three, four, five.'
+2. The other player does that many jumps (or claps) and keeps counting across the two numbers: 'one, two... three, four, five.'
 3. Before jumping, the jumper says the total. If the jumps prove them right, they keep the cards.
 4. Switch moves to keep it fresh: claps, stomps, spins, frog hops. The flipper picks the move.
 5. Take turns. When the cards run out, the player holding more cards wins.

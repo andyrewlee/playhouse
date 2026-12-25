@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Write the numbers 1 to 10 on sticky notes and press one on the upright front of each of the bottom 10 stairs, not where feet go (no stairs: tape 10 sheets of paper in a line on the floor). Print the 1 to 10 number path game and the 1-3 spinner, and make the spinner with a pencil and paper clip. Pick a small stuffed bunny and two pawns (buttons or tiny toys). Keep the 1 to 20 path for day 2.
+Write the numbers 1 to 10 on sticky notes and press one on the upright front of each of the bottom 10 stairs, not where feet go (no stairs, or climbing is hard: tape 10 sheets of paper in a line on the floor). Print the 1 to 10 number path game and the 1-3 spinner, and make the spinner with a pencil and paper clip. Pick a small stuffed bunny and two pawns (buttons or tiny toys). Keep the 1 to 20 path for day 2.
 
 ## Questions to ask
 
@@ -41,9 +41,9 @@ Write the numbers 1 to 10 on sticky notes and press one on the upright front of 
 
 ### Step 2. Climb: say the stair numbers (3 min)
 
-**Do:** Your child hops Bunny up one stair at a time and says the number on each sticky note. Then they climb themselves, one hand on the rail: start on 2, climb 4; start on 5, climb 3.
+**Do:** Your child hops Bunny up one stair at a time and says the number on each sticky note. Then they climb themselves, one hand on the rail, or send Bunny again: start on 2, climb 4; start on 5, climb 3.
 
-> **Say:** “Bunny is already on 4, so don't say 4 again. Say the number of each new stair. Where did Bunny land? Who's higher, Bunny on 7 or you on 2?”
+> **Say:** “Bunny is already on 4, so don't say 4 again. Say the number of each new stair. Where did Bunny land? Which is higher, stair 7 or stair 2?”
 
 **Your child says or does:** "5, 6, 7! Seven!" A very common slip is counting "1, 2, 3" while they hop. Say "Read the stair you land on instead." If they say "4, 5, 6," they counted the stair they were already on: "Bunny was already on 4. Your first hop goes to the next stair."
 

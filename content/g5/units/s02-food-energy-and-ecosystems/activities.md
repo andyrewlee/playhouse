@@ -16,7 +16,7 @@ Put 30 pebbles in a bowl at one end: that's the sun. Your child is a plant for o
 
 Then make it a contest. Each player plans a chain of any length they like, and says beforehand how many pebbles will get to the last animal. The closest guess wins. Which chain feeds the last animal best?
 
-**Make it easier:** Walk, and play only as far as the grasshopper.
+**Make it easier:** Walk, or put the bowls at two ends of a table and let one hand do the running. Play only as far as the grasshopper.
 
 **Make it harder:** Drop 3 for every 4. How many pebbles does the plant need so that a hawk gets 2? (For plant, grasshopper, bird, hawk: 2 × 4 × 4 × 4 = 128.)
 

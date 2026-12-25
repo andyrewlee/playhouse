@@ -141,7 +141,7 @@ Shuffle both piles and turn up two target cards. Players take turns. On your tur
 
 **You need:** a tape measure, a sticky note, paper and a pencil for each player
 
-Measure a hallway or the path from the front door to the kitchen to the nearest tenth of a meter, such as 3.6 meters. Each player measures their own tiny heel-to-toe step and their own giant step, rounded to the nearest tenth (about 0.2 and 0.6 meters for many children). Each player divides to predict how many tiny steps and how many giant steps the hallway takes, then walks it while the other counts. The closest prediction wins each walk. Ask "Why did the tiny steps take so many more?"
+Measure a hallway or the path from the front door to the kitchen to the nearest tenth of a meter, such as 3.6 meters. Each player measures their own tiny heel-to-toe step and their own giant step, rounded to the nearest tenth (about 0.2 and 0.6 meters for many children). Each player divides to predict how many tiny steps and how many giant steps the hallway takes, then walks it while the other counts. (Or cut a short and a long piece of string in place of the two steps, and lay each one end to end down the hallway.) The closest prediction wins each time. Ask "Why did the tiny steps take so many more?"
 
 ## Connect to life
 

@@ -25,7 +25,7 @@ About 8 minutes if you print the cards, 10 if you write them.
 - **Ask, don't tell:** "How many whole feet fit? What is left over? What fraction of a foot is that leftover?" "Why can't 6 inches go after a decimal point like 6 tenths?"
 - **If your child is stuck:** Lay the ruler down once more. "Count with me: 12, 24, 36. Can another whole ruler fit? How many inches poke out past the last ruler?"
 - **When they get it right:** "Write your answer a second way. Which way would a carpenter like? Which way would a baker like?" Then try a new unit: "The game lasted 100 minutes. Hours and minutes? As a mixed number?"
-- **Come back to it:** In two days, while cooking, ask "This soup recipe makes 6 cups. How many quarts is that?" (1 1/2 qt.) Next week: "What if you grew 3 more inches? Write your new height both ways."
+- **Come back to it:** In two days, while cooking, ask "This soup recipe makes 6 cups. How many quarts is that?" (1 1/2 qt.) Next week: "What if the thing we measured in rulers were 3 inches longer? Write it both ways."
 
 ## Day 1: Teach
 
@@ -37,13 +37,13 @@ About 8 minutes if you print the cards, 10 if you write them.
 
 **Your child:** Often "Yes," because 2.5 looks like 2 and 5. Hand over the ruler: "Lay it across the door and count the feet. How many inches are left?" They find 2 rulers and 6 inches. "So 2.5 feet is 2 feet and half a foot. Half a foot is how many inches?"
 
-### Step 2. Measure: your height in rulers (8 min)
+### Step 2. Measure: a long thing in rulers (8 min)
 
-**Do:** Your child lies on the floor. Put a strip of tape at their heels and one at the top of their head. They stand up and lay the 12 inch ruler down again and again from one tape to the other, putting a small tape mark at the end of each foot, then measure the leftover piece.
+**Do:** Choose something 4 or 5 feet long to lay on the floor: a broom, or your child if they like the idea. Put a strip of tape at each end, then take it away. Your child lays the 12 inch ruler down again and again from one tape to the other, putting a small tape mark at the end of each foot, then measures the leftover piece.
 
 **Say:** "How many whole feet? How many inches are left over? The leftover is how many twelfths of a foot?"
 
-**Your child:** For a child 56 inches tall: "4 feet, and 8 inches left. 8 out of 12 is 8/12, which is 2/3. So 4 feet 8 inches, or 4 2/3 feet." Some children write 4.8 feet. Point to the last piece: "Is that 8 tenths of a ruler or 8 twelfths?"
+**Your child:** For 56 inches: "4 feet, and 8 inches left. 8 out of 12 is 8/12, which is 2/3. So 4 feet 8 inches, or 4 2/3 feet." Some children write 4.8 feet. Point to the last piece: "Is that 8 tenths of a ruler or 8 twelfths?"
 
 **Tip:** Write it as a division too: 56 ÷ 12 = 4 R 8, and 56/12 = 4 8/12 = 4 2/3. A remainder over the divisor is the fraction part.
 
@@ -132,7 +132,7 @@ Write the program on a card: "1. Set RATE to the number of small units in 1 big 
 3. "A puppy weighs 1 1/4 lb. How many ounces?" **Answer:** 20 oz
 4. "14 pt = ? qt" **Answer:** 7 qt
 
-**Mastery:** 3 of 4 correct, with the leftover in item 2 written as a fraction or as inches. If not yet, measure two more family members with the ruler and tape and try again in two days.
+**Mastery:** 3 of 4 correct, with the leftover in item 2 written as a fraction or as inches. If not yet, measure two more long things with the ruler and tape and try again in two days.
 
 ## Hands-on activities
 

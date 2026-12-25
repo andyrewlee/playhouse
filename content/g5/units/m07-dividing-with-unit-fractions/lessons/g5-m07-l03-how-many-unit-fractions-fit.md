@@ -32,7 +32,7 @@ About 10 minutes.
 
 ### Step 1. Guess: hops from 0 to 3 (3 min)
 
-**Do:** Stand your child at 0 on the tape line. One whole is one big step.
+**Do:** Start at 0 on the tape line: your child, or a toy that they move by hand. One whole is one big step.
 
 **Say:** "If each hop is half a big step, how many hops to get from 0 to 3? Guess. What if each hop is a quarter of a big step?"
 
@@ -40,7 +40,7 @@ About 10 minutes.
 
 ### Step 2. Hop: halves on the tape line (6 min)
 
-**Do:** Your child puts a sticky note at every half (every 30 centimeters), then hops from 0 to 3, landing on each note and counting out loud.
+**Do:** Your child puts a sticky note at every half (every 30 centimeters), then hops (or hops the toy) from 0 to 3, landing on each note and counting out loud.
 
 **Say:** "How many half hops fit in 3? Say it as a division question, then as an equation."
 
@@ -48,7 +48,7 @@ About 10 minutes.
 
 ### Step 3. Hop smaller: quarter steps (6 min)
 
-**Do:** Add a sticky note between each pair, so there is one every 15 centimeters. Before hopping, ask for a new prediction. Then your child goes from 0 to 3 in tiny hops, toes on each note, and you keep a tally, one row of marks for each whole.
+**Do:** Add a sticky note between each pair, so there is one every 15 centimeters. Before hopping, ask for a new prediction. Then your child goes from 0 to 3 in tiny hops, touching each note, and you keep a tally, one row of marks for each whole.
 
 **Say:** "More hops than halves, or fewer? Why? How many in each whole? In all 3?"
 
