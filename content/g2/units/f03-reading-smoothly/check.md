@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-- Do the check after the last lesson, on a day when your child is rested. It takes about 20 minutes, one-on-one. You can split it over two days.
+- Do the check after the last lesson, on a day when your child is rested. It takes about 20 minutes, one-on-one. If reading is slow, allow 35 and split it over two days: items 1 to 5, then 6 to 10.
 - Call it a game, not a test: "Let's show off our smooth reading." Sit side by side.
 - You need: paper, a pencil and one book from home your child hasn't read (for item 7). Write each item's sentences before you start, in big, clear print, one item per card or strip.
 - Show the written sentences and read the instructions in your normal voice. You can repeat an instruction once. Don't read the sentences aloud first, except in items 2 and 9, where you read them wrong on purpose.

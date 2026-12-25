@@ -83,7 +83,7 @@ Dad was waiting by the gate with two cups of warm apple cider.
 
 ### Step 4. Read: tell the maze story (6 min)
 
-**Do:** Your child reads the whole story aloud, sliding the card under each line and using the scoops where they are drawn. Keep a quiet pencil tally of slips your child does not fix.
+**Do:** Your child reads the whole story aloud, sliding the card under each line and using the scoops where they are drawn. Keep a quiet pencil tally of slips your child does not fix, and circle the ones between "Then Theo spotted" and "Rosa did not know."
 
 **Say:** "Read it like you're telling me what happened at the farm. If a word doesn't look right, go back and fix it."
 
@@ -91,7 +91,7 @@ Dad was waiting by the gate with two cups of warm apple cider.
 
 ### Step 5. Replay: the lost-in-the-maze part (4 min)
 
-**Do:** Show your child the tally. Your child reads from "Then Theo spotted" to "Rosa did not know." again, this time without the card.
+**Do:** Show your child only the circled marks. Your child reads from "Then Theo spotted" to "Rosa did not know." again, this time without the card.
 
 **Say:** "This is the scary part. Let's see if the tally shrinks and the phrases get smoother. Fewer breaths, same words."
 

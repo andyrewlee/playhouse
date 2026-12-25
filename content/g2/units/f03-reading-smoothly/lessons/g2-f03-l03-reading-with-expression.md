@@ -128,6 +128,7 @@ In the app game, your child reads each line aloud before tapping, using the clue
 
 ## If your child needs more support
 
+- If reading is still slow, you read the story aloud in Step 2 while your child hunts for clues, and in Step 4 they read only what Jay says.
 - Work on one clue at a time: end marks one day, said-words the next, then put them together.
 - If putting on a voice feels hard or silly to your child, let them point to the clue and tell you the feeling, and you do the voice. Knowing how a line should sound comes first, and their own voice can stay small.
 - Make a face card for each said-word (a big smile for cheered, a frown for groaned) and lay it beside the line before reading.

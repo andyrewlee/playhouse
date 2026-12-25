@@ -108,7 +108,7 @@ Your child reads The Sailboat Race again first. Then do the page. Your child rea
 9. Story question: Why did Ava take a bow? If you aren't sure, go back and reread.
 10. Story question: Read the story's last paragraph again. What does Grandpa want to do next year?
 
-**Answer key:** 1. red, clue: yesterday 2. reed, clue: please, it's happening now 3. wind like win, clue: trees sway 4. wind like find, clue: yarn into a ball 5. close with an s sound, meaning near, clue: so you can see 6. close with a z sound, meaning shut, clue: gate 7. tear like hair, meaning a rip, clue: won't fly 8. moved smoothly and easily, clue: skater, across the pond 9. She was proud because her boat came in third. 10. Build a faster boat.
+**Answer key:** 1. red, clue: yesterday 2. reed, clue: please, it's happening now 3. wind like win, clue: trees sway 4. wind like find, clue: yarn into a ball 5. close with an s sound, meaning near, clue: so you can see 6. close with a z sound, meaning shut, clue: gate 7. tear like hair, meaning a rip, clue: won't fly 8. moved smoothly and easily, clue: skater, across the pond 9. She was proud, because her boat came in third or because they built it and fixed it themselves. 10. Build a faster boat.
 
 The app game works like the flip cards: a two-way word inside a sentence. On the reading-aloud screen, tap Got it if your child reads tear to rhyme with hair and explains that it means a rip.
 

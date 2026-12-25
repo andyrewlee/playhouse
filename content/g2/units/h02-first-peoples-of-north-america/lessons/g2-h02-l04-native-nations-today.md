@@ -56,7 +56,7 @@ About 10 minutes.
 
 ### Step 3. Look twice: who sees what? (7 min)
 
-**Do:** Set some blocks beside the river for a new town. Tell your child: this really happened, on the Elwha River. The dam made electricity for the town's lights and mills. The Klallam people had lived by the river and its salmon for thousands of years. Now the fish were blocked, and places they cared about were under water.
+**Do:** Set some blocks beside the river for a new town. Say that this really happened, on the Elwha River. The dam made electricity for the town's lights and mills. The Klallam people had lived by the river and its salmon for thousands of years. Now the fish were blocked, and places they cared about were under water.
 
 **Say:** "What might someone in the town have said about the dam in 1913? What did it mean for the Klallam?"
 

@@ -27,8 +27,8 @@
   "checks": [
     {
       "id": "g2-f03-l04-c1",
-      "prompt": "Write: 'A crab hid under a rock in the sand.' Read it aloud wrong on purpose: 'A crab hid under a rock in the sound.' 'Did I read it right? How do you know? Fix it.'",
-      "lookFor": "Your child says sound doesn't make sense (a crab hides in sand, not a sound), points out the letters a, n, d, and reads the sentence right.",
+      "prompt": "Write: 'A crab hid under a rock in the sand.' Read it aloud wrong on purpose: 'A crab hid under a rock in the soup.' 'Did I read it right? How do you know? Fix it.'",
+      "lookFor": "Your child says soup doesn't make sense (a crab hides in sand, not in soup), points out the letters a, n, d, and reads the sentence right.",
       "ifNotYet": "Read the sentence again and ask only, 'Does it make sense?' Then point to the word and ask, 'Does it look right? What letters do you see?' Play Silly sentence switch for a few days.",
       "standards": ["RF.2.4.c"],
       "milestone": "Secure: catches and fixes the wrong word and gives a reason from meaning or letters."
