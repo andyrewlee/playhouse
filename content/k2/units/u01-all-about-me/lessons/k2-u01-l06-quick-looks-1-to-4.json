@@ -100,7 +100,7 @@
       },
       {
         "type": "flash",
-        "say": "Four looks like a window. How many dots?",
+        "say": "A slide or a window? How many dots?",
         "dots": 4,
         "layout": "dice",
         "flashMs": 2000,

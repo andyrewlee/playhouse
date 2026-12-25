@@ -83,7 +83,7 @@ In Kindergarten, the Common Core asks children to recognize and make rhyming wor
 
 **Rhyme or Not? Hop and Freeze** (5 to 8 minutes, no pictures, lots of movement)
 
-1. Stand at one end of a hallway with a pillow at the far end. **Say:** "Just ears today. If my two words rhyme, hop like a frog. If they don't, freeze like a statue. Reach the pillow and you win the round!"
+1. Put a pillow at the far end of a hallway and stand by it, facing your child, so they see your mouth. **Say:** "Just ears today. If my two words rhyme, hop like a frog. If they don't, freeze like a statue. Reach the pillow and you win the round!"
 2. Say pairs out loud only, slowly. Start easy, then mix in same-start pairs: hat ... cat (hop), sock ... clock (hop), bed ... ball (freeze), sun ... fun (hop), bee ... bear (freeze), king ... ring (hop), cap ... cup (freeze), dish ... fish (hop).
 3. Use your child's body, since this unit is "All About Me": "Hand ... sand?" (hop) "Feet ... seat?" (hop) "Toes ... leg?" (freeze) "Head ... bed?" (hop).
 4. A hop on a "no" pair? Both of you wobble like jelly while you say the two ends again. Nobody goes back.
@@ -98,7 +98,7 @@ In Kindergarten, the Common Core asks children to recognize and make rhyming wor
 - **Stretch the ends.** Make the end part loud: "c-**AT** ... h-**AT**."
 - **Make the "no" pairs very different.** Use cat ... fish, not cat ... cup. Add same-start pairs only after easy ones go well.
 - **Go back to songs.** Sing a nursery rhyme and stop before the rhyming word so your child fills it in, then say the two rhyming words side by side: "star, are."
-- **Two picture choices, not three:** one rhymes and one is very different.
+- **Two picture choices, not three:** one rhymes and one is very different. If the words are new, you say them, touching each picture; your child only listens and picks.
 
 ## If it's easy (extend)
 

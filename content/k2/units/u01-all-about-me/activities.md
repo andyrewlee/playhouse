@@ -173,7 +173,7 @@ Small cut pieces (cards, counters, beans, buttons) are choking hazards for child
 3. When the guesser finds it, say it together with the stretch or bounce: "T-t-table!" The guesser gets one finger point (hold up a finger to keep score).
 4. Swap spy and guesser each turn. If your child gives the letter name instead of the sound, say "Yes, T! T says /t/."
 5. The first player to hold up 5 fingers wins and picks the first sound for next time.
-**Make it easier:** Give the word with the sound: "I spy something that starts with /m/, like moon. You drink it." (milk)
+**Make it easier:** Give the word with the sound: "I spy something that starts with /m/, like moon. You drink it." (milk) If your child doesn't know the names yet, touch and say two things: "Table, chair. Which starts with /t/?"
 **Make it harder:** Use sounds from the whole unit, mixed, and let your child be the spy most of the time.
 **Why it works:** Hearing the first sound in everyday words links the letter sounds to real things, which is the step after rhyming on the path to hearing every sound in a word [Anthony et al. 2003].
 

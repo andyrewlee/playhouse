@@ -140,7 +140,7 @@ Borrow these from the library if you can, or swap in any book on the same topic.
 > I have two hands. I clap, clap, clap!
 > I put them in my lap, lap, lap.
 > I have two feet. They stomp the ground.
-> I have two ears to hear a sound.
+> Here are my ears. I heard a sound!
 > I have a mouth to smile and say,
 > "My name is [your child's name]! Hip, hip, hooray!"
 

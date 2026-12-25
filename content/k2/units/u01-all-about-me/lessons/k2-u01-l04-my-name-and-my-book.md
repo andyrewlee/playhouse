@@ -117,7 +117,7 @@ Your child's name is the user name; family can see it, like on their book cover.
 |---|---|---|
 | Writes all capital letters | Capitals are often learned first and are easier to form. | Celebrate the try. Show the card: "In books, names start with a big letter, then little ones. Want to try a little one?" No pressure. |
 | Letters out of order, missing or extra | Your child knows the letters but not yet their order. | Build the puzzle first, then write. Point to and say each letter on the card as your child writes. |
-| Writes from right to left, or all over the page | Your child is still learning where writing starts. | Put a green dot on the left of the line: "Writing starts at the green dot." |
+| Writes from right to left, or all over the page | Your child is still learning where writing starts. | Put a green dot on the left of the line: "Writing starts at the green dot." If your family also reads a language that runs right to left, say so: "That one goes that way. English goes this way." |
 | Starts "reading" from the back of the book | Front and back are still new. | "Let's find the front cover. It has the title." Make turning the book the right way your child's job at every read-aloud. |
 
 ## Check for understanding

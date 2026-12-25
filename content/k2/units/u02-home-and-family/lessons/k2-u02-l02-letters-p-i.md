@@ -125,7 +125,7 @@ Your child holds the tissue in front of your mouth while you say each picture's 
 | Says "puh" for /p/ | Many grown-ups say it that way, and it's easier to hear | "Just the pop, no 'uh'." Your child copies into the tissue: a clean pop makes it jump without a voice. |
 | Says "eye" for /i/ | I's name and its short sound are different, and the alphabet song teaches the name | "That's its name! Its sound is the itch: /i/." Scratch every time. |
 | Calls the iguana "lizard" or the insect "bug" | The picture fits either word | Always say the picture's name before asking about sounds: "This lizard is called an iguana. Iguana, /i/." |
-| Says "S" for sun when sorting | Gives the letter name, not the sound | "Yes, S! And what does S say?" Celebrate the name, then ask for the sound. |
+| Says /b/ for /p/ ("big" for pig) | The lips do the same thing for both, and some languages have no /p/ | "No voice, just the pop." Say pig and big into the tissue: it jumps higher for pig. |
 | Mixes up p with b, d or q | They look alike flipped around | Don't drill the look-alikes yet. Point to p's tail: "p's tail hangs down." |
 
 ## Check for understanding
