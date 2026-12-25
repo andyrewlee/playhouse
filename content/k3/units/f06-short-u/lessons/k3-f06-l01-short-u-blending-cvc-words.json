@@ -131,7 +131,7 @@
       },
       {
         "type": "choose",
-        "say": "Listen for the /u/ sound in the middle. Which one has /u/? /u/ Which one has /u/ in the middle?",
+        "say": "Listen for the /u/ sound in the middle. Which one has /u/ in the middle?",
         "options": [{"picture": "sun"}, {"picture": "dog"}, {"picture": "pig"}],
         "answer": 0,
         "phoneme": "u",

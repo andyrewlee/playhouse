@@ -206,7 +206,7 @@
       },
       {
         "type": "choose",
-        "say": "Quick check: say the word like a robot. How many sounds? How many sounds in 'hen'?",
+        "say": "Quick check: say the word like a robot. How many sounds in 'hen'?",
         "options": [{"numeral": 1}, {"numeral": 2}, {"numeral": 3}],
         "answer": 2,
         "hints": [

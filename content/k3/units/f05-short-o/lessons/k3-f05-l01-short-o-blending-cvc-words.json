@@ -125,7 +125,7 @@
       },
       {
         "type": "choose",
-        "say": "Listen for the /o/ sound in the middle. Which one has /o/? /o/ Which one has /o/ in the middle?",
+        "say": "Listen for the /o/ sound in the middle. Which one has /o/ in the middle?",
         "options": [{"picture": "dog"}, {"picture": "pig"}, {"picture": "cat"}],
         "answer": 0,
         "phoneme": "o",

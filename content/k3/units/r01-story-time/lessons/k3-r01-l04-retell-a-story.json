@@ -157,7 +157,7 @@
       },
       {
         "type": "choose",
-        "say": "Which part is important to tell when you retell the story? Which is more important to tell?",
+        "say": "Which part is more important to tell when you retell the story?",
         "options": [
           {"picture": "teddy", "text": "Poppy lost her teddy, Buttons"},
           {"picture": "shovel", "text": "The shovel was red"}

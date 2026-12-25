@@ -142,7 +142,7 @@
       },
       {
         "type": "choose",
-        "say": "Listen for the last sound. Tap the picture that ends with it. Which one ends with /t/? Which ends with /t/?",
+        "say": "Listen for the last sound. Tap the picture that ends with it. Which one ends with /t/?",
         "options": [{"picture": "hat"}, {"picture": "bus"}, {"picture": "pig"}],
         "answer": 0,
         "phoneme": "t",
@@ -153,7 +153,7 @@
       },
       {
         "type": "choose",
-        "say": "Which one ends with /g/? Which ends with /g/?",
+        "say": "Which one ends with /g/?",
         "options": [{"picture": "cup"}, {"picture": "bug"}, {"picture": "sun"}],
         "answer": 1,
         "phoneme": "g",
@@ -164,7 +164,7 @@
       },
       {
         "type": "choose",
-        "say": "Which one ends with /n/? Which ends with /n/?",
+        "say": "Which one ends with /n/?",
         "options": [{"picture": "hen"}, {"picture": "dog"}, {"picture": "cat"}],
         "answer": 0,
         "phoneme": "n",
@@ -175,7 +175,7 @@
       },
       {
         "type": "choose",
-        "say": "Which one ends with /p/? Which ends with /p/?",
+        "say": "Which one ends with /p/?",
         "options": [{"picture": "bed"}, {"picture": "fox"}, {"picture": "cup"}],
         "answer": 2,
         "phoneme": "p",
@@ -186,7 +186,7 @@
       },
       {
         "type": "choose",
-        "say": "Listen for the middle sound. Tap the picture with it. Which one has /e/ in the middle? Which has /e/ in the middle?",
+        "say": "Listen for the middle sound. Tap the picture with it. Which one has /e/ in the middle?",
         "options": [{"picture": "bed"}, {"picture": "pig"}, {"picture": "sun"}],
         "answer": 0,
         "phoneme": "e",
@@ -197,7 +197,7 @@
       },
       {
         "type": "choose",
-        "say": "Which one has /u/ in the middle? Which has /u/ in the middle?",
+        "say": "Which one has /u/ in the middle?",
         "options": [{"picture": "cat"}, {"picture": "tub"}, {"picture": "hen"}],
         "answer": 1,
         "phoneme": "u",
@@ -208,7 +208,7 @@
       },
       {
         "type": "choose",
-        "say": "Which one has /o/ in the middle? Which has /o/ in the middle?",
+        "say": "Which one has /o/ in the middle?",
         "options": [{"picture": "fox"}, {"picture": "pin"}, {"picture": "bug"}],
         "answer": 0,
         "phoneme": "o",

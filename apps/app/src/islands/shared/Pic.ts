@@ -135,7 +135,7 @@ export function visualLabel(v: Visual): string {
 	}
 	if (v.letter) return v.letter
 	if (v.numeral !== undefined) return String(v.numeral)
-	if (v.dots !== undefined) return `${v.dots} dots`
+	if (v.dots !== undefined) return v.dots === 1 ? "1 dot" : `${v.dots} dots`
 	if (v.shape) return v.shape.replace(/-/g, " ")
 	if (v.model) return modelLabel(v.model)
 	if (v.token) return v.token.replace(/[-_]+/g, " ")

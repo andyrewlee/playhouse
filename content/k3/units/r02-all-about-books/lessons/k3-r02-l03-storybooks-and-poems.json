@@ -154,7 +154,7 @@
       },
       {
         "type": "choose",
-        "say": "Poems have rhyming words. Listen and tap the picture that rhymes. Pitter, patter, plop! Which picture rhymes with plop? What rhymes with plop?",
+        "say": "Poems have rhyming words. Listen and tap the picture that rhymes. Pitter, patter, plop! Which picture rhymes with plop?",
         "options": [{"picture": "mop"}, {"picture": "sun"}, {"picture": "cat"}],
         "answer": 0,
         "hints": [
@@ -164,7 +164,7 @@
       },
       {
         "type": "choose",
-        "say": "Out she hops into the rain, with a paper boat. Which picture rhymes with boat? What rhymes with boat?",
+        "say": "Out she hops into the rain, with a paper boat. Which picture rhymes with boat?",
         "options": [{"picture": "fish"}, {"picture": "goat"}, {"picture": "bed"}],
         "answer": 1,
         "hints": [
@@ -174,7 +174,7 @@
       },
       {
         "type": "choose",
-        "say": "Poppy jumps in every one, water in her hair! Which picture rhymes with hair? What rhymes with hair?",
+        "say": "Poppy jumps in every one, water in her hair! Which picture rhymes with hair?",
         "options": [{"picture": "chair"}, {"picture": "dog"}, {"picture": "cup"}],
         "answer": 0,
         "hints": [
@@ -184,7 +184,7 @@
       },
       {
         "type": "choose",
-        "say": "A rainbow smiles, red and green and blue! Which picture rhymes with blue? What rhymes with blue?",
+        "say": "A rainbow smiles, red and green and blue! Which picture rhymes with blue?",
         "options": [{"picture": "hat"}, {"picture": "shoe"}, {"picture": "pig"}],
         "answer": 1,
         "hints": [
@@ -194,7 +194,7 @@
       },
       {
         "type": "choose",
-        "say": "Rain is falling on the town. Which picture rhymes with rain? What rhymes with rain?",
+        "say": "Rain is falling on the town. Which picture rhymes with rain?",
         "options": [{"picture": "train"}, {"picture": "box"}, {"picture": "sun"}],
         "answer": 0,
         "hints": [

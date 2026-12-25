@@ -111,7 +111,7 @@
     "screens": [
       {
         "type": "choose",
-        "say": "A question about Poppy and the Red Kite. Tap the answer. Who gave Poppy the red kite? Who gave Poppy the kite?",
+        "say": "A question about Poppy and the Red Kite. Tap the answer. Who gave Poppy the red kite?",
         "options": [{"picture": "grandma"}, {"picture": "owl"}, {"picture": "dog"}],
         "answer": 0,
         "hints": [
@@ -121,7 +121,7 @@
       },
       {
         "type": "choose",
-        "say": "Where did Poppy and Grandma go to fly the kite? Where did they fly the kite?",
+        "say": "Where did Poppy and Grandma go to fly the kite?",
         "options": [{"picture": "beach"}, {"picture": "hill"}, {"picture": "school"}],
         "answer": 1,
         "hints": [
@@ -131,7 +131,7 @@
       },
       {
         "type": "choose",
-        "say": "The wind blew the kite away. Where did it get stuck? Where did the kite get stuck?",
+        "say": "The wind blew the kite away. Where did the kite get stuck?",
         "options": [{"picture": "house"}, {"picture": "lake"}, {"picture": "tree"}],
         "answer": 2,
         "hints": [

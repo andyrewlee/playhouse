@@ -157,7 +157,7 @@
       },
       {
         "type": "choose",
-        "say": "Poppy said, where is my cheese? In the picture, who had the cheese? Who had the cheese?",
+        "say": "Poppy said, where is my cheese? In the picture, who had the cheese?",
         "options": [{"picture": "dog"}, {"picture": "mouse"}, {"picture": "bird"}],
         "answer": 1,
         "hints": [
@@ -167,7 +167,7 @@
       },
       {
         "type": "choose",
-        "say": "In the picture on page 5, where were the baby mice? Where were the mice?",
+        "say": "In the picture on page 5, where were the baby mice?",
         "options": [{"picture": "tree"}, {"picture": "car"}, {"picture": "boat"}],
         "answer": 0,
         "hints": [
@@ -177,7 +177,7 @@
       },
       {
         "type": "choose",
-        "say": "In the last picture, everyone was smiling. How did they feel? How did they feel?",
+        "say": "In the last picture, everyone was smiling. How did they feel?",
         "options": [{"picture": "angry"}, {"picture": "sad"}, {"picture": "happy"}],
         "answer": 2,
         "hints": [

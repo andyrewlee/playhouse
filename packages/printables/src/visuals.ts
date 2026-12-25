@@ -36,7 +36,7 @@ export function visualWord(
 	if (v.numeral !== undefined) return String(v.numeral)
 	if (v.letter) return v.letter
 	if (v.model) return modelLabel(v.model)
-	if (v.dots !== undefined) return `${v.dots} dots`
+	if (v.dots !== undefined) return v.dots === 1 ? "1 dot" : `${v.dots} dots`
 	return ""
 }
 

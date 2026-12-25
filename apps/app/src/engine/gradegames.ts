@@ -245,7 +245,7 @@ function label(v: CourseVisual): string {
 		return WORDS[v.picture as keyof typeof WORDS]?.word ?? v.picture.replace(/[-_]+/g, " ")
 	if (v.letter) return v.letter
 	if (v.numeral !== undefined) return String(v.numeral)
-	if (v.dots !== undefined) return `${v.dots} dots`
+	if (v.dots !== undefined) return v.dots === 1 ? "1 dot" : `${v.dots} dots`
 	if (v.shape) return v.shape
 	if (v.token) return v.token.replace(/[-_]+/g, " ")
 	return "picture"

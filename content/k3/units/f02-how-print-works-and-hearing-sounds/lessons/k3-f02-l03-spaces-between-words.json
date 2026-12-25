@@ -111,7 +111,7 @@
       },
       {
         "type": "choose",
-        "say": "Which sentence has spaces between the words? Tap it. Which one has spaces?",
+        "say": "Which sentence has spaces between the words? Tap it.",
         "options": [{"text": "Iseeacat."}, {"text": "I see a cat."}],
         "answer": 1,
         "hints": [
