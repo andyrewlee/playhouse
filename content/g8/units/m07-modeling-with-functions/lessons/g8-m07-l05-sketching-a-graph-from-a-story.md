@@ -133,7 +133,7 @@ Ask your child to write numbered pseudocode for sketching any story graph, such 
 3. "Sketch a car's speed: stopped at a red light, then speeding up, then cruising at a steady speed." **Answer:** Flat at 0, then increasing, then flat at a higher value
 4. "Tell me a story for a graph that is decreasing and linear, then constant." **Answer:** Any story with a steady decrease and then no change, such as a person walking home at a steady pace and then staying home
 
-**Mastery:** 3 of 4 correct, with labeled axes on every sketch.
+**Mastery:** 3 of 4 correct, with labeled axes on every sketch. If not yet, name what the y-axis measures, then say for each part of the story, "up, flat or down? Steep or gentle?" before drawing. Play Walk the Graph and ask item 1 again.
 
 ## Hands-on activities
 

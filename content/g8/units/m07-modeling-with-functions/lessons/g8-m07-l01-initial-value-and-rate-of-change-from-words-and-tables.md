@@ -139,7 +139,7 @@ Write on paper: "a = 310", "b = 2.5", "c = 40", "d = a + b × c", "show d". Your
 4. "A table shows x 2, 5, 6 and y 17, 32, 37. Write the function." **Answer:** y = 5x + 7
 5. Bonus: "A plant is 4 cm tall when it is planted and grows 1.5 cm a week. Write a function and find its height after 6 weeks." **Answer:** h = 1.5w + 4; 13 cm
 
-**Mastery:** 3 of 4 correct, with the meaning of the numbers said in words.
+**Mastery:** 3 of 4 correct, with the meaning of the numbers said in words. If not yet, ask, "Which amount is paid once? Which is paid again every month?" In a table, step back to x = 0 to find the start. Play Crack the Price Code and ask item 4 again.
 
 ## Hands-on activities
 

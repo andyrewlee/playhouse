@@ -142,7 +142,7 @@ Write this program on paper: "For each piece of the graph: find rate = change in
 3. "Where is it steepest? Prove it." **Answer:** From x = 6 to x = 8: it drops 15 for each 1 in x, while the first piece rises only 5 for each 1
 4. "A table shows x 0, 1, 2, 3 and y 1, 3, 9, 27. Is it linear? Describe it." **Answer:** Nonlinear and increasing faster and faster, because it triples each step (it goes up 2, 6, then 18)
 
-**Mastery:** 3 of 4 correct, with each answer given using x values.
+**Mastery:** 3 of 4 correct, with each answer given using x values. If not yet, trace the graph from left to right, saying "up, flat, down", then drop the finger to the x-axis to say when. Play Steepest Piece Race and ask items 1 to 3 again.
 
 ## Hands-on activities
 

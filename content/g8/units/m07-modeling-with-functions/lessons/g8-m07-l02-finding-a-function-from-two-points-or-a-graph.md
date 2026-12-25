@@ -144,7 +144,7 @@ Write the program on paper: "take two points (x1, y1) and (x2, y2); m = (y2 − 
 3. "A graph crosses the y-axis at (0, 4) and passes through (6, 1). What are the rate of change and the initial value?" **Answer:** −0.5 and 4
 4. "A gym membership costs $110 after 2 months and $230 after 6 months, including a joining fee. Write the function." **Answer:** c = 30m + 50
 
-**Mastery:** 3 of 4 correct, with a check using the other point.
+**Mastery:** 3 of 4 correct, with a check using the other point. If not yet, write one point under the other, subtract both columns, and divide the change in y by the change in x. Then step back to x = 0. Play Highest Start Wins and ask item 4 again.
 
 ## Hands-on activities
 

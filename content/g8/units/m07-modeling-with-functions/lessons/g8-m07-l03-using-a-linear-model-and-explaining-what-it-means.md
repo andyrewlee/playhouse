@@ -143,7 +143,7 @@ Tell the story: an app learns a puppy's growth from four weigh-ins. At 8 weeks t
 3. "How long until it holds 1,500 liters?" **Answer:** 20 minutes
 4. "In the food truck model P = 9n − 240, what does −240 mean?" **Answer:** The truck is $240 behind at 0 meals sold: the day's costs before any sales
 
-**Mastery:** 3 of 4 correct, with units in every answer.
+**Mastery:** 3 of 4 correct, with units in every answer. If not yet, label each letter with its unit and ask of each number in the question, "Is this minutes or liters?" before any arithmetic. Play Savings Showdown and ask items 2 and 3 again.
 
 ## Hands-on activities
 
