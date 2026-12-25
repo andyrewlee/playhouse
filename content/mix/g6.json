@@ -2235,10 +2235,11 @@
 					"how": "A point with a 0 coordinate is on an axis."
 				},
 				{
-					"ask": "A water bottle holds 24 ounces. How many cups is that? (1 cup = 8 ounces)",
-					"answer": "3 cups",
+					"ask": "A cooler holds 3 1/2 gallons. How many pints is that? If each runner drinks 1 3/4 pints, how many runners is it enough for? (1 gallon is 4 quarts, and 1 quart is 2 pints.)",
+					"answer": "28 pints, enough for 16 runners",
 					"from": "g6-m02-l04",
-					"check": "24/8 = 3"
+					"how": "3 1/2 × 4 = 14 quarts, and 14 × 2 = 28 pints. Then 28 ÷ 1 3/4 = 16.",
+					"check": "3.5*4*2/1.75 = 16"
 				},
 				{
 					"ask": "Find the LCM of 10 and 12.",
@@ -2632,11 +2633,11 @@
 					"check": "2*(8+2) = 20"
 				},
 				{
-					"ask": "Find the GCF of 26 and 65.",
-					"answer": "13",
+					"ask": "Rae says, \"The GCF of 12 and 18 is 6, because 18 − 12 = 6.\" Is the answer right? Is the reason right? Test it on 12 and 20.",
+					"answer": "The answer is right, but the reason isn't. 20 − 12 = 8, and the GCF of 12 and 20 is 4.",
 					"from": "g6-m05-l02",
-					"how": "26 = 2 × 13 and 65 = 5 × 13.",
-					"check": "65/5 = 13"
+					"how": "6 is the GCF of 12 and 18 because it is the biggest number that divides both.",
+					"check": "12/6+18/6 = 5"
 				},
 				{
 					"ask": "Estimate 6,310 ÷ 72.",
@@ -3096,10 +3097,11 @@
 					"check": "41+9 = 50"
 				},
 				{
-					"ask": "A graph has a closed circle at 4 and an arrow to the right. What does it say in words?",
-					"answer": "The number is at least 4 (4 or more).",
+					"ask": "Four friends split the cost of a gift equally, and each pays more than $15. Write an inequality for the cost c. Could the gift cost $60?",
+					"answer": "c > 60. No, because then each would pay exactly $15.",
 					"from": "g6-m09-l06",
-					"how": "A closed circle means that 4 counts too."
+					"how": "4 × 15 = 60, and each pays more than that.",
+					"check": "4*15 = 60"
 				},
 				{
 					"ask": "A line plot has 3 Xs at 1/4 pound and 2 Xs at 1/2 pound. What is the total weight?",
@@ -3219,10 +3221,11 @@
 					"check": "3*(20-(4+6)) = 30"
 				},
 				{
-					"ask": "Factor 14x + 21y.",
-					"answer": "7(2x + 3y)",
+					"ask": "Choose every expression that equals 6(2x + 3) + x: 13x + 18, 12x + 3 + x, 18 + 13x, 31x.",
+					"answer": "13x + 18 and 18 + 13x",
 					"from": "g6-m08-l06",
-					"how": "The GCF of 14 and 21 is 7."
+					"how": "6 multiplies both parts: 12x + 18 + x. 13x and 18 can't be joined, because 18 has no x.",
+					"check": "6*(2*2+3)+2 = 13*2+18"
 				},
 				{
 					"ask": "Is (6, 50) on the graph of y = 8x? How can you tell without drawing it?",
@@ -3783,11 +3786,11 @@
 					"how": "Look at the debts, 80, 74 and 75.50. $90 is not a debt."
 				},
 				{
-					"ask": "What is the surface area of a cube with edges of 5 meters?",
-					"answer": "150 square meters",
+					"ask": "A net has two right triangles, each with sides of 3, 4 and 5 inches, and three rectangles that are 10 inches long and 3, 4 and 5 inches wide. What solid does it make? What is its surface area? At 5 cents a square inch, what does it cost to cover?",
+					"answer": "A triangular prism. 132 square inches, which costs $6.60.",
 					"from": "g6-m11-l05",
-					"how": "6 faces, each 5 × 5.",
-					"check": "6*5**2 = 150"
+					"how": "The two triangles are 6 square inches each. The rectangles are 30, 40 and 50.",
+					"check": "(2*6+10*(3+4+5))*0.05 = 6.6"
 				},
 				{
 					"ask": "A snack bar sells c cups of lemonade for $1.50 each. Write an equation for the money m. How many cups bring in $42?",
@@ -4283,11 +4286,11 @@
 					"check": "25-20+1 = 6"
 				},
 				{
-					"ask": "A wall is 14 feet by 9 feet, with two windows that are each 3 feet by 4 feet. How many square feet are there to paint?",
-					"answer": "102 square feet",
+					"ask": "A trapezoid has parallel sides of 6 cm and 10 cm and a height of 4 cm. Choose every expression for its area. A: (6 + 10) ÷ 2 × 4. B: 1/2 × 6 × 4 + 1/2 × 10 × 4. C: (6 + 10) × 4. D: 6 × 4 + 1/2 × 4 × 4.",
+					"answer": "A, B and D. Each makes 32 square cm.",
 					"from": "g6-m11-l03",
-					"how": "The wall is 126 square feet and the windows are 24.",
-					"check": "14*9-2*3*4 = 102"
+					"how": "B cuts it into two triangles. D cuts off a 6 by 4 parallelogram and leaves a triangle with a base of 4. C is twice too big.",
+					"check": "(6+10)/2*4 = 6*4+1/2*4*4"
 				},
 				{
 					"ask": "In 4, 6, 7, 9, 10, 12, 13, 15 the 15 is changed to 95. What happens to the range and to the IQR? Why?",
@@ -4854,11 +4857,11 @@
 					"check": "(40+60)/2*45 = 2250"
 				},
 				{
-					"ask": "Morning temperatures were −6, 2, −1, 4 and 0 degrees. Find the range.",
-					"answer": "10 degrees",
+					"ask": "Five scores are 4, 6, 6, 7 and 7. A sixth score comes in. Which of the mean, median and range change if it is 6? If it is 12?",
+					"answer": "With 6, none of them change. With 12, all three do: the mean goes from 6 to 7, the median from 6 to 6.5 and the range from 3 to 8.",
 					"from": "g6-m12-l05",
-					"how": "From −6 up to 0 is 6, and from 0 to 4 is 4 more.",
-					"check": "6+4 = 10"
+					"how": "6 is the mean and the median already. A value far from the rest pulls the mean and stretches the range.",
+					"check": "(4+6+6+7+7+12)/6 = 7"
 				},
 				{
 					"ask": "Without working it out, how does 4 × (318 + 57) compare with 318 + 57?",
@@ -5073,11 +5076,11 @@
 					"check": "245/70 = 3.5"
 				},
 				{
-					"ask": "Lake A's surface is at −28 meters and its bottom is at −43 meters. How deep is the lake?",
-					"answer": "15 meters",
+					"ask": "Choose every true one: −7 < −3, |−7| < |−3|, −(−3) = 3, −1/2 > −0.4.",
+					"answer": "−7 < −3 and −(−3) = 3",
 					"from": "g6-m06-l05",
-					"how": "Both are below sea level, so subtract the distances from 0.",
-					"check": "43-28 = 15"
+					"how": "|−7| is 7 and |−3| is 3. −0.5 is to the left of −0.4.",
+					"check": "0.5-0.4 = 0.1"
 				},
 				{
 					"ask": "Solve w + 5/8 = 2.",

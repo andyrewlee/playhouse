@@ -173,7 +173,18 @@
           "What happens to an area when both lengths are cut in half?"
         ]
       },
-      {"type": "done", "say": "You predicted, named and measured the slices of boxes and pyramids.", "offscreen": "Slice a block of cheese, a stick of butter or a block of clay three different ways. Before each cut, say what shape you will see."}
+      {
+        "type": "choose",
+        "say": "This cylinder is 6 cm across and 9 cm tall. It is sliced straight down through the middle. What is the slice?",
+        "look": {"model": {"kind": "solid", "as": "cylinder", "cut": {"way": "upright", "at": 0.5}}},
+        "options": [{"text": "A circle 6 cm across"}, {"text": "A triangle 9 cm tall"}, {"text": "A 6 cm by 9 cm rectangle"}, {"text": "An oval 9 cm tall"}],
+        "answer": 2,
+        "hints": [
+          "The knife goes straight down the side. Is the line it leaves there straight or curved?",
+          "How wide is the slice at the top? Halfway down? At the bottom?"
+        ]
+      },
+      {"type": "done", "say": "You predicted, named and measured the slices of boxes, pyramids and a cylinder.", "offscreen": "Slice a block of cheese, a stick of butter or a block of clay three different ways. Before each cut, say what shape you will see."}
     ]
   }
 }

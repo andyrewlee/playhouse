@@ -550,11 +550,11 @@
 					"check": "13**2 = 169"
 				},
 				{
-					"ask": "Find (−2)³ × (−2)².",
-					"answer": "−32",
+					"ask": "Find n: 5³ × 5ⁿ ÷ 5² = 5⁶. Then tell what is wrong with 2³ × 3² = 6⁵.",
+					"answer": "n = 5. In the other one the bases are different, so the exponents can't be added. 2³ × 3² = 8 × 9 = 72.",
 					"from": "g8-m02-l01",
-					"how": "(−2)⁵: an odd number of negative factors gives a negative.",
-					"check": "(-2)**3*(-2)**2 = -32"
+					"how": "3 + n − 2 = 6.",
+					"check": "5**3*5**5/5**2 = 5**6"
 				},
 				{
 					"ask": "Put in order from least to greatest: 3⁻¹, 3⁰, (−3)¹, 3⁻².",
@@ -2618,11 +2618,11 @@
 					"check": "7+7 = 14"
 				},
 				{
-					"ask": "Savings are s = 22w + 65. After how many weeks are they first more than $500?",
-					"answer": "After 20 weeks",
+					"ask": "A town has p = 0.6t + 18 people, where p is in thousands and t is years after 2010. What do the 0.6 and the 18 mean, in people? How many people does it give for 2020?",
+					"answer": "The town grows by 600 people a year, and it had 18,000 in 2010. For 2020 it gives 24,000.",
 					"from": "g8-m07-l03",
-					"how": "435 ÷ 22 is about 19.8. Round up.",
-					"check": "22*20+65 = 505"
+					"how": "0.6 of a thousand is 600.",
+					"check": "(0.6*10+18)*1000 = 24000"
 				},
 				{
 					"ask": "Which equation has no solution? A) x + 4 = 2x, B) 3x = 5x, C) 2x − 1 = 2x + 1, D) x + x = 2x",
@@ -2696,11 +2696,10 @@
 					"check": "3*30+2*30+30 = 180"
 				},
 				{
-					"ask": "The rule is y = x² + 2x. Find the outputs for −4, −1 and 2. Can two inputs share an output here?",
-					"answer": "8, −1 and 8. Yes: −4 and 2 both give 8.",
+					"ask": "The pairs (2, 5), (3, 7), (2, 9) and (6, 7) are not a function. Which one pair could you take away to make them one? Find every answer.",
+					"answer": "(2, 5) or (2, 9)",
 					"from": "g8-m06-l01",
-					"how": "It is still a function: each input has one output.",
-					"check": "(-4)**2+2*(-4) = 8"
+					"how": "The input 2 has two outputs. 3 and 6 share an output, which is allowed."
 				},
 				{
 					"ask": "Does the line through (0, 1) and (4, 9) cross the line through (0, 10) and (3, 7)? Where?",
@@ -3697,11 +3696,11 @@
 					"check": "(8-3)-(9-8) = 4"
 				},
 				{
-					"ask": "The three angles of a triangle are in a row: each is 15° more than the one before. Find them.",
-					"answer": "45°, 60° and 75°",
+					"ask": "Lines p and q are parallel. From one point on p, two straight lines go down to q and make a triangle. At that point, the angle between p and the left line is 50°, and the angle between p and the right line is 65°. Find all three angles of the triangle.",
+					"answer": "65° at the top, and 50° and 65° on q",
 					"from": "g8-m09-l04",
-					"how": "3x + 45 = 180.",
-					"check": "45+60+75 = 180"
+					"how": "The three angles on p make 180°, so the top one is 65°. The other two match the angles on p, because they are alternate interior angles.",
+					"check": "180-50-65 = 65"
 				},
 				{
 					"ask": "A graph of the number of people in a pool: increasing from 9 to 12, constant from 12 to 3, decreasing from 3 to 5. Between which hours are people leaving faster than they came, if 60 people came and 60 left?",
@@ -3893,11 +3892,11 @@
 					"check": "9*2/3 = 6"
 				},
 				{
-					"ask": "Find the perimeter of the triangle with corners (0, 0), (8, 0) and (8, 15).",
-					"answer": "40",
+					"ask": "A rectangle has corners at (−2, 1), (a, 1) and (a, 6), and a is greater than −2. Write an expression for its width. If the diagonal is 13, what is a?",
+					"answer": "The width is a + 2, and a = 10.",
 					"from": "g8-m10-l05",
-					"how": "The slanted side is √(64 + 225) = 17.",
-					"check": "8+15+17 = 40"
+					"how": "The height is 5. 13² − 5² = 144, so the width is 12, and a + 2 = 12.",
+					"check": "(10+2)**2+(6-1)**2 = 13**2"
 				},
 				{
 					"ask": "A bowl is half a sphere with a diameter of 18 cm. How much soup fills it, in terms of π? In liters, to the nearest tenth?",
@@ -4933,11 +4932,11 @@
 					"check": "8-3 = 5"
 				},
 				{
-					"ask": "Is y = (x² + 4x)/x linear for x that isn't 0? Test x = 1, 2 and 4.",
-					"answer": "Yes: it gives 5, 6 and 8, the same as y = x + 4.",
+					"ask": "Choose every function that is not linear: y = 3 − x, y = x² + 1, y = 7, y = 5/x, y = x(x − 2), y = 2(x + 4) − 1.",
+					"answer": "y = x² + 1, y = 5/x and y = x(x − 2)",
 					"from": "g8-m06-l04",
-					"how": "Each term is divided by x.",
-					"check": "(4**2+4*4)/4 = 4+4"
+					"how": "The others can be written as y = mx + b: y = −x + 3, y = 0x + 7 and y = 2x + 7.",
+					"check": "2*(1+4)-1 = 2*1+7"
 				}
 			]
 		},
@@ -4998,11 +4997,11 @@
 					"check": "25+6 = 34-0.5*6"
 				},
 				{
-					"ask": "Make up a two-way table for 40 owls and 60 hawks (hunts at night or by day) with a strong association. Give the row percents.",
-					"answer": "For example owls 36 night and 4 day (90% night), hawks 3 night and 57 day (5% night).",
+					"ask": "Of 80 students, 50 play a sport, and 30 of those walk to school. Of the other 30, 12 walk. If you pick a student at random, what is the probability that they walk? Which group is more likely to walk?",
+					"answer": "42/80, or 21/40. The ones who play a sport: 60% of them walk, and 40% of the others do.",
 					"from": "g8-m12-l06",
-					"how": "Strong means very different percents.",
-					"check": "36/40 = 0.9"
+					"how": "Compare each group with its own total: 30 out of 50 and 12 out of 30.",
+					"check": "30/50-12/30 = 0.2"
 				},
 				{
 					"ask": "Always, sometimes or never: \"An exterior angle of a triangle is bigger than each of its two remote interior angles.\" Explain.",
@@ -5194,11 +5193,11 @@
 					"check": "60**2+80**2 = 100**2"
 				},
 				{
-					"ask": "On a graph of money in an account, one piece goes from (3, 80) to (7, 20), in weeks and dollars. Describe that piece in words, with a rate.",
-					"answer": "The money falls by $15 a week from week 3 to week 7.",
+					"ask": "A graph goes straight from (0, 0) to (2, 6), stays flat to (5, 6), and then curves down to (8, 0). Choose every true sentence. A: It increases from x = 0 to x = 2. B: Its rate of change there is 6. C: It is constant from x = 2 to x = 5. D: The whole function is linear.",
+					"answer": "A and C",
 					"from": "g8-m07-l04",
-					"how": "−60 ÷ 4.",
-					"check": "(20-80)/(7-3) = -15"
+					"how": "The rate is 6 ÷ 2 = 3. A linear function has one rate all the way.",
+					"check": "(6-0)/(2-0) = 3"
 				},
 				{
 					"ask": "A line of fit is w = 0.9L − 45 (kg and cm of length) for seals 100 to 180 cm long. Predict a 150 cm seal, and explain why the model fails for a 40 cm one.",

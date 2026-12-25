@@ -1,6 +1,6 @@
 # Harder problems, if your child wants them
 
-These three problems are for a child who finds this unit easy and likes to think hard. They are optional. Skipping them never puts your child behind, and nothing in the unit check depends on them.
+These four problems are for a child who finds this unit easy and likes to think hard. They are optional. Skipping them never puts your child behind, and nothing in the unit check depends on them.
 
 **When to offer one:** each problem says which lesson it comes after. Offer it when that lesson's quick check was easy, in place of the rest of the practice page or on a slow afternoon. One is plenty for a day. If your child doesn't like it, put it away.
 
@@ -29,6 +29,18 @@ A student measures the side of a square, and the measurement is 10% too big. The
 Another student's measurement is 10% too small. By what percent is that area wrong? Why aren't the two answers the same?
 
 For a cube, by what percent would the volume be wrong with a side that is 10% too big?
+
+**4. Read the receipt** (after lesson 3)
+
+Two shops sell the same boots. Sales tax is 7% in both.
+
+Shop A's tag says, "15% off! Now $68, before tax."
+
+Shop B's tag says, "First price $90. 20% off, and then another $5 off."
+
+What was the first price at Shop A? Which shop is cheaper with the tax, and by how much?
+
+How much does the sale at Shop A save you in all, when you count the tax you don't pay?
 
 ## Hints and answers
 
@@ -73,3 +85,17 @@ In the drawing, the extra is two strips of 10% each and a corner of 1%: 10 + 10 
 For the cube, 1.1 × 1.1 × 1.1 = 1.331, so the volume is 33.1% too big.
 
 **What good thinking sounds like:** "The mistake gets multiplied too." Small mistakes in length become bigger ones in area and bigger still in volume. That is worth remembering every time you measure a room for paint.
+
+### 4. Read the receipt
+
+- **Hint 1:** $68 is what percent of Shop A's first price?
+- **Hint 2:** Find Shop B's price before tax. Do the 20% first, and then the $5.
+- **Hint 3:** For the last part, find what you'd pay with tax if there were no sale.
+
+**Answer:** Shop A's first price was $80, because 68 is 85% of it and 68 ÷ 0.85 = 80.
+
+Shop B charges 90 × 0.8 = 72, and then 72 − 5 = $67. With tax, Shop A costs 68 × 1.07 = $72.76 and Shop B costs 67 × 1.07 = $71.69. Shop B is cheaper by $1.07.
+
+Without the sale, Shop A's boots would cost 80 × 1.07 = $85.60. The sale saves 85.60 − 72.76 = $12.84.
+
+**What good thinking sounds like:** "15% of the first price, not 15% of $68." If your child adds 15% of 68 and gets $78.20, have them take 15% off $78.20 and see that it doesn't make 68. A short way to the ends: the prices are $1 apart, so with tax they are $1.07 apart, and the $12 saved becomes 12 × 1.07.

@@ -1,6 +1,6 @@
 # Harder problems, if your child wants them
 
-These three problems are for a child who finds this unit easy and likes to think hard. They are optional. Skipping them never puts your child behind, and nothing in the unit check depends on them.
+These four problems are for a child who finds this unit easy and likes to think hard. They are optional. Skipping them never puts your child behind, and nothing in the unit check depends on them.
 
 **When to offer one:** each problem says which lesson it comes after. Offer it when that lesson's quick check was easy, in place of the rest of the practice page or on a slow afternoon. One is plenty for a day. If your child doesn't like it, put it away.
 
@@ -27,6 +27,18 @@ Take any two-digit number with two different digits and write it backward, such 
 What do all the sums have in common? What do all the differences have in common? Show why, for any two digits.
 
 When is the sum a square number?
+
+**4. Right answer, wrong reason** (after lesson 2)
+
+Three students find the greatest common factor of 24 and 36. All three say 12, which is right. Here are their reasons:
+
+Ana: "Because 36 − 24 = 12."
+
+Bo: "Because 12 is half of the smaller number."
+
+Cy: "Because 12 goes into both, and 24 ÷ 12 = 2 and 36 ÷ 12 = 3 have no common factor but 1."
+
+Whose reason always works? For each of the others, find two numbers where that way gives a wrong answer.
 
 ## Hints and answers
 
@@ -69,3 +81,17 @@ In the sum, each digit counts once as tens and once as ones. So a 7 is worth 70 
 The sum is 11 times the sum of the digits. To be a square, that must be 11 × 11 = 121, so the digits add up to 11: 29, 38, 47, 56 and those backward. (The digits can't add to more than 18.)
 
 **What good thinking sounds like:** "Each digit gets to be in both places." Five examples make a good guess. Pulling out the 11 turns the guess into a reason.
+
+### 4. Right answer, wrong reason
+
+- **Hint 1:** Test each reason on new pairs of numbers. Small numbers are fine.
+- **Hint 2:** For Ana, try two numbers that are far apart. For Bo, try two numbers that are close together.
+- **Hint 3:** For Cy, ask what would happen if 2 and 3 did share a bigger factor. Could you make 12 bigger?
+
+**Answer:** Cy's reason always works. 12 divides both numbers, and what is left over (2 and 3) shares nothing more, so no bigger number can divide both.
+
+Ana's way fails for many pairs, such as 10 and 16. The difference is 6, but 6 doesn't go into 10, and the GCF is 2.
+
+Bo's way fails for many pairs, such as 10 and 12. Half of 10 is 5, but 5 doesn't go into 12, and the GCF is 2.
+
+**What good thinking sounds like:** "One pair where it fails is enough to throw a reason out. One pair where it works doesn't prove it." If your child wants more, Ana's idea holds a real fact: the GCF always divides the difference (2 divides 6). It just isn't always equal to it.

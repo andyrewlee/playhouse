@@ -1,6 +1,6 @@
 # Harder problems, if your child wants them
 
-These three problems are for a child who finds this unit easy and likes to think hard. They are optional. Skipping them never puts your child behind, and nothing in the unit check depends on them.
+These four problems are for a child who finds this unit easy and likes to think hard. They are optional. Skipping them never puts your child behind, and nothing in the unit check depends on them.
 
 **When to offer one:** each problem says which lesson it comes after. Offer it when that lesson's quick check was easy, in place of the rest of the practice page or on a slow afternoon. One is plenty for a day. If your child doesn't like it, put it away.
 
@@ -29,6 +29,16 @@ Some triangles can be cut by one straight line through a corner so that both par
 Show that it can be done for a triangle with angles 36°, 72° and 72°. What are the angles of the two parts? Is one of them similar to the triangle you started with?
 
 Show that it can be done for every right triangle.
+
+**4. Two paths from one corner** (after lesson 4)
+
+Lines p and q are parallel, with p above q. From one point on p, two straight paths go down to q and make a triangle with it.
+
+At the point on p there are three angles in a row: (3x)° between p and the left path, (x + 20)° between the two paths, and (2x + 10)° between the right path and p.
+
+Find x and the three angles of the triangle.
+
+Now look at the two angles outside the triangle on q, one next to each bottom corner. What do they add up to? Show that they always add up to 180° plus the angle at the top, whatever the three angles are.
 
 ## Hints and answers
 
@@ -67,3 +77,19 @@ The tip is d + s = 1.5d from the post. So when the person walks 1 foot, the tip 
 For a right triangle, call the sharp angles a and b, with a + b = 90°. Cut the right angle into a part of size a, next to the corner with angle a, and a part of size b, next to the corner with angle b. Both parts have two equal angles, so both are isosceles.
 
 **What good thinking sounds like:** "If two angles are equal, two sides are equal." Your child may find the right triangle's cut by drawing. It goes to the exact middle of the longest side, which is a nice thing to discover.
+
+### 4. Two paths from one corner
+
+- **Hint 1:** The three angles at the point on p lie along a straight line. What do they add up to?
+- **Hint 2:** Each path crosses two parallel lines. Which angle at the bottom of the triangle matches the angle between p and the left path?
+- **Hint 3:** For the last part, write each outside angle as 180° minus an inside angle, and add them.
+
+**Answer:** 3x + x + 20 + 2x + 10 = 180, so 6x + 30 = 180 and x = 25. The angles on p are 75°, 45° and 60°.
+
+The triangle has 45° at the top. Its bottom left angle is 75° and its bottom right angle is 60°, because each is an alternate interior angle to the one on p.
+
+The outside angles are 180 − 75 = 105° and 180 − 60 = 120°, which add up to 225°. That is 180 + 45.
+
+It always works. Call the angles of the triangle L, R and T. The outside angles add up to (180 − L) + (180 − R) = 360 − (L + R). Since L + R = 180 − T, that is 360 − 180 + T = 180 + T.
+
+**What good thinking sounds like:** "The two angles on p came down to the bottom of the triangle." This is also why the angles of any triangle add up to 180°. If your child sees that without being told, they have found one of the great proofs in geometry.

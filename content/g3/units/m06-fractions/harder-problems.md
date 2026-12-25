@@ -1,6 +1,6 @@
 # Harder problems, if your child wants them
 
-These three problems are for a child who finds this unit easy and likes to think hard. They are optional. Skipping them never puts your child behind, and nothing in the unit check depends on them.
+These four problems are for a child who finds this unit easy and likes to think hard. They are optional. Skipping them never puts your child behind, and nothing in the unit check depends on them.
 
 **When to offer one:** each problem says which lesson it comes after. Offer it when that lesson's quick check was easy, in place of the rest of the practice page or on a slow afternoon. One is plenty for a day. If your child doesn't like it, put it away.
 
@@ -27,6 +27,16 @@ Then put them in order, from smallest to biggest.
 A frog and a toad start at 0 on a number line. Every jump of the frog is 1/4 long. Every jump of the toad is 1/6 long. They both jump until they get to 2.
 
 Which places do they both land on?
+
+**4. The mystery stop** (after lesson 6)
+
+Mira, Noor and Pablo start at the same gate and walk along the same trail.
+
+Mira stops at 3/4 of the trail. Noor stops at 3/6. Pablo walks farther than Noor but not as far as Mira, and he stops at a sixths mark.
+
+Where does Pablo stop? Prove that no other sixths mark works.
+
+Lou stops at 3/8 of the trail. Put all four in order, from the shortest walk to the longest.
 
 ## Hints and answers
 
@@ -65,3 +75,17 @@ Ben's is bigger. You can tell, because 6 squares are only 2/3 of his but 3/4 of 
 The frog lands on 1/2 after 2 jumps, because 2/4 = 1/2. The toad lands there after 3 jumps, because 3/6 = 1/2. From there it all happens again, so they meet every 1/2. In between, the frog stops at 1/4 and the toad at 1/6 and 2/6, and none of those match.
 
 **What good thinking sounds like:** "2/4 and 3/6 are the same place." If the drawing gets messy, make 1 whole 12 cm long. Then the frog jumps 3 cm and the toad jumps 2 cm.
+
+### 4. The mystery stop
+
+- **Hint 1:** Which sixths marks are farther than 3/6?
+- **Hint 2:** To compare one of those marks with 3/4, look at how much of the trail is left after each one.
+- **Hint 3:** For Lou, all of 3/8, 3/6 and 3/4 have 3 parts. Whose parts are smallest?
+
+**Answer:** Pablo stops at 4/6. The marks after 3/6 are 4/6, 5/6 and 6/6.
+
+At 3/4, there is 1/4 of the trail left. At 4/6, there is 2/6 left, which is the same as 1/3, and 1/3 is more than 1/4. More is left, so 4/6 is not as far as 3/4. At 5/6, only 1/6 is left, which is less than 1/4, so 5/6 is too far. 6/6 is the end of the trail, so it is too far as well.
+
+In order: Lou (3/8), Noor (3/6), Pablo (4/6), Mira (3/4).
+
+**What good thinking sounds like:** "Look at what's left to walk." If your child draws two number lines of the same length instead, that is a good proof too. Ask them to say which mark is farther and how they can tell.

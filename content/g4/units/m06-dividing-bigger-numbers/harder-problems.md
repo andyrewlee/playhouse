@@ -1,6 +1,6 @@
 # Harder problems, if your child wants them
 
-These three problems are for a child who finds this unit easy and likes to think hard. They are optional. Skipping them never puts your child behind, and nothing in the unit check depends on them.
+These four problems are for a child who finds this unit easy and likes to think hard. They are optional. Skipping them never puts your child behind, and nothing in the unit check depends on them.
 
 **When to offer one:** each problem says which lesson it comes after. Offer it when that lesson's quick check was easy, in place of the rest of the practice page or on a slow afternoon. One is plenty for a day. If your child doesn't like it, put it away.
 
@@ -25,6 +25,16 @@ A year has 365 days. If a year starts on a Monday, how many Mondays does it have
 Some digits of a number are hidden: 5,3□8. For which digits in the box can the number be divided by 4 with nothing left over?
 
 Nadia says, "I don't even need to look at the 5 and the 3." Is she right? Why?
+
+**4. Fair tables** (after lesson 6)
+
+13 classes come to a school lunch. Each class has 24 students and 2 grown-ups. A table has 8 seats.
+
+How many tables do they need?
+
+If they fill the tables one after another, the last table looks lonely. How many people are at it?
+
+The cook says, "With the same number of tables, every table can have 7 or 8 people." Is the cook right? How many tables have 7, and how many have 8?
 
 ## Hints and answers
 
@@ -63,3 +73,17 @@ If the quotient is 5 and the remainder is 5, the number is 7 × 5 + 5. That is 7
 Nadia is right. 100 is 4 × 25, so any number of hundreds can be divided by 4 with nothing left. 5,300 is 53 hundreds. Only the last two digits can leave something over. 8, 28, 48, 68 and 88 can be divided by 4. 18, 38, 58, 78 and 98 leave 2.
 
 **What good thinking sounds like:** "Every hundred is 25 fours, so I can forget the hundreds." Ask your child to try the rule on a very long number that you make up, such as 7,391,516.
+
+### 4. Fair tables
+
+- **Hint 1:** Find out how many people are in one class first, with the grown-ups. Then find all the people.
+- **Hint 2:** What does the remainder mean here? Do those people need a table?
+- **Hint 3:** Put 7 people at every table. How many people are still standing? Where can they sit?
+
+**Answer:** 43 tables. Each class has 26 people, and 13 × 26 = 338. Then 338 ÷ 8 = 42 R2, so 42 tables are full and 2 people need one more.
+
+The last table has only 2 people.
+
+The cook is right. 43 tables with 7 people each hold 43 × 7 = 301. That leaves 338 - 301 = 37 people, and each of them takes the eighth seat at a table. So 37 tables have 8 people and 6 tables have 7. Check: 37 × 8 + 6 × 7 = 296 + 42 = 338.
+
+**What good thinking sounds like:** "The 2 left over still need somewhere to sit." The last part has many ways in. Some children take people away from the full tables to fill up the last one: it needs 5 more people to have 7, so 5 full tables each give up one person. That works, and it leaves the same 6 tables of 7.

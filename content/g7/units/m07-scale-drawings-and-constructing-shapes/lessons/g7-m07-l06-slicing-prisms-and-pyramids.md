@@ -15,6 +15,7 @@ About 15 minutes.
 - Have a block of cheese, a stick of butter or a kitchen sponge, and a knife for you to use in Step 1.
 - Shape modeling clay into a block about 8 cm long, 5 cm wide and 3 cm tall. Make two more, or plan to squish and reshape between cuts.
 - Shape a pyramid with a square base about 6 cm on each side and a top point about 6 cm above the middle of the base: roll a thick lump, set it down and press four sides flat toward a point. Make a second one if you have enough clay.
+- Roll a lump of clay into a can shape (a cylinder) about 4 cm across and 6 cm tall, and make a cone about 4 cm across and 6 cm tall.
 - Cut a piece of dental floss about 30 cm long, or have a plastic knife.
 - Write on index cards: "Triangle", "Square", "Rectangle", "Trapezoid", "Parallelogram", "Pentagon", "Hexagon", "Circle", "Octagon".
 - Have a small cardboard box, a ruler, colored pencils, paper and a pencil.
@@ -81,7 +82,7 @@ About 15 minutes.
 
 **Your child:** Predicts, then cuts. "Wide at the bottom, flat at the top: a trapezoid."
 
-### Step 5. Rule out: shapes no slice can make (7 min)
+### Step 5. Rule out: shapes no slice can make, and round solids (8 min)
 
 **Do:** Spread out the shape cards. Make three columns on paper: "Box", "Square pyramid" and "Neither".
 
@@ -92,6 +93,12 @@ About 15 minutes.
 **Say:** "Why can't a careful cut make a circle?"
 
 **Your child:** "Every face is flat, so the cut meets each face in a straight line. And an octagon needs eight faces to cross, but a box has only six."
+
+**Do:** Set the clay cylinder and the cone on the table.
+
+**Say:** "These have a curved side. Predict each slice: the cylinder cut parallel to its base, the cylinder cut straight down through the middle, and then the same two cuts of the cone."
+
+**Your child:** Predicts, then cuts. "The cylinder gives a circle as big as its base, and then a rectangle, 4 cm by 6 cm. The cone gives a circle smaller than its base, and then a triangle." Many children expect the straight-down cut of a cylinder to have a curved edge. It doesn't, because the knife runs straight down the side. The state standard names only boxes and pyramids, but some state tests ask about cylinders.
 
 ## Day 2: Practice
 
@@ -110,7 +117,7 @@ Your child works the printed page: draw each cut as a dashed line on the picture
 
 **Answer key:** 1. A 10 cm by 6 cm rectangle. 2. A 6 cm by 4 cm rectangle. 3. A 5 cm by 5 cm square. 4. A rectangle; its two sides along the top and bottom edges are 5 cm, and its slanted sides are longer, about 7.1 cm (the diagonal of a face). 5. A triangle with three equal sides, because each side is the diagonal of one of the cube's square faces. 6. A 4 cm by 4 cm square. 7. A 2 cm by 2 cm square (a quarter of the way down, the slice is a scaled copy with a scale factor of 1/4). 8. A triangle with a base of 8 cm and a height of 8 cm; its area is 32 square cm. 9. A 3 cm by 2 cm rectangle, a scaled copy of the base with a scale factor of 1/2. 10. No. Each side of the slice lies on a different face, and a square pyramid has only 5 faces, so a slice has at most 5 sides.
 
-The app game for this lesson (about 9 minutes) describes cuts of boxes and pyramids in words. Before each answer, have your child sketch the cut and count the faces it crosses, as with the clay.
+The app game for this lesson (about 9 minutes) shows cuts of boxes and pyramids, and one of a cylinder. Before each answer, have your child sketch the cut and count the faces it crosses, as with the clay.
 
 ## If your child needs more support
 

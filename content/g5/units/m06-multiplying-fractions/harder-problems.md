@@ -1,6 +1,6 @@
 # Harder problems, if your child wants them
 
-These three problems are for a child who finds this unit easy and likes to think hard. They are optional. Skipping them never puts your child behind, and nothing in the unit check depends on them.
+These four problems are for a child who finds this unit easy and likes to think hard. They are optional. Skipping them never puts your child behind, and nothing in the unit check depends on them.
 
 **When to offer one:** each problem says which lesson it comes after. Offer it when that lesson's quick check was easy, in place of the rest of the practice page or on a slow afternoon. One is plenty for a day. If your child doesn't like it, put it away.
 
@@ -27,6 +27,14 @@ Another shop puts its price up by 1/4 and then takes 1/4 off the new price. Is t
 A rectangle is made 1/3 longer, and 1/4 narrower. Does its area grow, shrink or stay the same?
 
 Now you make a rectangle 1/5 longer. How much narrower must you make it to keep the area the same? Find the pattern, and say why it works.
+
+**4. What went home** (after lesson 6)
+
+Tess takes 5/6 pound of cheese to a picnic. Her family eats 1/2 of it. Then Tess gives 2/5 of what is left to a neighbor and takes the rest home.
+
+What fraction of the cheese goes home? How many pounds is that?
+
+Jon works out 1/2 × 2/5 = 1/5 and says, "1/5 of the cheese goes home." What did Jon really find?
 
 ## Hints and answers
 
@@ -65,3 +73,17 @@ The other coat isn't back where it started. 3/4 × 5/4 = 15/16, so it is now a l
 A rectangle 1/5 longer must be 1/6 narrower, because 6/5 × 5/6 = 1. The pattern: 1/2 longer goes with 1/3 narrower, 1/3 with 1/4, 1/4 with 1/5, and so on. If the length grows from 5 parts to 6, the width must go from 6 parts to 5.
 
 **What good thinking sounds like:** "It grew by a third but shrank by a quarter, so I expected it to grow. Then I found that the quarter is taken from something else." Being surprised, and then finding out why, is just right.
+
+### 4. What went home
+
+- **Hint 1:** Draw a bar for all the cheese. Cross out the half that was eaten.
+- **Hint 2:** Cut the half that is left into 5 equal parts. How many of them go to the neighbor? How many go home?
+- **Hint 3:** Now cut the other half the same way. How many of those parts make the whole bar?
+
+**Answer:** 3/10 of the cheese goes home. After lunch 1/2 is left. The neighbor gets 2/5 of that half, so 3/5 of that half goes home, and 3/5 × 1/2 = 3/10.
+
+In pounds, that is 3/10 × 5/6 = 15/60 = 1/4 pound.
+
+Jon found the neighbor's share. Check: 1/2 eaten, 1/5 to the neighbor and 3/10 home make 5/10 + 2/10 + 3/10 = 1 whole.
+
+**What good thinking sounds like:** "2/5 of what? Of the half, not of all of it." If your child finds 1/5 and stops, ask "Who gets that piece?" Taking 1/5 away from 1/2 to get 3/10 is just as good as multiplying by 3/5.

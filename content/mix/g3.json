@@ -2303,10 +2303,11 @@
 					"check": "684+316 = 1000"
 				},
 				{
-					"ask": "8 × 60 = ?",
-					"answer": "480",
+					"ask": "A school buys 3 boxes of 40 pencils, 6 boxes of 20 crayons and 5 boxes of 30 markers. How many things is that in all?",
+					"answer": "390 things",
 					"from": "g3-m03-l05",
-					"check": "8*60 = 480"
+					"how": "120 pencils, 120 crayons and 150 markers.",
+					"check": "3*40+6*20+5*30 = 390"
 				},
 				{
 					"ask": "Round 697 to the nearest ten.",
@@ -2478,10 +2479,11 @@
 					"check": "6*9 = 54"
 				},
 				{
-					"ask": "Round 350 to the nearest hundred.",
-					"answer": "400",
+					"ask": "Choose every number that rounds to 600 to the nearest hundred: 548, 551, 600, 649, 650.",
+					"answer": "551, 600 and 649",
 					"from": "g3-m05-l02",
-					"check": "400-350 = 50"
+					"how": "The numbers from 550 to 649 round to 600.",
+					"check": "649-551 = 98"
 				},
 				{
 					"ask": "In 4/6, what does the 6 tell you? What does the 4 tell you?",
@@ -2998,10 +3000,11 @@
 					"check": "25+45-60 = 10"
 				},
 				{
-					"ask": "Write >, = or <: 1/6 __ 1/2.",
-					"answer": "1/6 < 1/2",
+					"ask": "Three same-size jars hold paint. The red jar is 4/8 full, the blue jar is 4/6 full and the green jar is 5/6 full. Put them in order from least paint to most. How do you know?",
+					"answer": "Red, blue, green. 4/8 is less than 4/6, and 4/6 is less than 5/6.",
 					"from": "g3-m06-l06",
-					"check": "1/2-1/6 = 1/3"
+					"how": "4/8 and 4/6 both have 4 parts, and sixths are bigger than eighths. 4/6 and 5/6 have the same size parts, and 5 is more of them.",
+					"check": "5/6-4/6 = 1/6"
 				},
 				{
 					"ask": "A teacher of karate has 45 belts. She keeps 5 and shares the rest equally among 8 students. How many does each student get?",
@@ -3243,10 +3246,11 @@
 					"check": "60-7*8 = 4"
 				},
 				{
-					"ask": "A farm tank holds 500 liters of milk. 365 liters are in it now. How many more liters will fit?",
-					"answer": "135 liters",
+					"ask": "A cook pours 36 liters of soup equally into 4 pots. Each pot has a mark at every 3 liters. How many liters are in each pot, and which mark does the soup reach?",
+					"answer": "9 liters, at the third mark",
 					"from": "g3-m07-l06",
-					"check": "500-365 = 135"
+					"how": "36 ÷ 4 = 9. Then count the marks: 3, 6, 9.",
+					"check": "36/4/3 = 3"
 				},
 				{
 					"ask": "Each circle = 10 points. A row has 3 and a half circles. How many points?",
@@ -3443,10 +3447,11 @@
 					"check": "3*4 = 12"
 				},
 				{
-					"ask": "72 ÷ (4 + 4) = n. What is n?",
-					"answer": "9",
+					"ask": "Kai has 40 dollars and buys 4 books for 7 dollars each. m is the money left. Choose every equation that fits: 40 - 4 × 7 = m, (40 - 4) × 7 = m, m + 4 × 7 = 40, 40 - 7 = m. What is m?",
+					"answer": "40 - 4 × 7 = m and m + 4 × 7 = 40. m is 12.",
 					"from": "g3-m04-l03",
-					"check": "72/(4+4) = 9"
+					"how": "The books cost 28 dollars. What is left and what was spent make 40.",
+					"check": "40-4*7 = 12"
 				},
 				{
 					"ask": "A bolt starts at the 1 on an inch ruler and ends at 3 1/4. Faye says it is 3 1/4 inches long. Is she right?",
@@ -3649,11 +3654,11 @@
 					"check": "600-551 = 49"
 				},
 				{
-					"ask": "A juggling set has 4 clubs and 3 rings. How many pieces are in 8 sets?",
-					"answer": "56 pieces",
+					"ask": "There are 2 boxes with 36 beads in each. 8 friends share all the beads equally. How many beads does each friend get?",
+					"answer": "9 beads",
 					"from": "g3-m04-l02",
-					"how": "4 + 3 = 7 pieces in one set. Then 8 × 7 = 56.",
-					"check": "8*(4+3) = 56"
+					"how": "First 36 + 36 = 72 beads. Then 72 ÷ 8 = 9.",
+					"check": "(36+36)/8 = 9"
 				},
 				{
 					"ask": "A tray holds 6 cupcakes, and 1 has sprinkles. What fraction does not have sprinkles?",
@@ -3999,10 +4004,11 @@
 		{
 			"problems": [
 				{
-					"ask": "9 × 8 = 9 × 5 + 9 × __ . Find the area of a 9 by 8 rectangle.",
-					"answer": "3, and the area is 72 square units",
+					"ask": "A floor is 7 feet by 12 feet. Choose every expression that gives its area: 7 × 10 + 7 × 2, 7 × 10 + 2, 7 × 6 + 7 × 6, 7 + 12.",
+					"answer": "7 × 10 + 7 × 2 and 7 × 6 + 7 × 6. Both make 84 square feet.",
 					"from": "g3-m09-l05",
-					"check": "9*5+9*3 = 72"
+					"how": "Each one splits the side of 12 into two parts and keeps the 7 for both parts.",
+					"check": "7*10+7*2 = 7*6+7*6"
 				},
 				{
 					"ask": "600 - 148 = ?",
@@ -4149,10 +4155,11 @@
 					"check": "7+7+1 = 15"
 				},
 				{
-					"ask": "7 × 6 = 7 × 5 + 7 × __ = ?",
-					"answer": "1, and the product is 42",
+					"ask": "Jo says (3 × 6) + (4 × 6) = 12 × 6, because 3 × 4 = 12. Is Jo right? Explain with rows of dots.",
+					"answer": "No. 3 rows of 6 and 4 more rows of 6 make 7 rows of 6, so it is 7 × 6 = 42.",
 					"from": "g3-m01-l06",
-					"check": "7*5+7*1 = 42"
+					"how": "You add the rows. You don't multiply them.",
+					"check": "3*6+4*6 = 7*6"
 				},
 				{
 					"ask": "How much bigger is the area of a 3 by 3 square than a 2 by 4 rectangle, in unit squares?",
@@ -4432,10 +4439,11 @@
 					"check": "14+9+7 = 30"
 				},
 				{
-					"ask": "A playing card is about 3 inches by 4 inches. What is its area?",
-					"answer": "About 12 square inches",
+					"ask": "A red rug is 6 by 8 feet. A blue rug is 7 by 7 feet. Zoe says they cover the same area, because 6 + 8 = 7 + 7. Is Zoe right?",
+					"answer": "No. The red rug covers 48 square feet and the blue rug covers 49, so the blue one covers 1 square foot more.",
 					"from": "g3-m09-l04",
-					"check": "3*4 = 12"
+					"how": "Area is rows of squares, so multiply the sides.",
+					"check": "7*7-6*8 = 1"
 				},
 				{
 					"ask": "A 2 by 6 rectangle is split into 4 parts of 3 squares. Two parts are L shapes and two are strips. Is each part 1/4 of the area?",
@@ -4881,10 +4889,11 @@
 					"check": "41+4 = 45"
 				},
 				{
-					"ask": "Fill in: ?/3 = 2",
-					"answer": "6",
+					"ask": "Choose every fraction that equals 2: 2/2, 4/2, 8/4, 6/4, 12/6.",
+					"answer": "4/2, 8/4 and 12/6",
 					"from": "g3-m06-l05",
-					"check": "2*3 = 6"
+					"how": "2/2 is 1 whole, and 6/4 is between 1 and 2.",
+					"check": "4/2+8/4+12/6 = 6"
 				},
 				{
 					"ask": "To the nearest quarter inch, how long is a key that ends just past the 2 1/4 mark?",

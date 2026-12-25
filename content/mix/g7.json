@@ -2619,11 +2619,11 @@
 					"check": "60/4 = 0.25*60"
 				},
 				{
-					"ask": "Factor 18a − 27.",
-					"answer": "9(2a − 3)",
+					"ask": "Each side of a square is x + 3. Choose every expression for its perimeter: 4x + 12, 4(x + 3), 4x + 3, 2(2x + 6).",
+					"answer": "4x + 12, 4(x + 3) and 2(2x + 6)",
 					"from": "g7-m05-l04",
-					"how": "The greatest common factor is 9.",
-					"check": "18*4-27 = 9*(2*4-3)"
+					"how": "Try x = 1. The side is 4, so the perimeter must be 16.",
+					"check": "4*1+12 = 2*(2*1+6)"
 				},
 				{
 					"ask": "A swimming pool 1.8 meters deep loses 4 cm of water a day for 9 days, then rain adds 11 cm. How deep is it now?",
@@ -3607,11 +3607,10 @@
 					"check": "180-38 = 142"
 				},
 				{
-					"ask": "A brick is 20 cm by 10 cm by 6 cm. A saw cuts it parallel to its 20 cm by 6 cm side. What is the area of the cut face?",
-					"answer": "120 square cm",
+					"ask": "Choose every true sentence. A: A cylinder cut parallel to its base gives a circle. B: A cylinder cut straight down can give a triangle. C: A cone cut straight down through its tip gives a triangle. D: A cone cut parallel to its base gives a circle as big as the base.",
+					"answer": "A and C",
 					"from": "g7-m07-l06",
-					"how": "The slice matches the face: 20 × 6.",
-					"check": "20*6 = 120"
+					"how": "A straight-down cut of a cylinder is a rectangle. A cone gets narrower, so its circles are smaller than the base."
 				},
 				{
 					"ask": "A goat is tied to a post by a 7-meter rope. How much grass can it reach? Use 22/7 for π.",
@@ -3920,11 +3919,11 @@
 					"check": "200/32 = 6.25"
 				},
 				{
-					"ask": "Solve 5 − 2x ≥ 11.",
-					"answer": "x ≤ −3",
+					"ask": "Choose every number that makes −3x + 5 ≤ 14 true: −4, −3, 0, 2.",
+					"answer": "−3, 0 and 2",
 					"from": "g7-m06-l05",
-					"how": "−2x ≥ 6, and dividing by −2 reverses the sign.",
-					"check": "5-2*(-3) = 11"
+					"how": "Take away 5: −3x ≤ 9. Dividing by −3 turns the sign around: x ≥ −3. Check −4: 12 + 5 = 17, which is too big.",
+					"check": "-3*(-3)+5 = 14"
 				},
 				{
 					"ask": "Two angles on a line are (6x)° and (3x)°. Tobias says the answer is 20. The question was \"How big is the larger angle?\" What did Tobias do wrong?",
@@ -4262,10 +4261,11 @@
 					"check": "2*(12*5+12*4+5*4) = 256"
 				},
 				{
-					"ask": "A box is 9 cm by 7 cm by 2 cm. List the three different slices you get by cutting parallel to its faces.",
-					"answer": "9 by 7, 9 by 2 and 7 by 2 rectangles",
+					"ask": "A can is 10 cm across and 12 cm tall. What do you get if you slice it parallel to its bottom? Straight down through the middle?",
+					"answer": "A circle 10 cm across. A rectangle 10 cm by 12 cm.",
 					"from": "g7-m07-l06",
-					"how": "Each slice matches the face it is parallel to."
+					"how": "The can has a curved side, but a straight-down cut meets it in two straight lines.",
+					"check": "10*12 = 120"
 				},
 				{
 					"ask": "Six random samples of 25 voters gave 52%, 44%, 60%, 48%, 56% and 52% for a new park. What is a good estimate, and what is the range of the results?",
@@ -4584,11 +4584,11 @@
 					"from": "g6-m10-l01"
 				},
 				{
-					"ask": "Hens weigh a mean of 2.4 kg and ducks a mean of 3.2 kg. Both MADs are 0.4 kg. How many MADs apart are they?",
-					"answer": "2 MADs",
+					"ask": "Goals on Team A: 2, 3, 3, 4, 8. On Team B: 4, 4, 5, 5, 6. Choose every true sentence. A: B's mean is greater. B: A's range is greater. C: Every B player scored more than every A player. D: The medians are the same.",
+					"answer": "A and B",
 					"from": "g7-m09-l05",
-					"how": "0.8 ÷ 0.4. It is a noticeable separation, with some overlap.",
-					"check": "(3.2-2.4)/0.4 = 2"
+					"how": "The means are 4 and 4.8, the ranges are 6 and 2, and the medians are 3 and 5. The A player with 8 beats everyone on B.",
+					"check": "(4+4+5+5+6)/5-(2+3+3+4+8)/5 = 0.8"
 				},
 				{
 					"ask": "Solve (5/2)(x − 4) = −15.",
@@ -4937,11 +4937,11 @@
 					"check": "9/12 = 0.75"
 				},
 				{
-					"ask": "A plant's height went up 40% to 63 cm. How tall was it before?",
-					"answer": "45 cm",
+					"ask": "One farm picks 240 pounds of berries. Another picks 35% more. Both sell them all at $4.50 a pound. How much money do the two farms take in together?",
+					"answer": "$2,538",
 					"from": "g7-m02-l04",
-					"how": "63 ÷ 1.4.",
-					"check": "63/1.4 = 45"
+					"how": "The second farm picks 240 × 1.35 = 324 pounds. Together that is 564 pounds.",
+					"check": "(240+240*1.35)*4.5 = 2538"
 				},
 				{
 					"ask": "You roll two number cubes. List the outcomes with a sum of 10. How many outcomes are there in the whole table?",
@@ -5022,11 +5022,11 @@
 					"how": "This is like sample size."
 				},
 				{
-					"ask": "A half-circle fan has a radius of 22 cm. How much cloth is on one side? Use 3.14 for π.",
-					"answer": "About 759.88 square cm",
+					"ask": "A big circle has a radius of 12 cm. Two equal small circles sit side by side inside it. They touch each other at its center, and each touches its edge. What is the radius of a small circle? What area of the big circle do they leave uncovered, in terms of π?",
+					"answer": "6 cm. 72π square cm.",
 					"from": "g7-m08-l03",
-					"how": "Half of 3.14 × 484.",
-					"check": "3.14*22**2/2 = 759.88"
+					"how": "Each small circle is as wide as the big one's radius. 144π − 36π − 36π = 72π.",
+					"check": "12*12-2*6*6 = 72"
 				},
 				{
 					"ask": "Find −3.6 − (−1.9) − 2.3.",
@@ -5160,11 +5160,11 @@
 					"check": "-3*(-3)+1 = 10"
 				},
 				{
-					"ask": "A $250 tablet is 12% off, and then 6% tax is added. What do you pay?",
-					"answer": "$233.20",
+					"ask": "A jacket is $63 after 30% off. Sales tax is 8%. What was the first price? How much does the sale save you in all, with the tax counted?",
+					"answer": "The first price was $90. You save $29.16.",
 					"from": "g7-m02-l03",
-					"how": "250 × 0.88 = 220, then 220 × 1.06.",
-					"check": "250*0.88*1.06 = 233.2"
+					"how": "63 is 70% of the first price, and 63 ÷ 0.7 = 90. Without the sale you'd pay 90 × 1.08 = $97.20. With it you pay 63 × 1.08 = $68.04.",
+					"check": "90*1.08-63*1.08 = 29.16"
 				},
 				{
 					"ask": "A cube numbered 1 to 6 was rolled 300 times and showed a 6 on 88 rolls. What would you expect from a fair cube? What do you think about this one?",
