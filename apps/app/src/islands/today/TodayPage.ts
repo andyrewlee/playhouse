@@ -464,7 +464,7 @@ export const TodayPageNoDeps = Html.component({
 				: null,
 
 			note,
-			EveryoneToday(h, { key: "everyone", props: { today } }),
+			EveryoneToday(h, { key: "everyone", props: { today, firstWeek } }),
 			DayList(
 				h,
 				day,

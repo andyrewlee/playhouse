@@ -789,7 +789,8 @@ export function habitsOf(
 		writing(grade, weekday),
 		{
 			id: "own-reading",
-			title: "Reading on their own",
+			// a young reader reads aloud to the grown-up, so it isn't work to do alone
+			title: grade <= 2 ? "Your child reads to you" : "Reading on their own",
 			minutes: grade <= 2 ? 15 : grade <= 5 ? 25 : 30,
 			subject: "english",
 			text:
@@ -1231,7 +1232,7 @@ const HABIT_NAMES: Readonly<Record<string, string>> = {
 	mix: "Weekly math mix",
 	write: "Writing",
 	letters: "Handwriting",
-	"own-reading": "Reading on their own",
+	"own-reading": "Reading a book",
 	"read-aloud": "Read aloud together",
 	song: "A song or a rhyme",
 	make: "Art or music",

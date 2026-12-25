@@ -152,7 +152,11 @@ const withTicks = (
 
 export const EveryoneTodayNoDeps = Html.component({
 	name: "EveryoneToday",
-	props: Schema.Struct({ today: Schema.String }),
+	props: Schema.Struct({
+		today: Schema.String,
+		/** The kid in use has only just begun, so their list under the card is a short one. */
+		firstWeek: Schema.Boolean,
+	}),
 	model: Schema.Struct({
 		/** The other kids' days, once the server has said. */
 		days: Schema.NullOr(Days),
@@ -259,6 +263,12 @@ export const EveryoneTodayNoDeps = Html.component({
 						: `No one to teach alone today. Together: ${duration(all.sharing)}.`,
 				),
 			),
+			h.props.firstWeek &&
+				sx(h.p, undefined, styles.order)
+					.key("first-week")
+					.children(
+						"This is a full day. In your first week, each child's first lessons and one read-aloud for all are enough.",
+					),
 			steps.length > 0 && sx(h.p, undefined, styles.order).key("order").children(steps.join(" ")),
 			sx(h.div, undefined, styles.kids).children(
 				all.kids.map((kid) =>
@@ -305,7 +315,9 @@ export const EveryoneTodayNoDeps = Html.component({
 					),
 			model.failed !== null && h.p.key("failed").attr("role", "alert").children(model.failed),
 			sx(h.p, undefined, ps.small, ps.muted, styles.foot).children(
-				"Too much for one day? Keep each child's math and reading and one read-aloud for all, and let the rest wait. ",
+				h.props.firstWeek
+					? null
+					: "Too much for one day? Keep each child's math and reading and one read-aloud for all, and let the rest wait. ",
 				h.a.attr("href", "#/help?at=help-more").children("Teaching two or three at once"),
 			),
 		)

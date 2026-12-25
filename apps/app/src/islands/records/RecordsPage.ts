@@ -321,38 +321,43 @@ export const RecordsPageNoDeps = Html.component({
 					"Secure means the child did it without help, on more than one day.",
 				),
 			sx(h.h2, undefined, ps.sectionTitle).children("How the checks went"),
-			Table(h, {
-				label: "How the checks went",
-				empty: "Unit checks and the year-end check show here once you mark their questions.",
-				density: "compact",
-				rows: checks,
-				rowKey: (r) => r.id,
-				columns: [
-					{
-						key: "check",
-						heading: "Check",
-						rowHeader: true,
-						cell: (r) =>
-							r.unit === null
-								? `${LEVEL_NAMES[r.level]}, year-end check`
-								: `${LEVEL_NAMES[r.level]}, ${fillText(r.unit, name)}`,
-					},
-					{ key: "subject", heading: "Subject", cell: (r) => SUBJECT_NAMES[r.subject] },
-					...(["got-it", "emerging", "not-yet"] as const).map((status) => ({
-						key: status,
-						heading: STATUS_LABEL[status],
-						numeric: true,
-						cell: (r: (typeof checks)[number]) => String(r.counts[status]),
-					})),
-					{
-						key: "marked",
-						heading: "Asked",
-						numeric: true,
-						cell: (r) =>
-							`${r.counts["got-it"] + r.counts.emerging + r.counts["not-yet"]} of ${r.of}`,
-					},
-				],
-			}),
+			// said in a line of its own: inside the table, wider than a phone, it was cut off
+			checks.length === 0 &&
+				sx(h.p, undefined, ps.muted)
+					.key("no-checks")
+					.children("Unit checks and the year-end check show here once you mark their questions."),
+			checks.length > 0 &&
+				Table(h, {
+					label: "How the checks went",
+					density: "compact",
+					rows: checks,
+					rowKey: (r) => r.id,
+					columns: [
+						{
+							key: "check",
+							heading: "Check",
+							rowHeader: true,
+							cell: (r) =>
+								r.unit === null
+									? `${LEVEL_NAMES[r.level]}, year-end check`
+									: `${LEVEL_NAMES[r.level]}, ${fillText(r.unit, name)}`,
+						},
+						{ key: "subject", heading: "Subject", cell: (r) => SUBJECT_NAMES[r.subject] },
+						...(["got-it", "emerging", "not-yet"] as const).map((status) => ({
+							key: status,
+							heading: STATUS_LABEL[status],
+							numeric: true,
+							cell: (r: (typeof checks)[number]) => String(r.counts[status]),
+						})),
+						{
+							key: "marked",
+							heading: "Asked",
+							numeric: true,
+							cell: (r) =>
+								`${r.counts["got-it"] + r.counts.emerging + r.counts["not-yet"]} of ${r.of}`,
+						},
+					],
+				}),
 			checks.length > 0 &&
 				sx(h.p, undefined, ps.small, ps.muted).children(
 					"The number of questions, marked at home by the grown-up who teaches. The latest answer this school year counts.",

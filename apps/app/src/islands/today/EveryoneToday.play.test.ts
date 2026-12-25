@@ -93,7 +93,7 @@ describe("everyone's day on Today", () => {
 		const { registry, layer } = open()
 		await Effect.runPromise(
 			Effect.gen(function* () {
-				const play = yield* HtmlPlay.make(EveryoneToday, { today: TODAY })
+				const play = yield* HtmlPlay.make(EveryoneToday, { today: TODAY, firstWeek: false })
 				yield* wait
 				yield* play.expect(ALOUD).toExist()
 				yield* play.click(ALOUD)
@@ -118,7 +118,7 @@ describe("everyone's day on Today", () => {
 		registry.set(settingsAtom, { ...withSetup(DEFAULT_SETTINGS, { level: "k1" }), name: "Wren" })
 		await Effect.runPromise(
 			Effect.gen(function* () {
-				const play = yield* HtmlPlay.make(EveryoneToday, { today: TODAY })
+				const play = yield* HtmlPlay.make(EveryoneToday, { today: TODAY, firstWeek: false })
 				yield* wait
 				yield* play.expect(ALOUD).toExist()
 				yield* play
@@ -128,11 +128,23 @@ describe("everyone's day on Today", () => {
 		)
 	})
 
+	test("in the first week it says that less is enough, as the list under it does", async () => {
+		const { layer } = open()
+		await Effect.runPromise(
+			Effect.gen(function* () {
+				const play = yield* HtmlPlay.make(EveryoneToday, { today: TODAY, firstWeek: true })
+				yield* wait
+				yield* play.expect(Locator.text("In your first week", { exact: false })).toExist()
+				yield* play.expect(Locator.text("Too much for one day?", { exact: false })).toHaveCount(0)
+			}).pipe(Effect.provide(layer), Effect.scoped),
+		)
+	})
+
 	test("a tick for one child is never put in the other's record", async () => {
 		const { registry, layer } = open()
 		await Effect.runPromise(
 			Effect.gen(function* () {
-				const play = yield* HtmlPlay.make(EveryoneToday, { today: TODAY })
+				const play = yield* HtmlPlay.make(EveryoneToday, { today: TODAY, firstWeek: false })
 				yield* wait
 				yield* play.click(tick("Done, Ivy: Quick practice"))
 				yield* wait
@@ -148,7 +160,7 @@ describe("everyone's day on Today", () => {
 		const { layer } = open()
 		await Effect.runPromise(
 			Effect.gen(function* () {
-				const play = yield* HtmlPlay.make(EveryoneToday, { today: TODAY })
+				const play = yield* HtmlPlay.make(EveryoneToday, { today: TODAY, firstWeek: false })
 				yield* wait
 				yield* play.expect(tick("Done, Ivy: Quick practice")).toExist()
 				yield* play.expect(tick("Done, Wren: Handwriting")).toBeAbsent()
@@ -161,7 +173,7 @@ describe("everyone's day on Today", () => {
 		const { layer } = open()
 		await Effect.runPromise(
 			Effect.gen(function* () {
-				const play = yield* HtmlPlay.make(EveryoneToday, { today: TODAY })
+				const play = yield* HtmlPlay.make(EveryoneToday, { today: TODAY, firstWeek: false })
 				yield* wait
 				down = "puts"
 				yield* play.click(tick("Done, Ivy: Quick practice"))
@@ -179,7 +191,7 @@ describe("everyone's day on Today", () => {
 		down = "all"
 		await Effect.runPromise(
 			Effect.gen(function* () {
-				const play = yield* HtmlPlay.make(EveryoneToday, { today: TODAY })
+				const play = yield* HtmlPlay.make(EveryoneToday, { today: TODAY, firstWeek: false })
 				yield* wait
 				down = null
 				yield* play.click(HtmlLocator.role("button", { name: "Try again" }))
@@ -194,7 +206,7 @@ describe("everyone's day on Today", () => {
 		const { layer } = open()
 		await Effect.runPromise(
 			Effect.gen(function* () {
-				const play = yield* HtmlPlay.make(EveryoneToday, { today: TODAY })
+				const play = yield* HtmlPlay.make(EveryoneToday, { today: TODAY, firstWeek: false })
 				yield* play.expect(card).toBeAbsent()
 			}).pipe(Effect.provide(layer), Effect.scoped),
 		)
