@@ -31,7 +31,7 @@ About 10 minutes.
 
 ### Account 1: Wolves Return to Yellowstone
 
-Yellowstone, the first national park in the world, was once home to gray wolves. But by the 1920s, people had hunted and trapped them until none were left in the park. Without wolves, the elk herds grew large. Elk crowded along rivers and streams and ate young willow and aspen trees down to stubs.
+Yellowstone, often called the first national park in the world, was once home to gray wolves. But by the 1920s, people had hunted and trapped them until none were left in the park. Without wolves, the elk herds grew large. Elk crowded along rivers and streams and ate young willow and aspen trees down to stubs.
 
 In 1995 and 1996, wildlife workers brought gray wolves from Canada and released them in Yellowstone. The wolves formed packs, raised pups and spread across the park.
 

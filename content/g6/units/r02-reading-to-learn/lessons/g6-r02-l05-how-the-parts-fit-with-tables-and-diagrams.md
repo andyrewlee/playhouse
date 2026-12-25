@@ -45,7 +45,7 @@ How do you float a boat uphill? The canal's answer was the lock, a chamber with 
 
 #### The wedding of the waters
 
-On October 26, 1825, the canal opened. Governor Clinton boarded a boat called the Seneca Chief at Buffalo and traveled the whole route to Albany, then down the Hudson River to New York City. Along the way, cannons placed within earshot of one another fired one after another to pass the news across the state in less than an hour and a half. On November 4, in New York Harbor, Clinton poured a barrel of water from Lake Erie into the Atlantic Ocean. People called it the Wedding of the Waters.
+On October 26, 1825, the canal opened. Governor Clinton boarded a boat called the Seneca Chief at Buffalo and traveled the whole route to Albany, then down the Hudson River to New York City. Along the way, cannons placed within earshot of one another fired one after another to pass the news across the state in about an hour and a half. On November 4, in New York Harbor, Clinton poured a barrel of water from Lake Erie into the Atlantic Ocean. People called it the Wedding of the Waters.
 
 #### What changed
 

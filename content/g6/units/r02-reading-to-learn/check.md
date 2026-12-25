@@ -35,7 +35,7 @@ In February 1941, the team tried to cure a patient with penicillin for the first
 
 #### From Oxford to Peoria
 
-World War II was raging, and British factories were busy making supplies for the war. So in 1941, Florey and Heatley flew to the United States to look for help. At a government laboratory in Peoria, Illinois, scientists found that the mold grew far better in large tanks fed with corn steep liquor, a leftover liquid from making cornstarch. Then, in 1943, a laboratory worker brought in a moldy cantaloupe from a Peoria market. Its mold made far more penicillin than Fleming's. With these improvements, drug companies began producing penicillin in enormous amounts. By the D-Day landings in June 1944, there was enough to treat wounded soldiers on a large scale.
+World War II was raging, and British factories were busy making supplies for the war. So in 1941, Florey and Heatley flew to the United States to look for help. At a government laboratory in Peoria, Illinois, scientists found that the mold grew far better in large tanks fed with corn steep liquor, a leftover liquid from making cornstarch. Then, in 1943, a moldy cantaloupe from a Peoria market was brought to the laboratory. Its mold made far more penicillin than Fleming's. With these improvements, drug companies began producing penicillin in enormous amounts. By the D-Day landings in June 1944, there was enough to treat wounded soldiers on a large scale.
 
 #### Seeing the molecule
 
