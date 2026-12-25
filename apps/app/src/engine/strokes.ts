@@ -194,6 +194,54 @@ export const glyphOf = (sign: string): Glyph | undefined => {
 	return row && { width: row[0], strokes: row[1] }
 }
 
+/** Points along a stroke, close enough together to see how much of it was followed. */
+const along = (stroke: Stroke): Point[] =>
+	stroke.flatMap(([x, y], i) => {
+		const from = stroke[i - 1]
+		if (!from) return [[x, y] as const]
+		const n = Math.max(1, Math.ceil(Math.hypot(x - from[0], y - from[1]) / 6))
+		return Array.from({ length: n }, (_, k): Point => {
+			const t = (k + 1) / n
+			return [from[0] + (x - from[0]) * t, from[1] + (y - from[1]) * t]
+		})
+	})
+
+const nearLine = ([x, y]: Point, a: Point, b: Point, reach: number): boolean => {
+	const [dx, dy] = [b[0] - a[0], b[1] - a[1]]
+	const long = dx * dx + dy * dy
+	const t = long === 0 ? 0 : Math.min(1, Math.max(0, ((x - a[0]) * dx + (y - a[1]) * dy) / long))
+	return Math.hypot(x - a[0] - dx * t, y - a[1] - dy * t) <= reach
+}
+
+/** How much of a stroke has to be followed: small hands cut corners. */
+const ENOUGH = 0.85
+
+/**
+ * How many strokes are drawn, in order from the first: a stroke is drawn when most of it
+ * has a line within `reach`, and the line gets to its end. A child who lifts the pencil halfway goes on with the same stroke, and
+ * what is drawn for one stroke doesn't count again for the next, which may run right beside it.
+ */
+export function strokesDrawn(
+	strokes: readonly Stroke[],
+	lines: readonly (readonly Point[])[],
+	reach: number,
+): number {
+	let done = 0
+	let points = along(strokes[0] ?? [])
+	let met = new Set<number>()
+	for (const line of lines)
+		for (const [i, to] of line.entries()) {
+			if (done === strokes.length) return done
+			const near = (p: Point) => nearLine(p, line[i - 1] ?? to, to, reach)
+			for (const [k, p] of points.entries()) if (near(p)) met.add(k)
+			// a round letter ends where it starts, so being there counts only once the way round is done
+			if (met.size < points.length * ENOUGH || !near(points.at(-1)!)) continue
+			points = along(strokes[++done] ?? [])
+			met = new Set()
+		}
+	return done
+}
+
 const BETWEEN = 0.55
 const SPACE = 0.9
 

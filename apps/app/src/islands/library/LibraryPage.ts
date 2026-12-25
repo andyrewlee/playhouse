@@ -3,7 +3,13 @@
  * (lessons, games, activities, worksheets, checks), or look for words or a Common Core code. The
  * choices are the address, so a parent can go back to them, keep them or send them.
  */
-import { LEVEL_IDS, normalizeStandard, prekStandard, type LevelId } from "@playhouse/curriculum"
+import {
+	LEVEL_IDS,
+	normalizeStandard,
+	prekStandard,
+	type CourseLesson,
+	type LevelId,
+} from "@playhouse/curriculum"
 import type { LibraryIndex } from "@playhouse/content/library"
 import { LEVEL_NAMES } from "@playhouse/family/api"
 import { Badge } from "@playhouse/uicontext/Badge"
@@ -39,8 +45,9 @@ import {
 import { fillText } from "../../course/personalize"
 import { standardInfo } from "../../engine/standards"
 import { touchedSet } from "../../parent/plan"
+import { daysOf } from "../../parent/year"
 import { isCodeQuery } from "../../parent/search"
-import { Attempts, Played, Settings } from "../atoms"
+import { Attempts, Log, Played, Settings } from "../atoms"
 import { sx } from "../sx"
 
 const Grade = Schema.Literals(LEVEL_IDS)
@@ -244,7 +251,7 @@ export const LibraryPageNoDeps = Html.component({
 	}),
 	message: LibraryMessage,
 	events: LibraryEvents,
-	reads: { settings: Settings, attempts: Attempts, played: Played },
+	reads: { settings: Settings, attempts: Attempts, played: Played, log: Log },
 }).make({
 	init: ($) => $.set({ index: null, failed: false, shown: PAGE }).run(LoadLibrary.make({})),
 	update: {
@@ -261,7 +268,7 @@ export const LibraryPageNoDeps = Html.component({
 	},
 	view: (h, model) => {
 		const ask = h.props
-		const { settings, attempts, played } = h.reads
+		const { settings, attempts, played, log } = h.reads
 		return sx(h.div, undefined, ps.page, styles.page).children(
 			PageHeader(h, {
 				title: ask.q ? `Results for “${ask.q}”` : "Library",
@@ -282,6 +289,7 @@ export const LibraryPageNoDeps = Html.component({
 					? SkeletonList(h, { label: "Loading the library", shape: "rows", count: 8 })
 					: Results(h, ask, model.index as LibraryIndex, model.shown, {
 							done: touchedSet(attempts, played),
+							marked: new Set(log.map((e) => e.key)),
 							name: settings.name.trim(),
 						}),
 		)
@@ -327,7 +335,10 @@ function Filters(h: H, ask: Ask) {
 }
 
 interface Reader {
+	/** Lessons played or answered. */
 	readonly done: ReadonlySet<string>
+	/** What was marked done, day by day. */
+	readonly marked: ReadonlySet<string>
 	readonly name: string
 }
 
@@ -420,10 +431,23 @@ function UnitGroup(h: H, { unit, items }: Group, ask: Ask, reader: Reader) {
 		)
 }
 
-function Row(h: H, item: Item, { done, name }: Reader) {
+/** "Done" once every day of the lesson is, or how far it is. */
+const standingOf = (
+	lesson: Pick<CourseLesson, "id" | "sessions">,
+	{ done, marked }: Pick<Reader, "done" | "marked">,
+): string | null => {
+	const days = daysOf(lesson, marked)
+	if (days.done === days.of) return "Done"
+	if (days.done > 0) return `${days.done} of ${days.of} days done`
+	return done.has(lesson.id) ? "Done" : null
+}
+
+function Row(h: H, item: Item, reader: Reader) {
+	const { name } = reader
 	const edit = item.lesson === null ? undefined : FAMILY?.lessons[item.lesson]
 	const lesson = item.lesson === null ? undefined : COURSE.lessons.get(item.lesson)
 	const extra = lesson !== undefined && isExtra(lesson)
+	const standing = lesson === undefined ? null : standingOf(lesson, reader)
 	return sx(h.li, undefined, styles.row)
 		.key(item.id)
 		.children(
@@ -435,13 +459,14 @@ function Row(h: H, item: Item, { done, name }: Reader) {
 				.children(
 					sx(h.span, undefined, styles.title).children(
 						fillText(item.title, name),
-						(edit !== undefined || extra || (item.lesson !== null && done.has(item.lesson))) &&
+						(edit !== undefined || extra || standing !== null) &&
 							sx(h.span, undefined, styles.marks).children(
 								edit !== undefined && Badge(h, { tone: "accent" }).children("Personalized"),
 								extra && Badge(h, {}).children(EXTRA_LABEL),
-								item.lesson !== null &&
-									done.has(item.lesson) &&
-									Badge(h, { tone: "success" }).children("Done"),
+								standing !== null &&
+									Badge(h, standing === "Done" ? { tone: "success" } : { tone: "info" }).children(
+										standing,
+									),
 							),
 					),
 					sx(h.span, undefined, styles.codes).children(

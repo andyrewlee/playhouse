@@ -14,7 +14,6 @@ import {
 } from "@playhouse/curriculum"
 import { Button } from "@playhouse/uicontext/Button"
 import { PageHeader } from "@playhouse/uicontext/PageHeader"
-import { SegmentedControl } from "@playhouse/uicontext/SegmentedControl"
 import { color, corner, font, space, weight } from "@playhouse/uicontext/tokens.stylex"
 import * as stylex from "@stylexjs/stylex"
 import { Effect, Schema } from "effect"
@@ -26,6 +25,7 @@ import { lessonPath } from "../../course/paths"
 import { Crumbs } from "../shared/Crumbs"
 import { ModelArt } from "../shared/Pic"
 import { NotFoundEvents, NotFoundView } from "../course/NotFoundPage"
+import { ChoiceRow } from "../shared/ChoiceRow"
 import { sx } from "../sx"
 
 export const FreshMessage = UiSchema.TaggedEnum({
@@ -383,7 +383,7 @@ export const FreshPageNoDeps = Html.component({
 				"Name: ______________________________",
 			),
 			sx(h.div, undefined, styles.bar).children(
-				SegmentedControl(h, {
+				ChoiceRow(h, {
 					label: "How hard",
 					value: model.step,
 					options: STEPS,

@@ -20,7 +20,9 @@ import { Html } from "effect/ui/html"
 import { levelsForPage } from "../course/parts"
 import { touchedSet } from "../parent/plan"
 import { hrefOf } from "../router"
+import { Cover } from "../account/Account"
 import { AccountNotice } from "../islands/account/AccountNotice"
+import { Covered } from "../islands/account/Covered"
 import { Attempts, Played, Settings } from "../islands/atoms"
 import { BreakReminder } from "./BreakReminder"
 import { LevelGate } from "./LevelGate"
@@ -81,7 +83,7 @@ export const App = Html.component({
 	props: AppState,
 	model: AppState,
 	message: AppMessage,
-	reads: { settings: Settings, attempts: Attempts, played: Played },
+	reads: { settings: Settings, attempts: Attempts, played: Played, cover: Cover },
 }).make({
 	init: ($) => ({ route: $.props.route, visit: $.props.visit }),
 	update: {
@@ -98,7 +100,7 @@ export const App = Html.component({
 		),
 	],
 	view: (h, model) => {
-		const { settings, attempts, played } = h.reads
+		const { settings, attempts, played, cover } = h.reads
 		const { route } = model
 		const path = pathOf(route)
 		const p = parts(path)
@@ -155,11 +157,15 @@ export const App = Html.component({
 					},
 					onEmit: requested,
 				}),
-				main: h.div
-					.ref(PageRef)
-					.attrs({ id: "main", tabindex: "-1" })
-					.class("app-page", calm)
-					.children([AccountNotice(h, { key: "account", props: {} }), ...page]),
+				main: h.div.children(
+					h.div
+						.key("page")
+						.ref(PageRef)
+						.attrs({ id: "main", tabindex: "-1", inert: cover === null ? undefined : "" })
+						.class("app-page", calm)
+						.children([AccountNotice(h, { key: "account", props: {} }), ...page]),
+					cover !== null && Covered(h, cover),
+				),
 			},
 		})
 	},

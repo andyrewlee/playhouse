@@ -1,6 +1,6 @@
 import { describe, expect, test } from "bun:test"
 import { COURSE } from "../course/data"
-import { glyphOf, strokesFor } from "./strokes"
+import { glyphOf, strokesDrawn, strokesFor, type Point } from "./strokes"
 
 describe("the strokes of letters and numbers", () => {
 	test("every letter and number the course asks a child to trace has its strokes", () => {
@@ -38,5 +38,42 @@ describe("the strokes of letters and numbers", () => {
 		expect(strokesFor("cat")!.width).toBeCloseTo(1 + 1 + 0.8 + 2 * 0.55)
 		expect(strokesFor("cat")!.strokes).toHaveLength(5)
 		expect(strokesFor("?")).toBeUndefined()
+	})
+})
+
+describe("how much of a letter is drawn", () => {
+	const a = strokesFor("a")!.strokes.map((s) => s.map(([x, y]): Point => [x * 55, y * 55]))
+	const [round, stick] = [a[0]!, a[1]!]
+	const half = Math.floor(round.length / 2)
+
+	test("a finger lifted halfway round goes on with the same stroke", () => {
+		expect(strokesDrawn(a, [], 14)).toBe(0)
+		expect(strokesDrawn(a, [round.slice(0, half)], 14)).toBe(0)
+		expect(strokesDrawn(a, [round.slice(0, half), round.slice(half)], 14)).toBe(1)
+		expect(strokesDrawn(a, [round, stick], 14)).toBe(2)
+	})
+	test("a wobbly line counts, and taps and a line elsewhere don't", () => {
+		expect(strokesDrawn(a, [round.map(([x, y], i) => [x + (i % 2 ? 7 : -7), y + 5])], 14)).toBe(1)
+		expect(strokesDrawn(a, [[[70, 40]], [[60, 5]]], 14)).toBe(0)
+		expect(
+			strokesDrawn(
+				a,
+				[
+					[
+						[-60, -60],
+						[-20, -60],
+					],
+				],
+				14,
+			),
+		).toBe(0)
+	})
+	test("every letter and number is finished by following its own strokes", () => {
+		for (const sign of "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789") {
+			const strokes = strokesFor(sign)!.strokes.map((s) =>
+				s.map(([x, y]): Point => [x * 55, y * 55]),
+			)
+			expect(strokesDrawn(strokes, strokes, 14)).toBe(strokes.length)
+		}
 	})
 })

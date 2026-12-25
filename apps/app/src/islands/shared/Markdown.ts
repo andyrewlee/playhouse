@@ -17,7 +17,12 @@ const PHONE = "@media (max-width: 560px)"
 
 const styles = stylex.create({
 	md: { lineHeight: 1.6, maxWidth: "70ch" },
-	heading: { color: "var(--kid-purple)", marginTop: 14, marginInline: 0, marginBottom: 6 },
+	heading: {
+		color: "light-dark(#8a5cc2, #b99ae2)",
+		marginTop: 14,
+		marginInline: 0,
+		marginBottom: 6,
+	},
 	nextHeading: { marginTop: 20 },
 	/** The kit's reset takes every gap and list marker away, which would run a guide's paragraphs together. */
 	after: { marginTop: "0.75em" },

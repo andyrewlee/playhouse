@@ -834,8 +834,9 @@
 	}
 	.sp-build-cell .pic-emoji,
 	.sp-build-cell .pic-svg {
-		font-size: calc(var(--tap) * 0.6);
-		width: calc(var(--tap) * 0.8);
+		/* inside the cell's border and padding, however small a phone makes it */
+		font-size: min(calc(var(--tap) * 0.6), calc((var(--cell, var(--tap)) - 14px) * 0.8));
+		width: min(calc(var(--tap) * 0.8), calc(var(--cell, var(--tap)) - 14px));
 	}
 	.sp-tally {
 		font-size: calc(var(--child-font) * 2);

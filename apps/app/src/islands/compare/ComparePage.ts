@@ -8,7 +8,6 @@ import { Button, ButtonLink } from "@playhouse/uicontext/Button"
 import { Callout } from "@playhouse/uicontext/Callout"
 import { PageHeader } from "@playhouse/uicontext/PageHeader"
 import { Progress } from "@playhouse/uicontext/Progress"
-import { SegmentedControl } from "@playhouse/uicontext/SegmentedControl"
 import { SkeletonList } from "@playhouse/uicontext/Skeleton"
 import { Table } from "@playhouse/uicontext/Table"
 import { color, corner, font, space, weight } from "@playhouse/uicontext/tokens.stylex"
@@ -31,6 +30,7 @@ import {
 	type NationalQuestion,
 } from "../../engine/compare"
 import { AddRound, Rounds, Settings } from "../atoms"
+import { ChoiceRow } from "../shared/ChoiceRow"
 import { sx } from "../sx"
 
 const Subject = Schema.Literals(COMPARE_SUBJECTS)
@@ -438,7 +438,7 @@ export const ComparePageNoDeps = Html.component({
 					? SkeletonList(h, { label: "Loading the questions" })
 					: h.div.children(
 							sx(h.div, undefined, styles.choose).children(
-								SegmentedControl(h, {
+								ChoiceRow(h, {
 									key: "subject",
 									label: "Subject",
 									value: model.subject,
@@ -448,7 +448,7 @@ export const ComparePageNoDeps = Html.component({
 											value: COMPARE_SUBJECTS.find((s) => s === value) ?? "math",
 										}),
 								}),
-								SegmentedControl(h, {
+								ChoiceRow(h, {
 									key: "grade",
 									label: "Test",
 									value: String(grade),

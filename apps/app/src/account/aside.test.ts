@@ -29,6 +29,8 @@ const LOG = [
 let kids: ReturnType<typeof kid>[] = []
 let puts: Array<{ path: string; value: unknown }> = []
 let up = true
+/** How long the server takes over a kid's work. */
+let slow = 0
 
 globalThis.fetch = (async (input: RequestInfo | URL, init?: RequestInit) => {
 	const request = new Request(
@@ -44,7 +46,10 @@ globalThis.fetch = (async (input: RequestInfo | URL, init?: RequestInit) => {
 	if (pathname === "/api/me") return Response.json({ person: ADA, mcp: "http://localhost/mcp" })
 	if (pathname === "/api/family")
 		return Response.json({ person: ADA, kids, agents: [], pictures: [] })
-	if (pathname.endsWith("/state")) return Response.json({})
+	if (pathname.endsWith("/state")) {
+		await sleep(slow)
+		return Response.json({})
+	}
 	if (pathname.endsWith("/version"))
 		return Response.json({
 			mark: "",
@@ -79,6 +84,7 @@ beforeEach(() => {
 	kids = [kid("wren", "Wren", "g1"), kid("ivy", "Ivy", "g6")]
 	puts = []
 	up = true
+	slow = 0
 	localStorage.setItem(STORED.log, JSON.stringify(LOG))
 })
 
@@ -140,6 +146,26 @@ describe("work done before signing in", () => {
 		await act(() => sleep(200))
 		expect(accountNow()).toMatchObject({ device: { kid: "ivy" } })
 		expect(document.querySelector("#main")!.textContent).not.toBe("")
+		await app.unmount()
+	})
+
+	test("while another child's day comes, the page can't be ticked; if it can't come, it goes on", async () => {
+		localStorage.clear()
+		await openAccount()
+		const app = await open()
+		const page = () => document.querySelector("#main")!
+		up = false
+		await press("Teach Ivy now")
+		expect(document.querySelector(".app-cover")).toBeNull()
+		expect(page().hasAttribute("inert")).toBe(false)
+		expect(page().textContent).toContain("Check your connection")
+		up = true
+		slow = 400
+		await press("Teach Ivy now")
+		expect(document.querySelector(".app-cover")?.textContent).toBe("Getting Ivy's day ready...")
+		expect(page().hasAttribute("inert")).toBe(true)
+		await act(() => sleep(600))
+		expect(accountNow()).toMatchObject({ device: { kid: "ivy" } })
 		await app.unmount()
 	})
 

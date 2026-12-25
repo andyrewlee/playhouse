@@ -15,7 +15,6 @@ import {
 import { Badge } from "@playhouse/uicontext/Badge"
 import { PageHeader } from "@playhouse/uicontext/PageHeader"
 import { Progress } from "@playhouse/uicontext/Progress"
-import { SegmentedControl } from "@playhouse/uicontext/SegmentedControl"
 import * as stylex from "@stylexjs/stylex"
 import { Schema } from "effect"
 import { UiSchema } from "effect/ui"
@@ -26,6 +25,7 @@ import { fillText } from "../../course/personalize"
 import { addDays } from "../../engine/mastery"
 import { levelTracks, touchedBefore } from "../../parent/year"
 import { Attempts, Log, Played, Settings } from "../atoms"
+import { ChoiceRow } from "../shared/ChoiceRow"
 import { sx } from "../sx"
 
 export const YearPageMessage = UiSchema.TaggedEnum({ PickedTrack: { track: Schema.String } })
@@ -123,13 +123,16 @@ export const YearPage = Html.component({
 				description: `${LEVEL_NAMES[level]}, in ${YEAR_WEEKS} weeks of 5 days. The weeks are a guide. Nothing here is ever late: Today always has the next thing to do.`,
 			}),
 			tracks.length > 1
-				? SegmentedControl(h, {
-						label: "Subject",
-						value: track.id,
-						options: tracks.map((t) => ({ value: t.id, label: t.name })),
-						onChange: (id) => YearPageMessage.PickedTrack({ track: id }),
-						style: styles.switch,
-					})
+				? sx(h.div, undefined, styles.switch)
+						.key("switch")
+						.children(
+							ChoiceRow(h, {
+								label: "Subject",
+								value: track.id,
+								options: tracks.map((t) => ({ value: t.id, label: t.name })),
+								onChange: (id) => YearPageMessage.PickedTrack({ track: id }),
+							}),
+						)
 				: null,
 			sx(h.p, undefined, ps.muted).children(
 				`${track.name}: ${track.perWeek} ${track.perWeek === 1 ? "day" : "days"} a week${track.perWeek < 5 && track.id !== "world" && track.id !== "lessons" ? ", and practice on the others" : ""}. You are in week ${weekReached(track, done)}.`,

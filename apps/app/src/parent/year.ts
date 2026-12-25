@@ -97,6 +97,16 @@ export const markedLessons = (
 	return doneLessons(tracks, doneKeys(tracks, log))
 }
 
+/** The days of a lesson that were marked done (`marked` has the log's keys), out of all it takes. */
+export const daysOf = (
+	lesson: Pick<CourseLesson, "id" | "sessions">,
+	marked: ReadonlySet<string>,
+): { readonly done: number; readonly of: number } => {
+	const of = Math.max(1, lesson.sessions ?? 1)
+	const days = Array.from({ length: of }, (_, i) => `${lesson.id}:${i + 1}`)
+	return { done: days.filter((key) => marked.has(key)).length, of }
+}
+
 /** Lessons with something played or answered before `day`, outside the Review game. */
 export const touchedBefore = (
 	attempts: readonly Attempt[],

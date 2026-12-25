@@ -29,7 +29,7 @@ import { COURSE, courseLesson, courseUnit } from "../../course/data"
 import { fillText } from "../../course/personalize"
 import { MASTERY_LABEL } from "../../engine/mastery"
 import { masteryMap } from "../../parent/plan"
-import { duration, strandOfId } from "../../parent/year"
+import { daysOf, duration, strandOfId } from "../../parent/year"
 import { Attempts, Log, Settings, ToggleLog } from "../atoms"
 import { sx } from "../sx"
 
@@ -73,6 +73,10 @@ const styles = stylex.create({
 		marginBottom: 12,
 	},
 })
+
+/** "Grade 1, Grade 5 and Grade 6" */
+const inWords = (names: readonly string[]): string =>
+	names.length < 2 ? names.join("") : `${names.slice(0, -1).join(", ")} and ${names.at(-1)}`
 
 /** What a log entry was, in words. */
 export const entryName = (e: LogEntry, name = ""): string =>
@@ -136,12 +140,18 @@ export const RecordsPageNoDeps = Html.component({
 			const lesson = courseLesson(e.key.split(":")[0]!)
 			if (lesson) units.set(lesson.unitId, (units.get(lesson.unitId) ?? new Set()).add(lesson.id))
 		}
+		const marked = new Set(log.map((e) => e.key))
 		const taught = [...units].flatMap(([id, lessons]) => {
 			const unit = courseUnit(id)
 			if (!unit) return []
 			const mastery = masteryMap(unit.lessons, attempts)
 			const secure = unit.lessons.filter((l) => mastery.get(l.id) === "secure").length
-			return [{ id, unit, lessons: lessons.size, secure }]
+			// A lesson of several days is done on its last.
+			const done = unit.lessons.filter((l) => {
+				const days = daysOf(l, marked)
+				return lessons.has(l.id) && days.done === days.of
+			}).length
+			return [{ id, unit, lessons: done, secure }]
 		})
 		// What they were taught that year, not what they are taught now.
 		const levels = new Set(
@@ -154,7 +164,7 @@ export const RecordsPageNoDeps = Html.component({
 		return sx(h.div, undefined, ps.page).children(
 			PageHeader(h, {
 				title: "School records",
-				description: `${name ? `${name}, ` : ""}${[...levels].join(" and ") || LEVEL_NAMES[settings.current.level]}. School year ${year.name}.`,
+				description: `${name ? `${name}, ` : ""}${inWords([...levels]) || LEVEL_NAMES[settings.current.level]}. School year ${year.name}.`,
 				actions: Button(h, { tone: "neutral", emphasis: "soft", style: styles.noPrint })
 					.on("click", RecordsPageMessage.ClickedPrint())
 					.children("Print or save as PDF"),

@@ -50,7 +50,10 @@ const settle = (device: Device): void => {
 	become({ _tag: "SignedIn", device })
 }
 /** Sets the account by hand, for tests. */
-export const pretendAccount = (next: AccountState): void => become(next)
+export const pretendAccount = (next: AccountState): void => {
+	coverWith(null)
+	become(next)
+}
 
 /** The account as the pages read it. */
 export const Account = UiAtom.share(
@@ -63,6 +66,28 @@ export const Account = UiAtom.share(
 		}),
 	),
 	{ name: "Account" },
+)
+
+let cover: string | null = null
+const coverListeners = new Set<() => void>()
+const coverWith = (words: string | null): void => {
+	cover = words
+	for (const listener of coverListeners) listener()
+}
+/**
+ * What the page waits for while another kid's day is brought here, or null. Until then the page still
+ * shows the last kid's day, and nothing ticked on it could be kept for the right one.
+ */
+export const Cover = UiAtom.share(
+	Atom.keepAlive(
+		Atom.make((get): string | null => {
+			const listener = () => get.setSelf(cover)
+			coverListeners.add(listener)
+			get.addFinalizer(() => coverListeners.delete(listener))
+			return cover
+		}),
+	),
+	{ name: "Cover" },
 )
 
 const live = <A, E>(effect: Effect.Effect<A, E, FamilyClient>) =>
@@ -345,6 +370,8 @@ export const leaveAside = Effect.sync(() => {
 /** Puts one kid's work away and takes up another's. Needs the server, so nothing unsent is lost. */
 export const switchKid = (id: string) =>
 	Effect.gen(function* () {
+		const name = (yield* signedIn).family.kids.find((k) => k.id === id)?.name
+		coverWith(name ? `Getting ${name}'s day ready...` : "Getting ready...")
 		yield* send(yield* signedIn, settle)
 		const client = yield* FamilyClient
 		yield* client.family()
@@ -355,7 +382,10 @@ export const switchKid = (id: string) =>
 			location.hash = "#/today"
 		})
 		yield* reload
-	})
+	}).pipe(
+		// When it works the new page takes the cover away; when it doesn't, this page goes on.
+		Effect.onError(() => Effect.sync(() => coverWith(null))),
+	)
 
 /** The course as it now is for this kid, after a change made on this page. */
 export const showVersion = Effect.gen(function* () {

@@ -1,13 +1,13 @@
 /**
  * Trace and draw screens: a pad to draw on with a finger or the mouse. Tracing shows the letter as
  * the strokes a pencil makes (engine/strokes.ts) between writing lines, with a green dot where to
- * start; after each stroke the dot goes to where the next one starts. Clear wipes it. Nothing drawn
+ * start; when a stroke is drawn to its end, the dot goes to where the next one starts. Clear wipes it. Nothing drawn
  * is scored or kept.
  */
 import { Schema } from "effect"
 import { Mount, UiSchema } from "effect/ui"
 import { Html } from "effect/ui/html"
-import { strokesFor, type Point, type Stroke } from "../../engine/strokes"
+import { strokesDrawn, strokesFor, type Point, type Stroke } from "../../engine/strokes"
 import { DrawPoints } from "./Mounts"
 
 /** The pad is 200 across and down; the writing line is at 132, and a tall letter reaches 22. */
@@ -21,6 +21,14 @@ const lay = (width: number) => {
 		Math.round((BASE - y * unit) * 10) / 10,
 	]
 }
+/** How far from a stroke a finger may be, about the width of the road it follows. */
+const REACH = 14
+/** The points of a drawn line, "M10 20 L12 24". */
+const pointsOf = (path: string): Point[] =>
+	path.split(" L").map((at) => {
+		const [x, y] = at.replace("M", "").split(" ").map(Number)
+		return [x ?? 0, y ?? 0]
+	})
 /** A stroke as an SVG path; a dot is a line that goes nowhere, which round ends draw as a dot. */
 const pathOf = (stroke: Stroke) => {
 	const points = stroke.length === 1 ? [stroke[0]!, stroke[0]!] : stroke
@@ -51,7 +59,7 @@ export const DrawPad = Html.component({
 		const letter = glyph === null ? undefined : strokesFor(glyph)
 		const place = lay(letter?.width ?? 1)
 		const strokes = letter?.strokes.map((stroke) => stroke.map(place)) ?? []
-		const start = strokes[model.paths.length]?.[0]
+		const start = strokes[strokesDrawn(strokes, model.paths.map(pointsOf), REACH)]?.[0]
 		return h.div.class("sp-draw").children(
 			h.svg
 				.class("sp-draw-pad")
@@ -115,7 +123,8 @@ export const DrawPad = Html.component({
 					),
 					model.paths.map((d, i) =>
 						h.path.key(`p${i}`).attrs({
-							d,
+							// a tap is a dot
+							d: d.includes("L") ? d : `${d} L${d.slice(1)}`,
 							fill: "none",
 							stroke: "#2E86DE",
 							"stroke-width": "9",
