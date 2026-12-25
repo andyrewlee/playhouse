@@ -89,7 +89,7 @@
       {
         "type": "choose",
         "say": "The question is: Was Ben a good partner? Which comment uses preparation from the text?",
-        "options": [{"text": "I don't know, maybe."}, {"text": "Not at first. The story says he tested one towel, ate four cookies and went home early."}, {"text": "Ben is a funny name."}],
+        "options": [{"text": "Yes, because Ben seems nice."}, {"text": "Not at first. The story says he tested one towel, ate four cookies and went home early."}, {"text": "No, because partners should always share the work."}],
         "answer": 1,
         "hints": [
           "Which comment points to something that happened in the story?",
@@ -100,7 +100,7 @@
       {
         "type": "choose",
         "say": "Someone else is talking, and you have a great idea. What should you do?",
-        "options": [{"text": "Say it loudly right now so you don't forget."}, {"text": "Keep it to yourself forever."}, {"text": "Jot it on a sticky note, wait for a pause, then say: Can I add something?"}],
+        "options": [{"text": "Say it loudly right now so you don't forget."}, {"text": "Give up on it, because someone else is already talking."}, {"text": "Jot it on a sticky note, wait for a pause, then say: Can I add something?"}],
         "answer": 2,
         "hints": [
           "Our rules say one speaker at a time. How can you keep your idea safe while you wait?",

@@ -80,7 +80,7 @@
       {
         "type": "choose",
         "say": "Sam said: Most of the food scraps were vegetable peels, apple cores and leftovers that sat in the fridge too long. Which is the best paraphrase?",
-        "options": [{"text": "Most of the food scraps were vegetable peels, apple cores and leftovers that sat in the fridge too long."}, {"text": "A lot of the food they threw away was peels, cores and old leftovers."}, {"text": "Sam likes apples."}],
+        "options": [{"text": "Most of the food scraps were vegetable peels, apple cores and leftovers that sat in the fridge too long."}, {"text": "A lot of the food they threw away was peels, cores and old leftovers."}, {"text": "All of the food they threw away was vegetable peels."}],
         "answer": 1,
         "hints": [
           "A paraphrase uses your own words but keeps the meaning. Which one is not a copy?",
@@ -102,11 +102,11 @@
       {
         "type": "choose",
         "say": "Dad says: We should start a compost pile. You aren't sure what that means. Which question clarifies?",
-        "options": [{"text": "Can we have pizza tonight?"}, {"text": "That's wrong."}, {"text": "What do you mean by a compost pile? What goes in it?"}],
+        "options": [{"text": "Where should we put the recycling bin?"}, {"text": "I don't think that would work for us."}, {"text": "What do you mean by a compost pile? What goes in it?"}],
         "answer": 2,
         "hints": [
           "A clarifying question asks about the part you don't understand. Which one asks about compost?",
-          "One is off topic and one isn't a question. Which one asks Dad to explain?"
+          "One asks about something else, and one isn't a question. Which one asks Dad to explain?"
         ],
         "praise": "Yes. A specific question clears up the confusing part so everyone understands."
       },
@@ -130,7 +130,7 @@
       {
         "type": "choose",
         "say": "Which comment adds to the discussion and links to what someone else said?",
-        "options": [{"text": "Trash is gross."}, {"text": "I like soccer."}, {"text": "You said food was the biggest part, so maybe we should buy only what we will eat this week."}],
+        "options": [{"text": "I agree with that."}, {"text": "We should all use fewer plastic bags."}, {"text": "You said food was the biggest part, so maybe we should buy only what we will eat this week."}],
         "answer": 2,
         "hints": [
           "A linking comment starts from what another person said. Which one names someone's idea?",
@@ -141,7 +141,7 @@
       {
         "type": "choose",
         "say": "At the end of the discussion, which sentence reviews a key idea and explains how your thinking changed?",
-        "options": [{"text": "I don't know."}, {"text": "I thought recycling was all we needed, but since food was 8 of our 20 pounds, I now think composting matters most."}, {"text": "The end."}],
+        "options": [{"text": "We talked about food, paper, plastic, glass, metal, boxes and compost."}, {"text": "I thought recycling was all we needed, but since food was 8 of our 20 pounds, I now think composting matters most."}, {"text": "I still think the same thing I thought before we started talking."}],
         "answer": 1,
         "hints": [
           "Look for a sentence with what you used to think and what you think now.",

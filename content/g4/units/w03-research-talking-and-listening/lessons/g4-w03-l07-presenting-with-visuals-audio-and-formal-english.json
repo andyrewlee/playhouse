@@ -80,7 +80,7 @@
       {
         "type": "choose",
         "say": "Which is the best opening for a report to the family about beavers?",
-        "options": [{"text": "Um, so, beavers I guess."}, {"text": "Have you ever seen a tree stump chewed into a point? Today I will tell you how beavers live, from their bodies to their homes."}, {"text": "Beavers eat bark."}],
+        "options": [{"text": "So, um, this is my report, and it's about beavers, I guess."}, {"text": "Have you ever seen a tree stump chewed into a point? Today I will tell you how beavers live, from their bodies to their homes."}, {"text": "Beavers eat bark, leaves, twigs and water plants."}],
         "answer": 1,
         "hints": [
           "A good opening catches the listener's interest and names the topic. Which one does both?",
@@ -106,7 +106,7 @@
       {
         "type": "choose",
         "say": "Your main idea is that a lodge keeps beavers safe because its doors are underwater. Which visual helps most?",
-        "options": [{"text": "A sticker of a smiling cartoon beaver"}, {"text": "A photo of your favorite lunch"}, {"text": "A labeled drawing of a lodge, cut in half to show the dry room and the underwater doors"}],
+        "options": [{"text": "A sticker of a smiling cartoon beaver"}, {"text": "A photo of the whole pond, taken from far away"}, {"text": "A labeled drawing of a lodge, cut in half to show the dry room and the underwater doors"}],
         "answer": 2,
         "hints": [
           "A helpful visual shows something about the main idea that is hard to picture from words alone.",
@@ -156,7 +156,7 @@
       {
         "type": "choose",
         "say": "Which way of speaking helps listeners follow your report?",
-        "options": [{"text": "Speak clearly at a steady pace, and pause between sections."}, {"text": "Speak as fast as you can so it is over quickly."}, {"text": "Whisper so you don't bother anyone."}],
+        "options": [{"text": "Speak clearly at a steady pace, and pause between sections."}, {"text": "Speak as fast as you can so it is over quickly."}, {"text": "Read every word off your paper in a quiet voice."}],
         "answer": 0,
         "hints": [
           "Listeners need to hear every word and have time to think. Which choice gives them that?",

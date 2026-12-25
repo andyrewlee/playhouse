@@ -130,7 +130,7 @@
       {
         "type": "choose",
         "say": "Which sentence describes the setting in depth instead of just naming it?",
-        "options": [{"text": "The story happens at a farm."}, {"text": "There is a barn."}, {"text": "The farm at night is dark and stormy, with rain stinging Jonah's cheeks and mud pulling at his boots."}],
+        "options": [{"text": "The story happens at a farm."}, {"text": "There is a barn, a yard and an apple tree."}, {"text": "The farm at night is dark and stormy, with rain stinging Jonah's cheeks and mud pulling at his boots."}],
         "answer": 2,
         "hints": [
           "In depth means more than naming the place. Which sentence tells what it looks and feels like?",

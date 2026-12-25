@@ -31,6 +31,8 @@ Keep a research folder for the aspect map, note cards, category mats, source lis
 - A computer or tablet for searches you do together (lesson 1 and the unit check)
 - A story or chapter book your child has read recently (lesson 3)
 - A short opinion piece from a kids' magazine or newspaper (lesson 4)
+- A cereal box or other food box with claims on it (lesson 4)
+- A bathroom scale (lesson 6)
 - A timer
 - A phone, tablet or computer that can record sound, used with a grown-up (lesson 7 and the unit check)
 - A third person for some discussions and presentations: a sibling, a grandparent on a video call or a friend

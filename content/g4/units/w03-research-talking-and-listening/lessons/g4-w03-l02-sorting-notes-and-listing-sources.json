@@ -132,10 +132,10 @@
       {
         "type": "choose",
         "say": "Which source list line tells a reader enough to find the source again?",
-        "options": [{"text": "Pond Builders, by Lena, library book, page 12"}, {"text": "a book"}, {"text": "the internet"}],
+        "options": [{"text": "Pond Builders, by Lena, library book, page 12"}, {"text": "a library book about beavers"}, {"text": "a website I found on the internet"}],
         "answer": 0,
         "hints": [
-          "Could someone find the exact source from the words a book or the internet?",
+          "Could someone find the exact source if all you wrote was a library book or a website?",
           "A good line has a title, who made it and where to find it. Which one has all three?"
         ],
         "praise": "Right. Title, who made it and where to find it: now anyone can check your facts."

@@ -84,11 +84,11 @@
       {
         "type": "choose",
         "say": "Your topic is beavers. Which list splits it into aspects you could investigate?",
-        "options": [{"text": "Body, homes, food, families"}, {"text": "Beavers, beavers, more beavers"}, {"text": "Beavers, sharks, the moon"}],
+        "options": [{"text": "Body, homes, food, families"}, {"text": "Big beavers, baby beavers, brown beavers"}, {"text": "Beavers, otters, ducks, frogs"}],
         "answer": 0,
         "hints": [
           "An aspect is one part of the same topic. Which list stays on beavers and has different parts?",
-          "One list says the same thing three times, and one jumps to other topics. Which list has four different parts of a beaver's life?"
+          "One list only puts a new describing word on beavers, and one jumps to other animals. Which list has four different parts of a beaver's life?"
         ],
         "praise": "Yes! Each aspect is a different part of the same topic, so together they build a full picture."
       },
