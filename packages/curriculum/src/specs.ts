@@ -13,6 +13,14 @@ import {
 	type PictureName,
 } from "@playhouse/art"
 import * as Schema from "effect/Schema"
+import {
+	CROSSWORD_SIZE,
+	CROSSWORD_WORDS,
+	crosswordLetters,
+	givesAway,
+	layCrossword,
+	type CrosswordWord,
+} from "./crossword"
 import { FRESH_COUNT, freshSkill, MAX_FRESH } from "./fresh"
 import { VisualSchema } from "./visual"
 import type { PlaySpec } from "./play"
@@ -158,6 +166,24 @@ const PageItemSchema = Schema.Union([
 	Schema.Struct({ type: Schema.Literal("trace"), words: list(line(24), 1, 8) }),
 ])
 
+/** What is wrong with a crossword's words, so a puzzle that can't be made is refused with the reason. */
+function wrongIn(words: readonly CrosswordWord[]): string | undefined {
+	const seen = new Set<string>()
+	for (const w of words) {
+		const letters = crosswordLetters(w.word)
+		if (!letters)
+			return `"${w.word}" can't go in squares: use 3 to ${CROSSWORD_SIZE} letters and no digits`
+		if (seen.has(letters)) return `"${w.word}" is there twice`
+		seen.add(letters)
+		if (givesAway(w.word, w.clue))
+			return `the clue for "${w.word}" says the word: write it another way`
+	}
+	const { left } = layCrossword(words)
+	return left.length === 0
+		? undefined
+		: `these words don't cross the others: ${left.map((w) => w.word).join(", ")}. Take them out, or add words that share letters with them`
+}
+
 /** One worksheet page (`PrintableSpec` in types.ts). */
 export const PrintableSpecSchema = Schema.Union([
 	kind("letter-trace", {
@@ -223,6 +249,15 @@ export const PrintableSpecSchema = Schema.Union([
 				: `"${wrong}" is not a part, or is there twice: ${page.diagram} has ${names.join(", ")}`
 		}),
 	),
+	kind("crossword", {
+		title: line(60),
+		words: list(
+			Schema.Struct({ word: line(20), clue: line(120) }),
+			CROSSWORD_WORDS.min,
+			CROSSWORD_WORDS.max,
+		),
+		bank: opt(Schema.Boolean),
+	}).check(Schema.makeFilter((page: { words: readonly CrosswordWord[] }) => wrongIn(page.words))),
 	kind("manipulative", {
 		item: ManipulativeKindSchema,
 		numbers: opt(list(whole(0, 100), 1, 30)),
@@ -375,8 +410,7 @@ export const PRINTABLE_KINDS: {
 	cutting: { about: "Scissor practice on a line.", example: { kind: "cutting", line: "wavy" } },
 	"draw-me": { about: "Draw a picture of yourself.", example: { kind: "draw-me" } },
 	questions: {
-		about:
-			"Your own questions, on anything, for any level: the kind to use to change one of the course's pages. Items go down the page and on to more pages as needed.",
+		about: `Your own questions, on anything, for any level: the kind to use to change one of the course's pages. Items go down the page and on to more pages as needed. A problem gets one short line to answer on; space gives it more: "lines" is three lines across the page, "box" a frame to draw in, "work" a frame to work in and a line, "none" nothing. For a sentence, a story or a drawing use a "write" item and say how many lines (a sentence 2, a paragraph 6 to 8); draw true adds a frame above them. The pages print on both sides of the paper and the answers print last, so never write "on the back": ask for the space on the page.`,
 		example: {
 			kind: "questions",
 			title: "Rex's fractions",
@@ -407,6 +441,21 @@ export const PRINTABLE_KINDS: {
 	label: {
 		about: `A diagram or map with numbered blanks, a word bank and an answer page that says what each part is or does. diagram is one of: ${DIAGRAM_NAMES.map((d) => `${d} (${DIAGRAMS[d].parts.map((p) => p.name).join(", ")})`).join("; ")}. parts asks only some of them, by name, to make it easier. bank false leaves out the word bank, to make it harder.`,
 		example: { kind: "label", diagram: "plant-parts" },
+	},
+	crossword: {
+		about: `A crossword with clues and an answer page, laid out by the app. words is ${CROSSWORD_WORDS.min} to ${CROSSWORD_WORDS.max} words, each with a short clue that doesn't say the word; get_unit gives a unit's own words with their meanings to use as clues. A word is 3 to ${CROSSWORD_SIZE} letters with no digits; a space or hyphen is left out of the squares, and the clue then says how many words there are. bank true prints the words in a box, which is easier. For Grade 2 and up.`,
+		example: {
+			kind: "crossword",
+			title: "Plant words",
+			bank: true,
+			words: [
+				{ word: "roots", clue: "They take in water from the soil" },
+				{ word: "stem", clue: "It holds the plant up" },
+				{ word: "petals", clue: "The bright parts around a flower" },
+				{ word: "seed", clue: "A new plant can grow from this" },
+				{ word: "pollen", clue: "The powder a bee carries from flower to flower" },
+			],
+		},
 	},
 	manipulative: {
 		about:
@@ -503,6 +552,7 @@ export function describeSpec(spec: PrintableSpec | LessonSpec | PlaySpec): strin
 		const count = spec.count ?? FRESH_COUNT
 		return `${freshSkill(spec.skill)?.name ?? "More practice"}${step} (${count} new ${count === 1 ? "problem" : "problems"})`
 	}
+	if (spec.kind === "crossword") return `Crossword: ${spec.title} (${spec.words.length} words)`
 	if (spec.kind === "label") {
 		const count = spec.parts?.length ?? DIAGRAMS[spec.diagram].parts.length
 		return `${DIAGRAMS[spec.diagram].title} (${count} parts to name${spec.bank === false ? ", no word bank" : ""})`

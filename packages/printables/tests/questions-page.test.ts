@@ -55,7 +55,8 @@ describe("a page of the family's own questions", () => {
 			const without = await pagesOf(
 				await renderPages(level, "x", [page(items, { answerPage: false })]),
 			)
-			expect(all).toBe(without + 1)
+			// an odd last page has a blank back, so the answers start a sheet
+			expect(all).toBe(without + (without % 2) + 1)
 		}
 	}, 30_000)
 

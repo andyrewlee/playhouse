@@ -54,6 +54,7 @@ export const ALL_SPECS = {
 	questions: PRINTABLE_KINDS.questions.example,
 	fresh: PRINTABLE_KINDS.fresh.example,
 	label: PRINTABLE_KINDS.label.example,
+	crossword: PRINTABLE_KINDS.crossword.example,
 	flashcards: { kind: "flashcards", set: "letters-upper" },
 	manipulative: { kind: "manipulative", item: "ten-frame-mat" },
 } satisfies { [K in PrintableSpec["kind"]]: Extract<PrintableSpec, { kind: K }> }

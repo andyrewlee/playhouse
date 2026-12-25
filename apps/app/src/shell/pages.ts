@@ -54,6 +54,7 @@ import {
 	soundsPage as soundsWith,
 } from "../islands/sounds/SoundsPage"
 import { FactsPage } from "../islands/facts/FactsPage"
+import { CrosswordPage } from "../islands/crossword/CrosswordPage"
 import { FreshPage } from "../islands/fresh/FreshPage"
 import { RecordsPage } from "../islands/records/RecordsPage"
 import { TodayPage } from "../islands/today/TodayPage"
@@ -106,6 +107,10 @@ export const lessonPage = (id: string, today: string = todayOf()): Page =>
 /** More problems for a math lesson's skill; `seed` picks the first set. */
 export const freshPage = (id: string, seed: number = (Date.now() % 100000) + 1): Page =>
 	page(FreshPage, { id, seed })
+
+/** A crossword from a unit's own words; `seed` picks the first puzzle. */
+export const crosswordPage = (id: string, seed: number = (Date.now() % 100000) + 1): Page =>
+	page(CrosswordPage, { id, seed })
 
 /**
  * Setup starts from the settings as they are when it opens (the child's age, the level and its

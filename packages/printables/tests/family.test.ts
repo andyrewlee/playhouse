@@ -71,6 +71,30 @@ describe("family pages", () => {
 		expect(await pages(te)).toBeGreaterThan(1)
 	})
 
+	test("answers go after every child's page, on a sheet of their own", async () => {
+		const { course, repoRoot } = await fixtureCourse()
+		const sums = {
+			kind: "questions" as const,
+			title: "Sums",
+			items: [{ type: "problem" as const, text: "What is 2 + 2?", answer: "4" }],
+		}
+		// a lesson's own file with answers in it, as the label pages are
+		writeFileSync(join(repoRoot, "b.pdf"), await renderPages("k3", "x", [sums]))
+		const edits = family({
+			lessons: { "k3-f01-l01": { worksheets: { pages: [sums], coursePages: "replace" } } },
+			units: { "k3-f01": { pages: { pages: [mat], coursePages: "replace" } } },
+		})
+		const k3 = withFamily(course, edits).levels[1]!
+		const r = await bundleUnit(k3, k3.units[0]!, join(tmp(), "p.pdf"), repoRoot)
+		expect(r.parts.map((p) => [p.source, p.start, p.end])).toEqual([
+			["drawn:k3-f01-l01", 1, 1],
+			["b.pdf", 2, 2],
+			["drawn:k3-f01", 3, 3],
+		])
+		// three pages, a blank side, then the two lessons' answers
+		expect(r.pages).toBe(6)
+	})
+
 	test("replace drops the course's PDFs for that lesson or unit", async () => {
 		const { course, repoRoot } = await fixtureCourse()
 		const edits = family({

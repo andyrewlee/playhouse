@@ -48,6 +48,7 @@ const course = (): Course =>
 						checks: check("u01 check"),
 						theme: "Counting",
 						manipulativePdfs: ["content/k1/cards.pdf"],
+						words: [{ word: "count", meaning: "to say how many" }],
 						lessons: [lesson("k1-u01-l1"), lesson("k1-u01-l2", false)],
 					},
 				],
@@ -128,6 +129,7 @@ describe("splitCourse", () => {
 			activities: te("u01 play"),
 			checks: check("u01 check"),
 			manipulativePdfs: ["content/k1/cards.pdf"],
+			words: [{ word: "count", meaning: "to say how many" }],
 		})
 		expect(parts[0]!.lessons["k1-u01-l1"]).toEqual({
 			teacherEdition: te("k1-u01-l1"),

@@ -5,7 +5,7 @@
  * edition, each unit's guide and hands-on activities, the level's guide), the screens the child
  * plays, and the check items (each lesson's, each unit's and the level's readiness check). So do the
  * fields only a lesson's or unit's own page reads: each lesson's "I can" line, printable PDFs and
- * source path, and each unit's manipulative PDFs. The app bundles an outline of every level with
+ * source path, and each unit's manipulative PDFs and the meanings of its words. The app bundles an outline of every level with
  * those left out (as empty strings and lists, and no screens or "I can" line, so the outline is
  * still a valid `Course`), and loads one `LevelPart` per level when a page needs it. What stays in
  * the outline is what pages read across levels (Today and the planner, search, standards, the skill
@@ -20,7 +20,7 @@
  * - Anything that changes a lesson (a level team, a parent's edits) changes course.json, or calls
  *   `applyLevelPart` with that level's new part; the app never edits the split files by hand.
  */
-import type { Course, CourseLesson, CourseLevel, TeacherSection } from "./course"
+import type { Course, CourseLesson, CourseLevel, TeacherSection, UnitWord } from "./course"
 import type { CheckItem, LevelId } from "./types"
 
 /** What one lesson keeps in its level's part. */
@@ -41,6 +41,8 @@ export interface UnitPart {
 	activities: TeacherSection[]
 	checks: CheckItem[]
 	manipulativePdfs: string[]
+	/** Left out when no word of the unit has a meaning. */
+	words?: UnitWord[]
 }
 
 /** One level's part of the course, by unit and lesson id. */
@@ -81,6 +83,7 @@ export function levelPart(level: CourseLevel, officialText?: OfficialLookup): Le
 			activities: u.activities,
 			checks: u.checks,
 			manipulativePdfs: u.manipulativePdfs,
+			...(u.words === undefined ? {} : { words: u.words }),
 		}
 		for (const l of u.lessons) {
 			lessons[l.id] = {
@@ -119,7 +122,7 @@ export function levelOutline(level: CourseLevel): CourseLevel {
 		...level,
 		guide: [],
 		readiness: [],
-		units: level.units.map((u) => ({
+		units: level.units.map(({ words: _words, ...u }) => ({
 			...u,
 			guide: [],
 			activities: [],
@@ -153,6 +156,7 @@ export function applyLevelPart(level: CourseLevel, part: LevelPart): void {
 			u.activities = unit.activities
 			u.checks = unit.checks
 			u.manipulativePdfs = unit.manipulativePdfs
+			if (unit.words !== undefined) u.words = unit.words
 		}
 		for (const l of u.lessons) {
 			const lesson = part.lessons[l.id]

@@ -40,17 +40,21 @@ const make = (env: FilesEnv) => {
 			adult: { regular: adultRegular, bold: adultBold },
 		})
 	})
+	const courses = makeCourses({ json: async (name) => (await read(name)).json() })
 	return {
-		courses: makeCourses({ json: async (name) => (await read(name)).json() }),
+		courses,
 		screenTypes: once(async () => (await read("screen-types.md")).text()),
 		draw: async (
 			level: LevelId,
 			id: string,
 			pages: PrintableSpec[],
 			pictures: OwnPictures,
+			/** The family's own name for the lesson or unit, when they gave it one. */
+			title?: string,
 		): Promise<Uint8Array> => {
 			await fonts()
-			return renderPages(level, id, pages, { pictures })
+			const label = await courses.pageName(level, id, title)
+			return renderPages(level, label, pages, { pictures, seed: id })
 		},
 		/** The course's worksheet pages for a lesson, as written: a small file for each unit. */
 		coursePages: async (lesson: string): Promise<unknown> => {

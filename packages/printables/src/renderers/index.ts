@@ -38,6 +38,7 @@ import {
 } from "./visual"
 import { flashcards } from "./flashcards"
 import { fresh } from "./fresh"
+import { crossword } from "./crossword"
 import { label } from "./label"
 import { questions } from "./questions"
 import { manipulative } from "./manipulatives"
@@ -78,6 +79,7 @@ export const RENDERERS: { [K in PrintableKind]: Renderer<K> } = {
 	questions,
 	fresh,
 	label,
+	crossword,
 }
 
 export function renderSpec(ctx: PageCtx, spec: PrintableSpec): void {

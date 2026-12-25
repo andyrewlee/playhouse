@@ -51,12 +51,14 @@ export const courses = makeCourses({
 export const files = {
 	courses,
 	screenTypes: async () => "the screen types",
-	draw: (
+	draw: async (
 		level: LevelId,
 		id: string,
 		pages: PrintableSpec[],
 		pictures: OwnPictures,
-	): Promise<Uint8Array> => renderPages(level, id, pages, { pictures }),
+		title?: string,
+	): Promise<Uint8Array> =>
+		renderPages(level, await courses.pageName(level, id, title), pages, { pictures, seed: id }),
 	coursePages: async () => ({ worksheets: [] }),
 }
 

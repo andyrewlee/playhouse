@@ -86,7 +86,7 @@ Paths written inside the JSON files (`printablePdfs`, `manipulativePdfs`, the le
 | `sessions` | no | how many days the lesson runs over |
 | `materials` | no | what to gather, one item per entry |
 | `manipulatives` | no | manipulative ids (files in the level's `manipulatives/`) |
-| `vocabulary` | no | words to use. An entry is a word, or `{"word", "meaning"}` to keep a child-friendly meaning beside it (K3); the course gets the word |
+| `vocabulary` | no | words to use. An entry is a word, or `{"word", "meaning"}` with a child-friendly meaning. The lesson shows the word; the meanings go to its unit (`words`), for the unit's crossword and for agents |
 | `review` | no | earlier lesson ids revisited in the warm-up |
 | `prerequisites` | no | lesson ids to do first |
 | `checks` | no | the lesson's check for understanding (see [Checks](#checks)) |

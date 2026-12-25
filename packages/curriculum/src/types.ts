@@ -144,6 +144,15 @@ export interface LabelPage {
 	bank?: boolean
 }
 
+/** A crossword from words and their clues (crossword.ts), with an answer page. The same page always prints the same puzzle. */
+export interface CrosswordPage {
+	kind: "crossword"
+	title: string
+	words: { word: string; clue: string }[]
+	/** Print the words in a box to choose from, which is easier. */
+	bank?: boolean
+}
+
 /** A page (or more) of a family's own questions, on anything, for any level. */
 export interface QuestionPage {
 	kind: "questions"
@@ -214,6 +223,7 @@ export type PrintableSpec =
 	| QuestionPage
 	| FreshPage
 	| LabelPage
+	| CrosswordPage
 
 export type PrintableKind = PrintableSpec["kind"]
 

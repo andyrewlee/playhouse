@@ -66,6 +66,7 @@ import {
 	setupPage,
 	settingsPage,
 	soundsPage,
+	crosswordPage,
 	factsPage,
 	freshPage,
 	todayPage,
@@ -391,6 +392,10 @@ export function openRoute(route: AppRoute, reads: Reads, once: Once): Opened {
 			return plain(page(LevelPage, { id: route.params.id }))
 		case "Unit":
 			return plain(page(UnitPage, { id: route.params.id }))
+		case "UnitCrossword": {
+			const { id } = route.params
+			return plain(once("page", () => crosswordPage(id)))
+		}
 		case "Warmup":
 			return warmup(route.params.id, reads, once)
 		case "ComputerPlay":

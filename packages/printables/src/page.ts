@@ -130,6 +130,21 @@ export interface PageCtx {
 	standards?: string[]
 	/** Seed so every pack renders the same way each time. */
 	seed: string
+	/** Keeps a page of answers for the end of the file. Without it the answers follow their own page. */
+	answersLast?: ((draw: () => void) => void) | undefined
+}
+
+/** Draws a page of answers, at the end of the file when it has several pages (draw-pages.ts). */
+export function answerPages(ctx: PageCtx, draw: () => void): void {
+	if (ctx.answersLast) ctx.answersLast(draw)
+	else draw()
+}
+
+/** A side with nothing for the child, before the answers. */
+export function blankSide(doc: Doc, text: string): void {
+	doc.addPage({ size: "LETTER", margin: 0 })
+	doc.font("Adult").fontSize(PARENT_MIN_PT).fillColor(MUTED)
+	doc.text(text, MARGIN, PAGE_H - 64, { width: CONTENT_W, align: "center" })
 }
 
 export function pace(ctx: PageCtx): Pace {

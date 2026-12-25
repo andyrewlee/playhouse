@@ -237,7 +237,11 @@ export function levelFiles(level: CourseLevel, levelDir: string): LevelFiles {
 			if (!lesson.teacherEdition.every(splitsCleanly))
 				throw new Error(`${lesson.id} has a teacher's edition section with ## headings inside it`)
 			const base = `${dir}lessons/${lesson.id}`
-			files.set(base + ".json", formatJson(lessonSource(lesson, levelDir)))
+			const vocabulary = lesson.vocabulary.map((word): VocabularySource => {
+				const known = unit.words?.find((w) => w.word.toLowerCase() === word.toLowerCase())
+				return known ? { word, meaning: known.meaning } : word
+			})
+			files.set(base + ".json", formatJson(lessonSource(lesson, levelDir, { vocabulary })))
 			files.set(base + ".md", sectionsMarkdown(lesson.teacherEdition, `# ${lesson.title}`))
 		}
 	}

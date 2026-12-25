@@ -303,7 +303,14 @@ describe("an agent", () => {
 		})
 		const pdf = await ask(pages)
 		expect(pdf.headers.get("content-type")).toBe("application/pdf")
-		expect((await pdf.text()).slice(0, 5)).toBe("%PDF-")
+		/** The file's text with its two-byte letters made plain: its title is what the corner of each page says. */
+		const plain = (bytes: ArrayBuffer) =>
+			new TextDecoder("latin1").decode(bytes).replaceAll("\0", "")
+		const first = await pdf.arrayBuffer()
+		expect(plain(first).slice(0, 5)).toBe("%PDF-")
+		expect(plain(first)).toContain(`Pre-K 4 · ${LESSON.title}`)
+		await tool("edit_lesson", { id: LESSON.id, title: "Count with Rex" })
+		expect(plain(await (await ask(pages)).arrayBuffer())).toContain("Pre-K 4 · Count with Rex")
 	})
 
 	test("prints the family's own picture, and keeps it while a page shows it", async () => {

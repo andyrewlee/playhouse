@@ -7,11 +7,13 @@
  * (a family's worksheets, `pages`), then the unit's manipulativePdfs and its drawn pages, so a
  * grown-up prints one file and has everything for the unit. Paths are repo-relative (content/...);
  * drawn pages are listed as `drawn:<lesson or unit id>`.
+ * Answers, which some lessons' files and drawn pages end with, go after every child's page, on a
+ * sheet of their own (answers-last.ts).
  * A file that isn't there yet is skipped and reported; a unit with no pages at all writes nothing.
  */
 import { existsSync, readFileSync, writeFileSync } from "node:fs"
 import { join } from "node:path"
-import { PDFDocument } from "pdf-lib"
+import { PDFDocument, StandardFonts, type PDFPage } from "pdf-lib"
 import {
 	LEVEL_NAMES,
 	type CourseLevel,
@@ -19,14 +21,16 @@ import {
 	type LearnerProfile,
 	type PrintableSpec,
 } from "@playhouse/curriculum"
+import { BLANK_SIDE, needsBlank, readAnswerKeywords } from "./answers-last"
 import { REPO_ROOT, lessonsInOrder } from "./course"
 import { renderPages } from "./family"
+import { PAGE_H, PAGE_W, PARENT_MIN_PT } from "./page"
 
 export interface BundlePart {
 	/** Repo-relative source path. */
 	source: string
 	lessonId?: string | undefined
-	/** First and last page in the bundle, 1 based. */
+	/** First and last of its child's pages in the bundle, 1 based. Its answers are at the end. */
 	start: number
 	end: number
 }
@@ -90,6 +94,7 @@ export async function bundleUnit(
 	merged.setAuthor("Playhouse")
 	merged.setCreator("@playhouse/printables")
 	const parts: BundlePart[] = []
+	const answers: PDFPage[] = []
 	const missing: string[] = []
 	const unreadable: string[] = []
 	const label = `${LEVEL_NAMES[level.id]} · Unit ${unit.number}`
@@ -120,8 +125,19 @@ export async function bundleUnit(
 		const pages = await merged.copyPages(src, src.getPageIndices())
 		if (!pages.length) continue
 		const start = merged.getPageCount() + 1
-		for (const p of pages) merged.addPage(p)
+		const at = readAnswerKeywords(src.getKeywords())
+		for (const p of pages.slice(0, at?.child)) merged.addPage(p)
+		if (at) answers.push(...pages.slice(at.answers - 1))
 		parts.push({ source, lessonId, start, end: merged.getPageCount() })
+	}
+	if (answers.length > 0) {
+		if (needsBlank(merged.getPageCount())) {
+			const font = await merged.embedFont(StandardFonts.Helvetica)
+			const page = merged.addPage([PAGE_W, PAGE_H])
+			const x = (PAGE_W - font.widthOfTextAtSize(BLANK_SIDE, PARENT_MIN_PT)) / 2
+			page.drawText(BLANK_SIDE, { x, y: 56, size: PARENT_MIN_PT, font })
+		}
+		for (const p of answers) merged.addPage(p)
 	}
 	const pages = merged.getPageCount()
 	if (!pages) return { path: null, pages: 0, parts, missing, unreadable }

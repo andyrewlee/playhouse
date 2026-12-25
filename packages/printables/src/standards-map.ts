@@ -25,6 +25,7 @@ export const KIND_CODES: Record<PrintableKind, string[]> = {
 	questions: [],
 	fresh: [],
 	label: [],
+	crossword: [],
 	"read-sentences": ["RF.K.4", "RF.K.1a", "RF.K.1c", "RF.K.3c"],
 	add: ["K.OA.1", "K.OA.2", "K.OA.5"],
 	subtract: ["K.OA.1", "K.OA.2", "K.OA.5"],

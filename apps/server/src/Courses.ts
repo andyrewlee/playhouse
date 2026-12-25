@@ -1,5 +1,6 @@
 import {
 	applyLevelPart,
+	LEVEL_NAMES,
 	type Course,
 	type CourseLevel,
 	type LevelPart,
@@ -67,6 +68,15 @@ export const makeCourses = (files: CourseFiles) => {
 					),
 				),
 			}
+		},
+		/** What the corner of a lesson's or unit's worksheet says: the grade and the name, the family's own if it has one. */
+		pageName: async (level: LevelId, id: string, own?: string): Promise<string> => {
+			const units = (await getOutline()).levels.find((each) => each.id === level)?.units ?? []
+			const title =
+				own ??
+				units.find((unit) => unit.id === id)?.title ??
+				units.flatMap((unit) => unit.lessons).find((lesson) => lesson.id === id)?.title
+			return title === undefined ? LEVEL_NAMES[level] : `${LEVEL_NAMES[level]} · ${title}`
 		},
 		/** A level's books and weekly ideas; nothing when the build has none. */
 		together: (level: LevelId): Promise<Together | undefined> =>

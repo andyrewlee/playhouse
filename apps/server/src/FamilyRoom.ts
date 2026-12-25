@@ -251,7 +251,8 @@ export const familyFetch = (sql: Sql, files: FamilyFiles, source: Source) =>
 					const level = (await files.courses.levelIds()).find((each) => id.startsWith(`${each}-`))
 					if (pages === undefined || level === undefined)
 						throw new NotSaved("There are no pages of your own here.")
-					return files.draw(level, id, pages.pages, store.picturesIn(pages.pages))
+					const title = (edits.lessons[id] ?? edits.units[id])?.title
+					return files.draw(level, id, pages.pages, store.picturesIn(pages.pages), title)
 				}).pipe(
 					Effect.map((pdf) =>
 						HttpServerResponse.uint8Array(pdf, {

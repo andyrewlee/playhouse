@@ -93,8 +93,8 @@ const interactiveFields = <S extends Schema.Top>(screen: S) => ({
 })
 
 /**
- * A vocabulary word, or a word with its meaning in words a child understands. The course keeps the word; the meaning
- * stays in source for the teacher's edition and the level's own tools.
+ * A vocabulary word, or a word with its meaning in words a child understands. The lesson keeps the word, and
+ * its unit keeps the meanings (`CourseUnit.words`).
  */
 export const VocabularySourceSchema = Schema.Union([
 	Text,

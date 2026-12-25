@@ -11,7 +11,7 @@ const pages = async (level: "g2" | "g5", specs: PrintableSpec[]) =>
 const ok = Schema.is(PrintableSpecSchema)
 
 describe("the label worksheet", () => {
-	test("every diagram is one page and an answer page, with a word bank and without", async () => {
+	test("every diagram is one page, with its answers on a page at the end, with a word bank and without", async () => {
 		const two = DIAGRAM_NAMES.length * 2
 		expect(
 			await pages(
@@ -30,7 +30,7 @@ describe("the label worksheet", () => {
 	test("a page can ask for some of the parts, by their own names", async () => {
 		const parts = ["Africa", "Asia", "Europe"]
 		expect(ok({ kind: "label", diagram: "world-map", parts })).toBe(true)
-		expect(await pages("g2", [{ kind: "label", diagram: "world-map", parts }])).toBe(2)
+		expect(await pages("g2", [{ kind: "label", diagram: "world-map", parts }])).toBe(3)
 		for (const wrong of [["Africa", "Atlantis"], ["Africa", "Africa"], ["Africa"]])
 			expect(ok({ kind: "label", diagram: "world-map", parts: wrong })).toBe(false)
 		expect(ok({ kind: "label", diagram: "the moon" })).toBe(false)

@@ -1,11 +1,12 @@
 /**
  * A unit's course page in Effect UI (`#/unit/<id>`): the warm-up check and what it last showed, the
- * unit's lessons with how secure each is, the unit guide, activities, the unit check and the
+ * unit's lessons with how secure each is, the unit guide, activities, a crossword, the unit check and the
  * manipulatives to print.
  *
  * It keeps no state of its own: the attempt log, the played lessons, the warm-up results and the
  * settings come through the shared atoms, and a press asks the host for another page.
  */
+import { hasCrossword } from "@playhouse/curriculum"
 import { Button } from "@playhouse/uicontext/Button"
 import * as stylex from "@stylexjs/stylex"
 import { Schema } from "effect"
@@ -188,6 +189,16 @@ export const UnitPage = Html.component({
 			unit.guide.length > 0 && titled("Unit guide", Sections(h, unit.guide, name), "guide"),
 			unit.activities.length > 0 &&
 				titled("Activities", Sections(h, unit.activities, name), "activities"),
+			hasCrossword(unit) &&
+				titled(
+					"Words",
+					h.p.children(
+						h.a
+							.attr("href", `#/unit/${enc(unit.id)}/crossword`)
+							.children("A crossword from this unit's words, to print"),
+					),
+					"words",
+				),
 			unit.checks.length > 0 && titled("Unit check", Checks(h, unit.checks, name), "checks"),
 			unit.manipulativePdfs.length > 0 &&
 				titled(

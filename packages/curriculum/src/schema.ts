@@ -280,6 +280,7 @@ export const CourseUnitSchema = Schema.Struct({
 	activities: mut(TeacherSectionSchema),
 	checks: mut(CheckItemSchema),
 	manipulativePdfs: mut(Schema.String),
+	words: opt(mut(Schema.Struct({ word: Schema.String, meaning: Schema.String }))),
 	pages: opt(mut(PrintableSpecSchema)),
 	lessons: mut(CourseLessonSchema),
 })

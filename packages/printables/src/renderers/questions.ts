@@ -1,8 +1,16 @@
-import { modelProblem, pictureExists, type PageItem, type Visual } from "@playhouse/curriculum"
+import {
+	isPrekLevel,
+	modelProblem,
+	pictureExists,
+	type PageItem,
+	type Visual,
+} from "@playhouse/curriculum"
 import { drawVisual, visualWord } from "../visuals"
 import { drawModel, INK, MUTED, type Doc } from "../draw"
 import { ownPictureName } from "../own-pictures"
+import { linesAsked } from "../asked-lines"
 import {
+	answerPages,
 	childMin,
 	CONTENT_BOTTOM,
 	CONTENT_TOP,
@@ -18,7 +26,12 @@ import { fitU, hasDescender, rowHeight, writingRow, type Renderer } from "./comm
  * A page of a family's own questions. Each item is measured, then drawn where the last one ended, or
  * at the top of a new page when it doesn't fit.
  */
-const GAP = 20
+/** Space between items, roomy first. The closer ones are for a page that would spill one or two items. */
+const SPACING = [
+	{ gap: 20, close: false },
+	{ gap: 14, close: false },
+	{ gap: 10, close: true },
+] as const
 const NUMBER_W = 34
 const RULE_GAP = 34
 const SPACE_H = { line: 34, box: 130, lines: RULE_GAP * 3, work: 124, none: 0 } as const
@@ -165,12 +178,26 @@ const stack = (blocks: readonly Block[]): Block => ({
 	},
 })
 
-function space(doc: Doc, kind: keyof typeof SPACE_H, x: number, width: number): Block {
+/** `count` lines to write on, across the page. */
+const writingLines = (doc: Doc, count: number, x: number, width: number): Block => ({
+	height: RULE_GAP * count,
+	draw: (y) => {
+		for (let i = 1; i <= count; i++) rule(doc, x, y + RULE_GAP * i - 4, width)
+	},
+})
+
+function space(
+	doc: Doc,
+	kind: keyof typeof SPACE_H,
+	x: number,
+	width: number,
+	close: boolean,
+): Block {
+	if (kind === "lines") return writingLines(doc, 3, x, width)
 	return {
-		height: SPACE_H[kind],
+		height: SPACE_H[kind] - (close && kind === "line" ? 5 : 0),
 		draw: (y) => {
-			if (kind === "line") rule(doc, x, y + 30, Math.min(240, width))
-			if (kind === "lines") for (let i = 1; i <= 3; i++) rule(doc, x, y + RULE_GAP * i - 4, width)
+			if (kind === "line") rule(doc, x, y + (close ? 26 : 30), Math.min(240, width))
 			if (kind === "box") frame(doc, x, y + 8, width, 118)
 			if (kind === "work") {
 				frame(doc, x, y + 8, width, 78)
@@ -180,25 +207,34 @@ function space(doc: Doc, kind: keyof typeof SPACE_H, x: number, width: number): 
 	}
 }
 
-function blockOf(ctx: PageCtx, item: PageItem): Block {
+function blockOf(ctx: PageCtx, item: PageItem, close: boolean): Block {
 	const { doc } = ctx
 	const size = kid(doc, 0)
 	const x = MARGIN + NUMBER_W
 	const width = CONTENT_W - NUMBER_W
+	/** A question that asks for a sentence or a story gets the lines for it. Before Kindergarten, they say it. */
+	const asked = (text: string, chosen = false) =>
+		isPrekLevel(ctx.level) ? 0 : linesAsked(text, chosen)
 	switch (item.type) {
 		case "text":
 			return words(doc, item.text, MARGIN, CONTENT_W, size, false)
-		case "problem":
+		case "problem": {
+			const kind = item.space ?? "line"
+			const lines = kind === "line" || kind === "lines" ? asked(item.text) : 0
 			return stack([
 				words(doc, item.text, x, width, size),
 				...(item.show ? [shown(doc, item.show, x, width)] : []),
-				space(doc, item.space ?? "line", x, width),
+				lines > 0
+					? writingLines(doc, Math.max(lines, kind === "lines" ? 3 : 0), x, width)
+					: space(doc, kind, x, width, close),
 			])
+		}
 		case "choice":
 			return stack([
 				words(doc, item.text, x, width, size),
 				...(item.show ? [shown(doc, item.show, x, width)] : []),
 				choices(doc, item.choices, x, width),
+				writingLines(doc, asked(item.text, true), x, width),
 			])
 		case "write": {
 			const picture = item.draw ? 190 : 0
@@ -260,6 +296,23 @@ function answerOf(item: PageItem): string | undefined {
 	return `${LETTERS[item.answer]}${word ? `. ${word}` : ""}`
 }
 
+/** How many pages blocks of these heights take, and which of them are on the last one. */
+function paged(heights: readonly number[], gap: number): { pages: number; last: number } {
+	let y = CONTENT_TOP + 6
+	let pages = 1
+	let last = 0
+	for (const height of heights) {
+		if (y + height > CONTENT_BOTTOM) {
+			pages++
+			last = 0
+			y = CONTENT_TOP + 6
+		}
+		last++
+		y += height + gap
+	}
+	return { pages, last }
+}
+
 export const questions: Renderer<"questions"> = (ctx, spec) => {
 	const { doc } = ctx
 	const tip = spec.tip ?? TIP
@@ -268,37 +321,74 @@ export const questions: Renderer<"questions"> = (ctx, spec) => {
 		return CONTENT_TOP + 6
 	}
 	let y = start(spec.title, tip)
-	let number = 0
+	/** Runs something for an item, and says which item it was when it can't be drawn. */
+	const item = <A>(i: number, work: () => A): A => {
+		try {
+			return work()
+		} catch (e) {
+			throw new Error(
+				`item ${i + 1} (${spec.items[i]!.type}): ${e instanceof Error ? e.message : String(e)}`,
+			)
+		}
+	}
 	/** Puts a block where the last one ended, or on a new page. */
-	const place = (block: Block, what: string, title: string, foot: string, before?: () => void) => {
+	const place = (block: Block, gap: number, title: string, foot: string, before?: () => void) => {
 		if (block.height > CONTENT_BOTTOM - CONTENT_TOP - 6)
-			throw new Error(`${what} is too long for one page: make it shorter, or two items`)
+			throw new Error("this is too long for one page: make it shorter, or two items")
 		if (y + block.height > CONTENT_BOTTOM) y = start(title, foot)
 		before?.()
 		block.draw(y)
-		y += block.height + GAP
+		y += block.height + gap
 	}
-	spec.items.forEach((item, i) => {
-		try {
-			place(blockOf(ctx, item), "this", `${spec.title}, continued`, tip, () => {
-				if (!numbered(item)) return
+
+	const layouts = SPACING.map(({ gap, close }) => () => {
+		const blocks = spec.items.map((each, i) => item(i, () => blockOf(ctx, each, close)))
+		return {
+			gap,
+			blocks,
+			...paged(
+				blocks.map((b) => b.height),
+				gap,
+			),
+		}
+	})
+	const roomy = layouts[0]!()
+	// one or two items alone on another sheet come back when a little less space makes room
+	const closer =
+		roomy.pages > 1 && roomy.last <= 2
+			? layouts
+					.slice(1)
+					.map((layout) => layout())
+					.find((l) => l.pages < roomy.pages)
+			: undefined
+	const { blocks, gap } = closer ?? roomy
+	let number = 0
+	blocks.forEach((block, i) =>
+		item(i, () =>
+			place(block, gap, `${spec.title}, continued`, tip, () => {
+				if (!numbered(spec.items[i]!)) return
 				number++
 				const size = childMin(doc)
 				doc.font("Bold").fontSize(size).fillColor("#1d6a70")
 				doc.text(`${number}.`, MARGIN, y, { lineBreak: false })
-			})
-		} catch (e) {
-			throw new Error(`item ${i + 1} (${item.type}): ${e instanceof Error ? e.message : String(e)}`)
-		}
-	})
+			}),
+		),
+	)
+
 	const answers = spec.items.filter(numbered).map(answerOf)
 	if (spec.answerPage === false || answers.every((a) => a === undefined)) return
-	const title = `Answers: ${spec.title}`
-	const foot = "Ask how your child worked it out before you say if it is right."
-	y = start(title, foot)
-	answers.forEach((answer, i) => {
-		if (answer === undefined) return
-		const block = words(doc, `${i + 1}.   ${answer}`, MARGIN, CONTENT_W, childMin(doc), false)
-		place({ height: block.height - 8, draw: block.draw }, "an answer", title, foot)
+	answerPages(ctx, () => {
+		const title = `Answers: ${spec.title}`
+		const foot = "Ask how your child worked it out before you say if it is right."
+		y = start(title, foot)
+		answers.forEach((answer, i) => {
+			if (answer === undefined) return
+			place(
+				words(doc, `${i + 1}.   ${answer}`, MARGIN, CONTENT_W, childMin(doc), false),
+				SPACING[0].gap - 8,
+				title,
+				foot,
+			)
+		})
 	})
 }

@@ -432,6 +432,7 @@ export class FamilySession {
 			guide: u.guide,
 			activities: u.activities,
 			checks: u.checks,
+			words: u.words,
 			courseManipulatives: u.manipulativePdfs,
 			familyManipulatives: u.pages?.map((p) => ({ page: p, says: describeSpec(p) })),
 			family: ue

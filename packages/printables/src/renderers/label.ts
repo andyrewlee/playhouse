@@ -1,6 +1,14 @@
 import { DIAGRAM_W, DIAGRAMS, type DiagramPart, type Spot } from "@playhouse/art"
 import { drawPrims, INK, type Doc } from "../draw"
-import { childMin, CONTENT_BOTTOM, CONTENT_TOP, CONTENT_W, MARGIN, newPage } from "../page"
+import {
+	answerPages,
+	childMin,
+	CONTENT_BOTTOM,
+	CONTENT_TOP,
+	CONTENT_W,
+	MARGIN,
+	newPage,
+} from "../page"
 import type { Renderer } from "./common"
 
 const TIP = "Let your child start with the parts they know. Then look at what is left, together."
@@ -135,7 +143,6 @@ export const label: Renderer<"label"> = (ctx, spec) => {
 			.restore()
 	})
 
-	newPage(ctx, spec, `Answers: ${art.title}`, FOOT, { noName: true })
 	const answers = parts.map((p, i) => ({ name: `${i + 1}. ${p.name}: `, job: p.job }))
 	const heights = answers.map((a) => {
 		const name = doc.font("Bold").fontSize(size).widthOfString(a.name)
@@ -146,12 +153,15 @@ export const label: Renderer<"label"> = (ctx, spec) => {
 	const answerK = Math.min(1, (CONTENT_BOTTOM - top - 16 - listH) / art.h)
 	if (Math.min(k, answerK) < 0.6)
 		throw new Error("the picture has no room left on its page: ask fewer parts")
-	picture(doc, spec.diagram, parts, top, answerK)
-	y = top + art.h * answerK + 16
-	answers.forEach((a, i) => {
-		doc.font("Bold").fontSize(size).fillColor(INK)
-		doc.text(a.name, MARGIN, y, { width: CONTENT_W, continued: true })
-		doc.font("Regular").text(a.job, { width: CONTENT_W })
-		y += heights[i]!
+	answerPages(ctx, () => {
+		newPage(ctx, spec, `Answers: ${art.title}`, FOOT, { noName: true })
+		picture(doc, spec.diagram, parts, top, answerK)
+		let y = top + art.h * answerK + 16
+		answers.forEach((a, i) => {
+			doc.font("Bold").fontSize(size).fillColor(INK)
+			doc.text(a.name, MARGIN, y, { width: CONTENT_W, continued: true })
+			doc.font("Regular").text(a.job, { width: CONTENT_W })
+			y += heights[i]!
+		})
 	})
 }

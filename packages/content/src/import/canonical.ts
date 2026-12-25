@@ -26,6 +26,7 @@ import type {
 	InteractiveLesson,
 	Screen,
 	TeacherSection,
+	UnitWord,
 } from "@playhouse/curriculum"
 import { ScreenSchema } from "@playhouse/curriculum/schema"
 import * as Result from "effect/Result"
@@ -37,6 +38,7 @@ import {
 	UnitSourceSchema,
 	type CheckSource,
 	type GuideEntry,
+	type VocabularySource,
 } from "../canonical/schema"
 import { diskFiles, type ContentFiles } from "../lib/files"
 import { splitSections } from "../lib/markdown"
@@ -125,9 +127,10 @@ function readUnit(ctx: Ctx, unitDir: string, levelId: CourseLevel["id"]): Course
 	// Every lesson file in lessons/, then in the order unit.json lists them.
 	const lessonsDir = join(unitDir, "lessons")
 	const byId = new Map<string, CourseLesson>()
+	const meanings = new Map<string, readonly VocabularySource[]>()
 	const names = ctx.files.list(lessonsDir)
 	for (const name of names.filter((n) => n.endsWith(".json"))) {
-		const lesson = readLesson(ctx, join(lessonsDir, name), unit)
+		const lesson = readLesson(ctx, join(lessonsDir, name), unit, meanings)
 		if (!lesson) continue
 		if (byId.has(lesson.id))
 			warn(ctx, `lesson ${lesson.id} is in two files in ${repoPath(ctx.repoRoot, lessonsDir)}`)
@@ -156,14 +159,40 @@ function readUnit(ctx: Ctx, unitDir: string, levelId: CourseLevel["id"]): Course
 		unit.lessons.push(lesson)
 	}
 	if (!unit.lessons.length) warn(ctx, `${src.id} has no lessons`)
+	const words = unitWords(unit.lessons, meanings)
+	if (words.length > 0) unit.words = words
 	return unit
 }
 
 // ---------------------------------------------------------------- lessons
 
-function readLesson(ctx: Ctx, file: string, unit: CourseUnit): CourseLesson | undefined {
+/** The words that have a meaning, each once, in the order they are taught: the first meaning given is the one kept. */
+function unitWords(
+	lessons: readonly CourseLesson[],
+	meanings: ReadonlyMap<string, readonly VocabularySource[]>,
+): UnitWord[] {
+	const words = new Map<string, { word: string; meaning?: string }>()
+	for (const l of lessons)
+		for (const v of meanings.get(l.id) ?? []) {
+			const { word, meaning } = typeof v === "string" ? { word: v, meaning: undefined } : v
+			const known = words.get(word.toLowerCase()) ?? { word }
+			if (known.meaning === undefined && meaning !== undefined) known.meaning = meaning
+			words.set(word.toLowerCase(), known)
+		}
+	return [...words.values()].flatMap(({ word, meaning }) =>
+		meaning === undefined ? [] : [{ word, meaning }],
+	)
+}
+
+function readLesson(
+	ctx: Ctx,
+	file: string,
+	unit: CourseUnit,
+	meanings: Map<string, readonly VocabularySource[]>,
+): CourseLesson | undefined {
 	const src = readJson(ctx, file, LessonShellSchema)
 	if (!src) return undefined
+	meanings.set(src.id, src.vocabulary ?? [])
 	const where = repoPath(ctx.repoRoot, file)
 	if (!basename(file).startsWith(src.id))
 		warn(ctx, `${where} holds lesson ${src.id}; its file name should start with that id`)

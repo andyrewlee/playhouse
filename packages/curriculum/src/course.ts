@@ -289,6 +289,12 @@ export interface CourseLesson {
 	source: string
 }
 
+/** A word the unit teaches, with its meaning in words a child understands. */
+export interface UnitWord {
+	word: string
+	meaning: string
+}
+
 export interface CourseUnit {
 	id: string
 	level: LevelId
@@ -303,6 +309,8 @@ export interface CourseUnit {
 	/** End-of-unit check items. */
 	checks: CheckItem[]
 	manipulativePdfs: string[]
+	/** The lessons' vocabulary that has a meaning, each word once, in the order it is taught. */
+	words?: UnitWord[]
 	/** Manipulative and other pages drawn from specs by @playhouse/printables, printed after `manipulativePdfs` (a family's own, family.ts). */
 	pages?: PrintableSpec[]
 	lessons: CourseLesson[]
