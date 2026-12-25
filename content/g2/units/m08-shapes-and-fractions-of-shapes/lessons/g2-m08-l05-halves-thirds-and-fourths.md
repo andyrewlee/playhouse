@@ -135,7 +135,7 @@ Write the robot's steps on scrap paper: "1. Take a sandwich. 2. Cut it down the 
 
 **You need:** 10 same-size paper rectangles, scissors, a die
 
-Set up together: fold 3 rectangles in half, 3 into thirds like a letter and 2 into fourths, then cut on the folds and pile all the shares in the middle. Each player keeps one whole rectangle as a plate. Take turns rolling: 1 or 2 means take a half, 3 or 4 a third, 5 or 6 a fourth. Lay the share on your plate and say its name. A share can't hang over the edge or overlap another, so you may pass instead of taking it. The first player to cover their plate exactly wins. The choice is real: "You have a third on your plate. Do you want that half, or will you wait for more thirds?"
+Set up together: fold 3 rectangles in half, 3 into thirds like a letter and 2 into fourths, then cut on the folds and pile all the shares in the middle. Each player keeps one whole rectangle as a plate. Take turns rolling: 1 or 2 means take a half, 3 or 4 a third, 5 or 6 a fourth. Lay the share on your plate and say its name. A share can't hang over the edge or overlap another, so you may pass instead of taking it. If your plate is stuck (a half and a third leave a gap nothing fits), use a turn to put one share back. The first player to cover their plate exactly wins. The choice is real: "You have a third on your plate. Do you want that half, or will you wait for more thirds?"
 
 ### Equal Share Spy (6 min)
 

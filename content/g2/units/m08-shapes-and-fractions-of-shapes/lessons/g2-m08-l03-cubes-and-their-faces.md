@@ -106,9 +106,9 @@ The app game shows solids drawn flat, so some faces hide. Keep the paper cube ne
 
 ### The one-eyed robot (6 min)
 
-**You need:** the die, the tea box, a paper towel tube to look through
+**You need:** the die, the tea box, a paper towel tube or a rolled-up sheet of paper to look through
 
-Your child is a robot whose camera is the paper towel tube. Hold up the tea box with only its small square end facing the tube and ask the robot what it sees. Many children say "a square face, so it's a cube!" Turn the box to show a long face. Talk about why the robot was wrong: one look wasn't enough. Then the robot looks at the die face by face. How many looks does it need before it can say "cube" for sure?
+Your child is a robot whose camera is the tube. Hold up the tea box with only its small square end facing the tube and ask the robot what it sees. Many children say "a square face, so it's a cube!" Turn the box to show a long face. Talk about why the robot was wrong: one look wasn't enough. Then the robot looks at the die face by face. How many looks does it need before it can say "cube" for sure?
 
 > **Say:** "Beep. My camera sees one square face. Is this a cube? What else does the robot need to look at before it decides?"
 
