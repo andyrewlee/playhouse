@@ -23,6 +23,17 @@ const app = (path: string, method = "GET", body?: unknown) =>
 
 const b64 = (bytes: Uint8Array) => Buffer.from(bytes).toString("base64url")
 
+/** Another project may be at this address: look before sending anything. */
+const me = await fetch(`${base}/api/me`)
+	.then((r) => (r.ok ? json(r) : null))
+	.catch(() => null)
+if (typeof me?.mcp !== "string") {
+	console.error(
+		`${base} isn't a running Playhouse. Give its address: bun tools/check-agent.ts <address>`,
+	)
+	process.exit(1)
+}
+
 export const connect = async (mayWrite: boolean) => {
 	const client = await json(
 		await fetch(`${base}/register`, {
