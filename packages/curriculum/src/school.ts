@@ -160,6 +160,64 @@ export function daysOffOf(settings: unknown): DaysOff {
 			)
 }
 
+/** When each day was last taken off or made a school day again, in milliseconds. Kept beside `daysOff`. */
+export type DaysOffAt = Readonly<Record<string, number>>
+type OffKept = { readonly daysOff: DaysOff; readonly daysOffAt?: DaysOffAt }
+
+const daysOffAtOf = (settings: unknown): DaysOffAt => {
+	const kept = (settings as { daysOffAt?: unknown } | null | undefined)?.daysOffAt
+	return typeof kept !== "object" || kept === null
+		? {}
+		: Object.fromEntries(
+				Object.entries(kept).filter(
+					(each): each is [string, number] => isDay(each[0]) && Number.isFinite(each[1]),
+				),
+			)
+}
+
+const byDay = <A>(days: Readonly<Record<string, A>>): Record<string, A> =>
+	Object.fromEntries(Object.entries(days).sort(([a], [b]) => (a < b ? -1 : 1)))
+
+/** These days taken off, for `why`, or made school days again (null), in a child's settings. */
+export function changeDaysOff(
+	settings: unknown,
+	days: readonly string[],
+	why: string | null,
+	now: number,
+): OffKept {
+	const daysOff: Record<string, string> = { ...daysOffOf(settings) }
+	const daysOffAt: Record<string, number> = { ...daysOffAtOf(settings) }
+	for (const day of days) {
+		if (why === null) delete daysOff[day]
+		else daysOff[day] = why
+		// always after what this copy knew, even if the other clock was ahead
+		daysOffAt[day] = Math.max(now, (daysOffAt[day] ?? 0) + 1)
+	}
+	return { daysOff: byDay(daysOff), daysOffAt: byDay(daysOffAt) }
+}
+
+/**
+ * The days off of two copies of a child's settings, each day as it was last changed. A day only one
+ * copy has is kept, unless the other took it off later.
+ */
+export function mergeDaysOff(there: unknown, here: unknown): OffKept {
+	const [a, b] = [there, here].map((copy) => ({ off: daysOffOf(copy), at: daysOffAtOf(copy) }))
+	const daysOff: Record<string, string> = {}
+	const daysOffAt: Record<string, number> = {}
+	for (const day of new Set([a!, b!].flatMap(({ off, at }) => Object.keys({ ...off, ...at })))) {
+		const [before, after] = [a!.at[day] ?? 0, b!.at[day] ?? 0]
+		const why =
+			before > after ? a!.off[day] : (b!.off[day] ?? (after === 0 ? a!.off[day] : undefined))
+		if (why !== undefined) daysOff[day] = why
+		const at = Math.max(before, after)
+		if (at > 0) daysOffAt[day] = at
+	}
+	return {
+		daysOff: byDay(daysOff),
+		...(Object.keys(daysOffAt).length > 0 ? { daysOffAt: byDay(daysOffAt) } : {}),
+	}
+}
+
 /** What is kept of a child that the plan needs. Read with `childOf`, which takes anything. */
 export interface Child {
 	/** The outline of each subject's own grade, where it isn't `level`. */

@@ -438,7 +438,7 @@ describe("an agent", () => {
 	})
 
 	test("sees the family's own titles in the plan, and takes days off for one kid", async () => {
-		const { json, ask, tool } = await withAgent()
+		const { json, ask, tool, now } = await withAgent()
 		await json("/api/kids", "POST", mia)
 		const [first, second] = (await json("/api/kids", "POST", leo)).kids
 		const plan = async (kid: string) =>
@@ -466,7 +466,13 @@ describe("an agent", () => {
 		expect((await json(`/api/kids/${first.id}/state`)).settings).toEqual({
 			rate: 0.7,
 			daysOff: { "2026-12-15": "Trip to the lake", "2026-12-16": "Trip to the lake" },
+			daysOffAt: { "2026-12-15": now(), "2026-12-16": now() },
 		})
+		// a device that had not sent its own settings yet does not know of the trip
+		await ask(`/api/kids/${first.id}/state/settings`, "PUT", { value: { rate: 0.9, daysOff: {} } })
+		const kept = (await json(`/api/kids/${first.id}/state`)).settings
+		expect(kept.rate).toBe(0.9)
+		expect(Object.keys(kept.daysOff)).toEqual(["2026-12-15", "2026-12-16"])
 		expect((await json(`/api/kids/${second.id}/state`)).settings).toBeUndefined()
 	})
 

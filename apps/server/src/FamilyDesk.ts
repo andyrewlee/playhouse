@@ -138,9 +138,9 @@ export const openDesk = (parts: DeskParts, caller: Caller): FamilyDesk => {
 			mustWrite()
 			checkedPrivate([given.why ?? ""])
 			const kid = schoolKid(asked)
-			const { daysOff, said } = daysOffFor(kid, parts.now(), given)
+			const { said, ...off } = daysOffFor(kid, parts.now(), given)
 			// with the kid's other settings, where the app reads and changes them too
-			store.putState(kid.id, "settings", { ...(kid.state["settings"] as object), daysOff })
+			store.putState(kid.id, "settings", { ...(kid.state["settings"] as object), ...off })
 			return said
 		},
 		together: (level) => parts.courses.together(levelOf(level)),

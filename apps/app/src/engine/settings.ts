@@ -22,6 +22,8 @@ export interface Settings {
 	holidayWeeks: string[]
 	/** Days with no school and what each is for, by date: nothing is planned on them. An agent sets them. */
 	daysOff: Record<string, string>
+	/** When each of those days was last changed, so two devices and an agent never undo each other's. */
+	daysOffAt?: Record<string, number>
 	/** The grown-up's quick look back after a lesson (engine/selfcheck.ts). */
 	selfCheck: boolean
 	/** Training-wheel colours for new letter groups (sh, ch, th) on reading screens, fading as they become secure. */

@@ -14,6 +14,7 @@
  */
 import * as stylex from "@stylexjs/stylex"
 import {
+	changeDaysOff,
 	daysOffOf,
 	isElementary,
 	LEVEL_NAMES,
@@ -313,10 +314,12 @@ export const TodayPageNoDeps = Html.component({
 		},
 		ClickedSchoolOn: ($, { days }) => {
 			const settings = $.reads.settings
-			const daysOff = Object.fromEntries(
-				Object.entries(settings.daysOff ?? {}).filter(([day]) => !days.includes(day)),
+			return $.run(
+				Settings.set({
+					...settings,
+					...changeDaysOff(settings, days, null, new Date($.props.now).getTime()),
+				}),
 			)
-			return $.run(Settings.set({ ...settings, daysOff }))
 		},
 		ClickedPage: ($, { path }) => $.emit(TodayPageEvents.RequestedPage({ path })),
 		ToggledDone: ($, { key, minutes }) =>
