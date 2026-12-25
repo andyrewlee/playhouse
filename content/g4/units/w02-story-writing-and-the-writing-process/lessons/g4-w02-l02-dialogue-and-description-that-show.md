@@ -104,7 +104,7 @@ Backstage, Marcus held up a drumstick like a trophy. "Told you," he said with a 
 
 ## Day 2: Practice
 
-Your child works the printed page. Read any item aloud. Item 8 happens in the unit story draft.
+Your child works the printed page. Read any item aloud. Item 8 happens in the unit story draft, and it's the big one. If the draft isn't finished today, your child adds a paragraph a day in writing time, telling it aloud first if that helps. Aim for a page or two, with an ending. A short story that is finished is worth more here than a long one that isn't, because every lesson after this works on it.
 
 1. Is this telling or showing? "Kenji was angry when his little brother knocked over his block tower."
 2. Is this telling or showing? "Kenji slammed his bedroom door so hard that the poster on it fell off."
