@@ -140,7 +140,7 @@ Your child draws a flowchart with diamonds for questions and boxes for actions. 
 4. "Rewrite with dashes: My little brother the loudest person I know was silent." **Answer:** My little brother--the loudest person I know--was silent.
 5. "Punctuate: The game of course was canceled." **Answer:** The game, of course, was canceled.
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, cover the extra part with a sticky note: do you still know which one is meant? If yes, it takes two marks, one on each side. Play Sentence surgery and try again.
 
 ## Hands-on activities
 

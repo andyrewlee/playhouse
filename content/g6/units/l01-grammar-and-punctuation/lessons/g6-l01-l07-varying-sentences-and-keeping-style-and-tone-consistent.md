@@ -156,7 +156,7 @@ Your child writes a procedure: "COMBINE(first, second, joiner): IF joiner is and
 4. "Fix the tone for a report: The Great Wall is super long and honestly kind of amazing." **Answer:** Answers vary, such as The Great Wall stretches for thousands of miles and is an impressive feat of engineering.
 5. "Name the tone of the last two sentences of The Lens That Lit the Coast." **Answer:** Answers vary, such as serious, admiring or proud; any tone that fits "It was a simple idea. It saved countless lives."
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, lay two short sentences side by side and ask, "Is the link time, cause or contrast?" Pick the joining word from that. Then play Sentence remix, or Tone switch if item 4 was missed.
 
 ## Hands-on activities
 

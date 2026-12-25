@@ -137,7 +137,7 @@ Write a template with named slots: "[subject] gave [object] [owner] notes." Each
 4. "Choose: (We, Us) campers sang by the fire." **Answer:** We
 5. "Name the case of each pronoun: Their dog chased us." **Answer:** Their is possessive; us is objective.
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, cover the other name and read the sentence again: "Me washed the car"? For it's, say "it is" and listen. Play Case court with five cards a day, then ask again.
 
 ## Hands-on activities
 

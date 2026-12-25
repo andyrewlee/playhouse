@@ -139,7 +139,7 @@ Your child writes the rule as pseudocode: "IF the suffix starts with a vowel AND
 4. "Fill in: ___ going to love ___ new puppy. (their or they're)" **Answer:** They're; their
 5. "Spell the word that means to divide into parts, and give a memory trick for it." **Answer:** separate, with a trick such as "there's a rat in separate."
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, clap the word to find the beat: ad-MIT doubles the t, VIS-it doesn't. For they're, say "they are". Play Suffix machine with five words a day, then ask again.
 
 ## Hands-on activities
 

@@ -135,7 +135,7 @@ Play a careless grammar checker. Read sentences aloud and give its messages: for
 4. "Rewrite: I seen a fox last night." **Answer:** I saw a fox last night.
 5. "Name one strategy for catching variations in your writing." **Answer:** Any real strategy, such as reading aloud slowly, crossing out the middle to find the subject, counting negatives, checking helper verbs, using a watch list or looking it up.
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, fix one missed sentence a day aloud: cross out "of towels" to find the subject, or tap the table once for each negative word. Then play Editing toolkit relay and ask again.
 
 ## Hands-on activities
 

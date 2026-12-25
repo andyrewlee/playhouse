@@ -137,7 +137,7 @@ Write the rule as a program: "Remove the -self word. If the sentence still works
 4. "Fix: The players cheered theirselves on." **Answer:** themselves
 5. "Write a sentence with ourselves as an intensive pronoun." **Answer:** Answers vary, such as We ourselves cleaned the whole beach.
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, take the -self word out and read the sentence. Still fine? Then it only adds force. If it breaks, look for who it points back to. Play Spotlight and ask again in two days.
 
 ## Hands-on activities
 

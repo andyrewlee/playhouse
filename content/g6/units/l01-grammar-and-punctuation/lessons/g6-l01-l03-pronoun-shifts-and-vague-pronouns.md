@@ -140,7 +140,7 @@ Write two cards: "The trophy didn't fit in the suitcase because it was too big."
 4. "Fix it: In the recipe, it says to bake for twenty minutes." **Answer:** The recipe says to bake for twenty minutes.
 5. "Fix it: Desmond took the lid off the jar and washed it." **Answer:** Name the noun, such as Desmond took the lid off the jar and washed the jar.
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, draw an arrow from each pronoun to the noun it stands for. Two places to land, or none? Then put the noun in. Play Antecedent arrows with three sentences a day and check again.
 
 ## Hands-on activities
 
