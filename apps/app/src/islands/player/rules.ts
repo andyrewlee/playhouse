@@ -127,7 +127,10 @@ export const NARROW_HINTS: Partial<Record<Screen["type"], [string, string]>> = {
 	order: ["Which one comes first?", "Which of these comes next?"],
 	pattern: ["What repeats when you say it out loud?", "Which of these two fits?"],
 	blend: ["Say the sounds fast with your grown-up.", "Which of these two is it?"],
-	"build-word": ["What do you hear first when you say it slowly?", "Which of these letters is next?"],
+	"build-word": [
+		"What do you hear first when you say it slowly?",
+		"Which of these letters is next?",
+	],
 	"read-word": ["Point under each letter and say it slowly.", "Which of these two is it?"],
 	equation: ["Count the pictures together.", "Which of these two fits?"],
 	"number-line": ["Count along the line from the start.", "Which of these two is it?"],
@@ -138,43 +141,6 @@ export const NARROW_HINTS: Partial<Record<Screen["type"], [string, string]>> = {
 	"teach-robot": ["Is it the same kind of thing?", "Look at the box with yellow dashes."],
 	"next-word": ["Say the line with me and add the last word.", "Which of these two fits?"],
 	"say-aloud": [SPOKEN_HINTS[0], SPOKEN_HINTS[1]],
-}
-
-/** Speakable sounds for letters, so "c" is said as a sound and not a letter name. */
-const SOUNDS: Record<string, string> = {
-	a: "ah",
-	b: "buh",
-	c: "kuh",
-	d: "duh",
-	e: "eh",
-	f: "fff",
-	g: "guh",
-	h: "hhh",
-	i: "ih",
-	j: "juh",
-	k: "kuh",
-	l: "lll",
-	m: "mmm",
-	n: "nnn",
-	o: "aw",
-	p: "puh",
-	q: "kwuh",
-	r: "rrr",
-	s: "sss",
-	t: "tuh",
-	u: "uh",
-	v: "vvv",
-	w: "wuh",
-	x: "ks",
-	y: "yuh",
-	z: "zzz",
-	sh: "shhh",
-	ch: "chuh",
-	th: "thh",
-	ck: "kuh",
-}
-export function soundOf(part: string): string {
-	return SOUNDS[part.toLowerCase()] ?? part
 }
 
 /** Every lesson ends on a calm "All done" screen with an off-screen activity. */

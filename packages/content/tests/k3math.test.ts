@@ -89,9 +89,9 @@ describe("K3 math lessons (m01 to m10)", () => {
 			screens(l).forEach((s, i) => {
 				if (UNSCORED.has(s.type)) return
 				const h = s.hints ?? []
-				const spoken = h.every((x) => /^[^.?]+[.?]$/.test(x)) && !/^Can you/.test(h.at(-1) ?? "")
-				if (h.length < 2 || !h[0]!.endsWith("?") || !spoken)
-					bad.push(`${l.id} screen ${i + 1}`)
+				const spoken =
+					h.every((x) => /^[^.?]+[.?]$/.test(x)) && !(h.at(-1) ?? "").startsWith("Can you")
+				if (h.length < 2 || !h[0]!.endsWith("?") || !spoken) bad.push(`${l.id} screen ${i + 1}`)
 			})
 		expect(bad).toEqual([])
 	})
