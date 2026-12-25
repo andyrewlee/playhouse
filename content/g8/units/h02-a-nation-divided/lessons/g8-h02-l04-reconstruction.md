@@ -10,7 +10,7 @@ Your child will sort what changed after the Civil War from what stayed the same,
 
 The change was enormous. Three amendments went into the Constitution. The Thirteenth ended slavery, except as a punishment for crime. The Fourteenth made nearly everyone born in the country a citizen, with "the equal protection of the laws". (Most Native people were left out until 1924.) The Fifteenth said that a citizen's vote couldn't be denied because of race. Women of every race were still left out. Freed people married legally, searched for lost family, founded churches and schools, voted by the hundreds of thousands, and served in Congress.
 
-And much didn't change. Most freed people had no land. Many became **sharecroppers**, farming a piece of someone else's land in return for part of the crop, and often sinking into debt. White groups such as the Ku Klux Klan used murder and terror to keep Black people from voting. In 1877 the last federal soldiers stopped guarding southern statehouses. Over the next thirty years, southern states wrote rules that took the vote away.
+And much didn't change. Most freed people had no land. Many became **sharecroppers**, farming a piece of someone else's land in return for part of the crop, and often sinking into debt. White groups such as the Ku Klux Klan used murder and terror to keep Black people from voting. In 1877 the last federal soldiers stopped guarding southern statehouses. Over the next thirty years, southern states wrote rules that **disfranchised** Black citizens, which means that they took the vote away.
 
 Think of a family that gets the keys to a house but not the deed. They paint it, plant a garden and send the children to school from it. Then somebody else walks in, and nobody comes when they call for help.
 

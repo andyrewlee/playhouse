@@ -13,7 +13,7 @@ Choose two quiet sittings of about 20 minutes (items 1 to 6, then items 7 to 12)
 
 ## The check
 
-1. **Gold and land (D2.Geo.12.6-8).** "San Francisco went from about 1,000 people to 25,000 in under two years. What would that do to the land around it, and to the people already there?" **Answer:** Open land became houses, docks, farms and mines; Mexican owners lost land; Native people were driven out or killed
+1. **Gold and land (D2.Geo.12.6-8).** "San Francisco went from about 1,000 people to 25,000 in under two years. What would that do to the land around it, and to the people already there?" **Answer:** Native land, ranches and fields became houses, docks, farms and mines; Mexican owners lost land; Native people were driven out or killed
 2. **One plaque (D2.His.3.6-8).** "A town wants a plaque for either a railroad owner or the workers who laid the track. What questions would you ask before choosing?" **Answer:** Such as what changed because of each, for how many, for how long, and whose story is missing
 3. **Two writers (D2.His.6.6-8).** "James Norcom's advertisement and Harriet Jacobs's book are about the same escape. Why are they so different?" **Answer:** He wanted her caught and himself respected; she wanted readers to know, and to protect people
 4. **Working for change (D2.Civ.14.6-8).** "Tell me two ways abolitionists tried to end slavery, and what people might use now for the same kind of job." **Answer:** Any two fair pairs, with a difference

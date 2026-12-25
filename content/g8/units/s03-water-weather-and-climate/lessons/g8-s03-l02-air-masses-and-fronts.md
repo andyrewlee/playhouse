@@ -64,7 +64,7 @@ About 10 minutes. Freeze some ice cubes with a lot of blue food coloring the nig
 
 ### Step 4. Read the data: when did it hit? (12 min)
 
-**Do:** Show this table. It is for a made-up town, but the pattern is typical of a strong cold front in spring.
+**Do:** Show this table. It is for a made-up town, but the pattern is typical of a strong cold front in spring. A millibar is the unit that weather reports use for air pressure.
 
 | Time | Temperature (°F) | Pressure (millibars) | Wind from | Sky |
 | --- | --- | --- | --- | --- |

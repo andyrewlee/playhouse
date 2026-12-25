@@ -13,7 +13,7 @@
     {
       "id": "g8-h02-check-01",
       "prompt": "Say: 'After gold was found, San Francisco went from about 1,000 people to 25,000 in under two years. What would that do to the land around it, and to the people already there?'",
-      "lookFor": "Fields and open land turn into houses, docks, farms and mines. Mexican landowners lost land in long court cases, and Native people were driven out or killed.",
+      "lookFor": "Native land, ranches and fields turn into houses, docks, farms and mines. Mexican landowners lost land in long court cases, and Native people were driven out or killed.",
       "ifNotYet": "Revisit g8-h02-l01. Fill in the California row of the table again: who came, who was forced out, what the land became.",
       "standards": ["D2.Geo.12.6-8"],
       "lessons": ["g8-h02-l01"]
