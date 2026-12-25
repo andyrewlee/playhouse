@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 7, on a day when your child is rested. It takes about 25 minutes, one-on-one, and can be split over two days.
+Do the check after lesson 7, on a day when your child is rested. It takes about 25 minutes, one-on-one, or 35 if your child writes slowly, and splits well over two days (items 1 to 5, then 6 to 10).
 
 - Call it a game: "Let's see all the problem solving and pattern finding you can do now."
 - Have counters, the addition table and multiplication table your child made (face down until an item needs one), paper and a pencil on the table. Your child may use counters or a drawing for any item.
@@ -24,7 +24,7 @@ Do the check after lesson 7, on a day when your child is rested. It takes about 
 7. **Estimate and check (3.OA.D.8).** Write 68 - 24 + 19. "Estimate by rounding to the nearest ten, then solve it exactly. Does your answer make sense?" **Answer:** estimate 70 - 20 + 20 = 70; exact 63; yes, it is close
 8. **Same-sum pattern (3.OA.D.9).** Point to 8 + 6 = 14 in the addition table. "Name two other facts with a sum of 14. Why do they all make 14?" **Answer:** such as 7 + 7 and 9 + 5; one number goes up 1 and the other goes down 1
 9. **Mixed: a two-step story and a table pattern (3.OA.D.8, 3.OA.D.9).** "Ivy has 9 boxes with 6 pencils in each box. She gives 20 pencils to her class. How many are left? Use a pattern to explain how you found 9 × 6." **Answer:** 34; 9 × 6 = 54 (10 × 6 = 60, take away 6), then 54 - 20 = 34
-10. **Mixed: check with even and odd and an estimate (3.OA.D.8, 3.OA.D.9).** "Teddy says 7 boxes of 5 crayons, plus 8 more crayons, is 44 crayons. Use even and odd, and an estimate, to check Teddy. What is the right answer?" **Answer:** 7 × 5 is odd and odd plus 8 is odd, so 44 (even) is wrong; the estimate of about 45 is too close to catch it; the right answer is 43
+10. **Mixed: check with even and odd and an estimate (3.OA.D.8, 3.OA.D.9).** "Teddy says 7 boxes of 5 crayons, plus 8 more crayons, is 44 crayons. Use even and odd, and an estimate, to check Teddy. What is the right answer?" **Answer:** 7 × 5 is odd and odd plus 8 is odd, so 44 (even) is wrong; an estimate of 45 or 50 is too close to catch it; the right answer is 43
 11. **On your own: work backward (3.OA.D.8).** For your child to work alone, in writing. "Ben thinks of a number. Ben multiplies it by 6 and then adds 8. The answer is 50. A. Write an equation with n for Ben's number. B. Find the number and check it. C. Mia starts with 50 ÷ 6. Why doesn't that work?" **Answer:** A: 6 × n + 8 = 50. B: 50 - 8 = 42 and 42 ÷ 6 = 7. Check: 6 × 7 + 8 = 50. C: The 8 was added last, so it has to come off first. 50 isn't 6 equal groups. Only 42 of it is.
 
 ## Record sheet

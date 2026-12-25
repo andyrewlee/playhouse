@@ -141,7 +141,7 @@ On your turn, roll all three dice. Choose two of them to multiply, then add or s
 
 **You need:** two or three multipacks from a grocery trip, paper and a pencil
 
-When the groceries come home, your child reads the packs ("10 granola bars", "6 yogurts") and writes a true two-step story about your week: "We have 2 boxes of 10 granola bars. I take 1 to school each of 5 days. How many are left on Friday?" They solve it, then check on Friday by counting what's really left.
+When the groceries come home, your child reads the packs ("10 granola bars", "6 yogurts") and writes a true two-step story about your week: "We have 2 boxes of 10 granola bars. I eat 1 a day from Monday to Friday. How many are left on Friday?" They solve it, then check on Friday by counting what's really left.
 
 ## Connect to life
 
