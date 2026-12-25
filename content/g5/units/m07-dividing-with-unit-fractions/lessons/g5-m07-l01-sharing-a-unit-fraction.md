@@ -147,9 +147,9 @@ Shuffle each pile and put them face down. Each round, both players take one frac
 
 ### Paper Pizza Party (8 min)
 
-**You need:** 3 paper circles traced from a cereal bowl, scissors, a marker
+**You need:** 4 paper circles traced from a cereal bowl, scissors, a marker
 
-Your child runs a pretend pizza shop. Cut one circle into 2 slices, one into 3 and one into 4. Order as a customer: "My table of 3 shares one of your fourths." Your child cuts that slice into 3 equal pieces, lays one against an uncut circle to see how many would fill it, and writes a receipt: "(1/4) ÷ 3 = 1/12 of a pizza each." After three orders, swap jobs and your child checks your receipts.
+Your child runs a pretend pizza shop. Cut one circle into 2 slices, one into 3 and one into 4. Leave the last one whole. Order as a customer: "My table of 3 shares one of your fourths." Your child cuts that slice into 3 equal pieces, lays one on the uncut circle to see how many would fill it, and writes a receipt: "(1/4) ÷ 3 = 1/12 of a pizza each." After three orders, swap jobs and your child checks your receipts.
 
 ## Connect to life
 

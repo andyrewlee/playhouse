@@ -95,6 +95,15 @@
         ]
       },
       {
+        "type": "model",
+        "say": "Each small step is 1/4. Start at 0 and take 7 steps. Put the point where you land.",
+        "model": {"kind": "number-line", "from": 0, "to": 3, "parts": 4, "point": 1.75},
+        "hints": [
+          "How many small steps take you from 0 to 1?",
+          "4 steps reach 1. How many more steps do you take after that?"
+        ]
+      },
+      {
         "type": "choose",
         "say": "Which question means the same as 4 ÷ (1/5)?",
         "options": [{"text": "What is 1/5 of 4?"}, {"text": "How many fifths fit in 4?"}, {"text": "What is 4 split into 5 parts?"}],
@@ -130,7 +139,7 @@
       {
         "type": "choose",
         "say": "Is 2 ÷ (1/4) more or less than 2?",
-        "options": [{"text": "Less than 2"}, {"text": "More than 2"}],
+        "options": [{"text": "Less than 2"}, {"text": "More than 2"}, {"text": "Exactly 2"}],
         "answer": 1,
         "hints": [
           "How many fourths fit in just one whole?",

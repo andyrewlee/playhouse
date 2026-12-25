@@ -115,11 +115,21 @@
       {
         "type": "choose",
         "say": "Teddy says 5 ÷ (1/2) = 2 1/2, because Teddy cut 5 in half. Is Teddy right?",
-        "options": [{"text": "No, the quotient is 10"}, {"text": "Yes, the quotient is 2 1/2"}],
+        "options": [{"text": "No, the quotient is 10"}, {"text": "Yes, the quotient is 2 1/2"}, {"text": "No, the quotient is 7"}],
         "answer": 0,
         "hints": [
           "5 ÷ (1/2) asks how many halves fit in 5. Could that be fewer than 5?",
           "Check: is 2 1/2 halves the same as 5?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "$3 is shared equally by 4 people. Which one finds how much each person gets?",
+        "options": [{"text": "3 ÷ (1/4)"}, {"text": "3 ÷ 4"}, {"text": "4 ÷ 3"}],
+        "answer": 1,
+        "hints": [
+          "Is the question asking how many quarters fit in $3, or how to share $3?",
+          "The amount being shared goes first. What do you divide it by?"
         ]
       },
       {

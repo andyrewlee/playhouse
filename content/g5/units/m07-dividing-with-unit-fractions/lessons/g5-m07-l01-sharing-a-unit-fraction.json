@@ -95,7 +95,7 @@
       {
         "type": "choose",
         "say": "Which drawing matches (1/3) ÷ 2?",
-        "options": [{"text": "One half split into 3 equal parts"}, {"text": "One third and 2 more thirds"}, {"text": "One third split into 2 equal parts"}],
+        "options": [{"text": "One half split into 3 equal parts"}, {"text": "2 whole strips split into thirds"}, {"text": "One third split into 2 equal parts"}],
         "answer": 2,
         "hints": [
           "What are you starting with: a third or a half?",
@@ -110,6 +110,15 @@
         "hints": [
           "Picture every third of the strip split into 2 parts. How many parts in the whole?",
           "3 thirds with 2 parts in each. Each part is 1 out of how many?"
+        ]
+      },
+      {
+        "type": "model",
+        "say": "This strip is cut into 8 equal parts. Half of the strip is shared equally by 2 people. Shade one person's share.",
+        "model": {"kind": "fraction", "parts": 8, "shaded": 2},
+        "hints": [
+          "How many parts are in half of the strip?",
+          "Half is 4 parts. Share them between 2 people. How many parts does one person get?"
         ]
       },
       {

@@ -12,7 +12,7 @@ Lessons 1 and 2 gave your child the picture and the computation. A story adds tw
 
 About 10 minutes.
 
-- Draw a brownie pan on paper: a rectangle 4 squares tall and 6 squares wide (3-centimeter squares), 24 squares in all. Make 3 copies. On the first, cross out the top 2 rows, half the pan, as "already eaten".
+- Draw a brownie pan on paper: a rectangle 4 squares tall and 6 squares wide (3-centimeter squares), 24 squares in all. Draw 4 of them. On the first, cross out the top 2 rows, half the pan, as "already eaten".
 - 24 dried beans or pieces of cereal, and 3 small plates or cups.
 - Write these stories on index cards, one per card:
   - "Diego's family has 1/4 of a lasagna left. It is split equally into 2 lunches. How much of the whole lasagna is each lunch?"

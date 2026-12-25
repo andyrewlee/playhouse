@@ -93,6 +93,15 @@
         ]
       },
       {
+        "type": "model",
+        "say": "A 3 meter rope is cut into pieces 1/4 meter long. Put the point where the 10th piece ends.",
+        "model": {"kind": "number-line", "from": 0, "to": 3, "parts": 4, "point": 2.5},
+        "hints": [
+          "How many pieces come from the first meter?",
+          "8 pieces use up 2 meters. How far do 2 more pieces reach?"
+        ]
+      },
+      {
         "type": "choose",
         "say": "A dog eats 1/4 can of food a day. How many days will 3 cans last?",
         "options": [{"text": "3/4"}, {"text": "12"}, {"text": "7"}],
