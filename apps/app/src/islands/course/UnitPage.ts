@@ -21,6 +21,7 @@ import { levelSeeds } from "../../parent/plan"
 import { Attempts, Played, Settings, Warmups } from "../atoms"
 import { Crumbs } from "../shared/Crumbs"
 import { FamilyNote } from "../shared/FamilyNote"
+import { TimerNote } from "../shared/TimerNote"
 import { sx } from "../sx"
 import { CoursePageEvents, CoursePageMessage } from "./LevelPage"
 import {
@@ -143,6 +144,7 @@ export const UnitPage = Html.component({
 					" An optional unit. Do these lessons whenever your child is keen, in any order. Skipping them never puts you behind.",
 				),
 			SampleNote(h, unit.level),
+			TimerNote(h, settings, [unit.guide, unit.activities, unit.checks]),
 			WarmupCard(h, unit, warmups[unit.id]),
 			sx(h.h2, undefined, ps.sectionTitle).children("Lessons"),
 			sx(h.p, undefined, ps.small, ps.muted, styles.key).children(

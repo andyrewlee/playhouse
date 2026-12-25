@@ -338,7 +338,9 @@ export function openRoute(route: AppRoute, reads: Reads, once: Once): Opened {
 			return plain(once("page", () => yearPage()))
 		case "Together": {
 			const { level } = settings.current
-			return plain(once(`page ${level}`, () => togetherPage(level)))
+			const { subjects = {} } = setupOf(settings)
+			const { english, world } = subjects
+			return plain(once(`page ${level} ${english} ${world}`, () => togetherPage(level, subjects)))
 		}
 		case "Words": {
 			const level = setupOf(settings).subjects?.english ?? settings.current.level

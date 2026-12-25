@@ -40,6 +40,7 @@ import {
 	type Child,
 	type Course,
 	type CourseLevel,
+	type DaysOff,
 	type LevelId,
 	type LogEntry,
 	type Step,
@@ -224,7 +225,7 @@ export function daysOffFor(
 	kid: SchoolKid,
 	now: Date,
 	{ days, why, remove }: DaysAsked,
-): ReturnType<typeof changeDaysOff> & { readonly said: string } {
+): { readonly daysOff: DaysOff; readonly said: string } {
 	const asked = [...new Set(days.map((day) => askedDay(day, now, kid.zone)))].sort()
 	const weekdays = asked.filter((day) => weekdayOf(day) < 5)
 	if (weekdays.length === 0)
@@ -240,17 +241,17 @@ export function daysOffFor(
 		const gone = weekdays.filter((day) => before[day] !== undefined)
 		if (gone.length === 0) throw new NotSaved(`None of those days are off for ${kid.name}.`)
 		return {
-			...changeDaysOff(settings, gone, null, now.getTime()),
+			daysOff: changeDaysOff(settings, gone, null),
 			said: `School is on again for ${kid.name}: ${gone.join(", ")}.`,
 		}
 	}
 	const reason = why?.trim() || "a day off"
 	if (reason.length > 60) throw new NotSaved("Say what the days are for in 60 letters or fewer.")
-	const changed = changeDaysOff(settings, weekdays, reason, now.getTime())
-	if (Object.keys(changed.daysOff).length > MOST_OFF)
+	const daysOff = changeDaysOff(settings, weekdays, reason)
+	if (Object.keys(daysOff).length > MOST_OFF)
 		throw new NotSaved(`Keep days off to ${MOST_OFF}. Take away some that are past.`)
 	return {
-		...changed,
+		daysOff,
 		said: `Off for ${kid.name} (${reason}): ${list}. The lessons planned then wait for the next school day. The parent sees it on Today and can take it back there, or you can with remove: true (undo doesn't reach it).`,
 	}
 }

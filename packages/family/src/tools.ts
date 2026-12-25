@@ -444,13 +444,13 @@ const Undo = Tool.make("undo", {
 
 const ListKids = Tool.make("list_kids", {
 	description:
-		"The family's kids: each one's name, level, any subject taken from another grade, what they like and the parent's notes, and the family's own pictures. Call this first.",
+		"The family's kids: each one's name, level, any subject taken from another grade, whether timers are off, what they like and the parent's notes, and the family's own pictures. Call this first.",
 	success: text,
 	failure: Problem,
 }).annotate(Tool.Readonly, true)
 
 const UpdateKid = Tool.make("update_kid", {
-	description: `Keep what the parent tells you about a kid, so every later session knows it: what they like, notes on how they learn, the level they are on, or a grade for one subject when they are ahead or behind in it, from Kindergarten up. The subjects are math; english, which is reading, writing, grammar, spelling and the whole books together (reading can't move alone, so say so); and world, science and history. A subject given the kid's own level goes back to it. Give only what changed. Interests and notes replace what is there (an empty list or text clears them), so read them in list_kids first and keep the parent's own words. Notes tell you and other agents how to work: they change no lesson by themselves. undo puts back what was there, and the answer says what that was. ${KEEP_OUT}`,
+	description: `Keep what the parent tells you about a kid, so every later session knows it: what they like, notes on how they learn, the level they are on, or a grade for one subject when they are ahead or behind in it, from Kindergarten up. The subjects are math; english, which is reading, writing, grammar, spelling and the whole books together (reading can't move alone, so say so); and world, science and history. A subject given the kid's own level goes back to it. timers: false keeps clocks off their work. Give only what changed. Interests and notes replace what is there (an empty list or text clears them), so read them in list_kids first and keep the parent's own words. Notes tell you and other agents how to work: they change no lesson by themselves. undo puts back what was there, and the answer says what that was. ${KEEP_OUT}`,
 	parameters: Schema.Struct({
 		kid,
 		level: opt(levelId),
@@ -458,6 +458,12 @@ const UpdateKid = Tool.make("update_kid", {
 		notes: opt(Schema.String.annotate({ description: KEEP_OUT })),
 		subjects: opt(
 			Schema.Struct({ math: opt(levelId), english: opt(levelId), world: opt(levelId) }),
+		),
+		timers: opt(
+			Schema.Boolean.annotate({
+				description:
+					"false for a child who is upset by being timed, true to allow timers again. Off, no week of the math mix is timed, and pages whose games use a timer tell the parent to play without it. It rewrites no lesson, so leave clocks out of what you make for this kid too. The one-minute read still measures a minute, which the child never sees.",
+			}),
 		),
 	}),
 	success: text,
@@ -655,6 +661,7 @@ export interface FamilyDesk {
 			readonly interests?: ReadonlyArray<string> | undefined
 			readonly notes?: string | undefined
 			readonly subjects?: Readonly<Partial<Record<SubjectApart, string | undefined>>> | undefined
+			readonly timers?: boolean | undefined
 		},
 	) => string
 	/** The course's own worksheet pages for a lesson, as its makers wrote them. */

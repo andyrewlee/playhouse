@@ -4,7 +4,13 @@
  * Every atom is backed by this browser's localStorage through the pure engine functions, so the
  * saved shapes (and the progress.local.json export) are unchanged. Nothing leaves the device.
  */
-import type { CheckItem, LessonSpec, LevelId, LogEntry } from "@playhouse/curriculum"
+import {
+	stampSettings,
+	type CheckItem,
+	type LessonSpec,
+	type LevelId,
+	type LogEntry,
+} from "@playhouse/curriculum"
 import type { StateKey } from "@playhouse/family/api"
 import { Atom } from "effect/reactivity"
 import { loadAttempts, saveAttempts, stampBoxes, type Attempt } from "../engine/mastery"
@@ -58,7 +64,17 @@ function action<W>(run: (ctx: Atom.WriteContext<void>, value: W) => void): Atom.
 
 // ---- settings
 
-export const settingsAtom = persisted<Settings>(loadSettings, saveSettings)
+/** Every change made in the app notes its time, so an agent's and another device's are kept beside it. */
+export const settingsAtom: Atom.Writable<Settings> = Atom.keepAlive(
+	Atom.writable(
+		() => loadSettings(),
+		(ctx, value: Settings) => {
+			const next = stampSettings(ctx.get(settingsAtom), value, Date.now())
+			saveSettings(next)
+			ctx.setSelf(next)
+		},
+	),
+)
 
 export const setLevelAtom = action<LevelId>((ctx, level) => {
 	const s = ctx.get(settingsAtom)

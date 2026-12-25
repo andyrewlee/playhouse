@@ -32,6 +32,7 @@ import { Crumbs, type Crumb } from "../shared/Crumbs"
 import { FamilyNote } from "../shared/FamilyNote"
 import { QuestionList } from "../shared/Questions"
 import { StepBackNote } from "../shared/StepBack"
+import { TimerNote } from "../shared/TimerNote"
 import { sx } from "../sx"
 import { CoursePageEvents } from "./LevelPage"
 import {
@@ -331,6 +332,7 @@ export const LessonPageNoDeps = Html.component({
 				),
 			),
 			SampleNote(h, lesson.level),
+			TimerNote(h, settings, lesson),
 			StepBackNote(h, { lesson: found, attempts, name, today: h.props.today }),
 			screens > 0
 				? sx(h.section, undefined, ps.card, styles.start).children(

@@ -34,6 +34,8 @@ const NEXT: Readonly<Record<Status, string>> = {
 export interface QuickLooksOptions<M> {
 	readonly looks: ReadonlyArray<Look>
 	readonly progress: Progress
+	/** Timers are off for this child: the minute is kept where they don't see it. */
+	readonly noTimers?: boolean | undefined
 	readonly onMark: (look: Look, status: Status) => M
 	readonly onSkip: (looks: ReadonlyArray<Look>) => M
 }
@@ -41,7 +43,7 @@ export interface QuickLooksOptions<M> {
 /** The card, or nothing when no look is up. */
 export const QuickLooks = <M>(
 	h: Html.H<M>,
-	{ looks, progress, onMark, onSkip }: QuickLooksOptions<M>,
+	{ looks, progress, noTimers, onMark, onSkip }: QuickLooksOptions<M>,
 ) => {
 	if (looks.length === 0) return null
 	const open = looks.filter((look) => lookStatus(progress, look) === undefined)
@@ -53,6 +55,9 @@ export const QuickLooks = <M>(
 				.children("For you: is your child keeping up?"),
 			sx(h.p, undefined, ps.m0).children(
 				"Three times a year, do a few one-minute lists side by side, reading one day and numbers another. Any day in the next week or two is fine. Don't tell your child a score.",
+				noTimers
+					? " Timers are off for your child: keep the minute on a clock they can't see, and stop them with a thank you."
+					: null,
 			),
 			looks.map((look) => {
 				const status = lookStatus(progress, look)

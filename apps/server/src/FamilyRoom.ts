@@ -76,14 +76,37 @@ export type FamilyFiles = ReturnType<typeof courseFiles>
  * Everything one family's object answers, over its own database. The parent is named by the app's
  * worker or the door before a request gets here; an agent by the door alone.
  */
-export const familyFetch = (sql: Sql, files: FamilyFiles, source: Source) =>
+export const familyFetch = (
+	sql: Sql,
+	files: FamilyFiles,
+	source: Pick<Source, "newId" | "now"> & {
+		/** Wakes the object at this time (its `alarm`), in place of any time asked for before. */
+		readonly wakeAt: (time: number) => void
+	},
+) =>
 	Effect.gen(function* () {
 		migrate(sql)
+		let waking: number | undefined
+		const wakeWhenDue = () => {
+			const due = store.keptUntil()
+			if (due !== undefined && due !== waking) source.wakeAt((waking = due))
+		}
+		const kept: Source = {
+			...source,
+			// once the change it is part of is through
+			keptMore: () => queueMicrotask(wakeWhenDue),
+		}
 		// the person is the object's own name, so any call may say it
-		const storeFor = (person: string) => makeFamilyStore(sql, person, source)
+		const storeFor = (person: string) => makeFamilyStore(sql, person, kept)
 		const store = storeFor("")
-		// an object starts again each time the family comes back, so this needs no clock of its own
-		store.forgetOld()
+		/** Lets go what has been kept long enough, and asks to be woken for the next. */
+		const forget = () => {
+			store.forgetOld()
+			waking = undefined
+			wakeWhenDue()
+		}
+		// what an object kept from before it could wake itself goes when the family is next here
+		forget()
 		const parts = { ...files, store, now: source.now }
 		const deskFor = (caller: Caller) => openDesk(parts, caller)
 		const parent = (appUrl = "") => deskFor({ by: null, mayWrite: true, appUrl })
@@ -333,7 +356,7 @@ export const familyFetch = (sql: Sql, files: FamilyFiles, source: Source) =>
 				),
 			)
 		})
-		return { fetch: Effect.orDie(fetch) }
+		return { fetch: Effect.orDie(fetch), alarm: () => Effect.sync(forget) }
 	})
 
 /**
@@ -351,6 +374,7 @@ export class FamilyRoom extends Cloudflare.DurableObject<FamilyRoom>()(
 			familyFetch(sqlOf(state.raw.storage as never), courseFiles(env as never), {
 				newId: () => crypto.randomUUID().replaceAll("-", ""),
 				now: () => new Date(),
+				wakeAt: (time) => void state.raw.storage.setAlarm(time),
 			}).pipe(Effect.orDie),
 	),
 ) {}

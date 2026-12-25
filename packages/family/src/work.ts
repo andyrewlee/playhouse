@@ -4,7 +4,7 @@
  * device sends its own; doing it twice changes nothing. Whatever can't be read as expected is taken
  * as the later copy has it.
  */
-import { mergeDaysOff, mergeLogs } from "@playhouse/curriculum"
+import { mergeLogs, mergeSettings } from "@playhouse/curriculum"
 import type { StateKey } from "./api"
 
 type Rec = Readonly<Record<string, unknown>>
@@ -95,8 +95,8 @@ const mergeProgress = (there: unknown, here: unknown): unknown => {
 }
 
 /**
- * The server's copy (`there`) and a device's (`here`) as one. Settings are one choice, so the later
- * copy's stand, but for the days off, which an agent sets too: those are put together day by day.
+ * The server's copy (`there`) and a device's (`here`) as one. Each setting is as it was
+ * last changed, on any device or by an agent (@playhouse/curriculum settings.ts).
  * Answers (`attempts`) are kept one by one where they are stored.
  */
 export function mergeWork(key: StateKey, there: unknown, here: unknown): unknown {
@@ -123,11 +123,7 @@ export function mergeWork(key: StateKey, there: unknown, here: unknown): unknown
 		case "progress":
 			return mergeProgress(there, here)
 		case "settings":
-			return isRec(there) &&
-				isRec(here) &&
-				(there.daysOff !== undefined || there.daysOffAt !== undefined)
-				? { ...here, ...mergeDaysOff(there, here) }
-				: here
+			return mergeSettings(there, here)
 		default:
 			return here
 	}

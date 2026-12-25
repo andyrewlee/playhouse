@@ -24,7 +24,7 @@ import { Command, Component, UiSchema, type View } from "effect/ui"
 import { Html } from "effect/ui/html"
 import { ps } from "../../components/parentStyles"
 import { loadTogether } from "../../course/together"
-import { Log } from "../atoms"
+import { Log, Settings } from "../atoms"
 import { sx } from "../sx"
 import { BookPart, bookTitle } from "./book"
 import { MixPart } from "./mix"
@@ -71,6 +71,7 @@ interface Part {
 		readonly show: (
 			h: H,
 			week: number,
+			timers: boolean,
 		) => { title: string; body: ReadonlyArray<View.Content<typeof WeeklyMessage.Type> | null> }
 	}
 }
@@ -99,9 +100,9 @@ const PARTS: Readonly<Record<WeeklyKind, Part>> = {
 		at: ({ mix = [] }, days) => ({
 			weeks: mix.length,
 			now: weekAfter(days, mix.length),
-			show: (h, week) => ({
-				title: mix[week - 1]!.timed ? "against the clock" : "a bit of everything",
-				body: MixPart(h, mix[week - 1]!),
+			show: (h, week, timers) => ({
+				title: mix[week - 1]!.timed && timers ? "against the clock" : "a bit of everything",
+				body: MixPart(h, mix[week - 1]!, timers),
 			}),
 		}),
 	},
@@ -138,7 +139,7 @@ export const WeeklyPageNoDeps = Html.component({
 		week: Schema.NullOr(Schema.Finite),
 	}),
 	message: WeeklyMessage,
-	reads: { log: Log },
+	reads: { log: Log, settings: Settings },
 }).make({
 	init: ($) =>
 		$.set({ together: null, failed: false, week: null }).run(
@@ -180,7 +181,7 @@ export const WeeklyPageNoDeps = Html.component({
 				Callout(h, { tone: "info" }, `${LEVEL_NAMES[level]} doesn't have this.`),
 			)
 		const week = model.week ?? now
-		const { title, body } = show(h, week)
+		const { title, body } = show(h, week, h.reads.settings.timers !== false)
 		const turn = (to: number, label: string) =>
 			Button(h, { tone: "neutral", emphasis: "soft", size: "sm" })
 				.disabled(to < 1 || to > weeks)

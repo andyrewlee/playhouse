@@ -6,7 +6,7 @@
  * saved meanwhile never restarts it. The app's router (shell/RoutePage.ts) opens these, and tests
  * mount the same ones, with their own clock or date where a page takes one.
  */
-import type { PlaySpec, CourseLesson, LevelId } from "@playhouse/curriculum"
+import type { PlaySpec, CourseLesson, LevelId, SubjectLevels } from "@playhouse/curriculum"
 import { Effect, Layer } from "effect"
 import { gradePassages } from "../course/passages"
 import { readingOf } from "../course/reading"
@@ -98,9 +98,15 @@ export const todayPage = (now: Date = new Date()): Page =>
 /** The year's units by week, and the school records, as of `today`. */
 export const yearPage = (today: string = todayOf()): Page => page(YearPage, { today })
 export const factsPage = (today: string = todayOf()): Page => page(FactsPage, { today })
-/** Books, art and music for a level, as of `today`. */
-export const togetherPage = (level: LevelId, today: string = todayOf()): Page =>
-	page(TogetherPage, { today, level })
+/**
+ * Books, art and music for a level, as of `today`. The books to read come from the grade the child does
+ * English in, and those beside science and history from that subject's.
+ */
+export const togetherPage = (
+	level: LevelId,
+	{ english = level, world = level }: SubjectLevels = {},
+	today: string = todayOf(),
+): Page => page(TogetherPage, { today, level, english, world })
 /** Word work, the math mix or the week's book talk. */
 export const weeklyPage = (kind: WeeklyKind, level: LevelId, today: string = todayOf()): Page =>
 	page(WeeklyPage, { today, level, kind })

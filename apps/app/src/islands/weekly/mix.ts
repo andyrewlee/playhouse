@@ -6,10 +6,11 @@ import { Inline } from "../shared/Markdown"
 import { sx } from "../sx"
 import { styles, Text } from "./styles"
 
-export const MixPart = <M>(h: Html.H<M>, w: MixWeek) => [
+/** `timers` false: the family has clocks off, so a timed week is one like any other. */
+export const MixPart = <M>(h: Html.H<M>, w: MixWeek, timers: boolean) => [
 	Text(
 		h,
-		w.timed
+		w.timed && timers
 			? `This one is practice for a timed test. Clear the table, set a timer for ${w.timed} minutes, and don't help. When it rings, draw a line and let your child finish. Look at what they knew, not at the clock.`
 			: "Your child works alone, on paper, and shows the steps. A hard one gets a circle and another try at the end. After about 30 minutes, stop. What's left can wait for another day, or be left out.",
 	),

@@ -30,11 +30,31 @@ import { courseUnit } from "../../course/data"
 import { fillText } from "../../course/personalize"
 import { loadTogether } from "../../course/together"
 import { addDays } from "../../engine/mastery"
+import type { Settings as SettingsValue } from "../../engine/settings"
 import { levelTracks, touchedBefore } from "../../parent/year"
 import { Attempts, Log, Played, Settings } from "../atoms"
+import { TimerNote } from "../shared/TimerNote"
 import { sx } from "../sx"
 
 const Level = Schema.Literals(LEVEL_IDS)
+/** The child's level, for the ideas, and the grades their books come from. */
+const Levels = { level: Level, english: Level, world: Level }
+interface FromLevels {
+	readonly level: LevelId
+	readonly english: LevelId
+	readonly world: LevelId
+}
+const levelsOf = ({ level, english, world }: FromLevels): FromLevels => ({ level, english, world })
+
+/** The level's weeks, with the books to read from `english` and those beside units from `world`. */
+const loadFrom = async ({ level, english, world }: FromLevels): Promise<Together> => {
+	const [own, reads, beside] = await Promise.all([
+		loadTogether(level),
+		loadTogether(english),
+		loadTogether(world),
+	])
+	return { ...own, books: { ...reads.books, units: beside.books.units } }
+}
 
 export const TogetherMessage = UiSchema.TaggedEnum({
 	Loaded: { together: Schema.Any },
@@ -47,11 +67,11 @@ type H = Html.H<typeof TogetherMessage.Type>
 class NotLoaded extends Data.TaggedError("NotLoaded") {}
 
 export class LoadTogether extends Command.Service<LoadTogether>()("together/Load", {
-	args: { level: Level },
+	args: Levels,
 	success: TogetherMessage,
 }) {
-	static readonly layer = this.toLayer(({ level }) =>
-		Effect.tryPromise({ try: () => loadTogether(level), catch: () => new NotLoaded() }).pipe(
+	static readonly layer = this.toLayer((levels) =>
+		Effect.tryPromise({ try: () => loadFrom(levels), catch: () => new NotLoaded() }).pipe(
 			Effect.map((together) => TogetherMessage.Loaded({ together })),
 			Effect.orElseSucceed(() => TogetherMessage.Failed()),
 		),
@@ -89,7 +109,8 @@ const styles = stylex.create({
 	name: { fontWeight: weight.semibold },
 })
 
-function IdeaPart(h: H, kind: (typeof IDEA_KINDS)[number], idea: Idea, name: string) {
+function IdeaPart(h: H, kind: (typeof IDEA_KINDS)[number], idea: Idea, settings: SettingsValue) {
+	const name = settings.name.trim()
 	const words = (text: string) => fillText(text, name)
 	return sx(h.article, undefined, styles.idea)
 		.key(kind)
@@ -107,6 +128,7 @@ function IdeaPart(h: H, kind: (typeof IDEA_KINDS)[number], idea: Idea, name: str
 						.key("need")
 						.children(h.b("You need: "), `${idea.need.join(", ")}.`)
 				: null,
+			TimerNote(h, settings, idea),
 			sx(h.p, undefined, ps.small, ps.muted).children(words(idea.learn)),
 		)
 }
@@ -132,7 +154,7 @@ const BookList = (h: H, books: ReadonlyArray<Book>) =>
 
 export const TogetherPageNoDeps = Html.component({
 	name: "TogetherPage",
-	props: Schema.Struct({ today: Schema.String, level: Level }),
+	props: Schema.Struct({ today: Schema.String, ...Levels }),
 	model: Schema.Struct({
 		together: Schema.NullOr(Schema.Any),
 		failed: Schema.Boolean,
@@ -143,20 +165,17 @@ export const TogetherPageNoDeps = Html.component({
 	reads: { settings: Settings, attempts: Attempts, played: Played, log: Log },
 }).make({
 	init: ($) =>
-		$.set({ together: null, failed: false, week: null }).run(
-			LoadTogether.make({ level: $.props.level }),
-		),
+		$.set({ together: null, failed: false, week: null }).run(LoadTogether.make(levelsOf($.props))),
 	update: {
 		Loaded: ($, { together }) => $.evolve({ together, failed: false }),
 		Failed: ($) => $.evolve({ failed: true }),
-		ClickedRetry: ($) =>
-			$.evolve({ failed: false }).run(LoadTogether.make({ level: $.props.level })),
+		ClickedRetry: ($) => $.evolve({ failed: false }).run(LoadTogether.make(levelsOf($.props))),
 		PickedWeek: ($, { week }) => $.evolve({ week }),
 	},
 	view: (h, model) => {
 		const { settings, attempts, played, log } = h.reads
 		const { today } = h.props
-		const level: LevelId = h.props.level
+		const { level, english } = h.props
 		const name = settings.name.trim()
 		const header = PageHeader(h, {
 			title: "Books, art and music",
@@ -215,7 +234,7 @@ export const TogetherPageNoDeps = Html.component({
 								),
 							),
 							sx(h.div, undefined, styles.ideas).children(
-								IDEA_KINDS.map((kind) => IdeaPart(h, kind, ideas[kind], name)),
+								IDEA_KINDS.map((kind) => IdeaPart(h, kind, ideas[kind], settings)),
 							),
 						)
 				: null,
@@ -224,6 +243,11 @@ export const TogetherPageNoDeps = Html.component({
 						.key("together")
 						.children(
 							sx(h.h2, undefined, ps.sectionTitle).children("Read aloud together"),
+							english === level
+								? null
+								: sx(h.p, undefined, ps.small, ps.muted).children(
+										`Books for ${LEVEL_NAMES[english]}, the grade your child does English in.`,
+									),
 							BookList(h, books.together),
 						)
 				: null,
@@ -232,7 +256,7 @@ export const TogetherPageNoDeps = Html.component({
 						.key("alone")
 						.children(
 							sx(h.h2, undefined, ps.sectionTitle).children(
-								level === "k1" || level === "k2"
+								english === "k1" || english === "k2"
 									? "To look through on their own"
 									: "To read on their own",
 							),

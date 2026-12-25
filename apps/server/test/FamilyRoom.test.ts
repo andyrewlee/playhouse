@@ -466,7 +466,7 @@ describe("an agent", () => {
 		expect((await json(`/api/kids/${first.id}/state`)).settings).toEqual({
 			rate: 0.7,
 			daysOff: { "2026-12-15": "Trip to the lake", "2026-12-16": "Trip to the lake" },
-			daysOffAt: { "2026-12-15": now(), "2026-12-16": now() },
+			changedAt: { "daysOff.2026-12-15": now(), "daysOff.2026-12-16": now() },
 		})
 		const gone = JSON.parse((await tool("get_plan", { kid: "Mia", day: "2026-12-15" })).text)
 		expect(gone.today).toEqual([])
@@ -756,6 +756,46 @@ describe("an agent", () => {
 		await tool("update_kid", { interests: ["boats"] })
 		await undo()
 		expect(await undo()).toContain("nothing to undo")
+	})
+
+	test("lets go what was replaced after 30 days, with nobody there", async () => {
+		const { ask, json, tool, sleep, left } = await withAgent()
+		const { id } = (await json("/api/kids", "POST", mia)).kids[0]
+		const day = 24 * 3_600_000
+		await tool("update_kid", { notes: "Hates loud noise." })
+		await ask(`/api/kids/${id}`, "PATCH", { notes: "Mine." })
+		await sleep(10 * day)
+		await tool("update_kid", { interests: ["boats"] })
+		await tool("edit_lesson", { id: LESSON.id, title: "Boats" })
+		await sleep(20 * day - 1)
+		expect(left().history).toBe(4)
+		await sleep(1)
+		expect(left().history).toBe(2)
+		await sleep(10 * day)
+		// a changed lesson stands, so what it replaced is kept
+		expect(left().history).toBe(1)
+	})
+
+	test("keeps an agent's settings when a device sends older ones, and undoes them", async () => {
+		const { ask, json, tool, wait } = await withAgent()
+		const { id } = (await json("/api/kids", "POST", leo)).kids[0]
+		const settings = async () => (await json(`/api/kids/${id}/state`)).settings
+		const older = { rate: 0.8, timers: true, setup: { done: true, starts: { g3: "g3-m02" } } }
+		await ask(`/api/kids/${id}/state/settings`, "PUT", { value: older })
+		wait(1000)
+		const said = await tool("update_kid", { subjects: { english: "g5" }, timers: false })
+		expect(said.text).toContain("timers: on")
+		await ask(`/api/kids/${id}/state/settings`, "PUT", { value: { ...older, rate: 0.9 } })
+		expect(await settings()).toMatchObject({
+			rate: 0.9,
+			timers: false,
+			setup: { done: true, starts: { g3: "g3-m02" }, subjects: { english: "g5" } },
+		})
+		expect(JSON.parse((await tool("list_kids")).text).kids[0].timers).toStartWith("off")
+		await tool("undo")
+		await ask(`/api/kids/${id}/state/settings`, "PUT", { value: await settings() })
+		expect((await settings()).timers).toBe(true)
+		expect((await settings()).setup.subjects).toEqual({})
 	})
 
 	test("undo doesn't take away a picture another child's lesson shows", async () => {

@@ -67,9 +67,16 @@ export const family = async (person = "ada@example.com") => {
 	let time = Date.parse("2026-12-14T10:00:00Z")
 	let ids = 0
 	const sql = memorySql()
-	const { fetch } = await Effect.runPromise(
+	let wake: number | undefined
+	const { fetch, alarm } = await Effect.runPromise(
 		Effect.scoped(
-			familyFetch(sql, files, { newId: () => `id${++ids}`, now: () => new Date(time) }),
+			familyFetch(sql, files, {
+				newId: () => `id${++ids}`,
+				now: () => new Date(time),
+				wakeAt: (at) => {
+					wake = at
+				},
+			}),
 		),
 	)
 	const ask = (
@@ -116,8 +123,19 @@ export const family = async (person = "ada@example.com") => {
 					.filter(([, rows]) => rows > 0),
 			),
 		now: () => time,
+		/** Time goes by with nobody there. */
 		wait: (ms: number) => {
 			time += ms
+		},
+		/** The same, with the object woken each time it asked to be. */
+		sleep: async (ms: number) => {
+			const until = time + ms
+			while (wake !== undefined && wake <= until) {
+				time = Math.max(time, wake)
+				wake = undefined
+				await Effect.runPromise(alarm())
+			}
+			time = until
 		},
 	}
 }

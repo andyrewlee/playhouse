@@ -255,7 +255,7 @@ The room and the adult may be new to your child, so visit first if you can. Ask 
 
 ## Practice, a little
 
-From Grade 2, the weekly math mix is timed in weeks 9, 18, 27 and 36. Use a quiet table, a clock and no help. Afterward, go over the misses together.
+From Grade 2, the weekly math mix is timed in weeks 9, 18, 27 and 36. Use a quiet table, a clock and no help. (If a clock upsets your child, turn timers off in Settings and those weeks are like the others.) Afterward, go over the misses together.
 
 A week or two before a real test, do one free practice test, so the buttons and questions aren't new.
 

@@ -202,7 +202,7 @@ export const HelpPage = Html.component({
 					],
 					[
 						b("Signed in, "),
-						"we keep your email, your time zone and, for each child, a first name or nickname, level, interests, notes, settings, progress, answers and changed lessons. We also keep the pictures you or your agent add. When a note, a detail about your child or a picture is changed or taken away, we keep the old one for 30 days so you can undo it, or until you next open Playhouse after that. That is how your other devices can show the same work.",
+						"we keep your email, your time zone and, for each child, a first name or nickname, level, interests, notes, settings, progress, answers and changed lessons. That is how your other devices can show the same work. We also keep the pictures you or your agent add. When a note, a detail about your child or a picture is changed or taken away, we keep the old one for 30 days so you can undo it. Then it is deleted, whether or not you open Playhouse. Cloudflare, which runs our servers, can hold it in a recovery copy for about 30 days more.",
 					],
 					[
 						b("Leave out "),

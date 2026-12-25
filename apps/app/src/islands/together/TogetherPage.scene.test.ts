@@ -39,7 +39,12 @@ const together: Together = {
 	},
 }
 const scene = Effect.gen(function* () {
-	const s = yield* HtmlScene.make(TogetherPageNoDeps, { today: "2026-10-01", level: "k3" })
+	const s = yield* HtmlScene.make(TogetherPageNoDeps, {
+		today: "2026-10-01",
+		level: "k3",
+		english: "g1",
+		world: "k3",
+	})
 	return s
 		.shared(Attempts, [])
 		.shared(Played, {})
@@ -62,6 +67,7 @@ describe("Books, art and music", () => {
 				expect(words).toContain("Paint it with Maya.")
 				expect(words).toContain("The fox gets lost.")
 				expect(words).toContain("Hop")
+				expect(words).toContain("Books for Grade 1, the grade your child does English in.")
 				s.click(button("Later week"))
 				words = Locator.textOf(s.root)
 				expect(words).toContain("Week 2")

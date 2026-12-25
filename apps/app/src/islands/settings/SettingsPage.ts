@@ -56,6 +56,7 @@ const Toggle = Schema.Literals([
 	"selfCheck",
 	"letterCues",
 	"voiceMeter",
+	"timers",
 ])
 type Toggle = typeof Toggle.Type
 
@@ -290,6 +291,13 @@ export const SettingsPageNoDeps = Html.component({
 					"questions",
 					'"Questions for you" button in lessons',
 					"Opens the lesson's questions to ask while your child plays, without leaving the lesson. In Hand to child it needs a press and hold.",
+				),
+				check(
+					h,
+					settings,
+					"timers",
+					"Timers",
+					"Turn this off if a clock upsets your child. The math mix is never timed, and lessons with a timed game say how to play without one. Your agent can change it too. The one-minute read still measures a minute, but your child never sees it.",
 				),
 				GoalSettings(h, {
 					settings,

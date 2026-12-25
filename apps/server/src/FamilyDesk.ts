@@ -138,7 +138,7 @@ export const openDesk = (parts: DeskParts, caller: Caller): FamilyDesk => {
 			const kid = schoolKid(asked)
 			const { said, ...off } = daysOffFor(kid, parts.now(), given)
 			// with the kid's other settings, where the app reads and changes them too
-			store.putState(kid.id, "settings", { ...(kid.state["settings"] as object), ...off })
+			store.changeSettings(kid.id, off)
 			return said
 		},
 		together: (level) => parts.courses.together(levelOf(level)),
@@ -159,6 +159,7 @@ export const openDesk = (parts: DeskParts, caller: Caller): FamilyDesk => {
 									),
 								}
 							: {}),
+						...(store.timersOf(kid.id) ? {} : { timers: "off: put no clock on their work" }),
 					}
 				}),
 				pictures: family.pictures.map(({ name, label }) => ({
@@ -190,6 +191,7 @@ export const openDesk = (parts: DeskParts, caller: Caller): FamilyDesk => {
 						throw new NotSaved("A subject's grade is Kindergarten or higher.")
 			}
 			const had = subjectLevelsOf(kid.level, store.subjectsOf(kid.id))
+			const timers = store.timersOf(kid.id)
 			store.updateKid(
 				kid.id,
 				{
@@ -201,6 +203,7 @@ export const openDesk = (parts: DeskParts, caller: Caller): FamilyDesk => {
 								subjects: { ...subjectLevelsOf(level, { ...had, ...given }) },
 							}
 						: {}),
+					...(change.timers === undefined ? {} : { timers: change.timers }),
 				},
 				caller.by,
 			)
@@ -218,6 +221,9 @@ export const openDesk = (parts: DeskParts, caller: Caller): FamilyDesk => {
 						`${subject}: ${LEVEL_NAMES[before]}`
 					)
 				}),
+				change.timers !== undefined &&
+					change.timers !== timers &&
+					`timers: ${timers ? "on" : "off"}`,
 			].filter((each) => each !== false)
 			if (was.length > 0)
 				return `Saved for ${kid.name}. undo puts back what was there before:\n- ${was.join("\n- ")}`

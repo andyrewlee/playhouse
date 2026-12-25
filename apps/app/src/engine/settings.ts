@@ -1,4 +1,4 @@
-import type { LevelId } from "@playhouse/curriculum"
+import type { ChangedAt, LevelId } from "@playhouse/curriculum"
 import { noteCleared } from "./cleared"
 import type { Pace } from "./types"
 
@@ -22,8 +22,6 @@ export interface Settings {
 	holidayWeeks: string[]
 	/** Days with no school and what each is for, by date: nothing is planned on them. An agent sets them. */
 	daysOff: Record<string, string>
-	/** When each of those days was last changed, so two devices and an agent never undo each other's. */
-	daysOffAt?: Record<string, number>
 	/** The grown-up's quick look back after a lesson (engine/selfcheck.ts). */
 	selfCheck: boolean
 	/** Training-wheel colours for new letter groups (sh, ch, th) on reading screens, fading as they become secure. */
@@ -32,6 +30,10 @@ export interface Settings {
 	voiceMeter: boolean
 	/** Camera games are played in a chair: leaning is stepping, both hands up is jumping. */
 	seated: boolean
+	/** Clocks on the child's work: the timed weeks of the math mix, and timers in games. */
+	timers: boolean
+	/** When each setting was last changed, so devices and an agent never undo each other's (@playhouse/curriculum settings.ts). */
+	changedAt?: ChangedAt
 	current: { level: LevelId; unit: number; week: number }
 }
 
@@ -51,6 +53,7 @@ export const DEFAULT_SETTINGS: Settings = {
 	letterCues: true,
 	voiceMeter: false,
 	seated: false,
+	timers: true,
 	current: { level: "k1", unit: 1, week: 1 },
 }
 

@@ -3,7 +3,8 @@ import { wordDay, type Together, type WordWeek } from "@playhouse/curriculum"
 import { Effect, type Scope } from "effect"
 import { HtmlLocator, HtmlScene } from "effect/ui/html/testing"
 import { Locator } from "effect/ui/testing"
-import { Log } from "../atoms"
+import { DEFAULT_SETTINGS } from "../../engine/settings"
+import { Log, Settings } from "../atoms"
 import { LoadWeekly, WeeklyMessage, WeeklyPageNoDeps, type WeeklyKind } from "./WeeklyPage"
 
 const run = <A>(effect: Effect.Effect<A, never, Scope.Scope>) =>
@@ -53,10 +54,14 @@ const open = (
 	log: ReadonlyArray<ReturnType<typeof day>>,
 	kind: WeeklyKind = "words",
 	level: "g1" | "g3" = "g1",
+	timers = true,
 ) =>
 	Effect.gen(function* () {
 		const s = yield* HtmlScene.make(WeeklyPageNoDeps, { today: "2026-10-09", level, kind })
-		return s.shared(Log, [...log]).resolve(LoadWeekly, WeeklyMessage.Loaded({ together }))
+		return s
+			.shared(Log, [...log])
+			.shared(Settings, { ...DEFAULT_SETTINGS, timers })
+			.resolve(LoadWeekly, WeeklyMessage.Loaded({ together }))
 	})
 
 describe("Word work", () => {
@@ -121,6 +126,16 @@ describe("Talk about the book", () => {
 				expect(text).toContain("Week 1 of 2 with this book.")
 				expect(text).toContain("What changed in Second chapters 1 to 3?")
 				expect(text).toContain("Draft the part about Second chapters 1 to 3.")
+			}),
+		))
+
+	test("has no clock when the family turned timers off", () =>
+		run(
+			Effect.gen(function* () {
+				const s = yield* open([day(2, "mix:g3")], "mix", "g3", false)
+				const text = Locator.textOf(s.root)
+				expect(text).toContain("Week 2: a bit of everything")
+				expect(text).not.toContain("timer")
 			}),
 		))
 })

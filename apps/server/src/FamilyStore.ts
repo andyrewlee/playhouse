@@ -1,5 +1,5 @@
 import type { FamilyEdits } from "@playhouse/curriculum"
-import { emptyFamily, SUBJECTS_APART } from "@playhouse/curriculum"
+import { emptyFamily, stampSettings, SUBJECTS_APART } from "@playhouse/curriculum"
 import type {
 	Agent,
 	AskCode,
@@ -45,6 +45,7 @@ export interface PictureBytes {
 /** What a change to a kid replaced: only the parts it touched. */
 type KidBefore = Partial<Pick<Kid, "name" | "level" | "interests" | "notes">> & {
 	readonly subjects?: SubjectLevels
+	readonly timers?: boolean
 }
 type SubjectLevels = Readonly<Record<string, unknown>>
 /** A picture as history keeps it. */
@@ -77,9 +78,12 @@ const isAttempt = (value: unknown): value is AttemptRow =>
 export interface Source {
 	readonly newId: () => string
 	readonly now: () => Date
+	/** Something was kept that has to go later: `forgetOld` is due at `keptUntil`. */
+	readonly keptMore?: (() => void) | undefined
 }
 
 const MINUTE = 60_000
+const DAY = 24 * 60 * MINUTE
 
 /** One family's kids, changes, agents and pictures, in its own database. */
 export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
@@ -237,12 +241,32 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 			: "ended"
 	}
 
-	/** Lets go what was replaced about a kid or in a picture too long ago to want back. */
-	const forgetOld = () =>
+	/**
+	 * Lets go what is kept only for a time: what was replaced about a kid or in a picture, for 30 days,
+	 * and who asked for a sign-in code, for an hour.
+	 */
+	const forgetOld = () => {
+		const now = source.now().getTime()
 		sql.run(
-			"DELETE FROM history WHERE kind IN ('kid', 'picture') AND at < ?",
-			new Date(source.now().getTime() - DAYS_KEPT * 24 * 60 * MINUTE).toISOString(),
+			"DELETE FROM history WHERE kind IN ('kid', 'picture') AND at <= ?",
+			new Date(now - DAYS_KEPT * DAY).toISOString(),
 		)
+		sql.run("DELETE FROM code_sent WHERE at <= ?", now - 60 * MINUTE)
+		sql.run("DELETE FROM code WHERE expires <= ?", now)
+	}
+	/** When the next of those is due to go, or undefined when there is nothing to wait for. */
+	const keptUntil = (): number | undefined => {
+		const replaced = rows<{ at: string | null }>(
+			"SELECT min(at) AS at FROM history WHERE kind IN ('kid', 'picture')",
+		)[0]?.at
+		const asked = rows<{ at: number | null }>("SELECT min(at) AS at FROM code_sent")[0]?.at
+		const due = [
+			...(replaced ? [Date.parse(replaced) + DAYS_KEPT * DAY] : []),
+			// a code is good for ten minutes, so it has gone by then too
+			...(asked ? [asked + 60 * MINUTE] : []),
+		]
+		return due.length === 0 ? undefined : Math.min(...due)
+	}
 
 	const remember = (kid: string, change: SavedChange, before: object | null) => {
 		sql.run(
@@ -263,6 +287,7 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 		)
 		keepNewest(kid, ["history", "before", "n"], MOST_LETTERS.history)
 		forgetOld()
+		source.keptMore?.()
 	}
 	const timeNow = () => source.now().toISOString()
 
@@ -280,12 +305,19 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 	const subjectsOf = (kid: string): SubjectLevels =>
 		(stateOf(kid, "settings") as { setup?: { subjects?: SubjectLevels } } | undefined)?.setup
 			?.subjects ?? {}
+	/** Whether this kid's work may have a clock on it: yes unless the family turned that off. */
+	const timersOf = (kid: string): boolean =>
+		(stateOf(kid, "settings") as { timers?: unknown } | undefined)?.timers !== false
+
+	/** Changes the kid's settings from here, noting when, so no device's older copy undoes it. */
+	const changeSettings = (kid: string, patch: Readonly<Record<string, unknown>>) => {
+		const before = (stateOf(kid, "settings") ?? {}) as object
+		const after = stampSettings(before, { ...before, ...patch }, source.now().getTime())
+		putState(kid, "settings", after, true)
+	}
 	const writeSubjects = (kid: string, subjects: SubjectLevels) => {
-		const settings = (stateOf(kid, "settings") ?? {}) as { setup?: object }
-		putState(kid, "settings", {
-			...settings,
-			setup: { done: true, starts: {}, ...settings.setup, subjects },
-		})
+		const settings = stateOf(kid, "settings") as { setup?: object } | undefined
+		changeSettings(kid, { setup: { ...settings?.setup, subjects } })
 	}
 
 	const pictureRow = (name: string) =>
@@ -366,9 +398,10 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 				)[0]?.before
 				const before = kept === null || kept === undefined ? null : (JSON.parse(kept) as unknown)
 				if (last.kind === "kid") {
-					const { subjects, ...was } = before as KidBefore
+					const { subjects, timers, ...was } = before as KidBefore
 					writeKid(kid, { ...kidOf(kid), ...was })
 					if (subjects !== undefined) writeSubjects(kid, subjects)
+					if (timers !== undefined) changeSettings(kid, { timers })
 				} else if (last.kind === "picture") {
 					const was = before as PictureBefore | null
 					if (was === null) dropPicture(last.id)
@@ -386,7 +419,14 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 	/** Changes what is kept about a kid, and remembers what was there. */
 	const updateKid = (
 		id: string,
-		{ subjects, ...change }: typeof KidChange.Type & { readonly subjects?: SubjectLevels },
+		{
+			subjects,
+			timers,
+			...change
+		}: typeof KidChange.Type & {
+			readonly subjects?: SubjectLevels
+			readonly timers?: boolean
+		},
 		by: string | null = null,
 	) =>
 		sql.atomically(() => {
@@ -410,6 +450,7 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 				...(subjects === undefined || SUBJECTS_APART.every((each) => subjects[each] === had[each])
 					? {}
 					: { subjects: had }),
+				...(timers === undefined || timers === timersOf(kid.id) ? {} : { timers: !timers }),
 			}
 			const what = [
 				before.name !== undefined && "the name",
@@ -418,10 +459,12 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 				before.interests !== undefined && "what they like",
 				before.notes !== undefined && "the notes",
 				before.subjects !== undefined && "a subject's grade",
+				before.timers !== undefined && `timers to ${timers ? "on" : "off"}`,
 			].filter((each) => each !== false)
 			if (what.length === 0) return
 			writeKid(kid.id, next)
 			if (before.subjects !== undefined && subjects !== undefined) writeSubjects(kid.id, subjects)
+			if (before.timers !== undefined) changeSettings(kid.id, { timers })
 			const summary = `Changed ${what.join(", ")}`
 			remember(kid.id, { at: timeNow(), kind: "kid", id: kid.id, summary, by }, before)
 		})
@@ -447,7 +490,10 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 		}),
 		kidOf,
 		forgetOld,
+		keptUntil,
 		subjectsOf,
+		timersOf,
+		changeSettings,
 		editStore,
 		edits,
 		updateKid,
@@ -504,10 +550,7 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 		signOut: (since: number) => {
 			if (signIn(since) !== "on") return
 			// a sign-in from before this is over by itself
-			sql.run(
-				"DELETE FROM signed_out WHERE since < ?",
-				source.now().getTime() - 91 * 24 * 60 * MINUTE,
-			)
+			sql.run("DELETE FROM signed_out WHERE since < ?", source.now().getTime() - 91 * DAY)
 			sql.run("INSERT OR IGNORE INTO signed_out (since) VALUES (?)", since)
 		},
 		/** Ends every sign-in there is. Only one that still counts may ask. */
@@ -668,8 +711,7 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 			sql.atomically(() => {
 				const now = source.now().getTime()
 				const asker = known ? browser : address
-				sql.run("DELETE FROM code_sent WHERE at < ?", now - 60 * MINUTE)
-				sql.run("DELETE FROM code WHERE expires <= ?", now)
+				forgetOld()
 				if (
 					count(
 						"SELECT count(*) AS n FROM code_sent WHERE asker = ? AND known = ?",
@@ -691,6 +733,7 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 					browser,
 					now + 10 * MINUTE,
 				)
+				source.keptMore?.()
 				return true
 			}),
 		/**

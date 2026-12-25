@@ -317,7 +317,7 @@ export const TodayPageNoDeps = Html.component({
 			return $.run(
 				Settings.set({
 					...settings,
-					...changeDaysOff(settings, days, null, new Date($.props.now).getTime()),
+					daysOff: { ...changeDaysOff(settings, days, null) },
 				}),
 			)
 		},
@@ -415,6 +415,7 @@ export const TodayPageNoDeps = Html.component({
 						onSkip: (looks) => TodayPageMessage.ClickedSkipLooks({ looks: looks.map((l) => l.id) }),
 					})
 				: null,
+						noTimers: settings.timers === false,
 			Tonight(h, day, name),
 
 			sx(h.section, undefined, ps.card, styles.alsoCard)
