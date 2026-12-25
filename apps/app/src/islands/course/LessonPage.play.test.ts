@@ -8,10 +8,60 @@ import { Effect, Layer } from "effect"
 import { AtomRegistry } from "effect/reactivity"
 import { HtmlLocator, HtmlPlay } from "effect/ui/html/testing"
 import { Locator, TestHost } from "effect/ui/testing"
-import { attemptsAtom } from "../../state/atoms"
+import { attemptsAtom, logAtom, settingsAtom, toggleLogAtom } from "../../state/atoms"
+import { levelTracks } from "../../parent/year"
 import { LessonPage } from "./LessonPage"
 
+const TODAY = "2026-12-16"
+
 describe("Lesson page on TestHost (HtmlPlay)", () => {
+	const tick = (id: string, registry: AtomRegistry.AtomRegistry, checked: boolean) =>
+		Effect.runPromise(
+			Effect.gen(function* () {
+				const play = yield* HtmlPlay.make(LessonPage, { id, today: TODAY })
+				yield* play.change(HtmlLocator.role("checkbox", { name: /^Day 1/ }), { checked })
+			}).pipe(
+				Effect.provide(
+					Layer.succeed(AtomRegistry.AtomRegistry, registry).pipe(
+						Layer.provideMerge(TestHost.layer()),
+					),
+				),
+				Effect.scoped,
+			),
+		)
+
+	test("a day taught from here is the tick Today would make, and comes off again", async () => {
+		// the log is read back from this browser's storage, which this host doesn't have
+		const kept = new Map<string, string>()
+		const had = Object.getOwnPropertyDescriptor(globalThis, "localStorage")
+		Object.defineProperty(globalThis, "localStorage", {
+			configurable: true,
+			value: {
+				getItem: (key: string) => kept.get(key) ?? null,
+				setItem: (key: string, value: string) => void kept.set(key, value),
+			},
+		})
+		const registry = AtomRegistry.make()
+		const settings = registry.get(settingsAtom)
+		registry.set(settingsAtom, { ...settings, current: { ...settings.current, level: "g2" } })
+		const id = "g2-s02-l02"
+		const step = levelTracks("g2")
+			.flatMap((t) => t.steps)
+			.find((s) => s.key === `${id}:1`)!
+		await tick(id, registry, true)
+		expect(registry.get(logAtom)).toMatchObject([
+			{ day: TODAY, key: step.key, minutes: step.minutes },
+		])
+		await tick(id, registry, false)
+		expect(registry.get(logAtom)).toEqual([])
+		// ticked on Today last week, taken off here
+		registry.set(toggleLogAtom, { day: "2026-12-09", key: step.key, minutes: step.minutes })
+		await tick(id, registry, false)
+		expect(registry.get(logAtom)).toEqual([])
+		if (had) Object.defineProperty(globalThis, "localStorage", had)
+		else Reflect.deleteProperty(globalThis, "localStorage")
+	})
+
 	test("a mark writes a parent attempt to the shared log", async () => {
 		const registry = AtomRegistry.make()
 		const before = registry.get(attemptsAtom).length

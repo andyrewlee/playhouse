@@ -13,7 +13,7 @@ import { courseLesson, courseLevel, courseUnit } from "../../course/data"
 import { parentAttempt, type Attempt } from "../../engine/mastery"
 import type { Played as PlayedLog } from "../../engine/played"
 import { DEFAULT_SETTINGS } from "../../engine/settings"
-import { Attempts, Played, Settings, Warmups } from "../atoms"
+import { Attempts, Log, Played, Settings, Warmups } from "../atoms"
 import { LessonPageNoDeps, LogOffScreen } from "./LessonPage"
 import { CoursePageEvents, LevelPage } from "./LevelPage"
 import { UnitPage } from "./UnitPage"
@@ -136,7 +136,11 @@ describe("Lesson page view (HtmlScene)", () => {
 	const id = "k1-u01-l1"
 	const scene = Effect.fnUntraced(function* (lessonId = id) {
 		const s = yield* HtmlScene.make(LessonPageNoDeps, { id: lessonId, today: "2026-12-16" })
-		return s.shared(Settings, DEFAULT_SETTINGS).shared(Attempts, [])
+		return s
+			.shared(Settings, DEFAULT_SETTINGS)
+			.shared(Attempts, [])
+			.shared(Played, {})
+			.shared(Log, [])
 	})
 
 	test("the header, the questions, the screen part and the teacher's edition", () =>
@@ -173,6 +177,20 @@ describe("Lesson page view (HtmlScene)", () => {
 					if (lessonId !== id) expect(words.every((each) => each.meaning)).toBe(true)
 				}),
 			))
+
+	test("a day that is already done is ticked, with when", () =>
+		run(
+			Effect.gen(function* () {
+				const s = yield* scene("g2-s02-l02")
+				s.expect(HtmlLocator.role("checkbox", { name: /^Day \d$/ }))
+					.toHaveCount(3)
+					.shared(Log, [{ day: "2026-12-16", key: "g2-s02-l02:1", minutes: 25 }])
+					.expect(HtmlLocator.role("checkbox", { name: "Day 1, done today" }))
+					.toBeChecked(true)
+					.expect(HtmlLocator.role("checkbox", { name: "Day 2" }))
+					.toBeChecked(false)
+			}),
+		))
 
 	test("a mark is saved through the attempt log and named in the live note", () =>
 		run(

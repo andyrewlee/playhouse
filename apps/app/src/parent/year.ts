@@ -136,6 +136,23 @@ export const markedLessons = (
 	return doneLessons(tracks, doneKeys(tracks, log))
 }
 
+/**
+ * A lesson's days as Today would tick them: the log's key and the minutes of each. A lesson the child's
+ * plan doesn't have (another grade's, or an optional one) has them too, so it can be marked as well.
+ */
+export function lessonDays(
+	lesson: Pick<CourseLesson, "id" | "sessions" | "durationMin">,
+	settings: Settings,
+): readonly { readonly key: string; readonly minutes: number }[] {
+	const planned = levelTracks(settings.current.level, settings)
+		.flatMap((t) => t.steps)
+		.filter((s) => s.lessonId === lesson.id)
+	return Array.from({ length: Math.max(1, lesson.sessions ?? 1) }, (_, i) => {
+		const key = `${lesson.id}:${i + 1}`
+		return { key, minutes: planned.find((s) => s.key === key)?.minutes ?? lesson.durationMin }
+	})
+}
+
 /** The days of a lesson that were marked done (`marked` has the log's keys), out of all it takes. */
 export const daysOf = (
 	lesson: Pick<CourseLesson, "id" | "sessions">,

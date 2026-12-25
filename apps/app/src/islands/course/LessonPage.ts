@@ -2,13 +2,14 @@
  * A lesson's page in Effect UI (`#/lesson/<id>`, also `#/lessons/<id>`): the teacher's edition.
  * Its objective, a step-back note when it was hard twice, the button that starts the screen part,
  * the questions to ask, its standards, materials and words, what it builds on and leads to, the
- * guide's sections, printables, checks, and the grown-up's one-tap log for the off-screen part.
+ * guide's sections, printables, checks, "We did this" (the same ticks as Today's) and the grown-up's
+ * one-tap log for the off-screen part.
  *
  * Elm style: the Model holds only the log's own state (the "everyday life" tick and the last mark
  * saved); the attempt log and the settings come through the shared atoms. A mark is saved by the
  * LogOffScreen Command, which stamps the attempt with the time and adds it to the shared log.
  */
-import type { CourseLesson, LevelId } from "@playhouse/curriculum"
+import type { CourseLesson, LevelId, LogEntry } from "@playhouse/curriculum"
 import { canMove } from "../../course/movinggames"
 import { freshFor, lessonWords, LEVEL_IDS } from "@playhouse/curriculum"
 import { Button } from "@playhouse/uicontext/Button"
@@ -26,8 +27,10 @@ import { isExtra } from "../../parent/extras"
 import { levelSeeds } from "../../parent/plan"
 import { isQuestionsSection, questionsToAsk } from "../../parent/questions"
 import { leadsTo, skillMapPath } from "../../parent/skillmap"
+import { dayName } from "../../parent/stepback"
+import { lessonDays, touchedBefore } from "../../parent/year"
 import { addAttemptsAtom } from "../../state/atoms"
-import { Attempts, Settings } from "../atoms"
+import { Attempts, Log, Played, Settings, ToggleLog } from "../atoms"
 import { Crumbs, type Crumb } from "../shared/Crumbs"
 import { FamilyNote } from "../shared/FamilyNote"
 import { QuestionList } from "../shared/Questions"
@@ -60,6 +63,8 @@ export const LessonPageMessage = UiSchema.TaggedEnum({
 	ClickedPage: { path: Schema.String },
 	ToggledEveryday: { checked: Schema.Boolean },
 	ClickedMark: { mark: Mark, label: Schema.String },
+	/** A day of the lesson was taught, or it was ticked by mistake. */
+	ToggledTaught: { key: Schema.String, minutes: Schema.Finite },
 })
 
 type LessonPageMessage = typeof LessonPageMessage.Type
@@ -137,6 +142,7 @@ const styles = stylex.create({
 	startText: { margin: 0, flexGrow: 1, flexShrink: 1, flexBasis: 240 },
 	log: { marginBlock: 14, marginInline: 0 },
 	logButtons: { display: "flex", flexWrap: "wrap", gap: 10, marginBlock: 10, marginInline: 0 },
+	taught: { display: "grid", justifyItems: "start", marginBlock: 6 },
 	/** The questions on the lesson page. */
 	questions: { marginTop: 8, marginInline: 0, marginBottom: 0 },
 })
@@ -216,6 +222,45 @@ function LessonLinks(h: Html.H<LessonPageMessage>, ids: ReadonlyArray<string>, l
 	)
 }
 
+/**
+ * "We did this": a box for each day of the lesson, the same ticks as on Today, for a lesson that was
+ * taught from its own page or out of turn.
+ */
+function Taught(
+	h: Html.H<LessonPageMessage>,
+	days: ReturnType<typeof lessonDays>,
+	log: ReadonlyArray<LogEntry>,
+	{ today, played }: { today: string; played: boolean },
+) {
+	const none = !days.some((d) => log.some((e) => e.key === d.key))
+	return sx(h.section, undefined, ps.card, styles.log)
+		.attr("aria-labelledby", "taught-title")
+		.children(
+			sx(h.h2, undefined, ps.subTitle).id("taught-title").children("We did this"),
+			sx(h.p, undefined, ps.small, ps.muted).children(
+				none && played
+					? "Today already counts this lesson as done, because the screen part or a mark was saved. Tick the days you taught to put them in your school records."
+					: days.length > 1
+						? "Tick each day once you've taught it. It's the same tick as on Today, so it counts in your school records and Today goes on from there."
+						: "Tick it once you've taught it. It's the same tick as on Today, so it counts in your school records and Today goes on from there.",
+			),
+			sx(h.div, undefined, styles.taught).children(
+				days.map(({ key, minutes }, i) => {
+					const done = log.findLast((e) => e.key === key)
+					return sx(h.label, undefined, ps.check)
+						.key(key)
+						.children(
+							h.input
+								.attr("type", "checkbox")
+								.checked(done !== undefined)
+								.on("change", () => LessonPageMessage.ToggledTaught({ key, minutes })),
+							` ${days.length > 1 ? `Day ${i + 1}` : "We did this lesson"}${done ? `, done ${done.day === today ? "today" : dayName(done.day, today)}` : ""}`,
+						)
+				}),
+			),
+		)
+}
+
 /** The grown-up's one tap after the off-screen part; it feeds the review schedule. */
 function ParentLog(
 	h: Html.H<LessonPageMessage>,
@@ -267,12 +312,18 @@ export const LessonPageNoDeps = Html.component({
 	model: Schema.Struct({ everyday: Schema.Boolean, saved: Schema.String }),
 	message: LessonPageMessage,
 	events: CoursePageEvents,
-	reads: { attempts: Attempts, settings: Settings },
+	reads: { attempts: Attempts, settings: Settings, played: Played, log: Log },
 }).make({
 	init: () => ({ everyday: false, saved: "" }),
 	update: {
 		ClickedPage: ($, { path }) => $.emit(CoursePageEvents.RequestedPage({ path })),
 		ToggledEveryday: ($, { checked }) => $.evolve({ everyday: checked }),
+		ToggledTaught: ($, { key, minutes }) => {
+			// A tick is taken off the day it was made on, which may not be today.
+			const made = $.reads.log.filter((e) => e.key === key)
+			if (made.length === 0) return $.run(ToggleLog.set({ day: $.props.today, key, minutes }))
+			return made.reduce((next, entry) => next.run(ToggleLog.set(entry)), $)
+		},
 		ClickedMark: ($, { mark, label }) => {
 			const lesson = courseLesson($.props.id)
 			if (!lesson) return $
@@ -291,7 +342,7 @@ export const LessonPageNoDeps = Html.component({
 		},
 	},
 	view: (h, model) => {
-		const { attempts, settings } = h.reads
+		const { attempts, settings, played, log } = h.reads
 		const found = courseLesson(h.props.id)
 		if (!found) return Missing(h, "lesson", LessonPageMessage.ClickedPage({ path: "library" }))
 		const name = settings.name
@@ -412,6 +463,10 @@ export const LessonPageNoDeps = Html.component({
 								`${unitGames.join(" and ")}: how to play, under Activities on the unit's page`,
 							),
 					),
+			Taught(h, lessonDays(found, settings), log, {
+				today: h.props.today,
+				played: touchedBefore(attempts, played, h.props.today).has(found.id),
+			}),
 			ParentLog(h, lesson, attempts, model),
 			lesson.interactive?.unsupported?.length
 				? muted(
