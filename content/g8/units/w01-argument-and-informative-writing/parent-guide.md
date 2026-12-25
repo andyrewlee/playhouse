@@ -48,6 +48,7 @@ Think out loud: "*Some residents argue* tells me a view is coming that isn't the
 
 - **"Some people disagree."** They were told to mention the other side, and they have. But who are these people, and what do they say? Ask your child to state the view so well that its owner would nod.
 - **Dropping in a number and moving on.** Numbers look as if they speak for themselves. Ask "So what does that show?" and write down what they say.
+- **Handing in words that aren't theirs.** A smooth, general page turns up in ten minutes. Don't argue about where it came from. Turn it face down and ask, "What's your claim? What's your best reason? How do you know?" Write down what they say. That's the first draft, and it's nearly always more interesting.
 - **Starting formal and ending casual.** Attention runs out before the page does. Revise the *last* paragraph first, while they're fresh.
 
 ## What a good answer sounds like

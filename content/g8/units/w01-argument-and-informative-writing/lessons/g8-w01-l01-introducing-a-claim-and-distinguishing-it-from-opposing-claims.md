@@ -18,7 +18,7 @@ About 12 minutes.
 - 14 quarters, or paper slips marked 25¢.
 - A frames card: "Unlike ___, my claim ___." "While some argue ___, I argue ___ because ___." "Both ideas aim to ___, but only ___."
 - Sticky notes in three colors, index cards, a marker, scissors, lined paper, a pencil and a writing folder.
-- Two or three questions your child cares about with at least three possible answers.
+- Two or three questions with at least three possible answers, such as when the library closes, a gym night for teens, phones at the table or what your family does on Saturdays. Your child picks one, or brings a better one.
 
 ## Questions to ask
 
@@ -86,7 +86,7 @@ Free bus rides would carry students to the library, the college and their jobs, 
 
 **Say:** "Which rival is your reader most likely to hold? Answer it where that reader will be thinking about it."
 
-**Your child:** Something like "Our school should let eighth graders choose one elective each semester," against "Everyone should take the same classes" and "One elective a year is enough." If the claim is vague ("We should fix electives"), ask "Who should do what, and by when?"
+**Your child:** Something like "The recreation center should open its gym to teenagers for free on Friday nights," against "The gym should stay for members only" and "A half-price teen pass is enough." If the claim is vague ("They should do something for teenagers"), ask "Who should do what, and by when?"
 
 ## Day 2: Practice
 

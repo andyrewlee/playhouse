@@ -46,7 +46,7 @@ First, the trip turns lessons into experience. In our civics unit, we study how 
 
 Second, the trip reaches students who might never visit the capitol otherwise. In a survey of this year's eighth graders, 71 of 160 students, or about 44 percent, said they had never been to the state capital. For these students, the trip may be the only time they see where the state's laws are made.
 
-I recognize that a virtual tour would cost less and would include students who are unable to travel. These are reasonable points. Nevertheless, the board could keep costs low by asking the parent-teacher association to help pay for buses, as it did for the science museum trip two years ago, and the school could offer the virtual tour as an addition for any student who cannot travel, rather than as a replacement for everyone.
+I recognize that a virtual tour would cost less and would include students who are absent on the day of the trip. These are reasonable points. Nevertheless, the board could keep costs low by asking the parent-teacher association to help pay for buses, as it did for the science museum trip two years ago, and the school could offer the virtual tour as an addition for any student who is absent that day, rather than as a replacement for everyone.
 
 The capitol trip gives eighth graders a lesson in citizenship that they remember long after the school year ends. I respectfully ask the board to keep the trip in next year's budget and to explore a fundraising partnership with the parent-teacher association.
 
@@ -66,7 +66,7 @@ Sofia Marquez, Grade 8
 
 ### Step 2. Perform: read Sofia's first draft to the board (7 min)
 
-**Do:** Everyone else at home sits at the table as the school board, each holding an index card. Your child stands and reads Sofia's first draft aloud like a speech. A board member raises their card at any sentence where they would stop taking the speaker seriously. Count the cards for each sentence. Then your child reads the revised letter the same way.
+**Do:** Everyone else at home sits at the table as the school board, each holding an index card. Your child faces them and reads Sofia's first draft aloud like a speech. A board member raises their card at any sentence where they would stop taking the speaker seriously. Count the cards for each sentence. Then your child reads the revised letter the same way.
 
 **Say:** "Which sentences got the most cards? Did any card go up during the revision?"
 
