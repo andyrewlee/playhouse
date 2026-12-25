@@ -141,7 +141,7 @@ Write two procedures in plain words: "procedure cubeVolume(s): return s × s × 
 4. "A train travels at r = 60 miles per hour for t = 2.5 hours. Use d = rt to find how far it goes." **Answer:** 150 miles
 5. Bonus: "For which whole number s are V = s³ and A = 6s² the same number?" **Answer:** 6 (both are 216)
 
-**Mastery:** 3 of 4 correct, with the substitution line written out.
+**Mastery:** 3 of 4 correct, with the substitution line written out. If not yet, write empty parentheses where each letter was, 4 + 3( ), and only then put in the number. Play Substitution Bingo this week and ask again with new values.
 
 ## Hands-on activities
 

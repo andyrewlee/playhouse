@@ -142,7 +142,7 @@ A programmer wants to swap the first expression in each pair for the second. You
 4. "Are 3(2x) and 6x equivalent? Convince me." **Answer:** Yes: 3 × 2 × x = 6x, because you can group the multiplying in any order (and testing x = 1 gives 6 and 6)
 5. Bonus: "Are (x + 1)² and x² + 1 equivalent?" **Answer:** No: when x = 1 they are 4 and 2
 
-**Mastery:** 3 of 4 correct, with a property or a test value named for each.
+**Mastery:** 3 of 4 correct, with a property or a test value named for each. If not yet, build 7(a + 2) as 7 bags, each with a cup and 2 beans, and count all the beans. If 5k + 6 became 11k, ask, "Are loose stickers packs?" Then play Same-Value Snap.
 
 ## Hands-on activities
 

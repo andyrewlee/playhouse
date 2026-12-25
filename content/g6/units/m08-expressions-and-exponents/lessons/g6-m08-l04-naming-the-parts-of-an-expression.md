@@ -149,7 +149,7 @@ Draw the tree for 2(8 + 7) together: a × at the top, with branches to 2 and to 
 4. "Describe 3(x + 10) in words using the word product or factor." **Answer:** A product of two factors: 3 times the sum of x and 10
 5. Bonus: "Write an expression that is a quotient of a product and a sum." **Answer:** Any such expression, for example 4x/(y + 2)
 
-**Mastery:** 3 of 4 correct, using the words term, coefficient and factor correctly.
+**Mastery:** 3 of 4 correct, using the words term, coefficient and factor correctly. If not yet, cut the expression apart at each plus sign outside the parentheses and name each piece. For item 4 ask, "What would you do last?" Play Term Snatch a few times and check again.
 
 ## Hands-on activities
 

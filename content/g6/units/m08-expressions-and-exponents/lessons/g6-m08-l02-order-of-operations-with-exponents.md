@@ -144,7 +144,7 @@ Your child draws a flowchart for an expression with no grouping symbols: ovals f
 4. "A board game box holds 4 square puzzles, each 3 pieces by 3 pieces. Write and evaluate an expression for all the pieces." **Answer:** 4 × 3² = 36
 5. Bonus: "Add parentheses to 2 + 3² × 2 to make it equal 50." **Answer:** (2 + 3)² × 2
 
-**Mastery:** 3 of 4 correct, with each step written on a new line.
+**Mastery:** 3 of 4 correct, with each step written on a new line. If not yet, cover the power with a sticky note that shows its value: 50 − 3 × 16. Then do one step on each line. Play Spot the Slip this week and try again.
 
 ## Hands-on activities
 

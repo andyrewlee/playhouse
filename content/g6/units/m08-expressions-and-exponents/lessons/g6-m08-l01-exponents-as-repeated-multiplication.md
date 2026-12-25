@@ -147,7 +147,7 @@ Write one power of 2 on each card and lay them left to right: 2⁴ = 16, 2³ = 8
 4. "What is (3/4)²?" **Answer:** 9/16
 5. Bonus: "Which is greater, 10³ or 3¹⁰?" **Answer:** 3¹⁰ = 59,049 is greater than 1,000
 
-**Mastery:** 3 of 4 correct, with the repeated multiplication written out.
+**Mastery:** 3 of 4 correct, with the repeated multiplication written out. If not yet, write the multiplication out before working it: 4³ is 4 × 4 × 4, not 4 × 3. Build it with blocks if 12 still looks right. Play Power Battle this week and ask again.
 
 ## Hands-on activities
 

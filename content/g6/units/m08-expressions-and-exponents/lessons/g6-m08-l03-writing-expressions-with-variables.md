@@ -144,7 +144,7 @@ Write this line from an imaginary program: cost = a × b + c. Ask what it could 
 4. "Write an expression for twice the sum of x and 4." **Answer:** 2(x + 4)
 5. Bonus: "A pizza costs $14 and each topping costs $2. Write the cost of a pizza with t toppings." **Answer:** 14 + 2t
 
-**Mastery:** 3 of 4 correct, with the order right in every subtraction and division.
+**Mastery:** 3 of 4 correct, with the order right in every subtraction and division. If not yet, put a number in place of the letter: "What is 7 fewer than 10? What did you write first?" Then write it again with b. Play Phrase Builder Duel and ask again in two days.
 
 ## Hands-on activities
 
