@@ -65,8 +65,8 @@
           {"type": "choice", "text": "Hana's poster also says: \"Spiders are the coolest animals.\" Fact or opinion?", "choices": ["Fact", "Opinion"]},
           {"type": "problem", "text": "Fill in a linking word for Diego's note: \"I want a library card ________ I can borrow comic books for free.\"", "answer": "none"},
           {"type": "problem", "text": "Fill in a linking word: \"Apples are crunchy. They are ________ easy to pack for lunch.\"", "answer": "none"},
-          {"type": "choice", "text": "Aiko is writing that the town library is a great place. Which reason does not fit?", "choices": ["You can borrow books for free.", "There is a quiet corner to read.", "My shoes are too small."]},
-          {"type": "choice", "text": "Which is the stronger introduction for Rafael's piece about Friday dinner?", "choices": ["\"This is about pizza.\"", "\"Have you ever smelled a pizza come out of the oven? I think Friday should be pizza night.\""]},
+          {"type": "choice", "text": "Aiko is writing that the town library is a great place. Which reason does not fit?", "choices": ["(a) You can borrow books for free.", "(b) There is a quiet corner to read.", "(c) My shoes are too small."]},
+          {"type": "choice", "text": "Which is the stronger introduction for Rafael's piece about Friday dinner?", "choices": ["(a) \"This is about pizza.\"", "(b) \"Have you ever smelled a pizza come out of the oven? I think Friday should be pizza night.\""]},
           {"type": "oral", "text": "Hold up the book. Say its title, your opinion of it, and two reasons from the book."},
           {"type": "problem", "text": "Write an opinion piece about the book: an introduction that names it, your opinion, two reasons joined with linking words, and a conclusion.", "answer": "lines", "lines": 7}
         ]

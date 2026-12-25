@@ -115,9 +115,9 @@ Your child reads paragraphs 2 and 4 aloud, then works the printed page. Keep the
 4. Paragraph 2, about changing color to hide.
 5. Paragraph 4. Its focus is making an ink cloud to escape.
 6. To answer the question How does an octopus stay safe?
-7. Why Is Snow White?
-8. How to Feed a Goldfish.
-9. The Old Oak Tree.
+7. The snow card, Why Is Snow White?
+8. The goldfish card, How to Feed a Goldfish.
+9. The oak tree card, The Old Oak Tree.
 10. Answers vary, such as "My Rabbit, Clover" or "What Our Rabbit Looks Like". It should name the thing being described, not ask a question or promise steps.
 
 **In the app:** The game asks your child to match details to paragraphs, just like the focus cards. When it shows a title, ask "Is that a question, steps, or a description?" before your child taps.

@@ -56,7 +56,7 @@
           {"type": "choice", "text": "Lina is making a sign for the door: \"We won the game\" Which end mark?", "choices": [".", "?", "!"]},
           {"type": "problem", "text": "Fix the spelling: \"Thay went to the park.\"", "answer": "box"},
           {"type": "problem", "text": "Fix the spelling: \"I like it becuz it is fun.\"", "answer": "box"},
-          {"type": "choice", "text": "Which sentence doesn't belong in a facts piece about the sun?", "choices": ["\"The sun is a star.\"", "\"The sun gives Earth light and heat.\"", "\"Sunny days are the best.\""]},
+          {"type": "choice", "text": "Which sentence doesn't belong in a facts piece about the sun?", "choices": ["(a) \"The sun is a star.\"", "(b) \"The sun gives Earth light and heat.\"", "(c) \"Sunny days are the best.\""]},
           {"type": "problem", "text": "Edit this with all four passes: \"the moon goes around the earth. it looks different on different nights. do you see it tonight\"", "answer": "lines", "lines": 3},
           {"type": "oral", "text": "Finish editing your own informative piece from lesson 2 with passes 3 and 4. Make sure a special word is defined."}
         ]

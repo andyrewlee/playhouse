@@ -65,7 +65,7 @@
           {"type": "problem", "text": "Kenji is writing about birds. Finish his definition: \"A nest is a ______________________________.\"", "answer": "none"},
           {"type": "choice", "text": "Nalani is sorting penguin facts. Which point does this fact belong to? \"Penguins catch fish in the sea.\"", "choices": ["What penguins eat", "Where penguins live"]},
           {"type": "choice", "text": "Which point does this fact belong to? \"Many penguins live where it is very cold.\"", "choices": ["What penguins eat", "Where penguins live"]},
-          {"type": "choice", "text": "Which is the better conclusion for a piece about rain?", "choices": ["\"I got wet.\"", "\"Rain gives plants, animals and people the water they need.\""]},
+          {"type": "choice", "text": "Which is the better conclusion for a piece about rain?", "choices": ["(a) \"I got wet.\"", "(b) \"Rain gives plants, animals and people the water they need.\""]},
           {"type": "problem", "text": "Plan a teaching card about your favorite food for a cousin visiting for dinner, on the four boxes, with one definition.", "answer": "none", "visual": [{"kind": "card", "title": "Introduction", "text": " \n "}, {"kind": "card", "title": "Point 1", "text": " \n "}, {"kind": "card", "title": "Point 2", "text": " \n "}, {"kind": "card", "title": "Conclusion", "text": " \n "}]},
           {"type": "problem", "text": "Write the piece from your plan, with an introduction, two points with facts, a definition and a conclusion.", "answer": "lines", "lines": 6}
         ]

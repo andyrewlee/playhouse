@@ -70,7 +70,7 @@
           {"type": "problem", "text": "Your partner's polish note says \"Your ending happens too fast.\" Name one revision move (add, remove, move or substitute) and say exactly what you would do.", "answer": "lines", "lines": 2},
           {"type": "choice", "text": "Revising or editing? \"Changing who tells your camping story from you to your little sister.\"", "choices": ["revising", "editing"]},
           {"type": "choice", "text": "Revising or editing? \"Adding a comma after 'On our first day'.\"", "choices": ["revising", "editing"]},
-          {"type": "problem", "text": "Edit, one pass at a time: \"yesterday my dad and me bought a puppy. its name is pepper and its tail never stops wagging. can we keep her forever i asked.\"", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Edit, one pass at a time: \"yesterday my dad and me bought a puppy. its name is pepper and its tail never stops wagging. can we keep her forever i asked.\"", "answer": "lines", "lines": 4},
           {"type": "write", "text": "Pull a job from the writing job jar. Write the TAP and style, then write the first three or four sentences.", "lines": 5},
           {"type": "write", "text": "Rewrite the opening of your unit story for a completely different audience (for example a five-year-old or a newspaper), and list three things you changed.", "lines": 6}
         ]

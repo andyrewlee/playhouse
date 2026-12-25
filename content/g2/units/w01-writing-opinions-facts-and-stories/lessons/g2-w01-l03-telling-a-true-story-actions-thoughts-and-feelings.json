@@ -57,7 +57,7 @@
           {"type": "choice", "text": "Action, thought or feeling? \"My hands were shaking.\"", "choices": ["Action", "Thought", "Feeling"]},
           {"type": "problem", "text": "Tariq's garden story got mixed up. Put these in order and add a time word to each: \"We planted the seeds.\" \"We watered them every day.\" \"We dug small holes.\"", "answer": "lines", "lines": 3},
           {"type": "problem", "text": "Ifeoma wrote: \"Our dog barked at the front door.\" Add a thought she might have had.", "answer": "lines", "lines": 1},
-          {"type": "choice", "text": "Which is the stronger ending?", "choices": ["\"And that was it.\"", "\"I still keep that shell on my shelf to remember the best beach day ever.\""]},
+          {"type": "choice", "text": "Which is the stronger ending?", "choices": ["(a) \"And that was it.\"", "(b) \"I still keep that shell on my shelf to remember the best beach day ever.\""]},
           {"type": "problem", "text": "Plan a true story about a small moment on the three boxes, with one thought or feeling in each box.", "answer": "none", "visual": [{"kind": "card", "title": "Beginning", "text": " \n "}, {"kind": "card", "title": "Middle", "text": " \n "}, {"kind": "card", "title": "End", "text": " \n "}]},
           {"type": "problem", "text": "Write the story from your plan, with time words, actions, thoughts and feelings, and an ending with closure.", "answer": "lines", "lines": 7}
         ]

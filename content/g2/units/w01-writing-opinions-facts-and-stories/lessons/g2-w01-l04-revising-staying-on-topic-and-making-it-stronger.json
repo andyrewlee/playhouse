@@ -64,7 +64,7 @@
         "items": [
           {"type": "choice", "text": "Noor adds a sentence about the thunder she heard. Revising or editing?", "choices": ["Revising", "Editing"]},
           {"type": "choice", "text": "Felix fixes the spelling of \"stawberry\" to \"strawberry.\" Revising or editing?", "choices": ["Revising", "Editing"]},
-          {"type": "choice", "text": "Felix's story is about his soccer game. Which sentence is off the topic?", "choices": ["\"I kicked the ball into the net.\"", "\"My sister got new shoes.\"", "\"The crowd cheered.\""]},
+          {"type": "choice", "text": "Felix's story is about his soccer game. Which sentence is off the topic?", "choices": ["(a) \"I kicked the ball into the net.\"", "(b) \"My sister got new shoes.\"", "(c) \"The crowd cheered.\""]},
           {"type": "problem", "text": "Swap And then for a time word: \"And then we ate the cake.\"", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Add a feeling after this sentence: \"The lights went out during the storm.\"", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Grandma reads Ikaika's deer story and asks, \"Where were you when you saw the deer?\" Write a sentence that answers her question.", "answer": "lines", "lines": 1},
