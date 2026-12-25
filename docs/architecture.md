@@ -37,7 +37,7 @@ packages/content/generated/course.json     the one built artifact everything els
 | `packages/printables` | PDF generation with pdfkit. `print.ts` is the course-based run (`bun run printables:pdf`). | curriculum, art, content |
 | `packages/ui` (`@playhouse/ui`) | Tokens for the child's screens in StyleX (`tokens.stylex.ts`, uicontext's colours as `light-dark()` pairs), the child-size rules (`sizes.ts`), fonts, the theme script and the StyleX build options. | |
 | `apps/app` | Vite + Effect UI app, no React. `main.ts` mounts the shell (`shell/`: `App.ts` with its hash router over `routes.ts`, the grown-up nav, the level and parent gates, the break reminder, page titles and focus) with Effect UI's `BrowserHost`. `course/data.ts` indexes the course outline, `course/parts.ts` loads each level's part (prose, screens, checks) on demand, and `course/practice.ts` derives the practice games from it; `islands/` are the pages (Effect UI, opened for each route by `shell/RoutePage.ts`), `islands/player/` plays a lesson's screens (one Effect UI component per screen family, over a Session that logs and saves the rows), `engine/` is pure logic (mastery, review boxes, speech, rounds), `parent/` is pure planner logic, `state/` holds Effect atoms over localStorage. | curriculum, content, art, ui, uicontext, infra |
-| `packages/family` (`@playhouse/family`) | What a family can do. `api.ts` declares the HTTP API and the identity headers, `tools.ts` the 34 tools an agent gets, `school.ts` the day, the log and the school record, `session.ts` checks a change with the course's own checks before it is kept, `store.ts` keeps each kid's version with its history, `waiting.ts` holds an agent's sign-in until the parent answers. | curriculum, content, printables |
+| `packages/family` (`@playhouse/family`) | What a family can do. `api.ts` declares the HTTP API and the identity headers, `tools.ts` the 35 tools an agent gets, `school.ts` the day, the log and the school record, `session.ts` checks a change with the course's own checks before it is kept, `store.ts` keeps each kid's version with its history, `waiting.ts` holds an agent's sign-in until the parent answers. | curriculum, content, printables |
 | `apps/server` (`@playhouse/server`) | One Durable Object with SQLite per family (`FamilyRoom.ts`): kids, progress, versions, pictures, agents. No address of its own. | family |
 | `apps/door` (`@playhouse/door`) | MCP over HTTP and its OAuth, handed `/mcp`, `/authorize`, `/oauth/*` and `/.well-known/oauth-*` by the app. | family |
 | `packages/uicontext` | Components copied unchanged from checkfu/uicontext at the commit in `uicontext.lock.json`. | effect |
@@ -51,7 +51,7 @@ browser ──► App ──► Server ──► one Durable Object per family
 agent ────► App ──► Door ───────┘
 ```
 
-Only the App has an address. It drops every `x-playhouse-*` header a caller sends, checks the session cookie, and sets who is asking and when they signed in (deleting an account ends every sign-in made before it). The Door does the same for an agent from its token. The Server trusts only those headers and is reachable only from the other two. An agent acts for one family, may be allowed to look only, and its access is checked in the family's own Durable Object on every call.
+Only the App has an address. It drops every `x-playhouse-*` header a caller sends, checks the session cookie, and sets who is asking and when they signed in. The family's own Durable Object says whether that sign-in still counts: signing out ends it, "Sign out everywhere" and deleting the account end every one made before. The Door does the same for an agent from its token. The Server trusts only those headers and is reachable only from the other two. An agent acts for one family, may be allowed to look only, and its access is checked in the family's own Durable Object on every call.
 
 The app's address for agents is `<app>/mcp`. `tools/check-agent.ts` walks the whole path against a running stack.
 
@@ -111,7 +111,7 @@ Tests in `packages/content/tests` import the real `content/` directly (not cours
 
 **To change books, art, music or moving ideas.** They aren't lessons. `content/weekly/<band>.json` has three ideas a week and `content/books/<level>.json` the books; `content/words`, `content/mix` and `content/reading` have the weeks of Word work, mixed math and whole books that `islands/weekly/WeeklyPage.ts` shows; all in the shapes in `packages/curriculum/src/together.ts`. The build writes them to `generated/app/together-<level>.json`, which the Books, art and music page and `get_plan` read.
 
-**To change math facts practice.** `apps/app/src/engine/facts.ts` has the sets, the tip for each and when a fact counts as known; `islands/facts/FactsPage.ts` is the page.
+**To change math facts practice.** `apps/app/src/engine/facts.ts` has the sets, the tip for each, the lesson each one waits for (`TAUGHT_IN`) and when a fact counts as known; `islands/facts/FactsPage.ts` is the page.
 
 **To change the school year or day.** `packages/curriculum/src/year.ts` lays the lessons, checks and daily habits over the weeks. Today, The year and `get_plan` all read it.
 

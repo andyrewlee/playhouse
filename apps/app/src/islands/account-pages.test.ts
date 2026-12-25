@@ -11,6 +11,7 @@ afterAll(() => GlobalRegistrator.unregister())
 const { act, mountApp, sleep } = await import("../shell/testing")
 const { pretendAccount } = await import("../account/Account")
 const { newDevice } = await import("../account/Device")
+const { GATE_KEY } = await import("../shell/ParentGate")
 const { audit } = await import("../a11y-audit")
 
 const KID = {
@@ -135,6 +136,26 @@ describe("signed in", () => {
 		// the stand-in refuses, so the form stays and says so
 		expect(main().textContent).toContain("Check your connection")
 		expect(document.querySelector<HTMLInputElement>("#kid-name")!.value).toBe("Mia")
+	})
+
+	test("signing out everywhere asks first, and says when it didn't work", async () => {
+		signIn([KID])
+		// settings are behind the question for grown-ups, answered once a visit
+		sessionStorage.setItem(GATE_KEY, "1")
+		await open("settings")
+		await press("Sign out everywhere")
+		const dialog = document.querySelector("[role$=dialog][data-open]")!
+		expect(dialog.textContent).toContain("Agents you connected stay connected")
+		const line = "POST /api/sign-out-everywhere"
+		expect(asked.some((a) => a.line === line)).toBe(false)
+		await press("Sign out everywhere", dialog)
+		expect(asked.filter((a) => a.line === line)).toHaveLength(1)
+		// the stand-in refuses: still signed in, and told so
+		expect(main().textContent).toContain("Check your connection")
+		expect(audit(document.body)).toEqual([])
+		pretendAccount({ _tag: "SignedOut", reachable: true, was: null })
+		await open("settings")
+		expect(main().textContent).not.toContain("Sign out everywhere")
 	})
 
 	test("removing a kid asks first", async () => {

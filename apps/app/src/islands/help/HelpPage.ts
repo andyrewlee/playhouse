@@ -227,7 +227,9 @@ export const HelpPage = Html.component({
 					["There are no ads, and nothing tracks you across other sites."],
 					[
 						b("On a shared device, sign out "),
-						"when you finish. If a device is lost, disconnecting your agents doesn't sign it out. A sign-in lasts up to 90 days, and for now the only way to end it from another device is to delete the account.",
+						"when you finish. If a device is lost, go to ",
+						a("#/settings", "Settings"),
+						" on another one and choose Sign out everywhere: the lost one is turned away at once, and clears your family's work the next time Playhouse is open there and online. Otherwise a sign-in lasts up to 90 days. Agents are separate: disconnect them under Connect your agent.",
 					],
 					[
 						b("To delete everything, "),

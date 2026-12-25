@@ -24,8 +24,12 @@ import { Effect, Layer, Schema } from "effect"
 import { Command, Component, UiSchema } from "effect/ui"
 import { Html } from "effect/ui/html"
 import { Button } from "@playhouse/uicontext/Button"
+import { Callout } from "@playhouse/uicontext/Callout"
+import { ConfirmDialog } from "@playhouse/uicontext/Dialog"
 import { FormField, Input, Select } from "@playhouse/uicontext/FormControls"
 import { RadioGroup } from "@playhouse/uicontext/RadioGroup"
+import { Account, accountLayer, signOutEverywhere } from "../../account/Account"
+import { wordsFor } from "../../account/Client"
 import { ps } from "../../components/parentStyles"
 import { clearDone, DEFAULT_SETTINGS, type Settings as SettingsValue } from "../../engine/settings"
 import { speak } from "../../engine/speech"
@@ -72,6 +76,10 @@ export const SettingsPageProps = Schema.Struct({
 
 export const SettingsPageModel = Schema.Struct({
 	dark: Schema.Boolean,
+	/** Signing out everywhere: asked about, then on its way. */
+	leaving: Schema.Literals(["no", "asking", "sent"]),
+	/** Why that didn't work. */
+	failed: Schema.NullOr(Schema.String),
 })
 
 export const SettingsPageMessage = UiSchema.TaggedEnum({
@@ -88,6 +96,12 @@ export const SettingsPageMessage = UiSchema.TaggedEnum({
 	ChangedBreak: { minutes: Schema.Finite },
 	ClickedClearPlayed: {},
 	ClickedReset: {},
+	ClickedSignOutEverywhere: {},
+	CancelledSignOut: {},
+	ConfirmedSignOut: {},
+	FailedSignOut: { words: Schema.String },
+	/** Signed out: the app is on its way to starting again. */
+	SignedOut: {},
 })
 
 type SettingsPageMessage = typeof SettingsPageMessage.Type
@@ -121,6 +135,22 @@ export class ClearPlayed extends Command.Service<ClearPlayed>()("settings/ClearP
 	static readonly layer = this.toLayer(() => Effect.sync(() => clearDone()))
 }
 
+/** Ends the parent's sign-in on every device, then starts the app again, signed out. */
+export class SignOutEverywhere extends Command.Service<SignOutEverywhere>()(
+	"settings/SignOutEverywhere",
+	{ success: SettingsPageMessage },
+) {
+	static readonly layer = this.toLayer(() =>
+		signOutEverywhere.pipe(
+			Effect.as(SettingsPageMessage.SignedOut()),
+			Effect.catch((error) =>
+				Effect.succeed(SettingsPageMessage.FailedSignOut({ words: wordsFor(error) })),
+			),
+			Effect.provide(accountLayer),
+		),
+	)
+}
+
 // ---------------------------------------------------------------- the page
 
 const styles = stylex.create({
@@ -141,9 +171,9 @@ export const SettingsPageNoDeps = Html.component({
 	model: SettingsPageModel,
 	message: SettingsPageMessage,
 	events: SettingsPageEvents,
-	reads: { settings: Settings },
+	reads: { settings: Settings, account: Account },
 }).make({
-	init: ($) => ({ dark: $.props.dark }),
+	init: ($) => ({ dark: $.props.dark, leaving: "no", failed: null }),
 	update: {
 		ClickedPage: ($, { path }) => $.emit(SettingsPageEvents.RequestedPage({ path })),
 		ChangedName: ($, { name }) => $.run(write($.reads.settings, { name: name.slice(0, 30) })),
@@ -172,6 +202,14 @@ export const SettingsPageNoDeps = Html.component({
 			),
 		ClickedClearPlayed: ($) => $.run(ClearPlayed.make({}), Done.set({})),
 		ClickedReset: ($) => $.run(Settings.set(DEFAULT_SETTINGS)),
+		ClickedSignOutEverywhere: ($) => ({ ...$.model, leaving: "asking", failed: null }),
+		CancelledSignOut: ($) => ({ ...$.model, leaving: "no" }),
+		ConfirmedSignOut: ($) =>
+			$.model.leaving === "asking"
+				? $.set({ ...$.model, leaving: "sent" }).run(SignOutEverywhere.make({}))
+				: $.model,
+		FailedSignOut: ($, { words }) => ({ ...$.model, leaving: "no", failed: words }),
+		SignedOut: ($) => $.model,
 	},
 	view: (h, model) => {
 		const settings = h.reads.settings
@@ -312,6 +350,33 @@ export const SettingsPageNoDeps = Html.component({
 					.on("click", SettingsPageMessage.ClickedPage({ path: "" }))
 					.children("Done"),
 			),
+			h.reads.account._tag === "SignedIn" && [
+				sx(h.div, undefined, ps.card, ps.cta).children(
+					sx(h.p, undefined, ps.ctaText).children(
+						h.b("Sign out everywhere"),
+						sx(h.span, undefined, ps.block, ps.small, ps.muted).children(
+							"Lost a device, or left yourself signed in on one? This ends your sign-in on all of them, this one too.",
+						),
+					),
+					Button(h, { tone: "primary", emphasis: "soft" })
+						.disabled(model.leaving === "sent")
+						.on("click", SettingsPageMessage.ClickedSignOutEverywhere())
+						.children("Sign out everywhere"),
+				),
+				model.failed !== null &&
+					sx(h.div, undefined)
+						.attr("role", "alert")
+						.children(Callout(h, { tone: "danger" }, model.failed)),
+				ConfirmDialog(h, {
+					open: model.leaving === "asking",
+					title: "Sign out everywhere?",
+					description:
+						"Every device needs a new code from your email to get back in. Each one clears your family's work the next time Playhouse is open there and online, and anything done there that wasn't saved to your account yet is lost. Agents you connected stay connected: disconnect those under Connect your agent.",
+					confirmLabel: "Sign out everywhere",
+					onCancel: SettingsPageMessage.CancelledSignOut(),
+					onConfirm: SettingsPageMessage.ConfirmedSignOut(),
+				}),
+			],
 			sx(h.p, undefined, ps.footnote).children(
 				"Settings go with the kid you have picked. Signed out, they stay on this device.",
 			),
@@ -387,5 +452,7 @@ function check(
 
 /** The page with its Commands' Layers; the host provides the AtomRegistry. */
 export const SettingsPage = SettingsPageNoDeps.pipe(
-	Component.provide(Layer.mergeAll(TestVoice.layer, ApplyTheme.layer, ClearPlayed.layer)),
+	Component.provide(
+		Layer.mergeAll(TestVoice.layer, ApplyTheme.layer, ClearPlayed.layer, SignOutEverywhere.layer),
+	),
 )

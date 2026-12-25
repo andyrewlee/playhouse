@@ -1,4 +1,5 @@
 import { describe, expect, test } from "bun:test"
+import { Account } from "./account/Account"
 import { practiceLevels } from "./data"
 import { DEFAULT_SETTINGS } from "./engine/settings"
 import { generateRounds } from "./engine/rounds"
@@ -156,7 +157,10 @@ describe("screens render", () => {
 						dark: false,
 						speech: true,
 					})
-					s.shared(Settings, DEFAULT_SETTINGS).expect(Locator.text("Pace")).toExist()
+					s.shared(Settings, DEFAULT_SETTINGS)
+						.shared(Account, { _tag: "SignedOut", reachable: true, was: null })
+						.expect(Locator.text("Pace"))
+						.toExist()
 				}),
 			),
 		)

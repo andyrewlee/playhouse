@@ -1,9 +1,10 @@
 import { emailOf } from "@playhouse/family/api"
 
 /**
- * Who is signed in, as a cookie this worker signs: the parent's email and when it ends. Nothing is
- * kept on the server, so a key change signs everyone out. Deleting an account ends its sign-ins: the
- * family's own object turns away any made before then.
+ * Who is signed in, as a cookie this worker signs: the parent's email and when it ends. A key change
+ * signs everyone out. That the cookie is good says who made it; whether it still counts, the family's
+ * own object knows: it turns away a sign-in that was signed out, and all made before the account was
+ * deleted or everyone was signed out.
  */
 export const COOKIE = "__Host-playhouse"
 const DAYS = 90

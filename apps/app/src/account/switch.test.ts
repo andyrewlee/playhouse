@@ -38,6 +38,8 @@ let puts: Array<{ path: string; body: string }> = []
 let down: RegExp | null = null
 /** The account was deleted on another device. */
 let gone = false
+/** Everyone was signed out on another device. */
+let ended = false
 let signedOut = 0
 
 globalThis.fetch = (async (input: RequestInfo | URL, init?: RequestInit) => {
@@ -53,6 +55,8 @@ globalThis.fetch = (async (input: RequestInfo | URL, init?: RequestInit) => {
 	}
 	if (gone && pathname !== "/api/me")
 		return Response.json({ _tag: "AccountDeleted", message: "Deleted." }, { status: 410 })
+	if (ended && pathname !== "/api/me")
+		return Response.json({ _tag: "SignInEnded", message: "Signed out." }, { status: 401 })
 	if (request.method === "PUT") {
 		puts.push({ path: pathname, body: await request.text() })
 		return new Response(null, { status: 204 })
@@ -88,6 +92,7 @@ beforeEach(async () => {
 	pretendAccount({ _tag: "SignedOut", reachable: false, was: null })
 	down = null
 	gone = false
+	ended = false
 	signedOut = 0
 	await openAccount()
 	expect(holds()).toEqual({ work: "wren", named: "wren" })
@@ -179,6 +184,25 @@ describe("when the account was deleted on another device", () => {
 		expect(localStorage.getItem(STORED.log)).toContain("other:mine")
 		expect(accountNow()._tag).toBe("SignedOut")
 	})
+})
+
+test("signed out from another device, this one sends nothing and keeps none of the family's work", async () => {
+	localStorage.setItem(STORED.log, JSON.stringify([...logOf("wren"), ...logOf("new")]))
+	const sounds = memoryClipStore({ m: new Blob(["mmm"]) })
+	setClipStore(sounds)
+	await loadClips()
+	ended = true
+	await run(sendWork.pipe(Effect.provide(accountLayer)))
+	await run(catchUp.pipe(Effect.provide(accountLayer)))
+	expect(accountNow()).toEqual({ _tag: "SignedOut", reachable: true, was: null })
+	expect([readDevice(), localStorage.getItem(STORED.log), puts, signedOut]).toEqual([
+		null,
+		null,
+		[],
+		1,
+	])
+	// the letter sounds are this device's, and stay as when signing out here
+	expect(await sounds.list()).toEqual(["m"])
 })
 
 test("when the answers no longer fit on the device, the oldest go and the newest stay", () => {

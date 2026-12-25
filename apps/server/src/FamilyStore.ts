@@ -181,6 +181,17 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 			most,
 		)
 
+	/** Whether a sign-in made at this time still counts, and if not, why. */
+	const signIn = (since: number): "on" | "deleted" | "ended" => {
+		const at = (table: "ended" | "all_signed_out") =>
+			rows<{ at: number }>(`SELECT at FROM ${table}`)[0]?.at ?? -1
+		if (!(since > at("ended"))) return "deleted"
+		return since > at("all_signed_out") &&
+			count("SELECT count(*) AS n FROM signed_out WHERE since = ?", since) === 0
+			? "on"
+			: "ended"
+	}
+
 	/** One kid's version of the course, as a session reads and writes it. */
 	const editStore = (kid: string): EditStore => ({
 		read: () => edits(kid),
@@ -304,15 +315,34 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 					"code",
 					"code_sent",
 					"zone",
+					"signed_out",
+					"all_signed_out",
 				])
 					sql.run(`DELETE FROM ${table}`)
 				sql.run("INSERT OR REPLACE INTO ended (only, at) VALUES (1, ?)", source.now().getTime())
 			}),
-		/** Whether a sign-in made at this time still counts: not if the account was deleted since. */
-		stillSignedIn: (at: number): boolean => {
-			const ended = rows<{ at: number }>("SELECT at FROM ended")[0]?.at
-			return ended === undefined || at > ended
+		signIn,
+		/** Ends the sign-in made at this time, so a copy of its cookie is worth nothing. */
+		signOut: (since: number) => {
+			if (signIn(since) !== "on") return
+			// a sign-in from before this is over by itself
+			sql.run(
+				"DELETE FROM signed_out WHERE since < ?",
+				source.now().getTime() - 91 * 24 * 60 * MINUTE,
+			)
+			sql.run("INSERT OR IGNORE INTO signed_out (since) VALUES (?)", since)
 		},
+		/** Ends every sign-in there is. Only one that still counts may ask. */
+		signOutEverywhere: (since: number): boolean =>
+			sql.atomically(() => {
+				if (signIn(since) !== "on") return false
+				sql.run("DELETE FROM signed_out")
+				sql.run(
+					"INSERT OR REPLACE INTO all_signed_out (only, at) VALUES (1, ?)",
+					Math.max(since, source.now().getTime()),
+				)
+				return true
+			}),
 
 		changes: (kid: string, titles: ReadonlyMap<string, string>): ReadonlyArray<Change> => {
 			// what still differs, each named once: by its latest change

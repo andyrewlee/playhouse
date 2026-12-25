@@ -175,21 +175,24 @@ const pickKid = (family: Family, before: string | null): string | null =>
 	family.kids.find((k) => k.id === before)?.id ?? family.kids[0]?.id ?? null
 
 /** Takes the family's work off this device, with everything that says whose it was. */
+const clearDevice = Effect.sync(() => {
+	forgetKid()
+	dropAside()
+	localStorage.removeItem(DEVICE_KEY)
+})
+
+/** The same, for an account that is no more. */
 const wipeDevice = Effect.gen(function* () {
-	yield* Effect.sync(() => {
-		forgetKid()
-		dropAside()
-		localStorage.removeItem(DEVICE_KEY)
-	})
+	yield* clearDevice
 	// the grown-up's own voice too; a browser that won't answer must not hold up the rest
 	yield* Effect.promise(clearClips).pipe(Effect.timeout("3 seconds"), Effect.ignore)
 })
 
 /**
- * The account was deleted on another device. What this one still has of it goes too: nothing is sent,
- * and nothing is left on the page with no account behind it.
+ * The account was deleted, or everyone signed out, on another device. What this one still has of the
+ * family goes too, by `clear`: nothing is sent, and nothing is left on the page with no account behind it.
  */
-const accountIsGone = (person: string) =>
+const signedOutElsewhere = (person: string, clear: Effect.Effect<void>) =>
 	Effect.gen(function* () {
 		const client = yield* FamilyClient
 		const mine = readDevice()?.person === person
@@ -197,7 +200,7 @@ const accountIsGone = (person: string) =>
 		if (mine && busy()) return
 		yield* Effect.ignore(client.signOut)
 		// what was done here before anyone signed in was never part of the account
-		if (mine) yield* wipeDevice
+		if (mine) yield* clear
 		become({ _tag: "SignedOut", reachable: true, was: null })
 		if (mine && opened) yield* reload
 	})
@@ -211,9 +214,12 @@ const refresh = Effect.gen(function* () {
 		return
 	}
 	const { person } = me
-	const family = yield* client
-		.family()
-		.pipe(Effect.catchTag("AccountDeleted", () => Effect.as(accountIsGone(person), null)))
+	const family = yield* client.family().pipe(
+		Effect.catchTag("AccountDeleted", () =>
+			Effect.as(signedOutElsewhere(person, wipeDevice), null),
+		),
+		Effect.catchTag("SignInEnded", () => Effect.as(signedOutElsewhere(person, clearDevice), null)),
+	)
 	if (family === null) return
 	// The answers took a while: another kid may be on the way here, or here already.
 	if (moving || elsewhere()) return
@@ -482,15 +488,20 @@ export const disconnectAgent = (agent: string) =>
 
 const startAgain = Effect.sync(() => location.assign("./"))
 
-/** Signs out here: sends what's unsent, then takes the family's work off this device. */
-export const signOut = Effect.gen(function* () {
-	const client = yield* FamilyClient
-	yield* sendHere(yield* signedIn)
-	yield* client.signOut
-	yield* Effect.sync(forgetKid)
-	yield* Effect.sync(() => localStorage.removeItem(DEVICE_KEY))
-	yield* startAgain
-})
+/** Sends what's unsent, ends the sign-in, then takes the family's work off this device. */
+const leave = (which: "signOut" | "signOutEverywhere") =>
+	Effect.gen(function* () {
+		const client = yield* FamilyClient
+		yield* sendHere(yield* signedIn)
+		yield* client[which]
+		yield* Effect.sync(forgetKid)
+		yield* Effect.sync(() => localStorage.removeItem(DEVICE_KEY))
+		yield* startAgain
+	})
+/** Signs out here. */
+export const signOut = leave("signOut")
+/** Signs out here and on every other device, which clear themselves when they next ask. */
+export const signOutEverywhere = leave("signOutEverywhere")
 
 /**
  * Deletes everything kept for the family, on the server and here, and signs out. `confirm` is the

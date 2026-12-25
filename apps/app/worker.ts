@@ -20,7 +20,9 @@ import {
 	MCP_PATH,
 	NOT_CONFIRMED,
 	PERSON_HEADER,
+	SIGN_OUT_PATH,
 	SIGNED_IN_HEADER,
+	STILL_PATH,
 	ZONE_HEADER,
 } from "@playhouse/family/api"
 import type { Me } from "@playhouse/family/api"
@@ -100,6 +102,49 @@ const sessionOf = async (request: Request, env: Env): Promise<Session | undefine
 		? { person: env.LOCAL_PERSON, since: Date.now() }
 		: sessionIn(request, env.SESSION_SECRET, Date.now())
 
+/** Asks the family's own object about a sign-in. */
+const askSignIn = (env: Env, path: string, { person, since }: Session, body: object = {}) =>
+	env.SERVER.fetch(
+		new Request(`https://playhouse.internal${path}`, {
+			method: "POST",
+			headers: {
+				[PERSON_HEADER]: person,
+				[SIGNED_IN_HEADER]: String(since),
+				"content-type": "application/json",
+			},
+			body: JSON.stringify(body),
+		}),
+	)
+
+/** The parent signed in, if their sign-in hasn't been ended since. */
+const stillOn = async (request: Request, env: Env): Promise<Session | undefined> => {
+	const session = await sessionOf(request, env)
+	return session !== undefined && (await askSignIn(env, STILL_PATH, session)).ok
+		? session
+		: undefined
+}
+
+/**
+ * Ends this sign-in, or all of the parent's. The cookie goes only once the server has let go of it:
+ * until then somebody with a copy is still signed in, and the parent should know.
+ */
+const signOut = async (request: Request, env: Env, which: "this" | "all"): Promise<Response> => {
+	const session = await sessionOf(request, env)
+	if (session === undefined && which === "all")
+		return Response.json({ error: "Signed out" }, { status: 401 })
+	const ended = session && (await askSignIn(env, SIGN_OUT_PATH, session, { which }))
+	if (ended !== undefined && !ended.ok)
+		return Response.json(
+			{ error: "You are still signed in. Try again." },
+			{ status: ended.status === 401 ? 401 : 503 },
+		)
+	return new Response(null, {
+		status: 204,
+		// the family's own pictures are kept by the browser for a year otherwise
+		headers: { "set-cookie": endedCookie, "clear-site-data": '"cache"' },
+	})
+}
+
 /** The time zone Cloudflare places this request in. */
 const zoneOf = (request: Request): string | undefined => {
 	const place: unknown = "cf" in request ? request.cf : undefined
@@ -149,17 +194,16 @@ const api = async (request: Request, env: Env, url: URL): Promise<Response> => {
 	// another site's page can't read, or change anything, as the parent signed in here
 	if (reads ? site === "cross-site" || site === "same-site" : !fromThisSite(request))
 		return Response.json({ error: "That didn't come from Playhouse." }, { status: 403 })
+	if (request.method === "POST" && url.pathname === "/api/sign-out")
+		return signOut(request, env, "this")
+	if (request.method === "POST" && url.pathname === "/api/sign-out-everywhere")
+		return signOut(request, env, "all")
 	const session = await sessionOf(request, env)
+	// what the cookie itself says: whether it still counts comes with the family, asked next
 	if (url.pathname === "/api/me") {
 		const me: Me = { person: session?.person ?? null, mcp: `${url.origin}${MCP_PATH}` }
 		return Response.json(me, { headers: { "cache-control": "no-store" } })
 	}
-	if (url.pathname === "/api/sign-out" && request.method === "POST")
-		return new Response(null, {
-			status: 204,
-			// the family's own pictures are kept by the browser for a year otherwise
-			headers: { "set-cookie": endedCookie, "clear-site-data": '"cache"' },
-		})
 	if (session === undefined) return Response.json({ error: "Signed out" }, { status: 401 })
 	const { person } = session
 	if (await familyTooOften(request, env, person, "app")) return slowDown()
@@ -209,7 +253,7 @@ export const handle = async (request: Request, env: Env): Promise<Response> => {
 			newCode,
 		})
 	if (url.pathname === CONSENT_PATH)
-		return handleConsent(form, env.OAUTH_KV, await sessionOf(request, env))
+		return handleConsent(form, env.OAUTH_KV, await stillOn(request, env))
 	if (isApi) return api(request, env, url)
 	if (request.method !== "GET" && request.method !== "HEAD")
 		return withSecurityHeaders(new Response(null, { status: 405, headers: { allow: "GET, HEAD" } }))

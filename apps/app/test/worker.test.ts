@@ -6,6 +6,7 @@ import {
 	FORGET_PATH,
 	PERSON_HEADER,
 	PROVE_PATH,
+	SIGN_OUT_PATH,
 	SIGNED_IN_HEADER,
 	ZONE_HEADER,
 } from "@playhouse/family/api"
@@ -196,6 +197,50 @@ describe("/api", () => {
 		const { headers } = await handle(out, around().env)
 		expect(headers.get("clear-site-data")).toBe('"cache"')
 		expect(headers.get("set-cookie")).toContain("Max-Age=0")
+	})
+
+	test("signing out ends the sign-in on the server, or every one, and says when it couldn't", async () => {
+		const cookie = await signedIn()
+		const out = async (path: string, headers: Record<string, string>, status = 200) => {
+			const seen: Request[] = []
+			const SERVER = {
+				fetch: async (request: Request) => {
+					seen.push(request)
+					return new Response("", { status })
+				},
+			}
+			const answer = await handle(
+				page(path, { method: "POST", headers }),
+				around({}, { SERVER }).env,
+			)
+			return { status: answer.status, cleared: answer.headers.has("set-cookie"), seen }
+		}
+		for (const [path, which] of [
+			["/api/sign-out", "this"],
+			["/api/sign-out-everywhere", "all"],
+		] as const) {
+			const done = await out(path, { cookie, origin: HOME })
+			expect(done).toMatchObject({ status: 204, cleared: true })
+			const [asked] = done.seen
+			expect(new URL(asked!.url).pathname).toBe(SIGN_OUT_PATH)
+			expect(asked!.headers.get(PERSON_HEADER)).toBe("ada@example.com")
+			expect(Number(asked!.headers.get(SIGNED_IN_HEADER))).toBeGreaterThan(0)
+			expect(await asked!.json()).toEqual({ which })
+			// still signed in when the server couldn't: the parent is told, not left to think it is done
+			expect(await out(path, { cookie, origin: HOME }, 500)).toMatchObject({
+				status: 503,
+				cleared: false,
+			})
+			expect(await out(path, { cookie, origin: "https://elsewhere.example" })).toMatchObject({
+				status: 403,
+				seen: [],
+			})
+		}
+		expect(await out("/api/sign-out", { origin: HOME })).toMatchObject({ status: 204, seen: [] })
+		expect(await out("/api/sign-out-everywhere", { origin: HOME })).toMatchObject({
+			status: 401,
+			seen: [],
+		})
 	})
 
 	test("takes only so much at once, and only so often from one family", async () => {

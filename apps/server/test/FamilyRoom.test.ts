@@ -5,7 +5,9 @@ import {
 	CODE_PATH,
 	CONNECT_PATH,
 	PROVE_PATH,
+	SIGN_OUT_PATH,
 	SIGNED_IN_HEADER,
+	STILL_PATH,
 	SIGNED_OUT_HEADER,
 	ZONE_HEADER,
 } from "@playhouse/family/api"
@@ -178,6 +180,40 @@ describe("a family", () => {
 		expect(Object.keys(left()).toSorted()).toEqual(["ended", "steps"])
 		expect(await json("/api/family")).toMatchObject({ kids: [], agents: [], pictures: [] })
 		expect((await json("/api/kids", "POST", leo)).kids).toHaveLength(1)
+	})
+
+	test("a sign-in ends when its parent signs out, alone or with all the others", async () => {
+		const { json, ask, wait, now, left } = await family()
+		const sign = () => {
+			wait(60_000)
+			return { [SIGNED_IN_HEADER]: String(now()) }
+		}
+		const [phone, laptop, tablet] = [sign(), sign(), sign()]
+		const statuses = async (path = "/api/family", method = "GET", body?: unknown) =>
+			Promise.all(
+				[phone, laptop, tablet].map(async (by) => (await ask(path, method, body, by)).status),
+			)
+		await ask("/api/kids", "POST", mia, phone)
+		expect((await ask(SIGN_OUT_PATH, "POST", { which: "this" }, phone)).status).toBe(200)
+		expect(await statuses()).toEqual([401, 200, 200])
+		expect(await statuses(STILL_PATH, "POST")).toEqual([401, 200, 200])
+		// a copy of it can change nothing, let no agent in and sign nobody else out
+		const agent = { agent: AGENT, client: "Claude", mayWrite: true }
+		expect((await ask("/api/kids", "POST", leo, phone)).status).toBe(401)
+		expect((await ask(CONNECT_PATH, "POST", agent, phone)).status).toBe(401)
+		expect((await ask(SIGN_OUT_PATH, "POST", { which: "all" }, phone)).status).toBe(401)
+		expect(await statuses()).toEqual([401, 200, 200])
+		const ended = await (await ask("/api/family", "GET", undefined, phone)).json()
+		expect(ended).toMatchObject({ _tag: "SignInEnded" })
+
+		await ask(CONNECT_PATH, "POST", agent, laptop)
+		expect((await ask(SIGN_OUT_PATH, "POST", { which: "all" }, laptop)).status).toBe(200)
+		expect(await statuses()).toEqual([401, 401, 401])
+		// nothing of the family's is lost, its agents stay, and a new sign-in works
+		wait(60_000)
+		const after = await json("/api/family")
+		expect([after.kids.length, after.agents.length]).toEqual([1, 1])
+		expect(left().signed_out).toBeUndefined()
 	})
 
 	test("refuses a kid with no name or a level that isn't one", async () => {

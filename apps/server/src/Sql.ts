@@ -54,6 +54,11 @@ const STEPS: ReadonlyArray<ReadonlyArray<string>> = [
 	],
 	["CREATE TABLE zone (only INTEGER PRIMARY KEY CHECK (only = 1), name TEXT NOT NULL) STRICT"],
 	["CREATE TABLE ended (only INTEGER PRIMARY KEY CHECK (only = 1), at INTEGER NOT NULL) STRICT"],
+	[
+		// sign-ins ended one by one, each by when it was made; and when all of them were
+		"CREATE TABLE signed_out (since INTEGER PRIMARY KEY) STRICT",
+		"CREATE TABLE all_signed_out (only INTEGER PRIMARY KEY CHECK (only = 1), at INTEGER NOT NULL) STRICT",
+	],
 ]
 
 export const migrate = (sql: Sql): void => {

@@ -7,6 +7,7 @@ import { describe, expect, test } from "bun:test"
 import { Effect, type Scope } from "effect"
 import { Component } from "effect/ui"
 import { Story } from "effect/ui/testing"
+import { Account } from "../../account/Account"
 import { DEFAULT_SETTINGS } from "../../engine/settings"
 import { mondayOf } from "../../parent/goal"
 import { Done, Settings } from "../atoms"
@@ -21,6 +22,7 @@ import {
 } from "./SettingsPage"
 
 const TODAY = "2026-12-16"
+const SIGNED_OUT = { _tag: "SignedOut", reachable: true, was: null } as const
 
 const story = Effect.fnUntraced(function* (settings = DEFAULT_SETTINGS) {
 	const s = yield* Story.make(SettingsPageNoDeps, {
@@ -28,7 +30,7 @@ const story = Effect.fnUntraced(function* (settings = DEFAULT_SETTINGS) {
 		dark: false,
 		speech: true,
 	})
-	return s.shared(Settings, settings)
+	return s.shared(Settings, settings).shared(Account, SIGNED_OUT)
 })
 
 const run = <A>(effect: Effect.Effect<A, never, Scope.Scope>) =>

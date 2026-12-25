@@ -13,8 +13,11 @@ import {
 	PERSON_HEADER,
 	PROVE_PATH,
 	Refused,
+	SIGN_OUT_PATH,
 	SIGNED_IN_HEADER,
 	SIGNED_OUT_HEADER,
+	SignInEnded,
+	STILL_PATH,
 	ZONE_HEADER,
 } from "@playhouse/family/api"
 import { NotSaved } from "@playhouse/family/session"
@@ -230,13 +233,26 @@ export const familyFetch = (sql: Sql, files: FamilyFiles, source: Source) =>
 				return text(proved ? 200 : 403, proved ? "Proved" : "Refused")
 			}
 			// everything else is asked by a parent signed in, on a device that may not know it is over
-			if (!store.stillSignedIn(Number((yield* header(SIGNED_IN_HEADER)) ?? 0)))
+			const since = Number((yield* header(SIGNED_IN_HEADER)) ?? 0)
+			if (path === SIGN_OUT_PATH) {
+				if ((yield* field("which")) !== "all") store.signOut(since)
+				else if (!store.signOutEverywhere(since)) return text(401, "This sign-in has ended")
+				return text(200, "Signed out")
+			}
+			const signIn = store.signIn(since)
+			if (signIn === "ended")
+				return yield* HttpServerResponse.schemaJson(SignInEnded)(
+					new SignInEnded({ message: "You were signed out. Sign in again." }),
+					{ status: 401 },
+				)
+			if (signIn === "deleted")
 				return yield* HttpServerResponse.schemaJson(AccountDeleted)(
 					new AccountDeleted({
 						message: "This account was deleted. Sign in again to start a new one.",
 					}),
 					{ status: 410 },
 				)
+			if (path === STILL_PATH) return text(200, "Signed in")
 			if (path === CONNECT_PATH) {
 				const asked = yield* request.json.pipe(
 					Effect.flatMap(Schema.decodeUnknownEffect(Connect)),

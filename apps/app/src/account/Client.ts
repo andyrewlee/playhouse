@@ -10,6 +10,8 @@ export class FamilyClient extends Context.Service<
 		/** Who is signed in, and where agents connect. */
 		readonly me: Effect.Effect<Me, HttpClientError.HttpClientError | Schema.SchemaError>
 		readonly signOut: Effect.Effect<void, HttpClientError.HttpClientError>
+		/** Ends the parent's sign-in on every device. */
+		readonly signOutEverywhere: Effect.Effect<void, HttpClientError.HttpClientError>
 	}
 >()("playhouse/FamilyClient") {
 	static readonly layer = Layer.effect(
@@ -17,12 +19,16 @@ export class FamilyClient extends Context.Service<
 		Effect.gen(function* () {
 			const api = yield* HttpApiClient.make(FamilyApi)
 			const http = yield* HttpClient.HttpClient
+			// a sign-out that the server didn't take is none
+			const post = (path: string) =>
+				HttpClient.filterStatusOk(http).post(path).pipe(Effect.asVoid, Effect.scoped)
 			return {
 				...api,
 				me: http
 					.get("/api/me")
 					.pipe(Effect.flatMap(HttpClientResponse.schemaBodyJson(Me)), Effect.scoped),
-				signOut: http.post("/api/sign-out").pipe(Effect.asVoid, Effect.scoped),
+				signOut: post("/api/sign-out"),
+				signOutEverywhere: post("/api/sign-out-everywhere"),
 			}
 		}),
 	).pipe(Layer.provide(FetchHttpClient.layer))

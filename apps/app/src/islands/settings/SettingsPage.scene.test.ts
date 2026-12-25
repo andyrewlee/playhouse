@@ -14,6 +14,7 @@ import {
 	RadioGroupEvents,
 } from "effect/ui/kit"
 import { Locator } from "effect/ui/testing"
+import { Account } from "../../account/Account"
 import { DEFAULT_SETTINGS, type Settings as SettingsShape } from "../../engine/settings"
 import { mondayOf } from "../../parent/goal"
 import { withSubject } from "../../state/setup"
@@ -27,6 +28,7 @@ import {
 } from "./SettingsPage"
 
 const TODAY = "2026-12-16"
+const SIGNED_OUT = { _tag: "SignedOut", reachable: true, was: null } as const
 
 const run = <A>(effect: Effect.Effect<A, never, Scope.Scope>) =>
 	Effect.runPromise(Effect.scoped(effect))
@@ -42,7 +44,7 @@ const scene = Effect.fnUntraced(function* (
 		dark: false,
 		speech: options.speech ?? true,
 	})
-	return s.shared(Settings, options.settings ?? DEFAULT_SETTINGS)
+	return s.shared(Settings, options.settings ?? DEFAULT_SETTINGS).shared(Account, SIGNED_OUT)
 })
 
 const button = (name: string | RegExp) => HtmlLocator.role("button", { name })
