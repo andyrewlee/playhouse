@@ -3370,10 +3370,10 @@
 					"check": "12.4-3.75-4.8 = 3.85"
 				},
 				{
-					"ask": "Divide: (1/3) ÷ 7 = ?",
-					"answer": "1/21",
-					"from": "g5-m07-l01",
-					"check": "1/3/7 = 1/21"
+					"ask": "Divide, and write any remainder: 3,500 ÷ 48 = ?",
+					"answer": "72 R44",
+					"from": "g5-m03-l06",
+					"check": "48*72+44 = 3500"
 				},
 				{
 					"ask": "A line plot has 6 Xs at 3/8 liter. What is the total?",
@@ -3513,10 +3513,10 @@
 					"check": "(1/2+3/4+1)/3 = 3/4"
 				},
 				{
-					"ask": "How many thirds are in 8?",
-					"answer": "24",
-					"from": "g5-m07-l03",
-					"check": "8/(1/3) = 24"
+					"ask": "Multiply: 947 × 68 = ?",
+					"answer": "64,396",
+					"from": "g5-m03-l02",
+					"check": "947*68 = 64396"
 				},
 				{
 					"ask": "Multiply: 3.5 × 2.4 = ?",
@@ -3666,10 +3666,10 @@
 					"check": "8*5*(3-1) = 80"
 				},
 				{
-					"ask": "Divide: 14 ÷ (1/3) = ?",
-					"answer": "42",
-					"from": "g5-m07-l04",
-					"check": "14/(1/3) = 42"
+					"ask": "Multiply: 3,086 × 74 = ?",
+					"answer": "228,364",
+					"from": "g5-m03-l03",
+					"check": "3086*74 = 228364"
 				},
 				{
 					"ask": "A box is packed with 3 layers of 12 one-inch cubes. What is its volume?",
@@ -3795,10 +3795,10 @@
 					"check": "(4+1/2)/6 = 3/4"
 				},
 				{
-					"ask": "A cube has edges of 8 inches. What is its volume?",
-					"answer": "512 cubic inches",
-					"from": "g5-m09-l05",
-					"check": "8*8*8 = 512"
+					"ask": "Divide with partial quotients: 5,452 ÷ 47 = ?",
+					"answer": "116",
+					"from": "g5-m03-l05",
+					"check": "5452/47 = 116"
 				},
 				{
 					"ask": "A cookie recipe needs 1 3/4 pounds of butter. How many ounces is that?",
@@ -3925,10 +3925,10 @@
 					"from": "g5-m10-l01"
 				},
 				{
-					"ask": "A solid is made of 6 layers. Each layer has 7 unit cubes. What is its volume?",
-					"answer": "42 cubic units",
-					"from": "g5-m09-l02",
-					"check": "6*7 = 42"
+					"ask": "Multiply: 658 × 329 = ?",
+					"answer": "216,482",
+					"from": "g5-m03-l03",
+					"check": "658*329 = 216482"
 				},
 				{
 					"ask": "Nine icicles: 3 are 5/8 foot long, 4 are 3/4 foot and 2 are 7/8 foot. How much longer would they need to be in all to reach 8 feet?",
@@ -4029,10 +4029,10 @@
 					"check": "3/9 = 1/3"
 				},
 				{
-					"ask": "A gift box is filled with 2 layers of 1-centimeter cubes. Each layer is 6 rows of 7. What is the volume?",
-					"answer": "84 cubic centimeters",
-					"from": "g5-m09-l03",
-					"check": "2*6*7 = 84"
+					"ask": "A print shop rolls 1,728 posters into tubes of 36. How many tubes does it fill?",
+					"answer": "48 tubes",
+					"from": "g5-m03-l05",
+					"check": "1728/36 = 48"
 				},
 				{
 					"ask": "On a zoo map, each unit is 1 block. The lions are at (2, 7) and the seals are at (9, 7). How many blocks apart are they?",
@@ -4134,10 +4134,10 @@
 					"from": "g5-m10-l04"
 				},
 				{
-					"ask": "A drawer holds 72 one-inch cubes in 3 equal layers. How many cubes are in each layer?",
-					"answer": "24 cubes",
-					"from": "g5-m09-l03",
-					"check": "72/3 = 24"
+					"ask": "Multiply: 4,375 × 58 = ?",
+					"answer": "253,750",
+					"from": "g5-m03-l03",
+					"check": "4375*58 = 253750"
 				},
 				{
 					"ask": "A square has corners at (2, 2), (6, 2) and (6, 6). Where is the fourth corner, and what is its area?",
