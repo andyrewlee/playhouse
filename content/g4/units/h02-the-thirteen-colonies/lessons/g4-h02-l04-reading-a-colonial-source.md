@@ -23,7 +23,7 @@ To compare, there is a booklet from 1609 written to win support for the Virginia
 About 5 minutes.
 
 - Copy the two short sources from Day 1, Step 1 onto two slips. Label them only A and B.
-- Copy the letter from Day 1, Step 3 onto a page with wide margins.
+- Copy the letter from Day 1, Step 3 onto a page with wide margins. Its writer is hungry, far from his parents, and asks not to be forgotten. Tell a child who lives away from a parent before you read it.
 - Two colored pencils and paper.
 - A name to practice for the passage: Opechancanough is often said oh-puh-CHAN-kuh-noh.
 - Four things from around the house for Step 4: a receipt, a photo, a note or card, and something worn, such as an old shoe.

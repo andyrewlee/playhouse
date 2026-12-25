@@ -29,7 +29,7 @@ About 10 minutes.
 
 ## Questions to ask
 
-- **Warm-up:** "Has anyone in our family ever moved a long way? What made them go?"
+- **Warm-up:** "What makes people move a long way? Who gets to decide?"
 - **Ask, don't tell:** "Is that a push or a pull? How do you know?" "Who made this choice?" "What would ships need from a riverbank?"
 - **If your child is stuck:** "Forget 1607. Why might a family leave our town? Why might one move here?"
 - **When they get it right:** "What if the river had been shallow? What would have changed next?"
@@ -57,7 +57,7 @@ About 10 minutes.
 
 **Say:** "What is making this person go? Who decided?"
 
-**Your child:** May put the last card under PUSH. Ask, "Did they decide to leave?" Then make a new label together: TAKEN BY FORCE. Say, "Not everyone in this story had a reason to go. Some people were stolen." The worker card can fairly go under PUSH, PULL or BOTH.
+**Your child:** May put the last card under PUSH. Ask, "Did they decide to leave?" Then make a new label together: TAKEN BY FORCE. Say, "Not everyone in this story had a reason to go. Some people were stolen." The worker card can fairly go under PUSH, PULL or BOTH. A child who has moved because adults said so may tell you "Nobody asked me either." Say, "No, they didn't," and listen for as long as it takes.
 
 ### Step 3. Predict: pick the spot (8 min)
 

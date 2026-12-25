@@ -12,7 +12,7 @@ It came to be legal in all thirteen colonies. An indentured servant's contract e
 
 Most records from the time were made by the people who did the owning: lists, laws, bills of sale. So historians put sources side by side: a list, a law, a letter of protest, things found in the ground, and the words of people who had been enslaved.
 
-You may feel unsure about teaching this. Be plain and calm. Say **enslaved people**, not "slaves": it was something done to them, not who they were. If your family's own history is in this lesson, begin wherever feels right. If your child is sad or angry, that is a fair response to the facts. You don't need to fix it.
+You may feel unsure about teaching this. Be plain and calm. Say **enslaved people**, not "slaves": it was something done to them, not who they were. If your family's own history is in this lesson, begin wherever feels right. If your child is sad or angry, that is a fair response to the facts. You don't need to fix it. Source 2 is about a brother and sister being parted. If your child has been parted from someone, tell them what's in it before you begin, and let them say whether to hear it.
 
 Never act this out. Nobody pretends to be an enslaved person or an owner.
 
