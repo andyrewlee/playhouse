@@ -147,11 +147,12 @@
       },
       {
         "type": "choose",
-        "say": "Ben has 2 quarters and 1 dime. A juice costs 55¢. Does Ben have enough money?",
+        "say": "Ben has these coins. A juice costs 55¢. Does Ben have enough money?",
+        "look": {"model": {"kind": "coins", "coins": ["quarter", "quarter", "dime"]}},
         "options": [{"text": "No, Ben needs 5¢ more"}, {"text": "Yes, exactly enough"}, {"text": "Yes, with 5¢ left over"}],
         "answer": 2,
         "hints": [
-          "Count Ben's coins first. Start with the quarters: 25, 50.",
+          "Count Ben's coins first. Start with the ones worth the most.",
           "Now compare Ben's money with 55¢. Which is more, and by how much?"
         ]
       },

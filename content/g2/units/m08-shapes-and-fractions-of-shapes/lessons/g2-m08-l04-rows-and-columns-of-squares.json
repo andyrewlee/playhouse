@@ -68,8 +68,8 @@
     "screens": [
       {
         "type": "show",
-        "say": "This rectangle is split into rows and columns of same-size squares. 3 rows of 4 squares is 4 + 4 + 4. That's 12 squares.",
-        "show": {"text": "3 rows of 4: 4 + 4 + 4 = 12"}
+        "say": "This rectangle is split into rows and columns of same-size squares. It has 3 rows of 4 squares: 4 + 4 + 4. That's 12 squares.",
+        "show": {"model": {"kind": "array", "rows": 3, "columns": 4}}
       },
       {
         "type": "count",
@@ -100,11 +100,12 @@
       },
       {
         "type": "choose",
-        "say": "A rectangle is split into 3 rows. Each row has 3 squares. Which sum finds the total?",
+        "say": "Add the rows of squares. Which sum finds the total?",
+        "look": {"model": {"kind": "array", "rows": 3, "columns": 3}},
         "options": [{"text": "3 + 3"}, {"text": "3 + 1"}, {"text": "3 + 3 + 3"}],
         "answer": 2,
         "hints": [
-          "Write one 3 for each row. How many rows are there?",
+          "How many squares are in one row? Write that number once for each row.",
           "There are 3 rows, so you need three 3s."
         ]
       },

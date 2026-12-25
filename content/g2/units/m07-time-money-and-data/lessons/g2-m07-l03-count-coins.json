@@ -73,7 +73,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "A penny is 1 cent. A nickel is 5 cents. A dime is 10 cents. A quarter is 25 cents.", "show": [{"text": "penny 1¢"}, {"text": "nickel 5¢"}, {"text": "dime 10¢"}, {"text": "quarter 25¢"}]},
+      {"type": "show", "say": "A penny is 1 cent. A nickel is 5 cents. A dime is 10 cents. A quarter is 25 cents.", "look": {"model": {"kind": "coins", "coins": ["penny", "nickel", "dime", "quarter"]}}, "show": [{"text": "penny 1¢"}, {"text": "nickel 5¢"}, {"text": "dime 10¢"}, {"text": "quarter 25¢"}]},
       {
         "type": "choose",
         "say": "Which coin is worth 10¢?",
@@ -86,7 +86,8 @@
       },
       {
         "type": "choose",
-        "say": "Leo has 3 dimes and 4 pennies. How many cents does Leo have?",
+        "say": "Leo has these coins. How many cents does Leo have?",
+        "look": {"model": {"kind": "coins", "coins": ["dime", "dime", "dime", "penny", "penny", "penny", "penny"]}},
         "options": [{"text": "7¢"}, {"text": "34¢"}, {"text": "43¢"}],
         "answer": 1,
         "hints": [
@@ -107,18 +108,19 @@
       },
       {
         "type": "choose",
-        "say": "Count these coins: 2 quarters, 1 nickel and 3 pennies. What is the total?",
+        "say": "Count these coins. What is the total?",
+        "look": {"model": {"kind": "coins", "coins": ["quarter", "quarter", "nickel", "penny", "penny", "penny"]}},
         "options": [{"text": "53¢"}, {"text": "58¢"}, {"text": "63¢"}],
         "answer": 1,
         "hints": [
-          "Count the quarters first: 25, 50. Then count on 5 for the nickel.",
-          "After the nickel, count on 1 for each penny. Where do you stop?"
+          "Start with the coins worth the most. Count them first, then count on.",
+          "The two quarters are 25, 50. Count on 5 for the nickel, then 1 for each penny."
         ]
       },
       {
         "type": "choose",
         "say": "Which set of coins makes 30¢?",
-        "options": [{"text": "1 quarter and 1 nickel"}, {"text": "3 nickels"}, {"text": "2 dimes and 1 penny"}],
+        "options": [{"model": {"kind": "coins", "coins": ["quarter", "nickel"]}}, {"model": {"kind": "coins", "coins": ["nickel", "nickel", "nickel"]}}, {"model": {"kind": "coins", "coins": ["dime", "dime", "penny"]}}],
         "answer": 0,
         "hints": [
           "Count each set, starting with its biggest coin.",

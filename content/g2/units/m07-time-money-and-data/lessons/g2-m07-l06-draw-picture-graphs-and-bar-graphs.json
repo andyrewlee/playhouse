@@ -77,7 +77,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "A picture graph uses one picture for each thing. A bar graph uses bars, and the numbers up the side count by ones.", "show": [{"text": "Picture graph: 1 picture for 1 thing"}, {"text": "Bar graph: 0, 1, 2, 3, 4, 5"}]},
+      {"type": "show", "say": "A picture graph uses one picture for each thing. A bar graph, like this one, uses bars, and the numbers up the side count by ones.", "show": {"model": {"kind": "graph", "as": "bar", "title": "Fruit We Ate", "bars": [{"label": "apples", "value": 4}, {"label": "bananas", "value": 5}, {"label": "grapes", "value": 2}]}}},
       {
         "type": "sort",
         "say": "Sort the fruit by color before we graph it: red or yellow.",
@@ -115,17 +115,18 @@
       },
       {
         "type": "choose",
-        "say": "Your bar graph shows 3 red blocks and 5 blue blocks. Where should the blue bar stop?",
-        "options": [{"text": "At the line for 5"}, {"text": "At the line for 6"}, {"text": "Between 4 and 5"}],
+        "say": "You counted 5 blue blocks and 3 red blocks. Which bar graph is right?",
+        "options": [{"model": {"kind": "graph", "as": "bar", "title": "Our Blocks", "bars": [{"label": "blue", "value": 5}, {"label": "red", "value": 3}]}}, {"model": {"kind": "graph", "as": "bar", "title": "Our Blocks", "bars": [{"label": "blue", "value": 3}, {"label": "red", "value": 5}]}}, {"model": {"kind": "graph", "as": "bar", "title": "Our Blocks", "bars": [{"label": "blue", "value": 4}, {"label": "red", "value": 3}]}}],
         "answer": 0,
         "hints": [
           "The number where a bar stops tells how many. How many blue blocks are there?",
-          "Start the bar at 0 and color one space for each blue block. Where do you stop?"
+          "Find the graphs where the blue bar stops at 5. Now check the red bar."
         ]
       },
       {
         "type": "choose",
-        "say": "A bar graph has bars for cat, dog, fish and bird. Which title fits it best?",
+        "say": "This picture graph needs a title. Which one fits it best?",
+        "look": {"model": {"kind": "graph", "as": "picture", "bars": [{"label": "cat", "value": 4}, {"label": "dog", "value": 6}, {"label": "fish", "value": 3}, {"label": "bird", "value": 2}]}},
         "options": [{"text": "Our Favorite Pets"}, {"text": "How Tall We Are"}, {"text": "Things in the Kitchen"}],
         "answer": 0,
         "hints": [
@@ -135,7 +136,8 @@
       },
       {
         "type": "choose",
-        "say": "A bar graph shows 5 chose red, 3 chose blue, 4 chose green and 2 chose yellow. How many people answered in all?",
+        "say": "This bar graph shows favorite colors. How many people answered in all?",
+        "look": {"model": {"kind": "graph", "as": "bar", "title": "Favorite Colors", "bars": [{"label": "blue", "value": 3}, {"label": "red", "value": 5}, {"label": "green", "value": 4}, {"label": "yellow", "value": 2}]}},
         "options": [{"numeral": 12}, {"numeral": 14}, {"numeral": 15}],
         "answer": 1,
         "hints": [

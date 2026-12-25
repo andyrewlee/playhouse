@@ -85,7 +85,7 @@ Your child works the printed page with coins and paper bills on the table. Befor
 
 **Answer key:** 1. 75¢. 2. 40¢. 3. 30¢. 4. $2. 5. $3. 6. $25. 7. 25¢. 8. 35¢ (25¢ + 40¢ = 65¢, and 100¢ - 65¢ = 35¢). 9. 60¢.
 
-The app's money screens give prices without pictures of coins, so keep the coins out and let your child count up on the table before tapping, the way they did for the ice pop.
+Most of the app's money screens give prices without pictures of coins, so keep the coins out and let your child count up on the table before tapping, the way they did for the ice pop.
 
 ## If your child needs more support
 

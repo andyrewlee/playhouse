@@ -75,7 +75,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "The long hand tells the minutes. Each number on the clock is 5 more minutes: 5, 10, 15, 20.", "show": [{"text": "1 is 5 minutes"}, {"text": "2 is 10 minutes"}, {"text": "3 is 15 minutes"}]},
+      {"type": "show", "say": "The long hand tells the minutes. Each number on the clock is 5 more minutes: 5, 10, 15, 20. This long hand is on the 4, so it shows 20 minutes.", "show": {"model": {"kind": "clock", "hour": 9, "minute": 20}}},
       {
         "type": "number-line",
         "say": "Count by 5s all the way around the clock. Which minutes are missing?",
@@ -91,17 +91,19 @@
       },
       {
         "type": "choose",
-        "say": "The long hand points to 7. How many minutes after the hour is that?",
+        "say": "Look at the long hand. How many minutes after the hour is it?",
+        "look": {"model": {"kind": "clock", "hour": 2, "minute": 35}},
         "options": [{"numeral": 7}, {"numeral": 30}, {"numeral": 35}],
         "answer": 2,
         "hints": [
-          "Start at the 1 and count by 5s, touching each number until you reach the 7.",
+          "Start at the 1 and count by 5s, touching each number until you reach the long hand.",
           "At the 6 you have 30 minutes. Count one more 5. Where do you land?"
         ]
       },
       {
         "type": "choose",
-        "say": "The short hand is just past 4. The long hand points to 2. What time is it?",
+        "say": "What time does this clock show?",
+        "look": {"model": {"kind": "clock", "hour": 4, "minute": 10}},
         "options": [{"text": "4:10"}, {"text": "2:20"}, {"text": "4:02"}],
         "answer": 0,
         "hints": [
@@ -112,12 +114,13 @@
       },
       {
         "type": "choose",
-        "say": "The short hand is between 8 and 9. The long hand points to 9. What time is it?",
+        "say": "What time does this clock show?",
+        "look": {"model": {"kind": "clock", "hour": 8, "minute": 45}},
         "options": [{"text": "9:45"}, {"text": "8:45"}, {"text": "8:09"}],
         "answer": 1,
         "hints": [
-          "Has the short hand reached 9 yet? Which hour is it still?",
-          "Count by 5s from the 1 to the 9. How many minutes is that?"
+          "The short hand is between two numbers. Which one has it already passed?",
+          "Count by 5s from the 1 to the long hand. How many minutes is that?"
         ]
       },
       {
@@ -132,11 +135,12 @@
       },
       {
         "type": "choose",
-        "say": "The short hand is almost at 3. The long hand points to 11. What time is it?",
+        "say": "Look carefully at the short hand. What time is it?",
+        "look": {"model": {"kind": "clock", "hour": 2, "minute": 55}},
         "options": [{"text": "3:55"}, {"text": "2:55"}, {"text": "11:15"}],
         "answer": 1,
         "hints": [
-          "Almost at 3 means it has not got to 3 yet. Which hour is it still?",
+          "The short hand is almost at a number, but it has not got there yet. Which hour is it still?",
           "The long hand on 11 is one number before the top. Count by 5s to the 11. How many minutes?"
         ],
         "praise": "You read the hour carefully, even with the short hand so close to the next number."

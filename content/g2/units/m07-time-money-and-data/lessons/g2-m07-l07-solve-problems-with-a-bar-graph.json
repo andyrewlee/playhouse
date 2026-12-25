@@ -77,74 +77,67 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "A bar graph can answer questions. Put bars together to find how many in all. Line up the tops to compare.", "show": [{"text": "Put together: add the bars"}, {"text": "Compare: how many more?"}]},
+      {"type": "show", "say": "A bar graph can answer questions. Put bars together to find how many in all. Line up the tops to compare.", "show": {"model": {"kind": "graph", "as": "bar", "title": "Our Pets", "bars": [{"label": "cats", "value": 5}, {"label": "dogs", "value": 7}, {"label": "fish", "value": 2}]}}},
       {
-        "type": "equation",
-        "say": "The bar graph shows 7 children chose tag and 8 chose hide-and-seek. How many children chose tag or hide-and-seek?",
-        "a": 7,
-        "b": 8,
-        "op": "+",
-        "options": [1, 15, 16],
-        "answer": 15,
+        "type": "choose",
+        "say": "How many children chose tag or hide-and-seek?",
+        "look": {"model": {"kind": "graph", "as": "bar", "title": "Favorite Games", "bars": [{"label": "tag", "value": 7}, {"label": "hide-and-seek", "value": 8}, {"label": "jump rope", "value": 4}]}},
+        "options": [{"numeral": 1}, {"numeral": 15}, {"numeral": 16}],
+        "answer": 1,
         "hints": [
           "Both groups count, so put the two bars together. Add or subtract?",
           "Make a ten: 7 needs 3 from the 8. What is left of the 8?"
         ]
       },
       {
-        "type": "equation",
-        "say": "The soccer bar stops at 12 and the swimming bar stops at 5. How many more children chose soccer than swimming?",
-        "a": 12,
-        "b": 5,
-        "op": "-",
-        "options": [7, 8, 17],
-        "answer": 7,
+        "type": "choose",
+        "say": "How many more children chose soccer than swimming?",
+        "look": {"model": {"kind": "graph", "as": "bar", "title": "Favorite Sports", "bars": [{"label": "soccer", "value": 10}, {"label": "swimming", "value": 3}, {"label": "baseball", "value": 6}]}},
+        "options": [{"numeral": 6}, {"numeral": 7}, {"numeral": 13}],
+        "answer": 1,
         "hints": [
           "Line up the top of the swimming bar with the soccer bar. How much of the soccer bar sticks up above it?",
-          "Count up from 5 to 10, then from 10 to 12. Put the jumps together."
+          "Count up from 3 to 10. How many did you count?"
         ],
         "praise": "You found the difference between the bars. That's comparing."
       },
       {
-        "type": "equation",
-        "say": "16 children chose a fruit. The apple bar stops at 9. The only other bar is pears. How tall is the pear bar?",
-        "a": 9,
-        "b": 7,
-        "op": "+",
-        "unknown": "b",
-        "options": [6, 7, 25],
-        "answer": 7,
+        "type": "choose",
+        "say": "16 children chose apples or pears. The pear bar is missing. Where should it stop?",
+        "look": {"model": {"kind": "graph", "as": "bar", "title": "Favorite Fruit", "bars": [{"label": "apples", "value": 9}, {"label": "pears", "value": 0}]}},
+        "options": [{"numeral": 6}, {"numeral": 7}, {"numeral": 25}],
+        "answer": 1,
         "hints": [
-          "All the answers together make 16. The apple bar is one part. What goes with 9 to make 16?",
+          "All the answers together make 16. The apple bar is one part. What number does it show?",
           "Count up from 9 to 10, then from 10 to 16. Put the jumps together."
         ]
       },
       {
-        "type": "equation",
-        "say": "The weather graph shows 14 sunny days and 6 rainy days. How many fewer rainy days were there than sunny days?",
-        "a": 14,
-        "b": 6,
-        "op": "-",
-        "options": [8, 9, 20],
-        "answer": 8,
+        "type": "choose",
+        "say": "How many fewer rainy days were there than sunny days?",
+        "look": {"model": {"kind": "graph", "as": "bar", "title": "Weather This Month", "bars": [{"label": "sunny", "value": 10}, {"label": "cloudy", "value": 6}, {"label": "rainy", "value": 2}]}},
+        "options": [{"numeral": 9}, {"numeral": 12}, {"numeral": 8}],
+        "answer": 2,
         "hints": [
           "Fewer means compare. Which bar is shorter, and by how much?",
-          "Count up from 6 to 10, then from 10 to 14. Put the jumps together."
+          "Count up from 2 to 10. How many did you count?"
         ]
       },
       {
         "type": "choose",
-        "say": "A bar graph shows red 6, blue 9, green 4 and yellow 9. Which two colors have the same number?",
+        "say": "Which two colors have the same number?",
+        "look": {"model": {"kind": "graph", "as": "bar", "title": "Favorite Colors", "bars": [{"label": "blue", "value": 9}, {"label": "red", "value": 6}, {"label": "green", "value": 4}, {"label": "yellow", "value": 9}]}},
         "options": [{"text": "blue and yellow"}, {"text": "red and green"}, {"text": "red and yellow"}],
         "answer": 0,
         "hints": [
           "Bars with the same number stop at the same height.",
-          "Find the number that comes up twice in the list."
+          "Slide your finger straight across from the top of each bar. Which two tops line up?"
         ]
       },
       {
         "type": "choose",
-        "say": "A bar graph shows cats 5, dogs 8 and fish 3. Which question has the answer 3?",
+        "say": "Which question about this graph has the answer 3?",
+        "look": {"model": {"kind": "graph", "as": "bar", "title": "Pets on Our Street", "bars": [{"label": "cats", "value": 5}, {"label": "dogs", "value": 8}, {"label": "fish", "value": 3}]}},
         "options": [{"text": "How many cats and fish together?"}, {"text": "How many more dogs than cats?"}, {"text": "How many pets in all?"}],
         "answer": 1,
         "hints": [
@@ -154,7 +147,8 @@
       },
       {
         "type": "choose",
-        "say": "A bar graph shows apples 6, pears 4, plums 3 and peaches 7. How many pieces of fruit in all?",
+        "say": "How many pieces of fruit are there in all?",
+        "look": {"model": {"kind": "graph", "as": "bar", "title": "Fruit in the Bowl", "bars": [{"label": "apples", "value": 6}, {"label": "pears", "value": 4}, {"label": "plums", "value": 3}, {"label": "peaches", "value": 7}]}},
         "options": [{"numeral": 19}, {"numeral": 21}, {"numeral": 20}],
         "answer": 2,
         "hints": [

@@ -107,7 +107,8 @@
       },
       {
         "type": "choose",
-        "say": "A line plot of leaf lengths has 1 X above 2 centimeters, 4 X's above 3 centimeters and 2 X's above 4 centimeters. How many leaves were measured?",
+        "say": "This line plot shows leaf lengths in centimeters. How many leaves were measured?",
+        "look": {"model": {"kind": "number-line", "from": 1, "to": 5, "point": 3, "xs": [0, 1, 4, 2, 0]}},
         "options": [{"numeral": 6}, {"numeral": 7}, {"numeral": 9}],
         "answer": 1,
         "hints": [
@@ -117,7 +118,8 @@
       },
       {
         "type": "choose",
-        "say": "A line plot of leaf lengths has 1 X above 2 centimeters, 4 X's above 3 centimeters and 2 X's above 4 centimeters. What length were the most leaves?",
+        "say": "Look at the leaf line plot again. What length were the most leaves?",
+        "look": {"model": {"kind": "number-line", "from": 1, "to": 5, "point": 3, "xs": [0, 1, 4, 2, 0]}},
         "options": [{"text": "3 centimeters"}, {"text": "2 centimeters"}, {"text": "4 centimeters"}],
         "answer": 0,
         "hints": [
@@ -126,22 +128,20 @@
         ]
       },
       {
-        "type": "equation",
-        "say": "On a line plot of shoe lengths, the longest shoe is 11 inches and the shortest shoe is 6 inches. How many inches longer is the longest shoe?",
-        "a": 11,
-        "b": 6,
-        "op": "-",
-        "options": [5, 6, 17],
-        "answer": 5,
+        "type": "choose",
+        "say": "This line plot shows shoe lengths in inches. How many inches longer is the longest shoe than the shortest shoe?",
+        "look": {"model": {"kind": "number-line", "from": 5, "to": 12, "point": 6, "xs": [0, 1, 0, 2, 3, 1, 1, 0]}},
+        "options": [{"numeral": 6}, {"numeral": 17}, {"numeral": 5}],
+        "answer": 2,
         "hints": [
-          "How much longer means compare the two lengths. Do you add or subtract?",
+          "Find the first X and the last X on the line. What length is each shoe?",
           "Count up on the line from 6 to 11. How many jumps?"
         ]
       },
       {
         "type": "choose",
-        "say": "Four people measured the same table: 30, 31, 30 and 30 inches. Where do the X's go?",
-        "options": [{"text": "1 above 30 and 3 above 31"}, {"text": "4 above 30"}, {"text": "3 above 30 and 1 above 31"}],
+        "say": "Four people measured the same table: 30, 31, 30 and 30 inches. Which line plot shows that?",
+        "options": [{"model": {"kind": "number-line", "from": 29, "to": 32, "point": 30, "xs": [0, 1, 3, 0]}}, {"model": {"kind": "number-line", "from": 29, "to": 32, "point": 30, "xs": [0, 4, 0, 0]}}, {"model": {"kind": "number-line", "from": 29, "to": 32, "point": 30, "xs": [0, 3, 1, 0]}}],
         "answer": 2,
         "hints": [
           "Each measurement gets one X. How many times does 30 come up in the list?",

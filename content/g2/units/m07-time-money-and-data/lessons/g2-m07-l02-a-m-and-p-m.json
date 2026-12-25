@@ -93,7 +93,8 @@
       },
       {
         "type": "choose",
-        "say": "Mia wakes up. The short hand is just past 6 and the long hand points to 2. What time does Mia wake up?",
+        "say": "The clock shows when Mia wakes up. What time is it?",
+        "look": {"model": {"kind": "clock", "hour": 6, "minute": 10}},
         "options": [{"text": "6:10 p.m."}, {"text": "2:30 a.m."}, {"text": "6:10 a.m."}],
         "answer": 2,
         "hints": [
@@ -103,7 +104,8 @@
       },
       {
         "type": "choose",
-        "say": "Sam eats lunch at noon, then plays outside. Now the clock says 1:45. How do you write the time?",
+        "say": "Sam eats lunch at noon, then plays outside. The clock shows the time now. How do you write it?",
+        "look": {"model": {"kind": "clock", "hour": 1, "minute": 45}},
         "options": [{"text": "1:45 a.m."}, {"text": "1:45 p.m."}],
         "answer": 1,
         "hints": [
@@ -123,11 +125,11 @@
       },
       {
         "type": "choose",
-        "say": "A clock with hands shows 3:35. Where are the hands?",
+        "say": "Which clock shows 3:35?",
         "options": [
-          {"text": "Long hand on 7, short hand past halfway from 3 to 4"},
-          {"text": "Long hand on 3, short hand on 7"},
-          {"text": "Long hand on 7, short hand right on 4"}
+          {"model": {"kind": "clock", "hour": 3, "minute": 35}},
+          {"model": {"kind": "clock", "hour": 7, "minute": 15}},
+          {"model": {"kind": "clock", "hour": 4, "minute": 35}}
         ],
         "answer": 0,
         "hints": [

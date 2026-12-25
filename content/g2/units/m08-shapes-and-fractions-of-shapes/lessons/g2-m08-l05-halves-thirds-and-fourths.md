@@ -84,7 +84,7 @@ Your child works the printed page and can fold paper circles and rectangles for 
 
 **Answer key:** 1. A half. 2. A fourth (or a quarter). 3. 3 strips of the same width, one colored. 4. 3. 5. 4. 6. 4 equal shares with 3 colored. 7. A third. 8. No, the shares are not equal. 9. 3 fourths. 10. Yara has more, a fourth more, because a half is the same as 2 fourths.
 
-The app game asks about halves, thirds and fourths in words. Keep the folded paper shapes on the table so your child can show each share before tapping.
+The app game asks about halves, thirds and fourths, some in pictures and some in words. Keep the folded paper shapes on the table so your child can show each share before tapping.
 
 ## If your child needs more support
 

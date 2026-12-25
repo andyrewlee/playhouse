@@ -86,7 +86,7 @@ Your child works the printed page and can build any problem with real coins firs
 
 **Answer key:** 1. 40¢. 2. 30¢. 3. 28¢. 4. 27¢. 5. 75¢. 6. 50¢. 7. 1 quarter, 1 dime, 1 nickel and 1 penny (4 coins). 8. They have the same, 50¢ each. 9. 84¢. 10. Any two, such as 2 quarters and 1 dime, or 6 dimes.
 
-The app's coin screens name the coins in words, so have your child set out the same real coins, biggest first, and say the count out loud before tapping.
+Some of the app's coin screens draw the coins and some name them in words. Either way, have your child set out the same real coins, the ones worth most first, and say the count out loud before tapping.
 
 ## If your child needs more support
 

@@ -107,7 +107,8 @@
       },
       {
         "type": "choose",
-        "say": "That rectangle of 6 squares is split into thirds. What could the thirds be?",
+        "say": "Split this rectangle into thirds. What could the thirds be?",
+        "look": {"model": {"kind": "array", "rows": 2, "columns": 3}},
         "options": [{"text": "3 shares of 2 squares each"}, {"text": "2 shares of 3 squares each"}, {"text": "3 shares of 1, 2 and 3 squares"}],
         "answer": 0,
         "hints": [
@@ -117,7 +118,8 @@
       },
       {
         "type": "choose",
-        "say": "A rectangle is made of 8 same-size squares. It is split into 4 equal shares. What is the number of squares in each share?",
+        "say": "Split this rectangle into 4 equal shares. How many squares are in each share?",
+        "look": {"model": {"kind": "array", "rows": 2, "columns": 4}},
         "options": [{"numeral": 4}, {"numeral": 8}, {"numeral": 2}],
         "answer": 2,
         "hints": [

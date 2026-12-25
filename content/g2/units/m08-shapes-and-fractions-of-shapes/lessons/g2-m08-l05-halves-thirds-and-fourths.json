@@ -76,22 +76,25 @@
     "screens": [
       {
         "type": "show",
-        "say": "2 equal shares are halves. 3 equal shares are thirds. 4 equal shares are fourths.",
+        "say": "2 equal shares are halves. 3 equal shares are thirds. 4 equal shares are fourths. This circle is cut into thirds, and one third is colored.",
+        "look": {"model": {"kind": "fraction", "parts": 3, "shaded": 1, "as": "circle"}},
         "show": {"text": "halves: 2, thirds: 3, fourths: 4"}
       },
       {
         "type": "choose",
-        "say": "A pizza is cut into 3 equal shares. What is each share called?",
+        "say": "This pizza is cut into equal shares. What is each share called?",
+        "look": {"model": {"kind": "fraction", "parts": 3, "shaded": 0, "as": "circle"}},
         "options": [{"text": "a half"}, {"text": "a third"}, {"text": "a fourth"}],
         "answer": 1,
         "hints": [
-          "Count the shares: 3. Which word goes with 3 equal shares?",
+          "Count the shares. Which word goes with that many equal shares?",
           "A half goes with 2 and a fourth goes with 4. Which name is left?"
         ]
       },
       {
         "type": "choose",
-        "say": "A sandwich is cut into 4 equal shares. What is each share called?",
+        "say": "This long sandwich is cut into equal shares. What is each share called?",
+        "look": {"model": {"kind": "fraction", "parts": 4, "shaded": 0, "as": "bar"}},
         "options": [{"text": "a third"}, {"text": "a half"}, {"text": "a fourth"}],
         "answer": 2,
         "hints": [
@@ -124,13 +127,13 @@
         "say": "Is the shape split into equal shares or not?",
         "bins": [{"text": "Equal shares"}, {"text": "Not equal shares"}],
         "items": [
-          {"text": "a circle cut into 4 same-size shares", "bin": 0},
-          {"text": "a rectangle cut into 3 shares, one big and two small", "bin": 1},
-          {"text": "a rectangle cut into 3 same-size strips", "bin": 0},
-          {"text": "a circle cut into 2 shares, one big and one small", "bin": 1}
+          {"model": {"kind": "fraction", "parts": 4, "shaded": 0, "as": "circle"}, "bin": 0},
+          {"model": {"kind": "fraction", "parts": 3, "shaded": 0, "as": "bar", "uneven": true}, "bin": 1},
+          {"model": {"kind": "fraction", "parts": 3, "shaded": 0, "as": "bar"}, "bin": 0},
+          {"model": {"kind": "fraction", "parts": 2, "shaded": 0, "as": "circle", "uneven": true}, "bin": 1}
         ],
         "hints": [
-          "Equal shares are all the same size. Read each one and check.",
+          "Equal shares are all the same size. Look at the shares in each shape. Do they match?",
           "If any share is bigger or smaller than another, the shares are not equal."
         ]
       },
