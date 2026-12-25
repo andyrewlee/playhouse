@@ -12,7 +12,7 @@ Counting back by ones is slow, and children often count the starting number and 
 
 About 5 minutes.
 
-- Write 0 to 20 on 21 sticky notes or squares of paper, one number each. Stick them in a line on the floor, a small step apart, with 10 in a different color or circled.
+- Write 0 to 20 on 21 sticky notes or squares of paper, one number each. Stick them in a line on the floor, a small step apart, with 10 in a different color or circled. The line can turn a corner.
 - Write 13 - 9 large on a sheet of paper and keep it face down.
 - Have 20 dried beans, a cup, paper and a pencil ready.
 - Make number cards 1 to 9 on index cards for the game.
@@ -51,7 +51,7 @@ About 5 minutes.
 
 **Say:** "9 and 16 are close. Hop up from 9 to 16 and count your hops. How many to 10? How many from 10 to 16?"
 
-**Your child:** "1 to get to 10, then 6 more. 7 hops." Watch for "16!", the number they landed on. Ask "Is the answer where you stand, or how many hops you took?"
+**Your child:** "1 to get to 10, then 6 more. 7 hops." Watch for "16!", the number they landed on. Ask "Is the answer where you stand, or how many hops you took?" If they say "But hopping up is adding!", cover 1 to 9: "Those 9 are taken away. What's left?" It's the 7 numbers from 10 to 16.
 
 **Say:** "You just asked, 9 plus what makes 16? If you already know 9 + 7 = 16, you don't even need to hop. That's thinking addition."
 

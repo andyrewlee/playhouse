@@ -66,7 +66,7 @@ About 10 minutes.
 
 **Say:** "Tell me a story about something real that this fits. Then draw it."
 
-**Your child:** "There are 2 rows of 3 cupcakes on a plate. 6 cupcakes." If the story is "3 dogs and 3 cats", that's adding, but not rows. Ask "Can you put them in rows that are the same?"
+**Your child:** "There are 2 rows of 3 cupcakes on a plate. 6 cupcakes." If the story is "3 dogs and 3 cats", that's adding, but not rows. Ask "Can you put them in rows that are the same?" If no story comes, don't wait for one. Point to something real in rows, such as an egg carton or a window: "What could sit in these rows?"
 
 ## Day 2: Practice
 

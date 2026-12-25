@@ -49,7 +49,7 @@ About 10 minutes, once.
 
 **Say:** "Know it means no fingers and no counting, just the answer. Learning is fine. That's what the box is for."
 
-**Your child:** "9 + 9 is 18, Know it. 7 + 4... 11. Learning." Some children guess fast to fill Know it. If a quick answer is wrong, say "Good speed. That one goes in Learning so we can make it right and fast."
+**Your child:** "9 + 9 is 18, Know it. 7 + 4... 11. Learning." Some children guess fast to fill Know it. If a quick answer is wrong, say "Good speed. That one goes in Learning so we can make it right and fast." The 3 seconds are for thinking: if your child knows it but is slow to get words out, let them point or write. If the first ten nearly all go in Learning, stop there and sort the rest tomorrow.
 
 ### Step 4. Helper: say the trick, then just the fact (4 min)
 

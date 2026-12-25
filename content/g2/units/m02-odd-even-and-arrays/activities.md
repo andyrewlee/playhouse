@@ -42,7 +42,7 @@ One player secretly counts out between 2 and 20 buttons and hides them under a b
 
 On your turn, roll three dice and re-roll any 6. Choose two of the three numbers: one for the rows and one for how many in each row. Build the array, write the sum of the rows as equal addends (3 rows of 5 is 5 + 5 + 5) and say the total. Then tell a quick story that fits: "3 rows of 5 cookies on a tray." If the sum and the story are right, your total is your score for the round. The bigger total wins the round; first to win 4 rounds wins the game. Picking the best two dice is quick for some rolls and tricky for others (is 4 and 4 better than 5 and 3?).
 
-**Make it easier:** Roll two dice only, and always put 2 in each row.
+**Make it easier:** Roll two dice, choose one for the number of rows, and always put 2 in each row.
 
 **Make it harder:** Say the total before building, then build to check. A wrong guess scores only half, rounded down.
 

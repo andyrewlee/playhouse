@@ -72,7 +72,7 @@ About 7 minutes.
 
 ## Day 2: Practice
 
-Read each story aloud. Your child draws a bar in the work space, writes an equation with a ? for the unknown, then writes the answer in the box.
+Read each story aloud. Your child draws a bar in the work space, writes an equation with a ? for the unknown, then writes the answer in the box. If they see an easy one in their head, the equation is enough. Numbers 5, 6 and 7 always get a bar.
 
 1. 26 people are in line for the water slide. 3 more join the line. How many people are in line now?
 2. 48 kids are at a birthday party. 8 kids go home early. How many kids are still at the party?

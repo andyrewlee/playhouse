@@ -33,7 +33,7 @@ About 5 minutes.
 
 **Say:** "One of these doesn't belong. Which one, and why?"
 
-**Your child:** Any reason works. "10 + 6, it's easy, just 16." "8 + 8, the numbers match." "7 + 8, the numbers are next-door neighbors." Point at another corner: "What could make this one the odd one out?"
+**Your child:** Any reason works. "10 + 6, it's easy, just 16." "8 + 8, the numbers match." "7 + 8, the numbers are next-door neighbors." Point at another corner: "What could make this one the odd one out?" If they say "none of them" or want to know which is right, say "Every one of them can be right, if you have a reason. I'll go first."
 
 **Say:** "You found a double, a 10, and numbers next to each other. Those are today's tricks."
 

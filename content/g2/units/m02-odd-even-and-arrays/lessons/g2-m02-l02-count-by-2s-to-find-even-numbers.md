@@ -131,11 +131,11 @@ Your child writes the loop on the card: "Repeat: take 2 buttons, say the next nu
 
 ## Hands-on activities
 
-### Even Bet (10 min)
+### How Sure Are You? (10 min)
 
 **You need:** the colored number path, the number cards 1 to 20 shuffled face down, the bowl of buttons
 
-Each player starts with 5 buttons; the rest of the bowl is the bank. On your turn, flip a card and call "even" or "odd". Then choose your bet: 1 button if you're not sure, 2 if you are. Check together by counting by 2s on the path from 0. A right call wins your bet from the bank, and a wrong call pays it to the bank. If you run out, borrow 1 button from the bank and play on. The first player to 12 buttons wins. Your child will soon notice that the sure bets come from counting by 2s in their head before calling.
+Each player starts with 5 buttons; the rest of the bowl is the bank. On your turn, flip a card and call "even" or "odd". Then say how sure you are: "not sure" plays for 1 button, "sure" plays for 2. Check together by counting by 2s on the path from 0. A right call takes that many from the bank, and a wrong call gives that many back. If you run out, borrow 1 button from the bank and play on. The first player to 12 buttons wins. Your child will soon notice that you can be sure every time if you count by 2s in your head before calling.
 
 ### Doorstep Detective (10 min, on a walk)
 
