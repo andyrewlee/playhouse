@@ -268,15 +268,6 @@
       ]
     },
     {
-      "id": "g5-ready-60",
-      "prompt": "'Compare Jun and Rosa. How are they alike, and how are they different? Use details about what they do and how they treat each other.' Then: 'Compare how Jun sees Mr. Pell in chapter 1 and in chapter 2.'",
-      "lookFor": "Both care about the logbook and the museum, and both act without asking first (Jun spies and accuses; Rosa borrows the logbook). Jun is quick to blame and even crosses Rosa off the list because they are friends; Rosa is careful with the pages (cotton gloves), keeps a secret, then is embarrassed and says sorry. In chapter 1 Jun sees Mr. Pell as a grumpy suspect (stomped, scowling, glared); in chapter 2 Mr. Pell hands over the torn corner, almost smiles and shows he loves that page, so Jun feels foolish.",
-      "ifNotYet": "Go back to unit R01, lesson 2 (Comparing characters, settings and events). Make a chart for two characters with rows for what they do, say and want, and circle what matches.",
-      "standards": [
-        "RL.5.3"
-      ]
-    },
-    {
       "id": "g5-ready-61",
       "prompt": "'What does Her voice was a foghorn mean? What does My heart sank like an anchor tell you about Jun? Which is a metaphor and which is a simile?' Then: 'In chapter 2, what does Jun mean by feeling as foolish as a seagull chasing its own shadow?'",
       "lookFor": "Aunt Bea's voice is very loud and booming (a metaphor: it says her voice is a foghorn). Jun suddenly felt worried and let down, a heavy, sinking feeling (a simile, with like). Jun feels silly for chasing the wrong person, the way a gull chasing its shadow can never catch anything real (a simile, with as).",
@@ -340,39 +331,12 @@
       ]
     },
     {
-      "id": "g5-ready-68",
-      "prompt": "Give your child How a Lighthouse Shines. 'Read it on your own. Use the headings, the diagram and the glossary.' Help with at most two words. Then: 'Tell me three things you learned.'",
-      "lookFor": "Reads it alone with little help and names three accurate facts, such as: lighthouses are tall because the Earth curves; the lens bends light into one strong beam; each light has its own pattern so sailors can tell them apart; fog signals help when fog hides the light; most lighthouses run by themselves now.",
-      "ifNotYet": "Go back to unit R02, lessons 1 and 3 (Quoting a science text to explain and infer; Science words and academic words). Read a short science article together section by section, and say the main point of each section before going on.",
-      "standards": [
-        "RI.5.10"
-      ]
-    },
-    {
-      "id": "g5-ready-69",
-      "prompt": "'Quote the sentence that tells you why lighthouses are built tall.' Then: 'The article doesn't say that keepers got little sleep. What can you infer about a keeper's nights? Quote the words that help.'",
-      "lookFor": "'The higher a light is, the farther away it can be seen.' (or the sentence about the Earth's curve, or 'That is why lighthouses are built as tall towers or on top of cliffs.'). Keepers had to wake through the night, because 'the keeper had to wind it by hand every few hours'; the fog signal also had to be started when fog came in, which sensors do today.",
-      "ifNotYet": "Go back to unit R02, lesson 1 (Quoting a science text to explain and infer). Ask 'How do you know?' after each answer, and have your child find and read the exact words.",
-      "standards": [
-        "RI.5.1"
-      ]
-    },
-    {
       "id": "g5-ready-70",
-      "prompt": "'What are two main ideas of How a Lighthouse Shines? Which details support each one?' Then: 'Summarize the article in 3 or 4 sentences.'",
+      "prompt": "Give your child How a Lighthouse Shines to read alone, with its headings, diagram and glossary. 'What are two main ideas of How a Lighthouse Shines? Which details support each one?' Then: 'Summarize the article in 3 or 4 sentences.'",
       "lookFor": "For example: a lighthouse is built to be seen and recognized from far away (it is tall, its lens makes one strong beam, it has its own pattern and a fog signal); and lighthouses have changed from keepers to machines (clockwork wound by hand then, electric lamps and sensors now). A short summary in their own words that covers both main ideas without small details.",
       "ifNotYet": "Go back to unit R02, lesson 2 (Two main ideas and a summary). Give each section a one-line title of your own, then group the titles that go together into main ideas.",
       "standards": [
         "RI.5.2"
-      ]
-    },
-    {
-      "id": "g5-ready-71",
-      "prompt": "'Use the article to tell me what these words mean: refract, characteristic, automated. Which one is explained right in the sentence?' Then: 'In the sentence a large lens gathers that light, what does gathers mean?'",
-      "lookFor": "Refract: to bend light. Characteristic: a lighthouse's own pattern of light, which sailors use to tell it from the others. Automated: run by machines, with no person needed. Refract is explained right in the sentence ('bends, or refracts'), and so is characteristic ('its own pattern of light, called its characteristic'). Either one counts, and all three are in the glossary. Gathers means collects light that would go off in many directions.",
-      "ifNotYet": "Go back to unit R02, lesson 3 (Science words and academic words). Before reading, find the bold words, guess each meaning from its sentence, then check the glossary.",
-      "standards": [
-        "RI.5.4"
       ]
     },
     {
@@ -394,17 +358,8 @@
       ]
     },
     {
-      "id": "g5-ready-74",
-      "prompt": "Give your child Light the Lamp Again. 'What do the writers want the town council to do? What reasons do they give, and which evidence supports each reason? Which reason has no evidence?'",
-      "lookFor": "Make Heron Rock Light a working lighthouse again. Safety: the buoy can be seen only about 3 miles away and the old light 14 miles, and two boats ran aground near the rocks last year. Visitors: the number grew from 1,200 to 2,800 to 4,500 in three summers, and visitors spend money in town. Cost: a new lamp would cost about $8,500 and use less electricity than a hair dryer. The last reason, that the lighthouse is the heart of the island and everyone loves it, has no evidence.",
-      "ifNotYet": "Go back to unit R02, lesson 7 (Reasons, evidence and several sources). In a short opinion piece or an ad, underline reasons in one color and evidence in another, and draw an arrow from each piece of evidence to the reason it supports.",
-      "standards": [
-        "RI.5.8"
-      ]
-    },
-    {
       "id": "g5-ready-75",
-      "prompt": "'Compare how How a Lighthouse Shines, The Keepers of Heron Rock and Light the Lamp Again are built. What structure does each one use, and how can you tell?'",
+      "prompt": "Give your child Light the Lamp Again. 'Compare how How a Lighthouse Shines, The Keepers of Heron Rock and Light the Lamp Again are built. What structure does each one use, and how can you tell?'",
       "lookFor": "How a Lighthouse Shines explains and describes, with cause and effect, in sections with headings (because the Earth curves, lights are built tall). The Keepers of Heron Rock is in time order (in 1851, in 1857, then, in 1968) with a timeline. Light the Lamp Again is problem and solution (the rocks are dangerous and the light is dark, so relight it) with reasons in order (our first reason, our second reason, finally).",
       "ifNotYet": "Go back to unit R02, lesson 4 (Comparing how texts are built). Hunt for signal words: first, then and dates for time order; because and so for cause and effect; the problem is and one solution for problem and solution.",
       "standards": [
@@ -412,130 +367,13 @@
       ]
     },
     {
-      "id": "g5-ready-76",
-      "prompt": "'Use the table Lights of Tamsen Island, and the other texts if you need them, to answer as fast as you can. A sailor sees two white flashes every 15 seconds: which lighthouse is that? Which working lighthouse is the oldest? Why doesn't Heron Rock shine today?' Watch how your child finds each answer.",
-      "lookFor": "Gannet Point Light. South Harbor Light (1871). Its light was switched off in 1979, when a lighted buoy took over (from the table or the history text). Goes straight to the right column or text instead of rereading everything.",
-      "ifNotYet": "Go back to unit R02, lesson 7 (Reasons, evidence and several sources). Play a fast-facts game with a bus timetable, a weather chart or a sports table: ask a question and see how quickly your child finds the answer.",
-      "standards": [
-        "RI.5.7"
-      ]
-    },
-    {
-      "id": "g5-ready-77",
-      "prompt": "'Use How a Lighthouse Shines, The Keepers of Heron Rock and the two accounts of the great fog together. Explain to me, like an expert, how the Northern Star got past Heron Rock that night.'",
-      "lookFor": "Combines facts from several texts: fog can hide even the brightest light, so lighthouses have fog signals (science article); the bell's machine was broken, so Keeper Elias Marsh rang it by hand, two strokes a minute, for 9 hours (logbook, history text); the captain heard the bell, knew the ship was near the rocks and turned east (newspaper); fishermen rowed out with lanterns and led the ship into the harbor (newspaper, logbook). Can say which text each fact came from.",
-      "ifNotYet": "Go back to unit R02, lesson 6 (Several accounts, several points of view). Read two short texts on one topic and fill in a chart: what text 1 says, what text 2 says, what we know from both.",
-      "standards": [
-        "RI.5.9"
-      ]
-    },
-    {
-      "id": "g5-ready-78",
-      "prompt": "'In chapter 2, Jun reads the words on the torn corner. Quote them. Now find the line they came from in the keeper's logbook entry and quote the whole line. Why do you think that page was the museum's most famous?'",
-      "lookFor": "'Fog thick as wool.' The logbook line is 'Fog thick as wool by 6 o'clock in the evening.' It is from the night of the great fog in 1902, when the keeper's bell saved the Northern Star, which Mr. Pell calls 'the best thing in the whole museum.'",
-      "ifNotYet": "Go back to unit R01, lesson 1 (Quoting to explain and infer) and unit R02, lesson 1 (Quoting a science text to explain and infer). Practice copying a quotation exactly, with quotation marks, and then saying what it shows.",
-      "standards": [
-        "RL.5.1",
-        "RI.5.1"
-      ]
-    },
-    {
-      "id": "g5-ready-79",
-      "prompt": "'Jun's point of view shaped how Mr. Pell was described. How did the newspaper writer's point of view shape how Keeper Marsh was described? Compare the two.'",
-      "lookFor": "Jun suspected Mr. Pell, so Jun chose words that made him sound guilty (stomped, scowling, glared). The newspaper writer admired the keeper and wanted to tell a rescue story, so the article chose words and quotations that make him a hero ('That keeper is a hero', 'without rest'), while his own logbook just says 'Arms very sore' and 'All well.'",
-      "ifNotYet": "Go back to unit R01, lesson 6 (Point of view in words and pictures) and unit R02, lesson 6 (Several accounts, several points of view). Retell one event as a fan and as a critic, and list which words change.",
-      "standards": [
-        "RL.5.6",
-        "RI.5.6"
-      ]
-    },
-    {
-      "id": "g5-ready-80",
-      "prompt": "Give your child the poem The Old Keeper. 'Read it aloud twice. The second time, let your voice show how each stanza is different.' Then: 'How do the three stanzas fit together?'",
-      "lookFor": "Reads accurately and smoothly, with a calm, steady voice in stanza 1, a busier, harder-working feel in stanza 2 and a quieter, thoughtful voice in stanza 3. Stanza 1 describes the lighthouse at night, stanza 2 the keeper's work in fog long ago, and stanza 3 the keeper today, old and looking back, so the poem moves from the light, to the past, to now.",
-      "ifNotYet": "Go back to unit F01, lesson 6 (Reading aloud: prose and poetry) and unit R01, lesson 5 (How scenes and stanzas fit together). Read a poem aloud stanza by stanza, and give each stanza a one-word title before reading it again.",
-      "standards": [
-        "RF.5.4.b",
-        "RL.5.5"
-      ]
-    },
-    {
       "id": "g5-ready-81",
-      "prompt": "'The poem calls the lighthouse a patient giant with one bright, open eye. What is being compared? What does the speaker mean by like a clock I wake at twelve? What is the poem's theme, and how does the speaker's looking back show it?'",
+      "prompt": "Give your child the poem The Old Keeper. 'The poem calls the lighthouse a patient giant with one bright, open eye. What is being compared? What does the speaker mean by like a clock I wake at twelve? What is the poem's theme, and how does the speaker's looking back show it?'",
       "lookFor": "The tall tower is compared to a giant and its lamp to an eye: it stands and watches all night without complaining (a metaphor). The speaker still wakes at midnight out of habit, as regularly as a clock (a simile), even though a switch does the work now. A theme such as 'Caring for others can become part of who you are' or 'Quiet, steady work that keeps others safe matters', shown by the old keeper still checking the light years later.",
       "ifNotYet": "Go back to unit R01, lessons 3 and 4 (Theme from challenges and reflections; Metaphors, similes and words in context). After reading a poem, ask 'What is the speaker thinking about? What do they care about?'",
       "standards": [
         "RL.5.4",
         "RL.5.2"
-      ]
-    },
-    {
-      "id": "g5-ready-82",
-      "prompt": "'Compare Jun and Dev as detectives. Use specific details from both stories.'",
-      "lookFor": "Both notice clues (Jun: the sand, the peppermint, the key; Dev: the licked tins, the muddy prints, the crumbs, the purple fingers). Jun picks a suspect because of Mr. Pell's scowl and goes to spy on him; Dev says nothing at first, crouches to look closely, asks the twins a question and tests the idea with an apple core. Jun learns to look at all the evidence by the end; Dev already does.",
-      "ifNotYet": "Go back to unit R01, lessons 2 and 7 (Comparing characters, settings and events; Comparing two mysteries). Make a two-column chart of what each character does, then circle the differences that matter most.",
-      "standards": [
-        "RL.5.3",
-        "RL.5.9"
-      ]
-    },
-    {
-      "id": "g5-ready-83",
-      "prompt": "Write: illuminate, automatic, telescope. 'Read these. Which word part in each one gives a clue to its meaning?' Then: 'How does that help you with automated in How a Lighthouse Shines?'",
-      "lookFor": "Reads il-lu-mi-nate, au-to-mat-ic, tel-e-scope. lumin means light (illuminate: to light up), auto means self (automatic: works by itself), tele means far and scope means look (telescope: a tool to see far). Automated means made to work by itself, with no keeper.",
-      "ifNotYet": "Go back to unit F01, lesson 2 (Greek and Latin roots in science and history words) and unit R02, lesson 3 (Science words and academic words). Keep a root wall: write each new root with two words it builds.",
-      "standards": [
-        "RF.5.3.a",
-        "RI.5.4"
-      ]
-    },
-    {
-      "id": "g5-ready-84",
-      "prompt": "'Use the table. How much farther away can the Gannet Point light be seen than the South Harbor light? Put the four distances in order from greatest to least.'",
-      "lookFor": "17.75 − 9.5 = 8.25 miles farther. 17.75 (Gannet Point), 14 (Heron Rock, when it was lit), 9.5 (South Harbor), 8.75 (Cove Ledge).",
-      "ifNotYet": "Go back to unit R02, lesson 7 (Reasons, evidence and several sources) and Grade 5 math unit M04, lesson 2 (Subtract decimals to hundredths) and unit M02, lesson 5 (Comparing decimals to thousandths). Read numbers from real tables, such as a cereal box's nutrition label, and compare them.",
-      "standards": [
-        "RI.5.7",
-        "5.NBT.B.7",
-        "5.NBT.A.3.b"
-      ]
-    },
-    {
-      "id": "g5-ready-85",
-      "prompt": "'The letter says the old light could be seen 14 miles away. Which other text lets you check that? Does it agree?' Then: 'Using everything you read, which reason in the letter is strongest? Why?'",
-      "lookFor": "The table Lights of Tamsen Island gives 14 miles for Heron Rock when it was lit, so it agrees (and the science article explains that a light high up can be seen far). Picks a reason and backs it with evidence from more than one text, such as safety, because the rocks that wrecked ships in the history text are still there, the buoy is seen only 3 miles away, and the great fog shows what a light and signal can do.",
-      "ifNotYet": "Go back to unit R02, lessons 6 and 7 (Several accounts, several points of view; Reasons, evidence and several sources). When a text gives a number, ask 'Where else could we check that?' and look it up together.",
-      "standards": [
-        "RI.5.8",
-        "RI.5.9"
-      ]
-    },
-    {
-      "id": "g5-ready-86",
-      "prompt": "'Should Tamsen Island make Heron Rock Light a working lighthouse again, or keep it dark as a museum? Or choose your own question, such as Should every town take care of its old buildings? Write an opinion piece. Introduce the topic, state your opinion, and plan how you will organize your reasons.' Your child plans and writes on their own.",
-      "lookFor": "An opening that introduces the topic clearly and states an opinion, and a plan (a list or an organizer) that puts the reasons in a logical order, such as strongest reason last, with each reason in its own paragraph.",
-      "ifNotYet": "Go back to Grade 5 unit W01, lesson 1 (Introducing an opinion and choosing a structure). Plan with a row of boxes (opening and opinion, reason 1, reason 2, reason 3, ending) and talk about which order would convince a reader most.",
-      "standards": [
-        "W.5.1.a"
-      ]
-    },
-    {
-      "id": "g5-ready-87",
-      "prompt": "Read the opinion piece together. 'Read me each reason. Why did you put them in this order? What fact or detail supports each one, and where did it come from?'",
-      "lookFor": "At least two reasons (three is strong), in an order your child can explain, each supported by a fact or detail, such as the buoy being seen only 3 miles away or the visitor numbers, with the source named.",
-      "ifNotYet": "Go back to unit W01, lesson 2 (Logically ordered reasons with facts and details). For each reason ask 'How do you know?' and write the proof right after it.",
-      "standards": [
-        "W.5.1.b"
-      ]
-    },
-    {
-      "id": "g5-ready-88",
-      "prompt": "'Point to the words, phrases and clauses that link your reasons to your opinion. Read me your ending.'",
-      "lookFor": "Linking words, phrases and clauses such as consequently, specifically, for instance, in addition and which shows that. A concluding statement or section that goes back to the opinion.",
-      "ifNotYet": "Go back to unit W01, lesson 3 (Linking clauses and concluding an opinion piece). Keep a list of linking words where your child writes, and practice ending a piece with the opinion in new words plus one last thought.",
-      "standards": [
-        "W.5.1.c",
-        "W.5.1.d"
       ]
     },
     {
@@ -605,24 +443,6 @@
       ]
     },
     {
-      "id": "g5-ready-96",
-      "prompt": "'Write a sign of 60 to 80 words for the museum, to stand next to the logbook case. It should tell visitors of all ages what the logbook is and why it matters.'",
-      "lookFor": "Clear and organized for the task and the readers: a title, plain sentences a young visitor could read, the main facts (whose logbook it is, the great fog of 1902, why it is special) with no extra details or opinions that don't help, and close to the right length.",
-      "ifNotYet": "Go back to unit W02, lesson 5 (Revising for your reader and trying a new approach). Before writing, ask three questions out loud: What is it for? Who will read it? What do they need to know?",
-      "standards": [
-        "W.5.4"
-      ]
-    },
-    {
-      "id": "g5-ready-97",
-      "prompt": "Choose one of the pieces. 'Let's make it stronger.' Give one suggestion, such as a clearer opening or a missing detail. Then: 'Try a new way to begin your story: start with dialogue, or in the middle of the action.' Then help your child edit for capitals, punctuation and spelling.",
-      "lookFor": "Uses your suggestion to revise (adds, cuts, moves or replaces), writes a new opening that tries a different approach and says which version works better and why, and fixes most mistakes when editing.",
-      "ifNotYet": "Go back to unit W02, lessons 1 and 5 (Setting up a situation and events that unfold naturally; Revising for your reader and trying a new approach). Revise with one colored pencil for one job at a time: add, cut, move, then try a new opening.",
-      "standards": [
-        "W.5.5"
-      ]
-    },
-    {
       "id": "g5-ready-98",
       "prompt": "Sit beside your child at a computer or tablet with a keyboard. 'Type your piece about lighthouses, at least two pages, in this sitting.' Then add one suggestion as a comment, or in a shared document that you set up yourself and share only with family you choose: 'Read my comment and decide how to use it. Then get it ready to share with a title and a picture or diagram.'",
       "lookFor": "Types at least two pages (about 500 words, double spaced) in one sitting, with paragraphs and headings, saves the file, answers your comment by changing the piece or explaining why not, and publishes it with a title and an image.",
@@ -655,25 +475,8 @@
       "lookFor": "A clear point of comparison, at least two specific details from the texts (quoted exactly or paraphrased), and an explanation of what each one shows about the characters.",
       "ifNotYet": "Go back to unit W03, lesson 3 (Comparing characters with evidence). Fill in a chart with a detail and what it shows for each character, then turn each row into a sentence.",
       "standards": [
-        "W.5.9.a"
-      ]
-    },
-    {
-      "id": "g5-ready-102",
-      "prompt": "'Write a paragraph explaining how the writers of Light the Lamp Again support their points. Say which evidence supports which reason, and which reason has none.'",
-      "lookFor": "Names the main point and at least two reasons, matches each with its evidence (the 3 miles and 14 miles, the visitor numbers, the cost), points out the reason with no evidence, and uses the letter's own numbers or words.",
-      "ifNotYet": "Go back to unit W03, lesson 4 (How authors and speakers support their points). Draw a reason-and-evidence map of the letter first, then write from the map.",
-      "standards": [
-        "W.5.9.b"
-      ]
-    },
-    {
-      "id": "g5-ready-103",
-      "prompt": "Watch over the whole check: the opinion piece, the two-day lighthouse piece, the story, the sign and the research project. Also give one quick write: 'You have 10 minutes. Write about a time you were wrong about someone.'",
-      "lookFor": "Stays focused in short stretches (the 10-minute quick write, the sign) and long ones (the two-day lighthouse piece, the research project), and changes the kind of writing to fit each task and reader.",
-      "ifNotYet": "Go back to unit W02, lessons 3 and 6 (Concrete words, sensory details and quick writes; Typing two pages, publishing and writing with others online). Keep a writing notebook with a short daily quick write and one longer piece every week or two.",
-      "standards": [
-        "W.5.10"
+        "W.5.9.a",
+        "RL.5.3"
       ]
     },
     {
@@ -724,7 +527,7 @@
     },
     {
       "id": "g5-ready-109",
-      "prompt": "'Give me a 2-minute talk: your opinion about relighting Heron Rock Light, or a report on how lighthouses help sailors, as if I were your class. Use your writing to help, but don't read it word for word.'",
+      "prompt": "'Give me a 2-minute talk: your side of our talk about relighting Heron Rock Light, or a report on how lighthouses help sailors, as if I were your class. Use your writing to help, but don't read it word for word.'",
       "lookFor": "Ideas in a logical order (an opening, the main points, an ending), facts and details that fit, and clear speech at a pace that is easy to follow, looking up at the listener.",
       "ifNotYet": "Go back to unit W03, lesson 7 (Presenting with multimedia and formal English). Practice short talks from 3 note cards (opening, points, ending), first to a mirror, then to the family.",
       "standards": [
@@ -777,15 +580,6 @@
       ]
     },
     {
-      "id": "g5-ready-115",
-      "prompt": "Write: Jun runs down to the dock and found Mr. Pell. He coils a rope and frowned. 'Something is wrong with the verb tenses. Fix it.'",
-      "lookFor": "Makes all the verbs the same time: 'Jun ran down to the dock and found Mr. Pell. He coiled a rope and frowned.' (All present is fine too: runs, finds, coils, frowns.) Can say that the tense shifted in the middle without a reason.",
-      "ifNotYet": "Go back to unit L01, lesson 4. Read a paragraph aloud and tap the table at each verb, asking 'Now or then?'",
-      "standards": [
-        "L.5.1.d"
-      ]
-    },
-    {
       "id": "g5-ready-116",
       "prompt": "'Finish these with either and or, neither and nor, or both and and: ___ Jun ___ Mr. Pell took the logbook. We can ___ ride bikes ___ walk to the dock. The keeper was ___ tired ___ proud.'",
       "lookFor": "Neither Jun nor Mr. Pell took the logbook. We can either ride bikes or walk to the dock. The keeper was both tired and proud. Another pair counts if both of its words are there and the sentence makes sense, such as Either Jun or Mr. Pell took the logbook. If your child never uses one of the three pairs, ask for a sentence with it.",
@@ -831,15 +625,6 @@
       ]
     },
     {
-      "id": "g5-ready-121",
-      "prompt": "Say these words for your child to spell: necessary, separate, beautiful, government, receive, environment, especially, definitely, neighbor, lightning. 'Check any you aren't sure of in a dictionary.'",
-      "lookFor": "Spells at least 8 of the 10 correctly, and checks a word they're unsure of in a print or digital dictionary, then fixes it.",
-      "ifNotYet": "Go back to unit L01, lesson 6 (Titles of works and spelling with references). Keep a personal list of tricky words, practice 3 a day, and look words up instead of guessing.",
-      "standards": [
-        "L.5.2.e"
-      ]
-    },
-    {
       "id": "g5-ready-122",
       "prompt": "Write: The fog was thick. The fog was gray. It rolled over the harbor. 'Combine these into one sentence.' Then: 'Expand this one so a reader can see it: The keeper climbed.' Then: 'Shorten this one: Jun walked down the hill slowly and in a slow way because Jun was feeling foolish and silly.'",
       "lookFor": "For example: 'The thick, gray fog rolled over the harbor.' 'The tired keeper climbed the 96 winding steps to the lamp.' 'Feeling foolish, Jun walked slowly down the hill.' Can say how each change helps the reader.",
@@ -858,15 +643,6 @@
       ]
     },
     {
-      "id": "g5-ready-124",
-      "prompt": "Write: Because the fog was so dense, the keeper could not see the end of the dock. 'What does dense mean? Which words helped?' Then write: Unlike the gruff fisherman, Rosa was always gentle with visitors. 'What does gruff mean? How did you know?'",
-      "lookFor": "Dense means thick and hard to see through, from the cause-and-effect clue (because it was dense, the keeper could not see). Gruff means rough or grumpy in manner, from the comparison clue (unlike... gentle).",
-      "ifNotYet": "Go back to unit L02, lesson 1 (Context clues: cause and effect and comparisons). When you meet a new word, cover it and ask 'What word would make sense here?' then look for because, unlike or like nearby.",
-      "standards": [
-        "L.5.4.a"
-      ]
-    },
-    {
       "id": "g5-ready-125",
       "prompt": "Write: photograph, telescope, autograph, biology, transport, portable, inspect, spectator. 'What do the roots photo, tele, auto, graph, bio, port and spect mean? Use them to tell me what each word means.'",
       "lookFor": "photo: light; tele: far; auto: self; graph: write or draw; bio: life; port: carry; spect: look. A photograph is a picture made with light; a telescope helps you see far away; an autograph is a name written by the person themselves; biology is the study of life; transport is to carry across; portable means able to be carried; inspect means to look into closely; a spectator is someone who watches.",
@@ -882,15 +658,6 @@
       "ifNotYet": "Go back to unit L02, lesson 3 (Dictionaries, glossaries and thesauruses). Look up one interesting word a day together: say it from the pronunciation guide and choose the meaning that fits where you found it.",
       "standards": [
         "L.5.4.c"
-      ]
-    },
-    {
-      "id": "g5-ready-127",
-      "prompt": "Read stanza 2 of The Old Keeper again. 'The poem says the fog is a woolen blanket that swallows stars and shore. What is it saying about the fog?' Then write: At sunrise, the harbor was a mirror. 'What does that mean? Is it a simile or a metaphor?'",
-      "lookFor": "The fog is thick, soft and gray, and it covers everything, hiding the stars and the shore completely. The water was so still and smooth that it reflected the sky and boats, like a mirror; it is a metaphor, because it says the harbor was a mirror without like or as.",
-      "ifNotYet": "Go back to unit L02, lesson 4 (Similes and metaphors in context). Make up comparisons for things outside your window, then turn each simile into a metaphor by dropping like or as.",
-      "standards": [
-        "L.5.5.a"
       ]
     },
     {
@@ -918,86 +685,6 @@
       "ifNotYet": "Go back to unit L02, lesson 7 (Signal words and academic words). Keep a signal word chart (adding: moreover, in addition; contrast: however, although) and use one in each piece of writing.",
       "standards": [
         "L.5.6"
-      ]
-    },
-    {
-      "id": "g5-ready-131",
-      "prompt": "'Write four lines of dialogue between Jun and Mr. Pell on the dock. Use yes or no, a tag question, and a name said to someone directly.'",
-      "lookFor": "Four lines of dialogue in quotation marks, each new speaker on a new line, with commas after yes or no, before a tag question and around a name used to speak to someone, for example: \"Mr. Pell, did you find something?\" \"Yes, I did. You're Bea's nephew, aren't you?\"",
-      "ifNotYet": "Go back to unit W02, lesson 2 (Dialogue, description and pacing) and unit L01, lesson 5 (Commas: lists, openers, yes and no, tag questions and names). Write a short conversation together, one line each, and punctuate it as you go.",
-      "standards": [
-        "W.5.3.b",
-        "L.5.2.c"
-      ]
-    },
-    {
-      "id": "g5-ready-132",
-      "prompt": "Pick a paragraph from your child's story. 'Read it again only for verb tense. Does the tense shift anywhere it shouldn't? Fix it.'",
-      "lookFor": "Finds and fixes any tense shift in their own writing (or shows the verbs they checked when there is none), keeping the story in one main tense.",
-      "ifNotYet": "Go back to unit W02, lesson 5 (Revising for your reader and trying a new approach) and unit L01, lesson 4 (Verb tense for time, order and conditions, and fixing tense shifts). During each revision, read once just for verbs.",
-      "standards": [
-        "W.5.5",
-        "L.5.1.d"
-      ]
-    },
-    {
-      "id": "g5-ready-133",
-      "prompt": "'In your lighthouse piece, underline three science words and two signal words such as however, moreover or although. Add one more signal word where it would make a link clearer.'",
-      "lookFor": "Underlines precise topic words used correctly (such as refract, beam, automated) and signal words that fit their meaning, and adds one that makes the logic clearer, such as 'However, fog can hide even the brightest light.'",
-      "ifNotYet": "Go back to unit W01, lesson 5 (Developing a topic with evidence and precise vocabulary) and unit L02, lesson 7 (Signal words and academic words). Keep a list of topic words and signal words beside each piece of writing and check it while revising.",
-      "standards": [
-        "W.5.2.d",
-        "L.5.6"
-      ]
-    },
-    {
-      "id": "g5-ready-134",
-      "prompt": "'At the end of your typed piece, type a list of the sources you used, with each title written the right way.'",
-      "lookFor": "A typed list with How a Lighthouse Shines, The Keepers of Heron Rock and the other texts in quotation marks (short works), and a book or newspaper title, if used, in italics.",
-      "ifNotYet": "Go back to unit W02, lesson 6 (Typing two pages, publishing and writing with others online) and unit L01, lesson 6 (Titles of works and spelling with references). Practice turning on italics for a book title and typing quotation marks for a story or article title.",
-      "standards": [
-        "W.5.6",
-        "L.5.2.d"
-      ]
-    },
-    {
-      "id": "g5-ready-135",
-      "prompt": "Write: spectacular, transportation, photosynthesis, autobiography, inscription. 'Read these. Break each one into parts, and use the parts to explain what it means.'",
-      "lookFor": "Reads each one (spec-tac-u-lar, trans-por-ta-tion, pho-to-syn-the-sis, au-to-bi-og-ra-phy, in-scrip-tion). Spectacular: amazing to look at (spect). Transportation: carrying people or things across, from place to place (trans, port). Photosynthesis: how plants use light to make their food (photo, synthesis means putting together). Autobiography: the story of your own life, written by you (auto, bio, graph). Inscription: words written or carved on something (scrib, scrip means write).",
-      "ifNotYet": "Go back to unit F01, lesson 2 (Greek and Latin roots in science and history words) and unit L02, lesson 2 (Greek and Latin affixes and roots). Make root cards and put them together to build and read new words.",
-      "standards": [
-        "RF.5.3.a",
-        "L.5.4.b"
-      ]
-    },
-    {
-      "id": "g5-ready-136",
-      "prompt": "'In the pie story, Mrs. Ortiz says the twins have been eyeing those pies since sunrise. What does that mean?' Then: 'Dev says Caught red-handed. Well, red-pawed. What does caught red-handed mean, and why is red-pawed funny?'",
-      "lookFor": "They have been looking at the pies as if they wanted them. Caught red-handed means caught in the act of doing something wrong; red-pawed is funny because the thief is a raccoon with paws, not hands.",
-      "ifNotYet": "Go back to unit R01, lesson 4 (Metaphors, similes and words in context) and unit L02, lesson 5 (Idioms, adages and proverbs). Collect idioms from books and draw what they say word for word next to what they mean.",
-      "standards": [
-        "RL.5.4",
-        "L.5.5.b"
-      ]
-    },
-    {
-      "id": "g5-ready-137",
-      "prompt": "'How would Mr. Pell's line Wicked foggy out on the water, ayuh. Couldn't fish anyhow. sound if he were giving a speech at the museum? When is his own way of talking just right?'",
-      "lookFor": "A formal version such as 'The fog on the water is very thick today, so I was not able to go fishing.' His own way of talking is just right with neighbors and friends, and it makes him sound real in the play.",
-      "ifNotYet": "Go back to unit L01, lesson 7 (Sentence style and varieties of English) and unit W03, lesson 7 (Presenting with multimedia and formal English). Turn a casual text message into an email to a teacher together, and talk about what changed and why.",
-      "standards": [
-        "L.5.3.b",
-        "SL.5.6"
-      ]
-    },
-    {
-      "id": "g5-ready-138",
-      "prompt": "Read this aloud once while your child just listens: 'On opening day, the museum sold 128 tickets at $4.75 each. The gift shop took in $96.50. Rosa says the museum made more than $700 that day.' 'Tell me the problem in your own words. Then work out whether Rosa is right.'",
-      "lookFor": "Retells the problem in their own words without repeating it word for word. 128 × $4.75 = $608.00, and $608.00 + $96.50 = $704.50, so Rosa is right.",
-      "ifNotYet": "Go back to unit W03, lesson 6 (Building on ideas and drawing conclusions) and unit M04, lessons 1 and 3 (Add decimals to hundredths; Multiply a decimal by a whole number). Read a story problem aloud, have your child retell it before solving, and estimate first.",
-      "standards": [
-        "SL.5.2",
-        "5.NBT.B.7"
       ]
     },
     {

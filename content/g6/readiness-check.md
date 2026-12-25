@@ -30,7 +30,7 @@ The science and history days don't decide whether your child moves on. They show
 
 Do the English days in order, because later days use texts and writing from earlier ones. Item 106 asks your child to reread the day before, so tell them at the end of English day 2.
 
-The writing for English day 3 (items 87, 94 and 101: an argument, a story and a short research project) should be written ahead of time, during your usual writing time, and talked through on the day. Start about two weeks before. The research project is meant to take two or three days. Your child types the longest piece in item 100, so one of them should run to about 750 words.
+The writing for English day 3 (items 87, 94 and 101: an argument, a story and a short research project) should be written ahead of time, during your usual writing time, and talked through on the day. It uses the texts from English day 2, so leave a week or two between English day 2 and English day 3. The research project is meant to take two or three days. Your child types the longest piece in item 100, so one of them should run to about 750 words.
 
 Some items are mixed (51 to 57, 103, 132, 162 to 164 and 173). They put skills from different lessons together, such as finding a discount and then adding tax to a decimal price, or using a story and a poem as the evidence for one point, the way 7th grade will ask your child to.
 

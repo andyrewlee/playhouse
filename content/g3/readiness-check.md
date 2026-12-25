@@ -2,22 +2,21 @@
 
 ## What this is for
 
-At the end of Grade 3, this check answers one question: is your child ready for 4th grade, and if a few things are still wobbly, what should you go back to? It looks at all 112 Common Core Grade 3 standards (33 math and 79 English language arts) in items 1 to 136, and then at the big ideas of the year in science and history in items 137 to 156. Another 10 items are longer math problems, and the last 10 are new texts to read and a piece to write from them. Your child does those 20 alone. That makes 152 items over 10 days, all but two of the days played side by side. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
+At the end of Grade 3, this check answers one question: is your child ready for 4th grade, and if a few things are still wobbly, what should you go back to? It looks at all 112 Common Core Grade 3 standards (33 math and 79 English language arts) and at the big ideas of the year in science and history in short items. Another 10 items are longer math problems, and the last 10 are new texts to read and a piece to write from them. Your child does those 20 alone. That makes 121 items over 9 days, all but two of the days played side by side. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
 
-**When:** after the last units, or whenever your child has finished Grade 3. Spread the 10 days over two or three weeks, one day of the check at a time.
+**When:** after the last units, or whenever your child has finished Grade 3. Spread the 9 days over two or three weeks, one day of the check at a time.
 
 ## How to split it
 
-Today gives this check 10 days: 3 for the math, after the last math unit, 5 for the English, after the last English unit, and 2 for science and history, after the last of those units. Math days 1 and 2 take about 30 minutes each, and most other days about 40. Two sittings of 20 minutes, one in the morning and one after lunch or the next day, are as good as one. English day 4 takes about twice that, so do items 96 to 116 in one sitting and 117 to 136 in another, later that day or the next day.
+Today gives this check 9 days: 3 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Math days 1 and 2 take about 30 minutes each, and most other days about 40. Two sittings of 20 minutes, one in the morning and one after lunch or the next day, are as good as one. English day 3 takes about an hour, so do items 84 to 98 in one sitting and the rest in another, later that day or the next day.
 
 - **Math day 1:** items 1 to 20 (multiplying and dividing, two-step problems, subtracting within 1,000, and fractions on a number line).
 - **Math day 2:** items 22 to 45 (fractions, time, mass and liquid volume, graphs, area and shapes).
 - **Math day 3:** items 157 to 166 (longer problems to work alone, in writing).
-- **English day 1:** items 48 to 64 (words, a story in two chapters, a poem, a folktale and a play).
-- **English day 2:** items 65 to 81 (two fact texts and mixed items).
-- **English day 3:** items 82 to 95 (writing and research).
-- **English day 4:** items 96 to 136 (speaking, listening, language and mixed items).
-- **English day 5:** items 167 to 176 (two new texts read alone, and one piece written from them in one sitting).
+- **English day 1:** items 48 to 64 and 127 to 129 (words, a story in two chapters, a poem, a folktale and a play).
+- **English day 2:** items 67 to 73, 99, 100 and 104 to 116 (two fact texts, listening and language).
+- **English day 3:** items 84 to 94, 96 to 98, 101 to 103 and 119 to 125 (writing done ahead, a talk about a folktale, a report and words).
+- **English day 4:** items 167 to 176 (two new texts read alone, and one piece written from them in one sitting).
 - **Science day 1:** items 137 to 146 (forces, life cycles and traits, living in groups, fossils, weather, and mixed items).
 - **History day 1:** items 147 to 156 (photos from space and climate, Greece and Rome, Native nations and newcomers, community, and mixed items).
 
@@ -25,21 +24,21 @@ Some numbers are skipped on purpose: those questions were taken out, and the res
 
 Math day 3 stands by itself and takes about an hour, in two sittings. Do it last of the math days. **Math day 3: on your own**, below, says how to run it and how to score it.
 
-English day 5 stands by itself too and takes about an hour and 40 minutes, in two sittings. Do it last of the English days. **English day 5: on your own**, below, says how to run it and how to score the writing.
+English day 4 stands by itself too and takes about an hour and 40 minutes, in two sittings. Do it last of the English days. **English day 4: on your own**, below, says how to run it and how to score the writing.
 
 Do the English days in order, because later days use texts and writing from earlier ones. The science and history days can go in either order.
 
-The writing for English day 3 (items 82, 84, 87, 91 and 94: an opinion piece, a piece that teaches about bees, a story, a sign and a note, and a short research answer) should be written ahead of time, during your usual writing time, over the week or so before. On the day, you only look at them together. The piece about bees is meant to take two days. Keep the Garden Harvest bar graph from the math days for item 133.
+The writing for English day 3 (items 84, 87, 93 and 94: a piece that teaches about bees, a story, and notes with a short research answer) should be written ahead of time, during your usual writing time. It uses the texts from English day 2, so leave about a week between English day 2 and English day 3. On the day, you only look at the writing together. The piece about bees is meant to take two days.
 
-Some items are mixed (41, 44, 45, 75 to 81, 130 to 136, 145, 146, 155 and 156). They put skills from different lessons together, such as using a fraction to read a map or listening to a story problem and then solving it, the way 4th grade will ask your child to.
+Some items are mixed (41 to 45, 145, 146, 155 and 156). They put skills from different lessons together, such as finding both the area and the perimeter of a garden bed, or working out what happened to a place from an old drawing and a new photo, the way 4th grade will ask your child to.
 
 ## What you need
 
 - **Math days 1 and 2:** paper and a pencil, 24 counters (beans, buttons or coins) and 4 small plates, a ruler marked in quarter inches, six paper strips cut ahead of time (2 1/2, 3, 3 1/4, 3 1/4, 3 3/4 and 4 1/2 inches long), 24 paper squares 1 inch on each side, centimeter grid paper (or squared paper) and crayons.
 - **Math day 3:** Problems to Work Alone, from the end of this page, copied out or printed; plenty of paper and a pencil; grid paper.
-- **English day 5:** Hens in the Backyard, The Bell Family Votes, and the two pages after them, copied out or printed; paper and a pencil; a computer or tablet with a keyboard and a simple writing program, with the spelling checker off; a clock.
+- **English day 4:** Hens in the Backyard, The Bell Family Votes, and the two pages after them, copied out or printed; paper and a pencil; a computer or tablet with a keyboard and a simple writing program, with the spelling checker off; a clock.
 - **English, reading:** the texts at the end of this page, copied out or printed (the web page and the map drawn as described); one picture storybook your child knows; paper and a pencil.
-- **English, writing, speaking and language:** paper, a pencil and crayons; a computer or tablet with a writing app that doesn't need the internet; a voice recorder on a phone or tablet that works without the internet; a beginning dictionary for children; the texts from English day 2; the Garden Harvest bar graph from math day 2 (item 29).
+- **English, writing, speaking and language:** paper, a pencil and crayons; a computer or tablet with a writing app that doesn't need the internet; a voice recorder on a phone or tablet that works without the internet; a beginning dictionary for children; the texts from English day 2.
 - **Science and history:** paper and a pencil, and three slips of paper. Copy the small tables (items 138, 140, 141, 143 and 148) and draw the map (item 155) before you start. These two days are mostly talk, and you can write down what your child says.
 
 ## How to run it
@@ -91,7 +90,7 @@ A right answer with no reason isn't enough where the problem says explain, prove
 
 **The next day.** Choose two problems, one they are proud of and one that went wrong. Ask them to teach you the first. For the second, say "Show me where you were sure and where you weren't," and let them try again.
 
-## English day 5: on your own
+## English day 4: on your own
 
 On the other days you sit side by side, and you can give a hint. Today your child works alone, on purpose. Public schools begin testing reading every year in Grade 3. Those tests ask for things the other days of this check don't: reading new texts with nobody to talk to, answering on paper, and writing a whole piece from the texts in one sitting. Today shows whether your child can do that. For many children it is the first time, so keep it calm and cheerful.
 
@@ -176,7 +175,7 @@ These are written for this check, so you don't need any other books except the p
 
 ### The Corner Garden
 
-*Your child reads this story (items 52 to 58 and 75, and it comes up again in items 60 and 64). Chapter 1 is 219 words long and chapter 2 is 242.*
+*Your child reads this story (items 52 to 58, and it comes up again in items 60 and 64). Chapter 1 is 219 words long and chapter 2 is 242.*
 #### Chapter 1: A Lost Cause
 
 The empty lot on the corner of our street was the ugliest place in town. It was full of weeds, broken bottles and an old tire that had been there longer than I had. So when Ms. Reyes from next door said she wanted to turn it into a garden, I laughed.
@@ -209,7 +208,7 @@ One evening, I painted a sign and hung it on the gate. It said, "The Corner Gard
 
 ### Rain on the Garden
 
-*Your child reads this poem (items 60 and 76, and records it in item 102).*
+*Your child reads this poem (item 60, and records it in item 102).*
 
 The sky turns gray, the wind blows cool,  
 the garden's quiet as a pool.  
@@ -228,7 +227,7 @@ and waves its green arms at the sky.
 
 ### Stone Soup
 
-*An old folktale told in many countries of Europe, retold for this check. Your child reads it (items 61 and 79, and it comes up again in items 96, 98 and 103).*
+*An old folktale told in many countries of Europe, retold for this check. Your child reads it (item 61, and it comes up again in items 96, 98 and 103).*
 
 A tired traveler walked into a small village one cold evening. He carried only a big iron pot. He knocked on doors and asked for something to eat, but every family said the same thing: "We have nothing to spare."
 
@@ -250,7 +249,7 @@ The traveler smiled, and in the morning he went on his way. He left the stone be
 
 ### The Missing Pumpkin
 
-*A play by the same author as The Corner Garden, about the same characters. Your child reads it (items 62, 63, 64 and 78).*
+*A play by the same author as The Corner Garden, about the same characters. Your child reads it (items 63 and 64).*
 
 CHARACTERS: JONAH; PIP, his little sister; MS. REYES, their neighbor
 
@@ -296,7 +295,7 @@ PIP: (grinning) Deal! But I get to draw the face.
 
 ### Honeybees at Work
 
-*Your child reads this pretend web page (items 65 to 72, and it comes up again in items 74, 75, 77, 80, 81, 84, 93, 94, 101, 103 and 125). Copy it onto paper drawn like a computer screen: a search box and a menu across the top, the bold words written darker, each hyperlink underlined in blue, and the Fast Facts sidebar in a box down the right side. Draw the map on its own sheet. Where it says Photo, draw a quick sketch in a box or just write the description, with the caption under it.*
+*Your child reads this pretend web page (items 67 to 71, and it comes up again in items 84, 93, 94, 101, 103 and 125). Copy it onto paper drawn like a computer screen: a search box and a menu across the top, the bold words written darker, each hyperlink underlined in blue, and the Fast Facts sidebar in a box down the right side. Draw the map on its own sheet. Where it says Photo, draw a quick sketch in a box or just write the description, with the caption under it.*
 
 **Search box:** (an empty box to type in)
 
@@ -348,7 +347,7 @@ When a bee crawls into a flower, yellow **pollen** sticks to the tiny hairs on i
 
 ### Busy Bumblebees
 
-*Your child reads this second fact text (items 73 and 74, and it comes up again in items 78, 84, 93 and 94).*
+*Your child reads this second fact text (item 73, and it comes up again in items 84, 93 and 94).*
 
 Bumblebees are the big, fuzzy bees you might see buzzing slowly from flower to flower. Like honeybees, they drink nectar and carry pollen. But in many ways, they live very differently.
 
@@ -430,7 +429,7 @@ E. There are 35 feet of fence in the shed. Is that enough to go all the way arou
 
 ### Hens in the Backyard
 
-*English day 5. Your child reads this and the next text alone (items 167 to 176). The facts are real.*
+*English day 4. Your child reads this and the next text alone (items 167 to 176). The facts are real.*
 
 Long ago, many families kept hens behind the house. Then stores began to sell eggs in cartons, and most of the hens moved to farms. Now some families in towns and cities are bringing them back. Before you ask for a hen, it helps to know what a hen will ask of you.
 

@@ -2,22 +2,21 @@
 
 ## What this is for
 
-At the end of Grade 4, this check answers one question: is your child ready for 5th grade, and if a few things are still wobbly, what should you go back to? It looks at all 109 Common Core Grade 4 standards (34 math and 75 English language arts) in 109 short items, and at the big ideas of the year's science and history in 21 more. The last 20 items are for two days that your child does alone, one of reading and writing and one of math. That makes 150 items over 10 days, all but those two played side by side. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal. The two science and history days don't decide whether your child moves on. They show what stuck and what's worth another look.
+At the end of Grade 4, this check answers one question: is your child ready for 5th grade, and if a few things are still wobbly, what should you go back to? It looks at all 109 Common Core Grade 4 standards (34 math and 75 English language arts) in 75 short items, and at the big ideas of the year's science and history in 21 more. The last 20 items are for two days that your child does alone, one of reading and writing and one of math. That makes 116 items over 9 days, all but those two played side by side. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal. The two science and history days don't decide whether your child moves on. They show what stuck and what's worth another look.
 
-**When:** after the last units, or whenever your child has finished Grade 4. Spread the 10 days over two or three weeks, one day of the check at a time.
+**When:** after the last units, or whenever your child has finished Grade 4. Spread the 9 days over two or three weeks, one day of the check at a time.
 
 ## How to split it
 
-Today gives this check 10 days: 3 for the math, after the last math unit, 5 for the English, after the last English unit, and 2 for science and history, after the last of those units. Math days 1 and 2 take about 30 minutes each, and most other days about 40. Two sittings of 20 minutes, one in the morning and one after lunch or the next day, are as good as one. English day 4 takes about twice that, so do items 100 to 117 in one sitting and 118 to 135 in another, later that day or the next day.
+Today gives this check 9 days: 3 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Math days 1 and 2 take about 30 minutes each, and most other days about 40. Two sittings of 20 minutes, one in the morning and one after lunch or the next day, are as good as one. English days 2 and 3 take about 50 minutes.
 
 - **Math day 1:** items 1 to 22 (comparing, remainders, patterns, place value, the four operations, and comparing and adding fractions).
 - **Math day 2:** items 23 to 46 (mixed numbers, multiplying fractions, decimals, measurement, angles, shapes and mixed items).
 - **Math day 3:** items 167 to 176 (longer problems to work alone, in writing).
-- **English day 1:** items 50 to 63 (words, a story in two chapters, a poem, a play, a myth and a folktale).
-- **English day 2:** items 64 to 81 (four fact texts and mixed items).
-- **English day 3:** items 82 to 99 (writing and research).
-- **English day 4:** items 100 to 135 (speaking, listening, language and mixed items).
-- **English day 5:** items 157 to 166 (three new texts read alone, and one piece written from them in one sitting).
+- **English day 1:** items 50 to 63 and 124 to 126 (words, a story in two chapters, a poem, a play, a myth and a folktale).
+- **English day 2:** items 66 to 73, 103, 104, 108 to 117, 119, 120, 122 and 123 (three fact texts, listening and language).
+- **English day 3:** items 82 to 84, 88 to 91, 95 to 97, 130, 100 to 102, 105, 106 and 134 (writing done ahead, a talk about two tales and a report).
+- **English day 4:** items 157 to 166 (three new texts read alone, and one piece written from them in one sitting).
 - **Science day 1:** items 136 to 146 (energy, waves and light, plants and animals, the changing Earth and mixed items).
 - **History day 1:** items 147 to 156 (regions, the colonies, the Revolution, the Constitution and mixed items).
 
@@ -25,11 +24,11 @@ Some numbers are skipped on purpose: those questions were taken out, and the res
 
 Math day 3 stands by itself and takes about an hour, in two sittings. Do it last of the math days. **Math day 3: on your own**, below, says how to run it and how to score it.
 
-Do the English days in order, because later days use texts and writing from earlier ones. English day 5 stands by itself and takes about two hours, in two sittings. **English day 5: on your own**, below, says how to run it and how to score the writing.
+Do the English days in order, because later days use texts and writing from earlier ones. English day 4 stands by itself and takes about two hours, in two sittings. **English day 4: on your own**, below, says how to run it and how to score the writing.
 
-The writing for English day 3 (items 82, 85, 88, 93, 95 and 96: an opinion piece, a piece that teaches about how water shapes the land, a story, a thank-you note and a notice, and a short research project) can be written ahead of time, during your usual writing time, and scored afterward. The piece about water is meant to take two days, and your child types it in item 94.
+The writing for English day 3 (items 82, 88 and 95 to 97: an opinion piece, a story, a short research project and a paragraph about Nora) should be written ahead of time, during your usual writing time, and scored on the day. The research uses the texts from English day 2, so leave a week or two between English day 2 and English day 3.
 
-Some items are mixed (43, 46, 74 to 81, 128 to 135, 145, 146, 155 and 156). They put skills from different lessons together, such as reading a rain graph with decimals or listening to a story problem and then solving it, the way 5th grade will ask your child to.
+Some items are mixed (43, 46, 97, 130, 134, 145, 146, 155 and 156). They put skills from different lessons together, such as writing a fraction as a decimal to compare two lengths, or using a story as the evidence for a written paragraph, the way 5th grade will ask your child to.
 
 ## What you need
 
@@ -37,7 +36,7 @@ Some items are mixed (43, 46, 74 to 81, 128 to 135, 145, 146, 155 and 156). They
 - **Math day 3:** Problems to Work Alone, from the end of this page, copied out or printed; plenty of paper and a pencil; grid paper and a ruler.
 - **English, reading:** the texts at the end of this page, copied out or printed (with the diagram, the bar graph and the timeline drawn as described); sticky notes; paper and a pencil.
 - **English, writing, speaking and language:** paper, a pencil and crayons; poster paper; a computer or tablet with a keyboard and a simple writing program; a voice recorder on a phone or tablet that works without the internet; a children's dictionary and thesaurus, in print or as an app; the texts from English days 1 and 2.
-- **English day 5:** The Ice Harvest, The Card in the Window, The Machine That Makes Cold and the two pages after them, copied out or printed; paper and a pencil; a computer or tablet with a keyboard and a simple writing program, with the spelling checker off; a clock.
+- **English day 4:** The Ice Harvest, The Card in the Window, The Machine That Makes Cold and the two pages after them, copied out or printed; paper and a pencil; a computer or tablet with a keyboard and a simple writing program, with the spelling checker off; a clock.
 - **Science and history days:** paper and a pencil. Copy out the small tables in items 136, 138, 144 and 147, and draw the layers in item 143, before you start.
 
 ## How to run it
@@ -48,7 +47,6 @@ Some items are mixed (43, 46, 74 to 81, 128 to 135, 145, 146, 155 and 156). They
 - Praise what your child did ("You checked your quotient by multiplying!"), not "smart".
 - Mark each item **Got it** (right with no help), **Getting there** (right after one hint, or partly right) or **Not yet**. The level page of the lessons app has a Readiness check button that keeps your marks on this device, and the teacher's guide PDF for Grade 4 prints a record sheet with every item.
 - Item 101 (following the rules for talking together) is partly something you watch for during the whole check. Mark it at the end.
-- If you use a shared online document in item 94, set it up yourself through your own account and share it only with family you choose.
 - **Stop rule:** stop the moment your child is tired, silly or upset, even in the middle. A tired child shows you less than they know.
 
 ## What the results mean
@@ -59,7 +57,7 @@ Some items are mixed (43, 46, 74 to 81, 128 to 135, 145, 146, 155 and 156). They
 
 Your child is ready for 5th grade when most math and English standards are ready and the rest are getting there. For science and history, go back to any idea that's marked Not yet, but don't hold your child back for it. A few Not yet marks don't mean waiting: start 5th grade and keep a short daily game for those skills beside it. Multiplying and dividing big numbers (items 17 and 18) and equal and comparing fractions (items 20 and 46) are worth a few minutes every day until they are smooth, because 5th grade builds on them all year.
 
-## English day 5: on your own
+## English day 4: on your own
 
 On the other days you sit side by side, and you can give a hint. Today your child works alone, on purpose. Public schools test reading every year from Grade 3 to Grade 8. Those tests ask for things the other days of this check don't: reading new texts with nobody to talk to, answering in writing, and writing a whole piece from the texts in one sitting. Today shows whether your child can do that too.
 
@@ -177,7 +175,7 @@ These are written for this check, so you don't need any other books. Copy or pri
 
 ### The Willow Creek Bridge
 
-*Your child reads this story (items 51 to 57, and it comes up again in items 62, 74, 78, 79, 93, 97, 124, 125 and 127). Chapter 1 is 265 words long and chapter 2 is 297.*
+*Your child reads this story (items 51 to 57, and it comes up again in items 62, 97, 124 and 125). Chapter 1 is 265 words long and chapter 2 is 297.*
 
 #### Chapter 1: Washed Away
 
@@ -215,7 +213,7 @@ By sunset, the bridge stretched across the creek, strong and straight. Teo and I
 
 ### Creek Song
 
-*Your child reads this poem (items 58 and 75, and it comes up again in items 106 and 124).*
+*Your child reads this poem (item 58, and it comes up again in items 106 and 124).*
 
 Beneath the willows, cool and slow,  
 the creek hums gently, sweet and low.  
@@ -275,7 +273,7 @@ END OF SCENE
 
 ### King Midas and the Golden Touch
 
-*An old myth from ancient Greece, retold the way it is often told today. Your child reads it (items 61 to 63 and 77, and it comes up again in items 100 to 102 and 133).*
+*An old myth from ancient Greece, retold the way it is often told today. Your child reads it (items 61 to 63, and it comes up again in items 100 to 102).*
 
 Long ago, a king named Midas ruled a rich land. He had a palace, a rose garden and a daughter he loved dearly. But Midas loved gold even more. Every night, he locked himself in his treasure room and counted his coins, and every night he wished for more.
 
@@ -301,7 +299,7 @@ From that day on, Midas cared more for his daughter than for any treasure, and h
 
 ### The Magic Paintbrush
 
-*A folktale from China, retold. Your child reads it (items 61, 63 and 77, and it comes up again in items 100 to 102).*
+*A folktale from China, retold. Your child reads it (items 61 and 63, and it comes up again in items 100 to 102).*
 
 Long ago in China, there lived a poor boy named Ma Liang who loved to paint. He had no money for a brush, so he drew birds in the dirt with a stick and painted fish on rocks with water. Every night, he dreamed of having a real brush.
 
@@ -323,7 +321,7 @@ Ma Liang went home to his village and kept painting for everyone who needed help
 
 ### How Water Shapes the Land
 
-*Your child reads this science article (items 64 to 66, 68 to 70, 72, 76 and 81, and it comes up again in items 85, 95, 96, 105, 106 and 123). Write the headings and the bold words darker, and draw the diagram where it says Diagram.*
+*Your child reads this science article (items 66 and 69, and it comes up again in items 95, 96, 105, 106 and 123). Write the headings and the bold words darker, and draw the diagram where it says Diagram.*
 
 #### Moving Water Carries Soil
 
@@ -359,26 +357,9 @@ Erosion can wash away farmland, roads and even buildings. How can people slow it
 
 **sediment:** tiny bits of soil, sand and rock carried by water
 
-### A Letter the Morning After
-
-*A firsthand account of the flood in the story's town. Your child reads it (item 71).*
-
-April 17
-
-Dear Aunt Rosa,
-
-You won't believe the night we just had. The rain was so loud that I couldn't hear the TV, even with the volume all the way up. Around midnight, Dad woke me up and said we had to carry everything out of the basement. I carried boxes of old photos up the stairs while water seeped under the basement door. It smelled like mud and wet cardboard. My hands were shaking, but I tried to be brave for my little brother, who kept asking if our house would float away.
-
-This morning, the sun came out like nothing had happened. But our backyard looks like a brown lake, and my bike is stuck in the mud up to its pedals. The footbridge over Willow Creek is gone! I watched a whole tree float by. Mom says we were lucky, because the water stopped one step below the kitchen door.
-
-I'm tired, but I'm okay. Everyone on our street is okay. Can you send some of your famous oatmeal cookies? I think we deserve them.
-
-Love,  
-Eli
-
 ### The Willow Creek Flood
 
-*A secondhand account from the town's history web page. Your child reads it (items 67 to 72 and 78 to 80, and it comes up again in items 85, 95, 103, 116 and 127). Draw the bar graph and the timeline under the article.*
+*A secondhand account from the town's history web page. Your child reads it (items 67 and 69, and it comes up again in items 95, 103 and 116). Draw the bar graph and the timeline under the article.*
 
 On the night of April 16, a strong spring storm stalled over the town of Willow Creek. More than 5 inches of rain fell in about 6 hours, which is more than the town usually gets in all of April. The ground was already soaked from three days of rain, so it could not hold any more water. The rain ran off streets, roofs and fields straight into Willow Creek.
 
@@ -399,7 +380,7 @@ In the weeks after the flood, neighbors helped each other clean out their baseme
 
 ### Roots for the Creek
 
-*An opinion piece from the town newsletter, written by the town's park ranger a few weeks after the flood. Your child reads it (items 73 and 81, and it comes up again in items 95, 96 and 98).*
+*An opinion piece from the town newsletter, written by the town's park ranger a few weeks after the flood. Your child reads it (item 73, and it comes up again in items 95 and 96).*
 
 Last month's flood showed us something important: Willow Creek needs trees. I believe our town should plant trees all along the creek this fall.
 
@@ -415,7 +396,7 @@ Planting trees costs less than fixing flooded streets and broken bridges. Join u
 
 ### The Ice Harvest
 
-*English day 5. Your child reads this and the next two texts alone (items 157 to 166). The facts are real.*
+*English day 4. Your child reads this and the next two texts alone (items 157 to 166). The facts are real.*
 
 Two hundred years ago, nobody in the world had a refrigerator. In summer, milk turned sour in a day or two, and meat spoiled even faster. Families kept food from going bad by drying it, smoking it or packing it in salt. They stored apples and potatoes in cool cellars under their houses. These ways worked, but the food changed. Salted pork didn't taste like fresh pork, and nobody could salt a glass of milk.
 

@@ -110,8 +110,6 @@ const READY_DAYS = {
 	grades: { math: 3, english: 4, world: 2 },
 } as const
 type ReadyTrack = keyof (typeof READY_DAYS)["grades"]
-/** Grades whose check ends with one more English day: new texts read alone and one piece written from them, as public tests ask. */
-export const ALONE_DAY: ReadonlySet<LevelId> = new Set<LevelId>(["g3", "g4", "g5"])
 const READY_MINUTES = 40
 /**
  * How long each day of the year-end check takes where it isn't about 40 minutes, as the level's guide says. One
@@ -122,9 +120,9 @@ const LONG_READY: Partial<
 > = {
 	k3: { world: 20 },
 	g2: { english: [80, 40, 80, 80] },
-	g3: { math: [30, 30, 60], english: [40, 40, 40, 80, 100] },
-	g4: { math: [30, 30, 60], english: [40, 40, 40, 80, 120] },
-	g5: { math: [30, 30, 60], english: [80, 80, 80, 80, 130] },
+	g3: { math: [30, 30, 60], english: [40, 50, 60, 100] },
+	g4: { math: [30, 30, 60], english: [40, 50, 50, 120] },
+	g5: { math: [30, 30, 60], english: [80, 80, 80, 130] },
 	g6: { math: 80, english: [100, 120, 120, 140] },
 	g7: { math: [50, 50, 80], english: [100, 120, 120, 150], world: 60 },
 	g8: { math: [50, 50, 80], english: [60, 60, 90, 150], world: 60 },
@@ -231,8 +229,7 @@ export function tracksOf(level: CourseLevel, options: TracksOptions = {}): Track
 		})
 		if (play) steps.push(ready(`${level.id}-ready:check`, 1, 1, PLAY_CHECK_MINUTES * 2))
 		if (id === "math" || id === "english" || id === "world") {
-			const alone = id === "english" && ALONE_DAY.has(level.id) ? 1 : 0
-			const days = READY_DAYS[level.id === "k3" ? "k3" : "grades"][id] + alone
+			const days = READY_DAYS[level.id === "k3" ? "k3" : "grades"][id]
 			for (let day = 1; day <= days; day++)
 				steps.push(
 					ready(`${level.id}-ready-${id}:${day}`, day, days, readyMinutes(level.id, id, day)),

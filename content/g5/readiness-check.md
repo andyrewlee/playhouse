@@ -2,22 +2,21 @@
 
 ## What this is for
 
-At the end of Grade 5, this check answers one question: is your child ready for 6th grade and middle school, and if a few things are still wobbly, what should you go back to? It looks at all 107 Common Core Grade 5 standards (34 math and 73 English language arts) in 106 short items, and then at the big ideas of the year's science and history in 21 more. Another 10 items are longer math problems, and the last 10 are new texts to read and a piece to write from them. Your child does those 20 alone. That makes 147 items over 10 days, all but two of the days played side by side. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
+At the end of Grade 5, this check answers one question: is your child ready for 6th grade and middle school, and if a few things are still wobbly, what should you go back to? It looks at all 107 Common Core Grade 5 standards (34 math and 73 English language arts) in 73 short items, and then at the big ideas of the year's science and history in 21 more. Another 10 items are longer math problems, and the last 10 are new texts to read and a piece to write from them. Your child does those 20 alone. That makes 114 items over 9 days, all but two of the days played side by side. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
 
-**When:** after the last units, or whenever your child has finished Grade 5. Spread the 10 days over two or three weeks, one day of the check at a time.
+**When:** after the last units, or whenever your child has finished Grade 5. Spread the 9 days over two or three weeks, one day of the check at a time.
 
 ## How to split it
 
-Today gives this check 10 days: 3 for the math, after the last math unit, 5 for the English, after the last English unit, and 2 for science and history, after the last of those units. Math days 1 and 2 take about 30 minutes each, and the science and history days about 40. You can split those in two as well. The English days take longer, often an hour or more with the reading and talking, so play each one in two sittings, such as morning and afternoon.
+Today gives this check 9 days: 3 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Math days 1 and 2 take about 30 minutes each, and the science and history days about 40. You can split those in two as well. The English days take longer, often an hour or more with the reading and talking, so play each one in two sittings, such as morning and afternoon.
 
 - **Math day 1:** items 2 to 23 (expressions, place value, whole numbers and decimals, and adding and sharing fractions).
 - **Math day 2:** items 25 to 54 (multiplying and dividing fractions, measurement, volume, the coordinate plane and mixed items).
 - **Math day 3:** items 160 to 169 (longer problems to work alone, in writing).
-- **English day 1:** items 55 to 67 (words, two mysteries, comic panels and a play).
-- **English day 2:** items 68 to 85 (five fact texts, a poem and mixed items).
-- **English day 3:** items 86 to 103 (writing and research).
-- **English day 4:** items 104 to 138 (speaking, listening, language and mixed items).
-- **English day 5:** items 170 to 179 (three new texts read alone, and one piece written from them in one sitting).
+- **English day 1:** items 55 to 67, 81, 123 and 128 (words, two mysteries, comic panels, a play and a poem).
+- **English day 2:** items 70 to 75, 107, 108, 112 to 122, 125, 126, 129 and 130 (five fact texts, listening and language).
+- **English day 3:** items 89 to 95, 98 to 101, 104 to 106 and 109 to 111 (writing done ahead, a discussion and a talk).
+- **English day 4:** items 170 to 179 (three new texts read alone, and one piece written from them in one sitting).
 - **Science day 1:** items 139 to 149 (matter, food and energy, Earth's systems and water, the sun and stars).
 - **History day 1:** items 150 to 159 (the Americas before and after 1492, the growing nation, slavery and the Civil War, and how an economy works).
 
@@ -25,23 +24,23 @@ Some numbers are skipped on purpose: those questions were taken out, and the res
 
 Math day 3 stands by itself and takes about an hour, in two sittings. Do it last of the math days. **Math day 3: on your own**, below, says how to run it and how to score it.
 
-English day 5 stands by itself too and takes about two hours and 10 minutes, in two sittings. Do it last of the English days. **English day 5: on your own**, below, says how to run it and how to score the writing.
+English day 4 stands by itself too and takes about two hours and 10 minutes, in two sittings. Do it last of the English days. **English day 4: on your own**, below, says how to run it and how to score the writing.
 
 The science and history days don't decide whether your child moves on to 6th grade. They show what stuck from the year and what is worth another look. A few of these items talk about slavery, hunger and people forced from their land, so read them first and choose a calm time.
 
-Do the English days in order, because later days use texts and writing from earlier ones. Item 104 asks your child to reread the day before, so tell them at the end of English day 3.
+Do the English days in order, because later days use texts and writing from earlier ones. Item 104 asks your child to reread the day before, so tell them at the end of English day 2.
 
-The writing for English day 3 (items 86, 89, 92, 96 and 99: an opinion piece, a piece that teaches how lighthouses help sailors, a mystery story, a museum sign and a short research project) can be written ahead of time, during your usual writing time, and scored afterward. The lighthouse piece is meant to take two days, and your child types it in item 98.
+The writing for English day 3 (items 89, 92, 99 and 101: a piece that teaches how lighthouses help sailors, a mystery story, a short research project and a paragraph that compares two characters) should be written ahead of time, during your usual writing time, and scored on the day. It uses the texts from English days 1 and 2, so leave a week or two between English day 2 and English day 3. The lighthouse piece is meant to take two days, and your child types it in item 98.
 
-Some items are mixed (48, 51, 54, 78 to 85, 131 to 138, 149, 158 and 159). They put skills from different lessons together, such as writing an expression and then taking a fraction of a sum, or reading a table and subtracting decimals from it, the way 6th grade will ask your child to.
+Some items are mixed (48 to 54, 81, 101, 149, 158 and 159). They put skills from different lessons together, such as writing an expression and then taking a fraction of a sum, or using details from two stories to compare their characters in writing, the way 6th grade will ask your child to.
 
 ## What you need
 
 - **Math days 1 and 2:** paper and a pencil, grid paper, a hundredths grid (a 10 by 10 square drawn on grid paper), paper strips, 12 small cubes of the same size (centimeter cubes, sugar cubes or building blocks), and a ruler.
 - **Math day 3:** Problems to Work Alone, from the end of this page, copied out or printed; plenty of paper and a pencil; grid paper.
-- **English day 5:** Losing the Night, Why We Light the Streets, Six Streets in the Dark (with its table), and the two pages after them, copied out or printed; paper and a pencil; a computer or tablet with a keyboard and a simple writing program, with the spelling checker off; a clock.
+- **English day 4:** Losing the Night, Why We Light the Streets, Six Streets in the Dark (with its table), and the two pages after them, copied out or printed; paper and a pencil; a computer or tablet with a keyboard and a simple writing program, with the spelling checker off; a clock.
 - **Science and history days:** paper and a pencil. Some items ask you to copy a small table or a few lines onto paper first. Have a world map or globe near for the history day.
-- **English, reading:** the texts at the end of this page, copied out or printed (with the diagram, the timeline, the bar graph, the table and the three comic panels drawn as described); paper and a pencil.
+- **English, reading:** the texts at the end of this page, copied out or printed (with the diagram, the timeline, the bar graph and the three comic panels drawn as described); paper and a pencil.
 - **English, writing, speaking and language:** paper, a pencil and crayons; a computer or tablet with a keyboard and a simple writing program; a voice recorder on a phone or tablet that works without the internet; a children's dictionary and thesaurus, in print or as an app that works without the internet; the texts from English days 1 and 2.
 
 ## How to run it
@@ -51,7 +50,7 @@ Some items are mixed (48, 51, 54, 78 to 85, 131 to 138, 149, 158 and 159). They 
 - Give at most one small hint, then mark the item and move on with a smile. Never say "wrong"; say "Thanks! Let's try another."
 - Praise what your child did ("You checked your quotient by multiplying!"), not "smart".
 - Mark each item **Got it** (right with no help), **Getting there** (right after one hint, or partly right) or **Not yet**. The level page of the lessons app has a Readiness check button that keeps your marks on this device, and the teacher's guide PDF for Grade 5 prints a record sheet with every item.
-- Item 105 (following the rules for talking together) is partly something you watch for during the whole check, and item 103 (writing over short and long stretches) looks at all the writing. Mark both at the end.
+- Item 105 (following the rules for talking together) is partly something you watch for during the whole check. Mark it at the end.
 - If you use a shared online document in item 98, set it up yourself through your own account and share it only with family you choose.
 - **Stop rule:** stop the moment your child is tired, silly or upset, even in the middle. A tired child shows you less than they know.
 
@@ -92,7 +91,7 @@ A right answer with no reason isn't enough where the problem says explain, prove
 
 **The next day.** Choose two problems, one they are proud of and one that went wrong. Ask them to teach you the first. For the second, say "Show me where you were sure and where you weren't," and let them try again.
 
-## English day 5: on your own
+## English day 4: on your own
 
 On the other days you sit side by side, and you can give a hint. Today your child works alone, on purpose. Public schools test reading every year from Grade 3 to Grade 8. Those tests ask for things the other days of this check don't: reading new texts with nobody to talk to, answering in writing, and writing a whole piece from the texts in one sitting. Middle school asks for the same. Today shows whether your child can do that.
 
@@ -183,7 +182,7 @@ These are written for this check, so you don't need any other books. The island,
 
 ### The Heron Rock Logbook
 
-*Your child reads this mystery story (items 56 to 64, 67, 78, 79 and 82, and it comes up again in items 101, 111, 128 and 131). Chapter 1 is 293 words long and chapter 2 is 378.*
+*Your child reads this mystery story (items 56 to 64 and 67, and it comes up again in items 101, 111 and 128). Chapter 1 is 293 words long and chapter 2 is 378.*
 
 #### Chapter 1: The Empty Case
 
@@ -239,7 +238,7 @@ I thought about Mr. Pell's almost-smile. "That a scowl isn't a clue," I said.
 
 ### The Case of the Vanishing Pies
 
-*A second mystery. Your child reads it (items 65 to 67 and 82, and it comes up again in items 101, 128 and 136).*
+*A second mystery. Your child reads it (items 65 to 67, and it comes up again in items 101 and 128).*
 
 Every August, the Tamsen Island Fair held a pie contest, and every August, Dev Rao's grandmother won a ribbon. At seven o'clock on contest morning, six pies sat cooling on a table behind the judging tent: two apple, one cherry, one peach, one lemon and one pumpkin. By eight o'clock, both apple pies were gone.
 
@@ -267,7 +266,7 @@ The next day, Mrs. Ortiz said sorry to the twins and bought them each a lemonade
 
 ### The Old Keeper
 
-*Your child reads this poem (items 80 and 81, and it comes up again in item 127).*
+*Your child reads this poem (item 81).*
 
 The lighthouse is a patient giant  
 with one bright, open eye.  
@@ -286,7 +285,7 @@ to see the light shine through.
 
 ### Opening Day
 
-*A play about the characters in The Heron Rock Logbook. Your child reads it (item 65, and it comes up again in items 111, 123 and 137).*
+*A play about the characters in The Heron Rock Logbook. Your child reads it (item 65, and it comes up again in items 111 and 123).*
 
 CAST OF CHARACTERS
 
@@ -329,7 +328,7 @@ END OF SCENE
 
 ### How a Lighthouse Shines
 
-*Your child reads this science article (items 68 to 71, 75, 77, 83 and 85, and it comes up again in items 89, 99, 104, 126 and 129). Write the headings and the bold words darker, and draw the diagram where it says Diagram.*
+*Your child reads this science article (items 70 and 75, and it comes up again in items 89, 99, 104, 126 and 129). Write the headings and the bold words darker, and draw the diagram where it says Diagram.*
 
 #### A Light Sailors Can Trust
 
@@ -375,7 +374,7 @@ Today, almost every lighthouse is **automated**. Electric lamps switch on by the
 
 ### The Keepers of Heron Rock
 
-*A history of the lighthouse in the story. Your child reads it (items 72, 75, 77 and 85, and it comes up again in items 99, 104 and 129). Draw the timeline under it.*
+*A history of the lighthouse in the story. Your child reads it (items 72 and 75, and it comes up again in items 99, 104 and 129). Draw the timeline under it.*
 
 In the winter of 1851, a cargo ship called the Mary Ellen struck the hidden rocks off the north end of Tamsen Island during a storm. Fishermen rescued her crew of twelve, but the ship and everything on it sank. It was the third shipwreck on Heron Rock in five years. Worried that more lives would be lost, the people of the island wrote letter after letter to the government asking for a lighthouse.
 
@@ -398,7 +397,7 @@ In 1979, the town put a lighted buoy near the rocks, and the old light was switc
 
 ### Two Accounts of the Great Fog
 
-*Your child reads both of these (items 73 and 77 to 79, and they come up again in items 96 and 99).*
+*Your child reads both of these (item 73, and they come up again in item 99).*
 
 #### From the Logbook of Keeper Elias Marsh
 
@@ -422,7 +421,7 @@ The town will hold a dinner in Keeper Marsh's honor on Saturday. This reporter t
 
 ### Light the Lamp Again
 
-*An opinion letter. Your child reads it (items 74, 75 and 85, and it comes up again in items 86, 102, 104, 107 and 130). Draw the bar graph under it.*
+*An opinion letter. Your child reads it (item 75, and it comes up again in items 104, 107 and 130). Draw the bar graph under it.*
 
 To the Tamsen Island Town Council:
 
@@ -443,17 +442,6 @@ Please vote yes to light the lamp again.
 The Heron Rock History Society
 
 **Bar graph: Museum Visitors Each Summer.** *Draw a bar graph with the summers along the bottom and the number of visitors up the side, from 0 to 5,000 marked every 500. Label each bar with its number: first summer, 1,200; second summer, 2,800; last summer, 4,500.*
-
-### Lights of Tamsen Island
-
-*A table. Your child uses it (items 76, 84 and 85).*
-
-| Lighthouse | First lit | Height of the light above the water | Pattern | Can be seen from | Working today? |
-| --- | --- | --- | --- | --- | --- |
-| Heron Rock Light | 1857 | 84 feet | One white flash every 6 seconds | 14 miles (when it was lit) | No: switched off in 1979, a lighted buoy instead |
-| South Harbor Light | 1871 | 42 feet | Steady red | 9.5 miles | Yes |
-| Gannet Point Light | 1896 | 110 feet | Two white flashes every 15 seconds | 17.75 miles | Yes |
-| Cove Ledge Light | 1934 | 36 feet | One green flash every 4 seconds | 8.75 miles | Yes |
 
 ### Problems to Work Alone
 
@@ -545,7 +533,7 @@ E. Half of the top of one bed is planted with tomatoes. One third of the rest is
 
 ### Losing the Night
 
-*English day 5. Your child reads this and the next two texts alone (items 170 to 179). The facts are real.*
+*English day 4. Your child reads this and the next two texts alone (items 170 to 179). The facts are real.*
 
 Go outside on a clear night, far from any town, and you may see a pale band of light stretched across the whole sky. That band is the Milky Way, the huge family of stars that our Sun belongs to. For most of human history, anyone could see it by looking up. Today, nearly 80 of every 100 people in North America live where they can't see it at all, even when there are no clouds.
 

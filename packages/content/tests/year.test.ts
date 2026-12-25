@@ -1,7 +1,6 @@
 /** The school-year planner (packages/curriculum year.ts) over the real course. */
 import { describe, expect, test } from "bun:test"
 import {
-	ALONE_DAY,
 	childTracks,
 	doneKeys,
 	entryName,
@@ -42,7 +41,7 @@ describe("the year's tracks", () => {
 				.map((s) => s.minutes)
 		expect(minutes("g1", "english")).toEqual([40, 40, 40, 40])
 		expect(minutes("g2", "english")).toEqual([80, 40, 80, 80])
-		expect(minutes("g3", "english")).toEqual([40, 40, 40, 80, 100])
+		expect(minutes("g3", "english")).toEqual([40, 50, 60, 100])
 		expect(minutes("g6", "math")).toEqual([80, 80, 80])
 		expect(minutes("g7", "math")).toEqual([50, 50, 80])
 		expect(minutes("g7", "english")).toEqual([100, 120, 120, 150])
@@ -143,11 +142,7 @@ describe("the year-end check", () => {
 					? [`${l.id}-ready:check`]
 					: l.id === "k3"
 						? [...days("math", 2), ...days("english", 2), ...days("world", 2)]
-						: [
-								...days("math", 3),
-								...days("english", ALONE_DAY.has(l.id) ? 5 : 4),
-								...days("world", 2),
-							],
+						: [...days("math", 3), ...days("english", 4), ...days("world", 2)],
 			)
 			expect(l.readiness.length).toBeGreaterThan(0)
 			// Each part comes after the last lesson and check of its own subject.
