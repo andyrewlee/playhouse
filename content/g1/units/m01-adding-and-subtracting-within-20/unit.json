@@ -61,7 +61,7 @@
     {
       "id": "g1-m01-check-07",
       "prompt": "Say these one at a time, quickly: '6 + 4, 9 - 3, 7 + 2, 8 - 5.'",
-      "lookFor": "10, 6, 9, 3, each within a few seconds and without counting from 1.",
+      "lookFor": "10, 6, 9, 3, each started within a few seconds and without counting from 1.",
       "ifNotYet": "Revisit g1-m01-l02 and g1-m01-l04. Do two minutes of facts within 10 a day for a week (ten partners and fact families), then ask again.",
       "standards": ["1.OA.C.6"],
       "lessons": ["g1-m01-l02", "g1-m01-l04"]
