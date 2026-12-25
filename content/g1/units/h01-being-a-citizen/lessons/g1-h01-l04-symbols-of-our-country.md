@@ -52,7 +52,7 @@ About 5 minutes.
 
 **Say:** "Nobody picks 13 by accident. What do you think the 13 stripes stand for? What about 50 stars?"
 
-**Your child:** Guesses anything from birthdays to presidents. Write the guesses down. Then tell them: 13 colonies that became the first states, and 50 states now. "Is your state on there? Which star is it?" No star has a name, so any one will do.
+**Your child:** Guesses anything from birthdays to presidents. Write the guesses down. Then tell them: 13 colonies that became the first states, and 50 states now. (A colony is a place ruled by a country far away. These were ruled by Britain.) "Is your state on there? Which star is it?" No star has a name, so any one will do.
 
 ### Step 3. Wonder: one star each (3 min)
 
