@@ -80,7 +80,7 @@
   "interactive": {
     "screenMin": 10,
     "screens": [
-      {"type": "show", "say": "Two unknowns need two equations. 9 tickets were sold, at 12 dollars for adults and 7 dollars for children, for 83 dollars in all. One equation counts tickets and one counts dollars.", "show": [{"text": "a + c = 9"}, {"text": "12a + 7c = 83"}, {"text": "a = 4, c = 5"}]},
+      {"type": "show", "say": "Two unknowns need two equations. 8 tickets were sold, at 10 dollars for adults and 6 dollars for children, for 68 dollars in all. One equation counts tickets and one counts dollars.", "show": [{"text": "a + c = 8"}, {"text": "10a + 6c = 68"}, {"text": "a = 5, c = 3"}]},
       {
         "type": "choose",
         "say": "A farm stand sold 40 baskets of peaches and plums for $230. Peach baskets cost $5 and plum baskets cost $7. Let p be the peach baskets and q the plum baskets. Which system fits?",

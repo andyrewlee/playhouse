@@ -76,14 +76,14 @@
   "interactive": {
     "screenMin": 10,
     "screens": [
-      {"type": "show", "say": "π is between 3.14 and 3.15. So π squared is between 3.14 squared and 3.15 squared, which makes it about 9.9.", "show": [{"text": "3.14² = 9.8596"}, {"text": "π² ≈ 9.9"}, {"text": "3.15² = 9.9225"}]},
+      {"type": "show", "say": "√2 is between 1.41 and 1.42. So 2 × √2 is between 2 × 1.41 and 2 × 1.42, which makes it about 2.83.", "show": [{"text": "2 × 1.41 = 2.82"}, {"text": "2 × √2 ≈ 2.83"}, {"text": "2 × 1.42 = 2.84"}]},
       {
         "type": "order",
         "say": "Put these numbers in order from least to greatest.",
         "items": [{"text": "3.1"}, {"text": "π"}, {"text": "22/7"}, {"text": "3.15"}, {"text": "√10"}],
         "hints": [
           "Write each one as a decimal to the thousandths, line up the decimal points and compare the hundredths, then the thousandths.",
-          "π is 3.141..., 22/7 is 3.142... and √10 is 3.162.... Where do 3.1 and 3.15 fit among them?"
+          "Three of these are very close together. Which digit is the first to tell them apart?"
         ]
       },
       {
@@ -116,7 +116,7 @@
         "say": "Put these negative numbers in order from least to greatest.",
         "items": [{"text": "−9/4"}, {"text": "−√5"}, {"text": "−2.2"}, {"text": "−2"}],
         "hints": [
-          "Write each as a decimal: −9/4 is −2.25 and −√5 is about −2.236.",
+          "Write each one as a decimal. Which is farthest to the left of 0 on a number line?",
           "For negative numbers, the one farther from 0 is less. Which is farthest from 0?"
         ]
       },
@@ -135,8 +135,8 @@
         "options": [{"text": "About 2.2, the same as √5"}, {"text": "About 2.5"}, {"text": "About 3.1"}, {"text": "About 4.2"}],
         "answer": 2,
         "hints": [
-          "Estimate each part first: √2 is about 1.41 and √3 is about 1.73.",
-          "Add the two estimates. Notice that √2 + √3 is not √5: square roots don't add like that."
+          "Estimate each part first. Between which two tenths is √2? What about √3?",
+          "√4 + √9 is 2 + 3, or 5, and √13 is only about 3.6. Can you add the numbers under the roots?"
         ]
       },
       {

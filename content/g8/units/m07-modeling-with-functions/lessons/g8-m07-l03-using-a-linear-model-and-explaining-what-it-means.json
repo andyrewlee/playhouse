@@ -72,7 +72,7 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "A linear model like s = 15w + 180 tells a story. 15 is the rate of change, 180 is the initial value, and you can use the model to predict forward or work backward.", "show": [{"text": "s = 15w + 180"}, {"text": "15: rate of change"}, {"text": "180: initial value"}]},
+      {"type": "show", "say": "A linear model like h = 2d + 30 tells a story. 2 is the rate of change, 30 is the initial value, and you can use the model to predict forward or work backward.", "show": [{"text": "h = 2d + 30"}, {"text": "2: rate of change"}, {"text": "30: initial value"}]},
       {
         "type": "choose",
         "say": "Maya's savings are modeled by s = 15w + 180, where s is dollars and w is weeks. What do 15 and 180 mean?",

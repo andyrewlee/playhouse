@@ -77,7 +77,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "In y = mx + b, m is the rate of change and b is the output at x = 0. Each step of 1 in x adds m to y, so the graph is a straight line.", "show": [{"text": "y = 3x + 1"}, {"text": "x: 0, 1, 2, 3"}, {"text": "y: 1, 4, 7, 10 (up 3 each time)"}]},
+      {"type": "show", "say": "In y = mx + b, m is the rate of change and b is the output at x = 0. Each step of 1 in x adds m to y, so the graph is a straight line.", "show": [{"text": "y = 4x + 3"}, {"text": "x: 0, 1, 2, 3"}, {"text": "y: 3, 7, 11, 15 (up 4 each time)"}]},
       {
         "type": "choose",
         "say": "In y = 8 − 3x, what are m and b?",

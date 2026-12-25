@@ -82,7 +82,7 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "A rational number can be written as a fraction of two integers. Its decimal expansion either ends or eventually repeats a block of digits forever.", "show": [{"text": "11/40 = 0.275"}, {"text": "11/12 = 0.91666..."}, {"text": "5/22 = 0.2272727..."}]},
+      {"type": "show", "say": "A rational number can be written as a fraction of two integers. Its decimal expansion either ends or eventually repeats a block of digits forever.", "show": [{"text": "11/40 = 0.275"}, {"text": "11/12 = 0.91666..."}, {"text": "7/22 = 0.3181818..."}]},
       {
         "type": "choose",
         "say": "Write 0.36 as a fraction in lowest terms.",
@@ -104,8 +104,8 @@
         ],
         "answer": 3,
         "hints": [
-          "Divide 5 by 22. 50 divided by 22 is 2 with 6 left over. Keep going and write down every remainder.",
-          "The remainders go 6, 16, 6, 16. Which digits come out each time the remainder is 6?"
+          "Divide 5 by 22 and write down every remainder. When does one come back?",
+          "For 7/22 the remainders go 7, 4, 18, 4, 18, and the digits are 3, then 1 and 8 over and over. Do the same with 5."
         ]
       },
       {
@@ -122,7 +122,7 @@
           {"text": "4/33", "bin": 1}
         ],
         "hints": [
-          "Put each fraction in lowest terms. 9/24 is 3/8 and 21/35 is 3/5.",
+          "Put each fraction in lowest terms first. Which ones can be made simpler?",
           "Now factor each denominator into primes. Only 2s and 5s means the decimal ends. Any other prime, such as 3 or 11, means it repeats."
         ]
       },

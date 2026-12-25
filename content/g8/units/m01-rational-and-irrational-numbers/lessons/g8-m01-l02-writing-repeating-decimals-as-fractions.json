@@ -92,8 +92,8 @@
         "options": [{"text": "27/100"}, {"text": "2/7"}, {"text": "3/11"}, {"text": "27/90"}],
         "answer": 2,
         "hints": [
-          "The block 27 has 2 digits, so multiply by 100: 100x = 27.2727.... What is 100x minus x?",
-          "100x − x = 27, so 99x = 27. Divide, then simplify by 9."
+          "How many digits are in the block? What do you multiply x by to move the point past one whole block?",
+          "For 0.4545..., 100x − x is 45, so 99x = 45 and x is 45/99, or 5/11. Do the same here."
         ]
       },
       {
@@ -107,7 +107,7 @@
         ],
         "answer": 3,
         "hints": [
-          "Write out each multiple in a column with the decimal points lined up: 10x = 0.41666..., 100x = 4.1666....",
+          "Write x, 10x, 100x and the rest in a column with the decimal points lined up. What comes after each point?",
           "How far must you move the decimal point before nothing but 6s is left after it?"
         ]
       },
@@ -139,7 +139,7 @@
           {"text": "0.8333 (it stops)", "bin": 1}
         ],
         "hints": [
-          "Divide 5 by 6: 50 divided by 6 is 8 with 2 left over, then 20 divided by 6 is 3 with 2 left over, again and again.",
+          "What is 5 ÷ 6 as a decimal? Write down each remainder as you go.",
           "A decimal that stops can't equal a decimal that repeats forever. And 0.8383... has the block 83, not just 3."
         ]
       },
@@ -165,7 +165,7 @@
         "answer": 0,
         "hints": [
           "Find 0.1212... first and put the negative sign back at the end. The block 12 has 2 digits.",
-          "0.1212... is 12/99. What number divides both 12 and 99?"
+          "0.1515... is 15/99, and dividing both numbers by 3 makes 5/33. Do the same here, and keep the sign."
         ]
       },
       {

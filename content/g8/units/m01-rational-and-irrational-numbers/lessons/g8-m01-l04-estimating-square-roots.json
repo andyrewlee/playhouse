@@ -137,7 +137,7 @@
         ],
         "hints": [
           "Square the landmarks: 4 × 4, 5 × 5 and 6 × 6.",
-          "The numbers from 16 to 25 go in the first bin, and the numbers from 25 to 36 go in the second."
+          "40 is between 36 and 49, so √40 is between 6 and 7. Place each number between two of your landmarks like that."
         ]
       },
       {
@@ -155,7 +155,7 @@
         "say": "Put the point on the tick closest to √7.",
         "model": {"kind": "number-line", "from": 2, "to": 3, "parts": 10, "point": 2.6},
         "hints": [
-          "2 × 2 is 4 and 3 × 3 is 9. Is 7 nearer to 4 or to 9?",
+          "Which two perfect squares is 7 between? Which one is it nearer to?",
           "Each tick is one tenth. Square a few ticks past the middle. Which square comes closest to 7?"
         ]
       },

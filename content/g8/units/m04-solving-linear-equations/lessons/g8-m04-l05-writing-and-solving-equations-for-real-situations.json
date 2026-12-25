@@ -78,7 +78,7 @@
   "interactive": {
     "screenMin": 10,
     "screens": [
-      {"type": "show", "say": "Shop A charges $12 plus $4.50 an hour. Shop B charges $6 an hour. Set the two costs equal to find when they match.", "show": [{"text": "12 + 4.5h = 6h"}, {"text": "12 = 1.5h"}, {"text": "h = 8 hours"}]},
+      {"type": "show", "say": "Shop A charges $10 plus $3.50 an hour. Shop B charges $6 an hour. Set the two costs equal to find when they match.", "show": [{"text": "10 + 3.5h = 6h"}, {"text": "10 = 2.5h"}, {"text": "h = 4 hours"}]},
       {
         "type": "choose",
         "say": "Maya has $140 and saves $15 a week. Jon has $65 and saves $20 a week. Which equation says they have the same amount after w weeks?",
@@ -156,7 +156,7 @@
       },
       {
         "type": "order",
-        "say": "Put the steps for the bike rental problem in order. Shop A charges $12 plus $4.50 an hour, and Shop B charges $6 an hour.",
+        "say": "Put the steps for this bike rental problem in order. Shop A charges $12 plus $4.50 an hour, and Shop B charges $6 an hour. When do they cost the same?",
         "items": [
           {"text": "Let h be the hours."},
           {"text": "12 + 4.5h = 6h"},
