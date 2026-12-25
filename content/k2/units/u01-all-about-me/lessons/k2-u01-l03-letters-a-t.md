@@ -59,7 +59,7 @@ In Kindergarten, children name all upper- and lowercase letters (RF.K.1d), give 
 **Do:** Spread out all 8 letter cards face up: M, m, S, s, A, a, T, t.
 **Say:** "Letter Grab! I call, you grab. If you're right, you keep the card. Grab the letter that says /t/!"
 **Do:** Keep going: "Grab little a." "Grab a letter that hums." "Grab big S." "Grab the letter apple starts with." Mix old and new letters; mixing is the practice that makes them stay.
-**Do:** Then switch: your child calls and you grab. Grab the wrong one once (M when they call /t/) so your child can fix you. Whoever is holding more cards at the end gets the first bite of apple.
+**Do:** Then switch: your child calls and you grab. Grab the wrong one once (M when they call /t/) so your child can fix you. When all the cards are gone, your child gets the first bite of apple.
 **Listen for:** Quick, sure grabs. A slow grab on a and A is normal today.
 
 ### Wrap-up (1 min)

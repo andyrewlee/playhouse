@@ -54,7 +54,7 @@ In Kindergarten, children count to 100 (K.CC.1) and count objects by saying one 
 
 ### You do: your child's turn (3 min)
 **Say:** "You're the counter now. Bear is watching to learn. Touch it, move it, say one number."
-**Do:** Give 5 crackers first, then 8, then 10. Before each pile, your child makes a guess, and you make one too. Stay quiet while your child counts.
+**Do:** Give 5 crackers first, then 8, then 10. Before each pile, your child makes a guess, and you make a silly one. Stay quiet while your child counts.
 **Listen for:** One number for each move. A common slip: the mouth runs ahead of the hand ("1, 2, 3, 4" while moving two). Say: "Let's slow it down. Pick it up, say it, put it down." Let your child try again alone.
 **Say:** "So how many crackers?" (Accept any answer today; that question is next lesson's big idea.) "Whose guess was closer, yours or mine?"
 
@@ -95,7 +95,7 @@ In Kindergarten, children count to 100 (K.CC.1) and count objects by saying one 
 
 - **Count a clump, not a line.** Your child has to find a way to keep track (moving them works best).
 - **Start from a new number:** "Count from 5 to 15." "Start at 12 and count to 20."
-- **Count past 20:** sing to 25 or 30 (Unit 2 counts to 30).
+- **Already counts far past 20?** Tip out about 30 things. Your child guesses how many, then puts them in piles of 10 to find out.
 - **Count back from 5:** "5, 4, 3, 2, 1, blast off!"
 
 ## Computer science twist

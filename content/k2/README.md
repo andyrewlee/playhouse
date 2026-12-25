@@ -3,7 +3,7 @@
 ## The evening before Unit 1
 
 1. Read the first lesson once. It takes about 5 minutes.
-2. Print the cards the unit page lists and cut them out. **No printer?** Each lesson can be done with real things: a toy cat and a hat work as well as two pictures.
+2. Print the cards the unit page lists and cut them out. **No printer?** Many libraries will print pages for you. Or draw the cards in pencil on scraps of paper: stick drawings are fine, and real things are even better. A number path is a strip of paper with a box for each number, and a spinner is two slips of paper, 1 and 2, pulled from a cup.
 3. Put these in a box: crayons, paper, tape, a stuffed animal, about 20 things to count (blocks, toy cars, big pasta, or buttons if your child no longer puts things in their mouth), two bowls, and playdough or a tray with a little salt.
 4. Borrow one or two of the unit's books from the library. Any book on the same topic will do.
 
@@ -38,6 +38,14 @@ The screens take about 5 minutes. Sit beside your child for them. If you follow 
 **Won't.** Ask once, warmly. If it's still no, play the game yourself with a stuffed animal, get it a little wrong, and let your child catch you. If that doesn't bring them over, put it away without a word about it and offer it at another time of day. Three no's to the same lesson usually mean it is too hard or too long: do only its first half.
 
 **Can't.** Show them, do one together, and end on something they can do. "If it's too hard" in every lesson tells you the smaller step.
+
+**Afraid of being wrong.** Go first, and be wrong yourself. Then let them point, nod, or whisper the answer to a stuffed animal. That counts as an answer, in the unit check too. Wait a slow count of five before you help.
+
+**Knows it already.** Start with the question under "Check for understanding". If they answer it with no help, go straight to "If it's easy". The Day 2 game, on another day, shows whether it really stuck.
+
+**Hates to lose.** Be one team: both of you against the stuffed animal, or against the clock. When they can laugh about losing to a bear, try taking turns against each other again.
+
+**Has to be quiet.** If someone is asleep or lives downstairs, a stomp is a pat on the knees, a hop is a toy that hops, and a shout is a whisper.
 
 Hungry, tired or poorly children don't learn letters, so read them a story and stop for the day. Nothing here is lost by waiting a week.
 

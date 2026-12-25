@@ -32,7 +32,7 @@ In Kindergarten, the Common Core asks children to name all upper- and lowercase 
 
 ### Warm-up: quick review (2 min)
 **Do:** Shake the paper bag so it rustles.
-**Say:** "There's something soft in here. It keeps your hand warm. Reach in, but don't peek! Can you guess?"
+**Say:** "There's something soft in here. It keeps your hand warm. Reach in, but don't peek! Can you guess?" (No mitten? Use a mug: "You drink from it." The mug is then M's team captain.)
 **Listen for:** "A glove!" or "a sock!" Both are good guesses. If the sock comes out first, say "Good find! There's a warm one in here too."
 **Say:** "Mitten! Mmmitten. Hear my lips hum at the start? Quick rhyme check: sock ... clock?" (thumb up)
 **Do:** Put the mitten and sock side by side. They are the two "team captains" today.

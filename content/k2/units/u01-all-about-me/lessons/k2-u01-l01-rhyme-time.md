@@ -16,7 +16,7 @@ In Kindergarten, the Common Core asks children to recognize and make rhyming wor
 ## Materials
 
 - `rhyme-cards`: pull 8 pairs: cat/hat, goat/boat, moon/spoon, bee/tree, fox/box, cake/snake, nose/rose, frog/log. Keep the rest in their bag.
-- `picture-cards`: 4 or 5 cards that do not rhyme with those, such as sun, dog, cup, fish and bed. (No printer yet? Use real things: a toy cat, a hat, a sock, a spoon, a cup.)
+- `picture-cards`: 4 or 5 cards that do not rhyme with those, such as sun, dog, cup, fish and bed. (No printer yet? Draw the pairs in pencil on scraps of paper, and use real things where you have them: a toy cat and a hat, a toy boat and a goat.)
 - A stuffed animal or puppet to be "Rhyme Bear."
 - A basket, bowl or shoebox: Rhyme Bear's tummy.
 - The poem "This Is Me" from the unit guide.
@@ -86,7 +86,7 @@ In Kindergarten, the Common Core asks children to recognize and make rhyming wor
 1. Stand at one end of a hallway with a pillow at the far end. **Say:** "Just ears today. If my two words rhyme, hop like a frog. If they don't, freeze like a statue. Reach the pillow and you win the round!"
 2. Say pairs out loud only, slowly. Start easy, then mix in same-start pairs: hat ... cat (hop), sock ... clock (hop), bed ... ball (freeze), sun ... fun (hop), bee ... bear (freeze), king ... ring (hop), cap ... cup (freeze), dish ... fish (hop).
 3. Use your child's body, since this unit is "All About Me": "Hand ... sand?" (hop) "Feet ... seat?" (hop) "Toes ... leg?" (freeze) "Head ... bed?" (hop).
-4. A hop on a "no" pair means one step back. Your child will think that is hilarious.
+4. A hop on a "no" pair? Both of you wobble like jelly while you say the two ends again. Nobody goes back.
 5. At the pillow, switch: your child says the pairs and you hop or freeze. Silly made-up words count ("toes ... zoes!"). Finish with the whole "This Is Me" poem; at "say ... hooray," your child shouts "Hooray!"
 
 **Listen for:** At least 4 of 5 right hops and freezes, including the same-start pairs. This is the second format for the unit check.

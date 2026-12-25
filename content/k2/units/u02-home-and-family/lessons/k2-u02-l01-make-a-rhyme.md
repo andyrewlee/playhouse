@@ -121,6 +121,7 @@ Stack the m, s and t cards face up. Say the loop together: "Keep the end. Take t
 | Says a word that starts the same (cat, cake) | The first sound is the easiest one to hear, so your child grabs it | Make a fist for the start and open it for the end: "Cake starts like cat. Rhymes match HERE, at the end: c-AT, h-AT." |
 | Says a word that means something close (cat, dog) | Your child is thinking about meaning, not sound | "Cat and dog are both pets! Now listen to just the sounds: c-at, d-og. Same end?" |
 | Says the same word back (cat, cat) | Knows the end stays, not yet that the start must change | "The end is perfect! Now swap the start. Try mmm..." |
+| Makes a rude word by accident | The sounds are right; your child doesn't know what it means | Keep a straight face: "It does rhyme! That one isn't a word we say. Try another." If you laugh or gasp, you'll hear it all week. |
 | Gets upset after a few misses | Making a rhyme is truly harder than choosing one | Give the first sound so the next one is a sure win, then stop the game soon after. |
 
 ## Check for understanding

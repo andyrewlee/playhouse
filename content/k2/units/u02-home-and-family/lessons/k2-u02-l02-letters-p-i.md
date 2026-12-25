@@ -16,7 +16,7 @@ By the end of Kindergarten, the Common Core expects children to name every upper
 ## Materials
 
 - `letter-cards`: P, p, I, i (vowels are red, so I and i are red), plus M, S, A, T from Unit 1.
-- `picture-cards`: the p set (pig, pie, pizza, penguin, pumpkin) and the i set (iguana, insect, igloo). The "insect" picture is a ladybug and the "igloo" picture is a small hut, so say the word "insect" and "igloo" when you show them.
+- `picture-cards`: the p set (pig, pie, pizza, penguin, pumpkin) and the i set (iguana, insect, igloo). The "insect" picture is a ladybug, and an igloo (a house made of snow) may be new to your child, so say "insect" and "igloo" when you show them.
 - `alphabet-chart`, if it hangs on your wall.
 - A tissue or a thin strip of paper, and a hand mirror.
 - A paper bag (the "letter bag").
