@@ -116,7 +116,7 @@ For a long time, Leavitt's name appeared mainly in the small print of other peop
 
 ### Step 5. Plan: the reading year and the log (5 min)
 
-**Do:** Your child lists the kinds to read by June: stories, plays, poems, and literary nonfiction (memoir, biography, essay, speech), with one title or topic for each and at least three marked as stretch texts. Then they log today's two texts, with the coins spent, what they bought and one claim with a quote.
+**Do:** Your child lists the kinds to read in the next few months: stories, plays, poems, and literary nonfiction (memoir, biography, essay, speech), with one title or topic for each and at least three marked as stretch texts. Then they log today's two texts, with the coins spent, what they bought and one claim with a quote.
 
 **Say:** "Your log records how much help you needed, not just what you read. Where will you spend the most?"
 
