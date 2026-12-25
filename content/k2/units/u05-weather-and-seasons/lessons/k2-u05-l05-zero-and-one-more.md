@@ -92,7 +92,7 @@ Day 3: use "Raindrop Count: One More Drop" from the unit's Activities.
 
 ## If it's easy (extend)
 
-1. **Bigger numbers:** one more than 9, 12, 15 (use the number path).
+1. **Bigger numbers:** one more than 9, 12, 19 (use the number path). A child who counts far can try one more than 29, 59 or 99.
 2. **Two more:** "You have 4. Two more. How many?" (Count on: "five, six.")
 3. **One less, as a preview:** "There were 5 drops and the sun dried up one. How many now?" (Unit 8 teaches one less; this is just a taste.)
 

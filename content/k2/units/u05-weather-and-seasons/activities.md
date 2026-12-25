@@ -122,7 +122,7 @@ Hands-on games for Day 3 of each lesson, the week 4 review days, and any time. E
 3. A sun slip means the sun came out and dried your cup: tip the drops back into the bowl. Your cup is back to zero.
 4. After each raindrop, you choose: pull again for one more, or stop and pour your cup onto your ten frame, where the sun can't reach it. That's the real decision: one more drop, or play it safe?
 5. The first player to fill a whole ten frame wins the rain dance.
-**Make it easier:** play to 5 on a five frame, with only 1 sun slip in the bag.
+**Make it easier:** play to 5 on a five frame, with only 1 sun slip in the bag. Or be one team against the sun: one cup, one frame, and you decide together when to pour.
 **Make it harder:** before you pour your cup onto the frame, say how many will be on the frame after you pour, without counting.
 **Why it works:** seeing one object join and hearing the next number word builds the idea that each number is exactly one more [Sarnecka & Carey 2008].
 
