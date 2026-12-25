@@ -50,6 +50,22 @@ Here's a short text.
 - **Telling you everything in the paragraph when you ask what it's about.** It's safer to say it all than to choose. Hand over a small sticky note and allow three words.
 - **Accepting any true sentence as a reason.** It's true, and it's in the text, so why not? Put it after *because* and listen: "You should brush your teeth because teeth are white." Does that make anyone brush?
 
+## What a good answer sounds like
+
+You ask, "What is the text mainly about?"
+
+- **Good:** "How ducks stay dry."
+- **Nearly:** "Ducks." That's the subject. Ask, "What about ducks does it explain?"
+- **Not yet:** "Oil." It's one box, not the whole load. Point to the part about hooked feathers and ask, "Is this about oil?"
+
+You ask, "Why doesn't water get through the feathers?"
+
+- **Good:** "They hook together tightly. It says so here." And a finger goes to the line.
+- **Nearly:** "Because of the oil." The oil does help, so it's a fair answer. Ask, "What else does it tell you?"
+- **Not yet:** "Because ducks like water." It's true, but it isn't a reason. Put it after *because* and listen to it together.
+
+An answer needn't be a long one. It needs to answer *this* question, and to come from the page.
+
 ## Try it yourself
 
 1. A text has the title "How to Plant a Bulb" and five numbered steps. What's its purpose?

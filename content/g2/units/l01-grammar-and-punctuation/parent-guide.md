@@ -48,6 +48,16 @@ Think out loud: "How are they connected? The second happened because of the firs
 - **Writing *cat's* for more than one cat.** They've seen so many 's words that it seems like what s does. Ask, "Does the cat own something?" If not, there's no mark.
 - **Saying *hisself*.** It's a sensible guess, because *myself* and *yourself* are built from *my* and *your*. Praise the logic, then tell them this one breaks it: *himself*.
 
+## What a good answer sounds like
+
+You say, "Join these: *It was raining. We played outside.*"
+
+- **Good:** *It was raining, but we played outside.* The joining word shows the surprise. *It was raining, so we played outside in our boots* is good as well, because now there's a reason.
+- **Nearly:** *It was raining and we played outside.* It's correct, and it says little. Ask, "Is that what you'd expect? Which word shows a surprise?"
+- **Not yet:** *It was raining we played outside.* Two sentences are run together. Have them read it aloud and find the place where one stops.
+
+**To mark a piece**, read it once for what it says, and tell them one thing you liked. Then choose *one* target, such as apostrophes. Say, "There are two of these to find." Let your child hunt. Write down any other kinds of mistake for yourself. That's your list for the next few weeks.
+
 ## Try it yourself
 
 1. What's missing from "Because the dog barked"?

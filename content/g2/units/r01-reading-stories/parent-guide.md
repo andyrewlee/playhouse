@@ -50,6 +50,22 @@ Here's a fable written for this page.
 - **Choosing one character to be right.** Children take sides, and fairness at seven usually means somebody's to blame. Have them sit in the other character's chair and argue for them.
 - **Calling *sun* and *sand* a rhyme.** They do sound alike, only at the wrong end. Say the ends slowly: *sun, fun* match at the end, and *sun, sand* match at the start.
 
+## What a good answer sounds like
+
+You ask, "How does the snail respond when the crab laughs?"
+
+- **Good:** "He doesn't say anything. He just keeps going. It says *The snail kept going.*" What he did, with proof.
+- **Nearly:** "He keeps going." Ask, "Which words tell you?"
+- **Not yet:** "The crab laughed at him." That's the event. Say, "Yes. And then what did the snail do?"
+
+You ask, "What's the moral?"
+
+- **Good:** "Don't show off. Just keep working." It would fit other people, too.
+- **Nearly:** "The snail won because he kept going." It's nearly a lesson, with a snail still in it. Ask, "How would you say that to a friend?"
+- **Not yet:** "Snails are slow." Go back to the ending, and ask what the crab would do differently next time.
+
+Two children can give different morals. If the story backs it up, it's right.
+
 ## Try it yourself
 
 1. "The lights went out. Priya lit a candle and began to sing." Which is the event, and which is the response?

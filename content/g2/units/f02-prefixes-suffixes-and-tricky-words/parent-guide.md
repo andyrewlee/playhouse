@@ -56,6 +56,22 @@ Think out loud: "It's long. Do I see a part I know? *Dis* at the front. I'll cov
 - **Calling *ready* a "re-" word.** They've been told that re at the front means again, and they're looking hard for it. Cover the re. Is what's left a word? *Ady* isn't.
 - **Mixing up *careful* and *careless*.** They know *care* and stop paying attention. Ask, "Full of it, or without it?"
 
+## What a good answer sounds like
+
+They read *unhelpful*, and you ask what it means.
+
+- **Good:** "Un-help-ful. Not helping." They found the pieces and used them.
+- **Nearly:** They read it well and say, "It's about help." Cover *un* and ask, "What does this bit do to it?"
+- **Not yet:** "Until... uncle?" They're guessing from the start. Cover both ends, and read *help* first.
+
+They write *hopping*, as in "The frog is hopping."
+
+- **Good:** *hopping*.
+- **Nearly:** *hoping*. All the sounds are there. Have them read it back, and ask what keeps the o short.
+- **Not yet:** *hopn*. Start with the base word, *hop*, then add the ending.
+
+They write *friend*. *Frend* is a good try at a tricky word. Praise the sounds, and show the one piece to remember.
+
 ## Try it yourself
 
 1. Find the base word: *replayed, sunnier, misplaced*.

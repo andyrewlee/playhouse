@@ -53,6 +53,23 @@ Notice that *It was fun* disappeared. We no longer need to be told.
 - **Writing down the whole day.** Leaving things out seems like not telling the truth. Explain that they can keep the other parts for other stories, then ask, "Which minute was the best?"
 - **Not seeing their own mistakes.** They know what they meant, so that's what they read. Have them read it aloud slowly with a finger under each word. Ears catch what eyes skip.
 
+## What a good answer sounds like
+
+Here is one opinion piece, written three ways.
+
+- **Good:** *I think soup is the best lunch. It warms you up when it's cold. Also, you can put anything you like in it. Thats why I ask for soup every week.* It has an opinion, two different reasons and an ending.
+- **Nearly:** *I think soup is the best lunch because it is good. It is also really yummy. Eat soup!* Both reasons say "it tastes nice". Ask, "What can soup do that a sandwich can't?"
+- **Not yet:** *I had soup. My brother had soup. We had crackers.* It tells what happened. Ask, "What do you *think* about soup?"
+
+**To mark a piece**, ask:
+
+1. Does the start tell me what it's about?
+2. Are there two reasons, points or moments that are really different?
+3. Does everything belong?
+4. Does it finish?
+
+Choose the first "no", and work on only that. Capitals and spelling come afterwards, in the editing pass.
+
 ## Try it yourself
 
 1. Is it revising or editing: adding what the soup smelled like? Changing *i* to *I*?

@@ -48,6 +48,22 @@ Think out loud: "I see *but*, so the two halves are different. One half is *bare
 - **Reading a compound the wrong way round.** We read from left to right, so the first word feels like the main one, and a *bookshelf* becomes a sort of book. Ask, "Is it a kind of book or a kind of shelf?"
 - **Taking the first meaning in the dictionary.** The first one looks official. Try each meaning in the sentence, aloud. A baseball *bat* with wings soon sorts itself out.
 
+## What a good answer sounds like
+
+You ask, "What does *scalding* mean in the soup sentence?"
+
+- **Good:** "Very hot. It says *but it was barely warm*, so it's the opposite." The meaning, with the clue.
+- **Nearly:** "Hot." Right direction. Ask, "How hot? Which words tell you?"
+- **Not yet:** "Warm." They took the nearest word. Circle *but*, and ask what it does.
+
+You ask, "What's the difference between *annoyed* and *furious*?"
+
+- **Good:** "They're both mad, but furious is a lot more. I'm annoyed when my sister hums."
+- **Nearly:** "Furious is worse." Ask, "When would you be only annoyed?"
+- **Not yet:** "They're the same." Act out each one, and ask them which you were.
+
+A sentence using the word should show its meaning. "He was furious when the dog ate his cake" does. "He was furious" could be about anything.
+
 ## Try it yourself
 
 1. "Unlike his chatty sister, Theo was reserved." What does *reserved* probably mean here?

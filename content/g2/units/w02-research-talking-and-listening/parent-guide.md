@@ -58,6 +58,22 @@ Think out loud: "What do I remember? I've seen geese do it in the fall. That's s
 - **Copying sentences from the source.** The book says it better than they can, so why change it? Shut the book and say, "Tell me." Then write down what they said.
 - **Writing down every interesting fact.** Penguins are fascinating in all directions. Keep the question in sight and ask of each fact, "Does this help answer it?" Good leftovers can start the next project.
 
+## What a good answer sounds like
+
+Dad says, "Let's go early." Mia says, "I want to swim." It's your child's turn.
+
+- **Good:** "Dad wants to go early and Mia wants to swim, so we could swim first." It uses both.
+- **Nearly:** "I agree with Mia." Ask, "Because...? And what about Dad's idea?"
+- **Not yet:** "I want pizza." Say, "Hold on to that one. What did Mia just say?"
+
+They write a note from the bird book.
+
+- **Good:** *front bird makes it easier for the others (bird book)*. Short, their own words, and where it came from.
+- **Nearly:** the same note, with no source. Ask, "Where will we look if we want to check?"
+- **Not yet:** a whole sentence copied out. Shut the book and say, "Tell me."
+
+**To mark a report**, ask: does it answer the question? Are there facts from more than one place? Could I tell which place?
+
 ## Try it yourself
 
 1. Ana says, "Let's paint." Ben says, "I want to be outside." Make a comment that links to both.

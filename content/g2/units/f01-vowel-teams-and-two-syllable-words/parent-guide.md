@@ -52,6 +52,22 @@ Think out loud: "I see ow. It's a team with two sounds. I'll try the snow sound 
 - **Using short vowels everywhere in long words.** Last year's two-part words, like *napkin*, mostly had short vowels. Look at each part on its own. Is there a team, a silent e or an open door?
 - **Spelling by ear alone: *boi, lite, coyn*.** The sound is right, and nothing sounds wrong when they read it back. Say so, then ask, "Is the sound in the middle or at the end?"
 
+## What a good answer sounds like
+
+They read *crown*.
+
+- **Good:** "Crone... no, crown!" Trying both sounds is just what you want.
+- **Nearly:** "Crone," fixed when you ask, "Is that a word that fits?"
+- **Not yet:** "Corn," from a quick look. Cover the word, and uncover *cr*, then *ow*, then *n*.
+
+They read *tiger*.
+
+- **Good:** "Ti... ger. Tiger."
+- **Nearly:** "Tig-er," with a short i. The method is right. Say, "Move the split, and let the i say its name."
+- **Not yet:** "Tie... I can't." Mark the two vowels for them and put a line before the g.
+
+They write *coin*. *Coin* is good. *Coyn* is nearly: the sound is right and the place is wrong. *Con* isn't there yet, because the vowel sound has gone.
+
 ## Try it yourself
 
 1. Why is the e long in *she* and short in *shed*?

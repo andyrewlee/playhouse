@@ -56,6 +56,18 @@ Think out loud: "*Dev tugged / at the old drawer.* I keep *the old drawer* toget
 - **Reading a sensible word that isn't there, such as *tank* for *aquarium*.** They're following the meaning, and that's worth praising. Then ask, "Does it look right? What letter does it start with?"
 - **Finding out too late that it was a question.** The clue comes at the end of the line, after the voice has already gone flat. Let them look ahead at the end mark before they begin.
 
+## What a good answer sounds like
+
+They read the piece about Dev and the drawer.
+
+- **Good:** "Dev tugged / at the old drawer." The words come in small groups, and he sounds fed up on *It's stuck*. One or two slips, fixed alone, are fine.
+- **Nearly:** The words are right, but they come one / at / a / time, or all in one voice. Read a line, and have them echo it.
+- **Not yet:** "He gave it one more pill," and on they go. Wait for the end of the sentence, then ask, "Did that make sense?"
+
+If more than about one word in ten is hard, choose an easier page.
+
+When you ask what happened, "He pulled and the socks went everywhere!" is good. "It was about a drawer" is nearly there: ask, "What about it?" A shrug means the reading took all their effort. Read it to them, then let them try.
+
 ## Try it yourself
 
 1. Which is the better way to group it: *The cat sat on / the warm step* or *The cat sat / on the warm step*?
