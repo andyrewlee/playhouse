@@ -10,9 +10,9 @@ Most mistakes with big numbers happen in subtraction, because regrouping runs th
 
 ## Prep
 
-About 15 minutes, once.
+About 5 minutes if you have the disks from unit 3, 15 if not.
 
-- Make play bills: cut scrap paper into about 70 small rectangles. Write 1,000 on 16 of them, 100 on 18, 10 on 18 and 1 on 18. Keep them in four piles: this is the bank.
+- Play bills: the paper disks from unit 3 will do. Call each one a bill. No disks? Cut scrap paper into about 70 small rectangles. Write 1,000 on 16 of them, 100 on 18, 10 on 18 and 1 on 18. Keep them in four piles: this is the bank.
 - Grid paper, a pencil and a colored pencil.
 - Write 9,315 - 4,768 = 5,453 large on a sheet of paper, as if it were your own quick work.
 - Write ten subtraction problems on index cards for the game, four to six digits, some needing trades and some not (such as 98,765 - 43,210 and 526,384 - 173,592).

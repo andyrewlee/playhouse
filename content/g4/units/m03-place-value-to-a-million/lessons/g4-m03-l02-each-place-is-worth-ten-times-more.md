@@ -12,7 +12,7 @@ This one idea is the engine of our whole number system. It is why we need only t
 
 About 15 minutes, once.
 
-- Make paper place-value disks: about 12 for each of 1, 10, 100, 1,000, 10,000 and 100,000, with the value written on each. They needn't be round. Fold a sheet of paper into small boxes, let your child write the numbers, and cut along the folds. Keep them for units 4 and 6.
+- Make paper place-value disks: about 15 each of 1, 10, 100, 1,000, 10,000 and 100,000. They needn't be round. For each value, fold a sheet of paper into 16 boxes, let your child write the number in each, and cut along the folds. Keep them for units 4 and 6.
 - Have a one-dollar bill and 10 dimes in your pocket for the hook.
 - Have the place-value chart and digit cards from lesson 1, two dice, paper and a pencil.
 - For the penny project: 10 pennies and a ruler.
