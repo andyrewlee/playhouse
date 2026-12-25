@@ -504,8 +504,13 @@
 			transform 0.45s ease;
 	}
 	.sp-choices .sp-choice {
-		width: clamp(var(--tap), 20vw, 200px);
-		height: clamp(var(--tap), 20vw, 200px);
+		width: clamp(var(--tap), min(20vw, 24vh), 200px);
+		height: clamp(var(--tap), min(20vw, 24vh), 200px);
+	}
+	/* A number to choose sits under the things to count, so on a low window it leaves room for Help and Next. */
+	.sp-choices .sp-choice:has(> .pic-glyph) {
+		width: clamp(var(--tap), 14vw, 150px);
+		height: clamp(var(--tap), 14vh, 150px);
 	}
 	/* A clock or a cut circle has marks to read, so it gets more room than a picture. */
 	.sp-choices .sp-choice:has(> .pic > .pic-model) {
@@ -515,6 +520,12 @@
 	}
 	.sp-choice > .pic > .pic-model {
 		max-width: none;
+	}
+	@media (max-width: 480px) {
+		.sp-choices .sp-choice:has(> .pic > .pic-model) {
+			width: 40vw;
+			padding: 4px;
+		}
 	}
 	@media (max-width: 480px) {
 		/* The bar gets a line of its own, so a child can see how far there is to go. */
