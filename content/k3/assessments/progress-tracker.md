@@ -4,6 +4,8 @@ Print this and keep it with your records. For each standard you can see where it
 
 **Results:** S = secure, D = developing, N = not yet. A standard is checked in more than one unit when it keeps growing (for example RF.K.3b, short and long vowels). Use the latest result, and remember that one score on one day is a snapshot; secure means you have seen it on more than one day.
 
+The wording is the official one. The words that need explaining are listed at the top of "Ready for 1st grade: quick-reference checklist", in this guide.
+
 Child's name: ____________________   School year: __________
 
 

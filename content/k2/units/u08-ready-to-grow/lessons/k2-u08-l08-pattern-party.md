@@ -7,7 +7,7 @@ The last math lesson of Pre-K 4 is a party. Your child has copied, extended and 
 ## Objective
 
 - **Your child:** "I can make my own pattern, say the part that repeats, and show the same pattern a new way."
-- **You:** Your child creates a repeating pattern of their choice (AB, AAB, ABB or ABC) with at least two full repeats, names its core ("red, red, blue is the part that repeats"), and translates it into another form (sounds, moves or letters) that keeps the same structure.
+- **You:** Your child creates a repeating pattern of their choice (AB, AAB, ABB or ABC) with at least two full repeats, names the part that repeats ("red, red, blue is the part that repeats"), and translates it into another form (sounds, moves or letters) that keeps the same structure.
 
 ## Why it matters
 
@@ -47,7 +47,7 @@ Patterns are not a separate Kindergarten standard in the Common Core, but they a
 **Say:** "Let's make one together. You choose: A B, A A B, A B B or A B C?"
 **Do:** If your child isn't sure, offer two: "A B, like red, blue? Or A B C, like red, blue, yellow?" Build it taking turns: you add a tile, your child adds the next.
 **Say:** "Put the window over the part that repeats. Say it."
-**Do:** Your child slides the window and says the core ("yellow star, red circle"). Help as needed; naming the core is the hardest part.
+**Do:** Your child slides the window and says the part that repeats ("yellow star, red circle"). Help as needed; naming that part is the hardest step.
 **Say:** "My turn to be a sneaky party crasher. Close your eyes." Swap two tiles. "Open! Find me and kick me out!"
 
 ### You do: your child's turn (3 min)
@@ -57,7 +57,7 @@ Patterns are not a separate Kindergarten standard in the Common Core, but they a
 **Do:** Your child turns it into moves (clap, jump, spin) or sounds (beep, boop) and you copy. Let your child be the teacher.
 **Listen for:**
 - A real repeating pattern with at least 2 full repeats.
-- The core named ("red, blue, blue").
+- The part that repeats, named ("red, blue, blue").
 - Moves that match (two of the same move where there are two of the same color).
 
 ### Wrap-up (1 min)
@@ -114,8 +114,8 @@ Your child builds a secret pattern behind the book wall with at least 3 full rep
 | What you might see | Why it happens | What to do |
 |---|---|---|
 | Makes a row with no repeat ("red, blue, yellow, green, red") | Thinks any row of colors is a pattern | "Read it to me. What part comes again?" Build one repeat of their idea, then copy it: "Let's make it again." |
-| Repeats the core only once | Doesn't yet know a pattern keeps going | "A pattern keeps going. Can you make it repeat again?" Aim for 2 full repeats. |
-| Names the whole row as the core | Hard to find where the unit starts and ends | Use the window: "Is the next part the same? Slide and check." |
+| Makes the part that repeats only once | Doesn't yet know a pattern keeps going | "A pattern keeps going. Can you make it repeat again?" Aim for 2 full repeats. |
+| Says the whole row is the part that repeats | Hard to find where the unit starts and ends | Use the window: "Is the next part the same? Slide and check." |
 | Moves don't match (clap, stomp, stomp for red, red, blue) | Translating is the hardest step | Point to each tile while doing each move: "Red, clap. Red, clap. Blue, stomp." |
 | AAB and ABB get mixed | Similar patterns | Say both with rhythm so the difference is heard: "red, RED, blue" vs "red, blue, BLUE". |
 
@@ -123,8 +123,8 @@ Your child builds a secret pattern behind the book wall with at least 3 full rep
 
 During You do or on Day 2:
 - Ask: "Make your own pattern. Show me the part that repeats. Now show me the same pattern with claps and stomps."
-- **Got it:** makes a pattern with at least 2 full repeats, frames or says the core, and translates it into moves or sounds with the same structure.
-- **Almost:** makes and extends a pattern but needs help to name the core or translate it.
+- **Got it:** makes a pattern with at least 2 full repeats, frames or says the part that repeats, and translates it into moves or sounds with the same structure.
+- **Almost:** makes and extends a pattern but needs help to name the part that repeats or to translate it.
 - **Not yet:** makes a row without a repeat. Go back to extending ABB and AAB patterns (k2-u05-l08) and making AB patterns (k2-u02-l08).
 Record it on the unit check sheet. It is a party, never a test.
 

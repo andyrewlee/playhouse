@@ -106,7 +106,7 @@ Make a loop card: take one train car strip, draw the part that repeats on it (re
 
 > **Say:** “This card is a loop. It says: build the part in the car, and repeat it one time for each dot. Can you run my loop? Now look at my long pattern. Can you make a short loop card that would build it?”
 
-**Look for:** Your child builds exactly one repeat per dot, finds the core unit in a long pattern and puts only that in the car, and counts the repeats correctly for the number of dots.
+**Look for:** Your child builds exactly one repeat per dot, finds the part that repeats in a long pattern and puts only that in the car, and counts the repeats correctly for the number of dots.
 
 ## Common mistakes and what to do
 
