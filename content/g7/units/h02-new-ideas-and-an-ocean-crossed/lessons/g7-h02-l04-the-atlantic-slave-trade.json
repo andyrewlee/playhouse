@@ -78,7 +78,7 @@
       {
         "type": "choose",
         "say": "Fewer than 4 in 100 captives were landed in North America. Where were most taken, and why?",
-        "options": [{"text": "To England, to work in mills"}, {"text": "To Portugal, to sail ships"}, {"text": "To Brazil and the Caribbean, to grow sugar"}, {"text": "To Canada, to trade furs"}],
+        "options": [{"text": "To England, to work in mills and big houses"}, {"text": "To Portugal, to sail ships"}, {"text": "To Brazil and the Caribbean, to grow sugar"}, {"text": "To Canada, to trade furs"}],
         "answer": 2,
         "hints": [
           "What did planters sell to Europe at a great profit?",
@@ -122,7 +122,7 @@
       {
         "type": "choose",
         "say": "Two old records say that Equiano was born in South Carolina, not in Africa. What do careful historians do?",
-        "options": [{"text": "Stop using his book."}, {"text": "Hide the records."}, {"text": "Say what isn't certain, and check what he says about the ships against other witnesses."}, {"text": "Decide that nobody can really know anything about what happened on the ships."}],
+        "options": [{"text": "Stop using his book, because one part of it is in doubt."}, {"text": "Leave the records out, so that nobody doubts him."}, {"text": "Say what isn't certain, and check his story against other witnesses."}, {"text": "Decide that nobody can really know anything about what happened on the ships."}],
         "answer": 2,
         "hints": [
           "Which parts of his story do surgeons and sailors also describe?",

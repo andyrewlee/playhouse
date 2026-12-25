@@ -118,7 +118,7 @@
       {
         "type": "choose",
         "say": "Every dolphin embryo starts to grow back limbs, which then shrink away. What makes this good evidence about ancestors?",
-        "options": [{"text": "Building legs and then losing them makes sense if the plan was inherited from animals that had them."}, {"text": "It shows that each dolphin tries to become a land animal."}, {"text": "It shows that dolphins are often ill before birth."}, {"text": "It shows that embryos of all animals are the same all the way through."}],
+        "options": [{"text": "It fits a plan inherited from ancestors that had back legs."}, {"text": "It shows that each dolphin tries to become a land animal."}, {"text": "It shows that dolphins are often ill before birth."}, {"text": "It shows that embryos of all animals are the same all the way through."}],
         "answer": 0,
         "hints": [
           "Would you expect this if dolphins had always been legless?",

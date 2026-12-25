@@ -161,7 +161,7 @@
       {
         "type": "choose",
         "say": "Which sentence should a careful writer look up before using it?",
-        "options": [{"text": "A manuscript is copied by hand."}, {"text": "The first press printed exactly 1,000 pages an hour."}, {"text": "Movable type can be used again."}, {"text": "Ink for metal type must stick to metal."}],
+        "options": [{"text": "A manuscript is a text that is copied by hand."}, {"text": "The first press printed exactly 1,000 pages an hour."}, {"text": "Movable type can be used again."}, {"text": "Ink for metal type has to be able to stick to metal."}],
         "answer": 1,
         "hints": [
           "Which ones follow from what a word means or how a thing works?",

@@ -149,7 +149,7 @@
       {
         "type": "choose",
         "say": "You move the three seconds of silence to after Pieter's lines about the gates. What does the show lose?",
-        "options": [{"text": "The facts about how the barrier's gates open and close"}, {"text": "The sound of the storm"}, {"text": "The moment that makes listeners feel the weight of the deaths"}, {"text": "Anna's memory of the attic"}],
+        "options": [{"text": "The facts about how the barrier's gates open and close"}, {"text": "The sound of the storm"}, {"text": "The moment that lets listeners feel the deaths"}, {"text": "Anna's memory of the attic"}],
         "answer": 2,
         "hints": [
           "What does the narrator say right after the silence now?",

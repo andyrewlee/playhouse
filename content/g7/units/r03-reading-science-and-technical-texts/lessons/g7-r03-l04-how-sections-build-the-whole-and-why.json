@@ -131,7 +131,7 @@
       {
         "type": "choose",
         "say": "Move The problem of the broth to the end of the article. What goes wrong?",
-        "options": [{"text": "The article gets too long."}, {"text": "Readers meet the bent, open neck without knowing why it was needed."}, {"text": "Readers never learn who Redi was or what he did with meat."}, {"text": "The results no longer match the procedure."}],
+        "options": [{"text": "The article gets too long."}, {"text": "Readers won't know why the neck was bent and left open."}, {"text": "Readers never learn who Redi was or what he did with meat."}, {"text": "The results no longer match the procedure."}],
         "answer": 1,
         "hints": [
           "What does that section prepare you for?",
@@ -141,7 +141,7 @@
       {
         "type": "choose",
         "say": "Which detail would help a reader most to judge whether Pasteur's test was fair?",
-        "options": [{"text": "Where he was born"}, {"text": "What his flasks cost"}, {"text": "How long the article is, and who printed it"}, {"text": "How many flasks he left whole and how many he broke"}],
+        "options": [{"text": "Where he was born"}, {"text": "What his flasks cost"}, {"text": "How long the article is, and who printed it"}, {"text": "How many flasks he broke or left whole"}],
         "answer": 3,
         "hints": [
           "What would another scientist want to know before trusting the result?",

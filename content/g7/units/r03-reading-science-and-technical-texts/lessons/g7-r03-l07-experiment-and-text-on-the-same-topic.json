@@ -229,7 +229,7 @@
       {
         "type": "choose",
         "say": "Two boxes have the same size and shape. One is empty and one is full of books. From a tall building, the full one lands a little sooner. What explains it?",
-        "options": [{"text": "Air slows the empty box more, because it has less weight for its surface."}, {"text": "Gravity speeds up heavy things more, just as Aristotle taught."}, {"text": "The empty box was dropped first."}, {"text": "The text is wrong about weight."}],
+        "options": [{"text": "Air slows the empty box more, as it weighs less for its size."}, {"text": "Gravity speeds up heavy things more, just as Aristotle taught."}, {"text": "The empty box was dropped first."}, {"text": "The text is wrong about weight."}],
         "answer": 0,
         "hints": [
           "Is there air in the way?",

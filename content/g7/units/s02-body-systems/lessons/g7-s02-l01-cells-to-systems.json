@@ -96,7 +96,7 @@
       {
         "type": "choose",
         "say": "You press down on a table, and the back of your upper arm gets hard. What does that tell you?",
-        "options": [{"text": "The muscle that bends the elbow is pushing."}, {"text": "A different muscle pulls to straighten the elbow."}, {"text": "The bone is swelling."}, {"text": "Muscles can push if they are strong enough."}],
+        "options": [{"text": "The muscle that bends the elbow is pushing."}, {"text": "Another muscle pulls to straighten the arm."}, {"text": "The bone is swelling."}, {"text": "Muscles can push if they are strong enough."}],
         "answer": 1,
         "hints": [
           "Which side gets hard when you bend your elbow?",

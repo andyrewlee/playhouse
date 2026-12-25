@@ -95,7 +95,7 @@
       {
         "type": "choose",
         "say": "A load of salt sold for about 9 mithqals in Walata and about 27 in the king's city. How did the price change on the way?",
-        "options": [{"text": "It rose by 18 times."}, {"text": "It fell to one third."}, {"text": "It rose by 27 times."}, {"text": "It became three times as high."}],
+        "options": [{"text": "It rose to 18 times as high."}, {"text": "It fell to one third of that."}, {"text": "It rose to 27 times as high."}, {"text": "It became three times as high."}],
         "answer": 3,
         "hints": [
           "Which is the starting price?",

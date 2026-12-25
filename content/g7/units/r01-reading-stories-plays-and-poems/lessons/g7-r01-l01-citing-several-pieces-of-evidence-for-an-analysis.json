@@ -124,7 +124,7 @@
       {
         "type": "choose",
         "say": "Someone says, \"Walt is closing because he is tired of the store.\" Which line answers that best?",
-        "options": [{"text": "\"Every screw.\""}, {"text": "\"Count everything.\""}, {"text": "\"You wanted a summer job. It's a job.\""}, {"text": "\"The rent would have doubled.\""}],
+        "options": [{"text": "\"It's just a store, Pri.\""}, {"text": "\"The new owners want a list.\""}, {"text": "\"People buy their hammers online now.\""}, {"text": "\"The rent would have doubled.\""}],
         "answer": 3,
         "hints": [
           "What reason does the claim give? What reason does the story give?",
@@ -134,7 +134,7 @@
       {
         "type": "choose",
         "say": "Walt says \"It's just a store\" three times. Which reading fits the rest of his actions best?",
-        "options": [{"text": "He wants customers to stop coming in to say goodbye."}, {"text": "He has forgotten that he said it."}, {"text": "He is trying to talk himself into believing it."}, {"text": "He thinks stores are silly."}],
+        "options": [{"text": "He wants customers to stop coming in to say goodbye."}, {"text": "He has forgotten that he said it."}, {"text": "He is trying to talk himself into believing it."}, {"text": "He never cared much about the store or its customers."}],
         "answer": 2,
         "hints": [
           "What does he do with the clean counter and in the hug?",
@@ -170,10 +170,10 @@
         "type": "choose",
         "say": "Read the page from Dr. Jekyll and Mr. Hyde. Which set of evidence best supports this idea: Mr. Utterson is kind under a cold surface?",
         "options": [
-          {"text": "He is lean and long, and his face is rugged."},
+          {"text": "He is lean and long, and his face is rugged and stern."},
           {"text": "He likes the theater, but he hasn't gone for twenty years."},
           {"text": "He never smiles, and he says little."},
-          {"text": "He helps people and doesn't scold, and he never changes toward those in trouble."}
+          {"text": "He helps more than he scolds, and he treats people the same."}
         ],
         "answer": 3,
         "hints": [

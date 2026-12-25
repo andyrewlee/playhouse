@@ -95,7 +95,7 @@
       {
         "type": "choose",
         "say": "\"Germs alone explain the great loss of life.\" What does that sentence leave out?",
-        "options": [{"text": "That the weather changed"}, {"text": "That horses ate the crops"}, {"text": "That forced labor, war and hunger also killed people, and made sickness worse"}, {"text": "That potatoes were taken to Europe"}],
+        "options": [{"text": "That many people in Mexico lived in big cities"}, {"text": "That the Spanish brought horses and wheat as well"}, {"text": "That forced labor, war and hunger killed people too"}, {"text": "That potatoes and corn were taken to Europe"}],
         "answer": 2,
         "hints": [
           "What did people do to people in the mines and on the farms?",

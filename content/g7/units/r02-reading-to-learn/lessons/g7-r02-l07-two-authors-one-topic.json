@@ -161,7 +161,7 @@
       {
         "type": "choose",
         "say": "Someone says, \"The authors disagree, so one must have the facts wrong.\" What is the best reply?",
-        "options": [{"text": "False. They share facts but choose and word them differently."}, {"text": "True. Two opposite conclusions can't share facts."}, {"text": "True. Marsh got the 4 percent wrong."}, {"text": "False. History has no facts, only opinions."}],
+        "options": [{"text": "False. They chose and worded the facts differently."}, {"text": "True. Two opposite conclusions can't share facts."}, {"text": "True. Marsh got the 4 percent wrong."}, {"text": "False. History has no facts, only people's opinions."}],
         "answer": 0,
         "hints": [
           "Do the cost and the number of workers match in the two texts?",

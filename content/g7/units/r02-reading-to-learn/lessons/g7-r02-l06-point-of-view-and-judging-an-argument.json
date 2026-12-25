@@ -134,7 +134,7 @@
       {
         "type": "choose",
         "say": "The bird number is true. Which fact would make it fit her second reason much better?",
-        "options": [{"text": "How many different kinds of birds fly over Millbrook at night in spring and fall"}, {"text": "How tall the buildings are"}, {"text": "How many birds are harmed where streetlights are bright compared with where they are shielded"}, {"text": "How many birds live in Millbrook"}],
+        "options": [{"text": "How many different kinds of birds fly over Millbrook at night in spring and fall"}, {"text": "How tall the buildings are"}, {"text": "How many birds are harmed near bright lights and near shielded ones"}, {"text": "How many birds live in Millbrook"}],
         "answer": 2,
         "hints": [
           "What does she need to prove about streetlights?",
@@ -162,7 +162,7 @@
         "options": [
           {"text": "It gives too many facts."},
           {"text": "It is about stars and not about money."},
-          {"text": "It comes at the end of the piece."},
+          {"text": "It comes at the end, after all the other reasons."},
           {"text": "It speaks for everyone without asking anyone."}
         ],
         "answer": 3,

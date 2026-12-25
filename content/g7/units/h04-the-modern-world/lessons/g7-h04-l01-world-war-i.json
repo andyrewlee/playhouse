@@ -118,7 +118,7 @@
       {
         "type": "choose",
         "say": "Germany planned to beat France fast, before Russia was ready. Why did that plan make peace harder once Russia called up its army?",
-        "options": [{"text": "It meant that Russia had already lost."}, {"text": "It meant that France would have to join the German side."}, {"text": "It gave everybody more time to talk."}, {"text": "Every day that Germany waited seemed to bring its defeat nearer."}],
+        "options": [{"text": "It meant that Russia had already lost."}, {"text": "It meant that France would have to join the German side."}, {"text": "It gave everybody more time to talk."}, {"text": "Each day of waiting seemed to bring defeat nearer."}],
         "answer": 3,
         "hints": [
           "What did the plan need Russia to be?",

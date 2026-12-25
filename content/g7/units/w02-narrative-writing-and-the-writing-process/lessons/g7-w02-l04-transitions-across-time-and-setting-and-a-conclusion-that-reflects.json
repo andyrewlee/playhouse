@@ -143,7 +143,7 @@
       {
         "type": "choose",
         "say": "Which transition clause shows that two things happen at the same time in different places?",
-        "options": [{"text": "After the bell rang, Lily went outside."}, {"text": "When he was four, Kofi broke a string."}, {"text": "Before the show, Kofi ate a sandwich."}, {"text": "While the judges argued in the hall, Kofi tuned his guitar."}],
+        "options": [{"text": "After the bell rang, Lily went outside to wait."}, {"text": "When he was four, Kofi broke a string."}, {"text": "Before the show, Kofi ate a sandwich in the hall."}, {"text": "While the judges met upstairs, Kofi tuned up outside."}],
         "answer": 3,
         "hints": [
           "How many places are in each sentence?",

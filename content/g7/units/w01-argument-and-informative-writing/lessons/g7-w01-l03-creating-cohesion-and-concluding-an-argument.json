@@ -114,7 +114,7 @@
       {
         "type": "choose",
         "say": "Which sentence joins the ideas with a clause that has its own subject and verb?",
-        "options": [{"text": "In addition, bright signs waste power."}, {"text": "Because of the cost, some shops say no."}, {"text": "Because bright signs use power all night, bills go up."}, {"text": "For this reason, bills go up."}],
+        "options": [{"text": "In addition, bright signs waste power."}, {"text": "Because of the high cost, some shops say no to it."}, {"text": "Because bright signs run all night, bills go up."}, {"text": "For this reason, bills go up."}],
         "answer": 2,
         "hints": [
           "What comes right after the link in each one?",

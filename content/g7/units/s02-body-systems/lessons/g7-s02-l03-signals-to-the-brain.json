@@ -115,7 +115,7 @@
       {
         "type": "choose",
         "say": "Henry got better at tracing a star each day but never remembered trying it. What does this show?",
-        "options": [{"text": "He was only pretending to forget."}, {"text": "Skills and events are stored in different ways."}, {"text": "Memory is kept in the hands."}, {"text": "Practice works only if you forget it."}],
+        "options": [{"text": "He was only pretending to forget."}, {"text": "Skills and events are stored separately."}, {"text": "Memory is kept in the hands."}, {"text": "Practice works only if you forget it."}],
         "answer": 1,
         "hints": [
           "What had he kept from the day before? What had he lost?",

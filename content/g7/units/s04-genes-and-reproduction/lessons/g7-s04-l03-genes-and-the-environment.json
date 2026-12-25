@@ -123,7 +123,7 @@
       {
         "type": "choose",
         "say": "Seedlings from a closet are pale. After three days in the window they are green, but still long and thin. What does the green prove?",
-        "options": [{"text": "That they had genes for making green all along"}, {"text": "That light gave them new genes"}, {"text": "That the closet had harmed their genes"}, {"text": "That green comes from the water"}],
+        "options": [{"text": "That they had the genes for green all along"}, {"text": "That light gave them new genes for color"}, {"text": "That the closet had harmed their genes"}, {"text": "That green comes from the water"}],
         "answer": 0,
         "hints": [
           "Did anything add instructions to their cells?",

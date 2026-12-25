@@ -496,7 +496,7 @@
         "look": {"model": {"kind": "scatter", "x": {"name": "minutes", "max": 60, "step": 10}, "y": {"name": "open mug, °C", "max": 80, "step": 20}, "points": [{"x": 0, "y": 70}, {"x": 10, "y": 57}, {"x": 20, "y": 48}, {"x": 30, "y": 41}, {"x": 40, "y": 36}, {"x": 50, "y": 32}, {"x": 60, "y": 29}], "join": true}},
         "options": [
           {"text": "Its line ends at 29°C."},
-          {"text": "Its line is steep at first and nearly flat later."},
+          {"text": "Its line starts steep and then flattens."},
           {"text": "Its line starts at 70°C."},
           {"text": "Its line never touches the bottom axis."}
         ],

@@ -113,7 +113,7 @@
       {
         "type": "choose",
         "say": "You put sugar and also an extra packet of yeast in bottle A. Balloon A grows more. What can you conclude?",
-        "options": [{"text": "Sugar made the difference."}, {"text": "You can't tell which change made the difference."}, {"text": "Extra yeast made the difference."}, {"text": "Bottle B's yeast was dead."}],
+        "options": [{"text": "Sugar made the difference."}, {"text": "You can't tell which change did it."}, {"text": "The extra yeast made the difference."}, {"text": "Bottle B's yeast was dead."}],
         "answer": 1,
         "hints": [
           "How many things are different between the two bottles now?",

@@ -69,7 +69,7 @@
       {
         "type": "choose",
         "say": "Which sentence says what the Holocaust was?",
-        "options": [{"text": "A battle between two armies in the Second World War"}, {"text": "The harm that the war did to every city in Europe"}, {"text": "A sickness that spread through the ghettos"}, {"text": "The planned murder of six million Jewish people by Nazi Germany and its helpers"}],
+        "options": [{"text": "The hardest battle of the Second World War, fought between Germany and Russia"}, {"text": "The damage that bombs and fires did to cities all over Europe during the war"}, {"text": "A sickness that spread through the ghettos"}, {"text": "The planned murder of six million Jewish people by Nazi Germany and its helpers"}],
         "answer": 3,
         "hints": [
           "Were the people who were murdered soldiers?",
@@ -139,7 +139,7 @@
       {
         "type": "choose",
         "say": "Somebody online says, \"Nobody can really know what happened.\" Which answer is the strongest?",
-        "options": [{"text": "Everybody knows that it happened."}, {"text": "We know from the killers' own papers, from hidden diaries, from survivors and from population counts, and they agree."}, {"text": "One long and famous book says that it happened, so there is no need to look at anything else."}, {"text": "You shouldn't ask about it."}],
+        "options": [{"text": "Everybody knows that it happened, so nobody needs to prove it."}, {"text": "We do know, from the killers' own papers, hidden diaries, survivors and population counts."}, {"text": "One long and famous book says that it happened, so there is no need to look at anything else."}, {"text": "You shouldn't ask about it, because it is too sad to discuss."}],
         "answer": 1,
         "hints": [
           "Which answer names its evidence?",

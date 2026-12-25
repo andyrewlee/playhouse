@@ -137,7 +137,7 @@
       {
         "type": "choose",
         "say": "The average drop was less than one degree. Which quote explains best why it still did so much harm?",
-        "options": [{"text": "\"That sounds small\""}, {"text": "\"Some people blamed dark spots\""}, {"text": "\"News traveled slowly\""}, {"text": "\"some places had stretches of weather far colder than normal, at exactly the time crops needed warmth\""}],
+        "options": [{"text": "\"Average temperatures around the world dropped by less than one degree Celsius.\""}, {"text": "\"Some people blamed dark spots that had been seen on the face of the sun.\""}, {"text": "\"Rain washes ash out of the lower air within days or weeks\""}, {"text": "\"far colder than normal, at exactly the time crops needed warmth to grow\""}],
         "answer": 3,
         "hints": [
           "Does an average tell you about every place and every week?",

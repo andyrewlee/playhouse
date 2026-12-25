@@ -136,7 +136,7 @@
       {
         "type": "choose",
         "say": "A section explains how a lock lifts a boat from low water to high water. What would teach it best?",
-        "options": [{"text": "a list of famous canals"}, {"text": "a photo of a captain at the wheel of a boat"}, {"text": "a song about boats"}, {"text": "a short animation of the water rising in the lock"}],
+        "options": [{"text": "a list of famous canals and the years they opened"}, {"text": "a photo of a captain at the wheel of a boat"}, {"text": "a song about boats"}, {"text": "a short animation of the water rising in the lock"}],
         "answer": 3,
         "hints": [
           "What is hard to picture from words alone here?",

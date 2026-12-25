@@ -158,7 +158,7 @@
       {
         "type": "choose",
         "say": "\"Because the river had flooded.\" Which change turns this into a full sentence?",
-        "options": [{"text": "Because the river had flooded, the road closed."}, {"text": "Because the river had flooded the road."}, {"text": "Because of the river that had flooded."}, {"text": "The river, because it had flooded."}],
+        "options": [{"text": "Because the river had flooded, the road closed."}, {"text": "Because the river had flooded the road near town."}, {"text": "Because of the river that had flooded that week."}, {"text": "The river, because it had flooded."}],
         "answer": 0,
         "hints": [
           "What are you still waiting to hear?",

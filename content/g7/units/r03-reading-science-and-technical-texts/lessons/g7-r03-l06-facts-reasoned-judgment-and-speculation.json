@@ -202,7 +202,7 @@
       {
         "type": "choose",
         "say": "Which headline is accurate?",
-        "options": [{"text": "Evidence points to flies as the best explanation for stripes"}, {"text": "Mystery solved: flies gave zebras their stripes"}, {"text": "Scientists have no clue why zebras are striped"}, {"text": "Stripes keep zebras cool, new test shows"}],
+        "options": [{"text": "Flies best explain stripes, the evidence suggests"}, {"text": "Mystery solved: flies gave zebras their stripes"}, {"text": "Scientists have no clue why zebras are striped"}, {"text": "Stripes keep zebras cool, new test shows"}],
         "answer": 0,
         "hints": [
           "Which headlines sound more certain than the article?",

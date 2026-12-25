@@ -103,7 +103,7 @@
       {
         "type": "choose",
         "say": "Which link in the chain does the article state outright?",
-        "options": [{"text": "Being variolated made Jenner want to be a doctor."}, {"text": "Montagu's daughter told Jenner about variolation."}, {"text": "Mather learned the method from Montagu."}, {"text": "Mather persuaded a doctor to try what Onesimus had described."}],
+        "options": [{"text": "Being variolated made Jenner want to be a doctor."}, {"text": "Montagu's daughter told Jenner about variolation."}, {"text": "Mather learned the method from Montagu."}, {"text": "Mather got a doctor to try what Onesimus described."}],
         "answer": 3,
         "hints": [
           "Can you put your finger on the sentence for each one?",
@@ -113,7 +113,7 @@
       {
         "type": "choose",
         "say": "Others had heard the milkmaid saying too. What did Jenner do that changed it from a saying into a proven method?",
-        "options": [{"text": "He was the first person to notice cowpox."}, {"text": "He told many more farmers and milkmaids about it."}, {"text": "He tested it, repeated the test and published the results."}, {"text": "He gave it a Latin name."}],
+        "options": [{"text": "He was the first person to notice cowpox."}, {"text": "He told many more farmers and milkmaids about the saying."}, {"text": "He tested it more than once and published the results."}, {"text": "He gave it a Latin name."}],
         "answer": 2,
         "hints": [
           "What does the article say that no one had done before?",

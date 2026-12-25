@@ -138,7 +138,7 @@
       {
         "type": "choose",
         "say": "You want to judge how important the Haitian Revolution was. Which question helps most?",
-        "options": [{"text": "What was the weather on the first night?"}, {"text": "How many letters are in Toussaint's name?"}, {"text": "Whose lives did it change, far away as well as near, and for how long?"}, {"text": "Which general had the best horse?"}],
+        "options": [{"text": "What was the weather like on the night it began?"}, {"text": "How many days did each of the battles last?"}, {"text": "Whose lives did it change, near and far, and for how long?"}, {"text": "Which general won the most battles with the fewest men?"}],
         "answer": 2,
         "hints": [
           "What does \"important\" mean: to whom, and how much?",

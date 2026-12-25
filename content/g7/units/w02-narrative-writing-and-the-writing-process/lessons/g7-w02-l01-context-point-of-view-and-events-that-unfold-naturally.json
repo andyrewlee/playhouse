@@ -139,7 +139,7 @@
       {
         "type": "choose",
         "say": "Mina's kite is stuck in a tree before the contest. Which event grows out of a choice?",
-        "options": [{"text": "A strong wind blows the kite down."}, {"text": "The contest is put off for a week."}, {"text": "Mina trades her lunch for a ride on her brother's shoulders."}, {"text": "A stranger walks by and gives her a much better kite."}],
+        "options": [{"text": "A strong wind blows the kite down."}, {"text": "The contest is put off for a week because of rain."}, {"text": "Mina trades her lunch for a boost from her brother."}, {"text": "A stranger walks by and gives her a much better kite."}],
         "answer": 2,
         "hints": [
           "Ask of each event, \"Who chose this?\"",

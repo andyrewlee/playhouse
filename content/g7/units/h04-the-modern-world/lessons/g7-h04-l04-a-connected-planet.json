@@ -91,7 +91,7 @@
       {
         "type": "choose",
         "say": "The Soviet planners weren't stupid, and the cotton was real. What was wrong with how they decided?",
-        "options": [{"text": "They counted the gain in cotton, and gave little weight to what others would lose."}, {"text": "They planted the wrong color of cotton."}, {"text": "They didn't know where the two rivers ran or which sea they ended in."}, {"text": "They asked too many fishing families."}],
+        "options": [{"text": "They gave little weight to what other people would lose."}, {"text": "They planted cotton, which nobody wanted to buy."}, {"text": "They didn't know where the two rivers ran or which sea they ended in."}, {"text": "They let fishing families decide where the canals went."}],
         "answer": 0,
         "hints": [
           "Who got the cotton, and who got the dust?",
@@ -116,7 +116,7 @@
       {
         "type": "choose",
         "say": "Bangladesh sews a large share of the world's clothes. Which reason is about people and their skills, not about the land?",
-        "options": [{"text": "It is flat, with many rivers."}, {"text": "It has heavy rain for part of the year, and wide, flat fields."}, {"text": "It has a very old tradition of making cloth, and many trained workers."}, {"text": "It is warm all year."}],
+        "options": [{"text": "It is flat, with many rivers."}, {"text": "It has heavy rain for part of the year, and wide, flat fields."}, {"text": "It has an old tradition of making cloth, and skilled workers."}, {"text": "It is warm all year."}],
         "answer": 2,
         "hints": [
           "Which of these would still be true if nobody lived there?",

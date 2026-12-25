@@ -146,7 +146,7 @@
       {
         "type": "choose",
         "say": "In shot 5, Mr. Fenwick's near-smile is sharp, and Leo is a blur behind him. What can this one shot do that Part 1 can't?",
-        "options": [{"text": "Tell us Mr. Fenwick's whole past"}, {"text": "Let us hear what Leo is thinking"}, {"text": "Show his warmth at the same moment Leo misses it"}, {"text": "Prove that Leo was right to be afraid"}],
+        "options": [{"text": "Tell us Mr. Fenwick's whole past"}, {"text": "Let us hear what Leo is thinking"}, {"text": "Show his warmth just as Leo misses it"}, {"text": "Prove that Leo was right to be afraid"}],
         "answer": 2,
         "hints": [
           "Who tells Part 1? What does he fail to see?",

@@ -107,7 +107,7 @@
       {
         "type": "choose",
         "say": "Suenaga fought bravely, but no official had written it down. Why did he sell his horses to reach the shogun's headquarters?",
-        "options": [{"text": "He wanted to leave the shogun's service and live as a farmer."}, {"text": "He was ordered to pay a fine."}, {"text": "Only deeds that were reported earned a reward, and he lived on rewards."}, {"text": "He wanted to see the city."}],
+        "options": [{"text": "He wanted to leave the shogun's service and live as a farmer."}, {"text": "He was ordered to pay a fine."}, {"text": "Only reported deeds earned a reward, and he needed one."}, {"text": "He wanted to see the city."}],
         "answer": 2,
         "hints": [
           "What did the shogun owe a samurai who served?",
@@ -127,7 +127,7 @@
       {
         "type": "choose",
         "say": "The Mongols were beaten, but there was no new land to hand out. Why was that dangerous for the shogun?",
-        "options": [{"text": "The land would have been too wet to farm."}, {"text": "The farmers would have had to pay less."}, {"text": "The emperor would have lost his throne."}, {"text": "Fighters who got no reward had less reason to stay loyal."}],
+        "options": [{"text": "The land would have been too wet to farm."}, {"text": "The farmers would have had to pay less."}, {"text": "The emperor would have lost his throne in Kyoto."}, {"text": "Unpaid fighters had less reason to stay loyal."}],
         "answer": 3,
         "hints": [
           "What were the two sides of the bargain?",

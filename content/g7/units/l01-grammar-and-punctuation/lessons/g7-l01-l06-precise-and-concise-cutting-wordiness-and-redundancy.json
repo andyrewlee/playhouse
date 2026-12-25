@@ -145,7 +145,7 @@
       {
         "type": "choose",
         "say": "In the orbiter article, why does the writer name newton-seconds and pound-force seconds?",
-        "options": [{"text": "The reader has to know which two units got mixed up."}, {"text": "They make the article sound more scientific."}, {"text": "They make the article longer."}, {"text": "Readers already know these words well."}],
+        "options": [{"text": "The reader has to know which units got mixed up."}, {"text": "They make the article sound more scientific."}, {"text": "They make the article longer."}, {"text": "Readers already know these words well from math class."}],
         "answer": 0,
         "hints": [
           "What would the article lose if it said only \"different units\"?",
@@ -155,7 +155,7 @@
       {
         "type": "choose",
         "say": "Which sentence tells most exactly what went wrong with the orbiter's software?",
-        "options": [{"text": "Something was off with the numbers."}, {"text": "The program made mistakes in its multiplying."}, {"text": "The computers were too old and slow."}, {"text": "One program gave numbers in one unit, and the other read them as another unit."}],
+        "options": [{"text": "Something was off with the numbers."}, {"text": "The program made mistakes in its multiplying and adding."}, {"text": "The computers were too old and slow."}, {"text": "One program's numbers were in a unit the other didn't expect."}],
         "answer": 3,
         "hints": [
           "Look back at the paragraph about the two teams. Did the software do its arithmetic correctly?",

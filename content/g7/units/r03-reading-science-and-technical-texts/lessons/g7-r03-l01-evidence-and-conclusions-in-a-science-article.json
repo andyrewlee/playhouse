@@ -117,7 +117,7 @@
       {
         "type": "choose",
         "say": "What does cooler fall air do, according to the article?",
-        "options": [{"text": "It paints the leaf red."}, {"text": "It is one of the signals to stop making chlorophyll."}, {"text": "It freezes the green pigment inside the leaf."}, {"text": "It makes carotenoids form."}],
+        "options": [{"text": "It paints the leaf red."}, {"text": "It signals trees to stop making chlorophyll."}, {"text": "It freezes the green pigment inside the leaf."}, {"text": "It makes carotenoids form."}],
         "answer": 1,
         "hints": [
           "Find \"signals\" in the article. What do trees do when they get them?",
@@ -137,7 +137,7 @@
       {
         "type": "choose",
         "say": "Which sentence reports the sunscreen idea accurately?",
-        "options": [{"text": "Red pigment is sunscreen for leaves."}, {"text": "Nobody has any idea at all why some trees turn red in the fall."}, {"text": "Many scientists think that red pigment shields the leaf from strong light."}, {"text": "Leaves turn red to get more sunlight."}],
+        "options": [{"text": "Red pigment is sunscreen for leaves."}, {"text": "Nobody has any idea at all why some trees turn red in the fall."}, {"text": "Many scientists think red pigment shields leaves from light."}, {"text": "Leaves turn red to get more sunlight."}],
         "answer": 2,
         "hints": [
           "How sure do the article's words sound?",

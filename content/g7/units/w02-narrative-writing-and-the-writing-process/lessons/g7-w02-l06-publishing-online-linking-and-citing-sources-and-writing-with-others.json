@@ -108,7 +108,7 @@
       {
         "type": "choose",
         "say": "Two sources disagree about when a lighthouse was built. What should you do next?",
-        "options": [{"text": "Look for a third source close to the lighthouse, such as its museum"}, {"text": "Use the earlier date, because older is better"}, {"text": "Use the date in the middle"}, {"text": "Leave the date in and hope nobody checks"}],
+        "options": [{"text": "Look for a third source, such as the lighthouse museum"}, {"text": "Use the earlier date, because older records are better"}, {"text": "Use the date in the middle"}, {"text": "Leave the date in and hope nobody checks"}],
         "answer": 0,
         "hints": [
           "Would a guess be fair to your reader?",

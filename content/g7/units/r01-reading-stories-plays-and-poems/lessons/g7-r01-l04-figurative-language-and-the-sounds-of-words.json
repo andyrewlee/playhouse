@@ -168,9 +168,9 @@
         "say": "Read the page from Bleak House. The word \"fog\" comes again and again. What does that do?",
         "options": [
           {"text": "It shows that Dickens couldn't think of another word."},
-          {"text": "It makes the fog feel as if it's everywhere, with no way out."},
+          {"text": "It makes the fog feel as if there is no way out of it."},
           {"text": "It makes the fog seem small and far away."},
-          {"text": "It shows that only the river has fog."}
+          {"text": "It shows that the river is the only place with fog."}
         ],
         "answer": 1,
         "hints": [

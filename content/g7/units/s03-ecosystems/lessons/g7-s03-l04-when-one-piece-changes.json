@@ -121,7 +121,7 @@
       {
         "type": "choose",
         "say": "One rain tray lost 1 spoon of soil, and one lost 6. The second tray was also steeper. What can you say about the leaves that covered the first?",
-        "options": [{"text": "Leaves save 5 spoons of soil."}, {"text": "Leaves make no difference."}, {"text": "You can't tell, because the slope was different too."}, {"text": "Leaves work only on gentle slopes."}],
+        "options": [{"text": "Leaves save 5 spoons of soil."}, {"text": "Leaves make no difference."}, {"text": "You can't tell, because the slopes differed."}, {"text": "Leaves save soil only on gentle slopes."}],
         "answer": 2,
         "hints": [
           "How many things were different between the trays?",
