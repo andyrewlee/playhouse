@@ -89,91 +89,113 @@
       },
       {
         "type": "choose",
-        "say": "Which line of dialogue does a job, either revealing who the character is or moving the story forward?",
+        "say": "Which line of dialogue does the most work?",
         "options": [
           {"text": "\"Hi,\" said Marcus. \"Hi,\" said Nadia."},
-          {"text": "\"Ladies and gentlemen, the bridge that will make history,\" Marcus announced, cracking his knuckles."},
-          {"text": "\"It is Friday,\" said Ms. Okafor."}
+          {"text": "\"I'm fine,\" Amir said, checking the lock for the fifth time."},
+          {"text": "\"It is Friday,\" said Ms. Okafor."},
+          {"text": "\"I feel nervous,\" Amir said nervously."},
+          {"text": "\"What time is it?\" \"It's two.\" \"Okay.\""}
         ],
         "answer": 1,
         "hints": [
-          "Good dialogue tells us something about a character or pushes the story ahead. Which line tells us what someone is like?",
-          "Which line shows a character who loves an audience?"
-        ],
-        "praise": "Yes! In one line we learn that Marcus is confident and loves an audience, which sets up the moment he stops grinning."
+          "Cover each line. Which one would you miss?",
+          "Which one shows something about a person that the person isn't saying?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Sort each sentence from The Bridge Test: does it speed through time, or slow down a moment?",
-        "bins": [{"text": "Fast: summary"}, {"text": "Slow: scene"}],
+        "say": "Does each sentence speed through time, or slow a moment down?",
+        "bins": [{"text": "Fast"}, {"text": "Slow"}],
         "items": [
-          {"text": "The bridge had taken three weeks, two boxes of pasta and most of a bottle of glue.", "bin": 0},
-          {"text": "Nine teams went before them, and none of their bridges held more than three kilograms.", "bin": 0},
-          {"text": "Sand hissed into the bucket, and the white line in the glue grew longer.", "bin": 1},
-          {"text": "One strand of spaghetti on the left side bent outward like a bow, trembling.", "bin": 1}
+          {"text": "Nine teams went before them.", "bin": 0},
+          {"text": "Sand hissed into the bucket.", "bin": 1},
+          {"text": "For the rest of the summer, Ray mowed lawns.", "bin": 0},
+          {"text": "The ball wobbled and stopped a finger from the hole.", "bin": 1},
+          {"text": "The bridge had taken them three weeks.", "bin": 0},
+          {"text": "One strand bent outward like a bow, trembling.", "bin": 1}
         ],
         "hints": [
-          "A summary covers a lot of time in one sentence. A scene shows a few seconds up close.",
-          "Ask: does this sentence cover weeks or many turns, or only one second?"
+          "How much time goes by in the sentence: weeks, or one second?",
+          "Could you film it in one close-up shot?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which sentence shows that Nadia is nervous without naming the feeling?",
+        "say": "Which sentences show a feeling without naming it? Choose every one.",
         "options": [
           {"text": "Nadia was very, very nervous."},
-          {"text": "Nadia felt nervous about the bridge."},
-          {"text": "She carried the bridge with both hands, like a full bowl of soup, and her fingers left damp prints on the pasta."}
+          {"text": "Her fingers left damp prints on the pasta."},
+          {"text": "He was chewing the string of his hoodie."},
+          {"text": "Marcus felt worried about the crack."},
+          {"text": "She taped the drawing up, stepped back and straightened it twice."}
+        ],
+        "answer": [1, 2, 4],
+        "hints": [
+          "Which sentences never say the feeling?",
+          "Which ones could an actor do without a word?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Marcus says, \"Flexing is good,\" while he chews his hoodie string. What does the reader learn?",
+        "options": [
+          {"text": "He knows more about bridges than Nadia."},
+          {"text": "He is hungry."},
+          {"text": "He is worried but doesn't want to say so."},
+          {"text": "He wants the bridge to break."},
+          {"text": "He isn't paying attention."}
         ],
         "answer": 2,
         "hints": [
-          "Showing uses actions and details. Which sentence never says the word nervous?",
-          "Which sentence lets you see Nadia's hands?"
-        ],
-        "praise": "Right. Careful hands and damp fingerprints let the reader feel the nerves without being told."
+          "Do his words and his hands say the same thing?",
+          "When people chew on something like that, how are they often feeling?"
+        ]
       },
       {
         "type": "choose",
-        "say": "When the crack appears, Nadia whispers, \"It's cracking.\" Which detail shows that Marcus is worried too, even though he says the bridge is fine?",
+        "say": "You are writing about a soccer game. Which part deserves slow motion?",
         "options": [
-          {"text": "He had stopped grinning, and he was chewing the string of his hoodie."},
-          {"text": "He bounced up from the bleachers."},
-          {"text": "He gave the crowd a thumbs-up."}
+          {"text": "the penalty kick that decides the game"},
+          {"text": "the car ride to the field"},
+          {"text": "tying shoes in the parking lot"},
+          {"text": "the first half, when nobody scores"},
+          {"text": "the coach's rules about water bottles"}
         ],
         "answer": 0,
         "hints": [
-          "Look for what Marcus does right after the crack appears, not before.",
-          "Which action is something people do when they are anxious?"
-        ],
-        "praise": "Yes. His words say 'flexing is good', but his actions say he's scared. Words and actions that don't match make a character feel real."
-      },
-      {
-        "type": "choose",
-        "say": "You are writing about a soccer game. Where should you slow down the pacing the most?",
-        "options": [
-          {"text": "The car ride to the field."},
-          {"text": "The penalty kick in the last minute that decides the game."},
-          {"text": "Putting on shin guards in the parking lot."}
-        ],
-        "answer": 1,
-        "hints": [
-          "Writers slow down the moment that matters most to the story.",
-          "Which moment would a reader most want to see up close, second by second?"
-        ],
-        "praise": "Yes. The deciding kick is the most exciting part, so it gets the most sentences. The car ride can be one sentence."
+          "What would a reader be upset to miss?",
+          "Which part could you not fit into one sentence without losing the story?"
+        ]
       },
       {
         "type": "order",
-        "say": "Put these sentences in order so the moment slows down: from a summary of time, to the scene, to a close-up detail.",
+        "say": "Put these in order so the story zooms in, from weeks to one second.",
         "items": [
-          {"text": "For three weeks, the bridge sat drying on Marcus's kitchen table."},
-          {"text": "On Friday, Ms. Okafor hooked the bucket onto the middle of the bridge."},
-          {"text": "She tipped the scoop, and sand hissed into the bucket."},
-          {"text": "A thin white line crept across the crooked joint."}
+          {"text": "For three weeks, the bridge sat drying on the table."},
+          {"text": "On Friday, they carried it into the gym."},
+          {"text": "Ms. Okafor tipped the scoop, and sand hissed."},
+          {"text": "A thin white line crept across the joint."}
         ],
         "hints": [
-          "Start with the sentence that covers the most time.",
-          "End with the sentence that zooms in on one tiny thing in one second."
+          "Which sentence covers the most time?",
+          "Which one shows the smallest thing?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which line is punctuated correctly?",
+        "options": [
+          {"text": "\"It's cracking\", she whispered."},
+          {"text": "It's cracking, \"she whispered.\""},
+          {"text": "\"It's cracking.\" She whispered."},
+          {"text": "\"It's cracking,\" she whispered."},
+          {"text": "\"It's cracking\" she whispered."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Which words did she really say? What goes around only those?",
+          "Look at the comma. Is it inside the marks or outside?"
         ]
       },
       {

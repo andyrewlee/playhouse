@@ -84,81 +84,116 @@
       },
       {
         "type": "choose",
-        "say": "With a normal 12-point font and double spacing, one page holds about 250 words. About how many words fill three pages?",
+        "say": "A double-spaced page holds about 250 words. Haruto types 25 words a minute. About how long will three pages take him, without stops?",
         "options": [
-          {"text": "About 75 words"},
-          {"text": "About 7,500 words"},
-          {"text": "About 750 words"}
+          {"text": "10 minutes"},
+          {"text": "25 minutes"},
+          {"text": "30 minutes"},
+          {"text": "75 minutes"},
+          {"text": "3 hours"}
         ],
         "answer": 2,
         "hints": [
-          "One page is about 250 words. How many is that for three pages?",
-          "Add 250 three times: 250, 500, then one more 250."
-        ],
-        "praise": "Yes. 3 × 250 = 750 words. That's why typing three pages in a sitting takes practice."
+          "First find how many words are on three pages.",
+          "How many groups of 25 are in that many words?"
+        ]
       },
       {
         "type": "sort",
-        "say": "You're sharing your story with family online. Sort each thing: fine to share, or keep private?",
+        "say": "You're putting a story in a shared document. Fine to share, or keep private?",
         "bins": [{"text": "Fine to share"}, {"text": "Keep private"}],
         "items": [
-          {"text": "The title of your story", "bin": 0},
-          {"text": "Your first name as the author", "bin": 0},
-          {"text": "A cover you drew", "bin": 0},
-          {"text": "Your home address", "bin": 1},
-          {"text": "Your password", "bin": 1},
-          {"text": "Your phone number", "bin": 1}
+          {"text": "your story's title", "bin": 0},
+          {"text": "the name of your school", "bin": 1},
+          {"text": "your first name", "bin": 0},
+          {"text": "your birthday", "bin": 1},
+          {"text": "a made-up town in your story", "bin": 0},
+          {"text": "a photo of your house", "bin": 1}
         ],
         "hints": [
-          "Ask: could a stranger use this to find me or get into my accounts?",
-          "Addresses, phone numbers and passwords always stay private."
+          "Could a stranger use it to find you?",
+          "Is the place real or invented? Is it about you or your character?"
         ]
       },
       {
         "type": "choose",
-        "say": "Your cousin wrote chapter 2 of your shared story. Which comment is kind and helpful?",
+        "say": "Your cousin's chapter jumps to an island, and you got lost. Which comment is best?",
         "options": [
-          {"text": "This chapter is boring."},
-          {"text": "I loved the part where the dog steals the map! I got lost when they jumped to the island. Could you add a transition there?"},
-          {"text": "I deleted your chapter and wrote a better one."}
+          {"text": "This chapter is confusing."},
+          {"text": "I fixed your chapter. I deleted the island."},
+          {"text": "Great job!!!"},
+          {"text": "You really need to learn how to use transitions, because nobody could follow this at all."},
+          {"text": "I loved the dog stealing the map! I got lost at the island. Could you add a transition there?"}
         ],
-        "answer": 1,
+        "answer": 4,
         "hints": [
-          "A good comment is kind and specific, and it never erases someone else's work.",
-          "Which comment has a praise and a suggestion?"
+          "Which one helps your cousin know exactly what to do?",
+          "Which one is kind, and leaves the words for your cousin to change?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A name you don't know leaves a comment: \"Click for free game coins!\" What should you do?",
+        "options": [
+          {"text": "Click it to see if it's real."},
+          {"text": "Reply and ask who they are."},
+          {"text": "Don't click or reply, and tell a grown-up."},
+          {"text": "Delete it and tell no one."},
+          {"text": "Send the link to your cousin."}
         ],
-        "praise": "Right. It names what works, points to one place to improve and leaves the words for your cousin to change."
+        "answer": 2,
+        "hints": [
+          "What might the person who left it want from you?",
+          "Who controls who can see the document? How will they know there is a problem?"
+        ]
       },
       {
         "type": "order",
-        "say": "Put the steps for taking a story from idea to published in order.",
+        "say": "Put the steps in order, from idea to published story.",
         "items": [
-          {"text": "Plan the story on an arc."},
-          {"text": "Draft it with dialogue, pacing and description."},
+          {"text": "Plan it on an arc."},
+          {"text": "Draft it."},
           {"text": "Get feedback and revise."},
           {"text": "Edit one pass at a time."},
-          {"text": "Type, format and save it."},
-          {"text": "Publish it for a real reader."}
+          {"text": "Scan it for private information."},
+          {"text": "Send it to a real reader."}
         ],
         "hints": [
-          "What do writers do before they write any sentences?",
-          "Editing for commas comes after the big changes from feedback. Publishing comes last."
+          "Why fix commas in a paragraph you might cut?",
+          "What must happen before anyone outside your home sees it?"
         ]
       },
       {
         "type": "choose",
-        "say": "A comment appears on your shared story from a name you don't know, with a link that says 'Click for free game coins!' What should you do?",
+        "say": "Your partner suggests cutting your favorite sentence. You disagree. What can you do?",
         "options": [
-          {"text": "Don't click or reply, and tell a grown-up right away."},
-          {"text": "Click the link to see if the coins are real."},
-          {"text": "Reply and ask who they are."}
+          {"text": "Delete one of your partner's sentences."},
+          {"text": "Think about why, then keep it if it helps your reader, and explain kindly."},
+          {"text": "Always do what the partner says, even when it makes the story worse."},
+          {"text": "Stop sharing your writing."},
+          {"text": "Ignore the comment and say nothing."}
         ],
-        "answer": 0,
+        "answer": 1,
         "hints": [
-          "Links from strangers can be tricks to get your information.",
-          "Who should decide what to do about a stranger in your document?"
+          "Who decides in the end? Does that mean the note is useless?",
+          "What would you want a partner to do with your suggestion?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What can you do in a story written over weeks that you can't do in a quick write? Choose every one.",
+        "options": [
+          {"text": "Get feedback and use it"},
+          {"text": "Use your imagination"},
+          {"text": "Rewrite a scene a new way after a few days"},
+          {"text": "Write about your own life"},
+          {"text": "Plan before you draft and change the plan later"}
         ],
-        "praise": "Yes. Don't click, don't reply, and tell a grown-up, who can remove the stranger and change who has access."
+        "answer": [0, 2, 4],
+        "hints": [
+          "Which ones need time to pass?",
+          "Which ones could you do in ten minutes with one pencil?"
+        ]
       },
       {
         "type": "done",

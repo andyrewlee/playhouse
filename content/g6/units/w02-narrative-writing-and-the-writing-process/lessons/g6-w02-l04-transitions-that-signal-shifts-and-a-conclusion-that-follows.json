@@ -88,80 +88,115 @@
       },
       {
         "type": "sort",
-        "say": "What does each transition signal? Sort them: the next event in order, a shift to another time, or a shift to another place.",
-        "bins": [{"text": "Next event in order"}, {"text": "Shift in time frame"}, {"text": "Shift in setting"}],
+        "say": "What does each transition signal?",
+        "bins": [{"text": "Next event"}, {"text": "Another time"}, {"text": "Another place"}],
         "items": [
           {"text": "As soon as the bell rang,", "bin": 0},
+          {"text": "When I was six,", "bin": 1},
+          {"text": "Across town,", "bin": 2},
           {"text": "A second later,", "bin": 0},
-          {"text": "When I was six, before Leo was born,", "bin": 1},
-          {"text": "Years earlier,", "bin": 1},
-          {"text": "Across town, at the wedding hall,", "bin": 2},
-          {"text": "Upstairs, in the dusty attic,", "bin": 2}
+          {"text": "Three years later,", "bin": 1},
+          {"text": "Upstairs, in the attic,", "bin": 2}
         ],
         "hints": [
-          "Ask: does this move to the very next moment, jump to a different time, or move to a different place?",
-          "Words like earlier or when I was six jump in time. Words that name a new place shift the setting."
+          "Does the story step ahead a moment, jump, or go somewhere else?",
+          "Which ones cross years? Which ones name a new spot?"
         ]
       },
       {
         "type": "choose",
-        "say": "A story is in the present, and the writer wants to jump back to a memory. Which transition signals that shift most clearly?",
+        "say": "A story is in the present. Which transition takes the reader into a memory most clearly?",
         "options": [
+          {"text": "Three summers earlier, at Camp Birchwood,"},
           {"text": "Then,"},
           {"text": "Suddenly,"},
-          {"text": "Three summers earlier, on my first day at Camp Birchwood,"}
-        ],
-        "answer": 2,
-        "hints": [
-          "A flashback goes back in time. Which transition tells the reader how far back?",
-          "Then and suddenly both move forward. Which one moves backward?"
-        ],
-        "praise": "Yes! It tells the reader exactly how far back and where, so they know they're in a memory."
-      },
-      {
-        "type": "choose",
-        "say": "Which transition is a clause, with its own subject and verb?",
-        "options": [
-          {"text": "After lunch,"},
-          {"text": "While the bucket swayed,"},
-          {"text": "Meanwhile,"}
-        ],
-        "answer": 1,
-        "hints": [
-          "A clause has a subject (who or what) and a verb (what it does). Which one has both?",
-          "Find the transition with a noun that does something."
-        ],
-        "praise": "Right. The bucket is the subject and swayed is the verb, so it's a clause."
-      },
-      {
-        "type": "order",
-        "say": "Put these transitions in time order, from earliest to latest in one day.",
-        "items": [
-          {"text": "Before the sun came up,"},
-          {"text": "By the start of first period,"},
-          {"text": "At lunch,"},
-          {"text": "As soon as the last bell rang,"},
-          {"text": "Long after dinner,"}
-        ],
-        "hints": [
-          "Which one happens while it is still dark in the morning?",
-          "Which one happens after the school day is over and the evening meal is done?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Which conclusion for The Bridge Test follows from the events of the story?",
-        "options": [
-          {"text": "Nadia and Marcus planned next year's bridge, starting with no crooked joints and a test in February."},
-          {"text": "Nadia woke up in bed. The whole contest had been a dream."},
-          {"text": "Just then, the principal announced that every team had won a trip to the beach."}
+          {"text": "Meanwhile, at the other camp,"},
+          {"text": "The next morning, after breakfast,"}
         ],
         "answer": 0,
         "hints": [
-          "A conclusion that follows ties back to what happened. Which ending connects to the crooked joint?",
-          "Which ending comes from something the characters did, not from luck or a dream?"
+          "Which ones move forward, or stay at the same moment?",
+          "Which one tells how far back, and where?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "\"When I was four, I slipped into the pool and swallowed half the water. ___ I jumped.\" The story needs to come back to the diving board. Which fits the blank?",
+        "options": [
+          {"text": "Then,"},
+          {"text": "The next day, in the car on the way home,"},
+          {"text": "When I was five,"},
+          {"text": "Now, high above the same blue water,"},
+          {"text": "Across town,"}
         ],
-        "praise": "Yes. It ties back to the crooked joint and shows both characters learning from it."
+        "answer": 3,
+        "hints": [
+          "Is the reader four years old or back in the present after your choice?",
+          "Where does the jump happen? Which choice puts us there?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which transitions are clauses, with their own subject and verb? Choose every one.",
+        "options": [
+          {"text": "After lunch,"},
+          {"text": "While the bucket swayed,"},
+          {"text": "Meanwhile,"},
+          {"text": "As soon as Mr. Ruiz opened the door,"},
+          {"text": "Later that night,"}
+        ],
+        "answer": [1, 3],
+        "hints": [
+          "Look for someone or something doing an action.",
+          "What swayed? Who opened? Can you ask that about the others?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these events in the order they really happened, not the order Blackout tells them.",
+        "items": [
+          {"text": "Grandma makes shadow animals by candlelight."},
+          {"text": "Dad leaves Sam in charge."},
+          {"text": "The power goes out."},
+          {"text": "Sam and Leo make a shadow show."},
+          {"text": "Leo asks for a blackout on purpose."}
+        ],
+        "hints": [
+          "One event is a memory. How old was Sam then?",
+          "Had Leo been born when Grandma lit the candle?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which ending follows from the story? \"Rafael borrows his brother's guitar without asking and breaks a string before the talent show.\"",
+        "options": [
+          {"text": "Rafael wins a million dollars and buys ten guitars."},
+          {"text": "Rafael wakes up. It was a dream."},
+          {"text": "A stranger walks in with a brand-new guitar."},
+          {"text": "Rafael's school cancels the show because of snow."},
+          {"text": "Rafael tells the truth, and his brother helps him fix the string."}
+        ],
+        "answer": 4,
+        "hints": [
+          "Which ending comes from something Rafael chooses to do?",
+          "Which ones are luck, or make the problem disappear?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Nadia and Marcus tie the record, and the crooked joint breaks. Which questions help a writer test the ending? Choose every one.",
+        "options": [
+          {"text": "What did the character want?"},
+          {"text": "Is the ending happy?"},
+          {"text": "Did it turn out that way because of what happened?"},
+          {"text": "What is different now?"},
+          {"text": "Is it longer than the beginning?"}
+        ],
+        "answer": [0, 2, 3],
+        "hints": [
+          "Can an ending be sad and still follow?",
+          "Which questions tie the ending back to the story's events?"
+        ]
       },
       {
         "type": "done",

@@ -88,80 +88,117 @@
       },
       {
         "type": "choose",
-        "say": "You are writing to the manager of the community pool to explain why a lifeguard chair was knocked over during your swim team practice. Which opening fits that task, audience and purpose?",
+        "say": "You must tell the pool manager how a lifeguard chair got knocked over. Which opening fits?",
         "options": [
-          {"text": "OMG you will NOT believe what happened at the pool yesterday lol."},
-          {"text": "The water glittered like a million diamonds as the chair began to tip."},
-          {"text": "Dear Ms. Romero, I am writing to explain how the lifeguard chair was knocked over during swim team practice on Tuesday."}
+          {"text": "OMG you will NOT believe what happened at the pool."},
+          {"text": "The water glittered like diamonds as the chair began to tip."},
+          {"text": "Dear Ms. Romero, I am writing to explain how the lifeguard chair fell on Tuesday."},
+          {"text": "Dear Ms. Romero, it totally wasn't our fault, so don't be mad."},
+          {"text": "To whom it may concern: chairs are heavy objects used by lifeguards."}
         ],
         "answer": 2,
         "hints": [
-          "The reader is a manager, and the purpose is to explain. Which opening sounds formal and gets to the point?",
-          "Which opening has a greeting and says exactly what the letter is about?"
-        ],
-        "praise": "Yes! It's formal, polite and clear, and it tells the manager right away what the letter is about."
+          "Who is reading, and what does that person need to know?",
+          "One is polite at first but slips. One is formal but tells nothing. Which one does the job?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Sort each sentence by its style: formal or informal.",
+        "say": "Formal, or informal?",
         "bins": [{"text": "Formal"}, {"text": "Informal"}],
         "items": [
-          {"text": "Thank you for allowing our class to visit the science museum.", "bin": 0},
-          {"text": "The experiment did not work because the temperature was too low.", "bin": 0},
-          {"text": "Dude, that museum was seriously awesome.", "bin": 1},
-          {"text": "So yeah, the experiment kind of flopped.", "bin": 1}
+          {"text": "Please let me know if you have any questions.", "bin": 0},
+          {"text": "So yeah, the experiment kind of flopped.", "bin": 1},
+          {"text": "The experiment did not work because the water was too cold.", "bin": 0},
+          {"text": "Dude, that museum was awesome.", "bin": 1},
+          {"text": "Thank you for allowing our class to visit.", "bin": 0},
+          {"text": "Can't make it tmrw, sorry!", "bin": 1}
         ],
         "hints": [
-          "Formal writing uses careful, complete sentences and no slang. Informal sounds like talking with a friend.",
-          "Look for words like dude, so yeah and kind of. Those are informal."
+          "Would you say it to a friend, or write it to someone you've never met?",
+          "Look for slang, short cuts and squeezed-together words."
         ]
       },
       {
         "type": "choose",
-        "say": "Your writing partner reads your story. Which feedback will help you revise the most?",
+        "say": "Which feedback would help a writer revise the most?",
         "options": [
-          {"text": "Why did Marco open the door if he knew the dog was outside? I got confused there."},
+          {"text": "I got lost when Marco opened the door. Didn't he know that the dog was outside?"},
           {"text": "It's good. I liked it."},
-          {"text": "You should make it longer."}
+          {"text": "You should make it longer."},
+          {"text": "You spelled necessary wrong."},
+          {"text": "I would have written about a cat, because cats are funnier than dogs."}
         ],
         "answer": 0,
         "hints": [
-          "Helpful feedback is specific: it points to one place and says what happened for the reader.",
-          "Which feedback tells you exactly where the reader got confused?"
-        ],
-        "praise": "Right. A specific question shows you exactly where to revise and why."
+          "Which one points to one place in the story?",
+          "Which one tells what happened in the reader's head?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Is it revising (changing what the writing says or how it's shaped) or editing (fixing conventions)?",
+        "say": "Revising, or editing?",
         "bins": [{"text": "Revising"}, {"text": "Editing"}],
         "items": [
-          {"text": "Add a scene where Leo finds the shoebox.", "bin": 0},
-          {"text": "Move the flashback closer to the moment Sam needs it.", "bin": 0},
-          {"text": "Cut a paragraph that doesn't connect to the problem.", "bin": 0},
+          {"text": "Move the flashback closer to the blackout.", "bin": 0},
           {"text": "Capitalize the name of the park.", "bin": 1},
-          {"text": "Add a question mark at the end of the dialogue.", "bin": 1},
-          {"text": "Fix the spelling of necessary.", "bin": 1}
+          {"text": "Tell the scene from the sister's point of view.", "bin": 0},
+          {"text": "Add a question mark after \"Can we keep her?\"", "bin": 1},
+          {"text": "Cut the paragraph about breakfast.", "bin": 0},
+          {"text": "Change \"your going\" to \"you're going.\"", "bin": 1}
         ],
         "hints": [
-          "Revising changes the content or the order. Editing fixes capitals, usage, punctuation and spelling.",
-          "Ask: would this change what happens in the story, or only how it looks on the page?"
+          "Would the reader live through something different, or only see it written correctly?",
+          "Is it a job for the first colored pencil or the checklist?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which sentence is edited correctly?",
+        "say": "\"me and my cousin seen a dog named biscuit. where is your collar i asked.\" Which edit fixes everything?",
         "options": [
-          {"text": "Me and my sister walked to the library on saturday."},
-          {"text": "My sister and I walked to the library on Saturday."},
-          {"text": "My sister and me walked to the library on Saturday."}
+          {"text": "Me and my cousin saw a dog named Biscuit. \"Where is your collar?\" I asked."},
+          {"text": "My cousin and I saw a dog named Biscuit. \"Where is your collar?\" I asked."},
+          {"text": "My cousin and I seen a dog named Biscuit. \"Where is your collar?\" I asked."},
+          {"text": "My cousin and I saw a dog named Biscuit. Where is your collar I asked."},
+          {"text": "My cousin and I saw a dog named biscuit. \"Where is your collar?\" i asked."}
         ],
         "answer": 1,
         "hints": [
-          "Days of the week start with a capital letter. Which choices have that right?",
-          "Take away my sister and read the rest: 'Me walked' or 'I walked'?"
+          "Go one pass at a time: capitals first, then I and me, then the marks around the talking.",
+          "Take the cousin away. Would you say \"me saw\" or \"I saw\"? Would you say \"I seen\"?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The reader says your ending happens too fast. Which change answers that note?",
+        "options": [
+          {"text": "Fix the comma in the last line."},
+          {"text": "Cut the last paragraph so the story is over even sooner."},
+          {"text": "Change the title."},
+          {"text": "Slow the last scene down with a line of dialogue and a detail."},
+          {"text": "Add \"The End.\""}
         ],
-        "praise": "Yes. My sister and I is the subject, and Saturday needs a capital."
+        "answer": 3,
+        "hints": [
+          "What did the reader want more of?",
+          "Which change would make the reader spend more time in that moment?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "The same flood in the kitchen, three readers. Match each line to its reader.",
+        "items": [
+          {"text": "The pipe under the sink burst at about 7 a.m."},
+          {"text": "Picture me, in socks, in a LAKE."},
+          {"text": "Pip the mouse heard a drip. Drip. Drip!"}
+        ],
+        "spots": [{"text": "a five-year-old at bedtime"}, {"text": "the plumber"}, {"text": "a friend your age"}],
+        "answer": [1, 2, 0],
+        "layout": "column",
+        "hints": [
+          "Which reader needs facts and a time?",
+          "Which line is meant to make a friend laugh, and which has short sounds to repeat?"
+        ]
       },
       {
         "type": "done",

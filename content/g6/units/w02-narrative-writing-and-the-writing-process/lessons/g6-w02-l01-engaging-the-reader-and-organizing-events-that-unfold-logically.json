@@ -89,94 +89,115 @@
       },
       {
         "type": "choose",
-        "say": "Which opening both engages and orients the reader?",
+        "say": "Which opening both hooks the reader and says who, where and when?",
         "options": [
-          {"text": "This is a story about a camping trip that went wrong. I hope you enjoy it."},
-          {"text": "Camping is a popular activity, and millions of families go every summer."},
-          {"text": "On the second night at Lake Ridley, I woke up to find our tent half full of water and my sister's sleeping bag floating."}
+          {"text": "This is a story about the worst camping trip ever. You won't believe it."},
+          {"text": "On our second night at Lake Ridley, I woke to find my sister's sleeping bag floating."},
+          {"text": "It was a dark night, and something was very, very wrong."},
+          {"text": "My name is Ana. I am twelve. I have a sister. We like camping."},
+          {"text": "Camping is popular, and millions of families go every summer."}
         ],
-        "answer": 2,
+        "answer": 1,
         "hints": [
-          "Orienting means telling who, where, when and what is going on. Which opening tells all of that?",
-          "Which opening drops the reader into a problem with real people in a real place?"
-        ],
-        "praise": "Yes! We know who (the narrator and a sister), where and when (a tent at Lake Ridley, the second night) and what just went wrong, and we want to know what happens next."
-      },
-      {
-        "type": "sort",
-        "say": "Who is telling it? Sort each sentence: first-person narrator or third-person narrator.",
-        "bins": [{"text": "First person (I, me, we)"}, {"text": "Third person (names, he, she, they)"}],
-        "items": [
-          {"text": "I slid my hand along the counter until I found the drawer.", "bin": 0},
-          {"text": "Sam slid a hand along the counter until the drawer appeared.", "bin": 1},
-          {"text": "We built a fort out of couch cushions.", "bin": 0},
-          {"text": "They built a fort out of couch cushions.", "bin": 1},
-          {"text": "Leo held up the owl, and a giant shadow spread across the wall.", "bin": 1}
-        ],
-        "hints": [
-          "A first-person narrator is a character in the story who says I or we.",
-          "Look for I or we outside of quotation marks. If neither is there, the narrator is third person."
+          "Which ones make you curious? Which ones tell you where you are?",
+          "One is exciting but could happen anywhere. One has facts but no trouble. Which one does both jobs?"
         ]
       },
       {
         "type": "order",
-        "say": "Put the events of Blackout in an order where each one leads logically to the next.",
+        "say": "Put Blackout's events in an order where each leads to the next.",
         "items": [
-          {"text": "Dad leaves Sam in charge and says Leo listens to stories better than rules."},
-          {"text": "A thunderstorm knocks out the power, and Leo starts to cry."},
-          {"text": "The flashlight gives only a weak glow, so Sam needs another way to calm Leo."},
-          {"text": "Sam remembers Grandma's shadow animals and uses Leo's cardboard animals."},
-          {"text": "The parents find both kids asleep in the fort, and Sam keeps the shoebox handy."}
+          {"text": "Dad leaves Sam in charge."},
+          {"text": "The lights go out, and Leo starts to cry."},
+          {"text": "The flashlight gives only a weak glow."},
+          {"text": "Sam remembers Grandma's shadow animals."},
+          {"text": "Leo's cardboard animals become a shadow show."}
         ],
         "hints": [
-          "Which event sets up who is there and what Sam has to do?",
-          "Each event happens because of the one before. What happens because the power goes out?"
+          "Say so or but between each pair. Which order lets you do that?",
+          "What does Sam need to have before there can be a memory about light on a wall?"
         ]
       },
       {
         "type": "choose",
-        "say": "In Blackout, which early detail is planted so the shadow show later feels logical?",
+        "say": "Dad says that Leo listens to stories better than rules. Leo drags out cardboard animals. Why did the writer put both on the first page?",
         "options": [
-          {"text": "Leo drags a shoebox of cardboard animals taped to pencils across the floor."},
-          {"text": "The wedding is two hours away."},
-          {"text": "The honey jar on the counter is sticky."}
+          {"text": "So the shadow show later feels earned, not lucky"},
+          {"text": "To show that Leo is messy"},
+          {"text": "To make the first page longer"},
+          {"text": "To show that Sam likes the animals"},
+          {"text": "To warn the reader about the storm"}
         ],
         "answer": 0,
         "hints": [
-          "The shadow show needs something to make shadows with. Which early detail gives Sam that?",
-          "Which detail makes a reader think 'Oh, that's why they were there!' when the shadows appear?"
-        ],
-        "praise": "Right. Sam calls the cardboard animals babyish at the start, so when they save the night, it feels earned, not lucky."
+          "What saves the night? What does Sam need for it?",
+          "If the animals first showed up in the dark, would you believe it?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Problem: Rosa's team bus breaks down on the way to the chess tournament. Which event does NOT unfold logically?",
+        "say": "Rosa's team bus breaks down on the way to a chess tournament. Which event does not follow?",
         "options": [
-          {"text": "The coach calls the tournament, but the first round starts in forty minutes."},
-          {"text": "Rosa remembers she left her library book at home."},
-          {"text": "So the parents in the car behind the bus drive the players the last ten miles."}
+          {"text": "But the first round starts in forty minutes."},
+          {"text": "So the coach calls the tournament desk."},
+          {"text": "So parents in the car behind take the players."},
+          {"text": "But Rosa left a library book at home."},
+          {"text": "But the last car has room for only three players."}
         ],
-        "answer": 1,
+        "answer": 3,
         "hints": [
-          "Put so or but in front of each event. Which one has nothing to do with the broken bus?",
-          "Does the library book help Rosa get to the tournament or get in her way?"
+          "Which event neither comes from the breakdown nor makes it worse?",
+          "Say each one after \"The bus broke down.\" Which one makes you ask, \"What does that have to do with it?\""
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "What could a first-person narrator tell us? Sort for a story that Leo tells in Blackout.",
+        "bins": [{"text": "Leo could tell us"}, {"text": "Leo couldn't know"}],
+        "items": [
+          {"text": "how scared he felt when the lights went out", "bin": 0},
+          {"text": "what Sam was thinking about Grandma's candle", "bin": 1},
+          {"text": "what the dark kitchen sounded like", "bin": 0},
+          {"text": "what their mom said in the car to Dad", "bin": 1},
+          {"text": "why he makes a new animal every week", "bin": 0},
+          {"text": "what happened the night before he was born", "bin": 1}
         ],
-        "praise": "Yes. The library book isn't caused by the breakdown and doesn't block Rosa, so it doesn't belong in this chain."
+        "hints": [
+          "Leo can only tell what is in his own head or what he saw and heard.",
+          "Was Leo there? If so, could he see it, or was it inside someone else's head?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Your opening feels slow, and your writing partner agrees. Which choice is trying a new approach?",
+        "say": "Dev's kite is stuck in a tall oak. A firefighter happens to drive by with a ladder. Which change makes the ending follow? Choose every one.",
+        "options": [
+          {"text": "Dev ties a rope to a stick and works the kite loose."},
+          {"text": "The firefighter arrives with a bigger truck."},
+          {"text": "In the first scene, a firefighter neighbor promises to help Dev any time."},
+          {"text": "Dev wakes up, and it was all a dream."},
+          {"text": "The wind stops for no reason."}
+        ],
+        "answer": [0, 2],
+        "hints": [
+          "Which endings come from what Dev does, or from something we met earlier?",
+          "Which ones are still only luck?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Your partner says your opening is slow. Which choice is a new approach?",
         "options": [
           {"text": "Check the spelling in the first paragraph."},
-          {"text": "Begin with a line of dialogue at the moment the problem hits, and fill in the context after."},
-          {"text": "Change the font so the title stands out."}
+          {"text": "Add three more sentences about the weather."},
+          {"text": "Pick a font that stands out."},
+          {"text": "Change \"big\" to \"very big.\""},
+          {"text": "Start with a line of dialogue at the moment things go wrong."}
         ],
-        "answer": 1,
+        "answer": 4,
         "hints": [
-          "A new approach changes how the writing works for the reader, not just how it looks. Which choice does that?",
-          "Which choice changes what the reader meets first?"
-        ],
-        "praise": "Yes. Starting with dialogue at the moment of trouble is a whole new approach, and it can wake up a slow opening."
+          "Which one changes what the reader meets first?",
+          "Would the other changes make a bored reader sit up?"
+        ]
       },
       {
         "type": "done",

@@ -88,82 +88,111 @@
       },
       {
         "type": "choose",
-        "say": "Leo was tired of building and wanted to watch the storm. Which verb is the most precise? Leo ___ his nose against the window.",
+        "say": "\"Leo was tired of building and wanted to watch the storm. He ___ his nose against the glass.\" Which verb is most precise?",
+        "options": [{"text": "put"}, {"text": "had"}, {"text": "moved"}, {"text": "got"}, {"text": "pressed"}],
+        "answer": 4,
+        "hints": [
+          "Which verb could you act out in only one way?",
+          "Which one lets you see his nose go flat?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Which sense does each detail use?",
+        "bins": [{"text": "Sound"}, {"text": "Smell"}, {"text": "Touch"}],
+        "items": [
+          {"text": "The brakes squealed.", "bin": 0},
+          {"text": "The wool scratched my cheek.", "bin": 2},
+          {"text": "The hall was sour with wet cardboard.", "bin": 1},
+          {"text": "Thunder rumbled away.", "bin": 0},
+          {"text": "Burnt popcorn hung in the air.", "bin": 1},
+          {"text": "The railing was so cold it stung.", "bin": 2}
+        ],
+        "hints": [
+          "Close your eyes. Would you hear it, breathe it in or feel it on your skin?",
+          "Can you hear popcorn that has already burned?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You are late for a test and running down the hall. Which details would you really notice? Choose every one.",
         "options": [
-          {"text": "put"},
-          {"text": "had"},
-          {"text": "pressed"}
+          {"text": "the clock above the office reading 8:04"},
+          {"text": "the year the school was built"},
+          {"text": "your backpack thumping against your back"},
+          {"text": "the brand of the carpet"},
+          {"text": "your own breath, loud in the empty hall"}
+        ],
+        "answer": [0, 2, 4],
+        "hints": [
+          "Your heart is pounding. What is in front of you, and what do you feel?",
+          "Which details would you only find if you stopped to look?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is precise without showing off?",
+        "options": [
+          {"text": "The dog perambulated across the verdant lawn."},
+          {"text": "The big, old, brown, muddy, happy dog went across the lawn."},
+          {"text": "The dog streaked across the lawn."},
+          {"text": "The dog really went across the lawn fast."},
+          {"text": "The dog did its thing on the lawn."}
         ],
         "answer": 2,
         "hints": [
-          "A precise verb lets you picture exactly how Leo moved. Which word lets you see it?",
-          "Which word tells you his nose was squished against the glass?"
-        ],
-        "praise": "Yes! Pressed lets you see his nose flattened on the glass. Put and had could mean almost anything."
-      },
-      {
-        "type": "sort",
-        "say": "Sort each phrase: vague or precise?",
-        "bins": [{"text": "Vague"}, {"text": "Precise"}],
-        "items": [
-          {"text": "some stuff on the table", "bin": 0},
-          {"text": "a nice sound", "bin": 0},
-          {"text": "it went really fast", "bin": 0},
-          {"text": "a shoebox of cardboard animals", "bin": 1},
-          {"text": "sand hissed into the bucket", "bin": 1},
-          {"text": "a crocodile with a bent tail", "bin": 1}
-        ],
-        "hints": [
-          "Could you draw it exactly from the words alone? If not, it's vague.",
-          "Look for words like stuff, nice and really. They make the reader guess."
+          "Read each one aloud. Which would a real person say?",
+          "Which single verb does the work of a pile of adjectives?"
         ]
       },
       {
-        "type": "sort",
-        "say": "Sensory language: sort each detail by the sense it uses.",
-        "bins": [{"text": "Sound"}, {"text": "Smell"}, {"text": "Touch"}],
+        "type": "place",
+        "say": "Match each vague sentence to its precise rewrite.",
         "items": [
-          {"text": "Somebody's sneaker squeaked on the gym floor.", "bin": 0},
-          {"text": "Thunder rumbled away toward the next town.", "bin": 0},
-          {"text": "The kitchen smelled like burnt popcorn.", "bin": 1},
-          {"text": "The hallway smelled like wet cardboard.", "bin": 1},
-          {"text": "The metal railing was so cold it stung my palm.", "bin": 2},
-          {"text": "The wool blanket scratched against my cheek.", "bin": 2}
+          {"text": "The food was good."},
+          {"text": "It was loud."},
+          {"text": "She went home sad."}
         ],
+        "spots": [{"text": "She trudged up the steps without looking back."}, {"text": "The tacos were so spicy my ears rang."}, {"text": "The horns made the windows buzz."}],
+        "answer": [1, 2, 0],
+        "layout": "column",
         "hints": [
-          "Ask: do I hear it, smell it or feel it on my skin?",
-          "Squeaked and rumbled are sounds. Stung and scratched are felt."
+          "Which rewrite is about eating, which about noise and which about a person?",
+          "Does the rewrite still mean the same thing, only sharper?"
         ]
       },
       {
         "type": "choose",
-        "say": "The lights just went out, and Sam is trying to find a scared little brother in the dark. Which detail is the most relevant to this moment?",
+        "say": "\"My heart pounded at the free-throw line. The gym had a banner, a red exit sign and bleachers built in 1975. The ball was slippery with sweat.\" What should the writer do?",
         "options": [
-          {"text": "The kitchen cabinets had been painted white two summers ago."},
-          {"text": "Leo's breathing was fast and shallow, the way it gets right before he cries."},
-          {"text": "The toaster cost thirty dollars at a store across town."}
+          {"text": "Add the color of the bleachers."},
+          {"text": "Cut the second sentence, because a nervous player wouldn't notice it."},
+          {"text": "Cut the last sentence, because it is unpleasant."},
+          {"text": "Move the first sentence to the end."},
+          {"text": "Change \"slippery\" to \"nice.\""}
         ],
         "answer": 1,
         "hints": [
-          "In the dark, Sam can't see much. What would Sam hear and care about right now?",
-          "Which detail is about the brother Sam is trying to find?"
-        ],
-        "praise": "Right. Sam can hear it in the dark, and it shows how scared Leo is. The paint and the price don't matter right now."
+          "Who is telling this, and what is at stake?",
+          "Which sentence takes you out of the player's head?"
+        ]
       },
       {
-        "type": "choose",
-        "say": "Which piece of writing is meant to be done in a single sitting?",
-        "options": [
-          {"text": "A 15-minute journal entry about this morning's thunderstorm."},
-          {"text": "A story drafted, shared with a partner, revised and typed over three weeks."},
-          {"text": "A report with interviews and notes from five sources, written over a month."}
+        "type": "sort",
+        "say": "Does each job fit a quick write, or a long piece?",
+        "bins": [{"text": "One sitting"}, {"text": "Days or weeks"}],
+        "items": [
+          {"text": "a journal page about this morning's storm", "bin": 0},
+          {"text": "a story you plan, share, revise and type", "bin": 1},
+          {"text": "ten minutes on a time you were waiting", "bin": 0},
+          {"text": "a report that uses interviews", "bin": 1},
+          {"text": "one scene in exactly 100 words, just for practice", "bin": 0},
+          {"text": "a family history with three chapters", "bin": 1}
         ],
-        "answer": 0,
         "hints": [
-          "A single sitting means you start and finish in one go, without coming back another day.",
-          "Which one has a time that fits inside one afternoon?"
-        ],
-        "praise": "Yes. A quick write is done in one sitting. The story and the report take time for research, reflection and revision."
+          "Could you start and finish it without getting up?",
+          "Does it need other people, research or a second look?"
+        ]
       },
       {
         "type": "done",
