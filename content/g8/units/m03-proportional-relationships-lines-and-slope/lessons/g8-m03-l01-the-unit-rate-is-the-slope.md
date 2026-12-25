@@ -138,7 +138,7 @@ Write this pretend log from a machine that measures a penny tower as coins drop 
 4. "A graph of hours and miles walked goes through (0, 0) and (2, 7). What is the slope, and what does it mean?" **Answer:** 3.5: the walker goes 3.5 miles per hour
 5. Bonus: "A proportional line rises 9 for every run of 12. What point on it has x = 20?" **Answer:** (20, 15), because the slope is 0.75
 
-**Mastery:** 3 of 4 correct, with units where the problem has them.
+**Mastery:** 3 of 4 correct, with units where the problem has them. If not yet, put a finger on x = 1 and slide up to the line: "How far up for one step across?" That is the slope. Play Closest Climb and ask item 1 with a new point.
 
 ## Hands-on activities
 

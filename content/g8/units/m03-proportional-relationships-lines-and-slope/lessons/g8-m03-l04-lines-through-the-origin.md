@@ -147,7 +147,7 @@ Give your child four measured examples from a pretend experiment, how far a spri
 4. "Why is the equation of the line through the origin with slope 2 y = 2x?" **Answer:** A slope triangle from (0, 0) to any point (x, y) has rise y and run x, so y ÷ x = 2, which means y = 2x
 5. Bonus: "A line through the origin goes through (6, 4). What is y when x is −15?" **Answer:** −10, because the slope is 2/3
 
-**Mastery:** 3 of 4 correct, with item 4 explained using a slope triangle.
+**Mastery:** 3 of 4 correct, with item 4 explained using a slope triangle. If not yet, draw the slope triangle from (0, 0) to the point and write rise over run on it, with y on top. Then test the equation with that point. Play Line Bingo and ask item 2 again.
 
 ## Hands-on activities
 

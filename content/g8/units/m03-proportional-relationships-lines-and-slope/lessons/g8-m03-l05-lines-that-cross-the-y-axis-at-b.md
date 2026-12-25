@@ -141,7 +141,7 @@ Together, write the procedure on paper: "drawLine(m, b): 1. Plot the point (0, b
 4. "Write the equation of the line parallel to y = 0.5x that crosses the y-axis at (0, −6)." **Answer:** y = 0.5x − 6
 5. Bonus: "Write the equation of the line through (2, 5) and (6, 7)." **Answer:** y = 0.5x + 4
 
-**Mastery:** 3 of 4 correct.
+**Mastery:** 3 of 4 correct. If not yet, circle where the line crosses the y-axis and write "b =" beside it, sign and all. Draw the slope triangle from that point, not from 0. Play Intercept Memory and ask item 1 again.
 
 ## Hands-on activities
 

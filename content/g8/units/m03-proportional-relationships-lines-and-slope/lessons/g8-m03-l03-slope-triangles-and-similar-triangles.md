@@ -141,7 +141,7 @@ Together, draw a flowchart that starts with "Get two points (x1, y1) and (x2, y2
 4. "Why do two slope triangles on one line give the same slope?" **Answer:** They are similar (a right angle and the same angle with the line), so their rises and runs are in the same ratio
 5. Bonus: "What is the slope of the line through (−6, −2) and (3, 4)?" **Answer:** 6 ÷ 9 = 2/3
 
-**Mastery:** 3 of 4 correct, with a reason for item 4 that names matching angles or similar triangles.
+**Mastery:** 3 of 4 correct, with a reason for item 4 that names matching angles or similar triangles. If not yet, sketch the two points and ask, "Up or down from left to right?" Write that sign, then draw the triangle and label its rise and run. Play Same-Slope Snatch and ask item 2 again.
 
 ## Hands-on activities
 

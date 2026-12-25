@@ -141,7 +141,7 @@ Write this rule on a card: "To find the faster one, pick the one that shows the 
 4. "On one grid, which is steeper: the line through (0, 0) and (5, 4), or y = 0.75x?" **Answer:** The line through (5, 4): its slope is 0.8
 5. Bonus: "Runner A runs 1 mile in 8 minutes. Runner B runs d = 7t, in miles and hours. Who is faster?" **Answer:** Runner A, at 7.5 miles per hour
 
-**Mastery:** 3 of 4 correct, with units on the rates.
+**Mastery:** 3 of 4 correct, with units on the rates. If not yet, write "for 1 ___" under each one and fill in both rates, with units, before anyone says which is greater. Play Fastest Hand this week and ask item 3 again.
 
 ## Hands-on activities
 
