@@ -3,6 +3,7 @@
 ## At a glance
 
 - Goal in kid words: "Letters are hiding on boxes and signs. Let's be letter detectives!"
+- **The one thing:** put the card right beside the print and ask, "Same or different?" Matching comes first; saying the name can be your job today.
 - Your child finds letters they know on real print: their name letters and M, S, A, T, P, I.
 - Two sessions of about 12 minutes: session A (day 1) with the screen, session B (day 2) with a house hunt.
 - Gather: your child's name card, 2 or 3 letter cards, boxes with big print, a book, the printable.

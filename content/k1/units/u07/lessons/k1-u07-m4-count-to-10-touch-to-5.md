@@ -3,6 +3,7 @@
 ## At a glance
 
 - Goal in kid words: "Let's say the numbers all the way to 10. Then we touch and count our garden row!"
+- **The one thing:** two separate jobs. Saying the numbers goes to 10; touching and counting goes to 5. Snail speed: one touch, one number.
 - Your child says 1 to 10 in order and touch-counts a row of 5 (or 6) on their own. A row of 10 is counted together with you, just for fun.
 - Two sessions of about 12 minutes: session A (day 1) with the screen, session B (day 2) planting a garden row.
 - Gather: counting mats, 10 counters or blocks, a pot or bucket, the printable.

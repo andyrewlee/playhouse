@@ -3,7 +3,8 @@
 ## At a glance
 
 - Goal in kid words: "You draw a picture. You tell me about it. I write your words, and then we read them!"
-- Your child draws and tells. You write their words exactly as they say them. They do not write letters.
+- **The one thing:** write exactly what they say, even one word or "The bee eated it", and read it back with your finger under it.
+- Your child draws and tells. You write for them; they do not write letters.
 - Two sessions of about 12 minutes: session A (day 1) with the screen, session B (day 2) with their own garden page.
 - Gather: the printable, crayons, a pen, a real plant, flower or vegetable.
 
@@ -18,7 +19,7 @@ Telling an adult what to write about a drawing is the expected Pre-K 3 step on t
 - The printable (to print): a big drawing box with space below for your writing.
 - Chunky crayons or washable markers, and big paper taped to a wall or easel if your child likes standing.
 - A pen for you. Write in clear book-style print.
-- A real flower, houseplant, carrot or tomato to look at and touch.
+- A real flower, houseplant, carrot or tomato to look at and touch. Choose the vegetable if your child still tastes everything: some plants are poisonous.
 - Feelings faces (to print) and pose cards (to print) for the warm-up.
 
 ## Before you start
@@ -142,7 +143,8 @@ On a review day, leave it open like any drawing time. Hand your child paper and 
 **Say: "Draw anything you like, and tell me what to write."**
 
 - **Got it:** your child draws on purpose and tells you at least one idea to write on their own, then listens as you read it back.
-- **Not yet:** your child scribbles and moves on, or won't tell. Keep drawing together most days and use "This is a..." for another week.
+- **A little help:** your child draws, then points to one of two ideas you offer ("Flower or bug?").
+- **Not yet:** your child scribbles and moves on. Keep drawing together most days and use "This is a..." for another week.
 - **Format:** the garden page counts as hands-on; the app's say screen counts as app; a drawn grocery list or card counts as everyday.
 - **Next:** offer Draw and Tell again in 3 days, then a week.
 

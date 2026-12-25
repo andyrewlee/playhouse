@@ -3,6 +3,7 @@
 ## At a glance
 
 - Goal in kid words: "One for you, one for Teddy. Let's share our snack so it's fair!"
+- **The one thing:** one piece, then switch plates. Always use an even number, 4 or 6, so it can come out fair.
 - Your child shares 4 or 6 snacks between two plates, one at a time, then checks that both plates have the same. They hear and say "none" and "all gone."
 - Two sessions of about 12 minutes: session A (day 1) with counters and the screen, session B (day 2) with a real snack.
 - Gather: 2 plates, a bowl, 4 or 6 safe snack pieces or counters, a teddy.
@@ -73,7 +74,7 @@ Sit beside your child. No screen today? Do it again with the counters.
 
 - **Your child's turn to deal:** they choose whose plate gets the first piece, then deal one at a time, back and forth. **"One for Teddy, one for you."** If two land on one plate, say: **"Oops, Teddy's turn next."**
 - **The check:** line the pieces up side by side, one from each plate. **"Does every piece have a partner?"** Then count each plate together: **"Two and two. The same!"**
-- **Your turn to deal:** put the snack back and deal again, but sneak an extra piece onto your own plate. Your child is the fairness checker and fixes it.
+- **Your turn to deal:** put the snack back and deal again, but sneak an extra piece onto your own plate. Your child is the fairness checker and fixes it. Hungry children don't always find this funny: if yours might grab or bite, do the sneaky deal with counters first.
 - **The end:** when the bowl is empty and the plates match, ask **"How many in the bowl now?"** *None!* **"None. All gone!"** Then everyone eats. Teddy pretends to munch, and says he's full, so your child may eat his share too.
 
 When 4 is easy, play again with 6.
@@ -143,7 +144,7 @@ On a review day, slip it into a pretend picnic, with counters or toy food. Put 4
 
 **Say: "Can you share these so it's fair? Same, or not the same?"**
 
-- **Got it:** on their own, they give one at a time to each plate until none are left, and say the plates are the same.
+- **Got it:** on their own, they give one at a time to each plate until none are left, and say or show that the plates are the same.
 - **Not yet:** your child piles them up, or can't tell if they match. Share 2, then 4, with the chant, for a week.
 - **Format:** counters count as hands-on; the app counts as app; sharing a real snack counts as everyday.
 - **Next:** keep it in review at 1, 3, 7 and 14 days, using 4 or 6 only.

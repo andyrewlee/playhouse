@@ -3,6 +3,7 @@
 ## At a glance
 
 - Kid words: "Let's teach the robot to sort, one example at a time!"
+- **The one thing:** you are the robot, and you get the red ball wrong on purpose. Then wait: your child puts you right.
 - Session A (day 1): about 13 minutes, 4 on screen. Session B (day 2): about 12 minutes, off screen.
 - Gather: 2 baskets, a few fruits and toys (with a red ball), a box robot, the Teach the Robot page.
 - An extension lesson: play it in the last week of the unit, after Sort and Count.

@@ -3,6 +3,7 @@
 ## At a glance
 
 - Goal in kid words: "Leaves go here, rocks go there. Then we count them. Which bowl has more?"
+- **The one thing:** guess, sort, then count, in that order. Counting is how you both find out whether the guess was right.
 - Your child sorts things into 2 groups, counts each group (up to 5), and says which has more. The groups are always clearly different, like 2 and 5.
 - Two sessions of about 12 minutes: session A (day 1) with the screen, session B (day 2) with a nature walk sort.
 - Gather: 2 bowls, up to 5 leaves and 5 big rocks, a cloth bag, two five-box counting mats, the printable.
@@ -16,7 +17,7 @@ Sorting by one feature, then counting the groups, is the research path to K.MD.B
 ## Materials
 
 - 2 small baskets, bowls or plates.
-- Up to 5 leaves and 5 rocks, all too big to fit in your child's mouth. Or apple and star counters (to print).
+- Up to 5 leaves and 5 rocks, all too big to fit in your child's mouth. Or apple and star counters (to print). If your child still bites and tastes things, use spoons and socks: some garden leaves are poisonous.
 - A cloth bag or pillowcase to be the "treasure bag."
 - Two five-box counting mats (to print; print that page twice).
 - The printable (to print), crayons, and scissors for you.

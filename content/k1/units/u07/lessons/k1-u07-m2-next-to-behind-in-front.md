@@ -3,6 +3,7 @@
 ## At a glance
 
 - Goal in kid words: "Where is Teddy hiding? Next to the pot, behind the pot or in front of the pot!"
+- **The one thing:** sit side by side, facing the pot. Across from each other, your "in front" is their "behind", and you'd both be right.
 - Your child puts a toy next to, behind and in front of something when you ask.
 - Two sessions of about 12 minutes: session A (day 1) with the screen, session B (day 2) with Garden Bug Hide and Seek.
 - Gather: a teddy, a flower pot or shoebox, a toy bug, position cards, the printable.
@@ -32,7 +33,7 @@ Session A (day 1): parts 1, 2, 3, a 3-minute first round of 4, and 5. Session B 
 
 ### 1. Warm-up (1-2 min, sessions A and B)
 
-Freeze dance beside a kitchen chair. Your child zooms round like a bee. Stop the music and show a pose card; they freeze like it. When that's easy, add a place to the pose: "Freeze like a tree, next to the chair!"
+Freeze dance around a cushion on the floor. Your child zooms round like a bee. Stop the music and show a pose card; they freeze like it. When that's easy, add a place to the pose: "Freeze like a tree, next to the cushion!"
 
 Feelings check-in with the 4 faces.
 

@@ -227,7 +227,7 @@ Once in each unit, on a page where a character's face shows a feeling, stop and 
 **How:**
 - Use big paper (the back of wrapping paper, a paper grocery bag cut open) taped to a wall or the table, or chalk on the sidewalk. No lines on the paper.
 - Give your child short, chunky crayons or broken crayon pieces. Short crayons help a natural grip without your correcting it.
-- Go big first: arm movements in the air, a finger in sand or shaving foam, a wet brush on a fence. Then the crayon.
+- Go big first: arm movements in the air, a finger in sand or plain yogurt, a wet brush on a fence. Then the crayon.
 - Let your child lead. Scribbles, dots, lines and circles all count. If they say "this is a dog", it's a dog.
 - Ask, **"Tell me about it."** If your child wants, write their words under the picture while they watch.
 

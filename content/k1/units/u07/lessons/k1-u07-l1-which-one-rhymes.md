@@ -3,6 +3,7 @@
 ## At a glance
 
 - Goal in kid words: "Bee and tree sound the same at the end. They rhyme! Let's find the rhyming friend."
+- **The one thing:** say each choice right next to the word: "Bee, tree. Bee, worm." If your child picks what goes together, agree that it does, then listen again.
 - Your child hears one word, then picks which of 2 pictures rhymes with it. Two choices only.
 - Two sessions of about 12 minutes: session A (day 1) with the screen, session B (day 2) with the Rhyme Garden game.
 - Gather: rhyme cards, a flower pot or cup, the printable, crayons, music.

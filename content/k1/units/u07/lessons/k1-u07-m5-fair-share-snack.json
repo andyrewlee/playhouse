@@ -34,7 +34,7 @@
     {
       "id": "k1-u07-m5-check",
       "prompt": "Run it during play on a review day, with counters or toy food. Put 4 in a bowl and two plates in front of your child. Say: \"Can you share these so it's fair? Same, or not the same?\"",
-      "lookFor": "on their own, they give one at a time to each plate until none are left, and say the plates are the same.",
+      "lookFor": "on their own, they give one at a time to each plate until none are left, and say or show that the plates are the same.",
       "ifNotYet": "Not yet looks like: your child piles them up, or can't tell if they match. Share 2, then 4, with the chant, for a week. Keep it in review at 1, 3, 7 and 14 days, using 4 or 6 only.",
       "standards": ["K.CC.C.6"]
     }

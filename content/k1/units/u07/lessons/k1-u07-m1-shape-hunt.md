@@ -3,6 +3,7 @@
 ## At a glance
 
 - Goal in kid words: "A triangle is still a triangle when it's tiny or tipped over. Let's hunt for shapes!"
+- **The one thing:** count corners, don't argue. Three straight sides make a triangle. Four equal sides with corners like a book's make a square, however it's lying.
 - Your child finds circles, squares and triangles that are big, little and turned, and spots a "not-a-shape" impostor.
 - Two sessions of about 12 minutes: session A (day 1) with the screen, session B (day 2) with a garden shape hunt.
 - Gather: shape cards, a basket, a few real objects, the printable.
@@ -156,4 +157,4 @@ Record each try as on their own, a little help, or not yet. The skill is secure 
 
 - **Snack:** cut toast into triangles. Your child turns theirs: "Still a triangle?"
 - **Walk:** look for round flower pots, square paving stones and triangle roof tops.
-- **Bath:** stick foam shapes on the wall upside down and ask your child to name them.
+- **Bath:** draw a circle, a square and an upside-down triangle on the wet wall with your finger and ask your child to name them.

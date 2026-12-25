@@ -156,8 +156,8 @@ The cards named like `this` are on the unit page, under the cards to print.
 - **On their own:** 3 lines that go mostly top to bottom. Wobbly, slanted or short is fine. A fist grip is normal at 3.
 - **A little help:** 3 lines after you make one more beside your child's, or after a finger trace first.
 - **Not yet:** only scribbles or dots (dots are fine "rain drops": still mark making).
-- **Formats:** App: finger trace on screen. Hands-on: crayon on big paper or an easel. Everyday: lines in sand, shaving foam or on a steamy window.
-- **What next:** Secure: keep a sample in your child's folder. Not yet twice: tape paper to the wall (going down is easier there) and use sand and foam. Vertical lines usually come around age 2 to 3.
+- **Formats:** App: finger trace on screen. Hands-on: crayon on big paper or an easel. Everyday: lines in sand, plain yogurt or on a steamy window.
+- **What next:** Secure: keep a sample in your child's folder. Not yet twice: tape paper to the wall (going down is easier there) and use sand and plain yogurt. Vertical lines usually come around age 2 to 3.
 
 ## 8. Counting Songs (`k1-u01-m4`, week 4)
 

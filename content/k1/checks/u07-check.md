@@ -137,7 +137,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 3. **Say: "Is it fair? Do you both have the same?"** Your child can count or line them up.
 4. **Say: "You gave one to each plate. Now it's fair!"**
 
-- **On their own:** deals one at a time to each plate until all are shared, and says both plates have the same (counting or lining up to check is great).
+- **On their own:** deals one at a time to each plate until all are shared, and says or shows that both plates have the same (counting or lining up to check is great).
 - **A little help:** fair after you say "one for you, one for Teddy" once more partway through.
 - **Not yet:** puts most on one plate, or grabs handfuls, even with the chant.
 - **Formats:** App: drag one to each plate. Hands-on: Snack for two. Everyday: shares a snack fairly with you or a friend.
@@ -157,8 +157,8 @@ The cards named like `this` are on the unit page, under the cards to print.
 3. Read it back with your finger under the words. **Say: "You drew it and told me the words. You made a story!"**
 
 - **On their own:** draws (any marks or picture they can tell about) and tells you at least a few words to write.
-- **A little help:** tells you words after a choice question ("Is it a flower or a tree?").
-- **Not yet:** no telling, even with a choice. Some days your child just wants to draw: that's fine.
+- **A little help:** tells you words, or points to an answer, after a choice question ("Is it a flower or a tree?").
+- **Not yet:** no telling or pointing, even with a choice. Some days your child just wants to draw: that's fine.
 - **Formats:** App: draw, then tell. Hands-on: I draw, you write. Everyday: asks you to write something on their drawing.
 - **What next:** Secure: make it a weekly habit. Not yet twice: you draw and tell first, then take turns.
 
@@ -177,7 +177,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 4. **Say: "You touched each seed one time!"**
 
 - **On their own:** says 1 to 10 with at most one slip they fix themselves, and touches each of 5 or 6 once with one number per touch.
-- **A little help:** both after you start the count with your child, or slow their hand once.
+- **A little help:** both after you start the count with your child, or slow their hand once. Also when they touch each one while you say the numbers, then show how many on their fingers.
 - **Not yet:** skips numbers before 10, or touches some seeds twice, even with help.
 - **Formats:** App: count-along and touch-count screens. Hands-on: Seeds in a row. Everyday: counts stairs to 10, touching or stepping on each.
 - **What next:** Secure: count to 10 every day and touch-count small sets. Not yet twice: one seed in each circle of the mat, and push each one as your child counts it.
@@ -244,8 +244,8 @@ These two games put two of this unit's skills together in one task. Play each on
 3. **Say: "You drew it, told me about it, and counted your flowers!"**
 
 - **On their own:** tells at least one thing about the picture and counts up to 5 flowers right.
-- **A little help:** tells after a choice question ("Is it sunny or rainy?"), or counts after you slow your child's hand.
-- **Not yet:** no telling, or skips flowers when counting, even with help. Keep the picture either way.
+- **A little help:** tells or points after a choice question ("Is it sunny or rainy?"), or counts after you slow your child's hand.
+- **Not yet:** no telling or pointing, or skips flowers when counting, even with help. Keep the picture either way.
 - **Formats:** Hands-on: garden picture. Everyday: tells someone about a drawing and how many suns it has.
 - **What next:** Secure alone but not mixed: ask "How many?" about one thing in each drawing this week. Not yet: draw and tell one day, count real flowers another.
 

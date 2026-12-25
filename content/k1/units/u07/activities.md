@@ -34,11 +34,11 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 
 **Materials:** rhyme-cards, a flower pot or cup to be the "garden". Household option: a toy cat, a hat and a ball.
 
-**Setup:** Stack the gardener cards (cat, frog, cake, goat, bee) face down by the pot. Lay two flower cards on the floor a few big steps apart, one on each side of the room.
+**Setup:** Stack the gardener cards (cat, frog, cake, goat, bee) face down by the pot. Clear two chairs, a few big steps apart, to be the flower beds.
 
 **How to play:**
 1. Players take turns being the gardener and the bee. The gardener flips the top card and calls its word: "Cat!"
-2. The gardener lays down two flowers, one on each side: hat and sun. "Bee, fly to the flower that rhymes with cat!"
+2. The gardener puts one flower on each chair: hat and sun. "Bee, fly to the flower that rhymes with cat!"
 3. The bee buzzes to a flower, picks it up and brings it back. "Cat, hat. They rhyme!" The bee plants the pair in the pot.
 4. If the bee picks sun, the gardener says "Cat, sun. Hmm. Cat, hat?" and the bee flies again. Every bee lands on a rhyme in the end.
 5. Swap jobs. When you are the bee, fly to the wrong flower once so your child can send you back.
@@ -341,7 +341,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 
 **Make it harder:** Before your child hops, they guess which stone they'll land on. Stop at 10.
 
-**Safety:** Paper plates can slide on hard floors; tape them down or play on grass.
+**Safety:** Paper plates slide on hard floors: tape them down, or use chalk. If your child still falls a lot, step from stone to stone instead of hopping. The counting is the same.
 
 ---
 

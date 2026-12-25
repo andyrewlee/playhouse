@@ -3,7 +3,7 @@
 ## At a glance
 
 - Goal in kid words: "Tell me something that happened in the Little Red Hen story. Or let's act it out!"
-- Your child tells 1 or 2 things that happened, or acts a part out with toys. Telling them in order is not the goal yet.
+- **The one thing:** never ask "What happened?" to empty hands. Give your child the hen or the page, and ask "What is she doing here?" One thing told or acted is plenty, in any order.
 - Two sessions of about 12 minutes: session A (day 1) with the screen, session B (day 2) acting it out.
 - Gather: The Little Red Hen (this week's book), a toy hen, 3 toy animals, a teddy and the printable. Read the story to your child at least twice before session A.
 
