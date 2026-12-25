@@ -1,6 +1,6 @@
 /**
  * The printed pages the lessons link to, served at /printables/<level>/...: copied beside the built
- * app, and read from content/ while developing. Only PDFs a lesson or unit names are served.
+ * app, and read from content/ while developing. Only PDFs a lesson or unit names, or a guide links to, are served.
  */
 import { createReadStream, readdirSync, readFileSync } from "node:fs"
 import { cp, mkdir } from "node:fs/promises"
@@ -10,6 +10,8 @@ import type { Plugin } from "vite"
 const ROOT = join(import.meta.dirname, "../..")
 const PARTS = join(ROOT, "packages/content/generated/app")
 const IS_PDF = /^content\/([\w./-]+\.pdf)$/u
+/** A link in a guide, such as [Print its page](/printables/g3/printables/checks/g3-m01-on-your-own.pdf). */
+const LINKED = /\]\(\/printables\/([\w./-]+\.pdf)\)/gu
 
 /** Every PDF the course names, as its path under content/. */
 export const namedPdfs = (): ReadonlySet<string> => {
@@ -18,6 +20,8 @@ export const namedPdfs = (): ReadonlySet<string> => {
 		if (typeof value === "string") {
 			const path = IS_PDF.exec(value)?.[1]
 			if (path !== undefined && !path.includes("..")) found.add(path)
+			for (const [, linked] of value.matchAll(LINKED))
+				if (linked !== undefined && !linked.includes("..")) found.add(linked)
 		} else if (typeof value === "object" && value !== null) Object.values(value).forEach(look)
 	}
 	for (const name of readdirSync(PARTS))

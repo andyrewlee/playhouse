@@ -37,10 +37,10 @@ Some items are mixed (48 to 54, 81, 101, 149, 158 and 159). They put skills from
 ## What you need
 
 - **Math days 1 and 2:** paper and a pencil, grid paper, a hundredths grid (a 10 by 10 square drawn on grid paper), paper strips, 12 small cubes of the same size (centimeter cubes, sugar cubes or building blocks), and a ruler.
-- **Math day 3:** Problems to Work Alone, from the end of this page, copied out or printed; plenty of paper and a pencil; grid paper.
-- **English day 4:** Losing the Night, Why We Light the Streets, Six Streets in the Dark (with its table), and the two pages after them, copied out or printed; paper and a pencil; a computer or tablet with a keyboard and a simple writing program, with the spelling checker off; a clock.
+- **Math day 3:** [Problems to Work Alone, printed with room to work](/printables/g5/printables/checks/g5-year-end-math-alone.pdf); extra paper and a pencil; grid paper.
+- **English day 4:** [the texts and questions, printed with room to answer](/printables/g5/printables/checks/g5-year-end-reading-alone.pdf); [the writing task, with a plan box and lines](/printables/g5/printables/checks/g5-year-end-writing-alone.pdf); a pencil; a computer or tablet with a keyboard and a simple writing program, with the spelling checker off; a clock.
 - **Science and history days:** paper and a pencil. Some items ask you to copy a small table or a few lines onto paper first. Have a world map or globe near for the history day.
-- **English, reading:** the texts at the end of this page, copied out or printed (with the diagram, the timeline, the bar graph and the three comic panels drawn as described); paper and a pencil.
+- **English, reading:** [the texts for days 1 to 3, printed](/printables/g5/printables/checks/g5-year-end-texts.pdf), with the diagram, the timeline and the bar graph (draw the three comic panels yourself, as described with The Case of the Vanishing Pies); paper and a pencil.
 - **English, writing, speaking and language:** paper, a pencil and crayons; a computer or tablet with a keyboard and a simple writing program; a voice recorder on a phone or tablet that works without the internet; a children's dictionary and thesaurus, in print or as an app that works without the internet; the texts from English days 1 and 2.
 
 ## How to run it
@@ -68,7 +68,7 @@ On the other math days you sit side by side, most questions are about one skill,
 
 ### Running the day
 
-- **Before you start.** Print or copy Problems to Work Alone, from the end of this page. Don't talk about them first. Say: "Today you're the only one working. Some of these are hard, and I can't help. Show me how you think on the paper."
+- **Before you start.** [Print Problems to Work Alone](/printables/g5/printables/checks/g5-year-end-math-alone.pdf). The same problems are at the end of this page. Don't talk about them first. Say: "Today you're the only one working. Some of these are hard, and I can't help. Show me how you think on the paper."
 - **Two sittings, about 30 minutes each.** Problems 160 to 164 in the first, and 165 to 169 after a long break or the next morning. The last problem is the longest.
 - **What your child does.** They write the steps, the answer with its unit, and a sentence or a drawing wherever a problem asks why. If one is too hard, they circle it, go on and come back at the end.
 - **What you may do.** Read a problem aloud, as often as they ask, and say "Keep going" or "Take a break."
@@ -99,8 +99,8 @@ On the other days you sit side by side, and you can give a hint. Today your chil
 
 ### Running the day
 
-- **Before you start.** Print or copy the three texts, Questions to Answer on Your Own and Your Writing Task, from the end of this page. Don't read or talk about them first. Say: "Today you're the only one working. I can't help, and that's fine. Do what you can."
-- **First sitting, about 50 minutes.** Your child reads the three texts and answers the six questions on paper. They may look back, underline and write in the margins.
+- **Before you start.** Print [the three texts and the questions](/printables/g5/printables/checks/g5-year-end-reading-alone.pdf) and [the writing task](/printables/g5/printables/checks/g5-year-end-writing-alone.pdf). The same words are at the end of this page. Don't read or talk about them first. Say: "Today you're the only one working. I can't help, and that's fine. Do what you can."
+- **First sitting, about 50 minutes.** Your child reads the three texts and answers the six questions on the page. They may look back, underline and write in the margins.
 - **Second sitting, about 80 minutes.** Do it after a long break or the next morning. Your child reads the writing task, plans on paper for about 10 minutes, types the piece, then reads it over and fixes it for about 10 minutes. The texts and their answers stay on the table.
 - **What you may do.** Read the directions aloud, help with the computer, and say "Keep going" or "Take a break."
 - **What you may not do.** Explain a text, say what a word means, spell a word, or say which side you would choose. Turn off the spelling checker and any program that writes for people.
@@ -180,7 +180,7 @@ These were written for this guide. Children didn't write them.
 
 ## The texts
 
-These are written for this check, so you don't need any other books. The island, the lighthouses, the town and everyone in them are made up. Copy or print the texts in large type.
+These are written for this check, so you don't need any other books. The island, the lighthouses, the town and everyone in them are made up. [Print the texts for days 1 to 3](/printables/g5/printables/checks/g5-year-end-texts.pdf), or copy them in large type.
 
 ### The Heron Rock Logbook
 
@@ -447,7 +447,7 @@ The Heron Rock History Society
 
 ### Problems to Work Alone
 
-*Math day 3. Your child works these alone, on their own paper.*
+*Math day 3. Your child works these alone.*
 
 **160.** A school sells smoothies at a fair. A jug of juice holds 4.5 liters and costs $9.90. Each smoothie uses 0.3 liter of juice and sells for $2.25. The school buys 4 jugs, uses all the juice and sells every smoothie. How much money is left after paying for the juice? Show each step.
 
@@ -597,7 +597,7 @@ The council will vote on the first Tuesday in March. It is asking people of ever
 
 *Hand this page to your child with the three texts. The answers are in items 170 to 175.*
 
-You may look back at the texts as often as you like. Write your answers on paper.
+You may look back at the texts as often as you like. Write your answers under the questions.
 
 **1.** Part A: Which sentence tells a main idea of Losing the Night?
 

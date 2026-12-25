@@ -4,7 +4,7 @@
 
 - Do the check after the last lesson, on a day when your child is rested. It takes about 25 minutes, one-on-one. You can split it over two days: items 1 to 6 one day, items 7 to 11 the next.
 - Call it a game, not a test: "Let's show off everything we learned about reading." Sit side by side.
-- You need: paper, a pencil and index cards. Before you start, write each item's words or sentences in big, clear print, one item per card or strip. Copy Monarchs on the Move and Last Bell (below) onto paper in large print.
+- You need: paper, a pencil and index cards. Before you start, write each item's words or sentences in big, clear print, one item per card or strip. [Print Monarchs on the Move and Last Bell](/printables/g5/printables/checks/g5-f01-check-texts.pdf), or copy them (below) in large print.
 - Ask each item in your normal voice. You can repeat a question once.
 - Wait about five seconds before helping. If your child is stuck, give one light hint, note it, and move on cheerfully.
 - Don't say "wrong". After each answer, say "Thank you" or "Nice reading" and go on.

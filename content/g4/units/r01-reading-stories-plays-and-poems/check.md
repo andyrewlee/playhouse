@@ -4,6 +4,7 @@
 
 Do the check after lesson 7, over two sittings of about 30 minutes. Sit side by side and call it a reading game, not a test.
 
+- **Print:** [the texts your child reads](/printables/g4/printables/checks/g4-r01-check-texts.pdf).
 - **Before you start:** read The Kite That Wouldn't Fly, the scene Festival Day and the poem Kite (below) yourself, and reread Theseus and the Minotaur and Momotaro from lesson 7. Draw the check picture on a sheet of paper, as described after the scene. Stick figures are fine. Practice the scene once so you can perform it.
 - **Sitting 1 (items 1 to 9):** your child reads The Kite That Wouldn't Fly with you, taking turns by paragraph. Before item 6, hand your child the scene; before item 7, perform it. Before item 8, remind your child of the two tale titles; you may reread them together, but don't retell them. Your child reads alone in item 9.
 - **Sitting 2 (items 10 to 18 and the mixed items):** reread the story and the scene together first, and have the poem and the check picture ready. Your child reads alone in item 18.

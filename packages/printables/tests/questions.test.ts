@@ -320,3 +320,19 @@ describe("Grade 1 to 8 render.py draws every worksheet as committed", () => {
 		600_000,
 	)
 })
+
+describe("checks.py draws every page a child works on alone in a check as committed", () => {
+	const script = join(REPO_ROOT, "tools", "worksheets", "test_checks.py")
+	test.skipIf(QUICK || !PYTHON)(
+		"tools/worksheets/test_checks.py passes",
+		() => {
+			const r = spawnSync(PYTHON![0]!, [...PYTHON!.slice(1), "-I", script], {
+				encoding: "utf8",
+				cwd: REPO_ROOT,
+			})
+			expect(`${r.stdout}${r.stderr}`).toContain("OK")
+			expect(r.status).toBe(0)
+		},
+		120_000,
+	)
+})

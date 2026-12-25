@@ -4,7 +4,8 @@
 
 Do the check after lesson 8, over two sittings of about 30 minutes and a third of about 45 minutes for items 21 to 24. Sit side by side and call it a reading game, not a test.
 
-- **Before you start:** read Penguins: Birds of the Southern Seas and Penguins in Warm Places (below) yourself. Copy the first text onto paper drawn like a computer screen, the way you made the monarch page: search box, menu, headings, bold words, hyperlinks underlined in blue, and the Fast Facts sidebar in a box down the side. Sketch the photo in a box with its caption under it. Draw the check map on its own sheet, as described after the texts. Stick figures and rough shapes are fine.
+- **Print:** [the texts your child reads](/printables/g3/printables/checks/g3-r02-check-texts.pdf).
+- **Before you start:** read Penguins: Birds of the Southern Seas and Penguins in Warm Places (below) yourself. The printed first text has its search box, headings and sidebar, and the map is drawn. Sketch the photo in a box with its caption under it. Rough shapes are fine.
 - **Sitting 1 (items 1 to 10):** read Penguins: Birds of the Southern Seas aloud together, taking turns by part, with the map and the photo beside it. Read Penguins in Warm Places aloud before item 6. Your child reads alone in item 10.
 - **Sitting 2 (items 11 to 20 and the mixed items):** reread both texts together first. Your child reads alone in item 20.
 - **Items 21 to 24 (after lesson 8):** these use a book from home your child hasn't read, the check poem, a 15-minute writing sitting and your child's writing calendar, so give them a sitting of their own. Your child reads alone for 15 minutes of it and writes for 15. Split it over two days if you like.

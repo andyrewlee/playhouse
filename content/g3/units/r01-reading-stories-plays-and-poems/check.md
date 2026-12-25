@@ -4,6 +4,7 @@
 
 Do the check after lesson 7, over two sittings of about 20 minutes. Sit side by side and call it a reading game, not a test.
 
+- **Print:** [the texts your child reads](/printables/g3/printables/checks/g3-r01-check-texts.pdf).
 - **Before you start:** read The Lemonade Plan, the poem Summer Storm and the fable The Crow and the Pitcher (below) yourself, and reread the two Badger and Wren stories from lesson 7. Draw the check picture on a sheet of paper, as described after the story. Stick figures are fine.
 - **Sitting 1 (items 1 to 9):** your child reads The Lemonade Plan with you, taking turns by paragraph, with the check picture beside Chapter 2. Before item 7, read The Crow and the Pitcher aloud. Before item 8, remind your child of the two Badger and Wren titles; you may reread them, but don't retell them. Your child reads alone in item 9.
 - **Sitting 2 (items 10 to 18 and the mixed items):** reread The Lemonade Plan and Summer Storm together first. Your child reads alone in item 18.

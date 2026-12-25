@@ -12,7 +12,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Play the items in the order below. It mixes the kinds of products on purpose.
 - This standard asks your child to explain, so an answer without a model, equation or reason, when the item asks for one, is Almost.
 - **Ready to move on:** 8 or more of items 1 to 10 marked Got it, and no more than two Not yet. For a kind of product that isn't there yet, use its item's "If not yet" idea (it is with the unit check in the app) for about a week, then check just those items again on a new day.
-- **Item 11 is for your child to do alone.** Copy it out, hand it over with paper and a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
+- **Item 11 is for your child to do alone.** [Print its page](/printables/g4/printables/checks/g4-m05-on-your-own.pdf), hand it over with a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 

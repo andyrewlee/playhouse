@@ -1,0 +1,1212 @@
+[
+	{
+		"id": "g3-year-end-math-alone",
+		"from": "readiness-check.md",
+		"strand": "m",
+		"label": "End-of-year check · Math day 3",
+		"note": "Your child works alone, in two sittings: the second half starts on a page of its own. Extra paper is fine. How to run and score this day is in the end-of-year check.",
+		"sheets": [
+			{
+				"title": "Problems to work alone: first half",
+				"problems": "Problems to Work Alone",
+				"half": 1,
+				"room": {
+					"157": "w2.6 l2",
+					"158": "w1.8 l3",
+					"159A": "s1.3",
+					"159B": "l3",
+					"159C": "w0.6 l1",
+					"160A": "l2",
+					"160B": "l2",
+					"160C": "l2",
+					"161": "w1 l3"
+				},
+				"visual": {}
+			},
+			{
+				"title": "Problems to work alone: second half",
+				"problems": "Problems to Work Alone",
+				"half": 2,
+				"room": {
+					"162A": "w1.1 l1",
+					"162B": "w1.1 l1",
+					"162C": "l2",
+					"163": "w1.8 l1",
+					"164A": "l1",
+					"164B": "l1",
+					"164C": "l1",
+					"164D": "l1",
+					"165A": "s1.6",
+					"165B": "l1",
+					"165C": "s1.4",
+					"166A": "w1.3 l1",
+					"166B": "w0.7 l2",
+					"166C": "w0.8 l1",
+					"166D": "w0.7 l1",
+					"166E": "w0.7 l2"
+				},
+				"visual": {
+					"164": {
+						"kind": "picture-graph",
+						"title": "Books read",
+						"labels": [
+							"Ana",
+							"Ben",
+							"Cal"
+						],
+						"values": [
+							3,
+							5,
+							2.5
+						],
+						"each": 6
+					}
+				}
+			}
+		]
+	},
+	{
+		"id": "g3-year-end-reading-alone",
+		"from": "readiness-check.md",
+		"strand": "r",
+		"label": "End-of-year check · English day 4",
+		"note": "The first sitting. Your child reads and answers alone and may write in the margins. How to run and score this day is in the end-of-year check.",
+		"sheets": [
+			{
+				"title": "Two texts to read",
+				"texts": [
+					"Hens in the Backyard",
+					"The Bell Family Votes"
+				]
+			},
+			{
+				"title": "Questions to answer on your own",
+				"questions": "Questions to Answer on Your Own",
+				"room": {
+					"2A": "l2",
+					"2B": "l3",
+					"3": "l3",
+					"4": "l4",
+					"5": "l5",
+					"6": "l5"
+				}
+			}
+		]
+	},
+	{
+		"id": "g3-year-end-writing-alone",
+		"from": "readiness-check.md",
+		"strand": "w",
+		"label": "End-of-year check · English day 4",
+		"note": "The second sitting. Put the texts and their answers on the table too. If your child types the piece, print only page 1.",
+		"sheets": [
+			{
+				"title": "Your writing task",
+				"task": "Your Writing Task",
+				"plan": 2.6,
+				"pages": 2
+			}
+		]
+	},
+	{
+		"id": "g3-year-end-texts",
+		"from": "readiness-check.md",
+		"strand": "r",
+		"label": "End-of-year check · Texts to read",
+		"note": "The texts for English days 1 to 3. The check tells you which items go with each one.",
+		"sheets": [
+			{
+				"title": "The Corner Garden",
+				"texts": [
+					"The Corner Garden"
+				]
+			},
+			{
+				"title": "A poem and a folktale",
+				"texts": [
+					"Rain on the Garden",
+					"Stone Soup"
+				]
+			},
+			{
+				"title": "The Missing Pumpkin",
+				"texts": [
+					"The Missing Pumpkin"
+				]
+			},
+			{
+				"title": "Honeybees at Work",
+				"texts": [
+					"Honeybees at Work"
+				],
+				"figures": {
+					"**Search box": {
+						"visual": {
+							"kind": "figure",
+							"width": 7,
+							"height": 0.4,
+							"shapes": [
+								{
+									"rect": [
+										0.02,
+										0.03,
+										5.4,
+										0.34
+									],
+									"fill": "white"
+								},
+								{
+									"text": "type key words here",
+									"at": [
+										0.15,
+										0.13
+									],
+									"color": "soft",
+									"size": 11
+								},
+								{
+									"rect": [
+										5.55,
+										0.03,
+										1.2,
+										0.34
+									],
+									"fill": "gray"
+								},
+								{
+									"text": "Search",
+									"at": [
+										6.15,
+										0.13
+									],
+									"bold": true,
+									"align": "center",
+									"size": 11
+								}
+							]
+						}
+					},
+					"**Map": {
+						"title": "Map: Where Our Bees Find Food",
+						"visual": {
+							"kind": "figure",
+							"width": 7,
+							"height": 4.05,
+							"shapes": [
+								{
+									"line": [
+										1.6,
+										0,
+										1.6,
+										4.0
+									],
+									"stroke": "#cccccc",
+									"width": 0.6
+								},
+								{
+									"line": [
+										2.1,
+										0,
+										2.1,
+										4.0
+									],
+									"stroke": "#cccccc",
+									"width": 0.6
+								},
+								{
+									"line": [
+										2.6,
+										0,
+										2.6,
+										4.0
+									],
+									"stroke": "#cccccc",
+									"width": 0.6
+								},
+								{
+									"line": [
+										3.1,
+										0,
+										3.1,
+										4.0
+									],
+									"stroke": "#cccccc",
+									"width": 0.6
+								},
+								{
+									"line": [
+										3.6,
+										0,
+										3.6,
+										4.0
+									],
+									"stroke": "#cccccc",
+									"width": 0.6
+								},
+								{
+									"line": [
+										4.1,
+										0,
+										4.1,
+										4.0
+									],
+									"stroke": "#cccccc",
+									"width": 0.6
+								},
+								{
+									"line": [
+										4.6,
+										0,
+										4.6,
+										4.0
+									],
+									"stroke": "#cccccc",
+									"width": 0.6
+								},
+								{
+									"line": [
+										1.6,
+										0.0,
+										4.6,
+										0.0
+									],
+									"stroke": "#cccccc",
+									"width": 0.6
+								},
+								{
+									"line": [
+										1.6,
+										0.5,
+										4.6,
+										0.5
+									],
+									"stroke": "#cccccc",
+									"width": 0.6
+								},
+								{
+									"line": [
+										1.6,
+										1.0,
+										4.6,
+										1.0
+									],
+									"stroke": "#cccccc",
+									"width": 0.6
+								},
+								{
+									"line": [
+										1.6,
+										1.5,
+										4.6,
+										1.5
+									],
+									"stroke": "#cccccc",
+									"width": 0.6
+								},
+								{
+									"line": [
+										1.6,
+										2.0,
+										4.6,
+										2.0
+									],
+									"stroke": "#cccccc",
+									"width": 0.6
+								},
+								{
+									"line": [
+										1.6,
+										2.5,
+										4.6,
+										2.5
+									],
+									"stroke": "#cccccc",
+									"width": 0.6
+								},
+								{
+									"line": [
+										1.6,
+										3.0,
+										4.6,
+										3.0
+									],
+									"stroke": "#cccccc",
+									"width": 0.6
+								},
+								{
+									"line": [
+										1.6,
+										3.5,
+										4.6,
+										3.5
+									],
+									"stroke": "#cccccc",
+									"width": 0.6
+								},
+								{
+									"line": [
+										1.6,
+										4.0,
+										4.6,
+										4.0
+									],
+									"stroke": "#cccccc",
+									"width": 0.6
+								},
+								{
+									"line": [
+										2.6,
+										0.0,
+										2.6307337777567494,
+										0.1,
+										2.655226182399098,
+										0.2,
+										2.668503330239474,
+										0.3,
+										2.667868916442763,
+										0.4,
+										2.6534517768860746,
+										0.5,
+										2.628179724346865,
+										0.6,
+										2.5971849723301683,
+										0.7,
+										2.566761892242443,
+										0.8,
+										2.5430887611448325,
+										0.9,
+										2.530973085785635,
+										1.0,
+										2.5328753007735805,
+										1.1,
+										2.548409106917676,
+										1.2,
+										2.57441992033307,
+										1.3,
+										2.60562550097692,
+										1.4,
+										2.6356886626565186,
+										1.5,
+										2.658504220043658,
+										1.6,
+										2.6694388212740408,
+										1.7,
+										2.6662718826408347,
+										1.8,
+										2.6496465416651325,
+										1.9,
+										2.622939049616945,
+										2.0,
+										2.5915731270730906,
+										2.1,
+										2.561918522237744,
+										2.2,
+										2.5399974512797874,
+										2.3,
+										2.5302616149956125,
+										2.4,
+										2.5346881535634034,
+										2.5,
+										2.552378131648053,
+										2.6,
+										2.5797390929467365,
+										2.7,
+										2.6112146112503045,
+										2.8,
+										2.640412681799155,
+										2.9,
+										2.661403800776402,
+										3.0,
+										2.6699251207487515,
+										3.1,
+										2.664246143832229,
+										3.2,
+										2.6455201488109985,
+										3.3,
+										2.617549984875646,
+										3.4,
+										2.586015794264889,
+										3.5,
+										2.557321496829393,
+										3.6,
+										2.537294290838371,
+										3.7,
+										2.53000127360795,
+										3.8,
+										2.536923500998723,
+										3.9,
+										2.5566552166383216,
+										4.0
+									],
+									"stroke": "#8fbfe0",
+									"width": 9
+								},
+								{
+									"text": "River",
+									"at": [
+										2.72,
+										0.12
+									],
+									"size": 10,
+									"color": "#2f6db5"
+								},
+								{
+									"rect": [
+										3.0100000000000002,
+										2.41,
+										0.18,
+										0.18
+									],
+									"fill": "yellow"
+								},
+								{
+									"text": "Hive",
+									"at": [
+										3.24,
+										2.23
+									],
+									"size": 10.5,
+									"bold": true,
+									"align": "left"
+								},
+								{
+									"circle": [
+										3.1,
+										3.5,
+										0.08
+									],
+									"fill": "dark"
+								},
+								{
+									"text": "Apple orchard",
+									"at": [
+										3.24,
+										3.6
+									],
+									"size": 10.5,
+									"bold": true,
+									"align": "left"
+								},
+								{
+									"circle": [
+										3.6,
+										2.5,
+										0.08
+									],
+									"fill": "dark"
+								},
+								{
+									"text": "Clover field",
+									"at": [
+										3.74,
+										2.6
+									],
+									"size": 10.5,
+									"bold": true,
+									"align": "left"
+								},
+								{
+									"circle": [
+										3.1,
+										0.5,
+										0.08
+									],
+									"fill": "dark"
+								},
+								{
+									"text": "Sunflower farm",
+									"at": [
+										3.24,
+										0.6
+									],
+									"size": 10.5,
+									"bold": true,
+									"align": "left"
+								},
+								{
+									"circle": [
+										2.1,
+										2.5,
+										0.08
+									],
+									"fill": "dark"
+								},
+								{
+									"text": "Park with\nflower beds",
+									"at": [
+										1.96,
+										2.6
+									],
+									"size": 10.5,
+									"bold": true,
+									"align": "right"
+								},
+								{
+									"line": [
+										5.6,
+										2.9499999999999997,
+										5.6,
+										3.65
+									],
+									"arrow": "end"
+								},
+								{
+									"line": [
+										5.25,
+										3.3,
+										5.949999999999999,
+										3.3
+									]
+								},
+								{
+									"text": "N",
+									"at": [
+										5.6,
+										3.7199999999999998
+									],
+									"bold": true,
+									"align": "center"
+								},
+								{
+									"text": "S",
+									"at": [
+										5.6,
+										2.78
+									],
+									"align": "center"
+								},
+								{
+									"text": "E",
+									"at": [
+										6.05,
+										3.25
+									],
+									"align": "center"
+								},
+								{
+									"text": "W",
+									"at": [
+										5.13,
+										3.25
+									],
+									"align": "center"
+								},
+								{
+									"text": "Key: 1 square = 1/2 mile",
+									"at": [
+										4.95,
+										0.6
+									],
+									"size": 10.5
+								}
+							]
+						}
+					}
+				},
+				"drop": [
+					"*Draw this on"
+				]
+			},
+			{
+				"title": "Busy Bumblebees",
+				"texts": [
+					"Busy Bumblebees"
+				]
+			}
+		]
+	},
+	{
+		"id": "g3-m01-on-your-own",
+		"from": "units/m01-what-multiplication-means/check.md",
+		"strand": "m",
+		"label": "What multiplication means · unit check, item 11",
+		"sheets": [
+			{
+				"title": "On your own: see it without multiplying",
+				"own": true,
+				"room": {
+					"0": "s3 l4"
+				}
+			}
+		]
+	},
+	{
+		"id": "g3-m02-on-your-own",
+		"from": "units/m02-what-division-means/check.md",
+		"strand": "m",
+		"label": "What division means · unit check, item 9",
+		"sheets": [
+			{
+				"title": "On your own: one division, two stories",
+				"own": true,
+				"room": {
+					"A": "l3",
+					"B": "w1 l3",
+					"C": "l1"
+				}
+			}
+		]
+	},
+	{
+		"id": "g3-m03-on-your-own",
+		"from": "units/m03-multiplying-and-dividing-within-100/check.md",
+		"strand": "m",
+		"label": "Multiplying and dividing within 100 · unit check, item 11",
+		"sheets": [
+			{
+				"title": "On your own: enough markers?",
+				"own": true,
+				"room": {
+					"A": "w.8 l2",
+					"B": "w.8 l2",
+					"C": "w.6 l1"
+				}
+			}
+		]
+	},
+	{
+		"id": "g3-m04-on-your-own",
+		"from": "units/m04-two-step-problems-and-patterns/check.md",
+		"strand": "m",
+		"label": "Two-step problems and patterns · unit check, item 11",
+		"sheets": [
+			{
+				"title": "On your own: work backward",
+				"own": true,
+				"room": {
+					"A": "l1",
+					"B": "w1.4 l1",
+					"C": "l3"
+				}
+			}
+		]
+	},
+	{
+		"id": "g3-m05-on-your-own",
+		"from": "units/m05-rounding-adding-and-subtracting-to-1-000/check.md",
+		"strand": "m",
+		"label": "Rounding, adding and subtracting to 1,000 · unit check, item 11",
+		"sheets": [
+			{
+				"title": "On your own: three digits",
+				"own": true,
+				"room": {
+					"0": "w1.2",
+					"A": "l2",
+					"B": "l1",
+					"C": "w1 l1"
+				}
+			}
+		]
+	},
+	{
+		"id": "g3-m06-on-your-own",
+		"from": "units/m06-fractions/check.md",
+		"strand": "m",
+		"label": "Fractions · unit check, item 17",
+		"sheets": [
+			{
+				"title": "On your own: a line with one clue",
+				"own": true,
+				"room": {
+					"0": "s1.2",
+					"A": "l2",
+					"B": "l2",
+					"C": "l2",
+					"D": "l2"
+				}
+			}
+		]
+	},
+	{
+		"id": "g3-m07-on-your-own",
+		"from": "units/m07-time-liquid-volume-and-mass/check.md",
+		"strand": "m",
+		"label": "Time, liquid volume and mass · unit check, item 13",
+		"sheets": [
+			{
+				"title": "On your own: home in time?",
+				"own": true,
+				"room": {
+					"A": "w1 l3",
+					"B": "w1 l2"
+				}
+			}
+		]
+	},
+	{
+		"id": "g3-m08-on-your-own",
+		"from": "units/m08-picture-graphs-bar-graphs-and-line-plots/check.md",
+		"strand": "m",
+		"label": "Picture graphs, bar graphs and line plots · unit check, item 11",
+		"sheets": [
+			{
+				"title": "On your own: choose the key",
+				"own": true,
+				"room": {
+					"A": "s3 l2",
+					"B": "l2",
+					"C": "w.6 l1"
+				}
+			}
+		]
+	},
+	{
+		"id": "g3-m09-on-your-own",
+		"from": "units/m09-area/check.md",
+		"strand": "m",
+		"label": "Area · unit check, item 15",
+		"sheets": [
+			{
+				"title": "On your own: floor and rug",
+				"own": true,
+				"room": {
+					"A": "w1.4 l1",
+					"B": "s1.8 l2"
+				}
+			}
+		]
+	},
+	{
+		"id": "g3-m10-on-your-own",
+		"from": "units/m10-perimeter-and-shapes/check.md",
+		"strand": "m",
+		"label": "Perimeter and shapes · unit check, item 12",
+		"sheets": [
+			{
+				"title": "On your own: twenty around",
+				"own": true,
+				"room": {
+					"A": "s2 l2",
+					"B": "l2",
+					"C": "l2"
+				}
+			}
+		]
+	},
+	{
+		"id": "g3-f01-check-texts",
+		"from": "units/f01-word-study-and-reading-smoothly/check.md",
+		"strand": "f",
+		"label": "Word study and reading smoothly · unit check",
+		"sheets": [
+			{
+				"title": "Two texts to read",
+				"texts": [
+					"Beaver Builders",
+					"Rain on the Roof"
+				]
+			}
+		]
+	},
+	{
+		"id": "g3-r01-check-texts",
+		"from": "units/r01-reading-stories-plays-and-poems/check.md",
+		"strand": "r",
+		"label": "Reading stories, plays and poems · unit check",
+		"sheets": [
+			{
+				"title": "The Lemonade Plan",
+				"texts": [
+					"The check story: The Lemonade Plan"
+				]
+			},
+			{
+				"title": "Summer Storm",
+				"texts": [
+					"The check poem: Summer Storm"
+				]
+			}
+		]
+	},
+	{
+		"id": "g3-r02-check-texts",
+		"from": "units/r02-reading-to-learn/check.md",
+		"strand": "r",
+		"label": "Reading to learn · unit check",
+		"sheets": [
+			{
+				"title": "Penguins: Birds of the Southern Seas",
+				"texts": [
+					"The check text: Penguins: Birds of the Southern Seas"
+				],
+				"figures": {
+					"**Search box": {
+						"visual": {
+							"kind": "figure",
+							"width": 7,
+							"height": 0.4,
+							"shapes": [
+								{
+									"rect": [
+										0.02,
+										0.03,
+										5.4,
+										0.34
+									],
+									"fill": "white"
+								},
+								{
+									"text": "type key words here",
+									"at": [
+										0.15,
+										0.13
+									],
+									"color": "soft",
+									"size": 11
+								},
+								{
+									"rect": [
+										5.55,
+										0.03,
+										1.2,
+										0.34
+									],
+									"fill": "gray"
+								},
+								{
+									"text": "Search",
+									"at": [
+										6.15,
+										0.13
+									],
+									"bold": true,
+									"align": "center",
+									"size": 11
+								}
+							]
+						}
+					}
+				}
+			},
+			{
+				"title": "Penguins in Warm Places",
+				"texts": [
+					"The second text: Penguins in Warm Places"
+				]
+			},
+			{
+				"title": "Map: where the penguins live",
+				"texts": [
+					"The check map"
+				],
+				"figures": {
+					"Draw the bottom": {
+						"visual": {
+							"kind": "figure",
+							"width": 7.075,
+							"height": 4.0925,
+							"shapes": [
+								{
+									"rect": [
+										0,
+										0,
+										7.075,
+										4.0625
+									],
+									"fill": "water",
+									"width": 1
+								},
+								{
+									"poly": [
+										1.275,
+										3.75,
+										1.4,
+										3.917,
+										1.65,
+										3.833,
+										1.925,
+										3.583,
+										1.95,
+										3.417,
+										2.325,
+										3.167,
+										2.225,
+										2.833,
+										2.175,
+										2.5,
+										2.0,
+										2.333,
+										1.85,
+										2.0,
+										1.75,
+										1.792,
+										1.575,
+										1.667,
+										1.5,
+										1.333,
+										1.5,
+										1.125,
+										1.35,
+										1.292,
+										1.375,
+										1.833,
+										1.45,
+										2.625,
+										1.3,
+										2.833,
+										1.175,
+										3.208,
+										1.225,
+										3.458
+									],
+									"fill": "grass",
+									"width": 1
+								},
+								{
+									"poly": [
+										2.775,
+										4.021,
+										2.85,
+										3.792,
+										3.0,
+										3.604,
+										3.3,
+										3.667,
+										3.425,
+										3.583,
+										3.425,
+										3.375,
+										3.525,
+										3.083,
+										3.5,
+										2.708,
+										3.575,
+										2.292,
+										3.65,
+										2.0,
+										3.85,
+										2.0,
+										4.025,
+										2.25,
+										4.075,
+										2.5,
+										4.2,
+										2.792,
+										4.175,
+										3.167,
+										4.3,
+										3.458,
+										4.475,
+										3.875,
+										4.275,
+										3.896,
+										4.15,
+										4.042,
+										3.2,
+										4.042
+									],
+									"fill": "grass",
+									"width": 1
+								},
+								{
+									"poly": [
+										6.05,
+										2.5,
+										6.25,
+										2.667,
+										6.45,
+										2.917,
+										6.6,
+										2.917,
+										6.725,
+										2.708,
+										6.75,
+										2.958,
+										6.85,
+										2.625,
+										7.025,
+										2.333,
+										6.95,
+										1.875,
+										6.8,
+										1.792,
+										6.65,
+										2.0,
+										6.475,
+										2.125,
+										6.3,
+										2.042,
+										6.075,
+										2.0
+									],
+									"fill": "grass",
+									"width": 1
+								},
+								{
+									"poly": [
+										0.0,
+										0.333,
+										0.7,
+										0.375,
+										1.325,
+										0.417,
+										1.7,
+										0.75,
+										1.775,
+										0.75,
+										1.65,
+										0.333,
+										2.325,
+										0.167,
+										2.825,
+										0.417,
+										3.7,
+										0.5,
+										4.7,
+										0.625,
+										5.7,
+										0.667,
+										6.7,
+										0.646,
+										7.075,
+										0.542,
+										7.075,
+										0.0,
+										0.0,
+										0.0
+									],
+									"fill": "white",
+									"width": 1
+								},
+								{
+									"line": [
+										0,
+										3.4166666666666665,
+										7.075,
+										3.4166666666666665
+									],
+									"dash": true,
+									"width": 1.6
+								},
+								{
+									"text": "equator",
+									"at": [
+										4.9,
+										3.4766666666666666
+									],
+									"size": 10.5,
+									"bold": true
+								},
+								{
+									"text": "South\nAmerica",
+									"at": [
+										1.7,
+										3.0833333333333335
+									],
+									"size": 10,
+									"align": "center"
+								},
+								{
+									"text": "Africa",
+									"at": [
+										3.75,
+										3.0
+									],
+									"size": 10,
+									"align": "center"
+								},
+								{
+									"text": "Australia",
+									"at": [
+										6.525,
+										2.2916666666666665
+									],
+									"size": 10,
+									"align": "center"
+								},
+								{
+									"text": "Antarctica",
+									"at": [
+										5.2,
+										0.2916666666666667
+									],
+									"size": 10,
+									"align": "center"
+								},
+								{
+									"circle": [
+										0.9375,
+										3.3958333333333335,
+										0.07
+									],
+									"fill": "#c0392b"
+								},
+								{
+									"text": "Galápagos\npenguins",
+									"at": [
+										0.1,
+										3.1666666666666665
+									],
+									"size": 10,
+									"bold": true
+								},
+								{
+									"circle": [
+										3.675,
+										2.0,
+										0.07
+									],
+									"fill": "#c0392b"
+								},
+								{
+									"text": "African penguins",
+									"at": [
+										3.8,
+										1.7916666666666667
+									],
+									"size": 10,
+									"bold": true
+								},
+								{
+									"circle": [
+										2.7,
+										0.2708333333333333,
+										0.07
+									],
+									"fill": "#c0392b"
+								},
+								{
+									"text": "emperor penguins",
+									"at": [
+										2.825,
+										0.22916666666666666
+									],
+									"size": 10,
+									"bold": true
+								}
+							]
+						}
+					}
+				}
+			},
+			{
+				"title": "The Garden Hose",
+				"texts": [
+					"The check poem: The Garden Hose"
+				]
+			}
+		]
+	},
+	{
+		"id": "g3-w03-check-alone",
+		"from": "units/w03-research-talking-and-listening/check.md",
+		"strand": "w",
+		"label": "Research, talking and listening · unit check",
+		"sheets": [
+			{
+				"title": "Two texts to read",
+				"texts": [
+					"How Seeds Fly and Float",
+					"Seeds That Hitch a Ride"
+				]
+			},
+			{
+				"title": "Your writing task",
+				"item": "M3",
+				"plan": 3,
+				"pages": 2
+			}
+		]
+	}
+]

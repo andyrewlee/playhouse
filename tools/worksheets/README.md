@@ -8,6 +8,7 @@ python3 -I tools/worksheets/render.py g3               # one grade
 python3 -I tools/worksheets/render.py g3-m06-l02 ...   # these lessons
 python3 -I tools/worksheets/draft.py g3-m06-l02        # print a first draft of a lesson's spec from its teacher's edition
 python3 -I tools/worksheets/draft.py --tidy g3         # lay specs out one item per line
+python3 -I tools/worksheets/checks.py                  # the pages a child works on alone in unit and end-of-year checks
 python3 -I tools/worksheets/test_render.py             # the checks (also run by `bun test` in packages/printables)
 ```
 
@@ -96,3 +97,7 @@ Any numbered item and `info` can carry `"visual": {...}` (or a list of them), dr
 US Letter, 0.6 in side margins, nothing within 0.45 in of an edge. Each page has a Name and Date line, the title in the strand's color (M math, F foundations, R reading, W writing, L language), and a footer with the grade, unit, lesson, page count, the lesson's standards and its id. Type sizes grow down the grades: problems are 16 pt in grade 1, 15 in grade 2, 14 in grade 3 and 13 in grades 4 and 5; writing lines are 0.5 in tall with a dashed midline in grades 1 and 2, and wide-ruled after that. Items never split across pages; a long passage breaks between lines. When the last page would be nearly empty, the page is drawn a little smaller (never under 91%, or 87% in grades 1 to 3, whose words are bigger) and closer together if that saves the page, except where something is true size. When it doesn't, items move onto the last page from the one before.
 
 Keep a page short: grades 1 and 2 aim for one page (two at most), grades 3 to 5 for two, plus the passage. Give each problem the room its answer needs and no more: `work`, `space` and rows to fill in (outside math) grow by themselves into room left on their page, and never add a page.
+
+## Pages for the checks
+
+`checks.py` draws what a child reads or works on alone in a unit check or an end-of-year check: the texts, the problems with room to work, and the writing task with lines. The words come straight from `check.md` and `readiness-check.md`; `checks/<level>.json` only says which parts to print and how much room each answer gets. The top of `checks.py` lists the fields. The PDFs go to `content/<level>/printables/checks/`, and the check links to each one, which is what makes the app serve it. After changing a check's words, run `checks.py` again; `test_checks.py` fails on an old page.

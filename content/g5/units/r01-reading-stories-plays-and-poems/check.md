@@ -4,6 +4,7 @@
 
 Do the check after lesson 7, over two sittings of about 30 minutes. Sit side by side and call it a reading game, not a test.
 
+- **Print:** [the texts your child reads](/printables/g5/printables/checks/g5-r01-check-texts.pdf).
 - **Before you start:** read The Clock That Stopped and the poem Sunday Morning (below) yourself, and reread The Case of the Missing Trophy and The Flour Footprints from lesson 7. Draw the check picture on a sheet of paper, as described after the poem. Stick figures are fine, but add color: warm yellow for the sunlight.
 - **Sitting 1 (items 1 to 9):** read The Clock That Stopped together, taking turns by paragraph. Before item 7, show the check picture. Before item 8, remind your child of The Case of the Missing Trophy; you may reread it together, but don't retell it. Your child reads alone in item 9.
 - **Sitting 2 (items 10 to 18 and the mixed items):** reread the story together first, and have the poem and the check picture ready. Read the poem aloud once before item 14. For item 16, you need a pencil to tap. Before item 17, remind your child of The Flour Footprints. Your child reads alone in item 18.

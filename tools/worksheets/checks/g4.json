@@ -1,0 +1,1695 @@
+[
+	{
+		"id": "g4-year-end-math-alone",
+		"from": "readiness-check.md",
+		"strand": "m",
+		"label": "End-of-year check · Math day 3",
+		"note": "Your child works alone, in two sittings: the second half starts on a page of its own. Extra paper is fine. How to run and score this day is in the end-of-year check.",
+		"sheets": [
+			{
+				"title": "Problems to work alone: first half",
+				"problems": "Problems to Work Alone",
+				"half": 1,
+				"room": {
+					"167": "w2.6 l2",
+					"168A": "l3",
+					"168B": "w1.2 l1",
+					"168C": "l2",
+					"169A": "w1 l2",
+					"169B": "w0.6 l1",
+					"169C": "l2",
+					"170A": "l2",
+					"170B": "l2",
+					"170C": "l2",
+					"170D": "l2",
+					"171A": "l2",
+					"171B": "l2",
+					"171C": "l3"
+				},
+				"visual": {}
+			},
+			{
+				"title": "Problems to work alone: second half",
+				"problems": "Problems to Work Alone",
+				"half": 2,
+				"room": {
+					"172A": "l1",
+					"172B": "l1",
+					"172C": "w0.8 l3",
+					"173A": "w1.2 l1",
+					"173B": "w0.8 l2",
+					"173C": "l2",
+					"174A": "w1 l1",
+					"174B": "s1.2 l2",
+					"175A": "s1.4",
+					"175B": "s1.4",
+					"175C": "s1.4",
+					"175D": "s1.4",
+					"176A": "w1 l1",
+					"176B": "w0.7 l1",
+					"176C": "w1 l1",
+					"176D": "w1 l1",
+					"176E": "w1 l1"
+				},
+				"visual": {
+					"173": {
+						"kind": "line-plot",
+						"title": "Rain on 8 days (inches)",
+						"from": 0,
+						"to": 1,
+						"denominator": 8,
+						"xs": [
+							0.125,
+							0.125,
+							0.125,
+							0.375,
+							0.375,
+							0.625,
+							0.625,
+							0.875
+						]
+					}
+				}
+			}
+		]
+	},
+	{
+		"id": "g4-year-end-reading-alone",
+		"from": "readiness-check.md",
+		"strand": "r",
+		"label": "End-of-year check · English day 4",
+		"note": "The first sitting. Your child reads and answers alone and may write in the margins. How to run and score this day is in the end-of-year check.",
+		"sheets": [
+			{
+				"title": "Three texts to read",
+				"texts": [
+					"The Ice Harvest",
+					"The Card in the Window",
+					"The Machine That Makes Cold"
+				]
+			},
+			{
+				"title": "Questions to answer on your own",
+				"questions": "Questions to Answer on Your Own",
+				"room": {
+					"3": "l5",
+					"4": "l5",
+					"5": "l5",
+					"6": "l5"
+				}
+			}
+		]
+	},
+	{
+		"id": "g4-year-end-writing-alone",
+		"from": "readiness-check.md",
+		"strand": "w",
+		"label": "End-of-year check · English day 4",
+		"note": "The second sitting. Put the texts and their answers on the table too. If your child types the piece, print only page 1.",
+		"sheets": [
+			{
+				"title": "Your writing task",
+				"task": "Your Writing Task",
+				"plan": 2.6,
+				"pages": 3
+			}
+		]
+	},
+	{
+		"id": "g4-year-end-texts",
+		"from": "readiness-check.md",
+		"strand": "r",
+		"label": "End-of-year check · Texts to read",
+		"note": "The texts for English days 1 to 3. The check tells you which items go with each one.",
+		"sheets": [
+			{
+				"title": "The Willow Creek Bridge",
+				"texts": [
+					"The Willow Creek Bridge",
+					"Creek Song"
+				]
+			},
+			{
+				"title": "The Too-Short Board",
+				"texts": [
+					"The Too-Short Board"
+				]
+			},
+			{
+				"title": "King Midas and the Golden Touch",
+				"texts": [
+					"King Midas and the Golden Touch"
+				]
+			},
+			{
+				"title": "The Magic Paintbrush",
+				"texts": [
+					"The Magic Paintbrush"
+				]
+			},
+			{
+				"title": "How Water Shapes the Land",
+				"texts": [
+					"How Water Shapes the Land"
+				],
+				"figures": {
+					"**Diagram": {
+						"title": "Diagram: A Bend in the Creek, Seen From Above",
+						"visual": {
+							"kind": "figure",
+							"width": 7,
+							"height": 3.05,
+							"shapes": [
+								{
+									"poly": [
+										0.8920002690195159,
+										0.49881142177680676,
+										0.9628299238780476,
+										0.723454386979306,
+										1.0529689750010451,
+										0.9410693066998888,
+										1.1617314097820155,
+										1.15,
+										1.2882894804197216,
+										1.3486563781478242,
+										1.4316800035787596,
+										1.5355265461536567,
+										1.5908116907963217,
+										1.7091883092036786,
+										1.7644734538463436,
+										1.868319996421241,
+										1.9513436218521754,
+										2.0117105195802774,
+										2.1500000000000004,
+										2.1382685902179843,
+										2.3589306933001115,
+										2.247031024998955,
+										2.5765456130206945,
+										2.3371700761219527,
+										2.8011885782231936,
+										2.4079997309804844,
+										3.031149920299288,
+										2.4589809331329615,
+										3.2646794945813227,
+										2.489725684847713,
+										3.5,
+										2.5,
+										3.735320505418677,
+										2.489725684847713,
+										3.968850079700712,
+										2.4589809331329615,
+										4.198811421776806,
+										2.4079997309804844,
+										4.423454386979306,
+										2.3371700761219523,
+										4.6410693066998885,
+										2.2470310249989547,
+										4.8500000000000005,
+										2.1382685902179843,
+										5.048656378147824,
+										2.011710519580278,
+										5.235526546153657,
+										1.868319996421241,
+										5.409188309203678,
+										1.7091883092036784,
+										5.568319996421241,
+										1.5355265461536562,
+										5.7117105195802775,
+										1.3486563781478245,
+										5.838268590217984,
+										1.15,
+										5.947031024998955,
+										0.9410693066998885,
+										6.037170076121953,
+										0.7234543869793055,
+										6.1079997309804845,
+										0.498811421776806,
+										5.142073904691416,
+										0.23999237667428525,
+										5.097477455336044,
+										0.3814342436536368,
+										5.040723237962305,
+										0.518451044959189,
+										4.972243186433546,
+										0.6499999999999999,
+										4.8925584752912865,
+										0.7750799417967782,
+										4.8022755533022625,
+										0.8927389364671168,
+										4.702081528017131,
+										1.0020815280171307,
+										4.592738936467117,
+										1.1022755533022626,
+										4.475079941796778,
+										1.1925584752912861,
+										4.3500000000000005,
+										1.2722431864335457,
+										4.218451044959189,
+										1.3407232379623049,
+										4.081434243653637,
+										1.397477455336044,
+										3.9399923766742853,
+										1.4420739046914162,
+										3.7952019020337815,
+										1.4741731801207536,
+										3.6481647626710187,
+										1.4935309867559674,
+										3.5,
+										1.5,
+										3.351835237328981,
+										1.4935309867559674,
+										3.2047980979662185,
+										1.4741731801207536,
+										3.0600076233257147,
+										1.4420739046914162,
+										2.9185657563463634,
+										1.3974774553360443,
+										2.7815489550408112,
+										1.340723237962305,
+										2.6500000000000004,
+										1.2722431864335457,
+										2.5249200582032216,
+										1.192558475291286,
+										2.407261063532883,
+										1.1022755533022626,
+										2.2979184719828694,
+										1.002081528017131,
+										2.1977244466977375,
+										0.8927389364671172,
+										2.1074415247087135,
+										0.775079941796778,
+										2.0277568135664543,
+										0.6499999999999999,
+										1.9592767620376952,
+										0.518451044959189,
+										1.902522544663956,
+										0.38143424365363704,
+										1.857926095308584,
+										0.2399923766742857
+									],
+									"fill": "water",
+									"stroke": "none"
+								},
+								{
+									"line": [
+										0.8920002690195159,
+										0.49881142177680676,
+										0.9628299238780476,
+										0.723454386979306,
+										1.0529689750010451,
+										0.9410693066998888,
+										1.1617314097820155,
+										1.15,
+										1.2882894804197216,
+										1.3486563781478242,
+										1.4316800035787596,
+										1.5355265461536567,
+										1.5908116907963217,
+										1.7091883092036786,
+										1.7644734538463436,
+										1.868319996421241,
+										1.9513436218521754,
+										2.0117105195802774,
+										2.1500000000000004,
+										2.1382685902179843,
+										2.3589306933001115,
+										2.247031024998955,
+										2.5765456130206945,
+										2.3371700761219527,
+										2.8011885782231936,
+										2.4079997309804844,
+										3.031149920299288,
+										2.4589809331329615,
+										3.2646794945813227,
+										2.489725684847713,
+										3.5,
+										2.5,
+										3.735320505418677,
+										2.489725684847713,
+										3.968850079700712,
+										2.4589809331329615,
+										4.198811421776806,
+										2.4079997309804844,
+										4.423454386979306,
+										2.3371700761219523,
+										4.6410693066998885,
+										2.2470310249989547,
+										4.8500000000000005,
+										2.1382685902179843,
+										5.048656378147824,
+										2.011710519580278,
+										5.235526546153657,
+										1.868319996421241,
+										5.409188309203678,
+										1.7091883092036784,
+										5.568319996421241,
+										1.5355265461536562,
+										5.7117105195802775,
+										1.3486563781478245,
+										5.838268590217984,
+										1.15,
+										5.947031024998955,
+										0.9410693066998885,
+										6.037170076121953,
+										0.7234543869793055,
+										6.1079997309804845,
+										0.498811421776806
+									],
+									"width": 2
+								},
+								{
+									"line": [
+										1.857926095308584,
+										0.2399923766742857,
+										1.902522544663956,
+										0.38143424365363704,
+										1.9592767620376952,
+										0.518451044959189,
+										2.0277568135664543,
+										0.6499999999999999,
+										2.1074415247087135,
+										0.775079941796778,
+										2.1977244466977375,
+										0.8927389364671172,
+										2.2979184719828694,
+										1.002081528017131,
+										2.407261063532883,
+										1.1022755533022626,
+										2.5249200582032216,
+										1.192558475291286,
+										2.6500000000000004,
+										1.2722431864335457,
+										2.7815489550408112,
+										1.340723237962305,
+										2.9185657563463634,
+										1.3974774553360443,
+										3.0600076233257147,
+										1.4420739046914162,
+										3.2047980979662185,
+										1.4741731801207536,
+										3.351835237328981,
+										1.4935309867559674,
+										3.5,
+										1.5,
+										3.6481647626710187,
+										1.4935309867559674,
+										3.7952019020337815,
+										1.4741731801207536,
+										3.9399923766742853,
+										1.4420739046914162,
+										4.081434243653637,
+										1.397477455336044,
+										4.218451044959189,
+										1.3407232379623049,
+										4.3500000000000005,
+										1.2722431864335457,
+										4.475079941796778,
+										1.1925584752912861,
+										4.592738936467117,
+										1.1022755533022626,
+										4.702081528017131,
+										1.0020815280171307,
+										4.8022755533022625,
+										0.8927389364671168,
+										4.8925584752912865,
+										0.7750799417967782,
+										4.972243186433546,
+										0.6499999999999999,
+										5.040723237962305,
+										0.518451044959189,
+										5.097477455336044,
+										0.3814342436536368,
+										5.142073904691416,
+										0.23999237667428525
+									],
+									"width": 2
+								},
+								{
+									"line": [
+										1.3782377607281249,
+										1.025,
+										1.4452571085337111,
+										1.134365635786817,
+										1.5179083637813788,
+										1.2400738681165595,
+										1.595992394430421,
+										1.3418349580721018,
+										1.6792951775803846,
+										1.4393699855792035,
+										1.7675883860929587,
+										1.5324116139070416,
+										1.8606300144207972,
+										1.620704822419616,
+										1.9581650419278986,
+										1.7040076055695792,
+										2.059926131883441,
+										1.7820916362186214,
+										2.165634364213183,
+										1.854742891466289,
+										2.2750000000000004,
+										1.9217622392718752
+									],
+									"arrow": "end",
+									"stroke": "#1f5fa8",
+									"width": 2
+								},
+								{
+									"line": [
+										2.5822138461310153,
+										2.071600443688629,
+										2.702358021579966,
+										2.116520510218326,
+										2.824688478248352,
+										2.1550911550488814,
+										2.9488699168575305,
+										2.1872066587238264,
+										3.074561964716021,
+										2.2127789948799097,
+										3.201420108657389,
+										2.231738071521239,
+										3.329096639326893,
+										2.244031923136569,
+										3.4572416042286553,
+										2.2496268531331585,
+										3.5855037669211276,
+										2.2485075261967844,
+										3.7135315697317623,
+										2.2406770103247764,
+										3.84097409735216,
+										2.2261567684168475
+									],
+									"arrow": "end",
+									"stroke": "#1f5fa8",
+									"width": 2
+								},
+								{
+									"line": [
+										4.175311521751648,
+										2.1550911550488814,
+										4.297641978420034,
+										2.116520510218326,
+										4.417786153868985,
+										2.071600443688629,
+										4.535414741264714,
+										2.0204540782397924,
+										4.650205328825432,
+										1.963221602504371,
+										4.7618432835296325,
+										1.9000598867201755,
+										4.8700226135033295,
+										1.8311420527598525,
+										4.9744468067225185,
+										1.7566569996158676,
+										5.074829643732022,
+										1.6768088856414962,
+										5.170895982153121,
+										1.5918165689669679,
+										5.2623825108296955,
+										1.5019130076245435
+									],
+									"arrow": "end",
+									"stroke": "#1f5fa8",
+									"width": 2
+								},
+								{
+									"line": [
+										1.8285709706960334,
+										0.7649999999999999,
+										1.874066873776205,
+										0.8398276150632455,
+										1.9229103462132016,
+										0.9125143702077003,
+										1.975000826114918,
+										0.9829106135502452,
+										2.030231066454099,
+										1.0508714090518427,
+										2.0884873558750012,
+										1.1162568349206223
+									],
+									"arrow": "end",
+									"stroke": "#1f5fa8",
+									"width": 2
+								},
+								{
+									"line": [
+										2.77700927470729,
+										1.5894648393138997,
+										2.8589290154644527,
+										1.6204197298388698,
+										2.94216863189717,
+										1.6476266302368898,
+										3.026556745253911,
+										1.671029525297618,
+										3.111919612188289,
+										1.690580231726734,
+										3.1980814824723547,
+										1.706238497348616
+									],
+									"arrow": "end",
+									"stroke": "#1f5fa8",
+									"width": 2
+								},
+								{
+									"line": [
+										4.031980096726809,
+										1.6552350731609555,
+										4.115591466945275,
+										1.6291930313185006,
+										4.197935420258438,
+										1.5993849363459385,
+										4.278842421960112,
+										1.5658721589501619,
+										4.35814589582691,
+										1.5287236972620666,
+										4.435682567075431,
+										1.4880160347790339
+									],
+									"arrow": "end",
+									"stroke": "#1f5fa8",
+									"width": 2
+								},
+								{
+									"line": [
+										4.888325814653597,
+										1.1406906549858646,
+										4.947714364386787,
+										1.076331900074648,
+										5.004122272317745,
+										1.0093453559334087,
+										5.057433402437537,
+										0.939868938506456,
+										5.107537994570492,
+										0.868045690039654,
+										5.154332890355077,
+										0.7940234845764045
+									],
+									"arrow": "end",
+									"stroke": "#1f5fa8",
+									"width": 2
+								},
+								{
+									"text": "Fast water: erosion",
+									"at": [
+										3.5,
+										2.82
+									],
+									"bold": true,
+									"align": "center",
+									"size": 11
+								},
+								{
+									"text": "(the bank wears away)",
+									"at": [
+										3.5,
+										2.63
+									],
+									"align": "center",
+									"size": 10.5
+								},
+								{
+									"text": "Slow water: deposition",
+									"at": [
+										3.5,
+										0.95
+									],
+									"bold": true,
+									"align": "center",
+									"size": 10.5
+								},
+								{
+									"text": "(sand piles up)",
+									"at": [
+										3.5,
+										0.76
+									],
+									"align": "center",
+									"size": 10.5
+								}
+							]
+						}
+					}
+				}
+			},
+			{
+				"title": "The Willow Creek Flood",
+				"texts": [
+					"The Willow Creek Flood"
+				],
+				"figures": {
+					"**Bar graph": {
+						"title": "Bar graph: Rain in Willow Creek, April 13 to 17",
+						"visual": {
+							"kind": "bar-graph",
+							"labels": [
+								"April 13",
+								"April 14",
+								"April 15",
+								"April 16",
+								"April 17"
+							],
+							"values": [
+								0.4,
+								0.75,
+								1.2,
+								5.3,
+								0.1
+							],
+							"max": 6,
+							"step": 0.5,
+							"title": "Inches of rain"
+						},
+						"text": "April 13: 0.4 inch. April 14: 0.75 inch. April 15: 1.2 inches. April 16: 5.3 inches. April 17: 0.1 inch."
+					}
+				}
+			},
+			{
+				"title": "Roots for the Creek",
+				"texts": [
+					"Roots for the Creek"
+				]
+			}
+		]
+	},
+	{
+		"id": "g4-m01-on-your-own",
+		"from": "units/m01-comparing-with-multiplication-and-multi-step-problems/check.md",
+		"strand": "m",
+		"label": "Comparing with multiplication and multi-step problems · unit check, item 11",
+		"sheets": [
+			{
+				"title": "On your own: three ropes",
+				"own": true,
+				"room": {
+					"A": "l2",
+					"B": "w1 l1",
+					"C": "w1 l1"
+				}
+			}
+		]
+	},
+	{
+		"id": "g4-m02-on-your-own",
+		"from": "units/m02-factors-multiples-and-patterns/check.md",
+		"strand": "m",
+		"label": "Factors, multiples and patterns · unit check, item 9",
+		"sheets": [
+			{
+				"title": "On your own: number clues",
+				"own": true,
+				"room": {
+					"A": "w2 l2",
+					"B": "l2"
+				}
+			}
+		]
+	},
+	{
+		"id": "g4-m03-on-your-own",
+		"from": "units/m03-place-value-to-a-million/check.md",
+		"strand": "m",
+		"label": "Place value to a million · unit check, item 11",
+		"sheets": [
+			{
+				"title": "On your own: six digits",
+				"own": true,
+				"room": {
+					"0": "w.8",
+					"A": "l1",
+					"B": "l1",
+					"C": "w.8 l2",
+					"D": "l2"
+				}
+			}
+		]
+	},
+	{
+		"id": "g4-m04-on-your-own",
+		"from": "units/m04-adding-and-subtracting-big-numbers/check.md",
+		"strand": "m",
+		"label": "Adding and subtracting big numbers · unit check, item 11",
+		"sheets": [
+			{
+				"title": "On your own: missing digits",
+				"own": true,
+				"room": {
+					"A": "w1.4 l1",
+					"B": "l3",
+					"C": "w1.2"
+				}
+			}
+		]
+	},
+	{
+		"id": "g4-m05-on-your-own",
+		"from": "units/m05-multiplying-bigger-numbers/check.md",
+		"strand": "m",
+		"label": "Multiplying bigger numbers · unit check, item 11",
+		"sheets": [
+			{
+				"title": "On your own: two parts are missing",
+				"own": true,
+				"room": {
+					"A": "w.8 l2",
+					"B": "s2 l2",
+					"C": "w.8 l1"
+				}
+			}
+		]
+	},
+	{
+		"id": "g4-m06-on-your-own",
+		"from": "units/m06-dividing-bigger-numbers/check.md",
+		"strand": "m",
+		"label": "Dividing bigger numbers · unit check, item 15",
+		"sheets": [
+			{
+				"title": "On your own: what could it be?",
+				"own": true,
+				"room": {
+					"A": "w1.2 l2",
+					"B": "l2",
+					"C": "w1 l1"
+				}
+			}
+		]
+	},
+	{
+		"id": "g4-m07-on-your-own",
+		"from": "units/m07-equal-fractions-and-comparing-fractions/check.md",
+		"strand": "m",
+		"label": "Equal fractions and comparing fractions · unit check, item 13",
+		"sheets": [
+			{
+				"title": "On your own: closest to one half",
+				"own": true,
+				"room": {
+					"A": "w1.5 l2",
+					"B": "l1",
+					"C": "l3"
+				}
+			}
+		]
+	},
+	{
+		"id": "g4-m08-on-your-own",
+		"from": "units/m08-adding-and-subtracting-fractions/check.md",
+		"strand": "m",
+		"label": "Adding and subtracting fractions · unit check, item 13",
+		"sheets": [
+			{
+				"title": "On your own: a subtraction to fix",
+				"own": true,
+				"room": {
+					"A": "w1.2 l1",
+					"B": "w1.2 l1",
+					"C": "w.8 l1"
+				}
+			}
+		]
+	},
+	{
+		"id": "g4-m09-on-your-own",
+		"from": "units/m09-multiplying-a-fraction-by-a-whole-number/check.md",
+		"strand": "m",
+		"label": "Multiplying a fraction by a whole number · unit check, item 15",
+		"sheets": [
+			{
+				"title": "On your own: laps",
+				"own": true,
+				"room": {
+					"A": "w1 l1",
+					"B": "w1 l1",
+					"C": "w1 l3"
+				}
+			}
+		]
+	},
+	{
+		"id": "g4-m10-on-your-own",
+		"from": "units/m10-decimals/check.md",
+		"strand": "m",
+		"label": "Decimals · unit check, item 12",
+		"sheets": [
+			{
+				"title": "On your own: between 0.3 and 0.4",
+				"own": true,
+				"room": {
+					"A": "l1",
+					"B": "w.7 l1",
+					"C": "w.8 l2"
+				}
+			}
+		]
+	},
+	{
+		"id": "g4-m11-on-your-own",
+		"from": "units/m11-measurement-and-line-plots/check.md",
+		"strand": "m",
+		"label": "Measurement and line plots · unit check, item 11",
+		"sheets": [
+			{
+				"title": "On your own: two posters",
+				"own": true,
+				"room": {
+					"A": "w.8 l1",
+					"B": "w1 l1",
+					"C": "w1.2 l3"
+				}
+			}
+		]
+	},
+	{
+		"id": "g4-m12-on-your-own",
+		"from": "units/m12-angles/check.md",
+		"strand": "m",
+		"label": "Angles · unit check, item 11",
+		"sheets": [
+			{
+				"title": "On your own: slices of a turn",
+				"own": true,
+				"room": {
+					"A": "w.6 l1",
+					"B": "w.7 l1",
+					"C": "l3"
+				},
+				"visual": {
+					"0": {
+						"kind": "fraction",
+						"shape": "circle",
+						"parts": 8,
+						"shaded": 0
+					}
+				}
+			}
+		]
+	},
+	{
+		"id": "g4-m13-on-your-own",
+		"from": "units/m13-lines-shapes-and-symmetry/check.md",
+		"strand": "m",
+		"label": "Lines, shapes and symmetry · unit check, item 11",
+		"sheets": [
+			{
+				"title": "On your own: fold and prove",
+				"own": true,
+				"room": {
+					"A": "s1 l1",
+					"B": "s1 l1",
+					"C": "s1.4 l3"
+				}
+			}
+		]
+	},
+	{
+		"id": "g4-f01-check-texts",
+		"from": "units/f01-word-study-and-reading-smoothly/check.md",
+		"strand": "f",
+		"label": "Word study and reading smoothly · unit check",
+		"sheets": [
+			{
+				"title": "Two texts to read",
+				"texts": [
+					"Hummingbirds",
+					"Snow Day"
+				]
+			}
+		]
+	},
+	{
+		"id": "g4-r01-check-texts",
+		"from": "units/r01-reading-stories-plays-and-poems/check.md",
+		"strand": "r",
+		"label": "Reading stories, plays and poems · unit check",
+		"sheets": [
+			{
+				"title": "The Kite That Wouldn't Fly",
+				"texts": [
+					"The check story: The Kite That Wouldn't Fly"
+				]
+			},
+			{
+				"title": "Kite",
+				"texts": [
+					"The check poem: Kite"
+				]
+			}
+		]
+	},
+	{
+		"id": "g4-r02-check-texts",
+		"from": "units/r02-reading-to-learn/check.md",
+		"strand": "r",
+		"label": "Reading to learn · unit check",
+		"sheets": [
+			{
+				"title": "Sea Turtles: Ocean Travelers",
+				"texts": [
+					"The check text: Sea Turtles: Ocean Travelers"
+				]
+			},
+			{
+				"title": "Timeline and diagram",
+				"texts": [
+					"Timeline: A nest's story",
+					"Diagram: Which way to the sea?"
+				],
+				"figures": {
+					"Draw two": {
+						"title": "Diagram: Which way to the sea?",
+						"visual": {
+							"kind": "figure",
+							"width": 7,
+							"height": 3.62,
+							"shapes": [
+								{
+									"rect": [
+										0,
+										0.3,
+										3.3,
+										3.3
+									],
+									"fill": "ground"
+								},
+								{
+									"rect": [
+										0,
+										2.5,
+										3.3,
+										1.1
+									],
+									"fill": "water"
+								},
+								{
+									"circle": [
+										2.7,
+										3.25,
+										0.17
+									],
+									"fill": "white"
+								},
+								{
+									"text": "Moon",
+									"at": [
+										2.45,
+										3.1999999999999997
+									],
+									"size": 9.5,
+									"align": "right"
+								},
+								{
+									"text": "Ocean",
+									"at": [
+										0.12,
+										3.3499999999999996
+									],
+									"bold": true,
+									"size": 10.5
+								},
+								{
+									"line": [
+										0.0,
+										2.65,
+										0.15,
+										2.684,
+										0.3,
+										2.668,
+										0.45,
+										2.626,
+										0.6,
+										2.619,
+										0.75,
+										2.658,
+										0.9,
+										2.685,
+										1.05,
+										2.661,
+										1.2,
+										2.621,
+										1.35,
+										2.623,
+										1.5,
+										2.665,
+										1.65,
+										2.685,
+										1.8,
+										2.654,
+										1.95,
+										2.617,
+										2.1,
+										2.629,
+										2.25,
+										2.671,
+										2.4,
+										2.683,
+										2.55,
+										2.646,
+										2.7,
+										2.615,
+										2.85,
+										2.635,
+										3.0,
+										2.677,
+										3.15,
+										2.679,
+										3.3,
+										2.639
+									],
+									"stroke": "#ffffff",
+									"width": 2
+								},
+								{
+									"line": [
+										0.0,
+										2.85,
+										0.15,
+										2.884,
+										0.3,
+										2.868,
+										0.45,
+										2.826,
+										0.6,
+										2.819,
+										0.75,
+										2.858,
+										0.9,
+										2.885,
+										1.05,
+										2.861,
+										1.2,
+										2.821,
+										1.35,
+										2.823,
+										1.5,
+										2.865,
+										1.65,
+										2.885,
+										1.8,
+										2.854,
+										1.95,
+										2.817,
+										2.1,
+										2.829,
+										2.25,
+										2.871,
+										2.4,
+										2.883,
+										2.55,
+										2.846,
+										2.7,
+										2.815,
+										2.85,
+										2.835,
+										3.0,
+										2.877,
+										3.15,
+										2.879,
+										3.3,
+										2.839
+									],
+									"stroke": "#ffffff",
+									"width": 2
+								},
+								{
+									"circle": [
+										1.65,
+										1.65,
+										0.13
+									],
+									"fill": "wood"
+								},
+								{
+									"text": "Nest",
+									"at": [
+										2.2,
+										1.6
+									],
+									"size": 10.5,
+									"bold": true
+								},
+								{
+									"rect": [
+										0.2,
+										0.42,
+										0.5,
+										0.3
+									],
+									"fill": "dark"
+								},
+								{
+									"poly": [
+										0.14,
+										0.72,
+										0.76,
+										0.72,
+										0.45,
+										0.96
+									],
+									"fill": "stone"
+								},
+								{
+									"rect": [
+										1.0,
+										0.42,
+										0.5,
+										0.3
+									],
+									"fill": "dark"
+								},
+								{
+									"poly": [
+										0.94,
+										0.72,
+										1.56,
+										0.72,
+										1.25,
+										0.96
+									],
+									"fill": "stone"
+								},
+								{
+									"rect": [
+										1.8,
+										0.42,
+										0.5,
+										0.3
+									],
+									"fill": "dark"
+								},
+								{
+									"poly": [
+										1.74,
+										0.72,
+										2.36,
+										0.72,
+										2.05,
+										0.96
+									],
+									"fill": "stone"
+								},
+								{
+									"rect": [
+										2.6000000000000005,
+										0.42,
+										0.5,
+										0.3
+									],
+									"fill": "dark"
+								},
+								{
+									"poly": [
+										2.54,
+										0.72,
+										3.16,
+										0.72,
+										2.85,
+										0.96
+									],
+									"fill": "stone"
+								},
+								{
+									"line": [
+										1.492,
+										1.85,
+										1.2,
+										2.42
+									],
+									"arrow": "end",
+									"width": 1.8
+								},
+								{
+									"line": [
+										1.65,
+										1.85,
+										1.65,
+										2.42
+									],
+									"arrow": "end",
+									"width": 1.8
+								},
+								{
+									"line": [
+										1.807,
+										1.85,
+										2.1,
+										2.42
+									],
+									"arrow": "end",
+									"width": 1.8
+								},
+								{
+									"text": "Picture A: houses dark",
+									"at": [
+										1.65,
+										0.07999999999999999
+									],
+									"bold": true,
+									"align": "center",
+									"size": 11
+								},
+								{
+									"rect": [
+										3.6,
+										0.3,
+										3.3,
+										3.3
+									],
+									"fill": "ground"
+								},
+								{
+									"rect": [
+										3.6,
+										2.5,
+										3.3,
+										1.1
+									],
+									"fill": "water"
+								},
+								{
+									"circle": [
+										6.300000000000001,
+										3.25,
+										0.17
+									],
+									"fill": "white"
+								},
+								{
+									"text": "Moon",
+									"at": [
+										6.050000000000001,
+										3.1999999999999997
+									],
+									"size": 9.5,
+									"align": "right"
+								},
+								{
+									"text": "Ocean",
+									"at": [
+										3.72,
+										3.3499999999999996
+									],
+									"bold": true,
+									"size": 10.5
+								},
+								{
+									"line": [
+										3.6,
+										2.65,
+										3.75,
+										2.684,
+										3.9,
+										2.668,
+										4.05,
+										2.626,
+										4.2,
+										2.619,
+										4.35,
+										2.658,
+										4.5,
+										2.685,
+										4.65,
+										2.661,
+										4.8,
+										2.621,
+										4.95,
+										2.623,
+										5.1,
+										2.665,
+										5.25,
+										2.685,
+										5.4,
+										2.654,
+										5.55,
+										2.617,
+										5.7,
+										2.629,
+										5.85,
+										2.671,
+										6.0,
+										2.683,
+										6.15,
+										2.646,
+										6.3,
+										2.615,
+										6.45,
+										2.635,
+										6.6,
+										2.677,
+										6.75,
+										2.679,
+										6.9,
+										2.639
+									],
+									"stroke": "#ffffff",
+									"width": 2
+								},
+								{
+									"line": [
+										3.6,
+										2.85,
+										3.75,
+										2.884,
+										3.9,
+										2.868,
+										4.05,
+										2.826,
+										4.2,
+										2.819,
+										4.35,
+										2.858,
+										4.5,
+										2.885,
+										4.65,
+										2.861,
+										4.8,
+										2.821,
+										4.95,
+										2.823,
+										5.1,
+										2.865,
+										5.25,
+										2.885,
+										5.4,
+										2.854,
+										5.55,
+										2.817,
+										5.7,
+										2.829,
+										5.85,
+										2.871,
+										6.0,
+										2.883,
+										6.15,
+										2.846,
+										6.3,
+										2.815,
+										6.45,
+										2.835,
+										6.6,
+										2.877,
+										6.75,
+										2.879,
+										6.9,
+										2.839
+									],
+									"stroke": "#ffffff",
+									"width": 2
+								},
+								{
+									"circle": [
+										5.25,
+										1.65,
+										0.13
+									],
+									"fill": "wood"
+								},
+								{
+									"text": "Nest",
+									"at": [
+										5.800000000000001,
+										1.6
+									],
+									"size": 10.5,
+									"bold": true
+								},
+								{
+									"rect": [
+										3.8000000000000003,
+										0.42,
+										0.5,
+										0.3
+									],
+									"fill": "yellow"
+								},
+								{
+									"poly": [
+										3.74,
+										0.72,
+										4.36,
+										0.72,
+										4.05,
+										0.96
+									],
+									"fill": "stone"
+								},
+								{
+									"line": [
+										3.85,
+										1.02,
+										3.67,
+										1.22
+									],
+									"stroke": "#d9a400",
+									"width": 2
+								},
+								{
+									"line": [
+										4.05,
+										1.02,
+										4.05,
+										1.22
+									],
+									"stroke": "#d9a400",
+									"width": 2
+								},
+								{
+									"line": [
+										4.25,
+										1.02,
+										4.43,
+										1.22
+									],
+									"stroke": "#d9a400",
+									"width": 2
+								},
+								{
+									"rect": [
+										4.6000000000000005,
+										0.42,
+										0.5,
+										0.3
+									],
+									"fill": "yellow"
+								},
+								{
+									"poly": [
+										4.54,
+										0.72,
+										5.16,
+										0.72,
+										4.85,
+										0.96
+									],
+									"fill": "stone"
+								},
+								{
+									"line": [
+										4.65,
+										1.02,
+										4.47,
+										1.22
+									],
+									"stroke": "#d9a400",
+									"width": 2
+								},
+								{
+									"line": [
+										4.85,
+										1.02,
+										4.85,
+										1.22
+									],
+									"stroke": "#d9a400",
+									"width": 2
+								},
+								{
+									"line": [
+										5.05,
+										1.02,
+										5.23,
+										1.22
+									],
+									"stroke": "#d9a400",
+									"width": 2
+								},
+								{
+									"rect": [
+										5.4,
+										0.42,
+										0.5,
+										0.3
+									],
+									"fill": "yellow"
+								},
+								{
+									"poly": [
+										5.34,
+										0.72,
+										5.96,
+										0.72,
+										5.65,
+										0.96
+									],
+									"fill": "stone"
+								},
+								{
+									"line": [
+										5.45,
+										1.02,
+										5.27,
+										1.22
+									],
+									"stroke": "#d9a400",
+									"width": 2
+								},
+								{
+									"line": [
+										5.65,
+										1.02,
+										5.65,
+										1.22
+									],
+									"stroke": "#d9a400",
+									"width": 2
+								},
+								{
+									"line": [
+										5.85,
+										1.02,
+										6.03,
+										1.22
+									],
+									"stroke": "#d9a400",
+									"width": 2
+								},
+								{
+									"rect": [
+										6.200000000000001,
+										0.42,
+										0.5,
+										0.3
+									],
+									"fill": "yellow"
+								},
+								{
+									"poly": [
+										6.14,
+										0.72,
+										6.76,
+										0.72,
+										6.45,
+										0.96
+									],
+									"fill": "stone"
+								},
+								{
+									"line": [
+										6.25,
+										1.02,
+										6.07,
+										1.22
+									],
+									"stroke": "#d9a400",
+									"width": 2
+								},
+								{
+									"line": [
+										6.45,
+										1.02,
+										6.45,
+										1.22
+									],
+									"stroke": "#d9a400",
+									"width": 2
+								},
+								{
+									"line": [
+										6.65,
+										1.02,
+										6.83,
+										1.22
+									],
+									"stroke": "#d9a400",
+									"width": 2
+								},
+								{
+									"line": [
+										5.093,
+										1.45,
+										4.89,
+										1.3
+									],
+									"arrow": "end",
+									"width": 1.8
+								},
+								{
+									"line": [
+										5.25,
+										1.45,
+										5.25,
+										1.3
+									],
+									"arrow": "end",
+									"width": 1.8
+								},
+								{
+									"line": [
+										5.407,
+										1.45,
+										5.61,
+										1.3
+									],
+									"arrow": "end",
+									"width": 1.8
+								},
+								{
+									"text": "Picture B: houses lit",
+									"at": [
+										5.25,
+										0.07999999999999999
+									],
+									"bold": true,
+									"align": "center",
+									"size": 11
+								}
+							]
+						},
+						"text": "Hatchlings crawl toward the brightest horizon."
+					}
+				}
+			},
+			{
+				"title": "The Night the Sand Moved",
+				"texts": [
+					"The second text: The Night the Sand Moved"
+				]
+			},
+			{
+				"title": "Hatchling",
+				"texts": [
+					"The check poem: Hatchling"
+				]
+			}
+		]
+	},
+	{
+		"id": "g4-w03-check-alone",
+		"from": "units/w03-research-talking-and-listening/check.md",
+		"strand": "w",
+		"label": "Research, talking and listening · unit check",
+		"sheets": [
+			{
+				"title": "Two texts to read",
+				"texts": [
+					"The Trouble with a Perfect Lawn",
+					"A Note from the Groundskeeper"
+				]
+			},
+			{
+				"title": "Your writing task",
+				"item": "M3",
+				"plan": 3,
+				"pages": 3
+			}
+		]
+	}
+]

@@ -4,7 +4,8 @@
 
 Do the check after lesson 8, over two sittings of about 30 minutes and a third sitting for items 21 to 24. Item 24 asks about the two-week piece from lesson 8, so save it until that piece is finished. Sit side by side and call it a reading game, not a test.
 
-- **Before you start:** read Beavers: Builders of the Wetland, the two accounts and the three sources (below) yourself. Copy them in large type, with the sources on their own sheet.
+- **Print:** [the texts your child reads](/printables/g5/printables/checks/g5-r02-check-texts.pdf).
+- **Before you start:** read Beavers: Builders of the Wetland, the two accounts and the three sources (below) yourself. The three sources are on their own printed sheet.
 - **Sitting 1 (items 1 to 10):** read Beavers: Builders of the Wetland aloud together, taking turns by part. Read the two accounts together before item 6, and look at the sources before item 7. Your child reads alone in item 10.
 - **Sitting 2 (items 11 to 20 and the mixed items):** reread all the texts together first. Your child reads alone in item 20.
 - **Items 21 to 24 (after lesson 8):** these use a book from home your child hasn't read, the check poem, a 20-minute writing sitting and your child's writing schedule, so give them a third sitting of their own.

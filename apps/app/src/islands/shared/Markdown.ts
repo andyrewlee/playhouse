@@ -126,7 +126,7 @@ const pieces = <M>(
 					: h.a
 							.attrs({
 								href: piece.href,
-								target: /^https?:/i.test(piece.href) ? "_blank" : undefined,
+								target: /^(https?:|\/printables\/)/i.test(piece.href) ? "_blank" : undefined,
 								rel: "noreferrer",
 							})
 							.children(pieces(h, piece.children, md))

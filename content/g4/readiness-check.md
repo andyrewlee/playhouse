@@ -33,10 +33,10 @@ Some items are mixed (43, 46, 97, 130, 134, 145, 146, 155 and 156). They put ski
 ## What you need
 
 - **Math days 1 and 2:** paper and a pencil, grid paper, a square sheet of paper, about 20 toothpicks (or straws), a protractor and a ruler.
-- **Math day 3:** Problems to Work Alone, from the end of this page, copied out or printed; plenty of paper and a pencil; grid paper and a ruler.
-- **English, reading:** the texts at the end of this page, copied out or printed (with the diagram, the bar graph and the timeline drawn as described); sticky notes; paper and a pencil.
+- **Math day 3:** [Problems to Work Alone, printed with room to work](/printables/g4/printables/checks/g4-year-end-math-alone.pdf); extra paper and a pencil; grid paper and a ruler.
+- **English, reading:** [the texts for days 1 to 3, printed](/printables/g4/printables/checks/g4-year-end-texts.pdf), with the diagram, the bar graph and the timeline; sticky notes; paper and a pencil.
 - **English, writing, speaking and language:** paper, a pencil and crayons; poster paper; a computer or tablet with a keyboard and a simple writing program; a voice recorder on a phone or tablet that works without the internet; a children's dictionary and thesaurus, in print or as an app; the texts from English days 1 and 2.
-- **English day 4:** The Ice Harvest, The Card in the Window, The Machine That Makes Cold and the two pages after them, copied out or printed; paper and a pencil; a computer or tablet with a keyboard and a simple writing program, with the spelling checker off; a clock.
+- **English day 4:** [the texts and questions, printed with room to answer](/printables/g4/printables/checks/g4-year-end-reading-alone.pdf); [the writing task, with a plan box and lines](/printables/g4/printables/checks/g4-year-end-writing-alone.pdf); a pencil; a computer or tablet with a keyboard and a simple writing program, with the spelling checker off; a clock.
 - **Science and history days:** paper and a pencil. Copy out the small tables in items 136, 138, 144 and 147, and draw the layers in item 143, before you start.
 
 ## How to run it
@@ -63,8 +63,8 @@ On the other days you sit side by side, and you can give a hint. Today your chil
 
 ### Running the day
 
-- **Before you start.** Print or copy the three texts, Questions to Answer on Your Own and Your Writing Task, from the end of this page. Don't read or talk about them first. Say: "Today you're the only one working. I can't help, and that's fine. Do what you can."
-- **First sitting, about 45 minutes.** Your child reads the three texts and answers the six questions on paper. They may look back, underline and write in the margins.
+- **Before you start.** Print [the three texts and the questions](/printables/g4/printables/checks/g4-year-end-reading-alone.pdf) and [the writing task](/printables/g4/printables/checks/g4-year-end-writing-alone.pdf). The same words are at the end of this page. Don't read or talk about them first. Say: "Today you're the only one working. I can't help, and that's fine. Do what you can."
+- **First sitting, about 45 minutes.** Your child reads the three texts and answers the six questions on the page. They may look back, underline and write in the margins.
 - **Second sitting, about 75 minutes.** Do it after a long break or the next morning. Your child reads the writing task, plans on paper for about 10 minutes, types the piece, then reads it over and fixes it for about 10 minutes. The texts and their answers stay on the table.
 - **What you may do.** Read the directions aloud, help with the computer, and say "Keep going" or "Take a break."
 - **What you may not do.** Explain a text, say what a word means, spell a word or suggest an idea. Turn off the spelling checker and any program that writes for people.
@@ -146,7 +146,7 @@ On the other math days you sit side by side, most questions are about one skill,
 
 ### Running the day
 
-- **Before you start.** Print or copy Problems to Work Alone, from the end of this page. Don't talk about them first. Say: "Today you're the only one working. Some of these are hard, and I can't help. Show me how you think on the paper."
+- **Before you start.** [Print Problems to Work Alone](/printables/g4/printables/checks/g4-year-end-math-alone.pdf). The same problems are at the end of this page. Don't talk about them first. Say: "Today you're the only one working. Some of these are hard, and I can't help. Show me how you think on the paper."
 - **Two sittings, about 30 minutes each.** Problems 167 to 171 in the first, and 172 to 176 after a long break or the next morning. The last problem is the longest.
 - **What your child does.** They write the steps, the answer with its unit, and a sentence or a drawing wherever a problem asks why. If one is too hard, they circle it, go on and come back at the end.
 - **What you may do.** Read a problem aloud, as often as they ask, and say "Keep going" or "Take a break."
@@ -173,7 +173,7 @@ A right answer with no reason isn't enough where the problem says explain, prove
 
 ## The texts
 
-These are written for this check, so you don't need any other books. Copy or print them in large type.
+These are written for this check, so you don't need any other books. [Print the texts for days 1 to 3](/printables/g4/printables/checks/g4-year-end-texts.pdf), or copy them in large type.
 
 ### The Willow Creek Bridge
 
@@ -474,7 +474,7 @@ Today, nearly every home in the United States has a refrigerator. It hums in the
 
 *Hand this page to your child with the three texts. The answers are in items 157 to 162.*
 
-You may look back at the texts as often as you like. Write your answers on paper.
+You may look back at the texts as often as you like. Write your answers under the questions.
 
 **1.** Part A: What is The Ice Harvest mostly about?
 
@@ -528,7 +528,7 @@ Plan for about 10 minutes. Type your piece. Then read it from the top, as if som
 
 ### Problems to Work Alone
 
-*Math day 3. Your child works these alone, on their own paper.*
+*Math day 3. Your child works these alone.*
 
 **167.** A theater has 28 rows with 34 seats in each row. A ticket costs $7. On Friday, 815 seats were filled. On Saturday, 6 rows were empty and every seat in the other rows was filled. On which night were more seats filled, and how many more? Show each step. Which number did you not need?
 

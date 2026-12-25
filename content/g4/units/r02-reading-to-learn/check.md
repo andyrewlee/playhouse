@@ -4,7 +4,8 @@
 
 Do the check after lesson 8, over two sittings of about 30 minutes and a third sitting for items 21 to 24. Sit side by side and call it a reading game, not a test.
 
-- **Before you start:** read Sea Turtles: Ocean Travelers and The Night the Sand Moved (below) yourself. Copy them in large type. Draw the timeline A nest's story on a long strip of paper, and the diagram Which way to the sea? on its own sheet, as described after the first text. Simple shapes and arrows are fine.
+- **Print:** [the texts your child reads](/printables/g4/printables/checks/g4-r02-check-texts.pdf).
+- **Before you start:** read Sea Turtles: Ocean Travelers and The Night the Sand Moved (below) yourself. The timeline and the diagram are drawn on the printed pages.
 - **Sitting 1 (items 1 to 10):** read Sea Turtles: Ocean Travelers aloud together, taking turns by part, with the timeline and the diagram beside it. Read The Night the Sand Moved together before item 6. Your child reads alone in item 10.
 - **Sitting 2 (items 11 to 20 and the mixed items):** reread both texts together first. Your child reads alone in item 20.
 - **Items 21 to 24 (after lesson 8):** these use a book from home your child hasn't read, the check poem, a 15-minute writing sitting and your child's writing calendar, so give them a third sitting of their own. Have the pit-stop card from lesson 8 on the table.

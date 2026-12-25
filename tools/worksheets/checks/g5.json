@@ -1,0 +1,1015 @@
+[
+	{
+		"id": "g5-year-end-math-alone",
+		"from": "readiness-check.md",
+		"strand": "m",
+		"label": "End-of-year check · Math day 3",
+		"note": "Your child works alone, in two sittings: the second half starts on a page of its own. Extra paper is fine. How to run and score this day is in the end-of-year check.",
+		"sheets": [
+			{
+				"title": "Problems to work alone: first half",
+				"problems": "Problems to Work Alone",
+				"half": 1,
+				"room": {
+					"160": "w2.8 l2",
+					"161A": "w1 l1",
+					"161B": "w0.8 l1",
+					"161C": "w0.7 l1",
+					"161D": "l2",
+					"162A": "l4",
+					"162B": "l2",
+					"163A": "l1",
+					"163B": "l3",
+					"163C": "l2",
+					"164A": "w1.2 l1",
+					"164B": "w1 l2"
+				},
+				"visual": {}
+			},
+			{
+				"title": "Problems to work alone: second half",
+				"problems": "Problems to Work Alone",
+				"half": 2,
+				"room": {
+					"165A": "l2",
+					"165B": "l2",
+					"165C": "l2",
+					"165D": "l1",
+					"166A": "w.6 l1",
+					"166B": "l2",
+					"166C": "w.6 l1",
+					"167A": "l2",
+					"167B": "l2",
+					"167C": "l2",
+					"167D": "l2",
+					"168A": "l2",
+					"168B": "l1",
+					"168C": "w.5 l1",
+					"168D": "l2",
+					"169A": "w.6 l1",
+					"169B": "w.6 l1",
+					"169C": "w.8 l1",
+					"169D": "w.6 l1",
+					"169E": "w.7 l1"
+				},
+				"visual": {}
+			}
+		]
+	},
+	{
+		"id": "g5-year-end-reading-alone",
+		"from": "readiness-check.md",
+		"strand": "r",
+		"label": "End-of-year check · English day 4",
+		"note": "The first sitting. Your child reads and answers alone and may write in the margins. How to run and score this day is in the end-of-year check.",
+		"sheets": [
+			{
+				"title": "Losing the Night",
+				"texts": [
+					"Losing the Night"
+				]
+			},
+			{
+				"title": "Why We Light the Streets",
+				"texts": [
+					"Why We Light the Streets"
+				]
+			},
+			{
+				"title": "Six Streets in the Dark",
+				"texts": [
+					"Six Streets in the Dark"
+				]
+			},
+			{
+				"title": "Questions to answer on your own",
+				"questions": "Questions to Answer on Your Own",
+				"room": {
+					"2A": "l4",
+					"3": "l5",
+					"4": "l5",
+					"5": "l5",
+					"6": "l5"
+				}
+			}
+		]
+	},
+	{
+		"id": "g5-year-end-writing-alone",
+		"from": "readiness-check.md",
+		"strand": "w",
+		"label": "End-of-year check · English day 4",
+		"note": "The second sitting. Put the texts and their answers on the table too. If your child types the piece, print only page 1.",
+		"sheets": [
+			{
+				"title": "Your writing task",
+				"task": "Your Writing Task",
+				"plan": 2.6,
+				"pages": 3
+			}
+		]
+	},
+	{
+		"id": "g5-year-end-texts",
+		"from": "readiness-check.md",
+		"strand": "r",
+		"label": "End-of-year check · Texts to read",
+		"note": "The texts for English days 1 to 3. The check tells you which items go with each one.",
+		"sheets": [
+			{
+				"title": "The Heron Rock Logbook",
+				"texts": [
+					"The Heron Rock Logbook"
+				]
+			},
+			{
+				"title": "The Case of the Vanishing Pies",
+				"texts": [
+					"The Case of the Vanishing Pies"
+				],
+				"drop": [
+					"**Comic panels",
+					"- **Panel"
+				]
+			},
+			{
+				"title": "The Old Keeper",
+				"texts": [
+					"The Old Keeper"
+				]
+			},
+			{
+				"title": "Opening Day",
+				"texts": [
+					"Opening Day"
+				]
+			},
+			{
+				"title": "How a Lighthouse Shines",
+				"texts": [
+					"How a Lighthouse Shines"
+				],
+				"figures": {
+					"**Diagram": {
+						"title": "Diagram: Inside the Lantern Room",
+						"visual": {
+							"kind": "figure",
+							"width": 7,
+							"height": 3,
+							"shapes": [
+								{
+									"circle": [
+										3.4,
+										1.5,
+										0.16
+									],
+									"fill": "yellow"
+								},
+								{
+									"text": "Lamp",
+									"at": [
+										3.4,
+										1.08
+									],
+									"bold": true,
+									"align": "center",
+									"size": 11
+								},
+								{
+									"poly": [
+										4.530022693260236,
+										0.41000000000000003,
+										4.530022693260236,
+										0.67,
+										4.770022693260236,
+										0.67
+									],
+									"fill": "water"
+								},
+								{
+									"line": [
+										3.58,
+										1.41,
+										4.510022693260236,
+										0.54
+									],
+									"stroke": "#c98a00",
+									"width": 1.3
+								},
+								{
+									"line": [
+										4.750022693260235,
+										0.54,
+										6.15,
+										0.54
+									],
+									"stroke": "#c98a00",
+									"width": 1.3,
+									"arrow": "end"
+								},
+								{
+									"poly": [
+										4.66842834334896,
+										0.73,
+										4.66842834334896,
+										0.99,
+										4.908428343348961,
+										0.99
+									],
+									"fill": "water"
+								},
+								{
+									"line": [
+										3.58,
+										1.44,
+										4.648428343348961,
+										0.86
+									],
+									"stroke": "#c98a00",
+									"width": 1.3
+								},
+								{
+									"line": [
+										4.88842834334896,
+										0.86,
+										6.15,
+										0.86
+									],
+									"stroke": "#c98a00",
+									"width": 1.3,
+									"arrow": "end"
+								},
+								{
+									"poly": [
+										4.77,
+										1.0499999999999998,
+										4.77,
+										1.31,
+										5.01,
+										1.31
+									],
+									"fill": "water"
+								},
+								{
+									"line": [
+										3.58,
+										1.47,
+										4.75,
+										1.18
+									],
+									"stroke": "#c98a00",
+									"width": 1.3
+								},
+								{
+									"line": [
+										4.989999999999999,
+										1.18,
+										6.15,
+										1.18
+									],
+									"stroke": "#c98a00",
+									"width": 1.3,
+									"arrow": "end"
+								},
+								{
+									"poly": [
+										4.82,
+										1.37,
+										4.82,
+										1.63,
+										5.0600000000000005,
+										1.5
+									],
+									"fill": "water"
+								},
+								{
+									"line": [
+										3.58,
+										1.5,
+										4.800000000000001,
+										1.5
+									],
+									"stroke": "#c98a00",
+									"width": 1.3
+								},
+								{
+									"line": [
+										5.04,
+										1.5,
+										6.15,
+										1.5
+									],
+									"stroke": "#c98a00",
+									"width": 1.3,
+									"arrow": "end"
+								},
+								{
+									"poly": [
+										4.77,
+										1.69,
+										4.77,
+										1.9500000000000002,
+										5.01,
+										1.69
+									],
+									"fill": "water"
+								},
+								{
+									"line": [
+										3.58,
+										1.53,
+										4.75,
+										1.82
+									],
+									"stroke": "#c98a00",
+									"width": 1.3
+								},
+								{
+									"line": [
+										4.989999999999999,
+										1.82,
+										6.15,
+										1.82
+									],
+									"stroke": "#c98a00",
+									"width": 1.3,
+									"arrow": "end"
+								},
+								{
+									"poly": [
+										4.66842834334896,
+										2.0100000000000002,
+										4.66842834334896,
+										2.27,
+										4.908428343348961,
+										2.0100000000000002
+									],
+									"fill": "water"
+								},
+								{
+									"line": [
+										3.58,
+										1.56,
+										4.648428343348961,
+										2.14
+									],
+									"stroke": "#c98a00",
+									"width": 1.3
+								},
+								{
+									"line": [
+										4.88842834334896,
+										2.14,
+										6.15,
+										2.14
+									],
+									"stroke": "#c98a00",
+									"width": 1.3,
+									"arrow": "end"
+								},
+								{
+									"poly": [
+										4.530022693260236,
+										2.33,
+										4.530022693260236,
+										2.59,
+										4.770022693260236,
+										2.33
+									],
+									"fill": "water"
+								},
+								{
+									"line": [
+										3.58,
+										1.59,
+										4.510022693260236,
+										2.46
+									],
+									"stroke": "#c98a00",
+									"width": 1.3
+								},
+								{
+									"line": [
+										4.750022693260235,
+										2.46,
+										6.15,
+										2.46
+									],
+									"stroke": "#c98a00",
+									"width": 1.3,
+									"arrow": "end"
+								},
+								{
+									"poly": [
+										2.269977306739764,
+										0.41000000000000003,
+										2.269977306739764,
+										0.67,
+										2.029977306739764,
+										0.67
+									],
+									"fill": "water"
+								},
+								{
+									"line": [
+										3.2199999999999998,
+										1.41,
+										2.289977306739764,
+										0.54
+									],
+									"stroke": "#c98a00",
+									"width": 1.3
+								},
+								{
+									"line": [
+										2.049977306739764,
+										0.54,
+										0.6499999999999999,
+										0.54
+									],
+									"stroke": "#c98a00",
+									"width": 1.3,
+									"arrow": "end"
+								},
+								{
+									"poly": [
+										2.13157165665104,
+										0.73,
+										2.13157165665104,
+										0.99,
+										1.8915716566510399,
+										0.99
+									],
+									"fill": "water"
+								},
+								{
+									"line": [
+										3.2199999999999998,
+										1.44,
+										2.15157165665104,
+										0.86
+									],
+									"stroke": "#c98a00",
+									"width": 1.3
+								},
+								{
+									"line": [
+										1.9115716566510397,
+										0.86,
+										0.6499999999999999,
+										0.86
+									],
+									"stroke": "#c98a00",
+									"width": 1.3,
+									"arrow": "end"
+								},
+								{
+									"poly": [
+										2.03,
+										1.0499999999999998,
+										2.03,
+										1.31,
+										1.79,
+										1.31
+									],
+									"fill": "water"
+								},
+								{
+									"line": [
+										3.2199999999999998,
+										1.47,
+										2.05,
+										1.18
+									],
+									"stroke": "#c98a00",
+									"width": 1.3
+								},
+								{
+									"line": [
+										1.81,
+										1.18,
+										0.6499999999999999,
+										1.18
+									],
+									"stroke": "#c98a00",
+									"width": 1.3,
+									"arrow": "end"
+								},
+								{
+									"poly": [
+										1.98,
+										1.37,
+										1.98,
+										1.63,
+										1.74,
+										1.5
+									],
+									"fill": "water"
+								},
+								{
+									"line": [
+										3.2199999999999998,
+										1.5,
+										2.0,
+										1.5
+									],
+									"stroke": "#c98a00",
+									"width": 1.3
+								},
+								{
+									"line": [
+										1.7599999999999998,
+										1.5,
+										0.6499999999999999,
+										1.5
+									],
+									"stroke": "#c98a00",
+									"width": 1.3,
+									"arrow": "end"
+								},
+								{
+									"poly": [
+										2.03,
+										1.69,
+										2.03,
+										1.9500000000000002,
+										1.79,
+										1.69
+									],
+									"fill": "water"
+								},
+								{
+									"line": [
+										3.2199999999999998,
+										1.53,
+										2.05,
+										1.82
+									],
+									"stroke": "#c98a00",
+									"width": 1.3
+								},
+								{
+									"line": [
+										1.81,
+										1.82,
+										0.6499999999999999,
+										1.82
+									],
+									"stroke": "#c98a00",
+									"width": 1.3,
+									"arrow": "end"
+								},
+								{
+									"poly": [
+										2.13157165665104,
+										2.0100000000000002,
+										2.13157165665104,
+										2.27,
+										1.8915716566510399,
+										2.0100000000000002
+									],
+									"fill": "water"
+								},
+								{
+									"line": [
+										3.2199999999999998,
+										1.56,
+										2.15157165665104,
+										2.14
+									],
+									"stroke": "#c98a00",
+									"width": 1.3
+								},
+								{
+									"line": [
+										1.9115716566510397,
+										2.14,
+										0.6499999999999999,
+										2.14
+									],
+									"stroke": "#c98a00",
+									"width": 1.3,
+									"arrow": "end"
+								},
+								{
+									"poly": [
+										2.269977306739764,
+										2.33,
+										2.269977306739764,
+										2.59,
+										2.029977306739764,
+										2.33
+									],
+									"fill": "water"
+								},
+								{
+									"line": [
+										3.2199999999999998,
+										1.59,
+										2.289977306739764,
+										2.46
+									],
+									"stroke": "#c98a00",
+									"width": 1.3
+								},
+								{
+									"line": [
+										2.049977306739764,
+										2.46,
+										0.6499999999999999,
+										2.46
+									],
+									"stroke": "#c98a00",
+									"width": 1.3,
+									"arrow": "end"
+								},
+								{
+									"text": "Lens",
+									"at": [
+										1.95,
+										2.78
+									],
+									"bold": true,
+									"align": "center",
+									"size": 11
+								},
+								{
+									"text": "Prism",
+									"at": [
+										4.8,
+										2.78
+									],
+									"bold": true,
+									"align": "center",
+									"size": 11
+								},
+								{
+									"line": [
+										4.8,
+										2.74,
+										4.779999999999999,
+										2.6
+									],
+									"arrow": "end",
+									"width": 1
+								},
+								{
+									"text": "Beam",
+									"at": [
+										6.25,
+										1.45
+									],
+									"bold": true,
+									"size": 11
+								},
+								{
+									"line": [
+										1.45,
+										0.38,
+										1.45,
+										0.3,
+										2.3499999999999996,
+										0.3,
+										2.3499999999999996,
+										0.38
+									],
+									"width": 1
+								},
+								{
+									"text": "one lens is many rings of glass",
+									"at": [
+										1.9,
+										0.1
+									],
+									"align": "center",
+									"size": 9.5
+								}
+							]
+						}
+					}
+				}
+			},
+			{
+				"title": "The Keepers of Heron Rock",
+				"texts": [
+					"The Keepers of Heron Rock"
+				]
+			},
+			{
+				"title": "Two Accounts of the Great Fog",
+				"texts": [
+					"Two Accounts of the Great Fog"
+				]
+			},
+			{
+				"title": "Light the Lamp Again",
+				"texts": [
+					"Light the Lamp Again"
+				],
+				"figures": {
+					"**Bar graph": {
+						"title": "Bar graph: Museum Visitors Each Summer",
+						"visual": {
+							"kind": "bar-graph",
+							"labels": [
+								"First summer",
+								"Second summer",
+								"Last summer"
+							],
+							"values": [
+								1200,
+								2800,
+								4500
+							],
+							"max": 5000,
+							"step": 500,
+							"title": "Visitors"
+						},
+						"text": "First summer: 1,200. Second summer: 2,800. Last summer: 4,500."
+					}
+				}
+			}
+		]
+	},
+	{
+		"id": "g5-m01-on-your-own",
+		"from": "units/m01-expressions-and-patterns/check.md",
+		"strand": "m",
+		"label": "Expressions and patterns · unit check, item 11",
+		"sheets": [
+			{
+				"title": "On your own: match the story",
+				"own": true,
+				"room": {
+					"A": "w1 l1",
+					"B": "l3",
+					"C": "l1"
+				}
+			}
+		]
+	},
+	{
+		"id": "g5-m02-on-your-own",
+		"from": "units/m02-place-value-and-powers-of-ten/check.md",
+		"strand": "m",
+		"label": "Place value and powers of ten · unit check, item 10",
+		"sheets": [
+			{
+				"title": "On your own: what rounds to 4.3?",
+				"own": true,
+				"room": {
+					"A": "w.6 l2",
+					"B": "l3",
+					"C": "w.5 l1"
+				}
+			}
+		]
+	},
+	{
+		"id": "g5-m03-on-your-own",
+		"from": "units/m03-multiplying-and-dividing-whole-numbers/check.md",
+		"strand": "m",
+		"label": "Multiplying and dividing whole numbers · unit check, item 11",
+		"sheets": [
+			{
+				"title": "On your own: buses",
+				"own": true,
+				"room": {
+					"A": "w1.6 l2",
+					"B": "w1 l1",
+					"C": "w1 l2"
+				}
+			}
+		]
+	},
+	{
+		"id": "g5-m04-on-your-own",
+		"from": "units/m04-adding-subtracting-multiplying-and-dividing-decimals/check.md",
+		"strand": "m",
+		"label": "Adding, subtracting, multiplying and dividing decimals · unit check, item 11",
+		"sheets": [
+			{
+				"title": "On your own: more or less than 3.6?",
+				"own": true,
+				"room": {
+					"A": "l4",
+					"B": "w1.6 l2",
+					"C": "l3"
+				}
+			}
+		]
+	},
+	{
+		"id": "g5-m05-on-your-own",
+		"from": "units/m05-adding-and-subtracting-fractions/check.md",
+		"strand": "m",
+		"label": "Adding and subtracting fractions · unit check, item 11",
+		"sheets": [
+			{
+				"title": "On your own: sharing a job",
+				"own": true,
+				"room": {
+					"A": "l3",
+					"B": "w1.2 l1",
+					"C": "w1 l1"
+				}
+			}
+		]
+	},
+	{
+		"id": "g5-m06-on-your-own",
+		"from": "units/m06-multiplying-fractions/check.md",
+		"strand": "m",
+		"label": "Multiplying fractions · unit check, item 17",
+		"sheets": [
+			{
+				"title": "On your own: four pieces of a garden",
+				"own": true,
+				"room": {
+					"A": "s2.4",
+					"B": "l2",
+					"C": "w1.4 l1"
+				}
+			}
+		]
+	},
+	{
+		"id": "g5-m07-on-your-own",
+		"from": "units/m07-dividing-with-unit-fractions/check.md",
+		"strand": "m",
+		"label": "Dividing with unit fractions · unit check, item 13",
+		"sheets": [
+			{
+				"title": "On your own: filling jars",
+				"own": true,
+				"room": {
+					"A": "w1 l1",
+					"B": "w.8 l3",
+					"C": "w.8 l1"
+				}
+			}
+		]
+	},
+	{
+		"id": "g5-m08-on-your-own",
+		"from": "units/m08-converting-measurements-and-line-plots/check.md",
+		"strand": "m",
+		"label": "Converting measurements and line plots · unit check, item 13",
+		"sheets": [
+			{
+				"title": "On your own: a fair share of water",
+				"own": true,
+				"room": {
+					"A": "w1.2 l2",
+					"B": "w.8 l1",
+					"C": "l3"
+				},
+				"visual": {
+					"0": {
+						"kind": "line-plot",
+						"title": "Water in 5 jugs (liters)",
+						"from": 0,
+						"to": 1,
+						"denominator": 4,
+						"xs": [
+							0.5,
+							0.5,
+							0.75,
+							0.75,
+							0.75
+						]
+					}
+				}
+			}
+		]
+	},
+	{
+		"id": "g5-m09-on-your-own",
+		"from": "units/m09-volume/check.md",
+		"strand": "m",
+		"label": "Volume · unit check, item 15",
+		"sheets": [
+			{
+				"title": "On your own: twice as big?",
+				"own": true,
+				"room": {
+					"A": "w1.2 l2",
+					"B": "l2",
+					"C": "s1.6 l2"
+				}
+			}
+		]
+	},
+	{
+		"id": "g5-m10-on-your-own",
+		"from": "units/m10-the-coordinate-plane-and-sorting-shapes/check.md",
+		"strand": "m",
+		"label": "The coordinate plane and sorting shapes · unit check, item 13",
+		"sheets": [
+			{
+				"title": "On your own: corners and points",
+				"own": true,
+				"room": {
+					"A": "l1",
+					"B": "w.5 l1",
+					"C": "l3",
+					"D": "l2"
+				},
+				"visual": {
+					"0": {
+						"kind": "coordinate",
+						"size": 10
+					}
+				}
+			}
+		]
+	},
+	{
+		"id": "g5-f01-check-texts",
+		"from": "units/f01-word-study-and-reading-smoothly/check.md",
+		"strand": "f",
+		"label": "Word study and reading smoothly · unit check",
+		"sheets": [
+			{
+				"title": "Two texts to read",
+				"texts": [
+					"Monarchs on the Move",
+					"Last Bell"
+				]
+			}
+		]
+	},
+	{
+		"id": "g5-r01-check-texts",
+		"from": "units/r01-reading-stories-plays-and-poems/check.md",
+		"strand": "r",
+		"label": "Reading stories, plays and poems · unit check",
+		"sheets": [
+			{
+				"title": "The Clock That Stopped",
+				"texts": [
+					"The check story: The Clock That Stopped"
+				]
+			},
+			{
+				"title": "Sunday Morning",
+				"texts": [
+					"The check poem: Sunday Morning"
+				]
+			}
+		]
+	},
+	{
+		"id": "g5-r02-check-texts",
+		"from": "units/r02-reading-to-learn/check.md",
+		"strand": "r",
+		"label": "Reading to learn · unit check",
+		"sheets": [
+			{
+				"title": "Beavers: Builders of the Wetland",
+				"texts": [
+					"The check text: Beavers: Builders of the Wetland"
+				]
+			},
+			{
+				"title": "The two accounts",
+				"texts": [
+					"The two accounts"
+				]
+			},
+			{
+				"title": "The three sources",
+				"texts": [
+					"The three sources"
+				]
+			},
+			{
+				"title": "The Old Bridge",
+				"texts": [
+					"The check poem: The Old Bridge"
+				]
+			}
+		]
+	},
+	{
+		"id": "g5-w03-check-alone",
+		"from": "units/w03-research-talking-and-listening/check.md",
+		"strand": "w",
+		"label": "Research, talking and listening · unit check",
+		"sheets": [
+			{
+				"title": "Two texts to read",
+				"texts": [
+					"Steering by a Star",
+					"The Clocks in the Sky"
+				]
+			},
+			{
+				"title": "Your writing task",
+				"item": "M3",
+				"plan": 3,
+				"pages": 3
+			}
+		]
+	}
+]

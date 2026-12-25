@@ -35,9 +35,9 @@ Some items are mixed (41 to 45, 145, 146, 155 and 156). They put skills from dif
 ## What you need
 
 - **Math days 1 and 2:** paper and a pencil, 24 counters (beans, buttons or coins) and 4 small plates, a ruler marked in quarter inches, six paper strips cut ahead of time (2 1/2, 3, 3 1/4, 3 1/4, 3 3/4 and 4 1/2 inches long), 24 paper squares 1 inch on each side, centimeter grid paper (or squared paper) and crayons.
-- **Math day 3:** Problems to Work Alone, from the end of this page, copied out or printed; plenty of paper and a pencil; grid paper.
-- **English day 4:** Hens in the Backyard, The Bell Family Votes, and the two pages after them, copied out or printed; paper and a pencil; a computer or tablet with a keyboard and a simple writing program, with the spelling checker off; a clock.
-- **English, reading:** the texts at the end of this page, copied out or printed (the web page and the map drawn as described); one picture storybook your child knows; paper and a pencil.
+- **Math day 3:** [Problems to Work Alone, printed with room to work](/printables/g3/printables/checks/g3-year-end-math-alone.pdf); extra paper and a pencil; grid paper.
+- **English day 4:** [the texts and questions, printed with room to answer](/printables/g3/printables/checks/g3-year-end-reading-alone.pdf); [the writing task, with a plan box and lines](/printables/g3/printables/checks/g3-year-end-writing-alone.pdf); a pencil; a computer or tablet with a keyboard and a simple writing program, with the spelling checker off; a clock.
+- **English, reading:** [the texts for days 1 to 3, printed](/printables/g3/printables/checks/g3-year-end-texts.pdf), with the web page and its map; one picture storybook your child knows; paper and a pencil.
 - **English, writing, speaking and language:** paper, a pencil and crayons; a computer or tablet with a writing app that doesn't need the internet; a voice recorder on a phone or tablet that works without the internet; a beginning dictionary for children; the texts from English day 2.
 - **Science and history:** paper and a pencil, and three slips of paper. Copy the small tables (items 138, 140, 141, 143 and 148) and draw the map (item 155) before you start. These two days are mostly talk, and you can write down what your child says.
 
@@ -67,7 +67,7 @@ On the other math days you sit side by side, most questions are about one skill,
 
 ### Running the day
 
-- **Before you start.** Print or copy Problems to Work Alone, from the end of this page. Don't talk about them first. Say: "Today you're the only one working. Some of these are hard, and I can't help. Show me how you think on the paper."
+- **Before you start.** [Print Problems to Work Alone](/printables/g3/printables/checks/g3-year-end-math-alone.pdf). The same problems are at the end of this page. Don't talk about them first. Say: "Today you're the only one working. Some of these are hard, and I can't help. Show me how you think on the paper."
 - **Two sittings, about 30 minutes each.** Problems 157 to 161 in the first, and 162 to 166 after a long break or the next morning. The last problem is the longest.
 - **What your child does.** They write the steps, the answer with its unit, and a sentence or a drawing wherever a problem asks why. If one is too hard, they circle it, go on and come back at the end.
 - **What you may do.** Read a problem aloud, as often as they ask, and say "Keep going" or "Take a break."
@@ -98,8 +98,8 @@ On the other days you sit side by side, and you can give a hint. Today your chil
 
 ### Running the day
 
-- **Before you start.** Print or copy the two texts, Questions to Answer on Your Own and Your Writing Task, from the end of this page. Don't read or talk about them first. Say: "Today you get to work all by yourself. I can't help, and that's fine. Do what you can."
-- **First sitting, about 40 minutes.** Your child reads both texts and answers the six questions on paper. They may look back and underline. Take a short break between the two texts if they want one.
+- **Before you start.** Print [the two texts and the questions](/printables/g3/printables/checks/g3-year-end-reading-alone.pdf) and [the writing task](/printables/g3/printables/checks/g3-year-end-writing-alone.pdf). The same words are at the end of this page. Don't read or talk about them first. Say: "Today you get to work all by yourself. I can't help, and that's fine. Do what you can."
+- **First sitting, about 40 minutes.** Your child reads both texts and answers the six questions on the page. They may look back and underline. Take a short break between the two texts if they want one.
 - **Second sitting, about 60 minutes.** Do it the next morning, or after a long break. Your child reads the writing task, plans on paper for about 5 minutes, writes the piece, then reads it over and fixes it. The texts and their answers stay on the table.
 - **By hand or typed.** Many Grade 3 children still type slowly. Let your child write by hand, and then type the first few sentences, or the whole piece, for item 176. If they type easily, they can type from the start.
 - **What you may do.** Read the directions aloud, help with the computer, and say "Keep going" or "Take a break."
@@ -173,7 +173,7 @@ These were written for this guide. Children didn't write them.
 
 ## The texts
 
-These are written for this check, so you don't need any other books except the picture storybook from home. Copy or print them in large type.
+These are written for this check, so you don't need any other books except the picture storybook from home. [Print the texts for days 1 to 3](/printables/g3/printables/checks/g3-year-end-texts.pdf), or copy them in large type.
 
 ### The Corner Garden
 
@@ -297,7 +297,7 @@ PIP: (grinning) Deal! But I get to draw the face.
 
 ### Honeybees at Work
 
-*Your child reads this pretend web page (items 67 to 71, and it comes up again in items 84, 93, 94, 101, 103 and 125). Copy it onto paper drawn like a computer screen: a search box and a menu across the top, the bold words written darker, each hyperlink underlined in blue, and the Fast Facts sidebar in a box down the right side. Draw the map on its own sheet. Where it says Photo, draw a quick sketch in a box or just write the description, with the caption under it.*
+*Your child reads this pretend web page (items 67 to 71, and it comes up again in items 84, 93, 94, 101, 103 and 125). The printed page has the search box and the map drawn. If you copy it by hand instead, draw it like a computer screen: a search box and a menu across the top, the bold words written darker, each hyperlink underlined in blue, and the Fast Facts sidebar in a box down the right side. Draw the map on its own sheet.*
 
 **Search box:** (an empty box to type in)
 
@@ -363,7 +363,7 @@ I think bumblebees are the most important visitors a garden can have. That's why
 
 ### Problems to Work Alone
 
-*Math day 3. Your child works these alone, on their own paper.*
+*Math day 3. Your child works these alone.*
 
 **157.** A library has 6 shelves with 40 books on each shelf. A class takes some of the books and packs them in 7 boxes, with 8 books in each box. Each box has a mass of 9 kilograms. How many books are left on the shelves? Show each step. Which number in the story did you not need?
 
@@ -493,7 +493,7 @@ Nora was already looking for a pencil.
 
 *Hand this page to your child with the two texts. The answers are in items 167 to 172.*
 
-You may look back at the texts as often as you like. Write your answers on paper.
+You may look back at the texts as often as you like. Write your answers under the questions.
 
 **1.** Part A: What is the main idea of Hens in the Backyard?
 
