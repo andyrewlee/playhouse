@@ -46,7 +46,7 @@ Open the app beside your child. They see a square and a tipped square, then tap 
 
 ### 4. Play it (5-8 min, off screen, session B)
 
-**Session A, first round (3 min).** Right after the screen, play one short round of this, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, deliver four cards to the Shape Houses, two squares and two circles, knocking on each door. Leave the tipped square and the rectangle for tomorrow. **Session B** plays the whole game.
 
 **Shape Houses.** Lay out the sort mat. **Say: The circles live here. The squares live here. We're the mail carriers.** Take turns flipping the top card of the pile. Say its name, knock on its house (**Say: Knock knock!**) and drop it in.
 

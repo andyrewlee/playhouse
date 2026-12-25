@@ -48,7 +48,7 @@ Open the app beside your child. They tap the teddy in or under the box, put a ca
 
 ### 4. Play it (5-8 min, off screen, session B)
 
-**Session A, first round (3 min).** Right after the screen, play one short round of this, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, play one hide each: you hide Teddy and give the clue word, then your child hides him for you. Stop while they still want more. **Session B** plays the whole game.
 
 **Teddy Hide and Seek.** Take turns being the hider and the seeker. The seeker covers their eyes. The hider puts Teddy in, on or under something and gives one clue word: **Say: Ready! Teddy is UNDER something.** The seeker chooses where to look, one spot at a time. When Teddy turns up, the seeker says where he was: *"Under the pillow!"*
 

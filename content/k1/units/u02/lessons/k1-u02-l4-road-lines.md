@@ -48,7 +48,7 @@ Sit beside your child. On the app, they find the line that goes across like a ro
 
 ### 4. Play it (5-8 min, off screen, session B)
 
-**Session A, first round (3 min).** Right after the screen, play one short round of this, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, play finger roads: one arm sweep, then two or three roads in the flour tray. Save the crayons for tomorrow. **Session B** plays the whole game.
 
 1. **Finger roads.** One arm sweep, then your child drags a finger across the flour tray from left to right. **Say: Did the car make it?** Shake the tray smooth and go again, 3 or 4 times.
 2. **Crayon roads.** At the wall paper, take turns. On your turn, choose one house, draw a road from its green dot all the way across (about a hand long or more), and your child drives the car on it. On their turn, they choose the next house and draw the road with a short crayon, and you drive. **Say: Whose house gets a road next?**

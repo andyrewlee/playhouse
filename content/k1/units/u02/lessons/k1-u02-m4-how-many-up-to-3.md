@@ -50,7 +50,7 @@ Open the app beside your child. They count ducks and say how many, then find the
 
 ### 4. Play it (5-8 min, off screen, session B)
 
-**Session A, first round (3 min).** Right after the screen, play one short round of this, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, fill the basket twice, once with 2 toys and once with 3. Your child takes them out, counts, and tells you how many came out. Leave the empty-basket surprise for tomorrow. **Session B** plays the whole game.
 
 **Counting Basket.** Take turns being the filler and the counter. The counter closes their eyes while the filler secretly puts 1, 2 or 3 toys in the basket. The counter takes them out one at a time onto the mat, counting as they go, and then answers the big question: **Say: How many came out?** *"Two!"* **Say: Two cars!**
 

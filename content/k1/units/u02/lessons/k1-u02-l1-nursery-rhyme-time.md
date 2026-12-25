@@ -55,7 +55,7 @@ If your child is quiet, wait 3 seconds; the hint gives the first sound, then the
 
 ### 4. Play it (5-8 min, off screen, session B)
 
-**Session A, first round (3 min).** Right after the screen, play one short round of this, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, flip just the clock card and the star card. Say each rhyme together once, then again with a pause at "ran up the..." and "like a diamond in the..." Stop while they still want more. **Session B** plays the whole game.
 
 **Rhyme Pick.** The four cards lie face down. Take turns choosing one to flip. Whoever flips it does the actions; the other person is the finisher. Say the rhyme together once, then again with a pause and your "what comes next?" face.
 

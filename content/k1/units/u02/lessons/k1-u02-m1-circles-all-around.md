@@ -53,7 +53,7 @@ No screen? Hold up pairs of shape cards.
 
 ### 4. Play it (5-8 min, off screen, session B)
 
-**Session A, first round (3 min).** Right after the screen, play one short round of this, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, hunt for two circles in one room: your child finds one, you find one, and a finger goes round each edge. Leave them in the basket for tomorrow. **Session B** plays the whole game.
 
 **Circle Hunt.** Take turns being the hunter and the checker. The hunter chooses a spot in the kitchen and brings back one thing. The checker runs a finger around its edge: **Say: Round and round, no corners? Circle! In the basket.** Anything with a corner goes in a "not a circle" pile on the floor.
 
@@ -93,7 +93,7 @@ Back at the table, do the **Circle Hunt page**: in each pair your child colors t
 
 ## Extend
 
-- Add circles that look different: a very big plate and a tiny button, a circle with a pattern.
+- Add circles that look different: a very big plate and a small jar lid, a circle with a pattern.
 - Sort the circle cards by color, reviewing Color Sort from unit 1.
 
 ## Computer science twist
@@ -102,9 +102,9 @@ Back at the table, do the **Circle Hunt page**: in each pair your child colors t
 
 ### Teach the circle machine (4 min)
 
-**You need:** 2 or 3 big plates, the shape cards (big, little and red circles, a square), a button or a jar lid
+**You need:** 2 or 3 big plates, the shape cards (big, little and red circles, a square), a jar lid
 
-You are a learning machine that only knows what it has been shown. Show it 3 examples, all big plates: "Circle, circle, circle." Then hold up the little circle card. The machine says, "Not a circle! Circles are big." Your child checks: round and round, no corners? Then they teach the machine with more examples: the little circle, the red circle, the button. Ask again, and this time the machine gets it right. Finish with the square, which the machine should still call "not a circle."
+You are a learning machine that only knows what it has been shown. Show it 3 examples, all big plates: "Circle, circle, circle." Then hold up the little circle card. The machine says, "Not a circle! Circles are big." Your child checks: round and round, no corners? Then they teach the machine with more examples: the little circle, the red circle, the jar lid. Ask again, and this time the machine gets it right. Finish with the square, which the machine should still call "not a circle."
 
 > **Say:** “Beep. I am a learning machine. I only saw big plates, so I think circles are always big. Is this little one a circle? What can you show me so I learn better?”
 
@@ -114,7 +114,7 @@ You are a learning machine that only knows what it has been shown. Show it 3 exa
 
 - **Your child calls an oval or a heart a circle.** It is round, so it looks close. **Say: It's round, but longer here. A circle is round all the same way.** Move on.
 - **Your child calls a ball a circle.** A ball is round too, but not flat. **Say: That's a ball. The flat top of the cup is a circle.** Keep circles to flat things.
-- **Your child thinks only big ones count** ("That's too little to be a circle"). Their first circles were plates. Put a button on top of a plate: **Say: Round, no corners. Little circle, big circle.**
+- **Your child thinks only big ones count** ("That's too little to be a circle"). Their first circles were plates. Put a jar lid on top of a plate: **Say: Round, no corners. Little circle, big circle.**
 - **Your child names the thing, not the shape** ("plate!"). **Say: Yes, a plate. And its shape is a circle.**
 - **Parent mistake: one perfect circle, or a sticker for each find.** Use many sizes and colors, and praise what your child did: "You checked for corners."
 

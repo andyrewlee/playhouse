@@ -18,7 +18,7 @@ Shared reading helps print knowledge most when it is frequent and interactive, s
 - A real card or note with writing and a picture on it (a birthday card is perfect), in an envelope.
 - Picture and Words page (to print). No printer? Draw Mom and write I LOVE MOM under it in big capitals.
 - Your child's name card (to print) or their name in big capitals.
-- A green crayon, a marker, paper and crayons.
+- A green crayon, a marker, paper, crayons and tape.
 - Music and the 4 feeling faces (happy, sad, mad, scared).
 
 ## Before you start
@@ -55,7 +55,7 @@ No screen? Do the same on the printable page.
 
 ### 4. Play it (5-8 min, off screen, session B)
 
-**Session A, first round (3 min).** Right after the screen, play one short round of this, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, write one short note on a sheet of paper: your child tells you three or four words for someone they love. Read it with your finger under the words, then let their finger ride on yours. Keep it for tomorrow. **Session B** plays the whole game.
 
 **Family Note.** First your child chooses who gets the note: Grandma, Dad, a cousin, even the dog. **Say: What do you want to tell Grandma?** *"I love you and I have a new hat!"* Write your child's exact words in big capitals from a green dot, saying each word as you write. Read it back with your finger under the words, then let their finger ride on yours. They draw a picture above.
 

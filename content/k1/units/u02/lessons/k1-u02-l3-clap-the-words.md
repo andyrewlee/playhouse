@@ -48,11 +48,11 @@ Sit beside your child. Bear on the screen says a short chant and claps once for 
 
 **Say: How many claps do you think "I love you" gets?** Take any guess. **Say: Let's clap it together. I (clap) love (clap) you (clap).**
 
-*Your child claps along, maybe too fast or too many.* That is fine; it is exposure. No screen? Do the same with the real bear.
+*Your child claps along, maybe too fast or too many.* That is fine; it is exposure. Then the app asks how many claps. Clap the words once more, count the claps together and tap the dots, just for fun. No screen? Do the same with the real bear.
 
 ### 4. Play it (5-8 min, off screen, session B)
 
-**Session A, first round (3 min).** Right after the screen, play one short round of this, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, play two rides with the Mom card and the Dad card: "Mom hugs me" and "Dad sings." You push the counters, and you both clap. Stop while they still want more. **Session B** plays the whole game.
 
 **Family Word Train.** Fan the family picture cards face up. Take turns being the engineer. The engineer chooses a card and calls "All aboard!" The other player says a short sentence about it, slowly, and pushes one counter into a train car for each word. Then everyone claps it and the engineer pulls the horn: "Toot toot!"
 
