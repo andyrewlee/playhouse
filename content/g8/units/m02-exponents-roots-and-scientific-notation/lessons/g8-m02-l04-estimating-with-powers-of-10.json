@@ -84,67 +84,77 @@
       {
         "type": "choose",
         "say": "Estimate 0.000071 as a single digit times a power of 10.",
-        "options": [{"text": "7 × 10⁻⁶"}, {"text": "7 × 10⁵"}, {"text": "71 × 10⁻⁴"}, {"text": "7 × 10⁻⁵"}],
+        "options": [{"text": "7 × 10⁻⁶"}, {"text": "7 × 10⁵"}, {"text": "7 × 10⁻⁴"}, {"text": "7 × 10⁻⁵"}],
         "answer": 3,
         "hints": [
-          "The number is less than 1, so the exponent is negative. Round it first: about 0.00007.",
+          "Is the number more than 1 or less than 1? So what sign does the exponent need?",
           "Count the places from the decimal point to the 7, including the 7's own place."
         ]
       },
       {
         "type": "choose",
-        "say": "How many times as large is 9 × 10⁸ as 3 × 10⁵?",
-        "options": [{"text": "3"}, {"text": "30,000"}, {"text": "3,000"}, {"text": "300"}],
+        "say": "How many times as large is 9 × 10⁴ as 3 × 10⁻²?",
+        "options": [{"text": "300"}, {"text": "30,000"}, {"text": "3,000,000"}, {"text": "3"}],
         "answer": 2,
         "hints": [
           "Divide the digits first: 9 ÷ 3.",
-          "Then divide the powers of 10: 10⁸ ÷ 10⁵. Subtract the exponents, then multiply the two results."
+          "Then divide the powers of 10. What is 4 − (−2)?"
         ]
       },
       {
         "type": "choose",
         "say": "Earth has about 8 × 10⁹ people and the United States about 3 × 10⁸. About how many times as many people live on Earth?",
-        "options": [{"text": "about 27 times"}, {"text": "about 3 times"}, {"text": "about 270 times"}, {"text": "about 5 times"}],
+        "options": [
+          {"text": "about 27 times"},
+          {"text": "about 3 times"},
+          {"text": "about 270 times"},
+          {"text": "about 5 times"}
+        ],
         "answer": 0,
         "hints": [
-          "Divide the digits: 8 ÷ 3 is a bit less than 3.",
-          "Divide the powers of 10: 10⁹ ÷ 10⁸ is 10. Multiply that by your first answer."
+          "Divide the digits: is 8 ÷ 3 more or less than 3?",
+          "Now divide the powers of 10. What do you do with the two answers?"
         ]
       },
       {
         "type": "choose",
         "say": "A bacterium is about 2 × 10⁻⁶ meters long. A human hair is about 1 × 10⁻⁴ meters wide. About how many bacteria would fit end to end across the hair?",
-        "options": [{"text": "about 50"}, {"text": "about 5"}, {"text": "about 500"}, {"text": "about 2"}],
+        "options": [{"text": "about 50"}, {"text": "about 5"}, {"text": "about 500"}, {"text": "about 200"}],
         "answer": 0,
         "hints": [
-          "Rewrite the hair's width with the same power of 10: 1 × 10⁻⁴ is 100 × 10⁻⁶.",
-          "Now ask how many 2s fit in 100."
+          "\"How many fit\" means divide. What is 1 ÷ 2? What is 10⁻⁴ ÷ 10⁻⁶?",
+          "A digit answer less than 1 is fine. What do you get when you multiply it by the power of 10?"
         ]
       },
       {
         "type": "order",
         "say": "Put these in order from least to greatest.",
-        "items": [{"text": "8 × 10⁻⁴"}, {"text": "5 × 10⁻³"}, {"text": "2 × 10⁻²"}, {"text": "3 × 10²"}, {"text": "7 × 10³"}],
+        "items": [
+          {"text": "9 × 10⁻⁵"},
+          {"text": "2 × 10⁻⁴"},
+          {"text": "7 × 10⁻⁴"},
+          {"text": "9 × 10³"},
+          {"text": "2 × 10⁴"}
+        ],
         "hints": [
-          "Look at the powers of 10 first. The bigger the exponent, the bigger the number, when each number has a single digit in front.",
-          "Negative exponents make numbers less than 1. 10⁻⁴ is smaller than 10⁻³."
+          "Which matters more, the digit or the power of 10? Look at the exponents first.",
+          "Which is greater, −5 or −4? When two numbers have the same power of 10, what decides?"
         ]
       },
       {
-        "type": "sort",
-        "say": "Is each number greater than one million, or less than one million?",
-        "bins": [{"text": "Greater than 1,000,000"}, {"text": "Less than 1,000,000"}],
-        "items": [
-          {"text": "2 × 10⁷", "bin": 0},
-          {"text": "4 × 10⁸", "bin": 0},
-          {"text": "3 × 10⁶", "bin": 0},
-          {"text": "9 × 10⁵", "bin": 1},
-          {"text": "5 × 10⁴", "bin": 1},
-          {"text": "8 × 10⁻⁶", "bin": 1}
+        "type": "debug",
+        "say": "Someone estimated how many times as large 6,120,000,000 is as 28,000. Tap the line with the first mistake.",
+        "steps": [
+          {"text": "6,120,000,000 is about 6 × 10⁹."},
+          {"text": "28,000 is about 3 × 10⁵."},
+          {"text": "6 ÷ 3 = 2, and 10⁹ ÷ 10⁵ = 10⁴."},
+          {"text": "So it is about 20,000 times as large."}
         ],
+        "wrong": 1,
+        "fix": {"text": "28,000 is about 3 × 10⁴."},
         "hints": [
-          "One million is 1 × 10⁶. Compare each exponent with 6.",
-          "9 × 10⁵ is 900,000. Is that more or less than a million?"
+          "Check the two estimates first. Write each one back out with all its zeros.",
+          "For each number, count only the places to the right of its first digit. Do the exponents match?"
         ]
       },
       {

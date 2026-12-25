@@ -78,21 +78,27 @@
       {
         "type": "choose",
         "say": "What is 2⁻³?",
-        "options": [{"text": "−8"}, {"text": "−6"}, {"text": "1/8"}, {"text": "8"}],
+        "options": [{"text": "−8"}, {"text": "−6"}, {"text": "1/8"}, {"text": "1/6"}],
         "answer": 2,
         "hints": [
-          "Follow the ladder: 2⁰ is 1, and each step down divides by 2 again.",
-          "2⁻¹ is 1/2 and 2⁻² is 1/4. Divide by 2 one more time."
+          "Follow the ladder down from 2⁰ = 1. What do you do at each step?",
+          "How many steps below 2⁰ is 2⁻³? Take them one at a time."
         ]
       },
       {
         "type": "choose",
-        "say": "What is 7⁰?",
-        "options": [{"text": "1"}, {"text": "0"}, {"text": "7"}],
-        "answer": 0,
+        "say": "Which one has a different value from the others?",
+        "options": [
+          {"text": "7⁰"},
+          {"text": "4⁵ ÷ 4⁵"},
+          {"text": "(−1)⁵"},
+          {"text": "3² × 3⁻²"},
+          {"text": "(−6)⁰"}
+        ],
+        "answer": 2,
         "hints": [
-          "Think of 7² ÷ 7². What is any number, except 0, divided by itself?",
-          "The dividing rule says 7² ÷ 7² is 7 to the 2 minus 2. What is 49 ÷ 49?"
+          "What is any number, except 0, divided by itself? What does the dividing rule call that?",
+          "Which of these is not a zero power in disguise? Find its value by writing out the factors."
         ]
       },
       {
@@ -107,12 +113,12 @@
       },
       {
         "type": "choose",
-        "say": "What is 3⁻³ as a fraction?",
-        "options": [{"text": "−27"}, {"text": "1/27"}, {"text": "−9"}, {"text": "1/9"}],
-        "answer": 1,
+        "say": "Which of these equals 3⁻³?",
+        "options": [{"text": "−27"}, {"text": "1/9"}, {"text": "1/27"}, {"text": "3 × (−3)"}],
+        "answer": 2,
         "hints": [
-          "A negative exponent means the reciprocal of the positive power. What is 3³?",
-          "3 × 3 × 3 is 27. Now take its reciprocal."
+          "A negative exponent means one over the positive power. What is 3³?",
+          "Is 3⁻³ more than 0 or less than 0? Think of the smallest strip of paper."
         ]
       },
       {
@@ -120,17 +126,19 @@
         "say": "Is each value less than 1, equal to 1, or greater than 1?",
         "bins": [{"text": "Less than 1"}, {"text": "Equal to 1"}, {"text": "Greater than 1"}],
         "items": [
-          {"text": "2⁻¹", "bin": 0},
           {"text": "10⁻²", "bin": 0},
-          {"text": "6⁻²", "bin": 0},
-          {"text": "5⁰", "bin": 1},
           {"text": "4³ × 4⁻³", "bin": 1},
-          {"text": "(1/2)⁻²", "bin": 2},
-          {"text": "3⁵ ÷ 3²", "bin": 2}
+          {"text": "(3/4)⁻¹", "bin": 2},
+          {"text": "(3/4)²", "bin": 0},
+          {"text": "5⁻³ × 5²", "bin": 0},
+          {"text": "5⁰", "bin": 1},
+          {"text": "3⁵ ÷ 3²", "bin": 2},
+          {"text": "2⁻¹", "bin": 0},
+          {"text": "(1/2)⁻²", "bin": 2}
         ],
         "hints": [
-          "Turn each one into a single power first. A positive exponent on a number bigger than 1 makes it bigger; a negative exponent makes a fraction.",
-          "(1/2)⁻² means the reciprocal of (1/2)², and the reciprocal of 1/4 is 4. And 4³ × 4⁻³ is 4 to the 3 + (−3)."
+          "Can you turn each one into a single power first? What does the sign of the exponent tell you when the base is a whole number bigger than 1?",
+          "For a fraction with a negative exponent, flip the base first. Is the flipped fraction more than 1 or less than 1?"
         ]
       },
       {
@@ -138,18 +146,24 @@
         "say": "Put these in order from least to greatest.",
         "items": [{"text": "10⁻²"}, {"text": "2⁻³"}, {"text": "3⁻¹"}, {"text": "2⁰"}, {"text": "(1/2)⁻²"}],
         "hints": [
-          "Write each one as a fraction or a decimal: 10⁻² is 1/100 and 2⁻³ is 1/8.",
-          "3⁻¹ is 1/3, 2⁰ is 1 and (1/2)⁻² is 2². Compare all five."
+          "Write each one with no negative exponent. Which ones are \"one over\" something?",
+          "For fractions with 1 on top, does a bigger bottom make the fraction bigger or smaller?"
         ]
       },
       {
-        "type": "choose",
-        "say": "Which power of 10 equals 0.001?",
-        "options": [{"text": "10³"}, {"text": "−10³"}, {"text": "10⁻²"}, {"text": "10⁻³"}],
-        "answer": 3,
+        "type": "debug",
+        "say": "Someone found the value of 10⁻⁴ × 10⁻² ÷ 10⁻³. Tap the line with the first mistake.",
+        "steps": [
+          {"text": "10⁻⁴ × 10⁻² ÷ 10⁻³"},
+          {"text": "= 10⁻⁶ ÷ 10⁻³"},
+          {"text": "= 10⁻⁹"},
+          {"text": "= 0.000000001"}
+        ],
+        "wrong": 2,
+        "fix": {"text": "= 10⁻³, which is 0.001"},
         "hints": [
-          "0.001 is one thousandth, which is 1/1,000. Write 1,000 as a power of 10.",
-          "One over a power of 10 has a negative exponent."
+          "Which rule goes with ×, and which goes with ÷? Check each line against the one above it.",
+          "Write the subtraction of the exponents out in full. What happens when you subtract a negative number?"
         ]
       },
       {

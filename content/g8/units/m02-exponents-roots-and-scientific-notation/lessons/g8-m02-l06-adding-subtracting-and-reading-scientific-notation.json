@@ -70,12 +70,17 @@
       {"type": "show", "say": "To add in scientific notation, make the powers of 10 match first. Then add the front parts and tidy up.", "show": [{"text": "3 × 10⁵ + 4 × 10⁴"}, {"text": "= 30 × 10⁴ + 4 × 10⁴"}, {"text": "= 34 × 10⁴"}, {"text": "= 3.4 × 10⁵"}]},
       {
         "type": "choose",
-        "say": "Find (2.6 × 10⁷) + (4.1 × 10⁷).",
-        "options": [{"text": "6.7 × 10⁷"}, {"text": "6.7 × 10¹⁴"}, {"text": "1.07 × 10⁸"}],
+        "say": "Find (6.6 × 10⁷) + (4.1 × 10⁷) in scientific notation.",
+        "options": [
+          {"text": "1.07 × 10⁸"},
+          {"text": "10.7 × 10⁷"},
+          {"text": "1.07 × 10¹⁵"},
+          {"text": "1.07 × 10⁷"}
+        ],
         "answer": 0,
         "hints": [
-          "Both numbers count in the same unit, 10⁷, like 2.6 million plus 4.1 million. Does the power of 10 change?",
-          "Add only the front parts: 2.6 + 4.1. The power of 10 stays the same."
+          "Both numbers count in the same unit, 10⁷, like 6.6 dimes plus 4.1 dimes. Does the unit change when you add?",
+          "Is your first part less than 10? If not, how do you fix it without changing the value?"
         ]
       },
       {
@@ -84,8 +89,8 @@
         "options": [{"text": "2 × 10¹"}, {"text": "7.4 × 10⁵"}, {"text": "2 × 10⁵"}, {"text": "7.4 × 10⁴"}],
         "answer": 1,
         "hints": [
-          "The powers of 10 don't match. Rewrite 8 × 10⁵ with 10⁴: it is 80 × 10⁴.",
-          "Now subtract the front parts: 80 − 6. Then put the answer back in scientific notation."
+          "The powers of 10 don't match. How many 10⁴s are in 8 × 10⁵?",
+          "Now both count in 10⁴s, so subtract the front parts. Is the answer in scientific notation yet?"
         ]
       },
       {
@@ -94,44 +99,69 @@
         "options": [{"text": "0.00000052"}, {"text": "5,200,000"}, {"text": "0.0000052"}, {"text": "−0.8"}],
         "answer": 2,
         "hints": [
-          "The E means times 10 to the power that follows. So it is 5.2 × 10⁻⁶.",
-          "A negative exponent makes a small number. Move the decimal point 6 places to the left of where it is in 5.2."
+          "What does the E stand for? Say the number in words: 5.2 times 10 to the what?",
+          "Is the number bigger or smaller than 1? How many places does the decimal point move?"
         ]
       },
       {
-        "type": "sort",
-        "say": "Which unit fits best for each measurement: millimeters or kilometers?",
-        "bins": [{"text": "Millimeters"}, {"text": "Kilometers"}],
-        "items": [
-          {"text": "The thickness of a coin", "bin": 0},
-          {"text": "How far the seafloor spreads in a year", "bin": 0},
-          {"text": "The width of a grain of rice", "bin": 0},
-          {"text": "The distance from Paris to Rome", "bin": 1},
-          {"text": "The length of a long river", "bin": 1},
-          {"text": "How far a plane flies in an hour", "bin": 1}
+        "type": "choose",
+        "say": "A glacier slides 3 × 10⁻⁶ kilometers every minute. Which says the same speed in a unit you can picture?",
+        "options": [
+          {"text": "0.003 millimeters a minute"},
+          {"text": "30 centimeters a minute"},
+          {"text": "3 millimeters a minute"},
+          {"text": "0.000003 meters a minute"}
         ],
+        "answer": 2,
         "hints": [
-          "A millimeter is about the thickness of a coin's edge. A kilometer is about a ten-minute walk.",
-          "Pick the unit that gives a number you can picture, not a number with lots of zeros."
+          "1 kilometer is 10³ meters, and 1 meter is 10³ millimeters. How many millimeters is 1 kilometer?",
+          "Multiply 3 × 10⁻⁶ by that number. What happens to the powers of 10?"
         ]
       },
       {
         "type": "choose",
         "say": "Earth's mass is about 5.97 × 10²⁴ kilograms and the Moon's is about 7.35 × 10²² kilograms. About what is their total mass?",
-        "options": [{"text": "about 6.04 × 10²⁴ kg"}, {"text": "about 1.33 × 10²⁵ kg"}, {"text": "about 1.33 × 10⁴⁷ kg"}],
+        "options": [
+          {"text": "about 6.04 × 10²⁴ kg"},
+          {"text": "about 1.33 × 10²⁵ kg"},
+          {"text": "about 1.33 × 10⁴⁷ kg"},
+          {"text": "about 6.71 × 10²⁴ kg"}
+        ],
         "answer": 0,
         "hints": [
-          "The powers of 10 don't match. Rewrite Earth's mass with 10²²: 5.97 × 10²⁴ is 597 × 10²².",
-          "Add 597 + 7.35, keep 10²², and then put the answer back in scientific notation."
+          "The powers of 10 don't match. How many 10²²s are in Earth's mass?",
+          "Once both count in 10²²s, add the front parts. Is the total close to Earth's mass, or much bigger?"
         ]
       },
       {
         "type": "order",
         "say": "Put these in order from least to greatest.",
-        "items": [{"text": "3.1 × 10⁻³"}, {"text": "0.0062"}, {"text": "6.2 × 10⁻²"}, {"text": "0.5"}, {"text": "4E2"}],
+        "items": [
+          {"text": "3.1 × 10⁻³"},
+          {"text": "0.0062"},
+          {"text": "6.2 × 10⁻²"},
+          {"text": "0.5"},
+          {"text": "4E2"}
+        ],
         "hints": [
-          "Write each one as a decimal. 3.1 × 10⁻³ is 0.0031, and 6.2 × 10⁻² is 0.062.",
-          "4E2 is how a calculator shows 4 × 10². Is that more or less than 1?"
+          "Can you write each one as a plain decimal, all with the same number of places?",
+          "What does 4E2 mean on a calculator? Is it more or less than 1?"
+        ]
+      },
+      {
+        "type": "debug",
+        "say": "Someone found 7,000 + (4.5 × 10⁵). Tap the line with the first mistake.",
+        "steps": [
+          {"text": "7,000 = 7 × 10³"},
+          {"text": "4.5 × 10⁵ = 45 × 10³"},
+          {"text": "7 × 10³ + 45 × 10³ = 52 × 10³"},
+          {"text": "52 × 10³ = 5.2 × 10⁴"}
+        ],
+        "wrong": 1,
+        "fix": {"text": "4.5 × 10⁵ = 450 × 10³"},
+        "hints": [
+          "Check each line by writing both sides as ordinary numbers. Which line isn't true?",
+          "If the power of 10 gets 100 times smaller, how many times bigger must the front part be?"
         ]
       },
       {

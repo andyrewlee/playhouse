@@ -89,12 +89,12 @@
       },
       {
         "type": "choose",
-        "say": "Write 7⁸ ÷ 7⁶ as one power.",
-        "options": [{"text": "7¹⁴"}, {"text": "1²"}, {"text": "7²"}, {"text": "7⁴⁸"}],
+        "say": "A factory packs 7⁸ beads into bags of 7⁶ beads each. How many bags does it fill?",
+        "options": [{"text": "1"}, {"text": "14"}, {"text": "49"}, {"text": "7¹⁴"}],
         "answer": 2,
         "hints": [
           "Write it as a fraction with eight 7s on top and six 7s on the bottom. What does each 7 on the bottom cancel?",
-          "Each pair of 7s on top and bottom divides to 1. How many 7s are left on top?"
+          "How many 7s are left on top? Multiply them together."
         ]
       },
       {
@@ -112,36 +112,68 @@
         "say": "Is each expression equal to 2⁶, or not?",
         "bins": [{"text": "Equal to 2⁶"}, {"text": "Not equal to 2⁶"}],
         "items": [
-          {"text": "2² × 2⁴", "bin": 0},
           {"text": "2⁸ ÷ 2²", "bin": 0},
-          {"text": "(2³)²", "bin": 0},
+          {"text": "(2²)⁴", "bin": 1},
+          {"text": "6²", "bin": 1},
           {"text": "4³", "bin": 0},
           {"text": "2³ × 2²", "bin": 1},
-          {"text": "(2²)⁴", "bin": 1},
-          {"text": "6²", "bin": 1}
+          {"text": "(2³)²", "bin": 0},
+          {"text": "2² × 2⁴", "bin": 0}
         ],
         "hints": [
-          "Turn each one into a single power of 2 if you can. Multiplying adds exponents, dividing subtracts them, and a power of a power multiplies them.",
-          "4 is 2², so 4³ is (2²)³. And 6² is 36, but 2⁶ is 2 × 2 × 2 × 2 × 2 × 2. Compare the values."
+          "Can you turn each one into a single power of 2? Is it more folds, fewer folds, or the same move repeated?",
+          "Which of these have a base that isn't 2? Write that base as 2s multiplied, or find the value and compare it with 2⁶."
         ]
       },
       {
         "type": "choose",
-        "say": "What is (−2)⁵?",
-        "options": [{"text": "−32"}, {"text": "32"}, {"text": "−10"}, {"text": "10"}],
-        "answer": 0,
+        "say": "Write 4³ × 8² as one power of 2.",
+        "options": [{"text": "32⁵"}, {"text": "2¹⁰"}, {"text": "2¹²"}, {"text": "2³⁶"}],
+        "answer": 2,
         "hints": [
-          "Write it as five factors of −2. Is the product positive or negative?",
-          "An odd number of negative factors makes the product negative. Now find 2⁵ for the size."
+          "Each 4 is two 2s multiplied, and each 8 is three 2s multiplied. How many 2s are in 4³?",
+          "How many 2s are in 8²? What happens to the two counts when you multiply the powers?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which one is negative?",
+        "options": [{"text": "(−2)⁶"}, {"text": "−3⁴"}, {"text": "(−5)²"}, {"text": "(−1)¹⁰⁰"}],
+        "answer": 1,
+        "hints": [
+          "Circle the base of each power. Is the minus sign inside the parentheses, or outside?",
+          "For each one, count the negative factors. What sign does an even number of them give?"
+        ]
+      },
+      {
+        "type": "debug",
+        "say": "Someone simplified (5² × 5⁴)³ ÷ 5⁶ like this. Tap the line with the first mistake.",
+        "steps": [
+          {"text": "(5² × 5⁴)³ ÷ 5⁶"},
+          {"text": "= (5⁶)³ ÷ 5⁶"},
+          {"text": "= 5⁹ ÷ 5⁶"},
+          {"text": "= 5³"}
+        ],
+        "wrong": 2,
+        "fix": {"text": "= 5¹⁸ ÷ 5⁶"},
+        "hints": [
+          "Check one line at a time against the line above it. Which rule was used to get each one?",
+          "Write the power of a power as repeated multiplication. How many groups are there, and how many 5s are in each?"
         ]
       },
       {
         "type": "order",
         "say": "Find each value, then put them in order from least to greatest.",
-        "items": [{"text": "(−2)³"}, {"text": "2⁶ ÷ 2⁴"}, {"text": "3³"}, {"text": "(2²)³"}, {"text": "10²"}],
+        "items": [
+          {"text": "(−2)³"},
+          {"text": "2⁶ ÷ 2⁴"},
+          {"text": "3³"},
+          {"text": "(2²)³"},
+          {"text": "10²"}
+        ],
         "hints": [
-          "(−2)³ has three negative factors, so it is negative. 2⁶ ÷ 2⁴ is 2 to the 6 minus 4.",
-          "(2²)³ is 2 to the 2 times 3. Write every value as a plain number before you order them."
+          "How many negative factors does (−2)³ have? What does that do to its sign?",
+          "Which of these can become one power first? Write every value as a plain number before you order them."
         ]
       },
       {

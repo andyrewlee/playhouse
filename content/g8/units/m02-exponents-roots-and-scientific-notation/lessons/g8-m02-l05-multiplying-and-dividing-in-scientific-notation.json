@@ -80,11 +80,16 @@
       {
         "type": "choose",
         "say": "Which shows 0.00062 in scientific notation?",
-        "options": [{"text": "6.2 × 10⁴"}, {"text": "62 × 10⁻⁵"}, {"text": "6.2 × 10⁻⁴"}, {"text": "6.2 × 10⁻³"}],
+        "options": [
+          {"text": "6.2 × 10⁴"},
+          {"text": "62 × 10⁻⁵"},
+          {"text": "6.2 × 10⁻⁴"},
+          {"text": "6.2 × 10⁻³"}
+        ],
         "answer": 2,
         "hints": [
-          "The number is less than 1, so the exponent is negative. The first part must be at least 1 and less than 10.",
-          "Move the decimal point to just after the 6. Count how many places it moved."
+          "How big can the first part be in scientific notation? Where does the decimal point have to go?",
+          "Count how many places the point moved. Is the number less than 1 or more than 1?"
         ]
       },
       {
@@ -92,27 +97,32 @@
         "say": "Is each number written in scientific notation, or not?",
         "bins": [{"text": "Scientific notation"}, {"text": "Not scientific notation"}],
         "items": [
-          {"text": "3.7 × 10⁸", "bin": 0},
-          {"text": "1 × 10⁻⁶", "bin": 0},
-          {"text": "9.99 × 10²", "bin": 0},
           {"text": "12 × 10⁴", "bin": 1},
           {"text": "0.5 × 10³", "bin": 1},
+          {"text": "9.99 × 10²", "bin": 0},
           {"text": "4 × 8⁵", "bin": 1},
-          {"text": "10 × 10⁻²", "bin": 1}
+          {"text": "10 × 10⁻²", "bin": 1},
+          {"text": "1 × 10⁻⁶", "bin": 0},
+          {"text": "3.7 × 10⁸", "bin": 0}
         ],
         "hints": [
           "Check two things: is the first part at least 1 and less than 10, and is it times a power of 10?",
-          "10 is not less than 10, and 0.5 is less than 1. And 8⁵ is not a power of 10."
+          "Look hard at the ones near the edge. Is 1 allowed in front? Is 10?"
         ]
       },
       {
         "type": "choose",
         "say": "Find (4 × 10⁵)(3 × 10⁸) in scientific notation.",
-        "options": [{"text": "1.2 × 10¹⁴"}, {"text": "1.2 × 10¹³"}, {"text": "7 × 10¹³"}, {"text": "1.2 × 10⁴⁰"}],
+        "options": [
+          {"text": "1.2 × 10¹⁴"},
+          {"text": "1.2 × 10¹²"},
+          {"text": "7 × 10¹³"},
+          {"text": "1.2 × 10⁴¹"}
+        ],
         "answer": 0,
         "hints": [
-          "Multiply the first parts: 4 × 3. Then multiply the powers of 10 by adding the exponents.",
-          "The first part came out as 12, which is too big. 12 is 1.2 × 10, so one more factor of 10 joins the power of 10."
+          "Multiply the first parts. What do you do with the exponents when you multiply powers of 10?",
+          "Is your first part less than 10? If you make it 10 times smaller, what has to happen to the power of 10?"
         ]
       },
       {
@@ -128,21 +138,47 @@
       {
         "type": "choose",
         "say": "Find (2 × 10⁻³) ÷ (8 × 10⁴) in scientific notation.",
-        "options": [{"text": "4 × 10⁻⁷"}, {"text": "2.5 × 10⁻⁸"}, {"text": "2.5 × 10⁻⁷"}, {"text": "2.5 × 10¹"}],
+        "options": [
+          {"text": "0.25 × 10⁻⁷"},
+          {"text": "2.5 × 10⁻⁸"},
+          {"text": "2.5 × 10⁻⁶"},
+          {"text": "2.5 × 10⁰"}
+        ],
         "answer": 1,
         "hints": [
-          "2 ÷ 8 is 0.25, and 10⁻³ ÷ 10⁴ is 10 to the −3 − 4.",
-          "0.25 is less than 1, so rewrite it as 2.5 × 10⁻¹, and add that −1 to the exponent."
+          "What is 2 ÷ 8 as a decimal? What is −3 − 4?",
+          "Is your first part at least 1? If you make it 10 times bigger, what has to happen to the power of 10?"
         ]
       },
       {
         "type": "choose",
         "say": "Sunlight travels 1.5 × 10¹¹ meters to reach Earth, at 300,000,000 meters per second. How many seconds does the trip take?",
-        "options": [{"text": "50 seconds"}, {"text": "5,000 seconds"}, {"text": "500 seconds"}, {"text": "4.5 × 10¹⁹ seconds"}],
+        "options": [
+          {"text": "50 seconds"},
+          {"text": "5,000 seconds"},
+          {"text": "500 seconds"},
+          {"text": "4.5 × 10¹⁹ seconds"}
+        ],
         "answer": 2,
         "hints": [
-          "Write 300,000,000 in scientific notation first. Time is distance divided by speed.",
-          "1.5 ÷ 3 is 0.5, and 10¹¹ ÷ 10⁸ is 10³. Multiply them together."
+          "Write 300,000,000 in scientific notation first. Do you multiply or divide a distance by a speed to get the time?",
+          "Divide the first parts, then the powers of 10. What do the two answers make when you multiply them?"
+        ]
+      },
+      {
+        "type": "debug",
+        "say": "A printer uses 2.5 × 10⁻⁵ liters of ink on each page. Someone worked out the ink for 6 × 10⁸ pages. Tap the line with the first mistake.",
+        "steps": [
+          {"text": "(2.5 × 10⁻⁵)(6 × 10⁸)"},
+          {"text": "= (2.5 × 6) × (10⁻⁵ × 10⁸)"},
+          {"text": "= 15 × 10³"},
+          {"text": "= 1.5 × 10² liters"}
+        ],
+        "wrong": 3,
+        "fix": {"text": "= 1.5 × 10⁴ liters"},
+        "hints": [
+          "Write out the value of each line as an ordinary number. Where does the value change?",
+          "When the first part gets 10 times smaller, should the power of 10 get bigger or smaller to make up for it?"
         ]
       },
       {

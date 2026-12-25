@@ -79,51 +79,66 @@
       {
         "type": "choose",
         "say": "Solve x² = 121.",
-        "options": [{"text": "x = 11 only"}, {"text": "x = 11 or x = −11"}, {"text": "x = 60.5 or x = −60.5"}],
+        "options": [
+          {"text": "x = 11 only"},
+          {"text": "x = 11 or x = −11"},
+          {"text": "x = 60.5 or x = −60.5"},
+          {"text": "x = 11 or x = 1/11"}
+        ],
         "answer": 1,
         "hints": [
           "Which number times itself is 121? Squaring is not doubling.",
-          "Now try that number's opposite. A negative times a negative is positive."
+          "Now try that number's opposite. What is a negative times a negative?"
         ]
       },
       {
         "type": "choose",
-        "say": "Solve x³ = 64.",
-        "options": [{"text": "x = 4"}, {"text": "x = 8"}, {"text": "x = 4 or x = −4"}],
-        "answer": 0,
+        "say": "Which equation has exactly one solution?",
+        "options": [{"text": "x² = 64"}, {"text": "x³ = 64"}, {"text": "x² = 0.25"}, {"text": "x² = 1/9"}],
+        "answer": 1,
         "hints": [
-          "Which number used as a factor three times makes 64? Try 4 × 4 × 4.",
-          "Now check (−4)(−4)(−4). Three negative factors give a negative product. Is that 64?"
+          "For each equation, find one number that works. Then test its opposite.",
+          "What sign do you get from two negative factors? From three?"
         ]
       },
       {
         "type": "choose",
         "say": "What is √(16/81)?",
-        "options": [{"text": "8/81"}, {"text": "16/9"}, {"text": "4/9"}, {"text": "2/3"}],
+        "options": [{"text": "8/81"}, {"text": "4/81"}, {"text": "4/9"}, {"text": "2/3"}],
         "answer": 2,
         "hints": [
-          "Take the square root of the top and of the bottom. Which number squares to 16? Which squares to 81?",
+          "Which fraction times itself makes 16/81? Think about the top and the bottom one at a time.",
           "Check your answer by squaring it. Does it give 16/81?"
         ]
       },
       {
         "type": "choose",
-        "say": "What is ∛0.125?",
-        "options": [{"text": "0.05"}, {"text": "0.5"}, {"text": "0.25"}],
+        "say": "A cube-shaped box holds 0.125 cubic meters. How long is each edge?",
+        "options": [
+          {"text": "0.05 meters"},
+          {"text": "0.5 meters"},
+          {"text": "0.25 meters"},
+          {"text": "0.375 meters"}
+        ],
         "answer": 1,
         "hints": [
-          "0.125 is 125/1,000. What is the cube root of 125? Of 1,000?",
+          "0.125 is 125/1,000. Which number used three times as a factor makes 125? Which makes 1,000?",
           "Check each option by cubing it: multiply it by itself, then by itself again."
         ]
       },
       {
         "type": "choose",
-        "say": "Between which two whole numbers is √40?",
-        "options": [{"text": "6 and 7"}, {"text": "4 and 5"}, {"text": "20 and 21"}, {"text": "39 and 41"}],
+        "say": "A square rug covers 40 square feet. Which is true about its side?",
+        "options": [
+          {"text": "It is between 6 and 7 feet long, and its decimal never ends or repeats."},
+          {"text": "It is exactly 6.3 feet long, because 6.3 × 6.3 = 40."},
+          {"text": "It is 20 feet long, because half of 40 is 20."},
+          {"text": "It is 10 feet long, because a square has 4 sides."}
+        ],
         "answer": 0,
         "hints": [
-          "List perfect squares near 40: 25, 36, 49, 64.",
-          "40 is between two of those squares. Take the square root of each."
+          "Is 40 a perfect square? Which two perfect squares is it between?",
+          "Square 6.3 on paper. Do you get exactly 40?"
         ]
       },
       {
@@ -133,15 +148,16 @@
         "items": [
           {"text": "√25", "bin": 0},
           {"text": "∛8", "bin": 0},
+          {"text": "∛9", "bin": 1},
           {"text": "√0.36", "bin": 0},
-          {"text": "√(4/9)", "bin": 0},
           {"text": "√2", "bin": 1},
           {"text": "√10", "bin": 1},
-          {"text": "∛5", "bin": 1}
+          {"text": "√(4/9)", "bin": 0},
+          {"text": "∛(−27)", "bin": 0}
         ],
         "hints": [
-          "Find each root if you can. If it comes out to a whole number, a fraction or a decimal that ends, it is rational.",
-          "0.6 × 0.6 is 0.36. But no whole number or fraction squares to exactly 2 or 10, or cubes to exactly 5."
+          "Find each root if you can. If it comes out to a whole number, a fraction or a decimal that ends, what does that make it?",
+          "∛8 asks what number cubed is 8. What does ∛9 ask? Is there a whole number or a fraction that does it?"
         ]
       },
       {
@@ -149,8 +165,8 @@
         "say": "Put these in order from least to greatest.",
         "items": [{"text": "√2"}, {"text": "1.5"}, {"text": "√5"}, {"text": "∛27"}, {"text": "√10"}],
         "hints": [
-          "Estimate each root: √2 is a bit more than 1.4, and 1.5² is 2.25.",
-          "√5 is between 2 and 3, ∛27 is exactly 3, and √10 is a bit more than 3 because 3² is 9."
+          "Between which two whole numbers is each root? Which one comes out exactly?",
+          "To compare √2 with 1.5, square both. Which square is bigger?"
         ]
       },
       {
