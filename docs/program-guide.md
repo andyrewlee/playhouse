@@ -26,7 +26,7 @@ Open **Today**. It lists the day in order, with a box to tick for each thing.
 - **Kindergarten:** phonics, math and books, in short pieces.
 - **Grade 1 and up:** math and English every day, science or history most days, a few minutes of practice, ten minutes of Word work (a spelling a week, and from Grade 6 word roots and strong words), some writing, reading alone and reading together, and something with the hands or the body.
 
-Two things come once a week from Grade 2:
+Two things come once a week, the book from Grade 1 and the math mix from Grade 2:
 
 - **Thursday, talk about the book.** A whole book lasts a few weeks. The page says what to read, what to ask and what a good answer has in it, so you can talk about it even if you haven't read ahead. A long piece of writing grows beside each book: plan, draft, questions from a reader, fix, share. At least three of a year's books are free to read online.
 - **Friday, the weekly math mix.** About twenty problems, old and new in any order, with the answers and how to get them folded away underneath. Four times a year it's longer and timed, which is all the practice for tests most children need.

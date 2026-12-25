@@ -25,7 +25,7 @@ content/<level>/
         <lesson id>-<slug>.md        its teacher's edition
 ```
 
-Word work (`content/words/<level>.json`, Grades 1 to 8), the weekly math mix (`content/mix/<level>.json`) and whole books with a long piece of writing (`content/reading/<level>.json`, both Grades 2 to 8) are 36 weeks for a level; `check` on a mix problem is a sum the tests work out and no page shows. Two problems in every week of the mix come from the grade before. Books and weekly art, music and moving ideas are for a whole level, not a unit: `content/books/<level>.json` and `content/weekly/<band>.json`, in the shapes in `packages/curriculum/src/together.ts`.
+Word work (`content/words/<level>.json`, Grades 1 to 8), the weekly math mix (`content/mix/<level>.json`, Grades 2 to 8) and whole books with a long piece of writing (`content/reading/<level>.json`, Grades 1 to 8) are 36 weeks for a level; `check` on a mix problem is a sum the tests work out and no page shows. Two problems in every week of the mix come from the grade before. Books and weekly art, music and moving ideas are for a whole level, not a unit: `content/books/<level>.json` and `content/weekly/<band>.json`, in the shapes in `packages/curriculum/src/together.ts`.
 
 For example `content/k2/units/u01-all-about-me/lessons/k2-u01-l01-rhyme-time.json` and `k2-u01-l01-rhyme-time.md`.
 

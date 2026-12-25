@@ -342,8 +342,9 @@ describe("the once-a-week parts", () => {
 		expect(friday).not.toContain("practice:math")
 		expect(on("g3", "2026-09-09").join()).not.toMatch(/mix|book/)
 	})
-	test("Grade 1 has neither, and each comes from the grade its subject does", () => {
-		expect([...on("g1", THURSDAY), ...on("g1", FRIDAY)].join()).not.toMatch(/mix:|book:/)
+	test("Grade 1 has the book and no mix, and each comes from the grade its subject does", () => {
+		expect(on("g1", THURSDAY)).toContain("book:g1")
+		expect(on("g1", FRIDAY).join()).not.toMatch(/mix:|book:/)
 		expect(habitsOf("g4", 4, "g4", "g5").map((h) => h.id)).toContain("mix:g5")
 		expect(habitsOf("g4", 3, "g3", "g5").map((h) => h.id)).toContain("book:g3")
 		expect(habitsOf("g2", 4, "g1", "g1").map((h) => h.id)).toContain("practice")

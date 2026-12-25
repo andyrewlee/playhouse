@@ -77,6 +77,9 @@ describe.each(LEVELS)("%s", (level) => {
 		expect(bad).toEqual([])
 	})
 
+})
+
+describe.each<LevelId>(["g1", ...LEVELS])("%s", (level) => {
 	test("whole books for 36 weeks, each with questions, words and a piece of writing", () => {
 		const reading = read(ReadingSchema, "reading", level)
 		expect(reading).toBeDefined()

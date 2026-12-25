@@ -41,7 +41,7 @@ And one warning we take seriously. A [2017 review of the research on homeschooli
 | Science and history | Through play and books | 6 units | 8 units a year | 8 units a year | 9 units a year |
 | Every day | Read aloud, sing, make, run | Read aloud, sing, make, run | Practice, read, read aloud, move or make | The same | The same |
 | Every day, in short | Letters and sounds | Phonics | Word work, a little writing | Word work, a little writing | Roots and strong words, a little writing |
-| Every week | Art, music, moving | Art, music, moving | From Grade 2: a whole book to talk about, a long piece of writing, the math mix | The same | The same |
+| Every week | Art, music, moving | Art, music, moving | A whole book to talk about and a long piece of writing; from Grade 2, the math mix | The same | The same |
 | Looking back | Weekly and unit checks | A check for each unit | A check for each unit | And the national questions | And the national questions |
 | At the end | Ready for the next year? | Ready for Grade 1? | Ready for the next grade? | Ready for the next grade? | Ready for the next grade? |
 

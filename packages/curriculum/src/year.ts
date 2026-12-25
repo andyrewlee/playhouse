@@ -399,8 +399,9 @@ export const mixKey = (level: LevelId): string => `mix:${level}`
 export const bookKey = (level: LevelId): string => `book:${level}`
 /** A habit's name without the grade. */
 export const habitKind = (key: string): string => /^(words|mix|book):/.exec(key)?.[1] ?? key
-/** Whole books and the math mix start in Grade 2: Grade 1 is for learning to read. */
-const hasWeekly = (level: LevelId): boolean => (gradeOfLevel(level) ?? 0) >= 2
+/** The math mix starts in Grade 2, and whole books in Grade 1, where the parent reads most of them aloud. */
+const hasMix = (level: LevelId): boolean => (gradeOfLevel(level) ?? 0) >= 2
+const hasBook = (level: LevelId): boolean => isElementary(level)
 const WORD_WORK: Omit<Habit, "id"> = {
 	title: "Word work",
 	minutes: 10,
@@ -431,10 +432,7 @@ const writing = (grade: number, weekday: number): Habit => ({
 	title: "Write something",
 	minutes: grade <= 1 ? 10 : grade <= 2 ? 15 : grade <= 5 ? 20 : 25,
 	subject: "english",
-	text:
-		grade <= 1 && weekday === 3
-			? "Whatever they like: a story, a list of favorite things, or a page about an animal. A picture and a few sentences."
-			: (grade <= 5 ? WRITING : WRITING_OLDER)[weekday % 5]!,
+	text: (grade <= 5 ? WRITING : WRITING_OLDER)[weekday % 5]!,
 })
 
 /** The lesson that begins math facts, adding within 5: Kindergarten's quick practice starts once it is done. */
@@ -501,7 +499,7 @@ export function habitsOf(
 	}
 	const older = grade >= 6
 	const out: Habit[] = [
-		weekday === 4 && hasWeekly(math)
+		weekday === 4 && hasMix(math)
 			? {
 					id: mixKey(math),
 					title: "Weekly math mix",
@@ -532,7 +530,7 @@ export function habitsOf(
 					},
 				]
 			: []),
-		...(weekday === 3 && hasWeekly(english)
+		...(weekday === 3 && hasBook(english)
 			? [
 					{
 						id: bookKey(english),
