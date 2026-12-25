@@ -78,7 +78,11 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "Break a big array into two smaller ones. 6 × 7 is 6 × 5 and 6 × 2 put together.", "show": [{"text": "6 × 7"}, {"text": "6 × 5 + 6 × 2"}]},
+      {
+        "type": "show",
+        "say": "Break a big array into two smaller ones. This one has 6 rows of 7. The red part is 6 × 5 and the blue part is 6 × 2. Put them together: 30 + 12 = 42, so 6 × 7 = 42.",
+        "show": [{"model": {"kind": "coordinate-plane", "max": 7, "points": [{"x": 0, "y": 0}, {"x": 5, "y": 0}, {"x": 5, "y": 6}, {"x": 0, "y": 6}], "join": "shape", "image": [{"x": 5, "y": 0}, {"x": 7, "y": 0}, {"x": 7, "y": 6}, {"x": 5, "y": 6}]}}]
+      },
       {
         "type": "choose",
         "say": "Which two facts add up to 7 × 6?",

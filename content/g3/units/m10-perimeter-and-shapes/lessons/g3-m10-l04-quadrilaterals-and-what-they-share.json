@@ -81,7 +81,8 @@
       },
       {
         "type": "choose",
-        "say": "A shape has 4 sides that are all the same length, but none of its corners are square corners. What is it?",
+        "say": "The 4 sides of this shape are all the same length. Look at its corners. What is the best name for it?",
+        "look": {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 0, "y": 1}, {"x": 5, "y": 1}, {"x": 8, "y": 5}, {"x": 3, "y": 5}], "join": "shape"}},
         "options": [{"text": "rectangle"}, {"text": "rhombus"}, {"text": "square"}],
         "answer": 1,
         "hints": [

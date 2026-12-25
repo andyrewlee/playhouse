@@ -67,7 +67,11 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "Turn an array on its side and the product stays the same. 3 × 6 and 6 × 3 are both 18.", "show": [{"text": "3 × 6 = 18"}, {"text": "6 × 3 = 18"}]},
+      {
+        "type": "show",
+        "say": "Turn an array on its side and the product stays the same. 3 rows of 6 and 6 rows of 3 both have 18 squares, so 3 × 6 = 6 × 3.",
+        "show": [{"model": {"kind": "array", "rows": 3, "columns": 6}}, {"model": {"kind": "array", "rows": 6, "columns": 3}}]
+      },
       {
         "type": "equation",
         "say": "4 × 7 = 28. So what is 7 × 4?",

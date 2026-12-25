@@ -76,7 +76,11 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "To find the area of a rectangle, multiply its side lengths. A rug 4 feet by 6 feet covers 4 × 6 = 24 square feet.", "show": [{"text": "area = side × side"}, {"text": "4 ft × 6 ft = 24 square feet"}]},
+      {
+        "type": "show",
+        "say": "To find the area of a rectangle, multiply its side lengths. Each square here is 1 square foot. A rug 4 feet by 6 feet covers 4 × 6 = 24 square feet.",
+        "show": [{"model": {"kind": "array", "rows": 4, "columns": 6}}]
+      },
       {
         "type": "equation",
         "say": "A garden bed is 3 feet wide and 9 feet long. What is its area in square feet?",
