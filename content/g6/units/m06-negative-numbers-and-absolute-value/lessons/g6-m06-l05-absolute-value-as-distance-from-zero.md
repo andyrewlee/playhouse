@@ -148,7 +148,7 @@ First, your child writes the steps a computer could follow instead of a string: 
 4. "A freezer is at −18 °C and a hot day is 30 °C. Which is farther from 0 °C?" **Answer:** The hot day, because |30| = 30 is more than |−18| = 18
 5. Bonus: "What is −|−3|?" **Answer:** −3 (the absolute value is 3, and its opposite is −3)
 
-**Mastery:** 3 of 4 correct, with each answer explained as a distance from 0.
+**Mastery:** 3 of 4 correct, with each answer explained as a distance from 0. If not yet, lay the string from 0 to the number and ask, "How long is the string? Could it be −6 long?" Do a few on each side of 0, play Bars and Clues and try again.
 
 ## Hands-on activities
 

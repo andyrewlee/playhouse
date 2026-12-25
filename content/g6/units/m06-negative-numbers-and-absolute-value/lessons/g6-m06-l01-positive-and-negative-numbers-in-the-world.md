@@ -143,7 +143,7 @@ Your child copies the week into a table with three columns: Day, Money in, Money
 4. "A video game shows your health change as −10 after you fall in a pit. What happened, and what would 0 mean?" **Answer:** You lost 10 health points; 0 would mean no change
 5. Bonus: "An elevator is at floor −1 and goes up 3 floors. Which floor is it on now?" **Answer:** Floor 2 (−1 up to 0 is 1 floor, then 2 more)
 
-**Mastery:** 3 of 4 correct, with the meaning of 0 given where the item asks for it.
+**Mastery:** 3 of 4 correct, with the meaning of 0 given where the item asks for it. If not yet, move the toy on the door frame before writing anything: "Up or down from 0? What does 0 mean in this story?" Play Fish for a Sign and ask again in two days.
 
 ## Hands-on activities
 

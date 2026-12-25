@@ -132,7 +132,7 @@ Label one cup "wholeTemp: integers only" and the other "exactTemp: decimals allo
 4. "On a vertical line with 0 at sea level, where does −6.5 meters go?" **Answer:** Below 0, halfway between −6 and −7
 5. Bonus: "Name a number between −2.1 and −2.2." **Answer:** Any, such as −2.15
 
-**Mastery:** 3 of 4 correct, with the spaces split evenly before each number is placed.
+**Mastery:** 3 of 4 correct, with the spaces split evenly before each number is placed. If not yet, count the spaces from 0 aloud and split the right one: −6.5 is past −6, so it is farther from 0. For the point, say "left or right" first, then "up or down". Then play Dot Drop Duel.
 
 ## Hands-on activities
 

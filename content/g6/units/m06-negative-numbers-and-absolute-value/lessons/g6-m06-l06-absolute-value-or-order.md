@@ -138,7 +138,7 @@ Tell your child a bank wants to send an alert "when someone owes more than 50 do
 4. "A cave explorer is at −95 meters and a miner is at −310 meters. Who is lower, and who is farther from the surface?" **Answer:** The miner on both: −310 < −95 and |−310| > |−95|
 5. Bonus: "For 6 and −10, do order and absolute value point the same way?" **Answer:** No: 6 > −10 but |6| < |−10|
 
-**Mastery:** 3 of 4 correct, with each answer naming order or absolute value.
+**Mastery:** 3 of 4 correct, with each answer naming order or absolute value. If not yet, ask of each sentence, "Is this about where it is, or how far from 0?" Mark both places in one color and draw the distances in another. Play Banker's Call, then ask items 1 and 3 again.
 
 ## Hands-on activities
 

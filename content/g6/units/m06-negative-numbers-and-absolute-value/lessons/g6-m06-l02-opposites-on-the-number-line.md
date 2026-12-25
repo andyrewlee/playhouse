@@ -139,7 +139,7 @@ On a card, your child writes the procedure: "opposite(n): find n, count its dist
 4. "Which number is its own opposite?" **Answer:** 0
 5. Bonus: "Is −(−(−(−(−7)))) positive or negative?" **Answer:** Negative, −7 (five flips is an odd number)
 
-**Mastery:** 3 of 4 correct, with at least one answer shown with the coin or on the number line.
+**Mastery:** 3 of 4 correct, with at least one answer shown with the coin or on the number line. If not yet, put a coin on the number and jump it across 0 once for each minus sign, saying every stop. For −(−11) that is −11, then 11. Play Flip Card Showdown this week and ask again.
 
 ## Hands-on activities
 

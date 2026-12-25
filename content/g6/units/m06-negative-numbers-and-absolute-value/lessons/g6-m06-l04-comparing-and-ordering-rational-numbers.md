@@ -140,7 +140,7 @@ Write the beginner's procedure on a card: "greater(a, b): look at the digits wit
 4. "A freezer is set to −18 °C and a cooler box is at −4 °C. Write an inequality and say which is colder." **Answer:** −18 < −4; the freezer is colder
 5. Bonus: "Which is greater, −1/8 or −1/10?" **Answer:** −1/10 (it is closer to 0, so farther right)
 
-**Mastery:** 3 of 4 correct, with each answer explained by position or by the situation.
+**Mastery:** 3 of 4 correct, with each answer explained by position or by the situation. If not yet, stand on both numbers on the floor line and ask, "Who is farther right?" That one is greater, even when its digits look smaller. Play Warm Round, Cold Round and ask again on a new day.
 
 ## Hands-on activities
 
