@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-- Do the check after the last lesson, on a day when your child is rested. There are 32 items, so run it over two sittings of about 15 minutes each: items 1 to 16 on one day and items 17 to 32 on the next.
+- Do the check after the last lesson, on a day when your child is rested. There are 32 items, so run it over two sittings of about 20 minutes each: items 1 to 16 on one day and items 17 to 32 on the next. If your child writes slowly, do 8 items a day for four days.
 - Call it a game, not a test: "Let's play with all the sentence games we learned." Sit side by side.
 - You need: lined paper and a pencil, a small toy, an apple or other fruit, a spoon and a cup.
 - Read each item in your normal voice. You can repeat a prompt once. When your child writes a sentence you say, say it twice, slowly, in a natural voice.
@@ -14,7 +14,7 @@
 ## The check
 
 1. Say these letters one at a time. Your child prints the lowercase letter for each on lined paper: b, d, p, q, g, y. **Answer:** All six face the right way; b and d reach the top line; g, p, q and y hang below it. (L.1.1.a)
-2. Write these with no end marks: 'Do you see the moon' 'My socks are blue' 'Yay, we won the game'. Say: 'Add the end marks.' **Answer:** A question mark, a period and an exclamation mark. (L.1.2.b)
+2. Write these with no end marks: 'Do you see the moon' 'My socks are blue' 'Yay, we won the game'. Say: 'Add the end marks.' **Answer:** A question mark, a period and an exclamation mark. (An exclamation mark on the socks is right too, if they read it that way.) (L.1.2.b)
 3. Say: 'The kite belongs to Nina. Write that in two words.' Then: 'Tell me a common noun for a place and a proper noun for a place.' **Answer:** Nina's kite, with the apostrophe and s; a common noun such as park or city and a name with a capital such as Oak Park. (L.1.1.b)
 4. Say: 'Finish these with the word jump. Yesterday I ___. Today I ___. Tomorrow I ___.' **Answer:** jumped; jump; will jump. (L.1.1.e)
 5. Say: 'Write your first and last name, and the name of someone in our family.' **Answer:** Each name starts with a capital letter, and the rest of each name is lowercase. (L.1.2.a)

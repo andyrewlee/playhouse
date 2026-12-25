@@ -82,7 +82,7 @@ Your child works the printed page. For 1 to 5, read each sentence aloud; your ch
 9. Write a question you could ask a friend about their weekend.
 10. Write a command for a pet.
 
-**Answer key:** 1. Telling: Our cat naps in the laundry basket. 2. Asking: Where did I leave my soccer shoes? 3. Strong feeling: Wow, Aunt Fatima made a huge cake! 4. Command: Please pass the salt. 5. Asking: Can we go to the pool after lunch? 6. Any complete sentence, such as The little bird sings in the tree. 7. Any sentence with a place and a time, such as We play in the yard after school. 8. Ravi rode his bike, and Lina walked the dog. 9. Any question that ends with a question mark, such as Did you go swimming on Saturday? 10. Any command, such as Sit, Pepper. or Come here, Pepper!
+**Answer key:** 1. Telling: Our cat naps in the laundry basket. 2. Asking: Where did I leave my soccer shoes? 3. Strong feeling: Wow, Aunt Fatima made a huge cake! 4. Command: Please pass the salt. 5. Asking: Can we go to the pool after lunch? 6. Any complete sentence, such as The little bird sings in the tree. 7. Any sentence with a place and a time, such as We play in the yard after school. 8. Ravi rode his bike, and Lina walked the dog. 9. Any question that ends with a question mark, such as Did you go swimming on Saturday? 10. Any command, such as Sit, Pepper. or Come here, Pepper! (An exclamation mark on 1 or 4 is right too, if your child reads it with a big feeling.)
 
 In the app game, your child picks end marks for sentences they hear. Before each tap, they say the sentence out loud in a telling, asking or excited voice, the way they did with the cards.
 

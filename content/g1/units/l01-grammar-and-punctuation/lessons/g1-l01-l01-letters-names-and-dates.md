@@ -12,7 +12,7 @@ A child who still flips b and d, or writes every letter the same size, spends th
 
 About 5 minutes.
 
-- A piece of mail with names and a date on it: an envelope, a birthday card or a letter from the dentist. A cereal box works too.
+- A piece of mail with names and a date on it: an envelope, a birthday card or a letter from the dentist. Look for one in capital and small letters, since some mail is printed all in capitals. A cereal box works too.
 - Lined paper, or plain paper with lines about two fingers apart. Draw a dotted middle line on the first few rows.
 - A sharp pencil and a crayon.
 - A wall calendar or a calendar page for this year.

@@ -47,7 +47,7 @@ About 5 minutes.
 
 **Do:** Stand by one of the things that belongs to someone. Write Dad's mug (or the right owner) on a sticky note and point to the apostrophe and the s. Your child writes labels for the other two things and sticks them on: Kai's slippers, Rex's bowl. Go back to the dog's card: "Now what is the mark for?"
 
-**Say:** "When something belongs to someone, we write the owner's name, a little floating mark and an s."
+**Say:** "When something belongs to someone, we write the owner's name, a little floating mark and an s." (Do the same when a name already ends in s: Luis's mug.)
 
 **Your child:** A common slip is Dad mug's, or Dads mug with no mark. Ask, "Who owns it? The owner gets the mark and the s, and the thing comes after." If they ask about dogs: "Dogs means more than one dog. Dog's means something belongs to the dog."
 
