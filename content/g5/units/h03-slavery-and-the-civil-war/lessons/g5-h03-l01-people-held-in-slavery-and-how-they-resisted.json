@@ -150,7 +150,7 @@
         "say": "Why do we say \"enslaved person\"?",
         "options": [
           {
-            "text": "It is shorter"
+            "text": "It means someone who escaped"
           },
           {
             "text": "It shows that slavery was done to a person"
@@ -204,10 +204,10 @@
         "say": "The notice says that Harriet Jacobs spoke well and sewed well. Why is this part probably true?",
         "options": [
           {
-            "text": "Newspapers never made mistakes"
+            "text": "Newspapers checked every fact"
           },
           {
-            "text": "He liked her"
+            "text": "He wanted to praise her"
           },
           {
             "text": "He needed people to recognize her"
@@ -227,10 +227,10 @@
             "text": "Reading could help people plan and get free"
           },
           {
-            "text": "Books were too heavy"
+            "text": "Books cost too much money"
           },
           {
-            "text": "They wanted to read all the books first"
+            "text": "They thought nobody wanted to learn"
           }
         ],
         "answer": 0,
@@ -250,7 +250,7 @@
             "text": "Make the doctor search in the wrong place"
           },
           {
-            "text": "Invite him to visit"
+            "text": "Tell him that she was sorry"
           }
         ],
         "answer": 1,
@@ -264,7 +264,7 @@
         "say": "Which is the best question about a group of people who resisted?",
         "options": [
           {
-            "text": "What year was 1835?"
+            "text": "What year did Harriet Jacobs get away?"
           },
           {
             "text": "Did Harriet have an uncle?"
