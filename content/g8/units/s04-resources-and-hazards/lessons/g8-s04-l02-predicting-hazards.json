@@ -64,7 +64,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "Some hazards can be seen coming. Some can't. What can data tell us?", "show": [{ "text": "forecast" }, { "text": "prediction" }] },
       {

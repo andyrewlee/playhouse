@@ -92,7 +92,7 @@ Your child works the printed page. For 1 to 3, they circle Active or Passive and
 
 **Answer key:** 1. Passive (was delivered). 2. Active. 3. Active: Ms. Okafor is doing the delivering (was delivering is past progressive). 4. Six maple trees were planted by the seventh graders. 5. The bridge will be repaired by the city by June. 6. My bike has been stolen (by someone; the doer can be left out because it is unknown). 7. My cousin Haruto wrote the song. 8. The principal is announcing the winners. 9. Frozen can be an adjective describing the lake's state, like icy. A clearly passive version: "The lake was frozen solid by a week of subzero nights." 10. Cried has no object: nothing receives the action, so there is nothing to move to the front.
 
-In this lesson's app game (about 8 minutes), your child flips and sorts sentences like the word cards. Before each tap, they say whether the subject does the action or receives it.
+In this lesson's app game (about 7 minutes), your child flips and sorts sentences like the word cards. Before each tap, they say whether the subject does the action or receives it.
 
 ## If your child needs more support
 

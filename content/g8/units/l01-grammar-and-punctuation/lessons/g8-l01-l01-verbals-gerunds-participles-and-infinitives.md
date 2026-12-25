@@ -94,7 +94,7 @@ The printed page has these ten items. For 1 to 8, your child underlines each ver
 
 **Answer key:** 1. Reading before bed: gerund phrase, the subject. 2. howling: participle, describes wind. 3. to return two overdue books: infinitive phrase, adverb job (tells why Amara went). (to the library is a prepositional phrase, not an infinitive.) 4. drawing comics for the school paper: gerund phrase, the object of loves. 5. Bored by the forty-minute delay: participial phrase, describes the audience; to whisper: infinitive, noun job (what they started). 6. to write tonight: infinitive phrase, adjective job (tells which speech). 7. stolen: participle, describes bike. (was found is the real verb, in the passive voice.) 8. To become a pilot: infinitive phrase, the subject (noun job). 9. Answers vary, such as "Flying makes my aunt nervous" (gerund) and "A flying fish jumped beside the boat" (participle). 10. Is leaving is the real verb: is is a helping verb, so leaving is part of the verb, not a verbal.
 
-The app game for this lesson (about 8 minutes) is a quick version of the bowl sort. Before each tap, your child says the real verb aloud, the same habit as boxing it on the cards.
+The app game for this lesson (about 7 minutes) is a quick version of the bowl sort. Before each tap, your child says the real verb aloud, the same habit as boxing it on the cards.
 
 ## If your child needs more support
 

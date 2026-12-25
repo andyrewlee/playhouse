@@ -105,7 +105,7 @@ Your child writes "rational" or "irrational" for each number and gives a one-lin
 
 **Answer key:** 1. Rational: √81 = 9, so each side is 9 meters. 2. Irrational: 80 is between the perfect squares 64 and 81, so it is not a perfect square. 3. Rational: 5.2 = 26/5. 4. Rational: the block 81 repeats, so it is 81/99 = 9/11. 5. Irrational: the strings of 1s keep growing, so it never ends and never repeats. 6. Rational: 3/4, because 3/4 × 3/4 = 9/16. 7. Irrational: 12 is not a perfect square, and the negative sign doesn't change that. 8. Rational: it is a fraction of two integers; its decimal repeats, though the block is very long. It is just very close to π. 9. Irrational: doubling π gives 6.28318..., which still never ends or repeats. 10. Answers vary, for example 0.505005000500005... (one more 0 each time), which never ends and never repeats.
 
-The app game (about 8 minutes) is a fast sort like Step 5. Have your child say the reason out loud before tapping, the way they did with the cards.
+The app game (about 9 minutes) is a fast sort like Step 5. Have your child say the reason out loud before tapping, the way they did with the cards.
 
 ## If your child needs more support
 

@@ -74,7 +74,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "A two-way table sorts the same people by two categorical variables. Each person goes in exactly one cell. Row totals and column totals each add up to the grand total.", "show": [{"text": "Rows: one variable's groups"}, {"text": "Columns: the other variable's groups"}, {"text": "Each person in exactly one cell"}, {"text": "Rows and columns both add to the grand total"}]},
       {

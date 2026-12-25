@@ -92,7 +92,7 @@ Your child works the printed page. For each item they give the meaning and the c
 
 **Answer key:** 1. the highest point; R (restated after the comma) 2. acting quickly without thinking first; C (unlike her cautious brother) and the examples after it 3. old and no longer used; E (thee, thou and ye) 4. slowly worn away and damaged, especially metal by rust; CE (neglected for years caused it) 5. a complete failure, often an embarrassing one; W (costs, builders quitting and a lawsuit add up to disaster) 6. a verb, because it comes after will and tells what the scientists will do; it means to watch or check something carefully over time 7. a noun, because it comes after the security and names a thing; it means a screen that shows pictures from a camera 8. a sudden, sharp feeling; R (restated after the comma) 9. weak, likely to break or fail at any moment; W (armies still at the border, one shot could restart the war) 10. Any paragraph with a contrast signal and a clue in another sentence, such as: My cousin spends every dollar the day he gets it. My sister, however, is frugal. She keeps a list of what she buys and always looks for the cheapest choice.
 
-The app game (about 9 minutes) uses new sentences with the same five kinds of clue. Keep the cups on the table and have your child point to one before tapping an answer.
+The app game (about 8 minutes) uses new sentences with the same five kinds of clue. Keep the cups on the table and have your child point to one before tapping an answer.
 
 ## If your child needs more support
 

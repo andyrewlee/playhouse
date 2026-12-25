@@ -67,7 +67,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 10,
     "screens": [
       {"type": "show", "say": "The angles of every triangle add to 180 degrees. An exterior angle equals the sum of the two interior angles that are not next to it.", "show": [{"text": "a + b + c = 180°"}, {"text": "exterior angle = sum of the two remote interior angles"}]},
       {

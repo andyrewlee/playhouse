@@ -66,7 +66,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 10,
     "screens": [
       {"type": "show", "say": "These coordinate rules help you describe a similarity sequence. Dilate about the origin, then use rigid motions to move the figure into place.", "show": [{"text": "dilate by k: (x, y) to (kx, ky)"}, {"text": "reflect across the x-axis: (x, y) to (x, −y)"}, {"text": "reflect across the y-axis: (x, y) to (−x, y)"}, {"text": "rotate 90° counterclockwise: (x, y) to (−y, x)"}]},
       {

@@ -95,7 +95,7 @@ The printed page has a grid for problem 4 and a small graph for problem 10. Your
 
 **Answer key:** 1. 12: $12 per hour. 2. 2.5. 3. 2/3. 4. Any three of (0, 0), (1, 3), (2, 6), (3, 9) and (4, 12). 5. For example (0, 0), (2, 6) and (4, 12); the slope is 3 millimeters per hour. 6. A rise of 15 − 5 = 10 for a run of 6 − 2 = 4, so 10 ÷ 4 = 2.5. 7. The line through (5, 8): its slope is 1.6, and the other's is 5/8 = 0.625. 8. (4, 10). 9. Kofi divided the run by the rise. The slope is rise ÷ run = 12 ÷ 3 = 4. 10. Cyclist A, at 0.4 kilometers per minute against 0.3, so 0.1 kilometers per minute faster.
 
-The app game (about 8 minutes) asks about a climbing drone, a filling tank and points to plot. Keep the coin graph beside it: when a question asks for a slope, your child can point to the matching staircase.
+The app game (about 9 minutes) asks about a climbing drone, a filling tank and points to plot. Keep the coin graph beside it: when a question asks for a slope, your child can point to the matching staircase.
 
 ## If your child needs more support
 

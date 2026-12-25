@@ -80,7 +80,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 8,
     "screens": [
       {"type": "show", "say": "A comma is a short pause. An ellipsis trails off. A dash breaks in suddenly. Here a dash is typed as two hyphens.", "show": {"text": "Comma: Well, I guess so. Ellipsis: I guess... so. Dash: I guess--wait, what was that?"}},
       {

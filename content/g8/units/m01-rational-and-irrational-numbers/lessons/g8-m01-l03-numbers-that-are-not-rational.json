@@ -76,7 +76,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "Some decimals never end and never repeat. Those numbers can't be written as fractions, so we call them irrational.", "show": [{"text": "√2 = 1.41421356..."}, {"text": "π = 3.14159265..."}, {"text": "0.1010010001..."}]},
       {

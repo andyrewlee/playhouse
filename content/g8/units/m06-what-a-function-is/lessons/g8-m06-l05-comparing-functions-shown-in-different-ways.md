@@ -98,7 +98,7 @@ Your child works the printed page, writing the start and the rate of both functi
 
 **Answer key:** 1. B (rate 4 against 2); A (start 9 against 1). 2. Both rates are 3; A starts higher (5 against 2), so A is always 3 more. 3. Plant A at the start (12 cm against 8); Plant B after 6 weeks (26 cm against 24); both 20 cm at 4 weeks. 4. A for 3 gigabytes ($40 against $49); B for 10 ($70 against $75). 5. Tank A drains faster (12 a minute against 8); after 15 minutes Tank B has more (140 liters against 120). 6. Car A: 60 miles per hour against 55. 7. B has the greater rate (−3 is greater than −4), but A decreases faster. 8. At 10 weeks, both $130; after that Jon has more, saving $12 a week against $8. 9. Gym A is $30 plus $10 a visit. A for 4 visits ($70 against $74); B for 10 visits ($110 against $130). 10. B at x = 2 (8 against 4) and x = 3 (12 against 9); A at x = 5 (25 against 20).
 
-In the app game (about 8 minutes), a start and rate chart on scrap paper turns each pair into the hallway race.
+In the app game (about 9 minutes), a start and rate chart on scrap paper turns each pair into the hallway race.
 
 ## If your child needs more support
 

@@ -75,7 +75,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 10,
     "screens": [
       {"type": "show", "say": "Not every system has exactly one solution. 3x + 2y = 5 and 3x + 2y = 6 have none, because 3x + 2y can't be two different numbers. Their lines are parallel.", "show": [{"text": "Lines cross: one solution"}, {"text": "Parallel lines: no solution"}, {"text": "Same line: infinitely many"}]},
       {

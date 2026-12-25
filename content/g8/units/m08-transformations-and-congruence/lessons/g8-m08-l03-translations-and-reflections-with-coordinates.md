@@ -92,7 +92,7 @@ Your child sketches on grid paper when it helps and checks at least one point of
 
 **Answer key:** 1. (8, 1). 2. (−7, −3). 3. (7, 2). 4. (6, −3). 5. (x, y) → (x − 8, y + 1). 6. A translation 10 units down. 7. (−5, 3), (−2, 3), (−2, 6) and (−5, 6); the side length is still 3. 8. (−3, 8). 9. (x, y) → (x − 3, y − 3); B'(2, 0) and C'(2, 4). 10. First (4, −1), then (−4, −1); the rule is (x, y) → (−x, −y). (Next lesson shows that this is a half turn around the origin.)
 
-The app game (about 9 minutes) asks for images and rules, like the table did. Keep the table nearby: for a tricky screen, your child adds a row and looks down the columns.
+The app game (about 10 minutes) asks for images and rules, like the table did. Keep the table nearby: for a tricky screen, your child adds a row and looks down the columns.
 
 ## If your child needs more support
 

@@ -97,7 +97,7 @@ Your child works the printed page. For 1 to 6, they stomp or clap the stress fir
 
 **Answer key:** 1. occurrence (oc-CUR-rence: the stress stays, so double r). 2. referral (re-FER-ral: the stress stays, so double r). 3. forgettable (for-GET: double t). 4. limited (LIM-it: no double). 5. conference (CON-fer-ence: the stress moves to the front, so one r). 6. commitment (-ment starts with a consonant, so no double). 7. Mei's class has written three drafts of the play, and the teacher has chosen the best one. 8. You would have laughed if you had seen the goat at the county fair. 9. The marching band led the crowd past city hall. 10. Answers vary, such as "It is necessary to practice the rhythm so we don't embarrass ourselves at the concert."
 
-The app game (about 8 minutes) asks your child to choose between spellings. Before each tap, they say the stress out loud or the trick that settles it.
+The app game (about 7 minutes) asks your child to choose between spellings. Before each tap, they say the stress out loud or the trick that settles it.
 
 ## If your child needs more support
 

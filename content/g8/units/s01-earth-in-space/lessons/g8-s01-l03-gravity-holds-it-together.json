@@ -64,7 +64,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 7,
     "screens": [
       { "type": "show", "say": "The moon is falling right now. So why doesn't it land? Let's find out what you remember.", "show": [{ "text": "moon" }, { "text": "Earth" }] },
       {

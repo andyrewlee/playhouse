@@ -116,7 +116,7 @@ Your child works the printed page, dividing by hand in the work spaces and circl
 
 **Answer key:** 1. 48/100 = 12/25. 2. 2875/1000 = 23/8 (2 7/8 pounds). 3. 0.68. 4. 0.58333..., the 3 repeats after 0.58. 5. 0.121212..., the block 12 repeats. 6. 0.5909090..., the block 90 repeats after the 5. 7. 18/45 = 2/5 ends (0.4); 7/56 = 1/8 ends (0.125); 5/36 repeats (0.13888...), because 36 = 2 × 2 × 3 × 3. 8. 0.3571428571428..., the block 571428 repeats after the 3. 9. 40 digits: the only remainders that don't end the division are 1 to 40, so one must come back within 40 steps. (In fact 1/41 = 0.0243902439..., a block of 5.) 10. Answers vary. For example, 1/6 = 0.1666... or 7/30 = 0.2333.... Denominators such as 6, 15, 30 and 70 work: a single 2, a single 5 or one of each, times another prime.
 
-The app game (about 8 minutes) asks the same "ends or repeats?" questions with new fractions. Leave the remainder plate and grid paper out for the screens that ask for a division.
+The app game (about 9 minutes) asks the same "ends or repeats?" questions with new fractions. Leave the remainder plate and grid paper out for the screens that ask for a division.
 
 ## If your child needs more support
 

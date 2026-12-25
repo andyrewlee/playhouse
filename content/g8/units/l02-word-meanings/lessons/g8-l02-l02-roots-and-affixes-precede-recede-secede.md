@@ -85,7 +85,7 @@ Your child works the page, saying the parts aloud ("apart plus go") before writi
 
 **Answer key:** 1. to come before 2. to move back or away 3. to admit something is true, often unwillingly; to give in 4. to go beyond a limit; three (exceed, proceed, succeed) 5. able to be believed 6. to make people stop believing or trusting someone or something 7. to formally bring someone into a group 8. a person who dislikes or distrusts other people 9. a complete change of form or shape 10. Maya; ante (before) plus cede (go) plus -ent: the noun usually goes before the pronoun that refers to it.
 
-In the app game (about 9 minutes), your child keeps the prefix cards in a row and touches the matching card before choosing an answer.
+In the app game (about 8 minutes), your child keeps the prefix cards in a row and touches the matching card before choosing an answer.
 
 ## If your child needs more support
 

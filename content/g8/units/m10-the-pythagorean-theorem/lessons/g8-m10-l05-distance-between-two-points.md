@@ -109,7 +109,7 @@ On the printed page, your child plots the points (or sketches them roughly), dra
 
 **Answer key:** 1. Across 3, up 4, so 5. 2. The points line up vertically: 7 − (−2) = 9. 3. Across 8, up 6, so 10. 4. 25 + 144 = 169, so 13 units. 5. Across 7, up 24: 49 + 576 = 625, so 25 units, which is 2,500 m. 6. Across 3, up 2: 9 + 4 = 13, so √13, about 3.6. 7. AB = 8, BC = 6, AC = 10 (across 8, up 6); the perimeter is 24. 8. Neither: they are the same distance. The fountain is 3 across and 4 up, the swings 3 across and 4 down, so both are 5 away. 9. 4 or −4, because 9 + 16 = 25. 10. Across 12, down 5, so 13 nautical miles.
 
-In the app's game (about 8 minutes), your child says "across ___, up ___" out loud for each pair before tapping, just as they did with the coins.
+In the app's game (about 10 minutes), your child says "across ___, up ___" out loud for each pair before tapping, just as they did with the coins.
 
 ## If your child needs more support
 

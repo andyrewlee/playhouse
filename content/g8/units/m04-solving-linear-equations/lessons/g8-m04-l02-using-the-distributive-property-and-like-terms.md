@@ -107,7 +107,7 @@ Your child works the printed page, showing the simplified equation and the check
 
 **Answer key:** 1. 2(x + 5) = 4x − 6, so 2x + 10 = 4x − 6, 16 = 2x and x = 8: a ticket is $8 (both pay $26). 2. 4(n − 3) = n + 27, so 4n − 12 = n + 27, 3n = 39 and n = 13: a shirt is $13 (both spend $40). 3. 2(y + 2 + 3) = 4y, so 2y + 10 = 4y and y = 5: the square's sides are 5 m (both use 20 m of fence). 4. 7s − 4 = 24, so 7s = 28 and s = 4: a smoothie is $4 and a muffin $2. 5. 4p + 6 = 3p + 2, so p = −4 (check: 6 × (−3) + 8 = −10 and −12 + 2 = −10). 6. −3w − 6 = w + 10, so −16 = 4w and w = −4 (check: −3 × (−2) = 6 and −4 + 10 = 6). 7. 13 − t = 2t + 1, so 12 = 3t and t = 4 (check: 8 − (−1) = 9 and 9). 8. 5a − 10 = 2a + 5, so 3a = 15 and a = 5 (check: 36 − 21 = 15 and 18 − 3 = 15). 9. −2x − 2 = 2x + 6, so −8 = 4x and x = −2 (check: −18 + 20 = 2 and 2 × 1 = 2). 10. No. Multiplying comes before subtracting, so −2 multiplies both x and 1: 6 − 2x − 2 = 10, so 4 − 2x = 10, −2x = 6 and x = −3. Check: 6 − 2 × (−2) = 10.
 
-In the app game (about 8 minutes), have your child say the tidy version of each side out loud before tapping an answer.
+In the app game (about 9 minutes), have your child say the tidy version of each side out loud before tapping an answer.
 
 ## If your child needs more support
 

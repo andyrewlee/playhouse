@@ -108,7 +108,7 @@ Print the page, or copy these onto paper. Your child finds each value, writing a
 
 **Answer key:** 1. 1. 2. 1/9. 3. 0.0001 meters. 4. 1/32 of a meter. 5. 6⁻³ = 1/216. 6. 7⁻² = 1/49. 7. (5⁻¹)² = 5⁻² = 1/25 of the width. 8. 2⁰ = 1, the original recipe. 9. (5/2)² = 25/4 (or 6 1/4). 10. −2 + 5 − (−1) = 4, so 10⁴ = 10,000.
 
-The app game for this lesson asks for values of zero and negative powers (about 8 minutes). Keep the strip pieces from Day 1 in a row beside the screen so your child can point to the step that matches.
+The app game for this lesson asks for values of zero and negative powers (about 9 minutes). Keep the strip pieces from Day 1 in a row beside the screen so your child can point to the step that matches.
 
 ## If your child needs more support
 

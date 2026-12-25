@@ -73,7 +73,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 10,
     "screens": [
       {"type": "show", "say": "A line of fit has an equation y = mx + b. The slope m tells how much y tends to change for each extra 1 of x. The intercept b is the line's value when x is 0, which may or may not make sense. Predict only inside the data.", "show": [{"text": "y = mx + b"}, {"text": "Slope: change in y for each extra 1 in x"}, {"text": "Intercept: the line's y when x is 0"}, {"text": "Predict inside the range of the data"}]},
       {

@@ -77,7 +77,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "A system is two equations at once. Its solution is an ordered pair that makes both equations true. The point (2, 3) works in y = x + 1 and in y = −2x + 7, so it is where their graphs cross.", "show": [{"text": "y = x + 1 and y = −2x + 7"}, {"text": "3 = 2 + 1, true"}, {"text": "3 = −4 + 7, true"}]},
       {

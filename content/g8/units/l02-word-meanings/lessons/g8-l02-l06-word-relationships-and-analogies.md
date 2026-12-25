@@ -90,7 +90,7 @@ Your child works the page, saying the bridge sentence aloud before filling any b
 
 **Answer key:** 1. thrifty (synonyms; careful with money) 2. opaque (antonyms; lets no light through) 3. calm, breeze, gale, hurricane; a breeze is a light, gentle wind, and a hurricane is a huge storm with winds of at least 74 miles an hour that can last for days 4. length (an instrument that measures) 5. sculpture or statue (a worker and what they make) 6. play (part and whole) 7. skill (cause and effect: practice leads to skill) 8. hot (a typical feature) 9. friendly and outgoing, enjoying the company of others; the contrast signal unlike shows gregarious is the opposite of standing alone 10. Any analogy whose bridge sentence works exactly for both pairs, such as: Precede is to follow as ascend is to descend (opposites).
 
-The app game (about 9 minutes) offers tempting wrong answers on purpose. Keep a bridge strip and a pencil handy, and write the bridge before each tap.
+The app game (about 8 minutes) offers tempting wrong answers on purpose. Keep a bridge strip and a pencil handy, and write the bridge before each tap.
 
 ## If your child needs more support
 

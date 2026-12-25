@@ -76,7 +76,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       {"type": "show", "say": "Stress on the last syllable: double the final consonant before -ed or -ing. Stress on an earlier syllable: don't.", "show": {"text": "oc-CUR: occurred, occurring. VIS-it: visited, visiting. re-FER: referred. REF-er-ence: reference."}},
       {

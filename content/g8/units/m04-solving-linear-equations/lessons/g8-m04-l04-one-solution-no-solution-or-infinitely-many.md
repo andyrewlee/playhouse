@@ -105,7 +105,7 @@ Your child works the printed page: for each problem, write one solution, no solu
 
 **Answer key:** 1. Infinitely many (4 = 4). 2. No solution: 6n − 1 = 6n + 5 gives −1 = 5, so Greta's club always costs $6 less. 3. One solution: 5y + 2 = 2y + 14, so 3y = 12 and y = 4 weeks (both are 22 cm). 4. No solution: 2(k + 3) = 2k + 5 gives 2k + 6 = 2k + 5, then 6 = 5, so site B is always $1 cheaper. 5. Infinitely many (5m − 8 = 5m − 8). 6. One solution: 9p = 0, p = 0 (both sides are 3). 7. No solution (4w − 3 = 4w + 1 gives −3 = 1). 8. Infinitely many: (1/2)(8t + 6) = 4t + 3 for every t, so they always agree. 9. One solution: −2x + 10 = 3x − 5, so 15 = 5x and x = 3 (both sides are 4). 10. Answers vary. (a) 5x and any number except −2, such as 5x + 1. (b) 5x − 2. (c) Any different x coefficient that makes the right side 8 when x is 2, such as 3x + 2 or x + 6.
 
-In the app game (about 8 minutes), have your child say "once, never or always" before simplifying on paper.
+In the app game (about 9 minutes), have your child say "once, never or always" before simplifying on paper.
 
 ## If your child needs more support
 

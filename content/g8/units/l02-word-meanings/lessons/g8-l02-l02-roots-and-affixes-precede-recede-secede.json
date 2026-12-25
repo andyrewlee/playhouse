@@ -78,7 +78,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 8,
     "screens": [
       {"type": "show", "say": "One root, many prefixes. Cede means go or yield. Change the prefix and the meaning changes.", "show": {"text": "pre + cede = go before. re + cede = go back. se + cede = go apart. Build the meaning from the parts, then check it in the sentence."}},
       {

@@ -119,7 +119,7 @@ Your child writes x and the right multiples one under the other for each problem
 
 **Answer key:** 1. 10x − x = 8, so 8/9. 2. 100x − x = 63, so 63/99 = 7/11. 3. −5/9. 4. 1000x − x = 135, so 135/999 = 5/37. 5. 100x − x = 243, so 243/99 = 27/11 (2 5/11 cups). 6. 100x − 10x = 24.444... − 2.444... = 22, so 22/90 = 11/45: the team won 11 games. 7. 100x − 10x = 3.333... − 0.333... = 3, so 3/90 = 1/30. 8. 1000x − 10x = 318.1818... − 3.1818... = 315, so 315/990 = 7/22: Oskar got 7 hits. 9. 100x − 10x = 49.999... − 4.999... = 45, so 45/90 = 1/2 = 0.5. 10. 7/99: a two-digit block over 99, because 100x − x always leaves the block over 99x.
 
-In the app game (about 8 minutes) the decimals have no strips, so keep paper beside your child for writing x, 10x and 100x in a column.
+In the app game (about 9 minutes) the decimals have no strips, so keep paper beside your child for writing x, 10x and 100x in a column.
 
 ## If your child needs more support
 

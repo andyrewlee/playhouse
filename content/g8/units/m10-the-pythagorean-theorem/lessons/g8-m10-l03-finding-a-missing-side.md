@@ -102,7 +102,7 @@ On the printed page, your child sketches each problem, puts c on the hypotenuse 
 
 **Answer key:** 1. 225 + 400 = 625, so 25. 2. 289 − 64 = 225, so 15. 3. 25 + 81 = 106, so √106, about 10.3. 4. 144 − 49 = 95, so √95, about 9.7. 5. Between 6 and 7 (36 and 49); about 6.3 (the calculator gives 6.32...). 6. 400 − 256 = 144, so 12 feet. 7. 2,025 + 3,600 = 5,625, so 75 yards (3, 4, 5 times 15). 8. 2,500 − 900 = 1,600, so 40 m. 9. The height splits the base into 5 and 5: 169 − 25 = 144, so the height is 12; the area is 1/2 × 10 × 12 = 60 square units. 10. s² + s² = 100, so s² = 50; s = √50, about 7.1 cm.
 
-In the app's game (about 8 minutes), have your child say "add" or "subtract" out loud before each tap, the same call they made with the broom and the table.
+In the app's game (about 10 minutes), have your child say "add" or "subtract" out loud before each tap, the same call they made with the broom and the table.
 
 ## If your child needs more support
 

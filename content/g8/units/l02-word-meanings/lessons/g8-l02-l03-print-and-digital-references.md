@@ -96,7 +96,7 @@ The entries and the thesaurus card are printed on the page. Your child answers e
 
 **Answer key:** 1. EN-truhns, noun (a way in) 2. en-TRANS, a verb, to fill with wonder and delight 3. in-VAL-id, an adjective, not acceptable or not officially correct 4. uh-TRIB-yoot, to say that the growth was caused by the harbor 5. meaning 1, the customs, beliefs and way of life of a group of people 6. a verb; to give someone the important information they need 7. gazed (looked steadily for a long time) 8. scrutinized (examined very closely and carefully) 9. a) the textbook glossary b) a general dictionary (hy-PUR-buh-lee) c) a thesaurus, then check the chosen word in a dictionary 10. Result 3, because a known publisher's dictionary is checked by experts and shows the pronunciation and part of speech; a tariff is a tax on goods brought in from another country.
 
-The app game (about 8 minutes) plays respellings aloud. Your child decides noun or verb out loud first, then claps the stress before choosing.
+The app game (about 9 minutes) plays respellings aloud. Your child decides noun or verb out loud first, then claps the stress before choosing.
 
 ## If your child needs more support
 

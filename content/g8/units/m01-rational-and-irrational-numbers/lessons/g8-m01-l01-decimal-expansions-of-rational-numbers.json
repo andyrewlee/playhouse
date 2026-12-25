@@ -80,7 +80,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "A rational number can be written as a fraction of two integers. Its decimal expansion either ends or eventually repeats a block of digits forever.", "show": [{"text": "11/40 = 0.275"}, {"text": "11/12 = 0.91666..."}, {"text": "5/22 = 0.2272727..."}]},
       {

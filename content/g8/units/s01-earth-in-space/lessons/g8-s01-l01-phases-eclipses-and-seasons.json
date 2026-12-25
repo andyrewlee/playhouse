@@ -64,7 +64,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 7,
     "screens": [
       { "type": "show", "say": "The sun, Earth and moon are always moving. Let's see what your model can explain.", "show": [{ "text": "sun" }, { "text": "Earth" }, { "text": "moon" }] },
       {

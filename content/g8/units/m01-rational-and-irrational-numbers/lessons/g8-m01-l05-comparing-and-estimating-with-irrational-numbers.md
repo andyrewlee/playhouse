@@ -110,7 +110,7 @@ Your child writes the rational approximations used for each problem and may use 
 
 **Answer key:** 1. 5.05, √26, 5.1, 46/9 (√26 is about 5.099 and 46/9 = 5.111...). 2. 7.1, because 7.1² = 50.41, which is more than 50. The rug fits, with less than a tenth of a foot to spare (√50 is about 7.07). 3. π, because π² is about 9.87, which is more than 9.8. 4. −3.2, −√10, −π, −3.1 (−√10 is about −3.162 and −π is about −3.142). 5. −√8 at about −2.83, −0.5 on the half mark, π/2 at about 1.57, √6 at about 2.45. 6. 2 × 3.14 = 6.28 and 2 × 3.15 = 6.30, so about 6.3 feet. 7. 3.14² = 9.8596 and 3.15² = 9.9225, so about 9.9 square centimeters. 8. About 3.146, so more than π. 9. About 7.071 − 1.414 = 5.657, so about 5.7 inches. 10. About 3.142 − 2.236 = 0.906, so about 0.9.
 
-The app game (about 9 minutes) has a number line to mark too. Keep the bounds card next to your child, as on the clothesline.
+The app game (about 10 minutes) has a number line to mark too. Keep the bounds card next to your child, as on the clothesline.
 
 ## If your child needs more support
 

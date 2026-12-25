@@ -70,7 +70,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "The converse says: if the two shorter sides squared add up to the longest side squared, the triangle has a right angle. If they add up to more, every angle is acute. If they add up to less, one angle is obtuse.", "show": [{"text": "a² + b² = c²: right"}, {"text": "a² + b² > c²: acute"}, {"text": "a² + b² < c²: obtuse"}]},
       {

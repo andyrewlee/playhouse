@@ -89,7 +89,7 @@ Your child works the page, explaining the feeling of the words in each item and 
 
 **Answer key:** 1. cheap, frugal, economical (frugal and economical are both positive; accept either order for those two if explained) 2. assertive, because it means confident and willing to speak up, while aggressive suggests hostile or pushy (though in sports aggressive can sometimes be praise) 3. negative; the rain ruined the weekends, so the persistence is unwelcome 4. Headline A makes them sound forceful or pushy (demand); Headline B makes them sound polite and reasonable (ask) 5. a prison; an old person; fired 6. curious 7. horde, because it suggests a huge, wild, uncontrolled crowd, like invaders; fans and spectators are neutral or positive 8. Any neutral version, such as: The developers cleared the old park. 9. Any pair with the same facts and different word choices, such as: Dario questions every rule like a future lawyer. Dario argues with every single rule. 10. Any word with a positive connotation and a fitting plain word, such as luxurious and expensive, or fresh-baked and baked.
 
-The app game (about 9 minutes) shows word lines like the one on the table. Before each tap, your child says the plain word under the choices.
+The app game (about 8 minutes) shows word lines like the one on the table. Before each tap, your child says the plain word under the choices.
 
 ## If your child needs more support
 

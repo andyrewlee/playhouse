@@ -77,7 +77,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 10,
     "screens": [
       {"type": "show", "say": "Add the equations x + y = 10 and x − y = 4. The y and the negative y cancel, leaving 2x = 14. So x = 7, and then y = 3.", "show": [{"text": "x + y = 10"}, {"text": "x − y = 4"}, {"text": "Add: 2x = 14, so (7, 3)"}]},
       {

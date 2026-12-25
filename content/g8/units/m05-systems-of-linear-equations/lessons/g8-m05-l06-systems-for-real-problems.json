@@ -78,7 +78,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 10,
     "screens": [
       {"type": "show", "say": "Two unknowns need two equations. 9 tickets were sold, at 12 dollars for adults and 7 dollars for children, for 83 dollars in all. One equation counts tickets and one counts dollars.", "show": [{"text": "a + c = 9"}, {"text": "12a + 7c = 83"}, {"text": "a = 4, c = 5"}]},
       {

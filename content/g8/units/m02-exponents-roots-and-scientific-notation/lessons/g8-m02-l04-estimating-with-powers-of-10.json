@@ -68,7 +68,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "About 8 billion people live on Earth. As a single digit times a power of 10, that is about 8 × 10⁹.", "show": [{"text": "8,200,000,000"}, {"text": "about 8,000,000,000"}, {"text": "about 8 × 10⁹"}]},
       {

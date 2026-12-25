@@ -62,7 +62,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "Same sun, same distance from the equator, different climate. Why?", "show": [{ "text": "San Francisco" }, { "text": "Wichita" }] },
       {

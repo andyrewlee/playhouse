@@ -76,7 +76,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 8,
     "screens": [
       {"type": "show", "say": "Writers leave different kinds of clues. Name the clue, then check the word's job in the sentence.", "show": {"text": "Restatement, contrast, examples, cause and effect, or the whole paragraph. Then ask: is the word naming, doing or describing?"}},
       {

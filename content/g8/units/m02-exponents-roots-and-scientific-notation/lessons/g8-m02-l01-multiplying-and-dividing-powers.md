@@ -108,7 +108,7 @@ Print the page, or copy these onto paper. Your child writes each answer as one p
 
 **Answer key:** 1. 7⁷. 2. 10⁴ × 10³ = 10⁷ sheets (10,000,000). 3. 2⁹ ÷ 2⁶ = 2³ = 8 layers. 4. 4⁶ = 4,096. 5. (−3)⁵ = −243, negative because there are five negative factors. 6. 2⁴ × 3⁴ = 16 × 81 = 1,296, and 6⁴ = 1,296 too. 7. 6⁴ ÷ 6² = 6² = 36 boxes (1,296 cookies, 36 in a box). 8. 5⁶ ÷ 5⁴ = 5², which is 25. 9. Neither: written out it is eight 2s, so 2⁸ = 256. Kwame multiplied the bases; Lucía multiplied the exponents. 10. 8 = 2³, so 8³ = 2⁹; 4 = 2², so 4⁵ = 2¹⁰; 2⁹ × 2¹⁰ = 2¹⁹ bytes (524,288).
 
-The app game for this lesson sorts expressions into "equal to 2⁶" and "not equal" (about 8 minutes). Have the folded paper from Day 1 on the table: a child who doubts (2³)² can fold it.
+The app game for this lesson sorts expressions into "equal to 2⁶" and "not equal" (about 10 minutes). Have the folded paper from Day 1 on the table: a child who doubts (2³)² can fold it.
 
 ## If your child needs more support
 

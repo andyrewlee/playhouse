@@ -72,7 +72,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "Each step down the ladder divides by 2. So 2⁰ is 1, and 2⁻¹ is one half.", "show": [{"text": "2² = 4"}, {"text": "2¹ = 2"}, {"text": "2⁰ = 1"}, {"text": "2⁻¹ = 1/2"}]},
       {

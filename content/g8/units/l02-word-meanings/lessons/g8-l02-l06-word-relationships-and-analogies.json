@@ -77,7 +77,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 8,
     "screens": [
       {"type": "show", "say": "Words are related in many ways. Name the relationship with a bridge sentence, then test it on the second pair.", "show": {"text": "Same, opposite, stronger or weaker, part of, causes, measures. Say the bridge sentence before you choose."}},
       {

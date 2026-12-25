@@ -70,7 +70,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 10,
     "screens": [
       {"type": "show", "say": "In a right triangle, the two sides that make the square corner are the legs. The longest side, across from the square corner, is the hypotenuse. The squares on the legs add up to the square on the hypotenuse.", "show": [{"text": "legs: a and b"}, {"text": "hypotenuse: c"}, {"text": "a² + b² = c²"}]},
       {

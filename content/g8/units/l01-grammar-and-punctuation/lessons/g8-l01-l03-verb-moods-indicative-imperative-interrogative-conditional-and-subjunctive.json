@@ -78,7 +78,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 8,
     "screens": [
       {"type": "show", "say": "A verb's mood shows how you mean the sentence: as a fact, a command, a question, a possibility or a wish.", "show": {"text": "Indicative: The museum opens at ten. Imperative: Meet me at the museum. Interrogative: When does the museum open? Conditional: We would go if we had time. Subjunctive: I wish the museum were open late."}},
       {

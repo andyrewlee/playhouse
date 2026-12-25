@@ -110,7 +110,7 @@ Your child works the printed page, sketches each triangle in the work space, and
 
 **Answer key:** 1. 57° (180 − 52 − 71). 2. 52° (the two acute angles add to 90). 3. 46° (180 − 134). 4. 70° each ((180 − 40) ÷ 2). 5. 123° (55 + 68). 6. 70° each (140 ÷ 2). 7. 6x = 180, so x = 30: 40°, 60° and 80°. 8. 4x = 3x + 25, so x = 25: the exterior angle is 100°, and the remote interior angles are 45° and 55°. 9. No: two obtuse angles would add to more than 180° before the third angle is counted. 10. Each turn is an exterior angle. Each exterior angle and its interior angle make 180°, so all six add to 3 × 180 = 540°. The interior angles take 180° of that, leaving 360° for the turns.
 
-The app's game (about 8 minutes) includes a sort: could these three angles make a triangle? Your child can check each set by asking whether the three torn corners would make a straight line.
+The app's game (about 10 minutes) includes a sort: could these three angles make a triangle? Your child can check each set by asking whether the three torn corners would make a straight line.
 
 ## If your child needs more support
 

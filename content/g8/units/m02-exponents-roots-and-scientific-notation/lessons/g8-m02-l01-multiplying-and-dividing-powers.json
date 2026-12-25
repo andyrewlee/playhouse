@@ -74,7 +74,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 10,
     "screens": [
       {"type": "show", "say": "2³ × 2⁴ is three 2s times four 2s. That is seven 2s in all, so it is 2⁷.", "show": [{"text": "2³ × 2⁴"}, {"text": "(2 × 2 × 2) × (2 × 2 × 2 × 2)"}, {"text": "2⁷"}]},
       {

@@ -96,7 +96,7 @@ Your child solves by elimination unless a method is clearly faster, checks each 
 
 **Answer key:** 1. Add: 2x = 16, so x = 8 and y = 3: Kwame read 8 and Mei read 3. 2. Add: 5x = 25, so x = 5 and y = 0: (5, 0). 3. Subtract: 3y = 9, so y = 3 and x = 2: a muffin costs $2 and a cookie $3. 4. Add: 5y = 15, so y = 3, and 5x + 6 = 1 gives x = −1: (−1, 3). 5. Multiply the second by 3 (6x − 3y = 18) and add: 7x = 28, so x = 4 and y = 2: (4, 2). 6. Multiply the second by 2 (2x + 2y = 10) and subtract: y = 2, so x = 3: a pot costs $3 and a packet $2. 7. Multiply the first by 3 (12x − 3y = 21) and add: 14x = 42, so x = 3 and y = 5: (3, 5). 8. Add: 6x = 12, so x = 2, and 6 + 2y = −4 gives y = −5: (2, −5). 9. With x for Lucía and y for her grandmother, x + y = 31 and x − y = 9; adding gives 2x = 40, so Lucía picked 20 and her grandmother 11. 10. Dawit subtracted 8 − 2 instead of adding 8 + 2. Adding gives 2x = 10, so x = 5 and y = 3: (5, 3).
 
-The app game (about 9 minutes) asks the same question as the placemats, add or subtract, before each solve; keep paper nearby for lining up columns.
+The app game (about 10 minutes) asks the same question as the placemats, add or subtract, before each solve; keep paper nearby for lining up columns.
 
 ## If your child needs more support
 

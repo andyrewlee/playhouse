@@ -101,7 +101,7 @@ Your child defines variables, writes a system, solves it, checks it in the story
 
 **Answer key:** 1. x + y = 34 and x − y = 10, so the numbers are 22 and 12. 2. f + b = 200 and 40f + 25b = 6,200, so 15f = 1,200: 80 floor and 120 balcony ($3,200 + $3,000 = $6,200). 3. d + q = 22 and 0.10d + 0.25q = 3.40, so 220 + 15q = 340 after multiplying by 100: 8 quarters and 14 dimes ($2.00 + $1.40). 4. y = 5g + 25 and y = 2g + 40, so 3g = 15: they cost the same, $50, at 5 gigabytes. At 8 gigabytes plan A costs $65 and plan B costs $56, so plan B is cheaper. 5. d = 3t + 3 and d = 9t, so 6t = 3: after half an hour, 4.5 miles from Yusuf's start. 6. y = −2x + 4 and y = 2x − 2 cross where 4x = 6: at (1.5, 1). 7. No: y = 3x − 1 and y = 3x + 5 have the same slope and different y-intercepts, so they are parallel. 8. 2L + 2W = 46 and L = W + 5, so 4W + 10 = 46: width 9 cm and length 14 cm. 9. p + r = 10 and 4p + 6r = 46, so −2p = −14: 7 pounds of peanuts and 3 pounds of raisins. 10. m + g = 10 and 8m + 5g = 47 give m = −1 and g = 11. A negative number of tickets is impossible, so the club's numbers can't all be right.
 
-The app game (about 9 minutes) walks through ticket, gym and two-pairs stories like Day 1; have paper nearby to write each system before choosing an answer.
+The app game (about 10 minutes) walks through ticket, gym and two-pairs stories like Day 1; have paper nearby to write each system before choosing an answer.
 
 ## If your child needs more support
 

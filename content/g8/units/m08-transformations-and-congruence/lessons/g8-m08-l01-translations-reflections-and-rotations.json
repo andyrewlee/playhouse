@@ -82,7 +82,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 10,
     "screens": [
       {"type": "show", "say": "A translation slides a figure, a reflection flips it across a line, and a rotation turns it around a point. None of them stretches the figure.", "show": [{"text": "translation: slide a distance in a direction"}, {"text": "reflection: flip across a line"}, {"text": "rotation: turn an angle around a point"}]},
       {

@@ -95,7 +95,7 @@ For 1 to 5, your child decides by inspection or by comparing slopes and y-interc
 
 **Answer key:** 1. None: 2x + y can't be 7 and 9, so one of the receipts must be wrong. 2. No: same slope 10, different y-intercepts, so the lines are parallel and her brother stays $15 ahead. 3. Infinitely many: 6x − 2y = 2 gives y = 3x − 1. 4. No: the second note is the first doubled, so the system has infinitely many solutions, and any prices with x + 4y = 6 fit, such as $2 and $1 or $4 and $0.50. 5. One: different slopes, crossing at (0, 1). 6. 6x − 3(2x + 4) = 9 gives −12 = 9, which is false, so no solution. 7. 4x + 2(−2x + 3) = 6 gives 6 = 6, which is always true, so infinitely many. 8. One: 3x + 6 = 5x gives x = 3 and y = 15. At 3 hours both gyms cost $15. 9. Answers vary: (a) y = 5x + 1; (b) 10x − 2y = 4; (c) y = x. 10. No. Doubling the first gives 4x + 6y = 12, not 15, so 4x + 6y can't be both: no solution (parallel lines).
 
-The app game (about 8 minutes) sorts systems into one, none and many like Step 4, so keep the spaghetti nearby for the tricky ones.
+The app game (about 10 minutes) sorts systems into one, none and many like Step 4, so keep the spaghetti nearby for the tricky ones.
 
 ## If your child needs more support
 

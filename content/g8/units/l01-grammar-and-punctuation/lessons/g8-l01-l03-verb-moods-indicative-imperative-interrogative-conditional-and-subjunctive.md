@@ -89,7 +89,7 @@ Your child works the printed page. For 1 to 5, they write the mood in the box an
 
 **Answer key:** 1. Imperative (a polite command). 2. Imperative (the subject you is understood). 3. Indicative (a statement, in the passive voice). 4. Conditional (would turn). 5. Interrogative. 6. If Marcus were here, he would know the answer to the trivia question. 7. Ms. Oyelaran requires that every student turn in a draft by Friday. 8. It is right: the store really might be open until nine, so it's a real possibility, not an untrue situation. 9. Answers vary, such as "If I were a hawk, I could see a mouse from the sky." 10. Answers vary, such as "If it were snowing, we would build a fort."
 
-The app game (about 9 minutes) is the cup sort on a screen. Before each tap, your child names the clue out loud.
+The app game (about 8 minutes) is the cup sort on a screen. Before each tap, your child names the clue out loud.
 
 ## If your child needs more support
 

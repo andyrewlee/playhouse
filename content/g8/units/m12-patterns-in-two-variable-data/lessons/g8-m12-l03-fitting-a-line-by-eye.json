@@ -74,7 +74,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 10,
     "screens": [
       {"type": "show", "say": "A good line of fit follows the direction of the dots, with about as many above it as below it all along its length. The miss is the actual value minus the line's value. Smaller misses mean a closer fit.", "show": [{"text": "Follow the direction of the dots"}, {"text": "About half above, half below, all along"}, {"text": "Miss = actual − line's value"}, {"text": "Smaller misses: closer fit"}]},
       {

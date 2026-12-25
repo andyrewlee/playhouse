@@ -103,7 +103,7 @@ Your child works the printed page. For items 2 to 4, keep the three card piles o
 9. Answers vary. For example: "By noon the bucket was still empty. Ty sat the way his grandfather sat and listened to the water. When the line finally twitched, he didn't jerk it. He waited." Look for an ending that follows, reflects through a detail and echoes the line about patience.
 10. Answers vary. Look for a real echo (an object, a line, a place or a want) and a clear change, or a revised ending.
 
-**In the app:** The game (about 8 minutes) sorts transitions into the three piles and has your child put Swarm's moments in real-time order, like the string on Day 1.
+**In the app:** The game (about 7 minutes) sorts transitions into the three piles and has your child put Swarm's moments in real-time order, like the string on Day 1.
 
 ## If your child needs more support
 

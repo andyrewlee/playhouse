@@ -106,7 +106,7 @@ Your child works the printed page: define the variable, write an equation, solve
 
 **Answer key:** 1. 3n − 7 = n + 9, so 2n = 16 and n = 8 (both sides 17). 2. 45 + 5d = 9 + 8d, so 36 = 3d and d = 12 days (both have 105). 3. 2(w + w + 5) = 46, so 4w + 10 = 46, w = 9 cm and the length is 14 cm. 4. 3.5 + 1.75m = 2 + 2.25m, so 1.5 = 0.5m and m = 3 miles (both $8.75). 5. 120 + 15m = 30 + 24m, so 90 = 9m and m = 10 minutes (both 270 pages). 6. 500 − 12t = 200 + 8t, so 300 = 20t and t = 15 minutes (both 320 liters). 7. 42t + 6 = 43t, so t = 6 tickets (both $258). 8. 25 + 0.1x = 15 + 0.15x, so 10 = 0.05x and x = 200 texts (both $45). 9. 40 + 12m = 25 + 12m gives 40 = 25, which is false: never. Club B always costs $15 less. 10. Let c be the cousin's age now. 4c + 6 = 2(c + 6), so 4c + 6 = 2c + 12, 2c = 6 and c = 3. The cousin is 3 and Marisol is 12. Check: in 6 years they are 9 and 18.
 
-In the app game (about 9 minutes), have your child say "Let ___ be ___" out loud before choosing an equation.
+In the app game (about 10 minutes), have your child say "Let ___ be ___" out loud before choosing an equation.
 
 ## If your child needs more support
 

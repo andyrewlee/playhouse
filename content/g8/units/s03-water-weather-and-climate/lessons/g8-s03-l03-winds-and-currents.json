@@ -64,7 +64,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 7,
     "screens": [
       { "type": "show", "say": "The sun heats Earth unevenly, and Earth spins. What does that do to the wind?", "show": [{ "text": "heat" }, { "text": "spin" }] },
       {

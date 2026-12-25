@@ -108,7 +108,7 @@ Your child reads the article first; items 8 and 9 send them back to it.
 
 **Answer key:** 1. The builders are unknown by name or unimportant here; the sentence is about the pyramids and when they were built. 2. To stress who made the decision and hold the mayor responsible. 3. Practice was canceled. 4. Answers vary, such as "Two older students broke the school's trophy case on Friday." 5. Answers vary, such as "The fire may have started in the kitchen" or "The fire might have started in the kitchen." 6. If the bridge had had open trusses, it would not have twisted (or might not have twisted). 7. The park requires that visitors stay on the trail (or It is essential that visitors stay on the trail). 8. Answers vary, such as "The bridge was closed to traffic": the bridge is the topic, and who closed it doesn't matter. 9. "If the deck had been deeper and more open, the wind would have flowed through it, and the bridge might still be standing": the subjunctive in the if clause, with the conditional after it. 10. Answers vary, such as "We made errors in your bills, and they affected 300 customers. We are sorry, and we will refund every overcharge."
 
-In the app game (about 9 minutes), your child picks the version of a sentence that fits a purpose, like the five purpose cards. Before each tap, they name the effect.
+In the app game (about 8 minutes), your child picks the version of a sentence that fits a purpose, like the five purpose cards. Before each tap, they name the effect.
 
 ## If your child needs more support
 

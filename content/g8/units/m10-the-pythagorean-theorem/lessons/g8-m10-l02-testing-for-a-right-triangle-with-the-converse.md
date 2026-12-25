@@ -126,7 +126,7 @@ On the printed page, your child writes the longest side first as c, then compare
 
 **Answer key:** 1. 100 + 576 = 676 = 26², right. 2. 25 + 81 = 106, but 11² = 121; 121 is more, so obtuse. 3. 400 + 2,304 = 2,704 = 52², right (5, 12, 13 times 4). 4. 64 + 81 = 145, and 12² = 144; 144 is less, so acute, just barely. 5. 1,089 + 3,136 = 4,225 = 65², right. 6. 2.25 + 4 = 6.25 = 2.5², right (3, 4, 5 cut in half). 7. The longest side is 41: 81 + 1,600 = 1,681 = 41², right. 8. A square corner would put the marks 100 cm apart (3,600 + 6,400 = 10,000). 97 cm is shorter, so the corner is too narrow, a little under 90 degrees. 9. Any whole-number multiples, such as 12, 16, 20 and 15, 36, 39. 10. Look for: a right triangle with legs 6 and 8 has hypotenuse √(36 + 64) = 10; both triangles have sides 6, 8 and 10; three sides make only one triangle, so they are copies and the first has a right angle too.
 
-The app's game (about 8 minutes) shows sets of sides like the ones in Step 5. Ask your child to circle the longest side on scrap paper before each tap.
+The app's game (about 9 minutes) shows sets of sides like the ones in Step 5. Ask your child to circle the longest side on scrap paper before each tap.
 
 ## If your child needs more support
 

@@ -78,7 +78,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "To describe a scatter plot, give its direction, its form, its strength, and any clusters or outliers. A linear pattern changes by about the same amount for each equal step; a curved one doesn't.", "show": [{"text": "Direction: positive, negative or none"}, {"text": "Form: linear or nonlinear"}, {"text": "Strength: strong or weak"}, {"text": "Unusual: clusters and outliers"}]},
       {

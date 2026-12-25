@@ -61,7 +61,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 7,
     "screens": [
       { "type": "show", "say": "Rights sound simple until two people need different things. You be the judge.", "show": [{ "text": "a right" }, { "text": "a reason to limit it" }] },
       {

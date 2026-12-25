@@ -79,7 +79,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 8,
     "screens": [
       {"type": "show", "say": "Writers choose voice and mood on purpose. The active voice stresses the doer. The passive stresses the action. The conditional shows uncertainty, and the subjunctive shows what is not true.", "show": {"text": "Active: The engineers chose a thin deck. Passive: The bridge was closed at 10 a.m. Conditional: The wind might twist the deck. Subjunctive: If the deck had been deeper, the bridge might have survived."}},
       {

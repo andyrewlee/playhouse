@@ -97,7 +97,7 @@ Your child works the printed page, writing each function with clear letters and 
 
 **Answer key:** 1. c = 4h + 15. 2. The rate of change is 4 dollars per hour (each extra hour adds $4); the initial value is $15 (the cost before any climbing, the entry fee). 3. L = −3t + 50. 4. The rate of change is 15 dollars per week, the initial value is $40, and s = 15w + 40. 5. c = 12p + 7 (each pizza is $12 and the delivery fee is $7). 6. d = 40h + 30. The car started 30 km from home and drives 40 km per hour away from it. 7. The battery drops 12 percent in 4 minutes, so the rate is −3 percent per minute; working back 2 minutes from 88 gives 94, so p = −3m + 94. 8. No: y goes up by 2, then 4, then 8, not by the same amount each step, so there is no single rate of change. 9. 70 goes with 1 hour. The initial value is y at 0 hours: one hour earlier the car was 40 km closer, at 30 km.
 
-The app's game for this lesson (about 8 minutes) asks the same two questions as the scale did: what is paid or there once, and what is added each time. Keep paper nearby for the tables.
+The app's game for this lesson (about 9 minutes) asks the same two questions as the scale did: what is paid or there once, and what is added each time. Keep paper nearby for the tables.
 
 ## If your child needs more support
 

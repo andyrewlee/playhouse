@@ -77,7 +77,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "On the graph of a proportional relationship, the slope is the unit rate: how far the line rises each time it runs 1 to the right.", "show": [{"text": "slope = rise ÷ run"}, {"text": "slope = unit rate"}, {"text": "steeper line, greater rate"}]},
       {

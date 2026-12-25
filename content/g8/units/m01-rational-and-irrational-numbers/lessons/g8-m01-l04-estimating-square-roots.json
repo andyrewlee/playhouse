@@ -75,7 +75,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "1.4 squared is 1.96 and 1.5 squared is 2.25. So √2 is between 1.4 and 1.5.", "show": [{"text": "1.4² = 1.96"}, {"text": "√2"}, {"text": "1.5² = 2.25"}]},
       {

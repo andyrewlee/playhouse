@@ -102,7 +102,7 @@ Your child works the printed page, which has the card of commands at the top, an
 
 **Answer key:** 1. (12, −6), then (−12, −6). 2. (−3, 2), then (2, 1). 3. (4, 6), then (−6, 4). 4. A dilation about the origin by 3. 5. Dilate by 2 to get (2, 2), (8, 2), (2, 6), then reflect across the y-axis. 6. Dilate by 4 to get (0, 0), (4, 0), (4, 4), (0, 4), then translate 2 right and 1 down. 7. Dilate by 1/4 to get (1, 0), (2, 0), (1, 1), then rotate 90° clockwise: (0, −1), (0, −2), (1, −1). 8. Yes: dilating first gives (6, 2) then (5, 2); translating first gives (2, 1) then (4, 2). 9. Yes: (1, 0) to (1, 2) to (3, 6). With the dilation first: dilate by 3 to get (3, 0), then translate 6 up. 10. Undo the steps in reverse order: reflect across the x-axis, then dilate about the origin by 3/2.
 
-The app's game (about 9 minutes) brings back the rectangle and the quarter-turn triangle from Day 1. Fill in a vertex table row on paper before each tap.
+The app's game (about 10 minutes) brings back the rectangle and the quarter-turn triangle from Day 1. Fill in a vertex table row on paper before each tap.
 
 ## If your child needs more support
 

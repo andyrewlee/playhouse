@@ -79,7 +79,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 10,
     "screens": [
       {"type": "show", "say": "A line with slope m that crosses the y-axis at (0, b) has the equation y = mx + b. A slope triangle from (0, b) to (x, y) has a run of x and a rise of y minus b.", "show": [{"text": "rise = y − b, run = x"}, {"text": "(y − b) ÷ x = m"}, {"text": "y = mx + b"}]},
       {

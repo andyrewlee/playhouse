@@ -63,7 +63,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "Some changes take a minute. Some take a million years. Which is which?", "show": [{ "text": "a minute" }, { "text": "a million years" }] },
       {

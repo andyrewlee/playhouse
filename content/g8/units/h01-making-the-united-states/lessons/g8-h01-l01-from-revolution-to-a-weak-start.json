@@ -62,7 +62,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 7,
     "screens": [
       { "type": "show", "say": "Before the Constitution, the United States had another set of rules. What do you remember about it?", "show": [{ "text": "1781" }, { "text": "1787" }] },
       {

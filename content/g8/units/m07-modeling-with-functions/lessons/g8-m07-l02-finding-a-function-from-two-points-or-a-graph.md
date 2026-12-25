@@ -103,7 +103,7 @@ Your child works the printed page. For each function, they check it with the poi
 
 **Answer key:** 1. Rate (23 − 11) ÷ (6 − 2) = 3; initial value 11 − 6 = 5; y = 3x + 5. Check: 3 × 6 + 5 = 23. 2. Rate −15 ÷ 3 = −5; initial value 40 + 5 = 45; y = −5x + 45. Check: −20 + 45 = 25. 3. c = 55h + 40: $55 for each hour of work and a $40 call-out fee. 4. c = 2.5g + 6. 5. p = −15d + 120: 120 pages left at the start, and the reader reads 15 pages a day. 6. h = −2t + 25; it burns out after 12.5 hours. 7. Rate 14.40 ÷ 6 = 2.40 dollars per mile; 13.20 − 4 × 2.40 = 3.60; c = 2.4m + 3.6, a $3.60 starting fee. 8. Rate (−3 − 9) ÷ (4 − (−2)) = −12 ÷ 6 = −2; from x = −2 to x = 0, y drops by 4, from 9 to 5; y = −2x + 5. 9. $315 includes the $40 fee, so dividing the whole bill by 5 spreads the fee over the hours. The extra $110 for 2 extra hours shows the true price, $55 an hour.
 
-In the app's game for this lesson (about 8 minutes), your child meets the pool-cleaner kind of puzzle again and puts the three-step routine from the card in order. Keep the card beside them.
+In the app's game for this lesson (about 9 minutes), your child meets the pool-cleaner kind of puzzle again and puts the three-step routine from the card in order. Keep the card beside them.
 
 ## If your child needs more support
 

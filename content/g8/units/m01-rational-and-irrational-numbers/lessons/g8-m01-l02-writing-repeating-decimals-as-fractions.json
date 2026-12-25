@@ -73,7 +73,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "Call the decimal x. Multiply by 10 to line up the repeating digits. Subtract, and the endless tail cancels: 9x = 5, so x = 5/9.", "show": [{"text": "x = 0.555..."}, {"text": "10x = 5.555..."}, {"text": "9x = 5, so x = 5/9"}]},
       {

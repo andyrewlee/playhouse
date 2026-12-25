@@ -104,7 +104,7 @@ Print the worksheet or read the problems aloud. Any problem that asks for a draw
 
 **Answer key:** 1. A translation 6 units to the left. 2. A rotation of 180° around that point (the direction doesn't matter for a half turn). 3. 4.5 cm. 4. 3 cm; 6 cm. 5. 50 cm, because the tip moves along a circle around the center. 6. Add a direction: "Rotate the triangle 90° clockwise around point O" (or counterclockwise). 7. Add a distance, for example "Slide the couch 2 feet to the right." 8. Both segments are 5 squares long (5 cm on 1 cm grid paper) and straight; the image slants the opposite way. 9. (a) A translation 3 cm right and 2 cm down. (b) The same reflection across m. (c) A rotation of 45° counterclockwise around O. 10. Still 7 feet and 2 feet, because rotations and translations never change a length.
 
-The app game for this lesson (about 8 minutes) asks your child to name moves and spot incomplete descriptions, the same job as the robot cards. When a question feels tricky, have them act it out with the card bed.
+The app game for this lesson (about 10 minutes) asks your child to name moves and spot incomplete descriptions, the same job as the robot cards. When a question feels tricky, have them act it out with the card bed.
 
 ## If your child needs more support
 

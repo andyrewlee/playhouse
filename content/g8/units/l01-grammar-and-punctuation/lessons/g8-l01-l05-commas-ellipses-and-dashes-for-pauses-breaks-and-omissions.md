@@ -91,7 +91,7 @@ On the printed page, for 1 to 5, your child reads each line aloud, adds the mark
 
 **Answer key:** 1. Actually, I changed my mind about the movie (a comma for a short pause). 2. If only I had studied a little more... (an ellipsis: trailing off with regret). 3. Grandpa's old truck--the one with no heater--finally died (dashes for a sudden side comment; commas would also be correct but calmer). 4. I reached into the bag and pulled out--a snake? or I reached into the bag and pulled out... a snake? (a dash for a sudden surprise, an ellipsis for slow suspense; your child explains the choice). 5. "Wait--don't hang up!" (a sudden break; a comma is also acceptable but weaker). 6. "The museum ... holds over two thousand paintings." 7. "Bats are not blind ... and some species can see quite well." 8. Mostly honest: the meaning, that the service is slow, is kept, though leaving out terribly softens it. Your child may argue it is slightly misleading because it removes the strongest word. Either answer is fine with a reason. 9. Answers vary, such as "I think we should--" "No time to think, run!" and "I guess I could help, if..." 10. The dash makes barely a sharp, quick add-on, like a surprise or a joke. The ellipsis makes it slow, as if the speaker hesitates before admitting it.
 
-In the app game (about 9 minutes), your child reads each line aloud, as with the cards, before tapping a mark.
+In the app game (about 8 minutes), your child reads each line aloud, as with the cards, before tapping a mark.
 
 ## If your child needs more support
 

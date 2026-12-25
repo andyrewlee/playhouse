@@ -75,7 +75,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "To compare two functions, find each one's rate of change and initial value, however it is shown.", "show": [{"text": "A: y = 3x + 10"}, {"text": "B: x 0, 1, 2 and y 4, 9, 14"}, {"text": "A: rate 3, starts at 10. B: rate 5, starts at 4."}]},
       {

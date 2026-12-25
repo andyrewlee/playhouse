@@ -103,7 +103,7 @@ Your child works on the printed page and may use the calculator only to square d
 
 **Answer key:** 1. 6 and 7 (36 and 49); closer to 6, since 40 is 4 above 36 and 9 below 49. 2. 9 and 10 (81 and 100); closer to 10, so the side is just under 10 inches. 3. 12 and 13 (144 and 169); closer to 12, so the side is just over 12 feet. 4. 1.7 and 1.8, since 1.7² = 2.89 and 1.8² = 3.24. 5. 1.73 and 1.74, since 1.73² = 2.9929 and 1.74² = 3.0276. 6. 4.4 and 4.5, since 4.4² = 19.36 and 4.5² = 20.25; closer to 4.5, since 20 is only 0.25 below 20.25. 7. 9.4 and 9.5, since 9.4² = 88.36 and 9.5² = 90.25. 8. √48, 7, √50, 7.2 (√48 is just under 7, √50 is just over 7, and 7.2² = 51.84 is more than 50). 9. 6.7 meters: 6.7² = 44.89 and 6.8² = 46.24, and 45 is much closer to 44.89. 10. Square root doesn't mean halve: 100² = 10,000. Since 14² = 196 and 15² = 225, √200 is just over 14, about 14.1.
 
-The app game (about 8 minutes) asks for the same squeeze with new numbers, and one root goes on a number line. Keep the list of perfect squares beside your child.
+The app game (about 9 minutes) asks for the same squeeze with new numbers, and one root goes on a number line. Keep the list of perfect squares beside your child.
 
 ## If your child needs more support
 

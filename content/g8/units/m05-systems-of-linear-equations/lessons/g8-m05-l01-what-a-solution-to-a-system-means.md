@@ -97,7 +97,7 @@ For each point, your child tests both equations and writes a check mark or an X 
 
 **Answer key:** 1. Yes: 3 × 1 + 1 = 4 and 1 + 3 = 4. After 1 minute both towers are 4 tall. 2. No: 2 + 5 = 7, but 2 × 2 = 4, not 5. 3. Yes: −2 × (−1) + 1 = 3 and −1 + 3 = 2. 4. Yes: 5 × 0 − 4 = −4 and 3 × 0 − (−4) = 4. 5. First table: 3, 5, 7, 9, 11. Second table: −1, 3, 7, 11, 15. The shared row is (2, 7). 6. (2, 2): 2 = 2 and −2 + 4 = 2. 7. (2, 1): 2 × 2 − 3 = 1 and −2 + 3 = 1. 8. Answers vary, such as 7 and 3, the point (7, 3); the split that fits both is 5 each, (5, 5). 9. No: 3 − 1 = 2, but 2 × 3 − 3 = 3, not 2, so (3, 2) is only on the first line. 10. Answers vary, such as y = 2x + 12 and y = 4x + 4; check that 8 + 12 = 20 and 16 + 4 = 20.
 
-The app game for this lesson (about 8 minutes) sorts points the way the bean cards did, one check or two, so keep scrap paper handy for the tests.
+The app game for this lesson (about 9 minutes) sorts points the way the bean cards did, one check or two, so keep scrap paper handy for the tests.
 
 ## If your child needs more support
 

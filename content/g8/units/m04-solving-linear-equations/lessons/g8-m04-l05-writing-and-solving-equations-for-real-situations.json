@@ -76,7 +76,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 10,
     "screens": [
       {"type": "show", "say": "Shop A charges $12 plus $4.50 an hour. Shop B charges $6 an hour. Set the two costs equal to find when they match.", "show": [{"text": "12 + 4.5h = 6h"}, {"text": "12 = 1.5h"}, {"text": "h = 8 hours"}]},
       {

@@ -107,7 +107,7 @@ Print the page, or copy these onto paper. For 1 to 4, your child writes each num
 
 **Answer key:** 1. 4 × 10⁶ views. 2. 6 × 10⁻⁴ meters. 3. 9 × 10⁸ (875,000,000 rounds up to 900,000,000). 4. 2 × 10⁻⁵. 5. 4 × 10⁴, which is 40,000 times. 6. 3 × 10⁸, which is 300,000,000 times. 7. Yes: 8 ÷ 3 is about 2.7 and 10⁹ ÷ 10⁸ is 10, so about 27 times, well over 20. 8. About 50. 9. 2 ÷ 5 is 0.4 and 10⁶ ÷ 10³ is 10³, so 0.4 × 1,000 = 400 times. 10. 3 × 10⁻⁵ is greater; it is 30 × 10⁻⁶, and 30 ÷ 8 is about 4, so about 4 times as great.
 
-The app game for this lesson has your child estimate and compare on screen (about 8 minutes). Keep the two-box sketch from Day 1 on paper beside it for the comparisons.
+The app game for this lesson has your child estimate and compare on screen (about 9 minutes). Keep the two-box sketch from Day 1 on paper beside it for the comparisons.
 
 ## If your child needs more support
 

@@ -77,7 +77,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 10,
     "screens": [
       {"type": "show", "say": "A translation adds the same amounts to every point's coordinates. A reflection across the x-axis changes the sign of y. A reflection across the y-axis changes the sign of x.", "show": [{"text": "translation: (x, y) → (x + a, y + b)"}, {"text": "across the x-axis: (x, y) → (x, −y)"}, {"text": "across the y-axis: (x, y) → (−x, y)"}]},
       {

@@ -99,7 +99,7 @@ Your child tests every equation on one point from the problem before moving on, 
 
 **Answer key:** 1. Slope 5, y-intercept −2. 2. y = 3x + 1: the seedling grows 3 centimeters a week from 1 centimeter. 3. y = −2x + 6: the water drops 2 centimeters a minute. 4. y = 0.5x − 2. 5. y = −5x + 80; 50% at 6 PM. 6. Yes: 4 × 3 − 2 = 10. 7. No: −(−2) + 3 = 5, not 1. 8. y = 2x + 3; y = 2x − 5. 9. y = 6x + 20; 62 liters. 10. 3; −2; −2x; −2x + 3.
 
-The app game (about 9 minutes) asks for slopes and intercepts, points to plot, and a line that slides. When it asks about the slope triangle from (0, 4), have your child point to the water glass's triangle and say "y minus where it started".
+The app game (about 10 minutes) asks for slopes and intercepts, points to plot, and a line that slides. When it asks about the slope triangle from (0, 4), have your child point to the water glass's triangle and say "y minus where it started".
 
 ## If your child needs more support
 

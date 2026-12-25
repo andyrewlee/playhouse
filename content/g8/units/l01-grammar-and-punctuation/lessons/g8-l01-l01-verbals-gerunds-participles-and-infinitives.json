@@ -78,7 +78,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 7,
     "screens": [
       {"type": "show", "say": "A verbal is a verb doing another word's job. A gerund works as a noun, a participle works as an adjective, and an infinitive is to plus a verb.", "show": {"text": "Gerund: Hiking builds strength. Participle: The exhausted hikers rested. Infinitive: We hoped to reach the top."}},
       {

@@ -97,7 +97,7 @@ Your child works the printed page. For items 2 and 3, have your child sketch the
 9. Any five of: last names, home address, school name, phone numbers, birthdays, passwords, photos that show where you live, your exact location, where you'll be and when.
 10. Answers vary. Look for quick writes as one sitting for many subjects and readers, and the unit story as weeks of planning, feedback, fact checking and revising for one reader.
 
-**In the app:** The game (about 8 minutes) asks your child to choose the fastest tool for a relationship and spot the descriptive link, the same calls as the card race and the link fix on Day 1.
+**In the app:** The game (about 7 minutes) asks your child to choose the fastest tool for a relationship and spot the descriptive link, the same calls as the card race and the link fix on Day 1.
 
 ## If your child needs more support
 

@@ -108,7 +108,7 @@ On the printed page, your child sketches each triangle, labels a, b and c, and w
 
 **Answer key:** 1. 29 feet, the longest side. 2. 49 + 576 = 625, so the hypotenuse is 25. 3. 36, 64 and 100 square cm; the slanted side is 10 cm. 4. 169 − 25 = 144, so the leg is 12. 5. The box is 7 by 7, which is 49, minus four triangles of 1/2 × 2 × 5 = 5 each, so 49 − 20 = 29. Check: 4 + 25 = 29. 6. The box is 2 by 2, which is 4, minus four triangles of 1/2 each, so 2. The hypotenuse is √2, about 1.41. 7. 81 + 1,600 = 1,681, and 41 × 41 = 1,681, so 41 inches. 8. No: 16 + 25 = 41, but 6² = 36. The rule is only for right triangles, and this triangle has no right angle. 9. Look for: the same four triangles in the same big square leave c² one way and a² + b² the other, so those are equal, and no particular numbers were used. 10. Each leg's square is 50 ÷ 2 = 25, so each leg is 5.
 
-The app's game (about 8 minutes) asks for the same areas your child found by boxing in; keep the glued-down squares from Step 2 beside the screen.
+The app's game (about 10 minutes) asks for the same areas your child found by boxing in; keep the glued-down squares from Step 2 beside the screen.
 
 ## If your child needs more support
 

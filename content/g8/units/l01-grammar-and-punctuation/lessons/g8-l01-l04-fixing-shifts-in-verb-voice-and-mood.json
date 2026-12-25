@@ -79,7 +79,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 8,
     "screens": [
       {"type": "show", "say": "Keep the same voice and mood unless the meaning really changes.", "show": {"text": "Shift: We planted the seeds, and the garden was watered. Fixed: We planted the seeds and watered the garden."}},
       {

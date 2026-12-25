@@ -78,7 +78,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "Two points are enough to find a linear function. The rate of change is the change in y divided by the change in x. Then work back to x equals 0 to find the initial value.", "show": [{"text": "rate = change in y ÷ change in x"}, {"text": "initial value: y when x = 0"}]},
       {

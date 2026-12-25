@@ -164,7 +164,7 @@ Your child works the printed page. For items 3, 6 and 8, have them act the momen
 9. Answers vary. For example: "After the usual morning scramble, we reached the bus stop just as the bus pulled up."
 10. Answers vary. Look for short reflection built from the story's own details, at a moment with a reason to think, and a reason about the reader.
 
-**In the app:** The game (about 8 minutes) asks your child to read Gran's subtext and sort Inventory's lines into stretched and shrunk, the same calls as the ruler on Day 1.
+**In the app:** The game (about 7 minutes) asks your child to read Gran's subtext and sort Inventory's lines into stretched and shrunk, the same calls as the ruler on Day 1.
 
 ## If your child needs more support
 

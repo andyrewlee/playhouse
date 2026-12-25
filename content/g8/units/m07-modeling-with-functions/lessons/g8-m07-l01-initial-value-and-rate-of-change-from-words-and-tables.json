@@ -73,7 +73,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "A linear function y = mx + b has two numbers that tell its story. The initial value b is where y starts when x is 0. The rate of change m is how much y changes each time x goes up by 1.", "show": [{"text": "y = mx + b"}, {"text": "b: initial value"}, {"text": "m: rate of change"}]},
       {

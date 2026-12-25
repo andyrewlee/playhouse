@@ -73,7 +73,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "First simplify each side. Then move the variable terms and solve.", "show": [{"text": "3(x + 4) = 5x − 2"}, {"text": "3x + 12 = 5x − 2"}, {"text": "14 = 2x"}, {"text": "x = 7"}]},
       {
