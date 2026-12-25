@@ -131,7 +131,7 @@ export const UnitPage = Html.component({
 		]
 		return sx(h.div, undefined, ps.page).children(
 			Crumbs(h, [
-				["Library", "#/library"],
+				["All lessons", "#/library"],
 				[level.name, `#/level/${level.id}`],
 				[`Unit ${unit.number}`, `#/unit/${enc(unit.id)}`],
 			]),

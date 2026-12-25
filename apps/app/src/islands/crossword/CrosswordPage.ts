@@ -205,7 +205,7 @@ export const CrosswordPageNoDeps = Html.component({
 		return sx(h.div, undefined, ps.page).children(
 			sx(h.div, undefined, styles.noPrint).children(
 				Crumbs(h, [
-					["Library", "#/library"],
+					["All lessons", "#/library"],
 					[levelName, `#/level/${unit.level}`],
 					[`Unit ${unit.number}`, `#/unit/${enc(unit.id)}`],
 					["Crossword", `#/unit/${enc(unit.id)}/crossword`],

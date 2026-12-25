@@ -32,32 +32,32 @@ interface Place {
 
 const LEARN: ReadonlyArray<Place> = [
 	{ label: "Today", path: "today", heads: ["today", "setup", "words", "mix", "book"] },
+	{ label: "How to teach", path: "help", heads: ["help"] },
 	{
-		label: "Library",
+		label: "All lessons",
 		path: "library",
 		heads: ["library", "lessons", "search", "lesson", "level", "unit", "practice", "free"],
 	},
 	{ label: "Games", path: "games", heads: ["games"] },
-	{ label: "The year", path: "year", heads: ["year"] },
 	{ label: "Books, art and music", path: "together", heads: ["together"] },
+	{ label: "The year", path: "year", heads: ["year"] },
+]
+const HOW_ITS_GOING: ReadonlyArray<Place> = [
 	{
 		label: "Progress",
 		path: "progress",
-		heads: ["progress", "check", "one-minute-read", "compare", "facts"],
+		heads: ["progress", "check", "one-minute-read", "compare", "facts", "standards", "skill-map"],
 	},
 	{ label: "School records", path: "records", heads: ["records"] },
-	{ label: "Standards", path: "standards", heads: ["standards", "skill-map"] },
 ]
-const MAKE_IT_THEIRS: ReadonlyArray<Place> = [
-	{ label: "Connect your agent", path: "connect", heads: ["connect"] },
-	{ label: "Changes", path: "changes", heads: ["changes"] },
+const FAMILY: ReadonlyArray<Place> = [
 	{ label: "Kids", path: "kids", heads: ["kids"] },
-]
-const MORE: ReadonlyArray<Place> = [
-	{ label: "How to teach", path: "help", heads: ["help"] },
 	{ label: "Settings", path: "settings", heads: ["settings", "sounds"] },
+	{ label: "Connect an AI assistant", path: "connect", heads: ["connect"] },
 ]
-export const PLACES = [...LEARN, ...MAKE_IT_THEIRS, ...MORE]
+/** What an assistant changed: in the menu once there is something in it, or while it is open. */
+const CHANGES: Place = { label: "Changes", path: "changes", heads: ["changes"] }
+export const PLACES = [...LEARN, ...HOW_ITS_GOING, ...FAMILY, CHANGES]
 
 /** Which place a path belongs to, by its first part. */
 export const placeFor = (head: string): string | null =>
@@ -172,19 +172,22 @@ const itemsOf = (places: ReadonlyArray<Place>, count: Readonly<Record<string, nu
 		...(count[place.path] ? { count: count[place.path] } : {}),
 	}))
 
-const sectionsFor = (account: AccountState): ReadonlyArray<NavSection> => {
+const sectionsFor = (account: AccountState, head: string): ReadonlyArray<NavSection> => {
 	const kid =
 		account._tag === "SignedIn"
 			? account.device.family.kids.find((k) => k.id === account.device.kid)
 			: undefined
+	const changes = kid?.changes ?? 0
 	return [
 		{ id: "learn", items: itemsOf(LEARN) },
+		{ id: "going", title: "How it's going", items: itemsOf(HOW_ITS_GOING) },
 		{
-			id: "theirs",
-			title: "Make it theirs",
-			items: itemsOf(MAKE_IT_THEIRS, { changes: kid?.changes ?? 0 }),
+			id: "family",
+			title: "Your family",
+			items: itemsOf(changes > 0 || head === "changes" ? [...FAMILY, CHANGES] : FAMILY, {
+				changes,
+			}),
 		},
-		{ id: "more", title: "More", items: itemsOf(MORE) },
 	]
 }
 
@@ -284,7 +287,7 @@ export const Sidebar = Html.component({
 						props: {
 							label: "Main",
 							current: placeFor(h.props.head),
-							sections: sectionsFor(account),
+							sections: sectionsFor(account, h.props.head),
 						},
 						// Every place is a link, so there is nothing to answer.
 						onEmit: only({}),

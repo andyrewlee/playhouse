@@ -1,41 +1,31 @@
 # Grade 7
 
-## About Grade 7
-
-Grade 7 is for ages 12 to 13. It covers all 113 Common Core Grade 7 standards, including the 10 grades 6 to 8 standards for reading in science and technical subjects, in 18 units: 10 math units and 8 reading, writing and language units. Beside them run 9 more units, 5 in science and 4 in history. Math, reading, writing and language lessons run over two days: day 1 teaches with a script for you, day 2 practices with a practice set, a hands-on activity and a game in the lessons app. Science and history lessons run over three days. The year ends with a readiness check.
-
-**Common Core** is the list most US states use for what children learn in math and English by the end of each grade. Each line in it is a **standard**. You need no training to teach it: every lesson tells you what to fetch, what to say and what a good answer sounds like. You don't need to remember this math or grammar from school, either. Each unit has a page called "Learn it yourself first", written for you.
-
 ## The evening before week 1
 
-1. Read Day 1 of the first math lesson and the first English lesson. It takes about 15 minutes. After that, the evening before each new lesson is enough: read "Prep" and Day 1, and put the things on the table. Some Preps take 15 minutes, so don't leave them for the morning.
-2. Read "Learn it yourself first" for the first math unit. Do that at the start of every unit.
-3. Fill a box. Most lessons draw on the same things: index cards, sticky notes, lined and grid paper, pencils, colored pencils, highlighters, tape, scissors, a ruler, a calculator, two dice, a deck of cards and a folder for writing.
-4. For the first week, add measuring cups (1/4, 1/2 and 1 cup), about 3 cups of dry rice, 30 coins of one kind, a grocery receipt, an empty basket, and, for science, a red onion, a phone with a camera, a clear lid and a bright lamp.
-5. Each lesson lists its printed pages near the end. **No printer?** Copy the problems out by hand, and read the passage from the screen or write it out in big letters.
-6. In each lesson, you can leave out "Computer science twist" and "If your child is ready for more". Go to "If your child needs more support" only when you need it.
+1. Read Day 1 of the first math lesson and the first English lesson. It takes about 15 minutes. For math, read "Learn it yourself first" too, on the unit's page.
+2. **Fill a box.** Most lessons draw on the same things: index cards, sticky notes, lined and grid paper, pencils, colored pencils, highlighters, tape, scissors, a ruler, a calculator, two dice, a deck of cards and a folder for writing.
+3. **For the first week,** add measuring cups (1/4, 1/2 and 1 cup), about 3 cups of dry rice, 30 coins of one kind, a grocery receipt, an empty basket, and, for science, a red onion, a phone with a camera, a clear lid and a bright lamp.
+4. **No printer?** Copy the problems out by hand, and read the passage from the screen or write it out in big letters.
 
-In week 1, do one math lesson, one English lesson and a book you read together. Add the other parts of the day one at a time.
+In week 1, do one math lesson, one English lesson and a book you read together. Add the other parts of the day one at a time. In a lesson, leave out "Computer science twist" and "If your child is ready for more" until you want them.
+
+After that, the evening before is enough: read "Prep" and Day 1 of the next new lesson, and put its things on the table. Some Preps take 15 minutes, so they are too long for the morning. At the start of each unit, read "Learn it yourself first".
+
+## About Grade 7
+
+This is the whole Grade 7 year, for ages 12 to 13: math, reading and writing, science and history. You don't need any training. Every lesson says what to fetch, what to say and what a good answer sounds like. A math or English lesson takes two days: you teach on day 1, and your child practices on day 2. A science or history lesson takes three.
+
+New to all this? [How to teach](#/help) is short, and starts with the first evening.
 
 ## A typical day
 
-Today, in the app, makes this list for you:
+Today, in the app, makes the list. Most days have a math lesson (about 40 minutes), an English lesson (about 40), and short times for practice, words, writing, reading and a read-aloud. There is an hour of moving, or art or music, by turns. Science or history comes three or four days a week, about 45 minutes.
 
-- One math lesson session (about 40 minutes), and 10 minutes of quick practice with older math.
-- One reading, writing or language lesson session (about 40 minutes).
-- On three or four days a week, one science or history session (about 45 minutes).
-- Word work, 10 minutes: a word root, or a few strong words, a week.
-- Writing something of their own, 25 minutes. On Thursday it's the next step of a long piece.
-- Reading on their own, 30 minutes or more, from any book they enjoy.
-- Reading aloud together, 15 minutes. Yes, still.
-- An hour of moving, or half an hour of art or music, by turns.
-- On Thursday, 20 minutes to talk about the whole book you are reading together. On Friday, the weekly math mix, 30 minutes, in place of quick practice.
+That is four to five hours, with the moving counted in, and not all in one go. Short of time? Do math, reading and the read-aloud.
 
-On most days that is four to five hours, with the hour of moving counted in. It doesn't have to be in one go. If there's only time for a little, do math, reading and the read-aloud.
+English takes turns between reading, writing and grammar, so several units are open at once and one can last for months. The weeks in a unit's own guide are for doing that unit by itself. Follow Today and you don't need them.
 
-Teaching more than one child? [How to fit two or three into one day](#/help?at=help-more), and who needs you when.
-
-Run the math units in order. Beside them, mix reading, writing and language, a lesson from one and then a lesson from another, so that writing and grammar run all year and aren't left for spring. Take science and history by turns, one unit of each. Math, English, and science and history don't depend on each other, so a week can lean more one way when your child needs it. If you follow the plan in the app, it does this mixing for you.
+Teaching more than one child? [How to fit two or three into one day](#/help?at=help-more).
 
 ## What your child does alone, and what you check
 
@@ -52,11 +42,8 @@ Run the math units in order. Beside them, mix reading, writing and language, a l
 - **"This is boring", or "When will I ever use this?"** From a child of 12 or 13 it can mean "I'm lost and I don't want to say so", "I know this already" or "I don't see the point". Ask them to show you one. If they can do it, give the quick check now, and let them skip the practice when they pass. If they can't, say, "This is the hard part, and it's hard for most people." If it's the point they miss, read "Why it matters" together. When you don't know either, say so. Then give them a real choice: the order of the day, where they work, or what they write about.
 - **Everything is boring, for weeks.** Look at sleep, friends and worry before you look at the lessons. Children of 6 to 12 need 9 to 12 hours of sleep, and teenagers need 8 to 10. If a low mood lasts more than two weeks, talk to their doctor.
 - **When to stop.** Stop when your child is upset, or getting things wrong that they could do ten minutes ago, even in the middle of a step. Pick it up there tomorrow. If a 40-minute lesson has reached an hour, it's done for today.
-- **A bad week.** Do one math lesson a day, or only the reading for fun, and let the rest wait. Nothing here is late: the plan starts again from the last thing you marked done.
-- **A sick week.** Stop. Read aloud to them if they want it. On the first day back, ask the quick check from the last lesson they finished. If it's shaky, repeat that Day 2 before you go on.
-- **"I'm not doing it."** Don't argue at the table. Offer two choices you can live with: which lesson comes first, or half the problems now and half after lunch. If they refuse more than two or three days running, look at what they refuse. It is often one skill that has quietly become too hard, and the guide's "Where this fits" for that unit says what to go back to.
-- **The writing is the trouble, not the thinking.** On a math, reading, science or history page, your child can say the answer while you write it down. Keep the pencil for the writing units, and even there let them say a paragraph aloud first.
 - **A unit check that goes badly.** Don't repeat the whole unit. Go back only to the lessons the check names, then ask just those items again.
+- **A bad week, a sick week, "I'm not doing it", or trouble with the pencil:** see [When your child is stuck, or upset](#/help?at=help-stuck). Nothing here is ever late.
 
 ## Staying safe
 
@@ -67,32 +54,22 @@ Run the math units in order. Beside them, mix reading, writing and language, a l
 - **Online.** Sit beside your child for a search, as the lessons ask, and choose the sites together. No full name, school, address or photo goes into a site or a shared page. You set up any account yourself, and most need a person to be at least 13. If somebody they don't know writes to them, or something upsetting comes up, they tell you, and they won't be in trouble for it.
 - **Hard history.** Some history lessons are about slavery, war and cruelty. Read the passage yourself the evening before, choose a calm time, and leave room for questions afterward.
 
-## Words and codes in this guide
+## Ahead or behind in one subject
 
-- **Units** have a letter and a number. M is math, R is reading, W is writing and research, L is grammar and words, S is science and H is history. So M01 is the first math unit.
-- **Codes** are line numbers in the lists that states use. You can skip every one of them. Codes such as 7.RP.A.1 and RI.7.2 are Common Core math and English. Codes with RST in them are for reading in science. MP1 to MP8 are Common Core's habits of good math thinking, such as explaining your answer. Codes such as MS-LS1-1 are science (MS means middle school), from the Next Generation Science Standards. Those that start with D2 are history and social studies, from the C3 Framework.
-- **CSTA** and **AI4K12** are lists of what children learn about computers. You'll meet them only in the "Computer science twist", which is optional.
-- **Mastery**, at the end of each quick check, says how many right answers are enough to go on. **Secure** means your child can do it without help, on more than one day.
-- **"If not yet"** says what to do this week when an answer isn't there. In the app, it is with each question under "Check for understanding" on a lesson's page, and under "Unit check" on a unit's page.
-
-## Ahead in one subject, or behind in one
-
-Few children are in the same grade in everything. In Settings, under "Each subject's grade", you can take math, reading and writing, or science and history from another grade. Today and the plan for the year follow, and nothing already marked done is lost.
-
-- **Ahead.** Don't skip units because the work looks easy. Give the unit check first. If your child gets nearly all of it, go on to the next unit. When this year's units are done, move that subject up a grade.
-- **Math comes easily.** Go deeper before you go faster. Every math unit's guide ends with "Harder problems, if your child wants them": three problems that need thinking, not bigger numbers. Each has hints, a full answer, and a line on what good thinking sounds like, so you can help even if you can't solve it. They are optional. Offer one after a quick check that was easy, and offer a few before you move math up a grade.
-- **Behind.** Moving one subject down a grade is not a failure, and your child doesn't need to be told a number. Find the last thing that feels easy, start there, and go every day.
-- **Behind in reading.** Before you move anything, look at "When reading is slow to come" in this guide. It helps you find out which part is hard, and what to do about that part.
-- **Ahead in reading.** Often only the reading is ahead, not the writing. Then keep this grade's lessons, and put the extra time into longer and harder books: the ones on the Books, art and music page without "Start here", and after those, whatever a librarian suggests. Read the note beside a book first. A book can be easy to read and still be too old for them.
+In Settings, under "Each subject's grade", you can take math, English, or science and history from another grade. Nothing already done is lost. [Is my child behind, or ahead?](#/help?at=help-ahead) says when to move, and what to try first. If reading is slow, look at "When reading is slow to come" in this guide before you move anything.
 
 ## Other people
 
-One child and one grown-up is a good way to learn algebra. It isn't enough for everything else. At this age friends matter more every year. Aim for two or three regular things a week with others their age: a team, a band, a class, a club, a homeschool group, helping somewhere. Let your child choose, and let some of it happen without you.
-
-Some lessons ask for a discussion in a group. Two people are enough: you take the other side, and mean it. When a friend or a grandparent can join, do that lesson then.
+Aim for two or three regular things a week with others their age: a team, a class, a club, a homeschool group. When a lesson asks for a talk in a group, two people are enough: you take the other side.
 
 ## How you'll know it's working
 
-Every lesson ends with a quick check and a mastery rule, and every unit ends with a unit check that mixes its skills. If a check shows "not yet", the lesson's support ideas and the unit's activities say what to do next. Before you teach a unit, read its page called "Learn it yourself first". It is written for you, and you don't need to remember any of this from school.
+Every lesson ends with a quick check, and every unit with a unit check. When an answer is "not yet", the check says what to do or where to go back to.
 
-At the end of the year, the readiness check (the Readiness check section of this guide, and the Readiness check button on the level page in the lessons app) looks at all 113 standards, and at the big ideas of the year's science and history, over 9 days, two of them work your child does alone, and answers "Is my child ready for 8th grade?" Most of the days are long, so do them in two or three sittings. Each item that isn't there yet names the Grade 7 unit and lesson to go back to.
+At the end of the year, the readiness check asks, over 9 days, "Is my child ready for 8th grade?" Your child does two of the days alone. Most of the days are long, so do them in two or three sittings. You'll find it in this guide, and as a button on the level page.
+
+## Words and codes
+
+- **Units** have a letter and a number. M is math, R is reading, W is writing and research, L is grammar and words, S is science and H is history. So M01 is the first math unit.
+- **Codes** such as 7.RP.A.1 and RI.7.2 are line numbers in the lists that states use. They let you show what you covered. You can skip every one.
+- **Secure** means your child can do it without help, on more than one day.

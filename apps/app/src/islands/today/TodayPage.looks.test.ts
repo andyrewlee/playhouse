@@ -17,6 +17,7 @@ const NOW = new Date().toISOString()
 
 const role = (kind: "button" | "link" | "group" | "region", name: string) =>
 	HtmlLocator.role(kind, { name })
+const TEN = Locator.text("When you have ten minutes")
 const card = role("region", "For you: is your child keeping up?")
 const first = levelTracks("g1").find((t) => t.id === "math")!.steps[0]!
 
@@ -39,6 +40,7 @@ describe("the quick looks on Today", () => {
 		await Effect.runPromise(
 			Effect.gen(function* () {
 				const play = yield* HtmlPlay.make(TodayPage, { now: NOW, screenMs: 0 })
+				yield* play.click(TEN)
 				yield* play
 					.expect(role("link", "Open the fall number lists"))
 					.toHaveAttribute("href", "#/level/g1?at=quick-looks")
@@ -66,6 +68,7 @@ describe("the quick looks on Today", () => {
 		await Effect.runPromise(
 			Effect.gen(function* () {
 				const play = yield* HtmlPlay.make(TodayPage, { now: NOW, screenMs: 0 })
+				yield* play.click(TEN)
 				yield* play.expect(card).toExist()
 				yield* play.click(role("button", "Skip it this time"))
 				yield* play.expect(card).toBeAbsent()

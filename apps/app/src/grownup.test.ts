@@ -113,13 +113,13 @@ function cleanSitting(skill: string, daysAgo: number): import("./engine/mastery"
 }
 
 describe("hidden review", () => {
-	test("Today says when a review can wait because a harder lesson covered it", async () => {
+	test("a review a harder lesson covered can wait, so Today doesn't ask for it", async () => {
 		localStorage.setItem(
 			"playhouse-attempts-v1",
 			JSON.stringify([cleanSitting("k1-u01-l1", 3), cleanSitting("k1-u01-l1", 2)]),
 		)
 		await mount()
-		expect(document.querySelector("[data-testid=hidden-review]")).toBeNull()
+		expect(text()).toContain("When you have ten minutes: 1 review")
 		expect(text()).toContain("1 lesson is due")
 
 		localStorage.setItem(
@@ -131,10 +131,7 @@ describe("hidden review", () => {
 			]),
 		)
 		await mount()
-		expect(document.querySelector("[data-testid=hidden-review]")?.textContent).toContain(
-			"1 lesson was practised inside a harder lesson",
-		)
-		expect(text()).toContain("Nothing is due today")
+		expect(text()).not.toContain("1 lesson is due")
 	})
 })
 

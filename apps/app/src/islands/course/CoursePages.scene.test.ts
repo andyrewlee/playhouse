@@ -39,7 +39,7 @@ describe("Level page view (HtmlScene)", () => {
 					.toExist()
 					.expect(HtmlLocator.role("navigation"))
 					.toExist()
-					.expect(HtmlLocator.role("link", { name: "Library" }))
+					.expect(HtmlLocator.role("link", { name: "All lessons" }))
 					.toHaveAttribute("href", "#/library")
 					.expect(HtmlLocator.role("heading", { name: "Units", level: 2 }))
 					.toExist()

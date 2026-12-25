@@ -151,7 +151,7 @@ export const FreePlayPage = Html.component({
 		const fields = fieldsFor(model.kind)
 		const spec = buildSpec(model.kind, formOf(model))
 		return sx(h.div, undefined, ps.page).children(
-			Crumbs(h, [["Library", "#/library"], ["Free play"]]),
+			Crumbs(h, [["All lessons", "#/library"], ["Free play"]]),
 			sx(h.h1, undefined, s.title).children("Make your own lesson"),
 			sx(h.p, undefined, ps.muted).children(
 				"Pick a kind of lesson, then type the letters, words or numbers your child is working on.",

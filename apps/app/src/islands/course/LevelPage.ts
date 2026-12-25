@@ -51,7 +51,7 @@ export const LevelPage = Html.component({
 		const name = settings.name
 		return sx(h.div, undefined, ps.page).children(
 			Crumbs(h, [
-				["Library", "#/library"],
+				["All lessons", "#/library"],
 				[level.name, `#/level/${level.id}`],
 			]),
 			sx(h.header, undefined, styles.levelHead).children(

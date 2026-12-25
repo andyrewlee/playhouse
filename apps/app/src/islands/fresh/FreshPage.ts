@@ -370,7 +370,7 @@ export const FreshPageNoDeps = Html.component({
 		return sx(h.div, undefined, ps.page).children(
 			sx(h.div, undefined, styles.noPrint).children(
 				Crumbs(h, [
-					["Library", "#/library"],
+					["All lessons", "#/library"],
 					[levelName, `#/level/${lesson.level}`],
 					[lesson.title, `#/${lessonPath(lesson.id)}`],
 					["More like this", `#/${lessonPath(lesson.id)}/more`],

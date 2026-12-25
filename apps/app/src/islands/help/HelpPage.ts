@@ -34,6 +34,22 @@ export const HELP_SECTIONS: ReadonlyArray<readonly [string, string]> = [
 	...APP_SECTIONS,
 ]
 
+/** The contents list, in groups: the section each group starts at, and the group's name. */
+const GROUPS: ReadonlyArray<readonly [string, string]> = [
+	["start", "Before you start"],
+	["stuck", "In the first weeks"],
+	["wrong", "When you need it"],
+	["screens", "The app"],
+]
+const startOf = (id: string) => HELP_SECTIONS.findIndex(([s]) => s === id)
+const CONTENTS = GROUPS.map(([id, title], i) => ({
+	title,
+	sections: HELP_SECTIONS.slice(
+		startOf(id),
+		i + 1 < GROUPS.length ? startOf(GROUPS[i + 1]![0]) : undefined,
+	),
+}))
+
 export const HelpPageMessage = UiSchema.TaggedEnum({
 	ClickedSection: { id: Schema.String },
 })
@@ -49,7 +65,8 @@ const styles = stylex.create({
 	h2: { marginTop: 26 },
 	list: { paddingLeft: 20, listStyleType: "disc", lineHeight: 1.55 },
 	item: { marginBottom: 6 },
-	toc: { margin: 0, paddingLeft: 24, listStyleType: "decimal", lineHeight: 1.9 },
+	group: { fontWeight: 600, marginTop: 8, marginBottom: 2 },
+	toc: { margin: 0, paddingLeft: 20, listStyleType: "disc", lineHeight: 1.7 },
 	units: { listStyle: "none", padding: 0, lineHeight: 1.55 },
 })
 
@@ -99,22 +116,29 @@ export const HelpPage = Html.component({
 		return sx(h.div, undefined, ps.page).children(
 			h.h1("How to teach"),
 			sx(h.p, undefined, styles.lead).children(
-				"For parents who have never taught. Read the first three parts before you start. The rest will be here when you need it.",
+				"For parents who have never taught. Read the first two parts tonight: they take five minutes. The rest is here when you need it.",
 			),
 			sx(h.nav, undefined, ps.card)
 				.attr("aria-label", "On this page")
 				.children(
-					sx(h.ol, undefined, styles.toc).children(
-						HELP_SECTIONS.map(([id, title]) =>
-							sx(h.li, undefined, styles.item)
-								.key(id)
-								.children(
-									h.a
-										.attr("href", `#help-${id}`)
-										// The hash belongs to the router: scroll and focus instead of following the link.
-										.on("click", HelpPageMessage.ClickedSection({ id }), { preventDefault: true })
-										.children(title),
+					CONTENTS.map(({ title: group, sections }) =>
+						h.div.key(group).children(
+							sx(h.p, undefined, styles.group).children(group),
+							sx(h.ul, undefined, styles.toc).children(
+								sections.map(([id, title]) =>
+									sx(h.li, undefined, styles.item)
+										.key(id)
+										.children(
+											h.a
+												.attr("href", `#help-${id}`)
+												// The hash belongs to the router: scroll and focus instead of following the link.
+												.on("click", HelpPageMessage.ClickedSection({ id }), {
+													preventDefault: true,
+												})
+												.children(title),
+										),
 								),
+							),
 						),
 					),
 				),
@@ -211,7 +235,7 @@ export const HelpPage = Html.component({
 					[
 						b("Agents you connect "),
 						"can read all your children's names, notes and progress, and the company behind the agent receives what it reads. You choose whether an agent may make changes or only look. You can disconnect it on ",
-						a("#/connect", "Connect your agent"),
+						a("#/connect", "Connect an AI assistant"),
 						", but that doesn't erase what it has already read.",
 					],
 					[
@@ -229,7 +253,7 @@ export const HelpPage = Html.component({
 						b("On a shared device, sign out "),
 						"when you finish. If a device is lost, go to ",
 						a("#/settings", "Settings"),
-						" on another one and choose Sign out everywhere: the lost one is turned away at once, and clears your family's work the next time Playhouse is open there and online. Otherwise a sign-in lasts up to 90 days. Agents are separate: disconnect them under Connect your agent.",
+						" on another one and choose Sign out everywhere: the lost one is turned away at once, and clears your family's work the next time Playhouse is open there and online. Otherwise a sign-in lasts up to 90 days. Agents are separate: disconnect them under Connect an AI assistant.",
 					],
 					[
 						b("To delete everything, "),

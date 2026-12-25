@@ -10,11 +10,12 @@ import { HtmlLocator, HtmlScene } from "effect/ui/html/testing"
 import { Locator } from "effect/ui/testing"
 import { courseLesson } from "../../course/data"
 import { fillText } from "../../course/personalize"
-import { emptyProgress } from "../../engine/progress"
+import { emptyProgress, recordCheck } from "../../engine/progress"
 import { DEFAULT_SETTINGS, type Settings as SettingsValue } from "../../engine/settings"
 import { corePlan } from "../../parent/extras"
 import { levelForAge } from "../../parent/placement"
 import { startsEarly } from "../../parent/plan"
+import { lookCheck, lookOf } from "../../parent/quickLooks"
 import { withSetup, withSubject } from "../../state/setup"
 import { Attempts, Log, Played, ProgressNotes, SelfChecks, Settings } from "../atoms"
 import { TodayPageEvents, TodayPageNoDeps } from "./TodayPage"
@@ -37,6 +38,9 @@ const scene = Effect.fnUntraced(function* (settings: SettingsValue, screenMs = 0
 		.shared(SelfChecks, [])
 		.shared(ProgressNotes, emptyProgress())
 })
+
+const fold = (words: string) => Locator.inside(Locator.className("today-fold"), Locator.text(words))
+const WEEK = "Your week, and how far you've got"
 
 const button = (name: string | RegExp) => HtmlLocator.role("button", { name })
 
@@ -76,10 +80,8 @@ describe("Today page view (HtmlScene)", () => {
 					.toExist()
 					.expect(HtmlLocator.role("checkbox", { name: "Done: Read aloud together" }))
 					.toExist()
-					.expect(HtmlLocator.role("heading", { name: "Reviews due" }))
-					.toExist()
-					.expect(Locator.text("Nothing is due today."))
-					.toExist()
+					.expect(Locator.text("When you have ten minutes"))
+					.toBeAbsent()
 					.expect(Locator.text("Screen time today: about 0 of"))
 					.toExist()
 				if ((first.interactive?.screens.length ?? 0) > 0)
@@ -134,30 +136,54 @@ describe("Today page view (HtmlScene)", () => {
 			}),
 		))
 
-	test("this week's five days, progress at a glance and the page buttons", () =>
+	test("this week's five days, how far along, and the page buttons", () =>
 		run(
 			Effect.gen(function* () {
 				const s = yield* scene(setUp("k2"), 12 * 60_000)
 				const total = corePlan("k2").length
 				expect(total).toBeGreaterThan(0)
+				s.click(fold(WEEK))
 				s.expect(HtmlLocator.role("heading", { name: "This week" }))
 					.toExist()
 					.expect(Locator.inside(Locator.className("week-strip"), HtmlLocator.role("listitem")))
 					.toHaveCount(5)
-					.expect(HtmlLocator.role("progressbar", { name: `0 of ${total} Pre-K 4 lessons done` }))
-					.toHaveAttribute("aria-valuenow", "0")
+					.expect(Locator.text(`0 of ${total} Pre-K 4 lessons done.`))
+					.toExist()
 					.expect(Locator.text("Screen time today: about 12 of"))
 					.toExist()
 					.click(button("See progress"))
 					.emitted(TodayPageEvents.RequestedPage({ path: "progress" }))
-					.click(button("Standards"))
-					.emitted(TodayPageEvents.RequestedPage({ path: "standards" }))
 					.click(button("Practice games"))
 					.emitted(TodayPageEvents.RequestedPage({ path: "practice" }))
-					.click(button("Free play"))
-					.emitted(TodayPageEvents.RequestedPage({ path: "free" }))
-					.click(button("How to teach"))
-					.emitted(TodayPageEvents.RequestedPage({ path: "help" }))
+			}),
+		))
+
+	test("what can wait is behind two closed lines, and only one note stands above the list", () =>
+		run(
+			Effect.gen(function* () {
+				const s = yield* scene(setUp("g2"))
+				const [a, b] = corePlan("g2")
+				const look = lookCheck(lookOf("g2-look-fall-math")!)
+				s.shared(Played, {
+					[a!.id]: { times: 1, last: "2026-12-15" },
+					[b!.id]: { times: 1, last: "2026-12-15" },
+				}).shared(
+					ProgressNotes,
+					recordCheck(emptyProgress("g2"), look.place, look.item, "not-yet", "2026-12-15"),
+				)
+				const folds = s.all(Locator.className("today-fold"))
+				expect(folds).toHaveLength(2)
+				const [ten, week] = folds.map(Locator.textOf)
+				expect(ten).toStartWith("When you have ten minutes: ")
+				expect(ten).toContain("to ask again")
+				expect(week).toStartWith("Your week, and how far you've got")
+				// What has to be ready for tomorrow, and a low look, are never behind a line.
+				for (const text of folds.map(Locator.textOf)) {
+					expect(text).not.toContain("Tonight, for you")
+					expect(text).not.toContain("Math: more help now")
+				}
+				s.expect(HtmlLocator.role("region", { name: "Tonight, for you" })).toExist()
+				expect(Locator.textOf(s.root)).toContain("Math: more help now")
 			}),
 		))
 
@@ -190,6 +216,7 @@ describe("Today page view (HtmlScene)", () => {
 			Effect.gen(function* () {
 				const s = yield* scene(setUp("k1"))
 				const marked = { ...setUp("k1"), holidayWeeks: ["2026-12-14"] }
+				s.click(fold(WEEK))
 				s.expect(HtmlLocator.role("region", { name: "Your week" }))
 					.toExist()
 					.expect(HtmlLocator.role("progressbar", { name: "0 of 4 practice days this week" }))

@@ -144,7 +144,8 @@ describe("course routes", () => {
 		await goTo("today")
 		const t = document.body.textContent!
 		expect(t).toContain("Today")
-		expect(t).toContain("Reviews due")
+		// Nothing to review yet, so nothing says so.
+		expect(t).not.toContain("Reviews due")
 		// Pre-K 3 starts with a lesson taught over two days.
 		expect(byName("Teach day 1")).toBeTruthy()
 		expect(byName("Practice games")).toBeTruthy()

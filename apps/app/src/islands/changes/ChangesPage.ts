@@ -233,7 +233,7 @@ export const ChangesPageNoDeps = Html.component({
 							title: `Nothing is personalized for ${kid.name} yet`,
 							hint: `Ask your agent for something, such as “Make ${kid.name}'s next math lesson about dinosaurs.”`,
 							actions: ButtonLink(h, "#/connect", { tone: "primary" }).children(
-								"Connect your agent",
+								"Connect an AI assistant",
 							),
 						})
 					: sx(h.ul, undefined, styles.list).children(

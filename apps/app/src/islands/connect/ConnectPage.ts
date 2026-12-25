@@ -1,5 +1,5 @@
 /**
- * Connect your agent: the address to give Claude Code or another agent, what to ask it for, and the
+ * Connect an AI assistant: the address to give Claude Code or another agent, what to ask it for, and the
  * agents already connected. An agent signs in through the door and the parent says yes on
  * /connect; it appears here a few seconds later.
  */
@@ -129,9 +129,9 @@ export const ConnectPageNoDeps = Html.component({
 	view: (h, model) => {
 		const { account } = h.reads
 		const header = PageHeader(h, {
-			title: "Connect your agent",
+			title: "Connect an AI assistant",
 			description:
-				"Your own agent, such as Claude Code, can change the pictures, the difficulty and the subject of any lesson to fit your kid.",
+				"Optional. An AI assistant (also called an agent), such as Claude Code, can change the pictures, the difficulty and the subject of any lesson to fit your kid.",
 		})
 		if (account._tag === "SignedOut")
 			return sx(h.div, undefined, ps.page).children(

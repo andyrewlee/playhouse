@@ -379,7 +379,7 @@ export const SettingsPageNoDeps = Html.component({
 					open: model.leaving === "asking",
 					title: "Sign out everywhere?",
 					description:
-						"Every device needs a new code from your email to get back in. Each one clears your family's work the next time Playhouse is open there and online, and anything done there that wasn't saved to your account yet is lost. Agents you connected stay connected: disconnect those under Connect your agent.",
+						"Every device needs a new code from your email to get back in. Each one clears your family's work the next time Playhouse is open there and online, and anything done there that wasn't saved to your account yet is lost. Agents you connected stay connected: disconnect those under Connect an AI assistant.",
 					confirmLabel: "Sign out everywhere",
 					onCancel: SettingsPageMessage.CancelledSignOut(),
 					onConfirm: SettingsPageMessage.ConfirmedSignOut(),

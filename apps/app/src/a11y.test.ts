@@ -382,7 +382,7 @@ describe("navigation", () => {
 		await clickLink("#/library")
 		visited.push("library")
 		expect(document.activeElement?.tagName).toBe("H1")
-		expect(document.title).toBe("Library · Playhouse")
+		expect(document.title).toBe("All lessons · Playhouse")
 		await act(async () => {
 			window.location.hash = `#/level/${k1.id}`
 			window.dispatchEvent(new HashChangeEvent("hashchange"))

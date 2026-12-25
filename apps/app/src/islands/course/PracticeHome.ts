@@ -33,7 +33,7 @@ export const PracticeHome = Html.component({
 		const w = findWeek(level, unit, week)
 		const u = findUnit(level, unit)
 		return sx(h.div, undefined, ps.page).children(
-			Crumbs(h, [["Library", "#/library"], ["Practice games"]]),
+			Crumbs(h, [["All lessons", "#/library"], ["Practice games"]]),
 			sx(h.header, undefined, practice.hero).children(
 				h.h1.children("Practice games"),
 				h.p.children("Extra practice games made from the course lessons, week by week."),

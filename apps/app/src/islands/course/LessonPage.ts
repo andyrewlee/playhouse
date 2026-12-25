@@ -355,7 +355,7 @@ export const LessonPageNoDeps = Html.component({
 			.map((each) => each.heading)
 			.filter((game) => lesson.checks.some((check) => check.ifNotYet.includes(game)))
 		const crumbs: Crumb[] = [
-			["Library", "#/library"],
+			["All lessons", "#/library"],
 			[level.name, `#/level/${level.id}`],
 		]
 		if (unit) crumbs.push([`Unit ${unit.number}`, `#/unit/${enc(unit.id)}`])

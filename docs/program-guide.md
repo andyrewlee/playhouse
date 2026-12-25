@@ -53,7 +53,7 @@ On the first day you teach it together with things you can touch. On later days 
 
 ## Making it theirs
 
-Everything can be changed for your child: the pictures, the names, the subject of a story, how hard it is. If you use an agent such as Claude Code, connect it on **Connect your agent** and ask. Changes are only for your child, they are listed, and any of them can be put back. Playhouse works fully without one.
+Everything can be changed for your child: the pictures, the names, the subject of a story, how hard it is. If you use an AI assistant such as Claude Code, connect it on **Connect an AI assistant** and ask. Changes are only for your child, they are listed, and any of them can be put back. Playhouse works fully without one.
 
 ## Screens
 

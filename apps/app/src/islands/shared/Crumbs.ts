@@ -2,7 +2,7 @@
  * The breadcrumb line at the top of a grown-up page, for Effect UI pages: links back up, then where
  * you are. The last item is the current page; give it a link to keep it one (the course pages do).
  *
- *   Crumbs(h, [["Library", "#/library"], ["Unit 3"]])
+ *   Crumbs(h, [["All lessons", "#/library"], ["Unit 3"]])
  */
 import type { Html } from "effect/ui/html"
 import { crumbs } from "../../components/parentStyles"

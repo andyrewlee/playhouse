@@ -271,7 +271,7 @@ export const LibraryPageNoDeps = Html.component({
 		const { settings, attempts, played, log } = h.reads
 		return sx(h.div, undefined, ps.page, styles.page).children(
 			PageHeader(h, {
-				title: ask.q ? `Results for “${ask.q}”` : "Library",
+				title: ask.q ? `Results for “${ask.q}”` : "All lessons",
 				description: ask.q
 					? isCodeQuery(ask.q)
 						? codeText(ask.q)
@@ -281,7 +281,7 @@ export const LibraryPageNoDeps = Html.component({
 			Filters(h, ask),
 			model.failed
 				? EmptyState(h, {
-						title: "The library didn't load",
+						title: "The lessons didn't load",
 						hint: "Check your connection and try again.",
 						actions: Button(h, {}).on("click", LibraryMessage.ClickedRetry()).children("Try again"),
 					})

@@ -116,18 +116,16 @@ describe("first run", () => {
 		const nav = document.querySelector('nav[aria-label="Main"]')!
 		expect([...nav.querySelectorAll("a")].map((a) => a.textContent)).toEqual([
 			"Today",
-			"Library",
+			"How to teach",
+			"All lessons",
 			"Games",
-			"The year",
 			"Books, art and music",
+			"The year",
 			"Progress",
 			"School records",
-			"Standards",
-			"Connect your agent",
-			"Changes",
 			"Kids",
-			"How to teach",
 			"Settings",
+			"Connect an AI assistant",
 		])
 		expect(nav.querySelector('[aria-current="page"]')?.textContent).toBe("Today")
 		expect(byName("Hand to child")).toBeTruthy()
@@ -265,7 +263,7 @@ describe("search and lessons", () => {
 	test("the sidebar search finds lessons by standard code", async () => {
 		saveSettings("k1")
 		await mount("library")
-		expect(document.querySelector("h1")?.textContent).toBe("Library")
+		expect(document.querySelector("h1")?.textContent).toBe("All lessons")
 		const input = document.querySelector<HTMLInputElement>("#library-search")!
 		expect(document.querySelector('label[for="library-search"]')?.textContent).toBe(
 			"Search the library",
@@ -311,17 +309,17 @@ describe("search and lessons", () => {
 		const crumbs = [
 			...document.querySelectorAll<HTMLAnchorElement>('nav[aria-label="Breadcrumb"] a'),
 		]
-		expect(crumbs[0]!.textContent).toBe("Library")
+		expect(crumbs[0]!.textContent).toBe("All lessons")
 		expect(crumbs[0]!.getAttribute("href")).toBe("#/library")
 		expect(crumbs.length).toBe(4)
 		expect(crumbs.at(-1)!.getAttribute("aria-current")).toBe("page")
 		expect(
 			document.querySelector('nav[aria-label="Main"] [aria-current="page"]')?.textContent,
-		).toBe("Library")
+		).toBe("All lessons")
 		await goTo(`unit/${lesson.unitId}`)
 		expect(
 			[...document.querySelectorAll('nav[aria-label="Breadcrumb"] a')].map((a) => a.textContent),
-		).toEqual(["Library", "Pre-K 3", "Unit 1"])
+		).toEqual(["All lessons", "Pre-K 3", "Unit 1"])
 	})
 })
 
@@ -410,8 +408,8 @@ describe("hand to child, help and old links", () => {
 		const heads = [...document.querySelectorAll("#main h2")].map((h) => h.textContent)
 		expect(heads.slice(0, 3)).toEqual([
 			"You can do this",
-			"What is Common Core?",
 			"What a school day looks like",
+			"When your child is stuck, or upset",
 		])
 		expect(heads.slice(-4)).toEqual([
 			"Screen time",

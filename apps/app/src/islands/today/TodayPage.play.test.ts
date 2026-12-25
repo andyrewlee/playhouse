@@ -7,7 +7,7 @@ import { describe, expect, test } from "bun:test"
 import { Effect, Layer } from "effect"
 import { AtomRegistry } from "effect/reactivity"
 import { HtmlLocator, HtmlPlay } from "effect/ui/html/testing"
-import { TestHost } from "effect/ui/testing"
+import { Locator, TestHost } from "effect/ui/testing"
 import { DEFAULT_SETTINGS } from "../../engine/settings"
 import { settingsAtom } from "../../state/atoms"
 import { withSetup } from "../../state/setup"
@@ -24,6 +24,7 @@ describe("Today on TestHost (HtmlPlay)", () => {
 					now: "2026-12-16T15:00:00.000Z",
 					screenMs: 0,
 				})
+				yield* play.click(Locator.text("Your week, and how far you've got"))
 				yield* play.click(button("Mark this week as a holiday"))
 				expect(registry.get(settingsAtom).holidayWeeks).toEqual(["2026-12-14"])
 				yield* play.expect(button("Count this week again")).toExist()
