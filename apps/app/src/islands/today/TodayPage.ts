@@ -801,10 +801,10 @@ function NowPart(h: H, b: Block, name: string, review: ReviewNow, playedIds: Rea
 				.key("text")
 				.children(
 					step.ready && step.sessions > 1
-						? `See what stuck from the whole year. Ask only the ${READY_ASKS[step.track] ?? "reading, writing and language"} questions, split over ${step.sessions} days, and don't help. The page shows them a day at a time. Your answers are kept as you go.`
+						? `See what stuck from the whole year. Ask only the ${READY_ASKS[step.track] ?? "reading, writing and language"} questions, split over ${step.sessions} days, with one small hint at most. The page shows them a day at a time. Your answers are kept as you go.${step.track === "english" && step.session === 3 && step.sessions === 4 ? " This day looks at writing done ahead of time. If it isn't written yet, use your English time for that first and leave this open. It waits for you." : ""}`
 						: step.sessions > 1
-							? `See what stuck: sitting ${step.session} of ${step.sessions}. "How to run it" says which questions to ask in each sitting, and what you can count from work already done. Don't help. What your child misses tells you what to go back to.`
-							: "See what stuck. Ask the questions as they are written, and don't help. What your child misses tells you what to go back to.",
+							? `See what stuck: sitting ${step.session} of ${step.sessions}. "How to run it" says which questions to ask in each sitting, and what you can count from work already done. One small hint at most. What your child misses tells you what to go back to.`
+							: "See what stuck. Ask the questions as they are written, with one small hint at most. What your child misses tells you what to go back to.",
 				),
 			sx(h.div, undefined, ps.actions, styles.actions)
 				.key("actions")

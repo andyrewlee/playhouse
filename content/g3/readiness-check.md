@@ -8,7 +8,7 @@ At the end of Grade 3, this check answers one question: is your child ready for 
 
 ## How to split it
 
-Today gives this check 9 days: 3 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Math days 1 and 2 take about 30 minutes each, and most other days about 40. Two sittings of 20 minutes, one in the morning and one after lunch or the next day, are as good as one. English day 3 takes about an hour, so do items 84 to 98 in one sitting and the rest in another, later that day or the next day.
+Today gives this check 9 days: 3 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Math days 1 and 2 take about 30 minutes each, English day 2 about 50, and most other days about 40. Two sittings of 20 minutes, one in the morning and one after lunch or the next day, are as good as one. English day 3 takes about an hour, so do items 84 to 98 in one sitting and the rest in another, later that day or the next day.
 
 - **Math day 1:** items 1 to 20 (multiplying and dividing, two-step problems, subtracting within 1,000, and fractions on a number line).
 - **Math day 2:** items 22 to 45 (fractions, time, mass and liquid volume, graphs, area and shapes).
@@ -28,7 +28,7 @@ English day 4 stands by itself too and takes about an hour and 40 minutes, in tw
 
 Do the English days in order, because later days use texts and writing from earlier ones. The science and history days can go in either order.
 
-The writing for English day 3 (items 84, 87, 93 and 94: a piece that teaches about bees, a story, and notes with a short research answer) should be written ahead of time, during your usual writing time. It uses the texts from English day 2, so leave about a week between English day 2 and English day 3. On the day, you only look at the writing together. The piece about bees is meant to take two days.
+The writing for English day 3 (items 84, 87, 93 and 94: a piece that teaches about bees, a story, and notes with a short research answer) should be written ahead of time, during your usual writing time. It uses the texts from English day 2, so leave about a week between English day 2 and English day 3. Today doesn't know to wait. When it brings up English day 3, leave it open and use your English time for this writing instead. Day 3 stays there until you mark it done. On the day, you only look at the writing together. The piece about bees is meant to take two days.
 
 Some items are mixed (41 to 45, 145, 146, 155 and 156). They put skills from different lessons together, such as finding both the area and the perimeter of a garden bed, or working out what happened to a place from an old drawing and a new photo, the way 4th grade will ask your child to.
 

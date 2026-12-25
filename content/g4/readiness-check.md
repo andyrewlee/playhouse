@@ -26,7 +26,7 @@ Math day 3 stands by itself and takes about an hour, in two sittings. Do it last
 
 Do the English days in order, because later days use texts and writing from earlier ones. English day 4 stands by itself and takes about two hours, in two sittings. **English day 4: on your own**, below, says how to run it and how to score the writing.
 
-The writing for English day 3 (items 82, 88 and 95 to 97: an opinion piece, a story, a short research project and a paragraph about Nora) should be written ahead of time, during your usual writing time, and scored on the day. The research uses the texts from English day 2, so leave a week or two between English day 2 and English day 3.
+The writing for English day 3 (items 82, 88 and 95 to 97: an opinion piece, a story, a short research project and a paragraph about Nora) should be written ahead of time, during your usual writing time, and scored on the day. The research uses the texts from English day 2, so leave a week or two between English day 2 and English day 3. Today doesn't know to wait. When it brings up English day 3, leave it open and use your English time for this writing instead. Day 3 stays there until you mark it done.
 
 Some items are mixed (43, 46, 97, 130, 134, 145, 146, 155 and 156). They put skills from different lessons together, such as writing a fraction as a decimal to compare two lengths, or using a story as the evidence for a written paragraph, the way 5th grade will ask your child to.
 

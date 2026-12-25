@@ -30,7 +30,7 @@ The science and history days don't decide whether your child moves on. They show
 
 Do the English days in order, because later days use texts and writing from earlier ones. Item 106 asks your child to reread the day before, so tell them at the end of English day 2.
 
-The longer writing for English day 3 (items 90, 94, 101 and 103: a piece explaining how the telegraph worked and what it changed, a story, a short research project and a written analysis) should be done ahead of time, during your usual writing time, and looked at together on the day. It uses the texts from English days 1 and 2, so leave a week or two between English day 2 and English day 3. The telegraph piece is meant to take two days, and your child types it in item 100.
+The longer writing for English day 3 (items 90, 94, 101 and 103: a piece explaining how the telegraph worked and what it changed, a story, a short research project and a written analysis) should be done ahead of time, during your usual writing time, and looked at together on the day. It uses the texts from English days 1 and 2, so leave a week or two between English day 2 and English day 3. Today doesn't know to wait. When it brings up English day 3, leave it open and use your English time for this writing instead. Day 3 stays there until you mark it done. The telegraph piece is meant to take two days, and your child types it in item 100.
 
 Some items are mixed (49 to 58, 103, 148, 159, 160, 169 and 170). They put skills from different lessons together, such as finding the one number that takes off a discount and adds the tax, or using a history as the evidence for judging a story, the way 8th grade will ask your child to.
 

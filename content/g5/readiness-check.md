@@ -30,7 +30,7 @@ The science and history days don't decide whether your child moves on to 6th gra
 
 Do the English days in order, because later days use texts and writing from earlier ones. Item 104 asks your child to reread the day before, so tell them at the end of English day 2.
 
-The writing for English day 3 (items 89, 92, 99 and 101: a piece that teaches how lighthouses help sailors, a mystery story, a short research project and a paragraph that compares two characters) should be written ahead of time, during your usual writing time, and scored on the day. It uses the texts from English days 1 and 2, so leave a week or two between English day 2 and English day 3. The lighthouse piece is meant to take two days, and your child types it in item 98.
+The writing for English day 3 (items 89, 92, 99 and 101: a piece that teaches how lighthouses help sailors, a mystery story, a short research project and a paragraph that compares two characters) should be written ahead of time, during your usual writing time, and scored on the day. It uses the texts from English days 1 and 2, so leave a week or two between English day 2 and English day 3. Today doesn't know to wait. When it brings up English day 3, leave it open and use your English time for this writing instead. Day 3 stays there until you mark it done. The lighthouse piece is meant to take two days, and your child types it in item 98.
 
 Some items are mixed (48 to 54, 81, 101, 149, 158 and 159). They put skills from different lessons together, such as writing an expression and then taking a fraction of a sum, or using details from two stories to compare their characters in writing, the way 6th grade will ask your child to.
 
