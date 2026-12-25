@@ -97,6 +97,7 @@
       {
         "type": "choose",
         "say": "How many corners does a triangle have?",
+        "look": {"shape": "triangle"},
         "hints": ["Touch each pointy corner. How many did you touch?"],
         "options": [{"numeral": "3"}, {"numeral": "4"}],
         "answer": 0
@@ -146,6 +147,7 @@
       {
         "type": "choose",
         "say": "How many sides does a square have?",
+        "look": {"shape": "square"},
         "hints": ["Count each straight side."],
         "options": [{"numeral": "3"}, {"numeral": "4"}, {"numeral": "0"}],
         "answer": 1

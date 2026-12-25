@@ -106,13 +106,15 @@
       {
         "type": "build",
         "say": "Put out one bone for each dog.",
+        "look": {"picture": "dog", "dots": 4},
         "target": 4,
         "container": "plate",
         "item": "bone"
       },
       {
         "type": "choose",
-        "say": "Tap the card with the same number: 3 dots.",
+        "say": "How many bones? Tap the card with the same number.",
+        "look": {"picture": "bone", "dots": 3},
         "options": [{"dots": 5}, {"dots": 3}, {"dots": 1}],
         "answer": 1
       },

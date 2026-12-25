@@ -103,8 +103,8 @@
       },
       {
         "type": "choose",
-        "say": "The bird is on the tree. Tap what it's on.",
-        "options": [{"picture": "tree"}, {"picture": "car"}],
+        "say": "Tap the bird that is on the tree.",
+        "options": [{"picture": "bird-on-tree"}, {"picture": "bird-under-tree"}],
         "answer": 0
       },
       {

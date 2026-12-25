@@ -88,7 +88,7 @@
       {
         "type": "show",
         "say": "This is a five frame. It's like a barn with 5 stalls. One animal goes in each stall.",
-        "show": {"dots": 5}
+        "show": {"model": {"kind": "array", "rows": 1, "columns": 5}}
       },
       {
         "type": "build",
@@ -102,13 +102,13 @@
         "say": "Tap each pig as you count. How many pigs?",
         "picture": "pig",
         "count": 4,
-        "arrangement": "ten-frame",
+        "arrangement": "line",
         "options": [3, 4, 5],
         "answer": 4
       },
       {
         "type": "flash",
-        "say": "Quick look! The barn is full. How many?",
+        "say": "Quick look! The top row is full. How many?",
         "dots": 5,
         "layout": "ten-frame",
         "flashMs": 2000,
@@ -117,7 +117,7 @@
       },
       {
         "type": "flash",
-        "say": "Quick look! One stall is empty. How many animals?",
+        "say": "Quick look! One box in the top row is empty. How many dots?",
         "dots": 4,
         "layout": "ten-frame",
         "flashMs": 2000,

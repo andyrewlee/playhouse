@@ -115,7 +115,7 @@
       },
       {
         "type": "choose",
-        "say": "We read this way. Which arrow?",
+        "say": "Which arrow points the way we read?",
         "hints": ["Which side do we start reading on?"],
         "options": [{"text": "→"}, {"text": "←"}],
         "answer": 0

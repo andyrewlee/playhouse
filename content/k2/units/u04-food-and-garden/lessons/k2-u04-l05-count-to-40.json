@@ -116,7 +116,7 @@
       },
       {
         "type": "show",
-        "say": "A messy pile! Touch each one just once, so you don't count it twice.",
+        "say": "Next comes a messy pile of seeds! Touch each one just once, so you don't count it twice.",
         "show": {"picture": "seed"}
       },
       {
@@ -141,7 +141,7 @@
       },
       {
         "type": "build",
-        "say": "Plant 11 seeds in the garden.",
+        "say": "Put 11 seeds on the plate.",
         "target": 11,
         "container": "plate",
         "item": "seed"

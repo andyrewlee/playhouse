@@ -136,8 +136,8 @@
       },
       {
         "type": "sort",
-        "say": "Is it long or short? Sort them.",
-        "bins": [{"text": "long"}, {"text": "short"}],
+        "say": "Long things go with the long pencil. Short things go with the short pencil.",
+        "bins": [{"picture": "pencil"}, {"picture": "pencil", "size": 0.5}],
         "items": [
           {"picture": "train", "bin": 0},
           {"picture": "ant", "bin": 1},

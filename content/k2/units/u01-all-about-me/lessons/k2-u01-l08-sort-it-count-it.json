@@ -105,8 +105,8 @@
       },
       {
         "type": "choose",
-        "say": "Three socks, two mittens. Which group has more?",
-        "options": [{"picture": "sock"}, {"picture": "mitten"}],
+        "say": "Which group has more, the socks or the mittens?",
+        "options": [{"picture": "sock", "dots": 3}, {"picture": "mitten", "dots": 2}],
         "answer": 0
       },
       {

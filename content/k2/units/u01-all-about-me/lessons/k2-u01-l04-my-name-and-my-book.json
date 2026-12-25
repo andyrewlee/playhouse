@@ -89,8 +89,8 @@
       },
       {
         "type": "show",
-        "say": "Words are made of letters. Your name is made of letters too, always in the same order.",
-        "show": {"picture": "pencil"}
+        "say": "Words are made of letters. So is your name! We read the letters this way.",
+        "show": {"text": "→"}
       },
       {
         "type": "choose",
