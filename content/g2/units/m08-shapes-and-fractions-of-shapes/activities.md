@@ -26,7 +26,7 @@ Two detectives, one house, 10 minutes on the timer. Each player hunts separately
 
 **You need:** dot paper, a ruler, index cards, a pencil
 
-Write 8 clue cards together, such as "6 angles", "4 equal sides", "a triangle with 2 equal sides", "a quadrilateral with only 2 equal sides". Lay them all face up where both players can see them. On your turn, secretly pick one clue and draw a shape on dot paper that fits it, without saying which. The other player looks at the drawing and points to the clue they think it fits. If they guess right, you both score a point. If a drawing fits two clues, the guesser may name either one. The twist: you want to be guessed, so draw clearly, but a drawing that fits a clue in a surprising way (a tipped square for "4 equal sides") earns an extra point when it is guessed. First to 6 points wins.
+Write 8 clue cards together, such as "6 angles", "4 equal sides", "a triangle with 2 equal sides", "a quadrilateral with only 2 equal sides". Lay them all face up where both players can see them. On your turn, secretly pick one clue and draw a shape on dot paper that fits it, without saying which. The other player looks at the drawing and points to the clue they think it fits. If they guess right, you both score a point. If a drawing fits two clues, the guesser may name either one. The twist: you want to be guessed, so draw clearly, but a drawing that fits a clue in a surprising way (a tipped square for "4 equal sides") earns an extra point when it is guessed. First to 6 points wins, and if you get there together, you both win.
 
 **Make it easier:** Use only "number of angles" clues.
 

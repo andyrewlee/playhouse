@@ -14,7 +14,7 @@ The first two are games to play after the lessons they go with. The unit project
 
 Write one change on each slip: *earthquake shakes a town, landslide covers a road, rock falls off a cliff, volcano builds a new hill, flood cuts a new stream, lava covers a field, wave knocks down a sandcastle, cliff edge breaks off* and *river cuts a canyon, mountain wears down, sharp stone gets smooth, two plates push up a mountain, waterfall moves back seven miles, glacier carves a valley, layers of mud turn into rock, sand grains wear off a rock*.
 
-Shuffle them. On your turn, flip two slips and say which change is faster. Then bet 1, 2 or 3 coins on it. The other player can say "agree", and you win your bet from the bank, or "prove it". If they say that, you have to give a reason that uses something you've tested, seen or read. A good reason wins you double. No reason, and you pay them the bet. The first to 20 coins wins, or whoever has the most when the slips run out.
+Shuffle them. On your turn, flip two slips and say which change is faster, or say that both are fast or both are slow. Then bet 1, 2 or 3 coins on it. The other player can say "agree", and you win your bet from the bank, or "prove it". If they say that, you have to give a reason that uses something you've tested, seen or read. A good reason wins you double. No reason, and you pay them the bet. The first to 20 coins wins, or whoever has the most when the slips run out.
 
 Watch for the slips that are both. When a waterfall moves back, each piece falls in a moment.
 

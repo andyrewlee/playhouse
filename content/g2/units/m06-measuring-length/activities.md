@@ -40,7 +40,7 @@ Take turns choosing something in the house and a pair of units, such as inches a
 
 **You need:** a measuring tape, painter's tape, paper, a pencil
 
-Put a strip of painter's tape on the floor as the start line. Each player gets 3 standing jumps. After each jump, your child measures it in inches from the line to the back of the heel and writes it down. Before each player's next jump, they say a goal: "I'll jump 5 inches farther than last time." Make it a story with an equation: 32 + 5 = ?. Reaching your goal scores 1 point, and the longest single jump of the game scores 2. Most points wins. At the end, ask "How much farther was the best jump than the shortest?"
+Clear a space on a floor that isn't slippery, and jump in bare feet or shoes, not socks. Put a strip of painter's tape on the floor as the start line. Each player gets 3 standing jumps. After each jump, your child measures it in inches from the line to the back of the heel and writes it down. Before each player's next jump, they say a goal: "I'll jump 5 inches farther than last time." Make it a story with an equation: 32 + 5 = ?. Reaching your goal scores 1 point, and the longest single jump of the game scores 2. Most points wins. At the end, ask "How much farther was the best jump than the shortest?"
 
 **Make it easier:** Use steps instead of jumps, and compare in whole feet.
 

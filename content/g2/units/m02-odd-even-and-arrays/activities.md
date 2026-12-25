@@ -24,7 +24,7 @@ Take turns grabbing a handful. Before touching it, the grabber chooses: call "od
 
 **Standards:** 2.OA.C.3
 
-**You need:** 20 buttons, two plates, paper, a pencil
+**You need:** 20 buttons, a bowl, two plates, paper, a pencil
 
 One player secretly counts out between 2 and 20 buttons and hides them under a bowl. The other lifts the bowl and, before dealing, says what they expect: "That's about 14, so 7 + 7." Then they deal the buttons onto the two plates, one at a time. If the plates match, they write the number as two equal addends (12 = 6 + 6) and score 2 points. If one is left over, they say "odd" and write it as a double plus 1 (13 = 6 + 6 + 1) for 1 point. A prediction that was exactly right earns 1 bonus point. Swap roles; first to 10 wins. The hider's choice matters too: an odd number makes the sharer's score smaller.
 

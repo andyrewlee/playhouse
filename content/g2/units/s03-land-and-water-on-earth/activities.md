@@ -30,7 +30,7 @@ The seeker starts with 20 points, and every question costs 1. At any time, they 
 
 Make the squares first, by drawing on them as seen from above: 4 mountains, 4 plains, 2 lakes, 6 pieces of river and 4 beaches. Spread them out face down.
 
-On your turn, roll the die. On 1 to 4, turn over a square and add it to your own island. On 5, take any square you can see. On 6, swap two squares with the other player. Each square must touch another by a side. The rules of nature apply: a river has to begin at a mountain or a lake, and has to end at a beach or a lake. A square that breaks a rule can be laid to one side until it fits.
+On your turn, roll the die. On 1 to 4, turn over a square and add it to your own island. On 5, peek at three squares and keep the one you like best. On 6, swap two squares with the other player. Each square must touch another by a side. The rules of nature apply: a river has to begin at a mountain or a lake, and has to end at a beach or a lake. A square that breaks a rule can be laid to one side until it fits.
 
 When the squares run out, count 1 point for each square on your island, 3 for each river that runs all the way from high land to the sea, and take off 1 for each one you couldn't use. The most points wins.
 
@@ -46,7 +46,7 @@ When the squares run out, count 1 point for each square on your island, 3 for ea
 
 **You need:** a piece of stiff cardboard or a tray, dough (4 cups flour, 1 cup salt, about 1 and a half cups water), paint or markers, toothpicks, paper, a map of your area
 
-Your child makes a model of a *real* place: your town, your county, a park you love or an island you have been to. It shows the kinds of land and water there, and it comes with a map.
+The dough is not for tasting, because raw flour can make people sick. Your child makes a model of a *real* place: your town, your county, a park you love or an island you have been to. It shows the kinds of land and water there, and it comes with a map.
 
 - **Day 1: Find out.** Look at a map or a photo from above, and go outside if you can. Where is the land high? Where is it low? Is there a river, lake, pond or sea? Where is the water fresh, and is it ever frozen? Your child draws a plan and lists the kinds of land and water to put in.
 - **Day 2: Build.** They draw the outline on the cardboard and shape the dough. High places first, then the plain, then grooves for the water. Leave it to dry for a day or two.

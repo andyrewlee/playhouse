@@ -28,7 +28,7 @@ Spread all the cards face up. On your turn, build one real word with two or thre
 
 **You need:** 3 or 4 small tastes of food on a plate, and word cards face down: juicy, crunchy, chewy, creamy, sour, sweet, salty, spicy, tangy
 
-At snack time, turn the word cards face down in a pile. On your turn, draw a card and race to find a food on the plate it fits. Then say a full sentence with the word and a word that tells how: "This pickle is sour, so I'm eating it slowly." If the other players agree it fits, keep the card. If no food on the plate fits, you may name a food from your kitchen instead and keep the card turned sideways; a sideways card counts half. The choice is when to settle for a sideways card and when to look harder at the plate. The most cards when the pile is gone wins.
+Leave out any food that someone at the table is allergic to. At snack time, turn the word cards face down in a pile. On your turn, draw a card and race to find a food on the plate it fits. Then say a full sentence with the word and a word that tells how: "This pickle is sour, so I'm eating it slowly." If the other players agree it fits, keep the card. If no food on the plate fits, you may name a food from your kitchen instead and keep the card turned sideways; a sideways card counts half. The choice is when to settle for a sideways card and when to look harder at the plate. The most cards when the pile is gone wins.
 
 ## Word line olympics
 

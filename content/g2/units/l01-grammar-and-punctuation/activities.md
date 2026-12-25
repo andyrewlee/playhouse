@@ -18,7 +18,7 @@ Each player fills their grid with nine answer words from the first two lessons, 
 
 **You need:** index cards in four colors if you have them (or four marker colors): naming words (the dog, my sister, the robot, our team), action words (ran, sang, slept, sneezed), describing words (fluffy, quiet, sleepy, happily, slowly, loudly) and joining words (and, but, or, so); wooden blocks or small boxes to tape them to; paper to keep score
 
-Tape the cards onto blocks and put each color in its own pile, face down. On your turn, take blocks one at a time and stack them into a sentence, reading it aloud after each block. Stop whenever you like and score 1 point for every block, plus 3 for a joining block, but only if the stack is a complete sentence and every describing word does the right job: an adjective next to a thing, an adverb with an action. If you keep going and draw a block you can't use, your whole stack scores nothing that turn. The first player to 25 points wins. The choice every turn: stop and bank your points, or risk one more block?
+Tape the cards onto blocks and put each color in its own pile, face down. On your turn, take blocks one at a time and stack them into a sentence, reading it aloud after each block. Stop whenever you like and score 1 point for every block, plus 3 for a joining block, but only if the stack is a complete sentence and every describing word does the right job: an adjective next to a thing, an adverb with an action. If you keep going and draw a block you can't use, your whole stack scores nothing that turn. After each turn, mix the blocks back into their piles. The first player to 25 points wins. The choice every turn: stop and bank your points, or risk one more block?
 
 ## The family post office
 
