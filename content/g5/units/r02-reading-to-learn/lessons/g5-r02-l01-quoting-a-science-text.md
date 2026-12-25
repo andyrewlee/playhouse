@@ -113,7 +113,7 @@ Reread the article together; your child reads Finding the Way and A Winter Crowd
 4. "Scientists are still studying this question." (Also accept "Some scientists think monarchs may also sense Earth's magnetism.")
 5. Possible inference: staying close together may help them stay safe or survive the cold. Quote: "monarchs cling together on fir trees in clusters so thick that branches sag under their weight." Accept any inference backed by an accurate quote.
 6. The sun may be hidden, so it is harder to use as a compass. Quotes: "monarchs use the sun as a compass" and "which could help on cloudy days."
-7. Not right. The same butterflies lay eggs in the southern United States, and "Their children, grandchildren and great-grandchildren carry on the journey north."
+7. Not right. The same butterflies lay eggs in the southern United States, and "Their children, grandchildren and great-grandchildren carry on the journey north." (Also accept the sentence before it, which says they "lay eggs on fresh milkweed in the southern United States.")
 8. The caterpillars would have nothing to eat, so there would be far fewer monarchs. Quotes: "Milkweed is the only plant a monarch caterpillar will eat" and "A monarch's life begins as a tiny egg on a milkweed plant."
 
 **In the app:** the monarch game works like the card check from Day 1: your child picks the accurate quote out of near misses, then sorts ideas into said outright and worked out.
@@ -137,7 +137,7 @@ Reread the article together; your child reads Finding the Way and A Winter Crowd
 
 **You need:** the article, a timer, an index card, a pencil
 
-Write two plans on the card. Plan A: read every sentence from the top until you find the answer. Plan B: pick the key word in the question, use the headings to choose a section, skim for the key word, then copy that sentence slowly. Time Plan A for "Where do monarchs spend the winter?" and Plan B for "What slows monarchs' bodies down in winter?"
+Write two plans on the card. Plan A: read every sentence from the top until you find the answer. Plan B: pick the key word in the question, use the headings to choose a section, skim for the key word, then copy that sentence slowly. Time Plan A for "What slows monarchs' bodies down in winter?" and Plan B for "What do monarchs use as a compass?"
 
 > **Say:** "Plan B won. What step would you add so the fast plan never copies a quote wrong?"
 

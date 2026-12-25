@@ -94,7 +94,7 @@ Your child reads each word or sign aloud, underlines the ending and says how it 
 9. Hiroshi spots a sign at the pool: "Caution: wet floor."
 10. Zainab hears the weather report: "The temperature will drop below freezing tonight."
 
-**Answer key:** 1. mo | tion, /shun/ 2. vi | sion, /zhun/ (a vowel before sion) 3. cap | ture, /cher/ 4. ner | vous, /us/ 5. special, /shul/, and delicious, /shus/ 6. ten | sion, /shun/ (n before sion) 7. e | lec | tri | cian, /shun/ (and the c no longer says /k/) 8. mea | sure, /zher/ 9. cau | tion, /shun/ 10. tem | per | a | ture, /cher/ (tem-pra-ture, as many people say it, counts as right)
+**Answer key:** 1. mo | tion, /shun/ 2. vi | sion, /zhun/ (a vowel before sion) 3. cap | ture, /cher/ 4. ner | vous, /us/ 5. special, /shul/, and delicious, /shus/ 6. ten | sion, /shun/ (n before sion) 7. e | lec | tri | cian, /shun/ (and the c no longer says /k/) 8. mea | sure, /zher/ 9. cau | tion, /shun/ 10. tem | per | a | ture, /cher/ (three beats, TEM-per-cher, as many people say it, counts as right)
 
 Count an item right if every long word is read correctly and its ending is named. The app game for this lesson sorts sion words and asks how the c in musician sounds: have your child say each word aloud before tapping, just as they did with the cards.
 
@@ -137,7 +137,7 @@ You are a reading machine with one rule: "If a word ends in sion, say /shun/." R
 1. "Read this word: invention. How does the ending sound?" **Answer:** invention; /shun/
 2. "Read this word: explosion. How does the ending sound, and how do you know?" **Answer:** explosion; /zhun/, because a vowel comes before sion
 3. "Read this word: furniture." **Answer:** furniture, with the ending said /cher/
-4. "Read these two words: magic, magician. What changes?" **Answer:** the c says /k/ in magic and /sh/ in magician
+4. "Read these two words: magic, magician. What changes?" **Answer:** the c says /k/ in magic and /sh/ in magician ("the loud part moves" is right too)
 5. "Read this from a field guide: The cautious explorer took an essential map." **Answer:** read correctly, with cautious (/shus/) and essential (/shul/) read in one go
 
 **Mastery:** 4 of 5 correct. If not yet, play Ending sound bingo with only the tion, sion and ture squares for a few days and check again.

@@ -33,7 +33,7 @@
     {
       "id": "g5-r02-l07-c1",
       "prompt": "Ask: 'What are the two points in Let's Plant a Milkweed Garden? Tell me which reasons and evidence support each one.'",
-      "lookFor": "Point 1, monarchs need more milkweed: caterpillars can eat only milkweed; milkweed has disappeared (fields and roadsides plowed, paved or mowed; monarchs cover much less forest in Mexico than in the 1990s). Point 2, the school is a good place to help: a small garden makes a difference (Oak Hill counted 38 caterpillars); it helps students learn (watching, measuring, records for science); it is easy (comes back every year).",
+      "lookFor": "Point 1, monarchs need more milkweed: caterpillars can eat only milkweed; milkweed has disappeared (fields and roadsides plowed, paved or mowed). Monarchs covering much less forest in Mexico than in the 1990s supports the point too. Point 2, the school is a good place to help: a small garden makes a difference (Oak Hill counted 38 caterpillars); it helps students learn (watching, measuring, records for science); it is easy (comes back every year).",
       "ifNotYet": "Find 'Our first point is' and 'Our second point is' together and draw two boxes. Sort the reason and evidence notes one at a time, asking 'Which point does this help prove?'",
       "standards": ["RI.5.8"],
       "milestone": "Explains which reasons and evidence support which points."
@@ -41,7 +41,7 @@
     {
       "id": "g5-r02-l07-c2",
       "prompt": "Ask: 'Which sentence in the letter has no evidence? Which reason has the strongest evidence, and why?'",
-      "lookFor": "\"Everybody knows butterflies are the most loved insects in the world\" has no evidence and supports neither point. Strongest: for example, milkweed disappearing, backed by the shrinking forest area measured by scientists, or the Oak Hill count of 38 caterpillars, because both are facts someone could check.",
+      "lookFor": "\"Everybody knows butterflies are the most loved insects in the world\" has no evidence and supports neither point. Strongest: for example, that even a small garden helps, backed by the Oak Hill count of 38 caterpillars, because that is a number someone could check. Accept another reason if your child points to evidence that could be checked.",
       "ifNotYet": "After each sentence, ask 'How do they know? Could someone check it?' Mark checkable facts with a check mark and the rest with a question mark.",
       "standards": ["RI.5.8"],
       "milestone": "Evaluates reasons and evidence, and identifies an unsupported claim."

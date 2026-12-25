@@ -17,8 +17,8 @@
     },
     {
       "id": "g5-f01-check-02",
-      "prompt": "Show the passage Monarchs on the Move (in check.md). Say: 'Read to find out: why do monarch butterflies fly so far every fall?' After your child reads, ask for the answer and the proof.",
-      "lookFor": "Your child answers that monarchs can't survive a cold northern winter, so they fly south to places like the mountain forests of Mexico, where the air stays cool but not freezing and they can rest through the winter. Your child points to the sentences in the second paragraph that say so.",
+      "prompt": "Show the passage Humpbacks on the Move (in check.md). Say: 'Read to find out: why do humpback whales swim so far every fall?' After your child reads, ask for the answer and the proof.",
+      "lookFor": "Your child answers that scientists think it is for the calves: they are born with only a thin layer of fat, and in the warm water near Hawaii they can stay warm while they drink milk and build up blubber. Your child points to the sentences in the second paragraph that say so.",
       "ifNotYet": "Revisit g5-f01-l05. Before each nonfiction reading for a week, write a purpose question on a sticky note together, skim the headings or first sentences to find the part that answers it, and put the note on the proof. Then redo this standard's items on a new day.",
       "standards": ["RF.5.4.a"],
       "milestone": "Secure: both items for this standard right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
@@ -35,7 +35,7 @@
     },
     {
       "id": "g5-f01-check-04",
-      "prompt": "After the purpose question, your child reads Monarchs on the Move aloud twice, the second time to you, as if recording it for a science podcast.",
+      "prompt": "After the purpose question, your child reads Humpbacks on the Move aloud twice, the second time to you, as if recording it for a science podcast.",
       "lookFor": "On the second reading: almost every word right (no more than about 6 slips your child doesn't fix), at a talking pace (about 2 to 3 minutes for the whole passage), in phrases, with pauses at commas and periods, the long words read smoothly, and a voice that shows interest in the facts.",
       "ifNotYet": "Revisit g5-f01-l06. Do echo reading with one paragraph a day: you read, your child copies your phrasing and pace, then reads it alone. Practice for a week, then redo this standard's items on a new day.",
       "standards": ["RF.5.4.b"],
@@ -53,8 +53,8 @@
     },
     {
       "id": "g5-f01-check-06",
-      "prompt": "Read this sentence from Monarchs on the Move aloud with one word wrong while your child follows along: 'The monarch's bright orange and black wings are a warming: stay away!' Ask: 'Did that make sense? Fix it.' Then ask: 'Was there a part of the passage you reread? What did you do when something didn't make sense?'",
-      "lookFor": "Your child catches warming, looks at the letters and fixes it to warning, explaining that a warming makes no sense there. Your child names a place they reread, or explains a step from the fix-up ladder they would use: reread, read to the end of the sentence, or say it in their own words.",
+      "prompt": "Read this sentence from Humpbacks on the Move aloud with one word wrong while your child follows along: 'A humpback calf is born with only a thin lawyer of fat.' Ask: 'Did that make sense? Fix it.' Then ask: 'Was there a part of the passage you reread? What did you do when something didn't make sense?'",
+      "lookFor": "Your child catches lawyer, looks at the letters and fixes it to layer, explaining that a lawyer makes no sense there. Your child names a place they reread, or explains a step from the fix-up ladder they would use: reread, read to the end of the sentence, or say it in their own words.",
       "ifNotYet": "Revisit g5-f01-l04 and g5-f01-l05. Play Spot my slip with a chapter book for about a week, and ask for a one-sentence summary of each section before going on, then redo this standard's items on a new day.",
       "standards": ["RF.5.4.c"],
       "milestone": "Secure: both items for this standard right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
@@ -97,8 +97,8 @@
     },
     {
       "id": "g5-f01-check-m2",
-      "prompt": "Point to biologists in Monarchs on the Move. 'Read this word. What roots do you see, and what do they tell you a biologist studies? Then answer: how do biologists learn about the path the monarchs take?'",
-      "lookFor": "Your child reads biologists correctly, names the roots bio (life) and log (study of), and says a biologist studies living things (the passage also says so right after the word). Biologists put tiny numbered stickers on monarchs' wings, and when people find a tagged butterfly they report where, with the sentences as proof.",
+      "prompt": "Point to biologists in Humpbacks on the Move. 'Read this word. What roots do you see, and what do they tell you a biologist studies? Then answer: how do biologists know that a whale made the trip?'",
+      "lookFor": "Your child reads biologists correctly, names the roots bio (life) and log (study of), and says a biologist studies living things (the passage also says so right after the word). Each humpback's tail has its own pattern, so when the same tail turns up in photographs from Alaska and from Hawaii, they know that whale made the trip, with the sentences as proof.",
       "ifNotYet": "Revisit g5-f01-l02 and g5-f01-l05. In each nonfiction reading for a week, find one word with a root you know, read it, and use it to answer a question about that part. Then try the mixed item again on a new day.",
       "standards": ["RF.5.3.a", "RF.5.4.a"],
       "lessons": ["g5-f01-l02", "g5-f01-l05"]

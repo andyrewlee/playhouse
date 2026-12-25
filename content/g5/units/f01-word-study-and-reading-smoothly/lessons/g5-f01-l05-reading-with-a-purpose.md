@@ -119,6 +119,7 @@ The app game asks questions about the article. Keep the printed article on the t
 - Read the article aloud together first, then your child rereads one section alone, with the purpose question given to them.
 - Offer a summary frame: "This section is mostly about ___. It tells ___."
 - Do two sections on Day 1 and the rest the next day.
+- Let your child draw a section first, then say the one sentence that belongs under the picture. That sentence is the summary.
 
 ## If your child is ready for more
 

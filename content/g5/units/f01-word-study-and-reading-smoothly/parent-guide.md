@@ -80,4 +80,4 @@ If they can read every word but can't tell you the point, more speed won't help.
 
 ## Where this fits
 
-This is the last of the word-reading units that began with single sounds in the early grades. From here, reading grows mainly by reading: science, history and good long novels. If your child still stumbles on two-syllable words, slow down and spend time dividing short ones, such as *rab-bit* and *ti-ger*, before taking on the giants.
+This is the last of the word-reading units that began with single sounds in the early grades. From here, reading grows mainly by reading: science, history and good long novels. If your child still stumbles on two-syllable words, take a few weeks with the word units of Grade 2 and Grade 3 first, and read this unit's passages aloud together meanwhile.

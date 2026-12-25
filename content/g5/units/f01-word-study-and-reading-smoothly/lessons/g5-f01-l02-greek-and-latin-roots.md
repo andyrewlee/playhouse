@@ -143,7 +143,7 @@ Write hydrothermal, chronometer and photomicrograph on cards. Your child cuts ea
 
 **You need:** the root cards (meanings on the back), the o cards, paper and a pencil for keeping score
 
-Deal five root cards to each player and put the rest face down. On your turn, pick two or three of your cards that make a real word and give a riddle using only their meanings: "I am heat measure. What am I?" The other player has 30 seconds to say and read the word (thermometer). If they get it, the guesser scores 1 point and you score 1 point for each card you used, so a three-root riddle is worth more but is harder to make. If they miss, you read the word and no one scores. Draw back up to five cards. If your cards don't make a word, swap two and pass. First to 10 points wins, or most points if nobody can play.
+Deal five root cards to each player and put the rest face down. On your turn, pick one, two or three of your cards that make a real word, adding any beginning or ending you need, and give a riddle using their meanings: "I am heat measure. What am I?" or "I throw something out." (eject) The other player has 30 seconds to say and read the word (thermometer). If they get it, the guesser scores 1 point and you score 1 point for each card you used, so a three-root riddle is worth more but is harder to make. If they miss, you read the word and no one scores. Draw back up to five cards. If your cards don't make a word, swap two and pass. First to 10 points wins, or most points if nobody can play.
 
 ### Root web (8 min)
 
