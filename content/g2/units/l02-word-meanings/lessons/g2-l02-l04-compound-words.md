@@ -57,11 +57,11 @@ About 8 minutes.
 
 **Say:** "Most compound words mean what their parts say. A few don't. So after you predict, always ask: does it fit the sentence?"
 
-**Your child:** "A butterfly isn't made of butter. It's a bug with big wings." Let Teddy argue that a hotdog is a warm puppy, and have your child set him straight.
+**Your child:** "A butterfly isn't made of butter. It's a bug with big wings." Let Teddy argue that a hotdog is a warm puppy, and have your child set him straight. (Many dictionaries write hot dog as two words. Both are fine.)
 
 ### Step 5. Invent one: make Teddy a new word (3 min)
 
-**Do:** Mix all the pieces. Your child makes new real compounds from the pieces, such as snowshoe or footstool if you add cards, then invents one silly word for Teddy and says what it would mean.
+**Do:** Mix all the pieces. Your child looks for a new real compound word in the pieces, such as sunlight, then invents one silly word for Teddy and says what it would mean.
 
 **Say:** "Make Teddy a word for something he needs. What two words would you join?"
 

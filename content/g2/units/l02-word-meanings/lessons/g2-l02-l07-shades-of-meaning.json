@@ -39,8 +39,8 @@
     },
     {
       "id": "g2-l02-l07-c2",
-      "prompt": "Say: 'A ballet dancer has long, graceful arms. A stray kitten hasn't eaten for days. Which one is slender and which one is scrawny? How are those words different?'",
-      "lookFor": "The dancer's arms are slender and the kitten is scrawny; slender sounds graceful and nice, scrawny means too thin and weak.",
+      "prompt": "Say: 'A swan has a long, graceful neck. A stray kitten hasn't eaten for days. Which one is slender and which one is scrawny? How are those words different?'",
+      "lookFor": "The swan's neck is slender and the kitten is scrawny; slender sounds graceful and nice, scrawny means too thin and weak.",
       "ifNotYet": "Use the word line with thin, slender, skinny and scrawny for a few days, describing things and animals: a slender vase, a skinny branch, a scrawny chick.",
       "standards": ["L.2.5.b"],
       "milestone": "Secure: matches both and explains the difference, with no hint."

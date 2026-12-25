@@ -13,7 +13,7 @@ Second graders meet many words in books that nobody has ever said to them, and m
 About 6 minutes.
 
 - On a sticky note, write: "Please keep the dog out of my zibble. I just planted tomatoes and beans in it." Stick it on the fridge or the back door before your child comes in.
-- Write these sentences on index cards, one per card: "Eggs are fragile, so carry them with both hands or they will crack." "After the long hike, Dad was exhausted and fell asleep on the couch." "Leo was frantic, but his sister stayed calm." "The soup was scalding, so hot that it burned my tongue." "Fruits such as plums, peaches and cherries have a pit in the middle." "The spelling test was a piece of cake. I knew every word."
+- Write these sentences on index cards, one per card: "Eggs are fragile, so carry them with both hands or they will crack." "After the long hike, Dad was exhausted and fell asleep on the couch." "Leo was frantic, but his sister stayed calm." "The soup was scalding, so hot that it burned my tongue." "Grandpa grows citrus, such as lemons, oranges and limes." "The spelling test was a piece of cake. I knew every word."
 - On four more cards, draw a sign for each kind of clue: an equals sign (meaning), three dots (examples), two arrows pointing apart (opposite) and a forward arrow (what happens next).
 - A pad of sticky notes, a highlighter and a pencil.
 
@@ -69,11 +69,11 @@ Lena and Theo looked at the lopsided cake and grinned.
 
 ### Step 3. Sort the clues: four kinds of clue piles (5 min)
 
-**Do:** Lay the four sign cards in a row. Read the scalding, plums, frantic and piece of cake cards one at a time. For each, your child highlights the clue, says the meaning, and puts the card under the sign that matches the kind of clue.
+**Do:** Lay the four sign cards in a row. Read the scalding, citrus, frantic and piece of cake cards one at a time. For each, your child highlights the clue, says the meaning, and puts the card under the sign that matches the kind of clue.
 
 **Say:** "Scalding. Is the meaning right there in the sentence, or is it an example, an opposite, or what happens next?"
 
-**Your child:** Scalding goes under the equals sign, plums under the dots. Frantic is the tricky one: many children say "it means calm." Point to but: "But says the two people were different. If his sister was calm, Leo was..." For a piece of cake, ask, "Was there any real cake at the test?" It goes under the forward arrow.
+**Your child:** Scalding goes under the equals sign. Citrus goes under the dots: it means juicy fruits like lemons and oranges. Frantic is the tricky one: many children say "it means calm." Point to but: "But says the two people were different. If his sister was calm, Leo was..." For a piece of cake, ask, "Was there any real cake at the test?" It goes under the forward arrow.
 
 ### Step 4. Read the story: stop at the tricky words (5 min)
 

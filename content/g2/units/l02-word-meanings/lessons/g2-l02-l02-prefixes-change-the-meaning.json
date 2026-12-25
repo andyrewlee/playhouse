@@ -118,9 +118,9 @@
       {
         "type": "choose",
         "say": "Mia thinks the movie was great. Sam does not agree. What does Sam do?",
-        "options": [{"text": "Sam disagrees."}, {"text": "Sam agrees."}, {"text": "Sam replays."}],
+        "options": [{"text": "Sam disagrees."}, {"text": "Sam agrees."}, {"text": "Sam unagrees."}],
         "answer": 0,
-        "hints": ["Which prefix means not, or the opposite?", "Dis means the opposite. The opposite of agree is..."]
+        "hints": ["Say each choice out loud. Which one is a word we use, and means does not agree?", "Dis means the opposite. The opposite of agree is..."]
       },
       {"type": "done", "say": "You used prefixes to unlock new words!", "offscreen": "Prefix hunt: on a walk or in the kitchen, look for words with un, re, dis, pre or mis on boxes and signs, like reuse, unplug or preheat."}
     ]

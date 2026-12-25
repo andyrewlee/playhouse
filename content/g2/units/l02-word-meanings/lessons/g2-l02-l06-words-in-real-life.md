@@ -74,7 +74,7 @@ Ruby thought hard. "The juicy peach," she said. "And the sticky honey. And the w
 
 ### Step 4. Listen for it: cards up during Saturday at the Market (5 min)
 
-**Do:** Spread the word cards on the table. Read Saturday at the Market aloud. Your child grabs and holds up the card each time they hear that word: fuzzy, juicy, sticky, crunchy, sour, spicy, tangy, chewy. Then ask, "What made the honey sticky? Why did Dad fan his mouth?"
+**Do:** Spread the word cards on the table. Read Saturday at the Market aloud. Your child grabs and holds up the card each time they hear that word: soft, fuzzy, juicy, sticky, crunchy, sour, spicy, tangy, chewy. Then ask, "What made the honey sticky? Why did Dad fan his mouth?"
 
 **Say:** "Which words made it easy to picture the market? Which food would you want to try?"
 
@@ -155,7 +155,7 @@ Ask two or three family members to taste the orange slice and each pick one word
 
 **You need:** 3 small tastes of food for each player, chosen secretly by the other player, a blindfold or closed eyes, and paper for points
 
-Players take turns being the taster. The taster closes their eyes and gets one small bite. Before guessing, they may say up to three describing words about it, and each word that fits scores 1 point ("Crunchy. Salty. Twisty."). A word that doesn't fit loses a point, so the choice is whether to risk a third word. Then the taster guesses the food: right is 2 more points. After three bites each, the most points wins.
+Check for allergies first, keep the bites small and stay sitting down. Players take turns being the taster. The taster closes their eyes and gets one small bite. Before guessing, they may say up to three describing words about it, and each word that fits scores 1 point ("Crunchy. Salty. Twisty."). A word that doesn't fit loses a point, so the choice is whether to risk a third word. Then the taster guesses the food: right is 2 more points. After three bites each, the most points wins.
 
 ### Word walk (8 min)
 
