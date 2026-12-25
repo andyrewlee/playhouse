@@ -22,7 +22,7 @@ About 10 minutes.
 
 - A cup of water, a few ice cubes and a dry dish towel.
 - 20 coins or buttons and a jar.
-- 6 index cards, and a marker.
+- 6 index cards, and a marker. The game Reason Detectives needs 12 more.
 - Write one of these on each of 4 cards: *Many people stopped riding, for more than a year. The highest court said the law was wrong. The buses got a new color. The bus company grew tired of driving.*
 - Paper and a pencil.
 
@@ -50,7 +50,7 @@ About 10 minutes.
 
 **Say:** "Which reasons have a clue? Which one could still be true, but has nothing to back it up?"
 
-**Your child:** Spots the ice. Put the reasons in a line from *least likely* to *most likely*.
+**Your child:** Spots the ice. Put the reasons in a line from *least likely* to *most likely*. Then wipe the floor dry, so nobody slips.
 
 ### Step 3. Predict: coins in the jar (6 min)
 

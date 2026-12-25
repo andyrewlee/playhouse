@@ -12,7 +12,7 @@
   "materials": [
     "A little water and an ice cube",
     "20 coins or buttons and a jar",
-    "12 index cards and a marker",
+    "18 index cards and a marker",
     "Paper and a pencil",
     "20 beans"
   ],
@@ -65,11 +65,11 @@
     "screenMin": 6,
     "screens": [
       { "type": "show", "say": "When something changes, ask why. Then look for clues.", "show": [{ "picture": "bus" }, { "picture": "coin" }] },
-      { "type": "choose", "say": "The dog is wet, and the hose is on. What is the most likely reason?", "options": [{ "text": "The dog swam in the sea" }, { "text": "It snowed" }, { "text": "The hose sprayed the dog" }], "answer": 2, "hints": ["What clue can you see near the dog?", "Which reason fits a hose that's on?"] },
-      { "type": "choose", "say": "What did many Black riders in Montgomery do about the unfair bus law?", "options": [{ "text": "They stopped riding" }, { "text": "They bought buses" }, { "text": "They moved to the sea" }], "answer": 0, "hints": ["Why were the buses almost empty?", "They walked and shared cars instead."] },
+      { "type": "choose", "say": "The dog is wet, and the hose is on. What is the most likely reason?", "options": [{ "text": "The dog swam in a lake" }, { "text": "It snowed" }, { "text": "The hose sprayed the dog" }], "answer": 2, "hints": ["What clue can you see near the dog?", "Which reason fits a hose that's on?"] },
+      { "type": "choose", "say": "What did many Black riders in Montgomery do about the unfair bus law?", "options": [{ "text": "They stopped riding" }, { "text": "They paid more to sit in front" }, { "text": "They moved to another city" }], "answer": 0, "hints": ["Why were the buses almost empty?", "They walked and shared cars instead."] },
       { "type": "sort", "say": "Is there a clue that this helped to change the bus law?", "bins": [{ "text": "Yes, a clue" }, { "text": "No clue" }], "items": [{ "text": "Thousands of people walked", "bin": 0 }, { "text": "The buses were painted", "bin": 1 }, { "text": "Judges said it was wrong", "bin": 0 }, { "text": "The drivers liked music", "bin": 1 }], "hints": ["Think of the story. Which things were in it?", "Feet and judges were in it. Paint and music weren't."] },
       { "type": "order", "say": "Put the story in order.", "items": [{ "text": "Rosa Parks is arrested" }, { "text": "People stop riding the buses" }, { "text": "The Supreme Court decides" }, { "text": "People sit where they like" }], "hints": ["What happened four days before the buses were empty?", "The judges had to decide before the rule changed."] },
-      { "type": "choose", "say": "A shop closed. Which clue would help you most to find out why?", "options": [{ "text": "the color of the door" }, { "text": "a sign that says: We moved to Oak Street" }, { "text": "a bird on the roof" }], "answer": 1, "hints": ["Which one tells you something about the shop?", "Which can you read a reason in?"] },
+      { "type": "choose", "say": "A shop closed. Which clue would help you most to find out why?", "options": [{ "text": "the lights are off inside" }, { "text": "a sign that says: We moved to Oak Street" }, { "text": "the shop next door is open" }], "answer": 1, "hints": ["Some clues only show that it closed. Which one tells you why?", "Which can you read a reason in?"] },
       { "type": "choose", "say": "Was Rosa Parks the only reason that the bus law changed?", "options": [{ "text": "Yes, it was only her" }, { "text": "No, nobody helped" }, { "text": "No, thousands of people and a court case mattered too" }], "answer": 2, "hints": ["Who walked for over a year?", "Who went to the judges?"] },
       { "type": "done", "say": "You weigh reasons with clues!", "offscreen": "Find one thing at home that changed. Give three reasons, then your best one." }
     ]
