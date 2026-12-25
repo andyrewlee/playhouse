@@ -515,6 +515,61 @@ describe("the moving games", () => {
 		performance.now = real.now
 	}, 30_000)
 
+	/** Presses through a game by hand, choosing with `next`, until it is over. */
+	async function through(next: () => HTMLElement | undefined) {
+		const real = window.requestAnimationFrame
+		frames = []
+		clock = performance.now()
+		window.requestAnimationFrame = globalThis.requestAnimationFrame = (frame) => frames.push(frame)
+		await T.act(async () => named("Play")!.click())
+		for (let i = 0; i < 150 && !named("Play again"); i++) {
+			await turn(1)
+			await T.act(async () => next()?.click())
+		}
+		window.requestAnimationFrame = globalThis.requestAnimationFrame = real
+	}
+
+	test("a race is played by turns with the game, or with a grown-up, and says who got there", async () => {
+		await open("game/race-21/g2-m01-l01")
+		const note = () => host().querySelector("[role=status]")?.textContent
+		expect(note()).toContain("You take turns with the game")
+		said.length = 0
+		await through(() => all(".play-thing")[0])
+		expect(said.join(" ")).toMatch(/I add [123]\. That's \d+\. Your turn!/)
+		expect(said[0]).toContain("Whoever lands on the number exactly gets there first.")
+		expect(host().querySelector(".play-races")?.textContent).toMatch(/got there first/)
+		expect(host().textContent).not.toContain("with no misses")
+
+		await open("game/race-21/g2-m01-l01")
+		await T.act(async () => named("With a grown-up")!.click())
+		expect(note()).toContain("play to get there first")
+		said.length = 0
+		await through(() => all(".play-thing")[0])
+		expect(said.join(" ")).toContain("The grown-up's turn. That's ")
+		expect(said.join(" ")).not.toContain("I add")
+		expect(host().querySelector("h1")?.textContent).toBe("Good game!")
+	}, 60_000)
+
+	test("a run of right answers is a child's own to beat, from Grade 2 on and alone", async () => {
+		await open("game/fact-slice/g2-m01-l01")
+		const run = () => all(".play-run").map((each) => each.textContent)
+		const right = () => {
+			const [a, , b] = (host().querySelector(".play-show")?.textContent ?? "")
+				.split(" ")
+				.map(Number)
+			return all(".play-thing").find((each) => each.getAttribute("aria-label") === String(a! + b!))
+		}
+		expect(run()).toEqual([])
+		await through(() => (host().querySelector(".play-show") ? right() : undefined))
+		expect(run()).toEqual(["8 right in a row: your longest run yet! Next, 10?"])
+		await T.act(async () => named("All done")!.click())
+		window.location.hash = "#/game/fact-slice/g2-m01-l01"
+		await until(() => named("Play"))
+		expect(run()).toEqual(["You have 8 right in a row. Your longest run is 8. Can you get to 10?"])
+		await T.act(async () => named("With a grown-up")!.click())
+		expect(run()).toEqual([])
+	}, 60_000)
+
 	test("a camera that stops in the middle leaves the game going, by touch", async () => {
 		seeing = [somebody()]
 		await open(`game/pop/${lesson}`)

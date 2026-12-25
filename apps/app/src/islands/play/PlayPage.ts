@@ -7,7 +7,14 @@
  * (`Drew`) and what happened (`Happened`); this page draws the one and says the other aloud. It never
  * asks which game it is: a new mix of blocks needs nothing here.
  */
-import type { CourseLesson, Holder, Move, PlayPlace, PlaySpec } from "@playhouse/curriculum"
+import {
+	gradeOfLevel,
+	type CourseLesson,
+	type Holder,
+	type Move,
+	type PlayPlace,
+	type PlaySpec,
+} from "@playhouse/curriculum"
 import { Level, type Kid } from "@playhouse/family/api"
 import * as stylex from "@stylexjs/stylex"
 import { Effect, Layer, Schema } from "effect"
@@ -20,13 +27,14 @@ import { askFrom } from "../../course/movinggames"
 import { ofLesson } from "../../course/practice"
 import { practiceAttempt, type Attempt } from "../../engine/mastery"
 import type { Visual } from "../../engine/types"
+import { goalPast, runOf, type Run } from "../../engine/run"
 import { REVIEW_NOTE } from "../../parent/plan"
 import type { Fit } from "../../play/bodies"
 import type { Missed, PlayEvent } from "../../play/engine"
 import { questionsFor, wordSize, wordsOf, type Question } from "../../play/questions"
 import { Snap, Stage, type StageReport } from "../../play/stage"
 import { addAttemptsAtom } from "../../state/atoms"
-import { MarkDone, Settings } from "../atoms"
+import { Done, KeepRun, MarkDone, Settings } from "../atoms"
 import {
 	hushOnClose,
 	PlayCue,
@@ -97,6 +105,10 @@ export const PlayModel = Schema.Struct({
 	count: Schema.Finite,
 	firsts: Schema.Finite,
 	total: Schema.Finite,
+	/** Races each side got there first in. */
+	races: Schema.NullOr(Schema.Tuple([Schema.Finite, Schema.Finite])),
+	/** The longest run there was before this game: to say when it is passed, once. */
+	toBeat: Schema.Finite,
 })
 type PlayModel = typeof PlayModel.Type
 
@@ -303,7 +315,37 @@ const fresh = (seed: number, partner: Partner | null = null): PlayModel => ({
 	count: 0,
 	firsts: 0,
 	total: 0,
+	races: null,
+	toBeat: 0,
 })
+
+/** Whoever plays alone from Grade 2 on has a run of right answers of their own to beat. */
+const RUNS_FROM = 2
+const hasRun = (props: PlayProps, partner: Partner | null): boolean => {
+	const id = skillOf(props)
+	const lesson = id === null ? undefined : courseLesson(id)
+	return (
+		partner === null &&
+		props.spec.ask.from !== "race" &&
+		props.spec.ask.from !== "count" &&
+		lesson !== undefined &&
+		(gradeOfLevel(lesson.level) ?? 0) >= RUNS_FROM
+	)
+}
+/** A run shorter than this is no news. */
+const A_RUN = 3
+
+/** Somebody has landed on the number. */
+const racedWords = (props: PlayProps, partner: Partner | null, by: number | null, at: string) => {
+	if (partner === null)
+		return by === null
+			? `${at}! I got there first. What could you leave me next time?`
+			: `${at}! You got there first!`
+	if (by === null) return `${at}! I got there first. Plan the next one together!`
+	return partner.kid === null
+		? `${at}! ${namesOf(props, partner)[by]} got there first!`
+		: `${at}! You two got there first!`
+}
 
 /** What was got, said back: a word or a number, or a whole sentence with a full stop of its own. */
 const heardBack = (label: string) =>
@@ -323,6 +365,8 @@ const wordsFor = (event: PlayEvent): string => {
 			return event.say
 		case "round":
 		case "passed":
+		case "theirs":
+		case "raced":
 		case "done":
 			return ""
 	}
@@ -334,12 +378,14 @@ export const PlayPageNoDeps = Html.component({
 	model: PlayModel,
 	message: PlayMessage,
 	events: PlayEvents,
-	reads: { settings: Settings, account: Account },
+	reads: { settings: Settings, account: Account, done: Done },
 }).make({
 	init: ($) => fresh($.props.seed),
 	update: {
 		ClickedPlay: ($, { camera }) =>
-			$.evolve({ at: "playing", camera, trouble: "" }).run(UnlockAudio.make()),
+			$.evolve({ at: "playing", camera, trouble: "", toBeat: runOf($.reads.done).best }).run(
+				UnlockAudio.make(),
+			),
 		Reported: ($, { report }) => {
 			const { props, model } = $
 			const say = (text: string) =>
@@ -381,21 +427,32 @@ export const PlayPageNoDeps = Html.component({
 					const { event } = report
 					if (event.t === "done") {
 						const name = props.name.trim()
-						const all = model.partner
-							? `You did it together! You got all ${event.total} stars.`
-							: `All done${name ? `, ${name}` : ""}! You played ${props.spec.title}.`
+						const all = event.races
+							? `Good game! ${raceWords(props, { ...model, races: event.races, total: event.total })}`
+							: model.partner
+								? `You did it together! You got all ${event.total} stars.`
+								: `All done${name ? `, ${name}` : ""}! You played ${props.spec.title}.`
 						const over = $.evolve({
 							at: "over",
 							snap: null,
 							bursts: [],
 							firsts: event.firsts,
 							total: event.total,
+							races: event.races ?? null,
 						})
 							.run(say(all))
 							.run(focusAgain)
 						return props.done === null ? over : over.run(MarkDone.set(props.done))
 					}
 					if (event.t === "passed") return $.evolve({ caption: "" })
+					if (event.t === "raced" || event.t === "theirs") {
+						const { partner } = model
+						const words =
+							event.t === "raced"
+								? racedWords(props, partner, event.by, event.at)
+								: `${event.say} ${partner === null ? "Your turn!" : turnOf(props, partner, event.player)}`
+						return $.evolve({ caption: words }).run(say(words))
+					}
 					if (event.t === "round") {
 						const { missed } = event
 						const { partner } = model
@@ -412,7 +469,15 @@ export const PlayPageNoDeps = Html.component({
 								: skill === null
 									? step
 									: step.run(KeepMiss.make({ skill, missed, ...about }))
-						return sound ? kept.run(PlayCue.make({ cue: "yay", step: 0 })) : kept
+						const cheered = sound ? kept.run(PlayCue.make({ cue: "yay", step: 0 })) : kept
+						if (!event.counts && !keep) return cheered
+						if (!hasRun(props, partner)) return cheered
+						// a miss the camera may only have made up neither ends a run nor makes it longer
+						return missed === null
+							? cheered.run(KeepRun.set(true))
+							: keep
+								? cheered.run(KeepRun.set(false))
+								: cheered
 					}
 					const whose =
 						model.partner && event.t === "asked" && event.say !== ""
@@ -434,14 +499,16 @@ export const PlayPageNoDeps = Html.component({
 					}
 					if (event.t !== "right") return $.evolve({ caption: words }).run(say(words))
 					const count = model.count + 1
-					const step = $.evolve({
+					const drawn = $.evolve({
 						caption: words,
 						count,
 						bursts: [
 							...model.bursts.slice(-3),
 							{ n: count, x: event.x, y: event.y, label: event.label },
 						],
-					}).run(say(words))
+					})
+					// in a race the number comes with whose turn is next
+					const step = words === "" ? drawn : drawn.run(say(words))
 					return sound ? step.run(PlayCue.make({ cue: "pop", step: count % 8 })) : step
 				}
 			}
@@ -459,6 +526,7 @@ export const PlayPageNoDeps = Html.component({
 				checked: $.model.began,
 				told: $.model.told,
 				quiet: $.model.quiet,
+				toBeat: runOf($.reads.done).best,
 			}),
 		ClickedPause: ($) => $.evolve({ paused: true }).run(StopSpeaking.make()).run(focusGoOn),
 		ClickedGoOn: ($) => {
@@ -491,15 +559,17 @@ export const PlayPageNoDeps = Html.component({
 		const questions = playQuestions(props, model.seed)
 		if (questions.length === 0) return Nothing(h)
 		const { seated, reduceMotion } = h.reads.settings
+		const run = hasRun(props, model.partner) ? runOf(h.reads.done) : null
 		if (model.at === "ready")
-			return Ready(h, props, model, { seated, kids: otherKids(h.reads.account) })
-		if (model.at === "over") return Over(h, props, model)
+			return Ready(h, props, model, { seated, run, kids: otherKids(h.reads.account) })
+		if (model.at === "over") return Over(h, props, model, run)
 		const pair =
 			model.partner === null
 				? { first: questions, second: null }
 				: playPair(props, model.partner, model.seed)
 		return Game(h, props, model, pair, {
 			seated,
+			run,
 			calm: reduceMotion || props.pace === "gentle",
 		})
 	},
@@ -532,7 +602,7 @@ const otherKids = (account: AccountState): readonly Kid[] =>
 		: []
 
 /** Who plays: one, or two who take turns. */
-function Players(h: H, model: PlayModel, kids: readonly Kid[]) {
+function Players(h: H, model: PlayModel, kids: readonly Kid[], race: boolean) {
 	const { partner, finding } = model
 	const now = finding ?? (partner === null ? "" : (partner.kid ?? "grown-up"))
 	const choices = [
@@ -540,8 +610,13 @@ function Players(h: H, model: PlayModel, kids: readonly Kid[]) {
 		{ who: "grown-up", words: "With a grown-up" },
 		...kids.map((kid) => ({ who: kid.id, words: `With ${kid.name}` })),
 	]
-	const note =
-		finding !== null
+	const note = race
+		? partner === null
+			? "You take turns with the game. It thinks ahead now and then. Can you?"
+			: partner.kid === null
+				? "Take turns to add. Who lands on the number? For grown-ups: play to get there first, and ask which number they want to leave you."
+				: "The two of you against the game. Take turns, and plan together."
+		: finding !== null
 			? "Finding their lesson..."
 			: partner === null
 				? ""
@@ -572,7 +647,11 @@ function Ready(
 	h: H,
 	props: PlayProps,
 	model: PlayModel,
-	{ seated, kids }: { readonly seated: boolean; readonly kids: readonly Kid[] },
+	{
+		seated,
+		kids,
+		run,
+	}: { readonly seated: boolean; readonly kids: readonly Kid[]; readonly run: Run | null },
 ) {
 	const { spec } = props
 	const how = howTo(spec, seated)
@@ -584,7 +663,12 @@ function Ready(
 		h.h1(spec.title),
 		sx(h.p, undefined, s.how).children(how.touch),
 		model.trouble !== "" && h.p.class("parent-note").attr("role", "alert").children(model.trouble),
-		...Players(h, model, kids),
+		run &&
+			run.best >= A_RUN &&
+			sx(h.p, "play-run", s.run).children(
+				`${run.now >= A_RUN ? `You have ${run.now} right in a row. ` : ""}Your longest run is ${run.best}. Can you get to ${goalPast(run.best)}?`,
+			),
+		...Players(h, model, kids, spec.ask.from === "race"),
 		sx(h.div, "celebrate-actions", s.actions).children(
 			big(h, "Play", PlayMessage.ClickedPlay({ camera: false })).disabled(model.finding !== null),
 			big(h, "Play with the camera", PlayMessage.ClickedPlay({ camera: true }), true).disabled(
@@ -611,7 +695,32 @@ function Ready(
 	)
 }
 
-const Over = (h: H, props: PlayProps, model: PlayModel) =>
+/** How the child's own run stands after a game. */
+const runWords = ({ now, best }: Run, toBeat: number): string => {
+	if (best > toBeat && now === best && best >= A_RUN)
+		return `${now} right in a row: your longest run yet! Next, ${goalPast(best)}?`
+	if (best > toBeat && best >= A_RUN) return `You got ${best} right in a row: your longest run yet!`
+	return now >= A_RUN
+		? `${now} right in a row, and still going. Your longest is ${best}.`
+		: best >= A_RUN
+			? `Your longest run is ${best}. A new one starts with the next question.`
+			: ""
+}
+
+/** How the races went, in a game of them. */
+const raceWords = (props: PlayProps, { partner, races, total }: PlayModel): string => {
+	if (races === null) return ""
+	const [ours, theirs] = races
+	if (partner?.kid === null) {
+		const [first, second] = namesOf(props, partner)
+		return `${first} got there first in ${ours}, and ${second.toLowerCase()} in ${theirs}.`
+	}
+	return ours === 0
+		? "The game got there first each time. Which number could you leave it?"
+		: `You got there first in ${ours} of ${total}.`
+}
+
+const Over = (h: H, props: PlayProps, model: PlayModel, run: Run | null) =>
 	h.div
 		.class("celebrate")
 		.attr("role", "status")
@@ -619,16 +728,27 @@ const Over = (h: H, props: PlayProps, model: PlayModel) =>
 			h.div.class("calm-mark").attr("aria-hidden", "true").children("🌿"),
 			h.h1(
 				model.partner
-					? "You did it together!"
+					? model.races !== null && model.partner.kid === null
+						? "Good game!"
+						: "You did it together!"
 					: `All done${props.name.trim() ? `, ${props.name.trim()}` : ""}!`,
 			),
+			model.races !== null && sx(h.p, "play-races", s.run).children(raceWords(props, model)),
+			run !== null &&
+				runWords(run, model.toBeat) !== "" &&
+				sx(h.p, "play-run", s.run).children(runWords(run, model.toBeat)),
 			model.partner &&
+				model.races === null &&
 				sx(h.p, undefined, s.stars)
 					.attrs({ role: "img", "aria-label": `All ${model.total} stars` })
 					.children("⭐".repeat(model.total)),
 			h.p
 				.class("parent-note")
-				.children(`For grown-ups: ${model.firsts} of ${model.total} right with no misses.`),
+				.children(
+					model.races === null
+						? `For grown-ups: ${model.firsts} of ${model.total} right with no misses.`
+						: "For grown-ups: don't tell the trick. Ask which number is good to leave for the other player, and why.",
+				),
 			sx(h.div, "celebrate-actions", s.actions).children(
 				big(h, "Play again", PlayMessage.ClickedPlayAgain()).ref(AgainRef),
 				big(h, "All done", PlayMessage.ClickedLeave(), true),
@@ -653,7 +773,11 @@ function Game(
 	props: PlayProps,
 	model: PlayModel,
 	{ first, second }: { readonly first: Pair["first"]; readonly second: Pair["second"] | null },
-	{ seated, calm }: { readonly seated: boolean; readonly calm: boolean },
+	{
+		seated,
+		calm,
+		run,
+	}: { readonly seated: boolean; readonly calm: boolean; readonly run: Run | null },
 ) {
 	const { spec } = props
 	const { snap, partner, paused } = model
@@ -682,13 +806,7 @@ function Game(
 				sx(h.p, "prompt-text", s.prompt)
 					.attr("role", "status")
 					.children(snap?.say ?? spec.title),
-				snap &&
-					snap.need > 1 &&
-					sx(h.p, undefined, s.tally).children(
-						snap.aim === "make"
-							? `${Number(snap.got.toFixed(3))} so far`
-							: `${snap.got} of ${snap.need}`,
-					),
+				snap && snap.tally !== "" && sx(h.p, undefined, s.tally).children(snap.tally),
 			),
 			snap &&
 				sx(h.span, undefined, s.rounds)
@@ -708,6 +826,10 @@ function Game(
 								? `⭐ ${snap.stars}/${snap.total}`
 								: `${snap.index + 1}/${snap.total}`,
 					),
+			snap &&
+				run &&
+				run.now >= A_RUN &&
+				sx(h.span, "play-run", s.row).children(`${run.now} in a row`),
 			snap &&
 				!paused &&
 				sx(h.button, undefined, s.voice, kidFocus.ring)
@@ -738,6 +860,7 @@ function Game(
 					spec,
 					questions: first,
 					second,
+					versus: partner?.kid === null,
 					seed: model.seed,
 					calm,
 					camera: model.camera,
@@ -967,6 +1090,8 @@ const s = stylex.create({
 	turn: { margin: 0, fontWeight: 800, color: "var(--kid-purple)" },
 	turnSecond: { color: "var(--kid-blue)" },
 	stars: { margin: 0, fontSize: "2.2rem", lineHeight: 1.3 },
+	run: { margin: 0, fontWeight: 700, color: "var(--kid-purple)", textWrap: "balance" },
+	row: { fontWeight: 700, color: "var(--kid-purple)", whiteSpace: "nowrap" },
 	tally: { margin: 0, fontWeight: 700, color: "var(--kid-purple)" },
 	rounds: { fontWeight: 700, color: "var(--muted-foreground)" },
 	voice: {

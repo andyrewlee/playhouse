@@ -23,6 +23,7 @@ import { standsAlone } from "../course/alone"
 import type { GameSpec } from "../engine/gradegames"
 import { cycle, makeRng, nearNumbers, randInt, shuffle, type Rng } from "../engine/rng"
 import { generateRounds } from "../engine/rounds"
+import { amount, either, fewest, goodMove } from "./adding"
 import type { Pace, Visual } from "../engine/types"
 import { choicesToRead, namesToSay, spokenLine } from "../islands/player/rules"
 import { captionOf, visualLabel } from "../islands/shared/Pic"
@@ -63,6 +64,18 @@ export type Question =
 			readonly say: string
 			readonly target: number
 			readonly values: readonly number[]
+			/** The fewest that make it, when that is what to go for. */
+			readonly fewest?: number | undefined
+			/** The numbers are counts of these parts: with 8, 4 is 1/2. */
+			readonly parts?: number | undefined
+	  }
+	| {
+			readonly aim: "race"
+			readonly say: string
+			readonly start: number
+			readonly target: number
+			readonly values: readonly number[]
+			readonly parts?: number | undefined
 	  }
 	| {
 			readonly aim: "do"
@@ -156,8 +169,12 @@ export function fromRound(round: PlayRound): Question {
 				bins: round.bins.map(item),
 				items: round.items.map(({ bin, ...v }) => ({ ...item(v), bin })),
 			}
-		case "make":
-			return round
+		case "make": {
+			const { fewest: few, ...rest } = round
+			return few ? { ...rest, fewest: fewest(round.target, round.values) } : rest
+		}
+		case "race":
+			return { ...round, start: round.start ?? 0 }
 		case "do":
 			return {
 				aim: "do",
@@ -459,7 +476,7 @@ const tidy = (value: number) => Number(value.toFixed(3))
 
 /** Totals that can be made, each from a few of the values, all different while there are enough. */
 function sums(ask: From<"sums">, rng: Rng, n: number): Question[] {
-	const { values, upTo, unit } = ask
+	const { values, upTo, unit, parts } = ask
 	// tens and ones build a number with tens in it, or there is nothing to learn from its places
 	const places = values.length > 1 && values.every((v, i) => i === 0 || v === values[i - 1]! * 10)
 	const totals = new Set<number>()
@@ -477,10 +494,28 @@ function sums(ask: From<"sums">, rng: Rng, n: number): Question[] {
 	}
 	return out.map((target) => ({
 		aim: "make",
-		say: `Make ${target}${unit === undefined ? "" : ` ${unit}`}.`,
+		say: `Make ${amount(target, parts)}${unit === undefined ? "" : ` ${unit}`}.${ask.fewest ? " Use as few as you can." : ""}`,
 		target,
 		values,
+		...(ask.fewest && { fewest: fewest(target, values) }),
+		parts,
 	}))
+}
+
+/** How much of the way a race may begin along. */
+const HEAD_START = 0.35
+
+/** Races from different places, in each of which whoever goes first can get there first. */
+function races(ask: From<"race">, rng: Rng, n: number): Question[] {
+	const { values, to, start = 0, parts } = ask
+	const step = Math.min(...values)
+	const most = Math.floor(((to - start) * HEAD_START) / step)
+	const starts = Array.from({ length: most + 1 }, (_, i) => tidy(start + i * step))
+	const fair = starts.filter((from) => goodMove(tidy(to - from), values) !== null)
+	const say = `Race to ${amount(to, parts)}! Add ${either(values.map((v) => amount(v, parts)))} each turn. Land on ${amount(to, parts)} to get there first.`
+	return cycle(rng, fair.length > 0 ? fair : starts, n)
+		.toSorted((a, b) => b - a)
+		.map((from) => ({ aim: "race", say, start: from, target: to, values, parts }))
 }
 
 function counts(ask: From<"count">, rng: Rng, n: number): Question[] {
@@ -729,6 +764,8 @@ export function questionsFor(spec: PlaySpec, context: AskContext): Question[] {
 			}
 			case "sums":
 				return sums(ask, rng, want)
+			case "race":
+				return races(ask, rng, want)
 			case "count":
 				return counts(ask, rng, want)
 			case "line-up":

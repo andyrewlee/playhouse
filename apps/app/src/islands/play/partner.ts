@@ -139,6 +139,9 @@ export function pairOf(
 	firstPace: Pace,
 	firstName = "",
 ): Pair {
+	// a race is one question for both, and they take their turns within it
+	if (spec.ask.from === "race")
+		return { first: questionsFor(spec, askFrom(seed, firstPace, firstName)), second: [] }
 	const usual = spec.ask.from === "mine" ? spec.ask.rounds.length : ROUNDS_PER_GAME
 	const each = Math.ceil((spec.rounds ?? Math.min(12, usual)) / 2)
 	if (lesson !== null) {

@@ -15,6 +15,7 @@ import {
 	markDoneAtom,
 	factsAtom,
 	fluencyAtom,
+	keepRunAtom,
 	logAtom,
 	playedAtom,
 	progressAtom,
@@ -59,6 +60,8 @@ export const ClearProgress = UiAtom.share(clearProgressAtom, { name: "ClearProgr
 export const CustomLesson = UiAtom.share(customLessonAtom, { name: "CustomLesson" })
 /** Write-only: `MarkDone.set("k1/1/2/0")` counts a practice game played to the end. */
 export const MarkDone = UiAtom.share(markDoneAtom, { name: "MarkDone" })
+/** Write-only: `KeepRun.set(true)` for a moving game's question right the first time, `false` for a miss. */
+export const KeepRun = UiAtom.share(keepRunAtom, { name: "KeepRun" })
 /** Write-only: `RecordLessonCheck.set({ place, lesson, correct, total })` saves a quick check's score. */
 export const RecordLessonCheck = UiAtom.share(recordLessonCheckAtom, { name: "RecordLessonCheck" })
 /** Write-only: `AddSelfCheck.set({ day, lesson, answers })` saves a grown-up's look back. */

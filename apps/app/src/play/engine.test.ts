@@ -43,6 +43,7 @@ const ROUNDS: Readonly<Record<Aim, PlayRound>> = {
 	},
 	make: { aim: "make", say: "Make 11.", target: 11, values: [3, 5, 2] },
 	do: { aim: "do", say: "Count by fives.", times: 8, from: 5, by: 5 },
+	race: { aim: "race", say: "Race to 11.", start: 0, target: 11, values: [1, 2, 3] },
 }
 
 interface Mix {

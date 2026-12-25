@@ -60,7 +60,8 @@ function allGames(lesson: CourseLesson): MovingGame[] {
 	return [
 		...own,
 		...made([...skillGames(lesson), ...wordGames(lesson)]),
-		...(hasQuestions(lesson) ? made(STYLES) : []),
+		...(hasQuestions(lesson) ? made(isOlder(lesson) ? OLDER_STYLES : STYLES) : []),
+		...made(raceBeside(lesson)),
 	]
 }
 
@@ -70,6 +71,22 @@ const STYLES: readonly Ready[] = PLAY_STYLES.map(({ id, about, spec }) => ({
 	id,
 	about,
 	spec: { ...spec, ask: { from: "lesson" } },
+}))
+
+/** From here on nobody is a bear with a balloon: the same ten ways to play, in space and by night. */
+const OLDER = 4
+const isOlder = (lesson: CourseLesson): boolean => (gradeOfLevel(lesson.level) ?? 0) >= OLDER
+const OLDER_LOOKS: Readonly<Record<string, Partial<PlaySpec>>> = {
+	pop: { title: "Quick pop", look: { on: "bubble", place: "night" } },
+	catch: { look: { hero: "robot", on: "star", place: "space" } },
+	hop: { title: "Star jump", look: { hero: "robot", on: "star", place: "night" } },
+	hold: { title: "Hold steady", look: { on: "card", place: "paper" } },
+	peek: { title: "Near and far", look: { on: "ball", place: "space" } },
+	orbit: { title: "In orbit", look: { on: "ball", place: "space" } },
+}
+const OLDER_STYLES: readonly Ready[] = STYLES.map((style) => ({
+	...style,
+	spec: { ...style.spec, ...OLDER_LOOKS[style.id] },
 }))
 
 /** Before Kindergarten children add within five. */
@@ -105,6 +122,29 @@ const skillGames = (lesson: CourseLesson): readonly Ready[] =>
 				: game,
 	)
 
+const isRace = ({ spec }: Ready) => spec.ask.from === "race"
+/**
+ * The race for each grade, for its math lessons that have none of their own: something to play with a
+ * grown-up, with numbers the grade before has taught.
+ */
+const RACES = [
+	"race-21",
+	"race-21",
+	"race-100",
+	"race-100",
+	"race-fractions",
+	"race-decimals",
+] as const
+const LAST_RACE = "race-zero"
+
+function raceBeside(lesson: CourseLesson): readonly Ready[] {
+	const grade = gradeOfLevel(lesson.level) ?? 0
+	if (grade < 1 || lesson.strand !== "math" || skillGames(lesson).some(isRace)) return []
+	const id = RACES[grade - 1] ?? LAST_RACE
+	return SKILL_GAMES.filter((game) => game.id === id)
+}
+
+const WORD_IDS: ReadonlySet<string> = new Set(WORD_GAMES.map(({ id }) => id))
 const wordGames = (lesson: CourseLesson): readonly Ready[] =>
 	wordsToAsk(wordsBy(lesson)) < ROUNDS_PER_GAME ? [] : WORD_GAMES
 
@@ -116,7 +156,8 @@ const turned = <T>(list: readonly T[], by: number): readonly T[] =>
  * The order a unit's lessons offer the ready games in, by id. Lessons of one unit share their skills, so
  * without this the same game would come first in all of them: each is led by the one that has led the
  * unit least, and has one of the word games, in turn. After it come the skill's own, the words, and the
- * styles from a new place each time.
+ * styles from a new place each time. The words lead every fourth lesson, and never one of math, where a
+ * game is for doing the math.
  */
 function turnsOf(unit: CourseUnit): ReadonlyMap<string, readonly string[]> {
 	const led = new Map<string, number>()
@@ -126,13 +167,17 @@ function turnsOf(unit: CourseUnit): ReadonlyMap<string, readonly string[]> {
 		.forEach((lesson, i) => {
 			const ids = [
 				...skillGames(lesson),
-				...turned(wordGames(lesson), i).slice(0, 1),
+				...turned(wordGames(lesson), i + Math.floor(i / 4)).slice(0, 1),
 				...turned(STYLES, i + 3 * unit.number),
 			].map(({ id }) => id)
-			const least = Math.min(...ids.map((id) => led.get(id) ?? 0))
-			const lead = ids.find((id) => (led.get(id) ?? 0) === least)!
+			const beside = raceBeside(lesson).map(({ id }) => id)
+			const words = ids.find((id) => WORD_IDS.has(id))
+			const others = ids.filter((id) => !WORD_IDS.has(id))
+			const wordy = words !== undefined && lesson.strand !== "math" && i % 4 === 3
+			const least = Math.min(...others.map((id) => led.get(id) ?? 0))
+			const lead = wordy ? words : others.find((id) => (led.get(id) ?? 0) === least)!
 			led.set(lead, least + 1)
-			all.set(lesson.id, [lead, ...ids.filter((id) => id !== lead)])
+			all.set(lesson.id, [lead, ...ids.filter((id) => id !== lead), ...beside])
 		})
 	return all
 }

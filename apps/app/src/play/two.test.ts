@@ -105,6 +105,7 @@ describe("taking turns", () => {
 			},
 			make: { aim: "make", say: "?", target: 5, values: [2, 3] },
 			do: { aim: "do", say: "?", times: 3 },
+			race: { aim: "race", say: "?", target: 7, values: [1, 2] },
 		}
 		for (const you of YOU)
 			for (const aim of AIMS) {

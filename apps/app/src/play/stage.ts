@@ -35,6 +35,8 @@ export const Snap = Schema.Struct({
 	aloud: Schema.String,
 	show: Schema.NullOr(Drawn),
 	aim: Schema.String,
+	/** How far along it is, in words, or "". */
+	tally: Schema.String,
 	got: Schema.Finite,
 	need: Schema.Finite,
 	things: Schema.Array(
@@ -85,6 +87,7 @@ export const snapOf = (play: Play): Snap => {
 		aloud: play.aloud,
 		show: play.show ?? null,
 		aim: play.question?.aim ?? "pick",
+		tally: play.tally,
 		got,
 		need,
 		things: play.things.map((thing) => ({
@@ -144,6 +147,8 @@ export const Stage = Mount.makeStream(
 			questions: Schema.Unknown as unknown as Schema.Codec<readonly Question[]>,
 			/** The second player's questions, when two take turns. */
 			second: Schema.NullOr(Schema.Unknown as unknown as Schema.Codec<readonly Question[]>),
+			/** The second player is a grown-up, to race against. */
+			versus: Schema.Boolean,
 			seed: Schema.Finite,
 			calm: Schema.Boolean,
 			camera: Schema.Boolean,
@@ -153,7 +158,7 @@ export const Stage = Mount.makeStream(
 			checked: Schema.Boolean,
 		},
 	},
-	(node: HTMLElement, { spec, questions, second, seed, calm, camera, seated, checked }) =>
+	(node: HTMLElement, { spec, questions, second, versus, seed, calm, camera, seated, checked }) =>
 		Stream.callback<StageReport>(
 			Effect.fnUntraced(function* (queue) {
 				const send = (report: StageReport) => {
@@ -168,6 +173,7 @@ export const Stage = Mount.makeStream(
 					spec,
 					questions,
 					second: second ?? undefined,
+					versus,
 					seed,
 					width: wide(),
 					calm: calm || still,

@@ -23,6 +23,7 @@ import {
 	type Progress,
 	type Status,
 } from "../engine/progress"
+import { keepRun } from "../engine/run"
 import { addUsed, usedToday } from "../engine/screentime"
 import {
 	DEFAULT_SETTINGS,
@@ -69,6 +70,9 @@ export const setLevelAtom = action<LevelId>((ctx, level) => {
 export const doneAtom = persisted<Record<string, number>>(loadDone, () => {})
 
 export const markDoneAtom = action<string>((ctx, key) => ctx.set(doneAtom, markDone(key)))
+
+/** One more question of a moving game right, or missed (engine/run.ts). */
+export const keepRunAtom = action<boolean>((ctx, right) => ctx.set(doneAtom, keepRun(right)))
 
 // ---- course lessons played to the end
 

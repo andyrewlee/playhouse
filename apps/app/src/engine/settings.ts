@@ -54,7 +54,7 @@ export const DEFAULT_SETTINGS: Settings = {
 
 export const SETTINGS_KEY = "playhouse-settings-v1"
 const KEY = SETTINGS_KEY
-const DONE_KEY = "playhouse-done-v1"
+export const DONE_KEY = "playhouse-done-v1"
 
 function store(): Storage | null {
 	try {

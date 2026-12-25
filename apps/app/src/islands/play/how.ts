@@ -123,6 +123,8 @@ export function howToAnswer(
 			return `${how} Go in order, one after another.`
 		case "make":
 			return `${how} Keep adding until you make the number.`
+		case "race":
+			return `${how.replaceAll("the right one", "the one you want")} Whoever lands on the number exactly gets there first.`
 		case "do":
 			return spec.you === "body"
 				? "Do the move, and count each one."

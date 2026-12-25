@@ -33,7 +33,7 @@ export const SPEEDS = ["slow", "steady", "fast"] as const
 export const SIZES = ["small", "medium", "big"] as const
 export const HOLDERS = ["bubble", "balloon", "card", "cloud", "star", "ball", "none"] as const
 export const PLACES = ["meadow", "sky", "space", "sea", "snow", "night", "paper"] as const
-export const AIMS = ["pick", "every", "order", "sort", "make", "do"] as const
+export const AIMS = ["pick", "every", "order", "sort", "make", "do", "race"] as const
 export const NUMBER_RULES = [
 	"multiples-of",
 	"factors-of",
@@ -65,8 +65,16 @@ export type PlayRound =
 	| { aim: "order"; say: string; items: Visual[] }
 	/** Each thing goes to its place: `bin` is the place's index. */
 	| { aim: "sort"; say: string; bins: Visual[]; items: (Visual & { bin: number })[] }
-	/** Get numbers that add up to exactly the target. */
-	| { aim: "make"; say: string; target: number; values: number[] }
+	/**
+	 * Get numbers that add up to exactly the target, in as few as can be with `fewest`. With `parts` 8 all of
+	 * them are counts of eighths: 4 is shown as 1/2.
+	 */
+	| { aim: "make"; say: string; target: number; values: number[]; fewest?: boolean; parts?: number }
+	/**
+	 * Take turns to add one of the values to the same number, starting at `start` (default 0): whoever lands
+	 * on the target gets there first. A grown-up is the other player, or the game itself is.
+	 */
+	| { aim: "race"; say: string; start?: number; target: number; values: number[]; parts?: number }
 	/** Do it `times` times, counting out loud from `from` (default: one step) by `by` (default 1). */
 	| { aim: "do"; say: string; times: number; from?: number; by?: number; move?: Move }
 
@@ -89,7 +97,16 @@ export type Ask =
 			sort?: boolean
 	  }
 	/** Get numbers of these values that add up to a total, a new one each time and never more than `upTo`. */
-	| { from: "sums"; values: number[]; upTo: number; unit?: string }
+	| {
+			from: "sums"
+			values: number[]
+			upTo: number
+			unit?: string
+			fewest?: boolean
+			parts?: number
+	  }
+	/** Races to `to` by turns, from `start` or a little past it. */
+	| { from: "race"; values: number[]; to: number; start?: number; parts?: number }
 	/** Count on by one of these steps, `times` times, never past `upTo`: a jump, a step or a pop each. */
 	| { from: "count"; by: number[]; upTo: number; times?: number }
 	/** Numbers from `min` to `max`, `step` apart, to get from the smallest up (or `down` from the biggest). */
@@ -177,6 +194,16 @@ export const PlayRoundSchema = Schema.Union([
 		say,
 		target: within(1, 1000, false),
 		values: some(within(0.001, 1000, false), 1, 8),
+		fewest: opt(Schema.Boolean),
+		parts: opt(within(2, 100)),
+	}),
+	Schema.Struct({
+		aim: Schema.Literal("race"),
+		say,
+		start: opt(within(-1000, 1000, false)),
+		target: within(-1000, 1000, false),
+		values: some(within(0.001, 1000, false), 2, 4),
+		parts: opt(within(2, 100)),
 	}),
 	Schema.Struct({
 		aim: Schema.Literal("do"),
@@ -211,6 +238,15 @@ export const AskSchema = Schema.Union([
 		values: some(within(0.001, 1000, false), 1, 6),
 		upTo: within(1, 1000, false),
 		unit: opt(words(12)),
+		fewest: opt(Schema.Boolean),
+		parts: opt(within(2, 100)),
+	}),
+	Schema.Struct({
+		from: Schema.Literal("race"),
+		values: some(within(0.001, 1000, false), 2, 4),
+		to: within(-1000, 1000, false),
+		start: opt(within(-1000, 1000, false)),
+		parts: opt(within(2, 100)),
 	}),
 	Schema.Struct({
 		from: Schema.Literal("count"),
@@ -335,6 +371,28 @@ export const LINE_UP = 5
 const range = (min: number, max: number) =>
 	Array.from({ length: Math.max(0, max - min + 1) }, (_, i) => min + i)
 
+/** The most turns a race may need: more is a chore. */
+const LONGEST_RACE = 60
+
+/** What is wrong with a race: from anywhere on the way there must be a number that fits. */
+function raceProblems(start: number, target: number, values: readonly number[]): string[] {
+	const units = (value: number) => Math.round(value * 1000)
+	const small = Math.min(...values.map(units))
+	const far = units(target) - units(start)
+	if ([...values.map(units), far].some((value) => value % small !== 0))
+		return ["the smallest value has to go evenly into the others and into the way to go"]
+	if (far < 2 * Math.max(...values.map(units)))
+		return ["there must be room for two of the biggest value"]
+	return far / small > LONGEST_RACE
+		? [`it can be at most ${LONGEST_RACE} of the smallest value long`]
+		: []
+}
+/** Fractions are counted in whole parts. */
+const partProblems = (parts: number | undefined, values: readonly number[]): string[] =>
+	parts !== undefined && values.some((value) => !Number.isInteger(value))
+		? ['with "parts", every number is a whole count of them: with parts 8, 4 is 1/2']
+		: []
+
 /** What doesn't fit together in a game that has the right shape, in words an agent can act on. */
 export function problemsWith(spec: PlaySpec): string[] {
 	const out: string[] = []
@@ -370,6 +428,15 @@ export function problemsWith(spec: PlaySpec): string[] {
 		out.push("ask: give a table, or an upTo of 4 or more")
 	if (ask.from === "sums" && Math.min(...ask.values) * 2 > ask.upTo)
 		out.push("ask: upTo must leave room for two of the smallest value")
+	if (ask.from === "sums")
+		out.push(...partProblems(ask.parts, [...ask.values, ask.upTo]).map((it) => `ask: ${it}`))
+	if (ask.from === "race")
+		out.push(
+			...[
+				...raceProblems(ask.start ?? 0, ask.to, ask.values),
+				...partProblems(ask.parts, [...ask.values, ask.to, ask.start ?? 0]),
+			].map((it) => `ask: ${it}`),
+		)
 	if (ask.from === "count" && Math.max(...ask.by) * 2 > ask.upTo)
 		out.push("ask: upTo must leave room for two of the biggest step")
 	if (ask.from === "line-up") {
@@ -390,6 +457,12 @@ export function problemsWith(spec: PlaySpec): string[] {
 			}
 			if (round.aim === "make" && !reaches(round.target, round.values))
 				no(`no mix of ${round.values.join(", ")} adds up to ${round.target}`)
+			if (round.aim === "make")
+				partProblems(round.parts, [...round.values, round.target]).forEach(no)
+			if (round.aim === "race") {
+				raceProblems(round.start ?? 0, round.target, round.values).forEach(no)
+				partProblems(round.parts, [...round.values, round.target, round.start ?? 0]).forEach(no)
+			}
 			if (round.aim === "do" && round.move !== undefined && spec.you !== "body")
 				no('a move only counts when you is "body"')
 			else if (
@@ -613,7 +686,7 @@ export const SKILL_GAMES: readonly SkillGame[] = [
 		["1.NBT.B.2"],
 		{
 			you: "slide",
-			ask: { from: "sums", values: [1, 10], upTo: 60 },
+			ask: { from: "sums", values: [1, 10], upTo: 60, fewest: true },
 			look: { hero: "bear", on: "ball", place: "meadow" },
 		},
 	),
@@ -624,13 +697,13 @@ export const SKILL_GAMES: readonly SkillGame[] = [
 		["2.NBT.A.1"],
 		{
 			you: "steer",
-			ask: { from: "sums", values: [1, 10, 100], upTo: 500 },
+			ask: { from: "sums", values: [1, 10, 100], upTo: 500, fewest: true },
 			look: { hero: "rocket", on: "star", place: "space" },
 		},
 	),
-	skillGame("coins", "Coin grab", "Grab coins that add up to the price.", ["2.MD.C.8"], {
+	skillGame("coins", "Coin grab", "Grab the fewest coins that add up to the price.", ["2.MD.C.8"], {
 		you: "hands",
-		ask: { from: "sums", values: [1, 5, 10, 25], upTo: 99, unit: "cents" },
+		ask: { from: "sums", values: [1, 5, 10, 25], upTo: 99, unit: "cents", fewest: true },
 		look: { on: "ball", place: "paper" },
 	}),
 	skillGame(
@@ -640,8 +713,93 @@ export const SKILL_GAMES: readonly SkillGame[] = [
 		["5.NBT.B.7", "6.NS.B.3"],
 		{
 			you: "slide",
-			ask: { from: "sums", values: [0.1, 0.25, 0.5, 0.05], upTo: 2 },
+			ask: { from: "sums", values: [0.1, 0.25, 0.5, 0.05], upTo: 2, fewest: true },
 			look: { hero: "robot", on: "ball", place: "night" },
+		},
+	),
+	skillGame(
+		"smart-sums",
+		"Smart sums",
+		"Make the number with as few as you can.",
+		["3.NBT.A.2", "3.OA.D.8", "4.OA.A.3"],
+		{
+			you: "steer",
+			ask: { from: "sums", values: [1, 7, 10], upTo: 45, fewest: true },
+			look: { hero: "robot", on: "star", place: "space" },
+		},
+	),
+	skillGame(
+		"fraction-build",
+		"Fraction build",
+		"Make the number from fractions, with as few as you can.",
+		["5.NF.A.1", "5.NF.A.2"],
+		{
+			you: "hands",
+			ask: { from: "sums", values: [1, 2, 3, 4, 6], upTo: 24, fewest: true, parts: 12 },
+			look: { on: "card", place: "paper" },
+		},
+	),
+	skillGame(
+		"race-21",
+		"Race to 21",
+		"Take turns to add 1, 2 or 3. Who lands on 21?",
+		["1.OA.C.5", "1.OA.C.6", "2.OA.B.2"],
+		{
+			you: "hands",
+			things: { path: "still" },
+			ask: { from: "race", values: [1, 2, 3], to: 21 },
+			rounds: 3,
+			look: { on: "star", place: "space" },
+		},
+	),
+	skillGame(
+		"race-100",
+		"Race to 100",
+		"Take turns to add 5, 10 or 20. Who lands on 100?",
+		["2.NBT.B.5", "3.NBT.A.2"],
+		{
+			you: "steer",
+			ask: { from: "race", values: [5, 10, 20], to: 100 },
+			rounds: 3,
+			look: { hero: "rocket", on: "star", place: "space" },
+		},
+	),
+	skillGame(
+		"race-fractions",
+		"Fraction race",
+		"Take turns to add a sixth, a third or a half. Who lands on 3?",
+		["4.NF.B.3", "5.NF.A.1"],
+		{
+			you: "body",
+			ask: { from: "race", values: [1, 2, 3], to: 18, parts: 6 },
+			rounds: 3,
+			look: { place: "night" },
+		},
+	),
+	skillGame(
+		"race-decimals",
+		"Decimal race",
+		"Take turns to add decimals. Who lands on 5?",
+		["4.NF.C.6", "5.NBT.B.7", "6.NS.B.3"],
+		{
+			you: "hands",
+			do: "hold",
+			things: { path: "still" },
+			ask: { from: "race", values: [0.25, 0.5, 0.75], to: 5 },
+			rounds: 3,
+			look: { on: "ball", place: "night" },
+		},
+	),
+	skillGame(
+		"race-zero",
+		"Race past zero",
+		"Start below zero and take turns to add. Who lands on 6?",
+		["6.NS.C.5", "6.NS.C.6", "7.NS.A.1"],
+		{
+			you: "steer",
+			ask: { from: "race", values: [1, 2, 3], to: 6, start: -12 },
+			rounds: 3,
+			look: { hero: "penguin", on: "cloud", place: "snow" },
 		},
 	),
 	skillGame(
@@ -845,7 +1003,8 @@ export const PLAY_BLOCKS = {
 			'fresh questions of a practice game kind: {"from":"skill","skill":{"kind":"add","within":10}}',
 		facts: 'number facts: {"from":"facts","op":"×","table":6,"upTo":10}',
 		numbers: `every number that follows a rule: {"from":"numbers","rule":"multiples-of","of":6,"min":1,"max":60}. Rules: ${NUMBER_RULES.join(", ")}. "makes" asks for pairs that add up to "of". "ofs":[12,18,24] in place of "of" takes a new one each time. Add "sort":true to carry each number to its place instead`,
-		sums: 'numbers that add up to a new total each time: {"from":"sums","values":[1,5,10,25],"upTo":99,"unit":"cents"}',
+		sums: 'numbers that add up to a new total each time: {"from":"sums","values":[1,5,10,25],"upTo":99,"unit":"cents"}. "fewest":true asks for as few as can be, and says how few that was. "parts":8 makes every number a count of eighths, shown as fractions',
+		race: 'taking turns to add to one number, against a grown-up or the game itself: {"from":"race","values":[1,2,3],"to":21,"start":0}. A new start each time, always one that can be won',
 		count: 'counting on by one of these steps: {"from":"count","by":[2,5],"upTo":100,"times":10}',
 		"line-up":
 			'numbers to get in order: {"from":"line-up","min":-10,"max":10,"many":5}. "step" can be 0.5, and "down":true starts from the biggest',
@@ -865,6 +1024,7 @@ export const PLAY_BLOCKS = {
 			],
 		},
 		make: { say: "Make 12.", target: 12, values: [2, 3, 5] },
+		race: { say: "Race to 21! Add 1, 2 or 3.", target: 21, values: [1, 2, 3] },
 		do: { say: "Jump and count by fives.", times: 6, from: 5, by: 5, move: "jump" },
 	},
 	moves: MOVES,

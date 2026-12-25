@@ -314,7 +314,7 @@ describe("FamilySession", () => {
 			...more,
 		})
 		const rounds = Object.entries(movingGame.aims).map(([aim, example]) => ({ aim, ...example }))
-		expect(rounds.length).toBe(6)
+		expect(rounds.length).toBe(7)
 		expect(s.setGames(LESSON.id, [mine(rounds)])).toStartWith("Saved.")
 		expect(parseFamily(fileOf(s)).ok).toBe(true)
 		const { games } = s.getLesson(LESSON.id) as { games: { says: string }[] }

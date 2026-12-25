@@ -21,6 +21,7 @@ import {
 } from "@playhouse/curriculum"
 import { makeRng, shuffle, type Rng } from "../engine/rng"
 import type { Visual } from "../engine/types"
+import { amount, either, goodMove } from "./adding"
 import { spokenQuestion, wordSize, wordsOf, type Item, type Question } from "./questions"
 
 export const HEIGHT = 1000
@@ -152,11 +153,23 @@ export type PlayEvent =
 			/** What went wrong on the way, if anything did. */
 			readonly missed: Missed | null
 			readonly player: number
+			/** It could have gone wrong, and was asked for the first time. */
+			readonly counts: boolean
 	  }
+	/** In a race the game itself has added its number. */
+	| { readonly t: "theirs"; readonly say: string; readonly player: number }
+	/** Somebody landed on the number: a player, or null for the game itself. */
+	| { readonly t: "raced"; readonly by: number | null; readonly at: string }
 	| { readonly t: "nudge"; readonly say: string }
 	/** Marched on to the next one: what was said about the last is over. */
 	| { readonly t: "passed" }
-	| { readonly t: "done"; readonly firsts: number; readonly total: number }
+	| {
+			readonly t: "done"
+			readonly firsts: number
+			readonly total: number
+			/** Races each side got there first in: the first player's (with their partner), and the other's. */
+			readonly races?: readonly [number, number] | undefined
+	  }
 
 /** A question that was got wrong before it was got right. */
 export interface Missed {
@@ -206,6 +219,7 @@ function askedAgain(q: Question, slipped: ReadonlySet<Item>): Question {
 		case "order":
 		case "make":
 		case "do":
+		case "race":
 			return q
 	}
 }
@@ -230,6 +244,10 @@ const GRAVITY = 3300
 const ASK_SECONDS = 1.1
 const CHEER_SECONDS = 1.5
 const NUDGE_SECONDS = 14
+/** The game itself takes this long over its turn in a race, once it has been told what was added. */
+const THEIR_SECONDS = 1.8
+/** How often it adds what is best, race after race. Near the end it always takes the number. */
+const SHARP = [0.2, 0.5, 0.8] as const
 /** Longer for a question with numbers to work out: this much for each digit after the first few. */
 const DIGIT_SECONDS = 2
 const EASY_DIGITS = 3
@@ -261,9 +279,9 @@ const DECIDED_SECONDS = 1.1
 const clamp = (v: number, lo: number, hi: number) => Math.max(lo, Math.min(hi, v))
 const words = (value: number) => String(Number(value.toFixed(3)))
 const wrap = (v: number, size: number) => ((v % size) + size) % size
-const number = (value: number): Item => ({
-	visual: { t: "text", text: words(value) },
-	label: words(value),
+const number = (value: number, parts?: number): Item => ({
+	visual: { t: "text", text: amount(value, parts) },
+	label: amount(value, parts),
 })
 const YES: Item = { visual: { t: "text", text: "yes" }, label: "yes" }
 const NO: Item = { visual: { t: "text", text: "no" }, label: "no" }
@@ -293,6 +311,8 @@ export interface PlayOptions {
 	readonly questions: readonly Question[]
 	/** A second player's own questions: the two take turns, and fill one score together. */
 	readonly second?: readonly Question[] | undefined
+	/** The two race against each other: the second is a grown-up. Two kids race together against the game. */
+	readonly versus?: boolean | undefined
 	readonly seed: number
 	readonly width?: number
 	/** Slower, for "reduce motion" and the gentle pace. */
@@ -347,7 +367,15 @@ export class Play {
 	/** Wrong ones a hint has taken away. */
 	private dropped = new Set<string>()
 	private sum = 0
+	private used = 0
 	private count = 0
+	/** Who adds in turn in a race, null for the game itself, and whose turn it is. */
+	private readonly racers: readonly (number | null)[]
+	private racer = 0
+	private raceTurnAt = 0
+	private readonly races: [number, number] = [0, 0]
+	private readonly calm: boolean
+	private cheers = CHEER_SECONDS
 	private made = 0
 	private slots = 1
 	private waveSpent = false
@@ -367,7 +395,10 @@ export class Play {
 		width = 1600,
 		calm = false,
 		seated = false,
+		versus = false,
 	}: PlayOptions) {
+		this.calm = calm
+		this.racers = second === undefined ? [0, null] : versus ? [0, 1] : [0, null, 1, null]
 		this.seated = seated
 		this.you = spec.you
 		this.does = spec.do ?? "touch"
@@ -464,7 +495,31 @@ export class Play {
 				return { got: this.sum, need: q.target }
 			case "do":
 				return { got: this.count, need: q.times }
+			case "race":
+				return { got: this.sum - q.start, need: q.target - q.start }
 		}
+	}
+
+	/** How far along it is, in words, when there is more than one thing to get. */
+	get tally(): string {
+		const q = this.question
+		if (q === undefined || q.aim === "race") return ""
+		if (q.aim === "make") {
+			const used = q.fewest !== undefined && this.used > 0 ? `, with ${this.used}` : ""
+			return `${amount(this.sum, q.parts)} so far${used}`
+		}
+		const { got, need } = this.progress
+		return need > 1 ? `${got} of ${need}` : ""
+	}
+
+	/** Whose turn it is in a race: a player's, or null for the game's own. */
+	private get adder(): number | null {
+		return this.racers[this.racer] ?? null
+	}
+
+	/** In a race it is the game's own turn. */
+	get theirTurn(): boolean {
+		return this.question?.aim === "race" && this.adder === null
 	}
 
 	/** What to look at besides the things: the question's picture, or the one thing being placed. */
@@ -474,6 +529,11 @@ export class Play {
 		if (q?.aim === "sort" && this.serial) return this.nextOf(q.items)?.visual
 		if (q?.aim === "every" && this.judging) return this.judged(q)?.item.visual
 		if (q?.aim === "do" && this.you === "body") return q.thing
+		if (q?.aim === "race")
+			return {
+				t: "text",
+				text: `${amount(this.sum, q.parts)} → ${amount(q.target, q.parts)}`,
+			}
 		return undefined
 	}
 
@@ -535,10 +595,16 @@ export class Play {
 				const rest = q.target - this.sum
 				return q.values.map((value, i) => ({
 					key: `v${i}`,
-					item: number(value),
+					item: number(value, q.parts),
 					right: Math.abs(rest - value) < 1e-6 || (value < rest && reaches(rest - value, q.values)),
 				}))
 			}
+			case "race":
+				return this.theirTurn
+					? []
+					: q.values
+							.map((value, i) => ({ key: `v${i}`, item: number(value, q.parts), right: true }))
+							.filter((_, i) => q.values[i]! <= q.target - this.sum + 1e-6)
 			case "do":
 				return [
 					{
@@ -569,8 +635,18 @@ export class Play {
 		this.slipped = new Set()
 		this.gone = new Set()
 		this.dropped = new Set()
-		this.sum = 0
+		this.sum = q.aim === "race" ? q.start : 0
+		this.used = 0
 		this.count = 0
+		this.cheers = CHEER_SECONDS
+		if (q.aim === "race") {
+			// two who race each other begin in turn; the game itself never begins
+			this.racer =
+				this.racers.length === 2 && this.racers[1] === null
+					? 0
+					: (this.index % 2) * (this.racers.length / 2)
+			this.turnTo()
+		}
 		this.selected = null
 		this.things = []
 		this.bins = []
@@ -612,6 +688,7 @@ export class Play {
 	private slotsFor(q: Question): number {
 		const all = this.offers().length
 		if (this.you === "body") return all
+		if (q.aim === "race") return this.raceSlots(all)
 		if (q.aim === "pick") return this.you === "slide" ? Math.min(4, all) : all
 		if (q.aim === "order") return all
 		if (this.waves) return Math.min(4, all)
@@ -653,6 +730,11 @@ export class Play {
 	/** Puts what can be got on screen, in the free slots, always with something right among it. */
 	private fill(): void {
 		const offers = this.offers()
+		if (this.theirTurn) {
+			this.things = []
+			this.options = []
+			return
+		}
 		if (this.parade) return this.march(offers)
 		if (this.you === "body") {
 			const q = this.question
@@ -687,7 +769,7 @@ export class Play {
 		const free = Array.from({ length: this.slots }, (_, i) => i).filter(
 			(slot) => !this.things.some((thing) => thing.slot === slot),
 		)
-		for (const slot of shuffle(this.rng, free)) {
+		for (const slot of this.awayFirst(shuffle(this.rng, free))) {
 			const here = new Set(this.things.map((thing) => base(thing.key)))
 			const hasRight = this.things.some((thing) => byKey.get(base(thing.key))?.right)
 			const fresh = offers.filter((offer) => !here.has(offer.key))
@@ -826,7 +908,7 @@ export class Play {
 	}
 
 	/** Where a thing is now, and how big: a line for each path. */
-	private placeAt(thing: Thing): { x: number; y: number; r: number } {
+	private placeAt(thing: Pick<Thing, "slot" | "born">): { x: number; y: number; r: number } {
 		const { width: w, slots: n } = this
 		const { slot } = thing
 		const age = this.time - thing.born
@@ -927,7 +1009,9 @@ export class Play {
 		this.moveHeroes(seconds, input)
 		if (this.phase === "ask" && this.since >= ASK_SECONDS) this.phase = "play"
 		else if (this.phase === "cheer") {
-			if (this.since >= CHEER_SECONDS) this.next()
+			if (this.since >= this.cheers) this.next()
+		} else if (this.phase === "play" && this.theirTurn) {
+			if (this.since >= THEIR_SECONDS) this.addTheirs()
 		} else if (this.phase === "play") {
 			if (this.you === "body") {
 				for (const move of input.moves) this.move(move)
@@ -941,11 +1025,19 @@ export class Play {
 			const work = DIGIT_SECONDS * Math.max(0, digits - EASY_DIGITS)
 			if (this.quiet > said + (this.parade ? MARCH_NUDGE_SECONDS : NUDGE_SECONDS + work)) {
 				this.quiet = 0
-				const say = this.aloud
+				const say = this.reminder
 				this.events.push({ t: "nudge", say: this.parade ? `March along! ${say}` : say })
 			}
 		}
 		return this.flush()
+	}
+
+	/** What is said to somebody who hasn't done anything for a while. */
+	private get reminder(): string {
+		const q = this.question
+		if (q?.aim !== "race") return this.aloud
+		const adds = either(this.offers().map(({ item }) => item.label))
+		return `It's at ${amount(this.sum, q.parts)}. Add ${adds}.`
 	}
 
 	private flush(): PlayEvent[] {
@@ -1096,7 +1188,11 @@ export class Play {
 			const from = slicing && swipe ? hand.from : undefined
 			const thing = this.at(hand.x, hand.y, hand.by === "body" ? 25 : 14, from)
 			if (thing === undefined) continue
-			const stay = hand.stay ?? BODY_TOUCH_SECONDS
+			// in a race everything counts, so a hand still up from the last turn has to mean it
+			const stay = Math.max(
+				hand.stay ?? BODY_TOUCH_SECONDS,
+				this.question?.aim === "race" ? HOLD_SECONDS : 0,
+			)
 			if (this.bins.length > 0) {
 				if (hand.by === "pointer" ? hand.tap : this.holding(thing, dt, stay, touched))
 					this.pickUp(thing, hand.id, hand.by)
@@ -1161,6 +1257,7 @@ export class Play {
 	 * It may wait a while for what is right, but not for ever, or standing still would win every game.
 	 */
 	private chose(hero: Hero, thing: Thing): boolean {
+		if (this.question?.aim === "race") return hero.moved >= this.raceTurnAt
 		const right = this.isRight(thing.key)
 		if (this.waves)
 			return (
@@ -1216,7 +1313,7 @@ export class Play {
 
 	/** What the keyboard, a switch or a screen reader does: gets a thing, or picks it and then its place. */
 	act(key: string): void {
-		if (this.phase !== "play") return
+		if (this.phase !== "play" || this.theirTurn) return
 		if (key.startsWith("bin:")) {
 			const chosen = this.things.find((thing) => thing.key === this.selected)
 			if (chosen) this.place(chosen, Number(key.slice(4)))
@@ -1253,31 +1350,43 @@ export class Play {
 		}
 		const offer = this.offers().find((each) => each.key === base)
 		if (q === undefined || offer === undefined) return
+		if (q.aim === "race") {
+			this.add(q, Number(base.slice(1)), key)
+			return
+		}
+		const told = (value: number) => amount(value, q.aim === "make" ? q.parts : undefined)
 		if (q.aim === "make") {
 			const value = q.values[Number(base.slice(1))]!
 			const total = this.sum + value
 			if (total > q.target + 1e-6) {
-				this.wrongs.push(words(total))
+				this.wrongs.push(told(total))
 				this.miss(
 					key,
 					offer.item.label,
-					`${words(this.sum)} and ${words(value)} is more than ${words(q.target)}.`,
+					`${told(this.sum)} and ${told(value)} is more than ${told(q.target)}.`,
 				)
 				return
 			}
 			this.sum = total
 			if (total < q.target - 1e-6 && !reaches(q.target - total, q.values)) {
 				this.sum = 0
+				this.used = 0
 				this.misses++
-				this.wrongs.push(words(total))
+				this.wrongs.push(told(total))
 				this.events.push({
 					t: "over",
-					say: `${words(total)}. Nothing here makes the rest. Start again from zero.`,
+					say: `${told(total)}. Nothing here makes the rest. Start again from zero.`,
 				})
 				this.after(key)
 				return
 			}
-			this.right(key, offer.item.label, words(total))
+			this.used++
+			const made = Math.abs(total - q.target) < 1e-6 && q.fewest !== undefined
+			this.right(
+				key,
+				offer.item.label,
+				made ? `${told(total)}. ${this.fewestWords(q.fewest!)}` : told(total),
+			)
 			return
 		}
 		if (!offer.right) {
@@ -1300,6 +1409,100 @@ export class Play {
 			return
 		}
 		this.right(key, offer.item.label, offer.item.label)
+	}
+
+	/** How many it took, beside how few it can: something to go for, and never a miss. */
+	private fewestWords(least: number): string {
+		return this.used <= least
+			? `You used ${this.used}. Nobody can do it with fewer!`
+			: `You used ${this.used}. It can be done with ${least}.`
+	}
+
+	/** One turn of a race: the number goes up, and it is the next one's turn, or somebody is there. */
+	private add(q: Extract<Question, { aim: "race" }>, i: number, key: string): void {
+		const by = this.adder
+		const value = q.values[i]!
+		const label = amount(value, q.parts)
+		this.sum = Number((this.sum + value).toFixed(3))
+		const at = amount(this.sum, q.parts)
+		const over = this.sum >= q.target - 1e-6
+		if (by !== null) {
+			const thing = this.things.find((each) => each.key === key)
+			const place = { x: thing?.x ?? this.width / 2, y: thing?.y ?? HEIGHT / 2 }
+			this.events.push({ t: "right", label: `+${label}`, say: "", ...place })
+		}
+		this.things = []
+		this.options = []
+		this.since = 0
+		this.quiet = 0
+		this.version++
+		if (over) {
+			this.phase = "cheer"
+			this.cheers = 2 * CHEER_SECONDS
+			this.races[by === null || (by === 1 && this.racers.length === 2) ? 1 : 0]++
+			this.firsts++
+			this.stars++
+			this.events.push({ t: "raced", by, at })
+			this.events.push({
+				t: "round",
+				first: true,
+				missed: null,
+				player: this.player,
+				counts: false,
+			})
+			return
+		}
+		this.racer = (this.racer + 1) % this.racers.length
+		this.turnTo()
+		if (this.theirTurn) {
+			this.events.push({ t: "nudge", say: `That's ${at}.` })
+			return
+		}
+		this.fill()
+		this.moveThings()
+		if (by === null)
+			this.events.push({ t: "theirs", say: `I add ${label}. That's ${at}.`, player: this.player })
+		else this.ask(`That's ${at}.`, "")
+	}
+
+	/** In a race one place more than there are numbers: where the hero is stays empty. */
+	private raceSlots(offers: number): number {
+		return Math.max(1, offers + (this.you === "steer" || this.you === "slide" ? 1 : 0))
+	}
+
+	/** In a race a number never comes in where the hero already is: going to one is choosing it. */
+	private awayFirst(slots: readonly number[]): readonly number[] {
+		const hero = this.heroes.find(({ player }) => player === this.player)
+		if (this.question?.aim !== "race" || hero === undefined) return slots
+		const away = (slot: number) => {
+			const { x, y } = this.placeAt({ slot, born: this.time })
+			return Math.hypot(x - hero.x, y - hero.y)
+		}
+		return slots.toSorted((a, b) => away(b) - away(a))
+	}
+
+	/** The turn in a race goes to whoever is next. */
+	private turnTo(): void {
+		const who = this.adder
+		this.raceTurnAt = this.time
+		this.here = null
+		this.slots = this.raceSlots(this.offers().length)
+		if (who === null || who === this.player) return
+		this.player = who
+		this.heroes = []
+	}
+
+	/** The game itself adds: what is best now and then, more often in each race. */
+	private addTheirs(): void {
+		const q = this.question
+		if (q?.aim !== "race") return
+		const left = Number((q.target - this.sum).toFixed(3))
+		const fit = q.values.filter((value) => value <= left + 1e-6)
+		const last = fit.find((value) => Math.abs(value - left) < 1e-6)
+		const sharp = SHARP[Math.min(this.index, SHARP.length - 1)]! * (this.calm ? 0.5 : 1)
+		const best = this.rng() < sharp ? goodMove(left, q.values) : null
+		const value = last ?? best ?? fit[Math.floor(this.rng() * fit.length)]!
+		this.add(q, q.values.indexOf(value), "")
 	}
 
 	private right(key: string, label: string, say: string): void {
@@ -1329,6 +1532,7 @@ export class Play {
 		}
 		this.since = 0
 		const first = this.misses === 0
+		if (say.length > SPOKEN_LETTERS) this.cheers = 2 * CHEER_SECONDS
 		const { again, chose } = this.turn!
 		if (first && !again) this.firsts++
 		if (!again) this.stars++
@@ -1346,7 +1550,8 @@ export class Play {
 				again: true,
 				chose: missed.chose,
 			})
-		this.events.push({ t: "round", first, missed, player: this.player })
+		const counts = !again && q.aim !== "do"
+		this.events.push({ t: "round", first, missed, player: this.player, counts })
 	}
 
 	/** One of a question's several things was given a wrong answer. */
@@ -1410,7 +1615,13 @@ export class Play {
 		this.things = []
 		this.options = []
 		this.version++
-		this.events.push({ t: "done", firsts: this.firsts, total: this.total })
+		const raced = this.races[0] + this.races[1] > 0
+		this.events.push({
+			t: "done",
+			firsts: this.firsts,
+			total: this.total,
+			...(raced && { races: this.races }),
+		})
 	}
 
 	/** The screen changed shape. */

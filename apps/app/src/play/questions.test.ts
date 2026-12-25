@@ -301,6 +301,18 @@ describe("made questions", () => {
 		}
 	})
 
+	test("every math lesson from Grade 1 has a race for two, and no word game leads one", () => {
+		for (const lesson of COURSE.lessons.values()) {
+			if (lesson.strand !== "math" || !lesson.level.startsWith("g")) continue
+			const games = movingGames(lesson)
+			expect([lesson.id, games.filter(({ spec: { ask } }) => ask.from === "race").length]).toEqual([
+				lesson.id,
+				1,
+			])
+			expect([lesson.id, games[0]?.spec.ask.from]).not.toEqual([lesson.id, "words"])
+		}
+	}, 30_000)
+
 	test("no lesson's game is over at once", () => {
 		const thin: string[] = []
 		for (const lesson of COURSE.lessons.values()) {
