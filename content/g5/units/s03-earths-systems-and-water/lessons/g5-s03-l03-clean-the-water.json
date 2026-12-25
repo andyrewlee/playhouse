@@ -163,9 +163,9 @@
         "type": "choose",
         "say": "Why do people put old oyster shells in New York Harbor?",
         "options": [
-          { "text": "To make the water salty" },
+          { "text": "So the shells can soak up the dirt" },
           { "text": "So baby oysters have something hard to settle on" },
-          { "text": "To hide them" }
+          { "text": "So people can eat oysters from the harbor again" }
         ],
         "answer": 1,
         "hints": [

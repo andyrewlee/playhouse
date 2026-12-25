@@ -134,7 +134,7 @@
         "say": "How did the dams on the Elwha River hurt salmon?",
         "options": [
           { "text": "They made the river too fast" },
-          { "text": "They added too many salmon" },
+          { "text": "The electricity got into the water and hurt the fish" },
           { "text": "They blocked the way to where salmon lay eggs" }
         ],
         "answer": 2,
@@ -157,7 +157,7 @@
         "say": "Two sources disagree. What is the best next step?",
         "options": [
           { "text": "Pick the one you like" },
-          { "text": "Give up" },
+          { "text": "Use the number halfway between them" },
           { "text": "Look for a third source and see who measured" }
         ],
         "answer": 2,
@@ -168,7 +168,7 @@
         "say": "The dams are gone. Why do scientists still count the fish?",
         "options": [
           { "text": "To find out if the plan is working" },
-          { "text": "Because they forgot to stop" },
+          { "text": "To decide where to put the dams back" },
           { "text": "To catch them all" }
         ],
         "answer": 0,

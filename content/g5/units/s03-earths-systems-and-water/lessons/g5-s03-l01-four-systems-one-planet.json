@@ -166,7 +166,7 @@
       {
         "type": "choose",
         "say": "All the trees on a hill are cut down. What is likely to happen in a big rain?",
-        "options": [{"text": "Soil washes into the stream"}, {"text": "The hill gets taller"}, {"text": "The air disappears"}],
+        "options": [{"text": "Soil washes into the stream"}, {"text": "The soil dries out and stays where it is"}, {"text": "The rain soaks in faster than before"}],
         "answer": 0,
         "hints": ["What were the roots doing?", "With nothing to hold it, the soil goes where the water goes."]
       },
