@@ -77,7 +77,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read What the Plate Remembers and The Woman Who Measured the Stars before this game. Keep them nearby, so your child can look back. Your child spots the help that replaces reading, picks the cheapest help that works, names the poem's speaker, explains why Leavitt's stars mattered and sorts writing by its time frame.",
     "screens": [
       {
@@ -86,86 +86,86 @@
         "show": {"text": "Free: reread, read on, paraphrase. 1 coin: one question. 2 coins: hear it read. 3 coins: talk it through."}
       },
       {
-        "type": "choose",
-        "say": "Which help could you use and still not have read the text yourself?",
-        "options": [
-          {"text": "The footnotes printed in the book"},
-          {"text": "A dictionary"},
-          {"text": "A friend's summary of the whole text"}
+        "type": "order",
+        "say": "You're stuck on a line. Put these helps in order, from the cheapest to the one that costs most.",
+        "items": [
+          {"text": "Reread the line and the note under the title."},
+          {"text": "Look up one word."},
+          {"text": "Hear the stanza read aloud, then reread it."},
+          {"text": "Talk the passage through with a grown-up."}
         ],
-        "answer": 2,
         "hints": [
-          "Which help does the reading for you?",
-          "Footnotes and dictionaries help you read. Does a summary?"
-        ],
-        "praise": "Yes. A summary replaces your reading; the others support it."
+          "Which one is free?",
+          "Which ones help with one word, one stanza or a whole passage?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Priya rereads the poem's first stanza twice and still doesn't know what a sheet of glass full of stars could be. She has read the subtitle. What should she try next?",
-        "options": [
-          {"text": "Spend 3 coins to talk through the whole poem."},
-          {"text": "Read on into the biography, which may explain it for free, or spend 1 coin to ask what a photographic plate is."},
-          {"text": "Skip the poem."}
-        ],
+        "say": "Priya has reread the first stanza and the subtitle. She still can't picture stars in a sheet of glass. What is her best next step?",
+        "options": [{"text": "Pay 3 coins to talk through the poem."}, {"text": "Skip to the last stanza and guess."}, {"text": "Ask a friend for a summary."}, {"text": "Read the biography, which describes glass plates."}],
+        "answer": 3,
+        "hints": [
+          "Has she used up the free fixes yet?",
+          "Which step could answer her exact question and still leave the reading to her?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which line proves best that the speaker is a photograph?",
+        "options": [{"text": "\"I know whose eyes found that star first.\""}, {"text": "\"pressed flat in a sheet of glass\""}, {"text": "\"She wrote the numbers down in careful columns.\""}, {"text": "\"slow as the chest of someone sleeping\""}],
         "answer": 1,
         "hints": [
-          "She has tried rereading and the subtitle. What is the next cheapest step?",
-          "Could the other text answer her question?"
-        ],
-        "praise": "Right. Reading on is free, and one exact question is cheap."
+          "Which lines could a person say?",
+          "Which line tells what the speaker is made of?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Who is the speaker in What the Plate Remembers?",
-        "options": [
-          {"text": "Henrietta Swan Leavitt"},
-          {"text": "A glass photograph of the night sky"},
-          {"text": "Edwin Hubble"}
-        ],
-        "answer": 1,
-        "hints": [
-          "Reread the line in italics under the title.",
-          "Who says it has a number penciled on its paper sleeve?"
-        ],
-        "praise": "Yes. An object speaking is one thing that puts a poem at the high end."
-      },
-      {
-        "type": "choose",
-        "say": "Why did it matter that all the stars in the Small Magellanic Cloud are about the same distance from Earth?",
-        "options": [
-          {"text": "A star there that looked brighter really was brighter, so she could link true brightness to the length of its rhythm."},
-          {"text": "It made the cloud easier to photograph."},
-          {"text": "It proved the cloud was inside our galaxy."}
-        ],
+        "say": "The poem says men \"used her columns as a measuring tape\". What does the biography say this measuring tape was?",
+        "options": [{"text": "Her rule that links a star's rhythm to its true brightness"}, {"text": "A long ruler kept at the observatory"}, {"text": "A list of the brightest stars"}, {"text": "The distance between two glass plates"}],
         "answer": 0,
         "hints": [
-          "If two stars are the same distance away, what explains why one looks brighter?",
-          "Reread the paragraph that begins It might sound like a small detail."
-        ],
-        "praise": "Right. Same distance meant a fair comparison, and that gave astronomers a ruler."
+          "What did astronomers work out with her numbers?",
+          "What pattern did she notice in the steady stars?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two stars in the Small Magellanic Cloud have different rhythms. Star A takes 5 days and star B takes 30 days. What does Leavitt's rule tell you?",
+        "options": [{"text": "Star A is closer to Earth."}, {"text": "Star B is farther from Earth."}, {"text": "Star B is truly brighter."}, {"text": "Star A is truly brighter."}],
+        "answer": 2,
+        "hints": [
+          "How does the length of a cycle change as the stars get brighter?",
+          "If all the stars there are about equally far away, can distance explain the difference?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "\"Hers, for a long time, was small print.\" Which detail in the biography supports this line best?",
+        "options": [{"text": "She worked with thousands of glass plates."}, {"text": "A mathematician wanted to nominate her and didn't know that she had died."}, {"text": "One telescope was in Peru."}, {"text": "She published her finding in 1912."}],
+        "answer": 1,
+        "hints": [
+          "What does small print say about how well known a person is?",
+          "Which detail shows that even people who admired her knew little about her?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Is each writing job quick or extended?",
-        "bins": [{"text": "Quick: one sitting or a day or two"}, {"text": "Extended: weeks, with research and revision"}],
+        "say": "How much time does each piece of writing deserve?",
+        "bins": [{"text": "Quick, in a day or two"}, {"text": "Extended, over weeks"}],
         "items": [
-          {"text": "A museum label about Leavitt for visitors your age", "bin": 0},
-          {"text": "A lab conclusion about which paper towel absorbs the most water", "bin": 0},
-          {"text": "A biographical sketch of a grandparent, built from interviews", "bin": 1},
-          {"text": "A speech for a school assembly, practiced and revised", "bin": 1}
+          {"text": "What a graph of your data shows", "bin": 0},
+          {"text": "Why one answer in math makes sense", "bin": 0},
+          {"text": "What a poem's last line suggests", "bin": 0},
+          {"text": "The life of a neighbor, from interviews", "bin": 1},
+          {"text": "A speech you practice and revise", "bin": 1}
         ],
         "hints": [
-          "Does the job need interviews, a practice run or time to revise?",
-          "The sketch needs interviews and the speech needs practice. What about the other two?"
-        ],
-        "praise": "Good sorting. A writing routine has both kinds every week."
+          "Can you write it from what you already have in front of you?",
+          "Does it need an interview, a reader's comments or a rehearsal?"
+        ]
       },
-      {
-        "type": "done",
-        "say": "You spent your help where it counted and planned your writing!",
-        "offscreen": "Pick a hard book for this week. Forecast its cost in coins, then log what you really spent after each session."
-      }
+      {"type": "done", "say": "You spent your help where it counted and planned your writing.", "offscreen": "Pick a hard book for this week. Forecast its cost in coins, then log what you really spent after each session."}
     ]
   }
 }

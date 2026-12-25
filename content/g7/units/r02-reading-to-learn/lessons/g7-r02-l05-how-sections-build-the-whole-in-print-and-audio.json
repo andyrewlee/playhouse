@@ -75,7 +75,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read Holding Back the Sea and perform The Night the Sea Came In before this game. Keep them nearby, so your child can look back. Your child names a section's job, orders the article's sections, sorts details by which version gives them and explains choices the radio documentary makes.",
     "screens": [
       {
@@ -84,102 +84,89 @@
         "show": {"text": "Sections build the whole. Media shape the story."}
       },
       {
-        "type": "choose",
-        "say": "What job does the section A fight over the Eastern Scheldt do for the whole article?",
-        "options": [
-          {"text": "It describes the night of the flood."},
-          {"text": "It adds a complication: the dam would harm sea life, so a compromise barrier was built."},
-          {"text": "It explains what a spring tide is."}
+        "type": "place",
+        "say": "Match each part of the article with its job.",
+        "items": [
+          {"text": "Land below sea level"},
+          {"text": "The night the dikes broke"},
+          {"text": "A plan to shorten the coast"},
+          {"text": "A fight over the Eastern Scheldt"}
         ],
-        "answer": 1,
+        "spots": [{"text": "solution"}, {"text": "complication"}, {"text": "sets up"}, {"text": "problem"}],
+        "answer": [2, 3, 0, 1],
         "hints": [
-          "Which section tells about the night of the flood? Is it this one?",
-          "What went wrong with the plan in this section, and how was it solved?"
-        ],
-        "praise": "Yes. That section complicates the plan and develops the idea of balancing safety with nature."
+          "Which part does a reader need before the storm makes sense?",
+          "Which part shows that the answer brought trouble of its own?"
+        ]
       },
       {
-        "type": "order",
-        "say": "Put the parts of the article in the order the author built them.",
-        "items": [
-          {"text": "Sets up: much of the country lies below sea level."},
-          {"text": "Problem: the 1953 storm breaks the dikes."},
-          {"text": "Solution: the Delta Committee's plan."},
-          {"text": "Complication: the fight over the Eastern Scheldt."},
-          {"text": "Result: the Maeslant Barrier and work still ahead."}
-        ],
+        "type": "choose",
+        "say": "An editor cuts A fight over the Eastern Scheldt. Which idea disappears from the article?",
+        "options": [{"text": "The storm killed many people."}, {"text": "The coast was made shorter."}, {"text": "The sea may rise in the future."}, {"text": "Safety had to be balanced with nature and people's jobs."}],
+        "answer": 3,
         "hints": [
-          "What must a reader know before anything else?",
-          "A plan comes after a problem. A complication comes after a plan."
-        ],
-        "praise": "Well done. Each part leads to the next: setup, problem, solution, complication, result."
+          "Who protested in that section, and why?",
+          "Which of these ideas is in some other section too?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why does the article put the flood before the Delta Committee?",
+        "options": [{"text": "Floods are more exciting than committees."}, {"text": "The flood is the reason the committee was formed."}, {"text": "The committee was formed before the flood."}, {"text": "The article is in order of importance."}],
+        "answer": 1,
+        "hints": [
+          "When was the committee formed?",
+          "Would the bold plan make sense if you hadn't read about the night of the storm?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Which version gives this detail?",
-        "bins": [{"text": "Only the article"}, {"text": "Only the radio documentary"}],
+        "say": "Where can you get each one?",
+        "bins": [{"text": "Only the article"}, {"text": "Only the radio show"}, {"text": "Both"}],
         "items": [
-          {"text": "The 10,000-year safety standard", "bin": 0},
-          {"text": "The Maeslant Barrier protects Rotterdam", "bin": 0},
-          {"text": "A survivor remembers water coming up the stairs", "bin": 1},
-          {"text": "The groan and thud of a gate sliding shut", "bin": 1}
+          {"text": "The dam would have killed the oysters.", "bin": 0},
+          {"text": "One storm in 10,000 years", "bin": 0},
+          {"text": "A father's words on the stairs", "bin": 1},
+          {"text": "Slow music after sad news", "bin": 1},
+          {"text": "The barrier has 62 steel gates.", "bin": 2},
+          {"text": "The storm came in January 1953.", "bin": 2}
         ],
         "hints": [
-          "Which details are numbers and plans? Which are voices and sounds?",
-          "Anna and the gate sound are heard, not read. The safety standard and Rotterdam are explained."
-        ],
-        "praise": "Nice sorting. The article gives facts and plans; the radio gives voices and sounds."
+          "Which ones do you hear in a voice or a sound?",
+          "Did the narrator or the engineer mention any of the article's facts?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why does the radio documentary have three seconds of silence right before the line about how many people died?",
-        "options": [
-          {"text": "So listeners wait and feel the weight of the loss."},
-          {"text": "Because the narrator forgot the number."},
-          {"text": "To give the exact number of people who died."}
-        ],
+        "say": "The radio script says \"more than eighteen hundred people.\" The article says 1,836. What is the best reason for the difference?",
+        "options": [{"text": "A listener can take in a round number at once, but a reader can stop and study an exact one."}, {"text": "The radio makers didn't know the number."}, {"text": "The article made the number larger."}, {"text": "Radio is not allowed to give exact numbers."}],
         "answer": 0,
         "hints": [
-          "Does the radio version give an exact number? Listen to the line again.",
-          "How did you feel during the silence, and right after it?"
-        ],
-        "praise": "Exactly. The delivery, not just the words, gives the line its impact."
+          "Can a listener go back and look at the number?",
+          "What would a student writing a report need?"
+        ]
       },
       {
         "type": "choose",
-        "say": "How does the ending of the radio documentary differ from the ending of the article?",
-        "options": [
-          {"text": "Both end with the Maeslant Barrier's computer."},
-          {"text": "The radio returns to Anna feeling safe; the article ends with facts and a warning that the work is never finished."},
-          {"text": "The radio ends with the death toll; the article ends with Anna."}
-        ],
-        "answer": 1,
-        "hints": [
-          "Who speaks last in the radio documentary?",
-          "Find the sentence that begins Yet in the article's last section."
-        ],
-        "praise": "Right. The radio makes a circle back to one person; the article looks ahead to the future."
-      },
-      {
-        "type": "choose",
-        "say": "Which job does the article do better than the radio documentary?",
-        "options": [
-          {"text": "Making you hear the storm."},
-          {"text": "Letting you hear a survivor's voice."},
-          {"text": "Giving facts and numbers you can reread and compare."}
-        ],
+        "say": "You move the three seconds of silence to after Pieter's lines about the gates. What does the show lose?",
+        "options": [{"text": "The facts about the barrier"}, {"text": "The sound of the storm"}, {"text": "The moment that makes listeners feel the weight of the deaths"}, {"text": "Anna's memory of the attic"}],
         "answer": 2,
         "hints": [
-          "Can you hear sounds or voices in print?",
-          "What can a reader do with a page that a listener can't easily do?"
-        ],
-        "praise": "Yes. Print lets you slow down, reread and compare; audio makes you feel."
+          "What does the narrator say right after the silence now?",
+          "What do you feel while you wait?"
+        ]
       },
       {
-        "type": "done",
-        "say": "You showed how the sections build the article and how print and sound tell the same story differently!",
-        "offscreen": "Listen to a short news story on the radio or a podcast with your grown-up. Say one thing the sound added and one thing an article would include."
-      }
+        "type": "choose",
+        "say": "Which ending matches its version?",
+        "options": [{"text": "The article ends with a survivor who sleeps well."}, {"text": "The article ends by looking ahead, and the radio show ends with one person's peace."}, {"text": "The radio show ends with plans for the next century."}, {"text": "Both end with a warning about rising seas."}],
+        "answer": 1,
+        "hints": [
+          "Who speaks last on the radio?",
+          "What does the sentence that starts with \"Yet\" say about the work?"
+        ]
+      },
+      {"type": "done", "say": "You showed how the sections build the article and how print and sound tell the same story differently.", "offscreen": "Listen to a short news story on the radio or a podcast with your grown-up. Say one thing the sound added and one thing an article would include."}
     ]
   }
 }

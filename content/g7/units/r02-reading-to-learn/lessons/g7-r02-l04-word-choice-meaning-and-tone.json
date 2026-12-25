@@ -79,7 +79,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read Life Without Sunlight together before this game. Keep it nearby, so your child can look back. Your child works out a technical word from its clue, explains a figurative phrase, sorts words by type, picks the word with the strongest feeling and names the article's tone.",
     "screens": [
       {
@@ -89,102 +89,82 @@
       },
       {
         "type": "choose",
-        "say": "What does chemosynthesis mean in the article?",
-        "options": [
-          {"text": "Making food from chemicals instead of from light."},
-          {"text": "A chemical that smells like rotten eggs."},
-          {"text": "Water heated by hot rock deep in the crust."}
-        ],
+        "say": "Chemo- has to do with chemicals. Photo- has to do with light. Plants use photosynthesis. What is the difference at the vents?",
+        "options": [{"text": "Vent bacteria get the energy to make food from chemicals."}, {"text": "Vent bacteria use heat to cook their food."}, {"text": "Vent bacteria need more light than plants do."}, {"text": "Vent bacteria make chemicals and not food."}],
         "answer": 0,
         "hints": [
-          "Find the word in Food from chemicals. What comes right after the colon?",
-          "Synthesis means putting together. What do the bacteria put together, and from what?"
-        ],
-        "praise": "Yes. The author defined it right after the colon, and the word parts back you up."
-      },
-      {
-        "type": "choose",
-        "say": "What does the author mean by calling the deep seafloor a barren desert?",
-        "options": [
-          {"text": "It is covered in sand and very hot."},
-          {"text": "Scientists thought almost nothing could live there."},
-          {"text": "It has no water."}
-        ],
-        "answer": 1,
-        "hints": [
-          "Is the seafloor really sandy and dry? So is this literal or figurative?",
-          "What is a desert like for living things? How did scientists picture deep-sea life?"
-        ],
-        "praise": "Right. The comparison shows how empty of life the deep sea was thought to be."
+          "What does \"synthesis\" mean in both words?",
+          "What can't reach the bottom of the sea?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Is it a technical word, figurative language or a word chosen mostly for its feeling?",
-        "bins": [{"text": "Technical"}, {"text": "Figurative"}, {"text": "Feeling (connotation)"}],
+        "say": "What kind of word is each one, as the article uses it?",
+        "bins": [{"text": "Technical term"}, {"text": "Figurative"}, {"text": "Plain fact with a strong feeling"}],
         "items": [
-          {"text": "hydrothermal", "bin": 0},
           {"text": "symbiosis", "bin": 0},
-          {"text": "an oasis", "bin": 1},
-          {"text": "drifted down from above like snow", "bin": 1},
-          {"text": "barren", "bin": 2},
-          {"text": "crushing", "bin": 2}
+          {"text": "hydrothermal", "bin": 0},
+          {"text": "an oasis on the seafloor", "bin": 1},
+          {"text": "falling like snow", "bin": 1},
+          {"text": "crushing pressure", "bin": 2},
+          {"text": "life can thrive", "bin": 2}
         ],
         "hints": [
-          "Technical words belong to science. Figurative phrases compare one thing to something else. Feeling words add emotion to a plain meaning.",
-          "Is there a real oasis or real snow down there? Is there a plainer word for barren or crushing?"
-        ],
-        "praise": "Nice sorting. You named what kind of work each word does."
+          "Would a scientist need this exact word?",
+          "Is one thing being called another? Or could a calmer word give the same fact?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which word gives the strongest feeling that vent life is doing well, not just staying alive?",
-        "options": [
-          {"text": "live"},
-          {"text": "survive"},
-          {"text": "thrive"}
-        ],
+        "say": "The tube worm's \"bright red plume\" could confuse a reader who knows plumes of smoke. Which clue in the sentence settles it?",
+        "options": [{"text": "bright red"}, {"text": "the same substance that makes our blood red"}, {"text": "the feathery tip that sticks out of its tube"}, {"text": "the giant tube worm"}],
         "answer": 2,
         "hints": [
-          "Which word means just staying alive?",
-          "Which word means growing strong and doing very well?"
-        ],
-        "praise": "Exactly. Thrive makes the vent life sound rich and successful."
+          "Which words tell you what a plume is and where it is?",
+          "Which words tell only its color?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which word best describes the tone of Life Without Sunlight?",
-        "options": [
-          {"text": "Bored"},
-          {"text": "Angry"},
-          {"text": "Amazed"}
-        ],
+        "say": "Why does the author write \"barren desert\" just before the part called An oasis?",
+        "options": [{"text": "To explain that the seafloor is made of sand"}, {"text": "To make the crowd of life seem more surprising"}, {"text": "To show that the water is warm"}, {"text": "To prove that the scientists had been careless"}],
+        "answer": 1,
+        "hints": [
+          "What does a traveler in a desert expect to see? What is an oasis?",
+          "What would be lost if the oasis came first?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "\"They expected rocks. They found a garden.\" Which rewrite keeps the facts but loses the surprise?",
+        "options": [{"text": "They expected stones. They found a jungle."}, {"text": "They expected nothing. They found everything."}, {"text": "They were looking for rocks, and a garden was waiting."}, {"text": "They found animals, which they had not expected."}],
+        "answer": 3,
+        "hints": [
+          "Which rewrites still set two opposite things side by side?",
+          "Read each one aloud. Which one sounds flat?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which change would make the tone of the last sentence more careful? \"proof that life does not always need the sun\"",
+        "options": [{"text": "proof to amazing proof"}, {"text": "life to all life"}, {"text": "proof to evidence"}, {"text": "the sun to sunlight"}],
         "answer": 2,
         "hints": [
-          "Look at phrases like strangest of all, even more dramatic and something far stranger.",
-          "How does the author seem to feel about the discovery: uninterested, upset or full of wonder?"
-        ],
-        "praise": "Yes. Words like garden, oasis and far stranger create a tone of wonder."
+          "Which word claims to settle the question for good?",
+          "Which swap leaves room for doubt?"
+        ]
       },
       {
         "type": "choose",
-        "say": "The author writes: They expected rocks. They found a garden. What does this word choice do?",
-        "options": [
-          {"text": "It sets up a surprise: lifeless rocks were expected, but they found something full of life."},
-          {"text": "It shows that the scientists were gardeners."},
-          {"text": "It explains how hydrothermal vents form."}
-        ],
+        "say": "A report says, \"Black smokers are underwater fires that puff out smoke.\" What went wrong?",
+        "options": [{"text": "The writer took a figurative name literally."}, {"text": "The writer used a technical term the wrong way round."}, {"text": "The writer chose words with too much feeling."}, {"text": "Nothing. The article says the same."}],
         "answer": 0,
         "hints": [
-          "Is a garden literal here? What is a garden full of?",
-          "How are rocks and a garden opposites?"
-        ],
-        "praise": "Well done. Two short, matched sentences turn the discovery into a surprise."
+          "What does the article say the \"smoke\" really is?",
+          "Could anything burn like that under so much water?"
+        ]
       },
-      {
-        "type": "done",
-        "say": "You worked out tricky words and showed how word choice shapes meaning and tone!",
-        "offscreen": "Find an ad or a menu at home. Pick one word chosen to make you feel something, and say a plainer word the writer could have used."
-      }
+      {"type": "done", "say": "You worked out tricky words and showed how word choice shapes meaning and tone.", "offscreen": "Find an ad or a menu at home. Pick one word chosen to make you feel something, and say a plainer word the writer could have used."}
     ]
   }
 }

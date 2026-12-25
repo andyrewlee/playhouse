@@ -78,7 +78,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read Giant Leaps and The Price of the Moon together before this game. Keep them nearby, so your child can look back. Your child finds a fact both authors use, matches framing words to each author, sorts evidence by which author stresses it and explains how the authors read the robot probes differently.",
     "screens": [
       {
@@ -87,87 +87,83 @@
         "show": {"text": "Same facts, different evidence, different framing"}
       },
       {
-        "type": "choose",
-        "say": "Which fact do both authors use?",
-        "options": [
-          {"text": "About 400,000 people worked on Apollo."},
-          {"text": "The Earthrise photo helped inspire Earth Day."},
-          {"text": "Ralph Abernathy led a protest near the launch site."}
+        "type": "sort",
+        "say": "Who uses each fact?",
+        "bins": [{"text": "Only Reyes"}, {"text": "Only Marsh"}, {"text": "Both"}],
+        "items": [
+          {"text": "The Earthrise photograph", "bin": 0},
+          {"text": "How the Moon probably formed", "bin": 0},
+          {"text": "The canceled Moon landings", "bin": 1},
+          {"text": "Tang was in stores first", "bin": 1},
+          {"text": "About 400,000 workers", "bin": 2},
+          {"text": "Computer chips", "bin": 2}
         ],
+        "hints": [
+          "Which facts show a gift from Apollo? Which show a cost or a limit?",
+          "Which ones did you find in both texts, even if they sound different?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Reyes writes \"only about 4 cents of every dollar.\" Marsh writes \"a larger share than the agency has received in any year since.\" How can both be true?",
+        "options": [{"text": "They compare the same share with different things."}, {"text": "They are writing about different years."}, {"text": "One of them rounded the number the wrong way."}, {"text": "Four cents and 4 percent are different amounts."}],
         "answer": 0,
         "hints": [
-          "Which of these appears only in Giant Leaps? Which appears only in The Price of the Moon?",
-          "Look for a number that shows up in both texts."
-        ],
-        "praise": "Yes. Both authors use that number, but they use it to make different points."
-      },
-      {
-        "type": "sort",
-        "say": "Which author framed the fact this way?",
-        "bins": [{"text": "Daniel Reyes"}, {"text": "Helen Marsh"}],
-        "items": [
-          {"text": "only about 4 cents of every dollar", "bin": 0},
-          {"text": "returned less than a pound", "bin": 0},
-          {"text": "a larger share than the agency has received in any year since", "bin": 1},
-          {"text": "without risking a single human life", "bin": 1}
-        ],
-        "hints": [
-          "Reyes thinks Apollo was a bargain. Which framing makes Apollo look good?",
-          "Marsh asks whether Apollo was worth the cost. Which framing makes the cost look big or the robots look smart?"
-        ],
-        "praise": "Nice sorting. You matched each author's framing words to the conclusion they support."
-      },
-      {
-        "type": "sort",
-        "say": "Which author stresses this evidence?",
-        "bins": [{"text": "Only Reyes"}, {"text": "Only Marsh"}],
-        "items": [
-          {"text": "842 pounds of Moon rock and soil", "bin": 0},
-          {"text": "The Earthrise photograph", "bin": 0},
-          {"text": "The last three planned Moon landings were canceled", "bin": 1},
-          {"text": "Tang was sold in stores before any astronaut drank it", "bin": 1}
-        ],
-        "hints": [
-          "Which evidence shows benefits? Which shows costs or problems?",
-          "Reyes stresses what Apollo gave. Marsh stresses what it cost or didn't give."
-        ],
-        "praise": "Well done. Each author chose evidence that pushes toward a conclusion."
+          "What does Reyes compare NASA's share with? What does Marsh compare it with?",
+          "How many cents are in a dollar?"
+        ]
       },
       {
         "type": "choose",
-        "say": "How does Helen Marsh read the fact that Soviet robot probes brought back Moon samples?",
-        "options": [
-          {"text": "As proof that Apollo brought back far more for science."},
-          {"text": "As proof that the science could have been done more cheaply and safely."},
-          {"text": "As proof that the Soviet Union won the space race."}
-        ],
-        "answer": 1,
-        "hints": [
-          "Find the paragraph that begins Even the science in Marsh's essay.",
-          "What does she say robots cost, and what do they not risk?"
-        ],
-        "praise": "Right. Reyes uses the same probes to praise Apollo; Marsh uses them to question its cost."
-      },
-      {
-        "type": "choose",
-        "say": "Which statement best explains why the two texts reach different conclusions?",
-        "options": [
-          {"text": "One author uses true facts and the other makes facts up."},
-          {"text": "They write about two different space programs."},
-          {"text": "They stress different evidence and frame the same facts with different words."}
-        ],
+        "say": "Which word does the most to make Reyes's number feel small?",
+        "options": [{"text": "about"}, {"text": "cents"}, {"text": "only"}, {"text": "dollar"}],
         "answer": 2,
         "hints": [
-          "Do both texts give the same cost and the same number of workers?",
-          "If the facts match, where does the difference come from?"
-        ],
-        "praise": "Exactly. Neither author has to lie; choosing and framing evidence is enough."
+          "Take each word out in turn. When does the sentence stop sounding small?",
+          "Which word tells you how to feel and adds no fact?"
+        ]
       },
       {
-        "type": "done",
-        "say": "You showed how two authors shaped the same topic by choosing and framing evidence!",
-        "offscreen": "Describe your day to your grown-up twice, once as the best day ever and once as a tough day, using only true facts."
-      }
+        "type": "choose",
+        "say": "Both authors mention Soviet robot probes. What does each one do with them?",
+        "options": [{"text": "Both use them to show that robots are better."}, {"text": "Reyes points to how little they brought back, and Marsh to how safe and cheap they were."}, {"text": "Reyes says that they failed, and Marsh says that they won the race."}, {"text": "Reyes leaves out the result, and Marsh leaves out the cost."}],
+        "answer": 1,
+        "hints": [
+          "Find \"less than a pound\". What is it being compared with?",
+          "Find \"a single human life\". What is Marsh saying about risk?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Marsh ends, \"Apollo was a magnificent achievement. It was also a choice.\" What does the first sentence do for her argument?",
+        "options": [{"text": "It shows that she has changed her mind."}, {"text": "It proves that Apollo was worth the money."}, {"text": "It repeats Reyes's main point by mistake."}, {"text": "It shows that she is fair, so readers may trust her doubts more."}],
+        "answer": 3,
+        "hints": [
+          "Would you trust someone who saw nothing good in it?",
+          "Which word in the second sentence brings her doubt back?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which fact, if it is true, would help Marsh most?",
+        "options": [{"text": "Many visitors go to see Apollo's Moon rocks."}, {"text": "Apollo's crews trained for years."}, {"text": "A robot mission could have answered the same questions for far less money."}, {"text": "The first Earth Day drew huge crowds."}],
+        "answer": 2,
+        "hints": [
+          "What is Marsh's main question about Apollo?",
+          "Which facts would Reyes be glad to use?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Someone says, \"The authors disagree, so one must have the facts wrong.\" What is the best reply?",
+        "options": [{"text": "False. They share facts but choose and word them differently."}, {"text": "True. Two opposite conclusions can't share facts."}, {"text": "True. Marsh got the 4 percent wrong."}, {"text": "False. History has no facts, only opinions."}],
+        "answer": 0,
+        "hints": [
+          "Do the cost and the number of workers match in the two texts?",
+          "If the facts match, what is left that could differ?"
+        ]
+      },
+      {"type": "done", "say": "You showed how two authors shaped the same topic by choosing and framing evidence.", "offscreen": "Describe your day to your grown-up twice, once as the best day ever and once as a tough day, using only true facts."}
     ]
   }
 }

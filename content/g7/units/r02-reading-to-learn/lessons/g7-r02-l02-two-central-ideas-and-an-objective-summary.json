@@ -79,7 +79,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read The Great Stink together before this game. Keep it nearby, so your child can look back. Your child picks the two central ideas, chooses a detail that develops one of them, sorts details by the idea they build, picks an objective summary sentence and orders the steps in one idea's development.",
     "screens": [
       {
@@ -89,100 +89,87 @@
       },
       {
         "type": "choose",
-        "say": "Which pair states two central ideas of The Great Stink?",
-        "options": [
-          {"text": "Sewers. Cholera."},
-          {"text": "A crisis that reached Parliament finally made London fix its sewers. The sewers ended cholera outbreaks even though they were built to fight the wrong cause."},
-          {"text": "The main system opened in 1865. More than 300 million bricks were used."}
-        ],
-        "answer": 1,
+        "say": "Which sentence is a central idea of the whole article?",
+        "options": [{"text": "The Thames runs through the heart of London."}, {"text": "Cholera and sewers in the 1800s"}, {"text": "Bazalgette was the greatest engineer of his time."}, {"text": "The sewers ended cholera even though they were built to fight the wrong cause."}],
+        "answer": 3,
         "hints": [
-          "A central idea is a full sentence about what the text keeps showing. Which choice is only topics? Which is only details?",
-          "Which pair could be supported by evidence from several sections of the article?"
-        ],
-        "praise": "Yes. Those are full ideas, and each one runs through several sections."
-      },
-      {
-        "type": "choose",
-        "say": "Which detail pays off the idea that the sewers worked for a different reason than their builders thought?",
-        "options": [
-          {"text": "Officials who studied the 1866 outbreak concluded that the disease was in the water."},
-          {"text": "Workers built embankments that made room for roads and gardens on top."},
-          {"text": "Lawmakers soaked the curtains of Parliament in chloride of lime."}
-        ],
-        "answer": 0,
-        "hints": [
-          "The builders thought cholera spread through bad air. Which detail shows what really spread it?",
-          "Look in the last section, An unexpected cure."
-        ],
-        "praise": "Right. That detail shows the real cause was water, so the sewers worked in an unexpected way."
+          "Which one is a topic, not a sentence? Which one is a small fact?",
+          "Which one could you support from three different sections?"
+        ]
       },
       {
         "type": "sort",
         "say": "Which central idea does each detail build?",
-        "bins": [{"text": "A crisis made London act"}, {"text": "The sewers worked despite a wrong theory"}],
+        "bins": [{"text": "It took a crisis to make London act"}, {"text": "The right fix for the wrong reason"}],
         "items": [
-          {"text": "For years the plans had stalled over the cost.", "bin": 0},
-          {"text": "Parliament passed a law in about eighteen days.", "bin": 0},
-          {"text": "Most doctors believed cholera spread through foul-smelling air.", "bin": 1},
-          {"text": "John Snow argued that cholera spread through dirty water.", "bin": 1}
+          {"text": "Plans had stalled over who should pay.", "bin": 0},
+          {"text": "A law passed in about eighteen days.", "bin": 0},
+          {"text": "Lawmakers soaked the curtains in lime.", "bin": 0},
+          {"text": "John Snow mapped deaths around one pump.", "bin": 1},
+          {"text": "In 1866 the unconnected area was hit hardest.", "bin": 1},
+          {"text": "Bazalgette wanted to get rid of bad air.", "bin": 1}
         ],
         "hints": [
-          "Ask for each detail: is it about why and how fast London acted, or about what caused cholera?",
-          "Details about delay and speed build the first idea. Details about air and water build the second."
-        ],
-        "praise": "Nice work. You matched each detail to the idea it helps build."
+          "Is the detail about delay and speed, or about what causes disease?",
+          "Would the detail still matter if nobody had been arguing about cholera?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which sentence belongs in an objective summary?",
-        "options": [
-          {"text": "The lawmakers were selfish and only cared once their own noses suffered."},
-          {"text": "Bazalgette's amazing sewers were the best thing ever built in London."},
-          {"text": "After the smell reached Parliament, lawmakers passed a law to rebuild London's sewers."}
-        ],
+        "say": "Why is the 1866 outbreak such strong evidence that dirty water was the cause?",
+        "options": [{"text": "It killed more people than any other outbreak."}, {"text": "It hit hardest where people still drank polluted river water."}, {"text": "It happened after the main system opened."}, {"text": "It happened in a part of London with bad smells."}],
+        "answer": 1,
+        "hints": [
+          "What was different about that part of the city?",
+          "What did the rest of London have by then?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which detail belongs to both central ideas?",
+        "options": [{"text": "Lawmakers feared the smell because they thought it carried disease."}, {"text": "The project used more than 300 million bricks."}, {"text": "Embankments made room for roads and gardens."}, {"text": "Cesspits were holes in the ground."}],
+        "answer": 0,
+        "hints": [
+          "Which detail shows why Parliament hurried?",
+          "Does that same detail show a mistaken belief?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is objective?",
+        "options": [{"text": "Parliament finally came to its senses."}, {"text": "Sadly, few experts were smart enough to believe Snow."}, {"text": "Snow argued that cholera spread through water, but few experts were convinced."}, {"text": "Bazalgette's brilliant plan saved everyone."}],
         "answer": 2,
         "hints": [
-          "Look for words that show feelings or judgments, like selfish or amazing.",
-          "Which sentence only reports what the article says happened?"
-        ],
-        "praise": "Exactly. It reports the text accurately with no opinion words."
+          "Which words tell you what the writer feels?",
+          "Which sentence only reports what people did and thought?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "This summary is missing something: \"London's river stank in 1858. Parliament passed a law, and Bazalgette built new sewers. The work took years.\" What should be added?",
+        "options": [{"text": "How many miles of street sewers were built"}, {"text": "That the sewers also ended cholera, which spread through water"}, {"text": "The name of the pump that John Snow studied"}, {"text": "That the smell got into people's homes"}],
+        "answer": 1,
+        "hints": [
+          "Which central idea does the summary already cover?",
+          "Which addition would bring in the second one?"
+        ]
       },
       {
         "type": "order",
-        "say": "Put the development of the second central idea in order, as the article builds it.",
+        "say": "Trace the second idea in the order the article builds it.",
         "items": [
-          {"text": "Most experts believe cholera spreads through bad air."},
-          {"text": "John Snow argues that it spreads through dirty water."},
-          {"text": "Parliament acts because it fears the smell is deadly."},
-          {"text": "The 1866 outbreak shows the disease was in the water."}
+          {"text": "Doctors believe that bad air spreads cholera."},
+          {"text": "Snow argues that dirty water spreads it."},
+          {"text": "Lawmakers fear that the stink is deadly."},
+          {"text": "Sewers are built to carry the bad air's source away."},
+          {"text": "Officials conclude that the disease was in the water."}
         ],
         "hints": [
-          "What did people believe before anyone disagreed?",
-          "The idea pays off in the last section. Which event comes last?"
-        ],
-        "praise": "Well done. You traced the idea from where it is planted to where it pays off."
+          "Which belief came before anybody questioned it?",
+          "In which section does the idea pay off?"
+        ]
       },
-      {
-        "type": "choose",
-        "say": "Which section develops both central ideas at the same time?",
-        "options": [
-          {"text": "Bazalgette's plan"},
-          {"text": "Parliament holds its nose"},
-          {"text": "The last paragraph about the new tunnel"}
-        ],
-        "answer": 1,
-        "hints": [
-          "Which section shows a crisis making people act quickly?",
-          "In that same section, why were the lawmakers afraid of the smell?"
-        ],
-        "praise": "Yes. It shows the crisis and the belief that bad air carried disease, all at once."
-      },
-      {
-        "type": "done",
-        "say": "You found two central ideas, traced how each grew and kept your summary objective!",
-        "offscreen": "Tell your grown-up about a show or game you like: two big ideas it is about, then a three-sentence summary with no opinions."
-      }
+      {"type": "done", "say": "You found two central ideas, traced how each one grew and kept your summary objective.", "offscreen": "Tell your grown-up about a show or game you like: two big ideas it is about, then a three-sentence summary with no opinions."}
     ]
   }
 }

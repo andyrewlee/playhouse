@@ -82,7 +82,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read Let the Night Be Dark Again together before this game. Keep it nearby, so your child can look back. Your child names the author's purpose, finds how she sets her position apart, sorts evidence into relevant and not relevant and judges which claims lack sufficient support.",
     "screens": [
       {
@@ -91,86 +91,87 @@
         "show": {"text": "Relevant? Sufficient? Sound?"}
       },
       {
-        "type": "choose",
-        "say": "What is Ruth Okafor's main purpose in writing this piece?",
-        "options": [
-          {"text": "To explain how LED lights are made."},
-          {"text": "To persuade the council and residents to choose shielded, dimmable streetlights."},
-          {"text": "To tell the history of the Millbrook Astronomy Club."}
+        "type": "place",
+        "say": "Match each person in Millbrook with where they stand.",
+        "items": [
+          {"text": "Some people in town"},
+          {"text": "Ruth Okafor"},
+          {"text": "A few stargazers"}
         ],
-        "answer": 1,
+        "spots": [{"text": "shielded lights that dim"}, {"text": "many lights off"}, {"text": "the brightest lights"}],
+        "answer": [2, 0, 1],
         "hints": [
-          "Find the sentences that begin with I urge.",
-          "What does she want the council to vote for?"
-        ],
-        "praise": "Yes. She writes to persuade, and she says exactly what she wants."
+          "Who says \"I disagree with both\"?",
+          "Who would be happiest with no lights at all?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which sentence shows how she sets her position apart from both other groups?",
-        "options": [
-          {"text": "I am not asking for darkness. I am asking for smarter light."},
-          {"text": "The stars did not go anywhere."},
-          {"text": "That is money we could spend on our library and our parks."}
-        ],
-        "answer": 0,
+        "say": "Why does she mention stargazers who want the lights off, though she loves stars too?",
+        "options": [{"text": "To show that she has changed her mind"}, {"text": "To make fun of her own club"}, {"text": "To prove that dark streets are safe"}, {"text": "To make her own plan sound like the reasonable middle"}],
+        "answer": 3,
         "hints": [
-          "One group wants the brightest lights. The other wants lights off. Which sentence answers both?",
-          "Look in the second paragraph, right after I disagree with both."
-        ],
-        "praise": "Right. She places herself between the two other positions."
+          "Where does her plan sit between the two groups?",
+          "How does her plan look next to each extreme?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Is this evidence relevant to her argument about Millbrook's streetlights?",
-        "bins": [{"text": "Relevant"}, {"text": "Not relevant"}],
+        "say": "Judge each piece of evidence for the reason it is meant to support.",
+        "bins": [{"text": "Relevant and strong"}, {"text": "Relevant but not enough"}, {"text": "Not relevant"}],
         "items": [
-          {"text": "The town's energy report on savings from shielded lights", "bin": 0},
-          {"text": "Light pollution hides the Milky Way from nearly 80 percent of North Americans", "bin": 0},
-          {"text": "The ancient Egyptians lined up their pyramids with the stars", "bin": 1},
-          {"text": "Anyone who has seen the Milky Way will agree with me", "bin": 1}
+          {"text": "The town report on yearly savings", "bin": 0},
+          {"text": "The 2016 study of who can see the Milky Way", "bin": 0},
+          {"text": "One person's safe walks", "bin": 1},
+          {"text": "Birds killed by crashing into buildings", "bin": 1},
+          {"text": "Pyramids lined up with stars", "bin": 2}
         ],
         "hints": [
-          "For each one, ask: does this help prove that Millbrook should choose shielded, dimmable lights?",
-          "Is one of them a fact about the past that says nothing about lights? Is one of them not evidence at all?"
-        ],
-        "praise": "Nice judging. A true fact about pyramids still doesn't prove anything about streetlights."
+          "Is it about this exact reason?",
+          "If it is, does it come from one person, or does it cover only a part of the claim?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why is the bird statistic not sufficient to prove that Millbrook's streetlights harm birds?",
-        "options": [
-          {"text": "Because it is about birds in other countries."},
-          {"text": "Because it is about birds crashing into buildings, not about streetlights."},
-          {"text": "Because birds do not migrate at night."}
-        ],
-        "answer": 1,
-        "hints": [
-          "Reread the last sentence of the second reason. What do the birds crash into?",
-          "Does the statistic say anything about streetlights at all?"
-        ],
-        "praise": "Exactly. The evidence is true but proves something a little different from the claim."
-      },
-      {
-        "type": "choose",
-        "say": "Which claim in the safety paragraph has the least support?",
-        "options": [
-          {"text": "Shielded lights aim their light at the ground."},
-          {"text": "Some neighbors worry that dimmer lights will make streets less safe."},
-          {"text": "Brighter lights do nothing to stop crime."}
-        ],
+        "say": "The bird number is true. Which fact would make it fit her second reason much better?",
+        "options": [{"text": "How many kinds of birds migrate"}, {"text": "How tall the buildings are"}, {"text": "How many birds are harmed where streetlights are bright compared with where they are shielded"}, {"text": "How many birds live in Millbrook"}],
         "answer": 2,
         "hints": [
-          "Which choice is a fact about how the lights are built? Which just reports what neighbors think?",
-          "Which choice is a sweeping claim backed only by one person's feelings?"
-        ],
-        "praise": "Yes. A big claim needs more than one person's experience to support it."
+          "What does she need to prove about streetlights?",
+          "Which fact compares the two kinds of light?"
+        ]
       },
       {
-        "type": "done",
-        "say": "You judged an argument like a careful council member: who wrote it, what they want and whether the evidence holds up!",
-        "offscreen": "Find an ad at home. Tell your grown-up what it wants you to do, and whether its evidence really proves its claim."
-      }
+        "type": "choose",
+        "say": "Which sentence has no support at all in the piece?",
+        "options": [{"text": "Brighter lights do nothing to stop crime."}, {"text": "Shielded lights would save about $180,000 a year."}, {"text": "Many birds use the stars to find their way."}, {"text": "Flagstaff is still a busy, growing city."}],
+        "answer": 0,
+        "hints": [
+          "Which sentences come with a source, or are facts that you could look up?",
+          "Which one makes a huge claim after only a story about one person?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "\"Anyone who has seen the Milky Way will agree with me.\" Why is this weak reasoning?",
+        "options": [{"text": "It gives too many facts."}, {"text": "It is about stars and not about money."}, {"text": "It comes at the end of the piece."}, {"text": "It speaks for everyone without asking anyone."}],
+        "answer": 3,
+        "hints": [
+          "Does she know what everyone thinks?",
+          "Could someone love the stars and still want bright lights?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which advice would strengthen her weakest paragraph the most?",
+        "options": [{"text": "Add another story about her walks."}, {"text": "Give crime numbers from several towns before and after they changed their lights."}, {"text": "Say more firmly that the worry is misplaced."}, {"text": "Take out the neighbors' worry."}],
+        "answer": 1,
+        "hints": [
+          "Which paragraph rests on one person's feelings?",
+          "What would a worried neighbor need to see?"
+        ]
+      },
+      {"type": "done", "say": "You judged an argument like a careful council member: who wrote it, what they want and whether the evidence holds up.", "offscreen": "Find an ad at home. Tell your grown-up what it wants you to do, and whether its evidence really proves its claim."}
     ]
   }
 }

@@ -75,7 +75,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read From Milkmaids to a World Without Smallpox together before this game. Keep it nearby, so your child can look back. Your child sorts people, events and ideas, chooses what moved a person to act, picks what an event led to and orders the chain from an old observation to the end of smallpox.",
     "screens": [
       {
@@ -85,88 +85,87 @@
       },
       {
         "type": "sort",
-        "say": "Is it a person, an event or an idea?",
-        "bins": [{"text": "Person"}, {"text": "Event"}, {"text": "Idea"}],
+        "say": "Is each one a person, an event or an idea?",
+        "bins": [{"text": "Person"}, {"text": "Event"}, {"text": "Idea or method"}],
         "items": [
           {"text": "Onesimus", "bin": 0},
-          {"text": "Edward Jenner", "bin": 0},
-          {"text": "The Boston smallpox epidemic of 1721", "bin": 1},
-          {"text": "Jenner's test on James Phipps in 1796", "bin": 1},
-          {"text": "Milkmaids who had cowpox don't catch smallpox", "bin": 2},
-          {"text": "Survivors of smallpox never catch it again", "bin": 2}
+          {"text": "Sarah Nelmes", "bin": 0},
+          {"text": "The Boston epidemic of 1721", "bin": 1},
+          {"text": "The voyage of 1803", "bin": 1},
+          {"text": "Variolation", "bin": 2},
+          {"text": "The milkmaid saying", "bin": 2}
         ],
         "hints": [
-          "A person is someone who acts. An event happens at a time and place. An idea is something people believe or a method they use.",
-          "Two items have a year. Are they people or things that happened?"
-        ],
-        "praise": "Nice sorting. Now you can see what moves what."
+          "Could you put one date and place on it?",
+          "Is it something people believe, or a way of doing something?"
+        ]
       },
       {
         "type": "choose",
-        "say": "What led Cotton Mather to try variolation in Boston?",
-        "options": [
-          {"text": "Jenner's book about cowpox"},
-          {"text": "The World Health Organization's campaign"},
-          {"text": "Onesimus telling him how he had been protected as a child in Africa"}
-        ],
+        "say": "Which link in the chain does the article state outright?",
+        "options": [{"text": "Being variolated made Jenner want to be a doctor."}, {"text": "Montagu's daughter told Jenner about variolation."}, {"text": "Mather learned the method from Montagu."}, {"text": "Mather persuaded a doctor to try what Onesimus had described."}],
+        "answer": 3,
+        "hints": [
+          "Can you put your finger on the sentence for each one?",
+          "Which ones did someone put together by guessing?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Others had heard the milkmaid saying too. What did Jenner do that changed it from a saying into a proven method?",
+        "options": [{"text": "He was the first person to notice cowpox."}, {"text": "He told more farmers about it."}, {"text": "He tested it, repeated the test and published the results."}, {"text": "He gave it a Latin name."}],
         "answer": 2,
         "hints": [
-          "Mather acted in 1721. Which choices happened much later?",
-          "Reread the sentence with Mather's name. Who told him about it?"
-        ],
-        "praise": "Right. A person who carried an idea from Africa moved Mather to act."
+          "What does the article say that no one had done before?",
+          "Would one lucky case convince other doctors?"
+        ]
       },
       {
         "type": "choose",
-        "say": "What did Mather's effort to try variolation lead to right away?",
-        "options": [
-          {"text": "Many people were furious, and someone threw a lit bomb through his window."},
-          {"text": "Smallpox was declared gone."},
-          {"text": "Jenner tested cowpox on James Phipps."}
-        ],
+        "say": "Why did vaccination spread faster than variolation?",
+        "options": [{"text": "It rarely killed, and it could not pass smallpox to others."}, {"text": "It was easier to keep fresh at sea."}, {"text": "Cartoonists helped people to trust it."}, {"text": "It was the first method that protected anyone."}],
         "answer": 0,
         "hints": [
-          "The question asks what happened right away in Boston.",
-          "Read the sentence right after Mather persuaded a doctor to try it."
-        ],
-        "praise": "Yes. A new idea led to anger and even violence before it was accepted."
+          "What were the two dangers of variolation?",
+          "Which of those dangers did cowpox take away?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why did vaccination spread faster than variolation had?",
-        "options": [
-          {"text": "Because cartoonists made it popular."},
-          {"text": "Because it was far safer: cowpox almost never killed, and vaccinated people could not spread smallpox."},
-          {"text": "Because it was cheaper to keep fresh on long voyages."}
-        ],
+        "say": "What does the bomb thrown at Mather's window show about ideas and events?",
+        "options": [{"text": "Only bad ideas make people angry."}, {"text": "An idea spreads only when leaders agree."}, {"text": "The epidemic was over by then."}, {"text": "Fear of a new idea can cause an event."}],
+        "answer": 3,
+        "hints": [
+          "What had Mather done just before?",
+          "What did the people who were furious believe about it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Take Onesimus out of the story. What would most likely change?",
+        "options": [{"text": "Jenner could never have tested cowpox."}, {"text": "Boston might not have tried variolation in 1721."}, {"text": "No one in Europe would have heard of variolation."}, {"text": "Smallpox would have died out sooner."}],
         "answer": 1,
         "hints": [
-          "Find the sentence that begins Vaccination spread much faster. What word comes after it?",
-          "Did the cartoons help vaccination or mock it? Was the vaccine easy to keep fresh?"
-        ],
-        "praise": "Exactly. A safer method changed how quickly people accepted the idea."
+          "Whom did Onesimus tell? Where?",
+          "Who else had seen variolation, and where did they bring it?"
+        ]
       },
       {
         "type": "order",
-        "say": "Put the chain in order, from an old observation to the end of smallpox.",
+        "say": "Build the chain from cause to effect.",
         "items": [
-          {"text": "People notice that survivors never catch smallpox again."},
-          {"text": "Variolation spreads to Britain and Boston."},
-          {"text": "Jenner tests cowpox on James Phipps."},
-          {"text": "A Spanish expedition carries vaccine across the ocean."},
-          {"text": "Smallpox is declared gone."}
+          {"text": "People notice that survivors never catch it again."},
+          {"text": "Healthy people are scratched with smallpox on purpose."},
+          {"text": "Jenner tries a milder disease, cowpox."},
+          {"text": "Children carry the vaccine across an ocean."},
+          {"text": "Teams vaccinate everyone around each last case."}
         ],
         "hints": [
-          "Which idea came before any method existed?",
-          "Jenner himself had been variolated as a boy. So did variolation come before or after his test?"
-        ],
-        "praise": "Well done. Each link led to the next, from an idea to a world without smallpox."
+          "Which came first: noticing something or using it?",
+          "Which step needed a vaccine that already existed?"
+        ]
       },
-      {
-        "type": "done",
-        "say": "You traced how people, events and ideas shaped one another, with evidence for every arrow!",
-        "offscreen": "Ask someone in your family how a habit or tradition started. Who brought it, and what did it lead to?"
-      }
+      {"type": "done", "say": "You traced how people, events and ideas shaped one another, with evidence for every arrow.", "offscreen": "Ask someone in your family how a habit or tradition started. Who brought it, and what did it lead to?"}
     ]
   }
 }

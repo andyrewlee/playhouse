@@ -85,7 +85,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "parentIntro": "Read The Year Without a Summer together before this game. Keep it nearby, so your child can look back. Your child finds what the article states outright, picks a second piece of evidence that adds something new, sorts claims by how well the article supports them and puts the chain of causes in order.",
     "screens": [
       {
@@ -95,100 +95,86 @@
       },
       {
         "type": "choose",
-        "say": "Which sentence states outright how Tambora's haze made the weather colder?",
-        "options": [
-          {"text": "The haze reflected some sunlight back into space before it could reach the ground."},
-          {"text": "The mountain itself lost about a third of its height."},
-          {"text": "Some people blamed dark spots that had been seen on the face of the sun."}
-        ],
-        "answer": 0,
+        "say": "Point: Tambora changed weather far from Indonesia. You already have \"the haze spread around the planet.\" Which quote adds the most?",
+        "options": [{"text": "\"Ash buried farms and villages\""}, {"text": "\"The mountain itself lost about a third of its height.\""}, {"text": "\"In Europe the summer was not as frozen, but it was cold and soaked with rain.\""}, {"text": "\"There the gas formed a thin haze of tiny droplets\""}],
+        "answer": 2,
         "hints": [
-          "The question is about sunlight and the haze. Which sentence mentions both?",
-          "Look in A mountain explodes, in the paragraph about the stratosphere."
-        ],
-        "praise": "Yes. That sentence explains how the cooling worked, in the author's own words."
-      },
-      {
-        "type": "choose",
-        "say": "You already have this evidence: the haze spread around the planet. Which quote adds new evidence that Tambora's sulfur really reached far from Indonesia?",
-        "options": [
-          {"text": "The explosions were heard on islands more than 1,000 miles away."},
-          {"text": "They found layers of ice with extra sulfur, laid down in the years just after 1815, at both ends of the Earth."},
-          {"text": "The mountain itself lost about a third of its height."}
-        ],
-        "answer": 1,
-        "hints": [
-          "The point is about sulfur, not sound or rock. Which quote mentions sulfur?",
-          "Which quote names places very far from Indonesia where the sulfur was found?"
-        ],
-        "praise": "Right. The ice at both poles is a new kind of evidence, found far away and long after."
+          "Which quotes are about the island or the mountain itself?",
+          "Which one shows real weather in a place far away?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Does the article give strong evidence for this, or not?",
-        "bins": [{"text": "Well supported by the article"}, {"text": "Not supported, or the article says it is debated"}],
+        "say": "How sure is the article about each claim?",
+        "bins": [{"text": "Stated as fact"}, {"text": "Only suggested or debated"}, {"text": "Not in the article"}],
         "items": [
-          {"text": "The haze from Tambora cooled the planet.", "bin": 0},
-          {"text": "People in 1816 did not understand what caused the cold.", "bin": 0},
-          {"text": "The cost of oats inspired Karl Drais to build the running machine.", "bin": 1},
-          {"text": "Tambora's eruption caused the dark spots on the sun.", "bin": 1}
+          {"text": "Haze reflected sunlight into space.", "bin": 0},
+          {"text": "Mary Godwin began Frankenstein that June.", "bin": 0},
+          {"text": "Costly oats led to the running machine.", "bin": 1},
+          {"text": "Most cold summers come from volcanoes.", "bin": 2},
+          {"text": "Dark spots on the sun cooled the Earth.", "bin": 2}
         ],
         "hints": [
-          "For each one, ask: can I find two pieces of evidence for it?",
-          "Watch for hedge words like suggested and debated, and for ideas the article never connects at all."
-        ],
-        "praise": "Nice judging. You checked whether the evidence was there and whether the author was sure."
+          "Can you find the sentence? Does it have a word like \"suggested\" or \"debated\"?",
+          "Did people blame something, or does the author say that it was the cause?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why does the author say the Drais link is still debated?",
-        "options": [
-          {"text": "Because the running machine was invented before the eruption."},
-          {"text": "Because oats were cheap in Germany in 1816."},
-          {"text": "Because no record shows that Drais ever said the cost of oats inspired him."}
-        ],
+        "say": "Why did the haze last more than a year when the ash did not?",
+        "options": [{"text": "The haze was heavier than the ash."}, {"text": "The haze was above the rain, and nothing washed it out."}, {"text": "The volcano kept erupting all year."}, {"text": "Cold air froze the haze in place."}],
+        "answer": 1,
+        "hints": [
+          "What clears ash out of the lower air?",
+          "How high was the haze, and does that happen up there?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The average drop was less than one degree. Which quote explains best why it still did so much harm?",
+        "options": [{"text": "\"That sounds small\""}, {"text": "\"Some people blamed dark spots\""}, {"text": "\"News traveled slowly\""}, {"text": "\"some places had stretches of weather far colder than normal, at exactly the time crops needed warmth\""}],
+        "answer": 3,
+        "hints": [
+          "Does an average tell you about every place and every week?",
+          "Which quote links the cold to food?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which clue rules out the idea that some small volcano near Greenland left the extra sulfur?",
+        "options": [{"text": "The sulfur was in ice."}, {"text": "The layers were deep."}, {"text": "The same layers were found at both ends of the Earth."}, {"text": "The layers were found by drilling."}],
         "answer": 2,
         "hints": [
-          "Find the word debated in Ripples through history. What comes right after it?",
-          "The sentence gives a reason with the word because. What is it?"
-        ],
-        "praise": "Exactly. Without a record from Drais, the link stays a possibility, not a proven fact."
+          "Where would ash or gas from a small, nearby volcano end up?",
+          "What would have to be true for it to reach Antarctica too?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A student writes: Tambora caused hunger. \"Wheat rotted in the fields.\" The end. What is missing?",
+        "options": [{"text": "A sentence that explains how the quote proves the point"}, {"text": "A longer quote"}, {"text": "The page number of the article"}, {"text": "A quote from a different book"}],
+        "answer": 0,
+        "hints": [
+          "Read the quote. Does it name Tambora?",
+          "What would a reader have to work out alone?"
+        ]
       },
       {
         "type": "order",
-        "say": "Put the chain of causes in order, as the article explains it.",
+        "say": "Put this chain in order, from cause to effect.",
         "items": [
-          {"text": "Mount Tambora erupts on Sumbawa."},
-          {"text": "Sulfur gas rises into the stratosphere."},
-          {"text": "A haze spreads around the planet and reflects sunlight."},
-          {"text": "Crops fail in New England and Europe."}
+          {"text": "Sulfur gas is blasted into the stratosphere."},
+          {"text": "A thin haze spreads around the planet."},
+          {"text": "Less sunlight reaches the ground."},
+          {"text": "Crops fail in the cold and rain."},
+          {"text": "Bread prices climb and crowds riot."}
         ],
         "hints": [
-          "What had to happen before any gas could rise?",
-          "Reread A mountain explodes and follow the gas from the volcano to the fields."
-        ],
-        "praise": "Well done. Each link in the chain comes from the article's evidence."
+          "What has to be in the air before the light can change?",
+          "Do prices rise before or after a harvest fails?"
+        ]
       },
-      {
-        "type": "choose",
-        "say": "Which quote best shows that the cold of 1816 reached Europe as well as North America?",
-        "options": [
-          {"text": "On June 6, 1816, people across New England woke up to snow."},
-          {"text": "In Britain and France, hungry crowds rioted over the price of food."},
-          {"text": "Thousands of New England families, worn down by failed harvests, packed up and moved west to Ohio and beyond."}
-        ],
-        "answer": 1,
-        "hints": [
-          "Which places are in Europe, and which are in North America?",
-          "Two choices are about New England. Which one names countries in Europe?"
-        ],
-        "praise": "Yes. Britain and France are in Europe, so that quote extends the point beyond New England."
-      },
-      {
-        "type": "done",
-        "say": "You built points that stand on several pieces of evidence, and you spotted when the evidence was thin!",
-        "offscreen": "Pick something you believe about your town or your family. Tell your grown-up three pieces of evidence for it, and which one is strongest."
-      }
+      {"type": "done", "say": "You built points that stand on several pieces of evidence, and you spotted when the evidence was thin.", "offscreen": "Pick something you believe about your town or your family. Tell your grown-up three pieces of evidence for it, and which one is strongest."}
     ]
   }
 }
