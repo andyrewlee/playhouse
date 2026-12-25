@@ -28,7 +28,7 @@ But anyone may challenge a mark. The challenger says which property would settle
 
 **You need:** beans in three colors, index cards
 
-Write these on cards with some numbers left out, and have an answer list ready: 2 H2 + O2 → __ H2O (2). CH4 + __ O2 → CO2 + 2 H2O (2). N2 + __ H2 → 2 NH3 (3). 2 H2O2 → 2 H2O + __ O2 (1). C + O2 → __ CO2 (1). __ CO + O2 → 2 CO2 (2).
+Write these on cards with some numbers left out, and have an answer list ready: 2 H₂ + O₂ → __ H₂O (2). CH₄ + __ O₂ → CO₂ + 2 H₂O (2). N₂ + __ H₂ → 2 NH₃ (3). 2 H₂O₂ → 2 H₂O + __ O₂ (1). C + O₂ → __ CO₂ (1). __ CO + O₂ → 2 CO₂ (2).
 
 Turn over a card. Both players build the "before" side with beans and then regroup them, racing to find the missing number. The first to say it *and* show the matching count gets 2 points. If you call out a number and the beans don't match, the other player gets 1. You may skip one card in the game without losing anything. The first to 8 wins, or whoever is ahead when the cards run out.
 

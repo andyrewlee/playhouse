@@ -37,7 +37,7 @@
     },
     {
       "word": "formula",
-      "meaning": "Letters and numbers that say which atoms are in something and how many, such as H2O."
+      "meaning": "Letters and numbers that say which atoms are in something and how many, such as H₂O."
     },
     {
       "word": "crystal",
@@ -54,7 +54,7 @@
   "checks": [
     {
       "id": "g6-s01-l01-c1",
-      "prompt": "Hand over the dough and toothpicks. Say: 'Here is a formula I haven't shown you: NH3. N is nitrogen. Build one molecule, and tell me how you knew what to use.'",
+      "prompt": "Hand over the dough and toothpicks. Say: 'Here is a formula I haven't shown you: NH₃. N is nitrogen. Build one molecule, and tell me how you knew what to use.'",
       "lookFor": "One nitrogen joined to three hydrogens, 4 atoms in all. Your child says that the 3 counts the hydrogens and that no number means one.",
       "ifNotYet": "Write one formula a day and have your child put a colored dot under each letter for every atom before they build it. Ask again with a new formula after a week.",
       "standards": [
@@ -90,7 +90,7 @@
           },
           {
             "type": "problem",
-            "text": "How many atoms are in one molecule of CO2, and how many of each kind?",
+            "text": "How many atoms are in one molecule of CO₂, and how many of each kind?",
             "answer": "lines",
             "lines": 2
           },
@@ -98,14 +98,14 @@
             "type": "choice",
             "text": "A molecule has 1 nitrogen atom (N) and 3 hydrogen atoms (H). Which formula is right?",
             "choices": [
-              "N3H",
-              "NH3",
+              "N₃H",
+              "NH₃",
               "3NH"
             ]
           },
           {
             "type": "problem",
-            "text": "Sugar is C12H22O11. How many atoms are in one molecule of it?",
+            "text": "Sugar is C₁₂H₂₂O₁₁. How many atoms are in one molecule of it?",
             "answer": "box",
             "work": 0.5
           },
@@ -123,7 +123,7 @@
           },
           {
             "type": "problem",
-            "text": "H2O is water and H2O2 is hydrogen peroxide. Theo says they must behave the same because they have the same two elements. Is he right? Explain.",
+            "text": "H₂O is water and H₂O₂ is hydrogen peroxide. Theo says they must behave the same because they have the same two elements. Is he right? Explain.",
             "answer": "lines",
             "lines": 3
           },
@@ -145,13 +145,13 @@
         "say": "Everything is made of atoms, and many atoms join up into molecules. Let's see what you remember.",
         "show": [
           {
-            "text": "H2O"
+            "text": "H₂O"
           },
           {
-            "text": "CO2"
+            "text": "CO₂"
           },
           {
-            "text": "O2"
+            "text": "O₂"
           }
         ]
       },
@@ -159,9 +159,9 @@
         "type": "place",
         "say": "Match each formula to its atoms.",
         "items": [
-          {"text": "CO2"},
-          {"text": "CH4"},
-          {"text": "H2O2"}
+          {"text": "CO₂"},
+          {"text": "CH₄"},
+          {"text": "H₂O₂"}
         ],
         "spots": [{"text": "1 carbon, 4 hydrogen"}, {"text": "2 hydrogen, 2 oxygen"}, {"text": "1 carbon, 2 oxygen"}],
         "answer": [2, 0, 1],
@@ -173,7 +173,7 @@
       },
       {
         "type": "choose",
-        "say": "Baking soda is NaHCO3. How many atoms are in one unit of it?",
+        "say": "Baking soda is NaHCO₃. How many atoms are in one unit of it?",
         "options": [{"text": "3"}, {"text": "4"}, {"text": "5"}, {"text": "6"}, {"text": "7"}],
         "answer": 3,
         "hints": [
@@ -216,11 +216,11 @@
       },
       {
         "type": "choose",
-        "say": "Carbon monoxide is CO and carbon dioxide is CO2. Why is one a poison and the other in every breath you let out?",
+        "say": "Carbon monoxide is CO and carbon dioxide is CO₂. Why is one a poison and the other in every breath you let out?",
         "options": [
           {"text": "A different number of atoms makes a different molecule."},
           {"text": "They are made of two completely different elements."},
-          {"text": "CO2 is the same stuff as CO, with twice as much of it."},
+          {"text": "CO₂ is the same stuff as CO, with twice as much of it."},
           {"text": "One of them is a solid, so it sticks in your lungs."},
           {"text": "The atoms in CO are damaged, and the others are not."}
         ],

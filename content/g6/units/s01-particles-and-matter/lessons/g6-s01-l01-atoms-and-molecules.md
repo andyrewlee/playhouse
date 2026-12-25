@@ -2,13 +2,13 @@
 
 ## Purpose
 
-Your child will build models of four molecules and of a salt crystal, and use them to explain what stuff is made of. They will be able to read a formula such as H2O, and to tell a molecule (a small group with a fixed number of atoms) from a repeating structure that can go on and on.
+Your child will build models of four molecules and of a salt crystal, and use them to explain what stuff is made of. They will be able to read a formula such as H₂O, and to tell a molecule (a small group with a fixed number of atoms) from a repeating structure that can go on and on.
 
 ## Understand it first
 
 Everything you can touch is made of **atoms**. There are only about a hundred kinds. Each kind is called an **element**: oxygen, carbon, gold. That short list makes everything from soup to stars, the way 26 letters make every book in the library.
 
-Atoms often join up. A small group of atoms held together is a **molecule**. One water molecule is always 2 hydrogen atoms and 1 oxygen atom, and we write that as H2O. The little number counts the atom *before* it, and no number means one. If you change the count, you have a different substance. H2O is water. H2O2, with just one more oxygen, is hydrogen peroxide, the stuff in the brown bottle.
+Atoms often join up. A small group of atoms held together is a **molecule**. One water molecule is always 2 hydrogen atoms and 1 oxygen atom, and we write that as H₂O. The little number counts the atom *before* it, and no number means one. If you change the count, you have a different substance. H₂O is water. H₂O₂, with just one more oxygen, is hydrogen peroxide, the stuff in the brown bottle.
 
 Some solids aren't made of molecules at all. In table salt, sodium and chlorine take turns in every direction, like a checkerboard with floors above and below. (Each has gained or lost a tiny bit of electric charge, so chemists call them ions.) No small group in there is "the salt molecule". The formula NaCl only tells you the ratio: one to one. The pattern is made of tiny square corners, repeated millions of times each way, and that is why a grain of salt is a cube.
 
@@ -30,9 +30,9 @@ About 10 minutes.
 
 - **Warm-up:** "If you cut a piece of gold in half, is each half still gold? How long could you keep going?"
 - **Ask, don't tell:** "What does this little 2 count?" "Why do you think every salt grain has square corners?" "What does our model get wrong?"
-- **If your child is stuck:** Go back to letters. "How many letters are in the word *noon*? How many *kinds* of letter?" Then ask the same two questions about H2O.
+- **If your child is stuck:** Go back to letters. "How many letters are in the word *noon*? How many *kinds* of letter?" Then ask the same two questions about H₂O.
 - **When they get it right:** "Show me the smallest piece of water that is still water. What happens if we break that?" "Could we build the smallest piece of salt?"
-- **Come back to it:** In a few days, find a formula on a label, such as CO2 on a fizzy drink machine or a fire extinguisher. "Which atoms, and how many of each?"
+- **Come back to it:** In a few days, find a formula on a label, such as CO₂ on a fizzy drink machine or a fire extinguisher. "Which atoms, and how many of each?"
 
 ## Day 1: Explore
 
@@ -54,11 +54,11 @@ About 10 minutes.
 
 ### Step 3. Build: four molecules (14 min)
 
-**Do:** Say what the colors stand for: white is hydrogen (H), red is oxygen (O), black is carbon (C). Hand over these recipes one at a time: O2, H2O, CO2, CH4. Your child builds each with dough and toothpicks. For CO2 the carbon goes in the middle, and for CH4 (methane, the gas in many stoves) the carbon has a hydrogen on each of four sides.
+**Do:** Say what the colors stand for: white is hydrogen (H), red is oxygen (O), black is carbon (C). Hand over these recipes one at a time: O₂, H₂O, CO₂, CH₄. Your child builds each with dough and toothpicks. For CO₂ the carbon goes in the middle, and for CH₄ (methane, the gas in many stoves) the carbon has a hydrogen on each of four sides.
 
 **Say:** "The letters tell you which atoms. What do you think the small number tells you?"
 
-**Your child:** Often reads CO2 as two carbons and two oxygens. "Look which letter the 2 is sitting next to." If they build H2O with two reds, ask them to read the formula aloud, one part at a time.
+**Your child:** Often reads CO₂ as two carbons and two oxygens. "Look which letter the 2 is sitting next to." If they build H₂O with two reds, ask them to read the formula aloud, one part at a time.
 
 ### Step 4. Build: a piece of salt (9 min)
 
@@ -120,7 +120,7 @@ For most of history, atoms were an argument. Clever people said that they must e
 
 ### Step 3. Connect: which recipe is the star? (8 min)
 
-**Do:** Ask your child to build one of the film's actors out of dough and set it beside CO2.
+**Do:** Ask your child to build one of the film's actors out of dough and set it beside CO₂.
 
 **Say:** "Carbon monoxide and carbon dioxide are made of the same two elements. What's different? Do you think it matters?"
 
@@ -139,38 +139,38 @@ For most of history, atoms were an argument. Clever people said that they must e
 Put the models and the reading away. Let your child work from memory first, and give them scrap paper for sketches.
 
 1. What is the difference between an atom and a molecule?
-2. How many atoms are in one molecule of CO2, and how many of each kind?
-3. A molecule has 1 nitrogen atom (N) and 3 hydrogen atoms. Which formula is right: N3H, NH3 or 3NH?
-4. Sugar is C12H22O11. How many atoms are in one molecule of it?
+2. How many atoms are in one molecule of CO₂, and how many of each kind?
+3. A molecule has 1 nitrogen atom (N) and 3 hydrogen atoms. Which formula is right: N₃H, NH₃ or 3NH?
+4. Sugar is C₁₂H₂₂O₁₁. How many atoms are in one molecule of it?
 5. Draw a model of one water molecule. Add a key that says what each circle stands for.
 6. Priya says, "I broke a salt grain in half, so I broke a salt molecule in half." What would you tell her?
-7. H2O is water and H2O2 is hydrogen peroxide. Theo says they must behave the same because they have the same two elements. Is he right? Explain.
+7. H₂O is water and H₂O₂ is hydrogen peroxide. Theo says they must behave the same because they have the same two elements. Is he right? Explain.
 8. Draw a repeating pattern, at least 4 by 4, for a made-up crystal that has two green atoms for every one yellow atom. Then write what the formula would be, using G and Y.
 
-**Answer key:** 1. An atom is a single particle of an element; a molecule is two or more atoms joined together. 2. 3 atoms: 1 carbon and 2 oxygen. 3. NH3. 4. 45 (12 + 22 + 11). 5. One oxygen joined to two hydrogens, with a key. 6. Salt isn't made of separate molecules. It is a repeating pattern of sodium and chlorine, so each half is a smaller piece of the same pattern. 7. No. A different number of atoms makes a different molecule, with different properties. 8. Any pattern that repeats with twice as many green as yellow, such as rows of green, green, yellow; G2Y (or YG2). In a pattern that stops at an edge the count may be off by one or two, and that is fine if the repeat is right.
+**Answer key:** 1. An atom is a single particle of an element; a molecule is two or more atoms joined together. 2. 3 atoms: 1 carbon and 2 oxygen. 3. NH₃. 4. 45 (12 + 22 + 11). 5. One oxygen joined to two hydrogens, with a key. 6. Salt isn't made of separate molecules. It is a repeating pattern of sodium and chlorine, so each half is a smaller piece of the same pattern. 7. No. A different number of atoms makes a different molecule, with different properties. 8. Any pattern that repeats with twice as many green as yellow, such as rows of green, green, yellow; G2Y (or YG2). In a pattern that stops at an edge the count may be off by one or two, and that is fine if the repeat is right.
 
 ## If your child needs more support
 
-- Use only O2 and H2O on the first day, and add the other two on another day.
+- Use only O₂ and H₂O on the first day, and add the other two on another day.
 - Write the formula with one colored dot under each letter, as many dots as the number says, before building it.
-- Use words as molecules: *book* is B1 O2 K1. Have them write the "formula" of their own name.
+- Use words as molecules: *book* is B₁ O₂ K₁. Have them write the "formula" of their own name.
 
 ## If your child is ready for more
 
-- Ammonia is NH3 and propane, the gas in many camp stoves, is C3H8. Build both. Can they find a shape for propane in which every carbon touches 4 things?
+- Ammonia is NH₃ and propane, the gas in many camp stoves, is C₃H₈. Build both. Can they find a shape for propane in which every carbon touches 4 things?
 - Check the cutting puzzle with a calculator. Start with 28 centimeters and keep halving. After how many cuts is it below 0.00000003 centimeters, about the width of an aluminum atom?
 - "If a machine could move atoms one by one, should we use it to build things? What would be hard about building a sandwich that way?"
 
 ## Common mistakes and fixes
 
 - **"Atoms are tiny pieces with the same color and feel as the stuff."** Cutting things up gives smaller bits that look the same, so it seems it would never stop. Show the dough water molecule: "Is this wet? Which part is the wetness?" Wetness needs a crowd.
-- **"The 2 in CO2 means two of everything."** Children are used to numbers going in front, as in *2 cookies*, so a small number behind looks like it belongs to the whole word. Have them put a finger on the 2 and slide it left to the first letter it meets.
+- **"The 2 in CO₂ means two of everything."** Children are used to numbers going in front, as in *2 cookies*, so a small number behind looks like it belongs to the whole word. Have them put a finger on the 2 and slide it left to the first letter it meets.
 - **"Everything is made of molecules."** Water, air and sugar are, so it's a fair guess. Hand over the salt square and ask them to circle one molecule. Every circle leaves out a neighbor that belongs just as much.
 
 ## Quick check
 
-1. "What does H2O tell you?" **Answer:** 2 hydrogen atoms and 1 oxygen atom in each molecule
-2. "CH4 is methane. How many atoms are in one molecule?" **Answer:** 5 (1 carbon and 4 hydrogen)
+1. "What does H₂O tell you?" **Answer:** 2 hydrogen atoms and 1 oxygen atom in each molecule
+2. "CH₄ is methane. How many atoms are in one molecule?" **Answer:** 5 (1 carbon and 4 hydrogen)
 3. "Name something made of molecules and something made of a pattern that keeps going." **Answer:** Water, oxygen, sugar or carbon dioxide; salt (or a metal, or a diamond)
 4. "What is one thing our dough models get wrong about real atoms?" **Answer:** Any true limit: the color, the size, the sticks, that they hold still
 
@@ -182,7 +182,7 @@ Put the models and the reading away. Let your child work from memory first, and 
 
 **You need:** 14 small paper squares marked H, 8 marked O, 4 marked C, a bag
 
-Put the squares in the bag and take 5 each. On your turn, draw 2 more, then build any molecule you can from your squares: O2 or H2 scores 1 point, H2O scores 3, CO2 scores 4 and CH4 scores 6. Name it and say its atoms out loud, or it doesn't count. You may build one molecule on a turn or save up for a bigger one, but when the bag is empty every square left in your hand costs you a point. Before you draw, you may offer one trade ("My oxygen for your carbon?"). The highest score wins.
+Put the squares in the bag and take 5 each. On your turn, draw 2 more, then build any molecule you can from your squares: O₂ or H₂ scores 1 point, H₂O scores 3, CO₂ scores 4 and CH₄ scores 6. Name it and say its atoms out loud, or it doesn't count. You may build one molecule on a turn or save up for a bigger one, but when the bag is empty every square left in your hand costs you a point. Before you draw, you may offer one trade ("My oxygen for your carbon?"). The highest score wins.
 
 ### Grow a Square (10 min, then 3 days of waiting)
 
@@ -192,7 +192,7 @@ Stir salt into half a cup of warm water until no more disappears. Pour a thin la
 
 ## Connect to life
 
-Formulas are hiding all over the house. Look for CO2 on a fire extinguisher or a soda maker, H2O2 on the brown bottle in the bathroom cabinet and NaCl on a packet of saline. Your carbon monoxide alarm is waiting for one particular molecule. Each time, ask, "Which atoms? How many?" (Read labels only. Don't open or mix anything.)
+Formulas are hiding all over the house. Look for CO₂ on a fire extinguisher or a soda maker, H₂O₂ on the brown bottle in the bathroom cabinet and NaCl on a packet of saline. Your carbon monoxide alarm is waiting for one particular molecule. Each time, ask, "Which atoms? How many?" (Read labels only. Don't open or mix anything.)
 
 ## Sources
 

@@ -6,7 +6,7 @@ This unit explains, with one idea, why ice melts, why tires go soft in winter an
 
 Here is the idea: **everything is made of particles that never stop moving.**
 
-The particles are **atoms**, or small groups of atoms joined together, called **molecules**. There are only about a hundred kinds of atom. Water is a molecule with two hydrogen atoms and one oxygen atom, so we write H2O. The small number belongs to the letter just before it. Some solids, such as salt, have no separate molecules. Their atoms take turns in a pattern that just keeps going.
+The particles are **atoms**, or small groups of atoms joined together, called **molecules**. There are only about a hundred kinds of atom. Water is a molecule with two hydrogen atoms and one oxygen atom, so we write H₂O. The small number belongs to the letter just before it. Some solids, such as salt, have no separate molecules. Their atoms take turns in a pattern that just keeps going.
 
 Now add the motion. In a **solid**, particles are packed and jiggle in place. In a **liquid**, they're still touching but they slide past each other. In a **gas**, they fly around with a lot of empty space between them. **Temperature** tells you how fast they're moving, on average.
 
@@ -32,7 +32,7 @@ Both answers came from the same place: count the particles, then ask how they're
 
 - **atom**: the smallest piece of an element, such as oxygen or gold
 - **molecule**: two or more atoms joined into one small group
-- **formula**: shorthand for which atoms and how many, such as CO2
+- **formula**: shorthand for which atoms and how many, such as CO₂
 - **state of matter**: solid, liquid or gas
 - **heating curve**: a graph of temperature against time as something is heated
 - **synthetic**: made by people using chemistry, so that a new material exists
@@ -48,7 +48,7 @@ Both answers came from the same place: count the particles, then ask how they're
 
 ## Try it yourself
 
-1. How many atoms are in one molecule of CH4, and which one is there only once?
+1. How many atoms are in one molecule of CH₄, and which one is there only once?
 2. You blow up a balloon indoors and carry it outside into the snow. What happens to it, and why?
 3. Candle wax is heated steadily. Its temperature rises to 55 °C, stays there for five minutes, then rises again. What went on during those five minutes?
 

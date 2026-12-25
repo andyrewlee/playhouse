@@ -21,9 +21,9 @@
   "checks": [
     {
       "id": "g6-s01-check-01",
-      "prompt": "Say: 'Here is C2H6. It's a gas called ethane. What atoms are in one molecule, and how many altogether? Build or draw it. Join the carbons to each other first.'",
+      "prompt": "Say: 'Here is C₂H₆. It's a gas called ethane. What atoms are in one molecule, and how many altogether? Build or draw it. Join the carbons to each other first.'",
       "lookFor": "2 carbons and 6 hydrogens, 8 atoms in all. The model has the carbons joined, with 3 hydrogens on each.",
-      "ifNotYet": "Revisit g6-s01-l01. Play Molecule Market from that lesson, and say each formula aloud, letter by letter, before you score it. Then ask again with C3H8.",
+      "ifNotYet": "Revisit g6-s01-l01. Play Molecule Market from that lesson, and say each formula aloud, letter by letter, before you score it. Then ask again with C₃H₈.",
       "standards": [
         "MS-PS1-1"
       ],

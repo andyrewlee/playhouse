@@ -877,7 +877,7 @@
     },
     {
       "id": "g6-ready-152",
-      "prompt": "Write C3H8. 'This is propane, the gas in many camping stoves. How many atoms are in one molecule? How many in two molecules? The gray graphite in a pencil is different. It is carbon atoms joined in flat sheets, in the same pattern over and over. Why can I ask how many atoms are in a molecule of propane, but not in a molecule of graphite?'",
+      "prompt": "Write C₃H₈. 'This is propane, the gas in many camping stoves. How many atoms are in one molecule? How many in two molecules? The gray graphite in a pencil is different. It is carbon atoms joined in flat sheets, in the same pattern over and over. Why can I ask how many atoms are in a molecule of propane, but not in a molecule of graphite?'",
       "lookFor": "11 atoms in one molecule (3 carbon and 8 hydrogen) and 22 in two. Propane comes in separate groups, and every group has the same 11 atoms. Graphite has no separate groups: the pattern goes on to the edge of the piece, so a bigger piece just has more atoms. Salt is like that too. The usual slip is to add 3 and 8 but to think that any solid must be made of molecules.",
       "ifNotYet": "Go back to the Grade 6 unit 'Particles and matter', lesson 1 (Atoms and molecules). Build two water molecules and a small salt pattern from dough, and ask which one could go on growing.",
       "standards": [

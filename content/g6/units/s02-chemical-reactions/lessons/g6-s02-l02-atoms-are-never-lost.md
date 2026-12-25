@@ -12,7 +12,7 @@ It doesn't always look that way. A log burns down to a cupful of ash. Where did 
 
 Gas is where the missing mass usually hides. We forget it because we can't see it. But gas is matter, made of atoms, and it has mass. That's why this lesson weighs a reaction that lets its gas go, and then catches the gas in a balloon.
 
-Chemists write a reaction as a kind of balance sheet. Burning natural gas looks like this: CH4 + 2 O2 → CO2 + 2 H2O. The big number in front says how many molecules. Count the oxygens: 4 on the left and 4 on the right (2 in the CO2, and 1 in each of the two waters).
+Chemists write a reaction as a kind of balance sheet. Burning natural gas looks like this: CH₄ + 2 O₂ → CO₂ + 2 H₂O. The big number in front says how many molecules. Count the oxygens: 4 on the left and 4 on the right (2 in the CO₂, and 1 in each of the two waters).
 
 **What many adults get wrong:** that burning destroys things. We say "it burned up" as if it were gone. Fire is a rearrangement. The atoms in last year's campfire are still out there, and some may be in a tree by now.
 
@@ -73,11 +73,11 @@ About 10 minutes.
 
 ### Step 5. Model: same bricks, new castle (10 min)
 
-**Do:** Build one CH4 and two O2 out of dough: black carbon, white hydrogen, red oxygen. This is the gas that burns on a stove. Now your child pulls them apart and uses every ball to make one CO2 and as many H2O as they can.
+**Do:** Build one CH₄ and two O₂ out of dough: black carbon, white hydrogen, red oxygen. This is the gas that burns on a stove. Now your child pulls them apart and uses every ball to make one CO₂ and as many H₂O as they can.
 
 **Say:** "Nothing may be left over and you can't add any. What did you get?"
 
-**Your child:** Gets one CO2 and two waters. "Count the atoms before and after. Now what about weight?" If a ball is left over, check that they began with two O2.
+**Your child:** Gets one CO₂ and two waters. "Count the atoms before and after. Now what about weight?" If a ball is left over, check that they began with two O₂.
 
 ### Step 6. Record: a balance sheet (5 min)
 
@@ -131,11 +131,11 @@ Lavoisier also collected taxes for the king, which made him many enemies. During
 
 ### Step 3. Model: is it balanced? (10 min)
 
-**Do:** Write these two and have your child test each with dough or by counting. (1) 2 H2 + O2 → 2 H2O. (2) N2 + H2 → NH3.
+**Do:** Write these two and have your child test each with dough or by counting. (1) 2 H₂ + O₂ → 2 H₂O. (2) N₂ + H₂ → NH₃.
 
 **Say:** "Count every kind of atom on both sides. Does the sheet balance?"
 
-**Your child:** Finds that the first one does (4 hydrogens and 2 oxygens on each side) and the second doesn't. "What would you need to make it work?" Hint: keep adding whole molecules, never change the little numbers. (N2 + 3 H2 → 2 NH3.)
+**Your child:** Finds that the first one does (4 hydrogens and 2 oxygens on each side) and the second doesn't. "What would you need to make it work?" Hint: keep adding whole molecules, never change the little numbers. (N₂ + 3 H₂ → 2 NH₃.)
 
 ### Step 4. Write: the case of the shrinking candle (15 min)
 
@@ -152,8 +152,8 @@ Your child may use dough or pencil dots for any problem. Counting on fingers is 
 1. What does *conservation of mass* mean?
 2. In a sealed container, 12 grams of one substance reacts with 30 grams of another. What is the total mass afterward?
 3. The same reaction is done in an open bowl, and the bowl's contents weigh 35 grams at the end. What most likely happened to the other 7 grams?
-4. Count the atoms: 2 H2O2 → 2 H2O + O2. Fill in: hydrogen, ___ before and ___ after; oxygen, ___ before and ___ after.
-5. Draw a model with circles that shows C + O2 → CO2. Use a key.
+4. Count the atoms: 2 H₂O₂ → 2 H₂O + O₂. Fill in: hydrogen, ___ before and ___ after; oxygen, ___ before and ___ after.
+5. Draw a model with circles that shows C + O₂ → CO₂. Use a key.
 6. A clean iron nail has a mass of 5.0 grams. After a month outside it is rusty and has a mass of 5.4 grams. Where did the extra mass come from?
 7. Jonah says, "We burned 3 bags of leaves, so now there are 3 bags less stuff in the world." Write a reply that would change his mind.
 8. Plan a test, with things from a kitchen, to show that when a fizzing tablet dissolves in water, the gas has mass. What would you weigh, and when?
@@ -163,12 +163,12 @@ Your child may use dough or pencil dots for any problem. Counting on fingers is 
 ## If your child needs more support
 
 - Use building bricks before dough: 10 bricks as a tower, then the same 10 as a wall. Weigh both.
-- Balance only the O2 + 2 H2 reaction, and leave the harder one out.
+- Balance only the O₂ + 2 H₂ reaction, and leave the harder one out.
 - For any problem with masses, draw a box around everything that was weighed and ask, "Did anything cross the line?"
 
 ## If your child is ready for more
 
-- Balance the reaction for burning propane: C3H8 + O2 → CO2 + H2O. (1, 5, 3, 4.)
+- Balance the reaction for burning propane: C₃H₈ + O₂ → CO₂ + H₂O. (1, 5, 3, 4.)
 - Repeat the open bowl test with 1 teaspoon of baking soda. Predict the grams lost. Is it half?
 - "A tree weighs a ton and began as a seed. Where did the ton come from?" Give them a night to think.
 
@@ -176,7 +176,7 @@ Your child may use dough or pencil dots for any problem. Counting on fingers is 
 
 - **"Gas doesn't weigh anything."** It floats around and we can't feel it. The bowl on the scale is the cure: a few grams went off into the room, and the balloon shows what they were.
 - **"Burning destroys stuff."** Our words say so: burned up, burned away. Ask, "What is smoke made of? Where is it now?"
-- **"To balance it, change H2O to H2O2."** Changing a little number changes the substance. Say, "You can order as many boxes as you like, but you can't change what's in a box."
+- **"To balance it, change H₂O to H₂O₂."** Changing a little number changes the substance. Say, "You can order as many boxes as you like, but you can't change what's in a box."
 
 ## Quick check
 
@@ -193,7 +193,7 @@ Your child may use dough or pencil dots for any problem. Counting on fingers is 
 
 **You need:** dough balls or beans in three colors (12 of each), 8 cards
 
-Write one molecule on each card: H2, H2, O2, O2, CO2, H2O, H2O, CH4. Shuffle, and lay three cards face up as the "before". Each player takes the beans for all three and has two minutes to regroup them into *new* molecules, any that they can name. Every bean you use scores 1 point and every bean left over costs 2, and a molecule that was already there doesn't count. Before the clock starts, each player may swap one of the three cards for the top card of the deck, but the swap changes it for everybody. Most points after four rounds wins.
+Write one molecule on each card: H₂, H₂, O₂, O₂, CO₂, H₂O, H₂O, CH₄. Shuffle, and lay three cards face up as the "before". Each player takes the beans for all three and has two minutes to regroup them into *new* molecules, any that they can name. Every bean you use scores 1 point and every bean left over costs 2, and a molecule that was already there doesn't count. Before the clock starts, each player may swap one of the three cards for the top card of the deck, but the swap changes it for everybody. Most points after four rounds wins.
 
 ### The Heavier Rust (5 min, then a week)
 

@@ -4,6 +4,7 @@ import { speakableSounds } from "./sounds"
 describe("speakableSounds", () => {
 	test("continuants are stretched, stops get a keyword", () => {
 		expect(speakableSounds("Say /m/.")).toBe("Say mmm.")
+		expect(speakableSounds("H₂O and C₁₂H₂₂O₁₁")).toBe("H2O and C12H22O11")
 		expect(speakableSounds("Pig starts with /p/!")).toBe("Pig starts with p, as in pig!")
 		expect(speakableSounds("/a/ /t/")).toBe("a, as in apple t, as in tree")
 	})

@@ -61,8 +61,8 @@
     },
     {
       "id": "g6-s02-l02-c2",
-      "prompt": "Put out dough or beans. Say: 'Hydrogen and oxygen make water: 2 H2 and 1 O2. Model it. What do you get, and how do you know that no mass was lost?'",
-      "lookFor": "2 H2O. There are 4 hydrogens and 2 oxygens before and after, so the mass is the same.",
+      "prompt": "Put out dough or beans. Say: 'Hydrogen and oxygen make water: 2 H₂ and 1 O₂. Model it. What do you get, and how do you know that no mass was lost?'",
+      "lookFor": "2 H₂O. There are 4 hydrogens and 2 oxygens before and after, so the mass is the same.",
       "ifNotYet": "Take the models apart on a tray with sides, count the atoms, and rebuild. Do one balance card from Atom Accountant a day for a week.",
       "standards": [
         "MS-PS1-5"
@@ -99,12 +99,12 @@
           },
           {
             "type": "problem",
-            "text": "Count the atoms: 2 H2O2 → 2 H2O + O2. Hydrogen: ___ before and ___ after. Oxygen: ___ before and ___ after.",
+            "text": "Count the atoms: 2 H₂O₂ → 2 H₂O + O₂. Hydrogen: ___ before and ___ after. Oxygen: ___ before and ___ after.",
             "answer": "none"
           },
           {
             "type": "problem",
-            "text": "Draw a model with circles that shows C + O2 → CO2. Use a key.",
+            "text": "Draw a model with circles that shows C + O₂ → CO₂. Use a key.",
             "answer": "space",
             "space": 1.5
           },
@@ -199,7 +199,7 @@
       },
       {
         "type": "choose",
-        "say": "How many molecules of water do you get from 2 H2 and 1 O2?",
+        "say": "How many molecules of water do you get from 2 H₂ and 1 O₂?",
         "options": [{"text": "1"}, {"text": "4"}, {"text": "2"}, {"text": "3"}, {"text": "6"}],
         "answer": 2,
         "hints": [
@@ -212,12 +212,12 @@
         "say": "Is the count of every atom the same on both sides?",
         "bins": [{"text": "Balanced"}, {"text": "Not balanced"}],
         "items": [
-          {"text": "C + O2 → CO2", "bin": 0},
-          {"text": "H2 + O2 → H2O", "bin": 1},
-          {"text": "N2 + 3 H2 → 2 NH3", "bin": 0},
-          {"text": "CO + O2 → CO2", "bin": 1},
-          {"text": "2 H2O2 → 2 H2O + O2", "bin": 0},
-          {"text": "CH4 + O2 → CO2 + 2 H2O", "bin": 1}
+          {"text": "C + O₂ → CO₂", "bin": 0},
+          {"text": "H₂ + O₂ → H₂O", "bin": 1},
+          {"text": "N₂ + 3 H₂ → 2 NH₃", "bin": 0},
+          {"text": "CO + O₂ → CO₂", "bin": 1},
+          {"text": "2 H₂O₂ → 2 H₂O + O₂", "bin": 0},
+          {"text": "CH₄ + O₂ → CO₂ + 2 H₂O", "bin": 1}
         ],
         "hints": [
           "Count one kind of atom at a time. Which one looks easiest?",
@@ -226,13 +226,13 @@
       },
       {
         "type": "choose",
-        "say": "H2 + O2 → H2O doesn't balance. Hana fixes it by writing H2 + O2 → H2O2. What went wrong?",
+        "say": "H₂ + O₂ → H₂O doesn't balance. Hana fixes it by writing H₂ + O₂ → H₂O₂. What went wrong?",
         "options": [
-          {"text": "She changed what is made. H2O2 isn't water."},
+          {"text": "She changed what is made. H₂O₂ isn't water."},
           {"text": "Nothing. It balances now, so it is right."},
           {"text": "She forgot to count the hydrogens on the left."},
           {"text": "She used one oxygen too many on the left."},
-          {"text": "She should have taken the O2 away instead."}
+          {"text": "She should have taken the O₂ away instead."}
         ],
         "answer": 0,
         "hints": [

@@ -90,6 +90,8 @@ export function speakableSounds(text: string): string {
 		)
 		.replace(/ ?_+ ?/g, " blank ")
 		.replace(/blank (?=[.,?!;:])/g, "blank")
+		// The small figures in H₂O are read as the plain ones, which every voice knows.
+		.replace(/[₀-₉]/g, (d) => String(d.charCodeAt(0) - 0x2080))
 		.trim()
 }
 

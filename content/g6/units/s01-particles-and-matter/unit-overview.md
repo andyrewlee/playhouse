@@ -33,7 +33,7 @@ A kitchen thermometer is the one thing worth buying if you don't have it. You'll
 ## How you'll know it's working
 
 - Your child says what the particles are doing without being asked.
-- Your child reads CO2 as one carbon and two oxygens, and can build it.
+- Your child reads CO₂ as one carbon and two oxygens, and can build it.
 - Your child looks at a flat line on a graph and asks, "What is changing there?"
 - Your child points out something wrong with a model, including their own.
 - Your child asks where a fact came from and who wrote it.

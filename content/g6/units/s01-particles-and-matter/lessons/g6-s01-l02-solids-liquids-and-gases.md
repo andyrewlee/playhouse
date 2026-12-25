@@ -170,7 +170,7 @@ Everything stays put away. Let your child sketch particles for any question, eve
 
 1. "Why can you smell an orange being peeled across the room?" **Answer:** Gas particles from the peel move fast and spread out through the air
 2. "I put a capped, empty bottle in the freezer and its sides suck in. Did air escape?" **Answer:** No; the particles slowed down, hit the sides less hard and moved closer together
-3. "Ice, water, steam: what stays exactly the same?" **Answer:** The molecules; each is still H2O and the same size
+3. "Ice, water, steam: what stays exactly the same?" **Answer:** The molecules; each is still H₂O and the same size
 4. "How would you prove that pitch is a liquid?" **Answer:** Give it a long time and show that it flows
 
 **Mastery:** 3 of 4 correct, with particles in the answers to 1 and 2. If not yet, do the bottle in the freezer for real, and explain one everyday thing a day by saying what the particles are doing.

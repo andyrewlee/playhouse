@@ -13,7 +13,7 @@ Do the check a few days after lesson 4, when the details have had time to fade. 
 
 ## The check
 
-1. **Build it from the formula (MS-PS1-1).** Say: "Here is C2H6. It's a gas called ethane. What atoms are in one molecule, and how many altogether? Build or draw it. Join the carbons to each other first." **Answer:** 2 carbons and 6 hydrogens, 8 in all; 3 hydrogens on each carbon
+1. **Build it from the formula (MS-PS1-1).** Say: "Here is C₂H₆. It's a gas called ethane. What atoms are in one molecule, and how many altogether? Build or draw it. Join the carbons to each other first." **Answer:** 2 carbons and 6 hydrogens, 8 in all; 3 hydrogens on each carbon
 2. **Molecule or pattern (MS-PS1-1).** Say: "Ice melts into water molecules. When salt melts, there are no salt molecules in it. Explain how that can be, and draw a bit of each." **Answer:** Water has separate groups of 3 atoms; salt is a repeating pattern with no groups
 3. **The bottle on the windowsill (MS-PS1-4).** Show a capped, empty bottle. Say: "I leave this on a sunny windowsill and it feels tight. That night it feels soft. No air got in or out. What did the particles do?" **Answer:** Faster and hitting harder in the sun, slower at night; same number, same size
 4. **Read the numbers (MS-PS1-4).** Show this list: minute 0, 10 °C; minute 2, 32 °C; minute 4, 44 °C; minute 6, 44 °C; minute 8, 44 °C; minute 10, 58 °C. Say: "A solid was heated steadily. Sketch the graph. What happened at 44 degrees, and what were the particles doing?" **Answer:** Up, flat at 44 °C, up; it was melting while heat pulled the particles loose
