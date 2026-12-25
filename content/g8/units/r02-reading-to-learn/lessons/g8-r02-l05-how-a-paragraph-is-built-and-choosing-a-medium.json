@@ -11,7 +11,7 @@
   "sessions": 2,
   "materials": [
     "The article The Telescope That Needed Glasses, printed in large type",
-    "A copy of the paragraph What went wrong, one numbered sentence per line",
+    "The first paragraph of What went wrong, with its six sentences numbered",
     "The video script Hubble's Second Chance, for you to perform",
     "A shiny metal soup spoon",
     "Index cards",
@@ -65,7 +65,7 @@
           {"type": "problem", "text": "What does the last sentence of the paragraph add? How does it connect to the next section?", "answer": "lines", "lines": 3},
           {"type": "problem", "text": "How is the key idea more refined at the end of the paragraph than at the beginning?", "answer": "lines", "lines": 3},
           {"type": "problem", "text": "Name two things the video shows or does that the article cannot.", "answer": "lines", "lines": 3},
-          {"type": "problem", "text": "Your cousin Bao watched only the video. Name two important facts the article gives that Bao missed.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Bao watched only the video. Name two important facts the article gives that Bao missed.", "answer": "lines", "lines": 3},
           {"type": "problem", "text": "Siobhan's class is building a web page about Hubble with text, images and links. What are the advantages and disadvantages of that kind of digital page?", "answer": "lines", "lines": 4},
           {"type": "problem", "text": "Amara must explain to a class why Hubble's mirror failed and how it was fixed. Which medium, or which mix, should Amara use? Weigh the advantages and disadvantages in a paragraph.", "answer": "lines", "lines": 5}
         ]

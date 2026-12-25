@@ -12,7 +12,7 @@ In Grade 7 your child looked at how whole sections build a text. Grade 8 zooms i
 About 10 minutes.
 
 - Read both texts yourself, and practice the video script aloud once with its pauses. (5 min)
-- Print the article. Copy the paragraph What went wrong onto its own sheet, one sentence per line, numbered 1 to 6. The practice page under Printables has the article and the video script, with the paragraphs numbered. (3 min)
+- Print the practice page. It has the article and the video script. In the first paragraph of What went wrong, write a small 1 to 6 in front of the six sentences. (2 min)
 - Put a shiny metal soup spoon on the table for the hook. (1 min)
 - On a sheet of paper, draw a chart with three columns, Print article, Video and Digital page, and two rows, Advantages and Disadvantages. (1 min)
 - An index card to cover sentences, highlighters, a pencil, scissors and an envelope for the game.
@@ -99,7 +99,7 @@ NARRATOR: Hubble's first mistake became one of NASA's greatest comebacks.
 
 ### Step 3. Cover: what each sentence holds up (10 min)
 
-**Do:** Use the numbered copy of What went wrong. Your child covers one sentence at a time with the index card while you read the paragraph aloud without it. After each, they say what broke and write that sentence's job in the margin: clears up a wrong idea, states the key idea, explains background, gives precise evidence, shows the result, restates with a comparison. Then swap the order of sentences 3 and 4 and read it once more.
+**Do:** Use the paragraph with the six numbered sentences. Your child covers one sentence at a time with the index card while you read the paragraph aloud without it. After each, they say what broke and write that sentence's job in the margin: clears up a wrong idea, states the key idea, explains background, gives precise evidence, shows the result, restates with a comparison. Then swap the order of sentences 3 and 4 and read it once more.
 
 **Say:** "Every sentence has a job. Take it away, and something breaks. What broke?"
 
@@ -127,7 +127,7 @@ NARRATOR: Hubble's first mistake became one of NASA's greatest comebacks.
 
 **Say:** "There's no best medium, only the best one for the job. Defend each pick in one sentence."
 
-**Your child:** "Test: the article, because it explains the cause and I can reread it. Cousin: the video, because of the slider. Report: the digital page, because it has the words and the pictures." If they pick the same one every time, ask "What would your cousin do with the 1.3-millimeter part?"
+**Your child:** "Test: the article, because it explains the cause and I can reread it. Cousin: the video, because of the slider. Report: the digital page, because it has the words and the pictures." If they pick the same one every time, ask "What would a little cousin do with the 1.3-millimeter part?"
 
 ## Day 2: Practice
 
@@ -140,7 +140,7 @@ Reread both texts, with your child reading the article aloud and you performing 
 5. What does the last sentence of the paragraph add? How does it connect to the next section?
 6. How is the key idea more refined at the end of the paragraph than at the beginning?
 7. Name two things the video shows or does that the article cannot.
-8. Your cousin Bao watched only the video. Name two important facts the article gives that Bao missed.
+8. Bao watched only the video. Name two important facts the article gives that Bao missed.
 9. Siobhan's class is building a web page about Hubble with text, images and links. What are the advantages and disadvantages of that kind of digital page?
 10. Amara must explain to a class why Hubble's mirror failed and how it was fixed. Which medium, or which mix, should Amara use? Weigh the advantages and disadvantages in a paragraph.
 

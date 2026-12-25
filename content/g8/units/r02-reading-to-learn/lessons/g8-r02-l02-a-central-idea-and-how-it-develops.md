@@ -117,7 +117,7 @@ Reread the article, with your child reading all of it aloud. Then answer these a
 7. Why does the article say the ozone layer is healing "slowly"? Quote the reason.
 8. Tobias is making a school poster and needs the one sentence in The world agrees that best proves nations worked together. Which sentence should Tobias use? Explain.
 9. Mei wrote this for a club newsletter: "Greedy chemical companies foolishly tried to stop scientists from saving the planet." Rewrite it so it is objective.
-10. Your grandfather remembers spray cans with CFCs and asks what the article says. Write him an objective summary in five sentences or fewer, starting with the central idea.
+10. Mr. Abara, 80, remembers spray cans with CFCs and asks what the article says. Write him an objective summary in five sentences or fewer, starting with the central idea.
 
 **Answer key:**
 

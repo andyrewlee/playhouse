@@ -8,7 +8,7 @@ Your child cites the evidence that most strongly supports each point and explain
 
 Every lesson has original texts of 450 to 800 words written for it, so no library trip is needed. Lesson 5 includes a short video script for you to perform. Your child reads long sections aloud and on their own, which builds toward reading nonfiction at the high end of grades 6 to 8 independently and well by the end of the year.
 
-Plan on two sessions of about 40 minutes for each lesson: day 1 teaches, day 2 practices. With 8 lessons, the unit takes about four weeks alongside a math lesson each day. Keep a few nonfiction books, a newspaper or news magazine and a favorite science video channel nearby: every question in these lessons works with them too.
+Plan on two sessions of about 40 minutes for each lesson: day 1 teaches, day 2 practices. If your quiet time is half an hour, stop at the end of any step and go on from there tomorrow. With 8 lessons, the unit takes about four weeks alongside a math lesson each day. Keep a few nonfiction books, a newspaper or news magazine and a favorite science video channel nearby: every question in these lessons works with them too.
 
 ## Lessons at a glance
 

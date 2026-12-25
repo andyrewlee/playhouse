@@ -108,7 +108,7 @@ Reread the article, with your child reading the first two sections aloud on thei
 7. ★ Yuki is writing a museum label that says the object came from space, not from Earth. Which sentence should Yuki quote as proof? Explain your choice.
 8. Rank these from strongest to weakest as evidence that scientists are not completely sure what the object was: "Scientists still debate some details"; "Others think it was an icy comet"; "Most scientists today think that a space rock". Explain your ranking.
 9. Infer why the author includes the 2013 Chelyabinsk event. Give the evidence that most strongly supports your inference.
-10. Your neighbor Mrs. Okafor calls Tunguska "just a strange old story." Write her a paragraph that answers: "Was the Tunguska event dangerous, or just strange?" Use the two strongest pieces of evidence you can find, from two different sections, and explain why each is strong.
+10. A neighbor, Mrs. Okafor, calls Tunguska "just a strange old story." Write her a paragraph that answers: "Was the Tunguska event dangerous, or just strange?" Use the two strongest pieces of evidence you can find, from two different sections, and explain why each is strong.
 
 **Answer key:**
 

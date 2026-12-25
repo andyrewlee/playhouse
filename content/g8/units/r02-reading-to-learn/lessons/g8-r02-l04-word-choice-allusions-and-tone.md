@@ -184,7 +184,7 @@ Your child makes a "training set" of ten cards, each with one word from the arti
 
 **You need:** 12 index cards, a pencil
 
-Write six allusions on six cards: Pandora's box, a Trojan horse, the sorcerer's apprentice, an Achilles' heel, a Herculean task, the boy who cried wolf. On the other six, write the story behind each in one line. Shuffle all 12 and lay them face down in rows. On your turn, flip two. If they match, you keep the pair only if you can use the allusion in a true sentence about this week ("Cleaning the garage was a Herculean task"). If your sentence doesn't fit the story, the other player can steal the pair by giving a better one. If the cards don't match, flip them back. Most pairs wins. Remembering where cards are matters, but so does picking which pair you can really use.
+Write six allusions on six cards: Pandora's box, a Trojan horse, the sorcerer's apprentice, an Achilles' heel, a Herculean task, the boy who cried wolf. On the other six, write the story behind each in one line. (Not told on Day 1: Achilles was a hero who could be hurt only in his heel. Hercules had to do twelve nearly impossible jobs. The boy lied about a wolf so often that nobody came when it was real.) Shuffle all 12 and lay them face down in rows. On your turn, flip two. If they match, you keep the pair only if you can use the allusion in a true sentence about this week ("Cleaning the garage was a Herculean task"). If your sentence doesn't fit the story, the other player can steal the pair by giving a better one. If the cards don't match, flip them back. Most pairs wins. Remembering where cards are matters, but so does picking which pair you can really use.
 
 ### Tone dial (8 min)
 
