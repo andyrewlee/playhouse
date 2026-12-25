@@ -52,6 +52,22 @@ Think out loud: "How much salt? How much ice? How fast? And compared with what? 
 - **Leaving a number to speak for itself.** The writer knows why it matters. Point at it and ask "So what changed, and for whom?"
 - **Using *then* for everything.** It's never wrong about order, so it feels safe. But is it order, or purpose, or a cause? *Because*, *so that* and *once* say more.
 
+## What a good answer sounds like
+
+Here is one conclusion from the salt and ice test, written three ways.
+
+- **Good:** *In this test, the salted ice melted faster than the plain ice. We tested only one cube of each, so the test should be repeated.* It says what was found, and what's weak about it.
+- **Nearly:** *Salt makes ice melt faster.* It may well be true, and it's bigger than one test. Ask, "How many cubes?"
+- **Not yet:** *It was so cool how fast it melted!* Ask, "How fast? Compared with what?"
+
+And one line about the canal:
+
+- **Good:** *The canal cut the cost of moving grain, so farmers inland could sell to buyers in New York.* It says what changed, and for whom.
+- **Nearly:** *The canal made shipping cheaper.* Ask, "So what? Who gained?"
+- **Not yet:** *The canal was very important.* Ask, "To whom? How would we know?"
+
+**To mark a lab report**, follow the procedure in your head. Could a stranger do it? Are the results only what was seen or measured? **To mark a history piece**, ask: is the claim exact, does every number get explained, and where did it come from? In both, cross out *very*, *amazing* and *gross*, and see if anything is lost.
+
 ## Try it yourself
 
 1. Which one belongs in a lab report: "The water smelled disgusting" or "The water had a strong odor"?

@@ -60,6 +60,24 @@ Think out loud: "The narrator is looking back, so they can know more now than th
 - **Letting the narrator know too much.** The writer knows the ending, and it leaks. Ask "When is this person telling it? Would they know that yet?"
 - **Explaining away feedback.** "What I meant was..." It's natural, because in their head it's all there. Have them write the explanation down. Then find the place in the story where it belongs.
 
+## What a good answer sounds like
+
+Here is one ending, written three ways.
+
+- **Good:** *"You're all right. Keep going." I thought he meant the bike.* It's a thought only this narrator could have, looking back.
+- **Nearly:** *Looking back, I realize my dad was telling me something important about life.* It reflects, but it stays vague. Ask, "What was he telling you? Which words did he use?"
+- **Not yet:** *I learned that family matters most.* Ask, "Could that end a different story?" Then look for something only this one has.
+
+**To mark a story**, ask:
+
+1. When is the narrator telling this, and do they ever know too much?
+2. What could be lost?
+3. Is there a line that means two things?
+4. Where does time stretch, and is it the right place?
+5. Does the ending belong to this story alone?
+
+Read it once without a pencil. Then tell your child three things: the line you remember, the place where you drifted, and one thing you wanted to know. That's what an editor does. Let them decide what to change, and ask them to explain a choice they kept. A writer who can defend a line is thinking like one.
+
 ## Try it yourself
 
 1. Someone burns dinner, and their sister says, "I wasn't that hungry anyway." What's the subtext?

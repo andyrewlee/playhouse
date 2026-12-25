@@ -56,6 +56,22 @@ Think out loud: "The claim is to close Mill Street on Saturdays."
 - **Treating an analogy as an exact match.** It explained things so nicely! Ask "Where does it stop working?" Finding the break shows real understanding.
 - **Trusting the more exciting account.** Confidence and drama feel like knowledge. Ask who wrote it down, when, and how they'd have known.
 
+## What a good answer sounds like
+
+You ask, "How strong is the Mill Street argument?"
+
+- **Good:** *Its best support is the shops' busiest day, but the fair may have caused that, so it isn't proof. When the street was paved is irrelevant. The writer is fair about deliveries and answers that worry.* It weighs each part, and gives another explanation.
+- **Nearly:** *It's strong because the shops were busy.* Ask, "What else was happening that day?"
+- **Not yet:** *I'd like a street with no cars.* Ask, "And if you owned a shop there, would this convince you?"
+
+You ask what two texts disagree about.
+
+- **Good:** "They agree that the library was lost. They disagree about when, which is a fact, and about who's to blame, which is partly interpretation."
+- **Nearly:** "They say different things about it." Ask for one point where they agree, then one where they don't.
+- **Not yet:** "One of them is wrong." Ask, "About what, exactly? How could anyone check?"
+
+**To mark a written answer**, look for a verdict with a limit in it: *partly*, *only if*, *except that*. At this level a plain yes or no is usually unfinished.
+
 ## Try it yourself
 
 1. Fact or interpretation? "The ship sank at 2 a.m." and "The captain was a coward."

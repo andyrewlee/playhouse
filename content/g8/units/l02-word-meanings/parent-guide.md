@@ -52,6 +52,22 @@ Think out loud: "*Loquacious.* There's a *but*, so there's a contrast. On Thursd
 - **Calling any surprise "ironic".** People do it all the time. Ask "Did it come out of somebody's mouth?" If it didn't, it isn't *verbal* irony.
 - **Making the bridge too vague.** "They go together" is true of nearly any pair. Test it on *spoon* and *moon*. If it fits those, it isn't saying enough.
 
+## What a good answer sounds like
+
+You ask, "What does the mayor mean by *Slightly*?"
+
+- **Good:** "She means it's badly damaged. There are fish in the reading room, so *slightly* can't be serious. It's understatement." The meaning, how we know, and the name.
+- **Nearly:** "She's being sarcastic." Close: she says less than she means, but is there a sting? Ask, "Who would it hurt?"
+- **Not yet:** "It wasn't damaged much." Read the part about the fish again.
+
+You ask, "Why write *resolute* and not *bullheaded*?"
+
+- **Good:** "Both won't give in, but *resolute* sounds brave. The writer admires her."
+- **Nearly:** "It's nicer." Ask, "Nicer how? What does it tell you about the writer?"
+- **Not yet:** "They mean the same." Ask which one they'd want on a school report.
+
+They write a bridge sentence for *thermometer* and *temperature*. "A thermometer measures temperature" is good. "A thermometer is about temperature" is nearly there, since *about* fits too many pairs. Ask for a stronger verb.
+
 ## Try it yourself
 
 1. "Unlike her *taciturn* brother, Priya chatted with everyone on the bus." What does *taciturn* mean?

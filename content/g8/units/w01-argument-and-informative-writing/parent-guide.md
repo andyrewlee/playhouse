@@ -50,6 +50,26 @@ Think out loud: "*Some residents argue* tells me a view is coming that isn't the
 - **Dropping in a number and moving on.** Numbers look as if they speak for themselves. Ask "So what does that show?" and write down what they say.
 - **Starting formal and ending casual.** Attention runs out before the page does. Revise the *last* paragraph first, while they're fresh.
 
+## What a good answer sounds like
+
+Here is one paragraph, written three ways.
+
+- **Good:** *Others suggest opening on Sundays instead. Sunday hours would help families, but they would not help students who need a quiet place on a school night.* It treats the other idea fairly, and shows the exact difference.
+- **Nearly:** *Others suggest Sundays, but evenings are better.* The view is named, and brushed aside. Ask, "Better for whom? What can't Sundays do?"
+- **Not yet:** *Some people disagree, but they are wrong.* Ask, "Who are they? Say it so that they'd nod."
+
+**To mark an argument**, ask:
+
+1. Does the claim say who should do what?
+2. Are the opposing and alternate claims both there, and fair?
+3. Does every piece of evidence come with a sentence saying what it proves?
+4. Can I find a hasty generalization, a false cause or a false choice?
+5. Is the last paragraph as careful as the first?
+
+**To mark an informative piece**, read only the headings and first sentences. They should make sense alone. Then ask whether each fact teaches something, or only fills space.
+
+Give one praise, one question and one job. Ask for a second draft before you mention commas.
+
 ## Try it yourself
 
 1. You argue for free bus rides for students. Is "Give students half-price passes" an opposing or an alternate claim?

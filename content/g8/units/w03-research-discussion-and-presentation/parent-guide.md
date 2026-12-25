@@ -52,6 +52,22 @@ Think out loud: "Is the ad false? No, there are 200 jobs. What did it leave out?
 - **Reporting sources one at a time.** "Source 1 says... Source 2 says..." It's tidy, and nothing gets joined. Ask "What do you know now that no single source told you?"
 - **Preparing only their own side.** They're getting ready to win. Ask for the two best points on the other side before the talk begins.
 
+## What a good answer sounds like
+
+New information arrives: most of the water park's jobs are only for the summer.
+
+- **Good:** "I didn't know that. I still think it helps teenagers, but I'd support it only if the town keeps looking for year-round jobs." It names the fact, keeps what still stands, and adds a limit.
+- **Nearly:** "OK, then I'm against it." They listened, and swung all the way over. Ask, "Is any of your first reason still true?"
+- **Not yet:** "The ad says 200 jobs." Ask, "What did the ad leave out, and why might it?"
+
+They pull sources together.
+
+- **Good:** *The ad and the application give the same number, but only the application says that most of the jobs are seasonal.*
+- **Nearly:** *The ad says 200 jobs. The paper says 200 in summer.* Ask, "What do you know now that neither one told you alone?"
+- **Not yet:** one source, retold. Send them to a second.
+
+**To mark a project**, ask: is the question answered, and did it lead to a new one? Does each fact and number have credit? Is there evidence for a side your child doesn't take? In the talk, did each picture explain something?
+
 ## Try it yourself
 
 1. You write "The storm lasted nine hours" in your own words from a museum page. Does it need credit?

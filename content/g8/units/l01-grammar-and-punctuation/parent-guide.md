@@ -50,6 +50,22 @@ Think out loud: "*A window was broken.* By whom? In an apology, that's the one t
 - **Deciding the passive is bad.** Many people have been told so. "The bridge was closed at noon" is perfectly good, since the bridge is what matters. Ask "Who is this sentence *about*?"
 - **Doubling letters by feel.** *Occurred* has two r's and *offered* has one, which seems unfair. Listen for the loud part. In oc-CUR it's at the end, so double. In OF-fer it isn't, so don't.
 
+## What a good answer sounds like
+
+They revise *A window was broken during practice*, from an apology.
+
+- **Good:** *I broke a window during practice.* "The passive hid who did it, and in an apology that's the point." The change, and the reason for choosing it.
+- **Nearly:** *The window was broken by me during practice.* It's honest now, and still passive. Ask, "Who is the sentence about?"
+- **Not yet:** *A window had been broken.* The tense changed and nobody owned up. Ask, "By whom?"
+
+They finish *If I ___ taller, I'd play center.*
+
+- **Good:** *were*, "because I'm not."
+- **Nearly:** *was*. Many people say it. Tell them that formal writing wants *were* for something untrue.
+- **Not yet:** *am*. Ask, "Are you? Then it's a wish."
+
+**To mark a piece**, underline the verbs in one paragraph. Does the voice or the time change for no reason? Is anyone being hidden? Then ask your child to defend one passive sentence. If they can say why it's better that way, it stays. The goal is a choice, not a ban.
+
 ## Try it yourself
 
 1. Make this active: "The cake was eaten by my brother."
