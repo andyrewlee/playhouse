@@ -55,7 +55,7 @@ Cover the answers. Say yours aloud, as if your child had asked.
 
 **Answers:**
 
-1. 500 BCE, by 456 years. With two BCE dates, you subtract.
+1. 500 BCE, by 456 years. With two BCE dates, you subtract. With one BCE and one CE, you add.
 2. A lot, then one person decides. Many real systems are mixtures.
 3. Such as: who he was and what he wanted; what the people themselves said or did; whether there's other evidence, such as burned forts.
 
