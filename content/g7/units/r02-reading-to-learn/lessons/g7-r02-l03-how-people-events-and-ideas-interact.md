@@ -99,7 +99,7 @@ Over the next 150 years, many countries made vaccination common or even required
 
 **Say:** "Here an idea changes over time. What do we believe now that people didn't in 1796? Why would the author put this paragraph in?"
 
-**Your child:** "Now we have safety rules, especially for kids. Jenner was brave but took a risk with James." Some point to the 22 orphans as well: "Did anybody ask them?" That is a strong answer, and it belongs here. The author wants readers to judge Jenner by the ideas of his time and of ours.
+**Your child:** "Now we have safety rules, especially for kids. Jenner was brave but took a risk with James." Some point to the 22 orphans as well: "Did anybody ask them?" That is a strong answer, and it belongs here. If they bring up the arguments about vaccines today, ask what you would ask Jenner: "How many people was it tested on? Who checked the results?" The author wants readers to judge Jenner by the ideas of his time and of ours.
 
 ## Day 2: Practice
 

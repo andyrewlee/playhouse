@@ -102,7 +102,7 @@ Since 1977, scientists have found hundreds of vent fields in oceans around the w
 
 **Say:** "Which card, and which three words prove it? Now compare the two endings. What did each change do?"
 
-**Your child:** Often grabs "happy." Ask "What kind of happy? Is it the right card?" They land on amazed or curious, with "They found a garden," "strangest of all" and "thrive." In the ending, stranger became different, proof became evidence and may, and always became some: smaller, less sure and less exciting.
+**Your child:** Often grabs "happy." Ask "What kind of happy? Is it the right card?" They land on amazed or curious, with "They found a garden," "strangest of all" and "thrive." In the ending, stranger became different, proof became evidence and may, and always became some: smaller, less sure and less exciting. A sharp reader may say the worm still takes in oxygen, and oxygen comes from plants in the light. They're right, so the careful ending is truer here. The other one is more exciting.
 
 ## Day 2: Practice
 

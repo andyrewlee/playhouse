@@ -103,7 +103,7 @@ Apollo was a magnificent achievement. It was also a choice, and every choice has
 
 **Say:** "What does each author want you to conclude, and which lane of cards pushes you there? Is Marsh against Apollo completely?"
 
-**Your child:** "Reyes wants us to think it was worth it. Marsh wants us to see a price." Many say Marsh hates Apollo. Point to "Apollo was a magnificent achievement." She admires it and still questions the cost.
+**Your child:** "Reyes wants us to think it was worth it. Marsh wants us to see a price." Many say Marsh hates Apollo. Point to "Apollo was a magnificent achievement." She admires it and still questions the cost. If they say "Then you can't believe anybody," point to the Both lane: "These are the facts that two people who disagree both accept. What does that tell you about them?"
 
 ## Day 2: Practice
 

@@ -46,7 +46,7 @@
       "id": "g7-r02-l06-c2",
       "prompt": "Ask: 'Trace the argument. What is the claim, what are the reasons, and is the evidence for each reason relevant and sufficient?'",
       "lookFor": "Claim: choose shielded, dimmable LED lights. Reason 1 (money): the town energy report, relevant and fairly strong. Reason 2 (wildlife): the bird statistic is about crashing into buildings, so only partly relevant and not sufficient. Reason 3 (night sky): the 80 percent study is relevant and strong; the pyramids are not relevant.",
-      "ifNotYet": "Fill in the argument map together, then for each card ask 'Is this about Millbrook's streetlights? Is there enough of it?'",
+      "ifNotYet": "Fill in the argument map together, then for each card ask 'Is this about that exact reason? Is there enough of it?'",
       "standards": ["RI.7.8"],
       "milestone": "Traces an argument and judges whether its evidence is relevant and sufficient."
     },

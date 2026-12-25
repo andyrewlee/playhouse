@@ -120,7 +120,7 @@ ANNA: I think of my father's voice on the stairs. And then I sleep well.
 
 ### Step 5. Chart: what each version adds and leaves out (8 min)
 
-**Do:** Now show the script. Your child fills in the two-column chart, row by row.
+**Do:** Now show the script, and say that Anna and Pieter are invented for this lesson, though the facts are real. ("What would a real documentary have to do?" Find people who were there.) Your child fills in the two-column chart, row by row.
 
 **Say:** "How does each one start? How is each one organized? What does each leave out, and why might that be on purpose?"
 
