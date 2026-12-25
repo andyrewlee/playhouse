@@ -26,7 +26,7 @@ Fill the bowl with everyday changes: *The park has a new fence. Uncle grew a bea
 
 **You need:** string, clothespins, index cards, crayons
 
-Hang the string along a wall. For each story, your child makes two cards: one with the year and a drawing of what changed, the other with a big question about it. Clip them up in order: 1849, 1955, 1960, 1977. Add the year your child was born and the years of two family changes. For one family card, ask two people what they remember, and hang both tellings below it.
+Hang the string along a wall. For each story, your child makes two cards: one with the year and a drawing of what changed, the other with a big question about it. Clip them up in order: 1849, 1955, 1960, 1977. Add the year your child was born and the years of two changes closer to home, such as a new pet or a new playground. For one of those, ask two people what they remember, and hang both tellings below it.
 
 **Make it easier:** You write the years, and they do the drawings.
 

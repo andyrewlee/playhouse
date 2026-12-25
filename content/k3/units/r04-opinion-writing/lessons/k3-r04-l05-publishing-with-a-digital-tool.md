@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Ten minutes. Open the voice recorder on your phone or tablet, make a test recording, and turn the volume up. Before your child arrives, record one 'mystery' clip: say 'I like tea because it is warm' with your hand over your mouth, turned away from the phone. Pick a private way to share (a message to Grandma, or playing it on a video call). Don't post their recording or picture publicly, and leave out their full name and where you live. For the games, find a pretend microphone (a hairbrush or spoon) and draw 5 topic pictures: snow, broccoli, puppies, rain, the bath.
+Ten minutes. Open the voice recorder on your phone or tablet, make a test recording, and turn the volume up. Before your child arrives, record one 'mystery' clip: say 'I like tea because it is warm' with your hand over your mouth, turned away from the phone. Pick a private way to share (a message to someone your child loves, or playing it on a video call). Don't post their recording or picture publicly, and leave out their full name and where you live. For the games, find a pretend microphone (a hairbrush or spoon) and draw 5 topic pictures: snow, broccoli, puppies, rain, the bath.
 
 ## Day 1: Teach, step by step (about 15 minutes)
 

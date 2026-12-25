@@ -8,7 +8,7 @@ Your child will be a history detective. They will look closely at something old,
 
 Nobody can go back and look at the past. So how does anyone know what happened? They look for what got left behind. Historians call these traces **sources**. They come in a few kinds. There are **objects**: a worn shoe, a coin, a spoon. There are **pictures**: photos, paintings, drawings. There's **writing**: letters, lists, labels, diaries. And there are **people** who remember and tell. You used that last one in your interview.
 
-Each kind is good at something different. A baby shoe shows you how small your child was. It can't tell you what made them laugh. A photo shows who was at the party, but not what the cake tasted like. A letter tells what someone was thinking, but only one person's side. So detectives like to have more than one. When two different clues agree, you can be much more sure.
+Each kind is good at something different. A baby shoe shows you how small somebody was. It can't tell you what made them laugh. A photo shows who was at the party, but not what the cake tasted like. A letter tells what someone was thinking, but only one person's side. So detectives like to have more than one. When two different clues agree, you can be much more sure.
 
 There's a skill to it that children can begin right now: telling apart what you **see** and what you **think**. "There's a hole in the toe" is something you can see. "Somebody wore these a lot" is what you think, *because* of the hole. Both are useful. Trouble comes when we mix them up.
 
@@ -53,7 +53,7 @@ You don't need antiques. A chipped mug, an old library card, a key that fits not
 
 ### Step 3. Predict: which clue will tell us? (4 min)
 
-**Do:** Put out all your old things. Ask three questions. For each one, your child predicts which thing will answer it, and then you look together. *Who was there that day? How big were your feet when you were a baby? What did somebody want to say?*
+**Do:** Put out all your old things. Ask three questions. For each one, your child predicts which thing will answer it, and then you look together. *Who was there that day? How big were somebody's feet? What did somebody want to say?*
 
 **Say:** "Before we look, which one do you think can tell us that? Why?"
 

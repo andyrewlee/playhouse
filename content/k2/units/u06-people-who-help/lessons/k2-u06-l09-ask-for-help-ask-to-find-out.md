@@ -53,7 +53,7 @@ Kindergarten speakers "ask and answer questions in order to seek help, get infor
 ### You do: your child's turn (3 min)
 **Say:** "Now you're a reporter. Reporters ask helpers questions. Here's your microphone."
 **Do:** Play a helper: yourself at your job, or a pretend firefighter or chef. Your child asks 2 or 3 questions into the tube. Starters if needed: "Who do you help? Where do you work?"
-**Do:** Swap. You hold the microphone: "Who is in your family? What do you like to play? Where do you sleep?" **Listen for:** answers that match the question word. If they answer "Where do you sleep?" with "my teddy," say: "Where means a place. Where is your teddy at night?"
+**Do:** Swap. You hold the microphone: "Who makes you laugh? What do you like to play? Where do you sleep?" **Listen for:** answers that match the question word. If they answer "Where do you sleep?" with "my teddy," say: "Where means a place. Where is your teddy at night?"
 **Do:** Say something they won't understand, on purpose: "I'm a little parched." If they look puzzled, **Say:** "When you don't understand, you can ask: What does that mean?" Then explain: "Parched means thirsty."
 
 ### Who is talking? (3 min)

@@ -69,7 +69,7 @@ Your child answers out loud. Listen for details that fit and complete sentences.
 2. Amara says "dog barking". Make it a sentence.
 3. Which detail fits Omar's story about a snowy day? (a) "The snow crunched under my boots." (b) "My shirt has a pocket."
 4. Describe your shoes in two complete sentences.
-5. Describe a person in our family in three complete sentences: how they look, what they like to do and how you feel with them.
+5. Describe a person you know well in three complete sentences: how they look, what they like to do and how you feel with them.
 6. Tell me about something that happened this week. Say who, where, what happened and how you felt.
 7. Explain how to get from your bed to the kitchen. Then draw a simple map and explain it again. Which way was clearer?
 8. Pick one thing you made, such as a drawing or a block tower. Present it to the family in four complete sentences, and show it while you talk.

@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. Pick a family photo your child likes (on paper, or on your phone) and stick a blank sticky note under it. Print two pages of primary writing paper and put the alphabet chart where they can see it. Write two sentence strips: "The hen is in a bed." and "I see a red cat." Have crayons and a pencil.
+Five minutes. Pick a photo your child likes, of people, a pet or a place (on paper, or on your phone) and stick a blank sticky note under it. Print two pages of primary writing paper and put the alphabet chart where they can see it. Write two sentence strips: "The hen is in a bed." and "I see a red cat." Have crayons and a pencil.
 
 ## Questions to ask
 
@@ -159,7 +159,7 @@ Two players. On your turn, write a short sentence for the other player (I see a 
 
 ### Photo Captions (5 min)
 
-**You need:** 2 or 3 family photos, sticky notes, a pencil
+**You need:** 2 or 3 photos your child likes, sticky notes, a pencil
 
 Your child picks a photo, tells you what is happening, and writes a short caption on a sticky note (I can see Mom. The dog is wet.). Stick it on the photo, and at dinner they read their captions to the family.
 

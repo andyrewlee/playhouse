@@ -10,7 +10,7 @@ The first is a game for any day after lesson 3. The second is the unit project. 
 
 **Standards:** D2.His.9.K-2, D2.His.1.K-2
 
-**You need:** a bag, 5 things that belong to one person in your family, paper, a crayon
+**You need:** a bag, 5 things that belong to someone you both know, paper, a crayon
 
 The keeper secretly chooses someone you both know, and puts five clues about that person into the bag. Mix the kinds: a thing, a picture (without a face!), some writing. Pull them out one at a time. After each clue, the detective says one "I see" and may name a suspect. The detective gets 5 points for solving the case on the first clue, 4 on the second, and so on. But a wrong name costs a point, so it may pay to wait. When the case is solved, put the clues in order, from the oldest to the newest. Then swap jobs. Play two cases each, and see who has more points.
 

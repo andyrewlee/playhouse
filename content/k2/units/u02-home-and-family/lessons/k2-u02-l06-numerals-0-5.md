@@ -35,7 +35,7 @@ The Kindergarten standard K.CC.3 asks children to write numbers and to "represen
 
 ### Warm-up: quick review (2 min)
 **Do:** "Find" the plate with the 0 note. Look shocked.
-**Say:** "Someone ate the snack! They left a note. It's a number. What does this note tell us?"
+**Say:** "A pretend mouse ate the snack! It left a note. It's a number. What does this note tell us?"
 **Listen for:** "It's an O!" or "Zero!" or "They ate it all." Many children call it the letter O. Say: "It looks like O, but it's a number: zero. How many crackers are on this plate?" (None!) "Zero means none. The note was right."
 **Do:** Flash dot cards 2, 4 and 3 for about 2 seconds each. "How many dots? No counting!" This revisits k2-u01-l06.
 **Say:** "Now give me 4 pasta pieces." Your child counts out 4 and stops. This revisits k2-u02-l05.

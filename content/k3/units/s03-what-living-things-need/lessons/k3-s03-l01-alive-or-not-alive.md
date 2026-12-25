@@ -119,7 +119,7 @@ Look at the two bags first. Has anything changed yet? Read "The Seed That Waited
 
 - Sort real things into two hoops of string. Begin with easy ones (a pet, a person, a spoon, a rock), and leave plants until next.
 - Use one question only for a few days: "Does it grow?"
-- Look at photos of your child as a baby and of a plant you've had for a while. "Who grew?"
+- Look at old photos of your child, or of anyone you both know, and at a plant you've had for a while. "Who grew?"
 
 ## If your child is ready for more
 

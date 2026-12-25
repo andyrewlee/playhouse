@@ -13,7 +13,7 @@ Group nouns give your child one tidy word for a whole crowd of things. Irregular
 About 8 minutes.
 
 - Write four sticky notes: bunch, stack, pile, family.
-- Check the kitchen for groups to label: bananas or grapes, a stack of plates or bowls, a pile of mail or towels, and a family photo on the fridge or a phone.
+- Check the kitchen for groups to label: bananas or grapes, a stack of plates or bowls, a pile of mail or towels, and a picture of a family, yours or one in a book.
 - Write 8 pair cards, both words on one card with a line between them: foot / feet, tooth / teeth, goose / geese, man / men, child / children, mouse / mice, fish / fish, sheep / sheep.
 - Make the 27 game cards in Hands-on activities now or on Day 2.
 - Have paper, a pencil and a sheet for the fridge ready.

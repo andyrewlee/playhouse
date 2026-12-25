@@ -26,7 +26,7 @@ At one meal a day, your child pulls a topic from the jar and the talking object 
 
 **You need:** the question-word cards, paper, a pencil, a phone used by you, a folder
 
-Once a week, your child interviews a family member, in person or on a call with you beside them, about a topic such as "when you were six" or "the worst storm you remember". Your child plans three questions with the question-word cards. During the interview, the goal is one surprise question: a new question that grows out of an answer, such as "Why were you scared of the thunder?" Afterward, your child tells you the key details and draws one of them. Keep the pages in a folder called Our Family Stories, and read an old one back at a family dinner to see who remembers it.
+Once a week, your child interviews a family member or a friend, in person or on a call with you beside them, about a topic such as "when you were six" or "the worst storm you remember". Your child plans three questions with the question-word cards. During the interview, the goal is one surprise question: a new question that grows out of an answer, such as "Why were you scared of the thunder?" Afterward, your child tells you the key details and draws one of them. Keep the pages in a folder called Stories People Told Me, and read an old one back at dinner to see who remembers it.
 
 **Make it easier:** Plan two questions, and write them on cards your child can hold during the interview.
 

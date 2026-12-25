@@ -195,4 +195,4 @@ Wash the stone and put it in the pot of broth. Each family member adds one ingre
 
 ## Connect to life
 
-When a sibling shares the last of the crackers, say "That's Stone Soup." When your child helps someone younger, ask "Which fable is that like?" Ask a grandparent for a tale they heard as a child, and what it teaches.
+When a sibling shares the last of the crackers, say "That's Stone Soup." When your child helps someone younger, ask "Which fable is that like?" Ask someone older for a tale they heard as a child, and what it teaches.

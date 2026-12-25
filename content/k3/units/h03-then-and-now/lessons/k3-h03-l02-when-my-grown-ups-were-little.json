@@ -69,7 +69,7 @@
       },
       {
         "type": "choose",
-        "say": "How can you find out what your grandma played when she was little?",
+        "say": "How can you find out what a grown-up you know played when they were little?",
         "options": [{ "text": "Ask her" }, { "text": "Guess" }, { "text": "Look under the bed" }],
         "answer": 0,
         "hints": ["Who was there when it happened?", "She remembers it! What could you do?"]

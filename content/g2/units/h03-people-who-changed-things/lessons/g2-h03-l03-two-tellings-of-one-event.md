@@ -181,9 +181,9 @@ This is a game for two. One of you is the setter. While the other looks away, th
 
 ### Family Double Take (10 min)
 
-**You need:** two relatives, paper, a pencil
+**You need:** two people who shared a day, paper, a pencil
 
-Pick a day that two people in your family both remember. Your child asks each one alone: "What happened? What do you remember best?" Then they make the three piles, and read both stories out at dinner.
+Pick a day that two people you know both remember. Your child asks each one alone: "What happened? What do you remember best?" Then they make the three piles, and read both stories out at dinner.
 
 ## Connect to life
 

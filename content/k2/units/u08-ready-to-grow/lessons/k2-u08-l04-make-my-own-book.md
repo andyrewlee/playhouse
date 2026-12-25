@@ -24,7 +24,7 @@ The Kindergarten writing standards ask children to use "a combination of drawing
 - **alphabet-chart** on the wall, for finding letters
 - **story-cards**: the Beginning, Middle and End cards (green, yellow, red)
 - A favorite picture book, to look at as a model
-- Optional: a baby photo of your child
+- Optional: a baby photo of your child, or a picture of any baby
 
 ## Before you start (2 minutes)
 

@@ -23,7 +23,7 @@ Good questions for any source: *What kind is it? Who made it? What was it for? W
 About 10 minutes.
 
 - On a sheet of paper, draw a simple tent shape with 10 or 12 stars falling around it. Don't say what it is.
-- Four things about one family event, such as a birthday or a trip: an **object** (a candle, a shell), a **picture**, something **written** (a card, a list) and a person who can **tell** about it.
+- Four things about one day your child remembers, such as a birthday or a trip: an **object** (a candle, a shell), a **picture**, something **written** (a card, a list) and a person who can **tell** about it.
 - Paper cut into 6 squares, and crayons.
 - For Dig It Up: a tray, sand or dry oats, and 5 small things from one drawer.
 
@@ -55,7 +55,7 @@ About 10 minutes.
 
 ### Step 3. Predict, then sort: four kinds (6 min)
 
-**Do:** Bring out the four family things. Your child names each one's kind: *object, picture, writing, spoken story*.
+**Do:** Bring out the four things. Your child names each one's kind: *object, picture, writing, spoken story*.
 
 **Say:** "Which one do you think will tell us the most about that day? Pick before we look."
 
@@ -63,13 +63,13 @@ About 10 minutes.
 
 ### Step 4. Make: a picture for a year (6 min)
 
-**Do:** Talk over the last three years in your family. For each, your child chooses one thing to remember it by and draws it on a square, with no words.
+**Do:** Talk over the last three years of your child's life, or three years in the life of someone in a book. For each, your child chooses one thing to remember it by and draws it on a square, with no words.
 
 **Say:** "Only one picture for a whole year. What will help us remember everything else?"
 
 **Your child:** Wants to squeeze in five things. "Which one makes the others pop into your head?"
 
-**Tip:** Call these your family's year pictures. A winter count is the name for the Lakota's own.
+**Tip:** Call these your own year pictures. A winter count is the name for the Lakota's own.
 
 ### Step 5. Record: what it can't say (4 min)
 
@@ -158,7 +158,7 @@ Turn the squares over and put the passage away. This time your child is the hist
 
 - The Makah museum has an online exhibit of whaling, canoes and baskets. Pick one object and make a museum card with a question on it.
 - "A diary says the picnic was wonderful. Your aunt says it was awful. Can they both be telling the truth?"
-- Ask three people to tell the same family story separately. What stays the same? What changes?
+- Ask three people who were there to tell the same story separately. What stays the same? What changes?
 
 ## Common mistakes and fixes
 

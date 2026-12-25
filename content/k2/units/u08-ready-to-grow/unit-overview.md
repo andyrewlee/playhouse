@@ -106,7 +106,7 @@ Read this story on the first day of the unit and again at the end. It is short o
 Everything is household items or the cards to print on this unit's page.
 - **Printables:** sound-boxes (3-box and 2-box mats, tokens), picture-cards, letter-cards (all 52), letter-tiles (m, s, a, t for l03; more for free play), alphabet-chart, name-card, story-cards, number-path (1-20), numeral-cards (0-10), ten-frame, five-frame, counters (two-color and picture counters: cars, bears, balls), part-whole-mat, graph-mat, sort-mats, pattern-tiles, shape-cards
 - **Household:** pennies or buttons for tokens, a blue towel (pond), a wooden spoon (fishing rod), two baskets, sticky notes, a marker, crayons, plain paper and a stapler (for the book), 15 blocks or cups, a small toy frog or any small toy, 5 small toys of one kind, a plate, a flashlight, masking tape, two-color cereal or pasta and yarn (necklaces), music
-- **Optional:** a baby photo of your child (for the book), a party hat (for the pattern party and the end-of-Pre-K 4 show)
+- **Optional:** a baby photo of your child or a picture of any baby (for the book), a party hat (for the pattern party and the end-of-Pre-K 4 show)
 
 ## Spaced review this unit
 

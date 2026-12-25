@@ -169,4 +169,4 @@ Take turns: the reader draws a card and reads it aloud, and the other player has
 
 ## Connect to life
 
-Use the words all week: "Come and play!" at the park, "Sit down, please" at dinner, "You were little once" over baby pictures. Leave a note by your child's toys that says "We can play." and let them read it.
+Use the words all week: "Come and play!" at the park, "Sit down, please" at dinner, "This tree was little once" on a walk. Leave a note by your child's toys that says "We can play." and let them read it.

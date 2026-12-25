@@ -139,9 +139,9 @@ Each round, both players draw three cards, choose two of them to add, and build 
 
 ### Family Age Gap Hunt (10 min)
 
-**You need:** paper, a pencil, family members to ask (in person or by phone)
+**You need:** paper, a pencil, people to ask (in person or by phone)
 
-Your child collects the ages of four or five people in the family, from a baby cousin to the oldest grandparent, and writes them down. Then they pick pairs and draw two bars for each: "Grandpa is 70 and Mom is 40. How many years older is Grandpa?" Pairs with a ten number, or ages close together, keep the math in their head. For a harder one, turn it around: "Mom is 30 years younger than Grandpa. Grandpa is 70. How old is Mom?"
+Your child collects the ages of four or five people, from the youngest they know to the oldest (family, neighbors or characters in a show), and writes them down. Then they pick pairs and draw two bars for each: "Grandpa is 70 and Mom is 40. How many years older is Grandpa?" Pairs with a ten number, or ages close together, keep the math in their head. For a harder one, turn it around: "Mom is 30 years younger than Grandpa. Grandpa is 70. How old is Mom?"
 
 ## Connect to life
 

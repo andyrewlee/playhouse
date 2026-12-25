@@ -56,7 +56,7 @@ Either you or someone older can be interviewed. A grandparent, a neighbor or a f
 
 **Do:** Before the interview, your child guesses the answer to each question. Write down the guesses.
 
-**Say:** "What do you think Grandpa played with? What makes you think so?"
+**Say:** "What do you think they played with? What makes you think so?"
 
 **Your child:** Guesses what *they* like now, or guesses "nothing". Both are good to look back on.
 
@@ -74,7 +74,7 @@ Either you or someone older can be interviewed. A grandparent, a neighbor or a f
 
 **Say:** "This side is then, and this side is now. What changed? What stayed the same?"
 
-**Your child:** May only see what's different. Ask, "How did Grandma feel when she played that? And how do you feel?"
+**Your child:** May only see what's different. Ask, "How did they feel when they played that? And how do you feel?"
 
 ## Reading passage
 
@@ -122,13 +122,13 @@ Start by asking your child to tell someone the best thing that they learned in t
 
 ## Common mistakes and fixes
 
-- **"You were little in the olden days, with knights."** Everything before them is one big "long ago". Go back to the timeline string, add more to the front of it, and put you, then Grandma, then the knights a long way down the hall.
+- **"You were little in the olden days, with knights."** Everything before them is one big "long ago". Go back to the timeline string, add more to the front of it, and put you, then someone older, then the knights a long way down the hall.
 - **"Everything was different."** Differences are more fun, so they stand out. For every "different", ask for a "same". It's harder, and it's often the better answer.
 - **"Then was bad and now is good."** (Or the other way around.) Ask, "What was good about one phone for everybody? What was hard?" Do the same for now.
 
 ## Quick check
 
-1. "Tell me one way that life was different when Grandma was little." (Use the person you interviewed.) **Answer:** Any true difference from the interview
+1. "Tell me one way that life was different when our grown-up was little." (Say the name of the person you interviewed.) **Answer:** Any true difference from the interview
 2. "What do children today do that children back then did too?" **Answer:** Such as playing outside, singing, or asking for one more story
 3. "How could you find out what games people played fifty years ago?" **Answer:** Ask somebody who was a child then
 

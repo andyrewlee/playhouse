@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. On a paper strip, write "I like my dog." in big letters with wide spaces, and make a second copy to cut up. Write "Jack and Jill went up the hill." in big print on paper. Write your child's name on a card. Pull the letter cards for the first letters of three family names (for example M for Mom, D for Dad and their own first letter). Pick names that start with their letter's usual sound: Charlotte and George don't, so save those. Have scissors ready.
+Five minutes. On a paper strip, write "I like my dog." in big letters with wide spaces, and make a second copy to cut up. Write "Jack and Jill went up the hill." in big print on paper. Write your child's name on a card. Pull the letter cards for the first letters of three names your child knows well (for example M for Mom, a friend's first letter and their own). Pick names that start with their letter's usual sound: Charlotte and George don't, so save those. Have scissors ready.
 
 ## Questions to ask
 
@@ -31,9 +31,9 @@ Five minutes. On a paper strip, write "I like my dog." in big letters with wide 
 
 *Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them.*
 
-### Step 1. Review sounds: first sounds of family names (2 min)
+### Step 1. Review sounds: first sounds of names we know (2 min)
 
-**Do:** Say three family names. Your child says the first sound of each and finds its letter card on the table.
+**Do:** Say the three names. Your child says the first sound of each and finds its letter card on the table.
 
 > **Say:** "Mom. What's the first sound? Which card makes it?"
 

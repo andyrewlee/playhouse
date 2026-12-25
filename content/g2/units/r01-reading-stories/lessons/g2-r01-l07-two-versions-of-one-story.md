@@ -181,4 +181,4 @@ Act out the party scene from Cinderella with the props: the scarf is the gown, t
 
 ## Connect to life
 
-Stories get retold all the time: movies remake old tales, and two grandparents may tell the same family story two ways. After a movie remake, ask "What did they keep? What did they change?" Ask a grandparent how a fairy tale went when they were young, and compare it with the one you know.
+Stories get retold all the time: movies remake old tales, and two grandparents may tell the same family story two ways. After a movie remake, ask "What did they keep? What did they change?" Ask someone older how a fairy tale went when they were young, and compare it with the one you know.
