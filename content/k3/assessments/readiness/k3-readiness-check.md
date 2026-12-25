@@ -75,7 +75,7 @@ Do the English days in order, so reading is fresh. The items below are in five s
 **1.03** `K.CC.A.2`  
 'Start at 46 and count to 55.'
 - *Your child:* Counts on from 46.
-- *Answer:* 47, 48, 49, 50, 51, 52, 53, 54, 55.
+- *Answer:* 47, 48, 49, 50, 51, 52, 53, 54, 55. (Saying 46 first is fine.)
 - *Score (tick one):*
   - ☐ **2**: Correct, including 49 to 50.
   - ☐ **1**: One slip they fix.
@@ -84,7 +84,7 @@ Do the English days in order, so reading is fresh. The items below are in five s
 **1.04** `K.CC.A.2`  
 'Start at 17 and count to 24.'
 - *Your child:* Counts on from 17.
-- *Answer:* 18, 19, 20, 21, 22, 23, 24.
+- *Answer:* 18, 19, 20, 21, 22, 23, 24. (Saying 17 first is fine.)
 - *Score (tick one):*
   - ☐ **2**: Correct.
   - ☐ **1**: One slip they fix.
@@ -279,7 +279,7 @@ Quick subtraction: '5 - 1? 4 - 2? 3 - 1? 5 - 3? 2 - 2? 4 - 3?'
 
 **1.24** `K.NBT.A.1`  
 '19 is ten and how many more ones?' Then '10 + 3 is what number?'
-- *You need:* ten sticks and ones (only if needed)
+- *You need:* double ten frame and counters (only if needed)
 - *Your child:* Decomposes and composes teen numbers.
 - *Answer:* 9; 13.
 - *Score (tick one):*
@@ -329,7 +329,7 @@ Put 20 counters in a pile. 'Count out 9 counters. Write how many. Now finish my 
 Put a toy above, then behind, then next to a box; they say where it is. Then: 'Put the spoon below the table and the cup in front of the teddy.'
 - *You need:* toy, box, spoon, cup, teddy
 - *Your child:* Describes and follows positions.
-- *Answer:* Above, behind, next to; places both correctly.
+- *Answer:* Above (or over), behind, next to (or beside); places both correctly.
 - *Score (tick one):*
   - ☐ **2**: All 5.
   - ☐ **1**: 3 or 4.
@@ -587,7 +587,7 @@ Now all 26 lowercase cards in mixed order.
 Use the lowercase consonant cards (b c d f g h j k l m n p q r s t v w x y z). 'What sound does each make?'
 - *You need:* consonant cards
 - *Your child:* Gives the main sound for each consonant.
-- *Answer:* The main sound for all 21 (q says /kw/, x says /ks/).
+- *Answer:* The main sound for all 21 (c as in cat, g as in go, q says /kw/, x says /ks/). If they give another true sound, such as /s/ for c, say 'Yes, sometimes. What else does it say?'
 - *Score (tick one):*
   - ☐ **2**: 20 or 21.
   - ☐ **1**: 16 to 19.
@@ -597,7 +597,7 @@ Use the lowercase consonant cards (b c d f g h j k l m n p q r s t v w x y z). '
 Show sh, ch, th tiles. 'What sound?'
 - *You need:* sh, ch, th tiles
 - *Your child:* Says the digraph sounds.
-- *Answer:* /sh/, /ch/, /th/.
+- *Answer:* /sh/, /ch/, /th/ (the sound in thumb or the one in this).
 - *Score (tick one):*
   - ☐ **2**: All 3.
   - ☐ **1**: 2.
@@ -685,7 +685,7 @@ Show all 34 sight word cards, one at a time, quickly. Tick the ones they read wi
   - ☐ **0**: 2 or fewer.
 
 **3.13** `RF.K.2e`  
-'Say mat; change /m/ to /s/. Say cut; change /u/ to /o/. Say it; add /s/ at the start. Say pan; change /a/ to /i/.'
+'Say mat; change /m/ to /s/. Say cut; change /u/ to /o/. Say the word it, as in I like it; add /s/ at the start. Say pan; change /a/ to /i/.' (Say the sounds, not the letter names: /u/ as in up, /o/ as in octopus, /a/ as in apple, /i/ as in itch.)
 - *Your child:* Adds and substitutes sounds.
 - *Answer:* Sat, cot, sit, pin.
 - *Score (tick one):*
@@ -732,7 +732,7 @@ Write 'I can see the cat.' 'Read it and point to each word as you say it.'
 Write the passage in big letters. 'Read this story to me.' Then: 'Where did Jake and Max go? What did Max see? Why is Jake wet?'
 - *You need:* the passage on paper
 - *Your child:* Reads an emergent-reader text with purpose and understanding.
-- *Answer:* Reads it (sounding out is fine). Answers: to the lake; a fish; Max got him wet (Max was digging and splashing).
+- *Answer:* Reads it (sounding out is fine). Answers: to the lake; a fish; Max got him wet, or he was at the lake too (any reason that fits the story).
 - *Score (tick one):*
   - ☐ **2**: Reads it with few hints and answers 2 or 3 questions.
   - ☐ **1**: Reads it with several hints, or answers 1 question.
@@ -759,7 +759,7 @@ Write the passage in big letters. 'Read this story to me.' Then: 'Where did Jake
   - ☐ **0**: 5 or fewer.
 
 **3.20** `L.K.2c`  
-'Write the letter for each sound: /f/ ... /a/ ... /j/ ... /i/ ... /l/ ... /o/ ... /w/ ... /u/.'
+'Write the letter for each sound: /f/ ... /a/ ... /j/ ... /i/ ... /l/ ... /o/ ... /w/ ... /u/.' (Say /a/ as in apple, /i/ as in itch, /o/ as in octopus and /u/ as in up.)
 - *You need:* paper
 - *Your child:* Writes letters for consonant and short vowel sounds.
 - *Answer:* f, a, j, i, l, o, w, u.

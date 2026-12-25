@@ -32,14 +32,14 @@
     {
       "id": "k3-ready-1-03",
       "prompt": "'Start at 46 and count to 55.'",
-      "lookFor": "47, 48, 49, 50, 51, 52, 53, 54, 55.",
+      "lookFor": "47, 48, 49, 50, 51, 52, 53, 54, 55. (Saying 46 first is fine.)",
       "ifNotYet": "Go back to k3-m03-l05 and k3-m06-l07. Then play for a few minutes most days: Start-anywhere count: you say a number ('Start at 14!'), they count on until you say 'Freeze!' Number path race (k3-pr-number-path-game): they count on from their pawn's square, never from 1. Try this one again in about three weeks.",
       "standards": ["K.CC.A.2"]
     },
     {
       "id": "k3-ready-1-04",
       "prompt": "'Start at 17 and count to 24.'",
-      "lookFor": "18, 19, 20, 21, 22, 23, 24.",
+      "lookFor": "18, 19, 20, 21, 22, 23, 24. (Saying 17 first is fine.)",
       "ifNotYet": "Go back to k3-m03-l05 and k3-m06-l07. Then play for a few minutes most days: Start-anywhere count: you say a number ('Start at 14!'), they count on until you say 'Freeze!' Number path race (k3-pr-number-path-game): they count on from their pawn's square, never from 1. Try this one again in about three weeks.",
       "standards": ["K.CC.A.2"]
     },
@@ -200,7 +200,7 @@
     {
       "id": "k3-ready-2-01",
       "prompt": "Put a toy above, then behind, then next to a box; your child says where it is. Then: 'Put the spoon below the table and the cup in front of the teddy.'",
-      "lookFor": "Above, behind, next to; places both correctly.",
+      "lookFor": "Above (or over), behind, next to (or beside); places both correctly.",
       "ifNotYet": "Go back to k3-m04-l01 and k3-m04-l05. Then play for a few minutes most days: Teddy hide and seek: hide a toy and give clues using above, below, beside, in front of, behind, next to; then they hide it and give clues. Shape hunt: walk around the house naming shapes you see (the clock is a circle, the door is a rectangle). Try this one again in about three weeks.",
       "standards": ["K.G.A.1"]
     },
@@ -375,14 +375,14 @@
     {
       "id": "k3-ready-3-03",
       "prompt": "Use the lowercase consonant cards (b c d f g h j k l m n p q r s t v w x y z). 'What sound does each make?'",
-      "lookFor": "The main sound for all 21 (q says /kw/, x says /ks/).",
+      "lookFor": "The main sound for all 21 (c as in cat, g as in go, q says /kw/, x says /ks/). If they give another true sound, such as /s/ for c, say 'Yes, sometimes. What else does it say?'",
       "ifNotYet": "Go back to k3-f01-l02 and k3-f03-l02. Then play for a few minutes most days: Letter sound flash (k3-pr-letter-cards): three cards a day, say the sound and a word that starts with it. Sound hunt: find something in the house for each letter card. Try this one again in about three weeks.",
       "standards": ["RF.K.3.a"]
     },
     {
       "id": "k3-ready-3-04",
       "prompt": "Show sh, ch, th tiles. 'What sound?'",
-      "lookFor": "/sh/, /ch/, /th/.",
+      "lookFor": "/sh/, /ch/, /th/ (the sound in thumb or the one in this).",
       "ifNotYet": "Go back to k3-f01-l02 and k3-f03-l02. Then play for a few minutes most days: Letter sound flash (k3-pr-letter-cards): three cards a day, say the sound and a word that starts with it. Sound hunt: find something in the house for each letter card. Try this one again in about three weeks.",
       "standards": ["RF.K.3.a"]
     },
@@ -444,7 +444,7 @@
     },
     {
       "id": "k3-ready-3-13",
-      "prompt": "'Say mat; change /m/ to /s/. Say cut; change /u/ to /o/. Say it; add /s/ at the start. Say pan; change /a/ to /i/.'",
+      "prompt": "'Say mat; change /m/ to /s/. Say cut; change /u/ to /o/. Say the word it, as in I like it; add /s/ at the start. Say pan; change /a/ to /i/.' (Say the sounds, not the letter names: /u/ as in up, /o/ as in octopus, /a/ as in apple, /i/ as in itch.)",
       "lookFor": "Sat, cot, sit, pin.",
       "ifNotYet": "Go back to k3-f08-l02 and k3-f08-l03. Then play for a few minutes most days: Word chains out loud: cat, hat, hit, hip, ship. Change one sound each time. Magic sound: 'Say it. Now add /s/ to the front: it, sit.' Try this one again in about three weeks.",
       "standards": ["RF.K.2.e"]
@@ -473,7 +473,7 @@
     {
       "id": "k3-ready-3-17",
       "prompt": "Write the passage in big letters. 'Read this story to me.' Then: 'Where did Jake and Max go? What did Max see? Why is Jake wet?'",
-      "lookFor": "Reads it (sounding out is fine). Answers: to the lake; a fish; Max got him wet (Max was digging and splashing).",
+      "lookFor": "Reads it (sounding out is fine). Answers: to the lake; a fish; Max got him wet, or he was at the lake too (any reason that fits the story).",
       "ifNotYet": "Go back to k3-f03-l05 and k3-f10-l04. Then play for a few minutes most days: Reread the decodable mini-books (k3-pr-decodable-books): first to figure out the words, then again smoothly, then talk about the story. Read the same short page three days in a row; they read it to someone new each time. Try this one again in about three weeks.",
       "standards": ["RF.K.4"]
     },
@@ -493,7 +493,7 @@
     },
     {
       "id": "k3-ready-3-20",
-      "prompt": "'Write the letter for each sound: /f/ ... /a/ ... /j/ ... /i/ ... /l/ ... /o/ ... /w/ ... /u/.'",
+      "prompt": "'Write the letter for each sound: /f/ ... /a/ ... /j/ ... /i/ ... /l/ ... /o/ ... /w/ ... /u/.' (Say /a/ as in apple, /i/ as in itch, /o/ as in octopus and /u/ as in up.)",
       "lookFor": "f, a, j, i, l, o, w, u.",
       "ifNotYet": "Go back to k3-f03-l04 and k3-f07-l04. Then play for a few minutes most days: Sound boxes (k3-pr-sound-boxes) then writing: say a word, tap each sound, write a letter for each. Label the house: they write the letters they hear on sticky notes (d for door, bd for bed). Try this one again in about three weeks.",
       "standards": ["L.K.2.c"]
