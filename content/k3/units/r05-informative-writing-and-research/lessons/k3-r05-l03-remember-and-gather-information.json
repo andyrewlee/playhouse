@@ -168,7 +168,10 @@
         "say": "Remember Nests, Eggs and Baby Birds. Tap the answer. Where does a woodpecker make its nest?",
         "options": [{"picture": "tree"}, {"picture": "lake"}, {"picture": "house"}],
         "answer": 0,
-        "hints": ["Think about the nest book. What did it say?", "Which picture shows that place?"]
+        "hints": [
+          "Where was the woodpecker when it went tap, tap, tap?",
+          "Which one has a trunk, with room for a hole?"
+        ]
       },
       {
         "type": "choose",
