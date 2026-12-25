@@ -68,70 +68,115 @@
       { "type": "show", "say": "Some of the first cities grew in a hot, dry land with no stone and no metal. Why there?", "show": [{ "text": "river" }, { "text": "silt" }, { "text": "barley" }] },
       {
         "type": "choose",
-        "say": "What made southern Mesopotamia good for farming, once people brought water to it?",
+        "say": "Southern Sumer had almost no rain, yet it grew thick fields of barley. How?",
         "options": [
-          { "text": "Steady rain all summer" },
-          { "text": "Deep, rich silt left by the rivers" },
-          { "text": "Thick forests to shade the crops" }
+          {"text": "It rained more in the hills, and the barley grew there."},
+          {"text": "People led river water onto deep, rich silt."},
+          {"text": "Barley grows without any water."},
+          {"text": "Traders brought in good soil."},
+          {"text": "The farmers used stone walls to trap clouds."}
         ],
         "answer": 1,
-        "hints": ["What does a flooding river leave behind?", "It hardly rained and there were few trees, so look for something in the soil."]
+        "hints": [
+          "What did the river leave behind when a flood went down?",
+          "Good soil isn't enough in a dry place. What did people have to add?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Did this help cause cities in Sumer, or was it more a result of them?",
-        "bins": [{ "text": "Helped cause cities" }, { "text": "Came from having cities" }],
+        "say": "Which helped the first cities grow, which came from having cities, and which did both?",
+        "bins": [{"text": "Helped them grow"}, {"text": "Came from having them"}, {"text": "Did both"}],
         "items": [
-          { "text": "rich soil by the rivers", "bin": 0 },
-          { "text": "more grain than farmers ate", "bin": 0 },
-          { "text": "full-time scribes", "bin": 1 },
-          { "text": "city armies", "bin": 1 }
+          {"text": "rich silt", "bin": 0},
+          {"text": "full-time scribes", "bin": 1},
+          {"text": "a river to draw water from", "bin": 0},
+          {"text": "big armies", "bin": 1},
+          {"text": "canals that got longer and longer", "bin": 2},
+          {"text": "trade for stone and metal", "bin": 2}
         ],
-        "hints": ["Which had to be there before thousands of people could live together?", "Scribes and armies need somebody else to grow their food first."]
+        "hints": [
+          "Was it there before thousands of people lived together?",
+          "Could it start small, help a city grow, and then grow because of the city?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Two villages share one canal. The upper village opens its gate wide. What is the most likely result?",
+        "say": "Upton opens a wide gate high on the canal. Downey has the same gate farther down. What will Downey most likely find?",
         "options": [
-          { "text": "The lower village gets less water" },
-          { "text": "Both villages get more water" },
-          { "text": "The river gets fuller" }
+          {"text": "less water, since Upton takes some first"},
+          {"text": "the same water as Upton, since the gates match"},
+          {"text": "more water, since it runs downhill"},
+          {"text": "no change, since the river is large"},
+          {"text": "cleaner water, but just as much of it"}
         ],
         "answer": 0,
-        "hints": ["Who does the water reach first?", "What the first gate takes can't flow on to the second."]
+        "hints": [
+          "In your foil gutter, which cup did the water reach first?",
+          "What is left in the canal after the first gate?"
+        ]
       },
       {
         "type": "choose",
-        "say": "What do most of the oldest tablets from Uruk record?",
+        "say": "Which jobs could one family NOT do alone in a big canal system? Choose every one.",
         "options": [
-          { "text": "Love songs" },
-          { "text": "Stories about heroes" },
-          { "text": "Amounts of grain, animals and workers" }
+          {"text": "digging a canal that crosses many farms"},
+          {"text": "planting its own field"},
+          {"text": "clearing the mud from the whole canal each year"},
+          {"text": "deciding fairly who gets water, and when"},
+          {"text": "grinding its own barley"}
+        ],
+        "answer": [0, 2, 3],
+        "hints": [
+          "Which jobs touch other people's land or water?",
+          "If only one family did it, would the neighbors be served, or would they agree?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Almost every word we have about the war between Lagash and Umma was written in Lagash. What can historians say most safely?",
+        "options": [
+          {"text": "Umma started it, because the stones say so."},
+          {"text": "The war never happened."},
+          {"text": "Lagash was patient and in the right."},
+          {"text": "Umma had no writing."},
+          {"text": "There was a war over the land between them."}
+        ],
+        "answer": 4,
+        "hints": [
+          "Which parts would be the same if Umma had told the story?",
+          "Is it a fact about what happened, or a judgment about who was to blame?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Follow the grain. Put the chain in order, from cause to effect.",
+        "items": [
+          {"text": "Canals bring water to rich soil."},
+          {"text": "Farmers grow more grain than they eat."},
+          {"text": "Some people can live by other work."},
+          {"text": "Storehouses fill, and somebody must keep count."},
+          {"text": "Scribes press the first signs into clay."}
+        ],
+        "hints": [
+          "Read each step with \"so\" before the next. Does it make sense?",
+          "What must there be a lot of before anyone needs to count it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Priya says, \"Uruk had writing, so its people were better than people without it.\" What is the best answer?",
+        "options": [
+          {"text": "That's right. Writing makes people kinder."},
+          {"text": "Uruk had no writing."},
+          {"text": "\"Civilized\" tells how a society is organized, not how good it is."},
+          {"text": "People without writing had no rules or stories."},
+          {"text": "Only people in cities can be clever."}
         ],
         "answer": 2,
-        "hints": ["What would a busy storehouse need to remember?", "The first writers were keeping accounts."]
-      },
-      {
-        "type": "choose",
-        "say": "We know about a war between two cities almost only from the winner's monuments. What follows?",
-        "options": [
-          { "text": "The war never happened" },
-          { "text": "We should be careful about who was to blame" },
-          { "text": "The winner must have been right" }
-        ],
-        "answer": 1,
-        "hints": ["Whose side of the story is missing?", "One side can be right about where and when, and still leave out its own part."]
-      },
-      {
-        "type": "choose",
-        "say": "Which is the best explanation of why cities grew in Sumer?",
-        "options": [
-          { "text": "One king ordered it" },
-          { "text": "Writing was invented there" },
-          { "text": "Soil, canals, extra grain and trade worked together" }
-        ],
-        "answer": 2,
-        "hints": ["Is one thing enough to make a city?", "Look for the answer in which several causes help each other."]
+        "hints": [
+          "What does the word \"civilized\" really describe?",
+          "Did cities bring only good things?"
+        ]
       },
       { "type": "done", "say": "You can untangle causes and effects from a city's first days!", "offscreen": "Name something in your town that many people share. Who looks after it, and what are the rules?" }
     ]

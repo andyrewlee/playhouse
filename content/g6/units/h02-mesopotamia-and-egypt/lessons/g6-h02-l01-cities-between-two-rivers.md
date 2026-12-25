@@ -175,7 +175,7 @@ Notes, gutter drawing and web go out of sight. Problem 6 is about an invented pl
 
 **You need:** 40 beans for water, a die, paper
 
-Three players, or two with a stuffed toy that always takes 2. Sit in a row: top, middle, bottom. Each round, roll the die twice and put that many beans at the top of the river. The top player takes as many as they like and passes on the rest, and so on down. You need 2 beans a round to feed your village; every bean beyond that goes into your store. If any village gets fewer than 2, the canal isn't cleaned and the next river is only one roll. After each round everyone moves down one place, and the bottom player goes to the top. After 9 rounds the largest store wins, but only if no village went hungry more than twice. If one did, everybody loses. How much will you take when it's your turn at the top?
+Three players, or two with a stuffed toy that always takes 2. Sit in a row: top, middle, bottom. Each round, roll the die twice and put that many beans at the top of the river. The top player takes as many as they like and passes on the rest, and so on down. You need 2 beans a round to feed your village; every bean beyond that goes into your store, and eaten beans go back in the pile. If any village gets fewer than 2, the canal isn't cleaned and the next river is only one roll. After each round everyone moves down one place, and the bottom player goes to the top. After 9 rounds the largest store wins, but only if no village went hungry more than twice. If one did, everybody loses. How much will you take when it's your turn at the top?
 
 ### Sign for It (15 min)
 

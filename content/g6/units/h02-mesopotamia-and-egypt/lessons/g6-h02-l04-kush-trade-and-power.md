@@ -132,11 +132,11 @@ So the story of Piye comes to us from Piye. Somewhere there may have been an Egy
 
 ### Step 3. Trace: what shaped each view? (12 min)
 
-**Do:** Draw three circles: *Piye, Nimlot, a trader in Kerma's old market*. Around each your child writes what might shape how that person saw the war: their land, their job, their gods, what they stood to gain or lose. They may use only things from the reading, map or table.
+**Do:** Draw three circles: *Piye, Nimlot, a trader in Napata's market*. Around each your child writes what might shape how that person saw the war: their land, their job, their gods, what they stood to gain or lose. They may use only things from the reading, map or table.
 
 **Say:** "Which of the three would worry most about the price of linen?"
 
-**Your child:** Gives everyone the same reason, often "power". "What does the trader need from Egypt next week? Does he care who's king?"
+**Your child:** Gives everyone the same reason, often "power". "What does the trader need from Egypt next week? Does a trader care who's king?"
 
 ### Step 4. Write: land, trade and power (14 min)
 

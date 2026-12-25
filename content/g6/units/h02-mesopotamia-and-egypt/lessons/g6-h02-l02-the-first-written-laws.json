@@ -67,65 +67,116 @@
       { "type": "show", "say": "If this, then that. Some of the world's oldest laws are written in just that shape.", "show": [{ "text": "If" }, { "text": "then" }] },
       {
         "type": "choose",
-        "say": "A storm ruins a farmer's crop. Hammurabi's law lets him skip that year's debt. What was the law for?",
+        "say": "A storm flattens a farmer's crop. Hammurabi's law lets the farmer skip that year's debt. What problem was the law most likely meant to solve?",
         "options": [
-          { "text": "To punish lazy farmers" },
-          { "text": "To make lenders richer" },
-          { "text": "To protect people from bad luck" }
+          {"text": "Farmers were lazy."},
+          {"text": "Bad luck could ruin a farmer who had done nothing wrong."},
+          {"text": "Lenders were too kind."},
+          {"text": "There was too much grain, and the king wanted less of it."},
+          {"text": "Storms were caused by farmers."}
         ],
-        "answer": 2,
-        "hints": ["Was the storm the farmer's fault?", "Think about who would lose everything if this law didn't exist."]
+        "answer": 1,
+        "hints": [
+          "Whose fault was the storm?",
+          "What would happen the day after, if there were no such law?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Match each ruling with the job it does best.",
+        "items": [
+          {"text": "A careless judge pays a fine and can't be a judge again."},
+          {"text": "Hitting a person of higher rank brings sixty blows."},
+          {"text": "A farmer hit by a storm pays no debt that year."}
+        ],
+        "spots": [{"text": "protects rank"}, {"text": "protects someone in trouble"}, {"text": "keeps judges honest"}],
+        "answer": [2, 0, 1],
+        "layout": "column",
+        "hints": [
+          "Who would be glad of each ruling?",
+          "Which ruling cares about how important the person was?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Hurting a noble cost more than hurting an enslaved person. What does this show?",
+        "say": "The fine for the same injury changed with the victim's rank. Lev says, \"The laws protected everybody equally, because everybody was in them.\" What did Lev miss?",
         "options": [
-          { "text": "The law treated some people as worth less" },
-          { "text": "Everyone was equal before the law" },
-          { "text": "Nobody was ever punished" }
+          {"text": "Being named in a law isn't the same as being valued equally."},
+          {"text": "Nobody was ever punished."},
+          {"text": "Enslaved people weren't named anywhere in the laws at all."},
+          {"text": "The fines were all the same."},
+          {"text": "The king was the only judge."}
         ],
         "answer": 0,
-        "hints": ["It was the same injury. What changed?", "Compare the prices. A price for a person's eye says something about rank."]
+        "hints": [
+          "What were the three prices for one eye?",
+          "Can a law mention a person and still treat them as worth less?"
+        ]
       },
       {
-        "type": "order",
-        "say": "Put these in order, oldest first.",
-        "items": [{ "text": "Customs passed on by word of mouth" }, { "text": "The written laws from Ur" }, { "text": "Hammurabi's laws" }],
-        "hints": ["Which could exist before anyone could write?", "Hammurabi is famous, but the laws from Ur are about 300 years older."]
+        "type": "choose",
+        "say": "What did \"an eye for an eye\" limit?",
+        "options": [
+          {"text": "how many laws a king could make"},
+          {"text": "how much a doctor could charge"},
+          {"text": "how many people could go to court"},
+          {"text": "how far revenge could go"},
+          {"text": "how long a trial could last"}
+        ],
+        "answer": 3,
+        "hints": [
+          "Before the rule, what might an angry family do after one injury?",
+          "Could the punishment be bigger than the harm?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Is a king's carved stone strong or weak evidence for each of these?",
-        "bins": [{ "text": "Strong evidence" }, { "text": "Weak evidence" }],
+        "say": "How good is Hammurabi's stone as evidence for each question?",
+        "bins": [{"text": "Strong"}, {"text": "Weak"}],
         "items": [
-          { "text": "how he wanted to be remembered", "bin": 0 },
-          { "text": "which god he said chose him", "bin": 0 },
-          { "text": "whether poor people were happy", "bin": 1 },
-          { "text": "how many judges followed the rules", "bin": 1 }
+          {"text": "How did he want to be remembered?", "bin": 0},
+          {"text": "Did widows win their cases?", "bin": 1},
+          {"text": "Which god did he say chose him?", "bin": 0},
+          {"text": "Did judges use these rulings?", "bin": 1},
+          {"text": "Did he rank people in his laws?", "bin": 0},
+          {"text": "Were ordinary people content?", "bin": 1}
         ],
-        "hints": ["Did the king choose these words himself?", "A monument tells you what its maker wanted to say. Other things need other sources."]
+        "hints": [
+          "Can you answer it from the words the king chose himself?",
+          "Would you need to look at what happened after the stone was carved?"
+        ]
       },
       {
         "type": "choose",
-        "say": "You want to know what really happened in Babylon's courts. Which source helps most?",
+        "say": "You want to know how real cases ended in Babylon. Which sources would help most? Choose every one.",
         "options": [
-          { "text": "A statue of the king" },
-          { "text": "Clay tablets recording real cases" },
-          { "text": "A prayer to the sun god" }
+          {"text": "a clay tablet that records a quarrel over a field"},
+          {"text": "a statue of the king"},
+          {"text": "a letter from a merchant about losing a case"},
+          {"text": "a hymn to the sun god"},
+          {"text": "the king's prayer at the end of his laws"}
         ],
-        "answer": 1,
-        "hints": ["Which was written by someone who was there to note down a case?", "Everyday records weren't made to impress anybody."]
+        "answer": [0, 2],
+        "hints": [
+          "Which were written by people who were dealing with a case?",
+          "Which were made to look grand?"
+        ]
       },
       {
         "type": "choose",
-        "say": "What can people do with a written law that they can't easily do with a spoken one?",
+        "say": "A museum label says, \"Hammurabi wrote the first laws in the world, and every judge obeyed them.\" What should be fixed?",
         "options": [
-          { "text": "Break it" },
-          { "text": "Point to it and check the words" },
-          { "text": "Forget it" }
+          {"text": "Nothing. It is all true."},
+          {"text": "Only the first part. The laws from Ur are older."},
+          {"text": "Only the second part. We have few signs that judges used them."},
+          {"text": "Both parts."},
+          {"text": "Hammurabi was not a king."}
         ],
-        "answer": 1,
-        "hints": ["What happens when two people remember a spoken rule differently?", "Writing stays the same, even when the ruler changes his mind."]
+        "answer": 3,
+        "hints": [
+          "What do you know about the city of Ur?",
+          "What is odd about the thousands of court tablets?"
+        ]
       },
       { "type": "done", "say": "You can cross-examine a law that is nearly 4,000 years old!", "offscreen": "Find a rule on a sign. Work out who wrote it, for whom, and what went wrong first." }
     ]

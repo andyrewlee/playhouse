@@ -70,64 +70,108 @@
       {
         "type": "order",
         "say": "Put the Egyptian farmer's year in order, starting when the river rises.",
-        "items": [{ "text": "Water covers the fields" }, { "text": "Seeds are sown in wet mud" }, { "text": "Grain is cut" }, { "text": "Grain goes into store" }],
-        "hints": ["Can you sow seeds while the field is a lake?", "Flood first, then sowing in the mud it leaves, then harvest, then storing."]
+        "items": [
+          {"text": "Water covers the fields."},
+          {"text": "The river draws back and leaves mud."},
+          {"text": "Seeds are sown."},
+          {"text": "Grain is cut."},
+          {"text": "Grain is counted into the store."}
+        ],
+        "hints": [
+          "Can you sow seeds while the field is a lake?",
+          "What must be cut before it can be counted?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why did Egyptians call their country the black land?",
+        "say": "Which flood did an Egyptian farmer hope for?",
         "options": [
-          { "text": "From the night sky over the desert" },
-          { "text": "From the dark mud the river left" },
-          { "text": "From smoke over the cities" }
+          {"text": "none at all"},
+          {"text": "the highest one possible"},
+          {"text": "a low one, so that nothing got wet"},
+          {"text": "a different one each month"},
+          {"text": "one at the middle height"}
+        ],
+        "answer": 4,
+        "hints": [
+          "What happened on your \"too low\" cards? What about \"too high\"?",
+          "Is more always better when it comes to a river?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A village eats 4 sacks a year and has none stored. Its harvests are 6, 6, 2 and 4 sacks. Nothing spoils. How many sacks are left after the fourth year?",
+        "options": [{"text": "0"}, {"text": "1"}, {"text": "2"}, {"text": "4"}, {"text": "6"}],
+        "answer": 2,
+        "hints": [
+          "How many sacks are left after the first year? Carry them on to the next.",
+          "How much do they harvest in all four years, and how much do they eat?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In your two runs, the harvests were the same. Why did the village with a big storehouse go hungry less often?",
+        "options": [
+          {"text": "The storehouse made more grain grow."},
+          {"text": "It could carry extra grain from good years into bad ones."},
+          {"text": "The people there ate less."},
+          {"text": "The floods were better."},
+          {"text": "The storehouse kept the river away."}
         ],
         "answer": 1,
-        "hints": ["What was most precious to a farmer there?", "Think of what was left on the fields when the water drew back."]
-      },
-      {
-        "type": "choose",
-        "say": "A village has two poor harvests in a row, but nobody starves. What is the best explanation?",
-        "options": [
-          { "text": "Grain from good years had been stored" },
-          { "text": "The people stopped eating" },
-          { "text": "It rained instead" }
-        ],
-        "answer": 0,
-        "hints": ["What can you do in a good year to help in a bad one?", "Stores move food through time, from years with plenty to years without."]
+        "hints": [
+          "Did the storehouse change the harvest, or something else?",
+          "What happened to extra beans in the first run?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Does this come mainly from the river itself, or from what people organized?",
-        "bins": [{ "text": "From the river" }, { "text": "From people" }],
+        "say": "Which came from the river, and which from what people organized?",
+        "bins": [{"text": "From the river"}, {"text": "From people"}],
         "items": [
-          { "text": "rich mud on the fields", "bin": 0 },
-          { "text": "storehouses", "bin": 1 },
-          { "text": "high water in summer", "bin": 0 },
-          { "text": "a logbook of deliveries", "bin": 1 }
+          {"text": "black mud", "bin": 0},
+          {"text": "storehouses", "bin": 1},
+          {"text": "high water in summer", "bin": 0},
+          {"text": "crews that worked in turns", "bin": 1},
+          {"text": "a logbook of deliveries", "bin": 1},
+          {"text": "a water road from south to north", "bin": 0}
         ],
-        "hints": ["Would it be there if no people were?", "The river gives water and mud. Building, storing and writing are people's work."]
+        "hints": [
+          "Would it be there if no people were?",
+          "Did somebody have to plan it?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Diggers near the pyramids found bakeries, piles of cattle bones and workers' tombs. What does this suggest?",
+        "say": "Diggers near the pyramids found bakeries, cattle bones and workers' tombs near the king's. Which claim fits this evidence best?",
         "options": [
-          { "text": "Nobody lived near the pyramids" },
-          { "text": "The workers had no food" },
-          { "text": "The workers were organized, fed and honored" }
+          {"text": "The workers were organized, fed and buried with some honor."},
+          {"text": "The workers were all volunteers who enjoyed it."},
+          {"text": "The workers were enslaved and given nothing."},
+          {"text": "Nobody lived near the pyramids."},
+          {"text": "The workers built the pyramids for their own families."}
+        ],
+        "answer": 0,
+        "hints": [
+          "What would you expect to find if nobody cared for the workers?",
+          "Which claims go further than bones and bakeries can tell you?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "We have many Egyptian tombs but few ordinary houses. Rae says, \"They cared only about death.\" What did Rae forget?",
+        "options": [
+          {"text": "Tombs were built after the houses."},
+          {"text": "Egyptians had no houses."},
+          {"text": "Dry desert keeps things, and damp river land doesn't."},
+          {"text": "Houses were made of gold and were stolen."},
+          {"text": "Tombs were cheaper than houses."}
         ],
         "answer": 2,
-        "hints": ["What does a row of bakeries tell you about the number of people?", "Good meat and a tomb near the king aren't what you'd expect for people treated as nothing."]
-      },
-      {
-        "type": "choose",
-        "say": "Why do we have so many tombs from ancient Egypt but so few ordinary houses?",
-        "options": [
-          { "text": "Egyptians lived in tombs" },
-          { "text": "Tombs were in the dry desert, and mud houses were by the river" },
-          { "text": "Houses hadn't been invented" }
-        ],
-        "answer": 1,
-        "hints": ["Which place keeps things better, damp ground or dry sand?", "The evidence that lasts isn't always the evidence of what mattered most."]
+        "hints": [
+          "Where were the houses, and what were they made of?",
+          "Is what lasts always what mattered most?"
+        ]
       },
       { "type": "done", "say": "You can follow one river all the way to a pyramid!", "offscreen": "Name one thing people in your area do because of the land or the weather." }
     ]
