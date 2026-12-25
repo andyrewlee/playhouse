@@ -27,9 +27,9 @@
   ],
   "vocabulary": [
     {"word": "formal style", "meaning": "A way of writing for readers who don't know you or who make decisions: complete sentences, no slang or contractions, calm and respectful, with reasons instead of feelings."},
-    {"word": "objective", "meaning": "Based on facts rather than the writer's feelings. Objective informative writing has no I, no you and no opinion."},
+    {"word": "objective", "meaning": "Based on facts rather than the writer's feelings, with no I, no you and no opinion."},
     {"word": "tone", "meaning": "The attitude a piece of writing shows toward its topic and its readers, such as respectful, angry or sarcastic."},
-    {"word": "absolute", "meaning": "A word that allows no exceptions, such as always, never, everyone or nobody. Absolutes are rarely exactly true."},
+    {"word": "absolute", "meaning": "A word that allows no exceptions, such as always, never, everyone or nobody. Few are exactly true."},
     {"word": "loaded word", "meaning": "A word that carries strong feeling or judgment, such as ruin, disaster or clueless, and makes a reader feel instead of think."},
     {"word": "register", "meaning": "How formal or casual language is, chosen to fit the reader and the situation."}
   ],
@@ -82,7 +82,7 @@
   },
   "interactive": {
     "screenMin": 8,
-    "parentIntro": "Read both of Sofia's drafts together before this game. Your child picks formal sentences, sorts formal and informal sentences, finds where a paragraph drifts, chooses a respectful way to describe the other side and picks the plain formal version of a wordy sentence.",
+    "parentIntro": "Read both of Sofia's drafts together before this game. Keep them nearby, so your child can look back. Your child picks formal sentences, sorts formal and informal sentences, finds where a paragraph drifts, chooses a respectful way to describe the other side and picks the plain formal version of a wordy sentence.",
     "screens": [
       {
         "type": "show",

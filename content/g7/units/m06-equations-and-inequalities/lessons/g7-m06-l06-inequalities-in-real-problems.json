@@ -20,8 +20,8 @@
     "A calculator for checking at the end"
   ],
   "vocabulary": [
-    {"word": "at least", "meaning": "That amount or more, written with ≥. 'At least $100' includes $100."},
-    {"word": "at most", "meaning": "That amount or less, written with ≤. 'At most 26 boxes' includes 26."},
+    {"word": "at least", "meaning": "That amount or more, written with ≥. For $100, it includes $100 and everything above."},
+    {"word": "at most", "meaning": "That amount or less, written with ≤. For 26 boxes, it includes 26 and everything below."},
     {"word": "constraint", "meaning": "A limit in a real problem, such as a budget, a weight limit or a goal."},
     {"word": "whole-number solutions", "meaning": "Solutions that must be 0, 1, 2, 3 and so on, because the story counts things like sales or boxes. They are graphed as dots, not as a solid ray."}
   ],

@@ -28,7 +28,7 @@
     {"word": "point of view", "meaning": "The window the reader looks through: whose eyes the story is told through, which decides what the reader can and can't know."},
     {"word": "narrative distance", "meaning": "How far from the events the narrator is when telling them: right in the moment, or looking back from later."},
     {"word": "looking-back narrator", "meaning": "A narrator who tells a story after it is over, knows how it turned out and can reflect on what it meant."},
-    {"word": "stakes", "meaning": "What a character could win or lose; rising stakes mean each event makes the problem bigger or more urgent."},
+    {"word": "stakes", "meaning": "What a character could win or lose. When they rise, each event makes the problem bigger or more urgent."},
     {"word": "setup and payoff", "meaning": "A detail placed early (the setup) that matters later (the payoff), so a later event feels earned instead of lucky."}
   ],
   "prerequisites": ["g7-w02-l01"],
@@ -81,7 +81,7 @@
   },
   "interactive": {
     "screenMin": 8,
-    "parentIntro": "Read Swarm together before this game. Your child picks an opening that engages and orients the reader, sorts passages by window and distance, puts Kai's events in a logical order, finds the setup that makes Kai's calm believable, spots an event that doesn't unfold naturally and picks a real new approach.",
+    "parentIntro": "Read Swarm together before this game. Keep it nearby, so your child can look back. Your child picks an opening that engages and orients the reader, sorts passages by window and distance, puts Kai's events in a logical order, finds the setup that makes Kai's calm believable, spots an event that doesn't unfold naturally and picks a real new approach.",
     "screens": [
       {
         "type": "show",

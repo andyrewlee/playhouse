@@ -21,11 +21,11 @@
     "Paper and a pencil"
   ],
   "vocabulary": [
-    {"word": "product", "meaning": "The answer to a multiplication. The product of 4 and −3 is −12."},
-    {"word": "factor", "meaning": "A number being multiplied. In 4 × (−3) = −12, the factors are 4 and −3."},
-    {"word": "equal groups", "meaning": "Groups that are all the same size. 4 × (−3) can mean 4 equal groups of −3, such as 4 drops of 3 degrees."},
+    {"word": "product", "meaning": "The answer to a multiplication, such as −12 for 4 × (−3)."},
+    {"word": "factor", "meaning": "A number being multiplied, such as 4 or −3 in 4 × (−3) = −12."},
+    {"word": "equal groups", "meaning": "Sets that are all the same size: 4 × (−3) can mean 4 sets of −3, such as 4 drops of 3 degrees."},
     {"word": "commutative property", "meaning": "You can switch the order of the factors and the product stays the same: 4 × (−3) = (−3) × 4."},
-    {"word": "signed number", "meaning": "A number with a sign that shows its direction: positive numbers are above 0 and negative numbers are below 0."}
+    {"word": "signed number", "meaning": "A positive or negative amount: positive ones are above 0 and negative ones are below 0."}
   ],
   "prerequisites": ["g6-m06-l02", "g6-m04-l04"],
   "checks": [

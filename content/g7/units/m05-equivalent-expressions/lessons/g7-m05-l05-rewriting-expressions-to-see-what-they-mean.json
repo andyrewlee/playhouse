@@ -21,7 +21,7 @@
   "vocabulary": [
     {"word": "percent increase", "meaning": "A change that adds a percent of the original amount. A 5% increase on a is a + 0.05a, which is 1.05a."},
     {"word": "percent decrease", "meaning": "A change that takes away a percent of the original amount. A 20% decrease on p is p − 0.2p, which is 0.8p."},
-    {"word": "multiplier", "meaning": "The single number you multiply by to make a percent change in one step: 1.05 for a 5% increase, 0.8 for a 20% decrease."},
+    {"word": "multiplier", "meaning": "The single number that makes a percent change in one step: 1.05 for a 5% increase, 0.8 for a 20% decrease."},
     {"word": "consecutive numbers", "meaning": "Whole numbers in a row, such as 7, 8 and 9. Written with a variable: n, n + 1 and n + 2."},
     {"word": "form of an expression", "meaning": "One way of writing it. 2L + 2W and 2(L + W) are two forms of the same perimeter, and each shows something different."}
   ],

@@ -28,8 +28,8 @@
     {"word": "point of view", "meaning": "Where an author stands on a topic: who they are and what they care about."},
     {"word": "purpose", "meaning": "Why an author writes, such as to inform or to persuade readers to do something."},
     {"word": "counterargument", "meaning": "A view that disagrees with the author's, which a good arguer names and answers."},
-    {"word": "relevant", "meaning": "Connected to the exact point being made. Relevant evidence proves this claim, not something nearby."},
-    {"word": "sufficient", "meaning": "Enough. Sufficient evidence is enough to make a claim convincing."},
+    {"word": "relevant", "meaning": "Connected to the exact point being made, so it proves this claim and not something nearby."},
+    {"word": "sufficient", "meaning": "Enough to make a claim convincing."},
     {"word": "sound reasoning", "meaning": "Thinking that makes sense, where each step really follows from the one before."}
   ],
   "prerequisites": ["g7-r02-l05", "g6-r02-l06"],
@@ -83,7 +83,7 @@
   },
   "interactive": {
     "screenMin": 8,
-    "parentIntro": "Read Let the Night Be Dark Again together before this game. Your child names the author's purpose, finds how she sets her position apart, sorts evidence into relevant and not relevant and judges which claims lack sufficient support.",
+    "parentIntro": "Read Let the Night Be Dark Again together before this game. Keep it nearby, so your child can look back. Your child names the author's purpose, finds how she sets her position apart, sorts evidence into relevant and not relevant and judges which claims lack sufficient support.",
     "screens": [
       {
         "type": "show",

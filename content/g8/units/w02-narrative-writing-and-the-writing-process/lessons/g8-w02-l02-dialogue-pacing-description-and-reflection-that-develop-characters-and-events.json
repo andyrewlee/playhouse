@@ -28,7 +28,7 @@
     {"word": "beat", "meaning": "A small action, look or detail written beside a line of dialogue that shows how it is said or what it means."},
     {"word": "pacing", "meaning": "How fast or slow a story moves: summarizing unimportant time and slowing down at the moments that matter."},
     {"word": "reflection", "meaning": "A short moment where a character or narrator thinks about what an experience means, using details from the story."},
-    {"word": "lecture", "meaning": "A general lesson stated outright that could fit any story, such as 'family matters most'; reflection is specific, a lecture is not."},
+    {"word": "lecture", "meaning": "A general lesson stated outright that could fit any story, such as 'family matters most'."},
     {"word": "scene", "meaning": "A stretch of a story told moment by moment, with action and dialogue, as opposed to a quick summary."}
   ],
   "prerequisites": ["g8-w02-l01"],
@@ -73,7 +73,7 @@
   },
   "interactive": {
     "screenMin": 8,
-    "parentIntro": "Read Inventory together before this game. Your child finds the subtext in Gran's words, sorts lines from the story into dialogue, description and reflection, sorts lines that shrink time from lines that stretch it, picks reflection that belongs, orders the story's events and picks description that shows a character's response.",
+    "parentIntro": "Read Inventory together before this game. Keep it nearby, so your child can look back. Your child finds the subtext in Gran's words, sorts lines from the story into dialogue, description and reflection, sorts lines that shrink time from lines that stretch it, picks reflection that belongs, orders the story's events and picks description that shows a character's response.",
     "screens": [
       {
         "type": "show",

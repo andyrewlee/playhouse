@@ -28,10 +28,10 @@
   ],
   "vocabulary": [
     {"word": "construct", "meaning": "Draw a shape exactly, with tools such as a ruler and compass, so it has the measurements you were given."},
-    {"word": "compass", "meaning": "A tool that draws circles and arcs. Every point on the arc is the same distance from the point where the compass is stuck."},
+    {"word": "compass", "meaning": "A tool that draws circles and arcs, keeping every point the same distance from where its tip is stuck."},
     {"word": "arc", "meaning": "A piece of a circle."},
     {"word": "triangle inequality", "meaning": "The rule that any two sides of a triangle together are longer than the third side."},
-    {"word": "unique", "meaning": "The only one. A unique triangle is the only triangle that fits the conditions, though it can be turned or flipped."}
+    {"word": "unique", "meaning": "The only one, such as the only triangle that fits the conditions, though it can be turned or flipped."}
   ],
   "prerequisites": ["g7-m07-l03"],
   "checks": [

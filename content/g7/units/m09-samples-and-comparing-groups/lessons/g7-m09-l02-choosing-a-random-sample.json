@@ -20,7 +20,7 @@
   "vocabulary": [
     {"word": "random sample", "meaning": "A sample chosen so that every member of the population has the same chance of being picked."},
     {"word": "sampling frame", "meaning": "The full list of the population that you pick from, with a number for every member."},
-    {"word": "random digits", "meaning": "A list of digits from 0 to 9 in no pattern, where each digit is equally likely to come next, used to pick numbers at random."},
+    {"word": "random digits", "meaning": "Numerals from 0 to 9 in no pattern, each equally likely to come next, used for choosing by chance."},
     {"word": "sample size", "meaning": "How many members are in the sample."}
   ],
   "prerequisites": ["g7-m09-l01"],

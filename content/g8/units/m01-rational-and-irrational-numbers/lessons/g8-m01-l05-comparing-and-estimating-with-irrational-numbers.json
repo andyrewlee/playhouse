@@ -21,9 +21,9 @@
   ],
   "vocabulary": [
     {"word": "rational approximation", "meaning": "A fraction or ending decimal close to an irrational number, used to compare or calculate with it, such as 3.14 for π."},
-    {"word": "bounds", "meaning": "Two numbers that a value is trapped between. 3.14 and 3.15 are bounds for π, because 3.14 < π < 3.15."},
+    {"word": "bounds", "meaning": "Two numbers that a value is trapped between, such as 3.14 and 3.15 for π, because 3.14 < π < 3.15."},
     {"word": "expression", "meaning": "A combination of numbers and operations, such as π² or √2 + √3, that stands for a single value."},
-    {"word": "precision", "meaning": "How many decimal places you work with. More precision is needed to tell apart two numbers that are very close."}
+    {"word": "precision", "meaning": "How many decimal places you work with. You need more to tell apart two numbers that are very close."}
   ],
   "prerequisites": ["g8-m01-l04"],
   "checks": [

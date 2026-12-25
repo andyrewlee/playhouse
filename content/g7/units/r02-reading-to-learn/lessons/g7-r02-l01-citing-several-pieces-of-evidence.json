@@ -30,7 +30,7 @@
     {"word": "evidence", "meaning": "The exact words or facts from a text that prove a point."},
     {"word": "analysis", "meaning": "An explanation of what a text means and how you know, built on evidence."},
     {"word": "inference", "meaning": "A conclusion you reach by putting clues from a text together when the author does not say it outright."},
-    {"word": "sufficient", "meaning": "Enough. Sufficient evidence is enough to make a point convincing."},
+    {"word": "sufficient", "meaning": "Enough to make a point convincing."},
     {"word": "hedge words", "meaning": "Words like suggested, may or debated that an author uses to show something is not certain."},
     {"word": "stratosphere", "meaning": "The calm upper layer of the atmosphere, far above the clouds."}
   ],
@@ -86,7 +86,7 @@
   },
   "interactive": {
     "screenMin": 8,
-    "parentIntro": "Read The Year Without a Summer together before this game. Your child finds what the article states outright, picks a second piece of evidence that adds something new, sorts claims by how well the article supports them and puts the chain of causes in order.",
+    "parentIntro": "Read The Year Without a Summer together before this game. Keep it nearby, so your child can look back. Your child finds what the article states outright, picks a second piece of evidence that adds something new, sorts claims by how well the article supports them and puts the chain of causes in order.",
     "screens": [
       {
         "type": "show",

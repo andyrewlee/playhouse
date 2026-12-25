@@ -23,7 +23,7 @@
     {"word": "expression", "meaning": "Numbers and operation signs that stand for one amount, such as −12.5 + 8(−0.75)."},
     {"word": "estimate", "meaning": "A close, easy answer found by rounding, used to check that the exact answer is about the right size and sign."},
     {"word": "reasonable", "meaning": "Makes sense in the situation: about the size of the estimate and with a sign that fits the story."},
-    {"word": "mean", "meaning": "The average: add the values and divide by how many there are. The mean of −3, 2 and −5 is −6 ÷ 3 = −2."},
+    {"word": "mean", "meaning": "The average: add the values and divide by how many there are. For −3, 2 and −5 it is −6 ÷ 3 = −2."},
     {"word": "order of operations", "meaning": "The agreed order for working out an expression: brackets first, then multiplying and dividing, then adding and subtracting, each from left to right."}
   ],
   "prerequisites": ["g7-m04-l04", "g7-m04-l05"],

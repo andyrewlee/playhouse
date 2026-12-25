@@ -22,7 +22,7 @@
     {"word": "repeating block", "meaning": "The digits that repeat forever in a decimal. In 0.2727..., the block is 27, and it is 2 digits long."},
     {"word": "line up", "meaning": "Multiply by 10, 100 or 1000 so that the repeating digits after the decimal point match exactly in two numbers, ready to subtract."},
     {"word": "variable", "meaning": "A letter, such as x, that stands for a number. Here x stands for the repeating decimal you want to write as a fraction."},
-    {"word": "equivalent", "meaning": "Equal in value, even if written differently. 0.2727... and 3/11 are equivalent."}
+    {"word": "equivalent", "meaning": "Having the same value, even if written differently, such as 0.2727... and 3/11."}
   ],
   "prerequisites": ["g8-m01-l01"],
   "checks": [

@@ -25,7 +25,7 @@
     {"word": "nonlinear function", "meaning": "A function whose graph is not a straight line. Its rate of change is not the same everywhere."},
     {"word": "square of a number", "meaning": "The number times itself, written with a small 2: 5² = 5 × 5 = 25."},
     {"word": "cube of a number", "meaning": "The number used as a factor three times, written with a small 3: 4³ = 4 × 4 × 4 = 64."},
-    {"word": "collinear", "meaning": "Lying on one straight line. Points of a linear function are always collinear."}
+    {"word": "collinear", "meaning": "Lying on one straight line, as the points of a linear function always are."}
   ],
   "prerequisites": ["g8-m06-l03"],
   "checks": [

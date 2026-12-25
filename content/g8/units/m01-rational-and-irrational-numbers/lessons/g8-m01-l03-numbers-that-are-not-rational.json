@@ -22,7 +22,7 @@
   ],
   "vocabulary": [
     {"word": "irrational number", "meaning": "A number that can't be written as a fraction of two integers. Its decimal expansion never ends and never repeats. Examples: √2 and π."},
-    {"word": "square root", "meaning": "The positive square root of a number n, written √n, is the positive number that multiplies by itself to make n. √9 = 3, because 3 × 3 = 9."},
+    {"word": "square root", "meaning": "The positive number that multiplies by itself to make n, written √n. √9 = 3, because 3 × 3 = 9."},
     {"word": "perfect square", "meaning": "A number that is a whole number times itself, such as 1, 4, 9, 16 and 25. Its square root is a whole number."},
     {"word": "pi (π)", "meaning": "The distance around any circle divided by the distance across it. π = 3.14159265..., and its decimal never ends or repeats."},
     {"word": "real numbers", "meaning": "All the rational and irrational numbers together: every point on the number line."}

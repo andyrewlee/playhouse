@@ -20,7 +20,7 @@
   "vocabulary": [
     {"word": "zero exponent", "meaning": "Any nonzero number to the power 0 equals 1, such as 7⁰ = 1. It is the result of dividing a power by itself."},
     {"word": "negative exponent", "meaning": "A negative exponent means the reciprocal of the positive power: 2⁻³ = 1/2³ = 1/8. It is not a negative number."},
-    {"word": "reciprocal", "meaning": "The number you multiply by to get 1. The reciprocal of 8 is 1/8, and the reciprocal of 2/3 is 3/2."},
+    {"word": "reciprocal", "meaning": "The number you multiply by to get 1, such as 1/8 for 8, or 3/2 for 2/3."},
     {"word": "integer exponent", "meaning": "An exponent that is a whole number or its opposite: ..., −2, −1, 0, 1, 2, ..."}
   ],
   "prerequisites": ["g8-m02-l01"],

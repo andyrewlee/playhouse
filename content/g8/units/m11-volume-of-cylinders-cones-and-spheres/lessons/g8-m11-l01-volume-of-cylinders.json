@@ -27,7 +27,7 @@
     {"word": "base area (B)", "meaning": "The area of one base. For a cylinder it is the area of a circle, π × r × r."},
     {"word": "height of a cylinder", "meaning": "The straight distance between the two circle bases."},
     {"word": "exact answer", "meaning": "An answer that keeps π as a symbol, such as 90π cubic centimeters."},
-    {"word": "milliliter", "meaning": "A unit for liquids. 1 cubic centimeter holds exactly 1 milliliter, and 1,000 milliliters make 1 liter."}
+    {"word": "milliliter", "meaning": "A unit for liquids. One fills exactly 1 cubic centimeter, and 1,000 of them make 1 liter."}
   ],
   "prerequisites": ["g7-m08-l07", "g7-m08-l02"],
   "checks": [

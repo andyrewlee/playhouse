@@ -18,10 +18,10 @@
     "Paper and a pencil"
   ],
   "vocabulary": [
-    {"word": "distance", "meaning": "How far apart two points are. A distance is never negative."},
-    {"word": "difference", "meaning": "The answer to a subtraction. The difference −4 − 7 is −11."},
+    {"word": "distance", "meaning": "How far apart two points are. It is never negative."},
+    {"word": "difference", "meaning": "The answer to a subtraction, such as −11 for −4 − 7."},
     {"word": "absolute value", "meaning": "A number's distance from 0, written with bars. |−11| = 11."},
-    {"word": "elevation", "meaning": "Height above or below sea level. Badwater Basin in California has an elevation of −282 feet."}
+    {"word": "elevation", "meaning": "Height above or below sea level, such as −282 feet for Badwater Basin in California."}
   ],
   "prerequisites": ["g7-m03-l04", "g6-m06-l05"],
   "checks": [

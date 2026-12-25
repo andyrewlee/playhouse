@@ -22,9 +22,9 @@
   "vocabulary": [
     {"word": "sales tax", "meaning": "Money added to a price for the government. It is a percent of the price, such as 8%."},
     {"word": "tip", "meaning": "Extra money given for good service, often 15% to 20% of the bill."},
-    {"word": "commission", "meaning": "Money a salesperson earns as a percent of what they sell. A 5% commission on $2,000 of sales is $100."},
-    {"word": "fee", "meaning": "A charge for a service, sometimes a percent of the amount, such as a 3% fee to send money."},
-    {"word": "multiplier", "meaning": "One number that gives the total in one step. Adding 8% tax is the same as multiplying by 1.08."}
+    {"word": "commission", "meaning": "Money a salesperson earns as a percent of what they sell, such as $100 for 5% of $2,000."},
+    {"word": "fee", "meaning": "A charge for a service, sometimes a percent of the amount, such as 3% to send money."},
+    {"word": "multiplier", "meaning": "One number that gives the total in one step, such as 1.08 to add 8% tax."}
   ],
   "prerequisites": ["g7-m02-l01"],
   "checks": [

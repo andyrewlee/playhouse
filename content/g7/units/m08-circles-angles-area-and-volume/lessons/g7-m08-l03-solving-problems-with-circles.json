@@ -26,7 +26,7 @@
     {"word": "quarter circle", "meaning": "One fourth of a circle, cut along two radii that make a right angle."},
     {"word": "arc", "meaning": "A curved part of a circle's edge."},
     {"word": "sector", "meaning": "The proper math name for the part of a circle between two radii and the arc that joins them."},
-    {"word": "central angle", "meaning": "The angle at the center of a circle between two radii. A full circle is 360 degrees."}
+    {"word": "central angle", "meaning": "The angle in the middle of a circle, where two radii meet. All the way around is 360 degrees."}
   ],
   "prerequisites": ["g7-m08-l02"],
   "checks": [

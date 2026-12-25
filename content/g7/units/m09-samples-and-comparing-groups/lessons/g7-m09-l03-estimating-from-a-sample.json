@@ -22,7 +22,7 @@
   "vocabulary": [
     {"word": "estimate", "meaning": "A careful guess based on evidence, such as data from a sample. It is close to the true value, not exact."},
     {"word": "sample proportion", "meaning": "The fraction or percent of the sample that has some feature, such as 14 out of 40, or 35%."},
-    {"word": "sample mean", "meaning": "The mean of the values in the sample. It is used to estimate the mean of the whole population."},
+    {"word": "sample mean", "meaning": "The average of the values from the members you studied, used to estimate the whole population's mean."},
     {"word": "inference", "meaning": "A conclusion about a whole population drawn from data about a sample."}
   ],
   "prerequisites": ["g7-m09-l02", "g7-m02-l01"],

@@ -27,7 +27,7 @@
   "vocabulary": [
     {"word": "y-intercept", "meaning": "The y-value where a line crosses the y-axis. The line goes through the point (0, b)."},
     {"word": "b", "meaning": "The letter for the y-intercept in y = mx + b."},
-    {"word": "parallel lines", "meaning": "Lines on a flat surface that never meet. Lines with the same slope are parallel."},
+    {"word": "parallel lines", "meaning": "Lines on a flat surface that never meet. Their slopes are the same."},
     {"word": "translate", "meaning": "Slide a whole graph up, down, left or right without turning it."}
   ],
   "prerequisites": ["g8-m03-l04", "g8-m03-l03"],

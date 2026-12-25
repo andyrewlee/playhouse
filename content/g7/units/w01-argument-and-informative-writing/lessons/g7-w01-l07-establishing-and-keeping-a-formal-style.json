@@ -26,7 +26,7 @@
     {"word": "objective", "meaning": "Sticking to facts and leaving out the writer's feelings and opinions."},
     {"word": "loaded word", "meaning": "A word chosen to stir up strong feelings instead of to inform, such as calling a busy street a death trap."},
     {"word": "exaggeration", "meaning": "Saying something is bigger, worse or more certain than it really is, such as literally everyone."},
-    {"word": "consistent", "meaning": "Kept the same all the way through. A consistent formal style doesn't slip into casual words halfway."}
+    {"word": "consistent", "meaning": "Kept the same all the way through, like a formal style that doesn't slip into casual words halfway."}
   ],
   "prerequisites": ["g7-w01-l03", "g7-w01-l06"],
   "checks": [
@@ -78,7 +78,7 @@
   },
   "interactive": {
     "screenMin": 8,
-    "parentIntro": "Read Owen's two drafts together before this game. Your child picks a formal greeting, sorts formal from casual sentences, chooses a respectful answer to the other side, picks an objective sentence for a report, names a loaded word and finds the slip in a formal paragraph.",
+    "parentIntro": "Read Owen's two drafts together before this game. Keep them nearby, so your child can look back. Your child picks a formal greeting, sorts formal from casual sentences, chooses a respectful answer to the other side, picks an objective sentence for a report, names a loaded word and finds the slip in a formal paragraph.",
     "screens": [
       {
         "type": "show",

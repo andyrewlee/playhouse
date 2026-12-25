@@ -20,9 +20,9 @@
     "Paper and a pencil"
   ],
   "vocabulary": [
-    {"word": "sum", "meaning": "The answer to an addition. The sum of −3 and 5 is 2."},
-    {"word": "additive inverse", "meaning": "A number's opposite. A number plus its additive inverse is 0, as in 7 + (−7) = 0."},
-    {"word": "absolute value", "meaning": "How far a number is from 0. In p + q, the absolute value of q tells how far to move."},
+    {"word": "sum", "meaning": "The answer to an addition, such as 2 for −3 + 5."},
+    {"word": "additive inverse", "meaning": "A number's opposite: the two add to 0, as in 7 + (−7) = 0."},
+    {"word": "absolute value", "meaning": "How far a number is from 0, such as 7 for −7. In p + q, how far q is from 0 tells how far to move."},
     {"word": "integer", "meaning": "A whole number or its opposite: ..., −2, −1, 0, 1, 2, ..."}
   ],
   "prerequisites": ["g7-m03-l01"],

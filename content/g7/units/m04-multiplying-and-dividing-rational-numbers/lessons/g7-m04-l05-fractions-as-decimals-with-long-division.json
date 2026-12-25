@@ -23,7 +23,7 @@
   "vocabulary": [
     {"word": "terminating decimal", "meaning": "A decimal that ends, such as 0.375. After the last digit, every digit would be 0."},
     {"word": "repeating decimal", "meaning": "A decimal with a block of digits that repeats forever, such as 0.4545..., where 45 repeats."},
-    {"word": "remainder", "meaning": "What is left over at a step of a division. In long division, the remainders decide the next digits."},
+    {"word": "remainder", "meaning": "What is left over at a step of a division. In long division, it decides the next digit."},
     {"word": "bar notation", "meaning": "A short way to write a repeating decimal: a bar over the digits that repeat. 0.666... is written 0.6 with a bar over the 6."},
     {"word": "long division", "meaning": "A way to divide step by step, one digit at a time, bringing down a 0 after the decimal point when needed."}
   ],

@@ -24,10 +24,10 @@
   ],
   "vocabulary": [
     {"word": "origin", "meaning": "The point (0, 0), where the x-axis and the y-axis cross."},
-    {"word": "clockwise", "meaning": "Turning the same way as the hands of a clock: from the top toward the right."},
+    {"word": "clockwise", "meaning": "Turning to the right from the top, the way the hands of a watch move."},
     {"word": "counterclockwise", "meaning": "Turning the opposite way from the hands of a clock: from the top toward the left. Mathematicians count angles of rotation this way unless they say otherwise."},
     {"word": "quarter turn", "meaning": "A rotation of 90°."},
-    {"word": "half turn", "meaning": "A rotation of 180°. Clockwise and counterclockwise half turns land in the same place."}
+    {"word": "half turn", "meaning": "A rotation of 180°. It lands in the same place whether it is clockwise or counterclockwise."}
   ],
   "prerequisites": ["g8-m08-l03", "g8-m08-l02"],
   "checks": [

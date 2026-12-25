@@ -21,7 +21,7 @@
   "vocabulary": [
     { "word": "scale", "meaning": "How much smaller or larger a model is than the real thing, such as 1 millimeter for 10,000 kilometers." },
     { "word": "diameter", "meaning": "The distance straight across a circle or a ball, through the middle." },
-    { "word": "light-day", "meaning": "The distance light travels in one day, about 25.9 billion kilometers." },
+    { "word": "light-day", "meaning": "How far a beam from the sun travels in 24 hours, about 25.9 billion kilometers." },
     { "word": "ratio", "meaning": "A comparison of two amounts that tells how many times as big one is as the other." }
   ],
   "prerequisites": ["g8-s01-l03", "g7-m01-l05"],

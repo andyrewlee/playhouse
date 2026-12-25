@@ -26,7 +26,7 @@
     {"word": "prefix", "meaning": "A word part at the start that changes the meaning, such as milli-, one thousandth."},
     {"word": "domain-specific word", "meaning": "A word with an exact meaning in one subject, such as current in electricity."},
     {"word": "circuit", "meaning": "A complete loop that electric current can flow around."},
-    {"word": "voltage", "meaning": "The push that drives electric current around a circuit, measured in volts."}
+    {"word": "voltage", "meaning": "The push that drives electric current around a circuit, measured in units with the symbol V."}
   ],
   "prerequisites": ["g7-r03-l02", "g7-r02-l04"],
   "checks": [
@@ -71,7 +71,7 @@
   },
   "interactive": {
     "screenMin": 7,
-    "parentIntro": "Read What the Numbers on a Battery Mean together first. Your child decodes symbols and units, picks the science meaning of everyday words, multiplies volts by amps and works with the prefix milli-.",
+    "parentIntro": "Read What the Numbers on a Battery Mean together first. Keep it nearby, so your child can look back. Your child decodes symbols and units, picks the science meaning of everyday words, multiplies volts by amps and works with the prefix milli-.",
     "screens": [
       {
         "type": "show",

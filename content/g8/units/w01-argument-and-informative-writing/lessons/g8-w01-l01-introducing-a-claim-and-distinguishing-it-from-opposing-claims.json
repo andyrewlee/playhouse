@@ -29,7 +29,7 @@
     {"word": "claim", "meaning": "The main point a writer argues for. It is precise enough that a reasonable person could disagree with it."},
     {"word": "opposing claim", "meaning": "A claim that rejects yours, such as 'Fares should stay the same for everyone' when you argue for free student rides. It is also called a counterclaim."},
     {"word": "alternate claim", "meaning": "A different answer to the same problem, such as a half-price pass instead of free rides."},
-    {"word": "distinguish", "meaning": "To show exactly how two things differ. A writer distinguishes a claim by naming another claim and stating the difference, not just saying that people disagree."},
+    {"word": "distinguish", "meaning": "To show exactly how two things differ, as a writer does by naming another claim and stating the difference."},
     {"word": "rebuttal", "meaning": "The part of an argument that answers an opposing or alternate claim with reasons and evidence."},
     {"word": "logical order", "meaning": "An order a writer chooses on purpose and can defend, such as saving the strongest reason for last or answering an objection where the reader is already thinking about it."}
   ],
@@ -82,7 +82,7 @@
   },
   "interactive": {
     "screenMin": 8,
-    "parentIntro": "Read Riverton Should Let Students Ride City Buses for Free together before this game. Your child finds Daniel's claim, picks the sentence that distinguishes it from the half-price pass, sorts claims, orders Daniel's outline and explains where Daniel answers the cost objection.",
+    "parentIntro": "Read Riverton Should Let Students Ride City Buses for Free together before this game. Keep it nearby, so your child can look back. Your child finds Daniel's claim, picks the sentence that distinguishes it from the half-price pass, sorts claims, orders Daniel's outline and explains where Daniel answers the cost objection.",
     "screens": [
       {
         "type": "show",

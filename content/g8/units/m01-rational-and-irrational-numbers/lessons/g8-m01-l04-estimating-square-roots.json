@@ -24,7 +24,7 @@
     {"word": "rational approximation", "meaning": "A fraction or ending decimal that is close to an irrational number, such as 1.41 for √2."},
     {"word": "squeeze", "meaning": "To trap a number between two values that get closer and closer together, such as between 1.4 and 1.5, then between 1.41 and 1.42."},
     {"word": "estimate", "meaning": "A value that is close to the exact one, found with good reasoning and checked."},
-    {"word": "squared", "meaning": "Multiplied by itself. 1.4 squared, written 1.4², is 1.4 × 1.4 = 1.96."}
+    {"word": "squared", "meaning": "Multiplied by itself, as in 1.4² = 1.4 × 1.4 = 1.96."}
   ],
   "prerequisites": ["g8-m01-l03"],
   "checks": [

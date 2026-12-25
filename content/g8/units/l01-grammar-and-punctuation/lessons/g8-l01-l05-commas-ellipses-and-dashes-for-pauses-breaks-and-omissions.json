@@ -27,8 +27,8 @@
     {"word": "ellipsis", "meaning": "Three periods in a row (...). It shows a speaker trailing off or hesitating, or it shows that words were left out of a quotation."},
     {"word": "dash", "meaning": "A long line that shows a sudden break, an interruption or a dramatic side comment. In this program it is typed as two hyphens: like--this."},
     {"word": "interruption", "meaning": "A break when a speaker is cut off or suddenly changes direction: Don't touch the--"},
-    {"word": "omission", "meaning": "Something left out. An ellipsis marks an omission in a quotation."},
-    {"word": "quotation", "meaning": "Someone's exact words, inside quotation marks. You may shorten a quotation only if you show the cut and keep the meaning."}
+    {"word": "omission", "meaning": "Something left out, which an ellipsis marks in a quotation."},
+    {"word": "quotation", "meaning": "Someone's exact words, with marks around them. Shorten them only if you show the cut and keep the meaning."}
   ],
   "prerequisites": ["g8-l01-l04"],
   "checks": [

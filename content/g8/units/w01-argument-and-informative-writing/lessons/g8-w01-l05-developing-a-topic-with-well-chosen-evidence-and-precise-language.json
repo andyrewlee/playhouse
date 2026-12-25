@@ -25,9 +25,9 @@
     "The source on your child's informative topic"
   ],
   "vocabulary": [
-    {"word": "well-chosen", "meaning": "Picked because it teaches the reader the most, not just because it is true and on topic. Well-chosen facts are specific and easy to picture."},
+    {"word": "well-chosen", "meaning": "Picked because it teaches the reader the most, not just because it is true and on topic."},
     {"word": "concrete detail", "meaning": "A specific detail a reader can see, hear or picture, such as crews advancing only a few inches a day through granite."},
-    {"word": "quotation", "meaning": "The exact words someone said or wrote, in quotation marks, with the speaker or source named."},
+    {"word": "quotation", "meaning": "The exact words someone said or wrote, with marks around them and the speaker or source named."},
     {"word": "precise language", "meaning": "Exact words that say just what the writer means, such as granite instead of rock or 1869 instead of a long time ago."},
     {"word": "subject-specific vocabulary", "meaning": "The words experts in a subject use, such as grade, trestle and gauge in railroad building."},
     {"word": "appositive", "meaning": "A phrase next to a word that explains it, set off by commas, such as 'trestles, tall wooden frameworks that carried the track.'"}
@@ -81,7 +81,7 @@
   },
   "interactive": {
     "screenMin": 8,
-    "parentIntro": "Read Lena's first draft and Linking a Continent together before this game. Your child picks the best-chosen fact, sorts information by kind, picks the precise word, chooses the sentence that explains an expert word smoothly and finds what Lena should cut.",
+    "parentIntro": "Read Lena's first draft and Linking a Continent together before this game. Keep them nearby, so your child can look back. Your child picks the best-chosen fact, sorts information by kind, picks the precise word, chooses the sentence that explains an expert word smoothly and finds what Lena should cut.",
     "screens": [
       {
         "type": "show",

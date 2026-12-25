@@ -27,7 +27,7 @@
     {"word": "slope triangle", "meaning": "A right triangle drawn between two points on a line. Its flat side is the run and its upright side is the rise."},
     {"word": "similar triangles", "meaning": "Triangles with the same angles. One is a scaled copy of the other, so their matching sides are in the same ratio."},
     {"word": "corresponding sides", "meaning": "Sides in the same position in two similar triangles, such as the two runs or the two rises."},
-    {"word": "negative slope", "meaning": "The slope of a line that goes down from left to right. Its rise is negative."}
+    {"word": "negative slope", "meaning": "How steep a line is when it goes down from left to right, such as −2."}
   ],
   "prerequisites": ["g8-m03-l02", "g8-m03-l01"],
   "checks": [

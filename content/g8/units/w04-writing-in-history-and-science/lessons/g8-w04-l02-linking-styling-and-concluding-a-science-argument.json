@@ -28,7 +28,7 @@
     {"word": "concluding section", "meaning": "The ending that follows from what the argument proved and supports it, without starting a new topic."},
     {"word": "incandescent bulb", "meaning": "A bulb that makes light by heating a thin wire until it glows; most of its energy becomes heat."},
     {"word": "LED", "meaning": "Light-emitting diode: a small electronic part that makes light while wasting far less energy as heat."},
-    {"word": "kilowatt-hour", "meaning": "A unit of electrical energy: using 1,000 watts for one hour. Electricity bills charge by the kilowatt-hour."}
+    {"word": "kilowatt-hour", "meaning": "A unit of electrical energy: using 1,000 watts for 60 minutes. Electricity bills charge by it."}
   ],
   "prerequisites": ["g8-w04-l01", "g8-w01-l03", "g8-w01-l07"],
   "checks": [
@@ -71,7 +71,7 @@
   },
   "interactive": {
     "screenMin": 8,
-    "parentIntro": "Read the fact sheet and Jordan's draft together before this game. Your child matches linking words to the relationships they show, picks the formal sentence, catches where the style slips, picks the clause that joins a counterclaim to its answer and picks a conclusion that follows.",
+    "parentIntro": "Read the fact sheet and Jordan's draft together before this game. Keep them nearby, so your child can look back. Your child matches linking words to the relationships they show, picks the formal sentence, catches where the style slips, picks the clause that joins a counterclaim to its answer and picks a conclusion that follows.",
     "screens": [
       {
         "type": "show",

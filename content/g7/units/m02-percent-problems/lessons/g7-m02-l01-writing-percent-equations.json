@@ -21,8 +21,8 @@
   ],
   "vocabulary": [
     {"word": "percent equation", "meaning": "The equation part = percent × whole, with the percent written as a decimal or a fraction. 15% of 80 = 12 is 12 = 0.15 × 80."},
-    {"word": "whole", "meaning": "The amount the percent is taken of, which is 100%. In '12 is 15% of 80', the whole is 80."},
-    {"word": "part", "meaning": "The amount that is the given percent of the whole. In '12 is 15% of 80', the part is 12."},
+    {"word": "whole", "meaning": "The amount the percent is taken of, which is 100%. In '12 is 15% of 80', it is 80."},
+    {"word": "part", "meaning": "The amount that is the given percent of the whole. In '12 is 15% of 80', it is 12."},
     {"word": "constant of proportionality", "meaning": "The number you always multiply by. For 15% of any whole, it is 0.15, because the part is always 0.15 times the whole."}
   ],
   "prerequisites": ["g6-m02-l03"],

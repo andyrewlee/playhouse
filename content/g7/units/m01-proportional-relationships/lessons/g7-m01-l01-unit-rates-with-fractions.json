@@ -24,7 +24,7 @@
     {"word": "rate", "meaning": "A ratio that compares two quantities with different units, such as miles and hours."},
     {"word": "unit rate", "meaning": "How much of one quantity goes with exactly 1 of the other, such as 2 miles per hour."},
     {"word": "complex fraction", "meaning": "A fraction with a fraction in its top, its bottom or both, such as (1/2) ÷ (1/4) written as one fraction bar over another."},
-    {"word": "reciprocal", "meaning": "The number you get by flipping a fraction upside down. The reciprocal of 3/4 is 4/3, and a number times its reciprocal is 1."}
+    {"word": "reciprocal", "meaning": "The number you get by flipping a fraction upside down, as 4/3 comes from 3/4. The two multiply to 1."}
   ],
   "prerequisites": ["g6-m01-l02", "g6-m03-l04"],
   "checks": [

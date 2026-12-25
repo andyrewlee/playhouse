@@ -21,12 +21,12 @@
     "Paper and a pencil"
   ],
   "vocabulary": [
-    {"word": "sample space", "meaning": "The list of every possible outcome of a chance process. Rolling a number cube has the sample space 1, 2, 3, 4, 5, 6."},
-    {"word": "equally likely", "meaning": "Having the same chance. Each face of a fair number cube is equally likely."},
+    {"word": "sample space", "meaning": "The list of every possible outcome of a chance process, such as 1, 2, 3, 4, 5, 6 for one number cube."},
+    {"word": "equally likely", "meaning": "Having the same chance, like the faces of a fair number cube."},
     {"word": "probability model", "meaning": "A list of the outcomes of a chance process together with the probability of each one."},
     {"word": "uniform probability model", "meaning": "A probability model in which every outcome has the same probability."},
     {"word": "at random", "meaning": "Chosen by chance, so that no outcome is favored, like drawing a name from a hat without looking."},
-    {"word": "fair", "meaning": "Not weighted or tricked, so the model's chances are right. A fair coin lands heads up half the time in the long run."}
+    {"word": "fair", "meaning": "Not weighted or tricked, like a coin that lands heads up half the time in the long run."}
   ],
   "prerequisites": ["g7-m10-l01"],
   "checks": [

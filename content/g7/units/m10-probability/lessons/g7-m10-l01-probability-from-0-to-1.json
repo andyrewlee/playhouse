@@ -23,11 +23,11 @@
   ],
   "vocabulary": [
     {"word": "chance event", "meaning": "Something whose result you can't know ahead of time, such as the roll of a number cube or tomorrow's weather."},
-    {"word": "outcome", "meaning": "One possible result of a chance event. Rolling a 4 is one outcome of rolling a number cube."},
-    {"word": "event", "meaning": "One outcome or a group of outcomes you care about, such as 'rolling an even number'."},
-    {"word": "probability", "meaning": "A number from 0 to 1 that says how likely an event is. It can be written as a fraction, a decimal or a percent."},
-    {"word": "impossible", "meaning": "Can't happen. An impossible event has probability 0."},
-    {"word": "certain", "meaning": "Is sure to happen. A certain event has probability 1."}
+    {"word": "outcome", "meaning": "One possible result of a chance event, such as rolling a 4 on a number cube."},
+    {"word": "event", "meaning": "One outcome or a group of outcomes you care about, such as 'rolling a number less than 3'."},
+    {"word": "probability", "meaning": "A number from 0 to 1 that says how likely something is, written as a fraction, a decimal or a percent."},
+    {"word": "impossible", "meaning": "Can't happen, so it has probability 0."},
+    {"word": "certain", "meaning": "Sure to happen, so it has probability 1."}
   ],
   "prerequisites": ["g6-m01-l01", "g6-m02-l01"],
   "checks": [

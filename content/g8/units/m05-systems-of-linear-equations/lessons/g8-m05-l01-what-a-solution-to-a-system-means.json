@@ -26,7 +26,7 @@
     {"word": "solution of a system", "meaning": "An ordered pair (x, y) that makes every equation in the system true."},
     {"word": "ordered pair", "meaning": "Two numbers written (x, y), with x first and y second, that name a point on the coordinate plane."},
     {"word": "point of intersection", "meaning": "The point where two lines cross. It is on both lines."},
-    {"word": "satisfy", "meaning": "To make an equation true. (3, 4) satisfies y = x + 1 because 4 = 3 + 1."}
+    {"word": "satisfy", "meaning": "To make an equation true, as (3, 4) does for y = x + 1, because 4 = 3 + 1."}
   ],
   "prerequisites": ["g7-m06-l04", "g6-m07-l03"],
   "checks": [

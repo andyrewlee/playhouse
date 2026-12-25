@@ -32,7 +32,7 @@
     {"word": "supporting detail", "meaning": "A fact, number or example that backs up a main idea."},
     {"word": "elaboration", "meaning": "More detail, reasons or examples that someone adds when asked a good question."},
     {"word": "relevant observation", "meaning": "A comment that connects directly to what was just said and adds something useful."},
-    {"word": "warrant", "meaning": "To give a good enough reason for something; strong new evidence can warrant changing your view."}
+    {"word": "warrant", "meaning": "To give a good enough reason for something, as strong new evidence can for changing your view."}
   ],
   "prerequisites": ["g7-w03-l05", "g6-w03-l06"],
   "checks": [
@@ -75,7 +75,7 @@
   },
   "interactive": {
     "screenMin": 9,
-    "parentIntro": "Read the radio transcript aloud and look at the table and diagram together before this game. Your child picks a question that draws out elaboration, sorts details by format, explains what the table shows, picks a response that brings the talk back on topic, picks a relevant observation and picks the response that changes a view for a good reason.",
+    "parentIntro": "Read the radio transcript aloud and look at the table and diagram together before this game. Keep them nearby, so your child can look back. Your child picks a question that draws out elaboration, sorts details by format, explains what the table shows, picks a response that brings the talk back on topic, picks a relevant observation and picks the response that changes a view for a good reason.",
     "screens": [
       {
         "type": "show",

@@ -24,7 +24,7 @@
     {"word": "relative frequency", "meaning": "The number of times an event happened divided by the number of trials. 12 heads in 30 flips is a relative frequency of 12/30 = 0.4."},
     {"word": "experimental probability", "meaning": "An estimate of a probability found from the relative frequency in an experiment."},
     {"word": "theoretical probability", "meaning": "A probability found by reasoning about equally likely outcomes, without doing the experiment. A fair coin's theoretical probability of heads is 1/2."},
-    {"word": "long run", "meaning": "Over a very large number of trials. In the long run, relative frequencies settle close to the probability."}
+    {"word": "long run", "meaning": "Over a very large number of trials, when relative frequencies settle close to the probability."}
   ],
   "prerequisites": ["g7-m10-l02", "g7-m10-l01"],
   "checks": [

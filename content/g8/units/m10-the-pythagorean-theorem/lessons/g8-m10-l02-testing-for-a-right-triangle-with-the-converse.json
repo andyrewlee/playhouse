@@ -23,7 +23,7 @@
     "A calculator"
   ],
   "vocabulary": [
-    {"word": "converse", "meaning": "A statement made by swapping the 'if' part and the 'then' part of another statement. A converse can be true or false, so it needs its own reason."},
+    {"word": "converse", "meaning": "The statement you get by swapping the 'if' and 'then' parts of another. It needs its own reason to be true."},
     {"word": "converse of the Pythagorean theorem", "meaning": "If a triangle's sides a, b and c (c the longest) fit a² + b² = c², then the triangle has a right angle across from side c."},
     {"word": "Pythagorean triple", "meaning": "Three whole numbers that fit a² + b² = c², such as 3, 4 and 5, or 5, 12 and 13."},
     {"word": "acute triangle", "meaning": "A triangle whose angles are all less than 90 degrees. Its longest side squared is less than the other two squares added."},

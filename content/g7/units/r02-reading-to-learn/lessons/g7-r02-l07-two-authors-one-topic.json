@@ -23,7 +23,7 @@
   "vocabulary": [
     {"word": "frame", "meaning": "To present a fact in a way that shapes how readers see it, such as calling a number only 4 cents or more than 4 percent."},
     {"word": "emphasize", "meaning": "To stress something, giving it more space or importance than other things."},
-    {"word": "interpret", "meaning": "To decide what a fact means. Two people can interpret the same fact differently."},
+    {"word": "interpret", "meaning": "To decide what a fact means. Two people can do this differently with the same fact."},
     {"word": "conclusion", "meaning": "What an author wants readers to believe at the end, based on the evidence they chose."},
     {"word": "integrated circuit", "meaning": "A tiny computer chip that holds many electronic parts on one small piece."},
     {"word": "federal budget", "meaning": "All the money the national government plans to spend in a year."}
@@ -79,7 +79,7 @@
   },
   "interactive": {
     "screenMin": 8,
-    "parentIntro": "Read Giant Leaps and The Price of the Moon together before this game. Your child finds a fact both authors use, matches framing words to each author, sorts evidence by which author stresses it and explains how the authors read the robot probes differently.",
+    "parentIntro": "Read Giant Leaps and The Price of the Moon together before this game. Keep them nearby, so your child can look back. Your child finds a fact both authors use, matches framing words to each author, sorts evidence by which author stresses it and explains how the authors read the robot probes differently.",
     "screens": [
       {
         "type": "show",

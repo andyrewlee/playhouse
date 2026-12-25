@@ -25,8 +25,8 @@
     {"word": "volume", "meaning": "How much space a solid takes up or holds, measured in cubic units."},
     {"word": "base area (B)", "meaning": "The area of one base of a prism, in square units."},
     {"word": "height of a prism", "meaning": "The distance between the two bases, measured straight across. For a prism lying on its side, it is the length."},
-    {"word": "cubic unit", "meaning": "A cube with edges 1 unit long, used to measure volume, such as a cubic centimeter."},
-    {"word": "liter", "meaning": "A unit of volume for liquids. 1 liter is 1,000 cubic centimeters."}
+    {"word": "cubic unit", "meaning": "A cube with edges 1 long, used to measure volume, such as a cubic centimeter."},
+    {"word": "liter", "meaning": "A measure of volume for liquids, the same as 1,000 cubic centimeters."}
   ],
   "prerequisites": ["g7-m08-l06", "g6-m11-l06"],
   "checks": [

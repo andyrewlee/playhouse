@@ -23,7 +23,7 @@
   "vocabulary": [
     {"word": "opposite quantities", "meaning": "Two amounts the same size that go in opposite directions, such as a gain of 8 yards and a loss of 8 yards."},
     {"word": "zero pair", "meaning": "One positive tile and one negative tile together. Their values, +1 and −1, add to 0."},
-    {"word": "charge", "meaning": "A property of tiny particles. A proton has a charge of +1 and an electron has a charge of −1."},
+    {"word": "charge", "meaning": "A property of tiny particles: +1 for a proton and −1 for an electron."},
     {"word": "net change", "meaning": "The total change after all the ups and downs are put together. Earning 20 dollars and spending 20 dollars is a net change of 0."}
   ],
   "prerequisites": ["g6-m06-l01", "g6-m06-l02"],

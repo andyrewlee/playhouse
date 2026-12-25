@@ -18,8 +18,8 @@
     "A calculator for checking"
   ],
   "vocabulary": [
-    {"word": "square root", "meaning": "A number that multiplies by itself to make a given number. The square roots of 49 are 7 and −7. The symbol √49 means the positive one, 7."},
-    {"word": "cube root", "meaning": "The number that is used as a factor three times to make a given number. The cube root of 64 is 4, written ∛64 = 4, because 4 × 4 × 4 = 64."},
+    {"word": "square root", "meaning": "A number that multiplies by itself to make a given number. For 49 they are 7 and −7, and √49 means 7."},
+    {"word": "cube root", "meaning": "The number used as a factor three times to make a given number: ∛64 = 4, because 4 × 4 × 4 = 64."},
     {"word": "perfect square", "meaning": "A number that is a whole number times itself, such as 1, 4, 9, 16, 25 and 144."},
     {"word": "perfect cube", "meaning": "A number that is a whole number used as a factor three times, such as 1, 8, 27, 64, 125 and 1,000."},
     {"word": "irrational number", "meaning": "A number that can't be written as a fraction of two integers. Its decimal goes on forever without repeating, like √2 = 1.41421356..."}

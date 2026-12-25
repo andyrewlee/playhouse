@@ -20,8 +20,8 @@
   ],
   "vocabulary": [
     {"word": "power", "meaning": "A number written with a base and an exponent, such as 2⁵. It means the base used as a factor that many times: 2 × 2 × 2 × 2 × 2."},
-    {"word": "base", "meaning": "The number being multiplied over and over in a power. In 2⁵ the base is 2."},
-    {"word": "exponent", "meaning": "The small raised number in a power. It counts how many times the base is a factor. In 2⁵ the exponent is 5."},
+    {"word": "base", "meaning": "The number being multiplied over and over in a power, such as 2 in 2⁵."},
+    {"word": "exponent", "meaning": "The small raised number in a power, such as 5 in 2⁵. It counts how many times the base is a factor."},
     {"word": "properties of exponents", "meaning": "Shortcuts that always work for powers with the same base: multiplying adds the exponents, dividing subtracts them, and a power of a power multiplies them."},
     {"word": "equivalent expressions", "meaning": "Two expressions that always have the same value, such as 3² × 3⁴ and 3⁶."}
   ],

@@ -21,8 +21,8 @@
   "vocabulary": [
     {"word": "like powers", "meaning": "Numbers written with the same power of 10, such as 32 × 10⁴ and 4.5 × 10⁴. Only these can be added by adding the front parts."},
     {"word": "E notation", "meaning": "The way calculators and computers show scientific notation: 4.8E7 means 4.8 × 10⁷, and 2.1E−5 means 2.1 × 10⁻⁵."},
-    {"word": "unit", "meaning": "The amount a measurement counts in, such as millimeters, kilometers, bytes or gigabytes. A sensible unit makes the number easy to picture."},
-    {"word": "precision", "meaning": "How exact a number is: how many digits are worth keeping. A sum is only as precise as its least precise part."}
+    {"word": "unit", "meaning": "The amount a measurement counts in, such as millimeters or gigabytes. A sensible one is easy to picture."},
+    {"word": "precision", "meaning": "How exact a number is: how many digits are worth keeping. A sum is only as exact as its least exact part."}
   ],
   "prerequisites": ["g8-m02-l05"],
   "checks": [

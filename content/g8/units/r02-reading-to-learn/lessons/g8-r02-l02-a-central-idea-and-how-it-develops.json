@@ -28,7 +28,7 @@
     {"word": "supporting idea", "meaning": "A smaller idea that helps build the central idea, such as a cause, a piece of evidence, a complication or a result."},
     {"word": "develop", "meaning": "To build an idea step by step over a text, adding to it in each part."},
     {"word": "objective summary", "meaning": "A short retelling of a text's most important ideas in your own words, with none of your own opinions."},
-    {"word": "ozone layer", "meaning": "A thin layer of ozone gas high in the sky that absorbs most of the sun's harmful ultraviolet rays."},
+    {"word": "ozone layer", "meaning": "A thin band of gas high in the sky that absorbs most of the sun's harmful ultraviolet rays."},
     {"word": "treaty", "meaning": "A written agreement between countries."}
   ],
   "prerequisites": ["g8-r02-l01", "g7-r02-l02"],
@@ -82,7 +82,7 @@
   },
   "interactive": {
     "screenMin": 8,
-    "parentIntro": "Read Mending the Sky's Shield together before this game. Your child picks the central idea, puts the article's sections in order, matches supporting ideas to their jobs and chooses the objective summary sentence.",
+    "parentIntro": "Read Mending the Sky's Shield together before this game. Keep it nearby, so your child can look back. Your child picks the central idea, puts the article's sections in order, matches supporting ideas to their jobs and chooses the objective summary sentence.",
     "screens": [
       {
         "type": "show",

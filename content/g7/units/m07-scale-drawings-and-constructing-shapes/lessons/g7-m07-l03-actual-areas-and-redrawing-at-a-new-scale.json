@@ -21,7 +21,7 @@
   ],
   "vocabulary": [
     {"word": "area", "meaning": "How many unit squares it takes to cover a flat shape, measured in square units such as square centimeters or square meters."},
-    {"word": "square meter", "meaning": "The area of a square that is 1 meter on each side."},
+    {"word": "square meter", "meaning": "How much space a tile covers when it is 1 meter long and 1 meter wide."},
     {"word": "scale factor squared", "meaning": "The scale factor times itself. It tells how many times the area grows or shrinks in a scaled copy."},
     {"word": "redraw at a new scale", "meaning": "Make a new scale drawing of the same real object with a different scale, so it is bigger or smaller on paper."}
   ],

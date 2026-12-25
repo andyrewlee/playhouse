@@ -20,7 +20,7 @@
     {"word": "compound event", "meaning": "An event made of two or more chance parts, such as rolling two number cubes."},
     {"word": "favorable outcome", "meaning": "An outcome in the event you care about. For 'a sum of 3' with two number cubes, the favorable outcomes are (1, 2) and (2, 1)."},
     {"word": "probability of an event", "meaning": "The number of favorable outcomes divided by the number of outcomes in the sample space, when the outcomes are equally likely."},
-    {"word": "at least one", "meaning": "One or more. 'At least one head' in three flips includes one, two or three heads."}
+    {"word": "at least one", "meaning": "One or more. For heads in three flips, it includes one, two or three heads."}
   ],
   "prerequisites": ["g7-m10-l05"],
   "checks": [
