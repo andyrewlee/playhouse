@@ -140,7 +140,7 @@ Together, write steps for a checker that reads a list of points one at a time. A
 4. "A graph shows the temperature outside at every time on one day. Is it a function of the time?" **Answer:** Yes, each time has exactly one temperature
 5. Bonus: "Draw a graph that is not a function but has only three points." **Answer:** For example (1, 2), (1, 5) and (3, 0)
 
-**Mastery:** 3 of 4 correct, each with a reason.
+**Mastery:** 3 of 4 correct, each with a reason. If not yet, say the point as a sentence, "The input 3 gives the output 10," and put the input into the rule to check. Play Above, Below, On and ask items 1 and 2 again.
 
 ## Hands-on activities
 

@@ -145,7 +145,7 @@ Write this program on a card: "set startValue to 7. set changePerStep to −3. s
 3. "Write 4x + y = 9 in the form y = mx + b." **Answer:** y = −4x + 9
 4. "A linear function has y = 1 when x = 0, and y goes up 6 each time x goes up 1. Write the equation and find y when x = 5." **Answer:** y = 6x + 1; 31
 
-**Mastery:** 3 of 4 correct, each with a reason.
+**Mastery:** 3 of 4 correct, each with a reason. If not yet, write the change in x and the change in y between the rows, and divide each time: "Always the same?" Then find y at x = 0. Play Three of a Line and ask item 4 again.
 
 ## Hands-on activities
 

@@ -138,7 +138,7 @@ Tell the story: a bake-sale program learns to predict a square brownie's area fr
 4. "Give a real example of a function that is not linear." **Answer:** For example, the area of a square and its side, A = s²
 5. Bonus: "Is y = (x² + 2x)/x, for x not 0, linear?" **Answer:** Yes: for every x except 0 it equals x + 2
 
-**Mastery:** 3 of 4 correct, each with a reason.
+**Mastery:** 3 of 4 correct, each with a reason. If not yet, make a table for x = 1, 2, 3 and 4 and write the jumps in y beside it. Equal jumps mean linear. Two points are never enough. Play Bet on the Bend and ask item 2 again.
 
 ## Hands-on activities
 

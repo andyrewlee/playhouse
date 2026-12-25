@@ -139,7 +139,7 @@ Write the program on a card: "input gb. set costA to 25 + 5 × gb. set costB to 
 3. "Pool A starts with 500 gallons and fills at 20 gallons a minute. Pool B: y = 30x + 400. Which has more water after 5 minutes? After 20 minutes?" **Answer:** A after 5 minutes (600 against 550); B after 20 minutes (1,000 against 900)
 4. "A: y = −2x + 5. B: the table x 0, 1, 2 and y 9, 6, 3. Which decreases faster?" **Answer:** B, 3 per step against 2
 
-**Mastery:** 3 of 4 correct, each with a reason.
+**Mastery:** 3 of 4 correct, each with a reason. If not yet, write "rate" and "start" under each function and fill in all four before comparing. Find the start at x = 0. Play Function Showdown and ask item 1 again.
 
 ## Hands-on activities
 

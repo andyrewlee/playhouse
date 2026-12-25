@@ -140,7 +140,7 @@ Write three procedures on cards. Card 1: "tripleAndAdd(n): give back 3 × n + 1"
 3. "The rule is y = −2x + 7. What are the outputs for 4 and for −3?" **Answer:** −1 and 13
 4. "Each US state to the number of senators it has. Function?" **Answer:** Yes: every state has one output, 2, and repeated outputs are allowed
 
-**Mastery:** 3 of 4 correct, each with a reason.
+**Mastery:** 3 of 4 correct, each with a reason. If not yet, draw arrows from inputs to outputs, writing each input only once, and ask, "Does any input have two arrows leaving it?" Play Input Grab this week and ask items 1 and 2 again.
 
 ## Hands-on activities
 
