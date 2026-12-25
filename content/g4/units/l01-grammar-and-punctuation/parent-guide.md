@@ -1,6 +1,6 @@
 # Learn it yourself first
 
-Say "a wooden old big table" out loud. It's wrong, and you know it's wrong, and you couldn't say why. That's how grammar is for a person who grew up with a language: you own the rules without having met them. This unit introduces you.
+Say "a wooden old big table" out loud. If you grew up with English, it's wrong, and you know it's wrong, and you couldn't say why: you own the rules without having met them. If you learned English later, you may have met the rules already, and that's a head start here. Either way, this unit introduces you.
 
 ## The big idea in plain words
 
