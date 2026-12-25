@@ -2,23 +2,26 @@
 
 ## What this is for
 
-At the end of Grade 6, this check answers one question: is your child ready for 7th grade, and if a few things are still wobbly, what should you go back to? It looks at all 121 Common Core Grade 6 standards (42 math and 79 English language arts, including 10 for reading history) in 151 short items. Another 22 items look back at the year's five science units and four history units. That makes 173 items, played one-on-one over 9 days. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
+At the end of Grade 6, this check answers one question: is your child ready for 7th grade, and if a few things are still wobbly, what should you go back to? It looks at all 121 Common Core Grade 6 standards (42 math and 79 English language arts, including 10 for reading history) in 151 short items. Another 22 items look back at the year's five science units and four history units. The last 10 items are longer math problems that your child works alone. That makes 183 items over 10 days, all but that one played side by side. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
 
-**When:** after the last units, or whenever your child has finished Grade 6. Spread the 9 days over two or three weeks, one day of the check at a time.
+**When:** after the last units, or whenever your child has finished Grade 6. Spread the 10 days over two or three weeks, one day of the check at a time.
 
 ## How to split it
 
-Today gives this check 9 days: 3 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Each math day has about 20 items with drawing and graphing in many of them, so split it into two sittings of about 40 minutes, on the same day or the next. The English days hold more reading and writing, so split each one into two or three sittings of about 40 minutes. The science day and the history day take about 40 minutes each.
+Today gives this check 10 days: 4 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Each math day has about 20 items with drawing and graphing in many of them, so split it into two sittings of about 40 minutes, on the same day or the next. The English days hold more reading and writing, so split each one into two or three sittings of about 40 minutes. The science day and the history day take about 40 minutes each.
 
 - **Math day 1:** items 1 to 17 (ratios, rates, percents, dividing fractions, decimals, factors and multiples).
 - **Math day 2:** items 18 to 38 (negative numbers, the coordinate plane, expressions and equations).
 - **Math day 3:** items 39 to 59 (area, surface area, volume, statistics and mixed items).
+- **Math day 4:** items 174 to 183 (longer problems to work alone, in writing).
 - **English day 1:** items 60 to 68, 114 to 122 and 136 to 139 (a story, a play, a poem, and language).
 - **English day 2:** items 69 to 86 and 123 to 130 (four fact texts, mixed items and word meanings).
 - **English day 3:** items 87 to 105, 111 to 113 and 131 to 135 (writing and research, then presenting and polishing it).
 - **English day 4:** items 106 to 110 and 140 to 151 (a discussion, listening, and reading history).
 - **Science day 1:** items 152 to 164 (particles, chemical reactions, forces, energy, waves and signals).
 - **History day 1:** items 165 to 173 (early people and farming, Mesopotamia and Egypt, India and China, Greece and Rome).
+
+Math day 4 stands by itself and takes about an hour and 20 minutes, in two sittings. Do it last of the math days. **Math day 4: on your own**, below, says how to run it and how to score it.
 
 The science and history days don't decide whether your child moves on. They show what has stuck and what is worth another look. Most items use a made-up place or a new set of numbers, so your child has to use the idea and can't just remember the lesson.
 
@@ -31,6 +34,7 @@ Some items are mixed (51 to 59, 79 to 86, 131 to 139, 150 to 151, 162 to 164 and
 ## What you need
 
 - **Math days:** paper and a pencil, grid paper (with some sheets showing all four quadrants, axes from −10 to 10), a hundredths grid (a 10 by 10 square drawn on grid paper), and a ruler.
+- **Math day 4:** Problems to Work Alone, from the end of this page, copied out or printed; plenty of paper and a pencil; grid paper.
 - **English, reading:** the texts at the end of this page, copied out or printed (with the table and the bar graph drawn as described); paper and a pencil. You'll read two parts in the play.
 - **English, any day (writing, speaking and language):** paper and a pencil; a computer or tablet with a keyboard and a simple writing program; a voice recorder on a phone or tablet that works without the internet; a dictionary and a thesaurus, in print or as an app that works without the internet; the texts from English days 1 and 2; for the research project, a library book about honeybees and a website you choose together; and the honey harvest graph for item 109, drawn as that item describes.
 - **English day 4:** Walking to Freedom, its timeline, the walker's diary and the newspaper column, from the end of this page, copied out or printed; your child's History reading log from unit R03; paper and a pencil.
@@ -54,6 +58,35 @@ Some items are mixed (51 to 59, 79 to 86, 131 to 139, 150 to 151, 162 to 164 and
 - **Not yet:** most of its items marked Not yet. This is information, not a verdict. Each item's "If not yet" names the Grade 6 unit and lesson to go back to and a short game or activity. Use it for 10 to 15 minutes, 3 or 4 days a week, for 2 or 3 weeks, then try just those items again on a new day.
 
 Your child is ready for 7th grade when most of the math and English standards are ready and the rest are getting there. A few Not yet marks don't mean waiting: start 7th grade and keep a short daily game for those skills beside it. Ratios, rates and percents (items 1 to 9), negative numbers (items 18 to 26) and expressions and equations (items 27 to 36) are worth a few minutes every day until they are smooth, because 7th grade builds proportional relationships, adding, subtracting, multiplying and dividing negative numbers, and equations with more than one step on them.
+
+## Math day 4: on your own
+
+On the other math days you sit side by side, most questions are about one skill, and you can give a hint. Today your child works alone, on purpose. Public schools test math every year from Grade 3 to Grade 8. Many of them ask a child to explain in writing, to find somebody's mistake, to join several topics in one problem, and to keep going for an hour or more. Today shows whether your child can do that too. These problems are meant to be harder than the rest of this check.
+
+### Running the day
+
+- **Before you start.** Print or copy Problems to Work Alone, from the end of this page. Don't talk about them first. Say: "Today you're the only one working. Some of these are hard, and I can't help. Show me how you think on the paper."
+- **Two sittings, about 40 minutes each.** Problems 174 to 178 in the first, and 179 to 183 after a long break or the next morning. The last problem is the longest.
+- **What your child does.** They write the steps, the answer with its unit, and a sentence or a drawing wherever a problem asks why. If one is too hard, they circle it, go on and come back at the end.
+- **What you may do.** Read a problem aloud, as often as they ask, and say "Keep going" or "Take a break."
+- **What you may not do.** Explain a problem, say what to do first, or show by your face that an answer is wrong.
+- **Calculator.** No calculator.
+- **Time.** The minutes are there to help you plan, not to stop anyone. If your child is still working well, let them finish, and write down how long it took.
+- **If it is too much.** If the first three all get a circle, stop. Leave this day for another month, and use the other three math days to choose what to work on.
+
+### Scoring it
+
+Mark each problem from the paper, with the answers in the readiness check in the lessons app or the teacher's guide.
+
+- **Got it:** every part is right, and the paper shows how or why. A small slip in adding or copying is fine if the plan is right and they can fix it when you say "Check this line."
+- **Getting there:** more than half of the parts are right, or the answers are right with no reason given.
+- **Not yet:** half or less is right, or the problem was left out.
+
+A right answer with no reason isn't enough where the problem says explain, prove or show. Public tests take points off for that as well. If the writing is hard to read, ask your child to read it to you, and score what is on the paper.
+
+**What the marks mean.** Seven or more marked Got it or Getting there means your child can take a new, hard problem and work on it alone. Fewer than that is common when a child is used to help, and it isn't a reason to wait with 7th grade. Look at what the misses share. If the arithmetic was wrong, go to the lesson each item names. If the reasons were missing, ask "How do you know?" once in every lesson, and have the answer written down. If they gave up early, give one hard problem a week to work alone for 10 minutes before you say a word.
+
+**The next day.** Choose two problems, one they are proud of and one that went wrong. Ask them to teach you the first. For the second, say "Show me where you were sure and where you weren't," and let them try again.
 
 ## The texts
 
@@ -352,3 +385,93 @@ January 9. Walked to the Hendersons' kitchen again this morning, four miles each
 *Written for this check, in the style of a newspaper column against the boycott in 1956.*
 
 Outside agitators and troublemakers have stirred up our peaceful city. The bus company, which has served Montgomery faithfully, now loses money every day because of this foolish and dangerous scheme. Our good citizens want only calm and order. The boycott leaders should go home and let Montgomery be.
+
+### Problems to Work Alone
+
+*Math day 4. Your child works these alone, on their own paper.*
+
+**174.** A crew mixes green paint with 3 cans of blue for every 5 cans of yellow. It needs 40 cans of green in all. A can of blue costs $12 and a can of yellow costs $9. One can covers 350 square feet. The store takes 15% off the whole order. How much does the crew pay? Show each step. Which number did you not need?
+
+**175.** 18 students in a class walk to school. That is 60% of the class. Jo multiplies 18 by 0.6 and says there are 10.8 students in the class.
+
+A. Give two reasons the answer can't be right.
+
+B. How many students are in the class? Show how you know.
+
+C. What question would 18 × 0.6 answer?
+
+**176.** Write true or false for each sentence. Explain each one without only saying 'I worked it out.'
+
+A. 6 ÷ 3/4 is greater than 6.
+
+B. 3/4 ÷ 6 is greater than 1.
+
+C. Dividing a number by 1/2 is the same as finding half of it.
+
+D. If you divide a number by itself, such as 5/8 ÷ 5/8, the answer is 1.
+
+**177.** Write always, sometimes or never for each sentence. Give examples or a reason.
+
+A. The opposite of a number is negative.
+
+B. The absolute value of a number is less than 0.
+
+C. If one number is less than another, its absolute value is less too.
+
+D. A number and its opposite are the same distance from 0.
+
+**178.** Three corners of a rectangle are at (−4, 3), (5, 3) and (5, −2).
+
+A. Where is the fourth corner?
+
+B. Nina says the side from (−4, 3) to (5, 3) is 1 unit long, because 5 − 4 = 1. What is wrong?
+
+C. Find the perimeter and the area.
+
+D. The rectangle is reflected across the x-axis. Where are its four corners now?
+
+*Take a long break here, or stop until the next morning.*
+
+**179.** Here is an expression: 4(x + 3) + 2x.
+
+A. Which of these are equal to it for every x? 6x + 12, 4x + 3 + 2x, 6(x + 2), 18x.
+
+B. Zane says, 'It must equal 18x, because when x is 1 they are both 18.' What would you tell Zane?
+
+**180.** Each table in a hall seats 6 people. Dan uses t for the number of tables and p for the number of people they seat, and writes t = 6p.
+
+A. Test Dan's equation with 3 tables. What goes wrong?
+
+B. Write the right equation.
+
+C. Which variable depends on the other?
+
+D. 75 people are coming. How many tables are needed?
+
+**181.** Five friends counted the books they read this summer. The mean is 8. Four of them read 4, 5, 6 and 10 books.
+
+A. How many did the fifth friend read?
+
+B. What is the median?
+
+C. The fifth friend finds a mistake: it was 25 books. Without finding them first, say which will change: the mean, the median or both. Then check.
+
+D. Which one now tells you better what is usual in this group? Why?
+
+**182.** A. The greatest common factor of two numbers is 6. Their least common multiple is 60. One of the numbers is 12. What is the other? Show that it works.
+
+B. Mei says, 'The least common multiple of two numbers is what you get when you multiply them.' Give one example where Mei is right and one where Mei is wrong.
+
+C. When is Mei right?
+
+**183.** A fish tank is a box 2 1/2 feet long, 1 1/2 feet wide and 2 feet tall. It has no top.
+
+A. How many cubic feet does it hold when it is full?
+
+B. How many square feet of glass are in the bottom and the four sides?
+
+C. The tank is filled to 4/5 of its volume. One cubic foot is about 7.5 gallons. About how many gallons of water is that?
+
+D. A hose puts in 3 gallons every 2 minutes. How long does it take?
+
+E. Each fish needs 2.5 gallons of water. There are 4 red fish for every 5 blue fish. If the tank has as many fish as it can, how many of each color are there?

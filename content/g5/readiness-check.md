@@ -2,23 +2,26 @@
 
 ## What this is for
 
-At the end of Grade 5, this check answers one question: is your child ready for 6th grade and middle school, and if a few things are still wobbly, what should you go back to? It looks at all 107 Common Core Grade 5 standards (34 math and 73 English language arts) in 138 short items, and then at the big ideas of the year's science and history in 21 more. That makes 159 items, played one-on-one over 9 days. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
+At the end of Grade 5, this check answers one question: is your child ready for 6th grade and middle school, and if a few things are still wobbly, what should you go back to? It looks at all 107 Common Core Grade 5 standards (34 math and 73 English language arts) in 138 short items, and then at the big ideas of the year's science and history in 21 more. The last 10 items are longer math problems that your child works alone. That makes 169 items over 10 days, all but that one played side by side. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
 
-**When:** after the last units, or whenever your child has finished Grade 5. Spread the 9 days over two or three weeks, one day of the check at a time.
+**When:** after the last units, or whenever your child has finished Grade 5. Spread the 10 days over two or three weeks, one day of the check at a time.
 
 ## How to split it
 
-Today gives this check 9 days: 3 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Each math, science and history day takes about 40 minutes or less, and you can split those in two as well. The English days take longer, often an hour or more with the reading and talking, so play each one in two sittings, such as morning and afternoon.
+Today gives this check 10 days: 4 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Each math, science and history day takes about 40 minutes or less, and you can split those in two as well. The English days take longer, often an hour or more with the reading and talking, so play each one in two sittings, such as morning and afternoon.
 
 - **Math day 1:** items 1 to 19 (expressions, patterns, place value, and multiplying and dividing whole numbers and decimals).
 - **Math day 2:** items 20 to 35 (fractions, converting measurements and line plots).
 - **Math day 3:** items 36 to 54 (volume, the coordinate plane, shape families and mixed items).
+- **Math day 4:** items 160 to 169 (longer problems to work alone, in writing).
 - **English day 1:** items 55 to 67 (words, two mysteries, comic panels and a play).
 - **English day 2:** items 68 to 85 (five fact texts, a poem and mixed items).
 - **English day 3:** items 86 to 103 (writing and research).
 - **English day 4:** items 104 to 138 (speaking, listening, language and mixed items).
 - **Science day 1:** items 139 to 149 (matter, food and energy, Earth's systems and water, the sun and stars).
 - **History day 1:** items 150 to 159 (the Americas before and after 1492, the growing nation, slavery and the Civil War, and how an economy works).
+
+Math day 4 stands by itself and takes about an hour, in two sittings. Do it last of the math days. **Math day 4: on your own**, below, says how to run it and how to score it.
 
 The science and history days don't decide whether your child moves on to 6th grade. They show what stuck from the year and what is worth another look. A few of these items talk about slavery, hunger and people forced from their land, so read them first and choose a calm time.
 
@@ -31,6 +34,7 @@ Some items are mixed (47 to 54, 78 to 85, 131 to 138, 149, 158 and 159). They pu
 ## What you need
 
 - **Math days:** paper and a pencil, grid paper, a hundredths grid (a 10 by 10 square drawn on grid paper), paper strips, 12 small cubes of the same size (centimeter cubes, sugar cubes or building blocks), a small box, and a ruler.
+- **Math day 4:** Problems to Work Alone, from the end of this page, copied out or printed; plenty of paper and a pencil; grid paper.
 - **Science and history days:** paper and a pencil. Some items ask you to copy a small table or a few lines onto paper first. Have a world map or globe near for the history day.
 - **English, reading:** the texts at the end of this page, copied out or printed (with the diagram, the timeline, the bar graph, the table and the three comic panels drawn as described); paper and a pencil.
 - **English, writing, speaking and language:** paper, a pencil and crayons; a computer or tablet with a keyboard and a simple writing program; a voice recorder on a phone or tablet that works without the internet; a children's dictionary and thesaurus, in print or as an app that works without the internet; the texts from English days 1 and 2.
@@ -53,6 +57,35 @@ Some items are mixed (47 to 54, 78 to 85, 131 to 138, 149, 158 and 159). They pu
 - **Not yet:** most of its items marked Not yet. This is information, not a verdict. Each item's "If not yet" names the Grade 5 unit and lesson to go back to and a short game to play. Use it for 10 to 15 minutes, 3 or 4 days a week, for 2 or 3 weeks, then try just those items again on a new day.
 
 Your child is ready for 6th grade when most math and English standards are ready and the rest are getting there. A few Not yet marks don't mean waiting: start 6th grade and keep a short daily game for those skills beside it. Fractions (items 20 to 31) and decimals (items 10 to 12 and 17 to 19) are worth a few minutes every day until they are smooth, because ratios, rates and the beginnings of algebra in 6th grade are built on them.
+
+## Math day 4: on your own
+
+On the other math days you sit side by side, most questions are about one skill, and you can give a hint. Today your child works alone, on purpose. Public schools test math every year from Grade 3 to Grade 8. Many of them ask a child to explain in writing, to find somebody's mistake, to join several topics in one problem, and to keep going for an hour or more. Today shows whether your child can do that too. These problems are meant to be harder than the rest of this check.
+
+### Running the day
+
+- **Before you start.** Print or copy Problems to Work Alone, from the end of this page. Don't talk about them first. Say: "Today you're the only one working. Some of these are hard, and I can't help. Show me how you think on the paper."
+- **Two sittings, about 30 minutes each.** Problems 160 to 164 in the first, and 165 to 169 after a long break or the next morning. The last problem is the longest.
+- **What your child does.** They write the steps, the answer with its unit, and a sentence or a drawing wherever a problem asks why. If one is too hard, they circle it, go on and come back at the end.
+- **What you may do.** Read a problem aloud, as often as they ask, and say "Keep going" or "Take a break."
+- **What you may not do.** Explain a problem, say what to do first, or show by your face that an answer is wrong.
+- **Calculator.** No calculator, and no times table on the wall.
+- **Time.** The minutes are there to help you plan, not to stop anyone. If your child is still working well, let them finish, and write down how long it took.
+- **If it is too much.** If the first three all get a circle, stop. Leave this day for another month, and use the other three math days to choose what to work on.
+
+### Scoring it
+
+Mark each problem from the paper, with the answers in the readiness check in the lessons app or the teacher's guide.
+
+- **Got it:** every part is right, and the paper shows how or why. A small slip in adding or copying is fine if the plan is right and they can fix it when you say "Check this line."
+- **Getting there:** more than half of the parts are right, or the answers are right with no reason given.
+- **Not yet:** half or less is right, or the problem was left out.
+
+A right answer with no reason isn't enough where the problem says explain, prove or show. Public tests take points off for that as well. If the writing is hard to read, ask your child to read it to you, and score what is on the paper.
+
+**What the marks mean.** Seven or more marked Got it or Getting there means your child can take a new, hard problem and work on it alone. Fewer than that is common when a child is used to help, and it isn't a reason to wait with 6th grade. Look at what the misses share. If the arithmetic was wrong, go to the lesson each item names. If the reasons were missing, ask "How do you know?" once in every lesson, and have the answer written down. If they gave up early, give one hard problem a week to work alone for 10 minutes before you say a word.
+
+**The next day.** Choose two problems, one they are proud of and one that went wrong. Ask them to teach you the first. For the second, say "Show me where you were sure and where you weren't," and let them try again.
 
 ## The texts
 
@@ -331,3 +364,91 @@ The Heron Rock History Society
 | South Harbor Light | 1871 | 42 feet | Steady red | 9.5 miles | Yes |
 | Gannet Point Light | 1896 | 110 feet | Two white flashes every 15 seconds | 17.75 miles | Yes |
 | Cove Ledge Light | 1934 | 36 feet | One green flash every 4 seconds | 8.75 miles | Yes |
+
+### Problems to Work Alone
+
+*Math day 4. Your child works these alone, on their own paper.*
+
+**160.** A school sells smoothies at a fair. A jug of juice holds 4.5 liters and costs $9.90. Each smoothie uses 0.3 liter of juice and sells for $2.25. The school buys 4 jugs, uses all the juice and sells every smoothie. How much money is left after paying for the juice? Show each step.
+
+**161.** Nadia read 1/3 of a book on Monday. On Tuesday Nadia read 1/4 of what was left.
+
+A. What fraction of the whole book did Nadia read on Tuesday?
+
+B. What fraction of the book is still left?
+
+C. The book has 240 pages. How many pages are left?
+
+D. Theo says, 'Nadia has read 1/3 + 1/4 = 7/12 of the book.' What did Theo get wrong?
+
+**162.** The letter n stands for a number greater than 0, but nobody will tell you which one.
+
+A. Put these in order from least to greatest: n × 5/4, n × 2/3, n × 1, n × 7/8. Explain how you can tell without knowing n.
+
+B. Pia says, 'Multiplying always makes a number bigger.' When is Pia wrong?
+
+**163.** Cam writes four and six hundredths as 4.006. Then Cam says, '4.006 is greater than 4.05, because 6 is greater than 5.'
+
+A. Write four and six hundredths correctly.
+
+B. Is Cam right that 4.006 is greater than 4.05? Explain with place value.
+
+C. The digit 6 is in 4.06 and in 4.006. How many times as much is it worth in 4.06?
+
+**164.** A box is 10 inches long, 6 inches wide and 4 inches tall inside. Kai is filling it with 1-inch cubes. The bottom layer is full, and the second layer is half full.
+
+A. How many more cubes does Kai need to fill the box?
+
+B. Another box has the same volume, and it is 5 inches tall. What could its length and width be? Give two different answers.
+
+*Take a long break here, or stop until the next morning.*
+
+**165.** Write true or false for A, B and C. Explain each one.
+
+A. 6 × (40 + 3) is 6 more than 40 + 3.
+
+B. 20 − (8 + 5) is the same as 20 − 8 + 5.
+
+C. (18 + 12) ÷ 6 is the same as 18 ÷ 6 + 12 ÷ 6.
+
+D. Put one pair of parentheses in 4 + 8 × 3 − 1 so that it equals 35.
+
+**166.** A cook makes 3 gallons of soup. One serving is 1/3 quart.
+
+A. How many servings is that?
+
+B. A helper says, '12 ÷ 1/3 is 4, because dividing makes a number smaller.' What would you tell the helper?
+
+C. Two children share one serving equally. What fraction of a quart does each one get?
+
+**167.** Write always, sometimes or never for each sentence, and explain.
+
+A. A rectangle is a parallelogram.
+
+B. A parallelogram is a rectangle.
+
+C. A rhombus has exactly one pair of parallel sides.
+
+D. A square is a rhombus.
+
+**168.** Ava and Ben start with $0. Ava saves $4 every week, and Ben saves $10 every week.
+
+A. Write the pair (Ava's money, Ben's money) for each of the first 4 weeks.
+
+B. Ben's money is always how many times Ava's?
+
+C. When Ava has $36, how much does Ben have?
+
+D. A friend plots the point (20, 45) on the graph of these pairs. Is it in the right place? Explain.
+
+**169.** A class builds 3 garden beds. Each one is a box 8 feet long and 3 feet wide, filled with soil 2 feet deep.
+
+A. How many cubic feet of soil do all 3 beds need?
+
+B. Soil comes in bags of 1.5 cubic feet. How many bags is that?
+
+C. A bag costs $3.75. The store takes $25 off any order over $300. What does the class pay?
+
+D. Each bag weighs 40 pounds. A cart can carry 500 pounds at most. How many trips does the cart make?
+
+E. Half of the top of one bed is planted with tomatoes. One third of the rest is planted with basil. How many square feet are basil?

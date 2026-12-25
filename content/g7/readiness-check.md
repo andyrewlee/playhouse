@@ -2,23 +2,26 @@
 
 ## What this is for
 
-At the end of Grade 7, this check answers one question: is your child ready for 8th grade, and if a few things are still wobbly, what should you go back to? It looks at all 113 Common Core Grade 7 standards (37 math, 66 English language arts and 10 for reading in science and technical subjects), and at the big ideas of this year's science and history, in 170 short items, done one-on-one over 9 days. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
+At the end of Grade 7, this check answers one question: is your child ready for 8th grade, and if a few things are still wobbly, what should you go back to? It looks at all 113 Common Core Grade 7 standards (37 math, 66 English language arts and 10 for reading in science and technical subjects), and at the big ideas of this year's science and history, in 170 short items. The last 10 items are longer math problems that your child works alone. That makes 180 items over 10 days, all but that one done side by side. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
 
-**When:** after the last units, or whenever your child has finished Grade 7. Spread the 9 days over two or three weeks, one day of the check at a time. If you need another day or two, take it.
+**When:** after the last units, or whenever your child has finished Grade 7. Spread the 10 days over two or three weeks, one day of the check at a time. If you need another day or two, take it.
 
 ## How to split it
 
-Today gives this check 9 days: 3 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Most items at this grade take 2 to 4 minutes, because your child shows how they know, so plan on about an hour for a math, science or history day, and up to two hours for an English day, which has long texts to read as well. Split any day over two or three sittings: stop after 40 minutes and finish that day's items the next day.
+Today gives this check 10 days: 4 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Most items at this grade take 2 to 4 minutes, because your child shows how they know, so plan on about an hour for a math, science or history day, and up to two hours for an English day, which has long texts to read as well. Split any day over two or three sittings: stop after 40 minutes and finish that day's items the next day.
 
 - **Math day 1:** items 1 to 20 (unit rates, percents, and positive and negative numbers).
 - **Math day 2:** items 21 to 37 (expressions, equations, inequalities and geometry).
 - **Math day 3:** items 38 to 58 (samples, probability and mixed items).
+- **Math day 4:** items 171 to 180 (longer problems to work alone, in writing).
 - **English day 1:** items 59 to 68 and 114 to 121 (a story, a sonnet, a film plan, a history, and language).
 - **English day 2:** items 69 to 86, 122 to 127, 134 and 135 (articles, opinion pieces, mixed items and word meanings).
 - **English day 3:** items 87 to 105 (writing and research).
 - **English day 4:** items 106 to 113, 128 to 133 and 136 to 148 (speaking, listening, polishing the writing, and science reading).
 - **Science day 1:** items 149 to 160 (cells, body systems, ecosystems, genes, and how life changes).
 - **History day 1:** items 161 to 170 (the medieval world, new ideas and an ocean crossed, revolutions, and the modern world).
+
+Math day 4 stands by itself and takes about an hour and 20 minutes, in two sittings. Do it last of the math days. **Math day 4: on your own**, below, says how to run it and how to score it.
 
 The science and history days don't decide whether your child moves on. They show what has stuck since the units, and what is worth another look. Every item is a new situation, so your child has to use the ideas, not remember a page.
 
@@ -31,6 +34,7 @@ Some items are mixed (49 to 58, 79 to 86, 128 to 137, 148, 159, 160, 169 and 170
 ## What you need
 
 - **Math days:** paper and a pencil, grid paper, a ruler, a protractor, strips of paper or straws cut to 3, 4, 5, 6, 8 and 9 cm, modeling clay with dental floss or a plastic knife, a number line drawn from −10 to 10, and 7 slips of paper in a bag.
+- **Math day 4:** Problems to Work Alone, from the end of this page, copied out or printed; plenty of paper and a pencil; grid paper, and a simple calculator for the second sitting.
 - **English, reading:** the texts at the end of this page, copied out or printed (with the diagram drawn as described and the lines of the sonnet numbered); paper and a pencil; a pencil to tap for the radio program.
 - **English, any day (writing, speaking and language):** paper and a pencil; a computer or tablet with a keyboard and a writing program; a dictionary and a thesaurus, in print or online; a library book or two about the Pony Express or the telegraph, if you can get them; a voice recorder on a phone or tablet that works without the internet; note cards; the texts from English days 1 and 2.
 - **English day 4:** Tap It Out (with its code chart) and Morse Code Today, copied out or printed; How the Wire Talked and its diagram from English day 2; a stopwatch or a phone timer; two slips of paper; paper and a pencil.
@@ -56,6 +60,35 @@ Some items are mixed (49 to 58, 79 to 86, 128 to 137, 148, 159, 160, 169 and 170
 For science and history, a Not yet is only a pointer to a lesson worth another look. Do the short activity over the summer, or leave it: 8th grade's science and history can start either way.
 
 Your child is ready for 8th grade when most of the math and English standards are ready and the rest are getting there. A few Not yet marks don't mean waiting: start 8th grade and keep a short daily practice for those skills beside it. Proportional relationships and percents (items 1 to 9), positive and negative numbers (items 10 to 20) and solving equations (items 21 to 28) are worth a few minutes every day until they are smooth, because 8th grade's slope, linear equations and functions are built on them.
+
+## Math day 4: on your own
+
+On the other math days you sit side by side, most questions are about one skill, and you can give a hint. Today your child works alone, on purpose. Public schools test math every year from Grade 3 to Grade 8. Many of them ask a child to explain in writing, to find somebody's mistake, to join several topics in one problem, and to keep going for an hour or more. Today shows whether your child can do that too. These problems are meant to be harder than the rest of this check.
+
+### Running the day
+
+- **Before you start.** Print or copy Problems to Work Alone, from the end of this page. Don't talk about them first. Say: "Today you're the only one working. Some of these are hard, and I can't help. Show me how you think on the paper."
+- **Two sittings, about 40 minutes each.** Problems 171 to 175 in the first, and 176 to 180 after a long break or the next morning. The last problem is the longest.
+- **What your child does.** They write the steps, the answer with its unit, and a sentence or a drawing wherever a problem asks why. If one is too hard, they circle it, go on and come back at the end.
+- **What you may do.** Read a problem aloud, as often as they ask, and say "Keep going" or "Take a break."
+- **What you may not do.** Explain a problem, say what to do first, or show by your face that an answer is wrong.
+- **Calculator.** No calculator in the first sitting. In the second, a simple one is fine.
+- **Time.** The minutes are there to help you plan, not to stop anyone. If your child is still working well, let them finish, and write down how long it took.
+- **If it is too much.** If the first three all get a circle, stop. Leave this day for another month, and use the other three math days to choose what to work on.
+
+### Scoring it
+
+Mark each problem from the paper, with the answers in the readiness check in the lessons app or the teacher's guide.
+
+- **Got it:** every part is right, and the paper shows how or why. A small slip in adding or copying is fine if the plan is right and they can fix it when you say "Check this line."
+- **Getting there:** more than half of the parts are right, or the answers are right with no reason given.
+- **Not yet:** half or less is right, or the problem was left out.
+
+A right answer with no reason isn't enough where the problem says explain, prove or show. Public tests take points off for that as well. If the writing is hard to read, ask your child to read it to you, and score what is on the paper.
+
+**What the marks mean.** Seven or more marked Got it or Getting there means your child can take a new, hard problem and work on it alone. Fewer than that is common when a child is used to help, and it isn't a reason to wait with 8th grade. Look at what the misses share. If the arithmetic was wrong, go to the lesson each item names. If the reasons were missing, ask "How do you know?" once in every lesson, and have the answer written down. If they gave up early, give one hard problem a week to work alone for 10 minutes before you say a word.
+
+**The next day.** Choose two problems, one they are proud of and one that went wrong. Ask them to teach you the first. For the second, say "Show me where you were sure and where you weren't," and let them try again.
 
 ## The texts
 
@@ -304,3 +337,93 @@ Morse code has not disappeared. Amateur radio operators, people who run their ow
 #### What Comes Next?
 
 Perhaps Morse code will still be heard on the radio a hundred years from now. Perhaps the last operators will one day put down their keys. No one can say for sure.
+
+### Problems to Work Alone
+
+*Math day 4. Your child works these alone, on their own paper.*
+
+**171.** Two stores sell the same bike, which weighs 28 pounds. At Store A it costs $240 and is 20% off. At Store B it costs $210, and you have a coupon for 10% off. Both stores add 8% sales tax to the sale price. Which store is cheaper, and by how much? Show each step. Which number did you not need?
+
+**172.** The price of a game goes up 20%. A month later the new price goes down 20%. Ty says, 'So it costs the same as at the start.'
+
+A. Test Ty's idea with a game that costs $50 at the start.
+
+B. Does the same thing happen for every starting price? Explain.
+
+C. What percent decrease would take the higher price back to $50?
+
+**173.** Write always, sometimes or never for each sentence. Give examples or a reason.
+
+A. A negative number minus a positive number is negative.
+
+B. A negative number minus a negative number is negative.
+
+C. The product of three negative numbers is positive.
+
+D. The sum of a positive number and a negative number is negative.
+
+**174.** Two students simplify 5 − 2(3x − 4). Ana gets 9x − 12. Raj gets −6x − 3.
+
+A. Show with x = 1 that both are wrong.
+
+B. What did each of them do wrong?
+
+C. Simplify it correctly.
+
+**175.** Decide whether each one is a proportional relationship. If it is, give the constant of proportionality. If it isn't, say why.
+
+A. A taxi costs $3 to get in and $2 for each mile.
+
+B. Pay for work: 2 hours for $29, 3 hours for $43.50, 5 hours for $72.50.
+
+C. The side of a square and its area.
+
+D. The side of a square and its perimeter.
+
+*Take a long break here, or stop until the next morning.*
+
+**176.** A party room costs $75, plus $8.50 for each guest. The most the family can spend is $250.
+
+A. Write an inequality for the number of guests, g, and solve it.
+
+B. Ed says, 'It comes to about 20.6, and that rounds to 21 guests.' Is Ed right? Prove it.
+
+C. The room drops to $60. How many more guests can they invite now?
+
+**177.** On a plan of a park, 1 centimeter stands for 2.5 meters. A round pond is 4 centimeters across on the plan. Use 3.14 for pi.
+
+A. How far is it around the real pond?
+
+B. What is the area of the real pond?
+
+C. Lou says, 'The pond's area on the plan is 12.56 square centimeters, so the real area is 2.5 times that, in square meters.' What is wrong, and what number should Lou multiply by?
+
+**178.** A. Two angles are complementary. One measures (3x + 5) degrees and the other (2x + 10) degrees. Find both angles.
+
+B. Finn says sticks of 4, 7 and 11 centimeters make a triangle, because 4 + 7 = 11. Is Finn right?
+
+C. Two sides of a triangle are 4 and 7 centimeters. The third is a whole number of centimeters. Write every length it could be.
+
+**179.** A school has 600 students. Ana asks 40 students who are leaving a basketball game, and 28 of them want a new gym floor. Ana says that about 420 students in the school want one.
+
+A. How did Ana get 420?
+
+B. Why shouldn't you trust it?
+
+C. How could Ana choose 40 students better?
+
+D. Ben asks 50 students chosen at random, and 21 want the floor. What is Ben's estimate?
+
+E. If Ben chose another 50 at random, would exactly 21 say yes?
+
+**180.** At a fair booth you spin a spinner with 5 equal parts, numbered 1 to 5, and flip a coin. You win if you get an odd number and heads. A turn costs $1.50. Each prize costs the booth $2.25.
+
+A. How many outcomes are there? What is the probability of winning?
+
+B. About how many of 200 players should win?
+
+C. How much money should the booth make from 200 players after paying for prizes?
+
+D. On the day, 72 of the 200 players won. The owner says, 'That proves the spinner is unfair.' Is that right?
+
+E. How much did the booth really make? What percent less is that than you expected?

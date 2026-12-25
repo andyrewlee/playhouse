@@ -2,17 +2,18 @@
 
 ## What this is for
 
-At the end of Grade 4, this check answers one question: is your child ready for 5th grade, and if a few things are still wobbly, what should you go back to? It looks at all 109 Common Core Grade 4 standards (34 math and 75 English language arts) in 135 short items, and at the big ideas of the year's science and history in 21 more. The last 10 items are for a day of reading and writing that your child does alone. That makes 166 items over 10 days, all but that one played side by side. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal. The two science and history days don't decide whether your child moves on. They show what stuck and what's worth another look.
+At the end of Grade 4, this check answers one question: is your child ready for 5th grade, and if a few things are still wobbly, what should you go back to? It looks at all 109 Common Core Grade 4 standards (34 math and 75 English language arts) in 135 short items, and at the big ideas of the year's science and history in 21 more. The last 20 items are for two days that your child does alone, one of reading and writing and one of math. That makes 176 items over 11 days, all but those two played side by side. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal. The two science and history days don't decide whether your child moves on. They show what stuck and what's worth another look.
 
-**When:** after the last units, or whenever your child has finished Grade 4. Spread the 10 days over two or three weeks, one day of the check at a time.
+**When:** after the last units, or whenever your child has finished Grade 4. Spread the 11 days over two or three weeks, one day of the check at a time.
 
 ## How to split it
 
-Today gives this check 10 days: 3 for the math, after the last math unit, 5 for the English, after the last English unit, and 2 for science and history, after the last of those units. Most days take about 40 minutes. Two sittings of 20 minutes, one in the morning and one after lunch or the next day, are as good as one. English day 4 takes about twice that, so do items 100 to 117 in one sitting and 118 to 135 in another, later that day or the next day.
+Today gives this check 11 days: 4 for the math, after the last math unit, 5 for the English, after the last English unit, and 2 for science and history, after the last of those units. Most days take about 40 minutes. Two sittings of 20 minutes, one in the morning and one after lunch or the next day, are as good as one. English day 4 takes about twice that, so do items 100 to 117 in one sitting and 118 to 135 in another, later that day or the next day.
 
 - **Math day 1:** items 1 to 18 (comparing, factors, patterns, place value and the four operations).
 - **Math day 2:** items 19 to 30 (fractions and decimals).
 - **Math day 3:** items 31 to 49 (measurement, line plots, angles, shapes and mixed items).
+- **Math day 4:** items 167 to 176 (longer problems to work alone, in writing).
 - **English day 1:** items 50 to 63 (words, a story in two chapters, a poem, a play, a myth and a folktale).
 - **English day 2:** items 64 to 81 (four fact texts and mixed items).
 - **English day 3:** items 82 to 99 (writing and research).
@@ -20,6 +21,8 @@ Today gives this check 10 days: 3 for the math, after the last math unit, 5 for 
 - **English day 5:** items 157 to 166 (three new texts read alone, and one piece written from them in one sitting).
 - **Science day 1:** items 136 to 146 (energy, waves and light, plants and animals, the changing Earth and mixed items).
 - **History day 1:** items 147 to 156 (regions, the colonies, the Revolution, the Constitution and mixed items).
+
+Math day 4 stands by itself and takes about an hour, in two sittings. Do it last of the math days. **Math day 4: on your own**, below, says how to run it and how to score it.
 
 Do the English days in order, because later days use texts and writing from earlier ones. English day 5 stands by itself and takes about two hours, in two sittings. **English day 5: on your own**, below, says how to run it and how to score the writing.
 
@@ -30,6 +33,7 @@ Some items are mixed (42 to 49, 74 to 81, 128 to 135, 145, 146, 155 and 156). Th
 ## What you need
 
 - **Math days:** paper and a pencil, grid paper, a paper rectangle and a square sheet of paper, about 20 toothpicks (or straws), a protractor, a ruler, a clock with hands, a few dimes and pennies, crayons and scissors.
+- **Math day 4:** Problems to Work Alone, from the end of this page, copied out or printed; plenty of paper and a pencil; grid paper and a ruler.
 - **English, reading:** the texts at the end of this page, copied out or printed (with the diagram, the bar graph and the timeline drawn as described); sticky notes; paper and a pencil.
 - **English, writing, speaking and language:** paper, a pencil and crayons; poster paper; a computer or tablet with a keyboard and a simple writing program; a voice recorder on a phone or tablet that works without the internet; a children's dictionary and thesaurus, in print or as an app; the texts from English days 1 and 2.
 - **English day 5:** The Ice Harvest, The Card in the Window, The Machine That Makes Cold and the two pages after them, copied out or printed; paper and a pencil; a computer or tablet with a keyboard and a simple writing program, with the spelling checker off; a clock.
@@ -136,6 +140,35 @@ These were written for this guide. Children didn't write them.
 **Why.** You can tell the topic, but the garage has nothing to do with it, and there is no real opening. There are only two facts from the texts, and neither is explained. Two sentences run together, and several small words and marks are wrong.
 
 **What to do next.** Tell your child one thing that worked, in their own words from the page. Then choose one thing to work on, from the lowest score, and do the lesson that item names. In a month, try a new question on two articles your child hasn't read, with the same guide.
+
+## Math day 4: on your own
+
+On the other math days you sit side by side, most questions are about one skill, and you can give a hint. Today your child works alone, on purpose. Public schools test math every year from Grade 3 to Grade 8. Many of them ask a child to explain in writing, to find somebody's mistake, to join several topics in one problem, and to keep going for an hour or more. Today shows whether your child can do that too. These problems are meant to be harder than the rest of this check.
+
+### Running the day
+
+- **Before you start.** Print or copy Problems to Work Alone, from the end of this page. Don't talk about them first. Say: "Today you're the only one working. Some of these are hard, and I can't help. Show me how you think on the paper."
+- **Two sittings, about 30 minutes each.** Problems 167 to 171 in the first, and 172 to 176 after a long break or the next morning. The last problem is the longest.
+- **What your child does.** They write the steps, the answer with its unit, and a sentence or a drawing wherever a problem asks why. If one is too hard, they circle it, go on and come back at the end.
+- **What you may do.** Read a problem aloud, as often as they ask, and say "Keep going" or "Take a break."
+- **What you may not do.** Explain a problem, say what to do first, or show by your face that an answer is wrong.
+- **Calculator.** No calculator, and no times table on the wall.
+- **Time.** The minutes are there to help you plan, not to stop anyone. If your child is still working well, let them finish, and write down how long it took.
+- **If it is too much.** If the first three all get a circle, stop. Leave this day for another month, and use the other three math days to choose what to work on.
+
+### Scoring it
+
+Mark each problem from the paper, with the answers in the readiness check in the lessons app or the teacher's guide.
+
+- **Got it:** every part is right, and the paper shows how or why. A small slip in adding or copying is fine if the plan is right and they can fix it when you say "Check this line."
+- **Getting there:** more than half of the parts are right, or the answers are right with no reason given.
+- **Not yet:** half or less is right, or the problem was left out.
+
+A right answer with no reason isn't enough where the problem says explain, prove or show. Public tests take points off for that as well. If the writing is hard to read, ask your child to read it to you, and score what is on the paper.
+
+**What the marks mean.** Seven or more marked Got it or Getting there means your child can take a new, hard problem and work on it alone. Fewer than that is common when a child is used to help, and it isn't a reason to wait with 5th grade. Look at what the misses share. If the arithmetic was wrong, go to the lesson each item names. If the reasons were missing, ask "How do you know?" once in every lesson, and have the answer written down. If they gave up early, give one hard problem a week to work alone for 10 minutes before you say a word.
+
+**The next day.** Choose two problems, one they are proud of and one that went wrong. Ask them to teach you the first. For the second, say "Show me where you were sure and where you weren't," and let them try again.
 
 ## The texts
 
@@ -506,3 +539,85 @@ A children's museum is making a booklet called How Things Used to Be. You are wr
 - Write an opening, at least two paragraphs in the middle, and an ending.
 
 Plan for about 10 minutes. Type your piece. Then read it from the top, as if somebody else wrote it, and fix what you find.
+
+### Problems to Work Alone
+
+*Math day 4. Your child works these alone, on their own paper.*
+
+**167.** A theater has 28 rows with 34 seats in each row. A ticket costs $7. On Friday, 815 seats were filled. On Saturday, 6 rows were empty and every seat in the other rows was filled. On which night were more seats filled, and how many more? Show each step. Which number did you not need?
+
+**168.** Max works out 2,418 ÷ 6 and gets 43.
+
+A. Without dividing, explain how you can tell that 43 can't be right.
+
+B. Find the right answer.
+
+C. What do you think Max did wrong?
+
+**169.** A. Write a fraction that is greater than 1/2 and less than 3/4. Prove that it is.
+
+B. Find another one that isn't equal to your first.
+
+C. Is there one with a 4 on the bottom? How do you know?
+
+**170.** Write true or false for each sentence. Fix the false ones, and say what the mistake was.
+
+A. 0.7 is the same as 0.70.
+
+B. 0.35 is greater than 0.4, because 35 is greater than 4.
+
+C. 3/10 + 4/100 = 0.7.
+
+D. One and six hundredths is 1.6.
+
+**171.** Ivy says, 'Every odd number is prime.' Owen says, 'Every prime number is odd.'
+
+A. Is Ivy right? Prove it.
+
+B. Is Owen right? Prove it.
+
+C. If you multiply two prime numbers, can the answer ever be prime? Explain.
+
+*Take a long break here, or stop until the next morning.*
+
+**172.** The number of people in a town rounds to 50,000 when you round to the nearest ten thousand. It rounds to 45,000 when you round to the nearest thousand.
+
+A. What is the smallest number of people the town could have?
+
+B. What is the largest?
+
+C. Explain how you found them.
+
+**173.** A line plot shows how much rain fell on 8 days. It has 3 Xs at 1/8 inch, 2 Xs at 3/8 inch, 2 Xs at 5/8 inch and 1 X at 7/8 inch.
+
+A. How much rain fell in all?
+
+B. A rain gauge holds 3 inches of water. If nobody emptied it, did it overflow? By how much?
+
+C. A friend says, 'The most common amount was 7/8 inch, because it is the biggest.' What is mixed up?
+
+**174.** A. Three angles sit side by side and together make a straight line. The middle one is a right angle. The other two are equal to each other. How big is each one?
+
+B. Sam says, 'I can cut an obtuse angle into two smaller obtuse angles.' Can Sam be right? Explain.
+
+**175.** Try to draw each shape. If you can't, write why nobody can.
+
+A. A triangle with one right angle and one obtuse angle.
+
+B. A four-sided shape with two right angles and exactly one pair of parallel sides.
+
+C. A four-sided shape with four equal sides and no right angles.
+
+D. A triangle with exactly 2 lines of symmetry.
+
+**176.** A class of 26 students and 4 adults goes on a hike.
+
+A. Each student needs 500 milliliters of water. The class has 3 jugs that hold 4 liters each. Is that enough for the students? How much too much or too little?
+
+B. They ride in vans. Each van holds 8 people, counting the driver, who is one of the adults. How many vans do they need?
+
+C. Each van costs $65, and it costs $3 for each person to enter the park. What is the total cost?
+
+D. Each student raised $14. Is that enough to pay for the trip? Show how you know.
+
+E. The hike is 5 times around a path that is 3/4 mile long. How far is that? Is it more or less than 4 miles?

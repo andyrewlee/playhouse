@@ -1579,6 +1579,110 @@
         "W.4.10",
         "W.4.5"
       ]
+    },
+    {
+      "id": "g4-ready-167",
+      "prompt": "A theater has 28 rows with 34 seats in each row. A ticket costs $7. On Friday, 815 seats were filled. On Saturday, 6 rows were empty and every seat in the other rows was filled. On which night were more seats filled, and how many more? Show each step. Which number did you not need?",
+      "lookFor": "28 − 6 = 22 full rows on Saturday, and 22 × 34 = 748 seats. Friday had more, by 815 − 748 = 67 seats. The $7 isn't needed. It also works to find all 28 × 34 = 952 seats and take away 6 × 34 = 204.",
+      "ifNotYet": "Go back to Grade 4 unit M01, lesson 4 (Multi-step problems with a letter for the unknown) and unit M05, lesson 4 (Two-digit times two-digit with an area model). Read a story problem with the numbers covered up and tell what happens in it. Then uncover the numbers and decide which ones you need.",
+      "standards": [
+        "4.OA.A.3",
+        "4.NBT.B.5",
+        "4.NBT.B.4"
+      ]
+    },
+    {
+      "id": "g4-ready-168",
+      "prompt": "Max works out 2,418 ÷ 6 and gets 43. A. Without dividing, explain how you can tell that 43 can't be right. B. Find the right answer. C. What do you think Max did wrong?",
+      "lookFor": "A: 2,400 ÷ 6 = 400, so the answer has to be near 400. Or 6 × 43 is only 258. B: 403, because 6 × 403 = 2,418. C: Max left out the 0. After 24 hundreds ÷ 6 = 4 hundreds, there is only 1 ten to share, so there are 0 tens in the answer. Max wrote the 4 and the 3 with no place saved for the tens.",
+      "ifNotYet": "Go back to Grade 4 unit M06, lesson 6 (Dividing four-digit numbers) and lesson 3 (Remainders and checking with multiplication). Before each division this week, say about how big the answer will be and how many digits it will have.",
+      "standards": [
+        "4.NBT.B.6",
+        "4.OA.A.3"
+      ]
+    },
+    {
+      "id": "g4-ready-169",
+      "prompt": "A. Write a fraction that is greater than 1/2 and less than 3/4. Prove that it is. B. Find another one that isn't equal to your first. C. Is there one with a 4 on the bottom? How do you know?",
+      "lookFor": "A and B: Any two, such as 5/8 (1/2 = 4/8 and 3/4 = 6/8), 2/3 (1/2 = 6/12, 2/3 = 8/12, 3/4 = 9/12), 7/12 or 3/5. The proof can use a common denominator or a careful number line. C: No. 2/4 is equal to 1/2 and 3/4 is the other end, and there is no whole number of fourths between them. A usual slip is to give two names for one fraction, such as 5/8 and 10/16.",
+      "ifNotYet": "Go back to Grade 4 unit M07, lessons 2 and 4 (Make equivalent fractions; Compare with a common denominator). Take turns naming two fractions, and have the other person find one that fits between them.",
+      "standards": [
+        "4.NF.A.2",
+        "4.NF.A.1"
+      ]
+    },
+    {
+      "id": "g4-ready-170",
+      "prompt": "Write true or false for each sentence. Fix the false ones, and say what the mistake was. A. 0.7 is the same as 0.70. B. 0.35 is greater than 0.4, because 35 is greater than 4. C. 3/10 + 4/100 = 0.7. D. One and six hundredths is 1.6.",
+      "lookFor": "A: True. 7 tenths is 70 hundredths. B: False. 0.4 is 40 hundredths, so 0.35 is less than 0.4. The mistake was reading the digits as whole numbers. C: False. 30/100 + 4/100 = 34/100 = 0.34. The mistake was adding tenths and hundredths as if they were the same size. D: False. It is 1.06; 1.6 is one and six tenths.",
+      "ifNotYet": "Go back to Grade 4 unit M10, lessons 2, 3 and 5 (Add tenths and hundredths; Write tenths and hundredths as decimals; Compare decimals). Use dimes for tenths and pennies for hundredths, and build both numbers before deciding.",
+      "standards": [
+        "4.NF.C.5",
+        "4.NF.C.6",
+        "4.NF.C.7"
+      ]
+    },
+    {
+      "id": "g4-ready-171",
+      "prompt": "Ivy says, 'Every odd number is prime.' Owen says, 'Every prime number is odd.' A. Is Ivy right? Prove it. B. Is Owen right? Prove it. C. If you multiply two prime numbers, can the answer ever be prime? Explain.",
+      "lookFor": "A: No. 9 is odd, and 9 = 3 × 3, so it isn't prime (15, 21 and 25 work too, and so does 1, which is not prime). B: No. 2 is prime and even. It is the only one. C: No, never. The answer has the two primes as factors as well as 1 and itself. For example, 3 × 5 = 15 has the factors 1, 3, 5 and 15. One example is enough for A and B. C needs a reason.",
+      "ifNotYet": "Go back to Grade 4 unit M02, lesson 4 (Prime or composite?). Write the numbers 1 to 30 and cross out the multiples of 2, 3 and 5, but not 2, 3 and 5 themselves. Cross out 1 too. Look at what is left.",
+      "standards": [
+        "4.OA.B.4"
+      ]
+    },
+    {
+      "id": "g4-ready-172",
+      "prompt": "The number of people in a town rounds to 50,000 when you round to the nearest ten thousand. It rounds to 45,000 when you round to the nearest thousand. A. What is the smallest number of people the town could have? B. What is the largest? C. Explain how you found them.",
+      "lookFor": "A: 45,000. B: 45,499. C: Numbers from 44,500 to 45,499 round to 45,000 when you round to the nearest thousand. But 44,500 to 44,999 round to 40,000 when you round to the nearest ten thousand, so the number has to be at least 45,000. Getting there: 44,500 for A, which fits only one of the two clues.",
+      "ifNotYet": "Go back to Grade 4 unit M03, lessons 5 and 6 (Round to the nearest thousand and ten thousand; Round to any place). Write a rounded number such as 30,000 and take turns finding the smallest and largest numbers that round to it.",
+      "standards": [
+        "4.NBT.A.3",
+        "4.NBT.A.2"
+      ]
+    },
+    {
+      "id": "g4-ready-173",
+      "prompt": "A line plot shows how much rain fell on 8 days. It has 3 Xs at 1/8 inch, 2 Xs at 3/8 inch, 2 Xs at 5/8 inch and 1 X at 7/8 inch. A. How much rain fell in all? B. A rain gauge holds 3 inches of water. If nobody emptied it, did it overflow? By how much? C. A friend says, 'The most common amount was 7/8 inch, because it is the biggest.' What is mixed up?",
+      "lookFor": "A: 3/8 + 6/8 + 10/8 + 7/8 = 26/8 = 3 2/8, which is 3 1/4 inches. B: Yes, by 1/4 inch. C: The most common amount has the most Xs. That is 1/8 inch, on 3 days. 7/8 inch is the biggest amount, but it fell on only 1 day. A usual slip in A is to add 1/8, 3/8, 5/8 and 7/8 once each.",
+      "ifNotYet": "Go back to Grade 4 unit M11, lesson 6 (Line plots with halves, fourths and eighths) and unit M09, lesson 4 (Multiply a fraction by a whole number). Point to one X at a time and say what it stands for: 'one day with 3/8 inch.'",
+      "standards": [
+        "4.MD.B.4",
+        "4.NF.B.3.d",
+        "4.NF.B.4.c"
+      ]
+    },
+    {
+      "id": "g4-ready-174",
+      "prompt": "A. Three angles sit side by side and together make a straight line. The middle one is a right angle. The other two are equal to each other. How big is each one? B. Sam says, 'I can cut an obtuse angle into two smaller obtuse angles.' Can Sam be right? Explain.",
+      "lookFor": "A: 180 − 90 = 90 degrees for the other two together, so 45, 90 and 45 degrees. B: No. An obtuse angle is less than 180 degrees. Two obtuse angles are each more than 90 degrees, so together they are more than 180 degrees. Trying one example isn't enough here: look for the reason.",
+      "ifNotYet": "Go back to Grade 4 unit M12, lessons 5 and 6 (Angles add up; Finding unknown angles) and unit M13, lesson 2 (Right, acute and obtuse angles). Cut a paper angle into two parts, measure all three angles, and check that the parts add up to the whole.",
+      "standards": [
+        "4.MD.C.7",
+        "4.G.A.1"
+      ]
+    },
+    {
+      "id": "g4-ready-175",
+      "prompt": "Try to draw each shape. If you can't, write why nobody can. A. A triangle with one right angle and one obtuse angle. B. A four-sided shape with two right angles and exactly one pair of parallel sides. C. A four-sided shape with four equal sides and no right angles. D. A triangle with exactly 2 lines of symmetry.",
+      "lookFor": "A: Impossible. The two sides would lean apart and never meet to close the shape. B: A trapezoid with one side standing straight up between the two parallel sides. C: A rhombus that isn't a square. D: Impossible. A triangle has 0, 1 or 3. If it folds onto itself in two different ways, all three sides match, and then there is a third line too. For D, 'I tried, and it's always 0, 1 or 3' is Getting there.",
+      "ifNotYet": "Go back to Grade 4 unit M13, lessons 4, 5 and 7 (Sorting shapes by sides and angles; Right triangles; Finding every line of symmetry). Take turns giving two clues and drawing the shape, or saying why it can't be drawn.",
+      "standards": [
+        "4.G.A.2",
+        "4.G.A.3"
+      ]
+    },
+    {
+      "id": "g4-ready-176",
+      "prompt": "A class of 26 students and 4 adults goes on a hike. A. Each student needs 500 milliliters of water. The class has 3 jugs that hold 4 liters each. Is that enough for the students? How much too much or too little? B. They ride in vans. Each van holds 8 people, counting the driver, who is one of the adults. How many vans do they need? C. Each van costs $65, and it costs $3 for each person to enter the park. What is the total cost? D. Each student raised $14. Is that enough to pay for the trip? Show how you know. E. The hike is 5 times around a path that is 3/4 mile long. How far is that? Is it more or less than 4 miles?",
+      "lookFor": "A: 26 × 500 = 13,000 milliliters. 3 × 4 = 12 liters, which is 12,000 milliliters. It isn't enough: they are 1,000 milliliters (1 liter) short. B: 30 people, and 30 ÷ 8 = 3 R6, so 4 vans. C: 4 × 65 = $260 and 30 × 3 = $90, so $350. D: 26 × 14 = $364, which is enough, with $14 left. E: 5 × 3/4 = 15/4 = 3 3/4 miles, a little less than 4 miles. If a part went wrong but the next one is right for the number they had, count the next one right.",
+      "ifNotYet": "Look at which part went wrong. For the water, go back to Grade 4 unit M11, lesson 3 (Measurement word problems with diagrams); for the vans, unit M01, lesson 5 (Making sense of remainders); for the money, unit M01, lesson 4 (Multi-step problems with a letter for the unknown); for the path, unit M09, lesson 5 (Fraction story problems with drawings). Then plan a real outing together: how many people, how much water, what it costs.",
+      "standards": [
+        "4.OA.A.3",
+        "4.MD.A.2",
+        "4.NBT.B.5",
+        "4.NF.B.4.c"
+      ]
     }
   ]
 }

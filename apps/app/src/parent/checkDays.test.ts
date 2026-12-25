@@ -1,5 +1,11 @@
 import { describe, expect, test } from "bun:test"
-import { ALONE_DAY, type CheckItem, type CourseLevel, type LevelId } from "@playhouse/curriculum"
+import {
+	ALONE_DAY,
+	ALONE_MATH_DAY,
+	type CheckItem,
+	type CourseLevel,
+	type LevelId,
+} from "@playhouse/curriculum"
 import { checkDays, itemNumber } from "./checkDays"
 
 const item = (id: string) => ({ id }) as CheckItem
@@ -36,7 +42,9 @@ describe("the days of a year-end check", () => {
 	test.each(parts)(
 		"$level: every item is on one of Today's days",
 		({ level, guide, readiness }) => {
-			const days = level === "k3" ? 6 : ALONE_DAY.has(level as LevelId) ? 10 : 9
+			const id = level as LevelId
+			const days =
+				id === "k3" ? 6 : 9 + Number(ALONE_DAY.has(id)) + Number(ALONE_MATH_DAY.has(id))
 			expect(checkDays(guide, readiness)).toHaveLength(days)
 		},
 	)

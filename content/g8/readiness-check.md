@@ -2,23 +2,26 @@
 
 ## What this is for
 
-At the end of Grade 8, this check answers one question: is your child ready for 9th grade and high school, and if a few things are still wobbly, what should you go back to? It looks at all 101 Common Core Grade 8 standards (33 math and 68 English language arts), plus the 18 grades 6 to 8 standards for writing in history, science and technical subjects, in 144 short items. Another 22 items look at the big ideas of the year's science and history. All 166 are played one-on-one over 9 days. It is not a test and there is no pass or fail. Most teenagers are solid on most standards and still growing on a few, and that is normal.
+At the end of Grade 8, this check answers one question: is your child ready for 9th grade and high school, and if a few things are still wobbly, what should you go back to? It looks at all 101 Common Core Grade 8 standards (33 math and 68 English language arts), plus the 18 grades 6 to 8 standards for writing in history, science and technical subjects, in 144 short items. Another 22 items look at the big ideas of the year's science and history. The last 10 items are longer math problems that your child works alone. That makes 176 items over 10 days, all but that one done side by side. It is not a test and there is no pass or fail. Most teenagers are solid on most standards and still growing on a few, and that is normal.
 
-**When:** after the last units, or whenever your child has finished Grade 8. Spread the 9 days over two or three weeks, one day of the check at a time. If you need another day or two, take it.
+**When:** after the last units, or whenever your child has finished Grade 8. Spread the 10 days over two or three weeks, one day of the check at a time. If you need another day or two, take it.
 
 ## How to split it
 
-Today gives this check 9 days: 3 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Most items at this grade take 2 to 4 minutes, because your child shows how they know, so plan on an hour or a little more a day. If that is too long, stop after 40 minutes and finish that day's items the next day.
+Today gives this check 10 days: 4 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Most items at this grade take 2 to 4 minutes, because your child shows how they know, so plan on an hour or a little more a day. If that is too long, stop after 40 minutes and finish that day's items the next day.
 
 - **Math day 1:** items 1 to 19 (irrational numbers, exponents, scientific notation, slope and linear equations).
 - **Math day 2:** items 20 to 38 (systems, functions, transformations, similarity and angles).
 - **Math day 3:** items 39 to 55 (the Pythagorean theorem, volume, data and mixed items).
+- **Math day 4:** items 167 to 176 (longer problems to work alone, in writing).
 - **English day 1:** items 56 to 64, 108 to 115 and 120 to 123 (a story, a myth, a play and its film, a poem, and language).
 - **English day 2:** items 65 to 82, 104, 105, 116 to 119, 125, 126 and 129 (four fact texts, mixed items, judging speeches and word meanings).
 - **English day 3:** items 83 to 101, 124, 128 and 130 (writing and research, then polishing it).
 - **English day 4:** items 102, 103, 106, 107, 127 and 131 to 144 (speaking and listening, and writing in history and science).
 - **Science day 1:** items 145 to 157 (space, rocks and plates, weather and climate, resources and hazards, and people and the planet).
 - **History day 1:** items 158 to 166 (the Constitution and rights, slavery and the Civil War, jobs and movements, and citizens and the economy today).
+
+Math day 4 stands by itself and takes about an hour and 20 minutes, in two sittings. Do it last of the math days. **Math day 4: on your own**, below, says how to run it and how to score it.
 
 The science and history days don't decide whether your child moves on. They show what stuck and what is worth another look. Nobody needs names or dates by heart for them: every fact your child needs is in the item. Science and history items take 4 or 5 minutes each.
 
@@ -33,6 +36,7 @@ Some items are mixed (48 to 55, 75 to 82, 123 to 130, 143 to 144, 156, 157 and 1
 ## What you need
 
 - **Math days:** paper and a pencil, grid paper, tracing paper (or baking paper), a ruler and a protractor, and a calculator for checking at the end only. Keep its square root key off limits for items 4, 5, 8 and 49.
+- **Math day 4:** Problems to Work Alone, from the end of this page, copied out or printed; plenty of paper and a pencil; grid paper, a ruler, and a simple calculator for the second sitting.
 - **English, reading:** the texts at the end of this page, copied out or printed; paper and a pencil.
 - **English, any day (writing, speaking and language):** paper and a pencil; a computer or tablet with a keyboard and a writing program; a dictionary and thesaurus, in print or as an app that works without the internet; index cards for speaking notes; a few library books or websites you choose together for the research project; grid paper for item 129; the texts from English days 1 and 2. A third person for the discussion in items 102 and 103 helps but is not needed.
 - **English day 4:** paper and a pencil; a white paper, a black paper and a piece of foil for the sunny spot test in items 134 and 135; a computer with a writing program; a library book or websites you choose together for the research project; a short newspaper or magazine article on a science or history topic for item 141.
@@ -56,6 +60,35 @@ Some items are mixed (48 to 55, 75 to 82, 123 to 130, 143 to 144, 156, 157 and 1
 - **Not yet:** most of its items marked Not yet. This is information, not a verdict. Each item's "If not yet" names the Grade 8 unit and lesson to go back to and a short activity. Use it for 15 to 20 minutes, 3 or 4 days a week, for 2 or 3 weeks, then try just those items again on a new day.
 
 Your child is ready for 9th grade when most math and English standards are ready and the rest are getting there. A few Not yet marks don't mean waiting: start 9th grade and keep a short daily practice for those skills beside it. Linear equations, systems and functions (items 12 to 30) and exponents and square roots (items 4 to 11) are worth a few minutes every day until they are smooth, because Algebra 1 in 9th grade is built on them. In English, citing the strongest evidence (items 57, 66 and 82) and judging an argument (items 73, 100 and 105) matter most, because high school classes ask for them in almost every essay.
+
+## Math day 4: on your own
+
+On the other math days you sit side by side, most questions are about one skill, and you can give a hint. Today your child works alone, on purpose. Public schools test math every year from Grade 3 to Grade 8. Many of them ask a child to explain in writing, to find somebody's mistake, to join several topics in one problem, and to keep going for an hour or more. Today shows whether your child can do that too. These problems are meant to be harder than the rest of this check.
+
+### Running the day
+
+- **Before you start.** Print or copy Problems to Work Alone, from the end of this page. Don't talk about them first. Say: "Today you're the only one working. Some of these are hard, and I can't help. Show me how you think on the paper."
+- **Two sittings, about 40 minutes each.** Problems 167 to 171 in the first, and 172 to 176 after a long break or the next morning. The last problem is the longest.
+- **What your child does.** They write the steps, the answer with its unit, and a sentence or a drawing wherever a problem asks why. If one is too hard, they circle it, go on and come back at the end.
+- **What you may do.** Read a problem aloud, as often as they ask, and say "Keep going" or "Take a break."
+- **What you may not do.** Explain a problem, say what to do first, or show by your face that an answer is wrong.
+- **Calculator.** No calculator in the first sitting. In the second, a simple one is fine.
+- **Time.** The minutes are there to help you plan, not to stop anyone. If your child is still working well, let them finish, and write down how long it took.
+- **If it is too much.** If the first three all get a circle, stop. Leave this day for another month, and use the other three math days to choose what to work on.
+
+### Scoring it
+
+Mark each problem from the paper, with the answers in the readiness check in the lessons app or the teacher's guide.
+
+- **Got it:** every part is right, and the paper shows how or why. A small slip in adding or copying is fine if the plan is right and they can fix it when you say "Check this line."
+- **Getting there:** more than half of the parts are right, or the answers are right with no reason given.
+- **Not yet:** half or less is right, or the problem was left out.
+
+A right answer with no reason isn't enough where the problem says explain, prove or show. Public tests take points off for that as well. If the writing is hard to read, ask your child to read it to you, and score what is on the paper.
+
+**What the marks mean.** Seven or more marked Got it or Getting there means your child can take a new, hard problem and work on it alone. Fewer than that is common when a child is used to help, and it isn't a reason to wait with 9th grade. Look at what the misses share. If the arithmetic was wrong, go to the lesson each item names. If the reasons were missing, ask "How do you know?" once in every lesson, and have the answer written down. If they gave up early, give one hard problem a week to work alone for 10 minutes before you say a word.
+
+**The next day.** Choose two problems, one they are proud of and one that went wrong. Ask them to teach you the first. For the second, say "Show me where you were sure and where you weren't," and let them try again.
 
 ## The texts
 
@@ -288,3 +321,101 @@ Last April, a dust storm closed Route 9 for an afternoon. This proves that anoth
 Please vote to give the Hollis section back to the grass.
 
 Della Haskins, Callis
+
+### Problems to Work Alone
+
+*Math day 4. Your child works these alone, on their own paper.*
+
+**167.** A tank can hold 90 liters. Water drains out of it at a steady rate. After 4 minutes there are 62 liters left, and after 10 minutes there are 47 liters.
+
+A. How fast is the water draining?
+
+B. How much water was in the tank at the start?
+
+C. Write an equation for the liters y after x minutes. Say what each number in it means.
+
+D. When is the tank empty?
+
+E. Which number did you not need?
+
+**168.** Lin solves 3(2x − 4) = 6x − 12 and ends with 0 = 0. Lin says, 'So the answer is x = 0.'
+
+A. What is wrong with that?
+
+B. Change one number in the equation so that it has no solution. Explain how you know.
+
+C. Change one number in the first equation so that it has exactly one solution, and find it.
+
+**169.** Write true or false for each sentence. Explain each one.
+
+A. The square root of 50 is between 7 and 8.
+
+B. The square root of every whole number is irrational.
+
+C. 0.1666..., with the 6 going on forever, is irrational, because it never ends.
+
+D. 3.14 is less than pi.
+
+**170.** A. Kim says (3 × 10⁵) + (4 × 10⁴) = 7 × 10⁹. Explain the mistake and find the right answer in scientific notation.
+
+B. Which is greater, 8 × 10⁻⁵ or 2 × 10⁻⁴? How many times as great is it?
+
+C. Kim says 2³ × 2⁴ = 4⁷. Is that right? Explain.
+
+**171.** Write always, sometimes or never for each sentence. Give examples or a reason.
+
+A. A straight line on a graph shows y as a function of x.
+
+B. In a function, two different inputs have the same output.
+
+C. In a function, one input has two different outputs.
+
+D. A function with an equation of the form y = mx + b changes at a constant rate.
+
+*Take a long break here, or stop until the next morning.*
+
+**172.** Shop A prints T-shirts for a $25 setup fee plus $6 a shirt. Shop B has no setup fee and charges $8.50 a shirt.
+
+A. For how many shirts do they cost the same? What is that cost?
+
+B. Omar says, 'The lines cross at that point, so Shop A is always cheaper.' Correct Omar.
+
+C. A class needs 24 shirts. Which shop should it choose, and how much does it save?
+
+D. Shop C charges a $40 setup fee plus $6 a shirt. Will it ever cost the same as Shop A? How do you know?
+
+**173.** Two parallel lines are cut by a third line. Between the parallel lines, on the same side of the third line, are two angles. They measure (3x + 10) degrees and (2x + 20) degrees.
+
+A. Draw it and mark the two angles.
+
+B. Find both angles.
+
+C. Bea set the two angles equal to each other and got x = 10. Why is that wrong here?
+
+D. A triangle has angles of 80 and 35 degrees. Find the outside angle at the third corner in two ways.
+
+**174.** A. Jay says sides of 6, 7 and 10 make a right triangle, because 6 + 7 is more than 10. What is mixed up? Is it a right triangle?
+
+B. How far is it from (−2, 1) to (4, 9)?
+
+C. A box is 3 centimeters wide, 4 centimeters long and 12 centimeters tall inside. Will a straight stick 13.5 centimeters long fit inside with the lid closed? Prove it.
+
+**175.** A triangle has corners at (1, 1), (4, 1) and (1, 3). It is dilated by a scale factor of 2 with the center at (0, 0). Then it is reflected across the y-axis.
+
+A. Where are the corners at the end?
+
+B. Uma says, 'A reflection keeps the size, so the last triangle is congruent to the first.' Is Uma right?
+
+C. How many times as large is the area of the last triangle?
+
+**176.** A stand sells popcorn in two sizes. The cone has a radius of 6 centimeters and a height of 15 centimeters, and costs $3.00. The tub is a cylinder with a radius of 5 centimeters and a height of 9 centimeters, and costs $3.50.
+
+A. Find both volumes. Leave pi in your answers.
+
+B. Which size gives more popcorn for each dollar?
+
+C. The owner uses the line y = 2.5x + 20 to predict how many are sold on a day when it is x degrees Celsius. What does the 2.5 mean? How many does it predict for 18 degrees?
+
+D. On an 18-degree day, 58 were sold. How far off was the prediction?
+
+E. One day, 28 of 70 adults and 35 of 50 children chose the cone, and the rest chose the tub. Is there an association between age and size? Use percents.

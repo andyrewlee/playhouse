@@ -1456,6 +1456,107 @@
         "D2.Geo.2.3-5",
         "D2.His.14.3-5"
       ]
+    },
+    {
+      "id": "g3-ready-157",
+      "prompt": "A library has 6 shelves with 40 books on each shelf. A class takes some of the books and packs them in 7 boxes, with 8 books in each box. Each box has a mass of 9 kilograms. How many books are left on the shelves? Show each step. Which number in the story did you not need?",
+      "lookFor": "6 × 40 = 240 books, 7 × 8 = 56 books borrowed, and 240 - 56 = 184 books left. The 9 kilograms isn't needed. A usual slip is to use every number in the story.",
+      "ifNotYet": "Go back to Grade 3 unit M04, lesson 2 (Two steps with all four operations) and unit M03, lesson 5 (Multiply by multiples of 10). Tell a two-step story with one number that doesn't matter, and ask which number is the extra one. Then let your child make one for you.",
+      "standards": [
+        "3.OA.D.8",
+        "3.NBT.A.3",
+        "3.OA.C.7"
+      ]
+    },
+    {
+      "id": "g3-ready-158",
+      "prompt": "Rosa wants to find 8 × 7 by breaking it apart. Rosa writes 8 × 7 = (8 × 5) + (8 × 3) and gets 64. What did Rosa do wrong? Explain it in words or with a drawing. Then write it the right way and find the answer.",
+      "lookFor": "Rosa broke the 7 into 5 and 3, but 5 + 3 is 8, not 7. So Rosa found 8 × 8. The right way is (8 × 5) + (8 × 2) = 40 + 16 = 56. Any split of the 7 (or of the 8) that adds up correctly is fine. Knowing that 8 × 7 is 56 isn't enough: look for what went wrong.",
+      "ifNotYet": "Go back to Grade 3 unit M01, lesson 6 (Break apart to multiply). Draw an 8 by 7 rectangle on grid paper, cut it into two pieces, and write the fact for each piece. Then make a wrong one and let your child catch it.",
+      "standards": [
+        "3.OA.B.5",
+        "3.MD.C.7.c"
+      ]
+    },
+    {
+      "id": "g3-ready-159",
+      "prompt": "A red ribbon is 2/3 yard long. A blue ribbon is 2/6 yard long. A green ribbon is 4/6 yard long. A. Which two ribbons are the same length? Draw something that proves it. B. Which is longer, the red ribbon or the blue ribbon? Explain how the fractions tell you. C. A yellow ribbon is longer than the green one and shorter than 1 yard. Its length is a number of sixths of a yard. How long is it?",
+      "lookFor": "A: Red and green. A drawing of two equal strips, one cut into thirds and one into sixths, shows 2/3 and 4/6 ending at the same place. B: Red. Both have 2 parts, and thirds are bigger than sixths. C: 5/6 yard, the only number of sixths between 4/6 and 6/6. A usual wrong idea in B is that 2/6 is more because 6 is more than 3.",
+      "ifNotYet": "Go back to Grade 3 unit M06, lessons 4 and 6 (Equivalent fractions; Comparing fractions). Cut three paper strips of the same length, fold them into halves, thirds and sixths, and hunt for places where the folds line up.",
+      "standards": [
+        "3.NF.A.3.d",
+        "3.NF.A.3.b"
+      ]
+    },
+    {
+      "id": "g3-ready-160",
+      "prompt": "Write always, sometimes or never for each sentence. Give examples, or a reason, for each one. A. When you multiply a number by 4, the answer is even. B. When you add an even number and an odd number, the answer is even. C. When you multiply a number by 5, the answer ends in 5.",
+      "lookFor": "A: Always. 4 times a number is 2 groups of 2 times that number, so it splits into two equal halves. B: Never. 4 + 3 = 7 and 10 + 1 = 11: the odd number leaves one without a partner. C: Sometimes. 5 × 3 = 15 ends in 5, and 5 × 4 = 20 doesn't. For sometimes your child needs two examples, one of each kind.",
+      "ifNotYet": "Go back to Grade 3 unit M04, lessons 5 and 7 (Patterns in the addition table; Why 4 times a number is always even). Play Always, Sometimes, Never at dinner: one person says a number sentence in words, and the others try to break it with an example.",
+      "standards": [
+        "3.OA.D.9",
+        "3.OA.B.5"
+      ]
+    },
+    {
+      "id": "g3-ready-161",
+      "prompt": "I am thinking of a whole number. When you round it to the nearest hundred, you get 500. When you round it to the nearest ten, you get 450. Write every number it could be. How do you know there are no others?",
+      "lookFor": "450, 451, 452, 453 and 454. The numbers from 445 to 454 round to 450 when you round to the nearest ten. But 445 to 449 round to 400 when you round to the nearest hundred, so only 450 to 454 do both. Getting there: some of the five numbers, or 445 to 449 left in.",
+      "ifNotYet": "Go back to Grade 3 unit M05, lessons 1 and 2 (Round to the nearest ten; Round to the nearest hundred). Draw a number line from 400 to 500, color every number that rounds to 450 in one color and every number that rounds to 500 in another, and see where both colors land.",
+      "standards": [
+        "3.NBT.A.1"
+      ]
+    },
+    {
+      "id": "g3-ready-162",
+      "prompt": "A rabbit pen is a rectangle. The fence around it is 26 feet long, and one side of the pen is 8 feet long. A second pen is also a rectangle. It has the same area as the first one, and one side is 10 feet long. A. What is the area of the first pen? B. How much fence does the second pen need? C. If two rectangles have the same area, do they always have the same perimeter?",
+      "lookFor": "A: 8 + 8 = 16, 26 - 16 = 10, so the other side is 5 feet. The area is 8 × 5 = 40 square feet. B: 10 × 4 = 40, so the other side is 4 feet, and the fence is 10 + 4 + 10 + 4 = 28 feet. C: No. These two both have an area of 40 square feet, but their perimeters are 26 and 28 feet. A usual slip in A is 26 - 8 = 18, which forgets the other sides.",
+      "ifNotYet": "Go back to Grade 3 unit M10, lessons 2 and 3 (Find the unknown side; Same perimeter, different area). Lay a loop of string on grid paper and make it into different rectangles, writing the area of each.",
+      "standards": [
+        "3.MD.C.7.b",
+        "3.MD.D.8"
+      ]
+    },
+    {
+      "id": "g3-ready-163",
+      "prompt": "Kofi's bus leaves at 8:15 in the morning. Kofi needs 25 minutes to get dressed and eat. Then Kofi has 3 jobs to do, and each one takes 4 minutes. After that it takes 10 minutes to walk to the bus. What is the latest time Kofi can get up? Show how you know.",
+      "lookFor": "3 × 4 = 12 minutes for the jobs, and 25 + 12 + 10 = 47 minutes in all. 47 minutes before 8:15 is 7:28: 15 minutes back to 8:00, then 32 more. A check forward works too: 7:28 and 47 minutes is 8:15. A usual slip is 25 + 4 + 10, which counts one job.",
+      "ifNotYet": "Go back to Grade 3 unit M07, lessons 2 and 3 (How many minutes passed?; Time story problems). Plan a real morning backward from the time you have to leave, with jumps on a number line.",
+      "standards": [
+        "3.MD.A.1",
+        "3.OA.D.8"
+      ]
+    },
+    {
+      "id": "g3-ready-164",
+      "prompt": "A picture graph shows the books three friends read. Each star stands for 6 books. Ana has 3 stars, Ben has 5 stars, and Cal has 2 and a half stars. Write true or false for each sentence. Fix the false ones. A. Ana read 3 books. B. Ben read 12 more books than Ana. C. Cal read 15 books. D. The three friends read 60 books in all.",
+      "lookFor": "A: False. Ana read 3 × 6 = 18 books. B: True, because 30 - 18 = 12 (or 2 more stars, 2 × 6). C: True. 2 stars are 12 books, and half a star is 3. D: False. 18 + 30 + 15 = 63 books. A usual slip is to count the stars and forget the key.",
+      "ifNotYet": "Go back to Grade 3 unit M08, lessons 1 and 4 (Read scaled picture graphs; How many more and how many fewer). Draw a graph of something you count at home, change the key from 2 to 4 to 6, and ask how the numbers change.",
+      "standards": [
+        "3.MD.B.3",
+        "3.OA.A.3"
+      ]
+    },
+    {
+      "id": "g3-ready-165",
+      "prompt": "Dana says, 'If a shape has 4 equal sides, it has to be a square.' A. Is Dana right? Draw a shape that shows it. B. I have 4 sides and 4 square corners. My sides are not all equal. What am I? C. Draw a quadrilateral that has no equal sides at all.",
+      "lookFor": "A: No. A rhombus that leans over has 4 equal sides but no square corners. B: A rectangle that isn't a square. C: Any 4-sided closed shape with four different side lengths. One example is enough to show that a sentence with 'has to be' is wrong.",
+      "ifNotYet": "Go back to Grade 3 unit M10, lessons 4 and 5 (Quadrilaterals and what they share; Draw quadrilaterals of every kind). Make a square from 4 equal straws and bits of clay, then push one corner sideways. What changed, and what stayed the same?",
+      "standards": [
+        "3.G.A.1"
+      ]
+    },
+    {
+      "id": "g3-ready-166",
+      "prompt": "A school is planning a garden with two parts. The vegetable part is a rectangle 9 feet long and 6 feet wide. The flower part is a rectangle 7 feet long and 4 feet wide. A. What is the area of the whole garden? B. One bag of soil covers 10 square feet. How many bags does the school have to buy? Explain your answer. C. Each bag costs $8. The school has $100. How much money is left after it buys the soil? D. A pack of seeds costs $3. How many packs can the school buy with the money that is left? E. There are 35 feet of fence in the shed. Is that enough to go all the way around the vegetable part? How do you know?",
+      "lookFor": "A: 9 × 6 = 54 and 7 × 4 = 28, so 82 square feet. B: 9 bags. 8 bags cover only 80 square feet, and 2 square feet would be left bare. C: 9 × 8 = 72, and 100 - 72 = $28. D: 9 packs, for $27, with $1 left. E: Yes. The perimeter is 9 + 6 + 9 + 6 = 30 feet, so 5 feet are left over. If a part went wrong but the next one is right for the number they had, count the next one right.",
+      "ifNotYet": "Look at which part went wrong. For the areas, go back to Grade 3 unit M09, lesson 6 (Area of shapes made of rectangles); for the money, unit M04, lesson 2 (Two steps with all four operations); for the fence, unit M10, lesson 1 (Perimeter: the distance around). Then plan something real together, such as a shelf or a party, with a price list and an amount to spend.",
+      "standards": [
+        "3.MD.C.7.d",
+        "3.MD.D.8",
+        "3.OA.D.8",
+        "3.NBT.A.2"
+      ]
     }
   ]
 }

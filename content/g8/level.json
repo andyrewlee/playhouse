@@ -1579,6 +1579,109 @@
         "D2.His.2.6-8",
         "D2.Civ.14.6-8"
       ]
+    },
+    {
+      "id": "g8-ready-167",
+      "prompt": "A tank can hold 90 liters. Water drains out of it at a steady rate. After 4 minutes there are 62 liters left, and after 10 minutes there are 47 liters. A. How fast is the water draining? B. How much water was in the tank at the start? C. Write an equation for the liters y after x minutes. Say what each number in it means. D. When is the tank empty? E. Which number did you not need?",
+      "lookFor": "A: 15 liters in 6 minutes, so 2.5 liters a minute. B: 62 + 4 × 2.5 = 72 liters. C: y = −2.5x + 72. The 72 is the liters at the start, and −2.5 means 2.5 liters leave each minute. D: 0 = −2.5x + 72, so x = 28.8 minutes. E: The 90 liters. A usual slip is to start from 90, or to use 62 as the starting amount.",
+      "ifNotYet": "Go back to Grade 8 unit M07, lessons 2 and 3 (Finding a function from two points or a graph; Using a linear model and explaining what it means). Time something steady, such as a dripping tap or a candle, measure it twice, and predict when it ends.",
+      "standards": [
+        "8.F.B.4",
+        "8.EE.C.7.b"
+      ]
+    },
+    {
+      "id": "g8-ready-168",
+      "prompt": "Lin solves 3(2x − 4) = 6x − 12 and ends with 0 = 0. Lin says, 'So the answer is x = 0.' A. What is wrong with that? B. Change one number in the equation so that it has no solution. Explain how you know. C. Change one number in the first equation so that it has exactly one solution, and find it.",
+      "lookFor": "A: 0 = 0 is true for every x, so every number is a solution. x = 5 gives 18 = 18. B: Change the 4 or the last 12 to any other number, such as 3(2x − 4) = 6x − 10. Then −12 = −10, which is never true. C: Change the 6, the 2 or the 3 so that the two sides have different numbers of x. For example, 3(2x − 4) = 5x − 12 gives x = 0. Check your child's own equation by putting the answer back in.",
+      "ifNotYet": "Go back to Grade 8 unit M04, lesson 4 (One solution, no solution or infinitely many). Make three equation cards, one of each kind, by changing one number at a time, and mix them up for the other person to sort.",
+      "standards": [
+        "8.EE.C.7.a",
+        "8.EE.C.7.b"
+      ]
+    },
+    {
+      "id": "g8-ready-169",
+      "prompt": "Write true or false for each sentence. Explain each one. A. The square root of 50 is between 7 and 8. B. The square root of every whole number is irrational. C. 0.1666..., with the 6 going on forever, is irrational, because it never ends. D. 3.14 is less than pi.",
+      "lookFor": "A: True. 7 × 7 = 49 and 8 × 8 = 64, and 50 is between them. B: False. The square root of 9 is 3. C: False. It repeats, so it is rational: it is 1/6. An irrational number's decimal goes on forever and never settles into a repeating pattern. D: True. Pi is 3.14159..., so 3.14 is a little too small.",
+      "ifNotYet": "Go back to Grade 8 unit M01, lessons 2, 3 and 4 (Writing repeating decimals as fractions; Numbers that are not rational; Estimating square roots). Write ten numbers on cards, sort them into rational and irrational, and give the reason out loud for each.",
+      "standards": [
+        "8.NS.A.1",
+        "8.NS.A.2"
+      ]
+    },
+    {
+      "id": "g8-ready-170",
+      "prompt": "A. Kim says (3 × 10⁵) + (4 × 10⁴) = 7 × 10⁹. Explain the mistake and find the right answer in scientific notation. B. Which is greater, 8 × 10⁻⁵ or 2 × 10⁻⁴? How many times as great is it? C. Kim says 2³ × 2⁴ = 4⁷. Is that right? Explain.",
+      "lookFor": "A: 300,000 + 40,000 = 340,000, which is 3.4 × 10⁵. To add, both have to be in the same power of 10. Kim added the exponents, which belongs to multiplying. B: 2 × 10⁻⁴ = 0.0002, and 8 × 10⁻⁵ = 0.00008. The first is 2.5 times as great. C: No. There are seven 2s multiplied together, so it is 2⁷ = 128. The base stays 2.",
+      "ifNotYet": "Go back to Grade 8 unit M02, lessons 1 and 6 (Multiplying and dividing powers; Adding, subtracting and reading scientific notation). When a rule feels shaky, write the powers out the long way with small numbers and see what happens.",
+      "standards": [
+        "8.EE.A.4",
+        "8.EE.A.3",
+        "8.EE.A.1"
+      ]
+    },
+    {
+      "id": "g8-ready-171",
+      "prompt": "Write always, sometimes or never for each sentence. Give examples or a reason. A. A straight line on a graph shows y as a function of x. B. In a function, two different inputs have the same output. C. In a function, one input has two different outputs. D. A function with an equation of the form y = mx + b changes at a constant rate.",
+      "lookFor": "A: Sometimes. Most lines do, but a vertical line gives one x many values of y. B: Sometimes. In y = x², both 3 and −3 give 9. In y = x + 1, it never happens. C: Never. A function gives exactly one output for each input. D: Always. Each time x goes up by 1, y changes by m. The usual mix-up is between B and C.",
+      "ifNotYet": "Go back to Grade 8 unit M06, lessons 1 and 4 (What makes a function; Functions that are not linear). Make up rules about people in your family, such as person to age and age to person, and decide which ones are functions.",
+      "standards": [
+        "8.F.A.1",
+        "8.F.A.3"
+      ]
+    },
+    {
+      "id": "g8-ready-172",
+      "prompt": "Shop A prints T-shirts for a $25 setup fee plus $6 a shirt. Shop B has no setup fee and charges $8.50 a shirt. A. For how many shirts do they cost the same? What is that cost? B. Omar says, 'The lines cross at that point, so Shop A is always cheaper.' Correct Omar. C. A class needs 24 shirts. Which shop should it choose, and how much does it save? D. Shop C charges a $40 setup fee plus $6 a shirt. Will it ever cost the same as Shop A? How do you know?",
+      "lookFor": "A: 25 + 6s = 8.5s, so s = 10 shirts, and both cost $85. B: Shop B is cheaper for fewer than 10 shirts, and Shop A for more than 10. C: Shop A costs $169 and Shop B costs $204, so Shop A saves $35. D: No. Both go up $6 a shirt, so Shop C is always $15 more. The lines are parallel, and the system has no solution.",
+      "ifNotYet": "Go back to Grade 8 unit M05, lessons 5 and 6 (Systems with no solution or infinitely many; Systems for real problems). Find two real plans, such as for phones or movie nights, and work out for whom each one is the better deal.",
+      "standards": [
+        "8.EE.C.8.c",
+        "8.EE.C.8.a"
+      ]
+    },
+    {
+      "id": "g8-ready-173",
+      "prompt": "Two parallel lines are cut by a third line. Between the parallel lines, on the same side of the third line, are two angles. They measure (3x + 10) degrees and (2x + 20) degrees. A. Draw it and mark the two angles. B. Find both angles. C. Bea set the two angles equal to each other and got x = 10. Why is that wrong here? D. A triangle has angles of 80 and 35 degrees. Find the outside angle at the third corner in two ways.",
+      "lookFor": "A: The two angles sit between the parallel lines, on one side of the third line, and one looks sharp and the other wide. B: They add up to 180 degrees, so 5x + 30 = 180, x = 30, and they are 100 and 80 degrees. C: Angles on the same side, between the parallel lines, add up to 180. They would be equal only if both were right angles. With x = 10 both would be 40 degrees, and 40 + 40 isn't 180. D: The third angle is 180 − 80 − 35 = 65, and 180 − 65 = 115. Or the outside angle is the sum of the two far angles: 80 + 35 = 115.",
+      "ifNotYet": "Go back to Grade 8 unit M09, lessons 3 and 4 (Parallel lines cut by a transversal; Angle sums and exterior angles of triangles). Draw two parallel lines on lined paper, cross them with a slanted line, and trace one angle to see where it fits.",
+      "standards": [
+        "8.G.A.5"
+      ]
+    },
+    {
+      "id": "g8-ready-174",
+      "prompt": "A. Jay says sides of 6, 7 and 10 make a right triangle, because 6 + 7 is more than 10. What is mixed up? Is it a right triangle? B. How far is it from (−2, 1) to (4, 9)? C. A box is 3 centimeters wide, 4 centimeters long and 12 centimeters tall inside. Will a straight stick 13.5 centimeters long fit inside with the lid closed? Prove it.",
+      "lookFor": "A: Jay's test shows that the sides make a triangle, not that it has a right angle. 36 + 49 = 85, and 10 × 10 = 100, so it isn't a right triangle. B: 6 across and 8 up: 36 + 64 = 100, so 10 units. C: No. The diagonal of the bottom is 5 (9 + 16 = 25). The longest line inside the box is then √(25 + 144) = √169 = 13 centimeters, which is shorter than 13.5.",
+      "ifNotYet": "Go back to Grade 8 unit M10, lessons 2 and 4 (Testing for a right triangle with the converse; Right triangles in three dimensions). Measure a shoebox, calculate its longest diagonal, and check it with a string.",
+      "standards": [
+        "8.G.B.6",
+        "8.G.B.7",
+        "8.G.B.8"
+      ]
+    },
+    {
+      "id": "g8-ready-175",
+      "prompt": "A triangle has corners at (1, 1), (4, 1) and (1, 3). It is dilated by a scale factor of 2 with the center at (0, 0). Then it is reflected across the y-axis. A. Where are the corners at the end? B. Uma says, 'A reflection keeps the size, so the last triangle is congruent to the first.' Is Uma right? C. How many times as large is the area of the last triangle?",
+      "lookFor": "A: After the dilation: (2, 2), (8, 2) and (2, 6). After the reflection: (−2, 2), (−8, 2) and (−2, 6). B: No. The reflection does keep the size, but the dilation doubled every side. The triangles are similar, not congruent. C: 4 times. The first area is 3 × 2 ÷ 2 = 3, and the last is 6 × 4 ÷ 2 = 12. A usual slip in C is to say 2 times.",
+      "ifNotYet": "Go back to Grade 8 unit M08, lesson 6 (Dilations with coordinates) and unit M09, lesson 1 (What makes figures similar). Draw both triangles on grid paper, and see how many copies of the small one fit in the big one.",
+      "standards": [
+        "8.G.A.3",
+        "8.G.A.4"
+      ]
+    },
+    {
+      "id": "g8-ready-176",
+      "prompt": "A stand sells popcorn in two sizes. The cone has a radius of 6 centimeters and a height of 15 centimeters, and costs $3.00. The tub is a cylinder with a radius of 5 centimeters and a height of 9 centimeters, and costs $3.50. A. Find both volumes. Leave pi in your answers. B. Which size gives more popcorn for each dollar? C. The owner uses the line y = 2.5x + 20 to predict how many are sold on a day when it is x degrees Celsius. What does the 2.5 mean? How many does it predict for 18 degrees? D. On an 18-degree day, 58 were sold. How far off was the prediction? E. One day, 28 of 70 adults and 35 of 50 children chose the cone, and the rest chose the tub. Is there an association between age and size? Use percents.",
+      "lookFor": "A: The cone is 1/3 × π × 36 × 15 = 180π cubic centimeters, and the tub is π × 25 × 9 = 225π. B: The cone gives 180π ÷ 3 = 60π for a dollar, and the tub 225π ÷ 3.5, about 64π. The tub gives more. C: Each degree warmer goes with about 2.5 more sold. 2.5 × 18 + 20 = 65. D: 7 too many. E: Yes. 40% of the adults and 70% of the children chose the cone. If a part went wrong but the next one is right for the number they had, count the next one right.",
+      "ifNotYet": "Look at which part went wrong. For the volumes, go back to Grade 8 unit M11, lessons 1 and 2 (Volume of cylinders; Volume of cones); for the line, unit M12, lesson 4 (Using the equation of a linear model); for the percents, unit M12, lesson 6 (Relative frequencies and association). Then compare two real sizes at a shop: which one gives more for each dollar?",
+      "standards": [
+        "8.G.C.9",
+        "8.SP.A.3",
+        "8.SP.A.4",
+        "8.EE.B.5"
+      ]
     }
   ]
 }

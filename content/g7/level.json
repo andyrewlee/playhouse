@@ -1605,6 +1605,109 @@
         "D2.Eco.14.6-8",
         "D2.Civ.14.6-8"
       ]
+    },
+    {
+      "id": "g7-ready-171",
+      "prompt": "Two stores sell the same bike, which weighs 28 pounds. At Store A it costs $240 and is 20% off. At Store B it costs $210, and you have a coupon for 10% off. Both stores add 8% sales tax to the sale price. Which store is cheaper, and by how much? Show each step. Which number did you not need?",
+      "lookFor": "Store A: 0.8 × 240 = $192, and 1.08 × 192 = $207.36. Store B: 0.9 × 210 = $189, and 1.08 × 189 = $204.12. Store B is cheaper by $3.24. The 28 pounds isn't needed. A usual slip is to choose Store A because 20% is more than 10%.",
+      "ifNotYet": "Go back to Grade 7 unit M02, lessons 2 and 3 (Tax, tips, commissions and fees; Markups and markdowns). Take two real ads for one thing and work out what you would really pay at each store.",
+      "standards": [
+        "7.RP.A.3",
+        "7.EE.B.3"
+      ]
+    },
+    {
+      "id": "g7-ready-172",
+      "prompt": "The price of a game goes up 20%. A month later the new price goes down 20%. Ty says, 'So it costs the same as at the start.' A. Test Ty's idea with a game that costs $50 at the start. B. Does the same thing happen for every starting price? Explain. C. What percent decrease would take the higher price back to $50?",
+      "lookFor": "A: 1.2 × 50 = $60, and 0.8 × 60 = $48. Ty is wrong. B: Yes. For a price p it is 0.8 × 1.2p = 0.96p, so the game always ends up 4% cheaper. The second 20% is taken from a bigger price. C: 10 out of 60, which is 16 2/3%, or about 16.7%.",
+      "ifNotYet": "Go back to Grade 7 unit M02, lesson 4 (Percent increase and decrease) and unit M05, lesson 5 (Rewriting expressions to see what they mean). Each time you see a percent, ask 'A percent of what?' and write that number down first.",
+      "standards": [
+        "7.RP.A.3",
+        "7.EE.A.2"
+      ]
+    },
+    {
+      "id": "g7-ready-173",
+      "prompt": "Write always, sometimes or never for each sentence. Give examples or a reason. A. A negative number minus a positive number is negative. B. A negative number minus a negative number is negative. C. The product of three negative numbers is positive. D. The sum of a positive number and a negative number is negative.",
+      "lookFor": "A: Always. You start below 0 and move further down. B: Sometimes. −5 − (−3) = −2, but −3 − (−5) = 2. C: Never. Two of them make a positive, and the third makes it negative again. D: Sometimes. 2 + (−5) = −3, but 5 + (−2) = 3. For sometimes your child needs an example of each kind.",
+      "ifNotYet": "Go back to Grade 7 unit M03, lesson 4 (Subtracting is adding the opposite) and unit M04, lesson 2 (Why a negative times a negative is positive). Take turns making up a sentence about positive and negative numbers for the other person to break.",
+      "standards": [
+        "7.NS.A.1.c",
+        "7.NS.A.1.b",
+        "7.NS.A.2.a"
+      ]
+    },
+    {
+      "id": "g7-ready-174",
+      "prompt": "Two students simplify 5 − 2(3x − 4). Ana gets 9x − 12. Raj gets −6x − 3. A. Show with x = 1 that both are wrong. B. What did each of them do wrong? C. Simplify it correctly.",
+      "lookFor": "A: When x is 1, the expression is 5 − 2(−1) = 7. Ana's gives −3 and Raj's gives −9. B: Ana worked out 5 − 2 first and multiplied by 3. The 2 belongs to the parentheses. Raj wrote 5 − 6x − 8: −2 times −4 is +8, not −8. C: 5 − 6x + 8 = 13 − 6x (or −6x + 13).",
+      "ifNotYet": "Go back to Grade 7 unit M05, lessons 2 and 3 (Expanding with the distributive property; Adding and subtracting expressions). Rewrite each subtraction as adding the opposite before you expand, then test your answer with one value of x.",
+      "standards": [
+        "7.EE.A.1"
+      ]
+    },
+    {
+      "id": "g7-ready-175",
+      "prompt": "Decide whether each one is a proportional relationship. If it is, give the constant of proportionality. If it isn't, say why. A. A taxi costs $3 to get in and $2 for each mile. B. Pay for work: 2 hours for $29, 3 hours for $43.50, 5 hours for $72.50. C. The side of a square and its area. D. The side of a square and its perimeter.",
+      "lookFor": "A: No. 1 mile costs $5 and 2 miles cost $7, and 5 ÷ 1 isn't equal to 7 ÷ 2. 0 miles would still cost $3. B: Yes. Each one is $14.50 an hour. C: No. Sides of 1 and 2 have areas of 1 and 4. Doubling the side doesn't double the area. D: Yes. The perimeter is always 4 times the side. A usual wrong idea is that anything that goes up steadily is proportional.",
+      "ifNotYet": "Go back to Grade 7 unit M01, lessons 2 and 3 (Is it proportional?; The constant of proportionality). For anything you suspect, ask two questions: does zero go with zero, and does doubling one double the other?",
+      "standards": [
+        "7.RP.A.2.a",
+        "7.RP.A.2.b"
+      ]
+    },
+    {
+      "id": "g7-ready-176",
+      "prompt": "A party room costs $75, plus $8.50 for each guest. The most the family can spend is $250. A. Write an inequality for the number of guests, g, and solve it. B. Ed says, 'It comes to about 20.6, and that rounds to 21 guests.' Is Ed right? Prove it. C. The room drops to $60. How many more guests can they invite now?",
+      "lookFor": "A: 75 + 8.50g ≤ 250, so 8.50g ≤ 175 and g ≤ about 20.6. That is 20 guests at most. B: No. 21 guests cost 75 + 178.50 = $253.50, which is too much. Here you round down, whatever the decimal is. C: 8.50g ≤ 190 gives about 22.4, so 22 guests: 2 more.",
+      "ifNotYet": "Go back to Grade 7 unit M06, lesson 6 (Inequalities in real problems). Plan a real party with a limit, write the inequality, and test the last whole number that works and the first one that doesn't.",
+      "standards": [
+        "7.EE.B.4.b",
+        "7.EE.B.3"
+      ]
+    },
+    {
+      "id": "g7-ready-177",
+      "prompt": "On a plan of a park, 1 centimeter stands for 2.5 meters. A round pond is 4 centimeters across on the plan. Use 3.14 for pi. A. How far is it around the real pond? B. What is the area of the real pond? C. Lou says, 'The pond's area on the plan is 12.56 square centimeters, so the real area is 2.5 times that, in square meters.' What is wrong, and what number should Lou multiply by?",
+      "lookFor": "A: The real pond is 4 × 2.5 = 10 meters across, so 3.14 × 10 = 31.4 meters around. B: The radius is 5 meters, so 3.14 × 25 = 78.5 square meters. C: Both directions grow, so one square centimeter stands for 2.5 × 2.5 = 6.25 square meters. 12.56 × 6.25 = 78.5, which matches B.",
+      "ifNotYet": "Go back to Grade 7 unit M07, lesson 3 (Actual areas and redrawing at a new scale) and unit M08, lesson 3 (Solving problems with circles). Draw a 1 by 1 square and a 3 by 3 square on grid paper and count how many small squares fit in the big one.",
+      "standards": [
+        "7.G.A.1",
+        "7.G.B.4"
+      ]
+    },
+    {
+      "id": "g7-ready-178",
+      "prompt": "A. Two angles are complementary. One measures (3x + 5) degrees and the other (2x + 10) degrees. Find both angles. B. Finn says sticks of 4, 7 and 11 centimeters make a triangle, because 4 + 7 = 11. Is Finn right? C. Two sides of a triangle are 4 and 7 centimeters. The third is a whole number of centimeters. Write every length it could be.",
+      "lookFor": "A: 5x + 15 = 90, so x = 15, and the angles are 50 and 40 degrees. A usual slip is to stop at x = 15 or to use 180. B: No. The two short sticks would lie flat along the long one. Together they have to be longer than it. C: 4, 5, 6, 7, 8, 9 and 10. It has to be more than 7 − 4 = 3 and less than 7 + 4 = 11.",
+      "ifNotYet": "Go back to Grade 7 unit M08, lesson 5 (Equations for unknown angles) and unit M07, lesson 4 (Building triangles from three sides). Cut straws to lengths you choose, and guess before you try whether each three will close.",
+      "standards": [
+        "7.G.B.5",
+        "7.G.A.2"
+      ]
+    },
+    {
+      "id": "g7-ready-179",
+      "prompt": "A school has 600 students. Ana asks 40 students who are leaving a basketball game, and 28 of them want a new gym floor. Ana says that about 420 students in the school want one. A. How did Ana get 420? B. Why shouldn't you trust it? C. How could Ana choose 40 students better? D. Ben asks 50 students chosen at random, and 21 want the floor. What is Ben's estimate? E. If Ben chose another 50 at random, would exactly 21 say yes?",
+      "lookFor": "A: 28 out of 40 is 70%, and 70% of 600 is 420. B: People at a basketball game are more likely to care about the gym floor, so they don't stand for the whole school. C: By chance from everybody, such as drawing names from a list of all 600. D: 21 out of 50 is 42%, and 42% of 600 is 252 students. E: Probably not, but most random samples would come out somewhere near it.",
+      "ifNotYet": "Go back to Grade 7 unit M09, lessons 2, 3 and 4 (Choosing a random sample; Estimating from a sample; How much samples vary). When you hear a survey result, ask who was asked, and who had no chance to be.",
+      "standards": [
+        "7.SP.A.1",
+        "7.SP.A.2"
+      ]
+    },
+    {
+      "id": "g7-ready-180",
+      "prompt": "At a fair booth you spin a spinner with 5 equal parts, numbered 1 to 5, and flip a coin. You win if you get an odd number and heads. A turn costs $1.50. Each prize costs the booth $2.25. A. How many outcomes are there? What is the probability of winning? B. About how many of 200 players should win? C. How much money should the booth make from 200 players after paying for prizes? D. On the day, 72 of the 200 players won. The owner says, 'That proves the spinner is unfair.' Is that right? E. How much did the booth really make? What percent less is that than you expected?",
+      "lookFor": "A: 5 × 2 = 10 outcomes. Three of them win (1, 3 or 5 with heads), so 3/10. B: 0.3 × 200 = 60. C: 200 × $1.50 = $300, and 60 × $2.25 = $135, so $165. D: No. 72 out of 200 is 36%, more than the 30% expected. Results by chance move around, so this doesn't prove it. It is a good reason to test the spinner with many more spins. E: 72 × $2.25 = $162, and $300 − $162 = $138. That is $27 less, and 27 ÷ 165 is about 16%. If a part went wrong but the next one is right for the number they had, count the next one right.",
+      "ifNotYet": "Look at which part went wrong. For the outcomes, go back to Grade 7 unit M10, lesson 6 (Probability of compound events); for the 72 winners, unit M10, lesson 3 (Experiments and long-run relative frequency); for the percent, unit M02, lesson 4 (Percent increase and decrease). Then make up a booth of your own, and play it 20 times to see whether it makes money.",
+      "standards": [
+        "7.SP.C.8.a",
+        "7.SP.C.8.b",
+        "7.SP.C.6",
+        "7.EE.B.3",
+        "7.RP.A.3"
+      ]
     }
   ]
 }

@@ -1494,6 +1494,109 @@
         "D2.Geo.11.3-5",
         "D2.His.14.3-5"
       ]
+    },
+    {
+      "id": "g5-ready-160",
+      "prompt": "A school sells smoothies at a fair. A jug of juice holds 4.5 liters and costs $9.90. Each smoothie uses 0.3 liter of juice and sells for $2.25. The school buys 4 jugs, uses all the juice and sells every smoothie. How much money is left after paying for the juice? Show each step.",
+      "lookFor": "4 × 4.5 = 18 liters, and 18 ÷ 0.3 = 60 smoothies. 60 × $2.25 = $135.00. The juice costs 4 × $9.90 = $39.60. $135.00 − $39.60 = $95.40 is left. A usual slip is to work with one jug all the way and forget the other three.",
+      "ifNotYet": "Go back to Grade 5 unit M04, lessons 4 and 6 (Multiply decimals by decimals; Divide by a decimal). Before working a long problem, write a plan in words only: first I find how many liters, then how many smoothies, then the money.",
+      "standards": [
+        "5.NBT.B.7",
+        "5.NBT.B.5"
+      ]
+    },
+    {
+      "id": "g5-ready-161",
+      "prompt": "Nadia read 1/3 of a book on Monday. On Tuesday Nadia read 1/4 of what was left. A. What fraction of the whole book did Nadia read on Tuesday? B. What fraction of the book is still left? C. The book has 240 pages. How many pages are left? D. Theo says, 'Nadia has read 1/3 + 1/4 = 7/12 of the book.' What did Theo get wrong?",
+      "lookFor": "A: 2/3 was left after Monday, and 1/4 × 2/3 = 2/12 = 1/6. B: 1 − 1/3 − 1/6 = 1/2. C: 120 pages. D: The 1/4 is a fourth of what was left, not a fourth of the whole book, so it can't be added to 1/3 as it is. A drawing of a bar cut into 12 parts shows all of it.",
+      "ifNotYet": "Go back to Grade 5 unit M06, lessons 3 and 6 (A fraction of a fraction; Story problems with fractions and mixed numbers). Fold a paper strip into thirds, tear off one, and fold what is left into fourths. Ask each time: 'A fourth of what?'",
+      "standards": [
+        "5.NF.B.6",
+        "5.NF.A.2"
+      ]
+    },
+    {
+      "id": "g5-ready-162",
+      "prompt": "The letter n stands for a number greater than 0, but nobody will tell you which one. A. Put these in order from least to greatest: n × 5/4, n × 2/3, n × 1, n × 7/8. Explain how you can tell without knowing n. B. Pia says, 'Multiplying always makes a number bigger.' When is Pia wrong?",
+      "lookFor": "A: n × 2/3, n × 7/8, n × 1, n × 5/4. All four start from the same n, so the one with the smallest multiplier is the smallest. 2/3 = 16/24 and 7/8 = 21/24 are less than 1, and 5/4 is more than 1. B: When you multiply by a fraction less than 1, such as 6 × 1/2 = 3, or by 1 or by 0. Testing one value of n is a good start, but the reason has to work for every n.",
+      "ifNotYet": "Go back to Grade 5 unit M06, lesson 5 (Multiplying as scaling). Say a price and a fraction, and call out 'more', 'less' or 'the same' before anybody multiplies.",
+      "standards": [
+        "5.NF.B.5.a",
+        "5.NF.B.5.b"
+      ]
+    },
+    {
+      "id": "g5-ready-163",
+      "prompt": "Cam writes four and six hundredths as 4.006. Then Cam says, '4.006 is greater than 4.05, because 6 is greater than 5.' A. Write four and six hundredths correctly. B. Is Cam right that 4.006 is greater than 4.05? Explain with place value. C. The digit 6 is in 4.06 and in 4.006. How many times as much is it worth in 4.06?",
+      "lookFor": "A: 4.06. B: No. Both have 4 ones and 0 tenths. 4.05 has 5 hundredths and 4.006 has 0 hundredths, so 4.05 is greater. Cam compared the last digits without looking at their places. C: 10 times as much: 6 hundredths and 6 thousandths.",
+      "ifNotYet": "Go back to Grade 5 unit M02, lessons 4 and 5 (Reading and writing thousandths; Comparing decimals to thousandths). Write each number in a place-value chart, one digit in a box, and compare from the left.",
+      "standards": [
+        "5.NBT.A.3.a",
+        "5.NBT.A.3.b",
+        "5.NBT.A.1"
+      ]
+    },
+    {
+      "id": "g5-ready-164",
+      "prompt": "A box is 10 inches long, 6 inches wide and 4 inches tall inside. Kai is filling it with 1-inch cubes. The bottom layer is full, and the second layer is half full. A. How many more cubes does Kai need to fill the box? B. Another box has the same volume, and it is 5 inches tall. What could its length and width be? Give two different answers.",
+      "lookFor": "A: One layer is 10 × 6 = 60 cubes, and the box holds 4 × 60 = 240. Kai has used 60 + 30 = 90, so 150 more. B: 240 ÷ 5 = 48 square inches for the base. Any two pairs that multiply to 48, such as 8 by 6, 12 by 4, 16 by 3 or 24 by 2. A usual slip in A is to stop at 240.",
+      "ifNotYet": "Go back to Grade 5 unit M09, lessons 4 and 5 (From packing to multiplying; Volume formulas for real boxes). Fill the bottom of a small box with sugar cubes, count one layer, and work out how many layers fit.",
+      "standards": [
+        "5.MD.C.5.a",
+        "5.MD.C.5.b"
+      ]
+    },
+    {
+      "id": "g5-ready-165",
+      "prompt": "Write true or false for A, B and C. Explain each one. A. 6 × (40 + 3) is 6 more than 40 + 3. B. 20 − (8 + 5) is the same as 20 − 8 + 5. C. (18 + 12) ÷ 6 is the same as 18 ÷ 6 + 12 ÷ 6. D. Put one pair of parentheses in 4 + 8 × 3 − 1 so that it equals 35.",
+      "lookFor": "A: False. It is 6 times as much as 40 + 3. B: False. 20 − 13 = 7, but 20 − 8 + 5 = 17. The parentheses take away the 5 as well. C: True. Both are 5: sharing 30 into 6 parts is the same as sharing 18 and then 12. D: (4 + 8) × 3 − 1 = 36 − 1 = 35.",
+      "ifNotYet": "Go back to Grade 5 unit M01, lessons 1 and 4 (Parentheses first; Reading expressions without working them out). Write four numbers with signs between them, and see how many different answers you can make by moving one pair of parentheses.",
+      "standards": [
+        "5.OA.A.1",
+        "5.OA.A.2"
+      ]
+    },
+    {
+      "id": "g5-ready-166",
+      "prompt": "A cook makes 3 gallons of soup. One serving is 1/3 quart. A. How many servings is that? B. A helper says, '12 ÷ 1/3 is 4, because dividing makes a number smaller.' What would you tell the helper? C. Two children share one serving equally. What fraction of a quart does each one get?",
+      "lookFor": "A: 3 gallons = 12 quarts, and 12 ÷ 1/3 = 36 servings. B: 12 ÷ 1/3 asks how many thirds fit in 12. There are 3 in every quart, so there are 36, more than 12. 12 ÷ 3 is 4: the helper divided by 3, not by 1/3. C: 1/3 ÷ 2 = 1/6 quart.",
+      "ifNotYet": "Go back to Grade 5 unit M07, lessons 4 and 6 (Divide a whole number by a unit fraction; How many servings story problems) and unit M08, lesson 2 (Customary conversions with fractions and leftovers). Pour water into a 1/3-cup measure and count how many fill 2 cups. Guess first.",
+      "standards": [
+        "5.MD.A.1",
+        "5.NF.B.7.c"
+      ]
+    },
+    {
+      "id": "g5-ready-167",
+      "prompt": "Write always, sometimes or never for each sentence, and explain. A. A rectangle is a parallelogram. B. A parallelogram is a rectangle. C. A rhombus has exactly one pair of parallel sides. D. A square is a rhombus.",
+      "lookFor": "A: Always. A rectangle has two pairs of parallel sides. B: Sometimes. It is one when its angles are right angles, and a parallelogram that leans over isn't. C: Never. A rhombus has two pairs of parallel sides. D: Always. A square has four equal sides, which is what a rhombus needs. For sometimes your child should draw one of each kind.",
+      "ifNotYet": "Go back to Grade 5 unit M10, lessons 5 and 6 (Shape families: properties pass down; Building a shape hierarchy). Take the shape cards or draw six quadrilaterals, and let each player make up one always sentence and one sometimes sentence.",
+      "standards": [
+        "5.G.B.3",
+        "5.G.B.4"
+      ]
+    },
+    {
+      "id": "g5-ready-168",
+      "prompt": "Ava and Ben start with $0. Ava saves $4 every week, and Ben saves $10 every week. A. Write the pair (Ava's money, Ben's money) for each of the first 4 weeks. B. Ben's money is always how many times Ava's? C. When Ava has $36, how much does Ben have? D. A friend plots the point (20, 45) on the graph of these pairs. Is it in the right place? Explain.",
+      "lookFor": "A: (4, 10), (8, 20), (12, 30) and (16, 40). B: 2 1/2 times (2.5), because 10 ÷ 4 = 2 1/2. C: $90: $36 is 9 weeks, and 9 × 10 = 90 (or 36 × 2 1/2). D: No. $20 is 5 weeks for Ava, and Ben has $50 then, so the point should be (20, 50).",
+      "ifNotYet": "Go back to Grade 5 unit M01, lessons 5 and 6 (Two patterns from two rules; Ordered pairs and graphs) and unit M10, lesson 4 (Graphing data and what the points mean). Make two savings jars with coins, add to both each day, and write the pair.",
+      "standards": [
+        "5.OA.B.3",
+        "5.G.A.2"
+      ]
+    },
+    {
+      "id": "g5-ready-169",
+      "prompt": "A class builds 3 garden beds. Each one is a box 8 feet long and 3 feet wide, filled with soil 2 feet deep. A. How many cubic feet of soil do all 3 beds need? B. Soil comes in bags of 1.5 cubic feet. How many bags is that? C. A bag costs $3.75. The store takes $25 off any order over $300. What does the class pay? D. Each bag weighs 40 pounds. A cart can carry 500 pounds at most. How many trips does the cart make? E. Half of the top of one bed is planted with tomatoes. One third of the rest is planted with basil. How many square feet are basil?",
+      "lookFor": "A: 8 × 3 × 2 = 48, and 3 × 48 = 144 cubic feet. B: 144 ÷ 1.5 = 96 bags. C: 96 × $3.75 = $360, which is over $300, so $360 − $25 = $335. D: 500 ÷ 40 = 12 R20, so 12 bags fit in one trip, and 96 ÷ 12 = 8 trips. E: 1/3 × 1/2 = 1/6 of the bed. The top is 8 × 3 = 24 square feet, and 1/6 of 24 is 4 square feet. If a part went wrong but the next one is right for the number they had, count the next one right.",
+      "ifNotYet": "Look at which part went wrong. For the soil, go back to Grade 5 unit M09, lesson 5 (Volume formulas for real boxes); for the bags and the cost, unit M04, lessons 4 and 6 (Multiply decimals by decimals; Divide by a decimal); for the trips, unit M03, lesson 6 (Area models, remainders and checking); for the basil, unit M06, lesson 6 (Story problems with fractions and mixed numbers). Then measure a real box or planter and price the soil for it.",
+      "standards": [
+        "5.MD.C.5.b",
+        "5.NBT.B.7",
+        "5.NBT.B.6",
+        "5.NF.B.6"
+      ]
     }
   ]
 }

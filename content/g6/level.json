@@ -1632,6 +1632,110 @@
         "D2.His.1.6-8",
         "D2.His.14.6-8"
       ]
+    },
+    {
+      "id": "g6-ready-174",
+      "prompt": "A crew mixes green paint with 3 cans of blue for every 5 cans of yellow. It needs 40 cans of green in all. A can of blue costs $12 and a can of yellow costs $9. One can covers 350 square feet. The store takes 15% off the whole order. How much does the crew pay? Show each step. Which number did you not need?",
+      "lookFor": "8 cans make one group, and 40 ÷ 8 = 5 groups, so 15 blue and 25 yellow. 15 × 12 = $180 and 25 × 9 = $225, which is $405. 15% of $405 is $60.75, so the crew pays $344.25. The 350 square feet isn't needed. A usual slip is to share the 40 cans as 40 ÷ 3 and 40 ÷ 5.",
+      "ifNotYet": "Go back to Grade 6 unit M01, lesson 3 (Tables of equivalent ratios) and unit M02, lesson 2 (Finding a percent of a quantity). Before working a long problem, write a plan in words only: first the groups, then the cans, then the cost, then the discount.",
+      "standards": [
+        "6.RP.A.3.a",
+        "6.RP.A.3.c",
+        "6.NS.B.3"
+      ]
+    },
+    {
+      "id": "g6-ready-175",
+      "prompt": "18 students in a class walk to school. That is 60% of the class. Jo multiplies 18 by 0.6 and says there are 10.8 students in the class. A. Give two reasons the answer can't be right. B. How many students are in the class? Show how you know. C. What question would 18 × 0.6 answer?",
+      "lookFor": "A: The whole class has to be more than the 18 who walk, and nobody can have 0.8 of a student. B: 30. 60% is 18, so 10% is 3 and 100% is 30 (or 18 ÷ 0.6 = 30). C: 'What is 60% of 18?' Jo treated the part as if it were the whole.",
+      "ifNotYet": "Go back to Grade 6 unit M02, lesson 3 (Finding the whole from a part and a percent). Draw a bar cut into 10 equal parts, label the part you know, and decide what is missing before you calculate: the part or the whole.",
+      "standards": [
+        "6.RP.A.3.c"
+      ]
+    },
+    {
+      "id": "g6-ready-176",
+      "prompt": "Write true or false for each sentence. Explain each one without only saying 'I worked it out.' A. 6 ÷ 3/4 is greater than 6. B. 3/4 ÷ 6 is greater than 1. C. Dividing a number by 1/2 is the same as finding half of it. D. If you divide a number by itself, such as 5/8 ÷ 5/8, the answer is 1.",
+      "lookFor": "A: True. Pieces of 3/4 are smaller than 1, so more than 6 of them fit (it's 8). B: False. A group of 6 doesn't fit even once in 3/4 (it's 1/8). C: False. Dividing by 1/2 asks how many halves fit, so it doubles the number: 5 ÷ 1/2 = 10. D: True for any number except 0, because it fits into itself exactly once.",
+      "ifNotYet": "Go back to Grade 6 unit M03, lessons 1 and 2 (How many groups fit; When a group does not fit evenly). For each division, first say 'How many ___ fit in ___?' and guess: more than 1 or less than 1?",
+      "standards": [
+        "6.NS.A.1"
+      ]
+    },
+    {
+      "id": "g6-ready-177",
+      "prompt": "Write always, sometimes or never for each sentence. Give examples or a reason. A. The opposite of a number is negative. B. The absolute value of a number is less than 0. C. If one number is less than another, its absolute value is less too. D. A number and its opposite are the same distance from 0.",
+      "lookFor": "A: Sometimes. The opposite of 4 is −4, but the opposite of −4 is 4 (and the opposite of 0 is 0). B: Never. Absolute value is a distance, and a distance is 0 or more. C: Sometimes. 2 < 5 and |2| < |5|. But −5 < 2 and |−5| > |2|. D: Always. That is what opposite means on the number line.",
+      "ifNotYet": "Go back to Grade 6 unit M06, lessons 2 and 6 (Opposites on the number line; Absolute value or order?). Play it with a debt story: who has less money, and who owes more?",
+      "standards": [
+        "6.NS.C.6.a",
+        "6.NS.C.7.c",
+        "6.NS.C.7.d"
+      ]
+    },
+    {
+      "id": "g6-ready-178",
+      "prompt": "Three corners of a rectangle are at (−4, 3), (5, 3) and (5, −2). A. Where is the fourth corner? B. Nina says the side from (−4, 3) to (5, 3) is 1 unit long, because 5 − 4 = 1. What is wrong? C. Find the perimeter and the area. D. The rectangle is reflected across the x-axis. Where are its four corners now?",
+      "lookFor": "A: (−4, −2). B: The points are on opposite sides of the y-axis, so the distances from it add: 4 + 5 = 9 units. C: The sides are 9 and 5, so the perimeter is 28 units and the area is 45 square units. D: (−4, −3), (5, −3), (5, 2) and (−4, 2). Only the y-coordinates change sign.",
+      "ifNotYet": "Go back to Grade 6 unit M07, lessons 2 and 4 (Reflecting points across the axes; Distance between points with absolute value). Draw the points on grid paper and count along the grid to check each distance.",
+      "standards": [
+        "6.NS.C.8",
+        "6.G.A.3",
+        "6.NS.C.6.b"
+      ]
+    },
+    {
+      "id": "g6-ready-179",
+      "prompt": "Here is an expression: 4(x + 3) + 2x. A. Which of these are equal to it for every x? 6x + 12, 4x + 3 + 2x, 6(x + 2), 18x. B. Zane says, 'It must equal 18x, because when x is 1 they are both 18.' What would you tell Zane?",
+      "lookFor": "A: 6x + 12 and 6(x + 2). 4(x + 3) is 4x + 12, and adding 2x gives 6x + 12. 4x + 3 + 2x forgets to multiply the 3 by 4. B: They match when x is 1, but equal expressions have to match for every x. When x is 2 the first one is 24 and 18x is 36. One example can show that two expressions are different. It can't prove that they are equal.",
+      "ifNotYet": "Go back to Grade 6 unit M08, lesson 6 (Equivalent expressions) and unit M05, lesson 4 (The distributive property). Write an expression, make one true copy and one false copy, and have the other person find the false one by testing two values of x.",
+      "standards": [
+        "6.EE.A.3",
+        "6.EE.A.4"
+      ]
+    },
+    {
+      "id": "g6-ready-180",
+      "prompt": "Each table in a hall seats 6 people. Dan uses t for the number of tables and p for the number of people they seat, and writes t = 6p. A. Test Dan's equation with 3 tables. What goes wrong? B. Write the right equation. C. Which variable depends on the other? D. 75 people are coming. How many tables are needed?",
+      "lookFor": "A: 3 tables seat 18 people, but Dan's equation gives 3 = 6 × 18, which is false. B: p = 6t. C: p depends on t: the number of people seated depends on the number of tables. (If your child says that a host picks the tables from the number of people, that is good thinking too, as long as the equation is right.) D: 75 = 6t gives t = 12.5, so 13 tables. A usual slip is to write the letters in the order of the words.",
+      "ifNotYet": "Go back to Grade 6 unit M10, lessons 1 and 2 (Independent and dependent variables; Writing equations from tables). Write an equation for wheels and bikes, then test it with 3 bikes before you trust it.",
+      "standards": [
+        "6.EE.C.9",
+        "6.EE.B.7"
+      ]
+    },
+    {
+      "id": "g6-ready-181",
+      "prompt": "Five friends counted the books they read this summer. The mean is 8. Four of them read 4, 5, 6 and 10 books. A. How many did the fifth friend read? B. What is the median? C. The fifth friend finds a mistake: it was 25 books. Without finding them first, say which will change: the mean, the median or both. Then check. D. Which one now tells you better what is usual in this group? Why?",
+      "lookFor": "A: The total is 5 × 8 = 40, and 40 − 25 = 15 books (4 + 5 + 6 + 10 = 25). B: In order: 4, 5, 6, 10, 15. The median is 6. C: Only the mean. The total goes up by 10, so the mean goes up by 2, to 10. The middle number is still 6. D: The median. Four of the five friends read 10 or fewer, and one very large number pulls the mean up.",
+      "ifNotYet": "Go back to Grade 6 unit M12, lesson 4 (One number for the center: mean and median) and unit M13, lesson 6 (Choosing measures to fit the data). Write five numbers on cards, change the largest one, and guess what happens to the mean and the median.",
+      "standards": [
+        "6.SP.A.3",
+        "6.SP.B.5.c",
+        "6.SP.B.5.d"
+      ]
+    },
+    {
+      "id": "g6-ready-182",
+      "prompt": "A. The greatest common factor of two numbers is 6. Their least common multiple is 60. One of the numbers is 12. What is the other? Show that it works. B. Mei says, 'The least common multiple of two numbers is what you get when you multiply them.' Give one example where Mei is right and one where Mei is wrong. C. When is Mei right?",
+      "lookFor": "A: 30. The factors they share are 1, 2, 3 and 6, and the first multiple they share is 60. B: Right for 3 and 4 (12). Wrong for 4 and 6: the least common multiple is 12, not 24. C: When the only factor the two numbers share is 1. Getting there: 30 found by trying, but no example for B.",
+      "ifNotYet": "Go back to Grade 6 unit M05, lessons 2 and 3 (The greatest common factor; The least common multiple). Pick two numbers under 20, write their prime factors in two overlapping circles, and read both answers from the picture.",
+      "standards": [
+        "6.NS.B.4"
+      ]
+    },
+    {
+      "id": "g6-ready-183",
+      "prompt": "A fish tank is a box 2 1/2 feet long, 1 1/2 feet wide and 2 feet tall. It has no top. A. How many cubic feet does it hold when it is full? B. How many square feet of glass are in the bottom and the four sides? C. The tank is filled to 4/5 of its volume. One cubic foot is about 7.5 gallons. About how many gallons of water is that? D. A hose puts in 3 gallons every 2 minutes. How long does it take? E. Each fish needs 2.5 gallons of water. There are 4 red fish for every 5 blue fish. If the tank has as many fish as it can, how many of each color are there?",
+      "lookFor": "A: 2 1/2 × 1 1/2 × 2 = 7 1/2 cubic feet. B: The bottom is 3 3/4, two sides are 5 each and two are 3 each: 3 3/4 + 10 + 6 = 19 3/4 square feet. C: 4/5 × 7 1/2 = 6 cubic feet, and 6 × 7.5 = 45 gallons. D: 1.5 gallons a minute, so 45 ÷ 1.5 = 30 minutes. E: 45 ÷ 2.5 = 18 fish. That is 2 groups of 9, so 8 red and 10 blue. If a part went wrong but the next one is right for the number they had, count the next one right.",
+      "ifNotYet": "Look at which part went wrong. For the box, go back to Grade 6 unit M11, lessons 5 and 6 (Nets and surface area; Volume with fraction edge lengths); for the hose, unit M01, lesson 5 (Unit price and constant speed); for the fish, unit M01, lesson 3 (Tables of equivalent ratios). Then measure a real box or sink and work out how long it would take to fill.",
+      "standards": [
+        "6.G.A.2",
+        "6.G.A.4",
+        "6.RP.A.3.b",
+        "6.RP.A.3.a",
+        "6.NS.B.3"
+      ]
     }
   ]
 }

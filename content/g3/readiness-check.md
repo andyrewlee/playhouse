@@ -2,23 +2,26 @@
 
 ## What this is for
 
-At the end of Grade 3, this check answers one question: is your child ready for 4th grade, and if a few things are still wobbly, what should you go back to? It looks at all 112 Common Core Grade 3 standards (33 math and 79 English language arts) in items 1 to 136, and then at the big ideas of the year in science and history in items 137 to 156. That makes 156 short items, played one-on-one over 9 days. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
+At the end of Grade 3, this check answers one question: is your child ready for 4th grade, and if a few things are still wobbly, what should you go back to? It looks at all 112 Common Core Grade 3 standards (33 math and 79 English language arts) in items 1 to 136, and then at the big ideas of the year in science and history in items 137 to 156. The last 10 items are longer math problems that your child works alone. That makes 166 items over 10 days, all but that one played side by side. It is not a test and there is no pass or fail. Most children are solid on most standards and still growing on a few, and that is normal.
 
-**When:** after the last units, or whenever your child has finished Grade 3. Spread the 9 days over two or three weeks, one day of the check at a time.
+**When:** after the last units, or whenever your child has finished Grade 3. Spread the 10 days over two or three weeks, one day of the check at a time.
 
 ## How to split it
 
-Today gives this check 9 days: 3 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Most days take about 40 minutes. Two sittings of 20 minutes, one in the morning and one after lunch or the next day, are as good as one. English day 4 takes about twice that, so do items 96 to 116 in one sitting and 117 to 136 in another, later that day or the next day.
+Today gives this check 10 days: 4 for the math, after the last math unit, 4 for the English, after the last English unit, and 2 for science and history, after the last of those units. Most days take about 40 minutes. Two sittings of 20 minutes, one in the morning and one after lunch or the next day, are as good as one. English day 4 takes about twice that, so do items 96 to 116 in one sitting and 117 to 136 in another, later that day or the next day.
 
 - **Math day 1:** items 1 to 16 (multiplying and dividing, two-step problems, rounding and adding to 1,000).
 - **Math day 2:** items 17 to 30 (fractions, time, mass, liquid volume and graphs).
 - **Math day 3:** items 31 to 47 (area, perimeter, shapes and mixed items).
+- **Math day 4:** items 157 to 166 (longer problems to work alone, in writing).
 - **English day 1:** items 48 to 64 (words, a story in two chapters, a poem, a folktale and a play).
 - **English day 2:** items 65 to 81 (two fact texts and mixed items).
 - **English day 3:** items 82 to 95 (writing and research).
 - **English day 4:** items 96 to 136 (speaking, listening, language and mixed items).
 - **Science day 1:** items 137 to 146 (forces, life cycles and traits, living in groups, fossils, weather, and mixed items).
 - **History day 1:** items 147 to 156 (photos from space and climate, Greece and Rome, Native nations and newcomers, community, and mixed items).
+
+Math day 4 stands by itself and takes about an hour, in two sittings. Do it last of the math days. **Math day 4: on your own**, below, says how to run it and how to score it.
 
 Do the English days in order, because later days use texts and writing from earlier ones. The science and history days can go in either order.
 
@@ -29,6 +32,7 @@ Some items are mixed (41 to 47, 75 to 81, 130 to 136, 145, 146, 155 and 156). Th
 ## What you need
 
 - **Math days:** paper and a pencil, about 25 counters (beans, buttons or coins) and 4 small plates, a few paper strips, a clock with hands (a real one or a paper plate clock), a kitchen scale, an apple, a paper clip, a ruler marked in quarter inches, six paper strips cut ahead of time (2 1/2, 3, 3 1/4, 3 1/4, 3 3/4 and 4 1/2 inches long), a paper rectangle 3 inches by 5 inches, at least 24 paper squares 1 inch on each side, centimeter grid paper (or squared paper), two paper squares of the same size, crayons and scissors.
+- **Math day 4:** Problems to Work Alone, from the end of this page, copied out or printed; plenty of paper and a pencil; grid paper.
 - **English, reading:** the texts at the end of this page, copied out or printed (the web page and the map drawn as described); one picture storybook your child knows; paper and a pencil.
 - **English, writing, speaking and language:** paper, a pencil and crayons; a computer or tablet with a writing app that doesn't need the internet; a voice recorder on a phone or tablet that works without the internet; a beginning dictionary for children; the texts from English day 2; the Garden Harvest bar graph from math day 2 (item 29).
 - **Science and history:** paper and a pencil, and three slips of paper. Copy the small tables (items 138, 140, 141, 143 and 148) and draw the map (item 155) before you start. These two days are mostly talk, and you can write down what your child says.
@@ -52,6 +56,35 @@ Some items are mixed (41 to 47, 75 to 81, 130 to 136, 145, 146, 155 and 156). Th
 The science and history days don't decide whether your child moves on. They show what stuck and what is worth another look. The items use new stories and not the ones from the lessons, so listen for the idea and the reason more than for the exact words.
 
 Your child is ready for 4th grade when most math and English standards are ready and the rest are getting there. A few Not yet marks don't mean waiting: start 4th grade and keep a short daily game for those skills beside it. The times facts (items 8 and 9) are worth a few minutes every day until they are quick, because 4th grade builds on them all year.
+
+## Math day 4: on your own
+
+On the other math days you sit side by side, most questions are about one skill, and you can give a hint. Today your child works alone, on purpose. Public schools test math every year from Grade 3 to Grade 8. Many of them ask a child to explain in writing, to find somebody's mistake, to join several topics in one problem, and to keep going for an hour or more. Today shows whether your child can do that too. These problems are meant to be harder than the rest of this check.
+
+### Running the day
+
+- **Before you start.** Print or copy Problems to Work Alone, from the end of this page. Don't talk about them first. Say: "Today you're the only one working. Some of these are hard, and I can't help. Show me how you think on the paper."
+- **Two sittings, about 30 minutes each.** Problems 157 to 161 in the first, and 162 to 166 after a long break or the next morning. The last problem is the longest.
+- **What your child does.** They write the steps, the answer with its unit, and a sentence or a drawing wherever a problem asks why. If one is too hard, they circle it, go on and come back at the end.
+- **What you may do.** Read a problem aloud, as often as they ask, and say "Keep going" or "Take a break."
+- **What you may not do.** Explain a problem, say what to do first, or show by your face that an answer is wrong.
+- **Calculator.** No calculator, and no times table on the wall.
+- **Time.** The minutes are there to help you plan, not to stop anyone. If your child is still working well, let them finish, and write down how long it took.
+- **If it is too much.** If the first three all get a circle, stop. Leave this day for another month, and use the other three math days to choose what to work on.
+
+### Scoring it
+
+Mark each problem from the paper, with the answers in the readiness check in the lessons app or the teacher's guide.
+
+- **Got it:** every part is right, and the paper shows how or why. A small slip in adding or copying is fine if the plan is right and they can fix it when you say "Check this line."
+- **Getting there:** more than half of the parts are right, or the answers are right with no reason given.
+- **Not yet:** half or less is right, or the problem was left out.
+
+A right answer with no reason isn't enough where the problem says explain, prove or show. Public tests take points off for that as well. If the writing is hard to read, ask your child to read it to you, and score what is on the paper.
+
+**What the marks mean.** Seven or more marked Got it or Getting there means your child can take a new, hard problem and work on it alone. Fewer than that is common when a child is used to help, and it isn't a reason to wait with 4th grade. Look at what the misses share. If the arithmetic was wrong, go to the lesson each item names. If the reasons were missing, ask "How do you know?" once in every lesson, and have the answer written down. If they gave up early, give one hard problem a week to work alone for 10 minutes before you say a word.
+
+**The next day.** Choose two problems, one they are proud of and one that went wrong. Ask them to teach you the first. For the second, say "Show me where you were sure and where you weren't," and let them try again.
 
 ## The texts
 
@@ -242,3 +275,71 @@ Bumblebees also have a special trick. Some flowers, like tomato flowers, hold th
 Because their thick fuzz keeps them warm, bumblebees can fly on cool, cloudy days when honeybees stay home.
 
 I think bumblebees are the most important visitors a garden can have. That's why I leave a corner of my yard wild, with dandelions and clover, so the spring queens can find food. If you have a garden, try it too!
+
+### Problems to Work Alone
+
+*Math day 4. Your child works these alone, on their own paper.*
+
+**157.** A library has 6 shelves with 40 books on each shelf. A class takes some of the books and packs them in 7 boxes, with 8 books in each box. Each box has a mass of 9 kilograms. How many books are left on the shelves? Show each step. Which number in the story did you not need?
+
+**158.** Rosa wants to find 8 × 7 by breaking it apart. Rosa writes 8 × 7 = (8 × 5) + (8 × 3) and gets 64. What did Rosa do wrong? Explain it in words or with a drawing. Then write it the right way and find the answer.
+
+**159.** A red ribbon is 2/3 yard long. A blue ribbon is 2/6 yard long. A green ribbon is 4/6 yard long.
+
+A. Which two ribbons are the same length? Draw something that proves it.
+
+B. Which is longer, the red ribbon or the blue ribbon? Explain how the fractions tell you.
+
+C. A yellow ribbon is longer than the green one and shorter than 1 yard. Its length is a number of sixths of a yard. How long is it?
+
+**160.** Write always, sometimes or never for each sentence. Give examples, or a reason, for each one.
+
+A. When you multiply a number by 4, the answer is even.
+
+B. When you add an even number and an odd number, the answer is even.
+
+C. When you multiply a number by 5, the answer ends in 5.
+
+**161.** I am thinking of a whole number. When you round it to the nearest hundred, you get 500. When you round it to the nearest ten, you get 450. Write every number it could be. How do you know there are no others?
+
+*Take a long break here, or stop until the next morning.*
+
+**162.** A rabbit pen is a rectangle. The fence around it is 26 feet long, and one side of the pen is 8 feet long. A second pen is also a rectangle. It has the same area as the first one, and one side is 10 feet long.
+
+A. What is the area of the first pen?
+
+B. How much fence does the second pen need?
+
+C. If two rectangles have the same area, do they always have the same perimeter?
+
+**163.** Kofi's bus leaves at 8:15 in the morning. Kofi needs 25 minutes to get dressed and eat. Then Kofi has 3 jobs to do, and each one takes 4 minutes. After that it takes 10 minutes to walk to the bus. What is the latest time Kofi can get up? Show how you know.
+
+**164.** A picture graph shows the books three friends read. Each star stands for 6 books. Ana has 3 stars, Ben has 5 stars, and Cal has 2 and a half stars. Write true or false for each sentence. Fix the false ones.
+
+A. Ana read 3 books.
+
+B. Ben read 12 more books than Ana.
+
+C. Cal read 15 books.
+
+D. The three friends read 60 books in all.
+
+**165.** Dana says, 'If a shape has 4 equal sides, it has to be a square.'
+
+A. Is Dana right? Draw a shape that shows it.
+
+B. I have 4 sides and 4 square corners. My sides are not all equal. What am I?
+
+C. Draw a quadrilateral that has no equal sides at all.
+
+**166.** A school is planning a garden with two parts. The vegetable part is a rectangle 9 feet long and 6 feet wide. The flower part is a rectangle 7 feet long and 4 feet wide.
+
+A. What is the area of the whole garden?
+
+B. One bag of soil covers 10 square feet. How many bags does the school have to buy? Explain your answer.
+
+C. Each bag costs $8. The school has $100. How much money is left after it buys the soil?
+
+D. A pack of seeds costs $3. How many packs can the school buy with the money that is left?
+
+E. There are 35 feet of fence in the shed. Is that enough to go all the way around the vegetable part? How do you know?

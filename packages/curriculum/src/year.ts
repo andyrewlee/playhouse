@@ -112,6 +112,15 @@ const READY_DAYS = {
 type ReadyTrack = keyof (typeof READY_DAYS)["grades"]
 /** Grades whose check ends with one more English day: new texts read alone and one piece written from them, as public tests ask. */
 export const ALONE_DAY: ReadonlySet<LevelId> = new Set<LevelId>(["g4"])
+/** Grades whose check ends the math with a day of longer problems worked alone, in writing, as public tests ask. */
+export const ALONE_MATH_DAY: ReadonlySet<LevelId> = new Set<LevelId>([
+	"g3",
+	"g4",
+	"g5",
+	"g6",
+	"g7",
+	"g8",
+])
 const READY_MINUTES = 40
 /**
  * How long each day of the year-end check takes where it isn't about 40 minutes, as the level's guide says. One
@@ -122,12 +131,12 @@ const LONG_READY: Partial<
 > = {
 	k3: { world: 20 },
 	g2: { english: [80, 40, 80, 80] },
-	g3: { english: [40, 40, 40, 80] },
-	g4: { english: [40, 40, 40, 80, 120] },
-	g5: { english: 80 },
+	g3: { math: [40, 40, 40, 60], english: [40, 40, 40, 80] },
+	g4: { math: [40, 40, 40, 60], english: [40, 40, 40, 80, 120] },
+	g5: { math: [40, 40, 40, 60], english: 80 },
 	g6: { math: 80, english: 100 },
-	g7: { math: 60, english: 120, world: 60 },
-	g8: { math: 60, english: 60, world: 60 },
+	g7: { math: [60, 60, 60, 80], english: 120, world: 60 },
+	g8: { math: [60, 60, 60, 80], english: 60, world: 60 },
 }
 const readyMinutes = (level: LevelId, track: ReadyTrack, day: number): number => {
 	const long = LONG_READY[level]?.[track] ?? READY_MINUTES
@@ -231,7 +240,11 @@ export function tracksOf(level: CourseLevel, options: TracksOptions = {}): Track
 		})
 		if (play) steps.push(ready(`${level.id}-ready:check`, 1, 1, PLAY_CHECK_MINUTES * 2))
 		if (id === "math" || id === "english" || id === "world") {
-			const alone = id === "english" && ALONE_DAY.has(level.id) ? 1 : 0
+			const alone =
+				(id === "english" && ALONE_DAY.has(level.id)) ||
+				(id === "math" && ALONE_MATH_DAY.has(level.id))
+					? 1
+					: 0
 			const days = READY_DAYS[level.id === "k3" ? "k3" : "grades"][id] + alone
 			for (let day = 1; day <= days; day++)
 				steps.push(

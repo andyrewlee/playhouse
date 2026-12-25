@@ -2,6 +2,7 @@
 import { describe, expect, test } from "bun:test"
 import {
 	ALONE_DAY,
+	ALONE_MATH_DAY,
 	childTracks,
 	doneKeys,
 	entryName,
@@ -43,7 +44,8 @@ describe("the year's tracks", () => {
 		expect(minutes("g1", "english")).toEqual([40, 40, 40, 40])
 		expect(minutes("g2", "english")).toEqual([80, 40, 80, 80])
 		expect(minutes("g3", "english")).toEqual([40, 40, 40, 80])
-		expect(minutes("g6", "math")).toEqual([80, 80, 80])
+		expect(minutes("g6", "math")).toEqual([80, 80, 80, 80])
+		expect(minutes("g7", "math")).toEqual([60, 60, 60, 80])
 		expect(minutes("g7", "english")).toEqual([120, 120, 120, 120])
 	})
 
@@ -143,7 +145,7 @@ describe("the year-end check", () => {
 					: l.id === "k3"
 						? [...days("math", 2), ...days("english", 2), ...days("world", 2)]
 						: [
-								...days("math", 3),
+								...days("math", ALONE_MATH_DAY.has(l.id) ? 4 : 3),
 								...days("english", ALONE_DAY.has(l.id) ? 5 : 4),
 								...days("world", 2),
 							],
@@ -161,7 +163,7 @@ describe("the year-end check", () => {
 				.flatMap((t) => t.steps)
 				.find((s) => s.ready)!
 		expect(stepName(last("g3"), undefined, undefined)).toBe(
-			"Ready for Grade 4? The year-end check: math · day 1 of 3",
+			"Ready for Grade 4? The year-end check: math · day 1 of 4",
 		)
 		expect(stepName(last("g8"), undefined, undefined)).toContain("high school")
 		expect(
