@@ -145,7 +145,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 10,
     "screens": [
       {
         "type": "show",
@@ -164,136 +164,102 @@
       },
       {
         "type": "choose",
-        "say": "Bird flu leaves far fewer hens. What happens to egg prices?",
-        "options": [
-          {
-            "text": "They fall"
-          },
-          {
-            "text": "They rise"
-          },
-          {
-            "text": "They stay the same"
-          }
-        ],
+        "say": "Buyers will pay up to $10, $9, $7, $6 and $4 for a box. Sellers want at least $3, $5, $6, $8 and $9. At which price do buyers and sellers match?",
+        "options": [{"text": "$5"}, {"text": "$7"}, {"text": "$8"}, {"text": "$9"}],
         "answer": 1,
         "hints": [
-          "Are there more eggs to go round, or fewer?",
-          "Buyers compete for the eggs that are left."
+          "At a price, count the buyers whose number is that much or more. Then count the sellers whose number is that much or less.",
+          "Is one side longer than the other? Then which way should the price move?"
         ]
       },
       {
         "type": "sort",
-        "say": "What will this do to the price?",
+        "say": "What will happen to the price and to the amount sold?",
         "bins": [
-          {
-            "text": "Price goes up"
-          },
-          {
-            "text": "Price goes down"
-          }
+          {"text": "Price up, less sold"},
+          {"text": "Price up, more sold"},
+          {"text": "Price down, more sold"}
         ],
         "items": [
-          {
-            "text": "half the apple crop freezes",
-            "bin": 0
-          },
-          {
-            "text": "a huge harvest of strawberries",
-            "bin": 1
-          },
-          {
-            "text": "a song makes red hats popular",
-            "bin": 0
-          },
-          {
-            "text": "everyone stops buying DVDs",
-            "bin": 1
-          }
+          {"text": "A frost kills half the oranges.", "bin": 0},
+          {"text": "Twice as many tourists visit a beach town.", "bin": 1},
+          {"text": "A perfect summer fills the barns with wheat.", "bin": 2},
+          {"text": "A disease sweeps through the hens.", "bin": 0},
+          {"text": "A song makes red hats popular.", "bin": 1}
         ],
         "hints": [
-          "Did supply change, or demand?",
-          "Less to sell or more buyers pushes it up."
+          "Did the sellers change, or did the buyers?",
+          "If there is less to sell, can more be sold?"
         ]
       },
       {
         "type": "choose",
-        "say": "In the labor market, what do workers sell?",
+        "say": "A town's only employer closes. A month later, three new ones open and need 400 people. What happens to wages in that second month?",
         "options": [
-          {
-            "text": "Their time and skill"
-          },
-          {
-            "text": "Their products"
-          },
-          {
-            "text": "Their savings"
-          }
+          {"text": "They fall, because the town has had bad luck."},
+          {"text": "They stay the same, because the workers are the same."},
+          {"text": "They rise, because the new owners are kinder."},
+          {"text": "They rise, because employers compete for workers."}
         ],
-        "answer": 0,
+        "answer": 3,
         "hints": [
-          "What does an employer pay for by the hour?",
-          "Think of a babysitter. What is being paid for?"
+          "Who is the buyer in the labor market, and who is the seller?",
+          "Which side has just grown?"
         ]
       },
       {
         "type": "choose",
-        "say": "You borrow 200 dollars for a year at 10 percent interest. What does it cost you?",
+        "say": "A baker can borrow $3,000 for a year to buy an oven. It will earn her an extra $270 in that year. At which interest rate is it worth it?",
         "options": [
-          {
-            "text": "10 dollars"
-          },
-          {
-            "text": "2 dollars"
-          },
-          {
-            "text": "20 dollars"
-          }
-        ],
-        "answer": 2,
-        "hints": [
-          "Ten percent is one tenth.",
-          "One tenth of 200."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Interest rates rise a lot. What will most likely happen?",
-        "options": [
-          {
-            "text": "More people borrow to buy houses"
-          },
-          {
-            "text": "Fewer people borrow to buy houses"
-          },
-          {
-            "text": "Houses stop being built from wood"
-          }
+          {"text": "10 percent"},
+          {"text": "8 percent"},
+          {"text": "12 percent"},
+          {"text": "at any rate, because the oven earns money"}
         ],
         "answer": 1,
         "hints": [
-          "A higher rate makes a loan cost more.",
-          "What do people do when something costs more?"
+          "What does the loan cost at each rate? What is 1 percent of $3,000?",
+          "Which cost is less than what the oven earns?"
         ]
       },
       {
         "type": "choose",
-        "say": "A law caps the price of eggs far below what they cost to produce. What is the likely result?",
-        "options": [
-          {
-            "text": "Empty shelves"
-          },
-          {
-            "text": "More hens"
-          },
-          {
-            "text": "Nothing at all"
-          }
-        ],
-        "answer": 0,
+        "say": "A store lets you pay later for a $400 phone, at 25 percent for the year. How much will you have paid by the end?",
+        "options": [{"text": "$100"}, {"text": "$425"}, {"text": "$500"}, {"text": "$800"}],
+        "answer": 2,
         "hints": [
-          "Would a farmer sell at a loss?",
-          "Lots of buyers, and hardly any sellers."
+          "What is a quarter of 400?",
+          "Is that the whole amount, or is it added to something?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Bread costs $4. A law says that nobody may charge more than $2, but a loaf costs a baker $3 to make. What is most likely after a few weeks?",
+        "options": [
+          {"text": "plenty of bread for everybody at $2"},
+          {"text": "long lines and empty shelves"},
+          {"text": "more bakeries, because more people want bread"},
+          {"text": "better bread, because bakers try harder"}
+        ],
+        "answer": 1,
+        "hints": [
+          "How many people want bread at $2? Would it be more or fewer than before?",
+          "What does a baker lose on each loaf?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A welder earns more than a child care worker who works just as hard. What does the lesson say that a wage measures?",
+        "options": [
+          {"text": "how hard the person works"},
+          {"text": "how many can do the job and how many are wanted"},
+          {"text": "how much the work matters to people"},
+          {"text": "how long the person went to school"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Does a price tell you what something is worth to the world?",
+          "What happens to a wage when few people can do the job?"
         ]
       },
       {

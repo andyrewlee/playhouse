@@ -141,7 +141,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 10,
     "screens": [
       {
         "type": "show",
@@ -159,139 +159,120 @@
         ]
       },
       {
-        "type": "order",
-        "say": "Put the life of a policy in order.",
+        "type": "sort",
+        "say": "A town bans leaf blowers before 9 in the morning. What part of the policy's life is each one?",
+        "bins": [
+          {"text": "Problem"},
+          {"text": "Purpose"},
+          {"text": "Carrying it out"},
+          {"text": "Consequences"}
+        ],
         "items": [
-          {
-            "text": "Someone sees a problem"
-          },
-          {
-            "text": "A group agrees on a plan"
-          },
-          {
-            "text": "People carry it out"
-          },
-          {
-            "text": "They check what happened"
-          }
+          {"text": "Mornings are quieter.", "bin": 3},
+          {"text": "The town prints a notice and answers complaints.", "bin": 2},
+          {"text": "Gardeners now work later, in the hottest hours.", "bin": 3},
+          {"text": "The noise wakes night workers and babies.", "bin": 0},
+          {"text": "People will be able to sleep until 9.", "bin": 1}
         ],
         "hints": [
-          "What has to come before a plan?",
-          "You can't check results until it has been done."
+          "Which one was wrong before there was any rule?",
+          "Which one is a hope, and which ones really happened?"
         ]
       },
       {
         "type": "choose",
-        "say": "Curb ramps were built for wheelchairs. Parents with strollers use them too. What is that?",
+        "say": "In that town, gardeners now work in the hottest part of the day. Nobody had planned it. What should the town do?",
         "options": [
-          {
-            "text": "The purpose"
-          },
-          {
-            "text": "An unplanned consequence"
-          },
-          {
-            "text": "The problem"
-          }
+          {"text": "Drop the rule, because it failed."},
+          {"text": "Keep it, because the vote was fair."},
+          {"text": "Do nothing until somebody gets ill."},
+          {"text": "Ask the gardeners, and adjust the rule."}
         ],
-        "answer": 1,
+        "answer": 3,
         "hints": [
-          "Was it part of the plan?",
-          "It happened because of the policy, but nobody set out to do it."
+          "What did Berkeley's ramps do to some blind people? Were the ramps taken out?",
+          "Who knows the most about the new problem?"
         ]
       },
       {
         "type": "choose",
-        "say": "Four people want pizza, three want tacos and two want soup. Pizza wins by the most first choices. How many people did not choose pizza?",
+        "say": "Ten people vote: 4 for a movie, 3 for bowling and 3 for a museum. The movie wins with the most votes. The other 6 all put the movie last. What does this show?",
         "options": [
-          {
-            "text": "Two"
-          },
-          {
-            "text": "Four"
-          },
-          {
-            "text": "Five"
-          }
+          {"text": "Somebody must have counted wrong."},
+          {"text": "A majority wanted the movie."},
+          {"text": "The top choice may not have a majority."},
+          {"text": "Ten people is too few for a vote."}
         ],
         "answer": 2,
         "hints": [
-          "Add up the taco and soup people.",
-          "Three plus two."
+          "How many is more than half of ten?",
+          "How many people would have liked anything else better?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Eight friends rank three games. Five put chess first, darts second and cards last. Three put darts first, cards second and chess last. A first choice gets 2 points, a second gets 1 and a last gets 0. Which game wins on points?",
+        "options": [
+          {"text": "darts, 11 to 10"},
+          {"text": "chess, 10 to 9"},
+          {"text": "cards, 9 to 8"},
+          {"text": "chess and darts tie at 10"}
+        ],
+        "answer": 0,
+        "hints": [
+          "What does chess get from the five, and what from the three?",
+          "Do the same for darts. Remember the points for second place."
         ]
       },
       {
         "type": "sort",
-        "say": "Is this true of a quick majority vote, or of talking until all agree?",
+        "say": "Which way to decide fits each case best?",
         "bins": [
-          {
-            "text": "Majority vote"
-          },
-          {
-            "text": "Consensus"
-          }
+          {"text": "Quick vote"},
+          {"text": "Talk until everyone can live with it"},
+          {"text": "One trained person decides"}
         ],
         "items": [
-          {
-            "text": "fast",
-            "bin": 0
-          },
-          {
-            "text": "one person can hold it up",
-            "bin": 1
-          },
-          {
-            "text": "may leave almost half unhappy",
-            "bin": 0
-          },
-          {
-            "text": "everyone can live with the answer",
-            "bin": 1
-          }
+          {"text": "200 students choose a color for the school shirt.", "bin": 0},
+          {"text": "A swimmer is in trouble.", "bin": 2},
+          {"text": "A big group picks one of two movies.", "bin": 0},
+          {"text": "Three partners choose a name for their business.", "bin": 1},
+          {"text": "Smoke fills a building.", "bin": 2},
+          {"text": "Four people choose a home to share for two years.", "bin": 1}
         ],
         "hints": [
-          "Which one could you finish in a minute?",
-          "In consensus, nobody is simply outvoted."
+          "How many people are there, and how much time?",
+          "What happens if one person can't stand the answer?"
         ]
       },
       {
         "type": "choose",
-        "say": "You're losing an argument at a family meeting. What helps the group most?",
+        "say": "You argued for the park, and the group fairly chose the pool. Which act helps the group the most now?",
         "options": [
-          {
-            "text": "Listen, give your reasons, and accept a fair result"
-          },
-          {
-            "text": "Talk louder"
-          },
-          {
-            "text": "Walk out"
-          }
-        ],
-        "answer": 0,
-        "hints": [
-          "Would you want others to do it when they lose?",
-          "A fair process needs people who stick with it."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Ramps took away an edge that some blind people used. What was the repair?",
-        "options": [
-          {
-            "text": "Taking out all the ramps"
-          },
-          {
-            "text": "Raised bumps they can feel"
-          },
-          {
-            "text": "Nothing could be done"
-          }
+          {"text": "calling for a new vote every day"},
+          {"text": "helping with the pool, and saying what worries you"},
+          {"text": "staying away until they change their minds"},
+          {"text": "telling people outside that the vote was a trick"}
         ],
         "answer": 1,
         "hints": [
-          "The ramps were still needed.",
-          "You may have felt it through your shoes."
+          "What would you want the others to do if you had won?",
+          "Can you go along with a result and still speak up?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "How did a slope at a street corner become the rule for a whole country? Put it in order.",
+        "items": [
+          {"text": "A few towns cut ramps for soldiers hurt in the war."},
+          {"text": "Students in Berkeley argue for ramps at a council meeting."},
+          {"text": "The council votes for ramps at fifteen corners."},
+          {"text": "A national law reaches much further."},
+          {"text": "Raised bumps are added so that blind people can feel the edge."}
+        ],
+        "hints": [
+          "Which came first, a good idea in one town or a push from a group?",
+          "What had to be in place before it could be repaired?"
         ]
       },
       {

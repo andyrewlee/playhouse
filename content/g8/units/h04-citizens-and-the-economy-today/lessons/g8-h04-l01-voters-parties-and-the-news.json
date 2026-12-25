@@ -131,7 +131,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 10,
     "screens": [
       {
         "type": "show",
@@ -150,141 +150,104 @@
       },
       {
         "type": "sort",
-        "say": "Is this a party, an interest group or the news?",
-        "bins": [
-          {
-            "text": "Party"
-          },
-          {
-            "text": "Interest group"
-          },
-          {
-            "text": "News"
-          }
-        ],
+        "say": "A town may close a street to cars on Saturdays. Who is speaking?",
+        "bins": [{"text": "Party"}, {"text": "Interest group"}, {"text": "News"}, {"text": "Citizen"}],
         "items": [
-          {
-            "text": "runs candidates for the town council",
-            "bin": 0
-          },
-          {
-            "text": "asks members to call officials about bike lanes",
-            "bin": 1
-          },
-          {
-            "text": "reports how the council voted",
-            "bin": 2
-          },
-          {
-            "text": "wants to win enough seats to govern",
-            "bin": 0
-          }
+          {"text": "\"The council voted 4 to 3 to wait until spring.\"", "bin": 2},
+          {"text": "\"We need people to run for the council.\"", "bin": 0},
+          {"text": "\"Bike Riders United asks you to call the council today.\"", "bin": 1},
+          {"text": "\"Vote for our three candidates on November 3.\"", "bin": 0},
+          {"text": "\"I live on that street, and I started a petition.\"", "bin": 3},
+          {"text": "\"Shop owners, send $10 to stop the plan.\"", "bin": 1}
         ],
         "hints": [
-          "Who puts names on the ballot?",
-          "An interest group pushes one concern. It doesn't run the town."
+          "Who puts names on the ballot? Who only wants one thing from whoever wins?",
+          "Who is telling you what happened, and not asking you to do anything?"
         ]
       },
       {
         "type": "choose",
-        "say": "You land on a website you don't know. What do fact checkers do first?",
+        "say": "A site called the American Sleep Council says that everyone needs a new mattress every two years. What is the best first move?",
         "options": [
-          {
-            "text": "Read the whole page slowly"
-          },
-          {
-            "text": "Leave it and look up who made it"
-          },
-          {
-            "text": "Check whether it looks modern"
-          }
-        ],
-        "answer": 1,
-        "hints": [
-          "A page can say anything about itself.",
-          "They open a new tab."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A web address ends in .org. What does that prove?",
-        "options": [
-          {
-            "text": "Very little"
-          },
-          {
-            "text": "That it is true"
-          },
-          {
-            "text": "That the government runs it"
-          }
-        ],
-        "answer": 0,
-        "hints": [
-          "Who is allowed to get a .org address?",
-          "Almost anyone can."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Which of these can a 14-year-old in the United States do?",
-        "options": [
-          {
-            "text": "Vote for president"
-          },
-          {
-            "text": "Serve on a jury"
-          },
-          {
-            "text": "Speak at a town meeting"
-          }
+          {"text": "Read the whole page and look for spelling mistakes."},
+          {"text": "See if the page has photos of doctors."},
+          {"text": "Open a new tab and find out who runs it."},
+          {"text": "Trust it, because it ends in .org."}
         ],
         "answer": 2,
         "hints": [
-          "Two of these have an age limit of 18 or more.",
-          "You can talk to your town council at any age."
+          "Can a page tell you anything that it likes about itself?",
+          "Who might gain if you bought a mattress every two years?"
         ]
       },
       {
         "type": "choose",
-        "say": "In November 2024, which group of citizens was most likely to vote?",
+        "say": "In the Stanford study, historians and top students did worse than fact checkers. What did they do differently?",
         "options": [
-          {
-            "text": "People aged 18 to 24"
-          },
-          {
-            "text": "People aged 65 and over"
-          },
-          {
-            "text": "Both the same"
-          }
+          {"text": "They didn't care whether the site was reliable."},
+          {"text": "They stayed on the page and studied how it looked."},
+          {"text": "They gave up after a few seconds."},
+          {"text": "They asked a friend for the answer."}
         ],
         "answer": 1,
         "hints": [
-          "Think back to the guess you made.",
-          "Nearly 75 of every 100 of them voted."
+          "What did the fact checkers do within seconds?",
+          "Where does a page's own logo come from? Who chose it?"
         ]
       },
       {
-        "type": "order",
-        "say": "Put these steps for checking a claim in order.",
-        "items": [
-          {
-            "text": "Notice the claim"
-          },
-          {
-            "text": "Look up who is behind it"
-          },
-          {
-            "text": "See what other sources say"
-          },
-          {
-            "text": "Decide, or say you can't tell yet"
-          }
-        ],
+        "type": "choose",
+        "say": "Of 100 older citizens in 2024, nearly 75 voted. Of 100 citizens aged 18 to 24, fewer than 50 did. A town has 2,000 people in each group. About how many more older voters were there, at least?",
+        "options": [{"text": "25"}, {"text": "250"}, {"text": "500"}, {"text": "1,500"}],
+        "answer": 2,
         "hints": [
-          "You can't decide first.",
-          "Find out who is talking before you compare."
+          "How many more is it for every 100 people?",
+          "How many hundreds are there in 2,000?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which of these can a 14-year-old do to change a town's plan? Tap every one.",
+        "options": [
+          {"text": "vote in the town election"},
+          {"text": "speak at a council meeting"},
+          {"text": "collect names on a petition"},
+          {"text": "serve on a jury"}
+        ],
+        "answer": [1, 2],
+        "hints": [
+          "Which of these have an age limit?",
+          "Which ones need only a voice, a pencil or time?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A paper reports, \"Crashes on Main Street rose from 6 to 11 in two years.\" You have checked it, and it's true. What should you still ask?",
+        "options": [
+          {"text": "whether the reporter has a car"},
+          {"text": "nothing, because a true number tells the whole story"},
+          {"text": "what happened in the years before, and on other streets"},
+          {"text": "whether the paper's page looks modern"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Who chose which two years to print?",
+          "What would tell you if this street is unusual?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A friend says, \"Everybody lies, so I don't believe any of it.\" What is the fairest reply?",
+        "options": [
+          {"text": "\"You're right. Nobody can know anything.\""},
+          {"text": "\"Just believe the side that you agree with.\""},
+          {"text": "\"Some of it's wrong, but there are quick ways to check.\""},
+          {"text": "\"Only believe what's printed on paper.\""}
+        ],
+        "answer": 2,
+        "hints": [
+          "Did the fact checkers give up?",
+          "What does a good reporter do after a mistake?"
         ]
       },
       {

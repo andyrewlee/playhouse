@@ -144,7 +144,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 10,
     "screens": [
       {
         "type": "show",
@@ -160,138 +160,104 @@
       },
       {
         "type": "sort",
-        "say": "Is it an external cost or an external benefit?",
-        "bins": [
-          {
-            "text": "External cost"
-          },
-          {
-            "text": "External benefit"
-          }
-        ],
+        "say": "Who outside the deal is touched, and how?",
+        "bins": [{"text": "External cost"}, {"text": "External benefit"}],
         "items": [
-          {
-            "text": "smoke drifting over a town",
-            "bin": 0
-          },
-          {
-            "text": "a neighbor's tree that shades you",
-            "bin": 1
-          },
-          {
-            "text": "a loud party next door",
-            "bin": 0
-          },
-          {
-            "text": "bees that help the next farm",
-            "bin": 1
-          }
+          {"text": "A truck route sends noise past a school.", "bin": 0},
+          {"text": "A neighbor keeps bees, and your apple tree gives more fruit.", "bin": 1},
+          {"text": "A family clears snow from the whole sidewalk.", "bin": 1},
+          {"text": "A farm's runoff fouls a town's river.", "bin": 0},
+          {"text": "A hotel's lights keep the whole street awake.", "bin": 0}
         ],
         "hints": [
-          "Is the person outside the deal better off or worse off?",
-          "Ask who would say thank you, and who would complain."
+          "Who made the deal, and who only lives with the result?",
+          "Are they better off or worse off?"
         ]
       },
       {
         "type": "choose",
-        "say": "What is a tariff?",
+        "say": "A tariff adds $15 to each of 200,000 imported lamps. Buyers pay all of it. It saves 300 jobs. What does each job cost the buyers?",
+        "options": [{"text": "$500"}, {"text": "$3,000"}, {"text": "$10,000"}, {"text": "$45,000"}],
+        "answer": 2,
+        "hints": [
+          "How much extra do all the buyers pay together?",
+          "How do you share that among 300 jobs?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "There was a tariff on washers but none on dryers, and yet dryers went up by about as much. What does this teach about predicting a policy?",
         "options": [
-          {
-            "text": "A tax on goods from other countries"
-          },
-          {
-            "text": "A ban on all trade"
-          },
-          {
-            "text": "A gift to shoppers"
-          }
+          {"text": "Look for effects on things that go with it."},
+          {"text": "The law must have named dryers by mistake."},
+          {"text": "Prices move at random, so don't try."},
+          {"text": "Tariffs always raise every price in the country."}
         ],
         "answer": 0,
         "hints": [
-          "It's collected when goods come into the country.",
-          "It usually makes imported things cost more."
+          "How do people usually buy these two machines?",
+          "What would a shop do if one of the pair cost more?"
         ]
       },
       {
-        "type": "choose",
-        "say": "After the 2018 tariff on washing machines, dryers cost more too. Why?",
-        "options": [
-          {
-            "text": "Dryers had a tariff as well"
-          },
-          {
-            "text": "Shops sell them in pairs at matching prices"
-          },
-          {
-            "text": "Dryers got better"
-          }
+        "type": "sort",
+        "say": "Can evidence settle it, or does it depend on what you value?",
+        "bins": [{"text": "Evidence can settle it"}, {"text": "It depends on values"}],
+        "items": [
+          {"text": "Is a town's way of life worth higher prices?", "bin": 1},
+          {"text": "Did washer prices rise after the tariff?", "bin": 0},
+          {"text": "Should the young or the old get the money first?", "bin": 1},
+          {"text": "How many people were hired?", "bin": 0},
+          {"text": "Did fewer cars enter downtown?", "bin": 0}
         ],
-        "answer": 1,
         "hints": [
-          "What do people often buy with a washer?",
-          "Shops spread the extra cost over both."
+          "Could you count it or measure it?",
+          "Could two people agree on every number and still answer differently?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which is the fairest way to describe someone who disagrees with you?",
+        "say": "Which sentence is the strongest case FOR a higher minimum wage, using the 2021 report?",
         "options": [
-          {
-            "text": "They haven't thought about it"
-          },
-          {
-            "text": "They want to hurt people"
-          },
-          {
-            "text": "They care most about a different good thing"
-          }
+          {"text": "Nobody at all would lose a job."},
+          {"text": "Shop owners are greedy and can afford it."},
+          {"text": "1.4 million jobs would be lost."},
+          {"text": "900,000 people would be lifted out of poverty."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Which of these are in the report?",
+          "Which one would a supporter want you to remember?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence would someone who opposes a tariff agree is a fair account of their view?",
+        "options": [
+          {"text": "\"They don't care about factory workers.\""},
+          {"text": "\"They haven't read the study.\""},
+          {"text": "\"They think buyers pay too much for each job saved.\""},
+          {"text": "\"They want other countries to win.\""}
         ],
         "answer": 2,
         "hints": [
-          "Which one would they agree with?",
-          "Most hard questions are between two good things."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Which question can evidence answer by itself?",
-        "options": [
-          {
-            "text": "Did prices go up after the tariff?"
-          },
-          {
-            "text": "Is a town's way of life worth higher prices?"
-          },
-          {
-            "text": "What matters most?"
-          }
-        ],
-        "answer": 0,
-        "hints": [
-          "Which one could you measure?",
-          "The other two depend on what you value."
+          "Would they nod, or would they be angry?",
+          "Which one gives a reason, and not an insult?"
         ]
       },
       {
         "type": "order",
-        "say": "Put the path of a law in Congress in order.",
+        "say": "Congress wants to change the national minimum wage. Put the steps in order.",
         "items": [
-          {
-            "text": "Someone writes a bill"
-          },
-          {
-            "text": "Both houses vote for it"
-          },
-          {
-            "text": "The president signs it"
-          },
-          {
-            "text": "It takes effect"
-          }
+          {"text": "A member writes a bill."},
+          {"text": "A committee studies it."},
+          {"text": "Both houses vote for the same bill."},
+          {"text": "The president signs it."},
+          {"text": "Employers begin to pay the new wage."}
         ],
         "hints": [
-          "It starts as an idea on paper.",
-          "The signature comes after the votes."
+          "What has to exist before anyone can vote?",
+          "Can the president sign something that only one house has passed?"
         ]
       },
       {
