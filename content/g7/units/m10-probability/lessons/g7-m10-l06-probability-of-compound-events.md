@@ -33,7 +33,7 @@ About 5 minutes.
 
 **Say:** "We'll roll both cubes 36 times. Every time your sum comes up you get a point, and the same for me. Want to change your pick before we start?"
 
-**Your child:** Often picks 12 ("biggest") or a favorite number. Ask "Why that one?" and write the reason down. Don't explain your pick yet.
+**Your child:** Often picks 12 ("biggest") or a favorite number. Ask "Why that one?" and write the reason down. Don't explain your pick yet. If yours wants 7 too, let them have it, take 5 for yourself, and ask "How many times will 7 win in 36 rolls? And my 5?"
 
 ### Step 2. Race: roll 36 times (10 min)
 

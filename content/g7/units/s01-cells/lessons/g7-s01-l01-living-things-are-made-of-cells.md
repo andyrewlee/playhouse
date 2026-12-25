@@ -58,7 +58,7 @@ About 10 minutes.
 
 **Say:** "Which of these do you think will be made of separate little parts, all fitted together? Why?"
 
-**Your child:** Often says the salt will, because "it's made of grains". Good thinking. Say, "Let's see whether one grain is made of smaller parts."
+**Your child:** Often says the salt will, because "it's made of grains". Good thinking. Say, "Let's see whether one grain is made of smaller parts." If yours picks the onion and leaf at once, ask "What would we have to see to prove you wrong?"
 
 ### Step 4. Test: look at all four (16 min)
 

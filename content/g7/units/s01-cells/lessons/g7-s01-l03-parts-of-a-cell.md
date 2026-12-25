@@ -46,7 +46,7 @@ About 15 minutes, some of it the evening before.
 
 **Say:** "Same potato, same knife, same day. One snaps. One bends like rubber. What did I do to it?"
 
-**Your child:** Usual guesses are "you cooked it" or "it's old". Say, "Neither one was cooked. What could you test to find out?" Let them feel, look and measure both.
+**Your child:** Usual guesses are "you cooked it" or "it's old". Say, "Neither one was cooked. What could you test to find out?" If they say "salt water", ask "How would you prove it?" Let them feel, look and measure both.
 
 ### Step 2. Plan: get the same thing to happen (6 min)
 

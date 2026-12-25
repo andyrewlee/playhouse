@@ -54,7 +54,7 @@
           { "type": "problem", "text": "What do unicellular and multicellular mean? Give one example of each.", "answer": "lines", "lines": 3 },
           { "type": "problem", "text": "In our test, what one thing was different between the bottles? Why did it have to be only one?", "answer": "lines", "lines": 2 },
           { "type": "problem", "text": "What gas filled the balloon, and where did it come from?", "answer": "lines", "lines": 2 },
-          { "type": "problem", "text": "Here are the results from another family. The numbers are centimeters around each balloon. What claim does this support? Use two numbers.", "visual": { "kind": "table", "rows": [["Bottle", "Start", "20 min", "40 min"], ["sugar", "0", "12", "21"], ["no sugar", "0", "0", "2"]] }, "answer": "lines", "lines": 3 },
+          { "type": "problem", "text": "Here are example results. The numbers are centimeters around each balloon. What claim does this support? Use two numbers.", "visual": { "kind": "table", "rows": [["Bottle", "Start", "20 min", "40 min"], ["sugar", "14", "18", "26"], ["no sugar", "14", "14", "15"]] }, "answer": "lines", "lines": 3 },
           { "type": "problem", "text": "Name two kinds of cell in your body and the job each one does. Why can't either live alone?", "answer": "lines", "lines": 3 },
           { "type": "problem", "text": "Draw one large square cell, and next to it the same area cut into four small cells. Mark every edge where food could get in. Which has more edge?", "answer": "space", "space": 1.8 },
           { "type": "problem", "text": "Luis says, \"A yeast cell is just a piece of a living thing, like a skin cell.\" Do you agree? Explain.", "answer": "lines", "lines": 3 },

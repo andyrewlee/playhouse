@@ -139,13 +139,13 @@ Put away the table and the reading. If your child gets stuck, let them move on a
 1. What do unicellular and multicellular mean? Give one example of each.
 2. In our test, what one thing was different between the bottles? Why did it have to be only one?
 3. What gas filled the balloon, and where did it come from?
-4. Here are the results from another family. Bottle with sugar: 0 cm around at the start, 12 cm at 20 minutes, 21 cm at 40 minutes. Bottle without sugar: 0, 0 and 2 cm. What claim does this support? Use two numbers.
+4. Here are example results, measured around each balloon. Bottle with sugar: 14 cm at the start, 18 cm at 20 minutes, 26 cm at 40 minutes. Bottle without sugar: 14, 14 and 15 cm. What claim does this support? Use two numbers.
 5. Name two kinds of cell in your body and the job each one does. Why can't either live alone?
 6. Draw one large square cell, and next to it the same area cut into four small cells. Mark every edge where food could get in. Which has more edge?
 7. Luis says, "A yeast cell is just a piece of a living thing, like a skin cell." Do you agree? Explain.
 8. A scientist finds a new pond creature made of 16 cells that all look alike and all do the same jobs. If you separate them, each one lives and makes a new group of 16. Is it more like yeast or more like you? Give a reason for each side.
 
-**Answer key:** 1. One cell (yeast, bacteria, slime mold); many cells (a person, a tree, a mushroom). 2. The sugar. Otherwise you couldn't tell which difference caused the result. 3. Carbon dioxide, made by the yeast as it used the sugar. 4. Yeast needs food (sugar) to make much gas: 21 cm with sugar against 2 cm without at 40 minutes. 5. Any two, such as muscle cells (pull) and red blood cells (carry oxygen). Each does one job and needs other cells for food, oxygen and protection. 6. The four small cells: they have the outer edge plus all the new edges between them, twice as much in all. 7. No. A yeast cell feeds, makes waste and makes new yeast on its own; a skin cell needs the rest of the body. 8. Like yeast: each cell can live alone and none is specialized. Like you: it is made of many cells living together. Accept either with a reason that uses the evidence.
+**Answer key:** 1. One cell (yeast, bacteria, slime mold); many cells (a person, a tree, a mushroom). 2. The sugar. Otherwise you couldn't tell which difference caused the result. 3. Carbon dioxide, made by the yeast as it used the sugar. 4. Yeast needs food (sugar) to make much gas: the balloon grew 12 cm with sugar and 1 cm without. 5. Any two, such as muscle cells (pull) and red blood cells (carry oxygen). Each does one job and needs other cells for food, oxygen and protection. 6. The four small cells: they have the outer edge plus all the new edges between them, twice as much in all. 7. No. A yeast cell feeds, makes waste and makes new yeast on its own; a skin cell needs the rest of the body. 8. Like yeast: each cell can live alone and none is specialized. Like you: it is made of many cells living together. Accept either with a reason that uses the evidence.
 
 ## If your child needs more support
 

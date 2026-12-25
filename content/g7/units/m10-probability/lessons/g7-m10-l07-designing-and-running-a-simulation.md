@@ -32,7 +32,7 @@ About 10 minutes.
 
 **Say:** "Do you agree with Bao? What would 'certain' mean here?"
 
-**Your child:** Many agree: "5 times 20 is 100." Ask "Could all 5 chests be empty? Is that impossible?" Most decide it's possible, so the chance can't be 1. "Then what is it? Counting every way 5 chests can go is hard. Let's act it out."
+**Your child:** Many agree: "5 times 20 is 100." Ask "Could all 5 chests be empty? Is that impossible?" Most decide it's possible, so the chance can't be 1. "Then what is it? Counting every way 5 chests can go is hard. Let's act it out." If yours works out about 0.67 at once, write it down and let the slips check it.
 
 ### Step 2. Design: tool, trial, success (8 min)
 

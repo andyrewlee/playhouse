@@ -70,7 +70,7 @@ Run for 3 minutes. Count the finished, correct proteins.
 
 **Say:** "For each one, will we make fewer proteins, none, or the wrong ones? Where will the trouble show up?"
 
-**Your child:** Many expect C to be the mildest, since "it's only two items". Write it down. You will come back to it.
+**Your child:** Many expect C to be the mildest, since "it's only two items". Write it down. You will come back to it. If yours is sure of all three, ask for a number: "Exactly how many proteins will we get in A?"
 
 ### Step 4. Test: break one part at a time (15 min)
 
