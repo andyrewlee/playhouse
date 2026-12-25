@@ -10,8 +10,9 @@ A reader who can say "this paragraph is about the ink" can skim, find facts fast
 
 ## Prep
 
-About 7 minutes.
+About 4 minutes if you print the cards, 11 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-r02-l02-cards-to-cut.pdf), or write them by hand.
 - An umbrella.
 - Four strips of paper for the hook. Write one sentence on each: "An octopus squirts dark ink." "An octopus turns sandy brown on sand." "An octopus slips through tiny cracks." "Sharks and seals eat octopuses."
 - Five index cards: write "How an octopus stays safe" on one, and Color, Squeeze, Ink, Arms on the other four.

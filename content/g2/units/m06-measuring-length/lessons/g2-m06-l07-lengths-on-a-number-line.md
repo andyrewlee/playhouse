@@ -10,8 +10,9 @@ A number line is a ruler without the units, so this lesson ties the whole unit t
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-m06-l07-cards-to-cut.pdf), or write them by hand.
 - Tape sheets of paper end to end into a strip at least 2 feet long, or use adding machine tape.
 - On one sheet, draw four lines for Step 1: the real ruler laid on the page from 0 to 6; a number line from 3 to 9 with equal spaces; a number line marked 0, 10, 20, 30, 40 with equal spaces; and "Teddy's line" from 0 to 6, with 0, 1 and 2 crowded close and 3 to 6 spread wide.
 - A 12-inch ruler, crayons, a pencil and a small toy for hopping.

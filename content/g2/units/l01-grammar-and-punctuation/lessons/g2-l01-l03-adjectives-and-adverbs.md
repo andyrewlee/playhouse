@@ -10,8 +10,9 @@ Describing words turn a plain sentence into a picture: "The dog ran" becomes "Th
 
 ## Prep
 
-About 6 minutes.
+About 4 minutes if you print the cards, 7 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-l01-l03-cards-to-cut.pdf), or write them by hand.
 - Write 6 adjective cards: soft, loud, slow, quiet, careful, happy.
 - Write 6 adverb cards to match: softly, loudly, slowly, quietly, carefully, happily.
 - Write 5 action cards: walk to the door, clap, eat a cracker, close a book, wave.

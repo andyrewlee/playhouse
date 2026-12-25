@@ -10,8 +10,9 @@ These four teams are in words your child meets every day: out, about, house, fou
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-f01-l04-cards-to-cut.pdf), or write them by hand.
 - Hide a coin under the doormat. Write the treasure note on paper: "Go owt the door. Look doun under the mat. Find a coyn!"
 - Four team cards in big letters: ou, ow, oi, oy.
 - Word cards: out, loud, cloud, house, mouse, shout, round, found, cow, now, how, down, town, brown, owl, clown, coin, oil, boil, soil, point, join, boy, toy, joy, enjoy, plus three that say long o: snow, grow, show.

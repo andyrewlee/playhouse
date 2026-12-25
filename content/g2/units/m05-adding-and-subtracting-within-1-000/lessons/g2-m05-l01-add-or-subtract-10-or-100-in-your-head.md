@@ -12,6 +12,7 @@ Jumping by 10 and 100 in your head is the engine inside every strategy in this u
 
 About 10 minutes, once.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-m05-l01-cards-to-cut.pdf), or write them by hand.
 - Raid the coin jar: about 10 one-dollar bills (or paper slips marked $1), 15 dimes and 10 pennies. If you are short on dimes, cut paper circles and write 10¢ on them.
 - Put 3 dollars, 4 dimes and 5 pennies in a bowl before your child sits down. That is 345 cents.
 - Write these numbers on index cards, one per card: 345, 462, 538, 650, 750, 821, 298, 395, 803, 607.

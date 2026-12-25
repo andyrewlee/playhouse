@@ -10,8 +10,9 @@ Good writers pick the exact word. "Maya hurled the ball" tells you how hard and 
 
 ## Prep
 
-About 8 minutes.
+About 7 minutes if you print the cards, 8 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-l02-l07-cards-to-cut.pdf), or write them by hand.
 - On index cards, write: toss, throw, hurl, whisper, say, shout, thin, slender, skinny, scrawny, annoyed, angry, furious, nibble, eat, gobble.
 - Tape a long strip of paper along a wall or a table edge for a word line. Write "a little" at one end and "a lot" at the other.
 - A soft ball, or a pair of rolled-up socks, and a couch cushion to throw at.

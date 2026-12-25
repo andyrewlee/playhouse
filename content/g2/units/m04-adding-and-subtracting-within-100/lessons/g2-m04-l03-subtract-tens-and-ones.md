@@ -12,6 +12,7 @@ Subtraction uses the same idea as addition: tens with tens, ones with ones. Star
 
 About 6 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-m04-l03-cards-to-cut.pdf), or write them by hand.
 - Gather 9 dimes and 9 pennies. If you don't have coins, use 9 tens strips and 9 ones squares and call them dimes and pennies.
 - Put a sticky note that says "35 cents" on a small thing to "sell," such as a pencil sharpener, an eraser or a toy car.
 - For the game, a second set of 9 dimes and 9 pennies (or strips and squares), and 16 index cards with these prices in cents: 11, 12, 13, 14, 21, 22, 23, 24, 31, 32, 33, 34, 41, 42, 43, 51.

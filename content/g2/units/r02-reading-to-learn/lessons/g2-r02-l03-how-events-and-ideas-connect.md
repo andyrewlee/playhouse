@@ -10,8 +10,9 @@ Water rises because the sun warms it; an old way of sending mail ends because a 
 
 ## Prep
 
-About 9 minutes.
+About 5 minutes if you print the cards, 9 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-r02-l03-cards-to-cut.pdf), or write them by hand.
 - A clear glass full of ice cubes and a little cold water, on a dry towel. Set it out 5 minutes before you start and don't mention it. If the air at home is very dry and no drops come, breathe on the glass: your breath has water vapor in it too.
 - Eight index cards. Water cycle: Sun warms water, Evaporates, Condenses into drops, Cloud, Rain or snow falls. Pony Express: Mail is slow, Pony Express starts, Telegraph finished.
 - A long piece of yarn or string, cut into 8 pieces, and tape.

@@ -10,8 +10,9 @@ With five prefixes, your child can now take apart a large number of the long wor
 
 ## Prep
 
-About 5 minutes.
+About 4 minutes if you print the cards, 5 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-f02-l02-cards-to-cut.pdf), or write them by hand.
 - Write twelve base word cards: like, agree, appear, obey, read, place, spell, match, school, heat, cut, pay.
 - Write three new prefix cards, dis-, mis- and pre-, and find the un- and re- cards from the last lesson.
 - On a sheet of paper, write four words in a square: misplace, dish, preheat, disagree.

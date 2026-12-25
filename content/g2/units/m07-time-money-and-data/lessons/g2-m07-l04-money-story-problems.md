@@ -10,8 +10,9 @@ Money stories are the same add-to, take-from and compare problems your child sol
 
 ## Prep
 
-About 15 minutes, once.
+About 12 minutes if you print the cards, 15 if you write them, once.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-m07-l04-cards-to-cut.pdf), or write them by hand.
 - Cut play bills from paper and write the value on each: ten $1, four $5, two $10 and one $20. Have a real dollar bill out to look at if you have one.
 - The coin bowl from lesson 3.
 - Price tags on index cards for 6 small toys or snacks: three in cents (25¢, 40¢, 65¢) and three in dollars ($3, $6, $9). Make one more that says "ice pop 65¢". For Dollar Store Budget, add five more dollar tags: $1, $2, $4, $5 and $8.

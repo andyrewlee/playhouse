@@ -10,8 +10,9 @@ Second graders meet many words in books that nobody has ever said to them, and m
 
 ## Prep
 
-About 6 minutes.
+About 3 minutes if you print the cards, 6 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-l02-l01-cards-to-cut.pdf), or write them by hand.
 - On a sticky note, write: "Please keep the dog out of my zibble. I just planted tomatoes and beans in it." Stick it on the fridge or the back door before your child comes in.
 - Write these sentences on index cards, one per card: "Eggs are fragile, so carry them with both hands or they will crack." "After the long hike, Dad was exhausted and fell asleep on the couch." "Leo was frantic, but his sister stayed calm." "The soup was scalding, so hot that it burned my tongue." "Grandpa grows citrus, such as lemons, oranges and limes." "The spelling test was a piece of cake. I knew every word."
 - On four more cards, draw a sign for each kind of clue: an equals sign (meaning), three dots (examples), two arrows pointing apart (opposite) and a forward arrow (what happens next).

@@ -10,8 +10,9 @@ Seeing one array two ways is a big idea in disguise: it is why 3 × 4 and 4 × 3
 
 ## Prep
 
-About 15 minutes, mostly for the game cards.
+About 9 minutes if you print the cards, 15 if you write them, mostly for the game cards.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-m02-l05-cards-to-cut.pdf), or write them by hand.
 - Set out the muffin pan from the last lesson (or a drawing of 3 rows of 4) with a button in each cup, and a stuffed animal to play Teddy.
 - Draw three 5 by 5 grids on paper.
 - Get two crayons of different colors and a spare sheet of paper for covering.

@@ -22,6 +22,7 @@ People disagree about how much to collect and what to spend it on. That is norma
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-h01-l03-cards-to-cut.pdf), or write them by hand.
 - 40 pennies and a jar or bowl. The lesson uses 20, and the game uses them all.
 - 10 buttons or small toys, one for each family in town.
 - 8 cards with prices, written out from Step 3.

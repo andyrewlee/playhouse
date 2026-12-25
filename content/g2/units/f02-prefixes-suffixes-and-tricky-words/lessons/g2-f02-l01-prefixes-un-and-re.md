@@ -12,6 +12,7 @@ Second grade books are full of long words, and many of them are short words your
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-f02-l01-cards-to-cut.pdf), or write them by hand.
 - Cut index cards in half and write twelve base word cards: lock, pack, tie, safe, kind, zip, do, fill, tell, read, paint, play.
 - Write two prefix cards in a different color: un- and re-.
 - Write four trap cards: uncle, under, ready, real. What's left after the un or re (cle, der, ady, al) isn't a word.

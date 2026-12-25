@@ -18,8 +18,9 @@ Your child's test may bring a surprise. The seedlings in the dark will probably 
 
 ## Prep
 
-About 10 minutes, **four or five days before Day 1**. Then leave about a week between Day 1 and Day 2. Today will offer Day 2 sooner; leave it unticked. Meanwhile, teach lesson 2 from its own page, and tick its days there, under "We did this".
+About 9 minutes if you print the cards, 10 if you write them, **four or five days before Day 1**. Then leave about a week between Day 1 and Day 2. Today will offer Day 2 sooner; leave it unticked. Meanwhile, teach lesson 2 from its own page, and tick its days there, under "We did this".
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-s02-l01-cards-to-cut.pdf), or write them by hand.
 - Plant 8 radish seeds in each of three clear cups, on damp cotton or in potting soil. Keep all three together, and damp, until most have sprouted. Bean or cress seeds work too. If white fuzz grows on the cotton or the soil, it's too wet: start that cup again.
 - Tape, a marker, a tablespoon, and a cupboard that stays dark.
 - A few spare seeds for Step 1.

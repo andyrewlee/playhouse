@@ -12,6 +12,7 @@ Most real sums need a trade, and this is where many children start following a r
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-m05-l03-cards-to-cut.pdf), or write them by hand.
 - Set out the paper place-value pieces and the mat. You need about 15 ones and 15 tens strips, since trades need extras.
 - Draw a line down the mat between the places if it doesn't have one, so a pile of 10 or more stands out.
 - Write on a sheet of paper: "Food drive: Monday 458 cans, Tuesday 276 cans. Goal: 700 cans."

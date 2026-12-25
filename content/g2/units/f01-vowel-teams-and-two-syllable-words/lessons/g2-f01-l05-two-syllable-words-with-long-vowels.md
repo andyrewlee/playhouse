@@ -10,8 +10,9 @@ In first grade your child split words like napkin and basket, where both vowels 
 
 ## Prep
 
-About 10 minutes.
+About 6 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-f01-l05-cards-to-cut.pdf), or write them by hand.
 - Nine small cards: rain, bow, sail, boat, mail, box, coat, snow, man.
 - Word strips, one word per strip of paper: mistake, inside, explain, escape, complete, fifteen.
 - Word cards in big letters: invite, complain, reptile, subway, highway, seaweed, daydream, sunshine.

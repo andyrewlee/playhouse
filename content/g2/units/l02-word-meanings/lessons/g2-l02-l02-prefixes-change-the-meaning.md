@@ -10,8 +10,9 @@ In the foundations unit your child learned to read words with these prefixes. No
 
 ## Prep
 
-About 8 minutes.
+About 7 minutes if you print the cards, 8 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-l02-l02-cards-to-cut.pdf), or write them by hand.
 - Write one prefix on each of five clothespins (or on five sticky-note flags): un, dis, re, pre, mis. On a scrap of paper, write the meanings: un and dis, not or the opposite; re, again or back; pre, before; mis, wrongly.
 - Cut twelve strips of paper about the size of a bookmark. Write one base word on the right half of each strip, leaving room on the left for a clothespin: happy, tell, kind, fill, like, agree, heat, spell, read, lock, safe, paint.
 - On four index cards, write: unlock, retie, uncle, preheat.

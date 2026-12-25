@@ -12,6 +12,7 @@ In grade 1 your child read clocks to the hour and half hour. Now every number th
 
 About 15 minutes the first time. The clock gets used all unit.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-m07-l01-cards-to-cut.pdf), or write them by hand.
 - Make a paper plate clock: write 12, 3, 6 and 9 first, then fill in the other numbers evenly. Cut a short hand and a long hand from cereal-box card and join them at the center with a brass fastener, or push a pushpin through into an eraser behind the plate. Leave the rim blank: your child labels it in Step 2.
 - 12 small sticky notes (cut big ones in half) and a marker.
 - 16 index cards for Time Match. You can make them together on Day 2.

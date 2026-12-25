@@ -10,8 +10,9 @@ Not every vowel team says a letter's name. Some of the most common words in seco
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-f01-l03-cards-to-cut.pdf), or write them by hand.
 - A spoon and a book. They are the key words for the two oo sounds.
 - A pad of sticky notes and a marker.
 - Team cards in big letters: oo, au, aw.

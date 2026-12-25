@@ -12,6 +12,7 @@ Could, would, because and friend turn up on almost every page of a second grade 
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-f02-l06-cards-to-cut.pdf), or write them by hand.
 - Write this note on a sheet of paper, leaving blanks as shown: "C___d you come ag__n on Sunday? My fr__nd's dog d__s tricks bec__se it is so smart. Love, Grandma." Sprinkle a few drops of water on it so it looks rained on.
 - Write each tricky word on its own index card in big letters: could, would, should, does, been, friend, again, because, once, laugh.
 - Find or make the eight first grade tricky word cards: said, was, of, they, have, come, one, there.

@@ -10,8 +10,9 @@ In first grade your child compared two-digit numbers by the tens first. Three-di
 
 ## Prep
 
-About 10 minutes, once.
+About 9 minutes if you print the cards, 10 if you write them, once.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-m03-l06-cards-to-cut.pdf), or write them by hand.
 - From the pantry, pick two boxes or bags whose weights in grams are three-digit numbers, ideally where the bigger-looking box weighs less (puffy cereal is great for this). Write each weight on a sticky note on its box. The lesson uses 425 and 340 as examples; use your own.
 - Make three sign cards: >, = and <. Write the words under each: "is greater than", "is equal to", "is less than".
 - Write these pairs on index cards, one number per card: 836 and 863, 482 and 489, 709 and 690, 530 and 530.

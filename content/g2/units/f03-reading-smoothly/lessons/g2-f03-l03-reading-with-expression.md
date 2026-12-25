@@ -10,8 +10,9 @@ Expression is the sound of understanding. When your child's voice rises at a que
 
 ## Prep
 
-About 5 minutes.
+About 3 minutes if you print the cards, 6 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-f03-l03-cards-to-cut.pdf), or write them by hand.
 - Copy the reading passage below in big print.
 - Make three end mark cards: a big period, question mark and exclamation mark.
 - Have a highlighter or crayon for marking clues.

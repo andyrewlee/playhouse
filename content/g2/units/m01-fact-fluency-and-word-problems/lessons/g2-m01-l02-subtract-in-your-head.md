@@ -10,8 +10,9 @@ Counting back by ones is slow, and children often count the starting number and 
 
 ## Prep
 
-About 5 minutes.
+About 4 minutes if you print the cards, 6 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-m01-l02-cards-to-cut.pdf), or write them by hand.
 - Write 0 to 20 on 21 sticky notes or squares of paper, one number each. Stick them in a line on the floor, a small step apart, with 10 in a different color or circled. The line can turn a corner.
 - Write 13 - 9 large on a sheet of paper and keep it face down.
 - Have 20 dried beans, a cup, paper and a pencil ready.

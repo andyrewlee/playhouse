@@ -10,8 +10,9 @@ In first grade your child read endings on words that don't change, like jumping 
 
 ## Prep
 
-About 10 minutes.
+About 7 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-f02-l04-cards-to-cut.pdf), or write them by hand.
 - On a sheet of paper, write this note in big print: "Our bunny was hoping all over the yard. I am hopping for snow tomorrow."
 - Cut 15 small paper squares for letter tiles and write one on each: h, o, p, p, e, b, a, k, c, r, y, i, and three ending tiles, -ing, -ed and -es.
 - Have a pencil and paper for writing words.

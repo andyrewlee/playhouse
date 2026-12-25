@@ -12,6 +12,7 @@ Children often stay quiet when they don't understand, and then the rest of the t
 
 About 7 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-w02-l02-cards-to-cut.pdf), or write them by hand.
 - Read The Baker's Talk once yourself and notice the three places where you'll stop.
 - Three index cards, one question kind on each: "Clear it up: What do you mean by...? Could you say that another way?", "Find out more: Who? What? Where? When? How many?", "Go deeper: Why? How does it work? What would happen if...?"
 - An apron or a hat for playing the baker.

@@ -12,6 +12,7 @@ Hearing "six hundred eight" and writing 6008 is one of the most common mistakes 
 
 About 15 minutes, once.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-m03-l04-cards-to-cut.pdf), or write them by hand.
 - Make a number word list on one sheet: one to nineteen, then twenty, thirty, forty, fifty, sixty, seventy, eighty, ninety, then hundred and thousand. Underline forty: it's the one most often misspelled.
 - Write two pretend pizza receipts on scraps of paper: one says Order 406, the other Order 460.
 - Write 20 numbers on index cards for the game: 473, 608, 519, 950, 342, 804, 530, 715, 1,000, 260, 906, 417, 380, 702, 655, 190, 811, 304, 570, 999.

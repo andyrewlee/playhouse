@@ -10,8 +10,9 @@ Children tell stories about the past all day long: what they did at the park, wh
 
 ## Prep
 
-About 6 minutes.
+About 4 minutes if you print the cards, 6 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-l01-l02-cards-to-cut.pdf), or write them by hand.
 - A cracker or small cookie on a plate, and a stuffed animal to be the suspect.
 - Write 12 verb cards, one word per card: sit, sat, hide, hid, tell, told, run, ran, eat, ate, go, went.
 - Write 2 cards: myself, ourselves.

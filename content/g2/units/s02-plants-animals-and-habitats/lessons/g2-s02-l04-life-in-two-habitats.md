@@ -18,8 +18,9 @@ Scientists use the word **diversity** for how many different *kinds* of living t
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-s02-l04-cards-to-cut.pdf), or write them by hand.
 - Two pieces of string, each tied into a loop about as wide as your child's arms can spread.
 - Choose two places close to each other that aren't alike: a sunny patch of grass and a shady corner under a bush or beside a log. A park or a sidewalk with one tree works too.
 - A clipboard or stiff card, a pencil, and a plain spoon for turning over leaves.

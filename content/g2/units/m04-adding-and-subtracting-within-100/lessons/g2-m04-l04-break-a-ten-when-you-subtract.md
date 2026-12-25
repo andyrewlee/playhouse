@@ -10,8 +10,9 @@ Breaking a ten is the move that makes all of subtraction work, here and later wi
 
 ## Prep
 
-About 8 minutes.
+About 7 minutes if you print the cards, 8 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-m04-l04-cards-to-cut.pdf), or write them by hand.
 - Put out 9 tens strips, about 20 ones squares, the place-value mat and a pair of scissors.
 - Find a stuffed animal to be Teddy. On a sheet of paper, write Teddy's homework: 52 - 27 = 35.
 - For the game, write these 12 problems on index cards, one per card: 42 - 17, 57 - 23, 70 - 34, 68 - 25, 81 - 46, 63 - 28, 95 - 41, 54 - 39, 76 - 32, 60 - 18, 89 - 56, 45 - 19.

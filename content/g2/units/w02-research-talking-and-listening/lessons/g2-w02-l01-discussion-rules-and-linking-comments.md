@@ -12,6 +12,7 @@ In grade 1 your child added on to one person's idea. Grade 2 asks for a real gro
 
 About 6 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-w02-l01-cards-to-cut.pdf), or write them by hand.
 - A large card or sheet of paper with "Our talk rules" written at the top and space below.
 - Four index cards, each with one linking starter: "I agree with ___ because...", "I disagree with ___ because...", "That connects to what ___ said about...", "___ said ___ and ___ said ___, so I think...".
 - A talking object, such as a wooden spoon.

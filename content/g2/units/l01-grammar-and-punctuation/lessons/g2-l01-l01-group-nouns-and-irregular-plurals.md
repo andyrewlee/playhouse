@@ -10,8 +10,9 @@ Group nouns give your child one tidy word for a whole crowd of things. Irregular
 
 ## Prep
 
-About 8 minutes.
+About 5 minutes if you print the cards, 8 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-l01-l01-cards-to-cut.pdf), or write them by hand.
 - Write four sticky notes: bunch, stack, pile, family.
 - Check the kitchen for groups to label: bananas or grapes, a stack of plates or bowls, a pile of mail or towels, and a picture of a family, yours or one in a book.
 - Write 8 pair cards, both words on one card with a line between them: foot / feet, tooth / teeth, goose / geese, man / men, child / children, mouse / mice, fish / fish, sheep / sheep.

@@ -12,6 +12,7 @@ This lesson puts the unit's array work to use. A story makes your child decide w
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-m02-l06-cards-to-cut.pdf), or write them by hand.
 - Gather 12 stuffed animals, toy cars or action figures. If you have fewer, use cushions or folded towels as "seats" and buttons as people.
 - Put 25 buttons in a bowl.
 - Write six order cards on index cards: 8 cookies, 10 cookies, 12 cookies, 15 cookies, 16 cookies, 20 cookies.

@@ -10,8 +10,9 @@ A word is only really known when your child can tie it to something real. Knowin
 
 ## Prep
 
-About 8 minutes.
+About 6 minutes if you print the cards, 8 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-l02-l06-cards-to-cut.pdf), or write them by hand.
 - A lemon wedge on a small plate, covered with a napkin.
 - A tasting plate with four or five small bites, such as an orange slice, a cracker, a raisin, a pickle slice and a spoon of yogurt. Check for allergies first.
 - A paper bag with three or four things to touch: a cotton ball, a pinecone or a stiff brush, a smooth stone and a strip of tape folded sticky side out.

@@ -10,8 +10,9 @@ This is where place value earns its keep. When 8 ones and 5 ones make 13 ones, 1
 
 ## Prep
 
-About 8 minutes.
+About 6 minutes if you print the cards, 8 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-m04-l02-cards-to-cut.pdf), or write them by hand.
 - Cut 2 cups off an egg carton so it has exactly 10 cups. This is the ten-cup carton: when every cup holds a square, it is a ten.
 - Put out 9 tens strips, about 20 ones squares and the place-value mat.
 - Write four problems in the four corners of a sheet of paper: 26 + 13, 38 + 45, 29 + 54, 40 + 43.

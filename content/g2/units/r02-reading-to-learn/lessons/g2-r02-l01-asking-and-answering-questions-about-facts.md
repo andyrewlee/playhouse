@@ -12,6 +12,7 @@ A child who comes to a science text with a real question reads like someone look
 
 About 8 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-r02-l01-cards-to-cut.pdf), or write them by hand.
 - A jar of honey with its label, or a honey bear bottle. If you have none, a picture of a beehive in a book works.
 - Six index cards. Write one question word on each in big letters: Who, What, Where, When, Why, How.
 - A pad of sticky notes and a pencil.

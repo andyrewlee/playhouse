@@ -10,8 +10,9 @@ Understanding that people can want different things for good reasons is a big st
 
 ## Prep
 
-About 5 minutes.
+About 4 minutes if you print the cards, 5 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-r01-l04-cards-to-cut.pdf), or write them by hand.
 - Read The Last Pancake aloud to yourself once, trying a voice for each character.
 - Set three chairs around the table. Write Nora, Sam and Dad on three index cards and tape one to each chair.
 - Put a paper plate in the middle of the table: the last pancake.

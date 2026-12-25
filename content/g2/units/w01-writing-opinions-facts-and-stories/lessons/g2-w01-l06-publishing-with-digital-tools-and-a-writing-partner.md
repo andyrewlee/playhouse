@@ -10,8 +10,9 @@ A real reader makes a child care about every sentence. Grade 2 asks for more too
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-w01-l06-cards-to-cut.pdf), or write them by hand.
 - A reader who lives far away, such as a grandparent, who can get your email.
 - Your child's Saturday note from lesson 1, edited with the editor's window from lesson 5, and a quick drawing to go with it.
 - A simple writing program, text set large, signed in by you. Turn off automatic word changes and anything that shares by itself.

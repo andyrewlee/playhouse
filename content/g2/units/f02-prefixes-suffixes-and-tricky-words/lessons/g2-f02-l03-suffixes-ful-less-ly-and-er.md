@@ -10,8 +10,9 @@ In first grade your child learned the endings -s, -ed and -ing. Suffixes work th
 
 ## Prep
 
-About 5 minutes.
+About 4 minutes if you print the cards, 7 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-f02-l03-cards-to-cut.pdf), or write them by hand.
 - Write help in big letters on a strip of paper, with room to stick notes after it and before it.
 - Write sticky notes for the help family: -ful, -less, -er, -ing, -s and un-.
 - Write base word cards: help, care, thank, play, end, sleep, slow, soft, quick, sad, teach, paint, farm, sing, tall.

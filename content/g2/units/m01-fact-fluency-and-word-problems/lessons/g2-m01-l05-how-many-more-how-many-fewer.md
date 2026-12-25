@@ -12,6 +12,7 @@ Compare stories are the hardest one-step problems in the early grades. The trick
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-m01-l05-cards-to-cut.pdf), or write them by hand.
 - Pour a small bowl of cereal, crackers or dried beans (about 30 pieces).
 - Set out paper and a pencil.
 - Find a stuffed animal to play Teddy, who makes a mistake in Step 4.

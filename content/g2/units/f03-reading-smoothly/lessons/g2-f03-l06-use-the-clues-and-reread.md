@@ -10,8 +10,9 @@ Some words can't be read from the letters alone: only the sentence tells you whe
 
 ## Prep
 
-About 5 minutes.
+About 3 minutes if you print the cards, 5 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-f03-l06-cards-to-cut.pdf), or write them by hand.
 - Copy the reading passage below in big print.
 - Write "wind" by itself on a sticky note for the hook.
 - Write four two-way word pairs on index cards, one sentence on each side: "I read every night." / "I read that book yesterday." "The wind is strong." / "Wind the string." "There is a tear in my shirt." / "A tear ran down his face." "Please close the door." / "Sit close to me."

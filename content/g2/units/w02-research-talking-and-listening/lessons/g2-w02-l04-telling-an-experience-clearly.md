@@ -10,8 +10,9 @@ Your child tells what happened every day: to a coach after practice, to a doctor
 
 ## Prep
 
-About 7 minutes.
+About 6 minutes if you print the cards, 7 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-w02-l04-cards-to-cut.pdf), or write them by hand.
 - Read the two recounts once yourself. Practice Recount 1 in a fast, mumbly voice and Recount 2 in a clear one.
 - Trace your hand on paper and label it: thumb "Who and where", pointer "First", middle "Next", ring "Then", pinky "Last", palm "How I felt". This is the recount hand.
 - Pick an outing from the last month your child remembers well, and a ticket, leaf or photo from it if you have one.

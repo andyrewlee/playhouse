@@ -12,6 +12,7 @@ In grade 1 your child answered questions about stories. In grade 2 the questions
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-r01-l01-cards-to-cut.pdf), or write them by hand.
 - Read The Missing Whale Book yourself once.
 - Make a mystery bag: put a sock, two crayons, a puzzle piece and a dog treat into a paper bag or pillowcase. A cracker can stand in for the dog treat.
 - Write one question word on each of six index cards: Who, What, Where, When, Why, How.

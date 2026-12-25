@@ -10,8 +10,9 @@ Second grade books are full of words that differ only in the vowel: plan and pla
 
 ## Prep
 
-About 10 minutes.
+About 7 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-f01-l01-cards-to-cut.pdf), or write them by hand.
 - A baseball cap or any hat, and a bath towel.
 - Three sticky notes: write cap on one and a big e on another. Write t on the third; it is the door.
 - 24 word cards in big letters: hop, hope, plan, plane, cut, cute, kit, kite, got, go, shed, she, him, hi, rain, ran, boat, bat, strip, stripe, shelf, black, grain, grin.

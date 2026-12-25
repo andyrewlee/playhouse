@@ -10,8 +10,9 @@ In grade 1 your child listed facts about a topic. Grade 2 asks your child to gro
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-w01-l02-cards-to-cut.pdf), or write them by hand.
 - A food box or package with facts on the side, such as a cereal box or a seed packet.
 - Copy or print Honeybees: Busy Helpers (below) in large type.
 - Fold a sheet of paper into 4 boxes and label them Introduction, Point 1, Point 2, Conclusion.

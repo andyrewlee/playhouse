@@ -12,6 +12,7 @@ Children often believe a bigger number always means longer. This lesson shows it
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-m06-l03-cards-to-cut.pdf), or write them by hand.
 - Measure a cutting board, tray or placemat yourself, once in inches and once in centimeters. Write each number on its own sticky note with no unit (for example 12 and 30).
 - A 12-inch ruler with inches and centimeters, and a measuring tape.
 - 10 large paper clips and 20 small ones.

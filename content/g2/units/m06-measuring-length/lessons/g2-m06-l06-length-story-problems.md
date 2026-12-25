@@ -12,6 +12,7 @@ This lesson puts the unit to work: your child adds and subtracts within 100 to a
 
 About 10 minutes, mostly cutting string.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-m06-l06-cards-to-cut.pdf), or write them by hand.
 - Cut a piece of string or yarn exactly 30 inches long. Then cut 8 inches off the end and hide that small piece in your pocket. Write "30 inches" on a sticky note.
 - Two ribbons or strings, about 24 inches and 35 inches long, with their lengths on sticky notes.
 - A measuring tape, scissors and tape.

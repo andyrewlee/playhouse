@@ -12,6 +12,7 @@ A graph is only useful if you can ask it questions. These are the same kinds of 
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-m07-l07-cards-to-cut.pdf), or write them by hand.
 - On grid paper, draw a bar graph titled "Our Favorite Games" with a scale from 0 to 10 counting by ones and four bars: tag 7, cards 4, puzzles 9, ball 6. Make the squares big enough to hold a piece of cereal.
 - A small bowl of round cereal pieces or dried beans, about 30.
 - A strip of paper about as long as the graph is wide, for lining up bar tops.

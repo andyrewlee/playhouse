@@ -10,8 +10,9 @@ Many long words are short words in disguise. A child who sees act inside action 
 
 ## Prep
 
-About 8 minutes.
+About 7 minutes if you print the cards, 8 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-l02-l03-cards-to-cut.pdf), or write them by hand.
 - Building bricks (LEGO, Duplo or wooden blocks) and masking tape or small sticky notes to label them. Label one big brick help. Label small bricks er, ful, less, un, ing, ed.
 - On index cards, write four root words, one per card: help, play, add, act. On more cards, write family words: helper, helpful, helpless, unhelpful, player, playful, replay, playground, adding, addition, additional, actor, action, acting, react.
 - Write this sentence on paper: "We need additional chairs because more friends are coming."

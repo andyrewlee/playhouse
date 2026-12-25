@@ -16,8 +16,9 @@ We have Ruby's own memory, told when she was grown. She saw the crowd and though
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-h03-l03-cards-to-cut.pdf), or write them by hand.
 - A cardboard box or a big book to stand up as a screen.
 - A metal spoon, a towel and a bunch of keys.
 - Two sheets of paper and two pencils.

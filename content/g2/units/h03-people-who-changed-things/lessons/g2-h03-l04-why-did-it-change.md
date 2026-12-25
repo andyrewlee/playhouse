@@ -18,8 +18,9 @@ Four women went to court as well. In November 1956 the Supreme Court said that t
 
 ## Prep
 
-About 10 minutes.
+About 6 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-h03-l04-cards-to-cut.pdf), or write them by hand.
 - A cup of water, a few ice cubes and a dry dish towel.
 - 20 coins or buttons and a jar.
 - 6 index cards, and a marker. The game Reason Detectives needs 12 more.

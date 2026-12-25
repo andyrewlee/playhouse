@@ -10,8 +10,9 @@ The Grade 2 standard is the first to ask for two-step problems, and they're a bi
 
 ## Prep
 
-About 5 minutes.
+About 4 minutes if you print the cards, 5 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-m01-l06-cards-to-cut.pdf), or write them by hand.
 - Find a shoebox or a small box to be a bus.
 - Count out 40 dried beans or pennies to be riders, and keep 40 more for the game.
 - Fold a sheet of paper into three boxes for a comic, and have a pencil ready.

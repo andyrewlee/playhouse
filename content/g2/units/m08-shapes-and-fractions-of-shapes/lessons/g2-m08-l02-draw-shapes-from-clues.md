@@ -12,6 +12,7 @@ Naming a shape someone else drew is one skill. Drawing a shape from a descriptio
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-m08-l02-cards-to-cut.pdf), or write them by hand.
 - Make dot paper: on 2 sheets, use a ruler to draw rows of dots 1 inch apart, about 6 rows of 6.
 - Write six clue cards on index cards: "3 angles", "5 angles", "6 sides", "4 sides, all the same length", "a triangle with 2 sides the same length", "a quadrilateral that is not a square or a rectangle".
 - Cut 4 straws to the same length, about 3 inches.

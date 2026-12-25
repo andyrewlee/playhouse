@@ -10,8 +10,9 @@ By the end of Grade 2, the standard asks your child to know all these sums from 
 
 ## Prep
 
-About 10 minutes, once.
+About 5 minutes if you print the cards, 10 if you write them, once.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-m01-l03-cards-to-cut.pdf), or write them by hand.
 - Make 28 fact cards on index cards with a marker: every fact where both numbers are 3 or more, bigger number first (3 + 3, 4 + 3, 4 + 4, 5 + 3... up to 9 + 9). Fact on the front, sum on the back.
 - Write four "free" facts on scrap paper, one each: 0 + 7, 1 + 8, 2 + 6, 3 + 9.
 - Label two small boxes, envelopes or zip bags **Know it** and **Learning**. The lesson calls them boxes.

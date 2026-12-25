@@ -10,8 +10,9 @@ When context clues and word parts aren't enough, a glossary or dictionary settle
 
 ## Prep
 
-About 8 minutes.
+About 7 minutes if you print the cards, 8 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-l02-l05-cards-to-cut.pdf), or write them by hand.
 - A beginning or children's dictionary (a library has them). Without one today, use the sample page in Step 2.
 - Sticky notes. Write a, f, m and s on four of them.
 - Busy Bees, below, which has its own glossary, or a nonfiction book with a glossary.

@@ -18,8 +18,9 @@ Clubs, companies and families also make rules. The difference is who has to foll
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-h01-l01-cards-to-cut.pdf), or write them by hand.
 - 10 small toys, blocks with faces or buttons. These are the townspeople.
 - A blanket or rug, with a strip of paper or a scarf across the middle as a river.
 - A flat book, box lid or ruler to be the bridge.

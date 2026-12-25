@@ -10,8 +10,9 @@ Adding a list of numbers is everyday math: scores over three games, money from t
 
 ## Prep
 
-About 10 minutes, most of it counting beans.
+About 8 minutes if you print the cards, 10 if you write them, most of it counting beans.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-m04-l06-cards-to-cut.pdf), or write them by hand.
 - Count dried beans (or dry pasta) into three cups: 26 in one, 35 in another, 14 in the third. Write each number on a sticky note on its cup. Set out an empty bowl.
 - Keep about 150 more beans in a bag for the game, and three more cups.
 - Put out 9 tens strips, about 25 ones squares and the place-value mat.

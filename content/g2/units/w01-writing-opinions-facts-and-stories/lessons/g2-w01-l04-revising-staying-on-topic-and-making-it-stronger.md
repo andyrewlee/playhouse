@@ -10,8 +10,9 @@ Real writers almost never get it right the first time. Learning early that a fir
 
 ## Prep
 
-About 10 minutes.
+About 4 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-w01-l04-cards-to-cut.pdf), or write them by hand.
 - Write four sentences on paper strips, one per strip: "We packed peanut butter sandwiches." "My cousin likes trucks." "The water was so cold my toes went numb!" "And then we went home."
 - Copy or print both versions of The Snow Fort (below) in large type.
 - Your child's true story from lesson 3. Copy it onto a fresh sheet, starting each sentence on a new line, so it can be cut into strips and the real one stays whole.

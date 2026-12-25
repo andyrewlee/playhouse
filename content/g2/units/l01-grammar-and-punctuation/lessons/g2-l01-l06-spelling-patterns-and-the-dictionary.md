@@ -10,8 +10,9 @@ Grade 2 writers want to use bigger words than they can spell from memory. Patter
 
 ## Prep
 
-About 8 minutes.
+About 7 minutes if you print the cards, 8 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-l01-l06-cards-to-cut.pdf), or write them by hand.
 - Find a beginning dictionary or children's dictionary. A library has them. If you have none today, use a printed word list in ABC order and get a dictionary this week.
 - Write 6 pattern cards: dge, ge, tch, ch, oi, oy.
 - Write 4 word cards for the hook: badge, fudge, cage, bridge.

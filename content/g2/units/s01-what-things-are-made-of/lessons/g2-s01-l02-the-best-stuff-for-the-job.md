@@ -20,6 +20,7 @@ Real choices nearly always have a **trade-off**, which means giving up some of o
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-s01-l02-cards-to-cut.pdf), or write them by hand.
 - A clear cup or jar, a rubber band that fits around it, a teaspoon and a bowl of water.
 - Two squares, big enough to cover the cup with some to spare, of each of these: paper towel, cotton cloth (an old T-shirt), foil, baking or wax paper, and plastic bag.
 - A small toy person or animal.

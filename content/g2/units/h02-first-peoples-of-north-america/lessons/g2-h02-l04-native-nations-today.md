@@ -20,6 +20,7 @@ They kept asking for the river back. In 1992 Congress agreed. By 2014 the dams w
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-h02-l04-cards-to-cut.pdf), or write them by hand.
 - A baking tray or shallow tub, and a jug of water.
 - Modeling clay, foil or damp sand to make a dam.
 - About 10 small paper fish or beans.

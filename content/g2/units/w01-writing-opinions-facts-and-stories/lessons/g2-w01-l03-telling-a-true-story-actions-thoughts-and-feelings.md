@@ -10,8 +10,9 @@ In grade 1 your child told events in order. Grade 2 asks your child to slow down
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-w01-l03-cards-to-cut.pdf), or write them by hand.
 - Copy or print The Big Pancake Flip (below) in large type.
 - The day before, ask your child to find a small object that holds a memory: a shell, a ribbon, a ticket stub, a rock from a walk. Have one of your own too.
 - Fold a sheet of paper into 3 boxes and label them Beginning, Middle, End.

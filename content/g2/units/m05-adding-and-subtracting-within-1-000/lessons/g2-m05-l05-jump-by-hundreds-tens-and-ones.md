@@ -10,8 +10,9 @@ The written methods from lessons 2 to 4 work on any numbers, but they are slow f
 
 ## Prep
 
-About 5 minutes.
+About 4 minutes if you print the cards, 5 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-m05-l05-cards-to-cut.pdf), or write them by hand.
 - Make a road on the floor: a long strip of masking tape, or sheets of paper taped end to end, about 2 meters long. Find a toy car.
 - Write 298 on one sticky note and 703 on another. Keep a few blank sticky notes handy.
 - Write on paper: 356 + 230, 523 - 140, 586 - 243, 602 - 395.

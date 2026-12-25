@@ -12,6 +12,7 @@ A recording gives your child a real audience: a grandparent far away, a cousin a
 
 About 7 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-w02-l05-cards-to-cut.pdf), or write them by hand.
 - Read Puddle Day and Nora and the Night Sounds aloud once yourself.
 - Open the voice recorder on your phone or tablet and try it. Check where recordings are saved and that the app doesn't share them by itself. You hold the device and press the buttons; your child speaks.
 - Fold a sheet of paper into a 4-page booklet. Have your child's recount plan from lesson 4 (the recount hand) nearby.

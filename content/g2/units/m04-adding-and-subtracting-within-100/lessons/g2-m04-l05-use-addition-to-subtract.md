@@ -12,6 +12,7 @@ Addition and subtraction are two ways of looking at the same three numbers. When
 
 About 8 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-m04-l05-cards-to-cut.pdf), or write them by hand.
 - A tape measure that reaches at least 100 inches (most retractable ones do). Pull out about 70 inches and tape it flat to the floor or a table.
 - Two sticky notes to mark numbers on the tape.
 - Paper for open number lines and a pencil.

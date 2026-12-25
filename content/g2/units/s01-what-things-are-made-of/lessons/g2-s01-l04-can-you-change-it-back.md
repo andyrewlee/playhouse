@@ -22,6 +22,7 @@ A new color, a new smell or smoke are clues that something new has been made.
 
 About 15 minutes, some of it the day before.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-s01-l04-cards-to-cut.pdf), or write them by hand.
 - **The day before:** freeze a few ice cubes. **Adult only:** boil an egg for 10 minutes and chill it.
 - Three small zip bags that seal well: one with an ice cube, one with a teaspoon of butter pressed flat, one empty.
 - A slice of bread and a toaster. **Adult only:** you work the toaster.

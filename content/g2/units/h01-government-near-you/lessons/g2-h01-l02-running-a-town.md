@@ -20,6 +20,7 @@ Being in charge of something comes with a **responsibility**: a job others are c
 
 About 10 minutes, with a little cutting.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-h01-l02-cards-to-cut.pdf), or write them by hand.
 - A large sheet of paper and a marker. Draw 8 streets, like a tic-tac-toe grid with extra lines.
 - A toy truck or a small box to be the plow.
 - Cotton balls, torn tissue or paper scraps for snow, enough to cover each street.

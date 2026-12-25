@@ -24,6 +24,7 @@ A few words: use the nation's own name whenever you can. "Native American", "Ame
 
 About 10 minutes, and one thing **the day before**.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-h02-l01-cards-to-cut.pdf), or write them by hand.
 - **The day before:** Fill a deep jar or pot with sand or garden soil. Pour in water until it is damp all the way down, and tip out any extra. Leave it uncovered in a sunny window or in front of a fan.
 - A pencil or chopstick, and a few seeds, dried beans or popcorn kernels.
 - A big bowl of water and a piece of foil.

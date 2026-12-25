@@ -10,8 +10,9 @@ In first grade your child learned ai, ay, ee, ea and oa. These six teams finish 
 
 ## Prep
 
-About 10 minutes.
+About 7 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-f01-l02-cards-to-cut.pdf), or write them by hand.
 - A paper bag holding a necktie, a bowl, a glue stick, a flashlight and a screw from the toolbox.
 - Six team cards in big letters: igh, ie, ow, oe, ue, ew. Make a second set of six for the game.
 - 24 word cards: night, light, high, right, pie, tie, lie, snow, grow, show, bowl, toe, hoe, goes, blue, glue, true, clue, new, flew, chew, grew, few, drew.

@@ -24,6 +24,7 @@ The shapes matter to people and animals. Rain runs down off high land and gather
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-s03-l01-cards-to-cut.pdf), or write them by hand.
 - A big blanket or sheet, and things to go under it: two pillows, a few books, a rolled-up towel, a box.
 - A small toy person, and a marble or small ball. Keep marbles away from little ones.
 - Five slips of paper that say *mountain, hill, valley, plain, canyon*.

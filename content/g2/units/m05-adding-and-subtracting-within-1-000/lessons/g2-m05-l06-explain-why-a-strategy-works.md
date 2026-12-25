@@ -10,8 +10,9 @@ Getting the right answer is half the standard; the other half is knowing why. A 
 
 ## Prep
 
-About 5 minutes.
+About 3 minutes if you print the cards, 5 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-m05-l06-cards-to-cut.pdf), or write them by hand.
 - Write four sums on four index cards: 298 + 145, 300 + 143, 145 + 298, 300 + 145.
 - Set out the paper place-value pieces, a ruler and a strip of paper about as long as your finger.
 - Write on paper: 503 - 298, 561 - 237 = 324, and Max's sum 375 + 248 = 513.

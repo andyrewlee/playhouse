@@ -12,6 +12,7 @@ Estimating builds a feel for how big each unit really is. A child who knows a do
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-m06-l04-cards-to-cut.pdf), or write them by hand.
 - A wooden spoon or a large serving spoon. Measure it yourself in centimeters and keep the number secret.
 - A 12-inch ruler with inches and centimeters, a measuring tape, and a meter stick (or a tape with 100 centimeters marked in painter's tape).
 - A sheet of printer paper and a book.

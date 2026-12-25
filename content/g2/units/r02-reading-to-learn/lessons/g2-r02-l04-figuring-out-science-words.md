@@ -12,6 +12,7 @@ Every science book brings new words, and a reader can't stop to ask a grown-up e
 
 About 6 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-r02-l04-cards-to-cut.pdf), or write them by hand.
 - Six index cards: migrate, hibernate, burrow, store, camouflage, make it through.
 - A crayon for starring words in the text, and a blanket.
 - Three strips of paper. Write one clue kind on each: "after or", "after a comma", "next sentences".

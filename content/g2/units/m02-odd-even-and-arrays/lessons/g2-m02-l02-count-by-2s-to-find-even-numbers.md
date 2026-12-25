@@ -10,8 +10,9 @@ Pairing works, but it is slow for 19 things. Counting by 2s is the faster way, a
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-m02-l02-cards-to-cut.pdf), or write them by hand.
 - Draw a number path on a long strip of paper: 21 boxes in a row, numbered 0 to 20.
 - Line up the family's shoes by the front door, or gather 7 pairs of shoes in a heap.
 - Put about 25 buttons or dried beans in a bowl.

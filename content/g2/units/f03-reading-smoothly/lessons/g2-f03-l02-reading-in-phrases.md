@@ -10,8 +10,9 @@ By second grade, most words are no longer a puzzle, but reading can still sound 
 
 ## Prep
 
-About 5 minutes.
+About 4 minutes if you print the cards, 5 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-f03-l02-cards-to-cut.pdf), or write them by hand.
 - Copy the reading passage below in big print, with space between the lines so you can draw under them.
 - Write the story's first sentence on its own strip of paper for the hook.
 - Have a pencil for scoops and a tally, and an index card or bookmark to slide under each line.

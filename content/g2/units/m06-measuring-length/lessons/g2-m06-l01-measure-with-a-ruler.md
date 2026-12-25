@@ -12,6 +12,7 @@ In grade 1 your child measured with paper clips laid end to end. A ruler is the 
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-m06-l01-cards-to-cut.pdf), or write them by hand.
 - A 12-inch ruler with inches on one edge and centimeters on the other. Find its 0 line: many rulers have a blank strip before it.
 - About 15 paper clips, all the same size.
 - A strip of thin card from a cereal box, about 12 inches long and 2 inches wide.
