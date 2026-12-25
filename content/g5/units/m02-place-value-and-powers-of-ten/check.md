@@ -11,7 +11,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains their thinking.
 - Play the items in the order below. It mixes the skills on purpose.
 - **Ready to move on:** 7 or more of items 1 to 9 marked Got it, and no standard with two or more of its items marked Not yet. For any standard that is not there yet, use that item's "If not yet" game (it is with the unit check in the app) for about a week, then check just that standard again on a new day.
-- **Item 10 is for your child to do alone.** [Print its page](/printables/g5/printables/checks/g5-m02-on-your-own.pdf), hand it over with a pencil, and don't help. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
+- **Item 10 is for your child to do alone.** [Print its page](/printables/g5/printables/checks/g5-m02-on-your-own.pdf), hand it over with a pencil, and don't help. Reading it aloud is fine, as often as they ask. It can wait for another day. It's harder than the rest on purpose, because public tests ask for whole problems like this one, worked alone with the reasons written down. It doesn't count toward moving on. If it's marked Not yet, go back to the lesson it names and try it again in two weeks.
 
 ## The check
 
