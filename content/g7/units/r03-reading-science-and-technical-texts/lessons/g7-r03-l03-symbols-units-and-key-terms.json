@@ -70,7 +70,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 9,
     "parentIntro": "Read What the Numbers on a Battery Mean together first. Keep it nearby, so your child can look back. Your child decodes symbols and units, picks the science meaning of everyday words, multiplies volts by amps and works with the prefix milli-.",
     "screens": [
       {
@@ -79,74 +79,89 @@
         "show": {"text": "V  A  W  mAh  Wh  Hz  ~"}
       },
       {
-        "type": "choose",
-        "say": "In the article, what does V on a battery stand for and measure?",
-        "options": [
-          {"text": "Volts: the push that drives current around a circuit"},
-          {"text": "Volume: how big the battery is"},
-          {"text": "Value: how much the battery costs"}
+        "type": "place",
+        "say": "Match each symbol with what it tells you.",
+        "items": [
+          {"text": "V"},
+          {"text": "A"},
+          {"text": "W"},
+          {"text": "mAh"}
         ],
+        "spots": [{"text": "how much charge flows each second"}, {"text": "how much it can hold"}, {"text": "how hard it pushes"}, {"text": "how fast energy is used"}],
+        "answer": [2, 0, 3, 1],
+        "hints": [
+          "Which word goes with each letter: volts, amps, watts or milliamp-hours?",
+          "Which section of the article uses the word \"push\"? Which uses \"capacity\"?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A D battery and an AAA battery both say 1.5 V. How are they different?",
+        "options": [{"text": "The D pushes harder."}, {"text": "The AAA has more current in it."}, {"text": "They aren't different at all."}, {"text": "The D can keep pushing for longer."}],
+        "answer": 3,
+        "hints": [
+          "What does the number on both of them measure?",
+          "What does the bigger one have more of inside?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A charger gives 9 V at 2 A. How many watts is that?",
+        "options": [{"text": "4.5 W"}, {"text": "11 W"}, {"text": "18 W"}, {"text": "92 W"}],
+        "answer": 2,
+        "hints": [
+          "Which two symbols combine to make watts?",
+          "Does the article add them, divide them or multiply them?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A lamp uses 250 mA. In theory, how long could a 5,000 mAh power bank run it?",
+        "options": [{"text": "20 hours"}, {"text": "2 hours"}, {"text": "125 hours"}, {"text": "1,250 hours"}],
         "answer": 0,
         "hints": [
-          "Find the section called V is for volts. What is voltage?",
-          "The article says voltage is the push. Which choice says that?"
-        ],
-        "praise": "Yes. You found the definition right after the symbol."
+          "What does the h at the end of mAh stand for?",
+          "How many times does 250 fit into 5,000?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A power bank says 30,000 mAh with 3.7-volt cells. May it fly in the U.S. without special permission?",
+        "options": [{"text": "Yes. 30,000 is under the limit."}, {"text": "Yes. It is about 30 Wh."}, {"text": "No. No power bank may fly."}, {"text": "No. It is about 111 Wh."}],
+        "answer": 3,
+        "hints": [
+          "How many amp-hours is 30,000 mAh?",
+          "What do you get when you multiply that by the volts, and how does it compare with 100?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Is each sentence using the word's science meaning from the article, or an everyday meaning?",
-        "bins": [{"text": "Science meaning, as in the article"}, {"text": "Everyday meaning"}],
+        "say": "Which meaning does each sentence use?",
+        "bins": [{"text": "Electricity"}, {"text": "Everyday or another science"}],
         "items": [
-          {"text": "The current through the flashlight bulb is 0.5 amps.", "bin": 0},
-          {"text": "A 9-volt battery holds six cells.", "bin": 0},
-          {"text": "We read about current events at breakfast.", "bin": 1},
-          {"text": "The concert hall was filled to capacity.", "bin": 1}
+          {"text": "The current is 2 amps.", "bin": 0},
+          {"text": "Six cells add up to 9 volts.", "bin": 0},
+          {"text": "The capacity is 10,000 mAh.", "bin": 0},
+          {"text": "The current pulled the raft downstream.", "bin": 1},
+          {"text": "A skin cell is tiny.", "bin": 1},
+          {"text": "The stadium was filled to capacity.", "bin": 1}
         ],
         "hints": [
-          "Does the sentence talk about electricity, circuits or batteries?",
-          "Current events and a full concert hall aren't about electric charge. Which sentences are?"
-        ],
-        "praise": "Good sorting. The same word can have an exact job in a science text."
+          "Is the sentence about a battery or a circuit?",
+          "If not, what does the word mean there?"
+        ]
       },
       {
         "type": "choose",
-        "say": "A charger supplies 5 V at 2 A. Using the article, how much power does it deliver?",
-        "options": [{"text": "7 W"}, {"text": "10 W"}, {"text": "10 Wh"}],
+        "say": "A plug says INPUT 120 V ~ 60 Hz. What do the last two symbols tell you?",
+        "options": [{"text": "The current flows one way for 60 hours."}, {"text": "The current reverses direction, 60 cycles each second."}, {"text": "The plug can hold 60 volts."}, {"text": "It uses 60 watts of power."}],
         "answer": 1,
         "hints": [
-          "The article says to multiply volts by amps to get watts.",
-          "5 × 2 = 10. Is power measured in W or Wh?"
-        ],
-        "praise": "Right. 5 V × 2 A = 10 W, and W is the unit for power."
+          "What does the wavy line stand for?",
+          "What is Hz short for, and what does it count?"
+        ]
       },
-      {
-        "type": "choose",
-        "say": "The prefix milli- means one thousandth. How many milliamps make 1 amp?",
-        "options": [{"text": "100 mA"}, {"text": "1,000,000 mA"}, {"text": "1,000 mA"}],
-        "answer": 2,
-        "hints": [
-          "How many millimeters make 1 meter?",
-          "If each milliamp is one thousandth of an amp, how many do you need for a whole amp?"
-        ],
-        "praise": "Exactly. 1,000 mA = 1 A, just like 1,000 mm = 1 m."
-      },
-      {
-        "type": "choose",
-        "say": "A power bank is rated 10,000 mAh. In theory, how long could it supply 2,000 mA?",
-        "options": [{"text": "2 hours"}, {"text": "5 hours"}, {"text": "20 hours"}],
-        "answer": 1,
-        "hints": [
-          "Milliamp-hours means milliamps times hours.",
-          "10,000 ÷ 2,000 = ?"
-        ],
-        "praise": "Yes. The article uses the same example: 2,000 mA for 5 hours."
-      },
-      {
-        "type": "done",
-        "say": "You cracked the code on batteries and chargers!",
-        "offscreen": "Find three labels at home with symbols or units on them. Decode each one for your grown-up, and say which clue helped you."
-      }
+      {"type": "done", "say": "You cracked the code on batteries and chargers.", "offscreen": "Find three labels at home with symbols or units on them. Decode each one for your grown-up, and say which clue helped you."}
     ]
   }
 }

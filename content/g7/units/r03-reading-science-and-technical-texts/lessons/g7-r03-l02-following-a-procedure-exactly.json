@@ -76,7 +76,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 9,
     "parentIntro": "Do the yeast experiment from lab card 1 first. Your child puts the setup steps in order, spots vague instructions, predicts what a changed step does and works out a heart rate the way lab card 2 says.",
     "screens": [
       {
@@ -86,82 +86,87 @@
       },
       {
         "type": "order",
-        "say": "Put these steps from lab card 1 in the right order.",
+        "say": "Put these steps from lab card 1 in order.",
         "items": [
-          {"text": "Pour 1 packet of yeast into each bottle."},
-          {"text": "Add 1 level tablespoon of sugar to bottle A only."},
-          {"text": "Pour 1 cup of warm water into each bottle."},
-          {"text": "Swirl each bottle gently for 10 seconds."},
-          {"text": "Immediately stretch a balloon over each bottle and start the timer."}
+          {"text": "Label the bottles."},
+          {"text": "Stretch the balloons."},
+          {"text": "Pour in the yeast."},
+          {"text": "Add sugar to one bottle."},
+          {"text": "Pour in the warm water."},
+          {"text": "Swirl gently."}
         ],
         "hints": [
-          "The yeast and sugar go in before the water. Which comes first?",
-          "The balloon goes on last, right after mixing. Why can't it go on before the water?"
-        ],
-        "praise": "Right. You followed the card's order, which keeps the gas from escaping."
+          "What wakes the yeast up? Should it go in early or late?",
+          "What do you want to have ready before any gas is made?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why does step 8 say \"Immediately\"?",
+        "options": [{"text": "The water would get too hot."}, {"text": "The balloon would lose its stretch."}, {"text": "The sugar would sink to the bottom."}, {"text": "Gas would escape before the balloon could catch it."}],
+        "answer": 3,
+        "hints": [
+          "What does yeast start to do once it has water and food?",
+          "Where does that gas go if the bottle is open?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You put sugar and also an extra packet of yeast in bottle A. Balloon A grows more. What can you conclude?",
+        "options": [{"text": "Sugar made the difference."}, {"text": "You can't tell which change made the difference."}, {"text": "Extra yeast made the difference."}, {"text": "Bottle B's yeast was dead."}],
+        "answer": 1,
+        "hints": [
+          "How many things are different between the two bottles now?",
+          "What would you need to keep the same to be sure?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Which instructions are precise enough to follow exactly, and which are too vague?",
-        "bins": [{"text": "Precise"}, {"text": "Too vague"}],
+        "say": "What would each mistake do to the test?",
+        "bins": [{"text": "No gas, or very little"}, {"text": "Gas is made, but the test is unfair"}],
         "items": [
-          {"text": "Add 1 level tablespoon of sugar to bottle A only.", "bin": 0},
-          {"text": "Count the beats for exactly 15 seconds.", "bin": 0},
-          {"text": "Add some warm water.", "bin": 1},
-          {"text": "Measure the balloons every so often.", "bin": 1}
+          {"text": "Boiling water in both bottles", "bin": 0},
+          {"text": "No water in either bottle", "bin": 0},
+          {"text": "A heaping spoon of sugar in B by mistake", "bin": 1},
+          {"text": "Balloon A read ten minutes after balloon B", "bin": 1},
+          {"text": "A bigger bottle for A than for B", "bin": 1}
         ],
         "hints": [
-          "Ask of each one: how much, how long, or how hot?",
-          "Some and every so often don't give a number. Which ones do?"
-        ],
-        "praise": "Nice. Precise steps give an amount, a unit and a time."
+          "Is the yeast alive, wet and able to work?",
+          "If gas is made, is sugar still the only difference?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Rafael used water straight from the kettle. What does lab card 1 tell you will happen?",
-        "options": [
-          {"text": "The yeast dies, so little or no gas is made and the balloon stays flat."},
-          {"text": "The balloon fills faster because yeast likes heat."},
-          {"text": "Nothing changes, because the water cools down."}
-        ],
+        "say": "The string reaches a point a little past 26 cm, much closer to 26 than to 26.5. What do you record?",
+        "options": [{"text": "26 cm"}, {"text": "26.5 cm"}, {"text": "27 cm"}, {"text": "About 26 and a bit"}],
         "answer": 0,
         "hints": [
-          "Find the Safety section. What does it say about water hotter than 140°F?",
-          "If the yeast is killed, can it make carbon dioxide?"
-        ],
-        "praise": "Yes. The card warns that very hot water kills yeast, so the procedure's temperature really matters."
+          "Which marks does step 10 let you use?",
+          "Which of those marks is the string nearest to?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why does bottle B get no sugar?",
-        "options": [
-          {"text": "Because there was only enough sugar for one bottle."},
-          {"text": "So we can see what yeast does without sugar, with everything else the same."},
-          {"text": "So bottle B's balloon will pop."}
-        ],
-        "answer": 1,
-        "hints": [
-          "The card's question is: does yeast need sugar to make gas?",
-          "To know the sugar made the difference, what do you compare bottle A to?"
-        ],
-        "praise": "Exactly. Bottle B is the control."
-      },
-      {
-        "type": "choose",
-        "say": "Following lab card 2, you count 17 beats in 15 seconds. What is your heart rate?",
-        "options": [{"text": "17 beats per minute"}, {"text": "32 beats per minute"}, {"text": "68 beats per minute"}],
+        "say": "Someone counts 16, 18 and 17 beats in three 15-second counts. What is the average heart rate?",
+        "options": [{"text": "17 beats per minute"}, {"text": "51 beats per minute"}, {"text": "68 beats per minute"}, {"text": "204 beats per minute"}],
         "answer": 2,
         "hints": [
-          "Step 5 says what to do with your count. What is it?",
-          "17 × 4 = ?"
-        ],
-        "praise": "Right. 17 × 4 = 68 beats per minute, just as step 5 says."
+          "What does each 15-second count have to be multiplied by, and why?",
+          "After you add the three rates, what does the last step tell you to do?"
+        ]
       },
       {
-        "type": "done",
-        "say": "You read with your hands and followed every step exactly!",
-        "offscreen": "Find a recipe at home. Read it all first, box every amount and time, then make it with your grown-up following the steps exactly."
-      }
+        "type": "choose",
+        "say": "Which step could a stranger follow and get the same result as you?",
+        "options": [{"text": "Heat the milk until it is nice and warm."}, {"text": "Stir in 2 level tablespoons of cocoa for 30 seconds."}, {"text": "Stir in some cocoa."}, {"text": "Let it sit for a while, then drink it."}],
+        "answer": 1,
+        "hints": [
+          "Which words could mean different things to different people?",
+          "Which step answers \"how much\" and \"how long\"?"
+        ]
+      },
+      {"type": "done", "say": "You read with your hands and followed every step exactly.", "offscreen": "Find a recipe at home. Read it all first, box every amount and time, then make it with your grown-up following the steps exactly."}
     ]
   }
 }

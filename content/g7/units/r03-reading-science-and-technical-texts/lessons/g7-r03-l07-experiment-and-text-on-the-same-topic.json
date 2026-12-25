@@ -189,7 +189,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 9,
     "parentIntro": "Do the drops from day 1 and read Do Heavy Things Fall Faster? first. Your child sorts what came from the experiment, the text or both, decides which source best answers which question and explains a surprising result with the text.",
     "screens": [
       {
@@ -201,135 +201,82 @@
       },
       {
         "type": "sort",
-        "say": "Where did you learn each thing: from your drops, from the text, or from both?",
-        "bins": [
-          {
-            "text": "Only the experiment"
-          },
-          {
-            "text": "Both"
-          },
-          {
-            "text": "Only the text"
-          }
-        ],
+        "say": "Where could you learn each one?",
+        "bins": [{"text": "Only from the drops"}, {"text": "Only from the text"}, {"text": "From both"}],
         "items": [
-          {
-            "text": "A sheet lying on top of a book rides down with it.",
-            "bin": 0
-          },
-          {
-            "text": "A crumpled sheet and a book land together.",
-            "bin": 1
-          },
-          {
-            "text": "Heavy and light balls of the same size land together.",
-            "bin": 1
-          },
-          {
-            "text": "On the Moon, a hammer and a feather fell together.",
-            "bin": 2
-          },
-          {
-            "text": "A falling object gains about 9.8 meters per second every second.",
-            "bin": 2
-          }
+          {"text": "A sheet on top of a book rides down with it.", "bin": 0},
+          {"text": "What one thud sounds like", "bin": 0},
+          {"text": "What happens where there is no air", "bin": 1},
+          {"text": "How much speed a falling object gains each second", "bin": 1},
+          {"text": "A flat sheet falls slowly.", "bin": 2},
+          {"text": "A heavy ball and a light ball land together.", "bin": 2}
         ],
         "hints": [
-          "Could you have seen it in your kitchen? Does the text also say it?",
-          "The Moon and exact speeds were out of reach for your drops. What did you see that the text never mentions?"
-        ],
-        "praise": "Nice. You know what each source gave you."
+          "Could you see it or hear it at home?",
+          "Does the text say it too?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Your flat sheet fell slower than the book. What does the text say explains it?",
-        "options": [
-          {
-            "text": "The book is heavier, so it falls faster."
-          },
-          {
-            "text": "Air resistance slows the sheet because it has a large surface for its weight."
-          },
-          {
-            "text": "Gravity is weaker on paper."
-          }
-        ],
+        "say": "You crumple the sheet and drop it again. It now lands with the book. What does this rule out?",
+        "options": [{"text": "That air slows things down"}, {"text": "That the sheet was slow because it was light"}, {"text": "That gravity pulls on paper"}, {"text": "That shape matters"}],
         "answer": 1,
         "hints": [
-          "Find The real reason for the feather.",
-          "When you crumpled the same sheet, the weight stayed the same. What changed?"
-        ],
-        "praise": "Right. The text explains what the experiment showed."
+          "Did crumpling change the weight?",
+          "What did it change?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which question can only the text answer, not your kitchen experiment?",
-        "options": [
-          {
-            "text": "What happens to a hammer and a feather with no air at all?"
-          },
-          {
-            "text": "Does a crumpled sheet land with a book?"
-          },
-          {
-            "text": "Does a sheet on top of a book stay on?"
-          }
-        ],
+        "say": "Two boxes have the same size and shape. One is empty and one is full of books. From a tall building, the full one lands a little sooner. What explains it?",
+        "options": [{"text": "Air slows the empty box more, because it has less weight for its surface."}, {"text": "Gravity speeds up heavy things more."}, {"text": "The empty box was dropped first."}, {"text": "The text is wrong about weight."}],
         "answer": 0,
         "hints": [
-          "Which one needs a place with no air?",
-          "Can you take the air out of your kitchen?"
-        ],
-        "praise": "Exactly. The text brings you the Moon test, which no kitchen can."
+          "Is there air in the way?",
+          "Both push the same amount of air aside. Which one has less weight to push with?"
+        ]
       },
       {
         "type": "choose",
-        "say": "A heavy stack of coffee filters lands before a single filter. What's the best explanation, using the text?",
-        "options": [
-          {
-            "text": "It proves heavier things always fall faster, so the text is wrong."
-          },
-          {
-            "text": "The single filter was dropped from higher up."
-          },
-          {
-            "text": "Same shape, but the stack is heavier for its surface, so air resistance slows it less."
-          }
-        ],
+        "say": "Which question can't you answer with drops in a kitchen?",
+        "options": [{"text": "Does crumpled paper fall faster than flat paper?"}, {"text": "Do a coin and a spoon land together?"}, {"text": "Would a feather keep up with a hammer with no air?"}, {"text": "Does a sheet stay on top of a falling book?"}],
         "answer": 2,
         "hints": [
-          "Is there air in your kitchen?",
-          "The text says air resistance depends on size and shape. Compare the surface each one has for its weight."
-        ],
-        "praise": "Yes. The text's no-difference rule is for when there is no air."
+          "Which one needs something your kitchen doesn't have?",
+          "How did the people in the text get rid of air?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why might watching the Apollo 15 video convince someone more than reading about it?",
-        "options": [
-          {
-            "text": "Because videos are always right."
-          },
-          {
-            "text": "Because the video explains air resistance in detail."
-          },
-          {
-            "text": "Because you see the hammer and feather fall side by side and land together."
-          }
-        ],
-        "answer": 2,
+        "say": "Why did Galileo roll balls down ramps?",
+        "options": [{"text": "Balls roll in a straighter line than they fall."}, {"text": "Slower motion could be timed with the clocks he had."}, {"text": "Ramps take away the air."}, {"text": "He was not allowed to use the tower."}],
+        "answer": 1,
         "hints": [
-          "What can your eyes do in a video that they can't do on a page?",
-          "Which choice is about seeing it happen?"
-        ],
-        "praise": "Right. Seeing is strong evidence, and the text adds the reasons."
+          "What was the trouble with timing a falling object in his day?",
+          "What does a gentle slope do to the motion?"
+        ]
       },
       {
-        "type": "done",
-        "say": "You compared what you saw with what you read, and learned more from both!",
-        "offscreen": "Look back at your science reading log with your grown-up. Count your reads and set a goal for next month."
-      }
+        "type": "choose",
+        "say": "The text says many historians doubt the Leaning Tower story. Which part of the case against heavy-falls-faster still stands without it?",
+        "options": [{"text": "Nothing. The whole case depends on the tower."}, {"text": "Aristotle's teaching"}, {"text": "The hammer and the feather falling in a kitchen"}, {"text": "Galileo's ramps, Stevin's two lead balls and the Moon drop"}],
+        "answer": 3,
+        "hints": [
+          "What other tests does the text describe?",
+          "Did any of those tests need the tower?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "On the Moon, the hammer and feather fell together, but more slowly than on Earth. Why more slowly?",
+        "options": [{"text": "The Moon's thin air held them up."}, {"text": "The hammer weighed the same as the feather there."}, {"text": "The Moon's gravity is weaker."}, {"text": "The camera slowed the picture down."}],
+        "answer": 2,
+        "hints": [
+          "What was missing on the Moon? Would that make things fall slower?",
+          "What pulls things down, and is it the same there as here?"
+        ]
+      },
+      {"type": "done", "say": "You compared what you saw with what you read, and learned more from both.", "offscreen": "Look back at your science reading log with your grown-up. Count your reads and set a goal for next month."}
     ]
   }
 }

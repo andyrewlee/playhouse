@@ -68,7 +68,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 9,
     "parentIntro": "Read Life from Nothing? together first. Keep it nearby, so your child can look back. Your child orders the article's sections, sorts sentences by the kind of writing, and decides why the author describes Pasteur's procedure and what a missing section would cost the reader.",
     "screens": [
       {
@@ -77,89 +77,88 @@
         "show": {"text": "Question, old idea, test, complication, procedure, results, why it matters"}
       },
       {
-        "type": "order",
-        "say": "Put the jobs of the article's sections in the order the author used.",
+        "type": "place",
+        "say": "Match each section with its job.",
         "items": [
-          {"text": "Asks where the microbes in spoiled soup come from"},
-          {"text": "Explains the old idea of spontaneous generation"},
-          {"text": "Describes Redi's test with meat and gauze"},
-          {"text": "Gives the complication: microbes and the fresh air objection"},
-          {"text": "Describes Pasteur's swan-neck procedure"},
-          {"text": "Discusses what the flasks showed"}
+          {"text": "The old idea"},
+          {"text": "The problem of the broth"},
+          {"text": "Pasteur's swan-neck flasks"},
+          {"text": "What the flasks showed"}
         ],
+        "spots": [{"text": "gives a complication"}, {"text": "discusses results"}, {"text": "explains what people believed"}, {"text": "describes a procedure"}],
+        "answer": [2, 0, 3, 1],
         "hints": [
-          "The question comes first, then what people believed. What test came next?",
-          "Pasteur's procedure answers a complaint. Which section has to come before it?"
-        ],
-        "praise": "Yes. Each section stands on the one before, like steps on a staircase."
+          "Does the section tell a belief, an objection, steps or an outcome?",
+          "Which one leaves the reader with a new question?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Pasteur left the necks open. Whose objection was he answering?",
+        "options": [{"text": "Critics who said that a sealed flask shuts out fresh air"}, {"text": "Redi's, that flies lay eggs on gauze"}, {"text": "Lister's, that germs infect wounds"}, {"text": "Critics who said that boiling doesn't kill microbes"}],
+        "answer": 0,
+        "hints": [
+          "What did people say was unfair about the earlier test?",
+          "Which part of the flask makes that complaint go away?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "\"The broth was the same, and the air was the same.\" What job does this sentence do?",
+        "options": [{"text": "It repeats the procedure so that readers remember it."}, {"text": "It admits that the experiment had failed."}, {"text": "It shows that only one thing had changed, so the dust must be the cause."}, {"text": "It tells readers what broth is made of."}],
+        "answer": 2,
+        "hints": [
+          "What is the author ruling out?",
+          "What is left that was different?"
+        ]
       },
       {
         "type": "sort",
-        "say": "What kind of writing is each sentence?",
-        "bins": [{"text": "Explains an idea"}, {"text": "Describes a procedure"}, {"text": "Discusses an experiment's results"}],
+        "say": "What is each sentence doing?",
+        "bins": [{"text": "Explaining an idea"}, {"text": "Describing a procedure"}, {"text": "Discussing results"}],
         "items": [
-          {"text": "This belief was called spontaneous generation.", "bin": 0},
-          {"text": "He heated each flask's long neck and bent it into a curve.", "bin": 1},
-          {"text": "He boiled the broth to kill any microbes already in it.", "bin": 1},
-          {"text": "The broth in the swan-neck flasks stayed clear for weeks.", "bin": 2},
-          {"text": "Within a day or two, that broth turned cloudy with microbes.", "bin": 2}
+          {"text": "Spontaneous generation means life from nonliving matter.", "bin": 0},
+          {"text": "He covered some jars with fine gauze.", "bin": 1},
+          {"text": "He tipped the flask so that broth ran into the bend.", "bin": 1},
+          {"text": "No maggots appeared in the covered meat.", "bin": 2},
+          {"text": "The broth stayed clear for months.", "bin": 2}
         ],
         "hints": [
-          "Is the sentence telling what an idea means, what someone did, or what happened?",
-          "Heated, bent and boiled are actions in the experiment. Stayed clear and turned cloudy are results."
-        ],
-        "praise": "Good. You can tell explaining, describing and discussing apart."
+          "Is it telling what a word or belief means?",
+          "Is it telling what someone did, or what happened after?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why does the author describe exactly how Pasteur bent the flask's neck and left it open?",
-        "options": [
-          {"text": "To make the article longer and more interesting."},
-          {"text": "To show that air could reach the broth while dust was trapped, answering the critics."},
-          {"text": "To teach readers how to make glass flasks at home."}
-        ],
+        "say": "Move The problem of the broth to the end of the article. What goes wrong?",
+        "options": [{"text": "The article gets too long."}, {"text": "Readers meet the bent, open neck without knowing why it was needed."}, {"text": "Readers never learn who Redi was."}, {"text": "The results no longer match the procedure."}],
         "answer": 1,
         "hints": [
-          "What did the defenders of spontaneous generation say was unfair about sealed flasks?",
-          "Does an open, bent neck let fresh air in? Does it let dust in?"
-        ],
-        "praise": "Exactly. The procedure is described so readers can see the test was fair."
+          "What does that section prepare you for?",
+          "Read the flask section right after Redi. What would puzzle you?"
+        ]
       },
       {
         "type": "choose",
-        "say": "If the section The problem of the broth were cut, what would a reader not understand?",
-        "options": [
-          {"text": "Why Pasteur bent the neck and left it open instead of sealing the flask"},
-          {"text": "What spontaneous generation means"},
-          {"text": "Who Francesco Redi was"}
-        ],
-        "answer": 0,
+        "say": "Which detail would help a reader most to judge whether Pasteur's test was fair?",
+        "options": [{"text": "Where he was born"}, {"text": "What his flasks cost"}, {"text": "How long the article is"}, {"text": "How many flasks he left whole and how many he broke"}],
+        "answer": 3,
         "hints": [
-          "What new problem does that section give?",
-          "The section says sealing shut out fresh air. Which part of Pasteur's design answers that?"
-        ],
-        "praise": "Right. That section explains why the experiment was designed the way it was."
+          "What would another scientist want to know before trusting the result?",
+          "Would one lucky flask be enough?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why does the author end with Lister and the can of soup?",
-        "options": [
-          {"text": "To describe another experiment Pasteur did"},
-          {"text": "To argue that canned soup is healthier than fresh soup"},
-          {"text": "To show how the discovery matters today and tie back to the soup in the opening"}
-        ],
+        "say": "The article begins with a bowl of soup. Why does its closing section mention canned soup?",
+        "options": [{"text": "To advertise canned food"}, {"text": "To show that Pasteur invented the can"}, {"text": "To show that the answer to the opening question is still at work today"}, {"text": "To ask the first question all over again"}],
         "answer": 2,
         "hints": [
-          "Where else in the article does soup appear?",
-          "The last section is called Why it mattered. What does it connect the experiment to?"
-        ],
-        "praise": "Yes. The ending shows why the topic matters and closes the circle."
+          "What did the first paragraph ask?",
+          "What keeps the soup in the can from going cloudy?"
+        ]
       },
-      {
-        "type": "done",
-        "say": "You found the job of every section and the author's reasons!",
-        "offscreen": "Pick a page of a science book. Tell your grown-up what each section does, and find one place where the author describes how something was done. Why is it there?"
-      }
+      {"type": "done", "say": "You found the job of every section and the author's reasons.", "offscreen": "Pick a page of a science book. Tell your grown-up what each section does, and find one place where the author describes how something was done. Why is it there?"}
     ]
   }
 }

@@ -142,7 +142,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 9,
     "parentIntro": "Read Why Do Zebras Have Stripes? together first. Keep it nearby, so your child can look back. Your child sorts the article's sentences into facts, reasoned judgments and speculation, picks what a judgment rests on and sorts the four explanations by their evidence.",
     "screens": [
       {
@@ -154,152 +154,86 @@
       },
       {
         "type": "sort",
-        "say": "Is each sentence a fact, a reasoned judgment or speculation?",
-        "bins": [
-          {
-            "text": "Fact"
-          },
-          {
-            "text": "Reasoned judgment"
-          },
-          {
-            "text": "Speculation"
-          }
-        ],
+        "say": "What kind of statement is each one?",
+        "bins": [{"text": "Fact"}, {"text": "Reasoned judgment"}, {"text": "Speculation"}],
         "items": [
-          {
-            "text": "Under the fur, a zebra's skin is black.",
-            "bin": 0
-          },
-          {
-            "text": "Flies landed on zebras far less often than on horses.",
-            "bin": 0
-          },
-          {
-            "text": "Most researchers now judge that protection from biting flies is the best-supported explanation.",
-            "bin": 1
-          },
-          {
-            "text": "Perhaps stripes do more than one job.",
-            "bin": 2
-          },
-          {
-            "text": "Each zebra's pattern might help the animals recognize one another.",
-            "bin": 2
-          }
+          {"text": "Fewer flies landed on striped coats.", "bin": 0},
+          {"text": "The skin under the fur is black.", "bin": 0},
+          {"text": "The maps, films and coat tests point to flies.", "bin": 1},
+          {"text": "Lions still catch many zebras, so stripes don't fool them very well.", "bin": 1},
+          {"text": "Perhaps stripes do more than one job.", "bin": 2},
+          {"text": "Stripes may help zebras know one another.", "bin": 2}
         ],
         "hints": [
-          "Could you check it by looking or counting? Then it's a fact.",
-          "Does it draw a conclusion from studies? Is it a possibility no one has tested?"
-        ],
-        "praise": "Great sorting. You asked what each sentence was based on."
+          "Could someone see it or count it?",
+          "If not, does it rest on findings, or is it still waiting for a test?"
+        ]
       },
       {
         "type": "choose",
-        "say": "What is the judgment about biting flies based on?",
-        "options": [
-          {
-            "text": "The fact that zebras live in Africa"
-          },
-          {
-            "text": "What most people think when they see a zebra"
-          },
-          {
-            "text": "Experiments with horses and coats, filming of flies, and maps of where stripes and flies are found"
-          }
-        ],
-        "answer": 2,
-        "hints": [
-          "Reread Putting the ideas to the test. What did researchers do?",
-          "A reasoned judgment rests on research findings. Which choice names research?"
-        ],
-        "praise": "Yes. Several kinds of evidence stand behind that judgment."
-      },
-      {
-        "type": "choose",
-        "say": "Which sentence is speculation, not a judgment?",
-        "options": [
-          {
-            "text": "Some people wonder whether striped coats could protect cattle from flies."
-          },
-          {
-            "text": "Most researchers judge flies are the best explanation."
-          },
-          {
-            "text": "The striped barrels did not stay cooler than the gray ones."
-          }
-        ],
-        "answer": 0,
-        "hints": [
-          "Which one has no study behind it in the article?",
-          "Wonder whether and could are clues, but check: was it tested?"
-        ],
-        "praise": "Right. In this article it's a possibility, with no test behind it."
-      },
-      {
-        "type": "sort",
-        "say": "Sort the four explanations by the evidence the article gives.",
-        "bins": [
-          {
-            "text": "Best supported"
-          },
-          {
-            "text": "No test in the article settles it"
-          },
-          {
-            "text": "A test went against it"
-          }
-        ],
-        "items": [
-          {
-            "text": "Protection from biting flies",
-            "bin": 0
-          },
-          {
-            "text": "Confusing predators",
-            "bin": 1
-          },
-          {
-            "text": "Camouflage",
-            "bin": 1
-          },
-          {
-            "text": "Cooling",
-            "bin": 2
-          }
-        ],
-        "hints": [
-          "Which idea has experiments, filming and maps behind it?",
-          "Which idea did the barrel test go against? Which two have no test in the article?"
-        ],
-        "praise": "Well sorted. Flies have the most evidence, the barrel test went against cooling, and the other two are still open."
-      },
-      {
-        "type": "choose",
-        "say": "The author writes that the fly conclusion is still open to new evidence. What does that show about a reasoned judgment?",
-        "options": [
-          {
-            "text": "It's just an opinion, so it doesn't count."
-          },
-          {
-            "text": "It's the best conclusion from the evidence so far, and it could change."
-          },
-          {
-            "text": "It has been proven forever."
-          }
-        ],
+        "say": "\"Most researchers judge that flies are the best-supported explanation.\" Why isn't this just an opinion?",
+        "options": [{"text": "Because researchers said it"}, {"text": "Because it rests on tests, films and maps"}, {"text": "Because it uses the word \"best\""}, {"text": "Because everyone agrees with it"}],
         "answer": 1,
         "hints": [
-          "Is a judgment a guess, or is it based on research?",
-          "Can new research change what scientists conclude?"
-        ],
-        "praise": "Exactly. Strong, but not final."
+          "What makes a judgment stronger than a favorite color?",
+          "Which answer names evidence and not people?"
+        ]
       },
       {
-        "type": "done",
-        "say": "You can tell a fact from a judgment from a guess, and say what each one rests on!",
-        "offscreen": "Watch a nature show or read a science news story with your grown-up. Pause at one may or might and decide: judgment from research, or speculation?"
-      }
+        "type": "choose",
+        "say": "Why did the researchers put striped, black and white coats on the same horses?",
+        "options": [{"text": "To make the horses look like zebras in photographs"}, {"text": "To keep the horses cool while they were filmed"}, {"text": "To see which coat the horses liked"}, {"text": "To make the coat pattern the only thing that changed"}],
+        "answer": 3,
+        "hints": [
+          "What else could be different between a horse and a zebra?",
+          "If the horse stays the same, what can explain a change in landings?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What did the barrel test do to the cooling idea?",
+        "options": [{"text": "It proved the idea."}, {"text": "It showed that stripes make animals hotter."}, {"text": "It counted against it, because striped barrels were no cooler."}, {"text": "It showed nothing, because barrels aren't zebras."}],
+        "answer": 2,
+        "hints": [
+          "What did the cooling idea predict about striped surfaces?",
+          "What did the scientists measure?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which headline is accurate?",
+        "options": [{"text": "Evidence points to flies as the best explanation for stripes"}, {"text": "Mystery solved: flies gave zebras their stripes"}, {"text": "Scientists have no clue why zebras are striped"}, {"text": "Stripes keep zebras cool, new test shows"}],
+        "answer": 0,
+        "hints": [
+          "Which headlines sound more certain than the article?",
+          "Which one keeps both the evidence and the doubt?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Rank these claims, from the strongest support to the weakest.",
+        "items": [
+          {"text": "A result measured in several experiments"},
+          {"text": "A result from one small test"},
+          {"text": "An idea that fits what we know but hasn't been tested"},
+          {"text": "An idea that a test has already counted against"}
+        ],
+        "hints": [
+          "Which one has the most findings behind it?",
+          "Which is worse for an idea: no test yet, or a test that went against it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How could you turn \"stripes help zebras know one another\" from speculation into a judgment?",
+        "options": [{"text": "Ask many people whether they agree."}, {"text": "Write it without the word \"may\"."}, {"text": "Count how many stripes each zebra has."}, {"text": "Test whether zebras respond differently to pictures of familiar and strange patterns."}],
+        "answer": 3,
+        "hints": [
+          "What is missing from speculation?",
+          "Which plan could give a result that surprises you?"
+        ]
+      },
+      {"type": "done", "say": "You can tell a fact from a judgment from a guess, and say what each one rests on.", "offscreen": "Watch a nature show or read a science news story with your grown-up. Pause at one \"may\" or \"might\" and decide: judgment from research, or speculation?"}
     ]
   }
 }

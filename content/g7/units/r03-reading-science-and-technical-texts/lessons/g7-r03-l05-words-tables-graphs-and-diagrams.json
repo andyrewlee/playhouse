@@ -436,7 +436,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 9,
     "parentIntro": "Read Keeping Cocoa Hot together, with its table, graph and diagram. Your child matches sentences to the table, picks lines on the graph, catches a misread number and links each part of the vacuum bottle to the heat loss it stops.",
     "screens": [
       {
@@ -448,131 +448,87 @@
       },
       {
         "type": "choose",
-        "say": "The text says the open mug lost 13 degrees in the first 10 minutes. Which table numbers prove it?",
-        "options": [
-          {
-            "text": "70 and 57"
-          },
-          {
-            "text": "57 and 48"
-          },
-          {
-            "text": "70 and 62"
-          }
-        ],
+        "say": "The table says the covered mug was 62°C at 10 minutes and 55°C at 20. Which sentence matches it?",
+        "options": [{"text": "The covered mug lost 7 degrees in the second 10 minutes."}, {"text": "The covered mug was 7°C at 20 minutes."}, {"text": "The covered mug lost 7 degrees in 20 minutes."}, {"text": "The covered mug warmed by 7 degrees."}],
         "answer": 0,
         "hints": [
-          "Look in the Open mug column only.",
-          "Which numbers are at 0 minutes and 10 minutes? What is their difference?"
-        ],
-        "praise": "Yes. 70 − 57 = 13. The words gave the difference, and the table gave the two readings."
+          "Do these numbers give a temperature or a change?",
+          "Which ten minutes come between the two readings?"
+        ]
       },
       {
         "type": "choose",
-        "say": "On the graph, which line belongs to the vacuum bottle?",
-        "options": [
-          {
-            "text": "The line that drops steeply, then levels off"
-          },
-          {
-            "text": "The line that slopes down steadily"
-          },
-          {
-            "text": "The line that stays almost flat near 70°C"
-          }
-        ],
-        "answer": 2,
+        "say": "The open mug read 36°C at 40 minutes and 32°C at 50. What is the best estimate for 45 minutes?",
+        "options": [{"text": "30°C"}, {"text": "32°C"}, {"text": "38°C"}, {"text": "34°C"}],
+        "answer": 3,
         "hints": [
-          "The bottle lost only 3 degrees in an hour. Would its line drop a lot or a little?",
-          "A line that barely drops looks almost flat."
-        ],
-        "praise": "Right. A flat line means almost no change, just what the table shows: 70 to 67."
-      },
-      {
-        "type": "choose",
-        "say": "Ben writes: At 40 minutes, the open mug was 45°C. What went wrong?",
-        "options": [
-          {
-            "text": "Nothing. The table says 45°C."
-          },
-          {
-            "text": "He read the Mug with lid column. The open mug was 36°C."
-          },
-          {
-            "text": "He read the 50-minute row. The open mug was 45°C then."
-          }
-        ],
-        "answer": 1,
-        "hints": [
-          "Find the 40-minute row. What does each column say?",
-          "45 is in the 40-minute row, but under which heading?"
-        ],
-        "praise": "Good catch. Checking the column heading keeps the words and the table in agreement."
+          "Was the cocoa still cooling between the two readings?",
+          "What lies about halfway between them?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Which part of the vacuum bottle stops each kind of heat loss?",
-        "bins": [
-          {
-            "text": "Vacuum gap"
-          },
-          {
-            "text": "Shiny walls"
-          },
-          {
-            "text": "Stopper"
-          }
-        ],
+        "say": "Which form answers each question fastest?",
+        "bins": [{"text": "Table"}, {"text": "Graph"}, {"text": "Diagram"}],
         "items": [
-          {
-            "text": "Conduction through the walls",
-            "bin": 0
-          },
-          {
-            "text": "Convection in the air between the walls",
-            "bin": 0
-          },
-          {
-            "text": "Infrared rays given off by the drink",
-            "bin": 1
-          },
-          {
-            "text": "Steam escaping from the top",
-            "bin": 2
-          }
+          {"text": "What was the exact reading at 50 minutes?", "bin": 0},
+          {"text": "How many degrees apart were the two mugs at 30 minutes?", "bin": 0},
+          {"text": "Which line drops most steeply?", "bin": 1},
+          {"text": "Where does the cooling level off?", "bin": 1},
+          {"text": "What lies between the two walls?", "bin": 2},
+          {"text": "What keeps steam in at the top?", "bin": 2}
         ],
         "hints": [
-          "Reread Inside a vacuum bottle and match each sentence to a label on the diagram.",
-          "Rays are reflected. Steam leaves from the top. What is left for the gap?"
-        ],
-        "praise": "Nice. You joined the words and the diagram to explain how the bottle works."
+          "Do you need an exact number, a shape or a picture of the parts?",
+          "Where would your finger go first?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which form shows best, at a glance, that the open mug cooled fastest at the start?",
-        "options": [
-          {
-            "text": "The graph"
-          },
-          {
-            "text": "The diagram"
-          },
-          {
-            "text": "The list of materials"
-          }
-        ],
-        "answer": 0,
+        "say": "On the graph, how can you tell that the open mug cooled faster at the start than at the end?",
+        "options": [{"text": "Its line ends lower than the others."}, {"text": "Its line is steep at first and nearly flat later."}, {"text": "Its line starts at the same place as the others."}, {"text": "Its line never touches the bottom axis."}],
+        "answer": 1,
         "hints": [
-          "Where can you see steep and flat parts?",
-          "Fast cooling looks like a steep drop. Which form shows steepness?"
-        ],
-        "praise": "Yes. The graph turns the table's numbers into a shape you can see."
+          "What does a steep part of a line mean here?",
+          "Compare the first ten minutes with the last ten."
+        ]
       },
       {
-        "type": "done",
-        "say": "You moved between words, numbers, lines and pictures, and made them agree!",
-        "offscreen": "Find a chart or graph in a book, a newspaper or a weather app. Tell your grown-up what it shows in one sentence, with one number."
-      }
+        "type": "choose",
+        "say": "At 120 minutes in the same kitchen, what is the open mug most likely to read?",
+        "options": [{"text": "21°C"}, {"text": "0°C"}, {"text": "12°C"}, {"text": "29°C"}],
+        "answer": 0,
+        "hints": [
+          "What temperature is the room?",
+          "Can a drink left on the counter get colder than the air around it?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Match each part of the vacuum bottle with what it blocks.",
+        "items": [
+          {"text": "Vacuum gap"},
+          {"text": "Shiny walls"},
+          {"text": "Stopper"}
+        ],
+        "spots": [{"text": "evaporation"}, {"text": "radiation"}, {"text": "conduction and convection"}],
+        "answer": [2, 1, 0],
+        "hints": [
+          "Which kinds of heat loss need air or touching materials?",
+          "Which part turns heat rays back? Which part keeps steam in?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A bottle loses its vacuum, and air fills the gap. What changes?",
+        "options": [{"text": "Nothing. The shiny walls do all the work."}, {"text": "Only evaporation speeds up."}, {"text": "Heat can cross the gap by conduction and convection again."}, {"text": "The drink gets colder than the room."}],
+        "answer": 2,
+        "hints": [
+          "What was the empty gap stopping?",
+          "Can air carry heat from one wall to the other?"
+        ]
+      },
+      {"type": "done", "say": "You moved between words, numbers, lines and pictures, and made them agree.", "offscreen": "Find a chart or graph in a book, a newspaper or a weather app. Tell your grown-up what it shows in one sentence, with one number."}
     ]
   }
 }

@@ -79,7 +79,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 9,
     "parentIntro": "Read Where Autumn Colors Come From together first. Keep it nearby, so your child can look back. Your child picks the sentence that proves a claim, sorts statements into what the article says and what a reader brings, chooses the article's conclusion and orders what happens to a leaf in fall.",
     "screens": [
       {
@@ -88,86 +88,88 @@
         "show": {"text": "Claim + the article's exact words"}
       },
       {
-        "type": "choose",
-        "say": "Which sentence proves that the yellow in a fall leaf was there all summer?",
-        "options": [
-          {"text": "In late summer and fall, the nights grow longer and the air grows cooler."},
-          {"text": "Brown is often the last color."},
-          {"text": "They were in the leaf all summer, helping to collect light, but the far greater amount of chlorophyll covered them up."}
+        "type": "sort",
+        "say": "Does the article say it?",
+        "bins": [{"text": "The article says it"}, {"text": "The article says the opposite"}, {"text": "The article doesn't say"}],
+        "items": [
+          {"text": "Carrots get their orange from carotenoids.", "bin": 0},
+          {"text": "Leaves make red pigment from sugar.", "bin": 0},
+          {"text": "Yellow pigment forms in October.", "bin": 1},
+          {"text": "A hard frost makes reds brighter.", "bin": 1},
+          {"text": "Maples are the prettiest trees.", "bin": 2},
+          {"text": "Birds like red leaves best.", "bin": 2}
         ],
+        "hints": [
+          "Can you put your finger on the words?",
+          "If the topic is there, do the words agree with the statement?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence proves that red is made new?",
+        "options": [{"text": "\"They were in the leaf all summer, helping to collect light\""}, {"text": "\"It has simply been uncovered.\""}, {"text": "\"most leaves contain little of them in summer\""}, {"text": "\"Trees respond to these signals\""}],
         "answer": 2,
         "hints": [
-          "The claim says all summer. Which sentence uses those words?",
-          "Look in Colors that were there all along, at the sentence about carotenoids being covered."
-        ],
-        "praise": "Yes. That sentence says the yellow pigments were there and hidden, in the author's own words."
-      },
-      {
-        "type": "sort",
-        "say": "Did the article say it, or did a reader bring it?",
-        "bins": [{"text": "The article says it"}, {"text": "A reader brought it: prior knowledge or opinion"}],
-        "items": [
-          {"text": "Red pigments are made in the fall from sugars.", "bin": 0},
-          {"text": "Carotenoids are the same family of pigments that makes carrots orange.", "bin": 0},
-          {"text": "Fall is the prettiest season of the year.", "bin": 1},
-          {"text": "Cold weather paints the leaves red.", "bin": 1}
-        ],
-        "hints": [
-          "For each one, ask: can I put my finger on these words in the article?",
-          "The carrot fact is in Colors that were there all along. The cold one is a common belief the article doesn't say."
-        ],
-        "praise": "Sharp sorting. You checked every claim against the text before trusting it."
+          "Which sentences are about yellow and orange?",
+          "If something is made new in fall, how much was there before?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which sentence best states the article's main conclusion?",
-        "options": [
-          {"text": "Leaves turn colors because the cold weather damages them."},
-          {"text": "Yellows were hidden all summer and are uncovered in fall, while reds are made new, so weather changes how bright they get."},
-          {"text": "Sugar maples and red maples are the most colorful trees."}
-        ],
+        "say": "What does cooler fall air do, according to the article?",
+        "options": [{"text": "It paints the leaf red."}, {"text": "It is one of the signals to stop making chlorophyll."}, {"text": "It freezes the green pigment."}, {"text": "It makes carotenoids form."}],
         "answer": 1,
         "hints": [
-          "A conclusion pulls the whole article together. Which choice talks about both yellow and red?",
-          "Which choice matches the last section, The weather decides how bright the show will be?"
-        ],
-        "praise": "Right. That conclusion covers what the evidence in every section adds up to."
+          "Find \"signals\" in the article. What do trees do when they get them?",
+          "Does the cold add a color, or does the leaf stop doing something?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A town had warm, sunny days and cool nights above freezing. Why should its reds be bright?",
+        "options": [{"text": "Cool nights break down the yellow pigment."}, {"text": "Sunny days protect the chlorophyll."}, {"text": "The trees took in more water at night."}, {"text": "The leaves made plenty of sugar and kept more of it."}],
+        "answer": 3,
+        "hints": [
+          "What is red pigment made from?",
+          "What does the sun do to the supply? What do cool nights do to the flow?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence reports the sunscreen idea accurately?",
+        "options": [{"text": "Red pigment is sunscreen for leaves."}, {"text": "Nobody has any idea why leaves turn red."}, {"text": "Many scientists think that red pigment shields the leaf from strong light."}, {"text": "Leaves turn red to get more sunlight."}],
+        "answer": 2,
+        "hints": [
+          "How sure do the article's words sound?",
+          "Which choice keeps both the idea and the doubt?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Why do yellows change less from year to year than reds?",
+        "options": [{"text": "Yellow only needs the green to fade, and red depends on sugar made that fall."}, {"text": "Yellow leaves fall later than red ones."}, {"text": "Yellow pigment is stronger than red."}, {"text": "Yellow trees live where the weather never changes."}],
+        "answer": 0,
+        "hints": [
+          "Which color was already in the leaf?",
+          "Which color needs a certain kind of weather, and why?"
+        ]
       },
       {
         "type": "order",
-        "say": "Put what happens to a maple leaf in fall in order, as the article explains it.",
+        "say": "Put the story of a red maple leaf in order.",
         "items": [
-          {"text": "The nights grow longer and the tree stops making new chlorophyll."},
-          {"text": "The green fades and hidden yellows show through."},
-          {"text": "The leaf makes red pigment from the sugar still inside it."},
-          {"text": "A layer of cells cuts the leaf off and it falls."}
+          {"text": "Chlorophyll is made as fast as it breaks down."},
+          {"text": "Longer nights signal the tree to stop making it."},
+          {"text": "The green fades."},
+          {"text": "A layer of cells seals off the stalk."},
+          {"text": "The leaf drops and leaves a small scar."}
         ],
         "hints": [
-          "What signal starts everything?",
-          "The leaf falling comes last. What has to fade before the yellow can show?"
-        ],
-        "praise": "Well done. Each step comes straight from the article."
+          "What is happening all summer long?",
+          "What has to happen at the stalk before the leaf can break away?"
+        ]
       },
-      {
-        "type": "choose",
-        "say": "Which sentence belongs in an objective summary of this article?",
-        "options": [
-          {"text": "Many scientists think red pigment protects the leaf like sunscreen while the tree takes back nutrients."},
-          {"text": "Red pigment is definitely sunscreen for leaves."},
-          {"text": "I think the reds are the best part of fall."}
-        ],
-        "answer": 0,
-        "hints": [
-          "One choice is an opinion. Which one?",
-          "The article says scientists are still studying it. Which choice keeps that uncertainty?"
-        ],
-        "praise": "Exactly. An accurate summary keeps the author's many scientists think."
-      },
-      {
-        "type": "done",
-        "say": "You proved claims with the text, found the conclusions and kept your own ideas apart!",
-        "offscreen": "Pick your first science text for the reading log, read it alone for about 20 minutes, and fill in the first row."
-      }
+      {"type": "done", "say": "You proved claims with the text, found the conclusions and kept your own ideas apart.", "offscreen": "Pick your first science text for the reading log, read it alone for about 20 minutes, and fill in the first row."}
     ]
   }
 }
