@@ -62,7 +62,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 8,
     "screens": [
       { "type": "show", "say": "Rome's army built roads to move soldiers. Letters, goods and beliefs moved along them too.", "show": [{ "text": "soldiers" }, { "text": "letters" }, { "text": "beliefs" }] },
       {

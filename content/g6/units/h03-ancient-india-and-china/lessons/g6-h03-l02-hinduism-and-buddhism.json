@@ -63,7 +63,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 8,
     "screens": [
       { "type": "show", "say": "Hinduism and Buddhism both began in India. They share some ideas and differ in others.", "show": [{ "text": "a river" }, { "text": "a tree" }, { "text": "a king's stone" }] },
       {

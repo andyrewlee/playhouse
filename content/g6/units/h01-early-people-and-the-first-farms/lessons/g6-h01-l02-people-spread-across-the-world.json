@@ -64,7 +64,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 8,
     "screens": [
       { "type": "show", "say": "People reached almost every land on Earth on foot or in small boats. What made it possible?", "show": [{ "text": "sea" }, { "text": "ice" }, { "text": "boats" }] },
       {

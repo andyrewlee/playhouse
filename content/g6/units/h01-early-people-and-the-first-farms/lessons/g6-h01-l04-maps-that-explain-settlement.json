@@ -62,7 +62,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 8,
     "screens": [
       { "type": "show", "say": "A list tells you names. A map can tell you why. Let's read some.", "show": [{ "text": "dots" }, { "text": "rain" }, { "text": "rivers" }] },
       {

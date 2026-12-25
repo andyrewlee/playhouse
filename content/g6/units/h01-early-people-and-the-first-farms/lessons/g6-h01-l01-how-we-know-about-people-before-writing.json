@@ -63,7 +63,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 8,
     "screens": [
       { "type": "show", "say": "For most of human history, nobody wrote anything down. Let's see how well you can read things instead.", "show": [{ "text": "bone" }, { "text": "stone" }, { "text": "clay" }] },
       {

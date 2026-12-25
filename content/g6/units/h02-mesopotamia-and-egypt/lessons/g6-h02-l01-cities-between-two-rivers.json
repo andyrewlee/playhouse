@@ -63,7 +63,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 8,
     "screens": [
       { "type": "show", "say": "Some of the first cities grew in a hot, dry land with no stone and no metal. Why there?", "show": [{ "text": "river" }, { "text": "silt" }, { "text": "barley" }] },
       {

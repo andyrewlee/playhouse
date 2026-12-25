@@ -62,7 +62,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 8,
     "screens": [
       { "type": "show", "say": "If this, then that. Some of the world's oldest laws are written in just that shape.", "show": [{ "text": "If" }, { "text": "then" }] },
       {

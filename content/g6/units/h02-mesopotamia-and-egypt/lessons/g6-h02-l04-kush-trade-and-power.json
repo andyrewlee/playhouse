@@ -62,7 +62,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 8,
     "screens": [
       { "type": "show", "say": "South of Egypt, past the rapids, lay the kingdom of Kush. What do you remember about it?", "show": [{ "text": "gold" }, { "text": "ivory" }, { "text": "the Nile" }] },
       {

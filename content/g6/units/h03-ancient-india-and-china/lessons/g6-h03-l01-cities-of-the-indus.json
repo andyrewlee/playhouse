@@ -62,7 +62,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 8,
     "screens": [
       { "type": "show", "say": "The Indus cities had drains, wells and straight streets, and a script that nobody can read. What can we still find out?", "show": [{ "text": "bricks" }, { "text": "weights" }, { "text": "seals" }] },
       {

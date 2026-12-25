@@ -65,7 +65,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 8,
     "screens": [
       { "type": "show", "say": "Nobody planned the farming revolution. So how did it happen?", "show": [{ "text": "wild" }, { "text": "farmed" }] },
       {

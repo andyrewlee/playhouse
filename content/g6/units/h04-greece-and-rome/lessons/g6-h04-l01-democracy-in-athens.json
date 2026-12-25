@@ -62,7 +62,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 8,
     "screens": [
       { "type": "show", "say": "In Athens, citizens met on a hill to vote on the laws themselves. But not everybody was a citizen.", "show": [{ "text": "hands" }, { "text": "lots" }, { "text": "broken pots" }] },
       {

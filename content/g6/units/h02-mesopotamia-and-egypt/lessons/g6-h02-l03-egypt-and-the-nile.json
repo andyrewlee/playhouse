@@ -64,7 +64,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 8,
     "screens": [
       { "type": "show", "say": "Egypt is mostly desert, with one green line running through it. What did that line do?", "show": [{ "text": "flood" }, { "text": "mud" }, { "text": "grain" }] },
       {

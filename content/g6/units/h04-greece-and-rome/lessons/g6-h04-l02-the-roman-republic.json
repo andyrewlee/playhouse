@@ -62,7 +62,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 8,
     "screens": [
       { "type": "show", "say": "The Romans didn't want a king. So they split power up and gave people ways to say no.", "show": [{ "text": "2 consuls" }, { "text": "Senate" }, { "text": "assemblies" }, { "text": "10 tribunes" }] },
       {

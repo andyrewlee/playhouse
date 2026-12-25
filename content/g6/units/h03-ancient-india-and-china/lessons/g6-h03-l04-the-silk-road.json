@@ -63,7 +63,7 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 8,
     "screens": [
       { "type": "show", "say": "The Silk Road was a web of routes. Goods went from hand to hand, and ideas went along with them.", "show": [{ "text": "silk" }, { "text": "camels" }, { "text": "coins" }] },
       {
