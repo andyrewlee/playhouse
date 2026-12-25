@@ -69,77 +69,87 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 10,
     "screens": [
       {"type": "show", "say": "A right prism has two matching bases and rectangle sides. Its surface area is the two bases plus the rectangles, and the rectangles together are the perimeter of the base times the height of the prism.", "show": [{"text": "surface area = 2 × B + P × h"}, {"text": "B = area of a base, P = perimeter of a base"}]},
       {
         "type": "choose",
-        "say": "A shape is a 10 by 6 rectangle with a triangle on top. The triangle has a base of 10 and a height of 5. What is the area of the whole shape?",
-        "options": [{"text": "85 square units"}, {"text": "110 square units"}, {"text": "75 square units"}],
+        "say": "The end of a shed is a rectangle 6 m wide and 3 m tall with a triangle on top. The triangle is as wide as the shed and 2.5 m tall. What is the area of the whole end?",
+        "options": [{"text": "33 square meters"}, {"text": "18 square meters"}, {"text": "25.5 square meters"}, {"text": "16.5 square meters"}],
+        "answer": 2,
+        "hints": [
+          "Split it into two shapes. What is the area of each one?",
+          "What part of its own rectangle does a triangle fill?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A prism has a hexagon for its base. How many faces does it have in all?",
+        "options": [{"text": "8"}, {"text": "6"}, {"text": "7"}, {"text": "12"}],
         "answer": 0,
         "hints": [
-          "Find the rectangle and the triangle separately. What is the rectangle's area?",
-          "The triangle is half of base times height. Add it to the rectangle."
+          "How many rectangles stand around the edge of the base?",
+          "Which faces have you not counted yet?"
         ]
       },
       {
         "type": "choose",
-        "say": "A prism has a pentagon for its base. How many lateral faces, the rectangles around its sides, does it have?",
-        "options": [{"text": "7"}, {"text": "10"}, {"text": "5"}],
-        "answer": 2,
+        "say": "A triangular prism has right triangle ends with sides of 6, 8 and 10 cm. It is 5 cm long. What is its surface area?",
+        "options": [{"text": "144 square cm"}, {"text": "216 square cm"}, {"text": "120 square cm"}, {"text": "168 square cm"}],
+        "answer": 3,
         "hints": [
-          "Each side of the base has one rectangle standing on it. How many sides does a pentagon have?",
-          "Count the sides of the base. The two bases themselves are not lateral faces."
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "A cube has 6 faces, and each face has an area of 49 square centimeters. What is its surface area in square centimeters?",
-        "a": 6,
-        "b": 49,
-        "op": "×",
-        "options": [84, 294, 343],
-        "answer": 294,
-        "hints": [
-          "Are all 6 faces the same size?",
-          "Multiply the number of faces by the area of one face."
+          "Which two sides meet at the square corner? What is the area of one end?",
+          "If the rectangles unroll into one strip, how long is the strip?"
         ]
       },
       {
         "type": "choose",
-        "say": "A triangular prism has right triangle bases with sides of 3, 4 and 5 inches, and it is 9 inches long. What is its surface area?",
-        "options": [{"text": "114 square inches"}, {"text": "120 square inches"}, {"text": "54 square inches"}],
+        "say": "A prism's base has an area of 24 square cm and a perimeter of 22 cm. Its surface area is 158 square cm. How long is the prism?",
+        "options": [{"text": "6.1 cm"}, {"text": "5 cm"}, {"text": "7.2 cm"}, {"text": "110 cm"}],
         "answer": 1,
         "hints": [
-          "Each triangle base is half of a 3 by 4 rectangle. How many triangle bases are there?",
-          "The perimeter of the triangle is 3 + 4 + 5. Multiply it by the length of 9, then add both triangles."
+          "How much of the surface is the two bases?",
+          "What is left for the strip? How is the strip's area made?"
         ]
       },
       {
         "type": "choose",
-        "say": "A box with no lid is 10 centimeters long, 6 centimeters wide and 4 centimeters tall. How much cardboard does it take?",
-        "options": [{"text": "248 square centimeters"}, {"text": "240 square centimeters"}, {"text": "188 square centimeters"}],
+        "say": "A box with no lid is 9 cm long, 5 cm wide and 4 cm tall. How much cardboard does it take?",
+        "options": [{"text": "157 square cm"}, {"text": "202 square cm"}, {"text": "112 square cm"}, {"text": "180 square cm"}],
+        "answer": 0,
+        "hints": [
+          "What would a closed box need?",
+          "Which face is missing? What size is it?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "How many faces does each job cover?",
+        "bins": [{"text": "4"}, {"text": "5"}, {"text": "6"}],
+        "items": [
+          {"text": "Paint the four walls of a box-shaped room", "bin": 0},
+          {"text": "A paper label around the sides of a box, not its top or bottom", "bin": 0},
+          {"text": "Glass for a fish tank with no lid", "bin": 1},
+          {"text": "Paint all of a toy chest except the bottom", "bin": 1},
+          {"text": "Wrap a gift box completely", "bin": 2},
+          {"text": "Cardboard for a closed cereal box", "bin": 2}
+        ],
+        "hints": [
+          "Picture the box. Which faces would stay bare?",
+          "How many faces does a whole box have?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You double every edge of a cube. What happens to its surface area?",
+        "options": [{"text": "It becomes 2 times as big."}, {"text": "It becomes 6 times as big."}, {"text": "It becomes 4 times as big."}, {"text": "It becomes 8 times as big."}],
         "answer": 2,
         "hints": [
-          "How many faces does a box with no lid have? Which face is missing?",
-          "Find the surface area of a closed box, then take away the lid, which is 10 by 6."
+          "Try a cube with edges of 1. What is its surface area? Now try edges of 2.",
+          "What happens to just one face?"
         ]
       },
-      {
-        "type": "choose",
-        "say": "A prism's base has an area of 24 square centimeters and a perimeter of 22 centimeters. The prism is 8 centimeters long. What is its surface area?",
-        "options": [{"text": "200 square centimeters"}, {"text": "224 square centimeters"}, {"text": "192 square centimeters"}],
-        "answer": 1,
-        "hints": [
-          "Use 2 × B + P × h. What is 2 × B?",
-          "The rectangles together are 22 × 8. Add the two bases to that."
-        ]
-      },
-      {
-        "type": "done",
-        "say": "You found areas of composite shapes and surface areas of prisms, using the shortcut of two bases plus perimeter times height.",
-        "offscreen": "Find a box at home, measure it, and work out how much cardboard it would take to make it with no lid. Then work out how much it takes with a lid."
-      }
+      {"type": "done", "say": "You found areas of composite shapes and surface areas of prisms, using the shortcut of two bases plus perimeter times height.", "offscreen": "Find a box at home, measure it, and work out how much cardboard it would take to make it with no lid. Then work out how much it takes with a lid."}
     ]
   }
 }

@@ -67,79 +67,75 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "For every circle, the distance around divided by the distance across is the same number, pi. It is about 3.14.", "show": [{"text": "circumference ÷ diameter = π ≈ 3.14"}, {"text": "C = π × d = 2 × π × r"}]},
       {
         "type": "choose",
-        "say": "A circle has a radius of 9 centimeters. What is its diameter?",
-        "options": [{"text": "18 centimeters"}, {"text": "4.5 centimeters"}, {"text": "81 centimeters"}],
-        "answer": 0,
-        "hints": [
-          "The diameter goes all the way across the circle, through the center. Is it longer or shorter than the radius?",
-          "A diameter is two radii end to end. Double the radius."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Jo measured a plate. Its circumference is 78.5 centimeters and its diameter is 25 centimeters. What is the circumference divided by the diameter?",
-        "options": [{"text": "53.5"}, {"text": "2.5"}, {"text": "3.14"}],
+        "say": "A plate is 78.5 cm around and 25 cm across. A bowl is 47.1 cm around. How far is it across the bowl?",
+        "options": [{"text": "23.55 cm"}, {"text": "7.5 cm"}, {"text": "15 cm"}, {"text": "147.9 cm"}],
         "answer": 2,
         "hints": [
-          "Should the answer be close to 3 or close to 50? What do we know about around and across?",
-          "Divide 78.5 by 25. Try 25 × 3 first, then see what is left."
+          "What do you get when you divide around by across for the plate?",
+          "Will the bowl have the same number? How can you undo multiplying by it?"
         ]
       },
       {
         "type": "choose",
-        "say": "A circle has a diameter of 10 centimeters. About how long is its circumference?",
-        "options": [{"text": "about 15.7 centimeters"}, {"text": "about 31.4 centimeters"}, {"text": "about 78.5 centimeters"}],
+        "say": "A circle has a radius of 4.5 cm. What is its exact circumference?",
+        "options": [{"text": "4.5π cm"}, {"text": "9π cm"}, {"text": "20.25π cm"}, {"text": "9 + π cm"}],
         "answer": 1,
         "hints": [
-          "The circumference is a little more than 3 times the diameter. About how big should it be?",
-          "Multiply the diameter by 3.14."
+          "How far is it all the way across this circle?",
+          "Is π something you add to that length or multiply it by?"
         ]
       },
       {
         "type": "choose",
-        "say": "A circle has a radius of 5 inches. Which expression gives its circumference?",
-        "options": [{"text": "π × 5"}, {"text": "π × 5 × 5"}, {"text": "2 × π × 5"}],
+        "say": "A bike wheel has a radius of 35 cm. Use 22/7 for π. How far does the bike roll in 10 turns?",
+        "options": [{"text": "1,100 cm"}, {"text": "220 cm"}, {"text": "38,500 cm"}, {"text": "2,200 cm"}],
+        "answer": 3,
+        "hints": [
+          "Is 35 the whole way across the wheel or half of it?",
+          "How far does it roll in one turn?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Zuri walks once around a round pond and counts 157 meters. How far is it from the edge to the center?",
+        "options": [{"text": "50 meters"}, {"text": "78.5 meters"}, {"text": "25 meters"}, {"text": "493 meters"}],
         "answer": 2,
         "hints": [
-          "C = π × d uses the diameter. What is the diameter when the radius is 5?",
-          "The diameter is 2 radii, so the circumference is π times 2 radii."
+          "What does 157 ÷ 3.14 tell you about the pond?",
+          "Is that all the way across, or just to the center?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Circle B is three times as wide as Circle A. How do their circumferences compare?",
+        "options": [{"text": "B's is 3 times as long."}, {"text": "B's is 3 cm longer."}, {"text": "B's is about 9.42 times as long."}, {"text": "B's is 9 times as long."}],
+        "answer": 0,
+        "hints": [
+          "Pick a width for A. What is B's width? Now find both distances around.",
+          "Divide the big distance by the small one. What do you notice?"
         ]
       },
       {
         "type": "order",
         "say": "Put these circles in order from the shortest circumference to the longest.",
         "items": [
-          {"text": "radius 2 cm"},
-          {"text": "diameter 5 cm"},
-          {"text": "circumference 16 cm"},
-          {"text": "radius 3 cm"},
-          {"text": "diameter 7 cm"}
+          {"text": "a circle with a radius of 2 cm"},
+          {"text": "a circle 5 cm across"},
+          {"text": "a circle 16 cm around"},
+          {"text": "a circle with a radius of 3 cm"},
+          {"text": "a circle 7 cm across"}
         ],
         "hints": [
-          "Find each circumference first. Which ones give you a radius instead of a diameter?",
-          "Double each radius to get a diameter, then multiply each diameter by 3.14 and compare with 16."
+          "How far across is each circle? Which ones give you only half of that?",
+          "How wide would a circle 16 cm around be? A little more or less than 5 cm?"
         ]
       },
-      {
-        "type": "choose",
-        "say": "A tree trunk has a circumference of 94.2 inches. About how wide is the trunk, straight across?",
-        "options": [{"text": "30 inches"}, {"text": "15 inches"}, {"text": "about 296 inches"}],
-        "answer": 0,
-        "hints": [
-          "Is the distance across longer or shorter than the distance around?",
-          "Circumference = π × diameter. Divide the circumference by 3.14 to undo the multiplying."
-        ]
-      },
-      {
-        "type": "done",
-        "say": "You found pi by dividing around by across, and used it to go from diameter to circumference and back.",
-        "offscreen": "Find a round thing at home you haven't measured yet. Measure its diameter, predict its circumference with 3.14, then wrap a string around it to check."
-      }
+      {"type": "done", "say": "You found pi by dividing around by across, and used it to go from diameter to circumference and back.", "offscreen": "Find a round thing at home you haven't measured yet. Measure its diameter, predict its circumference with 3.14, then wrap a string around it to check."}
     ]
   }
 }

@@ -81,74 +81,87 @@
       {"type": "show", "say": "Cut a circle into thin wedges and line them up. They make a shape like a parallelogram: its base is half the circumference and its height is the radius.", "show": [{"text": "base = π × r, height = r"}, {"text": "A = π × r × r = πr²"}]},
       {
         "type": "choose",
-        "say": "When the wedges of a circle are lined up into a shape like a parallelogram, how long is its base?",
-        "options": [{"text": "the whole circumference, 2 × π × r"}, {"text": "the radius, r"}, {"text": "half the circumference, π × r"}],
-        "answer": 2,
+        "say": "You cut a circle into thin wedges and zip them into a shape like a parallelogram. The circle has a radius of 6 cm. About how long is the bottom edge of the shape?",
+        "options": [{"text": "37.68 cm"}, {"text": "6 cm"}, {"text": "113.04 cm"}, {"text": "18.84 cm"}],
+        "answer": 3,
         "hints": [
-          "Half the wedges point up and half point down. Where does the crust of each wedge end up?",
-          "Only the crusts of the wedges that point up are along the bottom. What part of the whole crust is that?"
+          "How long is the whole rim of the circle?",
+          "Is all of the rim along the bottom, or is some along the top?"
         ]
       },
       {
         "type": "choose",
-        "say": "A circle has a radius of 10 centimeters. About what is its area?",
-        "options": [{"text": "about 62.8 square centimeters"}, {"text": "about 314 square centimeters"}, {"text": "about 31.4 square centimeters"}],
+        "say": "A round table is 1.8 m across. About what is the area of its top?",
+        "options": [{"text": "10.17 square meters"}, {"text": "2.54 square meters"}, {"text": "5.65 square meters"}, {"text": "2.83 square meters"}],
         "answer": 1,
         "hints": [
-          "Area uses the radius times itself. What is 10 × 10?",
-          "Multiply r × r by 3.14."
+          "What is the radius?",
+          "A bit more than 3 of which square fits in the circle? How big is that square?"
         ]
       },
       {
         "type": "choose",
-        "say": "A circle has a diameter of 8 meters. About what is its area?",
-        "options": [{"text": "about 50.24 square meters"}, {"text": "about 200.96 square meters"}, {"text": "about 25.12 square meters"}],
+        "say": "A circle is 18.84 meters around. What is its exact area?",
+        "options": [{"text": "9π square meters"}, {"text": "36π square meters"}, {"text": "6π square meters"}, {"text": "18.84π square meters"}],
         "answer": 0,
         "hints": [
-          "The formula uses the radius. What is the radius when the diameter is 8?",
-          "Square the radius, then multiply by 3.14."
+          "How wide is a circle that is 18.84 meters around?",
+          "What is the radius? How many times do you use it for the area?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A 9-inch pizza and an 18-inch pizza have the same thickness. (The inches go straight across.) How many small pizzas equal one large one?",
+        "options": [{"text": "2"}, {"text": "3"}, {"text": "4"}, {"text": "9"}],
+        "answer": 2,
+        "hints": [
+          "What are the two radii? What is each one times itself?",
+          "The large pizza is twice as wide. Is it only wider, or longer too?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A circle has an area of 153.86 square inches. What is its radius?",
+        "options": [{"text": "24.5 inches"}, {"text": "7 inches"}, {"text": "49 inches"}, {"text": "14 inches"}],
+        "answer": 1,
+        "hints": [
+          "What is left when you undo the multiplying by 3.14?",
+          "What number times itself makes that?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Lena works with a circle that has a radius of 5 cm. What does each number tell her?",
+        "bins": [{"text": "Distance around"}, {"text": "Area"}, {"text": "Neither"}],
+        "items": [
+          {"text": "10π cm", "bin": 0},
+          {"text": "about 31.4 cm", "bin": 0},
+          {"text": "25π square cm", "bin": 1},
+          {"text": "about 78.5 square cm", "bin": 1},
+          {"text": "100π square cm", "bin": 2},
+          {"text": "5π cm", "bin": 2}
+        ],
+        "hints": [
+          "Which formula uses the radius twice as a factor?",
+          "For any number that fits neither, did someone mix up the radius and the diameter?"
         ]
       },
       {
         "type": "order",
         "say": "Put these circles in order from the smallest area to the largest.",
         "items": [
-          {"text": "radius 3 cm"},
-          {"text": "diameter 7 cm"},
-          {"text": "area 40 square cm"},
-          {"text": "radius 4 cm"},
-          {"text": "diameter 9 cm"}
+          {"text": "a circle with a radius of 3 cm"},
+          {"text": "a circle 7 cm across"},
+          {"text": "a circle with an area of 40 square cm"},
+          {"text": "a circle with a radius of 4 cm"},
+          {"text": "a circle 9 cm across"}
         ],
         "hints": [
-          "Turn every diameter into a radius first. Which radius is smallest?",
-          "Find 3.14 × r × r for each circle, then compare each one with 40."
+          "What is each radius? What is each radius times itself?",
+          "About how many radius squares would make 40?"
         ]
       },
-      {
-        "type": "choose",
-        "say": "A circle's radius is doubled. What happens to its area?",
-        "options": [{"text": "It becomes 2 times as big."}, {"text": "It becomes 4 times as big."}, {"text": "It stays the same."}],
-        "answer": 1,
-        "hints": [
-          "Try it with numbers. Compare a circle with radius 1 and a circle with radius 2.",
-          "The radius is used twice in π × r × r. What happens when both of those factors are doubled?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A circle has an area of 78.5 square inches. What is its radius?",
-        "options": [{"text": "25 inches"}, {"text": "12.5 inches"}, {"text": "5 inches"}],
-        "answer": 2,
-        "hints": [
-          "Undo the π first. What is 78.5 ÷ 3.14?",
-          "That number is r × r. What number times itself makes it?"
-        ]
-      },
-      {
-        "type": "done",
-        "say": "You turned a circle into a parallelogram to see why its area is π times r times r, and used it to find areas and radii.",
-        "offscreen": "Find a round plate or lid at home. Measure its diameter, work out its area, then trace it on grid paper and count squares to check."
-      }
+      {"type": "done", "say": "You turned a circle into a parallelogram to see why its area is π times r times r, and used it to find areas and radii.", "offscreen": "Find a round plate or lid at home. Measure its diameter, work out its area, then trace it on grid paper and count squares to check."}
     ]
   }
 }

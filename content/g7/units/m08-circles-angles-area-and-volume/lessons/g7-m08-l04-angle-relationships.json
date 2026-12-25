@@ -66,81 +66,87 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "Complementary angles add to 90 degrees. Supplementary angles add to 180 degrees. Where two lines cross, the angles across from each other are equal.", "show": [{"text": "complementary: a + b = 90°"}, {"text": "supplementary: a + b = 180°"}, {"text": "vertical angles are equal"}]},
       {
         "type": "choose",
-        "say": "What is the complement of a 35 degree angle?",
-        "options": [{"text": "145°"}, {"text": "325°"}, {"text": "55°"}],
-        "answer": 2,
-        "hints": [
-          "Complementary angles fit together to make what kind of angle?",
-          "They add to 90 degrees. What do you add to 35 to make 90?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "What is the supplement of a 35 degree angle?",
-        "options": [{"text": "55°"}, {"text": "145°"}, {"text": "325°"}],
-        "answer": 1,
-        "hints": [
-          "Supplementary angles fit together to make a straight line. How many degrees is that?",
-          "What do you add to 35 to make 180?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Two straight lines cross. One of the angles is 70 degrees. What is the angle across from it?",
-        "options": [{"text": "70°"}, {"text": "110°"}, {"text": "20°"}],
+        "say": "What is the supplement of the complement of 35°?",
+        "options": [{"text": "125°"}, {"text": "55°"}, {"text": "145°"}, {"text": "90°"}],
         "answer": 0,
         "hints": [
-          "The angles across from each other where two lines cross are called vertical angles. What do we know about them?",
-          "Vertical angles are always equal to each other."
+          "Start with the last part. What goes with 35° to fill a square corner?",
+          "What goes with that new angle to make a straight line?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two straight lines cross. One of the angles is 38° bigger than a right angle. What are the four angles, in order around the crossing?",
+        "options": [{"text": "128°, 128°, 52°, 52°"}, {"text": "128°, 62°, 128°, 62°"}, {"text": "128°, 52°, 128°, 52°"}, {"text": "128°, 38°, 128°, 38°"}],
+        "answer": 2,
+        "hints": [
+          "How big is that angle?",
+          "Which one shares a straight line with it? Which one is straight across?"
         ]
       },
       {
         "type": "sort",
         "say": "Sort each pair of angles.",
-        "bins": [{"text": "complementary: adds to 90°"}, {"text": "supplementary: adds to 180°"}, {"text": "neither"}],
+        "bins": [{"text": "Complementary"}, {"text": "Supplementary"}, {"text": "Neither"}],
         "items": [
-          {"text": "25° and 65°", "bin": 0},
-          {"text": "40° and 50°", "bin": 0},
-          {"text": "100° and 80°", "bin": 1},
-          {"text": "135° and 45°", "bin": 1},
-          {"text": "60° and 60°", "bin": 2},
-          {"text": "90° and 45°", "bin": 2}
+          {"text": "27.5° and 62.5°", "bin": 0},
+          {"text": "Two angles of 45°", "bin": 0},
+          {"text": "Two right angles", "bin": 1},
+          {"text": "41° and 139°", "bin": 1},
+          {"text": "118° and 72°", "bin": 2},
+          {"text": "38° and 62°", "bin": 2}
         ],
         "hints": [
-          "Add the two angles in each pair. What totals are you looking for?",
-          "A total of 90 is complementary, a total of 180 is supplementary, and any other total is neither."
+          "What total does each pair make?",
+          "Which total fills a square corner? Which makes a straight line?"
         ]
       },
       {
         "type": "choose",
-        "say": "Three angles sit side by side along a straight line: 40°, x and 75°. What is x?",
-        "options": [{"text": "115°"}, {"text": "65°"}, {"text": "145°"}],
+        "say": "Three straight lines cross at one point. Two angles that are side by side measure 42° and 71°. How big is the angle next to the 71° angle, on its other side?",
+        "options": [{"text": "113°"}, {"text": "67°"}, {"text": "109°"}, {"text": "42°"}],
         "answer": 1,
         "hints": [
-          "Angles along a straight line add to how many degrees?",
-          "Add the two angles you know, then subtract that from 180."
+          "Sketch it. Which three angles sit on one side of the same line?",
+          "What do those three angles add up to?"
         ]
       },
       {
         "type": "choose",
-        "say": "Four angles go all the way around a point: 120°, 95°, 60° and x. What is x?",
-        "options": [{"text": "275°"}, {"text": "5°"}, {"text": "85°"}],
-        "answer": 2,
+        "say": "Angles of 118°, 90° and 47° go around a point with one more angle. How big is the angle that is missing?",
+        "options": [{"text": "75°"}, {"text": "255°"}, {"text": "85°"}, {"text": "105°"}],
+        "answer": 3,
         "hints": [
-          "All the way around a point is a full turn. How many degrees is that?",
-          "Add the three angles you know, then subtract from 360."
+          "Do these angles make a straight line or a full turn?",
+          "What do the three angles you know add up to?"
         ]
       },
       {
-        "type": "done",
-        "say": "You named adjacent, complementary, supplementary and vertical angles and used them to find unknown angles.",
-        "offscreen": "Look for two straight lines that cross at home, such as the frame of a window, a crossed pair of chopsticks or the lines on a tiled floor. Name a pair of vertical angles and a pair of supplementary angles."
-      }
+        "type": "choose",
+        "say": "Why must the angles across from each other at a crossing be equal?",
+        "options": [{"text": "Because all four angles at a crossing are equal"}, {"text": "Because they add up to 180°"}, {"text": "Because each one makes a straight line with the same angle between them"}, {"text": "Because they point up and down"}],
+        "answer": 2,
+        "hints": [
+          "Pick one of the angles in between. What does it make with the angle on its left? On its right?",
+          "If two angles need the same partner to reach 180°, what do you know about them?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which statement about angles is always true?",
+        "options": [{"text": "An angle bigger than 90° has no complement."}, {"text": "Supplementary angles must touch each other."}, {"text": "Two angles smaller than 90° are complementary."}, {"text": "Vertical angles add up to 180°."}],
+        "answer": 0,
+        "hints": [
+          "Can you draw a picture that breaks one of these rules?",
+          "What would you have to add to 100° to make a square corner?"
+        ]
+      },
+      {"type": "done", "say": "You named adjacent, complementary, supplementary and vertical angles and used them to find unknown angles.", "offscreen": "Look for two straight lines that cross at home, such as the frame of a window, a crossed pair of chopsticks or the lines on a tiled floor. Name a pair of vertical angles and a pair of supplementary angles."}
     ]
   }
 }

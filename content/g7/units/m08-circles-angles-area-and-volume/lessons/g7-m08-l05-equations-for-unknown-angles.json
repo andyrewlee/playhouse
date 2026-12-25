@@ -74,78 +74,87 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 10,
     "screens": [
       {"type": "show", "say": "Name the relationship, write the equation, solve it, then find the angle. Angles of (2x + 20) degrees and 70 degrees make a straight line.", "show": [{"text": "(2x + 20) + 70 = 180"}, {"text": "2x + 90 = 180, so 2x = 90 and x = 45"}, {"text": "the angle is 2(45) + 20 = 110°"}]},
       {
         "type": "choose",
-        "say": "Angles of (3x + 15)° and 105° are supplementary. Which equation fits?",
-        "options": [{"text": "3x + 15 = 105"}, {"text": "3x + 15 + 105 = 90"}, {"text": "3x + 15 + 105 = 180"}],
+        "say": "Two lines cross. One angle is (3x + 15)° and the angle right next to it is 105°. Which equation fits?",
+        "options": [{"text": "3x + 15 = 105"}, {"text": "3x + 15 + 105 = 90"}, {"text": "3x + 15 + 105 = 360"}, {"text": "3x + 15 + 105 = 180"}],
+        "answer": 3,
+        "hints": [
+          "Are the two angles across from each other or side by side?",
+          "What do they make together?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two vertical angles measure (4x − 14)° and 86°. How big is x?",
+        "options": [{"text": "18"}, {"text": "25"}, {"text": "27"}, {"text": "86"}],
+        "answer": 1,
+        "hints": [
+          "Do vertical angles add to something, or match each other?",
+          "What do you do first to undo \"minus 14\"?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A right angle is split into (2x + 7)° and (3x − 2)°. How big is the larger part?",
+        "options": [{"text": "49°"}, {"text": "17°"}, {"text": "41°"}, {"text": "51°"}],
+        "answer": 0,
+        "hints": [
+          "What do the two parts add up to? What is x?",
+          "Is x the angle? Put it back into both labels."
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Which total or rule gives you the equation?",
+        "bins": [{"text": "Add to 90"}, {"text": "Add to 180"}, {"text": "Set them equal"}],
+        "items": [
+          {"text": "3x° and 24° fill the corner of a page", "bin": 0},
+          {"text": "x° and (x + 8)° are complementary", "bin": 0},
+          {"text": "5x° and 65° lie side by side on a straight line", "bin": 1},
+          {"text": "An angle and its supplement", "bin": 1},
+          {"text": "(x + 9)° and 71° are across from each other in an X", "bin": 2},
+          {"text": "The angle between scissor blades and the angle between the handles", "bin": 2}
+        ],
+        "hints": [
+          "Sketch each one. Does it make a square corner or a straight line?",
+          "Do the two angles sit side by side, or across a crossing?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "An angle is 24° less than its supplement. How big is the angle?",
+        "options": [{"text": "33°"}, {"text": "102°"}, {"text": "78°"}, {"text": "156°"}],
         "answer": 2,
         "hints": [
-          "What do supplementary angles add up to?",
-          "Add the two angles and set the sum equal to 180."
+          "If the supplement is x, how do you write the angle?",
+          "What do the two add up to? Which of the two is the question about?"
         ]
       },
       {
         "type": "choose",
-        "say": "Solve 3x + 120 = 180. What is x?",
-        "options": [{"text": "x = 20"}, {"text": "x = 60"}, {"text": "x = 100"}],
-        "answer": 0,
-        "hints": [
-          "First undo the adding. What is 3x by itself?",
-          "Subtract 120 from both sides, then divide both sides by 3."
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "Splitting a right angle into parts gave the equation 3x = 84. What is x?",
-        "a": 3,
-        "b": 28,
-        "op": "×",
-        "unknown": "b",
-        "options": [26, 28, 81],
-        "answer": 28,
-        "hints": [
-          "3 times what number makes 84?",
-          "Divide 84 by 3."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Two vertical angles measure (5x − 12)° and 68°. What is x?",
-        "options": [{"text": "x = 11.2"}, {"text": "x = 16"}, {"text": "x = 56"}],
+        "say": "Four pizza slices fill the whole circle. Their tips measure x°, 2x°, (x + 30)° and 90°. How big is the largest tip?",
+        "options": [{"text": "60°"}, {"text": "120°"}, {"text": "90°"}, {"text": "240°"}],
         "answer": 1,
         "hints": [
-          "Vertical angles are equal. Which equation does that give you?",
-          "5x − 12 = 68. Add 12 to both sides first, then divide by 5."
+          "How many degrees go all the way around? How many x's are there?",
+          "Work out all four tips. Which is largest?"
         ]
       },
       {
         "type": "choose",
-        "say": "Angles of x°, 2x°, 3x° and 90° go all the way around a point. How big is the largest angle?",
-        "options": [{"text": "45°"}, {"text": "135°"}, {"text": "90°"}],
-        "answer": 1,
+        "say": "Priya solves for two angles on a straight line, (6x + 8)° and (2x + 12)°. She gets x = 20 and says the angles are 20° and 160°. What went wrong?",
+        "options": [{"text": "x should be 25."}, {"text": "The angles should add to 90°."}, {"text": "Nothing. 20 + 160 = 180."}, {"text": "She used x as an angle. She should put 20 into both labels."}],
+        "answer": 3,
         "hints": [
-          "All the way around a point is 360 degrees. Write x + 2x + 3x + 90 = 360. What is x?",
-          "Find x, then remember the question asks for the largest angle, 3x, not x itself."
+          "Solve it yourself. Is her x right?",
+          "What does (2x + 12)° come to? Do both angles still make a straight line?"
         ]
       },
-      {
-        "type": "choose",
-        "say": "Ana solved 3x + 15 + 105 = 180, got x = 20, and said the angle (3x + 15)° is 20°. What went wrong?",
-        "options": [{"text": "20 is x. The angle is 3(20) + 15 = 75°."}, {"text": "Nothing. The angle is 20°."}, {"text": "Ana should have set the angles equal to 90."}],
-        "answer": 0,
-        "hints": [
-          "Is x the angle, or a number inside the angle's expression?",
-          "Substitute 20 for x in 3x + 15 to find the angle."
-        ]
-      },
-      {
-        "type": "done",
-        "say": "You wrote equations from angle facts, solved them, and used x to find and check every angle.",
-        "offscreen": "Draw two crossing lines, label one angle with an expression like (4x + 10)°, and give its neighbor a number. Ask someone at home to find x, then check their work."
-      }
+      {"type": "done", "say": "You wrote equations from angle facts, solved them, and used x to find and check every angle.", "offscreen": "Draw two crossing lines, label one angle with an expression like (4x + 10)°, and give its neighbor a number. Ask someone at home to find x, then check their work."}
     ]
   }
 }

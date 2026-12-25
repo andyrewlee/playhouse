@@ -77,81 +77,91 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 10,
     "screens": [
       {"type": "show", "say": "Half a circle has half the area and half the curved edge. A slice with a 90 degree angle at its tip is one quarter of the circle, because a full turn is 360 degrees.", "show": [{"text": "semicircle area = 1/2 × π × r × r"}, {"text": "slice = (angle ÷ 360) of the circle"}]},
       {
         "type": "sort",
-        "say": "Does each job need the circumference or the area?",
-        "bins": [{"text": "circumference: the distance around"}, {"text": "area: the space inside"}],
+        "say": "Which would you find for each job?",
+        "bins": [{"text": "Distance around"}, {"text": "Area"}],
         "items": [
-          {"text": "fence around a round garden", "bin": 0},
-          {"text": "ribbon around a round cake tin", "bin": 0},
-          {"text": "how far a wheel rolls in one turn", "bin": 0},
-          {"text": "grass seed for a round lawn", "bin": 1},
-          {"text": "paint for a round tabletop", "bin": 1},
-          {"text": "glass for a round window", "bin": 1}
+          {"text": "Lights along the rim of a round mirror", "bin": 0},
+          {"text": "How far a cart rolls in 20 wheel turns", "bin": 0},
+          {"text": "Tape to seal the edge of a round lid", "bin": 0},
+          {"text": "Grass a goat can reach on a rope", "bin": 1},
+          {"text": "Cheese to cover a round pizza", "bin": 1},
+          {"text": "Fabric for a half-moon rug", "bin": 1}
         ],
         "hints": [
-          "Is the job about the edge of the circle or the inside of it?",
-          "Fences, ribbons and rolling go along the edge. Seed, paint and glass cover the inside."
+          "Does the job follow a line, or fill a space?",
+          "Would you buy it by the meter or by the square meter?"
         ]
       },
       {
         "type": "choose",
-        "say": "A semicircle has a diameter of 10 centimeters. What is its area?",
-        "options": [{"text": "78.5 square centimeters"}, {"text": "39.25 square centimeters"}, {"text": "157 square centimeters"}],
+        "say": "A half-moon rug has a straight edge 2 m long. How much trim goes all the way around it?",
+        "options": [{"text": "3.14 m"}, {"text": "8.28 m"}, {"text": "6.28 m"}, {"text": "5.14 m"}],
+        "answer": 3,
+        "hints": [
+          "Run your finger around the rug. How many parts does the edge have?",
+          "How long is the curved part? What do you still have to add?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A slice is cut from a circle with a radius of 6 cm. The angle at its tip is 40°. What is the exact area of the slice?",
+        "options": [{"text": "36π square cm"}, {"text": "8π square cm"}, {"text": "4π square cm"}, {"text": "14.4π square cm"}],
+        "answer": 2,
+        "hints": [
+          "How many slices like this would make a full turn?",
+          "What is the area of the whole circle, before you share it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A round pond has a radius of 4 m. A path 1 m wide goes all around it. What is the area of the path?",
+        "options": [{"text": "About 28.26 square meters"}, {"text": "About 3.14 square meters"}, {"text": "About 78.5 square meters"}, {"text": "About 62.8 square meters"}],
+        "answer": 0,
+        "hints": [
+          "What is the radius of the pond and the path together?",
+          "Which area do you have, and which part of it is water?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A bike wheel is 70 cm across. About how many times does it turn in 1 km?",
+        "options": [{"text": "About 14"}, {"text": "About 1,429"}, {"text": "About 910"}, {"text": "About 455"}],
+        "answer": 3,
+        "hints": [
+          "How far does the bike go in one turn?",
+          "How many centimeters are in 1 km?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The biggest possible circle is cut from a square of paper 12 cm on each side. How much paper is left?",
+        "options": [{"text": "About 106.3 square cm"}, {"text": "About 31 square cm"}, {"text": "About 113 square cm"}, {"text": "About 308 square cm"}],
         "answer": 1,
         "hints": [
-          "What is the radius? What would the whole circle's area be?",
-          "A semicircle is half of the circle. Take half of the whole circle's area."
+          "How far across is the biggest circle that fits?",
+          "Which area do you take away from which?"
         ]
       },
       {
-        "type": "choose",
-        "say": "What is the perimeter of that semicircle with a diameter of 10 centimeters?",
-        "options": [{"text": "25.7 centimeters"}, {"text": "15.7 centimeters"}, {"text": "31.4 centimeters"}],
-        "answer": 0,
+        "type": "order",
+        "say": "These are pieces of circles. Put their areas in order from smallest to largest.",
+        "items": [
+          {"text": "a quarter of a circle with a radius of 4 cm"},
+          {"text": "half of a circle with a radius of 4 cm"},
+          {"text": "a third of a circle with a radius of 6 cm"},
+          {"text": "half of a circle with a radius of 6 cm"}
+        ],
         "hints": [
-          "The perimeter goes all the way around the shape. Which two parts make up its edge?",
-          "The curved part is half of the full circumference. Then add the straight side."
+          "What is each radius times itself?",
+          "Do you need to multiply by π to compare them? What can you compare instead?"
         ]
       },
-      {
-        "type": "choose",
-        "say": "A slice is cut from the center of a circle with an angle of 120 degrees at its tip. What fraction of the circle is the slice?",
-        "options": [{"text": "1/4"}, {"text": "1/120"}, {"text": "1/3"}],
-        "answer": 2,
-        "hints": [
-          "How many degrees are in a full turn around the center?",
-          "Write the slice's angle over the full turn and simplify the fraction."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A wheel has a diameter of 50 centimeters. How far does it roll in 10 turns?",
-        "options": [{"text": "157 centimeters"}, {"text": "500 centimeters"}, {"text": "1,570 centimeters"}],
-        "answer": 2,
-        "hints": [
-          "How far does the wheel roll in one turn? Is that its circumference or its area?",
-          "Find 3.14 × 50 for one turn, then multiply by the number of turns."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A round pond with a radius of 3 meters has a path 2 meters wide all around it. What is the area of the path?",
-        "options": [{"text": "about 50.24 square meters"}, {"text": "about 78.5 square meters"}, {"text": "about 12.56 square meters"}],
-        "answer": 0,
-        "hints": [
-          "Picture a big circle of pond and path together, with the pond cut out. What is the big circle's radius?",
-          "Find the area of the big circle and the area of the pond, then subtract."
-        ]
-      },
-      {
-        "type": "done",
-        "say": "You chose between circumference and area and solved problems with half circles, slices, rings and wheels.",
-        "offscreen": "Look for a half circle or a quarter circle at home or outside, such as an arched window or a rounded table end. Measure it and find its area and its perimeter."
-      }
+      {"type": "done", "say": "You chose between circumference and area and solved problems with half circles, slices, rings and wheels.", "offscreen": "Look for a half circle or a quarter circle at home or outside, such as an arched window or a rounded table end. Measure it and find its area and its perimeter."}
     ]
   }
 }

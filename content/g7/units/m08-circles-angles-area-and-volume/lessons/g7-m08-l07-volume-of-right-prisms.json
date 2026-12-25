@@ -69,88 +69,87 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 10,
     "screens": [
       {"type": "show", "say": "Every right prism is a stack of layers the shape of its base. Its volume is the area of the base times the height.", "show": [{"text": "V = B × h"}, {"text": "B = area of the base"}]},
       {
-        "type": "equation",
-        "say": "A prism's base has an area of 12 square centimeters, and the prism is 10 centimeters tall. What is its volume in cubic centimeters?",
-        "a": 12,
-        "b": 10,
-        "op": "×",
-        "options": [22, 120, 240],
-        "answer": 120,
-        "hints": [
-          "Each layer holds as many cubes as the base area. How many layers are there?",
-          "Multiply the base area by the height."
-        ]
-      },
-      {
         "type": "choose",
-        "say": "A triangular prism has triangle ends with a base of 8 centimeters and a height of 5 centimeters, and it is 9 centimeters long. What is its volume?",
-        "options": [{"text": "180 cubic centimeters"}, {"text": "360 cubic centimeters"}, {"text": "22 cubic centimeters"}],
-        "answer": 0,
-        "hints": [
-          "First find the area of one triangle end. Is it base times height, or half of that?",
-          "The triangle is half of 8 × 5. Multiply that area by the length of 9."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A prism has trapezoid bases with parallel sides of 4 and 10 units and a height of 4 units. The prism is 10 units long. What is its volume?",
-        "options": [{"text": "560 cubic units"}, {"text": "140 cubic units"}, {"text": "280 cubic units"}],
-        "answer": 2,
-        "hints": [
-          "Find the area of the trapezoid base first. What is the average of the parallel sides?",
-          "The base is the average of 4 and 10, times 4. Then multiply by the length."
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "A prism has a volume of 360 cubic inches and a base area of 24 square inches. How tall is it, in inches?",
-        "a": 24,
-        "b": 15,
-        "op": "×",
-        "unknown": "b",
-        "options": [12, 15, 336],
-        "answer": 15,
-        "hints": [
-          "V = B × h. What number times 24 makes 360?",
-          "Divide the volume by the base area."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A box is 2.5 meters long, 2 meters wide and 1.2 meters tall. What is its volume?",
-        "options": [{"text": "5.7 cubic meters"}, {"text": "6 cubic meters"}, {"text": "60 cubic meters"}],
+        "say": "A triangular prism has triangle ends 7 cm wide and 6 cm tall. It is 12.5 cm long. What is its volume?",
+        "options": [{"text": "525 cubic cm"}, {"text": "262.5 cubic cm"}, {"text": "25.5 cubic cm"}, {"text": "268.5 cubic cm"}],
         "answer": 1,
         "hints": [
-          "Volume multiplies the three measurements. Is 5.7 what you get by adding or by multiplying?",
-          "Find 2.5 × 2 first, then multiply by 1.2."
+          "What is the area of just one triangle end?",
+          "How many layers, each 1 cm thick, are stacked along the length?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A box is 2 1/2 ft long, 1 1/2 ft wide and 2/3 ft deep. How much soil fills it?",
+        "options": [{"text": "4 2/3 cubic feet"}, {"text": "3 3/4 cubic feet"}, {"text": "1 1/3 cubic feet"}, {"text": "2 1/2 cubic feet"}],
+        "answer": 3,
+        "hints": [
+          "What is the area of the bottom, as a fraction?",
+          "Is the depth more or less than 1 foot? What does that do to the volume?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A gutter is a prism with trapezoid ends. The parallel sides are 10 cm and 14 cm, and it is 8 cm deep. The gutter is 250 cm long. How many liters does it hold?",
+        "options": [{"text": "48 liters"}, {"text": "28 liters"}, {"text": "24 liters"}, {"text": "24,000 liters"}],
+        "answer": 2,
+        "hints": [
+          "What is the average of the two parallel sides? What is the area of one end?",
+          "How many cubic centimeters are in 1 liter?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A prism has a volume of 54 cubic inches. Its ends are right triangles with legs of 3 inches and 8 inches. How long is it?",
+        "options": [{"text": "4 1/2 inches"}, {"text": "2 1/4 inches"}, {"text": "42 inches"}, {"text": "648 inches"}],
+        "answer": 0,
+        "hints": [
+          "What is the area of one triangle end?",
+          "If each 1-inch layer holds that much, how many layers make 54?"
         ]
       },
       {
         "type": "sort",
-        "say": "Does each job need volume or surface area?",
-        "bins": [{"text": "volume: filling the inside"}, {"text": "surface area: covering the outside"}],
+        "say": "What should you find for each job?",
+        "bins": [{"text": "Volume"}, {"text": "Surface area"}],
         "items": [
-          {"text": "soil to fill a planter", "bin": 0},
-          {"text": "water in a trough", "bin": 0},
-          {"text": "packing peanuts to fill a crate", "bin": 0},
-          {"text": "paint for a toy chest", "bin": 1},
-          {"text": "plastic wrap around a box", "bin": 1},
-          {"text": "cardboard to make a cereal box", "bin": 1}
+          {"text": "Sand to fill a sandbox", "bin": 0},
+          {"text": "Water a fish tank holds", "bin": 0},
+          {"text": "How many blocks a crate holds", "bin": 0},
+          {"text": "Tiles for the bottom and walls of a pool", "bin": 1},
+          {"text": "Paper to wrap a present", "bin": 1},
+          {"text": "Paint for the outside of a shed", "bin": 1}
         ],
         "hints": [
-          "Is the job about the space inside the solid or the skin around it?",
-          "Filling uses cubic units. Painting, wrapping and making the box cover faces."
+          "Are you filling the inside or covering the skin?",
+          "Would you measure it in cubic units or square units?"
         ]
       },
       {
-        "type": "done",
-        "say": "You found volumes of all kinds of right prisms with V = B × h, worked backward to a height, and chose between volume and surface area.",
-        "offscreen": "Find a box or a container at home. Measure it, work out its volume in cubic centimeters, and change it to liters. Then fill it with water from a measuring jug to check, if it can hold water."
-      }
+        "type": "choose",
+        "say": "An L-shaped garden bed is a 6 ft by 5 ft rectangle with a 2 ft by 3 ft corner cut out. It is 1 1/2 ft deep. How much soil does it hold?",
+        "options": [{"text": "45 cubic feet"}, {"text": "25 1/2 cubic feet"}, {"text": "54 cubic feet"}, {"text": "36 cubic feet"}],
+        "answer": 3,
+        "hints": [
+          "What is the area of the ground the bed covers?",
+          "Is the corner part of the bed? How deep is the soil?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two boxes have the same base. One is 3 times as tall as the other. What is true?",
+        "options": [{"text": "The tall box has 3 times the surface area."}, {"text": "The tall box has 3 times the volume."}, {"text": "The tall box has 9 times the volume."}, {"text": "The tall box has 27 times the volume."}],
+        "answer": 1,
+        "hints": [
+          "How many layers does each box have if every layer is the same?",
+          "When the box gets taller, do the top and bottom grow too?"
+        ]
+      },
+      {"type": "done", "say": "You found volumes of all kinds of right prisms with V = B × h, worked backward to a height, and chose between volume and surface area.", "offscreen": "Find a box or a container at home. Measure it, work out its volume in cubic centimeters, and change it to liters. Then fill it with water from a measuring jug to check, if it can hold water."}
     ]
   }
 }
