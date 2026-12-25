@@ -74,25 +74,25 @@ A lesson takes one to three days. On day 1 you teach it together. On the later d
 	{
 		id: "more",
 		title: "Teaching two or three at once",
-		markdown: `You can teach only one child at a time, so the day is built around that. Add each child under **Kids**, and **Today** shows every list on one card: what needs you, what each child can do alone, and what you do together.
+		markdown: `You can teach only one child at a time. Add each child under **Kids**, and **Today** shows a card for everyone: who to teach first, what each child can do alone, and what you do together.
 
 **The order that works**
 
 1. **Start with the child who can do least alone**, usually the youngest. The older one does practice, reading and writing.
-2. **Swap.** The older one has a new lesson with you. The younger one plays, draws or builds nearby. With a child under 7, change over after every lesson, not after all of them.
-3. **Come together** for reading aloud, art and moving. One tick on the card puts it in every child's record.
+2. **Swap.** The older one has a new lesson with you while the younger one plays nearby. With a child under 7, change over after every lesson.
+3. **Come together** for reading aloud, art and moving. One tick on the card goes in every child's record.
 
-**What they can do alone.** From Grade 3: the last day of a lesson, quick practice, their own reading and most of their writing. Read the instructions together, see the first two answers, and look at the page the same day. In Grades 1 and 2: the practice games and some writing, in the same room as you. A child in Kindergarten or younger can play while you teach, but their lessons all need you.
+**What they can do alone.** From Grade 3: the last day of a lesson, quick practice, their own reading and most of their writing. Start them off, and look at the page the same day. In Grades 1 and 2: the practice games and some writing, in the same room as you. A younger child's lessons all need you.
 
-**What they can share.** Reading aloud, art, music and moving, at any ages. Read a book the older one likes and let the younger one draw while they listen. Math and English stay their own.
+**What they can share.** Reading aloud, art, music and moving, at any ages. Math and English stay their own.
 
-**Science and history together.** With children one or two grades apart, teach one lesson to both. At the start of a school year, switch to each child in turn, and in **Settings**, under "Each subject's grade", choose the same grade of science and history for both. The same lesson then comes up for both on the same day, on the Together list. Ask more writing of the older one, and let the younger one say or draw the answer. With children further apart, keep their own lessons, and let the younger one join in for the experiments and the stories.
+**Science and history together.** This works for children one or two grades apart. At the start of a school year, switch to each child in turn, and in **Settings**, under "Each subject's grade", choose the same grade of science and history for both. The same lesson then comes up for both on the same day. Ask the older one to write more, and let the younger one say or draw the answer.
 
-**A baby or a toddler too?** Save the lessons that need you for the nap. Read aloud with the little one on your lap. Keep a box of toys that comes out only for school, and keep beads, coins and other small things out of reach.
+**A baby or a toddler too?** Save the lessons that need you for the nap, and read aloud with the little one on your lap. Keep beads, coins and other small things out of reach.
 
-**Working in the morning?** From about Grade 4, children can do the lists on their own first, with a grown-up within reach. Teach the new lessons when you're free. It doesn't matter if school starts after lunch.
+**Working in the morning?** From about Grade 4, children can do the lists on their own first, with a grown-up within reach. Teach the new lessons when you're free, even after lunch.
 
-**Too much for one day?** Keep each child's math and reading, and one read-aloud for everyone. Science and history can wait a day, and so can writing. Nothing is late: each list goes on from the last thing you ticked. If it's too much every week, do science and history on fewer days and let the year run longer.`,
+**Too much for one day?** Keep each child's math and reading, and one read-aloud for everyone. The rest can wait: each list goes on from the last thing you ticked. If it's too much every week, let the year run longer.`,
 	},
 	{
 		id: "ask",

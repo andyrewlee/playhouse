@@ -4,7 +4,7 @@ import { afterAll, beforeEach, describe, expect, test } from "bun:test"
 import { Effect, Layer } from "effect"
 import { AtomRegistry } from "effect/reactivity"
 import { HtmlLocator, HtmlPlay } from "effect/ui/html/testing"
-import { TestHost } from "effect/ui/testing"
+import { Locator, TestHost } from "effect/ui/testing"
 
 GlobalRegistrator.register({ url: "http://localhost/" })
 afterAll(() => GlobalRegistrator.unregister())
@@ -122,12 +122,21 @@ describe("everyone's day on Today", () => {
 				yield* wait
 				expect(registry.get(logAtom)).toEqual([])
 				expect(puts.map((p) => p.path)).toEqual(["/api/kids/ivy/state/log"])
-				yield* play.click(tick("Done, Wren: Handwriting"))
-				yield* wait
-				expect(registry.get(logAtom).map((e) => e.key)).toEqual(["letters"])
-				expect(puts).toHaveLength(1)
 				// nothing of Ivy's is kept on this device
-				expect(localStorage.getItem("playhouse-log-v1")).not.toContain('"practice"')
+				expect(localStorage.getItem("playhouse-log-v1") ?? "").not.toContain('"practice"')
+			}).pipe(Effect.provide(layer), Effect.scoped),
+		)
+	})
+
+	test("the list of the child in use isn't shown a second time", async () => {
+		const { layer } = open()
+		await Effect.runPromise(
+			Effect.gen(function* () {
+				const play = yield* HtmlPlay.make(EveryoneToday, { today: TODAY })
+				yield* wait
+				yield* play.expect(tick("Done, Ivy: Quick practice")).toExist()
+				yield* play.expect(tick("Done, Wren: Handwriting")).toBeAbsent()
+				yield* play.expect(Locator.text("The list is under this card.", { exact: false })).toExist()
 			}).pipe(Effect.provide(layer), Effect.scoped),
 		)
 	})

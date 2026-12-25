@@ -117,6 +117,7 @@ const styles = stylex.create({
 	tick: { width: 22, height: 22 },
 	done: { color: "var(--muted-foreground)" },
 	open: { marginTop: 12 },
+	below: { marginTop: 12, marginInline: 0, marginBottom: 0 },
 	together: {
 		marginTop: 18,
 		paddingTop: 6,
@@ -266,8 +267,10 @@ export const EveryoneTodayNoDeps = Html.component({
 						),
 						kid.off !== undefined &&
 							sx(h.p, undefined, ps.muted).key("off").children(`A day off: ${kid.off}`),
-						Part(h, "With you", kid.id, kid.name, kid.withYou),
-						Part(h, "On their own", kid.id, kid.name, kid.own),
+						// the list of the kid in use is right under this card, with its lessons to open
+						kid.id === family.inUse && kid.off === undefined && Below(h, kid),
+						kid.id !== family.inUse && Part(h, "With you", kid.id, kid.name, kid.withYou),
+						kid.id !== family.inUse && Part(h, "On their own", kid.id, kid.name, kid.own),
 						kid.id !== family.inUse &&
 							Button(h, { size: "sm", style: styles.open })
 								.key("open")
@@ -323,6 +326,22 @@ function dayInUse(
 		off: daysOffOf(settings)[today],
 		lines: linesOf(level, plan.blocks, titleIn(COURSE, name)),
 	}
+}
+
+/** How long the kid in use needs, in place of a second copy of their list. */
+function Below(h: H, { withYou, own }: { withYou: readonly Line[]; own: readonly Line[] }) {
+	const minutes = (lines: readonly Line[]) => duration(lines.reduce((n, l) => n + l.minutes, 0))
+	return sx(h.p, undefined, styles.below)
+		.key("below")
+		.children(
+			[
+				withYou.length > 0 && `With you: ${minutes(withYou)}.`,
+				own.length > 0 && `On their own: ${minutes(own)}.`,
+				"The list is under this card.",
+			]
+				.filter(Boolean)
+				.join(" "),
+		)
 }
 
 function Part(h: H, title: string, kid: string, name: string, lines: readonly Line[]) {

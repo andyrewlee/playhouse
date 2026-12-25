@@ -115,7 +115,7 @@ Tests in `packages/content/tests` import the real `content/` directly (not cours
 
 **To change math facts practice.** `apps/app/src/engine/facts.ts` has the sets, the tip for each, the lesson each one waits for (`TAUGHT_IN`) and when a fact counts as known; `islands/facts/FactsPage.ts` is the page.
 
-**To change the school year or day.** `packages/curriculum/src/year.ts` lays the lessons, checks and daily habits over the weeks. Today, The year and `get_plan` all read it. A family with more than one kid also gets every list on one card (`islands/today/EveryoneToday.ts`, logic in `parent/everyone.ts`): what needs the grown-up, what each kid can do alone, and what is done together and ticked once for all. The other kids' days are asked of the server for that page and never stored on the device.
+**To change the school year or day.** `packages/curriculum/src/year.ts` lays the lessons, checks and daily habits over the weeks. Today, The year and `get_plan` all read it. A family with more than one kid also gets a card for all of them (`islands/today/EveryoneToday.ts`, logic in `parent/everyone.ts`): what needs the grown-up, what each kid can do alone, and what is done together and ticked once for all. The kid in use has only their minutes there, because their list is right under it. The other kids' days are asked of the server for that page and never stored on the device.
 
 **To add a printable.** A course-wide printable goes in `packages/printables/src` and is wired into `print.ts`. A level's own student pages are drawn by that level's Python tools into `content/<level>/printables/` and merged in lesson order.
 
