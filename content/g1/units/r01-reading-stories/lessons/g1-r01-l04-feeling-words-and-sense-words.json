@@ -97,7 +97,7 @@
       },
       {
         "type": "choose",
-        "say": "'The pan begins to sizzle.' Sizzle is a word you can do what with?",
+        "say": "'The pan begins to sizzle.' The word sizzle helps you do what?",
         "options": [
           {"picture": "ear", "text": "hear"},
           {"picture": "eye", "text": "see"},

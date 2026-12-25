@@ -121,7 +121,7 @@ Read the story The Red Kite again first. Then copy these onto paper or use the p
 
 **Answer key:** 1 to 6. Each word read quickly without sounding out letter by letter. 7. Every word read correctly, with have, one, was and there read on sight. 8. Every word read correctly. 9. Every word read correctly, with muffins read in two parts if needed. 10. said
 
-In the app game, your child picks which written word says said, was or they. Before each tap, have them point to the heart part of the word they choose.
+In the app game, your child picks the tricky word that fits each sentence. Before each tap, have them point to the heart part of the word they choose.
 
 ## If your child needs more support
 

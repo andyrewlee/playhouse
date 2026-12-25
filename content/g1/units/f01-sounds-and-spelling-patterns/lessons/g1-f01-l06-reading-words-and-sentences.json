@@ -128,10 +128,10 @@
       },
       {
         "type": "choose",
-        "say": "Tap the word: crash.",
+        "say": "Which word means to bump into something hard?",
         "options": [{"text": "trash"}, {"text": "crab"}, {"text": "crash"}],
         "answer": 2,
-        "hints": ["Crash ends with a letter team. Which words end with sh?", "Now look at the start. Which one starts with c and r?"]
+        "hints": ["The word ends with a letter team. Which words end with sh?", "Now look at the start. Which one starts with c and r?"]
       },
       {
         "type": "choose",

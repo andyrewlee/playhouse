@@ -77,45 +77,48 @@
       {"type": "show", "say": "Some words follow patterns, like duck, ship and cake. Some are tricky, like said and was. New words, we sound out.", "show": [{"text": "duck  ship  cake"}, {"text": "said  was  they"}]},
       {
         "type": "build-word",
-        "say": "Spell duck. Tap the letters in order.",
+        "say": "Spell the name of this picture. Tap the letters in order.",
+        "look": {"picture": "duck"},
         "word": "duck",
         "letters": ["d", "u", "c", "k", "g"],
-        "hints": ["Say duck slowly. What sound comes at the end?", "After a short vowel, the /k/ sound at the end is often two letters. Which two?"]
+        "hints": ["Say the name slowly. What sound comes at the end?", "After a short vowel, the /k/ sound at the end is often two letters. Which two?"]
       },
       {
         "type": "build-word",
-        "say": "Spell ship. Tap the letters in order.",
+        "say": "Spell the name of this picture. Tap the letters in order.",
+        "look": {"picture": "ship"},
         "word": "ship",
         "letters": ["s", "h", "i", "p", "c"],
-        "hints": ["What two letters make the /sh/ sound?", "After /sh/, what is the vowel sound in ship?"]
+        "hints": ["What two letters make the /sh/ sound?", "After /sh/, what is the vowel sound in the name?"]
       },
       {
         "type": "build-word",
-        "say": "Spell cake. Tap the letters in order.",
+        "say": "Spell the name of this picture. Tap the letters in order.",
+        "look": {"picture": "cake"},
         "word": "cake",
         "letters": ["c", "a", "k", "e", "t"],
-        "hints": ["Does the a in cake say its name?", "When a says its name like this, what silent letter goes at the end?"]
+        "hints": ["Say the name slowly. Does the a say its name?", "When a says its name like this, what silent letter goes at the end?"]
       },
       {
         "type": "choose",
-        "say": "Which one spells said?",
+        "say": "Which spelling is right? \"I can help,\" ___ Mom.",
         "options": [{"text": "sed"}, {"text": "sayd"}, {"text": "said"}],
         "answer": 2,
-        "hints": ["Said is a tricky word. Is it spelled the way it sounds?", "The tricky part is in the middle. Which choice has a and i in the middle?"]
+        "hints": ["This word tells that Mom talked. It is a tricky word. Is it spelled the way it sounds?", "The tricky part is in the middle. Which choice has a and i in the middle?"]
       },
       {
         "type": "choose",
-        "say": "Which one spells they?",
+        "say": "Which spelling is right? Ana and Leo ran until ___ got tired.",
         "options": [{"text": "thay"}, {"text": "they"}, {"text": "the"}],
         "answer": 1,
-        "hints": ["They starts with th. What letters come after th?", "The end of they is spelled with e and one more letter. Which choice has it?"]
+        "hints": ["The word starts with th. What letters come after th?", "The end of the word is spelled with e and one more letter. Which choice has it?"]
       },
       {
         "type": "choose",
-        "say": "Which one spells was?",
+        "say": "Which spelling is right? Yesterday ___ my birthday.",
         "options": [{"text": "was"}, {"text": "wuz"}, {"text": "waz"}],
         "answer": 0,
-        "hints": ["Was is a tricky word. Does it have a u in it?", "Its tricky part is an a and an s. Which choice has both?"]
+        "hints": ["This is a tricky word. Does it have a u in it?", "Its tricky part is an a and an s. Which choice has both?"]
       },
       {
         "type": "choose",

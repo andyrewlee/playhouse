@@ -107,7 +107,7 @@
       },
       {
         "type": "choose",
-        "say": "Picture 1 shows a soccer ball by the door. What did Leo want to do?",
+        "say": "A soccer ball sits by Leo's door, but it is raining. What did Leo want to do?",
         "options": [
           {"text": "Go swimming"},
           {"text": "Play soccer at the park"},
@@ -118,7 +118,7 @@
           "Leo said, 'No park today.' Where did he want to go?",
           "What do you do with a soccer ball at the park?"
         ],
-        "praise": "Right! The picture shows the ball, and the words say park. You put them together."
+        "praise": "Right! The ball is one clue, and the word park is another. You put them together."
       },
       {
         "type": "choose",
@@ -151,7 +151,8 @@
       },
       {
         "type": "choose",
-        "say": "Picture 3 shows the sun out the window. What does that tell you about the end of the story?",
+        "say": "At the end of the story, you can see this out the window. What does it tell you?",
+        "look": {"picture": "sun"},
         "options": [
           {"text": "It got dark."},
           {"text": "It began to snow."},

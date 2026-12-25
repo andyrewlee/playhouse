@@ -68,7 +68,7 @@
       { "type": "show", "say": "Long ago, a great river ran through a desert. People built a whole kingdom beside it.", "show": [{ "text": "desert" }, { "text": "river" }] },
       {
         "type": "order",
-        "say": "What happened by the Nile each year, long ago?",
+        "say": "What happened by the Nile each year, long ago? Start with the flood.",
         "items": [{ "text": "The river rises over the fields." }, { "text": "The water goes down and leaves mud." }, { "text": "Farmers plant seeds." }, { "text": "People cut the wheat." }],
         "hints": ["You can't plant while the field is under water. What has to come first?", "What made the mud?"]
       },

@@ -88,10 +88,11 @@
       },
       {
         "type": "choose",
-        "say": "Which word says tube?",
+        "say": "Which word names this picture?",
+        "look": {"picture": "tube"},
         "options": [{"text": "tub"}, {"text": "tube"}],
         "answer": 1,
-        "hints": ["Tube has a long u. It says the name of u. What letter makes the u say its name?", "Look for the word with an e at the end."]
+        "hints": ["The name has a long u. It says the name of u. What letter makes the u say its name?", "Look for the word with an e at the end."]
       },
       {
         "type": "choose",
@@ -116,10 +117,11 @@
       },
       {
         "type": "build-word",
-        "say": "Spell bike. You hear the name of i, so it needs a silent e.",
+        "say": "Spell the name of this picture. You hear the name of i, so it needs a silent e.",
+        "look": {"picture": "bike"},
         "word": "bike",
         "letters": ["b", "i", "k", "e", "a"],
-        "hints": ["Say bike slowly: /b/ /I/ /k/. Which letters make those sounds?", "Now the i needs to say its name. What goes at the very end?"]
+        "hints": ["Say the name slowly: /b/ /I/ /k/. Which letters make those sounds?", "Now the i needs to say its name. What goes at the very end?"]
       },
       {
         "type": "read-word",

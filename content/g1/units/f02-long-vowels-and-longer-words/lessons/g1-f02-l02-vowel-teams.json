@@ -93,10 +93,11 @@
       },
       {
         "type": "choose",
-        "say": "Which word says boat?",
+        "say": "Which word names this picture?",
+        "look": {"picture": "boat"},
         "options": [{"text": "boat"}, {"text": "bat"}, {"text": "bait"}],
         "answer": 0,
-        "hints": ["Boat has a long o. Which team says o?", "Look for the word with o and a side by side."]
+        "hints": ["The name has a long o. Which team says o?", "Look for the word with o and a side by side."]
       },
       {
         "type": "sort",
@@ -114,10 +115,11 @@
       },
       {
         "type": "build-word",
-        "say": "Spell tree. The long e is spelled with two e's.",
+        "say": "Spell the name of this picture. The long e is spelled with two e's.",
+        "look": {"picture": "tree"},
         "word": "tree",
         "letters": ["t", "r", "e", "e", "a"],
-        "hints": ["Say tree slowly. What are the first two sounds?", "/t/ /r/, then the long e. Which team spells long e with two of the same letter?"]
+        "hints": ["Say the name slowly. What are the first two sounds?", "/t/ /r/, then the long e. Which team spells long e with two of the same letter?"]
       },
       {
         "type": "choose",

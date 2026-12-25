@@ -89,14 +89,15 @@
       },
       {
         "type": "choose",
-        "say": "Where did you learn that the caterpillar has yellow, black and white stripes?",
-        "options": [{"text": "From the pictures"}, {"text": "From the words"}],
+        "say": "Look at this caterpillar. How do you know that its head is red?",
+        "look": {"picture": "caterpillar"},
+        "options": [{"text": "The picture shows it."}, {"text": "The words say it."}],
         "answer": 0,
         "hints": [
           "Do the words say any colors at all?",
-          "Think of Picture 2. What did you see on the caterpillar?"
+          "Look at its head. Did you see the color, or did a sentence tell you?"
         ],
-        "praise": "Yes. The words never say the colors. The picture showed the stripes."
+        "praise": "Yes. The words never say the colors. The picture showed the red head."
       },
       {
         "type": "choose",
@@ -111,13 +112,14 @@
       },
       {
         "type": "sort",
-        "say": "Did you learn it from the pictures or from the words?",
-        "bins": [{"text": "Pictures"}, {"text": "Words"}],
+        "say": "Look at this butterfly. Did you learn it from the picture or from the words?",
+        "look": {"picture": "butterfly"},
+        "bins": [{"text": "Picture"}, {"text": "Words"}],
         "items": [
-          {"text": "The chrysalis is green with gold dots.", "bin": 0},
-          {"text": "The butterfly's wings are wet at first.", "bin": 1},
-          {"text": "The butterfly is orange and black.", "bin": 0},
-          {"text": "The caterpillar is very hungry.", "bin": 1}
+          {"text": "Its top wings are purple.", "bin": 0},
+          {"text": "Its wings are wet at first.", "bin": 1},
+          {"text": "Its bottom wings are pink.", "bin": 0},
+          {"text": "It climbs out of a hard case.", "bin": 1}
         ],
         "hints": [
           "Is the card about a color? The words never tell colors.",
@@ -126,7 +128,7 @@
       },
       {
         "type": "choose",
-        "say": "Use the pictures and the words. What is a chrysalis?",
+        "say": "What is a chrysalis?",
         "options": [
           {"text": "A kind of flower"},
           {"text": "A nest for eggs"},
@@ -134,10 +136,10 @@
         ],
         "answer": 2,
         "hints": [
-          "In Picture 3, what is hanging from the twig?",
+          "What hangs from the twig before the butterfly comes out?",
           "The words say the caterpillar's body changes inside it. Which answer fits?"
         ],
-        "praise": "Yes. You used the picture and the words together."
+        "praise": "Yes. The words told you what happens inside it."
       },
       {
         "type": "order",

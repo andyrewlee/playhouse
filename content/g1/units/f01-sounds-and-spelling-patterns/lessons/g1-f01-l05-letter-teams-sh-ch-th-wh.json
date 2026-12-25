@@ -79,24 +79,27 @@
       {"type": "show", "say": "Two letters can team up to make one new sound. s and h make /sh/. c and h make /ch/. t and h make /th/. w and h make /w/.", "show": [{"text": "sh"}, {"text": "ch"}, {"text": "th"}, {"text": "wh"}]},
       {
         "type": "choose",
-        "say": "Which letter team says /ch/, like chin?",
+        "say": "Say the name of this picture. Which letter team starts it?",
+        "look": {"picture": "cheese"},
         "options": [{"text": "sh"}, {"text": "ch"}, {"text": "th"}],
         "answer": 1,
-        "hints": ["Say chin. Does it start like a train, a quiet shh or a tongue peek?", "The train sound starts with the letter c. Which team starts with c?"]
+        "hints": ["Does the name start like a train, a quiet shh or a tongue peek?", "The train sound starts with the letter c. Which team starts with c?"]
       },
       {
         "type": "choose",
-        "say": "Which letter team says /th/, like thumb?",
+        "say": "Say the name of this picture. Which letter team starts it?",
+        "look": {"picture": "thumb"},
         "options": [{"text": "wh"}, {"text": "ch"}, {"text": "th"}],
         "answer": 2,
-        "hints": ["Say thumb. Feel your tongue peek out between your teeth.", "That tongue-peek sound starts with the letter t. Which team starts with t?"]
+        "hints": ["Say the name slowly. Feel your tongue peek out between your teeth.", "That tongue-peek sound starts with the letter t. Which team starts with t?"]
       },
       {
         "type": "choose",
-        "say": "Which letter team starts the words when and which?",
+        "say": "Say the name of this picture. Which letter team starts it?",
+        "look": {"picture": "whale"},
         "options": [{"text": "wh"}, {"text": "sh"}, {"text": "th"}],
         "answer": 0,
-        "hints": ["Say when. It starts like wet. Which team has a w?", "Look for the team that starts with the letter w."]
+        "hints": ["The name starts like wet. Which team has a w?", "Look for the team that starts with the letter w."]
       },
       {
         "type": "read-word",
@@ -124,31 +127,31 @@
       },
       {
         "type": "choose",
-        "say": "Tap the word: when.",
+        "say": "Which word asks about time?",
         "options": [{"text": "hen"}, {"text": "then"}, {"text": "when"}],
         "answer": 2,
-        "hints": ["When starts with the /w/ sound. Which team makes it?", "Look at the first two letters of each word. Which one starts with a w?"]
+        "hints": ["The word starts with the /w/ sound. Which team makes it?", "Look at the first two letters of each word. Which one starts with a w?"]
       },
       {
         "type": "choose",
-        "say": "Tap the word: shop.",
+        "say": "Which word names a place where you buy things?",
         "options": [{"text": "chop"}, {"text": "shop"}, {"text": "stop"}],
         "answer": 1,
         "hints": ["These all end the same. Look at the start of each word.", "Which team makes the quiet shh sound? Find the word that starts with it."]
       },
       {
         "type": "build-word",
-        "say": "Spell chop. A letter team goes on one tile.",
+        "say": "Spell the word that means to cut with an ax. A letter team goes on one tile.",
         "word": "chop",
         "letters": ["ch", "o", "p", "sh"],
-        "hints": ["Say chop slowly. What is the first sound? Which team makes it?", "Now say the vowel and the last sound. Which tiles make them?"]
+        "hints": ["Say the word slowly. What is the first sound? Which team makes it?", "Now say the vowel and the last sound. Which tiles make them?"]
       },
       {
         "type": "build-word",
-        "say": "Spell whip. A letter team goes on one tile.",
+        "say": "Spell the word that means to beat cream until it is fluffy. A letter team goes on one tile.",
         "word": "whip",
         "letters": ["wh", "i", "p", "th"],
-        "hints": ["Whip starts with /w/, like when. Which team starts when?", "Now the short i from itch, and the last sound. Which tiles?"]
+        "hints": ["The word starts with /w/, like when. Which team starts when?", "Now the short i from itch, and the last sound. Which tiles?"]
       },
       {"type": "done", "say": "You read and spelled letter teams! Now let's play away from the screen.", "offscreen": "Team flip: lay the sh, ch, th and wh cards face down. Your child flips one, says its sound and thinks of a word with it (shop, chin, bath, when). Then you take a turn."}
     ]

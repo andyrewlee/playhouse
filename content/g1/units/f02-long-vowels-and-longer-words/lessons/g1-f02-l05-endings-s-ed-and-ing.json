@@ -94,10 +94,10 @@
       },
       {
         "type": "choose",
-        "say": "Which word says landed?",
+        "say": "Which word fits? Yesterday a bird ___ on the fence.",
         "options": [{"text": "landed"}, {"text": "lands"}, {"text": "landing"}],
         "answer": 0,
-        "hints": ["All three have the base word land. Listen to the ending in landed.", "Landed ends with /ed/. Which ending is spelled e, d?"]
+        "hints": ["All three have the base word land. Did this already happen, or is it happening now?", "It already happened. Which ending is spelled e, d?"]
       },
       {
         "type": "choose",
@@ -108,7 +108,7 @@
       },
       {
         "type": "build-word",
-        "say": "Spell resting. Spell the base word rest, then add the ending.",
+        "say": "Spell the word that fits: Kim is tired, so she is ___. Spell the base word, then add the ending.",
         "word": "resting",
         "letters": ["r", "e", "s", "t", "i", "n", "g", "d"],
         "hints": ["First spell the base word: /r/ /e/ /s/ /t/.", "Now add the ending you hear at the end: i, n, g."]

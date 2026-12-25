@@ -77,14 +77,16 @@
       {"type": "show", "say": "Names, days and months start with a capital letter. A date has a comma between the day and the year.", "show": {"text": "Ana visits Grandpa on June 9, 2027."}},
       {
         "type": "choose",
-        "say": "Tap the lowercase b.",
+        "say": "Tap the lowercase letter that starts the name of this picture.",
+        "look": {"picture": "ball"},
         "options": [{"letter": "d"}, {"letter": "p"}, {"letter": "b"}, {"letter": "q"}],
         "answer": 2,
-        "hints": ["A lowercase b starts with a tall line. Which letters have a tall line?", "Think of the word bed: the b is on the left, so its bump faces right. Which tall letter has its bump on the right?"]
+        "hints": ["The name starts with /b/. A lowercase b starts with a tall line. Which letters have a tall line?", "Think of the word bed: the b is on the left, so its bump faces right. Which tall letter has its bump on the right?"]
       },
       {
         "type": "choose",
-        "say": "Tap the capital G.",
+        "say": "Tap the capital letter that starts the name of this picture.",
+        "look": {"picture": "goat"},
         "options": [{"letter": "C"}, {"letter": "G"}, {"letter": "g"}],
         "answer": 1,
         "hints": ["A capital letter is a big letter. Which two letters are big?", "A G looks like a C with a little shelf. Which big letter has the shelf?"]

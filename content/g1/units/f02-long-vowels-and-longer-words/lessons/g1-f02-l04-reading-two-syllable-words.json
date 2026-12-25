@@ -107,14 +107,14 @@
       },
       {
         "type": "build-word",
-        "say": "Spell sunset. Spell sun, then spell set.",
+        "say": "Spell the word that means the end of the day, when the sky turns orange. Spell the first part, then the second part.",
         "word": "sunset",
         "letters": ["s", "u", "n", "s", "e", "t", "i"],
-        "hints": ["Spell the first part, sun. What are its three sounds?", "Now spell the second part, set: /s/ /e/ /t/."]
+        "hints": ["Say the word in two parts. What are the three sounds in the first part?", "Now spell the second part: /s/ /e/ /t/."]
       },
       {
         "type": "choose",
-        "say": "Read each word. Which one says insect?",
+        "say": "Which word names a small animal with six legs, like an ant?",
         "options": [{"text": "inside"}, {"text": "insect"}, {"text": "invent"}],
         "answer": 1,
         "hints": ["All three start with in. Read the second part of each word.", "Look for the word whose second part is sect."]

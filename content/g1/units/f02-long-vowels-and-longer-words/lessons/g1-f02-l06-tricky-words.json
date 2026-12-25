@@ -69,24 +69,24 @@
       {"type": "show", "say": "Said is a tricky word. The s and the d follow the rules. The a and i say /e/. That part we learn by heart.", "show": {"text": "said"}},
       {
         "type": "choose",
-        "say": "Which word says said?",
+        "say": "Which word fits? \"I am six,\" ___ Ben.",
         "options": [{"text": "said"}, {"text": "sad"}, {"text": "sand"}],
         "answer": 0,
-        "hints": ["Said starts with s and ends with d. Which words do that?", "Said has a tricky part in the middle, two vowels, a and i."]
+        "hints": ["Read the sentence with each word. Which one tells that Ben talked?", "The word you need has a tricky part in the middle, two vowels, a and i."]
       },
       {
         "type": "choose",
-        "say": "Which word says was?",
+        "say": "Which word fits? The cat ___ on the mat.",
         "options": [{"text": "saw"}, {"text": "wag"}, {"text": "was"}],
         "answer": 2,
-        "hints": ["Was starts with /w/. Which words start with w?", "Was ends with an s that sounds like /z/."]
+        "hints": ["Read the sentence with each word. Which one makes sense?", "The word you need starts with w and ends with an s that sounds like /z/."]
       },
       {
         "type": "choose",
-        "say": "Which word says they?",
+        "say": "Which word fits? Can ___ play with us?",
         "options": [{"text": "then"}, {"text": "they"}, {"text": "the"}],
         "answer": 1,
-        "hints": ["All three start with th. Look at the end of each word.", "They ends with a long a sound, spelled e, y."]
+        "hints": ["Read the sentence with each word. Which one means some people?", "The word you need ends with a long a sound, spelled e, y."]
       },
       {
         "type": "sort",
@@ -111,17 +111,17 @@
       },
       {
         "type": "build-word",
-        "say": "Spell come. It ends with a quiet e, and the o says /u/.",
+        "say": "Spell the tricky word that fits: Please ___ and play with me. It ends with a quiet e, and the o says /u/.",
         "word": "come",
         "letters": ["c", "o", "m", "e", "u"],
-        "hints": ["Come starts with /k/, spelled c. What comes next?", "The tricky middle is an o, not a u. What goes at the end?"]
+        "hints": ["The word starts with /k/, spelled c. What comes next?", "The tricky middle is an o, not a u. What goes at the end?"]
       },
       {
         "type": "choose",
-        "say": "Which word says there?",
+        "say": "Which word fits? Look! Is ___ a bug on my hat?",
         "options": [{"text": "three"}, {"text": "then"}, {"text": "there"}],
         "answer": 2,
-        "hints": ["There starts with th. All three do. Look at the letters after th.", "There has e, r, e after the th."]
+        "hints": ["Read the sentence with each word. Which one makes sense?", "The word you need has e, r, e after the th."]
       },
       {"type": "done", "say": "You can read tricky words! Now let's play away from the screen.", "offscreen": "Heart word hide and seek: hide the eight tricky word cards around the room. Your child finds each one and reads it out loud."}
     ]

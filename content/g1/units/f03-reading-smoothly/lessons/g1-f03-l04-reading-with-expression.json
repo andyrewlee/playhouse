@@ -107,7 +107,7 @@
         "answer": 2,
         "hints": ["Something is thumping outside in the dark. How would you feel?", "Meg yelled for help. Do you yell for help when you feel sleepy?"]
       },
-      {"type": "say-aloud", "say": "Read this to your grown-up with expression. Make your voice go up at the question mark: Is it a fox? asked Meg.", "hints": ["Point to the question mark. What does your voice do there?", "Pretend you are Meg in the dark tent. Read it the way Meg would ask."]},
+      {"type": "say-aloud", "say": "Read this to your grown-up with expression. Make your voice go up at the question mark: \"Is it a fox?\" asked Meg.", "hints": ["Point to the question mark. What does your voice do there?", "Pretend you are Meg in the dark tent. Read it the way Meg would ask."]},
       {"type": "done", "say": "Your voice showed what the words mean! Now let's read away from the screen.", "offscreen": "Read Who Is in the Tent? with a grown-up. You read Meg, and your grown-up reads Dad. Then swap."}
     ]
   }

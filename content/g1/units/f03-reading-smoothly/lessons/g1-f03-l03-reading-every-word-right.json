@@ -98,7 +98,7 @@
       },
       {
         "type": "order",
-        "say": "Put the words in order to make the sentence from the story: Max ran to the dog bed.",
+        "say": "Put the words in order to make a sentence from the story.",
         "items": [{"text": "Max"}, {"text": "ran"}, {"text": "to"}, {"text": "the"}, {"text": "dog"}, {"text": "bed."}],
         "hints": ["Which word has a capital letter? It goes first.", "Which word has the period? It goes last."]
       },
