@@ -500,7 +500,7 @@ const dayParam = (what: string) =>
 
 const GetPlan = tool("get_plan", {
 	description:
-		"What a kid does today, in order, with what is done; the week, day by day, with the lessons planned and the days off; how far each subject's year has got; what the parent should read tonight; and this week's art, music and moving ideas. Books to read come only when no day is given. The plan works itself out from what was marked done, so nothing is ever late: after days missed it goes on from there. A lesson tried on screen on an earlier day counts as done too, even if it went badly (get_progress says how it went); do_again puts it back on the list. The year is 36 school weeks for each subject, so a subject in week 2 has about 34 to go.",
+		"What a kid does today, in order, with what is done; the week, day by day, with the lessons planned and the days off; how far each subject's year has got; what the parent should read tonight; the lessons due for review today, as the app's Today shows them (reviewsDue: a lesson only marked done is asked about soon after too, which is a first look and not a sign it went badly); and this week's art, music and moving ideas. Books to read come only when no day is given. The plan works itself out from what was marked done, so nothing is ever late: after days missed it goes on from there. A lesson tried on screen on an earlier day counts as done too, even if it went badly (get_progress says how it went); do_again puts it back on the list. The year is 36 school weeks for each subject, so a subject in week 2 has about 34 to go.",
 	parameters: Schema.Struct({
 		kid,
 		day: dayParam("The day to plan, today unless given. For next week, give its Monday"),

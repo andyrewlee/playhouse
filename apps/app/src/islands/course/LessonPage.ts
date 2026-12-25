@@ -41,7 +41,7 @@ import { levelSeeds } from "../../parent/plan"
 import { isQuestionsSection, questionsToAsk } from "../../parent/questions"
 import { leadsTo, skillMapPath } from "../../parent/skillmap"
 import { dayAgo, dayName, wentBadly } from "../../parent/stepback"
-import { lessonDays, levelTracks, touchedBefore } from "../../parent/year"
+import { lessonDays, levelTracks, taughtLessons, touchedBefore } from "../../parent/year"
 import { addAttemptsAtom } from "../../state/atoms"
 import { Attempts, Log, Played, Settings, ToggleLog } from "../atoms"
 import { Crumbs, type Crumb } from "../shared/Crumbs"
@@ -321,6 +321,7 @@ function ParentLog(
 	attempts: Attempt[],
 	model: { everyday: boolean; saved: string },
 	today: string,
+	ticked: boolean,
 ) {
 	const seed = seedOf(lesson, attempts)
 	const st = reviewState(attempts, lesson.id, lesson.level, seed)
@@ -355,7 +356,9 @@ function ParentLog(
 					st.mastery,
 					attempts.some((a) => a.skill_id === lesson.id && !missedInGame(a)),
 				),
-				st.due && note(` · next review ${reviewOn(st.due, today)}`),
+				st.due
+					? note(` · next review ${reviewOn(st.due, today)}`)
+					: ticked && note(" · comes back for review soon"),
 				st.reteach && note(" · try the re-teach in the guide"),
 				seed && !attempts.some((a) => a.skill_id === lesson.id) && note(` · ${seed.why}`),
 			),
@@ -529,7 +532,14 @@ export const LessonPageNoDeps = Html.component({
 				stands: standing(tracks, found.id, log, touched),
 				badly: wentBadly(found.id, { tracks, attempts, log, touched }, h.props.today),
 			}),
-			ParentLog(h, lesson, attempts, model, h.props.today),
+			ParentLog(
+				h,
+				lesson,
+				attempts,
+				model,
+				h.props.today,
+				taughtLessons(settings, log).has(lesson.id),
+			),
 			lesson.interactive?.unsupported?.length
 				? muted(
 						`${lesson.interactive.unsupported.length} screens from the source can't be played in the app yet.`,

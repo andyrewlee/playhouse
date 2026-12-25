@@ -310,6 +310,26 @@ describe("Today page view (HtmlScene)", () => {
 			}),
 		))
 
+	test("lessons only ticked come back for review, a day's worth, with no word of how many wait", () =>
+		run(
+			Effect.gen(function* () {
+				const settings = setUp("g3")
+				const steps = levelTracks("g3", settings).flatMap((t) => t.steps.slice(0, 20))
+				const log = steps.map((s, i) => ({
+					day: `2026-12-${String(1 + Math.floor(i / 6)).padStart(2, "0")}`,
+					key: s.key,
+					minutes: 20,
+				}))
+				const s = (yield* scene(settings)).shared(Log, log)
+				s.click(Locator.text("When you have ten minutes", { exact: false }))
+				s.expect(HtmlLocator.role("heading", { name: "Reviews due" })).toExist()
+				s.expect(Locator.text("6 lessons are due", { exact: false })).toExist()
+				s.expect(Locator.text("The others can wait.")).toExist()
+				// in today's list, and beside the lessons that are due
+				expect(s.all(button(/Review game/))).toHaveLength(2)
+			}),
+		))
+
 	test("your week: the goal's count and the holiday switch", () =>
 		run(
 			Effect.gen(function* () {

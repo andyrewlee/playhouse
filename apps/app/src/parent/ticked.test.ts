@@ -1,0 +1,162 @@
+/**
+ * Lessons a family only ticks: they come back for review soon after, a few a day, and count for nothing
+ * else. The family's agent is told the same reviews as Today shows.
+ */
+import { describe, expect, test } from "bun:test"
+import { againKey, type LogEntry } from "@playhouse/curriculum"
+import { lessonsInOrder } from "@playhouse/curriculum/reviews"
+import { planFor } from "@playhouse/family/school"
+import { COURSE, courseLevelIds } from "../course/data"
+import { addDays, dayOf, REVIEW_BUDGET, reviewState, type Attempt } from "../engine/mastery"
+import { dueWithCredit } from "../engine/review"
+import { DEFAULT_SETTINGS } from "../engine/settings"
+import { withSetup } from "../state/setup"
+import { levelSeeds, masteryMap, planOrder } from "./plan"
+import { reviewGame } from "./review"
+import { childLessons, schoolDay, taughtLessons } from "./year"
+
+const settings = withSetup(DEFAULT_SETTINGS, { level: "g3" })
+const plan = childLessons(settings)
+const BUDGET = REVIEW_BUDGET.g3
+
+const answer = (skill: string, day: string, right: boolean): Attempt => ({
+	attempt_id: `${skill}-${day}`,
+	child_id: "c1",
+	skill_id: skill,
+	standard: null,
+	timestamp: new Date(`${day}T10:00:00`).toISOString(),
+	session_id: `s-${skill}-${day}`,
+	source: "app",
+	prompt_type: "recognize_choice",
+	num_choices: 3,
+	result: right ? "correct" : "incorrect",
+	hint_level: 0,
+	scored_by: "app_auto",
+	box_before: null,
+	box_after: null,
+	context: { before_nap_or_bed: false, child_state: null },
+	note: "review",
+	evidence_ref: null,
+})
+
+const weekend = (day: string) => [0, 6].includes(new Date(`${day}T12:00:00`).getDay())
+
+/** Every day's list ticked and nothing else, for so many school days; ends on the day after. */
+function tickedFor(days: number): { log: LogEntry[]; today: string } {
+	const log: LogEntry[] = []
+	let day = "2026-09-08"
+	for (let n = 0; n < days; day = addDays(day, 1)) {
+		if (weekend(day)) continue
+		n++
+		for (const b of schoolDay({ settings, attempts: [], played: {}, log }, day).plan.blocks)
+			if (b.kind === "step")
+				log.push({ day, key: b.step.key, minutes: 20, at: `${day}T15:00:00.000Z` })
+	}
+	while (weekend(day)) day = addDays(day, 1)
+	return { log, today: day }
+}
+
+const dueOn = (attempts: Attempt[], log: LogEntry[], today: string) =>
+	dueWithCredit(
+		attempts,
+		plan,
+		"g3",
+		today,
+		BUDGET,
+		levelSeeds("g3", attempts, today),
+		taughtLessons(settings, log),
+	).due.map((d) => d.skill_id)
+
+const told = (attempts: Attempt[], log: LogEntry[], today: string) =>
+	(
+		planFor(
+			COURSE.course,
+			{
+				name: "Maya",
+				level: "g3",
+				state: { settings, attempts, log },
+				zone: Intl.DateTimeFormat().resolvedOptions().timeZone,
+			},
+			"https://playhouse.test",
+			new Date(`${today}T12:00:00`),
+		) as { reviewsDue: { lesson: string }[] }
+	).reviewsDue.map((r) => r.lesson)
+
+describe("lessons a family only ticked", () => {
+	const { log, today } = tickedFor(28)
+	const taught = taughtLessons(settings, log)
+	const newest = [...taught.values()].sort().at(-1)!
+
+	test("28 ticked days and no answers: a day's usual reviews, the newest first, and no mastery", () => {
+		expect(taught.size).toBeGreaterThan(BUDGET * 3)
+		const due = dueOn([], log, today)
+		expect(due).toHaveLength(BUDGET)
+		const days = due.map((id) => taught.get(id)!)
+		expect(days[0]).toBe(newest)
+		expect(days).toEqual([...days].sort().reverse())
+		expect(told([], log, today)).toEqual(due)
+		for (const id of due) expect(reviewState([], id, "g3").mastery).toBe("not-started")
+		expect(Object.values(masteryMap(plan, [])).every((m) => m === "not-started")).toBe(true)
+		const game = reviewGame([], "g3", today, { lessons: plan, taught })
+		expect(game).not.toBeNull()
+	})
+
+	test("the day's reviews answered, no more come that day, and in time each has had its look", () => {
+		const attempts = dueOn([], log, today).map((id) => answer(id, today, true))
+		expect(dueOn(attempts, log, today)).toEqual([])
+		expect(told(attempts, log, today)).toEqual([])
+		let day = today
+		for (let n = 0; n < 60; n++) {
+			day = addDays(day, 1)
+			const due = dueOn(attempts, log, day)
+			expect(due.length).toBeLessThanOrEqual(BUDGET)
+			attempts.push(...due.map((id) => answer(id, day, true)))
+		}
+		const seen = new Set(attempts.map((a) => a.skill_id))
+		expect([...taught.keys()].filter((id) => !seen.has(id))).toEqual([])
+	})
+
+	test("one wrong answer takes over: that lesson leads the next day, and the ticked ones follow", () => {
+		const missed = dueOn([], log, today)[2]!
+		const attempts = [answer(missed, today, false)]
+		expect(dueOn(attempts, log, today)).not.toContain(missed)
+		const next = addDays(today, 1)
+		const due = dueOn(attempts, log, next)
+		expect(due[0]).toBe(missed)
+		expect(due).toHaveLength(BUDGET)
+		expect(told(attempts, log, next)).toEqual(due)
+	})
+
+	test("a lesson put back waits until it is done again, and comes back the day after that", () => {
+		const id = dueOn([], log, today)[0]!
+		const put: LogEntry[] = [
+			...log,
+			{ day: today, key: againKey(id), minutes: 0, at: `${today}T16:00:00.000Z` },
+		]
+		expect(dueOn([], put, today)).not.toContain(id)
+		expect(told([], put, today)).toEqual(dueOn([], put, today))
+		const keys = [...new Set(log.map((e) => e.key))].filter((k) => k.startsWith(`${id}:`))
+		const again = [
+			...put,
+			...keys.map((key) => ({ day: today, key, minutes: 20, at: `${today}T17:00:00.000Z` })),
+		]
+		expect(dueOn([], again, today)).not.toContain(id)
+		expect(dueOn([], again, addDays(today, 1))[0]).toBe(id)
+	})
+
+	test("a full day of real reviews keeps one place for a ticked lesson", () => {
+		const ids = [...taught.keys()].slice(0, BUDGET + 2)
+		const attempts = ids.map((id) => answer(id, addDays(today, -3), false))
+		const due = dueOn(attempts, log, today)
+		expect(due).toHaveLength(BUDGET)
+		expect(due.filter((id) => !ids.includes(id))).toHaveLength(1)
+	})
+
+	test("the shared order of a level's lessons is the app's", () => {
+		for (const id of courseLevelIds())
+			expect(lessonsInOrder(COURSE.levels.get(id)!).map((l) => l.id)).toEqual(
+				planOrder(id).map((l) => l.id),
+			)
+		expect(dayOf(new Date(`${today}T12:00:00`).toISOString())).toBe(today)
+	})
+})

@@ -92,6 +92,7 @@ describe("Unit page view (HtmlScene)", () => {
 			.shared(Attempts, [])
 			.shared(Played, played)
 			.shared(Warmups, {})
+			.shared(Log, [])
 	})
 
 	test("K1 unit 1: the warm-up, a link for every lesson and the guide", () =>
@@ -128,6 +129,38 @@ describe("Unit page view (HtmlScene)", () => {
 			Effect.gen(function* () {
 				const s = yield* scene("nope")
 				s.expect(Locator.text("That unit isn't in this course.")).toExist()
+			}),
+		))
+
+	test("a lesson the family ticked was taught, not only met in review", () =>
+		run(
+			Effect.gen(function* () {
+				const lesson = courseUnit("g3-m01")!.lessons[0]!
+				const row = {
+					attempt_id: "a1",
+					child_id: "c1",
+					skill_id: lesson.id,
+					standard: null,
+					timestamp: "2026-12-10T10:00:00Z",
+					session_id: "s1",
+					source: "app" as const,
+					prompt_type: "recognize_choice" as const,
+					num_choices: 3,
+					result: "correct" as const,
+					hint_level: 0 as const,
+					scored_by: "app_auto" as const,
+					box_before: null,
+					box_after: null,
+					context: { before_nap_or_bed: false, child_state: null },
+					note: "review",
+					evidence_ref: null,
+				}
+				const s = (yield* scene("g3-m01")).shared(Attempts, [row])
+				s.expect(Locator.text("Met in review")).toExist()
+				const ticked = (yield* scene("g3-m01"))
+					.shared(Attempts, [row])
+					.shared(Log, [{ day: "2026-12-09", key: `${lesson.id}:1`, minutes: 20 }])
+				ticked.expect(Locator.text("Met in review")).toBeAbsent()
 			}),
 		))
 })

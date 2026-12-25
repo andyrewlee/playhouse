@@ -6,7 +6,7 @@
  * It keeps no state of its own: the attempt log, the played lessons, the warm-up results and the
  * settings come through the shared atoms, and a press asks the host for another page.
  */
-import { hasCrossword } from "@playhouse/curriculum"
+import { hasCrossword, ticked } from "@playhouse/curriculum"
 import { Button } from "@playhouse/uicontext/Button"
 import * as stylex from "@stylexjs/stylex"
 import { Schema } from "effect"
@@ -18,7 +18,7 @@ import { missedInGame, reviewState } from "../../engine/mastery"
 import { warmupGame, warmupSummary, type WarmupRecord } from "../../engine/warmup"
 import { isExtra, isExtraUnit } from "../../parent/extras"
 import { levelSeeds } from "../../parent/plan"
-import { Attempts, Played, Settings, Warmups } from "../atoms"
+import { Attempts, Log, Played, Settings, Warmups } from "../atoms"
 import { Crumbs } from "../shared/Crumbs"
 import { FamilyNote } from "../shared/FamilyNote"
 import { TimerNote } from "../shared/TimerNote"
@@ -109,19 +109,20 @@ export const UnitPage = Html.component({
 	model: Schema.Null,
 	message: CoursePageMessage,
 	events: CoursePageEvents,
-	reads: { attempts: Attempts, played: Played, warmups: Warmups, settings: Settings },
+	reads: { attempts: Attempts, played: Played, warmups: Warmups, settings: Settings, log: Log },
 }).make({
 	init: () => null,
 	update: {
 		ClickedPage: ($, { path }) => $.emit(CoursePageEvents.RequestedPage({ path })),
 	},
 	view: (h) => {
-		const { attempts, played, warmups, settings } = h.reads
+		const { attempts, played, warmups, settings, log } = h.reads
 		const unit = courseUnit(h.props.id)
 		if (!unit) return Missing(h, "unit", CoursePageMessage.ClickedPage({ path: "library" }))
 		const level = courseLevel(unit.level)!
 		const seeds = levelSeeds(unit.level, attempts)
 		const name = settings.name
+		const marked = new Set(ticked(log).map((e) => e.key.split(":")[0]))
 		const titled = (title: string, body: View.Input<CoursePageMessage>, key: string) => [
 			sx(h.h2, undefined, ps.sectionTitle)
 				.key(`${key}-title`)
@@ -159,6 +160,7 @@ export const UnitPage = Html.component({
 						// Review mixes in a question from lessons ahead: that isn't having been taught.
 						const onlyMet =
 							!played[l.id] &&
+							!marked.has(l.id) &&
 							attempts.some((a) => a.skill_id === l.id && !missedInGame(a)) &&
 							attempts.every((a) => a.skill_id !== l.id || a.source === "app")
 						return sx(h.li, "lesson-link", ps.card, ps.lessonRow, styles.row)

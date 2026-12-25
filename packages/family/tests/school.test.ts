@@ -67,6 +67,44 @@ describe("a kid's school day for an agent", () => {
 		)
 	})
 
+	test("a lesson only marked done is due for review the day after, until it is answered", () => {
+		const { today } = plan(kid())
+		const key = today.find((b) => b.key.startsWith("g3-m01"))!.key
+		const id = key.split(":")[0]!
+		const days = today.filter((b) => b.key.startsWith(`${id}:`)).length
+		const ticks = [1, 2, 3, 4, 5].map((n) => ({
+			day: "2026-09-08",
+			key: `${id}:${n}`,
+			minutes: 20,
+		}))
+		expect(days).toBeGreaterThan(0)
+		const due = (attempts: unknown[], at: string) =>
+			(
+				planFor(
+					course,
+					{ ...kid({ log: ticks, attempts }), zone: "America/New_York" },
+					app,
+					new Date(at),
+				) as { reviewsDue: { lesson: string }[] }
+			).reviewsDue.map((r) => r.lesson)
+		expect(due([], "2026-09-08T20:00:00Z")).toEqual([])
+		expect(due([], "2026-09-09T14:00:00Z")).toEqual([id])
+		// answered at nine in the evening, which is the next day in UTC
+		const right = {
+			skill_id: id,
+			session_id: "s1",
+			timestamp: "2026-09-10T01:00:00Z",
+			result: "correct",
+			hint_level: 0,
+			source: "app",
+		}
+		expect(due([right], "2026-09-10T01:30:00Z")).toEqual([])
+		const wrong = { ...right, result: "incorrect" }
+		expect(due([wrong], "2026-09-10T01:30:00Z")).toEqual([])
+		expect(due([wrong], "2026-09-10T14:00:00Z")).toEqual([id])
+		expect(plan(kid({ log: ticks }), "2026-09-10")).not.toHaveProperty("reviewsDue")
+	})
+
 	test("today is the family's own day, wherever the agent is", () => {
 		const evening = new Date("2026-09-09T01:30:00Z")
 		const said = (zone?: string) =>

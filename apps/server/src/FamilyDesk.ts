@@ -13,6 +13,7 @@ import {
 	againFor,
 	daysOffFor,
 	markFor,
+	levelsReviewed,
 	planFor,
 	weeklyLevelsOf,
 	recordsFor,
@@ -100,12 +101,12 @@ export const openDesk = (parts: DeskParts, caller: Caller): FamilyDesk => {
 		return { id, name, level, state: store.state(id), zone: store.zone() }
 	}
 	/** The course's outline with a kid's own titles: what the parent sees it called. */
-	const outlineFor = async (kid: string) =>
-		applyFamily(await parts.courses.withLevelsOf([]), store.edits(kid))
+	const outlineFor = async (kid: string, whole: ReadonlyArray<Level> = []) =>
+		applyFamily(await parts.courses.withLevelsOf(whole), store.edits(kid))
 	return {
 		plan: async (asked, day) => {
 			const kid = schoolKid(asked)
-			const course = await outlineFor(kid.id)
+			const course = await outlineFor(kid.id, levelsReviewed(kid))
 			const ofLevel = async (level: Level) => {
 				const own = await parts.courses.together(level)
 				return own && applyFamilyToTogether(own, level, store.edits(kid.id))

@@ -17,6 +17,7 @@ import {
 	hoursOf,
 	ideaWeek,
 	isDay,
+	LEVEL_IDS,
 	LEVEL_NAMES,
 	mergeLogs,
 	momentFor,
@@ -58,6 +59,8 @@ import {
 	type Together,
 	type Track,
 } from "@playhouse/curriculum"
+import type { Attempt } from "@playhouse/curriculum/mastery"
+import { reviewsFor } from "@playhouse/curriculum/reviews"
 import { NotSaved } from "./session"
 
 /** A kid as the plan needs them: their level, and what the app keeps of them (`settings`, `log` and so on). */
@@ -70,18 +73,26 @@ export interface SchoolKid {
 }
 
 /** The day it is where the family is: in the evening in America it is already tomorrow in UTC. */
-const dayIn = (now: Date, zone: string | undefined): string => {
+const dayIn = (now: Date, zone: string | undefined): string =>
+	// a time that can't be read is no day
+	Number.isNaN(now.getTime()) ? "" : clockIn(zone).format(now).slice(0, 10)
+
+const clocks = new Map<string, Intl.DateTimeFormat>()
+/** Tells the day and time there, as "2026-09-08 14:00:00". Kept, since a kid has thousands of answers to date. */
+const clockIn = (zone = "UTC"): Intl.DateTimeFormat => {
+	const kept = clocks.get(zone)
+	if (kept) return kept
+	const clock = (timeZone: string) =>
+		new Intl.DateTimeFormat("sv-SE", { dateStyle: "short", timeStyle: "medium", timeZone })
+	let made: Intl.DateTimeFormat
 	try {
-		return new Intl.DateTimeFormat("en-CA", {
-			timeZone: zone ?? "UTC",
-			year: "numeric",
-			month: "2-digit",
-			day: "2-digit",
-		}).format(now)
+		made = clock(zone)
 	} catch {
-		// a zone there is none of, or a time that can't be read
-		return Number.isNaN(now.getTime()) ? "" : now.toISOString().slice(0, 10)
+		// a zone there is none of
+		return clockIn()
 	}
+	clocks.set(zone, made)
+	return made
 }
 
 const askedDay = (day: string | undefined, now: Date, zone: string | undefined): string => {
@@ -138,6 +149,56 @@ export const weeklyLevelsOf = (kid: SchoolKid): { english: LevelId; math: LevelI
 	return { english, math: catchUp?.math ? kid.level : math }
 }
 
+/** The levels whose screens the plan has to read: letters met in an earlier level are reviewed in this one. */
+export const levelsReviewed = (kid: SchoolKid): LevelId[] => {
+	const below = LEVEL_IDS.slice(0, LEVEL_IDS.indexOf(kid.level))
+	const tried = new Set(keptOf(kid).map((a) => a.skill_id.split("-")[0]))
+	const met = below.filter((level) => tried.has(level))
+	return met.length > 0 ? [...met, kid.level] : []
+}
+
+const keptOf = ({ state }: SchoolKid): Attempt[] => {
+	const kept = state["attempts"]
+	if (!Array.isArray(kept)) return []
+	return (kept as ReadonlyArray<Partial<Attempt> | null>).flatMap((a) =>
+		typeof a?.skill_id === "string" && !Number.isNaN(Date.parse(a.timestamp ?? ""))
+			? [{ ...(a as Attempt), note: a.note ?? "" }]
+			: [],
+	)
+}
+
+/** A kid's answers, each at the family's own time of day. */
+const attemptsOf = (kid: SchoolKid): Attempt[] => {
+	const clock = clockIn(kid.zone)
+	return keptOf(kid).map((a) => ({
+		...a,
+		timestamp: clock.format(new Date(a.timestamp)).replace(" ", "T"),
+	}))
+}
+
+/** The lessons Today asks the family to review, in its order. */
+const reviewToday = (
+	course: Course,
+	kid: SchoolKid,
+	child: Child,
+	lessons: ReadonlyMap<string, { readonly title: string }>,
+	today: string,
+	appUrl: string,
+) => {
+	const setup = (
+		kid.state["settings"] as
+			| { setup?: { placedLevel?: unknown; placedOn?: unknown } | undefined }
+			| undefined
+	)?.setup
+	const placed = { level: setup?.placedLevel, day: setup?.placedOn }
+	return reviewsFor(course.levels, child, attemptsOf(kid), placed, today).map((d) => ({
+		lesson: d.skill_id,
+		what: lessons.get(d.skill_id)?.title ?? d.skill_id,
+		...(d.reteach ? { teachAgainFirst: true } : {}),
+		link: `${appUrl}/#/lesson/${encodeURIComponent(d.skill_id)}`,
+	}))
+}
+
 /** Today's list, the week, how far the year has got, and what the parent reads tonight. */
 export function planFor(
 	course: Course,
@@ -151,7 +212,7 @@ export function planFor(
 	const real = dayIn(now, kid.zone)
 	if (today > dayAfter(real, MOST_AHEAD))
 		throw new NotSaved(`The plan looks ${MOST_AHEAD} days ahead. Ask for a nearer day.`)
-	const { level, units, child: asIs, nameOf } = read(course, kid)
+	const { level, units, lessons, child: asIs, nameOf } = read(course, kid)
 	// a day to come starts from where the days before it will have got to
 	const child = childBy(level, asIs, real, today)
 	const school = schoolDayOf(level, child, today)
@@ -195,6 +256,10 @@ export function planFor(
 		...(off === undefined
 			? { today: school.plan.blocks.map(line), minutes: school.plan.minutes }
 			: { today: [], waiting: school.plan.blocks.map(line) }),
+		// what is due on another day hangs on how the days between go
+		...(today === real
+			? { reviewsDue: reviewToday(course, kid, asIs, lessons, today, appUrl) }
+			: {}),
 		week: schoolWeekOf(level, childBy(level, asIs, real, weekFrom), weekFrom).map((d) => ({
 			day: d.day,
 			...(d.off === undefined ? {} : { off: d.off }),
