@@ -21,7 +21,7 @@ Five minutes. Arrange 16 fish-shaped crackers (or any small crackers) in a circl
 
 ## Questions to ask
 
-- **Warm-up:** "Count these 8 blocks in a line for me. How many?" If your child answers without counting again, they know the last number tells how many. If they count them all a second time, practice that in Step 3.
+- **Warm-up:** "Count these 8 blocks in a line for me. How many?" If your child answers without counting again, they know the last number tells how many. If they count them all again, practice that in Step 3.
 - **Ask, don't tell:** "What do you think will happen if we don't mark where we started?" "How do you know there are 15?" Then a mistake to catch: line up 5 blocks and count them for Teddy, touching the last one twice. "One, two, three, four, five, six. Teddy says there are 6. Is Teddy right?"
 - **If your child is stuck:** Slide each one into a new pile as you count: "Move it and say the number. One move, one number." Then: "What was the last number you said?" Show them, then let them do the next one themselves.
 - **When they get it right:** "How do you know?" or "Can you count them a different way to check?" Then somewhere new: "Put 16 blocks in the bin at clean-up. Then write 16 on a sticky note for the bin."

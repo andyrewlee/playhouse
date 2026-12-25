@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Cut 8 small paper squares to be "stickers" (or use real ones). Lay out the tree and pond mats with 10 counters nearby, and set a cup at the edge of the mat as the "away" place: the sky, the woods, home. For Day 2 you need three feathers or paper strips per player as prizes.
+Cut 8 small paper squares to be "stickers" (or use real ones). Lay out the story mats (tree, pond, bus and parking lot) with 10 counters nearby, and set a cup at the edge of the mat as the "away" place: the sky, the woods, home. For Day 2 you need three feathers or paper strips per player as prizes.
 
 ## Questions to ask
 
