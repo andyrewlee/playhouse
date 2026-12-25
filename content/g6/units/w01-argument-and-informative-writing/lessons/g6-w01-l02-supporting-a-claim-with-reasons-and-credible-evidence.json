@@ -86,80 +86,113 @@
         "show": {"text": "Relevant + Credible = Strong evidence"}
       },
       {
+        "type": "order",
+        "say": "Line up these sources on sleep from most to least trustworthy.",
+        "items": [
+          {"text": "A group of sleep doctors who reviewed many studies"},
+          {"text": "A news article that quotes one sleep doctor"},
+          {"text": "An ad for an energy drink"},
+          {"text": "A comment with no name that says \"nobody needs sleep\""}
+        ],
+        "hints": [
+          "Who wrote each one, and how do they know?",
+          "At the bottom, one has a company behind it and one has nobody at all. Which could you check even a little?"
+        ]
+      },
+      {
         "type": "choose",
-        "say": "Which source is most credible for a fact about how much sleep children need?",
-        "options": [{"text": "An ad for an energy drink"}, {"text": "A comment under a video, posted with no name"}, {"text": "A group of doctors and scientists who study sleep"}],
+        "say": "An energy drink ad says, \"Our drink gives tired students all the energy they need.\" Which source question shows the biggest problem?",
+        "options": [
+          {"text": "When was it published?"},
+          {"text": "How long is it?"},
+          {"text": "Why did they publish it?"},
+          {"text": "Does it have a picture?"},
+          {"text": "Is it about students?"}
+        ],
         "answer": 2,
         "hints": [
-          "Ask who wrote it. Which one comes from people who have studied sleep?",
-          "Ask why it was written. Is the energy drink company trying to inform you or to sell you something?"
-        ],
-        "praise": "Yes. Sleep doctors and scientists are experts, and their purpose is to inform."
-      },
-      {
-        "type": "sort",
-        "say": "Is each source credible, or not credible?",
-        "bins": [{"text": "Credible"}, {"text": "Not credible"}],
-        "items": [
-          {"text": "A study by university researchers who measured students' sleep", "bin": 0},
-          {"text": "A website selling sleep pills that says its pills are the only answer", "bin": 1},
-          {"text": "A report from a government health agency", "bin": 0},
-          {"text": "A post from an account with no name and no sources", "bin": 1}
-        ],
-        "hints": [
-          "Use the source questions: Who wrote it? How do they know? Why did they publish it?",
-          "A seller wants your money, and a nameless post can't be checked. Researchers and health agencies use data."
+          "What does the company want you to do after you read it?",
+          "Would the company print something that hurts its sales?"
         ]
       },
       {
         "type": "sort",
-        "say": "Maya's reason is: students need more sleep than an early start allows. Is each fact relevant to that reason, or not?",
-        "bins": [{"text": "Relevant"}, {"text": "Not relevant"}],
+        "say": "Maya's reason is: students need more sleep than an early start allows. Sort the evidence.",
+        "bins": [{"text": "Relevant and credible"}, {"text": "Credible, but not relevant"}, {"text": "Not credible"}],
         "items": [
-          {"text": "Doctors recommend 9 to 12 hours of sleep a night for children ages 6 to 12.", "bin": 0},
-          {"text": "Many teens have trouble falling asleep before about 11 p.m.", "bin": 0},
-          {"text": "The school cafeteria serves pancakes on Fridays.", "bin": 1},
-          {"text": "The school buses were painted last summer.", "bin": 1}
+          {"text": "Sleep doctors recommend 9 to 12 hours for ages 6 to 12.", "bin": 0},
+          {"text": "The school menu lists pancakes on Fridays.", "bin": 1},
+          {"text": "A nameless comment says six hours is plenty.", "bin": 2},
+          {"text": "Children's doctors say teens' sleep clocks shift later.", "bin": 0},
+          {"text": "The district says the buses were painted last summer.", "bin": 1},
+          {"text": "A pillow ad says everyone is tired.", "bin": 2}
         ],
         "hints": [
-          "Read the reason, then the fact, with because in between. Does it make sense?",
-          "Which facts are about sleep, and which are about something else at school?"
+          "First ask: who says so, and how do they know?",
+          "Then read the reason, say because, and read the evidence. Does it prove it?"
         ]
       },
       {
         "type": "choose",
-        "say": "Maya writes that Seattle students slept a median of 34 minutes more after school started later. Which sentence best explains how that evidence supports her reason?",
-        "options": [{"text": "Seattle is a city in Washington."}, {"text": "This shows that a later start can give students more sleep, not just later bedtimes."}, {"text": "Sleep is very important."}],
-        "answer": 1,
-        "hints": [
-          "An explanation connects the evidence back to the reason. Which sentence talks about the 34 minutes?",
-          "Which sentence tells the reader what the study proves?"
+        "say": "Maya writes, \"Students slept a median of 34 minutes more each school night.\" Which sentence best explains what that proves?",
+        "options": [
+          {"text": "Seattle is a city in Washington."},
+          {"text": "This shows that all students love their school."},
+          {"text": "Thirty-four is more than thirty."},
+          {"text": "This shows that a later bell can give students real extra sleep."},
+          {"text": "This shows that every school will have better grades."}
         ],
-        "praise": "Right. 'This shows that' turns a number into proof of the reason."
+        "answer": 3,
+        "hints": [
+          "What was Maya's reason in that paragraph?",
+          "Does the explanation stay with what was measured, or claim more than that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The Seattle study looked at high schools, but Maya writes about a middle school. What does Maya do about that?",
+        "options": [
+          {"text": "Hides it from the reader"},
+          {"text": "Changes the study's numbers"},
+          {"text": "Leaves the study out"},
+          {"text": "Says that all schools are the same"},
+          {"text": "Says so, and gives a reason it still matters"}
+        ],
+        "answer": 4,
+        "hints": [
+          "Find the sentence that begins \"The Seattle study looked at...\"",
+          "Would you trust a writer more or less for pointing that out?"
+        ]
       },
       {
         "type": "order",
-        "say": "Put the parts of a strong body paragraph in order.",
+        "say": "Put the parts of this body paragraph in order.",
         "items": [
-          {"text": "State the reason: Most middle schoolers don't get the sleep they need."},
-          {"text": "Give evidence and name the source: Sleep doctors recommend 9 to 12 hours for ages 6 to 12."},
-          {"text": "Explain: This shows that a 6:15 wake-up makes the recommended sleep hard to get."}
+          {"text": "Our lunch period is too short to finish a meal."},
+          {"text": "I surveyed 24 students in our class."},
+          {"text": "In the survey, 18 of them said they could not finish in 20 minutes."},
+          {"text": "This shows that most students need more time."}
         ],
         "hints": [
-          "The reader needs to know the point of the paragraph before seeing the proof.",
-          "The explanation tells what the evidence means, so it comes after the evidence."
+          "What does the reader need first: the point, or the proof?",
+          "Would the number 18 make sense before you know who was asked?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which is a clear reason for the claim: our school should start at 8:30?",
-        "options": [{"text": "Students would get closer to the amount of sleep doctors recommend."}, {"text": "Mornings are the worst."}, {"text": "8:30 is a nice, round time."}],
-        "answer": 0,
-        "hints": [
-          "A clear reason could be proven with evidence. Could anyone prove mornings are the worst?",
-          "Which reason connects to something doctors have studied?"
+        "say": "Which sentence names its source best?",
+        "options": [
+          {"text": "Studies show that children need more sleep."},
+          {"text": "Everyone knows that children need more sleep."},
+          {"text": "According to the American Academy of Sleep Medicine, children ages 6 to 12 need 9 to 12 hours."},
+          {"text": "I read somewhere that children need 9 to 12 hours of sleep every night."},
+          {"text": "Experts say that children ages 6 to 12 need plenty of sleep each night."}
         ],
-        "praise": "Yes. That reason is clear, and Maya proves it with evidence from sleep experts."
+        "answer": 2,
+        "hints": [
+          "Which one could you look up tonight?",
+          "Which studies? Which experts? Which choice answers those questions?"
+        ]
       },
       {
         "type": "done",

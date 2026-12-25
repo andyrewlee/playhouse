@@ -86,74 +86,115 @@
         "show": {"text": "Formal: precise, respectful, objective"}
       },
       {
-        "type": "choose",
-        "say": "Which sentence is written in a formal style?",
-        "options": [{"text": "Riverside Park is one of the most popular parks in our city."}, {"text": "Riverside Park is literally the best park ever."}, {"text": "Riverside Park is awesome, trust me."}],
-        "answer": 0,
-        "hints": [
-          "Look for slang and exaggeration. Is any park literally the best ever?",
-          "Which sentence could appear in a letter to the city, with no slang at all?"
-        ],
-        "praise": "Yes. It is precise, respectful and free of slang."
-      },
-      {
         "type": "sort",
-        "say": "Is each word or phrase formal, or informal?",
+        "say": "Formal, or informal?",
         "bins": [{"text": "Formal"}, {"text": "Informal"}],
         "items": [
           {"text": "I respectfully ask", "bin": 0},
+          {"text": "It's a no-brainer.", "bin": 1},
           {"text": "According to the Environmental Protection Agency", "bin": 0},
-          {"text": "basically", "bin": 1},
-          {"text": "thx", "bin": 1}
+          {"text": "The staff is super helpful.", "bin": 1},
+          {"text": "At present, the path has no lights.", "bin": 0},
+          {"text": "You guys gotta fix this.", "bin": 1}
         ],
         "hints": [
-          "Would you say it to a friend in a text, or write it to a city official?",
-          "Text-speak and filler words like basically are informal."
+          "Would you write it to a city official you have never met?",
+          "Look for slang, contractions and words that puff things up."
         ]
       },
       {
         "type": "choose",
-        "say": "Nia's first draft said: there's tons of trash all over the place. Which revision keeps a formal style?",
-        "options": [{"text": "There is a lot of trash everywhere, seriously."}, {"text": "There's sooo much trash."}, {"text": "On one Saturday, I counted 37 empty plastic bottles near the fields."}],
-        "answer": 2,
-        "hints": [
-          "Tons and all over the place are exaggerations. Which choice gives an exact number instead?",
-          "Which choice gives evidence instead of a feeling?"
+        "say": "Nia wrote, \"There's tons of trash all over the place.\" Which revision is formal and convincing?",
+        "options": [
+          {"text": "There is an awful lot of trash absolutely everywhere."},
+          {"text": "An exceedingly vast quantity of refuse is present."},
+          {"text": "There's so much trash near the fields."},
+          {"text": "Everyone knows that the park is full of trash."},
+          {"text": "On one Saturday, I counted 37 empty bottles near the fields."}
         ],
-        "praise": "Right. A real count is precise, formal and convincing."
+        "answer": 4,
+        "hints": [
+          "Which one gives the reader something they could check?",
+          "Does formal mean long words, or exact ones?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which sentence keeps a formal style in an informative report about sharks?",
-        "options": [{"text": "Sharks are honestly kind of terrifying, right?"}, {"text": "Sharks have lived in Earth's oceans for more than 400 million years."}, {"text": "You'd be shocked at how old sharks are!"}],
+        "say": "\"Our school should offer a cooking class. It teaches nutrition and safety. Plus it's super fun and everybody would sign up.\" Which slips do you find? Choose every one.",
+        "options": [
+          {"text": "slang"},
+          {"text": "a contraction"},
+          {"text": "an exaggeration"},
+          {"text": "a claim"},
+          {"text": "text-speak such as thx"}
+        ],
+        "answer": [0, 1, 2],
+        "hints": [
+          "Read the last sentence slowly. Which words would you never write to a principal?",
+          "Would everybody really sign up? What does the apostrophe tell you?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence belongs in a formal, objective report?",
+        "options": [
+          {"text": "Sharks are extremely frightening animals."},
+          {"text": "Sharks have lived in the oceans for more than 400 million years."},
+          {"text": "You'd be shocked at how old sharks are."},
+          {"text": "I believe that sharks are truly magnificent."},
+          {"text": "Sharks have been around forever."}
+        ],
         "answer": 1,
         "hints": [
-          "An informative report gives facts, not feelings. Which choices tell how the writer feels?",
-          "Which sentence has no question to the reader, no slang and no exclamation?"
-        ],
-        "praise": "Yes. It is a precise fact in an objective, formal style."
+          "Two of these use formal words, but are they facts or feelings?",
+          "Which one could you check in an encyclopedia?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Nia's first draft ended: it'd be awesome. Which revision keeps a formal style?",
-        "options": [{"text": "It would be really awesome."}, {"text": "It'd be great."}, {"text": "Refill stations would help visitors stay safe in hot weather and reduce plastic waste."}],
+        "say": "Which rewrite of \"You guys need to fix the swings ASAP!!\" fits a letter to the Parks Department?",
+        "options": [
+          {"text": "I respectfully ask the department to repair the swings soon."},
+          {"text": "Please fix the swings right now, or else."},
+          {"text": "The aforementioned swings necessitate immediate rectification."},
+          {"text": "Hey, could you maybe fix the swings?"},
+          {"text": "The swings are the worst thing in the world."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Which one is clear, polite and in words you would really say to a stranger?",
+          "One uses long words that hide the point. Is that what formal means?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A bee report says: \"The angle of the dance shows the direction of the food, which is honestly pretty cool. Scientists still can't agree on every detail.\" What are the two slips?",
+        "options": [
+          {"text": "angle and direction"},
+          {"text": "dance and food"},
+          {"text": "\"honestly pretty cool\" and \"can't\""},
+          {"text": "\"Scientists\" and \"detail\""},
+          {"text": "\"shows\" and \"still\""}
+        ],
         "answer": 2,
         "hints": [
-          "Awesome and great are feelings. Which choice says exactly what the stations would do?",
-          "Which choice has no contraction and no slang?"
-        ],
-        "praise": "Right. It says exactly what the stations would do, in formal words."
+          "Which words tell how the writer feels?",
+          "Read the last sentence with the checklist. Are any two words squeezed into one?"
+        ]
       },
       {
-        "type": "choose",
-        "say": "Which closing keeps Nia's letter formal all the way to the end?",
-        "options": [{"text": "Thx, Nia"}, {"text": "Sincerely, Nia Thompson"}, {"text": "Later!! Nia"}],
-        "answer": 1,
-        "hints": [
-          "Keeping a formal style means the last line matches the first.",
-          "Which closing would you use in a letter to a city department?"
+        "type": "order",
+        "say": "Put these requests in order from most casual to most formal.",
+        "items": [
+          {"text": "can u open the gym sat??"},
+          {"text": "Hey Coach, can you open the gym on Saturday?"},
+          {"text": "Coach Lee, could you please open the gym on Saturday?"},
+          {"text": "Dear Coach Lee, I am writing to ask whether the gym could open on Saturday."}
         ],
-        "praise": "Yes. Sincerely keeps the letter formal to the very last word."
+        "hints": [
+          "Which one looks like a text?",
+          "Two of them name Coach Lee. Which one says why it is being written?"
+        ]
       },
       {
         "type": "done",

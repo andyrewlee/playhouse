@@ -88,77 +88,115 @@
       },
       {
         "type": "order",
-        "say": "Put the steps for cleaning drinking water in the order Rosa explains them.",
+        "say": "Put the steps for cleaning river water in the order Rosa explains them.",
         "items": [
-          {"text": "Add chemicals that stick to dirt"},
-          {"text": "Mix gently so clumps called floc form"},
-          {"text": "Let the heavy floc sink to the bottom"},
-          {"text": "Filter the water through sand, gravel and charcoal"},
-          {"text": "Add chlorine to kill the germs that remain"}
+          {"text": "Add chemicals that stick to dirt."},
+          {"text": "Mix gently so clumps called floc form."},
+          {"text": "Let the heavy floc sink."},
+          {"text": "Filter the water through sand, gravel and charcoal."},
+          {"text": "Add chlorine."}
         ],
         "hints": [
-          "Clumps can't form until something sticks to the dirt. What comes first?",
-          "Germs are killed at the very end, so the water stays safe in the pipes. What comes just before that?"
+          "Can clumps form before anything sticks to the dirt?",
+          "What would happen to the filters if the clumps were still in the water?"
         ]
       },
       {
         "type": "choose",
-        "say": "The floc is heavy. Blank, it sinks to the bottom of the tank. Which transition fits the blank?",
-        "options": [{"text": "As a result"}, {"text": "In contrast"}, {"text": "For example"}],
-        "answer": 0,
-        "hints": [
-          "Does the floc sink because it is heavy, or is sinking different from being heavy?",
-          "Which transition shows an effect?"
+        "say": "\"Bats use sound to find insects in the dark. ___, dolphins use sound to find fish in murky water.\" Which transition fits?",
+        "options": [
+          {"text": "In contrast"},
+          {"text": "As a result"},
+          {"text": "Finally"},
+          {"text": "For example"},
+          {"text": "Similarly"}
         ],
-        "praise": "Yes. Being heavy causes the floc to sink, so as a result fits."
+        "answer": 4,
+        "hints": [
+          "Do bats and dolphins do the same kind of thing, or opposite things?",
+          "Did the bats cause the dolphins to do it?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Water from rivers and lakes collects soil and germs from the land. Blank, groundwater is filtered naturally as it seeps through soil. Which transition fits the blank?",
-        "options": [{"text": "Similarly"}, {"text": "In contrast"}, {"text": "Finally"}],
+        "say": "\"River water picks up soil and germs. ___, groundwater is filtered as it seeps through soil.\" Which transition fits?",
+        "options": [
+          {"text": "Similarly"},
+          {"text": "In contrast"},
+          {"text": "As a result"},
+          {"text": "For example"},
+          {"text": "Next"}
+        ],
         "answer": 1,
         "hints": [
-          "Are the two kinds of water being described as alike or as different?",
-          "One collects dirt, and one is cleaned by the soil. Which transition shows a difference?"
-        ],
-        "praise": "Right. In contrast shows that groundwater is different from river water."
+          "Does the groundwater get dirtier like the river, or does something different happen to it?",
+          "Which pile of cards shows a difference?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Does each transition show order, or show that things are alike or different?",
-        "bins": [{"text": "Shows order"}, {"text": "Shows alike or different"}],
+        "say": "Which job does each transition do?",
+        "bins": [{"text": "Order"}, {"text": "Cause and effect"}, {"text": "Alike or different"}],
         "items": [
-          {"text": "next", "bin": 0},
+          {"text": "after that", "bin": 0},
+          {"text": "because", "bin": 1},
+          {"text": "unlike", "bin": 2},
           {"text": "finally", "bin": 0},
-          {"text": "similarly", "bin": 1},
-          {"text": "unlike", "bin": 1}
+          {"text": "therefore", "bin": 1},
+          {"text": "similarly", "bin": 2}
         ],
         "hints": [
-          "Which words could you use to number the steps of a recipe?",
-          "Similarly means in the same way, and unlike means different from."
+          "Which ones could number the steps of a recipe?",
+          "Try each in a sentence about rain. Does it tell when, why, or how things compare?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which is the best concluding section for Rosa's report?",
-        "options": [{"text": "Clean tap water is the result of careful science. Step by step, treatment plants clump dirt, let it settle, filter the water and kill germs, so water from a river or an aquifer is safe by the time it reaches the faucet."}, {"text": "Everyone should drink eight glasses of water a day."}, {"text": "Also, some cities add fluoride to their water to protect teeth."}],
+        "say": "\"A seed soaks up water. In contrast, its coat softens and splits open.\" What is the best fix?",
+        "options": [
+          {"text": "Change In contrast to As a result."},
+          {"text": "Change In contrast to For example."},
+          {"text": "Change In contrast to Similarly."},
+          {"text": "Change In contrast to However."},
+          {"text": "Nothing. In contrast sounds formal."}
+        ],
         "answer": 0,
         "hints": [
-          "An informative conclusion wraps up the information. Which choice talks about the steps Rosa explained?",
-          "Which choice adds no opinion and no new fact?"
-        ],
-        "praise": "Yes. It sums up the steps and says why they matter, with nothing new."
+          "Why does the coat split?",
+          "Is splitting a different kind of event, an example, or what the water leads to?"
+        ]
       },
       {
         "type": "choose",
-        "say": "What is wrong with this ending for Rosa's report? That's how water gets cleaned. The end.",
-        "options": [{"text": "It gives an opinion."}, {"text": "It doesn't sum up any of the information or say why it matters."}, {"text": "It adds a new fact."}],
-        "answer": 1,
-        "hints": [
-          "Does the ending mention any step, or John Snow, or the two kinds of water?",
-          "A conclusion should follow from the information. What does this one leave the reader with?"
+        "say": "Which ending follows from Rosa's report?",
+        "options": [
+          {"text": "Everyone should drink eight glasses of clean water every day to stay healthy."},
+          {"text": "Some cities also add fluoride to protect people's teeth from decay."},
+          {"text": "Dirty water once spread disease. Today, plants settle, filter and disinfect water from rivers and aquifers."},
+          {"text": "That's how water gets cleaned. The end."},
+          {"text": "Chlorine is a chemical that kills germs, and Jersey City was the first to use it every day."}
         ],
-        "praise": "Right. It stops instead of wrapping up what the reader learned."
+        "answer": 2,
+        "hints": [
+          "Which ending touches why clean water matters, the steps and the two kinds of sources?",
+          "Which ones tell the reader what to do, or bring in something Rosa never explained?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Arjun's report on the solar system ends: \"That was the solar system. Also, Pluto used to be called a planet.\" What two things are wrong?",
+        "options": [
+          {"text": "It is too short, and it has no question."},
+          {"text": "It gives an opinion, and it has no title."},
+          {"text": "It repeats the hook, and it uses a transition."},
+          {"text": "It sums up nothing, and it adds a new fact."},
+          {"text": "It is false, and it is an argument."}
+        ],
+        "answer": 3,
+        "hints": [
+          "What did the reader learn from the report? Does the ending mention any of it?",
+          "Did the report talk about Pluto before the last line?"
+        ]
       },
       {
         "type": "done",

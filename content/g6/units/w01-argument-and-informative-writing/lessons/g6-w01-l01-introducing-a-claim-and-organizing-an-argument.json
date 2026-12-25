@@ -87,80 +87,115 @@
       },
       {
         "type": "choose",
-        "say": "Which one is a claim worth arguing?",
-        "options": [{"text": "The Millbrook library should lend tools, games and equipment."}, {"text": "The Millbrook library opens at 9 a.m. on Saturdays."}, {"text": "Libraries are nice places."}],
-        "answer": 0,
-        "hints": [
-          "Could anyone argue about an opening time, or could you just check it?",
-          "Which statement could people disagree about, and is specific enough to prove with evidence?"
+        "say": "Which are claims worth arguing? Choose every one.",
+        "options": [
+          {"text": "The library should lend tools and games."},
+          {"text": "The library opens at 9 a.m. on Saturdays."},
+          {"text": "Libraries are nice places."},
+          {"text": "Our town should close Main Street to cars on Sundays."},
+          {"text": "Something should be done about the town."}
         ],
-        "praise": "Yes! People could disagree about lending tools, it is specific, and Jordan can prove it with evidence."
+        "answer": [0, 3],
+        "hints": [
+          "Run each one through the three tests. Could someone disagree? Is it specific?",
+          "Would the person in charge know exactly what to change?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Is each one a fact anyone can check, or a claim people could argue about?",
-        "bins": [{"text": "Fact to check"}, {"text": "Claim to argue"}],
+        "say": "Fact, taste, too vague, or claim?",
+        "bins": [{"text": "Fact"}, {"text": "Taste"}, {"text": "Too vague"}, {"text": "Claim"}],
         "items": [
           {"text": "The library has 40 computers.", "bin": 0},
-          {"text": "Our town should build a skate park.", "bin": 1},
-          {"text": "Mount Everest is the tallest mountain above sea level.", "bin": 0},
-          {"text": "Students should have a longer lunch period.", "bin": 1}
+          {"text": "Mystery books are the best books.", "bin": 1},
+          {"text": "Schools need to be better.", "bin": 2},
+          {"text": "Lunch should be ten minutes longer.", "bin": 3},
+          {"text": "Our town has two pools.", "bin": 0},
+          {"text": "Our street needs a stop sign at Elm Road.", "bin": 3}
         ],
         "hints": [
-          "Could you settle it by counting, measuring or looking it up? Then it is a fact.",
-          "Look for the word should. A should statement asks the reader to agree with a plan."
+          "Could you check it by counting? Could any evidence change someone's mind about it?",
+          "If it says what should happen, does it say exactly what?"
         ]
       },
       {
         "type": "order",
-        "say": "Put the parts of Jordan's introduction in the order Jordan wrote them.",
+        "say": "Put the parts of Jordan's introduction in order.",
         "items": [
-          {"text": "Hook: Mr. Alvarez's ladder, used for one afternoon"},
-          {"text": "Background: stories like this are common on my street"},
-          {"text": "Claim: the library should start a Library of Things"},
-          {"text": "Preview: save money, cut waste, help people learn"}
+          {"text": "The ladder Mr. Alvarez used for one afternoon"},
+          {"text": "Stories like this are common on the street."},
+          {"text": "The library should start a Library of Things."},
+          {"text": "It would save money, cut waste and help people learn."}
         ],
         "hints": [
-          "What grabs the reader's attention first: the story or the claim?",
-          "The preview names the reasons that are coming. Does it come before or after the claim?"
+          "What makes you curious before you know what Jordan wants?",
+          "One part promises the reasons. Can you promise reasons before you've said what they are for?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Match each reason with the evidence that proves it.",
+        "items": [
+          {"text": "Trees make summer streets cooler."},
+          {"text": "Trees help manage rainwater."},
+          {"text": "Trees bring shoppers."}
+        ],
+        "spots": [{"text": "Roots soak up water before it reaches the drains."}, {"text": "Shop owners say customers stay longer on the shady side."}, {"text": "Shaded pavement is much cooler than pavement in the sun."}],
+        "answer": [2, 0, 1],
+        "layout": "column",
+        "hints": [
+          "Read a reason, say because, then read the evidence. Does it make sense?",
+          "Which evidence talks about heat, which about water, and which about people?"
         ]
       },
       {
         "type": "sort",
-        "say": "Is each sentence a reason or a piece of evidence?",
+        "say": "In Jordan's argument, is each sentence a reason, or evidence?",
         "bins": [{"text": "Reason"}, {"text": "Evidence"}],
         "items": [
           {"text": "A Library of Things would save families money.", "bin": 0},
           {"text": "A basic sewing machine costs over $100 at most stores.", "bin": 1},
+          {"text": "The Berkeley Public Library has lent tools since 1979.", "bin": 1},
           {"text": "Sharing equipment would cut down on waste.", "bin": 0},
-          {"text": "The Berkeley Public Library has lent tools since 1979.", "bin": 1}
+          {"text": "Mr. Alvarez used his ladder for one afternoon.", "bin": 1},
+          {"text": "Borrowing would help people learn new skills.", "bin": 0}
         ],
         "hints": [
-          "A reason explains why the claim makes sense. Evidence is a fact or example that proves a reason.",
-          "Sentences with a number, a price or a real library's name are facts you could check."
+          "Does it say why the plan is good, or does it prove it?",
+          "Could you check it: a price, a date, a real event?"
         ]
       },
       {
         "type": "choose",
-        "say": "Jordan writes that a student could borrow a telescope to study the moon. Which reason does that evidence prove?",
-        "options": [{"text": "Saving families money"}, {"text": "Cutting down on waste"}, {"text": "Helping people learn new skills"}],
-        "answer": 2,
-        "hints": [
-          "What would the student get from the telescope: money back, less trash, or new knowledge?",
-          "Which paragraph talks about studying craters and making clothes?"
+        "say": "Haruto's outline: \"Claim: Students should get a 10-minute break between classes. Reason 1: Breaks help students focus. Reason 2: Breaks give time for water. Evidence: The fountains are far from most classrooms.\" What is missing?",
+        "options": [
+          {"text": "a claim that people could argue with"},
+          {"text": "evidence for Reason 1"},
+          {"text": "evidence for Reason 2"},
+          {"text": "a third reason about sports"},
+          {"text": "a taste to make it fun"}
         ],
-        "praise": "Right. The telescope shows how borrowing helps people learn."
+        "answer": 1,
+        "hints": [
+          "Put a finger on each reason. What sits under it?",
+          "Which reason would leave a doubter asking, \"How do you know?\""
+        ]
       },
       {
         "type": "choose",
-        "say": "Jordan put the learning reason last and called it the most important. Why put it last?",
-        "options": [{"text": "It was the shortest reason."}, {"text": "The last reason stays freshest in the reader's mind, so the strongest one goes there."}, {"text": "Reasons always go in ABC order."}],
-        "answer": 1,
-        "hints": [
-          "Think about which paragraph a reader remembers best when they finish reading.",
-          "Is Jordan's order about length, the alphabet, or what will convince the reader most?"
+        "say": "Jordan saved the learning reason for last. When would it make sense to put money last instead?",
+        "options": [
+          {"text": "When the reader cares most about costs"},
+          {"text": "When money is the shortest paragraph"},
+          {"text": "When the writer runs out of evidence"},
+          {"text": "When the reasons are in ABC order"},
+          {"text": "Never, because the order can't change"}
         ],
-        "praise": "Yes. Saving the strongest reason for last leaves it ringing in the reader's ears."
+        "answer": 0,
+        "hints": [
+          "Which reason do readers remember best when they finish?",
+          "Think about who decides. What if that person worried about every dollar?"
+        ]
       },
       {
         "type": "done",

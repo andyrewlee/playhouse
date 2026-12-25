@@ -89,77 +89,116 @@
         "show": {"text": "Definition   |   Classification   |   Compare and contrast   |   Cause and effect"}
       },
       {
-        "type": "choose",
-        "say": "The section Three Kinds of Volcanoes sorts volcanoes into groups and explains each group. Which structure is that?",
-        "options": [{"text": "Classification"}, {"text": "Cause and effect"}, {"text": "Definition"}],
-        "answer": 0,
-        "hints": [
-          "Does the section explain what one thing is, why something happens, or which groups things belong to?",
-          "Sorting things into kinds has a name that sounds like class, as in a group."
+        "type": "place",
+        "say": "Which structure fits each section of a report on sharks?",
+        "items": [
+          {"text": "What Is a Shark?"},
+          {"text": "Kinds of Sharks"},
+          {"text": "Sharks and Dolphins"},
+          {"text": "Why Some Sharks Are Disappearing"}
         ],
-        "praise": "Yes. Classification sorts things into kinds: shield, cinder cone and composite."
+        "spots": [{"text": "cause and effect"}, {"text": "comparison and contrast"}, {"text": "definition"}, {"text": "classification"}],
+        "answer": [2, 3, 1, 0],
+        "layout": "column",
+        "hints": [
+          "Turn each heading into a question. Which structure card has that question?",
+          "Which heading names two animals side by side?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Do these signal words usually show comparison and contrast, or cause and effect?",
-        "bins": [{"text": "Compare and contrast"}, {"text": "Cause and effect"}],
+        "say": "Which structure does each sentence belong to?",
+        "bins": [{"text": "Definition"}, {"text": "Comparison"}, {"text": "Cause and effect"}],
         "items": [
-          {"text": "in contrast", "bin": 0},
-          {"text": "unlike", "bin": 0},
-          {"text": "as a result", "bin": 1},
-          {"text": "because", "bin": 1}
+          {"text": "Magma is melted rock under the ground.", "bin": 0},
+          {"text": "Unlike runny magma, sticky magma traps gas.", "bin": 1},
+          {"text": "Because pressure builds up, the gas bursts out.", "bin": 2},
+          {"text": "A vent is the opening in a volcano.", "bin": 0},
+          {"text": "Both kinds of eruption bring lava to the surface.", "bin": 1},
+          {"text": "As a result, the planet cooled for a year.", "bin": 2}
         ],
         "hints": [
-          "Which words show how things are different, and which show why something happens?",
-          "Lucia wrote: In contrast, thick, sticky magma traps gas. Then: As a result, the temperature dropped."
+          "Look for the signal word. What question does the sentence answer?",
+          "Does it tell what something is, how two things match up, or what led to what?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which question would a cause-and-effect section answer?",
-        "options": [{"text": "What is magma?"}, {"text": "What happens when a big volcano erupts?"}, {"text": "What kinds of volcanoes are there?"}],
-        "answer": 1,
-        "hints": [
-          "Cause and effect explains why something happens and what happens because of it.",
-          "Which question asks about results?"
+        "say": "Which graphic would teach a reader the most in the section Three Kinds of Volcanoes?",
+        "options": [
+          {"text": "a table of each kind's shape, makeup and an example"},
+          {"text": "a cartoon volcano with a smiling face"},
+          {"text": "a photo of a sunset over a beach in Hawaii"},
+          {"text": "a map of every city in the world"},
+          {"text": "a timeline of Lucia's school project"}
         ],
-        "praise": "Right. Effects are what happen because of the eruption."
+        "answer": 0,
+        "hints": [
+          "What does the reader need to compare in that section?",
+          "What would a reader know after seeing it that they didn't before?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which graphic would help a reader most in the section Three Kinds of Volcanoes?",
-        "options": [{"text": "A table comparing the shape, lava and an example of each kind"}, {"text": "A cartoon volcano with a smiling face"}, {"text": "A photo of the writer's backpack"}],
-        "answer": 0,
-        "hints": [
-          "A graphic should teach something the section is about. Which one shows information about the three kinds?",
-          "Which one lets a reader compare the kinds at a glance?"
+        "say": "Emeka's preview says, \"This report explains what a comet is, the parts of a comet and why comets have tails.\" Which headings keep that promise?",
+        "options": [
+          {"text": "Why Comets Have Tails, What Is a Comet?, The Parts of a Comet"},
+          {"text": "What Is a Comet?, Famous Comets, Why Comets Have Tails"},
+          {"text": "What Is a Comet?, The Parts of a Comet, Why Comets Have Tails"},
+          {"text": "What Is a Comet?, The Parts of a Comet, Comets Are Amazing"},
+          {"text": "Comets, More About Comets, The End of Comets"}
         ],
-        "praise": "Yes. A table lines up the three kinds so the reader can compare them quickly."
+        "answer": 2,
+        "hints": [
+          "A preview is a promise. How many parts does it name, and in what order?",
+          "Draw a line from each part of the preview to a heading. Which set has none left over?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence belongs in an informative introduction and not in an argument?",
+        "options": [
+          {"text": "Every town near a volcano should be moved."},
+          {"text": "Volcanoes are the most exciting thing in science."},
+          {"text": "The city must build a volcano museum."},
+          {"text": "This report explains how volcanoes form and why some explode."},
+          {"text": "No one should ever climb a volcano."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Which ones ask the reader to agree, or tell how the writer feels?",
+          "Which one only says what you will learn?"
+        ]
       },
       {
         "type": "order",
-        "say": "Put the parts of Lucia's introduction in the order she wrote them.",
+        "say": "Put these sections in the order that helps a new reader most.",
         "items": [
-          {"text": "Hook: deep beneath our feet, it is hot enough to melt rock"},
-          {"text": "Topic: when melted rock reaches the surface, a volcano is born"},
-          {"text": "Why it matters: volcanoes build islands and change the weather"},
-          {"text": "Preview: what a volcano is, three kinds, two kinds of eruptions, their effects"}
+          {"text": "What Is a Volcano?"},
+          {"text": "Three Kinds of Volcanoes"},
+          {"text": "Gentle Flows and Violent Blasts"},
+          {"text": "What Eruptions Change"}
         ],
         "hints": [
-          "What catches the reader's attention before anything else?",
-          "The preview tells what the sections will cover, so it leads straight into them."
+          "What must a reader know before anything else makes sense?",
+          "Can you explain what eruptions do to the world before the reader knows how volcanoes erupt?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which sentence belongs in an informative introduction, not an argument?",
-        "options": [{"text": "Every town near a volcano should be moved right away."}, {"text": "This report explains how volcanoes form and why some explode."}, {"text": "Volcanoes are the coolest thing in science."}],
+        "say": "One section of a report says: \"Alligators have wide snouts, while crocodiles have narrow ones. Both live near water. Alligators are the coolest.\" What should the writer fix?",
+        "options": [
+          {"text": "Cut \"Both live near water,\" because it isn't a difference."},
+          {"text": "Cut \"Alligators are the coolest,\" because it is an opinion."},
+          {"text": "Change while to because."},
+          {"text": "Add a claim at the start."},
+          {"text": "Nothing. It is a fine definition section."}
+        ],
         "answer": 1,
         "hints": [
-          "An informative piece teaches. It doesn't argue or give the writer's feelings.",
-          "Which sentence has no should and no opinion?"
-        ],
-        "praise": "Right. It tells the reader what they will learn, with no opinion."
+          "The section compares. Do both likenesses and differences belong?",
+          "Which sentence could nobody check?"
+        ]
       },
       {
         "type": "done",

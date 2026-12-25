@@ -87,77 +87,117 @@
       },
       {
         "type": "sort",
-        "say": "Is each sentence a definition, or a concrete detail?",
-        "bins": [{"text": "Definition"}, {"text": "Concrete detail"}],
+        "say": "What kind of information is each one?",
+        "bins": [{"text": "Fact"}, {"text": "Definition"}, {"text": "Concrete detail"}, {"text": "Quotation"}],
         "items": [
-          {"text": "A circuit is a closed loop that electric current can flow through.", "bin": 0},
-          {"text": "An electromagnet is a piece of iron that becomes magnetic when current flows around it.", "bin": 0},
-          {"text": "A metal arm clicked down each time the key was pressed.", "bin": 1},
-          {"text": "Early telegraphs marked the signals on a moving strip of paper.", "bin": 1}
+          {"text": "A circuit is a closed loop that current can flow through.", "bin": 1},
+          {"text": "The first line opened in 1844.", "bin": 0},
+          {"text": "A metal arm snapped down with a click.", "bin": 2},
+          {"text": "Mr. Okafor told me, \"They heard letters.\"", "bin": 3},
+          {"text": "The test line ran about 40 miles.", "bin": 0},
+          {"text": "A thin paper strip curled out of the machine.", "bin": 2}
         ],
         "hints": [
-          "A definition tells what a word means. Look for the word is followed by a meaning.",
-          "A concrete detail lets you picture something happening. Which sentences could you see or hear?"
+          "Can you check it, or can you picture it?",
+          "Which one tells what a word means? Which one gives someone's exact words?"
         ]
       },
       {
         "type": "choose",
-        "say": "Kai's first draft said: the message went through the wire. Which sentence is more precise?",
-        "options": [{"text": "The message traveled through the wire as pulses of electric current."}, {"text": "The message went through the wire really fast."}, {"text": "The message went through the thing."}],
-        "answer": 0,
-        "hints": [
-          "Adding really doesn't make a word more exact. Which choice says how the message moved?",
-          "Which sentence uses a word a scientist would use?"
+        "say": "Kai wrote, \"The message went through the wire really fast.\" Which revision is most precise?",
+        "options": [
+          {"text": "The message went through the wire super, super fast."},
+          {"text": "The message went through the thing at a high speed."},
+          {"text": "The message quickly went a long way through the wire."},
+          {"text": "The message was sent a long time ago."},
+          {"text": "The message moved through the wire as pulses of electric current."}
         ],
-        "praise": "Yes. Pulses of electric current says exactly how the message moved."
-      },
-      {
-        "type": "choose",
-        "say": "Which sentence uses a quotation correctly?",
-        "options": [{"text": "Morse sent What hath God wrought as his message."}, {"text": "On May 24, 1844, Morse tapped out the first official message: \"What hath God wrought.\""}, {"text": "Morse said something like God made stuff happen."}],
-        "answer": 1,
+        "answer": 4,
         "hints": [
-          "A quotation uses someone's exact words. Which choice has quotation marks?",
-          "Which choice keeps the exact words and tells who sent them and when?"
-        ],
-        "praise": "Right. Exact words, quotation marks and the speaker named."
-      },
-      {
-        "type": "sort",
-        "say": "Is each word or phrase vague, or precise?",
-        "bins": [{"text": "Vague"}, {"text": "Precise"}],
-        "items": [
-          {"text": "stuff", "bin": 0},
-          {"text": "a thing", "bin": 0},
-          {"text": "electromagnet", "bin": 1},
-          {"text": "electric current", "bin": 1}
-        ],
-        "hints": [
-          "Could a reader picture exactly what you mean from the word?",
-          "Stuff and thing could mean almost anything. Which words name one exact idea?"
+          "Does really or super tell you anything exact?",
+          "Which sentence says how the message moved?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which sentence belongs in Kai's section How the Telegraph Worked?",
-        "options": [{"text": "The Pony Express shut down in 1861."}, {"text": "Samuel Morse was also a painter."}, {"text": "Pressing the key closed the circuit and sent current down the wire."}],
+        "say": "Keiko's notes say: \"School was harder back then. We walked two miles each way.\" Which sentences are fair to the speaker? Choose every one.",
+        "options": [
+          {"text": "My grandmother said, \"School was harder back then.\""},
+          {"text": "My grandmother said, \"School was hard and we walked far.\""},
+          {"text": "My grandmother said that she walked two miles to school."},
+          {"text": "My grandmother said, \"We walked two miles each way.\""},
+          {"text": "My grandmother said, \"I hated school.\""}
+        ],
+        "answer": [0, 2, 3],
+        "hints": [
+          "Compare word by word. Do the marks hold her exact words?",
+          "One choice has no quotation marks. Is that allowed when the idea is right?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence belongs in the section How the Telegraph Worked?",
+        "options": [
+          {"text": "The Pony Express closed in October 1861."},
+          {"text": "Samuel Morse was also a painter."},
+          {"text": "Pressing the key closed the circuit."},
+          {"text": "Newspapers used it to print news the same day."},
+          {"text": "The telegraph was a big deal."}
+        ],
         "answer": 2,
         "hints": [
-          "The section explains how the machine sent a message. Which sentence is about that?",
-          "The Pony Express belongs in the section about how the telegraph changed communication."
-        ],
-        "praise": "Yes. That sentence explains how the telegraph worked."
+          "Read the heading as a question. Which sentence answers it?",
+          "Which ones are true but tell what changed, or who Morse was?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Kai writes: an electromagnet, a piece of iron that becomes magnetic when current flows through wire wrapped around it. Why explain the word right there?",
-        "options": [{"text": "So a reader who doesn't know the word understands it right away"}, {"text": "To make the piece longer"}, {"text": "Because every single word needs a definition"}],
+        "say": "Which sentence explains its expert word right where it appears?",
+        "options": [
+          {"text": "The operator pressed a key, a metal lever that closed the circuit."},
+          {"text": "The operator pressed the key. (See the word list at the end.)"},
+          {"text": "Workers laid a cable, and it was very important."},
+          {"text": "The electromagnet did its job."},
+          {"text": "The word aquifer is hard to spell."}
+        ],
         "answer": 0,
         "hints": [
-          "Would every reader know what an electromagnet is?",
-          "Where is the best place to explain an expert word: at the end of the piece, or where it first appears?"
+          "Which one would help a reader who has never seen the word?",
+          "Look for the meaning tucked in after a comma."
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Match each vague phrase to a precise one a writer could use.",
+        "items": [
+          {"text": "a long time ago"},
+          {"text": "a guy"},
+          {"text": "a thing that sends messages"},
+          {"text": "lots of trash"}
         ],
-        "praise": "Right. Explaining an expert word where it first appears keeps the reader with you."
+        "spots": [{"text": "37 empty bottles"}, {"text": "a telegraph"}, {"text": "in May 1844"}, {"text": "the inventor Samuel Morse"}],
+        "answer": [2, 3, 1, 0],
+        "layout": "column",
+        "hints": [
+          "What question does each vague phrase leave you asking?",
+          "Which precise phrase answers when, who, what, or how many?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A section called How Bees Make Honey has four great facts. Which one should move to another section?",
+        "options": [
+          {"text": "Worker bees collect nectar, a sugary liquid, from flowers."},
+          {"text": "Bees store nectar in wax cells."},
+          {"text": "Bees fan the nectar with their wings until water evaporates."},
+          {"text": "Some people are allergic to bee stings."},
+          {"text": "Honey is thicker than nectar because it has less water."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Ask the heading's question of each fact. Which one doesn't answer it?",
+          "Which fact is about people, and not about honey?"
+        ]
       },
       {
         "type": "done",

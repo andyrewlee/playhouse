@@ -87,74 +87,118 @@
         "show": {"text": "as a result   for example   in addition   although"}
       },
       {
-        "type": "choose",
-        "say": "Pollinators carry pollen so plants can make fruit and seeds. Blank, pollinators matter to everyone who eats. Which transition fits the blank?",
-        "options": [{"text": "For example"}, {"text": "As a result"}, {"text": "Although"}],
-        "answer": 1,
-        "hints": [
-          "Does the second sentence give an example, answer a doubt, or say what happens because of the first?",
-          "Which transition means because of that?"
-        ],
-        "praise": "Yes. As a result shows that pollinators matter because of the job they do."
-      },
-      {
-        "type": "choose",
-        "say": "Many pollinators are losing the places where they feed. Blank, monarch caterpillars can eat only milkweed. Which transition fits the blank?",
-        "options": [{"text": "For example"}, {"text": "Therefore"}, {"text": "In conclusion"}],
-        "answer": 0,
-        "hints": [
-          "Is the monarch a result of the first sentence, or one case of it?",
-          "Which transition brings in one specific case of a bigger idea?"
-        ],
-        "praise": "Right. The monarch is one example of a pollinator that needs special plants."
-      },
-      {
-        "type": "sort",
-        "say": "Does each transition add another reason, or show a result?",
-        "bins": [{"text": "Adds another reason"}, {"text": "Shows a result"}],
+        "type": "place",
+        "say": "Match each transition to its job.",
         "items": [
-          {"text": "in addition", "bin": 0},
-          {"text": "furthermore", "bin": 0},
-          {"text": "consequently", "bin": 1},
-          {"text": "therefore", "bin": 1}
+          {"text": "consequently"},
+          {"text": "furthermore"},
+          {"text": "for instance"},
+          {"text": "although"}
         ],
+        "spots": [{"text": "adds another reason"}, {"text": "admits a doubt or a contrast"}, {"text": "shows a result"}, {"text": "gives an example"}],
+        "answer": [2, 0, 3, 1],
+        "layout": "column",
         "hints": [
-          "Theo uses in addition to start his second reason. What job is that?",
-          "Consequently and therefore both mean so, or because of that."
+          "Put each word in a sentence about a puppy. What does the next part do?",
+          "Which one means the same as \"as a result\"?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which sentence uses a clause to answer a doubt the reader might have?",
-        "options": [{"text": "Bees can sting. Bees are busy."}, {"text": "Bees, flowers and gardens are part of nature."}, {"text": "Although some bees can sting, bees at flowers are usually busy gathering food."}],
-        "answer": 2,
-        "hints": [
-          "A clause has its own subject and verb. Which sentence starts with although?",
-          "Which sentence admits a worry and then answers it?"
+        "say": "\"Pollinators carry pollen so that plants can make fruit. ___, pollinators matter to everyone who eats.\" Which transition fits?",
+        "options": [
+          {"text": "For example"},
+          {"text": "As a result"},
+          {"text": "However"},
+          {"text": "In addition"},
+          {"text": "Although"}
         ],
-        "praise": "Yes. The although clause admits the worry and the rest of the sentence answers it."
-      },
-      {
-        "type": "choose",
-        "say": "Which is the best concluding section for Theo's argument?",
-        "options": [{"text": "Gardens have existed for thousands of years."}, {"text": "A pollinator garden would feed the animals that help grow our food, give students a living science lab and cost almost nothing. The principal should approve it this spring."}, {"text": "Also, the school could build a pond for frogs, which would be another good project."}],
         "answer": 1,
         "hints": [
-          "A conclusion goes back to the claim. Which choice is about the pollinator garden at Oak Hill?",
-          "Which choice wraps up all three reasons and adds nothing new?"
-        ],
-        "praise": "Yes. It restates the claim, wraps up every reason and ends with a call to action."
+          "Does the second sentence happen because of the first, push against it, or add a new point?",
+          "Which one could you trade for \"because of that\"?"
+        ]
       },
       {
         "type": "choose",
-        "say": "What is wrong with this conclusion? For all these reasons, we need a garden. Also, it could have a fish pond.",
-        "options": [{"text": "It adds a new idea the argument never proved."}, {"text": "It is two sentences long."}, {"text": "It uses the word garden."}],
+        "say": "\"Skating keeps kids active. ___, a skate park would give teens a safe place to meet.\" Which transition fits?",
+        "options": [
+          {"text": "In addition"},
+          {"text": "For example"},
+          {"text": "Therefore"},
+          {"text": "However"},
+          {"text": "Because"}
+        ],
         "answer": 0,
         "hints": [
-          "Did Theo give any reasons or evidence about a fish pond?",
-          "A conclusion should follow from what came before. What sneaked in at the end?"
+          "Is a place to meet caused by staying active, or is it a new reason?",
+          "How many reasons for a skate park do you count?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which writer supports the four-day school week?",
+        "options": [
+          {"text": "Although a four-day week would save money, some families would need child care."},
+          {"text": "A four-day week would save money. However, families would need child care."},
+          {"text": "Some families would need child care because of a four-day week."},
+          {"text": "Although some families would need child care, a four-day week would save money."},
+          {"text": "A four-day week is a week with four school days."}
         ],
-        "praise": "Right. A new idea at the end has no proof, so it weakens the argument."
+        "answer": 3,
+        "hints": [
+          "The although part admits the other side. Which part does the writer finish with?",
+          "What does each writer leave you thinking about at the end?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence has the wrong transition?",
+        "options": [
+          {"text": "The garden needs little water. As a result, it costs little to run."},
+          {"text": "Many insects visit. For example, bees and beetles come."},
+          {"text": "Although bees can sting, they rarely do."},
+          {"text": "The soil is free. In addition, families offered seeds."},
+          {"text": "The bus was late. For example, we missed the start of the test."}
+        ],
+        "answer": 4,
+        "hints": [
+          "Say the job of each transition aloud. Does it match what the next part does?",
+          "Is missing the test an example of a late bus, or something else?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Theo's three reasons are: it helps pollinators, it teaches students, and it costs little. Which ending follows from his argument?",
+        "options": [
+          {"text": "Gardens have existed for thousands of years, and people everywhere love them."},
+          {"text": "A garden would feed pollinators, teach students and cost little. Please approve it this spring."},
+          {"text": "In conclusion, plant a garden. It could also have a pond for frogs and fish."},
+          {"text": "A garden would save every pollinator on Earth and make every student a scientist."},
+          {"text": "A garden would feed the animals that help grow our food. That is why we need it."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Count the three reasons on your fingers. Which ending touches them all?",
+          "Does it bring in something new, or promise more than Theo proved?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "What is wrong with each ending to Theo's argument?",
+        "bins": [{"text": "Adds something new"}, {"text": "Promises too much"}, {"text": "Wraps up nothing"}],
+        "items": [
+          {"text": "Also, the garden could have a fish pond.", "bin": 0},
+          {"text": "This garden will save all the monarchs in the world.", "bin": 1},
+          {"text": "That's all I have to say about gardens.", "bin": 2},
+          {"text": "The school should buy new buses, too.", "bin": 0},
+          {"text": "Every student will get an A in science.", "bin": 1},
+          {"text": "So, yes. Gardens. The end.", "bin": 2}
+        ],
+        "hints": [
+          "Can you find a paragraph in Theo's piece that proves it?",
+          "Does it go further than the evidence, off to a new idea, or nowhere?"
+        ]
       },
       {
         "type": "done",
