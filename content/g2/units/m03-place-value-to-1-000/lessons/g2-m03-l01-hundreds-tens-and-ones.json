@@ -74,7 +74,7 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "Ten tens make one hundred. In 243, the 2 means 2 hundreds.", "show": {"text": "243 = 2 hundreds, 4 tens, 3 ones"}},
+      {"type": "show", "say": "Ten tens make one hundred. These blocks show 243. The 2 means 2 hundreds.", "look": {"model": {"kind": "base-ten", "hundreds": 2, "tens": 4, "ones": 3}}, "show": {"text": "243 = 2 hundreds, 4 tens, 3 ones"}},
       {
         "type": "choose",
         "say": "Ten tens make how many ones?",
@@ -98,12 +98,13 @@
       },
       {
         "type": "choose",
-        "say": "Tap the number with 5 hundreds, 1 ten and 7 ones.",
+        "say": "Which number do these blocks show?",
+        "look": {"model": {"kind": "base-ten", "hundreds": 5, "tens": 1, "ones": 7}},
         "options": [{"text": "157"}, {"text": "517"}, {"text": "571"}],
         "answer": 1,
         "hints": [
-          "The hundreds digit comes first, on the left. Which numbers start with a 5?",
-          "After the hundreds comes the tens digit. Which one has a 1 in the middle?"
+          "Each big square is a hundred. Count them first. Which numbers start with that digit?",
+          "Next count the tens strips. That digit goes in the middle."
         ]
       },
       {

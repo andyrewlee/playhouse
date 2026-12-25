@@ -73,7 +73,7 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "Expanded form shows what each digit is worth. 362 is 300 plus 60 plus 2.", "show": {"text": "362 = 300 + 60 + 2"}},
+      {"type": "show", "say": "Expanded form shows what each digit is worth. 362 is 300 plus 60 plus 2.", "look": {"model": {"kind": "base-ten", "hundreds": 3, "tens": 6, "ones": 2}}, "show": {"text": "362 = 300 + 60 + 2"}},
       {
         "type": "choose",
         "say": "Tap the expanded form of 475.",

@@ -75,8 +75,8 @@
     "screens": [
       {
         "type": "show",
-        "say": "An even number splits into two equal groups. 12 is 6 and 6, so 12 = 6 + 6.",
-        "show": {"text": "12 = 6 + 6"}
+        "say": "An even number splits into two equal groups. These 12 squares are 6 and 6, so 12 = 6 + 6.",
+        "show": {"model": {"kind": "array", "rows": 2, "columns": 6}}
       },
       {
         "type": "equation",

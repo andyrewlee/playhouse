@@ -68,6 +68,7 @@
       {
         "type": "show",
         "say": "In an array story, find how many rows and how many in each row. Then add the equal addends.",
+        "look": {"model": {"kind": "array", "rows": 3, "columns": 4}},
         "show": {"text": "3 rows of 4 muffins: 4 + 4 + 4 = 12"}
       },
       {

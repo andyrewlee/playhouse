@@ -68,8 +68,8 @@
     "screens": [
       {
         "type": "show",
-        "say": "An array has equal rows. 3 rows of 4 is 4 + 4 + 4 = 12.",
-        "show": {"text": "4 + 4 + 4 = 12"}
+        "say": "An array has equal rows. This one has 3 rows of 4: 4 + 4 + 4 = 12.",
+        "show": {"model": {"kind": "array", "rows": 3, "columns": 4}}
       },
       {
         "type": "count",
@@ -87,7 +87,8 @@
       },
       {
         "type": "choose",
-        "say": "An array has 3 rows of 5. Which addition fits it?",
+        "say": "Which addition fits this array?",
+        "look": {"model": {"kind": "array", "rows": 3, "columns": 5}},
         "options": [{"text": "3 + 5"}, {"text": "5 + 5 + 5"}, {"text": "3 + 3 + 3"}],
         "answer": 1,
         "hints": [
@@ -135,12 +136,13 @@
       },
       {
         "type": "choose",
-        "say": "A floor has 5 rows of 5 tiles. Which sum gives the total?",
+        "say": "These tiles cover a floor. Which sum gives the total?",
+        "look": {"model": {"kind": "array", "rows": 5, "columns": 5}},
         "options": [{"text": "5 + 5 + 5 + 5"}, {"text": "5 + 5"}, {"text": "5 + 5 + 5 + 5 + 5"}],
         "answer": 2,
         "hints": [
-          "Write one 5 for each row. How many rows are there?",
-          "Count the 5s in each sum. Which one has a 5 for every row?"
+          "How many tiles are in one row? Write that number once for each row.",
+          "There are 5 rows. Which sum has a 5 for every row?"
         ]
       },
       {

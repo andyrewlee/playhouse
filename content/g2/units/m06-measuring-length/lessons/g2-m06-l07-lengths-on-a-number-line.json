@@ -77,7 +77,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "A number line is like a ruler. The points are equally spaced, and each number is a length from 0.", "show": [{"text": "0"}, {"text": "equal spaces"}, {"text": "jumps"}]},
+      {"type": "show", "say": "A number line is like a ruler. The points are equally spaced, and each number is a length from 0. The dot at 6 is 6 spaces from 0.", "show": {"model": {"kind": "number-line", "from": 0, "to": 10, "point": 6}}},
       {
         "type": "number-line",
         "say": "These points are equally spaced, counting by tens. Which numbers are missing?",
@@ -106,12 +106,13 @@
       },
       {
         "type": "choose",
-        "say": "On a number line, how far is it from 0 to 9?",
+        "say": "On this number line, how far is it from 0 to the dot?",
+        "look": {"model": {"kind": "number-line", "from": 0, "to": 10, "point": 9}},
         "options": [{"text": "9 spaces"}, {"text": "10 spaces"}, {"text": "8 spaces"}],
         "answer": 0,
         "hints": [
           "Count the spaces between the marks, not the marks.",
-          "Put your finger on 0. Jump one space at a time and count each jump until you reach 9."
+          "Put your finger on 0. Jump one space at a time and count each jump until you reach the dot."
         ]
       },
       {

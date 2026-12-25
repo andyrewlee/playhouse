@@ -69,8 +69,8 @@
     "screens": [
       {
         "type": "show",
-        "say": "You can add an array by rows or by columns. 3 rows of 4 is 4 + 4 + 4. Its 4 columns of 3 are 3 + 3 + 3 + 3. Both make 12.",
-        "show": {"text": "4 + 4 + 4 = 3 + 3 + 3 + 3"}
+        "say": "You can add an array by rows or by columns. These 3 rows of 4 are 4 + 4 + 4. The 4 columns of 3 are 3 + 3 + 3 + 3. Both make 12.",
+        "show": {"model": {"kind": "array", "rows": 3, "columns": 4}}
       },
       {
         "type": "count",
@@ -88,7 +88,8 @@
       },
       {
         "type": "choose",
-        "say": "An array has 2 rows of 4. Which sum adds its columns?",
+        "say": "Which sum adds the columns of this array?",
+        "look": {"model": {"kind": "array", "rows": 2, "columns": 4}},
         "options": [{"text": "4 + 4"}, {"text": "2 + 2 + 2 + 2"}, {"text": "2 + 4"}],
         "answer": 1,
         "hints": [
@@ -98,11 +99,12 @@
       },
       {
         "type": "choose",
-        "say": "3 rows of 5 is 5 + 5 + 5. Which sum adds the same array by columns?",
+        "say": "Adding this array by rows is 5 + 5 + 5. Which sum adds it by columns?",
+        "look": {"model": {"kind": "array", "rows": 3, "columns": 5}},
         "options": [{"text": "3 + 3 + 3"}, {"text": "5 + 3"}, {"text": "3 + 3 + 3 + 3 + 3"}],
         "answer": 2,
         "hints": [
-          "Each row has 5, so how many columns are there?",
+          "A column goes up and down. How many columns are there?",
           "Each column has 3, one from each row. Write a 3 for every column."
         ]
       },

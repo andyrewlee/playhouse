@@ -74,7 +74,7 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "Each square is a hundred. 3 hundreds is written 300.", "show": {"text": "3 hundreds = 300"}},
+      {"type": "show", "say": "Each big square is a hundred. Here are 3 hundreds. We write 300.", "show": {"model": {"kind": "base-ten", "hundreds": 3, "tens": 0, "ones": 0}}},
       {
         "type": "choose",
         "say": "Tap the number for 7 hundreds.",
@@ -99,6 +99,7 @@
       {
         "type": "choose",
         "say": "How many tens are in 200?",
+        "look": {"model": {"kind": "base-ten", "hundreds": 2, "tens": 0, "ones": 0}},
         "options": [{"text": "2"}, {"text": "20"}, {"text": "200"}],
         "answer": 1,
         "hints": [
@@ -121,12 +122,13 @@
       },
       {
         "type": "choose",
-        "say": "Tap the number that is 8 hundreds, 0 tens and 0 ones.",
+        "say": "Which number do these blocks show?",
+        "look": {"model": {"kind": "base-ten", "hundreds": 8, "tens": 0, "ones": 0}},
         "options": [{"text": "8"}, {"text": "80"}, {"text": "800"}, {"text": "808"}],
         "answer": 2,
         "hints": [
-          "The number needs a hundreds digit, a tens digit and a ones digit. Which ones have three digits?",
-          "How many ones does the number have? Which three-digit option ends in 0?"
+          "Each big square is a hundred. How many are there? Do you see any tens or ones?",
+          "A hundreds number has three digits. With no tens and no ones, which digits go in those places?"
         ]
       },
       {
