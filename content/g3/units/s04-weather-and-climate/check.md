@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check a few days after lesson 4. It takes about 35 minutes, one-on-one. The first item needs drawing, so you may want to do it alone on one day and the rest on the next.
+Do the check a few days after lesson 4. It takes about 35 minutes, one-on-one. Item 1 needs drawing. If your child tires, do it alone on one day, items 2 to 5 on the next, and 6 to 10 on a third.
 
 - Begin with, "Today you're the weather scientist, and I need your advice."
 - You need squared paper, a ruler, a pencil, a flashlight and a ball. Write the numbers for items 2 and 5 on paper so your child can see them.
@@ -22,7 +22,7 @@ Do the check a few days after lesson 4. It takes about 35 minutes, one-on-one. T
 6. **The flashlight (3-ESS2-2).** Give your child a flashlight and a ball. "Show me why it's warmer at the equator than near the poles. Then tell me: is that about weather or climate?" **Answer:** Straight light is strong, slanted light is spread out; climate
 7. **After the flood (3-ESS3-1).** "After a flood, one town built a wall. Another moved its houses up the hill and made a park by the river. Give me one good point and one weak point for each. What do you do if water covers the road?" **Answer:** A fair point each way; turn around and don't go in
 8. **The sandbox cover (3-5-ETS1-2).** "We need a cover for a sandbox. It must keep rain out, and one kid must be able to lift it. Cover A kept all the rain out but takes two grown-ups to lift. Cover B let in a few drops, and a kid can lift it. Cover C is light but let the rain pour in. Compare them." **Answer:** B fits both goals best; A is too heavy and C lets rain in
-9. **Mixed: the first day (3-ESS2-1, 3-ESS2-2).** "My friend moved to a new city. It snowed the first day, so they said it has a snowy climate. What would you tell them? What records would you look at, and how would you show them what you found?" **Answer:** One day is weather; look at many years of records and show them in a table or graph
+9. **Mixed: the first day (3-ESS2-1, 3-ESS2-2).** "Suppose a friend moves to a new city. It snows the first day, so they say it has a snowy climate. What would you tell them? What records would you look at, and how would you show them what you found?" **Answer:** One day is weather; look at many years of records and show them in a table or graph
 10. **Mixed: the heavy snow (3-ESS3-1, 3-5-ETS1-2).** "A village gets heavy snow every winter, and flat roofs have fallen in. Give me two different designs for a roof. How would you test them with a model, and how would you decide which protects people better?" **Answer:** Two roofs that differ, tested the same way, such as with the same weight on top, and compared by what they held
 
 ## Record sheet

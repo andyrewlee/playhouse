@@ -135,7 +135,7 @@ It's because somebody went outside every day, looked up, and wrote it down.
 
 ### Step 4. Write: a postcard from the records (10 min)
 
-**Do:** Your child writes a paragraph to a cousin who is moving to Seattle, saying what to expect in winter and in summer. They must use two numbers.
+**Do:** Your child writes a paragraph to a pretend friend who is moving to Seattle, saying what to expect in winter and in summer. They must use two numbers.
 
 **Say:** "Tell them what's typical, and what you can't promise."
 
