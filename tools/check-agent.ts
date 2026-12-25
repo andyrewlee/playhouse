@@ -253,6 +253,17 @@ if (import.meta.main) {
 		for (const page of [
 			{ kind: "fresh", skill: "g3-arrays", step: 3, seed: 41 },
 			{ kind: "label", diagram: "plant-parts", bank: false },
+			{
+				kind: "crossword",
+				title: "Rex's words",
+				words: [
+					{ word: "garden", clue: "A piece of ground where flowers and vegetables grow." },
+					{ word: "acorn", clue: "The nut of an oak tree." },
+					{ word: "rain", clue: "Water that falls from clouds." },
+					{ word: "nest", clue: "The home a bird builds for its eggs." },
+					{ word: "seed", clue: "A small thing a new plant grows from." },
+				],
+			},
 		]) {
 			const made = await tool("set_worksheets", { ...on, id: lesson, pages: [page] })
 			if (made.failed) console.log(`    ${made.text.slice(0, 300)}`)
