@@ -73,3 +73,5 @@ Ask of any conversion, "Is the new unit bigger or smaller? So should there be fe
 ## Where this fits
 
 In Grade 4 your child changed big units to small ones with whole numbers. Volume is next, and in Grade 6 conversions become a kind of ratio. If sharing a total evenly is confusing, do it with real cups of water at the sink: pour them all into one bowl, then pour them back out equally. That idea is the average your child will meet in Grade 6.
+
+**Gaps from before?** Ask the quick check in Pounds, ounces, hours, minutes and seconds (g4-m11-l02) and Line plots with halves, fourths and eighths (g4-m11-l06), both from Grade 4. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

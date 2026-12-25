@@ -79,3 +79,5 @@ Multiply back to be sure: 30 × 0.06 = 1.8, but 0.3 × 0.06 is only 0.018.
 ## Where this fits
 
 Your child brings place value from the second unit and whole-number methods from the third. In Grade 6 these become quick written methods for longer decimals. If the grid or the area model seems hard, go back to dimes and pennies for a few days. Money makes most of this visible.
+
+**Gaps from before?** Ask the quick check in Write tenths and hundredths as decimals (g4-m10-l03), from Grade 4, and Multiply by two digits with the standard algorithm (g5-m03-l02), from this year. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

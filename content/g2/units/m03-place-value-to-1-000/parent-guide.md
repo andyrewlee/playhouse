@@ -79,3 +79,5 @@ Adding the parts back together tests any way of building a number. 300 + 50 + 2 
 ## Where this fits
 
 Grade 1 worked with tens and ones up to 120. The next two units use these places to add and subtract, first within 100 and then within 1,000. If your child reads 47 as "4 and 7", go back to bundles of ten for a few days before you bring in hundreds. It's the same idea, and the smaller version is easier to hold.
+
+**Gaps from before?** Ask the quick check in Tens and ones in two-digit numbers (g1-m03-l04) and Read and write numbers to 120 (g1-m03-l05), both from Grade 1. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

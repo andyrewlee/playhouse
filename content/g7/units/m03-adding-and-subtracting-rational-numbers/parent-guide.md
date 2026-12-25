@@ -64,3 +64,5 @@ If you and your child get different answers, both of you walk it on a number lin
 ## Where this fits
 
 Last year your child placed negative numbers on the number line and compared them. Next comes multiplying and dividing them, then equations. If comparing is still wobbly (which is greater, −2 or −6?), spend a few days with a thermometer or a taped number line first.
+
+**Gaps from before?** Ask the quick check in Opposites on the number line (g6-m06-l02) and Comparing and ordering rational numbers (g6-m06-l04), both from Grade 6. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

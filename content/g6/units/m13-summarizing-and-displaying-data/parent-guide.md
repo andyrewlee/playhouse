@@ -73,3 +73,5 @@ Think out loud: "Eight values, already in order. The middle falls between 7 and 
 ## Where this fits
 
 This closes the year and builds straight on the last unit's mean, median and range. In Grade 7 your child will use the same measures to compare two groups. If the steps feel like a lot, do just the pictures for a while, with data your child cares about: goals, bedtimes, minutes of screen time.
+
+**Gaps from before?** Ask the quick check in two lessons from this year: Data has a distribution (g6-m12-l02) and One number for the center: mean and median (g6-m12-l04). If one goes badly, teach that lesson first.

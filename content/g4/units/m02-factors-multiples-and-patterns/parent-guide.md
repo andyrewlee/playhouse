@@ -75,4 +75,4 @@ When two ways give different answers, build a small one and count.
 
 This makes good use of the times facts from Grade 3. Unit 7 uses it soon: finding fractions that are equal is a hunt for factors and multiples. If your child knows the facts forward but not backward, practice asking "What times what makes 24?" while you wash up or drive.
 
-**Gaps from before?** Ask the quick check in Arrays: rows times the number in each row (g3-m01-l02) and Division is a missing factor (g3-m02-l04). If one goes badly, teach that lesson first.
+**Gaps from before?** Ask the quick check in Arrays: rows times the number in each row (g3-m01-l02) and Division is a missing factor (g3-m02-l04), both from Grade 3. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

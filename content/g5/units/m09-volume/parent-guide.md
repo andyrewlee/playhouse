@@ -75,3 +75,5 @@ If you aren't sure, try the method on a box so small you can build it. A box 2 b
 ## Where this fits
 
 In Grades 3 and 4 your child covered flat shapes with squares and learned length × width. In Grade 6 the edges become fractions, and Grade 8 adds cylinders, cones and spheres. If area still gets mixed up with the distance around a shape, spend a day tiling a tabletop with sticky notes first.
+
+**Gaps from before?** Ask the quick check in Area and perimeter formulas (g4-m11-l05), from Grade 4. If it goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

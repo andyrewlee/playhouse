@@ -69,3 +69,5 @@ Next, draw a square. "Is *this* a rectangle?" "No, it's a square!" Test it. Four
 ## Where this fits
 
 Your child met most of these shapes in Pre-K by their looks, and now they learn the rules behind the names. In 1st grade they'll sort by those rules and cut shapes into halves and fourths. If the solids' names don't stick, use them in the kitchen, "Pass me that cylinder", and carry on.
+
+**Gaps from before?** Do the check for understanding in Shapes Have Sides and Corners (k2-u02-l07), from Pre-K 4. If it goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

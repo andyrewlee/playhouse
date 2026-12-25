@@ -79,3 +79,5 @@ Any subtraction can be checked by adding back. 6 + 8 is 14, but 2 + 8 is only 10
 ## Where this fits
 
 First grade built these strategies, and this year they turn into facts your child just knows. Every bit of adding and subtracting from here on uses them. If a fact is slow, it needs a better way in, not a faster clock. Two minutes a day, with a few hard ones mixed among easy ones, is plenty.
+
+**Gaps from before?** Ask the quick check in Make a ten to add (g1-m01-l02) and Subtract by thinking addition (g1-m01-l04), both from Grade 1. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

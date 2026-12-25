@@ -71,4 +71,4 @@ That last question works for any method: is each lap more than a mile or less? T
 
 This follows from adding fractions in unit 8, since multiplying is repeated adding. In Grade 5 your child will multiply a fraction by a *fraction*, which needs a new picture. If this unit feels shaky, spend some time in the kitchen: a third-cup measure, a bowl of rice and the question "How many scoops so far?" teach most of it.
 
-**Gaps from before?** Ask the quick check in Fractions on a number line (g3-m06-l03) and, from this year, Mixed numbers and fractions greater than 1 (g4-m08-l03). If one goes badly, teach that lesson first.
+**Gaps from before?** Ask the quick check in Fractions on a number line (g3-m06-l03), from Grade 3, and Mixed numbers and fractions greater than 1 (g4-m08-l03), from this year. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

@@ -78,3 +78,5 @@ To test a division, multiply back and add the remainder.
 ## Where this fits
 
 Your child multiplied with rectangles in Grade 4 and divided by one-digit numbers. The same steps carry straight into decimals in the next unit. If facts such as 7 × 8 aren't quick yet, practice a few each day away from this work, and let your child use a times table while they learn the longer method.
+
+**Gaps from before?** Ask the quick check in Two-digit times two-digit with an area model (g4-m05-l04) and Breaking apart the dividend (g4-m06-l05), both from Grade 4. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

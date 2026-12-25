@@ -69,3 +69,5 @@ Any answer can be checked by multiplying: servings times the size of a serving s
 ## Where this fits
 
 This finishes the three fraction units of Grade 5 and leans on the multiplying your child just learned. Next year they'll divide by fractions such as 2/3, using the same two questions. If the answers feel like guesswork, put the numbers away for a day and use measuring cups and rice.
+
+**Gaps from before?** Ask the quick check in Unit fraction jumps on a number line (g4-m09-l02), from Grade 4, and A fraction of a fraction (g5-m06-l03), from this year. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

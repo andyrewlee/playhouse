@@ -79,4 +79,4 @@ To test any method, multiply back and add what was left: 157 × 4 + 1 = 629.
 
 This rests on the division facts from Grade 3 and the multiplying of unit 5. Grade 5 divides by two-digit numbers, and the usual written method is expected in Grade 6. If your child loses the thread, get out play money and share it between bowls. Hands usually understand before pencils do.
 
-**Gaps from before?** Ask the quick check in Sharing into equal groups (g3-m02-l01), Division is a missing factor (g3-m02-l04) and, from this year, Multiply by tens, hundreds and thousands (g4-m05-l01). If one goes badly, teach that lesson first.
+**Gaps from before?** Ask the quick check in Division is a missing factor (g3-m02-l04), from Grade 3, and Multiply by tens, hundreds and thousands (g4-m05-l01), from this year. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

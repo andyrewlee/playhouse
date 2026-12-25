@@ -75,3 +75,5 @@ To check any cut, ask two things. Do the pieces cover the whole shape? Is any pa
 ## Where this fits
 
 Your child has found areas of rectangles since Grade 3 and volumes of boxes since Grade 5. In Grade 7 they move on to circles, and in Grade 8 to cylinders, cones and spheres. If the formulas start to blur, put them away and hand over scissors and paper for a day.
+
+**Gaps from before?** Ask the quick check in Area and perimeter formulas (g4-m11-l05), from Grade 4, and Volume formulas for real boxes (g5-m09-l05), from Grade 5. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

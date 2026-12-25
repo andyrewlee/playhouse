@@ -78,3 +78,5 @@ For a graph, counting the squares between the two bar tops is as good as subtrac
 ## Where this fits
 
 Grade 1 covered hours, half hours and simple charts. Grade 3 will read clocks to the minute, work out how much time has passed and use graphs where each square stands for more than one. If counting by 5s isn't smooth, practice that first, since both clocks and nickels depend on it. After that, hand over some real coins at a real shop.
+
+**Gaps from before?** Ask the quick check in Tell time to the half hour (g1-m05-l05), from Grade 1, and Count and skip-count to 1,000 (g2-m03-l03), from this year. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

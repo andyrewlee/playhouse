@@ -85,3 +85,5 @@ With shapes, more than one name can be right. If your child calls a square a rec
 ## Where this fits
 
 This last unit of the year brings together area from unit 9 and fractions from unit 6. In Grade 4 your child will write perimeter and area as formulas and sort shapes by their angles and by lines that never meet. If area and perimeter keep getting swapped, lay string around a book and then cover it with sticky notes. Doing both to one object usually settles it.
+
+**Gaps from before?** Ask the quick check in Sides and angles name a shape (g2-m08-l01), from Grade 2, and Multiply the sides: area problems (g3-m09-l04), from this year. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

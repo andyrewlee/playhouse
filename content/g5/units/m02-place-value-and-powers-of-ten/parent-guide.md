@@ -71,3 +71,5 @@ A quick test is to round first. 3.6 is nearly 4, and 4 × 10 is 40. So 36 fits, 
 ## Where this fits
 
 Grade 4 introduced tenths and hundredths, and the "10 times" rule for whole numbers. The decimal arithmetic two units from now depends on all of this, and so does scientific notation in Grade 8. If tenths and hundredths are still foggy, spend a few evenings making prices with dimes and pennies.
+
+**Gaps from before?** Ask the quick check in Each place is worth ten times more (g4-m03-l02) and Write tenths and hundredths as decimals (g4-m10-l03), both from Grade 4. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

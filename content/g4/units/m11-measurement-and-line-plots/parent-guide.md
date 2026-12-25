@@ -93,4 +93,4 @@ If your child makes a table of units (1 pound, 16 ounces; 2 pounds, 32 ounces) a
 
 This unit gathers the year's multiplying, fractions and decimals and sends them out to do some work. Grade 5 converts in both directions. If the arithmetic gets in the way, choose smaller numbers and keep the thinking. And let your child weigh, pour and time real things, because units only make sense after you've held them.
 
-**Gaps from before?** Ask the quick check in How many minutes passed? (g3-m07-l02), Multiply the sides: area problems (g3-m09-l04), Perimeter: the distance around (g3-m10-l01) and Line plots in halves and quarters (g3-m08-l06). If one goes badly, teach that lesson first.
+**Gaps from before?** Ask the quick check in How many minutes passed? (g3-m07-l02) and Multiply the sides: area problems (g3-m09-l04), both from Grade 3. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

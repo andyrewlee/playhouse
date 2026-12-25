@@ -76,3 +76,5 @@ One test works for every method: multiply back. 6 × 8 is 48, and 6 × 36 is far
 ## Where this fits
 
 This unit stands directly on unit 1, where your child learned what multiplication means. Unit 3 makes all these facts quick, and division with leftovers waits until Grade 4. If 4 × 6 as "4 groups of 6" isn't clear yet, go back and build groups with beans before you start splitting them.
+
+**Gaps from before?** Ask the quick check in Equal groups and the times sign (g3-m01-l01), from this year. If it goes badly, teach that lesson first.

@@ -77,3 +77,5 @@ When you aren't sure about a method, try it on a problem whose answer you alread
 ## Where this fits
 
 Your child compared number patterns in Grade 5 and learned that a fraction is a division. Percents come next, and they're ratios too. In Grade 7 the unit rate gets the letter k. If multiplying and dividing fractions is still slow, stay with whole-number ratios at first. The idea is the same.
+
+**Gaps from before?** Ask the quick check in Two patterns from two rules (g5-m01-l05) and Fractions as division (g5-m06-l01), both from Grade 5. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

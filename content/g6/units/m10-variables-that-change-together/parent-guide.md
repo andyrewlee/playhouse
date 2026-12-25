@@ -70,3 +70,5 @@ One test sorts them out. Put *every* x from the table into the rule. For y = x +
 ## Where this fits
 
 This brings together ratios, the coordinate plane and equations from earlier this year. Grade 7 studies times rules closely, and Grade 8 combines "times" and "plus" in one equation, y = mx + b. If your child can't decide which quantity leads, leave the letters for a while and collect examples around the house.
+
+**Gaps from before?** Ask the quick check in Graphing data and what the points mean (g5-m10-l04), from Grade 5, and Tables of equivalent ratios (g6-m01-l03), from this year. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

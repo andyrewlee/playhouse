@@ -68,3 +68,5 @@ Whatever the method, test the equation with *both* points. If both fit, it's the
 ## Where this fits
 
 In Grade 7 your child worked with y = kx, which is the same thing as y = mx with a different letter. Next they'll solve linear equations, and later find where two lines cross. If slope isn't clicking, measure a real one, such as one stair or a ramp: how high it goes and how far across, and divide.
+
+**Gaps from before?** Ask the quick check in Equations for proportional relationships (g7-m01-l04) and What a point on the graph means (g7-m01-l05), both from Grade 7. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

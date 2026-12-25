@@ -78,3 +78,5 @@ To check, build the first number with bundles and loose sticks, add the second, 
 ## Where this fits
 
 This rests on the last unit, where your child learned to read 47 as 4 tens and 7 ones. In Grade 2 they'll add and subtract any two-digit numbers, and after that three-digit ones, all with this same idea. If tens and ones get mixed up, bring back the real bundles or some dimes and pennies, and leave written sums for later.
+
+**Gaps from before?** Ask the quick check in two lessons from this year: Tens and ones in two-digit numbers (g1-m03-l04) and Make a ten to add (g1-m01-l02). If one goes badly, teach that lesson first.

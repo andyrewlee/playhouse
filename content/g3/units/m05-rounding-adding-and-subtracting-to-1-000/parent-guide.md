@@ -1,6 +1,6 @@
 # Learn it yourself first
 
-If you learned to "carry the one" and "borrow from next door", you may never have been told what was really going on. The answer is simple: it's making change. Once you see that, every step in this unit explains itself.
+If you learned to "carry the one" and "borrow from next door", you may never have been told what was really going on. The answer is simple: it's making change.
 
 ## The big idea in plain words
 
@@ -10,13 +10,13 @@ In our number system, ten of anything makes one of the next thing. Ten pennies m
 
 **Subtracting.** Start by asking, "Is there enough?" If you need to take 8 ones and have only 3, cut one ten into 10 ones. Now you have 13. Nothing was lost. You only have the same number in smaller pieces.
 
-The tricky case is a zero in the middle. In 503 there are no loose tens to cut, so go to the hundreds. Cut 1 hundred into 10 tens, then cut 1 of those tens into 10 ones. That leaves 4 hundreds, 9 tens and 13 ones. That's where the mysterious 9 comes from.
+The tricky case is a zero in the middle. In 503 there are no loose tens to cut, so go to the hundreds. Cut 1 hundred into 10 tens, then cut 1 of those tens into 10 ones. That leaves 4 hundreds, 9 tens and 13 ones.
 
 **Rounding** means finding the nearest friendly number. 347 sits between 340 and 350. It's 7 steps from one and 3 from the other, so it rounds to 350. What if a number is exactly halfway, like 345? People have agreed to round up. To round to the nearest *hundred*, ask which side of 350 you're on. 347 is below it, so it rounds to 300.
 
-Rounding is useful because it gives you a quick guess *before* you calculate. That guess catches big mistakes.
+Rounding gives you a quick guess *before* you calculate, and it catches big mistakes.
 
-Finally, not every problem needs columns. For 498 + 267, move 2 from the second number to the first and you have 500 + 265, which is 765. Your child learns to look first, then choose.
+Not every problem needs columns. For 498 + 267, move 2 from the second number to the first and you have 500 + 265, which is 765. Your child learns to look first, then choose.
 
 ## See it worked
 
@@ -59,12 +59,12 @@ Think out loud: "First a guess. That's about 500 - 300, so the answer should be 
 
 ## When your child does it another way
 
-Adults learned to subtract in many ways, and children invent more. For 503 - 268, all of these give 235:
+For 503 - 268, all of these give 235:
 
 - **Right: counting up.** From 268, 2 more is 270, 30 more is 300, and 203 more is 503. 2 + 30 + 203 = 235.
 - **Right: taking away in parts.** 503 - 200 is 303, less 60 is 243, less 8 is 235.
 - **Right: moving both numbers.** Add 2 to each: 505 - 270 = 235.
-- **Right: "borrow and pay back".** Many countries teach it. You add ten to the top number in one column and a 1 to the bottom number in the next: 13 - 8 = 5, then 10 - 7 = 3, then 5 - 3 = 2. Both numbers grow by the same amount, so the gap stays the same. If this is your way, keep it. Let your child learn cutting first, then work the same problem side by side and see both land on 235.
+- **Right: "borrow and pay back".** Many countries teach it. You add ten to the top number in one column and a 1 to the bottom number in the next: 13 - 8 = 5, then 10 - 7 = 3, then 5 - 3 = 2. Both numbers grow by the same amount, so the gap stays the same. If this is your way, keep it. Let your child learn cutting first, then compare.
 - **Right for adding: starting on the left.** 347 + 285 is 500, then 120, then 12: 632.
 - **Not right: moving the numbers opposite ways to subtract.** For 602 - 198, "take 2 from 602 and give it to 198: 600 - 200 = 400". That works for adding. For subtracting, both must move the same way: 604 - 200 = 404.
 
@@ -81,3 +81,5 @@ To test any subtraction, add back.
 ## Where this fits
 
 Your child added and subtracted with three digits in Grade 2. The goal now is to do it smoothly and to check it. Grade 4 uses the same trades with numbers up to a million. If "cutting a ten" is a puzzle, put the pencil away and use dimes and pennies until it isn't.
+
+**Gaps from before?** Ask the quick check in Add and make a new ten or hundred (g2-m05-l03) and Subtract and break apart a ten or hundred (g2-m05-l04), both from Grade 2. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

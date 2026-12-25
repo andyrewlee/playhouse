@@ -72,3 +72,5 @@ To judge a method you don't recognize, take its answer and run the story forward
 ## Where this fits
 
 This follows directly from proportional relationships: the percent, as a decimal, is the constant. Later these multipliers become the growth rates of high school math. If your child hesitates to turn 8% into 0.08, play with that alone for a few days, since every lesson depends on it.
+
+**Gaps from before?** Ask the quick check in Finding a percent of a quantity (g6-m02-l02), from Grade 6, and The constant of proportionality (g7-m01-l03), from this year. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

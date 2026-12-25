@@ -73,3 +73,5 @@ The test is the same for every method: multiply the answer by the number you div
 ## Where this fits
 
 In Grade 5 your child divided only with unit fractions, such as 4 ÷ (1/5). This unit completes work with fractions that began in Grade 3, and the next one uses the same idea with decimals. If multiplying fractions is still uncertain, review that first. Every check in this unit depends on it.
+
+**Gaps from before?** Ask the quick check in A fraction of a fraction (g5-m06-l03) and Divide a whole number by a unit fraction (g5-m07-l04), both from Grade 5. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

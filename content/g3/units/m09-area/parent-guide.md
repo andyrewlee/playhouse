@@ -75,3 +75,5 @@ To test any way of cutting, color each piece a different color. Every square sho
 ## Where this fits
 
 The rows here are the arrays from unit 1, so this unit is times-table practice in disguise. Next comes perimeter, and Grade 4 uses the same cut-up rectangle to multiply numbers like 34 × 26. If your child can't yet see rows in a rectangle, tile a few with real paper squares before using any numbers.
+
+**Gaps from before?** Ask the quick check in two lessons from this year: Arrays: rows times the number in each row (g3-m01-l02) and Break apart to multiply (g3-m01-l06). If one goes badly, teach that lesson first.

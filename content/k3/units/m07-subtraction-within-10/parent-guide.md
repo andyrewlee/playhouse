@@ -70,3 +70,5 @@ To check, put them back: 5 and 3 make 8.
 ## Where this fits
 
 Splitting numbers into parts and adding stories, from the last two units, both come together here. In 1st grade your child does all this up to 20. If subtracting is a struggle, go back to toys and a bowl with a lid for the ones that go away. Children often need objects here for longer than they did with adding, and it does no harm at all.
+
+**Gaps from before?** Ask the quick check in two lessons from this year: Breaking apart 5 (k3-m05-l02) and Act out story problems (k3-m06-l03). If one goes badly, teach that lesson first.

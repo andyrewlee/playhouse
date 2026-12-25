@@ -74,3 +74,5 @@ Check any division by multiplying back: 204 × 36 = 7,344. But 0.63 × 0.15 is n
 ## Where this fits
 
 Grade 5 did all of this with grids, coins and partial quotients. From here on the arithmetic is a tool for equations, area and data. If long division falls apart, check the multiplication facts first, because that's usually where the trouble is. A times table beside the page is fair while the steps settle in.
+
+**Gaps from before?** Ask the quick check in Partial quotients with two-digit divisors (g5-m03-l05) and Multiply decimals by decimals (g5-m04-l04), both from Grade 5. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

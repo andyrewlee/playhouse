@@ -68,3 +68,5 @@ So test with a number other than 0 or 1, and try two numbers. If your child's ex
 ## Where this fits
 
 Your child combined like terms with whole numbers in Grade 6, and has spent the last two units on negative numbers. Next they use these moves to solve equations. If signs are causing the trouble rather than letters, go back to −4 × (−2) and 3 − (−5) for a few days; expressions will feel far easier afterward.
+
+**Gaps from before?** Ask the quick check in Equivalent expressions (g6-m08-l06), from Grade 6, and Subtracting is adding the opposite (g7-m03-l04), from this year. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

@@ -73,3 +73,5 @@ The test for any of them is size. Are you multiplying by less than 1? Then the a
 ## Where this fits
 
 In Grade 4 your child multiplied a fraction by a whole number as repeated groups. The next unit turns to dividing with fractions, and scaling comes back as ratios, percents and maps. If your child struggles to say whether 5/4 is more or less than 1, stop there first and count fourths together: one fourth, two fourths, up to five.
+
+**Gaps from before?** Ask the quick check in Mixed numbers and fractions greater than 1 (g4-m08-l03) and Multiply a fraction by a whole number (g4-m09-l04), both from Grade 4. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

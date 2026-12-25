@@ -73,3 +73,5 @@ To settle an argument about order, make up a story. 10 dollars, spend 4, then fi
 ## Where this fits
 
 In Grades 3 and 4 your child used parentheses in simple problems and followed one pattern rule at a time. In Grade 6 letters join the expressions, and the graph paper returns at the end of this year. If times tables are slowing things down, keep a chart on the table so your child's attention can stay on the order.
+
+**Gaps from before?** Ask the quick check in Multi-step problems with a letter for the unknown (g4-m01-l04) and Patterns that follow a rule (g4-m02-l05), both from Grade 4. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

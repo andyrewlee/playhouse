@@ -60,3 +60,5 @@ That's good logic. They have the pattern and don't yet know when it stops. "I se
 ## Where this fits
 
 Counting steadily to 20 comes first. The next unit goes deep into the teens as "ten and some more". In 1st grade your child counts to 120 and adds tens. If they reach only 49 or 59 for now, that's fine. Keep working on one edge at a time, and count by tens on the way to the car.
+
+**Gaps from before?** Ask the quick check in Counting aloud to 20 (k3-m01-l01), from this year. If it goes badly, teach that lesson first.

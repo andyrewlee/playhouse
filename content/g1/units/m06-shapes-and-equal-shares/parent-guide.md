@@ -71,3 +71,5 @@ For shares, cut the pieces out and lay one on another. You may need to turn or f
 ## Where this fits
 
 Your child learned shape names in kindergarten, and now they learn what those names mean. Grade 2 adds thirds and shapes with five sides, and Grade 3 turns equal shares into fractions with numbers. If "equal" is the sticking point, let your child do the cutting and their brother, sister or you do the choosing. Fairness is a fine teacher.
+
+**Gaps from before?** Ask the quick check in Compare shapes: sides, corners and faces (k3-m04-l06), from Kindergarten. If it goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

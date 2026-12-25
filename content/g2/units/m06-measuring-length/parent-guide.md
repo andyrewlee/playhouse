@@ -81,3 +81,5 @@ To check a length, measure from the other end. You should get the same number, o
 ## Where this fits
 
 It builds on measuring with paper clips in Grade 1 and on adding within 100 earlier this year. Next, your child will gather measurements and show them on a line plot, and in Grade 3 the number line will carry fractions. If rulers cause trouble, make one together from ten paper clips taped in a row. After that, the real thing makes sense.
+
+**Gaps from before?** Ask the quick check in Measure with units end to end (g1-m05-l03), from Grade 1, and How many more, how many fewer (g2-m01-l05), from this year. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

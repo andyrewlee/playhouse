@@ -74,3 +74,5 @@ One to stop:
 ## Where this fits
 
 Grade 4 covered same-size pieces and equivalent fractions, and this unit brings them together. Multiplying fractions comes next, and algebra later uses common denominators all the time. If your child can't yet show why 1/2 and 3/6 are equal, fold paper for a few days before adding anything.
+
+**Gaps from before?** Ask the quick check in Make equivalent fractions (g4-m07-l02) and Add mixed numbers (g4-m08-l04), both from Grade 4. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

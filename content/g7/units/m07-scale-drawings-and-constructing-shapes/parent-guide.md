@@ -69,3 +69,5 @@ And watch the tie. Sticks of 6, 8 and 14 lie flat along each other, so they don'
 ## Where this fits
 
 Scale factor is the constant of proportionality from the start of the year, drawn as a picture. Next comes measuring circles, angles and solids, and Grade 8 studies shapes that are the same or scaled copies in more depth. If your child is unsure with a ruler or protractor, spend a day or two measuring things around the house first.
+
+**Gaps from before?** Ask the quick check in Drawing angles of a given size (g4-m12-l04), from Grade 4, and The constant of proportionality (g7-m01-l03), from this year. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

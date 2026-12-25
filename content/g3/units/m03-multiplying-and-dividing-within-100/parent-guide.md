@@ -21,7 +21,7 @@ At first your child will work these out. With practice, the working out gets sho
 
 Division comes along free: 56 ÷ 7 asks "7 times what is 56?"
 
-The second half puts the facts to work. For **4 × 30**, think of the 30 as 3 tens. Four groups of 3 tens is 12 tens. Ten of those tens make 100 and the other 2 make 20, so that's 120. This is better than "add a zero", because your child knows *why* the zero is there.
+The second half puts the facts to work. For **4 × 30**, think of the 30 as 3 tens. Four groups of 3 tens is 12 tens. Ten of those tens make 100 and the other 2 make 20, so that's 120.
 
 Last come equations with a hole in them, such as 8 × ? = 48 or 5 = ? ÷ 3. The equal sign means "both sides are the same amount", so the hole can be anywhere.
 
@@ -89,3 +89,5 @@ And one to watch for:
 Units 1 and 2 gave these facts their meaning. Area, fractions and nearly all of Grade 4 math lean on them, so a few cheerful minutes most days is time well spent, long after this unit ends. If your child still counts every fact from the beginning, stay with the 2s, 5s and 10s until those come easily.
 
 Some children understand all of this and still can't hold the facts, whatever you try. It's common in children who also find reading hard. Don't stop the year for it. Let them keep the chart they filled in beside them for problems, fractions and area, and practice three facts a day apart from that.
+
+**Gaps from before?** Ask the quick check in two lessons from this year: Break apart to multiply (g3-m01-l06) and Fact families: multiply and divide (g3-m02-l05). If one goes badly, teach that lesson first.

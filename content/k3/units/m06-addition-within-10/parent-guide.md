@@ -74,3 +74,5 @@ For 4 frogs and 2 more:
 ## Where this fits
 
 Breaking numbers apart, in the last unit, is this unit run backward: there you had the whole and found the parts. Subtraction comes next. If stories confuse your child, keep the totals to 5 and act out everything. Leave the signs for later. They'll be easy once the stories are.
+
+**Gaps from before?** Ask the quick check in Breaking apart 5 (k3-m05-l02), from this year. If it goes badly, teach that lesson first.

@@ -77,3 +77,5 @@ A quick check on any mean or median: it can never be below the least value or ab
 ## Where this fits
 
 In Grade 5 your child made line plots and shared totals evenly, which was the mean without its name. The next unit adds better ways to show and measure spread. If the mean is only a recipe to your child, get out some coins, make uneven stacks and level them by hand.
+
+**Gaps from before?** Ask the quick check in Line plots with halves, fourths and eighths (g5-m08-l04) and Sharing a total evenly with line plot data (g5-m08-l05), both from Grade 5. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

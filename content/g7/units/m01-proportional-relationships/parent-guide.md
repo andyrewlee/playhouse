@@ -1,6 +1,6 @@
 # Learn it yourself first
 
-If you have ever compared two cereal boxes by price per ounce, you already use the math in this unit. It gives that everyday sense a name, an equation and a graph. It is worth your evening because percents, scale drawings and most of high school algebra are built on it.
+If you have ever compared two cereal boxes by price per ounce, you already use the math in this unit. It gives that everyday sense a name, an equation and a graph.
 
 ## The big idea in plain words
 
@@ -19,8 +19,6 @@ The same relationship can be shown in several ways, and k is in all of them:
 - **On a graph**, the points make a straight line through (0, 0), and k is the height of the line where x is 1.
 - **In words**, k is the "per one" amount: 3 dollars *per pound*.
 
-Your child will learn to spot k in all these places and say what it means, with its units.
-
 ## See it worked
 
 **A candle burns down 2/3 inch every 1/2 hour. How many inches is that per hour?**
@@ -29,7 +27,7 @@ Think out loud: "I want inches for one whole hour. An hour is longer than half a
 
 "With division it's inches ÷ hours: 2/3 ÷ 1/2. Dividing by 1/2 is the same as multiplying by its flip, 2/1. So 2/3 × 2 = 4/3. Same answer."
 
-**You mow 2 1/2 acres in 5/6 hour. How many acres is that per hour?** This is the kind that makes people reach for a rule they never understood, so go slowly.
+**You mow 2 1/2 acres in 5/6 hour. How many acres is that per hour?**
 
 "5/6 of an hour is five sixths. If five sixths of an hour gets me 2 1/2 acres, then *one* sixth gets me 2 1/2 ÷ 5, which is 1/2 acre. A whole hour is six sixths, so 6 × 1/2 = 3 acres per hour."
 
@@ -77,4 +75,6 @@ For the mowing problem, your child might say "6 times as long is 5 hours, and th
 
 ## Where this fits
 
-In Grade 6 your child worked with ratios, unit rates and dividing fractions. The next unit treats percents as proportional relationships, and in Grade 8 k becomes the slope of a line. If dividing by a fraction is shaky, spend a few days on "How many halves are in 3?" before you start.
+In Grade 6 your child worked with ratios, unit rates and dividing fractions. The next unit treats percents as proportional relationships, and in Grade 8 k becomes the slope of a line.
+
+**Gaps from before?** Ask the quick check in Unit rates and rate language (g6-m01-l02) and Dividing with the reciprocal (g6-m03-l04), both from Grade 6. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

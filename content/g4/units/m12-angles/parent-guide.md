@@ -82,4 +82,4 @@ If a measurement surprises you, hold up a square corner. Is the angle wider or n
 
 Your child has known "square corners" since they first sorted shapes, and the fractions of this year explain quarter and half turns. The next unit names shapes by their angles. In middle school, unknown angles become equations. If degrees seem mysterious, spend a day giving turning directions: "quarter turn right, half turn left." Feet learn angles quickly.
 
-**Gaps from before?** Ask the quick check in Unit fractions: one equal part (g3-m06-l01) and Subtract fluently within 1,000 (g3-m05-l04). If one goes badly, teach that lesson first.
+**Gaps from before?** Ask the quick check in Unit fractions: one equal part (g3-m06-l01) and Subtract fluently within 1,000 (g3-m05-l04), both from Grade 3. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

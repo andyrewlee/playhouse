@@ -68,3 +68,5 @@ For angles:
 ## Where this fits
 
 This follows the slides, flips and turns of the last unit, and it leads into right triangles and high school geometry. If your child freezes at a crowded diagram, have them color every angle that's the same size in one color. There will only be two colors, and the puzzle gets a lot smaller.
+
+**Gaps from before?** Ask the quick check in Scaled copies and scale factors (g7-m07-l01) and Angle relationships (g7-m08-l04), both from Grade 7. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

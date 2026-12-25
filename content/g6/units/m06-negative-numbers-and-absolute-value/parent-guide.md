@@ -68,3 +68,5 @@ The number line, or a thermometer standing upright, settles every case. Farther 
 ## Where this fits
 
 Until now every number your child used was zero or more. Next, negatives open up the whole coordinate plane, and in Grade 7 your child will add, subtract, multiply and divide them. Don't rush ahead to those rules. If ordering is hard, check the weather in cold places together for a week and talk about which is colder.
+
+**Gaps from before?** Ask the quick check in Comparing decimals to thousandths (g5-m02-l05) and Axes, origin and coordinates (g5-m10-l01), both from Grade 5. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

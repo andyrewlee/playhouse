@@ -74,3 +74,5 @@ You don't need to follow every line to know whether the answer is right. Put it 
 ## Where this fits
 
 Grade 7 had equations with x in one place. Next come *pairs* of equations, where the question "When are they equal?" turns into two lines crossing. If your child gets tangled, bring out real envelopes and coins. It isn't babyish. It's the same algebra, and you can see it.
+
+**Gaps from before?** Ask the quick check in Expanding with the distributive property (g7-m05-l02) and Solving two-step equations (g7-m06-l02), both from Grade 7. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

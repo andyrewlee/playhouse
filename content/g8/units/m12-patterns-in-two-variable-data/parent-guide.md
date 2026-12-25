@@ -65,3 +65,5 @@ And whichever kind you have, remember the ice cream. **Two things going together
 ## Where this fits
 
 It uses the slope and the lines from earlier this year, and it's the start of high school statistics. If the vocabulary piles up, set it aside and make a plot of something real, such as shoe size and height for everyone you know. Then argue about where the line should go.
+
+**Gaps from before?** Ask the quick check in Percent as a rate per 100 (g6-m02-l01), from Grade 6, and Finding a function from two points or a graph (g8-m07-l02), from this year. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

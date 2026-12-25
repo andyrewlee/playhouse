@@ -80,3 +80,5 @@ If two shares look different, cut one up and see whether it covers the other.
 ## Where this fits
 
 Your child met halves, fourths and the rules for shapes in Grade 1, and adding equal rows in unit 2. Grade 3 picks up both threads: fractions written with numbers, and area. If "equal" isn't firm yet, share out real food and let your child cut. The person who cuts should choose last.
+
+**Gaps from before?** Ask the quick check in What makes a shape that shape (g1-m06-l01) and Fourths and quarters: more shares, smaller shares (g1-m06-l06), both from Grade 1. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

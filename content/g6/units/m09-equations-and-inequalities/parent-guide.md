@@ -66,3 +66,5 @@ Put the answer into the *first* equation, not into a later line. If both sides a
 ## Where this fits
 
 Expressions from the last unit now become sentences you can solve. In Grade 7 equations take two or more steps and use negative numbers. If decimals or fractions are what's going wrong, practice the same equations with easy whole numbers until undoing feels natural, then bring the harder numbers back.
+
+**Gaps from before?** Ask the quick check in two lessons from this year: Writing expressions with variables (g6-m08-l03) and Evaluating expressions and formulas (g6-m08-l05). If one goes badly, teach that lesson first.

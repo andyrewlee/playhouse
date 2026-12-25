@@ -61,3 +61,5 @@ A right answer with a poor reason won't last, so keep asking how they know.
 ## Where this fits
 
 Knowing that the last number tells how many, from the first two units, is what makes comparing by counting possible. The leftovers in matching will turn into "how many more?" questions in 1st grade. If your child still goes by looks, that's very common. Move on to shapes, and keep playing the stretching game once or twice a week.
+
+**Gaps from before?** Ask the quick check in The last number tells how many (k3-m02-l04), from this year. If it goes badly, teach that lesson first.

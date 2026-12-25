@@ -64,3 +64,5 @@ If two methods disagree, count the squares. The grid is always right.
 ## Where this fits
 
 Your child needs negative numbers from the previous unit for every step here. Later this year they'll draw shapes on the plane, and in Grade 8 they'll slide, flip and turn whole figures across it. If the four quadrants are a jumble, tape two lines on the floor and have your child walk to the points. It works better than another worksheet.
+
+**Gaps from before?** Ask the quick check in Axes, origin and coordinates (g5-m10-l01), from Grade 5, and Opposites on the number line (g6-m06-l02), from this year. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

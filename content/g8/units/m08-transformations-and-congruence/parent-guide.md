@@ -73,3 +73,5 @@ To judge a list of moves, follow every corner through it. If each one lands on i
 ## Where this fits
 
 In Grade 6 your child flipped single points across the axes, and in Grade 7 they made scale drawings. The next unit joins these moves with dilations to say what "same shape" means. If the rules blur together, put them away for a day and use tracing paper. The rule is only a record of what the paper does.
+
+**Gaps from before?** Ask the quick check in Reflecting points across the axes (g6-m07-l02), from Grade 6, and Scaled copies and scale factors (g7-m07-l01), from Grade 7. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

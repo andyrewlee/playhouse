@@ -67,3 +67,5 @@ For sixteen:
 ## Where this fits
 
 Seeing 7 as "five and two more" was the rehearsal for this, and counting to 100 gave the words. In 1st grade 34 becomes three tens and four ones. If "ten and some more" is wobbly, don't move to bigger numbers. Bundle sticks for another week. No other idea this year pays back so much later on.
+
+**Gaps from before?** Ask the quick check in two lessons from this year: Five and some more (k3-m05-l01) and Count out a number of objects (k3-m02-l06). If one goes badly, teach that lesson first.

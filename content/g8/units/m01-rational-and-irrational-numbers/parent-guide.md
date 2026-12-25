@@ -68,3 +68,5 @@ To check a fraction, divide it out. To check a root, square it.
 ## Where this fits
 
 Your child learned to turn fractions into decimals in Grade 7. Later this year square roots return as the sides of right triangles, and most of them will be irrational. If long division is rusty, spend ten minutes dividing 1 by 7 on paper together and watch the remainders. The whole first half of the unit is in there.
+
+**Gaps from before?** Ask the quick check in Fractions as decimals with long division (g7-m04-l05), from Grade 7. If it goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

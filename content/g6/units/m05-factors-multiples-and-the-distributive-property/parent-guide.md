@@ -70,3 +70,5 @@ Lists of primes are one way to find a GCF or an LCM. Here are others, using the 
 ## Where this fits
 
 Your child found factor pairs and primes in Grade 4. Later this year 24x + 18y becomes 6(4x + 3y) by exactly these steps. If times tables are shaky, factor trees will be a struggle, so practice the facts with a game first. It will help here more than almost anywhere else.
+
+**Gaps from before?** Ask the quick check in Finding every factor pair (g4-m02-l02) and Prime or composite? (g4-m02-l04), both from Grade 4. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

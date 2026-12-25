@@ -82,3 +82,5 @@ To test a subtraction, add back. 36 + 38 is 74, but 32 + 38 is only 70.
 ## Where this fits
 
 This pulls together the facts from unit 1 and the tens and ones from unit 3. Next, your child will do the same with hundreds. If trades keep going wrong, look underneath first. A child who has to count out 14 - 8 on fingers has no attention left for tens, so a week of facts may help more than a week of trades.
+
+**Gaps from before?** Ask the quick check in Make a new ten when you add (g1-m04-l05), from Grade 1, and Subtract in your head (g2-m01-l02), from this year. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

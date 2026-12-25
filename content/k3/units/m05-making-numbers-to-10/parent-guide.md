@@ -69,3 +69,5 @@ For breaking a number apart:
 ## Where this fits
 
 Counting, "one more" and seeing small groups at a glance feed into this. Adding and subtracting come straight after, and they're really this idea told as stories. If bigger numbers get muddled, stay with 5 until its three splits are easy. One number known inside out is worth more than five half-known.
+
+**Gaps from before?** Ask the quick check in two lessons from this year: Quick looks: seeing small amounts (k3-m01-l04) and Count out a number of objects (k3-m02-l06). If one goes badly, teach that lesson first.

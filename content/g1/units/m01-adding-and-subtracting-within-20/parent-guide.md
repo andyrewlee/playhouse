@@ -74,3 +74,5 @@ To check any answer, build it with pasta or blocks and count. If your child can 
 ## Where this fits
 
 In kindergarten your child added and took away within 10 and saw teen numbers as ten and some more. Everything later in Grade 1 leans on this unit, right up to 38 + 5. If the ten partners don't come easily yet, play with those for a week before crossing ten.
+
+**Gaps from before?** Ask the quick check in Make 10 (k3-m05-l06) and Teen number equations: 10 + 4 = 14 (k3-m09-l03), both from Kindergarten. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

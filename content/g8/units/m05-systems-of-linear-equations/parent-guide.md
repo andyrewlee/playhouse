@@ -62,8 +62,7 @@ Graphing, substitution and elimination all lead to the same pair, so your child 
 
 - **Right: substitution instead.** The second order gives j = 15 − 2s. Put that into the first: 2s + 3(15 − 2s) = 21, so 45 − 4s = 21 and s = 6.
 - **Right: multiplying by a negative and adding.** Doubling an equation and subtracting is the same as multiplying it by −2 and adding.
-- **Right: finding the second letter first.**
-- **Right: careful guessing,** if the pair fits both equations. It gets slow when the answers aren't whole numbers.
+- **Right: careful guessing,** if the pair fits both equations.
 - **Not right: subtracting only part of an equation.** From x + y = 12, take away x − y = 2. The y's give y − (−y) = 2y, not 0. So 2y = 10 and y = 5.
 
 The check is the same for every method: put the pair into both of the *original* equations.
@@ -79,3 +78,5 @@ The check is the same for every method: put the pair into both of the *original*
 ## Where this fits
 
 This brings together the lines and the equations your child has worked on this year. It's used soon to compare functions, and it's a main topic in high school algebra. If the letters get in the way, go back to receipts and coins, and solve a few out loud before writing anything.
+
+**Gaps from before?** Ask the quick check in two lessons from this year: Lines that cross the y-axis at b (g8-m03-l05) and Using the distributive property and like terms (g8-m04-l02). If one goes badly, teach that lesson first.

@@ -70,3 +70,5 @@ Sketched graphs needn't match yours either. The heights and lengths can differ. 
 ## Where this fits
 
 This puts to work the slope and functions from earlier this year. In the last math unit your child will fit lines to messier, real data. If they can find the rate but not the start, ask one question: "What did it look like before anything happened?" Then have them step back, one step at a time.
+
+**Gaps from before?** Ask the quick check in Writing equations for word problems (g7-m06-l04), from Grade 7, and Linear functions and y = mx + b (g8-m06-l03), from this year. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

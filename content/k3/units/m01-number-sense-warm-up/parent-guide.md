@@ -65,3 +65,5 @@ If you aren't sure, ask, "How do you know you got them all?"
 ## Where this fits
 
 All of this appeared in Pre-K, so for many children it's a quick refresher. The next unit goes on to reading and writing the numerals and learning about zero. If the last number doesn't mean "how many" yet, keep asking at meals and on stairs, with groups of five or fewer, until it does. Everything later leans on it.
+
+**Gaps from before?** Do the check for understanding in The Last Number Tells How Many (k2-u01-l07), from Pre-K 4. If it goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

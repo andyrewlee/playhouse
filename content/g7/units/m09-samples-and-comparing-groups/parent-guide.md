@@ -69,3 +69,5 @@ For comparing two groups:
 ## Where this fits
 
 In Grade 6 your child found means, medians and spread for one set of data. Next comes probability, which explains why samples wobble as they do. If the MAD is a blur, work one out together with four or five numbers from your own week, such as minutes spent on breakfast each day.
+
+**Gaps from before?** Ask the quick check in One number for the center: mean and median (g6-m12-l04) and The mean absolute deviation (g6-m13-l04), both from Grade 6. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

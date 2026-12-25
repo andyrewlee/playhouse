@@ -63,3 +63,5 @@ Two quick checks catch most mistakes. The hypotenuse must be longer than each le
 ## Where this fits
 
 It relies on the square roots from the start of the year, and it's the doorway to trigonometry in high school. If the formula feels like magic, get grid paper, draw the 3 and 4 triangle, and cut out the squares. Cover the big one with the pieces of the small ones once, and it stays with you.
+
+**Gaps from before?** Ask the quick check in Distance between points with absolute value (g6-m07-l04), from Grade 6, and Square roots and cube roots (g8-m02-l03), from this year. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

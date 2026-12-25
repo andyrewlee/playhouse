@@ -83,3 +83,5 @@ When you disagree, get out 16 pennies and pair them.
 ## Where this fits
 
 Your child brings doubles and quick adding from the last unit. In Grade 3, "4 rows of 5" will become 4 × 5, and arrays will explain why 4 × 5 and 5 × 4 match. If adding the rows is slow, use twos and fives, which are easy to count by, and keep real objects on the table.
+
+**Gaps from before?** Ask the quick check in Add three numbers in any order (g1-m02-l02), from Grade 1, and Doubles, near doubles and make a ten (g2-m01-l01), from this year. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

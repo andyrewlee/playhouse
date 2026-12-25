@@ -65,3 +65,5 @@ For lengths, you can nearly always check by putting the two things, or two strin
 ## Where this fits
 
 Kindergarten compared two things directly and sorted objects into groups. Grade 2 moves on to real rulers, clocks read to five minutes and bar graphs. The three parts don't depend on each other, so if clocks are slow to click, carry on with charts and keep asking "what time is it?" at meals.
+
+**Gaps from before?** Ask the quick check in Longer or shorter? Compare side by side (k3-m10-l02) and Count the groups and put them in order (k3-m10-l05), both from Kindergarten. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

@@ -66,3 +66,5 @@ To compare your child's answer with the one on the page, put the same number int
 ## Where this fits
 
 Your child wrote number expressions in Grade 5 and met the distributive property a few units ago. Next they'll put an equal sign in and solve for the box. If letters cause trouble, use a real cup with a few beans hidden under it, and write what you see: "2 cups and 3 beans" is 2c + 3.
+
+**Gaps from before?** Ask the quick check in Brackets and braces: groups inside groups (g5-m01-l02), from Grade 5, and The distributive property (g6-m05-l04), from this year. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

@@ -79,3 +79,5 @@ Check any division by multiplying back. −4 × 6 is −24, so −24 ÷ 6 = −4
 ## Where this fits
 
 Your child has just learned to add and subtract negative numbers. Next they use all of this with letters, in expressions and equations. If long division or fraction multiplication has gone rusty, review it with ordinary positive numbers for a few days. Then the only new thing left to think about is the sign.
+
+**Gaps from before?** Ask the quick check in Dividing multi-digit decimals (g6-m04-l05), from Grade 6, and Subtracting is adding the opposite (g7-m03-l04), from this year. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

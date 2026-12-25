@@ -72,3 +72,5 @@ Asking "Going around, covering or filling?" tells you whether the units should b
 ## Where this fits
 
 In Grade 6 your child found areas of triangles and the volume of boxes, and last unit they worked with scale. In Grade 8 they'll find the volume of cylinders, cones and spheres. If area itself feels shaky, cover a few rectangles and triangles with grid paper squares first. The difference between length units and square units matters all the way through.
+
+**Gaps from before?** Ask the quick check in Finding unknown angles (g4-m12-l06), from Grade 4, and Area of triangles (g6-m11-l02), from Grade 6. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

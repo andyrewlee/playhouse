@@ -77,3 +77,5 @@ To test an answer, cut two strips of the same length and lay them side by side.
 ## Where this fits
 
 In Grade 2 your child cut shapes into halves, thirds and fourths. Next year they'll add fractions and compare harder ones, and by middle school fractions turn into ratios, percents and algebra. If "equal parts" is shaky, spend a few days folding paper before you go on. Nothing here is worth rushing.
+
+**Gaps from before?** Ask the quick check in Halves, thirds and fourths (g2-m08-l05) and Lengths on a number line (g2-m06-l07), both from Grade 2. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

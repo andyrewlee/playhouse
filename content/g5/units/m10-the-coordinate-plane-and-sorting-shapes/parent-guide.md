@@ -71,3 +71,5 @@ To test a name, read out its rule and check each part.
 ## Where this fits
 
 Your child plotted pattern pairs in the first unit this year and sorted shapes by sides and angles in Grade 4. In Grade 6 the axes stretch below zero, and in Grade 8 graphs become the main way to picture an equation. If parallel lines or right angles are shaky, hunt for both around the house with the corner of an index card.
+
+**Gaps from before?** Ask the quick check in Sorting shapes by sides and angles (g4-m13-l04), from Grade 4, and Ordered pairs and graphs (g5-m01-l06), from this year. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

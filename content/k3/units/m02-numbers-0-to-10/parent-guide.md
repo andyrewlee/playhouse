@@ -60,3 +60,5 @@ Your child reaches for the mug to tip them out. Put a hand over it. "Can you wor
 ## Where this fits
 
 The warm-up checked counting and quick looks. This unit adds the written side, and the next one compares numbers. If numerals from 6 to 10 are slow, carry on and keep a few cards on the fridge. If counting out goes wrong most of the time, stay with groups up to five and build up slowly.
+
+**Gaps from before?** Ask the quick check in How many? Counting up to 10 (k3-m01-l03), from this year. If it goes badly, teach that lesson first.

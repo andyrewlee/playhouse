@@ -70,3 +70,5 @@ Always divide the change in y by the change in x.
 ## Where this fits
 
 Your child has been graphing functions since Grade 6 without using the name. The next unit builds functions from real situations, and high school math leans on the idea every day. If it feels abstract, play "guess my rule" in the car: they give a number, you give the output, and they work out what you're doing.
+
+**Gaps from before?** Ask the quick check in Equations for proportional relationships (g7-m01-l04), from Grade 7, and Lines that cross the y-axis at b (g8-m03-l05), from this year. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

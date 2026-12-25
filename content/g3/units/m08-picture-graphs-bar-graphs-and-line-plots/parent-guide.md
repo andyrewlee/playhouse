@@ -74,3 +74,5 @@ When they make a graph of their own, there is more than one right answer:
 ## Where this fits
 
 Your child brings times facts from units 1 to 3 and fourths from unit 6, and uses both here. Grade 4 line plots will include eighths and ask your child to add the fractions. If the marks on the ruler are confusing, cut a strip of paper exactly 1 inch long, fold it into fourths and use the creases to measure.
+
+**Gaps from before?** Ask the quick check in Draw picture graphs and bar graphs (g2-m07-l06), from Grade 2, and Fractions on a number line (g3-m06-l03), from this year. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

@@ -72,3 +72,5 @@ If two methods disagree, list the outcomes and count. For small problems, the fu
 ## Where this fits
 
 This builds on fractions, percents and last unit's random samples, and leads to studying patterns in data in Grade 8 and probability in high school. If turning 3/8 into a decimal or comparing it with 0.4 is slow, practice that first, because the comparing happens in every lesson.
+
+**Gaps from before?** Ask the quick check in Percent as a rate per 100 (g6-m02-l01), from Grade 6, and Fractions as decimals with long division (g7-m04-l05), from this year. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

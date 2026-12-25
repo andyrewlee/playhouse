@@ -78,3 +78,5 @@ If you aren't sure about a method, draw the rows and see whether every dot was c
 ## Where this fits
 
 In Grade 2 your child counted by 5s and 10s and added up small arrays. Next comes division, which runs multiplication backward, and then learning the facts by heart. If skip counting is wobbly, count pairs of socks and handfuls of pennies for a few days first.
+
+**Gaps from before?** Ask the quick check in Arrays: add the rows (g2-m02-l04), from Grade 2. If it goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

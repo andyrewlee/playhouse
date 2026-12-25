@@ -81,4 +81,4 @@ To test a method you don't know, try it on something small. 4 × 2 is 8. Move on
 
 It all grows from the break-apart trick in Grade 3, where 8 × 7 became 8 × 5 and 8 × 2. Next comes division, which uses the same rectangle backward. If basic facts are slowing things down, put a times table chart beside the page. The thinking here is worth practicing even while the facts are still settling.
 
-**Gaps from before?** Ask the quick check in Break apart to multiply (g3-m01-l06), Multiply by multiples of 10 (g3-m03-l05) and Split a rectangle to find its area (g3-m09-l05). If one goes badly, teach that lesson first.
+**Gaps from before?** Ask the quick check in Break apart to multiply (g3-m01-l06) and Multiply by multiples of 10 (g3-m03-l05), both from Grade 3. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

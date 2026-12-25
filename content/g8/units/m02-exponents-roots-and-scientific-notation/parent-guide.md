@@ -67,3 +67,5 @@ Any rule can be tested with small numbers written out in full.
 ## Where this fits
 
 Your child used small exponents and powers of 10 in Grades 5 and 6. Square roots come back this year with right triangles, and the exponent rules come back in high school algebra. If a rule slips, don't recite it. Try it with tiny numbers, such as 2² × 2³, and count.
+
+**Gaps from before?** Ask the quick check in Exponents as repeated multiplication (g6-m08-l01), from Grade 6, and Why a negative times a negative is positive (g7-m04-l02), from Grade 7. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

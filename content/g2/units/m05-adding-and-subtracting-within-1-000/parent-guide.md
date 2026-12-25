@@ -82,3 +82,5 @@ Add back to be sure. 205 + 298 is 503, and 201 + 298 is only 499.
 ## Where this fits
 
 It joins place value from unit 3 with the trades your child learned in unit 4. In Grade 3 the written method becomes quick and automatic, and the pieces go back in the drawer. Don't rush them there. If your child can write a trade but can't show you one, get the pieces out again, because the written marks are only a record of what the pieces do.
+
+**Gaps from before?** Ask the quick check in two lessons from this year: Hundreds, tens and ones (g2-m03-l01) and Break a ten when you subtract (g2-m04-l04). If one goes badly, teach that lesson first.

@@ -82,3 +82,5 @@ Picture the can around any cone or ball. The cone must come to a third of it, an
 ## Where this fits
 
 In Grade 7 your child found the area of circles and the volume of boxes and prisms. This finishes volume for middle school, and high school geometry returns to it with proofs. If the three formulas blur, do the rice experiment at the kitchen table. Few children forget a rule they've poured.
+
+**Gaps from before?** Ask the quick check in The area of a circle (g7-m08-l02) and Volume of right prisms (g7-m08-l07), both from Grade 7. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

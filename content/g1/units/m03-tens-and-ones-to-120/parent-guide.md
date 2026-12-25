@@ -72,3 +72,5 @@ When you're not sure, build both numbers with bundles and look.
 ## Where this fits
 
 Kindergarten began this with teen numbers as ten and some ones. The next unit uses tens and ones to add and subtract, and Grade 2 goes on to hundreds. If your child still recounts the sticks inside each bundle, stay with the bundles longer. That trust is what everything after this stands on.
+
+**Gaps from before?** Ask the quick check in Start anywhere and count on (k3-m08-l05) and Ten and some more (k3-m09-l01), both from Kindergarten. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

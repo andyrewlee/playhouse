@@ -70,3 +70,5 @@ For an equation, put the answer into the original line. For an inequality, test 
 ## Where this fits
 
 This pulls together the year's work on negative numbers, fractions and expressions. In Grade 8, x appears on both sides of the equation. If the arithmetic trips your child up more than the undoing does, use small whole numbers until the steps feel natural, then bring back the fractions.
+
+**Gaps from before?** Ask the quick check in Solving multiplication equations (g6-m09-l04), from Grade 6, and Expanding with the distributive property (g7-m05-l02), from this year. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

@@ -72,3 +72,5 @@ To check any answer, start a clock at the first time, turn the hands by the answ
 ## Where this fits
 
 Last year your child read clocks to the nearest 5 minutes. In Grade 4 they'll change one unit into another, such as kilograms into grams, so here every story sticks to one unit. If counting by 5s to 60 isn't smooth, practice it while you both watch a clock with hands.
+
+**Gaps from before?** Ask the quick check in Tell time to five minutes (g2-m07-l01), from Grade 2, and Solve word problems with drawings and equations (g3-m03-l06), from this year. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.

@@ -76,3 +76,5 @@ One test works for all of them. Put the number in, work out each side, and ask, 
 ## Where this fits
 
 Your child has just learned to add and subtract within 20, and this unit asks them to use those facts in every direction. It leads to fact fluency in Grade 2 and, years later, to solving for x. If the facts are slow, use smaller numbers here. The idea is what matters, and 2 + ? = 5 teaches it just as well.
+
+**Gaps from before?** Ask the quick check in two lessons from this year: Subtract by thinking addition (g1-m01-l04) and Add to and take from stories (g1-m01-l05). If one goes badly, teach that lesson first.

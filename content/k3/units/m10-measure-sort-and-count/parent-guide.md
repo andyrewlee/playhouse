@@ -66,3 +66,5 @@ Your child fills the glass with water, right to the top, and pours it into the b
 ## Where this fits
 
 Comparing groups by counting, from the fall, is used again here with sorted things. In 1st grade your child measures length with paper clips and cubes, and reads simple graphs. If counting or small sums are shaky as the year ends, skip nothing here. Do these lessons for fun, and give a few minutes a day to partners of 5 and 10 over the summer.
+
+**Gaps from before?** Ask the quick check in Count to compare groups (k3-m03-l02), from this year. If it goes badly, teach that lesson first.

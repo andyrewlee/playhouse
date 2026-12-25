@@ -78,3 +78,5 @@ To test any answer, put it back in the story: is 40% of 45 really 18?
 ## Where this fits
 
 This rests on the ratio unit your child just finished. Grade 7 adds tax, markups and percent change, and later interest. If percents feel slippery, spend a few days on just 50%, 25% and 10% of real prices at the store. Everything else is built from those.
+
+**Gaps from before?** Ask the quick check in A fraction of a whole number (g5-m06-l02), from Grade 5, and Unit rates and rate language (g6-m01-l02), from this year. If one goes badly, teach that lesson first. In the app, a lesson's name opens it, whatever its grade.
