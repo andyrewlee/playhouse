@@ -1,5 +1,5 @@
 import { describe, expect, test } from "bun:test"
-import type { LogEntry } from "@playhouse/curriculum"
+import { FACTS_BEGIN, type LogEntry } from "@playhouse/curriculum"
 import { courseLesson } from "../course/data"
 import { mathLevel, pastInMath } from "../parent/mathpast"
 import { levelTracks } from "../parent/year"
@@ -139,6 +139,8 @@ describe("math facts", () => {
 			}
 		const sets = [...earlierSets("g8"), ...setsFor("g8")].map((s) => s.id)
 		expect(Object.keys(TAUGHT_IN).sort()).toEqual(sets.sort())
+		// The day's plan brings facts in with the first set.
+		expect(TAUGHT_IN[setsFor("k3")[0]!.id]).toBe(FACTS_BEGIN)
 	})
 
 	test("two devices keep the later word on each fact, and nothing made up", () => {

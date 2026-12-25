@@ -420,17 +420,36 @@ const writing = (grade: number, weekday: number): Habit => ({
 			: (grade <= 5 ? WRITING : WRITING_OLDER)[weekday % 5]!,
 })
 
+/** The lesson that begins math facts, adding within 5: Kindergarten's quick practice starts once it is done. */
+export const FACTS_BEGIN = "k3-m06-l06"
+/** Taken from play time, so the day gets no longer. */
+const KINDER_PRACTICE_MINUTES = 3
+
 /** The habits of a level's day. What the research on reading, practice and memory asks for, kept short. */
 export function habitsOf(
 	level: LevelId,
 	weekday: number,
 	english: LevelId = level,
 	math: LevelId = level,
+	/** Whether Kindergarten's math is past `FACTS_BEGIN`. */
+	facts = false,
 ): Habit[] {
 	const grade = gradeOfLevel(level) ?? 0
 	if (!isElementary(level)) {
 		const k = level === "k3"
+		const practice = k && facts ? KINDER_PRACTICE_MINUTES : 0
 		return [
+			...(practice
+				? [
+						{
+							id: "practice",
+							title: "Quick practice",
+							minutes: practice,
+							subject: "math" as const,
+							text: "A round of math facts or the Review game, side by side. Three minutes is plenty: stop in the middle if you like, and what was answered is kept.",
+						},
+					]
+				: []),
 			{
 				id: "read-aloud",
 				title: "Read aloud together",
@@ -450,7 +469,7 @@ export function habitsOf(
 			{
 				id: "make",
 				title: "Draw, build or pretend",
-				minutes: k ? 20 : 25,
+				minutes: k ? 20 - practice : 25,
 				subject: "arts",
 				text: "Crayons, blocks, dough or dressing up. Let your child lead, and talk about what they are making.",
 			},
@@ -641,7 +660,9 @@ export function planDay(input: PlanInput): DayPlan {
 		input.touched,
 	)
 	const now = new Set(log.filter((e) => e.day === today).map((e) => e.key))
-	const weekly = habitsOf(level, weekday, input.english, input.math)
+	const math = tracks.find((t) => t.id === "math")
+	const facts = pastLesson(math, before, FACTS_BEGIN, input.starts?.math)
+	const weekly = habitsOf(level, weekday, input.english, input.math, facts)
 	const lessons = tracks.flatMap((track): Block[] => {
 		// A track starts on whatever day a family does.
 		const begun = track.steps.some((s) => before.has(s.key))

@@ -4,6 +4,7 @@ import {
 	childTracks,
 	doneKeys,
 	entryName,
+	FACTS_BEGIN,
 	habitsOf,
 	subjectLevelsOf,
 	hoursOf,
@@ -339,6 +340,41 @@ describe("the once-a-week parts", () => {
 		expect(habitsOf("g4", 4, "g4", "g5").map((h) => h.id)).toContain("mix:g5")
 		expect(habitsOf("g4", 3, "g3", "g5").map((h) => h.id)).toContain("book:g3")
 		expect(habitsOf("g2", 4, "g1", "g1").map((h) => h.id)).toContain("practice")
+	})
+})
+
+describe("Kindergarten's quick practice", () => {
+	const k3 = level("k3")
+	const tracks = childTracks(k3, {})
+	const math = tracks.find((t) => t.id === "math")!
+	const last = math.steps.findLastIndex((s) => s.lessonId === FACTS_BEGIN)
+	const plan = (n: number, more: Partial<Parameters<typeof planDay>[0]> = {}, today = MONDAY) =>
+		planDay({ level: "k3", tracks, log: upTo(math, n), today, ...more })
+	const practice = (p: ReturnType<typeof plan>) =>
+		p.blocks.flatMap((b) => (b.kind === "habit" && b.key === "practice" ? b.habit.minutes : []))
+
+	test("waits for the lesson on facts within 5, then warms up every day in 3 minutes", () => {
+		expect(last).toBeGreaterThan(0)
+		expect(practice(plan(last))).toEqual([])
+		for (let i = 0; i < 5; i++) {
+			const day = plan(last + 1, {}, `2026-09-${String(7 + i).padStart(2, "0")}`)
+			expect(practice(day)).toEqual([3])
+			expect(day.blocks[0]!.key).toBe("practice")
+		}
+	})
+
+	test("fits inside the day: the habits take as long with it as without", () => {
+		const minutes = (facts: boolean) =>
+			habitsOf("k3", 0, "k3", "k3", facts).reduce((n, h) => n + h.minutes, 0)
+		expect(minutes(true)).toBe(minutes(false))
+		expect(habitsOf("k2", 0, "k2", "k2", true).map((h) => h.id)).not.toContain("practice")
+	})
+
+	test("is there for a child who starts later in the year, or does Grade 1 math", () => {
+		const start = math.steps[last + 1]!.lessonId!
+		expect(practice(plan(0, { starts: { math: start } }))).toEqual([3])
+		const apart = childTracks(k3, { apart: { math: level("g1") } })
+		expect(practice(plan(0, { tracks: apart, math: "g1" }))).toEqual([3])
 	})
 })
 
