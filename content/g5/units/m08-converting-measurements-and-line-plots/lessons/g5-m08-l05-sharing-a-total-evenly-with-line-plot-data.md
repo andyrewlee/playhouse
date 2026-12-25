@@ -31,7 +31,7 @@ About 10 minutes.
 
 **Do:** Line up the 8 cups of water. Don't say the amounts yet.
 
-**Say:** "Your cousins are coming, and these 8 cups aren't fair at all. If we made them all the same, without adding or spilling any water, how full would each cup be? Guess."
+**Say:** "Pretend eight thirsty people are coming. These 8 cups aren't fair at all. If we made them all the same, without adding or spilling any water, how full would each cup be? Guess."
 
 **Your child:** Many point to a middle-looking cup: "Like that one." Ask "How could we find out for sure, without pouring yet?"
 

@@ -139,7 +139,7 @@ Write the program on a card: "1. Set RATE to the number of small units in 1 big 
 
 **You need:** two dice, a 12 inch ruler, paper and a pencil for each player
 
-On your turn, roll both dice and choose which die is the tens digit: a 4 and a 1 make 41 or 14 inches. Write your number of inches as feet and inches and as a mixed number of feet (41 in = 3 ft 5 in = 3 5/12 ft). You score the leftover inches, so 41 scores 5 and 14 scores 2: choose the order that leaves more. If the other player catches a mistake in your fraction, or a fraction that isn't in simplest form (6/12 instead of 1/2), you score 0 for that turn. After 5 rounds each, the higher score wins.
+On your turn, roll both dice and choose which die is the tens digit: a 4 and a 1 make 41 or 14 inches. Write your number of inches as feet and inches and as a mixed number of feet (41 in = 3 ft 5 in = 3 5/12 ft). You score the leftover inches, so 41 scores 5 and 14 scores 2: choose the order that leaves more. If the other player catches a mistake in your fraction, you score 0 for that turn. If you can also say it a simpler way (6/12 is 1/2), add 1 point. After 5 rounds each, the higher score wins.
 
 ### Kitchen Pour (10 min)
 
