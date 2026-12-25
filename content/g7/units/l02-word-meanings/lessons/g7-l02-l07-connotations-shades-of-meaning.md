@@ -91,6 +91,7 @@ In the app game (about 7 minutes), your child says the plain word underneath eac
 
 - Use two-word pairs before five-word sets: confident and arrogant, slender and scrawny, unique and bizarre.
 - Do thumbs as you read each word aloud: up for positive, sideways for neutral, down for negative.
+- If talk about body size is a sore subject, leave out the slender set and Day 2 item 1. Use vintage, old, worn-out and decrepit instead, from most positive to most negative.
 - For a writer's attitude, highlight just one word in each version and name its feeling before looking at the rest.
 
 ## If your child is ready for more

@@ -14,7 +14,7 @@ About 12 minutes, plus a few minutes outside for dirt.
 
 - Print or copy the reading passage below, and set out two highlighters. It's on the practice page, paragraphs numbered.
 - Two plates with a thin layer of dry dirt from outside (or flour) on each. On the second plate, cover the dirt with a layer of grass clippings or torn lettuce leaves. A drinking straw for each of you.
-- Ten pennies, dried beans or buttons for betting.
+- Ten pennies, dried beans or buttons. They only show how sure your child is, and nobody wins them. If your family would rather not say "bet", say "How sure are you, 1 to 5?"
 - Draw a guess-and-test chart with six columns: Word, My first guess, How sure (1 to 5), Clues I used, Test in the text, Final meaning. Leave room for six rows.
 - On index cards, write the five steps for testing a guess, one per card: 1. Guess from clues and rate how sure you are. 2. Put the guess in the sentence and reread. 3. Try it everywhere the word or its family appears. 4. Check a dictionary or glossary. 5. Keep, adjust or replace your meaning.
 - A small notebook for the word log. Rule each page into five columns: Word and where I found it, My first guess, How I checked, Word family, My own sentence.

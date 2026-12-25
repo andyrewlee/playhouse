@@ -10,7 +10,7 @@ Grade 7 words stack more parts and use less familiar roots: belligerent, loquaci
 
 ## Prep
 
-About 12 minutes.
+About 20 minutes. Short of time? For Day 1 you need only bell, vert, ject, vor, pac and path, the prefixes re-, di-, intro-, pro-, inter-, de-, ante-, anti- and omni-, and the suffixes -ile, -ify, -ist and -ic. Your child can make the rest for Root relay.
 
 - Cut index cards into small tiles, about the size of a domino. Write roots in one color, prefixes in a second and suffixes in a third, with the meaning small on the back.
 - Roots: bell (war), vert or vers (turn), ject (throw), pac (peace), loqu (speak), voc (call), path (feeling), vor (eat), dem (people), gress (step), morph (shape), anthrop (human).

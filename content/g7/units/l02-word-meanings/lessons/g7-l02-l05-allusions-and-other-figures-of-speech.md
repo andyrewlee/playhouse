@@ -10,7 +10,7 @@ An allusion packs a whole story into a few words. "The tiny school faced a David
 
 ## Prep
 
-About 15 minutes.
+About 20 minutes. Short of time? Write only the name on each card, and read the story and meaning aloud from this page when it's time to turn the card.
 
 - A small box with a lid, taped shut, with "FREE GIFT" written on top. Inside, a folded note: "Surprise! By opening this box, you agreed to unload the dishwasher tonight."
 - Allusion cards: the name on the front; the story and the meaning on the back.
@@ -82,7 +82,7 @@ About 15 minutes.
 
 ## Day 2: Practice
 
-Your child works the printed page. For each allusion, they name the source (myth, Bible or literature), tell the story in one sentence and give the meaning in context.
+Your child works the printed page. For each allusion, they name the source (myth, Bible or literature), tell the story in one sentence and give the meaning in context. To keep it to one sitting, they can write the source and the meaning and tell you the story out loud.
 
 1. "Mr. Delgado assigned a Herculean project: a working model of the solar system, a ten-page report and a presentation, all in one week."
 2. "When the class voted on one small rule, it opened Pandora's box: by the end of the hour, students were arguing about every rule in the handbook."
