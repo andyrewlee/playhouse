@@ -86,21 +86,23 @@ About 10 minutes.
 
 ### The Boy With Two Big Names
 
-His name was Romulus Augustus. It was a lot to live up to. According to legend, Romulus had founded the city of Rome. Augustus had been its first emperor. The boy who carried both names was perhaps not yet in his teens when his father, a general named Orestes, put him on the throne in the fall of 475. People gave him a third name, Augustulus. It means "little Augustus".
+*Words to know: a throne is a ruler's seat, and so the power to rule; to depose is to remove a ruler; a pension is money paid regularly to someone who no longer works; a robe is a long, loose piece of clothing; decline is a slow change for the worse; continuity is what stays the same over time.*
 
-He ruled for ten months, if you can call it ruling. We don't know of a single law that he made. His father did the talking. By then there wasn't very much left to rule. Britain had been gone for over 60 years. Spain, Africa and most of Gaul were in the hands of kings who took no orders. The army in Italy was made up largely of soldiers from beyond the old borders. They were paid badly and late, and they had a simple request. They wanted land.
+The last emperor of Rome in the west had an impressive name. He was called Romulus Augustus: Romulus after the legendary founder of the city, and Augustus after its first emperor. When his father, a general named Orestes, placed him on the throne in the fall of 475, he was perhaps not yet in his teens. People soon called him Augustulus, which means "little Augustus".
 
-Orestes said no. So they chose a leader of their own, an officer named Odoacer. They caught Orestes and killed him. Then they came for his son.
+He reigned for ten months, but he hardly governed. We do not know of a single law that he made, and his father took the decisions. By that time there was not much left to govern. Britain had been lost for more than 60 years, and Spain, Africa and most of Gaul were controlled by kings who no longer obeyed Rome. Each lost province meant less tax, and less tax meant that the government struggled to pay its army. The soldiers who remained in Italy had come largely from beyond the old borders. They were paid badly and late, and they demanded land instead.
 
-It's easy to guess the next part, and wrong. Odoacer looked at the boy and let him go. An old account says that he felt sorry for him because he was so young, and because he was good-looking. He gave him a pension of 6,000 gold coins a year, about what a rich senator lived on, and a fine house by the sea near Naples. Romulus Augustus went away to live there with his relatives. He may still have been alive more than 30 years later. An official letter from about that time promises to go on paying someone called Romulus.
+Orestes refused. The soldiers then chose a leader of their own, an officer named Odoacer, who had Orestes killed and deposed his son. In a story like this, one expects the boy to be killed as well. Odoacer let him go. An old account says that he pitied him because he was so young, and that he gave him a pension of 6,000 gold coins a year, roughly the income of a rich senator. Romulus Augustus went to live with relatives in a fine house near Naples. More than 30 years later, an official letter promised to continue payments to someone named Romulus, who may have been the same person.
 
-Odoacer didn't name another emperor. The Senate packed up the imperial robes and sent them to Constantinople, with a message: one emperor was enough for both halves. Then he ran Italy as king. The Senate went on meeting. The taxes still had to be paid. The baker baked. If you'd asked people in the street that September whether the Roman Empire had just fallen, a good many might have asked what you meant.
+Odoacer did not appoint a new emperor. Instead, the Senate sent the imperial robes to Constantinople with the message that one emperor was enough for both halves of the empire. That is why many books give 476 as the year when Rome fell. The date is convenient, but it is worth asking what exactly ended in that year.
 
-In Constantinople they'd have laughed at you. There were still an emperor, an army, tax offices, racing in the great stadium, and walls that nobody could get through. Those people called themselves Romans, and their descendants would go on doing so for almost a thousand years.
+In daily life, very little did. The Senate continued to meet, taxes were still collected, and bakers still baked. If you had asked people in the street whether the empire had just fallen, many of them would not have understood the question. In the east the idea would have seemed absurd. Constantinople still had an emperor, an army, tax offices, and walls that no enemy could break through. Its people called themselves Romans, and their descendants continued to do so for almost a thousand years.
 
-And yet something had come to an end. Over the next 200 years, in much of the west, there were fewer big buildings and fewer coins. The pots got plainer. Long journeys got harder. In some places the skill of making good roof tiles was simply lost. Nobody announced it. A grandmother might have remembered that there used to be hot water in the baths.
+Over a longer period, however, the change in the west was real. During the next 200 years, in many regions, fewer large buildings were constructed and fewer coins were used. Pottery became plainer, long journeys became more difficult, and in some places the skill of making good roof tiles was lost altogether. Nobody living through this decline could have named the day on which it began, because it was made up of thousands of small losses.
 
-So was it an ending? Historians still argue about it. Some look at the pots and tiles and call it a disaster. Others look at the law, the Latin and the churches, and see one world turning slowly into another. All of them have to deal somehow with the boy by the sea, the last emperor in the west, who lost an empire and lived.
+Historians therefore disagree about how to describe what happened. Those who concentrate on the pottery, the tiles and the trade tend to speak of a disaster. Those who concentrate on the law, the Latin language and the Church, all of which survived, tend to describe a gradual transformation of one world into another. The two groups are not necessarily contradicting each other. They are examining different kinds of evidence, and in the same century some things can collapse while others continue.
+
+The boy with two big names stands exactly between these two views. If we ask when the western empire lost its last emperor, the answer is a day in 476. If we ask when the Roman world ended, he may have lived on for decades in his house by the sea without ever being able to tell us.
 
 ## Day 2: Read and explain
 
@@ -114,11 +116,11 @@ So was it an ending? Historians still argue about it. Some look at the pots and 
 
 ### Step 2. Read: The Boy With Two Big Names (13 min)
 
-**Do:** Take turns. Your child collects two columns as you go: *ended* and *carried on*.
+**Do:** This text is harder than most, so read it twice. Take turns. Your child collects two columns as you go: *ended* and *carried on*. After the end, your child rereads the paragraph that begins "Historians therefore disagree" alone and says what each side looks at.
 
-**Say:** "Is 476 a good date for the fall of Rome? What for? What not?"
+**Say:** "Is 476 a good date for the fall of Rome? What for? What not?" Later: "How can both groups of historians be right?"
 
-**Your child:** Finds that it's handy for a time line, and poor for explaining what most people felt.
+**Your child:** Finds that it's handy for a time line, and poor for explaining what most people felt. One side looks at pots, tiles and trade, which got worse. The other looks at law, Latin and the Church, which went on. Some things can break down while others last.
 
 ### Step 3. Test: put your cause on trial (12 min)
 

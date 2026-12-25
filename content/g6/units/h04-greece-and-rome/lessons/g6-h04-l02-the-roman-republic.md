@@ -100,23 +100,23 @@ About 10 minutes.
 
 ### The Day the Soldiers Sat Down
 
-This is a story that Romans told about themselves. The man who tells it best, the historian Livy, lived more than 450 years after it's supposed to have happened. He had old records and family legends to work from, and he liked a good scene. So read it as Romans did: not as a film of the past, but as the way they explained why their government looked as it did.
+*Words to know: a legend is an old story that may be only partly true; a debt is money that someone owes; a consul was one of the two leaders of the Roman state; the plebeians were Rome's common people; a fable is a short story with a lesson; to negotiate is to talk in order to reach an agreement.*
 
-There was once an old man who came stumbling into the Forum, the great square in the middle of Rome. His clothes were filthy. His beard was long and he was as thin as a stick. People stared, and then someone recognized him. He'd been an officer in the army. He pulled open his shirt to show the scars on his chest, and told them how he'd got there. While he was away fighting for Rome, the enemy had burned his farm. Then came the tax. He borrowed money. He lost the land, then everything else. In the end the man he owed had dragged him off, locked him up and beaten him.
+The Romans told this story to explain how their government had come to be the way it was. The historian who tells it best, Livy, lived more than 450 years after the events are supposed to have happened. He had old records and family legends to work from, and he also enjoyed a dramatic scene. His account should therefore be read with care. It is good evidence of what Romans believed about their past, but weaker evidence of what actually happened.
 
-The crowd roared. It turned out that half of them had a story like it.
+According to Livy, an old man stumbled one day into the Forum, the great public square of Rome. He was filthy and terribly thin, but someone recognized him as a former officer. He showed the crowd the scars on his chest and described how he had been ruined. While he was away fighting for Rome, the enemy had burned his farm. He still had to pay his taxes, so he borrowed money, and when he could not repay it, he lost his land and everything else he owned. Finally the man to whom he owed the debt had locked him up and beaten him. Many people in the crowd had suffered in the same way, and they were furious.
 
-At that very moment, news arrived that an enemy army was on the way. The consuls called for soldiers. And the plebeians, who were the soldiers, said no. Why should they fight? They were safer from chains on the battlefield than at home. One of the consuls promised to help them, so they went, and they won. When they came back, the promises were forgotten. It happened again. The third time, they didn't argue. They picked up their things, marched out of the city and made camp on a hill called the Sacred Mount, three miles away. They didn't attack anybody. They sat down.
+At that moment news arrived that an enemy army was approaching. The consuls called for soldiers, but the soldiers were plebeians, and they refused. Why should they defend a state in which they were safer on the battlefield than at home? One consul promised to help them, so they fought and won, but the promise was not kept. The same thing happened again. The third time, the plebeians did not even argue. They marched out of the city and camped on a hill called the Sacred Mount, three miles away, where they attacked nobody and simply remained.
 
-Rome was suddenly very quiet. Fields weren't sown. The rich looked at the walls, and wondered who would stand on them.
+This was a powerful form of protest, because it showed how much Rome depended on the people it had treated badly. Without the plebeians, fields were not planted and the walls were not defended.
 
-The Senate sent a man called Menenius, whom the people liked. He told them a fable. Once upon a time, he said, the parts of the body got angry with the belly. We do all the work, they said, and it lies there in the middle and enjoys itself. So the hands wouldn't carry food, the mouth wouldn't open and the teeth wouldn't chew. They meant to starve the belly. But soon the hands themselves were too weak to lift. They hadn't understood that the belly was feeding them, too.
+The Senate sent a man named Menenius to negotiate. He told the plebeians a fable. Once, he said, the parts of the body became angry with the belly, which seemed to do nothing but enjoy the food that the others provided. The hands refused to carry food, the mouth refused to open, and the teeth refused to chew. Soon the whole body was so weak that the hands could not move, and only then did they understand that the belly had been feeding them as well.
 
-It's a clever story. Notice who tells it, and who's supposed to be the belly.
+It's a clever story, but it is also an argument, and an argument can be examined. It assumes that the Senate gives back to the people as much as it takes from them, which is precisely what the plebeians denied. It is also worth noticing who told the fable and which part of the body represented his own side.
 
-The plebeians listened. But they didn't go home for a fable. They went home for a deal. From then on, they'd have officials of their own, the tribunes. A tribune could step between a common person and a consul and say, "I forbid it." To make sure that he lived to say it twice, anyone who harmed a tribune could be put to death.
+In any case, the plebeians did not return because of a fable. They returned because of an agreement. From then on they would elect officials of their own, called tribunes. A tribune could stop an action by a consul simply by saying "I forbid it," which in Latin is *veto*. This power would have been useless if the powerful could have frightened or killed the person who held it, so the agreement added a protection: anyone who harmed a tribune could be put to death.
 
-Did it happen like that? Historians doubt a good many of the details, and some doubt more than that. The tribunes, though, were real. For hundreds of years, a man could stand up in the most powerful city in the world, and stop it with one word.
+How much of this is true? Historians doubt many of the details, and some doubt a good deal more. The speeches, in particular, were probably composed by later writers. The tribunes, however, certainly existed, and for hundreds of years they were able to block the decisions of far more powerful men. The story of the Sacred Mount preserves what Romans thought that power was for. It had not been a gift from the rich, because the common people had won it by refusing, together, to cooperate.
 
 ## Day 2: Read and explain
 
@@ -130,11 +130,11 @@ Did it happen like that? Historians doubt a good many of the details, and some d
 
 ### Step 2. Read: The Day the Soldiers Sat Down (14 min)
 
-**Do:** Pause after the fable, before "It's a clever story". Ask your child what the plebeians should answer.
+**Do:** This text is harder than most, so read it twice. Pause after the fable, before "It's a clever story". Ask your child what the plebeians should answer. After the end, your child rereads the paragraph that begins "It's a clever story" alone and says what the fable takes for granted.
 
-**Say:** "Is the belly fair to them? Tell it again from the hands' side."
+**Say:** "Is the belly fair to them? Tell it again from the hands' side." Later: "Livy wrote more than 450 years afterward. What is his story good evidence of, and what is it weak evidence of?"
 
-**Your child:** Either finds it convincing or is furious. "What does the fable leave out?" The hands were in chains.
+**Your child:** Either finds it convincing or is furious. "What does the fable leave out?" The hands were in chains. The fable takes for granted that the Senate feeds everyone, which is the very thing the plebeians didn't believe. Livy is good evidence of what Romans believed about their past, and weaker evidence of what happened.
 
 ### Step 3. Sort: tradition or evidence? (10 min)
 

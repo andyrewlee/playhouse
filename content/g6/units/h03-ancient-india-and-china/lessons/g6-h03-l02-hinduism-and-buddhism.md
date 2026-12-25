@@ -99,23 +99,23 @@ About 10 minutes.
 
 ### A River and a Tree
 
-Before sunrise, the stone steps at Varanasi are already full. They run down the bank of the Ganges for miles, and people come along them in the half dark, talking quietly. Grandmothers hold on to rails. A father has a child on his shoulders. One after another they walk down into the river until it reaches their chests. As the sun comes up over the far side, they lift water in their hands and let it run back.
+*Words to know: sacred means holy; an ancestor is a person from long ago whom a family comes from; a chronicle is a written record of events in order; a nun is a woman who gives her life to her religion; a seedling is a very young plant; a descendant comes from an earlier person or living thing.*
 
-Hindus call the river Ganga, and Mother. They believe that she once flowed in heaven. A king prayed for her to come down so that his ancestors could be set free, and because her fall would have shattered the earth, the god Shiva caught her in his hair and let her down gently. To bathe in her, Hindus believe, washes away wrongs. Many hope that when they die, their ashes will be given to her water. Some families bring them here from the other side of the world.
+Before sunrise, the stone steps at Varanasi are already crowded. They extend for miles along the bank of the Ganges, and in the half darkness families, grandparents and children walk down them into the river until the water reaches their chests. When the sun appears above the far bank, they lift water in their hands and let it run back.
 
-A river is easy to find again. It has been in the same valley for all of history. A tree is harder. Trees die.
+Hindus call the river Ganga, and they also call her Mother. They believe that she once flowed in heaven, and that a king prayed for her to descend so that his ancestors could be set free. Because the force of her fall would have shattered the earth, they say, the god Shiva caught her in his hair and released her gently. Hindus believe that bathing in the river washes away wrongs, and many hope that their ashes will be placed in her water after they die. Some families bring the ashes of their relatives here from the other side of the world.
 
-About 130 miles to the east, at Bodh Gaya, there's a fig tree with heart-shaped leaves beside an old temple. Buddhists come to it from Japan, Thailand, Tibet, Sri Lanka and Chicago. They walk around it slowly. Some sit for hours. If a leaf falls, someone may pick it up and carry it home inside a book.
+A river stays in its valley, so a sacred river is easy to find again. A sacred tree presents a problem, because trees die.
 
-Buddhists believe that on this spot a man named Siddhartha Gautama sat down and decided not to get up until he understood why people suffer. He had grown up rich, and had left it all behind. He had tried starving himself, and that hadn't helped. So he sat. By morning, they believe, he had understood. After that he was the Buddha, and he walked and taught for the rest of his long life.
+About 130 miles to the east, at Bodh Gaya, a fig tree with heart-shaped leaves grows beside an old temple. Buddhists travel to it from Japan, Thailand, Tibet, Sri Lanka and the United States. Some walk around it slowly, and others sit near it for hours. They believe that on this spot Siddhartha Gautama, who had grown up in wealth and given it up, sat down and resolved not to rise until he understood why people suffer. By morning, Buddhists believe, he had understood. From then on he was called the Buddha, and he spent the rest of his long life teaching.
 
-The tree there now isn't the one he sat under. That one is long gone. But in the time of King Ashoka, say the old chronicles of Sri Lanka, the king's daughter, a nun named Sanghamitta, took a branch across the sea. It was planted at Anuradhapura and looked after, year upon year, by people who knew what it was. It's still alive. It may be the oldest tree in the world that we know someone planted.
+The tree that grows there today is not the one he sat under, which died long ago. How, then, can it be the same sacred tree? The answer is that a fig tree can be grown from a branch of another. According to the old chronicles of Sri Lanka, during the reign of King Ashoka the king's daughter Sanghamitta, who was a nun, carried a branch across the sea. It was planted at Anuradhapura, and people have cared for it ever since. It is still alive, and it may be the oldest tree in the world that is known to have been planted by a person.
 
-In India, meanwhile, the tree at Bodh Gaya was cut down or died more than once, and was replaced each time. In 1876 what was left of the old one fell in a storm, and a young tree took its place. Many accounts say that it was grown from the tree in Sri Lanka. If so, the branch had come home after more than 2,000 years. But the archaeologist who worked there wrote that seedlings of the old tree itself were ready to take over. We can't be sure which it was. The people walking round it don't seem to mind.
+Meanwhile the tree at Bodh Gaya was cut down or died more than once, and each time it was replaced. In 1876 what remained of it fell in a storm, and a young tree took its place. Many accounts say that this one had been grown from the tree in Sri Lanka, in which case the branch had returned home after more than 2,000 years. However, the archaeologist who worked at the site wrote that seedlings of the old tree itself were ready to replace it. The two accounts cannot both be complete, and we cannot be sure which is correct. For the people who walk around the tree, the question may matter less than it does to historians, since on either account it is a descendant of the original.
 
-So here are two ways for a place to belong to people. The Ganges stays, and the people come. The tree travels, a twig at a time, and wherever it's planted people say: here too.
+These two places show different ways in which a sacred place can hold a community together. The Ganges remains where it is, and people from many countries come to it. The tree can travel, one branch at a time, so that a community far from India can care for a living part of the place where its religion began. In both cases, people are joined not only by what they believe but also by what they do: they make the same journey, repeat the same actions, and teach them to their children.
 
-You don't need to share someone's belief to understand this. Think of a house your family used to live in, or a stone on somebody's windowsill that nobody is allowed to move. Then imagine that a billion people feel it about the same river.
+It is possible to understand this without sharing the belief. Many families keep something that would look ordinary to a stranger, such as a stone on a windowsill that nobody is allowed to move. Its value comes from what the family knows about it. For Hindus and Buddhists, that kind of meaning is shared by hundreds of millions of people and has been handed on for more than two thousand years.
 
 ## Day 2: Read and explain
 
@@ -129,11 +129,11 @@ You don't need to share someone's belief to understand this. Think of a house yo
 
 ### Step 2. Read: A River and a Tree (14 min)
 
-**Do:** Read it together. Mark each place where the passage says "believe" or "say".
+**Do:** This text is harder than most, so read it twice. Read it together. Mark each place where the passage says "believe" or "say". After the end, your child rereads the paragraph that begins "Meanwhile the tree at Bodh Gaya" alone and tells you the two accounts of the new tree.
 
-**Say:** "Why did the writer put those words in? What would change if you took them out?"
+**Say:** "Why did the writer put those words in? What would change if you took them out?" Later: "How can it be the same tree if the old one died? What does 'since on either account it is a descendant of the original' mean?"
 
-**Your child:** "It would sound like the writer agreed." Or like the writer was sure. "Is it possible to explain a belief well without saying whether you share it?"
+**Your child:** "It would sound like the writer agreed." Or like the writer was sure. "Is it possible to explain a belief well without saying whether you share it?" One account says the new tree came from Sri Lanka, and the other says it came from seedlings on the spot. Either way it comes down from the first tree, so for many Buddhists the link is unbroken.
 
 ### Step 3. Compare: two views of Kalinga (11 min)
 

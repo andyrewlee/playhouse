@@ -88,25 +88,21 @@ Each will accept *only* what they want. Your child predicts how many swaps will 
 
 ### The Letters That Never Arrived
 
-Miwnay was running out of people to ask.
+*Words to know: a merchant buys and sells goods; a caravan is a group that travels together for safety; wretchedly means in great misery; a debt is money that someone owes; a frontier is the edge of a country; a courier carries letters; famine is a time when there is not enough food for a whole area.*
 
-She was a Sogdian, from a trading people whose home was near Samarkand, far to the west. Around the year 313 she was living in Dunhuang, the last big Chinese town before the desert. Her husband, Nanai-dhat, had brought her there. Then he had gone away. She'd been waiting for three years.
+Around the year 313, a woman named Miwnay was running out of people to ask for help. She was a Sogdian, one of a trading people whose home was near Samarkand, far to the west. Her husband, Nanai-dhat, had brought her to Dunhuang, the last large Chinese town before the desert, and had then gone away. She had been waiting for him for three years.
 
-She wanted to go home to her mother. It wasn't a trip that you could make on your own. You needed a caravan, a camel, food for months, and someone willing to be responsible for you. So she went to the leaders of the Sogdians in town. They told her to ask her husband's relative, Artivan. Artivan pointed to another man, Farnkhund. Farnkhund said, in short, that he wasn't her husband's servant. Everybody agreed that something should be done by somebody else.
+Miwnay wanted to return to her mother, but nobody could cross the desert alone. A traveler needed a caravan, a camel, food for months, and someone who would take responsibility for them. She applied to the leaders of the Sogdian community, who told her to ask her husband's relative, Artivan. Artivan referred her to another man, Farnkhund, and Farnkhund replied, in effect, that he was not her husband's servant. Everyone agreed that somebody else should do something.
 
-"I live wretchedly," she wrote to her mother, "without clothing, without money." Nobody would lend her any. A priest had been kind, and had promised her a camel and a man to go with her. She asked for a letter from home.
+"I live wretchedly," she wrote to her mother, "without clothing, without money." Nobody would lend her any, although a priest had promised her a camel and a man to accompany her. She also wrote to her husband. The letter begins as good manners required, with respectful wishes for his health. Then it changes. She had written to him repeatedly without receiving a single reply. She had followed him to Dunhuang against the advice of her mother and her brothers. "I would rather be a dog's or a pig's wife," she told him, "than yours!" In the margin their daughter, Shayn, added a message of her own. Farnkhund had run away because of his debts, she explained, and as a result she and her mother had been forced to become servants.
 
-Then she wrote to her husband. She began as good manners required. She wished him health and happiness, and sent him blessings on bended knee. It took her a few lines to get to the point. She had sent letter after letter and had never had one back. She had followed him to Dunhuang against the advice of her mother and brothers. The gods must have been angry with her on that day, she wrote. And then: "I would rather be a dog's or a pig's wife than yours!"
+These letters were sent with several others, including one from a Sogdian merchant to his partners in Samarkand. Much of it concerns ordinary business, such as linen, musk, and money that he had left with them. It also contains alarming news. The Chinese capital had been burned, there was famine, and a group of Indians and Sogdians living there had starved. Letters like this one were how people at one end of the trade routes learned what was happening at the other.
 
-There was a bit of room left in the margin. Their daughter, Shayn, used it. She told her father that she was looking after a flock of animals. Farnkhund had run away because he owed money. Because of his debts, she and her mother had become servants. She knew, she added, that her father wasn't short of twenty coins to send.
+None of the letters reached its destination. For reasons that nobody knows, they were left in a watchtower on the frontier, west of Dunhuang. Perhaps guards had taken them from the courier. The dry sand preserved them for almost 1,600 years, until the archaeologist Aurel Stein discovered them in 1907.
 
-The letters were folded up and sent off with others. One was from a merchant to his business partners back in Samarkand. He wrote about linen and musk, and about money that he had left with them. He also had terrible news. The Chinese capital had been burned. There was famine, and a group of Indians and Sogdians there had starved. He didn't expect to live long himself.
+The Silk Road is usually described in terms of what it carried: silk, spices, horses, ideas. The letters show something that a list of goods cannot, which is how much the system depended on trust. A merchant in China could do business in Samarkand only if a partner whom he might not see for years would guard his money honestly. A traveler could cross the desert only if somebody agreed to be responsible for her. A letter could arrive only if a stranger was willing to carry it. As long as people kept such promises, goods and news could move across thousands of kilometers. When they failed to keep them, the same road that connected people could leave a person stranded.
 
-They never got where they were going. Somehow they were left behind in a watchtower on the frontier, in the dry sand west of Dunhuang. Perhaps guards had taken them from the courier. They lay there for almost 1,600 years, until an archaeologist named Aurel Stein came upon them in 1907.
-
-When people talk about the Silk Road, they talk about camels against the sunset, and emperors, and silk. All that is true enough. But a road is also a place where you can get stuck. It worked because of trust: a partner who paid his debts, a cousin who'd speak up for you, a stranger who would carry your letter. When the trust broke, there was a woman with a pen and no money, and a girl squeezing her words into the last bit of space.
-
-We don't know whether they ever got home.
+That is what had happened to Miwnay. She was surrounded by merchants, animals and goods, in one of the important towns on the route, and she could not leave it. What she lacked was not a road but someone reliable. We do not know whether she and her daughter ever reached home. Because their letters failed to arrive, however, we know something about them that we do not know about thousands of more successful travelers. A letter that is delivered is read, and sooner or later it is usually thrown away.
 
 ## Day 2: Read and explain
 
@@ -120,11 +116,11 @@ We don't know whether they ever got home.
 
 ### Step 2. Read: The Letters That Never Arrived (14 min)
 
-**Do:** Read it aloud together. The words in quotation marks were translated from Miwnay's real letters.
+**Do:** This text is harder than most, so read it twice. Read it aloud together. The words in quotation marks were translated from Miwnay's real letters. After the end, your child rereads the paragraph that begins "The Silk Road is usually described" alone and finds the three kinds of trust in it.
 
-**Say:** "What do you know about this family that you'd never find out from a list of goods?"
+**Say:** "What do you know about this family that you'd never find out from a list of goods?" Later: "What does 'What she lacked was not a road but someone reliable' mean?" "Why do we know more about Miwnay than about travelers whose letters arrived?"
 
-**Your child:** Feels for Shayn. Then ask, "What did the family need that money alone couldn't buy?" Someone they could rely on, a caravan, news.
+**Your child:** Feels for Shayn. Then ask, "What did the family need that money alone couldn't buy?" Someone they could rely on, a caravan, news. The three are a partner who guards your money, someone who answers for you on the trip, and a stranger who carries your letter. She could see the caravans leave, but no one would take her. Her letters were lost in dry sand, so they lasted. Letters that arrive are read and thrown away.
 
 ### Step 3. Link: road, land, money (12 min)
 

@@ -88,23 +88,25 @@ About 10 minutes.
 
 ### The Stone That Moved
 
-In the winter of 1901 to 1902, French archaeologists were digging at a mound called Susa, in the southwest of Iran. They turned up a large piece of smooth black stone, covered from edge to edge with tiny wedge-shaped signs. Then they found another piece, and then a third. Fitted together, they made a pillar taller than a grown man.
+*Words to know: a scholar is someone who studies a subject deeply; an inscription is writing cut into stone; to raid is to attack suddenly in order to steal; a curse is a wish that something bad will happen; a scribe was a person trained to write; custom is the usual way that people do things.*
 
-Scholars read it within months and were amazed. Here was a king of Babylon, speaking to them across more than 3,600 years. But Susa is not in Babylonia. It is in the land of an old rival, hundreds of kilometers from where Hammurabi ruled. How had his stone got there?
+In the winter of 1901 to 1902, French archaeologists were excavating at Susa, in the southwest of Iran, when they uncovered a large piece of smooth black stone. It was covered from edge to edge with small wedge-shaped signs. Two more pieces were found, and when all three were fitted together, they formed a pillar taller than a grown man.
 
-It had been stolen. About six centuries after Hammurabi died, a king of Elam named Shutruk-Nahhunte raided the cities of Babylonia. He came home with cartloads of famous monuments and set them up to show how powerful he was. On this one, a patch near the bottom has been scraped smooth. Perhaps he meant to add his own name there. If so, he never got round to it.
+Within months scholars had read the inscription. It contained the laws of Hammurabi, a king of Babylon who had ruled more than 3,600 years earlier. This was astonishing, and also puzzling, because Susa is not in Babylonia. It belonged to Elam, an old rival, and it lies hundreds of kilometers from where Hammurabi ruled. How had his stone come to be there?
 
-Hammurabi would have been furious. He had thought hard about the future of his stone. At the end of the laws he prays that nothing will destroy it, and he heaps up long curses on anybody who dares to rub out his words. He also says what he hopes it will do. A person with a complaint should come and stand before it. "Let him read the inscription, and understand my precious words," he says, and "his heart will be glad."
+It had been stolen. About six centuries after Hammurabi's death, a king of Elam named Shutruk-Nahhunte raided the cities of Babylonia and carried off their famous monuments, which he displayed as proof of his own power. Near the bottom of the pillar, one area has been scraped smooth. He may have intended to add his own name there, but if so, he never did.
 
-That is a fine picture. Is it a true one? Think about who could have done it. Few people in Babylon could read. Most of those who had been wronged were farmers, widows and workers, and somebody would have had to read it out to them. We don't know if anybody ever did.
+Hammurabi had tried to prevent exactly this kind of treatment. At the end of the laws he prays that nothing will destroy the stone, and he lists long curses against anyone who removes his words. He also explains what he hopes the stone will achieve. A person with a complaint should come and stand in front of it. "Let him read the inscription, and understand my precious words," he says, and "his heart will be glad."
 
-There is another odd thing. Thousands of ordinary clay tablets have survived from those times, with sales, loans, marriages and quarrels in court. You would expect the judges to say, "By law number 48..." They almost never seem to. Perhaps the laws were examples of wise decisions, and not orders. Perhaps judges went by custom, and the stone was mostly for show. Scholars still argue about it.
+It is an attractive picture, but there are reasons to question it. Few people in Babylon could read. Those who most needed protection, such as widows, farmers and laborers, would have had to ask somebody else to read the laws aloud to them. We don't know if anybody ever did.
 
-Yet the words lived on. Student scribes copied Hammurabi's laws for more than a thousand years, long after his kingdom had gone, just as students today copy out a famous speech. Whatever the stone had been for, it had become a model of what a law could sound like: clear, orderly, and set down where a king couldn't pretend to have said something else.
+A second reason comes from other sources. Thousands of ordinary clay tablets survive from the same period, recording sales, loans, marriages and disputes in court. If judges had been required to follow Hammurabi's laws, we would expect their decisions to mention them, and they almost never seem to. Scholars have proposed several explanations. The laws may have been examples of wise decisions rather than commands. Judges may have relied mainly on custom. Or the stone may have been intended less for the people of Babylon than for the gods and for later kings, as evidence that Hammurabi had been a just ruler. The debate continues, partly because each explanation fits some of the evidence.
 
-That may be its biggest idea. A spoken rule belongs to whoever is speaking. A written one can be pointed at. It can even be pointed at the person who wrote it. Hammurabi promised, in stone, "that the strong might not injure the weak". Anyone who could read could now look at the prices for an eye, a tooth and a bone, and ask him what he meant.
+Whatever its original purpose, the text had a long influence. Student scribes copied Hammurabi's laws for more than a thousand years, long after his kingdom had disappeared. They had become a model of how a law should be expressed: clearly, in order, and in a form that could not easily be changed.
 
-Today the pillar stands in the Louvre museum in Paris. It has moved once more. It is still being read.
+That may be the most important idea connected with the stone. A spoken rule is controlled by whoever is speaking, because the speaker can alter it or deny having said it. A written rule can be checked. It can even be used to judge the person who wrote it. Hammurabi declared that he had made his laws so "that the strong might not injure the weak". Anyone who could read was then able to compare that promise with the laws themselves, in which an injury to a slave cost less than an injury to a free person, and to ask whether the king had kept his word.
+
+Today the pillar stands in the Louvre museum in Paris. It has been moved again, and it is still being read, though probably not by the readers whom Hammurabi expected.
 
 ## Day 2: Read and explain
 
@@ -118,11 +120,11 @@ Today the pillar stands in the Louvre museum in Paris. It has moved once more. I
 
 ### Step 2. Read: The Stone That Moved (14 min)
 
-**Do:** Share the reading. Stop after "We don't know if anybody ever did."
+**Do:** This text is harder than most, so read it twice. Share the reading. Stop after "We don't know if anybody ever did." After the end, your child rereads the paragraph that begins "A second reason" alone and lists the three explanations in it.
 
-**Say:** "Then who was the stone really talking to?"
+**Say:** "Then who was the stone really talking to?" Later: "What would you expect to find on the court tablets if judges had to obey the stone? What do we find?"
 
-**Your child:** The gods, other kings, later people, us. Ask, "What in the text makes you think so?"
+**Your child:** The gods, other kings, later people, us. Ask, "What in the text makes you think so?" The judges would mention the laws, and they almost never do. That makes it less likely that the stone was a list of orders. It doesn't prove what the stone was for.
 
 ### Step 3. Weigh: how good is this source? (12 min)
 

@@ -89,23 +89,21 @@ The beans go 2, 4, 8, 16, 32. The pennies jump about, but usually stay near wher
 
 ### What the Toes Knew
 
-Beside the Euphrates River, in what is now northern Syria, there used to be a low mound of earth called Abu Hureyra. In the early 1970s, archaeologists had to work there fast. A dam was being built, and soon the whole place would be at the bottom of a lake. They dug for two seasons and carried away boxes of seeds, animal bones and human skeletons. Then the water came up.
+*Words to know: an archaeologist studies the past by digging up what people left; a skeleton is all the bones of a body; a joint is a place where two bones meet; strain is damage from too much work or weight; to grind is to crush into powder; a consequence is something that happens because of something else.*
 
-It took them many years to study what was in those boxes. They had been lucky. Abu Hureyra held two villages, one on top of the other, and between them lay one of the biggest changes in human history.
+Beside the Euphrates River, in what is now northern Syria, there was once a low mound of earth called Abu Hureyra. In the early 1970s, archaeologists had to excavate it quickly, because a dam was being built and the whole site would soon lie at the bottom of a lake. They worked for two seasons and removed boxes of seeds, animal bones and human skeletons before the water rose.
 
-The people of the lower village were foragers. They gathered wild plants and hunted, and the land was so rich that they seem to have lived there all year round. The people of the upper village, who came later, were farmers. There were many more of them.
+Studying the contents of those boxes took many years, but the archaeologists had been fortunate in their choice of site. Abu Hureyra contained the remains of two villages, one on top of the other, and one of the greatest changes in human history had taken place between them. The people of the lower village were foragers, who gathered wild plants and hunted. The land around them was so rich that they seem to have lived there all year. The people of the upper village, which was later and much larger, were farmers.
 
-You might expect the farmers' bones to look healthier. A scientist named Theya Molleson examined them closely and noticed something odd about the feet. In many skeletons the big toes had been bent up and back so often that the joints had changed shape. The knees showed signs of strain, and so did the lower backs. What could do that to a person?
+It would be natural to expect that the farmers were healthier. When a scientist named Theya Molleson examined their bones, however, she noticed something peculiar about the feet. In many of the skeletons, the big toes had been bent upward and back so often that the joints had changed shape. The knees and the lower backs also showed signs of strain. What could do that to a person?
 
-Try it. Kneel on the floor with your toes tucked under you, lean forward, and push your hands away from you and back again. That was how grain was turned into flour. You knelt at a stone called a saddle quern and rubbed the grain with another stone, over and over. A family needed flour every day, so somebody knelt every day, perhaps for hours. Most of the skeletons with these marks seem to have been women. It looks as if grinding was mainly their job, though scientists can't be certain.
+Molleson concluded that the cause was the daily work of making flour. To turn grain into flour, a person knelt at a stone called a saddle quern, with the toes tucked under, and leaned forward to push another stone across the grain, again and again. A family needed flour every day, so somebody had to grind every day, perhaps for hours. Because most of the skeletons with these marks seem to have been women, it appears that grinding was mainly women's work, although scientists cannot be certain. The teeth supplied further evidence. Grit from the stones was mixed into the flour, and years of chewing gritty bread wore the teeth down.
 
-The teeth told a story as well. Bits of grit came off the stones and got into the bread. Year after year, people chewed it, and their teeth wore down.
+If farming was so hard on the body, why did people continue? The most likely answer is that, by the time anyone could compare the two ways of life, there was no way back. Wild food within walking distance could support a small village, but not a large one. Fields could produce far more food from the same land. More food allowed more children to survive, a larger population needed still more food, and more food required still more fields. Each step made the next one necessary. No single generation had decided to exchange one way of life for another. Their ancestors had merely scattered some extra seed, and the consequences had built up slowly over many lifetimes.
 
-So why didn't they stop? By then it was probably too late. Wild food within walking distance could feed a small village. It could not feed a large one. Fields could. Every new mouth made the fields more necessary, and every good harvest meant that more children lived. No one had decided to swap one life for another. Their great-great-grandparents had scattered some extra seed, and here they were.
+It would be a mistake to describe the change as simply good or simply bad. Farming made it possible to store grain for the winter, and it allowed old people to stay in one place. Eventually it supported towns in which some people could become potters, builders and scribes, because others were producing enough food for everyone. It also brought painful joints, more sickness, and arguments over who owned a field. The same change produced both the benefits and the costs, and they did not fall equally on everyone. The person who ate the bread was not always the person who had knelt to make the flour.
 
-Farming brought things that nobody would want to give back. There was grain in store for the winter. Old people didn't have to walk all day. Later there would be towns, potters, builders and, one day, people who could write all this down. It brought sore toes, too, and more sickness, and somebody to say, "That field is mine."
-
-Next time you tear a piece of bread, you might think of them. They ground the flour for some of the first loaves ever made from fields that people had planted on purpose, and their toes remember it.
+No one at Abu Hureyra left a written account of any of this, because writing had not yet been invented. The people who ground some of the first flour from planted fields could not tell us what the work was like. Their toes could.
 
 ## Day 2: Read and explain
 
@@ -119,11 +117,11 @@ Next time you tear a piece of bread, you might think of them. They ground the fl
 
 ### Step 2. Read: What the Toes Knew (14 min)
 
-**Do:** Take turns. Stop after "What could do that to a person?" and let your child guess. Then both of you kneel and try the grinding move for one minute.
+**Do:** This text is harder than most, so read it twice. Take turns. Stop after "What could do that to a person?" and let your child guess. Then both of you kneel and try the grinding move for one minute. After the end, your child rereads the paragraph that begins "If farming was so hard" alone and draws it as a loop of arrows.
 
-**Say:** "Now read on. Which clue told them it was a daily job and not a bad accident?"
+**Say:** "Now read on. Which clue told them it was a daily job and not a bad accident?" Later: "What does the last line mean? Who got the good of farming, and who paid for it?"
 
-**Your child:** Groans, which helps. Look for "It was in many skeletons, and in the toes, knees and backs."
+**Your child:** Groans, which helps. Look for "It was in many skeletons, and in the toes, knees and backs." The last line means that the shape of the bones tells us what nobody could write down. Everyone ate the bread, but the people who ground the flour, mostly women, paid with their joints.
 
 ### Step 3. Connect: a chain with branches (12 min)
 

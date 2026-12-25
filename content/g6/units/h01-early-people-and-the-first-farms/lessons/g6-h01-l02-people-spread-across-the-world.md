@@ -87,23 +87,23 @@ About 15 minutes.
 
 ### A Walk in the Mud
 
-Somebody was in a hurry. The person was probably a young woman, or perhaps a teenage boy, and the mud beside the lake was slippery. We can tell because here and there a foot slid. Every so often a second set of prints appears next to the first, and these are tiny. They belong to a child under three.
+*Words to know: a mammoth was a large, hairy relative of the elephant; pollen is the fine powder that flowers and trees release; an ice age is a long time when ice covered much more of Earth; ancestors are the people a family comes from; to erode is to wear away slowly.*
 
-Then the small prints stop. The child has been picked up. A little farther on they start again, as if somebody's arms were tired. The tracks run on for most of a mile. Later the bigger prints come back the other way, alone. Wherever the child was going, it seems that they got there.
+More than 10,000 years ago, in what is now New Mexico, someone hurried across the slippery mud beside a lake. The size of the footprints suggests a young woman, or perhaps a teenage boy, and the marks show where the walker's feet slid. At several points a second set of prints appears beside the first. These are tiny, and they belong to a child under three.
 
-These footprints are in White Sands National Park in New Mexico. They were made more than 10,000 years ago, when the desert there held a lake. After the walkers had gone, a mammoth strode across the trail and paid it no attention. A giant ground sloth did. Its tracks show that it stopped and reared up, perhaps to sniff the air for people.
+Wherever the small prints stop, the adult must have picked the child up, and wherever they begin again, the child must have been put down. The trail continues for most of a mile. Later the larger prints return in the opposite direction, alone, so the child had apparently been delivered to somebody. After the walkers had gone, a mammoth crossed their trail without any sign of noticing it. A giant ground sloth did notice. Its tracks show that it stopped and reared up, perhaps to smell whether people were near.
 
-No bones, tools or names were left with those prints. Still, almost anyone who has carried a wriggling toddler knows something true about that afternoon.
+The lake has disappeared, and the place is now White Sands National Park. No bones, tools or names were found with these prints. Even so, they are evidence, because each one records an action. From the order and shape of the marks, a careful observer can reconstruct part of an afternoon.
 
-Other footprints in the same park have started a much bigger argument. They lie in deeper layers of old lake mud, together with seeds from a water plant. In 2021, scientists reported that they had dated the seeds. Their answer was 21,000 to 23,000 years. If that is right, people were in North America at the coldest part of the last ice age, thousands of years before most textbooks said.
+Other footprints in the same park have caused a much larger argument. They lie in deeper layers of old lake mud, which also contain seeds from a water plant. In 2021 scientists reported that the seeds were between 21,000 and 23,000 years old. If the footprints are equally old, people were already living in North America during the coldest part of the last ice age, thousands of years earlier than most textbooks said.
 
-Some experts were not convinced. Water plants, they pointed out, can take in old carbon from the water, and that can make seeds look older than they are. It was a fair point. So the team tried again, in two other ways. They dated pollen from trees on dry land, and they measured when grains of sand in the mud had last seen light. Both results came out close to the first. Many scientists now accept the early dates. Others still want more evidence.
+Some experts were not convinced, and their objection was reasonable. Water plants can absorb old carbon from the water around them, which can make their seeds appear older than they really are. If that had happened here, the date would be wrong, however carefully it had been measured. The team therefore tested the age in two other ways. They dated pollen from trees, which grow on land and do not take in carbon from the lake, and they measured how long ago grains of sand in the mud had last been exposed to light. Each method could be mistaken, but not for the same reason. When both produced results close to the first, the early date became much stronger. Many scientists now accept it. Others still want more evidence.
 
-That is how it goes with this question. For years, one of the most famous early camps in the Americas was Monte Verde, in Chile, thought to be about 14,500 years old. In 2026 a new study argued that it was far younger. The scientist who had led the digging there did not accept it. The argument is still going on.
+Such disagreement is a normal part of studying the distant past. For years, one of the most famous early camps in the Americas was Monte Verde, in Chile, which was thought to be about 14,500 years old. In 2026 a new study argued that the site was far younger. The scientist who had directed the excavation there rejected that conclusion, and the question has not been settled.
 
-There is one more kind of knowledge here. Many Native nations have histories, handed down by word of mouth for longer than anyone can count, which say that their people have been on this land from the beginning. To people from tribes connected to White Sands, very old footprints were not much of a surprise. Some of them work with the park and the scientists to protect the tracks, which wind and weather are wearing away.
+There is also knowledge of a different kind. Many Native nations have histories, passed on by word of mouth over countless generations, which say that their people have lived on this land from the beginning. To members of tribes connected with White Sands, the discovery of very old footprints was not especially surprising. Some of them now work with the park and the scientists to protect the tracks, which wind and weather are eroding.
 
-So when did the first people come? We don't know yet. We do know this much. By the time that ice age ended, people were living in the Americas, and one day somebody there carried a small child across the mud, put them down, and picked them up again.
+When did the first people reach the Americas? At present nobody can give a certain date. What can be said is more limited, but it is well supported. People were living in the Americas before the ice age had ended, and one of them once carried a small child across the mud, put the child down to rest, and then picked them up again.
 
 ## Day 2: Read and explain
 
@@ -117,11 +117,11 @@ So when did the first people come? We don't know yet. We do know this much. By t
 
 ### Step 2. Read: A Walk in the Mud (15 min)
 
-**Do:** Share the reading. Stop after "Others still want more evidence."
+**Do:** This text is harder than most, so read it twice. Share the reading. Stop after "Others still want more evidence." After the end, your child rereads the paragraph that begins "Some experts were not convinced" alone and explains the problem with the seeds.
 
-**Say:** "Why did the scientists do the test again in two different ways? What would it mean if all three had disagreed?"
+**Say:** "Why did the scientists do the test again in two different ways? What would it mean if all three had disagreed?" Later: "The text says each method could be mistaken, but not for the same reason. Why does that matter?"
 
-**Your child:** Often wants to know "but who's right?" Say, "How sure would you be, 1 to 5? What would move you up one?"
+**Your child:** Often wants to know "but who's right?" Say, "How sure would you be, 1 to 5? What would move you up one?" If all three methods had the same weakness, they could all be wrong together. Tree pollen and sand don't have the problem with lake water that the seeds had.
 
 ### Step 3. Investigate: the stone that crossed the sea (12 min)
 

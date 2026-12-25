@@ -84,23 +84,21 @@ If there are fewer than 4 beans, mark a hungry year and eat what there is. Try e
 
 ### The Logbook of Inspector Merer
 
-One day more than 4,500 years ago, a man named Merer wrote down that he had moved some rocks. He did it again the next day, and the next. He had no idea that he was keeping one of the most important diaries on Earth.
+*Words to know: a harbor is a safe place for boats; a quarry is a place where stone is cut out of the ground; limestone is a pale rock that is good for building; an account is a written record of what came in and what went out; an official is someone who works for a government; labor is hard work.*
 
-In 2013, archaeologists were working at an old harbor on the Red Sea coast of Egypt, a place with nothing around it but desert. Workmen of the pharaohs had cut long caves into the rock there and stored boats inside, taken to pieces. Among the big stones that had blocked the caves lay scraps of papyrus. When the scraps were cleaned and put together, they turned out to be the oldest papyri with writing on them ever found in Egypt. Some of them were Merer's.
+More than 4,500 years ago, an Egyptian named Merer recorded that he had transported some blocks of stone. He made similar entries on the following days, for months. He could not have known that he was producing one of the most valuable documents ever found in Egypt.
 
-His title was inspector. He was in charge of a team and a boat. In neat columns, one for each day, he noted where they had been. Here is what he was doing: across the river from Giza, at a place called Tura, there were quarries of fine white limestone. Merer's men dragged blocks to the bank and loaded them. They sailed over by river and canal, unloaded, slept, and came back for more. Each round trip took a few days. They went on like that for months, most of them months of high water.
+In 2013 archaeologists were working at an ancient harbor on the Red Sea coast, in a place surrounded by desert. Workers in the time of the pharaohs had cut long caves into the rock there, in which they stored boats that had been taken apart. Among the large stones that had blocked the entrances, the archaeologists found fragments of papyrus. Once these had been cleaned and fitted together, they proved to be the oldest papyri with writing on them ever discovered in Egypt, and some of them were Merer's.
 
-And where was the stone going? Merer names the place. He calls it Akhet-Khufu, the Horizon of Khufu. We call it the Great Pyramid.
+Merer held the title of inspector, and he was in charge of a team and a boat. In neat columns, one for each day, he noted where they had been. Across the river from Giza, at a place called Tura, there were quarries of fine white limestone. His men dragged blocks to the bank, loaded them, transported them by river and canal, unloaded them, and returned for more. Each round trip took several days. They continued for months, mostly while the Nile was high. Merer also names the destination, which he calls Akhet-Khufu, the Horizon of Khufu. We call it the Great Pyramid. By then most of the structure was probably complete, and the white stone from Tura was used for its smooth outer surface, nearly all of which has since been removed.
 
-By then, most of the pyramid was probably up. The white stone from Tura was used for the smooth outer skin, which must have been dazzling in the sun. Nearly all of it has since been taken away.
+A modern reader might expect the logbook to express some amazement at all this. It does not. There is food instead. One entry mentions an official who had sailed away to fetch provisions for the team, and with the logs lay accounts of deliveries. These details may seem dull, but they reveal what a monument conceals. A crew that hauls stone all day cannot grow its own food. For every team like Merer's, there had to be farmers who produced more than they needed, officials who collected and counted the surplus, and boats that delivered it on time. The pyramid depended on that system as much as it depended on stone.
 
-The logbook doesn't gasp at any of this. There is no line that says *today I saw a wonder*. There is food instead. One entry tells of an official who sailed off to bring the team food. Beside the logs lay accounts of what had been delivered. A crew that hauls stone all day has to eat, and somebody far away had to grow that grain, collect it, count it and send it on time.
+Other discoveries support this conclusion. South of the pyramids at Giza lie the remains of a town, with bakeries, storage buildings, and enormous quantities of bones from cattle, sheep and goats. The workers who lived there were evidently given meat, some of it of high quality. Some of those who died were buried nearby, close to the king they had worked for. Teams scratched their names on blocks that would be hidden from view, and one of them called itself the Friends of Khufu.
 
-Other digging fits with this. South of the pyramids at Giza lie the remains of a town. There are bakeries, places to store grain, and huge numbers of bones from cattle, sheep and goats. The people who worked there had meat, some of it very good. Some who died were buried nearby, close to the king they had worked for. Teams of workers scratched their names on hidden blocks. One was called the Friends of Khufu.
+This evidence should not be turned into too cheerful a story. The labor was dangerous, and skeletons show bones that had been broken. Most of the workers had probably been summoned from their villages, and we do not know what happened to anyone who refused. But the evidence does not fit the version shown in many films either, in which the builders are only a crowd of prisoners under the whip. It suggests a whole country organized around a river, which had learned to send grain in one direction and stone in the other.
 
-It would be a mistake to turn this into a happy story. Lifting stone broke bones. Most of the workers had probably been called up from their villages, and we don't know what happened to someone who said no. But it isn't the story in the movies either. It is one of a whole country, tied together by a river, that had learned to send grain one way and stone the other.
-
-For a very long time people asked how anybody could have built the pyramids. Some even thought it couldn't have been people. Merer had already answered. We did it, he says, on day 25, and on day 26, and on day 27.
+For a very long time, people have asked how the ancient Egyptians could possibly have built the pyramids, and a few have even claimed that they could not have done it. A king's monument could never settle that question, because its purpose is to impress. Merer's logbook had no such purpose. It simply records the work, one day after another, and that is why historians trust it.
 
 ## Day 2: Read and explain
 
@@ -114,11 +112,11 @@ For a very long time people asked how anybody could have built the pyramids. Som
 
 ### Step 2. Read: The Logbook of Inspector Merer (14 min)
 
-**Do:** Take turns. Stop after "There is food instead."
+**Do:** This text is harder than most, so read it twice. Take turns. Stop after "There is food instead." After the end, your child rereads the paragraph that begins "A modern reader might expect" alone and names everyone whose work Merer's team depended on.
 
-**Say:** "Why might a list of deliveries be more useful to us than a king's monument?"
+**Say:** "Why might a list of deliveries be more useful to us than a king's monument?" Later: "Why does the writer trust a dull list more than a king's monument?"
 
-**Your child:** Should think of Hammurabi. "It wasn't showing off." Then ask, "And what does Merer not tell us that we'd love to know?"
+**Your child:** Should think of Hammurabi. "It wasn't showing off." Then ask, "And what does Merer not tell us that we'd love to know?" They depended on farmers, officials who counted the grain, and boat crews. A monument is made to impress people. Merer was only keeping track of his work, so he had less reason to boast.
 
 ### Step 3. Connect: from place to people (12 min)
 
