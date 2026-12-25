@@ -819,6 +819,34 @@
 			height: auto;
 		}
 	}
+	/* Three drawings, such as solids, are side by side, with the words under them. */
+	.sp .sp-show:has(> :nth-child(3) .pic-model):not(:has(.pic-wide)) {
+		flex-flow: row wrap;
+		justify-content: center;
+		row-gap: 12px;
+		column-gap: 8px;
+	}
+	.sp .sp-show:has(> :nth-child(3) .pic-model):not(:has(.pic-wide)) > span {
+		width: 100%;
+		display: flex;
+		justify-content: center;
+	}
+	.sp .sp-show:has(> :nth-child(3) .pic-model):not(:has(.pic-wide)) > span:has(> .pic > .pic-model) {
+		width: 30%;
+	}
+	/* Six steps to put in order, their places and Help fit on a phone. */
+	@media (max-width: 480px) {
+		.sp .sp-slots ~ .sp-choices:is(.sp-n5, .sp-n6) {
+			gap: 10px 12px;
+		}
+		.sp .sp-slots:has(> :nth-child(6)):not(:has(> :nth-child(7))) {
+			gap: 8px;
+		}
+		.sp .sp-slots:has(> :nth-child(6)):not(:has(> :nth-child(7))) > .sp-cell {
+			width: 48px;
+			height: 48px;
+		}
+	}
 	/* The one short line a screen teaches is the biggest thing on it. */
 	.sp .sp-show-one :is(.pic-text, .pic-word) {
 		font-size: clamp(1.7rem, 6vw, 3.4rem);
