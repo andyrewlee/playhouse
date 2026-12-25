@@ -24,13 +24,13 @@ Five minutes. Hide one small toy in a sock; the lesson uses a little green frog 
 
 *Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them. Ben's Puddle Story is printed under Read-aloud.*
 
-### Step 1. Hook: draw my hidden toy (3 min)
+### Step 1. Hook: ask me, then draw it (3 min)
 
-**Do:** Keep the toy hidden in the sock and give your child paper and a crayon. When they have drawn, pull out the frog.
+**Do:** Keep the toy hidden in the sock and give your child paper and a crayon. They ask, you answer, and they draw what they find out. After three or four questions, pull out the frog.
 
-> **Say:** "I have an animal in here. Draw it! ... Done? Let's see if you got it right."
+> **Say:** "I have an animal in here, and I want you to draw it without looking. What do you need to know? Ask me."
 
-**Your child says or does:** They have drawn a dog or a cat, and protest: "You didn't tell me!" Ask "What did you need to know?" They say "That it was a frog!" or "The color!" Then: "So what could you ask me next time?"
+**Your child says or does:** "What is it?" A frog. "What color?" Green. If they start drawing a dog right away, let them, then ask "What could you ask me so your picture matches?" Then say, "Every question got us a detail."
 
 ### Step 2. Listen: Ben's Puddle Story, before and after (3 min)
 
@@ -201,7 +201,7 @@ When your child tells you about the playground or a friend's house, ask one "tel
 ## Questions to ask
 
 - **Warm-up:** Read your child's story back to them and ask "Is there anything a reader would want to know?" If they name a detail right away, move straight to adding it.
-- **Ask, don't tell:** After the hidden toy: "Why didn't your drawing match my frog?" Before Rosa asks: "What do you think Rosa will ask Ben?" While revising: "What if we put that detail at the very end instead? Would it still make sense?"
+- **Ask, don't tell:** After the hidden toy: "Which question helped your drawing the most?" Before Rosa asks: "What do you think Rosa will ask Ben?" While revising: "What if we put that detail at the very end instead? Would it still make sense?"
 - **If your child is stuck:** Ask one choice question: "Was it loud or quiet?" Then: "Where should that go? Point."
 - **When they get it right:** "How does that detail help your reader?" Then somewhere new: when your child tells about their day, ask one detail question and let them add it out loud.
 - **Come back to it:** Later in the week, read your child a story of yours with no feeling at the end and see if they ask how you felt. Next week: "Show me a part of your story where a reader might have a question."

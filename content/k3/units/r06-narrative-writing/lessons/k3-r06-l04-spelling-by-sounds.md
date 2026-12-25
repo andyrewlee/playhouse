@@ -28,7 +28,7 @@ Five minutes. Stick a short grocery list on the fridge in your writing ("milk", 
 
 **Do:** Open the fridge, peer in and sigh. Hand your child the pencil and point to the blank line on the list.
 
-> **Say:** "Oh no, we're out of jam! I'm busy with lunch. Can you write jam on the list so I remember at the store?"
+> **Say:** "Pretend we're out of jam! I'm busy with lunch. Can you write jam on the list so I remember at the store?"
 
 **Your child says or does:** "I can't spell it!" or "You do it." Most children say this. "Hmm. Let's hear how a girl named Nora wrote words she didn't know."
 

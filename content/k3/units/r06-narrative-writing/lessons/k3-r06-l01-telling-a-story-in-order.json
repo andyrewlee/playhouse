@@ -119,8 +119,8 @@
           {"picture": "happy", "text": "Smile at the mirror."}
         ],
         "hints": [
-          "What do you do before you go outside in the snow?",
-          "What do you do last, when you come back in?"
+          "What has to be on the brush before you can brush?",
+          "What can you do once your teeth are clean?"
         ]
       },
       {
@@ -133,8 +133,8 @@
           {"picture": "flower", "text": "A flower blooms."}
         ],
         "hints": [
-          "What do you do before you go outside in the snow?",
-          "What do you do last, when you come back in?"
+          "What has to go in the soil before anything can grow?",
+          "Which comes first, the little plant or the flower?"
         ]
       },
       {
@@ -153,8 +153,8 @@
         "options": [{"picture": "happy"}, {"picture": "sad"}, {"picture": "sleepy"}],
         "answer": 1,
         "hints": [
-          "Think about the end of the story. What were they doing?",
-          "Show me that face. Does it match?"
+          "If that happened to you, how would you feel?",
+          "Which face would you make?"
         ]
       },
       {
@@ -163,8 +163,8 @@
         "options": [{"picture": "sleepy"}, {"picture": "angry"}, {"picture": "happy"}],
         "answer": 0,
         "hints": [
-          "Think about the end of the story. What were they doing?",
-          "Show me that face. Does it match?"
+          "If that happened to you, how would you feel?",
+          "Which face would you make?"
         ]
       },
       {
@@ -173,8 +173,8 @@
         "options": [{"picture": "happy"}, {"picture": "angry"}, {"picture": "sleepy"}],
         "answer": 1,
         "hints": [
-          "Think about the end of the story. What were they doing?",
-          "Show me that face. Does it match?"
+          "If that happened to you, how would you feel?",
+          "Which face would you make?"
         ]
       },
       {

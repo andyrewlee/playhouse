@@ -18,19 +18,19 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. Put one snack in a lunch bag or a lidded box where your child can't see it; the lesson uses a crunchy apple. Write four paper strips: "I", "ate", "a crunchy apple", "at snack time". Find a stretchy hair tie. Fold two sheets of paper into three boxes each (or print two narrative frames, which already have the words First, Next and Last on them), one for you and one for them. Take their traced story hand out of their folder. Read My Wiggly Tooth once to yourself.
+Five minutes. Put one snack in a lunch bag or a lidded box where your child can't see it; the lesson uses a crunchy apple with one bite taken out, so that "I ate" is true. Write four paper strips: "I", "ate", "a crunchy apple", "at snack time". Find a stretchy hair tie. Fold two sheets of paper into three boxes each (or print two narrative frames, which already have the words First, Next and Last on them), one for you and one for them. Take their traced story hand out of their folder. Read My Wiggly Tooth once to yourself.
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
 *Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them. My Wiggly Tooth is printed under Read-aloud.*
 
-### Step 1. Hook: guess what I ate (3 min)
+### Step 1. Hook: what did I eat? (3 min)
 
 **Do:** Hold up the closed lunch bag.
 
-> **Say:** "I ate. ... Can you guess what I ate? How many clues do you think you'll need?"
+> **Say:** "I ate. ... That's my whole story. Can you picture it? What do you want to know?"
 
-**Your child says or does:** Random guesses: "Pizza? A cookie?" Give one clue at a time, each a longer sentence: "I ate something crunchy." "I ate something crunchy and red." "I ate a crunchy red apple at snack time." When they get it, open the bag.
+**Your child says or does:** "What did you eat?" or a guess: "Pizza? A cookie?" Give one clue at a time, each a longer sentence: "I ate something crunchy." "I ate something crunchy and red." "I ate a crunchy red apple at snack time." When they get it, open the bag.
 
 *Tip:* Ask "Was 'I ate' enough to guess? What did each clue add?" Your child has just felt why a longer sentence helps a listener.
 

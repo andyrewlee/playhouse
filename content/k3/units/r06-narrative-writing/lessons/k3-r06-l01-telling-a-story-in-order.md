@@ -69,7 +69,7 @@ Ten minutes, the night before. Put three things from one small, true moment of y
 
 ## Day 2: Practice
 
-Start day 2 with a round of Mixed-Up Morning (below). Then your child tells their story-hand story to someone new: a grandparent on the phone, the other parent at dinner, a stuffed animal. The printable page and the app activities wrap it up. If they want to switch to a different story idea, let them; writers try more than one.
+Start day 2 with a round of Mixed-Up Morning (below). Then your child tells their story-hand story to someone new: a grandparent on the phone, someone at dinner, a stuffed animal. The printable page and the app activities wrap it up. If they want to switch to a different story idea, let them; writers try more than one.
 
 ### Worksheet: Stories Only I Can Tell
 

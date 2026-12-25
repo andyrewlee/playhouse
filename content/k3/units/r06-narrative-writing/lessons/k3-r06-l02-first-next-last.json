@@ -110,7 +110,10 @@
           {"picture": "cheese", "text": "Add the cheese."},
           {"picture": "eat", "text": "Eat it!"}
         ],
-        "hints": ["What happened at the very start of the story?", "What happened at the very end?"]
+        "hints": [
+          "What do you need before the cheese has a place to go?",
+          "What do you do once the sandwich is made?"
+        ]
       },
       {
         "type": "order",
@@ -120,7 +123,10 @@
           {"picture": "hat-winter", "text": "Put a hat on it."},
           {"picture": "snowman", "text": "You have a snowman!"}
         ],
-        "hints": ["What happened at the very start of the story?", "What happened at the very end?"]
+        "hints": [
+          "Is there anywhere to put a hat before the snowball is made?",
+          "Which picture shows it all finished?"
+        ]
       },
       {
         "type": "choose",
