@@ -37,7 +37,7 @@ About 10 minutes.
 
 ### Step 2. Fold: make a paper inch cube (8 min)
 
-**Do:** You each cut out a net and fold it into a cube, taping the edges. If folding is fiddly, you tape while your child holds the faces in place.
+**Do:** You each cut out a net and fold it into a cube, taping the edges. If folding is fiddly, you tape while your child holds the faces in place. On one of the cubes, leave the last face untaped so it can open like a lid.
 
 **Say:** "Before you tape it, guess: how many squares does a cube need?"
 

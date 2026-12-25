@@ -90,7 +90,7 @@
       {
         "type": "choose",
         "say": "A box has 10 unit cubes inside, with gaps between them. Is the box's volume 10 cubic units?",
-        "options": [{"text": "Yes, it is always the number of cubes"}, {"text": "No, the gaps are space inside the box too"}],
+        "options": [{"text": "Yes, it is always the number of cubes"}, {"text": "No, the gaps are space inside the box too"}, {"text": "No, the gaps make it less than 10"}],
         "answer": 1,
         "hints": [
           "Is the empty space between the cubes part of the box?",
@@ -133,7 +133,7 @@
       {
         "type": "choose",
         "say": "Teddy built a solid and pushed two cubes into the same spot so they overlap. Teddy counted every cube. Is Teddy's volume right?",
-        "options": [{"text": "Yes, every cube was counted"}, {"text": "No, the overlap counts the same space twice"}],
+        "options": [{"text": "Yes, every cube was counted"}, {"text": "No, the overlap counts the same space twice"}, {"text": "No, the overlap makes the count too small"}],
         "answer": 1,
         "hints": [
           "Can two cubes really fill the same space?",

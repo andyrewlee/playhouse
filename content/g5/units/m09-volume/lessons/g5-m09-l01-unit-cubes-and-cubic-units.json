@@ -126,7 +126,7 @@
       {
         "type": "choose",
         "say": "Teddy says a cube with 2 cm edges is a unit cube when we measure in centimeters. Is Teddy right?",
-        "options": [{"text": "No, its edges must be 1 cm"}, {"text": "Yes, any cube is a unit cube"}],
+        "options": [{"text": "No, its edges must be 1 cm"}, {"text": "Yes, any cube is a unit cube"}, {"text": "Yes, because its volume is 2 cubic cm"}],
         "answer": 0,
         "hints": [
           "How long is each edge of a centimeter unit cube?",

@@ -111,6 +111,15 @@
         ]
       },
       {
+        "type": "model",
+        "say": "A box holds 24 unit cubes in 2 layers. Its bottom layer has 3 rows. Make the bottom layer.",
+        "model": {"kind": "array", "rows": 3, "columns": 4},
+        "hints": [
+          "24 cubes are in 2 equal layers. How many cubes are in one layer?",
+          "One layer has 12 cubes in 3 rows. How many cubes are in each row?"
+        ]
+      },
+      {
         "type": "choose",
         "say": "(3 × 4) × 5 and 3 × (4 × 5) both count the cubes in a 3 by 4 by 5 box. What is the volume?",
         "options": [{"text": "12 cubic units"}, {"text": "20 cubic units"}, {"text": "60 cubic units"}],
@@ -133,7 +142,7 @@
       {
         "type": "choose",
         "say": "Teddy found the volume of a 2 by 3 by 4 box by adding 2 + 3 + 4. Is Teddy right?",
-        "options": [{"text": "Yes, add the edges"}, {"text": "No, it should be 2 × 3 × 4"}],
+        "options": [{"text": "Yes, add the edges"}, {"text": "No, it should be 2 × 3 × 4"}, {"text": "No, it should be 2 × 3 + 4"}],
         "answer": 1,
         "hints": [
           "How many cubes are in the bottom layer of that box?",

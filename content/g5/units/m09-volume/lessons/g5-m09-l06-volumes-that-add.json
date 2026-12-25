@@ -101,11 +101,21 @@
       {
         "type": "choose",
         "say": "Why can't you multiply the longest length, width and height of an L-shaped solid to find its volume?",
-        "options": [{"text": "It counts empty space that is not part of the solid"}, {"text": "It always gives the right answer"}, {"text": "L-shaped solids have no volume"}],
+        "options": [{"text": "It counts empty space that is not part of the solid"}, {"text": "It misses the place where the two boxes touch"}, {"text": "You have to add the three edges instead"}],
         "answer": 0,
         "hints": [
           "Picture a box drawn around the whole L. Is all of that box filled?",
           "What is in the empty corner of the L?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A step shape has a bottom box 5 long, 2 wide and 2 high. A box 2 long, 2 wide and 2 high sits on one end. You split it straight up and down. How high is the tall part?",
+        "options": [{"text": "2 units"}, {"text": "4 units"}, {"text": "5 units"}],
+        "answer": 1,
+        "hints": [
+          "Run a finger from the table to the top of the tall part. How many boxes do you pass?",
+          "The bottom box is 2 high and the top box is 2 high. How high are they together?"
         ]
       },
       {

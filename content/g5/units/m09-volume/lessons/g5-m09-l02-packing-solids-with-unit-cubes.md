@@ -139,7 +139,7 @@ Shuffle the cards and deal 3 to each player; put the rest face down. On your tur
 
 **You need:** 12 cubes for each player, a sheet of paper for each player
 
-Each player has 12 cubes. Take turns building a new shape with all 12 and sketching it on your paper. A shape scores a point if both players agree it is different from every shape built so far, turned or flipped versions included. A player who can't think of a new shape passes. When both players pass, the higher score wins. Before you finish, agree on the volume of every shape (always 12 cubic units).
+Each player has 12 cubes. Take turns building a new shape with all 12 and sketching it on your paper. A shape scores a point if both players agree it is different from every shape built so far, turned or flipped versions included. A player who can't think of a new shape passes. When both players pass, or after 6 turns each, the higher score wins. Before you finish, agree on the volume of every shape (always 12 cubic units).
 
 ## Connect to life
 
