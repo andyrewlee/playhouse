@@ -83,6 +83,32 @@ describe("made questions", () => {
 		expect(fromScreens(lesson).map((q) => q.say)).toEqual(["Which has the most legs?"])
 	})
 
+	test("a question about a picture above it brings the picture, or isn't asked", () => {
+		const look = {
+			model: {
+				kind: "graph" as const,
+				as: "bar" as const,
+				bars: [
+					{ label: "cats", value: 7 },
+					{ label: "dogs", value: 4 },
+				],
+			},
+		}
+		const options = [{ numeral: 3 }, { numeral: 4 }]
+		const screens = [
+			{
+				type: "choose" as const,
+				say: "Use the graph. How many more cats?",
+				look,
+				options,
+				answer: 0,
+			},
+			{ type: "choose" as const, say: "Tap each number on the graph.", look, options, answer: [1] },
+		]
+		const lesson = { ...[...COURSE.lessons.values()][0]!, interactive: { screens } }
+		expect(fromScreens(lesson)).toMatchObject([{ aim: "pick", show: { t: "course", v: look } }])
+	})
+
 	test("the voice names the pictures of a question for the ear, and reads an equation", () => {
 		const screens = [
 			{

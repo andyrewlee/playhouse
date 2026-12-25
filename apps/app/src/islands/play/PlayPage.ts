@@ -718,7 +718,12 @@ function Game(
 				.children("🔊"),
 		),
 		snap?.show &&
-			sx(h.div, "play-show", s.show)
+			sx(
+				h.div,
+				"play-show",
+				s.show,
+				snap.show.t === "course" && snap.show.v.model !== undefined && s.showModel,
+			)
 				.key(`show-${snap.index}-${snap.again}-${snap.got}`)
 				.children(Face(h, snap.show, "4.6rem")),
 		sx(h.div, "play-stage", s.stage, places[place], kidFocus.ring)
@@ -985,6 +990,8 @@ const s = stylex.create({
 		height: "clamp(70px, 15vh, 130px)",
 		"--r": "4rem",
 	},
+	/** A graph or a number line has marks and words to read. */
+	showModel: { height: "clamp(110px, 26vh, 230px)" },
 	stage: {
 		position: "relative",
 		flexGrow: 1,

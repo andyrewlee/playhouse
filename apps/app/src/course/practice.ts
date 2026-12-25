@@ -298,11 +298,12 @@ export function gradeGamesForLesson(
 				spell.push({ word: s.word, tiles: s.letters })
 				break
 			case "choose":
-				if (typeof s.answer === "number" && pictureChoices(s.options, s.answer))
+				// a question about a picture above it can't be asked without that picture
+				if (!s.look && typeof s.answer === "number" && pictureChoices(s.options, s.answer))
 					questions.push({ type: "choose", say: s.say, options: s.options, answer: s.answer })
 				break
 			case "sort":
-				if (s.bins.length >= 2 && s.items.length)
+				if (!s.look && s.bins.length >= 2 && s.items.length)
 					questions.push({ type: "sort", say: s.say, bins: s.bins, items: s.items })
 				break
 			case "order":

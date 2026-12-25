@@ -186,7 +186,10 @@ export function fromScreens(lesson: CourseLesson): Question[] {
 		if (reads(items) && once(items)) out.push(question)
 	}
 	for (const s of lesson.interactive?.screens ?? []) {
-		if (s.say.length > 160 || ABOUT_ANOTHER_SCREEN.test(s.say)) continue
+		if (s.say.length > 160 || (!s.look && ABOUT_ANOTHER_SCREEN.test(s.say))) continue
+		// A picture the question is about comes along where a game can show one; without it nobody could answer.
+		const look = s.look && ({ t: "course", v: s.look } as const)
+		if (look && s.type !== "equation" && (s.type !== "choose" || Array.isArray(s.answer))) continue
 		switch (s.type) {
 			case "choose": {
 				const options = s.options.map(item)
@@ -204,6 +207,7 @@ export function fromScreens(lesson: CourseLesson): Question[] {
 							aim: "pick",
 							say: s.say,
 							byEar: namesToSay(s).length > 0,
+							...(look && { show: look }),
 							choices: options,
 							answer: s.answer,
 						},

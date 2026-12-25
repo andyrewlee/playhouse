@@ -521,6 +521,11 @@
 	.sp-choice > .pic > .pic-model {
 		max-width: none;
 	}
+	.play-show .pic-model {
+		width: min(92vw, 460px);
+		max-width: none;
+		max-height: 26vh;
+	}
 	/* A group to count: rows of five, and two groups side by side so they can be matched up. */
 	.pic-group {
 		display: grid;
