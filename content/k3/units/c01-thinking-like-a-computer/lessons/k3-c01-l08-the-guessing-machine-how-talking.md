@@ -18,7 +18,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Ten minutes. Make the guessing machine: a shoebox or tissue box with a face drawn on it and a slot cut in the top. Make 6 picture cards on index cards, one each of star, car, moon, spoon, boat and goat. (The printable rhyme cards have star, car, boat and goat; draw moon and spoon.) Choose 3 or 4 rhymes your child knows well (Twinkle, Twinkle; Jack and Jill; Hey Diddle Diddle; Row, Row, Row Your Boat). For the game, have paper and a crayon for points.
+Ten minutes. Make the guessing machine: a shoebox or tissue box with a face drawn on it and a slot cut in the top. Make 6 picture cards on index cards, one each of star, car, moon, spoon, boat and goat. (The printable rhyme cards have star, car, boat and goat; draw moon and spoon.) The lesson and the app use Twinkle, Twinkle; Jack and Jill; Hey Diddle Diddle; Hickory, Dickory, Dock; and Row, Row, Row Your Boat. If any are new to your child, sing them together for a few days first: nobody can guess the end of a song they have never heard. For the game, have paper and a crayon for points.
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
@@ -62,7 +62,7 @@ Ten minutes. Make the guessing machine: a shoebox or tissue box with a face draw
 
 > **Say:** "The machine said cats can fly. If you're not sure, what question could you ask, and who could you ask?"
 
-**Your child says or does:** "No they can't!" Push for the question: "Mom, can cats fly?" or "Can we look in the cat book?" Then ask "Is the guessing machine alive?" "No, it's a box." Together say the family rule: "When a machine tells us something, let's check!"
+**Your child says or does:** "No they can't!" Push for the question: "Can cats really fly?" or "Can we look in the cat book?" Then ask "Is the guessing machine alive?" "No, it's a box." Together say the family rule: "When a machine tells us something, let's check!"
 
 ## Day 2: Practice
 
