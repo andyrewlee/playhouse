@@ -1,6 +1,6 @@
 # Learn it yourself first
 
-Perhaps you learned the Revolution as a parade: tea, muskets, fireworks. It's a better story when you slow it down, because at every step people had to decide what to do, and they didn't agree.
+Perhaps you learned the Revolution as a parade: tea, muskets, fireworks. Perhaps you never learned it at all, and that's fine too. It's a better story when you slow it down, because at every step people had to decide what to do, and they didn't agree.
 
 ## The big idea in plain words
 

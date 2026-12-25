@@ -23,7 +23,7 @@ About 10 minutes.
 - Gather a pack of playing cards, a die, a newspaper or magazine, a calendar and any official-looking paper, such as a contract.
 - A few sticky notes.
 - 20 dried beans or coins.
-- Copy the ten chain cards from Day 1, Step 4 onto index cards.
+- Copy the ten chain cards from Day 1, Step 4 onto index cards. Leave off the years, or they give the order away.
 
 ## Questions to ask
 
