@@ -63,74 +63,94 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "Baghdad, more than a thousand years ago. Think about what arrived there, and from where.", "show": [{ "text": "paper" }, { "text": "numerals" }, { "text": "books" }] },
       {
         "type": "place",
         "say": "Put each thing that reached Baghdad on the place it came from.",
-        "items": [{ "text": "papermaking" }, { "text": "ten digits" }, { "text": "Galen's medical books" }],
-        "spots": [{ "text": "India" }, { "text": "the Greek world" }, { "text": "China" }],
-        "answer": [2, 0, 1],
-        "hints": ["Which of these did the Silk Road bring from the far east?", "The digits came from the land south of the Himalayas. Galen wrote in Greek."]
+        "items": [
+          {"text": "papermaking"},
+          {"text": "ten digits"},
+          {"text": "Galen's medical books"}
+        ],
+        "spots": [{"text": "the Greek world"}, {"text": "China"}, {"text": "India"}],
+        "answer": [1, 2, 0],
+        "hints": [
+          "Which place sent it west through Central Asia?",
+          "In what language did Galen write?"
+        ]
       },
       {
         "type": "choose",
-        "say": "When Muslims pray, why do they face the Kaaba in Mecca?",
-        "options": [
-          { "text": "They worship the building" },
-          { "text": "They believe it is the house of God" },
-          { "text": "Muhammad lives there" }
-        ],
-        "answer": 1,
-        "hints": ["Whom do Muslims worship?", "The building stands for something. Muslims believe Abraham built it for God."]
-      },
-      {
-        "type": "choose",
-        "say": "A flat map says go southeast. A string on a globe says go northeast. Which is the shortest way, and why?",
-        "options": [
-          { "text": "The map, because it shows straight lines" },
-          { "text": "Neither, because distances can't be measured" },
-          { "text": "The string, because the Earth is round" }
-        ],
+        "say": "Why does a string on a globe from New York to Mecca set off toward the northeast, though Mecca is farther south?",
+        "options": [{"text": "The string is stretched too tight."}, {"text": "The globe is tilted."}, {"text": "The Earth is round, and the shortest path over a ball can curve toward the pole first."}, {"text": "Mecca has moved since old maps were made."}],
         "answer": 2,
-        "hints": ["Which one has the same shape as the Earth?", "Making a ball flat stretches some parts of it."]
-      },
-      {
-        "type": "choose",
-        "say": "Why is 77 times 14 easier with our digits than with Roman numerals?",
-        "options": [
-          { "text": "A digit's place tells you its worth" },
-          { "text": "Roman numerals had no way to write 77" },
-          { "text": "Our digits are smaller" }
-        ],
-        "answer": 0,
-        "hints": ["What is each 7 in 77 worth?", "You multiply by the ones, then by the tens. Can you see tens and ones in LXXVII as easily?"]
+        "hints": [
+          "Which has the shape of the Earth: a flat map, or a globe?",
+          "What happens to an orange peel when you press it flat?"
+        ]
       },
       {
         "type": "order",
-        "say": "Put this chain in order, from need to result.",
+        "say": "Build the chain, from the need to the result.",
         "items": [
-          { "text": "A huge empire needs records" },
-          { "text": "Officials want something cheap to write on" },
-          { "text": "Paper mills and paper shops open" },
-          { "text": "More people can own and copy books" }
+          {"text": "A huge empire has to keep records."},
+          {"text": "Officials want something cheap to write on."},
+          {"text": "Paper mills and paper shops open."},
+          {"text": "More people can own and copy books."}
         ],
-        "hints": ["Which one is a need, before anything is made?", "Shops open because someone wants to buy."]
+        "hints": [
+          "Which of these is a need, before anybody makes anything?",
+          "What has to exist before a book gets cheaper?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "\"Muslim scholars only kept Greek learning safe for Europe.\" Which fact goes against that most strongly?",
+        "options": [{"text": "Hunayn translated the works of Galen."}, {"text": "Al-Khwarizmi wrote a book that made algebra a subject of its own."}, {"text": "Baghdad was laid out as a circle."}, {"text": "Caliphs paid for translations."}],
+        "answer": 1,
+        "hints": [
+          "Which of these is keeping, and which is making something new?",
+          "Would a Greek book have had it already?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Is this something Muslims believe, or something historians can check?",
-        "bins": [{ "text": "A belief" }, { "text": "Can be checked" }],
+        "say": "Is it something Muslims believe, or something historians can check in records?",
+        "bins": [{"text": "A belief"}, {"text": "Can be checked"}],
         "items": [
-          { "text": "God spoke through Gabriel", "bin": 0 },
-          { "text": "Baghdad was founded in 762", "bin": 1 },
-          { "text": "The Quran is the word of God", "bin": 0 },
-          { "text": "Paper was sold in Baghdad", "bin": 1 }
+          {"text": "God spoke to Muhammad through Gabriel.", "bin": 0},
+          {"text": "Abraham built the Kaaba for God.", "bin": 0},
+          {"text": "Muhammad moved to Medina in 622.", "bin": 1},
+          {"text": "Paper was sold in Baghdad.", "bin": 1}
         ],
-        "hints": ["Could you dig it up, or find it in an old record?", "Faith is about God and meaning. Records tell about dates and shops."]
+        "hints": [
+          "Could an old letter or a coin settle it?",
+          "Is it about God and meaning, or about a date and a place?"
+        ]
       },
-      { "type": "done", "say": "You can explain how far-off ideas met in one city.", "offscreen": "Find three things in your home with digits on them. Tell someone the story of how those digits got there." }
+      {
+        "type": "choose",
+        "say": "How did praying toward one town help connect people from Spain to Central Asia?",
+        "options": [{"text": "It made them all speak Arabic at home."}, {"text": "It meant that they all lived near Mecca."}, {"text": "It stopped all wars between them."}, {"text": "It gave them one act and one center in common, however far apart they were."}],
+        "answer": 3,
+        "hints": [
+          "What did a person in Spain and a person in Persia both do each day?",
+          "What does doing the same thing give to people who never meet?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Christians and Jews in the empire could generally keep their faith if they paid a special tax. Most people turned to Islam over many generations. What does this suggest?",
+        "options": [{"text": "Everybody changed faith in the year of the conquest."}, {"text": "Nobody was ever conquered by force."}, {"text": "Conquest was quick, but the change in people's faith was slow."}, {"text": "The rulers didn't care what anybody did."}],
+        "answer": 2,
+        "hints": [
+          "Which took about a hundred years, and which took longer?",
+          "When a new ruler comes, do beliefs change the next day?"
+        ]
+      },
+      {"type": "done", "say": "You can explain how far-off ideas met in one city.", "offscreen": "Find three things in your home with digits on them. Tell someone the story of how those digits got there."}
     ]
   }
 }

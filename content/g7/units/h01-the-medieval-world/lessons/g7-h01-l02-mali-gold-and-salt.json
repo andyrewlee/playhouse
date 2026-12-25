@@ -64,58 +64,90 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "In the 1300s, caravans crossed the Sahara with two treasures. What were they, and which way did each one go?", "show": [{ "text": "gold" }, { "text": "salt" }] },
       {
         "type": "choose",
-        "say": "A king hands out piles of gold in a city. No new goods arrive. What happens to prices?",
-        "options": [{ "text": "They rise" }, { "text": "They fall" }, { "text": "They stay the same" }],
+        "say": "A town has 5 lamps for sale and buyers with 20 coins in all. A gift brings the coins to 60, and there are still 5 lamps. What is most likely?",
+        "options": [{"text": "Each lamp costs more, so each coin buys less."}, {"text": "Everybody can buy three times as many lamps."}, {"text": "Lamps get cheaper, because people are rich."}, {"text": "Nothing changes, because a lamp is a lamp."}],
         "answer": 0,
-        "hints": ["Now everyone has more to bid with. Are there more robes to buy?", "Think of an auction where each bidder's purse suddenly gets fuller."]
+        "hints": [
+          "Are there more lamps to buy?",
+          "What do bidders do when every purse is fuller?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Will the price of salt go up or down?",
-        "bins": [{ "text": "Up" }, { "text": "Down" }],
+        "say": "What changed: the supply, or the demand?",
+        "bins": [{"text": "Supply"}, {"text": "Demand"}],
         "items": [
-          { "text": "a caravan is lost", "bin": 0 },
-          { "text": "a new mine opens nearby", "bin": 1 },
-          { "text": "thousands more people move in", "bin": 0 },
-          { "text": "three caravans come at once", "bin": 1 }
+          {"text": "Half of the salt is lost in a sandstorm.", "bin": 0},
+          {"text": "A second salt mine opens nearby.", "bin": 0},
+          {"text": "Thousands of new people move to the town.", "bin": 1},
+          {"text": "Farmers buy cattle, which need salt too.", "bin": 1}
         ],
-        "hints": ["Does it change how much salt there is, or how many people want it?", "Scarcer or more wanted pushes a price up. Plentiful pushes it down."]
+        "hints": [
+          "Is there a different amount for sale?",
+          "Or do a different number of buyers want it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A load of salt sold for about 9 mithqals in Walata and about 27 in the king's city. How did the price change on the way?",
+        "options": [{"text": "It rose by 18 times."}, {"text": "It fell to one third."}, {"text": "It rose by 27 times."}, {"text": "It became three times as high."}],
+        "answer": 3,
+        "hints": [
+          "Which is the starting price?",
+          "How many nines are in twenty-seven?"
+        ]
       },
       {
         "type": "place",
-        "say": "Put each good on the land it came from.",
-        "items": [{ "text": "salt slabs" }, { "text": "gold dust" }, { "text": "glass and cloth" }],
-        "spots": [{ "text": "Mediterranean coast" }, { "text": "land by the Niger" }, { "text": "Sahara" }],
+        "say": "Put each good on the land that sent it.",
+        "items": [
+          {"text": "salt slabs"},
+          {"text": "gold dust"},
+          {"text": "horses and glass"}
+        ],
+        "spots": [{"text": "the Mediterranean coast"}, {"text": "land by the Niger"}, {"text": "the Sahara"}],
         "answer": [2, 1, 0],
-        "hints": ["Which one lay under the sand?", "Mali's mines were in the south, in the grassland."]
+        "hints": [
+          "Which one was dug from under the sand?",
+          "Which goods came down from the north?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why did a load of salt cost more in the king's city than in Walata, at the desert's edge?",
-        "options": [{ "text": "The salt was purer there" }, { "text": "Nobody there wanted salt" }, { "text": "It was scarcer and costlier to bring" }],
+        "say": "Gold went from 25 silver coins to 22 after the king's visit. What percent of its value did it lose?",
+        "options": [{"text": "3%"}, {"text": "12%"}, {"text": "88%"}, {"text": "22%"}],
+        "answer": 1,
+        "hints": [
+          "How many coins did it lose?",
+          "What part of the starting value is that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Al-Umari wrote about twelve years after the visit. What would best help a historian check his claim that gold was still cheap?",
+        "options": [{"text": "Price records written down in Cairo in each of those years"}, {"text": "A painting of the king with a gold ball"}, {"text": "A second person who had read al-Umari's book"}, {"text": "A modern film about Mansa Musa"}],
+        "answer": 0,
+        "hints": [
+          "Was al-Umari in Cairo when the king came?",
+          "Which source was made at the time, and is about prices?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ibn Battuta describes houses of salt, and gives one line to the enslaved people who dug it. What should a careful reader take from that?",
+        "options": [{"text": "Their work wasn't important."}, {"text": "There were only a few of them."}, {"text": "The wealth rested on forced work, and writers often said little about the workers."}, {"text": "He made them up."}],
         "answer": 2,
-        "hints": ["Was it a different kind of salt?", "Walata was nearer the mines. What does each extra week of travel add?"]
+        "hints": [
+          "Who made the trade possible?",
+          "Does a short mention tell you about the workers, or about the writer?"
+        ]
       },
-      {
-        "type": "choose",
-        "say": "The price of umbrellas jumps when it starts to rain. What changed?",
-        "options": [{ "text": "The supply shrank" }, { "text": "The demand grew" }, { "text": "The umbrellas got better" }],
-        "answer": 1,
-        "hints": ["Are there fewer umbrellas in the shop than a minute ago?", "Who wants one now that didn't before?"]
-      },
-      {
-        "type": "choose",
-        "say": "Al-Umari wrote about Mansa Musa's visit some twelve years later. How did he learn about it?",
-        "options": [{ "text": "He traveled with the king" }, { "text": "He asked people who had been there" }, { "text": "He made it up" }],
-        "answer": 1,
-        "hints": ["Was he in Cairo in 1324?", "He came later, and people were still talking."]
-      },
-      { "type": "done", "say": "You can explain a price with supply and demand.", "offscreen": "Find something in a store that costs less now than in another season. Explain why to someone at home." }
+      {"type": "done", "say": "You can explain a price with supply and demand.", "offscreen": "Find something in a store that costs less now than in another season. Explain why to someone at home."}
     ]
   }
 }

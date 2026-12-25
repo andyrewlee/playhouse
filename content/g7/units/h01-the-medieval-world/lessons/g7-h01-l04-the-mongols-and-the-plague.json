@@ -64,56 +64,89 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "In the 1300s one network of roads and sea routes joined China to Italy. What do you think moved along it?", "show": [{ "text": "silk" }, { "text": "ideas" }, { "text": "disease" }] },
       {
+        "type": "choose",
+        "say": "A message must go 3,600 miles. One horse can keep up 30 miles a day, and fresh horses make it 120. How many days do fresh horses save?",
+        "options": [{"text": "90 days"}, {"text": "30 days"}, {"text": "120 days"}, {"text": "150 days"}],
+        "answer": 0,
+        "hints": [
+          "How long does the journey take each way?",
+          "Is the question about how long it takes, or about the difference?"
+        ]
+      },
+      {
         "type": "order",
         "say": "Put these places in the order the Black Death reached them.",
-        "items": [{ "text": "Caffa, on the Black Sea" }, { "text": "Messina, in Sicily" }, { "text": "London" }, { "text": "the lands around Moscow" }],
-        "hints": ["Follow the ships, not the distance.", "It left the Black Sea for Italy. Which came last, a busy port or a land far from the sea?"]
+        "items": [
+          {"text": "Caffa, on the Black Sea"},
+          {"text": "Messina, in Sicily"},
+          {"text": "London"},
+          {"text": "The lands around Moscow"}
+        ],
+        "hints": [
+          "Which places had ships coming in from an infected port?",
+          "Which was struck last: a busy port, or a land far from the sea routes?"
+        ]
       },
       {
         "type": "choose",
-        "say": "What best explains which city was struck next?",
-        "options": [{ "text": "How near it was in a straight line" }, { "text": "How many ships and traders went there" }, { "text": "How cold it was" }],
-        "answer": 1,
-        "hints": ["What were the rats and fleas riding on?", "London was far away. What did it have plenty of?"]
-      },
-      {
-        "type": "choose",
-        "say": "Why did Mongol messengers change horses at every station?",
-        "options": [{ "text": "A fresh horse kept the message moving fast" }, { "text": "To trade horses for silk" }, { "text": "The law allowed only one ride" }],
-        "answer": 0,
-        "hints": ["What happens to a horse after a day of hard riding?", "The message mattered more than the horse. How do you keep it moving?"]
-      },
-      {
-        "type": "choose",
-        "say": "After the Black Death, workers in England could ask for higher pay. Why?",
-        "options": [{ "text": "Lords had become kinder" }, { "text": "There was less land" }, { "text": "There were fewer workers" }],
+        "say": "London is much farther from Caffa than Moscow is. Why did plague reach London first?",
+        "options": [{"text": "London was colder."}, {"text": "London had more doctors to notice it."}, {"text": "Many more ships linked London with ports that were already struck."}, {"text": "Moscow had closed its gates to everybody."}],
         "answer": 2,
-        "hints": ["Did the amount of land change?", "When something is scarce, what happens to its price? A wage is the price of work."]
+        "hints": [
+          "What did the rats and fleas ride on?",
+          "Which matters here: miles, or how often somebody goes there?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "After the plague, a third of the workers were gone, and the fields were all still there. In 1351 England passed a law to hold wages down. What does the law suggest?",
+        "options": [{"text": "Workers were asking for less."}, {"text": "Wages were rising, because workers were scarce."}, {"text": "There was too little land to work on."}, {"text": "Lords wanted to pay more."}],
+        "answer": 1,
+        "hints": [
+          "Why would anybody forbid something?",
+          "What happens to a price when a thing gets scarce?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Which use of land needs many workers, and which needs few?",
-        "bins": [{ "text": "Many workers" }, { "text": "Few workers" }],
+        "say": "In 1349 plague killed many at Wharram Percy. In 1527 the last strips were turned to grass. Sort the claims.",
+        "bins": [{"text": "Fits the evidence"}, {"text": "Doesn't fit"}],
         "items": [
-          { "text": "plowing wheat fields", "bin": 0 },
-          { "text": "grazing sheep", "bin": 1 },
-          { "text": "harvesting by hand", "bin": 0 },
-          { "text": "land left to grow wild", "bin": 1 }
+          {"text": "The plague made the village smaller.", "bin": 0},
+          {"text": "Owners later chose sheep over farming families.", "bin": 0},
+          {"text": "The village was empty by 1350.", "bin": 1},
+          {"text": "The plague had nothing to do with its shrinking.", "bin": 1}
         ],
-        "hints": ["Picture who is standing in the field.", "At one place, two shepherds watched more than a thousand sheep."]
+        "hints": [
+          "How many years lie between the two dates?",
+          "Who was still farming there until 1527?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Many Christians blamed Jews for the plague. What should have shown them it was a lie?",
-        "options": [{ "text": "Jews were dying of plague too" }, { "text": "The wells were dry" }, { "text": "Nobody was sick" }],
-        "answer": 0,
-        "hints": ["Would people poison themselves?", "The pope pointed this out in 1348. Who else was falling sick?"]
+        "say": "Why did many owners in England turn plowed land into sheep pasture?",
+        "options": [{"text": "Wheat could no longer grow there."}, {"text": "Sheep could catch the plague instead of people."}, {"text": "The law told them to."}, {"text": "Sheep needed few workers, and wool sold well."}],
+        "answer": 3,
+        "hints": [
+          "How many shepherds did one large flock need?",
+          "What was scarce, and what could be sold?"
+        ]
       },
-      { "type": "done", "say": "You can explain what moves along a road, and what changes behind it.", "offscreen": "Look at a field, a lot or a building that has changed its use. Find out what it was before, and why it changed." }
+      {
+        "type": "choose",
+        "say": "In many towns, Jews were falsely accused of causing the plague and were murdered. What did the pope point out to show that the charge was a lie?",
+        "options": [{"text": "That the wells had run dry"}, {"text": "That the plague had come from the planets"}, {"text": "That Jews were dying of the plague too"}, {"text": "That nobody had been accused before"}],
+        "answer": 2,
+        "hints": [
+          "Whom does a disease spare?",
+          "What fact doesn't fit with people causing it on purpose?"
+        ]
+      },
+      {"type": "done", "say": "You can explain what moves along a road, and what changes behind it.", "offscreen": "Look at a field, a lot or a building that has changed its use. Find out what it was before, and why it changed."}
     ]
   }
 }

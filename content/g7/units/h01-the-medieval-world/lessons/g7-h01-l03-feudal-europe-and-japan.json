@@ -64,58 +64,87 @@
     ]
   },
   "interactive": {
-    "screenMin": 7,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "You rule a valley with good land, no money and raiders on the way. How will you get people to defend it?", "show": [{ "text": "land" }, { "text": "loyalty" }] },
       {
         "type": "choose",
-        "say": "Why did lords give fighters land instead of wages?",
-        "options": [{ "text": "Land was worthless" }, { "text": "Fighters didn't like money" }, { "text": "They had plenty of land and little cash" }],
-        "answer": 2,
-        "hints": ["What did a lord have a lot of?", "Horses and armor are costly. What could pay for them year after year?"]
+        "say": "A lord has wide lands and hardly any cash. Why does giving land to a fighter solve his problem year after year?",
+        "options": [{"text": "Land can be taken back every evening."}, {"text": "The land goes on paying for the fighter's horses and armor."}, {"text": "Fighters like farming more than fighting."}, {"text": "Land was worth nothing at that time."}],
+        "answer": 1,
+        "hints": [
+          "What does a horse need every winter?",
+          "Which would run out: a purse of coins, or a harvest?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Feudal Europe or feudal Japan?",
-        "bins": [{ "text": "Europe" }, { "text": "Japan" }],
+        "say": "Where does each clue belong?",
+        "bins": [{"text": "Europe"}, {"text": "Japan"}, {"text": "Both"}],
         "items": [
-          { "text": "a shogun gives the orders", "bin": 1 },
-          { "text": "the pope stands up to kings", "bin": 0 },
-          { "text": "rice in flooded fields", "bin": 1 },
-          { "text": "oaths sworn on saints' relics", "bin": 0 }
+          {"text": "A pope who can stand up to kings", "bin": 0},
+          {"text": "Oaths sworn on the relics of saints", "bin": 0},
+          {"text": "An emperor who reigns while a general rules", "bin": 1},
+          {"text": "Rice in flooded fields between mountains", "bin": 1},
+          {"text": "Farmers who hand over a share of the harvest", "bin": 2},
+          {"text": "Religious houses that own large estates", "bin": 2}
         ],
-        "hints": ["Which place was Christian?", "One place had an emperor who reigned while a general ruled."]
+        "hints": [
+          "Whose church had a pope?",
+          "Which clues would be true at both ends of the world?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which was true of a serf?",
-        "options": [{ "text": "They could not leave without permission" }, { "text": "They were free to move to a city" }, { "text": "They owned the lord's fields" }],
+        "say": "How was a serf different from an enslaved person?",
+        "options": [{"text": "A serf could move to town whenever they liked."}, {"text": "A serf owned the lord's fields."}, {"text": "There was no difference at all."}, {"text": "A serf usually couldn't be sold away, but couldn't leave without permission."}],
+        "answer": 3,
+        "hints": [
+          "Could a serf be parted from the land?",
+          "Could a serf choose to go?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Suenaga fought bravely, but no official had written it down. Why did he sell his horses to reach the shogun's headquarters?",
+        "options": [{"text": "He wanted to leave the shogun's service."}, {"text": "He was ordered to pay a fine."}, {"text": "Only deeds that were reported earned a reward, and he lived on rewards."}, {"text": "He wanted to see the city."}],
+        "answer": 2,
+        "hints": [
+          "What did the shogun owe a samurai who served?",
+          "What good is a brave act if nobody knows of it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Japan and Europe grew similar bargains with no contact. What is the best explanation?",
+        "options": [{"text": "Both had weak central rule and little cash, and needed mounted fighters."}, {"text": "Travelers must have carried the idea in secret."}, {"text": "All people everywhere live the same way."}, {"text": "It was a coincidence with no cause."}],
         "answer": 0,
-        "hints": ["Who decided where a serf lived and worked?", "Serfs were bound to something. What was it?"]
-      },
-      {
-        "type": "place",
-        "say": "Who would you turn to? Put each need with the group that dealt with it.",
-        "items": [{ "text": "A neighbor took my field" }, { "text": "I want to bury my father" }, { "text": "I want to learn to make shoes" }],
-        "spots": [{ "text": "the guild" }, { "text": "the lord's court" }, { "text": "the church or temple" }],
-        "answer": [1, 2, 0],
-        "hints": ["Which group judged quarrels?", "Guilds were about crafts. Religious houses were about birth, death and prayer."]
+        "hints": [
+          "What problem did rulers in both places have?",
+          "If two people who never met both build a fence, what do they share?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Japan and Europe had similar bargains but no contact. What is the best explanation?",
-        "options": [{ "text": "One of them must have copied" }, { "text": "Both faced similar problems" }, { "text": "It was only luck" }],
+        "say": "The Mongols were beaten, but there was no new land to hand out. Why was that dangerous for the shogun?",
+        "options": [{"text": "The land would have been too wet to farm."}, {"text": "The farmers would have had to pay less."}, {"text": "The emperor would have lost his throne."}, {"text": "Fighters who got no reward had less reason to stay loyal."}],
+        "answer": 3,
+        "hints": [
+          "What were the two sides of the bargain?",
+          "If one side stops giving, what may the other do?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is fair to a craft guild?",
+        "options": [{"text": "It only helped people, by checking quality."}, {"text": "It trained workers and checked quality, and it also decided who could open a shop."}, {"text": "It only harmed people, by keeping them out."}, {"text": "It was a kind of church."}],
         "answer": 1,
-        "hints": ["What did rulers in both places lack?", "Two people who never met can both think of an umbrella. Why?"]
+        "hints": [
+          "What did a buyer gain from a guild?",
+          "What if you made good shoes but weren't a member?"
+        ]
       },
-      {
-        "type": "choose",
-        "say": "The shogun has no new land left to give to his fighters. What is likely to happen?",
-        "options": [{ "text": "Their loyalty weakens" }, { "text": "They pay him instead" }, { "text": "Nothing changes" }],
-        "answer": 0,
-        "hints": ["What was the fighters' side of the bargain in return for?", "If one side stops paying, how long does the other keep its promise?"]
-      },
-      { "type": "done", "say": "You can compare two feudal worlds and say why they were alike.", "offscreen": "Find a promise in your own life where each side gives something. Is it a fair one?" }
+      {"type": "done", "say": "You can compare two feudal worlds and say why they were alike.", "offscreen": "Find a promise in your own life where each side gives something. Is it a fair one?"}
     ]
   }
 }
