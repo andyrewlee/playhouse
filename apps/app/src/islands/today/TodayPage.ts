@@ -43,6 +43,7 @@ import {
 	type Attempt,
 	type MasteryState,
 } from "../../engine/mastery"
+import { STATUS_ORDER } from "../../engine/progress"
 import { dueWithCredit } from "../../engine/review"
 import { DAILY_CAP_MIN, LESSON_CAP_MIN } from "../../engine/screentime"
 import { toggleHoliday } from "../../parent/goal"
@@ -61,6 +62,7 @@ import {
 	yearLessons,
 	daysOffAhead,
 	hasScreens,
+	reachedBefore,
 	schoolDay,
 	schoolWeek,
 	stepPath,
@@ -68,14 +70,25 @@ import {
 	type SchoolDay,
 } from "../../parent/year"
 import { levelForAge, setupAges } from "../../parent/placement"
+import { lookCheck, lookOf, looksUp, skipLooks } from "../../parent/quickLooks"
 import { askAgainToday, type AskAgain } from "../../parent/questions"
 import { reviewGame, reviewedOn } from "../../parent/review"
 import { stepBacks } from "../../parent/stepback"
 import { placedFrom } from "../../parent/strands"
 import { setupOf, skipSetup, withSetup } from "../../state/setup"
-import { Attempts, Log, Played, ProgressNotes, SelfChecks, Settings, ToggleLog } from "../atoms"
+import {
+	Attempts,
+	Log,
+	Played,
+	ProgressNotes,
+	RecordCheck,
+	SelfChecks,
+	Settings,
+	ToggleLog,
+} from "../atoms"
 import { GrownUpWeek } from "../shared/GrownUpWeek"
-import { SlowReading } from "../shared/SlowReading"
+import { QuickLooks } from "../shared/QuickLooks"
+import { SlowNotes } from "../shared/SlowNotes"
 import { StepBackList } from "../shared/StepBack"
 import { sx } from "../sx"
 
@@ -86,6 +99,8 @@ export const TodayPageMessage = UiSchema.TaggedEnum({
 	ClickedSchoolOn: { days: Schema.Array(Schema.String) },
 	ClickedPage: { path: Schema.String },
 	ToggledDone: { key: Schema.String, minutes: Schema.Finite },
+	MarkedLook: { look: Schema.String, status: Schema.Literals(STATUS_ORDER) },
+	ClickedSkipLooks: { looks: Schema.Array(Schema.String) },
 })
 
 type TodayPageMessage = typeof TodayPageMessage.Type
@@ -304,6 +319,11 @@ export const TodayPageNoDeps = Html.component({
 		ClickedPage: ($, { path }) => $.emit(TodayPageEvents.RequestedPage({ path })),
 		ToggledDone: ($, { key, minutes }) =>
 			$.run(ToggleLog.set({ day: dayOf($.props.now), key, minutes })),
+		MarkedLook: ($, { look: id, status }) => {
+			const look = lookOf(id)
+			return look ? $.run(RecordCheck.set({ ...lookCheck(look), status })) : $
+		},
+		ClickedSkipLooks: ($, { looks }) => $.run(Settings.set(skipLooks($.reads.settings, looks))),
 	},
 	view: (h) => {
 		const { settings, attempts, played, selfChecks, log } = h.reads
@@ -343,7 +363,12 @@ export const TodayPageNoDeps = Html.component({
 					).attr("role", "note")
 				: null,
 
-			SlowReading(h, h.reads.progress, level),
+			SlowNotes(
+				h,
+				h.reads.progress,
+				{ reading: setup.subjects?.english ?? level, math: setup.subjects?.math ?? level },
+				(look) => TodayPageMessage.MarkedLook({ look: look.id, status: "emerging" }),
+			),
 			// Halfway through Grade 8 there is still time to choose what comes next.
 			level === "g8" && g.total > 0 && g.done * 5 >= g.total * 2
 				? sx(h.div, undefined, ps.header).children(
@@ -373,6 +398,18 @@ export const TodayPageNoDeps = Html.component({
 				'Tears, a sick day or "I\'m not doing it"? ',
 				h.a.attr("href", "#/help?at=help-stuck").children("What to do on a hard day"),
 			),
+			daysOffOf(settings)[today] === undefined
+				? QuickLooks(h, {
+						looks: looksUp(
+							reachedBefore(family, day.tracks, today),
+							{ progress: h.reads.progress, settings },
+							today,
+						),
+						progress: h.reads.progress,
+						onMark: (look, status) => TodayPageMessage.MarkedLook({ look: look.id, status }),
+						onSkip: (looks) => TodayPageMessage.ClickedSkipLooks({ looks: looks.map((l) => l.id) }),
+					})
+				: null,
 			Tonight(h, day, name),
 
 			sx(h.section, undefined, ps.card, styles.alsoCard)

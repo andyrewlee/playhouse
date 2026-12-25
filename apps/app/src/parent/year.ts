@@ -4,6 +4,7 @@
  */
 import {
 	childOf,
+	childStarts,
 	childTracks,
 	daysOffOf,
 	doneKeys,
@@ -12,6 +13,7 @@ import {
 	schoolWeekOf,
 	stepName,
 	SUBJECTS_APART,
+	ticked,
 	type Child,
 	type CourseLesson,
 	type CourseLevel,
@@ -154,6 +156,39 @@ export const touchedBefore = (
 /** Today's list, what to do now, what could come next and what to read tonight. */
 export const schoolDay = (family: Family, today: string): SchoolDay =>
 	schoolDayOf(levelFor(family), childFor(family), today)
+
+/** How far a family is through a track. */
+export interface Reached {
+	readonly track: Track
+	/** The step after the furthest one done, counted from 0; where the family started, before any. */
+	readonly position: number
+	/** Something in it is done. */
+	readonly begun: boolean
+}
+
+/** How far each track had come when `today` began, so what hangs on it stays put all day. */
+export function reachedBefore(
+	family: Family,
+	tracks: readonly Track[],
+	today: string,
+): readonly Reached[] {
+	const child = childFor(family)
+	const starts = childStarts(child, tracks)
+	const done = doneKeys(
+		tracks,
+		ticked(family.log).filter((e) => e.day < today),
+		child.touchedBefore(today),
+	)
+	return tracks.map((track) => {
+		const start = track.steps.findIndex((s) => s.lessonId === starts[track.id])
+		const furthest = track.steps.findLastIndex((s) => done.has(s.key))
+		return {
+			track,
+			position: Math.max(0, starts[track.id] ? start : 0, furthest + 1),
+			begun: furthest >= 0,
+		}
+	})
+}
 
 /** What the child's home offers first: today's next lesson with something on screen. */
 export function nextOnScreen(day: SchoolDay): Step | undefined {

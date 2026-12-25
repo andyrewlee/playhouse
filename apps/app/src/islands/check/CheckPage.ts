@@ -29,7 +29,7 @@ import { ProgressNotes, RecordCheck } from "../atoms"
 import { NotFoundView } from "../course/NotFoundPage"
 import { Crumbs } from "../shared/Crumbs"
 import { Inline } from "../shared/Markdown"
-import { SlowReading } from "../shared/SlowReading"
+import { SlowNotes } from "../shared/SlowNotes"
 import { CheckGuide, Codes } from "../shared/TeachersEdition"
 import { sx } from "../sx"
 
@@ -229,7 +229,7 @@ export const CheckPage = Html.component({
 						}),
 					)
 				: sx(h.div, undefined, styles.list).children(items.map(row)),
-			SlowReading(h, progress, level.id),
+			SlowNotes(h, progress, { reading: level.id, math: level.id }),
 			sx(h.div, undefined, ps.homeLinks).children(
 				Button(h)
 					.on("click", CheckPageMessage.ClickedPage({ path: back }))

@@ -17,6 +17,9 @@ const IN_A_ROW: Partial<Record<LevelId, number>> = { k3: 2, g1: 1, g2: 1, g3: 1,
 /** The guide's heading. */
 export const SLOW_READING_HEADING = "When reading is slow to come"
 
+/** The same guide for math, in Kindergarten to Grade 2. A quick look points to it (parent/quickLooks.ts). */
+export const SLOW_MATH_HEADING = "When math is slow to come"
+
 /** Fewer answers than this in a unit say too little. */
 const ENOUGH = 5
 
