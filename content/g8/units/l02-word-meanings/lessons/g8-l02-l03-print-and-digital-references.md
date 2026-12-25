@@ -18,7 +18,7 @@ About 12 minutes.
   - **culture** (noun) KUHL-cher: 1. the arts, customs, beliefs and ways of life of a group of people. 2. *Biology*: bacteria or cells grown in a lab for study. 3. interest in and knowledge of art, music and books.
   - **brief** (adjective) BREEF: 1. lasting a short time. 2. using few words. (noun) *Law*: a written document that gives a lawyer's argument to a court. (verb) to give someone the important information they need, especially before a task.
 - A thesaurus card: **look** (verb): *glance*, look quickly; *gaze*, look steadily for a long time, often with wonder; *peer*, look closely at something hard to see; *glare*, look angrily; *scrutinize*, examine very closely and carefully.
-- Three pair cards: **invalid** (adjective, in-VAL-id: not acceptable) and (noun, IN-vuh-lid: a person made weak by long illness, an older word); **converse** (verb, kuhn-VURS: to talk) and (noun, KON-vurs: the opposite); **digest** (noun, DY-jest: a short summary) and (verb, dy-JEST: to break down food).
+- Three pair cards: **minute** (noun, MIN-it: sixty seconds) and (adjective, my-NOOT: very small); **converse** (verb, kuhn-VURS: to talk) and (noun, KON-vurs: the opposite); **digest** (noun, DY-jest: a short summary) and (verb, dy-JEST: to break down food).
 - Stack three books on the table: the dictionary, a thesaurus if you have one, and your child's science or history textbook open to its glossary. A tablet or computer with an online dictionary is a bonus.
 
 ## Questions to ask
@@ -49,11 +49,11 @@ About 12 minutes.
 
 ### Step 3. Say it two ways: the stress switch (8 min)
 
-**Do:** Back to the entrance wonder: say "The main entrance is locked" and "The fireworks will entrance the little kids." Your child claps the stressed syllable. Then, with the pair cards, you say "The coupon was invalid," "The friends converse every Sunday" and "The paper prints a digest of the news." Your child names each job, says the word right and gives the meaning.
+**Do:** Back to the entrance wonder: say "The main entrance is locked" and "The fireworks will entrance the little kids." Your child claps the stressed syllable. Then, with the pair cards, you say "The crack in the cup was minute," "The friends converse every Sunday" and "The paper prints a digest of the news." Your child names each job, says the word right and gives the meaning.
 
 **Say:** "Often the noun stresses the front and the verb the back. That's a pattern, not a law."
 
-**Your child:** "The coupon one describes: in-VAL-id. Converse with friends is a verb: kuhn-VURS." If they say IN-vuh-lid for the coupon, ask, "Is the coupon a person who's been ill?" A dated label in an entry means: don't use it in your own writing.
+**Your child:** "The crack one describes: my-NOOT, very small. Converse with friends is a verb: kuhn-VURS." If they say MIN-it for the crack, ask, "Is the crack sixty seconds long?"
 
 ### Step 4. Pick the label: culture and brief (7 min)
 
@@ -85,7 +85,7 @@ The entries and the thesaurus card are printed on the page. Your child answers e
 
 1. The museum's grand entrance has two stone lions beside it. How do you say entrance, and what part of speech is it?
 2. The singer's voice will entrance the crowd. How do you say entrance, and what does it mean here?
-3. The ticket was invalid because the date had passed. How do you say invalid, what part of speech is it, and what does it mean?
+3. The crack in the vase was so minute that nobody noticed it. How do you say minute, what part of speech is it, and what does it mean?
 4. Historians attribute the city's growth to its busy harbor. How do you say attribute, and what does it mean here?
 5. Grandma loves learning about the culture of the village where her parents grew up. Which meaning of culture fits?
 6. The captain will brief the crew before takeoff. What part of speech is brief, and what does it mean here?
@@ -94,7 +94,7 @@ The entries and the thesaurus card are printed on the page. Your child answers e
 9. Which reference would you open first for each job? a) what igneous means in your Earth science chapter b) how to say hyperbole c) a more exact word than big for a story about a huge storm
 10. You search for the meaning of tariff. Result 1 says Sponsored and sells travel insurance. Result 2 is a page where anyone can post definitions. Result 3 is a dictionary from a known publisher with a respelling and examples. Which do you use, and why?
 
-**Answer key:** 1. EN-truhns, noun (a way in) 2. en-TRANS, a verb, to fill with wonder and delight 3. in-VAL-id, an adjective, not acceptable or not officially correct 4. uh-TRIB-yoot, to say that the growth was caused by the harbor 5. meaning 1, the customs, beliefs and way of life of a group of people 6. a verb; to give someone the important information they need 7. gazed (looked steadily for a long time) 8. scrutinized (examined very closely and carefully) 9. a) the textbook glossary b) a general dictionary (hy-PUR-buh-lee) c) a thesaurus, then check the chosen word in a dictionary 10. Result 3, because a known publisher's dictionary is checked by experts and shows the pronunciation and part of speech; a tariff is a tax on goods brought in from another country.
+**Answer key:** 1. EN-truhns, noun (a way in) 2. en-TRANS, a verb, to fill with wonder and delight 3. my-NOOT, an adjective, very small 4. uh-TRIB-yoot, to say that the growth was caused by the harbor 5. meaning 1, the customs, beliefs and way of life of a group of people 6. a verb; to give someone the important information they need 7. gazed (looked steadily for a long time) 8. scrutinized (examined very closely and carefully) 9. a) the textbook glossary b) a general dictionary (hy-PUR-buh-lee) c) a thesaurus, then check the chosen word in a dictionary 10. Result 3, because a known publisher's dictionary is checked by experts and shows the pronunciation and part of speech; a tariff is a tax on goods brought in from another country.
 
 The app game (about 9 minutes) plays respellings aloud. Your child decides noun or verb out loud first, then claps the stress before choosing.
 
@@ -145,7 +145,7 @@ Fold paper into three columns: Job, Print, Online. List jobs: find a word fast; 
 
 ### Stress switch (8 min)
 
-**You need:** index cards with stress-switching words (attribute, entrance, converse, digest, invalid, project, contest, produce, rebel, conflict) and a dictionary
+**You need:** index cards with stress-switching words (attribute, entrance, converse, digest, minute, project, contest, produce, rebel, conflict) and a dictionary
 
 On your turn, draw a card and say a sentence with the word. You choose: say it with the stress its job needs, or bluff with the wrong stress on purpose. The listener says "true" or "switch". A caught bluff or a correct "true" gives the listener a point; a wrong call gives you the point. Check any argument in the dictionary. First to 8 wins. The sneakiest sentences use both forms at once: "The farm will produce fresh produce."
 

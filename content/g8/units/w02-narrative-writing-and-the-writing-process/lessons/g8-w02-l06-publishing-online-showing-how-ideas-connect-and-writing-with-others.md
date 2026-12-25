@@ -63,7 +63,7 @@ About 15 minutes, plus 10 minutes once to set up the shared document.
 
 ### Step 5. Lay out: the long and the short (7 min)
 
-**Do:** On the floor, your child lays the unit story's pieces in order: the plan, the first draft, the revised draft, the edited draft and the published copy. Beside them, they fan out the quick write notebook pages. Your child chooses a reader for the finished story, and you send it privately, printed or from your email, after a last privacy check.
+**Do:** On a big table or the floor, your child lays the unit story's pieces in order: the plan, the first draft, the revised draft, the edited draft and the published copy. Beside them, they fan out the quick write notebook pages. Your child chooses a reader for the finished story, and you send it privately, printed or from your email, after a last privacy check.
 
 **Say:** "Which pieces took one sitting, and which took weeks? Who was each one for?"
 

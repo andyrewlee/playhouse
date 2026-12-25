@@ -22,7 +22,7 @@ About 12 minutes.
 
 - **Warm-up:** "Crept, slunk, tiptoed, stomped. Which one doesn't belong, and why? Can you make a case for a different one?"
 - **Ask, don't tell:** "Which verb in your sentence does the most work? Why did you put the short sentence right there?" "Kai compares the swarm to a kitchen before a holiday. Why not to a monster? What does that comparison say about Kai?"
-- **If your child is stuck:** "What exactly? How exactly? Show me with your body." For sensory language: "If you stood right there, what would you hear first? What would your hands feel?" For a quick write: "Who is this for, and what do they need to know?"
+- **If your child is stuck:** "What exactly? How exactly? Act it out for me." For sensory language: "If you stood right there, what would you hear first? What would your hands feel?" For a quick write: "Who is this for, and what do they need to know?"
 - **When they get it right:** "What does that detail tell the reader besides what the place looks like?"
 - **Come back to it:** During a game on TV, ask "Which verbs did the announcer use? Did the sentences get faster when the play did?" A week later, open the quick write notebook and ask "Which of these could grow into something longer? What will happen if you add a character?"
 
@@ -38,11 +38,11 @@ About 12 minutes.
 
 ### Step 2. Act: the dog crosses the yard (6 min)
 
-**Do:** Say "The dog went across the yard." Your child acts it out across the room three times: as an old dog, a guilty dog and a dog that smells bacon. You name a verb for each (limped, slunk, charged). Then swap: you act "She walked slowly and sadly to the door," and your child names one verb that replaces all three words.
+**Do:** Say "The dog went across the yard." Your child acts it out three times, across the room or with two fingers across the table: as an old dog, a guilty dog and a dog that smells bacon. You name a verb for each (limped, slunk, charged). Then swap: you act "She walked slowly and sadly to the door," and your child names one verb that replaces all three words.
 
-**Say:** "Which verb did your body just do? Can one verb do the work of 'walked slowly and sadly'?"
+**Say:** "Which verb was that? Can one verb do the work of 'walked slowly and sadly'?"
 
-**Your child:** Finds trudged or dragged herself. The common slip is reaching for a fancy word, like "perambulated". Ask "Would anyone in your story say that? Did your body do that?" Precise means exact, not fancy.
+**Your child:** Finds trudged or dragged herself. The common slip is reaching for a fancy word, like "perambulated". Ask "Would anyone in your story say that? Is that what the dog did?" Precise means exact, not fancy.
 
 ### Step 3. Rewrite: make the sentence as fast as the play (8 min)
 
