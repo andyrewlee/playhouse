@@ -54,13 +54,13 @@ About 8 minutes if you print the cards, 10 if you write them.
 
 **Do:** Switch to the second rule, 7x. Ask your child to feed in 4, 6 and 10 (28, 42, 70) and start a new table.
 
-**Say:** "Look down the y row. What is it going up by? Is that the rule?"
+**Say:** "Look along the y row. What is it going up by? Is that the rule?"
 
 **Your child:** "Up by 14, then 28. That's weird." Ask "What did x go up by?" The x values skipped, so the jumps aren't the rule.
 
 **Do:** Put a sticky note with y ÷ x under each pair: 7, 7, 7. Your child writes y = 7x.
 
-**Tip:** Looking down the y row only shows the multiplier when x goes up by 1 each time. Testing each pair on its own always works.
+**Tip:** Looking along the y row only shows the multiplier when x goes up by 1 each time. Testing each pair on its own always works.
 
 ### Step 4. Box three: a take-away rule (6 min)
 
@@ -117,7 +117,7 @@ The app game for this lesson is a rule box on screen (about 9 minutes): your chi
 
 ## If your child needs more support
 
-- Run the rule box with x going 1, 2, 3, 4 in order for a few days, so the pattern down the y row is easy to see.
+- Run the rule box with x going 1, 2, 3, 4 in order for a few days, so the pattern along the y row is easy to see.
 - Give two sticky notes for every row, "y ÷ x = ?" and "y − x = ?". Your child fills in both and circles the one that stays the same.
 - Let your child use a calculator for the tests, so the work is about the pattern.
 
@@ -144,7 +144,7 @@ Tell your child the box should compute y = 3x but may have a bug. Secretly run i
 ## Common mistakes and fixes
 
 - **Trusting the first row.** Two different rules can agree on one row, like times 6 and plus 10 at 2. Make "test every row" a habit: a check or a cross under each row, every time.
-- **Looking down the y row when x skips (4, 6, 10 gives 28, 42, 70, jumps of 14 and 28).** Test each pair on its own: what turns this x into this y?
+- **Looking along the y row when x skips (4, 6, 10 gives 28, 42, 70, jumps of 14 and 28).** Test each pair on its own: what turns this x into this y?
 - **Writing the constant on the wrong variable (x = 7y).** Test one row: if x = 2 and y = 14, is 2 = 7 × 14? Keep y, the dependent variable, alone on one side.
 - **Mixing up the tests.** y ÷ x the same: a times rule (y = kx). y − x the same: a plus rule (y = x + k). x + y the same: a take-away rule (y = k − x).
 - **Undoing a rule the wrong way (60 came out of x + 15, so 75 went in).** Push the answer back through the box: 75 + 15 is 90, not 60.

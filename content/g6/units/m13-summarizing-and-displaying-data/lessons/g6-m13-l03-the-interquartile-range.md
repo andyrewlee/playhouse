@@ -64,11 +64,11 @@ About 5 minutes.
 
 ### Step 4. Sneak: one wild catch (7 min)
 
-**Say:** "Let's redo your 9th catch." Start talking about dinner, and drop the ruler mid-sentence.
+**Say:** "One more catch, just to see what happens." Start talking about dinner, and drop the ruler mid-sentence.
 
 **Your child:** Probably a late grab near the end, like 29 cm, or a miss (count a miss as 30). Groans are welcome.
 
-**Say:** "Swap your 16 for this catch. Before you work anything out: which will change more, the range or the IQR?"
+**Say:** "Swap your highest number, the 16, for this catch. Before you work anything out: which will change more, the range or the IQR?"
 
 **Your child:** Often "Both, a lot." Then they check: "The range is 29 − 9 = 20 now. The upper half is 13, 14, 15, 29, so Q3 is still 14.5 and the IQR is still 4."
 

@@ -59,9 +59,9 @@ About 9 minutes if you print the cards, 10 if you write them.
 
 ### Step 4. Agree: the order everyone uses (10 min)
 
-**Do:** Put the order card on the table. Show 4 + 3 × 2³. Before working anything out, your child highlights the operations in the order they will do them: exponent in one color, multiply and divide in a second, add and subtract in a third. Then they rewrite the expression after each step.
+**Do:** Put the order card on the table. Show 4 + 3 × 2³. Before working anything out, your child writes a small number over each operation in the order they will do them: 1 for the exponent, 2 for multiply and divide, 3 for add and subtract. A color for each number helps some children too. Then they rewrite the expression after each step.
 
-**Your child:** "2³ is 8, so 4 + 3 × 8, then 4 + 24, then 28." A common wrong answer is 7 × 8 = 56 (adding first). Ask "Which color comes last on the card?"
+**Your child:** "2³ is 8, so 4 + 3 × 8, then 4 + 24, then 28." A common wrong answer is 7 × 8 = 56 (adding first). Ask "Which step comes last on the card?"
 
 **Do:** Do 48 ÷ 2² × 3 the same way.
 
@@ -106,7 +106,7 @@ The app game (about 9 minutes) has your child put steps in order and catch squar
 
 ## If your child needs more support
 
-- Use the three highlighter colors on every expression for a few days, and work the colors in order.
+- Write the small 1, 2 and 3 over the operations in every expression for a few days, and work them in order.
 - Start with only two operations (5 × 2², 3 + 2⁴), and build each one with pennies before working it on paper.
 - Have your child point to the step on the order card before writing each new line.
 

@@ -59,11 +59,11 @@
     "worksheets": [
       {
         "title": "Graphing two variables",
-        "instructions_parent": "Your child fills in the tables, then graphs both on the one grid under problem 2, the second line in another color. They label both axes with the variable names every time.",
+        "instructions_parent": "Your child fills in the tables, then graphs both on the one grid under problem 2 and writes each name at the end of its line. They label both axes with the variable names every time.",
         "items": [
           {"type": "problem", "text": "Nia earns $2 for each bag of leaves raked: y = 2x, where x is the bags. Make a table for x = 0, 1, 2, 3, 4, 5.", "answer": "none", "visual": {"kind": "table", "rows": [["x", "0", "1", "2", "3", "4", "5"], ["y", "", "", "", "", "", ""]], "min_cell": 0.6}},
           {"type": "problem", "text": "Graph your table from problem 1.", "answer": "none", "visual": {"kind": "coordinate", "size": 12}},
-          {"type": "problem", "text": "Tavita already has $3 and earns $1 for each bag: y = x + 3. Make a table for x = 0, 1, 2, 3, 4, 5, and graph it on the same axes in another color.", "answer": "none", "visual": {"kind": "table", "rows": [["x", "0", "1", "2", "3", "4", "5"], ["y", "", "", "", "", "", ""]], "min_cell": 0.6}},
+          {"type": "problem", "text": "Tavita already has $3 and earns $1 for each bag: y = x + 3. Make a table for x = 0, 1, 2, 3, 4, 5, and graph it on the same axes. Write each name at the end of its line.", "answer": "none", "visual": {"kind": "table", "rows": [["x", "0", "1", "2", "3", "4", "5"], ["y", "", "", "", "", "", ""]], "min_cell": 0.6}},
           {"type": "problem", "text": "Where does each graph cross the vertical axis?", "answer": "lines", "lines": 1},
           {"type": "problem", "text": "Which graph is steeper?", "answer": "box"},
           {"type": "problem", "text": "The two graphs meet at one point. Which point is it? Find it in both tables.", "answer": "box"},

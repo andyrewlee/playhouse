@@ -46,7 +46,7 @@
       "id": "g6-m13-l03-c3",
       "prompt": "Draw two box plots on one number line: Class A's quiz scores (least 6, Q1 11, median 13, Q3 14, greatest 18) and Class B's (least 4, Q1 7, median 13, Q3 16, greatest 19). Say: 'Which class's middle half varies more? Use the IQR to convince me.'",
       "lookFor": "Class B: its IQR is 16 − 7 = 9, while Class A's is 14 − 11 = 3. The medians are the same, 13, but the middle half of Class B's scores are spread three times as wide.",
-      "ifNotYet": "Shade each box in a different color and ask 'Which box is wider? By how much?' Compare one pair of box plots a day for a week.",
+      "ifNotYet": "Write A and B inside the two boxes and ask 'Which box is wider? By how much?' Compare one pair of box plots a day for a week.",
       "standards": ["6.SP.B.5.c"],
       "milestone": "Compares IQRs with numbers and says what they mean."
     }

@@ -67,9 +67,9 @@ About 10 minutes.
 
 ### Step 5. Shade: 0.3² on a hundred grid (6 min)
 
-**Do:** On a 10 by 10 square, your child shades 3 columns in one color (that is 0.3 of the square), then shades 3 rows of those columns in the other color.
+**Do:** On a 10 by 10 square, your child shades 3 columns with stripes going up (that is 0.3 of the square), then shades 3 rows of those columns with stripes going across.
 
-**Say:** "The double-shaded part is 0.3 of 0.3. How many little squares out of 100?"
+**Say:** "The crisscross part is 0.3 of 0.3. How many little squares out of 100?"
 
 **Your child:** "9, so 0.09." The usual wrong answer is 0.9 or 0.6. Point to the 9 little squares: "Is that 90 squares? Is it 0.3 times 2?"
 

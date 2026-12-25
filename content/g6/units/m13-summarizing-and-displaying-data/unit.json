@@ -114,7 +114,7 @@
       "id": "g6-m13-check-14",
       "prompt": "Draw a box plot of bus ride times: least 12, Q1 18, median 22, Q3 30, greatest 45 minutes. Say: 'About what fraction of the rides took more than 30 minutes? From 18 to 30 minutes? Which quarter of the data is the most spread out?'",
       "lookFor": "About a quarter took more than 30 minutes, and about half took 18 to 30 minutes. The top quarter, from 30 to 45 minutes, is the most spread out (15 minutes wide), though it holds about the same number of rides as each other quarter.",
-      "ifNotYet": "Revisit g6-m13-l02. Shade the four parts of the box plot in four colors and say 'a quarter' for each one. Read one box plot a day for a week, then ask again.",
+      "ifNotYet": "Revisit g6-m13-l02. Write 1/4 in each of the four parts of the box plot, long or short, and say 'a quarter' for each one. Read one box plot a day for a week, then ask again.",
       "standards": ["6.SP.B.4"],
       "lessons": ["g6-m13-l02"]
     },
@@ -122,7 +122,7 @@
       "id": "g6-m13-check-m1",
       "prompt": "Write the number of texts 10 friends sent yesterday: 5, 8, 10, 12, 12, 14, 15, 18, 20, 96. Say: 'Draw a box plot. Then decide whether to summarize this data with the mean and the MAD or with the median and the IQR, and convince me.'",
       "lookFor": "Least 5, Q1 10, median 13, Q3 18, greatest 96: a box from 10 to 18 with a line at 13 and a very long right whisker to 96. The median (13 texts) and the IQR (8 texts), because the 96 is an outlier: it pulls the mean up to 210 ÷ 10 = 21 texts, more than 9 of the 10 friends sent. Does your child use the box plot's long whisker as evidence for the choice?",
-      "ifNotYet": "Revisit g6-m13-l02 and g6-m13-l06. For a week, draw one box plot a day of data with an outlier and mark the mean on it in another color, then ask 'Which number is in the middle of most of the data?' Then try the item again.",
+      "ifNotYet": "Revisit g6-m13-l02 and g6-m13-l06. For a week, draw one box plot a day of data with an outlier and mark the mean on it with a small M, then ask 'Which number is in the middle of most of the data?' Then try the item again.",
       "standards": ["6.SP.B.4", "6.SP.B.5.d", "MP3"],
       "lessons": ["g6-m13-l02", "g6-m13-l06"]
     },

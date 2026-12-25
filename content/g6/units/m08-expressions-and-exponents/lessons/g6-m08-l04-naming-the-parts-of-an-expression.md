@@ -164,7 +164,7 @@ Take turns making riddles: "I have three terms. My constant is 6. My first term 
 
 **You need:** 12 index cards with expressions (such as 3x + 7, y + 9, 2(a + 5), 4a − b + 1, 7xy, (n + 6)/3, 5 + 6m, x + y + z + 4, 8(m − 2) + m, 9k, 10 − 2p, 6(c + d)), a timer
 
-Spread the cards face up. Players take turns as the caller. The caller names a clue: "coefficient 1", "four terms", "a product", "constant 4", "a quotient". The other player has 10 seconds to snatch a card that fits and say why. A right snatch keeps the card. A wrong snatch gives the caller the card instead. The snatcher can also say "none": if they're right, they take any card they like; if a card did fit, the caller takes it. When the cards run out, the player holding the most wins.
+Spread the cards face up. Players take turns as the caller. The caller names a clue: "coefficient 1", "four terms", "a product", "constant 4", "a quotient". The other player has 10 seconds (or as long as they like, if you agree to play without the timer) to snatch a card that fits and say why. A right snatch keeps the card. A wrong snatch gives the caller the card instead. The snatcher can also say "none": if they're right, they take any card they like; if a card did fit, the caller takes it. When the cards run out, the player holding the most wins.
 
 ## Connect to life
 

@@ -30,7 +30,7 @@
       "id": "g6-m13-l06-c1",
       "prompt": "Write 10 kids' weekly allowances in dollars: 5, 5, 6, 8, 8, 10, 10, 10, 12, 56. Say: 'Find the mean and the median. Which better describes a typical allowance? Which measure of variation would you report with it?'",
       "lookFor": "Mean 130 ÷ 10 = 13 dollars, median 9 dollars (halfway between 8 and 10). The median, because the 56 pulls the mean above 9 of the 10 values. Report the IQR (Q1 6, Q3 10, IQR 4 dollars) with it, since the MAD is pulled up by the 56 too.",
-      "ifNotYet": "Make a dot plot and mark the mean and the median with two colors. Ask 'How many kids get more than the mean? Is that typical?' Work through one data set with an outlier a day for a week.",
+      "ifNotYet": "Make a dot plot and write the words mean and median where each one falls. Ask 'How many kids get more than the mean? Is that typical?' Work through one data set with an outlier a day for a week.",
       "standards": ["6.SP.B.5.d", "MP3"],
       "milestone": "Picks the median and the IQR and defends the choice with the outlier."
     },

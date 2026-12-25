@@ -30,7 +30,7 @@
       "id": "g6-m08-l02-c1",
       "prompt": "Write 2 + 3 × 4² on paper. Say: 'Evaluate this. Rewrite the expression after every step.'",
       "lookFor": "50. 2 + 3 × 16, then 2 + 48, then 50. Your child does the exponent first, then the multiplication, then the addition.",
-      "ifNotYet": "Have your child highlight the exponent in one color, the multiplication in another and the addition in a third before doing anything, then work the colors in order. Do one expression a day for a week, then ask again.",
+      "ifNotYet": "Have your child write a small 1 over the exponent, a 2 over the multiplication and a 3 over the addition before doing anything, then work them in order. Do one expression a day for a week, then ask again.",
       "standards": ["6.EE.A.1"],
       "milestone": "All checks right on one day, with each step written on a new line."
     },

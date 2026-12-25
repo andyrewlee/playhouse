@@ -34,7 +34,7 @@ About 8 minutes if you print the cards, 10 if you write them.
 
 **Do:** Show the allowance card.
 
-**Say:** "Ten kids in your friend's class shared their allowances. Your friend says the average is 13 dollars a week, so you deserve a raise to 13. Is that a good argument?"
+**Say:** "Pretend ten kids in a friend's class shared their allowances. Your friend says the average is 13 dollars a week, so you deserve a raise to 13. Is that a good argument?"
 
 **Your child:** Often "Yes, 13 is the average!" Ask "How many of these ten kids actually get 13 or more?" They count: "Just one."
 
@@ -148,7 +148,7 @@ Write the app's past delivery times, in minutes, on a card: 22, 25, 24, 26, 23, 
 4. "A family wants to know the total cost of 4 weeks of groceries from its weekly costs. Which measure of center helps, and how?" **Answer:** The mean: mean weekly cost × 4 = the total
 5. Bonus: "For 4, 5, 5, 6, 30, find the IQR." **Answer:** Q1 4.5, Q3 18, IQR 13.5
 
-**Mastery:** 3 of 4 correct. If not yet, mark the mean and the median on the tape in two colors: "Which one is near most of the values? What pulled the other?" Play Pick Your Measures this week and ask again.
+**Mastery:** 3 of 4 correct. If not yet, mark the mean and the median on the tape with two labeled notes: "Which one is near most of the values? What pulled the other?" Play Pick Your Measures this week and ask again.
 
 ## Hands-on activities
 

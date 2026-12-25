@@ -74,7 +74,7 @@ About 10 minutes.
 
 **Your child:** "24 ÷ 2 = 12, so d = 12t for the cyclist and d = 3t for the walker." If they write 2 ÷ 24, ask "Miles per hour: which number is the miles?"
 
-**Do:** On new axes (0 to 4 hours across, 0 to 50 miles up), your child graphs both in two colors.
+**Do:** On new axes (0 to 4 hours across, 0 to 50 miles up), your child graphs both and writes "cyclist" and "walker" at the ends of the lines.
 
 **Say:** "Whose line is steeper? Why? How far apart are they after 2 hours, and where can you see that on the graph?"
 

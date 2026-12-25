@@ -73,7 +73,7 @@ About 7 minutes if you print the cards, 10 if you write them.
 
 ### Step 5. Draw: shrink it onto paper (8 min)
 
-**Do:** Your child copies the floor graph onto graph paper: both labels with units, the scale written on the side ("each line is $1", up to 30), Wren's points in one color and Kofi's in the other, each set joined with the ruler.
+**Do:** Your child copies the floor graph onto graph paper: both labels with units, the scale written on the side ("each line is $1", up to 30), Wren's points as dots and Kofi's as small crosses (two colors help too), each set joined with the ruler and the name written at the end of its line.
 
 **Say:** "If someone found this paper on the floor, would they know what it shows?"
 
@@ -95,7 +95,7 @@ Your child works the printed page and labels both axes with the variable names e
 
 1. Nia earns $2 for each bag of leaves raked: y = 2x, where x is the bags. Make a table for x = 0, 1, 2, 3, 4, 5.
 2. Graph your table from problem 1.
-3. Tavita already has $3 and earns $1 for each bag: y = x + 3. Make a table for x = 0, 1, 2, 3, 4, 5, and graph it on the same axes in another color.
+3. Tavita already has $3 and earns $1 for each bag: y = x + 3. Make a table for x = 0, 1, 2, 3, 4, 5, and graph it on the same axes. Write each name at the end of its line.
 4. Where does each graph cross the vertical axis?
 5. Which graph is steeper?
 6. The two graphs meet at one point. Which point is it? Find it in both tables.
@@ -157,13 +157,13 @@ Your child does exactly what each line says, tracking w and s at the side of the
 
 **You need:** graph paper with axes from 0 to 6 across and 0 to 24 up, a die, a ruler, a colored pencil for each player, an index card with these rules on it: y = 2x, y = 3x, y = 4x, y = x + 2, y = x + 6, y = x + 10, y = 12 − x
 
-On your turn, roll the die twice. The first roll is x and the second roll times 4 is y: rolls of 3 and 2 make the target (3, 8). Circle the target. Choose a rule from the card that you think passes through it or close to it, work out two of its points, and draw its line in your color. Your line scores 3 points if it goes right through the target, or 1 point if it passes within 2 above or below it. Each player may use each rule only once, so cross it off in your color. First to 10 points wins. The choice: use y = 4x now for a sure 3 points, or save it for a target that nothing else can reach?
+On your turn, roll the die twice. The first roll is x and the second roll times 4 is y: rolls of 3 and 2 make the target (3, 8). Circle the target. Choose a rule from the card that you think passes through it or close to it, work out two of its points, and draw its line with your initial at the end. Your line scores 3 points if it goes right through the target, or 1 point if it passes within 2 above or below it. Each player may use each rule only once, so write your initial beside it. First to 10 points wins. The choice: use y = 4x now for a sure 3 points, or save it for a target that nothing else can reach?
 
 ### Sloppy Graph Fix-Up (10 min)
 
 **You need:** graph paper, a pencil, index cards with short stories ("A pool has 10 inches of water and gains 1 inch an hour", "Each movie ticket costs $9", "A candle is 12 inches tall and burns down 1 inch an hour")
 
-Each player takes a story card and secretly graphs it with one hidden mistake: axes swapped, an uneven scale, a missing label, a point in the wrong place, or a plus rule drawn from (0, 0). Swap graphs. Find the mistake within a minute for 2 points, and say the fix for 1 more; if you can't, the maker scores 1. First to 8 points wins. The choice is which mistake is easiest to miss.
+Each player takes a story card and secretly graphs it with one hidden mistake: axes swapped, an uneven scale, a missing label, a point in the wrong place, or a plus rule drawn from (0, 0). Swap graphs. Find the mistake within a minute (or in three tries, with no timer) for 2 points, and say the fix for 1 more; if you can't, the maker scores 1. First to 8 points wins. The choice is which mistake is easiest to miss.
 
 ## Connect to life
 

@@ -42,7 +42,7 @@
       "id": "g6-m11-l03-c2",
       "prompt": "Draw an L-shaped room: a 12 ft by 10 ft rectangle with a 4 ft by 5 ft corner missing. Label every side. Say: 'How many square feet of carpet does the room need? Check with a second method.'",
       "lookFor": "100 square feet. Subtracting: 120 − 20 = 100. Adding: a 12 by 5 strip (60) plus an 8 by 5 strip (40) = 100. Your child finds the missing side lengths from the ones labeled.",
-      "ifNotYet": "Trace the room on grid paper and color the two rectangles you split it into in two colors. Ask 'How long is this side if the whole side is 12 and this part is 4?' Do one floor plan a day for a week, then ask again.",
+      "ifNotYet": "Trace the room on grid paper and write A and B in the two rectangles you split it into. Ask 'How long is this side if the whole side is 12 and this part is 4?' Do one floor plan a day for a week, then ask again.",
       "standards": ["6.G.A.1"],
       "milestone": "Both checks right on one day, with each piece labeled and the two methods agreeing."
     }

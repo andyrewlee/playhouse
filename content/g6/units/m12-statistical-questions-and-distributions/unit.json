@@ -34,7 +34,7 @@
       "id": "g6-m12-check-04",
       "prompt": "Say: 'Pat ran a mile five times, in 9, 9, 10, 10 and 12 minutes. Lee ran a mile five times, in 7, 8, 10, 12 and 13 minutes. Both have a mean of 10 minutes. Find each range. Who is the more consistent runner?'",
       "lookFor": "Pat's range is 12 − 9 = 3 minutes and Lee's range is 13 − 7 = 6 minutes. Pat is more consistent: the same mean, but less variation.",
-      "ifNotYet": "Revisit g6-m12-l05. Plot both runners on one number line in two colors and ask 'Whose times are closer together?' before subtracting. Play Same Center, Different Spread from the unit's activities for a week, then ask again.",
+      "ifNotYet": "Revisit g6-m12-l05. Plot both runners on one number line, dots for one and crosses for the other, and ask 'Whose times are closer together?' before subtracting. Play Same Center, Different Spread from the unit's activities for a week, then ask again.",
       "standards": ["6.SP.A.3"],
       "lessons": ["g6-m12-l05"]
     },

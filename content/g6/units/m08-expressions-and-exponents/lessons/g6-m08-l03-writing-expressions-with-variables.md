@@ -37,11 +37,11 @@ About 5 minutes if you print the cards, 10 if you write them.
 
 ### Step 2. Act out: cups and beans become letters (8 min)
 
-**Do:** Cover the 9 beans again. Then make each of these on the table, one at a time, and your child writes an expression for the total beans each time:
+**Do:** Cover the 9 beans again and put the 3 loose beans away. Then make each of these on the table, starting over from one cup of 9 each time, and your child writes an expression for the beans:
 
 - Put a second cup beside the first ("each cup has the same number"). (2b, said "2 times b".)
 - Take 4 beans out from under one cup. (b − 4.)
-- Pour one cup's beans into 3 bowls evenly. (b ÷ 3, written b/3.)
+- Pour one cup's beans into 3 bowls evenly. How many in one bowl? (b ÷ 3, written b/3.)
 
 **Say:** "For two cups, why do we write 2b and not 2 × b?"
 

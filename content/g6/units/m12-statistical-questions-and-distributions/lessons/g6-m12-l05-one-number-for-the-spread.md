@@ -17,7 +17,7 @@ About 8 minutes if you print the cards, 10 if you write them.
 - Masking tape: a throw line on the floor, and a target line 8 feet (96 inches) away.
 - A tape measure.
 - A paper strip with a number line from 40 to 140 inches, a mark every 5.
-- Pennies and dimes (or two colors of beans), about 10 of each.
+- Pennies and dimes (or beans and pasta), about 10 of each.
 - Write on an index card: "Town A highs: 68, 70, 71, 70, 69, 72, 70. Town B highs: 52, 60, 70, 75, 80, 88, 65."
 - Six small cards: "mean", "median", "range", "the middle value in order", "the greatest minus the least", "the fair share of the total". Paper, a pencil and a calculator.
 
@@ -25,7 +25,7 @@ About 8 minutes if you print the cards, 10 if you write them.
 
 - **Warm-up:** "Both towns have a mean high of 70. Is it safe to pack the same suitcase for both?"
 - **Ask, don't tell:** "Our means came out close. Does that make us the same kind of thrower?" "How could one number tell how different your throws are from each other?" "Why does subtracting the shortest throw from the longest tell us anything about the other throws?" "What if you turn your back and throw over your shoulder? What will happen to the range?"
-- **If your child is stuck:** Put one finger on the leftmost coin and one on the rightmost coin of a single color. "How far apart are your fingers? Count by 5s along the line." Then write the subtraction under it: greatest minus least.
+- **If your child is stuck:** Put one finger on the leftmost coin and one on the rightmost coin of just one thrower, all pennies or all dimes. "How far apart are your fingers? Count by 5s along the line." Then write the subtraction under it: greatest minus least.
 - **When they get it right:** "Can a range be 0? What would those throws look like?" "Make two sets of throws with the same range but different means." "Why is one wild throw a problem for the range but not for the median?"
 - **Come back to it:** Two days later, ask "A class's test scores had a mean of 85 and a range of 5. What do you picture? What if the range was 50?" Next week, ask "What's the difference between a measure of center and a measure of variation?"
 

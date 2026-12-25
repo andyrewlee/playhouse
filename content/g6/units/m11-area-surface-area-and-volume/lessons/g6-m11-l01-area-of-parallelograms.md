@@ -102,7 +102,7 @@ The app game asks the same base-or-slanted-side question in quick rounds (about 
 
 - Keep the deck on the table all week. For any problem, push it over and ask "Which stays the same, the stack's height or the cards' edge?"
 - Stay on grid paper with whole-number bases and heights, and let your child count the full squares plus the half squares at the slanted ends to check the multiplication.
-- Before writing numbers, have your child trace the base in one color, the height in another, and cross out the slanted side.
+- Before writing numbers, have your child trace the base as a thick line and the height as a dotted one, and cross out the slanted side.
 
 ## If your child is ready for more
 
@@ -147,7 +147,7 @@ Your child writes the procedure on one card: "procedure parallelogramArea(base, 
 
 **You need:** one sheet of grid paper as a shared board (about 20 by 20 squares), two dice, two colored pencils
 
-Players take turns. On your turn, roll both dice. One number is your base and the other is your height, and you choose which is which. Draw a parallelogram with that base and height anywhere on the board, leaning as much as you like, with its base along a grid line, and say its area out loud. Your shape can't overlap anyone else's. A leaning shape can squeeze into a gap where a straight rectangle won't fit, so choose your lean with care. If the other player catches a wrong area, erase the shape and lose the turn. When neither player can fit a shape, add up your areas. The bigger total wins.
+Players take turns. On your turn, roll both dice. One number is your base and the other is your height, and you choose which is which. Draw a parallelogram with that base and height anywhere on the board, leaning as much as you like, with its base along a grid line. Write your initial inside and say its area out loud. Your shape can't overlap anyone else's. A leaning shape can squeeze into a gap where a straight rectangle won't fit, so choose your lean with care. If the other player catches a wrong area, erase the shape and lose the turn. When neither player can fit a shape, add up your areas. The bigger total wins.
 
 ### Slanted Spot Hunt (10 min)
 

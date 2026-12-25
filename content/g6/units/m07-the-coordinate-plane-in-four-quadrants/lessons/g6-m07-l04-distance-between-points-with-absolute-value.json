@@ -19,7 +19,7 @@
     "Sticky notes",
     "Graph paper",
     "A ruler",
-    "A red pencil and a blue pencil",
+    "Colored pencils, if you like",
     "Three dice",
     "A kitchen thermometer, if you have one",
     "A pencil"
@@ -51,7 +51,7 @@
       "id": "g6-m07-l04-c1",
       "prompt": "Say: 'How far apart are (−4, 2) and (3, 2)? Explain how you know using absolute value, then count squares to check.'",
       "lookFor": "7 units. |−4| = 4 and |3| = 3; the points are on opposite sides of the y-axis, so 4 + 3 = 7.",
-      "ifNotYet": "Plot both points and color the path from each point to the y-axis in a different color. Ask 'How long is the red part? The blue part? How long is the whole path?' Do one pair a day for a week, then ask again.",
+      "ifNotYet": "Plot both points and draw the path from each point to the y-axis, one part wavy and one part dashed. Ask 'How long is the wavy part? The dashed part? How long is the whole path?' Do one pair a day for a week, then ask again.",
       "standards": [
         "6.NS.C.8"
       ],

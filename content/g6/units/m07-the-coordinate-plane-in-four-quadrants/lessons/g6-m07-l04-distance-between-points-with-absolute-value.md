@@ -14,13 +14,13 @@ About 10 minutes.
 
 - Make a tape elevator: run a strip of masking tape up a door frame from near the floor to about head height. Mark 14 floors about a hand-width apart, labeled −5 at the bottom up to 8, with 0 marked "street". The negative floors are parking levels.
 - A small toy to ride the elevator, and a few sticky notes.
-- Graph paper with axes from −10 to 10 (two sheets), a ruler, and red and blue pencils.
+- Graph paper with axes from −10 to 10 (two sheets), a ruler and a pencil.
 
 ## Questions to ask
 
 - **Warm-up:** "We parked on level −3 and the dentist is on floor 5. I say that's 2 floors, because 5 − 3 = 2. Is that right?"
 - **Ask, don't tell:** "Does this ride pass the street? Why does that matter?" "How far is (−4, 2) from the y-axis? How do you know?" "These two points share a y-coordinate. What does that tell you about the segment between them?" "Could a distance ever be negative? Why not?"
-- **If your child is stuck:** Turn it back into the elevator. "Cover the coordinate that's the same. Now you have two floors. Is the street between them?" Then color the path: red from the first point to the axis, blue from the axis to the second point, and count each color.
+- **If your child is stuck:** Turn it back into the elevator. "Cover the coordinate that's the same. Now you have two floors. Is the street between them?" Then split the path: a wavy line from the first point to the axis, a dashed line from the axis to the second point, and count each part.
 - **When they get it right:** "Convince me without counting squares." "Someone says (−3, 2) to (5, 2) is 2 units, because 5 − 3 = 2. What would you tell them?" "Show me two different points that are 5 units from (−2, 1) on the same horizontal line." ((3, 1) and (−7, 1).)
 - **Come back to it:** Two days later, ask "How far apart are (0, −8) and (0, 5)?" (13.) Next week, ask "It was −7 degrees at dawn and 4 degrees at noon. How many degrees did it warm up?" (11.)
 
@@ -46,7 +46,7 @@ About 10 minutes.
 
 **Your child:** "No. It's just 3 floors." Ask "How could you get 3 from the 4 and the 1?" ("4 − 1.")
 
-### Step 3. Color: split the path at the axis (9 min)
+### Step 3. Split: two parts that meet at the axis (9 min)
 
 **Do:** On graph paper, your child plots (−4, 2) and (3, 2) and joins them with the ruler.
 
@@ -54,11 +54,11 @@ About 10 minutes.
 
 **Your child:** "At the y-axis, at (0, 2)."
 
-**Do:** Color from (−4, 2) to the y-axis red and from the y-axis to (3, 2) blue.
+**Do:** Draw over it: a wavy line from (−4, 2) to the y-axis and a dashed line from the y-axis to (3, 2).
 
-**Say:** "How long is the red part? The blue part? The whole thing?"
+**Say:** "How long is the wavy part? The dashed part? The whole thing?"
 
-**Your child:** "Red is 4, that's |−4|. Blue is 3, that's |3|. The whole thing is 7."
+**Your child:** "Wavy is 4, that's |−4|. Dashed is 3, that's |3|. The whole thing is 7."
 
 **Do:** Write "Opposite sides of the axis: add the absolute values. |−4| + |3| = 7." Then do a standing-up one: (5, 4) and (5, −3) cross the x-axis, 4 + 3 = 7.
 
@@ -117,7 +117,7 @@ The app game for this lesson asks for distances between points on a line (about 
 
 - Ride the tape elevator for every vertical pair for a few days, with a sticky note marking the street when the ride passes it.
 - Start with pairs where one point is on an axis, such as (0, 4) and (6, 4), so there is only one piece to find.
-- Keep the red and blue pencils out and color the two pieces of every path that crosses an axis, writing each length on its piece.
+- Draw the two pieces of every path that crosses an axis, one wavy and one dashed, writing each length on its piece.
 
 ## If your child is ready for more
 
@@ -141,7 +141,7 @@ A pretend program uses this rule for two points on the same horizontal line: "di
 
 ## Common mistakes and fixes
 
-- **Subtracting when the points are on opposite sides ((−3, 2) to (5, 2) as 5 − 3 = 2).** The child sees two numbers and subtracts out of habit. Color the two pieces on each side of the axis and write each length on its piece; there are two pieces, so they add.
+- **Subtracting when the points are on opposite sides ((−3, 2) to (5, 2) as 5 − 3 = 2).** The child sees two numbers and subtracts out of habit. Draw one piece wavy and one dashed, and write each length on its piece; there are two pieces, so they add.
 - **Adding when the points are on the same side ((−6, −1) to (−2, −1) as 6 + 2 = 8).** Draw both distances to the axis as arrows. They overlap, so the overlap comes off: 6 − 2.
 - **Using the coordinate that is the same.** Cover the shared coordinate with a sticky note before starting, so only the changing numbers show.
 - **Giving a negative distance (−4).** Ride it on the elevator: the toy moved 4 floors, and there is no such thing as moving −4 floors. Use absolute values, larger minus smaller.
@@ -154,7 +154,7 @@ A pretend program uses this rule for two points on the same horizontal line: "di
 4. "Name a point that is 4 units from (−1, −2) on the same vertical line." **Answer:** (−1, 2) or (−1, −6)
 5. Bonus: "(a, 3) is 10 units from (−4, 3). What could a be?" **Answer:** 6 or −14
 
-**Mastery:** 3 of 4 correct, with a reason about which side of the axis each point is on. If not yet, color each point's path to the axis. Points on different sides: put the two paths together. Same side: take the short one from the long one. Play Distance Duel and check again.
+**Mastery:** 3 of 4 correct, with a reason about which side of the axis each point is on. If not yet, trace each point's path to the axis, one wavy and one dashed. Points on different sides: put the two paths together. Same side: take the short one from the long one. Play Distance Duel and check again.
 
 ## Hands-on activities
 

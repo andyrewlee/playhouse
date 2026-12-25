@@ -20,8 +20,8 @@ About 15 minutes, mostly the tape.
 ## Questions to ask
 
 - **Warm-up:** "Which of these four points doesn't belong: (3, 4), (−3, −4), (0, −4) or (−3, 4)? Can you find a reason for each one?"
-- **Ask, don't tell:** "Before you step, which way will the −2 send you? How do you know?" "Every point in the blue room has something in common. What is it?" "Why can't (0, 2) be in any room?" "What if I gave you (−100, 0.1)? Could you name its quadrant without walking?"
-- **If your child is stuck:** Cover the y-coordinate with your thumb. "This number only says left or right. Which?" Then cover the x. "This one only says up or down." Have them walk the two moves on the tape, one at a time, and look down at which colored room they are standing in.
+- **Ask, don't tell:** "Before you step, which way will the −2 send you? How do you know?" "Every point in the top left room has something in common. What is it?" "Why can't (0, 2) be in any room?" "What if I gave you (−100, 0.1)? Could you name its quadrant without walking?"
+- **If your child is stuck:** Cover the y-coordinate with your thumb. "This number only says left or right. Which?" Then cover the x. "This one only says up or down." Have them walk the two moves on the tape, one at a time, and look down at which room they are standing in.
 - **When they get it right:** "Show me a point in quadrant III that uses a fraction." "Someone says (5, −0.1) is in quadrant I because it is so close to the x-axis. Is that person right?" "Why do you think the quadrants are numbered counterclockwise, starting top right?"
 - **Come back to it:** Two days later, ask "Which quadrant is (−0.5, −10) in?" (III.) Next week, ask "A point is below the x-axis and right of the y-axis. What are its signs?" (+, −.)
 

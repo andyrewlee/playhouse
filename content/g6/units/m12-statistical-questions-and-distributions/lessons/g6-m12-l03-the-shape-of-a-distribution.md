@@ -23,7 +23,7 @@ About 11 minutes if you print the cards, 12 if you write them.
 ## Questions to ask
 
 - **Warm-up:** "Which dot plot is the odd one out? Now pick another and argue it's the odd one."
-- **Ask, don't tell:** "If you folded this strip in the middle, would the two halves match?" "Where is the long, thin part? Which way does it stretch?" "Why can the bigger number almost never be 1?" "Is there a stretch with no dots? What might explain the gap?" "Your cousin says the bigger-number plot is skewed right because the peak is on the right. Is your cousin right?"
+- **Ask, don't tell:** "If you folded this strip in the middle, would the two halves match?" "Where is the long, thin part? Which way does it stretch?" "Why can the bigger number almost never be 1?" "Is there a stretch with no dots? What might explain the gap?" "Suppose someone says the bigger-number plot is skewed right because the peak is on the right. Are they right?"
 - **If your child is stuck:** Have your child trace the top of the dots with a finger, like the outline of a mountain range. "Where is it tallest? Where does it trail off? On one side, or both?" Then point at the trailing end: "That's the tail. The skew is named for the tail."
 - **When they get it right:** "Why do you think the dice made that shape?" "Sketch a dot plot that's skewed left without dice. What could it be data about?"
 - **Come back to it:** Two days later, ask "If you asked every family in a big city how many cars they own, what shape would you expect? Why?" (Skewed right: most have 0, 1 or 2, a few have many.) Next week, ask "What is an outlier, and should we always throw it out?" (No: first check whether it is a mistake or a real, unusual value.)
@@ -152,7 +152,7 @@ The pretend computer "learns" from the garden pumpkins without the 31 (8 to 12 p
 
 **You need:** 10 index cards with shape words (two each of symmetric, skewed right, skewed left, two clusters, outlier), paper, a pencil and a 30-second timer
 
-Deal three cards to each player. On your turn, choose one of your cards and sketch a dot plot with that shape in 30 seconds, without saying the word. The other player names the shape (1 point) and makes up a real situation that could create it, such as "two clusters: shoe sizes at a family reunion" (1 more point). If the guesser names it on the first try, the drawer scores 1 point too, so drawing clearly pays. Draw a new card after each turn. First to 8 points wins. Choose your card well: an outlier is quick to draw, skewed left is easy to misread.
+Deal three cards to each player. On your turn, choose one of your cards and sketch a dot plot with that shape in 30 seconds (or with no timer, if you both agree), without saying the word. The other player names the shape (1 point) and makes up a real situation that could create it, such as "two clusters: shoe sizes at a family reunion" (1 more point). If the guesser names it on the first try, the drawer scores 1 point too, so drawing clearly pays. Draw a new card after each turn. First to 8 points wins. Choose your card well: an outlier is quick to draw, skewed left is easy to misread.
 
 ### What Shape Is Our House? (8 min)
 

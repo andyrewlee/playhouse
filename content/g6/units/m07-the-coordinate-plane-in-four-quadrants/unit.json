@@ -18,7 +18,7 @@
       "id": "g6-m07-check-02",
       "prompt": "Say: 'How far apart are (−5, 3) and (4, 3)? Explain how you know without counting squares.'",
       "lookFor": "9 units. The points share a y-coordinate and are on opposite sides of the y-axis, so the distance is |−5| + |4| = 5 + 4 = 9.",
-      "ifNotYet": "Revisit g6-m07-l04. Plot the points and color each part of the path to the y-axis in its own color, then add. Do one pair a day for a week, then ask again.",
+      "ifNotYet": "Revisit g6-m07-l04. Plot the points and trace the two parts of the path to the y-axis, one wavy and one dashed, then add. Do one pair a day for a week, then ask again.",
       "standards": ["6.NS.C.8", "MP7"],
       "lessons": ["g6-m07-l04"]
     },

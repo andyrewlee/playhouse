@@ -49,15 +49,15 @@ About 15 minutes.
 
 ### Step 3. Pair: twins and a shortcut (8 min)
 
-**Do:** Color each pair of twin faces in the net the same color. Lay the torn paper from Step 1 on top of the flat net.
+**Do:** Your child writes A on both faces of one pair of twins in the net, B on the next pair and C on the last, and colors them too if they like. Lay the torn paper from Step 1 on top of the flat net.
 
-**Say:** "Your estimate: too big or too small? By how much? Is there a faster way to add the faces, now that you see the colors?"
+**Say:** "Your estimate: too big or too small? By how much? Is there a faster way to add the faces, now that you see the letters?"
 
-**Your child:** "Way too small. And each color comes twice, so 96 + 24 + 16 = 136, then double it, 272."
+**Your child:** "Way too small. And each letter comes twice, so 96 + 24 + 16 = 136, then double it, 272."
 
 **Do:** Sketch the net of a 5 by 3 by 2 box on grid paper as a quick test.
 
-**Your child:** "15 + 10 + 6 = 31 for one of each color. 31 × 2 = 62 square units."
+**Your child:** "15 + 10 + 6 = 31 for one of each letter. 31 × 2 = 62 square units."
 
 ### Step 4. Fold: nets with triangles (9 min)
 
@@ -107,7 +107,7 @@ In the app game (about 9 minutes) your child picks nets and face areas on screen
 ## If your child needs more support
 
 - Use real boxes for every problem for a few days: label the faces on the cardboard, then cut the box open and see the net.
-- Keep the twin-color rule: color each pair of matching faces the same, find each color's area once, then double it.
+- Keep the twin rule: write the same letter on each pair of matching faces, find each letter's area once, then double it.
 - Make a list with one line per face ("front, 12 by 8, 96") and count the lines before adding: a box has 6, a pyramid 5.
 
 ## If your child is ready for more

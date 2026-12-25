@@ -146,7 +146,7 @@ Your child draws a start oval, a box "Put the values in order", a diamond "Is th
 4. "In the same box plot, the right whisker is longer than the left one. Does it hold more data?" **Answer:** No, about a quarter each; the right quarter is more spread out
 5. Bonus: "Find the five-number summary of 2, 4, 5, 7, 9, 10, 14, 20, 21." **Answer:** Least 2, Q1 4.5, median 9, Q3 17, greatest 21
 
-**Mastery:** 3 of 4 correct. If not yet, line the values up on sticky notes, put a pencil at the middle, then find the middle of each half. For items 2 to 4, color the four parts: a quarter in each. Play Box Plot Match.
+**Mastery:** 3 of 4 correct. If not yet, line the values up on sticky notes, put a pencil at the middle, then find the middle of each half. For items 2 to 4, write 1/4 in each of the four parts, long or short. Play Box Plot Match.
 
 ## Hands-on activities
 

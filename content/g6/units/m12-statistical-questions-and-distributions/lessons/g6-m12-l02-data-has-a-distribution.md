@@ -25,7 +25,7 @@ About 9 minutes if you print the cards, 10 if you write them.
 - **Ask, don't tell:** "Where does this catch go: above which number?" "If you had to tell a friend your typical catch in one number, what would you say? Why that number?" "Put a finger on your slowest catch and your fastest. How far apart are they?" "Where do the coins pile up? Is any coin off by itself? What happened on that drop?"
 - **If your child is stuck:** Cover all but one part of the plot with a sheet of paper. "Look only at the tallest stack. What value is it?" Then "Put one finger on the leftmost coin and one on the rightmost coin. What values are they?" Then uncover everything: "Where are most of the coins?"
 - **When they get it right:** "How could you check that 14 really is in the middle?" (Count from both ends of the list in order.) "What if you dropped the ruler one more time and it fell all the way to 30? Which would change more, the center or the spread?"
-- **Come back to it:** Two days later, ask "What three things do we describe about a distribution?" Next week, do five ruler drops with your child's other hand, add them in a second color, and ask "Did the center move? Did the spread?"
+- **Come back to it:** Two days later, ask "What three things do we describe about a distribution?" Next week, do five ruler drops with your child's other hand, add them as small crosses instead of dots, and ask "Did the center move? Did the spread?"
 
 ## Day 1: Teach
 

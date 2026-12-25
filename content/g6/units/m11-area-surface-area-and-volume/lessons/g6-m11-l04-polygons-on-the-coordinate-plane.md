@@ -157,7 +157,7 @@ Your child draws a flowchart that starts with "Get two corners (x1, y1) and (x2,
 
 **You need:** one grid with axes from −6 to 6, two colored pencils
 
-Players take turns claiming one grid point. Say its coordinates out loud and mark it with a dot in your color; you can't take a point that is already marked. When the point you claim is the fourth corner of a rectangle (sides along the grid lines) whose four corners are all yours, you score that rectangle's area. Say how you got each side from the coordinates ("−2 to 3 is 5, 1 to 4 is 3, so 15"). If the other player catches a mistake, you score nothing for it. After each player has claimed 15 points, the higher score wins. Every turn is a choice: build toward a big rectangle of your own, or take the corner your opponent needs.
+Players take turns claiming one grid point. Say its coordinates out loud and mark it with your initial; you can't take a point that is already marked. When the point you claim is the fourth corner of a rectangle (sides along the grid lines) whose four corners are all yours, you score that rectangle's area. Say how you got each side from the coordinates ("−2 to 3 is 5, 1 to 4 is 3, so 15"). If the other player catches a mistake, you score nothing for it. After each player has claimed 15 points, the higher score wins. Every turn is a choice: build toward a big rectangle of your own, or take the corner your opponent needs.
 
 ### Draw It From the List (10 min)
 

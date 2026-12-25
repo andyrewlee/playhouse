@@ -131,7 +131,7 @@ The robot's dock is at the origin. On the robot's map, shade a couch covering th
 ## Common mistakes and fixes
 
 - **Adding only the width and the height (9 instead of 18).** Have your child trace the whole fence with a finger, saying each side's length as they pass it, until the finger is back where it started.
-- **Subtracting across an axis (the right side from (2, 2) to (2, −2) as 2 − 2 = 0).** Ask "Does this side cross the x-axis?" Color the two pieces on each side of the axis and add them.
+- **Subtracting across an axis (the right side from (2, 2) to (2, −2) as 2 − 2 = 0).** Ask "Does this side cross the x-axis?" Trace the two pieces, one on each side of the axis, and add them.
 - **Measuring a street walk as a slanted line.** Drive the toy car only on grid lines, and write the east-west blocks and the north-south blocks as two separate numbers before adding.
 - **Using the whole perimeter for one side when working backward.** Draw the pen and write the top and bottom lengths on it first; ask "How much fence is left for the two sides together?"
 
@@ -143,15 +143,15 @@ The robot's dock is at the origin. On the robot's map, shade a couch covering th
 4. "Tavita walks along the street from (−6, 4) to (3, 4). How many blocks?" **Answer:** 9 blocks
 5. Bonus: "One side of a square goes from (−3, −1) to (2, −1). Name the other two corners." **Answer:** (−3, 4) and (2, 4), or (−3, −6) and (2, −6)
 
-**Mastery:** 3 of 4 correct, with a graph and the steps shown. If not yet, trace the whole fence with a finger and write a length on all four sides before adding. If one length is wrong, go back to the last lesson's colored paths. Then play Fence It.
+**Mastery:** 3 of 4 correct, with a graph and the steps shown. If not yet, trace the whole fence with a finger and write a length on all four sides before adding. If one length is wrong, go back to the last lesson's wavy and dashed paths. Then play Fence It.
 
 ## Hands-on activities
 
 ### Fence It (10 min)
 
-**You need:** one sheet of graph paper with axes from −8 to 8, two colored pencils, a die, index cards with perimeters 12, 16, 20 and 24
+**You need:** one sheet of graph paper with axes from −8 to 8, a pencil for each player, a die, index cards with perimeters 12, 16, 20 and 24
 
-Players share one grid and take turns. On your turn, draw a perimeter card and roll the die: 1 to 4 names the quadrant one of your corners must be in, and 5 or 6 lets you choose. Draw a rectangle with that perimeter along the grid lines in your color, without overlapping any rectangle already drawn, and write its corners. The other player checks the perimeter from the coordinates only. A correct rectangle scores 1 point for each quadrant it reaches into, and a wrong one scores nothing. First to 10 points wins. The choice is where and what shape: a long thin rectangle can reach across an axis, but may box you in next turn.
+Players share one grid and take turns. On your turn, draw a perimeter card and roll the die: 1 to 4 names the quadrant one of your corners must be in, and 5 or 6 lets you choose. Draw a rectangle with that perimeter along the grid lines with your initial inside, without overlapping any rectangle already drawn, and write its corners. The other player checks the perimeter from the coordinates only. A correct rectangle scores 1 point for each quadrant it reaches into, and a wrong one scores nothing. First to 10 points wins. The choice is where and what shape: a long thin rectangle can reach across an axis, but may box you in next turn.
 
 ### Block Party Route (10 min)
 

@@ -49,7 +49,7 @@
       "id": "g6-m10-l04-c3",
       "prompt": "Say: 'A walker goes 3 miles per hour and a cyclist goes 12 miles per hour, both starting at the same time and place. Graph both on one set of axes for 0 to 3 hours. Whose line is steeper, and how far apart are they after 2 hours?'",
       "lookFor": "Walker d = 3t and cyclist d = 12t, time across and distance up. The cyclist's line is steeper. After 2 hours the cyclist has gone 24 miles and the walker 6, so they are 18 miles apart.",
-      "ifNotYet": "Make both tables first, side by side, and plot one line at a time in two colors. Ask 'After 1 hour, who is farther along? Where does that show on the graph?' Do one pair a day for a week, then ask again.",
+      "ifNotYet": "Make both tables first, side by side, and plot one line at a time, with its name at the end. Ask 'After 1 hour, who is farther along? Where does that show on the graph?' Do one pair a day for a week, then ask again.",
       "standards": ["6.EE.C.9", "MP1"],
       "milestone": "All checks right on one day, with units on every answer."
     }

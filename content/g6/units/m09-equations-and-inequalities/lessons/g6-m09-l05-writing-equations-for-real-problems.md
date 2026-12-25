@@ -36,7 +36,7 @@ About 3 minutes if you print the cards, 10 if you write them.
 
 **Do:** Hand over the receipt with the smudged sticky notes.
 
-**Say:** "This receipt went through the washing machine. Grandma rode the bus with us and wants to pay back her fare, but she needs to know what one ride cost. Four numbers are smudged. Can we figure them out without calling the bus company?"
+**Say:** "Pretend this receipt went through the washing machine. Grandma rode the bus with us and wants to pay back her fare, but she needs to know what one ride cost. Four numbers are smudged. Can we figure them out without calling the bus company?"
 
 **Your child:** "Maybe." Most children want to peel a sticky note right away. Say "Not yet. The sticky notes are for checking, once you're sure."
 

@@ -56,7 +56,7 @@ About 12 minutes if you print the cards, 15 if you write them.
 
 ### Step 4. Graph: find where the lines meet (8 min)
 
-**Do:** Your child draws labeled axes on graph paper (minutes 0 to 8 across, height 0 to 24 centimeters up) and graphs both tanks in two colors, joined with the ruler.
+**Do:** Your child draws labeled axes on graph paper (minutes 0 to 8 across, height 0 to 24 centimeters up) and graphs both tanks, joined with the ruler, with "A" and "B" at the ends of the lines (two colors help too).
 
 **Say:** "Where do the lines cross? What does that point mean in the story? Without working it out, which tank is higher at 7 minutes?"
 

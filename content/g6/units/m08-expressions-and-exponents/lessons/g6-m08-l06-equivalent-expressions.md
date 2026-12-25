@@ -151,7 +151,7 @@ A programmer wants to swap the first expression in each pair for the second. You
 
 **You need:** 16 index cards and a marker
 
-Write four families of four equivalent expressions, one per card: 3(x + 4), 3x + 12, 12 + 3x, x + x + x + 12; 4(3 + x), 4x + 12, 2(2x + 6), 4x + 5 + 7; 6x + 18, 6(x + 3), 2(3x + 9), 3x + 3x + 18; 2x + 8, 2(x + 4), x + x + 8, 2x + 3 + 5. Shuffle and deal all the cards face down between two players. Take turns flipping your top card onto a middle pile. When a card is equivalent to the card right under it, the first player to slap the pile and name the property or give a reason takes the whole pile. A wrong slap, like 3x + 12 on 4x + 12, gives 2 cards to the other player. When one player runs out, the player with the most cards wins.
+Write four families of four equivalent expressions, one per card: 3(x + 4), 3x + 12, 12 + 3x, x + x + x + 12; 4(3 + x), 4x + 12, 2(2x + 6), 4x + 5 + 7; 6x + 18, 6(x + 3), 2(3x + 9), 3x + 3x + 18; 2x + 8, 2(x + 4), x + x + 8, 2x + 3 + 5. Shuffle and deal all the cards face down between two players. Take turns flipping your top card onto a middle pile. When a card is equivalent to the card right under it, the first player to slap the pile and name the property or give a reason takes the whole pile. A wrong slap, like 3x + 12 on 4x + 12, gives 2 cards to the other player. If slapping makes anyone freeze, let the player who flipped the card decide, with no hurry. When one player runs out, the player with the most cards wins.
 
 ### Shortcut Shopping (10 min)
 

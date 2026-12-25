@@ -14,7 +14,7 @@ These games are for any day of the unit, on top of the lessons. Three of the fou
 
 Flip a target card and start a 3-minute timer. Each player draws one parallelogram, one triangle and one trapezoid on grid paper that each have exactly the target area, with corners on grid points. When time is up, swap papers and check each other's shapes with the formulas; if a shape is disputed, cut it out and rearrange it into a rectangle to settle it. Score 1 point for each correct shape, plus a bonus point for a shape the other player didn't think of, such as an obtuse triangle with its top corner past the end of the base. Play to 10 points. (For a target of 24: a parallelogram with base 6 and height 4, a triangle with base 8 and height 6, a trapezoid with parallel sides 4 and 8 and height 4.)
 
-**Make it easier:** Use only parallelograms and right triangles, and targets of 12 or 16.
+**Make it easier:** Use only parallelograms and right triangles, and targets of 12 or 16. Leave out the timer and check when both of you say you're ready.
 
 **Make it harder:** Add a fourth shape, a composite one made of at least three pieces, and require that every shape lean or have no side along a grid line.
 

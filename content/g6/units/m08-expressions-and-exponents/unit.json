@@ -50,7 +50,7 @@
       "id": "g6-m08-check-06",
       "prompt": "Write 30 − 2 × 3². Say: 'Evaluate this. Rewrite it after each step.'",
       "lookFor": "12. 30 − 2 × 9, then 30 − 18, then 12. Your child does the exponent, then the multiplication, then the subtraction.",
-      "ifNotYet": "Revisit g6-m08-l02. Highlight the exponent, the multiplication and the subtraction in three colors before working, and do them in that order. Do one expression a day for a week, then ask again.",
+      "ifNotYet": "Revisit g6-m08-l02. Write a small 1 over the exponent, a 2 over the multiplication and a 3 over the subtraction before working, and do them in that order. Do one expression a day for a week, then ask again.",
       "standards": ["6.EE.A.1"],
       "lessons": ["g6-m08-l02"]
     },
@@ -114,7 +114,7 @@
       "id": "g6-m08-check-14",
       "prompt": "Write 3m + 5 + 4m + 1. Say: 'Write this as simply as you can. Which terms did you put together, and why?'",
       "lookFor": "7m + 6. The like terms 3m and 4m make 7m, and the constants 5 and 1 make 6.",
-      "ifNotYet": "Revisit g6-m08-l06. Color the m terms in one color and the constants in another, or use cups for m and beans for the numbers. Combine one expression a day for a week, then ask again.",
+      "ifNotYet": "Revisit g6-m08-l06. Circle the m terms and draw boxes around the constants, or use cups for m and beans for the numbers. Combine one expression a day for a week, then ask again.",
       "standards": ["6.EE.A.3"],
       "lessons": ["g6-m08-l06"]
     },

@@ -145,7 +145,7 @@ Write the program line: "IF age > 10 AND age < 14 THEN say 'You can join'". Your
 
 ### Claim the Line (10 min)
 
-**You need:** paper, a ruler, about 10 pennies and 10 dimes (or two colors of beans), index cards with x > 2, x < −3, x ≥ 4, x ≤ −1.5, x > −0.5, x < 1, x ≥ −5, x ≤ 0, x > 5, x < −4.5
+**You need:** paper, a ruler, about 10 pennies and 10 dimes (or 10 beans and 10 pieces of pasta), index cards with x > 2, x < −3, x ≥ 4, x ≤ −1.5, x > −0.5, x < 1, x ≥ −5, x ≤ 0, x > 5, x < −4.5
 
 Draw a number line from −6 to 6 with a mark at every half (−6, −5.5, −5 and so on). One player is pennies, the other dimes. Shuffle the cards face down. On your turn, flip a card, read it aloud, and put one of your coins on an empty mark that is a solution. If your opponent catches a wrong spot, your coin comes off and they place one of theirs instead. If no empty mark works, you lose the turn. When the cards run out, reshuffle once; when they run out again, the player with more coins on the line wins. The real choice: grab a spot near the edge now, or save it, knowing the far-out marks are the first to go.
 

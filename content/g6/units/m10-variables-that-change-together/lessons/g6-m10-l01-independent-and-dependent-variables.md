@@ -32,7 +32,7 @@ About 10 minutes.
 
 **Do:** Put the bread and the plates on the counter.
 
-**Say:** "Saturday we're taking sandwiches to the park. Seven of us, one sandwich each. How many slices do I need? Now three cousins say they're coming. How many slices now?"
+**Say:** "Suppose we're taking sandwiches to the park on Saturday. Seven of us, one sandwich each. How many slices do I need? Now three cousins say they're coming. How many slices now?"
 
 **Your child:** "14, then 20." A common first answer is "17": they add 3 slices for 3 cousins. Say "Three more people means three more what? How many slices does each one need?"
 
@@ -162,7 +162,7 @@ Show the card as a tiny program. Your child works out c (14) and guesses what it
 
 **You need:** index cards, a marker
 
-Lay down a start card, such as "people coming to the party". On your turn, add a card with a quantity that depends on the last card and say the sentence: "The pizzas we order depend on the people coming." Each link scores 1 point, and a link where the new quantity goes down scores 2. The other player may challenge a link: you then have to give a believable rule with a number ("about 1 pizza for every 3 people"). If you can't, the challenger takes your point. If you can't add a link in 30 seconds, the other player scores 2 points and starts a new chain. First to 10 points wins. The choice: pick a link that is easy for you but leaves your opponent stuck, like "napkins used" after "slices of pizza eaten".
+Lay down a start card, such as "people coming to the party". On your turn, add a card with a quantity that depends on the last card and say the sentence: "The pizzas we order depend on the people coming." Each link scores 1 point, and a link where the new quantity goes down scores 2. The other player may challenge a link: you then have to give a believable rule with a number ("about 1 pizza for every 3 people"). If you can't, the challenger takes your point. If you can't add a link in 30 seconds (or, with no timer, when you say you're stuck), the other player scores 2 points and starts a new chain. First to 10 points wins. The choice: pick a link that is easy for you but leaves your opponent stuck, like "napkins used" after "slices of pizza eaten".
 
 ### Fridge Pay Chart (10 min)
 

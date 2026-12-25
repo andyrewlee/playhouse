@@ -32,7 +32,7 @@
       "id": "g6-m12-l05-c1",
       "prompt": "Say: 'Ava scored 9, 10, 10, 10 and 11 points in five games. Ben scored 2, 6, 10, 14 and 18. Both have a mean of 10. Find the range of each. Who is the more consistent scorer?'",
       "lookFor": "Ava's range is 11 − 9 = 2 and Ben's range is 18 − 2 = 16. Ava is more consistent: same mean, but much less variation.",
-      "ifNotYet": "Plot both players on one number line in two colors. Ask 'Which player's dots are close together? Which are spread out?' Then find each range by subtracting the least from the greatest. Compare one pair of players a day for a week.",
+      "ifNotYet": "Plot both players on one number line, one with dots and one with crosses. Ask 'Which player's dots are close together? Which are spread out?' Then find each range by subtracting the least from the greatest. Compare one pair of players a day for a week.",
       "standards": ["6.SP.A.3"],
       "milestone": "Both ranges right and a reason that uses variation, not the mean."
     },

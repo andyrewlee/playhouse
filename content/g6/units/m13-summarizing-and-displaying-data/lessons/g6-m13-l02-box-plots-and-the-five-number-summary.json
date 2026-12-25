@@ -49,7 +49,7 @@
       "id": "g6-m13-l02-c3",
       "prompt": "Draw a box plot of test scores: least 50, Q1 62, median 70, Q3 78, greatest 95. Say: 'About what fraction of the scores are from 62 to 78? About what fraction are above 78? Did more students score from 50 to 62 or from 78 to 95?'",
       "lookFor": "About half are from 62 to 78 (the box). About a quarter are above 78. About the same number of students are in each whisker, a quarter each; the right whisker is longer only because those scores are more spread out.",
-      "ifNotYet": "Shade the four parts of the box plot in four colors and ask 'How many quarters of the data are in the box?' Then ask 'Does a longer part mean more students or more spread out students?' Read one box plot a day for a week.",
+      "ifNotYet": "Write 1/4 in each of the four parts of the box plot, long or short, and ask 'How many quarters of the data are in the box?' Then ask 'Does a longer part mean more students or more spread out students?' Read one box plot a day for a week.",
       "standards": ["6.SP.B.4", "MP6"],
       "milestone": "Reads each part as about a quarter of the data, whatever its length."
     }
