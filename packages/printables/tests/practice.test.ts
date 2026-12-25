@@ -268,7 +268,7 @@ describe("progress checklist and flashcards from the course", () => {
 		])
 		expect(ms[0]!.area).toBe("literacy") // no lesson shares its skills, so the area comes from its codes
 		expect(ms[0]!.check).toBe("Unit 1: Parts of your child's numbers, end-of-unit check")
-		expect(ms[1]!.check).toContain("lesson b1")
+		expect(ms[1]!.check).toContain('lesson "Lesson b1"')
 	})
 
 	test("sight words from lesson titles", () => {

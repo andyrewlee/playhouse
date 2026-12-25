@@ -18,6 +18,7 @@ import {
 	LEVEL_NAMES,
 	ELEMENTARY_STANDARDS,
 	GRADE_STANDARDS,
+	KNOWLEDGE_STANDARDS,
 	MATH_PRACTICES,
 	PROGRAM_CODES,
 	STANDARDS,
@@ -47,6 +48,7 @@ import {
 	questionCard,
 	questionsByLesson,
 } from "./questions"
+import { cardName, titlesOf, withNames } from "./names"
 import { Flow, TE_LAYOUT, bookTitle, codeList, recordSheet } from "./teacher"
 
 const { W } = TE_LAYOUT
@@ -96,7 +98,13 @@ export function lessonsInOrder(unit: CourseUnit): CourseLesson[] {
 }
 
 // ------------------------------------------------------------------ standards
-const ALL: Standard[] = [...STANDARDS, ...ELEMENTARY_STANDARDS, ...MATH_PRACTICES, ...PROGRAM_CODES]
+const ALL: Standard[] = [
+	...STANDARDS,
+	...ELEMENTARY_STANDARDS,
+	...KNOWLEDGE_STANDARDS,
+	...MATH_PRACTICES,
+	...PROGRAM_CODES,
+]
 
 /**
  * The Common Core codes a level's coverage index lists: Kindergarten for K1 to K3 (K1 and K2 build toward them),
@@ -194,7 +202,7 @@ function lessonPages(
 	f: Flow,
 	lesson: CourseLesson,
 	index: number,
-	unit: CourseUnit,
+	titles: ReadonlyMap<string, string>,
 	o: RenderOpts,
 ): void {
 	const name = o.profile?.name
@@ -243,7 +251,10 @@ function lessonPages(
 			f.text(`Preschool frameworks: ${lesson.foundations.join(", ")}`, { size: 10, color: MUTED })
 	}
 
-	const gather = [...lesson.materials, ...lesson.manipulatives.map((m) => `${m} (manipulative)`)]
+	const gather = [
+		...lesson.materials,
+		...lesson.manipulatives.map((m) => `${cardName(m)} (to print)`),
+	]
 	if (gather.length || lesson.vocabulary.length) {
 		// Heading and both columns together, so the heading never sits alone at the foot of a page.
 		f.keep((g) => {
@@ -256,11 +267,11 @@ function lessonPages(
 		})
 		f.space(4)
 	}
-	const ids = new Map(unit.lessons.map((l) => [l.id, l.title]))
-	const ref = (id: string) => (ids.has(id) ? `${id} (${ids.get(id)})` : id)
-	if (lesson.review.length) f.lead("Reviews:", lesson.review.map(ref).join(", "), { size: 10.5 })
-	if (lesson.prerequisites.length)
-		f.lead("Comes after:", lesson.prerequisites.map(ref).join(", "), { size: 10.5 })
+	// A lesson of another level has no name here, and its id would tell a parent nothing.
+	const names = (ids: readonly string[]) => ids.flatMap((id) => titles.get(id) ?? []).join("; ")
+	const [reviews, after] = [names(lesson.review), names(lesson.prerequisites)]
+	if (reviews) f.lead("Reviews:", reviews, { size: 10.5 })
+	if (after) f.lead("Comes after:", after, { size: 10.5 })
 	if (lesson.interactive?.screens.length) {
 		const n = lesson.interactive.screens.length
 		f.lead(
@@ -330,9 +341,11 @@ function lessonPages(
 
 export async function renderCourseTeachersEdition(
 	level: CourseLevel,
-	unit: CourseUnit,
+	written: CourseUnit,
 	o: RenderOpts = {},
 ): Promise<Buffer> {
+	const titles = titlesOf(level)
+	const unit = withNames(written, titles)
 	const lv = LEVEL_NAMES[level.id]
 	const name = o.profile?.name
 	const title = fillPlaceholders(unit.title, name)
@@ -385,7 +398,7 @@ export async function renderCourseTeachersEdition(
 		sections(f, unit.activities, name)
 	}
 
-	lessons.forEach((l, i) => lessonPages(f, l, i, unit, o))
+	lessons.forEach((l, i) => lessonPages(f, l, i, titles, o))
 
 	if (unit.manipulativePdfs.length || unit.pages?.length) {
 		f.newPage()
@@ -443,9 +456,10 @@ export async function renderCourseTeachersEdition(
 
 // ------------------------------------------------------------------ level guide
 export async function renderCourseLevelGuide(
-	level: CourseLevel,
+	written: CourseLevel,
 	o: RenderOpts = {},
 ): Promise<Buffer> {
+	const level = withNames(written, titlesOf(written))
 	const lv = LEVEL_NAMES[level.id]
 	const name = o.profile?.name
 	// K3 and the grade levels teach their grade's codes to the full bar; K1 and K2 build toward Kindergarten.
@@ -530,13 +544,13 @@ export async function renderCourseLevelGuide(
 	if (other.size) {
 		f.h3("Other codes the lessons list", 60)
 		f.text(
-			`Mathematical Practices, program goals, and any code that isn't a Common Core ${gradeName} code.`,
+			`Mathematical Practices, program goals, science and history standards, and any other code that isn't a Common Core ${gradeName} code.`,
 			{ size: 10.5, color: MUTED },
 		)
 		f.space(4)
 		f.table(
 			["Code", "What it is", "Lessons"],
-			[72, 270, W - 342],
+			[98, 256, W - 354],
 			[...other.entries()]
 				.sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
 				.map(([c, ids]) => [
@@ -645,7 +659,7 @@ export function courseMilestones(level: CourseLevel, childName?: string): Milest
 				id: l.id,
 				area: (l.standards[0] === "PK.CS" ? "world" : l.strand) as Area,
 				skill: sentence(l.objectiveChild ?? l.objective, childName),
-				check: `${where}, lesson ${l.id}`,
+				check: `${where}, lesson "${fillPlaceholders(l.title, childName)}"`,
 				standards: [...new Set(l.standards)].slice(0, 4),
 			})
 		}

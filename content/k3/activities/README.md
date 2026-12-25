@@ -6,43 +6,43 @@ Hands-on games and real-life play for Kindergarten (age 5 to 6). Every activity 
 
 | File | What it is |
 |---|---|
-| `../units/<unit>/activities.md` | Each unit's activities, one `##` section each: math (M01 to M10), phonics and word reading (F01 to F10), reading, writing, speaking and language (R01 to R08), and the optional C01, Thinking Like a Computer (unplugged computer science and AI games) |
+| `../units/<unit>/activities.md` | Each unit's activities, one `##` section each: math, phonics and word reading, reading, writing, speaking and language, and the optional Thinking Like a Computer (unplugged computer science and AI games) |
 | [`everyday-learning.md`](everyday-learning.md) | Daily routines that build K skills without 'doing school' |
 | [`play-ideas-by-week.md`](play-ideas-by-week.md) | One suggested play activity per strand for each week 1 to 34 |
 
 ## Units
 
-| Unit | Title | Weeks | Activities |
-|---|---|---|---|
-| [M01](../units/m01-number-sense-warm-up/activities.md) | Number Sense Warm-Up | 1 to 3 | 8 |
-| [M02](../units/m02-numbers-0-to-10/activities.md) | Numbers 0 to 10 | 3 to 7 | 8 |
-| [M03](../units/m03-comparing-numbers-to-10/activities.md) | Comparing Numbers to 10 | 7 to 10 | 7 |
-| [M04](../units/m04-shapes-all-around/activities.md) | Shapes All Around | 10 to 14 | 8 |
-| [M05](../units/m05-making-numbers-to-10/activities.md) | Making Numbers to 10 | 14 to 17 | 7 |
-| [M06](../units/m06-addition-within-10/activities.md) | Addition Within 10 | 17 to 21 | 8 |
-| [M07](../units/m07-subtraction-within-10/activities.md) | Subtraction Within 10 | 21 to 25 | 8 |
-| [M08](../units/m08-counting-to-100/activities.md) | Counting to 100 | 25 to 28 | 7 |
-| [M09](../units/m09-teen-numbers/activities.md) | Teen Numbers | 28 to 31 | 8 |
-| [M10](../units/m10-measure-sort-and-count/activities.md) | Measure, Sort and Count | 31 to 34 | 8 |
-| [F01](../units/f01-letters-and-sounds-warm-up/activities.md) | Letters and Sounds Warm-Up | 1 to 3 | 8 |
-| [F02](../units/f02-how-print-works-and-hearing-sounds/activities.md) | How Print Works and Hearing Sounds | 3 to 6 | 7 |
-| [F03](../units/f03-short-a/activities.md) | Short a | 7 to 10 | 8 |
-| [F04](../units/f04-short-i/activities.md) | Short i | 10 to 13 | 8 |
-| [F05](../units/f05-short-o/activities.md) | Short o | 13 to 16 | 7 |
-| [F06](../units/f06-short-u/activities.md) | Short u | 16 to 19 | 8 |
-| [F07](../units/f07-short-e/activities.md) | Short e | 20 to 23 | 7 |
-| [F08](../units/f08-changing-sounds/activities.md) | Changing Sounds | 23 to 26 | 7 |
-| [F09](../units/f09-long-vowels/activities.md) | Long Vowels | 26 to 29 | 8 |
-| [F10](../units/f10-ready-readers/activities.md) | Ready Readers | 29 to 33 | 8 |
-| [R01](../units/r01-story-time/activities.md) | Story Time | 1 to 5 | 8 |
-| [R02](../units/r02-all-about-books/activities.md) | All About Books | 5 to 8 | 7 |
-| [R03](../units/r03-learning-from-nonfiction/activities.md) | Learning from Nonfiction | 9 to 13 | 8 |
-| [R04](../units/r04-opinion-writing/activities.md) | Opinion Writing | 13 to 16 | 7 |
-| [R05](../units/r05-informative-writing-and-research/activities.md) | Informative Writing and Research | 17 to 20 | 7 |
-| [R06](../units/r06-narrative-writing/activities.md) | Narrative Writing | 20 to 24 | 7 |
-| [R07](../units/r07-word-power-grammar/activities.md) | Word Power: Grammar | 24 to 27 | 8 |
-| [R08](../units/r08-word-power-meaning/activities.md) | Word Power: Meaning | 28 to 31 | 8 |
-| [C01](../units/c01-thinking-like-a-computer/activities.md) | Thinking Like a Computer (optional extra, any time after the fall) | 17 to 25 | 10 |
+| Unit | Weeks | Activities |
+|---|---|---|
+| [Number Sense Warm-Up](../units/m01-number-sense-warm-up/activities.md) | 1 to 3 | 8 |
+| [Numbers 0 to 10](../units/m02-numbers-0-to-10/activities.md) | 3 to 7 | 8 |
+| [Comparing Numbers to 10](../units/m03-comparing-numbers-to-10/activities.md) | 7 to 10 | 7 |
+| [Shapes All Around](../units/m04-shapes-all-around/activities.md) | 10 to 14 | 8 |
+| [Making Numbers to 10](../units/m05-making-numbers-to-10/activities.md) | 14 to 17 | 7 |
+| [Addition Within 10](../units/m06-addition-within-10/activities.md) | 17 to 21 | 8 |
+| [Subtraction Within 10](../units/m07-subtraction-within-10/activities.md) | 21 to 25 | 8 |
+| [Counting to 100](../units/m08-counting-to-100/activities.md) | 25 to 28 | 7 |
+| [Teen Numbers](../units/m09-teen-numbers/activities.md) | 28 to 31 | 8 |
+| [Measure, Sort and Count](../units/m10-measure-sort-and-count/activities.md) | 31 to 34 | 8 |
+| [Letters and Sounds Warm-Up](../units/f01-letters-and-sounds-warm-up/activities.md) | 1 to 3 | 8 |
+| [How Print Works and Hearing Sounds](../units/f02-how-print-works-and-hearing-sounds/activities.md) | 3 to 6 | 7 |
+| [Short a](../units/f03-short-a/activities.md) | 7 to 10 | 8 |
+| [Short i](../units/f04-short-i/activities.md) | 10 to 13 | 8 |
+| [Short o](../units/f05-short-o/activities.md) | 13 to 16 | 7 |
+| [Short u](../units/f06-short-u/activities.md) | 16 to 19 | 8 |
+| [Short e](../units/f07-short-e/activities.md) | 20 to 23 | 7 |
+| [Changing Sounds](../units/f08-changing-sounds/activities.md) | 23 to 26 | 7 |
+| [Long Vowels](../units/f09-long-vowels/activities.md) | 26 to 29 | 8 |
+| [Ready Readers](../units/f10-ready-readers/activities.md) | 29 to 33 | 8 |
+| [Story Time](../units/r01-story-time/activities.md) | 1 to 5 | 8 |
+| [All About Books](../units/r02-all-about-books/activities.md) | 5 to 8 | 7 |
+| [Learning from Nonfiction](../units/r03-learning-from-nonfiction/activities.md) | 9 to 13 | 8 |
+| [Opinion Writing](../units/r04-opinion-writing/activities.md) | 13 to 16 | 7 |
+| [Informative Writing and Research](../units/r05-informative-writing-and-research/activities.md) | 17 to 20 | 7 |
+| [Narrative Writing](../units/r06-narrative-writing/activities.md) | 20 to 24 | 7 |
+| [Word Power: Grammar](../units/r07-word-power-grammar/activities.md) | 24 to 27 | 8 |
+| [Word Power: Meaning](../units/r08-word-power-meaning/activities.md) | 28 to 31 | 8 |
+| [Thinking Like a Computer](../units/c01-thinking-like-a-computer/activities.md) (optional extra, any time after the fall) | 17 to 25 | 10 |
 
 **Total: 223 activities.**
 

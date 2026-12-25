@@ -279,7 +279,7 @@ export function questionsByLesson(
 			const parts = lessonQuestions(l, childName)
 			if (!parts.length) return
 			drawQuestions(f, parts, {
-				title: `Lesson ${i + 1}: ${fillPlaceholders(l.title, childName)}  (${l.id})`,
+				title: `Lesson ${i + 1}: ${fillPlaceholders(l.title, childName)}`,
 				size: 10,
 			})
 			n++

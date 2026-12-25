@@ -150,7 +150,7 @@ export function parseInline(text: string, base: { bold?: boolean; italic?: boole
 		.replace(/<\/?[a-z][^>]*>/gi, "")
 		.replace(/!\[([^\]]*)\]\([^)]*\)/g, "$1")
 		.replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
-		.replace(/\\([*_`|\\[\]])/g, "$1")
+		.replace(/\\([*_`|\\[\]<>])/g, "$1")
 	const re =
 		/(\*\*)(?=\S)([\s\S]+?)(?<=\S)\1|(?<![\w*])(?:(\*)(?=\S)([\s\S]+?)(?<=\S)\*|_(?=[^_\s])([^_]*)(?<=[^_\s])_)(?![\w*])|`([^`]+)`/g
 	const out: Span[] = []
