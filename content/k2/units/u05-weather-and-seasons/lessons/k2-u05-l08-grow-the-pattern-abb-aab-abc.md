@@ -100,9 +100,9 @@ Day 3: use "Weather Pattern Parade" from the unit's Activities.
 
 ### Pattern loop cards (5 min)
 
-**You need:** the pattern tiles, the paper "train car" strips, a crayon
+**You need:** the pattern tiles, the paper "train car" strips, crayons
 
-Make a loop card: put one train car on the table with the part that repeats on it (red circle, blue square, blue square), and draw 3 dots beside it, meaning "repeat 3 times." Your child runs the loop, building the pattern in a row and touching one dot for each car: red, blue, blue; red, blue, blue; red, blue, blue. Check that the row has exactly 3 repeats. Then flip it: you build a long pattern (sun, sun, cloud, four times, with the weather pictures) and your child writes the short loop card for it: one car with sun, sun, cloud, and 4 dots. Finally, let your child write a loop card for you to run, and make one mistake as the computer (build 2 repeats for 3 dots) so your child can catch it.
+Make a loop card: take one train car strip, draw the part that repeats on it (red circle, blue square, blue square), and draw 3 dots beside it, meaning "repeat 3 times." Your child runs the loop, building the pattern in a row and touching one dot for each car: red, blue, blue; red, blue, blue; red, blue, blue. Check that the row has exactly 3 repeats. Then flip it: you build a long pattern (sun, sun, cloud, four times, with the weather pictures) and your child writes the short loop card for it: one car with sun, sun, cloud, and 4 dots. Finally, let your child write a loop card for you to run, and make one mistake as the computer (build 2 repeats for 3 dots) so your child can catch it.
 
 > **Say:** “This card is a loop. It says: build the part in the car, and repeat it one time for each dot. Can you run my loop? Now look at my long pattern. Can you make a short loop card that would build it?”
 

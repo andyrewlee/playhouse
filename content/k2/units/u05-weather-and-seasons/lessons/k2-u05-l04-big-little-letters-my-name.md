@@ -72,7 +72,7 @@ Kindergarten expects children to recognize all upper- and lowercase letters (RF.
 
 ## Day 2: practice in a new format
 
-**Mitten clothesline.** Hang a string between two chairs.
+**Mitten clothesline.** Hang a string between two chairs. (Take it down when you finish, so nobody runs into it.)
 1. Clip the 6 uppercase mittens to the line. While your child hides their eyes, tuck the lowercase mittens around the room, low and easy to see.
 2. **Say:** "A gust blew the little mittens away! Bring them back one at a time."
 3. Your child says each mitten's name and clips it next to its partner. Add 2 pairs from your child's name.

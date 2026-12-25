@@ -31,7 +31,7 @@ Kindergarten asks children to name shapes "regardless of their orientations or o
 ## Lesson script
 
 ### Warm-up: quick review (2 min)
-**Do:** Hold the pencil up, end toward your child, close to their eyes.
+**Do:** Hold the pencil up so your child can look at the flat end (never the sharp end), about a ruler's length from their face.
 **Say:** "Look at the end of my pencil. How many flat sides do you think it has? Guess first."
 **Listen for:** Any guess: "Two!" "A hundred!" "It's round!" Write the guess down. Then run your child's fingernail around the edge, one flat side at a time, counting together: "1, 2, 3, 4, 5, 6." **Say:** "Six! Was your guess close? A shape with 6 sides has a name. We'll find out what it is."
 **Do:** Quick review from Unit 2: hold up a triangle card upside down. "Is this still a triangle? How do you know?" Listen for "3 sides, 3 corners."
@@ -134,4 +134,4 @@ hexagon, oval, rhombus, circle, square, triangle, rectangle, side, corner, strai
 ## Off-screen and everyday
 
 - **Kitchen:** "What shape is this plate? This cracker? This egg?" Some crackers and cereals are hexagons or rhombuses.
-- **Windy day:** look for kites in pictures or the sky: "That kite is a rhombus!"
+- **Windy day:** look for kites in pictures or the sky: "Is that kite a rhombus? Do all 4 sides look the same length?"

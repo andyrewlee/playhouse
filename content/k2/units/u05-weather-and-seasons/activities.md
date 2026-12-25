@@ -80,7 +80,7 @@ Hands-on games for Day 3 of each lesson, the week 4 review days, and any time. E
 **Skill:** uppercase and lowercase partners (k2-u05-l04); letters review
 **Standards:** RF.K.1.d, RF.K.3.a
 **Time:** 8 to 12 minutes
-**You need:** paper mittens (trace a hand and cut out pairs), a marker, two strings tied between chairs (one line for each player), clothespins or tape
+**You need:** paper mittens (trace a hand and cut out pairs), a marker, two strings tied between chairs (one line for each player; take them down after the game), clothespins or tape
 **How to play:**
 1. Write an uppercase letter on one mitten and its lowercase partner on the other. Use 8 letters your child knows, including some from their name.
 2. Each player clips 4 uppercase mittens to their own line. Mix the lowercase mittens face down in a pile: the "snowdrift."
@@ -155,7 +155,7 @@ Hands-on games for Day 3 of each lesson, the week 4 review days, and any time. E
 1. Draw the 7 shapes down the side of your paper. **Say:** "Today we're weather spies AND shape spies. We'll look outside and inside."
 2. Go for a walk (or look out windows). Model: "I spy a rectangle window above the door." "I spy an oval puddle next to the sidewalk."
 3. Your child spies through the tube and says the shape and where it is. Your child makes a tally mark next to that shape on the paper.
-4. Look at the sky: "Do clouds have corners? Straight sides?" (No, they're curvy.) "What shape is the sun?"
+4. Look at the sky: "Do clouds have corners? Straight sides?" (No, they're curvy.) "What shape do we draw for the sun?" (Never look straight at the sun.)
 5. Spy challenge: before you head home, your child picks one shape for each of you to find on the way back. Who spots theirs first?
 6. **Report turn (Day 3 of k2-u05-l09).** Back home, before you look at the tallies, ask: "What did we spy? What was the weather?" Write the list as your child remembers it, then check it against the tallies together: "Which shape did we see the most?"
 **Make it easier:** hunt for one shape at a time ("only circles today!").
