@@ -137,9 +137,9 @@ Put yesterday's picture away. Ask, "How did I get one warm stone?" Read "The Liz
 
 ### Lizard Crossing (10 min)
 
-**You need:** 12 sheets of scrap paper, a die, a crayon
+**You need:** 12 sheets of scrap paper, tape, a die, a crayon
 
-Lay the sheets in a path across the room, like stepping stones. Color a big blue shade spot on sheets 3, 5, 8 and 10. The rest are hot sand. You're both lizards. On your turn, roll the die. You may move *up to* that many sheets, so you choose where to stop. If you stop on the shade, you're safe. If you stop on hot sand, lift one foot and do the lizard dance until your next turn, and take 1 away from your next roll. Only one lizard fits on a shade sheet. The first lizard off the far end wins. Would you rather go far, or stay cool?
+Tape the sheets down in a path across the room, like stepping stones (loose paper slides underfoot). Color a big blue shade spot on sheets 3, 5, 8 and 10. The rest are hot sand. You're both lizards. On your turn, roll the die. You may move *up to* that many sheets, so you choose where to stop. If you stop on the shade, you're safe. If you stop on hot sand, lift one foot and do the lizard dance until your next turn, and take 1 away from your next roll. Only one lizard fits on a shade sheet. The first lizard off the far end wins. Would you rather go far, or stay cool?
 
 ## Connect to life
 

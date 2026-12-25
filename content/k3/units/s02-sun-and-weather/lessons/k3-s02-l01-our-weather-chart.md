@@ -92,7 +92,7 @@ The balloon gets bigger and bigger as it climbs. Then, pop!
 
 Is that the end? No! There's a parachute. The little box floats gently down.
 
-In the United States, balloons like this go up from about 90 places, two times every day. Weather workers check again and again. That's how they learn what the sky is up to.
+In the United States, balloons like this go up from about 90 places, most of them two times every day. Weather workers check again and again. That's how they learn what the sky is up to.
 
 ## Day 2: Show what you know
 

@@ -28,7 +28,7 @@ A child this age needs things they can really do, today, and see. "Save the plan
 - A bathroom sink, a toothbrush and toothpaste.
 - A big bowl or a pot that fits under the tap.
 - A measuring cup or a plastic cup, and some empty containers for counting cups of water.
-- 10 clean pieces of trash: a jar, a box, a paper bag, a yogurt cup, a torn sock and so on. Nothing sharp.
+- 10 clean pieces of trash: a plastic jar, a box, a paper bag, a yogurt cup, a torn sock and so on. Nothing sharp.
 - Paper and crayons.
 
 ## Questions to ask
