@@ -24,7 +24,7 @@ Three-year-olds usually know only the "picture book" version of each shape; turn
 ## Before you start
 
 - Lay 4 cards in a row for the hook: a big triangle, a small triangle, a turned triangle and the oval impostor.
-- Keep the other cards (big and little circles and squares, the turned square) in the basket for the game.
+- For the game, stack all the cards (the hook row too) in a face-down pile and put the empty basket beside it.
 - Stick the sticky note on a cupboard, turned like a diamond, for the end of the game. Put one real object of each shape on the table.
 
 ## Teach it
@@ -67,15 +67,15 @@ Show once, then let your child try.
 
 ### 4. Play it (5-8 min, off screen, session B)
 
-**Session A, first round (3 min).** Right after the screen, play one short round of this, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, hide just 3 cards: a little circle, a turned triangle and a square. Your child finds each one and names it, counting corners if they need to. **Session B** plays the whole game.
 
 **Garden shape hunt.** Hide-and-find, taking turns being the hider.
 
-- **Your child's turn to hide:** you cover your eyes and count to 10 out loud. They hide 2 cards in the room. They can hide them turned or upside down to make it harder.
+- **Your child's turn to hide:** you cover your eyes and count to 10 out loud. They take 2 cards from the pile and hide them in the room. They can hide them turned or upside down to make it harder.
 - **Your turn to find:** hunt, then name each card with a question: "Big circle? Or a little one?" Name the turned square "a diamond, not a square!" once. Let your child fix you: four sides, still a square.
-- **Swap:** you hide 2, your child finds and names them, and drops them in the basket.
+- **Swap:** you hide 2 from the pile, and your child finds and names them. Every card that is found goes in the basket.
 - **The sneaky egg:** hide the impostor in one round. Whoever finds it shouts "Sneaky egg!" and puts it in a cup by itself.
-- **The end:** when the basket holds every card, tip it out. Your child sorts it into a triangle pile, a circle pile and a square pile. Whoever found the last card picks the shape for tonight's toast.
+- **The end:** when the pile is gone and the basket holds every card but the sneaky egg, tip it out. Your child sorts it into a triangle pile, a circle pile and a square pile. Whoever found the last card picks the shape for tonight's toast.
 
 *Your child may call a little triangle "a baby shape."* Agree, then ask: "A baby what? Count the corners."
 

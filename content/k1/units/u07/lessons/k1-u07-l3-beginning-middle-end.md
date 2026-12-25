@@ -62,7 +62,7 @@ Sit beside your child. The app shows story pictures and asks short questions. Ke
 
 ### 4. Play it (5-8 min, off screen, session B)
 
-**Session A, first round (3 min).** Right after the screen, play one short round of this, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, act out one job, planting. Your child is the hen and asks, "Who will help me?"; you make each animal shout "Not I!". Cutting and baking wait for tomorrow. **Session B** plays the whole game.
 
 **Act it out.** Your child is the hen. The other animals are a surprise behind your back.
 

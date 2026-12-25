@@ -66,9 +66,9 @@ Sit beside your child. No screen today? Use the second pile and the mats.
 
 ### 4. Play it (5-8 min, off screen, session B)
 
-**Session A, first round (3 min).** Right after the screen, play one short round of this, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, use the second pile: your child sorts 4 leaves and 1 rock into the bowls, moves each group onto its mat, counts it and says which has more. **Session B** plays the whole game.
 
-**Nature walk sort.** Outside, your child picks up to 5 each of two kinds of treasure, like leaves and sticks, all too big to fit in their mouth, and drops them in the treasure bag. Back inside, set the two bowls and mats out.
+**Nature walk sort.** Outside, your child picks up 5 of one kind of treasure and 2 of another, like leaves and sticks, all too big to fit in their mouth, and drops them in the treasure bag. Back inside, set the two bowls and mats out.
 
 - **Each turn:** reach into the bag without looking, pull out one treasure, name it and drop it in its bowl. Then the next player goes.
 - **Your turn:** once, drop a stick in the leaf bowl. Your child is the sorting boss and moves it.
@@ -156,4 +156,4 @@ Record each try as on their own, a little help, or not yet. The skill is secure 
 
 - **Laundry:** sort socks and shirts. "How many shirts? Which pile has more?"
 - **Snack:** crackers and banana slices on your child's plate; they guess which has more, then count.
-- **Park:** collect a few leaves and stones in your child's pockets, then sort and count on the bench.
+- **Park:** collect a few leaves and big stones in a bag, then sort and count on the bench.

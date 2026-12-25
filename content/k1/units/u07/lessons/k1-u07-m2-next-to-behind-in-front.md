@@ -64,7 +64,7 @@ Sit beside your child. No screen today? Do the same with the real toy and pot.
 
 ### 4. Play it (5-8 min, off screen, session B)
 
-**Session A, first round (3 min).** Right after the screen, play one short round of this, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, fly the bug through three landings, one each next to, behind and in front of the pot. You call the place, your child lands it, and you both say where it is. **Session B** plays the whole game.
 
 **Garden Bug Hide and Seek.** One player is the bug pilot, one is the photographer. Lay the 3 position cards face down.
 

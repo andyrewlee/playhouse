@@ -65,7 +65,7 @@ Show once, then let your child try. Let a hint play before you help.
 
 ### 4. Play it (5-8 min, off screen, session B)
 
-**Session A, first round (3 min).** Right after the screen, play one short round of this, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, hunt with one box and just your child's first-letter card. They look through the spyglass, find the letter and lay the card beside it. **Session B** plays the whole game.
 
 **House letter hunt.** Line up 3 boxes or labels on the floor. Fan your 3 letter cards face down.
 

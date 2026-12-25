@@ -65,7 +65,7 @@ Show once, then let your child try.
 
 ### 4. Play it (5-8 min, off screen, session B)
 
-**Session A, first round (3 min).** Right after the screen, play one short round of this, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, play "pick up and plant": your child drops 5 apples in the pot one at a time as they count, and tells you how many. Then do all 10 together. **Session B** plays the whole game.
 
 **Plant a long row.** Two gardeners. All 10 apples go in the pot. Your child plants on the 5-box mat. You plant on the uncovered half of the 10-circle mat.
 

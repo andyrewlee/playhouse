@@ -66,7 +66,7 @@ Sit beside your child. The app shows a picture and some words, and asks which is
 
 ### 4. Play it (5-8 min, off screen, session B)
 
-**Session A, first round (3 min).** Right after the screen, play one short round of this, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, your child draws one thing on plain paper, anything they like, and tells you what to write under it. Read it back with your finger under the words. Garden mail waits for tomorrow. **Session B** plays the whole game.
 
 **Draw and Tell.** Today you are making garden mail for someone at home.
 

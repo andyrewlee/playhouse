@@ -67,7 +67,7 @@ Sit beside your child. No screen today? Do it again with the counters.
 
 ### 4. Play it (5-8 min, off screen, session B)
 
-**Session A, first round (3 min).** Right after the screen, play one short round of this, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, use 4 counters: your child deals them out, one for Teddy and one for them, until the bowl is empty. Check the plates together. Same? The real snack waits for tomorrow. **Session B** plays the whole game.
 
 **Real snack share.** Hands washed, sitting down. Put 4 snack pieces in the bowl. Take turns being the dealer.
 
