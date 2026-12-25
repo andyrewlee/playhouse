@@ -53,7 +53,7 @@ About 10 minutes.
 
 ### Step 4. Split: idiom or saying? (6 min)
 
-**Do:** Shuffle both colors together, face down, with the colors hidden in the bag. You pull each card and read it aloud without showing its color. Your child puts it on the Idiom side or the Saying side of the table, then checks the color.
+**Do:** Put the cards of both colors in the bag and mix them. You pull one card at a time and read it aloud, hiding its color. Your child puts it on the Idiom side or the Saying side of the table, then checks the color.
 
 **Say:** "Test: can it stand alone as advice? Haste makes waste can. Under the weather can't; it has to sit inside a sentence about someone."
 

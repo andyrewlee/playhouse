@@ -116,7 +116,7 @@
       {
         "type": "choose",
         "say": "Although it was raining, the soccer game went on. What does although tell you?",
-        "options": [{"text": "the rain caused the game"}, {"text": "the rain is an example of a game"}, {"text": "the game happened even though the rain might have stopped it"}],
+        "options": [{"text": "the game went on because of the rain"}, {"text": "the game stopped when the rain began"}, {"text": "the game happened even though the rain might have stopped it"}],
         "answer": 2,
         "hints": ["Would rain usually help a soccer game or get in the way?", "Although means even though. What happened even though it rained?"],
         "praise": "Yes. Although shows that something happens even when another thing might stop it."

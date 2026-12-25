@@ -63,7 +63,7 @@ About 10 minutes.
 
 **Say:** "These are homographs: same spelling, different meaning, sometimes a different sound. Finish the sentence before you decide."
 
-**Your child:** The dove card trips most children: "The dove dove" with the same sound twice. Ask, "Which dove is a bird? Which one is what it did?" Then they read it as DUV then DOHV. Check one respelling in the dictionary.
+**Your child:** The dove card trips most children: "The dove dove" with the same sound twice. Ask, "Which dove is a bird? Which one is what it did?" Then they read it as DUHV then DOHV. Check one respelling in the dictionary.
 
 ### Step 5. Pick: the kind word or the unkind one (6 min)
 

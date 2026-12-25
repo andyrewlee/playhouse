@@ -83,7 +83,7 @@
       {
         "type": "choose",
         "say": "Because the town had almost no rain for four months, there was a drought, and the farmers' crops dried up. What is a drought?",
-        "options": [{"text": "a long time with little or no rain"}, {"text": "a big flood after a storm"}, {"text": "a cold spell with lots of snow"}],
+        "options": [{"text": "a long time with little or no rain"}, {"text": "a big flood after a storm"}, {"text": "a field of dead crops"}],
         "answer": 0,
         "hints": ["Find the signal word because. What caused the drought?", "No rain for months made the crops dry up. Which choice matches that cause?"],
         "praise": "Yes. The cause told you what a drought is. That's a cause-and-effect clue."
@@ -91,7 +91,7 @@
       {
         "type": "choose",
         "say": "Leo is frugal, just like his grandmother, who saves every rubber band and never buys anything she does not need. What does frugal mean?",
-        "options": [{"text": "careless with money"}, {"text": "careful not to waste money or things"}, {"text": "happy to give things away"}],
+        "options": [{"text": "careless with money"}, {"text": "careful not to waste money or things"}, {"text": "old, like a grandmother"}],
         "answer": 1,
         "hints": ["The words just like compare Leo to someone. Who is it?", "Grandma saves rubber bands and buys only what she needs. What is she careful about?"],
         "praise": "Right. The comparison to Grandma showed you what frugal means."
@@ -99,7 +99,7 @@
       {
         "type": "choose",
         "say": "Unlike her chatty older brother, Maya was taciturn at family dinners. What does taciturn mean?",
-        "options": [{"text": "loud and funny"}, {"text": "hungry and in a hurry"}, {"text": "quiet, saying very little"}],
+        "options": [{"text": "loud and funny"}, {"text": "younger than her brother"}, {"text": "quiet, saying very little"}],
         "answer": 2,
         "hints": ["The signal word unlike tells you Maya is the opposite of someone. Who?", "Her brother is chatty. What is the opposite of chatty?"],
         "praise": "Yes. Unlike told you to look for the opposite. That's a contrast clue."
@@ -130,7 +130,7 @@
       {
         "type": "choose",
         "say": "Read: The trail was icy and treacherous; consequently, the rangers closed it for the day. Which word signals a cause and effect?",
-        "options": [{"text": "consequently"}, {"text": "icy"}, {"text": "for the day"}],
+        "options": [{"text": "consequently"}, {"text": "and"}, {"text": "for the day"}],
         "answer": 0,
         "hints": ["Which word means as a result?", "The trail was dangerous, and that is why the rangers closed it. Which word links the why to the result?"],
         "praise": "Yes. Consequently means as a result, so it signals cause and effect."

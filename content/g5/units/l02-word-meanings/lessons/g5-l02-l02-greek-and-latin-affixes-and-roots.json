@@ -90,7 +90,7 @@
       {
         "type": "choose",
         "say": "Inter means between, rupt means break, and -ion means the act of. What is an interruption?",
-        "options": [{"text": "the act of building something new"}, {"text": "a loud sound from far away"}, {"text": "the act of breaking in between, like cutting into someone's talking"}],
+        "options": [{"text": "the act of breaking something in half"}, {"text": "a rest between two jobs"}, {"text": "the act of breaking in between, like cutting into someone's talking"}],
         "answer": 2,
         "hints": ["Say the meaning of each part: inter, rupt, -ion.", "Between plus break plus the act of. Which choice puts those together?"],
         "praise": "Right. You put three parts together to build the meaning."
@@ -113,7 +113,7 @@
       {
         "type": "choose",
         "say": "Aud means hear, in- means not, and -ible means can be. What does inaudible mean?",
-        "options": [{"text": "too quiet to be heard"}, {"text": "easy to see"}, {"text": "very loud"}],
+        "options": [{"text": "too quiet to be heard"}, {"text": "unable to be seen"}, {"text": "very loud"}],
         "answer": 0,
         "hints": ["Start with the root aud. What does it mean?", "Not plus hear plus can be: something that cannot be heard. Which choice says that?"],
         "praise": "Yes. In- flipped the meaning to not."
@@ -121,7 +121,7 @@
       {
         "type": "choose",
         "say": "Micro means small, bio means life, logy means study of, and -ist means a person who. What does a microbiologist do?",
-        "options": [{"text": "studies tiny living things"}, {"text": "draws maps of the earth"}, {"text": "measures heat and cold"}],
+        "options": [{"text": "studies tiny living things"}, {"text": "is a small person who studies life"}, {"text": "measures heat and cold"}],
         "answer": 0,
         "hints": ["A biologist is a person who studies life. What does micro add?", "Small plus life plus study of plus a person who. Which job fits?"],
         "praise": "Right. Four parts, one clear meaning."
@@ -137,7 +137,7 @@
       {
         "type": "choose",
         "say": "Contra means against and dict means say. What do you do when you contradict someone?",
-        "options": [{"text": "agree with everything they said"}, {"text": "say the opposite of what they said"}, {"text": "write them a letter"}],
+        "options": [{"text": "agree with everything they said"}, {"text": "say the opposite of what they said"}, {"text": "say the same thing again"}],
         "answer": 1,
         "hints": ["Dict means say. You also see it in dictionary and predict.", "Against plus say. If you say something against what someone said, what are you doing?"],
         "praise": "Right. Contradict means to say against."

@@ -21,7 +21,7 @@ About 10 minutes.
   - He was as quiet as a mouse during the movie.
   - Our classroom was a beehive before the science fair. Students buzzed from table to table, and every desk hummed with work.
   - The old floorboards groaned as we tiptoed up the stairs.
-- Sticky notes, a sheet of paper folded in half, crayons, paper and a pencil.
+- Sticky notes, a highlighter, a sheet of paper folded in half, crayons, paper and a pencil.
 
 ## Questions to ask
 

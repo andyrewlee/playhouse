@@ -32,7 +32,7 @@
       "id": "g5-l02-l05-c1",
       "prompt": "Say: 'Mia signed up for four clubs, soccer and guitar lessons, and her mom told her not to bite off more than she could chew. What does the idiom mean? Which part of the situation told you?'",
       "lookFor": "Don't take on more than you can handle; the clue is that Mia signed up for so many activities at once.",
-      "ifNotYet": "Ask, 'What would happen if you put a huge bite of sandwich in your mouth? How is that like Mia's fall?' Then try two more idioms in short situations.",
+      "ifNotYet": "Ask, 'What would happen if you put a huge bite of sandwich in your mouth? How is that like signing up for so many things at once?' Then try two more idioms in short situations.",
       "standards": ["L.5.5.b"],
       "milestone": "Secure: the meaning and the clue from the situation, with no hint."
     },
@@ -81,7 +81,7 @@
       {
         "type": "choose",
         "say": "I'm on thin ice with my teacher after forgetting my homework twice this week. What does on thin ice mean?",
-        "options": [{"text": "ice skating on a pond"}, {"text": "in a risky spot, close to getting in trouble"}, {"text": "feeling very cold"}],
+        "options": [{"text": "ice skating on a pond"}, {"text": "in a risky spot, close to getting in trouble"}, {"text": "being treated coldly by the teacher"}],
         "answer": 1,
         "hints": ["What could happen if you walk on thin ice?", "Forgetting homework twice could lead to what? Which choice matches that danger?"],
         "praise": "Yes. Thin ice could crack, and one more missed homework could mean trouble."

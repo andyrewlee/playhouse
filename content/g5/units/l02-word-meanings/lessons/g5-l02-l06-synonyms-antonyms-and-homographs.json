@@ -83,7 +83,7 @@
       {
         "type": "choose",
         "say": "Wind is a homograph. Which sentence uses wind to mean turn or twist something around?",
-        "options": [{"text": "The cold wind blew the leaves across the yard."}, {"text": "Please wind the kite string back onto the stick."}],
+        "options": [{"text": "The cold wind blew the leaves across the yard."}, {"text": "Please wind the kite string back onto the stick."}, {"text": "We could hear the wind in the trees."}],
         "answer": 1,
         "hints": ["In one sentence, wind is moving air. In the other, someone does something with string.", "Which sentence has a person turning something around and around?"],
         "praise": "Yes. You used the sentence to choose the meaning, and the sound: wind, like find."
@@ -91,7 +91,7 @@
       {
         "type": "choose",
         "say": "The puppy will tear the paper if you leave it on the floor. Which meaning of tear fits?",
-        "options": [{"text": "a drop of water from your eye"}, {"text": "to rip something apart"}],
+        "options": [{"text": "a drop of water from your eye"}, {"text": "to rip something apart"}, {"text": "a hole in your clothes"}],
         "answer": 1,
         "hints": ["What would a puppy do to paper on the floor?", "Is tear a thing here, or an action the puppy does?"],
         "praise": "Right. Here tear is an action, and it sounds like bear."
@@ -99,7 +99,7 @@
       {
         "type": "choose",
         "say": "The old path was narrow, but the new path is broad enough for two bikes side by side. What does broad mean?",
-        "options": [{"text": "wide"}, {"text": "short"}, {"text": "rocky"}],
+        "options": [{"text": "wide"}, {"text": "short"}, {"text": "narrow"}],
         "answer": 0,
         "hints": ["The word but tells you the new path is different from the old one. How?", "Broad is the opposite of narrow. What is the opposite of narrow?"],
         "praise": "Yes. The antonym narrow helped you understand broad."
@@ -137,7 +137,7 @@
       {
         "type": "choose",
         "say": "Read: The desert was dry and empty. A good friend will never desert you. What does desert mean in the second sentence?",
-        "options": [{"text": "a dry, sandy place"}, {"text": "to leave someone alone when they need you"}],
+        "options": [{"text": "a dry, sandy place"}, {"text": "a sweet treat after dinner"}, {"text": "to leave someone alone when they need you"}],
         "answer": 1,
         "hints": ["In the second sentence, is desert a place or something a friend does?", "A good friend will never do this to you. Which meaning fits?"],
         "praise": "Right. In the second sentence it's an action, said dih-ZURT."

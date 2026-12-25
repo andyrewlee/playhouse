@@ -110,7 +110,7 @@
       {
         "type": "choose",
         "say": "Your science book about plants uses the word stomata. Where should you look first to find what it means in that book?",
-        "options": [{"text": "the glossary at the back of the book"}, {"text": "a thesaurus"}, {"text": "the book's cover"}],
+        "options": [{"text": "the glossary at the back of the book"}, {"text": "a thesaurus"}, {"text": "the table of contents"}],
         "answer": 0,
         "hints": ["Which reference explains the important words of one book?", "A thesaurus gives synonyms. Which tool gives a meaning written for this book?"],
         "praise": "Right. A glossary explains words the way that book uses them."
@@ -126,9 +126,9 @@
       {
         "type": "choose",
         "say": "Plants use the energy in light to turn water and carbon dioxide into sugar and oxygen. What is this called?",
-        "options": [{"text": "photosynthesis"}, {"text": "evaporation"}, {"text": "digestion"}],
+        "options": [{"text": "photosynthesis"}, {"text": "evaporation"}, {"text": "photography"}],
         "answer": 0,
-        "hints": ["Think about the word parts. Which word has photo, meaning light?", "Photo means light and synthesis means putting together. Which word is it?"],
+        "hints": ["Think about the word parts. Two of these words start with photo, meaning light. Which one is about plants?", "Photo means light and synthesis means putting together. Which word is it?"],
         "praise": "Right. You used a science word from the passage and its parts."
       },
       {
@@ -149,7 +149,7 @@
       {
         "type": "choose",
         "say": "You are looking up a word on an online dictionary with a grown-up nearby. A pop-up says type your name and address to win a prize. What should you do?",
-        "options": [{"text": "type your name to win"}, {"text": "close it and tell your grown-up"}, {"text": "click it to see what happens"}],
+        "options": [{"text": "type your name to win"}, {"text": "close it and tell your grown-up"}, {"text": "type only your first name, to be safe"}],
         "answer": 1,
         "hints": ["Is your name and address private information?", "You never give private information to a pop-up. Who should you tell?"],
         "praise": "Yes. Close it and tell your grown-up. Your name and address stay private."
