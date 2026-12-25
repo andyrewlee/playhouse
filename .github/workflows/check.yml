@@ -55,3 +55,20 @@ jobs:
       - run: bun install --frozen-lockfile
       - run: bun run --cwd packages/content build
       - run: ${{ matrix.run }}
+
+  # The app as it would be served, kept for a day to try out: `gh run download <run> -n site`.
+  site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+        with: { bun-version: 1.4.2 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - run: bun install --frozen-lockfile
+      - run: bun run --cwd packages/content build
+      - run: cd apps/app && node_modules/.bin/vite build --outDir "$RUNNER_TEMP/site" --emptyOutDir
+      - uses: actions/upload-artifact@v4
+        with:
+          { name: site, path: "${{ runner.temp }}/site", retention-days: 1, compression-level: 1 }
