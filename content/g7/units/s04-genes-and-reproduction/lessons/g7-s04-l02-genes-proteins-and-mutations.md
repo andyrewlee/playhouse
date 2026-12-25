@@ -25,6 +25,7 @@ About 10 minutes.
 - Beads, dry pasta or paper squares in 9 colors, and string or a pipe cleaner. Paper squares taped in a row work well.
 - The code table in Step 2, copied out.
 - 12 coins and some sticky tape.
+- **For the next lesson:** on Day 3, start its seeds. They need a week to grow, and its Prep says how.
 
 ## Questions to ask
 

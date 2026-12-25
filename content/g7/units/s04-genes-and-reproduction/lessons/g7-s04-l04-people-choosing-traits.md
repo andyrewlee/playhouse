@@ -24,7 +24,7 @@ About 10 minutes.
 
 - Two dice, and paper ruled into six rows (start and generations 1 to 5) and ten columns.
 - If you can, two or three of the cabbage family from the shop: kale, broccoli, Brussels sprouts.
-- Two public pages or articles about genetically modified food from different kinds of source, for Day 2. Read them first.
+- For Day 2, two public pages about genetically modified food from different kinds of source, such as a government agency and a group that is for it or against it. Read them first.
 
 ## Questions to ask
 
