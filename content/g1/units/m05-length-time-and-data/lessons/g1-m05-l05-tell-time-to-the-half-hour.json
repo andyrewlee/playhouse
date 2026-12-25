@@ -48,14 +48,14 @@
         "title": "Tell time to the half hour",
         "instructions_parent": "Read the problems aloud and keep the paper plate clock nearby. Your child writes each time in the box or on the line, and shows 6:30 on the plate clock for problem 6.",
         "items": [
-          {"type": "problem", "text": "Kwame's swim lesson starts when the long hand points to 12 and the short hand points to 3. What time is it?", "answer": "box", "visual": {"kind": "clock", "size": 1.3, "hour": 3, "minute": 0}},
-          {"type": "problem", "text": "The long hand points to 6 and the short hand is halfway between 3 and 4. What time is it?", "answer": "box", "visual": {"kind": "clock", "size": 1.3, "hour": 3, "minute": 30}},
-          {"type": "problem", "text": "Sofia's family leaves for the farmers market when the long hand points to 6 and the short hand is halfway between 9 and 10. What time do they leave?", "answer": "box", "visual": {"kind": "clock", "size": 1.3, "hour": 9, "minute": 30}},
+          {"type": "problem", "text": "This clock shows when Kwame's swim lesson starts. What time does it start?", "answer": "box", "visual": {"kind": "clock", "size": 1.3, "hour": 3, "minute": 0}},
+          {"type": "problem", "text": "Look at the clock. What time is it?", "answer": "box", "visual": {"kind": "clock", "size": 1.3, "hour": 3, "minute": 30}},
+          {"type": "problem", "text": "This clock shows when Sofia's family leaves for the farmers market. What time do they leave?", "answer": "box", "visual": {"kind": "clock", "size": 1.3, "hour": 9, "minute": 30}},
           {"type": "problem", "text": "Dinner is at half past 5. Write it the digital way.", "answer": "box"},
           {"type": "problem", "text": "Write half past 11 the digital way.", "answer": "box"},
           {"type": "oral", "text": "Show **6:30** on the plate clock."},
           {"type": "problem", "text": "At 1:30, the short hand is between ___ and ___.", "answer": "none"},
-          {"type": "problem", "text": "Kwame says the clock shows 8:30. The long hand is on 6 and the short hand is between 7 and 8. Is Kwame right?", "answer": "lines", "lines": 1, "visual": {"kind": "clock", "size": 1.3, "hour": 7, "minute": 30}},
+          {"type": "problem", "text": "Kwame says this clock shows 8:30. Is Kwame right? What time is it?", "answer": "lines", "lines": 1, "visual": {"kind": "clock", "size": 1.3, "hour": 7, "minute": 30}},
           {"type": "problem", "text": "Sofia puts cookies in the oven at 4 o'clock. They bake for half an hour. What time do they come out?", "answer": "box"},
           {"type": "problem", "text": "Put these times in order from earliest to latest: 3:30, 2:30, 3:00.\n_____ , _____ , _____", "answer": "none"}
         ]

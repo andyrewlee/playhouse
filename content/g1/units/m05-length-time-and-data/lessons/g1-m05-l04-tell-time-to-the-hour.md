@@ -70,16 +70,16 @@ About 10 minutes, once.
 
 ## Day 2: Practice
 
-Read the problems aloud and keep the paper plate clock nearby. Your child writes each time in the box or on the line, and draws both hands on the clock in 9.
+Read the problems aloud and keep the paper plate clock nearby. Your child writes each time in the box or on the line, and draws both hands on the clock in 9. The clocks for 1, 2 and 8 are drawn on the printed page. Without it, set the plate clock to 4:00, 9:00 and 6:00.
 
-1. The kitchen clock shows when Arjun gets home from the park. The short hand points to 4 and the long hand points to 12. What time is it?
-2. Mei's story time at the library starts when the short hand points to 9 and the long hand points to 12. What time does it start?
+1. This kitchen clock shows when Arjun gets home from the park. What time is it?
+2. This clock shows when Mei's story time at the library starts. What time does it start?
 3. Soccer practice is at 6 o'clock. Write it the digital way.
 4. Write 10 o'clock the digital way.
 5. Read this time: 1:00. Show it on the plate clock.
 6. Read this time: 8:00. Show it on the plate clock.
 7. At 2 o'clock, where does the long hand point?
-8. Arjun says it's 12 o'clock. The short hand is on 6 and the long hand is on 12. Is Arjun right? What time is it?
+8. Arjun looks at this clock and says it's 12 o'clock. Is Arjun right? What time is it?
 9. The bread comes out of the oven at 11:00. Draw the hands on the clock.
 
 **Answer key:** 1. 4 o'clock, 4:00. 2. 9 o'clock, 9:00. 3. 6:00. 4. 10:00. 5. 1 o'clock: short hand on 1, long hand on 12. 6. 8 o'clock: short hand on 8, long hand on 12. 7. To 12. 8. No, it is 6 o'clock, because the short hand tells the hour. 9. A short hand pointing to 11 and a long hand pointing to 12.

@@ -72,16 +72,16 @@ About 5 minutes.
 
 ## Day 2: Practice
 
-Read the problems aloud and keep the plate clock nearby. Your child writes each time in the box or on the line, and shows 6:30 on the plate clock for problem 6.
+Read the problems aloud and keep the plate clock nearby. Your child writes each time in the box or on the line, and shows 6:30 on the plate clock for problem 6. The clocks for 1, 2, 3 and 8 are drawn on the printed page. Without it, set the plate clock to 3:00, 3:30, 9:30 and 7:30.
 
-1. Kwame's swim lesson starts when the long hand points to 12 and the short hand points to 3. What time is it?
-2. The long hand points to 6 and the short hand is halfway between 3 and 4. What time is it?
-3. Sofia's family leaves for the farmers market when the long hand points to 6 and the short hand is halfway between 9 and 10. What time do they leave?
+1. This clock shows when Kwame's swim lesson starts. What time does it start?
+2. Look at the clock. What time is it?
+3. This clock shows when Sofia's family leaves for the farmers market. What time do they leave?
 4. Dinner is at half past 5. Write it the digital way.
 5. Write half past 11 the digital way.
 6. Show 6:30 on the plate clock.
 7. At 1:30, the short hand is between which two numbers?
-8. Kwame says the clock shows 8:30. The long hand is on 6 and the short hand is between 7 and 8. Is Kwame right?
+8. Kwame says this clock shows 8:30. Is Kwame right? What time is it?
 9. Sofia puts cookies in the oven at 4 o'clock. They bake for half an hour. What time do they come out?
 10. Put these times in order from earliest to latest: 3:30, 2:30, 3:00.
 
