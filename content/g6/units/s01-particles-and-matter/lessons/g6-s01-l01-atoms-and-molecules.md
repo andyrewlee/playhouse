@@ -84,7 +84,7 @@ Adam is a stick figure. He finds a ball, dances with it, bounces on a trampoline
 
 But Adam wasn't made with a pencil. He was made with molecules, moved one at a time. In 2013, Guinness World Records named *A Boy and His Atom* the smallest stop-motion film in the world.
 
-The film was made by scientists at a research center in California that belongs to the computer company IBM. Andreas Heinrich and his team worked there on an odd question: how few atoms could you use to store one piece of information? For that job they needed to move atoms around and put them exactly where they wanted. Somebody had the idea of using the same machine to make a cartoon.
+The film was made by scientists at a research center in California that belonged to the computer company IBM. Andreas Heinrich and his team worked there on an odd question: how few atoms could you use to store one piece of information? For that job they needed to move atoms around and put them exactly where they wanted. Somebody had the idea of using the same machine to make a cartoon.
 
 You can't pick up a molecule with tweezers. The tips of the tweezers are made of atoms too, millions and millions of them. It would be like trying to pick up a poppy seed with two mountains. You can't see a molecule with an ordinary microscope either, because light itself is too coarse to show anything so small.
 
