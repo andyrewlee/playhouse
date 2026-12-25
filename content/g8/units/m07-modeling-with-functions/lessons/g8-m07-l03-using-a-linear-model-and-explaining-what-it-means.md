@@ -41,6 +41,8 @@ About 10 minutes.
 
 ### Step 2. Stack: build a model from a tower of cups (9 min)
 
+**Tip:** If your child already did this in "Linear functions and y = mx + b", don't repeat it. Use a different kind of cup or bowl, measure only 2 of them and 5 of them, and have your child find the model from those two points. Then go to Step 3.
+
 **Do:** Your child stands 1 cup on the table and measures its height. Then 2 cups nested, then 3, 4 and 5, measuring each time. They record a table: cups and centimeters. A typical table: 1, 2, 3, 4, 5 cups and 11.5, 13, 14.5, 16, 17.5 cm.
 
 **Say:** "Each cup we add makes the tower how much taller? Why not a whole cup's height?"

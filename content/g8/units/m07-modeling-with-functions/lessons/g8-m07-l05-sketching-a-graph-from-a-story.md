@@ -96,7 +96,7 @@ The app's game for this lesson (about 8 minutes) shows the same kinds of stories
 ## If your child needs more support
 
 - Use the three-column planning list (time piece; up, down or flat; steep or gentle, straight or curved) for every story before drawing.
-- Act the story out: your child walks toward and away from a wall while you call out the time, then sketches what they did.
+- Act the story out: your child goes toward and away from a wall while you call out the time, then sketches what they did.
 - Before sketching the bottle, have your child pour 2 cups and measure the gap between the marks, so the idea "same cup, same rise" is in their hands first.
 
 ## If your child is ready for more

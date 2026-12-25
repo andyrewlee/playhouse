@@ -130,7 +130,7 @@ Together, write steps for a checker that reads a list of points one at a time. A
 - **Plotting (x, y) as up first, then across.** Before each coin or dot, your child points to the x-axis and says "input, across", then the y-axis and says "output, up".
 - **Calling a graph not a function because two points are at the same height.** That is two inputs with one output, which is allowed. Hang the string at each of those inputs: it touches once each time.
 - **Checking a point by looking only.** (5, 10) looks like it sits on y = 2x + 1, but the rule gives 11. Always put the input into the rule and compare.
-- **Thinking curves are never functions.** The ball path and y = x² curve and are functions. Use the string, not the shape.
+- **Thinking curves are never functions.** The ball path and y = x² both curve, and both are functions. Use the string, not the shape.
 
 ## Quick check
 

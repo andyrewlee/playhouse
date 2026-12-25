@@ -12,7 +12,7 @@ Nobody hands you a full table. You see two bills, two measurements or a graph, a
 
 About 10 minutes.
 
-- A thick rubber band, a paper clip, a zip-top sandwich bag and 12 identical heavy things to put in it: AA batteries, quarters or small cans all work. Loop the band over a cabinet knob or door handle, hook the bag's corner to it with the paper clip, and tape a ruler beside it with 0 at the top of the band.
+- A thick rubber band, a paper clip, a zip-top sandwich bag and 12 identical heavy things to put in it: AA batteries or small cans work well. (With quarters, use your thinnest band, or it will hardly stretch.) Loop the band over a cabinet knob or door handle, hook the bag's corner to it with the paper clip, and tape a ruler beside it with 0 at the top of the band.
 - On an index card, write the pool story: "A pool cleaner charges the same visit fee every time plus the same price per hour. A 2-hour visit costs $130. A 5-hour visit costs $265."
 - On grid paper, draw the streaming graph: the x-axis "months" numbered 0 to 8, the y-axis "total paid in dollars" numbered 0 to 70 with each square worth $2, and a line from (0, 12) through (4, 40) and (8, 68).
 - A pencil, colored pencils, a calculator and a deck of playing cards for the game.

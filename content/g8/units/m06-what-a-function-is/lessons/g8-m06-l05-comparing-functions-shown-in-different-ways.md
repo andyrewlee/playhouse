@@ -12,7 +12,7 @@ Real choices rarely come in matching forms: one phone company prints a price lis
 
 About 10 minutes.
 
-- In a hallway or along a wall, stick 21 sticky notes on the floor in a line, a short step apart (about 30 cm), numbered 0 to 20. The line is about 6 meters long. The race uses only 0 to 16, so stop there if you run out of room.
+- In a hallway or along a wall, stick 21 sticky notes on the floor in a line, a short step apart (about 30 cm), numbered 0 to 20. The line is about 6 meters long. The race uses only 0 to 16, so stop there if you run out of room. Or put them along a table and race two coins.
 - Write Plan A on a card: "$25 a month plus $5 for each gigabyte of data". On grid paper, draw Plan B as a straight line through (0, 40) and (4, 52), with gigabytes across (0 to 12) and dollars up (0 to 90).
 - On cards: Function A, y = 4x + 3; Function B, the table x 0, 2, 5 and y 1, 11, 26; "Tank A starts with 300 liters and loses 12 liters each minute"; "Tank B: y = 260 − 8x, liters after x minutes".
 - Colored pencils in two colors, a ruler, paper, a pencil and a calculator.

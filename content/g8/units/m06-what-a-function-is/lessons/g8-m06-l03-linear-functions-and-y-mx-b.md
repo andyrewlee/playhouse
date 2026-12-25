@@ -50,7 +50,7 @@ About 10 minutes.
 
 **Say:** "Equal steps up for equal steps across. What shape do you get? Where does the line cross the y-axis?"
 
-**Your child:** "A straight line. It crosses at 11." Many say 12, reading the first row. Ask "12 is how tall at how many cups?" (1.) "The y-axis is 0 cups. Take one lip off: 11." Then: "So the height is h = 1n + 11. For 50 cups, 50 + 11 = 61 cm." Compare with the guess from Step 1. "On the floor, that's only a little above your knee."
+**Your child:** "A straight line. It crosses at 11." Many say 12, reading the first row. Ask "12 is how tall at how many cups?" (1.) "The y-axis is 0 cups. Take one lip off: 11." Then: "So the height is h = 1n + 11. For 50 cups, 50 + 11 = 61 cm." Compare with the guess from Step 1. "Fifty cups, and it's still lower than the table."
 
 ### Step 4. Explain: why the step never changes (6 min)
 
