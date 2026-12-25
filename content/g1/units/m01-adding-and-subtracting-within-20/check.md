@@ -21,7 +21,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 5. **Think addition (1.OA.B.4).** "To find 13 - 9, what do you add to 9 to make 13?" **Answer:** 4, so 13 - 9 = 4
 6. **Count back (1.OA.C.5).** "What is 15 - 2? Count back." **Answer:** 13 ("14, 13")
 7. **Facts within 10, quickly (1.OA.C.6).** "6 + 4, 9 - 3, 7 + 2, 8 - 5." **Answer:** 10, 6, 9, 3, each within a few seconds
-8. **Group three numbers (1.OA.B.3).** Write 4 + 7 + 6. "Which two would you add first? What is the total?" **Answer:** 4 + 6 first, then 7 more: 17
+8. **Group three numbers (1.OA.B.3).** Write 4 + 7 + 6. "Which two would you add first? What is the total?" **Answer:** 17; a strong answer adds 4 + 6 first, then 7 more, and any order that gets 17 is right
 9. **Compare story (1.OA.A.1).** "Leo has 14 stickers. Ana has 9 stickers. How many more stickers does Leo have?" **Answer:** 5
 10. **Helping fact (1.OA.B.4).** "What is 12 - 8? Tell me the addition fact that helps." **Answer:** 4, because 8 + 4 = 12
 11. **Mixed: story and turn-around (1.OA.A.1, 1.OA.B.3).** "Ben has 4 apples. He gets 9 more. How many apples does Ben have now? Which number did you start counting from?" **Answer:** 13, starting from 9 (or making a ten)

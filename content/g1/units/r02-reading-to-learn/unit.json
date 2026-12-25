@@ -20,7 +20,7 @@
   "checks": [
     {
       "id": "g1-r02-check-01",
-      "prompt": "Read All About Snails together. Then ask: 'What is this whole text mostly about? How do you know?'",
+      "prompt": "Read All About Snails (in the unit guide) together. Then ask: 'What is this whole text mostly about? How do you know?'",
       "lookFor": "Snails, with a reason such as 'every part tells about snails' or 'the title and headings are all about snails'.",
       "ifNotYet": "Revisit g1-r02-l02. After each information book this week, ask 'What was it mostly about?' and check each page together. Then redo this standard's items on a new day.",
       "standards": ["RI.1.2"],
@@ -47,7 +47,7 @@
     },
     {
       "id": "g1-r02-check-04",
-      "prompt": "Show the check picture. Ask: 'Use the picture and the words to tell me about a snail's feelers.'",
+      "prompt": "Show the picture you drew for the check (the unit guide says what to draw). Ask: 'Use the picture and the words to tell me about a snail's feelers.'",
       "lookFor": "A snail has four feelers on its head, and its eyes are on the tips of the two long ones (the dots in the picture); your child uses both the picture and the words.",
       "ifNotYet": "Revisit g1-r02-l06. Before reading each page of an information book, talk about the picture, then read the words and put the two together. Then redo this standard's items on a new day.",
       "standards": ["RI.1.7"],
@@ -92,7 +92,7 @@
     },
     {
       "id": "g1-r02-check-09",
-      "prompt": "Read How to Watch a Snail together. Ask: 'How are All About Snails and How to Watch a Snail the same? How are they different?'",
+      "prompt": "Read How to Watch a Snail (in the unit guide) together. Ask: 'How are All About Snails and How to Watch a Snail the same? How are they different?'",
       "lookFor": "Same: both are about snails. Different: All About Snails gives facts under headings; How to Watch a Snail gives numbered steps to follow and a You need list.",
       "ifNotYet": "Revisit g1-r02-l07. Compare two books on one topic with the same and different circles. Then redo this standard's items on a new day.",
       "standards": ["RI.1.9"],

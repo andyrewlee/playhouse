@@ -8,7 +8,7 @@ Do the check after lesson 7, over one or two sittings of about 15 minutes. Sit s
 - **Read together first:** read Bo and the Paper Boat aloud to your child once, showing the picture, then read the poem Rain aloud. Your child reads parts themselves only in items 9 and 18.
 - **Ask each item once.** You may repeat it once. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.
 - **Don't say "wrong".** Say "Thanks!" or "Nice thinking!" after each answer.
-- **Scoring:** each item is Got it (right without help), With help, or Not yet. A standard is secure when both its items are Got it. The two mixed items at the end (M1 and M2) put two skills together; they show whether your child can use the skills at once, and they don't count toward any one standard.
+- **Scoring:** each item is Got it (right without help), With help, or Not yet. When your child reads aloud in items 9 and 18, help with a few words still counts as Got it. A standard is secure when both its items are Got it. The two mixed items at the end (M1 and M2) put two skills together; they show whether your child can use the skills at once, and they don't count toward any one standard.
 - **Stop rule:** stop as soon as your child is tired or upset, and finish another day. The scores still count.
 
 ## The check

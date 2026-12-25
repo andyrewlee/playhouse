@@ -9,7 +9,7 @@
 - Wait about five seconds before helping. If your child is stuck, give one light hint, note it, and move on cheerfully.
 - Don't say "wrong". After each answer, say "Thank you" or "Nice thinking" and go on.
 - Play the items in the order below, which mixes the skills. If your child gets tired, stop and finish another day; the results still count.
-- Mark each item on the record sheet: **Got it** (right with no help), **Almost** (right after one hint) or **Not yet**. Each standard has at least two items; two "Got it" items mean secure. Any "Not yet" tells you which lesson to revisit, and the unit file lists a game to play for about a week before you check that standard again.
+- Mark each item on the record sheet: **Got it** (right with no help), **Almost** (right after one hint) or **Not yet**. Each standard has at least two items; two "Got it" items mean secure. Any "Not yet" tells you which lesson to revisit, and the "If not yet" note for that item on the unit page gives a game to play for about a week before you check that standard again.
 
 ## The check
 
@@ -20,7 +20,7 @@
 5. Say: 'Write your first and last name, and the name of someone in our family.' **Answer:** Each name starts with a capital letter, and the rest of each name is lowercase. (L.1.2.a)
 6. Say: 'Which is right: The bird sing, or The bird sings? Now finish this: Two birds ___ (sing).' **Answer:** The bird sings; Two birds sing. (L.1.1.c)
 7. Hand your child an apple or another fruit. Say: 'Tell me three describing words for it, then use one in a sentence.' **Answer:** Three fitting adjectives, such as red, round and shiny, and a sentence that uses one. (L.1.1.f)
-8. Say: 'Fill in the gaps: Sam and Lily can't find ___ dog. Let's help ___ look.' **Answer:** their dog; help them. (L.1.1.d)
+8. Say: 'Fill in they, them or their: Sam and Lily can't find ___ dog. Let's help ___ look.' **Answer:** their dog; help them. (L.1.1.d)
 9. Say: 'Finish these: I was cold, so... I was cold, but... I was cold because...' **Answer:** Three endings that fit their joining words, such as so I put on a sweater, but I kept sledding, because I forgot my coat. (L.1.1.g)
 10. Hold a spoon in your hand and point to a cup across the room. Say: 'Tell me one sentence about the spoon and one about the cup, using this or that.' **Answer:** This spoon... for the near spoon; That cup... for the far cup. (L.1.1.h)
 11. Give your child a toy. Say: 'Roll the toy toward the door. Now tell me something you do during bath time, using the word during.' **Answer:** The toy rolls closer to the door, and a sentence such as I play with my boat during bath time. (L.1.1.i)

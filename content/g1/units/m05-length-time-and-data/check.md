@@ -22,7 +22,7 @@ Do the check after lesson 7, on a day when your child is rested. It takes about 
 6. **Time to the half hour (1.MD.B.3).** Show the card 3:30. "Read this time. Show it on the plate clock." **Answer:** half past 3; long hand on 6, short hand halfway between 3 and 4
 7. **Fix the measuring (1.MD.A.2).** Lay clips along a book with a gap and an overlap. "Did I do it right? Fix it and tell me how long the book is." **Answer:** names the gap and the overlap, fixes them, gives the new count with the unit
 8. **How many more and fewer (1.MD.C.4).** Draw a chart: Cats 8, Dogs 5, Fish 3. "How many more chose cats than dogs? How many fewer chose fish than dogs?" **Answer:** 3 more; 2 fewer
-9. **Mixed: measure and order (1.MD.A.1, 1.MD.A.2).** "Measure the pencil, the spoon and the book with clips. Then put them in order from shortest to longest." **Answer:** each measured end to end, then in order; more clips means longer
+9. **Mixed: measure and order (1.MD.A.1, 1.MD.A.2).** "Measure the pencil, the spoon and the book with clips. Then put them in order from shortest to longest. How do the numbers help you?" **Answer:** each measured end to end, then in order; more clips means longer
 10. **Mixed: clock and chart (1.MD.B.3, 1.MD.C.4).** Draw a chart of toy bedtimes: 7:30 has 2 toys, 8:00 has 5, 8:30 has 3. "Show 8:30 on the plate clock. How many more toys go to bed at 8:00 than at 7:30? How many toys in all?" **Answer:** long hand on 6, short hand halfway between 8 and 9; 3 more; 10 in all
 
 ## Record sheet

@@ -37,7 +37,7 @@
     {
       "id": "g1-m01-check-04",
       "prompt": "Say: 'Maya has 7 shells. She finds some more. Now she has 12. How many did she find?'",
-      "lookFor": "5, with a reason such as '7 + 5 = 12' or counting up from 7 to 12.",
+      "lookFor": "5, found by thinking '7 + 5 = 12' or by counting up from 7 to 12.",
       "ifNotYet": "Revisit g1-m01-l05. Play Sock Puzzle Stories for a week, then ask again on a new day.",
       "standards": ["1.OA.A.1"],
       "lessons": ["g1-m01-l05"]
@@ -69,7 +69,7 @@
     {
       "id": "g1-m01-check-08",
       "prompt": "Write 4 + 7 + 6. Say: 'Which two numbers would you add first? What is the total?'",
-      "lookFor": "4 and 6 first to make 10, then 7 more: 17.",
+      "lookFor": "17. A strong answer adds 4 and 6 first to make 10, then 7 more; any order that gets 17 is right.",
       "ifNotYet": "Revisit g1-m01-l03. Play Swap for a Ten for a week, then ask again on a new day.",
       "standards": ["1.OA.B.3"],
       "lessons": ["g1-m01-l03"]

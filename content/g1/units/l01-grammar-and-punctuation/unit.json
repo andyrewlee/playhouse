@@ -75,7 +75,7 @@
     },
     {
       "id": "g1-l01-check-08",
-      "prompt": "Say: 'Fill in the gaps: Sam and Lily can't find ___ dog. Let's help ___ look.'",
+      "prompt": "Say: 'Fill in they, them or their: Sam and Lily can't find ___ dog. Let's help ___ look.'",
       "lookFor": "their dog; help them.",
       "ifNotYet": "Revisit g1-l01-l04. Play Pronoun cards with they, them and their for about a week, then redo this standard's items on a new day.",
       "standards": ["L.1.1.d"],

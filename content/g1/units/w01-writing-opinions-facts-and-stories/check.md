@@ -14,11 +14,11 @@ Do the check after lesson 6, over two or three short sittings of about 15 minute
 
 ## The check
 
-1. (W.1.1) "Which is better, summer or winter? Write an opinion piece. Tell what you think, give a reason and end it." **Answer:** The topic is named, an opinion is stated, the reason fits and starts with because, and there is a closing sentence.
+1. (W.1.1) "Which is better, summer or winter? Write an opinion piece. Tell what you think, give a reason and end it." **Answer:** The topic is named, an opinion is stated, the reason fits (often with because), and there is a closing sentence.
 2. (W.1.2) "Write a piece that teaches me about an animal you know well." **Answer:** A topic sentence naming the animal, at least two true facts, no opinions, and a closing.
 3. (W.1.3) "Write a true story about one time something happened to you this week. Tell what happened, in order." **Answer:** Two or more events in order, time words such as first, next and finally, at least one detail, and an ending sentence.
 4. (W.1.5) Your child reads you the story from item 3. "How did you feel when that happened? Add a sentence that answers my question." **Answer:** A new sentence or detail that answers the question, in a sensible place, and the story stays on its topic.
-5. (W.1.6) At the computer or tablet, beside your child: "Type the first two sentences of your animal piece." **Answer:** Spaces between words, a capital made with shift, a period at the end of each sentence, and backspace used to fix a mistake.
+5. (W.1.6) At the computer or tablet, beside your child: "Type the first two sentences of your animal piece." **Answer:** Spaces between words, a capital made with shift, a period at the end of each sentence, and backspace used to fix any mistake.
 6. (W.1.1) Hand over a favorite book. "Write what you think about this book. Name it, tell your opinion, give a reason from the book and end it." **Answer:** The book is named, an opinion is stated, the reason tells something in the book, and there is a closing.
 7. (W.1.2) Read aloud: "Dogs have four legs. Dogs can wag their tails." "These are the facts in the middle of a piece. Write a first sentence that names the topic and a last sentence that ends it." **Answer:** A topic sentence such as "This is all about dogs." and a closing such as "Now you know a lot about dogs!"
 8. (W.1.3) Shuffle three cards: "I jumped in the pool." "I dried off with a towel." "I put on my swimsuit." "Put them in order, add a time word to each, and write an ending sentence." **Answer:** First, I put on my swimsuit. Next (or Then), I jumped in the pool. Finally, I dried off with a towel. An ending such as "Swimming is the best way to cool off!"
@@ -29,7 +29,7 @@ Do the check after lesson 6, over two or three short sittings of about 15 minute
 
 M1. (W.1.2 and W.1.5) Your child reads you the animal piece from item 2. "What does it eat? Maybe add that. Add a new fact that answers my question, and check that every sentence is about the animal." **Answer:** A new true fact that answers the question, put before the closing, and every sentence on the topic. Watch for: does your child keep it a fact piece, with no opinion added?
 
-M2. (W.1.1 and W.1.6) At the computer or tablet: "Type your opinion about your favorite food, with one reason and a closing. Then check it before we print it." **Answer:** A typed opinion, a reason with because and a closing, with spaces, capitals and periods, read back on the screen to check. Watch for: does the opinion piece keep all its parts when typing slows your child down?
+M2. (W.1.1 and W.1.6) At the computer or tablet: "Type your opinion about your favorite food, with one reason and a closing. Then check it before we print it." **Answer:** A typed opinion, a reason that fits and a closing, with spaces, capitals and periods, read back on the screen to check. Watch for: does the opinion piece keep all its parts when typing slows your child down?
 
 ## Record sheet
 

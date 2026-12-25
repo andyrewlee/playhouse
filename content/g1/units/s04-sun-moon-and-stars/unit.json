@@ -70,7 +70,7 @@
       "id": "g1-s04-check-m2",
       "prompt": "Say: 'Tell me three sky patterns: one that takes a day, one that takes a month and one that takes a year.'",
       "lookFor": "A day: the sun goes from east to west. A month: the moon grows and shrinks. A year: the days get longer and then shorter.",
-      "ifNotYet": "Revisit all four lessons with one picture for each pattern. Sort them under the words day, month and year.",
+      "ifNotYet": "Revisit g1-s04-l01, g1-s04-l02 and g1-s04-l04 with one picture for each pattern. Sort them under the words day, month and year.",
       "standards": ["1-ESS1-1", "1-ESS1-2"],
       "lessons": ["g1-s04-l01", "g1-s04-l02", "g1-s04-l04"]
     }

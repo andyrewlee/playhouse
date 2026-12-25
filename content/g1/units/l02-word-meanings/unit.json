@@ -13,7 +13,7 @@
     {
       "id": "g1-l02-check-01",
       "prompt": "Say: 'Listen: The bread was stale; it was so hard and dry that Nora could not bite it. What does stale mean? Which words helped you?'",
-      "lookFor": "Old, hard and dry, with a clue from the sentence such as hard and dry or could not bite it.",
+      "lookFor": "Hard and dry, or too old to be good to eat, with a clue from the sentence such as so hard and dry or could not bite it.",
       "ifNotYet": "Revisit g1-l02-l01. Play Detective cards with two new sentences a day for about a week, then redo this standard's items on a new day.",
       "standards": ["L.1.4.a"],
       "milestone": "Secure: both items right without a hint. Developing: one right, or right after a hint. Not yet: neither right.",
@@ -84,7 +84,7 @@
     },
     {
       "id": "g1-l02-check-09",
-      "prompt": "Say: 'The path was so narrow that we had to walk one behind the other. What does narrow mean?'",
+      "prompt": "Say: 'The path was so narrow that we had to walk one behind the other. What does narrow mean? Which words helped you?'",
       "lookFor": "Thin, not wide, with the clue walk one behind the other.",
       "ifNotYet": "Revisit g1-l02-l01. Play Blim sentences for about a week, then redo this standard's items on a new day.",
       "standards": ["L.1.4.a"],

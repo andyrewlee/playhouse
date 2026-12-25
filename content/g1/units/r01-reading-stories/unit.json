@@ -20,7 +20,7 @@
   "checks": [
     {
       "id": "g1-r01-check-01",
-      "prompt": "Read Bo and the Paper Boat together. Then ask: 'Who helped Bo make the boat?'",
+      "prompt": "Read Bo and the Paper Boat (in the unit guide) together. Then ask: 'Who helped Bo make the boat?'",
       "lookFor": "Grandma.",
       "ifNotYet": "Revisit g1-r01-l01. After each bedtime story this week, ask one who and one where question and have your child point to the words that answer it. Then redo this standard's items on a new day.",
       "standards": ["RL.1.1"],
@@ -47,7 +47,7 @@
     },
     {
       "id": "g1-r01-check-04",
-      "prompt": "Show the picture you drew for the check. Ask: 'What does the picture tell you about the weather that day?'",
+      "prompt": "Show the picture you drew for the check (the unit guide says what to draw). Ask: 'What does the picture tell you about the weather that day?'",
       "lookFor": "It is rainy: Bo has a raincoat with a hood, Grandma holds an umbrella and there are puddles.",
       "ifNotYet": "Revisit g1-r01-l02. Play Picture detectives: cover the words on a page of a picture book and talk about what the picture shows. Then redo this standard's items on a new day.",
       "standards": ["RL.1.7"],
@@ -56,7 +56,7 @@
     },
     {
       "id": "g1-r01-check-05",
-      "prompt": "Read the poem Rain together. Ask: 'Find two words in the poem that help you hear, smell or touch the rain.'",
+      "prompt": "Read the poem Rain (in the unit guide) together. Ask: 'Find two words in the poem that help you hear, smell or touch the rain.'",
       "lookFor": "Two of: tip, tap (hear); cool, tickle (touch); fresh, grass and mud (smell).",
       "ifNotYet": "Revisit g1-r01-l04. Play the five senses game at meals: one word for each sense about the food. Then redo this standard's items on a new day.",
       "standards": ["RL.1.4"],

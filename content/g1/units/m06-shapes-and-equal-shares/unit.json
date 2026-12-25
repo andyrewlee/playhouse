@@ -45,7 +45,7 @@
     {
       "id": "g1-m06-check-05",
       "prompt": "Put out cubes, a cylinder and a cone. Say: 'Put 2 cubes together in a row. What solid shape did you make? Now build a rocket. Which solids did you use?'",
-      "lookFor": "A rectangular prism from the 2 cubes, and a cone on top of a cylinder for the rocket.",
+      "lookFor": "A rectangular prism from the 2 cubes. Then a rocket made from 2 or more solids, such as a cone on top of a cylinder, with each solid named.",
       "ifNotYet": "Revisit g1-m06-l04. Play Solid Shape Builders from this unit's activities for a week, naming each piece, then ask again.",
       "standards": ["1.G.A.2"],
       "lessons": ["g1-m06-l04"]

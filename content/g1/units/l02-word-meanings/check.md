@@ -9,11 +9,11 @@
 - Wait about five seconds before helping. If your child is stuck, give one light hint, note it, and move on cheerfully.
 - Don't say "wrong". After each answer, say "Thank you" or "Nice thinking" and go on.
 - Play the items in the order below, which mixes the skills. If your child gets tired, stop and finish another day; the results still count.
-- Mark each item on the record sheet: **Got it** (right with no help), **Almost** (right after one hint) or **Not yet**. Each standard has at least two items; two "Got it" items mean secure. Any "Not yet" tells you which lesson to revisit, and the unit file lists a game to play for about a week before you check that standard again.
+- Mark each item on the record sheet: **Got it** (right with no help), **Almost** (right after one hint) or **Not yet**. Each standard has at least two items; two "Got it" items mean secure. Any "Not yet" tells you which lesson to revisit, and the "If not yet" note for that item on the unit page gives a game to play for about a week before you check that standard again.
 
 ## The check
 
-1. Say: 'Listen: The bread was stale; it was so hard and dry that Nora could not bite it. What does stale mean? Which words helped you?' **Answer:** Old, hard and dry, with a clue from the sentence such as hard and dry or could not bite it. (L.1.4.a)
+1. Say: 'Listen: The bread was stale; it was so hard and dry that Nora could not bite it. What does stale mean? Which words helped you?' **Answer:** Hard and dry, or too old to be good to eat, with a clue from the sentence such as so hard and dry or could not bite it. (L.1.4.a)
 2. Write cooking, painted and barks on paper. Say: 'Circle the root word in each one.' **Answer:** cook, paint and bark circled. (L.1.4.c)
 3. Mix up word cards: tiger, spoon, cow, fork, robin, cup. Say: 'Sort these into two groups and tell me the name of each group.' **Answer:** Animals (tiger, cow, robin) and kitchen things (spoon, fork, cup), with both groups named. (L.1.5.a)
 4. Say: 'Pretend to nibble a cookie. Now pretend to gobble it. What is different?' **Answer:** Tiny bites and big, fast bites, and words for the difference. (L.1.5.d)
@@ -21,7 +21,7 @@
 6. Say: 'Finish it: A bee is an insect that... Now tell me what an owl is.' **Answer:** A true feature for the bee, such as makes honey or can sting, and a group and feature for the owl, such as a bird that hunts at night. (L.1.5.b)
 7. Say: 'Tell me something in our home that is smooth, and why.' **Answer:** A fitting thing and a reason, such as the window, because my finger slides on it with no bumps. (L.1.5.c)
 8. Say: 'Use the word soggy in a sentence, and tell why with because.' **Answer:** Soggy used to mean wet and soft, with a reason, such as My cereal got soggy because I left it in the milk. (L.1.6)
-9. Say: 'The path was so narrow that we had to walk one behind the other. What does narrow mean?' **Answer:** Thin, not wide, with the clue walk one behind the other. (L.1.4.a)
+9. Say: 'The path was so narrow that we had to walk one behind the other. What does narrow mean? Which words helped you?' **Answer:** Thin, not wide, with the clue walk one behind the other. (L.1.4.a)
 10. Say: 'Finish these with the word walk. My dog ___ with me every day. Yesterday we ___ to the pond. Right now we are ___ home.' **Answer:** walks; walked; walking. (L.1.4.c)
 11. Say: 'Which one does not belong: bus, truck, chair, train? Why?' **Answer:** chair, because it is furniture and the others are things that go. (L.1.5.a)
 12. Mix up word cards for cold, freezing and cool. Say: 'Put these in order from a little cold to the very coldest.' **Answer:** cool, cold, freezing. (L.1.5.d)
@@ -38,7 +38,7 @@ Child: ______________________   Dates: ____________
 
 | Item | Standard | What to look for | Result (Got it / Almost / Not yet) |
 | --- | --- | --- | --- |
-| 1 | L.1.4.a | old, hard and dry, with a clue | |
+| 1 | L.1.4.a | hard and dry, or too old, with a clue | |
 | 2 | L.1.4.c | cook, paint, bark | |
 | 3 | L.1.5.a | animals and kitchen things, named | |
 | 4 | L.1.5.d | nibble tiny bites, gobble big and fast | |

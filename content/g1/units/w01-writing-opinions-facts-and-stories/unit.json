@@ -20,7 +20,7 @@
     {
       "id": "g1-w01-check-01",
       "prompt": "Say: 'Which is better, summer or winter? Write an opinion piece. Tell what you think, give a reason and end it.'",
-      "lookFor": "The piece names the topic, states an opinion (I think winter is better), gives a reason that fits with because, and ends with a closing sentence.",
+      "lookFor": "The piece names the topic, states an opinion (I think winter is better), gives a reason that fits (often with because), and ends with a closing sentence.",
       "ifNotYet": "Revisit g1-w01-l01. Play Opinion corners on most days this week, then write one opinion with the Topic, Opinion, Reason and Closing cards. Then redo this standard's items on a new day.",
       "standards": ["W.1.1"],
       "milestone": "Secure: 2 of 2 items for this standard correct without help. Developing: 1 of 2, or both with help. Not yet: 0 of 2.",
@@ -56,7 +56,7 @@
     {
       "id": "g1-w01-check-05",
       "prompt": "Sit beside your child at the computer or tablet. Say: 'Type the first two sentences of your animal piece.'",
-      "lookFor": "Two typed sentences with spaces between words, a capital made with shift, a period at the end of each, and backspace used to fix a mistake.",
+      "lookFor": "Two typed sentences with spaces between words, a capital made with shift, a period at the end of each, and backspace used to fix any mistake.",
       "ifNotYet": "Revisit g1-w01-l06. Play Paper keyboard for a few minutes on most days, then type one sentence of a family message together. Then redo this standard's items on a new day.",
       "standards": ["W.1.6"],
       "milestone": "Secure: 2 of 2 items done with only the light guidance the standard expects. Developing: 1 of 2, or both with a lot of help. Not yet: 0 of 2.",
@@ -118,7 +118,7 @@
     {
       "id": "g1-w01-check-m2",
       "prompt": "Sit beside your child at the computer or tablet. Say: 'Type your opinion about your favorite food, with one reason and a closing. Then check it before we print it.'",
-      "lookFor": "A typed opinion, a reason with because and a closing, with spaces, capitals and periods, and your child reads it back on the screen to check. Watch for: does the opinion piece keep all its parts when typing slows your child down?",
+      "lookFor": "A typed opinion, a reason that fits and a closing, with spaces, capitals and periods, and your child reads it back on the screen to check. Watch for: does the opinion piece keep all its parts when typing slows your child down?",
       "ifNotYet": "Revisit g1-w01-l01 and g1-w01-l06. Write the opinion on paper first with the four cards, then type it together, taking turns by sentence. Play this for about a week, then try the mixed item again on a new day.",
       "standards": ["W.1.1", "W.1.6"],
       "lessons": ["g1-w01-l01", "g1-w01-l06"]

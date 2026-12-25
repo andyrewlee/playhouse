@@ -21,7 +21,7 @@
     {
       "id": "g1-m05-check-02",
       "prompt": "Set the paper plate clock to 9 o'clock. Say: 'What time is it? Write it the digital way.'",
-      "lookFor": "9 o'clock, written 9:00, with the reason that the short hand is on 9 and the long hand is on 12.",
+      "lookFor": "9 o'clock, written 9:00. The short hand is on 9 and the long hand is on 12.",
       "ifNotYet": "Revisit g1-m05-l04. Play Clock Says from that lesson for a week, naming the short hand first each time. Then ask again.",
       "standards": ["1.MD.B.3"],
       "lessons": ["g1-m05-l04"]
