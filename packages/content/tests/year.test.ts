@@ -46,7 +46,7 @@ describe("the year's tracks", () => {
 		expect(minutes("g3", "english")).toEqual([40, 40, 40, 80, 100])
 		expect(minutes("g6", "math")).toEqual([80, 80, 80, 80])
 		expect(minutes("g7", "math")).toEqual([60, 60, 60, 80])
-		expect(minutes("g7", "english")).toEqual([120, 120, 120, 120])
+		expect(minutes("g7", "english")).toEqual([120, 120, 120, 120, 150])
 	})
 
 	test("every lesson that isn't skipped is in exactly one track, on every day it takes", () => {
