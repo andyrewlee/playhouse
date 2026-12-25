@@ -6,6 +6,8 @@ import { describe, expect, test } from "bun:test"
 import { Effect, type Scope } from "effect"
 import { Component } from "effect/ui"
 import { Story } from "effect/ui/testing"
+import { Account, type AccountState } from "../../account/Account"
+import { newDevice } from "../../account/Device"
 import { emptyProgress } from "../../engine/progress"
 import { DEFAULT_SETTINGS, type Settings as SettingsValue } from "../../engine/settings"
 import { levelForAge } from "../../parent/placement"
@@ -15,10 +17,16 @@ import { TodayPageEvents, TodayPageMessage, TodayPageNoDeps } from "./TodayPage"
 
 const NOW = "2026-12-16T15:00:00.000Z"
 
-const story = Effect.fnUntraced(function* (settings: SettingsValue = DEFAULT_SETTINGS) {
+const SIGNED_OUT: AccountState = { _tag: "SignedOut", reachable: true, was: null }
+
+const story = Effect.fnUntraced(function* (
+	settings: SettingsValue = DEFAULT_SETTINGS,
+	account = SIGNED_OUT,
+) {
 	const s = yield* Story.make(TodayPageNoDeps, { now: NOW, screenMs: 0 })
 	return s
 		.shared(Settings, settings)
+		.shared(Account, account)
 		.shared(Attempts, [])
 		.shared(Played, {})
 		.shared(SelfChecks, [])
@@ -41,6 +49,31 @@ describe("Today page update (Story)", () => {
 				s.send(TodayPageMessage.ClickedSkipSetup()).expectExact(Settings.set(skipped))
 				expect(s.pending[0]?.command.args).toEqual({ value: skipped })
 				s.resolve(Settings.set(skipped), Component.noop)
+			}),
+		))
+
+	test("while it isn't known who is signed in, or a child is in use, the welcome writes nothing", () =>
+		run(
+			Effect.gen(function* () {
+				const kid = {
+					id: "juno",
+					name: "Juno",
+					level: "g4" as const,
+					interests: [],
+					notes: "",
+					changes: 0,
+				}
+				const family = { person: "ada@example.com", kids: [kid], agents: [], pictures: [] }
+				const device = { ...newDevice(family.person, "/mcp", family), kid: "juno" }
+				for (const account of [
+					{ ...SIGNED_OUT, asking: true },
+					{ _tag: "SignedIn", device },
+				] satisfies AccountState[]) {
+					const s = yield* story(DEFAULT_SETTINGS, account)
+					s.send(TodayPageMessage.ClickedAge({ age: 4 }))
+					s.send(TodayPageMessage.ClickedSkipSetup())
+					expect(s.pending).toHaveLength(0)
+				}
 			}),
 		))
 

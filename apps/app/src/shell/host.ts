@@ -26,27 +26,46 @@ const TITLE = "Playhouse"
 /**
  * On every new page: name it in the browser tab and (after the first page) start at the top and
  * move focus to its heading. It runs once the router has settled, so the new page is in place.
+ * The first page moves only to the part its address names, if it names one.
  */
-export function onPageShown(moved: boolean, place = 0): void {
+export function onPageShown(moved: boolean, place = 0, first = false): void {
 	const main = document.getElementById("main")
 	const h1 = main?.querySelector("h1")
 	const title = h1?.textContent?.trim()
 	document.title = title ? `${title} · ${TITLE}` : TITLE
-	if (!moved) return
+	// "#/unit/g3-m01?at=activities" goes on to that part of the page.
+	const at = /[?&]at=([\w-]+)/.exec(location.hash)?.[1]
+	if (!moved) {
+		if (first && at) goToPart(at)
+		return
+	}
 	window.scrollTo?.(0, 0)
 	main?.closest('[data-shell-region="main"]')?.scrollTo?.(0, 0)
 	// A child screen focuses its own prompt; a parent page focuses its heading.
 	if (!main || main.classList.contains("app-child")) return
-	// "#/unit/g3-m01?at=activities" goes on to that part of the page.
-	const at = /[?&]at=([\w-]+)/.exec(location.hash)?.[1]
 	const part = at ? document.getElementById(at) : null
-	// A folded section opens when a link leads to it.
-	if (part instanceof HTMLDetailsElement) part.open = true
-	const target = part ?? h1 ?? main
-	if (target !== main && !target.hasAttribute("tabindex")) target.setAttribute("tabindex", "-1")
-	target.focus({ preventScroll: true })
+	focusOn(part ?? h1 ?? main)
 	if (place > 0) keepPlace(place)
 	else part?.scrollIntoView?.()
+}
+
+function focusOn(target: HTMLElement): void {
+	// A folded section opens when a link leads to it.
+	if (target instanceof HTMLDetailsElement) target.open = true
+	if (!target.hasAttribute("tabindex")) target.setAttribute("tabindex", "-1")
+	target.focus({ preventScroll: true })
+}
+
+/** On the first page the part may still be on its way, with its level: look for it for a few seconds. */
+function goToPart(at: string, tries = 300, hash = location.hash): void {
+	if (location.hash !== hash) return
+	const main = document.getElementById("main")
+	if (main?.classList.contains("app-child")) return
+	const part = document.getElementById(at)
+	if (part) {
+		focusOn(part)
+		part.scrollIntoView?.()
+	} else if (tries > 0) requestAnimationFrame(() => goToPart(at, tries - 1, hash))
 }
 
 const scroller = () =>
@@ -91,6 +110,7 @@ const ShellDuties = Layer.effectDiscard(
 					onPageShown(
 						action !== "initial" && !settled.quiet,
 						action === "pop" ? places.get(index) : 0,
+						action === "initial",
 					)
 				}),
 			),

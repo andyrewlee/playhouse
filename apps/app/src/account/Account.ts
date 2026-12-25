@@ -24,6 +24,7 @@ import {
 import { cleared, clearedIsSent } from "../engine/cleared"
 import { clearClips } from "../engine/clips"
 import { loadSettings } from "../engine/settings"
+import { setupOf } from "../state/setup"
 import { askVersion, layVersion, nameKid, send, takeUp, version } from "./Sync"
 
 export type AccountState =
@@ -34,6 +35,8 @@ export type AccountState =
 			readonly was: string | null
 			/** The server didn't answer, so whether anyone is signed in isn't known. */
 			readonly away?: boolean
+			/** The first answer is slow and still awaited: nobody is asked how old their child is until it is here. */
+			readonly asking?: boolean
 	  }
 	| { readonly _tag: "SignedIn"; readonly device: Device }
 
@@ -168,6 +171,10 @@ export const onWork = (listener: (changed: readonly StateKey[]) => void): (() =>
 /** The app is on the page, and has read what was on this device. */
 let opened = false
 
+export const pageIsOpen = (): void => {
+	opened = true
+}
+
 /** What this page was opened with has changed since. */
 let behind = false
 
@@ -245,10 +252,17 @@ const refresh = Effect.gen(function* () {
 		if (opened) return yield* reload
 	}
 	if (kid !== device.kid) {
-		// The kid in use was removed on another device. What a child is playing now is still theirs.
-		if (device.kid !== null && busy()) return
-		yield* activate(device, kid, device.kid !== null)
-		return
+		// The kid in use was removed on another device, or the first answer was slow. What a child is
+		// playing now is still theirs.
+		if (busy()) return
+		if (!opened) return yield* activate(device, kid, device.kid !== null)
+		// An open page was laid out without this kid. Nothing pressed on it may be written down as theirs,
+		// so it is covered from before their work is here until a new page has read it.
+		coverWith("Getting your day ready...")
+		yield* activate(device, kid, device.kid !== null).pipe(
+			Effect.onError(() => Effect.sync(() => coverWith(null))),
+		)
+		return yield* reload
 	}
 	const [was, is] = [kept, device].map((d) => d?.family.kids.find((k) => k.id === kid))
 	settle(device)
@@ -268,14 +282,36 @@ export const openAccount = async (): Promise<void> => {
 	if (!served()) return
 	const kept = readDevice()
 	if (kept !== null && kept.kid !== null) {
-		become({ _tag: "SignedIn", device: kept })
+		// Settings that are missing here come from the server, or at least with the kid's name and level.
+		if (!setupOf(loadSettings()).done)
+			await live(activate(kept, kept.kid, false).pipe(Effect.timeout(patience))).catch(() =>
+				nameKid(kept),
+			)
+		if (state._tag === "SignedOut") become({ _tag: "SignedIn", device: kept })
 		return
 	}
-	await live(refresh.pipe(Effect.timeout("4 seconds"))).catch(() => {
-		// Out of reach: the library and lessons work signed out, and keepUp asks again.
-		if (state._tag === "SignedOut" && !state.reachable)
-			become({ _tag: "SignedOut", reachable: false, was: kept?.person ?? null, away: true })
-	})
+	const slow = await live(
+		refresh.pipe(
+			Effect.timeout(patience),
+			Effect.as(false),
+			Effect.catchTag("TimeoutError", () => Effect.succeed(true)),
+		),
+	).catch(() => false)
+	// Out of reach: the library and lessons work signed out, and keepUp asks again.
+	if (state._tag === "SignedOut" && !state.reachable)
+		become({
+			_tag: "SignedOut",
+			reachable: false,
+			was: kept?.person ?? null,
+			...(slow ? { asking: true } : { away: true }),
+		})
+}
+
+/** How long the first page waits for the server, in milliseconds. */
+let patience = 4000
+/** Sets it by hand, for tests. */
+export const waitFor = (ms: number): void => {
+	patience = ms
 }
 
 // ---------------------------------------------------------------- while the page is open
@@ -342,6 +378,25 @@ export const catchUp = Effect.gen(function* () {
 	yield* bringWork
 })
 
+/**
+ * The second try after a slow first one. However it ends, the page stops waiting: it knows who is here,
+ * or it works signed out.
+ */
+export const askAgain = Effect.suspend(() =>
+	state._tag === "SignedOut" && state.asking
+		? catchUp.pipe(
+				Effect.timeout("20 seconds"),
+				Effect.ignoreCause,
+				Effect.andThen(
+					Effect.sync(() => {
+						if (state._tag === "SignedOut" && state.asking)
+							become({ _tag: "SignedOut", reachable: false, was: state.was, away: true })
+					}),
+				),
+			)
+		: Effect.void,
+)
+
 const showLatest = Effect.suspend(() =>
 	!moving && (elsewhere() || (behind && !busy())) ? reload : Effect.void,
 )
@@ -355,11 +410,13 @@ const whenSeen = <E>(step: Effect.Effect<void, E, FamilyClient>) =>
 /** Follows the server while the page is open: work goes up, the agent's changes come down. */
 export const keepUp = (): void => {
 	if (!served()) return
-	opened = true
+	pageIsOpen()
 	const everySoOften = Effect.all(
 		[
 			whenSeen(sendWork).pipe(Effect.repeat(Schedule.spaced("4 seconds"))),
-			whenSeen(catchUp).pipe(Effect.repeat(Schedule.spaced("12 seconds"))),
+			askAgain.pipe(
+				Effect.andThen(whenSeen(catchUp).pipe(Effect.repeat(Schedule.spaced("12 seconds")))),
+			),
 			showLatest.pipe(Effect.repeat(Schedule.spaced("1 second"))),
 		],
 		{ concurrency: "unbounded", discard: true },

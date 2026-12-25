@@ -8,6 +8,7 @@ import { Effect, type Scope } from "effect"
 import { Component } from "effect/ui"
 import { HtmlLocator, HtmlScene } from "effect/ui/html/testing"
 import { Locator } from "effect/ui/testing"
+import { Account, type AccountState } from "../../account/Account"
 import { courseLesson } from "../../course/data"
 import { fillText } from "../../course/personalize"
 import { emptyProgress, recordCheck } from "../../engine/progress"
@@ -23,16 +24,23 @@ import { TodayPageEvents, TodayPageNoDeps } from "./TodayPage"
 // A Wednesday afternoon, so the week strip has days before and after today.
 const NOW = "2026-12-16T15:00:00.000Z"
 
+const SIGNED_OUT: AccountState = { _tag: "SignedOut", reachable: true, was: null }
+
 const run = <A>(effect: Effect.Effect<A, never, Scope.Scope>) =>
 	Effect.runPromise(Effect.scoped(effect))
 
 const setUp = (level: LevelId): SettingsValue => withSetup(DEFAULT_SETTINGS, { level })
 
-const scene = Effect.fnUntraced(function* (settings: SettingsValue, screenMs = 0) {
+const scene = Effect.fnUntraced(function* (
+	settings: SettingsValue,
+	screenMs = 0,
+	account = SIGNED_OUT,
+) {
 	const s = yield* HtmlScene.make(TodayPageNoDeps, { now: NOW, screenMs })
 	return s
 		.shared(Log, [])
 		.shared(Settings, settings)
+		.shared(Account, account)
 		.shared(Attempts, [])
 		.shared(Played, {})
 		.shared(SelfChecks, [])
@@ -198,6 +206,9 @@ describe("Today page view (HtmlScene)", () => {
 				const s = yield* scene({ ...setUp("g2"), daysOff })
 				s.expect(HtmlLocator.role("heading", { name: "A day off" })).toExist()
 				const words = Locator.textOf(s.root)
+				// A day off doesn't also say how long the list is and how little of it is done.
+				expect(words).toContain("Nothing is due today")
+				expect(words).not.toMatch(/About .* \d+ of \d+ done/)
 				expect(words).toContain("Trip to the lake: no school on Wed, Dec 16; Thu, Dec 17.")
 				expect(words).toContain("Grandma's visit: no school on Mon, Dec 28.")
 				expect(words.match(/Day off: Trip to the lake/g)).toHaveLength(2)

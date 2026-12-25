@@ -203,7 +203,15 @@ export const ResultHeading = Html.ref("ResultHeading", "h1")
 const focus = (ref: typeof PickHeading) => HtmlCommand.focus(ref, () => Component.noop)
 
 const s = stylex.create({
-	steps: { paddingLeft: "1.3em", display: "grid", gap: 6 },
+	steps: {
+		listStyleType: "decimal",
+		paddingLeft: "1.6em",
+		marginBlock: 12,
+		marginInline: 0,
+		display: "grid",
+		gap: 6,
+	},
+	actions: { marginTop: 16 },
 	/** The book picker. */
 	pick: { marginBlock: 12 },
 	words: {
@@ -512,7 +520,7 @@ function PickStep(
 					? "The suggested book is the latest one your child has read in the lessons, so it is at their level and familiar."
 					: "The suggested one is from earlier weeks. Last time's isn't in the list, because a page just read comes out faster than your child really reads.",
 			),
-			sx(h.div, undefined, ps.actions).children(
+			sx(h.div, undefined, ps.actions, s.actions).children(
 				Button(h, { tone: "primary", size: "lg" })
 					.on("click", OneMinuteReadMessage.ClickedStart())
 					.children("Start the minute"),
@@ -576,7 +584,7 @@ function ReadingStep(
 			h.h1.ref(ReadingHeading).id("omr-reading").attr("tabindex", "-1").children(passage.title),
 			sx(h.p, undefined, ps.small, ps.muted).children("Tap any word read wrong or skipped."),
 			WordButtons(h, model, words, "mark", book),
-			sx(h.div, undefined, ps.actions).children(
+			sx(h.div, undefined, ps.actions, s.actions).children(
 				Button(h, { tone: "primary", emphasis: "soft" })
 					.on("click", OneMinuteReadMessage.ClickedFinishedEarly())
 					.children("Read it all before the minute"),
@@ -601,7 +609,7 @@ function EndStep(h: H, model: OneMinuteReadModel, words: ReadonlyArray<string>, 
 				"Words after it don't count. You can still change a word marked wrong in the result.",
 			),
 			WordButtons(h, model, words, "end", book),
-			sx(h.div, undefined, ps.actions).children(
+			sx(h.div, undefined, ps.actions, s.actions).children(
 				Button(h, { tone: "primary", size: "lg" })
 					.disabled(model.end === null)
 					.on("click", OneMinuteReadMessage.ClickedSeeScore())
@@ -642,7 +650,7 @@ function ResultStep(
 			sx(h.p, undefined, ps.small, ps.muted).children(
 				`Name one thing your child did well, like "You kept going on a tricky word." The number is for you, not for them.`,
 			),
-			sx(h.div, undefined, ps.actions).children(
+			sx(h.div, undefined, ps.actions, s.actions).children(
 				Button(h, { tone: "primary", size: "lg" })
 					.on("click", OneMinuteReadMessage.ClickedSave())
 					.children("Save this week's read"),

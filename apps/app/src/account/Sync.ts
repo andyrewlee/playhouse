@@ -98,7 +98,10 @@ export const takeUp = (device: Device, still: () => boolean = () => true) =>
 			if (now === (key === "attempts" ? JSON.stringify(mergeAttempts([], value)) : theirs))
 				sent[key] = fingerprint(localStorage.getItem(store) ?? now)
 		}
+		const before = localStorage.getItem(STORED.settings)
 		nameKid(device)
+		if (localStorage.getItem(STORED.settings) !== before && !changed.includes("settings"))
+			changed.push("settings")
 		return { device: { ...device, sent }, changed }
 	})
 

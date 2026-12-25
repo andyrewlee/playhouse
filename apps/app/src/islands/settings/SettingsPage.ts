@@ -202,7 +202,21 @@ export const SettingsPageNoDeps = Html.component({
 				}),
 			),
 		ClickedClearPlayed: ($) => $.run(ClearPlayed.make({}), Done.set({})),
-		ClickedReset: ($) => $.run(Settings.set(DEFAULT_SETTINGS)),
+		// A child in use keeps their name, level and place in the course: only the choices on this page go back.
+		ClickedReset: ($) => {
+			const { account, settings } = $.reads
+			if (account._tag === "SignedOut" || account.device.kid === null)
+				return $.run(Settings.set(DEFAULT_SETTINGS))
+			const { name, current } = settings
+			return $.run(
+				Settings.set({
+					...DEFAULT_SETTINGS,
+					name,
+					current,
+					setup: setupOf(settings),
+				} as SettingsValue),
+			)
+		},
 		ClickedSignOutEverywhere: ($) => ({ ...$.model, leaving: "asking", failed: null }),
 		CancelledSignOut: ($) => ({ ...$.model, leaving: "no" }),
 		ConfirmedSignOut: ($) =>
