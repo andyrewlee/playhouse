@@ -83,7 +83,7 @@ my great grandpa said ice was SO expensive back then that only rich people had i
 
 **Say:** "Two of these are honest and two are stealing. Use a highlighter: mark every run of four or more words that matches the original."
 
-**Your child:** Spots 1 at once. Most children call 2 a paraphrase "because the words are different". Point to the highlighting: "How much of the sentence is still hers?" That's patchwriting, and with no credit it's plagiarism. 3 is an honest paraphrase with credit; 4 is an honest quotation in quotation marks with credit.
+**Your child:** Spots 1 at once. Most children call 2 a paraphrase "because the words are different". Point to the highlighting: "How much of the sentence is still hers?" That's patchwriting. It's plagiarism even if you add her name, because the sentence is still hers. 3 is an honest paraphrase with credit; 4 is an honest quotation in quotation marks with credit.
 
 **Tip:** Teach the move: read, cover, say it out loud, write it, then uncover and check for runs of four matching words.
 
@@ -181,7 +181,7 @@ Your child adds comment lines at the top that start with `#` and credit who made
 
 1. "Name three questions you ask to judge whether a source is credible." **Answer:** Any three of: Who wrote it, and what do they know? Why was it written? When? Can I check it in another source? Does it agree with other good sources?
 2. "A toothpaste company's website says its toothpaste is 'the one dentists love most.' Give two reasons to be careful." **Answer:** It is selling toothpaste, and it names no dentist or survey, so the claim can't be checked.
-3. "What is patchwriting, and why is it plagiarism?" **Answer:** Swapping a few words in someone else's sentence but keeping their sentence; the words and the idea are still theirs, and no credit is given.
+3. "What is patchwriting, and why is it plagiarism?" **Answer:** Swapping a few words in someone else's sentence but keeping their sentence; the sentence is still theirs, and adding their name doesn't make it yours.
 4. "Paraphrase this with credit: 'What it gave ordinary families was time: a few extra days to use what they bought.'" **Answer:** For example: "Helen Marsh says the icebox bought families a few more days before their food went bad."
 5. "Write a source list entry for Helen Marsh's book." **Answer:** Marsh, Helen. Cold Comfort: How Americans Kept Food Fresh. Lakeview University Press, 2015.
 

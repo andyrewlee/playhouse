@@ -193,7 +193,7 @@
       },
       {
         "type": "choose",
-        "say": "Three mugs start at 48 °C. After 15 minutes, the bare one is at 37, the one with a sleeve is at 41, and the one with a sleeve and a lid is at 44. How much heat loss did the LID save?",
+        "say": "Three mugs start at 48 °C. After 15 minutes, the bare one is at 37, the one with a sleeve is at 41, and the one with a sleeve and a lid is at 44. How many degrees did the LID save?",
         "options": [
           {"text": "3 degrees"},
           {"text": "4 degrees"},

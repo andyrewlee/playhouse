@@ -46,7 +46,7 @@
     {
       "id": "g6-s04-check-03",
       "prompt": "Say: 'Show me with a drawing how you could store energy with gravity, with magnets and with a rubber band. For each one, what would you do to store more?'",
-      "lookFor": "Lift it higher (lifting something heavier counts too). Push magnets that repel closer together (or pull ones that attract farther apart). Stretch the band further.",
+      "lookFor": "Lift it higher (lifting something heavier counts too). Push magnets that push apart closer together (or pull magnets that pull together farther apart). Stretch the band further.",
       "ifNotYet": "Revisit g6-s04-l02. Do all three by hand and ask each time, 'Which way did you have to work?'",
       "standards": [
         "MS-PS3-2"

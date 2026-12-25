@@ -8,8 +8,8 @@
   "checks": [
     {
       "id": "g6-m02-check-01",
-      "prompt": "Draw a 10 by 10 grid. Say: 'Shade 3/5 of the grid. What percent is shaded? Write it as a decimal too.'",
-      "lookFor": "60% and 0.6. Your child shades 60 squares, for example 3 of 5 equal strips of 20 squares, and explains that 3/5 = 60/100.",
+      "prompt": "Draw a 10 by 10 grid. Say: 'Shade 4/5 of the grid. What percent is shaded? Write it as a decimal too.'",
+      "lookFor": "80% and 0.8. Your child shades 80 squares, for example 4 of 5 equal strips of 20 squares, and explains that 4/5 = 80/100.",
       "ifNotYet": "Revisit g6-m02-l01. Shade one fraction on a hundred grid each day for a week (1/4, 2/5, 7/10, 3/20), writing the fraction, the decimal and the percent every time, then ask again.",
       "standards": ["6.RP.A.3.c", "MP7"],
       "lessons": ["g6-m02-l01"]
@@ -24,8 +24,8 @@
     },
     {
       "id": "g6-m02-check-03",
-      "prompt": "Say: 'What is 35% of 60? Show me how you found it.'",
-      "lookFor": "21. 10% of 60 is 6, so 30% is 18, and 5% is 3, so 35% is 21. Or 35/100 × 60 = 21, or a double number line.",
+      "prompt": "Say: 'What is 65% of 40? Show me how you found it.'",
+      "lookFor": "26. 10% of 40 is 4, so 60% is 24, and 5% is 2, so 65% is 26. Or 65/100 × 40 = 26, or a double number line.",
       "ifNotYet": "Revisit g6-m02-l02. Find 10% of a number first and build the percent from it, one problem a day for a week with a double number line. Then ask again.",
       "standards": ["6.RP.A.3.c", "MP4"],
       "lessons": ["g6-m02-l02"]
@@ -80,9 +80,9 @@
     },
     {
       "id": "g6-m02-check-10",
-      "prompt": "Say: 'A jacket is on sale for $42. That is 70% of the original price. What was the original price?'",
-      "lookFor": "$60. 70% is $42, so 10% is $6 and 100% is $60. Check: 70% of $60 is $42.",
-      "ifNotYet": "Revisit g6-m02-l03. Ask 'Will the original price be more or less than $42?' and build from 10% with a ratio table. Play Mystery Jar from the lesson for a week, then ask again.",
+      "prompt": "Say: 'A jacket is on sale for $63. That is 70% of the original price. What was the original price?'",
+      "lookFor": "$90. 70% is $63, so 10% is $9 and 100% is $90. Check: 70% of $90 is $63.",
+      "ifNotYet": "Revisit g6-m02-l03. Ask 'Will the original price be more or less than $63?' and build from 10% with a ratio table. Play Mystery Jar from the lesson for a week, then ask again.",
       "standards": ["6.RP.A.3.c", "MP1"],
       "lessons": ["g6-m02-l03"]
     },

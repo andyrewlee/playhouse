@@ -62,7 +62,7 @@ About 10 minutes.
 
 **Say:** "Same height means the same speed at the bottom. So what is the only thing that's different?"
 
-**Your child:** Finds that the light ball barely moves the cup. If you have a scale, weigh both. If the heavy ball has 10 times the mass, the slide will be much longer, but it won't be exactly 10 times. (Some energy is lost in the bump.)
+**Your child:** Finds that the light ball barely moves the cup. If you have a scale, weigh both. If the heavy ball has 10 times the mass, the slide will be much longer, but it won't be exactly 10 times. (Some of the energy goes into the noise and warmth of the bump.)
 
 ### Step 4. Graph: straight or curved? (10 min)
 
