@@ -612,6 +612,16 @@
 	.pic:has(> .pic-group) {
 		align-items: start;
 	}
+	/* A group to look at and count has the room of five pictures side by side. */
+	.sp-show > span:has(> .pic > .pic-group):only-child {
+		width: 100%;
+		display: flex;
+		justify-content: center;
+	}
+	.sp-show > :only-child > .pic:has(> .pic-group) {
+		width: min(100%, 560px);
+		height: auto;
+	}
 	.sp-choices:has(.pic-group) .sp-choice:not(:has(.pic-group)) {
 		align-self: center;
 		height: var(--tap);
