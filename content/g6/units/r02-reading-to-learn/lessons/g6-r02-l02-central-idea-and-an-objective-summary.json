@@ -66,7 +66,7 @@
           {"type": "choice", "text": "Fatima wrote these sentences for her summary. Which belong in an objective summary?", "choices": ["(a) Workers planted long rows of trees to slow the wind.", "(b) It is sad that so many families had to leave.", "(c) A drought in the 1930s left plowed fields bare.", "(d) Contour plowing is the smartest invention in farming history."]},
           {"type": "problem", "text": "Help Fatima fix the sentences from question 7 that don't belong: rewrite them so they are objective, or explain why they should be left out.", "answer": "lines", "lines": 3},
           {"type": "problem", "text": "Find one sentence in the article where the author makes a judgment, and explain how you would report it in a summary.", "answer": "lines", "lines": 3},
-          {"type": "write", "text": "Write an objective summary of the whole article in four to six sentences.", "lines": 6}
+          {"type": "write", "text": "Get out the summary you wrote on Day 1. Check each sentence against the article and fix what isn't right. Then cross out the one sentence a reader would miss least. Write here why it can go.", "lines": 3}
         ]
       }
     ]

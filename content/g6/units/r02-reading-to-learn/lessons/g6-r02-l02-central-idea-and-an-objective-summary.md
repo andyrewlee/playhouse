@@ -111,7 +111,7 @@ Reread the article, with your child reading Drought and dust aloud on their own.
 7. Fatima wrote these sentences for her summary. Which belong in an objective summary? (a) Workers planted long rows of trees to slow the wind. (b) It is sad that so many families had to leave. (c) A drought in the 1930s left plowed fields bare. (d) Contour plowing is the smartest invention in farming history.
 8. Help Fatima fix the sentences from question 7 that don't belong: rewrite them so they are objective, or explain why they should be left out.
 9. Find one sentence in the article where the author makes a judgment, and explain how you would report it in a summary.
-10. Write an objective summary of the whole article in four to six sentences.
+10. Get out the summary you wrote on Day 1. Check each sentence against the article and fix what isn't right. Then cross out the one sentence a reader would miss least, and say why it can go.
 
 **Answer key:**
 
@@ -124,7 +124,7 @@ Reread the article, with your child reading Drought and dust aloud on their own.
 7. (a) and (c).
 8. (b) is a personal feeling; leave it out or report the fact: "Hundreds of thousands of people left the plains." (d) is a personal judgment; report the fact: "Farmers learned contour plowing, which keeps rain from carrying soil away."
 9. "The Dust Bowl had been a natural disaster made far worse by human choices." In a summary: "The author concludes that human choices made the natural disaster much worse."
-10. Answers vary. Look for the central idea, a key point from each section, own words and no opinion words.
+10. Answers vary. The sentence that goes gives a detail, not the central idea or a section's key point. What is left has the central idea, own words and no opinion words. If your child says that every sentence is needed and can show why, that counts too.
 
 **In the app:** the Dust Bowl game picks up where the sticky-note column left off: your child chooses the central idea from close choices, picks the detail that best holds it up, and throws opinion sentences out of a summary.
 

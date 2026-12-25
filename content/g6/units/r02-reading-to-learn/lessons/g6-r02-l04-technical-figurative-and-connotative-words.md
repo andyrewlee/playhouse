@@ -78,7 +78,7 @@ GPS was first built for the military, but in 1983 the United States announced th
 
 ### Step 4. Sort: technical, figurative or feeling (8 min)
 
-**Do:** Your child takes the rest of their underlined words and phrases and sorts them into the three columns with highlighters: one color per column. Make sure "calling out the time," "the heartbeat of GPS," "pile up" and "track" are among them. For each figurative one, they write what it really means.
+**Do:** Your child takes the rest of their underlined words and phrases and sorts them into the three columns with highlighters: one color per column, or a T for technical, an F for figurative or a heart for feeling beside each. Make sure "calling out the time," "the heartbeat of GPS," "pile up" and "track" are among them. For each figurative one, they write what it really means.
 
 **Say:** "Satellites can't really call out, and a system has no heart. Why would a science writer say it that way? What does 'heartbeat' tell you that 'important part' doesn't?"
 

@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 7, over two sittings of about 40 minutes, then two longer ones on other days: about 75 minutes for M3 and 65 for M4. Sit side by side and call it a reading conversation, not a test.
+Do the check after lesson 7, over two sittings of about 40 minutes (a child with a lot to say may need a third, so stop after item 14), then two longer ones on other days: about 75 minutes for M3 and 65 for M4. Sit side by side and call it a reading conversation, not a test.
 
 - **Print:** [the texts your child reads](/printables/g6/printables/checks/g6-r01-check-texts.pdf).
 - **Before you start:** read the story Middle C and the poem The High Dive (below) yourself, and practice the two performances described here, so you can do them smoothly. Reread Three Mornings at Cutter's Landing from lesson 3.

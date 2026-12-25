@@ -6,7 +6,7 @@ This unit moves your child from explaining what happens in a story to analyzing 
 
 Every lesson has original stories, a play and poems written for it, so no library trip is needed. Your child reads part of each one aloud and reads more and more alone, which builds toward reading grade 6 to 8 stories, plays and poems independently by the end of the year.
 
-Plan on two sessions of about 40 minutes for each lesson: day 1 teaches, day 2 practices. With 7 lessons, the unit takes about three to four weeks alongside a math lesson each day. Keep reading for fun every day too: the questions from these lessons work with any book.
+Plan on two sessions of about 40 minutes for each lesson: day 1 teaches, day 2 practices. With 7 lessons, the unit takes about three to four weeks alongside a math lesson each day. Day 2 runs long for a child who writes slowly. Where it opens with a page from an old novel, do that page and the reading aloud on one day and the questions on the next, or have your child write four answers and tell you the rest. Spelling counts only in words they copy. A child who checks an answer again and again can check it once, with a finger on the line in the story, and then move on. Keep reading for fun every day too: the questions from these lessons work with any book.
 
 ## Lessons at a glance
 

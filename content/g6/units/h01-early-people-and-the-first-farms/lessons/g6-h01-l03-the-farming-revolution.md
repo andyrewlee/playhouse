@@ -148,7 +148,7 @@ Clear the table of the chain and the cards. Today your child tells the story of 
 3. The change. Draw the field many harvests later. Nobody picked out the plants that hold on to their seeds, as in the bean game. Why did they win?
 4. The trap. The village has grown. Draw a loop with at least three arrows that shows why it can't stop farming now.
 5. The work. Draw someone making flour. Mark two places on the body where this work would show, as it did at Abu Hureyra.
-6. The two halves. Split this picture down the middle. On one side draw something that changed when people began to farm, on the other something that went on as before. Hunting may go on the line in the middle. Why?
+6. The two halves. Split the box down the middle. On one side draw something that changed when people began to farm, on the other something that went on as before. Hunting may go on the line in the middle. Why?
 7. Far away, across an ocean, another valley begins to farm too. How do we know that nobody from here told them? Give one reason.
 8. Now a different valley. People fish in a rich river and live there all year. The river moves away. Some families leave, and some plant beans. Link three events to explain how it might look 500 years later, and say one thing that probably stays the same.
 

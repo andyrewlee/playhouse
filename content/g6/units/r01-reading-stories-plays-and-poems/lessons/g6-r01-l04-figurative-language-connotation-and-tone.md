@@ -166,7 +166,7 @@ Your child reads from "The next week" to the end aloud alone, then answers on th
 
 **You need:** the story, paper, a pencil, red, gray and green colored pencils
 
-Your child picks two describing words from each of five parts: the opening, the first week, the corner market, the next week and the rooftop. They score each word from −2 to +2 (snarled is −2, small is 0, glittering is +2), add the scores for each part and plot the totals as a line chart. Then they encode the same words as colored dots: red for negative, gray for neutral, green for positive. Compare the two charts.
+Your child picks two describing words from each of five parts: the opening, the first week, the corner market, the next week and the rooftop. They score each word from −2 to +2 (snarled is −2, small is 0, glittering is +2), add the scores for each part and plot the totals as a line chart. Then they encode the same words as colored dots: red for negative, gray for neutral, green for positive. Some people can't tell red from green, so they put a minus or a plus inside those dots. Compare the two charts.
 
 > **Say:** "Which encoding shows the change in tone more clearly, the numbers or the colors? Is 'cozy' always +1, or does it depend on who says it?"
 

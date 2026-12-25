@@ -14,7 +14,7 @@ About 10 minutes.
 
 - Before your child comes in, set up a "kitchen mystery": a plate with crumbs, a butter knife smeared with jam, the jar with its lid loose, one chair pulled out.
 - Read The Dance of the Honeybee once, and print it in large type. It's on the practice page, paragraphs numbered.
-- Highlighters in two colors (yellow for says, pink for suggests), 10 index cards and a pencil.
+- Highlighters in two colors (yellow for says, pink for suggests), 10 index cards and a pencil. If the colors are hard to tell apart, a straight underline for says and a wavy one for suggests works just as well.
 - A sheet of paper with two columns headed The text says and The text suggests.
 - A protractor if you have one (a book's corner works as "straight up").
 - For the games: a small treat or toy to hide, and masking tape or a chair to mark the hive.

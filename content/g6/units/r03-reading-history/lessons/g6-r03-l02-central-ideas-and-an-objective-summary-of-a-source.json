@@ -61,7 +61,7 @@
           {"type": "problem", "text": "For each of Tomasz's sentences that doesn't belong, tell Tomasz whether it is an opinion or something from outside the article.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "What is the central idea of the merchant's letter?", "answer": "lines", "lines": 2},
           {"type": "write", "text": "Nadia's grandfather hasn't read the merchant's letter. Write an objective summary of it for him in two or three sentences.", "lines": 4},
-          {"type": "write", "text": "Write an objective summary of the article in four or five sentences.", "lines": 6},
+          {"type": "write", "text": "Get out the summary of the article that you wrote on Day 1. Cut it to three sentences that still cover goods, ideas and danger. Write them here.", "lines": 5},
           {"type": "problem", "text": "Fill in today's line in your History reading log, for the book you are reading on your own.", "answer": "none", "visual": {"kind": "table", "size": 13, "min_cell": 3.2, "rows": [["History reading log", "Today"], ["Date", ""], ["What I read (title, pages)", ""], ["Minutes", ""], ["Primary or secondary?", ""], ["Central idea in one sentence", ""], ["A word I worked out", ""], ["Easy, just right or tough?", ""]]}}
         ]
       }

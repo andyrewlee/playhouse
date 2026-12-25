@@ -69,11 +69,11 @@ Not everyone welcomed the change. Some scribes lost their work. Some rulers and 
 
 ### Step 3. Hunt: signal words in three colors (8 min)
 
-**Do:** Give your child three highlighters. Yellow for time words (first, next, then, in the 1440s, around 1455), blue for comparison words (however, on the other hand, not the first, before), pink for cause and effect words (because, so, as, led to). Your child marks the whole article.
+**Do:** Give your child three highlighters. (Colors hard to tell apart? Underline time words, box comparison words and circle cause and effect words.) Yellow for time words (first, next, then, in the 1440s, around 1455), blue for comparison words (however, on the other hand, not the first, before), pink for cause and effect words (because, so, as, led to). Your child marks the whole article.
 
-**Say:** "Look at your colors. Which section is mostly yellow? Mostly blue? Mostly pink?"
+**Say:** "Look at your marks. Which section is mostly time words? Mostly comparison? Mostly cause and effect?"
 
-**Your child:** "Gutenberg's workshop is yellow, East and West is blue, What changed is pink." If they color "In 1517" in What changed, ask "Is that sentence telling when, or why?"
+**Your child:** "Gutenberg's workshop is time, East and West compares, What changed is cause and effect." If they mark "In 1517" in What changed, ask "Is that sentence telling when, or why?"
 
 **Tip:** Real articles mix structures. A cause and effect section can still have dates in it. Name the structure by the question the section mostly answers.
 

@@ -126,7 +126,7 @@ Your child reads Not one road and the merchant's letter aloud on their own, stop
 6. For each of Tomasz's sentences that doesn't belong, tell Tomasz whether it is an opinion or something from outside the article.
 7. What is the central idea of the merchant's letter?
 8. Nadia's grandfather hasn't read the merchant's letter. Write an objective summary of it for him in two or three sentences.
-9. Write an objective summary of the article in four or five sentences.
+9. Get out the summary of the article that you wrote on Day 1. Cut it to three sentences that still cover goods, ideas and danger. Write them here.
 10. Fill in today's line in your History reading log, for the book you are reading on your own.
 
 **Answer key:**
@@ -139,7 +139,7 @@ Your child reads Not one road and the merchant's letter aloud on their own, stop
 6. (b) is from outside the article: it may be true, but the article never mentions it. (c) is an opinion.
 7. A merchant reports a hard and costly journey and plans to wait for spring before going on.
 8. For example: A merchant writes to his mother that he reached the city after forty days, losing two camels, and that silk is costly because the roads east are unsafe. He has traded silver for silk and will wait for the spring caravan. He asks his brother to collect a debt.
-9. Answers vary. Look for the central idea, one point from most sections (not one road, goods both ways, religions and paper spreading, the plague, ships replacing the routes), your child's own words and no opinions or outside facts.
+9. Answers vary. Look for the central idea, goods, one idea that spread (Buddhism, Islam or paper-making), the plague, your child's own words and no opinions or outside facts. For example: "The Silk Road was a web of routes that linked China with the Mediterranean for over a thousand years. Traders passed silk, horses and glass along it, and religions and paper-making spread too. The plague probably traveled the same way."
 10. A complete log line: date, title and pages, minutes, primary or secondary, a one-sentence central idea, a word worked out and a rating.
 
 **In the app:** the Silk Road game asks your child to pick the central idea, choose the sentence that belongs in an objective summary, and sort sentences into from the text, from my head and my opinion.

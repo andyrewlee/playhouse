@@ -113,7 +113,7 @@ But though I was so terrified by the idea of the seafaring man with one leg, I w
 
 ### Step 3. Highlight: Owen's case, piece by piece (10 min)
 
-**Do:** Your child highlights four or five things Owen says in the first color and fills the first two columns of the chart. Focus on the numbered "evidence," "like a dragon sitting on its treasure," "before she could add me to her list" and "Probably somebody named Kevin."
+**Do:** Your child highlights four or five things Owen says in the first color (or underlines them) and fills the first two columns of the chart. Focus on the numbered "evidence," "like a dragon sitting on its treasure," "before she could add me to her list" and "Probably somebody named Kevin."
 
 **Say:** "The author never writes 'Owen jumps to conclusions.' So how do we know? Look at what he notices, the words he picks and how he judges her."
 
@@ -121,7 +121,7 @@ But though I was so terrified by the idea of the seafaring man with one leg, I w
 
 ### Step 4. Solve: the mystery Owen can't (8 min)
 
-**Do:** Your child highlights clues in the second color and fills the third column: "Who taught you to take care of a bike?", the card signed K in shaky capitals, the hundred tools, the photo of a boy on a red bike and the box of cleaned balls.
+**Do:** Your child highlights clues in the second color (or circles them) and fills the third column: "Who taught you to take care of a bike?", the card signed K in shaky capitals, the hundred tools, the photo of a boy on a red bike and the box of cleaned balls.
 
 **Say:** "Owen sees every one of these and still doesn't put them together. You do. Why would an author let the reader know more than the narrator?"
 

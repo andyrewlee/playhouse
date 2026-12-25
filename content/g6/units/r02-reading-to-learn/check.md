@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 8, over two sittings of about 35 minutes and a third sitting for items 21 to 24. Sit side by side and call it a reading challenge, not a test.
+Do the check after lesson 8, over two long sittings and a third for items 21 to 24. The first two take an hour or more each, because the texts are read twice. Split each one if you like: stop after item 5 and after item 15. Sit side by side and call it a reading challenge, not a test.
 
 - **Before you start:** read the check text, the dish diagram and timeline, the two tellings and the letter (below) yourself. [Print them for your child](/printables/g6/printables/checks/g6-r02-check-texts.pdf), with the check poem.
 - **Sitting 1 (items 1 to 10):** your child reads Penicillin: From a Moldy Dish to a Medicine on their own first, then you read it aloud together. Look at the diagram and timeline before item 7, read the letter before item 6 and the two tellings before item 9. Your child reads alone in item 10.

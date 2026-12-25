@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 7, over two sittings of about 35 minutes. Sit side by side and call it a history challenge, not a test.
+Do the check after lesson 7, over two long sittings. Each takes an hour or more, because the texts are read twice. If that's too much for one day, stop after item 5 and after item 15, and your child reads only the texts that the next items need. Sit side by side and call it a history challenge, not a test.
 
 - **Before you start:** read the check article, the diagram, the table, the worker's letter and the magazine column (below) yourself. [Print them for your child](/printables/g6/printables/checks/g6-r03-check-texts.pdf). Have your child's History reading log on the table.
 - **Sitting 1 (items 1 to 10):** your child reads Cutting Through Panama on their own first, then you read it aloud together. Read the worker's letter before item 1, look at the diagram before item 7 and read the magazine column before item 6. Your child reads alone in item 10.

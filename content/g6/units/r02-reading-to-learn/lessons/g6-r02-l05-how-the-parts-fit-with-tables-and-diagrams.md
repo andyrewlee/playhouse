@@ -12,7 +12,7 @@ Grade 5 named a text's overall structure. Grade 6 zooms in: why is this section 
 
 About 12 minutes, at the kitchen sink or on a towel.
 
-- Three containers: a baking dish with water (the lower canal), a bowl of water on a stack of books (the upper canal), and an empty clear container between them (the lock).
+- Three containers: a baking dish with water (the lower canal), a bowl of water on a stack of books (the upper canal), and an empty clear container between them (the lock), tall enough for its water to reach the level of the bowl's. A low stack of books is enough.
 - A bottle cap or small toy boat floating in the baking dish, a cup for moving water, a drinking straw and a towel.
 - Read The Erie Canal: A River Built by Hand, the diagram and the table once, and print them in large type. They're on the practice page, paragraphs numbered.
 - Six sticky notes, a pencil and a calculator.

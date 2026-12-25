@@ -8,7 +8,7 @@ Your child sorts primary sources (made at the time, by people who were there) fr
 
 Each lesson has an original text of 450 to 800 words written for it. Short primary sources are either real public-domain words, quoted exactly, or clearly labeled as written for the lesson. From lesson 2 on, your child keeps a History reading log and reads history on their own about 20 minutes, three days a week. That routine is how they build toward reading grade 6 to 8 history texts independently and well by the end of grade 8.
 
-Plan on two sessions of about 40 minutes for each lesson: day 1 teaches, day 2 practices. With 7 lessons, the unit takes about three to four weeks alongside a math lesson each day. Keep a history book, a kids' history magazine or a library book about a period your child likes nearby: every question in these lessons works with them too.
+Plan on two sessions of about 40 minutes for each lesson: day 1 teaches, day 2 practices. With 7 lessons, the unit takes about three to four weeks alongside a math lesson each day. Most lessons have ten questions on Day 2. A child who writes slowly can answer half of them aloud while you jot down a few words, or take two days. Spelling counts only in words they copy from a source. Keep a history book, a kids' history magazine or a library book about a period your child likes nearby: every question in these lessons works with them too.
 
 ## Lessons at a glance
 

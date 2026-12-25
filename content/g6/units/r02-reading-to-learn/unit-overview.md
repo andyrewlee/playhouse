@@ -8,7 +8,7 @@ Your child cites exact evidence for what a text says outright and for the infere
 
 Every lesson has an original text of 450 to 800 words written for it, so no library trip is needed. Your child reads long sections aloud and on their own, which builds toward reading grade 6 to 8 nonfiction independently and well by the end of the year.
 
-Plan on two sessions of about 40 minutes for each lesson: day 1 teaches, day 2 practices. With 8 lessons, the unit takes about four weeks alongside a math lesson each day. Keep a few real nonfiction books, a newspaper or a kids' news magazine nearby: every question in these lessons works with them too.
+Plan on two sessions of about 40 minutes for each lesson: day 1 teaches, day 2 practices. With 8 lessons, the unit takes about four weeks alongside a math lesson each day. Ten questions on Day 2 are a lot for a child who writes slowly: they can say most answers aloud and write only the last one, or split the page over two days. Spelling counts only in words they copy. If your child checks an answer over and over, let them check it once against the page and then move on. Keep a few real nonfiction books, a newspaper or a kids' news magazine nearby: every question in these lessons works with them too.
 
 ## Lessons at a glance
 

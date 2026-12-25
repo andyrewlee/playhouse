@@ -105,11 +105,11 @@ She was such a little girl that one did not expect to see such a look on her sma
 
 ### Step 3. Flag: what the story says outright (7 min)
 
-**Do:** Ask three questions the story answers directly: "When did Dana marry Ezra's dad? How old is the notebook? How long did Dana go to the marsh with her father?" Your child finds each answer, sticks a sticky note labeled SAYS beside the line, and says it in the frame on the card.
+**Do:** Ask three questions the story answers directly: "When did Dana marry Ezra's dad? What year is at the top of the notebook? Until what age did Dana go to the marsh with her father?" Your child finds each answer, sticks a sticky note labeled SAYS beside the line, and says it in the frame on the card.
 
 **Say:** "Quote it exactly, tell me the paragraph, then tell me what it shows."
 
-**Your child:** "The text says, 'My father and I came here every Saturday until I was sixteen' (paragraph 8). This shows birding was something they did together for years." A common slip is a loose answer like "She went a lot." Ask "How long, exactly? Find the words that give a number." Loose answers are fine in talk, but a citation uses the story's own words.
+**Your child:** "The text says, 'My father and I came here every Saturday until I was sixteen' (paragraph 8). This shows birding was something they did together for years." A common slip is a loose answer like "When she was a kid." Ask "Until when, exactly? Find the words that say." Loose answers are fine in talk, but a citation uses the story's own words.
 
 ### Step 4. Build: an evidence ladder on the stairs (12 min)
 

@@ -139,7 +139,7 @@ NOAH: One more round.
 
 ### Step 4. Perform: Scene 2 by flashlight (10 min)
 
-**Do:** Dim the room and set the flashlight on the table. Your child picks a part and you read the others. Slap real cards on the table. Start the stopwatch at "A long pause" and stop it when Ava speaks; let the pause last as long as it feels right. Then perform Scene 1's last two stage directions: rumble, a loud clap for the thunder, flip off the light and wait in silence.
+**Do:** Dim the room and set the flashlight on the table. (If your child can't read in that light, leave a lamp on behind them. The voices and pauses do the work.) Your child picks a part and you read the others. Slap real cards on the table. Start the stopwatch at "A long pause" and stop it when Ava speaks; let the pause last as long as it feels right. Then perform Scene 1's last two stage directions: rumble, a loud clap for the thunder, flip off the light and wait in silence.
 
 **Say:** "Don't read it, perform it. Let the pause really happen."
 
@@ -174,7 +174,7 @@ Your child reads all of Grandpa Oscar's lines aloud, then answers on the printed
 2. Everyone is busy with a screen or work, and Grandpa Oscar is alone with his cards; the family is together in one room but not connected.
 3. The thunder and total darkness end the scene in the middle of the action, so the audience wants to know what happens; the dark becomes the setting of Scene 2.
 4. With the power out, the family puts the screens down and finally listens. They learn things about Grandpa they never knew, and Ava starts asking questions.
-5. "Nobody asks old men things. They just tell them to sit down." It shows what the family has been missing by not paying attention, which is the theme. (Also accept Ava's "Okay. I'm asking.")
+5. "Nobody asks old men things. They just tell them to sit down." It shows what the family has been missing by not paying attention, which is the theme. (Also accept Ava's "Okay. I'm asking" or Grandpa's "You never asked", with a reason.)
 6. The power returning could put them back where Scene 1 started, but Noah turns the lights off on purpose. Darkness was forced on them in Scene 2; now they choose it, showing they have changed.
 7. We wouldn't know if the change lasted. Without Scene 3, the family might go right back to their screens when the power returned.
 8. Answers vary: the real length and awkwardness of the pauses, the slap of the cards, the tone of Grandpa's voice, how the dim light made everyone quieter, the timing of the laugh.

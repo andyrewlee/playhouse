@@ -112,7 +112,7 @@ and opens.
 
 **Say:** "How does the story make you feel the hard times? How does the poem? Which one tells you the theme, and which one makes you work it out?"
 
-**Your child:** "The story puts me in the dust storm, so I feel how brave the mother is. The poem has no storm, but it says the idea straight out and could be anyone's hard time." Children often put "an image" only in the poem. Ask "Is 'like brown snow' an image? Where is it?" Both texts use images; they use them differently.
+**Your child:** "The story puts me in the dust storm, so I feel how brave the mother is. The poem has no storm, but it says the idea straight out and could be anyone's hard time." Children often put "an image" only in the poem. Ask "Is 'like brown snow' an image? Where is it?" Both texts use images; they use them differently. "The theme said almost outright" can go with the poem or in the overlap, if your child points to what the mother says.
 
 ### Step 5. Tell it: the story for a newcomer (8 min)
 
@@ -172,7 +172,7 @@ Your child reads the poem aloud alone, then answers on the printed page.
 
 **You need:** the story, two colors of highlighter, paper, a pencil
 
-Your child highlights real history in one color (the date, the Panhandle, the clear morning, birds fleeing, the black wall from the north, day turning to night) and invented details in the other (Nell, her family, the Carsons' windmill, the zinnias). Then they write a three-sentence author's note that separates the two and credits the people whose real experiences of that day the story builds on.
+Your child highlights or underlines real history in one color (the date, the Panhandle, the clear morning, birds fleeing, the black wall from the north, day turning to night) and highlights or circles invented details in the other (Nell, her family, the Carsons' windmill, the zinnias). Then they write a three-sentence author's note that separates the two and credits the people whose real experiences of that day the story builds on.
 
 > **Say:** "If a reader believes Nell was a real person, is that a problem? Why do you think historical fiction writers add a note at the end?"
 
