@@ -156,7 +156,7 @@ Start with the guess "theory means a wild guess." Write four test cases, one per
 4. "Name the steps for checking a first guess, in order." **Answer:** make a guess from clues; put it in the sentence and reread; try it where the word is used again; look it up; keep it or change it
 5. "Use the word conclusion correctly in a sentence of your own about a mystery or an experiment." **Answer:** Any correct use, such as: After looking at all the clues, we came to the conclusion that the dog ate the sandwich.
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, take one word from the passage and walk it through the steps on the chart: guess, reread, try it elsewhere, look it up. Do one a day, then play Academic word talk show.
 
 ## Hands-on activities
 

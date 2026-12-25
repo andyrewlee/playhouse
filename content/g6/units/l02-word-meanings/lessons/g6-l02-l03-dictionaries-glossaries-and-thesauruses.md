@@ -127,7 +127,7 @@ Draw it together: an oval for Start, rectangles for steps, diamonds for yes-or-n
 4. "From the thesaurus card, choose the best word: The final question was ___; if we got it right, we would win the trivia night." **Answer:** crucial, because it decides whether the team wins
 5. "What do the capital letters in a respelling such as rih-KORD show?" **Answer:** which syllable is stressed, said with more force
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, ask, "Is it a thing or an action here?" Cover the other kind of meaning and read each one left in the sentence. Play Respelling relay, then ask items 1 and 2 again.
 
 ## Hands-on activities
 

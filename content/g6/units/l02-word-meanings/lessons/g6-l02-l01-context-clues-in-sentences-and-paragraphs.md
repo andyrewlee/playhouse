@@ -128,7 +128,7 @@ Show five cards one at a time, each using the same made-up word: "I spread some 
 4. "When the actor forgot a line, a friend in the wings whispered a cue. What does wings mean here?" **Answer:** the sides of a stage, out of the audience's sight, because it's during a play
 5. "The snark plindered the voopy hat. Which made-up word is the verb?" **Answer:** plindered, because it tells what the snark did
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, read one sentence before the word and two after, then put your child's guess in its place and read it aloud. Does it fit? Play Clue map with their own book this week.
 
 ## Hands-on activities
 

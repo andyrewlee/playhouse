@@ -131,7 +131,7 @@ Write the procedure together: "MEANING(prefix, root, suffix): Step 1. Read the s
 4. "Which of these have the root dict, meaning say: dictate, ditch, dictator?" **Answer:** dictate and dictator (ditch only looks alike)
 5. "The magician's trick was so incredible that the audience gasped. Cred means believe. Split incredible and say what it means." **Answer:** in- (not) plus cred (believe) plus -ible (can be): not able to be believed, so amazing
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, write the word on a strip, cut it into its parts and say what each means, last piece first. If a leftover means nothing, like the "itch" in ditch, there's no root. Play Root builders.
 
 ## Hands-on activities
 

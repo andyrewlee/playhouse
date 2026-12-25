@@ -129,7 +129,7 @@ Pretend a school is testing a program that scores teachers' comments. Write a wo
 4. "A coach calls a player stubborn. A parent calls the same player determined. What do they agree on, and how do they disagree?" **Answer:** They agree the player doesn't give up or change easily (the denotation). The coach sees it as a problem; the parent sees it as a strength.
 5. "Rewrite to sound positive: My little brother is noisy and pushy." **Answer:** Any positive version with the same facts, such as "My little brother is lively and confident."
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, ask, "Which word would you like someone to use about you? Which would hurt?" Put those two at the ends of a line first. Play Word line showdown and check again.
 
 ## Hands-on activities
 

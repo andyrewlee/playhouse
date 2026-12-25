@@ -128,7 +128,7 @@ Write version 1 together: "IF 'A is a kind of B' is true, THEN item and category
 4. "Finish: Rose is to flower as salmon is to ___." **Answer:** fish (item and category)
 5. "Put these in order from most general to most specific: reptile, animal, snake, cobra." **Answer:** animal, reptile, snake, cobra
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, say the pair in a test sentence: "is part of", "is a kind of" or "causes". Then put the second pair in the same sentence. Play Analogy builders this week and ask again.
 
 ## Hands-on activities
 

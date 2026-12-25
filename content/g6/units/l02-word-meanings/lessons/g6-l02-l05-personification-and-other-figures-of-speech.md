@@ -128,7 +128,7 @@ You play a pretend robot that only knows literal meanings. Your child reads a ca
 4. "What figure of speech is: I'm so hungry I could eat a horse? What does it mean?" **Answer:** hyperbole; I am very hungry
 5. "Write one sentence with personification about a storm, and tell me what it really means." **Answer:** Any correct example with a literal meaning, such as "Lightning stabbed the sky" (lightning flashed in sharp, jagged lines)
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, ask three things: "What is it about? What does it do that a person does? What is really happening?" Write down the third answer. Play Personification charades and ask again.
 
 ## Hands-on activities
 
