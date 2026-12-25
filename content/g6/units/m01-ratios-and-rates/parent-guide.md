@@ -30,6 +30,14 @@ Think out loud: "How many batches is 12 blue? 3 goes into 12 four times, so four
 
 "I can't compare yet, because the milk is different. I'll build both up to 40 cups. The first is 8 batches: 16 spoons in 40 cups. The second is 5 batches: 15 spoons in 40 cups. With the same milk, 16 spoons is stronger. The first one wins, barely."
 
+**Which is the better buy: 5 pounds of apples for $8, or 3 pounds for $5.10?**
+
+"I'll find the price of 1 pound each time. $8 ÷ 5 is $1.60. $5.10 ÷ 3 is $1.70. The 5-pound bag costs 10 cents less per pound."
+
+**How do you graph 2 spoons of cocoa to 5 cups of milk?**
+
+"I make a table: 2 and 5, 4 and 10, 6 and 15. Each row is a point: (2, 5), (4, 10), (6, 15). I go across for cocoa and up for milk. The three points line up with (0, 0), because no cocoa goes with no milk."
+
 ## Words you'll hear
 
 - **ratio**: a comparison of two amounts, such as 2 to 5

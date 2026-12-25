@@ -29,6 +29,14 @@ Think out loud: "Eight values, already in order. The middle falls between 7 and 
 
 "The mean first: 28 ÷ 4 = 7. Now each distance from 7: 4, 2, 1 and 5. Distances are never negative. They add to 12, and 12 ÷ 4 = 3. Typically a value is 3 away from the mean."
 
+**Make a histogram of 3, 7, 12, 14, 15, 21.**
+
+"I'll use stretches of 10. From 0 to 9 there are 2 values, from 10 to 19 there are 3, and from 20 to 29 there is 1. So I draw three touching bars, 2, 3 and 1 high."
+
+**Sum up the first list, if the numbers are minutes spent waiting for a bus.**
+
+"We timed 8 waits, in minutes. The median was 8. The middle half were between 5 and 11 minutes, an IQR of 6. No wait was far from the rest."
+
 ## Words you'll hear
 
 - **histogram**: touching bars that count the values in equal intervals

@@ -6,7 +6,7 @@
 
 Suppose tickets cost $12 and there's a $5 booking fee. For 2 tickets you pay 12 × 2 + 5. For 7 you pay 12 × 7 + 5. The pattern never changes, only the number of tickets does. So we use a letter for the part that changes: 12t + 5. That's a **variable** in an **expression**, one line that covers every possible order. Writing 12t with no sign between them means 12 *times* t.
 
-Algebra has its own grammar. The pieces joined by plus and minus signs are **terms**. The number in front of a letter is its **coefficient**. A plain number is a **constant**.
+Algebra has its own grammar. The pieces joined by plus and minus signs are **terms**. The number in front of a letter is its **coefficient**. A plain number is a **constant**. So 3x + 5y + 2 has three terms, the coefficients are 3 and 5, and the constant is 2.
 
 Before letters, the unit deals with **exponents**. 3⁴ means 3 × 3 × 3 × 3, which is 81. The small number counts how many 3s are multiplied. An exponent holds tightly to the number right beside it, so in 5 × 2² you square the 2 first and get 20. If you want to square the 5 as well, you need parentheses: (5 × 2)² = 100. The full order of operations is: what's inside parentheses first, then exponents, then multiplying and dividing from left to right, and last adding and subtracting from left to right.
 

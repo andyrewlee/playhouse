@@ -26,6 +26,14 @@ Think out loud: "Two pieces. The rectangle is 6 × 4 = 24. The triangle sits on 
 
 "Covering: top and bottom are 5 × 3 = 15 each. Front and back are 5 × 2 = 10 each. The two ends are 3 × 2 = 6 each. That's 30 + 20 + 12 = 62 square inches. Filling: 5 × 3 × 2 = 30 cubic inches. Different questions, different units."
 
+**A trapezoid has parallel sides of 4 and 10 inches and a height of 3 inches. What is its area?**
+
+"Two copies, one turned around, make a parallelogram. Its base is 4 + 10 = 14 and its height is 3, so its area is 42. My trapezoid is half of that: 21 square inches."
+
+**A box is 1 1/2 inches by 1 inch by 2 inches. What is its volume?**
+
+"With half-inch cubes, that's 3 along, 2 across and 4 up: 24 cubes. Each is 1/8 of a cubic inch, so 24/8 = 3 cubic inches. The formula agrees: 3/2 × 1 × 2 = 3."
+
 ## Words you'll hear
 
 - **base**: the side (or face) you measure from

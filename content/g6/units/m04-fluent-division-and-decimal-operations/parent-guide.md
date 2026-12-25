@@ -6,7 +6,7 @@ This is the unit most like the math you remember: long division, columns of digi
 
 **Long division** is sharing, one place at a time. Imagine sharing $5,256 among 4 people. Start with the thousand-dollar bills, one each, with one left. Trade that leftover for ten hundreds, and keep going. Written down, this becomes a loop of four steps: divide, multiply, subtract, bring down. "Bring down" just means "now look at the next smaller bills."
 
-When the number you divide by has two digits, you have to guess. For 296 ÷ 47, think 300 ÷ 50 and try 6. If the guess is too big, there won't be enough to subtract. If it's too small, what's left will be bigger than 47. Either way you fix it and go on. Guessing and fixing is part of the method, not a sign of failure.
+When the number you divide by has two digits, you have to guess. For 296 ÷ 47, think 300 ÷ 50 and try 6. 6 × 47 is 282, which fits, and 14 is left. If the guess is too big, there won't be enough to subtract. If it's too small, what's left will be bigger than 47. Either way you fix it and go on. Guessing and fixing is part of the method, not a sign of failure.
 
 Decimals need only a few extra ideas.
 
@@ -26,6 +26,14 @@ Think out loud: "About 7,200 ÷ 36, so roughly 200. Does 36 fit in 7? No. In 73?
 **9.45 ÷ 0.15**
 
 "I make 0.15 whole by multiplying by 100, and I do the same to 9.45. Now it's 945 ÷ 15. 15 goes into 94 six times, 90, with 4 left. Bring down the 5: 45. Three times. The answer is 63. That's bigger than 9.45, and it should be, because I'm counting small pieces."
+
+**34.7 + 8.256**
+
+"I write 34.7 as 34.700, so both have thousandths, and put point under point. 34.700 + 8.256 = 42.956."
+
+**4.7 × 0.36**
+
+"About half of 4.7 would be 2.35, and 0.36 is less than half, so I expect a bit under 2. Without the points, 47 × 36 is 1,692. One decimal place and two decimal places make three: 1.692. That fits."
 
 ## Words you'll hear
 

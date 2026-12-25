@@ -6,7 +6,7 @@ Sales tags, phone batteries, tips, weather reports: percents are everywhere, and
 
 *Percent* means "for every hundred." 37% is 37 for every 100. That's the whole meaning, so you can also write it as 37/100 or 0.37.
 
-When the total isn't 100, imagine scaling it until it is. 18 out of 25 is the same rate as 72 out of 100, so it's 72%.
+When the total isn't 100, imagine scaling it until it is. Take 18 out of 25. Since 25 × 4 is 100, multiply 18 by 4 as well. That's 72 out of 100, so it's 72%.
 
 To find a percent of something, build it from easy pieces. 10% is one tenth. 50% is half, 25% is half of that, and 1% is a hundredth. Want 35%? Take 10% three times and add half of another 10%. A picture helps: draw two lines side by side, one going from 0% to 100% and the other from 0 to the full amount. Whatever lines up goes together.
 
@@ -29,6 +29,10 @@ Think out loud: "10% of 60 is 6. So 30% is 18. 5% is half of 10%, so 3. Together
 **A car goes 60 miles per hour. How far in 20 minutes?**
 
 "Hours and minutes don't match. 20 minutes is 1/3 of an hour. 60 × 1/3 = 20 miles."
+
+**How many centimeters are in 5 feet? (1 inch is 2.54 centimeters.)**
+
+"I'll go through inches. Each foot is 12 inches, so 5 feet is 60 inches. Each inch is 2.54 centimeters, so 60 × 2.54 = 152.4 centimeters. Centimeters are small, so a big number makes sense."
 
 ## Words you'll hear
 

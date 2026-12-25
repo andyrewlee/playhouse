@@ -4,7 +4,7 @@ Hot dogs come in packs of 10 and buns come in packs of 8. Anyone who has stood i
 
 ## The big idea in plain words
 
-Every whole number bigger than 1 is either prime or built from primes. A **prime** number, such as 2, 3, 5 or 7, can't be split into smaller whole-number factors. A number like 60 can: 60 = 2 × 2 × 3 × 5. However you begin splitting it, you end up with those same primes. They work like the ingredients list for the number.
+Every whole number bigger than 1 is either prime or built from primes. A **prime** number, such as 2, 3, 5 or 7, can't be split into smaller whole-number factors. A number like 60 can. Split it into 6 × 10. Then 6 is 2 × 3 and 10 is 2 × 5, so 60 = 2 × 2 × 3 × 5. Drawn as branches, that's a **factor tree**. However you begin splitting it, you end up with those same primes. They work like the ingredients list for the number.
 
 Once you have two lists of ingredients, you can answer two different kinds of question.
 
@@ -27,6 +27,8 @@ Think out loud: "I'm splitting up, so I want a common factor, the greatest one. 
 **One bus leaves every 8 minutes and another every 12. Both leave now. When do they next leave together?**
 
 "This is something repeating, so I want a multiple, and it will be 12 or more. Count by the bigger one: 12. Is it a multiple of 8? No. 24? Yes, 8 × 3. In 24 minutes."
+
+"Primes agree. 8 is 2 × 2 × 2 and 12 is 2 × 2 × 3. The meeting number needs enough for both: three 2s for the 8, and a 3 for the 12. 2 × 2 × 2 × 3 = 24."
 
 ## Words you'll hear
 

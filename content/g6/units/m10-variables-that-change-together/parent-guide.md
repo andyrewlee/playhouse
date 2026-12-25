@@ -18,7 +18,7 @@ Given a table, how can you tell which? Test every row. If x is 2 and y is 12, th
 
 On a graph the leader goes along the bottom and the follower goes up the side. A times rule starts at (0, 0), because zero walks earn zero dollars. A plus rule starts higher, since something was there at the beginning. A bigger multiplier makes a steeper line.
 
-The classic example is constant speed. At 65 miles per hour, d = 65t. You can use it forward (how far in 3 hours?) or backward (how long for 260 miles?).
+The classic example is constant speed. At 65 miles per hour, d = 65t. You can use it forward: in 3 hours you go 65 × 3 = 195 miles. You can also use it backward: 260 miles takes 260 ÷ 65 = 4 hours.
 
 Finally, your child compares two relationships at once. One starts ahead, the other climbs faster. Where they cross is the moment they're equal.
 
