@@ -12,6 +12,7 @@ At six and seven, most learning still comes in through talk. A child who waits, 
 
 About 6 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-w02-l01-cards-to-cut.pdf), or write them by hand.
 - A talking object: a wooden spoon, a toy or a hairbrush. Only the person holding it talks.
 - About 20 LEGO or other building bricks, or 20 plastic cups if you have no bricks.
 - A sheet of paper with "Our talk rules" written at the top, and a marker.

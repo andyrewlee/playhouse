@@ -20,6 +20,7 @@ Your child will copy both ideas with paper and crayon wax. Wax, like oil, doesn'
 
 About 6 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-s03-l02-cards-to-cut.pdf), or write them by hand.
 - 8 strips of plain paper about as long and wide as your hand. Paper cut from a brown bag works best.
 - Wax crayons (a light color shows drops well), or a white candle, unlit.
 - A cup of water, a spoon and a bowl.

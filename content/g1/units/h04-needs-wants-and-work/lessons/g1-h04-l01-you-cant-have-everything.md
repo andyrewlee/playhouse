@@ -16,8 +16,9 @@ A first way to choose is to split things into **needs** (what you must have to l
 
 ## Prep
 
-About 5 minutes.
+About 3 minutes if you print the cards, 9 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-h04-l01-cards-to-cut.pdf), or write them by hand.
 - A shoebox, or any small box with a lid.
 - About 14 things for a night away, laid out on a bed: pajamas, a toothbrush, a stuffed animal, a book, a sweater, a water bottle, a snack, a ball, a flashlight, a game, a pillow, a shoe, a drawing pad, socks. Together they should be much too much for the box.
 - 2 sheets marked *Need* and *Want*.

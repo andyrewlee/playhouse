@@ -12,6 +12,7 @@ This is where research begins. The first step is a simple choice: "Do I already 
 
 About 9 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-w02-l05-cards-to-cut.pdf), or write them by hand.
 - Copy or print From Egg to Frog and read it once yourself.
 - Draw a circle of four pictures with arrows between them and no words: a clump of eggs, a tadpole, a tadpole with legs, a frog. This is your picture source.
 - Two index cards labeled "Remember it" and "Look it up", plus a few blank index cards and sticky notes.

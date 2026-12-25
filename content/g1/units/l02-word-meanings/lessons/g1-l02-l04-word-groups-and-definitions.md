@@ -10,8 +10,9 @@ Grouping words is how the brain files them away. A child who knows that a parka 
 
 ## Prep
 
-About 8 minutes.
+About 7 minutes if you print the cards, 8 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-l02-l04-cards-to-cut.pdf), or write them by hand.
 - Put four things on the table for the hook: a banana, a yellow sock, a spoon and a crayon (yellow if you have one).
 - Fill a basket with about 12 mixed things from the house: two more pieces of clothing (a hat, a mitten), two foods (an apple, a box of crackers), two kitchen tools (a fork, a cup), two toys and two more crayons or markers.
 - Set out 4 bowls, baskets or sheets of paper to sort into.

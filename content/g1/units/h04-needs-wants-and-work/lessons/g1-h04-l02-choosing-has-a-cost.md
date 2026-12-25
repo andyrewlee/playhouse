@@ -20,6 +20,7 @@ Notice that the cost isn't *everything* you didn't do. You couldn't have done al
 
 About 6 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-h04-l02-cards-to-cut.pdf), or write them by hand.
 - 6 coins or buttons. These are hours.
 - 8 slips of paper. Write one on each, with its cost in hours: *park with a friend (2)*, *bake cookies (2)*, *library (1)*, *movie at home (2)*, *build a huge fort (3)*, *swimming (3)*, *visit Grandma (2)*, *nap (1)*. Change them to things that your child loves.
 - 2 small treats that your child likes about equally, such as a cracker and a grape. Cut the grape lengthwise into quarters, because a whole one can choke a young child.

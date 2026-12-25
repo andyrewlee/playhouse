@@ -10,8 +10,9 @@ Stories are full of endings: the dog barked, the kids are playing, a frog jumps.
 
 ## Prep
 
-About 5 minutes.
+About 4 minutes if you print the cards, 5 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-f02-l05-cards-to-cut.pdf), or write them by hand.
 - A note written in big print: "Dad jumped on the bed. The dog is licking Dad."
 - Base word cards: jump, rest, play, help, land, rain, pick, kick, yell, melt.
 - Three small ending cards: -s, -ed, -ing. For the game, make one more set of three for a second player.

@@ -12,6 +12,7 @@ End marks tell a reader how a sentence should sound. "We are going to the park."
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-l01-l02-cards-to-cut.pdf), or write them by hand.
 - Write one big end mark on each of 3 index cards: a period, a question mark and an exclamation mark.
 - On a scrap of paper, write a pretend note from a grandparent with no end mark: We are having pizza for dinner
 - A sheet of paper for a fridge sign, a pencil and a few sticky notes.

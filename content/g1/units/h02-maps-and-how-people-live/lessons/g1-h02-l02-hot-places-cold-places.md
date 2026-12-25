@@ -22,6 +22,7 @@ Notice what the two have in common: people found out how the ground behaves, and
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-h02-l02-cards-to-cut.pdf), or write them by hand.
 - 2 ice cubes of the same size, and 2 small plates or bowls.
 - One thick, dry sock, wool if you have it.
 - A backpack, and a pile of 8 things to pack: a sun hat, a scarf, mittens, sunglasses, a T-shirt, a thick sweater, a water bottle and a hot drink cup. Pictures will do.

@@ -10,8 +10,9 @@ Comparing numbers is where tens and ones really pay off: 71 is greater than 17 b
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-m03-l06-cards-to-cut.pdf), or write them by hand.
 - Write 45, 54, 49 and 50 on four index cards, big.
 - Make three sign cards: one each for >, = and <.
 - Make about 20 number cards with two-digit numbers. Include pairs that share tens (36 and 39, 42 and 47), pairs with swapped digits (28 and 82), and two cards that match (61 and 61).

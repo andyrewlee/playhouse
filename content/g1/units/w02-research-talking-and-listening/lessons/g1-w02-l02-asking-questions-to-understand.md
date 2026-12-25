@@ -12,6 +12,7 @@ Many children nod along when they don't understand, because they think they shou
 
 About 7 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-w02-l02-cards-to-cut.pdf), or write them by hand.
 - Before your child sees it, stick a note on the fridge: "Please put the thing next to the other one before then. Thanks!" Sign it with a heart.
 - Six index cards, each with one question word: Who, What, Where, When, Why, How.
 - A spoon on the table.

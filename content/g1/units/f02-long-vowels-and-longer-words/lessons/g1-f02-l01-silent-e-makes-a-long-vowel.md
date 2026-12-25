@@ -12,6 +12,7 @@ In the last unit your child learned to hear long vowels. Now they learn the most
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-f02-l01-cards-to-cut.pdf), or write them by hand.
 - A baseball cap and a bath towel (the towel becomes a cape).
 - Two sticky notes. Write cap on one and leave the other blank.
 - Index cards, one word per card: cap, kit, tub, hop, pin, cub, man, rob, not, cut, mad, tap.

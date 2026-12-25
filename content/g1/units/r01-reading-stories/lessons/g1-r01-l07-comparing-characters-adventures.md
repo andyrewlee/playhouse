@@ -12,6 +12,7 @@ Putting two stories side by side shows what each one is really about: a snowman 
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-r01-l07-cards-to-cut.pdf), or write them by hand.
 - Copy or print both stories in large type.
 - On a large sheet of paper, draw a same and different chart: three columns labeled Lily, Both, Jack, and five rows labeled Where, What they built, What happened, How they felt, How it ended.
 - Have sticky notes and a pencil ready.

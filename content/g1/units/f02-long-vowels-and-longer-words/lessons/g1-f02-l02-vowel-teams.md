@@ -10,8 +10,9 @@ Silent e is one way to spell a long vowel. Vowel teams are the other big one, an
 
 ## Prep
 
-About 5 minutes.
+About 4 minutes if you print the cards, 6 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-f02-l02-cards-to-cut.pdf), or write them by hand.
 - A sheet of paper on the fridge with five words in a column, big: rain, feet, boat, seat, play.
 - Single letter cards for b, t, r, n, d, f, s, l and g (scraps of paper are fine).
 - Five pairs of vowel cards: a and i, a and y, e and e, e and a, o and a. Tape each pair side by side so it lifts as one tile.

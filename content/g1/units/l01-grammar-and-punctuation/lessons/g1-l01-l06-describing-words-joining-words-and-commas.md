@@ -12,6 +12,7 @@ Describing words turn "I have a dog" into "I have a small, muddy dog", which a r
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-l01-l06-cards-to-cut.pdf), or write them by hand.
 - On a scrap of paper, write this shopping note with no commas: Buy hot dogs buns ice cream cones and jam
 - A backpack or picnic basket, and 6 things that could go on a picnic: an apple, a water bottle, a hat, a napkin, a book, a spoon.
 - 4 paper clips, or 4 small scraps of paper, to be commas you can hold.

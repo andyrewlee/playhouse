@@ -10,8 +10,9 @@ Children hear "one hundred five" and write exactly what they hear: 100, then 5, 
 
 ## Prep
 
-About 5 minutes.
+About 4 minutes if you print the cards, 5 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-m03-l05-cards-to-cut.pdf), or write them by hand.
 - 12 bundles of ten and 9 loose sticks (you made 10 bundles in lesson 2, so band 2 more), plus one big rubber band that fits around 10 bundles.
 - A teddy bear or other stuffed toy, and a sticky note that says 1005 in big digits. Set Teddy next to 10 bundles and 5 loose sticks.
 - The 120 chart.

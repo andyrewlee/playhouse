@@ -10,8 +10,9 @@ Finding a missing number is a first taste of algebra: a symbol stands for a numb
 
 ## Prep
 
-About 5 minutes.
+About 4 minutes if you print the cards, 5 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-m02-l05-cards-to-cut.pdf), or write them by hand.
 - A mug or a yogurt tub you can't see through.
 - 20 buttons or dried beans. Count 11 of them into the mug before your child sits down.
 - Sticky notes, paper and a pencil.

@@ -12,6 +12,7 @@ Blending is how reading starts: a reader looks at letters, thinks of their sound
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-f01-l03-cards-to-cut.pdf), or write them by hand.
 - Find Teddy, or any stuffed animal, and set a cracker, a plum or a grape, and a spoon on the kitchen counter.
 - Lay a strip of paper about as long as your arm on the table as a sound road. Draw 5 dots along it, spaced out.
 - Find a toy car or small ball to roll along the road.

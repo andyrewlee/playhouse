@@ -12,6 +12,7 @@ Writers pick words so a reader can hear the pan and feel the wobbly legs. A chil
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-r01-l04-cards-to-cut.pdf), or write them by hand.
 - Copy or print Popcorn Night and The Deep End in large type.
 - Make popcorn, or set out another crunchy snack such as crackers or apple slices, in a small bowl.
 - Draw a five senses chart: five boxes labeled See, Hear, Smell, Taste, Touch, each with a little eye, ear, nose, mouth or hand.

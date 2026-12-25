@@ -12,6 +12,7 @@ A reader who wonders "Why did that happen?" keeps hold of the story. Looking bac
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-r01-l01-cards-to-cut.pdf), or write them by hand.
 - Copy or print Bean Day (below) in large type, so your child can stick notes beside the lines.
 - Write one question word on each of 6 index cards: Who? What? Where? When? Why? How? Keep 6 more cards blank for the twist.
 - Put a small cup of dried beans on the table. One is for the opening story; the rest are game points.

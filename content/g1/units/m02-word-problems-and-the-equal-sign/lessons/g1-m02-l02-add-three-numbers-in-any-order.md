@@ -12,6 +12,7 @@ Adding three numbers left to right works, but it often leaves the hardest step f
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-m02-l02-cards-to-cut.pdf), or write them by hand.
 - 28 LEGO bricks or other blocks that stack (towers of pennies work too).
 - Snap one tower of exactly 10 bricks and stand it at the side. This is the measuring tower.
 - Build three more towers: 6, 7 and 4 bricks. Keep them behind your back for Step 2.

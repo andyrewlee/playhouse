@@ -10,8 +10,9 @@ Every book your child reads from now on will have words they have never heard. G
 
 ## Prep
 
-About 5 minutes.
+About 3 minutes if you print the cards, 5 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-l02-l01-cards-to-cut.pdf), or write them by hand.
 - Before your child sits down, put a spoon in an empty cereal bowl and tuck a napkin over the spoon, inside the bowl, so the bowl still shows. On a sticky note write: "Your flonk is under the napkin. You eat cereal with it." Stick the note on the bowl.
 - Write these sentences on index cards, one per card: "The puppy was drowsy, so it curled up and fell asleep." "My cereal got soggy because I left it in the milk too long." "It was chilly outside, so I put on my hat and gloves." "The mouse scurried into its hole so the cat could not catch it." "We were all ears when Grandpa told the story." "The baby giggled when the dog licked her toes."
 - Cut a few sticky notes into strips to cover one word each.

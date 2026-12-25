@@ -12,6 +12,7 @@ Nouns are what sentences are about. Capitals on special names build on the names
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-l01-l03-cards-to-cut.pdf), or write them by hand.
 - Write these four words on 4 index cards, one per card: Rex, dog, dogs, dog's. Use your pet's name instead of Rex if you have one.
 - A pad of sticky notes and a marker.
 - Pick 3 things in the house that clearly belong to someone (a mug, a pair of slippers, a pet bowl).

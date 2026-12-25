@@ -12,6 +12,7 @@ A missing sock sounds very different told by the girl who lost it and by the dog
 
 About 8 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-r01-l05-cards-to-cut.pdf), or write them by hand.
 - Copy or print The Missing Sock in large type.
 - Write Tess on one sticky note and Pepper on another.
 - Find an old sock and a marker: draw two eyes and a nose on the sock for a Pepper puppet.

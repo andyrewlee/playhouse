@@ -12,6 +12,7 @@ Clapping syllables is a kindergarten skill done by ear. This lesson connects it 
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-f02-l03-cards-to-cut.pdf), or write them by hand.
 - Fourteen word cards: cat, fish, dog, rain, cake, boat, picnic, sunset, napkin, rabbit, basket, muffin, cupcake, banana.
 - Two more cards for the hook, written big: splash and banana.
 - A crayon or highlighter, and a small bowl of buttons or dry beans.

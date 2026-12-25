@@ -12,6 +12,7 @@ Adding or taking away 10 is the first step of almost every way to add and subtra
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-m04-l01-cards-to-cut.pdf), or write them by hand.
 - On the 120 chart, lightly color the column of numbers that end in 6: 6, 16, 26 and down to 116. Have a small toy beside the chart.
 - Put out the bundles of ten, the loose sticks and the tens and ones mat.
 - Write these numbers on index cards, one per card: 15, 23, 38, 57, 72, 89, 90.

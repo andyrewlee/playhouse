@@ -10,8 +10,9 @@ Expression is how a reader shows that they understand. When your child's voice g
 
 ## Prep
 
-About 5 minutes.
+About 4 minutes if you print the cards, 5 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-f03-l04-cards-to-cut.pdf), or write them by hand.
 - Copy Who Is in the Tent? (below) in big print. Leave room to highlight.
 - Four paper strips. Write one on each: "It is a fox." "Is it a fox?" "It is a fox!" "It is a box."
 - Three index cards for your child to make into end mark cards: a big period, a big question mark, a big exclamation mark.

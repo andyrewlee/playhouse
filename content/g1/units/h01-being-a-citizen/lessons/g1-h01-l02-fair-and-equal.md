@@ -22,8 +22,9 @@ The third idea is **authority**: the right to make a decision that others follow
 
 ## Prep
 
-About 5 minutes.
+About 4 minutes if you print the cards, 5 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-h01-l02-cards-to-cut.pdf), or write them by hand.
 - One of your own shoes, the largest you have.
 - A sticky note, a wall and a step stool or a firm, low box.
 - 5 slips of paper for the cases in Step 4.

@@ -20,6 +20,7 @@ One village of builders left us thousands of notes. Its men cut and painted the 
 
 About 6 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-h03-l02-cards-to-cut.pdf), or write them by hand.
 - Copy this list onto a crumpled piece of paper, in brown crayon if you like: *Sick. Sick. Bad eyes. Stung by a scorpion. Making beer. Sick. With the boss.*
 - 5 slips marked *farmer*, *scribe*, *builder*, *baker* and *king*, each with a tiny drawing, such as a crown.
 - 20 pieces of dry pasta or beans, for sacks of grain, and 5 small plates or napkins.

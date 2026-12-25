@@ -12,6 +12,7 @@ Most things worth measuring can't be lined up: a couch and a doorway, your child
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-m05-l02-cards-to-cut.pdf), or write them by hand.
 - A ball of string or yarn, scissors (you do the cutting) and masking tape.
 - Two big things in different rooms that can't be moved side by side, such as a bed and the couch. Check them yourself first with a string so you know the answer, and pick a pair that is close enough to make the guess interesting.
 - Three index cards. Write "rope", "scarf" and "sock" on them.

@@ -12,6 +12,7 @@ Counting 67 things one by one is slow and easy to lose. Grouping by tens makes b
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-m03-l04-cards-to-cut.pdf), or write them by hand.
 - Pour somewhere between 40 and 70 pieces of dried pasta into a bowl. You don't need to know how many.
 - Set out 10 small cups (paper cups, egg cups or a muffin tin). In the game you share them, one pile at a time.
 - The tens and ones mat: a sheet of paper with two columns labeled Tens and Ones.

@@ -10,8 +10,9 @@ Knowing someone will read a piece makes a child care about it, and typing, pictu
 
 ## Prep
 
-About 8 minutes.
+About 7 minutes if you print the cards, 8 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-w01-l06-cards-to-cut.pdf), or write them by hand.
 - One finished piece from this unit, such as the expert sign from lesson 2 or the book review from lesson 5, and your child's drawing for it.
 - A computer or tablet with a simple writing program, letters made large. Turn off any setting that posts or shares by itself.
 - A private way to share: a printer, or you sending it by email or message to one family member. Never post your child's writing publicly.

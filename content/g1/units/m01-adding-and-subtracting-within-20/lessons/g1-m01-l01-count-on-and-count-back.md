@@ -10,8 +10,9 @@ In Kindergarten your child mostly added by counting every object. Counting on an
 
 ## Prep
 
-About 10 minutes, once.
+About 8 minutes if you print the cards, 10 if you write them, once.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-m01-l01-cards-to-cut.pdf), or write them by hand.
 - Write the numbers 0 to 20 in thick marker on 21 sheets of paper or paper plates. These are the stepping stones for the hallway.
 - Put a mug and 12 small crackers (or dried beans) on the table.
 - Draw a number path 0 to 20 on a long strip of paper (two sheets taped end to end), one box per number.

@@ -10,8 +10,9 @@ Getting the right answer is only half of it. When your child explains "4 tens an
 
 ## Prep
 
-About 5 minutes.
+About 3 minutes if you print the cards, 6 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-m04-l06-cards-to-cut.pdf), or write them by hand.
 - The bundles of ten, loose sticks, rubber bands and the 120 chart with a small toy.
 - Write these problems on index cards, one per card: 25 + 40, 63 + 5, 48 + 6, 80 - 30, 7 + 71, 30 + 59, 90 - 90, 57 + 9.
 - Fold a sheet of paper into three columns and label them Show it, Equation and Tell how.

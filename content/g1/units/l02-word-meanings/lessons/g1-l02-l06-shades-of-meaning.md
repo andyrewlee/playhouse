@@ -10,8 +10,9 @@ Knowing many words for one idea lets your child say exactly what they mean. "The
 
 ## Prep
 
-About 8 minutes.
+About 6 minutes if you print the cards, 8 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-l02-l06-cards-to-cut.pdf), or write them by hand.
 - On index cards, write: walk, march, tiptoe, stomp, look, peek, glance, stare, big, huge, gigantic, warm, hot, boiling.
 - Tape a long strip of paper to the floor down a hallway or across the room: the runway. Write "a little" at one end and "a lot" at the other.
 - Put a cookie or another small treat in a box with a lid, and set it on the table.

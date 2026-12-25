@@ -12,6 +12,7 @@ Teen numbers are where place value first gets tricky. Their names hide the ten (
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-m03-l03-cards-to-cut.pdf), or write them by hand.
 - An empty egg carton for 12 eggs, and 20 dried beans or buttons.
 - Two ten frames drawn on one sheet of paper, one above the other.
 - The bundles of ten and loose sticks from the last lesson.

@@ -12,6 +12,7 @@ Your child will read a chart with up to three groups and answer comparing questi
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-m05-l07-cards-to-cut.pdf), or write them by hand.
 - A chart on paper with three rows of same-size boxes (about the size of a dried bean), all starting at the same left edge, labeled "Dinosaur movie", "Space movie" and "Puppy movie". Color 7, 4 and 2 boxes.
 - About 20 dried beans or buttons, in two colors if you have them (or beans and buttons).
 - Crayons and a pencil, and a blank index card.

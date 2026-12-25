@@ -22,6 +22,7 @@ It's like working out a party from the kitchen next morning. Forty cups, cake cr
 
 About 8 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-h03-l04-cards-to-cut.pdf), or write them by hand.
 - A bag of clean "trash" from your real week, 6 to 8 things: an egg carton, a receipt, a worn-out sock, a bus ticket, a candle stub, a wrapper, a broken crayon. No sharp or dirty things.
 - 3 sheets marked *We know*, *We can guess*, *We can't tell*.
 - 4 slips: *pots for baking bread, as big as buckets*; *bones from very many cows, sheep and goats*; *a skeleton with a broken arm that had healed*; *a boat captain's logbook*.

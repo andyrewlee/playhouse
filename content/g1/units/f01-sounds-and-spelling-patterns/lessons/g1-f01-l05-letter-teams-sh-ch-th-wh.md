@@ -10,8 +10,9 @@ Letter teams (digraphs) are in a huge number of everyday words: the, this, that,
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-f01-l05-cards-to-cut.pdf), or write them by hand.
 - On a sheet of paper, write three word pairs in big letters, one pair per line: sip and ship, cop and chop, tin and thin.
 - Write sh, ch, th and wh on four index cards in big letters. These are the team cards.
 - Make letter tiles for a, e, i, o, u, p, t, n, m, s, b, d, g, l and c from small squares of paper.

@@ -20,6 +20,7 @@ No kind of place stands alone. The city needs the farm's food. The farm needs th
 
 About 6 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-h02-l03-cards-to-cut.pdf), or write them by hand.
 - 3 sheets of paper. Write *City*, *Suburb* and *Farm* at the top.
 - 8 things from your kitchen that say where they come from, such as a banana with a sticker, milk, rice, an egg box, a can.
 - A small toy person, or a coin with a face on it.

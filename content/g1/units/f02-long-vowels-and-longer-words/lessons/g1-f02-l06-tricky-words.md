@@ -12,6 +12,7 @@ Some of the most common words in English are spelled in odd ways. Said, was, of 
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-f02-l06-cards-to-cut.pdf), or write them by hand.
 - Write each tricky word on its own index card in big letters: said, was, of, they, have, come, one, there.
 - Write four more cards for the hook: cake, rain, jump, said.
 - A red crayon or marker for drawing hearts, and a kitchen timer or phone timer.

@@ -10,8 +10,9 @@ Last lesson your child added one ten. Now they add several tens at once, and see
 
 ## Prep
 
-About 5 minutes.
+About 4 minutes if you print the cards, 5 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-m04-l02-cards-to-cut.pdf), or write them by hand.
 - 9 dimes and 9 pennies. No coins? Bundles of ten stand in for dimes and loose sticks for pennies.
 - A small toy or snack with a sticky-note price tag that says 70¢.
 - The bundles of ten and loose sticks, the 120 chart and a small toy to hop.

@@ -1,0 +1,19 @@
+# Ten base words | cols=4
+jump
+rest
+play
+help
+land
+rain
+pick
+kick
+yell
+melt
+# Endings, one set each | cols=3 tag=★
+-s *2
+-ed *2
+-ing *2
+# Labels for the cups | cols=3
+/t/
+/d/
+/ed/

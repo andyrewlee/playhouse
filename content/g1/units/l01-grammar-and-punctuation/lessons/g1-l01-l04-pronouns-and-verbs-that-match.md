@@ -12,6 +12,7 @@ Pronouns keep writing from sounding clunky: "Maya got Maya's coat because Maya w
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-l01-l04-cards-to-cut.pdf), or write them by hand.
 - Teddy, or any stuffed animal, to be the mixed-up speaker.
 - 2 small toys of the same kind, such as 2 toy cars or 2 spoons.
 - A sticky note with a big s on it.

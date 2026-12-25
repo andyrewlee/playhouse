@@ -10,8 +10,9 @@ Up to now your child has read one-syllable words. Real books quickly bring in lo
 
 ## Prep
 
-About 5 minutes.
+About 4 minutes if you print the cards, 5 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-f02-l04-cards-to-cut.pdf), or write them by hand.
 - A torn shopping list: write muffin, napkin and basket on a strip of paper, then tear each word into its two parts (muf, fin, nap, kin, bas, ket) and mix the six scraps.
 - Paper strips, big enough to cut, one word each: rabbit, picnic, kitten, pumpkin, sunset, cupcake, insect.
 - Child-safe scissors, a crayon and a pencil.

@@ -12,6 +12,7 @@ Breaking a word into its sounds (segmenting) is the listening half of spelling. 
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-f01-l04-cards-to-cut.pdf), or write them by hand.
 - Draw 5 boxes in a row on a sheet of paper, each big enough for a button. These are the sound boxes.
 - Put 5 buttons, coins or dry beans in a small cup, and keep a second handful in a bowl for scoring.
 - Write 12 words on slips of paper and put them in two bowls. Short bowl: sun, map, fish, ship, bed, chop. Long bowl: frog, nest, crab, plant, stamp, brush.

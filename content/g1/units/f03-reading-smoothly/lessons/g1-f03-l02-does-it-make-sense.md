@@ -12,6 +12,7 @@ Every reader misreads words. What makes a strong reader is noticing. A child who
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-f03-l02-cards-to-cut.pdf), or write them by hand.
 - Copy Rain Day (below) in big print, or keep this page open to read from.
 - Teddy or any stuffed animal.
 - A note on the fridge in your writing: "Please feed the cat."

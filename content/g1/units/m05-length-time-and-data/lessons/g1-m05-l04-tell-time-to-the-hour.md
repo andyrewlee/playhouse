@@ -12,6 +12,7 @@ Clocks run the day: when the library opens, when lunch is, how long until bedtim
 
 About 10 minutes, once.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-m05-l04-cards-to-cut.pdf), or write them by hand.
 - Make a paper plate clock: write 12 at the top, 6 at the bottom, 3 on the right and 9 on the left, then fill in the other numbers. Cut a short hand and a long hand from card, and leave them loose for your child to attach.
 - A brass paper fastener to hold the hands on.
 - A real analog clock or watch if you have one (or a picture of one on a phone), and a digital clock such as the oven or microwave.

@@ -20,8 +20,9 @@ It's also worth saying that lots of work isn't paid at all. Cooking supper, rais
 
 ## Prep
 
-About 6 minutes.
+About 5 minutes if you print the cards, 6 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-h04-l03-cards-to-cut.pdf), or write them by hand.
 - 10 coins or buttons for pretend pay.
 - Paper, crayons, scissors for children and tape, for making things.
 - A real job around the house that takes three minutes: matching socks, wiping the table, watering plants.

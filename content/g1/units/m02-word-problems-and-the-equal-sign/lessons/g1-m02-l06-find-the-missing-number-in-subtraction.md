@@ -10,8 +10,9 @@ Missing numbers in subtraction pull the whole unit together: the equal sign as "
 
 ## Prep
 
-About 10 minutes.
+About 4 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-m02-l06-cards-to-cut.pdf), or write them by hand.
 - A plate of 14 small crackers or grapes, and a cup to hide some under.
 - Masking tape and a marker, or 21 sticky notes. Make a number path on the floor from 0 to 20, one big step apart. If you have no room, draw it on a long strip of paper and use a toy to hop.
 - Teddy, or any stuffed animal.

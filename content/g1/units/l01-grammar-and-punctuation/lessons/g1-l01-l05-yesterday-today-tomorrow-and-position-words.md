@@ -12,6 +12,7 @@ Stories happen in the past, plans happen in the future, and a good sentence keep
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-l01-l05-cards-to-cut.pdf), or write them by hand.
 - Write three sticky notes and put them on the fridge: I walked the dog. I walk the dog. I will walk the dog. (Use any chore your family really does.)
 - A toy car or a small ball.
 - For a short course on the floor: a chair, a box or basket, a pillow and a towel.

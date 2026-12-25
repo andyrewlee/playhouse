@@ -22,6 +22,7 @@ Symbols show what a country hopes to be. The United States hasn't always lived u
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-h01-l04-cards-to-cut.pdf), or write them by hand.
 - A picture of the United States flag, large enough to count its stripes, or a real one.
 - A few coins, and a dollar bill if you have one. The bill's back shows the eagle on its right side.
 - A picture of the Statue of Liberty, from a book or a screen.

@@ -10,8 +10,9 @@ In information books, pictures carry facts of their own. Strong readers know whe
 
 ## Prep
 
-About 12 minutes.
+About 8 minutes if you print the cards, 12 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-r02-l06-cards-to-cut.pdf), or write them by hand.
 - Copy or print From Caterpillar to Butterfly (below) in large type.
 - Print this lesson's page in color and cut apart the 4 pictures on its first sheet. If you can't print in color, draw the pictures described below, one per half sheet of paper, with the right colors, and label them Picture 1 to Picture 4.
 - Label two sheets of paper Pictures and Words, and lay them on the table with a gap between them.

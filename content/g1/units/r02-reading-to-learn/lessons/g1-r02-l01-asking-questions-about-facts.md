@@ -12,6 +12,7 @@ More and more of what your child reads will be to learn something. Asking questi
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-r02-l01-cards-to-cut.pdf), or write them by hand.
 - Copy or print Squirrels Get Ready for Winter (below) in large type.
 - Write one question word on each of 6 index cards: Who? What? Where? When? Why? How?
 - Fill a small bowl with dirt, sand or dry rice, or fold a towel into a lumpy pile. Bury 6 dried beans or nuts in it, and stack the question cards face down beside it.

@@ -12,6 +12,7 @@ A reason turns "I want it!" into "I think so because...", the start of persuadin
 
 About 8 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-w01-l01-cards-to-cut.pdf), or write them by hand.
 - Two snacks your child likes on a plate, such as apple slices and crackers.
 - Rainy Days Are the Best (below), printed in large type or read from the screen.
 - 4 index cards, each with one word in marker: Topic, Opinion, Reason, Closing.

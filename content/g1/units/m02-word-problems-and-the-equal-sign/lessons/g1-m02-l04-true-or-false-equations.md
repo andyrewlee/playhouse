@@ -10,8 +10,9 @@ Deciding true or false makes your child use the meaning of the equal sign instea
 
 ## Prep
 
-About 5 minutes.
+About 3 minutes if you print the cards, 8 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-m02-l04-cards-to-cut.pdf), or write them by hand.
 - Teddy, or any stuffed animal, and "Teddy's homework": a sheet of paper with four equations, each marked by Teddy. Write 4 + 1 = 5 + 2 with a check mark, 7 = 8 - 1 with an X, 2 + 5 = 7 + 1 with a check mark, and 5 + 2 = 2 + 5 with an X. All four of Teddy's marks are wrong. Write the same four equations on index cards too, one on each card, with no marks. Those are the cards your child sorts.
 - Two paper plates and 24 counters, or 24 pieces of dry cereal.
 - Two sheets of paper labeled True and False, side by side.

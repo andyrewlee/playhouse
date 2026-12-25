@@ -12,6 +12,7 @@ Last lessons your child added tens to tens. This lesson is the other half: ones 
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-m04-l04-cards-to-cut.pdf), or write them by hand.
 - A teddy bear or other stuffed toy. On a sticky note, write Teddy's answer: 42 + 5 = 92. Stick it on Teddy.
 - The bundles of ten, the loose sticks and the tens and ones mat.
 - The 120 chart and a small toy.

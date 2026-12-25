@@ -10,8 +10,9 @@ When your child sees that 8 tens take away 3 tens is 5 tens, they are using a fa
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-m04-l03-cards-to-cut.pdf), or write them by hand.
 - Fill 9 small zip bags (or paper lunch bags) with 10 crackers, pretzels or dried pasta pieces each. These are the "bake sale bags". Bundles of ten work too.
 - Write these four cards, big: 70 - 20, 90 - 40, 60 - 30, 5 tens.
 - Write these problems on index cards, one per card: 60 - 20, 90 - 40, 50 - 10, 70 - 70, 80 - 60, 40 - 30.

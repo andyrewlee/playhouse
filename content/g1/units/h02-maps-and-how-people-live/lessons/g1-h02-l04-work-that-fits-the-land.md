@@ -20,6 +20,7 @@ Think of the land as a kitchen. A stocked kitchen doesn't cook supper. It tells 
 
 About 8 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-h02-l04-cards-to-cut.pdf), or write them by hand.
 - A blanket or big towel, 2 pillows, a blue scarf or paper for water, and some cotton balls or white paper for snow.
 - 8 slips of paper. Write one job on each: catch fish, teach skiing, grow wheat, cut trees for wood, make maple syrup, drive a tour boat, raise sheep on steep hills, bake bread.
 - Small toys for people and trees, if you like.

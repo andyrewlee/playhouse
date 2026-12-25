@@ -10,8 +10,9 @@ Your child will make a story stronger by adding details: who was there, where it
 
 ## Prep
 
-About 8 minutes.
+About 6 minutes if you print the cards, 8 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-w01-l04-cards-to-cut.pdf), or write them by hand.
 - The Beach, two ways (below), printed in large type or read from the screen.
 - Your child's true story from lesson 3, or a copy or photo of it if it was mailed.
 - If the lesson 3 letter went to a relative, ask them by text or call for one question about it. A real reader's question is the best kind.
