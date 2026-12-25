@@ -115,7 +115,7 @@
       {
         "type": "choose",
         "say": "What does burning coal add to the air that warms the Earth's climate?",
-        "options": [{ "text": "wind" }, { "text": "carbon dioxide" }, { "text": "electric current" }],
+        "options": [{ "text": "oxygen" }, { "text": "carbon dioxide" }, { "text": "smoke that you can see" }],
         "answer": 1,
         "hints": ["It is a gas you can't see.", "This gas traps heat. Coal, oil and natural gas all give it off when they burn."]
       },

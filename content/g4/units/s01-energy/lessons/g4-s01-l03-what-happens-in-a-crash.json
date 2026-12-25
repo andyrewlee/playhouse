@@ -103,7 +103,7 @@
       {
         "type": "choose",
         "say": "Which question about a crash could you test at your table?",
-        "options": [{ "text": "Are crashes bad?" }, { "text": "Why is the ball red?" }, { "text": "Does the ball bounce higher if I drop it from higher?" }],
+        "options": [{ "text": "Which ball is the best one?" }, { "text": "Why do crashes happen?" }, { "text": "Does the ball bounce higher if I drop it from higher?" }],
         "answer": 2,
         "hints": ["Which one has something you can change and something you can measure?", "You could change the drop height. What would you watch?"]
       },
