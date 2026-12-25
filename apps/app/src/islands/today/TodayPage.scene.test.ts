@@ -310,14 +310,38 @@ describe("Today page view (HtmlScene)", () => {
 			}),
 		))
 
-	test("Get ready first is on the first lesson from Kindergarten on, where lessons have a Prep part", () =>
+	test("Get ready first is on a first lesson at every level, and not on its second day", () =>
 		run(
 			Effect.gen(function* () {
 				for (const level of ["k1", "k2", "k3", "g1"] as const) {
 					const s = yield* scene(setUp(level))
-					const ready = s.all(button("Get ready first")).length
-					expect([level, ready > 0]).toEqual([level, level === "k3" || level === "g1"])
+					expect([level, s.all(button("Get ready first")).length]).toEqual([level, 1])
 				}
+				const key = levelTracks("k1")[0]!.steps[0]!.key
+				const later = (yield* scene(setUp("k1"))).shared(Log, [
+					{ day: "2026-12-15", key, minutes: 20 },
+				])
+				later.expect(button("Teach day 2")).toExist()
+				later.expect(button("Get ready first")).toBeAbsent()
+			}),
+		))
+
+	test("a Kindergarten lesson with work for the evening before says so the evening before", () =>
+		run(
+			Effect.gen(function* () {
+				const settings = setUp("k3")
+				const steps = levelTracks("k3", settings).find((t) => t.id === "phonics")!.steps
+				const at = steps.findIndex((s) => s.lessonId === "k3-f05-l05")
+				// everything up to two steps before it is done, so today has one step and tomorrow has it
+				const log = steps
+					.slice(0, at - 1)
+					.map(({ key }) => ({ day: "2026-12-15", key, minutes: 20 }))
+				const s = (yield* scene(settings)).shared(Log, log)
+				const tonight = s.all(HtmlLocator.role("region", { name: "Tonight, for you" }))
+				expect(tonight).toHaveLength(1)
+				expect(Locator.textOf(tonight[0]!)).toContain("Some of it is for tonight. Open it now.")
+				const links = s.all(HtmlLocator.role("link", { name: /./ }))
+				expect(links.some((l) => l.attrs?.["href"] === "#/lesson/k3-f05-l05?at=prep")).toBe(true)
 			}),
 		))
 

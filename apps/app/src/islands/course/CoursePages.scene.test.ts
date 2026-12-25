@@ -9,7 +9,7 @@ import { Effect, type Scope } from "effect"
 import { Component } from "effect/ui"
 import { HtmlLocator, HtmlScene } from "effect/ui/html/testing"
 import { Locator } from "effect/ui/testing"
-import { courseLesson, courseLevel, courseUnit } from "../../course/data"
+import { COURSE, courseLesson, courseLevel, courseUnit } from "../../course/data"
 import { parentAttempt, type Attempt } from "../../engine/mastery"
 import type { Played as PlayedLog } from "../../engine/played"
 import { DEFAULT_SETTINGS } from "../../engine/settings"
@@ -202,18 +202,23 @@ describe("Lesson page view (HtmlScene)", () => {
 			}),
 		))
 
-	test("Get ready first leads to the Prep part of every Kindergarten lesson", () => {
-		const lessons = courseLevel("k3")!.units.flatMap((u) => u.lessons)
-		expect(lessons.length).toBeGreaterThan(100)
+	test("Get ready first leads to what comes before each lesson, whatever its level calls it", () => {
+		const lessons = COURSE.course.levels.flatMap((l) => l.units.flatMap((u) => u.lessons))
+		expect(lessons.length).toBeGreaterThan(1000)
 		const preps = (l: (typeof lessons)[number]) =>
 			l.teacherEdition.filter((s) => sectionId(s.heading) === "prep").length
 		expect(lessons.filter((l) => preps(l) !== 1).map((l) => l.id)).toEqual([])
 		return run(
 			Effect.gen(function* () {
-				const s = yield* scene("k3-f01-l01")
-				const prep = s.all(Locator.attr("id", "prep"))
-				expect(prep).toHaveLength(1)
-				expect(Locator.textOf(prep[0]!)).toContain("envelope")
+				for (const [lesson, words] of [
+					["k1-u01-l1", "Pile the books on the floor"],
+					["k2-u01-l01", "Before you start"],
+					["k3-f01-l01", "envelope"],
+				] as const) {
+					const prep = (yield* scene(lesson)).all(Locator.attr("id", "prep"))
+					expect(prep).toHaveLength(1)
+					expect(Locator.textOf(prep[0]!)).toContain(words)
+				}
 			}),
 		)
 	})

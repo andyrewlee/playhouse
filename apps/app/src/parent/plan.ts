@@ -159,6 +159,12 @@ const DAYS_AHEAD =
 	/\b((?:\d+|two|three|four|five|six|seven|ten)(?: (?:or|to) \w+)? days?) (?:ahead|before|earlier)\b/i
 const NIGHT_BEFORE = /\b(?:night|evening|day) before\b(?! day [2-9])|\bovernight\b(?!:)/i
 
+/** Whether a part of a lesson is what the grown-up does first: "Prep", or "Before you start" in Pre-K. */
+export const isPrep = (heading: string): boolean => /^(?:prep|before you start)\b/i.test(heading)
+
+/** What a lesson has the grown-up do before it, if anything. */
+export const prepOf = (lesson: CourseLesson) => lesson.teacherEdition.find((s) => isPrep(s.heading))
+
 /**
  * What a lesson's Prep asks for before the day itself: how many days ahead something has to be started
  * ("7 days"), and whether some of it is for the evening before.
@@ -167,7 +173,7 @@ export function startsEarly(lesson: CourseLesson): {
 	readonly days: string | null
 	readonly night: boolean
 } {
-	const prep = lesson.teacherEdition.find((s) => /^prep\b/i.test(s.heading))?.markdown ?? ""
+	const prep = prepOf(lesson)?.markdown ?? ""
 	const days = DAYS_AHEAD.exec(plain(prep))?.[1] ?? null
 	return { days, night: NIGHT_BEFORE.test(prep) }
 }

@@ -25,6 +25,7 @@ import { MASTERY_LABEL, type MasteryState } from "../../engine/mastery"
 import { officialTextOf, standardInfo } from "../../engine/standards"
 import { EXTRA_LABEL } from "../../parent/extras"
 import { Icon } from "../../components/Icon"
+import { isPrep } from "../../parent/plan"
 import { LOOKS_HEADING } from "../../parent/quickLooks"
 import { SLOW_MATH_HEADING, SLOW_READING_HEADING } from "../../parent/slowReading"
 import { sx } from "../sx"
@@ -278,7 +279,7 @@ export const sectionId = (heading: string): string | undefined => {
 	if (day) return `day-${day[1]}`
 	// Pre-K 3 and Pre-K 4 name day 1 another way. "Teach day 1" on Today leads here.
 	if (heading === "Teach it" || heading === "Lesson script") return "day-1"
-	if (/^prep\b/i.test(heading)) return "prep"
+	if (isPrep(heading)) return "prep"
 	if (heading === SLOW_READING_HEADING) return "slow-reading"
 	if (heading === SLOW_MATH_HEADING) return "slow-math"
 	if (heading === LOOKS_HEADING) return "quick-looks"
