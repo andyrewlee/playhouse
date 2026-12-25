@@ -68,65 +68,109 @@
       { "type": "show", "say": "The Silk Road was a web of routes. Goods went from hand to hand, and ideas went along with them.", "show": [{ "text": "silk" }, { "text": "camels" }, { "text": "coins" }] },
       {
         "type": "choose",
-        "say": "A camel can carry only so much. What is best to send across a desert?",
+        "say": "A camel carries 150 kg. Which load earns the most?",
         "options": [
-          { "text": "Bricks" },
-          { "text": "Silk" },
-          { "text": "Wheat" }
+          {"text": "silk at 200 coins a kilogram"},
+          {"text": "wheat at 1 coin a kilogram"},
+          {"text": "glass at 40 coins a kilogram"},
+          {"text": "salt at 3 coins a kilogram"},
+          {"text": "bricks at 1 coin for 10 kilograms"}
         ],
-        "answer": 1,
-        "hints": ["Think about price and weight together.", "The best load is light and worth a lot."]
+        "answer": 0,
+        "hints": [
+          "Every load weighs the same. So what decides how much it earns?",
+          "What does one kilogram of each bring in?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Mia has salt and wants rope. Omar has rope and wants fish. They have no money. What happens?",
+        "say": "Mia has salt and wants rope. Omar has rope and wants fish. Lin has fish and wants salt. Which pairs can swap so that both get what they want?",
         "options": [
-          { "text": "They can't make a swap that suits both" },
-          { "text": "They swap salt for rope, and both are happy" },
-          { "text": "Omar gives Mia fish" }
+          {"text": "Mia and Omar"},
+          {"text": "Omar and Lin"},
+          {"text": "Lin and Mia"},
+          {"text": "all three pairs"},
+          {"text": "none of the pairs"}
         ],
-        "answer": 0,
-        "hints": ["Does Omar want what Mia has?", "In a barter, each one must want what the other has."]
+        "answer": 4,
+        "hints": [
+          "Take one pair. Does each person want what the other one has?",
+          "Did you check both people in the pair, or just one?"
+        ]
       },
       {
         "type": "order",
-        "say": "Mia now has salt and wants rope, and people use coins. Put her day in order.",
-        "items": [{ "text": "She finds somebody who wants salt" }, { "text": "She sells the salt for coins" }, { "text": "She pays Omar for the rope" }],
-        "hints": ["What does she need before she can pay Omar?", "First a buyer, then coins, then rope."]
-      },
-      {
-        "type": "sort",
-        "say": "If you give it to somebody, do you still have it?",
-        "bins": [{ "text": "I still have it" }, { "text": "It's gone" }],
+        "say": "Now they use coins. Mia has salt, no coins, and wants rope. Put her day in order.",
         "items": [
-          { "text": "a story", "bin": 0 },
-          { "text": "a horse", "bin": 1 },
-          { "text": "a way to make paper", "bin": 0 },
-          { "text": "a glass cup", "bin": 1 }
+          {"text": "She finds someone who wants salt."},
+          {"text": "She sells the salt for coins."},
+          {"text": "She finds Omar, who has rope."},
+          {"text": "She pays Omar."},
+          {"text": "She carries the rope home."}
         ],
-        "hints": ["Can two people have it at once?", "Ideas and skills can be shared without losing them."]
+        "hints": [
+          "What must she have before she can pay Omar?",
+          "Does Omar have to want salt any longer?"
+        ]
       },
       {
         "type": "choose",
-        "say": "A cloth costs 5 coins. Two middlemen each double the price. What does the buyer pay?",
+        "say": "A cloth costs 5 coins. Three middlemen, one after another, each sell it for twice what they paid. What does the last buyer pay?",
+        "options": [{"text": "10 coins"}, {"text": "15 coins"}, {"text": "20 coins"}, {"text": "30 coins"}, {"text": "40 coins"}],
+        "answer": 4,
+        "hints": [
+          "What does the first middleman sell it for?",
+          "Whose price does the next middleman double?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which of these are transaction costs? Choose every one.",
         "options": [
-          { "text": "10 coins" },
-          { "text": "15 coins" },
-          { "text": "20 coins" }
+          {"text": "the price of the horse"},
+          {"text": "a day spent looking for someone who wants silk"},
+          {"text": "an hour of bargaining"},
+          {"text": "the color of the horse"},
+          {"text": "paying someone to check that the silk is real"}
         ],
-        "answer": 2,
-        "hints": ["Double it once. Then double that.", "5, then 10, then..."]
+        "answer": [1, 2, 4],
+        "hints": [
+          "What did the trade take, besides the price?",
+          "Would a trader be glad to save it?"
+        ]
       },
       {
         "type": "sort",
-        "say": "What made each product possible?",
-        "bins": [{ "text": "Grassland" }, { "text": "Mulberry trees" }, { "text": "Oasis" }],
+        "say": "You pass it on to somebody. Do you still have it?",
+        "bins": [{"text": "I still have it"}, {"text": "It's gone"}],
         "items": [
-          { "text": "silk", "bin": 1 },
-          { "text": "dates", "bin": 2 },
-          { "text": "horses", "bin": 0 }
+          {"text": "a story", "bin": 0},
+          {"text": "a horse", "bin": 1},
+          {"text": "how to make paper", "bin": 0},
+          {"text": "a glass cup", "bin": 1},
+          {"text": "a prayer", "bin": 0},
+          {"text": "a bolt of silk", "bin": 1}
         ],
-        "hints": ["What does each one need to grow or live?", "Horses need pasture. Silkworms need mulberry leaves."]
+        "hints": [
+          "Can two people have it at the same time?",
+          "Does it need a camel?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Miwnay was stuck in Dunhuang for years. Which link in the chain had broken for her?",
+        "options": [
+          {"text": "There was no silk left in Dunhuang for her to sell."},
+          {"text": "The people she should have been able to trust failed her."},
+          {"text": "Nobody there could write."},
+          {"text": "The camels had died out."},
+          {"text": "Coins hadn't been invented."}
+        ],
+        "answer": 1,
+        "hints": [
+          "She asked one man after another. What did each one say?",
+          "What did a trip across the desert need besides goods and animals?"
+        ]
       },
       { "type": "done", "say": "You've followed goods, coins and ideas across a continent!", "offscreen": "Try to swap something at home without money. How long did it take to agree?" }
     ]

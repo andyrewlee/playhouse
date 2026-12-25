@@ -68,70 +68,116 @@
       { "type": "show", "say": "Hinduism and Buddhism both began in India. They share some ideas and differ in others.", "show": [{ "text": "a river" }, { "text": "a tree" }, { "text": "a king's stone" }] },
       {
         "type": "sort",
-        "say": "Put each one with the religion it belongs to.",
-        "bins": [{ "text": "Hinduism" }, { "text": "Buddhism" }],
+        "say": "Where does each slip go?",
+        "bins": [{"text": "Many Hindus"}, {"text": "Many Buddhists"}, {"text": "Both"}],
         "items": [
-          { "text": "the Vedas are its oldest texts", "bin": 0 },
-          { "text": "the Eightfold Path", "bin": 1 },
-          { "text": "moksha", "bin": 0 },
-          { "text": "the teachings of Siddhartha Gautama", "bin": 1 }
+          {"text": "look to the Vedas as their oldest texts", "bin": 0},
+          {"text": "follow the Eightfold Path", "bin": 1},
+          {"text": "believe in being born again", "bin": 2},
+          {"text": "hope for moksha", "bin": 0},
+          {"text": "hope for nirvana", "bin": 1},
+          {"text": "believe that actions have results", "bin": 2}
         ],
-        "hints": ["Which one has a single founder?", "Siddhartha Gautama is the Buddha, and he taught the Eightfold Path."]
+        "hints": [
+          "Which words belong to the teaching of Siddhartha Gautama?",
+          "What was in the middle, where your two circles crossed?"
+        ]
       },
       {
-        "type": "choose",
-        "say": "Which idea do many Hindus and many Buddhists share?",
-        "options": [
-          { "text": "The Ganges is a goddess" },
-          { "text": "The Buddha was the first teacher of all" },
-          { "text": "Actions have results, even in a later life" }
-        ],
-        "answer": 2,
-        "hints": ["Think of what was in the middle of the two circles.", "The word for it is karma."]
-      },
-      {
-        "type": "sort",
-        "say": "Put each fact with its place.",
-        "bins": [{ "text": "Bodh Gaya" }, { "text": "Lumbini" }, { "text": "Varanasi" }],
+        "type": "place",
+        "say": "Match each place with why it matters.",
         "items": [
-          { "text": "Buddhists believe that the Buddha was born here", "bin": 1 },
-          { "text": "Hindus come here to bathe in the Ganges", "bin": 2 },
-          { "text": "Buddhists believe that the Buddha awoke here", "bin": 0 }
+          {"text": "Bodh Gaya"},
+          {"text": "Lumbini"},
+          {"text": "Varanasi"}
         ],
-        "hints": ["Which one is a city of steps beside a river?", "The fig tree is at Bodh Gaya. Lumbini is in Nepal."]
+        "spots": [{"text": "Hindus bathe in the Ganges here."}, {"text": "Buddhists believe the Buddha was born here."}, {"text": "Buddhists believe the Buddha awoke here."}],
+        "answer": [2, 1, 0],
+        "layout": "column",
+        "hints": [
+          "Which one has stone steps leading down to a river?",
+          "Where does the fig tree stand?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which sentence explains a belief fairly?",
+        "say": "Which sentence explains a belief fairly and accurately?",
         "options": [
-          { "text": "Hindus believe that the river washes away wrongs" },
-          { "text": "Hindus think silly things about a river" },
-          { "text": "Everyone knows that the river washes away wrongs" }
+          {"text": "Everyone knows the river washes away wrongs."},
+          {"text": "Hindus think silly things about a river."},
+          {"text": "The Ganges is just a river, whatever Hindus say."},
+          {"text": "Many Hindus believe that bathing in the Ganges washes away wrongs."},
+          {"text": "All people in India believe the same thing about the Ganges."}
         ],
-        "answer": 0,
-        "hints": ["Which one would a Hindu friend be glad to hear?", "Say who believes it, and don't mock it or claim it for everybody."]
+        "answer": 3,
+        "hints": [
+          "Which one would a Hindu friend be glad to hear?",
+          "Does it say who believes it, without mocking it or claiming it for everybody?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Ashoka carved that he felt 'deep remorse' after conquering Kalinga. What is remorse?",
+        "say": "A Buddhist temple in Honolulu cares for a fig tree. Buddhists believe it comes from the tree where the Buddha awoke. What does the tree do for the people there?",
         "options": [
-          { "text": "Pride in winning" },
-          { "text": "Being very sorry for what you did" },
-          { "text": "A plan for a new war" }
+          {"text": "It proves that the Buddha was a god."},
+          {"text": "It ties them to a faraway place and to each other."},
+          {"text": "It gives better fruit than other trees."},
+          {"text": "It shows that the Buddha visited Hawai'i."},
+          {"text": "It means nothing, because it isn't the first tree."}
         ],
         "answer": 1,
-        "hints": ["He wrote about how many people had died.", "It's how you feel when you wish you hadn't done something."]
+        "hints": [
+          "How is it like something your family has kept from another place?",
+          "What would people feel or remember when they stand beside it?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Ashoka was sorry about the war, but he kept Kalinga. What is the most careful thing to say?",
+        "say": "What may have shaped what Ashoka wrote about Kalinga? Choose every one.",
         "options": [
-          { "text": "He was a perfect king" },
-          { "text": "His words were all lies" },
-          { "text": "He may have meant it, and he still held on to power" }
+          {"text": "the number of people who had died"},
+          {"text": "his Buddhist beliefs"},
+          {"text": "losing the war"},
+          {"text": "ruling people of many religions"},
+          {"text": "reading what Hammurabi's judges said"}
+        ],
+        "answer": [0, 1, 3],
+        "hints": [
+          "What had he seen, and what did he believe?",
+          "Did he win or lose? Which of these could really have reached him?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ashoka wrote that he was sorry about the war. He kept Kalinga, and he warned the forest people that he could still punish them. Which conclusion uses all of these facts?",
+        "options": [
+          {"text": "He was a perfect king."},
+          {"text": "Every word on the stone was a lie, meant to fool the people of Kalinga."},
+          {"text": "He may have been truly sorry, and he still held on to power."},
+          {"text": "He gave up being king."},
+          {"text": "The war never happened."}
         ],
         "answer": 2,
-        "hints": ["Can two things be true at once?", "Use both facts: what he said and what he did."]
+        "hints": [
+          "Can two things be true at once?",
+          "Which choice leaves out neither what he said nor what he did?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Joss says, \"Karma means that if you trip your brother, you'll fall over a minute later.\" What would many Hindus and Buddhists say?",
+        "options": [
+          {"text": "Actions shape what comes, and that may be much later, even in another life."},
+          {"text": "That's exactly right."},
+          {"text": "Karma is only a joke that people make when something goes wrong for someone."},
+          {"text": "Karma is the name of a god."},
+          {"text": "Only kings have karma."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Does the result have to come at once?",
+          "What do both religions believe may come after this life?"
+        ]
       },
       { "type": "done", "say": "You can explain what other people believe in a way they would recognize!", "offscreen": "Ask someone about a place that matters to them. What do they do there?" }
     ]

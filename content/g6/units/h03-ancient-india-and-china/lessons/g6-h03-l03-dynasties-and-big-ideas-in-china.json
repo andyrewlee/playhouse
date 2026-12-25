@@ -69,64 +69,114 @@
       {
         "type": "order",
         "say": "Put the dynasties in order, earliest first.",
-        "items": [{ "text": "Shang" }, { "text": "Zhou" }, { "text": "Qin" }, { "text": "Han" }],
-        "hints": ["The Zhou overthrew the Shang.", "Qin was the short one, just before Han."]
+        "items": [
+          {"text": "Shang"},
+          {"text": "Zhou"},
+          {"text": "Qin"},
+          {"text": "Han"}
+        ],
+        "hints": [
+          "Who overthrew the Shang?",
+          "Which was the short one, and who came after it?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Who would give this advice?",
-        "bins": [{ "text": "Legalist" }, { "text": "Confucian" }, { "text": "Daoist" }],
+        "say": "Farmers are fighting over water. Which adviser would say each line?",
+        "bins": [{"text": "Confucian"}, {"text": "Daoist"}, {"text": "Legalist"}],
         "items": [
-          { "text": "Be a good example, and people will follow", "bin": 1 },
-          { "text": "Don't force it. Follow the natural way", "bin": 2 },
-          { "text": "Write strict laws and punish every thief", "bin": 0 }
+          {"text": "Let the leader be fair first, and they'll copy it.", "bin": 0},
+          {"text": "Fine anyone who takes too much.", "bin": 2},
+          {"text": "Remind them of their duty to their neighbors.", "bin": 0},
+          {"text": "Fewer rules, and they'll find their own balance.", "bin": 1},
+          {"text": "Follow the stream. Don't fight it.", "bin": 1},
+          {"text": "Reward whoever reports a cheat.", "bin": 2}
         ],
-        "hints": ["Which word has 'legal' in it?", "Confucius cared about duty and example. Daoists look to the Way."]
+        "hints": [
+          "Is the line about good example, about not forcing things, or about rewards and punishments?",
+          "Which adviser thinks people learn from good people? Which one doesn't count on it?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Rebels win and start a new dynasty. How would the Mandate of Heaven explain it?",
+        "say": "Floods come, taxes rise, and rebels win. How would someone who believed in the Mandate of Heaven explain it?",
         "options": [
-          { "text": "Heaven made a mistake" },
-          { "text": "Nobody should ever rule" },
-          { "text": "The old rulers had lost heaven's approval" }
+          {"text": "Heaven made a mistake."},
+          {"text": "Nobody should ever rule again."},
+          {"text": "The rebels cheated, so the old king is still the true one."},
+          {"text": "Heaven no longer supported the old rulers."},
+          {"text": "The floods had nothing to do with the king."}
+        ],
+        "answer": 3,
+        "hints": [
+          "In this belief, what kind of ruler does heaven support?",
+          "What could a disaster be a sign of?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "From Qin to Han: what continued, and what changed?",
+        "bins": [{"text": "Continued"}, {"text": "Changed"}],
+        "items": [
+          {"text": "one standard way of writing", "bin": 0},
+          {"text": "the ruling family", "bin": 1},
+          {"text": "an emperor at the top", "bin": 0},
+          {"text": "the very harsh laws", "bin": 1},
+          {"text": "officials who kept records", "bin": 0},
+          {"text": "which thinkers were honored most", "bin": 1}
+        ],
+        "hints": [
+          "Was it a useful tool, or was it what people had hated?",
+          "Who did Han rulers favor in place of the Legalists?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "On a string where 1 cm stands for 20 years, the Zhou dynasty is 39.5 cm long. About how many years did it last?",
+        "options": [
+          {"text": "about 20 years"},
+          {"text": "about 60 years"},
+          {"text": "about 400 years"},
+          {"text": "about 8,000 years"},
+          {"text": "about 800 years"}
+        ],
+        "answer": 4,
+        "hints": [
+          "How many years are in 10 cm of string?",
+          "Round the length to 40 cm. How many 20s is that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The emperor is far away. Which jobs kept the empire going from day to day in a county office? Choose every one.",
+        "options": [
+          {"text": "working out the tax on each field"},
+          {"text": "passing orders on and sending reports back"},
+          {"text": "deciding who would be the next emperor"},
+          {"text": "keeping lists of people and stores"},
+          {"text": "conquering new kingdoms"}
+        ],
+        "answer": [0, 1, 3],
+        "hints": [
+          "What did the strips in the well tell about?",
+          "Which of these could a clerk do at a desk?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The Qin dynasty lasted only 15 years. Which sentence says best how much it mattered?",
+        "options": [
+          {"text": "It was too short to matter."},
+          {"text": "It mattered because its family ruled for centuries."},
+          {"text": "Its rulers fell fast, but later dynasties kept its writing and its offices."},
+          {"text": "It mattered only for its wall."},
+          {"text": "Everything it did was undone by the Han."}
         ],
         "answer": 2,
-        "hints": ["What kind of ruler does heaven support, in this belief?", "If a ruler is bad, the right to rule can pass to someone else."]
-      },
-      {
-        "type": "sort",
-        "say": "From Qin to Han, what continued and what changed?",
-        "bins": [{ "text": "Continued" }, { "text": "Changed" }],
-        "items": [
-          { "text": "the ruling family", "bin": 1 },
-          { "text": "one way of writing", "bin": 0 },
-          { "text": "an emperor at the top", "bin": 0 },
-          { "text": "very harsh laws", "bin": 1 }
-        ],
-        "hints": ["The Han eased one of these.", "A new dynasty means a new family. But useful tools were kept."]
-      },
-      {
-        "type": "choose",
-        "say": "Why would the clerks of a small county need to know that nine nines are eighty-one?",
-        "options": [
-          { "text": "To work out the size of fields for tax" },
-          { "text": "To write poems" },
-          { "text": "To live forever" }
-        ],
-        "answer": 0,
-        "hints": ["How do you find the area of a square field?", "Taxes depended on land, so somebody had to multiply."]
-      },
-      {
-        "type": "choose",
-        "say": "A dynasty lasts only 15 years. What is the best thing to say about it?",
-        "options": [
-          { "text": "It can't have mattered" },
-          { "text": "Look at what lasted after it" },
-          { "text": "It must have been the best" }
-        ],
-        "answer": 1,
-        "hints": ["Think of Qin's writing standard.", "How long something lasts and how much it changes are two different things."]
+        "hints": [
+          "What did you put on the unbroken line?",
+          "Are how long it lasted and how much it changed the same question?"
+        ]
       },
       { "type": "done", "say": "You can see what breaks and what carries on!", "offscreen": "Name a rule at home. Is it kept by example, by habit or by what happens if you break it?" }
     ]

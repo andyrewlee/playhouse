@@ -67,70 +67,116 @@
       { "type": "show", "say": "The Indus cities had drains, wells and straight streets, and a script that nobody can read. What can we still find out?", "show": [{ "text": "bricks" }, { "text": "weights" }, { "text": "seals" }] },
       {
         "type": "sort",
-        "say": "Which of these can diggers see, and which is somebody's idea?",
-        "bins": [{ "text": "We can see it" }, { "text": "It's an idea" }],
+        "say": "How far does each sentence go?",
+        "bins": [{"text": "We can see it"}, {"text": "It is suggested"}, {"text": "We can't tell"}],
         "items": [
-          { "text": "The drains were covered", "bin": 0 },
-          { "text": "The statue shows a king", "bin": 1 },
-          { "text": "The seal has five signs", "bin": 0 },
-          { "text": "The hall was for storing grain", "bin": 1 }
+          {"text": "The drains were covered.", "bin": 0},
+          {"text": "Bricks match in many cities.", "bin": 0},
+          {"text": "The cities traded with one another.", "bin": 1},
+          {"text": "Somebody checked the weights.", "bin": 1},
+          {"text": "The bearded man was a king.", "bin": 2},
+          {"text": "The people were happy.", "bin": 2}
         ],
-        "hints": ["Could you point to it with a finger?", "You can point to a drain or count signs. You can't point to 'king' on a broken statue."]
+        "hints": [
+          "Could you point to it with a finger?",
+          "If you can't point to it, does a find at least hint at it?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Indus bricks go 1 to 2 to 4. Which brick follows the pattern?",
+        "say": "Indus bricks go 1 to 2 to 4 (thick, wide, long). Which bricks follow the pattern? Choose every one.",
         "options": [
-          { "text": "5 cm, 10 cm, 15 cm" },
-          { "text": "8 cm, 10 cm, 12 cm" },
-          { "text": "8 cm, 16 cm, 32 cm" }
+          {"text": "8 cm, 16 cm, 32 cm"},
+          {"text": "5 cm, 10 cm, 15 cm"},
+          {"text": "6 cm, 12 cm, 24 cm"},
+          {"text": "10 cm, 12 cm, 14 cm"},
+          {"text": "4 cm, 8 cm, 12 cm"}
+        ],
+        "answer": [0, 2],
+        "hints": [
+          "Is the second number twice the first?",
+          "Is the third number twice the second, or did it only go up by the same amount again?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which find would help most to crack the Indus script?",
+        "options": [
+          {"text": "a seal with a prettier animal"},
+          {"text": "twenty more seals with two signs each"},
+          {"text": "one message in Indus signs and in a script we can read"},
+          {"text": "a stone with a single huge sign"},
+          {"text": "a modern painting of the city"}
         ],
         "answer": 2,
-        "hints": ["Double the first number. Then double again.", "Twice 8 is 16. What is twice 16?"]
+        "hints": [
+          "What helped people to read Egyptian?",
+          "What would let you check a guess about what a sign means?"
+        ]
       },
       {
         "type": "choose",
-        "say": "What would help most to crack the Indus script?",
+        "say": "Nobody has found a clear palace at Mohenjo-daro. Which conclusion is the most careful?",
         "options": [
-          { "text": "The same message in the Indus script and in one we can read" },
-          { "text": "A prettier seal" },
-          { "text": "Another seal with two signs" }
+          {"text": "So far we have no clear sign of a king."},
+          {"text": "Everybody there was equal."},
+          {"text": "There was no ruler of any kind."},
+          {"text": "The king must have lived in secret."},
+          {"text": "The palace was stolen."}
         ],
         "answer": 0,
-        "hints": ["What helped people read Egyptian?", "The Rosetta Stone gave the same text in more than one script."]
+        "hints": [
+          "Has the whole city been dug up?",
+          "Is not finding a thing the same as knowing it wasn't there?"
+        ]
       },
       {
         "type": "choose",
-        "say": "No palace has been found at Mohenjo-daro. What can we fairly say?",
+        "say": "A building was named the \"Great Granary\", but no grain has been found in it. What went wrong with the name?",
         "options": [
-          { "text": "Everybody was equal" },
-          { "text": "We don't have clear evidence of a king" },
-          { "text": "There was certainly no ruler" }
+          {"text": "It was too short."},
+          {"text": "A guess was written down as if it were a fact."},
+          {"text": "The people who lived there chose it."},
+          {"text": "The diggers lost the grain."},
+          {"text": "Nothing. Old names are always right."}
         ],
         "answer": 1,
-        "hints": ["Has the whole city been dug up?", "Not finding something isn't the same as proving it wasn't there."]
+        "hints": [
+          "What did the archaeologist see, and what did he only think of?",
+          "What happens to a guess once it has capital letters and is in every book?"
+        ]
       },
       {
-        "type": "sort",
-        "say": "What could help most to answer each question?",
-        "bins": [{ "text": "bones and seeds" }, { "text": "seals found abroad" }, { "text": "walls and bricks" }],
+        "type": "place",
+        "say": "Which source could help most with each question?",
         "items": [
-          { "text": "Did they trade far away?", "bin": 1 },
-          { "text": "How did they build?", "bin": 2 },
-          { "text": "What did they eat?", "bin": 0 }
+          {"text": "What did people eat?"},
+          {"text": "How far did their goods travel?"},
+          {"text": "Did some people live in bigger homes?"}
         ],
-        "hints": ["What is left over after a meal?", "Something from the Indus, found far away, must have been carried there."]
+        "spots": [{"text": "seals found in other lands"}, {"text": "the walls of many houses"}, {"text": "bones and burned seeds"}],
+        "answer": [2, 0, 1],
+        "layout": "column",
+        "hints": [
+          "What is left over after a meal?",
+          "What would you measure to compare two homes?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which question could a new find really settle?",
+        "say": "Which questions could a new find really settle? Choose every one.",
         "options": [
-          { "text": "Was it the best city ever?" },
-          { "text": "Were they nicer than us?" },
-          { "text": "Did they grow cotton?" }
+          {"text": "Was it the best city ever?"},
+          {"text": "Did they grow cotton?"},
+          {"text": "Were they nicer than we are?"},
+          {"text": "Did they bury goods with their dead?"},
+          {"text": "Should we admire them?"}
         ],
-        "answer": 2,
-        "hints": ["What could you hold in your hand as proof?", "Cotton threads or seeds can survive. 'Best' and 'nicer' can't be dug up."]
+        "answer": [1, 3],
+        "hints": [
+          "For which ones could you hold the proof in your hand?",
+          "Which ones would people still argue about, whatever was dug up?"
+        ]
       },
       { "type": "done", "say": "You know how to say 'we don't know' like a scientist, and then ask the next question!", "offscreen": "Choose one thing from your room. What would it show about you, and what could it never tell?" }
     ]
