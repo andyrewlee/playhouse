@@ -70,25 +70,78 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "A line segment has two endpoints. A ray has one endpoint. A line has no endpoints and goes on forever both ways.", "show": [{"text": "line segment: 2 endpoints"}, {"text": "ray: 1 endpoint"}, {"text": "line: no endpoints"}]},
+      {"type": "show", "say": "This is a line segment. It stops at both ends. The two dots are its endpoints.", "show": [{"model": {"kind": "lines", "show": "segment", "turn": 20}}, {"text": "line segment: 2 endpoints"}]},
+      {"type": "show", "say": "This is a ray. It starts at one endpoint. The arrow means it goes on forever that way.", "show": [{"model": {"kind": "lines", "show": "ray", "turn": 35}}, {"text": "ray: 1 endpoint"}]},
+      {"type": "show", "say": "This is a line. The arrow at each end means it goes on forever both ways. It has no endpoints.", "show": [{"model": {"kind": "lines", "show": "line", "turn": 340}}, {"text": "line: no endpoints"}]},
       {
         "type": "choose",
-        "say": "A straight path starts at a point and goes on forever in one direction. What is it called?",
-        "options": [{"text": "line segment"}, {"text": "ray"}, {"text": "line"}],
+        "say": "Which drawing shows a ray?",
+        "options": [
+          {"model": {"kind": "lines", "show": "segment", "turn": 40}},
+          {"model": {"kind": "lines", "show": "ray", "turn": 160}},
+          {"model": {"kind": "lines", "show": "line", "turn": 40}}
+        ],
         "answer": 1,
         "hints": [
-          "Does it stop at both ends, at one end, or at neither end?",
-          "It has a starting point but never stops on the other side. Which word means one endpoint?"
+          "A ray starts at one point. Which drawings have a dot where they start?",
+          "Check both ends of each drawing. Which one has a dot at one end and an arrow at the other?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which of these stops at both ends?",
-        "options": [{"text": "a line segment"}, {"text": "a line"}, {"text": "a ray"}],
+        "say": "Which drawing shows a line segment?",
+        "options": [
+          {"model": {"kind": "lines", "show": "segment", "turn": 75}},
+          {"model": {"kind": "lines", "show": "ray", "turn": 75}},
+          {"model": {"kind": "lines", "show": "line", "turn": 75}}
+        ],
         "answer": 0,
         "hints": [
-          "Which ones go on forever? Cross those out in your head.",
-          "A segment is a piece. Does a piece of a line have ends?"
+          "A segment is a piece of a line. Does a piece go on forever?",
+          "An arrow means it keeps going. Which drawing has no arrows?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap every drawing that goes on forever in at least one direction.",
+        "options": [
+          {"model": {"kind": "lines", "show": "ray", "turn": 200}},
+          {"model": {"kind": "lines", "show": "segment", "turn": 110}},
+          {"model": {"kind": "lines", "show": "line", "turn": 15}},
+          {"model": {"kind": "lines", "show": "ray", "turn": 90}}
+        ],
+        "answer": [0, 2, 3],
+        "hints": [
+          "What does an arrow at an end tell you?",
+          "Check both ends of every drawing. Which one stops at both ends? Tap all the others."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which drawing has no endpoints?",
+        "options": [
+          {"model": {"kind": "lines", "show": "ray", "turn": 315}},
+          {"model": {"kind": "lines", "show": "segment", "turn": 130}},
+          {"model": {"kind": "lines", "show": "line", "turn": 130}}
+        ],
+        "answer": 2,
+        "hints": [
+          "An endpoint is drawn as a dot. Which drawings have a dot?",
+          "If it goes on forever both ways, what would you see at each end?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two of these are rays. Which one is not a ray?",
+        "options": [
+          {"model": {"kind": "lines", "show": "ray", "turn": 100}},
+          {"model": {"kind": "lines", "show": "segment", "turn": 10}},
+          {"model": {"kind": "lines", "show": "ray", "turn": 190}}
+        ],
+        "answer": 1,
+        "hints": [
+          "A ray can point any way. Look at the ends, not the tilt.",
+          "How many arrows does a ray have? Which drawing has none?"
         ]
       },
       {
@@ -115,26 +168,6 @@
         "hints": [
           "How many endpoints does a ray have?",
           "When we name a ray, the first letter is where it starts. Which letter comes first?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "How many line segments make the sides of a triangle?",
-        "options": [{"numeral": "3"}, {"numeral": "2"}, {"numeral": "4"}],
-        "answer": 0,
-        "hints": [
-          "Trace the triangle with your finger. Where does each side start and stop?",
-          "Each side is its own segment. Count the sides."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Mia says a line segment goes on forever. Is she right?",
-        "options": [{"text": "Yes, all lines go on forever"}, {"text": "No, it stops at two endpoints"}],
-        "answer": 1,
-        "hints": [
-          "What does the word segment mean? Think of a segment of an orange.",
-          "Does a piece of something go on forever, or does it end?"
         ]
       },
       {

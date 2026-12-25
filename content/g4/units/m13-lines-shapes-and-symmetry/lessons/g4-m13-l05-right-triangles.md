@@ -87,7 +87,7 @@ Your child works the printed page with the card and scrap paper nearby for drawi
 
 **Answer key:** 1. Any triangle with one angle marked as a square corner. 2. A right triangle turned so the square corner is at the top. 3. Yes. 4. An acute triangle. 5. An obtuse triangle. 6. 2. 7. A line from one corner to the opposite corner. 8. No. Two wide corners would make their sides lean away from each other, and the third side could never close the shape. 9. A right triangle. 10. Both corner-to-corner lines, crossing in the middle.
 
-The app game shows triangles turned every which way. Ask "Which corner did you test?" before each answer, the same habit as the red ticks.
+The app game gives most of its triangles in words or by their angles. Have your child sketch each one first, then ask "Which angle told you?"
 
 ## If your child needs more support
 

@@ -70,7 +70,7 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "An angle is two rays that meet at a point called the vertex. We measure an angle by how much of a circle it turns through, with the circle centered at the vertex.", "show": [{"text": "ray"}, {"text": "vertex"}, {"text": "turn"}]},
+      {"type": "show", "say": "An angle is two rays that meet at a point called the vertex. We measure an angle by how much of a circle it turns through, with the circle centered at the vertex.", "show": [{"model": {"kind": "angle", "degrees": 70}}, {"text": "vertex: the dot where the two rays meet"}]},
       {
         "type": "choose",
         "say": "The minute hand turns from 12 to 3 on a clock face. What fraction of a full turn is that?",

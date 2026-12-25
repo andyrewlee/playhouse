@@ -94,7 +94,7 @@ Your child draws on the printed page with a ruler and protractor unless the task
 
 **Answer key:** 1 to 5 and 9: the angle measures the target within 2°. 6. About half a square corner, within about 10°. 7. Wider than a square corner, a third of the way from it to a straight line, within about 10°. 8. Wider, just barely. 10. A straight line, with the vertex as a point on it.
 
-The app game shows angles and asks for the closest measure. Have your child hold up the folded benchmark card to the screen before tapping: "Narrower or wider than the corner?"
+The app game asks how wide an angle of a given size should look. Have your child open two pencils to show it before tapping, and check with the benchmark card: "Narrower or wider than the corner?"
 
 ## If your child needs more support
 

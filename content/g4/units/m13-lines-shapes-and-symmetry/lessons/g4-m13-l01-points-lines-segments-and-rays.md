@@ -95,7 +95,7 @@ Your child works the printed page with a ruler, and before moving on checks ever
 
 **Answer key:** 1. A dot labeled R. 2. A straight piece from S to T, 2 endpoints. 3. At U, the light, with the arrow past V. 4. Arrows on both ends, no endpoints. 5. 4. 6. 9 sticks (M has 4, E has 4, I has 1). 7. Ray AB starts at A and goes on past B; ray BA starts at B and goes on past A. They point in opposite directions. 8. 3 paths (CD, DE, CE), making a triangle. 9. A line. 10. No. The edge stops at two corners, so it is a line segment.
 
-The app game sorts paths by how many endpoints they have, the same count your child did on the letters. Before each tap, have them say "zero, one or two" out loud.
+The app game shows segments, rays and lines tilted every which way. Before each tap, have your child touch both ends of the drawing and say "dot" or "arrow" out loud.
 
 ## If your child needs more support
 

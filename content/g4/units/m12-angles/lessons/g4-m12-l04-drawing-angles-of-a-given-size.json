@@ -68,6 +68,8 @@
     "screenMin": 8,
     "screens": [
       {"type": "show", "say": "To draw an angle, draw a ray first. Put the center mark on its endpoint and the zero line on the ray. Mark a dot at the measure, then join the dot to the endpoint.", "show": [{"text": "draw a ray"}, {"text": "dot at the measure"}, {"text": "join with a ruler"}]},
+      {"type": "show", "say": "A square corner is 90°. This angle is 60°, so it opens less than a square corner.", "show": [{"model": {"kind": "angle", "degrees": 60}}, {"text": "60°: less than a square corner"}]},
+      {"type": "show", "say": "This angle is 120°, so it opens wider than a square corner. A straight line would be 180°.", "show": [{"model": {"kind": "angle", "degrees": 120}}, {"text": "120°: wider than a square corner"}]},
       {
         "type": "choose",
         "say": "You are drawing a 70° angle. The 0 of the inner scale is on your ray. Where do you make your dot?",

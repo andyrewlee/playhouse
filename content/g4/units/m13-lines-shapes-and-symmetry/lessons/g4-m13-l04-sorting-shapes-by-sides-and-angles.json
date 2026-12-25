@@ -71,7 +71,7 @@
       {
         "type": "choose",
         "say": "Which shapes have at least one pair of parallel sides? Tap every one that does.",
-        "options": [{"shape": "square"}, {"shape": "triangle"}, {"shape": "hexagon"}],
+        "options": [{"shape": "square", "rotate": 20}, {"shape": "triangle"}, {"shape": "hexagon"}],
         "answer": [0, 2],
         "hints": [
           "Look at two sides across from each other. Do they stay the same distance apart?",
@@ -86,12 +86,13 @@
           {"shape": "square", "bin": 0},
           {"shape": "rectangle", "bin": 0},
           {"shape": "triangle", "bin": 1},
+          {"shape": "square", "rotate": 45, "bin": 0},
           {"shape": "diamond", "bin": 1},
           {"shape": "hexagon", "bin": 1}
         ],
         "hints": [
           "Picture the corner of an index card. Does any corner of the shape fit it exactly?",
-          "The diamond leans. Are its corners square, or narrower and wider than square?"
+          "Turning a shape doesn't change its corners. Which leaning shapes still have square corners?"
         ]
       },
       {
@@ -106,22 +107,22 @@
       },
       {
         "type": "choose",
-        "say": "A shape has 2 pairs of parallel sides and 4 right angles. What could it be?",
-        "options": [{"text": "a rhombus with no right angles"}, {"text": "a rectangle"}, {"text": "a regular hexagon"}],
+        "say": "Which shape has 2 pairs of parallel sides and 4 right angles?",
+        "options": [{"shape": "diamond"}, {"shape": "rectangle", "rotate": 30}, {"shape": "hexagon"}],
         "answer": 1,
         "hints": [
           "Which shapes have exactly 4 sides?",
-          "Which of those has square corners?"
+          "Two shapes have 4 sides. Which of those has square corners?"
         ]
       },
       {
         "type": "choose",
         "say": "Nina is making a group called 'all angles acute'. Which shape belongs in it?",
-        "options": [{"text": "a square"}, {"text": "a regular pentagon"}, {"text": "a triangle with 3 equal sides"}],
+        "options": [{"shape": "square", "rotate": 45}, {"shape": "hexagon"}, {"shape": "triangle", "rotate": 180}],
         "answer": 2,
         "hints": [
-          "A square's corners are right angles. Are right angles acute?",
-          "A regular pentagon's corners open wider than a square corner. Which shape has only narrow, pointy corners?"
+          "A square's corners are right angles, even when it is turned. Are right angles acute?",
+          "A hexagon's corners open wider than a square corner. Which shape has only narrow corners?"
         ]
       },
       {

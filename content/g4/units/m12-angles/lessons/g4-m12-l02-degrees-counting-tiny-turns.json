@@ -67,7 +67,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "An angle that turns through 90 one-degree angles measures 90 degrees. We write it 90°. A full turn is 360°.", "show": [{"text": "90 one-degree angles"}, {"text": "90°"}]},
+      {"type": "show", "say": "An angle that turns through 90 one-degree angles measures 90 degrees. We write it 90°. A full turn is 360°.", "show": [{"model": {"kind": "angle", "degrees": 90}}, {"text": "90 one-degree angles = 90°"}]},
       {
         "type": "equation",
         "say": "A full turn of 360° is shared into 4 equal quarter turns. How many degrees is a quarter turn?",

@@ -68,15 +68,64 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "An angle is two rays that share an endpoint, the vertex. Compare it with a square corner.", "show": [{"text": "right: a square corner"}, {"text": "acute: smaller than a square corner"}, {"text": "obtuse: wider than a square corner"}]},
+      {"type": "show", "say": "This is a right angle. Two rays share an endpoint, called the vertex, and open to a square corner. The small square marks it.", "show": [{"model": {"kind": "angle", "degrees": 90}}, {"text": "right: a square corner"}]},
+      {"type": "show", "say": "This is an acute angle. It opens less than a square corner.", "show": [{"model": {"kind": "angle", "degrees": 50}}, {"text": "acute: smaller than a square corner"}]},
+      {"type": "show", "say": "This is an obtuse angle. It opens wider than a square corner, but not as far as a straight line.", "show": [{"model": {"kind": "angle", "degrees": 130}}, {"text": "obtuse: wider than a square corner"}]},
       {
         "type": "choose",
-        "say": "An angle fits inside the corner of an index card with room to spare. What kind of angle is it?",
-        "options": [{"text": "acute"}, {"text": "right"}, {"text": "obtuse"}],
-        "answer": 0,
+        "say": "Which angle is acute? You can hold the corner of an index card up to the screen.",
+        "options": [
+          {"model": {"kind": "angle", "degrees": 105}, "rotate": 20},
+          {"model": {"kind": "angle", "degrees": 90}, "rotate": 200},
+          {"model": {"kind": "angle", "degrees": 70}, "rotate": 140}
+        ],
+        "answer": 2,
         "hints": [
-          "Is it smaller or bigger than a square corner?",
-          "Which word means smaller than a square corner?"
+          "Acute means smaller than a square corner. Which one would fit inside the card's corner?",
+          "Find the right angle first, the one with the small square. Which angle opens less than that?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "These angles are close. Which one is obtuse?",
+        "options": [
+          {"model": {"kind": "angle", "degrees": 80}},
+          {"model": {"kind": "angle", "degrees": 100}},
+          {"model": {"kind": "angle", "degrees": 90}}
+        ],
+        "answer": 1,
+        "hints": [
+          "Obtuse means wider than a square corner. Which one is the square corner?",
+          "If a ray stands straight up from the flat one, that's a square corner. Which ray leans back past it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap every right angle. Some are turned.",
+        "options": [
+          {"model": {"kind": "angle", "degrees": 90}, "rotate": 45},
+          {"model": {"kind": "angle", "degrees": 75}, "rotate": 45},
+          {"model": {"kind": "angle", "degrees": 90}, "rotate": 160},
+          {"model": {"kind": "angle", "degrees": 110}, "rotate": 300}
+        ],
+        "answer": [0, 2],
+        "hints": [
+          "Does turning an angle change how wide it opens?",
+          "A small square marks a right angle. Look for it at the vertex of each one."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "On which clock do the hands make an obtuse angle?",
+        "options": [
+          {"model": {"kind": "clock", "hour": 3, "minute": 0}},
+          {"model": {"kind": "clock", "hour": 4, "minute": 0}},
+          {"model": {"kind": "clock", "hour": 1, "minute": 0}}
+        ],
+        "answer": 1,
+        "hints": [
+          "On which clock do the hands make a square corner? Start there.",
+          "As the short hand moves past the 3, does the angle get wider or narrower?"
         ]
       },
       {
@@ -98,32 +147,12 @@
       },
       {
         "type": "choose",
-        "say": "Which clock time makes an obtuse angle between the hands?",
-        "options": [{"text": "3:00"}, {"text": "4:00"}, {"text": "1:00"}],
-        "answer": 1,
-        "hints": [
-          "Which time makes a square corner? Start there.",
-          "As the hour hand moves past the 3, does the angle get wider or narrower?"
-        ]
-      },
-      {
-        "type": "choose",
         "say": "Leo drew an angle with very long rays. He says it must be obtuse. Is he right?",
         "options": [{"text": "Yes, long rays make a big angle"}, {"text": "No, an angle's size is how wide it opens"}],
         "answer": 1,
         "hints": [
           "If you made the rays shorter, would the opening change?",
           "Hold two pencils open a little. Slide your hands out along them. Did the opening get wider?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "An angle opens wider than a square corner but not as wide as a straight line. What kind is it?",
-        "options": [{"text": "acute"}, {"text": "right"}, {"text": "obtuse"}],
-        "answer": 2,
-        "hints": [
-          "Is it smaller or bigger than a right angle?",
-          "Acute means smaller than a right angle. What do we call one that is bigger?"
         ]
       },
       {

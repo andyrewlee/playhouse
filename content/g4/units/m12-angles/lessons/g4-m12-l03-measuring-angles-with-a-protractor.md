@@ -96,7 +96,7 @@ The printed page has the angles. Print it at 100% so they measure true. Your chi
 
 **Answer key:** 1. 90°. 2. 45°. 3. 120°. 4. 20°. 5. 160°. 6. 75°. 7. 105°. 8. 138°. Count a measure within 1° as right, since pencil lines have width. 9. C, E, G and H. 10. 145° (35 + 145 = 180).
 
-In the app game your child reads angles on an on-screen protractor. Have them say "narrower or wider than a corner" before each tap; it catches the same slip Teddy made.
+In the app game your child decides which of a protractor's two numbers fits an angle. Have them say "narrower or wider than a corner" before each tap; it catches the same slip Teddy made.
 
 ## If your child needs more support
 

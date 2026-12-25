@@ -66,15 +66,20 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "A right triangle has one right angle. It can be turned any way and still be a right triangle.", "show": [{"text": "right triangle: one square corner"}, {"text": "acute triangle: all angles acute"}, {"text": "obtuse triangle: one obtuse angle"}]},
+      {"type": "show", "say": "A right triangle has one right angle, like this one. The other two angles are acute.", "show": [{"model": {"kind": "angle", "degrees": 90}}, {"text": "right triangle: one square corner"}]},
+      {"type": "show", "say": "An obtuse triangle has one obtuse angle, like this one. If all three angles are acute, it is an acute triangle.", "show": [{"model": {"kind": "angle", "degrees": 120}}, {"text": "obtuse triangle: one obtuse angle"}]},
       {
         "type": "choose",
-        "say": "A triangle has one square corner. What kind of triangle is it?",
-        "options": [{"text": "acute triangle"}, {"text": "obtuse triangle"}, {"text": "right triangle"}],
+        "say": "Each drawing shows the widest angle of a triangle. Which one comes from a right triangle?",
+        "options": [
+          {"model": {"kind": "angle", "degrees": 80}, "rotate": 20},
+          {"model": {"kind": "angle", "degrees": 100}, "rotate": 320},
+          {"model": {"kind": "angle", "degrees": 90}, "rotate": 210}
+        ],
         "answer": 2,
         "hints": [
           "What do we call a square corner?",
-          "The triangle is named for its special angle. Which name matches a square corner?"
+          "A right triangle can be turned any way. Which angle is a square corner?"
         ]
       },
       {
@@ -103,6 +108,7 @@
           "Each piece keeps one corner of the rectangle. What kind of corner was that?"
         ]
       },
+      {"type": "show", "say": "Try to build a triangle with two square corners at the bottom. Its two sides would both go straight up, like these lines. Follow them with your finger. Do they ever meet?", "show": [{"model": {"kind": "lines", "show": "parallel", "turn": 90}}]},
       {
         "type": "choose",
         "say": "Can a triangle have two right angles?",

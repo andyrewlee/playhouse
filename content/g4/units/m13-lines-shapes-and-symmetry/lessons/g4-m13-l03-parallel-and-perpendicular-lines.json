@@ -67,25 +67,64 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "Parallel lines never meet. They stay the same distance apart. Perpendicular lines meet at right angles.", "show": [{"text": "parallel: never meet"}, {"text": "perpendicular: meet at square corners"}]},
+      {"type": "show", "say": "These lines are parallel. They stay the same distance apart, so they never meet, however far they go.", "show": [{"model": {"kind": "lines", "show": "parallel", "turn": 25}}, {"text": "parallel: never meet"}]},
+      {"type": "show", "say": "These lines are perpendicular. They cross at right angles. The small square marks a square corner.", "show": [{"model": {"kind": "lines", "show": "perpendicular", "turn": 20}}, {"text": "perpendicular: meet at square corners"}]},
+      {"type": "show", "say": "These lines cross, but not at square corners. They are not parallel, and they are not perpendicular.", "show": [{"model": {"kind": "lines", "show": "intersecting", "turn": 0}}, {"text": "neither: they cross with no square corners"}]},
       {
         "type": "choose",
-        "say": "Two lines cross and make square corners. What are they?",
-        "options": [{"text": "parallel"}, {"text": "perpendicular"}, {"text": "neither"}],
+        "say": "Which lines are perpendicular?",
+        "options": [
+          {"model": {"kind": "lines", "show": "intersecting", "turn": 10}},
+          {"model": {"kind": "lines", "show": "perpendicular", "turn": 35}},
+          {"model": {"kind": "lines", "show": "parallel", "turn": 90}}
+        ],
         "answer": 1,
         "hints": [
-          "Do the lines meet? Then can they be parallel?",
-          "What kind of angle is a square corner? Which word means lines that meet at that angle?"
+          "Perpendicular lines have to meet. Which lines cross?",
+          "Two of the drawings cross. Which one crosses at a square corner?"
         ]
       },
       {
         "type": "choose",
-        "say": "The two rails of a long, straight train track never touch. What are they?",
-        "options": [{"text": "parallel"}, {"text": "perpendicular"}],
+        "say": "Which lines are parallel?",
+        "options": [
+          {"model": {"kind": "lines", "show": "parallel", "turn": 130}},
+          {"model": {"kind": "lines", "show": "perpendicular", "turn": 0}},
+          {"model": {"kind": "lines", "show": "intersecting", "turn": 90}}
+        ],
         "answer": 0,
         "hints": [
-          "Do the rails ever cross?",
-          "Which word means side by side and never meeting?"
+          "Follow each pair with your finger. Which two never meet?",
+          "Which pair has the same gap all the way along?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which lines cross but are not perpendicular?",
+        "options": [
+          {"model": {"kind": "lines", "show": "perpendicular", "turn": 45}},
+          {"model": {"kind": "lines", "show": "parallel", "turn": 45}},
+          {"model": {"kind": "lines", "show": "intersecting", "turn": 45}}
+        ],
+        "answer": 2,
+        "hints": [
+          "First cross out the lines that never meet.",
+          "Two drawings are left. Test each crossing with the corner of an index card. Which one doesn't fit?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tap every pair of perpendicular lines. Some are turned.",
+        "options": [
+          {"model": {"kind": "lines", "show": "perpendicular", "turn": 0}},
+          {"model": {"kind": "lines", "show": "intersecting", "turn": 160}},
+          {"model": {"kind": "lines", "show": "perpendicular", "turn": 60}},
+          {"model": {"kind": "lines", "show": "parallel", "turn": 0}}
+        ],
+        "answer": [0, 2],
+        "hints": [
+          "If you turn the paper, do square corners stay square?",
+          "Look at each crossing. Which ones have the small square mark?"
         ]
       },
       {
@@ -107,12 +146,12 @@
       },
       {
         "type": "choose",
-        "say": "In the capital letter H, how do the two tall sides go?",
-        "options": [{"text": "perpendicular"}, {"text": "neither"}, {"text": "parallel"}],
+        "say": "Which capital letter has a pair of parallel sides?",
+        "options": [{"letter": "V"}, {"letter": "T"}, {"letter": "H"}],
         "answer": 2,
         "hints": [
-          "Do the two tall sides ever touch each other?",
-          "Are they the same distance apart all the way up?"
+          "Look for two straight sides that never touch each other.",
+          "The two sides of V meet at the bottom. The top of T sits on its stem. What about the other letter?"
         ]
       },
       {
@@ -123,16 +162,6 @@
         "hints": [
           "To be perpendicular, do two lines have to meet?",
           "Can lines that never meet also cross at a square corner?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "How many pairs of parallel sides does a rectangle have?",
-        "options": [{"numeral": "1"}, {"numeral": "4"}, {"numeral": "2"}],
-        "answer": 2,
-        "hints": [
-          "Look at the top and bottom sides. Do they ever meet?",
-          "Now look at the left and right sides. Are they a pair too?"
         ]
       },
       {

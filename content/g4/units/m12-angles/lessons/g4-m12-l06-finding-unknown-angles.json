@@ -75,7 +75,8 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "To find an unknown angle, start with a whole you know. A right angle is 90°, a straight angle is 180° and a full turn is 360°. Subtract the part you know.", "show": [{"text": "90°"}, {"text": "180°"}, {"text": "360°"}]},
+      {"type": "show", "say": "To find an unknown angle, start with a whole you know. A right angle is 90°.", "show": [{"model": {"kind": "angle", "degrees": 90}}, {"text": "right angle: 90°"}]},
+      {"type": "show", "say": "A straight angle is 180°, and a full turn is 360°. Take the whole and subtract the part you know.", "show": [{"model": {"kind": "angle", "degrees": 180}}, {"text": "straight angle: 180°"}]},
       {
         "type": "equation",
         "say": "A right angle of 90° is split into two parts. A part is 25°. What is the other part?",

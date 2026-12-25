@@ -71,12 +71,12 @@
       {"type": "show", "say": "A shape can have no lines of symmetry, one line or many. To find them all, try every fold.", "show": [{"shape": "heart"}, {"shape": "rectangle"}, {"shape": "square"}]},
       {
         "type": "choose",
-        "say": "A rectangle is longer than it is wide. How many lines of symmetry does it have?",
-        "options": [{"numeral": "1"}, {"numeral": "4"}, {"numeral": "2"}],
+        "say": "Which shape has exactly 2 lines of symmetry?",
+        "options": [{"shape": "square"}, {"shape": "heart"}, {"shape": "rectangle"}],
         "answer": 2,
         "hints": [
-          "Fold it the long way. Do the halves match? Now fold it the short way.",
-          "Try corner to corner. Do the corners land on each other, or stick out?"
+          "Fold each shape down the middle, then across the middle. For which shapes do both folds match?",
+          "Two shapes match both ways. One of them also folds corner to corner, so it has more than 2. Which one is left?"
         ]
       },
       {

@@ -88,6 +88,7 @@
           "Follow that same scale from 0 to the second ray. Which number does it reach?"
         ]
       },
+      {"type": "show", "say": "Before you measure, look. This angle is wider than a square corner, so it must be more than 90°. That tells you which scale to read.", "show": [{"model": {"kind": "angle", "degrees": 140}}, {"text": "wider than a square corner: more than 90°"}]},
       {
         "type": "choose",
         "say": "Before measuring, you see the angle is wider than a right angle. The two scales read 65 and 115. What does the angle measure?",
