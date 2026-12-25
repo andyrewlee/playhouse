@@ -15,10 +15,10 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 
 ## The check
 
-1. **Three-group story (1.OA.A.2).** "There are 3 cats, 4 dogs and 2 rabbits at the pet shop. How many animals are there in all? Show me with counters or a drawing." **Answer:** 9
+1. **Three-group story (1.OA.A.2).** "There are 3 cats, 5 dogs and 1 rabbit at the pet shop. How many animals are there in all? Show me with counters or a drawing." **Answer:** 9
 2. **The equal sign (1.OA.D.7).** Write 9 = 7 + 2. "What does the equal sign mean here? Is this equation true?" **Answer:** "is the same as" (both sides the same amount); true
 3. **Missing number in addition (1.OA.D.8).** Write 9 + ? = 14. "What number makes this true?" **Answer:** 5
-4. **Add a ten first (1.OA.A.2).** "Eli finds 7 acorns, 5 pinecones and 3 leaves. How many things does Eli find in all? Which two numbers did you add first?" **Answer:** 15, ideally adding 7 + 3 first
+4. **Add a ten first (1.OA.A.2).** "Eli finds 8 acorns, 6 pinecones and 2 leaves. How many things does Eli find in all? Which two numbers did you add first?" **Answer:** 16, ideally adding 8 + 2 first
 5. **True or false (1.OA.D.7).** Write 5 + 4 = 4 + 5, then 2 + 4 = 6 + 3, then 8 = 10 - 2. "True or false?" **Answer:** true, false, true
 6. **Missing start in subtraction (1.OA.D.8).** Write 4 = ? - 9. "What number goes where the ? is?" **Answer:** 13
 7. **Story with an equation (1.OA.A.2).** "6 kids play tag. 6 more kids join. Then 4 more kids join. How many kids are playing now? Write an equation with a ? for the number you don't know." **Answer:** 16, with 6 + 6 + 4 = ?
@@ -36,7 +36,7 @@ Date: ____________
 | 1 | 1.OA.A.2 | 9 | | |
 | 2 | 1.OA.D.7 | the same as; true | | |
 | 3 | 1.OA.D.8 | 5 | | |
-| 4 | 1.OA.A.2 | 15 | | |
+| 4 | 1.OA.A.2 | 16 | | |
 | 5 | 1.OA.D.7 | true, false, true | | |
 | 6 | 1.OA.D.8 | 13 | | |
 | 7 | 1.OA.A.2 | 16 | | |

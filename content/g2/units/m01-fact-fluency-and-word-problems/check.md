@@ -16,14 +16,14 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 ## The check
 
 1. **Add with a strategy (2.OA.B.2).** "What is 7 + 8? How do you know?" **Answer:** 15 (7 + 7 and 1 more, or 8 + 2 + 5)
-2. **Missing change story (2.OA.A.1).** "Jada had 36 shells. She found some more. Now she has 42. How many did she find? Write an equation with a ? for the number you don't know." **Answer:** 6 (36 + ? = 42)
+2. **Missing change story (2.OA.A.1).** "Jada had 28 shells. She found some more. Now she has 34. How many did she find? Write an equation with a ? for the number you don't know." **Answer:** 6 (28 + ? = 34)
 3. **Think addition (2.OA.B.2).** "What is 15 - 7? Which adding fact helps?" **Answer:** 8, because 7 + 8 = 15
 4. **Compare, more means take away (2.OA.A.1).** "Sam has 32 marbles. Sam has 9 more marbles than Theo. How many marbles does Theo have?" **Answer:** 23 (32 - 9 = 23)
 5. **Sums from memory, quickly (2.OA.B.2).** "9 + 6, 8 + 4, 6 + 7, 5 + 9, 8 + 8." **Answer:** 15, 12, 13, 14, 16, each within about 3 seconds
 6. **Two-step story (2.OA.A.1).** "Leo had 15 grapes. He ate 7. Then his mom gave him 30 more. How many grapes does Leo have now?" **Answer:** 38 (15 - 7 = 8, 8 + 30 = 38)
 7. **Subtract in your head (2.OA.B.2).** "What is 16 - 9? Go back to ten or think addition, and tell me how." **Answer:** 7 (9 + 7 = 16)
 8. **Missing start story (2.OA.A.1).** "Some kids were in the pool. 7 got out. Now 34 kids are in the pool. How many kids were in the pool at first?" **Answer:** 41 (? - 7 = 34)
-9. **Fact family (2.OA.B.2).** "8 + 6 = 14. Tell me the other three facts in its family." **Answer:** 6 + 8 = 14, 14 - 8 = 6, 14 - 6 = 8
+9. **Fact family (2.OA.B.2).** "5 + 6 = 11. Tell me the other three facts in its family." **Answer:** 6 + 5 = 11, 11 - 5 = 6, 11 - 6 = 5
 10. **Two-step story with a missing part (2.OA.A.1).** "Ava had 40 stickers. She gave 10 to her brother and some to her friend. Now she has 22. How many did she give her friend?" **Answer:** 8 (40 - 10 = 30, 30 - ? = 22)
 11. **Mixed: story and a fact strategy (2.OA.A.1, 2.OA.B.2).** "Kai has 8 red cars and 9 blue cars. How many cars does Kai have in all? Solve it in your head and tell me your trick." **Answer:** 17 (8 + 8 and 1 more, or 9 + 1 + 7)
 12. **Mixed: compare and think addition (2.OA.A.1, 2.OA.B.2).** "Lily read 14 pages. Omar read 6 pages. How many more pages did Lily read? Solve it in your head and tell me the fact that helped." **Answer:** 8 (6 + 8 = 14)
@@ -42,7 +42,7 @@ Date: ____________
 | 6 | 2.OA.A.1 | 38 | | |
 | 7 | 2.OA.B.2 | 7 | | |
 | 8 | 2.OA.A.1 | 41 | | |
-| 9 | 2.OA.B.2 | 6 + 8 = 14, 14 - 8 = 6, 14 - 6 = 8 | | |
+| 9 | 2.OA.B.2 | 6 + 5 = 11, 11 - 5 = 6, 11 - 6 = 5 | | |
 | 10 | 2.OA.A.1 | 8 | | |
 | 11 | 2.OA.A.1, 2.OA.B.2 | 17 | | |
 | 12 | 2.OA.A.1, 2.OA.B.2 | 8 | | |

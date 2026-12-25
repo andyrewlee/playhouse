@@ -40,51 +40,51 @@ Tick the score as you go.
 ### Part 1: K.OA.A.1
 *Represent addition and subtraction with objects, fingers, mental images, drawings, sounds, acting out, verbal explanations, expressions or equations.*
 
-**01.** 'Show me 5 fingers. Put 2 down. How many are up?'
+**01.** 'Show me 5 fingers. Put 3 down. How many are up?'
 - *Your child:* Represents subtraction with fingers.
-- *Answer:* 3.
+- *Answer:* 2.
 - *Score (tick one):*
-  - ☐ **2**: Shows it and says 3.
-  - ☐ **1**: Gets 3 after a hint.
+  - ☐ **2**: Shows it and says 2.
+  - ☐ **1**: Gets 2 after a hint.
   - ☐ **0**: Can't show it.
 
-**02.** 'Draw 6 cookies. A customer buys 2: cross them out. How many are left?'
+**02.** 'Draw 7 cookies. A customer buys 5: cross them out. How many are left?'
 - *You need:* paper, crayons
 - *Your child:* Represents subtraction with a drawing.
-- *Answer:* 4.
+- *Answer:* 2.
 - *Score (tick one):*
-  - ☐ **2**: Draws 6, crosses out 2, says 4.
+  - ☐ **2**: Draws 7, crosses out 5, says 2.
   - ☐ **1**: Draws it but miscounts once, then fixes it.
   - ☐ **0**: Drawing doesn't show taking away.
 
-**03.** 'There were 7 muffins and 3 got sold. Build the equation with the cards.'
+**03.** 'There were 8 muffins and 4 got sold. Build the equation with the cards.'
 - *You need:* equation cards
 - *Your child:* Records subtraction with an equation.
-- *Answer:* 7 - 3 = 4.
+- *Answer:* 8 - 4 = 4.
 - *Score (tick one):*
-  - ☐ **2**: Builds 7 - 3 = 4.
+  - ☐ **2**: Builds 8 - 4 = 4.
   - ☐ **1**: Builds it with one card fixed by you.
   - ☐ **0**: Can't build it.
 
 ### Part 2: K.OA.A.2
 *Solve addition and subtraction word problems, and add and subtract within 10, using objects or drawings.*
 
-**04.** 'The bakery has 8 cupcakes. 3 are eaten. How many are left?'
+**04.** 'The bakery has 10 cupcakes. 3 are eaten. How many are left?'
 - *You need:* counters
 - *Your child:* Solves a take-from problem.
-- *Answer:* 5.
+- *Answer:* 7.
 - *Score (tick one):*
-  - ☐ **2**: Acts it out or draws and gets 5.
-  - ☐ **1**: Gets 5 after a retell.
+  - ☐ **2**: Acts it out or draws and gets 7.
+  - ☐ **1**: Gets 7 after a retell.
   - ☐ **0**: Another number.
 
-**05.** '9 birds sit on the bakery roof. 5 fly away. How many birds are still on the roof?'
+**05.** '9 birds sit on the bakery roof. 6 fly away. How many birds are still on the roof?'
 - *You need:* counters
 - *Your child:* Solves a take-from problem.
-- *Answer:* 4.
+- *Answer:* 3.
 - *Score (tick one):*
-  - ☐ **2**: Gets 4 with any tool.
-  - ☐ **1**: Gets 4 after a retell.
+  - ☐ **2**: Gets 3 with any tool.
+  - ☐ **1**: Gets 3 after a retell.
   - ☐ **0**: Another number.
 
 **06.** 'Mia had 4 stickers. She got 3 more. How many stickers now? Do we add or take away?'
@@ -139,14 +139,14 @@ Tick the score as you go.
 ### Mixed items: two skills at once
 *These two put skills from this unit together, the way your child will use them in real life. Play them last. They are not added into any standard's points: a standard is secure from its own items. A mixed item shows whether they can use the skills together. If they are secure on both skills alone but score 0 or 1 here, they know the parts and need practice joining them: play the game under If not yet.*
 
-**M1.** Put out 7 counters. 'Take 3 away. How many are left?' Then: 'So 7 is 3 and what?'
-- *You need:* 7 counters
-- *Your child:* Takes 3 away, says how many are left, then says 7 as two parts.
-- *Answer:* 4 left; 7 is 3 and 4.
+**M1.** Put out 9 counters. 'Take 2 away. How many are left?' Then: 'So 9 is 2 and what?'
+- *You need:* 9 counters
+- *Your child:* Takes 2 away, says how many are left, then says 9 as two parts.
+- *Answer:* 7 left; 9 is 2 and 7.
 - *Watch for:* Does your child see that the part they took and the part left make the whole?
 - *Puts together:* K.OA.A.1 and K.OA.A.3 (from k3-m07-l01, k3-m07-l03, k3-m07-l04, k3-m07-l05)
 - *Score (tick one):*
-  - ☐ **2**: Says 4 are left and 7 is 3 and 4.
+  - ☐ **2**: Says 7 are left and 9 is 2 and 7.
   - ☐ **1**: Gets one of the two parts on their own, or both with one hint.
   - ☐ **0**: Not yet, even with a hint.
 

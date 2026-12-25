@@ -66,8 +66,8 @@
     },
     {
       "id": "k3-m06-check-05",
-      "prompt": "'Sam has 5 red balloons and 2 blue balloons. How many balloons does Sam have?'",
-      "lookFor": "7.",
+      "prompt": "'Sam has 2 red balloons and 6 blue balloons. How many balloons does Sam have?'",
+      "lookFor": "8.",
       "ifNotYet": "Revisit k3-m06-l02, k3-m06-l03, k3-m06-l04, k3-m06-l05, k3-m06-l07. Play: Story problem time at snack or bath: 'You have 4 ducks, 2 more swim over. How many now?' Your child solves with toys or a drawing. Story mats (k3-pr-story-mats) with counters: you tell, they act out, then you swap roles and they tell one. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
       "standards": ["K.OA.A.2"],
       "milestone": "Secure (mastered): 5 or more of 6 points, with no item at 0 (about 80%). Developing: 3 to 4 points, or any item at 0. Not yet: fewer than 3 points.",
@@ -102,7 +102,7 @@
     },
     {
       "id": "k3-m06-check-06",
-      "prompt": "'6 ducks are in the pond. 3 more ducks come. How many ducks now? Draw it.'",
+      "prompt": "'5 ducks are in the pond. 4 more ducks come. How many ducks now? Draw it.'",
       "lookFor": "9.",
       "ifNotYet": "Revisit k3-m06-l02, k3-m06-l03, k3-m06-l04, k3-m06-l05, k3-m06-l07. Play: Story problem time at snack or bath: 'You have 4 ducks, 2 more swim over. How many now?' Your child solves with toys or a drawing. Story mats (k3-pr-story-mats) with counters: you tell, they act out, then you swap roles and they tell one. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
       "standards": ["K.OA.A.2"],

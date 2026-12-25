@@ -28,16 +28,16 @@
     },
     {
       "id": "g1-m03-check-03",
-      "prompt": "Write 16. Say: 'Show me 16 with a bundle and loose sticks. What does the 1 mean?'",
-      "lookFor": "1 bundle and 6 loose sticks, and says the 1 means one ten.",
+      "prompt": "Write 14. Say: 'Show me 14 with a bundle and loose sticks. What does the 1 mean?'",
+      "lookFor": "1 bundle and 4 loose sticks, and says the 1 means one ten.",
       "ifNotYet": "Revisit g1-m03-l03. Play Bundle Bank for a week, saying each teen number as 'a ten and some ones', then ask again.",
       "standards": ["1.NBT.B.2.b"],
       "lessons": ["g1-m03-l03"]
     },
     {
       "id": "g1-m03-check-04",
-      "prompt": "Write 84 ___ 48. Say: 'Which sign goes in the blank? How do you know?'",
-      "lookFor": ">, because 84 has 8 tens and 48 has only 4 tens. Your child reads it as '84 is greater than 48'.",
+      "prompt": "Write 73 ___ 37. Say: 'Which sign goes in the blank? How do you know?'",
+      "lookFor": ">, because 73 has 7 tens and 37 has only 3 tens. Your child reads it as '73 is greater than 37'.",
       "ifNotYet": "Revisit g1-m03-l06. Play Greater Grab, building each number with bundles first, for a week. Then ask again.",
       "standards": ["1.NBT.B.3"],
       "lessons": ["g1-m03-l06"]
@@ -92,8 +92,8 @@
     },
     {
       "id": "g1-m03-check-m1",
-      "prompt": "Write 17 and 71. Say: 'How many tens and ones does each number have? Which is greater? Write it with a sign.'",
-      "lookFor": "17 is 1 ten and 7 ones and 71 is 7 tens and 1 one, so 71 > 17 (or 17 < 71). Does your child use the tens to decide?",
+      "prompt": "Write 18 and 81. Say: 'How many tens and ones does each number have? Which is greater? Write it with a sign.'",
+      "lookFor": "18 is 1 ten and 8 ones and 81 is 8 tens and 1 one, so 81 > 18 (or 18 < 81). Does your child use the tens to decide?",
       "ifNotYet": "Revisit g1-m03-l03 and g1-m03-l06. Build pairs with the same digits (17 and 71, 13 and 31) with bundles each day for a week and compare the bundles. Then try the item again.",
       "standards": ["1.NBT.B.2.b", "1.NBT.B.3"],
       "lessons": ["g1-m03-l03", "g1-m03-l06"]

@@ -20,8 +20,8 @@
     },
     {
       "id": "g1-m04-check-02",
-      "prompt": "Write 34 + 20. Say: 'Solve it. Show me with bundles or a drawing.'",
-      "lookFor": "54. Your child adds 2 bundles to the 3 bundles and leaves the 4 loose sticks alone.",
+      "prompt": "Write 43 + 30. Say: 'Solve it. Show me with bundles or a drawing.'",
+      "lookFor": "73. Your child adds 3 bundles to the 4 bundles and leaves the 3 loose sticks alone.",
       "ifNotYet": "Revisit g1-m04-l02. Play Bundle Buddies for a week, saying 'tens with tens' each round, then ask again.",
       "standards": ["1.NBT.C.4"],
       "lessons": ["g1-m04-l02"]
@@ -36,8 +36,8 @@
     },
     {
       "id": "g1-m04-check-04",
-      "prompt": "Write 52 + 6. Say: 'Solve it. Which digits did you add?'",
-      "lookFor": "58, adding 6 to the 2 ones and keeping the 5 tens. Not 112.",
+      "prompt": "Write 71 + 6. Say: 'Solve it. Which digits did you add?'",
+      "lookFor": "77, adding 6 to the 1 one and keeping the 7 tens. Not 131.",
       "ifNotYet": "Revisit g1-m04-l04. Play Roll and Add with the tens and ones mat for a week, then ask again.",
       "standards": ["1.NBT.C.4"],
       "lessons": ["g1-m04-l04"]
@@ -52,8 +52,8 @@
     },
     {
       "id": "g1-m04-check-06",
-      "prompt": "Write 47 + 5. Say: 'Solve it. Did you make a new ten?'",
-      "lookFor": "52. Your child bands 10 loose sticks into a new ten, or says '47 and 3 is 50, and 2 more is 52'.",
+      "prompt": "Write 58 + 4. Say: 'Solve it. Did you make a new ten?'",
+      "lookFor": "62. Your child bands 10 loose sticks into a new ten, or says '58 and 2 is 60, and 2 more is 62'.",
       "ifNotYet": "Revisit g1-m04-l05. Play Bundle Up for a week, shouting 'Bundle up!' at every new ten, then ask again.",
       "standards": ["1.NBT.C.4"],
       "lessons": ["g1-m04-l05"]

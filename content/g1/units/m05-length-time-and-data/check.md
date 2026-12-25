@@ -17,11 +17,11 @@ Do the check after lesson 7, on a day when your child is rested. It takes about 
 1. **Order by length (1.MD.A.1).** Put three pencils of different lengths on the table, not lined up. "Put these in order from longest to shortest." **Answer:** ends lined up first, then longest, middle, shortest
 2. **Time to the hour (1.MD.B.3).** Set the plate clock to 9 o'clock. "What time is it? Write it the digital way." **Answer:** 9 o'clock, 9:00
 3. **Measure with units (1.MD.A.2).** "How many paper clips long is the spoon? Show me." **Answer:** clips end to end with no gaps or overlaps, counted and said with the unit
-4. **Make a chart (1.MD.C.4).** Give 5 buttons, 3 beans and 6 pasta. "Sort these and make a chart. How many in each group? How many in all?" **Answer:** 5, 3 and 6; 14 in all
-5. **Compare with a third thing (1.MD.A.1).** "We can't move the couch to the doorway. How can you find out which is longer?" Then: "The rope is longer than the scarf, and the scarf is longer than the sock. Which is longer, the rope or the sock?" **Answer:** use a string as long as one and carry it to the other; the rope
+4. **Make a chart (1.MD.C.4).** Give 3 buttons, 7 beans and 4 pasta. "Sort these and make a chart. How many in each group? How many in all?" **Answer:** 3, 7 and 4; 14 in all
+5. **Compare with a third thing (1.MD.A.1).** "We can't move the couch to the doorway. How can you find out which is longer?" Then: "The belt is longer than the ribbon, and the ribbon is longer than the shoelace. Which is longer, the belt or the shoelace?" **Answer:** use a string as long as one and carry it to the other; the belt
 6. **Time to the half hour (1.MD.B.3).** Show the card 3:30. "Read this time. Show it on the plate clock." **Answer:** half past 3; long hand on 6, short hand halfway between 3 and 4
 7. **Fix the measuring (1.MD.A.2).** Lay clips along a book with a gap and an overlap. "Did I do it right? Fix it and tell me how long the book is." **Answer:** names the gap and the overlap, fixes them, gives the new count with the unit
-8. **How many more and fewer (1.MD.C.4).** Draw a chart: Cats 8, Dogs 5, Fish 3. "How many more chose cats than dogs? How many fewer chose fish than dogs?" **Answer:** 3 more; 2 fewer
+8. **How many more and fewer (1.MD.C.4).** Draw a chart: Cats 10, Dogs 7, Fish 5. "How many more chose cats than dogs? How many fewer chose fish than dogs?" **Answer:** 3 more; 2 fewer
 9. **Mixed: measure and order (1.MD.A.1, 1.MD.A.2).** "Measure the pencil, the spoon and the book with clips. Then put them in order from shortest to longest. How do the numbers help you?" **Answer:** each measured end to end, then in order; more clips means longer
 10. **Mixed: clock and chart (1.MD.B.3, 1.MD.C.4).** Draw a chart of toy bedtimes: 7:30 has 2 toys, 8:00 has 5, 8:30 has 3. "Show 8:30 on the plate clock. How many more toys go to bed at 8:00 than at 7:30? How many toys in all?" **Answer:** long hand on 6, short hand halfway between 8 and 9; 3 more; 10 in all
 
@@ -34,8 +34,8 @@ Date: ____________
 | 1 | 1.MD.A.1 | longest to shortest, ends lined up | | |
 | 2 | 1.MD.B.3 | 9 o'clock, 9:00 | | |
 | 3 | 1.MD.A.2 | spoon length in clips | | |
-| 4 | 1.MD.C.4 | 5, 3, 6; 14 in all | | |
-| 5 | 1.MD.A.1 | string; the rope | | |
+| 4 | 1.MD.C.4 | 3, 7, 4; 14 in all | | |
+| 5 | 1.MD.A.1 | string; the belt | | |
 | 6 | 1.MD.B.3 | half past 3 | | |
 | 7 | 1.MD.A.2 | fixes gap and overlap | | |
 | 8 | 1.MD.C.4 | 3 more; 2 fewer | | |

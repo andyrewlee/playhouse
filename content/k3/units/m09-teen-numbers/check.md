@@ -112,13 +112,13 @@ Tick the score as you go.
 ### Part 4: K.CC.C.6
 *Identify whether the number of objects in one group is greater than, less than, or equal to another group (by matching or counting; groups up to 10).*
 
-**08.** Show two double ten frames: 13 and 16. 'Which has more? How do you know?'
+**08.** Show two double ten frames: 15 and 19. 'Which has more? How do you know?'
 - *You need:* two double ten frames, counters
 - *Your child:* Compares groups of teen size.
-- *Answer:* 16, it has more ones after the ten.
+- *Answer:* 19, it has more ones after the ten.
 - *Score (tick one):*
-  - ☐ **2**: Picks 16 and explains (more extra ones, or counted).
-  - ☐ **1**: Picks 16 but can't say why.
+  - ☐ **2**: Picks 19 and explains (more extra ones, or counted).
+  - ☐ **1**: Picks 19 but can't say why.
   - ☐ **0**: Picks 13.
 
 **09.** Show two groups of 12 arranged differently (one on a frame, one in a pile). 'More, fewer or the same?'

@@ -13,8 +13,8 @@
   "checks": [
     {
       "id": "g2-m04-check-01",
-      "prompt": "Write 43 + 35. Say: 'Solve it. Tell me what you did with the tens and the ones.'",
-      "lookFor": "78, with a reason such as '40 and 30 is 70, 3 and 5 is 8'. No counting on by ones.",
+      "prompt": "Write 52 + 34. Say: 'Solve it. Tell me what you did with the tens and the ones.'",
+      "lookFor": "86, with a reason such as '50 and 30 is 80, 2 and 4 is 6'. No counting on by ones.",
       "ifNotYet": "Revisit g2-m04-l01. Play Strip Snap a few times a week, saying the tens sum and the ones sum aloud, then ask this item again on a new day.",
       "standards": ["2.NBT.B.5"],
       "lessons": ["g2-m04-l01"]
@@ -29,8 +29,8 @@
     },
     {
       "id": "g2-m04-check-03",
-      "prompt": "Write 64 - 27. Say: 'Solve it. Did you need to break a ten?'",
-      "lookFor": "37. Yes: 64 is 5 tens and 14 ones, 14 - 7 = 7, 5 tens - 2 tens = 3 tens. Not 43. Counting up from 27 to 64 with no ten broken is right too.",
+      "prompt": "Write 72 - 35. Say: 'Solve it. Did you need to break a ten?'",
+      "lookFor": "37. Yes: 72 is 6 tens and 12 ones, 12 - 5 = 7, 6 tens - 3 tens = 3 tens. Not 43. Counting up from 35 to 72 with no ten broken is right too.",
       "ifNotYet": "Revisit g2-m04-l04. Play Snip for Two for a week, saying 'break a ten' at each snip, then ask again.",
       "standards": ["2.NBT.B.5"],
       "lessons": ["g2-m04-l04"]
@@ -45,8 +45,8 @@
     },
     {
       "id": "g2-m04-check-05",
-      "prompt": "Write 87 - 52. Say: 'Solve it, then check it by adding.'",
-      "lookFor": "35, then 35 + 52 = 87.",
+      "prompt": "Write 96 - 43. Say: 'Solve it, then check it by adding.'",
+      "lookFor": "53, then 53 + 43 = 96.",
       "ifNotYet": "Revisit g2-m04-l03. Play Take It Back for a week, adding back after every subtraction, then ask again.",
       "standards": ["2.NBT.B.5"],
       "lessons": ["g2-m04-l03"]
@@ -61,16 +61,16 @@
     },
     {
       "id": "g2-m04-check-07",
-      "prompt": "Write 70 - 46. Say: 'Solve it by counting up. Tell me your jumps.'",
-      "lookFor": "24: 46 + 4 = 50 and 50 + 20 = 70, and 4 + 20 = 24.",
+      "prompt": "Write 80 - 54. Say: 'Solve it by counting up. Tell me your jumps.'",
+      "lookFor": "26: 54 + 6 = 60 and 60 + 20 = 80, and 6 + 20 = 26.",
       "ifNotYet": "Revisit g2-m04-l05. Play Squeeze the Gap, counting up on a number line, for a week, then ask again.",
       "standards": ["2.NBT.B.5"],
       "lessons": ["g2-m04-l05"]
     },
     {
       "id": "g2-m04-check-08",
-      "prompt": "Say: 'What is 56 + 28? What is 56 - 28?'",
-      "lookFor": "84 and 28, worked out without counting by ones. Your child makes a new ten for the sum and breaks a ten (or counts up) for the difference.",
+      "prompt": "Say: 'What is 62 + 29? What is 62 - 29?'",
+      "lookFor": "91 and 33, worked out without counting by ones. Your child makes a new ten for the sum and breaks a ten (or counts up) for the difference.",
       "ifNotYet": "Revisit g2-m04-l02 and g2-m04-l04. For a week, solve one addition and the matching subtraction with the same two numbers each day, then ask again.",
       "standards": ["2.NBT.B.5"],
       "lessons": ["g2-m04-l02", "g2-m04-l04"]

@@ -85,8 +85,8 @@
     },
     {
       "id": "k3-m05-check-06",
-      "prompt": "Write 7 = 4 + __. 'What goes in the blank? Show me with counters if you want.'",
-      "lookFor": "3.",
+      "prompt": "Write 9 = 7 + __. 'What goes in the blank? Show me with counters if you want.'",
+      "lookFor": "2.",
       "ifNotYet": "Revisit k3-m05-l01, k3-m05-l02, k3-m05-l03, k3-m05-l04, k3-m05-l05. Play: Shake and spill: two-color counters (k3-pr-counters) in a cup, spill, say the parts and the whole, record on the number bond mat (k3-pr-number-bond-mat). Hiding bear: put some counters under a bowl, show the rest, 'How many are hiding?' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
       "standards": ["K.OA.A.3"],
       "milestone": "Secure (mastered): 6 or more of 7 points, with no item at 0 (about 80%). Developing: 4 to 5 points, or any item at 0. Not yet: fewer than 4 points.",

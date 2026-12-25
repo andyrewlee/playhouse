@@ -12,8 +12,8 @@
   "checks": [
     {
       "id": "g1-m02-check-01",
-      "prompt": "Say: 'There are 3 cats, 4 dogs and 2 rabbits at the pet shop. How many animals are there in all? Show me with counters or a drawing.'",
-      "lookFor": "9, with all three groups shown and counted, or the equation 3 + 4 + 2 = 9.",
+      "prompt": "Say: 'There are 3 cats, 5 dogs and 1 rabbit at the pet shop. How many animals are there in all? Show me with counters or a drawing.'",
+      "lookFor": "9, with all three groups shown and counted, or the equation 3 + 5 + 1 = 9.",
       "ifNotYet": "Revisit g1-m02-l01. Play Three Bowl Stories for a week, a few minutes most days, then ask this item again on a new day.",
       "standards": ["1.OA.A.2"],
       "lessons": ["g1-m02-l01"]
@@ -36,8 +36,8 @@
     },
     {
       "id": "g1-m02-check-04",
-      "prompt": "Say: 'Eli finds 7 acorns, 5 pinecones and 3 leaves. How many things does Eli find in all? Which two numbers did you add first?'",
-      "lookFor": "15, ideally adding 7 and 3 first to make 10, then 5 more.",
+      "prompt": "Say: 'Eli finds 8 acorns, 6 pinecones and 2 leaves. How many things does Eli find in all? Which two numbers did you add first?'",
+      "lookFor": "16, ideally adding 8 and 2 first to make 10, then 6 more.",
       "ifNotYet": "Revisit g1-m02-l02. Play Ten Partner Hunt with three number cards for a week, then ask again on a new day.",
       "standards": ["1.OA.A.2"],
       "lessons": ["g1-m02-l02"]

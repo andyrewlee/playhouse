@@ -36,16 +36,16 @@
     },
     {
       "id": "g1-m05-check-04",
-      "prompt": "Give your child a pile of 5 buttons, 3 beans and 6 pieces of pasta. Say: 'Sort these and make a chart. How many are in each group? How many in all?'",
-      "lookFor": "A chart with 5, 3 and 6 marks or boxes, one per thing, and a total of 14.",
+      "prompt": "Give your child a pile of 3 buttons, 7 beans and 4 pieces of pasta. Say: 'Sort these and make a chart. How many are in each group? How many in all?'",
+      "lookFor": "A chart with 3, 7 and 4 marks or boxes, one per thing, and a total of 14.",
       "ifNotYet": "Revisit g1-m05-l06. Play Bowl to Chart from that lesson with two kinds of things, then three, for a week. Then ask again.",
       "standards": ["1.MD.C.4"],
       "lessons": ["g1-m05-l06"]
     },
     {
       "id": "g1-m05-check-05",
-      "prompt": "Say: 'We can't move the couch to the doorway. How can you find out which is longer?' Then: 'The rope is longer than the scarf, and the scarf is longer than the sock. Which is longer, the rope or the sock?'",
-      "lookFor": "Uses a string or strip made as long as one thing and carried to the other. Then: the rope, because it is longer than the scarf and the scarf is longer than the sock.",
+      "prompt": "Say: 'We can't move the couch to the doorway. How can you find out which is longer?' Then: 'The belt is longer than the ribbon, and the ribbon is longer than the shoelace. Which is longer, the belt or the shoelace?'",
+      "lookFor": "Uses a string or strip made as long as one thing and carried to the other. Then: the belt, because it is longer than the ribbon and the ribbon is longer than the shoelace.",
       "ifNotYet": "Revisit g1-m05-l02. Play String Snake and Who Is in the Middle? from that lesson for a week, then ask again.",
       "standards": ["1.MD.A.1"],
       "lessons": ["g1-m05-l02"]
@@ -68,8 +68,8 @@
     },
     {
       "id": "g1-m05-check-08",
-      "prompt": "Draw a chart: Cats 8, Dogs 5, Fish 3. Say: 'How many more chose cats than dogs? How many fewer chose fish than dogs?'",
-      "lookFor": "3 more (8 - 5 = 3) and 2 fewer (5 - 3 = 2), shown by matching the rows or with a number sentence.",
+      "prompt": "Draw a chart: Cats 10, Dogs 7, Fish 5. Say: 'How many more chose cats than dogs? How many fewer chose fish than dogs?'",
+      "lookFor": "3 more (10 - 7 = 3) and 2 fewer (7 - 5 = 2), shown by matching the rows or with a number sentence.",
       "ifNotYet": "Revisit g1-m05-l07. Play Match and Count from that lesson for a week, drawing a line from each counter to its partner. Then ask again.",
       "standards": ["1.MD.C.4"],
       "lessons": ["g1-m05-l07"]

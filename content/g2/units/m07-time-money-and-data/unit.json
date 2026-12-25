@@ -53,16 +53,16 @@
     },
     {
       "id": "g2-m07-check-06",
-      "prompt": "Say: 'You have $1. You buy a muffin for 65¢. How much change do you get?'",
-      "lookFor": "35¢, by counting up from 65 to 100 or by 100 - 65, written with ¢.",
+      "prompt": "Say: 'You have $1. You buy a muffin for 45¢. How much change do you get?'",
+      "lookFor": "55¢, by counting up from 45 to 100 or by 100 - 45, written with ¢.",
       "ifNotYet": "Revisit g2-m07-l04. Play Shopkeeper Change with prices that end in 0 first, for a week, then ask again.",
       "standards": ["2.MD.C.8"],
       "lessons": ["g2-m07-l04"]
     },
     {
       "id": "g2-m07-check-07",
-      "prompt": "Draw a bar graph: dogs 8, cats 5, fish 3, birds 6. Say: 'How many more dogs than cats? How many pets in all?'",
-      "lookFor": "3 more (8 - 5 = ? or 5 + ? = 8), and 22 in all.",
+      "prompt": "Draw a bar graph: dogs 9, cats 6, fish 2, birds 7. Say: 'How many more dogs than cats? How many pets in all?'",
+      "lookFor": "3 more (9 - 6 = ? or 6 + ? = 9), and 24 in all.",
       "ifNotYet": "Revisit g2-m07-l07. Play Line Up the Tops for a week, writing the number at the top of each bar before solving, then ask again.",
       "standards": ["2.MD.D.10"],
       "lessons": ["g2-m07-l07"]
@@ -77,8 +77,8 @@
     },
     {
       "id": "g2-m07-check-09",
-      "prompt": "Say: 'A book costs $7. Jo pays with a $10 bill. How much change does Jo get? Write it with the right sign.'",
-      "lookFor": "$3, with the $ in front of the number.",
+      "prompt": "Say: 'A book costs $6. Jo pays with a $10 bill. How much change does Jo get? Write it with the right sign.'",
+      "lookFor": "$4, with the $ in front of the number.",
       "ifNotYet": "Revisit g2-m07-l04. Play Dollar Store Budget with the paper bills for a week, then ask again.",
       "standards": ["2.MD.C.8"],
       "lessons": ["g2-m07-l04"]

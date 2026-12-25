@@ -77,8 +77,8 @@
     },
     {
       "id": "g2-m03-check-09",
-      "prompt": "Say: 'Write the number for 8 hundreds.' Then: 'What does the 8 in 800 mean, and why are there two zeros?'",
-      "lookFor": "800. The 8 means 8 hundreds, and the zeros show there are 0 tens and 0 ones.",
+      "prompt": "Say: 'Write the number for 9 hundreds.' Then: 'What does the 9 in 900 mean, and why are there two zeros?'",
+      "lookFor": "900. The 9 means 9 hundreds, and the zeros show there are 0 tens and 0 ones.",
       "ifNotYet": "Revisit g2-m03-l02. Put the hundreds number cards on the place-value mat each day for a week and say what each digit means. Then ask again.",
       "standards": ["2.NBT.A.1.b"],
       "lessons": ["g2-m03-l02"]

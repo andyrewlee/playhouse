@@ -69,8 +69,8 @@
     },
     {
       "id": "g2-m05-check-08",
-      "prompt": "Write 561 - 237 = 324. Say: 'Ben got this answer. Is Ben right? Check it, and tell me why your check works.'",
-      "lookFor": "Yes, because 324 + 237 = 561. What is left and what was taken away put together make the whole again.",
+      "prompt": "Write 673 - 248 = 425. Say: 'Ben got this answer. Is Ben right? Check it, and tell me why your check works.'",
+      "lookFor": "Yes, because 425 + 248 = 673. What is left and what was taken away put together make the whole again.",
       "ifNotYet": "Revisit g2-m05-l06. For a week, build a number, take some away, put it back, and say the reason aloud. Then ask again.",
       "standards": ["2.NBT.B.9"],
       "lessons": ["g2-m05-l06"]

@@ -78,16 +78,16 @@ Tick the score as you go.
   - ☐ **1**: Gets 7 after you retell the story.
   - ☐ **0**: Gets another number.
 
-**05.** 'Sam has 5 red balloons and 2 blue balloons. How many balloons does Sam have?'
+**05.** 'Sam has 2 red balloons and 6 blue balloons. How many balloons does Sam have?'
 - *You need:* counters
 - *Your child:* Solves a put-together problem.
-- *Answer:* 7.
+- *Answer:* 8.
 - *Score (tick one):*
-  - ☐ **2**: Gets 7 with any tool.
-  - ☐ **1**: Gets 7 after a retell.
+  - ☐ **2**: Gets 8 with any tool.
+  - ☐ **1**: Gets 8 after a retell.
   - ☐ **0**: Another number.
 
-**06.** '6 ducks are in the pond. 3 more ducks come. How many ducks now? Draw it.'
+**06.** '5 ducks are in the pond. 4 more ducks come. How many ducks now? Draw it.'
 - *You need:* paper, crayons
 - *Your child:* Solves with a drawing.
 - *Answer:* 9.

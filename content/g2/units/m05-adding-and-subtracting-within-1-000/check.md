@@ -21,7 +21,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 5. **Jump in your head (2.NBT.B.8).** "What is 905 take away 10? 310 plus 100? 692 plus 10?" **Answer:** 895; 410; 702
 6. **Two ways (2.NBT.B.9, 2.NBT.B.7).** Write 299 + 136. "Show me two ways. Why do both work?" **Answer:** 435 both ways, with a reason for each, such as 300 + 135 because moving 1 over keeps the total
 7. **Count up or break apart (2.NBT.B.7).** "Find 604 - 297." **Answer:** 307
-8. **Check with adding (2.NBT.B.9).** Write 561 - 237 = 324. "Is Ben right? Check it, and tell me why your check works." **Answer:** Yes; 324 + 237 = 561, because what is left and what was taken make the whole
+8. **Check with adding (2.NBT.B.9).** Write 673 - 248 = 425. "Is Ben right? Check it, and tell me why your check works." **Answer:** Yes; 425 + 248 = 673, because what is left and what was taken make the whole
 9. **Mixed: change one digit and explain (2.NBT.B.8, 2.NBT.B.9).** Write 583. "What is 100 more? 10 less? Why does only one digit change each time?" **Answer:** 683; 573; one hundred or one ten is added or taken, so only that place changes
 10. **Mixed: sticker story (2.NBT.B.7, 2.NBT.B.8, 2.NBT.B.9).** "Pia has 456 stickers. She gets 100 more, then 10 more, then 127 more. How many now? Which parts could you do in your head, and why?" **Answer:** 693; the 100 and the 10, because only one digit changes
 
@@ -47,7 +47,7 @@ Date: ____________
 | 5 | 2.NBT.B.8 | 895; 410; 702 | | |
 | 6 | 2.NBT.B.9, 2.NBT.B.7 | 435 two ways, with reasons | | |
 | 7 | 2.NBT.B.7 | 307 | | |
-| 8 | 2.NBT.B.9 | Yes, 324 + 237 = 561 | | |
+| 8 | 2.NBT.B.9 | Yes, 425 + 248 = 673 | | |
 | 9 | 2.NBT.B.8, 2.NBT.B.9 | 683; 573; reason | | |
 | 10 | 2.NBT.B.7, 2.NBT.B.8, 2.NBT.B.9 | 693; reason | | |
 

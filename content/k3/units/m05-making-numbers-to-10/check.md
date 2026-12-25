@@ -89,12 +89,12 @@ Tick the score as you go.
   - ☐ **1**: Gets 3 after you show 8 fingers.
   - ☐ **0**: Gives another number.
 
-**06.** Write 7 = 4 + __. 'What goes in the blank? Show me with counters if you want.'
+**06.** Write 9 = 7 + __. 'What goes in the blank? Show me with counters if you want.'
 - *You need:* paper, counters
 - *Your child:* Records a decomposition as an equation.
-- *Answer:* 3.
+- *Answer:* 2.
 - *Score (tick one):*
-  - ☐ **1**: Says or writes 3.
+  - ☐ **1**: Says or writes 2.
   - ☐ **0**: Not yet, or only with your help.
 
 ### Part 3: K.OA.A.4

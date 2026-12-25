@@ -28,8 +28,8 @@
     },
     {
       "id": "g1-m01-check-03",
-      "prompt": "Say: '3 + 9 is 12. What is 9 + 3? How do you know?'",
-      "lookFor": "12 right away, because it's the same numbers turned around. No counting.",
+      "prompt": "Say: '3 + 8 is 11. What is 8 + 3? How do you know?'",
+      "lookFor": "11 right away, because it's the same numbers turned around. No counting.",
       "ifNotYet": "Revisit g1-m01-l03. Play Kitchen Drawer Totals for a week, then ask again on a new day.",
       "standards": ["1.OA.B.3"],
       "lessons": ["g1-m01-l03"]
@@ -68,16 +68,16 @@
     },
     {
       "id": "g1-m01-check-08",
-      "prompt": "Write 4 + 7 + 6. Say: 'Which two numbers would you add first? What is the total?'",
-      "lookFor": "17. A strong answer adds 4 and 6 first to make 10, then 7 more; any order that gets 17 is right.",
+      "prompt": "Write 3 + 9 + 7. Say: 'Which two numbers would you add first? What is the total?'",
+      "lookFor": "19. A strong answer adds 3 and 7 first to make 10, then 9 more; any order that gets 19 is right.",
       "ifNotYet": "Revisit g1-m01-l03. Play Swap for a Ten for a week, then ask again on a new day.",
       "standards": ["1.OA.B.3"],
       "lessons": ["g1-m01-l03"]
     },
     {
       "id": "g1-m01-check-09",
-      "prompt": "Say: 'Leo has 14 stickers. Ana has 9 stickers. How many more stickers does Leo have?'",
-      "lookFor": "5, by lining up, drawing bars or thinking '9 + 5 = 14'.",
+      "prompt": "Say: 'Leo has 13 stickers. Ana has 7 stickers. How many more stickers does Leo have?'",
+      "lookFor": "6, by lining up, drawing bars or thinking '7 + 6 = 13'.",
       "ifNotYet": "Revisit g1-m01-l06. Play Taller Tower Points for a week, then ask again on a new day.",
       "standards": ["1.OA.A.1"],
       "lessons": ["g1-m01-l06"]

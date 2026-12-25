@@ -21,8 +21,8 @@
   "checks": [
     {
       "id": "k3-m07-check-01",
-      "prompt": "'Show me 5 fingers. Put 2 down. How many are up?'",
-      "lookFor": "3.",
+      "prompt": "'Show me 5 fingers. Put 3 down. How many are up?'",
+      "lookFor": "2.",
       "ifNotYet": "Revisit k3-m07-l01, k3-m07-l03, k3-m07-l04, k3-m06-l01, k3-m06-l02, k3-m06-l04, k3-m06-l05. Play: Act it out: toys on a story mat (k3-pr-story-mats) join or leave; your child tells what happened with fingers, a drawing and then an equation card (k3-pr-equation-cards). Draw and cross out: draw 6 balloons, cross out 2 that pop, say 'six take away two is four'. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
       "standards": ["K.OA.A.1"],
       "milestone": "Secure (mastered): 5 or more of 6 points, with no item at 0 (about 80%). Developing: 3 to 4 points, or any item at 0. Not yet: fewer than 3 points.",
@@ -30,8 +30,8 @@
     },
     {
       "id": "k3-m07-check-04",
-      "prompt": "'The bakery has 8 cupcakes. 3 are eaten. How many are left?'",
-      "lookFor": "5.",
+      "prompt": "'The bakery has 10 cupcakes. 3 are eaten. How many are left?'",
+      "lookFor": "7.",
       "ifNotYet": "Revisit k3-m07-l02, k3-m07-l03, k3-m07-l04, k3-m07-l05, k3-m07-l07, k3-m06-l02, k3-m06-l03, k3-m06-l04, k3-m06-l05, k3-m06-l07. Play: Story problem time at snack or bath: 'You have 4 ducks, 2 more swim over. How many now?' Your child solves with toys or a drawing. Story mats (k3-pr-story-mats) with counters: you tell, they act out, then you swap roles and they tell one. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
       "standards": ["K.OA.A.2"],
       "milestone": "Secure (mastered): 5 or more of 6 points, with no item at 0 (about 80%). Developing: 3 to 4 points, or any item at 0. Not yet: fewer than 3 points.",
@@ -57,8 +57,8 @@
     },
     {
       "id": "k3-m07-check-02",
-      "prompt": "'Draw 6 cookies. A customer buys 2: cross them out. How many are left?'",
-      "lookFor": "4.",
+      "prompt": "'Draw 7 cookies. A customer buys 5: cross them out. How many are left?'",
+      "lookFor": "2.",
       "ifNotYet": "Revisit k3-m07-l01, k3-m07-l03, k3-m07-l04, k3-m06-l01, k3-m06-l02, k3-m06-l04, k3-m06-l05. Play: Act it out: toys on a story mat (k3-pr-story-mats) join or leave; your child tells what happened with fingers, a drawing and then an equation card (k3-pr-equation-cards). Draw and cross out: draw 6 balloons, cross out 2 that pop, say 'six take away two is four'. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
       "standards": ["K.OA.A.1"],
       "milestone": "Secure (mastered): 5 or more of 6 points, with no item at 0 (about 80%). Developing: 3 to 4 points, or any item at 0. Not yet: fewer than 3 points.",
@@ -66,8 +66,8 @@
     },
     {
       "id": "k3-m07-check-05",
-      "prompt": "'9 birds sit on the bakery roof. 5 fly away. How many birds are still on the roof?'",
-      "lookFor": "4.",
+      "prompt": "'9 birds sit on the bakery roof. 6 fly away. How many birds are still on the roof?'",
+      "lookFor": "3.",
       "ifNotYet": "Revisit k3-m07-l02, k3-m07-l03, k3-m07-l04, k3-m07-l05, k3-m07-l07, k3-m06-l02, k3-m06-l03, k3-m06-l04, k3-m06-l05, k3-m06-l07. Play: Story problem time at snack or bath: 'You have 4 ducks, 2 more swim over. How many now?' Your child solves with toys or a drawing. Story mats (k3-pr-story-mats) with counters: you tell, they act out, then you swap roles and they tell one. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
       "standards": ["K.OA.A.2"],
       "milestone": "Secure (mastered): 5 or more of 6 points, with no item at 0 (about 80%). Developing: 3 to 4 points, or any item at 0. Not yet: fewer than 3 points.",
@@ -93,8 +93,8 @@
     },
     {
       "id": "k3-m07-check-03",
-      "prompt": "'There were 7 muffins and 3 got sold. Build the equation with the cards.'",
-      "lookFor": "7 - 3 = 4.",
+      "prompt": "'There were 8 muffins and 4 got sold. Build the equation with the cards.'",
+      "lookFor": "8 - 4 = 4.",
       "ifNotYet": "Revisit k3-m07-l01, k3-m07-l03, k3-m07-l04, k3-m06-l01, k3-m06-l02, k3-m06-l04, k3-m06-l05. Play: Act it out: toys on a story mat (k3-pr-story-mats) join or leave; your child tells what happened with fingers, a drawing and then an equation card (k3-pr-equation-cards). Draw and cross out: draw 6 balloons, cross out 2 that pop, say 'six take away two is four'. Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
       "standards": ["K.OA.A.1"],
       "milestone": "Secure (mastered): 5 or more of 6 points, with no item at 0 (about 80%). Developing: 3 to 4 points, or any item at 0. Not yet: fewer than 3 points.",
@@ -111,8 +111,8 @@
     },
     {
       "id": "k3-m07-check-m1",
-      "prompt": "Put out 7 counters. 'Take 3 away. How many are left?' Then: 'So 7 is 3 and what?'",
-      "lookFor": "4 left; 7 is 3 and 4. Does your child see that the part they took and the part left make the whole?",
+      "prompt": "Put out 9 counters. 'Take 2 away. How many are left?' Then: 'So 9 is 2 and what?'",
+      "lookFor": "7 left; 9 is 2 and 7. Does your child see that the part they took and the part left make the whole?",
       "ifNotYet": "Revisit k3-m07-l01, k3-m07-l03, k3-m07-l04, k3-m07-l05. Play: Take and tell: take some toys away, say how many are left, then say the whole as two parts. Play this for about a week (5 minutes on most days), then try the mixed item again on a new day.",
       "standards": ["K.OA.A.1", "K.OA.A.3"],
       "lessons": ["k3-m07-l01", "k3-m07-l03", "k3-m07-l04", "k3-m07-l05"]

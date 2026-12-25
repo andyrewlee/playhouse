@@ -21,8 +21,8 @@
     },
     {
       "id": "g2-m01-check-02",
-      "prompt": "Say: 'Jada had 36 shells. She found some more. Now she has 42. How many did she find? Write an equation with a ? for the number you don't know.'",
-      "lookFor": "6, with an equation such as 36 + ? = 42 and a bar model or counting up from 36 to 40, then to 42.",
+      "prompt": "Say: 'Jada had 28 shells. She found some more. Now she has 34. How many did she find? Write an equation with a ? for the number you don't know.'",
+      "lookFor": "6, with an equation such as 28 + ? = 34 and a bar model or counting up from 28 to 30, then to 34.",
       "ifNotYet": "Revisit g2-m01-l04. Play Bean Cup Stories for a week, drawing the bar for each story, then ask again on a new day.",
       "standards": ["2.OA.A.1"],
       "lessons": ["g2-m01-l04"]
@@ -77,8 +77,8 @@
     },
     {
       "id": "g2-m01-check-09",
-      "prompt": "Say: '8 + 6 = 14. Tell me the other three facts in its family.'",
-      "lookFor": "6 + 8 = 14, 14 - 8 = 6 and 14 - 6 = 8.",
+      "prompt": "Say: '5 + 6 = 11. Tell me the other three facts in its family.'",
+      "lookFor": "6 + 5 = 11, 11 - 5 = 6 and 11 - 6 = 5.",
       "ifNotYet": "Revisit g2-m01-l03. Build one fact family a day with two colors of counters for a week, turning the line around and covering each color, then ask again.",
       "standards": ["2.OA.B.2"],
       "lessons": ["g2-m01-l03"]

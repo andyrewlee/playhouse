@@ -22,7 +22,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 5. **Equal addends (2.OA.C.3).** Write 14 = __ + __ and 20 = __ + __. "Fill in two equal addends for each." **Answer:** 7 + 7 and 10 + 10
 6. **Array story (2.OA.C.4).** "A garden has 4 rows of tulips with 5 tulips in each row. How many tulips? Draw the array and write an equation." **Answer:** 5 + 5 + 5 + 5 = 20 tulips
 7. **Mixed: an array and a double (2.OA.C.3, 2.OA.C.4).** Build 2 rows of 4 counters. "Add the rows. Is the total odd or even? Write it as two equal addends." **Answer:** 4 + 4 = 8; even; 8 = 4 + 4
-8. **Mixed: an array story and odd or even (2.OA.C.4, 2.OA.C.3).** "Sam plants 5 rows of carrots with 3 carrots in each row. How many carrots? Can Sam share them equally between two neighbors with none left over?" **Answer:** 3 + 3 + 3 + 3 + 3 = 15; no, 15 is odd (7 each and 1 left over)
+8. **Mixed: an array story and odd or even (2.OA.C.4, 2.OA.C.3).** "Sam has a sheet with 3 rows of stickers and 5 stickers in each row. How many stickers? Can Sam share them equally between two friends with none left over?" **Answer:** 5 + 5 + 5 = 15 (or 3 + 3 + 3 + 3 + 3 = 15); no, 15 is odd (7 each and 1 left over)
 
 ## Record sheet
 

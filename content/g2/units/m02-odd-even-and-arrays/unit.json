@@ -69,8 +69,8 @@
     },
     {
       "id": "g2-m02-check-m2",
-      "prompt": "Say: 'Sam plants 5 rows of carrots with 3 carrots in each row. How many carrots? Can Sam share them equally between two neighbors with none left over?'",
-      "lookFor": "3 + 3 + 3 + 3 + 3 = 15. No: 15 is odd, so each neighbor gets 7 and 1 is left over.",
+      "prompt": "Say: 'Sam has a sheet with 3 rows of stickers and 5 stickers in each row. How many stickers? Can Sam share them equally between two friends with none left over?'",
+      "lookFor": "5 + 5 + 5 = 15 (or 3 + 3 + 3 + 3 + 3 = 15). No: 15 is odd, so each friend gets 7 and 1 is left over.",
       "ifNotYet": "Revisit g2-m02-l06 and g2-m02-l01. Build the array, then pair up the counters to see the leftover. Try the item again in a week.",
       "standards": ["2.OA.C.4", "2.OA.C.3"],
       "lessons": ["g2-m02-l06", "g2-m02-l01"]
